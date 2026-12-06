@@ -1,16 +1,19 @@
 import { useEffect, useRef, useState } from "react";
 import { Link } from "react-router-dom";
 import FiguurView from "./FiguurView";
+import { controleerAntwoord } from "../lib/check";
 import { beoordeel, voorstelRating, VRAAGTYPE_LABEL, type Beoordeling, type Ctx, type Invoer, type Vraag } from "../lib/questions";
 import { beoordeelOpenAntwoord } from "../lib/claude";
 import { RATING_LABEL } from "../lib/srs";
 
-export type InvoerState = { tekst: string; tekst2: string; keuze: string | null; keuzes: string[]; volgorde: string[]; klik: { x: number; y: number; ratio: number } | null; getoond: boolean };
-export const leegInvoer = (v: Vraag): InvoerState => ({ tekst: "", tekst2: "", keuze: null, keuzes: [], volgorde: v.items ?? [], klik: null, getoond: false });
+export type InvoerState = { tekst: string; tekst2: string; keuze: string | null; keuzes: string[]; volgorde: string[]; serie: string[]; check: boolean[]; klik: { x: number; y: number; ratio: number } | null; getoond: boolean };
+export const leegInvoer = (v: Vraag): InvoerState => ({ tekst: "", tekst2: "", keuze: null, keuzes: [], volgorde: v.items ?? [], serie: (v.serieItems ?? []).map(() => ""), check: (v.checklist ?? []).map(() => false), klik: null, getoond: false });
 
 export function naarInvoer(v: Vraag, s: InvoerState): Invoer | null {
   switch (v.vorm) {
     case "mc": return s.keuze == null ? null : { soort: "keuze", id: s.keuze };
+    case "serie": return s.serie.some((t) => t.trim()) ? { soort: "serie", teksten: s.serie } : null;
+    case "bespreek": return s.tekst.trim() ? { soort: "tekst", tekst: s.tekst } : null;
     case "typ": case "open": return s.tekst.trim() ? { soort: "tekst", tekst: s.tekst } : null;
     case "multi": return s.keuzes.length ? { soort: "keuzes", ids: s.keuzes } : null;
     case "volgorde": return { soort: "volgorde", items: s.volgorde };
@@ -27,6 +30,8 @@ export function gegevenTekst(v: Vraag, s: InvoerState): string {
     case "open": return s.tekst + (s.tekst2 ? ` — ${s.tekst2}` : "");
     case "multi": return s.keuzes.map((i) => v.opties?.find((o) => o.id === i)?.tekst).join(", ");
     case "volgorde": return s.volgorde.join(" › ");
+    case "serie": return s.serie.map((t, i) => `${i + 1}: ${t || "—"}`).join(" · ");
+    case "bespreek": return s.tekst;
     case "klik": return s.klik ? "(geklikt)" : "";
     default: return "";
   }
@@ -73,6 +78,17 @@ export function VraagInvoer({ vraag, st, set, vergrendeld, ratioCb }: { vraag: V
           {v.vorm === "open" && <textarea className="input min-h-20" value={st.tekst2} disabled={vergrendeld} onChange={(e) => set({ tekst2: e.target.value })} placeholder="Functie / betekenis (bv. welke zenuw komt hier uit, welke spier hecht hier aan)…" />}
         </div>
       )}
+      {v.vorm === "serie" && (
+        <ol className="grid gap-2 sm:grid-cols-2">
+          {v.serieItems!.map((it, i) => (
+            <li key={it.nr} className="flex items-center gap-2">
+              <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-rose-600 text-xs font-bold text-white">{it.nr}</span>
+              <input className="input !py-1.5" autoFocus={i === 0} value={st.serie[i] ?? ""} disabled={vergrendeld} onChange={(e) => set({ serie: st.serie.map((x, k) => (k === i ? e.target.value : x)) })} placeholder="Naam…" autoComplete="off" autoCapitalize="off" spellCheck={false} />
+            </li>
+          ))}
+        </ol>
+      )}
+      {v.vorm === "bespreek" && <textarea className="input min-h-32" value={st.tekst} disabled={vergrendeld} autoFocus onChange={(e) => set({ tekst: e.target.value })} placeholder="Schrijf je antwoord uit zoals op het examen (of zeg het hardop)…" />}
       {v.vorm === "volgorde" && (
         <ol className="space-y-2">
           {st.volgorde.map((it, i) => (
@@ -89,14 +105,27 @@ export function VraagInvoer({ vraag, st, set, vergrendeld, ratioCb }: { vraag: V
   );
 }
 
+export function SerieFeedback({ vraag, teksten }: { vraag: Vraag; teksten: string[] }) {
+  return (
+    <ul className="space-y-1 text-sm">
+      {vraag.serieItems?.map((it, i) => {
+        const t = teksten[i]?.trim() ?? "";
+        const r = t ? controleerAntwoord(t, it.geaccepteerd) : null;
+        const kleur = !r ? "text-slate-500" : r.oordeel === "juist" ? "text-emerald-600" : r.oordeel === "bijna" ? "text-amber-600" : "text-rose-600";
+        return <li key={it.nr}><span className={`font-semibold ${kleur}`}>{it.nr}. {r ? (r.oordeel === "juist" ? "✓" : r.oordeel === "bijna" ? "≈" : "✗") : "—"}</span> <b>{it.antwoord}</b>{t && r?.oordeel !== "juist" ? <span className="text-slate-500"> (jij: {t})</span> : null}{it.functie ? <span className="text-slate-500"> — {it.functie}</span> : null}</li>;
+      })}
+    </ul>
+  );
+}
+
 export function Feedback({ vraag, b, ezel, ctx, gegeven }: { vraag: Vraag; b: Beoordeling | null; ezel?: boolean; ctx: Ctx; gegeven?: string }) {
   const bronLink = vraag.structuurId ? `/structuur/${vraag.structuurId}` : undefined;
   return (
     <div className="space-y-2 rounded-xl border border-slate-200 bg-white p-3 text-sm dark:border-slate-700 dark:bg-slate-800">
       {b && !b.blanco && <p className={`font-semibold ${b.oordeel === "juist" ? "text-emerald-600" : b.oordeel === "bijna" ? "text-amber-600" : "text-rose-600"}`}>{b.oordeel === "juist" ? "Juist!" : b.oordeel === "bijna" ? "Bijna juist" : "Fout"} {b.toelichting && <span className="font-normal">— {b.toelichting}</span>}</p>}
       {b?.blanco && <p className="font-semibold text-slate-500">Blanco</p>}
-      {gegeven ? <p className="text-slate-500">Jouw antwoord: {gegeven}</p> : null}
-      <p><span className="font-medium">Juiste antwoord:</span> {vraag.antwoordTekst}</p>
+      {vraag.vorm === "serie" ? null : gegeven ? <p className="text-slate-500">Jouw antwoord: {gegeven}</p> : null}
+      {vraag.vorm === "bespreek" ? <ul className="list-disc space-y-1 pl-5">{vraag.checklist?.map((c) => <li key={c.label}><span className="font-medium">{c.label}:</span> {c.tekst}</li>)}</ul> : vraag.vorm === "serie" ? null : <p><span className="font-medium">Juiste antwoord:</span> {vraag.antwoordTekst}</p>}
       {vraag.functieTekst && <p><span className="font-medium">Functie/betekenis:</span> {vraag.functieTekst}</p>}
       <p className="text-slate-600 dark:text-slate-400">Bron: {vraag.bron}{bronLink && <> · <Link className="underline" to={bronLink}>structuur bekijken</Link></>}</p>
       {vraag.letOp?.map((t, i) => <p key={i} className="rounded bg-amber-50 p-2 text-amber-900 dark:bg-amber-900/30 dark:text-amber-100">⚠ Let op: {t}</p>)}
@@ -121,9 +150,11 @@ export default function VraagRunner({ vraag, ctx, onKlaar, fsrsKnoppen = true, e
 
   const v = vraag;
   const zelfBeoordeling = v.vorm === "kaart" || v.vorm === "open";
+  const bespreek = v.vorm === "bespreek";
+  const bNu = bespreek && gecheckt ? beoordeel(v, { soort: "checklist", gehaald: st.check }) : b;
 
   const controleer = async () => {
-    if (v.vorm === "kaart") { setGecheckt(true); setB({ punten: 0, oordeel: "fout" }); return; }
+    if (v.vorm === "kaart" || bespreek) { setGecheckt(true); setB({ punten: 0, oordeel: "fout" }); return; }
     const inv = naarInvoer(v, st);
     const beo = beoordeel(v, inv);
     if (v.vorm === "open") {
@@ -147,7 +178,7 @@ export default function VraagRunner({ vraag, ctx, onKlaar, fsrsKnoppen = true, e
     klaar(rating, beo);
   };
 
-  const suggestie = b ? voorstelRating(b) : 3;
+  const suggestie = bNu ? voorstelRating(bNu) : 3;
   const kanControleren = v.vorm === "kaart" || v.vorm === "volgorde" || naarInvoer(v, st) !== null || true;
 
   useEffect(() => {
@@ -155,14 +186,14 @@ export default function VraagRunner({ vraag, ctx, onKlaar, fsrsKnoppen = true, e
       const tag = (e.target as HTMLElement)?.tagName;
       const typen = tag === "INPUT" || tag === "TEXTAREA";
       if (!gecheckt) {
-        if (e.key === "Enter" && !(tag === "TEXTAREA")) { e.preventDefault(); void controleer(); return; }
+        if (e.key === "Enter" && !(tag === "TEXTAREA") && !(v.vorm === "serie" && !e.ctrlKey)) { e.preventDefault(); void controleer(); return; }
         if (!typen && (v.vorm === "mc") && /^[1-9]$/.test(e.key)) { const o = v.opties?.[Number(e.key) - 1]; if (o) set({ keuze: o.id }); }
         if (!typen && e.key === " " && v.vorm === "kaart") { e.preventDefault(); void controleer(); }
         return;
       }
       if (typen && tag === "TEXTAREA") return;
-      if (/^[1-4]$/.test(e.key) && fsrsKnoppen) { e.preventDefault(); if (zelfBeoordeling) rateZelf(Number(e.key) as 1 | 2 | 3 | 4); else klaar(Number(e.key) as 1 | 2 | 3 | 4, b!); }
-      else if ((e.key === "Enter" || e.key === " ") && !typen) { e.preventDefault(); if (zelfBeoordeling) rateZelf(suggestie === 1 ? 1 : 3); else klaar(suggestie, b!); }
+      if (/^[1-4]$/.test(e.key) && fsrsKnoppen) { e.preventDefault(); if (zelfBeoordeling) rateZelf(Number(e.key) as 1 | 2 | 3 | 4); else klaar(Number(e.key) as 1 | 2 | 3 | 4, bNu!); }
+      else if ((e.key === "Enter" || e.key === " ") && !typen) { e.preventDefault(); if (zelfBeoordeling) rateZelf(suggestie === 1 ? 1 : 3); else klaar(suggestie, bNu!); }
     };
     window.addEventListener("keydown", h);
     return () => window.removeEventListener("keydown", h);
@@ -183,21 +214,31 @@ export default function VraagRunner({ vraag, ctx, onKlaar, fsrsKnoppen = true, e
         </div>
       )}
       <VraagInvoer vraag={v} st={st} set={set} vergrendeld={gecheckt} />
-      {gecheckt && <Feedback vraag={v} b={zelfBeoordeling ? null : b} ezel={ezel} ctx={ctx} gegeven={zelfBeoordeling && v.vorm !== "open" ? undefined : gegevenTekst(v, st) || undefined} />}
+      {gecheckt && v.vorm === "serie" && <SerieFeedback vraag={v} teksten={st.serie} />}
+      {gecheckt && bespreek && (
+        <div className="space-y-1 rounded-xl border border-teal-300 p-3 text-sm dark:border-teal-700">
+          <p className="font-medium">Vink aan wat je had (eerlijk zijn!):</p>
+          {v.checklist!.map((c, i) => (
+            <label key={c.label} className="flex items-start gap-2"><input type="checkbox" className="mt-1" checked={st.check[i]} onChange={() => set({ check: st.check.map((x, k) => (k === i ? !x : x)) })} /><span><span className="font-medium">{c.label}:</span> {c.tekst}</span></label>
+          ))}
+          <p className="text-slate-500">{bNu?.toelichting}</p>
+        </div>
+      )}
+      {gecheckt && <Feedback vraag={bespreek ? { ...v, checklist: [] } : v} b={zelfBeoordeling || bespreek ? null : b} ezel={ezel} ctx={ctx} gegeven={zelfBeoordeling && v.vorm !== "open" ? undefined : gegevenTekst(v, st) || undefined} />}
       {gecheckt && v.vorm === "open" && b && <p className="text-sm">Naam: <b>{b.oordeel === "juist" ? "juist" : b.oordeel === "bijna" ? "bijna juist (uitgang)" : "fout"}</b>. Beoordeel nu je functie-uitleg tegen het modelantwoord.</p>}
       {claudeTekst && <p className="rounded bg-violet-50 p-2 text-sm dark:bg-violet-900/30">{claudeTekst}</p>}
       {bezig && <p className="text-sm text-slate-500">Claude beoordeelt je antwoord…</p>}
       {!gecheckt ? (
         <div className="flex gap-2">
-          <button className="btn btn-primary" onClick={() => void controleer()} disabled={!kanControleren}>{v.vorm === "kaart" ? "Toon antwoord" : "Controleer"}</button>
-          {v.vorm !== "kaart" && v.vorm !== "volgorde" && <button className="btn" onClick={() => { setB({ punten: 0, oordeel: "fout", blanco: true }); setGecheckt(true); }}>Weet ik niet</button>}
+          <button className="btn btn-primary" onClick={() => void controleer()} disabled={!kanControleren}>{v.vorm === "kaart" || bespreek ? "Toon antwoord" : "Controleer"}</button>
+          {v.vorm !== "kaart" && v.vorm !== "volgorde" && !bespreek && <button className="btn" onClick={() => { setB({ punten: 0, oordeel: "fout", blanco: true }); setGecheckt(true); }}>Weet ik niet</button>}
           <span className="hidden self-center text-xs text-slate-500 sm:inline">Enter om te controleren</span>
         </div>
       ) : fsrsKnoppen ? (
         <div className="space-y-1">
           <div className="grid grid-cols-4 gap-2">
             {([1, 2, 3, 4] as const).map((r) => (
-              <button key={r} onClick={() => (zelfBeoordeling ? rateZelf(r) : klaar(r, b!))} className={`btn flex-col !py-3 ${r === 1 ? "!bg-rose-100 dark:!bg-rose-900/40" : r === 2 ? "!bg-amber-100 dark:!bg-amber-900/40" : r === 3 ? "!bg-emerald-100 dark:!bg-emerald-900/40" : "!bg-sky-100 dark:!bg-sky-900/40"} ${!zelfBeoordeling && r === suggestie ? "ring-2 ring-teal-600" : ""}`}>
+              <button key={r} onClick={() => (zelfBeoordeling ? rateZelf(r) : klaar(r, bNu!))} className={`btn flex-col !py-3 ${r === 1 ? "!bg-rose-100 dark:!bg-rose-900/40" : r === 2 ? "!bg-amber-100 dark:!bg-amber-900/40" : r === 3 ? "!bg-emerald-100 dark:!bg-emerald-900/40" : "!bg-sky-100 dark:!bg-sky-900/40"} ${!zelfBeoordeling && r === suggestie ? "ring-2 ring-teal-600" : ""}`}>
                 <span>{RATING_LABEL[r]}</span><span className="text-xs opacity-60">{r}</span>
               </button>
             ))}
@@ -205,7 +246,7 @@ export default function VraagRunner({ vraag, ctx, onKlaar, fsrsKnoppen = true, e
           <p className="text-center text-xs text-slate-500">Sneltoetsen 1–4 · Enter/spatie = voorgestelde keuze</p>
         </div>
       ) : (
-        <button className="btn btn-primary" onClick={() => klaar(suggestie, b!)}>Volgende</button>
+        <button className="btn btn-primary" onClick={() => klaar(suggestie, bNu!)}>Volgende</button>
       )}
     </div>
   );

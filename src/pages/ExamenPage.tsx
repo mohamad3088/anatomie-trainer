@@ -3,12 +3,12 @@ import { Link } from "react-router-dom";
 import { useApp } from "../state";
 import { bouwExamen, scoreVoorVraag, totaal, verdeel, type ExamenConfig } from "../lib/exam";
 import { beoordeel, mulberry32, type Vraag } from "../lib/questions";
-import { VraagInvoer, Feedback, leegInvoer, naarInvoer, gegevenTekst, type InvoerState } from "../components/VraagRunner";
+import { VraagInvoer, Feedback, SerieFeedback, leegInvoer, naarInvoer, gegevenTekst, type InvoerState } from "../components/VraagRunner";
 import FiguurView from "../components/FiguurView";
 import { db, type ExamRec } from "../lib/db";
 import { logVan } from "../lib/srs";
 
-type Uitslag = { vraag: Vraag; st: InvoerState; b: ReturnType<typeof beoordeel>; punten: number; max: number; functieZelf?: 0 | 0.5 | 1 };
+type Uitslag = { vraag: Vraag; st: InvoerState; b: ReturnType<typeof beoordeel>; punten: number; max: number; functieZelf?: 0 | 0.5 | 1; checkZelf?: boolean[] };
 
 /** Anatomie telt voor 2/3, histologie voor 1/3: schaal de hoofdstukgewichten per vak naar die verhouding. */
 function standaardWeging(hs: { hoofdstuk: string; vak?: string; lesuren?: number }[]): Record<string, number> {
@@ -26,7 +26,7 @@ export default function ExamenPage() {
   const { ctx, specs, inst } = useApp();
   const hoofdstukken = ctx.hoofdstukken;
   const [cfg, setCfg] = useState<ExamenConfig>(() => ({
-    aantalMC: 30, aantalBenoem: 6, aantalOpen: 4, duurMin: 60,
+    aantalMC: 25, aantalBenoem: 0, aantalOpen: 2, aantalSerie: 4, aantalBespreek: 2, duurMin: 90,
     hoofdstukken: hoofdstukken.map((h) => h.hoofdstuk),
     weging: inst.examenWeging ?? standaardWeging(hoofdstukken),
   }));
@@ -40,7 +40,7 @@ export default function ExamenPage() {
   const [examId, setExamId] = useState<number | undefined>();
   const startTs = useRef(0);
 
-  const verdeling = useMemo(() => verdeel(cfg.aantalMC + cfg.aantalBenoem + cfg.aantalOpen, cfg.weging, cfg.hoofdstukken), [cfg]);
+  const verdeling = useMemo(() => verdeel(cfg.aantalMC + cfg.aantalBenoem + cfg.aantalOpen + (cfg.aantalSerie ?? 0) + (cfg.aantalBespreek ?? 0), cfg.weging, cfg.hoofdstukken), [cfg]);
   const perProf = useMemo(() => { const m: Record<string, number> = {}; for (const h of cfg.hoofdstukken) { const p = ctx.structuren.find((s) => s.hoofdstuk === h)?.prof ?? "?"; m[p] = (m[p] ?? 0) + (verdeling[h] ?? 0); } return m; }, [cfg, verdeling, ctx]);
 
   const indienen = async (v: Vraag[], a: InvoerState[]) => {
@@ -66,6 +66,11 @@ export default function ExamenPage() {
   }, [fase]);
   useEffect(() => { if (fase === "bezig" && rest <= 0) void indienen(vragen, antw); }, [rest]);
 
+  const zetCheck = async (k: number, idx: number) => {
+    const n = uitslag.map((u, j) => { if (j !== k) return u; const c = (u.checkZelf ?? (u.vraag.checklist ?? []).map(() => false)).map((x, m) => (m === idx ? !x : x)); return { ...u, checkZelf: c, ...scoreVoorVraag(u.vraag, u.b, u.functieZelf, c) }; });
+    setUitslag(n);
+    if (examId != null) { const t = totaal(n); await db.examens.update(examId, { score: t.punten, procent: t.procent }); }
+  };
   const zetFunctie = async (k: number, w: 0 | 0.5 | 1) => {
     const n = uitslag.map((u, j) => (j === k ? { ...u, functieZelf: w, ...scoreVoorVraag(u.vraag, u.b, w) } : u));
     setUitslag(n);
@@ -73,15 +78,16 @@ export default function ExamenPage() {
   };
 
   if (fase === "config") {
-    const totaalVragen = cfg.aantalMC + cfg.aantalBenoem + cfg.aantalOpen;
+    const totaalVragen = cfg.aantalMC + cfg.aantalBenoem + cfg.aantalOpen + (cfg.aantalSerie ?? 0) + (cfg.aantalBespreek ?? 0);
     const num = (k: keyof ExamenConfig, label: string, hint?: string) => (
       <label className="block text-sm">{label}<input type="number" min={0} className="input mt-1" value={cfg[k] as number} onChange={(e) => setCfg({ ...cfg, [k]: Math.max(0, Number(e.target.value) || 0) })} />{hint && <span className="text-xs text-slate-500">{hint}</span>}</label>
     );
     return (
       <div className="space-y-4">
         <h1 className="text-2xl font-bold">Examensimulatie</h1>
-        <p className="text-sm text-slate-600 dark:text-slate-400">Meerkeuze met giscorrectie (juist +1, fout −1/(n−1), blanco 0), benoemingsvragen op figuren en open vragen “benoem + functie”. Geen feedback tijdens het examen.</p>
-        <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">{num("aantalMC", "Meerkeuze")}{num("aantalBenoem", "Benoemen (typen)")}{num("aantalOpen", "Open: benoem + functie")}{num("duurMin", "Duur (min)")}</div>
+        <p className="text-sm text-slate-600 dark:text-slate-400">Opgebouwd zoals de echte examens (uit de reconstructies): figuren met genummerde structuren die je benoemt, “bespreek”-vragen (bv. n. gluteus superior: origo, bezenuwing, symptomen), meerkeuze met giscorrectie (juist +1, fout −1/(n−1), blanco 0) inclusief “welke stelling klopt niet?”. Geen feedback tijdens het examen.</p>
+        <div className="flex flex-wrap gap-2 text-sm"><button className="btn" onClick={() => setCfg({ ...cfg, aantalMC: 25, aantalBenoem: 0, aantalOpen: 2, aantalSerie: 4, aantalBespreek: 2, duurMin: 90 })}>Zoals het echte examen</button><button className="btn" onClick={() => setCfg({ ...cfg, aantalMC: 20, aantalBenoem: 0, aantalOpen: 0, aantalSerie: 0, aantalBespreek: 0, duurMin: 30 })}>Alleen meerkeuze (histologie-stijl)</button><button className="btn" onClick={() => setCfg({ ...cfg, aantalMC: 0, aantalBenoem: 0, aantalOpen: 0, aantalSerie: 6, aantalBespreek: 3, duurMin: 60 })}>Alleen open anatomie</button></div>
+        <div className="grid grid-cols-2 gap-3 sm:grid-cols-3">{num("aantalMC", "Meerkeuze")}{num("aantalSerie", "Figuren: benoem genummerd")}{num("aantalBespreek", "Bespreek (origo, symptomen…)")}{num("aantalOpen", "Open: benoem + functie")}{num("aantalBenoem", "Benoemen (1 structuur, typen)")}{num("duurMin", "Duur (min)")}</div>
         <div className="card space-y-2">
           <h2 className="font-semibold">Verdeling over hoofdstukken (gewicht)</h2>
           <p className="text-xs text-slate-500">Standaard naar de omvang van elk hoofdstuk in de samenvatting (als benadering van het gewicht van de lesuren). Pas aan indien nodig.</p>
@@ -133,7 +139,7 @@ export default function ExamenPage() {
   return (
     <div className="space-y-4">
       <h1 className="text-2xl font-bold">Examenrapport</h1>
-      <div className="card text-center"><p className="text-4xl font-bold">{t.procent}%</p><p>{t.punten} / {t.max} punten · ≈ {t.opTwintig} / 20</p><p className="text-xs text-slate-500">Open vragen tellen voor de helft mee voor de naam; beoordeel hieronder je functie-uitleg.</p></div>
+      <div className="card text-center"><p className="text-4xl font-bold">{t.procent}%</p><p>{t.punten} / {t.max} punten · ≈ {t.opTwintig} / 20</p><p className="text-xs text-slate-500">Open vragen tellen voor de helft mee voor de naam; beoordeel hieronder je functie-uitleg en vink bij “bespreek”-vragen aan wat je had.</p></div>
       <div className="card text-sm">{Object.entries(perH).map(([h, e]) => <p key={h}>{h}: {Math.round(e.p * 100) / 100} / {e.m}</p>)}</div>
       <div className="flex gap-2"><button className="btn btn-primary" onClick={() => setFase("config")}>Nieuw examen</button><Link className="btn" to="/rapport">Naar rapport</Link></div>
       <ol className="space-y-4">
@@ -141,7 +147,15 @@ export default function ExamenPage() {
           <li key={k} className={`card space-y-2 border-l-4 ${u.b.blanco ? "border-l-slate-400" : u.b.oordeel === "juist" ? "border-l-emerald-500" : u.b.oordeel === "bijna" ? "border-l-amber-500" : "border-l-rose-500"}`}>
             <p className="font-medium">{k + 1}. {u.vraag.prompt} <span className="text-sm font-normal text-slate-500">({Math.round(u.punten * 100) / 100} / {u.max})</span></p>
             {u.vraag.figuur && <FiguurView figuur={u.vraag.figuur} zonderMaskers className="max-w-xs" />}
-            <Feedback vraag={u.vraag} b={u.b} ctx={ctx} gegeven={gegevenTekst(u.vraag, u.st) || undefined} ezel />
+            {u.vraag.vorm === "serie" && <SerieFeedback vraag={u.vraag} teksten={u.st.serie} />}
+            {u.vraag.vorm === "bespreek" && (
+              <div className="space-y-1 text-sm">
+                <p className="text-slate-500">Jouw antwoord: {u.st.tekst || "(blanco)"}</p>
+                <p className="font-medium">Vink aan wat je had:</p>
+                {u.vraag.checklist!.map((c, m) => <label key={c.label} className="flex items-start gap-2"><input type="checkbox" className="mt-1" checked={u.checkZelf?.[m] ?? false} onChange={() => void zetCheck(k, m)} /><span><span className="font-medium">{c.label}:</span> {c.tekst}</span></label>)}
+              </div>
+            )}
+            <Feedback vraag={u.vraag.vorm === "bespreek" ? { ...u.vraag, checklist: [] } : u.vraag} b={u.vraag.vorm === "bespreek" ? null : u.b} ctx={ctx} gegeven={u.vraag.vorm === "bespreek" ? undefined : gegevenTekst(u.vraag, u.st) || undefined} ezel />
             {u.vraag.vorm === "open" && <div className="flex items-center gap-2 text-sm">Mijn functie-uitleg was: {([0, 0.5, 1] as const).map((w) => <button key={w} className={`btn !py-1 ${u.functieZelf === w ? "btn-primary" : ""}`} onClick={() => zetFunctie(k, w)}>{w === 0 ? "fout" : w === 0.5 ? "half" : "juist"}</button>)}</div>}
           </li>
         ))}

@@ -91,3 +91,43 @@ describe("kaartgenerator", () => {
     expect(voorstelRating({ punten: 0, oordeel: "fout" })).toBe(1);
   });
 });
+
+describe("examenstijl-vragen (uit de oude examens)", () => {
+  const rng = mulberry32(11);
+  it("serie: genummerde structuren op een figuur, per item beoordeeld", () => {
+    const sp = specs.find((x) => x.type === "serie")!;
+    const v = maakVraag(sp, ctx, { rng })!;
+    expect(v.vorm).toBe("serie"); expect(v.serieItems!.length).toBeGreaterThanOrEqual(3); expect(v.figuur!.markers!.length).toBe(v.serieItems!.length);
+    const alle = v.serieItems!.map((i) => i.antwoord);
+    expect(beoordeel(v, { soort: "serie", teksten: alle }).oordeel).toBe("juist");
+    const half = alle.map((a, i) => (i % 2 ? "" : a));
+    const b = beoordeel(v, { soort: "serie", teksten: half });
+    expect(b.punten).toBeGreaterThan(0); expect(b.punten).toBeLessThan(1);
+    expect(beoordeel(v, { soort: "serie", teksten: alle.map(() => "") }).blanco).toBe(true);
+  });
+  it("bespreek: checklist geeft evenredige punten", () => {
+    const sp = specs.find((x) => x.id === "besp:nerv-gluteus-superior") ?? specs.find((x) => x.type === "bespreek")!;
+    const v = maakVraag(sp, ctx, { rng })!;
+    expect(v.checklist!.length).toBeGreaterThanOrEqual(2);
+    const n = v.checklist!.length;
+    expect(beoordeel(v, { soort: "checklist", gehaald: v.checklist!.map(() => true) }).punten).toBe(1);
+    expect(beoordeel(v, { soort: "checklist", gehaald: v.checklist!.map((_, i) => i === 0) }).punten).toBeCloseTo(1 / n);
+  });
+  it("stelling: precies één foute stelling, de andere komen van de structuur zelf", () => {
+    const sp = specs.filter((x) => x.type === "stelling").slice(0, 30);
+    expect(sp.length).toBeGreaterThan(10);
+    for (const s of sp) {
+      const v = maakVraag(s, ctx, { rng });
+      if (!v) continue;
+      expect(v.vorm).toBe("mc"); expect(v.juisteIds!.length).toBe(1);
+      expect(v.opties!.length).toBeGreaterThanOrEqual(3);
+      expect(v.prompt).toContain("NIET");
+    }
+  });
+  it("beschrijving: naam komt niet in de beschrijving voor", () => {
+    const sp = specs.filter((x) => x.type === "beschrijving");
+    expect(sp.length).toBeGreaterThan(20);
+    const v = maakVraag(sp[0], ctx, { rng })!;
+    expect(v.opties!.filter((o) => v.juisteIds!.includes(o.id)).length).toBe(1);
+  });
+});

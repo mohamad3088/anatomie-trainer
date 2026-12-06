@@ -24,5 +24,6 @@ Vite + React + TypeScript, Tailwind v4 (`@tailwindcss/vite`), Dexie (IndexedDB),
 - id's: `<prefix>-<slug>`, bv. `m-sternocleidomastoideus`, `botdeel-lingula-mandibulae`, `nerv-phrenicus`. Spieren moeten hun origo/insertie/innervatie met de **exacte Latijnse naam** van het botonderdeel/de zenuw noemen: daaruit worden de omgekeerde vragen automatisch afgeleid (`noemt()` in questions.ts).
 - `bron`: `"H8 dia 18"` of `"samenvatting H8"`. Etymologie in het formaat `Gr. woord = betekenis` (wordt geparsed voor etymologievragen).
 - Lesuren-gewicht voor het examen is benaderd met de omvang van het hoofdstuk in de samenvatting (veld `lesuren`).
+- Examenstijl-vragen (`serie`, `bespreek`, `stelling`, `beschrijving`) staan in `questions.ts`; `bespreekDelen()` bepaalt de onderdelen. Zie `EXAMENANALYSE.md`.
 - Tests: `src/lib/*.test.ts` (antwoordcontrole, vraaggenerator, planner, FSRS+Dexie, examenscore, planning, stats, leren).
 - PWA: `npm run build && npm run preview`; installeerbaar op gsm (alleen lokaal/eigen netwerk gebruiken).

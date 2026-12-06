@@ -2,14 +2,16 @@
 import type { Structuur, Figuur, Functievraag, Casus, Volgorde, Hoofdstuk } from "../content/schema";
 import { woorden, controleerAntwoord, controleerMeervoud, controleerVolgorde, controleerKlik, type Oordeel } from "./check";
 
-export type Vorm = "mc" | "typ" | "klik" | "kaart" | "multi" | "volgorde" | "open";
-export type VraagType = "fig-benoem" | "fig-klik" | "eigenschap" | "omgekeerd" | "functioneel" | "casus" | "volgorde" | "etymologie" | "letop" | "verwar" | "open" | "inhoud";
+export type Vorm = "mc" | "typ" | "klik" | "kaart" | "multi" | "volgorde" | "open" | "serie" | "bespreek";
+export type VraagType = "fig-benoem" | "fig-klik" | "eigenschap" | "omgekeerd" | "functioneel" | "casus" | "volgorde" | "etymologie" | "letop" | "verwar" | "open" | "inhoud" | "serie" | "bespreek" | "stelling" | "beschrijving";
 export type Soort = "figuren" | "origo" | "insertie" | "innervatie" | "functie" | "klinisch" | "letop" | "overig";
 export const SOORTEN: Soort[] = ["origo", "insertie", "innervatie", "functie", "klinisch", "figuren", "letop", "overig"];
 export const VRAAGTYPE_LABEL: Record<VraagType, string> = {
   "fig-benoem": "Figuur benoemen", "fig-klik": "Klik op de figuur", eigenschap: "Eigenschap", omgekeerd: "Omgekeerde eigenschap",
   functioneel: "Functioneel", casus: "Casus", volgorde: "Volgorde/lagen", etymologie: "Etymologie", letop: "Let op", verwar: "Verwarringspaar",
   open: "Open: benoem + functie", inhoud: "Kennis (kaart)",
+  serie: "Examenstijl: benoem genummerde structuren", bespreek: "Examenstijl: bespreek (origo, bezenuwing, symptomen)",
+  stelling: "Examenstijl: welke stelling klopt niet?", beschrijving: "Examenstijl: herken uit beschrijving",
 };
 
 export type Ctx = {
@@ -122,7 +124,18 @@ export function genereerKaarten(ctx: Ctx): KaartSpec[] {
     }
   }
 
+  for (const f of ctx.figuren) {
+    if (f.labels.filter((l) => ctx.byId.has(l.structuurId)).length >= 3) {
+      out.push({ id: `serie:${f.id}`, type: "serie", hoofdstuk: f.hoofdstuk, prof: ctx.byId.get(f.labels[0].structuurId)?.prof ?? "Moke", soort: "figuren", ref: f.id, fsrs: false });
+    }
+  }
+
   for (const s of ctx.structuren) {
+    // examenstijl: bespreek / welke stelling klopt niet / herken uit beschrijving
+    if (bespreekBelangrijk(ctx, s)) out.push({ id: `besp:${s.id}`, type: "bespreek", ...base(s), soort: "overig", structuurId: s.id, fsrs: false });
+    if (s.type === "spier" && STELLING_PROPS.filter((p) => eigenschapTekst(s, p)).length >= 3) out.push({ id: `stel:${s.id}`, type: "stelling", ...base(s), soort: "overig", structuurId: s.id, fsrs: false });
+    const inh = s.eigenschappen.inhoud;
+    if (s.type !== "spier" && s.type !== "zenuw" && inh && inh.length >= 25 && inh.length <= 260 && !noemt(inh, s)) out.push({ id: `besch:${s.id}`, type: "beschrijving", ...base(s), soort: "overig", structuurId: s.id, fsrs: false });
     const props: string[] =
       s.type === "spier" ? ["origo", "insertie", "innervatie", "functie"] :
       s.type === "zenuw" ? ["segmenten", "functie"] : [];
@@ -158,6 +171,32 @@ export function genereerKaarten(ctx: Ctx): KaartSpec[] {
   return out;
 }
 
+/** Een "bespreek"-vraag is examenwaardig bij ≥3 onderdelen, bij een zenuw met klinische uitval, of bij de m. levator ani (komt telkens terug). */
+function bespreekBelangrijk(ctx: Ctx, s: Structuur): boolean {
+  const n = bespreekDelen(ctx, s).length;
+  return n >= 3 || (n >= 2 && s.type === "zenuw" && !!s.eigenschappen.klinisch?.length) || (n >= 2 && /levator ani/i.test(s.naam));
+}
+const STELLING_PROPS = ["origo", "insertie", "innervatie", "functie"];
+const cap = (t: string) => t.charAt(0).toUpperCase() + t.slice(1);
+
+/** Onderdelen van een "bespreek"-vraag: wat de student moet kunnen opsommen (alles uit de eigen inhoud). */
+export function bespreekDelen(ctx: Ctx, s: Structuur): { label: string; tekst: string }[] {
+  const d: { label: string; tekst: string }[] = [];
+  const add = (label: string, tekst?: string) => { if (tekst) d.push({ label, tekst }); };
+  if (s.type === "zenuw") {
+    add("Oorsprong (wortels/segmenten)", eigenschapTekst(s, "segmenten"));
+    const t = innervatieTreffers(ctx, s); if (t.length) add("Bezenuwt", t.map((m) => m.naam).join(", "));
+    if (typeof s.eigenschappen.inhoud === "string") add("Verloop en wat ze bezenuwt", s.eigenschappen.inhoud);
+    add("Functie", eigenschapTekst(s, "functie"));
+    add("Verloop", eigenschapTekst(s, "verloop"));
+    add("Symptomen / klinische betekenis", eigenschapTekst(s, "klinisch"));
+  } else if (s.type === "spier") {
+    add("Origo", eigenschapTekst(s, "origo")); add("Insertie", eigenschapTekst(s, "insertie")); add("Innervatie", eigenschapTekst(s, "innervatie"));
+    add("Functie", eigenschapTekst(s, "functie")); add("Klinisch", eigenschapTekst(s, "klinisch"));
+  }
+  return d;
+}
+
 function hoofdstukVanSpier(ctx: Ctx, id: string) { return ctx.byId.get(id)?.hoofdstuk ?? "H?"; }
 function profVanHoofdstuk(ctx: Ctx, h?: string) { return ctx.structuren.find((s) => s.hoofdstuk === h)?.prof ?? "Moke"; }
 
@@ -168,7 +207,7 @@ export function contrastProps(a: Structuur, b: Structuur): string[] {
 
 // ---------- vragen ----------
 export type Optie = { id: string; tekst: string };
-export type FiguurWeergave = { id: string; bestand: string; titel: string; maskers?: { x: number; y: number; w: number; h: number }[]; marker?: { x: number; y: number }; doel?: { x: number; y: number } };
+export type FiguurWeergave = { id: string; bestand: string; titel: string; maskers?: { x: number; y: number; w: number; h: number }[]; marker?: { x: number; y: number }; doel?: { x: number; y: number }; markers?: { x: number; y: number; label: string }[] };
 
 export type Vraag = {
   kaartId: string;
@@ -194,7 +233,10 @@ export type Vraag = {
   verwarIds?: string[];
   mcN?: number;
   functieTekst?: string; // open vraag: modelantwoord functie
+  serieItems?: SerieItem[];
+  checklist?: { label: string; tekst: string }[];
 };
+export type SerieItem = { nr: number; x: number; y: number; antwoord: string; geaccepteerd: string[]; functie?: string };
 
 export type Invoer =
   | { soort: "tekst"; tekst: string }
@@ -202,11 +244,13 @@ export type Invoer =
   | { soort: "keuzes"; ids: string[] }
   | { soort: "volgorde"; items: string[] }
   | { soort: "klik"; x: number; y: number; ratio: number }
+  | { soort: "serie"; teksten: string[] }
+  | { soort: "checklist"; gehaald: boolean[] }
   | { soort: "zelf"; punten: 0 | 0.5 | 1 };
 
 export type Beoordeling = { punten: number; oordeel: Oordeel; blanco?: boolean; toelichting?: string };
 
-export type MaakOpties = { vorm?: Vorm | "auto"; rng?: Rng; aantalOpties?: number; sterk?: boolean };
+export type MaakOpties = { vorm?: Vorm | "auto"; rng?: Rng; aantalOpties?: number; sterk?: boolean; aantalItems?: number };
 
 const eigenLabel = (p: string) => PROP_LABEL[p] ?? p;
 
@@ -264,6 +308,52 @@ export function maakVraag(spec: KaartSpec, ctx: Ctx, opt: MaakOpties = {}): Vraa
       const functie = [s.eigenschappen.functie?.join("; "), s.eigenschappen.inhoud, s.eigenschappen.verloop].filter(Boolean).join(" — ");
       return { ...kader, vorm: "open", prompt: "Benoem de aangeduide structuur en geef de functie of betekenis (bv. welke zenuw, spier, doorgang).", sub: f.titel, figuur: figuurWeergave(f, l), antwoordTekst: s.naam,
         geaccepteerd: namen(s), functieTekst: functie, bron: f.bron, ...extras(s) };
+    }
+    case "serie": {
+      const f = ctx.figById.get(spec.ref!); if (!f) return null;
+      const kand = f.labels.filter((l) => ctx.byId.has(l.structuurId));
+      const n = Math.min(kand.length, opt.aantalItems ?? 4 + Math.floor(rng() * 3));
+      if (n < 3) return null;
+      const items: SerieItem[] = shuffle(kand, rng).slice(0, n).map((l, i) => {
+        const st = ctx.byId.get(l.structuurId)!;
+        const functie = [st.eigenschappen.functie?.join("; "), st.eigenschappen.inhoud].filter(Boolean).join(" — ") || undefined;
+        return { nr: i + 1, x: l.x, y: l.y, antwoord: st.naam, geaccepteerd: namen(st), functie };
+      });
+      return { ...kader, hoofdstuk: f.hoofdstuk, vorm: "serie", prompt: `Benoem de structuren ${items.map((i) => i.nr).join(", ")} op de figuur.`, sub: `${f.titel} — typ de Latijnse naam bij elk nummer.`,
+        figuur: { id: f.id, bestand: f.bestand, titel: f.titel, maskers: f.maskers, markers: items.map((i) => ({ x: i.x, y: i.y, label: String(i.nr) })) },
+        serieItems: items, antwoordTekst: items.map((i) => `${i.nr}. ${i.antwoord}`).join("   "), bron: f.bron };
+    }
+    case "bespreek": {
+      if (!s) return null;
+      const delen = bespreekDelen(ctx, s); if (delen.length < 2) return null;
+      return { ...kader, vorm: "bespreek", prompt: `Bespreek de ${s.naam}: ${delen.map((d) => d.label.toLowerCase()).join(", ")}.`, sub: s.nederlands ? `(${s.nederlands})` : undefined,
+        checklist: delen, antwoordTekst: delen.map((d) => `${d.label}: ${d.tekst}`).join("  |  "), bron: s.bron, ...extras(s), verwarIds: s.verwar };
+    }
+    case "stelling": {
+      if (!s || s.type !== "spier") return null;
+      const props = STELLING_PROPS.filter((p) => eigenschapTekst(s, p)); if (props.length < 3) return null;
+      const fout = props[Math.floor(rng() * props.length)];
+      const juist = eigenschapTekst(s, fout)!;
+      const sleutelWoorden = (t: string) => new Set(woorden(t).filter((w) => w.length >= 4));
+      const lijkt = (a: string, b: string) => {
+        if (a === b || a.includes(b) || b.includes(a)) return true;
+        const x = sleutelWoorden(a), y = sleutelWoorden(b); const kleinste = Math.min(x.size, y.size);
+        return kleinste > 0 && [...x].filter((w) => y.has(w)).length / kleinste > 0.34;
+      };
+      const ander = shuffle(ctx.structuren.filter((x) => x.type === "spier" && x.id !== s.id && !x.id.includes("venter") && (x.hoofdstuk === s.hoofdstuk || rng() < 0.3) && !!eigenschapTekst(x, fout) && !lijkt(eigenschapTekst(x, fout)!, juist)), rng)[0];
+      if (!ander) return null;
+      const fouteTekst = eigenschapTekst(ander, fout)!;
+      const opties = shuffle(props.map((p) => ({ id: p, tekst: `${cap(eigenLabel(p))}: ${p === fout ? fouteTekst : eigenschapTekst(s, p)}` })), rng);
+      return { ...kader, vorm: "mc", prompt: `Welke stelling over de ${s.naam} klopt NIET?`, sub: s.nederlands ? `(${s.nederlands})` : undefined, opties, juisteIds: [fout], mcN: opties.length,
+        antwoordTekst: `Fout: “${cap(eigenLabel(fout))}: ${fouteTekst}” (dat hoort bij de ${ander.naam}). Juist: ${eigenLabel(fout)} = ${juist}`, bron: s.bron, ...extras(s), verwarIds: s.verwar };
+    }
+    case "beschrijving": {
+      if (!s) return null;
+      const inh = s.eigenschappen.inhoud; if (!inh) return null;
+      const afl = kiesAfleiders(ctx, s, gewenstN - 1, rng, (x) => !!x.eigenschappen.inhoud && x.type === s.type);
+      if (afl.length < 2) return null;
+      return { ...kader, vorm: "mc", prompt: "Welke structuur/welk weefsel past bij deze beschrijving?", sub: `“${inh}”`, opties: mcOpties({ id: s.id, tekst: s.naam }, afl.map((a) => ({ id: a.id, tekst: a.naam })), rng), juisteIds: [s.id],
+        antwoordTekst: s.naam, bron: s.bron, ...extras(s), verwarIds: s.verwar, mcN: afl.length + 1 };
     }
     case "eigenschap": {
       if (!s || !spec.prop) return null;
@@ -362,6 +452,7 @@ export function beoordeel(v: Vraag, inv: Invoer | null): Beoordeling {
   switch (inv.soort) {
     case "tekst": {
       if (!inv.tekst.trim()) return { punten: 0, oordeel: "fout", blanco: true };
+      if (v.vorm === "bespreek") return { punten: 0, oordeel: "fout" };
       const r = controleerAntwoord(inv.tekst, v.geaccepteerd ?? [v.antwoordTekst]);
       return { punten: r.punten, oordeel: r.oordeel, toelichting: r.oordeel === "bijna" ? `Bijna juist: let op de uitgang (${r.beste}).` : undefined };
     }
@@ -385,6 +476,19 @@ export function beoordeel(v: Vraag, inv: Invoer | null): Beoordeling {
       const doel = v.figuur?.doel; if (!doel) return { punten: 0, oordeel: "fout" };
       const j = controleerKlik({ x: inv.x, y: inv.y }, doel, inv.ratio);
       return { punten: j ? 1 : 0, oordeel: j ? "juist" : "fout" };
+    }
+    case "serie": {
+      const items = v.serieItems ?? [];
+      if (!inv.teksten.some((t) => t.trim())) return { punten: 0, oordeel: "fout", blanco: true };
+      const per = items.map((it, i) => (inv.teksten[i]?.trim() ? controleerAntwoord(inv.teksten[i], it.geaccepteerd).punten : 0));
+      const punten = per.reduce((a, b) => a + b, 0) / Math.max(1, items.length);
+      const volledig = per.every((x) => x >= 1);
+      return { punten, oordeel: volledig ? "juist" : punten > 0 ? "bijna" : "fout", toelichting: volledig ? undefined : `${per.filter((x) => x >= 1).length} van ${items.length} juist.` };
+    }
+    case "checklist": {
+      const n = Math.max(1, v.checklist?.length ?? inv.gehaald.length);
+      const punten = inv.gehaald.filter(Boolean).length / n;
+      return { punten, oordeel: punten >= 0.999 ? "juist" : punten > 0 ? "bijna" : "fout", toelichting: `${inv.gehaald.filter(Boolean).length} van ${n} onderdelen.` };
     }
     case "zelf":
       return { punten: inv.punten, oordeel: inv.punten === 1 ? "juist" : inv.punten === 0.5 ? "bijna" : "fout" };

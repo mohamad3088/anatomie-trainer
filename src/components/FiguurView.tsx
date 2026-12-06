@@ -32,6 +32,9 @@ export default function FiguurView({ figuur, onKlik, klik, toonDoel, zonderMaske
       {!zonderMaskers && figuur.maskers?.map((m, i) => (
         <span key={i} className="absolute bg-slate-200 dark:bg-slate-300" style={{ left: `${m.x * 100}%`, top: `${m.y * 100}%`, width: `${m.w * 100}%`, height: `${m.h * 100}%` }} />
       ))}
+      {figuur.markers?.map((m, i) => (
+        <span key={`n${i}`} className="pointer-events-none absolute flex h-6 w-6 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full border-2 border-white bg-rose-600 text-xs font-bold text-white shadow" style={{ left: `${m.x * 100}%`, top: `${m.y * 100}%` }}>{m.label}</span>
+      ))}
       {figuur.marker && stip(figuur.marker.x, figuur.marker.y, "bg-rose-600 animate-pulse", "marker")}
       {toonDoel && figuur.doel && stip(figuur.doel.x, figuur.doel.y, "bg-emerald-500", "doel")}
       {klik && stip(klik.x, klik.y, "bg-sky-500", "klik")}

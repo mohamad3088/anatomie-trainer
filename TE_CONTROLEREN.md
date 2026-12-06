@@ -23,20 +23,25 @@ Controleer ze in de labeleditor (`/editor`, vink ‘Posities nagekeken’ aan).
 - **lig. sacrococcygeum laterale** (`lig-sc-laterale`, ligament) — bron: samenvatting H2 2.3 Syndesmologie
 - **zwaartepunt van de romp** (`begrip-zwaartepunt`, begrip) — bron: samenvatting H2 2.4 Bewegingen
 
-### Figuren waarvan de labelposities visueel geschat zijn (0)
+### Figuren waarvan de labelposities visueel geschat zijn (4)
 
 Controleer ze in de labeleditor (`/editor`, vink ‘Posities nagekeken’ aan).
 
+- Cervicale wervel C4, craniaal aanzicht (`fig-h2-c4-boven`, 10 labels) — H2 figuur 3.10
+- Atlas (C1), craniaal aanzicht (`fig-h2-atlas`, 7 labels) — H2 figuur atlas
+- Axis (C2), schuin aanzicht (`fig-h2-axis`, 7 labels) — H2 figuur axis
+- Lumbale wervel L3, craniaal aanzicht (`fig-h2-l3-boven`, 10 labels) — H2 figuur 3.22
 
 ## H3 — Het bekken
 
 ### Structuren met twijfel (0)
 
 
-### Figuren waarvan de labelposities visueel geschat zijn (0)
+### Figuren waarvan de labelposities visueel geschat zijn (1)
 
 Controleer ze in de labeleditor (`/editor`, vink ‘Posities nagekeken’ aan).
 
+- Os coxae, mediaal aanzicht (`fig-h3-coxae-binnen`, 14 labels) — H3 dia (os coxae)
 
 ## H4 — Biomechanische begrippen
 
@@ -68,20 +73,26 @@ Controleer ze in de labeleditor (`/editor`, vink ‘Posities nagekeken’ aan).
 - **foramen venae cavae** (`begrip-foramen-venae-cavae`, begrip) — bron: samenvatting H6 Spieren
 - **hiatus oesophageus** (`begrip-hiatus-oesophageus`, begrip) — bron: samenvatting H6 Spieren
 
-### Figuren waarvan de labelposities visueel geschat zijn (0)
+### Figuren waarvan de labelposities visueel geschat zijn (3)
 
 Controleer ze in de labeleditor (`/editor`, vink ‘Posities nagekeken’ aan).
 
+- Typische rib, voorzijde (`fig-h6-rib`, 6 labels) — H6 Gray's fig. 3.21A
+- Sternum, voorzijde (`fig-h6-sternum`, 6 labels) — H6 sternum
+- Intercostale ruimte en intercostaalbundel (`fig-h6-intercostaalruimte`, 4 labels) — H6 Gray's fig. 3.26B
 
 ## H7 — De buikwand
 
 ### Structuren met twijfel (0)
 
 
-### Figuren waarvan de labelposities visueel geschat zijn (0)
+### Figuren waarvan de labelposities visueel geschat zijn (3)
 
 Controleer ze in de labeleditor (`/editor`, vink ‘Posities nagekeken’ aan).
 
+- M. obliquus externus en zijn aponeurose (`fig-h7-obliquus-externus`, 4 labels) — H7 Gray's fig. 4.27
+- M. rectus abdominis en m. pyramidalis (`fig-h7-rectus`, 8 labels) — H7 Gray's fig. 4.32
+- Ligamenten van de aponeurose van de m. obliquus externus (`fig-h7-lieskanaal-lig`, 4 labels) — H7 Gray's fig. 4.28
 
 ## H8 — Hoofd en hals
 

@@ -625,6 +625,80 @@
         }
       ],
       "labelsGeschat": true
+    },
+    {
+      "id": "fig-h7-lieskanaal-lig",
+      "bestand": "f7_5.jpg",
+      "titel": "Ligamenten van de aponeurose van de m. obliquus externus",
+      "bron": "H7 Gray's fig. 4.28",
+      "hoofdstuk": "H7",
+      "labels": [
+        {
+          "structuurId": "m-obliquus-externus",
+          "x": 0.47,
+          "y": 0.16
+        },
+        {
+          "structuurId": "begrip-aponeurose",
+          "x": 0.59,
+          "y": 0.21
+        },
+        {
+          "structuurId": "lig-inguinale",
+          "x": 0.35,
+          "y": 0.33
+        },
+        {
+          "structuurId": "lig-lacunare",
+          "x": 0.59,
+          "y": 0.51
+        }
+      ],
+      "maskers": [
+        {
+          "x": 0.21,
+          "y": 0.04,
+          "w": 0.18,
+          "h": 0.06
+        },
+        {
+          "x": 0.42,
+          "y": 0.0,
+          "w": 0.16,
+          "h": 0.03
+        },
+        {
+          "x": 0.55,
+          "y": 0.04,
+          "w": 0.17,
+          "h": 0.06
+        },
+        {
+          "x": 0.26,
+          "y": 0.77,
+          "w": 0.18,
+          "h": 0.03
+        },
+        {
+          "x": 0.51,
+          "y": 0.77,
+          "w": 0.18,
+          "h": 0.03
+        },
+        {
+          "x": 0.61,
+          "y": 0.82,
+          "w": 0.15,
+          "h": 0.03
+        },
+        {
+          "x": 0.29,
+          "y": 0.84,
+          "w": 0.24,
+          "h": 0.03
+        }
+      ],
+      "labelsGeschat": true
     }
   ],
   "functievragen": [
