@@ -31,3 +31,8 @@ De examensimulatie heeft een knop **“Zoals het echte examen”** (25 MC, 4 gen
 - Histologie-fotovragen kan de trainer niet nabootsen: de bronbestanden bevatten die foto’s niet. Voeg ze toe in `public/figs` + de labeleditor om dat te verbeteren.
 - Er zijn nu 21 gelabelde figuren (H8 ×10, H2 ×4, H3, H6 ×3, H7 ×3); hoe meer je er labelt in `/editor`, hoe meer genummerde figuurvragen er komen. Labelposities zijn geschat.
 - De reconstructies bevatten weinig volledige antwoorden; de trainer gebruikt uitsluitend de eigen inhoud (samenvatting/dia’s). Verschillen met jouw cursus staan in `TE_CONTROLEREN.md`.
+
+## Aanvulling: vierde Drive (oude examens + oefenvragen)
+- Het oude curriculum gebruikte MKV/KOV/**GOV** (grote open vraag: "bespreek de anatomie van…") en tekeningvragen. Nieuw: type `gov` (bron: `grotevragen` in H3/H6/H7, 6 stuks, uitsluitend opgebouwd uit bestaande samenvatting-inhoud) met zelfcontrole-checklist; 1 per examen in de standaardpreset.
+- Nieuw: `tweestellingen` (histologie/overig): "Stelling 1 / Stelling 2 — enkel 1 juist / enkel 2 juist / beide / geen", zoals in de oude histologie-examens.
+- Beperkingen: oude-curriculumexamens behandelen ook ledematen (buiten Anatomie I); histologiefoto's zijn niet beschikbaar; reconstructies zijn onvolledig. Ontbrekende onderwerpen worden niet verzonnen.

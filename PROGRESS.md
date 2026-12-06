@@ -31,3 +31,6 @@ Nieuwe vraagtypes `serie`, `bespreek`, `stelling`, `beschrijving` (kaarten met `
 - Figuren bevatten zelf al tekst/legendes; daarom `maskers` (rechthoeken) die de namen afdekken tot na het antwoord. Labelposities zijn visueel geschat (`labelsGeschat`) en moeten in de editor nagekeken worden.
 - Kaart-id's zijn stabiel afgeleid van inhoud (bv. `eig:m-scalenus-anterior:origo`); een hernoemde structuur-id geeft dus een nieuwe kaart.
 - Oefenen en examens loggen enkel (rapport), ze wijzigen de FSRS-planning niet.
+
+## GOV + tweestellingen
+- `grotevragen` in schema, `scripts/seed/gov.py` (idempotent), types `gov` en `tweestellingen`, examenpreset met 1 GOV; 47 tests, lint, build OK. Site wordt via GitHub Actions opnieuw gepubliceerd bij push.

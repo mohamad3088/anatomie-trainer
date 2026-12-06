@@ -26,7 +26,7 @@ export default function ExamenPage() {
   const { ctx, specs, inst } = useApp();
   const hoofdstukken = ctx.hoofdstukken;
   const [cfg, setCfg] = useState<ExamenConfig>(() => ({
-    aantalMC: 25, aantalBenoem: 0, aantalOpen: 2, aantalSerie: 4, aantalBespreek: 2, duurMin: 90,
+    aantalMC: 25, aantalBenoem: 0, aantalOpen: 2, aantalSerie: 4, aantalBespreek: 2, aantalGov: 1, duurMin: 90,
     hoofdstukken: hoofdstukken.map((h) => h.hoofdstuk),
     weging: inst.examenWeging ?? standaardWeging(hoofdstukken),
   }));
@@ -40,7 +40,7 @@ export default function ExamenPage() {
   const [examId, setExamId] = useState<number | undefined>();
   const startTs = useRef(0);
 
-  const verdeling = useMemo(() => verdeel(cfg.aantalMC + cfg.aantalBenoem + cfg.aantalOpen + (cfg.aantalSerie ?? 0) + (cfg.aantalBespreek ?? 0), cfg.weging, cfg.hoofdstukken), [cfg]);
+  const verdeling = useMemo(() => verdeel(cfg.aantalMC + cfg.aantalBenoem + cfg.aantalOpen + (cfg.aantalSerie ?? 0) + (cfg.aantalBespreek ?? 0) + (cfg.aantalGov ?? 0), cfg.weging, cfg.hoofdstukken), [cfg]);
   const perProf = useMemo(() => { const m: Record<string, number> = {}; for (const h of cfg.hoofdstukken) { const p = ctx.structuren.find((s) => s.hoofdstuk === h)?.prof ?? "?"; m[p] = (m[p] ?? 0) + (verdeling[h] ?? 0); } return m; }, [cfg, verdeling, ctx]);
 
   const indienen = async (v: Vraag[], a: InvoerState[]) => {
@@ -78,7 +78,7 @@ export default function ExamenPage() {
   };
 
   if (fase === "config") {
-    const totaalVragen = cfg.aantalMC + cfg.aantalBenoem + cfg.aantalOpen + (cfg.aantalSerie ?? 0) + (cfg.aantalBespreek ?? 0);
+    const totaalVragen = cfg.aantalMC + cfg.aantalBenoem + cfg.aantalOpen + (cfg.aantalSerie ?? 0) + (cfg.aantalBespreek ?? 0) + (cfg.aantalGov ?? 0);
     const num = (k: keyof ExamenConfig, label: string, hint?: string) => (
       <label className="block text-sm">{label}<input type="number" min={0} className="input mt-1" value={cfg[k] as number} onChange={(e) => setCfg({ ...cfg, [k]: Math.max(0, Number(e.target.value) || 0) })} />{hint && <span className="text-xs text-slate-500">{hint}</span>}</label>
     );
@@ -86,8 +86,8 @@ export default function ExamenPage() {
       <div className="space-y-4">
         <h1 className="text-2xl font-bold">Examensimulatie</h1>
         <p className="text-sm text-slate-600 dark:text-slate-400">Opgebouwd zoals de echte examens (uit de reconstructies): figuren met genummerde structuren die je benoemt, “bespreek”-vragen (bv. n. gluteus superior: origo, bezenuwing, symptomen), meerkeuze met giscorrectie (juist +1, fout −1/(n−1), blanco 0) inclusief “welke stelling klopt niet?”. Geen feedback tijdens het examen.</p>
-        <div className="flex flex-wrap gap-2 text-sm"><button className="btn" onClick={() => setCfg({ ...cfg, aantalMC: 25, aantalBenoem: 0, aantalOpen: 2, aantalSerie: 4, aantalBespreek: 2, duurMin: 90 })}>Zoals het echte examen</button><button className="btn" onClick={() => setCfg({ ...cfg, aantalMC: 20, aantalBenoem: 0, aantalOpen: 0, aantalSerie: 0, aantalBespreek: 0, duurMin: 30 })}>Alleen meerkeuze (histologie-stijl)</button><button className="btn" onClick={() => setCfg({ ...cfg, aantalMC: 0, aantalBenoem: 0, aantalOpen: 0, aantalSerie: 6, aantalBespreek: 3, duurMin: 60 })}>Alleen open anatomie</button></div>
-        <div className="grid grid-cols-2 gap-3 sm:grid-cols-3">{num("aantalMC", "Meerkeuze")}{num("aantalSerie", "Figuren: benoem genummerd")}{num("aantalBespreek", "Bespreek (origo, symptomen…)")}{num("aantalOpen", "Open: benoem + functie")}{num("aantalBenoem", "Benoemen (1 structuur, typen)")}{num("duurMin", "Duur (min)")}</div>
+        <div className="flex flex-wrap gap-2 text-sm"><button className="btn" onClick={() => setCfg({ ...cfg, aantalMC: 25, aantalBenoem: 0, aantalOpen: 2, aantalSerie: 4, aantalBespreek: 2, aantalGov: 1, duurMin: 90 })}>Zoals het echte examen</button><button className="btn" onClick={() => setCfg({ ...cfg, aantalMC: 20, aantalBenoem: 0, aantalOpen: 0, aantalSerie: 0, aantalBespreek: 0, aantalGov: 0, duurMin: 30 })}>Alleen meerkeuze (histologie-stijl)</button><button className="btn" onClick={() => setCfg({ ...cfg, aantalMC: 0, aantalBenoem: 0, aantalOpen: 0, aantalSerie: 6, aantalBespreek: 3, aantalGov: 2, duurMin: 60 })}>Alleen open anatomie</button></div>
+        <div className="grid grid-cols-2 gap-3 sm:grid-cols-3">{num("aantalMC", "Meerkeuze")}{num("aantalSerie", "Figuren: benoem genummerd")}{num("aantalBespreek", "Bespreek (origo, symptomen…)")}{num("aantalGov", "Grote open vraag (bespreek de anatomie van…)")}{num("aantalOpen", "Open: benoem + functie")}{num("aantalBenoem", "Benoemen (1 structuur, typen)")}{num("duurMin", "Duur (min)")}</div>
         <div className="card space-y-2">
           <h2 className="font-semibold">Verdeling over hoofdstukken (gewicht)</h2>
           <p className="text-xs text-slate-500">Standaard naar de omvang van elk hoofdstuk in de samenvatting (als benadering van het gewicht van de lesuren). Pas aan indien nodig.</p>

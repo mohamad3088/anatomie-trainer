@@ -27,7 +27,7 @@ export function totaal(uitslagen: { punten: number; max: number }[]): Totaal {
 }
 
 export type ExamenConfig = {
-  aantalMC: number; aantalBenoem: number; aantalOpen: number; aantalSerie?: number; aantalBespreek?: number; duurMin: number;
+  aantalMC: number; aantalBenoem: number; aantalOpen: number; aantalSerie?: number; aantalBespreek?: number; aantalGov?: number; duurMin: number;
   weging: Record<string, number>;       // per hoofdstuk, gewicht
   hoofdstukken: string[];
   profs?: string[];
@@ -45,7 +45,7 @@ export function verdeel(n: number, weging: Record<string, number>, hoofdstukken:
   return Object.fromEntries(hoofdstukken.map((h, i) => [h, basis[i]]));
 }
 
-const MC_TYPES = new Set(["fig-benoem", "eigenschap", "omgekeerd", "verwar", "etymologie", "stelling", "beschrijving"]);
+const MC_TYPES = new Set(["fig-benoem", "eigenschap", "omgekeerd", "verwar", "etymologie", "stelling", "beschrijving", "tweestellingen"]);
 
 export function bouwExamen(ctx: Ctx, specs: KaartSpec[], cfg: ExamenConfig, rng: Rng = Math.random): Vraag[] {
   const inScope = specs.filter((s) => cfg.hoofdstukken.includes(s.hoofdstuk) && (!cfg.profs || cfg.profs.includes(s.prof)));
@@ -80,5 +80,6 @@ export function bouwExamen(ctx: Ctx, specs: KaartSpec[], cfg: ExamenConfig, rng:
   const open = trek(cfg.aantalOpen, (s) => s.type === "open", "open");
   const serie = trek(cfg.aantalSerie ?? 0, (s) => s.type === "serie", "serie");
   const bespreek = trek(cfg.aantalBespreek ?? 0, (s) => s.type === "bespreek" && (s.structuurType === "zenuw" || rng() < 0.4), "bespreek");
-  return [...shuffle(mc, rng), ...shuffle(benoem, rng), ...shuffle(open, rng), ...shuffle(serie, rng), ...shuffle(bespreek, rng)];
+  const gov = trek(cfg.aantalGov ?? 0, (s) => s.type === "gov", "bespreek");
+  return [...shuffle(mc, rng), ...shuffle(benoem, rng), ...shuffle(open, rng), ...shuffle(serie, rng), ...shuffle(bespreek, rng), ...gov];
 }

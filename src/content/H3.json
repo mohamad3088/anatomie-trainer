@@ -1518,5 +1518,74 @@
       "hoofdstuk": "H3"
     }
   ],
-  "lesuren": 6
+  "lesuren": 6,
+  "grotevragen": [
+    {
+      "id": "gov-doorgangen-bekken",
+      "hoofdstuk": "H3",
+      "vraag": "Bespreek de anatomische doorgangen waar structuren vanuit het bekken naar het onderste lidmaat kunnen passeren.",
+      "bron": "samenvatting + oefenvragen/oude examens (Drive)",
+      "structuurIds": [
+        "botdeel-canalis-obturatorius",
+        "botdeel-foramen-ischiadicum-majus",
+        "botdeel-foramen-ischiadicum-minus",
+        "lig-sacrospinale",
+        "lig-sacrotuberale"
+      ],
+      "onderdelen": [
+        {
+          "label": "Ligamenten die de foramina begrenzen",
+          "tekst": "lig. sacrospinale: functie: Maakt van de incisura ischiadica major het foramen ischiadicum majus (boven het ligament) en de minor het foramen ischiadicum minus. — lig. sacrotuberale: functie: Begrenst met het lig. sacrospinale de foramina ischiadica."
+        },
+        {
+          "label": "Foramen ischiadicum majus",
+          "tekst": "foramen ischiadicum majus: Boven het lig. sacrospinale; de m. piriformis verdeelt het in tweeën. Suprapiriform: n. gluteus superior en vaten; infrapiriform: n. gluteus inferior, n. cutaneus femoris posterior, zenuw naar de m. quadratus femoris, n. ischiadicus."
+        },
+        {
+          "label": "Foramen ischiadicum minus",
+          "tekst": "foramen ischiadicum minus: Tussen beide ligamenten; doorgang voor de n. pudendus met vaten (en de pees van de m. obturatorius internus)."
+        },
+        {
+          "label": "Canalis obturatorius",
+          "tekst": "canalis obturatorius: Kleine doorgang in de membrana obturatoria; afgeboord door de m. obturatorius internus; laat de n. obturatorius door."
+        }
+      ]
+    },
+    {
+      "id": "gov-levator-ani",
+      "hoofdstuk": "H3",
+      "vraag": "Bespreek de m. levator ani: de verschillende delen, hun functie en hun bezenuwing.",
+      "bron": "samenvatting + oefenvragen/oude examens (Drive)",
+      "structuurIds": [
+        "begrip-diaphragma-pelvis",
+        "m-coccygeus",
+        "m-iliococcygeus",
+        "m-levator-ani",
+        "m-pubococcygeus",
+        "m-puborectalis"
+      ],
+      "onderdelen": [
+        {
+          "label": "Overzicht",
+          "tekst": "m. levator ani: innervatie: plexus sacralis (S3–S5); r. musculi levatoris ani (n. pudendus); functie: Draagt de bekkenorganen; bestaat uit m. puborectalis, m. pubococcygeus en m. iliococcygeus."
+        },
+        {
+          "label": "M. puborectalis",
+          "tekst": "m. puborectalis: origo: Os pubis; insertie: Man: zijwand van de prostaat (m. levator prostatae); vrouw: zijwand van de vagina (m. pubovaginalis); middelste vezels naar het centrum tendineum; achterste vormen een lus rond de dorsale zijde van het rectum; innervatie: plexus sacralis (S3–S5); functie: De lus trekt de darm in de anorectale hoek, nodig voor fecale continentie."
+        },
+        {
+          "label": "M. pubococcygeus",
+          "tekst": "m. pubococcygeus: origo: Os pubis; insertie: Lig. anococcygeum en coccyx; innervatie: plexus sacralis (S3–S5); functie: Licht de coccyx op en vormt de aarsgroeve (crena ani)."
+        },
+        {
+          "label": "M. iliococcygeus",
+          "tekst": "m. iliococcygeus: origo: Spina ischiadica; insertie: Lig. anococcygeum en coccyx; innervatie: plexus sacralis (S3–S5); functie: Ondersteunt de bekkenbodem."
+        },
+        {
+          "label": "Diaphragma pelvis (met m. coccygeus)",
+          "tekst": "diaphragma pelvis: Diepe laag van de bekkenbodem: m. levator ani en m. coccygeus, bekleed met de fascia pelvis visceralis en parietalis. — m. coccygeus: origo: Spina ischiadica; insertie: Laterale rand van de coccyx; innervatie: plexus sacralis (S3–S5) en n. coccygeus; functie: Deel van het diaphragma pelvis."
+        }
+      ]
+    }
+  ]
 }

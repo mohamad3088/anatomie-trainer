@@ -1132,5 +1132,89 @@
       "hoofdstuk": "H6"
     }
   ],
-  "lesuren": 5
+  "lesuren": 5,
+  "grotevragen": [
+    {
+      "id": "gov-diafragma",
+      "hoofdstuk": "H6",
+      "vraag": "Bespreek de anatomie van het diafragma, samen met de bezenuwing en de functie.",
+      "bron": "samenvatting + oefenvragen/oude examens (Drive)",
+      "structuurIds": [
+        "begrip-diaphragma",
+        "begrip-foramen-venae-cavae",
+        "begrip-hiatus-aorticus",
+        "begrip-hiatus-oesophageus",
+        "begrip-pars-costalis",
+        "begrip-pars-lumbalis",
+        "begrip-pars-sternalis",
+        "lig-arcuatum-laterale",
+        "lig-arcuatum-mediale",
+        "lig-arcuatum-medianum",
+        "nerv-phrenicus",
+        "vat-phrenica-inferior",
+        "vat-phrenica-superior"
+      ],
+      "onderdelen": [
+        {
+          "label": "Bouw en inhoud",
+          "tekst": "diaphragma: Koepelvormige scheiding tussen borst- en buikholte met het centrum tendineum (klaverblad, vergroeid met het pericard). Origo op de thoraxwand, insertie op het centrum tendineum. Inademing: trekt het centrum actief naar beneden; uitademing: ontspant, centrum gaat passief omhoog. Bezenuwd bilateraal door de n. phrenicus (C3–C5)."
+        },
+        {
+          "label": "Pars sternalis, costalis en lumbalis",
+          "tekst": "pars sternalis (diafragma): Origo: binnenzijde van de processus xiphoideus. — pars costalis (diafragma): Origo: binnenzijde van de ribkraakbenen van rib 7–12. — pars lumbalis (diafragma): Twee benen (crura, Lat. crus = been). Crus dextrum: pars medialis vanop het rechterdeel van het lig. arcuatum medianum (L1–L3), pars lateralis vanop het lig. arcuatum mediale en laterale. Crus sinistrum: L1–L2."
+        },
+        {
+          "label": "Ligamenta arcuata",
+          "tekst": "lig. arcuatum medianum: functie: Verbindt de twee crura voor de aorta; de aorta loopt erachter. — lig. arcuatum mediale: origo: Corpus van L1 of L2; insertie: Processus costalis; functie: Overbrugt de m. psoas. — lig. arcuatum laterale: origo: Processus costalis; insertie: Top van rib 12; functie: Overbrugt de m. quadratus lumborum; hoort bij de diepe laag van de fascia thoracolumbalis."
+        },
+        {
+          "label": "Doorgangen",
+          "tekst": "hiatus aorticus: Achter het lig. arcuatum medianum, tegen de wervelkolom, op T12; de aorta thoracica wordt daar aorta abdominalis (de aorta gaat achter het diafragma door). — foramen venae cavae: Door het rechterdeel van het centrum tendineum, rond T8. — hiatus oesophageus: Door het spierige deel, links van de middellijn, rond T10. Rond de doorgangen kunnen breukpoorten ontstaan (hiatushernia)."
+        },
+        {
+          "label": "Bezenuwing en bloedvoorziening",
+          "tekst": "n. phrenicus: segmenten: C3–C5; verloop: Draait rond de laterale rand van de m. scalenus anterior, daalt op diens voorvlakte af naar het diafragma. — a. phrenica superior: Bloedvoorziening van het diafragma, uit de aorta thoracica. — a. phrenica inferior: Bloedvoorziening van het diafragma, uit de aorta abdominalis; kleinere takken: a. pericardiacophrenica, a. musculophrenica."
+        },
+        {
+          "label": "Klinisch",
+          "tekst": "n. phrenicus: klinisch: Bilaterale beschadiging is een groot probleem voor de ademhaling: het diafragma valt uit, de patiënt moet met de hulpademhalingsspieren ademen (scaleni, SCM, pectoralis minor, serratus anterior) en moet beademd worden. 'Waar komt hij vandaan en wat doet hij' is een typische examenvraag."
+        }
+      ]
+    },
+    {
+      "id": "gov-intercostaalspieren",
+      "hoofdstuk": "H6",
+      "vraag": "Vergelijk de anatomie van de verschillende intercostaalspieren (vezelrichting, functie) en bespreek de intercostaalbundel.",
+      "bron": "samenvatting + oefenvragen/oude examens (Drive)",
+      "structuurIds": [
+        "begrip-bundel",
+        "m-intercostales-externi",
+        "m-intercostales-interni",
+        "m-intercostales-intimi",
+        "nerv-intercostales"
+      ],
+      "onderdelen": [
+        {
+          "label": "Mm. intercostales externi",
+          "tekst": "mm. intercostales externi: origo: Onderrand van een rib; insertie: Bovenrand van de rib eronder; innervatie: nn. intercostales; functie: Inademing (ribben heffen); 11 paar, vezels schuin naar voren en beneden (handen in broekzakken)."
+        },
+        {
+          "label": "Mm. intercostales interni",
+          "tekst": "mm. intercostales interni: origo: Angulus costae tot en met de kraakbenen; insertie: Rib erboven; innervatie: nn. intercostales; functie: Geforceerde uitademing; 11 paar, vezels schuin naar achteren, loodrecht op de externi."
+        },
+        {
+          "label": "Mm. intercostales intimi",
+          "tekst": "mm. intercostales intimi: innervatie: nn. intercostales; functie: Dunste laag, zelfde vezelrichting als de interni, vooral lateraal; helpt bij geforceerde uitademing."
+        },
+        {
+          "label": "Intercostaalbundel",
+          "tekst": "neurovasculaire bundel van de intercostaalruimte: Ligt in de sulcus costae tussen intimi en interni, van boven naar onder vene, arterie, zenuw. Binnen de intimi ligt de fascia endothoracica. Arteriën: aa. intercostales anteriores en posteriores (uit a. thoracica interna en aorta thoracica descendens); venen naar het azygossysteem en de v. thoracica interna."
+        },
+        {
+          "label": "Nn. intercostales",
+          "tekst": "nn. intercostales: Rami ventrales T1–T11; lopen in de tussenribruimte caudaal van de bloedvaten (van boven naar onder: vena, arteria, nervus). I–VI tot het sternum; VII–XI door tot de linea alba en bezenuwen ook alle ventrale buikspieren.; segmenten: T1–T11"
+        }
+      ]
+    }
+  ]
 }

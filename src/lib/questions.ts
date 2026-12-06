@@ -1,9 +1,9 @@
 // Vraaggenerator: kaartspecificaties (stabiele id's, voor FSRS) -> concrete vragen (met afleiders).
-import type { Structuur, Figuur, Functievraag, Casus, Volgorde, Hoofdstuk } from "../content/schema";
+import type { Structuur, Figuur, Functievraag, Casus, Volgorde, Hoofdstuk, Grotevraag } from "../content/schema";
 import { woorden, controleerAntwoord, controleerMeervoud, controleerVolgorde, controleerKlik, type Oordeel } from "./check";
 
 export type Vorm = "mc" | "typ" | "klik" | "kaart" | "multi" | "volgorde" | "open" | "serie" | "bespreek";
-export type VraagType = "fig-benoem" | "fig-klik" | "eigenschap" | "omgekeerd" | "functioneel" | "casus" | "volgorde" | "etymologie" | "letop" | "verwar" | "open" | "inhoud" | "serie" | "bespreek" | "stelling" | "beschrijving";
+export type VraagType = "fig-benoem" | "fig-klik" | "eigenschap" | "omgekeerd" | "functioneel" | "casus" | "volgorde" | "etymologie" | "letop" | "verwar" | "open" | "inhoud" | "serie" | "bespreek" | "stelling" | "beschrijving" | "gov" | "tweestellingen";
 export type Soort = "figuren" | "origo" | "insertie" | "innervatie" | "functie" | "klinisch" | "letop" | "overig";
 export const SOORTEN: Soort[] = ["origo", "insertie", "innervatie", "functie", "klinisch", "figuren", "letop", "overig"];
 export const VRAAGTYPE_LABEL: Record<VraagType, string> = {
@@ -11,7 +11,7 @@ export const VRAAGTYPE_LABEL: Record<VraagType, string> = {
   functioneel: "Functioneel", casus: "Casus", volgorde: "Volgorde/lagen", etymologie: "Etymologie", letop: "Let op", verwar: "Verwarringspaar",
   open: "Open: benoem + functie", inhoud: "Kennis (kaart)",
   serie: "Examenstijl: benoem genummerde structuren", bespreek: "Examenstijl: bespreek (origo, bezenuwing, symptomen)",
-  stelling: "Examenstijl: welke stelling klopt niet?", beschrijving: "Examenstijl: herken uit beschrijving",
+  tweestellingen: "Examenstijl: twee stellingen (juist/fout)", gov: "Examenstijl: grote open vraag (bespreek de anatomie van…)", stelling: "Examenstijl: welke stelling klopt niet?", beschrijving: "Examenstijl: herken uit beschrijving",
 };
 
 export type Ctx = {
@@ -21,6 +21,7 @@ export type Ctx = {
   functievragen: Functievraag[];
   casussen: Casus[];
   volgordes: Volgorde[];
+  grotevragen: Grotevraag[];
   byId: Map<string, Structuur>;
   figById: Map<string, Figuur>;
 };
@@ -30,7 +31,7 @@ export function maakCtx(hs: Hoofdstuk[]): Ctx {
   const figuren = hs.flatMap((h) => h.figuren);
   return {
     hoofdstukken: hs, structuren, figuren,
-    functievragen: hs.flatMap((h) => h.functievragen), casussen: hs.flatMap((h) => h.casussen), volgordes: hs.flatMap((h) => h.volgordes),
+    functievragen: hs.flatMap((h) => h.functievragen), casussen: hs.flatMap((h) => h.casussen), volgordes: hs.flatMap((h) => h.volgordes), grotevragen: hs.flatMap((h) => h.grotevragen ?? []),
     byId: new Map(structuren.map((s) => [s.id, s])), figById: new Map(figuren.map((f) => [f.id, f])),
   };
 }
@@ -163,10 +164,14 @@ export function genereerKaarten(ctx: Ctx): KaartSpec[] {
       const [a, b] = [s.id, o.id].sort();
       const id = `verw:${a}|${b}`;
       if (a === s.id && !out.some((k) => k.id === id) && contrastProps(s, o).length) out.push({ id, type: "verwar", ...base(s), soort: "overig", structuurId: a, extra: b, fsrs: true });
+      const ia = s.eigenschappen.inhoud, ib = o.eigenschappen.inhoud, idd = `stel2:${a}|${b}`;
+      if (a === s.id && !out.some((k) => k.id === idd) && s.type !== "spier" && s.type !== "zenuw" && ia && ib && ia !== ib && ia.length <= 220 && ib.length <= 220 && ia.length >= 20 && ib.length >= 20 && !noemt(ia, o) && !noemt(ib, s))
+        out.push({ id: idd, type: "tweestellingen", ...base(s), soort: "overig", structuurId: a, extra: b, fsrs: false });
     }
   }
   for (const f of ctx.functievragen) out.push({ id: `func:${f.id}`, type: "functioneel", hoofdstuk: hoofdstukVanSpier(ctx, f.primair[0]), prof: ctx.byId.get(f.primair[0])?.prof ?? "Moke", structuurType: "spier", soort: "functie", ref: f.id, fsrs: true });
   for (const c of ctx.casussen) out.push({ id: `casus:${c.id}`, type: "casus", hoofdstuk: c.hoofdstuk ?? "H?", prof: profVanHoofdstuk(ctx, c.hoofdstuk), soort: "klinisch", ref: c.id, fsrs: true });
+  for (const g of ctx.grotevragen) out.push({ id: `gov:${g.id}`, type: "gov", hoofdstuk: g.hoofdstuk ?? "H?", prof: profVanHoofdstuk(ctx, g.hoofdstuk), soort: "overig", ref: g.id, fsrs: false });
   for (const v of ctx.volgordes) out.push({ id: `volg:${v.id}`, type: "volgorde", hoofdstuk: v.hoofdstuk ?? "H?", prof: profVanHoofdstuk(ctx, v.hoofdstuk), soort: "overig", ref: v.id, fsrs: true });
   return out;
 }
@@ -328,6 +333,24 @@ export function maakVraag(spec: KaartSpec, ctx: Ctx, opt: MaakOpties = {}): Vraa
       const delen = bespreekDelen(ctx, s); if (delen.length < 2) return null;
       return { ...kader, vorm: "bespreek", prompt: `Bespreek de ${s.naam}: ${delen.map((d) => d.label.toLowerCase()).join(", ")}.`, sub: s.nederlands ? `(${s.nederlands})` : undefined,
         checklist: delen, antwoordTekst: delen.map((d) => `${d.label}: ${d.tekst}`).join("  |  "), bron: s.bron, ...extras(s), verwarIds: s.verwar };
+    }
+    case "tweestellingen": {
+      const a = ctx.byId.get(spec.structuurId!), b = ctx.byId.get(spec.extra!); if (!a || !b) return null;
+      const ia = a.eigenschappen.inhoud, ib = b.eigenschappen.inhoud; if (!ia || !ib) return null;
+      // per stelling: juist (eigen kenmerk) of fout (kenmerk van het andere begrip)
+      const eerste = rng() < 0.5 ? a : b, tweede = eerste === a ? b : a;
+      const juist1 = rng() < 0.5, juist2 = rng() < 0.5;
+      const tekst = (x: Structuur, ander: Structuur, juist: boolean) => `${cap(x.naam)}: ${juist ? x.eigenschappen.inhoud : ander.eigenschappen.inhoud}`;
+      const t1 = tekst(eerste, tweede, juist1), t2 = tekst(tweede, eerste, juist2);
+      const opties = [{ id: "1", tekst: "Enkel stelling 1 is juist" }, { id: "2", tekst: "Enkel stelling 2 is juist" }, { id: "12", tekst: "Beide stellingen zijn juist" }, { id: "0", tekst: "Geen enkele stelling is juist" }];
+      const juistId = juist1 && juist2 ? "12" : juist1 ? "1" : juist2 ? "2" : "0";
+      return { ...kader, vorm: "mc", prompt: "Welke van de volgende stellingen is/zijn juist?", sub: `Stelling 1 — ${t1}
+Stelling 2 — ${t2}`, opties, juisteIds: [juistId], mcN: 4,
+        antwoordTekst: `${opties.find((o) => o.id === juistId)!.tekst}. Stelling 1 is ${juist1 ? "juist" : `fout (dat hoort bij ${tweede.naam})`}; stelling 2 is ${juist2 ? "juist" : `fout (dat hoort bij ${eerste.naam})`}.`, bron: a.bron, ...extras(a) };
+    }
+    case "gov": {
+      const g = ctx.grotevragen.find((x) => x.id === spec.ref); if (!g) return null;
+      return { ...kader, vorm: "bespreek", prompt: g.vraag, sub: "Grote open vraag: werk schematisch en geordend, teken eventueel mee.", checklist: g.onderdelen, antwoordTekst: g.onderdelen.map((d) => `${d.label}: ${d.tekst}`).join("  |  "), bron: g.bron };
     }
     case "stelling": {
       if (!s || s.type !== "spier") return null;

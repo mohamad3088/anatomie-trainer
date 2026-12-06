@@ -2,10 +2,13 @@ import { describe, it, expect } from "vitest";
 import { maakCtx, genereerKaarten, maakVraag, beoordeel, mulberry32, parseEtymologie, noemt, omgekeerdeTreffers, voorstelRating } from "./questions";
 import { hoofdstukkenVoorTest } from "./testdata";
 import { HoofdstukSchema, valideerRelaties } from "../content/schema";
+import { hoofdstukken as alleH } from "../content";
 import h8 from "../content/H8.json";
 
 const ctx = maakCtx(hoofdstukkenVoorTest());
 const specs = genereerKaarten(ctx);
+const ctxAlle = maakCtx(alleH);
+const specsAlle = genereerKaarten(ctxAlle);
 
 describe("inhoud", () => {
   it("valideert met Zod en heeft ≥ 80 structuren", () => {
@@ -94,6 +97,19 @@ describe("kaartgenerator", () => {
 
 describe("examenstijl-vragen (uit de oude examens)", () => {
   const rng = mulberry32(11);
+  it("gov: grote open vraag met checklist uit de onderdelen", () => {
+    const sp = specsAlle.find((x) => x.type === "gov")!;
+    expect(sp).toBeTruthy();
+    const v = maakVraag(sp, ctxAlle, { rng })!;
+    expect(v.vorm).toBe("bespreek"); expect(v.checklist!.length).toBeGreaterThanOrEqual(2);
+    expect(beoordeel(v, { soort: "checklist", gehaald: v.checklist!.map(() => true) }).punten).toBe(1);
+  });
+  it("tweestellingen: vier combinatie-opties, juiste combinatie klopt", () => {
+    const sp = specsAlle.find((x) => x.type === "tweestellingen")!;
+    expect(sp).toBeTruthy();
+    const v = maakVraag(sp, ctxAlle, { rng })!;
+    expect(v.opties!.length).toBe(4); expect(v.juisteIds!.length).toBe(1); expect(v.sub).toContain("Stelling 2");
+  });
   it("serie: genummerde structuren op een figuur, per item beoordeeld", () => {
     const sp = specs.find((x) => x.type === "serie")!;
     const v = maakVraag(sp, ctx, { rng })!;

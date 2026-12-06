@@ -64,6 +64,13 @@ export const LeerstukSchema = z.object({
 });
 export type Leerstuk = z.infer<typeof LeerstukSchema>;
 
+/** Grote open vraag ("Bespreek de anatomie van …"): modelantwoord als lijst onderdelen, samengesteld uit de eigen inhoud. */
+export const GrotevraagSchema = z.object({
+  id: z.string(), vraag: z.string(), bron: z.string(), hoofdstuk: z.string().optional(), structuurIds: z.array(z.string()).default([]),
+  onderdelen: z.array(z.object({ label: z.string(), tekst: z.string() })).min(2),
+});
+export type Grotevraag = z.infer<typeof GrotevraagSchema>;
+
 export const HoofdstukSchema = z.object({
   hoofdstuk: z.string(),
   titel: z.string(),
@@ -73,6 +80,7 @@ export const HoofdstukSchema = z.object({
   figuren: z.array(FiguurSchema).default([]),
   functievragen: z.array(FunctievraagSchema).default([]),
   casussen: z.array(CasusSchema).default([]),
+  grotevragen: z.array(GrotevraagSchema).default([]),
   volgordes: z.array(VolgordeSchema).default([]),
   leerstukken: z.array(LeerstukSchema).default([]),
 });

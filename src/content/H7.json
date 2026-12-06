@@ -886,5 +886,86 @@
       "hoofdstuk": "H7"
     }
   ],
-  "lesuren": 5
+  "lesuren": 5,
+  "grotevragen": [
+    {
+      "id": "gov-rectus-abdominis",
+      "hoofdstuk": "H7",
+      "vraag": "Bespreek de anatomie van de m. rectus abdominis, samen met zijn bezenuwing en functie, en bouw van de rectusschede.",
+      "bron": "samenvatting + oefenvragen/oude examens (Drive)",
+      "structuurIds": [
+        "begrip-linea-alba",
+        "m-rectus-abdominis",
+        "weefsel-rectusschede"
+      ],
+      "onderdelen": [
+        {
+          "label": "Origo en insertie",
+          "tekst": "m. rectus abdominis: origo: Crista pubica, tuberculum pubicum en symphysis pubis; insertie: Processus xiphoideus en ribkraakbenen 5–7"
+        },
+        {
+          "label": "Bezenuwing",
+          "tekst": "m. rectus abdominis: innervatie: nn. intercostales T7–T12"
+        },
+        {
+          "label": "Functie en bouw",
+          "tekst": "m. rectus abdominis: functie: Buigt de romp; buikpers. Vezels verticaal, onderbroken door 3 à 4 intersectiones tendineae (‘six-pack’); ligt in de rectusschede; erachter loopt de a. epigastrica inferior."
+        },
+        {
+          "label": "Rectusschede",
+          "tekst": "rectusschede: Boven de linea arcuata: voorblad = aponeurose externus + lamina anterior internus; achterblad = lamina posterior internus + aponeurose transversus. Onder de linea arcuata: alle aponeurosen lopen vóór de rectus; achter de spier ligt enkel nog de fascia transversalis (en het peritoneum)."
+        },
+        {
+          "label": "Linea alba",
+          "tekst": "linea alba: Middellijn waar de aponeurosen van de schuine buikspieren vervlechten, van processus xiphoideus tot pubis."
+        },
+        {
+          "label": "Klinisch",
+          "tekst": "rectusschede: klinisch: Klassieke examenvraag; verklaart waarom de onderbuik achteraan zwakker is."
+        }
+      ]
+    },
+    {
+      "id": "gov-lieskanaal",
+      "hoofdstuk": "H7",
+      "vraag": "Bespreek de anatomie van het lieskanaal en hoe een directe en een indirecte liesbreuk van elkaar verschillen.",
+      "bron": "samenvatting + oefenvragen/oude examens (Drive)",
+      "structuurIds": [
+        "begrip-directe-liesbreuk",
+        "begrip-falx-inguinalis",
+        "begrip-funiculus",
+        "begrip-indirecte-liesbreuk",
+        "begrip-inwendige-liesopening",
+        "begrip-trigonum-inguinale",
+        "begrip-uitwendige-liesopening",
+        "regio-canalis-inguinalis"
+      ],
+      "onderdelen": [
+        {
+          "label": "Ligging en verloop",
+          "tekst": "canalis inguinalis: Loopt van lateraal-craniaal naar mediaal-caudaal, net boven de mediale helft van het lig. inguinale, van de inwendige naar de uitwendige liesopening. Inhoud: man funiculus spermaticus, vrouw lig. teres uteri; bij beide de r. genitalis van de n. genitofemoralis en (deels) de n. ilioinguinalis. Ontstaat door de migratie van de gonaden voor de geboorte. Voorwand: externusaponeurose (lateraal versterkt door internusvezels); achterwand: fascia transversalis (mediaal versterkt door de falx inguinalis); dak: falx inguinalis; bodem: lig. inguinale."
+        },
+        {
+          "label": "Uitwendige en inwendige liesopening",
+          "tekst": "uitwendige liesopening: Driehoekige spleet tussen crus mediale en laterale van de externusaponeurose, deels bedekt door de fibrae intercrurales. — inwendige liesopening: Halverwege SIAS en symphyse, net boven het lig. inguinale; opening in de fascia transversalis; mediaal begrensd door de a. en v. epigastrica inferior, craniaal-lateraal door de onderrand van de transversus."
+        },
+        {
+          "label": "Dak en achterwand",
+          "tekst": "falx inguinalis: Samenkomst van de onderrand van internus en transversus; achterwand (mediaal) en dak van het lieskanaal."
+        },
+        {
+          "label": "Inhoud",
+          "tekst": "funiculus spermaticus: Inhoud van het lieskanaal bij de man; de lagen zijn voortzettingen van de buikwandlagen."
+        },
+        {
+          "label": "Indirecte liesbreuk",
+          "tekst": "indirecte liesbreuk: Volgt het lieskanaal: binnen via de inwendige opening (lateraal van de epigastrische vaten), soms via een opengebleven processus vaginalis, naar buiten via de uitwendige opening; kan tot in het scrotum of de schaamlippen zakken; frequent bij mannen en pasgeborenen (aangeboren)."
+        },
+        {
+          "label": "Directe liesbreuk",
+          "tekst": "directe liesbreuk: Mediaal van de epigastrische vaten, rechtstreeks door een verzwakte fascia transversalis (en falx) en direct door de uitwendige opening; frequent bij oudere mannen (verworven). — trigonum inguinale: Begrensd door de epigastrische vaten, de rand van de rectus en het lig. inguinale; hier ontstaat de directe liesbreuk."
+        }
+      ]
+    }
+  ]
 }
