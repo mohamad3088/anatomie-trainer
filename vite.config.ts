@@ -1,0 +1,25 @@
+import { defineConfig } from "vitest/config";
+import react from "@vitejs/plugin-react";
+import tailwindcss from "@tailwindcss/vite";
+import { VitePWA } from "vite-plugin-pwa";
+import { devApi } from "./scripts/devApi";
+
+export default defineConfig({
+  base: "./",
+  plugins: [
+    react(),
+    tailwindcss(),
+    devApi(),
+    VitePWA({
+      registerType: "autoUpdate",
+      includeAssets: ["icon.svg", "figs/*"],
+      workbox: { globPatterns: ["**/*.{js,css,html,svg,png,jpg,jpeg,json}"], maximumFileSizeToCacheInBytes: 8 * 1024 * 1024 },
+      manifest: {
+        name: "Anatomie Trainer", short_name: "Anatomie", lang: "nl", display: "standalone",
+        background_color: "#0f172a", theme_color: "#0f766e", start_url: "./", scope: "./",
+        icons: [{ src: "icon.svg", sizes: "any", type: "image/svg+xml", purpose: "any maskable" }],
+      },
+    }),
+  ],
+  test: { environment: "node", include: ["src/**/*.test.ts"], setupFiles: ["src/test-setup.ts"] },
+});

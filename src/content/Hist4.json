@@ -1,0 +1,485 @@
+{
+ "hoofdstuk": "Hist4",
+ "titel": "Epitheelweefsel",
+ "vak": "histologie",
+ "structuren": [
+  {
+   "id": "weefsel-epitheel",
+   "naam": "epitheel",
+   "type": "weefsel",
+   "hoofdstuk": "Hist4",
+   "prof": "Histologie",
+   "eigenschappen": {
+    "inhoud": "Bekleedt holten en lichaamsoppervlakken (uitwendig en inwendig); sterk samenhangende celvlakken; geïnnerveerd maar avasculair: voeding door diffusie uit het bindweefsel doorheen de basale membraan. Vier functies: bedekken en beschermen, opname, secretie, prikkels opnemen (neuroepitheel)."
+   },
+   "bron": "samenvatting Histologie H4 algemene kenmerken"
+  },
+  {
+   "id": "begrip-apicaal",
+   "naam": "apicaal domein",
+   "type": "begrip",
+   "hoofdstuk": "Hist4",
+   "prof": "Histologie",
+   "eigenschappen": {
+    "inhoud": "Domein van de epitheelcel naar het lumen of oppervlak."
+   },
+   "bron": "samenvatting Histologie H4 functies en morfologie",
+   "synoniemen": [
+    "adluminaal"
+   ],
+   "verwar": [
+    "begrip-basaal"
+   ]
+  },
+  {
+   "id": "begrip-basaal",
+   "naam": "basaal domein",
+   "type": "begrip",
+   "hoofdstuk": "Hist4",
+   "prof": "Histologie",
+   "eigenschappen": {
+    "inhoud": "Domein van de epitheelcel naar de basale membraan (met de zijkanten: basolateraal)."
+   },
+   "bron": "samenvatting Histologie H4 functies en morfologie",
+   "synoniemen": [
+    "abluminaal",
+    "basolateraal"
+   ],
+   "verwar": [
+    "begrip-apicaal"
+   ]
+  },
+  {
+   "id": "begrip-microvilli",
+   "naam": "microvilli",
+   "type": "begrip",
+   "hoofdstuk": "Hist4",
+   "prof": "Histologie",
+   "eigenschappen": {
+    "inhoud": "Vingervormige uitsteeksels van de apicale membraan (± 1 µm lang, Ø 0,1 µm) met een bundel actinefilamenten verankerd in de actinecortex (terminaal web); best ontwikkeld in dunne darm en niertubuli; samen de borstelzoom (staafjeszoom). De dunne darm vergroot zijn oppervlak in drie niveaus: mucosaplooien, villi, microvilli."
+   },
+   "bron": "samenvatting Histologie H4 functies en morfologie",
+   "verwar": [
+    "begrip-cilia"
+   ]
+  },
+  {
+   "id": "begrip-cilia",
+   "naam": "cilia",
+   "type": "begrip",
+   "hoofdstuk": "Hist4",
+   "prof": "Histologie",
+   "eigenschappen": {
+    "inhoud": "Bewegende, transporterende uitsteeksels met een axonema van microtubuli, verankerd in basale lichamen; die vormen samen de basale plaat (donker lijntje net onder de cilia)."
+   },
+   "bron": "samenvatting Histologie H4 functies en morfologie",
+   "synoniemen": [
+    "trilharen"
+   ],
+   "letOp": [
+    "Verwar de basale plaat (apicaal, de rij basale lichamen onder de cilia) niet met de basale membraan (basaal, tussen epitheel en bindweefsel)."
+   ],
+   "verwar": [
+    "begrip-microvilli",
+    "begrip-basale-plaat"
+   ]
+  },
+  {
+   "id": "begrip-basale-plaat",
+   "naam": "basale plaat",
+   "type": "begrip",
+   "hoofdstuk": "Hist4",
+   "prof": "Histologie",
+   "eigenschappen": {
+    "inhoud": "Donker lijntje net onder de cilia, gevormd door alle basale lichamen."
+   },
+   "bron": "samenvatting Histologie H4 functies en morfologie",
+   "verwar": [
+    "weefsel-basale-membraan",
+    "begrip-cilia"
+   ]
+  },
+  {
+   "id": "begrip-membraanplaques",
+   "naam": "membraanplaques",
+   "type": "begrip",
+   "hoofdstuk": "Hist4",
+   "prof": "Histologie",
+   "eigenschappen": {
+    "inhoud": "Rigide gebieden in de apicale membraan van het urotheel van de blaas: bij een lege blaas ingestulpt, bij een volle ontvouwd. Alleen in de blaas."
+   },
+   "bron": "samenvatting Histologie H4 functies en morfologie"
+  },
+  {
+   "id": "begrip-keratinisatie",
+   "naam": "keratinisatie",
+   "type": "begrip",
+   "hoofdstuk": "Hist4",
+   "prof": "Histologie",
+   "eigenschappen": {
+    "inhoud": "Oppervlakkige cellen raken propvol keratine en sterven af; de keratine blijft als hoornlaag achter."
+   },
+   "bron": "samenvatting Histologie H4 functies en morfologie",
+   "synoniemen": [
+    "verhoorning"
+   ]
+  },
+  {
+   "id": "begrip-goodpasture",
+   "naam": "syndroom van Goodpasture",
+   "type": "begrip",
+   "hoofdstuk": "Hist4",
+   "prof": "Histologie",
+   "eigenschappen": {
+    "inhoud": "Auto-immuunziekte met antistoffen tegen collageen IV (basale membraan): longbloedingen (hemoptoë), dyspneu; nieren: hematurie, nierfalen, eiwitverlies in de urine."
+   },
+   "bron": "samenvatting Histologie H4 functies en morfologie"
+  },
+  {
+   "id": "weefsel-eenlagig-plaveisel",
+   "naam": "eenlagig plaveiselepitheel",
+   "type": "weefsel",
+   "hoofdstuk": "Hist4",
+   "prof": "Histologie",
+   "eigenschappen": {
+    "inhoud": "Eén laag afgeplatte cellen met platte kernen. Endotheel (bloedvaten, hart, lymfevaten), mesotheel (pleura, peritoneum, pericard), alveoli, glomerulus. Opname, transport, secretie, glijden van vliezen."
+   },
+   "bron": "samenvatting Histologie H4 indeling",
+   "verwar": [
+    "weefsel-eenlagig-kubisch",
+    "weefsel-eenlagig-cilindrisch"
+   ]
+  },
+  {
+   "id": "weefsel-endotheel",
+   "naam": "endotheel",
+   "type": "weefsel",
+   "hoofdstuk": "Hist4",
+   "prof": "Histologie",
+   "eigenschappen": {
+    "inhoud": "Eenlagig plaveiselepitheel in bloedvaten, hart en lymfevaten."
+   },
+   "bron": "samenvatting Histologie H4 indeling",
+   "verwar": [
+    "weefsel-mesotheel"
+   ]
+  },
+  {
+   "id": "weefsel-mesotheel",
+   "naam": "mesotheel",
+   "type": "weefsel",
+   "hoofdstuk": "Hist4",
+   "prof": "Histologie",
+   "eigenschappen": {
+    "inhoud": "Eenlagig plaveiselepitheel in de pleura-, peritoneale en pericardholte."
+   },
+   "bron": "samenvatting Histologie H4 indeling",
+   "verwar": [
+    "weefsel-endotheel"
+   ]
+  },
+  {
+   "id": "weefsel-eenlagig-kubisch",
+   "naam": "eenlagig kubisch epitheel",
+   "type": "weefsel",
+   "hoofdstuk": "Hist4",
+   "prof": "Histologie",
+   "eigenschappen": {
+    "inhoud": "Kubusvormige cellen met ronde, centrale kern; afvoergangen van klieren en de schildklier. Bedekking, secretie."
+   },
+   "bron": "samenvatting Histologie H4 indeling",
+   "verwar": [
+    "weefsel-eenlagig-plaveisel",
+    "weefsel-eenlagig-cilindrisch"
+   ]
+  },
+  {
+   "id": "weefsel-eenlagig-cilindrisch",
+   "naam": "eenlagig cilindrisch epitheel",
+   "type": "weefsel",
+   "hoofdstuk": "Hist4",
+   "prof": "Histologie",
+   "eigenschappen": {
+    "inhoud": "Cellen 2 tot 5 keer zo hoog als breed met ovale basale kernen; darmkanaal en galblaas; met microvilli (dunne darm), cilia (eileider) en slijmbekercellen; kitlijsten (zonula occludens + adhaerens). Bescherming, absorptie, secretie."
+   },
+   "bron": "samenvatting Histologie H4 indeling",
+   "verwar": [
+    "weefsel-eenlagig-plaveisel",
+    "weefsel-eenlagig-kubisch"
+   ]
+  },
+  {
+   "id": "weefsel-pseudomeerlagig",
+   "naam": "pseudomeerlagig cilindrisch epitheel",
+   "type": "weefsel",
+   "hoofdstuk": "Hist4",
+   "prof": "Histologie",
+   "eigenschappen": {
+    "inhoud": "Alle cellen raken de basale membraan, maar kernen op verschillende hoogtes. Trilhaardragend met slijmbekercellen in trachea, bronchi en neusholte. Bescherming, secretie, partikels verwijderen."
+   },
+   "bron": "samenvatting Histologie H4 indeling",
+   "synoniemen": [
+    "respiratoir epitheel"
+   ],
+   "verwar": [
+    "weefsel-meerlagig-plaveisel-niet-verhoornd"
+   ]
+  },
+  {
+   "id": "weefsel-meerlagig-plaveisel-niet-verhoornd",
+   "naam": "meerlagig plaveiselepitheel niet-verhoornd",
+   "type": "weefsel",
+   "hoofdstuk": "Hist4",
+   "prof": "Histologie",
+   "eigenschappen": {
+    "inhoud": "Enkel de basale cellen zitten op de basale membraan; de bovenste laag is afgeplat, geen hoornlaag. Mond, slokdarm, vagina, anaal kanaal."
+   },
+   "bron": "samenvatting Histologie H4 indeling",
+   "verwar": [
+    "weefsel-meerlagig-plaveisel-verhoornd"
+   ]
+  },
+  {
+   "id": "weefsel-meerlagig-plaveisel-verhoornd",
+   "naam": "meerlagig plaveiselepitheel verhoornd",
+   "type": "weefsel",
+   "hoofdstuk": "Hist4",
+   "prof": "Histologie",
+   "eigenschappen": {
+    "inhoud": "Met een hoornlaag van dode, keratinegevulde cellen: de epidermis. Bescherming."
+   },
+   "bron": "samenvatting Histologie H4 indeling",
+   "synoniemen": [
+    "epidermis"
+   ],
+   "verwar": [
+    "weefsel-meerlagig-plaveisel-niet-verhoornd"
+   ]
+  },
+  {
+   "id": "weefsel-meerlagig-kubisch",
+   "naam": "meerlagig kubisch epitheel",
+   "type": "weefsel",
+   "hoofdstuk": "Hist4",
+   "prof": "Histologie",
+   "eigenschappen": {
+    "inhoud": "Zeldzaam: afvoergang van zweetklieren."
+   },
+   "bron": "samenvatting Histologie H4 indeling"
+  },
+  {
+   "id": "weefsel-meerlagig-cilindrisch",
+   "naam": "meerlagig cilindrisch epitheel",
+   "type": "weefsel",
+   "hoofdstuk": "Hist4",
+   "prof": "Histologie",
+   "eigenschappen": {
+    "inhoud": "Basaal kubisch, bovenaan cilindrisch; zeer zeldzaam: quasi alleen de oogconjunctiva."
+   },
+   "bron": "samenvatting Histologie H4 indeling"
+  },
+  {
+   "id": "weefsel-overgangsepitheel",
+   "naam": "overgangsepitheel",
+   "type": "weefsel",
+   "hoofdstuk": "Hist4",
+   "prof": "Histologie",
+   "eigenschappen": {
+    "inhoud": "In ureter en blaas: basale laag, peervormige cellen (bolle kant apicaal) en grote veelhoekige ‘parapluucellen’ (soms met twee kernen). De peervormige cellen schuiven over elkaar; het epitheel wordt dunner bij vulling. Samen met de membraanplaques tweede manier van oppervlaktevergroting."
+   },
+   "bron": "samenvatting Histologie H4 indeling",
+   "synoniemen": [
+    "transitioneel epitheel",
+    "urotheel"
+   ]
+  },
+  {
+   "id": "weefsel-slijmbekercel-epitheel",
+   "naam": "slijmbekercel",
+   "type": "weefsel",
+   "hoofdstuk": "Hist4",
+   "prof": "Histologie",
+   "eigenschappen": {
+    "inhoud": "Unicellulaire exocriene klier in darmkanaal en luchtwegen (zie H5)."
+   },
+   "bron": "samenvatting Histologie H4 indeling"
+  },
+  {
+   "id": "begrip-vuistregels",
+   "naam": "vuistregels epitheel",
+   "type": "begrip",
+   "hoofdstuk": "Hist4",
+   "prof": "Histologie",
+   "eigenschappen": {
+    "inhoud": "De kernvorm weerspiegelt de celvorm; bij meerlagige epithelen bepaalt de bovenste cellaag de naam. Kijk eerst naar het aantal lagen, dan naar de kernen in de bovenste laag en pas dan naar de extraatjes (cilia, microvilli, slijmbekercellen, hoornlaag)."
+   },
+   "bron": "samenvatting Histologie H4 indeling"
+  },
+  {
+   "id": "begrip-regeneratie",
+   "naam": "regeneratie van epitheel",
+   "type": "begrip",
+   "hoofdstuk": "Hist4",
+   "prof": "Histologie",
+   "eigenschappen": {
+    "inhoud": "Door deling van basale vervangcellen (stamcellen) die naar apicaal opschuiven. Darm 2–4 dagen, huid 6–8 weken, ademhalingswegen weinig."
+   },
+   "bron": "samenvatting Histologie H4 regeneratie"
+  },
+  {
+   "id": "begrip-metaplasie",
+   "naam": "metaplasie",
+   "type": "begrip",
+   "hoofdstuk": "Hist4",
+   "prof": "Histologie",
+   "eigenschappen": {
+    "inhoud": "Pathologische, reversibele vervanging van een epitheeltype door een ander normaal type door reprogrammatie van stamcellen. Roken of vitamine A-tekort: respiratoir epitheel wordt meerlagig plaveiselepitheel (geen cilia en slijmbekercellen). Reflux: plaveiselepitheel van de slokdarm wordt eenlagig cilindrisch = Barrett-slokdarm (opvolgen: tumorrisico)."
+   },
+   "bron": "samenvatting Histologie H4 regeneratie"
+  },
+  {
+   "id": "begrip-barrett",
+   "naam": "Barrett-slokdarm",
+   "type": "begrip",
+   "hoofdstuk": "Hist4",
+   "prof": "Histologie",
+   "eigenschappen": {
+    "inhoud": "Metaplasie van meerlagig plaveiselepitheel naar eenlagig cilindrisch epitheel door gastro-oesofageale reflux; niet zelf kwaadaardig, maar kan tumor geven."
+   },
+   "bron": "samenvatting Histologie H4 regeneratie"
+  },
+  {
+   "id": "begrip-carcinoom",
+   "naam": "carcinoom",
+   "type": "begrip",
+   "hoofdstuk": "Hist4",
+   "prof": "Histologie",
+   "eigenschappen": {
+    "inhoud": "Kwaadaardige tumor van epitheliale oorsprong; adenocarcinoom uit klierepitheel, spinocellulair (plaveiselcel)carcinoom uit plaveiselepitheel (keratine-‘parels’, p63 positief nucleair)."
+   },
+   "bron": "samenvatting Histologie H4 regeneratie"
+  }
+ ],
+ "figuren": [],
+ "functievragen": [],
+ "casussen": [
+  {
+   "id": "casus-hist4-01",
+   "tekst": "Een roker krijgt in zijn bronchi een meerlagig plaveiselepitheel.",
+   "vraag": "Hoe heet dit proces en is het kwaadaardig?",
+   "antwoord": "Metaplasie (respiratoir epitheel → meerlagig plaveisel, zonder cilia en slijmbekercellen); reversibel en niet zelf kwaadaardig.",
+   "bron": "samenvatting Histologie H4 regeneratie",
+   "hoofdstuk": "Hist4"
+  },
+  {
+   "id": "casus-hist4-02",
+   "tekst": "Een preparaat toont één laag hoge cellen met ovale, basale kernen, een borstelzoom en hier en daar een heldere ‘beker’.",
+   "vraag": "Welk epitheel en welk organ?",
+   "antwoord": "Eenlagig cilindrisch epitheel met microvilli en slijmbekercellen: dunne darm.",
+   "bron": "samenvatting Histologie H4 indeling",
+   "hoofdstuk": "Hist4"
+  },
+  {
+   "id": "casus-hist4-03",
+   "tekst": "Hoe past het blaasepitheel zich aan een volle blaas aan?",
+   "vraag": "Welke twee mechanismen?",
+   "antwoord": "Overgangsepitheel (peervormige cellen schuiven over elkaar, epitheel wordt dunner) en membraanplaques die zich ontvouwen.",
+   "bron": "samenvatting Histologie H4 indeling",
+   "hoofdstuk": "Hist4"
+  },
+  {
+   "id": "casus-hist4-04",
+   "tekst": "Een patiënt met antistoffen tegen collageen IV heeft longbloedingen en bloed in de urine.",
+   "vraag": "Welke aandoening?",
+   "antwoord": "Syndroom van Goodpasture (ziekte van de basale membraan).",
+   "bron": "samenvatting Histologie H4 functies",
+   "hoofdstuk": "Hist4"
+  },
+  {
+   "id": "casus-hist4-05",
+   "tekst": "Wat is het verschil tussen meerlagig en pseudomeerlagig epitheel en waar vind je het tweede?",
+   "vraag": "Beantwoord.",
+   "antwoord": "Bij pseudomeerlagig raken alle cellen de basale membraan (kernen op verschillende hoogtes): trachea, bronchi, neusholte. Bij meerlagig zitten enkel de basale cellen op de basale membraan.",
+   "bron": "samenvatting Histologie H4 indeling",
+   "hoofdstuk": "Hist4"
+  }
+ ],
+ "volgordes": [
+  {
+   "id": "volg-hist4-01",
+   "titel": "Oppervlaktevergroting dunne darm",
+   "vraag": "Zet van groot naar klein.",
+   "items": [
+    "Mucosaplooien",
+    "Darmvlokken (villi)",
+    "Microvilli"
+   ],
+   "bron": "samenvatting Histologie H4 functies",
+   "hoofdstuk": "Hist4"
+  }
+ ],
+ "leerstukken": [
+  {
+   "id": "ls-hist4-01",
+   "titel": "Algemene kenmerken en oppervlaktestructuren",
+   "tekst": "Epitheel is avasculair en polair (apicaal/basaal). Microvilli vergroten het oppervlak, cilia transporteren, membraanplaques en keratinisatie.",
+   "structuurIds": [
+    "weefsel-epitheel",
+    "begrip-apicaal",
+    "begrip-basaal",
+    "begrip-microvilli",
+    "begrip-cilia",
+    "begrip-basale-plaat",
+    "begrip-membraanplaques",
+    "begrip-keratinisatie",
+    "begrip-goodpasture"
+   ],
+   "bron": "samenvatting Histologie H4 functies",
+   "hoofdstuk": "Hist4"
+  },
+  {
+   "id": "ls-hist4-02",
+   "titel": "Eenlagige epithelen",
+   "tekst": "Plaveisel (endotheel, mesotheel), kubisch en cilindrisch; pseudomeerlagig cilindrisch in de luchtwegen.",
+   "structuurIds": [
+    "weefsel-eenlagig-plaveisel",
+    "weefsel-endotheel",
+    "weefsel-mesotheel",
+    "weefsel-eenlagig-kubisch",
+    "weefsel-eenlagig-cilindrisch",
+    "weefsel-pseudomeerlagig"
+   ],
+   "bron": "samenvatting Histologie H4 indeling",
+   "hoofdstuk": "Hist4"
+  },
+  {
+   "id": "ls-hist4-03",
+   "titel": "Meerlagige epithelen",
+   "tekst": "Meerlagig plaveisel (verhoornd/niet), kubisch, cilindrisch en overgangsepitheel.",
+   "structuurIds": [
+    "weefsel-meerlagig-plaveisel-niet-verhoornd",
+    "weefsel-meerlagig-plaveisel-verhoornd",
+    "weefsel-meerlagig-kubisch",
+    "weefsel-meerlagig-cilindrisch",
+    "weefsel-overgangsepitheel",
+    "begrip-vuistregels"
+   ],
+   "bron": "samenvatting Histologie H4 indeling",
+   "hoofdstuk": "Hist4"
+  },
+  {
+   "id": "ls-hist4-04",
+   "titel": "Regeneratie, metaplasie en tumoren",
+   "tekst": "Basale vervangcellen vernieuwen het epitheel. Metaplasie is reversibel; een carcinoom is een kwaadaardige epitheliale tumor.",
+   "structuurIds": [
+    "begrip-regeneratie",
+    "begrip-metaplasie",
+    "begrip-barrett",
+    "begrip-carcinoom"
+   ],
+   "bron": "samenvatting Histologie H4 regeneratie",
+   "hoofdstuk": "Hist4"
+  }
+ ],
+ "lesuren": 5
+}

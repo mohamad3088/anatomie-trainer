@@ -1,0 +1,1522 @@
+{
+  "hoofdstuk": "H3",
+  "titel": "Het bekken",
+  "vak": "anatomie",
+  "structuren": [
+    {
+      "id": "bot-coxae",
+      "naam": "os coxae",
+      "type": "bot",
+      "hoofdstuk": "H3",
+      "prof": "Moke",
+      "eigenschappen": {
+        "inhoud": "Ontstaat uit drie botten die tot de puberteit door kraakbeen (Y-vormige groeischijf) gescheiden zijn; ze raken elkaar in het acetabulum."
+      },
+      "bron": "samenvatting H3 3.1 Osteologie en syndesmologie",
+      "synoniemen": [
+        "heupbeen"
+      ],
+      "nederlands": "heupbeen: ilium + ischium + pubis",
+      "etymologie": "Lat. coxa = heup"
+    },
+    {
+      "id": "bot-ilium",
+      "naam": "os ilium",
+      "type": "bot",
+      "hoofdstuk": "H3",
+      "prof": "Moke",
+      "eigenschappen": {
+        "inhoud": "Deel van het os coxae met de ala ossis ilii, crista iliaca, spinae iliacae en fossa iliaca."
+      },
+      "bron": "samenvatting H3 3.1 Osteologie en syndesmologie",
+      "synoniemen": [
+        "darmbeen"
+      ],
+      "etymologie": "Lat. ilia = flanken",
+      "verwar": [
+        "bot-ischii",
+        "bot-pubis"
+      ]
+    },
+    {
+      "id": "bot-ischii",
+      "naam": "os ischii",
+      "type": "bot",
+      "hoofdstuk": "H3",
+      "prof": "Moke",
+      "eigenschappen": {
+        "inhoud": "Deel van het os coxae met spina ischiadica, incisurae ischiadicae, tuber ischiadicum en ramus ossis ischii."
+      },
+      "bron": "samenvatting H3 3.1 Osteologie en syndesmologie",
+      "synoniemen": [
+        "zitbeen"
+      ],
+      "etymologie": "Gr. ischion = heup",
+      "verwar": [
+        "bot-ilium",
+        "bot-pubis"
+      ]
+    },
+    {
+      "id": "bot-pubis",
+      "naam": "os pubis",
+      "type": "bot",
+      "hoofdstuk": "H3",
+      "prof": "Moke",
+      "eigenschappen": {
+        "inhoud": "Corpus met ramus superior en inferior, crista pubica, tuberculum pubicum en facies symphysialis."
+      },
+      "bron": "samenvatting H3 3.1 Osteologie en syndesmologie",
+      "synoniemen": [
+        "schaambeen"
+      ],
+      "etymologie": "Lat. pubes = volwassen, schaamhaar",
+      "verwar": [
+        "bot-ilium",
+        "bot-ischii"
+      ]
+    },
+    {
+      "id": "botdeel-acetabulum",
+      "naam": "acetabulum",
+      "type": "botonderdeel",
+      "hoofdstuk": "H3",
+      "prof": "Moke",
+      "eigenschappen": {
+        "inhoud": "Kom van het heupgewricht; maanvormig gewrichtsvlak (facies lunata) rond een ruwere bodem (fossa acetabuli); onderaan onderbroken door de incisura acetabuli."
+      },
+      "bron": "samenvatting H3 3.1 Osteologie en syndesmologie",
+      "etymologie": "Lat. acetabulum = azijnkommetje (Romeins)"
+    },
+    {
+      "id": "botdeel-facies-lunata",
+      "naam": "facies lunata",
+      "type": "botonderdeel",
+      "hoofdstuk": "H3",
+      "prof": "Moke",
+      "eigenschappen": {
+        "inhoud": "Maanvormig gewrichtsvlak van het acetabulum."
+      },
+      "bron": "samenvatting H3 3.1 Osteologie en syndesmologie",
+      "etymologie": "Lat. luna = maan",
+      "verwar": [
+        "botdeel-fossa-acetabuli"
+      ]
+    },
+    {
+      "id": "botdeel-fossa-acetabuli",
+      "naam": "fossa acetabuli",
+      "type": "botonderdeel",
+      "hoofdstuk": "H3",
+      "prof": "Moke",
+      "eigenschappen": {
+        "inhoud": "Ruwere bodem van het acetabulum, omgeven door de facies lunata."
+      },
+      "bron": "samenvatting H3 3.1 Osteologie en syndesmologie",
+      "verwar": [
+        "botdeel-facies-lunata"
+      ]
+    },
+    {
+      "id": "botdeel-incisura-acetabuli",
+      "naam": "incisura acetabuli",
+      "type": "botonderdeel",
+      "hoofdstuk": "H3",
+      "prof": "Moke",
+      "eigenschappen": {
+        "inhoud": "Onderbreking van de rand van het acetabulum onderaan."
+      },
+      "bron": "samenvatting H3 3.1 Osteologie en syndesmologie"
+    },
+    {
+      "id": "botdeel-foramen-obturatum",
+      "naam": "foramen obturatum",
+      "type": "botonderdeel",
+      "hoofdstuk": "H3",
+      "prof": "Moke",
+      "eigenschappen": {
+        "inhoud": "Groot gat onder het acetabulum, begrensd door pubis en ischium en afgesloten door de membrana obturatoria, op een kleine doorgang na: de canalis obturatorius."
+      },
+      "bron": "samenvatting H3 3.1 Osteologie en syndesmologie",
+      "etymologie": "Lat. obturare = afsluiten"
+    },
+    {
+      "id": "botdeel-canalis-obturatorius",
+      "naam": "canalis obturatorius",
+      "type": "botonderdeel",
+      "hoofdstuk": "H3",
+      "prof": "Moke",
+      "eigenschappen": {
+        "inhoud": "Kleine doorgang in de membrana obturatoria; afgeboord door de m. obturatorius internus; laat de n. obturatorius door."
+      },
+      "bron": "samenvatting H3 3.1 Osteologie en syndesmologie"
+    },
+    {
+      "id": "botdeel-ala-ilii",
+      "naam": "ala ossis ilii",
+      "type": "botonderdeel",
+      "hoofdstuk": "H3",
+      "prof": "Moke",
+      "eigenschappen": {
+        "inhoud": "Iliumvleugel; aan de buitenzijde de lineae gluteae."
+      },
+      "bron": "samenvatting H3 3.1 Osteologie en syndesmologie",
+      "synoniemen": [
+        "iliumvleugel"
+      ]
+    },
+    {
+      "id": "botdeel-linea-glutea-posterior",
+      "naam": "linea glutea posterior",
+      "type": "botonderdeel",
+      "hoofdstuk": "H3",
+      "prof": "Moke",
+      "eigenschappen": {
+        "inhoud": "Bilspierlijn op de buitenzijde van de iliumvleugel (naast anterior en inferior)."
+      },
+      "bron": "samenvatting H3 3.1 Osteologie en syndesmologie",
+      "etymologie": "Gr. gloutos = bil",
+      "verwar": [
+        "botdeel-linea-glutea-anterior"
+      ]
+    },
+    {
+      "id": "botdeel-linea-glutea-anterior",
+      "naam": "linea glutea anterior",
+      "type": "botonderdeel",
+      "hoofdstuk": "H3",
+      "prof": "Moke",
+      "eigenschappen": {
+        "inhoud": "Bilspierlijn op de buitenzijde van de iliumvleugel."
+      },
+      "bron": "samenvatting H3 3.1 Osteologie en syndesmologie",
+      "verwar": [
+        "botdeel-linea-glutea-posterior"
+      ]
+    },
+    {
+      "id": "botdeel-linea-glutea-inferior",
+      "naam": "linea glutea inferior",
+      "type": "botonderdeel",
+      "hoofdstuk": "H3",
+      "prof": "Moke",
+      "eigenschappen": {
+        "inhoud": "Onderste bilspierlijn op de buitenzijde van de iliumvleugel."
+      },
+      "bron": "samenvatting H3 3.1 Osteologie en syndesmologie"
+    },
+    {
+      "id": "botdeel-crista-iliaca",
+      "naam": "crista iliaca",
+      "type": "botonderdeel",
+      "hoofdstuk": "H3",
+      "prof": "Moke",
+      "eigenschappen": {
+        "inhoud": "S-vormige bovenrand van het ilium met een labium externum, een labium internum en daartussen de linea intermedia."
+      },
+      "bron": "samenvatting H3 3.1 Osteologie en syndesmologie",
+      "synoniemen": [
+        "bekkenkam"
+      ]
+    },
+    {
+      "id": "botdeel-sias",
+      "naam": "spina iliaca anterior superior",
+      "type": "botonderdeel",
+      "hoofdstuk": "H3",
+      "prof": "Moke",
+      "eigenschappen": {
+        "inhoud": "Vooraan eindpunt van de crista iliaca; afstand tussen beide SIAS man ± 20 cm, vrouw ± 2 cm meer."
+      },
+      "bron": "samenvatting H3 3.1 Osteologie en syndesmologie",
+      "synoniemen": [
+        "SIAS"
+      ],
+      "verwar": [
+        "botdeel-siai"
+      ]
+    },
+    {
+      "id": "botdeel-siai",
+      "naam": "spina iliaca anterior inferior",
+      "type": "botonderdeel",
+      "hoofdstuk": "H3",
+      "prof": "Moke",
+      "eigenschappen": {
+        "inhoud": "Onder de SIAS."
+      },
+      "bron": "samenvatting H3 3.1 Osteologie en syndesmologie",
+      "synoniemen": [
+        "SIAI"
+      ],
+      "verwar": [
+        "botdeel-sias"
+      ]
+    },
+    {
+      "id": "botdeel-sips",
+      "naam": "spina iliaca posterior superior",
+      "type": "botonderdeel",
+      "hoofdstuk": "H3",
+      "prof": "Moke",
+      "eigenschappen": {
+        "inhoud": "Achteraan eindpunt van de crista iliaca."
+      },
+      "bron": "samenvatting H3 3.1 Osteologie en syndesmologie",
+      "synoniemen": [
+        "SIPS"
+      ],
+      "verwar": [
+        "botdeel-sipi"
+      ]
+    },
+    {
+      "id": "botdeel-sipi",
+      "naam": "spina iliaca posterior inferior",
+      "type": "botonderdeel",
+      "hoofdstuk": "H3",
+      "prof": "Moke",
+      "eigenschappen": {
+        "inhoud": "Onder de SIPS."
+      },
+      "bron": "samenvatting H3 3.1 Osteologie en syndesmologie",
+      "synoniemen": [
+        "SIPI"
+      ],
+      "verwar": [
+        "botdeel-sips"
+      ]
+    },
+    {
+      "id": "botdeel-incisura-ischiadica-major",
+      "naam": "incisura ischiadica major",
+      "type": "botonderdeel",
+      "hoofdstuk": "H3",
+      "prof": "Moke",
+      "eigenschappen": {
+        "inhoud": "Insnijding onder de SIPI; wordt het foramen ischiadicum majus (boven het lig. sacrospinale)."
+      },
+      "bron": "samenvatting H3 3.1 Osteologie en syndesmologie",
+      "verwar": [
+        "botdeel-incisura-ischiadica-minor"
+      ]
+    },
+    {
+      "id": "botdeel-spina-ischiadica",
+      "naam": "spina ischiadica",
+      "type": "botonderdeel",
+      "hoofdstuk": "H3",
+      "prof": "Moke",
+      "eigenschappen": {
+        "inhoud": "Scherpe uitsteeksel tussen de incisura ischiadica major en minor; aanhechting van het lig. sacrospinale."
+      },
+      "bron": "samenvatting H3 3.1 Osteologie en syndesmologie"
+    },
+    {
+      "id": "botdeel-incisura-ischiadica-minor",
+      "naam": "incisura ischiadica minor",
+      "type": "botonderdeel",
+      "hoofdstuk": "H3",
+      "prof": "Moke",
+      "eigenschappen": {
+        "inhoud": "Insnijding onder de spina ischiadica; wordt het foramen ischiadicum minus (tussen beide ligamenten)."
+      },
+      "bron": "samenvatting H3 3.1 Osteologie en syndesmologie",
+      "verwar": [
+        "botdeel-incisura-ischiadica-major"
+      ]
+    },
+    {
+      "id": "botdeel-tuber-ischiadicum",
+      "naam": "tuber ischiadicum",
+      "type": "botonderdeel",
+      "hoofdstuk": "H3",
+      "prof": "Moke",
+      "eigenschappen": {
+        "inhoud": "Massieve zitknobbel; aanhechting van het lig. sacrotuberale; hier ontspringt de m. ischiocavernosus."
+      },
+      "bron": "samenvatting H3 3.1 Osteologie en syndesmologie",
+      "synoniemen": [
+        "zitknobbel"
+      ]
+    },
+    {
+      "id": "botdeel-fossa-iliaca",
+      "naam": "fossa iliaca",
+      "type": "botonderdeel",
+      "hoofdstuk": "H3",
+      "prof": "Moke",
+      "eigenschappen": {
+        "inhoud": "Holle binnenzijde van het ilium; aanhechting van de m. iliacus."
+      },
+      "bron": "samenvatting H3 3.1 Osteologie en syndesmologie"
+    },
+    {
+      "id": "botdeel-tuberositas-iliaca",
+      "naam": "tuberositas iliaca",
+      "type": "botonderdeel",
+      "hoofdstuk": "H3",
+      "prof": "Moke",
+      "eigenschappen": {
+        "inhoud": "Aan de binnenzijde dorsaal van de fossa iliaca."
+      },
+      "bron": "samenvatting H3 3.1 Osteologie en syndesmologie"
+    },
+    {
+      "id": "botdeel-facies-auricularis",
+      "naam": "facies auricularis",
+      "type": "botonderdeel",
+      "hoofdstuk": "H3",
+      "prof": "Moke",
+      "eigenschappen": {
+        "inhoud": "Oorvormig gewrichtsvlak voor het sacrum op de facies sacropelvina van het ilium."
+      },
+      "bron": "samenvatting H3 3.1 Osteologie en syndesmologie",
+      "etymologie": "Lat. auricula = oortje"
+    },
+    {
+      "id": "botdeel-linea-arcuata",
+      "naam": "linea arcuata",
+      "type": "botonderdeel",
+      "hoofdstuk": "H3",
+      "prof": "Moke",
+      "eigenschappen": {
+        "inhoud": "Loopt van de facies auricularis naar voren en gaat over in het pecten ossis pubis."
+      },
+      "bron": "samenvatting H3 3.1 Osteologie en syndesmologie",
+      "etymologie": "Lat. arcuatus = gebogen"
+    },
+    {
+      "id": "botdeel-pecten",
+      "naam": "pecten ossis pubis",
+      "type": "botonderdeel",
+      "hoofdstuk": "H3",
+      "prof": "Moke",
+      "eigenschappen": {
+        "inhoud": "Scherpe kam van het schaambeen, voortzetting van de linea arcuata."
+      },
+      "bron": "samenvatting H3 3.1 Osteologie en syndesmologie",
+      "etymologie": "Lat. pecten = kam"
+    },
+    {
+      "id": "botdeel-crista-pubica",
+      "naam": "crista pubica",
+      "type": "botonderdeel",
+      "hoofdstuk": "H3",
+      "prof": "Moke",
+      "eigenschappen": {
+        "inhoud": "Kam van het os pubis."
+      },
+      "bron": "samenvatting H3 3.1 Osteologie en syndesmologie"
+    },
+    {
+      "id": "botdeel-tuberculum-pubicum",
+      "naam": "tuberculum pubicum",
+      "type": "botonderdeel",
+      "hoofdstuk": "H3",
+      "prof": "Moke",
+      "eigenschappen": {
+        "inhoud": "Vooraan op het os pubis."
+      },
+      "bron": "samenvatting H3 3.1 Osteologie en syndesmologie"
+    },
+    {
+      "id": "botdeel-facies-symphysialis",
+      "naam": "facies symphysialis",
+      "type": "botonderdeel",
+      "hoofdstuk": "H3",
+      "prof": "Moke",
+      "eigenschappen": {
+        "inhoud": "Mediaal op het os pubis, het contactvlak in de symphysis pubica."
+      },
+      "bron": "samenvatting H3 3.1 Osteologie en syndesmologie"
+    },
+    {
+      "id": "gewricht-symphysis-pubica",
+      "naam": "symphysis pubica",
+      "type": "gewricht",
+      "hoofdstuk": "H3",
+      "prof": "Moke",
+      "eigenschappen": {
+        "inhoud": "Kraakbeenverbinding aan de voorkant tussen de twee schaambeentakken."
+      },
+      "bron": "samenvatting H3 3.1 Osteologie en syndesmologie",
+      "etymologie": "Gr. symphysis = samengroeiing"
+    },
+    {
+      "id": "gewricht-sacroiliaca",
+      "naam": "articulatio sacroiliaca",
+      "type": "gewricht",
+      "hoofdstuk": "H3",
+      "prof": "Moke",
+      "eigenschappen": {
+        "inhoud": "Dorsaal klemmen de heupbeenderen het sacrum in via de sacro-iliacale gewrichten; weinig beweeglijk, stevigheid door ligamenten."
+      },
+      "bron": "samenvatting H3 3.1 Osteologie en syndesmologie",
+      "synoniemen": [
+        "sacro-iliacaal gewricht"
+      ]
+    },
+    {
+      "id": "begrip-bekkenring",
+      "naam": "bekkenring",
+      "type": "begrip",
+      "hoofdstuk": "H3",
+      "prof": "Moke",
+      "eigenschappen": {
+        "inhoud": "Twee ossa coxae + os sacrum + os coccygis: gesloten osteo-articulaire ring met vijf functies: axiaal skelet steunen, ingewanden steunen en beschermen, kantelen en draaien (gang), aanhechting voor spieren, bij de vrouw benige steun van het geboortekanaal."
+      },
+      "bron": "samenvatting H3 3.1 Osteologie en syndesmologie"
+    },
+    {
+      "id": "begrip-subpubische-hoek",
+      "naam": "subpubische hoek",
+      "type": "begrip",
+      "hoofdstuk": "H3",
+      "prof": "Moke",
+      "eigenschappen": {
+        "inhoud": "Hoek onder de symfyse: man ± 50–60° (tussen wijs- en middelvinger), vrouw 80–85° (tussen duim en wijsvinger)."
+      },
+      "bron": "samenvatting H3 3.1 Osteologie en syndesmologie",
+      "ezelsbruggetje": "Vrouw: duim–wijsvinger (L, ruim); man: wijs–middelvinger (V, smal)."
+    },
+    {
+      "id": "begrip-grote-bekken",
+      "naam": "grote bekken",
+      "type": "begrip",
+      "hoofdstuk": "H3",
+      "prof": "Moke",
+      "eigenschappen": {
+        "inhoud": "Deel tussen de bekkenvleugels."
+      },
+      "bron": "samenvatting H3 3.1 Osteologie en syndesmologie",
+      "verwar": [
+        "begrip-kleine-bekken"
+      ]
+    },
+    {
+      "id": "begrip-kleine-bekken",
+      "naam": "kleine bekken",
+      "type": "begrip",
+      "hoofdstuk": "H3",
+      "prof": "Moke",
+      "eigenschappen": {
+        "inhoud": "Holte onder het grote bekken met blaas, rectum en (vrouw) baarmoeder en vagina of (man) prostaat; de bekkenbodem vormt de bodem."
+      },
+      "bron": "samenvatting H3 3.1 Osteologie en syndesmologie",
+      "verwar": [
+        "begrip-grote-bekken"
+      ]
+    },
+    {
+      "id": "begrip-regio-perinealis",
+      "naam": "regio perinealis",
+      "type": "begrip",
+      "hoofdstuk": "H3",
+      "prof": "Moke",
+      "eigenschappen": {
+        "inhoud": "Begrensd door de symphysis pubica vooraan, tubera ischiadica en ligg. sacrotuberalia opzij, sacrum en coccyx achteraan."
+      },
+      "bron": "samenvatting H3 3.1 Osteologie en syndesmologie",
+      "synoniemen": [
+        "bekkenuitgang"
+      ]
+    },
+    {
+      "id": "lig-iliolumbale",
+      "naam": "lig. iliolumbale",
+      "type": "ligament",
+      "hoofdstuk": "H3",
+      "prof": "Moke",
+      "eigenschappen": {
+        "origo": "Processus transversus van L5",
+        "insertie": "Crista iliaca",
+        "functie": [
+          "Verbindt L5 met het ilium; anatomisch verbonden met de lamina superficialis van de fascia thoracolumbalis."
+        ]
+      },
+      "bron": "samenvatting H3 3.1 Osteologie en syndesmologie",
+      "verwar": [
+        "lig-lumbosacrale"
+      ]
+    },
+    {
+      "id": "lig-lumbosacrale",
+      "naam": "lig. lumbosacrale",
+      "type": "ligament",
+      "hoofdstuk": "H3",
+      "prof": "Moke",
+      "eigenschappen": {
+        "origo": "Processus transversus van L5",
+        "insertie": "Sacrum",
+        "functie": [
+          "Verbindt L5 met het sacrum."
+        ]
+      },
+      "bron": "samenvatting H3 3.1 Osteologie en syndesmologie",
+      "verwar": [
+        "lig-iliolumbale"
+      ]
+    },
+    {
+      "id": "lig-sacroiliaca-anteriora",
+      "naam": "ligg. sacroiliaca anteriora",
+      "type": "ligament",
+      "hoofdstuk": "H3",
+      "prof": "Moke",
+      "eigenschappen": {
+        "functie": [
+          "Ventraal tussen sacrum en ilium; versterken het sacro-iliacale gewricht."
+        ]
+      },
+      "bron": "samenvatting H3 3.1 Osteologie en syndesmologie",
+      "verwar": [
+        "lig-sacroiliaca-posteriora"
+      ]
+    },
+    {
+      "id": "lig-sacroiliaca-posteriora",
+      "naam": "ligg. sacroiliaca posteriora",
+      "type": "ligament",
+      "hoofdstuk": "H3",
+      "prof": "Moke",
+      "eigenschappen": {
+        "functie": [
+          "Dorsaal; versterken het sacro-iliacale gewricht (samen met de diepe ligg. sacroiliaca interossea)."
+        ]
+      },
+      "bron": "samenvatting H3 3.1 Osteologie en syndesmologie",
+      "verwar": [
+        "lig-sacroiliaca-anteriora"
+      ]
+    },
+    {
+      "id": "lig-sacroiliaca-interossea",
+      "naam": "ligg. sacroiliaca interossea",
+      "type": "ligament",
+      "hoofdstuk": "H3",
+      "prof": "Moke",
+      "eigenschappen": {
+        "functie": [
+          "Diepe ligamenten die het sacro-iliacale gewricht dorsaal versterken."
+        ]
+      },
+      "bron": "samenvatting H3 3.1 Osteologie en syndesmologie"
+    },
+    {
+      "id": "lig-sacrotuberale",
+      "naam": "lig. sacrotuberale",
+      "type": "ligament",
+      "hoofdstuk": "H3",
+      "prof": "Moke",
+      "eigenschappen": {
+        "origo": "Sacrum",
+        "insertie": "Tuber ischiadicum",
+        "functie": [
+          "Begrenst met het lig. sacrospinale de foramina ischiadica."
+        ]
+      },
+      "bron": "samenvatting H3 3.1 Osteologie en syndesmologie",
+      "verwar": [
+        "lig-sacrospinale"
+      ]
+    },
+    {
+      "id": "lig-sacrospinale",
+      "naam": "lig. sacrospinale",
+      "type": "ligament",
+      "hoofdstuk": "H3",
+      "prof": "Moke",
+      "eigenschappen": {
+        "origo": "Sacrum",
+        "insertie": "Spina ischiadica",
+        "functie": [
+          "Maakt van de incisura ischiadica major het foramen ischiadicum majus (boven het ligament) en de minor het foramen ischiadicum minus."
+        ]
+      },
+      "bron": "samenvatting H3 3.1 Osteologie en syndesmologie",
+      "verwar": [
+        "lig-sacrotuberale"
+      ]
+    },
+    {
+      "id": "botdeel-foramen-ischiadicum-majus",
+      "naam": "foramen ischiadicum majus",
+      "type": "botonderdeel",
+      "hoofdstuk": "H3",
+      "prof": "Moke",
+      "eigenschappen": {
+        "inhoud": "Boven het lig. sacrospinale; de m. piriformis verdeelt het in tweeën. Suprapiriform: n. gluteus superior en vaten; infrapiriform: n. gluteus inferior, n. cutaneus femoris posterior, zenuw naar de m. quadratus femoris, n. ischiadicus."
+      },
+      "bron": "samenvatting H3 3.1 Osteologie en syndesmologie",
+      "verwar": [
+        "botdeel-foramen-ischiadicum-minus"
+      ]
+    },
+    {
+      "id": "botdeel-foramen-ischiadicum-minus",
+      "naam": "foramen ischiadicum minus",
+      "type": "botonderdeel",
+      "hoofdstuk": "H3",
+      "prof": "Moke",
+      "eigenschappen": {
+        "inhoud": "Tussen beide ligamenten; doorgang voor de n. pudendus met vaten (en de pees van de m. obturatorius internus)."
+      },
+      "bron": "samenvatting H3 3.1 Osteologie en syndesmologie",
+      "letOp": [
+        "Strikt anatomisch verlaat de n. pudendus het bekken eerst onder de piriformis via het foramen ischiadicum majus, draait rond de spina ischiadica en gaat dan via het foramen ischiadicum minus naar het perineum. De dia en kennisclip tonen enkel dat laatste stuk (aanvulling)."
+      ],
+      "verwar": [
+        "botdeel-foramen-ischiadicum-majus"
+      ]
+    },
+    {
+      "id": "begrip-perineum",
+      "naam": "perineum",
+      "type": "begrip",
+      "hoofdstuk": "H3",
+      "prof": "Moke",
+      "eigenschappen": {
+        "inhoud": "Streek rond de anus en de geslachtsdelen; centraal het centrum tendineum perinei."
+      },
+      "bron": "samenvatting H3 3.2 De bekkenbodem",
+      "etymologie": "Gr. perinaion = streek rond de anus en geslachtsdelen"
+    },
+    {
+      "id": "begrip-centrum-tendineum",
+      "naam": "centrum tendineum perinei",
+      "type": "begrip",
+      "hoofdstuk": "H3",
+      "prof": "Moke",
+      "eigenschappen": {
+        "inhoud": "Centrale peesknoop van het perineum waar veel spieren samenkomen."
+      },
+      "bron": "samenvatting H3 3.2 De bekkenbodem"
+    },
+    {
+      "id": "begrip-diaphragma-pelvis",
+      "naam": "diaphragma pelvis",
+      "type": "begrip",
+      "hoofdstuk": "H3",
+      "prof": "Moke",
+      "eigenschappen": {
+        "inhoud": "Diepe laag van de bekkenbodem: m. levator ani en m. coccygeus, bekleed met de fascia pelvis visceralis en parietalis."
+      },
+      "bron": "samenvatting H3 3.2 De bekkenbodem",
+      "letOp": [
+        "Verwar het diaphragma pelvis niet met het eigenlijke diaphragma, de ademhalingsspier tussen thorax en abdomen."
+      ]
+    },
+    {
+      "id": "begrip-hiatus-urogenitalis",
+      "naam": "hiatus urogenitalis",
+      "type": "begrip",
+      "hoofdstuk": "H3",
+      "prof": "Moke",
+      "eigenschappen": {
+        "inhoud": "Doorgang voor urethra en (vrouw) vagina in de middelste laag; de m. transversus perinei profundus waaiert eromheen uit."
+      },
+      "bron": "samenvatting H3 3.2 De bekkenbodem"
+    },
+    {
+      "id": "begrip-anorectale-hoek",
+      "naam": "anorectale hoek",
+      "type": "begrip",
+      "hoofdstuk": "H3",
+      "prof": "Moke",
+      "eigenschappen": {
+        "inhoud": "Hoek tussen anus en rectum door de lus van de m. puborectalis; nodig voor fecale continentie. Staand ± 120°; bij zitten of hurken 160–170° (rectum wordt rechte buis)."
+      },
+      "bron": "samenvatting H3 3.2 De bekkenbodem"
+    },
+    {
+      "id": "m-sphincter-ani-externus",
+      "naam": "m. sphincter ani externus",
+      "type": "spier",
+      "hoofdstuk": "H3",
+      "prof": "Moke",
+      "eigenschappen": {
+        "innervatie": "nn. rectales inferiores (n. pudendus)",
+        "functie": [
+          "Omgeeft het anale kanaal; willekeurige (dwarsgestreepte) sluitspier die defecatie uitstelt."
+        ],
+        "klinisch": [
+          "Valt uit bij een cauda-equinasyndroom: fecale incontinentie."
+        ]
+      },
+      "bron": "samenvatting H3 3.2 De bekkenbodem",
+      "etymologie": "Gr. sphingein = dichtsnoeren",
+      "verwar": [
+        "m-sphincter-ani-internus"
+      ]
+    },
+    {
+      "id": "m-sphincter-ani-internus",
+      "naam": "m. sphincter ani internus",
+      "type": "spier",
+      "hoofdstuk": "H3",
+      "prof": "Moke",
+      "eigenschappen": {
+        "functie": [
+          "Gladde spier onder controle van het autonome zenuwstelsel; werkt synergistisch met de externe sluitspier; niet bewust aan te sturen."
+        ]
+      },
+      "bron": "samenvatting H3 3.2 De bekkenbodem",
+      "verwar": [
+        "m-sphincter-ani-externus"
+      ]
+    },
+    {
+      "id": "m-bulbospongiosus",
+      "naam": "m. bulbospongiosus",
+      "type": "spier",
+      "hoofdstuk": "H3",
+      "prof": "Moke",
+      "eigenschappen": {
+        "origo": "Centrum tendineum perinei",
+        "insertie": "Man: corpora cavernosa en corpus spongiosum; vrouw: circulair rond de vagina naar de clitoris",
+        "innervatie": "nn. perineales (n. pudendus)",
+        "functie": [
+          "Man: helpt erectie ontstaan, ritmische contractie bij ejaculatie, perst sperma of urine uit de urethra. Vrouw: vernauwt de vaginale opening, ritmisch bij het orgasme."
+        ]
+      },
+      "bron": "samenvatting H3 3.2 De bekkenbodem",
+      "etymologie": "bulbus = bol; spongiosus = sponsachtig",
+      "letOp": [
+        "Op dia 18 van de bekkenbodemdia's staat de titel ‘M. bulbospongiosus: bij de vrouw’ boven de tekst over de m. ischiocavernosus. De inhoud gaat over de ischiocavernosus (dia)."
+      ],
+      "verwar": [
+        "m-ischiocavernosus"
+      ]
+    },
+    {
+      "id": "m-ischiocavernosus",
+      "naam": "m. ischiocavernosus",
+      "type": "spier",
+      "hoofdstuk": "H3",
+      "prof": "Moke",
+      "eigenschappen": {
+        "origo": "Binnenzijde van het tuber ischiadicum en de ramus ossis ischii",
+        "insertie": "Man: crura van de zwellichamen; vrouw: dorsale zijde van de clitoris",
+        "innervatie": "nn. perineales (n. pudendus)",
+        "functie": [
+          "Houdt de erectie in stand door de bloedafvoer uit de zwellichamen te belemmeren."
+        ]
+      },
+      "bron": "samenvatting H3 3.2 De bekkenbodem",
+      "etymologie": "ischium + caverna = holte",
+      "ezelsbruggetje": "Bulbospongiosus helpt de erectie ontstaan, ischiocavernosus houdt ze vast.",
+      "verwar": [
+        "m-bulbospongiosus"
+      ]
+    },
+    {
+      "id": "m-transversus-perinei-superficialis",
+      "naam": "m. transversus perinei superficialis",
+      "type": "spier",
+      "hoofdstuk": "H3",
+      "prof": "Moke",
+      "eigenschappen": {
+        "origo": "Tuber ischiadicum",
+        "insertie": "Centrum tendineum perinei",
+        "innervatie": "nn. perineales (n. pudendus)",
+        "functie": [
+          "Ondersteunt het centrum tendineum en zo de organen erboven."
+        ]
+      },
+      "bron": "samenvatting H3 3.2 De bekkenbodem",
+      "verwar": [
+        "m-transversus-perinei-profundus"
+      ]
+    },
+    {
+      "id": "m-transversus-perinei-profundus",
+      "naam": "m. transversus perinei profundus",
+      "type": "spier",
+      "hoofdstuk": "H3",
+      "prof": "Moke",
+      "eigenschappen": {
+        "origo": "Ramus ossis ischii en ramus inferior ossis pubis",
+        "insertie": "Waaiert uit rond de hiatus urogenitalis",
+        "innervatie": "n. dorsalis penis/clitoridis (n. pudendus)",
+        "functie": [
+          "Ondersteunt het perineum en de organen erboven."
+        ]
+      },
+      "bron": "samenvatting H3 3.2 De bekkenbodem",
+      "verwar": [
+        "m-transversus-perinei-superficialis"
+      ]
+    },
+    {
+      "id": "m-sphincter-urethrae-externus",
+      "naam": "m. sphincter urethrae externus",
+      "type": "spier",
+      "hoofdstuk": "H3",
+      "prof": "Moke",
+      "eigenschappen": {
+        "origo": "Versmolten deels met de m. transversus perinei profundus",
+        "innervatie": "n. dorsalis penis/clitoridis (n. pudendus)",
+        "functie": [
+          "Fixeert de urethra in het perineum en sluit ze willekeurig af (urine ophouden)."
+        ]
+      },
+      "bron": "samenvatting H3 3.2 De bekkenbodem",
+      "letOp": [
+        "De urethra (plasbuis) verbindt blaas en buitenwereld; de ureter verbindt nier en blaas (les)."
+      ]
+    },
+    {
+      "id": "m-levator-ani",
+      "naam": "m. levator ani",
+      "type": "spier",
+      "hoofdstuk": "H3",
+      "prof": "Moke",
+      "eigenschappen": {
+        "innervatie": "plexus sacralis (S3–S5); r. musculi levatoris ani (n. pudendus)",
+        "functie": [
+          "Draagt de bekkenorganen; bestaat uit m. puborectalis, m. pubococcygeus en m. iliococcygeus."
+        ]
+      },
+      "bron": "samenvatting H3 3.2 De bekkenbodem",
+      "etymologie": "‘heffer van de anus’"
+    },
+    {
+      "id": "m-puborectalis",
+      "naam": "m. puborectalis",
+      "type": "spier",
+      "hoofdstuk": "H3",
+      "prof": "Moke",
+      "eigenschappen": {
+        "origo": "Os pubis",
+        "insertie": "Man: zijwand van de prostaat (m. levator prostatae); vrouw: zijwand van de vagina (m. pubovaginalis); middelste vezels naar het centrum tendineum; achterste vormen een lus rond de dorsale zijde van het rectum",
+        "innervatie": "plexus sacralis (S3–S5)",
+        "functie": [
+          "De lus trekt de darm in de anorectale hoek, nodig voor fecale continentie."
+        ]
+      },
+      "bron": "samenvatting H3 3.2 De bekkenbodem",
+      "verwar": [
+        "m-pubococcygeus",
+        "m-iliococcygeus"
+      ]
+    },
+    {
+      "id": "m-pubococcygeus",
+      "naam": "m. pubococcygeus",
+      "type": "spier",
+      "hoofdstuk": "H3",
+      "prof": "Moke",
+      "eigenschappen": {
+        "origo": "Os pubis",
+        "insertie": "Lig. anococcygeum en coccyx",
+        "innervatie": "plexus sacralis (S3–S5)",
+        "functie": [
+          "Licht de coccyx op en vormt de aarsgroeve (crena ani)."
+        ]
+      },
+      "bron": "samenvatting H3 3.2 De bekkenbodem",
+      "verwar": [
+        "m-puborectalis",
+        "m-iliococcygeus"
+      ]
+    },
+    {
+      "id": "m-iliococcygeus",
+      "naam": "m. iliococcygeus",
+      "type": "spier",
+      "hoofdstuk": "H3",
+      "prof": "Moke",
+      "eigenschappen": {
+        "origo": "Spina ischiadica",
+        "insertie": "Lig. anococcygeum en coccyx",
+        "innervatie": "plexus sacralis (S3–S5)",
+        "functie": [
+          "Ondersteunt de bekkenbodem."
+        ]
+      },
+      "bron": "samenvatting H3 3.2 De bekkenbodem",
+      "verwar": [
+        "m-puborectalis",
+        "m-pubococcygeus",
+        "m-coccygeus"
+      ]
+    },
+    {
+      "id": "m-coccygeus",
+      "naam": "m. coccygeus",
+      "type": "spier",
+      "hoofdstuk": "H3",
+      "prof": "Moke",
+      "eigenschappen": {
+        "origo": "Spina ischiadica",
+        "insertie": "Laterale rand van de coccyx",
+        "innervatie": "plexus sacralis (S3–S5) en n. coccygeus",
+        "functie": [
+          "Deel van het diaphragma pelvis."
+        ]
+      },
+      "bron": "samenvatting H3 3.2 De bekkenbodem",
+      "letOp": [
+        "In de kennisclip wordt de m. coccygeus op een dia ‘iliococcygeus’ genoemd. Prof. Moke corrigeerde: het gaat om de m. coccygeus (les)."
+      ],
+      "verwar": [
+        "m-iliococcygeus"
+      ]
+    },
+    {
+      "id": "begrip-plexus-sacralis",
+      "naam": "plexus sacralis",
+      "type": "begrip",
+      "hoofdstuk": "H3",
+      "prof": "Moke",
+      "eigenschappen": {
+        "inhoud": "Rami ventrales L4–S3; ligt in het kleine bekken ventraal van de m. piriformis (piriformissyndroom bij een overactieve of verdikte piriformis). De truncus lumbosacralis (L4–L5) ligt net voor het sacrum en kan bij een sacrumfractuur of slecht geplaatste schroef gekneld raken."
+      },
+      "bron": "samenvatting H3 3.3 Het zenuwstelsel van het bekken",
+      "verwar": [
+        "begrip-plexus-coccygeus"
+      ]
+    },
+    {
+      "id": "begrip-plexus-coccygeus",
+      "naam": "plexus coccygeus",
+      "type": "begrip",
+      "hoofdstuk": "H3",
+      "prof": "Moke",
+      "eigenschappen": {
+        "inhoud": "Rami ventrales S4–Co1: motorisch de m. coccygeus, sensorisch de huid tussen de anus en de punt van de coccyx (n. anococcygeus)."
+      },
+      "bron": "samenvatting H3 3.3 Het zenuwstelsel van het bekken",
+      "verwar": [
+        "begrip-plexus-sacralis"
+      ]
+    },
+    {
+      "id": "nerv-gluteus-superior",
+      "naam": "n. gluteus superior",
+      "type": "zenuw",
+      "hoofdstuk": "H3",
+      "prof": "Moke",
+      "eigenschappen": {
+        "inhoud": "Verlaat het bekken boven de piriformis: m. gluteus medius, m. gluteus minimus en m. tensor fasciae latae (heupabductoren).",
+        "segmenten": "L4–S1",
+        "klinisch": [
+          "Verlamming: syndroom/teken van Trendelenburg; bij steunen op het aangetaste been zakt de andere kant van het bekken. Rechts zwak = links zakt. Oorzaken: bekkenfractuur, L5-wortelcompressie bij hernia L4–L5, spier- of peesscheur, zwakte door zittend leven. Telkens een examenvraag."
+        ]
+      },
+      "bron": "samenvatting H3 3.3 Het zenuwstelsel van het bekken",
+      "verwar": [
+        "nerv-gluteus-inferior"
+      ]
+    },
+    {
+      "id": "nerv-gluteus-inferior",
+      "naam": "n. gluteus inferior",
+      "type": "zenuw",
+      "hoofdstuk": "H3",
+      "prof": "Moke",
+      "eigenschappen": {
+        "inhoud": "Verlaat het bekken onder de piriformis: m. gluteus maximus.",
+        "segmenten": "L4–S2",
+        "klinisch": [
+          "Verlamming beperkt de heupextensie: opstaan uit een stoel en trappen opgaan worden moeilijk."
+        ]
+      },
+      "bron": "samenvatting H3 3.3 Het zenuwstelsel van het bekken",
+      "verwar": [
+        "nerv-gluteus-superior"
+      ]
+    },
+    {
+      "id": "nerv-cutaneus-femoris-posterior",
+      "naam": "n. cutaneus femoris posterior",
+      "type": "zenuw",
+      "hoofdstuk": "H3",
+      "prof": "Moke",
+      "eigenschappen": {
+        "inhoud": "Zuiver sensorisch: via nn. clunium inferiores de huid van de onderste bil, via rr. perineales de perineumhuid, en de achterzijde van de dij tot de knieholte.",
+        "segmenten": "S1–S3"
+      },
+      "bron": "samenvatting H3 3.3 Het zenuwstelsel van het bekken"
+    },
+    {
+      "id": "nerv-ischiadicus",
+      "naam": "n. ischiadicus",
+      "type": "zenuw",
+      "hoofdstuk": "H3",
+      "prof": "Moke",
+      "eigenschappen": {
+        "inhoud": "Dikste zenuw van het lichaam; splitst net boven de knieholte in de n. peroneus (fibularis) communis (L4–S2) en de n. tibialis (L4–S3).",
+        "segmenten": "L4–S3",
+        "klinisch": [
+          "Intramusculaire injectie in de bil enkel in het superolaterale kwadrant, omdat de n. ischiadicus door het onderste-mediale deel loopt."
+        ]
+      },
+      "bron": "samenvatting H3 3.3 Het zenuwstelsel van het bekken"
+    },
+    {
+      "id": "nerv-pudendus",
+      "naam": "n. pudendus",
+      "type": "zenuw",
+      "hoofdstuk": "H3",
+      "prof": "Moke",
+      "eigenschappen": {
+        "inhoud": "Zenuw van het perineum, verlaat het bekken via het foramen ischiadicum majus en gaat via het foramen ischiadicum minus naar het perineum. Takken: r. musculi levatoris ani; nn. rectales inferiores (m. sphincter ani externus + perianale huid); nn. perineales (m. bulbospongiosus, ischiocavernosus, transversus perinei superficialis; huid scrotum/labia majora, bulbus penis, vestibulum vaginae); n. dorsalis penis/clitoridis (m. transversus perinei profundus, m. sphincter urethrae; zwellichamen). Nodig voor continentie voor stoelgang en urine en voor seksuele functie.",
+        "segmenten": "S3–S4 (S2)"
+      },
+      "bron": "samenvatting H3 3.3 Het zenuwstelsel van het bekken",
+      "etymologie": "Lat. pudere = zich schamen"
+    },
+    {
+      "id": "begrip-cauda-equinasyndroom",
+      "naam": "cauda-equinasyndroom",
+      "type": "begrip",
+      "hoofdstuk": "H3",
+      "prof": "Moke",
+      "eigenschappen": {
+        "inhoud": "Druk boven S3–S4 schakelt de n. pudendus uit. Meestal een centrale discushernia (ook tumoren, fracturen, epidurale bloeding of abces). Rugpijn, bilaterale beenuitstraling, zadelanesthesie (S2–S5), urineretentie, incontinentie, erectiestoornissen. Diagnose: rectaal toucher, perianaal gevoel, dringende MRI; behandeling: zo snel mogelijk decompressie.",
+        "klinisch": [
+          "Absolute medische urgentie."
+        ]
+      },
+      "bron": "samenvatting H3 3.3 Het zenuwstelsel van het bekken"
+    },
+    {
+      "id": "begrip-zadelanesthesie",
+      "naam": "zadelanesthesie",
+      "type": "begrip",
+      "hoofdstuk": "H3",
+      "prof": "Moke",
+      "eigenschappen": {
+        "inhoud": "Gevoelloosheid rond anus, perineum en binnenkant van de dijen (S2–S5); teken van een cauda-equinasyndroom."
+      },
+      "bron": "samenvatting H3 3.3 Het zenuwstelsel van het bekken"
+    },
+    {
+      "id": "begrip-trendelenburg",
+      "naam": "syndroom van Trendelenburg",
+      "type": "begrip",
+      "hoofdstuk": "H3",
+      "prof": "Moke",
+      "eigenschappen": {
+        "inhoud": "Door verlamming van de n. gluteus superior: de heupabductoren zijn zwak, waardoor bij steunen op het aangetaste been de andere kant van het bekken afzakt; Trendelenburggang; bij tweezijdig een eendengang."
+      },
+      "bron": "samenvatting H3 3.3 Het zenuwstelsel van het bekken",
+      "synoniemen": [
+        "teken van Trendelenburg"
+      ]
+    }
+  ],
+  "figuren": [
+    {
+      "id": "fig-h3-coxae-binnen",
+      "bestand": "f3_5.png",
+      "titel": "Os coxae, mediaal aanzicht",
+      "bron": "H3 dia (os coxae)",
+      "hoofdstuk": "H3",
+      "labels": [
+        {
+          "structuurId": "botdeel-fossa-iliaca",
+          "x": 0.49,
+          "y": 0.24
+        },
+        {
+          "structuurId": "botdeel-linea-arcuata",
+          "x": 0.5,
+          "y": 0.44
+        },
+        {
+          "structuurId": "botdeel-facies-auricularis",
+          "x": 0.38,
+          "y": 0.32
+        },
+        {
+          "structuurId": "botdeel-sias",
+          "x": 0.65,
+          "y": 0.32
+        },
+        {
+          "structuurId": "botdeel-siai",
+          "x": 0.61,
+          "y": 0.44
+        },
+        {
+          "structuurId": "botdeel-sips",
+          "x": 0.28,
+          "y": 0.38
+        },
+        {
+          "structuurId": "botdeel-sipi",
+          "x": 0.33,
+          "y": 0.45
+        },
+        {
+          "structuurId": "botdeel-incisura-ischiadica-major",
+          "x": 0.37,
+          "y": 0.53
+        },
+        {
+          "structuurId": "botdeel-spina-ischiadica",
+          "x": 0.38,
+          "y": 0.63
+        },
+        {
+          "structuurId": "botdeel-incisura-ischiadica-minor",
+          "x": 0.39,
+          "y": 0.68
+        },
+        {
+          "structuurId": "botdeel-pecten",
+          "x": 0.64,
+          "y": 0.61
+        },
+        {
+          "structuurId": "botdeel-facies-symphysialis",
+          "x": 0.66,
+          "y": 0.71
+        },
+        {
+          "structuurId": "botdeel-foramen-obturatum",
+          "x": 0.53,
+          "y": 0.75
+        },
+        {
+          "structuurId": "botdeel-tuber-ischiadicum",
+          "x": 0.44,
+          "y": 0.89
+        }
+      ],
+      "maskers": [
+        {
+          "x": 0.62,
+          "y": 0.08,
+          "w": 0.12,
+          "h": 0.04
+        },
+        {
+          "x": 0.66,
+          "y": 0.19,
+          "w": 0.14,
+          "h": 0.04
+        },
+        {
+          "x": 0.04,
+          "y": 0.31,
+          "w": 0.17,
+          "h": 0.04
+        },
+        {
+          "x": 0.1,
+          "y": 0.35,
+          "w": 0.17,
+          "h": 0.07
+        },
+        {
+          "x": 0.76,
+          "y": 0.28,
+          "w": 0.17,
+          "h": 0.07
+        },
+        {
+          "x": 0.73,
+          "y": 0.41,
+          "w": 0.15,
+          "h": 0.07
+        },
+        {
+          "x": 0.15,
+          "y": 0.43,
+          "w": 0.17,
+          "h": 0.07
+        },
+        {
+          "x": 0.06,
+          "y": 0.53,
+          "w": 0.24,
+          "h": 0.04
+        },
+        {
+          "x": 0.68,
+          "y": 0.51,
+          "w": 0.18,
+          "h": 0.04
+        },
+        {
+          "x": 0.68,
+          "y": 0.57,
+          "w": 0.27,
+          "h": 0.07
+        },
+        {
+          "x": 0.11,
+          "y": 0.61,
+          "w": 0.16,
+          "h": 0.04
+        },
+        {
+          "x": 0.06,
+          "y": 0.66,
+          "w": 0.24,
+          "h": 0.04
+        },
+        {
+          "x": 0.73,
+          "y": 0.69,
+          "w": 0.2,
+          "h": 0.04
+        },
+        {
+          "x": 0.16,
+          "y": 0.78,
+          "w": 0.19,
+          "h": 0.04
+        },
+        {
+          "x": 0.7,
+          "y": 0.77,
+          "w": 0.2,
+          "h": 0.04
+        },
+        {
+          "x": 0.6,
+          "y": 0.86,
+          "w": 0.26,
+          "h": 0.04
+        },
+        {
+          "x": 0.2,
+          "y": 0.88,
+          "w": 0.18,
+          "h": 0.04
+        }
+      ],
+      "labelsGeschat": true
+    }
+  ],
+  "functievragen": [
+    {
+      "id": "fv-h3-01",
+      "beweging": "Continentie voor stoelgang (actief ophouden)",
+      "regio": "anus",
+      "primair": [
+        "m-sphincter-ani-externus",
+        "m-puborectalis"
+      ],
+      "bron": "samenvatting H3 3.2 De bekkenbodem",
+      "secundair": [
+        "m-sphincter-ani-internus"
+      ]
+    },
+    {
+      "id": "fv-h3-02",
+      "beweging": "Erectie (ontstaan en in stand houden)",
+      "regio": "man",
+      "primair": [
+        "m-bulbospongiosus",
+        "m-ischiocavernosus"
+      ],
+      "bron": "samenvatting H3 3.2 De bekkenbodem"
+    }
+  ],
+  "casussen": [
+    {
+      "id": "casus-h3-01",
+      "tekst": "Een patiënt valt op de rug; hij heeft rugpijn, bilaterale beenuitstraling, gevoelloosheid rond de anus en kan zijn plas niet meer ophouden.",
+      "vraag": "Welke diagnose, en wat is de behandeling?",
+      "antwoord": "Cauda-equinasyndroom (zadelanesthesie S2–S5, urineretentie/incontinentie): absolute urgentie; dringende MRI en zo snel mogelijk chirurgische decompressie.",
+      "bron": "samenvatting H3 3.3 Het zenuwstelsel van het bekken, dia/les",
+      "hoofdstuk": "H3"
+    },
+    {
+      "id": "casus-h3-02",
+      "tekst": "Bij staan op het rechterbeen zakt het bekken links af; een patiënte heeft een L4–L5-hernia.",
+      "vraag": "Welke zenuw is aangetast en welke spieren zijn zwak?",
+      "antwoord": "De rechter n. gluteus superior (L4–S1; wortel L5): m. gluteus medius, minimus en tensor fasciae latae zijn zwak: positief teken van Trendelenburg (rechts zwak = links zakt).",
+      "bron": "samenvatting H3 3.3 Het zenuwstelsel van het bekken, dia/les",
+      "hoofdstuk": "H3"
+    },
+    {
+      "id": "casus-h3-03",
+      "tekst": "Een verpleegkundige wil een intramusculaire injectie in de bil geven.",
+      "vraag": "Waar zet ze de naald en waarom?",
+      "antwoord": "In het superolaterale kwadrant, omdat de n. ischiadicus door het onderste-mediale deel loopt; een injectie in de zenuw is een medische fout met neurologische schade.",
+      "bron": "samenvatting H3 3.3 Het zenuwstelsel van het bekken, dia/les",
+      "hoofdstuk": "H3"
+    },
+    {
+      "id": "casus-h3-04",
+      "tekst": "Een patiënt kan moeilijk opstaan uit een stoel en duwt zich op aan de leuning.",
+      "vraag": "Welke zenuw is aangetast?",
+      "antwoord": "De n. gluteus inferior (L4–S2) naar de m. gluteus maximus: verminderde heupextensie.",
+      "bron": "samenvatting H3 3.3 Het zenuwstelsel van het bekken, dia/les",
+      "hoofdstuk": "H3"
+    },
+    {
+      "id": "casus-h3-05",
+      "tekst": "Een sporter heeft pijn en uitstraling in het been door een verdikte piriformis.",
+      "vraag": "Welke structuur wordt aangetast en welk syndroom is dit?",
+      "antwoord": "Piriformissyndroom: de plexus sacralis (met n. ischiadicus) ligt ventraal van de m. piriformis en wordt gedrukt.",
+      "bron": "samenvatting H3 3.3 Het zenuwstelsel van het bekken, les",
+      "hoofdstuk": "H3"
+    }
+  ],
+  "volgordes": [
+    {
+      "id": "volg-h3-01",
+      "titel": "Levator ani van voor naar achter",
+      "vraag": "Zet de delen van de levator ani en de coccygeus van voor naar achter.",
+      "items": [
+        "M. puborectalis",
+        "M. pubococcygeus",
+        "M. iliococcygeus",
+        "M. coccygeus"
+      ],
+      "bron": "samenvatting H3 3.2 De bekkenbodem",
+      "hoofdstuk": "H3"
+    },
+    {
+      "id": "volg-h3-02",
+      "titel": "Lagen van de bekkenbodem",
+      "vraag": "Zet de lagen van oppervlakkig naar diep.",
+      "items": [
+        "Oppervlakkige laag (o.a. sphincter ani externus, bulbospongiosus)",
+        "Middelste laag (m. transversus perinei profundus)",
+        "Diepe laag (diaphragma pelvis: levator ani + coccygeus)"
+      ],
+      "bron": "samenvatting H3 3.2 De bekkenbodem",
+      "hoofdstuk": "H3"
+    }
+  ],
+  "leerstukken": [
+    {
+      "id": "ls-h3-01",
+      "titel": "De bekkenring en het os coxae",
+      "tekst": "Twee ossa coxae + sacrum + coccyx vormen de bekkenring. Elk os coxae bestaat uit ilium, ischium en pubis, die elkaar in het acetabulum raken. De vrouwelijke bekkeningang is rond met een subpubische hoek van 80–85°, de mannelijke hartvormig met 50–60°.",
+      "structuurIds": [
+        "bot-coxae",
+        "bot-ilium",
+        "bot-ischii",
+        "bot-pubis",
+        "botdeel-acetabulum",
+        "botdeel-facies-lunata",
+        "botdeel-fossa-acetabuli",
+        "botdeel-incisura-acetabuli",
+        "botdeel-foramen-obturatum",
+        "botdeel-canalis-obturatorius",
+        "gewricht-symphysis-pubica",
+        "gewricht-sacroiliaca",
+        "begrip-bekkenring",
+        "begrip-subpubische-hoek",
+        "begrip-grote-bekken",
+        "begrip-kleine-bekken",
+        "begrip-regio-perinealis"
+      ],
+      "bron": "samenvatting H3 3.1 Osteologie en syndesmologie",
+      "hoofdstuk": "H3"
+    },
+    {
+      "id": "ls-h3-02",
+      "titel": "Ilium, ischium en pubis: details",
+      "tekst": "Het ilium heeft de ala met de lineae gluteae, de crista iliaca en vier spinae (SIAS, SIAI, SIPS, SIPI). Daaronder de incisura ischiadica major, spina ischiadica, incisura minor en tuber ischiadicum. Binnenzijde: fossa iliaca, facies auricularis, linea arcuata, pecten ossis pubis.",
+      "structuurIds": [
+        "botdeel-ala-ilii",
+        "botdeel-linea-glutea-posterior",
+        "botdeel-linea-glutea-anterior",
+        "botdeel-linea-glutea-inferior",
+        "botdeel-crista-iliaca",
+        "botdeel-sias",
+        "botdeel-siai",
+        "botdeel-sips",
+        "botdeel-sipi",
+        "botdeel-incisura-ischiadica-major",
+        "botdeel-spina-ischiadica",
+        "botdeel-incisura-ischiadica-minor",
+        "botdeel-tuber-ischiadicum",
+        "botdeel-fossa-iliaca",
+        "botdeel-tuberositas-iliaca",
+        "botdeel-facies-auricularis",
+        "botdeel-linea-arcuata",
+        "botdeel-pecten",
+        "botdeel-crista-pubica",
+        "botdeel-tuberculum-pubicum",
+        "botdeel-facies-symphysialis"
+      ],
+      "bron": "samenvatting H3 3.1 Osteologie en syndesmologie",
+      "hoofdstuk": "H3"
+    },
+    {
+      "id": "ls-h3-03",
+      "titel": "Ligamenten en foramina van het bekken",
+      "tekst": "Het lig. sacrotuberale en het lig. sacrospinale maken van de incisurae de foramina ischiadica. De m. piriformis verdeelt het foramen ischiadicum majus; door het foramen ischiadicum minus loopt de n. pudendus.",
+      "structuurIds": [
+        "lig-iliolumbale",
+        "lig-lumbosacrale",
+        "lig-sacroiliaca-anteriora",
+        "lig-sacroiliaca-posteriora",
+        "lig-sacroiliaca-interossea",
+        "lig-sacrotuberale",
+        "lig-sacrospinale",
+        "botdeel-foramen-ischiadicum-majus",
+        "botdeel-foramen-ischiadicum-minus"
+      ],
+      "bron": "samenvatting H3 3.1 Osteologie en syndesmologie",
+      "hoofdstuk": "H3"
+    },
+    {
+      "id": "ls-h3-04",
+      "titel": "Oppervlakkige en middelste laag van de bekkenbodem",
+      "tekst": "Oppervlakkig: m. sphincter ani externus, m. bulbospongiosus, m. ischiocavernosus, m. transversus perinei superficialis. Middelste laag: m. transversus perinei profundus, m. sphincter urethrae externus; de sphincter ani internus is glad en autonoom.",
+      "structuurIds": [
+        "begrip-perineum",
+        "begrip-centrum-tendineum",
+        "begrip-hiatus-urogenitalis",
+        "m-sphincter-ani-externus",
+        "m-sphincter-ani-internus",
+        "m-bulbospongiosus",
+        "m-ischiocavernosus",
+        "m-transversus-perinei-superficialis",
+        "m-transversus-perinei-profundus",
+        "m-sphincter-urethrae-externus"
+      ],
+      "bron": "samenvatting H3 3.2 De bekkenbodem",
+      "hoofdstuk": "H3"
+    },
+    {
+      "id": "ls-h3-05",
+      "titel": "Diepe laag: diaphragma pelvis",
+      "tekst": "De m. levator ani (puborectalis, pubococcygeus, iliococcygeus) en de m. coccygeus vormen het diaphragma pelvis. De lus van de puborectalis houdt de anorectale hoek scherp (120°) en zorgt voor continentie.",
+      "structuurIds": [
+        "begrip-diaphragma-pelvis",
+        "m-levator-ani",
+        "m-puborectalis",
+        "m-pubococcygeus",
+        "m-iliococcygeus",
+        "m-coccygeus",
+        "begrip-anorectale-hoek"
+      ],
+      "bron": "samenvatting H3 3.2 De bekkenbodem",
+      "hoofdstuk": "H3"
+    },
+    {
+      "id": "ls-h3-06",
+      "titel": "Plexus sacralis en n. pudendus",
+      "tekst": "De plexus sacralis (L4–S3) geeft de nn. gluteus superior en inferior, n. cutaneus femoris posterior en n. ischiadicus. De n. pudendus (S3–S4) is de zenuw van het perineum. Druk op de cauda equina geeft het cauda-equinasyndroom.",
+      "structuurIds": [
+        "begrip-plexus-sacralis",
+        "begrip-plexus-coccygeus",
+        "nerv-gluteus-superior",
+        "nerv-gluteus-inferior",
+        "nerv-cutaneus-femoris-posterior",
+        "nerv-ischiadicus",
+        "nerv-pudendus",
+        "begrip-cauda-equinasyndroom",
+        "begrip-zadelanesthesie",
+        "begrip-trendelenburg"
+      ],
+      "bron": "samenvatting H3 3.3 Het zenuwstelsel van het bekken",
+      "hoofdstuk": "H3"
+    }
+  ],
+  "lesuren": 6
+}

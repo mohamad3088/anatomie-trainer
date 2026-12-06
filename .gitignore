@@ -1,0 +1,7 @@
+node_modules
+dist
+dev-dev
+.env.local
+_extract
+tsconfig.tsbuildinfo
+.claude

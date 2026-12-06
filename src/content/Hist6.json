@@ -1,0 +1,645 @@
+{
+ "hoofdstuk": "Hist6",
+ "titel": "Bindweefsel, vetweefsel en kraakbeen",
+ "vak": "histologie",
+ "structuren": [
+  {
+   "id": "begrip-kapstok",
+   "naam": "kapstok van wortels",
+   "type": "begrip",
+   "hoofdstuk": "Hist6",
+   "prof": "Histologie",
+   "eigenschappen": {
+    "inhoud": "fibro (vezel) = gewoon bindweefsel; lipo/adipo (vet) = vetweefsel; chondro = kraakbeen; osteo = bot; myo en sarco = spierweefsel."
+   },
+   "bron": "samenvatting Histologie H6 "
+  },
+  {
+   "id": "begrip-bw-functies",
+   "naam": "bindweefsel (functies)",
+   "type": "begrip",
+   "hoofdstuk": "Hist6",
+   "prof": "Histologie",
+   "eigenschappen": {
+    "inhoud": "Verbindt cellen tot weefsels en organen, omhult ze als barrière, steunt, herstelt door littekenweefsel en zorgt voor opslag en transport (vooral lipiden). Gewone bindweefsels (losmazig en dens) en speciale (muceus, vet, kraakbeen, bot)."
+   },
+   "bron": "samenvatting Histologie H6 functies"
+  },
+  {
+   "id": "weefsel-mesenchym",
+   "naam": "mesenchym",
+   "type": "weefsel",
+   "hoofdstuk": "Hist6",
+   "prof": "Histologie",
+   "eigenschappen": {
+    "inhoud": "‘Oerweefsel’ van mesodermale oorsprong: viskeuze grondsubstantie met wat collagene vezels en mesenchymcellen (spoel- tot stervormig, ongedifferentieerd). Differentiëren tot fibroblasten, lipoblasten, chondroblasten en osteoblasten."
+   },
+   "bron": "samenvatting Histologie H6 oorsprong"
+  },
+  {
+   "id": "weefsel-fibroblast",
+   "naam": "fibroblast",
+   "type": "weefsel",
+   "hoofdstuk": "Hist6",
+   "prof": "Histologie",
+   "eigenschappen": {
+    "inhoud": "Meest voorkomende cel van bindweefsel: produceert vezels en grondsubstantie, herstel (littekens). Groot, spoelvormig, veel RER en Golgi, bleke kern (euchromatine)."
+   },
+   "bron": "samenvatting Histologie H6 cellen",
+   "verwar": [
+    "weefsel-fibrocyt",
+    "weefsel-myofibroblast"
+   ]
+  },
+  {
+   "id": "weefsel-fibrocyt",
+   "naam": "fibrocyt",
+   "type": "weefsel",
+   "hoofdstuk": "Hist6",
+   "prof": "Histologie",
+   "eigenschappen": {
+    "inhoud": "Fibroblast in rustfase: kleiner, weinig organellen, dense donkere kern (heterochromatine)."
+   },
+   "bron": "samenvatting Histologie H6 cellen",
+   "verwar": [
+    "weefsel-fibroblast",
+    "weefsel-myofibroblast"
+   ]
+  },
+  {
+   "id": "weefsel-myofibroblast",
+   "naam": "myofibroblast",
+   "type": "weefsel",
+   "hoofdstuk": "Hist6",
+   "prof": "Histologie",
+   "eigenschappen": {
+    "inhoud": "Fibroblast met veel actinefilamenten: contractiel; wondgenezing (de wond trekt samen); groter en meer polygonaal."
+   },
+   "bron": "samenvatting Histologie H6 cellen",
+   "verwar": [
+    "weefsel-fibroblast",
+    "weefsel-fibrocyt"
+   ]
+  },
+  {
+   "id": "begrip-collageen-i",
+   "naam": "collageen type I",
+   "type": "begrip",
+   "hoofdstuk": "Hist6",
+   "prof": "Histologie",
+   "eigenschappen": {
+    "inhoud": "90%: huid, pezen, ligamenten, dentine, gewoon bindweefsel, endomysium; ook bot en fibreus kraakbeen."
+   },
+   "bron": "samenvatting Histologie H6 vezels",
+   "verwar": [
+    "begrip-collageen-ii",
+    "begrip-collageen-iii",
+    "begrip-collageen-iv"
+   ]
+  },
+  {
+   "id": "begrip-collageen-ii",
+   "naam": "collageen type II",
+   "type": "begrip",
+   "hoofdstuk": "Hist6",
+   "prof": "Histologie",
+   "eigenschappen": {
+    "inhoud": "Kraakbeen (hyalien en elastisch)."
+   },
+   "bron": "samenvatting Histologie H6 vezels",
+   "verwar": [
+    "begrip-collageen-i",
+    "begrip-collageen-iii",
+    "begrip-collageen-iv"
+   ]
+  },
+  {
+   "id": "begrip-collageen-iii",
+   "naam": "collageen type III",
+   "type": "begrip",
+   "hoofdstuk": "Hist6",
+   "prof": "Histologie",
+   "eigenschappen": {
+    "inhoud": "Reticulaire vezels; arteriewand, ingewanden, uterus."
+   },
+   "bron": "samenvatting Histologie H6 vezels",
+   "synoniemen": [
+    "reticulaire vezels"
+   ],
+   "verwar": [
+    "begrip-collageen-i",
+    "begrip-collageen-ii",
+    "begrip-collageen-iv"
+   ]
+  },
+  {
+   "id": "begrip-collageen-iv",
+   "naam": "collageen type IV",
+   "type": "begrip",
+   "hoofdstuk": "Hist6",
+   "prof": "Histologie",
+   "eigenschappen": {
+    "inhoud": "Basale membraan (lamina densa)."
+   },
+   "bron": "samenvatting Histologie H6 vezels",
+   "verwar": [
+    "begrip-collageen-i",
+    "begrip-collageen-ii",
+    "begrip-collageen-iii"
+   ]
+  },
+  {
+   "id": "begrip-tropocollageen",
+   "naam": "tropocollageen",
+   "type": "begrip",
+   "hoofdstuk": "Hist6",
+   "prof": "Histologie",
+   "eigenschappen": {
+    "inhoud": "Basismolecule van collageen: triple helix van 3 polypeptideketens → filamenten → fibrillen (EM: dwarsstreping) → vezels (lichtoptisch zichtbaar)."
+   },
+   "bron": "samenvatting Histologie H6 vezels"
+  },
+  {
+   "id": "begrip-collagene-vezels",
+   "naam": "collagene vezels",
+   "type": "begrip",
+   "hoofdstuk": "Hist6",
+   "prof": "Histologie",
+   "eigenschappen": {
+    "inhoud": "Weinig uitrekbaar (steun, ‘touw’); acidofiel: blauw met Masson, rood met Van Gieson, roze met eosine."
+   },
+   "bron": "samenvatting Histologie H6 vezels",
+   "ezelsbruggetje": "Collageen = touw, elastine = elastiek, reticuline = fijn visnet.",
+   "verwar": [
+    "begrip-elastische-vezels",
+    "begrip-reticulaire-vezels"
+   ]
+  },
+  {
+   "id": "begrip-reticulaire-vezels",
+   "naam": "reticulaire vezels",
+   "type": "begrip",
+   "hoofdstuk": "Hist6",
+   "prof": "Histologie",
+   "eigenschappen": {
+    "inhoud": "Collageen type III; dunner, enkel of in kleine bundeltjes, fijn steunnetwerk rond spiervezels, bloedvaten, zenuwen en klieren (lever rond hepatocyten, beenmerg). Niet zichtbaar op H&E; argyrofiel (zilverkleuring: zwarte lijntjes)."
+   },
+   "bron": "samenvatting Histologie H6 vezels",
+   "verwar": [
+    "begrip-collagene-vezels",
+    "begrip-elastische-vezels"
+   ]
+  },
+  {
+   "id": "begrip-elastische-vezels",
+   "naam": "elastische vezels",
+   "type": "begrip",
+   "hoofdstuk": "Hist6",
+   "prof": "Histologie",
+   "eigenschappen": {
+    "inhoud": "Elastine omgeven door een huls van buisvormige filamenten (fibrilline); gemaakt door fibroblasten, chondrocyten en gladde spiercellen; zeer uitrekbaar, veren terug. In huid, long, arteriën, venen, elastisch kraakbeen; geel (lig. flava). H&E: golvende donkere draadjes; orceïne (donkerbruin-zwart), elastica (donkergrijs-zwart)."
+   },
+   "bron": "samenvatting Histologie H6 vezels",
+   "verwar": [
+    "begrip-collagene-vezels",
+    "begrip-reticulaire-vezels"
+   ]
+  },
+  {
+   "id": "weefsel-losmazig",
+   "naam": "losmazig bindweefsel",
+   "type": "weefsel",
+   "hoofdstuk": "Hist6",
+   "prof": "Histologie",
+   "eigenschappen": {
+    "inhoud": "Stroma van vele organen: dunne collagene vezels en wat elastische, weinig cellen, veel grondsubstantie en weefselvocht; teer, vervormbaar, rijk gevasculariseerd. Op een preparaat veel ‘wit’ met vezels ver uit elkaar."
+   },
+   "bron": "samenvatting Histologie H6 gewone bindweefsels",
+   "verwar": [
+    "weefsel-dens-bindweefsel"
+   ]
+  },
+  {
+   "id": "weefsel-dens-bindweefsel",
+   "naam": "dens bindweefsel",
+   "type": "weefsel",
+   "hoofdstuk": "Hist6",
+   "prof": "Histologie",
+   "eigenschappen": {
+    "inhoud": "Dikke bundels vezels en weinig cellen: dens collageneus (geordend in pezen, ligamenten, aponeurosen; niet-geordend in dermis en orgaankapsels) of dens elastisch (lig. flava, aortawand)."
+   },
+   "bron": "samenvatting Histologie H6 gewone bindweefsels",
+   "verwar": [
+    "weefsel-losmazig"
+   ]
+  },
+  {
+   "id": "weefsel-dens-geordend",
+   "naam": "dens geordend collageneus bindweefsel",
+   "type": "weefsel",
+   "hoofdstuk": "Hist6",
+   "prof": "Histologie",
+   "eigenschappen": {
+    "inhoud": "Parallelle vezels in de richting van de trekkracht: pezen, ligamenten, aponeurosen en fascies."
+   },
+   "bron": "samenvatting Histologie H6 gewone bindweefsels",
+   "verwar": [
+    "weefsel-dens-niet-geordend"
+   ]
+  },
+  {
+   "id": "weefsel-dens-niet-geordend",
+   "naam": "dens niet-geordend collageneus bindweefsel",
+   "type": "weefsel",
+   "hoofdstuk": "Hist6",
+   "prof": "Histologie",
+   "eigenschappen": {
+    "inhoud": "Kriskras vezels (trekkracht uit alle richtingen): dermis van de huid en kapsels rond inwendige organen (bv. milt)."
+   },
+   "bron": "samenvatting Histologie H6 gewone bindweefsels",
+   "verwar": [
+    "weefsel-dens-geordend"
+   ]
+  },
+  {
+   "id": "begrip-scheurbuik",
+   "naam": "scheurbuik",
+   "type": "begrip",
+   "hoofdstuk": "Hist6",
+   "prof": "Histologie",
+   "eigenschappen": {
+    "inhoud": "Vitamine C-tekort (ascorbinezuur nodig voor collageensynthese): fragiele bloedvatwanden, tandvleesbloedingen, uitvallende tanden, bloedingen in spieren; reversibel met vitamine C; zeelieden."
+   },
+   "bron": "samenvatting Histologie H6 aandoeningen",
+   "synoniemen": [
+    "scorbut"
+   ]
+  },
+  {
+   "id": "begrip-marfan",
+   "naam": "syndroom van Marfan",
+   "type": "begrip",
+   "hoofdstuk": "Hist6",
+   "prof": "Histologie",
+   "eigenschappen": {
+    "inhoud": "Mutatie in het FBN1-gen (fibrilline-1): lang, lange vingers, lakse gewrichten; verzwakte wanden van grote bloedvaten: aorta-aneurysma dat kan scheuren; jaarlijkse echo."
+   },
+   "bron": "samenvatting Histologie H6 aandoeningen"
+  },
+  {
+   "id": "weefsel-muceus-bw",
+   "naam": "muceus bindweefsel",
+   "type": "weefsel",
+   "hoofdstuk": "Hist6",
+   "prof": "Histologie",
+   "eigenschappen": {
+    "inhoud": "Veel hyaluronan, gelatineus; embryonaal, bv. gelei van Wharton in de navelstreng (2 arteriën, 1 vene; voorkomt afknellen); bij de volwassene enkel in de tandpulpa."
+   },
+   "bron": "samenvatting Histologie H6 muceus",
+   "synoniemen": [
+    "mucoïd bindweefsel",
+    "gelei van Wharton"
+   ]
+  },
+  {
+   "id": "weefsel-wit-vet",
+   "naam": "wit vetweefsel",
+   "type": "weefsel",
+   "hoofdstuk": "Hist6",
+   "prof": "Histologie",
+   "eigenschappen": {
+    "inhoud": "Lipocyten met weinig ECM: thermische isolatie, depotvet (onderhuids), structureel vet (handpalm, voetzool, orbita), schokopvang, hormoonproductie (leptine). Rijpe cel groot en polyedrisch met één vetdruppel, afgeplatte perifere kern, basale membraan; macroscopisch witgeel; in lobben door septa."
+   },
+   "bron": "samenvatting Histologie H6 vetweefsel",
+   "synoniemen": [
+    "uniloculair vetweefsel"
+   ],
+   "verwar": [
+    "weefsel-bruin-vet"
+   ]
+  },
+  {
+   "id": "weefsel-bruin-vet",
+   "naam": "bruin vetweefsel",
+   "type": "weefsel",
+   "hoofdstuk": "Hist6",
+   "prof": "Histologie",
+   "eigenschappen": {
+    "inhoud": "Kleinere cellen met veel kleine vetdruppels, meer centrale kern, veel mitochondriën (bruin) en capillairen; warmteproductie door vetzuuroxidatie; vooral foetus en pasgeborene (schouderbladen, rond grote vaten, nieren, oksel); pas aangemaakt in het derde trimester."
+   },
+   "bron": "samenvatting Histologie H6 vetweefsel",
+   "synoniemen": [
+    "multiloculair vetweefsel"
+   ],
+   "verwar": [
+    "weefsel-wit-vet"
+   ]
+  },
+  {
+   "id": "weefsel-lipocyt",
+   "naam": "lipocyt",
+   "type": "weefsel",
+   "hoofdstuk": "Hist6",
+   "prof": "Histologie",
+   "eigenschappen": {
+    "inhoud": "Vetcel (equivalent van de fibroblast), uit ronde lipoblasten met kleine vetdruppeltjes die samensmelten. Op paraffinecoupes (alcohol en xyleen lossen vet op) een zegelringcel: smalle ring cytoplasma rond een lege vacuole, kern als ‘steen’."
+   },
+   "bron": "samenvatting Histologie H6 vetweefsel",
+   "synoniemen": [
+    "adipocyt"
+   ],
+   "ezelsbruggetje": "Zegelringcel = artefact van vetoplossing."
+  },
+  {
+   "id": "weefsel-kraakbeen",
+   "naam": "kraakbeen",
+   "type": "weefsel",
+   "hoofdstuk": "Hist6",
+   "prof": "Histologie",
+   "eigenschappen": {
+    "inhoud": "Speciale vorm van bindweefsel met veel water: schokdemper, vormhandhaving, voorkomt dichtklappen van buizen, groei (groeikraakbeenschijf). Enige cellen: chondrocyten; geen bloedvaten, lymfevaten of zenuwen (voeding door diffusie); collageen type II; matrix PAS-positief en paarsig op H&E; herstelt langzaam, litteken van dens fibreus bindweefsel."
+   },
+   "bron": "samenvatting Histologie H6 kraakbeen"
+  },
+  {
+   "id": "weefsel-chondrocyt",
+   "naam": "chondrocyt",
+   "type": "weefsel",
+   "hoofdstuk": "Hist6",
+   "prof": "Histologie",
+   "eigenschappen": {
+    "inhoud": "Ronde tot ovale cel met veel RER; ligt in een chondroplast (lacune), de ruimte rond de cel is een fixatieartefact."
+   },
+   "bron": "samenvatting Histologie H6 kraakbeen"
+  },
+  {
+   "id": "weefsel-chondroplast",
+   "naam": "chondroplast",
+   "type": "weefsel",
+   "hoofdstuk": "Hist6",
+   "prof": "Histologie",
+   "eigenschappen": {
+    "inhoud": "Hokje waarin de chondrocyt ligt (artefact door krimp)."
+   },
+   "bron": "samenvatting Histologie H6 kraakbeen",
+   "synoniemen": [
+    "lacune"
+   ]
+  },
+  {
+   "id": "weefsel-hyalien",
+   "naam": "hyalien kraakbeen",
+   "type": "weefsel",
+   "hoofdstuk": "Hist6",
+   "prof": "Histologie",
+   "eigenschappen": {
+    "inhoud": "Onregelmatig gerangschikte collagene vezels type II; meest frequent: luchtwegen, neus, ribben, gewrichten (articulair kraakbeen, zonder perichondrium), foetaal skelet; snelst herkenbaar."
+   },
+   "bron": "samenvatting Histologie H6 kraakbeen",
+   "verwar": [
+    "weefsel-elastisch-kraakbeen",
+    "weefsel-fibreus-kraakbeen"
+   ]
+  },
+  {
+   "id": "weefsel-elastisch-kraakbeen",
+   "naam": "elastisch kraakbeen",
+   "type": "weefsel",
+   "hoofdstuk": "Hist6",
+   "prof": "Histologie",
+   "eigenschappen": {
+    "inhoud": "Groot aantal elastische vezels: buis van Eustachius, oorschelp, epiglottis."
+   },
+   "bron": "samenvatting Histologie H6 kraakbeen",
+   "ezelsbruggetje": "Elastisch kraakbeen zit in alles wat je kan plooien rond het oor en de keel.",
+   "verwar": [
+    "weefsel-hyalien",
+    "weefsel-fibreus-kraakbeen"
+   ]
+  },
+  {
+   "id": "weefsel-fibreus-kraakbeen",
+   "naam": "fibreus kraakbeen",
+   "type": "weefsel",
+   "hoofdstuk": "Hist6",
+   "prof": "Histologie",
+   "eigenschappen": {
+    "inhoud": "Mengsel van kraakbeen en bindweefsel met collageen type I (lijkt op dens geordend bindweefsel): tussenwervelschijven, symfyse van de pubis, kniemeniscus; geen perichondrium."
+   },
+   "bron": "samenvatting Histologie H6 kraakbeen",
+   "synoniemen": [
+    "vezelkraakbeen"
+   ],
+   "ezelsbruggetje": "Fibreus kraakbeen zit waar grote drukkrachten zijn.",
+   "verwar": [
+    "weefsel-hyalien",
+    "weefsel-elastisch-kraakbeen"
+   ]
+  },
+  {
+   "id": "weefsel-perichondrium",
+   "naam": "perichondrium",
+   "type": "weefsel",
+   "hoofdstuk": "Hist6",
+   "prof": "Histologie",
+   "eigenschappen": {
+    "inhoud": "Bindweefsel rond hyalien en elastisch kraakbeen (niet op het gewrichtsvlak): rijk aan bloedvaatjes, met chondrogene cellen en fijne collagene vezels; voeding, groei en herstel."
+   },
+   "bron": "samenvatting Histologie H6 kraakbeen"
+  },
+  {
+   "id": "weefsel-isogene-groep",
+   "naam": "isogene groep",
+   "type": "weefsel",
+   "hoofdstuk": "Hist6",
+   "prof": "Histologie",
+   "eigenschappen": {
+    "inhoud": "Meerdere chondrocyten in één chondroplast, afkomstig van één cel (mitosen)."
+   },
+   "bron": "samenvatting Histologie H6 kraakbeen"
+  },
+  {
+   "id": "begrip-interstitiele-groei",
+   "naam": "interstitiële groei van kraakbeen",
+   "type": "begrip",
+   "hoofdstuk": "Hist6",
+   "prof": "Histologie",
+   "eigenschappen": {
+    "inhoud": "Van binnenuit: bestaande chondrocyten delen tot isogene groepen en maken nieuwe matrix; territoriale matrix (jongste, rond de groep) en interterritoriale matrix (ouder)."
+   },
+   "bron": "samenvatting Histologie H6 kraakbeen",
+   "ezelsbruggetje": "Interstitieel = in het midden (van binnen naar buiten), appositioneel = apart ertegenaan (laagje bovenop).",
+   "verwar": [
+    "begrip-appositionele-groei"
+   ]
+  },
+  {
+   "id": "begrip-appositionele-groei",
+   "naam": "appositionele groei van kraakbeen",
+   "type": "begrip",
+   "hoofdstuk": "Hist6",
+   "prof": "Histologie",
+   "eigenschappen": {
+    "inhoud": "Aan de buitenkant: chondrogene cellen van het perichondrium differentiëren tot chondroblasten, zetten matrix af tegen bestaand kraakbeen en worden chondrocyten."
+   },
+   "bron": "samenvatting Histologie H6 kraakbeen",
+   "verwar": [
+    "begrip-interstitiele-groei"
+   ]
+  }
+ ],
+ "figuren": [],
+ "functievragen": [],
+ "casussen": [
+  {
+   "id": "casus-hist6-01",
+   "tekst": "Je ziet een weefsel met veel lege ruimte, dunne vezels ver uit elkaar en kleine bloedvaatjes.",
+   "vraag": "Welk weefsel?",
+   "antwoord": "Losmazig bindweefsel.",
+   "bron": "samenvatting Histologie H6 ",
+   "hoofdstuk": "Hist6"
+  },
+  {
+   "id": "casus-hist6-02",
+   "tekst": "Waarom ziet een vetcel er op een paraffinecoupe uit als een zegelring?",
+   "vraag": "Beantwoord.",
+   "antwoord": "Alcohol en xyleen lossen het vet op: een lege vacuole met een smalle ring cytoplasma en de afgeplatte kern als ‘steen’ (artefact).",
+   "bron": "samenvatting Histologie H6 ",
+   "hoofdstuk": "Hist6"
+  },
+  {
+   "id": "casus-hist6-03",
+   "tekst": "Welk type kraakbeen vind je in de oorschelp, in de tussenwervelschijf en in het gewricht?",
+   "vraag": "Beantwoord.",
+   "antwoord": "Oorschelp: elastisch kraakbeen; tussenwervelschijf: fibreus kraakbeen; gewricht: hyalien kraakbeen.",
+   "bron": "samenvatting Histologie H6 ",
+   "hoofdstuk": "Hist6"
+  },
+  {
+   "id": "casus-hist6-04",
+   "tekst": "Een zeeman heeft tandvleesbloedingen en uitvallende tanden na maanden zonder vers fruit.",
+   "vraag": "Welke aandoening en welk mechanisme?",
+   "antwoord": "Scheurbuik: vitamine C-tekort verstoort de collageensynthese; fragiele bloedvatwanden.",
+   "bron": "samenvatting Histologie H6 ",
+   "hoofdstuk": "Hist6"
+  },
+  {
+   "id": "casus-hist6-05",
+   "tekst": "Een lange, magere patiënt met lange vingers en lakse gewrichten krijgt jaarlijks een echo van het hart.",
+   "vraag": "Welk syndroom en welk risico?",
+   "antwoord": "Marfan (fibrilline-1, FBN1): aorta-aneurysma dat kan scheuren.",
+   "bron": "samenvatting Histologie H6 ",
+   "hoofdstuk": "Hist6"
+  }
+ ],
+ "volgordes": [
+  {
+   "id": "volg-hist6-01",
+   "titel": "Collageenopbouw",
+   "vraag": "Zet van klein naar groot.",
+   "items": [
+    "Tropocollageen (triple helix)",
+    "Filament",
+    "Fibril",
+    "Collagene vezel"
+   ],
+   "bron": "samenvatting Histologie H6 ",
+   "hoofdstuk": "Hist6"
+  },
+  {
+   "id": "volg-hist6-02",
+   "titel": "Kraakbeenwand",
+   "vraag": "Zet van buiten naar binnen.",
+   "items": [
+    "Perichondrium",
+    "Chondrogene cellen",
+    "Chondroblasten",
+    "Chondrocyten in isogene groepen"
+   ],
+   "bron": "samenvatting Histologie H6 ",
+   "hoofdstuk": "Hist6"
+  }
+ ],
+ "leerstukken": [
+  {
+   "id": "ls-hist6-01",
+   "titel": "Mesenchym, cellen en matrix",
+   "tekst": "Bindweefsel ontstaat uit mesenchym. Fibroblast (actief), fibrocyt (rust) en myofibroblast (contractiel).",
+   "structuurIds": [
+    "begrip-kapstok",
+    "begrip-bw-functies",
+    "weefsel-mesenchym",
+    "weefsel-fibroblast",
+    "weefsel-fibrocyt",
+    "weefsel-myofibroblast"
+   ],
+   "bron": "samenvatting Histologie H6 ",
+   "hoofdstuk": "Hist6"
+  },
+  {
+   "id": "ls-hist6-02",
+   "titel": "Vezels",
+   "tekst": "Collageen I–IV, reticulaire en elastische vezels: touw, visnet, elastiek.",
+   "structuurIds": [
+    "begrip-collageen-i",
+    "begrip-collageen-ii",
+    "begrip-collageen-iii",
+    "begrip-collageen-iv",
+    "begrip-tropocollageen",
+    "begrip-collagene-vezels",
+    "begrip-reticulaire-vezels",
+    "begrip-elastische-vezels"
+   ],
+   "bron": "samenvatting Histologie H6 vezels",
+   "hoofdstuk": "Hist6"
+  },
+  {
+   "id": "ls-hist6-03",
+   "titel": "Gewone bindweefsels en aandoeningen",
+   "tekst": "Losmazig versus dens (geordend/niet-geordend/elastisch); scheurbuik en Marfan.",
+   "structuurIds": [
+    "weefsel-losmazig",
+    "weefsel-dens-bindweefsel",
+    "weefsel-dens-geordend",
+    "weefsel-dens-niet-geordend",
+    "begrip-scheurbuik",
+    "begrip-marfan",
+    "weefsel-muceus-bw"
+   ],
+   "bron": "samenvatting Histologie H6 gewone bindweefsels",
+   "hoofdstuk": "Hist6"
+  },
+  {
+   "id": "ls-hist6-04",
+   "titel": "Vetweefsel",
+   "tekst": "Wit (uniloculair) en bruin (multiloculair) vetweefsel; zegelringcel.",
+   "structuurIds": [
+    "weefsel-wit-vet",
+    "weefsel-bruin-vet",
+    "weefsel-lipocyt"
+   ],
+   "bron": "samenvatting Histologie H6 vetweefsel",
+   "hoofdstuk": "Hist6"
+  },
+  {
+   "id": "ls-hist6-05",
+   "titel": "Kraakbeen",
+   "tekst": "Hyalien, elastisch en fibreus kraakbeen; perichondrium; interstitiële en appositionele groei.",
+   "structuurIds": [
+    "weefsel-kraakbeen",
+    "weefsel-chondrocyt",
+    "weefsel-chondroplast",
+    "weefsel-hyalien",
+    "weefsel-elastisch-kraakbeen",
+    "weefsel-fibreus-kraakbeen",
+    "weefsel-perichondrium",
+    "weefsel-isogene-groep",
+    "begrip-interstitiele-groei",
+    "begrip-appositionele-groei"
+   ],
+   "bron": "samenvatting Histologie H6 kraakbeen",
+   "hoofdstuk": "Hist6"
+  }
+ ],
+ "lesuren": 6
+}

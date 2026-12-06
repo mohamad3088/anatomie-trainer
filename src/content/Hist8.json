@@ -1,0 +1,547 @@
+{
+ "hoofdstuk": "Hist8",
+ "titel": "Spierweefsel",
+ "vak": "histologie",
+ "structuren": [
+  {
+   "id": "begrip-spiervezel",
+   "naam": "spiervezel",
+   "type": "begrip",
+   "hoofdstuk": "Hist8",
+   "prof": "Histologie",
+   "eigenschappen": {
+    "inhoud": "Cel met contractiele functie; vezelvormig. Eigen namen met voorvoegsel sarco: sarcoplasma (cytoplasma), sarcoplasmatisch reticulum (SR) en sarcolemma (celmembraan)."
+   },
+   "bron": "samenvatting Histologie H8 ",
+   "synoniemen": [
+    "spiercel"
+   ]
+  },
+  {
+   "id": "weefsel-skeletspier",
+   "naam": "skeletspierweefsel",
+   "type": "weefsel",
+   "hoofdstuk": "Hist8",
+   "prof": "Histologie",
+   "eigenschappen": {
+    "inhoud": "Gestreept, willekeurig (somatisch zenuwstelsel), macroscopisch rood; cilindrisch, zeer lang (gemiddeld 3 cm, Ø 10–100 µm), veel (> 500) perifere (subsarcolemmale) kernen, basale membraan; T-tubuli en triaden; regeneratie beperkt via satellietcellen."
+   },
+   "bron": "samenvatting Histologie H8 ",
+   "verwar": [
+    "weefsel-hartspier",
+    "weefsel-glad"
+   ]
+  },
+  {
+   "id": "weefsel-hartspier",
+   "naam": "hartspierweefsel",
+   "type": "weefsel",
+   "hoofdstuk": "Hist8",
+   "prof": "Histologie",
+   "eigenschappen": {
+    "inhoud": "Gestreept, autonoom/autogeen; cilindrisch, kort (100–150 µm), vertakt, 1–2 centrale kernen, intercalaire schijven; T-tubuli (breed) maar geen triaden; geen satellietcellen: geen regeneratie (litteken). Op een dwarse doorsnede onderscheid je het van skeletspier vooral aan de centrale kern."
+   },
+   "bron": "samenvatting Histologie H8 ",
+   "verwar": [
+    "weefsel-skeletspier",
+    "weefsel-glad"
+   ]
+  },
+  {
+   "id": "weefsel-glad",
+   "naam": "glad spierweefsel",
+   "type": "weefsel",
+   "hoofdstuk": "Hist8",
+   "prof": "Histologie",
+   "eigenschappen": {
+    "inhoud": "Ongestreept, autonoom (deels, nexus, hormonen), macroscopisch wit; spoelvormig (20–200 µm), 1 centrale spoelvormige kern; caveolae i.p.v. T-tubuli; desmine-intermediaire filamenten; regeneratie variabel, het best. In wand van maag-darmstelsel, luchtwegen, urogenitale tractus, bloed- en lymfevaten."
+   },
+   "bron": "samenvatting Histologie H8 ",
+   "verwar": [
+    "weefsel-skeletspier",
+    "weefsel-hartspier"
+   ]
+  },
+  {
+   "id": "weefsel-endomysium",
+   "naam": "endomysium",
+   "type": "weefsel",
+   "hoofdstuk": "Hist8",
+   "prof": "Histologie",
+   "eigenschappen": {
+    "inhoud": "Dun bindweefsellaagje rond elke spiervezel."
+   },
+   "bron": "samenvatting Histologie H8 bouw van de spier",
+   "ezelsbruggetje": "Endo = binnenin (rond elke vezel), peri = rondom (de bundel), epi = erop (de hele spier).",
+   "verwar": [
+    "weefsel-perimysium",
+    "begrip-epimysium"
+   ]
+  },
+  {
+   "id": "weefsel-perimysium",
+   "naam": "perimysium",
+   "type": "weefsel",
+   "hoofdstuk": "Hist8",
+   "prof": "Histologie",
+   "eigenschappen": {
+    "inhoud": "Dikker bindweefsel rond een spierbundel (fascikel)."
+   },
+   "bron": "samenvatting Histologie H8 bouw van de spier",
+   "verwar": [
+    "weefsel-endomysium",
+    "begrip-epimysium"
+   ]
+  },
+  {
+   "id": "begrip-a-band",
+   "naam": "A-band",
+   "type": "begrip",
+   "hoofdstuk": "Hist8",
+   "prof": "Histologie",
+   "eigenschappen": {
+    "inhoud": "Donkere band: myosinefilamenten (dik, Ø 15 nm); middenin de bleke H-schijf met de M-streep."
+   },
+   "bron": "samenvatting Histologie H8 dwarsstreping",
+   "synoniemen": [
+    "anisotrope band"
+   ],
+   "verwar": [
+    "begrip-i-band"
+   ]
+  },
+  {
+   "id": "begrip-i-band",
+   "naam": "I-band",
+   "type": "begrip",
+   "hoofdstuk": "Hist8",
+   "prof": "Histologie",
+   "eigenschappen": {
+    "inhoud": "Heldere band met enkel actinefilamenten (dun, Ø 6 nm); middenin de donkere Z-schijf."
+   },
+   "bron": "samenvatting Histologie H8 dwarsstreping",
+   "synoniemen": [
+    "isotrope band"
+   ],
+   "verwar": [
+    "begrip-a-band"
+   ]
+  },
+  {
+   "id": "begrip-h-schijf",
+   "naam": "H-schijf",
+   "type": "begrip",
+   "hoofdstuk": "Hist8",
+   "prof": "Histologie",
+   "eigenschappen": {
+    "inhoud": "Bleke zone in het midden van de A-band: enkel myosine, geen actine; met de M-streep."
+   },
+   "bron": "samenvatting Histologie H8 dwarsstreping",
+   "synoniemen": [
+    "schijf van Hensen"
+   ]
+  },
+  {
+   "id": "begrip-z-schijf",
+   "naam": "Z-schijf",
+   "type": "begrip",
+   "hoofdstuk": "Hist8",
+   "prof": "Histologie",
+   "eigenschappen": {
+    "inhoud": "Donkere schijf in het midden van de I-band waar actinefilamenten verbonden zijn door actinebruggen."
+   },
+   "bron": "samenvatting Histologie H8 dwarsstreping"
+  },
+  {
+   "id": "begrip-myofibril",
+   "naam": "myofibril",
+   "type": "begrip",
+   "hoofdstuk": "Hist8",
+   "prof": "Histologie",
+   "eigenschappen": {
+    "inhoud": "Draadvormige structuur parallel aan de lengteas, bestaand uit evenwijdige myofilamenten (actine en myosine); lichtmicroscopisch niet afzonderlijk zichtbaar."
+   },
+   "bron": "samenvatting Histologie H8 dwarsstreping"
+  },
+  {
+   "id": "begrip-sliding-filament",
+   "naam": "sliding-filament-hypothese",
+   "type": "begrip",
+   "hoofdstuk": "Hist8",
+   "prof": "Histologie",
+   "eigenschappen": {
+    "inhoud": "Bij contractie schuiven de actinefilamenten tussen de myosinefilamenten naar het centrum van het sarcomeer: I-banden en H-banden worden smaller, A-banden blijven behouden; alle sarcomeren tegelijk korter. Myosinehoofdjes binden cyclisch aan actine; vrij Ca²⁺ maakt bindingsplaatsen vrij; loslaten verbruikt ATP."
+   },
+   "bron": "samenvatting Histologie H8 contractie",
+   "synoniemen": [
+    "Huxley"
+   ]
+  },
+  {
+   "id": "begrip-sr",
+   "naam": "sarcoplasmatisch reticulum",
+   "type": "begrip",
+   "hoofdstuk": "Hist8",
+   "prof": "Histologie",
+   "eigenschappen": {
+    "inhoud": "Regelt de hoeveelheid vrij Ca²⁺ in het sarcoplasma; terminale cisternen ringvormig rond de myofibril aan beide zijden van de A/I-grens."
+   },
+   "bron": "samenvatting Histologie H8 SR en triaden",
+   "synoniemen": [
+    "SR"
+   ]
+  },
+  {
+   "id": "begrip-t-tubulus",
+   "naam": "T-tubulus",
+   "type": "begrip",
+   "hoofdstuk": "Hist8",
+   "prof": "Histologie",
+   "eigenschappen": {
+    "inhoud": "Vingervormige instulping van het sarcolemma tussen twee terminale cisternen; een actiepotentiaal bereikt zo alle delen van de vezel tegelijk."
+   },
+   "bron": "samenvatting Histologie H8 SR en triaden"
+  },
+  {
+   "id": "begrip-triade",
+   "naam": "triade",
+   "type": "begrip",
+   "hoofdstuk": "Hist8",
+   "prof": "Histologie",
+   "eigenschappen": {
+    "inhoud": "Twee terminale cisternen + één T-tubulus; in skeletspier, niet in hartspier en gladde spier."
+   },
+   "bron": "samenvatting Histologie H8 SR en triaden"
+  },
+  {
+   "id": "weefsel-rode-vezel",
+   "naam": "rode spiervezel",
+   "type": "weefsel",
+   "hoofdstuk": "Hist8",
+   "prof": "Histologie",
+   "eigenschappen": {
+    "inhoud": "Kleiner, meer mitochondriën en myoglobine, oxidatieve fosforylering; trage tonische, langdurige contracties; houdingsspieren."
+   },
+   "bron": "samenvatting Histologie H8 types",
+   "synoniemen": [
+    "type I"
+   ],
+   "verwar": [
+    "weefsel-witte-vezel"
+   ]
+  },
+  {
+   "id": "weefsel-witte-vezel",
+   "naam": "witte spiervezel",
+   "type": "weefsel",
+   "hoofdstuk": "Hist8",
+   "prof": "Histologie",
+   "eigenschappen": {
+    "inhoud": "Groter, meer myofibrillen, SR en T-systeem, anaerobe glycolyse; vlugge fasische en krachtigere contracties."
+   },
+   "bron": "samenvatting Histologie H8 types",
+   "synoniemen": [
+    "type II"
+   ],
+   "verwar": [
+    "weefsel-rode-vezel"
+   ]
+  },
+  {
+   "id": "begrip-myotube",
+   "naam": "myotube",
+   "type": "begrip",
+   "hoofdstuk": "Hist8",
+   "prof": "Histologie",
+   "eigenschappen": {
+    "inhoud": "Mesenchymcellen → myoblasten die samensmelten; myotube met centrale kernen die later subsarcolemmaal migreren; syncytium (verklaart de grootte en veel kernen)."
+   },
+   "bron": "samenvatting Histologie H8 embryogenese",
+   "synoniemen": [
+    "sarcoblast"
+   ]
+  },
+  {
+   "id": "weefsel-satellietcel",
+   "naam": "satellietcel",
+   "type": "weefsel",
+   "hoofdstuk": "Hist8",
+   "prof": "Histologie",
+   "eigenschappen": {
+    "inhoud": "Kleine cellen tegen de spiervezel, binnen de basale membraan; regeneratie van skeletspier; aantal daalt met de leeftijd."
+   },
+   "bron": "samenvatting Histologie H8 regeneratie",
+   "synoniemen": [
+    "persisterende myoblast"
+   ]
+  },
+  {
+   "id": "begrip-hypertrofie",
+   "naam": "hypertrofie",
+   "type": "begrip",
+   "hoofdstuk": "Hist8",
+   "prof": "Histologie",
+   "eigenschappen": {
+    "inhoud": "Elke cel wordt groter (meer sarcoplasma en contractiele eiwitten) zonder meer cellen (bodybuilder). Omgekeerd: hypotrofie."
+   },
+   "bron": "samenvatting Histologie H8 groei",
+   "verwar": [
+    "begrip-hyperplasie"
+   ]
+  },
+  {
+   "id": "begrip-hyperplasie",
+   "naam": "hyperplasie",
+   "type": "begrip",
+   "hoofdstuk": "Hist8",
+   "prof": "Histologie",
+   "eigenschappen": {
+    "inhoud": "Het aantal cellen neemt toe; vooral vóór de geboorte en enkele maanden erna."
+   },
+   "bron": "samenvatting Histologie H8 groei",
+   "verwar": [
+    "begrip-hypertrofie"
+   ]
+  },
+  {
+   "id": "weefsel-motorische-eenheid-histo",
+   "naam": "motorische eenheid (histologie)",
+   "type": "weefsel",
+   "hoofdstuk": "Hist8",
+   "prof": "Histologie",
+   "eigenschappen": {
+    "inhoud": "Eén motorneuron + alle vezels die het bezenuwt; alle vezels van één type; bij oogspieren heeft elke vezel haar eigen motorneuron."
+   },
+   "bron": "samenvatting Histologie H8 bezenuwing"
+  },
+  {
+   "id": "weefsel-spierspoel",
+   "naam": "spierspoel",
+   "type": "weefsel",
+   "hoofdstuk": "Hist8",
+   "prof": "Histologie",
+   "eigenschappen": {
+    "inhoud": "Spoelvormige lengte- en spanningsreceptor (50–60 per skeletspier) met bindweefselkapsel rond 2–10 intrafusale vezels (kernzak- en kernkettingvezels), parallel aan de extrafusale vezels; rek geeft via het ruggenmerg een contractiesignaal."
+   },
+   "bron": "samenvatting Histologie H8 bezenuwing",
+   "verwar": [
+    "weefsel-peesspoel"
+   ]
+  },
+  {
+   "id": "weefsel-peesspoel",
+   "naam": "peesspoel",
+   "type": "weefsel",
+   "hoofdstuk": "Hist8",
+   "prof": "Histologie",
+   "eigenschappen": {
+    "inhoud": "Dicht bij de spier-pees-junctie; minder gevoelig; verhindert dat de spier losscheurt van de pees."
+   },
+   "bron": "samenvatting Histologie H8 bezenuwing",
+   "verwar": [
+    "weefsel-spierspoel"
+   ]
+  },
+  {
+   "id": "begrip-intercalaire-schijf",
+   "naam": "intercalaire schijf",
+   "type": "begrip",
+   "hoofdstuk": "Hist8",
+   "prof": "Histologie",
+   "eigenschappen": {
+    "inhoud": "Dense zwarte strepen tussen twee hartspiervezels, trapvormig: transversaal desmosomen en zonulae adhaerentes (aanhechting), lateraal nexus (snelle prikkeldoorgifte): functioneel syncytium."
+   },
+   "bron": "samenvatting Histologie H8 hartspier"
+  },
+  {
+   "id": "begrip-impulsvormend",
+   "naam": "impulsvormend stelsel",
+   "type": "begrip",
+   "hoofdstuk": "Hist8",
+   "prof": "Histologie",
+   "eigenschappen": {
+    "inhoud": "Pacemakers: sinusknoop en AV-knoop (gewijzigde hartspiercellen)."
+   },
+   "bron": "samenvatting Histologie H8 hartspier",
+   "verwar": [
+    "begrip-impulsgeleidend"
+   ]
+  },
+  {
+   "id": "begrip-impulsgeleidend",
+   "naam": "impulsgeleidend stelsel",
+   "type": "begrip",
+   "hoofdstuk": "Hist8",
+   "prof": "Histologie",
+   "eigenschappen": {
+    "inhoud": "Bundel van His met Purkinjevezels (gewijzigde hartspiercellen), via gap junctions."
+   },
+   "bron": "samenvatting Histologie H8 hartspier",
+   "verwar": [
+    "begrip-impulsvormend"
+   ]
+  },
+  {
+   "id": "begrip-caveolae",
+   "naam": "caveolae",
+   "type": "begrip",
+   "hoofdstuk": "Hist8",
+   "prof": "Histologie",
+   "eigenschappen": {
+    "inhoud": "Instulpingen van het sarcolemma van gladde spiercellen; homoloog van de T-tubuli."
+   },
+   "bron": "samenvatting Histologie H8 glad spierweefsel"
+  }
+ ],
+ "figuren": [],
+ "functievragen": [],
+ "casussen": [
+  {
+   "id": "casus-hist8-01",
+   "tekst": "Wat gebeurt er met de banden van een sarcomeer bij contractie?",
+   "vraag": "Beantwoord.",
+   "antwoord": "I-banden en H-banden worden smaller, A-banden blijven behouden (actine schuift tussen myosine).",
+   "bron": "samenvatting Histologie H8 ",
+   "hoofdstuk": "Hist8"
+  },
+  {
+   "id": "casus-hist8-02",
+   "tekst": "Hoe onderscheid je op een dwarse doorsnede hartspier van skeletspier?",
+   "vraag": "Beantwoord.",
+   "antwoord": "Hartspier: centrale kern (en kleinere cellen); skeletspier: perifere kernen.",
+   "bron": "samenvatting Histologie H8 ",
+   "hoofdstuk": "Hist8"
+  },
+  {
+   "id": "casus-hist8-03",
+   "tekst": "Waarom regenereert hartspier niet en skeletspier een beetje?",
+   "vraag": "Beantwoord.",
+   "antwoord": "Skeletspier heeft satellietcellen (persisterende myoblasten); hartspier niet: na een infarct ontstaat een litteken.",
+   "bron": "samenvatting Histologie H8 ",
+   "hoofdstuk": "Hist8"
+  },
+  {
+   "id": "casus-hist8-04",
+   "tekst": "Een dwarse doorsnede toont een bindweefsellaag rond een groep vezels.",
+   "vraag": "Welke laag?",
+   "antwoord": "Perimysium (rond een bundel).",
+   "bron": "samenvatting Histologie H8 ",
+   "hoofdstuk": "Hist8"
+  },
+  {
+   "id": "casus-hist8-05",
+   "tekst": "Een spierbiopt toont een dambordpatroon bij ATPase.",
+   "vraag": "Wat zie je?",
+   "antwoord": "De verdeling van vezeltypes I en II (rood en wit); bij spierziekte kan een type ontbreken.",
+   "bron": "samenvatting Histologie H8 ",
+   "hoofdstuk": "Hist8"
+  }
+ ],
+ "volgordes": [
+  {
+   "id": "volg-hist8-01",
+   "titel": "Bouw van een spier",
+   "vraag": "Zet van groot naar klein.",
+   "items": [
+    "Spier (epimysium)",
+    "Spierbundel (perimysium)",
+    "Spiervezel (endomysium)",
+    "Myofibril",
+    "Myofilament"
+   ],
+   "bron": "samenvatting Histologie H8 ",
+   "hoofdstuk": "Hist8"
+  },
+  {
+   "id": "volg-hist8-02",
+   "titel": "Skeletspierembryogenese",
+   "vraag": "Zet in volgorde.",
+   "items": [
+    "Mesenchymcel",
+    "Myoblast",
+    "Myotube met centrale kernen",
+    "Spiervezel met subsarcolemmale kernen"
+   ],
+   "bron": "samenvatting Histologie H8 ",
+   "hoofdstuk": "Hist8"
+  }
+ ],
+ "leerstukken": [
+  {
+   "id": "ls-hist8-01",
+   "titel": "Drie soorten spierweefsel",
+   "tekst": "Skeletspier (gestreept, perifere kernen), hartspier (gestreept, centrale kern, intercalaire schijven) en gladde spier (ongestreept, spoelvormig, centrale kern).",
+   "structuurIds": [
+    "begrip-spiervezel",
+    "weefsel-skeletspier",
+    "weefsel-hartspier",
+    "weefsel-glad"
+   ],
+   "bron": "samenvatting Histologie H8 ",
+   "hoofdstuk": "Hist8"
+  },
+  {
+   "id": "ls-hist8-02",
+   "titel": "Bouw van skeletspier",
+   "tekst": "Endomysium rond elke vezel, perimysium rond de bundel, epimysium rond de spier.",
+   "structuurIds": [
+    "weefsel-endomysium",
+    "weefsel-perimysium",
+    "begrip-epimysium"
+   ],
+   "bron": "samenvatting Histologie H8 bouw van de spier",
+   "hoofdstuk": "Hist8"
+  },
+  {
+   "id": "ls-hist8-03",
+   "titel": "Sarcomeer en contractie",
+   "tekst": "A-band, I-band, H-schijf, M-streep en Z-schijf; sliding-filament; SR, T-tubuli en triaden.",
+   "structuurIds": [
+    "begrip-a-band",
+    "begrip-i-band",
+    "begrip-h-schijf",
+    "begrip-z-schijf",
+    "begrip-sarcomeer",
+    "begrip-myofibril",
+    "begrip-sliding-filament",
+    "begrip-sr",
+    "begrip-t-tubulus",
+    "begrip-triade"
+   ],
+   "bron": "samenvatting Histologie H8 dwarsstreping",
+   "hoofdstuk": "Hist8"
+  },
+  {
+   "id": "ls-hist8-04",
+   "titel": "Vezeltypes, groei en bezenuwing",
+   "tekst": "Rode (oxidatief) en witte (glycolytisch) vezels; satellietcellen; motorische eenheid; spier- en peesspoelen.",
+   "structuurIds": [
+    "weefsel-rode-vezel",
+    "weefsel-witte-vezel",
+    "begrip-myotube",
+    "weefsel-satellietcel",
+    "begrip-hypertrofie",
+    "begrip-hyperplasie",
+    "weefsel-motorische-eenheid-histo",
+    "weefsel-spierspoel",
+    "weefsel-peesspoel"
+   ],
+   "bron": "samenvatting Histologie H8 types",
+   "hoofdstuk": "Hist8"
+  },
+  {
+   "id": "ls-hist8-05",
+   "titel": "Hart- en gladde spier",
+   "tekst": "Intercalaire schijven en het impulsstelsel van het hart; caveolae in gladde spier.",
+   "structuurIds": [
+    "begrip-intercalaire-schijf",
+    "begrip-impulsvormend",
+    "begrip-impulsgeleidend",
+    "begrip-caveolae"
+   ],
+   "bron": "samenvatting Histologie H8 hartspier",
+   "hoofdstuk": "Hist8"
+  }
+ ],
+ "lesuren": 4
+}

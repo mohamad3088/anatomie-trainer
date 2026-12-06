@@ -1,0 +1,1176 @@
+{
+ "hoofdstuk": "H1",
+ "titel": "Algemene anatomische begrippen",
+ "vak": "anatomie",
+ "structuren": [
+  {
+   "id": "begrip-sagittaal-vlak",
+   "naam": "sagittaal vlak",
+   "type": "begrip",
+   "hoofdstuk": "H1",
+   "prof": "Moke",
+   "eigenschappen": {
+    "inhoud": "Gevormd door de verticale en de sagittale as; verdeelt het lichaam in links en rechts. Precies door het midden = mediaan of midsagittaal vlak; ernaast = parasagittaal vlak."
+   },
+   "bron": "H1 dia 2",
+   "nederlands": "verdeelt het lichaam in links en rechts",
+   "etymologie": "sagitta = pijl (Lat.)",
+   "ezelsbruggetje": "sagitta = pijl. Een pijl die je van voor in het lichaam schiet, vliegt langs de sagittale as.",
+   "verwar": [
+    "begrip-frontaal-vlak",
+    "begrip-transversaal-vlak"
+   ]
+  },
+  {
+   "id": "begrip-frontaal-vlak",
+   "naam": "frontaal vlak",
+   "type": "begrip",
+   "hoofdstuk": "H1",
+   "prof": "Moke",
+   "eigenschappen": {
+    "inhoud": "Gevormd door de verticale en de transversale as; verdeelt het lichaam in voor en achter."
+   },
+   "bron": "H1 dia 2",
+   "synoniemen": [
+    "coronaal vlak"
+   ],
+   "verwar": [
+    "begrip-sagittaal-vlak",
+    "begrip-transversaal-vlak"
+   ]
+  },
+  {
+   "id": "begrip-transversaal-vlak",
+   "naam": "transversaal vlak",
+   "type": "begrip",
+   "hoofdstuk": "H1",
+   "prof": "Moke",
+   "eigenschappen": {
+    "inhoud": "Gevormd door beide horizontale assen; verdeelt het lichaam in boven en onder.",
+    "klinisch": [
+     "Bij een dwarse doorsnede (bv. CT) altijd nagaan op welk niveau je zit en of je van boven (vogelperspectief) of van onder (kikkerperspectief) kijkt."
+    ]
+   },
+   "bron": "H1 dia 2",
+   "synoniemen": [
+    "axiaal vlak",
+    "dwars vlak"
+   ],
+   "verwar": [
+    "begrip-sagittaal-vlak",
+    "begrip-frontaal-vlak"
+   ]
+  },
+  {
+   "id": "begrip-verticale-as",
+   "naam": "verticale as",
+   "type": "begrip",
+   "hoofdstuk": "H1",
+   "prof": "Moke",
+   "eigenschappen": {
+    "inhoud": "Loopt van boven naar onder."
+   },
+   "bron": "H1 dia 2",
+   "synoniemen": [
+    "longitudinale as",
+    "craniocaudale as"
+   ]
+  },
+  {
+   "id": "begrip-transversale-as",
+   "naam": "transversale as",
+   "type": "begrip",
+   "hoofdstuk": "H1",
+   "prof": "Moke",
+   "eigenschappen": {
+    "inhoud": "Loopt van links naar rechts; flexie en extensie gebeuren eromheen."
+   },
+   "bron": "H1 dia 2"
+  },
+  {
+   "id": "begrip-sagittale-as",
+   "naam": "sagittale as",
+   "type": "begrip",
+   "hoofdstuk": "H1",
+   "prof": "Moke",
+   "eigenschappen": {
+    "inhoud": "Loopt van voor naar achter; abductie en adductie gebeuren eromheen."
+   },
+   "bron": "H1 dia 2"
+  },
+  {
+   "id": "begrip-anatomische-positie",
+   "naam": "anatomische positie",
+   "type": "begrip",
+   "hoofdstuk": "H1",
+   "prof": "Moke",
+   "eigenschappen": {
+    "inhoud": "Rechtop, gezicht en ogen naar voren, armen langs het lichaam met de handpalmen naar voren, benen parallel en voeten plat op de grond met de tenen naar voren."
+   },
+   "bron": "H1 dia 2"
+  },
+  {
+   "id": "begrip-anterior",
+   "naam": "anterior",
+   "type": "begrip",
+   "hoofdstuk": "H1",
+   "prof": "Moke",
+   "eigenschappen": {
+    "inhoud": "Vooraan (venter = buik)."
+   },
+   "bron": "H1 dia 3",
+   "synoniemen": [
+    "ventraal"
+   ],
+   "verwar": [
+    "begrip-posterior"
+   ]
+  },
+  {
+   "id": "begrip-posterior",
+   "naam": "posterior",
+   "type": "begrip",
+   "hoofdstuk": "H1",
+   "prof": "Moke",
+   "eigenschappen": {
+    "inhoud": "Achteraan (dorsum = rug)."
+   },
+   "bron": "H1 dia 3",
+   "synoniemen": [
+    "dorsaal"
+   ],
+   "verwar": [
+    "begrip-anterior"
+   ]
+  },
+  {
+   "id": "begrip-superior",
+   "naam": "superior",
+   "type": "begrip",
+   "hoofdstuk": "H1",
+   "prof": "Moke",
+   "eigenschappen": {
+    "inhoud": "Boven (cranium = schedel)."
+   },
+   "bron": "H1 dia 3",
+   "synoniemen": [
+    "craniaal"
+   ],
+   "verwar": [
+    "begrip-inferior"
+   ]
+  },
+  {
+   "id": "begrip-inferior",
+   "naam": "inferior",
+   "type": "begrip",
+   "hoofdstuk": "H1",
+   "prof": "Moke",
+   "eigenschappen": {
+    "inhoud": "Onder (cauda = staart)."
+   },
+   "bron": "H1 dia 3",
+   "synoniemen": [
+    "caudaal"
+   ],
+   "verwar": [
+    "begrip-superior"
+   ]
+  },
+  {
+   "id": "begrip-mediaal",
+   "naam": "mediaal",
+   "type": "begrip",
+   "hoofdstuk": "H1",
+   "prof": "Moke",
+   "eigenschappen": {
+    "inhoud": "Naar de middellijn toe; mediaan = precies op de middellijn."
+   },
+   "bron": "H1 dia 3",
+   "verwar": [
+    "begrip-lateraal"
+   ]
+  },
+  {
+   "id": "begrip-lateraal",
+   "naam": "lateraal",
+   "type": "begrip",
+   "hoofdstuk": "H1",
+   "prof": "Moke",
+   "eigenschappen": {
+    "inhoud": "Weg van de middellijn."
+   },
+   "bron": "H1 dia 3",
+   "verwar": [
+    "begrip-mediaal"
+   ]
+  },
+  {
+   "id": "begrip-proximaal",
+   "naam": "proximaal",
+   "type": "begrip",
+   "hoofdstuk": "H1",
+   "prof": "Moke",
+   "eigenschappen": {
+    "inhoud": "Dichter bij de romp (ledematen)."
+   },
+   "bron": "H1 dia 3",
+   "verwar": [
+    "begrip-distaal"
+   ]
+  },
+  {
+   "id": "begrip-distaal",
+   "naam": "distaal",
+   "type": "begrip",
+   "hoofdstuk": "H1",
+   "prof": "Moke",
+   "eigenschappen": {
+    "inhoud": "Verder van de romp (ledematen)."
+   },
+   "bron": "H1 dia 3",
+   "verwar": [
+    "begrip-proximaal"
+   ]
+  },
+  {
+   "id": "begrip-palmair",
+   "naam": "palmair",
+   "type": "begrip",
+   "hoofdstuk": "H1",
+   "prof": "Moke",
+   "eigenschappen": {
+    "inhoud": "Naar de handpalm toe (voet: plantair, naar de voetzool).",
+    "klinisch": [
+     "Palmair betekent handpalm; de pols is carpaal."
+    ]
+   },
+   "bron": "H1 dia 3",
+   "letOp": [
+    "De Toledo-tekst zegt ‘palmair: met betrekking tot de pols’. Palmair betekent handpalm; de pols is carpaal. De zin ‘de axiale regio bestaat uit de regio's vanaf de oksels tot aan de botten’ is verhaspeld: axiaal = hoofd, hals en romp."
+   ]
+  },
+  {
+   "id": "begrip-radiaal",
+   "naam": "radiaal",
+   "type": "begrip",
+   "hoofdstuk": "H1",
+   "prof": "Moke",
+   "eigenschappen": {
+    "inhoud": "Duimzijde (= lateraal) in onderarm en hand; ulnair = pinkzijde (= mediaal)."
+   },
+   "bron": "H1 dia 3"
+  },
+  {
+   "id": "begrip-ipsilateraal",
+   "naam": "ipsilateraal",
+   "type": "begrip",
+   "hoofdstuk": "H1",
+   "prof": "Moke",
+   "eigenschappen": {
+    "inhoud": "Aan dezelfde zijde."
+   },
+   "bron": "H1 dia 3",
+   "synoniemen": [
+    "homolateraal"
+   ],
+   "verwar": [
+    "begrip-contralateraal"
+   ]
+  },
+  {
+   "id": "begrip-contralateraal",
+   "naam": "contralateraal",
+   "type": "begrip",
+   "hoofdstuk": "H1",
+   "prof": "Moke",
+   "eigenschappen": {
+    "inhoud": "Aan de andere zijde."
+   },
+   "bron": "H1 dia 3",
+   "synoniemen": [
+    "heterolateraal"
+   ],
+   "verwar": [
+    "begrip-ipsilateraal"
+   ]
+  },
+  {
+   "id": "begrip-axiale-regio",
+   "naam": "axiale regio",
+   "type": "begrip",
+   "hoofdstuk": "H1",
+   "prof": "Moke",
+   "eigenschappen": {
+    "inhoud": "De centrale as: hoofd (cefaal), hals (cervicaal), borst (thoracaal), onderrug (lumbaal), buik (abdominaal), sacrum en os coccygis."
+   },
+   "bron": "H1 dia 3",
+   "verwar": [
+    "begrip-appendiculaire-regio"
+   ]
+  },
+  {
+   "id": "begrip-appendiculaire-regio",
+   "naam": "appendiculaire regio",
+   "type": "begrip",
+   "hoofdstuk": "H1",
+   "prof": "Moke",
+   "eigenschappen": {
+    "inhoud": "De ledematen die aan de as hangen."
+   },
+   "bron": "H1 dia 3",
+   "verwar": [
+    "begrip-axiale-regio"
+   ]
+  },
+  {
+   "id": "begrip-flexie",
+   "naam": "flexie",
+   "type": "begrip",
+   "hoofdstuk": "H1",
+   "prof": "Moke",
+   "eigenschappen": {
+    "inhoud": "Buigen: rond de transversale as in het sagittale vlak. Aan de enkel: plantairflexie."
+   },
+   "bron": "H1 dia 4",
+   "verwar": [
+    "begrip-extensie"
+   ]
+  },
+  {
+   "id": "begrip-extensie",
+   "naam": "extensie",
+   "type": "begrip",
+   "hoofdstuk": "H1",
+   "prof": "Moke",
+   "eigenschappen": {
+    "inhoud": "Strekken: rond de transversale as in het sagittale vlak. Aan de enkel: dorsiflexie."
+   },
+   "bron": "H1 dia 4",
+   "verwar": [
+    "begrip-flexie"
+   ]
+  },
+  {
+   "id": "begrip-abductie",
+   "naam": "abductie",
+   "type": "begrip",
+   "hoofdstuk": "H1",
+   "prof": "Moke",
+   "eigenschappen": {
+    "inhoud": "Afvoeren (weg van het lichaam): rond de sagittale as in het frontale vlak."
+   },
+   "bron": "H1 dia 4",
+   "verwar": [
+    "begrip-adductie"
+   ]
+  },
+  {
+   "id": "begrip-adductie",
+   "naam": "adductie",
+   "type": "begrip",
+   "hoofdstuk": "H1",
+   "prof": "Moke",
+   "eigenschappen": {
+    "inhoud": "Aanvoeren: rond de sagittale as in het frontale vlak."
+   },
+   "bron": "H1 dia 4",
+   "verwar": [
+    "begrip-abductie"
+   ]
+  },
+  {
+   "id": "begrip-rotatie",
+   "naam": "rotatie",
+   "type": "begrip",
+   "hoofdstuk": "H1",
+   "prof": "Moke",
+   "eigenschappen": {
+    "inhoud": "Rond de verticale as in het transversale vlak; aan schouder en heup endorotatie (naar binnen) en exorotatie (naar buiten)."
+   },
+   "bron": "H1 dia 4"
+  },
+  {
+   "id": "begrip-endorotatie",
+   "naam": "endorotatie",
+   "type": "begrip",
+   "hoofdstuk": "H1",
+   "prof": "Moke",
+   "eigenschappen": {
+    "inhoud": "Rotatie naar binnen.",
+    "klinisch": [
+     "Bij endorotatie van de heup draait het onderbeen naar buiten, bij exorotatie naar binnen. Kijk naar wat het dijbeen doet, niet het onderbeen."
+    ]
+   },
+   "bron": "H1 dia 4",
+   "letOp": [
+    "Bij de heup verwarren studenten endo- en exorotatie in zit. Bij endorotatie van de heup draait het onderbeen naar buiten, bij exorotatie naar binnen. Kijk naar wat het dijbeen doet, niet het onderbeen (les)."
+   ],
+   "verwar": [
+    "begrip-exorotatie"
+   ]
+  },
+  {
+   "id": "begrip-exorotatie",
+   "naam": "exorotatie",
+   "type": "begrip",
+   "hoofdstuk": "H1",
+   "prof": "Moke",
+   "eigenschappen": {
+    "inhoud": "Rotatie naar buiten."
+   },
+   "bron": "H1 dia 4",
+   "verwar": [
+    "begrip-endorotatie"
+   ]
+  },
+  {
+   "id": "begrip-circumductie",
+   "naam": "circumductie",
+   "type": "begrip",
+   "hoofdstuk": "H1",
+   "prof": "Moke",
+   "eigenschappen": {
+    "inhoud": "Cirkelbeweging die flexie, abductie, extensie en adductie combineert (kogelgewrichten, duim)."
+   },
+   "bron": "H1 dia 4"
+  },
+  {
+   "id": "begrip-lateroflexie",
+   "naam": "lateroflexie",
+   "type": "begrip",
+   "hoofdstuk": "H1",
+   "prof": "Moke",
+   "eigenschappen": {
+    "inhoud": "Zijwaarts buigen van nek en romp."
+   },
+   "bron": "H1 dia 4"
+  },
+  {
+   "id": "begrip-pronatie",
+   "naam": "pronatie",
+   "type": "begrip",
+   "hoofdstuk": "H1",
+   "prof": "Moke",
+   "eigenschappen": {
+    "inhoud": "Handrug naar boven."
+   },
+   "bron": "H1 dia 4",
+   "verwar": [
+    "begrip-supinatie"
+   ]
+  },
+  {
+   "id": "begrip-supinatie",
+   "naam": "supinatie",
+   "type": "begrip",
+   "hoofdstuk": "H1",
+   "prof": "Moke",
+   "eigenschappen": {
+    "inhoud": "Handpalm naar boven."
+   },
+   "bron": "H1 dia 4",
+   "verwar": [
+    "begrip-pronatie"
+   ]
+  },
+  {
+   "id": "begrip-eversie",
+   "naam": "eversie",
+   "type": "begrip",
+   "hoofdstuk": "H1",
+   "prof": "Moke",
+   "eigenschappen": {
+    "inhoud": "Voetzool naar buiten."
+   },
+   "bron": "H1 dia 4",
+   "verwar": [
+    "begrip-inversie"
+   ]
+  },
+  {
+   "id": "begrip-inversie",
+   "naam": "inversie",
+   "type": "begrip",
+   "hoofdstuk": "H1",
+   "prof": "Moke",
+   "eigenschappen": {
+    "inhoud": "Voetzool naar binnen."
+   },
+   "bron": "H1 dia 4",
+   "verwar": [
+    "begrip-eversie"
+   ]
+  },
+  {
+   "id": "begrip-protractie",
+   "naam": "protractie",
+   "type": "begrip",
+   "hoofdstuk": "H1",
+   "prof": "Moke",
+   "eigenschappen": {
+    "inhoud": "Naar voor brengen (bv. schouder, kin)."
+   },
+   "bron": "H1 dia 4",
+   "verwar": [
+    "begrip-retractie"
+   ]
+  },
+  {
+   "id": "begrip-retractie",
+   "naam": "retractie",
+   "type": "begrip",
+   "hoofdstuk": "H1",
+   "prof": "Moke",
+   "eigenschappen": {
+    "inhoud": "Naar achter brengen."
+   },
+   "bron": "H1 dia 4",
+   "verwar": [
+    "begrip-protractie"
+   ]
+  },
+  {
+   "id": "bot-longa",
+   "naam": "ossa longa",
+   "type": "begrip",
+   "hoofdstuk": "H1",
+   "prof": "Moke",
+   "eigenschappen": {
+    "inhoud": "Voorbeelden: humerus en femur. Schacht (diafyse), twee epifysen, metafyse."
+   },
+   "bron": "H1 dia 5",
+   "nederlands": "lange beenderen (pijpbeenderen)"
+  },
+  {
+   "id": "bot-brevia",
+   "naam": "ossa brevia",
+   "type": "begrip",
+   "hoofdstuk": "H1",
+   "prof": "Moke",
+   "eigenschappen": {
+    "inhoud": "Cuboïdaal, bv. hand- en voetwortelbeentjes: spongiosa met dunne compacta-schil."
+   },
+   "bron": "H1 dia 5",
+   "nederlands": "korte beenderen"
+  },
+  {
+   "id": "bot-plana",
+   "naam": "ossa plana",
+   "type": "begrip",
+   "hoofdstuk": "H1",
+   "prof": "Moke",
+   "eigenschappen": {
+    "inhoud": "Bv. schedel, sternum, scapula: twee compacta-lagen (tabula externa en interna) met daartussen spongiosa (diploë)."
+   },
+   "bron": "H1 dia 5",
+   "nederlands": "platte beenderen"
+  },
+  {
+   "id": "bot-irregularia",
+   "naam": "ossa irregularia",
+   "type": "begrip",
+   "hoofdstuk": "H1",
+   "prof": "Moke",
+   "eigenschappen": {
+    "inhoud": "Bv. wervels, os sphenoidale."
+   },
+   "bron": "H1 dia 5",
+   "nederlands": "onregelmatige beenderen"
+  },
+  {
+   "id": "bot-sesamoidea",
+   "naam": "ossa sesamoidea",
+   "type": "begrip",
+   "hoofdstuk": "H1",
+   "prof": "Moke",
+   "eigenschappen": {
+    "inhoud": "Kleine botjes in een pees (bv. patella): verminderen wrijving, verbeteren de trekrichting van de spier en beschermen de pees."
+   },
+   "bron": "H1 dia 5",
+   "nederlands": "sesambeenderen"
+  },
+  {
+   "id": "bot-diafyse",
+   "naam": "diafyse",
+   "type": "begrip",
+   "hoofdstuk": "H1",
+   "prof": "Moke",
+   "eigenschappen": {
+    "inhoud": "Schacht van een lang bot; compacta het dikst in het midden."
+   },
+   "bron": "H1 dia 5",
+   "nederlands": "schacht van een lang bot",
+   "verwar": [
+    "bot-epifyse"
+   ]
+  },
+  {
+   "id": "bot-epifyse",
+   "naam": "epifyse",
+   "type": "begrip",
+   "hoofdstuk": "H1",
+   "prof": "Moke",
+   "eigenschappen": {
+    "inhoud": "Verbreed uiteinde, bedekt met hyalien gewrichtskraakbeen."
+   },
+   "bron": "H1 dia 5",
+   "nederlands": "uiteinde van een lang bot",
+   "verwar": [
+    "bot-diafyse"
+   ]
+  },
+  {
+   "id": "bot-periost",
+   "naam": "periost",
+   "type": "begrip",
+   "hoofdstuk": "H1",
+   "prof": "Moke",
+   "eigenschappen": {
+    "inhoud": "Dik, rijk bevloeid en bezenuwd beenvlies (behalve op de gewrichtsvlakken); maakt nieuw bot aan; pezen en ligamenten hechten erop met vezels van Sharpey.",
+    "klinisch": [
+     "Botweefsel zelf bevat geen pijnzenuwen: de pijn bij een fractuur komt van het gescheurde periost."
+    ]
+   },
+   "bron": "H1 dia 5",
+   "nederlands": "beenvlies"
+  },
+  {
+   "id": "bot-skelet",
+   "naam": "skelet",
+   "type": "begrip",
+   "hoofdstuk": "H1",
+   "prof": "Moke",
+   "eigenschappen": {
+    "inhoud": "206 botten; axiaal skelet 80 (schedel, wervelkolom, thorax); 7 cervicale, 12 thoracale, 5 lumbale wervels; sacrum = 5 vergroeide wervels; 7 paar ware ribben, 3 paar valse (rib 8–10), 2 paar zwevende (rib 11–12). Vijf functies: steun, bescherming, hefboomwerking, bloedcelaanmaak, reservoir voor calcium en fosfaat."
+   },
+   "bron": "H1 dia 5",
+   "nederlands": "skelet",
+   "letOp": [
+    "In de kennisclip klinkt het alsof het sacrum vier vergroeide delen (S1–S4) heeft. Het sacrum bestaat uit vijf vergroeide sacrale wervels (S1–S5)."
+   ]
+  },
+  {
+   "id": "gewricht-sutura-type",
+   "naam": "sutura",
+   "type": "gewricht",
+   "hoofdstuk": "H1",
+   "prof": "Moke",
+   "eigenschappen": {
+    "inhoud": "Fibreus; getande naad zonder beweging (schedel, verbeent na ongeveer 30 jaar). Synarthrose."
+   },
+   "bron": "H1 dia 8",
+   "nederlands": "naad"
+  },
+  {
+   "id": "gewricht-syndesmose",
+   "naam": "syndesmose",
+   "type": "gewricht",
+   "hoofdstuk": "H1",
+   "prof": "Moke",
+   "eigenschappen": {
+    "inhoud": "Fibreus; band van collageen bindweefsel (membrana interossea tussen radius en ulna, tibiofibulaire syndesmose). Amfiarthrose."
+   },
+   "bron": "H1 dia 8",
+   "nederlands": "bindweefselverbinding"
+  },
+  {
+   "id": "gewricht-synchondrose",
+   "naam": "synchondrose",
+   "type": "gewricht",
+   "hoofdstuk": "H1",
+   "prof": "Moke",
+   "eigenschappen": {
+    "inhoud": "Kraakbeen, hyalien, rigide: groeischijf (tijdelijk), rib 1–manubrium (permanent). Synarthrose."
+   },
+   "bron": "H1 dia 8",
+   "nederlands": "kraakbeenverbinding (hyalien)",
+   "verwar": [
+    "gewricht-symfyse"
+   ]
+  },
+  {
+   "id": "gewricht-symfyse",
+   "naam": "symfyse",
+   "type": "gewricht",
+   "hoofdstuk": "H1",
+   "prof": "Moke",
+   "eigenschappen": {
+    "inhoud": "Vezelkraakbeen; kleine beweging: symphysis pubis, tussenwervelschijven. Amfiarthrose."
+   },
+   "bron": "H1 dia 8",
+   "nederlands": "vezelkraakbeenverbinding",
+   "verwar": [
+    "gewricht-synchondrose"
+   ]
+  },
+  {
+   "id": "gewricht-synoviaal",
+   "naam": "synoviaal gewricht",
+   "type": "gewricht",
+   "hoofdstuk": "H1",
+   "prof": "Moke",
+   "eigenschappen": {
+    "inhoud": "Gewrichtsholte tussen de botten; hyalien kraakbeen; kapsel met membrana fibrosa (buiten, stevig) en membrana synovialis (binnen, produceert synovia); vrije beweging.",
+    "klinisch": [
+     "Synovitis: ontstoken synovium, gewricht rood, warm en gezwollen (infectie bv. ziekte van Lyme, of auto-immuniteit)."
+    ]
+   },
+   "bron": "H1 dia 8",
+   "nederlands": "echt gewricht (diarthrose)"
+  },
+  {
+   "id": "gewricht-scharnier",
+   "naam": "scharniergewricht",
+   "type": "gewricht",
+   "hoofdstuk": "H1",
+   "prof": "Moke",
+   "eigenschappen": {
+    "inhoud": "Eénassig; as loodrecht op de botten zoals een deurscharnier (falangen, enkelgewricht)."
+   },
+   "bron": "H1 dia 8",
+   "nederlands": "eénassig; as loodrecht op de botten",
+   "verwar": [
+    "gewricht-rolgewricht"
+   ]
+  },
+  {
+   "id": "gewricht-rolgewricht",
+   "naam": "rolgewricht",
+   "type": "gewricht",
+   "hoofdstuk": "H1",
+   "prof": "Moke",
+   "eigenschappen": {
+    "inhoud": "Eénassig; as evenwijdig met de botten zoals een deurknop (art. radioulnaris proximalis, art. atlantoaxialis mediana)."
+   },
+   "bron": "H1 dia 8",
+   "synoniemen": [
+    "draaigewricht"
+   ],
+   "nederlands": "eénassig; as evenwijdig met de botten",
+   "verwar": [
+    "gewricht-scharnier"
+   ]
+  },
+  {
+   "id": "gewricht-zadel",
+   "naam": "zadelgewricht",
+   "type": "gewricht",
+   "hoofdstuk": "H1",
+   "prof": "Moke",
+   "eigenschappen": {
+    "inhoud": "Tweeassig; bol in de ene richting en hol in de andere (art. carpometacarpea van de duim)."
+   },
+   "bron": "H1 dia 8",
+   "nederlands": "tweeassig",
+   "verwar": [
+    "gewricht-ellipsoid"
+   ]
+  },
+  {
+   "id": "gewricht-ellipsoid",
+   "naam": "ellipsoïd gewricht",
+   "type": "gewricht",
+   "hoofdstuk": "H1",
+   "prof": "Moke",
+   "eigenschappen": {
+    "inhoud": "Tweeassig; lange as voor flexie-extensie, korte voor ab-/adductie (art. radiocarpea)."
+   },
+   "bron": "H1 dia 8",
+   "synoniemen": [
+    "eivormig gewricht"
+   ],
+   "nederlands": "tweeassig, eivormig",
+   "verwar": [
+    "gewricht-zadel"
+   ]
+  },
+  {
+   "id": "gewricht-kogel",
+   "naam": "kogelgewricht",
+   "type": "gewricht",
+   "hoofdstuk": "H1",
+   "prof": "Moke",
+   "eigenschappen": {
+    "inhoud": "Drieassig; kop in een kom (schouder, heup)."
+   },
+   "bron": "H1 dia 8",
+   "nederlands": "drieassig",
+   "verwar": [
+    "gewricht-vlak"
+   ]
+  },
+  {
+   "id": "gewricht-vlak",
+   "naam": "vlak gewricht",
+   "type": "gewricht",
+   "hoofdstuk": "H1",
+   "prof": "Moke",
+   "eigenschappen": {
+    "inhoud": "Drieassig; verschuiving en wat rotatie (handwortel, voetwortel, facetgewrichten)."
+   },
+   "bron": "H1 dia 8",
+   "nederlands": "drieassig, verschuiving",
+   "verwar": [
+    "gewricht-kogel"
+   ]
+  },
+  {
+   "id": "begrip-agonist",
+   "naam": "agonist",
+   "type": "begrip",
+   "hoofdstuk": "H1",
+   "prof": "Moke",
+   "eigenschappen": {
+    "inhoud": "Veroorzaakt de beweging; bij elleboogflexie de m. biceps brachii."
+   },
+   "bron": "H1 dia 10",
+   "nederlands": "spier die de beweging veroorzaakt",
+   "verwar": [
+    "begrip-antagonist"
+   ]
+  },
+  {
+   "id": "begrip-antagonist",
+   "naam": "antagonist",
+   "type": "begrip",
+   "hoofdstuk": "H1",
+   "prof": "Moke",
+   "eigenschappen": {
+    "inhoud": "Tegengestelde functie; bij elleboogflexie de m. triceps brachii. Een spier kan alleen trekken en zichzelf niet verlengen."
+   },
+   "bron": "H1 dia 10",
+   "nederlands": "spier met tegengestelde functie",
+   "verwar": [
+    "begrip-agonist"
+   ]
+  },
+  {
+   "id": "begrip-concentrische-contractie",
+   "naam": "concentrische contractie",
+   "type": "begrip",
+   "hoofdstuk": "H1",
+   "prof": "Moke",
+   "eigenschappen": {
+    "inhoud": "De spier verkort en de beweging komt overeen met de spieractie (halter optillen)."
+   },
+   "bron": "H1 dia 10",
+   "nederlands": "spier verkort",
+   "verwar": [
+    "begrip-excentrische-contractie",
+    "begrip-isometrische-contractie"
+   ]
+  },
+  {
+   "id": "begrip-excentrische-contractie",
+   "naam": "excentrische contractie",
+   "type": "begrip",
+   "hoofdstuk": "H1",
+   "prof": "Moke",
+   "eigenschappen": {
+    "inhoud": "De spier verlengt terwijl ze actief is en remt een beweging af (quadriceps bij bergaf lopen)."
+   },
+   "bron": "H1 dia 10",
+   "nederlands": "spier verlengt terwijl ze actief is",
+   "ezelsbruggetje": "excentrisch = remmen. De spier gaat ‘uit het centrum’ weg, dus ze wordt langer.",
+   "verwar": [
+    "begrip-concentrische-contractie",
+    "begrip-isometrische-contractie"
+   ]
+  },
+  {
+   "id": "begrip-isometrische-contractie",
+   "naam": "isometrische contractie",
+   "type": "begrip",
+   "hoofdstuk": "H1",
+   "prof": "Moke",
+   "eigenschappen": {
+    "inhoud": "De lengte blijft gelijk: kracht, geen beweging (blijven hangen aan een stang)."
+   },
+   "bron": "H1 dia 10",
+   "nederlands": "spierlengte blijft gelijk",
+   "verwar": [
+    "begrip-concentrische-contractie",
+    "begrip-excentrische-contractie"
+   ]
+  },
+  {
+   "id": "begrip-motorische-eenheid",
+   "naam": "motorische eenheid",
+   "type": "begrip",
+   "hoofdstuk": "H1",
+   "prof": "Moke",
+   "eigenschappen": {
+    "inhoud": "Alle spiervezels die door hetzelfde motorneuron bezenuwd worden."
+   },
+   "bron": "H1 dia 10",
+   "nederlands": "motorneuron met zijn vezels"
+  },
+  {
+   "id": "begrip-spiertonus",
+   "naam": "spiertonus",
+   "type": "begrip",
+   "hoofdstuk": "H1",
+   "prof": "Moke",
+   "eigenschappen": {
+    "inhoud": "Lichte spanning van een spier in rust zolang de zenuw intact is."
+   },
+   "bron": "H1 dia 10",
+   "nederlands": "spanning in rust"
+  },
+  {
+   "id": "begrip-sarcomeer",
+   "naam": "sarcomeer",
+   "type": "begrip",
+   "hoofdstuk": "H1",
+   "prof": "Moke",
+   "eigenschappen": {
+    "inhoud": "Eenheid tussen twee Z-lijnen (ca. 2,5 µm); myosine (dik) en actine (dun); I-banden licht, A-banden donker."
+   },
+   "bron": "H1 dia 10",
+   "nederlands": "contractie-eenheid"
+  },
+  {
+   "id": "begrip-epimysium",
+   "naam": "epimysium",
+   "type": "begrip",
+   "hoofdstuk": "H1",
+   "prof": "Moke",
+   "eigenschappen": {
+    "inhoud": "Omgeeft de hele spier; bundels (fasciculi) in het perimysium; elke vezel in het endomysium."
+   },
+   "bron": "H1 dia 10",
+   "nederlands": "bindweefsel rond de hele spier"
+  },
+  {
+   "id": "begrip-centraal-zenuwstelsel",
+   "naam": "centraal zenuwstelsel",
+   "type": "begrip",
+   "hoofdstuk": "H1",
+   "prof": "Moke",
+   "eigenschappen": {
+    "inhoud": "Hersenen, hersenstam en ruggenmerg: het ‘commandocentrum’."
+   },
+   "bron": "H1 Toledo, zenuwstelsel",
+   "nederlands": "CZS",
+   "verwar": [
+    "begrip-perifeer-zenuwstelsel"
+   ]
+  },
+  {
+   "id": "begrip-perifeer-zenuwstelsel",
+   "naam": "perifeer zenuwstelsel",
+   "type": "begrip",
+   "hoofdstuk": "H1",
+   "prof": "Moke",
+   "eigenschappen": {
+    "inhoud": "Hersenzenuwen en ruggenmergzenuwen zonder benig omhulsel: het ‘koeriersnetwerk’; afferent = naar het CZS, efferent = naar de spieren."
+   },
+   "bron": "H1 Toledo, zenuwstelsel",
+   "nederlands": "PZS",
+   "verwar": [
+    "begrip-centraal-zenuwstelsel"
+   ]
+  },
+  {
+   "id": "begrip-orthosympathisch-systeem",
+   "naam": "orthosympathisch systeem",
+   "type": "begrip",
+   "hoofdstuk": "H1",
+   "prof": "Moke",
+   "eigenschappen": {
+    "inhoud": "Pupillen verwijden, hartslag en ademfrequentie stijgen; bloed naar de spieren; speeksel- en maagsap en geslachtsorganen afgeremd."
+   },
+   "bron": "H1 Toledo, zenuwstelsel",
+   "nederlands": "fight or flight",
+   "verwar": [
+    "begrip-parasympathisch-systeem"
+   ]
+  },
+  {
+   "id": "begrip-parasympathisch-systeem",
+   "naam": "parasympathisch systeem",
+   "type": "begrip",
+   "hoofdstuk": "H1",
+   "prof": "Moke",
+   "eigenschappen": {
+    "inhoud": "Het omgekeerde van het orthosympathische systeem.",
+    "klinisch": [
+     "Flauwvallen (vasovagale syncope) = te sterke parasympathische activatie met bloeddrukdaling."
+    ]
+   },
+   "bron": "H1 Toledo, zenuwstelsel",
+   "nederlands": "rust en herstel",
+   "verwar": [
+    "begrip-orthosympathisch-systeem"
+   ]
+  },
+  {
+   "id": "begrip-spinale",
+   "naam": "spinale zenuwen",
+   "type": "begrip",
+   "hoofdstuk": "H1",
+   "prof": "Moke",
+   "eigenschappen": {
+    "inhoud": "31 paar: 8 cervicale, 12 thoracale, 5 lumbale, 5 sacrale en 1 coccygeale. Ventrale (motorische) en dorsale (sensibele) wortel komen samen; verlaten de wervelkolom via het foramen intervertebrale."
+   },
+   "bron": "H1 Toledo, zenuwstelsel",
+   "nederlands": "31 paar",
+   "ezelsbruggetje": "7 cervicale wervels maar 8 cervicale zenuwen, omdat C1 boven de atlas uittreedt (tussen schedel en C1)."
+  }
+ ],
+ "figuren": [],
+ "functievragen": [],
+ "casussen": [
+  {
+   "id": "casus-h1-01",
+   "tekst": "Een rechtshandige patiënt breekt zijn scheenbeen; de pijn komt van het bot.",
+   "vraag": "Waar komt de pijn bij een fractuur vandaan?",
+   "antwoord": "Botweefsel zelf bevat geen pijnzenuwen: de pijn komt van het gescheurde periost.",
+   "bron": "samenvatting H1, p. 7",
+   "hoofdstuk": "H1"
+  },
+  {
+   "id": "casus-h1-02",
+   "tekst": "Een knie is rood, warm en gezwollen na een tekenbeet.",
+   "vraag": "Welke aandoening van welk weefsel is dit?",
+   "antwoord": "Synovitis: ontsteking van het synovium (bv. ziekte van Lyme na een tekenbeet; ook auto-immuun).",
+   "bron": "samenvatting H1, p. 9",
+   "hoofdstuk": "H1"
+  },
+  {
+   "id": "casus-h1-03",
+   "tekst": "Een persoon loopt bergaf; de quadriceps remt de knie af.",
+   "vraag": "Welk type contractie is dit?",
+   "antwoord": "Een excentrische contractie: de spier verlengt terwijl ze actief is (excentrisch = remmen).",
+   "bron": "samenvatting H1, p. 10",
+   "hoofdstuk": "H1"
+  }
+ ],
+ "volgordes": [
+  {
+   "id": "volg-h1-01",
+   "titel": "Lagen van een skeletspier",
+   "vraag": "Zet de bindweefselomhulsels in volgorde van groot naar klein.",
+   "items": [
+    "Epimysium (hele spier)",
+    "Perimysium (bundels)",
+    "Endomysium (spiervezel)",
+    "Sarcolemma"
+   ],
+   "bron": "samenvatting H1, p. 10",
+   "hoofdstuk": "H1"
+  },
+  {
+   "id": "volg-h1-02",
+   "titel": "Bouw van het synoviale kapsel",
+   "vraag": "Zet de lagen van buiten naar binnen: kapsel en gewrichtsholte.",
+   "items": [
+    "Membrana fibrosa",
+    "Membrana synovialis",
+    "Cavum articulare (synovia)",
+    "Hyalien gewrichtskraakbeen"
+   ],
+   "bron": "samenvatting H1, p. 8",
+   "hoofdstuk": "H1"
+  }
+ ],
+ "leerstukken": [
+  {
+   "id": "ls-h1-01",
+   "titel": "Vlakken, assen en ligging",
+   "tekst": "Door het lichaam lopen drie loodrechte assen: verticaal, transversaal en sagittaal. Twee assen vormen een vlak: het sagittale vlak (links/rechts), het frontale of coronale vlak (voor/achter) en het transversale of axiale vlak (boven/onder). Liggingstermen zijn relatief: anterior/posterior, superior/inferior, mediaal/lateraal, proximaal/distaal; ipsilateraal en contralateraal geven de zijde aan.",
+   "structuurIds": [
+    "begrip-sagittaal-vlak",
+    "begrip-frontaal-vlak",
+    "begrip-transversaal-vlak",
+    "begrip-verticale-as",
+    "begrip-transversale-as",
+    "begrip-sagittale-as",
+    "begrip-anatomische-positie",
+    "begrip-mediaal",
+    "begrip-lateraal",
+    "begrip-proximaal",
+    "begrip-distaal",
+    "begrip-ipsilateraal",
+    "begrip-contralateraal",
+    "begrip-palmair"
+   ],
+   "bron": "H1 dia 2",
+   "hoofdstuk": "H1"
+  },
+  {
+   "id": "ls-h1-02",
+   "titel": "Bewegingen",
+   "tekst": "Bewegingen worden beschreven vanuit de anatomische positie: flexie/extensie (transversale as, sagittaal vlak), abductie/adductie (sagittale as, frontaal vlak), rotatie (verticale as), circumductie, pro- en supinatie, eversie en inversie, protractie en retractie.",
+   "structuurIds": [
+    "begrip-flexie",
+    "begrip-extensie",
+    "begrip-abductie",
+    "begrip-adductie",
+    "begrip-rotatie",
+    "begrip-endorotatie",
+    "begrip-exorotatie",
+    "begrip-circumductie",
+    "begrip-lateroflexie",
+    "begrip-pronatie",
+    "begrip-supinatie",
+    "begrip-eversie",
+    "begrip-inversie",
+    "begrip-protractie",
+    "begrip-retractie"
+   ],
+   "bron": "H1 dia 4",
+   "hoofdstuk": "H1"
+  },
+  {
+   "id": "ls-h1-03",
+   "titel": "Bot en gewrichten",
+   "tekst": "Botten zijn levende organen. Vorm: ossa longa, brevia, plana, irregularia, sesamoidea. Gewrichten: fibreus (sutura, syndesmose), cartilagineus (synchondrose, symfyse) en synoviaal (echt gewricht). Synoviale gewrichten naar vrijheidsgraden: scharnier, rol (eénassig), zadel, ellipsoïd (tweeassig), kogel, vlak (drieassig).",
+   "structuurIds": [
+    "bot-longa",
+    "bot-brevia",
+    "bot-plana",
+    "bot-irregularia",
+    "bot-sesamoidea",
+    "bot-diafyse",
+    "bot-epifyse",
+    "bot-periost",
+    "gewricht-sutura-type",
+    "gewricht-syndesmose",
+    "gewricht-synchondrose",
+    "gewricht-symfyse",
+    "gewricht-synoviaal",
+    "gewricht-scharnier",
+    "gewricht-rolgewricht",
+    "gewricht-zadel",
+    "gewricht-ellipsoid",
+    "gewricht-kogel",
+    "gewricht-vlak"
+   ],
+   "bron": "H1 dia 8",
+   "hoofdstuk": "H1"
+  },
+  {
+   "id": "ls-h1-04",
+   "titel": "Spier en zenuwstelsel",
+   "tekst": "Een spier heeft agonisten, synergisten en antagonisten. Contracties: concentrisch (verkort), isometrisch (gelijke lengte), excentrisch (verlengt, remt). Het zenuwstelsel: CZS en PZS; somatisch en autonoom (ortho- en parasympathisch); 31 paar spinale zenuwen.",
+   "structuurIds": [
+    "begrip-agonist",
+    "begrip-antagonist",
+    "begrip-concentrische-contractie",
+    "begrip-excentrische-contractie",
+    "begrip-isometrische-contractie",
+    "begrip-motorische-eenheid",
+    "begrip-centraal-zenuwstelsel",
+    "begrip-perifeer-zenuwstelsel",
+    "begrip-orthosympathisch-systeem",
+    "begrip-parasympathisch-systeem",
+    "begrip-spinale"
+   ],
+   "bron": "H1 dia 10",
+   "hoofdstuk": "H1"
+  }
+ ],
+ "lesuren": 7
+}

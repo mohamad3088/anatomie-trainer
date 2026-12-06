@@ -1,0 +1,30 @@
+# Voortgang
+
+Zie ook `CLAUDE.md` (architectuur) en `TE_CONTROLEREN.md`.
+
+## Plan
+1. Fase 1 — project + extractie + inhoud H8
+2. Fase 2 — FSRS, vraaggenerator, antwoordcontrole, dagelijkse sessie
+3. Fase 3 — labeleditor + inhoudsoverzicht
+4. Fase 4 — examensimulatie + rapport
+5. Fase 5 — overige vraagtypes + examenplanning
+6. Fase 6 — H1–H7 en histologie
+
+## Status
+Alle fasen (1–6) afgerond. Inhoud: H1–H8 anatomie + Hist1, Hist3–Hist9 histologie (±1890 kaarten).
+Gecontroleerd: `npm run validate`, `npm test` (41), `tsc`, `lint`, `build` slagen; alle schermen laden in de browser.
+
+### Bekende beperkingen / nog te doen door jou
+- Figuren H1–H7: 9 figuren zijn al (geschat) gelabeld en gemaskeerd (H2 ×4, H3, H6 ×2, H7 ×2; scripts `scripts/seed/figuren_*.py`, `figpatch.py`). De overige gekopieerde figuren zijn nog niet gelabeld: doe dat in `/editor` (alleen `npm run dev`). Labelposities van H8 zijn geschat (`labelsGeschat`) en moeten gecontroleerd worden.
+- Histologie heeft geen foto's (de pptx bevat enkel H1/intro): vragen zijn MC/kaart/typ.
+- Open antwoorden beoordelen met Claude vereist `ANTHROPIC_API_KEY` in `.env.local` (alleen dev).
+- Zie `TE_CONTROLEREN.md` voor feiten die je tegen de bron moet nakijken.
+
+## Beslissingen
+- Dubbele structuren tussen hoofdstukken worden bij het seeden overgeslagen (alias in `common.py`); verwijzingen tussen hoofdstukken zijn toegelaten.
+- Histologie-hoofdstukken heten `Hist1, Hist3…Hist9` (`vak: "histologie"`).
+- Lesuren zijn een benadering via hoofdstukomvang; examenverdeling standaard anatomie 2/3, histologie 1/3.
+- HashRouter i.p.v. BrowserRouter: werkt offline/PWA zonder server-fallback.
+- Figuren bevatten zelf al tekst/legendes; daarom `maskers` (rechthoeken) die de namen afdekken tot na het antwoord. Labelposities zijn visueel geschat (`labelsGeschat`) en moeten in de editor nagekeken worden.
+- Kaart-id's zijn stabiel afgeleid van inhoud (bv. `eig:m-scalenus-anterior:origo`); een hernoemde structuur-id geeft dus een nieuwe kaart.
+- Oefenen en examens loggen enkel (rapport), ze wijzigen de FSRS-planning niet.

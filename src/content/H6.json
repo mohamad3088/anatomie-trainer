@@ -1,0 +1,1026 @@
+{
+  "hoofdstuk": "H6",
+  "titel": "De thoraxwand",
+  "vak": "anatomie",
+  "structuren": [
+    {
+      "id": "begrip-thorax",
+      "naam": "thorax",
+      "type": "begrip",
+      "hoofdstuk": "H6",
+      "prof": "Wolthuis",
+      "eigenschappen": {
+        "inhoud": "Wand: 12 thoracale wervels, 12 paar ribben, sternum. Beschermt de intrathoracale organen en is het mechanisme van de ademhaling. Apertura thoracis superior (klein, hellend naar voren) en inferior (groter, afgeboord door de arcus costalis en afgesloten door het diafragma)."
+      },
+      "bron": "samenvatting H6 Opbouw",
+      "synoniemen": [
+        "borstkas"
+      ],
+      "etymologie": "Gr. thôrax = borstpantser"
+    },
+    {
+      "id": "begrip-apertura-superior",
+      "naam": "apertura thoracis superior",
+      "type": "begrip",
+      "hoofdstuk": "H6",
+      "prof": "Wolthuis",
+      "eigenschappen": {
+        "inhoud": "Kleine, naar voren afhellende opening bovenaan de thorax."
+      },
+      "bron": "samenvatting H6 Opbouw",
+      "verwar": [
+        "begrip-apertura-inferior"
+      ]
+    },
+    {
+      "id": "begrip-apertura-inferior",
+      "naam": "apertura thoracis inferior",
+      "type": "begrip",
+      "hoofdstuk": "H6",
+      "prof": "Wolthuis",
+      "eigenschappen": {
+        "inhoud": "Grotere opening onderaan, afgeboord door de arcus costalis en afgesloten door het diafragma."
+      },
+      "bron": "samenvatting H6 Opbouw",
+      "verwar": [
+        "begrip-apertura-superior"
+      ]
+    },
+    {
+      "id": "begrip-arcus-costalis",
+      "naam": "arcus costalis",
+      "type": "begrip",
+      "hoofdstuk": "H6",
+      "prof": "Wolthuis",
+      "eigenschappen": {
+        "inhoud": "Gevormd door de ribkraakbenen 7–10 samen (interchondrale gewrichten)."
+      },
+      "bron": "samenvatting H6 Opbouw",
+      "synoniemen": [
+        "ribbenboog"
+      ],
+      "teControleren": true
+    },
+    {
+      "id": "begrip-mediastinum",
+      "naam": "mediastinum",
+      "type": "begrip",
+      "hoofdstuk": "H6",
+      "prof": "Wolthuis",
+      "eigenschappen": {
+        "inhoud": "Ruimte tussen de pleuraholten met hart, thymus en grote bloedvaten."
+      },
+      "bron": "samenvatting H6 Opbouw",
+      "etymologie": "Lat. mediastinus = in het midden staand"
+    },
+    {
+      "id": "bot-costa",
+      "naam": "costa",
+      "type": "bot",
+      "hoofdstuk": "H6",
+      "prof": "Wolthuis",
+      "eigenschappen": {
+        "inhoud": "Benig deel (os costale) en kraakbenig deel (cartilago costalis). Alle ribben articuleren achteraan met de wervelkolom."
+      },
+      "bron": "samenvatting H6 Opbouw",
+      "synoniemen": [
+        "rib"
+      ]
+    },
+    {
+      "id": "bot-costae-verae",
+      "naam": "costae verae",
+      "type": "bot",
+      "hoofdstuk": "H6",
+      "prof": "Wolthuis",
+      "eigenschappen": {
+        "inhoud": "Rib 1–7: bereiken het sternum rechtstreeks met hun eigen kraakbeen."
+      },
+      "bron": "samenvatting H6 Opbouw",
+      "synoniemen": [
+        "echte ribben"
+      ],
+      "ezelsbruggetje": "7–3–2: zeven echte, drie valse die aan de boog hangen (8–10), twee die zweven (11–12). Strikt genomen zijn 11 en 12 ook valse ribben.",
+      "verwar": [
+        "bot-costae-spuriae",
+        "bot-costae-fluctuantes"
+      ]
+    },
+    {
+      "id": "bot-costae-spuriae",
+      "naam": "costae spuriae",
+      "type": "bot",
+      "hoofdstuk": "H6",
+      "prof": "Wolthuis",
+      "eigenschappen": {
+        "inhoud": "Rib 8–12: bereiken het sternum alleen indirect, via de ribbenboog."
+      },
+      "bron": "samenvatting H6 Opbouw",
+      "synoniemen": [
+        "valse ribben"
+      ],
+      "etymologie": "Lat. spurius = onecht, bastaard",
+      "verwar": [
+        "bot-costae-verae",
+        "bot-costae-fluctuantes"
+      ]
+    },
+    {
+      "id": "bot-costae-fluctuantes",
+      "naam": "costae fluctuantes",
+      "type": "bot",
+      "hoofdstuk": "H6",
+      "prof": "Wolthuis",
+      "eigenschappen": {
+        "inhoud": "Rib 11–12: eindigen vrij in de spieren, zonder contact met de ribbenboog."
+      },
+      "bron": "samenvatting H6 Opbouw",
+      "synoniemen": [
+        "zwevende ribben"
+      ],
+      "etymologie": "Lat. fluctuare = golven, drijven",
+      "letOp": [
+        "De Toledo-tekst van H2 zegt dat de zwevende ribben ‘onrechtstreeks via kraakbeen aan het sternum hangen’. Dat is fout: ze bereiken het sternum niet."
+      ],
+      "verwar": [
+        "bot-costae-verae",
+        "bot-costae-spuriae"
+      ]
+    },
+    {
+      "id": "botdeel-caput-costae",
+      "naam": "caput costae",
+      "type": "botonderdeel",
+      "hoofdstuk": "H6",
+      "prof": "Wolthuis",
+      "eigenschappen": {
+        "inhoud": "Gewrichtsvlak dat door de crista capitis costae in twee wordt gedeeld (elk deel articuleert met een andere wervel)."
+      },
+      "bron": "samenvatting H6 Opbouw",
+      "synoniemen": [
+        "ribkop"
+      ]
+    },
+    {
+      "id": "botdeel-collum-costae",
+      "naam": "collum costae",
+      "type": "botonderdeel",
+      "hoofdstuk": "H6",
+      "prof": "Wolthuis",
+      "eigenschappen": {
+        "inhoud": "Tussen kop en tuberculum."
+      },
+      "bron": "samenvatting H6 Opbouw",
+      "synoniemen": [
+        "ribhals"
+      ]
+    },
+    {
+      "id": "botdeel-tuberculum-costae",
+      "naam": "tuberculum costae",
+      "type": "botonderdeel",
+      "hoofdstuk": "H6",
+      "prof": "Wolthuis",
+      "eigenschappen": {
+        "inhoud": "Heeft een gewrichtsvlak voor het processus transversus."
+      },
+      "bron": "samenvatting H6 Opbouw"
+    },
+    {
+      "id": "botdeel-angulus-costae",
+      "naam": "angulus costae",
+      "type": "botonderdeel",
+      "hoofdstuk": "H6",
+      "prof": "Wolthuis",
+      "eigenschappen": {
+        "inhoud": "Scherpe bocht lateraal van het tuberculum."
+      },
+      "bron": "samenvatting H6 Opbouw"
+    },
+    {
+      "id": "botdeel-corpus-costae",
+      "naam": "corpus costae",
+      "type": "botonderdeel",
+      "hoofdstuk": "H6",
+      "prof": "Wolthuis",
+      "eigenschappen": {
+        "inhoud": "Lichaam van de rib."
+      },
+      "bron": "samenvatting H6 Opbouw"
+    },
+    {
+      "id": "botdeel-sulcus-costae",
+      "naam": "sulcus costae",
+      "type": "botonderdeel",
+      "hoofdstuk": "H6",
+      "prof": "Wolthuis",
+      "eigenschappen": {
+        "inhoud": "Aan de binnen-onderzijde van rib 2–10: bevat de neurovasculaire bundel (vena, arteria, nervus van boven naar onder).",
+        "klinisch": [
+          "Een pleurapunctie doe je net boven de bovenrand van een rib, zodat je de bundel onder de rib erboven niet raakt."
+        ]
+      },
+      "bron": "samenvatting H6 Opbouw"
+    },
+    {
+      "id": "botdeel-sulcus-v-subclaviae",
+      "naam": "sulcus venae subclaviae",
+      "type": "botonderdeel",
+      "hoofdstuk": "H6",
+      "prof": "Wolthuis",
+      "eigenschappen": {
+        "inhoud": "Op rib 1, mediaal (voor) de knobbel."
+      },
+      "bron": "samenvatting H6 Opbouw",
+      "ezelsbruggetje": "VAN voor naar achter: Vena – scalenus Anterior – Arteria (en Nervus/plexus erachter).",
+      "verwar": [
+        "botdeel-sulcus-a-subclaviae"
+      ]
+    },
+    {
+      "id": "botdeel-sulcus-a-subclaviae",
+      "naam": "sulcus arteriae subclaviae",
+      "type": "botonderdeel",
+      "hoofdstuk": "H6",
+      "prof": "Wolthuis",
+      "eigenschappen": {
+        "inhoud": "Op rib 1, lateraal (achter) de knobbel."
+      },
+      "bron": "samenvatting H6 Opbouw",
+      "verwar": [
+        "botdeel-sulcus-v-subclaviae"
+      ]
+    },
+    {
+      "id": "bot-sternum",
+      "naam": "sternum",
+      "type": "bot",
+      "hoofdstuk": "H6",
+      "prof": "Wolthuis",
+      "eigenschappen": {
+        "inhoud": "Drie delen: manubrium, corpus en processus xiphoideus."
+      },
+      "bron": "samenvatting H6 Opbouw",
+      "synoniemen": [
+        "borstbeen"
+      ]
+    },
+    {
+      "id": "botdeel-manubrium",
+      "naam": "manubrium sterni",
+      "type": "botonderdeel",
+      "hoofdstuk": "H6",
+      "prof": "Wolthuis",
+      "eigenschappen": {
+        "inhoud": "Craniaal; bovenaan de incisura jugularis, opzij de incisurae claviculares en lateraal de incisura costae primae voor rib 1."
+      },
+      "bron": "samenvatting H6 Opbouw",
+      "etymologie": "Lat. manubrium = handvat (heft van het zwaard)"
+    },
+    {
+      "id": "botdeel-incisura-jugularis",
+      "naam": "incisura jugularis",
+      "type": "botonderdeel",
+      "hoofdstuk": "H6",
+      "prof": "Wolthuis",
+      "eigenschappen": {
+        "inhoud": "Kuiltje onderaan de hals, bovenaan het manubrium."
+      },
+      "bron": "samenvatting H6 Opbouw",
+      "etymologie": "Lat. iugulum = keel"
+    },
+    {
+      "id": "botdeel-incisura-clavicularis",
+      "naam": "incisura clavicularis",
+      "type": "botonderdeel",
+      "hoofdstuk": "H6",
+      "prof": "Wolthuis",
+      "eigenschappen": {
+        "inhoud": "Opzij op het manubrium, voor het sleutelbeen."
+      },
+      "bron": "samenvatting H6 Opbouw"
+    },
+    {
+      "id": "botdeel-angulus-sterni",
+      "naam": "angulus sterni",
+      "type": "botonderdeel",
+      "hoofdstuk": "H6",
+      "prof": "Wolthuis",
+      "eigenschappen": {
+        "inhoud": "Voelbare stompe hoek op de overgang manubrium–corpus (symphysis); hier hecht rib 2 aan.",
+        "klinisch": [
+          "Klinisch oriëntatiepunt om ribben te tellen."
+        ]
+      },
+      "bron": "samenvatting H6 Opbouw",
+      "synoniemen": [
+        "hoek van Louis"
+      ]
+    },
+    {
+      "id": "botdeel-corpus-sterni",
+      "naam": "corpus sterni",
+      "type": "botonderdeel",
+      "hoofdstuk": "H6",
+      "prof": "Wolthuis",
+      "eigenschappen": {
+        "inhoud": "Met de incisurae costales voor rib 3–7."
+      },
+      "bron": "samenvatting H6 Opbouw"
+    },
+    {
+      "id": "botdeel-xiphoideus",
+      "naam": "processus xiphoideus",
+      "type": "botonderdeel",
+      "hoofdstuk": "H6",
+      "prof": "Wolthuis",
+      "eigenschappen": {
+        "inhoud": "Onderaan het sternum; zeer wisselend gevormd."
+      },
+      "bron": "samenvatting H6 Opbouw",
+      "etymologie": "Gr. xiphos = zwaard"
+    },
+    {
+      "id": "gewricht-capitis-costae-thorax",
+      "naam": "articulatio capitis costae (thorax)",
+      "type": "gewricht",
+      "hoofdstuk": "H6",
+      "prof": "Wolthuis",
+      "eigenschappen": {
+        "inhoud": "Synoviaal gewricht tussen de ribkop en de fovea costalis superior en inferior van twee aangrenzende wervels; rib 1, 11 en 12 hebben maar één gewrichtsvlak. Versterkt door het lig. capitis costae intra-articulare en radiatum."
+      },
+      "bron": "samenvatting H6 Opbouw"
+    },
+    {
+      "id": "gewricht-costotransversaria-thorax",
+      "naam": "articulatio costotransversaria (thorax)",
+      "type": "gewricht",
+      "hoofdstuk": "H6",
+      "prof": "Wolthuis",
+      "eigenschappen": {
+        "inhoud": "Tussen het tuberculum costae en de fovea costalis transversalis van het processus transversus; het foramen costotransversarium is homoloog met het foramen transversarium."
+      },
+      "bron": "samenvatting H6 Opbouw"
+    },
+    {
+      "id": "gewricht-sternocostales",
+      "naam": "articulationes sternocostales",
+      "type": "gewricht",
+      "hoofdstuk": "H6",
+      "prof": "Wolthuis",
+      "eigenschappen": {
+        "inhoud": "Rib 1 vormt een synchondrose met het sternum, rib 2–7 meestal een synoviaal gewricht, versterkt door de ligg. sternocostalia radiata."
+      },
+      "bron": "samenvatting H6 Opbouw"
+    },
+    {
+      "id": "lig-cc-intra",
+      "naam": "lig. capitis costae intra-articulare",
+      "type": "ligament",
+      "hoofdstuk": "H6",
+      "prof": "Wolthuis",
+      "eigenschappen": {
+        "functie": [
+          "Van de crista capitis costae naar de discus."
+        ]
+      },
+      "bron": "samenvatting H6 Opbouw"
+    },
+    {
+      "id": "lig-cc-radiatum",
+      "naam": "lig. capitis costae radiatum",
+      "type": "ligament",
+      "hoofdstuk": "H6",
+      "prof": "Wolthuis",
+      "eigenschappen": {
+        "functie": [
+          "Waaiervormig."
+        ]
+      },
+      "bron": "samenvatting H6 Opbouw"
+    },
+    {
+      "id": "m-intercostales-externi",
+      "naam": "mm. intercostales externi",
+      "type": "spier",
+      "hoofdstuk": "H6",
+      "prof": "Wolthuis",
+      "eigenschappen": {
+        "origo": "Onderrand van een rib",
+        "insertie": "Bovenrand van de rib eronder",
+        "innervatie": "nn. intercostales",
+        "functie": [
+          "Inademing (ribben heffen); 11 paar, vezels schuin naar voren en beneden (handen in broekzakken)."
+        ]
+      },
+      "bron": "samenvatting H6 Spieren",
+      "verwar": [
+        "m-intercostales-interni"
+      ]
+    },
+    {
+      "id": "m-intercostales-interni",
+      "naam": "mm. intercostales interni",
+      "type": "spier",
+      "hoofdstuk": "H6",
+      "prof": "Wolthuis",
+      "eigenschappen": {
+        "origo": "Angulus costae tot en met de kraakbenen",
+        "insertie": "Rib erboven",
+        "innervatie": "nn. intercostales",
+        "functie": [
+          "Geforceerde uitademing; 11 paar, vezels schuin naar achteren, loodrecht op de externi."
+        ]
+      },
+      "bron": "samenvatting H6 Spieren",
+      "verwar": [
+        "m-intercostales-externi"
+      ]
+    },
+    {
+      "id": "m-intercostales-intimi",
+      "naam": "mm. intercostales intimi",
+      "type": "spier",
+      "hoofdstuk": "H6",
+      "prof": "Wolthuis",
+      "eigenschappen": {
+        "innervatie": "nn. intercostales",
+        "functie": [
+          "Dunste laag, zelfde vezelrichting als de interni, vooral lateraal; helpt bij geforceerde uitademing."
+        ]
+      },
+      "bron": "samenvatting H6 Spieren"
+    },
+    {
+      "id": "m-subcostales",
+      "naam": "mm. subcostales",
+      "type": "spier",
+      "hoofdstuk": "H6",
+      "prof": "Wolthuis",
+      "eigenschappen": {
+        "innervatie": "nn. intercostales",
+        "functie": [
+          "Overspannen meerdere ribben; geforceerde uitademing."
+        ]
+      },
+      "bron": "samenvatting H6 Spieren"
+    },
+    {
+      "id": "m-transversus-thoracis",
+      "naam": "m. transversus thoracis",
+      "type": "spier",
+      "hoofdstuk": "H6",
+      "prof": "Wolthuis",
+      "eigenschappen": {
+        "origo": "Achterzijde van processus xiphoideus en corpus sterni",
+        "insertie": "Onderrand van de ribkraakbenen 3–6",
+        "innervatie": "nn. intercostales",
+        "functie": [
+          "Geforceerde uitademing."
+        ]
+      },
+      "bron": "samenvatting H6 Spieren"
+    },
+    {
+      "id": "begrip-bundel",
+      "naam": "neurovasculaire bundel van de intercostaalruimte",
+      "type": "begrip",
+      "hoofdstuk": "H6",
+      "prof": "Wolthuis",
+      "eigenschappen": {
+        "inhoud": "Ligt in de sulcus costae tussen intimi en interni, van boven naar onder vene, arterie, zenuw. Binnen de intimi ligt de fascia endothoracica. Arteriën: aa. intercostales anteriores en posteriores (uit a. thoracica interna en aorta thoracica descendens); venen naar het azygossysteem en de v. thoracica interna."
+      },
+      "bron": "samenvatting H6 Spieren",
+      "ezelsbruggetje": "VAN: Vena – Arteria – Nervus van boven naar onder; de zenuw ligt het laagst en is het minst beschermd."
+    },
+    {
+      "id": "begrip-pump-handle",
+      "naam": "pump-handle-beweging",
+      "type": "begrip",
+      "hoofdstuk": "H6",
+      "prof": "Wolthuis",
+      "eigenschappen": {
+        "inhoud": "Sternum en voorkant van de bovenste ribben gaan naar voren en boven: vergroot de voor-achterwaartse diameter."
+      },
+      "bron": "samenvatting H6 Spieren",
+      "synoniemen": [
+        "pompzwengel"
+      ],
+      "verwar": [
+        "begrip-bucket-handle"
+      ]
+    },
+    {
+      "id": "begrip-bucket-handle",
+      "naam": "bucket-handle-beweging",
+      "type": "begrip",
+      "hoofdstuk": "H6",
+      "prof": "Wolthuis",
+      "eigenschappen": {
+        "inhoud": "Laterale delen van de onderste ribben heffen zich: vergroot de dwarse diameter."
+      },
+      "bron": "samenvatting H6 Spieren",
+      "synoniemen": [
+        "emmerhengsel"
+      ],
+      "verwar": [
+        "begrip-pump-handle"
+      ]
+    },
+    {
+      "id": "begrip-diaphragma",
+      "naam": "diaphragma",
+      "type": "begrip",
+      "hoofdstuk": "H6",
+      "prof": "Wolthuis",
+      "eigenschappen": {
+        "inhoud": "Koepelvormige scheiding tussen borst- en buikholte met het centrum tendineum (klaverblad, vergroeid met het pericard). Origo op de thoraxwand, insertie op het centrum tendineum. Inademing: trekt het centrum actief naar beneden; uitademing: ontspant, centrum gaat passief omhoog. Bezenuwd bilateraal door de n. phrenicus (C3–C5)."
+      },
+      "bron": "samenvatting H6 Spieren",
+      "synoniemen": [
+        "middenrif"
+      ],
+      "etymologie": "Gr. dia = doorheen + phrassein = afsluiten",
+      "ezelsbruggetje": "C3, 4, 5 keeps the diaphragm alive."
+    },
+    {
+      "id": "begrip-pars-sternalis",
+      "naam": "pars sternalis (diafragma)",
+      "type": "begrip",
+      "hoofdstuk": "H6",
+      "prof": "Wolthuis",
+      "eigenschappen": {
+        "inhoud": "Origo: binnenzijde van de processus xiphoideus."
+      },
+      "bron": "samenvatting H6 Spieren"
+    },
+    {
+      "id": "begrip-pars-costalis",
+      "naam": "pars costalis (diafragma)",
+      "type": "begrip",
+      "hoofdstuk": "H6",
+      "prof": "Wolthuis",
+      "eigenschappen": {
+        "inhoud": "Origo: binnenzijde van de ribkraakbenen van rib 7–12."
+      },
+      "bron": "samenvatting H6 Spieren"
+    },
+    {
+      "id": "begrip-pars-lumbalis",
+      "naam": "pars lumbalis (diafragma)",
+      "type": "begrip",
+      "hoofdstuk": "H6",
+      "prof": "Wolthuis",
+      "eigenschappen": {
+        "inhoud": "Twee benen (crura, Lat. crus = been). Crus dextrum: pars medialis vanop het rechterdeel van het lig. arcuatum medianum (L1–L3), pars lateralis vanop het lig. arcuatum mediale en laterale. Crus sinistrum: L1–L2."
+      },
+      "bron": "samenvatting H6 Spieren",
+      "ezelsbruggetje": "Rechts is langer (L1–L3) dan links (L1–L2), omdat de grote lever rechts onder het diafragma ligt.",
+      "teControleren": true
+    },
+    {
+      "id": "lig-arcuatum-medianum",
+      "naam": "lig. arcuatum medianum",
+      "type": "ligament",
+      "hoofdstuk": "H6",
+      "prof": "Wolthuis",
+      "eigenschappen": {
+        "functie": [
+          "Verbindt de twee crura voor de aorta; de aorta loopt erachter."
+        ]
+      },
+      "bron": "samenvatting H6 Spieren",
+      "verwar": [
+        "lig-arcuatum-mediale",
+        "lig-arcuatum-laterale"
+      ]
+    },
+    {
+      "id": "lig-arcuatum-mediale",
+      "naam": "lig. arcuatum mediale",
+      "type": "ligament",
+      "hoofdstuk": "H6",
+      "prof": "Wolthuis",
+      "eigenschappen": {
+        "origo": "Corpus van L1 of L2",
+        "insertie": "Processus costalis",
+        "functie": [
+          "Overbrugt de m. psoas."
+        ]
+      },
+      "bron": "samenvatting H6 Spieren",
+      "verwar": [
+        "lig-arcuatum-laterale",
+        "lig-arcuatum-medianum"
+      ]
+    },
+    {
+      "id": "lig-arcuatum-laterale",
+      "naam": "lig. arcuatum laterale",
+      "type": "ligament",
+      "hoofdstuk": "H6",
+      "prof": "Wolthuis",
+      "eigenschappen": {
+        "origo": "Processus costalis",
+        "insertie": "Top van rib 12",
+        "functie": [
+          "Overbrugt de m. quadratus lumborum; hoort bij de diepe laag van de fascia thoracolumbalis."
+        ]
+      },
+      "bron": "samenvatting H6 Spieren",
+      "verwar": [
+        "lig-arcuatum-mediale",
+        "lig-arcuatum-medianum"
+      ]
+    },
+    {
+      "id": "begrip-hiatus-aorticus",
+      "naam": "hiatus aorticus",
+      "type": "begrip",
+      "hoofdstuk": "H6",
+      "prof": "Wolthuis",
+      "eigenschappen": {
+        "inhoud": "Achter het lig. arcuatum medianum, tegen de wervelkolom, op T12; de aorta thoracica wordt daar aorta abdominalis (de aorta gaat achter het diafragma door)."
+      },
+      "bron": "samenvatting H6 Spieren",
+      "ezelsbruggetje": "‘I 8 10 Eggs At 12’: Inferior vena cava T8, oEsophagus T10, Aorta T12.",
+      "verwar": [
+        "begrip-foramen-venae-cavae",
+        "begrip-hiatus-oesophageus"
+      ]
+    },
+    {
+      "id": "begrip-foramen-venae-cavae",
+      "naam": "foramen venae cavae",
+      "type": "begrip",
+      "hoofdstuk": "H6",
+      "prof": "Wolthuis",
+      "eigenschappen": {
+        "inhoud": "Door het rechterdeel van het centrum tendineum, rond T8."
+      },
+      "bron": "samenvatting H6 Spieren",
+      "verwar": [
+        "begrip-hiatus-aorticus",
+        "begrip-hiatus-oesophageus"
+      ],
+      "teControleren": true
+    },
+    {
+      "id": "begrip-hiatus-oesophageus",
+      "naam": "hiatus oesophageus",
+      "type": "begrip",
+      "hoofdstuk": "H6",
+      "prof": "Wolthuis",
+      "eigenschappen": {
+        "inhoud": "Door het spierige deel, links van de middellijn, rond T10. Rond de doorgangen kunnen breukpoorten ontstaan (hiatushernia)."
+      },
+      "bron": "samenvatting H6 Spieren",
+      "verwar": [
+        "begrip-hiatus-aorticus",
+        "begrip-foramen-venae-cavae"
+      ],
+      "teControleren": true
+    },
+    {
+      "id": "vat-phrenica-superior",
+      "naam": "a. phrenica superior",
+      "type": "bloedvat",
+      "hoofdstuk": "H6",
+      "prof": "Wolthuis",
+      "eigenschappen": {
+        "inhoud": "Bloedvoorziening van het diafragma, uit de aorta thoracica."
+      },
+      "bron": "samenvatting H6 Spieren",
+      "verwar": [
+        "vat-phrenica-inferior"
+      ]
+    },
+    {
+      "id": "vat-phrenica-inferior",
+      "naam": "a. phrenica inferior",
+      "type": "bloedvat",
+      "hoofdstuk": "H6",
+      "prof": "Wolthuis",
+      "eigenschappen": {
+        "inhoud": "Bloedvoorziening van het diafragma, uit de aorta abdominalis; kleinere takken: a. pericardiacophrenica, a. musculophrenica."
+      },
+      "bron": "samenvatting H6 Spieren",
+      "verwar": [
+        "vat-phrenica-superior"
+      ]
+    }
+  ],
+  "figuren": [
+    {
+      "id": "fig-h6-rib",
+      "bestand": "f6_2.jpg",
+      "titel": "Typische rib, voorzijde",
+      "bron": "H6 Gray's fig. 3.21A",
+      "hoofdstuk": "H6",
+      "labels": [
+        {
+          "structuurId": "botdeel-caput-costae",
+          "x": 0.31,
+          "y": 0.11
+        },
+        {
+          "structuurId": "botdeel-collum-costae",
+          "x": 0.36,
+          "y": 0.19
+        },
+        {
+          "structuurId": "botdeel-tuberculum-costae",
+          "x": 0.4,
+          "y": 0.06
+        },
+        {
+          "structuurId": "botdeel-angulus-costae",
+          "x": 0.61,
+          "y": 0.13
+        },
+        {
+          "structuurId": "botdeel-corpus-costae",
+          "x": 0.6,
+          "y": 0.67
+        },
+        {
+          "structuurId": "botdeel-sulcus-costae",
+          "x": 0.73,
+          "y": 0.33
+        }
+      ],
+      "maskers": [
+        {
+          "x": 0.2,
+          "y": 0.06,
+          "w": 0.1,
+          "h": 0.12
+        },
+        {
+          "x": 0.38,
+          "y": 0.0,
+          "w": 0.1,
+          "h": 0.04
+        },
+        {
+          "x": 0.59,
+          "y": 0.05,
+          "w": 0.07,
+          "h": 0.04
+        },
+        {
+          "x": 0.35,
+          "y": 0.26,
+          "w": 0.06,
+          "h": 0.04
+        },
+        {
+          "x": 0.44,
+          "y": 0.29,
+          "w": 0.16,
+          "h": 0.04
+        },
+        {
+          "x": 0.59,
+          "y": 0.38,
+          "w": 0.08,
+          "h": 0.08
+        },
+        {
+          "x": 0.65,
+          "y": 0.74,
+          "w": 0.17,
+          "h": 0.04
+        }
+      ],
+      "labelsGeschat": true
+    },
+    {
+      "id": "fig-h6-sternum",
+      "bestand": "f6_4.jpg",
+      "titel": "Sternum, voorzijde",
+      "bron": "H6 sternum",
+      "hoofdstuk": "H6",
+      "labels": [
+        {
+          "structuurId": "botdeel-incisura-jugularis",
+          "x": 0.48,
+          "y": 0.03
+        },
+        {
+          "structuurId": "botdeel-incisura-clavicularis",
+          "x": 0.09,
+          "y": 0.09
+        },
+        {
+          "structuurId": "botdeel-manubrium",
+          "x": 0.48,
+          "y": 0.13
+        },
+        {
+          "structuurId": "botdeel-angulus-sterni",
+          "x": 0.48,
+          "y": 0.26
+        },
+        {
+          "structuurId": "botdeel-corpus-sterni",
+          "x": 0.48,
+          "y": 0.51
+        },
+        {
+          "structuurId": "botdeel-xiphoideus",
+          "x": 0.45,
+          "y": 0.93
+        }
+      ],
+      "maskers": [],
+      "labelsGeschat": true
+    }
+  ],
+  "functievragen": [
+    {
+      "id": "fv-h6-01",
+      "beweging": "Inademing (rustig)",
+      "regio": "thorax",
+      "primair": [
+        "m-intercostales-externi"
+      ],
+      "bron": "samenvatting H6 Spieren"
+    },
+    {
+      "id": "fv-h6-02",
+      "beweging": "Geforceerde uitademing",
+      "regio": "thorax",
+      "primair": [
+        "m-intercostales-interni",
+        "m-intercostales-intimi",
+        "m-subcostales",
+        "m-transversus-thoracis"
+      ],
+      "bron": "samenvatting H6 Spieren"
+    }
+  ],
+  "casussen": [
+    {
+      "id": "casus-h6-01",
+      "tekst": "Bij een pleurapunctie moet de naald de thoraxwand doorboren.",
+      "vraag": "Waar prik je ten opzichte van de rib en waarom?",
+      "antwoord": "Net boven de bovenrand van een rib, om de neurovasculaire bundel in de sulcus costae onder de rib erboven (vena, arteria, nervus) niet te raken.",
+      "bron": "samenvatting H6 Opbouw",
+      "hoofdstuk": "H6"
+    },
+    {
+      "id": "casus-h6-02",
+      "tekst": "Je moet bij een patiënt ribben tellen.",
+      "vraag": "Welk oriëntatiepunt gebruik je?",
+      "antwoord": "De angulus sterni (hoek van Louis) op de overgang manubrium–corpus: de rib die daar aansluit is rib 2.",
+      "bron": "samenvatting H6 Opbouw",
+      "hoofdstuk": "H6"
+    },
+    {
+      "id": "casus-h6-03",
+      "tekst": "Een patiënt heeft een hiatushernia: buikinhoud schuift de thorax in.",
+      "vraag": "Welke doorgang van het diafragma ligt op T10 en waarom migreert buikinhoud?",
+      "antwoord": "De hiatus oesophageus (T10, links van de middellijn, spierig deel); breukpoorten rond de doorgangen laten buikinhoud migreren, aangezogen door de negatieve intrathoracale druk.",
+      "bron": "samenvatting H6 Spieren",
+      "hoofdstuk": "H6"
+    }
+  ],
+  "volgordes": [
+    {
+      "id": "volg-h6-01",
+      "titel": "Doorgangen van het diafragma",
+      "vraag": "Zet van craniaal naar caudaal (met niveau).",
+      "items": [
+        "Foramen venae cavae (T8)",
+        "Hiatus oesophageus (T10)",
+        "Hiatus aorticus (T12)"
+      ],
+      "bron": "samenvatting H6 Spieren",
+      "hoofdstuk": "H6"
+    },
+    {
+      "id": "volg-h6-02",
+      "titel": "Intercostale bundel",
+      "vraag": "Zet in de sulcus costae van boven naar onder.",
+      "items": [
+        "Vena",
+        "Arteria",
+        "Nervus"
+      ],
+      "bron": "samenvatting H6 Spieren",
+      "hoofdstuk": "H6"
+    },
+    {
+      "id": "volg-h6-03",
+      "titel": "Intercostaalspieren",
+      "vraag": "Zet de lagen van buiten naar binnen.",
+      "items": [
+        "Mm. intercostales externi",
+        "Mm. intercostales interni",
+        "Mm. intercostales intimi"
+      ],
+      "bron": "samenvatting H6 Spieren",
+      "hoofdstuk": "H6"
+    }
+  ],
+  "leerstukken": [
+    {
+      "id": "ls-h6-01",
+      "titel": "Opbouw van de thorax",
+      "tekst": "Wand: 12 thoracale wervels, 12 paar ribben en het sternum. Apertura superior (klein) en inferior (groot). Het mediastinum ligt tussen de pleuraholten.",
+      "structuurIds": [
+        "begrip-thorax",
+        "begrip-apertura-superior",
+        "begrip-apertura-inferior",
+        "begrip-arcus-costalis",
+        "begrip-mediastinum"
+      ],
+      "bron": "samenvatting H6 Opbouw",
+      "hoofdstuk": "H6"
+    },
+    {
+      "id": "ls-h6-02",
+      "titel": "Ribben",
+      "tekst": "Echte ribben (1–7), valse (8–12) en zwevende (11–12). Een typische rib heeft caput, collum, tuberculum, angulus en corpus; sulcus costae met de neurovasculaire bundel. Rib 1 is plat met tuberculum m. scaleni anterioris.",
+      "structuurIds": [
+        "bot-costa",
+        "bot-costae-verae",
+        "bot-costae-spuriae",
+        "bot-costae-fluctuantes",
+        "botdeel-caput-costae",
+        "botdeel-collum-costae",
+        "botdeel-tuberculum-costae",
+        "botdeel-angulus-costae",
+        "botdeel-corpus-costae",
+        "botdeel-sulcus-costae",
+        "botdeel-tuberculum-scaleni-anterioris",
+        "botdeel-sulcus-v-subclaviae",
+        "botdeel-sulcus-a-subclaviae"
+      ],
+      "bron": "samenvatting H6 Opbouw",
+      "hoofdstuk": "H6"
+    },
+    {
+      "id": "ls-h6-03",
+      "titel": "Sternum en gewrichten",
+      "tekst": "Het sternum: manubrium, corpus en processus xiphoideus. De hoek van Louis (rib 2) is het oriëntatiepunt om ribben te tellen. Gewrichten: capitis costae, costotransversaria, sternocostales.",
+      "structuurIds": [
+        "bot-sternum",
+        "botdeel-manubrium",
+        "botdeel-incisura-jugularis",
+        "botdeel-incisura-clavicularis",
+        "botdeel-angulus-sterni",
+        "botdeel-corpus-sterni",
+        "botdeel-xiphoideus",
+        "gewricht-capitis-costae-thorax",
+        "gewricht-costotransversaria-thorax",
+        "gewricht-sternocostales",
+        "lig-cc-intra",
+        "lig-cc-radiatum"
+      ],
+      "bron": "samenvatting H6 Opbouw",
+      "hoofdstuk": "H6"
+    },
+    {
+      "id": "ls-h6-04",
+      "titel": "Intercostaalruimte en ademhalingsbewegingen",
+      "tekst": "Drie spierlagen: externi (inademing), interni (geforceerde uitademing) en intimi; de bundel ligt in de sulcus costae (VAN). Pump-handle vergroot de voor-achterwaartse, bucket-handle de dwarse diameter.",
+      "structuurIds": [
+        "m-intercostales-externi",
+        "m-intercostales-interni",
+        "m-intercostales-intimi",
+        "m-subcostales",
+        "m-transversus-thoracis",
+        "begrip-bundel",
+        "begrip-pump-handle",
+        "begrip-bucket-handle"
+      ],
+      "bron": "samenvatting H6 Spieren",
+      "hoofdstuk": "H6"
+    },
+    {
+      "id": "ls-h6-05",
+      "titel": "Het diafragma",
+      "tekst": "Origo op de thoraxwand in drie delen (sternalis, costalis, lumbalis), insertie op het centrum tendineum. Drie openingen: foramen venae cavae (T8), hiatus oesophageus (T10), hiatus aorticus (T12).",
+      "structuurIds": [
+        "begrip-diaphragma",
+        "begrip-pars-sternalis",
+        "begrip-pars-costalis",
+        "begrip-pars-lumbalis",
+        "lig-arcuatum-medianum",
+        "lig-arcuatum-mediale",
+        "lig-arcuatum-laterale",
+        "begrip-foramen-venae-cavae",
+        "begrip-hiatus-oesophageus",
+        "begrip-hiatus-aorticus",
+        "vat-phrenica-superior",
+        "vat-phrenica-inferior",
+        "nerv-phrenicus"
+      ],
+      "bron": "samenvatting H6 Spieren",
+      "hoofdstuk": "H6"
+    }
+  ],
+  "lesuren": 5
+}

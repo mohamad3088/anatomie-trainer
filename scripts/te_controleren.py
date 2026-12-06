@@ -1,0 +1,19 @@
+"""Genereert TE_CONTROLEREN.md uit alle src/content/H*.json (structuren met teControleren + figuren met geschatte labelposities)."""
+import json, pathlib
+root = pathlib.Path(__file__).resolve().parents[1]
+regels = ["# Te controleren", "", "Automatisch gegenereerd door `python scripts/te_controleren.py`. Verwijder de markering `teControleren` in de labeleditor/inhoudsoverzicht of in de JSON zodra je iets hebt nagekeken.", ""]
+for f in sorted((root / "src" / "content").glob("H*.json"), key=lambda p: (len(p.stem), p.stem)):
+    d = json.loads(f.read_text(encoding="utf-8"))
+    tc = [s for s in d["structuren"] if s.get("teControleren")]
+    geschat = [x for x in d["figuren"] if x.get("labelsGeschat")]
+    regels += [f"## {d['hoofdstuk']} — {d['titel']}", ""]
+    regels += [f"### Structuren met twijfel ({len(tc)})", ""]
+    for s in tc:
+        regels.append(f"- **{s['naam']}** (`{s['id']}`, {s['type']}) — bron: {s['bron']}")
+    regels += ["", f"### Figuren waarvan de labelposities visueel geschat zijn ({len(geschat)})", "",
+               "Controleer ze in de labeleditor (`/editor`, vink ‘Posities nagekeken’ aan).", ""]
+    for x in geschat:
+        regels.append(f"- {x['titel']} (`{x['id']}`, {len(x['labels'])} labels) — {x['bron']}")
+    regels.append("")
+(root / "TE_CONTROLEREN.md").write_text("\n".join(regels), encoding="utf-8")
+print("TE_CONTROLEREN.md geschreven")

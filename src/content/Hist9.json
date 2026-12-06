@@ -1,0 +1,636 @@
+{
+ "hoofdstuk": "Hist9",
+ "titel": "Zenuwweefsel",
+ "vak": "histologie",
+ "structuren": [
+  {
+   "id": "weefsel-neuron",
+   "naam": "neuron",
+   "type": "weefsel",
+   "hoofdstuk": "Hist9",
+   "prof": "Histologie",
+   "eigenschappen": {
+    "inhoud": "Structurele en functionele eenheid (± 100 miljard): cellichaam (perikaryon) met grote, ronde, vesiculaire centrale kern met nucleolus, en neurieten: dendrieten (afferent) en axon (efferent). Cellichamen in grijze stof, ganglia (PZS) en nuclei (CZS); geen deling."
+   },
+   "bron": "samenvatting Histologie H9 neuronen",
+   "synoniemen": [
+    "zenuwcel"
+   ]
+  },
+  {
+   "id": "begrip-nissl-korrels",
+   "naam": "Nissl-korrels",
+   "type": "begrip",
+   "hoofdstuk": "Hist9",
+   "prof": "Histologie",
+   "eigenschappen": {
+    "inhoud": "Ophopingen van RER en ribosomen in het cellichaam en de dendrieten (niet het axon); basofiel: blauwe korrels op H&E."
+   },
+   "bron": "samenvatting Histologie H9 neuronen",
+   "synoniemen": [
+    "lichaampjes van Nissl"
+   ],
+   "verwar": [
+    "begrip-neurofibrillen"
+   ]
+  },
+  {
+   "id": "begrip-neurofibrillen",
+   "naam": "neurofibrillen",
+   "type": "begrip",
+   "hoofdstuk": "Hist9",
+   "prof": "Histologie",
+   "eigenschappen": {
+    "inhoud": "Microtubuli + neurofilamenten: cytoskelet; argyrofiel (zilverkleuring)."
+   },
+   "bron": "samenvatting Histologie H9 neuronen",
+   "verwar": [
+    "begrip-nissl-korrels"
+   ]
+  },
+  {
+   "id": "begrip-axonheuvel",
+   "naam": "axonheuvel",
+   "type": "begrip",
+   "hoofdstuk": "Hist9",
+   "prof": "Histologie",
+   "eigenschappen": {
+    "inhoud": "Plaats waar het axon uit het cellichaam vertrekt (zonder Nissl-korrels)."
+   },
+   "bron": "samenvatting Histologie H9 neuronen"
+  },
+  {
+   "id": "begrip-dendriet",
+   "naam": "dendriet",
+   "type": "begrip",
+   "hoofdstuk": "Hist9",
+   "prof": "Histologie",
+   "eigenschappen": {
+    "inhoud": "Afferent (naar het cellichaam), meestal > 1, vrij kort, ontstaat uit het cellichaam, met Nissl-korrels."
+   },
+   "bron": "samenvatting Histologie H9 neuronen",
+   "verwar": [
+    "begrip-axon"
+   ]
+  },
+  {
+   "id": "begrip-axon",
+   "naam": "axon",
+   "type": "begrip",
+   "hoofdstuk": "Hist9",
+   "prof": "Histologie",
+   "eigenschappen": {
+    "inhoud": "Efferent (weg van het cellichaam), 1 per neuron, lang (> 1 m), ontstaat uit de axonheuvel, zonder Nissl-korrels."
+   },
+   "bron": "samenvatting Histologie H9 neuronen",
+   "verwar": [
+    "begrip-dendriet"
+   ]
+  },
+  {
+   "id": "begrip-multipolair",
+   "naam": "multipolair neuron",
+   "type": "begrip",
+   "hoofdstuk": "Hist9",
+   "prof": "Histologie",
+   "eigenschappen": {
+    "inhoud": "Veel dendrieten, 1 axon; meest frequent, vooral in het CZS."
+   },
+   "bron": "samenvatting Histologie H9 neuronen",
+   "verwar": [
+    "begrip-bipolair",
+    "begrip-pseudo-unipolair"
+   ]
+  },
+  {
+   "id": "begrip-bipolair",
+   "naam": "bipolair neuron",
+   "type": "begrip",
+   "hoofdstuk": "Hist9",
+   "prof": "Histologie",
+   "eigenschappen": {
+    "inhoud": "1 dendriet en 1 axon."
+   },
+   "bron": "samenvatting Histologie H9 neuronen",
+   "verwar": [
+    "begrip-multipolair",
+    "begrip-pseudo-unipolair"
+   ]
+  },
+  {
+   "id": "begrip-pseudo-unipolair",
+   "naam": "pseudo-unipolair neuron",
+   "type": "begrip",
+   "hoofdstuk": "Hist9",
+   "prof": "Histologie",
+   "eigenschappen": {
+    "inhoud": "Oorspronkelijk bipolair; dendriet en axon naar elkaar gemigreerd tot een T-vorm; typisch in perifere ganglia (spinaal ganglion)."
+   },
+   "bron": "samenvatting Histologie H9 neuronen",
+   "verwar": [
+    "begrip-multipolair",
+    "begrip-bipolair"
+   ]
+  },
+  {
+   "id": "begrip-synaps",
+   "naam": "synaps",
+   "type": "begrip",
+   "hoofdstuk": "Hist9",
+   "prof": "Histologie",
+   "eigenschappen": {
+    "inhoud": "Plaats waar impulsen worden overgedragen: presynaptisch deel, synaptische spleet (neurotransmitter) en postsynaptisch deel."
+   },
+   "bron": "samenvatting Histologie H9 neuronen"
+  },
+  {
+   "id": "weefsel-microglia",
+   "naam": "microglia",
+   "type": "weefsel",
+   "hoofdstuk": "Hist9",
+   "prof": "Histologie",
+   "eigenschappen": {
+    "inhoud": "Kleinste gliacellen, enkel CZS; macrofagen (lysosomen, korte uitlopers), mesodermale oorsprong: ‘immuunsysteem’ van het CZS; fagocyteren; CD68-merker; niet herkenbaar op H&E."
+   },
+   "bron": "samenvatting Histologie H9 neuroglia",
+   "verwar": [
+    "weefsel-astrocyt",
+    "weefsel-oligodendrocyt"
+   ]
+  },
+  {
+   "id": "weefsel-schwanncel",
+   "naam": "Schwanncel",
+   "type": "weefsel",
+   "hoofdstuk": "Hist9",
+   "prof": "Histologie",
+   "eigenschappen": {
+    "inhoud": "PZS (neurale kam): huls rond neurieten; neuriet + Schwanncelhuls = zenuwvezel. Gemyeliniseerd: 1 Schwanncel per axon (mesaxon spiraalt rond het axon, compactie); niet-gemyeliniseerd: meerdere neurieten per cel. Met basale membraan, spleten van Schmidt-Lantermann en knopen van Ranvier. Regeneratie van neurieten."
+   },
+   "bron": "samenvatting Histologie H9 neuroglia",
+   "ezelsbruggetje": "Schwann = Single (1 axon, PZS).",
+   "verwar": [
+    "weefsel-oligodendrocyt"
+   ]
+  },
+  {
+   "id": "begrip-mesaxon",
+   "naam": "mesaxon",
+   "type": "begrip",
+   "hoofdstuk": "Hist9",
+   "prof": "Histologie",
+   "eigenschappen": {
+    "inhoud": "Smalle extracellulaire ruimte tussen twee plooien van de Schwanncelmembraan; in gemyeliniseerde vezels verlengt en draait ze spiraalvormig rond het axon (zwitserse rol)."
+   },
+   "bron": "samenvatting Histologie H9 neuroglia"
+  },
+  {
+   "id": "begrip-myeline",
+   "naam": "myeline",
+   "type": "begrip",
+   "hoofdstuk": "Hist9",
+   "prof": "Histologie",
+   "eigenschappen": {
+    "inhoud": "Dikke laag vet (fosfolipiden): compactie van de Schwanncelmembraan; EM: donkere periodische lijnen (binnenste lagen) en lichtere intraperiodische lijnen (buitenste lagen)."
+   },
+   "bron": "samenvatting Histologie H9 neuroglia"
+  },
+  {
+   "id": "begrip-ranvier",
+   "naam": "knopen van Ranvier",
+   "type": "begrip",
+   "hoofdstuk": "Hist9",
+   "prof": "Histologie",
+   "eigenschappen": {
+    "inhoud": "Insnoeringen waar de myelineschede van één Schwanncel eindigt en de volgende begint; maken sprongsgewijze geleiding mogelijk."
+   },
+   "bron": "samenvatting Histologie H9 neuroglia",
+   "verwar": [
+    "begrip-schmidt-lantermann"
+   ]
+  },
+  {
+   "id": "begrip-schmidt-lantermann",
+   "naam": "spleten van Schmidt-Lantermann",
+   "type": "begrip",
+   "hoofdstuk": "Hist9",
+   "prof": "Histologie",
+   "eigenschappen": {
+    "inhoud": "Plaatsen waar cytoplasma overbleef na onvolledige compactie; loopt als helix rond het axon; ook lichtmicroscopisch zichtbaar."
+   },
+   "bron": "samenvatting Histologie H9 neuroglia",
+   "verwar": [
+    "begrip-ranvier"
+   ]
+  },
+  {
+   "id": "weefsel-kapselcel",
+   "naam": "kapselcel",
+   "type": "weefsel",
+   "hoofdstuk": "Hist9",
+   "prof": "Histologie",
+   "eigenschappen": {
+    "inhoud": "PZS: eenlagig kapsel rond het cellichaam van elk neuron in ganglia; steun, bescherming en voeding."
+   },
+   "bron": "samenvatting Histologie H9 neuroglia",
+   "synoniemen": [
+    "satellietcel (ganglion)"
+   ]
+  },
+  {
+   "id": "weefsel-astrocyt",
+   "naam": "astrocyt",
+   "type": "weefsel",
+   "hoofdstuk": "Hist9",
+   "prof": "Histologie",
+   "eigenschappen": {
+    "inhoud": "Stervormig, CZS (neurale buis), gliafilamenten (GFAP): manusjes-van-alles: neuronale migratie, bloed-hersenbarrière, elektrolietenbalans (Na⁺, K⁺), metabolisatie van neurotransmitters (glutamine synthetase), isolatie, herstel (reactieve gliosis, gliaal litteken). Eindvoetjes rond bloedvaten en neuronen."
+   },
+   "bron": "samenvatting Histologie H9 macroglia CZS",
+   "verwar": [
+    "weefsel-oligodendrocyt",
+    "weefsel-microglia"
+   ]
+  },
+  {
+   "id": "weefsel-protoplasmatisch",
+   "naam": "protoplasmatische astrocyt",
+   "type": "weefsel",
+   "hoofdstuk": "Hist9",
+   "prof": "Histologie",
+   "eigenschappen": {
+    "inhoud": "Korte, brede, sterk vertakte uitlopers; grijze stof."
+   },
+   "bron": "samenvatting Histologie H9 macroglia CZS",
+   "verwar": [
+    "weefsel-fibreus-astrocyt"
+   ]
+  },
+  {
+   "id": "weefsel-fibreus-astrocyt",
+   "naam": "fibreuze astrocyt",
+   "type": "weefsel",
+   "hoofdstuk": "Hist9",
+   "prof": "Histologie",
+   "eigenschappen": {
+    "inhoud": "Lange, dunne, weinig vertakte uitlopers; witte stof."
+   },
+   "bron": "samenvatting Histologie H9 macroglia CZS",
+   "verwar": [
+    "weefsel-protoplasmatisch"
+   ]
+  },
+  {
+   "id": "weefsel-oligodendrocyt",
+   "naam": "oligodendrocyt",
+   "type": "weefsel",
+   "hoofdstuk": "Hist9",
+   "prof": "Histologie",
+   "eigenschappen": {
+    "inhoud": "Stervormig, kleiner en met minder uitlopers dan astrocyten; myeliniseert in het CZS meerdere axonen tegelijk; cellichaam niet tegen de myelineschede, geen basale membraan, geen spleten van Schmidt-Lantermann, wel knopen van Ranvier; op H&E ‘spiegeleitjes’."
+   },
+   "bron": "samenvatting Histologie H9 macroglia CZS",
+   "verwar": [
+    "weefsel-schwanncel",
+    "weefsel-astrocyt"
+   ]
+  },
+  {
+   "id": "weefsel-choroidplexuscel",
+   "naam": "choroïdplexuscel",
+   "type": "weefsel",
+   "hoofdstuk": "Hist9",
+   "prof": "Histologie",
+   "eigenschappen": {
+    "inhoud": "Kuboïdaal, veel microvilli, enkele trilharen, zonulae occludentes, basale membraan; plexus choroideus in de ventrikels: aanmaak van cerebrospinaal vocht."
+   },
+   "bron": "samenvatting Histologie H9 macroglia CZS",
+   "letOp": [
+    "Plexuscellen maken het cerebrospinaal vocht (microvilli, wél basale membraan), ependymcellen laten het circuleren (trilharen, géén basale membraan)."
+   ],
+   "verwar": [
+    "weefsel-ependymcel"
+   ]
+  },
+  {
+   "id": "weefsel-ependymcel",
+   "naam": "ependymcel",
+   "type": "weefsel",
+   "hoofdstuk": "Hist9",
+   "prof": "Histologie",
+   "eigenschappen": {
+    "inhoud": "Bekleedt de ventrikels en het centraal kanaal; kuboïdaal tot cilindrisch, zonder basale membraan, enkele microvilli en vooral trilharen: circulatie van cerebrospinaal vocht."
+   },
+   "bron": "samenvatting Histologie H9 macroglia CZS",
+   "verwar": [
+    "weefsel-choroidplexuscel"
+   ]
+  },
+  {
+   "id": "begrip-bhb",
+   "naam": "bloed-hersenbarrière",
+   "type": "begrip",
+   "hoofdstuk": "Hist9",
+   "prof": "Histologie",
+   "eigenschappen": {
+    "inhoud": "Beschermt het CZS tegen fluctuaties in het bloed. Drie elementen: tight junctions tussen endotheelcellen, dikke basale membraan en astrocyteneindvoetjes. O₂, CO₂ en kleine vetoplosbare moleculen (cafeïne, ethanol) passeren vrij; nodige stoffen via transporters."
+   },
+   "bron": "samenvatting Histologie H9 astrocyten",
+   "ezelsbruggetje": "Rits (tight junction) + dikke basale membraan + astrocytenvoetjes."
+  },
+  {
+   "id": "weefsel-grijze-stof",
+   "naam": "grijze stof",
+   "type": "weefsel",
+   "hoofdstuk": "Hist9",
+   "prof": "Histologie",
+   "eigenschappen": {
+    "inhoud": "Cellichamen van neuronen, vooral niet-gemyeliniseerde vezels, protoplasmatische astrocyten, oligodendrocyten, microglia. Hersenen: buiten (cortex); ruggenmerg: binnen."
+   },
+   "bron": "samenvatting Histologie H9 CZS",
+   "verwar": [
+    "weefsel-witte-stof"
+   ]
+  },
+  {
+   "id": "weefsel-witte-stof",
+   "naam": "witte stof",
+   "type": "weefsel",
+   "hoofdstuk": "Hist9",
+   "prof": "Histologie",
+   "eigenschappen": {
+    "inhoud": "Vooral gemyeliniseerde vezels, fibreuze astrocyten, oligodendrocyten en microglia; geen neuronale cellichamen; wit door myeline (vet); hersenen binnen (medulla), ruggenmerg buiten; op preparaat gevacuoliseerd door uitgespoelde myeline."
+   },
+   "bron": "samenvatting Histologie H9 CZS",
+   "verwar": [
+    "weefsel-grijze-stof"
+   ]
+  },
+  {
+   "id": "weefsel-piramidale-cel",
+   "naam": "piramidale cel",
+   "type": "weefsel",
+   "hoofdstuk": "Hist9",
+   "prof": "Histologie",
+   "eigenschappen": {
+    "inhoud": "Specifiek neuron in de cerebrale cortex: groot driehoekig cellichaam met grote ronde kern."
+   },
+   "bron": "samenvatting Histologie H9 CZS"
+  },
+  {
+   "id": "weefsel-purkinjecel",
+   "naam": "Purkinjecel",
+   "type": "weefsel",
+   "hoofdstuk": "Hist9",
+   "prof": "Histologie",
+   "eigenschappen": {
+    "inhoud": "Grote peervormige cellen met sterk vertakte dendrietboom in de ganglionaire laag van het cerebellum."
+   },
+   "bron": "samenvatting Histologie H9 cerebellum"
+  },
+  {
+   "id": "begrip-cerebellum-lagen",
+   "naam": "lagen van het cerebellum",
+   "type": "begrip",
+   "hoofdstuk": "Hist9",
+   "prof": "Histologie",
+   "eigenschappen": {
+    "inhoud": "Windingen (folia) met kern van witte stof; grijze stof in 3 lagen van buiten naar binnen: moleculaire laag (weinig cellichamen), ganglionaire laag (Purkinjecellen), granulaire laag (veel cellichamen)."
+   },
+   "bron": "samenvatting Histologie H9 cerebellum"
+  },
+  {
+   "id": "begrip-meningen",
+   "naam": "meningen",
+   "type": "begrip",
+   "hoofdstuk": "Hist9",
+   "prof": "Histologie",
+   "eigenschappen": {
+    "inhoud": "Van buiten naar binnen: dura mater (stug), arachnoidea (spinnenwebvlies), pia mater (dun, op de hersenen)."
+   },
+   "bron": "samenvatting Histologie H9 CZS"
+  },
+  {
+   "id": "weefsel-epineurium",
+   "naam": "epineurium",
+   "type": "weefsel",
+   "hoofdstuk": "Hist9",
+   "prof": "Histologie",
+   "eigenschappen": {
+    "inhoud": "Collageen bindweefsel rond de hele perifere zenuw, met vetweefsel en kleine bloedvaatjes; ontbreekt bij een monofasciculaire zenuw."
+   },
+   "bron": "samenvatting Histologie H9 PZS",
+   "verwar": [
+    "weefsel-perineurium",
+    "weefsel-endoneurium"
+   ]
+  },
+  {
+   "id": "weefsel-perineurium",
+   "naam": "perineurium",
+   "type": "weefsel",
+   "hoofdstuk": "Hist9",
+   "prof": "Histologie",
+   "eigenschappen": {
+    "inhoud": "Rond elke zenuwbundel: 1–10 concentrische lagen afgeplatte perineurale cellen met basale membraan en collagene vezels; tight junctions: bloed-zenuwbarrière."
+   },
+   "bron": "samenvatting Histologie H9 PZS",
+   "verwar": [
+    "weefsel-epineurium",
+    "weefsel-endoneurium"
+   ]
+  },
+  {
+   "id": "weefsel-endoneurium",
+   "naam": "endoneurium",
+   "type": "weefsel",
+   "hoofdstuk": "Hist9",
+   "prof": "Histologie",
+   "eigenschappen": {
+    "inhoud": "Dun bindweefsellaagje rond elke zenuwvezel met collagene vezels en capillairen met tight junctions (ook deel van de bloed-zenuwbarrière)."
+   },
+   "bron": "samenvatting Histologie H9 PZS",
+   "ezelsbruggetje": "Endo-, peri-, epineurium = endo-, peri-, epimysium.",
+   "verwar": [
+    "weefsel-epineurium",
+    "weefsel-perineurium"
+   ]
+  },
+  {
+   "id": "weefsel-ganglion",
+   "naam": "ganglion",
+   "type": "weefsel",
+   "hoofdstuk": "Hist9",
+   "prof": "Histologie",
+   "eigenschappen": {
+    "inhoud": "Cellichamen van neuronen (ganglioncellen), steuncellen (satelliet-/kapselcellen en Schwanncellen) en een bindweefselkapsel; spinaal ganglion op de dorsale wortel."
+   },
+   "bron": "samenvatting Histologie H9 PZS"
+  },
+  {
+   "id": "begrip-receptoren",
+   "naam": "receptoren",
+   "type": "begrip",
+   "hoofdstuk": "Hist9",
+   "prof": "Histologie",
+   "eigenschappen": {
+    "inhoud": "Zenuwuiteinden die prikkels uit de periferie waarnemen. Niet-omkapseld: knotsvormig begin van een dendriet (pijn, temperatuur). Omkapseld: lichaampjes van Meissner (tast), Krause (tast- en drukzin), Ruffini (uitrekking) en Vater-Pacini (druk); ook spier- en peesspoelen."
+   },
+   "bron": "samenvatting Histologie H9 receptoren"
+  }
+ ],
+ "figuren": [],
+ "functievragen": [],
+ "casussen": [
+  {
+   "id": "casus-hist9-01",
+   "tekst": "Op een foto van de hersenschors wijst een pijl naar een grote driehoekige cel met een grote ronde kern.",
+   "vraag": "Welk celtype?",
+   "antwoord": "Een neuron (piramidale cel), geen astrocyt of oligodendrocyt.",
+   "bron": "samenvatting Histologie H9 ",
+   "hoofdstuk": "Hist9"
+  },
+  {
+   "id": "casus-hist9-02",
+   "tekst": "Noem drie verschillen tussen een Schwanncel en een oligodendrocyt.",
+   "vraag": "Beantwoord.",
+   "antwoord": "Schwanncel: 1 axon, met basale membraan, spleten van Schmidt-Lantermann, PZS. Oligodendrocyt: meerdere axonen, geen basale membraan, geen spleten, CZS.",
+   "bron": "samenvatting Histologie H9 ",
+   "hoofdstuk": "Hist9"
+  },
+  {
+   "id": "casus-hist9-03",
+   "tekst": "Waaruit bestaat de bloed-hersenbarrière en wat passeert vrij?",
+   "vraag": "Beantwoord.",
+   "antwoord": "Tight junctions tussen endotheelcellen, dikke basale membraan en astrocytenvoetjes; O₂, CO₂ en kleine vetoplosbare moleculen passeren vrij.",
+   "bron": "samenvatting Histologie H9 ",
+   "hoofdstuk": "Hist9"
+  },
+  {
+   "id": "casus-hist9-04",
+   "tekst": "Welke bindweefselhuls van een perifere zenuw vormt de bloed-zenuwbarrière?",
+   "vraag": "Beantwoord.",
+   "antwoord": "Het perineurium (perineurale cellen met tight junctions); ook het endoneurium-capillairen deels.",
+   "bron": "samenvatting Histologie H9 ",
+   "hoofdstuk": "Hist9"
+  },
+  {
+   "id": "casus-hist9-05",
+   "tekst": "In een ganglion zie je grote ronde cellen met een centrale kern, elk omringd door een krans kleine cellen.",
+   "vraag": "Wat zijn dit?",
+   "antwoord": "Ganglioncellen (neuronen) omringd door kapsel- of satellietcellen.",
+   "bron": "samenvatting Histologie H9 ",
+   "hoofdstuk": "Hist9"
+  }
+ ],
+ "volgordes": [
+  {
+   "id": "volg-hist9-01",
+   "titel": "Hulzen van een perifere zenuw",
+   "vraag": "Zet van buiten naar binnen.",
+   "items": [
+    "Epineurium",
+    "Perineurium",
+    "Endoneurium"
+   ],
+   "bron": "samenvatting Histologie H9 ",
+   "hoofdstuk": "Hist9"
+  },
+  {
+   "id": "volg-hist9-02",
+   "titel": "Cerebellum",
+   "vraag": "Zet de lagen van de grijze stof van buiten naar binnen.",
+   "items": [
+    "Moleculaire laag",
+    "Ganglionaire laag (Purkinjecellen)",
+    "Granulaire laag",
+    "Witte stof"
+   ],
+   "bron": "samenvatting Histologie H9 ",
+   "hoofdstuk": "Hist9"
+  }
+ ],
+ "leerstukken": [
+  {
+   "id": "ls-hist9-01",
+   "titel": "Het neuron",
+   "tekst": "Cellichaam met vesiculaire kern en Nissl-korrels; dendrieten (afferent) en axon (efferent); multipolair, bipolair en pseudo-unipolair; synaps.",
+   "structuurIds": [
+    "weefsel-neuron",
+    "begrip-nissl-korrels",
+    "begrip-neurofibrillen",
+    "begrip-axonheuvel",
+    "begrip-dendriet",
+    "begrip-axon",
+    "begrip-multipolair",
+    "begrip-bipolair",
+    "begrip-pseudo-unipolair",
+    "begrip-synaps"
+   ],
+   "bron": "samenvatting Histologie H9 neuronen",
+   "hoofdstuk": "Hist9"
+  },
+  {
+   "id": "ls-hist9-02",
+   "titel": "Neuroglia van het PZS en myeline",
+   "tekst": "Schwanncellen vormen myeline in het PZS; kapselcellen rond ganglioncellen. Knopen van Ranvier en spleten van Schmidt-Lantermann.",
+   "structuurIds": [
+    "weefsel-schwanncel",
+    "begrip-mesaxon",
+    "begrip-myeline",
+    "begrip-ranvier",
+    "begrip-schmidt-lantermann",
+    "weefsel-kapselcel"
+   ],
+   "bron": "samenvatting Histologie H9 neuroglia",
+   "hoofdstuk": "Hist9"
+  },
+  {
+   "id": "ls-hist9-03",
+   "titel": "Neuroglia van het CZS",
+   "tekst": "Microglia, astrocyten (GFAP), oligodendrocyten, choroïdplexuscellen en ependymcellen; bloed-hersenbarrière.",
+   "structuurIds": [
+    "weefsel-microglia",
+    "weefsel-astrocyt",
+    "weefsel-protoplasmatisch",
+    "weefsel-fibreus-astrocyt",
+    "weefsel-oligodendrocyt",
+    "weefsel-choroidplexuscel",
+    "weefsel-ependymcel",
+    "begrip-bhb"
+   ],
+   "bron": "samenvatting Histologie H9 macroglia CZS",
+   "hoofdstuk": "Hist9"
+  },
+  {
+   "id": "ls-hist9-04",
+   "titel": "Grijze en witte stof, cerebellum",
+   "tekst": "Grijze stof bevat cellichamen, witte stof gemyeliniseerde vezels; het cerebellum heeft drie lagen.",
+   "structuurIds": [
+    "weefsel-grijze-stof",
+    "weefsel-witte-stof",
+    "weefsel-piramidale-cel",
+    "weefsel-purkinjecel",
+    "begrip-cerebellum-lagen",
+    "begrip-meningen"
+   ],
+   "bron": "samenvatting Histologie H9 CZS",
+   "hoofdstuk": "Hist9"
+  },
+  {
+   "id": "ls-hist9-05",
+   "titel": "Perifere zenuw, ganglion en receptoren",
+   "tekst": "Epineurium, perineurium (bloed-zenuwbarrière) en endoneurium; ganglia; receptoren.",
+   "structuurIds": [
+    "weefsel-epineurium",
+    "weefsel-perineurium",
+    "weefsel-endoneurium",
+    "weefsel-ganglion",
+    "begrip-receptoren"
+   ],
+   "bron": "samenvatting Histologie H9 PZS",
+   "hoofdstuk": "Hist9"
+  }
+ ],
+ "lesuren": 5
+}

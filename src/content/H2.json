@@ -1,0 +1,2739 @@
+{
+  "hoofdstuk": "H2",
+  "titel": "De rug",
+  "vak": "anatomie",
+  "structuren": [
+    {
+      "id": "bot-columna",
+      "naam": "columna vertebralis",
+      "type": "bot",
+      "hoofdstuk": "H2",
+      "prof": "Moke",
+      "eigenschappen": {
+        "inhoud": "33 wervels: 7 cervicale, 12 thoracale, 5 lumbale, 5 sacrale (os sacrum) en 4 coccygeale (os coccygis); ± 70 cm lang. Drie opdrachten: het lichaam dragen, het ruggenmerg beschermen en beweging toelaten."
+      },
+      "bron": "samenvatting H2 2.1 Osteologie",
+      "synoniemen": [
+        "wervelkolom",
+        "wervelzuil"
+      ],
+      "ezelsbruggetje": "Thoracaal mag je als T of D noteren, maar wees consequent (niet ‘T10–D11’)."
+    },
+    {
+      "id": "bot-vertebra",
+      "naam": "vertebra",
+      "type": "bot",
+      "hoofdstuk": "H2",
+      "prof": "Moke",
+      "eigenschappen": {
+        "inhoud": "Korte, symmetrische botten op de mediaanlijn; groter en plomper naar caudaal omdat de belasting toeneemt."
+      },
+      "bron": "samenvatting H2 2.1 Osteologie",
+      "nederlands": "wervel"
+    },
+    {
+      "id": "begrip-lumbalisatie",
+      "naam": "lumbalisatie",
+      "type": "begrip",
+      "hoofdstuk": "H2",
+      "prof": "Moke",
+      "eigenschappen": {
+        "inhoud": "S1 is niet versmolten met de rest van het sacrum en lijkt op een zesde lendenwervel; geen pathologie."
+      },
+      "bron": "samenvatting H2 2.1 Osteologie",
+      "verwar": [
+        "begrip-sacralisatie"
+      ]
+    },
+    {
+      "id": "begrip-sacralisatie",
+      "naam": "sacralisatie",
+      "type": "begrip",
+      "hoofdstuk": "H2",
+      "prof": "Moke",
+      "eigenschappen": {
+        "inhoud": "L5 is vergroeid met het sacrum: functioneel vier lendenwervels, geen beweging tussen L5 en S1."
+      },
+      "bron": "samenvatting H2 2.1 Osteologie",
+      "verwar": [
+        "begrip-lumbalisatie"
+      ]
+    },
+    {
+      "id": "begrip-cervicale-lordose",
+      "naam": "cervicale lordose",
+      "type": "begrip",
+      "hoofdstuk": "H2",
+      "prof": "Moke",
+      "eigenschappen": {
+        "inhoud": "Kromming convex naar ventraal; ontstaat in de eerste levensjaren."
+      },
+      "bron": "samenvatting H2 2.1 Osteologie",
+      "verwar": [
+        "begrip-thoracale-kyfose"
+      ]
+    },
+    {
+      "id": "begrip-thoracale-kyfose",
+      "naam": "thoracale kyfose",
+      "type": "begrip",
+      "hoofdstuk": "H2",
+      "prof": "Moke",
+      "eigenschappen": {
+        "inhoud": "Kromming convex naar dorsaal."
+      },
+      "bron": "samenvatting H2 2.1 Osteologie",
+      "verwar": [
+        "begrip-cervicale-lordose",
+        "begrip-lumbale-lordose"
+      ]
+    },
+    {
+      "id": "begrip-lumbale-lordose",
+      "naam": "lumbale lordose",
+      "type": "begrip",
+      "hoofdstuk": "H2",
+      "prof": "Moke",
+      "eigenschappen": {
+        "inhoud": "Kromming convex naar ventraal in de lenden."
+      },
+      "bron": "samenvatting H2 2.1 Osteologie",
+      "verwar": [
+        "begrip-thoracale-kyfose"
+      ]
+    },
+    {
+      "id": "begrip-sacrale-kyfose",
+      "naam": "sacrale kyfose",
+      "type": "begrip",
+      "hoofdstuk": "H2",
+      "prof": "Moke",
+      "eigenschappen": {
+        "inhoud": "Vierde fysiologische kromming van de volwassen wervelkolom (naast cervicale lordose, thoracale kyfose en lumbale lordose)."
+      },
+      "bron": "samenvatting H2 2.1 Osteologie",
+      "synoniemen": [
+        "bekkenkyfose"
+      ]
+    },
+    {
+      "id": "begrip-hyperkyfose",
+      "naam": "hyperkyfose",
+      "type": "begrip",
+      "hoofdstuk": "H2",
+      "prof": "Moke",
+      "eigenschappen": {
+        "inhoud": "Extreem convexe kromming naar dorsaal, bv. ziekte van Scheuermann (adolescenten ± 12–15 jaar, misvormde eindplaten)."
+      },
+      "bron": "samenvatting H2 2.1 Osteologie",
+      "verwar": [
+        "begrip-hyperlordose",
+        "begrip-scoliose"
+      ]
+    },
+    {
+      "id": "begrip-hyperlordose",
+      "naam": "hyperlordose",
+      "type": "begrip",
+      "hoofdstuk": "H2",
+      "prof": "Moke",
+      "eigenschappen": {
+        "inhoud": "Extreem convexe kromming naar ventraal; speelt zich enkel in het sagittale vlak af."
+      },
+      "bron": "samenvatting H2 2.1 Osteologie",
+      "verwar": [
+        "begrip-hyperkyfose",
+        "begrip-scoliose"
+      ]
+    },
+    {
+      "id": "begrip-scoliose",
+      "naam": "scoliose",
+      "type": "begrip",
+      "hoofdstuk": "H2",
+      "prof": "Moke",
+      "eigenschappen": {
+        "inhoud": "Driehoudige misvorming: zijwaartse kromming én rotatie van de wervels; bevestigd op een staande AP-radiografie.",
+        "klinisch": [
+          "Klinisch: scheve romp en prominent schouderblad."
+        ]
+      },
+      "bron": "samenvatting H2 2.1 Osteologie",
+      "verwar": [
+        "begrip-hyperkyfose",
+        "begrip-hyperlordose"
+      ]
+    },
+    {
+      "id": "weefsel-discus",
+      "naam": "discus intervertebralis",
+      "type": "weefsel",
+      "hoofdstuk": "H2",
+      "prof": "Moke",
+      "eigenschappen": {
+        "inhoud": "Kraakbenige schokdemper tussen twee wervellichamen: buitenring anulus fibrosus en gelachtige kern nucleus pulposus. Komt voor van C2 tot het sacrum (eerste tussen C2–C3, laatste tussen L5–S1); functioneel een symfyse.",
+        "klinisch": [
+          "Discushernia: de nucleus breekt door scheurtjes in de anulus en kan op een zenuwwortel drukken."
+        ]
+      },
+      "bron": "samenvatting H2 2.1 Osteologie",
+      "synoniemen": [
+        "tussenwervelschijf"
+      ],
+      "etymologie": "discus = schijf (Lat.)"
+    },
+    {
+      "id": "weefsel-anulus",
+      "naam": "anulus fibrosus",
+      "type": "weefsel",
+      "hoofdstuk": "H2",
+      "prof": "Moke",
+      "eigenschappen": {
+        "inhoud": "Buitenring van de discus: concentrische lagen vezelkraakbeen (als ringen van een ui); houdt de gel op zijn plaats."
+      },
+      "bron": "samenvatting H2 2.1 Osteologie",
+      "verwar": [
+        "weefsel-nucleus"
+      ]
+    },
+    {
+      "id": "weefsel-nucleus",
+      "naam": "nucleus pulposus",
+      "type": "weefsel",
+      "hoofdstuk": "H2",
+      "prof": "Moke",
+      "eigenschappen": {
+        "inhoud": "Zachte gelachtige, niet samendrukbare kern; ligt excentrisch (meer dorsaal). Bij flexie naar posterior, bij extensie naar anterior, bij lateroflexie naar de andere kant."
+      },
+      "bron": "samenvatting H2 2.1 Osteologie",
+      "verwar": [
+        "weefsel-anulus"
+      ]
+    },
+    {
+      "id": "botdeel-corpus-vertebrae",
+      "naam": "corpus vertebrae",
+      "type": "botonderdeel",
+      "hoofdstuk": "H2",
+      "prof": "Moke",
+      "eigenschappen": {
+        "inhoud": "Dragende deel van de wervel."
+      },
+      "bron": "samenvatting H2 2.1 Osteologie",
+      "nederlands": "wervellichaam"
+    },
+    {
+      "id": "botdeel-foramen-vertebrale",
+      "naam": "foramen vertebrale",
+      "type": "botonderdeel",
+      "hoofdstuk": "H2",
+      "prof": "Moke",
+      "eigenschappen": {
+        "inhoud": "Hierin ligt de medulla spinalis; alle foramina samen vormen de canalis vertebralis."
+      },
+      "bron": "samenvatting H2 2.1 Osteologie",
+      "nederlands": "wervelgat",
+      "verwar": [
+        "botdeel-foramen-intervertebrale",
+        "botdeel-foramen-transversarium"
+      ]
+    },
+    {
+      "id": "botdeel-arcus-vertebrae",
+      "naam": "arcus vertebrae",
+      "type": "botonderdeel",
+      "hoofdstuk": "H2",
+      "prof": "Moke",
+      "eigenschappen": {
+        "inhoud": "Begint met twee pediculi en sluit dorsaal met de laminae."
+      },
+      "bron": "samenvatting H2 2.1 Osteologie",
+      "nederlands": "wervelboog"
+    },
+    {
+      "id": "botdeel-pediculus",
+      "naam": "pediculus arcus vertebrae",
+      "type": "botonderdeel",
+      "hoofdstuk": "H2",
+      "prof": "Moke",
+      "eigenschappen": {
+        "inhoud": "Boven en onder elke pediculus zit een inkeping: incisura vertebralis superior en inferior."
+      },
+      "bron": "samenvatting H2 2.1 Osteologie",
+      "nederlands": "wortel van de boog"
+    },
+    {
+      "id": "botdeel-lamina",
+      "naam": "lamina arcus vertebrae",
+      "type": "botonderdeel",
+      "hoofdstuk": "H2",
+      "prof": "Moke",
+      "eigenschappen": {
+        "inhoud": "Sluit de wervelboog dorsaal af."
+      },
+      "bron": "samenvatting H2 2.1 Osteologie",
+      "nederlands": "plaat van de wervelboog"
+    },
+    {
+      "id": "botdeel-foramen-intervertebrale",
+      "naam": "foramen intervertebrale",
+      "type": "botonderdeel",
+      "hoofdstuk": "H2",
+      "prof": "Moke",
+      "eigenschappen": {
+        "inhoud": "Gevormd door de incisura inferior van de bovenste en de incisura superior van de onderste wervel; de spinale zenuw verlaat hier het wervelkanaal.",
+        "klinisch": [
+          "Een uitpuilende discus kan hier op de zenuw drukken."
+        ]
+      },
+      "bron": "samenvatting H2 2.1 Osteologie",
+      "synoniemen": [
+        "neuroforamen"
+      ],
+      "verwar": [
+        "botdeel-foramen-vertebrale"
+      ]
+    },
+    {
+      "id": "botdeel-proc-spinosus",
+      "naam": "processus spinosus",
+      "type": "botonderdeel",
+      "hoofdstuk": "H2",
+      "prof": "Moke",
+      "eigenschappen": {
+        "inhoud": "Dorsaal; aanhechting voor spieren en ligamenten."
+      },
+      "bron": "samenvatting H2 2.1 Osteologie",
+      "nederlands": "doornuitsteeksel"
+    },
+    {
+      "id": "botdeel-proc-transversus",
+      "naam": "processus transversus",
+      "type": "botonderdeel",
+      "hoofdstuk": "H2",
+      "prof": "Moke",
+      "eigenschappen": {
+        "inhoud": "Lateraal; thoracaal ook voor de ribben."
+      },
+      "bron": "samenvatting H2 2.1 Osteologie",
+      "nederlands": "dwarsuitsteeksel"
+    },
+    {
+      "id": "botdeel-proc-articularis-superior",
+      "naam": "processus articularis superior",
+      "type": "botonderdeel",
+      "hoofdstuk": "H2",
+      "prof": "Moke",
+      "eigenschappen": {
+        "inhoud": "Vormt met de processus articularis inferior van de bovenste wervel het facetgewricht."
+      },
+      "bron": "samenvatting H2 2.1 Osteologie",
+      "verwar": [
+        "botdeel-proc-articularis-inferior"
+      ]
+    },
+    {
+      "id": "botdeel-proc-articularis-inferior",
+      "naam": "processus articularis inferior",
+      "type": "botonderdeel",
+      "hoofdstuk": "H2",
+      "prof": "Moke",
+      "eigenschappen": {
+        "inhoud": "De proc. articularis inferior van de bovenste wervel vormt met de proc. articularis superior van de onderste wervel het facetgewricht."
+      },
+      "bron": "samenvatting H2 2.1 Osteologie",
+      "verwar": [
+        "botdeel-proc-articularis-superior"
+      ]
+    },
+    {
+      "id": "botdeel-foramen-transversarium",
+      "naam": "foramen transversarium",
+      "type": "botonderdeel",
+      "hoofdstuk": "H2",
+      "prof": "Moke",
+      "eigenschappen": {
+        "inhoud": "Unieke kenmerk van cervicale wervels, in het processus transversus: hierdoor loopt de a. vertebralis (en v. vertebralis). De arterie zit er meestal pas in vanaf C6; het foramen van C7 is vaak leeg.",
+        "klinisch": [
+          "Fractuur door het foramen kan de a. vertebralis beschadigen; bilateraal letsel is fataal."
+        ]
+      },
+      "bron": "samenvatting H2 2.1 Osteologie",
+      "verwar": [
+        "botdeel-foramen-vertebrale"
+      ]
+    },
+    {
+      "id": "botdeel-vertebra-prominens",
+      "naam": "vertebra prominens",
+      "type": "botonderdeel",
+      "hoofdstuk": "H2",
+      "prof": "Moke",
+      "eigenschappen": {
+        "inhoud": "C7: zijn processus spinosus is langer en dikker en voel je als eerste knobbel onderaan de nek; startpunt om wervels te tellen."
+      },
+      "bron": "samenvatting H2 2.1 Osteologie",
+      "synoniemen": [
+        "C7"
+      ]
+    },
+    {
+      "id": "botdeel-tub-anterius-cerv",
+      "naam": "tuberculum anterius (cervicale wervel)",
+      "type": "botonderdeel",
+      "hoofdstuk": "H2",
+      "prof": "Moke",
+      "eigenschappen": {
+        "inhoud": "Restant van een halsrib; sterk ontwikkeld op C6 als tuberculum caroticum, afwezig op C7."
+      },
+      "bron": "samenvatting H2 2.1 Osteologie",
+      "verwar": [
+        "botdeel-tub-posterius-cerv"
+      ]
+    },
+    {
+      "id": "botdeel-tub-posterius-cerv",
+      "naam": "tuberculum posterius (cervicale wervel)",
+      "type": "botonderdeel",
+      "hoofdstuk": "H2",
+      "prof": "Moke",
+      "eigenschappen": {
+        "inhoud": "Het echte processus transversus, voor spieraanhechting."
+      },
+      "bron": "samenvatting H2 2.1 Osteologie",
+      "verwar": [
+        "botdeel-tub-anterius-cerv"
+      ]
+    },
+    {
+      "id": "botdeel-sulcus-n-spinalis",
+      "naam": "sulcus nervi spinalis",
+      "type": "botonderdeel",
+      "hoofdstuk": "H2",
+      "prof": "Moke",
+      "eigenschappen": {
+        "inhoud": "Groeve tussen tuberculum anterius en posterius voor de uittredende zenuw."
+      },
+      "bron": "samenvatting H2 2.1 Osteologie"
+    },
+    {
+      "id": "bot-atlas",
+      "naam": "atlas",
+      "type": "bot",
+      "hoofdstuk": "H2",
+      "prof": "Moke",
+      "eigenschappen": {
+        "inhoud": "Ring zonder corpus en zonder processus spinosus; arcus anterior met tuberculum anterius en fovea dentis; arcus posterior met tuberculum posterius en sulcus a. vertebralis; twee massae laterales."
+      },
+      "bron": "samenvatting H2 2.1 Osteologie",
+      "synoniemen": [
+        "C1"
+      ],
+      "verwar": [
+        "bot-axis"
+      ]
+    },
+    {
+      "id": "bot-axis",
+      "naam": "axis",
+      "type": "bot",
+      "hoofdstuk": "H2",
+      "prof": "Moke",
+      "eigenschappen": {
+        "inhoud": "De ‘hoofddraaier’ met bovenop het corpus de dens axis. 60–70% van de nekrotatie (nee-schudden) gebeurt tussen C1 en C2.",
+        "klinisch": [
+          "Densfractuur: op zijaanzicht of CT kantelt de dens naar voren."
+        ]
+      },
+      "bron": "samenvatting H2 2.1 Osteologie",
+      "synoniemen": [
+        "C2"
+      ],
+      "verwar": [
+        "bot-atlas"
+      ]
+    },
+    {
+      "id": "botdeel-dens",
+      "naam": "dens axis",
+      "type": "botonderdeel",
+      "hoofdstuk": "H2",
+      "prof": "Moke",
+      "eigenschappen": {
+        "inhoud": "Bovenop het corpus van C2; facies articularis anterior (gewricht met de fovea dentis) en posterior (contact met het lig. transversum atlantis)."
+      },
+      "bron": "samenvatting H2 2.1 Osteologie",
+      "nederlands": "tanduitsteeksel"
+    },
+    {
+      "id": "botdeel-fovea-dentis",
+      "naam": "fovea dentis",
+      "type": "botonderdeel",
+      "hoofdstuk": "H2",
+      "prof": "Moke",
+      "eigenschappen": {
+        "inhoud": "Gewrichtsvlakje aan de binnenzijde van de arcus anterior van de atlas voor de dens."
+      },
+      "bron": "samenvatting H2 2.1 Osteologie"
+    },
+    {
+      "id": "botdeel-massa-lateralis",
+      "naam": "massa lateralis atlantis",
+      "type": "botonderdeel",
+      "hoofdstuk": "H2",
+      "prof": "Moke",
+      "eigenschappen": {
+        "inhoud": "Opzij op de atlas, met fovea articularis superior (voor de condyli occipitales) en inferior (voor C2)."
+      },
+      "bron": "samenvatting H2 2.1 Osteologie"
+    },
+    {
+      "id": "botdeel-fovea-costalis",
+      "naam": "fovea costalis",
+      "type": "botonderdeel",
+      "hoofdstuk": "H2",
+      "prof": "Moke",
+      "eigenschappen": {
+        "inhoud": "Thoracaal: aan het corpus een fovea costalis superior en inferior voor de ribkop; aan het processus transversus een fovea costalis processus transversi voor het tuberculum costae (T1–T10). Thoracale wervels hebben geen foramen transversarium."
+      },
+      "bron": "samenvatting H2 2.1 Osteologie"
+    },
+    {
+      "id": "botdeel-proc-costalis",
+      "naam": "processus costalis",
+      "type": "botonderdeel",
+      "hoofdstuk": "H2",
+      "prof": "Moke",
+      "eigenschappen": {
+        "inhoud": "Lumbaal: wat je gewoonlijk het processus transversus noemt; restant van een rib."
+      },
+      "bron": "samenvatting H2 2.1 Osteologie",
+      "synoniemen": [
+        "processus costarius"
+      ]
+    },
+    {
+      "id": "botdeel-proc-mamillaris",
+      "naam": "processus mamillaris",
+      "type": "botonderdeel",
+      "hoofdstuk": "H2",
+      "prof": "Moke",
+      "eigenschappen": {
+        "inhoud": "Lumbaal: bovenaan het processus articularis superior; aanhechting van de m. multifidus."
+      },
+      "bron": "samenvatting H2 2.1 Osteologie",
+      "verwar": [
+        "botdeel-proc-accessorius"
+      ]
+    },
+    {
+      "id": "botdeel-proc-accessorius",
+      "naam": "processus accessorius",
+      "type": "botonderdeel",
+      "hoofdstuk": "H2",
+      "prof": "Moke",
+      "eigenschappen": {
+        "inhoud": "Lumbaal: onderaan, aan de basis van het processus costalis; aanhechting van de m. longissimus."
+      },
+      "bron": "samenvatting H2 2.1 Osteologie",
+      "verwar": [
+        "botdeel-proc-mamillaris"
+      ]
+    },
+    {
+      "id": "bot-sacrum",
+      "naam": "os sacrum",
+      "type": "bot",
+      "hoofdstuk": "H2",
+      "prof": "Moke",
+      "eigenschappen": {
+        "inhoud": "Versmelting van 5 sacrale wervels; driehoekig, tussen de heupbeenderen. Basis (S1) met promontorium, apex articuleert met het os coccygis; facies auricularis (met het os ilium); facies pelvina met 4 lineae transversae en foramina sacralia pelvina; facies dorsalis met crista sacralis mediana, intermedia en lateralis; canalis sacralis die opent in de hiatus sacralis tussen de cornua sacralia."
+      },
+      "bron": "samenvatting H2 2.1 Osteologie",
+      "verwar": [
+        "bot-coccygis"
+      ]
+    },
+    {
+      "id": "bot-coccygis",
+      "naam": "os coccygis",
+      "type": "bot",
+      "hoofdstuk": "H2",
+      "prof": "Moke",
+      "eigenschappen": {
+        "inhoud": "Vergroeiing van 3 tot 5 staartwervels; Co1 met cornua coccygea; ventraal hecht een deel van de m. levator ani aan."
+      },
+      "bron": "samenvatting H2 2.1 Osteologie",
+      "synoniemen": [
+        "staartbeen"
+      ],
+      "verwar": [
+        "bot-sacrum"
+      ]
+    },
+    {
+      "id": "botdeel-promontorium",
+      "naam": "promontorium",
+      "type": "botonderdeel",
+      "hoofdstuk": "H2",
+      "prof": "Moke",
+      "eigenschappen": {
+        "inhoud": "Scherpe voorrand van de basis van het sacrum (S1)."
+      },
+      "bron": "samenvatting H2 2.1 Osteologie"
+    },
+    {
+      "id": "botdeel-hiatus-sacralis",
+      "naam": "hiatus sacralis",
+      "type": "botonderdeel",
+      "hoofdstuk": "H2",
+      "prof": "Moke",
+      "eigenschappen": {
+        "inhoud": "Opening van de canalis sacralis onderaan, tussen de cornua sacralia (de dorsale wand ontbreekt op S4–S5)."
+      },
+      "bron": "samenvatting H2 2.1 Osteologie"
+    },
+    {
+      "id": "begrip-pelvic-incidence",
+      "naam": "pelvic incidence",
+      "type": "begrip",
+      "hoofdstuk": "H2",
+      "prof": "Moke",
+      "eigenschappen": {
+        "inhoud": "Vorm van het bekken: hoek tussen de lijn heupkop–midden S1-plateau en de loodlijn op de eindplaat. Vast vanaf ± 12–13 jaar (vingerafdruk), onafhankelijk van houding. Laag ±35°, gemiddeld ±50°, hoog ±80°; geen pathologische PI."
+      },
+      "bron": "samenvatting H2 2.2 Het spinopelvische concept",
+      "synoniemen": [
+        "PI"
+      ],
+      "ezelsbruggetje": "PI = Identiteit van je bekken (vast).",
+      "verwar": [
+        "begrip-pelvic-tilt",
+        "begrip-sacral-slope"
+      ]
+    },
+    {
+      "id": "begrip-pelvic-tilt",
+      "naam": "pelvic tilt",
+      "type": "begrip",
+      "hoofdstuk": "H2",
+      "prof": "Moke",
+      "eigenschappen": {
+        "inhoud": "Rotatie van het bekken ten opzichte van de verticaal; stijgt bij retroversie. ± 1/3 van de PI."
+      },
+      "bron": "samenvatting H2 2.2 Het spinopelvische concept",
+      "synoniemen": [
+        "PT"
+      ],
+      "ezelsbruggetje": "PT = Tilt = kanTeling naar achter.",
+      "verwar": [
+        "begrip-pelvic-incidence",
+        "begrip-sacral-slope"
+      ]
+    },
+    {
+      "id": "begrip-sacral-slope",
+      "naam": "sacral slope",
+      "type": "begrip",
+      "hoofdstuk": "H2",
+      "prof": "Moke",
+      "eigenschappen": {
+        "inhoud": "Helling van de sacrale eindplaat ten opzichte van de horizontaal; daalt bij retroversie. ± 2/3 van de PI."
+      },
+      "bron": "samenvatting H2 2.2 Het spinopelvische concept",
+      "synoniemen": [
+        "SS"
+      ],
+      "verwar": [
+        "begrip-pelvic-tilt",
+        "begrip-pelvic-incidence"
+      ]
+    },
+    {
+      "id": "begrip-formule-pi",
+      "naam": "formule PI = PT + SS",
+      "type": "begrip",
+      "hoofdstuk": "H2",
+      "prof": "Moke",
+      "eigenschappen": {
+        "inhoud": "Legaye (Belg, 1998): PI = PT + SS. Omdat PI vast is, gaan PT en SS in tegengestelde richting."
+      },
+      "bron": "samenvatting H2 2.2 Het spinopelvische concept"
+    },
+    {
+      "id": "begrip-le-huec",
+      "naam": "formule van Le Huec",
+      "type": "begrip",
+      "hoofdstuk": "H2",
+      "prof": "Moke",
+      "eigenschappen": {
+        "inhoud": "‘Quick and dirty’-formule voor de lumbale lordose uit de PI (bij PI 50° ongeveer 53°). Prof. Moke verkiest ze boven de formule van Schwab (LL = PI ± 9°).",
+        "klinisch": [
+          "Een hoge PI geeft van nature een grote lumbale lordose: geen ‘abnormale holle rug’ bij een gezond kind."
+        ]
+      },
+      "bron": "samenvatting H2 2.2 Het spinopelvische concept",
+      "teControleren": true
+    },
+    {
+      "id": "begrip-c7-loodlijn",
+      "naam": "C7-loodlijn",
+      "type": "begrip",
+      "hoofdstuk": "H2",
+      "prof": "Moke",
+      "eigenschappen": {
+        "inhoud": "Verticale lijn vanuit het centrum van het corpus van C7; valt normaal in het achterste derde van het sacrum, achter de heupkoppen. Benadering van de zwaartekrachtlijn; ‘cone of economy’."
+      },
+      "bron": "samenvatting H2 2.2 Het spinopelvische concept"
+    },
+    {
+      "id": "begrip-retroversie",
+      "naam": "retroversie van het bekken",
+      "type": "begrip",
+      "hoofdstuk": "H2",
+      "prof": "Moke",
+      "eigenschappen": {
+        "inhoud": "Bekken naar achter kantelen (billen aanspannen, heupextensie): PT stijgt, SS daalt. Krachtigste compensatiemechanisme bij verlies van lumbale lordose; vereist sterke heupextensoren (m. gluteus maximus)."
+      },
+      "bron": "samenvatting H2 2.2 Het spinopelvische concept",
+      "verwar": [
+        "begrip-anteversie-bekken"
+      ]
+    },
+    {
+      "id": "begrip-anteversie-bekken",
+      "naam": "anteversie van het bekken",
+      "type": "begrip",
+      "hoofdstuk": "H2",
+      "prof": "Moke",
+      "eigenschappen": {
+        "inhoud": "Bekken naar voor kantelen: PT daalt, SS stijgt."
+      },
+      "bron": "samenvatting H2 2.2 Het spinopelvische concept",
+      "verwar": [
+        "begrip-retroversie"
+      ]
+    },
+    {
+      "id": "lig-long-anterius",
+      "naam": "lig. longitudinale anterius",
+      "type": "ligament",
+      "hoofdstuk": "H2",
+      "prof": "Moke",
+      "eigenschappen": {
+        "origo": "Tuberculum anterius van de atlas",
+        "insertie": "Periost van het sacrum",
+        "functie": [
+          "Remt hyperextensie; ventraal op de wervellichamen, vergroeid met de disci, breder naar caudaal; dikke witte band."
+        ]
+      },
+      "bron": "samenvatting H2 2.3 Syndesmologie",
+      "verwar": [
+        "lig-long-posterius"
+      ]
+    },
+    {
+      "id": "lig-long-posterius",
+      "naam": "lig. longitudinale posterius",
+      "type": "ligament",
+      "hoofdstuk": "H2",
+      "prof": "Moke",
+      "eigenschappen": {
+        "origo": "Schedelbasis",
+        "insertie": "Canalis sacralis",
+        "functie": [
+          "Remt hyperflexie; in het wervelkanaal op de achterkant van de wervellichamen, vast op de disci; extra barrière tegen een hernia."
+        ]
+      },
+      "bron": "samenvatting H2 2.3 Syndesmologie",
+      "verwar": [
+        "lig-long-anterius"
+      ]
+    },
+    {
+      "id": "lig-flava",
+      "naam": "ligg. flava",
+      "type": "ligament",
+      "hoofdstuk": "H2",
+      "prof": "Moke",
+      "eigenschappen": {
+        "functie": [
+          "Remmen hyperflexie; gordijntje tussen aanpalende wervelbogen die het wervelkanaal zijdelings afsluit; geel door elastine, brengen de wervelkolom na buiging terug in extensie."
+        ],
+        "klinisch": [
+          "Hypertrofie van het lig. flavum kan met discus en facetartrose een spinale kanaalstenose geven."
+        ]
+      },
+      "bron": "samenvatting H2 2.3 Syndesmologie"
+    },
+    {
+      "id": "lig-interspinalia",
+      "naam": "ligg. interspinalia",
+      "type": "ligament",
+      "hoofdstuk": "H2",
+      "prof": "Moke",
+      "eigenschappen": {
+        "functie": [
+          "Tussen de processus spinosi; remmen hyperflexie."
+        ]
+      },
+      "bron": "samenvatting H2 2.3 Syndesmologie",
+      "verwar": [
+        "lig-supraspinale"
+      ]
+    },
+    {
+      "id": "lig-supraspinale",
+      "naam": "lig. supraspinale",
+      "type": "ligament",
+      "hoofdstuk": "H2",
+      "prof": "Moke",
+      "eigenschappen": {
+        "functie": [
+          "Verbindt de toppen van alle processus spinosi van C7 tot het sacrum; remt hyperflexie; craniaal gaat het over in het lig. nuchae."
+        ]
+      },
+      "bron": "samenvatting H2 2.3 Syndesmologie",
+      "verwar": [
+        "lig-interspinalia"
+      ]
+    },
+    {
+      "id": "lig-nuchae",
+      "naam": "lig. nuchae",
+      "type": "ligament",
+      "hoofdstuk": "H2",
+      "prof": "Moke",
+      "eigenschappen": {
+        "functie": [
+          "Craniale voortzetting van het lig. supraspinale: breder en sterker."
+        ]
+      },
+      "bron": "samenvatting H2 2.3 Syndesmologie"
+    },
+    {
+      "id": "lig-intertransversaria",
+      "naam": "ligg. intertransversaria",
+      "type": "ligament",
+      "hoofdstuk": "H2",
+      "prof": "Moke",
+      "eigenschappen": {
+        "functie": [
+          "Tussen de processus transversi; remmen lateroflexie."
+        ]
+      },
+      "bron": "samenvatting H2 2.3 Syndesmologie"
+    },
+    {
+      "id": "lig-sc-ventrale",
+      "naam": "lig. sacrococcygeum ventrale",
+      "type": "ligament",
+      "hoofdstuk": "H2",
+      "prof": "Moke",
+      "eigenschappen": {
+        "functie": [
+          "Voortzetting van het lig. longitudinale anterius."
+        ]
+      },
+      "bron": "samenvatting H2 2.3 Syndesmologie",
+      "teControleren": true
+    },
+    {
+      "id": "lig-sc-dorsale-profundum",
+      "naam": "lig. sacrococcygeum dorsale profundum",
+      "type": "ligament",
+      "hoofdstuk": "H2",
+      "prof": "Moke",
+      "eigenschappen": {
+        "functie": [
+          "Voortzetting van het lig. longitudinale posterius."
+        ]
+      },
+      "bron": "samenvatting H2 2.3 Syndesmologie",
+      "teControleren": true
+    },
+    {
+      "id": "lig-sc-dorsale-superficiale",
+      "naam": "lig. sacrococcygeum dorsale superficiale",
+      "type": "ligament",
+      "hoofdstuk": "H2",
+      "prof": "Moke",
+      "eigenschappen": {
+        "functie": [
+          "Voortzetting van de ligg. interspinalia en supraspinalia."
+        ]
+      },
+      "bron": "samenvatting H2 2.3 Syndesmologie",
+      "teControleren": true
+    },
+    {
+      "id": "lig-sc-laterale",
+      "naam": "lig. sacrococcygeum laterale",
+      "type": "ligament",
+      "hoofdstuk": "H2",
+      "prof": "Moke",
+      "eigenschappen": {
+        "functie": [
+          "Voortzetting van de ligg. intertransversaria."
+        ]
+      },
+      "bron": "samenvatting H2 2.3 Syndesmologie",
+      "teControleren": true
+    },
+    {
+      "id": "lig-mao-anterior",
+      "naam": "membrana atlantooccipitalis anterior",
+      "type": "ligament",
+      "hoofdstuk": "H2",
+      "prof": "Moke",
+      "eigenschappen": {
+        "origo": "Arcus anterior atlantis",
+        "insertie": "Voorrand van het foramen magnum",
+        "functie": [
+          "Verbrede voortzetting van het lig. longitudinale anterius; remt hyperextensie van het hoofd."
+        ]
+      },
+      "bron": "samenvatting H2 2.3 Syndesmologie: schedel en wervelkolom",
+      "verwar": [
+        "lig-mao-posterior"
+      ]
+    },
+    {
+      "id": "lig-mao-posterior",
+      "naam": "membrana atlantooccipitalis posterior",
+      "type": "ligament",
+      "hoofdstuk": "H2",
+      "prof": "Moke",
+      "eigenschappen": {
+        "origo": "Arcus posterior atlantis",
+        "insertie": "Dorsale rand van het foramen magnum",
+        "functie": [
+          "Opvolger van de ligg. flava boven de atlas (niet van het lig. longitudinale posterius); remt hyperflexie; laat opzij ruimte voor de a. vertebralis en de n. suboccipitalis."
+        ]
+      },
+      "bron": "samenvatting H2 2.3 Syndesmologie: schedel en wervelkolom",
+      "verwar": [
+        "lig-mao-anterior",
+        "lig-tectoria"
+      ]
+    },
+    {
+      "id": "lig-apicis-dentis",
+      "naam": "lig. apicis dentis",
+      "type": "ligament",
+      "hoofdstuk": "H2",
+      "prof": "Moke",
+      "eigenschappen": {
+        "origo": "Top van de dens",
+        "insertie": "Voorrand van het foramen magnum",
+        "functie": [
+          "Zwak bandje."
+        ]
+      },
+      "bron": "samenvatting H2 2.3 Syndesmologie: schedel en wervelkolom"
+    },
+    {
+      "id": "lig-alaria",
+      "naam": "ligg. alaria",
+      "type": "ligament",
+      "hoofdstuk": "H2",
+      "prof": "Moke",
+      "eigenschappen": {
+        "origo": "Zijranden van de dens",
+        "insertie": "Binnenzijde van de condyli occipitales",
+        "functie": [
+          "Zeer sterke banden; remmen abductie (lateroflexie) en torsie (rotatie) van het hoofd en houden de dens op zijn plaats."
+        ]
+      },
+      "bron": "samenvatting H2 2.3 Syndesmologie: schedel en wervelkolom"
+    },
+    {
+      "id": "lig-transversum-atlantis",
+      "naam": "lig. transversum atlantis",
+      "type": "ligament",
+      "hoofdstuk": "H2",
+      "prof": "Moke",
+      "eigenschappen": {
+        "origo": "Massa lateralis atlantis (links)",
+        "insertie": "Massa lateralis atlantis (rechts)",
+        "functie": [
+          "Loopt dwars langs de dorsale zijde van de dens; houdt de dens tegen de arcus anterior en beschermt het ruggenmerg tegen compressie door de dens; aan de voorzijde met kraakbeen bekleed."
+        ]
+      },
+      "bron": "samenvatting H2 2.3 Syndesmologie: schedel en wervelkolom"
+    },
+    {
+      "id": "lig-cruciforme",
+      "naam": "lig. cruciforme atlantis",
+      "type": "ligament",
+      "hoofdstuk": "H2",
+      "prof": "Moke",
+      "eigenschappen": {
+        "origo": "Voorrand van het foramen magnum",
+        "insertie": "Dorsale deel van het corpus axis",
+        "functie": [
+          "Verticale band die het lig. transversum kruist; samen vormen ze een kruis."
+        ]
+      },
+      "bron": "samenvatting H2 2.3 Syndesmologie: schedel en wervelkolom"
+    },
+    {
+      "id": "lig-tectoria",
+      "naam": "membrana tectoria",
+      "type": "ligament",
+      "hoofdstuk": "H2",
+      "prof": "Moke",
+      "eigenschappen": {
+        "functie": [
+          "Voortzetting van het lig. longitudinale posterius tot op de schedelbasis; bedekt alle vorige ligamenten dorsaal."
+        ]
+      },
+      "bron": "samenvatting H2 2.3 Syndesmologie: schedel en wervelkolom",
+      "letOp": [
+        "De membrana tectoria (en niet de membrana atlantooccipitalis posterior) is de voortzetting van het lig. longitudinale posterius. Gebruik een sagittale doorsnede om te zien wat dieper en wat oppervlakkiger ligt (les)."
+      ],
+      "verwar": [
+        "lig-mao-posterior"
+      ]
+    },
+    {
+      "id": "gewricht-facet",
+      "naam": "articulationes processus articularis",
+      "type": "gewricht",
+      "hoofdstuk": "H2",
+      "prof": "Moke",
+      "eigenschappen": {
+        "inhoud": "Echte synoviale gewrichten van C2 tot het sacrum; dragen de naam van hun wervels (bv. facetgewricht L2–L3)."
+      },
+      "bron": "samenvatting H2 2.3 Syndesmologie",
+      "synoniemen": [
+        "facetgewrichten",
+        "articulationes zygapophysiales"
+      ]
+    },
+    {
+      "id": "gewricht-atlantooccipitalis",
+      "naam": "articulatio atlantooccipitalis",
+      "type": "gewricht",
+      "hoofdstuk": "H2",
+      "prof": "Moke",
+      "eigenschappen": {
+        "inhoud": "Condylus occipitalis (kop) met fovea articularis superior van de massa lateralis atlantis (kom): ja-knikken."
+      },
+      "bron": "samenvatting H2 2.3 Syndesmologie: schedel en wervelkolom",
+      "verwar": [
+        "gewricht-atlantoaxialis-mediana"
+      ]
+    },
+    {
+      "id": "gewricht-atlantoaxialis-lateralis",
+      "naam": "articulatio atlantoaxialis lateralis",
+      "type": "gewricht",
+      "hoofdstuk": "H2",
+      "prof": "Moke",
+      "eigenschappen": {
+        "inhoud": "Fovea articularis inferior van de atlas met het processus articularis superior van de axis (links en rechts)."
+      },
+      "bron": "samenvatting H2 2.3 Syndesmologie: schedel en wervelkolom"
+    },
+    {
+      "id": "gewricht-atlantoaxialis-mediana",
+      "naam": "articulatio atlantoaxialis mediana",
+      "type": "gewricht",
+      "hoofdstuk": "H2",
+      "prof": "Moke",
+      "eigenschappen": {
+        "inhoud": "Op de middellijn tussen de fovea dentis en de dens, met dorsaal het lig. transversum atlantis: nee-schudden."
+      },
+      "bron": "samenvatting H2 2.3 Syndesmologie: schedel en wervelkolom",
+      "verwar": [
+        "gewricht-atlantooccipitalis"
+      ]
+    },
+    {
+      "id": "gewricht-capitis-costae",
+      "naam": "articulatio capitis costae",
+      "type": "gewricht",
+      "hoofdstuk": "H2",
+      "prof": "Moke",
+      "eigenschappen": {
+        "inhoud": "De facies articularis capitis costae articuleert met de fovea costalis superior van de eigen wervel en de inferior van de wervel erboven; met lig. capitis costae intra-articulare en radiatum."
+      },
+      "bron": "samenvatting H2 2.3 Syndesmologie: schedel en wervelkolom",
+      "verwar": [
+        "gewricht-costotransversaria"
+      ]
+    },
+    {
+      "id": "gewricht-costotransversaria",
+      "naam": "articulatio costotransversaria",
+      "type": "gewricht",
+      "hoofdstuk": "H2",
+      "prof": "Moke",
+      "eigenschappen": {
+        "inhoud": "Enkel rib 1 tot 10: facies articularis tuberculi costae met de fovea costalis van het processus transversus; het foramen costotransversarium blijft open voor de ramus dorsalis."
+      },
+      "bron": "samenvatting H2 2.3 Syndesmologie: schedel en wervelkolom",
+      "verwar": [
+        "gewricht-capitis-costae"
+      ]
+    },
+    {
+      "id": "begrip-zwaartepunt",
+      "naam": "zwaartepunt van de romp",
+      "type": "begrip",
+      "hoofdstuk": "H2",
+      "prof": "Moke",
+      "eigenschappen": {
+        "inhoud": "Ongeveer 4 cm boven de lijn tussen beide heupkoppen en 2 cm onder het promontorium."
+      },
+      "bron": "samenvatting H2 2.4 Bewegingen",
+      "teControleren": true
+    },
+    {
+      "id": "begrip-rotatie-wk",
+      "naam": "rotatie van de wervelkolom",
+      "type": "begrip",
+      "hoofdstuk": "H2",
+      "prof": "Moke",
+      "eigenschappen": {
+        "inhoud": "Cervicaal het grootst (80–90°, vooral C1–C2), thoracaal 30–35°, lumbaal 5–10° omdat de lumbale facetgewrichten sagittaal georiënteerd zijn."
+      },
+      "bron": "samenvatting H2 2.4 Bewegingen"
+    },
+    {
+      "id": "m-pectoralis-major",
+      "naam": "m. pectoralis major",
+      "type": "spier",
+      "hoofdstuk": "H2",
+      "prof": "Moke",
+      "eigenschappen": {
+        "origo": "Mediale helft van de clavicula, manubrium en corpus sterni, kraakbeen van de eerste zes ribben, rectusschede en aponeurose van de m. obliquus externus abdominis",
+        "insertie": "Crista tuberculi majoris humeri",
+        "innervatie": "nn. pectorales",
+        "functie": [
+          "Adductie (ook horizontale adductie) en endorotatie van de arm; helpt bij flexie en extensie."
+        ]
+      },
+      "bron": "samenvatting H2 2.5 Myologie"
+    },
+    {
+      "id": "m-pectoralis-minor",
+      "naam": "m. pectoralis minor",
+      "type": "spier",
+      "hoofdstuk": "H2",
+      "prof": "Moke",
+      "eigenschappen": {
+        "origo": "Rib 3–5",
+        "insertie": "Processus coracoideus scapulae",
+        "innervatie": "nn. pectorales",
+        "functie": [
+          "Protractie en depressie van de scapula; helpt bij diepe inademing bij gefixeerde scapula."
+        ]
+      },
+      "bron": "samenvatting H2 2.5 Myologie"
+    },
+    {
+      "id": "m-subclavius",
+      "naam": "m. subclavius",
+      "type": "spier",
+      "hoofdstuk": "H2",
+      "prof": "Moke",
+      "eigenschappen": {
+        "origo": "Rib 1",
+        "insertie": "Onderzijde van de clavicula",
+        "functie": [
+          "Fixeert de clavicula in het sternoclaviculair gewricht."
+        ]
+      },
+      "bron": "samenvatting H2 2.5 Myologie"
+    },
+    {
+      "id": "m-latissimus-dorsi",
+      "naam": "m. latissimus dorsi",
+      "type": "spier",
+      "hoofdstuk": "H2",
+      "prof": "Moke",
+      "eigenschappen": {
+        "origo": "Processus spinosi T7–T12, fascia thoracolumbalis, crista iliaca, onderste ribben, soms angulus inferior scapulae",
+        "insertie": "Crista tuberculi minoris humeri (sulcus intertubercularis)",
+        "innervatie": "n. thoracodorsalis (plexus brachialis)",
+        "functie": [
+          "Adductie, endorotatie en extensie van de arm (klimspier); vormt de achterste okselplooi; breedste spier van het lichaam."
+        ]
+      },
+      "bron": "samenvatting H2 2.5 Myologie"
+    },
+    {
+      "id": "m-rhomboidei",
+      "naam": "mm. rhomboidei",
+      "type": "spier",
+      "hoofdstuk": "H2",
+      "prof": "Moke",
+      "eigenschappen": {
+        "origo": "Minor: C7–T1; major: T1–T4",
+        "insertie": "Margo medialis scapulae",
+        "innervatie": "n. dorsalis scapulae",
+        "functie": [
+          "Retractie en endorotatie van de scapula."
+        ]
+      },
+      "bron": "samenvatting H2 2.5 Myologie"
+    },
+    {
+      "id": "m-serratus-anterior",
+      "naam": "m. serratus anterior",
+      "type": "spier",
+      "hoofdstuk": "H2",
+      "prof": "Moke",
+      "eigenschappen": {
+        "origo": "Rib 1–8",
+        "insertie": "Margo medialis scapulae (angulus superior tot angulus inferior)",
+        "innervatie": "n. thoracicus longus",
+        "functie": [
+          "Protractie en laterorotatie van de scapula; drukt de scapula tegen de thoraxwand; vormt de mediale wand van de oksel."
+        ],
+        "klinisch": [
+          "Uitval van de n. thoracicus longus (oppervlakkig, kwetsbaar) geeft een scapula alata."
+        ]
+      },
+      "bron": "samenvatting H2 2.5 Myologie"
+    },
+    {
+      "id": "m-serratus-posterior-superior",
+      "naam": "m. serratus posterior superior",
+      "type": "spier",
+      "hoofdstuk": "H2",
+      "prof": "Moke",
+      "eigenschappen": {
+        "origo": "Processus spinosi C6–T2",
+        "insertie": "Angulus costae van rib 2–5",
+        "innervatie": "nn. intercostales",
+        "functie": [
+          "Heft de ribben (inspiratie); ligt onder de rhomboidei."
+        ]
+      },
+      "bron": "samenvatting H2 2.5 Myologie",
+      "verwar": [
+        "m-serratus-posterior-inferior"
+      ]
+    },
+    {
+      "id": "m-serratus-posterior-inferior",
+      "naam": "m. serratus posterior inferior",
+      "type": "spier",
+      "hoofdstuk": "H2",
+      "prof": "Moke",
+      "eigenschappen": {
+        "origo": "Processus spinosi T11–L2",
+        "insertie": "Rib 9–12",
+        "innervatie": "nn. intercostales",
+        "functie": [
+          "Trekt de ribben omlaag (expiratie)."
+        ]
+      },
+      "bron": "samenvatting H2 2.5 Myologie",
+      "verwar": [
+        "m-serratus-posterior-superior"
+      ]
+    },
+    {
+      "id": "m-splenius-cervicis",
+      "naam": "m. splenius cervicis",
+      "type": "spier",
+      "hoofdstuk": "H2",
+      "prof": "Moke",
+      "eigenschappen": {
+        "origo": "Processus spinosi T3–T6",
+        "insertie": "Tuberculum posterius van de processus transversi C1–C3",
+        "innervatie": "rami dorsales van de cervicale spinale zenuwen",
+        "functie": [
+          "Unilateraal lateroflexie, bilateraal retroflexie."
+        ]
+      },
+      "bron": "samenvatting H2 2.5 Myologie",
+      "verwar": [
+        "m-splenius-capitis"
+      ]
+    },
+    {
+      "id": "m-semispinalis-thoracis",
+      "naam": "m. semispinalis thoracis",
+      "type": "spier",
+      "hoofdstuk": "H2",
+      "prof": "Moke",
+      "eigenschappen": {
+        "origo": "Processus transversi T7–T12",
+        "insertie": "Processus spinosi T4–C6",
+        "innervatie": "rami dorsales",
+        "functie": [
+          "Unilateraal lateroflexie, bilateraal retroflexie van de wervelkolom."
+        ]
+      },
+      "bron": "samenvatting H2 2.5 Myologie",
+      "verwar": [
+        "m-semispinalis-cervicis",
+        "m-semispinalis-capitis"
+      ]
+    },
+    {
+      "id": "m-semispinalis-cervicis",
+      "naam": "m. semispinalis cervicis",
+      "type": "spier",
+      "hoofdstuk": "H2",
+      "prof": "Moke",
+      "eigenschappen": {
+        "origo": "Processus transversi C7–T7",
+        "insertie": "Processus spinosi C3–C6",
+        "innervatie": "rami dorsales",
+        "functie": [
+          "Unilateraal lateroflexie en contralaterale rotatie van hoofd en nek, bilateraal extensie."
+        ]
+      },
+      "bron": "samenvatting H2 2.5 Myologie",
+      "verwar": [
+        "m-semispinalis-thoracis",
+        "m-semispinalis-capitis"
+      ]
+    },
+    {
+      "id": "m-semispinalis-capitis",
+      "naam": "m. semispinalis capitis",
+      "type": "spier",
+      "hoofdstuk": "H2",
+      "prof": "Moke",
+      "eigenschappen": {
+        "origo": "Processus transversi C3–T7",
+        "insertie": "Linea nuchae",
+        "innervatie": "rami dorsales",
+        "functie": [
+          "Unilateraal heterolaterale torsie van het hoofd, bilateraal retroflexie."
+        ]
+      },
+      "bron": "samenvatting H2 2.5 Myologie",
+      "ezelsbruggetje": "Semispinalis = heterolateraal draaien.",
+      "verwar": [
+        "m-semispinalis-cervicis",
+        "m-semispinalis-thoracis"
+      ]
+    },
+    {
+      "id": "m-multifidus",
+      "naam": "m. multifidus",
+      "type": "spier",
+      "hoofdstuk": "H2",
+      "prof": "Moke",
+      "eigenschappen": {
+        "origo": "Dorsale zijde van het sacrum, processus mamillaris (lumbaal), processus transversi (thoracaal), processus articulares C4–C7",
+        "insertie": "Processus spinosus van de wervel 2 à 4 niveaus hoger",
+        "innervatie": "rami dorsales",
+        "functie": [
+          "Belangrijk voor stabiliteit: unilateraal homolaterale flexie en torsie, bilateraal retroflexie."
+        ]
+      },
+      "bron": "samenvatting H2 2.5 Myologie"
+    },
+    {
+      "id": "m-rotatores",
+      "naam": "mm. rotatores",
+      "type": "spier",
+      "hoofdstuk": "H2",
+      "prof": "Moke",
+      "eigenschappen": {
+        "origo": "Processus transversus (cervicaal en thoracaal)",
+        "insertie": "Basis van de processus spinosus van de wervel één niveau hoger",
+        "innervatie": "rami dorsales",
+        "functie": [
+          "Draaien de wervels rond de lengteas (rotatie zonder flexie)."
+        ]
+      },
+      "bron": "samenvatting H2 2.5 Myologie"
+    },
+    {
+      "id": "m-iliocostalis",
+      "naam": "m. iliocostalis",
+      "type": "spier",
+      "hoofdstuk": "H2",
+      "prof": "Moke",
+      "eigenschappen": {
+        "origo": "Sacrum, crista iliaca, fascia thoracolumbalis",
+        "insertie": "Ribhoeken (pars lumborum rib 6–12, pars thoracis rib 1–7) en tuberculum posterius van C4–C6 (pars cervicis)",
+        "innervatie": "rami dorsales",
+        "functie": [
+          "Deel van de m. erector spinae: bilateraal extensie, unilateraal lateroflexie."
+        ]
+      },
+      "bron": "samenvatting H2 2.5 Myologie",
+      "ezelsbruggetje": "‘I Love Spine’ = Iliocostalis, Longissimus, Spinalis, van lateraal naar mediaal.",
+      "verwar": [
+        "m-longissimus",
+        "m-spinalis"
+      ]
+    },
+    {
+      "id": "m-longissimus",
+      "naam": "m. longissimus",
+      "type": "spier",
+      "hoofdstuk": "H2",
+      "prof": "Moke",
+      "eigenschappen": {
+        "origo": "Processus transversi (mamillares, accessorii, costales)",
+        "insertie": "Pars thoracis, pars cervicis (naar C2–C5) en pars capitis (naar het processus mastoideus)",
+        "innervatie": "rami dorsales",
+        "functie": [
+          "Deel van de m. erector spinae: bilateraal extensie, unilateraal lateroflexie."
+        ]
+      },
+      "bron": "samenvatting H2 2.5 Myologie",
+      "verwar": [
+        "m-iliocostalis",
+        "m-spinalis"
+      ]
+    },
+    {
+      "id": "m-spinalis",
+      "naam": "m. spinalis",
+      "type": "spier",
+      "hoofdstuk": "H2",
+      "prof": "Moke",
+      "eigenschappen": {
+        "origo": "Processus spinosi: pars thoracis T12–L2, pars cervicis C6–T3, pars capitis C7–T1",
+        "insertie": "Processus spinosi T1–T9 (thoracis), C2–C5 (cervicis); pars capitis eindigt in de m. semispinalis capitis",
+        "innervatie": "rami dorsales",
+        "functie": [
+          "Deel van de m. erector spinae: bilateraal extensie, unilateraal lateroflexie."
+        ]
+      },
+      "bron": "samenvatting H2 2.5 Myologie",
+      "verwar": [
+        "m-iliocostalis",
+        "m-longissimus"
+      ]
+    },
+    {
+      "id": "m-erector-spinae",
+      "naam": "m. erector spinae",
+      "type": "spier",
+      "hoofdstuk": "H2",
+      "prof": "Moke",
+      "eigenschappen": {
+        "origo": "Bekken (sacrum, crista iliaca, fascia thoracolumbalis) en wervelkolom",
+        "insertie": "Ribben, wervels en schedel",
+        "innervatie": "rami dorsales",
+        "functie": [
+          "Bilateraal extensie van de wervelkolom (inclusief hals en hoofd), unilateraal homolaterale flexie (lateroflexie), globaal stabilisatie (core)."
+        ],
+        "klinisch": [
+          "Acuut paraspinaal compartimentsyndroom: gezwollen erector spinae in de gesloten fascie-envelop, hoge CK; behandeling fasciotomie van de lamina superficialis."
+        ]
+      },
+      "bron": "samenvatting H2 2.5 Myologie"
+    },
+    {
+      "id": "m-intertransversarii",
+      "naam": "mm. intertransversarii",
+      "type": "spier",
+      "hoofdstuk": "H2",
+      "prof": "Moke",
+      "eigenschappen": {
+        "origo": "Processus transversus",
+        "insertie": "Aanpalend processus transversus",
+        "innervatie": "rami dorsales",
+        "functie": [
+          "Unilateraal homolaterale flexie, bilateraal extensie; overbruggen één segment."
+        ]
+      },
+      "bron": "samenvatting H2 2.5 Myologie"
+    },
+    {
+      "id": "m-interspinales",
+      "naam": "mm. interspinales",
+      "type": "spier",
+      "hoofdstuk": "H2",
+      "prof": "Moke",
+      "eigenschappen": {
+        "origo": "Processus spinosus",
+        "insertie": "Aanpalend processus spinosus",
+        "innervatie": "rami dorsales",
+        "functie": [
+          "Extensie."
+        ]
+      },
+      "bron": "samenvatting H2 2.5 Myologie"
+    },
+    {
+      "id": "m-levatores-costarum",
+      "naam": "mm. levatores costarum",
+      "type": "spier",
+      "hoofdstuk": "H2",
+      "prof": "Moke",
+      "eigenschappen": {
+        "origo": "Processus transversi C7–T11",
+        "insertie": "Rib eronder (breves) of twee ribben lager (longi)",
+        "innervatie": "rr. intercostales 1–11",
+        "functie": [
+          "Lateroflexie en heffen van de ribben (hulpademhaling)."
+        ]
+      },
+      "bron": "samenvatting H2 2.5 Myologie"
+    },
+    {
+      "id": "m-rcp-major",
+      "naam": "m. rectus capitis posterior major",
+      "type": "spier",
+      "hoofdstuk": "H2",
+      "prof": "Moke",
+      "eigenschappen": {
+        "origo": "Processus spinosus axis",
+        "insertie": "Middelste derde van de linea nuchae inferior",
+        "innervatie": "n. suboccipitalis",
+        "functie": [
+          "Unilateraal homolaterale rotatie, bilateraal retroflexie van het hoofd."
+        ]
+      },
+      "bron": "samenvatting H2 2.5 Myologie",
+      "verwar": [
+        "m-rcp-minor"
+      ]
+    },
+    {
+      "id": "m-rcp-minor",
+      "naam": "m. rectus capitis posterior minor",
+      "type": "spier",
+      "hoofdstuk": "H2",
+      "prof": "Moke",
+      "eigenschappen": {
+        "origo": "Tuberculum posterius atlantis",
+        "insertie": "Binnenste derde van de linea nuchae inferior",
+        "innervatie": "n. suboccipitalis",
+        "functie": [
+          "Unilateraal homolaterale rotatie, bilateraal retroflexie van het hoofd."
+        ]
+      },
+      "bron": "samenvatting H2 2.5 Myologie",
+      "verwar": [
+        "m-rcp-major"
+      ]
+    },
+    {
+      "id": "m-oc-superior",
+      "naam": "m. obliquus capitis superior",
+      "type": "spier",
+      "hoofdstuk": "H2",
+      "prof": "Moke",
+      "eigenschappen": {
+        "origo": "Processus transversus atlantis",
+        "insertie": "Linea nuchae inferior",
+        "innervatie": "n. suboccipitalis",
+        "functie": [
+          "Unilateraal homolaterale lateroflexie, bilateraal retroflexie."
+        ]
+      },
+      "bron": "samenvatting H2 2.5 Myologie",
+      "verwar": [
+        "m-oc-inferior"
+      ]
+    },
+    {
+      "id": "m-oc-inferior",
+      "naam": "m. obliquus capitis inferior",
+      "type": "spier",
+      "hoofdstuk": "H2",
+      "prof": "Moke",
+      "eigenschappen": {
+        "origo": "Processus spinosus axis",
+        "insertie": "Processus transversus atlantis",
+        "innervatie": "n. suboccipitalis",
+        "functie": [
+          "Unilateraal homolaterale rotatie, bilateraal retroflexie; draait de atlas rond de dens."
+        ]
+      },
+      "bron": "samenvatting H2 2.5 Myologie",
+      "ezelsbruggetje": "De enige ‘capitis’-spier die niet op de schedel aanhecht.",
+      "verwar": [
+        "m-oc-superior"
+      ]
+    },
+    {
+      "id": "weefsel-thoracolumbalis",
+      "naam": "fascia thoracolumbalis",
+      "type": "weefsel",
+      "hoofdstuk": "H2",
+      "prof": "Moke",
+      "eigenschappen": {
+        "inhoud": "Envelop rond de erector spinae. Lamina superficialis: processus spinosi T1–L5, sacrum, crista iliaca; aanhechting voor m. latissimus dorsi en m. gluteus maximus. Lamina profunda: processus costales L1–L5, rib 12, crista iliaca; aanhechting voor m. obliquus internus en m. transversus abdominis."
+      },
+      "bron": "samenvatting H2 2.5 Myologie"
+    },
+    {
+      "id": "begrip-medulla-spinalis",
+      "naam": "medulla spinalis",
+      "type": "begrip",
+      "hoofdstuk": "H2",
+      "prof": "Moke",
+      "eigenschappen": {
+        "inhoud": "Oorsprong van de 31 paar spinale zenuwen; eindigt rond L1–L2 in de conus medullaris."
+      },
+      "bron": "samenvatting H2 2.6 Het zenuwstelsel van de rug",
+      "synoniemen": [
+        "ruggenmerg"
+      ]
+    },
+    {
+      "id": "begrip-cauda-equina",
+      "naam": "cauda equina",
+      "type": "begrip",
+      "hoofdstuk": "H2",
+      "prof": "Moke",
+      "eigenschappen": {
+        "inhoud": "Paardenstaart: de lumbale en sacrale wortels lopen eerst verticaal door het wervelkanaal voor ze hun foramen bereiken."
+      },
+      "bron": "samenvatting H2 2.6 Het zenuwstelsel van de rug"
+    },
+    {
+      "id": "begrip-radix-dorsalis",
+      "naam": "radix dorsalis",
+      "type": "begrip",
+      "hoofdstuk": "H2",
+      "prof": "Moke",
+      "eigenschappen": {
+        "inhoud": "Sensorisch; draagt het ganglion spinale (cellichamen van de afferente vezels) en gaat naar de achterhoorn."
+      },
+      "bron": "samenvatting H2 2.6 Het zenuwstelsel van de rug",
+      "synoniemen": [
+        "achterwortel"
+      ],
+      "letOp": [
+        "Verwar radix (wortel, vóór de samensmelting) en ramus (tak, na de splitsing) niet (les)."
+      ],
+      "verwar": [
+        "begrip-radix-ventralis",
+        "begrip-ramus-dorsalis"
+      ]
+    },
+    {
+      "id": "begrip-radix-ventralis",
+      "naam": "radix ventralis",
+      "type": "begrip",
+      "hoofdstuk": "H2",
+      "prof": "Moke",
+      "eigenschappen": {
+        "inhoud": "Motorisch; cellichamen in de voorhoorn; geen ganglion."
+      },
+      "bron": "samenvatting H2 2.6 Het zenuwstelsel van de rug",
+      "synoniemen": [
+        "voorwortel"
+      ],
+      "verwar": [
+        "begrip-radix-dorsalis",
+        "begrip-ramus-ventralis"
+      ]
+    },
+    {
+      "id": "begrip-ramus-dorsalis",
+      "naam": "ramus dorsalis",
+      "type": "begrip",
+      "hoofdstuk": "H2",
+      "prof": "Moke",
+      "eigenschappen": {
+        "inhoud": "Motorisch de diepe rugspieren, sensorisch de huid van occiput tot coccyx; vormt nooit een plexus."
+      },
+      "bron": "samenvatting H2 2.6 Het zenuwstelsel van de rug",
+      "verwar": [
+        "begrip-ramus-ventralis",
+        "begrip-radix-dorsalis"
+      ]
+    },
+    {
+      "id": "begrip-ramus-ventralis",
+      "naam": "ramus ventralis",
+      "type": "begrip",
+      "hoofdstuk": "H2",
+      "prof": "Moke",
+      "eigenschappen": {
+        "inhoud": "Bezenuwt de ledematen en de romp (ventraal en lateraal) en vormt de plexussen."
+      },
+      "bron": "samenvatting H2 2.6 Het zenuwstelsel van de rug",
+      "verwar": [
+        "begrip-ramus-dorsalis",
+        "begrip-radix-ventralis"
+      ]
+    },
+    {
+      "id": "begrip-plexus-lumbalis",
+      "naam": "plexus lumbalis",
+      "type": "begrip",
+      "hoofdstuk": "H2",
+      "prof": "Moke",
+      "eigenschappen": {
+        "inhoud": "Rami ventrales T12–L4; ligt deels in en deels achter de m. psoas; verbonden met de plexus sacralis via de truncus lumbosacralis (L4–L5)."
+      },
+      "bron": "samenvatting H2 2.6 Het zenuwstelsel van de rug",
+      "verwar": [
+        "nerv-cervicalis"
+      ]
+    },
+    {
+      "id": "nerv-intercostales",
+      "naam": "nn. intercostales",
+      "type": "zenuw",
+      "hoofdstuk": "H2",
+      "prof": "Moke",
+      "eigenschappen": {
+        "inhoud": "Rami ventrales T1–T11; lopen in de tussenribruimte caudaal van de bloedvaten (van boven naar onder: vena, arteria, nervus). I–VI tot het sternum; VII–XI door tot de linea alba en bezenuwen ook alle ventrale buikspieren.",
+        "segmenten": "T1–T11"
+      },
+      "bron": "samenvatting H2 2.6 Het zenuwstelsel van de rug",
+      "ezelsbruggetje": "VAN: Vena, Arteria, Nervus van boven naar onder."
+    },
+    {
+      "id": "nerv-subcostalis",
+      "naam": "n. subcostalis",
+      "type": "zenuw",
+      "hoofdstuk": "H2",
+      "prof": "Moke",
+      "eigenschappen": {
+        "inhoud": "Ramus ventralis T12, onder de twaalfde rib; loopt door de m. quadratus lumborum en bezenuwt die en de m. pyramidalis.",
+        "segmenten": "T12"
+      },
+      "bron": "samenvatting H2 2.6 Het zenuwstelsel van de rug"
+    },
+    {
+      "id": "nerv-iliohypogastricus",
+      "naam": "n. iliohypogastricus",
+      "type": "zenuw",
+      "hoofdstuk": "H2",
+      "prof": "Moke",
+      "eigenschappen": {
+        "inhoud": "T12–L1: motorisch m. transversus abdominis, obliquus internus en externus; sensorisch zijkant van de heup en liesregio.",
+        "segmenten": "T12–L1"
+      },
+      "bron": "samenvatting H2 2.6 Het zenuwstelsel van de rug",
+      "verwar": [
+        "nerv-ilioinguinalis"
+      ]
+    },
+    {
+      "id": "nerv-ilioinguinalis",
+      "naam": "n. ilioinguinalis",
+      "type": "zenuw",
+      "hoofdstuk": "H2",
+      "prof": "Moke",
+      "eigenschappen": {
+        "inhoud": "T12–L1: motorisch dezelfde buikspieren; sensorisch het scrotum of de labia majora.",
+        "segmenten": "T12–L1"
+      },
+      "bron": "samenvatting H2 2.6 Het zenuwstelsel van de rug",
+      "verwar": [
+        "nerv-iliohypogastricus"
+      ]
+    },
+    {
+      "id": "nerv-genitofemoralis",
+      "naam": "n. genitofemoralis",
+      "type": "zenuw",
+      "hoofdstuk": "H2",
+      "prof": "Moke",
+      "eigenschappen": {
+        "inhoud": "L1–L2: r. genitalis (motorisch m. cremaster; sensorisch scrotum of labia majora) en r. femoralis (huid van de dijvoorzijde onder het ligament).",
+        "segmenten": "L1–L2"
+      },
+      "bron": "samenvatting H2 2.6 Het zenuwstelsel van de rug"
+    },
+    {
+      "id": "nerv-cutaneus-femoris-lateralis",
+      "naam": "n. cutaneus femoris lateralis",
+      "type": "zenuw",
+      "hoofdstuk": "H2",
+      "prof": "Moke",
+      "eigenschappen": {
+        "inhoud": "L2–L3: zuiver sensorisch, anterolaterale dij tot aan de knie.",
+        "segmenten": "L2–L3",
+        "klinisch": [
+          "Meralgia paraesthetica: compressie waar de zenuw net mediaal van de spina iliaca anterior superior onder het lig. inguinale het bekken verlaat (broek, riem, spreider bij het oogsten van bot uit de bekkenkam)."
+        ]
+      },
+      "bron": "samenvatting H2 2.6 Het zenuwstelsel van de rug"
+    },
+    {
+      "id": "nerv-obturatorius",
+      "naam": "n. obturatorius",
+      "type": "zenuw",
+      "hoofdstuk": "H2",
+      "prof": "Moke",
+      "eigenschappen": {
+        "inhoud": "Ventrale takken van de rami ventrales L2–L4: motorisch via de r. anterior m. obturatorius externus, pectineus, gracilis, adductor brevis en longus, en via de r. posterior m. adductor magnus (de adductoren); sensorisch een kleine zone aan de mediale distale dij.",
+        "segmenten": "L2–L4",
+        "klinisch": [
+          "Verlamming: de benen kunnen niet meer gekruist worden; omgekeerd bij cerebral palsy (schaargang)."
+        ]
+      },
+      "bron": "samenvatting H2 2.6 Het zenuwstelsel van de rug",
+      "letOp": [
+        "In de kennisclip wordt het anteromediale huidgebied van de dij aan de n. obturatorius toegeschreven. Prof. Moke corrigeerde dit: dat gebied hoort bij de rr. cutanei anteriores van de n. femoralis (les)."
+      ],
+      "verwar": [
+        "nerv-femoralis"
+      ]
+    },
+    {
+      "id": "nerv-femoralis",
+      "naam": "n. femoralis",
+      "type": "zenuw",
+      "hoofdstuk": "H2",
+      "prof": "Moke",
+      "eigenschappen": {
+        "inhoud": "Dorsale takken van de rami ventrales L2–L4: motorisch m. psoas major, iliacus, pectineus, sartorius en quadriceps femoris; sensorisch rr. cutanei anteriores en de n. saphenus. Ligt in de lacuna musculorum, lateraal van arterie en vene.",
+        "segmenten": "L2–L4",
+        "klinisch": [
+          "Verlamming: knie actief strekken onmogelijk, zwakkere heupflexie, door de knie zakken."
+        ]
+      },
+      "bron": "samenvatting H2 2.6 Het zenuwstelsel van de rug",
+      "letOp": [
+        "De n. femoralis ontstaat niet uit de rami dorsales, maar uit de dorsale takken van de rami ventrales (les)."
+      ],
+      "ezelsbruggetje": "NAVY van lateraal naar mediaal in de lies: Nervus, Arteria, Vena (Y = perineale streek).",
+      "verwar": [
+        "nerv-obturatorius"
+      ]
+    },
+    {
+      "id": "nerv-saphenus",
+      "naam": "n. saphenus",
+      "type": "zenuw",
+      "hoofdstuk": "H2",
+      "prof": "Moke",
+      "eigenschappen": {
+        "inhoud": "Tak van de n. femoralis: r. infrapatellaris boven de apex patellae en rr. cutanei cruris mediales voor het mediale onderbeen tot de mediale voetrand en de hallux."
+      },
+      "bron": "samenvatting H2 2.6 Het zenuwstelsel van de rug"
+    },
+    {
+      "id": "nerv-clunium-superiores",
+      "naam": "nn. clunium superiores",
+      "type": "zenuw",
+      "hoofdstuk": "H2",
+      "prof": "Moke",
+      "eigenschappen": {
+        "inhoud": "Rr. laterales L1–L3: huid van het bovenste deel van de bil.",
+        "segmenten": "L1–L3"
+      },
+      "bron": "samenvatting H2 2.6 Het zenuwstelsel van de rug"
+    },
+    {
+      "id": "nerv-clunium-medii",
+      "naam": "nn. clunium medii",
+      "type": "zenuw",
+      "hoofdstuk": "H2",
+      "prof": "Moke",
+      "eigenschappen": {
+        "inhoud": "Rr. laterales S1–S3: huid boven de m. gluteus maximus.",
+        "segmenten": "S1–S3"
+      },
+      "bron": "samenvatting H2 2.6 Het zenuwstelsel van de rug"
+    }
+  ],
+  "figuren": [
+    {
+      "id": "fig-h2-c4-boven",
+      "bestand": "f2_6.png",
+      "titel": "Cervicale wervel C4, craniaal aanzicht",
+      "bron": "H2 figuur 3.10",
+      "hoofdstuk": "H2",
+      "labels": [
+        {
+          "structuurId": "botdeel-proc-spinosus",
+          "x": 0.53,
+          "y": 0.2
+        },
+        {
+          "structuurId": "botdeel-arcus-vertebrae",
+          "x": 0.69,
+          "y": 0.32
+        },
+        {
+          "structuurId": "botdeel-proc-articularis-superior",
+          "x": 0.22,
+          "y": 0.49
+        },
+        {
+          "structuurId": "botdeel-foramen-vertebrale",
+          "x": 0.52,
+          "y": 0.41
+        },
+        {
+          "structuurId": "botdeel-tub-posterius-cerv",
+          "x": 0.88,
+          "y": 0.6
+        },
+        {
+          "structuurId": "botdeel-foramen-transversarium",
+          "x": 0.27,
+          "y": 0.68
+        },
+        {
+          "structuurId": "botdeel-proc-transversus",
+          "x": 0.18,
+          "y": 0.64
+        },
+        {
+          "structuurId": "botdeel-corpus-vertebrae",
+          "x": 0.53,
+          "y": 0.67
+        },
+        {
+          "structuurId": "botdeel-sulcus-n-spinalis",
+          "x": 0.82,
+          "y": 0.65
+        },
+        {
+          "structuurId": "botdeel-tub-anterius-cerv",
+          "x": 0.81,
+          "y": 0.71
+        }
+      ],
+      "maskers": [
+        {
+          "x": 0.44,
+          "y": 0.05,
+          "w": 0.19,
+          "h": 0.06
+        },
+        {
+          "x": 0.67,
+          "y": 0.21,
+          "w": 0.15,
+          "h": 0.05
+        },
+        {
+          "x": 0.11,
+          "y": 0.29,
+          "w": 0.28,
+          "h": 0.05
+        },
+        {
+          "x": 0.76,
+          "y": 0.34,
+          "w": 0.21,
+          "h": 0.05
+        },
+        {
+          "x": 0.43,
+          "y": 0.44,
+          "w": 0.19,
+          "h": 0.05
+        },
+        {
+          "x": 0.07,
+          "y": 0.69,
+          "w": 0.16,
+          "h": 0.09
+        },
+        {
+          "x": 0.11,
+          "y": 0.78,
+          "w": 0.22,
+          "h": 0.05
+        },
+        {
+          "x": 0.24,
+          "y": 0.84,
+          "w": 0.16,
+          "h": 0.05
+        },
+        {
+          "x": 0.66,
+          "y": 0.84,
+          "w": 0.16,
+          "h": 0.05
+        },
+        {
+          "x": 0.44,
+          "y": 0.85,
+          "w": 0.17,
+          "h": 0.05
+        },
+        {
+          "x": 0.83,
+          "y": 0.68,
+          "w": 0.11,
+          "h": 0.08
+        },
+        {
+          "x": 0.74,
+          "y": 0.79,
+          "w": 0.2,
+          "h": 0.05
+        }
+      ],
+      "labelsGeschat": true
+    },
+    {
+      "id": "fig-h2-atlas",
+      "bestand": "f2_7.png",
+      "titel": "Atlas (C1), craniaal aanzicht",
+      "bron": "H2 figuur atlas",
+      "hoofdstuk": "H2",
+      "labels": [
+        {
+          "structuurId": "botdeel-tub-anterius-cerv",
+          "x": 0.52,
+          "y": 0.23
+        },
+        {
+          "structuurId": "botdeel-fovea-dentis",
+          "x": 0.51,
+          "y": 0.28
+        },
+        {
+          "structuurId": "botdeel-massa-lateralis",
+          "x": 0.37,
+          "y": 0.39
+        },
+        {
+          "structuurId": "botdeel-foramen-vertebrale",
+          "x": 0.51,
+          "y": 0.53
+        },
+        {
+          "structuurId": "botdeel-proc-transversus",
+          "x": 0.24,
+          "y": 0.5
+        },
+        {
+          "structuurId": "botdeel-foramen-transversarium",
+          "x": 0.75,
+          "y": 0.47
+        },
+        {
+          "structuurId": "botdeel-tub-posterius-cerv",
+          "x": 0.53,
+          "y": 0.85
+        }
+      ],
+      "maskers": [
+        {
+          "x": 0.43,
+          "y": 0.05,
+          "w": 0.18,
+          "h": 0.08
+        },
+        {
+          "x": 0.1,
+          "y": 0.17,
+          "w": 0.19,
+          "h": 0.07
+        },
+        {
+          "x": 0.71,
+          "y": 0.17,
+          "w": 0.21,
+          "h": 0.07
+        },
+        {
+          "x": 0.47,
+          "y": 0.31,
+          "w": 0.12,
+          "h": 0.07
+        },
+        {
+          "x": 0.44,
+          "y": 0.48,
+          "w": 0.13,
+          "h": 0.07
+        },
+        {
+          "x": 0.12,
+          "y": 0.68,
+          "w": 0.18,
+          "h": 0.07
+        },
+        {
+          "x": 0.73,
+          "y": 0.68,
+          "w": 0.2,
+          "h": 0.07
+        },
+        {
+          "x": 0.43,
+          "y": 0.88,
+          "w": 0.18,
+          "h": 0.07
+        }
+      ],
+      "labelsGeschat": true
+    },
+    {
+      "id": "fig-h2-axis",
+      "bestand": "f2_8.png",
+      "titel": "Axis (C2), schuin aanzicht",
+      "bron": "H2 figuur axis",
+      "hoofdstuk": "H2",
+      "labels": [
+        {
+          "structuurId": "botdeel-dens",
+          "x": 0.33,
+          "y": 0.2
+        },
+        {
+          "structuurId": "botdeel-proc-articularis-superior",
+          "x": 0.45,
+          "y": 0.6
+        },
+        {
+          "structuurId": "botdeel-foramen-vertebrale",
+          "x": 0.56,
+          "y": 0.5
+        },
+        {
+          "structuurId": "botdeel-foramen-transversarium",
+          "x": 0.51,
+          "y": 0.8
+        },
+        {
+          "structuurId": "botdeel-proc-transversus",
+          "x": 0.53,
+          "y": 0.9
+        },
+        {
+          "structuurId": "botdeel-corpus-vertebrae",
+          "x": 0.26,
+          "y": 0.76
+        },
+        {
+          "structuurId": "botdeel-arcus-vertebrae",
+          "x": 0.49,
+          "y": 0.4
+        }
+      ],
+      "maskers": [
+        {
+          "x": 0.23,
+          "y": 0.08,
+          "w": 0.11,
+          "h": 0.04
+        },
+        {
+          "x": 0.43,
+          "y": 0.09,
+          "w": 0.08,
+          "h": 0.04
+        },
+        {
+          "x": 0.04,
+          "y": 0.17,
+          "w": 0.22,
+          "h": 0.04
+        },
+        {
+          "x": 0.48,
+          "y": 0.2,
+          "w": 0.23,
+          "h": 0.04
+        },
+        {
+          "x": 0.71,
+          "y": 0.29,
+          "w": 0.17,
+          "h": 0.04
+        },
+        {
+          "x": 0.73,
+          "y": 0.42,
+          "w": 0.11,
+          "h": 0.11
+        },
+        {
+          "x": 0.66,
+          "y": 0.75,
+          "w": 0.21,
+          "h": 0.04
+        },
+        {
+          "x": 0.59,
+          "y": 0.92,
+          "w": 0.18,
+          "h": 0.04
+        },
+        {
+          "x": 0.22,
+          "y": 0.78,
+          "w": 0.15,
+          "h": 0.09
+        },
+        {
+          "x": 0.43,
+          "y": 0.37,
+          "w": 0.15,
+          "h": 0.08
+        }
+      ],
+      "labelsGeschat": true
+    },
+    {
+      "id": "fig-h2-l3-boven",
+      "bestand": "f2_11.png",
+      "titel": "Lumbale wervel L3, craniaal aanzicht",
+      "bron": "H2 figuur 3.22",
+      "hoofdstuk": "H2",
+      "labels": [
+        {
+          "structuurId": "botdeel-corpus-vertebrae",
+          "x": 0.47,
+          "y": 0.27
+        },
+        {
+          "structuurId": "botdeel-pediculus",
+          "x": 0.32,
+          "y": 0.45
+        },
+        {
+          "structuurId": "botdeel-foramen-vertebrale",
+          "x": 0.51,
+          "y": 0.43
+        },
+        {
+          "structuurId": "botdeel-lamina",
+          "x": 0.54,
+          "y": 0.54
+        },
+        {
+          "structuurId": "botdeel-proc-costalis",
+          "x": 0.2,
+          "y": 0.54
+        },
+        {
+          "structuurId": "botdeel-proc-accessorius",
+          "x": 0.34,
+          "y": 0.59
+        },
+        {
+          "structuurId": "botdeel-proc-articularis-superior",
+          "x": 0.35,
+          "y": 0.62
+        },
+        {
+          "structuurId": "botdeel-proc-articularis-inferior",
+          "x": 0.61,
+          "y": 0.66
+        },
+        {
+          "structuurId": "botdeel-proc-mamillaris",
+          "x": 0.67,
+          "y": 0.62
+        },
+        {
+          "structuurId": "botdeel-proc-spinosus",
+          "x": 0.51,
+          "y": 0.72
+        }
+      ],
+      "maskers": [
+        {
+          "x": 0.43,
+          "y": 0.03,
+          "w": 0.19,
+          "h": 0.06
+        },
+        {
+          "x": 0.42,
+          "y": 0.15,
+          "w": 0.2,
+          "h": 0.04
+        },
+        {
+          "x": 0.22,
+          "y": 0.28,
+          "w": 0.09,
+          "h": 0.15
+        },
+        {
+          "x": 0.1,
+          "y": 0.4,
+          "w": 0.14,
+          "h": 0.06
+        },
+        {
+          "x": 0.72,
+          "y": 0.39,
+          "w": 0.23,
+          "h": 0.04
+        },
+        {
+          "x": 0.42,
+          "y": 0.44,
+          "w": 0.18,
+          "h": 0.03
+        },
+        {
+          "x": 0.43,
+          "y": 0.48,
+          "w": 0.2,
+          "h": 0.07
+        },
+        {
+          "x": 0.14,
+          "y": 0.5,
+          "w": 0.16,
+          "h": 0.06
+        },
+        {
+          "x": 0.71,
+          "y": 0.5,
+          "w": 0.16,
+          "h": 0.07
+        },
+        {
+          "x": 0.09,
+          "y": 0.63,
+          "w": 0.2,
+          "h": 0.03
+        },
+        {
+          "x": 0.07,
+          "y": 0.71,
+          "w": 0.4,
+          "h": 0.03
+        },
+        {
+          "x": 0.54,
+          "y": 0.75,
+          "w": 0.41,
+          "h": 0.03
+        },
+        {
+          "x": 0.68,
+          "y": 0.7,
+          "w": 0.2,
+          "h": 0.03
+        },
+        {
+          "x": 0.29,
+          "y": 0.83,
+          "w": 0.17,
+          "h": 0.03
+        }
+      ],
+      "labelsGeschat": true
+    }
+  ],
+  "functievragen": [
+    {
+      "id": "fv-h2-01",
+      "beweging": "Extensie",
+      "regio": "wervelkolom (bilaterale contractie)",
+      "primair": [
+        "m-erector-spinae",
+        "m-spinalis",
+        "m-intertransversarii",
+        "m-semispinalis-thoracis",
+        "m-multifidus",
+        "m-splenius-capitis",
+        "m-interspinales"
+      ],
+      "bron": "samenvatting H2 2.4 Bewegingen"
+    },
+    {
+      "id": "fv-h2-02",
+      "beweging": "Retroflexie van het hoofd",
+      "regio": "hoofd (bilateraal)",
+      "primair": [
+        "m-rcp-major",
+        "m-rcp-minor",
+        "m-oc-superior",
+        "m-oc-inferior",
+        "m-splenius-capitis",
+        "m-semispinalis-capitis"
+      ],
+      "bron": "samenvatting H2 2.5 Myologie"
+    },
+    {
+      "id": "fv-h2-03",
+      "beweging": "Retractie van de scapula",
+      "regio": "schoudergordel",
+      "primair": [
+        "m-trapezius",
+        "m-rhomboidei"
+      ],
+      "bron": "samenvatting H2 2.5 Myologie",
+      "secundair": [
+        "m-levator-scapulae"
+      ]
+    },
+    {
+      "id": "fv-h2-04",
+      "beweging": "Protractie van de scapula",
+      "regio": "schoudergordel",
+      "primair": [
+        "m-serratus-anterior",
+        "m-pectoralis-minor"
+      ],
+      "bron": "samenvatting H2 2.5 Myologie"
+    },
+    {
+      "id": "fv-h2-05",
+      "beweging": "Adductie en endorotatie van de arm",
+      "regio": "schouder",
+      "primair": [
+        "m-latissimus-dorsi",
+        "m-pectoralis-major"
+      ],
+      "bron": "samenvatting H2 2.5 Myologie"
+    }
+  ],
+  "casussen": [
+    {
+      "id": "casus-h2-01",
+      "tekst": "Een 16-jarige jongen komt na krachttraining met extreme lage rugpijn op spoed. Het CK is enorm gestegen en de MRI toont een sterk gezwollen erector spinae.",
+      "vraag": "Welke diagnose en behandeling?",
+      "antwoord": "Acuut paraspinaal compartimentsyndroom: de druk in de gesloten fascie-envelop (fascia thoracolumbalis) overstijgt de bloeddruk, waardoor de spier necrose krijgt. Behandeling: vocht, pijnstilling en dringend fasciotomie van de lamina superficialis.",
+      "bron": "samenvatting H2 2.5, casus prof. Moke",
+      "hoofdstuk": "H2"
+    },
+    {
+      "id": "casus-h2-02",
+      "tekst": "Een 75-jarige fietser wordt aangereden: tetraplegie en ademnood. MRI: myelumcontusie op C3–C4 bij een door artrose vernauwd spinaal kanaal.",
+      "vraag": "Waarom raakt hij in ademnood?",
+      "antwoord": "De n. phrenicus komt uit C3–C5: het diafragma (belangrijkste inademingsspier) valt deels uit; enkel de hulpademhalingsspieren blijven over.",
+      "bron": "samenvatting H2 2.6, casus prof. Moke",
+      "hoofdstuk": "H2"
+    },
+    {
+      "id": "casus-h2-03",
+      "tekst": "Een 65-jarige vrouw met chronische lage rugpijn heeft tintelingen aan de anteromediale zijde van beide dijen en zakt door haar knie. MRI: lumbale kanaalstenose op L3–L4.",
+      "vraag": "Welke zenuw is aangetast en waarom?",
+      "antwoord": "De n. femoralis (L2–L4): gevoelsstoornis anteromediale dij (rr. cutanei anteriores) plus zwakke knie-extensie (quadriceps). Oorzaak: kanaalstenose door een verdikt lig. flavum, uitpuilende discus en facetartrose.",
+      "bron": "samenvatting H2 2.6, casus prof. Moke",
+      "hoofdstuk": "H2"
+    },
+    {
+      "id": "casus-h2-04",
+      "tekst": "Een jongeman rijdt met zijn step tegen een geparkeerde auto en heeft een avulsiefractuur van de arcus anterior van de atlas en avulsies van de ligg. alaria.",
+      "vraag": "Welk ligament trok het stukje bot van de arcus anterior af?",
+      "antwoord": "De membrana atlantooccipitalis anterior; zulke sterke ligamenten scheuren enkel bij enorme krachten.",
+      "bron": "samenvatting H2 2.3, verdieping prof. Moke",
+      "hoofdstuk": "H2"
+    },
+    {
+      "id": "casus-h2-05",
+      "tekst": "Een patiënt met bamboo spine (spondylartropathie) heeft rugpijn na een klein trauma (naast een stoel gaan zitten).",
+      "vraag": "Wat vermoed je tot het tegendeel bewezen is?",
+      "antwoord": "Een (instabiele, bv. Chance-)fractuur: de verbeende longitudinale ligamenten maken de wervelkolom een starre staaf; behandeling is stabilisatie met schroeven boven en onder de breuk.",
+      "bron": "samenvatting H2 2.3, verdieping",
+      "hoofdstuk": "H2"
+    },
+    {
+      "id": "casus-h2-06",
+      "tekst": "Een patiënt heeft pijnlijke tintelingen aan de anterolaterale dij na lang zitten met een knellende riem.",
+      "vraag": "Welke aandoening en welke zenuw?",
+      "antwoord": "Meralgia paraesthetica: compressie van de n. cutaneus femoris lateralis net mediaal van de spina iliaca anterior superior onder het lig. inguinale.",
+      "bron": "samenvatting H2 2.6",
+      "hoofdstuk": "H2"
+    }
+  ],
+  "volgordes": [
+    {
+      "id": "volg-h2-01",
+      "titel": "Ligamenten schedel–wervelkolom",
+      "vraag": "Zet de ligamenten van ventraal naar dorsaal.",
+      "items": [
+        "Membrana atlantooccipitalis anterior",
+        "Lig. apicis dentis",
+        "Ligg. alaria",
+        "Lig. transversum atlantis",
+        "Membrana tectoria",
+        "Membrana atlantooccipitalis posterior"
+      ],
+      "bron": "samenvatting H2 2.3",
+      "hoofdstuk": "H2"
+    },
+    {
+      "id": "volg-h2-02",
+      "titel": "Erector spinae",
+      "vraag": "Zet de delen van de erector spinae van lateraal naar mediaal.",
+      "items": [
+        "M. iliocostalis",
+        "M. longissimus",
+        "M. spinalis"
+      ],
+      "bron": "samenvatting H2 2.5",
+      "hoofdstuk": "H2"
+    },
+    {
+      "id": "volg-h2-03",
+      "titel": "Bloedvat-zenuw in de sulcus costae",
+      "vraag": "Zet van boven naar onder.",
+      "items": [
+        "Vena",
+        "Arteria",
+        "Nervus"
+      ],
+      "bron": "samenvatting H2 2.6",
+      "hoofdstuk": "H2"
+    },
+    {
+      "id": "volg-h2-04",
+      "titel": "Zenuwen in de lies",
+      "vraag": "Zet de structuren van lateraal naar mediaal (NAVY).",
+      "items": [
+        "N. femoralis",
+        "A. femoralis",
+        "V. femoralis",
+        "Perineale streek"
+      ],
+      "bron": "samenvatting H2 2.6",
+      "hoofdstuk": "H2"
+    }
+  ],
+  "leerstukken": [
+    {
+      "id": "ls-h2-01",
+      "titel": "Bouw en krommingen van de wervelkolom",
+      "tekst": "De wervelkolom bestaat uit 33 wervels met tussenwervelschijven. Ze draagt het lichaam, beschermt het ruggenmerg en laat beweging toe. Bij de volwassene zijn er vier krommingen die als een veer schokken opvangen. Een kromming kan overdreven worden (hyperkyfose, hyperlordose) of zijwaarts met rotatie (scoliose). De discus heeft een anulus en een nucleus; bij flexie schuift de nucleus naar achter (discushernia).",
+      "structuurIds": [
+        "bot-columna",
+        "bot-vertebra",
+        "begrip-lumbalisatie",
+        "begrip-sacralisatie",
+        "begrip-cervicale-lordose",
+        "begrip-thoracale-kyfose",
+        "begrip-lumbale-lordose",
+        "begrip-sacrale-kyfose",
+        "begrip-hyperkyfose",
+        "begrip-hyperlordose",
+        "begrip-scoliose",
+        "weefsel-discus",
+        "weefsel-anulus",
+        "weefsel-nucleus"
+      ],
+      "bron": "samenvatting H2 2.1 Osteologie",
+      "hoofdstuk": "H2"
+    },
+    {
+      "id": "ls-h2-02",
+      "titel": "De wervel: algemene bouw",
+      "tekst": "Elke wervel heeft een corpus, een foramen vertebrale en een arcus met pediculi en laminae. Uitsteeksels: processus spinosus, transversi en articulares. Het foramen intervertebrale vormt zich uit de incisurae van twee wervels.",
+      "structuurIds": [
+        "botdeel-corpus-vertebrae",
+        "botdeel-foramen-vertebrale",
+        "botdeel-arcus-vertebrae",
+        "botdeel-pediculus",
+        "botdeel-lamina",
+        "botdeel-foramen-intervertebrale",
+        "botdeel-proc-spinosus",
+        "botdeel-proc-transversus",
+        "botdeel-proc-articularis-superior",
+        "botdeel-proc-articularis-inferior"
+      ],
+      "bron": "samenvatting H2 2.1 Osteologie",
+      "hoofdstuk": "H2"
+    },
+    {
+      "id": "ls-h2-03",
+      "titel": "Cervicale wervels, atlas en axis",
+      "tekst": "Cervicale wervels zijn klein met een foramen transversarium. C7 is de vertebra prominens. De atlas is een ring zonder corpus; de axis draagt de dens. Atlanto-occipitaal gebeurt het ja-knikken, atlantoaxiaal het nee-schudden.",
+      "structuurIds": [
+        "botdeel-foramen-transversarium",
+        "botdeel-vertebra-prominens",
+        "botdeel-tub-anterius-cerv",
+        "botdeel-tub-posterius-cerv",
+        "botdeel-sulcus-n-spinalis",
+        "bot-atlas",
+        "bot-axis",
+        "botdeel-dens",
+        "botdeel-fovea-dentis",
+        "botdeel-massa-lateralis"
+      ],
+      "bron": "samenvatting H2 2.1 Osteologie",
+      "hoofdstuk": "H2"
+    },
+    {
+      "id": "ls-h2-04",
+      "titel": "Thoracale, lumbale wervels, sacrum en coccyx",
+      "tekst": "Thoracale wervels articuleren met de ribben (fovea costalis). Lumbale wervels zijn de grootste en hebben een processus costalis, mamillaris en accessorius. Het sacrum bestaat uit 5 vergroeide wervels; het os coccygis uit 3 tot 5.",
+      "structuurIds": [
+        "botdeel-fovea-costalis",
+        "botdeel-proc-costalis",
+        "botdeel-proc-mamillaris",
+        "botdeel-proc-accessorius",
+        "bot-sacrum",
+        "bot-coccygis",
+        "botdeel-promontorium",
+        "botdeel-hiatus-sacralis"
+      ],
+      "bron": "samenvatting H2 2.1 Osteologie",
+      "hoofdstuk": "H2"
+    },
+    {
+      "id": "ls-h2-05",
+      "titel": "Spinopelvisch concept",
+      "tekst": "PI = PT + SS. De PI is vast (vorm van het bekken); PT en SS beschrijven de houding en gaan in tegengestelde richting. De C7-loodlijn valt normaal achter de heupkoppen. Bij verlies van lordose compenseert het lichaam via bekken, wervelkolom en onderste ledematen.",
+      "structuurIds": [
+        "begrip-pelvic-incidence",
+        "begrip-pelvic-tilt",
+        "begrip-sacral-slope",
+        "begrip-formule-pi",
+        "begrip-c7-loodlijn",
+        "begrip-retroversie",
+        "begrip-anteversie-bekken"
+      ],
+      "bron": "samenvatting H2 2.2 Het spinopelvische concept",
+      "hoofdstuk": "H2"
+    },
+    {
+      "id": "ls-h2-06",
+      "titel": "Ligamenten van C2 tot het sacrum",
+      "tekst": "Zes ligamenten verbinden de wervels van C2 tot het sacrum. Het lig. longitudinale anterius remt hyperextensie; het posterius, de ligg. flava, interspinalia en supraspinalia remmen hyperflexie; de ligg. intertransversaria remmen lateroflexie.",
+      "structuurIds": [
+        "lig-long-anterius",
+        "lig-long-posterius",
+        "lig-flava",
+        "lig-interspinalia",
+        "lig-supraspinale",
+        "lig-nuchae",
+        "lig-intertransversaria",
+        "lig-sc-ventrale",
+        "lig-sc-dorsale-profundum",
+        "lig-sc-dorsale-superficiale",
+        "lig-sc-laterale"
+      ],
+      "bron": "samenvatting H2 2.3 Syndesmologie",
+      "hoofdstuk": "H2"
+    },
+    {
+      "id": "ls-h2-07",
+      "titel": "Schedel en wervelkolom: ligamenten en gewrichten",
+      "tekst": "Van ventraal naar dorsaal: membrana atlantooccipitalis anterior, lig. apicis dentis, ligg. alaria, lig. transversum atlantis (met het lig. cruciforme), membrana tectoria en dorsaal de membrana atlantooccipitalis posterior. Prof. Moke: ‘die moeten jullie vlot kunnen benoemen’.",
+      "structuurIds": [
+        "lig-mao-anterior",
+        "lig-apicis-dentis",
+        "lig-alaria",
+        "lig-transversum-atlantis",
+        "lig-cruciforme",
+        "lig-tectoria",
+        "lig-mao-posterior",
+        "gewricht-facet",
+        "gewricht-atlantooccipitalis",
+        "gewricht-atlantoaxialis-lateralis",
+        "gewricht-atlantoaxialis-mediana",
+        "gewricht-capitis-costae",
+        "gewricht-costotransversaria"
+      ],
+      "bron": "samenvatting H2 2.3 Syndesmologie: schedel en wervelkolom",
+      "hoofdstuk": "H2"
+    },
+    {
+      "id": "ls-h2-08",
+      "titel": "Schoudergordel- en rugschoudspieren",
+      "tekst": "Ventrale groep: pectoralis major en minor, subclavius. Dorsale groep: trapezius, latissimus dorsi, levator scapulae, rhomboidei. Mediale groep: serratus anterior.",
+      "structuurIds": [
+        "m-pectoralis-major",
+        "m-pectoralis-minor",
+        "m-subclavius",
+        "m-trapezius",
+        "m-latissimus-dorsi",
+        "m-levator-scapulae",
+        "m-rhomboidei",
+        "m-serratus-anterior"
+      ],
+      "bron": "samenvatting H2 2.5 Myologie",
+      "hoofdstuk": "H2"
+    },
+    {
+      "id": "ls-h2-09",
+      "titel": "Diepe schuine rugspieren",
+      "tekst": "Spinocostaal: serratus posterior superior en inferior (nn. intercostales). Spinotransversaal: splenius capitis en cervicis. Transversospinaal: semispinalis, multifidus, rotatores (rami dorsales). Splenius = homolateraal draaien, semispinalis = heterolateraal.",
+      "structuurIds": [
+        "m-serratus-posterior-superior",
+        "m-serratus-posterior-inferior",
+        "m-splenius-capitis",
+        "m-splenius-cervicis",
+        "m-semispinalis-thoracis",
+        "m-semispinalis-cervicis",
+        "m-semispinalis-capitis",
+        "m-multifidus",
+        "m-rotatores"
+      ],
+      "bron": "samenvatting H2 2.5 Myologie",
+      "hoofdstuk": "H2"
+    },
+    {
+      "id": "ls-h2-10",
+      "titel": "Diepe rechte rugspieren en cervico-occipitale spieren",
+      "tekst": "De erector spinae (iliocostalis, longissimus, spinalis — ‘I Love Spine’) houdt de rug rechtop. Korte rechte spieren: intertransversarii, interspinales, levatores costarum. De cervico-occipitale spieren worden bezenuwd door de n. suboccipitalis (C1).",
+      "structuurIds": [
+        "m-erector-spinae",
+        "m-iliocostalis",
+        "m-longissimus",
+        "m-spinalis",
+        "m-intertransversarii",
+        "m-interspinales",
+        "m-levatores-costarum",
+        "m-rcp-major",
+        "m-rcp-minor",
+        "m-oc-superior",
+        "m-oc-inferior",
+        "m-rectus-capitis-lateralis",
+        "weefsel-thoracolumbalis"
+      ],
+      "bron": "samenvatting H2 2.5 Myologie",
+      "hoofdstuk": "H2"
+    },
+    {
+      "id": "ls-h2-11",
+      "titel": "De spinale zenuw",
+      "tekst": "Een spinale zenuw ontstaat uit een dorsale (sensorische) en ventrale (motorische) wortel en splitst in een ramus dorsalis (diepe rugspieren en rughuid, nooit een plexus) en een ramus ventralis (ledematen en romp, plexussen). Cervicaal treedt elke zenuw boven de wervel met hetzelfde nummer uit, C8 tussen C7 en T1; vanaf T1 onder de wervel.",
+      "structuurIds": [
+        "begrip-medulla-spinalis",
+        "begrip-cauda-equina",
+        "begrip-radix-dorsalis",
+        "begrip-radix-ventralis",
+        "begrip-ramus-dorsalis",
+        "begrip-ramus-ventralis"
+      ],
+      "bron": "samenvatting H2 2.6 Het zenuwstelsel van de rug",
+      "hoofdstuk": "H2"
+    },
+    {
+      "id": "ls-h2-12",
+      "titel": "Plexus cervicalis en thoracale zenuwen",
+      "tekst": "De plexus cervicalis (C1–C5) geeft de ansa cervicalis, de n. phrenicus (C3–C5) en huidtakken aan de achterrand van de m. sternocleidomastoideus. De rami ventrales T1–T11 zijn de nn. intercostales, T12 de n. subcostalis.",
+      "structuurIds": [
+        "nerv-cervicalis",
+        "nerv-ansa-cervicalis",
+        "nerv-suboccipitalis",
+        "nerv-occipitalis-major",
+        "nerv-phrenicus",
+        "nerv-occipitalis-minor",
+        "nerv-auricularis-magnus",
+        "nerv-transversus-colli",
+        "nerv-supraclaviculares",
+        "nerv-intercostales",
+        "nerv-subcostalis"
+      ],
+      "bron": "samenvatting H2 2.6 Het zenuwstelsel van de rug",
+      "hoofdstuk": "H2"
+    },
+    {
+      "id": "ls-h2-13",
+      "titel": "Plexus lumbalis",
+      "tekst": "De plexus lumbalis (T12–L4): n. iliohypogastricus, n. ilioinguinalis, n. genitofemoralis, n. cutaneus femoris lateralis, n. obturatorius en n. femoralis. Obturatorius = adductoren; femoralis = quadriceps.",
+      "structuurIds": [
+        "begrip-plexus-lumbalis",
+        "nerv-iliohypogastricus",
+        "nerv-ilioinguinalis",
+        "nerv-genitofemoralis",
+        "nerv-cutaneus-femoris-lateralis",
+        "nerv-obturatorius",
+        "nerv-femoralis",
+        "nerv-saphenus",
+        "nerv-clunium-superiores",
+        "nerv-clunium-medii"
+      ],
+      "bron": "samenvatting H2 2.6 Het zenuwstelsel van de rug",
+      "hoofdstuk": "H2"
+    }
+  ],
+  "lesuren": 18
+}

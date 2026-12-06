@@ -1,0 +1,467 @@
+{
+ "hoofdstuk": "H4",
+ "titel": "Biomechanische begrippen",
+ "vak": "anatomie",
+ "structuren": [
+  {
+   "id": "begrip-kinematica",
+   "naam": "kinematica",
+   "type": "begrip",
+   "hoofdstuk": "H4",
+   "prof": "Moke",
+   "eigenschappen": {
+    "inhoud": "De bewegingsleer: de beweging zelf, zonder de krachten (elleboog: hoe beweegt de onderarm bij flexie?)."
+   },
+   "bron": "samenvatting H4 Deelgebieden",
+   "etymologie": "Gr. kinema = beweging",
+   "verwar": [
+    "begrip-kinetica",
+    "begrip-dynamica",
+    "begrip-statica"
+   ]
+  },
+  {
+   "id": "begrip-kinetica",
+   "naam": "kinetica",
+   "type": "begrip",
+   "hoofdstuk": "H4",
+   "prof": "Moke",
+   "eigenschappen": {
+    "inhoud": "De krachtenleer: welke krachten spelen mee (hoeveel kracht levert de biceps?)."
+   },
+   "bron": "samenvatting H4 Deelgebieden",
+   "verwar": [
+    "begrip-kinematica",
+    "begrip-dynamica"
+   ]
+  },
+  {
+   "id": "begrip-dynamica",
+   "naam": "dynamica",
+   "type": "begrip",
+   "hoofdstuk": "H4",
+   "prof": "Moke",
+   "eigenschappen": {
+    "inhoud": "Het verband tussen krachten en beweging (hoe veroorzaakt de biceps een versnelling van de onderarm?)."
+   },
+   "bron": "samenvatting H4 Deelgebieden",
+   "etymologie": "Gr. dynamis = kracht",
+   "verwar": [
+    "begrip-kinetica",
+    "begrip-statica"
+   ]
+  },
+  {
+   "id": "begrip-statica",
+   "naam": "statica",
+   "type": "begrip",
+   "hoofdstuk": "H4",
+   "prof": "Moke",
+   "eigenschappen": {
+    "inhoud": "Het evenwicht tussen krachten en momenten (hoe houdt de biceps een gewicht stil met gebogen elleboog?)."
+   },
+   "bron": "samenvatting H4 Deelgebieden",
+   "etymologie": "Gr. statikos = stilstaand",
+   "verwar": [
+    "begrip-dynamica",
+    "begrip-kinetica"
+   ]
+  },
+  {
+   "id": "begrip-sterkteleer",
+   "naam": "sterkteleer",
+   "type": "begrip",
+   "hoofdstuk": "H4",
+   "prof": "Moke",
+   "eigenschappen": {
+    "inhoud": "Hoe materialen reageren op belasting (hoeveel kan een bot hebben voor het breekt?)."
+   },
+   "bron": "samenvatting H4 Deelgebieden"
+  },
+  {
+   "id": "begrip-arbeid",
+   "naam": "arbeid",
+   "type": "begrip",
+   "hoofdstuk": "H4",
+   "prof": "Moke",
+   "eigenschappen": {
+    "inhoud": "W = F · |Δr| · cos φ: energie die wordt overgedragen wanneer een kracht een voorwerp over een afstand verplaatst; joule (J = N·m). Bij een isometrische contractie is de mechanische arbeid nul, maar het energieverbruik niet."
+   },
+   "bron": "samenvatting H4 Arbeid en vectoren"
+  },
+  {
+   "id": "begrip-vector",
+   "naam": "vector",
+   "type": "begrip",
+   "hoofdstuk": "H4",
+   "prof": "Moke",
+   "eigenschappen": {
+    "inhoud": "Grootheid met een grootte én een richting (krachten). Schuine krachten worden ‘kop aan staart’ opgeteld tot een resultante; één kracht kan ontbonden worden in x- en y-componenten."
+   },
+   "bron": "samenvatting H4 Arbeid en vectoren",
+   "etymologie": "Lat. vehere = dragen"
+  },
+  {
+   "id": "begrip-resultante",
+   "naam": "resultante",
+   "type": "begrip",
+   "hoofdstuk": "H4",
+   "prof": "Moke",
+   "eigenschappen": {
+    "inhoud": "De som van krachten (als vectoren)."
+   },
+   "bron": "samenvatting H4 Arbeid en vectoren"
+  },
+  {
+   "id": "begrip-eerste-wet",
+   "naam": "eerste wet van Newton",
+   "type": "begrip",
+   "hoofdstuk": "H4",
+   "prof": "Moke",
+   "eigenschappen": {
+    "inhoud": "Een voorwerp zonder resulterende kracht blijft in rust of beweegt eenparig rechtlijnig. Een kracht veroorzaakt niet de beweging zelf maar een verandering van beweging."
+   },
+   "bron": "samenvatting H4 Wetten van Newton",
+   "synoniemen": [
+    "wet van de traagheid"
+   ],
+   "verwar": [
+    "begrip-tweede-wet",
+    "begrip-derde-wet"
+   ]
+  },
+  {
+   "id": "begrip-tweede-wet",
+   "naam": "tweede wet van Newton",
+   "type": "begrip",
+   "hoofdstuk": "H4",
+   "prof": "Moke",
+   "eigenschappen": {
+    "inhoud": "Kracht is de verandering van impuls (p = m·v) per tijdseenheid; bij constante massa F = m·a. Kracht en versnelling hebben dezelfde richting en zin. Massa is een scalaire grootheid (kg) en de maat voor traagheid."
+   },
+   "bron": "samenvatting H4 Wetten van Newton",
+   "synoniemen": [
+    "kracht en versnelling"
+   ],
+   "verwar": [
+    "begrip-eerste-wet",
+    "begrip-derde-wet"
+   ]
+  },
+  {
+   "id": "begrip-derde-wet",
+   "naam": "derde wet van Newton",
+   "type": "begrip",
+   "hoofdstuk": "H4",
+   "prof": "Moke",
+   "eigenschappen": {
+    "inhoud": "Oefent A een kracht uit op B, dan oefent B een even grote, tegengestelde kracht uit op A; ze werken op verschillende systemen en hebben dus geen resultante."
+   },
+   "bron": "samenvatting H4 Wetten van Newton",
+   "synoniemen": [
+    "actie en reactie"
+   ],
+   "verwar": [
+    "begrip-eerste-wet",
+    "begrip-tweede-wet"
+   ]
+  },
+  {
+   "id": "begrip-impuls",
+   "naam": "impuls",
+   "type": "begrip",
+   "hoofdstuk": "H4",
+   "prof": "Moke",
+   "eigenschappen": {
+    "inhoud": "p = m·v, de ‘hoeveelheid beweging’."
+   },
+   "bron": "samenvatting H4 Wetten van Newton"
+  },
+  {
+   "id": "begrip-massa",
+   "naam": "massa",
+   "type": "begrip",
+   "hoofdstuk": "H4",
+   "prof": "Moke",
+   "eigenschappen": {
+    "inhoud": "Scalaire grootheid in kg; maat voor traagheid."
+   },
+   "bron": "samenvatting H4 Wetten van Newton"
+  },
+  {
+   "id": "begrip-krachtmoment",
+   "naam": "krachtmoment",
+   "type": "begrip",
+   "hoofdstuk": "H4",
+   "prof": "Moke",
+   "eigenschappen": {
+    "inhoud": "M = F · krachtarm: het draai-effect van een kracht rond een draaipunt. De krachtarm is de loodrechte afstand van de werklijn tot het draaipunt. De biceps heeft maximaal mechanisch voordeel bij ± 90° elleboogflexie."
+   },
+   "bron": "samenvatting H4 Krachtmoment en hefbomen",
+   "synoniemen": [
+    "draaimoment"
+   ]
+  },
+  {
+   "id": "begrip-krachtarm",
+   "naam": "krachtarm",
+   "type": "begrip",
+   "hoofdstuk": "H4",
+   "prof": "Moke",
+   "eigenschappen": {
+    "inhoud": "Loodrechte afstand van de werklijn van de kracht tot het draaipunt."
+   },
+   "bron": "samenvatting H4 Krachtmoment en hefbomen"
+  },
+  {
+   "id": "begrip-steunpunt",
+   "naam": "steunpunt",
+   "type": "begrip",
+   "hoofdstuk": "H4",
+   "prof": "Moke",
+   "eigenschappen": {
+    "inhoud": "Het punt (O of S) waarrond de hefboom draait."
+   },
+   "bron": "samenvatting H4 Krachtmoment en hefbomen",
+   "synoniemen": [
+    "draaipunt"
+   ]
+  },
+  {
+   "id": "begrip-last",
+   "naam": "last",
+   "type": "begrip",
+   "hoofdstuk": "H4",
+   "prof": "Moke",
+   "eigenschappen": {
+    "inhoud": "Het gewicht dat je wil bewegen (L, in N)."
+   },
+   "bron": "samenvatting H4 Krachtmoment en hefbomen",
+   "verwar": [
+    "begrip-macht"
+   ]
+  },
+  {
+   "id": "begrip-macht",
+   "naam": "macht",
+   "type": "begrip",
+   "hoofdstuk": "H4",
+   "prof": "Moke",
+   "eigenschappen": {
+    "inhoud": "De kracht die je zelf levert (M, in N)."
+   },
+   "bron": "samenvatting H4 Krachtmoment en hefbomen",
+   "verwar": [
+    "begrip-last"
+   ]
+  },
+  {
+   "id": "begrip-momentenevenwicht",
+   "naam": "momentenevenwicht",
+   "type": "begrip",
+   "hoofdstuk": "H4",
+   "prof": "Moke",
+   "eigenschappen": {
+    "inhoud": "In evenwicht zijn de momenten aan weerszijden gelijk (de som van alle momenten is nul): last × lastarm = macht × machtarm. Wil je met minder kracht hetzelfde bereiken, vergroot dan de machtarm."
+   },
+   "bron": "samenvatting H4 Krachtmoment en hefbomen"
+  },
+  {
+   "id": "begrip-hefboom-1",
+   "naam": "eerstegraadshefboom",
+   "type": "begrip",
+   "hoofdstuk": "H4",
+   "prof": "Moke",
+   "eigenschappen": {
+    "inhoud": "Steunpunt in het midden (M–O–L). Voorbeeld: koevoet, schaar; in het lichaam het hoofd op de atlas (atlanto-occipitaal gewricht = steunpunt, nekspieren leveren de macht)."
+   },
+   "bron": "samenvatting H4 Krachtmoment en hefbomen",
+   "ezelsbruggetje": "Wat in het midden staat bepaalt de graad: 1 = steunpunt (O), 2 = last (L), 3 = macht (M): O-L-M.",
+   "verwar": [
+    "begrip-hefboom-2",
+    "begrip-hefboom-3"
+   ]
+  },
+  {
+   "id": "begrip-hefboom-2",
+   "naam": "tweedegraadshefboom",
+   "type": "begrip",
+   "hoofdstuk": "H4",
+   "prof": "Moke",
+   "eigenschappen": {
+    "inhoud": "Last in het midden (O–L–M). Voorbeeld: kruiwagen; in het lichaam op de tenen staan (voorvoet = steunpunt, kuitspier via de achillespees trekt aan de hiel). Machtarm langer dan lastarm: je wint kracht."
+   },
+   "bron": "samenvatting H4 Krachtmoment en hefbomen",
+   "verwar": [
+    "begrip-hefboom-1",
+    "begrip-hefboom-3"
+   ]
+  },
+  {
+   "id": "begrip-hefboom-3",
+   "naam": "derdegraadshefboom",
+   "type": "begrip",
+   "hoofdstuk": "H4",
+   "prof": "Moke",
+   "eigenschappen": {
+    "inhoud": "Macht in het midden (O–M–L). Voorbeeld: pincet; in het lichaam de biceps bij elleboogflexie. Afstandsvergroter: korte machtarm, spier moet veel meer kracht leveren dan de last, maar kleine verkorting geeft grote snelle beweging van de hand."
+   },
+   "bron": "samenvatting H4 Krachtmoment en hefbomen",
+   "verwar": [
+    "begrip-hefboom-1",
+    "begrip-hefboom-2"
+   ]
+  },
+  {
+   "id": "begrip-massamiddelpunt",
+   "naam": "massamiddelpunt",
+   "type": "begrip",
+   "hoofdstuk": "H4",
+   "prof": "Moke",
+   "eigenschappen": {
+    "inhoud": "Denkbeeldig, verplaatsbaar punt waarin je de hele massa geconcentreerd kan denken; stijgt als je de armen opheft en kan buiten het lichaam liggen. Je staat stabiel zolang het boven het steunvlak ligt."
+   },
+   "bron": "samenvatting H4 Stabiliteit"
+  },
+  {
+   "id": "begrip-steunvlak",
+   "naam": "steunvlak",
+   "type": "begrip",
+   "hoofdstuk": "H4",
+   "prof": "Moke",
+   "eigenschappen": {
+    "inhoud": "Het oppervlak waarop het lichaam steunt; hoe groter, hoe stabieler."
+   },
+   "bron": "samenvatting H4 Stabiliteit"
+  },
+  {
+   "id": "begrip-stabiliteit",
+   "naam": "stabiliteit",
+   "type": "begrip",
+   "hoofdstuk": "H4",
+   "prof": "Moke",
+   "eigenschappen": {
+    "inhoud": "Hangt af van de positie van het massamiddelpunt, de grootte van het steunvlak, de massa en de zwaartekrachtlijn."
+   },
+   "bron": "samenvatting H4 Stabiliteit"
+  },
+  {
+   "id": "begrip-cone-of-economy",
+   "naam": "cone of economy",
+   "type": "begrip",
+   "hoofdstuk": "H4",
+   "prof": "Moke",
+   "eigenschappen": {
+    "inhoud": "De ruimte waarin het massamiddelpunt kan bewegen zonder dat je het steunvlak verlaat (zie H2: C7-loodlijn)."
+   },
+   "bron": "samenvatting H4 Stabiliteit"
+  }
+ ],
+ "figuren": [],
+ "functievragen": [],
+ "casussen": [
+  {
+   "id": "casus-h4-01",
+   "tekst": "Een persoon duwt uit alle macht tegen een doos die niet beweegt en wordt moe.",
+   "vraag": "Hoeveel mechanische arbeid wordt verricht en waarom word je toch moe?",
+   "antwoord": "Geen: de verplaatsing is nul. De spieren verbruiken intern ATP om de spanning vol te houden (isometrische contractie).",
+   "bron": "samenvatting H4 Arbeid en vectoren",
+   "hoofdstuk": "H4"
+  },
+  {
+   "id": "casus-h4-02",
+   "tekst": "Een vrachtwagen botst met een auto.",
+   "vraag": "Voelen beide dezelfde kracht en versnellen ze evenveel?",
+   "antwoord": "Beide voelen een even grote, tegengestelde kracht (3e wet), maar de lichte auto versnelt veel meer (2e wet).",
+   "bron": "samenvatting H4 Wetten van Newton",
+   "hoofdstuk": "H4"
+  },
+  {
+   "id": "casus-h4-03",
+   "tekst": "Een dumbbell van 5 kg wordt in de hand gehouden; de biceps hecht 5 cm van de elleboog aan.",
+   "vraag": "Waarom moet de biceps veel meer kracht leveren dan 5 kg?",
+   "antwoord": "De biceps werkt als derdegraadshefboom met een korte machtarm (5 cm) tegenover een lastarm van 35 cm: de spier moet veel meer kracht leveren (± 41 kg-equivalent met de getallen van de dia).",
+   "bron": "samenvatting H4 Krachtmoment en hefbomen",
+   "hoofdstuk": "H4"
+  }
+ ],
+ "volgordes": [
+  {
+   "id": "volg-h4-01",
+   "titel": "Hefboomgraden",
+   "vraag": "Zet in de volgorde van 1e, 2e en 3e graad wat in het midden staat.",
+   "items": [
+    "Steunpunt",
+    "Last",
+    "Macht"
+   ],
+   "bron": "samenvatting H4 Krachtmoment en hefbomen",
+   "hoofdstuk": "H4"
+  }
+ ],
+ "leerstukken": [
+  {
+   "id": "ls-h4-01",
+   "titel": "Deelgebieden en arbeid",
+   "tekst": "Biomechanica = mechanica op levende wezens. Vijf deelgebieden: kinematica (beweging), kinetica (krachten), dynamica (krachten en beweging), statica (evenwicht) en sterkteleer. Arbeid W = F·Δr·cos φ.",
+   "structuurIds": [
+    "begrip-kinematica",
+    "begrip-kinetica",
+    "begrip-dynamica",
+    "begrip-statica",
+    "begrip-sterkteleer",
+    "begrip-arbeid",
+    "begrip-vector",
+    "begrip-resultante"
+   ],
+   "bron": "samenvatting H4 Deelgebieden",
+   "hoofdstuk": "H4"
+  },
+  {
+   "id": "ls-h4-02",
+   "titel": "Wetten van Newton",
+   "tekst": "1: traagheid. 2: F = m·a (kracht en versnelling). 3: actie = –reactie op verschillende systemen.",
+   "structuurIds": [
+    "begrip-eerste-wet",
+    "begrip-tweede-wet",
+    "begrip-derde-wet",
+    "begrip-impuls",
+    "begrip-massa"
+   ],
+   "bron": "samenvatting H4 Wetten van Newton",
+   "hoofdstuk": "H4"
+  },
+  {
+   "id": "ls-h4-03",
+   "titel": "Krachtmoment en hefbomen",
+   "tekst": "Krachtmoment = kracht × krachtarm. Hefbomen: 1e graad (steunpunt in het midden), 2e graad (last in het midden), 3e graad (macht in het midden, biceps).",
+   "structuurIds": [
+    "begrip-krachtmoment",
+    "begrip-krachtarm",
+    "begrip-steunpunt",
+    "begrip-last",
+    "begrip-macht",
+    "begrip-momentenevenwicht",
+    "begrip-hefboom-1",
+    "begrip-hefboom-2",
+    "begrip-hefboom-3"
+   ],
+   "bron": "samenvatting H4 Krachtmoment en hefbomen",
+   "hoofdstuk": "H4"
+  },
+  {
+   "id": "ls-h4-04",
+   "titel": "Stabiliteit",
+   "tekst": "Stabiel zolang het massamiddelpunt boven het steunvlak ligt.",
+   "structuurIds": [
+    "begrip-massamiddelpunt",
+    "begrip-steunvlak",
+    "begrip-stabiliteit",
+    "begrip-cone-of-economy"
+   ],
+   "bron": "samenvatting H4 Stabiliteit",
+   "hoofdstuk": "H4"
+  }
+ ],
+ "lesuren": 3
+}

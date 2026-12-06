@@ -1,0 +1,4957 @@
+{
+ "hoofdstuk": "H8",
+ "titel": "Hoofd en hals",
+ "vak": "anatomie",
+ "structuren": [
+  {
+   "id": "bot-frontale",
+   "naam": "os frontale",
+   "type": "bot",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "inhoud": "Voorhoofdsbeen: arcus superciliares, glabella, margo supraorbitalis; via de sutura coronalis verbonden met het os parietale."
+   },
+   "bron": "H8 dia 15",
+   "nederlands": "voorhoofdsbeen"
+  },
+  {
+   "id": "bot-parietale",
+   "naam": "os parietale",
+   "type": "bot",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "inhoud": "Beide pariëtale beenderen zijn verbonden door de sutura sagittalis; via de sutura coronalis met het os frontale en via de sutura lambdoidea met het os occipitale."
+   },
+   "bron": "H8 dia 19",
+   "nederlands": "wandbeen"
+  },
+  {
+   "id": "bot-temporale",
+   "naam": "os temporale",
+   "type": "bot",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "inhoud": "Squama (schub) via de sutura squamosa aan het os parietale; processus zygomaticus, processus mastoideus, processus styloideus; in het rotsbeen zitten gehoor- en evenwichtsorgaan (meatus acusticus internus voor n. VIII)."
+   },
+   "bron": "H8 dia 19",
+   "nederlands": "slaapbeen"
+  },
+  {
+   "id": "bot-occipitale",
+   "naam": "os occipitale",
+   "type": "bot",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "inhoud": "Zit via de sutura lambdoidea aan de pariëtale beenderen en via de sutura occipitomastoidea aan het mastoid; protuberantia occipitalis externa, lineae nuchae, foramen magnum, condyli occipitales (articuleren met C1)."
+   },
+   "bron": "H8 dia 21",
+   "nederlands": "achterhoofdsbeen"
+  },
+  {
+   "id": "bot-sphenoidale",
+   "naam": "os sphenoidale",
+   "type": "bot",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "inhoud": "Centraal verbindingsbot met een corpus, ala major, ala minor en twee pootjes naar beneden: de processus pterygoidei (lamina medialis en lateralis)."
+   },
+   "bron": "H8 dia 23",
+   "nederlands": "wiggenbeen",
+   "etymologie": "Gr. sphên = wig"
+  },
+  {
+   "id": "bot-ethmoidale",
+   "naam": "os ethmoidale",
+   "type": "bot",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "inhoud": "Ligt achter de neus, met de lamina cribrosa waar de reukzenuwtjes doorheen gaan.",
+    "klinisch": [
+     "Veel van wat we 'smaken' is eigenlijk ruiken via de neus."
+    ]
+   },
+   "bron": "H8 dia 21",
+   "nederlands": "zeefbeen"
+  },
+  {
+   "id": "bot-zygomaticum",
+   "naam": "os zygomaticum",
+   "type": "bot",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "inhoud": "Vormt de laterale orbitarand en het laterale deel van de onderrand; processus temporalis vormt met de processus zygomaticus van het os temporale de arcus zygomaticus."
+   },
+   "bron": "H8 dia 15",
+   "synoniemen": [
+    "zygoma"
+   ],
+   "nederlands": "jukbeen",
+   "etymologie": "Gr. zygon = juk"
+  },
+  {
+   "id": "bot-maxilla",
+   "naam": "maxilla",
+   "type": "bot",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "inhoud": "Grootste deel van het cranium viscerale, mediaal deel van de orbitabodem, dak van de mond; processus frontalis, processus zygomaticus, processus alveolaris en processus palatinus.",
+    "klinisch": [
+     "De boventanden liggen bij het kind nog in de maxilla; als ze doorbreken ontstaat de sinus maxillaris."
+    ]
+   },
+   "bron": "H8 dia 15",
+   "nederlands": "bovenkaak"
+  },
+  {
+   "id": "bot-mandibula",
+   "naam": "mandibula",
+   "type": "bot",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "inhoud": "Horizontaal corpus en opstijgende ramus met daartussen de angulus; processus coronoideus en processus condylaris met incisura mandibulae ertussen.",
+    "klinisch": [
+     "Het collum mandibulae is het zwakste punt: bij een klap op de kin breekt de mandibula daar."
+    ]
+   },
+   "bron": "H8 dia 18",
+   "nederlands": "onderkaak"
+  },
+  {
+   "id": "bot-nasale",
+   "naam": "os nasale",
+   "type": "bot",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "inhoud": "De benige neusrug bestaat uit de ossa nasalia en de processus frontalis van de maxilla.",
+    "klinisch": [
+     "Bij een neusfractuur breekt dit benige deel."
+    ]
+   },
+   "bron": "H8 dia 15",
+   "synoniemen": [
+    "ossa nasalia"
+   ],
+   "nederlands": "neusbeen"
+  },
+  {
+   "id": "bot-lacrimale",
+   "naam": "os lacrimale",
+   "type": "bot",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "inhoud": "Ligt in de mediale orbitawand, met de ductus nasolacrimalis.",
+    "klinisch": [
+     "Daarom krijg je een snotneus als je huilt."
+    ]
+   },
+   "bron": "H8 dia 21",
+   "nederlands": "traanbeen",
+   "etymologie": "Lat. lacrima = traan"
+  },
+  {
+   "id": "bot-palatinum",
+   "naam": "os palatinum",
+   "type": "bot",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "inhoud": "De lamina horizontalis vormt het achterste deel van het harde verhemelte."
+   },
+   "bron": "H8 dia 21",
+   "nederlands": "gehemeltebeen"
+  },
+  {
+   "id": "bot-vomer",
+   "naam": "vomer",
+   "type": "bot",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "inhoud": "Verbindt het verhemelte met de schedelbasis ter hoogte van het neustussenschot."
+   },
+   "bron": "H8 dia 21",
+   "nederlands": "ploegschaarbeen",
+   "etymologie": "Lat. vomer = ploegschaar"
+  },
+  {
+   "id": "bot-hyoideum",
+   "naam": "os hyoideum",
+   "type": "bot",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "verloop": "Boven: mondbodem (mm. mylohyoideus, geniohyoideus, hyoglossus, digastricus, stylohyoideus). Onder: larynx (m. thyrohyoideus, lig. thyrohyoideum), sternum (m. sternohyoideus), scapula (m. omohyoideus). Achter: pharynx (m. constrictor pharyngis medius).",
+    "inhoud": "Klein U-vormig bot onder de mandibula en boven de larynx met een corpus, twee cornua majora (achter) en twee cornua minora (boven). Hangt niet aan een ander bot maar is ankerpunt voor spieren."
+   },
+   "bron": "H8 dia 34",
+   "synoniemen": [
+    "hyoid"
+   ],
+   "nederlands": "tongbeen",
+   "etymologie": "Gr. hyoeidés = in de vorm van de letter upsilon (U)",
+   "ezelsbruggetje": "Elke spier met '-hyoideus' in haar naam hecht aan op het hyoid, en het eerste deel van de naam zegt waar ze vandaan komt. De prof verwacht dat je origo en insertie uit de naam afleidt (les)."
+  },
+  {
+   "id": "botdeel-majus-hyoid",
+   "naam": "cornu majus",
+   "type": "botonderdeel",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "inhoud": "Twee grote hoorns van het os hyoideum, naar achteren gericht."
+   },
+   "bron": "H8 dia 34",
+   "nederlands": "groot hoorn van het tongbeen",
+   "etymologie": "Lat. cornu = hoorn ('denk aan een Cornetto')",
+   "verwar": [
+    "botdeel-minus-hyoid"
+   ]
+  },
+  {
+   "id": "botdeel-minus-hyoid",
+   "naam": "cornu minus",
+   "type": "botonderdeel",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "inhoud": "Twee kleine hoorns van het os hyoideum, naar boven gericht."
+   },
+   "bron": "H8 dia 34",
+   "nederlands": "klein hoorn van het tongbeen",
+   "etymologie": "Lat. cornu = hoorn",
+   "verwar": [
+    "botdeel-majus-hyoid"
+   ]
+  },
+  {
+   "id": "botdeel-corpus-hyoid",
+   "naam": "corpus ossis hyoidei",
+   "type": "botonderdeel",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "inhoud": "Middendeel van het os hyoideum."
+   },
+   "bron": "H8 dia 34",
+   "synoniemen": [
+    "corpus hyoideum"
+   ],
+   "nederlands": "corpus van het tongbeen"
+  },
+  {
+   "id": "botdeel-arcus-superciliaris",
+   "naam": "arcus superciliaris",
+   "type": "botonderdeel",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "inhoud": "Wenkbrauwbogen van het os frontale."
+   },
+   "bron": "H8 dia 15",
+   "synoniemen": [
+    "arcus superciliares"
+   ],
+   "nederlands": "wenkbrauwboog",
+   "etymologie": "cilia = wimpers (Lat.)"
+  },
+  {
+   "id": "botdeel-glabella",
+   "naam": "glabella",
+   "type": "botonderdeel",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "inhoud": "Gladde ruimte tussen de arcus superciliares op het os frontale."
+   },
+   "bron": "H8 dia 15",
+   "nederlands": "glabella (ruimte tussen de wenkbrauwen)",
+   "etymologie": "Lat. glaber = kaal, glad"
+  },
+  {
+   "id": "botdeel-margo-supraorbitalis",
+   "naam": "margo supraorbitalis",
+   "type": "botonderdeel",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "inhoud": "Bovenrand van de orbita (os frontale); mediaal ligt de incisura supraorbitalis."
+   },
+   "bron": "H8 dia 15",
+   "nederlands": "bovenrand van de oogkas"
+  },
+  {
+   "id": "botdeel-incisura-supraorbitalis",
+   "naam": "incisura supraorbitalis",
+   "type": "botonderdeel",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "inhoud": "Mediaal op de margo supraorbitalis."
+   },
+   "bron": "H8 dia 15",
+   "synoniemen": [
+    "foramen supraorbitale"
+   ],
+   "nederlands": "insnijding boven de oogkas",
+   "teControleren": true
+  },
+  {
+   "id": "botdeel-foramen-infraorbitale",
+   "naam": "foramen infraorbitale",
+   "type": "botonderdeel",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "inhoud": "Onder de orbita in de maxilla; hier komen de a., v. en n. infraorbitalis uit: gevoel van de wang."
+   },
+   "bron": "H8 dia 15",
+   "nederlands": "gat onder de oogkas"
+  },
+  {
+   "id": "botdeel-alveolaris-maxillae",
+   "naam": "processus alveolaris",
+   "type": "botonderdeel",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "inhoud": "Onderaan de maxilla met 8 tanden per kant (32 in totaal met de onderkaak)."
+   },
+   "bron": "H8 dia 15",
+   "synoniemen": [
+    "processus alveolaris maxillae"
+   ],
+   "nederlands": "tandkaskam",
+   "etymologie": "Lat. alveolus = putje (zoals de longalveolen)"
+  },
+  {
+   "id": "botdeel-protuberantia-mentalis",
+   "naam": "protuberantia mentalis",
+   "type": "botonderdeel",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "inhoud": "Kin van de mandibula, met tubercula mentalia."
+   },
+   "bron": "H8 dia 15",
+   "nederlands": "kin",
+   "etymologie": "Lat. mentum = kin, Fr. menton"
+  },
+  {
+   "id": "botdeel-tubercula-mentalia",
+   "naam": "tubercula mentalia",
+   "type": "botonderdeel",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "inhoud": "Knobbeltjes op de protuberantia mentalis."
+   },
+   "bron": "H8 dia 15",
+   "synoniemen": [
+    "tuberculum mentale"
+   ],
+   "nederlands": "kinknobbeltjes"
+  },
+  {
+   "id": "botdeel-foramen-mentale",
+   "naam": "foramen mentale",
+   "type": "botonderdeel",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "inhoud": "Opening op de mandibula waar de n. mentalis uitkomt voor het gevoel van de kin; einde van het canalis mandibulae.",
+    "klinisch": [
+     "Voorbeeld van een open examenvraag: 'dit is het foramen mentale; daar komt de zenuw uit die de kin bezenuwt'."
+    ]
+   },
+   "bron": "H8 dia 15",
+   "nederlands": "kingat"
+  },
+  {
+   "id": "botdeel-corpus-mandibulae",
+   "naam": "corpus mandibulae",
+   "type": "botonderdeel",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "inhoud": "Horizontaal deel van de mandibula."
+   },
+   "bron": "H8 dia 18",
+   "nederlands": "lichaam van de onderkaak"
+  },
+  {
+   "id": "botdeel-ramus-mandibulae",
+   "naam": "ramus mandibulae",
+   "type": "botonderdeel",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "inhoud": "Opstijgend deel; eindigt vooraan in de processus coronoideus en achteraan in de processus condylaris."
+   },
+   "bron": "H8 dia 18",
+   "nederlands": "opstijgende tak van de onderkaak"
+  },
+  {
+   "id": "botdeel-angulus-mandibulae",
+   "naam": "angulus mandibulae",
+   "type": "botonderdeel",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "inhoud": "Hoek tussen corpus en ramus; op de buitenkant ligt de tuberositas masseterica."
+   },
+   "bron": "H8 dia 18",
+   "nederlands": "kaakhoek"
+  },
+  {
+   "id": "botdeel-tuberositas-masseterica",
+   "naam": "tuberositas masseterica",
+   "type": "botonderdeel",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "inhoud": "Aanhechting van de m. masseter op de buitenkant van de angulus."
+   },
+   "bron": "H8 dia 18",
+   "nederlands": "kauwspierruwheid"
+  },
+  {
+   "id": "botdeel-obliqua-mandibulae",
+   "naam": "linea obliqua",
+   "type": "botonderdeel",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "inhoud": "Loopt van de ramus naar het corpus."
+   },
+   "bron": "H8 dia 18",
+   "synoniemen": [
+    "linea obliqua mandibulae"
+   ],
+   "nederlands": "schuine lijn"
+  },
+  {
+   "id": "botdeel-coronoideus-mandibulae",
+   "naam": "processus coronoideus",
+   "type": "botonderdeel",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "inhoud": "Einde van de ramus vooraan; aanhechting van de m. temporalis."
+   },
+   "bron": "H8 dia 18",
+   "synoniemen": [
+    "processus coronoideus mandibulae"
+   ],
+   "nederlands": "kraaiensnavelvormig uitsteeksel",
+   "etymologie": "Gr. korôné = kraai (naar de snavelvorm)"
+  },
+  {
+   "id": "botdeel-condylaris-mandibulae",
+   "naam": "processus condylaris",
+   "type": "botonderdeel",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "inhoud": "Einde van de ramus achteraan met het caput mandibulae (gewrichtskop) op een collum."
+   },
+   "bron": "H8 dia 18",
+   "synoniemen": [
+    "processus condylaris mandibulae"
+   ],
+   "nederlands": "gewrichtsuitsteeksel"
+  },
+  {
+   "id": "botdeel-caput-mandibulae",
+   "naam": "caput mandibulae",
+   "type": "botonderdeel",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "inhoud": "Gewrichtskop van de mandibula op het collum."
+   },
+   "bron": "H8 dia 18",
+   "nederlands": "kaakkop"
+  },
+  {
+   "id": "botdeel-collum-mandibulae",
+   "naam": "collum mandibulae",
+   "type": "botonderdeel",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "inhoud": "Zwakste punt van de mandibula.",
+    "klinisch": [
+     "Bij een klap op de kin breekt de mandibula hier."
+    ]
+   },
+   "bron": "H8 dia 18",
+   "nederlands": "kaakhals"
+  },
+  {
+   "id": "botdeel-incisura-mandibulae",
+   "naam": "incisura mandibulae",
+   "type": "botonderdeel",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "inhoud": "Tussen processus coronoideus en condylaris; hier loopt de zenuw van de masseter doorheen."
+   },
+   "bron": "H8 dia 18",
+   "nederlands": "insnijding van de onderkaak"
+  },
+  {
+   "id": "botdeel-foramen-mandibulae",
+   "naam": "foramen mandibulae",
+   "type": "botonderdeel",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "inhoud": "Aan de binnenkant van de ramus: ingang van het canalis mandibulae voor de n. alveolaris inferior (gevoel van de ondertanden)."
+   },
+   "bron": "H8 dia 18",
+   "nederlands": "kaakgat",
+   "verwar": [
+    "botdeel-lingula-mandibulae"
+   ]
+  },
+  {
+   "id": "botdeel-lingula-mandibulae",
+   "naam": "lingula mandibulae",
+   "type": "botonderdeel",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "inhoud": "Het 'tongetje' dat het foramen mandibulae deels overdekt.",
+    "klinisch": [
+     "De tandarts voelt de lingula in de mond en spuit daar de verdoving om aan de ondertanden te werken (n. alveolaris inferior; via de n. mentalis ook de kin)."
+    ]
+   },
+   "bron": "H8 dia 18",
+   "synoniemen": [
+    "spyx"
+   ],
+   "nederlands": "tongetje van de onderkaak",
+   "etymologie": "Lat. lingula = verkleinwoord van lingua",
+   "verwar": [
+    "botdeel-foramen-mandibulae"
+   ]
+  },
+  {
+   "id": "botdeel-tuberositas-pterygoidea",
+   "naam": "tuberositas pterygoidea",
+   "type": "botonderdeel",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "inhoud": "Aanhechting van de m. pterygoideus medialis aan de binnenkant van de mandibula."
+   },
+   "bron": "H8 dia 18",
+   "nederlands": "ruwheid voor de binnenste vleugelspier",
+   "etymologie": "Gr. pteryx = vleugel"
+  },
+  {
+   "id": "botdeel-linea-mylohyoidea",
+   "naam": "linea mylohyoidea",
+   "type": "botonderdeel",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "inhoud": "Aan de binnenkant van de mandibula; aanhechting van de m. mylohyoideus (mondbodem). Erboven de fovea sublingualis."
+   },
+   "bron": "H8 dia 18",
+   "nederlands": "mylohyoïdlijn",
+   "etymologie": "Gr. mylé = molen, kies",
+   "verwar": [
+    "botdeel-spina-mentalis"
+   ]
+  },
+  {
+   "id": "botdeel-fovea-sublingualis",
+   "naam": "fovea sublingualis",
+   "type": "botonderdeel",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "inhoud": "Ligt boven de linea mylohyoidea voor de glandula sublingualis."
+   },
+   "bron": "H8 dia 18",
+   "nederlands": "groeve voor de glandula sublingualis"
+  },
+  {
+   "id": "botdeel-spina-mentalis",
+   "naam": "spina mentalis",
+   "type": "botonderdeel",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "inhoud": "Vier knobbeltjes aan de binnenkant van de mandibula: de twee bovenste voor de m. genioglossus, de twee onderste voor de m. geniohyoideus."
+   },
+   "bron": "H8 dia 18",
+   "nederlands": "kinstekel",
+   "verwar": [
+    "botdeel-linea-mylohyoidea"
+   ]
+  },
+  {
+   "id": "botdeel-fossa-digastrica",
+   "naam": "fossa digastrica",
+   "type": "botonderdeel",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "inhoud": "Putje voor de venter anterior van de m. digastricus."
+   },
+   "bron": "H8 dia 18",
+   "synoniemen": [
+    "fossae digastricae"
+   ],
+   "nederlands": "putje voor de voorste buik van de digastricus",
+   "etymologie": "Lat. fossa = gracht"
+  },
+  {
+   "id": "botdeel-canalis-mandibulae",
+   "naam": "canalis mandibulae",
+   "type": "botonderdeel",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "inhoud": "Kanaal voor de n. alveolaris inferior; begint in het foramen mandibulae en eindigt bij het foramen mentale."
+   },
+   "bron": "H8 dia 18",
+   "nederlands": "kaakkanaal"
+  },
+  {
+   "id": "botdeel-sulcus-mylohyoideus",
+   "naam": "sulcus mylohyoideus",
+   "type": "botonderdeel",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "inhoud": "Groeve aan de binnenkant van de mandibula (figuur, legende dia 18)."
+   },
+   "bron": "H8 dia 18",
+   "nederlands": "mylohyoïdgroeve",
+   "teControleren": true
+  },
+  {
+   "id": "botdeel-apertura-piriformis",
+   "naam": "apertura piriformis",
+   "type": "botonderdeel",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "inhoud": "Benige voorste neusopening (figuur, legende dia 15)."
+   },
+   "bron": "H8 dia 15",
+   "nederlands": "peervormige neusopening",
+   "teControleren": true
+  },
+  {
+   "id": "botdeel-spina-nasalis-anterior",
+   "naam": "spina nasalis anterior",
+   "type": "botonderdeel",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "inhoud": "Benig uitsteeksel onder de apertura piriformis (figuur, legende dia 15)."
+   },
+   "bron": "H8 dia 15",
+   "nederlands": "voorste neusstekel",
+   "teControleren": true
+  },
+  {
+   "id": "botdeel-frontalis-maxillae",
+   "naam": "processus frontalis maxillae",
+   "type": "botonderdeel",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "inhoud": "Vormt samen met de ossa nasalia de benige neusrug; heet naar het bot waar het naartoe gaat (os frontale)."
+   },
+   "bron": "H8 dia 15",
+   "nederlands": "voorhoofdsuitsteeksel van de maxilla"
+  },
+  {
+   "id": "botdeel-zygomaticus-maxillae",
+   "naam": "processus zygomaticus maxillae",
+   "type": "botonderdeel",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "inhoud": "Uitsteeksel van de maxilla naar het zygoma."
+   },
+   "bron": "H8 dia 15",
+   "nederlands": "jukbeenuitsteeksel van de maxilla"
+  },
+  {
+   "id": "botdeel-zygomaticus-temporalis",
+   "naam": "processus zygomaticus ossis temporalis",
+   "type": "botonderdeel",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "inhoud": "Vormt met de processus temporalis van het zygoma de arcus zygomaticus."
+   },
+   "bron": "H8 dia 19",
+   "nederlands": "jukbeenuitsteeksel van het slaapbeen"
+  },
+  {
+   "id": "botdeel-temporalis-zygomatici",
+   "naam": "processus temporalis ossis zygomatici",
+   "type": "botonderdeel",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "inhoud": "Vormt met de processus zygomaticus van het os temporale de arcus zygomaticus."
+   },
+   "bron": "H8 dia 19",
+   "nederlands": "slaapbeenuitsteeksel van het jukbeen"
+  },
+  {
+   "id": "botdeel-arcus-zygomaticus",
+   "naam": "arcus zygomaticus",
+   "type": "botonderdeel",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "inhoud": "Gevormd door de processus zygomaticus van het os temporale en de processus temporalis van het zygoma; de m. temporalis loopt eronder door."
+   },
+   "bron": "H8 dia 19",
+   "nederlands": "jukboog"
+  },
+  {
+   "id": "botdeel-processus-mastoideus",
+   "naam": "processus mastoideus",
+   "type": "botonderdeel",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "inhoud": "Ligt achter de uitwendige gehoorgang; insertie van de m. sternocleidomastoideus."
+   },
+   "bron": "H8 dia 19",
+   "nederlands": "tepelvormig uitsteeksel",
+   "etymologie": "Gr. mastos = borst/tepel"
+  },
+  {
+   "id": "botdeel-incisura-mastoidea",
+   "naam": "incisura mastoidea",
+   "type": "botonderdeel",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "inhoud": "Oorsprong van de venter posterior van de m. digastricus; vlak ernaast komt de n. facialis uit de schedel."
+   },
+   "bron": "H8 dia 19",
+   "nederlands": "mastoïdinsnijding"
+  },
+  {
+   "id": "botdeel-ala-major",
+   "naam": "ala major ossis sphenoidalis",
+   "type": "botonderdeel",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "inhoud": "Ligt vóór de squama van het os temporale; vormt mee de fossa temporalis."
+   },
+   "bron": "H8 dia 19",
+   "synoniemen": [
+    "ala major"
+   ],
+   "nederlands": "grote vleugel van het wiggenbeen"
+  },
+  {
+   "id": "botdeel-fossa-temporalis",
+   "naam": "fossa temporalis",
+   "type": "botonderdeel",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "inhoud": "Mede gevormd door de ala major van het os sphenoidale."
+   },
+   "bron": "H8 dia 19",
+   "nederlands": "slaapgroeve"
+  },
+  {
+   "id": "botdeel-protuberantia-occipitalis-externa",
+   "naam": "protuberantia occipitalis externa",
+   "type": "botonderdeel",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "inhoud": "Voelbaar achteraan op het os occipitale."
+   },
+   "bron": "H8 dia 21",
+   "synoniemen": [
+    "inion"
+   ],
+   "nederlands": "uitwendige achterhoofdsknobbel"
+  },
+  {
+   "id": "botdeel-linea-nuchae-superior",
+   "naam": "linea nuchae superior",
+   "type": "botonderdeel",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "inhoud": "Lateraal van de protuberantia occipitalis externa; aanhechting van nekspieren. Hier hechten de m. trapezius en de m. sternocleidomastoideus aan."
+   },
+   "bron": "H8 dia 21",
+   "nederlands": "bovenste nekspierlijn",
+   "etymologie": "Lat. nucha = nek",
+   "verwar": [
+    "botdeel-linea-nuchae-inferior"
+   ]
+  },
+  {
+   "id": "botdeel-linea-nuchae-inferior",
+   "naam": "linea nuchae inferior",
+   "type": "botonderdeel",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "inhoud": "Onder de linea nuchae superior; aanhechting van de nekspieren."
+   },
+   "bron": "H8 dia 21",
+   "nederlands": "onderste nekspierlijn",
+   "etymologie": "Lat. nucha = nek",
+   "verwar": [
+    "botdeel-linea-nuchae-superior"
+   ]
+  },
+  {
+   "id": "botdeel-crista-occipitalis-externa",
+   "naam": "crista occipitalis externa",
+   "type": "botonderdeel",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "inhoud": "Loopt in het midden tussen de linea nuchae superior en inferior naar het foramen magnum."
+   },
+   "bron": "H8 dia 21",
+   "nederlands": "uitwendige achterhoofdskam"
+  },
+  {
+   "id": "botdeel-foramen-magnum",
+   "naam": "foramen magnum",
+   "type": "botonderdeel",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "inhoud": "'Grote gat': overgang van de medulla oblongata naar het ruggenmerg."
+   },
+   "bron": "H8 dia 21",
+   "nederlands": "groot achterhoofdsgat"
+  },
+  {
+   "id": "botdeel-condyli-occipitales",
+   "naam": "condyli occipitales",
+   "type": "botonderdeel",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "inhoud": "Liggen naast het foramen magnum; articuleren met C1."
+   },
+   "bron": "H8 dia 21",
+   "synoniemen": [
+    "condylus occipitalis"
+   ],
+   "nederlands": "gewrichtsknobbels van het achterhoofdsbeen"
+  },
+  {
+   "id": "botdeel-palatinus-maxillae",
+   "naam": "processus palatinus maxillae",
+   "type": "botonderdeel",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "inhoud": "Voorste deel van het harde verhemelte."
+   },
+   "bron": "H8 dia 21",
+   "nederlands": "gehemeltevlak van de maxilla"
+  },
+  {
+   "id": "botdeel-horizontalis-palatini",
+   "naam": "lamina horizontalis ossis palatini",
+   "type": "botonderdeel",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "inhoud": "Achterste deel van het harde verhemelte; verbonden met de processus palatinus in de sutura palatina mediana."
+   },
+   "bron": "H8 dia 21",
+   "nederlands": "horizontale plaat van het gehemeltebeen"
+  },
+  {
+   "id": "botdeel-foramen-incisivum",
+   "naam": "foramen incisivum",
+   "type": "botonderdeel",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "inhoud": "Ligt achter de snijtanden in het harde verhemelte."
+   },
+   "bron": "H8 dia 21",
+   "nederlands": "snijtandgat"
+  },
+  {
+   "id": "botdeel-foramen-palatinum-majus",
+   "naam": "foramen palatinum majus",
+   "type": "botonderdeel",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "inhoud": "Zenuwen voor het gevoel van het harde verhemelte."
+   },
+   "bron": "H8 dia 21",
+   "nederlands": "groot verhemeltegat",
+   "verwar": [
+    "botdeel-foramen-palatinum-minus"
+   ]
+  },
+  {
+   "id": "botdeel-foramen-palatinum-minus",
+   "naam": "foramen palatinum minus",
+   "type": "botonderdeel",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "inhoud": "Zenuwen voor het gevoel van het harde verhemelte."
+   },
+   "bron": "H8 dia 21",
+   "nederlands": "klein verhemeltegat",
+   "verwar": [
+    "botdeel-foramen-palatinum-majus"
+   ]
+  },
+  {
+   "id": "botdeel-tuber-maxillae",
+   "naam": "tuber maxillae",
+   "type": "botonderdeel",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "inhoud": "Ligt achter de laatste molaar."
+   },
+   "bron": "H8 dia 21",
+   "nederlands": "bovenkaaksknobbel"
+  },
+  {
+   "id": "botdeel-choanae",
+   "naam": "choanae",
+   "type": "botonderdeel",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "inhoud": "Achterste openingen van de neusholte (nares vooraan, choanae achteraan)."
+   },
+   "bron": "H8 dia 21",
+   "synoniemen": [
+    "choana"
+   ],
+   "nederlands": "achterste neusopeningen",
+   "teControleren": true
+  },
+  {
+   "id": "botdeel-lamina-cribrosa",
+   "naam": "lamina cribrosa",
+   "type": "botonderdeel",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "inhoud": "Plaat van het os ethmoidale waar de reukzenuwtjes (n. olfactorius, I) doorheen gaan."
+   },
+   "bron": "H8 dia 21",
+   "nederlands": "zeefplaat",
+   "etymologie": "Lat. cribrum = zeef"
+  },
+  {
+   "id": "botdeel-processus-pterygoideus",
+   "naam": "processus pterygoideus",
+   "type": "botonderdeel",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "inhoud": "Twee 'pootjes' van het os sphenoidale naar beneden met een lamina medialis en lateralis; hieraan hangen de pterygoïdspieren."
+   },
+   "bron": "H8 dia 23",
+   "synoniemen": [
+    "processus pterygoidei"
+   ],
+   "nederlands": "vleugeluitsteeksel",
+   "etymologie": "Gr. pteryx = vleugel"
+  },
+  {
+   "id": "botdeel-lamina-medialis-pterygoidei",
+   "naam": "lamina medialis processus pterygoidei",
+   "type": "botonderdeel",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "inhoud": "Mediale plaat van de processus pterygoideus (os sphenoidale)."
+   },
+   "bron": "H8 dia 23",
+   "nederlands": "mediale plaat",
+   "verwar": [
+    "botdeel-lamina-lateralis-pterygoidei"
+   ]
+  },
+  {
+   "id": "botdeel-lamina-lateralis-pterygoidei",
+   "naam": "lamina lateralis processus pterygoidei",
+   "type": "botonderdeel",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "inhoud": "Laterale plaat van de processus pterygoideus (os sphenoidale)."
+   },
+   "bron": "H8 dia 23",
+   "nederlands": "laterale plaat",
+   "verwar": [
+    "botdeel-lamina-medialis-pterygoidei"
+   ]
+  },
+  {
+   "id": "botdeel-foramen-jugulare",
+   "naam": "foramen jugulare",
+   "type": "botonderdeel",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "inhoud": "Doorgang voor de v. jugularis interna en de hersenzenuwen IX (glossopharyngeus), X (vagus) en XI (accessorius)."
+   },
+   "bron": "H8 dia 23",
+   "nederlands": "halsaderopening"
+  },
+  {
+   "id": "botdeel-canalis-caroticus",
+   "naam": "canalis caroticus",
+   "type": "botonderdeel",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "inhoud": "Hier gaat de a. carotis interna de schedel in."
+   },
+   "bron": "H8 dia 23",
+   "nederlands": "halsslagaderkanaal"
+  },
+  {
+   "id": "botdeel-foramen-lacerum",
+   "naam": "foramen lacerum",
+   "type": "botonderdeel",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "inhoud": "Aan de top van het rotsbeen; er gaat (bij de levende mens) niets wezenlijks door."
+   },
+   "bron": "H8 dia 23",
+   "nederlands": "gescheurd gat"
+  },
+  {
+   "id": "botdeel-foramen-spinosum",
+   "naam": "foramen spinosum",
+   "type": "botonderdeel",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "inhoud": "Doorgang voor de a. meningea media."
+   },
+   "bron": "H8 dia 23",
+   "nederlands": "stekelgat",
+   "verwar": [
+    "botdeel-foramen-ovale"
+   ]
+  },
+  {
+   "id": "botdeel-foramen-ovale",
+   "naam": "foramen ovale",
+   "type": "botonderdeel",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "inhoud": "Doorgang voor de n. mandibularis (V3), met o.a. de motorische takken voor de kauwspieren."
+   },
+   "bron": "H8 dia 23",
+   "nederlands": "eironde opening",
+   "verwar": [
+    "botdeel-foramen-spinosum"
+   ]
+  },
+  {
+   "id": "botdeel-processus-styloideus",
+   "naam": "processus styloideus",
+   "type": "botonderdeel",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "inhoud": "Penvormig uitsteeksel van het os temporale; aanhechting van spieren en van het lig. stylomandibulare."
+   },
+   "bron": "H8 dia 23",
+   "nederlands": "griffelvormig uitsteeksel",
+   "etymologie": "Gr. stylos = pen, stift"
+  },
+  {
+   "id": "botdeel-meatus-acusticus-externus",
+   "naam": "meatus acusticus externus",
+   "type": "botonderdeel",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "inhoud": "Grens tussen cranium cerebrale en viscerale loopt van het orbitadak naar de meatus acusticus externus."
+   },
+   "bron": "H8 dia 15",
+   "synoniemen": [
+    "porus acusticus externus"
+   ],
+   "nederlands": "uitwendige gehoorgang"
+  },
+  {
+   "id": "botdeel-meatus-acusticus-internus",
+   "naam": "meatus acusticus internus",
+   "type": "botonderdeel",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "inhoud": "In het os temporale (rotsbeen); doorgang voor de 8e hersenzenuw (n. vestibulocochlearis)."
+   },
+   "bron": "H8 dia 12",
+   "nederlands": "inwendige gehoorgang"
+  },
+  {
+   "id": "botdeel-canalis-opticus",
+   "naam": "canalis opticus",
+   "type": "botonderdeel",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "inhoud": "Doorgang van de n. opticus naar de orbita (punt van de kegelvormige orbita)."
+   },
+   "bron": "H8 dia 12",
+   "nederlands": "oogzenuwkanaal"
+  },
+  {
+   "id": "botdeel-tuberculum-articulare",
+   "naam": "tuberculum articulare",
+   "type": "botonderdeel",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "inhoud": "Knobbel van het os temporale voor de fossa mandibularis; de kop en discus schuiven bij protrusie tot tegen het tuberculum."
+   },
+   "bron": "H8 dia 28",
+   "nederlands": "gewrichtsknobbel"
+  },
+  {
+   "id": "botdeel-fossa-mandibularis",
+   "naam": "fossa mandibularis",
+   "type": "botonderdeel",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "inhoud": "Gewrichtsholte (fossa articularis) van het os temporale voor het caput mandibulae."
+   },
+   "bron": "H8 dia 28",
+   "synoniemen": [
+    "fossa articularis"
+   ],
+   "nederlands": "kaakgewrichtskom"
+  },
+  {
+   "id": "botdeel-lamina-externa",
+   "naam": "lamina externa",
+   "type": "botonderdeel",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "inhoud": "Compacte cortex aan de buitenkant van de platte schedeldakbeenderen."
+   },
+   "bron": "H8 dia 5",
+   "nederlands": "buitenste compacte laag"
+  },
+  {
+   "id": "botdeel-diploe",
+   "naam": "diploë",
+   "type": "botonderdeel",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "inhoud": "Spongieuze laag tussen lamina externa en interna; met beenmerg en bloedaanmaak."
+   },
+   "bron": "H8 dia 5",
+   "synoniemen": [
+    "diploe"
+   ],
+   "nederlands": "spongieuze laag van het schedeldak",
+   "etymologie": "Gr. diploé = dubbel"
+  },
+  {
+   "id": "botdeel-lamina-interna",
+   "naam": "lamina interna",
+   "type": "botonderdeel",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "inhoud": "Cortex aan de binnenkant van de schedeldakbeenderen."
+   },
+   "bron": "H8 dia 5",
+   "nederlands": "binnenste compacte laag"
+  },
+  {
+   "id": "botdeel-tuberculum-scaleni-anterioris",
+   "naam": "tuberculum m. scaleni anterioris",
+   "type": "botonderdeel",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "inhoud": "Knobbeltje op rib 1 waaraan de m. scalenus anterior insereert."
+   },
+   "bron": "H8 dia 47",
+   "synoniemen": [
+    "tuberculum musculi scaleni anterioris"
+   ],
+   "nederlands": "scalenusknobbeltje op rib 1"
+  },
+  {
+   "id": "botdeel-tuberculum-caroticum",
+   "naam": "tuberculum caroticum",
+   "type": "botonderdeel",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "inhoud": "Knobbeltje op C6; insertie van de onderste schuine bundel van de m. longus colli."
+   },
+   "bron": "H8 dia 57",
+   "synoniemen": [
+    "tuberculum caroticum van C6"
+   ],
+   "nederlands": "halsslagaderknobbeltje van C6"
+  },
+  {
+   "id": "botdeel-pars-basilaris",
+   "naam": "pars basilaris ossis occipitalis",
+   "type": "botonderdeel",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "inhoud": "Insertie van m. longus capitis en m. rectus capitis anterior."
+   },
+   "bron": "H8 dia 57",
+   "synoniemen": [
+    "pars basilaris"
+   ],
+   "nederlands": "basisdeel van het achterhoofdsbeen"
+  },
+  {
+   "id": "botdeel-jugularis-occipitalis",
+   "naam": "processus jugularis ossis occipitalis",
+   "type": "botonderdeel",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "inhoud": "Insertie van de m. rectus capitis lateralis."
+   },
+   "bron": "H8 dia 57",
+   "synoniemen": [
+    "processus jugularis"
+   ],
+   "nederlands": "drukgatuitsteeksel van het achterhoofdsbeen"
+  },
+  {
+   "id": "sutura-coronalis",
+   "naam": "sutura coronalis",
+   "type": "botonderdeel",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "inhoud": "Verbindt het os frontale met de ossa parietalia."
+   },
+   "bron": "H8 dia 15",
+   "nederlands": "kroonnaad",
+   "etymologie": "corona = kroon (Lat.)",
+   "ezelsbruggetje": "Coronaal komt van corona = kroon: de naad loopt waar een koning zijn kroon draagt (les).",
+   "verwar": [
+    "sutura-sagittalis",
+    "sutura-lambdoidea"
+   ]
+  },
+  {
+   "id": "sutura-sagittalis",
+   "naam": "sutura sagittalis",
+   "type": "botonderdeel",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "inhoud": "Verbindt beide pariëtale beenderen."
+   },
+   "bron": "H8 dia 15",
+   "nederlands": "pijlnaad",
+   "etymologie": "sagitta = pijl (Lat.)",
+   "ezelsbruggetje": "Sagittaal komt van sagitta = pijl: denk aan Willem Tell die een pijl door de appel op het hoofd van zijn zoon schiet, van voor naar achter (les).",
+   "verwar": [
+    "sutura-coronalis",
+    "sutura-lambdoidea"
+   ]
+  },
+  {
+   "id": "sutura-lambdoidea",
+   "naam": "sutura lambdoidea",
+   "type": "botonderdeel",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "inhoud": "Verbindt het os occipitale met de pariëtale beenderen."
+   },
+   "bron": "H8 dia 19",
+   "nederlands": "lambdanaad",
+   "ezelsbruggetje": "De sutura lambdoidea lijkt achteraan op de Griekse letter lambda (Λ) (les).",
+   "verwar": [
+    "sutura-coronalis",
+    "sutura-sagittalis"
+   ]
+  },
+  {
+   "id": "sutura-squamosa",
+   "naam": "sutura squamosa",
+   "type": "botonderdeel",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "inhoud": "Verbindt de squama (schub) van het os temporale met het os parietale."
+   },
+   "bron": "H8 dia 15",
+   "nederlands": "schubnaad"
+  },
+  {
+   "id": "sutura-occipitomastoidea",
+   "naam": "sutura occipitomastoidea",
+   "type": "botonderdeel",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "inhoud": "Verbindt het os occipitale met het mastoid."
+   },
+   "bron": "H8 dia 19",
+   "nederlands": "occipitomastoïdnaad",
+   "ezelsbruggetje": "De meeste andere suturen heten naar de twee botten die ze verbinden (occipitomastoidea, temporozygomatica, parietomastoidea…) (les)."
+  },
+  {
+   "id": "sutura-palatina-mediana",
+   "naam": "sutura palatina mediana",
+   "type": "botonderdeel",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "inhoud": "Verbindt de processus palatinus van de maxilla met de lamina horizontalis van het os palatinum; vergroeit die niet, dan heb je een lip-kaak-verhemeltespleet."
+   },
+   "bron": "H8 dia 21",
+   "synoniemen": [
+    "sutura palatina"
+   ],
+   "nederlands": "mediane verhemeltenaad"
+  },
+  {
+   "id": "sutura-parietomastoidea",
+   "naam": "sutura parietomastoidea",
+   "type": "botonderdeel",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "inhoud": "Verbindt het os parietale met het mastoid."
+   },
+   "bron": "H8 dia 19",
+   "nederlands": "pariëtomastoïdnaad",
+   "ezelsbruggetje": "Naam = de twee botten die ze verbindt.",
+   "teControleren": true
+  },
+  {
+   "id": "sutura-temporozygomatica",
+   "naam": "sutura temporozygomatica",
+   "type": "botonderdeel",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "inhoud": "Verbindt het os temporale met het zygoma."
+   },
+   "bron": "H8 dia 19",
+   "nederlands": "temporozygomatische naad",
+   "ezelsbruggetje": "Naam = de twee botten die ze verbindt.",
+   "teControleren": true
+  },
+  {
+   "id": "gewricht-articulatio-temporomandibularis",
+   "naam": "articulatio temporomandibularis",
+   "type": "gewricht",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "functie": [
+     "Scharnierbeweging: openen en sluiten (elevatie en depressie)",
+     "Translatie: kop en discus schuiven naar voren tot tegen het tuberculum articulare (protrusie/protractie) en terug (retractie), en zijwaarts: malen zoals een molensteen"
+    ],
+    "inhoud": "Synoviaal gewricht tussen het caput mandibulae en de fossa mandibularis van het os temporale, met daarvoor het tuberculum articulare. Binnenin ligt een discus articularis (schokdemper, 'zoals de meniscus in de knie') die de holte in twee verdeelt. Het kapsel is zwak en wordt lateraal versterkt door het lig. laterale.",
+    "klinisch": [
+     "Naast het kaakgewricht zijn er in de schedel alleen nog de gewrichtjes tussen de gehoorbeentjes echte gewrichten."
+    ]
+   },
+   "bron": "H8 dia 28",
+   "synoniemen": [
+    "kaakgewricht",
+    "TMG"
+   ],
+   "nederlands": "kaakgewricht"
+  },
+  {
+   "id": "begrip-discus-articularis-tmg",
+   "naam": "discus articularis",
+   "type": "begrip",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "inhoud": "Schokdemper in het kaakgewricht die de gewrichtsholte in twee verdeelt (zoals de meniscus in de knie)."
+   },
+   "bron": "H8 dia 28",
+   "nederlands": "gewrichtsschijf"
+  },
+  {
+   "id": "lig-laterale-tmg",
+   "naam": "lig. laterale",
+   "type": "ligament",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "inhoud": "Versterkt het zwakke gewrichtskapsel van het kaakgewricht lateraal."
+   },
+   "bron": "H8 dia 28",
+   "nederlands": "zijband van het kaakgewricht"
+  },
+  {
+   "id": "lig-stylomandibulare",
+   "naam": "lig. stylomandibulare",
+   "type": "ligament",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "inhoud": "Loopt van de processus styloideus naar de mandibula; geleidt de mandibula bij openen en sluiten."
+   },
+   "bron": "H8 dia 28",
+   "nederlands": "griffel-onderkaakband",
+   "verwar": [
+    "lig-sphenomandibulare"
+   ]
+  },
+  {
+   "id": "lig-sphenomandibulare",
+   "naam": "lig. sphenomandibulare",
+   "type": "ligament",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "inhoud": "Geleidt de mandibula bij openen en sluiten."
+   },
+   "bron": "H8 dia 28",
+   "nederlands": "wiggenbeen-onderkaakband",
+   "verwar": [
+    "lig-stylomandibulare"
+   ]
+  },
+  {
+   "id": "lig-thyrohyoideum",
+   "naam": "lig. thyrohyoideum",
+   "type": "ligament",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "inhoud": "Verbinding tussen het os hyoideum en de larynx (het schildkraakbeen)."
+   },
+   "bron": "H8 dia 34",
+   "nederlands": "schildklier-tongbeenband",
+   "teControleren": true
+  },
+  {
+   "id": "lig-cricothyroideum",
+   "naam": "lig. cricothyroideum",
+   "type": "ligament",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "inhoud": "Net onder de adamsappel, oppervlakkig gelegen luchtweg.",
+    "klinisch": [
+     "Bij acute verstikking (bv. tongzwelling bij anafylaxie) maak je een snede in het lig. cricothyroideum (coniotomie) of in de trachea (tracheotomie)."
+    ]
+   },
+   "bron": "H8 dia 46",
+   "nederlands": "ringschildkraakbeenband",
+   "letOp": [
+    "Net onder de adamsappel liggen de luchtwegen oppervlakkig: bij acute verstikking (bv. tongzwelling bij anafylaxie) doe je een coniotomie (snede in het lig. cricothyroideum) of een tracheotomie (snede in de trachea)."
+   ]
+  },
+  {
+   "id": "lig-transversum-scapulae",
+   "naam": "lig. transversum scapulae",
+   "type": "ligament",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "inhoud": "Oorsprong van de venter inferior van de m. omohyoideus."
+   },
+   "bron": "H8 dia 46",
+   "nederlands": "dwarse schouderbladband",
+   "teControleren": true
+  },
+  {
+   "id": "begrip-thyroidea",
+   "naam": "cartilago thyroidea",
+   "type": "begrip",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "inhoud": "Schildkraakbeen van de larynx; de adamsappel."
+   },
+   "bron": "H8 dia 46",
+   "synoniemen": [
+    "schildkraakbeen"
+   ],
+   "nederlands": "schildkraakbeen",
+   "etymologie": "Gr. thyreos = schild"
+  },
+  {
+   "id": "begrip-cricoidea",
+   "naam": "cartilago cricoidea",
+   "type": "begrip",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "inhoud": "Ringkraakbeen van de larynx (figuur dia 47)."
+   },
+   "bron": "H8 dia 46",
+   "synoniemen": [
+    "ringkraakbeen"
+   ],
+   "nederlands": "ringkraakbeen",
+   "teControleren": true
+  },
+  {
+   "id": "nerv-i-olfactorius",
+   "naam": "n. olfactorius",
+   "type": "zenuw",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "functie": [
+     "Reuk"
+    ],
+    "verloop": "Door de lamina cribrosa"
+   },
+   "bron": "H8 dia 24",
+   "synoniemen": [
+    "nervus I",
+    "hersenzenuw I",
+    "N I"
+   ],
+   "nederlands": "reukzenuw (I)",
+   "ezelsbruggetje": "'Op Ons Oude TuinTerras At Frans Verse Groenten Van Albert Heijn' (dia)."
+  },
+  {
+   "id": "nerv-ii-opticus",
+   "naam": "n. opticus",
+   "type": "zenuw",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "functie": [
+     "Zicht"
+    ],
+    "verloop": "Door het canalis opticus"
+   },
+   "bron": "H8 dia 24",
+   "synoniemen": [
+    "nervus II",
+    "hersenzenuw II"
+   ],
+   "nederlands": "oogzenuw (II)",
+   "ezelsbruggetje": "'Op Ons Oude TuinTerras At Frans Verse Groenten Van Albert Heijn' (dia)."
+  },
+  {
+   "id": "nerv-iii-oculomotorius",
+   "naam": "n. oculomotorius",
+   "type": "zenuw",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "functie": [
+     "Oogbewegingen"
+    ]
+   },
+   "bron": "H8 dia 24",
+   "synoniemen": [
+    "nervus III",
+    "hersenzenuw III"
+   ],
+   "nederlands": "oogbewegingszenuw (III)",
+   "ezelsbruggetje": "'Op Ons Oude TuinTerras At Frans Verse Groenten Van Albert Heijn' (dia)."
+  },
+  {
+   "id": "nerv-iv-trochlearis",
+   "naam": "n. trochlearis",
+   "type": "zenuw",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "functie": [
+     "Oogbewegingen"
+    ]
+   },
+   "bron": "H8 dia 24",
+   "synoniemen": [
+    "nervus IV",
+    "hersenzenuw IV"
+   ],
+   "nederlands": "rolzenuw (IV)",
+   "ezelsbruggetje": "'Op Ons Oude TuinTerras At Frans Verse Groenten Van Albert Heijn' (dia)."
+  },
+  {
+   "id": "nerv-v-trigeminus",
+   "naam": "n. trigeminus",
+   "type": "zenuw",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "functie": [
+     "Gevoel van gelaat",
+     "Motorisch voor de kauwspieren"
+    ],
+    "verloop": "Drie takken: V1 n. ophthalmicus, V2 n. maxillaris, V3 n. mandibularis. Het gelaat en het voorhoofd worden niet door cervicale zenuwen bezenuwd maar door de n. trigeminus."
+   },
+   "bron": "H8 dia 65",
+   "synoniemen": [
+    "nervus V",
+    "hersenzenuw V",
+    "n. V"
+   ],
+   "nederlands": "drielingzenuw (V)",
+   "etymologie": "Lat. trigeminus = drieling",
+   "ezelsbruggetje": "'Op Ons Oude TuinTerras At Frans Verse Groenten Van Albert Heijn' (dia)."
+  },
+  {
+   "id": "nerv-vi-abducens",
+   "naam": "n. abducens",
+   "type": "zenuw",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "functie": [
+     "Oogbewegingen"
+    ]
+   },
+   "bron": "H8 dia 24",
+   "synoniemen": [
+    "nervus VI",
+    "hersenzenuw VI"
+   ],
+   "nederlands": "afvoerende oogzenuw (VI)",
+   "ezelsbruggetje": "'Op Ons Oude TuinTerras At Frans Verse Groenten Van Albert Heijn' (dia)."
+  },
+  {
+   "id": "nerv-vii-facialis",
+   "naam": "n. facialis",
+   "type": "zenuw",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "functie": [
+     "Alle mimische spieren (ook het platysma)"
+    ],
+    "verloop": "Komt naast de processus styloideus en de incisura mastoidea uit de schedel (foramen stylomastoideum), loopt door de glandula parotis en vertakt zich daar."
+   },
+   "bron": "H8 dia 24",
+   "synoniemen": [
+    "nervus VII",
+    "hersenzenuw VII",
+    "n. VII"
+   ],
+   "nederlands": "aangezichtszenuw (VII)",
+   "ezelsbruggetje": "De facialis komt naast de processus styloideus en de incisura mastoidea uit de schedel en geeft daar takjes af aan de stylohyoideus en de achterste buik van de digastricus. De voorste buik ligt naast de mylohyoideus en krijgt dezelfde zenuw: V3 (les)."
+  },
+  {
+   "id": "nerv-viii-vestibulocochlearis",
+   "naam": "n. vestibulocochlearis",
+   "type": "zenuw",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "functie": [
+     "Gehoor en evenwicht"
+    ],
+    "verloop": "Door de meatus acusticus internus"
+   },
+   "bron": "H8 dia 24",
+   "synoniemen": [
+    "nervus VIII",
+    "hersenzenuw VIII"
+   ],
+   "nederlands": "gehoor- en evenwichtszenuw (VIII)",
+   "ezelsbruggetje": "'Op Ons Oude TuinTerras At Frans Verse Groenten Van Albert Heijn' (dia)."
+  },
+  {
+   "id": "nerv-ix-glossopharyngeus",
+   "naam": "n. glossopharyngeus",
+   "type": "zenuw",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "functie": [
+     "o.a. zacht verhemelte"
+    ],
+    "verloop": "Door het foramen jugulare"
+   },
+   "bron": "H8 dia 24",
+   "synoniemen": [
+    "nervus IX",
+    "hersenzenuw IX"
+   ],
+   "nederlands": "tong-keelzenuw (IX)",
+   "ezelsbruggetje": "'Op Ons Oude TuinTerras At Frans Verse Groenten Van Albert Heijn' (dia)."
+  },
+  {
+   "id": "nerv-x-vagus",
+   "naam": "n. vagus",
+   "type": "zenuw",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "functie": [
+     "o.a. de stembanden"
+    ],
+    "verloop": "Door het foramen jugulare"
+   },
+   "bron": "H8 dia 24",
+   "synoniemen": [
+    "nervus X",
+    "hersenzenuw X"
+   ],
+   "nederlands": "zwervende zenuw (X)",
+   "ezelsbruggetje": "'Op Ons Oude TuinTerras At Frans Verse Groenten Van Albert Heijn' (dia)."
+  },
+  {
+   "id": "nerv-xi-accessorius",
+   "naam": "n. accessorius",
+   "type": "zenuw",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "functie": [
+     "Bezenuwt de m. sternocleidomastoideus en de m. trapezius"
+    ],
+    "verloop": "Door het foramen jugulare; loopt door de m. sternocleidomastoideus naar de m. trapezius in de achterste halsdriehoek. De ramus trapezius (C3–C4) van de plexus cervicalis voegt zich erbij (spinale input).",
+    "klinisch": [
+     "Kan bij een halsklieruitruiming beschadigd raken: de trapezius atrofieert, hangende schouder, de patiënt krijgt zijn arm niet meer omhoog."
+    ]
+   },
+   "bron": "H8 dia 24",
+   "synoniemen": [
+    "nervus XI",
+    "hersenzenuw XI",
+    "n. XI"
+   ],
+   "nederlands": "bijzenuw (XI)",
+   "letOp": [
+    "De prof zei dat de accessorius de trapezius en sternocleidomastoideus bezenuwt en daardoor 'nodig is om de arm op te heffen'. Bedoeld is: de trapezius roteert de scapula naar boven, zodat de arm boven 90° kan."
+   ],
+   "ezelsbruggetje": "'Op Ons Oude TuinTerras At Frans Verse Groenten Van Albert Heijn' (dia)."
+  },
+  {
+   "id": "nerv-xii-hypoglossus",
+   "naam": "n. hypoglossus",
+   "type": "zenuw",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "functie": [
+     "Tongbewegingen (motorische zenuw van de tong)"
+    ],
+    "verloop": "Door het canalis hypoglossi. C1-vezels lopen een stuk met de n. hypoglossus mee (radix superior van de ansa cervicalis; takjes voor m. geniohyoideus en m. thyrohyoideus)."
+   },
+   "bron": "H8 dia 24",
+   "synoniemen": [
+    "nervus XII",
+    "hersenzenuw XII",
+    "n. XII"
+   ],
+   "nederlands": "tongzenuw (XII)",
+   "ezelsbruggetje": "'Op Ons Oude TuinTerras At Frans Verse Groenten Van Albert Heijn' (dia)."
+  },
+  {
+   "id": "nerv-v1-ophthalmicus",
+   "naam": "n. ophthalmicus",
+   "type": "zenuw",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "functie": [
+     "Gevoel van het voorhoofd (via de nn. supraorbitalis en supratrochlearis)"
+    ]
+   },
+   "bron": "H8 dia 65",
+   "synoniemen": [
+    "V1",
+    "n. trigeminus V1"
+   ],
+   "nederlands": "oogtak van de trigeminus (V1)"
+  },
+  {
+   "id": "nerv-v2-maxillaris",
+   "naam": "n. maxillaris",
+   "type": "zenuw",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "functie": [
+     "Gevoel van het middengelaat, o.a. de n. infraorbitalis door het foramen infraorbitale"
+    ]
+   },
+   "bron": "H8 dia 65",
+   "synoniemen": [
+    "V2",
+    "n. trigeminus V2"
+   ],
+   "nederlands": "bovenkaaktak van de trigeminus (V2)"
+  },
+  {
+   "id": "nerv-v3-mandibularis",
+   "naam": "n. mandibularis",
+   "type": "zenuw",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "functie": [
+     "Gevoel van onderkaak, kin en slaap (via de n. alveolaris inferior, de n. mentalis en de n. auriculotemporalis)",
+     "Motorisch voor de kauwspieren en de m. mylohyoideus",
+     "Geeft later de n. lingualis"
+    ],
+    "verloop": "Gaat door het foramen ovale."
+   },
+   "bron": "H8 dia 65",
+   "synoniemen": [
+    "V3",
+    "n. trigeminus V3"
+   ],
+   "nederlands": "onderkaaktak van de trigeminus (V3)"
+  },
+  {
+   "id": "nerv-alveolaris-inferior",
+   "naam": "n. alveolaris inferior",
+   "type": "zenuw",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "functie": [
+     "Gevoel van de ondertanden"
+    ],
+    "verloop": "Door het foramen mandibulae in het canalis mandibulae; eindigt als n. mentalis door het foramen mentale.",
+    "klinisch": [
+     "De tandarts verdooft hem aan de lingula mandibulae."
+    ]
+   },
+   "bron": "H8 dia 18",
+   "nederlands": "onderste tandzenuw"
+  },
+  {
+   "id": "nerv-mentalis",
+   "naam": "n. mentalis",
+   "type": "zenuw",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "functie": [
+     "Gevoel van de kin"
+    ],
+    "verloop": "Komt uit het foramen mentale (einde van de n. alveolaris inferior)."
+   },
+   "bron": "H8 dia 15",
+   "nederlands": "kinzenuw"
+  },
+  {
+   "id": "nerv-infraorbitalis",
+   "naam": "n. infraorbitalis",
+   "type": "zenuw",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "functie": [
+     "Gevoel van de wang"
+    ],
+    "verloop": "Door het foramen infraorbitale (tak van V2)."
+   },
+   "bron": "H8 dia 15",
+   "nederlands": "zenuw onder de oogkas"
+  },
+  {
+   "id": "nerv-supraorbitalis",
+   "naam": "n. supraorbitalis",
+   "type": "zenuw",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "functie": [
+     "Gevoel van het voorhoofd"
+    ],
+    "verloop": "Tak van V1 (n. ophthalmicus)."
+   },
+   "bron": "H8 dia 65",
+   "nederlands": "zenuw boven de oogkas"
+  },
+  {
+   "id": "nerv-supratrochlearis",
+   "naam": "n. supratrochlearis",
+   "type": "zenuw",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "functie": [
+     "Gevoel van het voorhoofd"
+    ],
+    "verloop": "Tak van V1 (n. ophthalmicus)."
+   },
+   "bron": "H8 dia 65",
+   "nederlands": "zenuw boven de katrol"
+  },
+  {
+   "id": "nerv-auriculotemporalis",
+   "naam": "n. auriculotemporalis",
+   "type": "zenuw",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "functie": [
+     "Gevoel van de slaap"
+    ],
+    "verloop": "Tak van V3 (n. mandibularis)."
+   },
+   "bron": "H8 dia 65",
+   "nederlands": "oor-slaapzenuw"
+  },
+  {
+   "id": "nerv-lingualis",
+   "naam": "n. lingualis",
+   "type": "zenuw",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "verloop": "Komt 'later' uit V3 (n. mandibularis)."
+   },
+   "bron": "H8 dia 65",
+   "nederlands": "tongzenuw (gevoel)",
+   "teControleren": true
+  },
+  {
+   "id": "nerv-mylohyoideus",
+   "naam": "n. mylohyoideus",
+   "type": "zenuw",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "verloop": "Tak van V3; bezenuwt de m. mylohyoideus."
+   },
+   "bron": "H8 dia 71",
+   "nederlands": "zenuw voor de mondbodemspier"
+  },
+  {
+   "id": "nerv-phrenicus",
+   "naam": "n. phrenicus",
+   "type": "zenuw",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "functie": [
+     "Motorische zenuw van het diafragma"
+    ],
+    "verloop": "Draait rond de laterale rand van de m. scalenus anterior, daalt op diens voorvlakte af naar het diafragma.",
+    "segmenten": "C3–C5",
+    "klinisch": [
+     "Bilaterale beschadiging is een groot probleem voor de ademhaling: het diafragma valt uit, de patiënt moet met de hulpademhalingsspieren ademen (scaleni, SCM, pectoralis minor, serratus anterior) en moet beademd worden.",
+     "'Waar komt hij vandaan en wat doet hij' is een typische examenvraag."
+    ]
+   },
+   "bron": "H8 dia 57",
+   "synoniemen": [
+    "nervus phrenicus"
+   ],
+   "nederlands": "middenrifzenuw"
+  },
+  {
+   "id": "nerv-occipitalis-minor",
+   "naam": "n. occipitalis minor",
+   "type": "zenuw",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "functie": [
+     "Huid en scalp achter het oor (sensorisch)"
+    ],
+    "verloop": "Plexus cervicalis; komt rond de achterrand van de m. sternocleidomastoideus te voorschijn.",
+    "segmenten": "C2"
+   },
+   "bron": "H8 dia 62",
+   "nederlands": "kleine achterhoofdszenuw",
+   "verwar": [
+    "nerv-occipitalis-major"
+   ]
+  },
+  {
+   "id": "nerv-auricularis-magnus",
+   "naam": "n. auricularis magnus",
+   "type": "zenuw",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "functie": [
+     "Huid van de oorschelp, over de parotis en het mastoid (sensorisch)"
+    ],
+    "verloop": "Plexus cervicalis; rond de achterrand van de m. sternocleidomastoideus.",
+    "segmenten": "C2–C3",
+    "klinisch": [
+     "De halschirurg ziet hem bij elke halsincisie; bij een parotisoperatie wordt hij soms doorgenomen, met een doof oor als gevolg dat na ongeveer een jaar herstelt."
+    ]
+   },
+   "bron": "H8 dia 62",
+   "nederlands": "grote oorzenuw"
+  },
+  {
+   "id": "nerv-transversus-colli",
+   "naam": "n. transversus colli",
+   "type": "zenuw",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "functie": [
+     "Huid van de voorste hals (sensorisch)"
+    ],
+    "verloop": "Plexus cervicalis; loopt dwars naar voren rond de achterrand van de m. sternocleidomastoideus.",
+    "segmenten": "C2–C3"
+   },
+   "bron": "H8 dia 62",
+   "nederlands": "dwarse halszenuw",
+   "letOp": [
+    "Op een dia bij de dermatomen staat de n. transversus colli bij C4 en de prof zei dat ook even; volgens de plexusdia en de cursustekst is het C2–C3."
+   ]
+  },
+  {
+   "id": "nerv-supraclaviculares",
+   "naam": "nn. supraclaviculares",
+   "type": "zenuw",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "functie": [
+     "Huid boven de clavicula tot de tweede rib (sensorisch)"
+    ],
+    "verloop": "Plexus cervicalis; rond de achterrand van de m. sternocleidomastoideus.",
+    "segmenten": "C3–C4"
+   },
+   "bron": "H8 dia 62",
+   "synoniemen": [
+    "n. supraclavicularis"
+   ],
+   "nederlands": "zenuwen boven het sleutelbeen"
+  },
+  {
+   "id": "nerv-suboccipitalis",
+   "naam": "n. suboccipitalis",
+   "type": "zenuw",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "functie": [
+     "Vooral motorisch voor de spiertjes van de suboccipitale driehoek"
+    ],
+    "verloop": "Ramus posterior (hoort niet bij de plexus cervicalis).",
+    "segmenten": "C1 (dorsaal)"
+   },
+   "bron": "H8 dia 65",
+   "nederlands": "onderhoofdszenuw"
+  },
+  {
+   "id": "nerv-occipitalis-major",
+   "naam": "n. occipitalis major",
+   "type": "zenuw",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "functie": [
+     "Huid van een groot deel van de achterhoofdshuid"
+    ],
+    "verloop": "Ramus posterior (niet plexus cervicalis). Komt onder de m. obliquus capitis inferior te voorschijn, doorboort de m. semispinalis capitis en de m. trapezius.",
+    "segmenten": "C2 (dorsaal)",
+    "klinisch": [
+     "Geklemd tussen hypertone nekspieren: eenzijdige occipitale hoofdpijn met drukpijn op het achterhoofd."
+    ]
+   },
+   "bron": "H8 dia 65",
+   "nederlands": "grote achterhoofdszenuw",
+   "verwar": [
+    "nerv-occipitalis-minor"
+   ]
+  },
+  {
+   "id": "nerv-occipitalis-tertius",
+   "naam": "n. occipitalis tertius",
+   "type": "zenuw",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "functie": [
+     "Huid onder het occiput"
+    ],
+    "verloop": "Ramus posterior (niet plexus cervicalis).",
+    "segmenten": "C3 (dorsaal)"
+   },
+   "bron": "H8 dia 65",
+   "nederlands": "derde achterhoofdszenuw"
+  },
+  {
+   "id": "nerv-cervicalis",
+   "naam": "plexus cervicalis",
+   "type": "zenuw",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "verloop": "Spiertakken: n. phrenicus (C3–C5), ansa cervicalis (radix superior C1 en radix inferior C2–C3), korte takjes C2–C4 voor longus capitis en colli, C3–C4 voor de scaleni en de levator scapulae, ramus trapezius (C3–C4). Huidtakken: n. occipitalis minor (C2), n. auricularis magnus (C2–C3), n. transversus colli (C2–C3), nn. supraclaviculares (C3–C4).",
+    "inhoud": "Bestaat uit de rami anteriores van C2–C4, met bijdragen van C1 en C5; ligt in de achterste halsdriehoek. Geeft spiertakken (motorisch) en huidtakken (sensorisch).",
+    "segmenten": "C2–C4 (met bijdragen van C1 en C5)"
+   },
+   "bron": "H8 dia 59",
+   "nederlands": "halsplexus",
+   "etymologie": "Lat. cervix = hals",
+   "ezelsbruggetje": "Huidtakken komen allemaal te voorschijn rond de achterrand van de m. sternocleidomastoideus (punctum nervosum, aanvulling)."
+  },
+  {
+   "id": "nerv-brachialis",
+   "naam": "plexus brachialis",
+   "type": "zenuw",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "inhoud": "Loopt tussen de m. scalenus anterior en m. scalenus medius, boven de a. subclavia."
+   },
+   "bron": "H8 dia 47",
+   "nederlands": "armplexus"
+  },
+  {
+   "id": "nerv-ansa-cervicalis",
+   "naam": "ansa cervicalis",
+   "type": "zenuw",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "functie": [
+     "Bezenuwt de infrahyoïdale spieren"
+    ],
+    "inhoud": "Lus van de plexus cervicalis voor de infrahyoïdale spieren: radix superior (C1, loopt eerst mee met de n. hypoglossus) en radix inferior (C2–C3).",
+    "segmenten": "C1–C3"
+   },
+   "bron": "H8 dia 46",
+   "nederlands": "halslus",
+   "etymologie": "Lat. ansa = lus, hengsel",
+   "letOp": [
+    "De prof zei in de les eerst dat de sternohyoideus door de 'n. hypoglossus' bezenuwd wordt. Strikt genomen zijn het C1-vezels die met de hypoglossus meelopen (ansa cervicalis); de hypoglossus zelf is de motorische zenuw van de tong."
+   ]
+  },
+  {
+   "id": "nerv-radix-superior",
+   "naam": "radix superior ansae cervicalis",
+   "type": "zenuw",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "inhoud": "Loopt mee met de n. hypoglossus.",
+    "segmenten": "C1"
+   },
+   "bron": "H8 dia 59",
+   "synoniemen": [
+    "radix superior"
+   ],
+   "nederlands": "bovenste wortel van de halslus",
+   "etymologie": "Radix = wortel (denk aan een radijs)",
+   "verwar": [
+    "nerv-radix-inferior"
+   ]
+  },
+  {
+   "id": "nerv-radix-inferior",
+   "naam": "radix inferior ansae cervicalis",
+   "type": "zenuw",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "segmenten": "C2–C3"
+   },
+   "bron": "H8 dia 59",
+   "synoniemen": [
+    "radix inferior"
+   ],
+   "nederlands": "onderste wortel van de halslus",
+   "etymologie": "Radix = wortel (denk aan een radijs)",
+   "verwar": [
+    "nerv-radix-superior"
+   ]
+  },
+  {
+   "id": "vat-carotis-interna",
+   "naam": "a. carotis interna",
+   "type": "bloedvat",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "verloop": "Gaat via het canalis caroticus de schedel in."
+   },
+   "bron": "H8 dia 23",
+   "nederlands": "inwendige halsslagader"
+  },
+  {
+   "id": "vat-meningea-media",
+   "naam": "a. meningea media",
+   "type": "bloedvat",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "verloop": "Door het foramen spinosum."
+   },
+   "bron": "H8 dia 23",
+   "nederlands": "middelste hersenvliesslagader"
+  },
+  {
+   "id": "vat-carotis-communis",
+   "naam": "a. carotis communis",
+   "type": "bloedvat",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "verloop": "Ligt in de vaatschede met de v. jugularis interna (figuur dia 47)."
+   },
+   "bron": "H8 dia 47",
+   "nederlands": "gemeenschappelijke halsslagader",
+   "teControleren": true
+  },
+  {
+   "id": "vat-jugularis-interna",
+   "naam": "v. jugularis interna",
+   "type": "bloedvat",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "verloop": "Verlaat de schedel via het foramen jugulare."
+   },
+   "bron": "H8 dia 23",
+   "nederlands": "inwendige halsader"
+  },
+  {
+   "id": "vat-subclavia",
+   "naam": "v. subclavia",
+   "type": "bloedvat",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "verloop": "Buigt vóór de m. scalenus anterior over rib 1 (de a. subclavia erachter)."
+   },
+   "bron": "H8 dia 47",
+   "nederlands": "ondersleutelbeenader",
+   "verwar": [
+    "vat-subclavia-a"
+   ]
+  },
+  {
+   "id": "vat-subclavia-a",
+   "naam": "a. subclavia",
+   "type": "bloedvat",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "verloop": "Loopt achter de m. scalenus anterior, tussen scalenus anterior en medius, onder de plexus brachialis."
+   },
+   "bron": "H8 dia 47",
+   "nederlands": "ondersleutelbeenslagader",
+   "verwar": [
+    "vat-subclavia"
+   ]
+  },
+  {
+   "id": "m-platysma",
+   "naam": "m. platysma",
+   "type": "spier",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "origo": "Onderrand van de mandibula",
+    "insertie": "Huid van de bovenste thorax",
+    "innervatie": "n. facialis (VII)",
+    "functie": [
+     "Mimische spier; actief bij een angstreactie (mondhoeken omlaag trekken)"
+    ],
+    "verloop": "Dunne huidspier direct onderhuids, bovenop de oppervlakkige fascia."
+   },
+   "bron": "H8 dia 42",
+   "nederlands": "halshuidspier",
+   "etymologie": "Gr. platys = plat",
+   "verwar": [
+    "m-depressor-anguli-oris"
+   ]
+  },
+  {
+   "id": "m-sternocleidomastoideus",
+   "naam": "m. sternocleidomastoideus",
+   "type": "spier",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "origo": "Twee koppen: manubrium sterni en het mediale einde van de clavicula (daartussen de fossa supraclavicularis minor)",
+    "insertie": "Processus mastoideus en linea nuchae superior",
+    "innervatie": "n. accessorius (XI) en plexus cervicalis",
+    "functie": [
+     "Bilateraal: flexie van het hoofd",
+     "Unilateraal: draaien en extensie van het hoofd met het gezicht naar de andere kant (contralaterale rotatie), homolaterale lateroflexie",
+     "Hulpademhalingsspier bij gefixeerd hoofd"
+    ],
+    "verloop": "Ligt in een splitsing van de lamina superficialis.",
+    "klinisch": [
+     "Torticollis (scheefhals; Lat. tortus = gedraaid, collum = hals): aangeboren door geboortetrauma of als 'stijve nek' bij een virale infectie."
+    ]
+   },
+   "bron": "H8 dia 42",
+   "synoniemen": [
+    "SCM"
+   ],
+   "nederlands": "kopknikker",
+   "etymologie": "sternum + Gr. kleis (sleutel; vandaar Lat. clavicula = sleuteltje) + mastoideus",
+   "ezelsbruggetje": "Rechtshandige tennisspeler die zijn hoofd naar links draait: de rechter SCM werkt (contralaterale rotatie).",
+   "verwar": [
+    "m-trapezius"
+   ]
+  },
+  {
+   "id": "m-trapezius",
+   "naam": "m. trapezius",
+   "type": "spier",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "insertie": "Linea nuchae superior (samen met de SCM; zie rugspieren, prof. Moke)",
+    "innervatie": "n. accessorius (XI)",
+    "functie": [
+     "Roteert de scapula naar boven, zodat de arm boven 90° kan"
+    ],
+    "verloop": "Zit achteraan ook in een splitsing van de lamina superficialis."
+   },
+   "bron": "H8 dia 42",
+   "nederlands": "monnikskapspier",
+   "verwar": [
+    "m-sternocleidomastoideus"
+   ],
+   "teControleren": true
+  },
+  {
+   "id": "m-sternohyoideus",
+   "naam": "m. sternohyoideus",
+   "type": "spier",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "origo": "Achterkant van het manubrium sterni en de articulatio sternoclavicularis",
+    "insertie": "Os hyoideum",
+    "innervatie": "ansa cervicalis (C1–C3)",
+    "functie": [
+     "Trekt hyoid en larynx naar beneden na het slikken"
+    ],
+    "verloop": "Infrahyoïdale spier (strap muscle), middelste laag, omgeven door de lamina pretrachealis."
+   },
+   "bron": "H8 dia 46",
+   "nederlands": "borstbeen-tongbeenspier",
+   "letOp": [
+    "De prof zei in de les eerst dat de sternohyoideus door de 'n. hypoglossus' bezenuwd wordt. Strikt genomen zijn het C1-vezels die met de hypoglossus meelopen (ansa cervicalis); de hypoglossus zelf is de motorische zenuw van de tong."
+   ],
+   "verwar": [
+    "m-omohyoideus",
+    "m-sternothyroideus"
+   ]
+  },
+  {
+   "id": "m-omohyoideus",
+   "naam": "m. omohyoideus",
+   "type": "spier",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "origo": "Lig. transversum scapulae (venter inferior)",
+    "insertie": "Os hyoideum (venter superior, lateraal van de sternohyoideus)",
+    "innervatie": "ansa cervicalis (C1–C3)",
+    "functie": [
+     "Trekt hyoid en larynx naar beneden na het slikken"
+    ],
+    "verloop": "Twee buiken (net als de digastricus): venter inferior → tussenpees die via de middelste halsfascia vastzit op de vaatschede (v. jugularis, a. carotis) → venter superior naar het hyoid."
+   },
+   "bron": "H8 dia 46",
+   "nederlands": "schouderblad-tongbeenspier",
+   "etymologie": "Gr. ômos = schouder; Fr. omoplate = schouderblad",
+   "verwar": [
+    "m-sternohyoideus"
+   ]
+  },
+  {
+   "id": "m-sternothyroideus",
+   "naam": "m. sternothyroideus",
+   "type": "spier",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "origo": "Achterkant van het manubrium sterni",
+    "insertie": "Linea obliqua van het schildkraakbeen (cartilago thyroidea)",
+    "innervatie": "ansa cervicalis (C1–C3)",
+    "functie": [
+     "Trekt de larynx omlaag"
+    ],
+    "verloop": "Dieper dan de sternohyoideus."
+   },
+   "bron": "H8 dia 46",
+   "nederlands": "borstbeen-schildkraakbeenspier",
+   "etymologie": "Gr. thyreos = schild",
+   "verwar": [
+    "m-thyrohyoideus"
+   ]
+  },
+  {
+   "id": "m-thyrohyoideus",
+   "naam": "m. thyrohyoideus",
+   "type": "spier",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "origo": "Linea obliqua van het schildkraakbeen (cartilago thyroidea)",
+    "insertie": "Os hyoideum",
+    "innervatie": "C1 via de n. hypoglossus",
+    "functie": [
+     "Trekt hyoid en larynx naar beneden na het slikken"
+    ]
+   },
+   "bron": "H8 dia 46",
+   "nederlands": "schildkraakbeen-tongbeenspier",
+   "verwar": [
+    "m-sternothyroideus"
+   ]
+  },
+  {
+   "id": "m-scalenus-anterior",
+   "naam": "m. scalenus anterior",
+   "type": "spier",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "origo": "Tuberculum anterius van de processus transversi C3–C6",
+    "insertie": "Tuberculum m. scaleni anterioris van rib 1",
+    "innervatie": "takjes van de plexus cervicalis en brachialis (C3–C4)",
+    "functie": [
+     "Flexie en rotatie van de wervelkolom",
+     "Hulpademhaling: rib 1 (en 2) optrekken"
+    ],
+    "verloop": "Op zijn voorvlakte loopt de n. phrenicus (C3–C5). De v. subclavia buigt vóór de scalenus anterior over rib 1, de a. subclavia erachter.",
+    "klinisch": [
+     "Bij ademnood (bv. een pasgeborene met een slappe luchtweg en stridor) zie je de huid boven de clavicula naar binnen gezogen worden.",
+     "Anesthesisten die een subclaviakatheter plaatsen moeten deze driehoek perfect kennen: je prikt in de vene (vóór de scalenus anterior), niet in de arterie of de plexus brachialis erachter."
+    ]
+   },
+   "bron": "H8 dia 47",
+   "nederlands": "voorste trapspier",
+   "etymologie": "Gr. skalênos = ongelijkzijdig",
+   "letOp": [
+    "Subclaviakatheter: vóór de scalenus anterior ligt de v. subclavia; erachter de a. subclavia en de plexus brachialis. 'Zo'n schema is typisch wat je op het examen krijgt.'"
+   ],
+   "verwar": [
+    "m-scalenus-medius",
+    "m-scalenus-posterior"
+   ]
+  },
+  {
+   "id": "m-scalenus-medius",
+   "naam": "m. scalenus medius",
+   "type": "spier",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "origo": "Zijrand van de sulcus spinalis van C2–C7",
+    "insertie": "Rib 1, achter de groeve van de a. subclavia",
+    "innervatie": "takjes van de plexus cervicalis en brachialis (C3–C4)",
+    "functie": [
+     "Flexie en rotatie van de wervelkolom",
+     "Hulpademhaling: rib 1 en 2 optrekken"
+    ],
+    "verloop": "Tussen scalenus anterior en medius lopen de a. subclavia (onder) en de plexus brachialis (boven)."
+   },
+   "bron": "H8 dia 51",
+   "nederlands": "middelste trapspier",
+   "letOp": [
+    "Op dia 50 staat voor de scalenus medius 'C1–C6', op dia 51 en in de cursustekst 'C2–C7'. Leer C2–C7."
+   ],
+   "verwar": [
+    "m-scalenus-anterior",
+    "m-scalenus-posterior"
+   ]
+  },
+  {
+   "id": "m-scalenus-posterior",
+   "naam": "m. scalenus posterior",
+   "type": "spier",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "origo": "Tuberculum posterius van C4–C6",
+    "insertie": "Bovenrand van rib 2",
+    "innervatie": "takjes van de plexus cervicalis en brachialis",
+    "functie": [
+     "Flexie en rotatie van de wervelkolom",
+     "Hulpademhaling: rib 1 en 2 optrekken"
+    ]
+   },
+   "bron": "H8 dia 51",
+   "nederlands": "achterste trapspier",
+   "verwar": [
+    "m-scalenus-anterior",
+    "m-scalenus-medius"
+   ]
+  },
+  {
+   "id": "m-longus-colli",
+   "naam": "m. longus colli",
+   "type": "spier",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "origo": "Drie bundels: onderste schuine (T1–T3), bovenste schuine (tubercula anteriora C3–C5), rechte bundel (corpora C5–T3)",
+    "insertie": "Onderste schuine: tuberculum caroticum van C6; bovenste schuine: tuberculum anterius van de atlas; rechte bundel: C2–C4",
+    "innervatie": "plexus cervicalis (C2–C4)",
+    "functie": [
+     "Buigt de nek naar voren en opzij, met lichte contralaterale rotatie"
+    ],
+    "verloop": "Prevertebrale spier (diepe laag, lamina prevertebralis)."
+   },
+   "bron": "H8 dia 57",
+   "nederlands": "lange halsspier",
+   "verwar": [
+    "m-longus-capitis"
+   ]
+  },
+  {
+   "id": "m-longus-capitis",
+   "naam": "m. longus capitis",
+   "type": "spier",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "origo": "Processus transversi C3–C6",
+    "insertie": "Pars basilaris ossis occipitalis",
+    "innervatie": "plexus cervicalis (C2–C4)",
+    "functie": [
+     "Flexie van het hoofd"
+    ]
+   },
+   "bron": "H8 dia 57",
+   "nederlands": "lange hoofdspier",
+   "verwar": [
+    "m-longus-colli"
+   ]
+  },
+  {
+   "id": "m-rectus-capitis-anterior",
+   "naam": "m. rectus capitis anterior",
+   "type": "spier",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "origo": "Basis van de processus transversus van C1",
+    "insertie": "Pars basilaris ossis occipitalis",
+    "innervatie": "plexus cervicalis",
+    "functie": [
+     "Het hoofd knikt voorwaarts"
+    ]
+   },
+   "bron": "H8 dia 57",
+   "nederlands": "voorste rechte hoofdspier",
+   "verwar": [
+    "m-rectus-capitis-lateralis"
+   ]
+  },
+  {
+   "id": "m-rectus-capitis-lateralis",
+   "naam": "m. rectus capitis lateralis",
+   "type": "spier",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "origo": "Bovenkant van de processus transversus van C1",
+    "insertie": "Processus jugularis ossis occipitalis",
+    "innervatie": "plexus cervicalis (C1)",
+    "functie": [
+     "Buigt het hoofd naar dezelfde kant"
+    ]
+   },
+   "bron": "H8 dia 57",
+   "nederlands": "zijdelingse rechte hoofdspier",
+   "letOp": [
+    "In de les werd voor de rectus capitis lateralis 'naar T1' gezegd; dat is een versprekking of transcriptiefout: het is C1."
+   ],
+   "verwar": [
+    "m-rectus-capitis-anterior"
+   ]
+  },
+  {
+   "id": "m-splenius-capitis",
+   "naam": "m. splenius capitis",
+   "type": "spier",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "innervatie": "zie rugspieren (prof. Moke)",
+    "verloop": "Achterste nekspier, dieper dan de trapezius (zie rugspieren, prof. Moke)."
+   },
+   "bron": "H8 dia 57",
+   "nederlands": "hoofdspier (achterste nekspier)",
+   "teControleren": true
+  },
+  {
+   "id": "m-levator-scapulae",
+   "naam": "m. levator scapulae",
+   "type": "spier",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "innervatie": "takjes van de plexus cervicalis (C3–C4)",
+    "verloop": "Achterste nekspier (zie rugspieren, prof. Moke)."
+   },
+   "bron": "H8 dia 57",
+   "nederlands": "schouderbladlichter",
+   "teControleren": true
+  },
+  {
+   "id": "m-stylohyoideus",
+   "naam": "m. stylohyoideus",
+   "type": "spier",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "origo": "Processus styloideus",
+    "insertie": "Os hyoideum (wortel van het cornu majus); splitst bij zijn insertie om de tussenpees van de digastricus door te laten, als een katrol",
+    "innervatie": "n. facialis (VII)",
+    "functie": [
+     "Trekt het hyoid naar achter en boven (heft hyoid en larynx bij het slikken)"
+    ],
+    "verloop": "Suprahyoïdale spier; de n. facialis komt vlak ernaast uit de schedel (foramen stylomastoideum)."
+   },
+   "bron": "H8 dia 71",
+   "nederlands": "griffel-tongbeenspier",
+   "ezelsbruggetje": "De facialis komt naast de processus styloideus en de incisura mastoidea uit de schedel en geeft daar zijn takjes af aan de stylohyoideus en de achterste buik van de digastricus (les).",
+   "verwar": [
+    "m-digastricus"
+   ]
+  },
+  {
+   "id": "m-digastricus",
+   "naam": "m. digastricus",
+   "type": "spier",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "origo": "Venter posterior: incisura mastoidea; venter anterior: fossa digastrica van de mandibula",
+    "insertie": "Tussenpees loopt door de stylohyoideus en zit met een fibreuze lus vast op het hyoid",
+    "innervatie": "Venter posterior: n. facialis (VII); venter anterior: n. mandibularis (V3)",
+    "functie": [
+     "Heft het hyoid en de larynx bij het slikken",
+     "Venter anterior opent de mond"
+    ],
+    "verloop": "Twee buiken verbonden door een tussenpees (net als de omohyoideus)."
+   },
+   "bron": "H8 dia 71",
+   "nederlands": "tweebuikige spier",
+   "etymologie": "Gr. di = twee + gastêr = buik",
+   "verwar": [
+    "m-stylohyoideus",
+    "m-mylohyoideus"
+   ]
+  },
+  {
+   "id": "m-digastricus-venter-posterior",
+   "naam": "m. digastricus, venter posterior",
+   "type": "spier",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "origo": "Incisura mastoidea",
+    "insertie": "Tussenpees → fibreuze lus op het hyoid",
+    "innervatie": "n. facialis (VII)",
+    "functie": [
+     "Heft het hyoid"
+    ],
+    "verloop": "Facialis komt vlak naast de incisura mastoidea uit de schedel."
+   },
+   "bron": "H8 dia 71",
+   "nederlands": "achterste buik van de digastricus",
+   "verwar": [
+    "m-digastricus-venter-anterior"
+   ]
+  },
+  {
+   "id": "m-digastricus-venter-anterior",
+   "naam": "m. digastricus, venter anterior",
+   "type": "spier",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "origo": "Fossa digastrica van de mandibula",
+    "insertie": "Tussenpees → fibreuze lus op het hyoid",
+    "innervatie": "n. mandibularis (V3)",
+    "functie": [
+     "Heft het hyoid en opent de mond"
+    ],
+    "verloop": "Ligt naast de m. mylohyoideus en krijgt dezelfde zenuw (V3)."
+   },
+   "bron": "H8 dia 71",
+   "nederlands": "voorste buik van de digastricus",
+   "verwar": [
+    "m-digastricus-venter-posterior"
+   ]
+  },
+  {
+   "id": "m-mylohyoideus",
+   "naam": "m. mylohyoideus",
+   "type": "spier",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "origo": "Linea mylohyoidea van de mandibula",
+    "insertie": "Raphe in de middellijn en os hyoideum",
+    "innervatie": "n. mylohyoideus (uit V3, n. mandibularis)",
+    "functie": [
+     "Vormt de mondbodem",
+     "Heft het hyoid en de larynx bij het slikken"
+    ]
+   },
+   "bron": "H8 dia 71",
+   "nederlands": "mondbodemspier",
+   "etymologie": "Gr. mylé = molen, kies",
+   "verwar": [
+    "m-geniohyoideus"
+   ]
+  },
+  {
+   "id": "m-geniohyoideus",
+   "naam": "m. geniohyoideus",
+   "type": "spier",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "origo": "Onderste knobbeltjes van de spina mentalis",
+    "insertie": "Os hyoideum",
+    "innervatie": "C1 via de n. hypoglossus",
+    "functie": [
+     "Trekt mandibula en hyoid naar elkaar toe"
+    ],
+    "verloop": "Ligt boven de m. mylohyoideus."
+   },
+   "bron": "H8 dia 71",
+   "nederlands": "kin-tongbeenspier",
+   "etymologie": "Gr. geneion = kin",
+   "verwar": [
+    "m-mylohyoideus"
+   ]
+  },
+  {
+   "id": "m-genioglossus",
+   "naam": "m. genioglossus",
+   "type": "spier",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "origo": "Bovenste knobbeltjes van de spina mentalis",
+    "innervatie": "n. hypoglossus (XII)",
+    "functie": [
+     "Steekt de tong uit"
+    ],
+    "verloop": "Tongspier (verder behandeld in 'Spijsvertering en voeding')."
+   },
+   "bron": "H8 dia 18",
+   "nederlands": "kin-tongspier",
+   "etymologie": "Gr. geneion = kin, glôssa = tong",
+   "teControleren": true
+  },
+  {
+   "id": "m-hyoglossus",
+   "naam": "m. hyoglossus",
+   "type": "spier",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "origo": "Os hyoideum",
+    "verloop": "Verbindt het hyoid met de tong (mondbodem)."
+   },
+   "bron": "H8 dia 34",
+   "nederlands": "tongbeen-tongspier",
+   "teControleren": true
+  },
+  {
+   "id": "m-constrictor-pharyngis-medius",
+   "naam": "m. constrictor pharyngis medius",
+   "type": "spier",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "origo": "Os hyoideum",
+    "verloop": "Ligt achter het hyoid (pharynx)."
+   },
+   "bron": "H8 dia 34",
+   "nederlands": "middelste keelsnoerder",
+   "teControleren": true
+  },
+  {
+   "id": "m-masseter",
+   "naam": "m. masseter",
+   "type": "spier",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "origo": "Arcus zygomaticus",
+    "insertie": "Tuberositas masseterica van de mandibula",
+    "innervatie": "n. mandibularis (V3)",
+    "functie": [
+     "Kauwspier"
+    ],
+    "verloop": "De kauwspieren zijn de sterkste spieren van het lichaam."
+   },
+   "bron": "H8 dia 18",
+   "nederlands": "kauwspier",
+   "teControleren": true
+  },
+  {
+   "id": "m-temporalis",
+   "naam": "m. temporalis",
+   "type": "spier",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "insertie": "Processus coronoideus van de mandibula",
+    "innervatie": "n. mandibularis (V3)",
+    "functie": [
+     "Kauwspier"
+    ],
+    "verloop": "Loopt onder de arcus zygomaticus door."
+   },
+   "bron": "H8 dia 19",
+   "nederlands": "slaapspier",
+   "teControleren": true
+  },
+  {
+   "id": "m-pterygoideus-medialis",
+   "naam": "m. pterygoideus medialis",
+   "type": "spier",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "insertie": "Tuberositas pterygoidea van de mandibula",
+    "innervatie": "n. mandibularis (V3)",
+    "functie": [
+     "Kauwspier"
+    ]
+   },
+   "bron": "H8 dia 18",
+   "nederlands": "binnenste kauwspier",
+   "etymologie": "Gr. pteryx = vleugel",
+   "verwar": [
+    "m-pterygoideus-lateralis"
+   ],
+   "teControleren": true
+  },
+  {
+   "id": "m-pterygoideus-lateralis",
+   "naam": "m. pterygoideus lateralis",
+   "type": "spier",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "innervatie": "n. mandibularis (V3)",
+    "functie": [
+     "Trekt de kop van de mandibula naar voren (protrusie)"
+    ],
+    "verloop": "Hangt aan de processus pterygoideus van het os sphenoidale."
+   },
+   "bron": "H8 dia 28",
+   "nederlands": "buitenste vleugelspier",
+   "verwar": [
+    "m-pterygoideus-medialis"
+   ],
+   "teControleren": true
+  },
+  {
+   "id": "m-orbicularis-oris",
+   "naam": "m. orbicularis oris",
+   "type": "spier",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "innervatie": "n. facialis (VII)",
+    "functie": [
+     "Vormt de lippen en sluit de mond (belangrijk om bij het eten niets te verliezen)"
+    ],
+    "verloop": "Kringspier rond de mond; depressoren eindigen onderaan in, elevatoren bovenaan."
+   },
+   "bron": "H8 dia 74",
+   "nederlands": "kringspier van de mond",
+   "etymologie": "Lat. orbis = cirkel, os/oris = mond"
+  },
+  {
+   "id": "m-depressor-labii-inferioris",
+   "naam": "m. depressor labii inferioris",
+   "type": "spier",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "innervatie": "n. facialis (VII)",
+    "functie": [
+     "Trekt de onderlip omlaag"
+    ]
+   },
+   "bron": "H8 dia 74",
+   "nederlands": "onderlipneertrekker",
+   "verwar": [
+    "m-depressor-anguli-oris"
+   ]
+  },
+  {
+   "id": "m-depressor-anguli-oris",
+   "naam": "m. depressor anguli oris",
+   "type": "spier",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "innervatie": "n. facialis (VII)",
+    "functie": [
+     "Trekt de mondhoek omlaag"
+    ]
+   },
+   "bron": "H8 dia 74",
+   "nederlands": "mondhoekneertrekker",
+   "etymologie": "angulus = hoek",
+   "verwar": [
+    "m-depressor-labii-inferioris",
+    "m-platysma"
+   ]
+  },
+  {
+   "id": "m-risorius",
+   "naam": "m. risorius",
+   "type": "spier",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "innervatie": "n. facialis (VII)",
+    "functie": [
+     "Trekt de mondhoek opzij"
+    ]
+   },
+   "bron": "H8 dia 74",
+   "nederlands": "lachspier",
+   "etymologie": "Lat. ridere = lachen"
+  },
+  {
+   "id": "m-levator-labii-superioris-alaeque-nasi",
+   "naam": "m. levator labii superioris alaeque nasi",
+   "type": "spier",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "innervatie": "n. facialis (VII)",
+    "functie": [
+     "Heft de bovenlip en de neusvleugel"
+    ]
+   },
+   "bron": "H8 dia 74",
+   "nederlands": "bovenlip- en neusvleugellichter",
+   "etymologie": "ala nasi = neusvleugel",
+   "verwar": [
+    "m-levator-labii-superioris"
+   ]
+  },
+  {
+   "id": "m-levator-labii-superioris",
+   "naam": "m. levator labii superioris",
+   "type": "spier",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "innervatie": "n. facialis (VII)",
+    "functie": [
+     "Heft de bovenlip"
+    ]
+   },
+   "bron": "H8 dia 74",
+   "nederlands": "bovenliplichter",
+   "verwar": [
+    "m-levator-labii-superioris-alaeque-nasi"
+   ]
+  },
+  {
+   "id": "m-zygomaticus-major",
+   "naam": "m. zygomaticus major",
+   "type": "spier",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "origo": "Zygomaticum (jukbeen)",
+    "insertie": "Mondhoek",
+    "innervatie": "n. facialis (VII)",
+    "functie": [
+     "Heft de mondhoek (lachen)"
+    ]
+   },
+   "bron": "H8 dia 74",
+   "nederlands": "grote jukbeenspier",
+   "verwar": [
+    "m-zygomaticus-minor"
+   ]
+  },
+  {
+   "id": "m-zygomaticus-minor",
+   "naam": "m. zygomaticus minor",
+   "type": "spier",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "origo": "Zygomaticum (jukbeen)",
+    "insertie": "Bovenlip",
+    "innervatie": "n. facialis (VII)",
+    "functie": [
+     "Heft de bovenlip"
+    ]
+   },
+   "bron": "H8 dia 74",
+   "nederlands": "kleine jukbeenspier",
+   "verwar": [
+    "m-zygomaticus-major"
+   ]
+  },
+  {
+   "id": "m-procerus",
+   "naam": "m. procerus",
+   "type": "spier",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "innervatie": "n. facialis (VII)",
+    "functie": [
+     "Verbindt de neus met het voorhoofd"
+    ]
+   },
+   "bron": "H8 dia 74",
+   "nederlands": "neusrugspier",
+   "teControleren": true
+  },
+  {
+   "id": "m-nasalis",
+   "naam": "m. nasalis",
+   "type": "spier",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "innervatie": "n. facialis (VII)",
+    "verloop": "Pars alaris en pars transversa."
+   },
+   "bron": "H8 dia 74",
+   "nederlands": "neusspier"
+  },
+  {
+   "id": "m-orbicularis-oculi",
+   "naam": "m. orbicularis oculi",
+   "type": "spier",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "innervatie": "n. facialis (VII)",
+    "functie": [
+     "Sluit de ogen"
+    ],
+    "verloop": "Kringspier rond het oog."
+   },
+   "bron": "H8 dia 74",
+   "nederlands": "kringspier van het oog"
+  },
+  {
+   "id": "m-corrugator-supercilii",
+   "naam": "m. corrugator supercilii",
+   "type": "spier",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "innervatie": "n. facialis (VII)",
+    "functie": [
+     "Fronst de wenkbrauwen"
+    ]
+   },
+   "bron": "H8 dia 74",
+   "nederlands": "wenkbrauwfronser"
+  },
+  {
+   "id": "m-occipitofrontalis",
+   "naam": "m. occipitofrontalis",
+   "type": "spier",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "innervatie": "n. facialis (VII)",
+    "verloop": "Voorste (frontale) en achterste (occipitale) spierbuik verbonden door een plat peesblad, de galea aponeurotica."
+   },
+   "bron": "H8 dia 74",
+   "nederlands": "achterhoofds-voorhoofdsspier"
+  },
+  {
+   "id": "begrip-galea",
+   "naam": "galea aponeurotica",
+   "type": "begrip",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "inhoud": "Plat peesblad dat de frontale en occipitale buik van de m. occipitofrontalis verbindt; onderdeel van de scalp.",
+    "klinisch": [
+     "De beweging van de hoofdhuid over de schedel gebeurt in het losmazige bindweefsel onder de galea; dat is ook het vlak waarlangs vroeger gescalpeerd werd."
+    ]
+   },
+   "bron": "H8 dia 74",
+   "nederlands": "peesblad van de schedel",
+   "etymologie": "Lat. galea = helm",
+   "ezelsbruggetje": "SCALP = Skin, Connective tissue (dens), Aponeurosis (galea), Loose connective tissue, Pericranium (aanvulling)."
+  },
+  {
+   "id": "regio-scalp",
+   "naam": "scalp",
+   "type": "regio",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "inhoud": "Van buiten naar binnen: huid, dens bindweefsel, galea aponeurotica met de occipitofrontalis, losmazig bindweefsel, periost (pericranium)."
+   },
+   "bron": "H8 dia 74",
+   "nederlands": "hoofdhuid",
+   "ezelsbruggetje": "SCALP = Skin, Connective tissue (dens), Aponeurosis (galea), Loose connective tissue, Pericranium (aanvulling)."
+  },
+  {
+   "id": "regio-cerebrale",
+   "naam": "cranium cerebrale",
+   "type": "regio",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "inhoud": "Beschermende 'doos' voor de hersenen en hersenvliezen; de bodem is de schedelbasis, met openingen voor zenuwen en bloedvaten. In het os temporale (rotsbeen) zit het gehoor- en evenwichtsorgaan."
+   },
+   "bron": "H8 dia 12",
+   "synoniemen": [
+    "neurocranium"
+   ],
+   "nederlands": "hersenschedel (neurocranium)",
+   "etymologie": "Lat. cranium = schedel",
+   "verwar": [
+    "regio-viscerale"
+   ]
+  },
+  {
+   "id": "regio-viscerale",
+   "naam": "cranium viscerale",
+   "type": "regio",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "inhoud": "Bevat de oogkassen (orbitae), de neusholte (nares vooraan, choanae achteraan), de neusbijholten (sinus paranasales) en de mondholte met de tong."
+   },
+   "bron": "H8 dia 12",
+   "synoniemen": [
+    "splanchnocranium"
+   ],
+   "nederlands": "gelaatsschedel (splanchnocranium)",
+   "etymologie": "Lat. viscera = ingewanden",
+   "verwar": [
+    "regio-cerebrale"
+   ]
+  },
+  {
+   "id": "regio-hoofd-hals",
+   "naam": "grens hoofd-hals",
+   "type": "begrip",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "inhoud": "Lijn van de onderrand van de mandibula naar de linea nuchae superior. Grens hals/nek–thorax: van het manubrium sterni en de claviculae naar C7. Grens tussen cranium cerebrale en viscerale: van het orbitadak naar de meatus acusticus externus."
+   },
+   "bron": "H8 dia 12",
+   "nederlands": "grens tussen hoofd en hals",
+   "teControleren": true
+  },
+  {
+   "id": "regio-achterste-halsdriehoek",
+   "naam": "achterste halsdriehoek",
+   "type": "regio",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "inhoud": "Ligt tussen de m. sternocleidomastoideus, de m. trapezius en de clavicula; hier ligt de plexus cervicalis."
+   },
+   "bron": "H8 dia 42",
+   "nederlands": "achterste halsdriehoek",
+   "verwar": [
+    "regio-voorste-halsdriehoek"
+   ]
+  },
+  {
+   "id": "regio-voorste-halsdriehoek",
+   "naam": "voorste halsdriehoek",
+   "type": "regio",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "inhoud": "Ligt tussen de m. sternocleidomastoideus, de middellijn en de onderrand van de mandibula."
+   },
+   "bron": "H8 dia 42",
+   "nederlands": "voorste halsdriehoek",
+   "verwar": [
+    "regio-achterste-halsdriehoek"
+   ]
+  },
+  {
+   "id": "regio-supraclavicularis-minor",
+   "naam": "fossa supraclavicularis minor",
+   "type": "regio",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "inhoud": "Kleine driehoek tussen de twee koppen van de m. sternocleidomastoideus."
+   },
+   "bron": "H8 dia 42",
+   "nederlands": "kleine sleutelbeenskuil"
+  },
+  {
+   "id": "begrip-lamina-superficialis",
+   "naam": "lamina superficialis",
+   "type": "begrip",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "inhoud": "Oppervlakkig blad van de fascia cervicalis; omgeeft de oppervlakkige laag: m. platysma, m. sternocleidomastoideus en m. trapezius (die in een splitsing van de lamina liggen)."
+   },
+   "bron": "H8 dia 42",
+   "nederlands": "oppervlakkig blad van de halsfascie",
+   "verwar": [
+    "begrip-lamina-pretrachealis",
+    "begrip-lamina-prevertebralis"
+   ]
+  },
+  {
+   "id": "begrip-lamina-pretrachealis",
+   "naam": "lamina pretrachealis",
+   "type": "begrip",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "inhoud": "Middelste blad van de fascia cervicalis, voor de trachea; omgeeft de infrahyoïdale spieren (strap muscles)."
+   },
+   "bron": "H8 dia 42",
+   "nederlands": "middelste blad van de halsfascie",
+   "verwar": [
+    "begrip-lamina-superficialis",
+    "begrip-lamina-prevertebralis"
+   ]
+  },
+  {
+   "id": "begrip-lamina-prevertebralis",
+   "naam": "lamina prevertebralis",
+   "type": "begrip",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "inhoud": "Diepe blad van de fascia cervicalis, voor de wervels; omgeeft de scaleni en de prevertebrale spieren."
+   },
+   "bron": "H8 dia 42",
+   "nederlands": "diep blad van de halsfascie",
+   "verwar": [
+    "begrip-lamina-superficialis",
+    "begrip-lamina-pretrachealis"
+   ]
+  },
+  {
+   "id": "begrip-palatum-molle",
+   "naam": "palatum molle",
+   "type": "begrip",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "inhoud": "Een spier: bij neusademhaling hangt het omlaag; bij eten en drinken gaat het omhoog en sluit het de nasopharynx af.",
+    "klinisch": [
+     "Werkt het niet (bv. na verwijdering bij kanker), dan krijg je nasale regurgitatie."
+    ]
+   },
+   "bron": "H8 dia 12",
+   "synoniemen": [
+    "velum palatinum"
+   ],
+   "nederlands": "zacht verhemelte"
+  },
+  {
+   "id": "begrip-palatum-durum",
+   "naam": "palatum durum",
+   "type": "begrip",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "inhoud": "Gevormd door de processus palatinus van de maxilla (voor) en de lamina horizontalis van het os palatinum (achter)."
+   },
+   "bron": "H8 dia 21",
+   "nederlands": "hard verhemelte",
+   "teControleren": true
+  },
+  {
+   "id": "regio-nasopharynx",
+   "naam": "nasopharynx",
+   "type": "regio",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "inhoud": "Deel van de pharynx achter de neus."
+   },
+   "bron": "H8 dia 12",
+   "nederlands": "neus-keelholte",
+   "verwar": [
+    "regio-oropharynx",
+    "regio-laryngopharynx"
+   ]
+  },
+  {
+   "id": "regio-oropharynx",
+   "naam": "oropharynx",
+   "type": "regio",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "inhoud": "Deel van de pharynx achter de mond."
+   },
+   "bron": "H8 dia 12",
+   "nederlands": "mond-keelholte",
+   "verwar": [
+    "regio-nasopharynx",
+    "regio-laryngopharynx"
+   ]
+  },
+  {
+   "id": "regio-laryngopharynx",
+   "naam": "laryngopharynx",
+   "type": "regio",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "inhoud": "Deel van de pharynx achter het strottenhoofd (larynx)."
+   },
+   "bron": "H8 dia 12",
+   "synoniemen": [
+    "hypopharynx"
+   ],
+   "nederlands": "strottenhoofd-keelholte",
+   "verwar": [
+    "regio-nasopharynx",
+    "regio-oropharynx"
+   ]
+  },
+  {
+   "id": "begrip-sutura-begrip",
+   "naam": "sutura",
+   "type": "begrip",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "inhoud": "Fibreuze, onbeweeglijke verbinding tussen schedelbeenderen; bij de pasgeborene nog beweeglijk zodat de botten bij de geboorte over elkaar kunnen schuiven."
+   },
+   "bron": "H8 dia 12",
+   "nederlands": "naad",
+   "etymologie": "Lat. sutura = naad"
+  },
+  {
+   "id": "begrip-occlusie",
+   "naam": "occlusie",
+   "type": "begrip",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "inhoud": "Op elkaar passen van de tanden: de bovenste snijtanden staan net voor de onderste.",
+    "klinisch": [
+     "Goede occlusie is belangrijk omdat de kauwspieren de sterkste spieren van het lichaam zijn en scheve belasting de tanden verslijt (het werk van de orthodontist)."
+    ]
+   },
+   "bron": "H8 dia 15",
+   "nederlands": "gebitsluiting"
+  },
+  {
+   "id": "regio-sinus-paranasales",
+   "naam": "sinus paranasales",
+   "type": "regio",
+   "hoofdstuk": "H8",
+   "prof": "Vander Poorten",
+   "eigenschappen": {
+    "inhoud": "Luchthoudende (gepneumatiseerde) holten in botten van het cranium viscerale."
+   },
+   "bron": "H8 dia 12",
+   "nederlands": "neusbijholten",
+   "teControleren": true
+  }
+ ],
+ "figuren": [
+  {
+   "id": "fig-h8-mandibula-binnen",
+   "bestand": "f8_5.png",
+   "titel": "Mandibula, binnenzicht",
+   "bron": "H8 dia 18",
+   "hoofdstuk": "H8",
+   "labels": [
+    {
+     "structuurId": "botdeel-corpus-mandibulae",
+     "x": 0.31,
+     "y": 0.45
+    },
+    {
+     "structuurId": "botdeel-angulus-mandibulae",
+     "x": 0.16,
+     "y": 0.58
+    },
+    {
+     "structuurId": "botdeel-ramus-mandibulae",
+     "x": 0.83,
+     "y": 0.5
+    },
+    {
+     "structuurId": "botdeel-coronoideus-mandibulae",
+     "x": 0.84,
+     "y": 0.23
+    },
+    {
+     "structuurId": "botdeel-condylaris-mandibulae",
+     "x": 0.9,
+     "y": 0.36
+    },
+    {
+     "structuurId": "botdeel-incisura-mandibulae",
+     "x": 0.84,
+     "y": 0.31
+    },
+    {
+     "structuurId": "botdeel-foramen-mandibulae",
+     "x": 0.77,
+     "y": 0.45
+    },
+    {
+     "structuurId": "botdeel-lingula-mandibulae",
+     "x": 0.76,
+     "y": 0.43
+    },
+    {
+     "structuurId": "botdeel-tuberositas-pterygoidea",
+     "x": 0.81,
+     "y": 0.54
+    },
+    {
+     "structuurId": "botdeel-linea-mylohyoidea",
+     "x": 0.62,
+     "y": 0.43
+    },
+    {
+     "structuurId": "botdeel-spina-mentalis",
+     "x": 0.48,
+     "y": 0.39
+    },
+    {
+     "structuurId": "botdeel-fossa-digastrica",
+     "x": 0.44,
+     "y": 0.41
+    },
+    {
+     "structuurId": "botdeel-sulcus-mylohyoideus",
+     "x": 0.68,
+     "y": 0.5
+    },
+    {
+     "structuurId": "botdeel-canalis-mandibulae",
+     "x": 0.74,
+     "y": 0.5
+    }
+   ],
+   "maskers": [
+    {
+     "x": 0.04,
+     "y": 0.66,
+     "w": 0.9,
+     "h": 0.33
+    }
+   ],
+   "labelsGeschat": true
+  },
+  {
+   "id": "fig-h8-schedel-voor",
+   "bestand": "f8_4.png",
+   "titel": "Schedel, vooraanzicht",
+   "bron": "H8 dia 15",
+   "hoofdstuk": "H8",
+   "labels": [
+    {
+     "structuurId": "bot-frontale",
+     "x": 0.58,
+     "y": 0.21
+    },
+    {
+     "structuurId": "bot-zygomaticum",
+     "x": 0.85,
+     "y": 0.56
+    },
+    {
+     "structuurId": "bot-nasale",
+     "x": 0.57,
+     "y": 0.46
+    },
+    {
+     "structuurId": "bot-maxilla",
+     "x": 0.48,
+     "y": 0.65
+    },
+    {
+     "structuurId": "bot-mandibula",
+     "x": 0.53,
+     "y": 0.92
+    },
+    {
+     "structuurId": "botdeel-glabella",
+     "x": 0.62,
+     "y": 0.41
+    },
+    {
+     "structuurId": "botdeel-incisura-supraorbitalis",
+     "x": 0.45,
+     "y": 0.39
+    },
+    {
+     "structuurId": "botdeel-foramen-infraorbitale",
+     "x": 0.49,
+     "y": 0.59
+    },
+    {
+     "structuurId": "botdeel-apertura-piriformis",
+     "x": 0.57,
+     "y": 0.63
+    },
+    {
+     "structuurId": "botdeel-spina-nasalis-anterior",
+     "x": 0.61,
+     "y": 0.66
+    },
+    {
+     "structuurId": "botdeel-foramen-mentale",
+     "x": 0.74,
+     "y": 0.9
+    },
+    {
+     "structuurId": "botdeel-tuberositas-masseterica",
+     "x": 0.41,
+     "y": 0.87
+    },
+    {
+     "structuurId": "botdeel-alveolaris-maxillae",
+     "x": 0.5,
+     "y": 0.73
+    }
+   ],
+   "maskers": [
+    {
+     "x": 0.01,
+     "y": 0.09,
+     "w": 0.3,
+     "h": 0.7
+    }
+   ],
+   "labelsGeschat": true
+  },
+  {
+   "id": "fig-h8-schedel-zij",
+   "bestand": "f8_6.png",
+   "titel": "Schedel, zijaanzicht",
+   "bron": "H8 dia 19",
+   "hoofdstuk": "H8",
+   "labels": [
+    {
+     "structuurId": "bot-parietale",
+     "x": 0.67,
+     "y": 0.33
+    },
+    {
+     "structuurId": "sutura-coronalis",
+     "x": 0.58,
+     "y": 0.17
+    },
+    {
+     "structuurId": "sutura-lambdoidea",
+     "x": 0.95,
+     "y": 0.49
+    },
+    {
+     "structuurId": "sutura-squamosa",
+     "x": 0.81,
+     "y": 0.45
+    },
+    {
+     "structuurId": "sutura-parietomastoidea",
+     "x": 0.88,
+     "y": 0.55
+    },
+    {
+     "structuurId": "botdeel-arcus-zygomaticus",
+     "x": 0.6,
+     "y": 0.63
+    },
+    {
+     "structuurId": "botdeel-processus-styloideus",
+     "x": 0.68,
+     "y": 0.75
+    },
+    {
+     "structuurId": "botdeel-condylaris-mandibulae",
+     "x": 0.66,
+     "y": 0.66
+    },
+    {
+     "structuurId": "botdeel-meatus-acusticus-externus",
+     "x": 0.71,
+     "y": 0.65
+    },
+    {
+     "structuurId": "botdeel-coronoideus-mandibulae",
+     "x": 0.54,
+     "y": 0.7
+    },
+    {
+     "structuurId": "botdeel-angulus-mandibulae",
+     "x": 0.62,
+     "y": 0.95
+    },
+    {
+     "structuurId": "botdeel-corpus-mandibulae",
+     "x": 0.48,
+     "y": 0.93
+    },
+    {
+     "structuurId": "botdeel-foramen-mentale",
+     "x": 0.41,
+     "y": 0.94
+    },
+    {
+     "structuurId": "botdeel-spina-nasalis-anterior",
+     "x": 0.35,
+     "y": 0.63
+    },
+    {
+     "structuurId": "bot-nasale",
+     "x": 0.375,
+     "y": 0.46
+    },
+    {
+     "structuurId": "bot-frontale",
+     "x": 0.42,
+     "y": 0.29
+    },
+    {
+     "structuurId": "bot-temporale",
+     "x": 0.66,
+     "y": 0.52
+    },
+    {
+     "structuurId": "botdeel-alveolaris-maxillae",
+     "x": 0.36,
+     "y": 0.72
+    },
+    {
+     "structuurId": "botdeel-tuber-maxillae",
+     "x": 0.48,
+     "y": 0.7
+    },
+    {
+     "structuurId": "botdeel-ala-major",
+     "x": 0.53,
+     "y": 0.49
+    },
+    {
+     "structuurId": "sutura-temporozygomatica",
+     "x": 0.5,
+     "y": 0.62
+    }
+   ],
+   "maskers": [
+    {
+     "x": 0.02,
+     "y": 0.13,
+     "w": 0.27,
+     "h": 0.8
+    }
+   ],
+   "labelsGeschat": true
+  },
+  {
+   "id": "fig-h8-schedel-achter",
+   "bestand": "f8_7.png",
+   "titel": "Schedel, achteraanzicht",
+   "bron": "H8 dia 21",
+   "hoofdstuk": "H8",
+   "labels": [
+    {
+     "structuurId": "sutura-sagittalis",
+     "x": 0.54,
+     "y": 0.27
+    },
+    {
+     "structuurId": "bot-parietale",
+     "x": 0.33,
+     "y": 0.33
+    },
+    {
+     "structuurId": "bot-occipitale",
+     "x": 0.55,
+     "y": 0.49
+    },
+    {
+     "structuurId": "sutura-lambdoidea",
+     "x": 0.37,
+     "y": 0.5
+    },
+    {
+     "structuurId": "botdeel-protuberantia-occipitalis-externa",
+     "x": 0.535,
+     "y": 0.62
+    },
+    {
+     "structuurId": "botdeel-processus-mastoideus",
+     "x": 0.31,
+     "y": 0.72
+    },
+    {
+     "structuurId": "botdeel-linea-nuchae-superior",
+     "x": 0.63,
+     "y": 0.65
+    },
+    {
+     "structuurId": "botdeel-linea-nuchae-inferior",
+     "x": 0.45,
+     "y": 0.67
+    },
+    {
+     "structuurId": "botdeel-crista-occipitalis-externa",
+     "x": 0.48,
+     "y": 0.75
+    },
+    {
+     "structuurId": "botdeel-incisura-mastoidea",
+     "x": 0.37,
+     "y": 0.68
+    },
+    {
+     "structuurId": "sutura-occipitomastoidea",
+     "x": 0.7,
+     "y": 0.61
+    }
+   ],
+   "maskers": [
+    {
+     "x": 0.08,
+     "y": 0.1,
+     "w": 0.2,
+     "h": 0.8
+    },
+    {
+     "x": 0.73,
+     "y": 0.1,
+     "w": 0.27,
+     "h": 0.8
+    },
+    {
+     "x": 0.6,
+     "y": 0.0,
+     "w": 0.2,
+     "h": 0.07
+    }
+   ],
+   "labelsGeschat": true
+  },
+  {
+   "id": "fig-h8-schedelbasis",
+   "bestand": "f8_8.png",
+   "titel": "Schedelbasis (onderaanzicht)",
+   "bron": "H8 dia 23",
+   "hoofdstuk": "H8",
+   "labels": [
+    {
+     "structuurId": "botdeel-foramen-incisivum",
+     "x": 0.55,
+     "y": 0.15
+    },
+    {
+     "structuurId": "sutura-palatina-mediana",
+     "x": 0.56,
+     "y": 0.23
+    },
+    {
+     "structuurId": "bot-vomer",
+     "x": 0.57,
+     "y": 0.47
+    },
+    {
+     "structuurId": "botdeel-choanae",
+     "x": 0.53,
+     "y": 0.4
+    },
+    {
+     "structuurId": "botdeel-foramen-palatinum-majus",
+     "x": 0.5,
+     "y": 0.33
+    },
+    {
+     "structuurId": "botdeel-foramen-palatinum-minus",
+     "x": 0.5,
+     "y": 0.37
+    },
+    {
+     "structuurId": "botdeel-lamina-medialis-pterygoidei",
+     "x": 0.455,
+     "y": 0.44
+    },
+    {
+     "structuurId": "botdeel-lamina-lateralis-pterygoidei",
+     "x": 0.69,
+     "y": 0.48
+    },
+    {
+     "structuurId": "botdeel-tuber-maxillae",
+     "x": 0.44,
+     "y": 0.36
+    },
+    {
+     "structuurId": "bot-zygomaticum",
+     "x": 0.78,
+     "y": 0.3
+    },
+    {
+     "structuurId": "botdeel-foramen-lacerum",
+     "x": 0.515,
+     "y": 0.54
+    },
+    {
+     "structuurId": "botdeel-canalis-caroticus",
+     "x": 0.466,
+     "y": 0.59
+    },
+    {
+     "structuurId": "botdeel-foramen-jugulare",
+     "x": 0.405,
+     "y": 0.65
+    },
+    {
+     "structuurId": "botdeel-foramen-magnum",
+     "x": 0.54,
+     "y": 0.725
+    },
+    {
+     "structuurId": "botdeel-palatinus-maxillae",
+     "x": 0.55,
+     "y": 0.2
+    }
+   ],
+   "maskers": [
+    {
+     "x": 0.015,
+     "y": 0.115,
+     "w": 0.25,
+     "h": 0.46
+    }
+   ],
+   "labelsGeschat": true
+  },
+  {
+   "id": "fig-h8-hyoid",
+   "bestand": "f8_11.png",
+   "titel": "Os hyoideum",
+   "bron": "H8 dia 34",
+   "hoofdstuk": "H8",
+   "labels": [
+    {
+     "structuurId": "botdeel-majus-hyoid",
+     "x": 0.08,
+     "y": 0.18
+    },
+    {
+     "structuurId": "botdeel-minus-hyoid",
+     "x": 0.28,
+     "y": 0.6
+    },
+    {
+     "structuurId": "botdeel-corpus-hyoid",
+     "x": 0.53,
+     "y": 0.72
+    }
+   ],
+   "maskers": [
+    {
+     "x": 0.25,
+     "y": 0.0,
+     "w": 0.45,
+     "h": 0.24
+    },
+    {
+     "x": 0.3,
+     "y": 0.25,
+     "w": 0.4,
+     "h": 0.22
+    },
+    {
+     "x": 0.42,
+     "y": 0.46,
+     "w": 0.28,
+     "h": 0.14
+    }
+   ],
+   "labelsGeschat": true
+  },
+  {
+   "id": "fig-h8-infrahyoid",
+   "bestand": "f8_14.jpg",
+   "titel": "Infrahyoïdale spieren",
+   "bron": "H8 dia 47",
+   "hoofdstuk": "H8",
+   "labels": [
+    {
+     "structuurId": "bot-hyoideum",
+     "x": 0.47,
+     "y": 0.38
+    },
+    {
+     "structuurId": "begrip-thyroidea",
+     "x": 0.49,
+     "y": 0.48
+    },
+    {
+     "structuurId": "m-omohyoideus",
+     "x": 0.41,
+     "y": 0.52
+    },
+    {
+     "structuurId": "begrip-cricoidea",
+     "x": 0.49,
+     "y": 0.567
+    },
+    {
+     "structuurId": "m-sternohyoideus",
+     "x": 0.43,
+     "y": 0.63
+    },
+    {
+     "structuurId": "vat-jugularis-interna",
+     "x": 0.66,
+     "y": 0.366
+    },
+    {
+     "structuurId": "m-thyrohyoideus",
+     "x": 0.57,
+     "y": 0.435
+    },
+    {
+     "structuurId": "vat-carotis-communis",
+     "x": 0.62,
+     "y": 0.476
+    },
+    {
+     "structuurId": "m-sternothyroideus",
+     "x": 0.57,
+     "y": 0.557
+    }
+   ],
+   "maskers": [
+    {
+     "x": 0.0,
+     "y": 0.36,
+     "w": 0.19,
+     "h": 0.3
+    },
+    {
+     "x": 0.78,
+     "y": 0.33,
+     "w": 0.22,
+     "h": 0.25
+    },
+    {
+     "x": 0.0,
+     "y": 0.93,
+     "w": 1.0,
+     "h": 0.07
+    }
+   ],
+   "labelsGeschat": true
+  },
+  {
+   "id": "fig-h8-plexus",
+   "bestand": "f8_17.png",
+   "titel": "Plexus cervicalis",
+   "bron": "H8 dia 59",
+   "hoofdstuk": "H8",
+   "labels": [
+    {
+     "structuurId": "nerv-xii-hypoglossus",
+     "x": 0.125,
+     "y": 0.31
+    },
+    {
+     "structuurId": "nerv-transversus-colli",
+     "x": 0.13,
+     "y": 0.52
+    },
+    {
+     "structuurId": "nerv-radix-inferior",
+     "x": 0.22,
+     "y": 0.72
+    },
+    {
+     "structuurId": "nerv-radix-superior",
+     "x": 0.17,
+     "y": 0.71
+    },
+    {
+     "structuurId": "nerv-supraclaviculares",
+     "x": 0.26,
+     "y": 0.92
+    },
+    {
+     "structuurId": "nerv-phrenicus",
+     "x": 0.32,
+     "y": 0.92
+    },
+    {
+     "structuurId": "nerv-xi-accessorius",
+     "x": 0.45,
+     "y": 0.45
+    },
+    {
+     "structuurId": "nerv-auricularis-magnus",
+     "x": 0.5,
+     "y": 0.28
+    },
+    {
+     "structuurId": "nerv-occipitalis-minor",
+     "x": 0.55,
+     "y": 0.32
+    }
+   ],
+   "maskers": [
+    {
+     "x": 0.69,
+     "y": 0.115,
+     "w": 0.28,
+     "h": 0.4
+    }
+   ],
+   "labelsGeschat": true
+  },
+  {
+   "id": "fig-h8-huidtakken",
+   "bestand": "f8_18.png",
+   "titel": "Huidtakken van de plexus cervicalis",
+   "bron": "H8 dia 62",
+   "hoofdstuk": "H8",
+   "labels": [
+    {
+     "structuurId": "nerv-transversus-colli",
+     "x": 0.52,
+     "y": 0.44
+    },
+    {
+     "structuurId": "nerv-occipitalis-minor",
+     "x": 0.57,
+     "y": 0.31
+    },
+    {
+     "structuurId": "nerv-auricularis-magnus",
+     "x": 0.55,
+     "y": 0.36
+    },
+    {
+     "structuurId": "nerv-xi-accessorius",
+     "x": 0.59,
+     "y": 0.45
+    },
+    {
+     "structuurId": "m-trapezius",
+     "x": 0.63,
+     "y": 0.6
+    },
+    {
+     "structuurId": "m-sternocleidomastoideus",
+     "x": 0.43,
+     "y": 0.71
+    },
+    {
+     "structuurId": "nerv-supraclaviculares",
+     "x": 0.51,
+     "y": 0.81
+    }
+   ],
+   "maskers": [
+    {
+     "x": 0.04,
+     "y": 0.19,
+     "w": 0.26,
+     "h": 0.05
+    },
+    {
+     "x": 0.04,
+     "y": 0.68,
+     "w": 0.28,
+     "h": 0.05
+    },
+    {
+     "x": 0.75,
+     "y": 0.27,
+     "w": 0.23,
+     "h": 0.05
+    },
+    {
+     "x": 0.75,
+     "y": 0.32,
+     "w": 0.23,
+     "h": 0.05
+    },
+    {
+     "x": 0.77,
+     "y": 0.42,
+     "w": 0.21,
+     "h": 0.05
+    },
+    {
+     "x": 0.78,
+     "y": 0.58,
+     "w": 0.2,
+     "h": 0.05
+    },
+    {
+     "x": 0.45,
+     "y": 0.95,
+     "w": 0.25,
+     "h": 0.05
+    }
+   ],
+   "labelsGeschat": true
+  },
+  {
+   "id": "fig-h8-suprahyoid",
+   "bestand": "f8_20.jpg",
+   "titel": "Suprahyoïdale spieren (lateraal)",
+   "bron": "H8 dia 71",
+   "hoofdstuk": "H8",
+   "labels": [
+    {
+     "structuurId": "m-stylohyoideus",
+     "x": 0.54,
+     "y": 0.43
+    },
+    {
+     "structuurId": "m-mylohyoideus",
+     "x": 0.62,
+     "y": 0.44
+    },
+    {
+     "structuurId": "m-digastricus-venter-anterior",
+     "x": 0.68,
+     "y": 0.47
+    },
+    {
+     "structuurId": "m-digastricus-venter-posterior",
+     "x": 0.44,
+     "y": 0.4
+    },
+    {
+     "structuurId": "m-thyrohyoideus",
+     "x": 0.51,
+     "y": 0.565
+    },
+    {
+     "structuurId": "m-omohyoideus",
+     "x": 0.47,
+     "y": 0.67
+    },
+    {
+     "structuurId": "m-geniohyoideus",
+     "x": 0.67,
+     "y": 0.51
+    },
+    {
+     "structuurId": "bot-hyoideum",
+     "x": 0.58,
+     "y": 0.54
+    },
+    {
+     "structuurId": "m-sternothyroideus",
+     "x": 0.52,
+     "y": 0.865
+    },
+    {
+     "structuurId": "m-sternohyoideus",
+     "x": 0.58,
+     "y": 0.9
+    },
+    {
+     "structuurId": "begrip-thyroidea",
+     "x": 0.585,
+     "y": 0.67
+    },
+    {
+     "structuurId": "begrip-cricoidea",
+     "x": 0.57,
+     "y": 0.78
+    },
+    {
+     "structuurId": "bot-mandibula",
+     "x": 0.49,
+     "y": 0.32
+    }
+   ],
+   "maskers": [
+    {
+     "x": 0.43,
+     "y": 0.05,
+     "w": 0.12,
+     "h": 0.06
+    },
+    {
+     "x": 0.58,
+     "y": 0.02,
+     "w": 0.14,
+     "h": 0.11
+    },
+    {
+     "x": 0.76,
+     "y": 0.36,
+     "w": 0.23,
+     "h": 0.09
+    },
+    {
+     "x": 0.76,
+     "y": 0.45,
+     "w": 0.22,
+     "h": 0.09
+    },
+    {
+     "x": 0.7,
+     "y": 0.53,
+     "w": 0.24,
+     "h": 0.06
+    },
+    {
+     "x": 0.69,
+     "y": 0.6,
+     "w": 0.15,
+     "h": 0.06
+    },
+    {
+     "x": 0.64,
+     "y": 0.64,
+     "w": 0.32,
+     "h": 0.05
+    },
+    {
+     "x": 0.65,
+     "y": 0.69,
+     "w": 0.2,
+     "h": 0.05
+    },
+    {
+     "x": 0.64,
+     "y": 0.77,
+     "w": 0.2,
+     "h": 0.05
+    },
+    {
+     "x": 0.62,
+     "y": 0.85,
+     "w": 0.24,
+     "h": 0.1
+    },
+    {
+     "x": 0.23,
+     "y": 0.84,
+     "w": 0.25,
+     "h": 0.05
+    },
+    {
+     "x": 0.06,
+     "y": 0.45,
+     "w": 0.2,
+     "h": 0.1
+    },
+    {
+     "x": 0.03,
+     "y": 0.54,
+     "w": 0.22,
+     "h": 0.05
+    },
+    {
+     "x": 0.0,
+     "y": 0.62,
+     "w": 0.22,
+     "h": 0.05
+    }
+   ],
+   "labelsGeschat": true
+  }
+ ],
+ "functievragen": [
+  {
+   "id": "func-h8-01",
+   "beweging": "Contralaterale rotatie van het hoofd (gezicht naar de andere kant)",
+   "regio": "hoofd/hals",
+   "primair": [
+    "m-sternocleidomastoideus"
+   ],
+   "bron": "H8 dia 42",
+   "secundair": [
+    "m-longus-colli"
+   ]
+  },
+  {
+   "id": "func-h8-02",
+   "beweging": "Het hyoid en de larynx heffen bij het slikken",
+   "regio": "hals",
+   "primair": [
+    "m-stylohyoideus",
+    "m-digastricus",
+    "m-mylohyoideus",
+    "m-geniohyoideus"
+   ],
+   "bron": "H8 dia 71"
+  },
+  {
+   "id": "func-h8-03",
+   "beweging": "Het hyoid en de larynx omlaag trekken na het slikken",
+   "regio": "hals",
+   "primair": [
+    "m-sternohyoideus",
+    "m-omohyoideus",
+    "m-sternothyroideus",
+    "m-thyrohyoideus"
+   ],
+   "bron": "H8 dia 46"
+  },
+  {
+   "id": "func-h8-04",
+   "beweging": "Hulpademhaling: rib 1 en 2 optrekken",
+   "regio": "hals",
+   "primair": [
+    "m-scalenus-anterior",
+    "m-scalenus-medius",
+    "m-scalenus-posterior"
+   ],
+   "bron": "H8 dia 47",
+   "secundair": [
+    "m-sternocleidomastoideus"
+   ]
+  },
+  {
+   "id": "func-h8-05",
+   "beweging": "Flexie van het hoofd (naar voren knikken)",
+   "regio": "hoofd/hals",
+   "primair": [
+    "m-longus-capitis",
+    "m-rectus-capitis-anterior"
+   ],
+   "bron": "H8 dia 57",
+   "secundair": [
+    "m-sternocleidomastoideus"
+   ]
+  },
+  {
+   "id": "func-h8-06",
+   "beweging": "De mondhoek omlaag trekken",
+   "regio": "gelaat",
+   "primair": [
+    "m-depressor-anguli-oris",
+    "m-platysma"
+   ],
+   "bron": "H8 dia 74"
+  },
+  {
+   "id": "func-h8-07",
+   "beweging": "De bovenlip heffen",
+   "regio": "gelaat",
+   "primair": [
+    "m-levator-labii-superioris",
+    "m-levator-labii-superioris-alaeque-nasi",
+    "m-zygomaticus-minor"
+   ],
+   "bron": "H8 dia 74"
+  },
+  {
+   "id": "func-h8-08",
+   "beweging": "De ogen sluiten",
+   "regio": "gelaat",
+   "primair": [
+    "m-orbicularis-oculi"
+   ],
+   "bron": "H8 dia 74"
+  },
+  {
+   "id": "func-h8-09",
+   "beweging": "De mond sluiten (lippen vormen)",
+   "regio": "gelaat",
+   "primair": [
+    "m-orbicularis-oris"
+   ],
+   "bron": "H8 dia 74"
+  },
+  {
+   "id": "func-h8-10",
+   "beweging": "De mond openen",
+   "regio": "hoofd/hals",
+   "primair": [
+    "m-digastricus-venter-anterior"
+   ],
+   "bron": "H8 dia 71"
+  },
+  {
+   "id": "func-h8-11",
+   "beweging": "Het hoofd zijwaarts buigen naar dezelfde kant",
+   "regio": "hoofd/hals",
+   "primair": [
+    "m-rectus-capitis-lateralis"
+   ],
+   "bron": "H8 dia 57",
+   "secundair": [
+    "m-sternocleidomastoideus"
+   ]
+  }
+ ],
+ "casussen": [
+  {
+   "id": "casus-h8-01",
+   "tekst": "Een patiënt heeft na een val een letsel van de n. phrenicus aan beide kanten.",
+   "vraag": "Wat zie je, en welke spieren nemen het over?",
+   "antwoord": "Het diafragma valt uit (C3–C5). De patiënt moet met de hulpademhalingsspieren ademen (scaleni, sternocleidomastoideus, pectoralis minor, serratus anterior): oppervlakkig en hoog, wat niet vol te houden is; zo'n patiënt moet beademd worden.",
+   "bron": "samenvatting H8, oefenvraag 2",
+   "hoofdstuk": "H8"
+  },
+  {
+   "id": "casus-h8-02",
+   "tekst": "Een rechtshandige tennisspeler draait zijn hoofd naar links.",
+   "vraag": "Welke m. sternocleidomastoideus werkt, en waarom?",
+   "antwoord": "De rechter. Unilaterale contractie geeft een contralaterale rotatie (en een homolaterale lateroflexie met lichte extensie van het hoofd): de mastoidaanhechting wordt naar het rechter sternum/clavicula getrokken, waardoor het gezicht naar links draait.",
+   "bron": "samenvatting H8, oefenvraag 3",
+   "hoofdstuk": "H8"
+  },
+  {
+   "id": "casus-h8-03",
+   "tekst": "Je ziet een genummerde tekening van de binnenkant van de mandibula.",
+   "vraag": "Wat is de lingula en waarom is ze klinisch belangrijk?",
+   "antwoord": "De lingula mandibulae (spyx) is het tongetje dat het foramen mandibulae overdekt. De tandarts voelt ze in de mond en spuit daar de verdoving voor de n. alveolaris inferior, zodat de ondertanden en (via de n. mentalis) de kin verdoofd zijn.",
+   "bron": "samenvatting H8, oefenvraag 9",
+   "hoofdstuk": "H8"
+  },
+  {
+   "id": "casus-h8-04",
+   "tekst": "Een anesthesist plaatst een subclaviakatheter ter hoogte van rib 1.",
+   "vraag": "Welke structuren lopen vóór, op en achter de m. scalenus anterior ter hoogte van rib 1?",
+   "antwoord": "Vóór: de v. subclavia. Op de voorvlakte: de n. phrenicus (C3–C5). Erachter, tussen scalenus anterior en medius: de a. subclavia en daarboven de plexus brachialis.",
+   "bron": "samenvatting H8, oefenvraag 10",
+   "hoofdstuk": "H8"
+  },
+  {
+   "id": "casus-h8-05",
+   "tekst": "Je moet de innervatie van de m. digastricus uitleggen.",
+   "vraag": "Welke zenuwen bezenuwen de twee buiken van de m. digastricus, en waarom?",
+   "antwoord": "De venter posterior wordt bezenuwd door de n. facialis (VII), die vlak bij de incisura mastoidea uit de schedel komt; de venter anterior door de n. mandibularis (V3), net als de mylohyoideus waar hij naast ligt. Beide buiken heffen het hyoid; de voorste opent ook de mond.",
+   "bron": "samenvatting H8, oefenvraag 11",
+   "hoofdstuk": "H8"
+  },
+  {
+   "id": "casus-h8-06",
+   "tekst": "Een patiënt heeft na een halsklieruitruiming moeite om zijn arm boven het hoofd te heffen en een hangende schouder.",
+   "vraag": "Welke zenuw is geraakt?",
+   "antwoord": "De n. accessorius (XI), die door de sternocleidomastoideus naar de trapezius loopt in de achterste halsdriehoek. Zonder trapezius geen laterorotatie (opwaartse rotatie) van de scapula, dus geen abductie boven 90°.",
+   "bron": "samenvatting H8, oefenvraag 13",
+   "hoofdstuk": "H8"
+  },
+  {
+   "id": "casus-h8-07",
+   "tekst": "Een patiënt krijgt een parotisoperatie; daarbij wordt de n. auricularis magnus soms doorgenomen.",
+   "vraag": "Wat merkt de patiënt, en hoe loopt het af?",
+   "antwoord": "Een doof oor (gevoel van de oorschelp en de huid over parotis en mastoid), dat na ongeveer een jaar herstelt.",
+   "bron": "samenvatting H8, pagina 78 (les)",
+   "hoofdstuk": "H8"
+  },
+  {
+   "id": "casus-h8-08",
+   "tekst": "Een pasgeborene heeft een slappe luchtweg met stridor; de huid boven de clavicula wordt naar binnen gezogen.",
+   "vraag": "Welke spieren worden als hulpademhalingsspieren ingezet?",
+   "antwoord": "De scalenusspieren (scalenus anterior, medius en posterior): zij trekken rib 1 en 2 op.",
+   "bron": "samenvatting H8, pagina 77",
+   "hoofdstuk": "H8"
+  },
+  {
+   "id": "casus-h8-09",
+   "tekst": "Een patiënt heeft acute verstikking door een tongzwelling bij anafylaxie.",
+   "vraag": "Waar kan je een noodopening maken in de luchtweg?",
+   "antwoord": "Net onder de adamsappel liggen de luchtwegen oppervlakkig: een snede in het lig. cricothyroideum (coniotomie) of in de trachea (tracheotomie).",
+   "bron": "samenvatting H8, pagina 76 (les)",
+   "hoofdstuk": "H8"
+  },
+  {
+   "id": "casus-h8-10",
+   "tekst": "Een patiënt heeft een eenzijdige occipitale hoofdpijn met drukpijn op het achterhoofd.",
+   "vraag": "Welke zenuw kan geklemd zitten en waar?",
+   "antwoord": "De n. occipitalis major (C2, ramus posterior), geklemd tussen hypertone nekspieren.",
+   "bron": "samenvatting H8, pagina 79 (les)",
+   "hoofdstuk": "H8"
+  }
+ ],
+ "volgordes": [
+  {
+   "id": "volg-h8-01",
+   "titel": "Lagen van de scalp",
+   "vraag": "Zet de lagen van de scalp in de juiste volgorde, van buiten naar binnen (SCALP).",
+   "items": [
+    "Huid",
+    "Dens bindweefsel",
+    "Galea aponeurotica (met occipitofrontalis)",
+    "Losmazig bindweefsel",
+    "Periost (pericranium)"
+   ],
+   "bron": "H8 dia 74",
+   "hoofdstuk": "H8"
+  },
+  {
+   "id": "volg-h8-02",
+   "titel": "Lagen van het schedeldak",
+   "vraag": "Zet de lagen van het schedeldak in de juiste volgorde, van buiten naar binnen.",
+   "items": [
+    "Lamina externa",
+    "Diploë",
+    "Lamina interna"
+   ],
+   "bron": "H8 dia 5",
+   "hoofdstuk": "H8"
+  },
+  {
+   "id": "volg-h8-03",
+   "titel": "Fascielagen van de hals",
+   "vraag": "Zet de bladen van de fascia cervicalis in de juiste volgorde, van oppervlakkig naar diep.",
+   "items": [
+    "Lamina superficialis",
+    "Lamina pretrachealis",
+    "Lamina prevertebralis"
+   ],
+   "bron": "H8 dia 42",
+   "hoofdstuk": "H8"
+  },
+  {
+   "id": "volg-h8-04",
+   "titel": "De twaalf hersenzenuwen",
+   "vraag": "Zet de hersenzenuwen in de juiste volgorde (I tot XII).",
+   "items": [
+    "n. olfactorius",
+    "n. opticus",
+    "n. oculomotorius",
+    "n. trochlearis",
+    "n. trigeminus",
+    "n. abducens",
+    "n. facialis",
+    "n. vestibulocochlearis",
+    "n. glossopharyngeus",
+    "n. vagus",
+    "n. accessorius",
+    "n. hypoglossus"
+   ],
+   "bron": "H8 dia 24",
+   "hoofdstuk": "H8"
+  },
+  {
+   "id": "volg-h8-05",
+   "titel": "Rond de m. scalenus anterior (rib 1)",
+   "vraag": "Zet de structuren van voor naar achter bij de m. scalenus anterior ter hoogte van rib 1.",
+   "items": [
+    "v. subclavia",
+    "m. scalenus anterior (met n. phrenicus op de voorvlakte)",
+    "a. subclavia",
+    "plexus brachialis"
+   ],
+   "bron": "H8 dia 47",
+   "hoofdstuk": "H8"
+  }
+ ],
+ "leerstukken": [
+  {
+   "id": "ls-h8-01",
+   "titel": "Compartimenten van hoofd en hals",
+   "tekst": "Het hoofd bestaat uit twee delen. Het cranium cerebrale (hersenschedel, neurocranium) is de beschermende 'doos' voor de hersenen en de hersenvliezen; de bodem is de schedelbasis, met openingen voor zenuwen en bloedvaten. Het cranium viscerale (gelaatsschedel) bevat de oogkassen, de neusholte (nares vooraan, choanae achteraan), de neusbijholten en de mondholte met de tong. De grens tussen beide loopt van het orbitadak naar de meatus acusticus externus. De keelholte (pharynx) heeft drie delen: nasopharynx (achter de neus), oropharynx (achter de mond) en laryngopharynx (achter het strottenhoofd). De nek is het achterste deel, de hals het voorste deel met luchtweg, voedselweg, de grote bloedvaten en het tongbeen.",
+   "structuurIds": [
+    "regio-cerebrale",
+    "regio-viscerale",
+    "regio-nasopharynx",
+    "regio-oropharynx",
+    "regio-laryngopharynx",
+    "regio-hoofd-hals"
+   ],
+   "bron": "H8 dia 12",
+   "hoofdstuk": "H8"
+  },
+  {
+   "id": "ls-h8-02",
+   "titel": "Het schedeldak en de suturen",
+   "tekst": "De schedelbeenderen van het dak zijn platte beenderen met een lamina externa (compacte cortex buiten), een lamina interna (cortex binnen) en daartussen het spongieuze diploë (Gr. diploé = dubbel; met beenmerg en bloedaanmaak). Ze zijn verbonden door suturen (Lat. sutura = naad): fibreuze, onbeweeglijke verbindingen. Sagittaal komt van sagitta = pijl, coronaal van corona = kroon, de sutura lambdoidea lijkt op de Griekse letter lambda. De meeste andere suturen heten naar de twee botten die ze verbinden.",
+   "structuurIds": [
+    "botdeel-lamina-externa",
+    "botdeel-diploe",
+    "botdeel-lamina-interna",
+    "begrip-sutura-begrip",
+    "sutura-sagittalis",
+    "sutura-coronalis",
+    "sutura-lambdoidea",
+    "sutura-squamosa",
+    "sutura-occipitomastoidea"
+   ],
+   "bron": "H8 dia 14",
+   "hoofdstuk": "H8",
+   "figuurId": "fig-h8-schedel-zij"
+  },
+  {
+   "id": "ls-h8-03",
+   "titel": "De schedel van voren",
+   "tekst": "Os frontale: arcus superciliares met daartussen de glabella, margo supraorbitalis met mediaal de incisura supraorbitalis. De benige neusrug bestaat uit de ossa nasalia en de processus frontalis van de maxilla. Os zygomaticum (jukbeen) vormt de laterale orbitarand. Maxilla: grootste deel van het cranium viscerale; onder de orbita ligt het foramen infraorbitale (gevoel van de wang); onderaan de processus alveolaris. Mandibula: protuberantia mentalis met tubercula mentalia en het foramen mentale waar de n. mentalis uitkomt.",
+   "structuurIds": [
+    "bot-frontale",
+    "botdeel-arcus-superciliaris",
+    "botdeel-glabella",
+    "botdeel-margo-supraorbitalis",
+    "botdeel-incisura-supraorbitalis",
+    "bot-nasale",
+    "bot-zygomaticum",
+    "bot-maxilla",
+    "botdeel-foramen-infraorbitale",
+    "botdeel-alveolaris-maxillae",
+    "botdeel-protuberantia-mentalis",
+    "botdeel-foramen-mentale",
+    "nerv-infraorbitalis",
+    "nerv-mentalis"
+   ],
+   "bron": "H8 dia 15",
+   "hoofdstuk": "H8",
+   "figuurId": "fig-h8-schedel-voor"
+  },
+  {
+   "id": "ls-h8-04",
+   "titel": "De mandibula in detail",
+   "tekst": "De mandibula heeft een horizontaal corpus en een opstijgende ramus, met de angulus ertussen. Op de buitenkant van de angulus ligt de tuberositas masseterica; de linea obliqua loopt van ramus naar corpus. De ramus eindigt vooraan in de processus coronoideus en achteraan in de processus condylaris met het caput op een collum; daartussen ligt de incisura mandibulae. Aan de binnenkant: foramen mandibulae (ingang van het canalis mandibulae voor de n. alveolaris inferior), de lingula mandibulae, de tuberositas pterygoidea, de linea mylohyoidea, de spina mentalis en de fossa digastrica.",
+   "structuurIds": [
+    "botdeel-corpus-mandibulae",
+    "botdeel-ramus-mandibulae",
+    "botdeel-angulus-mandibulae",
+    "botdeel-tuberositas-masseterica",
+    "botdeel-obliqua-mandibulae",
+    "botdeel-coronoideus-mandibulae",
+    "botdeel-condylaris-mandibulae",
+    "botdeel-caput-mandibulae",
+    "botdeel-collum-mandibulae",
+    "botdeel-incisura-mandibulae",
+    "botdeel-foramen-mandibulae",
+    "botdeel-lingula-mandibulae",
+    "botdeel-tuberositas-pterygoidea",
+    "botdeel-linea-mylohyoidea",
+    "botdeel-fovea-sublingualis",
+    "botdeel-spina-mentalis",
+    "botdeel-fossa-digastrica",
+    "botdeel-canalis-mandibulae",
+    "nerv-alveolaris-inferior"
+   ],
+   "bron": "H8 dia 18",
+   "hoofdstuk": "H8",
+   "figuurId": "fig-h8-mandibula-binnen"
+  },
+  {
+   "id": "ls-h8-05",
+   "titel": "Zijaanzicht en achteraanzicht",
+   "tekst": "Lateraal zie je het os frontale, via de sutura coronalis verbonden met het os parietale; de sutura sagittalis verbindt beide pariëtale beenderen. De squama van het os temporale zit via de sutura squamosa aan het os parietale. De arcus zygomaticus bestaat uit de processus zygomaticus (os temporale) en de processus temporalis (zygoma). Achter de uitwendige gehoorgang ligt de processus mastoideus. Achteraan: protuberantia occipitalis externa, linea nuchae superior en inferior, crista occipitalis externa en het foramen magnum.",
+   "structuurIds": [
+    "sutura-coronalis",
+    "sutura-sagittalis",
+    "sutura-squamosa",
+    "botdeel-arcus-zygomaticus",
+    "botdeel-processus-mastoideus",
+    "botdeel-ala-major",
+    "botdeel-fossa-temporalis",
+    "botdeel-protuberantia-occipitalis-externa",
+    "botdeel-linea-nuchae-superior",
+    "botdeel-linea-nuchae-inferior",
+    "botdeel-crista-occipitalis-externa",
+    "botdeel-foramen-magnum",
+    "sutura-lambdoidea",
+    "sutura-occipitomastoidea"
+   ],
+   "bron": "H8 dia 19",
+   "hoofdstuk": "H8",
+   "figuurId": "fig-h8-schedel-achter"
+  },
+  {
+   "id": "ls-h8-06",
+   "titel": "Schedelbasis en harde verhemelte",
+   "tekst": "Vooraan ligt het harde verhemelte: de processus palatinus van de maxilla en de lamina horizontalis van het os palatinum, verbonden in de sutura palatina mediana. Verder: foramen incisivum, foramina palatina majus en minus, tuber maxillae, vomer, os ethmoidale (lamina cribrosa), os lacrimale en het os sphenoidale met zijn processus pterygoidei (lamina medialis en lateralis). Belangrijke openingen: foramen jugulare, canalis caroticus, foramen lacerum, foramen spinosum, foramen ovale.",
+   "structuurIds": [
+    "botdeel-palatinus-maxillae",
+    "botdeel-horizontalis-palatini",
+    "sutura-palatina-mediana",
+    "botdeel-foramen-incisivum",
+    "botdeel-foramen-palatinum-majus",
+    "botdeel-foramen-palatinum-minus",
+    "botdeel-tuber-maxillae",
+    "bot-vomer",
+    "bot-ethmoidale",
+    "botdeel-lamina-cribrosa",
+    "bot-lacrimale",
+    "bot-sphenoidale",
+    "botdeel-processus-pterygoideus",
+    "botdeel-condyli-occipitales",
+    "botdeel-foramen-jugulare",
+    "botdeel-canalis-caroticus",
+    "botdeel-foramen-lacerum",
+    "botdeel-foramen-spinosum",
+    "botdeel-foramen-ovale",
+    "botdeel-processus-styloideus"
+   ],
+   "bron": "H8 dia 23",
+   "hoofdstuk": "H8",
+   "figuurId": "fig-h8-schedelbasis"
+  },
+  {
+   "id": "ls-h8-07",
+   "titel": "De hersenzenuwen",
+   "tekst": "De twaalf hersenzenuwen: I n. olfactorius (reuk; lamina cribrosa) – II n. opticus (zicht; canalis opticus) – III n. oculomotorius, IV n. trochlearis en VI n. abducens (oogbewegingen) – V n. trigeminus (gevoel gelaat, kauwspieren) – VII n. facialis (mimische spieren, ook het platysma; door de parotis) – VIII n. vestibulocochlearis (gehoor en evenwicht) – IX n. glossopharyngeus – X n. vagus – XI n. accessorius (m. sternocleidomastoideus en trapezius) – XII n. hypoglossus (tong). Ezelsbrug: 'Op Ons Oude TuinTerras At Frans Verse Groenten Van Albert Heijn'.",
+   "structuurIds": [
+    "nerv-i-olfactorius",
+    "nerv-ii-opticus",
+    "nerv-iii-oculomotorius",
+    "nerv-iv-trochlearis",
+    "nerv-v-trigeminus",
+    "nerv-vi-abducens",
+    "nerv-vii-facialis",
+    "nerv-viii-vestibulocochlearis",
+    "nerv-ix-glossopharyngeus",
+    "nerv-x-vagus",
+    "nerv-xi-accessorius",
+    "nerv-xii-hypoglossus"
+   ],
+   "bron": "H8 dia 24",
+   "hoofdstuk": "H8"
+  },
+  {
+   "id": "ls-h8-08",
+   "titel": "Het kaakgewricht",
+   "tekst": "Een synoviaal gewricht tussen het caput mandibulae en de fossa mandibularis van het os temporale, met daarvoor het tuberculum articulare. Binnenin ligt een discus articularis die de holte in twee verdeelt. Het kapsel is zwak en wordt lateraal versterkt door het lig. laterale; het lig. stylomandibulare en het lig. sphenomandibulare geleiden de mandibula. Het gewricht doet een scharnierbeweging én een translatie (protrusie/retractie en zijwaarts).",
+   "structuurIds": [
+    "gewricht-articulatio-temporomandibularis",
+    "begrip-discus-articularis-tmg",
+    "botdeel-tuberculum-articulare",
+    "botdeel-fossa-mandibularis",
+    "lig-laterale-tmg",
+    "lig-stylomandibulare",
+    "lig-sphenomandibulare",
+    "m-pterygoideus-lateralis"
+   ],
+   "bron": "H8 dia 28",
+   "hoofdstuk": "H8"
+  },
+  {
+   "id": "ls-h8-09",
+   "titel": "Het os hyoideum",
+   "tekst": "Een klein U-vormig bot onder de mandibula en boven de larynx, los voelbaar boven je adamsappel. Corpus, twee cornua majora (achter) en twee cornua minora (boven). Het hangt niet aan een ander bot vast maar is het ankerpunt voor spieren: boven de mondbodem, onder de larynx (m. thyrohyoideus), het sternum (m. sternohyoideus) en de scapula (m. omohyoideus), achter de pharynx (m. constrictor pharyngis medius). Elke spier met '-hyoideus' in de naam hecht aan op het hyoid; het eerste deel van de naam zegt waar ze vandaan komt.",
+   "structuurIds": [
+    "bot-hyoideum",
+    "botdeel-majus-hyoid",
+    "botdeel-minus-hyoid",
+    "botdeel-corpus-hyoid",
+    "m-sternohyoideus",
+    "m-omohyoideus",
+    "m-thyrohyoideus",
+    "m-mylohyoideus",
+    "m-geniohyoideus",
+    "m-stylohyoideus",
+    "m-digastricus"
+   ],
+   "bron": "H8 dia 34",
+   "hoofdstuk": "H8",
+   "figuurId": "fig-h8-hyoid"
+  },
+  {
+   "id": "ls-h8-10",
+   "titel": "Halsspieren en fascielagen",
+   "tekst": "De halsspieren liggen in drie lagen, elk omgeven door een blad van de fascia cervicalis: lamina superficialis (oppervlakkig), lamina pretrachealis (middelste) en lamina prevertebralis (diep). Oppervlakkig: m. platysma, m. sternocleidomastoideus en m. trapezius. De achterste halsdriehoek ligt tussen SCM, trapezius en clavicula; de voorste tussen SCM, middellijn en mandibula; de fossa supraclavicularis minor tussen de twee koppen van de SCM.",
+   "structuurIds": [
+    "begrip-lamina-superficialis",
+    "begrip-lamina-pretrachealis",
+    "begrip-lamina-prevertebralis",
+    "m-platysma",
+    "m-sternocleidomastoideus",
+    "m-trapezius",
+    "regio-achterste-halsdriehoek",
+    "regio-voorste-halsdriehoek",
+    "regio-supraclavicularis-minor"
+   ],
+   "bron": "H8 dia 42",
+   "hoofdstuk": "H8"
+  },
+  {
+   "id": "ls-h8-11",
+   "titel": "Infrahyoïdale spieren",
+   "tekst": "Middelste laag, omgeven door de lamina pretrachealis. Ze trekken het hyoid en de larynx naar beneden na het slikken en worden bezenuwd door de ansa cervicalis (een lus van C1–C3). M. sternohyoideus, m. omohyoideus (twee buiken), m. sternothyroideus (dieper) en m. thyrohyoideus (C1 via de n. hypoglossus). Klinisch: net onder de adamsappel liggen de luchtwegen oppervlakkig (coniotomie in het lig. cricothyroideum).",
+   "structuurIds": [
+    "m-sternohyoideus",
+    "m-omohyoideus",
+    "m-sternothyroideus",
+    "m-thyrohyoideus",
+    "nerv-ansa-cervicalis",
+    "nerv-radix-superior",
+    "nerv-radix-inferior",
+    "lig-cricothyroideum",
+    "begrip-thyroidea",
+    "begrip-cricoidea",
+    "lig-transversum-scapulae"
+   ],
+   "bron": "H8 dia 46",
+   "hoofdstuk": "H8",
+   "figuurId": "fig-h8-infrahyoid"
+  },
+  {
+   "id": "ls-h8-12",
+   "titel": "Scalenusspieren en prevertebrale spieren",
+   "tekst": "Laterale groep (lamina prevertebralis): m. scalenus anterior (tuberculum anterius C3–C6 → tuberculum m. scaleni anterioris van rib 1; n. phrenicus op de voorvlakte), m. scalenus medius (C2–C7 → rib 1) en m. scalenus posterior (C4–C6 → rib 2). V. subclavia vóór de scalenus anterior; a. subclavia en plexus brachialis erachter. Prevertebraal: m. longus colli, m. longus capitis, m. rectus capitis anterior en lateralis.",
+   "structuurIds": [
+    "m-scalenus-anterior",
+    "m-scalenus-medius",
+    "m-scalenus-posterior",
+    "botdeel-tuberculum-scaleni-anterioris",
+    "vat-subclavia",
+    "vat-subclavia-a",
+    "nerv-brachialis",
+    "m-longus-colli",
+    "m-longus-capitis",
+    "m-rectus-capitis-anterior",
+    "m-rectus-capitis-lateralis",
+    "botdeel-tuberculum-caroticum",
+    "botdeel-pars-basilaris",
+    "botdeel-jugularis-occipitalis"
+   ],
+   "bron": "H8 dia 47",
+   "hoofdstuk": "H8"
+  },
+  {
+   "id": "ls-h8-13",
+   "titel": "De plexus cervicalis",
+   "tekst": "De plexus cervicalis bestaat uit de rami anteriores van C2–C4, met bijdragen van C1 en C5, en ligt in de achterste halsdriehoek. Spiertakken: n. phrenicus (C3–C5), ansa cervicalis (radix superior C1 en radix inferior C2–C3), korte takjes naar longus capitis/colli, scaleni, levator scapulae, en de ramus trapezius die met de n. accessorius meegaat. Huidtakken (rond de achterrand van de SCM): n. occipitalis minor (C2), n. auricularis magnus (C2–C3), n. transversus colli (C2–C3), nn. supraclaviculares (C3–C4).",
+   "structuurIds": [
+    "nerv-cervicalis",
+    "nerv-phrenicus",
+    "nerv-ansa-cervicalis",
+    "nerv-radix-superior",
+    "nerv-radix-inferior",
+    "nerv-occipitalis-minor",
+    "nerv-auricularis-magnus",
+    "nerv-transversus-colli",
+    "nerv-supraclaviculares",
+    "nerv-xi-accessorius"
+   ],
+   "bron": "H8 dia 59",
+   "hoofdstuk": "H8",
+   "figuurId": "fig-h8-plexus"
+  },
+  {
+   "id": "ls-h8-14",
+   "titel": "Rami posteriores en trigeminus",
+   "tekst": "Rami posteriores horen niet bij de plexus cervicalis maar zijn ook belangrijk: n. suboccipitalis (C1), n. occipitalis major (C2), n. occipitalis tertius (C3). Het gelaat en voorhoofd worden bezenuwd door de n. trigeminus (V) met drie takken: V1 n. ophthalmicus (nn. supraorbitalis en supratrochlearis), V2 n. maxillaris (n. infraorbitalis) en V3 n. mandibularis (n. alveolaris inferior, n. mentalis, n. auriculotemporalis; ook motorisch voor kauwspieren en mylohyoideus; later de n. lingualis).",
+   "structuurIds": [
+    "nerv-suboccipitalis",
+    "nerv-occipitalis-major",
+    "nerv-occipitalis-tertius",
+    "nerv-v-trigeminus",
+    "nerv-v1-ophthalmicus",
+    "nerv-v2-maxillaris",
+    "nerv-v3-mandibularis",
+    "nerv-supraorbitalis",
+    "nerv-supratrochlearis",
+    "nerv-infraorbitalis",
+    "nerv-alveolaris-inferior",
+    "nerv-mentalis",
+    "nerv-auriculotemporalis",
+    "nerv-lingualis",
+    "nerv-mylohyoideus"
+   ],
+   "bron": "H8 dia 65",
+   "hoofdstuk": "H8",
+   "figuurId": "fig-h8-huidtakken"
+  },
+  {
+   "id": "ls-h8-15",
+   "titel": "Suprahyoïdale spieren",
+   "tekst": "Ze heffen het hyoid en de larynx bij het slikken. M. stylohyoideus (n. facialis), m. digastricus (venter posterior: n. facialis; venter anterior: V3), m. mylohyoideus (mondbodem; V3), m. geniohyoideus (C1 via de n. hypoglossus). De facialis komt naast de processus styloideus en de incisura mastoidea uit de schedel en geeft daar takjes af aan de stylohyoideus en de venter posterior; de voorste buik ligt naast de mylohyoideus en krijgt dezelfde zenuw: V3.",
+   "structuurIds": [
+    "m-stylohyoideus",
+    "m-digastricus",
+    "m-digastricus-venter-posterior",
+    "m-digastricus-venter-anterior",
+    "m-mylohyoideus",
+    "m-geniohyoideus",
+    "botdeel-incisura-mastoidea",
+    "botdeel-processus-styloideus",
+    "nerv-vii-facialis",
+    "nerv-v3-mandibularis"
+   ],
+   "bron": "H8 dia 71",
+   "hoofdstuk": "H8",
+   "figuurId": "fig-h8-suprahyoid"
+  },
+  {
+   "id": "ls-h8-16",
+   "titel": "Mimische spieren en scalp",
+   "tekst": "Alle mimische spieren worden bezenuwd door de n. facialis (VII), die uit het mastoid komt en zich in de glandula parotis vertakt. M. orbicularis oris (sluit de mond), depressoren (m. depressor labii inferioris, m. depressor anguli oris, platysma), m. risorius, elevatoren (m. levator labii superioris alaeque nasi, m. levator labii superioris, mm. zygomatici), m. procerus, m. nasalis, m. orbicularis oculi, m. corrugator supercilii, m. occipitofrontalis met de galea aponeurotica. SCALP: huid, dens bindweefsel, galea aponeurotica, losmazig bindweefsel, pericranium.",
+   "structuurIds": [
+    "nerv-vii-facialis",
+    "m-orbicularis-oris",
+    "m-depressor-labii-inferioris",
+    "m-depressor-anguli-oris",
+    "m-risorius",
+    "m-levator-labii-superioris-alaeque-nasi",
+    "m-levator-labii-superioris",
+    "m-zygomaticus-major",
+    "m-zygomaticus-minor",
+    "m-procerus",
+    "m-nasalis",
+    "m-orbicularis-oculi",
+    "m-corrugator-supercilii",
+    "m-occipitofrontalis",
+    "begrip-galea",
+    "regio-scalp"
+   ],
+   "bron": "H8 dia 74",
+   "hoofdstuk": "H8"
+  }
+ ],
+ "lesuren": 16
+}

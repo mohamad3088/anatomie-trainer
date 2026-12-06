@@ -1,0 +1,816 @@
+{
+  "hoofdstuk": "H7",
+  "titel": "De buikwand",
+  "vak": "anatomie",
+  "structuren": [
+    {
+      "id": "begrip-abdomen",
+      "naam": "abdomen",
+      "type": "begrip",
+      "hoofdstuk": "H7",
+      "prof": "Wolthuis",
+      "eigenschappen": {
+        "inhoud": "De ruimte in de romp caudaal van het diafragma, onderaan doorlopend in het bekken. Van buiten naar binnen: huid, subcutane vetlaag, fascia van Scarpa, buikspieren, fascia transversalis, pariëtaal peritoneum."
+      },
+      "bron": "samenvatting H7 Algemeen",
+      "etymologie": "Lat. abdomen, mogelijk van abdere = verbergen"
+    },
+    {
+      "id": "begrip-scarpa",
+      "naam": "fascia van Scarpa",
+      "type": "begrip",
+      "hoofdstuk": "H7",
+      "prof": "Wolthuis",
+      "eigenschappen": {
+        "inhoud": "Membraneuze laag van het onderhuidse weefsel van de buikwand, onder het vet."
+      },
+      "bron": "samenvatting H7 Algemeen"
+    },
+    {
+      "id": "begrip-buikpers",
+      "naam": "buikpers",
+      "type": "begrip",
+      "hoofdstuk": "H7",
+      "prof": "Wolthuis",
+      "eigenschappen": {
+        "inhoud": "De buikspieren verhogen de intra-abdominale druk bij hoesten, braken, baren, plassen en defeceren en helpen bij geforceerde uitademing door de ingewanden en zo het diafragma omhoog te duwen."
+      },
+      "bron": "samenvatting H7 Algemeen"
+    },
+    {
+      "id": "begrip-segmentaal",
+      "naam": "segmentale bezenuwing van de buikwand",
+      "type": "begrip",
+      "hoofdstuk": "H7",
+      "prof": "Wolthuis",
+      "eigenschappen": {
+        "inhoud": "T5–L1; vanaf rib 7 lopen de intercostaalzenuwen niet meer omhoog maar naar de middellijn. Navel = T10, lies/scrotum/schaamlippen = L1; T4 ter hoogte van de tepels."
+      },
+      "bron": "samenvatting H7 Algemeen",
+      "ezelsbruggetje": "T10 = navel, L1 = lies (‘L1 = Lies’)."
+    },
+    {
+      "id": "begrip-linea-alba",
+      "naam": "linea alba",
+      "type": "begrip",
+      "hoofdstuk": "H7",
+      "prof": "Wolthuis",
+      "eigenschappen": {
+        "inhoud": "Middellijn waar de aponeurosen van de schuine buikspieren vervlechten, van processus xiphoideus tot pubis."
+      },
+      "bron": "samenvatting H7 Algemeen",
+      "etymologie": "Lat. = witte lijn"
+    },
+    {
+      "id": "begrip-aponeurose",
+      "naam": "aponeurose",
+      "type": "begrip",
+      "hoofdstuk": "H7",
+      "prof": "Wolthuis",
+      "eigenschappen": {
+        "inhoud": "Platte pees."
+      },
+      "bron": "samenvatting H7 Algemeen",
+      "etymologie": "Gr. apo = af + neuron = pees"
+    },
+    {
+      "id": "m-rectus-abdominis",
+      "naam": "m. rectus abdominis",
+      "type": "spier",
+      "hoofdstuk": "H7",
+      "prof": "Wolthuis",
+      "eigenschappen": {
+        "origo": "Crista pubica, tuberculum pubicum en symphysis pubis",
+        "insertie": "Processus xiphoideus en ribkraakbenen 5–7",
+        "innervatie": "nn. intercostales T7–T12",
+        "functie": [
+          "Buigt de romp; buikpers. Vezels verticaal, onderbroken door 3 à 4 intersectiones tendineae (‘six-pack’); ligt in de rectusschede; erachter loopt de a. epigastrica inferior."
+        ]
+      },
+      "bron": "samenvatting H7 Voorste en schuine buikspieren"
+    },
+    {
+      "id": "m-pyramidalis",
+      "naam": "m. pyramidalis",
+      "type": "spier",
+      "hoofdstuk": "H7",
+      "prof": "Wolthuis",
+      "eigenschappen": {
+        "origo": "Pubis",
+        "insertie": "Linea alba",
+        "functie": [
+          "Spant de linea alba aan; weinig belangrijk."
+        ]
+      },
+      "bron": "samenvatting H7 Voorste en schuine buikspieren"
+    },
+    {
+      "id": "m-obliquus-externus",
+      "naam": "m. obliquus externus abdominis",
+      "type": "spier",
+      "hoofdstuk": "H7",
+      "prof": "Wolthuis",
+      "eigenschappen": {
+        "origo": "Buitenkant van rib 5–12 (zaagtandvormig met m. serratus anterior rib 5–9 en m. latissimus dorsi rib 10–12)",
+        "insertie": "Aponeurose voor de rectus abdominis naar de linea alba en het labium externum van de crista iliaca",
+        "innervatie": "nn. intercostales T7–T12",
+        "functie": [
+          "Vezels van lateraal-boven-achter naar mediaal-onder-voor (handen in broekzakken, zoals de intercostales externi); buikpers, rompflexie en contralaterale rotatie."
+        ]
+      },
+      "bron": "samenvatting H7 Voorste en schuine buikspieren",
+      "verwar": [
+        "m-obliquus-internus"
+      ]
+    },
+    {
+      "id": "m-obliquus-internus",
+      "naam": "m. obliquus internus abdominis",
+      "type": "spier",
+      "hoofdstuk": "H7",
+      "prof": "Wolthuis",
+      "eigenschappen": {
+        "origo": "Linea intermedia van de crista iliaca, fascia thoracolumbalis en laterale 2/3 van het lig. inguinale",
+        "insertie": "Onderrand van rib 10–12; aponeurose (lamina anterior en posterior rond de rectus) naar de linea alba; crista pubica en pecten ossis pubis",
+        "innervatie": "T7–T12 en L1 (n. iliohypogastricus en n. ilioinguinalis)",
+        "functie": [
+          "Vezels waaieren naar voren en boven uit, loodrecht op de externus; buikpers, rompflexie en homolaterale rotatie."
+        ]
+      },
+      "bron": "samenvatting H7 Voorste en schuine buikspieren",
+      "letOp": [
+        "De lamina posterior loopt maar tot ongeveer 5 cm onder de navel; dat einde zie je van binnenuit als de linea arcuata. Niet verwarren met de linea arcuata van het os ilium (bekkeningang)."
+      ],
+      "verwar": [
+        "m-obliquus-externus"
+      ]
+    },
+    {
+      "id": "m-transversus-abdominis",
+      "naam": "m. transversus abdominis",
+      "type": "spier",
+      "hoofdstuk": "H7",
+      "prof": "Wolthuis",
+      "eigenschappen": {
+        "origo": "Fascia thoracolumbalis, labium internum van de crista iliaca, laterale 1/3 van het lig. inguinale en ribkraakbenen van de zes onderste ribben",
+        "insertie": "Aponeurose die mee de linea alba vormt; crista pubica en pecten",
+        "innervatie": "T7–L1",
+        "functie": [
+          "Dwarse vezels; diepste laag; buikpers."
+        ]
+      },
+      "bron": "samenvatting H7 Voorste en schuine buikspieren"
+    },
+    {
+      "id": "lig-inguinale",
+      "naam": "lig. inguinale",
+      "type": "ligament",
+      "hoofdstuk": "H7",
+      "prof": "Wolthuis",
+      "eigenschappen": {
+        "origo": "Spina iliaca anterior superior",
+        "insertie": "Tuberculum pubicum",
+        "functie": [
+          "Verdikte onderrand van de externusaponeurose (liesband); rolt naar achteren om tot een goot."
+        ]
+      },
+      "bron": "samenvatting H7 Voorste en schuine buikspieren"
+    },
+    {
+      "id": "lig-lacunare",
+      "naam": "lig. lacunare",
+      "type": "ligament",
+      "hoofdstuk": "H7",
+      "prof": "Wolthuis",
+      "eigenschappen": {
+        "functie": [
+          "Vezels van het mediale deel van het lig. inguinale die naar achteren buigen naar het pecten pubis (vult de hoek op); begrenst het dijkanaal mediaal."
+        ]
+      },
+      "bron": "samenvatting H7 Voorste en schuine buikspieren",
+      "verwar": [
+        "lig-pectineale"
+      ]
+    },
+    {
+      "id": "lig-pectineale",
+      "naam": "lig. pectineale",
+      "type": "ligament",
+      "hoofdstuk": "H7",
+      "prof": "Wolthuis",
+      "eigenschappen": {
+        "functie": [
+          "Lig. van Cooper: vezels die van het lig. lacunare lateraal verder langs het pecten lopen."
+        ]
+      },
+      "bron": "samenvatting H7 Voorste en schuine buikspieren",
+      "verwar": [
+        "lig-lacunare"
+      ]
+    },
+    {
+      "id": "begrip-uitwendige-liesopening",
+      "naam": "uitwendige liesopening",
+      "type": "begrip",
+      "hoofdstuk": "H7",
+      "prof": "Wolthuis",
+      "eigenschappen": {
+        "inhoud": "Driehoekige spleet tussen crus mediale en laterale van de externusaponeurose, deels bedekt door de fibrae intercrurales."
+      },
+      "bron": "samenvatting H7 Voorste en schuine buikspieren",
+      "synoniemen": [
+        "anulus inguinalis superficialis"
+      ],
+      "verwar": [
+        "begrip-inwendige-liesopening"
+      ]
+    },
+    {
+      "id": "begrip-inwendige-liesopening",
+      "naam": "inwendige liesopening",
+      "type": "begrip",
+      "hoofdstuk": "H7",
+      "prof": "Wolthuis",
+      "eigenschappen": {
+        "inhoud": "Halverwege SIAS en symphyse, net boven het lig. inguinale; opening in de fascia transversalis; mediaal begrensd door de a. en v. epigastrica inferior, craniaal-lateraal door de onderrand van de transversus."
+      },
+      "bron": "samenvatting H7 Voorste en schuine buikspieren",
+      "synoniemen": [
+        "anulus inguinalis profundus"
+      ],
+      "verwar": [
+        "begrip-uitwendige-liesopening"
+      ]
+    },
+    {
+      "id": "weefsel-rectusschede",
+      "naam": "rectusschede",
+      "type": "weefsel",
+      "hoofdstuk": "H7",
+      "prof": "Wolthuis",
+      "eigenschappen": {
+        "inhoud": "Boven de linea arcuata: voorblad = aponeurose externus + lamina anterior internus; achterblad = lamina posterior internus + aponeurose transversus. Onder de linea arcuata: alle aponeurosen lopen vóór de rectus; achter de spier ligt enkel nog de fascia transversalis (en het peritoneum).",
+        "klinisch": [
+          "Klassieke examenvraag; verklaart waarom de onderbuik achteraan zwakker is."
+        ]
+      },
+      "bron": "samenvatting H7 Voorste en schuine buikspieren"
+    },
+    {
+      "id": "begrip-linea-arcuata-buik",
+      "naam": "linea arcuata (buikwand)",
+      "type": "begrip",
+      "hoofdstuk": "H7",
+      "prof": "Wolthuis",
+      "eigenschappen": {
+        "inhoud": "Einde van de lamina posterior van de internus-aponeurose, ± 5 cm onder de navel."
+      },
+      "bron": "samenvatting H7 Voorste en schuine buikspieren",
+      "synoniemen": [
+        "linea arcuata van Douglas"
+      ],
+      "letOp": [
+        "Niet verwarren met de linea arcuata van het os ilium (bekkeningang)."
+      ]
+    },
+    {
+      "id": "weefsel-fascia-transversalis",
+      "naam": "fascia transversalis",
+      "type": "weefsel",
+      "hoofdstuk": "H7",
+      "prof": "Wolthuis",
+      "eigenschappen": {
+        "inhoud": "Fascia aan de diepe kant van de transversus; bekleedt de hele binnenkant van de buikwand; gaat in het bekken over in de fascia endopelvina; hecht achteraan aan de fascia thoracolumbalis. Aan de binnenzijde ligt het pariëtale peritoneum; tussen beide ligt vet met de retroperitoneale organen."
+      },
+      "bron": "samenvatting H7 Voorste en schuine buikspieren"
+    },
+    {
+      "id": "m-psoas-major",
+      "naam": "m. psoas major",
+      "type": "spier",
+      "hoofdstuk": "H7",
+      "prof": "Wolthuis",
+      "eigenschappen": {
+        "origo": "Oppervlakkig deel: zijkant van T12–L4; diep deel: processus costales L1–L5 (de plexus lumbalis loopt tussen beide delen)",
+        "insertie": "Trochanter minor (via de lacuna musculorum, samen met de m. iliacus)",
+        "innervatie": "plexus lumbalis L1–L3",
+        "functie": [
+          "Belangrijkste heupflexor (m. iliopsoas)."
+        ]
+      },
+      "bron": "samenvatting H7 Voorste en schuine buikspieren"
+    },
+    {
+      "id": "m-iliacus",
+      "naam": "m. iliacus",
+      "type": "spier",
+      "hoofdstuk": "H7",
+      "prof": "Wolthuis",
+      "eigenschappen": {
+        "origo": "Fossa iliaca",
+        "insertie": "Trochanter minor (met de psoas major)",
+        "innervatie": "n. femoralis L2–L4",
+        "functie": [
+          "Heupflexie (m. iliopsoas)."
+        ]
+      },
+      "bron": "samenvatting H7 Achterste buikwandspieren"
+    },
+    {
+      "id": "m-quadratus-lumborum",
+      "naam": "m. quadratus lumborum",
+      "type": "spier",
+      "hoofdstuk": "H7",
+      "prof": "Wolthuis",
+      "eigenschappen": {
+        "origo": "Labium internum van de crista iliaca",
+        "insertie": "Rib 12 en processus transversi L1–L4",
+        "innervatie": "T12–L4",
+        "functie": [
+          "Trekt rib 12 omlaag en buigt de romp zijwaarts."
+        ]
+      },
+      "bron": "samenvatting H7 Achterste buikwandspieren"
+    },
+    {
+      "id": "regio-canalis-inguinalis",
+      "naam": "canalis inguinalis",
+      "type": "regio",
+      "hoofdstuk": "H7",
+      "prof": "Wolthuis",
+      "eigenschappen": {
+        "inhoud": "Loopt van lateraal-craniaal naar mediaal-caudaal, net boven de mediale helft van het lig. inguinale, van de inwendige naar de uitwendige liesopening. Inhoud: man funiculus spermaticus, vrouw lig. teres uteri; bij beide de r. genitalis van de n. genitofemoralis en (deels) de n. ilioinguinalis. Ontstaat door de migratie van de gonaden voor de geboorte. Voorwand: externusaponeurose (lateraal versterkt door internusvezels); achterwand: fascia transversalis (mediaal versterkt door de falx inguinalis); dak: falx inguinalis; bodem: lig. inguinale."
+      },
+      "bron": "samenvatting H7 Het lieskanaal",
+      "ezelsbruggetje": "Elke opening wordt versterkt door wat er tegenover ligt: een schuin, zelfsluitend sluisje."
+    },
+    {
+      "id": "begrip-falx-inguinalis",
+      "naam": "falx inguinalis",
+      "type": "begrip",
+      "hoofdstuk": "H7",
+      "prof": "Wolthuis",
+      "eigenschappen": {
+        "inhoud": "Samenkomst van de onderrand van internus en transversus; achterwand (mediaal) en dak van het lieskanaal."
+      },
+      "bron": "samenvatting H7 Het lieskanaal",
+      "synoniemen": [
+        "conjoint tendon"
+      ]
+    },
+    {
+      "id": "begrip-funiculus",
+      "naam": "funiculus spermaticus",
+      "type": "begrip",
+      "hoofdstuk": "H7",
+      "prof": "Wolthuis",
+      "eigenschappen": {
+        "inhoud": "Inhoud van het lieskanaal bij de man; de lagen zijn voortzettingen van de buikwandlagen."
+      },
+      "bron": "samenvatting H7 Het lieskanaal",
+      "synoniemen": [
+        "zaadstreng"
+      ]
+    },
+    {
+      "id": "begrip-indirecte-liesbreuk",
+      "naam": "indirecte liesbreuk",
+      "type": "begrip",
+      "hoofdstuk": "H7",
+      "prof": "Wolthuis",
+      "eigenschappen": {
+        "inhoud": "Volgt het lieskanaal: binnen via de inwendige opening (lateraal van de epigastrische vaten), soms via een opengebleven processus vaginalis, naar buiten via de uitwendige opening; kan tot in het scrotum of de schaamlippen zakken; frequent bij mannen en pasgeborenen (aangeboren)."
+      },
+      "bron": "samenvatting H7 Het lieskanaal",
+      "ezelsbruggetje": "‘MDs don’t LIe’: Medial = Direct, Lateral = Indirect (t.o.v. de a. epigastrica inferior).",
+      "verwar": [
+        "begrip-directe-liesbreuk"
+      ]
+    },
+    {
+      "id": "begrip-directe-liesbreuk",
+      "naam": "directe liesbreuk",
+      "type": "begrip",
+      "hoofdstuk": "H7",
+      "prof": "Wolthuis",
+      "eigenschappen": {
+        "inhoud": "Mediaal van de epigastrische vaten, rechtstreeks door een verzwakte fascia transversalis (en falx) en direct door de uitwendige opening; frequent bij oudere mannen (verworven)."
+      },
+      "bron": "samenvatting H7 Het lieskanaal",
+      "verwar": [
+        "begrip-indirecte-liesbreuk"
+      ]
+    },
+    {
+      "id": "begrip-trigonum-inguinale",
+      "naam": "trigonum inguinale",
+      "type": "begrip",
+      "hoofdstuk": "H7",
+      "prof": "Wolthuis",
+      "eigenschappen": {
+        "inhoud": "Begrensd door de epigastrische vaten, de rand van de rectus en het lig. inguinale; hier ontstaat de directe liesbreuk."
+      },
+      "bron": "samenvatting H7 Het lieskanaal",
+      "synoniemen": [
+        "driehoek van Hesselbach"
+      ]
+    },
+    {
+      "id": "begrip-canalis-femoralis",
+      "naam": "canalis femoralis",
+      "type": "begrip",
+      "hoofdstuk": "H7",
+      "prof": "Wolthuis",
+      "eigenschappen": {
+        "inhoud": "Onder het lig. inguinale in de lacuna vasorum, mediaal begrensd door het lig. lacunare; hier ontstaat een dijbreuk (vaker bij vrouwen)."
+      },
+      "bron": "samenvatting H7 Het lieskanaal",
+      "synoniemen": [
+        "dijkanaal"
+      ]
+    },
+    {
+      "id": "begrip-trigonum-lumbale",
+      "naam": "trigonum lumbale",
+      "type": "begrip",
+      "hoofdstuk": "H7",
+      "prof": "Wolthuis",
+      "eigenschappen": {
+        "inhoud": "Dorsolateraal tussen crista iliaca, m. obliquus externus en m. latissimus dorsi; soms een breukpoort."
+      },
+      "bron": "samenvatting H7 Het lieskanaal",
+      "synoniemen": [
+        "lendendriehoek",
+        "driehoek van Petit"
+      ]
+    }
+  ],
+  "figuren": [
+    {
+      "id": "fig-h7-obliquus-externus",
+      "bestand": "f7_4.jpg",
+      "titel": "M. obliquus externus en zijn aponeurose",
+      "bron": "H7 Gray's fig. 4.27",
+      "hoofdstuk": "H7",
+      "labels": [
+        {
+          "structuurId": "begrip-linea-alba",
+          "x": 0.49,
+          "y": 0.38
+        },
+        {
+          "structuurId": "m-obliquus-externus",
+          "x": 0.65,
+          "y": 0.38
+        },
+        {
+          "structuurId": "begrip-aponeurose",
+          "x": 0.58,
+          "y": 0.49
+        },
+        {
+          "structuurId": "lig-inguinale",
+          "x": 0.65,
+          "y": 0.64
+        }
+      ],
+      "maskers": [
+        {
+          "x": 0.02,
+          "y": 0.09,
+          "w": 0.21,
+          "h": 0.03
+        },
+        {
+          "x": 0.72,
+          "y": 0.13,
+          "w": 0.17,
+          "h": 0.06
+        },
+        {
+          "x": 0.16,
+          "y": 0.36,
+          "w": 0.1,
+          "h": 0.03
+        },
+        {
+          "x": 0.72,
+          "y": 0.36,
+          "w": 0.17,
+          "h": 0.03
+        },
+        {
+          "x": 0.73,
+          "y": 0.47,
+          "w": 0.27,
+          "h": 0.03
+        },
+        {
+          "x": 0.0,
+          "y": 0.58,
+          "w": 0.23,
+          "h": 0.03
+        },
+        {
+          "x": 0.75,
+          "y": 0.63,
+          "w": 0.15,
+          "h": 0.03
+        }
+      ],
+      "labelsGeschat": true
+    },
+    {
+      "id": "fig-h7-rectus",
+      "bestand": "f7_3.jpg",
+      "titel": "M. rectus abdominis en m. pyramidalis",
+      "bron": "H7 Gray's fig. 4.32",
+      "hoofdstuk": "H7",
+      "labels": [
+        {
+          "structuurId": "m-obliquus-externus",
+          "x": 0.35,
+          "y": 0.31
+        },
+        {
+          "structuurId": "m-rectus-abdominis",
+          "x": 0.44,
+          "y": 0.35
+        },
+        {
+          "structuurId": "weefsel-rectusschede",
+          "x": 0.54,
+          "y": 0.37
+        },
+        {
+          "structuurId": "m-obliquus-internus",
+          "x": 0.64,
+          "y": 0.4
+        },
+        {
+          "structuurId": "begrip-linea-arcuata-buik",
+          "x": 0.54,
+          "y": 0.55
+        },
+        {
+          "structuurId": "weefsel-fascia-transversalis",
+          "x": 0.52,
+          "y": 0.6
+        },
+        {
+          "structuurId": "begrip-linea-alba",
+          "x": 0.48,
+          "y": 0.66
+        },
+        {
+          "structuurId": "m-pyramidalis",
+          "x": 0.46,
+          "y": 0.72
+        }
+      ],
+      "maskers": [
+        {
+          "x": 0.01,
+          "y": 0.27,
+          "w": 0.21,
+          "h": 0.03
+        },
+        {
+          "x": 0.0,
+          "y": 0.36,
+          "w": 0.21,
+          "h": 0.03
+        },
+        {
+          "x": 0.02,
+          "y": 0.44,
+          "w": 0.2,
+          "h": 0.03
+        },
+        {
+          "x": 0.75,
+          "y": 0.35,
+          "w": 0.25,
+          "h": 0.03
+        },
+        {
+          "x": 0.76,
+          "y": 0.44,
+          "w": 0.13,
+          "h": 0.03
+        },
+        {
+          "x": 0.77,
+          "y": 0.54,
+          "w": 0.1,
+          "h": 0.03
+        },
+        {
+          "x": 0.78,
+          "y": 0.6,
+          "w": 0.13,
+          "h": 0.03
+        },
+        {
+          "x": 0.79,
+          "y": 0.68,
+          "w": 0.09,
+          "h": 0.03
+        },
+        {
+          "x": 0.03,
+          "y": 0.7,
+          "w": 0.16,
+          "h": 0.03
+        }
+      ],
+      "labelsGeschat": true
+    }
+  ],
+  "functievragen": [
+    {
+      "id": "fv-h7-01",
+      "beweging": "Verhogen van de intra-abdominale druk (buikpers)",
+      "regio": "buikwand",
+      "primair": [
+        "m-rectus-abdominis",
+        "m-obliquus-externus",
+        "m-obliquus-internus",
+        "m-transversus-abdominis"
+      ],
+      "bron": "samenvatting H7 Algemeen"
+    },
+    {
+      "id": "fv-h7-02",
+      "beweging": "Heupflexie",
+      "regio": "heup",
+      "primair": [
+        "m-psoas-major",
+        "m-iliacus"
+      ],
+      "bron": "samenvatting H7 Achterste buikwandspieren"
+    },
+    {
+      "id": "fv-h7-03",
+      "beweging": "Lateroflexie van de romp",
+      "regio": "romp",
+      "primair": [
+        "m-quadratus-lumborum",
+        "m-obliquus-internus"
+      ],
+      "bron": "samenvatting H7 Achterste buikwandspieren",
+      "secundair": [
+        "m-erector-spinae"
+      ]
+    }
+  ],
+  "casussen": [
+    {
+      "id": "casus-h7-01",
+      "tekst": "Een oudere man heeft een zwelling in de lies die direct door de uitwendige liesopening gaat, mediaal van de a. epigastrica inferior.",
+      "vraag": "Welke breuk en welk gebied?",
+      "antwoord": "Directe liesbreuk door een verzwakte fascia transversalis in het trigonum inguinale (driehoek van Hesselbach); verworven, frequent bij oudere mannen (Medial = Direct).",
+      "bron": "samenvatting H7 Het lieskanaal",
+      "hoofdstuk": "H7"
+    },
+    {
+      "id": "casus-h7-02",
+      "tekst": "Een pasgeboren jongen heeft een zwelling die tot in het scrotum zakt, lateraal van de epigastrische vaten.",
+      "vraag": "Welke breuk?",
+      "antwoord": "Een indirecte liesbreuk: via het lieskanaal (soms een opengebleven processus vaginalis); aangeboren, frequent bij mannen en pasgeborenen.",
+      "bron": "samenvatting H7 Het lieskanaal",
+      "hoofdstuk": "H7"
+    },
+    {
+      "id": "casus-h7-03",
+      "tekst": "Een anesthesist test pijn en koude tot ter hoogte van de navel.",
+      "vraag": "Welk niveau van de verdoving of van het ruggenmergletsel is dit?",
+      "antwoord": "T10 (navel = T10; lies = L1; T4 = tepels).",
+      "bron": "samenvatting H7 Algemeen",
+      "hoofdstuk": "H7"
+    },
+    {
+      "id": "casus-h7-04",
+      "tekst": "Je moet verklaren waarom de onderbuik achteraan zwakker is dan de bovenbuik.",
+      "vraag": "Wat is het verschil in de rectusschede boven en onder de linea arcuata?",
+      "antwoord": "Boven de linea arcuata ligt een achterblad (lamina posterior internus + aponeurose transversus); eronder lopen alle aponeurosen vóór de rectus en ligt achteraan enkel de fascia transversalis (en het peritoneum).",
+      "bron": "samenvatting H7 Voorste en schuine buikspieren",
+      "hoofdstuk": "H7"
+    },
+    {
+      "id": "casus-h7-05",
+      "tekst": "Een vrouw heeft een zwelling onder het lig. inguinale, mediaal in de lacuna vasorum.",
+      "vraag": "Welke breuk?",
+      "antwoord": "Een dijbreuk door het canalis femoralis (mediaal begrensd door het lig. lacunare); vaker bij vrouwen.",
+      "bron": "samenvatting H7 Het lieskanaal",
+      "hoofdstuk": "H7"
+    }
+  ],
+  "volgordes": [
+    {
+      "id": "volg-h7-01",
+      "titel": "Lagen van de buikwand",
+      "vraag": "Zet de lagen van buiten naar binnen.",
+      "items": [
+        "Huid",
+        "Subcutane vetlaag",
+        "Fascia van Scarpa",
+        "Buikspieren",
+        "Fascia transversalis",
+        "Pariëtaal peritoneum"
+      ],
+      "bron": "samenvatting H7 Algemeen",
+      "hoofdstuk": "H7"
+    },
+    {
+      "id": "volg-h7-02",
+      "titel": "Buikspieren",
+      "vraag": "Zet de schuine buikspieren van oppervlakkig naar diep.",
+      "items": [
+        "M. obliquus externus abdominis",
+        "M. obliquus internus abdominis",
+        "M. transversus abdominis"
+      ],
+      "bron": "samenvatting H7 Voorste en schuine buikspieren",
+      "hoofdstuk": "H7"
+    }
+  ],
+  "leerstukken": [
+    {
+      "id": "ls-h7-01",
+      "titel": "Opbouw en bezenuwing van de buikwand",
+      "tekst": "Lagen van buiten naar binnen: huid, vet, fascia van Scarpa, buikspieren, fascia transversalis, peritoneum. Bezenuwing T5–L1; navel T10, lies L1.",
+      "structuurIds": [
+        "begrip-abdomen",
+        "begrip-scarpa",
+        "begrip-buikpers",
+        "begrip-segmentaal",
+        "begrip-linea-alba",
+        "begrip-aponeurose",
+        "weefsel-fascia-transversalis"
+      ],
+      "bron": "samenvatting H7 Algemeen",
+      "hoofdstuk": "H7"
+    },
+    {
+      "id": "ls-h7-02",
+      "titel": "Voorste en schuine buikspieren",
+      "tekst": "Rectus abdominis (intersectiones, rectusschede), obliquus externus (handen in broekzakken), obliquus internus (loodrecht erop) en transversus.",
+      "structuurIds": [
+        "m-rectus-abdominis",
+        "m-pyramidalis",
+        "m-obliquus-externus",
+        "m-obliquus-internus",
+        "m-transversus-abdominis",
+        "lig-inguinale",
+        "lig-lacunare",
+        "lig-pectineale"
+      ],
+      "bron": "samenvatting H7 Voorste en schuine buikspieren",
+      "hoofdstuk": "H7"
+    },
+    {
+      "id": "ls-h7-03",
+      "titel": "De rectusschede",
+      "tekst": "Boven de linea arcuata voor- en achterblad; eronder lopen alle aponeurosen vóór de rectus.",
+      "structuurIds": [
+        "weefsel-rectusschede",
+        "begrip-linea-arcuata-buik"
+      ],
+      "bron": "samenvatting H7 Voorste en schuine buikspieren",
+      "hoofdstuk": "H7"
+    },
+    {
+      "id": "ls-h7-04",
+      "titel": "Achterste buikwandspieren",
+      "tekst": "M. psoas major (+ iliacus = iliopsoas, belangrijkste heupflexor) en m. quadratus lumborum.",
+      "structuurIds": [
+        "m-psoas-major",
+        "m-iliacus",
+        "m-quadratus-lumborum"
+      ],
+      "bron": "samenvatting H7 Achterste buikwandspieren",
+      "hoofdstuk": "H7"
+    },
+    {
+      "id": "ls-h7-05",
+      "titel": "Het lieskanaal en breuken",
+      "tekst": "Inwendige en uitwendige liesopening; indirecte liesbreuk (lateraal van de epigastrische vaten) en directe (mediaal, trigonum inguinale). Dijbreuk onder het lig. inguinale.",
+      "structuurIds": [
+        "regio-canalis-inguinalis",
+        "begrip-inwendige-liesopening",
+        "begrip-uitwendige-liesopening",
+        "begrip-falx-inguinalis",
+        "begrip-funiculus",
+        "begrip-indirecte-liesbreuk",
+        "begrip-directe-liesbreuk",
+        "begrip-trigonum-inguinale",
+        "begrip-canalis-femoralis",
+        "begrip-trigonum-lumbale"
+      ],
+      "bron": "samenvatting H7 Het lieskanaal",
+      "hoofdstuk": "H7"
+    }
+  ],
+  "lesuren": 5
+}

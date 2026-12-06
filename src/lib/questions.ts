@@ -1,0 +1,397 @@
+// Vraaggenerator: kaartspecificaties (stabiele id's, voor FSRS) -> concrete vragen (met afleiders).
+import type { Structuur, Figuur, Functievraag, Casus, Volgorde, Hoofdstuk } from "../content/schema";
+import { woorden, controleerAntwoord, controleerMeervoud, controleerVolgorde, controleerKlik, type Oordeel } from "./check";
+
+export type Vorm = "mc" | "typ" | "klik" | "kaart" | "multi" | "volgorde" | "open";
+export type VraagType = "fig-benoem" | "fig-klik" | "eigenschap" | "omgekeerd" | "functioneel" | "casus" | "volgorde" | "etymologie" | "letop" | "verwar" | "open" | "inhoud";
+export type Soort = "figuren" | "origo" | "insertie" | "innervatie" | "functie" | "klinisch" | "letop" | "overig";
+export const SOORTEN: Soort[] = ["origo", "insertie", "innervatie", "functie", "klinisch", "figuren", "letop", "overig"];
+export const VRAAGTYPE_LABEL: Record<VraagType, string> = {
+  "fig-benoem": "Figuur benoemen", "fig-klik": "Klik op de figuur", eigenschap: "Eigenschap", omgekeerd: "Omgekeerde eigenschap",
+  functioneel: "Functioneel", casus: "Casus", volgorde: "Volgorde/lagen", etymologie: "Etymologie", letop: "Let op", verwar: "Verwarringspaar",
+  open: "Open: benoem + functie", inhoud: "Kennis (kaart)",
+};
+
+export type Ctx = {
+  hoofdstukken: Hoofdstuk[];
+  structuren: Structuur[];
+  figuren: Figuur[];
+  functievragen: Functievraag[];
+  casussen: Casus[];
+  volgordes: Volgorde[];
+  byId: Map<string, Structuur>;
+  figById: Map<string, Figuur>;
+};
+
+export function maakCtx(hs: Hoofdstuk[]): Ctx {
+  const structuren = hs.flatMap((h) => h.structuren);
+  const figuren = hs.flatMap((h) => h.figuren);
+  return {
+    hoofdstukken: hs, structuren, figuren,
+    functievragen: hs.flatMap((h) => h.functievragen), casussen: hs.flatMap((h) => h.casussen), volgordes: hs.flatMap((h) => h.volgordes),
+    byId: new Map(structuren.map((s) => [s.id, s])), figById: new Map(figuren.map((f) => [f.id, f])),
+  };
+}
+
+export type KaartSpec = {
+  id: string;
+  type: VraagType;
+  hoofdstuk: string;
+  prof: string;
+  structuurType?: string;
+  soort: Soort;
+  structuurId?: string;
+  ref?: string;          // figuur-/functie-/casus-/volgorde-id
+  prop?: string;         // eigenschap
+  extra?: string;
+  fsrs: boolean;         // false = alleen voor oefenen/examen
+};
+
+// ---------- hulpfuncties ----------
+export type Rng = () => number;
+export function mulberry32(seed: number): Rng {
+  return () => { seed |= 0; seed = (seed + 0x6d2b79f5) | 0; let t = Math.imul(seed ^ (seed >>> 15), 1 | seed); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; };
+}
+export function shuffle<T>(a: T[], rng: Rng = Math.random): T[] {
+  const r = [...a];
+  for (let i = r.length - 1; i > 0; i--) { const j = Math.floor(rng() * (i + 1)); [r[i], r[j]] = [r[j], r[i]]; }
+  return r;
+}
+const unique = <T,>(a: T[]) => [...new Set(a)];
+const nz = (s?: string) => (s && s.trim() ? s.trim() : undefined);
+
+export function eigenschapTekst(s: Structuur, prop: string): string | undefined {
+  const e = s.eigenschappen as Record<string, unknown>;
+  const v = e[prop];
+  if (Array.isArray(v)) return v.length ? v.join("; ") : undefined;
+  return typeof v === "string" ? nz(v) : undefined;
+}
+const PROP_LABEL: Record<string, string> = { origo: "origo", insertie: "insertie", innervatie: "innervatie", functie: "functie", segmenten: "segmenten", verloop: "verloop", inhoud: "kenmerken", klinisch: "klinische betekenis" };
+
+function soortVan(prop: string): Soort {
+  return prop === "origo" || prop === "insertie" || prop === "innervatie" || prop === "functie" || prop === "klinisch" ? (prop as Soort) : "overig";
+}
+
+export function namen(s: Structuur): string[] {
+  return unique([s.naam, ...(s.synoniemen ?? [])]);
+}
+
+/** Bevat de tekst de structuurnaam (of synoniem) als hele woordreeks? */
+export function noemt(tekst: string | undefined, s: Structuur): boolean {
+  if (!tekst) return false;
+  const hay = " " + woorden(tekst).join(" ") + " ";
+  return namen(s).some((n) => {
+    const w = woorden(n);
+    if (w.length < 2 && !/^(vomer|maxilla|mandibula)$/.test(w[0] ?? "")) return false;
+    return hay.includes(" " + w.join(" ") + " ");
+  });
+}
+
+export function omgekeerdeTreffers(ctx: Ctx, doel: Structuur, prop: "origo" | "insertie"): Structuur[] {
+  if (!["botonderdeel", "bot"].includes(doel.type)) return [];
+  return ctx.structuren.filter((m) => m.type === "spier" && !m.id.includes("venter") && noemt(m.eigenschappen[prop], doel));
+}
+export function innervatieTreffers(ctx: Ctx, zenuw: Structuur): Structuur[] {
+  if (zenuw.type !== "zenuw") return [];
+  return ctx.structuren.filter((m) => m.type === "spier" && !m.id.includes("venter") && noemt(m.eigenschappen.innervatie, zenuw));
+}
+
+/** Parseer "Gr. kleis = sleutel" uit etymologie → [{woord, taal, betekenis}] */
+export function parseEtymologie(et?: string): { woord: string; taal: string; betekenis: string }[] {
+  if (!et) return [];
+  const uit: { woord: string; taal: string; betekenis: string }[] = [];
+  const re = /(Gr\.|Lat\.|Fr\.)\s+([\p{L}̀-ͯ-]+)\s*=\s*([^,;()+]+?)(?=\s*(?:[,;()+]|$|\s{2}))/gu;
+  let m: RegExpExecArray | null;
+  while ((m = re.exec(et))) uit.push({ taal: m[1], woord: m[2], betekenis: m[3].trim().replace(/\.$/, "") });
+  return uit;
+}
+
+// ---------- kaartspecificaties ----------
+export function genereerKaarten(ctx: Ctx): KaartSpec[] {
+  const out: KaartSpec[] = [];
+  const base = (s: Structuur) => ({ hoofdstuk: s.hoofdstuk, prof: s.prof, structuurType: s.type });
+
+  for (const f of ctx.figuren) {
+    for (const l of f.labels) {
+      const s = ctx.byId.get(l.structuurId); if (!s) continue;
+      out.push({ id: `fig:${f.id}:${s.id}`, type: "fig-benoem", ...base(s), hoofdstuk: f.hoofdstuk, soort: "figuren", structuurId: s.id, ref: f.id, fsrs: true });
+      out.push({ id: `klik:${f.id}:${s.id}`, type: "fig-klik", ...base(s), hoofdstuk: f.hoofdstuk, soort: "figuren", structuurId: s.id, ref: f.id, fsrs: true });
+      if (s.eigenschappen.functie?.length || s.eigenschappen.inhoud) {
+        out.push({ id: `open:${f.id}:${s.id}`, type: "open", ...base(s), hoofdstuk: f.hoofdstuk, soort: "figuren", structuurId: s.id, ref: f.id, fsrs: false });
+      }
+    }
+  }
+
+  for (const s of ctx.structuren) {
+    const props: string[] =
+      s.type === "spier" ? ["origo", "insertie", "innervatie", "functie"] :
+      s.type === "zenuw" ? ["segmenten", "functie"] : [];
+    for (const p of props) {
+      if (eigenschapTekst(s, p)) out.push({ id: `eig:${s.id}:${p}`, type: "eigenschap", ...base(s), soort: soortVan(p), structuurId: s.id, prop: p, fsrs: true });
+    }
+    // kaart voor kennis die niet als MC past
+    const kaartProp = s.type === "zenuw" ? "verloop" : s.type === "spier" ? undefined : s.eigenschappen.inhoud ? "inhoud" : s.eigenschappen.verloop ? "verloop" : undefined;
+    if (kaartProp && eigenschapTekst(s, kaartProp)) out.push({ id: `inh:${s.id}:${kaartProp}`, type: "inhoud", ...base(s), soort: "overig", structuurId: s.id, prop: kaartProp, fsrs: true });
+    if (s.eigenschappen.klinisch?.length) out.push({ id: `inh:${s.id}:klinisch`, type: "inhoud", ...base(s), soort: "klinisch", structuurId: s.id, prop: "klinisch", fsrs: true });
+    s.letOp?.forEach((_t, i) => out.push({ id: `letop:${s.id}:${i}`, type: "letop", ...base(s), soort: "letop", structuurId: s.id, extra: String(i), fsrs: true }));
+    parseEtymologie(s.etymologie).forEach((e, i) => out.push({ id: `etym:${s.id}:${i}`, type: "etymologie", ...base(s), soort: "overig", structuurId: s.id, extra: String(i), fsrs: true }));
+
+    // omgekeerde eigenschap
+    for (const p of ["origo", "insertie"] as const) {
+      if (omgekeerdeTreffers(ctx, s, p).length) out.push({ id: `rev:${s.id}:${p}`, type: "omgekeerd", ...base(s), soort: p, structuurId: s.id, prop: p, fsrs: true });
+    }
+    if (s.type === "zenuw") {
+      const t = innervatieTreffers(ctx, s);
+      if (t.length >= 1 && t.length <= 8) out.push({ id: `rev:${s.id}:innervatie`, type: "omgekeerd", ...base(s), soort: "innervatie", structuurId: s.id, prop: "innervatie", fsrs: true });
+    }
+    // verwarringsparen (ongeordend, één kaart per paar)
+    for (const v of s.verwar ?? []) {
+      const o = ctx.byId.get(v); if (!o) continue;
+      const [a, b] = [s.id, o.id].sort();
+      const id = `verw:${a}|${b}`;
+      if (a === s.id && !out.some((k) => k.id === id) && contrastProps(s, o).length) out.push({ id, type: "verwar", ...base(s), soort: "overig", structuurId: a, extra: b, fsrs: true });
+    }
+  }
+  for (const f of ctx.functievragen) out.push({ id: `func:${f.id}`, type: "functioneel", hoofdstuk: hoofdstukVanSpier(ctx, f.primair[0]), prof: ctx.byId.get(f.primair[0])?.prof ?? "Moke", structuurType: "spier", soort: "functie", ref: f.id, fsrs: true });
+  for (const c of ctx.casussen) out.push({ id: `casus:${c.id}`, type: "casus", hoofdstuk: c.hoofdstuk ?? "H?", prof: profVanHoofdstuk(ctx, c.hoofdstuk), soort: "klinisch", ref: c.id, fsrs: true });
+  for (const v of ctx.volgordes) out.push({ id: `volg:${v.id}`, type: "volgorde", hoofdstuk: v.hoofdstuk ?? "H?", prof: profVanHoofdstuk(ctx, v.hoofdstuk), soort: "overig", ref: v.id, fsrs: true });
+  return out;
+}
+
+function hoofdstukVanSpier(ctx: Ctx, id: string) { return ctx.byId.get(id)?.hoofdstuk ?? "H?"; }
+function profVanHoofdstuk(ctx: Ctx, h?: string) { return ctx.structuren.find((s) => s.hoofdstuk === h)?.prof ?? "Moke"; }
+
+const CONTRAST_PROPS = ["origo", "insertie", "innervatie", "inhoud", "segmenten", "verloop", "functie"];
+export function contrastProps(a: Structuur, b: Structuur): string[] {
+  return CONTRAST_PROPS.filter((p) => { const x = eigenschapTekst(a, p), y = eigenschapTekst(b, p); return x && y && x !== y; });
+}
+
+// ---------- vragen ----------
+export type Optie = { id: string; tekst: string };
+export type FiguurWeergave = { id: string; bestand: string; titel: string; maskers?: { x: number; y: number; w: number; h: number }[]; marker?: { x: number; y: number }; doel?: { x: number; y: number } };
+
+export type Vraag = {
+  kaartId: string;
+  type: VraagType;
+  vorm: Vorm;
+  hoofdstuk: string;
+  prof: string;
+  soort: Soort;
+  structuurId?: string;
+  prompt: string;
+  sub?: string;
+  figuur?: FiguurWeergave;
+  opties?: Optie[];
+  juisteIds?: string[];
+  toegestaanIds?: string[];
+  geaccepteerd?: string[];
+  antwoordTekst: string;
+  items?: string[];
+  juisteVolgorde?: string[];
+  bron: string;
+  letOp?: string[];
+  ezelsbruggetje?: string;
+  verwarIds?: string[];
+  mcN?: number;
+  functieTekst?: string; // open vraag: modelantwoord functie
+};
+
+export type Invoer =
+  | { soort: "tekst"; tekst: string }
+  | { soort: "keuze"; id: string | null }
+  | { soort: "keuzes"; ids: string[] }
+  | { soort: "volgorde"; items: string[] }
+  | { soort: "klik"; x: number; y: number; ratio: number }
+  | { soort: "zelf"; punten: 0 | 0.5 | 1 };
+
+export type Beoordeling = { punten: number; oordeel: Oordeel; blanco?: boolean; toelichting?: string };
+
+export type MaakOpties = { vorm?: Vorm | "auto"; rng?: Rng; aantalOpties?: number; sterk?: boolean };
+
+const eigenLabel = (p: string) => PROP_LABEL[p] ?? p;
+
+function kiesAfleiders(ctx: Ctx, doel: Structuur, n: number, rng: Rng, filter?: (s: Structuur) => boolean, extraPool?: Structuur[]): Structuur[] {
+  const ok = (s: Structuur) => s.id !== doel.id && (!filter || filter(s));
+  const verwar = (doel.verwar ?? []).map((i) => ctx.byId.get(i)).filter((s): s is Structuur => !!s && ok(s));
+  const pool = [...(extraPool ?? []), ...ctx.structuren].filter(ok);
+  const zelfdeType = pool.filter((s) => s.type === doel.type && s.hoofdstuk === doel.hoofdstuk);
+  const zelfdeTypeAnder = pool.filter((s) => s.type === doel.type && s.hoofdstuk !== doel.hoofdstuk);
+  const rest = pool.filter((s) => s.type !== doel.type && s.hoofdstuk === doel.hoofdstuk);
+  const gekozen: Structuur[] = [];
+  for (const lijst of [shuffle(verwar, rng), shuffle(extraPool?.filter(ok) ?? [], rng), shuffle(zelfdeType, rng), shuffle(zelfdeTypeAnder, rng), shuffle(rest, rng)]) {
+    for (const s of lijst) { if (gekozen.length >= n) break; if (!gekozen.some((g) => g.id === s.id)) gekozen.push(s); }
+  }
+  return gekozen;
+}
+
+function mcOpties(correct: Optie, fouten: Optie[], rng: Rng): Optie[] {
+  return shuffle([correct, ...fouten], rng);
+}
+
+function figuurWeergave(f: Figuur, l?: { x: number; y: number }, mode: "marker" | "doel" = "marker"): FiguurWeergave {
+  return { id: f.id, bestand: f.bestand, titel: f.titel, maskers: f.maskers, marker: mode === "marker" ? l : undefined, doel: mode === "doel" ? l : undefined };
+}
+
+function extras(s?: Structuur) {
+  return { letOp: s?.letOp, ezelsbruggetje: s?.ezelsbruggetje };
+}
+
+export function maakVraag(spec: KaartSpec, ctx: Ctx, opt: MaakOpties = {}): Vraag | null {
+  const rng = opt.rng ?? Math.random;
+  const s = spec.structuurId ? ctx.byId.get(spec.structuurId) : undefined;
+  const gewenstN = opt.aantalOpties ?? 4;
+  const kader = { kaartId: spec.id, type: spec.type, hoofdstuk: spec.hoofdstuk, prof: spec.prof, soort: spec.soort, structuurId: spec.structuurId };
+
+  switch (spec.type) {
+    case "fig-benoem": {
+      const f = ctx.figById.get(spec.ref!); const l = f?.labels.find((x) => x.structuurId === spec.structuurId);
+      if (!f || !l || !s) return null;
+      const vorm: Vorm = opt.vorm && opt.vorm !== "auto" ? opt.vorm : opt.sterk ? "typ" : "mc";
+      const figStrs = f.labels.map((x) => ctx.byId.get(x.structuurId)).filter((x): x is Structuur => !!x);
+      const afl = kiesAfleiders(ctx, s, gewenstN - 1, rng, undefined, figStrs.filter((x) => x.type === s.type));
+      return { ...kader, vorm, prompt: "Welke structuur is aangeduid met de markering?", sub: f.titel, figuur: figuurWeergave(f, l), antwoordTekst: s.naam,
+        geaccepteerd: namen(s), opties: vorm === "mc" ? mcOpties({ id: s.id, tekst: s.naam }, afl.map((a) => ({ id: a.id, tekst: a.naam })), rng) : undefined, juisteIds: [s.id],
+        bron: f.bron, ...extras(s), verwarIds: s.verwar, mcN: gewenstN };
+    }
+    case "fig-klik": {
+      const f = ctx.figById.get(spec.ref!); const l = f?.labels.find((x) => x.structuurId === spec.structuurId);
+      if (!f || !l || !s) return null;
+      return { ...kader, vorm: "klik", prompt: `Klik op: ${s.naam}`, sub: f.titel, figuur: figuurWeergave(f, l, "doel"), antwoordTekst: s.naam, bron: f.bron, ...extras(s), verwarIds: s.verwar };
+    }
+    case "open": {
+      const f = ctx.figById.get(spec.ref!); const l = f?.labels.find((x) => x.structuurId === spec.structuurId);
+      if (!f || !l || !s) return null;
+      const functie = [s.eigenschappen.functie?.join("; "), s.eigenschappen.inhoud, s.eigenschappen.verloop].filter(Boolean).join(" — ");
+      return { ...kader, vorm: "open", prompt: "Benoem de aangeduide structuur en geef de functie of betekenis (bv. welke zenuw, spier, doorgang).", sub: f.titel, figuur: figuurWeergave(f, l), antwoordTekst: s.naam,
+        geaccepteerd: namen(s), functieTekst: functie, bron: f.bron, ...extras(s) };
+    }
+    case "eigenschap": {
+      if (!s || !spec.prop) return null;
+      const juist = eigenschapTekst(s, spec.prop); if (!juist) return null;
+      const label = eigenLabel(spec.prop);
+      const vraagTxt = spec.prop === "functie" ? `Wat is de functie van de ${s.naam}?` : spec.prop === "segmenten" ? `Welke segmenten (wortels) horen bij de ${s.naam}?` : `Wat is de ${label} van de ${s.naam}?`;
+      const kort = juist.length <= 45 && spec.prop !== "functie";
+      const vorm: Vorm = opt.vorm && opt.vorm !== "auto" ? opt.vorm : opt.sterk && kort ? "typ" : "mc";
+      const afl = kiesAfleiders(ctx, s, 20, rng, (x) => { const t = eigenschapTekst(x, spec.prop!); return !!t && t !== juist; });
+      const gezien = new Set<string>([juist]); const fouten: Optie[] = [];
+      for (const a of afl) { const t = eigenschapTekst(a, spec.prop)!; if (!gezien.has(t)) { gezien.add(t); fouten.push({ id: a.id, tekst: t }); } if (fouten.length >= gewenstN - 1) break; }
+      if (vorm === "mc" && fouten.length < 2) return null;
+      return { ...kader, vorm, prompt: vraagTxt, sub: s.nederlands ? `(${s.nederlands})` : undefined, antwoordTekst: juist,
+        geaccepteerd: innervatieVarianten(juist), opties: vorm === "mc" ? mcOpties({ id: "juist", tekst: juist }, fouten, rng) : undefined, juisteIds: ["juist"],
+        bron: s.bron, ...extras(s), verwarIds: s.verwar, mcN: fouten.length + 1 };
+    }
+    case "inhoud": {
+      if (!s || !spec.prop) return null;
+      const tekst = eigenschapTekst(s, spec.prop); if (!tekst) return null;
+      const prompt = spec.prop === "klinisch" ? `Klinische betekenis: wat moet je weten over ${s.naam}?` : spec.prop === "verloop" ? `Verloop/doorgang: wat weet je over ${s.naam}?` : `Wat weet je over ${s.naam}?`;
+      return { ...kader, vorm: "kaart", prompt, sub: s.nederlands ? `(${s.nederlands})` : undefined, antwoordTekst: tekst, bron: s.bron, ...extras(s), verwarIds: s.verwar };
+    }
+    case "omgekeerd": {
+      if (!s || !spec.prop) return null;
+      if (spec.prop === "innervatie") {
+        const juist = innervatieTreffers(ctx, s); if (!juist.length) return null;
+        const fouten = shuffle(ctx.structuren.filter((m) => m.type === "spier" && !m.id.includes("venter") && !juist.includes(m) && m.hoofdstuk === s.hoofdstuk), rng).slice(0, Math.max(3, 6 - juist.length));
+        const opties = shuffle([...juist, ...fouten].map((m) => ({ id: m.id, tekst: m.naam })), rng);
+        return { ...kader, vorm: "multi", prompt: `Welke spieren worden bezenuwd door de ${s.naam}?`, sub: "Meerdere antwoorden mogelijk", opties, juisteIds: juist.map((m) => m.id), antwoordTekst: juist.map((m) => m.naam).join(", "), bron: s.bron, ...extras(s) };
+      }
+      const juist = omgekeerdeTreffers(ctx, s, spec.prop as "origo" | "insertie"); if (!juist.length) return null;
+      const werkwoord = spec.prop === "origo" ? "ontspringt aan" : "hecht aan op";
+      const vorm: Vorm = opt.vorm && opt.vorm !== "auto" ? opt.vorm : opt.sterk ? "typ" : "mc";
+      const spieren = ctx.structuren.filter((m) => m.type === "spier" && !m.id.includes("venter"));
+      const fouten = shuffle(spieren.filter((m) => !juist.includes(m) && m.hoofdstuk === s.hoofdstuk), rng).slice(0, gewenstN - 1);
+      const correct = juist[Math.floor(rng() * juist.length)];
+      return { ...kader, vorm, prompt: juist.length > 1 ? `Noem één spier die ${werkwoord} de ${s.naam}.` : `Welke spier ${werkwoord} de ${s.naam}?`, antwoordTekst: juist.map((m) => m.naam).join(" / "),
+        geaccepteerd: juist.flatMap(namen), opties: vorm === "mc" ? mcOpties({ id: correct.id, tekst: correct.naam }, fouten.map((m) => ({ id: m.id, tekst: m.naam })), rng) : undefined, juisteIds: juist.map((m) => m.id), bron: s.bron, ...extras(s), mcN: gewenstN };
+    }
+    case "functioneel": {
+      const f = ctx.functievragen.find((x) => x.id === spec.ref); if (!f) return null;
+      const primair = f.primair.map((i) => ctx.byId.get(i)).filter((x): x is Structuur => !!x);
+      const sec = (f.secundair ?? []).map((i) => ctx.byId.get(i)).filter((x): x is Structuur => !!x);
+      const zelfde = primair[0];
+      const fouten = shuffle(ctx.structuren.filter((m) => m.type === "spier" && !m.id.includes("venter") && !primair.includes(m) && !sec.includes(m) && m.hoofdstuk === zelfde.hoofdstuk), rng).slice(0, Math.max(3, 6 - primair.length - sec.length));
+      const opties = shuffle([...primair, ...sec, ...fouten].map((m) => ({ id: m.id, tekst: m.naam })), rng);
+      return { ...kader, vorm: "multi", prompt: `Welke spieren doen dit: ${f.beweging.charAt(0).toLowerCase() + f.beweging.slice(1)}?`, sub: `Regio: ${f.regio}. Meerdere antwoorden mogelijk.`, opties, juisteIds: primair.map((m) => m.id), toegestaanIds: sec.map((m) => m.id),
+        antwoordTekst: primair.map((m) => m.naam).join(", ") + (sec.length ? ` (ook toegestaan: ${sec.map((m) => m.naam).join(", ")})` : ""), bron: f.bron };
+    }
+    case "casus": {
+      const c = ctx.casussen.find((x) => x.id === spec.ref); if (!c) return null;
+      return { ...kader, vorm: "kaart", prompt: c.vraag, sub: c.tekst, antwoordTekst: c.antwoord, bron: c.bron };
+    }
+    case "volgorde": {
+      const v = ctx.volgordes.find((x) => x.id === spec.ref); if (!v) return null;
+      return { ...kader, vorm: "volgorde", prompt: v.vraag, sub: v.titel, items: shuffle(v.items, rng), juisteVolgorde: v.items, antwoordTekst: v.items.map((x, i) => `${i + 1}. ${x}`).join("  "), bron: v.bron };
+    }
+    case "etymologie": {
+      if (!s) return null;
+      const e = parseEtymologie(s.etymologie)[Number(spec.extra)]; if (!e) return null;
+      const alle = unique(ctx.structuren.flatMap((x) => parseEtymologie(x.etymologie).map((y) => y.betekenis)).filter((b) => b !== e.betekenis));
+      const vorm: Vorm = opt.vorm && opt.vorm !== "auto" ? opt.vorm : opt.sterk ? "typ" : "mc";
+      const fouten = shuffle(alle, rng).slice(0, gewenstN - 1);
+      if (vorm === "mc" && fouten.length < 2) return null;
+      const alt = e.betekenis.split(/\s*(?:\/| of )\s*/);
+      return { ...kader, vorm, prompt: `Wat betekent '${e.woord}' (${e.taal})?`, sub: `Uit: ${s.naam}`, antwoordTekst: e.betekenis, geaccepteerd: alt,
+        opties: vorm === "mc" ? mcOpties({ id: "juist", tekst: e.betekenis }, fouten.map((t) => ({ id: "f-" + t, tekst: t })), rng) : undefined, juisteIds: ["juist"], bron: s.bron, ...extras(s), mcN: fouten.length + 1 };
+    }
+    case "letop": {
+      if (!s) return null;
+      const t = s.letOp?.[Number(spec.extra)]; if (!t) return null;
+      return { ...kader, vorm: "kaart", prompt: `Let op-kaart: welke valkuil of strikvraag hoort bij ${s.naam}?`, sub: "Denk eerst na, kijk dan of je het wist.", antwoordTekst: t, bron: s.bron, ezelsbruggetje: s.ezelsbruggetje };
+    }
+    case "verwar": {
+      const a = ctx.byId.get(spec.structuurId!), b = ctx.byId.get(spec.extra!); if (!a || !b) return null;
+      const props = contrastProps(a, b); if (!props.length) return null;
+      const p = props[Math.floor(rng() * props.length)];
+      const doel = rng() < 0.5 ? a : b, ander = doel === a ? b : a;
+      const label = eigenLabel(p);
+      return { ...kader, vorm: "mc", prompt: `Welke van de twee hoort bij deze ${label}? “${eigenschapTekst(doel, p)}”`, sub: "Verwarringspaar", opties: shuffle([{ id: doel.id, tekst: doel.naam }, { id: ander.id, tekst: ander.naam }], rng), juisteIds: [doel.id],
+        antwoordTekst: `${doel.naam} — ${label}: ${eigenschapTekst(doel, p)}  |  ${ander.naam} — ${label}: ${eigenschapTekst(ander, p)}`, bron: doel.bron, ...extras(doel), mcN: 2 };
+    }
+  }
+  return null;
+}
+
+export function innervatieVarianten(t: string): string[] {
+  const zonderHaakjes = t.replace(/\s*\([^)]*\)/g, "").trim();
+  const delen = zonderHaakjes.split(/\s+en\s+|;\s*/).map((x) => x.trim()).filter(Boolean);
+  return unique([t, zonderHaakjes, ...(delen.length > 1 ? delen : [])]);
+}
+
+// ---------- beoordeling ----------
+export function beoordeel(v: Vraag, inv: Invoer | null): Beoordeling {
+  if (!inv) return { punten: 0, oordeel: "fout", blanco: true };
+  switch (inv.soort) {
+    case "tekst": {
+      if (!inv.tekst.trim()) return { punten: 0, oordeel: "fout", blanco: true };
+      const r = controleerAntwoord(inv.tekst, v.geaccepteerd ?? [v.antwoordTekst]);
+      return { punten: r.punten, oordeel: r.oordeel, toelichting: r.oordeel === "bijna" ? `Bijna juist: let op de uitgang (${r.beste}).` : undefined };
+    }
+    case "keuze": {
+      if (inv.id == null) return { punten: 0, oordeel: "fout", blanco: true };
+      const j = v.juisteIds?.includes(inv.id) ?? false;
+      return { punten: j ? 1 : 0, oordeel: j ? "juist" : "fout" };
+    }
+    case "keuzes": {
+      const toegestaan = new Set(v.toegestaanIds ?? []);
+      const gekozen = inv.ids.filter((i) => !toegestaan.has(i));
+      if (inv.ids.length === 0) return { punten: 0, oordeel: "fout", blanco: true };
+      const r = controleerMeervoud(gekozen, v.juisteIds ?? []);
+      return { punten: r.punten, oordeel: r.volledig ? "juist" : r.punten > 0 ? "bijna" : "fout", toelichting: r.volledig ? undefined : `${r.juist} juist, ${r.fout} fout, ${r.gemist} gemist.` };
+    }
+    case "volgorde": {
+      const r = controleerVolgorde(inv.items, v.juisteVolgorde ?? []);
+      return { punten: r.punten, oordeel: r.volledig ? "juist" : r.punten > 0 ? "bijna" : "fout", toelichting: r.volledig ? undefined : `${r.juistePlaatsen} van ${(v.juisteVolgorde ?? []).length} op de juiste plaats.` };
+    }
+    case "klik": {
+      const doel = v.figuur?.doel; if (!doel) return { punten: 0, oordeel: "fout" };
+      const j = controleerKlik({ x: inv.x, y: inv.y }, doel, inv.ratio);
+      return { punten: j ? 1 : 0, oordeel: j ? "juist" : "fout" };
+    }
+    case "zelf":
+      return { punten: inv.punten, oordeel: inv.punten === 1 ? "juist" : inv.punten === 0.5 ? "bijna" : "fout" };
+  }
+}
+
+/** Voorstel voor FSRS-rating (1–4) op basis van de beoordeling. */
+export function voorstelRating(b: Beoordeling): 1 | 2 | 3 | 4 {
+  return b.oordeel === "juist" ? 3 : b.oordeel === "bijna" ? 2 : 1;
+}

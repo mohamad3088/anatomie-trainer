@@ -1,0 +1,568 @@
+{
+ "hoofdstuk": "H5",
+ "titel": "Functionele anatomie: schoudergordel en nek",
+ "vak": "anatomie",
+ "structuren": [
+  {
+   "id": "begrip-target-muscle",
+   "naam": "target muscle",
+   "type": "begrip",
+   "hoofdstuk": "H5",
+   "prof": "Tonoli",
+   "eigenschappen": {
+    "inhoud": "De spier die de beweging hoofdzakelijk uitvoert (agonist); een synergist helpt mee, stabilisatoren houden het lichaam stabiel."
+   },
+   "bron": "samenvatting H5 Inleiding",
+   "synoniemen": [
+    "prime mover",
+    "agonist"
+   ]
+  },
+  {
+   "id": "begrip-sleutelregel",
+   "naam": "sleutelregel functionele anatomie",
+   "type": "begrip",
+   "hoofdstuk": "H5",
+   "prof": "Tonoli",
+   "eigenschappen": {
+    "inhoud": "Een werkende spier brengt haar twee aanhechtingen naar elkaar toe (verkort). Bij stretchen breng je origo en insertie juist zo ver mogelijk uit elkaar."
+   },
+   "bron": "samenvatting H5 Inleiding"
+  },
+  {
+   "id": "begrip-scapulothoracaal",
+   "naam": "scapulothoracale beweging",
+   "type": "begrip",
+   "hoofdstuk": "H5",
+   "prof": "Tonoli",
+   "eigenschappen": {
+    "inhoud": "Beweging van het schouderblad over de thorax; de schoudergordelspieren bewegen in de eerste plaats het schouderblad en niet het schoudergewricht."
+   },
+   "bron": "samenvatting H5 Bewegingen van de scapula"
+  },
+  {
+   "id": "begrip-elevatie-scapula",
+   "naam": "elevatie van de scapula",
+   "type": "begrip",
+   "hoofdstuk": "H5",
+   "prof": "Tonoli",
+   "eigenschappen": {
+    "inhoud": "Agonisten: m. trapezius pars descendens, m. levator scapulae, mm. rhomboidei; secundair m. serratus anterior."
+   },
+   "bron": "samenvatting H5 Bewegingen van de scapula",
+   "synoniemen": [
+    "schouders optrekken"
+   ],
+   "verwar": [
+    "begrip-depressie-scapula"
+   ]
+  },
+  {
+   "id": "begrip-depressie-scapula",
+   "naam": "depressie van de scapula",
+   "type": "begrip",
+   "hoofdstuk": "H5",
+   "prof": "Tonoli",
+   "eigenschappen": {
+    "inhoud": "Agonisten: m. pectoralis minor en m. trapezius pars ascendens; secundair m. latissimus dorsi, m. serratus anterior en m. pectoralis major."
+   },
+   "bron": "samenvatting H5 Bewegingen van de scapula",
+   "verwar": [
+    "begrip-elevatie-scapula"
+   ]
+  },
+  {
+   "id": "begrip-protractie-scapula",
+   "naam": "protractie van de scapula",
+   "type": "begrip",
+   "hoofdstuk": "H5",
+   "prof": "Tonoli",
+   "eigenschappen": {
+    "inhoud": "Weg van de wervelkolom: m. serratus anterior en m. pectoralis minor; secundair m. pectoralis major."
+   },
+   "bron": "samenvatting H5 Bewegingen van de scapula",
+   "synoniemen": [
+    "abductie van de scapula"
+   ],
+   "ezelsbruggetje": "Protractie = pro = naar voren = boksen (serratus anterior, de ‘boksersspier’).",
+   "verwar": [
+    "begrip-retractie-scapula"
+   ]
+  },
+  {
+   "id": "begrip-retractie-scapula",
+   "naam": "retractie van de scapula",
+   "type": "begrip",
+   "hoofdstuk": "H5",
+   "prof": "Tonoli",
+   "eigenschappen": {
+    "inhoud": "Naar de wervelkolom: m. trapezius pars transversa en mm. rhomboidei; secundair m. pectoralis major, m. trapezius pars ascendens en m. latissimus dorsi."
+   },
+   "bron": "samenvatting H5 Bewegingen van de scapula",
+   "synoniemen": [
+    "adductie van de scapula"
+   ],
+   "ezelsbruggetje": "Retractie = roeien (rhomboidei en trapezius transversa).",
+   "verwar": [
+    "begrip-protractie-scapula"
+   ]
+  },
+  {
+   "id": "begrip-laterorotatie-scapula",
+   "naam": "laterorotatie van de scapula",
+   "type": "begrip",
+   "hoofdstuk": "H5",
+   "prof": "Tonoli",
+   "eigenschappen": {
+    "inhoud": "Nodig om de arm zijwaarts te heffen: m. trapezius (pars descendens én ascendens) en m. serratus anterior."
+   },
+   "bron": "samenvatting H5 Bewegingen van de scapula",
+   "synoniemen": [
+    "opwaartse rotatie"
+   ],
+   "verwar": [
+    "begrip-mediorotatie-scapula"
+   ]
+  },
+  {
+   "id": "begrip-mediorotatie-scapula",
+   "naam": "mediorotatie van de scapula",
+   "type": "begrip",
+   "hoofdstuk": "H5",
+   "prof": "Tonoli",
+   "eigenschappen": {
+    "inhoud": "Mm. rhomboidei; secundair m. levator scapulae."
+   },
+   "bron": "samenvatting H5 Bewegingen van de scapula",
+   "synoniemen": [
+    "neerwaartse rotatie"
+   ],
+   "verwar": [
+    "begrip-laterorotatie-scapula"
+   ]
+  },
+  {
+   "id": "begrip-ja-knikken",
+   "naam": "ja-knikken",
+   "type": "begrip",
+   "hoofdstuk": "H5",
+   "prof": "Tonoli",
+   "eigenschappen": {
+    "inhoud": "Flexie-extensie hoog cervicaal, in het atlanto-occipitale gewricht."
+   },
+   "bron": "samenvatting H5 Bewegingen van de nek en het hoofd",
+   "verwar": [
+    "begrip-nee-schudden"
+   ]
+  },
+  {
+   "id": "begrip-nee-schudden",
+   "naam": "nee-schudden",
+   "type": "begrip",
+   "hoofdstuk": "H5",
+   "prof": "Tonoli",
+   "eigenschappen": {
+    "inhoud": "Rotatie in het atlantoaxiale gewricht (dens in de fovea dentis); tussen C1 en C2 bijna geen flexie-extensie."
+   },
+   "bron": "samenvatting H5 Bewegingen van de nek en het hoofd",
+   "verwar": [
+    "begrip-ja-knikken"
+   ]
+  },
+  {
+   "id": "begrip-protractie-hoofd",
+   "naam": "protractie van het hoofd",
+   "type": "begrip",
+   "hoofdstuk": "H5",
+   "prof": "Tonoli",
+   "eigenschappen": {
+    "inhoud": "De kin naar voren schuiven; vooral atlanto-occipitaal mogelijk, klinisch een posturaal patroon: flexie van de lage nek met extensie van hoofd en hoge nek (computerwerk, nekpijn). Spieren: m. sternocleidomastoideus, m. longus capitis en colli, m. scalenus anterior."
+   },
+   "bron": "samenvatting H5 Bewegingen van de nek en het hoofd",
+   "verwar": [
+    "begrip-retractie-hoofd"
+   ]
+  },
+  {
+   "id": "begrip-retractie-hoofd",
+   "naam": "retractie van het hoofd",
+   "type": "begrip",
+   "hoofdstuk": "H5",
+   "prof": "Tonoli",
+   "eigenschappen": {
+    "inhoud": "De kin naar achteren schuiven."
+   },
+   "bron": "samenvatting H5 Bewegingen van de nek en het hoofd",
+   "verwar": [
+    "begrip-protractie-hoofd"
+   ]
+  },
+  {
+   "id": "begrip-homolaterale-rotatie",
+   "naam": "homolaterale rotatie",
+   "type": "begrip",
+   "hoofdstuk": "H5",
+   "prof": "Tonoli",
+   "eigenschappen": {
+    "inhoud": "Rotatie naar de kant van de werkende spier: splenius capitis en cervicis, erector spinae (longissimus, iliocostalis), cervico-occipitale spieren (obliquus capitis inferior, rectus capitis posterior major en minor)."
+   },
+   "bron": "samenvatting H5 Bewegingen van de nek en het hoofd",
+   "ezelsbruggetje": "Splenius kijkt mee.",
+   "verwar": [
+    "begrip-heterolaterale-rotatie"
+   ]
+  },
+  {
+   "id": "begrip-heterolaterale-rotatie",
+   "naam": "heterolaterale rotatie",
+   "type": "begrip",
+   "hoofdstuk": "H5",
+   "prof": "Tonoli",
+   "eigenschappen": {
+    "inhoud": "Rotatie naar de andere kant: m. sternocleidomastoideus, m. semispinalis capitis, m. multifidus, mm. rotatores, m. trapezius pars descendens."
+   },
+   "bron": "samenvatting H5 Bewegingen van de nek en het hoofd",
+   "synoniemen": [
+    "contralaterale rotatie"
+   ],
+   "letOp": [
+    "‘Homolateraal’ slaat op de kant van de spier, niet op een vaste richting. De rechter sternocleidomastoideus draait het hoofd naar links (contralateraal), maar buigt het naar rechts (homolateraal)."
+   ],
+   "verwar": [
+    "begrip-homolaterale-rotatie"
+   ]
+  },
+  {
+   "id": "begrip-hulpademhalingsspieren",
+   "naam": "hulpademhalingsspieren",
+   "type": "begrip",
+   "hoofdstuk": "H5",
+   "prof": "Tonoli",
+   "eigenschappen": {
+    "inhoud": "Bij geforceerde inademing: m. sternocleidomastoideus, mm. scaleni, m. pectoralis minor, m. serratus anterior. Rustige inademing: enkel diafragma en mm. intercostales externi; rustige uitademing is passief; geforceerde uitademing: mm. intercostales interni, m. transversus thoracis en buikspieren."
+   },
+   "bron": "samenvatting H5 De ademhaling"
+  },
+  {
+   "id": "begrip-scalenus-casus",
+   "naam": "scalenus-syndroom (casus)",
+   "type": "begrip",
+   "hoofdstuk": "H5",
+   "prof": "Tonoli",
+   "eigenschappen": {
+    "inhoud": "Stress en sport geven oppervlakkige, hoge ademhaling: de mm. scaleni (hulpademhalingsspieren, aanhechting op rib 1) raken overbelast. Tussen m. scalenus anterior en medius loopt de a. subclavia (en de plexus brachialis). SCM en pectoralis minor hechten niet op rib 1."
+   },
+   "bron": "samenvatting H5 Casus",
+   "teControleren": true
+  }
+ ],
+ "figuren": [],
+ "functievragen": [
+  {
+   "id": "fv-h5-01",
+   "beweging": "Elevatie van de scapula",
+   "regio": "schoudergordel",
+   "primair": [
+    "m-trapezius",
+    "m-levator-scapulae",
+    "m-rhomboidei"
+   ],
+   "bron": "samenvatting H5 Bewegingen van de scapula",
+   "secundair": [
+    "m-serratus-anterior"
+   ]
+  },
+  {
+   "id": "fv-h5-02",
+   "beweging": "Depressie van de scapula",
+   "regio": "schoudergordel",
+   "primair": [
+    "m-pectoralis-minor",
+    "m-trapezius"
+   ],
+   "bron": "samenvatting H5 Bewegingen van de scapula",
+   "secundair": [
+    "m-latissimus-dorsi",
+    "m-serratus-anterior",
+    "m-pectoralis-major"
+   ]
+  },
+  {
+   "id": "fv-h5-03",
+   "beweging": "Protractie van de scapula (boksen)",
+   "regio": "schoudergordel",
+   "primair": [
+    "m-serratus-anterior",
+    "m-pectoralis-minor"
+   ],
+   "bron": "samenvatting H5 Bewegingen van de scapula",
+   "secundair": [
+    "m-pectoralis-major"
+   ]
+  },
+  {
+   "id": "fv-h5-04",
+   "beweging": "Retractie van de scapula (roeien)",
+   "regio": "schoudergordel",
+   "primair": [
+    "m-trapezius",
+    "m-rhomboidei"
+   ],
+   "bron": "samenvatting H5 Bewegingen van de scapula",
+   "secundair": [
+    "m-pectoralis-major",
+    "m-latissimus-dorsi"
+   ]
+  },
+  {
+   "id": "fv-h5-05",
+   "beweging": "Laterorotatie van de scapula",
+   "regio": "schoudergordel",
+   "primair": [
+    "m-trapezius",
+    "m-serratus-anterior"
+   ],
+   "bron": "samenvatting H5 Bewegingen van de scapula"
+  },
+  {
+   "id": "fv-h5-06",
+   "beweging": "Mediorotatie van de scapula",
+   "regio": "schoudergordel",
+   "primair": [
+    "m-rhomboidei"
+   ],
+   "bron": "samenvatting H5 Bewegingen van de scapula",
+   "secundair": [
+    "m-levator-scapulae"
+   ]
+  },
+  {
+   "id": "fv-h5-07",
+   "beweging": "Flexie van de nek",
+   "regio": "cervicale wervelkolom",
+   "primair": [
+    "m-sternocleidomastoideus",
+    "m-scalenus-anterior",
+    "m-longus-colli",
+    "m-longus-capitis",
+    "m-rectus-capitis-anterior"
+   ],
+   "bron": "samenvatting H5 Bewegingen van de nek en het hoofd",
+   "secundair": [
+    "m-platysma"
+   ]
+  },
+  {
+   "id": "fv-h5-08",
+   "beweging": "Extensie van hoofd en nek",
+   "regio": "cervicale wervelkolom",
+   "primair": [
+    "m-splenius-capitis",
+    "m-splenius-cervicis",
+    "m-semispinalis-capitis",
+    "m-semispinalis-cervicis",
+    "m-erector-spinae"
+   ],
+   "bron": "samenvatting H5 Bewegingen van de nek en het hoofd",
+   "secundair": [
+    "m-trapezius",
+    "m-multifidus",
+    "m-rcp-major",
+    "m-rcp-minor",
+    "m-oc-superior",
+    "m-oc-inferior"
+   ]
+  },
+  {
+   "id": "fv-h5-09",
+   "beweging": "Heterolaterale rotatie van hoofd en nek",
+   "regio": "cervicale wervelkolom",
+   "primair": [
+    "m-sternocleidomastoideus",
+    "m-semispinalis-capitis",
+    "m-multifidus",
+    "m-rotatores",
+    "m-trapezius"
+   ],
+   "bron": "samenvatting H5 Bewegingen van de nek en het hoofd"
+  },
+  {
+   "id": "fv-h5-10",
+   "beweging": "Homolaterale rotatie van hoofd en nek",
+   "regio": "cervicale wervelkolom",
+   "primair": [
+    "m-splenius-capitis",
+    "m-splenius-cervicis",
+    "m-longissimus",
+    "m-iliocostalis",
+    "m-oc-inferior",
+    "m-rcp-major",
+    "m-rcp-minor"
+   ],
+   "bron": "samenvatting H5 Bewegingen van de nek en het hoofd"
+  },
+  {
+   "id": "fv-h5-11",
+   "beweging": "Lateroflexie van hoofd en nek",
+   "regio": "cervicale wervelkolom",
+   "primair": [
+    "m-sternocleidomastoideus",
+    "m-scalenus-anterior",
+    "m-scalenus-medius",
+    "m-scalenus-posterior",
+    "m-splenius-capitis",
+    "m-splenius-cervicis",
+    "m-erector-spinae",
+    "m-trapezius",
+    "m-levator-scapulae",
+    "m-oc-superior",
+    "m-rectus-capitis-lateralis"
+   ],
+   "bron": "samenvatting H5 Bewegingen van de nek en het hoofd"
+  }
+ ],
+ "casussen": [
+  {
+   "id": "casus-h5-01",
+   "tekst": "Scapular push-up in plankhouding: enkel de schouderbladen worden uit elkaar geduwd.",
+   "vraag": "Welke beweging, welke target muscle en welke stabilisatoren?",
+   "antwoord": "Protractie van de scapula; target muscle m. serratus anterior (synergist m. pectoralis minor). Stabilisatie van de romp: buikspieren (core), m. iliopsoas en m. rectus femoris. Veelgemaakte fouten: heupextensie met extensie van de bovenrug en een anteversie van het bekken (te zwakke buikspieren).",
+   "bron": "samenvatting H5 Oefeningen ontleden",
+   "hoofdstuk": "H5"
+  },
+  {
+   "id": "casus-h5-02",
+   "tekst": "Roeibeweging aan een trekapparaat.",
+   "vraag": "Welke scapulabeweging, target muscle en stabilisatie?",
+   "antwoord": "Retractie van de scapula; target muscle mm. rhomboidei en m. trapezius pars transversa; stabilisatie door de m. erector spinae.",
+   "bron": "samenvatting H5 Oefeningen ontleden",
+   "hoofdstuk": "H5"
+  },
+  {
+   "id": "casus-h5-03",
+   "tekst": "Shoulder shrugs (schouders optrekken).",
+   "vraag": "Welke beweging en target muscle?",
+   "antwoord": "Elevatie van de scapula; target muscle m. trapezius pars descendens (met levator scapulae en rhomboidei); stabilisatie door de erector spinae.",
+   "bron": "samenvatting H5 Oefeningen ontleden",
+   "hoofdstuk": "H5"
+  },
+  {
+   "id": "casus-h5-04",
+   "tekst": "Een student met veel stress die traint voor een marathon heeft diffuse anterolaterale nekklachten; zijn eerste rib beweegt niet goed mee met de ademhaling.",
+   "vraag": "Wat is de oorzaak?",
+   "antwoord": "De mm. scaleni (hulpademhalingsspieren, aanhechting op rib 1) zijn overbelast door oppervlakkige hoge ademhaling bij stress en geforceerde ademhaling bij sport. Klinisch belangrijk: de a. subclavia (en plexus brachialis) loopt tussen m. scalenus anterior en medius.",
+   "bron": "samenvatting H5 Casus",
+   "hoofdstuk": "H5"
+  },
+  {
+   "id": "casus-h5-05",
+   "tekst": "Een patiënt met nekpijn wil de m. trapezius pars descendens, de scaleni en de levator scapulae stretchen.",
+   "vraag": "Welke beweging stretcht deze spieren?",
+   "antwoord": "Rotatie met flexie van het hoofd (kin naar de oksel): origo en insertie komen zo ver mogelijk uit elkaar.",
+   "bron": "samenvatting H5 Stretchen",
+   "hoofdstuk": "H5"
+  },
+  {
+   "id": "casus-h5-06",
+   "tekst": "Je wil de nekflexoren (longus capitis en colli, sternocleidomastoideus, scalenus anterior, hyoïdspieren) stretchen.",
+   "vraag": "Welke beweging?",
+   "antwoord": "Extensie van de nek (achterover kijken); meer met een lateroflexie erbij voor de scalenus anterior.",
+   "bron": "samenvatting H5 Stretchen",
+   "hoofdstuk": "H5"
+  },
+  {
+   "id": "casus-h5-07",
+   "tekst": "Je trekt de arm horizontaal over de borst zonder de schouder op te trekken.",
+   "vraag": "Welke spieren worden gestretcht?",
+   "antwoord": "M. trapezius pars transversa, mm. rhomboidei en m. deltoideus (pars spinalis en acromialis).",
+   "bron": "samenvatting H5 Stretchen",
+   "hoofdstuk": "H5"
+  },
+  {
+   "id": "casus-h5-08",
+   "tekst": "Bird-dog: in vierpotige stand de nek gestrekt houden.",
+   "vraag": "Welke beweging en welke spieren stabiliseren?",
+   "antwoord": "Extensie en stabilisatie van de nek (splenius, erector spinae, semispinalis); lichaamsstabilisatie door buikspieren (transversus, rectus abdominis), quadriceps, iliopsoas, multifidus en bekkenbodem; schoudergordel in lichte protractie (rotator cuff, serratus anterior, pectoralis minor, trapezius).",
+   "bron": "samenvatting H5 Oefeningen ontleden",
+   "hoofdstuk": "H5"
+  }
+ ],
+ "volgordes": [
+  {
+   "id": "volg-h5-01",
+   "titel": "Rustige inademing",
+   "vraag": "Zet de gebeurtenissen bij een rustige inademing in volgorde.",
+   "items": [
+    "Diafragma en mm. intercostales externi contraheren",
+    "Het centrum tendineum zakt, de borstkas vergroot",
+    "De druk in de longen daalt",
+    "Lucht stroomt naar binnen"
+   ],
+   "bron": "samenvatting H5 De ademhaling",
+   "hoofdstuk": "H5"
+  }
+ ],
+ "leerstukken": [
+  {
+   "id": "ls-h5-01",
+   "titel": "Functioneel denken",
+   "tekst": "Je ontleedt een oefening in: beweging, target muscle en stabilisatie. Een werkende spier brengt origo en insertie naar elkaar toe.",
+   "structuurIds": [
+    "begrip-target-muscle",
+    "begrip-sleutelregel",
+    "begrip-scapulothoracaal"
+   ],
+   "bron": "samenvatting H5 Bewegingen van de scapula",
+   "hoofdstuk": "H5"
+  },
+  {
+   "id": "ls-h5-02",
+   "titel": "Zes bewegingen van de scapula",
+   "tekst": "Elevatie, depressie, protractie, retractie, laterorotatie en mediorotatie, elk met hun agonisten.",
+   "structuurIds": [
+    "begrip-elevatie-scapula",
+    "begrip-depressie-scapula",
+    "begrip-protractie-scapula",
+    "begrip-retractie-scapula",
+    "begrip-laterorotatie-scapula",
+    "begrip-mediorotatie-scapula",
+    "m-serratus-anterior",
+    "m-pectoralis-minor",
+    "m-rhomboidei",
+    "m-trapezius"
+   ],
+   "bron": "samenvatting H5 Bewegingen van de scapula",
+   "hoofdstuk": "H5"
+  },
+  {
+   "id": "ls-h5-03",
+   "titel": "Nek en hoofd",
+   "tekst": "Ja-knikken in het atlanto-occipitale gewricht, nee-schudden in het atlantoaxiale. Homolaterale versus heterolaterale rotatie.",
+   "structuurIds": [
+    "begrip-ja-knikken",
+    "begrip-nee-schudden",
+    "begrip-protractie-hoofd",
+    "begrip-retractie-hoofd",
+    "begrip-homolaterale-rotatie",
+    "begrip-heterolaterale-rotatie",
+    "m-sternocleidomastoideus"
+   ],
+   "bron": "samenvatting H5 Bewegingen van de nek en het hoofd",
+   "hoofdstuk": "H5"
+  },
+  {
+   "id": "ls-h5-04",
+   "titel": "Ademhalingsspieren",
+   "tekst": "Rustig inademen: diafragma + intercostales externi. Geforceerd: hulpademhalingsspieren. Uitademen is passief tenzij geforceerd.",
+   "structuurIds": [
+    "begrip-hulpademhalingsspieren",
+    "m-scalenus-anterior",
+    "m-scalenus-medius",
+    "m-scalenus-posterior"
+   ],
+   "bron": "samenvatting H5 De ademhaling",
+   "hoofdstuk": "H5"
+  }
+ ],
+ "lesuren": 4
+}
