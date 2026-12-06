@@ -64,7 +64,7 @@ export default function EditorPage() {
                 if (modus === "masker" && maskStart) { const p = rel(e); const x = Math.min(maskStart.x, p.x), y = Math.min(maskStart.y, p.y), w = Math.abs(p.x - maskStart.x), h = Math.abs(p.y - maskStart.y); if (w > 0.01 && h > 0.01) setFig((f) => f && { ...f, maskers: [...(f.maskers ?? []), { x: ronden(x), y: ronden(y), w: ronden(w), h: ronden(h) }] }); setMaskStart(null); setMaskNu(null); }
                 else if (modus === "label") { const p = rel(e); setPending({ x: ronden(p.x), y: ronden(p.y) }); }
               }}>
-              <img src={`/figs/${fig.bestand}`} alt={fig.titel} draggable={false} className="block max-h-[78vh] max-w-full rounded bg-white" />
+              <img src={`${import.meta.env.BASE_URL}figs/${fig.bestand}`} alt={fig.titel} draggable={false} className="block max-h-[78vh] max-w-full rounded bg-white" />
               {fig.maskers?.map((m, i) => <span key={i} className="absolute border border-dashed border-rose-500 bg-slate-300/80" style={{ left: `${m.x * 100}%`, top: `${m.y * 100}%`, width: `${m.w * 100}%`, height: `${m.h * 100}%` }} />)}
               {maskStart && maskNu && <span className="absolute border border-dashed border-sky-500 bg-sky-300/40" style={{ left: `${Math.min(maskStart.x, maskNu.x) * 100}%`, top: `${Math.min(maskStart.y, maskNu.y) * 100}%`, width: `${Math.abs(maskNu.x - maskStart.x) * 100}%`, height: `${Math.abs(maskNu.y - maskStart.y) * 100}%` }} />}
               {fig.labels.map((l, i) => (

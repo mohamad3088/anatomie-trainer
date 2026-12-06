@@ -1,13 +1,14 @@
 import { useEffect, useRef, useState } from "react";
 import { Link } from "react-router-dom";
 import FiguurView from "./FiguurView";
+import Visueel from "../vakken/biochemie/ui/Visueel";
 import { controleerAntwoord } from "../lib/check";
 import { beoordeel, voorstelRating, VRAAGTYPE_LABEL, type Beoordeling, type Ctx, type Invoer, type Vraag } from "../lib/questions";
 import { beoordeelOpenAntwoord } from "../lib/claude";
 import { RATING_LABEL } from "../lib/srs";
 
-export type InvoerState = { tekst: string; tekst2: string; keuze: string | null; keuzes: string[]; volgorde: string[]; serie: string[]; check: boolean[]; klik: { x: number; y: number; ratio: number } | null; getoond: boolean };
-export const leegInvoer = (v: Vraag): InvoerState => ({ tekst: "", tekst2: "", keuze: null, keuzes: [], volgorde: v.items ?? [], serie: (v.serieItems ?? []).map(() => ""), check: (v.checklist ?? []).map(() => false), klik: null, getoond: false });
+export type InvoerState = { tekst: string; tekst2: string; keuze: string | null; keuzes: string[]; volgorde: string[]; serie: string[]; check: boolean[]; matrix: (string | null)[]; klik: { x: number; y: number; ratio: number } | null; getoond: boolean };
+export const leegInvoer = (v: Vraag): InvoerState => ({ tekst: "", tekst2: "", keuze: null, keuzes: [], volgorde: v.items ?? [], serie: (v.serieItems ?? []).map(() => ""), check: (v.checklist ?? []).map(() => false), matrix: (v.matrix ?? []).map(() => null), klik: null, getoond: false });
 
 export function naarInvoer(v: Vraag, s: InvoerState): Invoer | null {
   switch (v.vorm) {
@@ -19,6 +20,7 @@ export function naarInvoer(v: Vraag, s: InvoerState): Invoer | null {
     case "volgorde": return { soort: "volgorde", items: s.volgorde };
     case "klik": return s.klik ? { soort: "klik", x: s.klik.x, y: s.klik.y, ratio: s.klik.ratio } : null;
     case "kaart": return null;
+    case "matrix": return s.matrix.some(Boolean) ? { soort: "matrix", keuzes: s.matrix } : null;
   }
 }
 
@@ -33,12 +35,14 @@ export function gegevenTekst(v: Vraag, s: InvoerState): string {
     case "serie": return s.serie.map((t, i) => `${i + 1}: ${t || "—"}`).join(" · ");
     case "bespreek": return s.tekst;
     case "klik": return s.klik ? "(geklikt)" : "";
+    case "matrix": return s.matrix.map((k, i) => `${v.matrix![i].label}: ${k ?? "—"}`).join(" · ");
     default: return "";
   }
 }
 
 /** Logboekwaarde die verwarringen mogelijk maakt: "id:<structuurId>" van het gekozen/getypte alternatief. */
 export function gegevenId(v: Vraag, s: InvoerState, ctx: Ctx): string | undefined {
+  if (v.vorm === "mc" && s.keuze && v.misvattingen?.[s.keuze]) return `mis:${v.misvattingen[s.keuze]}`;
   if (v.vorm === "mc" && s.keuze && ctx.byId.has(s.keuze)) return `id:${s.keuze}`;
   if (v.vorm === "typ" || v.vorm === "open") {
     const t = s.tekst.trim().toLowerCase();
@@ -100,8 +104,33 @@ export function VraagInvoer({ vraag, st, set, vergrendeld, ratioCb }: { vraag: V
           ))}
         </ol>
       )}
+      {v.vorm === "matrix" && <MatrixInvoer vraag={v} st={st} set={set} vergrendeld={vergrendeld} />}
       {v.vorm === "kaart" && !vergrendeld && <textarea className="input min-h-20" value={st.tekst} onChange={(e) => set({ tekst: e.target.value })} placeholder="Typ eventueel eerst je eigen antwoord (optioneel)…" />}
     </div>
+  );
+}
+
+function MatrixInvoer({ vraag, st, set, vergrendeld }: { vraag: Vraag; st: InvoerState; set: (p: Partial<InvoerState>) => void; vergrendeld?: boolean }) {
+  const eerstFout = vergrendeld ? vraag.matrix!.findIndex((r, i) => st.matrix[i] !== r.juist) : -1;
+  const kies = (i: number, k: string) => set({ matrix: st.matrix.map((x, j) => (j === i ? (x === k ? null : k) : x)) });
+  return (
+    <ol className="space-y-2">
+      {vraag.matrix!.map((r, i) => {
+        const goed = st.matrix[i] === r.juist;
+        return (
+          <li key={r.label} className={`rounded-lg border px-3 py-2 ${!vergrendeld ? "border-slate-300 dark:border-slate-600" : goed ? "border-emerald-500 bg-emerald-50 dark:bg-emerald-900/20" : "border-rose-500 bg-rose-50 dark:bg-rose-900/20"}`}>
+            <div className="mb-1 text-sm font-medium">{r.label}</div>
+            <div className="flex flex-wrap gap-1.5">
+              {r.opties.map((o) => (
+                <button key={o} disabled={vergrendeld} aria-pressed={st.matrix[i] === o} onClick={() => kies(i, o)}
+                  className={`rounded-md border px-2 py-1 text-left text-sm ${st.matrix[i] === o ? "border-teal-600 bg-teal-100 dark:bg-teal-900/60" : "border-slate-300 dark:border-slate-600"} ${vergrendeld && o === r.juist ? "!border-emerald-600 font-semibold" : ""}`}>{o}</button>
+              ))}
+            </div>
+            {vergrendeld && r.uitleg && <p className="mt-1 text-xs text-slate-600 dark:text-slate-400">{i === eerstFout && <b>Hier breekt je redenering. </b>}{r.uitleg}</p>}
+          </li>
+        );
+      })}
+    </ol>
   );
 }
 
@@ -118,14 +147,18 @@ export function SerieFeedback({ vraag, teksten }: { vraag: Vraag; teksten: strin
   );
 }
 
-export function Feedback({ vraag, b, ezel, ctx, gegeven }: { vraag: Vraag; b: Beoordeling | null; ezel?: boolean; ctx: Ctx; gegeven?: string }) {
+export function Feedback({ vraag, b, ezel, ctx, gegeven, gekozen }: { vraag: Vraag; b: Beoordeling | null; ezel?: boolean; ctx: Ctx; gegeven?: string; gekozen?: string | null }) {
   const bronLink = vraag.structuurId ? `/structuur/${vraag.structuurId}` : undefined;
   return (
     <div className="space-y-2 rounded-xl border border-slate-200 bg-white p-3 text-sm dark:border-slate-700 dark:bg-slate-800">
       {b && !b.blanco && <p className={`font-semibold ${b.oordeel === "juist" ? "text-emerald-600" : b.oordeel === "bijna" ? "text-amber-600" : "text-rose-600"}`}>{b.oordeel === "juist" ? "Juist!" : b.oordeel === "bijna" ? "Bijna juist" : "Fout"} {b.toelichting && <span className="font-normal">— {b.toelichting}</span>}</p>}
       {b?.blanco && <p className="font-semibold text-slate-500">Blanco</p>}
-      {vraag.vorm === "serie" ? null : gegeven ? <p className="text-slate-500">Jouw antwoord: {gegeven}</p> : null}
-      {vraag.vorm === "bespreek" ? <ul className="list-disc space-y-1 pl-5">{vraag.checklist?.map((c) => <li key={c.label}><span className="font-medium">{c.label}:</span> {c.tekst}</li>)}</ul> : vraag.vorm === "serie" ? null : <p><span className="font-medium">Juiste antwoord:</span> {vraag.antwoordTekst}</p>}
+      {vraag.vorm === "serie" || vraag.vorm === "matrix" ? null : gegeven ? <p className="text-slate-500">Jouw antwoord: {gegeven}</p> : null}
+      {vraag.vorm === "bespreek" ? <ul className="list-disc space-y-1 pl-5">{vraag.checklist?.map((c) => <li key={c.label}><span className="font-medium">{c.label}:</span> {c.tekst}</li>)}</ul> : vraag.vorm === "serie" || vraag.vorm === "matrix" ? null : <p className="whitespace-pre-line"><span className="font-medium">Juiste antwoord:</span> {vraag.antwoordTekst}</p>}
+      {gekozen && vraag.hints?.[gekozen] && <p className="rounded bg-rose-50 p-2 text-rose-900 dark:bg-rose-900/30 dark:text-rose-100">{vraag.hints[gekozen]}</p>}
+      {vraag.uitleg && <p className="whitespace-pre-line"><span className="font-medium">Uitleg:</span> {vraag.uitleg}</p>}
+      {vraag.teControleren && <p className="rounded bg-amber-50 p-2 text-amber-900 dark:bg-amber-900/30 dark:text-amber-100">⚠ Te controleren: {vraag.teControleren}</p>}
+      {vraag.lees && <p><Link className="font-medium text-teal-700 underline dark:text-teal-400" to={`/bio/lezen/${vraag.lees.sectie}${vraag.lees.zin ? `?zin=${encodeURIComponent(vraag.lees.zin)}` : ""}`}>Lees dit na →</Link></p>}
       {vraag.functieTekst && <p><span className="font-medium">Functie/betekenis:</span> {vraag.functieTekst}</p>}
       <p className="text-slate-600 dark:text-slate-400">Bron: {vraag.bron}{bronLink && <> · <Link className="underline" to={bronLink}>structuur bekijken</Link></>}</p>
       {vraag.letOp?.map((t, i) => <p key={i} className="rounded bg-amber-50 p-2 text-amber-900 dark:bg-amber-900/30 dark:text-amber-100">⚠ Let op: {t}</p>)}
@@ -202,17 +235,18 @@ export default function VraagRunner({ vraag, ctx, onKlaar, fsrsKnoppen = true, e
   return (
     <div className="space-y-4">
       <div className="flex flex-wrap items-center gap-2 text-xs text-slate-500">
-        <span className="chip">{VRAAGTYPE_LABEL[v.type]}</span><span className="chip">{v.hoofdstuk}</span>{label && <span className="chip">{label}</span>}
+        <span className="chip">{v.typeLabel ?? VRAAGTYPE_LABEL[v.type]}</span><span className="chip">{v.hoofdstukLabel ?? v.hoofdstuk}</span>{v.teControleren && <span className="chip !bg-amber-100 !text-amber-900 dark:!bg-amber-900/40 dark:!text-amber-100">te controleren</span>}{label && <span className="chip">{label}</span>}
       </div>
       <div>
-        <h2 className="text-lg font-semibold leading-snug">{v.prompt}</h2>
-        {v.sub && <p className="mt-1 text-sm text-slate-600 dark:text-slate-400">{v.sub}</p>}
+        <h2 className="whitespace-pre-line break-words text-lg font-semibold leading-snug">{v.prompt}</h2>
+        {v.sub && <p className="mt-1 whitespace-pre-line text-sm text-slate-600 dark:text-slate-400">{v.sub}</p>}
       </div>
       {v.figuur && (
         <div className="flex justify-center">
           <FiguurView figuur={v.figuur} onKlik={v.vorm === "klik" && !gecheckt ? (p) => set({ klik: p }) : undefined} klik={v.vorm === "klik" ? st.klik : null} toonDoel={gecheckt && v.vorm === "klik"} zonderMaskers={gecheckt} />
         </div>
       )}
+      {v.visual && <Visueel visual={v.visual} />}
       <VraagInvoer vraag={v} st={st} set={set} vergrendeld={gecheckt} />
       {gecheckt && v.vorm === "serie" && <SerieFeedback vraag={v} teksten={st.serie} />}
       {gecheckt && bespreek && (
@@ -224,7 +258,7 @@ export default function VraagRunner({ vraag, ctx, onKlaar, fsrsKnoppen = true, e
           <p className="text-slate-500">{bNu?.toelichting}</p>
         </div>
       )}
-      {gecheckt && <Feedback vraag={bespreek ? { ...v, checklist: [] } : v} b={zelfBeoordeling || bespreek ? null : b} ezel={ezel} ctx={ctx} gegeven={zelfBeoordeling && v.vorm !== "open" ? undefined : gegevenTekst(v, st) || undefined} />}
+      {gecheckt && <Feedback vraag={bespreek ? { ...v, checklist: [] } : v} b={zelfBeoordeling || bespreek ? null : b} ezel={ezel} ctx={ctx} gegeven={zelfBeoordeling && v.vorm !== "open" ? undefined : gegevenTekst(v, st) || undefined} gekozen={st.keuze} />}
       {gecheckt && v.vorm === "open" && b && <p className="text-sm">Naam: <b>{b.oordeel === "juist" ? "juist" : b.oordeel === "bijna" ? "bijna juist (uitgang)" : "fout"}</b>. Beoordeel nu je functie-uitleg tegen het modelantwoord.</p>}
       {claudeTekst && <p className="rounded bg-violet-50 p-2 text-sm dark:bg-violet-900/30">{claudeTekst}</p>}
       {bezig && <p className="text-sm text-slate-500">Claude beoordeelt je antwoord…</p>}

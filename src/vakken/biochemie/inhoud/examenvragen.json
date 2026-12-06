@@ -1,0 +1,5844 @@
+[
+ {
+  "id": "2526aug-1",
+  "sessie": "2025-2026 augustus",
+  "nr": 1,
+  "sectie": "h18-s3",
+  "vaardigheid": "feiten",
+  "tekst": "Waar situeert zich de startsite voor transcriptie?",
+  "opties": [
+   "ORI’s",
+   "startcodons",
+   "promotoren"
+  ],
+  "juist": [
+   2
+  ],
+  "uitleg": "Transcriptie start waar het RNA-polymerase de promotor herkent. ORI's zijn startplaatsen van replicatie, het startcodon is de start van translatie."
+ },
+ {
+  "id": "2526aug-2",
+  "sessie": "2025-2026 augustus",
+  "nr": 2,
+  "sectie": "h3-s9",
+  "vaardigheid": "feiten",
+  "tekst": "afbeelding van Tenofovir (?) : op welk molecule lijkt dit het meest",
+  "opties": [
+   "adenine",
+   "guanine",
+   "tryptofaan",
+   "tyrosine"
+  ],
+  "juist": [
+   0
+  ],
+  "uitleg": "Tenofovir is een analoog van een adenine-nucleotide.",
+  "teControleren": "De afbeelding ontbreekt in de reconstructie."
+ },
+ {
+  "id": "2526aug-3",
+  "sessie": "2025-2026 augustus",
+  "nr": 3,
+  "sectie": "h17-s4",
+  "vaardigheid": "feiten",
+  "tekst": "Waarmee gebeurt de proofreading door DNA-polymerase?",
+  "opties": [
+   "3’->5’ exonuclease activiteit",
+   "5’->3’ exonuclease activiteit",
+   "3’->5’ endonuclease activiteit",
+   "5’->3’ endonuclease activiteit"
+  ],
+  "juist": [
+   0
+  ],
+  "uitleg": "DNA-polymerase leest na met zijn 3′→5′-exonucleaseactiviteit: het knipt de laatst ingebouwde, foute nucleotide aan het 3′-uiteinde weg."
+ },
+ {
+  "id": "2526aug-4",
+  "sessie": "2025-2026 augustus",
+  "nr": 4,
+  "sectie": "h10-s8",
+  "vaardigheid": "paden",
+  "tekst": "Wat doet cyanide?",
+  "opties": [
+   "Verhindert overdracht elektronentransportketen naar O2",
+   "Doet protonengradiënt teniet",
+   "Activeert cytochroom-c-oxidase"
+  ],
+  "juist": [
+   0
+  ],
+  "uitleg": "Cyanide blokkeert complex IV: de elektronen kunnen niet meer op O₂ worden overgedragen. De protonengradiënt wordt niet lek gemaakt (dat doet een ontkoppelaar)."
+ },
+ {
+  "id": "2526aug-5",
+  "sessie": "2025-2026 augustus",
+  "nr": 5,
+  "sectie": "h10-s4",
+  "vaardigheid": "feiten",
+  "tekst": "Wat is er bijzonder aan acetyl-CoA en waarom?",
+  "opties": [],
+  "juist": [],
+  "uitleg": "Acetyl-CoA bevat een energierijke thio-esterbinding, waardoor de acetylgroep gemakkelijk op een ander molecule kan worden overgedragen.",
+  "teControleren": "Slechts één antwoordoptie bekend."
+ },
+ {
+  "id": "2526aug-6",
+  "sessie": "2025-2026 augustus",
+  "nr": 6,
+  "sectie": "h3-s3",
+  "vaardigheid": "feiten",
+  "tekst": "Wat klopt er over de volgende polypeptideketen: Ala-Arg-Val-Lys-Trp-Thr-...",
+  "opties": [
+   "Amfipatische alfa-helix",
+   "Hydrofiele bèta -sheet",
+   "een van de aminozuren heeft een chiraal C-atoom in de zijketen",
+   "Zal bij een pH=7 overwegend negatief zijn"
+  ],
+  "juist": [
+   2
+  ],
+  "uitleg": "Threonine (en isoleucine) heeft een tweede chiraal C-atoom in de zijketen. Arg en Lys maken de keten bij pH 7 positief, niet negatief."
+ },
+ {
+  "id": "2526aug-7",
+  "sessie": "2025-2026 augustus",
+  "nr": 7,
+  "sectie": "h10-s11",
+  "vaardigheid": "rekenen",
+  "tekst": "(theoretisch) maximale ATP opbrengst uit 1 molecule glucose in de skeletspier die alle metabole paden benut",
+  "opties": [
+   "30 ATP",
+   "32 ATP",
+   "(8x3)+(4x2)+4= 36 ATP",
+   "(10x3)+(2x2)+4= 38 ATP"
+  ],
+  "juist": [
+   2
+  ],
+  "uitleg": "Skeletspier gebruikt de glycerolfosfaatshuttle: de 2 cytosolische NADH leveren FADH₂. (8×3) + (4×2) + 4 = 36."
+ },
+ {
+  "id": "2526aug-8",
+  "sessie": "2025-2026 augustus",
+  "nr": 8,
+  "sectie": "h16-s8",
+  "vaardigheid": "regulatie",
+  "tekst": "werking farnesyltransferase-inhibitor bij progeria, hoe werkt het",
+  "opties": [
+   "Inhibeert farnesylering van gemuteerd lamine A pre-mRNA",
+   "De puntmutatie wordt hersteld",
+   "Blokkeert de synthese van progerin , waardoor het kernmembraan in stand wordt gehouden",
+   "Inhibeert farnesylering van progerin , wat ervoor zorgt dat progerin niet wordt verankerd in kernmembraan"
+  ],
+  "juist": [
+   3
+  ],
+  "uitleg": "De remmer verhindert de farnesylering van progerine, zodat het niet meer in het kernmembraan verankerd raakt."
+ },
+ {
+  "id": "2526aug-9",
+  "sessie": "2025-2026 augustus",
+  "nr": 9,
+  "sectie": "h3-s3",
+  "vaardigheid": "feiten",
+  "tekst": "Welke reeks bevat enkel aminozuren met stikstof in de zijketen?",
+  "opties": [
+   "…-Aspartaat- lysine - glutamine",
+   "Tryptofaan - arginine - histidine",
+   "Methionine- tryptofaan - fenylalanine"
+  ],
+  "juist": [
+   1
+  ],
+  "uitleg": "Tryptofaan (indool), arginine (guanidino) en histidine (imidazool) hebben alle drie stikstof in de zijketen. Aspartaat, methionine en fenylalanine niet."
+ },
+ {
+  "id": "2526aug-10",
+  "sessie": "2025-2026 augustus",
+  "nr": 10,
+  "sectie": "h24-s7",
+  "vaardigheid": "regulatie",
+  "tekst": "Wat klopt over cytochroom c en apoptose?",
+  "opties": [
+   "Bindt aan Bad en Bcl2",
+   "Komt in het mitochondrium en zorgt het voor inductie van apoptose",
+   "Bindt aan deathreceptor…",
+   "Wordt uit de mitochondriën gehaald en werkt via een mechanisme met BAD en bcl2"
+  ],
+  "juist": [
+   3
+  ],
+  "uitleg": "Cytochroom c wordt uit het mitochondrion vrijgezet (geregeld door de Bcl-2-familie, o.a. Bad en Bcl-2) en zet in het cytosol apoptose in gang.",
+  "teControleren": "Opties zijn vaag geformuleerd in de reconstructie."
+ },
+ {
+  "id": "2526aug-11",
+  "sessie": "2025-2026 augustus",
+  "nr": 11,
+  "sectie": "h16-s8",
+  "vaardigheid": "experimenten",
+  "tekst": "Beschrijf de weg van een eiwit met een NLS via importine.",
+  "opties": [],
+  "juist": [],
+  "uitleg": "Een kerneiwit met NLS bindt importine, gaat door het kernporiecomplex en wordt in de kern door Ran-GTP losgemaakt van importine.",
+  "teControleren": "De context van de vraag (welk eiwit/welke mutatie) ontbreekt."
+ },
+ {
+  "id": "2526aug-12",
+  "sessie": "2025-2026 augustus",
+  "nr": 12,
+  "sectie": "h10-s5",
+  "vaardigheid": "rekenen",
+  "tekst": "Welke stap van de citroenzuurcyclus is van links naar rechts duidelijk niet exergonisch, en waarom loopt hij toch?",
+  "opties": [],
+  "juist": [],
+  "uitleg": "Malaat → oxaloacetaat is sterk endergonisch onder standaardomstandigheden (ΔG°′ ≈ +7 kcal/mol). De reactie loopt toch door omdat oxaloacetaat voortdurend verbruikt wordt.",
+  "teControleren": "Slechts één antwoordoptie bekend."
+ },
+ {
+  "id": "2526aug-13",
+  "sessie": "2025-2026 augustus",
+  "nr": 13,
+  "sectie": "h16-s2",
+  "vaardigheid": "experimenten",
+  "tekst": "Wat klopt over de heldere zones (plaques) op een bacteriemat met bacteriofagen?",
+  "opties": [
+   "Bij de heldere delen zijn er geen bacterïen aanwezig",
+   "Iets met gevolg van lytische cyclus",
+   "Bij de heldere delen is er een hoge concentratie aan bacteriën in lysogene cyclus"
+  ],
+  "juist": [
+   0
+  ],
+  "uitleg": "Een plaque is een heldere zone waar de bacteriën door de lytische cyclus gelyseerd zijn: er zijn daar geen bacteriën meer."
+ },
+ {
+  "id": "2526aug-14",
+  "sessie": "2025-2026 augustus",
+  "nr": 14,
+  "sectie": "h25-s5",
+  "vaardigheid": "regulatie",
+  "tekst": "wat is functie shugoshin",
+  "opties": [
+   "Bindt aan securine, waardoor separase niet kan afbreken",
+   "Houdt zusterchromatiden bij elkaar tijdens Anafase I"
+  ],
+  "juist": [
+   1
+  ],
+  "uitleg": "Shugoshin beschermt het cohesine aan het centromeer, zodat de zusterchromatiden tijdens anafase I samen blijven."
+ },
+ {
+  "id": "2526aug-15",
+  "sessie": "2025-2026 augustus",
+  "nr": 15,
+  "sectie": "h10-s6",
+  "vaardigheid": "rekenen",
+  "tekst": "β-oxidatie van een C16-vetzuur: hoeveel rondes, acetyl-CoA, NADH en FADH₂?",
+  "opties": [
+   "7 cycli - 8 acetyl coA - 7 NADH - 7 FADH2",
+   "7 cycli - 8 acetyl-coA - 8 NADH - 8 FADH2",
+   "8 cycli - 8 acetyl-coA - 7 NADH - 7 FADH2",
+   "8 cycli - 8 acetyl-coA - 8 NADH - 8 FADH2"
+  ],
+  "juist": [
+   0
+  ],
+  "uitleg": "Een C16-vetzuur doorloopt 7 rondes β-oxidatie en geeft 8 acetyl-CoA, 7 NADH en 7 FADH₂."
+ },
+ {
+  "id": "2526aug-16",
+  "sessie": "2025-2026 augustus",
+  "nr": 16,
+  "sectie": "h9-s4",
+  "vaardigheid": "paden",
+  "tekst": "Welke enzymen vormen verbindingen met een hoger fosfaatoverdrachtspotentiaal dan ATP?",
+  "opties": [
+   "Fosfoglycerokinase (1,3-bisfosfoglyceraat → 3-fosfoglyceraat)",
+   "glyceraldehyde-3-fosfaat dehydrogenase en enolase"
+  ],
+  "juist": [
+   1
+  ],
+  "uitleg": "Glyceraldehyde-3-fosfaatdehydrogenase vormt 1,3-bisfosfoglyceraat en enolase vormt fosfoenolpyruvaat: beide hebben een hoger fosfaatoverdrachtspotentiaal dan ATP.",
+  "teControleren": "De exacte vraagstelling is onzeker (bij ‘substraatniveaufosforylering’ zou fosfoglyceraatkinase passen)."
+ },
+ {
+  "id": "2526aug-17",
+  "sessie": "2025-2026 augustus",
+  "nr": 17,
+  "sectie": "h6-s6",
+  "vaardigheid": "paden",
+  "tekst": "Bij een tekort aan vitamine B3 (niacine): welke reactie wordt benadeeld?",
+  "opties": [
+   "Succinaat → fumaraat",
+   "Glyceraldehyde-3-fosfaat → 1,3-bifosfoglyceraat"
+  ],
+  "juist": [
+   1
+  ],
+  "uitleg": "Vitamine B3 (niacine) is de bouwsteen van NAD⁺. Glyceraldehyde-3-fosfaatdehydrogenase heeft NAD⁺ nodig; succinaatdehydrogenase gebruikt FAD."
+ },
+ {
+  "id": "2526aug-18",
+  "sessie": "2025-2026 augustus",
+  "nr": 18,
+  "sectie": "h20-s4",
+  "vaardigheid": "experimenten",
+  "tekst": "DNase-gevoeligheidsproef in levercellen: van gen X blijft na verhoging van de DNase-concentratie veel meer DNA over dan van gen Y. Wat klopt?",
+  "opties": [
+   "Gen Y heeft geen expressie in lever",
+   "Gen Y is niet aanwezig in lever",
+   "Gen X heeft meer kopieen dan gen Y",
+   "DNA van X meer gecondenseerd dan van Y"
+  ],
+  "juist": [
+   3
+  ],
+  "uitleg": "DNA dat na meer DNase overblijft is beter beschermd, dus sterker gecondenseerd (heterochromatine). Actief afgeschreven genen zijn gevoeliger voor DNase."
+ },
+ {
+  "id": "2526aug-19",
+  "sessie": "2025-2026 augustus",
+  "nr": 19,
+  "sectie": "h16-s3",
+  "vaardigheid": "feiten",
+  "tekst": "Wat is fout over retrovirussen?",
+  "opties": [
+   "Ribosomen van de gastheer gaan rechtstreeks eiwitten vormen met het RNA van retrovirussen bij binnendringen",
+   "Hebben RNA-afhankelijk RNA polymerase en ook RNA-afhankelijke DNA polymerase",
+   "Hebben twee identieke ssRNA (+)"
+  ],
+  "juist": [
+   1
+  ],
+  "uitleg": "Retrovirussen dragen reverse transcriptase (RNA-afhankelijk DNA-polymerase), maar geen RNA-afhankelijk RNA-polymerase.",
+  "teControleren": "Optie 1 is op zich ook onjuist; de opties zijn mogelijk niet exact gereconstrueerd."
+ },
+ {
+  "id": "2526aug-20",
+  "sessie": "2025-2026 augustus",
+  "nr": 20,
+  "sectie": "h20-s4",
+  "vaardigheid": "experimenten",
+  "tekst": "Waarin verschilt reproductief klonen van therapeutisch klonen?",
+  "opties": [
+   "Iets met iPS (induced pluripotent stem cells)",
+   "DNA van kernloze öocyt",
+   "Nieuw organisme heeft hetzelfde DNA als de somatische cel waarvan celkern werd genomen",
+   "Ontwikkeling tot blastocyst en dan verwijderen van de blastocyst"
+  ],
+  "juist": [
+   2
+  ],
+  "uitleg": "Alleen bij reproductief klonen ontstaat een nieuw organisme met hetzelfde kern-DNA als de donorcel; bij therapeutisch klonen stopt men bij de blastocyst om stamcellen te winnen.",
+  "teControleren": "Opties onvolledig gereconstrueerd."
+ },
+ {
+  "id": "2526aug-21",
+  "sessie": "2025-2026 augustus",
+  "nr": 21,
+  "sectie": "h17-s11",
+  "vaardigheid": "experimenten",
+  "tekst": "crisprcas zorgt voor verandering van glucocorticoïd…",
+  "opties": [],
+  "juist": [],
+  "uitleg": "Vraag te onvolledig gereconstrueerd.",
+  "teControleren": "Vraag onbruikbaar.",
+  "onbruikbaar": true
+ },
+ {
+  "id": "2526aug-22",
+  "sessie": "2025-2026 augustus",
+  "nr": 22,
+  "sectie": "h17-s11",
+  "vaardigheid": "feiten",
+  "tekst": "Waartoe dient CRISPR/Cas van nature?",
+  "opties": [],
+  "juist": [],
+  "uitleg": "CRISPR/Cas is een verworven afweersysteem dat bacteriën beschermt tegen infecties (fagen en vreemd DNA).",
+  "teControleren": "Slechts één antwoordoptie bekend."
+ },
+ {
+  "id": "2526aug-23",
+  "sessie": "2025-2026 augustus",
+  "nr": 23,
+  "sectie": "h17-s11",
+  "vaardigheid": "sequenties",
+  "tekst": "De DNA-sequencie is veranderd van GCUGA… naar GCUGUUA… ; welke guide RNA coderend gen hebben ze gebruikt?",
+  "opties": [],
+  "juist": [],
+  "uitleg": "Sequentie en opties ontbreken; oefen dit type in de sequentietrainer.",
+  "teControleren": "Vraag onbruikbaar.",
+  "onbruikbaar": true
+ },
+ {
+  "id": "2526aug-24",
+  "sessie": "2025-2026 augustus",
+  "nr": 24,
+  "sectie": "h18-s6",
+  "vaardigheid": "feiten",
+  "tekst": "Wat is de functie van de C-terminale staart van RNA-polymerase II?",
+  "opties": [],
+  "juist": [],
+  "uitleg": "De C-terminale staart (CTD) van RNA-polymerase II bindt de factoren die het pre-mRNA verwerken (capping, splicing, polyadenylering).",
+  "teControleren": "De reconstructie spreekt van Pol I; de CTD hoort bij Pol II."
+ },
+ {
+  "id": "2526aug-25",
+  "sessie": "2025-2026 augustus",
+  "nr": 25,
+  "sectie": "h17-s7",
+  "vaardigheid": "feiten",
+  "tekst": "telomerase wat klopt niet",
+  "opties": [
+   "Bestaat uit een eiwit en RNA",
+   "RNA-afhankelijke DNA-polymerase",
+   "Komt voor in bacteriën en kankercellen"
+  ],
+  "juist": [
+   2
+  ],
+  "uitleg": "Bacteriën hebben circulaire chromosomen en dus geen telomeren of telomerase. Telomerase is een RNA-afhankelijk DNA-polymerase met eiwit en RNA, actief in o.a. kankercellen."
+ },
+ {
+  "id": "2526aug-26",
+  "sessie": "2025-2026 augustus",
+  "nr": 26,
+  "sectie": "h10-s10",
+  "vaardigheid": "feiten",
+  "tekst": "Wat klopt over de γ-subeenheid van ATP-synthase?",
+  "opties": [
+   "Fungeert als protonenkanaal",
+   "Vormt mobiele eenheid van F0-complex",
+   "Staat in contact met/werkt samen met bèta subeenheid",
+   "Zorgt voor conformatieverandering béta subeenheden"
+  ],
+  "juist": [
+   3
+  ],
+  "uitleg": "De draaiende γ-subeenheid dwingt conformatieveranderingen af in de β-subeenheden, waardoor ATP wordt gevormd en losgelaten.",
+  "teControleren": "Optie 3 (contact met β) is ook verdedigbaar."
+ },
+ {
+  "id": "2526aug-27",
+  "sessie": "2025-2026 augustus",
+  "nr": 27,
+  "sectie": "h3-s11",
+  "vaardigheid": "feiten",
+  "tekst": "Wat klopt over cellulose?",
+  "opties": [
+   "béta -verbinding maakt een soort béta-sheet",
+   "bèta-verbinding maakt een soort alfa-helix",
+   "alfa-verbindingen maakt een soort béta-sheet",
+   "alfa-verbindingen maakt een soort alfa-helix"
+  ],
+  "juist": [
+   0
+  ],
+  "uitleg": "De β(1→4)-bindingen geven rechte ketens die naast elkaar H-bruggen vormen, vergelijkbaar met een β-plaat."
+ },
+ {
+  "id": "2526aug-28",
+  "sessie": "2025-2026 augustus",
+  "nr": 28,
+  "sectie": "h6-s4",
+  "vaardigheid": "rekenen",
+  "tekst": "Mutatie in een verbinding tussen enzym en substraat, waardoor waterstofbrug niet meer kon, wat is het effect?",
+  "opties": [],
+  "juist": [],
+  "uitleg": "Vraag te onvolledig gereconstrueerd.",
+  "teControleren": "Vraag onbruikbaar.",
+  "onbruikbaar": true
+ },
+ {
+  "id": "2526aug-29",
+  "sessie": "2025-2026 augustus",
+  "nr": 29,
+  "sectie": "h5-s7",
+  "vaardigheid": "rekenen",
+  "tekst": "ΔG°′ van een reactie is positief. Wat klopt?",
+  "opties": [
+   "De reactie kan nooit spontaan opgaan",
+   "De reactie kan opgaan wanneer de concentratie van de producten daalt",
+   "De reactie kan opgaan wanneer de concentratie van de producten stijgt",
+   "Wat was optie 4? Idk"
+  ],
+  "juist": [
+   1
+  ],
+  "uitleg": "Een positieve ΔG°′ zegt niets over de werkelijke concentraties: daalt de productconcentratie genoeg, dan wordt ΔG′ negatief en gaat de reactie toch op.",
+  "teControleren": "In sommige reeksen was de vraag ‘wat klopt niet?’; optie 4 ontbreekt."
+ },
+ {
+  "id": "2526aug-30",
+  "sessie": "2025-2026 augustus",
+  "nr": 30,
+  "sectie": "h6-s5",
+  "vaardigheid": "feiten",
+  "tekst": "Substraatbinding, wat is fout?",
+  "opties": [
+   "Een enzym kan nooit covalent gebonden zijn met zijn substraat",
+   "De hoogste vrije energie is tijdens de transitietoestand"
+  ],
+  "juist": [
+   0
+  ],
+  "uitleg": "Enzymen kunnen wél tijdelijk covalent aan hun substraat binden (covalente katalyse, bv. serine in chymotrypsine)."
+ },
+ {
+  "id": "2526aug-31",
+  "sessie": "2025-2026 augustus",
+  "nr": 31,
+  "sectie": "h9-s8",
+  "vaardigheid": "grafieken",
+  "tekst": "Allosterische regeling van PFK-1 door ATP en fructose-2,6-bisfosfaat: wat klopt NIET?",
+  "opties": [
+   "Km van ATP op actieve site (als substraat) is kleiner dan de Km van ATP op allosterische site",
+   "ATP zorgt voor lage Km  pfk1"
+  ],
+  "juist": [
+   1
+  ],
+  "uitleg": "Een hoge ATP-concentratie bindt op de allosterische site en verhoogt de Km van PFK-1 voor fructose-6-fosfaat (lagere affiniteit)."
+ },
+ {
+  "id": "2526aug-32",
+  "sessie": "2025-2026 augustus",
+  "nr": 32,
+  "sectie": "h6-s8",
+  "vaardigheid": "rekenen",
+  "tekst": "Hoeveel is [S]/Km wanneer v₀ 80% van Vmax is?",
+  "opties": [
+   "0,2",
+   "1",
+   "4",
+   "6"
+  ],
+  "juist": [
+   2
+  ],
+  "uitleg": "v/Vmax = [S]/(Km+[S]) = 0,8 ⇒ [S] = 4·Km."
+ },
+ {
+  "id": "2526aug-33",
+  "sessie": "2025-2026 augustus",
+  "nr": 33,
+  "sectie": "h9-s9",
+  "vaardigheid": "rekenen",
+  "tekst": "Lactaat → glucose → lactaat (Cori-cyclus): wat is netto nodig of gevormd?",
+  "opties": [
+   "6 ATP nodig, 2 NADH gegenereerd",
+   "6 ATP nodig, geen NADH gegenereerd",
+   "4 ATP nodig, 2 NADH gegenereerd",
+   "4 ATP nodig, geen NADH gegenereerd"
+  ],
+  "juist": [
+   3
+  ],
+  "uitleg": "Gluconeogenese uit 2 lactaat kost 4 ATP + 2 GTP, glycolyse terug levert 2 ATP: netto 4. Elke gevormde NADH wordt weer verbruikt.",
+  "teControleren": "Gevraagd is het netto verbruik van de volledige cyclus."
+ },
+ {
+  "id": "2526aug-34",
+  "sessie": "2025-2026 augustus",
+  "nr": 34,
+  "sectie": "h17-s3",
+  "vaardigheid": "feiten",
+  "tekst": "Wat betekent semiconservatieve replicatie?",
+  "opties": [],
+  "juist": [],
+  "uitleg": "Semiconservatief: elk dochtermolecule bestaat uit één oude (moeder)streng en één nieuw gesynthetiseerde streng.",
+  "teControleren": "Slechts één antwoordoptie bekend."
+ },
+ {
+  "id": "2526aug-35",
+  "sessie": "2025-2026 augustus",
+  "nr": 35,
+  "sectie": "h19-s8",
+  "vaardigheid": "sequenties",
+  "tekst": "Nonsensemutatie, er is een nonsense-suppressor-tRNA en NMD treedt niet op. Wat gebeurt er?",
+  "opties": [
+   "Er wordt een eiwit gevormd met evenveel nucleotiden",
+   "Het mRNA wordt afgebroken",
+   "Er wordt een kort eiwit gevormd",
+   "Het eiwit blijft hetzelfde als WT"
+  ],
+  "juist": [
+   0
+  ],
+  "uitleg": "Het suppressor-tRNA bouwt op het vroegtijdige stopcodon een aminozuur in: er ontstaat een eiwit van volle lengte. Het is niet noodzakelijk identiek aan wild type.",
+  "teControleren": "Optie 1 is vreemd geformuleerd (‘even lang’)."
+ },
+ {
+  "id": "2526aug-36",
+  "sessie": "2025-2026 augustus",
+  "nr": 36,
+  "sectie": "h17-s6",
+  "vaardigheid": "feiten",
+  "tekst": "Wat behoort tot het pre-replicatiecomplex bij de eukaryoten",
+  "opties": [
+   "DNA Helicase en helicase laders",
+   "DNA polymerase en primase",
+   "Primase en helicase",
+   "ORC En DNA polymerase"
+  ],
+  "juist": [
+   0
+  ],
+  "uitleg": "Het pre-replicatiecomplex bestaat uit ORC, de helicaseladers en het helicase. Primase en DNA-polymerase komen pas bij de activatie."
+ },
+ {
+  "id": "2526aug-37",
+  "sessie": "2025-2026 augustus",
+  "nr": 37,
+  "sectie": "h17-s9",
+  "vaardigheid": "feiten",
+  "tekst": "Wat herstelt nucleotide-excisieherstel (NER) en hoe?",
+  "opties": [],
+  "juist": [],
+  "uitleg": "Nucleotide-excisieherstel (NER) herstelt onder meer thyminedimeren: een stuk streng rond de schade wordt uitgeknipt en opnieuw gesynthetiseerd.",
+  "teControleren": "Slechts één antwoordoptie bekend."
+ },
+ {
+  "id": "2526aug-38",
+  "sessie": "2025-2026 augustus",
+  "nr": 38,
+  "sectie": "h19-s5",
+  "vaardigheid": "feiten",
+  "tekst": "was er niet zo een vraag over 5’ UTR regio??? Aah jaa ik herinner iets… jaaa juist , kunnen mensen nog proberen aan te vullen/vervolledigen",
+  "opties": [],
+  "juist": [],
+  "uitleg": "Vraag te onvolledig gereconstrueerd.",
+  "teControleren": "Vraag onbruikbaar.",
+  "onbruikbaar": true
+ },
+ {
+  "id": "2526aug-39",
+  "sessie": "2025-2026 augustus",
+  "nr": 39,
+  "sectie": "h19-s6",
+  "vaardigheid": "feiten",
+  "tekst": "Hoe werkt tetracycline?",
+  "opties": [],
+  "juist": [],
+  "uitleg": "Tetracycline bindt aan het bacteriële ribosoom en blokkeert de A-site, zodat aminoacyl-tRNA niet kan binden.",
+  "teControleren": "Slechts één antwoordoptie bekend."
+ },
+ {
+  "id": "2526aug-40",
+  "sessie": "2025-2026 augustus",
+  "nr": 40,
+  "sectie": "h20-s5",
+  "vaardigheid": "regulatie",
+  "tekst": "Wat kan verhinderen dat een activator (op een enhancer) werkt?",
+  "opties": [
+   "enhancer",
+   "silencer",
+   "insulator"
+  ],
+  "juist": [
+   2
+  ],
+  "uitleg": "Een insulator tussen enhancer en promotor schermt de activator af.",
+  "teControleren": "Op het examen bestonden twee versies (activator/silencer)."
+ },
+ {
+  "id": "2526aug-41",
+  "sessie": "2025-2026 augustus",
+  "nr": 41,
+  "sectie": "h24-s4",
+  "vaardigheid": "regulatie",
+  "tekst": "Cdk’s wat klopt?",
+  "opties": [
+   "Werken enkel tijdens M-fase",
+   "Ze defosforyleren hun substraten",
+   "Ze worden geregeld door fosfatasen",
+   "Ze zorgen voor afbraak van cyclines"
+  ],
+  "juist": [
+   2
+  ],
+  "uitleg": "Cdk's worden gereguleerd door kinasen én fosfatasen (bv. Cdc25 verwijdert een remmende fosfaatgroep). Ze fosforyleren hun substraten en werken ook buiten de M-fase."
+ },
+ {
+  "id": "2526aug-42",
+  "sessie": "2025-2026 augustus",
+  "nr": 42,
+  "sectie": "h20-s2",
+  "vaardigheid": "regulatie",
+  "tekst": "Wat past NIET bij een katabool operon?",
+  "opties": [
+   "Substraatinductie",
+   "Cap-cAMP-pathway",
+   "repressie door eindproduct"
+  ],
+  "juist": [
+   2
+  ],
+  "uitleg": "Repressie door het eindproduct hoort bij anabole systemen (bv. trp-operon). Katabole systemen werken met substraatinductie en CAP-cAMP."
+ },
+ {
+  "id": "2526aug-43",
+  "sessie": "2025-2026 augustus",
+  "nr": 43,
+  "sectie": "h25-s9",
+  "vaardigheid": "rekenen",
+  "tekst": "Beide ouderplanten zijn GgSs met beide dominante allelen op hetzelfde chromosoom; geen crossing-over. Hoeveel genotypes en fenotypes bij de nakomelingen?",
+  "opties": [
+   "2 genotypes, 3 fenotypes",
+   "3 genotypes, 3 fenotypes",
+   "3 genotypes , 2 fenotypes",
+   "9 genotypes, 4 fenotypes"
+  ],
+  "juist": [
+   2
+  ],
+  "uitleg": "Zonder crossing-over geeft elke ouder enkel GS- en gs-gameten: GGSS, GgSs en ggss = 3 genotypes en 2 fenotypes."
+ },
+ {
+  "id": "2526aug-44",
+  "sessie": "2025-2026 augustus",
+  "nr": 44,
+  "sectie": "h20-s4",
+  "vaardigheid": "feiten",
+  "tekst": "Wat klopt over DNA-methylering bij eeneiige tweelingen?",
+  "opties": [],
+  "juist": [],
+  "uitleg": "DNA-methylering veroorzaakt epigenetische verschillen, bv. tussen eeneiige tweelingen, zonder de basenvolgorde te veranderen.",
+  "teControleren": "Slechts één antwoordoptie bekend."
+ },
+ {
+  "id": "2526aug-45",
+  "sessie": "2025-2026 augustus",
+  "nr": 45,
+  "sectie": "h19-s3",
+  "vaardigheid": "sequenties",
+  "tekst": "aminotryptofanyl (ofzoiets) en dan sequentie gegeven 5’ 3’ Trp",
+  "opties": [],
+  "juist": [],
+  "uitleg": "Vraag te onvolledig gereconstrueerd.",
+  "teControleren": "Vraag onbruikbaar.",
+  "onbruikbaar": true
+ },
+ {
+  "id": "2526aug-46",
+  "sessie": "2025-2026 augustus",
+  "nr": 46,
+  "sectie": "h18-s5",
+  "vaardigheid": "feiten",
+  "tekst": "Wat klopt over het geconserveerde 3′-uiteinde (CCA) van tRNA?",
+  "opties": [
+   "Codon is 5’ 3’ UGG",
+   "Anticodon is ….",
+   "Aminozuur bindt hier aan met ester binding",
+   "Aminzuur bindt hier aan met fosfodi-ester binding"
+  ],
+  "juist": [
+   2
+  ],
+  "uitleg": "Het aminozuur wordt met een esterbinding aan het 3′-uiteinde (CCA) van het tRNA gekoppeld. Het anticodon zit in de anticodonlus.",
+  "teControleren": "De reconstructie schrijft ‘ACC’; bedoeld is het 3′-CCA-uiteinde."
+ },
+ {
+  "id": "2526aug-47",
+  "sessie": "2025-2026 augustus",
+  "nr": 47,
+  "sectie": "h19-s5",
+  "vaardigheid": "paden",
+  "tekst": "Volgorde van translatie: 1 peptidebinding, 2 translocatie, 3 aminoacyl-tRNA bindt op de A-site, 4 vorming 43S-pre-initiatiecomplex, 5 methionyl-tRNA op het startcodon.",
+  "opties": [
+   "4-5- …",
+   "4-5-3-1-2",
+   "5-4-...",
+   "5-4-..."
+  ],
+  "juist": [
+   1
+  ],
+  "uitleg": "Eerst het 43S-pre-initiatiecomplex, dan herkenning van het startcodon, dan aminoacyl-tRNA op de A-site, peptidebinding en translocatie: 4-5-3-1-2.",
+  "teControleren": "Opties deels onbekend."
+ },
+ {
+  "id": "2526aug-48",
+  "sessie": "2025-2026 augustus",
+  "nr": 48,
+  "sectie": "h17-s4",
+  "vaardigheid": "feiten",
+  "tekst": "Wat is de functie van helicase?",
+  "opties": [],
+  "juist": [],
+  "uitleg": "Helicase verbreekt de waterstofbruggen tussen de twee strengen en ontwindt zo de dubbele helix (met verbruik van ATP).",
+  "teControleren": "Slechts één antwoordoptie bekend."
+ },
+ {
+  "id": "2526aug-49",
+  "sessie": "2025-2026 augustus",
+  "nr": 49,
+  "sectie": "h16-s4",
+  "vaardigheid": "feiten",
+  "tekst": "Wat is fout?",
+  "opties": [
+   "Deaminering van methylcytosine leidt tot thymine",
+   "DNA met intercalerende stoffen binnenin die hydrofiel zijn"
+  ],
+  "juist": [
+   1
+  ],
+  "uitleg": "Intercalerende stoffen zijn vlakke, hydrofobe moleculen die tussen de basenparen schuiven. Deaminatie van 5-methylcytosine geeft wel degelijk thymine.",
+  "teControleren": "Slechts twee opties gereconstrueerd."
+ },
+ {
+  "id": "2526aug-50",
+  "sessie": "2025-2026 augustus",
+  "nr": 50,
+  "sectie": "h25-s4",
+  "vaardigheid": "feiten",
+  "tekst": "Welke stelling is correct over bivalente structuren?",
+  "opties": [
+   "Komt voor in mitose, niet in meiose",
+   "Zijn de zusterchromatiden die uit elkaar getrokken worden tijdens anafase 2",
+   "Zijn de homologe chromosomen die paren",
+   "Zijn niet zusterchromatiden tijdens profase van meiose 1"
+  ],
+  "juist": [
+   2
+  ],
+  "uitleg": "Een bivalent is een paar homologe chromosomen (vier chromatiden) dat in profase I gepaard ligt."
+ },
+ {
+  "id": "2526aug-51",
+  "sessie": "2025-2026 augustus",
+  "nr": 51,
+  "sectie": "h5-s7",
+  "vaardigheid": "rekenen",
+  "tekst": "K′eq > 1: wat weet je over ΔG°′ en spontaniteit?",
+  "opties": [],
+  "juist": [],
+  "uitleg": "Onjuist is ‘de reactie kan niet spontaan haar evenwicht bereiken’: met K′eq > 1 is ΔG°′ negatief en verloopt de reactie onder standaardomstandigheden spontaan naar evenwicht.",
+  "teControleren": "Slechts één antwoordoptie bekend."
+ },
+ {
+  "id": "2526jan1-1",
+  "sessie": "2025-2026 januari (moment 1)",
+  "nr": 1,
+  "sectie": "h25-s7",
+  "vaardigheid": "rekenen",
+  "tekst": "De komodovaraan kan zich voortplanten via parthenogenese.\nDe vrouwtjes hebben allelen Z en W. De mature eicel heeft allel Z. Uit meiose I ontstaan een eicel en een poollichaampje. In meiose II deelt het poollichaampje zich in poollichaampjes 1 en 2. De eicel deelt zich in een mature eicel en poollichaampje 3. Welke allelen bevatten poollichaampjes 1, 2 en 3?",
+  "opties": [
+   "1 en 2 hebben W, 3 heeft Z",
+   "2 en 3 hebben W, 1 heeft Z",
+   "1 en 2 hebben Z, 3 heeft W",
+   "2 en 3 hebben Z, 1 heeft W"
+  ],
+  "juist": [
+   0
+  ],
+  "uitleg": "Het derde poollichaampje is de zuster van de rijpe eicel (ook Z, zonder crossing-over); de twee uit het eerste poollichaampje dragen W."
+ },
+ {
+  "id": "2526jan1-2",
+  "sessie": "2025-2026 januari (moment 1)",
+  "nr": 2,
+  "sectie": "h9-s6",
+  "vaardigheid": "rekenen",
+  "tekst": "Hoeveel ATP wordt er gevormd uit 1 molecule glucose dat gevormd werd uit glycogeen in een skeletspier? (de vraag was anders)",
+  "opties": [
+   "(10*3) + (2*2) + 5 = 39",
+   "(10*3) + (2*2) + 4 = 38",
+   "(8*3) + (4*2) + 4 =36",
+   "(8*3) + (4*2) + 5 = 37"
+  ],
+  "juist": [
+   3
+  ],
+  "uitleg": "Uit glycogeen ontstaat glucose-1-fosfaat zonder ATP-verbruik (3 ATP netto in de glycolyse). Skeletspier: (8×3) + (4×2) + 5 = 37."
+ },
+ {
+  "id": "2526jan1-3",
+  "sessie": "2025-2026 januari (moment 1)",
+  "nr": 3,
+  "sectie": "h25-s7",
+  "vaardigheid": "feiten",
+  "tekst": "Spermacel ondergaat welke niet",
+  "opties": [
+   "differentiatie",
+   "conjugatie",
+   "meiose 1",
+   "meiose 2"
+  ],
+  "juist": [
+   1
+  ],
+  "uitleg": "Een spermatide/spermacel ontstaat via meiose I en II en differentieert; conjugatie is iets van bacteriën (en eencelligen)."
+ },
+ {
+  "id": "2526jan1-4",
+  "sessie": "2025-2026 januari (moment 1)",
+  "nr": 4,
+  "sectie": "h5-s8",
+  "vaardigheid": "rekenen",
+  "tekst": "2 stellingen:\n* I: Als een reactie 1 wordt gekoppeld aan een exergonische reactie 2, dan is de Keq’ van de gesommeerde reactie steeds groter dan de Keq’ van reactie 1.\n* II: Als de Keq’ van een reactie groter is dan 1, dan kan de reactie onder standaardomstandigheden nooit spontaan evenwicht bereiken.\n(weet niet of dit de exacte bewoording was)",
+  "opties": [
+   "Beide stellingen zijn juist",
+   "Beide stellingen zijn fout",
+   "I is juist, II is fout",
+   "I is fout, II is juist"
+  ],
+  "juist": [
+   2
+  ],
+  "uitleg": "I is juist: K′eq van de som is het product van beide K′eq, en K′eq van een exergonische reactie is > 1. II is fout: K′eq > 1 betekent net dat de reactie spontaan naar evenwicht gaat."
+ },
+ {
+  "id": "2526jan1-5",
+  "sessie": "2025-2026 januari (moment 1)",
+  "nr": 5,
+  "sectie": "h9-s5",
+  "vaardigheid": "paden",
+  "tekst": "Lactaat (melkzuur) fermentatie in spieren. Wat wordt er gereduceerd en\nwaarvan zijn de elektronen afkomstig",
+  "opties": [
+   "pyruvaat wordt gereduceerd en de elektronen zijn afkomstig van glyceraldehyde-3-fosfaat",
+   "Lactaat wordt gereduceerd en de elektronen komen van glyceraldehyde-3-fosfaat",
+   "pyruvaat wordt gereduceerd en de elektronen komen van 1, 3 bifosfoglyceraat",
+   "Lactaat wordt gereduceerd en de elektronen komen van 1, 3-bisfosfoglyceraat"
+  ],
+  "juist": [
+   0
+  ],
+  "uitleg": "Pyruvaat wordt gereduceerd tot lactaat; de elektronen komen via NADH van glyceraldehyde-3-fosfaat."
+ },
+ {
+  "id": "2526jan1-6",
+  "sessie": "2025-2026 januari (moment 1)",
+  "nr": 6,
+  "sectie": "h6-s7",
+  "vaardigheid": "feiten",
+  "tekst": "Wat is geen transferase?",
+  "opties": [
+   "hexokinase",
+   "Citraat synthase",
+   "Succinyl CoA synthetase",
+   "Pyruvaat kinase"
+  ],
+  "juist": [
+   2
+  ],
+  "uitleg": "Succinyl-CoA-synthetase is een ligase (klasse 6). Kinasen en citraatsynthase zijn transferasen."
+ },
+ {
+  "id": "2526jan1-7",
+  "sessie": "2025-2026 januari (moment 1)",
+  "nr": 7,
+  "sectie": "h24-s4",
+  "vaardigheid": "regulatie",
+  "tekst": "Wat doet APC?",
+  "opties": [
+   "Ubiquitineert securine",
+   "Afbraak separase",
+   "Cyclines stabiliseren (?)",
+   "Fosforylering lamines"
+  ],
+  "juist": [
+   0
+  ],
+  "uitleg": "Het anafasebevorderend complex (APC/C) ubiquitineert securine (en M-cycline); daardoor komt separase vrij."
+ },
+ {
+  "id": "2526jan1-8",
+  "sessie": "2025-2026 januari (moment 1)",
+  "nr": 8,
+  "sectie": "h20-s5",
+  "vaardigheid": "paden",
+  "tekst": "Welke weg legt steroïdhormoon af? Niet alle stappen zijn weergegeven (<- stond zo in de vraag)",
+  "opties": [
+   "Bindt aan hormoonreceptor in het cytosol -> translocatie naar de nucleus -> bindt aan HRE -> activatie van genexpressie",
+   "Diffundeert naar de kern -> bindt aan HRE -> activeert genexpressie",
+   "Bindt aan hormoonreceptor in de plasmamembraan -> …",
+   "Bindt aan hormoonreceptor in de plasmamembraan ->..."
+  ],
+  "juist": [
+   0
+  ],
+  "uitleg": "Een steroïdhormoon diffundeert door het membraan, bindt zijn receptor in het cytosol, het complex gaat naar de kern en bindt het hormoonresponselement."
+ },
+ {
+  "id": "2526jan1-9",
+  "sessie": "2025-2026 januari (moment 1)",
+  "nr": 9,
+  "sectie": "h20-s5",
+  "vaardigheid": "regulatie",
+  "tekst": "Gen A, structuur gegeven (enhancer met plaats 3 en 5), downstream daarvan de promotor. De regulerende TF die de enhancer activeren komen tot expressie in de huidcellen maar niet in de levercellen. Wat gebeurt er?",
+  "opties": [
+   "Sterke transcriptie in huidcellen en geen transcriptie in levercellen",
+   "Sterke transcriptie in levercellen en geen transcriptie in huidcellen",
+   "Sterke transcriptie in huidcellen en basale transcriptie in levercellen",
+   "Sterke transcriptie in levercellen en basale transcriptie in huidcellen"
+  ],
+  "juist": [
+   2
+  ],
+  "uitleg": "Zonder de activatoren van de enhancer blijft er in de levercel basale transcriptie vanaf de promotor; in de huidcel sterke transcriptie."
+ },
+ {
+  "id": "2526jan1-10",
+  "sessie": "2025-2026 januari (moment 1)",
+  "nr": 10,
+  "sectie": "h17-s4",
+  "vaardigheid": "feiten",
+  "tekst": "Wat is NIET correct?",
+  "opties": [
+   "DNA polymerase kan de novo DNA synthetiseren",
+   "DNA polymerase synthetiseert van 5’ naar 3’",
+   "Proeflezing gaat te paar met hydrolyse van fosfodiesterbindingen",
+   "Gebruikt deoxynucleoside trifosfaat voor de synthese"
+  ],
+  "juist": [
+   0
+  ],
+  "uitleg": "DNA-polymerase kan niet de novo beginnen: het heeft een primer met vrij 3′-OH nodig."
+ },
+ {
+  "id": "2526jan1-11",
+  "sessie": "2025-2026 januari (moment 1)",
+  "nr": 11,
+  "sectie": "h10-s8",
+  "vaardigheid": "paden",
+  "tekst": "Van welke stap zijn de elektronen afkomstig die aan complex II van de oxidatieve fosforylering worden afgeven?",
+  "opties": [
+   "Succinaat -> fumaraat",
+   "Malaat -> oxaloacetaat",
+   "alfa-ketoglutaraat -> succinyl CoA"
+  ],
+  "juist": [
+   0
+  ],
+  "uitleg": "Complex II is succinaatdehydrogenase: succinaat → fumaraat, via FADH₂."
+ },
+ {
+  "id": "2526jan1-12",
+  "sessie": "2025-2026 januari (moment 1)",
+  "nr": 12,
+  "sectie": "h9-s5",
+  "vaardigheid": "paden",
+  "tekst": "Bij welke reactie komt geen CO2 vrij?v",
+  "opties": [
+   "Pyruvaat -> lactaat",
+   "Pyruvaat -> acetaldehyde",
+   "Alfa ketoglutaraat -> succinyl-coA",
+   "Succinaat → alfa ketogluteraat"
+  ],
+  "juist": [
+   0
+  ],
+  "uitleg": "Pyruvaat → lactaat is een reductie zonder verlies van koolstof. De alcoholische gisting en de oxidatieve decarboxyleringen geven wel CO₂."
+ },
+ {
+  "id": "2526jan1-13",
+  "sessie": "2025-2026 januari (moment 1)",
+  "nr": 13,
+  "sectie": "h24-s7",
+  "vaardigheid": "regulatie",
+  "tekst": "Wat inhibeert de activiteit van p53?",
+  "opties": [
+   "De affiniteit van Mdm2 voor p53 verhogen",
+   "Fosforylering van p53",
+   "AKT (?) activeren",
+   "DNA schade"
+  ],
+  "juist": [
+   0
+  ],
+  "uitleg": "Mdm2 merkt p53 voor afbraak; een hogere affiniteit van Mdm2 voor p53 remt p53. DNA-schade en fosforylering van p53 stabiliseren het juist.",
+  "teControleren": "AKT activeren remt p53 indirect ook."
+ },
+ {
+  "id": "2526jan1-14",
+  "sessie": "2025-2026 januari (moment 1)",
+  "nr": 14,
+  "sectie": "h16-s8",
+  "vaardigheid": "feiten",
+  "tekst": "Wat is correct over FG-nucleoporinen?",
+  "opties": [
+   "Hydrofiel en hydrofoob deel",
+   "Bindt NLS van een eiwit",
+   "Bevindt zich in de nucleolus",
+   "Iets met DNA bindende eiwitten"
+  ],
+  "juist": [
+   0
+  ],
+  "uitleg": "FG-nucleoporinen hebben hydrofobe FG-herhalingen tussen hydrofiele stukken en vormen zo de selectieve barrière van de kernporie.",
+  "teControleren": "Opties vaag."
+ },
+ {
+  "id": "2526jan1-15",
+  "sessie": "2025-2026 januari (moment 1)",
+  "nr": 15,
+  "sectie": "h19-s6",
+  "vaardigheid": "feiten",
+  "tekst": "Hoe werkt puromycine?",
+  "opties": [],
+  "juist": [],
+  "uitleg": "Puromycine lijkt op het uiteinde van een aminoacyl-tRNA: het bindt op de A-site, de groeiende keten wordt erop overgedragen en laat voortijdig los.",
+  "teControleren": "De figuur met de nummering ontbreekt."
+ },
+ {
+  "id": "2526jan1-16",
+  "sessie": "2025-2026 januari (moment 1)",
+  "nr": 16,
+  "sectie": "h18-s6",
+  "vaardigheid": "sequenties",
+  "tekst": "4 exonen, 3 intronen. Startcodon in exon 1, stopcodon in exon 4. Intron 3 wordt door alternatieve splicing weerhouden, bestaat uit 90 nucleotiden en heeft geen stopcodon. Wat is het effect?",
+  "opties": [
+   "Geen effect op de aminozuursamenstelling.",
+   "Het gevormde eiwit is 90 aminozuren langer",
+   "Het gevormde eiwit is 30 aminozuren langer",
+   "Er wordt geen eiwit gevormd door NMD."
+  ],
+  "juist": [
+   2
+  ],
+  "uitleg": "90 nucleotiden zonder stopcodon en deelbaar door 3 geven 30 extra aminozuren in hetzelfde leesraam."
+ },
+ {
+  "id": "2526jan1-17",
+  "sessie": "2025-2026 januari (moment 1)",
+  "nr": 17,
+  "sectie": "h5-s8",
+  "vaardigheid": "rekenen",
+  "tekst": "welke reactie is exergonisch van links naar rechts als de concentraties gelijk zijn aan de 2 kanten",
+  "opties": [
+   "Malaat met NAD+ naar oxaloacetaat met NADH",
+   "Pyruvaat met ATP naar fosfoenolpyruvaat met ADP",
+   "Glucose met ATP naar glucose-6-fosfaat met ADP",
+   "dihydroxyaceton fosfaat naar Glyceraldehyde-3-fosfaat"
+  ],
+  "juist": [
+   2
+  ],
+  "uitleg": "De hexokinasereactie is gekoppeld aan ATP-hydrolyse en sterk exergonisch. De andere reacties zijn onder standaardomstandigheden endergonisch."
+ },
+ {
+  "id": "2526jan1-18",
+  "sessie": "2025-2026 januari (moment 1)",
+  "nr": 18,
+  "sectie": "h19-s3",
+  "vaardigheid": "sequenties",
+  "tekst": "anticodon werd gegeven 3’ UAI 5’ hoeveel codons en hoeveel aminozuren",
+  "opties": [
+   "1 codon en 1 aminozuur",
+   "2 codons en 2 aminozuren",
+   "3 codons en 3 aminozuren",
+   "3 codons en 1 aminozuur"
+  ],
+  "juist": [
+   3
+  ],
+  "uitleg": "Inosine (I) op de wobblepositie paart met U, C en A: AUU, AUC en AUA, die alle drie voor isoleucine coderen."
+ },
+ {
+  "id": "2526jan1-19",
+  "sessie": "2025-2026 januari (moment 1)",
+  "nr": 19,
+  "sectie": "h20-s4",
+  "vaardigheid": "feiten",
+  "tekst": "Wat is waar over Xist rna",
+  "opties": [
+   "Vrouwen hebben 2 Xist genen en mannen 1",
+   "Xist rna codeert voor eiwit dat 1 X-chromosoom inactiveert in vrouwen",
+   "Mannen hebben geen xist gen",
+   "Xist gen wordt geactiveerd bij mannen en vrouwen"
+  ],
+  "juist": [
+   0
+  ],
+  "uitleg": "Het Xist-gen ligt op het X-chromosoom: vrouwen hebben er twee, mannen één. Xist is een niet-coderend RNA."
+ },
+ {
+  "id": "2526jan1-20",
+  "sessie": "2025-2026 januari (moment 1)",
+  "nr": 20,
+  "sectie": "h16-s4",
+  "vaardigheid": "feiten",
+  "tekst": "Wat klopt over N7 van een purinebase in dubbelstrengig DNA?",
+  "opties": [
+   "Is een acceptor voor H-bruggen voor DNA bindende eiwitten",
+   "Is een donor voor H-bruggen voor DNA bindende eiwitten",
+   "Gaat H-brug aangaan met thymine",
+   "Gaat H-brug aangaan met guanine"
+  ],
+  "juist": [
+   0
+  ],
+  "uitleg": "N7 van een purine ligt vrij in de grote groeve en kan als H-brugacceptor door DNA-bindende eiwitten herkend worden; het doet niet mee aan de basenparing.",
+  "teControleren": "De figuur en nummering ontbreken."
+ },
+ {
+  "id": "2526jan1-21",
+  "sessie": "2025-2026 januari (moment 1)",
+  "nr": 21,
+  "sectie": "h20-s7",
+  "vaardigheid": "regulatie",
+  "tekst": "Ferritine is een eiwit waarvan de productie wordt gereguleerd door IRP (IRP - ijzer\nregulatie eiwit zit aan 5’ UTR uiteinde van mRNA) afhankelijk van de ijzerbeschikbaarheid. Welke van de onderstaande stellingen is correct?",
+  "opties": [
+   "Bij lage ijzer afbraak van mRNA",
+   "Bij hoge ijzer afbraak van mRNA",
+   "Bij hoge ijzer wordt ferritine gesynthetiseerd",
+   "Bij hoge ijzer bindt een eiwit aan het mRNA"
+  ],
+  "juist": [
+   2
+  ],
+  "uitleg": "Bij veel ijzer laat het ijzerregulerend eiwit het 5′-UTR los en wordt ferritine vertaald. Bij weinig ijzer blokkeert het de translatie."
+ },
+ {
+  "id": "2526jan1-22",
+  "sessie": "2025-2026 januari (moment 1)",
+  "nr": 22,
+  "sectie": "h16-s7",
+  "vaardigheid": "feiten",
+  "tekst": "Wat geldt voor humaan nucleair DNA maar niet voor bacterieel DNA?",
+  "opties": [
+   "vorming van loops voor compactering",
+   "DNA ligt circulair in chromosomen",
+   "DNA ligt in nucleotide",
+   "meer dan de helft van het DNA is repetitief"
+  ],
+  "juist": [
+   3
+  ],
+  "uitleg": "Meer dan de helft van het menselijk genoom is repetitief; bacterieel DNA nauwelijks. Beide vormen loops."
+ },
+ {
+  "id": "2526jan1-23",
+  "sessie": "2025-2026 januari (moment 1)",
+  "nr": 23,
+  "sectie": "h17-s12",
+  "vaardigheid": "feiten",
+  "tekst": "Wat doet AID (Activation-Induced cytidine Deaminase)?",
+  "opties": [
+   "Vergroot de diversiteit in antilichamen",
+   "Deamineert cytidine tot cytosine",
+   "Komt tot expressie in stamcellen",
+   "DNA-rearrangements"
+  ],
+  "juist": [
+   0
+  ],
+  "uitleg": "AID deamineert cytosine in immunoglobulinegenen en vergroot zo de diversiteit van antilichamen."
+ },
+ {
+  "id": "2526jan1-24",
+  "sessie": "2025-2026 januari (moment 1)",
+  "nr": 24,
+  "sectie": "h16-s3",
+  "vaardigheid": "feiten",
+  "tekst": "Wat is correct over SARS-Cov 2?",
+  "opties": [
+   "Heeft reverse transcriptase",
+   "Zonder replicatie kunnen er eiwitten worden gevormd",
+   "Heeft 2 identieke strengen",
+   "Heeft RNA afhankelijke DNA polymerase"
+  ],
+  "juist": [
+   1
+  ],
+  "uitleg": "SARS-CoV-2 heeft (+)ssRNA dat direct door de ribosomen vertaald kan worden. Het heeft geen reverse transcriptase."
+ },
+ {
+  "id": "2526jan1-25",
+  "sessie": "2025-2026 januari (moment 1)",
+  "nr": 25,
+  "sectie": "h10-s9",
+  "vaardigheid": "regulatie",
+  "tekst": "Wat doet een ontkoppelaar?",
+  "opties": [
+   "Iets met cyanide toch",
+   "Elektronen gradiënt wordt geïnhibeerd, maar ATP productie niet",
+   "ATP productie wordt geïnhibeerd, maar de elektronen gradient niet",
+   "Elektronentransport en ATP synthese worden geïnhibeerd"
+  ],
+  "juist": [
+   2
+  ],
+  "uitleg": "Een ontkoppelaar maakt de protonengradiënt lek: de ATP-synthese valt weg terwijl het elektronentransport doorgaat.",
+  "teControleren": "De reconstructie spreekt van ‘elektronengradiënt’."
+ },
+ {
+  "id": "2526jan1-26",
+  "sessie": "2025-2026 januari (moment 1)",
+  "nr": 26,
+  "sectie": "h17-s8",
+  "vaardigheid": "feiten",
+  "tekst": "Mutaties zijn …",
+  "opties": [
+   "Veranderingen in de sequentie van DNA-basen die een waarneembaar fenotype produceren",
+   "Veranderingen in de coderende sequenties van genen",
+   "Veranderingen in de sequenties van genen",
+   "Veranderingen in de sequentie van DNA-basen."
+  ],
+  "juist": [
+   3
+  ],
+  "uitleg": "Elke verandering in de basenvolgorde van het DNA is een mutatie, ook in niet-coderende stukken en zonder fenotype."
+ },
+ {
+  "id": "2526jan1-27",
+  "sessie": "2025-2026 januari (moment 1)",
+  "nr": 27,
+  "sectie": "h3-s3",
+  "vaardigheid": "feiten",
+  "tekst": "Welk aminozuur heeft een chirale koolstof in de zijketen?",
+  "opties": [
+   "Threonine",
+   "Leucine",
+   "serine",
+   "Fenylalanine"
+  ],
+  "juist": [
+   0
+  ],
+  "uitleg": "Threonine heeft een chiraal β-koolstofatoom."
+ },
+ {
+  "id": "2526jan1-28",
+  "sessie": "2025-2026 januari (moment 1)",
+  "nr": 28,
+  "sectie": "h6-s8",
+  "vaardigheid": "rekenen",
+  "tekst": "Indien de initiële snelheid (Vo) van een enzym 20% van de Vmax bedraagt, wat is dan de ratio [S]/Km?",
+  "opties": [
+   "0.25",
+   "1",
+   "5",
+   "0.2"
+  ],
+  "juist": [
+   0
+  ],
+  "uitleg": "0,2 = [S]/(Km+[S]) ⇒ [S] = 0,25·Km."
+ },
+ {
+  "id": "2526jan1-29",
+  "sessie": "2025-2026 januari (moment 1)",
+  "nr": 29,
+  "sectie": "h9-s8",
+  "vaardigheid": "grafieken",
+  "tekst": "PFK-1-grafiek bij hoge en lage [ATP]: wat is correct?",
+  "opties": [
+   "Km voor actieve site van ATP is hoger dan Km van allosterische site van ATP",
+   "De hoeveelheid F-2,6-P heeft geen= invloed op dit verband",
+   "Veel ATP gaat de Km maal 5 tov weinig ATP en de aanwezigheid van F-2,6-P zorgt voor allosterische activatie",
+   "Veel ATP gaat de Km maal 5 tov weinig ATP en het gebrek aan F-2,6-P zorgt ervoor dat PFK-1 niet geïnhibeerd wordt"
+  ],
+  "juist": [
+   2
+  ],
+  "uitleg": "Veel ATP verhoogt de Km voor fructose-6-fosfaat (allosterische remming); fructose-2,6-bisfosfaat activeert PFK-1 allosterisch.",
+  "teControleren": "De grafiek ontbreekt in de reconstructie."
+ },
+ {
+  "id": "2526jan1-30",
+  "sessie": "2025-2026 januari (moment 1)",
+  "nr": 30,
+  "sectie": "h17-s9",
+  "vaardigheid": "feiten",
+  "tekst": "Wat klopt over base-excisieherstel?",
+  "opties": [
+   "Herstelt thymine dimeren",
+   "Bevat endonuclease",
+   "Kan gedeamineerde 5-methylcytosine herstellen",
+   "Maakt dubbelstrengige DNA breuk"
+  ],
+  "juist": [
+   1
+  ],
+  "uitleg": "Base-excisieherstel gebruikt een glycosylase en daarna een (AP-)endonuclease, polymerase en ligase. Thyminedimeren gaan via NER."
+ },
+ {
+  "id": "2526jan1-31",
+  "sessie": "2025-2026 januari (moment 1)",
+  "nr": 31,
+  "sectie": "h3-s6",
+  "vaardigheid": "feiten",
+  "tekst": "wat is niet correct?",
+  "opties": [
+   "In de ß turn maakt aminozuur i met aminozuur i+3 een H-brug",
+   "In de alfa helix komen de C=O aan een kant voor en de NH aan de andere kant",
+   "In een beta plaat zitten de R-groepen zowel onder als boven",
+   "In een parallelle ß plaat zijn de CO en NH van een az verbonden met de CO en NH van eenzelfde ander az"
+  ],
+  "juist": [
+   3
+  ],
+  "uitleg": "In een parallelle β-plaat vormt één aminozuur H-bruggen met twee verschillende aminozuren van de andere streng; met hetzelfde aminozuur is typisch voor antiparallel."
+ },
+ {
+  "id": "2526jan1-32",
+  "sessie": "2025-2026 januari (moment 1)",
+  "nr": 32,
+  "sectie": "h19-s5",
+  "vaardigheid": "feiten",
+  "tekst": "Wat komt voor in de prokaryote maar niet in de eukaryote translatie?",
+  "opties": [
+   "Enhancers en suppressors",
+   "Formylmethionine",
+   "Elongator methionyl-tRNA"
+  ],
+  "juist": [
+   1
+  ],
+  "uitleg": "Bacteriën starten de translatie met formylmethionine; eukaryoten met methionine."
+ },
+ {
+  "id": "2526jan1-33",
+  "sessie": "2025-2026 januari (moment 1)",
+  "nr": 33,
+  "sectie": "h6-s5",
+  "vaardigheid": "paden",
+  "tekst": "Wat klopt over het katalytisch mechanisme van chymotrypsine?",
+  "opties": [
+   "Serine maakt een intermediare covalente binding met het substraat",
+   "De posities van deze AZ kloppen niet",
+   "Asp maakt van His een betere protondonor",
+   "Door de aanwezigheid van het zuur histidine wordt serine meer nucleofiel"
+  ],
+  "juist": [
+   0
+  ],
+  "uitleg": "Het reactieve serine vormt een covalent acyl-enzym-intermediair. Histidine is hier een base die serine nucleofieler maakt.",
+  "teControleren": "Residunummers in de reconstructie zijn onzeker."
+ },
+ {
+  "id": "2526jan1-34",
+  "sessie": "2025-2026 januari (moment 1)",
+  "nr": 34,
+  "sectie": "h25-s3",
+  "vaardigheid": "feiten",
+  "tekst": "Stelling I: er is replicatie tussen meiose I en II. Stelling II: het synaptonemaal complex wordt gevormd in profase II.",
+  "opties": [
+   "Allebei fout",
+   "Allebei juist",
+   "Alleen 1 is juist",
+   "Alleen 2 is juist"
+  ],
+  "juist": [
+   0
+  ],
+  "uitleg": "Tussen meiose I en II is er geen replicatie, en het synaptonemaal complex vormt in profase I."
+ },
+ {
+  "id": "2526jan1-35",
+  "sessie": "2025-2026 januari (moment 1)",
+  "nr": 35,
+  "sectie": "h3-s12",
+  "vaardigheid": "feiten",
+  "tekst": "Welk lipide bevat niet noodzakelijk stikstof?",
+  "opties": [
+   "Ceramide",
+   "Sfingolipide",
+   "Fosfoglyceride",
+   "Glycosfingolipide"
+  ],
+  "juist": [
+   2
+  ],
+  "uitleg": "Een fosfoglyceride (bv. fosfatidinezuur of fosfatidylglycerol) hoeft geen stikstof te bevatten; sfingolipiden bevatten altijd stikstof via sfingosine."
+ },
+ {
+  "id": "2526jan1-36",
+  "sessie": "2025-2026 januari (moment 1)",
+  "nr": 36,
+  "sectie": "h19-s8",
+  "vaardigheid": "feiten",
+  "tekst": "wat is juist over EJC",
+  "opties": [
+   "Ontstaat bij polycistronisch pre-mRNA",
+   "Overgang tussen exon-intron",
+   "Komt los wanneer ribosoom eerste aminozuren maakt",
+   "Wordt gevormd als nonstop gemedieerd afbraak geactiveerd wordt"
+  ],
+  "juist": [
+   2
+  ],
+  "uitleg": "Het exon-junctiecomplex (EJC) ligt bij een exon-exonovergang en wordt door het ribosoom weggeduwd tijdens de eerste translatieronde.",
+  "teControleren": "Optie slordig geformuleerd."
+ },
+ {
+  "id": "2526jan1-37",
+  "sessie": "2025-2026 januari (moment 1)",
+  "nr": 37,
+  "sectie": "h20-s8",
+  "vaardigheid": "regulatie",
+  "tekst": "Door een mutatie C-terminaal wordt een eiwit 10 aminozuren korter. Hierdoor wordt het niet meer afgebroken door proteasomen. Wat zat er op het 10 aminozuren C-terminale stuk",
+  "opties": [
+   "miRNA bindingsplaats",
+   "Degron sequentie voor ubiquitine 3 ligase",
+   "Geen lysine",
+   "KOZAK-sequentie"
+  ],
+  "juist": [
+   1
+  ],
+  "uitleg": "Het weggevallen stuk bevatte een degron: de herkenningssequentie voor een E3-ubiquitineligase."
+ },
+ {
+  "id": "2526jan1-38",
+  "sessie": "2025-2026 januari (moment 1)",
+  "nr": 38,
+  "sectie": "h19-s6",
+  "vaardigheid": "feiten",
+  "tekst": "Wat klopt over streptomycine?",
+  "opties": [
+   "Streptomycine bindt op de 16S en blokkeert initiatie van translatie",
+   "Bindt op 70S",
+   "Bindt op 80S",
+   "Bindt op 23S"
+  ],
+  "juist": [
+   0
+  ],
+  "uitleg": "Streptomycine bindt het 16S-rRNA van de kleine bacteriële subeenheid en verstoort de initiatie (en de nauwkeurigheid) van de translatie."
+ },
+ {
+  "id": "2526jan1-39",
+  "sessie": "2025-2026 januari (moment 1)",
+  "nr": 39,
+  "sectie": "h20-s7",
+  "vaardigheid": "experimenten",
+  "tekst": "een onderzoeker injecteert siRNA in een humane gen, waardoor het mRNA van gen A afgebroken wordt, aan wat is siRNA complementair in gen A",
+  "opties": [
+   "Intronische sequentie",
+   "Exonische sequentie",
+   "Silencer sequentie",
+   "Shine-Dalgarno sequentie"
+  ],
+  "juist": [
+   1
+  ],
+  "uitleg": "siRNA richt zich tegen het rijpe mRNA in het cytosol, dat enkel exonsequenties bevat."
+ },
+ {
+  "id": "2526jan1-40",
+  "sessie": "2025-2026 januari (moment 1)",
+  "nr": 40,
+  "sectie": "h20-s2",
+  "vaardigheid": "regulatie",
+  "tekst": "Hoe wordt het trp-operon door tryptofaan geregeld?",
+  "opties": [
+   "terugkoppelings-feedback",
+   "Negatieve feedback",
+   "Repressie door eindproduct",
+   "Katabolische repressie"
+  ],
+  "juist": [
+   2
+  ],
+  "uitleg": "Tryptofaan werkt als corepressor: repressie door het eindproduct van de biosyntheseweg."
+ },
+ {
+  "id": "2526jan1-41",
+  "sessie": "2025-2026 januari (moment 1)",
+  "nr": 41,
+  "sectie": "h24-s3",
+  "vaardigheid": "feiten",
+  "tekst": "Na metafase gebeurt de anafase. Bij anafase A gaan de chromosomen uit elkaar getrokken worden. Wat zorgt hiervoor?",
+  "opties": [
+   "Kinetisch domein dat langs beide polen van de  polaire MT depolymerisatie induceert",
+   "kinesine domein dat langs beide polen van de kinetochoor MT depolymerisatie induceert",
+   "bipolaire kinesines dat langs min pool van de polair MT depolymerisatie induceert",
+   "Bipolaire kinesines dat langs min pool van de kinetochoor MT depolymerisatie induceert"
+  ],
+  "juist": [
+   1
+  ],
+  "uitleg": "In anafase A depolymeriseren kinesines de kinetochoormicrotubuli, waardoor de chromatiden naar de polen schuiven.",
+  "teControleren": "Opties zijn niet exact gereconstrueerd."
+ },
+ {
+  "id": "2526jan1-42",
+  "sessie": "2025-2026 januari (moment 1)",
+  "nr": 42,
+  "sectie": "h20-s4",
+  "vaardigheid": "experimenten",
+  "tekst": "wat is er wel bij reproductief klonen maar niet bij therapeutisch klonen (SCNT)",
+  "opties": [
+   "Innesteling blastocyt in pseudodrachtige baarmoeder",
+   "Vorming blastocyst",
+   "Kern van gedifferentieerde somatische cel plaatsen in kernloze oocyt",
+   "Nemen van cellen uit blastocyt"
+  ],
+  "juist": [
+   0
+  ],
+  "uitleg": "Alleen bij reproductief klonen wordt de blastocyst ingeplant in een (pseudodrachtige) baarmoeder."
+ },
+ {
+  "id": "2526jan1-43",
+  "sessie": "2025-2026 januari (moment 1)",
+  "nr": 43,
+  "sectie": "h24-s1",
+  "vaardigheid": "feiten",
+  "tekst": "(vraag niet gereconstrueerd)",
+  "opties": [],
+  "juist": [],
+  "uitleg": "Vraag niet gereconstrueerd.",
+  "teControleren": "Vraag onbruikbaar.",
+  "onbruikbaar": true
+ },
+ {
+  "id": "2526jan1-44",
+  "sessie": "2025-2026 januari (moment 1)",
+  "nr": 44,
+  "sectie": "h24-s6",
+  "vaardigheid": "regulatie",
+  "tekst": "Wat doet activatie van AKT?",
+  "opties": [
+   "Groei induceren",
+   "Apoptose",
+   "Fosforylering p53"
+  ],
+  "juist": [
+   0
+  ],
+  "uitleg": "Geactiveerd AKT is een overlevings- en groeisignaal: het remt apoptose en stimuleert groei."
+ },
+ {
+  "id": "2526jan1-45",
+  "sessie": "2025-2026 januari (moment 1)",
+  "nr": 45,
+  "sectie": "h18-s3",
+  "vaardigheid": "regulatie",
+  "tekst": "Nieuw geneesmiddel waardoor Rho factor bij bacteriën wordt uitgeschakeld, welke gevolgen gaat dit hebben?",
+  "opties": [
+   "Er worden langere mRNA’s gemaakt",
+   "Inhibeert de initiatie van transcriptie",
+   "Inhibeert de elongatie van translatie",
+   "Inhibeert de elongatie van transcriptie"
+  ],
+  "juist": [
+   0
+  ],
+  "uitleg": "Zonder Rho valt Rho-afhankelijke terminatie weg: de transcriptie loopt door en de mRNA's worden langer."
+ },
+ {
+  "id": "2526jan1-46",
+  "sessie": "2025-2026 januari (moment 1)",
+  "nr": 46,
+  "sectie": "h5-s7",
+  "vaardigheid": "rekenen",
+  "tekst": "wat is juist?",
+  "opties": [
+   "Secundaire immunofluorescentie is duurder omdat alle primaire antilichamen fluorescent gemerkt moeten worden",
+   "Delta G0’ is onafhankelijk van de prevailing concentrations",
+   "Netto winst van lactaat fermentatie is 2 NADH en 2 ATP",
+   "Enzymen katalyseren enkel exotherme reactie"
+  ],
+  "juist": [
+   1
+  ],
+  "uitleg": "ΔG°′ is een constante voor standaardomstandigheden en hangt niet af van de heersende concentraties (ΔG′ wel)."
+ },
+ {
+  "id": "2526jan1-47",
+  "sessie": "2025-2026 januari (moment 1)",
+  "nr": 47,
+  "sectie": "h17-s6",
+  "vaardigheid": "regulatie",
+  "tekst": "het prereplicatie complex, wat klopt?",
+  "opties": [
+   "Wordt gemaakt tijdens de S fase",
+   "is gevormd door S fase CDKs en geminine",
+   "Geactiveerd doordat S fase CdK’s het complex fosforyleren",
+   "Bindt aan ORI (origin of replication) tijdens de G2 fase"
+  ],
+  "juist": [
+   2
+  ],
+  "uitleg": "Het pre-replicatiecomplex wordt in G1 op de ORI's gevormd en in de S-fase geactiveerd door fosforylering via S-fase-Cdk's."
+ },
+ {
+  "id": "2526jan1-48",
+  "sessie": "2025-2026 januari (moment 1)",
+  "nr": 48,
+  "sectie": "h19-s2",
+  "vaardigheid": "sequenties",
+  "tekst": "copolymeren van cytosine en guanine in een cel-vrij systeem met alle benodigdheden voor eiwitsynthese, welke AZ zal het eiwit bevatten?",
+  "opties": [
+   "Ala",
+   "Ala en Gly",
+   "Arg en Pro",
+   "Gly, Arg, Pro, Ala"
+  ],
+  "juist": [
+   3
+  ],
+  "uitleg": "Met willekeurig C en G zijn codons als CCC/CCG (Pro), CGC/CGG (Arg), GCC/GCG (Ala) en GGC/GGG (Gly) mogelijk."
+ },
+ {
+  "id": "2526jan1-49",
+  "sessie": "2025-2026 januari (moment 1)",
+  "nr": 49,
+  "sectie": "h3-s5",
+  "vaardigheid": "feiten",
+  "tekst": "In welk geval levert het hydrofoob effect een negatievere ΔG op?",
+  "opties": [
+   "Waterige oplossing met hydrofobe zijketens",
+   "Waterige oplossing",
+   "Waterige oplossing met hydrofobe en hydrofiele zijketens",
+   "Waterige oplossing met hydrofiele zijketens"
+  ],
+  "juist": [
+   0
+  ],
+  "uitleg": "Het samenklonteren van hydrofobe zijketens in water bevrijdt geordende watermoleculen (ΔS stijgt), wat ΔG negatiever maakt.",
+  "teControleren": "Vraag vaag geformuleerd."
+ },
+ {
+  "id": "2526jan1-50",
+  "sessie": "2025-2026 januari (moment 1)",
+  "nr": 50,
+  "sectie": "h6-s9",
+  "vaardigheid": "feiten",
+  "tekst": "Wat is NIET correct",
+  "opties": [
+   "Organofluorofosfaten binden niet-covalent aan een reactieve serine in acetylcholinesterase en chymotrypsine",
+   "Aspirine acetyleert serine en zorgt voor synthese prostaglandines",
+   "Onomkeerbare inhibitoren verlagen de “apparent Vmax”",
+   "Niet-competitieve inhibitoren zijn altijd allosterisch geregeld"
+  ],
+  "juist": [
+   0
+  ],
+  "uitleg": "Organofluorofosfaten binden covalent (irreversibel) aan het reactieve serine.",
+  "teControleren": "Optie 2 is op zich ook onjuist (aspirine remt de prostaglandinesynthese)."
+ },
+ {
+  "id": "2526jan2-1",
+  "sessie": "2025-2026 januari (moment 2)",
+  "nr": 1,
+  "sectie": "h3-s3",
+  "vaardigheid": "feiten",
+  "tekst": "welk AZ kan geen H brug donor zijn",
+  "opties": [
+   "Asp",
+   "Gln",
+   "His",
+   "Ser"
+  ],
+  "juist": [
+   0
+  ],
+  "uitleg": "Bij pH 7 is de zijketen van aspartaat gedeprotoneerd (–COO⁻): geen H om te doneren."
+ },
+ {
+  "id": "2526jan2-2",
+  "sessie": "2025-2026 januari (moment 2)",
+  "nr": 2,
+  "sectie": "h10-s11",
+  "vaardigheid": "rekenen",
+  "tekst": "Welk molecule levert het meeste ATP op?",
+  "opties": [
+   "Cellulose",
+   "C16 vetzuur",
+   "Glucose",
+   "Maltose"
+  ],
+  "juist": [
+   1
+  ],
+  "uitleg": "Een C16-vetzuur levert ±130 ATP, veel meer dan glucose of maltose; cellulose kan een mens niet afbreken."
+ },
+ {
+  "id": "2526jan2-3",
+  "sessie": "2025-2026 januari (moment 2)",
+  "nr": 3,
+  "sectie": "h3-s11",
+  "vaardigheid": "feiten",
+  "tekst": "welke hebben beide alfa(1->4) binding",
+  "opties": [
+   "Glycogeen en zetmeel",
+   "Cellulose en chitin",
+   "Cellulose en zetmeel",
+   "Glycogeen en chitin"
+  ],
+  "juist": [
+   0
+  ],
+  "uitleg": "Glycogeen en zetmeel hebben α(1→4)-bindingen; cellulose en chitine zijn β(1→4)."
+ },
+ {
+  "id": "2526jan2-4",
+  "sessie": "2025-2026 januari (moment 2)",
+  "nr": 4,
+  "sectie": "h3-s6",
+  "vaardigheid": "feiten",
+  "tekst": "Waaruit bestaat de collageenhelix?",
+  "opties": [
+   "3 linksdraaiende helices die een rechtsdraaiende superhelix vormen",
+   "3 draaiende helices die een linksdraaiende superhelix vormen",
+   "3 rechtsdraaiende helices die een linksdraaiende superhelix vormen"
+  ],
+  "juist": [
+   0
+  ],
+  "uitleg": "Collageen: drie linksdraaiende polypeptidehelices die samen een rechtsdraaiende tripelhelix vormen."
+ },
+ {
+  "id": "2526jan2-5",
+  "sessie": "2025-2026 januari (moment 2)",
+  "nr": 5,
+  "sectie": "h6-s7",
+  "vaardigheid": "feiten",
+  "tekst": "Welk enzym is geen oxidoreductase?",
+  "opties": [
+   "Enolase",
+   "Fumaraat hydratase",
+   "G3P dehydrogenase"
+  ],
+  "juist": [
+   0
+  ],
+  "uitleg": "Enolase is een lyase. Glyceraldehyde-3-fosfaatdehydrogenase is een oxidoreductase.",
+  "teControleren": "Fumarase (optie 2) is evenmin een oxidoreductase; opties mogelijk onvolledig."
+ },
+ {
+  "id": "2526jan2-6",
+  "sessie": "2025-2026 januari (moment 2)",
+  "nr": 6,
+  "sectie": "h6-s6",
+  "vaardigheid": "paden",
+  "tekst": "Bij een tekort aan riboflavine: welk enzym krijgt het moeilijk?",
+  "opties": [
+   "Succinaat dehydrogenase",
+   "Succinyl CoA synthase"
+  ],
+  "juist": [
+   0
+  ],
+  "uitleg": "Riboflavine (B2) is de bouwsteen van FAD, de cofactor van succinaatdehydrogenase."
+ },
+ {
+  "id": "2526jan2-7",
+  "sessie": "2025-2026 januari (moment 2)",
+  "nr": 7,
+  "sectie": "h20-s7",
+  "vaardigheid": "feiten",
+  "tekst": "Wat klopt over piRNA?",
+  "opties": [
+   "Het werkt in op telomeren",
+   "Inhibeert de expressie van transposon door translatie te blokkeren",
+   "Het wordt afgeschreven in een piRNA cluster dat transposon dna bevat"
+  ],
+  "juist": [
+   2
+  ],
+  "uitleg": "piRNA's worden afgeschreven van piRNA-clusters die transposonsequenties bevatten en leggen transposons stil.",
+  "teControleren": "Opties vaag."
+ },
+ {
+  "id": "2526jan2-8",
+  "sessie": "2025-2026 januari (moment 2)",
+  "nr": 8,
+  "sectie": "h25-s5",
+  "vaardigheid": "feiten",
+  "tekst": "Stelling I: in anafase I gaan de zusterchromatiden uit elkaar. Stelling II: sporische meiose geeft haploïde cellen die daarna mitose ondergaan.",
+  "opties": [
+   "Stelling I is fout, II is juist",
+   "Stelling I is juist, II is fout",
+   "Beide stellingen zijn juist",
+   "Beide stellingen zijn fout"
+  ],
+  "juist": [
+   0
+  ],
+  "uitleg": "In anafase I gaan de homologe chromosomen uit elkaar, niet de zusterchromatiden (I fout). Bij sporische meiose ontstaan haploïde sporen die mitotisch delen (II juist)."
+ },
+ {
+  "id": "2526jan2-9",
+  "sessie": "2025-2026 januari (moment 2)",
+  "nr": 9,
+  "sectie": "h24-s4",
+  "vaardigheid": "regulatie",
+  "tekst": "Wat zorgt niet voor activatie van cycline afhankelijke Cdk’s",
+  "opties": [
+   "Ubiqitinatie van cyclines",
+   "Forforylatie van cdk’s",
+   "deforforylatie"
+  ],
+  "juist": [
+   0
+  ],
+  "uitleg": "Ubiquitinering van cycline leidt tot afbraak en dus inactivatie van de Cdk."
+ },
+ {
+  "id": "2526jan2-10",
+  "sessie": "2025-2026 januari (moment 2)",
+  "nr": 10,
+  "sectie": "h20-s2",
+  "vaardigheid": "regulatie",
+  "tekst": "Wat is katabole repressie?",
+  "opties": [
+   "Glucose remt transcriptie lac operon",
+   "Glucose remt anabole enzymen",
+   "Trp remt Trp operon"
+  ],
+  "juist": [
+   0
+  ],
+  "uitleg": "Katabole repressie: bij glucose is cAMP laag, CAP bindt niet en het lac-operon wordt nauwelijks afgeschreven."
+ },
+ {
+  "id": "2526jan2-11",
+  "sessie": "2025-2026 januari (moment 2)",
+  "nr": 11,
+  "sectie": "h18-s5",
+  "vaardigheid": "feiten",
+  "tekst": "Juist of fout\n* Stelling I: snRNA’s en methylering pre-rRNA processing\n* Stelling II:",
+  "opties": [],
+  "juist": [],
+  "uitleg": "Stelling II ontbreekt.",
+  "teControleren": "Vraag onbruikbaar.",
+  "onbruikbaar": true
+ },
+ {
+  "id": "2526jan2-12",
+  "sessie": "2025-2026 januari (moment 2)",
+  "nr": 12,
+  "sectie": "h3-s4",
+  "vaardigheid": "feiten",
+  "tekst": "Wat is er bijzonder aan de peptidebinding X–Pro voor de H-bruggen in een helix?",
+  "opties": [],
+  "juist": [],
+  "uitleg": "Het N-atoom van proline zit in de ring: na vorming van de peptidebinding X–Pro heeft het geen H meer en kan het geen H-brugdonor zijn voor een C=O (daarom verbreekt proline een α-helix).",
+  "teControleren": "Opties onvolledig gereconstrueerd."
+ },
+ {
+  "id": "2526jan2-13",
+  "sessie": "2025-2026 januari (moment 2)",
+  "nr": 13,
+  "sectie": "h25-s12",
+  "vaardigheid": "feiten",
+  "tekst": "Wat is fout",
+  "opties": [],
+  "juist": [],
+  "uitleg": "Slechts twee opties zonder duidelijke foute uitspraak.",
+  "teControleren": "Vraag onbruikbaar.",
+  "onbruikbaar": true
+ },
+ {
+  "id": "2526jan2-14",
+  "sessie": "2025-2026 januari (moment 2)",
+  "nr": 14,
+  "sectie": "h20-s2",
+  "vaardigheid": "experimenten",
+  "tekst": "Trp-Lac hybride: wanneer wordt beta-gal actief",
+  "opties": [],
+  "juist": [],
+  "uitleg": "De bouw van het hybride operon ontbreekt.",
+  "teControleren": "Vraag onbruikbaar.",
+  "onbruikbaar": true
+ },
+ {
+  "id": "2526jan2-15",
+  "sessie": "2025-2026 januari (moment 2)",
+  "nr": 15,
+  "sectie": "h20-s5",
+  "vaardigheid": "experimenten",
+  "tekst": "De DNA-bindende zinkvingerdomeinen van de testosteron- en de glucocorticoïdreceptor worden omgewisseld. Wat gebeurt er?",
+  "opties": [
+   "Testosteron bindt op de glucocorticoide receptor en de andere op de testosteronx",
+   "De testosteron receptor bindt op het respons element van de glucocorticoide receptor en andersom (op het dna dan toch eh?)"
+  ],
+  "juist": [
+   1
+  ],
+  "uitleg": "Het zinkvingerdomein bepaalt aan welk responselement de receptor bindt, niet welk hormoon hij bindt."
+ },
+ {
+  "id": "2526jan2-16",
+  "sessie": "2025-2026 januari (moment 2)",
+  "nr": 16,
+  "sectie": "h10-s8",
+  "vaardigheid": "paden",
+  "tekst": "Waarom levert FADH₂ minder ATP op dan NADH?",
+  "opties": [],
+  "juist": [],
+  "uitleg": "NADH geeft zijn elektronen af aan complex I, dat protonen pompt; FADH₂ voedt in via complex II, dat geen protonen pompt. Er worden dus minder protonen verplaatst.",
+  "teControleren": "Slechts één antwoordoptie bekend."
+ },
+ {
+  "id": "2526jan2-17",
+  "sessie": "2025-2026 januari (moment 2)",
+  "nr": 17,
+  "sectie": "h20-s4",
+  "vaardigheid": "feiten",
+  "tekst": "Wat doen chromatine-remodelleringscomplexen niet?",
+  "opties": [
+   "Verwijderen van octameren",
+   "Acetyleren van histonen",
+   "herpositionering",
+   "Vervangen van histonen door histonvarianten"
+  ],
+  "juist": [
+   1
+  ],
+  "uitleg": "Histonen acetyleren doen histonacetyltransferasen; remodelleringscomplexen verschuiven, verwijderen of vervangen nucleosomen met ATP."
+ },
+ {
+  "id": "2526jan2-18",
+  "sessie": "2025-2026 januari (moment 2)",
+  "nr": 18,
+  "sectie": "h18-s6",
+  "vaardigheid": "feiten",
+  "tekst": "Wat is geen verwerking van pre-mRNA?",
+  "opties": [
+   "RNA editing",
+   "5’ cap",
+   "poly-a-staart",
+   "Verwijderen exonen"
+  ],
+  "juist": [
+   3
+  ],
+  "uitleg": "Bij splicing worden de intronen verwijderd, niet de exonen."
+ },
+ {
+  "id": "2526jan2-19",
+  "sessie": "2025-2026 januari (moment 2)",
+  "nr": 19,
+  "sectie": "h19-s5",
+  "vaardigheid": "feiten",
+  "tekst": "Wat is belangrijk voor de translatie bij eukaryoten maar niet bij prokaryoten?",
+  "opties": [
+   "5’ cap",
+   "Formylmethionine trna",
+   "Elongatie trna",
+   "16S rRNA wat doet chromatine remodeleer complexen niet"
+  ],
+  "juist": [
+   0
+  ],
+  "uitleg": "Eukaryote translatie-initiatie hangt af van de 5′-cap; bacteriën gebruiken de Shine-Dalgarno-sequentie."
+ },
+ {
+  "id": "2526jan2-20",
+  "sessie": "2025-2026 januari (moment 2)",
+  "nr": 20,
+  "sectie": "h24-s5",
+  "vaardigheid": "regulatie",
+  "tekst": "Wat houdt een cel NIET in G0?",
+  "opties": [
+   "De cel is te klein",
+   "Rb eiwit is gefosforlyseerd",
+   "Afwezigheid van overlevingsfctoren"
+  ],
+  "juist": [
+   1
+  ],
+  "uitleg": "Gefosforyleerd Rb laat E2F los: de cel gaat dan net de celcyclus in."
+ },
+ {
+  "id": "2526jan2-21",
+  "sessie": "2025-2026 januari (moment 2)",
+  "nr": 21,
+  "sectie": "h24-s7",
+  "vaardigheid": "regulatie",
+  "tekst": "Wat leidt niet tot apoptose?",
+  "opties": [
+   "Bad wordt gefosforyleerd",
+   "FasL bindt aan Fas",
+   "Afwezigheid survival factors",
+   "DNA schade"
+  ],
+  "juist": [
+   0
+  ],
+  "uitleg": "Gefosforyleerd Bad wordt vastgehouden en kan Bcl-2 niet meer remmen: dat is een overlevingssignaal."
+ },
+ {
+  "id": "2526jan2-22",
+  "sessie": "2025-2026 januari (moment 2)",
+  "nr": 22,
+  "sectie": "h3-s6",
+  "vaardigheid": "experimenten",
+  "tekst": "Sikkelcel-hemoglobine (Glu → Val) bij elektroforese: wat gebeurt er?",
+  "opties": [
+   "Kan niet op voorhand bepaalt worden",
+   "Alle sHb gaan verplaatsen tov de normale Hb",
+   "Gaat dichter naar - pool en de rest blijft hetzelfde",
+   "Gaat dichter naar + pool en de rest blijft hetzelfde"
+  ],
+  "juist": [
+   2
+  ],
+  "uitleg": "Bij HbS is glutamaat (negatief) vervangen door valine (neutraal): het eiwit is minder negatief en migreert minder ver naar de pluspool.",
+  "teControleren": "Context van de vraag (elektroforese) is niet volledig gereconstrueerd."
+ },
+ {
+  "id": "2526jan2-23",
+  "sessie": "2025-2026 januari (moment 2)",
+  "nr": 23,
+  "sectie": "h5-s7",
+  "vaardigheid": "rekenen",
+  "tekst": "Stelling 1: als ΔG°′ > 0, dan K′eq > 1. Stelling 2: voor A → B, als [B]/[A] kleiner is dan K′eq, dan is ΔG′ < 0 en de reactie spontaan.",
+  "opties": [
+   "Stelling 1 is fout, stelling 2 is juist",
+   "Stelling 1 is juist, stelling 2 is fout",
+   "Beide stellingen zijn juist",
+   "Beide stellingen zijn fout"
+  ],
+  "juist": [
+   0
+  ],
+  "uitleg": "ΔG°′ > 0 betekent K′eq < 1 (stelling 1 fout). Is [B]/[A] kleiner dan K′eq, dan is ΔG′ negatief en loopt A → B spontaan (stelling 2 juist).",
+  "teControleren": "De reconstructie schrijft ‘ΔG°′ < 0’ in stelling 2; bedoeld is vermoedelijk ΔG′."
+ },
+ {
+  "id": "2526jan2-24",
+  "sessie": "2025-2026 januari (moment 2)",
+  "nr": 24,
+  "sectie": "h18-s6",
+  "vaardigheid": "regulatie",
+  "tekst": "Wat is het gevolg van een mutatie in een snRNA?",
+  "opties": [
+   "langere overleving van mRNA",
+   "Langere mRNA",
+   "Transcriptie stopt",
+   "Meer gestabiliseerde mRNA"
+  ],
+  "juist": [
+   1
+  ],
+  "uitleg": "snRNA's zijn nodig voor splicing; werkt die niet, dan blijven intronen achter en is het mRNA langer."
+ },
+ {
+  "id": "2526jan2-25",
+  "sessie": "2025-2026 januari (moment 2)",
+  "nr": 25,
+  "sectie": "h6-s9",
+  "vaardigheid": "regulatie",
+  "tekst": "Waarom geeft men iemand ethanol bij teveel consumptie van methanol?",
+  "opties": [
+   "Neutraliseert mierenzuur",
+   "Gaat in competitie met methanol"
+  ],
+  "juist": [
+   1
+  ],
+  "uitleg": "Ethanol concurreert met methanol om alcoholdehydrogenase, zodat minder toxisch formaldehyde/mierenzuur ontstaat."
+ },
+ {
+  "id": "2526jan2-26",
+  "sessie": "2025-2026 januari (moment 2)",
+  "nr": 26,
+  "sectie": "h17-s10",
+  "vaardigheid": "paden",
+  "tekst": "Wat is de juiste volgorde bij synthesis-dependent strand annealing (SDSA)?",
+  "opties": [
+   "5’ exonuclease -> D-loop -> DNA pol -> DNA ligase",
+   "D-loop -> 5’ exonuclease -> DNA ligase -> DNA pol",
+   "5’ exonuclease -> holliday junctions -> Dna pol -> dna ligase"
+  ],
+  "juist": [
+   0
+  ],
+  "uitleg": "SDSA: 5′-resectie → D-loop (streninvasie) → verlenging door DNA-polymerase → ligatie."
+ },
+ {
+  "id": "2526jan2-27",
+  "sessie": "2025-2026 januari (moment 2)",
+  "nr": 27,
+  "sectie": "h17-s11",
+  "vaardigheid": "sequenties",
+  "tekst": "Vraag over guide RNA: je kreeg mRNA voor en na aanpassing",
+  "opties": [],
+  "juist": [],
+  "uitleg": "De sequenties ontbreken; oefen dit type in de sequentietrainer.",
+  "teControleren": "Vraag onbruikbaar.",
+  "onbruikbaar": true
+ },
+ {
+  "id": "2526jan2-28",
+  "sessie": "2025-2026 januari (moment 2)",
+  "nr": 28,
+  "sectie": "h16-s4",
+  "vaardigheid": "feiten",
+  "tekst": "Wat klopt over B-DNA?",
+  "opties": [
+   "H-bruggen tussen complementaire basen (?)",
+   "Iets met hydrofobe interacties en vouwing",
+   "linksdraaiend",
+   "Samenstelling: De ruggengraat bestaat uit alternerende aromatische basen en een fosfaatgroepen."
+  ],
+  "juist": [
+   0
+  ],
+  "uitleg": "B-DNA wordt bijeengehouden door waterstofbruggen tussen complementaire basen (en basenstapeling); het is rechtsdraaiend en de ruggengraat bestaat uit suiker en fosfaat.",
+  "teControleren": "Optie 2 vaag geformuleerd."
+ },
+ {
+  "id": "2526jan2-29",
+  "sessie": "2025-2026 januari (moment 2)",
+  "nr": 29,
+  "sectie": "h16-s3",
+  "vaardigheid": "feiten",
+  "tekst": "Wat klopt over HIV?",
+  "opties": [
+   "Dubbelstrengig RNA, 2 complementaire strengen",
+   "RNA gebaseerde DNA polymerisatie",
+   "Heeft DNA",
+   "RNA afhankelijk RNA polymerisatie"
+  ],
+  "juist": [
+   1
+  ],
+  "uitleg": "HIV is een retrovirus: reverse transcriptase doet RNA-gestuurde DNA-synthese."
+ },
+ {
+  "id": "2526jan2-30",
+  "sessie": "2025-2026 januari (moment 2)",
+  "nr": 30,
+  "sectie": "h6-s8",
+  "vaardigheid": "rekenen",
+  "tekst": "Als de concentratie van het enzym wordt gehalveerd, wat zal er dan gebeuren?",
+  "opties": [
+   "Vmax wordt gehalveerd",
+   "Km wordt verdubbeld",
+   "kcat wordt gehalveerd"
+  ],
+  "juist": [
+   0
+  ],
+  "uitleg": "Vmax = kcat·[E]: halveren van [E] halveert Vmax; Km en kcat veranderen niet."
+ },
+ {
+  "id": "2526jan2-31",
+  "sessie": "2025-2026 januari (moment 2)",
+  "nr": 31,
+  "sectie": "h19-s3",
+  "vaardigheid": "sequenties",
+  "tekst": "tRNA met anticodon 5′-UAI-3′: wat zijn de mogelijke codons (3′→5′ geschreven)?",
+  "opties": [
+   "3’ AUC 5’",
+   "3’ AUC 5’, 3’ AUU’ 5’, 3’ AUA5’",
+   "3’ CUA 5’, 3’ UUA 5’, 3’ AUA 5’",
+   "3’ AUG 5’"
+  ],
+  "juist": [
+   1
+  ],
+  "uitleg": "Antiparallel: U paart met A, A met U en inosine met C, U of A: drie codons.",
+  "teControleren": "Inosine staat normaal op de 5′-positie van het anticodon; hier is het aan de 3′-kant gereconstrueerd."
+ },
+ {
+  "id": "2526jan2-32",
+  "sessie": "2025-2026 januari (moment 2)",
+  "nr": 32,
+  "sectie": "h16-s4",
+  "vaardigheid": "feiten",
+  "tekst": "nucleotide-vraag over de NH beneden links maar op het examen was dit precies omgedraaid of niet?",
+  "opties": [],
+  "juist": [],
+  "uitleg": "De figuur ontbreekt.",
+  "teControleren": "Vraag onbruikbaar.",
+  "onbruikbaar": true
+ },
+ {
+  "id": "2526jan2-33",
+  "sessie": "2025-2026 januari (moment 2)",
+  "nr": 33,
+  "sectie": "h20-s5",
+  "vaardigheid": "experimenten",
+  "tekst": "Fluorescente probes voor gen X en gen Y op leverweefsel: enkel voor gen X is er signaal. Wat besluit je?",
+  "opties": [
+   "Genexpressie in gen X",
+   "Het genoom bevat geen Y",
+   "Gen X komt tot expressie in de lever"
+  ],
+  "juist": [
+   2
+  ],
+  "uitleg": "Een probe die met het mRNA hybridiseert en enkel signaal geeft voor gen X toont dat gen X in de lever tot expressie komt.",
+  "teControleren": "Proefopzet maar gedeeltelijk gereconstrueerd."
+ },
+ {
+  "id": "2526jan2-34",
+  "sessie": "2025-2026 januari (moment 2)",
+  "nr": 34,
+  "sectie": "h9-s5",
+  "vaardigheid": "paden",
+  "tekst": "Wat klopt over de omzetting van lactaat naar pyruvaat?",
+  "opties": [
+   "Lactaat wordt geoxideerd tot pyruvaat en NAD+ reduceert tot NADH",
+   "Lactaat wordt gereduceerd tot pyruvaat en",
+   "Bij de omzetting van pyruvaat naar lactaat wordt NADH geoxideerd tot NAD+ en bij de omzetting van lactaat naar pyruvaat is een oxidatie"
+  ],
+  "juist": [
+   0
+  ],
+  "uitleg": "Lactaat wordt geoxideerd tot pyruvaat, NAD⁺ wordt gereduceerd tot NADH (lactaatdehydrogenase)."
+ },
+ {
+  "id": "2526jan2-35",
+  "sessie": "2025-2026 januari (moment 2)",
+  "nr": 35,
+  "sectie": "h10-s9",
+  "vaardigheid": "regulatie",
+  "tekst": "wat is juist?",
+  "opties": [
+   "DNA dubbel helix kan analyseren via fluorescentiekleuring",
+   "Iets over ontkoppeling en dat er dan geen ATP productie is maar wel opdrijving van de O2 consumptie"
+  ],
+  "juist": [
+   1
+  ],
+  "uitleg": "Bij ontkoppeling valt de ATP-synthese weg terwijl het elektronentransport en het O₂-verbruik toenemen."
+ },
+ {
+  "id": "2526jan2-36",
+  "sessie": "2025-2026 januari (moment 2)",
+  "nr": 36,
+  "sectie": "h20-s4",
+  "vaardigheid": "feiten",
+  "tekst": "Epigenetische veranderingen: wat klopt niet?",
+  "opties": [
+   "Verandert DNA sequentie",
+   "Verandert de expressie van genen",
+   "Methyleren"
+  ],
+  "juist": [
+   0
+  ],
+  "uitleg": "Epigenetische veranderingen (methylering, histonmodificatie) veranderen de expressie, niet de DNA-sequentie."
+ },
+ {
+  "id": "2526jan2-37",
+  "sessie": "2025-2026 januari (moment 2)",
+  "nr": 37,
+  "sectie": "h17-s6",
+  "vaardigheid": "feiten",
+  "tekst": "Wat klopt over het MCM-helicase?",
+  "opties": [
+   "Blijft gebonden aan DNA",
+   "Verlaat het DNA wanneer de andere replicons aankomen",
+   "Geactiveerd door M-fase cdk’s",
+   "Dissocieert tijdens G1"
+  ],
+  "juist": [
+   1
+  ],
+  "uitleg": "Het MCM-helicase reist mee met de replicatievork en verlaat het DNA bij de terminatie, wanneer de vorken van naburige replicons elkaar ontmoeten."
+ },
+ {
+  "id": "2526jan2-38",
+  "sessie": "2025-2026 januari (moment 2)",
+  "nr": 38,
+  "sectie": "h25-s6",
+  "vaardigheid": "rekenen",
+  "tekst": "Een cel met twee Z-chromosomen ondergaat non-disjunctie in meiose I; meiose II is normaal. Welke gameten ontstaan?",
+  "opties": [
+   "2 gameten met 1 geslachtschromosoom, 2 gameten zonder geslachtschromosoom",
+   "2 gameten met 2 geslachtschromosoom, 2 gameten zonder geslachtschromosoom"
+  ],
+  "juist": [
+   1
+  ],
+  "uitleg": "De cel met beide Z-chromosomen geeft na meiose II twee gameten met 2 Z; de andere geeft twee gameten zonder geslachtschromosoom."
+ },
+ {
+  "id": "2526jan2-39",
+  "sessie": "2025-2026 januari (moment 2)",
+  "nr": 39,
+  "sectie": "h9-s4",
+  "vaardigheid": "paden",
+  "tekst": "Bij welke omzetting wordt ATP gevormd door substraatniveaufosforylering?",
+  "opties": [
+   "Omzetting van fosfoenolpyruvaat naar pyruvaat",
+   "Glyceraldehyde-3-fosfaat naar …",
+   "Glucose-6-fosfaat -> glucose",
+   "Ja"
+  ],
+  "juist": [
+   0
+  ],
+  "uitleg": "Fosfoenolpyruvaat → pyruvaat levert ATP door substraatniveaufosforylering."
+ },
+ {
+  "id": "2526jan2-40",
+  "sessie": "2025-2026 januari (moment 2)",
+  "nr": 40,
+  "sectie": "h9-s6",
+  "vaardigheid": "rekenen",
+  "tekst": "Maximale ATP-opbrengst uit 1 molecule glycerol in de lever?",
+  "opties": [
+   "(5NADH) (1 FADH2) (2 ATP) 19",
+   "20",
+   "21",
+   "(6*3) (1*2) + 2 = 22"
+  ],
+  "juist": [
+   3
+  ],
+  "uitleg": "Glycerol in de lever: 6 NADH (×3) + 1 FADH₂ (×2) + 2 ATP netto (−1 activatie, +2 glycolyse, +1 GTP) = 22."
+ },
+ {
+  "id": "2526jan2-41",
+  "sessie": "2025-2026 januari (moment 2)",
+  "nr": 41,
+  "sectie": "h20-s8",
+  "vaardigheid": "feiten",
+  "tekst": "Wat doet het proteasoom?",
+  "opties": [
+   "Knipt peptidebindingen",
+   "hangt de stengen weer aan elkaar"
+  ],
+  "juist": [
+   0
+  ],
+  "uitleg": "Het proteasoom breekt geubiquitineerde eiwitten af door peptidebindingen te knippen."
+ },
+ {
+  "id": "2526jan2-42",
+  "sessie": "2025-2026 januari (moment 2)",
+  "nr": 42,
+  "sectie": "h6-s5",
+  "vaardigheid": "feiten",
+  "tekst": "Wat is fout over trypsine?",
+  "opties": [
+   "Heeft een reactieve Ser die als intermediair niet-covalent bindt",
+   "Hydrolyse is een thermodynamisch spontaan proces",
+   "Wordt opgeslagen in zymogeen granulles in de pancreas",
+   "Is een hydrolase"
+  ],
+  "juist": [
+   0
+  ],
+  "uitleg": "Het reactieve serine vormt een covalent acyl-enzym, geen niet-covalent intermediair."
+ },
+ {
+  "id": "2526jan2-43",
+  "sessie": "2025-2026 januari (moment 2)",
+  "nr": 43,
+  "sectie": "h18-s5",
+  "vaardigheid": "feiten",
+  "tekst": "wat klopt niet",
+  "opties": [
+   "rRNA genen liggen in tandem in het humane genoom",
+   "NOR liggen in nucleolus",
+   "tRNA modificaties omvatten chemische modificaties en verwijderen of toevoegen van nucleotiden",
+   "Iets over snRNA die methylaties en nog iets doet fz op rRNA"
+  ],
+  "juist": [
+   3
+  ],
+  "uitleg": "Methylering van pre-rRNA wordt geleid door snoRNA's, niet door snRNA's.",
+  "teControleren": "Opties vaag gereconstrueerd."
+ },
+ {
+  "id": "2526jan2-44",
+  "sessie": "2025-2026 januari (moment 2)",
+  "nr": 44,
+  "sectie": "h19-s6",
+  "vaardigheid": "feiten",
+  "tekst": "Wat maakt bacteriën resistent tegen tetracycline?",
+  "opties": [
+   "Mutatie in 16S",
+   "Mutatie in 23S",
+   "Methylatie in 23S",
+   "RPP’s produceren"
+  ],
+  "juist": [
+   3
+  ],
+  "uitleg": "Ribosomale beschermingseiwitten (RPP's) verdringen tetracycline van het ribosoom.",
+  "teControleren": "Controleer: een 16S-mutatie kan ook resistentie geven."
+ },
+ {
+  "id": "2526jan2-45",
+  "sessie": "2025-2026 januari (moment 2)",
+  "nr": 45,
+  "sectie": "h19-s4",
+  "vaardigheid": "feiten",
+  "tekst": "wat klopt niet over aminoacyl-tRNA synthetase",
+  "opties": [
+   "Bindt ATP, een specifiek aminozuur en peptidyl-tRNA",
+   "Heeft een activation en een editing site",
+   "Vormt een hoog energetische esterbinding",
+   "Bindt de aminozuren aan de 3’ uiteinde"
+  ],
+  "juist": [
+   0
+  ],
+  "uitleg": "Aminoacyl-tRNA-synthetase bindt ATP, een aminozuur en een onbeladen tRNA, geen peptidyl-tRNA."
+ },
+ {
+  "id": "2526jan2-46",
+  "sessie": "2025-2026 januari (moment 2)",
+  "nr": 46,
+  "sectie": "h17-s5",
+  "vaardigheid": "feiten",
+  "tekst": "Wat geldt wel voor prokaryoten maar niet voor eukaryoten?",
+  "opties": [
+   "DNA polymerase I verwijdert RNA primers via de 5’->3’ exonuclease activiteit",
+   "Meerdere ORI (origin of replication)"
+  ],
+  "juist": [
+   0
+  ],
+  "uitleg": "Bij bacteriën verwijdert DNA-polymerase I de primers met 5′→3′-exonuclease; eukaryoten gebruiken andere enzymen. Meerdere ORI's is net eukaryoot."
+ },
+ {
+  "id": "2526jan2-47",
+  "sessie": "2025-2026 januari (moment 2)",
+  "nr": 47,
+  "sectie": "h24-s3",
+  "vaardigheid": "feiten",
+  "tekst": "Wat klopt over anafase B?",
+  "opties": [
+   "Kinetochore MT worden langer",
+   "Polen gaan verder uit elkaar",
+   "Plus polen van kinetochore MT polymeriseren",
+   "Plus polen van polaire MT depolymeriseren"
+  ],
+  "juist": [
+   1
+  ],
+  "uitleg": "In anafase B schuiven de spoelpolen uit elkaar; de polaire microtubuli verlengen aan hun pluspool."
+ },
+ {
+  "id": "2526jan2-48",
+  "sessie": "2025-2026 januari (moment 2)",
+  "nr": 48,
+  "sectie": "h20-s4",
+  "vaardigheid": "experimenten",
+  "tekst": "Welke stap hoort bij het maken van iPS-cellen?",
+  "opties": [
+   "Somatische kern in kernloze eicel",
+   "Verschillende regulerende transcriptiefactoren in gedifferentieerde somatische cel brengen",
+   "Herschikkingen van DNA sequenties",
+   "SCNT en dan cellen uit blastocyst halen"
+  ],
+  "juist": [
+   1
+  ],
+  "uitleg": "iPS-cellen maak je door regulerende transcriptiefactoren in een gedifferentieerde somatische cel te brengen."
+ },
+ {
+  "id": "2526jan2-49",
+  "sessie": "2025-2026 januari (moment 2)",
+  "nr": 49,
+  "sectie": "h19-s8",
+  "vaardigheid": "sequenties",
+  "tekst": "Nonsensemutatie in een middelste exon, met een nonsense-suppressor-tRNA en zonder NMD. Wat klopt?",
+  "opties": [
+   "Kortere (truncated) mRNA",
+   "Geen effect want nonsense mutatie is opgelost",
+   "mRNA met vroegtijdig stopcodon",
+   "Andere C terminus door frameshift na nonsense mutatie"
+  ],
+  "juist": [
+   2
+  ],
+  "uitleg": "Zonder NMD blijft het mRNA met het vroegtijdige stopcodon bestaan; het suppressor-tRNA kan daar een aminozuur inbouwen.",
+  "teControleren": "Opties onzeker gereconstrueerd."
+ },
+ {
+  "id": "2526jan2-50",
+  "sessie": "2025-2026 januari (moment 2)",
+  "nr": 50,
+  "sectie": "h20-s7",
+  "vaardigheid": "regulatie",
+  "tekst": "Transferrinereceptor met een IRE in het 3′-UTR: wat klopt?",
+  "opties": [
+   "Hoge ijzer → …",
+   "Hoge ijzer → transferrine mRNA afbraak",
+   "Lage ijzer → mRNA  afbraak van transferrine receptor",
+   "Binding van IRE bindend eiwit aan IRE → inhibitie translatie"
+  ],
+  "juist": [
+   1
+  ],
+  "uitleg": "Bij veel ijzer laat IRP het IRE in het 3′-UTR los en wordt het mRNA van de transferrinereceptor afgebroken."
+ },
+ {
+  "id": "2425aug-1",
+  "sessie": "2024-2025 augustus",
+  "nr": 1,
+  "sectie": "h6-s8",
+  "vaardigheid": "rekenen",
+  "tekst": "Als de enzymconcentratie wordt gehalveerd, dan:",
+  "opties": [
+   "halveert de Vmax",
+   "halveert de Km",
+   "halveert de Kcat",
+   "verdubbelt de Km"
+  ],
+  "juist": [
+   0
+  ],
+  "uitleg": "Vmax = kcat·[E]; Km en kcat zijn onafhankelijk van [E]."
+ },
+ {
+  "id": "2425aug-2",
+  "sessie": "2024-2025 augustus",
+  "nr": 2,
+  "sectie": "h18-s6",
+  "vaardigheid": "feiten",
+  "tekst": "Wat past niet bij de verwerking (processing) van RNA?",
+  "opties": [
+   "RNA-editing",
+   "peptidyl transferase",
+   "7-methylguanosine",
+   "poly-adenylering"
+  ],
+  "juist": [
+   1
+  ],
+  "uitleg": "Peptidyltransferase hoort bij de translatie, niet bij de verwerking van RNA."
+ },
+ {
+  "id": "2425aug-3",
+  "sessie": "2024-2025 augustus",
+  "nr": 3,
+  "sectie": "h18-s5",
+  "vaardigheid": "feiten",
+  "tekst": "Wat hoort bij rRNA?",
+  "opties": [
+   "methylering van pre-rRNA",
+   "splicing van pre-rRNA",
+   "iets met snoRNA",
+   "iets met snoRNP"
+  ],
+  "juist": [
+   0
+  ],
+  "uitleg": "Pre-rRNA wordt gemethyleerd (geleid door snoRNA's); rRNA wordt niet gespliced zoals mRNA.",
+  "teControleren": "Opties 3 en 4 zijn te vaag."
+ },
+ {
+  "id": "2425aug-4",
+  "sessie": "2024-2025 augustus",
+  "nr": 4,
+  "sectie": "h3-s3",
+  "vaardigheid": "feiten",
+  "tekst": "Welk AZ kan onder fysiologische pH geen H-brugdonor zijn?",
+  "opties": [
+   "Asp",
+   "Gln",
+   "Trp"
+  ],
+  "juist": [
+   0
+  ],
+  "uitleg": "Aspartaat is bij fysiologische pH negatief geladen en heeft geen H op de zijketen."
+ },
+ {
+  "id": "2425aug-5",
+  "sessie": "2024-2025 augustus",
+  "nr": 5,
+  "sectie": "h3-s6",
+  "vaardigheid": "sequenties",
+  "tekst": "Een AZ-sequentie met polair, apolair, apolair, polair, polair, apolair, polair, apolair, apolair: wat is de meest waarschijnlijke secundaire structuur?",
+  "opties": [
+   "hydrofobe β-plaat",
+   "hydrofiele α-helix",
+   "amfipatische α-helix",
+   "amfipatische β-plaat"
+  ],
+  "juist": [
+   2
+  ],
+  "uitleg": "Een apolair residu om de 3 à 4 plaatsen komt aan dezelfde kant van een α-helix: amfipathische helix."
+ },
+ {
+  "id": "2425aug-6",
+  "sessie": "2024-2025 augustus",
+  "nr": 6,
+  "sectie": "h25-s4",
+  "vaardigheid": "feiten",
+  "tekst": "Wanneer is de bivalente structuur zichtbaar?",
+  "opties": [
+   "in leptoteen",
+   "alignering op de metafaseplaat bij metafase I",
+   "profase II"
+  ],
+  "juist": [
+   1
+  ],
+  "uitleg": "In metafase I liggen de bivalenten gealigneerd op de evenaarsplaat; in leptoteen zijn de homologen nog niet gepaard."
+ },
+ {
+  "id": "2425aug-7",
+  "sessie": "2024-2025 augustus",
+  "nr": 7,
+  "sectie": "h18-s5",
+  "vaardigheid": "feiten",
+  "tekst": "Aan het 3’ uiteinde van tRNA bevindt zich een 5’-CCA-3’, wat klopt?",
+  "opties": [
+   "hier is het anticodon van de tRNA",
+   "hier gaat het aminozuur hechten",
+   "hier wordt polyadenylering gedaan"
+  ],
+  "juist": [
+   1
+  ],
+  "uitleg": "Het aminozuur wordt aan het 3′-CCA-uiteinde gekoppeld."
+ },
+ {
+  "id": "2425aug-8",
+  "sessie": "2024-2025 augustus",
+  "nr": 8,
+  "sectie": "h18-s3",
+  "vaardigheid": "sequenties",
+  "tekst": "2 promotoren, RNA polymerase → Welke streng is de matrijs voor genen A en B?",
+  "opties": [],
+  "juist": [],
+  "uitleg": "De figuur met de promotoren ontbreekt.",
+  "teControleren": "Vraag onbruikbaar.",
+  "onbruikbaar": true
+ },
+ {
+  "id": "2425aug-9",
+  "sessie": "2024-2025 augustus",
+  "nr": 9,
+  "sectie": "h20-s2",
+  "vaardigheid": "experimenten",
+  "tekst": "Genotype lacI⁺ P⁺ Oᶜ Z⁺ Y⁺: wat geldt?",
+  "opties": [
+   "β-galactosidase altijd aanwezig",
+   "β-galactosidase nooit aanwezig",
+   "β-galactosidase aanwezig indien lactose aanwezig is",
+   "β-galactosidase aanwezig indien lactose afwezig is"
+  ],
+  "juist": [
+   0
+  ],
+  "uitleg": "Een constitutieve operator (Oᶜ) bindt de repressor niet: β-galactosidase wordt altijd gemaakt."
+ },
+ {
+  "id": "2425aug-10",
+  "sessie": "2024-2025 augustus",
+  "nr": 10,
+  "sectie": "h10-s10",
+  "vaardigheid": "rekenen",
+  "tekst": "Hoeveel protonen zijn nodig voor de synthese van 1 ATP waarbij het F0-complex 9 c-subeenheden heeft?",
+  "opties": [
+   "3",
+   "9",
+   "18",
+   "27"
+  ],
+  "juist": [
+   0
+  ],
+  "uitleg": "Eén omwenteling verplaatst 9 H⁺ en levert 3 ATP: 3 H⁺ per ATP."
+ },
+ {
+  "id": "2425aug-11",
+  "sessie": "2024-2025 augustus",
+  "nr": 11,
+  "sectie": "h17-s6",
+  "vaardigheid": "feiten",
+  "tekst": "Wat doet RNase H?",
+  "opties": [
+   "is een exonuclease",
+   "knipt RNA in de RNA:DNA hybride",
+   "maakt RNA a.d.h.v. een RNA matrijs"
+  ],
+  "juist": [
+   1
+  ],
+  "uitleg": "RNase H knipt het RNA van een RNA:DNA-hybride."
+ },
+ {
+  "id": "2425aug-12",
+  "sessie": "2024-2025 augustus",
+  "nr": 12,
+  "sectie": "h16-s3",
+  "vaardigheid": "feiten",
+  "tekst": "RNA-afhankelijk RNA-polymerase (Rd-RP): wat is fout?",
+  "opties": [
+   "Sars-CoV virus gebruikt dit",
+   "telomerase bevat dit enzym",
+   "retrovirussen coderen hiervoor in hun genoom",
+   "gebruikt RNA als matrijs van RNA"
+  ],
+  "juist": [
+   1
+  ],
+  "uitleg": "Telomerase gebruikt RNA als matrijs voor DNA (reverse transcriptase), niet voor RNA.",
+  "teControleren": "Ook optie 3 is onjuist; de figuur ontbreekt."
+ },
+ {
+  "id": "2425aug-13",
+  "sessie": "2024-2025 augustus",
+  "nr": 13,
+  "sectie": "h20-s7",
+  "vaardigheid": "experimenten",
+  "tekst": "​Het eiwit GLP-1 in C. elegans komt normaal gezien enkel tot expressie in 2 van de 4 cellen in het 4-cellig embryo. Een onderzoeker ontdekt een C. elegans mutant waarbij het eiwit GLP-1 tot expressie komt in de vier cellen van het 4-cellige embryo. Verder onderzoek toont aan dat er een mutatie in het exon van het GLP-1 gen is opgetreden, maar de aminozuursamenstelling van GLP-1 is niet veranderd. In welk deel van het mRNA is de mutatie waarschijnlijk opgetreden en waarom?",
+  "opties": [
+   "5’UTR van miRNA toegevoegd",
+   "snoRNA verwijderd",
+   "3’UTR van miRNA verwijderd",
+   "snoRNA toegevoegd"
+  ],
+  "juist": [
+   2
+  ],
+  "uitleg": "Zonder de miRNA-bindingsplaats in het 3′-UTR wordt het mRNA ook in de andere cellen vertaald."
+ },
+ {
+  "id": "2425aug-14",
+  "sessie": "2024-2025 augustus",
+  "nr": 14,
+  "sectie": "h20-s4",
+  "vaardigheid": "feiten",
+  "tekst": "Induced pluripotente stamcellen (iPS) vertrekken van:",
+  "opties": [
+   "gedifferentieerde somatische cellen",
+   "blastocyst",
+   "embryonale cellen"
+  ],
+  "juist": [
+   0
+  ],
+  "uitleg": "iPS-cellen vertrekken van gedifferentieerde somatische cellen."
+ },
+ {
+  "id": "2425aug-15",
+  "sessie": "2024-2025 augustus",
+  "nr": 15,
+  "sectie": "h24-s4",
+  "vaardigheid": "regulatie",
+  "tekst": "Wat bepaalt dat een lysine van cycline geubiquitineerd wordt?",
+  "opties": [
+   "APC complex",
+   "E1",
+   "E2"
+  ],
+  "juist": [
+   0
+  ],
+  "uitleg": "APC/C is het E3-ligase dat bepaalt welk eiwit (cycline) geubiquitineerd wordt."
+ },
+ {
+  "id": "2425aug-16",
+  "sessie": "2024-2025 augustus",
+  "nr": 16,
+  "sectie": "h20-s4",
+  "vaardigheid": "feiten",
+  "tekst": "Acetylering op histon leidt tot:",
+  "opties": [
+   "minder compact chromatine",
+   "serine residu’s"
+  ],
+  "juist": [
+   0
+  ],
+  "uitleg": "Acetylering van lysines neutraliseert hun positieve lading: het chromatine wordt losser."
+ },
+ {
+  "id": "2425aug-17",
+  "sessie": "2024-2025 augustus",
+  "nr": 17,
+  "sectie": "h3-s11",
+  "vaardigheid": "feiten",
+  "tekst": "Wat klopt over chitine?",
+  "opties": [
+   "N-acetylglucosamine β(1→4) binding",
+   "N-acetylglucosamine α(1→4) binding",
+   "begint met α(1->4) binding",
+   "begint met β(1->4) binding"
+  ],
+  "juist": [
+   0
+  ],
+  "uitleg": "Chitine is een polymeer van N-acetylglucosamine met β(1→4)-bindingen."
+ },
+ {
+  "id": "2425aug-18",
+  "sessie": "2024-2025 augustus",
+  "nr": 18,
+  "sectie": "h9-s8",
+  "vaardigheid": "regulatie",
+  "tekst": "Wat klopt niet?",
+  "opties": [
+   "de glycolyse en gluconeogenese zijn beide exergonische processen",
+   "de 3 exergonische processen van de glycolyse zijn onomkeerbaar",
+   "F2,6BP is een allosterische activator van FPase en van PFKinase een allosterische inhibitor",
+   "de gluconeogenese is in de lever en nieren"
+  ],
+  "juist": [
+   2
+  ],
+  "uitleg": "Fructose-2,6-bisfosfaat is net omgekeerd: activator van PFK-1 en remmer van fructose-1,6-bisfosfatase."
+ },
+ {
+  "id": "2425aug-19",
+  "sessie": "2024-2025 augustus",
+  "nr": 19,
+  "sectie": "h6-s9",
+  "vaardigheid": "grafieken",
+  "tekst": "Lineweaver-Burk: met de remmer verandert Km en blijft Vmax gelijk. Welke stof past daarbij?",
+  "opties": [
+   "ibuprofen",
+   "penicilline voor crosslinking van (proteoglycanen van) de celwand",
+   "aspirine voor de synthese van prostaglandines",
+   "enzym te maken met aanmaak polysaccharide"
+  ],
+  "juist": [
+   0
+  ],
+  "uitleg": "Km verandert en Vmax niet: competitieve remming, zoals ibuprofen. Aspirine en penicilline binden irreversibel.",
+  "teControleren": "De grafiek ontbreekt."
+ },
+ {
+  "id": "2425aug-20",
+  "sessie": "2024-2025 augustus",
+  "nr": 20,
+  "sectie": "h19-s6",
+  "vaardigheid": "feiten",
+  "tekst": "Wat is het mechanisme van tetracycline?",
+  "opties": [
+   "inhibeert initiatie van translatie",
+   "inhibeert binding van AA-tRNA’s op A-plaats van 30S",
+   "inhibeert peptidyl transferase op 23S rRNA van 50S",
+   "inhibeert translocatie 23S rRNA van 50S"
+  ],
+  "juist": [
+   1
+  ],
+  "uitleg": "Tetracycline verhindert de binding van aminoacyl-tRNA op de A-site van de 30S-subeenheid."
+ },
+ {
+  "id": "2425aug-21",
+  "sessie": "2024-2025 augustus",
+  "nr": 21,
+  "sectie": "h17-s8",
+  "vaardigheid": "feiten",
+  "tekst": "* I. Mutaties ontstaan door onder andere transcriptiefouten, deamineringen, depurineringen, ringbase-modificerende agentia, X-stralen…\n* II. Somatische mutaties worden doorgegeven aan het nageslacht",
+  "opties": [
+   "beide stellingen zijn juist",
+   "beide stellingen zijn fout",
+   "stelling I is juist, stelling II is fout",
+   "stelling I is fout, stelling II is juist"
+  ],
+  "juist": [
+   1
+  ],
+  "uitleg": "Transcriptiefouten zitten in RNA en zijn geen mutaties; somatische mutaties worden niet aan het nageslacht doorgegeven."
+ },
+ {
+  "id": "2425aug-22",
+  "sessie": "2024-2025 augustus",
+  "nr": 22,
+  "sectie": "h24-s3",
+  "vaardigheid": "feiten",
+  "tekst": "Wat klopt over de kinetochoren in de mitose?",
+  "opties": [
+   "de zusterchromatiden zijn verbonden met kinetochoor MT van tegengestelde polen",
+   "de chromosomen van vader zijn allebei met hun kinetochoor aan dezelfde pool verbonden",
+   "MT die verbonden zijn met een kinetochoor komen van verschillende polen"
+  ],
+  "juist": [
+   0
+  ],
+  "uitleg": "Bij mitose zijn de kinetochoren van twee zusterchromatiden met microtubuli van tegenovergestelde polen verbonden."
+ },
+ {
+  "id": "2425aug-23",
+  "sessie": "2024-2025 augustus",
+  "nr": 23,
+  "sectie": "h17-s10",
+  "vaardigheid": "feiten",
+  "tekst": "Dubbelstrengsbreuk: wat klopt?",
+  "opties": [
+   "NHEJ is foutloos",
+   "DNA glycolyase gaat de foute b.p. verwijderen",
+   "dsDNA wordt niet hersteld in de G1-fase",
+   "beide zusterchromatiden hybridiseren bij homologe recombinatie met de streng"
+  ],
+  "juist": [
+   3
+  ],
+  "uitleg": "Bij homologe recombinatie dient de zusterchromatide als matrijs via basenparing met de gebroken streng. NHEJ is foutgevoelig en werkt ook in G1.",
+  "teControleren": "Optie 4 vaag geformuleerd."
+ },
+ {
+  "id": "2425aug-24",
+  "sessie": "2024-2025 augustus",
+  "nr": 24,
+  "sectie": "h16-s8",
+  "vaardigheid": "feiten",
+  "tekst": "Wat klopt niet over transport door kernporie?",
+  "opties": [
+   "import pre-mRNA",
+   "export ribosomale subeenheden",
+   "passief transport van eiwitten tot 30kDa",
+   "actief transport van…"
+  ],
+  "juist": [
+   0
+  ],
+  "uitleg": "Pre-mRNA wordt in de kern gemaakt en niet geïmporteerd."
+ },
+ {
+  "id": "2425aug-25",
+  "sessie": "2024-2025 augustus",
+  "nr": 25,
+  "sectie": "h16-s2",
+  "vaardigheid": "experimenten",
+  "tekst": "Avery, MacLeod en McCarty: waarom wordt een R-stam met DNA van een S-stam virulent?",
+  "opties": [
+   "DNA zorgt voor het RNA en het RNA zorgt op die manier weer dat de polysachariden werden aangemaakt",
+   "DNA codeert voor enzymen die zorgen voor de aanmaak van suikers"
+  ],
+  "juist": [
+   1
+  ],
+  "uitleg": "Het overgedragen DNA codeert voor de enzymen die het polysacharidekapsel maken."
+ },
+ {
+  "id": "2425aug-26",
+  "sessie": "2024-2025 augustus",
+  "nr": 26,
+  "sectie": "h5-s7",
+  "vaardigheid": "rekenen",
+  "tekst": "Stelling 1: als ΔG°′ > 0, dan K′eq > 1. Stelling 2: voor A → B met ΔG°′ > 0 moet [B]/[A] lager blijven dan K′eq om exergonisch te zijn.",
+  "opties": [
+   "stelling I is juist, stelling II is fout",
+   "stelling I is fout, stelling II is juist",
+   "allebei fout",
+   "allebei juist"
+  ],
+  "juist": [
+   1
+  ],
+  "uitleg": "ΔG°′ > 0 betekent K′eq < 1. Het proces wordt exergonisch als [B]/[A] kleiner blijft dan K′eq."
+ },
+ {
+  "id": "2425aug-27",
+  "sessie": "2024-2025 augustus",
+  "nr": 27,
+  "sectie": "h5-s7",
+  "vaardigheid": "rekenen",
+  "tekst": "Als de ΔG0’= -2 kcal/mol en K’eq > 1 bij de reactie A + B → C, dan:",
+  "opties": [
+   "is de hoeveelheid C groter dan hoeveelheid A en B bij evenwicht",
+   "is de hoeveelheid C kleiner dan hoeveelheid  A en B bij evenwicht",
+   "wanneer we A en B samenvoegen gaat C snel gemaakt worden",
+   "de hoeveelheid van A is groter dan de hoeveelheid van B bij evenwicht"
+  ],
+  "juist": [
+   0
+  ],
+  "uitleg": "K′eq > 1: het evenwicht ligt aan de kant van het product. Over de snelheid zegt ΔG niets.",
+  "teControleren": "Bij A + B → C hangt dit ook van de concentraties af; antwoord is de bedoelde schoolregel."
+ },
+ {
+  "id": "2425aug-28",
+  "sessie": "2024-2025 augustus",
+  "nr": 28,
+  "sectie": "h25-s3",
+  "vaardigheid": "feiten",
+  "tekst": "Wat gebeurt er wel in meiose II en niet in meiose I?",
+  "opties": [
+   "bivalentvorming",
+   "afbraak van cohesine aan ZC door separase",
+   "vorming van de kernspoel",
+   "iets met synaptonemaal complex"
+  ],
+  "juist": [
+   1
+  ],
+  "uitleg": "Pas in anafase II splitst separase het cohesine aan het centromeer, zodat de zusterchromatiden uit elkaar gaan."
+ },
+ {
+  "id": "2425aug-29",
+  "sessie": "2024-2025 augustus",
+  "nr": 29,
+  "sectie": "h20-s5",
+  "vaardigheid": "experimenten",
+  "tekst": "Met CRISPR-Cas wordt een GRE veranderd in een TRE. Wat gebeurt er na toevoegen van testosteron?",
+  "opties": [
+   "testosteron bindt aan de glucocorticoïd receptor",
+   "testosteron receptor bindt aan de TRE",
+   "niets verandert voor product GRE",
+   "testosteron bindt aan TRE"
+  ],
+  "juist": [
+   1
+  ],
+  "uitleg": "Het gen achter het vroegere GRE reageert nu op de testosteronreceptor, die aan TRE bindt. Het hormoon zelf bindt geen DNA."
+ },
+ {
+  "id": "2425aug-30",
+  "sessie": "2024-2025 augustus",
+  "nr": 30,
+  "sectie": "h16-s8",
+  "vaardigheid": "regulatie",
+  "tekst": "Progeria door een puntmutatie: wat gebeurt er NIET?",
+  "opties": [
+   "fout in de splicing",
+   "fout in de structurele invoeging/fout in de subcellulaire lokalisatie",
+   "poly-adenylering",
+   "post-translationele controle loopt fout"
+  ],
+  "juist": [
+   2
+  ],
+  "uitleg": "De puntmutatie geeft verkeerde splicing en daardoor progerine met een blijvende farnesylgroep; polyadenylering is niet verstoord."
+ },
+ {
+  "id": "2425aug-31",
+  "sessie": "2024-2025 augustus",
+  "nr": 31,
+  "sectie": "h18-s4",
+  "vaardigheid": "sequenties",
+  "tekst": "Gen A verliest zijn kernpromotor, gen B zijn startcodon. Wat geldt voor de transcriptie?",
+  "opties": [
+   "is er geen transcriptie bij A en B",
+   "Geen transcriptie bij A, B blijft normaal",
+   "blijven allebei normaal, niks verandert"
+  ],
+  "juist": [
+   1
+  ],
+  "uitleg": "Zonder kernpromotor geen transcriptie van A. Zonder startcodon wordt B wel normaal afgeschreven (enkel de translatie lijdt)."
+ },
+ {
+  "id": "2425aug-32",
+  "sessie": "2024-2025 augustus",
+  "nr": 32,
+  "sectie": "h25-s4",
+  "vaardigheid": "feiten",
+  "tekst": "Tussen welke chromatiden gebeurt de meiotische recombinatie?",
+  "opties": [],
+  "juist": [],
+  "uitleg": "Meiotische homologe recombinatie gebeurt tussen niet-zusterchromatiden van een homoloog chromosomenpaar.",
+  "teControleren": "Slechts één antwoordoptie bekend."
+ },
+ {
+  "id": "2425aug-33",
+  "sessie": "2024-2025 augustus",
+  "nr": 33,
+  "sectie": "h9-s4",
+  "vaardigheid": "feiten",
+  "tekst": "Het enzym, voor de omzetting van dihydroxyacetonfosfaat naar glyceraldehyde-3-fosfaat, is een:",
+  "opties": [
+   "isomerase",
+   "ligase"
+  ],
+  "juist": [
+   0
+  ],
+  "uitleg": "Triosefosfaatisomerase is een isomerase."
+ },
+ {
+  "id": "2425aug-34",
+  "sessie": "2024-2025 augustus",
+  "nr": 34,
+  "sectie": "h9-s4",
+  "vaardigheid": "paden",
+  "tekst": "Twee glycolyse-intermediairen hebben een hoger fosfaatoverdrachtspotentiaal dan ATP. Welke enzymen vormen ze?",
+  "opties": [
+   "enolase en glyceraldehyde-3-fosfaat dehydrogenase",
+   "enolase en pyruvaatkinase",
+   "pyruvaatkinase en glyceraldehyde-3-fosfaat dehydrogenase"
+  ],
+  "juist": [
+   0
+  ],
+  "uitleg": "Enolase vormt PEP en glyceraldehyde-3-fosfaatdehydrogenase vormt 1,3-bisfosfoglyceraat."
+ },
+ {
+  "id": "2425aug-35",
+  "sessie": "2024-2025 augustus",
+  "nr": 35,
+  "sectie": "h19-s6",
+  "vaardigheid": "sequenties",
+  "tekst": "De sequentie van mRNA: 5’ACCUAGCAG3’ en dan werd het codon 5’-UAG-3’ op de A plaats gezet, welke is dan het anticodon van de AZ op de P plaats?",
+  "opties": [
+   "5’ CUG 3’",
+   "5’ GUC 3’",
+   "5’ CAU 3’",
+   "5’ UGG 3’",
+   "5’ GGU 3’"
+  ],
+  "juist": [
+   4
+  ],
+  "uitleg": "Met UAG op de A-site zit ACC op de P-site; het anticodon daarvan is 5′-GGU-3′."
+ },
+ {
+  "id": "2425aug-36",
+  "sessie": "2024-2025 augustus",
+  "nr": 36,
+  "sectie": "h10-s11",
+  "vaardigheid": "rekenen",
+  "tekst": "ATP-opbrengst van de volledige oxidatie van een verzadigd C18-vetzuur?",
+  "opties": [
+   "147",
+   "165"
+  ],
+  "juist": [
+   0
+  ],
+  "uitleg": "C18: 9 acetyl-CoA (×12) + 8 NADH (×3) + 8 FADH₂ (×2) − 1 (activatie als één ATP geteld) = 147.",
+  "teControleren": "Rekent men de activatie als 2 ATP-equivalenten, dan is het 146."
+ },
+ {
+  "id": "2425aug-37",
+  "sessie": "2024-2025 augustus",
+  "nr": 37,
+  "sectie": "h17-s4",
+  "vaardigheid": "feiten",
+  "tekst": "Waarom heeft DNA-replicatie een primer nodig?",
+  "opties": [],
+  "juist": [],
+  "uitleg": "Correct: DNA-polymerase heeft een (RNA-)primer met vrij 3′-OH nodig om te starten.",
+  "teControleren": "Slechts één antwoordoptie bekend."
+ },
+ {
+  "id": "2425aug-38",
+  "sessie": "2024-2025 augustus",
+  "nr": 38,
+  "sectie": "h17-s4",
+  "vaardigheid": "feiten",
+  "tekst": "Wat wordt gehydrolyseerd bij DNA-synthese?",
+  "opties": [
+   "hydrolyse van een fosfodiësterbinding",
+   "hydrolyse van een esterbinding",
+   "hydrolyse van 2 fosfoanhydridebindingen",
+   "hydrolyse ATP"
+  ],
+  "juist": [
+   2
+  ],
+  "uitleg": "Per ingebouwde nucleotide wordt PPᵢ afgesplitst en daarna gehydrolyseerd: twee fosfoanhydridebindingen."
+ },
+ {
+  "id": "2425aug-39",
+  "sessie": "2024-2025 augustus",
+  "nr": 39,
+  "sectie": "h20-s5",
+  "vaardigheid": "feiten",
+  "tekst": "Wat is geen DNA-bindend eiwitmotief?",
+  "opties": [
+   "Zink-vinger eiwit",
+   "homeodomein",
+   "leucine-zipper motief",
+   "CpG domein"
+  ],
+  "juist": [
+   3
+  ],
+  "uitleg": "CpG-eilanden zijn DNA-sequenties, geen DNA-bindend eiwitmotief."
+ },
+ {
+  "id": "2425aug-40",
+  "sessie": "2024-2025 augustus",
+  "nr": 40,
+  "sectie": "h24-s3",
+  "vaardigheid": "regulatie",
+  "tekst": "Hoe werken taxanen in chemotherapie?",
+  "opties": [
+   "catastrofe bij MT veroorzaken",
+   "depolymerisatie bij mitose verhinderen"
+  ],
+  "juist": [
+   1
+  ],
+  "uitleg": "Taxanen stabiliseren microtubuli en verhinderen hun depolymerisatie tijdens de mitose."
+ },
+ {
+  "id": "2425aug-41",
+  "sessie": "2024-2025 augustus",
+  "nr": 41,
+  "sectie": "h20-s5",
+  "vaardigheid": "feiten",
+  "tekst": "Wat klopt over een enhancer?",
+  "opties": [
+   "werkt alleen als er een promotor aanwezig is",
+   "bindingsplaats van DNA polymerase",
+   "is altijd stroomopwaarts van TSS (= transcription start site)"
+  ],
+  "juist": [
+   0
+  ],
+  "uitleg": "Een enhancer versterkt alleen de transcriptie vanaf een promotor; hij kan ook stroomafwaarts liggen."
+ },
+ {
+  "id": "2425aug-42",
+  "sessie": "2024-2025 augustus",
+  "nr": 42,
+  "sectie": "h10-s6",
+  "vaardigheid": "paden",
+  "tekst": "Wat kan NIET bij zoogdieren?",
+  "opties": [
+   "kan een vetzuur omgezet worden in suiker",
+   "kan een vetzuur omgezet worden in keton",
+   "kan een AZ omgezet worden in suiker",
+   "kan een AZ omgezet worden in keton"
+  ],
+  "juist": [
+   0
+  ],
+  "uitleg": "Zoogdieren kunnen acetyl-CoA uit vetzuren niet netto omzetten in glucose."
+ },
+ {
+  "id": "2425aug-43",
+  "sessie": "2024-2025 augustus",
+  "nr": 43,
+  "sectie": "h19-s8",
+  "vaardigheid": "sequenties",
+  "tekst": "Er is een mutatie in een gen voor een transcriptiefactor opgetreden, het mRNA is wel van normale lengte, maar er is een eiwit gevormd met 100 AZ te kort aan de C-terminus: wat klopt?",
+  "opties": [
+   "DNA-methylering niet goed gegaan",
+   "er is een prematuur stopcodon gekomen",
+   "de pre-mRNA-splicing ging niet goed"
+  ],
+  "juist": [
+   1
+  ],
+  "uitleg": "Een mRNA van normale lengte met een korter eiwit wijst op een vroegtijdig stopcodon."
+ },
+ {
+  "id": "2425aug-44",
+  "sessie": "2024-2025 augustus",
+  "nr": 44,
+  "sectie": "h17-s11",
+  "vaardigheid": "feiten",
+  "tekst": "CRISPR-locus: wat is fout?",
+  "opties": [
+   "Is bij elke bacterie van dezelfde bacteriële stam dezelfde",
+   "bevat delen van bacteriofagen",
+   "pre-crRNA → crRNA"
+  ],
+  "juist": [
+   0
+  ],
+  "uitleg": "De CRISPR-locus verschilt tussen bacteriën, want de spacers weerspiegelen hun eigen infectiegeschiedenis."
+ },
+ {
+  "id": "2425aug-45",
+  "sessie": "2024-2025 augustus",
+  "nr": 45,
+  "sectie": "h9-s4",
+  "vaardigheid": "paden",
+  "tekst": "Bij welke stap is er geen substrate-level phosphorylation?",
+  "opties": [
+   "pyruvaat kinase",
+   "fosfofructokinase",
+   "succinyl coA"
+  ],
+  "juist": [
+   1
+  ],
+  "uitleg": "Fosfofructokinase verbruikt ATP; het is geen substraatniveaufosforylering."
+ },
+ {
+  "id": "2425aug-46",
+  "sessie": "2024-2025 augustus",
+  "nr": 46,
+  "sectie": "h16-s5",
+  "vaardigheid": "experimenten",
+  "tekst": "E. coli-DNA heeft een lagere Tm dan DNA van een onbekende bacterie. Waarom?",
+  "opties": [
+   "doordat het een hoger G-C gehalte heeft",
+   "doordat het een hoger A-T gehalte heeft",
+   "doordat in verhouding er meer pyrimidinebasen zijn",
+   "doordat er in verhouding meer purinebasen zijn"
+  ],
+  "juist": [
+   1
+  ],
+  "uitleg": "Een lagere smelttemperatuur betekent meer A–T-paren (2 H-bruggen)."
+ },
+ {
+  "id": "2425aug-47",
+  "sessie": "2024-2025 augustus",
+  "nr": 47,
+  "sectie": "h19-s5",
+  "vaardigheid": "feiten",
+  "tekst": "Welke RNA-sequentie wordt vertaald?",
+  "opties": [
+   "Shine-Dalgarno-sequentie",
+   "‘UTR’",
+   "Kozak box",
+   "Geen van bovenstaande"
+  ],
+  "juist": [
+   3
+  ],
+  "uitleg": "Shine-Dalgarno en UTR's worden niet vertaald; de Kozaksequentie is een herkenningsmotief rond het startcodon.",
+  "teControleren": "De Kozaksequentie omvat het startcodon; vraag is dubbelzinnig."
+ },
+ {
+  "id": "2425jan-1",
+  "sessie": "2024-2025 januari",
+  "nr": 1,
+  "sectie": "h3-s3",
+  "vaardigheid": "feiten",
+  "tekst": "Welk AZ kan onder fysiologische pH geen H-brugdonor zijn?",
+  "opties": [
+   "His",
+   "Glu",
+   "Asn",
+   "Ser"
+  ],
+  "juist": [
+   1
+  ],
+  "uitleg": "Glutamaat is bij fysiologische pH gedeprotoneerd en kan geen H doneren."
+ },
+ {
+  "id": "2425jan-2",
+  "sessie": "2024-2025 januari",
+  "nr": 2,
+  "sectie": "h6-s8",
+  "vaardigheid": "grafieken",
+  "tekst": "Welke stelling blijft altijd dezelfde over de Michaelis-Menten-grafiek? (Y-as: Vmax, X-as: concentratie substraat)",
+  "opties": [],
+  "juist": [],
+  "uitleg": "De grafiek ontbreekt.",
+  "teControleren": "Vraag onbruikbaar.",
+  "onbruikbaar": true
+ },
+ {
+  "id": "2425jan-3",
+  "sessie": "2024-2025 januari",
+  "nr": 3,
+  "sectie": "h3-s6",
+  "vaardigheid": "feiten",
+  "tekst": "Wat is juist over glycine?",
+  "opties": [
+   "Kan een H-brug donor zijn",
+   "Collageen bevat op plaats 3 een glycine in zijn alfa helix",
+   "Fibroïne bevat veel glycine omdat dat enkel in de strakke α-helix past",
+   "Glycine is een goed aminozuur om een α-helix te vormen"
+  ],
+  "juist": [
+   0
+  ],
+  "uitleg": "Via de NH van de peptidebinding kan glycine een H-brugdonor zijn. Het destabiliseert juist α-helices."
+ },
+ {
+  "id": "2425jan-4",
+  "sessie": "2024-2025 januari",
+  "nr": 4,
+  "sectie": "h17-s11",
+  "vaardigheid": "sequenties",
+  "tekst": "Vraag over guide-RNA achterhalen met gegevens: originele DNA-streng en nieuwe DNA-streng",
+  "opties": [],
+  "juist": [],
+  "uitleg": "De DNA-strengen ontbreken; oefen dit type in de sequentietrainer.",
+  "teControleren": "Vraag onbruikbaar.",
+  "onbruikbaar": true
+ },
+ {
+  "id": "2425jan-5",
+  "sessie": "2024-2025 januari",
+  "nr": 5,
+  "sectie": "h18-s5",
+  "vaardigheid": "feiten",
+  "tekst": "Wat is waar over SnoRNA’s",
+  "opties": [
+   "Coderen voor SnoRNP",
+   "Helpen bij tRNA processing",
+   "Zijn complementair aan deeltje van tRNA",
+   "Zijn complementair aan deeltje van pre-rRNA"
+  ],
+  "juist": [
+   3
+  ],
+  "uitleg": "snoRNA's paren met stukken van het pre-rRNA en wijzen zo de plaats van modificatie aan."
+ },
+ {
+  "id": "2425jan-6",
+  "sessie": "2024-2025 januari",
+  "nr": 6,
+  "sectie": "h9-s5",
+  "vaardigheid": "paden",
+  "tekst": "Lactaatfermentatie in de spier en waar je de elektronen vandaan haalt:",
+  "opties": [
+   "Pyruvaat wordt gereduceerd en de elektronen van 1,3-bisfosfoglyceraat",
+   "Pyruvaat wordt gereduceerd en elektronen van glyceraldehyde-3-fosfaat",
+   "Lactaat wordt gereduceerd en elektronen zijn afkomstig van 1,3-bisfosfoglyceraat",
+   "Lactaat wordt gereduceerd en elektronen zijn afkomstig van glyceraldehyde-3-fosfaat"
+  ],
+  "juist": [
+   1
+  ],
+  "uitleg": "Pyruvaat wordt gereduceerd; de elektronen komen (via NADH) van glyceraldehyde-3-fosfaat."
+ },
+ {
+  "id": "2425jan-7",
+  "sessie": "2024-2025 januari",
+  "nr": 7,
+  "sectie": "h20-s5",
+  "vaardigheid": "experimenten",
+  "tekst": "De glucocorticoïdreceptor krijgt het zinkvingerdomein van de testosteronreceptor (die zelf normaal is). TRE stuurt het actine-gen, GRE het tyrosine-gen. Wat gebeurt er na toevoegen van testosteron?",
+  "opties": [
+   "Geen verandering in expressie van genen",
+   "enkel de expressie van tyrosine-gen wijzigt",
+   "enkel de expressie van α2… actine-gen wijzigt",
+   "De expressie van beide genen wijzigt"
+  ],
+  "juist": [
+   2
+  ],
+  "uitleg": "Testosteron bindt alleen zijn eigen (normale) receptor, die op TRE werkt; alleen dat gen verandert."
+ },
+ {
+  "id": "2425jan-8",
+  "sessie": "2024-2025 januari",
+  "nr": 8,
+  "sectie": "h24-s7",
+  "vaardigheid": "regulatie",
+  "tekst": "DNA schade leidt tot apoptose:",
+  "opties": [
+   "p53 stabiliseert en wordt gefosforyleerd en brengt PUMA tot expressie",
+   "p53 stabiliseert en wordt gefosforyleerd en brengt p21 tot expressie",
+   "p53 breekt af en brengt PUMA tot expressie"
+  ],
+  "juist": [
+   0
+  ],
+  "uitleg": "DNA-schade: p53 wordt gefosforyleerd en gestabiliseerd en zet het pro-apoptotische PUMA aan (p21 geeft celcyclusstop)."
+ },
+ {
+  "id": "2425jan-9",
+  "sessie": "2024-2025 januari",
+  "nr": 9,
+  "sectie": "h19-s4",
+  "vaardigheid": "feiten",
+  "tekst": "Er zijn evenveel aminoacyl-tRNA-synthetasen als …",
+  "opties": [
+   "Codons",
+   "Anticodons",
+   "Aminozuren",
+   "Eiwitten"
+  ],
+  "juist": [
+   2
+  ],
+  "uitleg": "Er is één aminoacyl-tRNA-synthetase per aminozuur."
+ },
+ {
+  "id": "2425jan-10",
+  "sessie": "2024-2025 januari",
+  "nr": 10,
+  "sectie": "h16-s8",
+  "vaardigheid": "experimenten",
+  "tekst": "Gepermeabiliseerde cel met intacte kern, wel importine maar geen Ran-GTP: wat gebeurt er met een eiwit met NLS?",
+  "opties": [
+   "Bindt aan importine —> door kernporiën —> accumuleert aan binnenkant membraan kern",
+   "Bindt aan importine —> door kernporiën —> accumuleert in nucleolus",
+   "Kan niet aan importine binden omwille van GTP-afwezigheid",
+   "Bindt aan importine —> kan niet door kernporiën"
+  ],
+  "juist": [
+   0
+  ],
+  "uitleg": "Importine met lading raakt door de porie, maar zonder Ran-GTP wordt de lading niet vrijgegeven: ophoping aan de kernzijde van het membraan."
+ },
+ {
+  "id": "2425jan-11",
+  "sessie": "2024-2025 januari",
+  "nr": 11,
+  "sectie": "h10-s10",
+  "vaardigheid": "rekenen",
+  "tekst": "Hoeveel protonen zijn nodig om 1 ATP-molecule te synthetiseren via het F0-complex met 12 C-subeenheden",
+  "opties": [
+   "3",
+   "4",
+   "10",
+   "12"
+  ],
+  "juist": [
+   1
+  ],
+  "uitleg": "12 c-subeenheden: 12 H⁺ per omwenteling, 3 ATP per omwenteling: 4 H⁺ per ATP."
+ },
+ {
+  "id": "2425jan-12",
+  "sessie": "2024-2025 januari",
+  "nr": 12,
+  "sectie": "h3-s6",
+  "vaardigheid": "feiten",
+  "tekst": "Stelling I: de primaire sequentie bevat genoeg informatie voor de biologische activiteit. Stelling II: in een α-helix wijzen alle N–H naar één kant en alle C=O naar de andere.",
+  "opties": [
+   "Beide stellingen zijn juist",
+   "Beide stellingen zijn fout",
+   "stelling I is juist",
+   "stelling II is juist"
+  ],
+  "juist": [
+   0
+  ],
+  "uitleg": "De primaire structuur bevat de informatie voor vouwing en activiteit (Anfinsen); in een α-helix wijzen alle N–H en alle C=O in tegengestelde richtingen langs de as."
+ },
+ {
+  "id": "2425jan-13",
+  "sessie": "2024-2025 januari",
+  "nr": 13,
+  "sectie": "h10-s11",
+  "vaardigheid": "rekenen",
+  "tekst": "Hoeveel ATP moleculen krijg je voor 1 pyruvaat, vertrekkende vanaf pyruvaat met één volledige CAC?",
+  "opties": [
+   "(4x3) +  (1x2) + 1 =15",
+   "(4x3) + (1x2) - 1 =13",
+   "(3x3) + (1x2) + 1 =12",
+   "(3x3) + (1x2) -1 = 10"
+  ],
+  "juist": [
+   0
+  ],
+  "uitleg": "Pyruvaat → 4 NADH, 1 FADH₂, 1 GTP: (4×3) + (1×2) + 1 = 15."
+ },
+ {
+  "id": "2425jan-14",
+  "sessie": "2024-2025 januari",
+  "nr": 14,
+  "sectie": "h9-s4",
+  "vaardigheid": "paden",
+  "tekst": "Welk enzym speelt geen rol bij substrate level fosforylatie bij de vorming van ATP?",
+  "opties": [
+   "Hexokinase",
+   "Pyruvaatkinase",
+   "Fosfoglyceraatkinase",
+   "Succynyl-coA-synthase"
+  ],
+  "juist": [
+   0
+  ],
+  "uitleg": "Hexokinase verbruikt ATP."
+ },
+ {
+  "id": "2425jan-15",
+  "sessie": "2024-2025 januari",
+  "nr": 15,
+  "sectie": "h17-s7",
+  "vaardigheid": "feiten",
+  "tekst": "Wat is juist over telomerasen?",
+  "opties": [
+   "Ribonucleoproteïne",
+   "Heeft een helicase activiteit",
+   "DNA afhankelijk DNA polymerase",
+   "komen in elke cel voor behalve embryonale cellen"
+  ],
+  "juist": [
+   0
+  ],
+  "uitleg": "Telomerase is een ribonucleoproteïne met reverse-transcriptaseactiviteit."
+ },
+ {
+  "id": "2425jan-16",
+  "sessie": "2024-2025 januari",
+  "nr": 16,
+  "sectie": "h18-s6",
+  "vaardigheid": "sequenties",
+  "tekst": "Twee nucleotiden worden uit intron 2 verwijderd en de splicing verloopt normaal. Wat verwacht je?",
+  "opties": [
+   "N-terminale aminozuren gaan dezelfde zijn, maar meer richting C krijgen we leesraamverschuiving",
+   "Verkort eiwit",
+   "Geen verschil in aminozuursequentie",
+   "C-terminale aminozuren gaan dezelfde zijn maar naarmate we naar N gaan krijgen we leesraamverschuiving"
+  ],
+  "juist": [
+   2
+  ],
+  "uitleg": "De deletie in het intron verdwijnt bij normale splicing: het eiwit verandert niet."
+ },
+ {
+  "id": "2425jan-17",
+  "sessie": "2024-2025 januari",
+  "nr": 17,
+  "sectie": "h19-s3",
+  "vaardigheid": "sequenties",
+  "tekst": "Anticodon werd gegeven: 3’UAI 5’. Hoeveel codons en hoeveel aminozuren?",
+  "opties": [
+   "1 codon en 1 aminozuur",
+   "2 codons en 2 aminozuren",
+   "3 codons en 3 aminozuren",
+   "3 codons en 1 aminozuur"
+  ],
+  "juist": [
+   3
+  ],
+  "uitleg": "Inosine paart met U, C en A: AUU, AUC, AUA = alle drie isoleucine."
+ },
+ {
+  "id": "2425jan-18",
+  "sessie": "2024-2025 januari",
+  "nr": 18,
+  "sectie": "h24-s4",
+  "vaardigheid": "regulatie",
+  "tekst": "Mutatie waardoor mitotische Cdk’s niet meer werden afgebroken door APC:",
+  "opties": [
+   "cel gaat in mitose maar niet meer uit mitose",
+   "Mitose kan niet meer beginnen",
+   "Cel zit vast in G2-fase",
+   "Mitose gaat sneller en je komt bij G1 vroeger"
+  ],
+  "juist": [
+   0
+  ],
+  "uitleg": "Zonder afbraak van M-cycline blijft M-Cdk actief: de cel raakt in mitose maar niet eruit."
+ },
+ {
+  "id": "2425jan-19",
+  "sessie": "2024-2025 januari",
+  "nr": 19,
+  "sectie": "h25-s3",
+  "vaardigheid": "feiten",
+  "tekst": "Wat is het resultaat van meiotische (meiose I+II) deling van een cel?",
+  "opties": [
+   "4 dochtercellen en die zijn allemaal homozygoot voor een bepaalde eigenschap",
+   "4 dochtercellen en die zijn allemaal heterozygoot voor een bepaalde eigenschap",
+   "4 dochtercellen en die zijn ofwel heterozygoot ofwel homozygoot",
+   "alle antwoorden zijn fout"
+  ],
+  "juist": [
+   3
+  ],
+  "uitleg": "De vier dochtercellen zijn haploïd (één allel per gen) en dus noch homozygoot noch heterozygoot."
+ },
+ {
+  "id": "2425jan-20",
+  "sessie": "2024-2025 januari",
+  "nr": 20,
+  "sectie": "h24-s4",
+  "vaardigheid": "regulatie",
+  "tekst": "Wat klopt over Cdk's?",
+  "opties": [
+   "worden gefosforyleerd",
+   "binden aan een cycline",
+   "Worden gedefosfolyleerd",
+   "alle antwoorden zijn juist"
+  ],
+  "juist": [
+   3
+  ],
+  "uitleg": "Cdk's binden een cycline en worden geregeld door fosforylering en defosforylering."
+ },
+ {
+  "id": "2425jan-21",
+  "sessie": "2024-2025 januari",
+  "nr": 21,
+  "sectie": "h24-s3",
+  "vaardigheid": "feiten",
+  "tekst": "Wat klopt over bipolaire kinesines?",
+  "opties": [
+   "binden aan centromeer",
+   "bewegen naar de pluspool bij polaire microtubuli",
+   "binden aan astrale microtubuli",
+   "Zorgen voor depolymerisatie bij kinetochoor microtubuli"
+  ],
+  "juist": [
+   1
+  ],
+  "uitleg": "Bipolaire kinesines koppelen antiparallelle polaire microtubuli en lopen naar de pluspolen, waardoor de polen uit elkaar gaan."
+ },
+ {
+  "id": "2425jan-22",
+  "sessie": "2024-2025 januari",
+  "nr": 22,
+  "sectie": "h16-s4",
+  "vaardigheid": "feiten",
+  "tekst": "Welk ringstikstofatoom van adenine vormt een H-brug met thymine?",
+  "opties": [
+   "9",
+   "1",
+   "3",
+   "7"
+  ],
+  "juist": [
+   1
+  ],
+  "uitleg": "In een A–T-paar gebruiken adenine N1 (en de aminogroep op C6) de waterstofbruggen."
+ },
+ {
+  "id": "2425jan-23",
+  "sessie": "2024-2025 januari",
+  "nr": 23,
+  "sectie": "h16-s2",
+  "vaardigheid": "experimenten",
+  "tekst": "Wat klopt NIET bij een faag in de lysogene cyclus?",
+  "opties": [
+   "Bacteriële DNA wordt afgebroken",
+   "Faag hecht zich aan de bacteriële membraan en doet zijn DNA binnen",
+   "Bacterie blijft delen na infectie met T4-faag",
+   "Virale DNA is geïnsereerd in bacteriële genoom"
+  ],
+  "juist": [
+   0
+  ],
+  "uitleg": "In een lysogene cyclus blijft het bacteriële DNA intact en deelt de bacterie verder.",
+  "teControleren": "T4 is in werkelijkheid een strikt lytische faag; de vraag is zo gereconstrueerd."
+ },
+ {
+  "id": "2425jan-24",
+  "sessie": "2024-2025 januari",
+  "nr": 24,
+  "sectie": "h18-s4",
+  "vaardigheid": "feiten",
+  "tekst": "Wat is wel van toepassing bij eukaryote transcriptie, maar niet bij bacteriële transcriptie?",
+  "opties": [
+   "TFIIH bevat helicase en kinase activiteit",
+   "leidende streng van 5’ → 3’ en lagging streng van 3’ → 5’",
+   "vorming van pre-initiatie complex in G1",
+   "RNA polymerase beweegt in 3’-5’ richting"
+  ],
+  "juist": [
+   0
+  ],
+  "uitleg": "TFIIH met helicase- en kinaseactiviteit is typisch eukaryoot."
+ },
+ {
+  "id": "2425jan-25",
+  "sessie": "2024-2025 januari",
+  "nr": 25,
+  "sectie": "h6-s6",
+  "vaardigheid": "paden",
+  "tekst": "Bij een tekort aan flavine (vitamine B2), welk enzym gaat moeilijkheden hebben?",
+  "opties": [
+   "Pyruvaat kinase",
+   "Succinyl-CoA synthetase",
+   "succinaat dehydrogenase",
+   "alfa ketoglutaraat dehydrogenase"
+  ],
+  "juist": [
+   2
+  ],
+  "uitleg": "Succinaatdehydrogenase gebruikt FAD, dat van riboflavine (B2) komt.",
+  "teControleren": "Ook het α-ketoglutaraatcomplex bevat FAD."
+ },
+ {
+  "id": "2425jan-26",
+  "sessie": "2024-2025 januari",
+  "nr": 26,
+  "sectie": "h20-s7",
+  "vaardigheid": "regulatie",
+  "tekst": "IRP bindt aan het 5′-UTR van ferritine-mRNA. Wat is correct?",
+  "opties": [
+   "IRP is een regulerende transcriptie factor dat signaal geeft voor mRN- afbraak",
+   "IRP is een regulerende transcriptie factor dat remt mRNA-translatie",
+   "IRP is een translatie suppressor dat signaal geeft voor mRNA-afbraak",
+   "IRP is een translatie suppressor dat remt mRNA-translatie"
+  ],
+  "juist": [
+   3
+  ],
+  "uitleg": "IRP bindt het 5′-UTR en blokkeert de translatie: een translatierepressor, geen transcriptiefactor."
+ },
+ {
+  "id": "2425jan-27",
+  "sessie": "2024-2025 januari",
+  "nr": 27,
+  "sectie": "h17-s5",
+  "vaardigheid": "paden",
+  "tekst": "Volgorde op de lagging strand (1 = ligase, 2 = DNA-pol III, 3 = DNA-pol I, 4 = primase)?",
+  "opties": [
+   "3-1-2-4",
+   "4-2-3-1",
+   "4-2-1-3",
+   "1-3-4-2"
+  ],
+  "juist": [
+   1
+  ],
+  "uitleg": "Primase → DNA-polymerase III → DNA-polymerase I → ligase."
+ },
+ {
+  "id": "2425jan-28",
+  "sessie": "2024-2025 januari",
+  "nr": 28,
+  "sectie": "h25-s12",
+  "vaardigheid": "feiten",
+  "tekst": "Wat leidt NIET tot antibioticaresistentie bij de bacterie?",
+  "opties": [
+   "Apoptose",
+   "Conjugatie",
+   "Transformatie",
+   "Transductie"
+  ],
+  "juist": [
+   0
+  ],
+  "uitleg": "Conjugatie, transformatie en transductie dragen genen over; apoptose bestaat niet bij bacteriën en geeft geen resistentie."
+ },
+ {
+  "id": "2425jan-29",
+  "sessie": "2024-2025 januari",
+  "nr": 29,
+  "sectie": "h20-s4",
+  "vaardigheid": "feiten",
+  "tekst": "Welke stelling is correct over X-chromosoom inactivatie?",
+  "opties": [
+   "X-chromosoon inactivatie kan veroorzaakt worden door epigenetische modificatie",
+   "X-chromosoom inactivatie kan veroorzaakt worden door genetische mutatie",
+   "X-chromosoom werd afgebroken bij vrouwen zodat ze enkel 1 X-chromosoom hebben",
+   "X-chromosoom inactivatie komt vaker voor bij mannen dan vrouwen"
+  ],
+  "juist": [
+   0
+  ],
+  "uitleg": "X-inactivatie is een epigenetisch proces."
+ },
+ {
+  "id": "2425jan-30",
+  "sessie": "2024-2025 januari",
+  "nr": 30,
+  "sectie": "h19-s3",
+  "vaardigheid": "experimenten",
+  "tekst": "Rond een T4-gen ontstaat door insertie van 1 nucleotide een mutant zonder plaques. Wat kan het leesraam (en de plaques) herstellen?",
+  "opties": [
+   "1 nucleotide verwijderen",
+   "1 nucleotide toevoegen",
+   "3 nucleotiden verwijderen",
+   "3 nucleotide toevoegen"
+  ],
+  "juist": [
+   0
+  ],
+  "uitleg": "Een insertie van 1 nucleotide verschuift het leesraam; een deletie van 1 nucleotide in de buurt herstelt het."
+ },
+ {
+  "id": "2425jan-31",
+  "sessie": "2024-2025 januari",
+  "nr": 31,
+  "sectie": "h16-s5",
+  "vaardigheid": "feiten",
+  "tekst": "Wat gebeurt er bij DNA-denaturatie?",
+  "opties": [
+   "H-bruggen worden verbroken tussen basenparen",
+   "De strengen gaan uit elkaar door het verwijderen van de suiker-fosfaten",
+   "De zwavelbruggen verdwijnen"
+  ],
+  "juist": [
+   0
+  ],
+  "uitleg": "Bij denaturatie worden alleen de waterstofbruggen (en stapeling) verbroken; de covalente ruggengraat blijft intact."
+ },
+ {
+  "id": "2425jan-32",
+  "sessie": "2024-2025 januari",
+  "nr": 32,
+  "sectie": "h19-s6",
+  "vaardigheid": "feiten",
+  "tekst": "Afbeelding van puromycin was gegeven in vergelijking met tRNA, er stonden 2 nummers op aangegeven bij stikstof:",
+  "opties": [],
+  "juist": [],
+  "uitleg": "De figuur ontbreekt.",
+  "teControleren": "Vraag onbruikbaar.",
+  "onbruikbaar": true
+ },
+ {
+  "id": "2425jan-33",
+  "sessie": "2024-2025 januari",
+  "nr": 33,
+  "sectie": "h17-s9",
+  "vaardigheid": "feiten",
+  "tekst": "Stelling I: bij herstel van een thyminedimeer met NER ontstaat een dubbelstrengsbreuk. Stelling II: bij NER dient de streng met het dimeer als matrijs.",
+  "opties": [
+   "Enkel stelling 1 is juis",
+   "Enkel stelling 2 is juist",
+   "Beide stellingen zijn fout",
+   "Beide stellingen zijn juist"
+  ],
+  "juist": [
+   2
+  ],
+  "uitleg": "NER knipt maar één streng (geen dubbelstrengsbreuk) en gebruikt de onbeschadigde, complementaire streng als matrijs."
+ },
+ {
+  "id": "2425jan-34",
+  "sessie": "2024-2025 januari",
+  "nr": 34,
+  "sectie": "h3-s11",
+  "vaardigheid": "feiten",
+  "tekst": "Welke 2 moleculen bevatten allebei β(1->4) bindingen",
+  "opties": [
+   "chitine en cellulose",
+   "glycogeen en chitine",
+   "zetmeel en cellulose",
+   "zetmeel en glycogeen"
+  ],
+  "juist": [
+   0
+  ],
+  "uitleg": "Chitine en cellulose hebben β(1→4)-bindingen."
+ },
+ {
+  "id": "2425jan-35",
+  "sessie": "2024-2025 januari",
+  "nr": 35,
+  "sectie": "h20-s5",
+  "vaardigheid": "paden",
+  "tekst": "Welke uitspraak over de JAK-STAT-weg klopt?",
+  "opties": [
+   "JAK werd geactiveerd en bindt op ISRE in kern",
+   "gefosforyleerd STAT dimeer bindt op ISRE",
+   "interferon receptor transloceert naar kern en bindt op ISRE",
+   "interferon zelf transloceert naar kern en bindt op ISRE"
+  ],
+  "juist": [
+   1
+  ],
+  "uitleg": "Interferon → receptor → JAK fosforyleert STAT → STAT-dimeer gaat naar de kern en bindt het ISRE."
+ },
+ {
+  "id": "2425jan-36",
+  "sessie": "2024-2025 januari",
+  "nr": 36,
+  "sectie": "h16-s6",
+  "vaardigheid": "feiten",
+  "tekst": "Wat geldt voor zowel het eukaryoot als prokaryoot genoom?",
+  "opties": [
+   "vorming van loops voor compactering",
+   "DNA is circulair",
+   "DNA ligt in nucleoïde",
+   "meer dan de helft van het DNA is repetitief"
+  ],
+  "juist": [
+   0
+  ],
+  "uitleg": "Zowel bacterieel als eukaryoot DNA vormt lussen om te compacteren."
+ },
+ {
+  "id": "2425jan-37",
+  "sessie": "2024-2025 januari",
+  "nr": 37,
+  "sectie": "h3-s5",
+  "vaardigheid": "feiten",
+  "tekst": "Wat klopt NIET over zwavelbruggen?",
+  "opties": [
+   "worden gevormd tussen 2 cysteïnes door oxidatiereactie",
+   "zwavelbruggen zijn de basis voor tertiaire en quaternaire structuur",
+   "zwavelbruggen stabiliseren tertiaire en quaternaire structuur"
+  ],
+  "juist": [
+   1
+  ],
+  "uitleg": "Disulfidebruggen stabiliseren een structuur; de informatie ervoor zit in de aminozuurvolgorde."
+ },
+ {
+  "id": "2425jan-38",
+  "sessie": "2024-2025 januari",
+  "nr": 38,
+  "sectie": "h5-s5",
+  "vaardigheid": "rekenen",
+  "tekst": "Wat is fout?",
+  "opties": [
+   "cellen behouden steady state met concentraties van reagentia en producten zo ver mogelijk van het evenwicht",
+   "prevailing concentraties hebben geen effect op ∆G°’",
+   "oxidatie van druivensuiker is niet meer een endergonisch proces als je een lucifer aansteekt",
+   "het koppelen van een endergonisch proces aan ATP-hydrolyse zorgt ervoor dat ΔG minder groot wordt"
+  ],
+  "juist": [
+   2
+  ],
+  "uitleg": "Glucose-oxidatie is altijd exergonisch; de lucifer levert alleen de activeringsenergie.",
+  "teControleren": "Optie 4 is dubbelzinnig geformuleerd."
+ },
+ {
+  "id": "2425jan-39",
+  "sessie": "2024-2025 januari",
+  "nr": 39,
+  "sectie": "h5-s7",
+  "vaardigheid": "rekenen",
+  "tekst": "A ⇌ B met ΔG°′ > 0. Welke verhouding [B]/[A] maakt de reactie van A naar B toch exergonisch?",
+  "opties": [
+   "B/A > Keq",
+   "B/A= Keq",
+   "B/A < Keq",
+   "reactie kan nooit van links naar rechts opgaan"
+  ],
+  "juist": [
+   2
+  ],
+  "uitleg": "ΔG′ = ΔG°′ + RT ln([B]/[A]) wordt negatief als [B]/[A] < K′eq."
+ },
+ {
+  "id": "2425jan-40",
+  "sessie": "2024-2025 januari",
+  "nr": 40,
+  "sectie": "h20-s7",
+  "vaardigheid": "regulatie",
+  "tekst": "Wat is fout over miRNA?",
+  "opties": [
+   "miRNA bindt op promotor",
+   "wanneer mRNA partieel gebonden is aan mRNA, wordt dit gestockeerd in P-bodies",
+   "bij partiële complementariteit aan mRNA is er geen translatie"
+  ],
+  "juist": [
+   0
+  ],
+  "uitleg": "miRNA bindt op mRNA (vooral het 3′-UTR), niet op de promotor."
+ },
+ {
+  "id": "2425jan-41",
+  "sessie": "2024-2025 januari",
+  "nr": 41,
+  "sectie": "h6-s3",
+  "vaardigheid": "rekenen",
+  "tekst": "Welke bewering is fout?",
+  "opties": [
+   "als enzyme concentratie x100, dan Keq ook x100",
+   "Histidine werkt bij chymotrypsine als een base katalysator"
+  ],
+  "juist": [
+   0
+  ],
+  "uitleg": "Een enzym verandert K′eq niet; het versnelt alleen het bereiken van het evenwicht."
+ },
+ {
+  "id": "2425jan-42",
+  "sessie": "2024-2025 januari",
+  "nr": 42,
+  "sectie": "h9-s8",
+  "vaardigheid": "regulatie",
+  "tekst": "Wat is fout?",
+  "opties": [
+   "gluconeogenese en glycolyse hebben dezelfde ΔG maar een omgekeerd teken (plus/min)",
+   "fructose-2,6-bisfosfaat is een activator van PFK1 en een allosterische inhibitor van F1,6BPase",
+   "hexokinase is een hydrolase"
+  ],
+  "juist": [
+   0,
+   2
+  ],
+  "uitleg": "Glycolyse en gluconeogenese zijn beide exergonisch (niet elkaars spiegelbeeld in ΔG), en hexokinase is een transferase, geen hydrolase.",
+  "teControleren": "Twee opties zijn onjuist; beide worden goed gerekend."
+ },
+ {
+  "id": "2425jan-43",
+  "sessie": "2024-2025 januari",
+  "nr": 43,
+  "sectie": "h18-s6",
+  "vaardigheid": "feiten",
+  "tekst": "Wat behoort niet tot mRNA processing?",
+  "opties": [
+   "Zwavelbruggen",
+   "Intronische sequenties weghalen",
+   "Polyadenylering aan 3’",
+   "7-methylguanosine toevoegen"
+  ],
+  "juist": [
+   0
+  ],
+  "uitleg": "Zwavelbruggen zijn een eigenschap van eiwitten, geen mRNA-verwerking."
+ },
+ {
+  "id": "2425jan-44",
+  "sessie": "2024-2025 januari",
+  "nr": 44,
+  "sectie": "h17-s6",
+  "vaardigheid": "feiten",
+  "tekst": "Wat is JUIST i.v.m. de replicatie van eukaryoten en van bacteriën?",
+  "opties": [
+   "Er wordt een pre-replicatiecomplex gevormd",
+   "Alle DNA-polymerasen hebben een primer nodig"
+  ],
+  "juist": [
+   1
+  ],
+  "uitleg": "Alle DNA-polymerasen, bij bacteriën en eukaryoten, hebben een primer nodig.",
+  "teControleren": "Slechts twee opties gereconstrueerd."
+ },
+ {
+  "id": "2425jan-45",
+  "sessie": "2024-2025 januari",
+  "nr": 45,
+  "sectie": "h16-s2",
+  "vaardigheid": "experimenten",
+  "tekst": "Hoe kan je op een andere manier aantonen dat de R-cel in Griffiths proef getransformeerd is?",
+  "opties": [
+   "S-DNA injecteren in levende R-cellen om vervolgens de DNA-sequenties te bekijken en te vergelijken",
+   "S-DNA en R-DNA isoleren, dan mengen en resultaat bekijken",
+   "R-DNA in S-levende cellen om vervolgens de DNA-sequenties te bekijken en te vergelijken"
+  ],
+  "juist": [
+   0
+  ],
+  "uitleg": "S-DNA in levende R-cellen brengen en nadien de sequenties vergelijken toont de opname van het DNA aan.",
+  "teControleren": "Opties onzeker gereconstrueerd."
+ },
+ {
+  "id": "2425jan-46",
+  "sessie": "2024-2025 januari",
+  "nr": 46,
+  "sectie": "h25-s3",
+  "vaardigheid": "feiten",
+  "tekst": "In welke fase zit deze cel? Moedercel is diploïd en je ziet 2 chromosomen.",
+  "opties": [],
+  "juist": [],
+  "uitleg": "De figuur ontbreekt.",
+  "teControleren": "Vraag onbruikbaar.",
+  "onbruikbaar": true
+ },
+ {
+  "id": "2425jan-47",
+  "sessie": "2024-2025 januari",
+  "nr": 47,
+  "sectie": "h25-s8",
+  "vaardigheid": "rekenen",
+  "tekst": "2 parentale planten zijn beide heterozygoot voor zowel gen S als gen R. De genen liggen op andere chromosomen en S staat voor lang, s staat voor kort, R staat voor rond en r staat voor gerimpeld. Hoeveel verschillende fenotypes zijn er mogelijk bij nakomelingen?",
+  "opties": [
+   "4 fenotypes",
+   "9 fenotypes",
+   "2 fenotypes",
+   "3 fenotypes"
+  ],
+  "juist": [
+   0
+  ],
+  "uitleg": "Twee onafhankelijke genen met volledige dominantie: 4 fenotypes (9:3:3:1)."
+ },
+ {
+  "id": "2425jan-48",
+  "sessie": "2024-2025 januari",
+  "nr": 48,
+  "sectie": "h20-s8",
+  "vaardigheid": "feiten",
+  "tekst": "Poly-ubiquitinering is:",
+  "opties": [
+   "het markeren voor afbraak in het proteasoom",
+   "het markeren voor transport naar de kern"
+  ],
+  "juist": [
+   0
+  ],
+  "uitleg": "Een polyubiquitineketen merkt een eiwit voor afbraak in het proteasoom."
+ },
+ {
+  "id": "2425jan-49",
+  "sessie": "2024-2025 januari",
+  "nr": 49,
+  "sectie": "h20-s2",
+  "vaardigheid": "experimenten",
+  "tekst": "Welk genotype maakt nooit β-galactosidase, ongeacht de lactoseconcentratie?",
+  "opties": [
+   "I+ Plac+ O+ Z+ Y+",
+   "Is Plac+ O+ Z+ Y+",
+   "I+ Plac+ Oc Z+ Y+"
+  ],
+  "juist": [
+   1
+  ],
+  "uitleg": "Iˢ (superrepressor) bindt geen inductor en blijft op de operator: nooit β-galactosidase."
+ },
+ {
+  "id": "2425jan-50",
+  "sessie": "2024-2025 januari",
+  "nr": 50,
+  "sectie": "h18-s4",
+  "vaardigheid": "feiten",
+  "tekst": "Wat weet je over de gevoeligheid van RNA-polymerase I (en II) voor α-amanitine?",
+  "opties": [],
+  "juist": [],
+  "uitleg": "RNA-polymerase I (maakt pre-rRNA in de nucleolus) is ongevoelig voor α-amanitine; Pol II is er zeer gevoelig voor.",
+  "teControleren": "Slechts één antwoordoptie bekend."
+ },
+ {
+  "id": "2324aug-1",
+  "sessie": "2023-2024 augustus",
+  "nr": 1,
+  "sectie": "h24-s3",
+  "vaardigheid": "rekenen",
+  "tekst": "Hoeveel telomeren telt een chromosoom in de prometafase?",
+  "opties": [
+   "2",
+   "4",
+   "6",
+   "8"
+  ],
+  "juist": [
+   1
+  ],
+  "uitleg": "Na replicatie bestaat het chromosoom uit 2 zusterchromatiden met elk 2 telomeren: 4."
+ },
+ {
+  "id": "2324aug-2",
+  "sessie": "2023-2024 augustus",
+  "nr": 2,
+  "sectie": "h16-s2",
+  "vaardigheid": "feiten",
+  "tekst": "Wat komt NIET voor in de lytische cyclus?",
+  "opties": [
+   "Bacteriofaag injecteert zijn DNA",
+   "Bacteriofaag hecht zich vast aan de cel",
+   "Het genetisch materiaal van de bacteriofaag insereert in het genoom van de bacterie",
+   "De bacterie gaat kapot, barst"
+  ],
+  "juist": [
+   2
+  ],
+  "uitleg": "Inbouwen in het bacteriële genoom hoort bij de lysogene cyclus."
+ },
+ {
+  "id": "2324aug-3",
+  "sessie": "2023-2024 augustus",
+  "nr": 3,
+  "sectie": "h5-s5",
+  "vaardigheid": "rekenen",
+  "tekst": "Welke uitspraak klopt met betrekking tot de oxidatie van glucose tot CO2 en water?",
+  "opties": [
+   "exergonisch proces waarbij enthalpie stijgt en entropie stijgt",
+   "exergonisch proces waarbij enthalpie daalt en entropie stijgt",
+   "endergonisch proces waarbij enthalpie stijgt en entropie stijgt",
+   "endergonisch proces waarbij enthalpie daalt en entropie stijgt"
+  ],
+  "juist": [
+   1
+  ],
+  "uitleg": "Exergonisch: de enthalpie daalt (warmte) en de entropie stijgt (meer, kleinere moleculen)."
+ },
+ {
+  "id": "2324aug-4",
+  "sessie": "2023-2024 augustus",
+  "nr": 4,
+  "sectie": "h25-s4",
+  "vaardigheid": "feiten",
+  "tekst": "Figuur met chromosoom in diploteen fase en met één pijl die wees naar het chiasma en de andere naar het synaptonemaal complex.",
+  "opties": [],
+  "juist": [],
+  "uitleg": "De figuur ontbreekt.",
+  "teControleren": "Vraag onbruikbaar.",
+  "onbruikbaar": true
+ },
+ {
+  "id": "2324aug-5",
+  "sessie": "2023-2024 augustus",
+  "nr": 5,
+  "sectie": "h3-s3",
+  "vaardigheid": "feiten",
+  "tekst": "Welke molecule  bevat geen -SH groep? → GENEUTRALISEERDE VRAAG",
+  "opties": [
+   "Methionine",
+   "Cysteine",
+   "FAD",
+   "Coenzyme A"
+  ],
+  "juist": [
+   0,
+   2
+  ],
+  "uitleg": "Cysteïne en co-enzym A hebben een –SH-groep. Methionine heeft een thio-ether en FAD bevat geen zwavel.",
+  "teControleren": "Vraag werd op het examen geneutraliseerd; beide antwoorden worden goed gerekend."
+ },
+ {
+  "id": "2324aug-6",
+  "sessie": "2023-2024 augustus",
+  "nr": 6,
+  "sectie": "h25-s8",
+  "vaardigheid": "rekenen",
+  "tekst": "Ouders met een kind met muco, = recessief defect in CFTR gen, wat is de kans dat hun volgend kind ook muco heeft?",
+  "opties": [
+   "25%",
+   "50%",
+   "75%",
+   "100%"
+  ],
+  "juist": [
+   0
+  ],
+  "uitleg": "Beide ouders zijn drager (Aa × Aa): 1/4 per kind, onafhankelijk van eerdere kinderen."
+ },
+ {
+  "id": "2324aug-7",
+  "sessie": "2023-2024 augustus",
+  "nr": 7,
+  "sectie": "h19-s3",
+  "vaardigheid": "sequenties",
+  "tekst": "Met alleen CMP en AMP als bouwstenen (RNA): hoeveel verschillende aminozuren kunnen gecodeerd worden?",
+  "opties": [
+   "2",
+   "4",
+   "6",
+   "8"
+  ],
+  "juist": [
+   2
+  ],
+  "uitleg": "Codons met enkel C en A: AAA (Lys), AAC (Asn), ACA/ACC (Thr), CAA (Gln), CAC (His), CCA/CCC (Pro) = 6 aminozuren."
+ },
+ {
+  "id": "2324aug-8",
+  "sessie": "2023-2024 augustus",
+  "nr": 8,
+  "sectie": "h10-s9",
+  "vaardigheid": "regulatie",
+  "tekst": "Wat doet Dinitrofenol?",
+  "opties": [
+   "Is een competitieve inhibitor van ATPase",
+   "Zorgt dat er geen elektronen overgedragen worden op O2",
+   "Zorgt voor verhoogde warmteproductie"
+  ],
+  "juist": [
+   2
+  ],
+  "uitleg": "Dinitrofenol is een ontkoppelaar: de protonengradiënt gaat verloren als warmte."
+ },
+ {
+  "id": "2324aug-9",
+  "sessie": "2023-2024 augustus",
+  "nr": 9,
+  "sectie": "h18-s5",
+  "vaardigheid": "feiten",
+  "tekst": "Wat speelt geen rol bij de vorming van rRNA?",
+  "opties": [
+   "snoRNA",
+   "pre-rRNA splicing",
+   "RNA pol I",
+   "methylering"
+  ],
+  "juist": [
+   1
+  ],
+  "uitleg": "rRNA wordt niet gespliced; pre-rRNA wordt geknipt en chemisch gemodificeerd (snoRNA)."
+ },
+ {
+  "id": "2324aug-10",
+  "sessie": "2023-2024 augustus",
+  "nr": 10,
+  "sectie": "h10-s10",
+  "vaardigheid": "feiten",
+  "tekst": "Wat klopt over de γ-subeenheid van ATP-synthase?",
+  "opties": [
+   "Is een mobiele component van Fo",
+   "Induceert conformatieveranderingen van bèta subeenheden",
+   "Is ionenkanaal",
+   "Heeft een katalytische activiteit"
+  ],
+  "juist": [
+   1
+  ],
+  "uitleg": "De γ-subeenheid draait en dwingt conformatieveranderingen af in de β-subeenheden."
+ },
+ {
+  "id": "2324aug-11",
+  "sessie": "2023-2024 augustus",
+  "nr": 11,
+  "sectie": "h1-s2",
+  "vaardigheid": "feiten",
+  "tekst": "Rangschik van groot naar klein.",
+  "opties": [
+   "ribosoom, mitochondria, dubbellaag fosfolipiden, glucose",
+   "mitochondria, dubbellaag fosfo, ribosoom, gluc",
+   "mitochondria, ribosoom, dubbellaag fosfo, gluc",
+   "dubbellaag fosfo, ribo, mito, gluc"
+  ],
+  "juist": [
+   2
+  ],
+  "uitleg": "Mitochondrion (µm) > ribosoom (±25 nm) > fosfolipidendubbellaag (±8 nm dik) > glucose (<1 nm)."
+ },
+ {
+  "id": "2324aug-12",
+  "sessie": "2023-2024 augustus",
+  "nr": 12,
+  "sectie": "h17-s9",
+  "vaardigheid": "paden",
+  "tekst": "Wat speelt geen rol bij het herstel van depurinering?",
+  "opties": [
+   "DNA polymerase",
+   "DNA ligase",
+   "Endonuclease",
+   "DNA glycosylase"
+  ],
+  "juist": [
+   3
+  ],
+  "uitleg": "Bij depurinatie is de base al weg: er is geen glycosylase nodig, wel AP-endonuclease, polymerase en ligase."
+ },
+ {
+  "id": "2324aug-13",
+  "sessie": "2023-2024 augustus",
+  "nr": 13,
+  "sectie": "h10-s5",
+  "vaardigheid": "paden",
+  "tekst": "Welke stappen van de CAC lijken op oxidatie, hydratatie en re-oxidatie van de β-oxidatie?",
+  "opties": [
+   "succinaat→fumaraat→malaat→oxaloacetaat",
+   "succinyl CoA ⇒succinaat ⇒ fumaraat ⇒Malaat"
+  ],
+  "juist": [
+   0
+  ],
+  "uitleg": "Succinaat → fumaraat (oxidatie, FAD) → malaat (hydratatie) → oxaloacetaat (oxidatie, NAD⁺)."
+ },
+ {
+  "id": "2324aug-14",
+  "sessie": "2023-2024 augustus",
+  "nr": 14,
+  "sectie": "h10-s11",
+  "vaardigheid": "rekenen",
+  "tekst": "Maximale ATP-opbrengst uit 1 pyruvaat?",
+  "opties": [
+   "(3*3) + (1*2) = 11",
+   "(3*3) + (1*2) + 1 = 12",
+   "(4*3) + (1*2) – 1 = 13",
+   "(4*3) + (1*2) + 1= 15"
+  ],
+  "juist": [
+   3
+  ],
+  "uitleg": "(4×3) + (1×2) + 1 = 15 ATP per pyruvaat."
+ },
+ {
+  "id": "2324aug-15",
+  "sessie": "2023-2024 augustus",
+  "nr": 15,
+  "sectie": "h24-s4",
+  "vaardigheid": "regulatie",
+  "tekst": "Wat is correct over APC/C?",
+  "opties": [
+   "heeft eiwit kinase activiteit",
+   "fosforyleert cyclines",
+   "inactiveert bij overgang metafase naar anafase",
+   "E3 ubiquinase activiteit"
+  ],
+  "juist": [
+   3
+  ],
+  "uitleg": "APC/C is een E3-ubiquitineligase."
+ },
+ {
+  "id": "2324aug-16",
+  "sessie": "2023-2024 augustus",
+  "nr": 16,
+  "sectie": "h24-s3",
+  "vaardigheid": "feiten",
+  "tekst": "Wat geldt voor bipolaire motoreiwitten?",
+  "opties": [
+   "Binden aan de pluspool van polaire microtubli",
+   "Verkorten microtubuli",
+   "Gaan naar het uiteinde van astrale MT",
+   "Gaan naar het uiteinde van kinetochore MT"
+  ],
+  "juist": [
+   0
+  ],
+  "uitleg": "Bipolaire motoreiwitten werken op de overlappende polaire microtubuli en lopen naar de pluspool."
+ },
+ {
+  "id": "2324aug-17",
+  "sessie": "2023-2024 augustus",
+  "nr": 17,
+  "sectie": "h16-s8",
+  "vaardigheid": "feiten",
+  "tekst": "Wat klopt betreffende zowel importine en exportine?",
+  "opties": [
+   "herkennen nucleaire localisatiesignalen",
+   "binden met RNA",
+   "Kunnen interageren met FG nucleoporinen",
+   "binden met ran-GDP"
+  ],
+  "juist": [
+   2
+  ],
+  "uitleg": "Zowel importine als exportine gaan door de porie door tijdelijke interactie met FG-nucleoporinen."
+ },
+ {
+  "id": "2324aug-18",
+  "sessie": "2023-2024 augustus",
+  "nr": 18,
+  "sectie": "h17-s4",
+  "vaardigheid": "paden",
+  "tekst": "In welke volgorde werken helicase, DNA-polymerase, primase en ligase?",
+  "opties": [],
+  "juist": [],
+  "uitleg": "Helicase → primase → DNA-polymerase → DNA-ligase.",
+  "teControleren": "Slechts één antwoordoptie bekend."
+ },
+ {
+  "id": "2324aug-19",
+  "sessie": "2023-2024 augustus",
+  "nr": 19,
+  "sectie": "h16-s5",
+  "vaardigheid": "grafieken",
+  "tekst": "Vraag met 2 grafieken over hun smeltpunt, ze begonnen samen, B ging later omhoog dan A en kwam uiteindelijk weer samen uit:",
+  "opties": [],
+  "juist": [],
+  "uitleg": "De grafiek ontbreekt.",
+  "teControleren": "Vraag onbruikbaar.",
+  "onbruikbaar": true
+ },
+ {
+  "id": "2324aug-20",
+  "sessie": "2023-2024 augustus",
+  "nr": 20,
+  "sectie": "h17-s10",
+  "vaardigheid": "paden",
+  "tekst": "Volgorde bij homologe recombinatie als herstelmechanisme?",
+  "opties": [
+   "exonuclease, D-loop, polymerase, ligase",
+   "D-loop, exonuclease, polymerase, ligase"
+  ],
+  "juist": [
+   0
+  ],
+  "uitleg": "Resectie door exonuclease → D-loop → DNA-synthese → ligatie."
+ },
+ {
+  "id": "2324aug-21",
+  "sessie": "2023-2024 augustus",
+  "nr": 21,
+  "sectie": "h6-s9",
+  "vaardigheid": "feiten",
+  "tekst": "Een vraag over het omzettingsgetal en het effect",
+  "opties": [],
+  "juist": [],
+  "uitleg": "Vraag te onvolledig gereconstrueerd.",
+  "teControleren": "Vraag onbruikbaar.",
+  "onbruikbaar": true
+ },
+ {
+  "id": "2324aug-22",
+  "sessie": "2023-2024 augustus",
+  "nr": 22,
+  "sectie": "h10-s4",
+  "vaardigheid": "paden",
+  "tekst": "Welke stap is geen oxidatieve decarboxylering?",
+  "opties": [
+   "pyruvaatdehydrogenasecomplex",
+   "isotraat dehydrogenase",
+   "alpha ketoglutaraat dehydrogenase",
+   "pyruvaat kinase"
+  ],
+  "juist": [
+   3
+  ],
+  "uitleg": "Pyruvaatkinase draagt een fosfaat over; de drie andere zijn oxidatieve decarboxyleringen."
+ },
+ {
+  "id": "2324aug-23",
+  "sessie": "2023-2024 augustus",
+  "nr": 23,
+  "sectie": "h19-s8",
+  "vaardigheid": "sequenties",
+  "tekst": "Wat doet een nonsense-suppressor-tRNA?",
+  "opties": [],
+  "juist": [],
+  "uitleg": "Een nonsense-suppressor-tRNA bouwt op het stopcodon een aminozuur in, waardoor de eiwitsynthese gewoon doorgaat.",
+  "teControleren": "Slechts vaag gereconstrueerd."
+ },
+ {
+  "id": "2324aug-24",
+  "sessie": "2023-2024 augustus",
+  "nr": 24,
+  "sectie": "h20-s4",
+  "vaardigheid": "feiten",
+  "tekst": "Een vraag over over verschillende expressie van genen",
+  "opties": [],
+  "juist": [],
+  "uitleg": "Vraag te onvolledig gereconstrueerd.",
+  "teControleren": "Vraag onbruikbaar.",
+  "onbruikbaar": true
+ },
+ {
+  "id": "2324aug-25",
+  "sessie": "2023-2024 augustus",
+  "nr": 25,
+  "sectie": "h3-s5",
+  "vaardigheid": "feiten",
+  "tekst": "Wat klopt NIET over disulfidebruggen?",
+  "opties": [
+   "komt veel voor in keratine",
+   "iets met cysteïne",
+   "Stabiliseert voor tertiaire en quaternaire structuren.",
+   "Bevatten informatie voor tertiaire en quaternaire structuren"
+  ],
+  "juist": [
+   3
+  ],
+  "uitleg": "Disulfidebruggen stabiliseren, maar bevatten niet de informatie voor de ruimtelijke structuur."
+ },
+ {
+  "id": "2324aug-26",
+  "sessie": "2023-2024 augustus",
+  "nr": 26,
+  "sectie": "h17-s4",
+  "vaardigheid": "feiten",
+  "tekst": "Een vraag over DNA-polymerase II, in welke richting gebeurt de proofreading door DNA polymerase?",
+  "opties": [
+   "3’->5’ exonuclease: proofreading",
+   "5’-> 3’ endonuclease",
+   "3’->5’ endonuclease",
+   "5’->3’ exonuclease"
+  ],
+  "juist": [
+   0
+  ],
+  "uitleg": "Proofreading: 3′→5′-exonuclease."
+ },
+ {
+  "id": "2324aug-27",
+  "sessie": "2023-2024 augustus",
+  "nr": 27,
+  "sectie": "h18-s3",
+  "vaardigheid": "feiten",
+  "tekst": "Wat is een polycistronisch mRNA?",
+  "opties": [],
+  "juist": [],
+  "uitleg": "Een polycistronisch mRNA codeert voor meerdere eiwitten (typisch voor bacteriële operons).",
+  "teControleren": "Slechts één antwoordoptie bekend."
+ },
+ {
+  "id": "2324aug-28",
+  "sessie": "2023-2024 augustus",
+  "nr": 28,
+  "sectie": "h18-s4",
+  "vaardigheid": "feiten",
+  "tekst": "Wat geldt zowel voor transcriptie bij prokaryoten als bij eukaryoten?",
+  "opties": [
+   "Bevatten beiden een terminatiefactor",
+   "Rho-factor afhankelijk",
+   "RNA polymerase heeft geen primer nodig",
+   "Startcodon"
+  ],
+  "juist": [
+   2
+  ],
+  "uitleg": "RNA-polymerasen hebben zowel bij pro- als eukaryoten geen primer nodig.",
+  "teControleren": "Vraag onvolledig gereconstrueerd."
+ },
+ {
+  "id": "2324aug-29",
+  "sessie": "2023-2024 augustus",
+  "nr": 29,
+  "sectie": "h19-s6",
+  "vaardigheid": "feiten",
+  "tekst": "Door wat worden de peptidebindingen gekatalyseerd tijdens de translatie?",
+  "opties": [
+   "Aminoacyl trNA synthetase",
+   "Aminoacyl tRNA",
+   "rRNA",
+   "Elongatiefactor"
+  ],
+  "juist": [
+   2
+  ],
+  "uitleg": "Peptidyltransferase is een ribozym: het rRNA van de grote subeenheid katalyseert de peptidebinding."
+ },
+ {
+  "id": "2324aug-30",
+  "sessie": "2023-2024 augustus",
+  "nr": 30,
+  "sectie": "h24-s6",
+  "vaardigheid": "feiten",
+  "tekst": "Een vraag over bèta-catenine",
+  "opties": [],
+  "juist": [],
+  "uitleg": "Vraag niet gereconstrueerd.",
+  "teControleren": "Vraag onbruikbaar.",
+  "onbruikbaar": true
+ },
+ {
+  "id": "2324aug-31",
+  "sessie": "2023-2024 augustus",
+  "nr": 31,
+  "sectie": "h20-s5",
+  "vaardigheid": "regulatie",
+  "tekst": "Waarom insuline in de pancreas tot expressie komt en niet in de lever?",
+  "opties": [
+   "Doordat de pancreas algemene transcriptiefactoren tot expressie brengt",
+   "Doordat er in de lever andere regulatorische genen tot expressie gebracht worden",
+   "Omdat de pancreas insuline genen bevat, en de lever niet"
+  ],
+  "juist": [
+   1
+  ],
+  "uitleg": "Alle cellen hebben het insulinegen; de pancreas en de lever brengen andere regulerende transcriptiefactoren tot expressie."
+ },
+ {
+  "id": "2324aug-32",
+  "sessie": "2023-2024 augustus",
+  "nr": 32,
+  "sectie": "h3-s6",
+  "vaardigheid": "sequenties",
+  "tekst": "Wat is de meest waarschijnlijke structuur voor het oligopeptide …?",
+  "opties": [],
+  "juist": [],
+  "uitleg": "De sequentie ontbreekt.",
+  "teControleren": "Vraag onbruikbaar.",
+  "onbruikbaar": true
+ },
+ {
+  "id": "2324aug-33",
+  "sessie": "2023-2024 augustus",
+  "nr": 33,
+  "sectie": "h5-s7",
+  "vaardigheid": "rekenen",
+  "tekst": "A → B met ΔG°′ > 0. De reactie kan spontaan opgaan als …",
+  "opties": [
+   "B/A groter is dan Keq",
+   "B/A kleiner is dan Keq",
+   "de reactie kan niet spontaan opgaan"
+  ],
+  "juist": [
+   1
+  ],
+  "uitleg": "ΔG′ is negatief als [B]/[A] < K′eq."
+ },
+ {
+  "id": "2324aug-34",
+  "sessie": "2023-2024 augustus",
+  "nr": 34,
+  "sectie": "h16-s2",
+  "vaardigheid": "experimenten",
+  "tekst": "Een virus wordt gereconstitueerd uit RNA van A en manteleiwit van B. Welke nieuwe viruspartikels ontstaan na infectie?",
+  "opties": [
+   "viruspartikels A",
+   "virusparikels B",
+   "viruspartikels A met eiwitten van B",
+   "viruspartikels B met eiwitten A"
+  ],
+  "juist": [
+   0
+  ],
+  "uitleg": "Het RNA bepaalt de erfelijke eigenschappen: een deeltje met RNA van A en mantel van B levert nakomelingen van type A."
+ },
+ {
+  "id": "2324aug-35",
+  "sessie": "2023-2024 augustus",
+  "nr": 35,
+  "sectie": "h19-s8",
+  "vaardigheid": "feiten",
+  "tekst": "Een vraag over het effect van veel tryptofaan waarbij NMD niet plaatsvindt",
+  "opties": [],
+  "juist": [],
+  "uitleg": "Vraag te onvolledig gereconstrueerd.",
+  "teControleren": "Vraag onbruikbaar.",
+  "onbruikbaar": true
+ },
+ {
+  "id": "2324aug-36",
+  "sessie": "2023-2024 augustus",
+  "nr": 36,
+  "sectie": "h17-s5",
+  "vaardigheid": "feiten",
+  "tekst": "Stelling I: mensen hebben minder ORI's dan chromosomen. Stelling II: bacteriële thetareplicatie is bidirectioneel, met 2 replicatievorken.",
+  "opties": [
+   "Enkel stelling I is juist",
+   "Enkel stelling II is juist",
+   "Beide stellingen zijn juist",
+   "Geen van beide stellingen is juist"
+  ],
+  "juist": [
+   1
+  ],
+  "uitleg": "Mensen hebben duizenden ORI's, veel meer dan chromosomen (I fout). Bacteriële thetareplicatie is bidirectioneel met 2 vorken (II juist).",
+  "teControleren": "Antwoordopties niet gereconstrueerd; toegevoegd in de gewone stellingvorm."
+ },
+ {
+  "id": "2324aug-37",
+  "sessie": "2023-2024 augustus",
+  "nr": 37,
+  "sectie": "h24-s3",
+  "vaardigheid": "paden",
+  "tekst": "Geef de volgorde: decondensatie, alignering, knippen van cohesine, afbraak van de lamina.",
+  "opties": [],
+  "juist": [],
+  "uitleg": "Afbraak van de kernlamina → chromosomen aligneren op de evenaarsplaat → cohesine wordt geknipt → decondensatie van het DNA.",
+  "teControleren": "Slechts één antwoordoptie bekend."
+ },
+ {
+  "id": "2324aug-38",
+  "sessie": "2023-2024 augustus",
+  "nr": 38,
+  "sectie": "h16-s7",
+  "vaardigheid": "feiten",
+  "tekst": "Wat klopt over autonome retrotransposons?",
+  "opties": [
+   "Coderend voor Reverse Transcriptase",
+   "Vormen infectieuze viruspartikels"
+  ],
+  "juist": [
+   0
+  ],
+  "uitleg": "Autonome retrotransposons coderen zelf voor reverse transcriptase; ze vormen geen virusdeeltjes."
+ },
+ {
+  "id": "2324aug-39",
+  "sessie": "2023-2024 augustus",
+  "nr": 39,
+  "sectie": "h19-s8",
+  "vaardigheid": "sequenties",
+  "tekst": "4 exonen, startcodon in exon 1, stopcodon in exon 4. Twee nucleotiden verdwijnen uit exon 2; geen NMD. Gevolg voor het eiwit?",
+  "opties": [
+   "mRNA wordt afgebroken",
+   "Er worden geen AZ gevormd",
+   "De N - terminus is veranderd",
+   "De C - terminus is veranderd"
+  ],
+  "juist": [
+   3
+  ],
+  "uitleg": "Een leesraamverschuiving in exon 2 verandert alles stroomafwaarts: de C-terminale kant."
+ },
+ {
+  "id": "2324aug-40",
+  "sessie": "2023-2024 augustus",
+  "nr": 40,
+  "sectie": "h17-s11",
+  "vaardigheid": "sequenties",
+  "tekst": "Een mRNA ondergaat RNA-editing met behulp van een guide-RNA De sequentie van het mRNA ervoor is … en erna is … Wat is de sequentie van de coderende streng van het guide RNA?",
+  "opties": [],
+  "juist": [],
+  "uitleg": "De sequenties ontbreken.",
+  "teControleren": "Vraag onbruikbaar.",
+  "onbruikbaar": true
+ },
+ {
+  "id": "2324aug-41",
+  "sessie": "2023-2024 augustus",
+  "nr": 41,
+  "sectie": "h24-s7",
+  "vaardigheid": "regulatie",
+  "tekst": "Wat stimuleert apoptose?",
+  "opties": [
+   "afbraak p53",
+   "inhibitie procapsase 3",
+   "iets met vrijzetten cytochroom c uit mitochondrion",
+   "ligand kan niet meer binden op death receptor"
+  ],
+  "juist": [
+   2
+  ],
+  "uitleg": "Vrijzetting van cytochroom c uit het mitochondrion activeert de caspasecascade."
+ },
+ {
+  "id": "2324aug-42",
+  "sessie": "2023-2024 augustus",
+  "nr": 42,
+  "sectie": "h9-s7",
+  "vaardigheid": "regulatie",
+  "tekst": "Wat klopt NIET over gluconeogenese en glycolyse?",
+  "opties": [
+   "DeltaG0’ waarde is hetzelfde, enkel een verschillend teken (+/-)",
+   "Er worden 6 fosfoanhybridebindingen gebruikt bij gluconeogenese",
+   "De 3 meest exergonische reacties van de glycolyse zijn onomkeerbaar",
+   "Voornamelijk in lever en nieren"
+  ],
+  "juist": [
+   0
+  ],
+  "uitleg": "ΔG°′ van gluconeogenese is niet gewoon die van de glycolyse met omgekeerd teken: beide wegen zijn exergonisch."
+ },
+ {
+  "id": "2324aug-43",
+  "sessie": "2023-2024 augustus",
+  "nr": 43,
+  "sectie": "h16-s7",
+  "vaardigheid": "feiten",
+  "tekst": "Waar komt circulair DNA voor?",
+  "opties": [
+   "Komt voor in de mitochondriën",
+   "Komt niet voor in zoogdiercellen"
+  ],
+  "juist": [
+   0
+  ],
+  "uitleg": "Mitochondriaal DNA is circulair."
+ },
+ {
+  "id": "2324aug-44",
+  "sessie": "2023-2024 augustus",
+  "nr": 44,
+  "sectie": "h17-s3",
+  "vaardigheid": "experimenten",
+  "tekst": "Meselson-Stahl: bacteriën uit ¹⁵N gaan naar ¹⁴N. Wat zie je na 1 en 2 generaties?",
+  "opties": [],
+  "juist": [],
+  "uitleg": "Na 1 generatie in ¹⁴N is alle DNA hybride (¹⁵N/¹⁴N); na 2 generaties is de helft hybride en de helft licht.",
+  "teControleren": "Opties niet gereconstrueerd."
+ },
+ {
+  "id": "2324jan-1",
+  "sessie": "2023-2024 januari",
+  "nr": 1,
+  "sectie": "h3-s6",
+  "vaardigheid": "sequenties",
+  "tekst": "Peptide met veel Ala en Glu, telkens 2 polaire en 2 apolaire residuen, zonder Val, Thr, Ile, Phe of Tyr: welke structuur?",
+  "opties": [
+   "hydrofobe alfa helix",
+   "hydrofobe beta plaat",
+   "Amfipathische alfa helix",
+   "Amfipathische beta plaat"
+  ],
+  "juist": [
+   2
+  ],
+  "uitleg": "Afwisselend 2 polair/2 apolair met helixvormers (Ala, Glu) wijst op een amfipathische α-helix."
+ },
+ {
+  "id": "2324jan-2",
+  "sessie": "2023-2024 januari",
+  "nr": 2,
+  "sectie": "h9-s4",
+  "vaardigheid": "feiten",
+  "tekst": "Omzetting van dihydroxyaceton fosfaat naar glyceraldehyde 3 fosfaat gebeurt door een",
+  "opties": [
+   "isomerase",
+   "transferase",
+   "dehydrogenase"
+  ],
+  "juist": [
+   0
+  ],
+  "uitleg": "Triosefosfaatisomerase is een isomerase."
+ },
+ {
+  "id": "2324jan-3",
+  "sessie": "2023-2024 januari",
+  "nr": 3,
+  "sectie": "h25-s4",
+  "vaardigheid": "feiten",
+  "tekst": "Waardoor worden niet-zusterchromatiden in de profase I van de meiose I verbonden?",
+  "opties": [
+   "Cohesine",
+   "Synaptonemaal complex",
+   "centromeer",
+   "centrosoom"
+  ],
+  "juist": [
+   1
+  ],
+  "uitleg": "Het synaptonemaal complex verbindt de homologe (niet-zuster)chromatiden in profase I."
+ },
+ {
+  "id": "2324jan-4",
+  "sessie": "2023-2024 januari",
+  "nr": 4,
+  "sectie": "h19-s4",
+  "vaardigheid": "feiten",
+  "tekst": "Wat is correct?",
+  "opties": [
+   "er zijn evenveel aminoacyl-tRNA synthetasen als aminozuren",
+   "elk aminoacyl-tRNA kan maar 1 codon herkennen",
+   "er binden transcriptiefactoren aan de 5’cap bij prokaryoten"
+  ],
+  "juist": [
+   0
+  ],
+  "uitleg": "Er is één synthetase per aminozuur; door wobble kan een tRNA meerdere codons herkennen."
+ },
+ {
+  "id": "2324jan-5",
+  "sessie": "2023-2024 januari",
+  "nr": 5,
+  "sectie": "h3-s4",
+  "vaardigheid": "feiten",
+  "tekst": "Wat is er niet correct?",
+  "opties": [
+   "Disulfidebruggen stabiliseren de tertiaire en quaternaire structuur van eiwitten",
+   "collageen heeft post-translationele modificatie",
+   "fibroine, keratine en collageen zijn fibrillaire eiwitten",
+   "de binding tussen proline en het volgende az vertoont geen partiële dubbele binding karakter"
+  ],
+  "juist": [
+   3
+  ],
+  "uitleg": "Ook de peptidebinding voor/na proline heeft een partieel dubbelbindingskarakter.",
+  "teControleren": "Optie 4 zegt ‘met het volgende aminozuur’."
+ },
+ {
+  "id": "2324jan-6",
+  "sessie": "2023-2024 januari",
+  "nr": 6,
+  "sectie": "h10-s6",
+  "vaardigheid": "rekenen",
+  "tekst": "ATP-opbrengst van de volledige oxidatie van een verzadigd C16-vetzuur?",
+  "opties": [
+   "122 = (8x11) + (7x3) + (7x2) - 1",
+   "130 = (8x12) + (7x3) + (7x2) -1",
+   "(8x12) + …+ …  +1",
+   "135 = (8x12) + (8x3) +(8x3) - 1"
+  ],
+  "juist": [
+   1
+  ],
+  "uitleg": "(8×12) + (7×3) + (7×2) − 1 = 130; dat is ook 8,5·16 − 6."
+ },
+ {
+  "id": "2324jan-7",
+  "sessie": "2023-2024 januari",
+  "nr": 7,
+  "sectie": "h17-s11",
+  "vaardigheid": "sequenties",
+  "tekst": "mRNA voor en na bewerking is gegeven: hoe leid je de coderende streng van het guide-RNA-gen af?",
+  "opties": [],
+  "juist": [],
+  "uitleg": "De coderende DNA-streng van het guide-RNA heeft dezelfde volgorde als het gewenste (bewerkte) RNA, met T in plaats van U.",
+  "teControleren": "Sequenties niet gereconstrueerd."
+ },
+ {
+  "id": "2324jan-8",
+  "sessie": "2023-2024 januari",
+  "nr": 8,
+  "sectie": "h5-s7",
+  "vaardigheid": "rekenen",
+  "tekst": "Stelling I: als ΔG°′ > 0, dan K′eq > 1. Stelling II: als ΔG°′ > 0 kan de reactie toch spontaan gaan door de verhouding product/reagens hoog te houden.",
+  "opties": [
+   "stelling 1 juist",
+   "stelling 2 juist",
+   "beiden juist",
+   "beiden fout"
+  ],
+  "juist": [
+   3
+  ],
+  "uitleg": "ΔG°′ > 0 betekent K′eq < 1; spontaan wordt de reactie pas bij een lage product/reagensverhouding."
+ },
+ {
+  "id": "2324jan-9",
+  "sessie": "2023-2024 januari",
+  "nr": 9,
+  "sectie": "h19-s6",
+  "vaardigheid": "experimenten",
+  "tekst": "Een gif zorgt ervoor dat van een hexapeptide enkel methionine en één volgend aminozuur gekoppeld worden. Wat remt het?",
+  "opties": [
+   "translocatie stap",
+   "peptidyltransferase",
+   "GTP hydrolyse"
+  ],
+  "juist": [
+   0
+  ],
+  "uitleg": "Met één peptidebinding en dan niets meer: de translocatie is geblokkeerd."
+ },
+ {
+  "id": "2324jan-10",
+  "sessie": "2023-2024 januari",
+  "nr": 10,
+  "sectie": "h16-s2",
+  "vaardigheid": "experimenten",
+  "tekst": "Dode S-bacteriën behandeld met protease (proef 1) of DNase (proef 2), samen met levende R-bacteriën ingespoten. Wat gebeurt er met de muizen?",
+  "opties": [
+   "Sterven enkel in experiment 1",
+   "Sterven enkel in experiment 2",
+   "Leven bij beide experimenten",
+   "Sterven bij beide experimenten"
+  ],
+  "juist": [
+   0
+  ],
+  "uitleg": "Protease laat het DNA intact (transformatie, muizen sterven); DNase vernietigt het transformerende principe."
+ },
+ {
+  "id": "2324jan-11",
+  "sessie": "2023-2024 januari",
+  "nr": 11,
+  "sectie": "h9-s4",
+  "vaardigheid": "paden",
+  "tekst": "2 intermediairen van de glycolyse hebben een grotere energiewinning dan ATP, door welke enzymen worden zij gekatalyseerd",
+  "opties": [
+   "enolase en glyceraldehyde-3-fosfaatdehydrogenase",
+   "pyruvaat kinase en enolase",
+   "glycerokinase en enolase",
+   "pyruvaatkinase en glycerokinase"
+  ],
+  "juist": [
+   0
+  ],
+  "uitleg": "Enolase vormt PEP, glyceraldehyde-3-fosfaatdehydrogenase vormt 1,3-bisfosfoglyceraat."
+ },
+ {
+  "id": "2324jan-12",
+  "sessie": "2023-2024 januari",
+  "nr": 12,
+  "sectie": "h9-s5",
+  "vaardigheid": "paden",
+  "tekst": "pyruvaat kan worden omgezet tot lactaat in de spieren. Wat wordt er gereduceerd en waarvan zijn de elektronen afkomstig",
+  "opties": [
+   "Pyruvaat wordt gereduceerd en de elektronen zijn afkomstig van glyceraldehyde-3-fosfaat",
+   "Pyruvaat wordt geoxideerd en de elektronen komen van",
+   "Pyruvaat wordt gereduceerd en de elektronen komen van 1, 3 bifosfoglyceraat",
+   "Pyruvaat wordt gereduceerd en de elektronen komen van"
+  ],
+  "juist": [
+   0
+  ],
+  "uitleg": "Pyruvaat wordt gereduceerd; elektronen van glyceraldehyde-3-fosfaat via NADH."
+ },
+ {
+  "id": "2324jan-13",
+  "sessie": "2023-2024 januari",
+  "nr": 13,
+  "sectie": "h10-s10",
+  "vaardigheid": "feiten",
+  "tekst": "Welk aminozuur in de c-subeenheden van F₀ is cruciaal voor de rotatie?",
+  "opties": [
+   "Asp",
+   "Ser",
+   "Asn",
+   "Arg"
+  ],
+  "juist": [
+   0
+  ],
+  "uitleg": "Een geconserveerd aspartaat in elke c-subeenheid bindt en lost het proton, wat de ring laat draaien."
+ },
+ {
+  "id": "2324jan-14",
+  "sessie": "2023-2024 januari",
+  "nr": 14,
+  "sectie": "h19-s8",
+  "vaardigheid": "sequenties",
+  "tekst": "Deletie van 3 nucleotiden (met suppressor-tRNA, geen NMD). Mogelijkheden: (1) niets verandert, (2) 1 aminozuur minder, (3) 1 aminozuur minder en 1 veranderd. Welke kunnen?",
+  "opties": [
+   "enkel optie 2",
+   "optie 2 en 3",
+   "optie 1,2 en 3",
+   "optie 1 en 2"
+  ],
+  "juist": [
+   1
+  ],
+  "uitleg": "3 nucleotiden minder geeft één aminozuur minder, eventueel met een veranderd aminozuur op de knip als de deletie niet op een codongrens valt."
+ },
+ {
+  "id": "2324jan-15",
+  "sessie": "2023-2024 januari",
+  "nr": 15,
+  "sectie": "h25-s6",
+  "vaardigheid": "rekenen",
+  "tekst": "Een man heeft mannelijke en vrouwelijke kenmerken en 1 Barr lichaampje. Wat zijn de geslachtschromosomen?",
+  "opties": [
+   "XY",
+   "XXY",
+   "Y",
+   "XYY"
+  ],
+  "juist": [
+   1
+  ],
+  "uitleg": "Eén Barr-lichaampje betekent twee X-chromosomen; met mannelijke kenmerken is er ook een Y: XXY."
+ },
+ {
+  "id": "2324jan-16",
+  "sessie": "2023-2024 januari",
+  "nr": 16,
+  "sectie": "h9-s8",
+  "vaardigheid": "regulatie",
+  "tekst": "ATP is zowel een substraat als een inhibitor van PFK. Hoe kan dit?",
+  "opties": [
+   "ATP is competitieve inhibitor",
+   "ATP is zuiver niet competitieve inhibitor",
+   "De Km waarde voor de binding van ATP aan de allosterische site is laag en de Km van de binding van ATP aan de actieve site is hoog",
+   "De Km waarde voor de binding van ATP aan de allosterische site is hoog en de Km voor de binding van ATP aan de actieve site is laag"
+  ],
+  "juist": [
+   3
+  ],
+  "uitleg": "De actieve site heeft een hoge affiniteit (lage Km) voor ATP, de allosterische site een lage affiniteit: pas bij veel ATP wordt PFK-1 geremd."
+ },
+ {
+  "id": "2324jan-17",
+  "sessie": "2023-2024 januari",
+  "nr": 17,
+  "sectie": "h24-s2",
+  "vaardigheid": "feiten",
+  "tekst": "Een diploïde cel in G1 heeft … × n chromosomen.",
+  "opties": [
+   "1",
+   "2",
+   "4",
+   "8"
+  ],
+  "juist": [
+   1
+  ],
+  "uitleg": "In G1 heeft een diploïde cel 2n chromosomen.",
+  "teControleren": "De vraag is onvolledig gereconstrueerd."
+ },
+ {
+  "id": "2324jan-18",
+  "sessie": "2023-2024 januari",
+  "nr": 18,
+  "sectie": "h9-s7",
+  "vaardigheid": "paden",
+  "tekst": "Tot welke enzymklassen horen de 4 enzymen die uniek zijn voor de gluconeogenese?",
+  "opties": [
+   "2 ligasen, 2 hydrolyse",
+   "1 ligase, 1 lyase, 2 hydrolasen",
+   "2 transferasen, 2 hydrolasen",
+   "1 ligase 1 lyase 2 transferases"
+  ],
+  "juist": [
+   1
+  ],
+  "uitleg": "Pyruvaatcarboxylase (ligase), PEP-carboxykinase (lyase), fructose-1,6-bisfosfatase en glucose-6-fosfatase (hydrolasen)."
+ },
+ {
+  "id": "2324jan-19",
+  "sessie": "2023-2024 januari",
+  "nr": 19,
+  "sectie": "h16-s6",
+  "vaardigheid": "feiten",
+  "tekst": "Rangschik de verpakkingsvormen van DNA van minst naar meest compact.",
+  "opties": [],
+  "juist": [],
+  "uitleg": "Van minst naar meest compact: nucleosomen (11 nm) → 30 nm-vezel → euchromatine → heterochromatine (→ mitotisch chromosoom).",
+  "teControleren": "Slechts één antwoordoptie bekend."
+ },
+ {
+  "id": "2324jan-20",
+  "sessie": "2023-2024 januari",
+  "nr": 20,
+  "sectie": "h25-s10",
+  "vaardigheid": "rekenen",
+  "tekst": "Resolutie van de Holliday-juncties met één verticale en één horizontale knip; de chromosomen droegen Ab en aB. Welke combinaties ontstaan door deze recombinatie?",
+  "opties": [
+   "AB en ab",
+   "Ab, aB",
+   "Ab, aB, AB, ab"
+  ],
+  "juist": [
+   0
+  ],
+  "uitleg": "Knippen in verschillende richting aan de twee Holliday-juncties geeft crossing-over: recombinante combinaties AB en ab.",
+  "teControleren": "Vraagstelling onzeker (de niet-betrokken chromatiden blijven parentaal)."
+ },
+ {
+  "id": "2324jan-21",
+  "sessie": "2023-2024 januari",
+  "nr": 21,
+  "sectie": "h17-s10",
+  "vaardigheid": "feiten",
+  "tekst": "Welk herstelmechanisme is niet foutenvrij?",
+  "opties": [
+   "BER",
+   "NER",
+   "NH, vvEJ",
+   "Homologe recombinatie"
+  ],
+  "juist": [
+   2
+  ],
+  "uitleg": "Niet-homologe eindverbinding (NHEJ) plakt uiteinden aan elkaar, vaak met verlies van nucleotiden."
+ },
+ {
+  "id": "2324jan-22",
+  "sessie": "2023-2024 januari",
+  "nr": 22,
+  "sectie": "h20-s2",
+  "vaardigheid": "experimenten",
+  "tekst": "De trp-repressor kan niet meer aan DNA binden. Wat gebeurt er bij veel tryptofaan?",
+  "opties": [
+   "Enkel leadersequentie wordt afgeschreven",
+   "gn transcriptie",
+   "Volledige Trp gen (?) afgeschreven",
+   "leader seq wordt niet afgeschreven, genen voor Trp synthese wel"
+  ],
+  "juist": [
+   0
+  ],
+  "uitleg": "Zonder repressor start de transcriptie, maar bij veel Trp stopt attenuatie ze na de leadersequentie."
+ },
+ {
+  "id": "2324jan-23",
+  "sessie": "2023-2024 januari",
+  "nr": 23,
+  "sectie": "h24-s2",
+  "vaardigheid": "grafieken",
+  "tekst": "Histogram van DNA-fluorescentie per cel: wat kan je eruit afleiden?",
+  "opties": [
+   "aantal cellen in meiose",
+   "aantal cellen in S-fase",
+   "methylatie op DNA",
+   "Acetylering op DNA"
+  ],
+  "juist": [
+   1
+  ],
+  "uitleg": "Cellen met een DNA-hoeveelheid tussen die van G1 en G2 zitten in de S-fase.",
+  "teControleren": "De grafiek ontbreekt."
+ },
+ {
+  "id": "2324jan-24",
+  "sessie": "2023-2024 januari",
+  "nr": 24,
+  "sectie": "h6-s9",
+  "vaardigheid": "grafieken",
+  "tekst": "Lineweaver-Burk: drie rechten met hetzelfde snijpunt met de x-as en verschillende snijpunten met de y-as. Wat kan het NIET zijn?",
+  "opties": [
+   "competitieve inhibitor",
+   "niet-competitieve inhibitor",
+   "verschillende concentraties enzym",
+   "irreversibele inhibitor"
+  ],
+  "juist": [
+   0
+  ],
+  "uitleg": "Eenzelfde x-snijpunt betekent gelijke Km; een competitieve remmer verandert juist de schijnbare Km."
+ },
+ {
+  "id": "2324jan-25",
+  "sessie": "2023-2024 januari",
+  "nr": 25,
+  "sectie": "h18-s6",
+  "vaardigheid": "feiten",
+  "tekst": "Wat is niet correct voor pre-mRNA processing",
+  "opties": [
+   "poly A staart toevoegen",
+   "5' cap toevoegen",
+   "exons verwijderen",
+   "introns verwijderen"
+  ],
+  "juist": [
+   2
+  ],
+  "uitleg": "Exonen blijven in het mRNA; de intronen worden verwijderd."
+ },
+ {
+  "id": "2324jan-26",
+  "sessie": "2023-2024 januari",
+  "nr": 26,
+  "sectie": "h10-s8",
+  "vaardigheid": "paden",
+  "tekst": "Wat doet cyanide?",
+  "opties": [
+   "verhindering elektronenafgifte aan O2",
+   "activatie cytochroom c",
+   "is een ontkoppelaar en gaat dus de protonengradiënt teniet doen"
+  ],
+  "juist": [
+   0
+  ],
+  "uitleg": "Cyanide blokkeert de elektronenoverdracht op O₂ (complex IV)."
+ },
+ {
+  "id": "2324jan-27",
+  "sessie": "2023-2024 januari",
+  "nr": 27,
+  "sectie": "h17-s4",
+  "vaardigheid": "feiten",
+  "tekst": "wat heeft geen functie in DNA replicatie",
+  "opties": [
+   "DNA ligase",
+   "DNA afhankelijke DNA polymerase",
+   "RNA afhankelijke RNA polymerase",
+   "DNA afhankelijke RNA polymerase"
+  ],
+  "juist": [
+   2
+  ],
+  "uitleg": "Replicatie gebruikt geen RNA-afhankelijk RNA-polymerase; primase is een DNA-afhankelijk RNA-polymerase."
+ },
+ {
+  "id": "2324jan-28",
+  "sessie": "2023-2024 januari",
+  "nr": 28,
+  "sectie": "h20-s7",
+  "vaardigheid": "regulatie",
+  "tekst": "Welk molecule kan de translatie van mRNA remmen",
+  "opties": [
+   "snoRNA",
+   "miRNA",
+   "snRNA",
+   "XistRNA"
+  ],
+  "juist": [
+   1
+  ],
+  "uitleg": "miRNA remt de translatie (en bevordert afbraak) van mRNA's."
+ },
+ {
+  "id": "2324jan-29",
+  "sessie": "2023-2024 januari",
+  "nr": 29,
+  "sectie": "h16-s7",
+  "vaardigheid": "feiten",
+  "tekst": "Wat is er JUIST mbt replicatieve retrotransposons",
+  "opties": [
+   "zo komen voornamelijk voor in bacterien",
+   "ze zijn autonoom",
+   "ze hebben altijd een RNA intermediair",
+   "vormen infectueuze viruspartikels"
+  ],
+  "juist": [
+   2
+  ],
+  "uitleg": "Retrotransposons verplaatsen zich altijd via een RNA-intermediair."
+ },
+ {
+  "id": "2324jan-30",
+  "sessie": "2023-2024 januari",
+  "nr": 30,
+  "sectie": "h16-s7",
+  "vaardigheid": "feiten",
+  "tekst": "In welke structuur komt het tandem-repeat DNA voor?",
+  "opties": [
+   "telomeren",
+   "plasmiden",
+   "retrotransposons",
+   "DNA transposons"
+  ],
+  "juist": [
+   0
+  ],
+  "uitleg": "Telomeren bestaan uit tandemherhalingen (TTAGGG)."
+ },
+ {
+  "id": "2324jan-31",
+  "sessie": "2023-2024 januari",
+  "nr": 31,
+  "sectie": "h3-s11",
+  "vaardigheid": "feiten",
+  "tekst": "welke polysachariden bevatten beta(1-4) glycoside bindingen",
+  "opties": [
+   "chitine en cellulose",
+   "zetmeel en glycogeen",
+   "zetmeel en cellulose",
+   "chitine en glycogeen"
+  ],
+  "juist": [
+   0
+  ],
+  "uitleg": "Chitine en cellulose: β(1→4)."
+ },
+ {
+  "id": "2324jan-32",
+  "sessie": "2023-2024 januari",
+  "nr": 32,
+  "sectie": "h24-s4",
+  "vaardigheid": "feiten",
+  "tekst": "waaraan bindt cycline",
+  "opties": [
+   "eiwitfosfatatse",
+   "eiwitkinasen",
+   "nucleosoom",
+   "histonen"
+  ],
+  "juist": [
+   1
+  ],
+  "uitleg": "Cycline bindt een eiwitkinase (cycline-afhankelijk kinase)."
+ },
+ {
+  "id": "2324jan-33",
+  "sessie": "2023-2024 januari",
+  "nr": 33,
+  "sectie": "h20-s5",
+  "vaardigheid": "feiten",
+  "tekst": "wat is er fout mbt de steroidhormoonreceptor?",
+  "opties": [
+   "bevindt zich in het membraan",
+   "bindt steroidhormonen",
+   "bindt DNA na dimerisatie",
+   "is een regulerende transcriptiefactor"
+  ],
+  "juist": [
+   0
+  ],
+  "uitleg": "Steroïdhormoonreceptoren liggen intracellulair, niet in het membraan."
+ },
+ {
+  "id": "2324jan-34",
+  "sessie": "2023-2024 januari",
+  "nr": 34,
+  "sectie": "h20-s5",
+  "vaardigheid": "regulatie",
+  "tekst": "Na een virusinfectie wordt gen A wel in witte bloedcellen maar niet in huidcellen tot expressie gebracht. Meest waarschijnlijke verklaring?",
+  "opties": [
+   "Gen A bevindt zich niet in het genoom van de huidcellen",
+   "gen A heeft alleen een kernpromotor",
+   "eiwit A is een steroidhormoon",
+   "gen A heeft een ISRE"
+  ],
+  "juist": [
+   3
+  ],
+  "uitleg": "Een ISRE maakt het gen gevoelig voor interferonsignalering, die bij virale infectie in bepaalde cellen aanstaat.",
+  "teControleren": "Context van de vraag is onvolledig gereconstrueerd."
+ },
+ {
+  "id": "2324jan-35",
+  "sessie": "2023-2024 januari",
+  "nr": 35,
+  "sectie": "h10-s5",
+  "vaardigheid": "paden",
+  "tekst": "Welke stappen van de CAC volgen het patroon oxidatie – hydratatie – oxidatie?",
+  "opties": [
+   "succinaat - fumaraat - malaat - oxaloacetaat",
+   "succinyl CoA - … -  … - …",
+   "succinyl CoA - succinaat - fumaraat - malaat",
+   "… - …. - oxaloacetaat"
+  ],
+  "juist": [
+   0
+  ],
+  "uitleg": "Succinaat → fumaraat (oxidatie) → malaat (hydratatie) → oxaloacetaat (oxidatie)."
+ },
+ {
+  "id": "2324jan-36",
+  "sessie": "2023-2024 januari",
+  "nr": 36,
+  "sectie": "h16-s8",
+  "vaardigheid": "feiten",
+  "tekst": "Actief transport van een eiwit naar de kern: wat klopt?",
+  "opties": [
+   "Importine bindt tijdelijk FG-nucleoporinen",
+   "Ran GDP",
+   "Het eiwit bindt het nucleair localisatie signaal van importine",
+   "Er wordt tijdelijk een complex gevormd van importine, cargo en Ran GDP"
+  ],
+  "juist": [
+   0
+  ],
+  "uitleg": "Importine gaat door de porie door tijdelijk aan FG-nucleoporinen te binden; Ran-GTP (niet GDP) maakt de lading los."
+ },
+ {
+  "id": "2324jan-37",
+  "sessie": "2023-2024 januari",
+  "nr": 37,
+  "sectie": "h17-s5",
+  "vaardigheid": "feiten",
+  "tekst": "Welke activiteit van bacterieel DNA-polymerase I verwijdert de RNA-primers?",
+  "opties": [
+   "3’ - 5’ exonuclease",
+   "5’ - 3’ exonuclease",
+   "3’ - 5’ endonuclease",
+   "5’ - 3’ endonuclease"
+  ],
+  "juist": [
+   1
+  ],
+  "uitleg": "DNA-polymerase I verwijdert de primers met zijn 5′→3′-exonucleaseactiviteit."
+ },
+ {
+  "id": "2324jan-38",
+  "sessie": "2023-2024 januari",
+  "nr": 38,
+  "sectie": "h20-s4",
+  "vaardigheid": "experimenten",
+  "tekst": "Je gaat reproductief klonen. je pakt de kern van",
+  "opties": [
+   "een eicel en zet die in een kernloze eicel",
+   "een eicel en zet die in een eicel met kern",
+   "een somatische cel en zet die in een kernloze eicel",
+   "een somatische cel en zet die in een eicel met kern"
+  ],
+  "juist": [
+   2
+  ],
+  "uitleg": "De kern van een somatische cel komt in een ontkernde eicel."
+ },
+ {
+  "id": "2324jan-39",
+  "sessie": "2023-2024 januari",
+  "nr": 39,
+  "sectie": "h18-s3",
+  "vaardigheid": "feiten",
+  "tekst": "Wat is typisch voor polycistronisch mRNA dat niet aanwezig is in monocistronisch mRNA",
+  "opties": [
+   "enhancers",
+   "heeft meerdere startcodons",
+   "polyA of cap stond er ook bij"
+  ],
+  "juist": [
+   1
+  ],
+  "uitleg": "Een polycistronisch mRNA heeft meerdere startcodons (en stopcodons)."
+ },
+ {
+  "id": "2324jan-40",
+  "sessie": "2023-2024 januari",
+  "nr": 40,
+  "sectie": "h18-s4",
+  "vaardigheid": "feiten",
+  "tekst": "Wat klopt er voor RNA polymerase II",
+  "opties": [
+   "bevindt zich in de nucleolus",
+   "maakt pre-rRNA aan",
+   "is alfa amanitine resistent",
+   "is een transferase"
+  ],
+  "juist": [
+   3
+  ],
+  "uitleg": "RNA-polymerasen zijn transferasen. Pol II zit in het nucleoplasma, maakt pre-mRNA en is gevoelig voor α-amanitine."
+ },
+ {
+  "id": "2324jan-41",
+  "sessie": "2023-2024 januari",
+  "nr": 41,
+  "sectie": "h25-s12",
+  "vaardigheid": "feiten",
+  "tekst": "iets over uitwisseling genetisch materiaal: bacterie gaat DNA opnemen uit omgeving",
+  "opties": [
+   "transformatie",
+   "transductie",
+   "conjugatie",
+   "transposon"
+  ],
+  "juist": [
+   0
+  ],
+  "uitleg": "Opname van DNA uit de omgeving is transformatie."
+ },
+ {
+  "id": "2324jan-42",
+  "sessie": "2023-2024 januari",
+  "nr": 42,
+  "sectie": "h6-s6",
+  "vaardigheid": "feiten",
+  "tekst": "Wat klopt over FAD en NADH?",
+  "opties": [
+   "bevatten beiden ADP",
+   "FAD coenzym van succinyl coA (weet details nietmeer)",
+   "FADH2 is afgeleid van vitamine B",
+   "FADH2 heeft een lagere energie dan NADH"
+  ],
+  "juist": [
+   0
+  ],
+  "uitleg": "Zowel FAD als NAD bevatten een ADP-gedeelte.",
+  "teControleren": "Vraag onvolledig gereconstrueerd."
+ },
+ {
+  "id": "2324jan-43",
+  "sessie": "2023-2024 januari",
+  "nr": 43,
+  "sectie": "h20-s2",
+  "vaardigheid": "experimenten",
+  "tekst": "Medium B bevat lactose én glucose, medium L alleen lactose. Wat klopt?",
+  "opties": [
+   "meer transcriptie in B dan L",
+   "meer cAMP bij B dan L",
+   "er is meer cAMP gebonden op CAP bij L dan bij B"
+  ],
+  "juist": [
+   2
+  ],
+  "uitleg": "Zonder glucose is cAMP hoog: meer cAMP-CAP en meer transcriptie van het lac-operon (medium L)."
+ },
+ {
+  "id": "2324jan-44",
+  "sessie": "2023-2024 januari",
+  "nr": 44,
+  "sectie": "h25-s5",
+  "vaardigheid": "feiten",
+  "tekst": "Wat is de samenstelling van de gameten na meiose?",
+  "opties": [
+   "100% paternaal of 100% maternaal",
+   "er is een willekeurige mix tussen paternale en maternale chromosomen",
+   "De paternale en maternale chromosomen worden verdeeld volgens: 50%-50%",
+   "De paternale en maternale chromosomen worden verdeel volgens: 75%-25%"
+  ],
+  "juist": [
+   1
+  ],
+  "uitleg": "Door onafhankelijke verdeling (en crossing-over) krijgt elke gameet een willekeurige mix van vaderlijke en moederlijke chromosomen."
+ },
+ {
+  "id": "2324jan-45",
+  "sessie": "2023-2024 januari",
+  "nr": 45,
+  "sectie": "h19-s4",
+  "vaardigheid": "sequenties",
+  "tekst": "Lysyl-tRNA met anticodon 5′-UUU-3′ muteert naar 5′-UAU-3′; verder verandert niets. Wat gebeurt er?",
+  "opties": [
+   "Leu wordt in de meeste eiwitten Ile",
+   "… wordt in de meeste eiwitten",
+   "Methionine en isoleucine wordt in de meeste gevallen vervangen door lysine"
+  ],
+  "juist": [
+   2
+  ],
+  "uitleg": "Anticodon 5′-UAU-3′ leest AUA (Ile) en via wobble AUG (Met); dat tRNA draagt nog steeds lysine."
+ },
+ {
+  "id": "2324jan-46",
+  "sessie": "2023-2024 januari",
+  "nr": 46,
+  "sectie": "h19-s8",
+  "vaardigheid": "sequenties",
+  "tekst": "Nonsensemutatie met suppressor-tRNA: wat is juist?",
+  "opties": [
+   "er wordt geen eiwit gemaakt",
+   "er is een nieuw intron in het mRNA",
+   "het mRNA wordt afgebroken",
+   "er is een vroegtijdig stop codon in het mRNA"
+  ],
+  "juist": [
+   3
+  ],
+  "uitleg": "Een nonsensemutatie geeft een vroegtijdig stopcodon in het mRNA; het suppressor-tRNA verandert niets aan het mRNA zelf."
+ },
+ {
+  "id": "2324jan-47",
+  "sessie": "2023-2024 januari",
+  "nr": 47,
+  "sectie": "h24-s3",
+  "vaardigheid": "experimenten",
+  "tekst": "Microtubuli depolymeriseren in prometafase. Wat is het gevolg?",
+  "opties": [
+   "De chromosomen gaan niet aligneren in het vlak",
+   "binnenste kinetochoor MT niet gevormd",
+   "DNA  condensering",
+   "kernmembraan wordt niet afgebroken"
+  ],
+  "juist": [
+   0
+  ],
+  "uitleg": "Zonder (kinetochoor)microtubuli kunnen de chromosomen niet op de evenaarsplaat gebracht worden."
+ },
+ {
+  "id": "2324jan-48",
+  "sessie": "2023-2024 januari",
+  "nr": 48,
+  "sectie": "h25-s2",
+  "vaardigheid": "feiten",
+  "tekst": "Een organisme met genotype AABbCC is …",
+  "opties": [
+   "diploid",
+   "triploid",
+   "tenminste 3 chromosomen",
+   "heeft 2 heterozygoten genlocussen"
+  ],
+  "juist": [
+   0
+  ],
+  "uitleg": "AABbCC toont twee allelen per gen: diploïd. Slechts één locus (B) is heterozygoot.",
+  "teControleren": "Vraag onvolledig gereconstrueerd."
+ },
+ {
+  "id": "2324jan-49",
+  "sessie": "2023-2024 januari",
+  "nr": 49,
+  "sectie": "h20-s6",
+  "vaardigheid": "feiten",
+  "tekst": "Welk proces laat uit één eukaryoot gen verschillende eiwitten ontstaan?",
+  "opties": [],
+  "juist": [],
+  "uitleg": "Alternatieve pre-mRNA-splicing laat uit één gen verschillende eiwitten ontstaan.",
+  "teControleren": "Vraag onvolledig gereconstrueerd."
+ },
+ {
+  "id": "2324jan-50",
+  "sessie": "2023-2024 januari",
+  "nr": 50,
+  "sectie": "h24-s7",
+  "vaardigheid": "regulatie",
+  "tekst": "Wat is het effect van DNA-schade?",
+  "opties": [
+   "afbraak p53",
+   "stabiliseren van p53",
+   "defosforyleren van p53",
+   "ubiquitineren van p53"
+  ],
+  "juist": [
+   1
+  ],
+  "uitleg": "DNA-schade leidt tot fosforylering en stabilisatie van p53."
+ }
+]

@@ -27,7 +27,7 @@ export default function FiguurView({ figuur, onKlik, klik, toonDoel, zonderMaske
   );
   return (
     <div className={`relative inline-block max-w-full select-none ${className ?? ""}`} onClick={handle} style={{ cursor: onKlik ? "crosshair" : undefined }}>
-      <img ref={imgRef} src={`/figs/${figuur.bestand}`} alt={figuur.titel} draggable={false} className="block max-h-[70vh] max-w-full rounded-lg bg-white"
+      <img ref={imgRef} src={`${import.meta.env.BASE_URL}${figuur.map ?? "figs"}/${figuur.bestand}`} alt={figuur.titel} draggable={false} className="block max-h-[70vh] max-w-full rounded-lg bg-white"
         onLoad={(e) => setRatio(e.currentTarget.naturalWidth / e.currentTarget.naturalHeight)} />
       {!zonderMaskers && figuur.maskers?.map((m, i) => (
         <span key={i} className="absolute bg-slate-200 dark:bg-slate-300" style={{ left: `${m.x * 100}%`, top: `${m.y * 100}%`, width: `${m.w * 100}%`, height: `${m.h * 100}%` }} />

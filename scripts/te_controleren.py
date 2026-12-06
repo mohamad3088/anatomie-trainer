@@ -15,5 +15,9 @@ for f in sorted((root / "src" / "content").glob("H*.json"), key=lambda p: (len(p
     for x in geschat:
         regels.append(f"- {x['titel']} (`{x['id']}`, {len(x['labels'])} labels) — {x['bron']}")
     regels.append("")
+import sys
+sys.path.insert(0, str(root / "scripts" / "bio"))
+from te_controleren_bio import regels as bio_regels
+regels += bio_regels(root)
 (root / "TE_CONTROLEREN.md").write_text("\n".join(regels), encoding="utf-8")
 print("TE_CONTROLEREN.md geschreven")

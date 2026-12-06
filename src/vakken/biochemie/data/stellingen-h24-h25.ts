@@ -1,0 +1,102 @@
+export default {
+  "h24-s2": [
+    "Het DNA wordt gerepliceerd tijdens de [S-fase|G1-fase|G2-fase|M-fase].",
+    "De fase met de meest variabele duur is [G1|S|G2|M].",
+    "Een cel in G1 heeft [half zoveel|evenveel|dubbel zoveel] DNA als een cel in G2.",
+    "Een cel die (tijdelijk) niet meer deelt zit in [G0|G2|M].",
+  ],
+  "h24-s3": [
+    "Het kernmembraan valt uiteen in de [prometafase|metafase|anafase] doordat de laminen [gefosforyleerd|geacetyleerd] worden.",
+    "De chromosomen liggen in het equatorvlak in de [metafase|profase|anafase].",
+    "Het enzym dat cohesine knipt is [separase|securine|condensine].",
+    "Bij [anafase A|anafase B] krimpen de kinetochoormicrotubuli.",
+    "Het min-uiteinde van de spoelmicrotubuli zit aan [het centrosoom|het kinetochoor].",
+    "Paclitaxel [stabiliseert|depolymeriseert] microtubuli en blokkeert zo de mitose.",
+    "De contractiele ring bij de cytokinese van dierlijke cellen bestaat uit [actine en myosine|tubuline en dyneïne|FtsZ en lamine].",
+    "Bacteriën delen met een ring van [FtsZ|actine en myosine|cohesine].",
+    "Blebbistatine (myosineremmer) blokkeert [de cytokinese maar niet de mitose|de mitose maar niet de cytokinese].",
+    "De histonvariant op het centromeer is [CENP-A|H1|H2AX].",
+  ],
+  "h24-s4": [
+    "MPF bestaat uit [Cdk1 en een mitotisch cycline|Cdk1 en p53|APC en securine].",
+    "De concentratie van [cyclines|Cdk's] schommelt sterk door aanmaak en afbraak tijdens de cyclus.",
+    "Het APC is een [E3-ubiquitineligase|kinase|fosfatase].",
+    "Het APC laat separase vrijkomen door [securine|cohesine|Rb] voor afbraak te merken.",
+    "Fosforylering van Rb door het G1-Cdk [laat E2F los|bindt E2F steviger].",
+    "E2F zet genen aan die nodig zijn voor de [S-fase|cytokinese].",
+  ],
+  "h24-s5": [
+    "Geminine verhindert dat DNA [twee keer in dezelfde cyclus gerepliceerd|in de G1-fase afgeschreven] wordt.",
+    "Het kinase dat openstaande replicatievorken herkent en MPF-activatie blokkeert is [ATR|Mos|JAK].",
+    "Zolang kinetochoren niet vastzitten, remt het Mad-Bub-complex [Cdc20|MDM2|E2F].",
+    "p53 wordt normaal voor afbraak gemerkt door [MDM2|p21|Puma].",
+    "p21 is een [remmer|activator] van Cdk's.",
+    "Bij te veel DNA-schade zet p53 [Puma|Bcl-2|cycline D] aan, wat tot apoptose leidt.",
+  ],
+  "h24-s6": [
+    "De volgorde van de MAPK-cascade na Ras is [Raf → MEK → MAPK|MEK → Raf → MAPK|MAPK → MEK → Raf].",
+    "AKT [inactiveert|activeert] het pro-apoptotische eiwit Bad door fosforylering.",
+    "TGF-β werkt via [Smads|Ras|STAT] en [remt|stimuleert] de celdeling.",
+  ],
+  "h24-s7": [
+    "Bij [apoptose|necrose] krimpt de cel zonder een ontstekingsreactie uit te lokken.",
+    "In de intrinsieke apoptoseroute komt [cytochroom c|Fas-ligand|TNF] uit de mitochondriën vrij.",
+    "De extrinsieke route start via een [doodsreceptor|steroidreceptor|groeifactorreceptor].",
+    "Caspases zijn [proteasen|kinasen|nucleasen].",
+    "Bcl-2 is [anti-apoptotisch|pro-apoptotisch].",
+  ],
+  "h25-s2": [
+    "Een menselijke somatische cel heeft [44 autosomen en 2 geslachtschromosomen|46 autosomen en 2 geslachtschromosomen|22 autosomen en 1 geslachtschromosoom].",
+    "Twee verschillende allelen op homologe chromosomen betekent [heterozygoot|homozygoot].",
+  ],
+  "h25-s3": [
+    "In meiose I worden [homologe chromosomen|zusterchromatiden] gescheiden.",
+    "In meiose II worden [zusterchromatiden|homologe chromosomen] gescheiden.",
+    "Tussen meiose I en meiose II is er [geen|een] S-fase.",
+    "Een cel in metafase I bevat [4C|2C|1C] DNA.",
+    "Een cel na meiose I is [1n/2C|2n/2C|1n/1C].",
+  ],
+  "h25-s4": [
+    "Crossing-over gebeurt in het [pachyteen|leptoteen|diakinese] van profase I.",
+    "Synapsis start in het [zygoteen|diploteen|leptoteen].",
+    "De chiasmata worden zichtbaar als de homologen uiteenwijken in het [diploteen|zygoteen].",
+    "Een bivalent bevat [2 chromosomen en 4 chromatiden|1 chromosoom en 2 chromatiden|4 chromosomen en 8 chromatiden].",
+  ],
+  "h25-s5": [
+    "Shugoshin beschermt het cohesine [rond het centromeer|langs de chromosoomarmen] in anafase I.",
+    "In metafase I richten de kinetochoren van twee zusterchromatiden zich naar [dezelfde pool|tegenovergestelde polen].",
+  ],
+  "h25-s6": [
+    "Klinefelter heeft het karyotype [XXY|X0|XYY].",
+    "Turner heeft het karyotype [X0|XXY|XXX].",
+    "Een volledige extra set chromosomen heet [polyploïdie|aneuploïdie].",
+  ],
+  "h25-s7": [
+    "Bij de geboorte zijn de oöcyten gestopt in [profase I|metafase II|anafase I].",
+    "Bij de ovulatie is de oöcyt gestopt in [metafase II|profase I|telofase II].",
+    "Meiose II van de oöcyt wordt voltooid [bij de bevruchting|bij de ovulatie|in de puberteit].",
+    "Spermatogenese levert per spermatocyt [4|1|2] spermatiden; oögenese levert [1|4|2] functionele eicel.",
+    "De metafase-II-stop wordt vastgehouden doordat CSF (Emi2) [het APC remt|MPF afbreekt|separase activeert].",
+  ],
+  "h25-s8": [
+    "Een kruising Aa × Aa geeft een fenotypische verhouding van [3 : 1|1 : 1|9 : 3 : 3 : 1].",
+    "Een dihybride kruising AaBb × AaBb geeft [9|4|16] verschillende genotypes.",
+    "De onafhankelijkheidswet komt overeen met de willekeurige oriëntatie van de bivalenten in [metafase I|metafase II|anafase II].",
+  ],
+  "h25-s9": [
+    "Hoe verder twee genen op een chromosoom uit elkaar liggen, hoe [groter|kleiner] de recombinatiefrequentie.",
+    "Genen op hetzelfde chromosoom vormen een [koppelingsgroep|bivalent].",
+  ],
+  "h25-s10": [
+    "[Spo11|Rad51|Separase] maakt de dubbelstrengsbreuken die meiotische recombinatie starten.",
+    "[Rad51|Spo11|DNA-ligase] verzorgt de strand invasion bij eukaryoten.",
+    "Bij de resectie ontstaan [3′-|5′-]enkelstrengstaarten.",
+  ],
+  "h25-s11": [
+    "Het aantal chromosoomcombinaties per ouder door onafhankelijke oriëntatie is [2²³|23²|2⁴⁶].",
+  ],
+  "h25-s12": [
+    "Het F-plasmide wordt overgedragen vanaf [oriT|oriV|oriC] via rolling-circle-replicatie.",
+    "Een stam met een in het chromosoom geïntegreerd F-plasmide heet [Hfr|F⁻|R⁺].",
+  ],
+} satisfies Record<string, string[]>;

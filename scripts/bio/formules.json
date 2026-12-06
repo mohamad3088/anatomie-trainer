@@ -1,0 +1,9 @@
+{
+  "7-0": "pH = pKₐ + log ([A⁻] / [HA])",
+  "27-0": "ΔG = ΔH − TΔS",
+  "29-0": ["ΔG′ = ΔG°′ + RT ln ([B]pr / [A]pr)", "met  ΔG°′ = −RT ln K′eq"],
+  "35-0": "v₀ = (Vmax [S]) / (Km + [S])",
+  "42-0": "glucose + 2 NAD⁺ + 2 ADP + 2 Pᵢ → 2 pyruvaat + 2 NADH + 2 H⁺ + 2 ATP     ΔG°′ = −20 kcal/mol",
+  "50-0": "pyruvaat + NAD⁺ + CoA-SH → acetyl-CoA + CO₂ + NADH",
+  "53-0": "ΔG°′ = −nF ΔE₀′"
+}

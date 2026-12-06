@@ -219,3 +219,124 @@ Controleer ze in de labeleditor (`/editor`, vink ‘Posities nagekeken’ aan).
 
 Controleer ze in de labeleditor (`/editor`, vink ‘Posities nagekeken’ aan).
 
+
+# Biochemie
+
+## Algemeen
+
+- Geen officiële antwoordsleutel: alle antwoorden zijn uitgewerkt met de samenvatting.
+- ATP bij vetzuurafbraak: de formule uit de werkzitting (8,5n − 6) telt de activering anders dan de ‘twee fosfoanhydridebindingen’ uit de tekst. Kijk na welke telling op het examen verwacht wordt.
+- De standaard examendatum (18 januari 2027) en de duur van 120 minuten zijn gokken. Pas ze aan in de app.
+- De namen van de tussenproducten van de β-oxidatie op de padkaart zijn beschrijvend.
+- De stellingen en oorzaak-gevolgketens zijn door Claude uit de samenvatting afgeleid, niet door een docent nagekeken.
+
+## Examenvragen met twijfel (81)
+
+- `2526aug-2` afbeelding van Tenofovir (?) : op welk molecule lijkt dit het meest — *De afbeelding ontbreekt in de reconstructie.*
+- `2526aug-5` Wat is er bijzonder aan acetyl-CoA en waarom? — *Slechts één antwoordoptie bekend.*
+- `2526aug-10` Wat klopt over cytochroom c en apoptose? — *Opties zijn vaag geformuleerd in de reconstructie.*
+- `2526aug-11` Beschrijf de weg van een eiwit met een NLS via importine. — *De context van de vraag (welk eiwit/welke mutatie) ontbreekt.*
+- `2526aug-12` Welke stap van de citroenzuurcyclus is van links naar rechts duidelijk niet exergonisch, en waarom loopt hij toch? — *Slechts één antwoordoptie bekend.*
+- `2526aug-16` Welke enzymen vormen verbindingen met een hoger fosfaatoverdrachtspotentiaal dan ATP? — *De exacte vraagstelling is onzeker (bij ‘substraatniveaufosforylering’ zou fosfoglyceraatkinase passen).*
+- `2526aug-19` Wat is fout over retrovirussen? — *Optie 1 is op zich ook onjuist; de opties zijn mogelijk niet exact gereconstrueerd.*
+- `2526aug-20` Waarin verschilt reproductief klonen van therapeutisch klonen? — *Opties onvolledig gereconstrueerd.*
+- `2526aug-22` Waartoe dient CRISPR/Cas van nature? — *Slechts één antwoordoptie bekend.*
+- `2526aug-24` Wat is de functie van de C-terminale staart van RNA-polymerase II? — *De reconstructie spreekt van Pol I; de CTD hoort bij Pol II.*
+- `2526aug-26` Wat klopt over de γ-subeenheid van ATP-synthase? — *Optie 3 (contact met β) is ook verdedigbaar.*
+- `2526aug-29` ΔG°′ van een reactie is positief. Wat klopt? — *In sommige reeksen was de vraag ‘wat klopt niet?’; optie 4 ontbreekt.*
+- `2526aug-33` Lactaat → glucose → lactaat (Cori-cyclus): wat is netto nodig of gevormd? — *Gevraagd is het netto verbruik van de volledige cyclus.*
+- `2526aug-34` Wat betekent semiconservatieve replicatie? — *Slechts één antwoordoptie bekend.*
+- `2526aug-35` Nonsensemutatie, er is een nonsense-suppressor-tRNA en NMD treedt niet op. Wat gebeurt er? — *Optie 1 is vreemd geformuleerd (‘even lang’).*
+- `2526aug-37` Wat herstelt nucleotide-excisieherstel (NER) en hoe? — *Slechts één antwoordoptie bekend.*
+- `2526aug-39` Hoe werkt tetracycline? — *Slechts één antwoordoptie bekend.*
+- `2526aug-40` Wat kan verhinderen dat een activator (op een enhancer) werkt? — *Op het examen bestonden twee versies (activator/silencer).*
+- `2526aug-44` Wat klopt over DNA-methylering bij eeneiige tweelingen? — *Slechts één antwoordoptie bekend.*
+- `2526aug-46` Wat klopt over het geconserveerde 3′-uiteinde (CCA) van tRNA? — *De reconstructie schrijft ‘ACC’; bedoeld is het 3′-CCA-uiteinde.*
+- `2526aug-47` Volgorde van translatie: 1 peptidebinding, 2 translocatie, 3 aminoacyl-tRNA bindt op de A-site, 4 vorming 43S-pre-initiatiecomplex, 5 methio — *Opties deels onbekend.*
+- `2526aug-48` Wat is de functie van helicase? — *Slechts één antwoordoptie bekend.*
+- `2526aug-49` Wat is fout? — *Slechts twee opties gereconstrueerd.*
+- `2526aug-51` K′eq > 1: wat weet je over ΔG°′ en spontaniteit? — *Slechts één antwoordoptie bekend.*
+- `2526jan1-13` Wat inhibeert de activiteit van p53? — *AKT activeren remt p53 indirect ook.*
+- `2526jan1-14` Wat is correct over FG-nucleoporinen? — *Opties vaag.*
+- `2526jan1-15` Hoe werkt puromycine? — *De figuur met de nummering ontbreekt.*
+- `2526jan1-20` Wat klopt over N7 van een purinebase in dubbelstrengig DNA? — *De figuur en nummering ontbreken.*
+- `2526jan1-25` Wat doet een ontkoppelaar? — *De reconstructie spreekt van ‘elektronengradiënt’.*
+- `2526jan1-29` PFK-1-grafiek bij hoge en lage [ATP]: wat is correct? — *De grafiek ontbreekt in de reconstructie.*
+- `2526jan1-33` Wat klopt over het katalytisch mechanisme van chymotrypsine? — *Residunummers in de reconstructie zijn onzeker.*
+- `2526jan1-36` wat is juist over EJC — *Optie slordig geformuleerd.*
+- `2526jan1-41` Na metafase gebeurt de anafase. Bij anafase A gaan de chromosomen uit elkaar getrokken worden. Wat zorgt hiervoor? — *Opties zijn niet exact gereconstrueerd.*
+- `2526jan1-49` In welk geval levert het hydrofoob effect een negatievere ΔG op? — *Vraag vaag geformuleerd.*
+- `2526jan1-50` Wat is NIET correct — *Optie 2 is op zich ook onjuist (aspirine remt de prostaglandinesynthese).*
+- `2526jan2-5` Welk enzym is geen oxidoreductase? — *Fumarase (optie 2) is evenmin een oxidoreductase; opties mogelijk onvolledig.*
+- `2526jan2-7` Wat klopt over piRNA? — *Opties vaag.*
+- `2526jan2-12` Wat is er bijzonder aan de peptidebinding X–Pro voor de H-bruggen in een helix? — *Opties onvolledig gereconstrueerd.*
+- `2526jan2-16` Waarom levert FADH₂ minder ATP op dan NADH? — *Slechts één antwoordoptie bekend.*
+- `2526jan2-22` Sikkelcel-hemoglobine (Glu → Val) bij elektroforese: wat gebeurt er? — *Context van de vraag (elektroforese) is niet volledig gereconstrueerd.*
+- `2526jan2-23` Stelling 1: als ΔG°′ > 0, dan K′eq > 1. Stelling 2: voor A → B, als [B]/[A] kleiner is dan K′eq, dan is ΔG′ < 0 en de reactie spontaan. — *De reconstructie schrijft ‘ΔG°′ < 0’ in stelling 2; bedoeld is vermoedelijk ΔG′.*
+- `2526jan2-28` Wat klopt over B-DNA? — *Optie 2 vaag geformuleerd.*
+- `2526jan2-31` tRNA met anticodon 5′-UAI-3′: wat zijn de mogelijke codons (3′→5′ geschreven)? — *Inosine staat normaal op de 5′-positie van het anticodon; hier is het aan de 3′-kant gereconstrueerd.*
+- `2526jan2-33` Fluorescente probes voor gen X en gen Y op leverweefsel: enkel voor gen X is er signaal. Wat besluit je? — *Proefopzet maar gedeeltelijk gereconstrueerd.*
+- `2526jan2-43` wat klopt niet — *Opties vaag gereconstrueerd.*
+- `2526jan2-44` Wat maakt bacteriën resistent tegen tetracycline? — *Controleer: een 16S-mutatie kan ook resistentie geven.*
+- `2526jan2-49` Nonsensemutatie in een middelste exon, met een nonsense-suppressor-tRNA en zonder NMD. Wat klopt? — *Opties onzeker gereconstrueerd.*
+- `2425aug-3` Wat hoort bij rRNA? — *Opties 3 en 4 zijn te vaag.*
+- `2425aug-12` RNA-afhankelijk RNA-polymerase (Rd-RP): wat is fout? — *Ook optie 3 is onjuist; de figuur ontbreekt.*
+- `2425aug-19` Lineweaver-Burk: met de remmer verandert Km en blijft Vmax gelijk. Welke stof past daarbij? — *De grafiek ontbreekt.*
+- `2425aug-23` Dubbelstrengsbreuk: wat klopt? — *Optie 4 vaag geformuleerd.*
+- `2425aug-27` Als de ΔG0’= -2 kcal/mol en K’eq > 1 bij de reactie A + B → C, dan: — *Bij A + B → C hangt dit ook van de concentraties af; antwoord is de bedoelde schoolregel.*
+- `2425aug-32` Tussen welke chromatiden gebeurt de meiotische recombinatie? — *Slechts één antwoordoptie bekend.*
+- `2425aug-36` ATP-opbrengst van de volledige oxidatie van een verzadigd C18-vetzuur? — *Rekent men de activatie als 2 ATP-equivalenten, dan is het 146.*
+- `2425aug-37` Waarom heeft DNA-replicatie een primer nodig? — *Slechts één antwoordoptie bekend.*
+- `2425aug-47` Welke RNA-sequentie wordt vertaald? — *De Kozaksequentie omvat het startcodon; vraag is dubbelzinnig.*
+- `2425jan-23` Wat klopt NIET bij een faag in de lysogene cyclus? — *T4 is in werkelijkheid een strikt lytische faag; de vraag is zo gereconstrueerd.*
+- `2425jan-25` Bij een tekort aan flavine (vitamine B2), welk enzym gaat moeilijkheden hebben? — *Ook het α-ketoglutaraatcomplex bevat FAD.*
+- `2425jan-38` Wat is fout? — *Optie 4 is dubbelzinnig geformuleerd.*
+- `2425jan-42` Wat is fout? — *Twee opties zijn onjuist; beide worden goed gerekend.*
+- `2425jan-44` Wat is JUIST i.v.m. de replicatie van eukaryoten en van bacteriën? — *Slechts twee opties gereconstrueerd.*
+- `2425jan-45` Hoe kan je op een andere manier aantonen dat de R-cel in Griffiths proef getransformeerd is? — *Opties onzeker gereconstrueerd.*
+- `2425jan-50` Wat weet je over de gevoeligheid van RNA-polymerase I (en II) voor α-amanitine? — *Slechts één antwoordoptie bekend.*
+- `2324aug-5` Welke molecule bevat geen -SH groep? → GENEUTRALISEERDE VRAAG — *Vraag werd op het examen geneutraliseerd; beide antwoorden worden goed gerekend.*
+- `2324aug-18` In welke volgorde werken helicase, DNA-polymerase, primase en ligase? — *Slechts één antwoordoptie bekend.*
+- `2324aug-23` Wat doet een nonsense-suppressor-tRNA? — *Slechts vaag gereconstrueerd.*
+- `2324aug-27` Wat is een polycistronisch mRNA? — *Slechts één antwoordoptie bekend.*
+- `2324aug-28` Wat geldt zowel voor transcriptie bij prokaryoten als bij eukaryoten? — *Vraag onvolledig gereconstrueerd.*
+- `2324aug-36` Stelling I: mensen hebben minder ORI's dan chromosomen. Stelling II: bacteriële thetareplicatie is bidirectioneel, met 2 replicatievorken. — *Antwoordopties niet gereconstrueerd; toegevoegd in de gewone stellingvorm.*
+- `2324aug-37` Geef de volgorde: decondensatie, alignering, knippen van cohesine, afbraak van de lamina. — *Slechts één antwoordoptie bekend.*
+- `2324aug-44` Meselson-Stahl: bacteriën uit ¹⁵N gaan naar ¹⁴N. Wat zie je na 1 en 2 generaties? — *Opties niet gereconstrueerd.*
+- `2324jan-5` Wat is er niet correct? — *Optie 4 zegt ‘met het volgende aminozuur’.*
+- `2324jan-7` mRNA voor en na bewerking is gegeven: hoe leid je de coderende streng van het guide-RNA-gen af? — *Sequenties niet gereconstrueerd.*
+- `2324jan-17` Een diploïde cel in G1 heeft … × n chromosomen. — *De vraag is onvolledig gereconstrueerd.*
+- `2324jan-19` Rangschik de verpakkingsvormen van DNA van minst naar meest compact. — *Slechts één antwoordoptie bekend.*
+- `2324jan-20` Resolutie van de Holliday-juncties met één verticale en één horizontale knip; de chromosomen droegen Ab en aB. Welke combinaties ontstaan do — *Vraagstelling onzeker (de niet-betrokken chromatiden blijven parentaal).*
+- `2324jan-23` Histogram van DNA-fluorescentie per cel: wat kan je eruit afleiden? — *De grafiek ontbreekt.*
+- `2324jan-34` Na een virusinfectie wordt gen A wel in witte bloedcellen maar niet in huidcellen tot expressie gebracht. Meest waarschijnlijke verklaring? — *Context van de vraag is onvolledig gereconstrueerd.*
+- `2324jan-42` Wat klopt over FAD en NADH? — *Vraag onvolledig gereconstrueerd.*
+- `2324jan-48` Een organisme met genotype AABbCC is … — *Vraag onvolledig gereconstrueerd.*
+- `2324jan-49` Welk proces laat uit één eukaryoot gen verschillende eiwitten ontstaan? — *Vraag onvolledig gereconstrueerd.*
+
+## Niet gebruikte examenvragen (te onvolledig) (24)
+
+- `2526aug-21` crisprcas zorgt voor verandering van glucocorticoïd… — *Vraag onbruikbaar.*
+- `2526aug-23` De DNA-sequencie is veranderd van GCUGA… naar GCUGUUA… ; welke guide RNA coderend gen hebben ze gebruikt? — *Vraag onbruikbaar.*
+- `2526aug-28` Mutatie in een verbinding tussen enzym en substraat, waardoor waterstofbrug niet meer kon, wat is het effect? — *Vraag onbruikbaar.*
+- `2526aug-38` was er niet zo een vraag over 5’ UTR regio??? Aah jaa ik herinner iets… jaaa juist , kunnen mensen nog proberen aan te vullen/vervolledigen — *Vraag onbruikbaar.*
+- `2526aug-45` aminotryptofanyl (ofzoiets) en dan sequentie gegeven 5’ 3’ Trp — *Vraag onbruikbaar.*
+- `2526jan1-43` (vraag niet gereconstrueerd) — *Vraag onbruikbaar.*
+- `2526jan2-11` Juist of fout * Stelling I: snRNA’s en methylering pre-rRNA processing * Stelling II: — *Vraag onbruikbaar.*
+- `2526jan2-13` Wat is fout — *Vraag onbruikbaar.*
+- `2526jan2-14` Trp-Lac hybride: wanneer wordt beta-gal actief — *Vraag onbruikbaar.*
+- `2526jan2-27` Vraag over guide RNA: je kreeg mRNA voor en na aanpassing — *Vraag onbruikbaar.*
+- `2526jan2-32` nucleotide-vraag over de NH beneden links maar op het examen was dit precies omgedraaid of niet? — *Vraag onbruikbaar.*
+- `2425aug-8` 2 promotoren, RNA polymerase → Welke streng is de matrijs voor genen A en B? — *Vraag onbruikbaar.*
+- `2425jan-2` Welke stelling blijft altijd dezelfde over de Michaelis-Menten-grafiek? (Y-as: Vmax, X-as: concentratie substraat) — *Vraag onbruikbaar.*
+- `2425jan-4` Vraag over guide-RNA achterhalen met gegevens: originele DNA-streng en nieuwe DNA-streng — *Vraag onbruikbaar.*
+- `2425jan-32` Afbeelding van puromycin was gegeven in vergelijking met tRNA, er stonden 2 nummers op aangegeven bij stikstof: — *Vraag onbruikbaar.*
+- `2425jan-46` In welke fase zit deze cel? Moedercel is diploïd en je ziet 2 chromosomen. — *Vraag onbruikbaar.*
+- `2324aug-4` Figuur met chromosoom in diploteen fase en met één pijl die wees naar het chiasma en de andere naar het synaptonemaal complex. — *Vraag onbruikbaar.*
+- `2324aug-19` Vraag met 2 grafieken over hun smeltpunt, ze begonnen samen, B ging later omhoog dan A en kwam uiteindelijk weer samen uit: — *Vraag onbruikbaar.*
+- `2324aug-21` Een vraag over het omzettingsgetal en het effect — *Vraag onbruikbaar.*
+- `2324aug-24` Een vraag over over verschillende expressie van genen — *Vraag onbruikbaar.*
+- `2324aug-30` Een vraag over bèta-catenine — *Vraag onbruikbaar.*
+- `2324aug-32` Wat is de meest waarschijnlijke structuur voor het oligopeptide …? — *Vraag onbruikbaar.*
+- `2324aug-35` Een vraag over het effect van veel tryptofaan waarbij NMD niet plaatsvindt — *Vraag onbruikbaar.*
+- `2324aug-40` Een mRNA ondergaat RNA-editing met behulp van een guide-RNA De sequentie van het mRNA ervoor is … en erna is … Wat is de sequentie van de co — *Vraag onbruikbaar.*

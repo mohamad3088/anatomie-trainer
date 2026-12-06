@@ -1,17 +1,18 @@
 // Vraaggenerator: kaartspecificaties (stabiele id's, voor FSRS) -> concrete vragen (met afleiders).
 import type { Structuur, Figuur, Functievraag, Casus, Volgorde, Hoofdstuk, Grotevraag } from "../content/schema";
+import type { Vaardigheid, Visual } from "../vakken/biochemie/types";
 import { woorden, controleerAntwoord, controleerMeervoud, controleerVolgorde, controleerKlik, type Oordeel } from "./check";
 
-export type Vorm = "mc" | "typ" | "klik" | "kaart" | "multi" | "volgorde" | "open" | "serie" | "bespreek";
-export type VraagType = "fig-benoem" | "fig-klik" | "eigenschap" | "omgekeerd" | "functioneel" | "casus" | "volgorde" | "etymologie" | "letop" | "verwar" | "open" | "inhoud" | "serie" | "bespreek" | "stelling" | "beschrijving" | "gov" | "tweestellingen";
-export type Soort = "figuren" | "origo" | "insertie" | "innervatie" | "functie" | "klinisch" | "letop" | "overig";
+export type Vorm = "mc" | "typ" | "klik" | "kaart" | "multi" | "volgorde" | "open" | "serie" | "bespreek" | "matrix";
+export type VraagType = "fig-benoem" | "fig-klik" | "eigenschap" | "omgekeerd" | "functioneel" | "casus" | "volgorde" | "etymologie" | "letop" | "verwar" | "open" | "inhoud" | "serie" | "bespreek" | "stelling" | "beschrijving" | "gov" | "tweestellingen" | "bio";
+export type Soort = "figuren" | "origo" | "insertie" | "innervatie" | "functie" | "klinisch" | "letop" | "overig" | Vaardigheid;
 export const SOORTEN: Soort[] = ["origo", "insertie", "innervatie", "functie", "klinisch", "figuren", "letop", "overig"];
 export const VRAAGTYPE_LABEL: Record<VraagType, string> = {
   "fig-benoem": "Figuur benoemen", "fig-klik": "Klik op de figuur", eigenschap: "Eigenschap", omgekeerd: "Omgekeerde eigenschap",
   functioneel: "Functioneel", casus: "Casus", volgorde: "Volgorde/lagen", etymologie: "Etymologie", letop: "Let op", verwar: "Verwarringspaar",
   open: "Open: benoem + functie", inhoud: "Kennis (kaart)",
   serie: "Examenstijl: benoem genummerde structuren", bespreek: "Examenstijl: bespreek (origo, bezenuwing, symptomen)",
-  tweestellingen: "Examenstijl: twee stellingen (juist/fout)", gov: "Examenstijl: grote open vraag (bespreek de anatomie van…)", stelling: "Examenstijl: welke stelling klopt niet?", beschrijving: "Examenstijl: herken uit beschrijving",
+  bio: "Biochemie", tweestellingen: "Examenstijl: twee stellingen (juist/fout)", gov: "Examenstijl: grote open vraag (bespreek de anatomie van…)", stelling: "Examenstijl: welke stelling klopt niet?", beschrijving: "Examenstijl: herken uit beschrijving",
 };
 
 export type Ctx = {
@@ -212,7 +213,7 @@ export function contrastProps(a: Structuur, b: Structuur): string[] {
 
 // ---------- vragen ----------
 export type Optie = { id: string; tekst: string };
-export type FiguurWeergave = { id: string; bestand: string; titel: string; maskers?: { x: number; y: number; w: number; h: number }[]; marker?: { x: number; y: number }; doel?: { x: number; y: number }; markers?: { x: number; y: number; label: string }[] };
+export type FiguurWeergave = { id: string; bestand: string; titel: string; map?: "figs" | "figs-bio"; maskers?: { x: number; y: number; w: number; h: number }[]; marker?: { x: number; y: number }; doel?: { x: number; y: number }; markers?: { x: number; y: number; label: string }[] };
 
 export type Vraag = {
   kaartId: string;
@@ -240,7 +241,20 @@ export type Vraag = {
   functieTekst?: string; // open vraag: modelantwoord functie
   serieItems?: SerieItem[];
   checklist?: { label: string; tekst: string }[];
+  // onderstaande velden worden door andere vakken dan anatomie gebruikt
+  typeLabel?: string;
+  hoofdstukLabel?: string;
+  uitleg?: string;
+  lees?: { sectie: string; zin?: string };
+  visual?: Visual;
+  teControleren?: string;
+  /** Gerichte uitleg per foute optie. */
+  hints?: Record<string, string>;
+  /** Misvatting die achter een foute optie zit (voor het rapport). */
+  misvattingen?: Record<string, string>;
+  matrix?: MatrixRij[];
 };
+export type MatrixRij = { label: string; opties: string[]; juist: string; uitleg?: string };
 export type SerieItem = { nr: number; x: number; y: number; antwoord: string; geaccepteerd: string[]; functie?: string };
 
 export type Invoer =
@@ -251,11 +265,12 @@ export type Invoer =
   | { soort: "klik"; x: number; y: number; ratio: number }
   | { soort: "serie"; teksten: string[] }
   | { soort: "checklist"; gehaald: boolean[] }
+  | { soort: "matrix"; keuzes: (string | null)[] }
   | { soort: "zelf"; punten: 0 | 0.5 | 1 };
 
 export type Beoordeling = { punten: number; oordeel: Oordeel; blanco?: boolean; toelichting?: string };
 
-export type MaakOpties = { vorm?: Vorm | "auto"; rng?: Rng; aantalOpties?: number; sterk?: boolean; aantalItems?: number };
+export type MaakOpties = { vorm?: Vorm | "auto"; rng?: Rng; aantalOpties?: number; sterk?: boolean; aantalItems?: number; bioVorm?: "niet" | "klopt" | "stellingen" | "invul" };
 
 const eigenLabel = (p: string) => PROP_LABEL[p] ?? p;
 
@@ -512,6 +527,13 @@ export function beoordeel(v: Vraag, inv: Invoer | null): Beoordeling {
       const n = Math.max(1, v.checklist?.length ?? inv.gehaald.length);
       const punten = inv.gehaald.filter(Boolean).length / n;
       return { punten, oordeel: punten >= 0.999 ? "juist" : punten > 0 ? "bijna" : "fout", toelichting: `${inv.gehaald.filter(Boolean).length} van ${n} onderdelen.` };
+    }
+    case "matrix": {
+      const rijen = v.matrix ?? [];
+      if (!inv.keuzes.some(Boolean)) return { punten: 0, oordeel: "fout", blanco: true };
+      const n = rijen.filter((r, i) => inv.keuzes[i] === r.juist).length;
+      const punten = n / Math.max(1, rijen.length);
+      return { punten, oordeel: n === rijen.length ? "juist" : n > 0 ? "bijna" : "fout", toelichting: n === rijen.length ? undefined : `${n} van ${rijen.length} juist.` };
     }
     case "zelf":
       return { punten: inv.punten, oordeel: inv.punten === 1 ? "juist" : inv.punten === 0.5 ? "bijna" : "fout" };

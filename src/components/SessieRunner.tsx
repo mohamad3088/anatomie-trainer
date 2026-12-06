@@ -3,14 +3,15 @@ import { State } from "ts-fsrs";
 import VraagRunner, { type Resultaat } from "./VraagRunner";
 import { db, type KaartRec } from "../lib/db";
 import { logVan, nieuweKaart, pasToe } from "../lib/srs";
-import { maakVraag, type KaartSpec, type Vraag } from "../lib/questions";
+import { type KaartSpec, type MaakOpties, type Vraag } from "../lib/questions";
+import { maakVraagVoor } from "../lib/vakken";
 import { useApp } from "../state";
 
 export type SessieModus = "sessie" | "leren" | "oefenen";
 export type Samenvatting = { totaal: number; juist: number; bijna: number; fout: number; nieuw: number; ms: number };
 
 /** Doorloopt een rij kaartspecs. Bij modus sessie/leren wordt FSRS bijgewerkt; bij oefenen enkel gelogd. */
-export default function SessieRunner({ specs, modus, onKlaar, eisJuist }: { specs: KaartSpec[]; modus: SessieModus; onKlaar: (s: Samenvatting) => void; eisJuist?: boolean }) {
+export default function SessieRunner({ specs, modus, onKlaar, eisJuist, maakOpties }: { specs: KaartSpec[]; modus: SessieModus; onKlaar: (s: Samenvatting) => void; eisJuist?: boolean; maakOpties?: MaakOpties }) {
   const { ctx, inst } = useApp();
   const [rij, setRij] = useState<KaartSpec[]>(specs);
   const [i, setI] = useState(0);
@@ -29,8 +30,8 @@ export default function SessieRunner({ specs, modus, onKlaar, eisJuist }: { spec
       if (!spec) return;
       const rec = await db.kaarten.get(spec.id);
       const sterk = inst.typVoorkeur && !!rec && rec.reps >= 2 && rec.state === State.Review && rec.stability >= 4;
-      let v = maakVraag(spec, ctx, { sterk });
-      if (!v) v = maakVraag(spec, ctx, { vorm: "typ" });
+      let v = maakVraagVoor(spec, ctx, { ...maakOpties, sterk });
+      if (!v) v = maakVraagVoor(spec, ctx, { vorm: "typ" });
       if (weg) return;
       const fouten = rec ? rec.lapses : 0;
       const logsFout = await db.logs.where("kaartId").equals(spec.id).filter((l) => l.rating === 1).count();

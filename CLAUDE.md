@@ -3,7 +3,8 @@
 Persoonlijke, **lokale** leer- en examenwebsite voor Anatomie I (en Histologie), 1e bachelor Geneeskunde KU Leuven. De figuren komen uit beschermde atlassen (Gray's, Sobotta, Delaere): **publiek gedeployed op GitHub Pages met uitdrukkelijke toestemming van de gebruiker**. Interface volledig in het Nederlands.
 
 ## Regels
-- Werk enkel in `anatomie-trainer/`. Bronnen staan in `../histologie en anatomie 1/` (alleen lezen).
+- Werk enkel in `anatomie-trainer/`. Bronnen staan in `../histologie en anatomie 1/` (alleen lezen); ruwe biochemiebronnen in `bronnen/` (gitignored, nooit online).
+- Meerdere vakken: een wijziging voor het ene vak mag inhoud, kaart-id’s of voortgang van het andere niet raken (`src/lib/regressie-anatomie.test.ts` bewaakt de anatomie-id’s).
 - Verzin geen anatomische inhoud. Elk feit komt uit de samenvatting/dia's en heeft een `bron`. Twijfel → `"teControleren": true` en `python scripts/te_controleren.py` (genereert `TE_CONTROLEREN.md`).
 - Na elke wijziging: `npm run lint`, `npm test`, `npm run build` moeten slagen; `npm run validate` controleert de inhoud (Zod + verwijzingen + bestaande figuren).
 
@@ -27,3 +28,12 @@ Vite + React + TypeScript, Tailwind v4 (`@tailwindcss/vite`), Dexie (IndexedDB),
 - Examenstijl-vragen (`serie`, `bespreek`, `stelling`, `beschrijving`, `tweestellingen`, `gov` uit `grotevragen` in de hoofdstuk-JSON, zie `scripts/seed/gov.py`) staan in `questions.ts`; `bespreekDelen()` bepaalt de onderdelen. Zie `EXAMENANALYSE.md`.
 - Tests: `src/lib/*.test.ts` (antwoordcontrole, vraaggenerator, planner, FSRS+Dexie, examenscore, planning, stats, leren).
 - PWA: `npm run build && npm run preview`; installeerbaar op gsm (alleen lokaal/eigen netwerk gebruiken).
+
+## Biochemie (`src/vakken/biochemie/`)
+- Kern gedeeld: zelfde `Vraag`-formaat, `VraagRunner`, FSRS en Dexie (versie 1, ongewijzigd). `src/lib/vakken.ts` scheidt de vakken: biochemiekaarten beginnen met `bc:`, hoofdstukcodes met `BC`; `useKaarten` geeft standaard alleen anatomie. Instellingen, leesstatus en notities staan in `kv` onder `bio:*`.
+- `inhoud/samenvatting.json` (uit `scripts/bio/extract_samenvatting.py`) en `inhoud/examenvragen.json` (uit `scripts/bio/bouw_examenvragen.py`). Figuren in `public/figs-bio/`.
+- `data/stellingen-*.ts` (stellingen met `[waar|fout]`-plaatsen), `data/paden.ts`, `data/regeling.ts` (regulatoren en oorzaak-gevolgnetwerken).
+- Waarheid van stellingen, rekenuitkomsten en kettingen komen uit code (`stellingen.ts`, `reken.ts`, `netwerk.ts`, `sequenties.ts`, `grafieken.ts`, `experimenten.ts`), nooit uit een taalmodel op het moment zelf.
+- `kaarten.ts` bouwt alle kaarten; kaarten met `fsrs: false` (o.a. begrippen) zitten niet in de dagelijkse planning. Stelling-id’s zijn een hash van de tekst: een stelling herformuleren geeft een nieuwe kaart.
+- Pagina’s in `paginas/`, routes onder `/bio`.
+- `python scripts/te_controleren.py` schrijft ook het biochemiedeel; `python scripts/bio/examenanalyse.py` schrijft `EXAMENANALYSE_BIOCHEMIE.md`.

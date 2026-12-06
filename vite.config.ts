@@ -12,7 +12,7 @@ export default defineConfig({
     devApi(),
     VitePWA({
       registerType: "autoUpdate",
-      includeAssets: ["icon.svg", "figs/*"],
+      includeAssets: ["icon.svg", "figs/*", "figs-bio/*"],
       workbox: { globPatterns: ["**/*.{js,css,html,svg,png,jpg,jpeg,json}"], maximumFileSizeToCacheInBytes: 8 * 1024 * 1024 },
       manifest: {
         name: "Anatomie Trainer", short_name: "Anatomie", lang: "nl", display: "standalone",
