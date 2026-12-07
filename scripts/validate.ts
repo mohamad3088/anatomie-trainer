@@ -1,5 +1,6 @@
 import fs from "node:fs";
 import path from "node:path";
+import { spawnSync } from "node:child_process";
 import { HoofdstukSchema, valideerRelaties } from "../src/content/schema";
 const dir = path.resolve("src/content");
 const files = fs.readdirSync(dir).filter((f) => /^H.*\.json$/.test(f));
@@ -17,3 +18,5 @@ for (const h of ok) {
 }
 if (fouten.length) { console.error(fouten.join("\n")); process.exit(1); }
 console.log("Validatie geslaagd.");
+// celbiologie heeft zijn eigen controle (laadt de TypeScript via Vite)
+process.exitCode = spawnSync(process.execPath, ["scripts/cel/rapporten.mjs", "--valideer"], { stdio: "inherit" }).status ?? 1;

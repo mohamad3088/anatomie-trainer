@@ -2,16 +2,21 @@
 // andere vakken herkent men aan het id-voorvoegsel.
 import { maakVraag, type Ctx, type KaartSpec, type MaakOpties, type Vraag } from "./questions";
 import { maakBioVraag } from "../vakken/biochemie/kaarten";
+import { maakCelVraag } from "../vakken/celbiologie/kaarten";
 
-export type Vak = "anatomie" | "biochemie";
+export type Vak = "anatomie" | "biochemie" | "celbiologie";
 
 export const BIO_PREFIX = "bc:";
 export const isBioKaart = (id: string) => id.startsWith(BIO_PREFIX);
-export const vakVan = (id: string): Vak => (isBioKaart(id) ? "biochemie" : "anatomie");
+export const CEL_PREFIX = "cb:";
+export const isCelKaart = (id: string) => id.startsWith(CEL_PREFIX);
+export const vakVan = (id: string): Vak => (isBioKaart(id) ? "biochemie" : isCelKaart(id) ? "celbiologie" : "anatomie");
 
-/** Examens van biochemie dragen hun vak in de configuratie; oudere (anatomie) niet. */
+export const isCelExamen = (e: { config: unknown }) => (e.config as { vak?: string } | null)?.vak === "celbiologie";
+/** Examens van biochemie en celbiologie dragen hun vak in de configuratie; oudere (anatomie) niet. */
 export const isBioExamen = (e: { config: unknown }) => (e.config as { vak?: string } | null)?.vak === "biochemie";
 
 export function maakVraagVoor(spec: KaartSpec, ctx: Ctx, opt: MaakOpties = {}): Vraag | null {
+  if (spec.type === "cel") return maakCelVraag(spec, opt);
   return spec.type === "bio" ? maakBioVraag(spec, opt) : maakVraag(spec, ctx, opt);
 }

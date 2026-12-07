@@ -1,0 +1,98 @@
+import { F, J, type Pool } from './basis'
+
+export const POOLS_H4: Pool[] = [
+  {
+    id: 'ap', titel: 'De actiepotentiaal', onderwerp: 'de actiepotentiaal', hoofdstuk: 4, sectie: 'cb4-ionale-basis-actiepotentiaal',
+    stellingen: [
+      J('De stijgfase komt doordat spanningsgeschakelde Na⁺-kanalen openen, met positieve terugkoppeling.'),
+      J('De repolarisatie komt door inactivatie van Na⁺-kanalen en het tragere openen van K⁺-kanalen.'),
+      J('Een grotere suprathreshold stimulus geeft een actiepotentiaal met dezelfde amplitude.'),
+      J('De piek blijft onder E_Na omdat er altijd wat K⁺-conductantie overblijft.'),
+      J('Een inwaartse netto stroom depolariseert de cel.'),
+      F('De repolarisatie komt doordat de Na⁺/K⁺-pomp het binnengestroomde Na⁺ er meteen uitpompt.', 'Repolarisatie komt van kanalen: Na-inactivatie en K-efflux.', 'eigenschap-verwisseld'),
+      F('Tijdens de stijgfase wordt de drijvende kracht voor Na⁺ positief.', 'De drijvende kracht voor Na⁺ blijft negatief zolang Vm < E_Na.', 'teken-zfv'),
+      F('Een sterkere stimulus geeft een hogere actiepotentiaal.', 'De actiepotentiaal is alles-of-niets.'),
+      F('De K⁺-kanalen openen sneller dan de Na⁺-kanalen.', 'Ze openen trager.', 'volgorde-omgedraaid'),
+    ],
+  },
+  {
+    id: 'drempel', titel: 'Drempel en rustpotentiaal in het I-V-diagram', onderwerp: 'de drempel van een prikkelbare cel', hoofdstuk: 4, sectie: 'cb4-eenvoudigste-prikkelbare-cel-i', klassieker: 'iv',
+    stellingen: [
+      J('De drempel is een instabiel nulpunt van de totale stroom.'),
+      J('De rustpotentiaal is een stabiel nulpunt: een kleine afwijking wordt tegengewerkt.'),
+      J('Meer K⁺-lekkanalen maken de drempel positiever.'),
+      J('Minder Na⁺-kanalen maken de cel minder prikkelbaar.'),
+      J('Bij negatieve Vm is I_Na bijna nul omdat P_open bijna nul is.'),
+      F('Bij negatieve Vm is I_Na nul omdat de drijvende kracht nul is.', 'De drijvende kracht is groot; P_open is ≈ 0.', 'drijvende-kracht-omgekeerd'),
+      F('Een V½ van Na_V die naar positievere waarden schuift, maakt de cel prikkelbaarder.', 'De drempel stijgt: minder prikkelbaar.', 'richting-omgekeerd'),
+      F('Bij de drempel is de uitwaartse K⁺-stroom het grootst in verhouding tot de Na⁺-stroom, voor elke hogere Vm.', 'Voorbij de drempel overheerst de inwaartse Na⁺-stroom.'),
+    ],
+  },
+  {
+    id: 'geleiding', titel: 'Voortgeleiding en myeline', onderwerp: 'de voortgeleiding van de actiepotentiaal', hoofdstuk: 4, sectie: 'cb4-myeline-saltatorische-geleiding', klassieker: 'ms',
+    stellingen: [
+      J('Een dikker axon heeft een grotere lengteconstante.'),
+      J('Myeline verhoogt de soortelijke membraanweerstand en dus λ.'),
+      J('De actiepotentiaal loopt in één richting omdat de Na⁺-kanalen erachter nog geïnactiveerd zijn.'),
+      J('Bij saltatorische geleiding worden alleen in de knopen van Ranvier actiepotentialen opgewekt.'),
+      J('Bij multiple sclerose daalt λ.'),
+      F('Bij multiple sclerose neemt λ toe doordat de myeline verdwijnt.', 'λ daalt: minder isolatie.', 'lambda-richting'),
+      F('Een hogere soortelijke weerstand van het cytoplasma vergroot λ.', 'ρᵢ staat in de noemer: λ daalt.', 'lambda-richting'),
+      F('λ is evenredig met de straal van het axon.', 'λ is evenredig met de wortel van de straal.', 'rho-wortel'),
+      F('Tussen twee knopen wordt het signaal actief versterkt.', 'Tussen de knopen is de geleiding passief.', 'actief-passief'),
+    ],
+  },
+  {
+    id: 'toxines', titel: 'Toxines en geneesmiddelen op Na- en K-kanalen', onderwerp: 'stoffen die de actiepotentiaal veranderen', hoofdstuk: 4, sectie: 'cb4-modulatie-ap-toxines-geneesmiddelen',
+    stellingen: [
+      J('Tetrodotoxine blokkeert spanningsgeschakelde Na⁺-kanalen met hoge affiniteit.'),
+      J('Lidocaïne blokkeert Na⁺-kanalen met veel lagere affiniteit dan TTX.'),
+      J('Aconitine vertraagt de inactivatie van Na⁺-kanalen en verlengt de actiepotentiaal.'),
+      J('Schorpioentoxine blokkeert K⁺-kanalen en vertraagt de repolarisatie.'),
+      F('TTX verlengt de actiepotentiaal.', 'TTX blokkeert Na⁺-kanalen: hogere drempel, tragere stijgfase.', 'agonist-antagonist'),
+      F('Aconitine versnelt de inactivatie van Na⁺-kanalen.', 'Het vertraagt de inactivatie.', 'richting-omgekeerd'),
+      F('Lokale anesthetica openen K⁺-kanalen.', 'Ze blokkeren Na⁺-kanalen.', 'kanaal-ion'),
+      F('KTX blokkeert spanningsgeschakelde Na⁺-kanalen.', 'KTX blokkeert K⁺-kanalen.', 'kanaal-ion'),
+    ],
+  },
+  {
+    id: 'synaps', titel: 'Chemische en elektrische synapsen', onderwerp: 'synaptische overdracht', hoofdstuk: 4, sectie: 'cb4-presynaps-aanmaak-opslag-vrijstelling',
+    stellingen: [
+      J('Neurotransmitters worden via een NT/H⁺-antiporter in vesikels opgestapeld.'),
+      J('Synaptotagmine is de Ca²⁺-sensor die de vesikelfusie in gang zet.'),
+      J('Na exocytose wordt het membraan via clathrine-gemedieerde endocytose teruggehaald.'),
+      J('Elektrische synapsen werken via gap junctions opgebouwd uit connexines.'),
+      J('NO wordt niet in vesikels opgeslagen; de synthese zelf wordt geregeld.'),
+      F('Een elektrische synaps heeft een synaptische spleet van 20 tot 50 nm met neurotransmitter.', 'Dat is een chemische synaps.', 'eigenschap-verwisseld'),
+      F('De vesikels laden hun neurotransmitter met een primaire ATP-pomp voor die transmitter.', 'De V-ATPase pompt H⁺; de NT volgt secundair.', 'actief-passief'),
+      F('De exocytose van neurotransmitter wordt uitgelokt door Na⁺-influx in de presynaps.', 'Ca²⁺-influx lokt exocytose uit.', 'kanaal-ion'),
+    ],
+  },
+  {
+    id: 'nachr', titel: 'nAChR, acetylcholinesterase en de NMJ', onderwerp: 'de neuromusculaire junctie', hoofdstuk: 4, sectie: 'cb4-neuromusculaire-junctie',
+    stellingen: [
+      J('De nAChR is een niet-selectief kationkanaal met een omkeerpotentiaal rond −10 mV.'),
+      J('De eindplaatpotentiaal komt altijd boven de drempel.'),
+      J('Tubocurarine is een antagonist van de nAChR en verlamt de skeletspieren.'),
+      J('Een remmer van acetylcholinesterase maakt de eindplaatpotentiaal groter en langer.'),
+      J('Choline wordt via een Na⁺-gekoppelde symporter terug in de presynaps opgenomen.'),
+      F('Eén eindplaatpotentiaal is te klein om een actiepotentiaal te geven; er is summatie nodig.', 'Dat geldt voor een centrale EPSP, niet voor de EPP.', 'epsp-ipsp'),
+      F('Tubocurarine is een agonist die de nAChR open houdt.', 'Het is een antagonist.', 'agonist-antagonist'),
+      F('Acetylcholine wordt vooral intact terug in de presynaps opgenomen.', 'Het wordt in de spleet gehydrolyseerd.'),
+      F('De nAChR is een G-eiwitgekoppelde receptor.', 'Het is een ligandgestuurd ionkanaal.'),
+    ],
+  },
+  {
+    id: 'gaba', titel: 'GABA_A-receptor en inhibitie', onderwerp: 'inhibitie via de GABA_A-receptor', hoofdstuk: 4, sectie: 'cb4-postsynaps-ligandgestuurde-ionenkanalen', klassieker: 'epsp',
+    stellingen: [
+      J('Bij een lage intracellulaire Cl⁻ geeft GABA een hyperpolarisatie (IPSP).'),
+      J('Een uitwaartse Cl⁻-stroom komt overeen met een influx van Cl⁻-ionen.'),
+      J('Benzodiazepines versterken het effect van GABA.'),
+      J('Propofol is een GABA_A-agonist die voor narcose gebruikt wordt.'),
+      J('Een neuron telt EPSP’s en IPSP’s op: het vuurt pas als de som de drempel haalt.'),
+      F('Openen van de GABA_A-receptor laat vooral Na⁺ door.', 'Het is een anionkanaal (Cl⁻).', 'kanaal-ion'),
+      F('Een uitwaartse Cl⁻-stroom betekent dat Cl⁻ de cel verlaat.', 'Voor een anion is de flux tegengesteld aan de stroom.', 'stroom-flux-anion'),
+      F('Barbituraten blokkeren de GABA_A-receptor en verhogen zo de prikkelbaarheid.', 'Ze activeren de receptor.', 'agonist-antagonist'),
+    ],
+  },
+]

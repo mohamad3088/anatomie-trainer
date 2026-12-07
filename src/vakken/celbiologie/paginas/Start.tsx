@@ -1,0 +1,101 @@
+import { useMemo } from 'react'
+import { Link, useNavigate } from 'react-router-dom'
+import { useKaarten } from '../../../lib/hooks'
+import { berekenPlanning } from '../../../lib/planning'
+import { schatMinuten } from '../../../lib/sessie'
+import { HOOFDSTUKKEN } from '../inhoud'
+import { CEL_SPECS } from '../kaarten'
+import { planCel, useCelInstellingen } from '../opslag'
+
+const TEGELS = [
+  ['/cel/lezen', '📖', 'Lezen'],
+  ['/cel/oefenen', '🎯', 'Oefenen'],
+  ['/cel/examen', '📝', 'Examen'],
+  ['/cel/trainer', '🧮', 'Trainers'],
+  ['/cel/rekenaar', '🧫', 'Membraanrekenaar'],
+  ['/cel/topologie', '🧬', 'Topologie en route'],
+  ['/cel/vergelijk', '⚖️', 'Vergelijken'],
+  ['/cel/netwerk', '🔀', 'Signaalnetwerk'],
+  ['/cel/casussen', '🩺', 'Werkzittingen'],
+  ['/cel/rapport', '📊', 'Rapport'],
+]
+
+export default function CelStart() {
+  const nav = useNavigate()
+  const { kaarten, map, klaar } = useKaarten(0, 'celbiologie')
+  const [inst, setInst, instKlaar] = useCelInstellingen()
+  const plan = useMemo(() => (klaar && instKlaar ? planCel(inst, map) : null), [klaar, instKlaar, kaarten, inst])
+
+  const alle = CEL_SPECS.filter((s) => !inst.hoofdstukken || inst.hoofdstukken.includes(s.hoofdstuk))
+  const ids = new Set(alle.map((s) => s.id))
+  const gestart = kaarten.filter((k) => ids.has(k.id)).length
+  const planning = berekenPlanning(alle.length, gestart, inst.examendatum, inst.startdatum, new Date())
+
+  if (!plan) return <p>Laden…</p>
+  const totaal = plan.volgorde.length
+  const alleCodes = HOOFDSTUKKEN.map((h) => h.id)
+  return (
+    <div className="space-y-5">
+      <header>
+        <h1 className="text-2xl font-bold">Celbiologie</h1>
+        <p className="text-slate-600 dark:text-slate-400">50 meerkeuzevragen met giscorrectie: oefenen tot je elke variant herkent.</p>
+      </header>
+
+      <section className="card space-y-3 text-center">
+        {totaal ? (
+          <>
+            <p className="text-5xl font-bold">{totaal}</p>
+            <p>vragen · ongeveer <b>{schatMinuten(totaal)} min</b></p>
+            <p className="text-sm text-slate-600 dark:text-slate-400">{plan.due.length} te herhalen · {plan.nieuw.length} nieuw · {plan.zwak.length} zwakke punten</p>
+            <button className="btn btn-primary !px-10 !py-3 text-lg" onClick={() => nav('/cel/sessie')}>Start dagelijkse sessie</button>
+          </>
+        ) : (
+          <p className="text-xl font-semibold">Voor vandaag is alles gedaan 🎉</p>
+        )}
+        <p className="text-sm"><Link className="underline" to="/cel/oefenen?klassiekers=1">⭐ Klassiekers: wat elk jaar terugkomt</Link></p>
+      </section>
+
+      <section className="grid grid-cols-2 gap-3 sm:grid-cols-5">
+        {TEGELS.map(([to, icoon, naam]) => (
+          <Link key={to} to={to} className="card !p-3 text-center hover:border-teal-500">
+            <span className="block text-2xl">{icoon}</span>
+            <span className="text-sm font-medium">{naam}</span>
+          </Link>
+        ))}
+      </section>
+
+      <section className="grid grid-cols-3 gap-3 text-center">
+        <div className="card"><p className="text-2xl font-bold">{gestart}</p><p className="text-xs text-slate-500">gestart van {alle.length}</p></div>
+        <div className="card"><p className="text-2xl font-bold">{kaarten.filter((k) => k.reps >= 3).length}</p><p className="text-xs text-slate-500">≥ 3× herhaald</p></div>
+        <div className="card"><p className="text-2xl font-bold">{planning.dagenTotExamen}</p><p className="text-xs text-slate-500">dagen tot examen</p></div>
+      </section>
+
+      <section className="card space-y-3">
+        <h2 className="font-semibold">Planning</h2>
+        <div className="grid gap-3 sm:grid-cols-3">
+          <label className="text-sm">Examendatum<input type="date" className="input mt-1" value={inst.examendatum} onChange={(e) => e.target.value && setInst({ examendatum: e.target.value })} /></label>
+          <label className="text-sm">Nieuwe per dag<input type="number" min={0} max={300} className="input mt-1" value={inst.nieuwPerDag} onChange={(e) => setInst({ nieuwPerDag: Number(e.target.value) || 0 })} /></label>
+          <label className="text-sm">Max. per sessie<input type="number" min={5} max={400} className="input mt-1" value={inst.maxPerSessie} onChange={(e) => setInst({ maxPerSessie: Number(e.target.value) || 60 })} /></label>
+        </div>
+        <p className="text-xs text-slate-500">Kijk de examendatum na: de standaardwaarde is een schatting.</p>
+        <p className={planning.opSchema ? 'text-emerald-600' : 'text-rose-600'}>{planning.opSchema ? '✓ Je zit op schema' : `✗ Je loopt ${Math.abs(planning.verschil)} kaarten achter`}</p>
+        <p className="text-sm text-slate-600 dark:text-slate-400">Nog {planning.resterendNieuw} nieuwe kaarten te starten tegen {planning.deadline}: ongeveer <b>{planning.nodigPerDag} per dag</b>.</p>
+        <fieldset>
+          <legend className="text-sm font-medium">Hoofdstukken in de sessie</legend>
+          <div className="mt-1 flex flex-wrap gap-2">
+            {HOOFDSTUKKEN.map((h) => {
+              const aan = !inst.hoofdstukken || inst.hoofdstukken.includes(h.id)
+              return (
+                <label key={h.id} className="flex items-center gap-1 text-sm" title={h.titel}>
+                  <input type="checkbox" checked={aan} onChange={() => { const huidig = inst.hoofdstukken ?? alleCodes; const n = aan ? huidig.filter((x) => x !== h.id) : [...huidig, h.id]; setInst({ hoofdstukken: n.length === alleCodes.length ? null : n }) }} />
+                  {h.id.replace('CB', 'H')}
+                </label>
+              )
+            })}
+          </div>
+        </fieldset>
+      </section>
+      <p className="text-sm"><Link className="underline" to="/instellingen">Instellingen en back-up van je voortgang</Link></p>
+    </div>
+  )
+}

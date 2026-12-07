@@ -37,3 +37,13 @@ Vite + React + TypeScript, Tailwind v4 (`@tailwindcss/vite`), Dexie (IndexedDB),
 - `kaarten.ts` bouwt alle kaarten; kaarten met `fsrs: false` (o.a. begrippen) zitten niet in de dagelijkse planning. Stelling-id’s zijn een hash van de tekst: een stelling herformuleren geeft een nieuwe kaart.
 - Pagina’s in `paginas/`, routes onder `/bio`.
 - `python scripts/te_controleren.py` schrijft ook het biochemiedeel; `python scripts/bio/examenanalyse.py` schrijft `EXAMENANALYSE_BIOCHEMIE.md`.
+
+## Celbiologie (`src/vakken/celbiologie/`)
+- Zelfde gedeelde kern als biochemie (Dexie-schema ongewijzigd). Kaart-id's `cb:gen:*` (generator), `cb:ex:*` (oude examenvraag), `cb:feit:*` (casus); hoofdstukken `CB1`–`CB8`; instellingen in `kv` onder `cel:*`; routes onder `/cel`. Getoonde varianten staan in `localStorage` (`cel:gezien`).
+- **De waarheid komt uit code**: `fysica.ts` (formules en constanten van het formularium), `netwerk.ts` (oorzaak-gevolg), `topologie.ts`, `matrix.ts` (eigenschappentabellen), `membraan.ts`. Feiten staan in `data/stellingen/*.ts` en `data/zinnen.ts`. Elk onderdeel verwijst met `sectie` naar de samenvatting.
+- `inhoud/samenvatting.json` komt uit `scripts/cel/extract_samenvatting.py`; figuren in `public/figs-cel/`.
+- `gen/*.ts` — generatoren; `data/examen.ts` — oude examenvragen (met `data/waarom.ts`: waarom elke foute optie fout is); `data/casussen.ts` — werkzittingen (daaruit volgen de feitkaarten).
+- `bouw.ts` zet een `Opgave` om naar het gedeelde `Vraag`-formaat; `kaarten.ts` bouwt alle kaarten; `examen.ts` stelt het proefexamen samen (verdeling en hoofdstukgewicht geteld uit de vragenbank).
+- **Een generator toevoegen**: schrijf `(rng, moeilijkheid) => Opgave` met precies 4 verschillende opties en 1 juiste; geef foute opties een `mis` uit `misvattingen.ts` en liefst een `waarom`; gebruik alleen `rng` voor toeval en de helpers uit `basis.ts`; registreer ze (`id: 'cb:gen:…'`, hoofdstuk, vaardigheid, `sectie`, eventueel `klassieker`) in de lijst van het bestand; een nieuw bestand ook in `gen/index.ts`. De test over 500 seeds neemt ze automatisch mee. Een id nooit hernoemen (voortgang).
+- Controle en rapporten: `npm run validate`, `node scripts/cel/rapporten.mjs` (schrijft `EXAMENANALYSE_CELBIOLOGIE.md` en `bronnen/celbiologie/steekproef.md`), `python scripts/te_controleren.py`.
+- Examenfoto's en ruwe reconstructies gaan nooit online: figuren in vragen zijn eigen SVG-tekeningen (`ui/Visueel.tsx`).

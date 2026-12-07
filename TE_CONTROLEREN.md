@@ -340,3 +340,26 @@ Controleer ze in de labeleditor (`/editor`, vink ‘Posities nagekeken’ aan).
 - `2324aug-32` Wat is de meest waarschijnlijke structuur voor het oligopeptide …? — *Vraag onbruikbaar.*
 - `2324aug-35` Een vraag over het effect van veel tryptofaan waarbij NMD niet plaatsvindt — *Vraag onbruikbaar.*
 - `2324aug-40` Een mRNA ondergaat RNA-editing met behulp van een guide-RNA De sequentie van het mRNA ervoor is … en erna is … Wat is de sequentie van de co — *Vraag onbruikbaar.*
+
+
+# Celbiologie
+
+## Algemeen
+
+- Er is geen officiële antwoordsleutel voor de reconstructies: de antwoorden zijn nagerekend of aan de samenvatting getoetst, niet door een docent nagekeken.
+- Oude examenvragen zijn in eigen woorden herschreven; waar opties of figuren ontbraken zijn ze aangevuld (vermeld bij de vraag).
+- De figuren bij vragen zijn eigen schematische tekeningen, geen examenfoto’s.
+- De standaard examenduur en het aandeel oude vragen (25 %) zijn gokken; pas ze aan op de examenpagina.
+- De stellingenpools, netwerken en vergelijkingstabellen zijn door Claude uit de samenvatting afgeleid.
+- Pregnenolonsulfaat en Duvanal komen in oude examens voor maar niet in de samenvatting.
+
+## Examenvragen met twijfel (8)
+
+- **Een eiwit van de glycocalyx zit alleen met een lipidenanker aan de buitenzijde van de plasmamembraan. Hoe noem je het?** (`cb:ex:glycocalyx-klasse`, augustus 2026) — De reconstructie noemt dit "perifeer extracellulair"; de cursus beschrijft lipide-verankerde eiwitten als aparte klasse.
+- **De niercel secreteert penicilline (een kation) van het bloed naar de urine. De concentratie in de cel is lager dan wat het evenwicht met het bloed zou geven, en in de urine veel hoger dan in de cel. Wat klopt?** (`cb:ex:penicilline-nier`, proefexamen 1) — Gegevens uit de reconstructie aangevuld.
+- **Cyclus van een P-type pomp: 1: E1, 2: E1·ATP·X, 3: E1~P·X, 4: E2–P. In welke stap gebeurt de autofosforylering?** (`cb:ex:e1p-e2p`, januari 2024, proefexamen 1, augustus 2026) — De reconstructie van het proefexamen noemt "stap 3→4" met een eigen nummering van de figuur; hier is de eigen tekening gevolgd.
+- **Een stof verhindert dat gezwollen cellen hun volume herstellen en blokkeert de Cl⁻-stroom die bij zwelling ontstaat. Op welk eiwit werkt ze het waarschijnlijkst?** (`cb:ex:duvanal-lrrc8`, 9 januari 2026, augustus 2026) — De reconstructie noemt de stof Duvanal; die naam staat niet in de samenvatting.
+- **Een oplossing met fosfaatbuffer.** (`cb:ex:fosfaatbuffer`, proefexamen 2) — De exacte startsamenstelling ontbreekt in de reconstructie; antwoord volgens de officiële sleutel.
+- **Bij een patiënt met multiple sclerose is de drempel −60 mV en gaat myeline verloren.** (`cb:ex:ms-saltatie`, 9 januari 2026) — Getallen uit de reconstructie ontbreken gedeeltelijk.
+- **Wat hebben prostaglandine E₂, NO en testosteron gemeen?** (`cb:ex:pge2-no`, 14 januari 2026) — Studenten waren het niet eens over het antwoord van deze reconstructie.
+- **Een membraaneiwit met N-terminus in het cytosol heeft 6 transmembraansegmenten. Noem de stukken 1 (N-terminus) tot 7 (C-terminus). Tussen welke stukken kan een disulfidebrug?** (`cb:ex:disulfide-3-7`, 9 januari 2026) — De reconstructie vermeldt lussen 3 en 7 bij een andere nummering; hier is de vraag met eigen nummering herschreven.

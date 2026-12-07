@@ -3,16 +3,17 @@ import type { Structuur, Figuur, Functievraag, Casus, Volgorde, Hoofdstuk, Grote
 import type { Vaardigheid, Visual } from "../vakken/biochemie/types";
 import { woorden, controleerAntwoord, controleerMeervoud, controleerVolgorde, controleerKlik, type Oordeel } from "./check";
 
+import type { CelVisual, Vaardigheid as CelVaardigheid } from "../vakken/celbiologie/types";
 export type Vorm = "mc" | "typ" | "klik" | "kaart" | "multi" | "volgorde" | "open" | "serie" | "bespreek" | "matrix";
-export type VraagType = "fig-benoem" | "fig-klik" | "eigenschap" | "omgekeerd" | "functioneel" | "casus" | "volgorde" | "etymologie" | "letop" | "verwar" | "open" | "inhoud" | "serie" | "bespreek" | "stelling" | "beschrijving" | "gov" | "tweestellingen" | "bio";
-export type Soort = "figuren" | "origo" | "insertie" | "innervatie" | "functie" | "klinisch" | "letop" | "overig" | Vaardigheid;
+export type VraagType = "fig-benoem" | "fig-klik" | "eigenschap" | "omgekeerd" | "functioneel" | "casus" | "volgorde" | "etymologie" | "letop" | "verwar" | "open" | "inhoud" | "serie" | "bespreek" | "stelling" | "beschrijving" | "gov" | "tweestellingen" | "bio" | "cel";
+export type Soort = "figuren" | "origo" | "insertie" | "innervatie" | "functie" | "klinisch" | "letop" | "overig" | Vaardigheid | CelVaardigheid;
 export const SOORTEN: Soort[] = ["origo", "insertie", "innervatie", "functie", "klinisch", "figuren", "letop", "overig"];
 export const VRAAGTYPE_LABEL: Record<VraagType, string> = {
   "fig-benoem": "Figuur benoemen", "fig-klik": "Klik op de figuur", eigenschap: "Eigenschap", omgekeerd: "Omgekeerde eigenschap",
   functioneel: "Functioneel", casus: "Casus", volgorde: "Volgorde/lagen", etymologie: "Etymologie", letop: "Let op", verwar: "Verwarringspaar",
   open: "Open: benoem + functie", inhoud: "Kennis (kaart)",
   serie: "Examenstijl: benoem genummerde structuren", bespreek: "Examenstijl: bespreek (origo, bezenuwing, symptomen)",
-  bio: "Biochemie", tweestellingen: "Examenstijl: twee stellingen (juist/fout)", gov: "Examenstijl: grote open vraag (bespreek de anatomie van…)", stelling: "Examenstijl: welke stelling klopt niet?", beschrijving: "Examenstijl: herken uit beschrijving",
+  bio: "Biochemie", cel: "Celbiologie", tweestellingen: "Examenstijl: twee stellingen (juist/fout)", gov: "Examenstijl: grote open vraag (bespreek de anatomie van…)", stelling: "Examenstijl: welke stelling klopt niet?", beschrijving: "Examenstijl: herken uit beschrijving",
 };
 
 export type Ctx = {
@@ -213,7 +214,7 @@ export function contrastProps(a: Structuur, b: Structuur): string[] {
 
 // ---------- vragen ----------
 export type Optie = { id: string; tekst: string };
-export type FiguurWeergave = { id: string; bestand: string; titel: string; map?: "figs" | "figs-bio"; maskers?: { x: number; y: number; w: number; h: number }[]; marker?: { x: number; y: number }; doel?: { x: number; y: number }; markers?: { x: number; y: number; label: string }[] };
+export type FiguurWeergave = { id: string; bestand: string; titel: string; map?: "figs" | "figs-bio" | "figs-cel"; maskers?: { x: number; y: number; w: number; h: number }[]; marker?: { x: number; y: number }; doel?: { x: number; y: number }; markers?: { x: number; y: number; label: string }[] };
 
 export type Vraag = {
   kaartId: string;
@@ -245,9 +246,13 @@ export type Vraag = {
   typeLabel?: string;
   hoofdstukLabel?: string;
   uitleg?: string;
-  lees?: { sectie: string; zin?: string };
+  lees?: { sectie: string; zin?: string; basis?: string };
   visual?: Visual;
   teControleren?: string;
+  /** Figuur of grafiek van celbiologie. */
+  celVisual?: CelVisual;
+  /** Toon na het antwoorden waarom élke optie fout is. */
+  toonAlleHints?: boolean;
   /** Gerichte uitleg per foute optie. */
   hints?: Record<string, string>;
   /** Misvatting die achter een foute optie zit (voor het rapport). */
@@ -270,7 +275,7 @@ export type Invoer =
 
 export type Beoordeling = { punten: number; oordeel: Oordeel; blanco?: boolean; toelichting?: string };
 
-export type MaakOpties = { vorm?: Vorm | "auto"; rng?: Rng; aantalOpties?: number; sterk?: boolean; aantalItems?: number; bioVorm?: "niet" | "klopt" | "stellingen" | "invul" };
+export type MaakOpties = { vorm?: Vorm | "auto"; rng?: Rng; aantalOpties?: number; sterk?: boolean; aantalItems?: number; bioVorm?: "niet" | "klopt" | "stellingen" | "invul"; moeilijkheid?: 1 | 2 | 3; slepen?: boolean };
 
 const eigenLabel = (p: string) => PROP_LABEL[p] ?? p;
 

@@ -8,6 +8,19 @@ import BioExamen from "./vakken/biochemie/paginas/Examen";
 import BioRapport from "./vakken/biochemie/paginas/Rapport";
 import RekenTrainer from "./vakken/biochemie/paginas/Reken";
 import Padkaarten from "./vakken/biochemie/paginas/Paden";
+import CelStart from "./vakken/celbiologie/paginas/Start";
+import CelSessie from "./vakken/celbiologie/paginas/Sessie";
+import { GroteLijn as CelGroteLijn, Inhoudstafel as CelInhoud, LeesSectie as CelLeesSectie } from "./vakken/celbiologie/paginas/Lezen";
+import CelOefenen from "./vakken/celbiologie/paginas/Oefenen";
+import CelExamen from "./vakken/celbiologie/paginas/Examen";
+import CelRapport from "./vakken/celbiologie/paginas/Rapport";
+import { Trainer as CelTrainer, TrainerKeuze } from "./vakken/celbiologie/paginas/Trainer";
+import FormulariumKnop from "./vakken/celbiologie/ui/Formularium";
+import CelCasussen from "./vakken/celbiologie/paginas/Casussen";
+import CelRekenaar from "./vakken/celbiologie/paginas/Rekenaar";
+import CelNetwerk from "./vakken/celbiologie/paginas/Netwerk";
+import CelTopologie from "./vakken/celbiologie/paginas/Topologie";
+import CelVergelijk from "./vakken/celbiologie/paginas/Vergelijk";
 import type { Vak } from "./lib/vakken";
 import Home from "./pages/Home";
 import SessiePage from "./pages/SessiePage";
@@ -40,9 +53,20 @@ const bioNav = [
   { to: "/instellingen", label: "Instellingen", icon: "⚙️" },
 ];
 
+const celNav = [
+  { to: "/cel", label: "Start", icon: "🏠", end: true },
+  { to: "/cel/lezen", label: "Lezen", icon: "📖" },
+  { to: "/cel/oefenen", label: "Oefenen", icon: "🎯" },
+  { to: "/cel/examen", label: "Examen", icon: "📝" },
+  { to: "/cel/rapport", label: "Rapport", icon: "📊" },
+  { to: "/cel/trainer", label: "Trainers", icon: "🧮" },
+  { to: "/instellingen", label: "Instellingen", icon: "⚙️" },
+];
+
 const VAKKEN: { id: Vak; label: string; to: string }[] = [
   { id: "anatomie", label: "Anatomie", to: "/" },
   { id: "biochemie", label: "Biochemie", to: "/bio" },
+  { id: "celbiologie", label: "Celbio", to: "/cel" },
 ];
 
 function Vakkeuze({ vak }: { vak: Vak }) {
@@ -61,10 +85,11 @@ function Vakkeuze({ vak }: { vak: Vak }) {
 function useVak(): Vak {
   const { pathname } = useLocation();
   const navigeer = useNavigate();
-  const [opgeslagen] = useState(() => (localStorage.getItem("vak") === "biochemie" ? "biochemie" : "anatomie") as Vak);
+  const [opgeslagen] = useState(() => (VAKKEN.find((v) => v.id === localStorage.getItem("vak"))?.id ?? "anatomie") as Vak);
   const [vak, setVak] = useState<Vak>(opgeslagen);
-  const uitRoute: Vak | null = pathname === "/bio" || pathname.startsWith("/bio/") ? "biochemie" : pathname === "/instellingen" ? null : "anatomie";
-  useEffect(() => { if (pathname === "/" && opgeslagen === "biochemie") navigeer("/bio", { replace: true }); }, []);
+  const onder = (basis: string) => pathname === basis || pathname.startsWith(basis + "/");
+  const uitRoute: Vak | null = onder("/bio") ? "biochemie" : onder("/cel") ? "celbiologie" : pathname === "/instellingen" ? null : "anatomie";
+  useEffect(() => { if (pathname === "/" && opgeslagen !== "anatomie") navigeer(VAKKEN.find((v) => v.id === opgeslagen)!.to, { replace: true }); }, []);
   useEffect(() => { if (uitRoute) { setVak(uitRoute); localStorage.setItem("vak", uitRoute); } }, [uitRoute]);
   return uitRoute ?? vak;
 }
@@ -72,7 +97,8 @@ function useVak(): Vak {
 export default function App() {
   const vak = useVak();
   const bio = vak === "biochemie";
-  const items = bio ? bioNav : nav;
+  const cel = vak === "celbiologie";
+  const items = cel ? celNav : bio ? bioNav : nav;
   return (
     <div className="flex min-h-screen flex-col md:flex-row">
       <div className="border-b border-slate-200 bg-white px-3 py-2 dark:border-slate-700 dark:bg-slate-800 md:hidden"><Vakkeuze vak={vak} /></div>
@@ -85,7 +111,7 @@ export default function App() {
               <span>{n.icon}</span>{n.label}
             </NavLink>
           ))}
-          {import.meta.env.DEV && !bio && <NavLink to="/editor" className={({ isActive }) => `flex items-center gap-2 rounded-lg px-3 py-2 text-sm ${isActive ? "bg-teal-100 font-semibold dark:bg-teal-900/50" : "hover:bg-slate-100 dark:hover:bg-slate-700"}`}><span>✏️</span>Labeleditor</NavLink>}
+          {import.meta.env.DEV && !bio && !cel && <NavLink to="/editor" className={({ isActive }) => `flex items-center gap-2 rounded-lg px-3 py-2 text-sm ${isActive ? "bg-teal-100 font-semibold dark:bg-teal-900/50" : "hover:bg-slate-100 dark:hover:bg-slate-700"}`}><span>✏️</span>Labeleditor</NavLink>}
         </nav>
       </aside>
       <main className="mx-auto w-full max-w-3xl flex-1 p-4 pb-24 md:pb-8">
@@ -100,6 +126,21 @@ export default function App() {
           <Route path="/structuur/:id" element={<StructuurPage />} />
           <Route path="/editor" element={<EditorPage />} />
           <Route path="/instellingen" element={<InstellingenPage />} />
+          <Route path="/cel" element={<CelStart />} />
+          <Route path="/cel/sessie" element={<CelSessie />} />
+          <Route path="/cel/lezen" element={<CelInhoud />} />
+          <Route path="/cel/lezen/:sectie" element={<CelLeesSectie />} />
+          <Route path="/cel/grote-lijn" element={<CelGroteLijn />} />
+          <Route path="/cel/oefenen" element={<CelOefenen />} />
+          <Route path="/cel/examen" element={<CelExamen />} />
+          <Route path="/cel/rapport" element={<CelRapport />} />
+          <Route path="/cel/trainer" element={<TrainerKeuze />} />
+          <Route path="/cel/trainer/:welke" element={<CelTrainer />} />
+          <Route path="/cel/rekenaar" element={<CelRekenaar />} />
+          <Route path="/cel/netwerk" element={<CelNetwerk />} />
+          <Route path="/cel/topologie" element={<CelTopologie />} />
+          <Route path="/cel/vergelijk" element={<CelVergelijk />} />
+          <Route path="/cel/casussen" element={<CelCasussen />} />
           <Route path="/bio" element={<BioStart />} />
           <Route path="/bio/sessie" element={<BioSessie />} />
           <Route path="/bio/lezen" element={<Inhoudstafel />} />
@@ -112,13 +153,14 @@ export default function App() {
           <Route path="/bio/paden" element={<Padkaarten />} />
         </Routes>
       </main>
+      {cel && <FormulariumKnop />}
       <nav className="fixed inset-x-0 bottom-0 z-10 flex border-t border-slate-200 bg-white pb-[env(safe-area-inset-bottom)] dark:border-slate-700 dark:bg-slate-800 md:hidden">
         {items.slice(0, 5).map((n) => (
           <NavLink key={n.to} to={n.to} end={n.end} className={({ isActive }) => `flex flex-1 flex-col items-center py-2 text-[11px] ${isActive ? "font-semibold text-teal-700 dark:text-teal-300" : "text-slate-500"}`}>
             <span className="text-lg">{n.icon}</span>{n.label}
           </NavLink>
         ))}
-        <NavLink to={bio ? "/bio" : "/overzicht"} end={bio} className={({ isActive }) => `flex flex-1 flex-col items-center py-2 text-[11px] ${isActive ? "font-semibold text-teal-700" : "text-slate-500"}`}><span className="text-lg">⋯</span>Meer</NavLink>
+        <NavLink to={cel ? "/cel" : bio ? "/bio" : "/overzicht"} end={bio || cel} className={({ isActive }) => `flex flex-1 flex-col items-center py-2 text-[11px] ${isActive ? "font-semibold text-teal-700" : "text-slate-500"}`}><span className="text-lg">⋯</span>Meer</NavLink>
       </nav>
     </div>
   );

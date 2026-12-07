@@ -1,3 +1,4 @@
+import CelVisueel from "../vakken/celbiologie/ui/Visueel";
 import { useEffect, useRef, useState } from "react";
 import { Link } from "react-router-dom";
 import FiguurView from "./FiguurView";
@@ -155,10 +156,18 @@ export function Feedback({ vraag, b, ezel, ctx, gegeven, gekozen }: { vraag: Vra
       {b?.blanco && <p className="font-semibold text-slate-500">Blanco</p>}
       {vraag.vorm === "serie" || vraag.vorm === "matrix" ? null : gegeven ? <p className="text-slate-500">Jouw antwoord: {gegeven}</p> : null}
       {vraag.vorm === "bespreek" ? <ul className="list-disc space-y-1 pl-5">{vraag.checklist?.map((c) => <li key={c.label}><span className="font-medium">{c.label}:</span> {c.tekst}</li>)}</ul> : vraag.vorm === "serie" || vraag.vorm === "matrix" ? null : <p className="whitespace-pre-line"><span className="font-medium">Juiste antwoord:</span> {vraag.antwoordTekst}</p>}
-      {gekozen && vraag.hints?.[gekozen] && <p className="rounded bg-rose-50 p-2 text-rose-900 dark:bg-rose-900/30 dark:text-rose-100">{vraag.hints[gekozen]}</p>}
+      {!vraag.toonAlleHints && gekozen && vraag.hints?.[gekozen] && <p className="rounded bg-rose-50 p-2 text-rose-900 dark:bg-rose-900/30 dark:text-rose-100">{vraag.hints[gekozen]}</p>}
       {vraag.uitleg && <p className="whitespace-pre-line"><span className="font-medium">Uitleg:</span> {vraag.uitleg}</p>}
+      {vraag.toonAlleHints && vraag.hints && Object.keys(vraag.hints).length > 0 && (
+        <details open={!!gekozen && !!vraag.hints[gekozen]}>
+          <summary className="cursor-pointer font-medium">Waarom de andere opties fout zijn</summary>
+          <ul className="mt-1 space-y-1">
+            {vraag.opties?.map((o, i) => vraag.hints![o.id] && <li key={o.id} className={o.id === gekozen ? "rounded bg-rose-50 p-2 text-rose-900 dark:bg-rose-900/30 dark:text-rose-100" : "px-2"}><b>{i + 1}. {o.tekst}</b> — {vraag.hints![o.id]}</li>)}
+          </ul>
+        </details>
+      )}
       {vraag.teControleren && <p className="rounded bg-amber-50 p-2 text-amber-900 dark:bg-amber-900/30 dark:text-amber-100">⚠ Te controleren: {vraag.teControleren}</p>}
-      {vraag.lees && <p><Link className="font-medium text-teal-700 underline dark:text-teal-400" to={`/bio/lezen/${vraag.lees.sectie}${vraag.lees.zin ? `?zin=${encodeURIComponent(vraag.lees.zin)}` : ""}`}>Lees dit na →</Link></p>}
+      {vraag.lees && <p><Link className="font-medium text-teal-700 underline dark:text-teal-400" to={`${vraag.lees.basis ?? "/bio"}/lezen/${vraag.lees.sectie}${vraag.lees.zin ? `?zin=${encodeURIComponent(vraag.lees.zin)}` : ""}`}>Lees dit na →</Link></p>}
       {vraag.functieTekst && <p><span className="font-medium">Functie/betekenis:</span> {vraag.functieTekst}</p>}
       <p className="text-slate-600 dark:text-slate-400">Bron: {vraag.bron}{bronLink && <> · <Link className="underline" to={bronLink}>structuur bekijken</Link></>}</p>
       {vraag.letOp?.map((t, i) => <p key={i} className="rounded bg-amber-50 p-2 text-amber-900 dark:bg-amber-900/30 dark:text-amber-100">⚠ Let op: {t}</p>)}
@@ -247,6 +256,7 @@ export default function VraagRunner({ vraag, ctx, onKlaar, fsrsKnoppen = true, e
         </div>
       )}
       {v.visual && <Visueel visual={v.visual} />}
+      {v.celVisual && <CelVisueel visual={v.celVisual} />}
       <VraagInvoer vraag={v} st={st} set={set} vergrendeld={gecheckt} />
       {gecheckt && v.vorm === "serie" && <SerieFeedback vraag={v} teksten={st.serie} />}
       {gecheckt && bespreek && (
