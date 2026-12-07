@@ -4,8 +4,9 @@ import { maakVraag, type Ctx, type KaartSpec, type MaakOpties, type Vraag } from
 import { maakBioVraag } from "../vakken/biochemie/kaarten";
 import { maakCelVraag } from "../vakken/celbiologie/kaarten";
 import { maakHistoVraag } from "../vakken/histologie/kaarten";
+import { maakPsyVraag } from "../vakken/psychologie/kaarten";
 
-export type Vak = "anatomie" | "biochemie" | "celbiologie" | "histologie";
+export type Vak = "anatomie" | "biochemie" | "celbiologie" | "histologie" | "psychologie";
 
 export const BIO_PREFIX = "bc:";
 export const isBioKaart = (id: string) => id.startsWith(BIO_PREFIX);
@@ -13,7 +14,11 @@ export const CEL_PREFIX = "cb:";
 export const isCelKaart = (id: string) => id.startsWith(CEL_PREFIX);
 export const HISTO_PREFIX = "hs:";
 export const isHistoKaart = (id: string) => id.startsWith(HISTO_PREFIX);
-export const vakVan = (id: string): Vak => (isBioKaart(id) ? "biochemie" : isCelKaart(id) ? "celbiologie" : isHistoKaart(id) ? "histologie" : "anatomie");
+export const PSY_PREFIX = "ps:";
+export const isPsyKaart = (id: string) => id.startsWith(PSY_PREFIX);
+export const vakVan = (id: string): Vak => (isBioKaart(id) ? "biochemie" : isCelKaart(id) ? "celbiologie" : isHistoKaart(id) ? "histologie" : isPsyKaart(id) ? "psychologie" : "anatomie");
+
+export const isPsyExamen = (e: { config: unknown }) => (e.config as { vak?: string } | null)?.vak === "psychologie";
 
 export const isHistoExamen = (e: { config: unknown }) => (e.config as { vak?: string } | null)?.vak === "histologie";
 
@@ -22,6 +27,7 @@ export const isCelExamen = (e: { config: unknown }) => (e.config as { vak?: stri
 export const isBioExamen = (e: { config: unknown }) => (e.config as { vak?: string } | null)?.vak === "biochemie";
 
 export function maakVraagVoor(spec: KaartSpec, ctx: Ctx, opt: MaakOpties = {}): Vraag | null {
+  if (spec.type === "psy") return maakPsyVraag(spec, opt);
   if (spec.type === "cel") return maakCelVraag(spec, opt);
   if (spec.type === "histo") return maakHistoVraag(spec, opt);
   return spec.type === "bio" ? maakBioVraag(spec, opt) : maakVraag(spec, ctx, opt);

@@ -9,6 +9,8 @@ import type { Vak } from "../lib/vakken";
 import { VAKKEN, type VakInfo } from "../vakken/register";
 import { BIO_SPECS } from "../vakken/biochemie/kaarten";
 import { planBio, useBioInstellingen, useLeesStatus } from "../vakken/biochemie/opslag";
+import { PSY_SPECS } from "../vakken/psychologie/kaarten";
+import { binnenSelectie, planPsy, usePsyInstellingen } from "../vakken/psychologie/opslag";
 import { CEL_SPECS } from "../vakken/celbiologie/kaarten";
 import { planCel, useCelInstellingen } from "../vakken/celbiologie/opslag";
 import { HISTO_SPECS } from "../vakken/histologie/kaarten";
@@ -65,8 +67,18 @@ function useHisto(): Stand {
   }, [klaar, instKlaar, kaarten, inst]);
 }
 
+function usePsy(): Stand {
+  const { kaarten, map, klaar } = useKaarten(0, "psychologie");
+  const [inst, , instKlaar] = usePsyInstellingen();
+  return useMemo(() => {
+    if (!klaar || !instKlaar) return null;
+    const ids = PSY_SPECS.filter((s) => binnenSelectie(s, inst)).map((s) => s.id);
+    return stand(planPsy(inst, map).volgorde.length, ids, kaarten.map((k) => k.id), inst.examendatum, inst.startdatum);
+  }, [klaar, instKlaar, kaarten, inst]);
+}
+
 /** Een nieuw vak moet hier zijn stand aanleveren; TypeScript dwingt dat af. */
-const STAND: Record<Vak, () => Stand> = { anatomie: useAnatomie, biochemie: useBio, celbiologie: useCel, histologie: useHisto };
+const STAND: Record<Vak, () => Stand> = { anatomie: useAnatomie, biochemie: useBio, celbiologie: useCel, histologie: useHisto, psychologie: usePsy };
 
 function VakKaart({ vak }: { vak: VakInfo }) {
   const useStand = STAND[vak.id];

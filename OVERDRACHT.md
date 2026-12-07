@@ -45,3 +45,6 @@ Code in `src/vakken/celbiologie/`, routes `/cel`. 193 generatoren in examenstijl
 
 ## Histologie (vierde vak)
 Code in `src/vakken/histologie/`, routes `/histo`. Preparatenbank met 164 foto's uit dia's en werkzitting, gegenereerde foto- en kennisvragen, oude examenvragen, Atlas, Werkzitting, Kijkwijzer, Lezen en proefexamen (20 MC). Architectuur: sectie "Histologie" in `CLAUDE.md`; status: `PROGRESS.md`; analyse: `EXAMENANALYSE_HISTOLOGIE.md`. **Nog niet gepubliceerd**: eerst toestemming van de gebruiker voor de foto's.
+
+## Psychologie (vijfde vak)
+Code in `src/vakken/psychologie/`, routes `/psy`. Situaties waarin je het juiste begrip herkent, generatoren, oude examenvragen, lezen, begrippenkaarten, proefexamen (30 MC, +1 / −1/3) en rapport. Architectuur: sectie "Psychologie" in `CLAUDE.md`; status: `PROGRESS.md`; analyse: `EXAMENANALYSE_PSYCHOLOGIE.md`; twijfelgevallen: `TE_CONTROLEREN.md`. Gepubliceerd, met dia-uitsneden, op vraag van de gebruiker.

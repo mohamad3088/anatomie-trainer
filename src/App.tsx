@@ -11,6 +11,13 @@ import BioExamen from "./vakken/biochemie/paginas/Examen";
 import BioRapport from "./vakken/biochemie/paginas/Rapport";
 import RekenTrainer from "./vakken/biochemie/paginas/Reken";
 import Padkaarten from "./vakken/biochemie/paginas/Paden";
+import PsyStart from "./vakken/psychologie/paginas/Start";
+import PsySessie from "./vakken/psychologie/paginas/Sessie";
+import { GroteLijn as PsyGroteLijn, Inhoudstafel as PsyInhoud, LeesSectie as PsyLeesSectie } from "./vakken/psychologie/paginas/Lezen";
+import PsyOefenen from "./vakken/psychologie/paginas/Oefenen";
+import PsyExamen from "./vakken/psychologie/paginas/Examen";
+import PsyRapport from "./vakken/psychologie/paginas/Rapport";
+import { BegrippenKaart, BegrippenLijst } from "./vakken/psychologie/paginas/Begrippen";
 import CelStart from "./vakken/celbiologie/paginas/Start";
 import CelSessie from "./vakken/celbiologie/paginas/Sessie";
 import { GroteLijn as CelGroteLijn, Inhoudstafel as CelInhoud, LeesSectie as CelLeesSectie } from "./vakken/celbiologie/paginas/Lezen";
@@ -89,6 +96,16 @@ export default function App() {
           <Route path="/histo/werkzitting/:nr" element={<WerkzittingPreparaat />} />
           <Route path="/histo/kijkwijzer" element={<Kijkwijzer />} />
           <Route path="/histo/editor" element={<HistoEditor />} />
+          <Route path="/psy" element={<PsyStart />} />
+          <Route path="/psy/sessie" element={<PsySessie />} />
+          <Route path="/psy/lezen" element={<PsyInhoud />} />
+          <Route path="/psy/lezen/:sectie" element={<PsyLeesSectie />} />
+          <Route path="/psy/grote-lijn" element={<PsyGroteLijn />} />
+          <Route path="/psy/begrippen" element={<BegrippenLijst />} />
+          <Route path="/psy/begrippen/:familie" element={<BegrippenKaart />} />
+          <Route path="/psy/oefenen" element={<PsyOefenen />} />
+          <Route path="/psy/examen" element={<PsyExamen />} />
+          <Route path="/psy/rapport" element={<PsyRapport />} />
           <Route path="/cel" element={<CelStart />} />
           <Route path="/cel/sessie" element={<CelSessie />} />
           <Route path="/cel/lezen" element={<CelInhoud />} />

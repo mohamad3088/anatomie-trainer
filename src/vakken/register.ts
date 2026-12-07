@@ -73,6 +73,18 @@ export const VAKKEN: VakInfo[] = [
       { to: "/cel/trainer", label: "Trainers", icon: "🧮" },
     ],
   },
+  {
+    id: "psychologie", naam: "Psychologie", kort: "Psy", icon: "🧠", basis: "/psy", sessie: "/psy/sessie",
+    uitleg: "Begrippen herkennen in situaties",
+    paginas: [
+      { to: "/psy", label: "Start", icon: "🏠", end: true },
+      { to: "/psy/lezen", label: "Lezen", icon: "📖" },
+      { to: "/psy/oefenen", label: "Oefenen", icon: "🎯" },
+      { to: "/psy/examen", label: "Examen", icon: "📝" },
+      { to: "/psy/rapport", label: "Rapport", icon: "📊" },
+      { to: "/psy/begrippen", label: "Begrippen", icon: "🔀" },
+    ],
+  },
 ];
 
 /** Welk vak hoort bij deze route? null = geen vak (vakkenoverzicht of instellingen). */

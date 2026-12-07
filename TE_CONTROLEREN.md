@@ -333,3 +333,65 @@ De reconstructie gaf niet alle opties; de ontbrekende afleiders komen uit de sam
 De punten zijn op zicht geplaatst. Kijk ze na in de labeleditor (`/histo/editor` in `npm run dev`) en vink ‘Posities nagekeken’ aan.
 
 H1_074_2, H1_076_1, H1_078_1, H1_079_1, H1_079_3, H1_104_1, H3_012_1, H3_012_2, H3_012_3, H3_018_1, H3_022_2, H4_016_1, H4_018_1, H4_019_1, H4_029_1, H4_029_2, H4_030_1, H4_030_2, H4_031_1, H4_031_2, H4_032_1, H4_033_1, H4_034_1, H4_037_1, H4_037_2, H4_038_1, H4_039_1, H4_039_2, H4_040_1, H4_044_1, H4_045_1, H5_010_2, H5_015_1, H5_016_1, H5_017_1, H5_018_1, H5_019_1, H5_020_1, H5_024_2, H5_025_2, H5_026_1, H5_032_1, H5_032_2, H5_033_1, H6_007_1, H6_012_1, H6_013_1, H6_016_1, H6_017_1, H6_018_1, H6_019_1, H6_023_1, H6_023_3, H6_029_1, H6_029_2, H6_031_1, H6_031_2, H6_033_1, H6_034_1, H6_035_1, H6_035_2, H6_042_1, H6_046_1, H6_047_1, H6_049_1, H6_050_1a, H6_050_1b, H6_053_1, H6_055_1, H6_056_2, H6_059_1, H6_059_2, H6_059_3, H6_062_1, H6_066_1, H6_070_1, H7_012_1, H7_013_1, H7_014_1, H7_015_1, H7_016_1, H7_019_1, H7_019_3, H7_020_1, H7_030_1a, H7_030_1b, H7_030_2, H7_033_1, H7_040_1, H7_045_1, H7_050_1, H7_052_2, H8_007_1, H8_008_1, H8_009_1, H8_011_1, H8_016_1, H8_029_1, H8_031_1, H8_034_2, H8_040_1, H8_043_1, H8_044_1, H8_046_1, H9_007_2, H9_008_1, H9_015_2, H9_018_1, H9_020_1, H9_023_1, H9_026_2, H9_028_3, H9_029_4, H9_030_1, H9_036_1, H9_037_1, H9_038_1, H9_039_1, H9_040_1, H9_041_1, H9_048_1, H9_048_2, H9_050_1a, H9_050_1b, H9_051_1, H9_052_1, H9_054_2, H9_054_3, WZ1, WZ2, WZ3a, WZ3b, WZ4, WZ5, WZ6, WZ7, WZ8a, WZ8b, WZ9, WZ10, WZ11a, WZ11b, WZ12, WZ13, WZ14
+
+# Psychologie
+
+## Algemeen
+
+- Er is geen officiële antwoordsleutel voor de reconstructies: de antwoorden zijn aan de samenvatting getoetst, niet door een docent nagekeken.
+- Oude examenvragen zijn in eigen woorden herschreven; waar opties ontbraken zijn ze aangevuld.
+- De examendatum (18 januari 2027) en de duur van het proefexamen (60 minuten) zijn schattingen; pas ze aan in de instellingen en op de examenpagina.
+- De situaties, vragen en stellingen zijn door Claude geschreven op basis van de samenvatting en niet door een docent nagekeken.
+- H6 en H7 steunen alleen op de dia’s (zo ook de samenvatting).
+- H10 deel 5 (denkfouten, psychologie van de arts) volgt na de les van 8 december en ontbreekt nog.
+
+## Vragen met twijfel (48)
+
+- **Lies drinkt al maanden een koffie telkens als ze haar laptop openklapt om te studeren. Nu krijgt ze zin in koffie zodra ze de laptop openklapt. Wat is de juiste benoeming?** (`ps:ex:laptop-koffie`) — In de discussie werd betwist of “zin” als CR telt; volgens H5 is craving een geconditioneerde reactie.
+- **Wat beschrijft extinctie het best?** (`ps:ex:extinctie-def`) — De reconstructie van de opties was onduidelijk (januari 2025).
+- **Welk voorbeeld toont negatieve straf?  A. Een meisje schreeuwt omdat ze eerst haar groenten moet eten voor ze een dessert krijgt; papa gaat er niet op in. B. Schrikdraad houdt paarden binnen de wei. C. Een student draagt een rode trui omdat zijn vorige examen daarmee goed ging.** (`ps:ex:negstraf-geen`) — Studenten twijfelden bij de groentenvariant; het officiële antwoord is niet bekend.
+- **Welk voorbeeld toont negatieve straf?** (`ps:ex:negstraf-huisarts`) — Een boete is strikt genomen ook negatieve straf (geld afnemen); het bedoelde antwoord was de huisartsvariant.
+- **Voor welk verschijnsel biedt de pijnpoorttheorie op zich géén verklaring?** (`ps:ex:poort-geenverklaring`) — Onvolledige reconstructie van vóór 2023.
+- **Een onderzoeker toont studenten in het labo video’s van spinnen en besluit daaruit hoe mensen met een spinnenfobie in het dagelijks leven reageren. Wat is het grootste probleem?** (`ps:ex:spinnen-valkuil`) — Onvolledige reconstructie; studenten kozen verschillend.
+- **Welke vraag uit de filosofie draait rond nativisme?** (`ps:ex:nativisme`) — De vraagstam was in de reconstructie niet volledig.
+- **Welke onderzoeksvraag past het best bij de vergelijkende (comparatieve) psychologie?** (`ps:ex:comparatief`) — Onzeker gereconstrueerd (januari 2026).
+- **Wat typeert het klassieke (biomedische) ziektemodel?** (`ps:ex:klachtenmodel`) — De opties waren in de reconstructie onduidelijk.
+- **Een juf vraagt haar klas om zelf een cadeautje voor moederdag te bedenken; ze geeft enkele ideeën en papa mag helpen. In welke fase van Erikson zitten deze kinderen het waarschijnlijkst?** (`ps:ex:moederdag`) — Studenten twijfelden tussen kleuter- en lagereschoolfase.
+- **Een peuter van 21 maanden komt voor het eerst in een binnenspeeltuin. Hij blijft naast zijn moeder, speelt alleen als zij meedoet en komt meteen terug als ze gaat zitten. Welk type past het meest bij deze beschrijving?** (`ps:ex:gehecht-speeltuin`) — Voorbeeldvraag zonder officieel antwoord; één keer observeren is mager voor een type.
+- **Wat klopt NIET over gedesorganiseerde gehechtheid?** (`ps:ex:gehecht-desorg`) — Een deel van de studenten koos een andere optie.
+- **Wat klopt NIET over theory of mind?** (`ps:ex:tom-conservatie`) — De opties waren niet eenduidig gereconstrueerd.
+- **Wat is GEEN voorbeeld van een beperking van het denken van de kleuter?** (`ps:ex:kleuter-rigiditeit`) — De formulering van de vraag was onduidelijk.
+- **Uit dierproeven blijkt dat vroege ervaringen de latere stressgevoeligheid mee bepalen. Welke conclusie kun je daaruit NIET zomaar trekken?** (`ps:ex:dieren-vroegestress`) — Onvolledige reconstructie van vóór 2023.
+- **Welke volgorde past bij de theorie van James en Lange?** (`ps:ex:james-lange`) — De opties waren onvolledig gereconstrueerd.
+- **Proefpersonen krijgen adrenaline ingespoten en komen in een neutrale of emotionele situatie. Welke uitspraak klopt NIET?** (`ps:ex:adrenaline-schachter`) — Opties deels gereconstrueerd.
+- **Welke functie van emoties zie je het duidelijkst wanneer een baby huilt?** (`ps:ex:huilen-baby`) — Zeer onvolledige reconstructie.
+- **Je zoekt een naam die je zeker kende. Even later schiet hij je toch te binnen. Wat was er aan de hand?** (`ps:ex:niet-ophalen`) — Betwiste reconstructie (januari 2026).
+- **Proefpersonen zien een filmpje van een botsing. Wie de vraag krijgt hoe snel de auto’s waren toen ze “op elkaar knalden”, schat hoger en “herinnert” zich later vaker glasscherven. Welk verschijnsel is dit vooral?** (`ps:ex:autocrash`) — In de reconstructie stonden andere optienamen (framing, misattributie, vividness); volgens H4 is dit suggestibiliteit.
+- **Wat wordt NIET verklaard door het idee van een gedistribueerd (netwerk)geheugen?** (`ps:ex:gedistribueerd-niet`) — Studenten kozen verschillend.
+- **Waarom helpt het zonenummer 016 om een Leuvens telefoonnummer op te halen?** (`ps:ex:nummer-016`) — De opties waren onvolledig.
+- **Wat klopt NIET over heuristieken (vuistregels)?** (`ps:ex:heuristiek-fout`) — Hoort bij het deel over denkfouten, dat nog niet in de samenvatting staat (les 8/12).
+- **Na een eerste indruk van iemand is het moeilijk die nog bij te stellen. Welke denkfout is dit?** (`ps:ex:anker`) — Denkfouten komen in H10 pas na de les van 8/12 in de samenvatting.
+- **Artsen onthouden een zeldzame, dramatische casus veel beter dan de vele gewone, en overschatten daarna hoe vaak die voorkomt. Welke denkfout?** (`ps:ex:vivid`) — Vraagstam gereconstrueerd uit de opties; controleer na de les van 8/12.
+- **Een beginnende arts schrijft ook voor omdat “een dokter nu eenmaal iets meegeeft”. Hoe heet die invloed?** (`ps:ex:rolvervulling`) — Uit het deel van prof. Vandenberghe dat nog niet in de samenvatting staat (les 8/12).
+- **Welke uitspraak is FOUT?** (`ps:ex:ses-fout`) — Op het examen betwist (twee mogelijke antwoorden); het deel over alcohol en opleiding staat niet expliciet in H6.
+- **Een grootschalige vaccinatiecampagne voor de hele bevolking tijdens een pandemie is een voorbeeld van …** (`ps:ex:vaccin-campagne`) — Deze vraag werd op het examen geneutraliseerd.
+- **Huisartsen verwijzen mensen met een verhoogd risico (maar zonder ziekte) naar een beweegcoach. Welke preventie is dit het best?** (`ps:ex:beweegcoach`) — Selectief tegenover geïndiceerd was betwist.
+- **Welke determinant hoort NIET bij het model van beredeneerd/gepland gedrag, toegepast op je laten testen?** (`ps:ex:asu-bgm`) — Voorbeeldvraag zonder officieel antwoord; “waargenomen” controle hoort wél in het model.
+- **Welke uitspraak past bij het model van beredeneerd gedrag?** (`ps:ex:intentie`) — De opties waren onvolledig; studenten twijfelden over de sterkte van het verband intentie-gedrag.
+- **Een patiënt wil afvallen en vraagt zijn huisarts welke sport hij het best zou doen; hij heeft nog niets gekozen of gepland. De arts en patiënt overlopen samen concrete mogelijkheden om volgende maand te starten. In welk stadium zit hij?** (`ps:ex:ttm-sport`) — De originele casus was dubbelzinnig (contemplatie of voorbereiding).
+- **Voor een Vlaamse antirookcampagne zocht men in databanken wie rookt, en nam dan een succesvol Amerikaans pakket van folders en lessen over. Het effect bleef uit. Welke stap werd het waarschijnlijkst overgeslagen?** (`ps:ex:campagne-vs`) — Sommige studenten kozen “methoden en strategieën”.
+- **Welke ingreep zal jongeren waarschijnlijk het meest van roken afhouden?** (`ps:ex:jongeren-roken-ingreep`) — Geen officieel antwoord.
+- **Een roker is na een stoppoging hervallen en heeft nog geen nieuwe plannen. Welk advies past het best?** (`ps:ex:herval-hulp`) — Betwist op het examen.
+- **Welke meting geeft rechtstreeks de fysiologische kant van stress weer?** (`ps:ex:stress-meten`) — De vraag vroeg naar “wetenschappelijk meten”; verbale en gedragsmaten zijn evengoed wetenschappelijk.
+- **Waarom is de hartslagvariabiliteit het grootst bij ongeveer 6 ademhalingen per minuut?** (`ps:ex:hrv-zes`) — H9 noemt de piek rond 6/min; de resonantieverklaring controleren in de dia’s.
+- **Wat is GEEN secundaire ziektewinst?** (`ps:ex:secundair-voordeel`) — De term staat mogelijk niet in het huidige curriculum.
+- **Een grote studie vindt dat noch ingrijpende gebeurtenissen noch depressie na de diagnose het herval van borstkanker voorspellen. Wat kun je een patiënte zeggen?** (`ps:ex:kanker-lifeevents`) — Reconstructie van vóór 2023.
+- **Wat klopt over mensen met hoge negatieve affectiviteit en hyperventilatie?** (`ps:ex:na-hyperventilatie`) — Betwist op het examen.
+- **Negatieve affectiviteit verklaart het minst goed …** (`ps:ex:na-minst`) — Onvolledig en betwist.
+- **Welke beschrijving van symptoomperceptie is juist?** (`ps:ex:symptoomperceptie`) — Op het examen waren meerdere formuleringen verdedigbaar.
+- **In een studie daalt de interoceptieve accuraatheid wanneer proefpersonen hun lichaamssensaties in een negatief affectief kader beoordelen, vooral bij wie hoog scoort op negatieve affectiviteit. Wat is de beste samenvatting?** (`ps:ex:frame-grafiek`) — De grafiek zelf is niet gereconstrueerd; de beschrijving volgt H9.
+- **Welke uitspraak over ziekterepresentaties is FOUT?** (`ps:ex:ziekterepresentatie`) — De oorspronkelijke vraag was betwist; opties aangevuld.
+- **Welke beschrijving past het best bij het reattributiemodel?** (`ps:ex:reattributie-doel`) — Reattributie staat niet in de dia’s van dit jaar.
+- **Bij welk gespreksmodel hoort het “ontwikkelen van discrepantie”?** (`ps:ex:discrepantie`) — Motiverende gespreksvoering staat niet in de dia’s van dit jaar.
+- **De trechterbenadering (eerst open, dan gerichter vragen) hoort thuis in welke aanpak?** (`ps:ex:trechter`) — Vraag onvolledig gereconstrueerd.
+- **Een patiënt met een hoge dwarslaesie voelt nauwelijks nog signalen uit zijn lichaam, maar beschrijft nog duidelijk angst en vreugde. Voor welke theorie is dit het moeilijkst te verklaren?** (`ps:vig:q:h3-22`) — Dit voorbeeld staat niet letterlijk in de samenvatting; het is een toepassing van het argument van Cannon (emotie zonder lichamelijke terugkoppeling).

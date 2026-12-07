@@ -78,3 +78,40 @@ Open:
 - Niet gecommit of gepusht: vóór publicatie eerst toestemming voor de dia- en werkzittingfoto's (examenfoto's gaan nooit online).
 - De punten blijven als "geschat" gemarkeerd tot de gebruiker ze zelf nakijkt in de labeleditor.
 - 19 oude vragen hebben zelf aangevulde opties en 4 een twijfelachtig antwoord (zie `TE_CONTROLEREN.md`).
+
+## Psychologie voor artsen (vanaf 7 december 2026)
+
+**Beslissing**: de opdracht vroeg te wachten op akkoord na fase 0. De gebruiker was weg en gaf mee: geen vragen stellen, zelf beslissen, alles afwerken. Daarom is zonder tussenstop doorgebouwd. Op vraag van de gebruiker is daarna alles gepubliceerd, ook de 99 dia-uitsneden.
+
+### Stand (7 december 2026): gebouwd, gecontroleerd en gepubliceerd
+- Leerstof: samenvatting H1–H10 (leespagina's, zoeken, notities, "oefen dit stuk", begrippenkaarten, De grote lijn).
+- Vragenbank: 1164 zelfgeschreven situaties en vragen, 41 stellinggroepen, 30 generatoren, 154 oude examenvragen; per hoofdstuk minstens 200 varianten (zie `bronnen/psychologie/vragenbank.md`).
+- Dagelijkse sessie, oefenen met filters, proefexamen met giscorrectie en rapport met verwarringen.
+- `lint`, `test`, `build`, `validate` slagen; schermen nagekeken op desktop- en gsm-formaat, licht en donker.
+- Anatomie, histologie, biochemie en celbiologie: inhoud en kaart-id's niet aangepast; in gedeelde bestanden alleen toevoegingen.
+
+### Nog te doen door jou
+- Examendatum (nu 18/01/2027) en duur (nu 60 min) nakijken.
+- `TE_CONTROLEREN.md`, deel Psychologie. De situaties en vragen zijn niet door een docent nagekeken.
+- H10 deel 5 toevoegen na de les van 8/12.
+- `EXAMENNOTITIES.md` is niet aangepast: dat bestand staat buiten `anatomie-trainer/`.
+
+### Datamodel
+- **Begrip**: `id`, naam, definitie, onderscheidend kenmerk, 4+ handgeschreven situaties. Hoort bij een **familie** (verwarbare begrippen, met `sectie`).
+- **Vraag** (handgeschreven): stam, juiste optie + uitleg, 3 foute opties elk met `waarom`, `sectie`.
+- **Stellinggroep**: lijst juiste en lijst foute uitspraken (met correctie) → "wat klopt niet", "wat klopt", twee stellingen I/II.
+- **Generator**: `(rng, moeilijkheid) → Opgave` (4 opties, 1 juist, `waarom` per fout).
+- **Examenvraag**: als vraag, met `zittingen`, `klassieker`, `oud` (curriculum voor 2023).
+- **Kaart** = begrip of vaardigheid = verzameling varianten: `ps:vig:<familie>.<begrip>`, `ps:vig:q:<id>`, `ps:stel:<groep>`, `ps:gen:<naam>`, `ps:ex:<id>`. Geziene varianten in `localStorage` `psy:gezien`; instellingen in `kv` `psy:*`. Dexie-schema ongewijzigd.
+
+### Tien voorbeeldvragen (stijl van de bank)
+1. Na therapie durft Els weer te spreken in de oefengroep, maar op een congres in het buitenland slaat de angst opnieuw toe. → **renewal** (niet spontaan herstel: daar is alleen tijd verstreken).
+2. Een huisarts verplaatst een patiënt die luid klaagt in de wachtzaal naar een kamertje zonder tijdschriften; het klagen neemt af. → **negatieve straf**.
+3. Lage arousal en negatieve valentie. Wat gebeurt er aan de pijnpoort? → **minder descenderende inhibitie, relatieve depolarisatie, poort open, mediaal en lateraal**.
+4. Karel droomde van een carrière als topchef maar kan door allergie niet meer in de keuken staan; hij geeft nu met plezier kookles over koken met allergieën. → **betekenisgerichte coping**.
+5. Een kleuter denkt dat je verkouden wordt door naar iemand te kijken die ver weg staat. → **besmetting** (niet contaminatie: er is geen fysiek contact).
+6. Wat klopt niet over pro-inflammatoire cytokines? → **ze worden door neuronen aangemaakt**.
+7. 19 patiënten met pijn: wachtlijst 16, enkel opvolging 11, placebo 7. Hoe groot is de placeborespons in ruime zin? → rekenvraag per keer met nieuwe getallen.
+8. Adjusted OR 0,37 [0,15–0,76]: wat mag je besluiten? → **ook na correctie een significant lagere kans**.
+9. Een patiënt neemt alle 14 pillen van de week, maar telkens met sterk wisselende uren. → **dose-frequency hoog, dose-interval laag**.
+10. Een campagne tegen roken is letterlijk overgenomen uit de VS en mislukt. Welke stap van het planningsmodel is overgeslagen? → **analyse van de determinanten**.

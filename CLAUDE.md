@@ -1,6 +1,6 @@
 # Anatomie Trainer — projectgids (voor volgende sessies)
 
-Persoonlijke, **lokale** leer- en examenwebsite voor Anatomie I, Histologie, Biochemie en Celbiologie, 1e bachelor Geneeskunde KU Leuven. De figuren komen uit beschermde atlassen (Gray's, Sobotta, Delaere): **publiek gedeployed op GitHub Pages met uitdrukkelijke toestemming van de gebruiker**. Interface volledig in het Nederlands.
+Persoonlijke, **lokale** leer- en examenwebsite voor Anatomie I, Histologie, Biochemie, Celbiologie en Psychologie voor artsen, 1e bachelor Geneeskunde KU Leuven. De figuren komen uit beschermde atlassen (Gray's, Sobotta, Delaere): **publiek gedeployed op GitHub Pages met uitdrukkelijke toestemming van de gebruiker**. Interface volledig in het Nederlands.
 
 ## Regels
 - Werk enkel in `anatomie-trainer/`. Bronnen staan in `../histologie en anatomie 1/` (alleen lezen); ruwe biochemiebronnen in `bronnen/` (gitignored, nooit online).
@@ -62,3 +62,14 @@ Vite + React + TypeScript, Tailwind v4 (`@tailwindcss/vite`), Dexie (IndexedDB),
 - **Een generator toevoegen**: `(rng, moeilijkheid) => Opgave` met precies 4 verschillende opties en 1 juiste, registreren in de lijst van het bestand. De test neemt ze automatisch mee. Een id nooit hernoemen (voortgang).
 - Controle en rapporten: `npm run validate`, `node scripts/histo/rapporten.mjs` (schrijft `EXAMENANALYSE_HISTOLOGIE.md`), `python scripts/te_controleren.py`.
 - Examenfoto's uit reconstructies gaan nooit online: `foto` in een oude vraag verwijst naar de dia die er het meest op lijkt. Dia- en werkzittingbeelden pas publiceren na expliciete toestemming van de gebruiker.
+
+## Psychologie (`src/vakken/psychologie/`)
+- Zelfde gedeelde kern (Dexie-schema ongewijzigd). Kaart-id's `ps:vig:<familie>.<begrip>`, `ps:vig:q:<id>`, `ps:stel:<groep>`, `ps:gen:<naam>`, `ps:ex:<id>`; hoofdstukken `PS1`–`PS10` (H1–H9 Van Diest, H10 Vandenberghe); instellingen in `kv` onder `psy:*`; geziene varianten in `localStorage` (`psy:gezien`); routes onder `/psy`.
+- `data/hoofdstukken/h1.ts … h10.ts`: families van verwarbare begrippen met situaties (`{v}`/`{m}` = naam), losse vragen en stellinggroepen. `data/examen-recent.ts`: oude examenvragen in eigen woorden (`z` = zittingen, `oud` = vóór 2023, standaard uit). `klassiekers.ts`: onderwerpen die op examens terugkomen.
+- **De waarheid komt uit data en code** (`gen/mechanismen.ts`, `rekenen.ts`, `onderzoek.ts`, `volgorde.ts`), nooit uit een taalmodel op het moment zelf. Verzonnen studies in generatoren heten ook zo en volgen een geloofwaardige richting.
+- Elke vraag moet op zichzelf te begrijpen zijn (geen "in zo'n studie"): kaarten verschijnen in willekeurige volgorde.
+- `bouw.ts` zet alles om naar het gedeelde `Vraag`-formaat; `kaarten.ts` bouwt de kaarten; `examen.ts` het proefexamen (20 H1–H9 + 10 H10, +1 / −1/3); `ui/Visueel.tsx` eigen SVG-grafieken.
+- Samenvatting: `inhoud/samenvatting.json` uit `scripts/psy/extract_samenvatting.py`; figuren in `public/figs-psy/`. De dia-uitsneden (`H*_d*.png`) zijn **gepubliceerd met toestemming van de gebruiker** (7/12/2026); de examenreconstructies in `bronnen/` blijven offline.
+- Controle en rapporten: `npm run validate`, `node scripts/psy/rapporten.mjs` (schrijft `EXAMENANALYSE_PSYCHOLOGIE.md` en `bronnen/psychologie/{vragenbank,steekproef}.md`), `python scripts/te_controleren.py`.
+- **H10 deel 5 toevoegen** (denkfouten, psychologie van de arts; les 8/12/2026): samenvatting bijwerken en het extractiescript opnieuw draaien, daarna families/vragen toevoegen in `data/hoofdstukken/h10.ts` en bij de al bestaande examenvragen over denkfouten de `sectie` en `teControleren` aanpassen.
+- **Nieuwe examenzitting**: vragen toevoegen in `data/examen-recent.ts` met een zittingscode die ook in `ZITTINGEN` van `scripts/psy/rapporten.mjs` en in `bouw.ts` bekend is. Kaart-id's nooit hernoemen (voortgang).
