@@ -42,6 +42,7 @@ import { WerkzittingOverzicht, WerkzittingPreparaat } from "./vakken/histologie/
 import Kijkwijzer from "./vakken/histologie/paginas/Kijkwijzer";
 import HistoEditor from "./vakken/histologie/paginas/Editor";
 import type { Vak } from "./lib/vakken";
+import { GroteLijn as AnatGroteLijn, Inhoudstafel as AnatInhoud, LeesSectie as AnatLeesSectie } from "./vakken/anatomie/paginas/Lezen";
 import Home from "./pages/Home";
 import SessiePage from "./pages/SessiePage";
 import LerenPage from "./pages/LerenPage";
@@ -73,6 +74,9 @@ export default function App() {
         <Routes>
           <Route path="/" element={<VakkenPage />} />
           <Route path="/anatomie" element={<Home />} />
+          <Route path="/anatomie/lezen" element={<AnatInhoud />} />
+          <Route path="/anatomie/lezen/:sectie" element={<AnatLeesSectie />} />
+          <Route path="/anatomie/grote-lijn" element={<AnatGroteLijn />} />
           <Route path="/sessie" element={<SessiePage />} />
           <Route path="/leren" element={<LerenPage />} />
           <Route path="/oefenen" element={<OefenenPage />} />

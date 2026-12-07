@@ -115,3 +115,6 @@ Open:
 8. Adjusted OR 0,37 [0,15–0,76]: wat mag je besluiten? → **ook na correctie een significant lagere kans**.
 9. Een patiënt neemt alle 14 pillen van de week, maar telkens met sterk wisselende uren. → **dose-frequency hoog, dose-interval laag**.
 10. Een campagne tegen roken is letterlijk overgenomen uit de VS en mislukt. Welke stap van het planningsmodel is overgeslagen? → **analyse van de determinanten**.
+
+## Anatomie in dezelfde layout als de andere vakken
+- Nieuwe startpagina, Lezen met de volledige samenvatting (zoeken, markeren, notities, check jezelf, grote lijn). Leerpad en Structuren staan onder Meer / in de zijbalk. Inhoud en kaart-id's van alle vakken ongewijzigd.

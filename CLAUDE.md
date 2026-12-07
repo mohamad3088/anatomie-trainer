@@ -34,6 +34,10 @@ Vite + React + TypeScript, Tailwind v4 (`@tailwindcss/vite`), Dexie (IndexedDB),
 - Alle vakken staan in `src/vakken/register.ts`; `components/Navigatie.tsx` bouwt daaruit zijbalk, vakkiezer en onderbalk (de eerste vier pagina's, de rest onder "Meer").
 - Nieuw vak: id toevoegen aan `Vak` (`lib/vakken.ts`), regel in `register.ts`, routes in `App.tsx`, een `useStand`-hook in `VakkenPage.tsx` (TypeScript dwingt dit af) en een kleur `[data-vak="…"]` in `index.css`. De `teal`-klassen krijgen binnen een vak automatisch die kleur.
 
+## Anatomie: samenvatting en startpagina
+- Zelfde layout als de andere vakken: `pages/Home.tsx` (`/anatomie`) en Lezen onder `/anatomie/lezen` (`src/vakken/anatomie/`). Vraaggenerator en inhoud blijven in `src/lib` en `src/content`.
+- `inhoud/samenvatting.json` + `public/figs-anatomie/` komen uit `scripts/anat/extract_samenvatting.py` (bron: `Anatomie I - Samenvatting.pdf`, alleen lezen). Leesstatus en notities in `kv` onder `anat:*`.
+
 ## Biochemie (`src/vakken/biochemie/`)
 - Kern gedeeld: zelfde `Vraag`-formaat, `VraagRunner`, FSRS en Dexie (versie 1, ongewijzigd). `src/lib/vakken.ts` scheidt de vakken: biochemiekaarten beginnen met `bc:`, hoofdstukcodes met `BC`; `useKaarten` geeft standaard alleen anatomie. Instellingen, leesstatus en notities staan in `kv` onder `bio:*`.
 - `inhoud/samenvatting.json` (uit `scripts/bio/extract_samenvatting.py`) en `inhoud/examenvragen.json` (uit `scripts/bio/bouw_examenvragen.py`). Figuren in `public/figs-bio/`.

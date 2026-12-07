@@ -60,7 +60,7 @@ export default function LerenPage() {
 
   return (
     <div className="space-y-4">
-      <h1 className="text-2xl font-bold">Leren</h1>
+      <h1 className="text-2xl font-bold">Leren stap voor stap</h1>
       <div className="flex flex-wrap gap-2">{hs.map((x) => <button key={x.hoofdstuk} className={`btn ${x.hoofdstuk === h ? "btn-primary" : ""}`} onClick={() => setH(x.hoofdstuk)}>{x.hoofdstuk} {x.titel}</button>)}</div>
       <ol className="space-y-2">
         {stukken.map((s, i) => (
