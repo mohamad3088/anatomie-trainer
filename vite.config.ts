@@ -21,7 +21,7 @@ export default defineConfig({
         runtimeCaching: [{ urlPattern: /\/figs-histo\//, handler: "CacheFirst", options: { cacheName: "figs-histo", expiration: { maxEntries: 600 } } }],
       },
       manifest: {
-        name: "Anatomie Trainer", short_name: "Anatomie", lang: "nl", display: "standalone",
+        name: "Geneeskunde Trainer", short_name: "Geneeskunde", lang: "nl", display: "standalone",
         background_color: "#0f172a", theme_color: "#0f766e", start_url: "./", scope: "./",
         icons: [{ src: "icon.svg", sizes: "any", type: "image/svg+xml", purpose: "any maskable" }],
       },

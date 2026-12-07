@@ -1,0 +1,84 @@
+// Het register van alle vakken. Een vak toevoegen = hier een regel (en zijn routes in App.tsx);
+// startpagina "Mijn vakken", zijbalk, vakkiezer en onderbalk volgen vanzelf.
+// De kleur van een vak staat in index.css onder [data-vak="…"].
+import type { Vak } from "../lib/vakken";
+
+export type Pagina = { to: string; label: string; icon: string; end?: boolean; alleenDev?: boolean };
+
+export type VakInfo = {
+  id: Vak;
+  naam: string;
+  /** korte naam voor smalle plaatsen */
+  kort: string;
+  icon: string;
+  /** startpagina van het vak */
+  basis: string;
+  uitleg: string;
+  sessie: string;
+  /** de eerste vier komen op gsm in de onderbalk, de rest onder "Meer" */
+  paginas: Pagina[];
+};
+
+export const VAKKEN: VakInfo[] = [
+  {
+    id: "anatomie", naam: "Anatomie I", kort: "Anatomie", icon: "🦴", basis: "/anatomie", sessie: "/sessie",
+    uitleg: "Structuren, figuren en open vragen",
+    paginas: [
+      { to: "/anatomie", label: "Start", icon: "🏠", end: true },
+      { to: "/leren", label: "Leren", icon: "📖" },
+      { to: "/oefenen", label: "Oefenen", icon: "🎯" },
+      { to: "/examen", label: "Examen", icon: "📝" },
+      { to: "/rapport", label: "Rapport", icon: "📊" },
+      { to: "/overzicht", label: "Inhoud", icon: "🗂️" },
+      { to: "/editor", label: "Labeleditor", icon: "✏️", alleenDev: true },
+    ],
+  },
+  {
+    id: "histologie", naam: "Histologie", kort: "Histo", icon: "🔬", basis: "/histo", sessie: "/histo/sessie",
+    uitleg: "Preparaten herkennen en stellingen",
+    paginas: [
+      { to: "/histo", label: "Start", icon: "🏠", end: true },
+      { to: "/histo/atlas", label: "Atlas", icon: "🔬" },
+      { to: "/histo/oefenen", label: "Oefenen", icon: "🎯" },
+      { to: "/histo/examen", label: "Examen", icon: "📝" },
+      { to: "/histo/lezen", label: "Lezen", icon: "📖" },
+      { to: "/histo/rapport", label: "Rapport", icon: "📊" },
+      { to: "/histo/werkzitting", label: "Werkzitting", icon: "🧫" },
+      { to: "/histo/kijkwijzer", label: "Kijkwijzer", icon: "👁️" },
+      { to: "/histo/editor", label: "Labeleditor", icon: "✏️", alleenDev: true },
+    ],
+  },
+  {
+    id: "biochemie", naam: "Biochemie", kort: "Biochemie", icon: "🧪", basis: "/bio", sessie: "/bio/sessie",
+    uitleg: "Paden, regeling en rekenen",
+    paginas: [
+      { to: "/bio", label: "Start", icon: "🏠", end: true },
+      { to: "/bio/lezen", label: "Lezen", icon: "📖" },
+      { to: "/bio/oefenen", label: "Oefenen", icon: "🎯" },
+      { to: "/bio/examen", label: "Examen", icon: "📝" },
+      { to: "/bio/rapport", label: "Rapport", icon: "📊" },
+      { to: "/bio/reken", label: "Rekentrainer", icon: "🧮" },
+      { to: "/bio/paden", label: "Padkaarten", icon: "🔁" },
+    ],
+  },
+  {
+    id: "celbiologie", naam: "Celbiologie", kort: "Celbio", icon: "🧬", basis: "/cel", sessie: "/cel/sessie",
+    uitleg: "Examenvragen, trainers en netwerken",
+    paginas: [
+      { to: "/cel", label: "Start", icon: "🏠", end: true },
+      { to: "/cel/lezen", label: "Lezen", icon: "📖" },
+      { to: "/cel/oefenen", label: "Oefenen", icon: "🎯" },
+      { to: "/cel/examen", label: "Examen", icon: "📝" },
+      { to: "/cel/rapport", label: "Rapport", icon: "📊" },
+      { to: "/cel/trainer", label: "Trainers", icon: "🧮" },
+    ],
+  },
+];
+
+/** Welk vak hoort bij deze route? null = geen vak (vakkenoverzicht of instellingen). */
+export function vakVanRoute(pad: string): Vak | null {
+  if (pad === "/" || pad === "/instellingen") return null;
+  const onder = (basis: string) => pad === basis || pad.startsWith(basis + "/");
+  // anatomie heeft geen eigen voorvoegsel en is dus de rest
+  return VAKKEN.find((v) => v.id !== "anatomie" && onder(v.basis))?.id ?? "anatomie";
+}

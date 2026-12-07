@@ -29,6 +29,11 @@ Vite + React + TypeScript, Tailwind v4 (`@tailwindcss/vite`), Dexie (IndexedDB),
 - Tests: `src/lib/*.test.ts` (antwoordcontrole, vraaggenerator, planner, FSRS+Dexie, examenscore, planning, stats, leren).
 - PWA: `npm run build && npm run preview`; installeerbaar op gsm (alleen lokaal/eigen netwerk gebruiken).
 
+## Navigatie en een vak toevoegen
+- `/` is "Mijn vakken" (`pages/VakkenPage.tsx`); de startpagina van anatomie is `/anatomie`.
+- Alle vakken staan in `src/vakken/register.ts`; `components/Navigatie.tsx` bouwt daaruit zijbalk, vakkiezer en onderbalk (de eerste vier pagina's, de rest onder "Meer").
+- Nieuw vak: id toevoegen aan `Vak` (`lib/vakken.ts`), regel in `register.ts`, routes in `App.tsx`, een `useStand`-hook in `VakkenPage.tsx` (TypeScript dwingt dit af) en een kleur `[data-vak="…"]` in `index.css`. De `teal`-klassen krijgen binnen een vak automatisch die kleur.
+
 ## Biochemie (`src/vakken/biochemie/`)
 - Kern gedeeld: zelfde `Vraag`-formaat, `VraagRunner`, FSRS en Dexie (versie 1, ongewijzigd). `src/lib/vakken.ts` scheidt de vakken: biochemiekaarten beginnen met `bc:`, hoofdstukcodes met `BC`; `useKaarten` geeft standaard alleen anatomie. Instellingen, leesstatus en notities staan in `kv` onder `bio:*`.
 - `inhoud/samenvatting.json` (uit `scripts/bio/extract_samenvatting.py`) en `inhoud/examenvragen.json` (uit `scripts/bio/bouw_examenvragen.py`). Figuren in `public/figs-bio/`.

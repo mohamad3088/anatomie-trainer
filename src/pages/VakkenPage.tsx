@@ -1,0 +1,114 @@
+// "Mijn vakken": het startscherm. Per vak wat er vandaag te doen is en hoever je staat.
+import { useMemo } from "react";
+import { Link } from "react-router-dom";
+import { useApp } from "../state";
+import { useKaarten, vandaagStart } from "../lib/hooks";
+import { planSessie } from "../lib/sessie";
+import { berekenPlanning } from "../lib/planning";
+import type { Vak } from "../lib/vakken";
+import { VAKKEN, type VakInfo } from "../vakken/register";
+import { BIO_SPECS } from "../vakken/biochemie/kaarten";
+import { planBio, useBioInstellingen, useLeesStatus } from "../vakken/biochemie/opslag";
+import { CEL_SPECS } from "../vakken/celbiologie/kaarten";
+import { planCel, useCelInstellingen } from "../vakken/celbiologie/opslag";
+import { HISTO_SPECS } from "../vakken/histologie/kaarten";
+import { planHisto, useHistoInstellingen } from "../vakken/histologie/opslag";
+
+/** null zolang er nog geladen wordt */
+type Stand = { vandaag: number; gestart: number; totaal: number; dagen: number } | null;
+
+function stand(vandaag: number, ids: string[], gestarteIds: string[], examendatum: string, startdatum: string): Stand {
+  const alle = new Set(ids);
+  const gestart = gestarteIds.filter((id) => alle.has(id)).length;
+  return { vandaag, gestart, totaal: alle.size, dagen: berekenPlanning(alle.size, gestart, examendatum, startdatum, new Date()).dagenTotExamen };
+}
+
+function useAnatomie(): Stand {
+  const { specs, inst, klaar: instKlaar } = useApp();
+  const { kaarten, map, klaar } = useKaarten();
+  return useMemo(() => {
+    if (!klaar || !instKlaar) return null;
+    const nieuwVandaag = kaarten.filter((k) => k.eersteKeer >= vandaagStart()).length;
+    const plan = planSessie({ specs, kaarten: map, now: new Date(), nieuwPerDag: inst.nieuwPerDag, nieuwVandaagGedaan: nieuwVandaag, maxPerSessie: inst.maxPerSessie, extraZwak: inst.extraZwak, hoofdstukken: inst.hoofdstukken });
+    return stand(plan.volgorde.length, specs.filter((s) => s.fsrs).map((s) => s.id), kaarten.map((k) => k.id), inst.examendatum, inst.startdatum);
+  }, [klaar, instKlaar, kaarten, specs, inst]);
+}
+
+function useBio(): Stand {
+  const { kaarten, map, klaar } = useKaarten(0, "biochemie");
+  const [inst, , instKlaar] = useBioInstellingen();
+  const [gelezen, , leesKlaar] = useLeesStatus();
+  return useMemo(() => {
+    if (!klaar || !instKlaar || !leesKlaar) return null;
+    const ids = BIO_SPECS.filter((s) => s.fsrs && (!inst.hoofdstukken || inst.hoofdstukken.includes(s.hoofdstuk))).map((s) => s.id);
+    return stand(planBio(inst, map, gelezen).volgorde.length, ids, kaarten.map((k) => k.id), inst.examendatum, inst.startdatum);
+  }, [klaar, instKlaar, leesKlaar, kaarten, inst, gelezen]);
+}
+
+function useCel(): Stand {
+  const { kaarten, map, klaar } = useKaarten(0, "celbiologie");
+  const [inst, , instKlaar] = useCelInstellingen();
+  return useMemo(() => {
+    if (!klaar || !instKlaar) return null;
+    const ids = CEL_SPECS.filter((s) => !inst.hoofdstukken || inst.hoofdstukken.includes(s.hoofdstuk)).map((s) => s.id);
+    return stand(planCel(inst, map).volgorde.length, ids, kaarten.map((k) => k.id), inst.examendatum, inst.startdatum);
+  }, [klaar, instKlaar, kaarten, inst]);
+}
+
+function useHisto(): Stand {
+  const { kaarten, map, klaar } = useKaarten(0, "histologie");
+  const [inst, , instKlaar] = useHistoInstellingen();
+  return useMemo(() => {
+    if (!klaar || !instKlaar) return null;
+    const ids = HISTO_SPECS.filter((s) => !inst.hoofdstukken || inst.hoofdstukken.includes(s.hoofdstuk)).map((s) => s.id);
+    return stand(planHisto(inst, map).volgorde.length, ids, kaarten.map((k) => k.id), inst.examendatum, inst.startdatum);
+  }, [klaar, instKlaar, kaarten, inst]);
+}
+
+/** Een nieuw vak moet hier zijn stand aanleveren; TypeScript dwingt dat af. */
+const STAND: Record<Vak, () => Stand> = { anatomie: useAnatomie, biochemie: useBio, celbiologie: useCel, histologie: useHisto };
+
+function VakKaart({ vak }: { vak: VakInfo }) {
+  const useStand = STAND[vak.id];
+  const s = useStand();
+  const procent = s && s.totaal ? Math.round((s.gestart / s.totaal) * 100) : 0;
+  return (
+    <li data-vak={vak.id} className="card flex flex-col gap-3">
+      <Link to={vak.basis} className="flex items-center gap-3 rounded-lg">
+        <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-teal-100 text-2xl dark:bg-teal-900/50" aria-hidden>{vak.icon}</span>
+        <span className="min-w-0 flex-1">
+          <span className="block text-lg font-bold leading-tight">{vak.naam}</span>
+          <span className="block text-sm text-slate-500 dark:text-slate-400">{vak.uitleg}</span>
+        </span>
+        <span className="text-slate-400" aria-hidden>›</span>
+      </Link>
+      <div>
+        <div className="h-2 overflow-hidden rounded-full bg-slate-100 dark:bg-slate-700" role="progressbar" aria-valuenow={procent} aria-valuemin={0} aria-valuemax={100} aria-label={`Voortgang ${vak.naam}`}>
+          <div className="h-full rounded-full bg-teal-600" style={{ width: `${procent}%` }} />
+        </div>
+        <p className="mt-1 text-xs text-slate-500 dark:text-slate-400">{s ? `${s.gestart} van ${s.totaal} kaarten gestart · examen over ${s.dagen} dagen` : "Laden…"}</p>
+      </div>
+      <div className="mt-auto flex gap-2">
+        {s && s.vandaag > 0 ? (
+          <Link to={vak.sessie} className="btn btn-primary flex-1">Start sessie · {s.vandaag}</Link>
+        ) : (
+          <Link to={vak.basis} className="btn flex-1">{s ? "Vandaag klaar 🎉" : "Openen"}</Link>
+        )}
+        <Link to={vak.paginas.find((p) => p.label === "Oefenen")?.to ?? vak.basis} className="btn">Oefenen</Link>
+      </div>
+    </li>
+  );
+}
+
+export default function VakkenPage() {
+  return (
+    <div className="space-y-5">
+      <header>
+        <h1 className="text-2xl font-bold">Mijn vakken</h1>
+        <p className="text-slate-600 dark:text-slate-400">{new Date().toLocaleDateString("nl-BE", { weekday: "long", day: "numeric", month: "long" })}</p>
+      </header>
+      <ul className="grid gap-4 sm:grid-cols-2">{VAKKEN.map((v) => <VakKaart key={v.id} vak={v} />)}</ul>
+      <p className="text-sm"><Link className="underline" to="/examen?gecombineerd=1">Gecombineerd examen Anatomie I + Histologie</Link> · <Link className="underline" to="/instellingen">Instellingen en back-up</Link></p>
+    </div>
+  );
+}

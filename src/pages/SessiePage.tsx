@@ -24,9 +24,9 @@ export default function SessiePage() {
     <div className="card space-y-3 text-center">
       <h1 className="text-2xl font-bold">Sessie klaar 🎉</h1>
       <p>{res.totaal} kaarten · {res.juist} juist · {res.bijna} bijna · {res.fout} fout · {res.nieuw} nieuw · {Math.round(res.ms / 60000)} min</p>
-      <div className="flex justify-center gap-2"><Link to="/" className="btn btn-primary">Terug naar start</Link><Link to="/rapport" className="btn">Rapport</Link></div>
+      <div className="flex justify-center gap-2"><Link to="/anatomie" className="btn btn-primary">Terug naar start</Link><Link to="/rapport" className="btn">Rapport</Link></div>
     </div>
   );
-  if (!plan.volgorde.length) return <div className="card">Niets te doen vandaag. <Link to="/" className="underline">Terug</Link></div>;
+  if (!plan.volgorde.length) return <div className="card">Niets te doen vandaag. <Link to="/anatomie" className="underline">Terug</Link></div>;
   return <SessieRunner specs={plan.volgorde} modus="sessie" onKlaar={setRes} />;
 }

@@ -1,5 +1,6 @@
 import { useMemo } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
+import Inklapbaar from '../../../components/Inklapbaar'
 import { useKaarten } from '../../../lib/hooks'
 import { berekenPlanning } from '../../../lib/planning'
 import { schatMinuten } from '../../../lib/sessie'
@@ -68,8 +69,7 @@ export default function BioStart() {
         <div className="card"><p className="text-2xl font-bold">{planning.dagenTotExamen}</p><p className="text-xs text-slate-500">dagen tot examen</p></div>
       </section>
 
-      <section className="card space-y-3">
-        <h2 className="font-semibold">Planning</h2>
+      <Inklapbaar titel="Planning en instellingen">
         <div className="grid gap-3 sm:grid-cols-2">
           <label className="text-sm">Examendatum biochemie<input type="date" className="input mt-1" value={inst.examendatum} onChange={(e) => e.target.value && setInst({ examendatum: e.target.value })} /></label>
           <label className="text-sm">Nieuwe kaarten per dag<input type="number" min={0} max={300} className="input mt-1" value={inst.nieuwPerDag} onChange={(e) => setInst({ nieuwPerDag: Number(e.target.value) || 0 })} /></label>
@@ -105,7 +105,7 @@ export default function BioStart() {
             })}
           </div>
         </fieldset>
-      </section>
+      </Inklapbaar>
       <p className="text-sm"><Link className="underline" to="/instellingen">Instellingen en back-up van je voortgang</Link></p>
     </div>
   )
