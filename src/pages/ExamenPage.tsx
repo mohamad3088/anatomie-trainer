@@ -1,16 +1,22 @@
 import { useEffect, useMemo, useRef, useState } from "react";
-import { Link } from "react-router-dom";
+import { Link, useSearchParams } from "react-router-dom";
 import { useApp } from "../state";
 import { bouwExamen, scoreVoorVraag, totaal, verdeel, type ExamenConfig } from "../lib/exam";
 import { beoordeel, mulberry32, type Vraag } from "../lib/questions";
-import { VraagInvoer, Feedback, SerieFeedback, leegInvoer, naarInvoer, gegevenTekst, type InvoerState } from "../components/VraagRunner";
+import { VraagInvoer, Feedback, SerieFeedback, leegInvoer, naarInvoer, gegevenTekst, gegevenId, type InvoerState } from "../components/VraagRunner";
 import FiguurView from "../components/FiguurView";
 import { db, type ExamRec } from "../lib/db";
 import { logVan } from "../lib/srs";
+import { STANDAARD_EXAMEN, bouwHistoExamen } from "../vakken/histologie/examen";
+import { Fotos } from "../vakken/histologie/ui/Foto";
 
 type Uitslag = { vraag: Vraag; st: InvoerState; b: ReturnType<typeof beoordeel>; punten: number; max: number; functieZelf?: 0 | 0.5 | 1; checkZelf?: boolean[] };
 
-/** Anatomie telt voor 2/3, histologie voor 1/3: schaal de hoofdstukgewichten per vak naar die verhouding. */
+/** Het echte examen is Anatomie I + Histologie: de histologievragen komen uit het vak Histologie. */
+type Config = ExamenConfig & { aantalHisto: number };
+const GECOMBINEERD = { aantalMC: 15, aantalBenoem: 0, aantalOpen: 2, aantalSerie: 4, aantalBespreek: 2, aantalGov: 1, aantalHisto: 20, duurMin: 120 };
+
+/** Schaal de hoofdstukgewichten per vak naar de verhouding 2/3 en 1/3 (als beide aanwezig zijn). */
 function standaardWeging(hs: { hoofdstuk: string; vak?: string; lesuren?: number }[]): Record<string, number> {
   const som = (v: string) => hs.filter((h) => (h.vak ?? "anatomie") === v).reduce((a, h) => a + (h.lesuren ?? 1), 0);
   const doel: Record<string, number> = { anatomie: 2 / 3, histologie: 1 / 3 };
@@ -25,8 +31,10 @@ function standaardWeging(hs: { hoofdstuk: string; vak?: string; lesuren?: number
 export default function ExamenPage() {
   const { ctx, specs, inst } = useApp();
   const hoofdstukken = ctx.hoofdstukken;
-  const [cfg, setCfg] = useState<ExamenConfig>(() => ({
-    aantalMC: 25, aantalBenoem: 0, aantalOpen: 2, aantalSerie: 4, aantalBespreek: 2, aantalGov: 1, duurMin: 90,
+  const [params] = useSearchParams();
+  const gecombineerd = params.get("gecombineerd") === "1";
+  const [cfg, setCfg] = useState<Config>(() => ({
+    ...GECOMBINEERD,
     hoofdstukken: hoofdstukken.map((h) => h.hoofdstuk),
     weging: inst.examenWeging ?? standaardWeging(hoofdstukken),
   }));
@@ -52,11 +60,12 @@ export default function ExamenPage() {
     const id = await db.examens.add({ ts: Date.now(), score: t.punten, maxScore: t.max, procent: t.procent, duurSec: Math.round((Date.now() - startTs.current) / 1000), aantal: v.length, perHoofdstuk: perH, config: cfg, vragen: v.map((q) => q.kaartId) });
     setExamId(id);
     const nu = new Date();
-    await db.logs.bulkAdd(u.map((x) => logVan({ id: x.vraag.kaartId, hoofdstuk: x.vraag.hoofdstuk, soort: x.vraag.soort, type: x.vraag.type, prof: x.vraag.prof, structuurId: x.vraag.structuurId }, x.b.oordeel === "juist" ? 3 : x.b.oordeel === "bijna" ? 2 : 1, Math.max(0, x.punten), 0, "oefenen", nu)));
+    await db.logs.bulkAdd(u.map((x) => logVan({ id: x.vraag.kaartId, hoofdstuk: x.vraag.hoofdstuk, soort: x.vraag.soort, type: x.vraag.type, prof: x.vraag.prof, structuurId: x.vraag.structuurId }, x.b.oordeel === "juist" ? 3 : x.b.oordeel === "bijna" ? 2 : 1, Math.max(0, x.punten), 0, "oefenen", nu, x.vraag.type === "histo" && x.b.oordeel !== "juist" ? gegevenId(x.vraag, x.st, ctx) : undefined)));
   };
 
   const start = () => {
-    const v = bouwExamen(ctx, specs, cfg, mulberry32(Date.now() & 0xffffff));
+    const rng = mulberry32(Date.now() & 0xffffff);
+    const v = [...bouwExamen(ctx, specs, cfg, rng), ...(cfg.aantalHisto ? bouwHistoExamen({ ...STANDAARD_EXAMEN, aantal: cfg.aantalHisto }, rng) : [])];
     setVragen(v); setAntw(v.map(leegInvoer)); setVlag(v.map(() => false)); setI(0); setRest(cfg.duurMin * 60); startTs.current = Date.now(); setFase("bezig");
   };
   useEffect(() => {
@@ -78,16 +87,17 @@ export default function ExamenPage() {
   };
 
   if (fase === "config") {
-    const totaalVragen = cfg.aantalMC + cfg.aantalBenoem + cfg.aantalOpen + (cfg.aantalSerie ?? 0) + (cfg.aantalBespreek ?? 0) + (cfg.aantalGov ?? 0);
-    const num = (k: keyof ExamenConfig, label: string, hint?: string) => (
+    const totaalVragen = cfg.aantalHisto + cfg.aantalMC + cfg.aantalBenoem + cfg.aantalOpen + (cfg.aantalSerie ?? 0) + (cfg.aantalBespreek ?? 0) + (cfg.aantalGov ?? 0);
+    const num = (k: keyof Config, label: string, hint?: string) => (
       <label className="block text-sm">{label}<input type="number" min={0} className="input mt-1" value={cfg[k] as number} onChange={(e) => setCfg({ ...cfg, [k]: Math.max(0, Number(e.target.value) || 0) })} />{hint && <span className="text-xs text-slate-500">{hint}</span>}</label>
     );
     return (
       <div className="space-y-4">
         <h1 className="text-2xl font-bold">Examensimulatie</h1>
+        {gecombineerd && <p className="card !p-3 text-sm">Gecombineerd examen <b>Anatomie I + Histologie</b>: eerst de anatomievragen, daarna {cfg.aantalHisto} meerkeuzevragen histologie.</p>}
         <p className="text-sm text-slate-600 dark:text-slate-400">Opgebouwd zoals de echte examens (uit de reconstructies): figuren met genummerde structuren die je benoemt, “bespreek”-vragen (bv. n. gluteus superior: origo, bezenuwing, symptomen), meerkeuze met giscorrectie (juist +1, fout −1/(n−1), blanco 0) inclusief “welke stelling klopt niet?”. Geen feedback tijdens het examen.</p>
-        <div className="flex flex-wrap gap-2 text-sm"><button className="btn" onClick={() => setCfg({ ...cfg, aantalMC: 25, aantalBenoem: 0, aantalOpen: 2, aantalSerie: 4, aantalBespreek: 2, aantalGov: 1, duurMin: 90 })}>Zoals het echte examen</button><button className="btn" onClick={() => setCfg({ ...cfg, aantalMC: 20, aantalBenoem: 0, aantalOpen: 0, aantalSerie: 0, aantalBespreek: 0, aantalGov: 0, duurMin: 30 })}>Alleen meerkeuze (histologie-stijl)</button><button className="btn" onClick={() => setCfg({ ...cfg, aantalMC: 0, aantalBenoem: 0, aantalOpen: 0, aantalSerie: 6, aantalBespreek: 3, aantalGov: 2, duurMin: 60 })}>Alleen open anatomie</button></div>
-        <div className="grid grid-cols-2 gap-3 sm:grid-cols-3">{num("aantalMC", "Meerkeuze")}{num("aantalSerie", "Figuren: benoem genummerd")}{num("aantalBespreek", "Bespreek (origo, symptomen…)")}{num("aantalGov", "Grote open vraag (bespreek de anatomie van…)")}{num("aantalOpen", "Open: benoem + functie")}{num("aantalBenoem", "Benoemen (1 structuur, typen)")}{num("duurMin", "Duur (min)")}</div>
+        <div className="flex flex-wrap gap-2 text-sm"><button className="btn" onClick={() => setCfg({ ...cfg, ...GECOMBINEERD })}>Anatomie I + Histologie (echt examen)</button><button className="btn" onClick={() => setCfg({ ...cfg, ...GECOMBINEERD, aantalMC: 25, aantalHisto: 0, duurMin: 90 })}>Alleen anatomie</button><Link className="btn" to="/histo/examen">Alleen histologie</Link><button className="btn" onClick={() => setCfg({ ...cfg, aantalMC: 0, aantalBenoem: 0, aantalOpen: 0, aantalSerie: 6, aantalBespreek: 3, aantalGov: 2, aantalHisto: 0, duurMin: 60 })}>Alleen open anatomie</button></div>
+        <div className="grid grid-cols-2 gap-3 sm:grid-cols-3">{num("aantalMC", "Meerkeuze anatomie")}{num("aantalHisto", "Meerkeuze histologie (met foto's)")}{num("aantalSerie", "Figuren: benoem genummerd")}{num("aantalBespreek", "Bespreek (origo, symptomen…)")}{num("aantalGov", "Grote open vraag (bespreek de anatomie van…)")}{num("aantalOpen", "Open: benoem + functie")}{num("aantalBenoem", "Benoemen (1 structuur, typen)")}{num("duurMin", "Duur (min)")}</div>
         <div className="card space-y-2">
           <h2 className="font-semibold">Verdeling over hoofdstukken (gewicht)</h2>
           <p className="text-xs text-slate-500">Standaard naar de omvang van elk hoofdstuk in de samenvatting (als benadering van het gewicht van de lesuren). Pas aan indien nodig.</p>
@@ -122,6 +132,7 @@ export default function ExamenPage() {
         <h2 className="text-lg font-semibold">{v.prompt}</h2>{v.sub && <p className="text-sm text-slate-600 dark:text-slate-400">{v.sub}</p>}
         {v.vorm === "mc" && <p className="text-xs text-slate-500">{v.opties?.length} opties · fout = −1/{(v.opties?.length ?? 4) - 1} · blanco = 0</p>}
         {v.figuur && <div className="flex justify-center"><FiguurView figuur={v.figuur} /></div>}
+        {v.histoBeelden && <Fotos key={i} beelden={v.histoBeelden} />}
         <VraagInvoer vraag={v} st={st} set={set} />
         <div className="flex flex-wrap gap-2">
           <button className="btn" disabled={i === 0} onClick={() => setI(i - 1)}>← Vorige</button>
@@ -140,13 +151,14 @@ export default function ExamenPage() {
     <div className="space-y-4">
       <h1 className="text-2xl font-bold">Examenrapport</h1>
       <div className="card text-center"><p className="text-4xl font-bold">{t.procent}%</p><p>{t.punten} / {t.max} punten · ≈ {t.opTwintig} / 20</p><p className="text-xs text-slate-500">Open vragen tellen voor de helft mee voor de naam; beoordeel hieronder je functie-uitleg en vink bij “bespreek”-vragen aan wat je had.</p></div>
-      <div className="card text-sm">{Object.entries(perH).map(([h, e]) => <p key={h}>{h}: {Math.round(e.p * 100) / 100} / {e.m}</p>)}</div>
+      <div className="card text-sm">{Object.entries(perH).map(([h, e]) => <p key={h}>{h.startsWith("HS") ? `Histologie H${h.slice(2)}` : h}: {Math.round(e.p * 100) / 100} / {e.m}</p>)}</div>
       <div className="flex gap-2"><button className="btn btn-primary" onClick={() => setFase("config")}>Nieuw examen</button><Link className="btn" to="/rapport">Naar rapport</Link></div>
       <ol className="space-y-4">
         {uitslag.map((u, k) => (
           <li key={k} className={`card space-y-2 border-l-4 ${u.b.blanco ? "border-l-slate-400" : u.b.oordeel === "juist" ? "border-l-emerald-500" : u.b.oordeel === "bijna" ? "border-l-amber-500" : "border-l-rose-500"}`}>
             <p className="font-medium">{k + 1}. {u.vraag.prompt} <span className="text-sm font-normal text-slate-500">({Math.round(u.punten * 100) / 100} / {u.max})</span></p>
             {u.vraag.figuur && <FiguurView figuur={u.vraag.figuur} zonderMaskers className="max-w-xs" />}
+            {u.vraag.histoBeelden && <div className="max-w-md"><Fotos beelden={u.vraag.histoBeelden} zonderMaskers /></div>}
             {u.vraag.vorm === "serie" && <SerieFeedback vraag={u.vraag} teksten={u.st.serie} />}
             {u.vraag.vorm === "bespreek" && (
               <div className="space-y-1 text-sm">

@@ -24,6 +24,20 @@ export function devApi(): Plugin {
           res.setHeader("content-type", "application/json"); res.end('{"ok":true}');
         } catch (e: any) { res.statusCode = 500; res.end(JSON.stringify({ ok: false, error: String(e.message) })); }
       });
+      server.middlewares.use("/api/save-preparaat", async (req, res) => {
+        try {
+          const { preparaat } = JSON.parse(await readBody(req));
+          const file = path.join(root, "src/vakken/histologie/data/preparaten.json");
+          const ruw = fs.readFileSync(file, "utf8");
+          const data = JSON.parse(ruw);
+          const i = data.findIndex((p: any) => p.id === preparaat.id);
+          if (i < 0) throw new Error("preparaat niet gevonden");
+          data[i] = preparaat;
+          const tekst = JSON.stringify(data, null, 1) + (ruw.endsWith("\n") ? "\n" : "");
+          fs.writeFileSync(file, ruw.includes("\r\n") ? tekst.replace(/\n/g, "\r\n") : tekst);
+          res.setHeader("content-type", "application/json"); res.end('{"ok":true}');
+        } catch (e: any) { res.statusCode = 500; res.end(JSON.stringify({ ok: false, error: String(e.message) })); }
+      });
       server.middlewares.use("/api/figs", (_req, res) => {
         const dir = path.join(root, "public/figs");
         const files = fs.existsSync(dir) ? fs.readdirSync(dir).filter((f) => /\.(png|jpe?g|webp)$/i.test(f)) : [];

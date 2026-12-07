@@ -4,16 +4,17 @@ import type { Vaardigheid, Visual } from "../vakken/biochemie/types";
 import { woorden, controleerAntwoord, controleerMeervoud, controleerVolgorde, controleerKlik, type Oordeel } from "./check";
 
 import type { CelVisual, Vaardigheid as CelVaardigheid } from "../vakken/celbiologie/types";
+import type { HistoBeeld, Vaardigheid as HistoVaardigheid } from "../vakken/histologie/types";
 export type Vorm = "mc" | "typ" | "klik" | "kaart" | "multi" | "volgorde" | "open" | "serie" | "bespreek" | "matrix";
-export type VraagType = "fig-benoem" | "fig-klik" | "eigenschap" | "omgekeerd" | "functioneel" | "casus" | "volgorde" | "etymologie" | "letop" | "verwar" | "open" | "inhoud" | "serie" | "bespreek" | "stelling" | "beschrijving" | "gov" | "tweestellingen" | "bio" | "cel";
-export type Soort = "figuren" | "origo" | "insertie" | "innervatie" | "functie" | "klinisch" | "letop" | "overig" | Vaardigheid | CelVaardigheid;
+export type VraagType = "fig-benoem" | "fig-klik" | "eigenschap" | "omgekeerd" | "functioneel" | "casus" | "volgorde" | "etymologie" | "letop" | "verwar" | "open" | "inhoud" | "serie" | "bespreek" | "stelling" | "beschrijving" | "gov" | "tweestellingen" | "bio" | "cel" | "histo";
+export type Soort = "figuren" | "origo" | "insertie" | "innervatie" | "functie" | "klinisch" | "letop" | "overig" | Vaardigheid | CelVaardigheid | HistoVaardigheid;
 export const SOORTEN: Soort[] = ["origo", "insertie", "innervatie", "functie", "klinisch", "figuren", "letop", "overig"];
 export const VRAAGTYPE_LABEL: Record<VraagType, string> = {
   "fig-benoem": "Figuur benoemen", "fig-klik": "Klik op de figuur", eigenschap: "Eigenschap", omgekeerd: "Omgekeerde eigenschap",
   functioneel: "Functioneel", casus: "Casus", volgorde: "Volgorde/lagen", etymologie: "Etymologie", letop: "Let op", verwar: "Verwarringspaar",
   open: "Open: benoem + functie", inhoud: "Kennis (kaart)",
   serie: "Examenstijl: benoem genummerde structuren", bespreek: "Examenstijl: bespreek (origo, bezenuwing, symptomen)",
-  bio: "Biochemie", cel: "Celbiologie", tweestellingen: "Examenstijl: twee stellingen (juist/fout)", gov: "Examenstijl: grote open vraag (bespreek de anatomie van…)", stelling: "Examenstijl: welke stelling klopt niet?", beschrijving: "Examenstijl: herken uit beschrijving",
+  bio: "Biochemie", cel: "Celbiologie", histo: "Histologie", tweestellingen: "Examenstijl: twee stellingen (juist/fout)", gov: "Examenstijl: grote open vraag (bespreek de anatomie van…)", stelling: "Examenstijl: welke stelling klopt niet?", beschrijving: "Examenstijl: herken uit beschrijving",
 };
 
 export type Ctx = {
@@ -251,6 +252,8 @@ export type Vraag = {
   teControleren?: string;
   /** Figuur of grafiek van celbiologie. */
   celVisual?: CelVisual;
+  /** Preparaatfoto's van histologie. */
+  histoBeelden?: HistoBeeld[];
   /** Toon na het antwoorden waarom élke optie fout is. */
   toonAlleHints?: boolean;
   /** Gerichte uitleg per foute optie. */

@@ -3,7 +3,7 @@ import { Link } from "react-router-dom";
 import { useApp } from "../state";
 import { db, type ExamRec, type LogRec } from "../lib/db";
 import { useKaarten } from "../lib/hooks";
-import { isBioExamen, isCelExamen, vakVan } from "../lib/vakken";
+import { isBioExamen, isCelExamen, isHistoExamen, vakVan } from "../lib/vakken";
 import { SOORTEN } from "../lib/questions";
 import { heatmap, vergeetLijst, verwarringen, voorspel, examenVerloop } from "../lib/stats";
 import { parseDatum } from "../lib/planning";
@@ -15,7 +15,7 @@ export default function RapportPage() {
   const { kaarten, klaar } = useKaarten();
   const [logs, setLogs] = useState<LogRec[]>([]);
   const [examens, setExamens] = useState<ExamRec[]>([]);
-  useEffect(() => { db.logs.toArray().then((l) => setLogs(l.filter((x) => vakVan(x.kaartId) === "anatomie"))); db.examens.toArray().then((e) => setExamens(e.filter((x) => !isBioExamen(x) && !isCelExamen(x)))); }, []);
+  useEffect(() => { db.logs.toArray().then((l) => setLogs(l.filter((x) => vakVan(x.kaartId) === "anatomie"))); db.examens.toArray().then((e) => setExamens(e.filter((x) => !isBioExamen(x) && !isCelExamen(x) && !isHistoExamen(x)))); }, []);
   const hs = ctx.hoofdstukken.map((h) => h.hoofdstuk);
   const hm = useMemo(() => heatmap(logs, hs), [logs, hs.join()]);
   const vergeet = useMemo(() => vergeetLijst(kaarten, logs), [kaarten, logs]);

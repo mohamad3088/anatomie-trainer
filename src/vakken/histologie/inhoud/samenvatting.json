@@ -1,0 +1,3200 @@
+{
+ "hoofdstukken": [
+  {
+   "id": "HS1",
+   "titel": "Methoden en technieken voor microscopie",
+   "secties": [
+    {
+     "id": "hs1-inleiding",
+     "titel": "Inleiding",
+     "blokken": [
+      {
+       "t": "p",
+       "tekst": "Dit hoofdstuk legt uit hoe we van een stuk weefsel uit een patiënt komen tot een gekleurd preparaat dat de patholoog onder de microscoop bekijkt. Het is gebaseerd op de dia's ~Inleiding en H1 methoden en technieken~ (dia 18–106, met jouw notities), les 1 en het eerste uur van les 2, en hoofdstuk 1 van de cursustekst. ~(les)~ Veel van wat volgt komt rechtstreeks uit de dagelijkse praktijk van een pathologiedienst zoals die van UZ Leuven."
+      }
+     ]
+    },
+    {
+     "id": "hs1-onderzoeksterrein-histologie",
+     "titel": "Het onderzoeksterrein van de histologie",
+     "blokken": [
+      {
+       "t": "p",
+       "tekst": "Het lichaam is opgebouwd in niveaus: het organisme bestaat uit **orgaanstelsels**, die uit **organen**, die uit **weefsels**, die uit **cellen** met **organellen**. Wat je met het blote oog ziet (organisme tot orgaan) is het terrein van de anatomie. Weefsels en cellen zie je niet meer met het blote oog: daar begint de **histologie** (weefselleer), de studie van de bouw en de specialisaties van weefsels. Daarvoor heb je een microscoop nodig. Er zijn twee grote families: **lichtmicroscopie** (klassieke helderveld-, fasecontrast-, interferentiecontrast-, fluorescentie- en confocale microscopie) en **elektronenmicroscopie** (transmissie en scanning). De lichtmicroscoop toont cellen, rode bloedcellen en ~(les)~ net nog bacteriën en grote organellen; kleinere organellen, virussen en macromoleculen vragen een elektronenmicroscoop. Dit semester werk je vooral met de klassieke lichtmicroscoop."
+      },
+      {
+       "t": "figuur",
+       "bestand": "H1_023.jpg",
+       "bijschrift": "Onderzoeksterrein van oog, lichtmicroscoop en elektronenmicroscoop",
+       "bron": "Bron: H1 dia 23"
+      },
+      {
+       "t": "p",
+       "tekst": "~(les)~ De tekening van Clara Jacobi (1689) toont een vrouw met een groot gezwel onder het oor. In de 17e eeuw sneed de barbier-chirurg dat gewoon weg. Vandaag wil de arts weten of het een goedaardige (benigne) of kwaadaardige (maligne) tumor is, en welk type, want daarvan hangt de nabehandeling af (chemotherapie, radiotherapie). Precies dat is de taak van de patholoog."
+      },
+      {
+       "t": "p",
+       "tekst": "Om afwijkingen vast te stellen heb je drie dingen nodig: een **stukje weefsel**, een **microscoop**, en **kennis van normaal weefsel** (les 2–7). Het weefsel moet eerst **voorbereid** worden, want een homp vlees onder de microscoop toont niets. Er zijn twee eindresultaten. Bij een **cytologisch onderzoek** strijk je losse cellen uit op een glaasje: je ziet individuele cellen zonder weefselverband. Bij een **histologisch onderzoek** snijd je flinterdunne sneetjes, zodat het **weefselverband** bewaard blijft."
+      },
+      {
+       "t": "figuur",
+       "bestand": "H1_026.jpg",
+       "bijschrift": "Cytologisch versus histologisch preparaat",
+       "bron": "Bron: H1 dia 26"
+      }
+     ]
+    },
+    {
+     "id": "hs1-lichtmicroscoop",
+     "titel": "De lichtmicroscoop",
+     "blokken": [
+      {
+       "t": "p",
+       "tekst": "De belangrijkste eigenschap van een microscoop is de **resolutie** of het **oplossend vermogen**: de **minimale afstand tussen twee punten om ze nog als afzonderlijke punten te herkennen**. Voor het menselijk oog is dat theoretisch 70 µm (bij 25 cm oogafstand), in de praktijk **0,1 mm = 100 µm**. Om punten die dichter bij elkaar liggen toch te scheiden, moet het beeld over een **groter gebied van het netvlies** geprojecteerd worden, en dat doet het lenzenstelsel van de microscoop. Zo haalt de lichtmicroscoop **0,2 µm (200 nm)**, **500 keer** beter dan het blote oog. Die grens wordt bepaald door de golflengte van het licht."
+      },
+      {
+       "t": "p",
+       "tekst": "Een lichtmicroscoop heeft **drie lenssystemen**: de **condensor** bundelt het licht op het preparaat, het **objectief** beeldt het object af en vergroot, en het **oculair** is de lens waardoor je met het oog kijkt. Daarnaast zijn er vijf belangrijke delen: (1) een **lichtbron** (vroeger halogeen, nu meestal led), (2) de **condensor**, (3) de **tafel** waarop het preparaat ligt, (4) de **vergrotende lenzen** (objectief en oculair) en (5) een **mechaniek** om scherp te stellen. De objectieven zitten op een **draaibare revolver** (2,5x tot 100x; ~(les)~ klassiek 2,5–4–10–20–40x, soms 100x); het oculair zit vast en vergroot quasi altijd **10x**. De **eindvergroting = vergroting objectief × vergroting oculair**: een objectief van 40x geeft 400x, een objectief van 2,5x geeft 25x."
+      },
+      {
+       "t": "figuur",
+       "bestand": "H1_031.jpg",
+       "bijschrift": "Bouw en lichtweg van de lichtmicroscoop",
+       "bron": "Bron: H1 dia 31"
+      },
+      {
+       "t": "p",
+       "tekst": "**Contrastmicroscopie** (fasecontrast met typisch halo-effect, interferentiecontrast met typisch pseudoreliëf) maakt **ongekleurde** preparaten zichtbaar. Ze wordt vooral gebruikt voor **levende cellen in kweek**, met een **omkeermicroscoop** (inverted): het objectief zit onder de kweekfles en het licht komt van boven. **Fluorescentiemicroscopie** lokaliseert en kwantificeert **fluorescerende moleculen**: die absorberen **excitatielicht** van korte golflengte en zenden **emissielicht** van langere golflengte uit. Met verschillende kleuren kun je **dubbelkleuringen** maken om **co-lokalisatie** te zien (bv. kern blauw, mitochondriën rood, cytoskelet groen). ~(les)~ Beide technieken worden vooral in **research** gebruikt, fluorescentie slechts in heel selectieve klinische situaties. Je moet ze niet in detail kennen, alleen weten dat ze bestaan."
+      },
+      {
+       "t": "figuur",
+       "bestand": "H1_034.jpg",
+       "bijschrift": "Contrastmicroscopie en fluorescentiemicroscopie",
+       "bron": ""
+      },
+      {
+       "t": "figuur",
+       "bestand": "H1_035.jpg",
+       "bijschrift": "",
+       "bron": "Bron: H1 dia 34 en 35"
+      },
+      {
+       "t": "callout",
+       "soort": "letop",
+       "tekst": "in je notitie bij dia 35 staat dat fluorescentie \"beelden van korte golflengte omzet in langere golflengte\". Het is de fluorescerende **molecule** die licht van korte golflengte omzet in licht van langere golflengte."
+      }
+     ]
+    },
+    {
+     "id": "hs1-technieken-voor-lichtmicroscopie-weefsel",
+     "titel": "Technieken voor lichtmicroscopie: het weefsel nemen",
+     "blokken": [
+      {
+       "t": "p",
+       "tekst": "Weefsel komt op verschillende manieren bij de patholoog terecht. Een **chirurgische resectie** levert grote stukken op: een volledig orgaan of een deel ervan (~(les)~ poll: het voorbeeld op dia 38 is een opengeknipt stuk **kolon** met de appendix). Kleinere stukjes komen van een **biopsie** (biopt = biopsie = synoniemen):"
+      },
+      {
+       "t": "ul",
+       "items": [
+        "Een **endoscopisch biopt** neemt met een tangetje via een camera stukjes van een paar millimeter uit de binnenkant van **holle organen** (~(les)~ slokdarm, maag, darmen, luchtwegen): het tangetje \"knabbelt\" het weefsel af.",
+        "Een **core needle biopt (CNB)** prikt met een holle, dikke naald fijne **weefselcilindertjes** uit **diep gelegen** organen (~(les)~ nier, lever, tumor in het kleine bekken), vaak onder echogeleide.",
+        "Een **punchbiopt** boort met een rond mesje een cilindertje van ~(les)~ 3–4 mm uit de **huid** (dermatologie)."
+       ]
+      },
+      {
+       "t": "figuur",
+       "bestand": "H1_041.jpg",
+       "bijschrift": "Core needle biopt en punchbiopt",
+       "bron": "Bron: H1 dia 41"
+      },
+      {
+       "t": "callout",
+       "soort": "letop",
+       "tekst": "in je notitie bij dia 41 staat dat een punchbiopt bij \"buikziekte\" gebruikt wordt en het weefsel \"eruit gezogen\" wordt. Het gaat om **huidziekten** en het weefsel wordt **uitgeponst**, niet opgezogen."
+      },
+      {
+       "t": "p",
+       "tekst": "Bij een **excisiebiopsie** wordt het **volledige letsel** uitgesneden: dat is tegelijk **behandeling en diagnostiek**. Bij een **incisiebiopsie** neem je alleen **een stukje van het letsel**, liefst met wat normaal weefsel erbij: zuiver **diagnostisch**. Een smalle, diepe snede is beter dan een brede, oppervlakkige."
+      },
+      {
+       "t": "figuur",
+       "bestand": "H1_042.jpg",
+       "bijschrift": "Excisie- versus incisiebiopsie",
+       "bron": "Bron: H1 dia 42"
+      },
+      {
+       "t": "p",
+       "tekst": "Soms zijn **losse cellen** genoeg (cytologie). Bij **FNAC** (~fine needle aspiration cytology~) zuig je met een fijn naaldje cellen op uit een vrij oppervlakkig orgaan, zoals een gezwollen **schildklier**. Bij **EBUS** (~endobronchial ultrasound~) wordt een probe met echosonde via de **trachea** opgeschoven tot bij een letsel in het **mediastinum**, waarna je met een naaldje door de bronchuswand cellen opzuigt. Ook **vochten** bevatten cellen: **pleuravocht** (tussen longvlies en long, opgezogen door de thoraxwand, vooral om maligniteit op te sporen) of **urine** (~(les)~ bv. blaaskanker; je ziet er ook mooie kristallen in). Met een **cervixbrush** borstel je cellen van de baarmoederhals om **baarmoederhalskanker** en voorstadia op te sporen. Tot slot zijn er **bloed- en beenmerguitstrijkjes**."
+      },
+      {
+       "t": "figuur",
+       "bestand": "H1_043.jpg",
+       "bijschrift": "FNAC van de schildklier",
+       "bron": "Bron: H1 dia 43"
+      },
+      {
+       "t": "callout",
+       "soort": "letop",
+       "tekst": "in je notitie bij dia 46 staat \"baarmoederkanker\"; de cervixbrush spoort **baarmoederhalskanker** (cervix) op."
+      }
+     ]
+    },
+    {
+     "id": "hs1-ontvangst-fixatie",
+     "titel": "Ontvangst en fixatie",
+     "blokken": [
+      {
+       "t": "p",
+       "tekst": "Elk staal krijgt bij aankomst een **label** met een uniek nummer voor de **identificatie** van de patiënt. Grote stukken moeten voorbereid worden zodat het fixatief er overal bij kan. Een darm wordt **opengeknipt en gespoeld** (stoelgangresten). De **chirurgische snedevlakken** (de plaatsen waar de chirurg het stuk heeft losgesneden) worden met Chinese inkt **geïnkt**. ~(les)~ Die inkt blijft door het hele technische traject zichtbaar tot in het gekleurde preparaat. Zo zie je onder de microscoop of de tumor tot aan de inkt reikt: dan zijn de **snederanden positief** en is de tumor niet volledig verwijderd. De prof benadrukte dat dit vaak slecht begrepen wordt. **Solide organen** zoals milt en lever worden in plakken **ingesneden** (lamelleren), een ovariële cyste wordt opengeknipt zodat het vocht eruit loopt, een nier wordt in twee gesneden."
+      },
+      {
+       "t": "figuur",
+       "bestand": "H1_047.jpg",
+       "bijschrift": "Labelling en inkten van een darmresectie",
+       "bron": "Bron: H1 dia 47"
+      },
+      {
+       "t": "p",
+       "tekst": "Zonder **fixatie** zou weefsel gaan rotten door **autolyse** (zelfvertering door de eigen enzymen). Fixatie **bewaart de architectuur** door de **structuur van biomoleculen te wijzigen**: de **eiwitfunctie stopt** en componenten blijven **op hun plaats**. Er zijn twee manieren:"
+      },
+      {
+       "t": "ul",
+       "items": [
+        "**Reversibel**: **snap freezing** bij −196 °C in vloeibare stikstof, in enkele seconden. Na ontdooien starten de processen opnieuw. Dit leidt tot **vriescoupes**.",
+        "**Irreversibel** met een **fixatief**, leidt tot **paraffinecoupes**. **Formaldehydegebaseerde** fixatieven (formol 6%, Bouin, BF, Bplus) reageren met **aminogroepen** en **crosslinken** eiwitten; **alcoholgebaseerde** (alcohol 70–100%, aceton, Carnoy) doen eiwitten **precipiteren**. ~(les)~ **Formol 6%** is het basisfixatief in de kliniek; alcohol vooral bij cytologie; Bouin (gele kleur, typische geur) is zo toxisch dat het niet meer gebruikt mag worden."
+       ]
+      },
+      {
+       "t": "figuur",
+       "bestand": "H1_050.jpg",
+       "bijschrift": "Reversibele en irreversibele fixatie",
+       "bron": "Bron: H1 dia 50"
+      },
+      {
+       "t": "p",
+       "tekst": "Bij **immersie** dringt formol vanzelf in het weefsel, met **1 mm per uur**: een biopt van 3–4 mm is na een paar uur gefixeerd, grote resecties fixeren ~(les)~ minstens 24 uur. Praktisch: een **ruime pot**, **voldoende fixatievloeistof (1:2)**, **datum en uur** noteren (~(les)~ belangrijk om overfixatie te herkennen) en de **pot goed sluiten** (formaldehyde is toxisch; werken onder afzuiging). Bij **perfusie** laat je het fixatief door het weefsel circuleren: een long blijft door de lucht drijven, dus spuit je formol in de luchtwegen en dompel je ze daarna onder."
+      },
+      {
+       "t": "figuur",
+       "bestand": "H1_052.jpg",
+       "bijschrift": "Fixatie door perfusie van een long",
+       "bron": "Bron: H1 dia 52"
+      }
+     ]
+    },
+    {
+     "id": "hs1-paraffinecoupes",
+     "titel": "Paraffinecoupes (FFPE)",
+     "blokken": [
+      {
+       "t": "p",
+       "tekst": "**FFPE** staat voor ~formalin fixed paraffin embedded~. De procedure heeft een **medisch luik** (de patholoog) en een **technisch luik** (de laboranten)."
+      },
+      {
+       "t": "p",
+       "tekst": "In het medisch luik doet de patholoog de **macroscopie**: met het blote oog **meten, wegen en beschrijven** (met tekening of foto), en de **snedevlakken inkten** als dat nog niet gebeurd is. ~(les)~ Gefixeerd weefsel ziet grijsbruin. Daarna volgt het **versnijden**: in plakjes snijden, al macroscopisch inschatten hoe dicht het letsel bij de snederand komt, de interessante stukjes kiezen en in **cassettes** met het identificatienummer leggen, met op de tekening genoteerd waar elk stukje vandaan komt."
+      },
+      {
+       "t": "figuur",
+       "bestand": "H1_056.jpg",
+       "bijschrift": "Macroscopie en versnijden van een huidexcisie",
+       "bron": "Bron: H1 dia 56"
+      },
+      {
+       "t": "p",
+       "tekst": "In het technisch luik wordt het weefsel eerst **ingebed**: doordrongen en omgeven met een materiaal van **hoge en uniforme hardheid**, zodat je er coupes van 5 µm van kunt snijden. ~(les)~ Vergelijk met carpaccio: van een zachte biefstuk snijd je geen flinterdunne sneetjes. Dat materiaal is **paraffine**, maar paraffine mengt niet met water en niet met alcohol. Daarom gebeurt het in drie stappen: (1) **stapsgewijze dehydratatie** in stijgende concentraties ethanol (70–90–100%), (2) **klaring**: de alcohol vervangen door **tolueen of xyleen**, dat met beide mengbaar is, (3) **paraffinering** in vloeibare paraffine (~(les)~ ±60 °C, meestal 's nachts, machinaal). Bij het **uitbedden** wordt het weefsel in een mal met paraffine gegoten tot een hard **paraffineblokje**, met de cassette (en dus het nummer) erop. ~(les)~ In UZ Leuven gebeurt dat met de hand voor tot 800 blokjes per dag; de oriëntatie van het weefsel is daarbij belangrijk."
+      },
+      {
+       "t": "figuur",
+       "bestand": "H1_058.jpg",
+       "bijschrift": "Inbedden: fixatie, dehydratatie, klaring, infiltratie",
+       "bron": "Bron: H1 dia 58"
+      },
+      {
+       "t": "p",
+       "tekst": "Met een **microtoom** snijdt men **coupes van 5–7 µm** die licht doorlaten. ~(les)~ Eerst worden dikkere coupes weggesneden tot op het weefsel; de coupes worden in een waterbad uitgestrekt en op een warmhoudplaat gedroogd. Ze worden **gemonteerd op een draagglaasje**. Omdat de kleurstoffen waterig zijn, moet de paraffine er weer uit: bij het **deparaffineren** gaat de coupe eerst in **xyleen/tolueen** en dan door **dalende** concentraties alcohol tot water, dus exact de omgekeerde weg. Xyleen en tolueen **lossen lipiden op**: vetcellen zien er **optisch leeg** uit, een **artefact**."
+      },
+      {
+       "t": "figuur",
+       "bestand": "H1_063.jpg",
+       "bijschrift": "Deparaffineren",
+       "bron": "Bron: H1 dia 63"
+      },
+      {
+       "t": "callout",
+       "soort": "ezelsbruggetje",
+       "tekst": "inbedden klimt de trap op (stijgende alcohol, xyleen, paraffine), deparaffineren daalt dezelfde trap af."
+      },
+      {
+       "t": "p",
+       "tekst": "FFPE is de **standaard** voor het overgrote deel van het weefsel. **Voordelen**: het volume van het biopt maakt weinig uit (een hele lever raakt gefixeerd), technisch relatief eenvoudig, eenvoudig te stockeren op kamertemperatuur, **optimale morfologie** en geschikt voor immunohistochemie. **Nadelen**: het duurt lang en is arbeidsintensief (~(les)~ kleine biopten ten vroegste na 48 uur een diagnose, grote resecties dagen tot twee weken), de **eiwitactiviteit is uitgeschakeld**, **DNA fragmenteert en RNA degradeert** zodat moleculair onderzoek beperkt is (~(les)~ maar meer en meer wel mogelijk), en het vraagt **stockageruimte** (~(les)~ wettelijk blokjes 30 jaar en coupes 10 jaar bewaren)."
+      }
+     ]
+    },
+    {
+     "id": "hs1-vriescoupes",
+     "titel": "Vriescoupes",
+     "blokken": [
+      {
+       "t": "p",
+       "tekst": "Bij een vriescoupe wordt het weefsel niet chemisch gefixeerd maar **ingevroren**. De stappen zijn: **versnijden**, **snel invriezen** in vloeibare stikstof (−196 °C), **snijden met een cryostaat** (een gekoelde microtoom bij −20 °C) en **kleuren en plakken**. ~(les)~ Typisch voorbeeld: tijdens een operatie stuurt de chirurg een **lymfeklier** en wil hij binnen het halfuur weten of er tumor in zit. Een lamel wordt op een kurkje met weefsellijm ingevroren en gesneden; binnen enkele minuten is er een coupe. 's Nachts en in het weekend doet de assistent van wacht dit. De patholoog belt vaak met de chirurg aan tafel om te weten wat de precieze vraag is."
+      },
+      {
+       "t": "figuur",
+       "bestand": "H1_069.jpg",
+       "bijschrift": "Snijden met de cryostaat",
+       "bron": "Bron: H1 dia 69"
+      },
+      {
+       "t": "p",
+       "tekst": "De voor- en nadelen zijn het spiegelbeeld van FFPE. **Voordelen**: **zeer snel** (peroperatieve diagnostiek), beter voor stoffen die de paraffinetechniek oplost (**vet**), **enzymactiviteit blijft bewaard**, en **RNA en DNA** blijven beter bewaard (~(les)~ nieuwe moleculaire technieken worden eerst op vriesmateriaal getest). **Nadelen**: alleen voor **kleine fragmenten**, technisch moeilijk, dure **diepvriezers** nodig (~(les)~ −80 °C), **suboptimale morfologie** en **vriesartefacten**."
+      }
+     ]
+    },
+    {
+     "id": "hs1-kleuren-coupes",
+     "titel": "Kleuren van de coupes",
+     "blokken": [
+      {
+       "t": "p",
+       "tekst": "Cellen zijn **kleurloos en transparant**. Een **niet-specifieke** kleuring kleurt alle cellen op dezelfde manier, een **specifieke** kleuring kleurt selectief bepaalde chemische groepen of moleculen. Meestal combineer je een kleurstof met een **tegenkleuring**."
+      },
+      {
+       "t": "p",
+       "tekst": "De basis is chemie: tegengestelde ladingen trekken elkaar aan. **Zure kleurstoffen** binden **basische** componenten: **cytoplasmatische eiwitten** en **extracellulaire vezels (collageen)** zijn basisch en dus **acidofiel**. **Basische kleurstoffen** binden **zure** componenten: **DNA** (heterochromatine, nucleolus) en **RNA** (ribosomen, RER) zijn zuur en dus **basofiel**, net als de koolhydraten in **kraakbeen**."
+      },
+      {
+       "t": "callout",
+       "soort": "ezelsbruggetje",
+       "tekst": "-fiel zegt waar een structuur van houdt. Basofiel houdt van base, dus is zelf zuur (DNA, RNA)."
+      },
+      {
+       "t": "p",
+       "tekst": "De **hematoxyline-eosinekleuring (H&E)** is de **routinekleuring**: ~(les)~ elk preparaat in de pathologie wordt ermee gekleurd, machinaal per tientallen tegelijk. **Eosine** is zuur en kleurt basische, **acidofiele (eosinofiele)** structuren **roze**, zoals het **cytoplasma** (~(les)~ het \"roodsel\" dat vroeger op schaafwonden ging). **Hematoxyline** is basisch (uit de ~logwood tree~) en kleurt zure, **basofiele** structuren **donkerblauw-paars**: de **kern** en het **RER**. ~(les)~ Poll: donkerblauwe structuren op een H&E zijn **celkernen**."
+      },
+      {
+       "t": "figuur",
+       "bestand": "H1_074.jpg",
+       "bijschrift": "H&E-kleuring",
+       "bron": "Bron: H1 dia 74"
+      },
+      {
+       "t": "p",
+       "tekst": "De **PAS-kleuring** (~periodic acid-Schiff~) toont **koolhydraten** in twee stappen: **perjoodzuur** oxideert **glycolgroepen** tot **aldehydegroepen**, en het **Schiff-reagens** (basisch fuchsine) reageert daarmee tot een **magenta** kleur. PAS-positief zijn **glycogeen**, **mucus** (mucine van **slijmbekercellen**), **basale membranen**, de **borstelzoom** van niertubuli en darm, en **reticulaire vezels**. ~(les)~ PAS wordt regelmatig in de routine gebruikt, meestal met hematoxyline als tegenkleuring."
+      },
+      {
+       "t": "figuur",
+       "bestand": "H1_076.jpg",
+       "bijschrift": "PAS-kleuring van darmvlokken (slijmbekercellen magenta)",
+       "bron": "Bron: H1 dia 76"
+      },
+      {
+       "t": "p",
+       "tekst": "Bij **enzymhistochemie** laat je een **actief enzym** in de coupe zelf een kleurreactie uitvoeren; dat kan alleen op een **vriescoupe**, want fixatie inactiveert de enzymen. ~(les)~ De belangrijkste indicatie is **spierziekte**: een spierbiopt (meestal uit de quadriceps) wordt ingevroren en gekleurd voor **ATPase**, dat per vezeltype bij een andere pH actief is. Normaal spierweefsel toont een **dambordpatroon**; bij een spierziekte kan een type ontbreken."
+      },
+      {
+       "t": "figuur",
+       "bestand": "H1_077.jpg",
+       "bijschrift": "ATPase-kleuring (pH 9,4) van skeletspier: dambordpatroon",
+       "bron": "Bron: H1 dia 77"
+      },
+      {
+       "t": "p",
+       "tekst": "De **trichroom Masson-kleuring** (~(les)~ belangrijk omdat veel werkzittingpreparaten ermee gekleurd zijn) gebruikt drie kleurstoffen en onderscheidt cellen van bindweefsel: **hematoxyline** kleurt kernen **blauw/donkerpaars**, **fuchsine** kleurt cytoplasma en fibrine **roze** en **keratine** (hoornlaag van de huid) en **spiervezels helderrood**, en **anilineblauw** kleurt **collageen blauw/groen**."
+      },
+      {
+       "t": "figuur",
+       "bestand": "H1_078.jpg",
+       "bijschrift": "Trichroom Masson (collageen blauw, keratine rood)",
+       "bron": "Bron: H1 dia 78"
+      },
+      {
+       "t": "p",
+       "tekst": "Enkele andere kleuringen, ~(les)~ uitgelegd omdat je ze in de werkzitting tegenkomt, maar niet in detail: **Nissl/methyleenblauw** is een basische kleurstof die het **RER van neuronen** kleurt; de **reticulinekleuring** kleurt **reticulaire vezels** (een speciaal type collageen, veel in **beenmerg**) **zwart**; **Van Gieson** kleurt **collageen rood**, kernen blauw en **cytoplasma en rode bloedcellen geel**, en in combinatie met **elastica** worden **elastische vezels blauwzwart** (~(les)~ het kronkelende zwarte lijntje in de wand van grote bloedvaten; op H&E zie je elastische vezels niet)."
+      },
+      {
+       "t": "figuur",
+       "bestand": "H1_079.jpg",
+       "bijschrift": "Nissl, reticuline en elastica-Van Gieson",
+       "bron": "Bron: H1 dia 79"
+      }
+     ]
+    },
+    {
+     "id": "hs1-immunohistochemie",
+     "titel": "Immunohistochemie",
+     "blokken": [
+      {
+       "t": "p",
+       "tekst": "~(les)~ Immunohistochemie (IHC) wordt dagelijks massaal gebruikt in de pathologie, en je komt de term later in elk pathologieverslag tegen. IHC is het **aantonen en lokaliseren van een antigeen** (meestal een **eiwit**) in een weefselcoupe met **specifieke antistoffen** die een **label** dragen: onderzoek op **eiwitniveau**. **Immuno** = de antigeen-antistofreactie, **histo** = weefsel, **chemie** = de reactie die de binding zichtbaar maakt. Je beantwoordt twee vragen: is het eiwit aanwezig, en **waar in de cel** zit het? Een antistof (= antilichaam = antiserum) heeft een **variabel deel** dat het antigeen bindt en een **constant deel** (de \"staart\"). Antistoffen zijn commercieel verkrijgbaar en worden **opgewekt in dieren** (meestal muis of konijn), ~(les)~ vergelijkbaar met wat er bij een vaccinatie gebeurt."
+      },
+      {
+       "t": "p",
+       "tekst": "~(les)~ Het verschil tussen monoklonale en polyklonale antistoffen staat op de dia en in de cursus, maar moet je **niet kennen**."
+      },
+      {
+       "t": "p",
+       "tekst": "Bij de **directe techniek** (eenstapstechniek) bindt een **gelabelde primaire antistof** rechtstreeks aan het antigeen (Ag 1, niet Ag 2). Het label kan het enzym **HRP** (~horseradish peroxidase~, mierikswortel) zijn, dat het chromogeen **DAB** (diaminobenzidine) met **H2O2** omzet in water en een **bruin precipitaat** op de plaats van het antigeen. Meestal wordt een **hematoxyline-tegenkleuring** toegevoegd zodat je de morfologie ziet (blauwe kernen). Het label kan ook een **fluorochroom** zijn; dan heb je een fluorescentiemicroscoop nodig (~(les)~ in de kliniek zelden)."
+      },
+      {
+       "t": "figuur",
+       "bestand": "H1_086.jpg",
+       "bijschrift": "Directe techniek met HRP en DAB, en het resultaat",
+       "bron": ""
+      },
+      {
+       "t": "figuur",
+       "bestand": "H1_087.jpg",
+       "bijschrift": "",
+       "bron": "Bron: H1 dia 86 en 87"
+      },
+      {
+       "t": "p",
+       "tekst": "Bij de **indirecte techniek** (tweestapstechniek) bindt eerst een **ongelabelde primaire antistof** (bv. uit de muis) het antigeen. Daarna bindt een **gelabelde secundaire antistof** aan het **constante deel** van de primaire. Dat werkt omdat het **constante deel soortspecifiek** is: je hebt een konijn-anti-muisantistof nodig (~(les)~ of omgekeerd, of een geit). De voordelen: de techniek is **gevoeliger**, want één primaire antistof heeft meerdere bindingsplaatsen voor secundaire antistoffen (meer labels, **signaalversterking**), en ze is **economisch**, want een beperkt aantal gelabelde secundaire antistoffen (anti-muis, anti-konijn) volstaat voor alle primaire antistoffen. Daarom is de indirecte techniek **het meest gebruikt in de klinische praktijk**."
+      },
+      {
+       "t": "figuur",
+       "bestand": "H1_089.jpg",
+       "bijschrift": "Indirecte techniek",
+       "bron": "Bron: H1 dia 89"
+      },
+      {
+       "t": "p",
+       "tekst": "De lokalisatie vertelt veel: **Ki-67** is een **proliferatiemerker** die bruin kleurt in de **kern** van delende cellen; **CD138 (syndecan)** is een **celadhesiemolecule** en kleurt **membranair** in een honingraatpatroon; **vimentine** is een onderdeel van het **cytoskelet** en kleurt het **cytoplasma** terwijl de kernen uitgespaard blijven."
+      },
+      {
+       "t": "figuur",
+       "bestand": "H1_091.jpg",
+       "bijschrift": "Nucleaire, membranaire en cytoplasmatische aankleuring",
+       "bron": "Bron: H1 dia 91"
+      }
+     ]
+    },
+    {
+     "id": "hs1-situ-hybridisatie",
+     "titel": "In situ hybridisatie",
+     "blokken": [
+      {
+       "t": "p",
+       "tekst": "Waar IHC eiwitten toont, toont **in situ hybridisatie (ISH)** bepaalde **DNA- of RNA-sequenties** met een **gelabelde probe**: een korte streng DNA of RNA die **complementair** is aan de gezochte sequentie. DNA moet eerst **gedenatureerd** worden. Bij **FISH** draagt de probe een **fluorescerend label**; je ziet gekleurde stipjes in blauwe kernen. ~(les)~ Dat wordt bv. gebruikt om te zien of een sequentie in tumorcellen **geamplificeerd** is, met het oog op gerichte therapie. Bij **CISH** wordt het signaal met een **chromogene omslagreactie** (zoals bij IHC, bruin) zichtbaar gemaakt: een combinatie van IHC en ISH, waardoor de **morfologie** met een gewone lichtmicroscoop beoordeelbaar blijft (voorbeelden: HER2-gen, HPV-RNA). ~(les)~ ISH is vooral research, maar wint terrein in de routine. Het kernverschil: **ISH werkt op DNA/RNA-niveau, IHC op eiwitniveau**."
+      },
+      {
+       "t": "figuur",
+       "bestand": "H1_093.jpg",
+       "bijschrift": "FISH en CISH",
+       "bron": ""
+      },
+      {
+       "t": "figuur",
+       "bestand": "H1_094.jpg",
+       "bijschrift": "",
+       "bron": "Bron: H1 dia 93 en 94"
+      }
+     ]
+    },
+    {
+     "id": "hs1-monteren-interpreteren",
+     "titel": "Monteren en interpreteren",
+     "blokken": [
+      {
+       "t": "p",
+       "tekst": "Bij het **monteren** komt op de coupe een laagje hars en een **dekglaasje**: zo is het preparaat **beschermd** en quasi eeuwig **bewaard**. ~(les)~ Dat gebeurt automatisch in het kleurtoestel; UZ Leuven werkt sinds anderhalf jaar volledig digitaal, waarbij de preparaten gescand en op de computer bekeken worden."
+      },
+      {
+       "t": "p",
+       "tekst": "Bij het interpreteren moet je met twee dingen rekening houden. Ten eerste het **verlies van de derde dimensie**: een buisvormige structuur (darm, niertubulus, klierbuis) toont zich afhankelijk van de snijrichting als een rondje, een ovaal, een uitgerekte strook of zelfs een \"gat\"."
+      },
+      {
+       "t": "figuur",
+       "bestand": "H1_096.jpg",
+       "bijschrift": "Van 3D naar 2D",
+       "bron": "Bron: H1 dia 96"
+      },
+      {
+       "t": "p",
+       "tekst": "Ten tweede de **artefacten**: zaken die je in de coupe ziet maar die in werkelijkheid niet (meer) zo zijn, ontstaan door de technische verwerking of door de manipulatie van de flinterdunne coupe. **Krimping** door dehydratatie geeft een optisch lege ruimte rond verschrompelde cellen; **cholesterolkristallen** zijn langwerpige spleten in het lumen van een bloedvat waar het opgeloste cholesterol zat; door het **oplossen van vet** zien vetcellen eruit als gaten; en er zijn **scheurtjes** en **plooitjes** in de coupe."
+      },
+      {
+       "t": "figuur",
+       "bestand": "H1_097.jpg",
+       "bijschrift": "Artefacten",
+       "bron": "Bron: H1 dia 97"
+      }
+     ]
+    },
+    {
+     "id": "hs1-elektronenmicroscopie",
+     "titel": "Elektronenmicroscopie",
+     "blokken": [
+      {
+       "t": "p",
+       "tekst": "Met de **elektronenmicroscoop (EM)** kijk je naar structuren die te klein zijn voor de lichtmicroscoop. De resolutie is **±0,2 nm**: **1000 keer** beter dan de lichtmicroscoop (200 nm) en dus veel beter dan het blote oog (0,1 mm). In plaats van optische lenzen gebruikt de EM **elektromagnetische velden**, in plaats van zichtbaar licht een **elektronenstraal**."
+      },
+      {
+       "t": "callout",
+       "soort": "letop",
+       "tekst": "dia 100 vermeldt een \"theoretische resolutie van 0,5 nm\", dia 99 en de les 0,2 nm. Onthoud 0,2 nm (1000 × beter dan 200 nm). ~(les)~ De prof zei in les 2 per vergissing \"400 µm\" voor het blote oog; het juiste getal is 100 µm."
+      },
+      {
+       "t": "p",
+       "tekst": "Bij **transmissie-EM (TEM)** gaan de elektronen **door** het preparaat en komen op een detector: waar ze doorgaan is het beeld **bleek**, waar ze **tegengehouden** worden is het **donker** (bv. mitochondriën zwart). Bij **scanning-EM (SEM)** ketsen de elektronen af op het **oppervlak** en worden de vrijgekomen **secundaire elektronen** gedetecteerd: je krijgt een 3D-beeld van de contouren. ~(les)~ Je moet het principe niet in detail kennen; EM wordt ook door ingenieurs gebruikt."
+      },
+      {
+       "t": "figuur",
+       "bestand": "H1_100.jpg",
+       "bijschrift": "Principe en beelden van TEM en SEM",
+       "bron": ""
+      },
+      {
+       "t": "figuur",
+       "bestand": "H1_101.jpg",
+       "bijschrift": "",
+       "bron": "Bron: H1 dia 100 en 101"
+      },
+      {
+       "t": "p",
+       "tekst": "Het verschil in resolutie zie je bij de **borstelzoom** van de darmvlok. In de lichtmicroscoop zie je een randje op de epitheelcellen dat op de haartjes van een borstel lijkt, maar zelfs bij 40x blijft het wazig: dat is de grens van de lichtmicroscoop. Met de EM zie je bij dezelfde vergroting scherpere kernen en bij sterkere vergroting de afzonderlijke **microvilli**."
+      },
+      {
+       "t": "figuur",
+       "bestand": "H1_102.jpg",
+       "bijschrift": "Darmvlok in lichtmicroscopie en borstelzoom (microvilli) in EM",
+       "bron": ""
+      },
+      {
+       "t": "figuur",
+       "bestand": "H1_104.jpg",
+       "bijschrift": "",
+       "bron": "Bron: H1 dia 102 en 104"
+      },
+      {
+       "t": "p",
+       "tekst": "De **weefselvoorbereiding voor TEM** volgt dezelfde stappen, maar strenger: **sterkere fixatieven** (**glutaaraldehyde** en **osmiumtetroxide**), inbedding in **kunsthars (epoxy)** dat veel harder is dan paraffine, **ultradunne coupes van 40–80 nm** gesneden met **diamantmessen**, gemonteerd op een **metalen roostertje** (~(les)~ ±0,5 cm diameter), en kleuren met **zware metalen** (**uranylacetaat**, **loodcitraat**): waar elektronen geabsorbeerd of verstrooid worden is het beeld **zwart**, waar ze doorgelaten worden **lichter**. ~(les)~ EM wordt alleen gebruikt voor specifieke vragen."
+      },
+      {
+       "t": "figuur",
+       "bestand": "H1_105.jpg",
+       "bijschrift": "Weefselvoorbereiding voor TEM",
+       "bron": "Bron: H1 dia 105"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "HS3",
+   "titel": "Cel-cel- en cel-matrixinteracties",
+   "secties": [
+    {
+     "id": "hs3-inleiding",
+     "titel": "Inleiding",
+     "blokken": [
+      {
+       "t": "p",
+       "tekst": "Dit hoofdstuk zit tussen celbiologie en histologie in: het legt uit hoe cellen aan elkaar en aan hun omgeving vasthangen. Het is gebaseerd op de dia's van H3 (dia 3–28) en het tweede deel van les 2. ~(les)~ Hoofdstuk 2 (de cel, dia 1–2 van dezelfde powerpoint) is geen examenstof; de prof gebruikte er enkel het **cytoskelet** uit. Dat bestaat uit **microtubuli** (de dikste), **microfilamenten** (actine en myosine, de dunste, voor beweging en contractie) en **intermediaire filamenten** (met een diameter daartussen, voor steun). Vooral actine en de intermediaire filamenten komen hier terug."
+      }
+     ]
+    },
+    {
+     "id": "hs3-celadhesie-extracellulaire-matrix",
+     "titel": "Celadhesie en de extracellulaire matrix",
+     "blokken": [
+      {
+       "t": "p",
+       "tekst": "Een weefsel bestaat uit **cellen** en **extracellulaire matrix (ECM)**. Die moeten samenhangen: cellen hangen aan elkaar (**cel-celinteracties**) en aan de matrix (**cel-matrixinteracties**). Samen heet dat **celadhesie**: de interactie van de **plasmamembraan** met de ECM en met andere cellen. Dat gebeurt via **celadhesiemoleculen**. Voor cel-matrixinteracties zijn dat de **integrinen**; voor cel-celinteracties vooral **cadherinen**, **selectinen** en **immunoglobulinen** (en enkele integrinen). Celadhesie is een **dynamisch proces**, een continue wederzijdse communicatie tussen de cel en haar omgeving. Ze is nodig om het organisme in stand te houden, maar kan ook ontsporen: ~(les)~ bij **metastasering** doorbreken kankercellen hun adhesie en verspreiden ze zich via bloed- en lymfevaten."
+      },
+      {
+       "t": "p",
+       "tekst": "De ECM heeft drie componenten. De **grondsubstantie** is een gel, een \"lijm tussen de cellen\". Ze bevat **glycoproteïnen** (globulaire eiwitten met vertakte suikerketens, zoals **fibronectine** en **laminine**) en **glycosaminoglycanen (GAG's)**, lange lineaire ketens van disachariden. Er zijn **gesulfateerde GAG's**, die meestal als **proteoglycanen** voorkomen (GAG's op een centraal eiwit, een borstelvormige structuur), en **hyaluronan** (~(les)~ de nieuwe naam voor hyaluronzuur). De **vezels** (collagene en elastische) vormen het \"touwwerk\" dat trekkracht geeft. De **weefselvloeistof** heeft de samenstelling van **bloedplasma**: een tekort is **dehydratatie**, een teveel **oedeem** (~(les)~ de dikke voeten van een zwangere vrouw of een hartpatiënt)."
+      },
+      {
+       "t": "figuur",
+       "bestand": "H3_007.jpg",
+       "bijschrift": "Samenstelling van de ECM",
+       "bron": "Bron: H3 dia 7"
+      },
+      {
+       "t": "p",
+       "tekst": "~(les)~ De chemische structuur van hyaluronan op de dia is louter illustratie en hoef je niet te kennen."
+      }
+     ]
+    },
+    {
+     "id": "hs3-cel-matrixinteractie-integrinen",
+     "titel": "Cel-matrixinteractie: integrinen",
+     "blokken": [
+      {
+       "t": "p",
+       "tekst": "Een **integrine** is een **transmembranair** eiwit. Het **extracellulaire** deel bindt glycoproteïnen van de matrix, bijvoorbeeld **fibronectine**; het **intracellulaire** deel bindt via **koppelproteïnen** op **actinefilamenten** of **intermediaire filamenten**. Zo verbindt de integrine onrechtstreeks de matrix buiten de cel met het cytoskelet erbinnen."
+      },
+      {
+       "t": "figuur",
+       "bestand": "H3_009.jpg",
+       "bijschrift": "Integrine tussen ECM en cytoskelet",
+       "bron": "Bron: H3 dia 9"
+      },
+      {
+       "t": "p",
+       "tekst": "~(les)~ Poll 1 (dia 10): op een schema van ECM, membraan en cytoskelet zijn de paarse structuren in de membraan de **integrinen**. Zo'n tekening waarin je een structuur moet aanduiden is een mogelijke examenvraag."
+      }
+     ]
+    },
+    {
+     "id": "hs3-basale-membraan",
+     "titel": "De basale membraan",
+     "blokken": [
+      {
+       "t": "p",
+       "tekst": "De **basale membraan (BM)** is een bijzondere vorm van cel-matrixinteractie: een **fijne extracellulaire lamel** die je lichtmicroscopisch nog net kunt zien als een fijne roze lijn. Ze ligt **altijd tussen epitheel en bindweefsel**, en daarnaast **rond spiercellen**, **rond de steuncellen van perifere zenuwvezels** en **rond vetcellen**. ~(les)~ De nier zit er vol mee: alle zwarte lijntjes in de glomerulus en de tubuli op de dia zijn basale membranen."
+      },
+      {
+       "t": "figuur",
+       "bestand": "H3_012.jpg",
+       "bijschrift": "Basale membraan in epitheel en nier",
+       "bron": "Bron: H3 dia 12"
+      },
+      {
+       "t": "p",
+       "tekst": "De BM bestaat uit twee delen. De **basale lamina** is een gespecialiseerd grensvlak, **aangemaakt door de epitheelcellen** zelf, en bestaat uit de **lamina lucida** (de heldere laag tegen de celmembraan, met de glycoproteïnen **laminine** en **fibronectine**) en de **lamina densa** (**collageen type IV** in een matrix van glycoproteïnen). De namen komen van de EM: de lamina densa is **elektronendens** en dus zwart, de lucida is de bleke zone ertussen. ~(les)~ Collageen type IV vind je quasi nergens anders in het lichaam. Daaronder ligt de **reticulaire lamina** (= **lamina diffusa**), de oppervlakkige laag van de ECM, met collagene fibrillen **type I, III en VII**, ~(les)~ aangemaakt door de **fibroblasten** van het bindweefsel: een overgangslaag naar de rest van de matrix. Alle lagen bevatten GAG's en proteoglycanen. ~(les)~ De afmetingen op de dia hoef je niet te kennen."
+      },
+      {
+       "t": "figuur",
+       "bestand": "H3_013.jpg",
+       "bijschrift": "Bouw van de basale membraan",
+       "bron": "Bron: H3 dia 13"
+      },
+      {
+       "t": "p",
+       "tekst": "De BM heeft drie groepen functies. Ze **organiseert cellen in weefsels**: ze verankert de **parenchymcellen** (epitheel-, spier-, vet- en steuncellen) aan de ECM en vormt bij **wondgenezing** een sjabloon waarop nieuwe cellen zich oriënteren. Ze is een **moleculaire zeef** die weefselcompartimenten gescheiden houdt; de poriegrootte hangt af van de lading en configuratie van de GAG's, en ze laat **nutriënten, lymfocyten en granulocyten** door. ~(les)~ Daarom zitten er zoveel in de nier, \"de wasmachientjes van het lichaam\". En ze **reguleert** proliferatie, differentiatie, migratie en polariteit van cellen."
+      },
+      {
+       "t": "callout",
+       "soort": "letop",
+       "tekst": "de cursus stelt dat de BM lichtoptisch enkel met speciale kleuringen (PAS, zilverimpregnatie) aan te tonen is; de dia's en de les zeggen dat ze lichtmicroscopisch net waarneembaar is. Op een PAS-kleuring zie je ze het best."
+      }
+     ]
+    },
+    {
+     "id": "hs3-celjuncties",
+     "titel": "Celjuncties",
+     "blokken": [
+      {
+       "t": "p",
+       "tekst": "Cel-celinteracties vertalen zich in vier types **celjuncties**, elk met een eigen functie. ~(les)~ De prof gaf elk een metafoor."
+      },
+      {
+       "t": "figuur",
+       "bestand": "H3_017.jpg",
+       "bijschrift": "De vier types celjuncties",
+       "bron": "Bron: H3 dia 17"
+      },
+      {
+       "t": "p",
+       "tekst": "De **zonula occludens** (~tight junction~) zorgt voor **afsluiting**. Strengen van **integrale membraanproteïnen** van naburige cellen sluiten de intercellulaire ruimte **volledig** af, over de hele omtrek van de cel (zonula = bandvormig). Er kan niets tussen de cellen lekken: een **barrièrefunctie**, en ze helpen de **celpolariteit** bewaren, bijvoorbeeld in het **darmepitheel** dat de darminhoud buiten de wand houdt. ~(les)~ Metafoor: een **rits**."
+      },
+      {
+       "t": "p",
+       "tekst": "De **zonula adhaerens** zorgt voor **aanhechting**. Ook bandvormig, maar met een smalle intercellulaire ruimte (±20 nm) die overbrugd wordt door transmembranaire **cadherinen**. Intracellulair hechten die via **cateninen** op **actinefilamenten**. Zo worden de actinefilamenten van naburige cellen verbonden, maar de krachten werken nog grotendeels op de membraan: geen erg stevige junctie. ~(les)~ Metafoor: **velcro**."
+      },
+      {
+       "t": "p",
+       "tekst": "De **macula adhaerens** of **desmosoom** zorgt ook voor **aanhechting**, maar veel steviger. Ze is **vlekvormig** (macula). De transmembranaire eiwitten zijn gespecialiseerde cadherinen, **desmocolline** en **desmogleïne**, die intracellulair vastzitten op een stevige **desmosoomplaat**. Daarop hechten **intermediaire filamenten** (in epitheel **tonofilamenten** of **cytokeratines**). Zo werken de krachten niet op de celmembraan maar op het veel sterkere interne cytoskelet. ~(les)~ Metafoor: een **drukknop**. Een **hemidesmosoom** is een half desmosoom dat de epitheelcel aan de **basale membraan** hecht: een cel-matrixverbinding."
+      },
+      {
+       "t": "figuur",
+       "bestand": "H3_022.jpg",
+       "bijschrift": "Desmosoom",
+       "bron": "Bron: H3 dia 22"
+      },
+      {
+       "t": "p",
+       "tekst": "Waarom dat belangrijk is, toont **pemphigus vulgaris**: een **auto-immuunziekte** waarbij het lichaam antistoffen maakt tegen het eigen **desmogleïne**. De desmosomen worden afgebroken, waardoor epitheelcellen van **huid en slijmvliezen** (bv. de mond) loskomen van elkaar: **blaarvorming**. ~(les)~ Desmosomen zitten juist daar waar veel mechanische krachten inwerken."
+      },
+      {
+       "t": "figuur",
+       "bestand": "H3_025.jpg",
+       "bijschrift": "Pemphigus vulgaris",
+       "bron": "Bron: H3 dia 25"
+      },
+      {
+       "t": "p",
+       "tekst": "De **nexus** (~gap junction~) is vlekvormig en dient niet voor stevigheid maar voor **communicatie**. Het basiseiwit is het **connexon**, opgebouwd uit **6 connexinen**, dat cilindervormige **intercytoplasmatische kanaaltjes** vormt tussen twee cellen. Moleculen kleiner dan 1000 g/mol gaan erdoor: voedingsstoffen, signalen (**cAMP, cGMP, hormonen**) en **elektrische impulsen**, wat belangrijk is voor **hartspier** en **gladde spiercellen**."
+      },
+      {
+       "t": "figuur",
+       "bestand": "H3_027.jpg",
+       "bijschrift": "Nexus",
+       "bron": "Bron: H3 dia 27"
+      },
+      {
+       "t": "callout",
+       "soort": "ezelsbruggetje",
+       "tekst": "rits (occludens, dicht), velcro (zonula adhaerens, actine), drukknop (desmosoom, intermediaire filamenten), tunneltje (nexus, communicatie)."
+      },
+      {
+       "t": "p",
+       "tekst": "~(les)~ Poll 2 (dia 28): de fijne lijntjes tussen epitheelcellen van de huid zijn **desmosomen**. Elk lijntje is één desmosoom: het zijn grote, stevige structuren die je lichtoptisch net ziet, terwijl een zonula adhaerens te uitgesmeerd is om te zien. ~(les)~ Vorig jaar werd deze vraag ook vaak fout beantwoord."
+      },
+      {
+       "t": "figuur",
+       "bestand": "H3_028.jpg",
+       "bijschrift": "Poll 2: desmosomen tussen huidcellen",
+       "bron": "Bron: H3 dia 28"
+      }
+     ]
+    },
+    {
+     "id": "hs3-inleiding-tot-algemene-weefsels",
+     "titel": "Inleiding tot de algemene weefsels",
+     "blokken": [
+      {
+       "t": "p",
+       "tekst": "~(les)~ Aan het einde van les 2 gaf de prof een overzicht. We onderscheiden **algemene weefsels** (epitheel, bindweefsel met kraakbeen en bot als speciale vormen, spierweefsel en zenuwweefsel), die in dit vak aan bod komen, en **gespecialiseerde weefsels** (lever, immuunsysteem, nier, voortplanting), die eigenlijk een mix van de algemene zijn en in latere vakken komen: \"eerst de letters leren voor je kunt lezen\". Telkens past de morfologie bij de functie. **Epitheel** bedekt binnen- en buitenoppervlakken en vormt klieren: aaneengesloten cellen met weinig ECM. **Bindweefsel** geeft steun en bescherming: veel ECM, cellen die weinig aan elkaar vastzitten en soms vrij bewegen. **Spierweefsel** zorgt voor beweging met **contractiele** cellen. **Zenuwweefsel** zorgt voor **impulsgeleiding**, met uitlopers tot een meter lang en zonder ECM."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "HS4",
+   "titel": "Epitheelweefsel",
+   "secties": [
+    {
+     "id": "hs4-inleiding",
+     "titel": "Inleiding",
+     "blokken": [
+      {
+       "t": "p",
+       "tekst": "Met dit hoofdstuk begint de echte weefselleer. Het is gebaseerd op de dia's van H4 (dia 1–45), het grootste deel van les 3 en de werkzitting. De leerdoelen: de functies en de morfologie van epitheel, de indeling, en vooral **de types herkennen op een preparaat** (~(les)~ dat wordt op het examen met foto's gevraagd en in de werkzitting uitgebreid geoefend)."
+      }
+     ]
+    },
+    {
+     "id": "hs4-algemene-kenmerken",
+     "titel": "Algemene kenmerken",
+     "blokken": [
+      {
+       "t": "p",
+       "tekst": "Epitheel **bekleedt holten en lichaamsoppervlakken**, zowel uitwendig (de huid) als inwendig (alle holle organen en bloedvaten). Het vormt **sterk samenhangende celvlakken**. Epitheel is **geïnnerveerd** maar **avasculair**: tussen de epitheelcellen lopen geen bloedvaten. De voeding komt door **diffusie** vanuit het onderliggende bindweefsel, doorheen de basale membraan. ~(les)~ Onder (of rond) een epitheel ligt daarom altijd bindweefsel."
+      }
+     ]
+    },
+    {
+     "id": "hs4-functies-morfologie",
+     "titel": "Functies en morfologie",
+     "blokken": [
+      {
+       "t": "p",
+       "tekst": "Epitheel heeft vier functies. Het **bedekt en beschermt** tegen straling, toxines, pathogenen en fysiek trauma (huid, long, maag-darm). Het zorgt voor **opname** van partikels uit de buitenwereld (dunne darm; ~(les)~ in de long zuurstof en CO2). Het **secreteert**: hormonen in het bloed, en zweet, mucus en enzymen via **klierepitheel** (pancreas, huid, schildklier, darm). En het **neemt prikkels op**: het **neuroepitheel** van reuk en smaak (~(les)~ niet verder in dit vak, komt bij de zintuigen)."
+      },
+      {
+       "t": "p",
+       "tekst": "De vorm volgt uit die functies. Epitheelcellen hebben een **polariteit**: een **apicaal** (adluminaal) domein naar het lumen of oppervlak, en een **basaal** (abluminaal, of **basolateraal**, met de zijkanten erbij) domein naar de basale membraan. Beide verschillen structureel, biochemisch en functioneel. De cellen liggen **dicht aaneengesloten** (cohesie, met veel celjuncties uit H3) met **weinig intercellulaire substantie**, en ze zijn **verankerd aan de basale membraan**, waarvan ze de basale lamina zelf aanmaken (collageen IV + glycoproteïnen)."
+      },
+      {
+       "t": "p",
+       "tekst": "Daarnaast zijn er **gespecialiseerde oppervlaktestructuren**:"
+      },
+      {
+       "t": "p",
+       "tekst": "**Microvilli** zijn vingervormige uitsteeksels van de apicale membraan (±1 µm lang, Ø 0,1 µm) die het **oppervlak vergroten**. Hun vorm blijft behouden door een bundel **actinefilamenten** verankerd in de actinecortex (**terminaal web**). Ze zijn best ontwikkeld in absorberende cellen: **dunne darm** en **niertubuli**. Samen vormen ze de **staafjeszoom** of **borstelzoom**. ~(les)~ De dunne darm vergroot zijn oppervlak in drie niveaus: mucosaplooien, daarop darmvlokken (villi), en op de epitheelcellen microvilli."
+      },
+      {
+       "t": "figuur",
+       "bestand": "H4_016.jpg",
+       "bijschrift": "Microvilli en de borstelzoom",
+       "bron": "Bron: H4 dia 16"
+      },
+      {
+       "t": "p",
+       "tekst": "**Trilharen** of **cilia** kunnen **bewegen** en zo **transporteren**. Ze bestaan uit een **axonema** van **microtubuli**, verankerd in **basale lichamen**. Op een preparaat vormen al die basale lichamen samen een donker lijntje net onder de cilia: de **basale plaat**."
+      },
+      {
+       "t": "figuur",
+       "bestand": "H4_018.jpg",
+       "bijschrift": "Trilharen met de basale plaat",
+       "bron": "Bron: H4 dia 18"
+      },
+      {
+       "t": "callout",
+       "soort": "letop",
+       "tekst": "verwar de **basale plaat** (apicaal, de rij basale lichamen onder de cilia) niet met de **basale membraan** (basaal, tussen epitheel en bindweefsel). ~(les)~ De prof wees hier expliciet op."
+      },
+      {
+       "t": "p",
+       "tekst": "**Membraanplaques** zijn rigide gebieden in de apicale membraan van het **urotheel** van de **blaas**. Bij een lege blaas stulpen ze in, bij een volle blaas ontvouwen ze zich en vergroten ze het lumen. ~(les)~ Ze komen alleen in de blaas voor en zijn één van de twee manieren waarop de blaas haar oppervlak aanpast (de andere zie je bij het overgangsepitheel)."
+      },
+      {
+       "t": "figuur",
+       "bestand": "H4_021.jpg",
+       "bijschrift": "Membraanplaques in het urotheel",
+       "bron": "Bron: H4 dia 21"
+      },
+      {
+       "t": "p",
+       "tekst": "**Verhoorning** (keratinisatie) ten slotte **beschermt**, vooral in de **huid**. ~(les)~ De oppervlakkige cellagen raken propvol keratine en sterven af; de keratine blijft als hoornlaag achter, zoals de eeltlaag op je voetzolen."
+      },
+      {
+       "t": "p",
+       "tekst": "~(les)~ Een ziekte van de basale membraan is het **syndroom van Goodpasture**, een auto-immuunziekte met antistoffen tegen **collageen IV**. In de **longen** geeft dat **longbloedingen** (hemoptoë, bloed ophoesten), **kortademigheid** (dyspneu) en eventueel respiratoir falen; in de **nieren** **bloed in de urine** (hematurie), (acuut) **nierfalen** met vochtretentie, intoxicatie (afvalstoffen worden niet meer uitgescheiden) en **eiwitverlies** in de urine (de grote eiwitten lekken door de kapotte basale membraan)."
+      },
+      {
+       "t": "figuur",
+       "bestand": "H4_024.jpg",
+       "bijschrift": "Syndroom van Goodpasture",
+       "bron": "Bron: H4 dia 24"
+      }
+     ]
+    },
+    {
+     "id": "hs4-indeling-epithelen",
+     "titel": "Indeling van epithelen",
+     "blokken": [
+      {
+       "t": "p",
+       "tekst": "Epithelen worden ingedeeld op twee manieren, die door elkaar gebruikt worden. Ten eerste volgens **aantal cellagen en celvorm**: **plaveiselcellig** (= squameus, afgeplat), **kubisch** of **cilindrisch**; **eenlagig**, **meerlagig** (echt of **pseudo**) of **transitioneel**. Twee vuistregels: **de vorm van de kern weerspiegelt de celvorm**, en bij meerlagige epithelen bepaalt **de bovenste cellaag** de naam. Ten tweede volgens **specialisatie**: dek-, klier- of neuroepitheel, en verhoornend, trilhaardragend of met microvilli."
+      },
+      {
+       "t": "figuur",
+       "bestand": "H4_027.jpg",
+       "bijschrift": "Eenlagige epithelen (schema's)",
+       "bron": ""
+      },
+      {
+       "t": "figuur",
+       "bestand": "H4_028.jpg",
+       "bijschrift": "",
+       "bron": "Bron: H4 dia 27 en 28"
+      },
+      {
+       "t": "p",
+       "tekst": "Het **eenlagig plaveiselepitheel** is één laag afgeplatte cellen met platte kernen. In bloedvaten, hart en lymfevaten heet het **endotheel**, in de pleura-, peritoneale en pericardholte **mesotheel**. Ook alveoli en glomerulus zijn ermee bekleed. ~(les)~ Op een preparaat zie je vooral de platte kernen die in het lumen uitpuilen; het cytoplasma is nauwelijks zichtbaar."
+      },
+      {
+       "t": "figuur",
+       "bestand": "H4_029.jpg",
+       "bijschrift": "Eenlagig plaveiselepitheel: endotheel en mesotheel",
+       "bron": "Bron: H4 dia 29"
+      },
+      {
+       "t": "p",
+       "tekst": "Het **eenlagig kubisch epitheel** heeft kubusvormige cellen met een **ronde, centrale kern** (\"kleine vierkantjes\"). Het bekleedt typisch de **afvoergangen** van klieren (en de schildklier)."
+      },
+      {
+       "t": "figuur",
+       "bestand": "H4_030.jpg",
+       "bijschrift": "Eenlagig kubisch epitheel in afvoergangen",
+       "bron": "Bron: H4 dia 30"
+      },
+      {
+       "t": "p",
+       "tekst": "Het **eenlagig cilindrisch epitheel** heeft cellen die **2 tot 5 keer zo hoog als breed** zijn, met **ovale kernen basaal**. Het bekleedt het **darmkanaal** (en de galblaas). Het kan specialisaties dragen: **microvilli** (dunne darm), **cilia** (eileider; ~(les)~ om de eicel naar de baarmoeder te begeleiden) en **slijmbekercellen** (darm). De dunne darm heeft dus een ~eenlagig cilindrisch epitheel met microvilli en slijmbekercellen~. Tussen de cellen liggen kitlijsten (zonula occludens + adhaerens). ~(les)~ Poll 1 (dia 34) toonde zo'n eenlagig cilindrisch epitheel."
+      },
+      {
+       "t": "figuur",
+       "bestand": "H4_031.jpg",
+       "bijschrift": "Eenlagig cilindrisch epitheel",
+       "bron": "Bron: H4 dia 31"
+      },
+      {
+       "t": "p",
+       "tekst": "Bij het **pseudomeerlagig (cilindrisch) epitheel** raken **alle cellen de basale membraan**, maar omdat er hoge cilindrische cellen en kleinere **basale cellen** tussen staan, liggen de kernen op verschillende hoogtes en **lijkt** het meerlagig. Het bekleedt de **luchtwegen**: het **respiratoir epitheel** van de bronchi is een ~trilhaardragend pseudomeerlagig cilindrisch epitheel met slijmbekercellen~."
+      },
+      {
+       "t": "figuur",
+       "bestand": "H4_033.jpg",
+       "bijschrift": "Pseudomeerlagig cilindrisch epitheel (respiratoir epitheel)",
+       "bron": "Bron: H4 dia 33"
+      },
+      {
+       "t": "figuur",
+       "bestand": "WZ_009.jpg",
+       "bijschrift": "Werkzitting: respiratoir epitheel en hyalien kraakbeen in de trachea",
+       "bron": "Bron: werkzitting, geannoteerd preparaat 7 (trachea, H&E)"
+      },
+      {
+       "t": "p",
+       "tekst": "~(werkzitting)~ In de trachea bekleedt een **pseudomeerlagig cilindrisch epitheel** het lumen; de cilia zijn zichtbaar als haarzoom aan het oppervlak."
+      },
+      {
+       "t": "p",
+       "tekst": "Bij het **meerlagig plaveiselepitheel** zitten enkel de basale cellen op de basale membraan; de **basale lagen delen** en de **bovenste laag is afgeplat**. Het bestaat **niet-verhoornd** (mond, slokdarm, vagina, anaal kanaal) en **verhoornd** met een **hoornlaag** van dode, keratinegevulde cellen (de **epidermis**). Het **meerlagig kubisch epitheel** is zeldzaam: vooral de **afvoergang van zweetklieren**. Het **meerlagig cilindrisch epitheel** (basaal kubisch, bovenaan cilindrisch) is nog zeldzamer: ~(les)~ quasi alleen de **oogconjunctiva**."
+      },
+      {
+       "t": "figuur",
+       "bestand": "H4_037.jpg",
+       "bijschrift": "Niet-verhoornd en verhoornd meerlagig plaveiselepitheel",
+       "bron": "Bron: H4 dia 37"
+      },
+      {
+       "t": "figuur",
+       "bestand": "H4_038.jpg",
+       "bijschrift": "Meerlagig kubisch epitheel: afvoergang zweetklier",
+       "bron": "Bron: H4 dia 38"
+      },
+      {
+       "t": "p",
+       "tekst": "Het **overgangsepitheel** of **transitioneel epitheel** (= **urotheel**) bekleedt de **urinewegen** (ureter, blaas). Het heeft een basale laag, daarboven **peervormige** cellen (bolle kant naar apicaal) en aan het oppervlak grote veelhoekige **\"parapluucellen\"** met een bolle top, soms met twee kernen. ~(les)~ De peervormige cellen zitten niet stevig aan elkaar en schuiven over elkaar wanneer de blaas zich vult: het epitheel wordt dunner (tussen kubisch en plaveisel, afhankelijk van de rek). Samen met de membraanplaques is dat de tweede manier van oppervlaktevergroting. ~(les)~ Dit epitheel is zo karakteristiek dat je het op het examen onmiddellijk herkent."
+      },
+      {
+       "t": "figuur",
+       "bestand": "H4_039.jpg",
+       "bijschrift": "Overgangsepitheel",
+       "bron": "Bron: H4 dia 39"
+      },
+      {
+       "t": "figuur",
+       "bestand": "WZ_012.jpg",
+       "bijschrift": "Werkzitting: overgangsepitheel van de blaas",
+       "bron": "Bron: werkzitting, geannoteerd preparaat 10 (blaas, trichroom Masson)"
+      },
+      {
+       "t": "p",
+       "tekst": "~(werkzitting)~ De belangrijkste eigenschap van het blaasepitheel is dat het **kan uitrekken en dunner worden** als de blaas voller wordt (met membraanplaques)."
+      },
+      {
+       "t": "p",
+       "tekst": "~(les)~ Poll 2 (dia 40) toonde een meerlagig epitheel met een afgeplatte bovenste laag; de meerderheid antwoordde juist. ~!! Let op:~ het juiste antwoord werd in de les niet uitgesproken; op basis van de afgeplatte oppervlakkige cellen en het ontbreken van een hoornlaag is het een **meerlagig niet-verhoornd plaveiselepitheel**."
+      },
+      {
+       "t": "tabel",
+       "rijen": [
+        [
+         "Epitheel",
+         "Voorbeelden",
+         "Functie"
+        ],
+        [
+         "Eenlagig plaveisel",
+         "Alveoli, endotheel, pericard, pleura, peritoneum (mesotheel)",
+         "Opname, transport, secretie, glijden van vliezen"
+        ],
+        [
+         "Eenlagig kubisch",
+         "Schildklier, afvoergangen",
+         "Bedekking, secretie"
+        ],
+        [
+         "Eenlagig cilindrisch",
+         "Darmkanaal, galblaas",
+         "Bescherming, absorptie, secretie"
+        ],
+        [
+         "Pseudomeerlagig cilindrisch",
+         "Trachea, bronchi, neusholte",
+         "Bescherming, secretie, partikels verwijderen"
+        ],
+        [
+         "Meerlagig plaveisel verhoornd",
+         "Epidermis",
+         "Bescherming"
+        ],
+        [
+         "Meerlagig plaveisel niet-verhoornd",
+         "Mond, slokdarm, vagina, anaal kanaal",
+         "Bescherming, secretie, vochtverlies voorkomen"
+        ],
+        [
+         "Meerlagig kubisch",
+         "Afvoergang zweetklier",
+         "Secretie"
+        ],
+        [
+         "Meerlagig cilindrisch",
+         "Conjunctiva",
+         "Bescherming"
+        ],
+        [
+         "Overgangsepitheel",
+         "Blaas, ureter",
+         "Bescherming, vorm past zich aan vulling aan"
+        ]
+       ]
+      },
+      {
+       "t": "p",
+       "tekst": "~(les)~ Deze overzichtstabel (dia 41) werd niet besproken; ze vat de vorige dia's samen."
+      },
+      {
+       "t": "callout",
+       "soort": "ezelsbruggetje",
+       "tekst": "kijk eerst naar het aantal lagen, dan naar de vorm van de kernen in de bovenste laag, en dan pas naar de extraatjes (cilia, microvilli, slijmbekercellen, hoornlaag)."
+      }
+     ]
+    },
+    {
+     "id": "hs4-regeneratie-metaplasie",
+     "titel": "Regeneratie en metaplasie",
+     "blokken": [
+      {
+       "t": "p",
+       "tekst": "Epitheelcellen gaan continu verloren door **afschilfering** of **apoptose** en worden vernieuwd door **deling van basale vervangcellen** (~(les)~ een soort stamcellen), die naar apicaal opschuiven. Het tempo verschilt: **darm 2–4 dagen**, **huid 6–8 weken**, **ademhalingswegen weinig regeneratie** (~(les)~ daarom is roken extra schadelijk)."
+      },
+      {
+       "t": "p",
+       "tekst": "**Metaplasie** is de **pathologische vervanging** van een epitheeltype door een **ander, maar normaal** epitheeltype dat daar niet thuishoort, door **reprogrammatie van epitheliale stamcellen**. Het is **reversibel** en wordt uitgelokt door een factor. Bij **roken of vitamine A-tekort** wordt het respiratoir epitheel van de luchtwegen een **meerlagig plaveiselepitheel**, zonder cilia en slijmbekercellen, dat zijn functie niet meer vervult. Bij **gastro-oesofageale reflux** wordt het meerlagig plaveiselepitheel van de slokdarm door het zure maagvocht een **eenlagig cilindrisch epitheel**: de **Barrett-slokdarm**. ~(les)~ Metaplasie is zelf niet kwaadaardig, maar een Barrett-slokdarm wordt nauw opgevolgd door de gastro-enteroloog, omdat er bij aanhoudende reflux een tumor in kan ontstaan."
+      },
+      {
+       "t": "figuur",
+       "bestand": "H4_044.jpg",
+       "bijschrift": "Metaplasie: Barrett-slokdarm",
+       "bron": "Bron: H4 dia 44"
+      },
+      {
+       "t": "p",
+       "tekst": "**Tumoren van het epitheel** zijn de meest voorkomende tumoren, omdat epitheel het meest blootstaat aan schadelijke agentia. Een **carcinoom** is een **kwaadaardige tumor van epitheliale oorsprong**: een **adenocarcinoom** uit klierepitheel, een **spinocellulair** of **plaveiselcelcarcinoom** uit plaveiselepitheel. ~(les)~ De meeste kankers (borst, prostaat, ovarium …) zijn carcinomen. De oorsprong blijft herkenbaar aan het secreet, de cytologie of immunohistochemie: een plaveiselcelcarcinoom maakt nog **keratine** (roze eosinofiele \"parels\") en kleurt positief voor **p63** (nucleair, zoals normaal plaveiselepitheel)."
+      },
+      {
+       "t": "figuur",
+       "bestand": "H4_045.jpg",
+       "bijschrift": "Carcinomen: keratinisatie en p63 in een plaveiselcelcarcinoom",
+       "bron": "Bron: H4 dia 45"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "HS5",
+   "titel": "Klierweefsel",
+   "secties": [
+    {
+     "id": "hs5-inleiding",
+     "titel": "Inleiding",
+     "blokken": [
+      {
+       "t": "p",
+       "tekst": "Klierweefsel is een gespecialiseerde vorm van epitheel. Dit hoofdstuk is gebaseerd op de dia's van H5 (dia 1–33), het einde van les 3 en het begin van les 4. Leerdoelen: classificatie en ontstaan van klieren, de secretiecyclus, de indelingen van exocriene klieren (en ze **herkennen op een preparaat**) en de types endocriene klieren."
+      }
+     ]
+    },
+    {
+     "id": "hs5-wat-is-kliercel",
+     "titel": "Wat is een kliercel?",
+     "blokken": [
+      {
+       "t": "p",
+       "tekst": "**Kliercellen** zijn cellen **gespecialiseerd in secretie** (enzymen, mucus, hormonen, eiwitten …) van **epitheliale origine**. Niet elke secreterende cel is een kliercel: ~(les)~ fibroblasten maken collageen, zenuwcellen neurotransmitters en immuuncellen immunoglobulinen, maar dat zijn geen kliercellen. Klieren worden ingedeeld volgens het **aantal cellen**: **unicellulair** (één cel tussen het dekepitheel, zoals de slijmbekercel) of **multicellulair** (klierweefsel, als eigen klier of als deel van een orgaan). En volgens de **manier van secretie**: een **exocriene** klier geeft haar secreet via een **afvoergang** naar het **uitwendig milieu**, dat is een vrij oppervlak (~(les)~ zweetklier naar de huid) of het lumen van een orgaan (~(les)~ pancreas naar de darm); een **endocriene** klier geeft haar secreet af in de **extracellulaire ruimte** (inwendig milieu), waar het door een **bloedvat** wordt opgenomen."
+      }
+     ]
+    },
+    {
+     "id": "hs5-secretiecyclus",
+     "titel": "Secretiecyclus",
+     "blokken": [
+      {
+       "t": "p",
+       "tekst": "De cyclus heeft drie fasen: de **ingestiefase** (opname van bouwstenen zoals aminozuren en cholesterol, seconden), de **accumulatiefase** (synthese en opstapeling, ± 1 uur) en de **extrusiefase** (secreet afgeven, enkele minuten). ~(les)~ Soms lopen ze tegelijk, soms wacht de extrusie op een prikkel; dit is eerder celbiologie."
+      }
+     ]
+    },
+    {
+     "id": "hs5-exocriene-klieren",
+     "titel": "Exocriene klieren",
+     "blokken": [
+      {
+       "t": "p",
+       "tekst": "De exocriene kliercel heeft een duidelijke **polariteit**: **basaal** de kern en de meeste organellen (de \"fabriek\"), **supranucleair** het Golgi-apparaat dat verpakt, en **apicaal** de **secretiegranula** klaar voor afgifte. Ze **ontstaan** uit het dekepitheel: een **epitheelknopje** (~(les)~ schrijf dat woord bij op de dia) groeit in het onderliggende bindweefsel; het **proximale deel** wordt de **afvoergang** (= lozingskanaal = afvoerkanaal), het **distale deel** differentieert tot **secretoire cellen**."
+      },
+      {
+       "t": "figuur",
+       "bestand": "H5_009.jpg",
+       "bijschrift": "Ontstaan van klieren",
+       "bron": "Bron: H5 dia 9"
+      },
+      {
+       "t": "p",
+       "tekst": "De **slijmbekercel** is het prototype van de unicellulaire exocriene klier, in **darmkanaal en luchtwegen**. Het apicale deel zit zo vol mucus dat het verbreedt tot een beker; basaal liggen een driehoekige kern en de organellen. ~(les)~ In een preparaat is de mucus vaak opgelost door xyleen (een artefact), zodat de beker er gevacuoliseerd of leeg uitziet. Het is een van de eerste celtypes die je leert herkennen."
+      },
+      {
+       "t": "figuur",
+       "bestand": "H5_010.jpg",
+       "bijschrift": "De slijmbekercel",
+       "bron": "Bron: H5 dia 10"
+      },
+      {
+       "t": "p",
+       "tekst": "Multicellulaire exocriene klieren deel je op vier manieren in."
+      },
+      {
+       "t": "p",
+       "tekst": "**1. Volgens de afvoergang.** Een **enkelvoudige** klier heeft een afvoergang die **niet vertakt**: **sessiel** (geen afvoergang, enkel een **lozingsporus**) of **gesteeld** (één onvertakt lozingskanaal). Een **samengestelde** klier heeft een **vertakkende** afvoergang."
+      },
+      {
+       "t": "p",
+       "tekst": "**2. Volgens de vorm van het secretoire einddeel**: **tubulair** (buis), **alveolair/acinair** (blaasje, zakje) of **tubulo-alveolair/tubulo-acinair** (mix). Gecombineerd geeft dat o.a. enkelvoudig tubulair, enkelvoudig gewonden tubulair, enkelvoudig vertakt tubulair, enkelvoudig vertakt acinair, samengesteld tubulair, samengesteld acinair en samengesteld tubulo-acinair."
+      },
+      {
+       "t": "figuur",
+       "bestand": "H5_013.jpg",
+       "bijschrift": "Indeling volgens afvoergang en vorm van het secretoire deel",
+       "bron": "Bron: H5 dia 13"
+      },
+      {
+       "t": "p",
+       "tekst": "**3. Volgens het secreet.** **Sereuze** klieren maken een **eiwitrijk** secreet. Ze hebben een **ronde kern** en veel **RER en Golgi**: het **basale deel is basofiel** (donkerpaars), apicaal liggen lichtere **secretiekorrels**. Voorbeeld: de acini van de **exocriene pancreas**. **Muceuze/mucineuze** klieren (synoniemen; ~(les)~ in de kliniek zegt men mucineus) maken **mucigeen** (polysachariden en glycoproteïnen) dat buiten de cel **mucus** wordt. Ze hebben een **afgeplatte kern** tegen de basis gedrukt, weinig RER, een sterk Golgi, een **helder, gevacuoliseerd cytoplasma** en meestal een groter lumen. Voorbeeld: de **maag**, met ~(les)~ enkelvoudige tubulaire, sessiele klieren. **Gemengde seromucineuze** klieren hebben beide celtypes, zoals de **speekselklieren** in het wangslijmvlies. Er zijn ook **andere types**: borstklier (eiwitten en lipiden), sebumklier (vetstoffen), zweetklier (iontransport), pariëtale maagcellen (HCl)."
+      },
+      {
+       "t": "figuur",
+       "bestand": "H5_016.jpg",
+       "bijschrift": "Sereuze klier (exocriene pancreas)",
+       "bron": "Bron: H5 dia 16"
+      },
+      {
+       "t": "figuur",
+       "bestand": "H5_017.jpg",
+       "bijschrift": "Muceuze klier",
+       "bron": "Bron: H5 dia 17"
+      },
+      {
+       "t": "figuur",
+       "bestand": "H5_019.jpg",
+       "bijschrift": "Gemengde seromucineuze speekselklier (A = mucineus, B = sereus)",
+       "bron": "Bron: H5 dia 19"
+      },
+      {
+       "t": "p",
+       "tekst": "~(les)~ Poll 1 (dia 20): de **muceuze acini** zijn de cellen met helder, gevacuoliseerd cytoplasma en een naar basaal geduwde kern; de paarsere cellen zijn sereus. Poll 2 (dia 21): de omcirkelde structuur is een **afvoergang**. ~(les)~ \"Dat moet je op het examen kunnen.\""
+      },
+      {
+       "t": "figuur",
+       "bestand": "H5_021.jpg",
+       "bijschrift": "Poll 2: afvoergang",
+       "bron": "Bron: H5 dia 21"
+      },
+      {
+       "t": "figuur",
+       "bestand": "WZ_015.jpg",
+       "bijschrift": "Werkzitting: submandibulaire speekselklier",
+       "bron": "Bron: werkzitting, geannoteerd preparaat 12 (submandibulaire speekselklier, H&E)"
+      },
+      {
+       "t": "p",
+       "tekst": "~(werkzitting)~ In de submandibulaire speekselklier vind je **zowel sereuze als mucineuze acini**. De kleine afvoergangen hebben een **eenlagig kubisch tot cilindrisch** epitheel, de grotere een **meerlagig kubisch** epitheel; de bloedvaten een **eenlagig plaveiselepitheel**; het bindweefsel ertussen is **losmazig**. In de maag (preparaat 6) zijn de klieren **enkelvoudige tubulaire muceuze klieren**, en een slijmbekercel in de trachea (preparaat 7) is een **exocriene, unicellulaire, muceuze klier**."
+      },
+      {
+       "t": "p",
+       "tekst": "**4. Volgens de manier van secretie.** Bij **merocriene** secretie wordt enkel het **secretieproduct** afgegeven via **exocytose** (de membraan van de secretievesikel fuseert met de apicale membraan): speekselklieren, traanklieren, exocriene pancreas, kleine zweetklieren. Bij **holocriene** secretie gaat de **hele cel** kapot en bestaat het secreet uit **product + celinhoud**: de **talgklier** (sebumklier) in de huid, met grote blazige cellen vol talg. Bij **apocriene** secretie gaat enkel het **apicale cytoplasma** mee: **melkklier** van de borst (~(les)~ met typische apicale \"snuitjes\"), grote zweetklieren in de oksel, oorsmeerklieren."
+      },
+      {
+       "t": "figuur",
+       "bestand": "H5_023.jpg",
+       "bijschrift": "Merocrien, holocrien en apocrien",
+       "bron": ""
+      },
+      {
+       "t": "figuur",
+       "bestand": "H5_024.jpg",
+       "bijschrift": "",
+       "bron": ""
+      },
+      {
+       "t": "figuur",
+       "bestand": "H5_025.jpg",
+       "bijschrift": "",
+       "bron": "Bron: H5 dia 23, 24 en 25"
+      },
+      {
+       "t": "callout",
+       "soort": "ezelsbruggetje",
+       "tekst": "holo = alles (de hele cel), apo = af (het topje), mero = maar een deel (enkel het product)."
+      },
+      {
+       "t": "p",
+       "tekst": "**Myoepitheelcellen** zijn **stervormige contractiele** epitheliale cellen tussen de **basale membraan** en de **klierepitheelcellen**. ~(les)~ Door samen te trekken vernauwen ze het lumen en duwen ze het secreet de afvoergang in."
+      },
+      {
+       "t": "figuur",
+       "bestand": "H5_026.jpg",
+       "bijschrift": "Myoepitheelcellen",
+       "bron": "Bron: H5 dia 26"
+      }
+     ]
+    },
+    {
+     "id": "hs5-endocriene-klieren",
+     "titel": "Endocriene klieren",
+     "blokken": [
+      {
+       "t": "p",
+       "tekst": "~(les)~ Endocriene klieren (hypothalamus en hypofyse, schildklier en bijschildklier, bijnieren, pancreas, ovaria, testes …) komen in detail in de lessen endocrinologie. Ze **ontstaan** zoals exocriene klieren uit een epitheelknopje, maar het **proximale deel verdwijnt**: ze verliezen het contact met het oppervlak. Het distale deel vormt secretoire cellen in **strengen** of eilandjes omgeven door bloedvaten (bv. **bijnieren**) of in **follikels** met een centrale holte waarin het secreet eerst wordt opgeslagen (bv. **schildklier**). Er bestaan ook **unicellulaire endocriene kliercellen** tussen het dekepitheel (~(les)~ in het maag-darmstelsel)."
+      },
+      {
+       "t": "figuur",
+       "bestand": "H5_029.jpg",
+       "bijschrift": "Ontstaan van endocriene klieren: strengen en follikels",
+       "bron": "Bron: H5 dia 29"
+      },
+      {
+       "t": "p",
+       "tekst": "Het secreet is een **hormoon**: een stof met een specifieke invloed op welbepaalde cellen, weefsels of organen. **Steroïdhormonen** zijn lipideachtig en ~(les)~ diffunderen door de membraan; **proteïnehormonen** (eiwitten, glycoproteïnen, peptiden) binden een receptor. Dat verschil zie je aan de cellen. Een **steroïdhormoon-secreterende cel** heeft een **vacuolair uitzicht** door **vetdruppels** (cholesterol) **zonder membraan**, veel **glad ER** en veel **mitochondriën**; steroïden worden **niet opgeslagen** maar migreren door de membraan (testosteron, oestrogeen, progesteron). Een **proteïnehormoon-secreterende cel** heeft een **fijn granulair** uitzicht door **secretiekorrels met membraan**, veel **RER en Golgi**, en secreteert **merocrien** (insuline, glucagon, parathormoon; voorbeeld de bijschildklier)."
+      },
+      {
+       "t": "figuur",
+       "bestand": "H5_032.jpg",
+       "bijschrift": "Steroïd- versus proteïnehormoonsecretie",
+       "bron": ""
+      },
+      {
+       "t": "figuur",
+       "bestand": "H5_033.jpg",
+       "bijschrift": "",
+       "bron": "Bron: H5 dia 32 en 33"
+      },
+      {
+       "t": "callout",
+       "soort": "ezelsbruggetje",
+       "tekst": "steroïd = vet = vacuolen en glad ER; proteïne = korrels en ruw ER."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "HS6",
+   "titel": "Bindweefsel, vetweefsel en kraakbeen",
+   "secties": [
+    {
+     "id": "hs6-inleiding",
+     "titel": "Inleiding",
+     "blokken": [
+      {
+       "t": "p",
+       "tekst": "Dit hoofdstuk is gebaseerd op de dia's van H6 (dia 1–70), het tweede deel van les 4 en het begin van les 5. Leerdoelen: de samenstelling van bindweefsel (cellen, ECM, vezels) en de verschillende types **herkennen op een preparaat**. ~(les)~ Een examenvraag is typisch een foto waarbij je het type bindweefsel moet benoemen."
+      },
+      {
+       "t": "p",
+       "tekst": "~(les)~ De prof schreef een \"kapstok\" op het bord om de namen te onthouden: **fibro** (Gr. ~fibros~, vezel) → gewoon bindweefsel; **lipo/adipo** (Gr. ~lipos~, Lat. ~adeps~, vet) → vetweefsel; **chondro** (Gr. ~chondros~) → kraakbeen; **osteo** (Gr. ~osteon~) → bot; **myo** (Gr. ~mys~, spier) en **sarco** (Gr. ~sarx~, vlees) → spierweefsel. Zo weet je bij elk woord meteen over welk weefsel het gaat."
+      }
+     ]
+    },
+    {
+     "id": "hs6-functies-oorsprong",
+     "titel": "Functies en oorsprong",
+     "blokken": [
+      {
+       "t": "p",
+       "tekst": "Bindweefsel **verbindt cellen tot weefsels en organen**, **omhult** ze als barrière (~(les)~ bv. het kapsel rond organen), **steunt** organen, **herstelt** beschadiging door **littekenweefsel** te vormen en zorgt voor **opslag en transport** van stoffen, vooral lipiden. ~(les)~ Typisch beeld: epitheel – basale membraan – bindweefsel – basale membraan – endotheel van een bloedvat; het bindweefsel \"bindt\" epitheel en bloedvat."
+      },
+      {
+       "t": "p",
+       "tekst": "We onderscheiden **gewone bindweefsels** (losmazig en dens) en **speciale bindweefsels** (muceus bindweefsel, vetweefsel, kraakbeen en bot, dat in H7 komt)."
+      },
+      {
+       "t": "p",
+       "tekst": "Bindweefsel ontstaat uit het **mesenchym**, van **mesodermale** oorsprong. Mesenchym is een viskeuze grondsubstantie met wat collagene vezels en **mesenchymcellen**: spoel- tot stervormige, ongedifferentieerde cellen met een grote kern, weinig cytoplasma en een **grote plasticiteit**. ~(les)~ Het is een soort \"oerweefsel\". Mesenchymcellen differentiëren tot de **vormende cellen** van elk bindweefsel: **fibroblasten** (gewoon bindweefsel), **lipoblasten** (vet), **chondroblasten** (kraakbeen) en **osteoblasten** (bot)."
+      },
+      {
+       "t": "figuur",
+       "bestand": "H6_007.jpg",
+       "bijschrift": "Mesenchym",
+       "bron": "Bron: H6 dia 7"
+      },
+      {
+       "t": "p",
+       "tekst": "Elk bindweefsel bestaat uit drie componenten: **vormende cellen**, **vezels** (collagene, met reticuline als bijzondere vorm, en elastische) en **extracellulaire matrix** (grondsubstantie + extracellulaire of weefselvloeistof). Het verschil tussen de bindweefsels zit in de verhouding van die drie."
+      }
+     ]
+    },
+    {
+     "id": "hs6-cellen-fibroblast-fibrocyt-myofibroblast",
+     "titel": "Cellen: fibroblast, fibrocyt en myofibroblast",
+     "blokken": [
+      {
+       "t": "p",
+       "tekst": "De **fibroblast** is de meest voorkomende cel in bindweefsel. Hij **steunt**, **produceert zowel de vezels als de amorfe grondsubstantie** en speelt een grote rol in **herstel** (littekenvorming). Een actieve fibroblast is **groot**, spoelvormig tot ovaal, met **uitlopers**; zijn cytoplasma toont tekens van activiteit (veel **RER en Golgi**) en zijn kern is **bleek** door open **euchromatine**. De **fibrocyt** is een fibroblast in **rustfase**: kleiner, minder uitlopers, weinig organellen en een **dense, donkere kern** met **heterochromatine**. ~(les)~ Op een preparaat zie je vooral de langwerpige kernen; het cytoplasma is nauwelijks te onderscheiden van de ECM."
+      },
+      {
+       "t": "figuur",
+       "bestand": "H6_010.jpg",
+       "bijschrift": "Fibroblast en fibrocyt",
+       "bron": "Bron: H6 dia 10"
+      },
+      {
+       "t": "p",
+       "tekst": "De **myofibroblast** is een fibroblast met **veel actinefilamenten** en dus **contractiele** eigenschappen, belangrijk bij **wondgenezing** en reparatie (de wond trekt samen). ~(les)~ Hij is groter en meer polygonaal."
+      },
+      {
+       "t": "figuur",
+       "bestand": "H6_013.jpg",
+       "bijschrift": "Fibroblast (F) en myofibroblast (M)",
+       "bron": "Bron: H6 dia 13"
+      }
+     ]
+    },
+    {
+     "id": "hs6-extracellulaire-matrix",
+     "titel": "Extracellulaire matrix",
+     "blokken": [
+      {
+       "t": "p",
+       "tekst": "De **extracellulaire vloeistof** heeft de samenstelling van **bloedplasma**; een tekort is **dehydratatie**, een teveel **oedeem**. De eigenlijke **grondsubstantie** is organisch, **amorf, kleurloos en homogeen**, en is een complexe mix van **glycoproteïnen** (globulaire eiwitten met vertakte monosacharideketens, zoals **fibronectine** en **laminine**) en **glycosaminoglycanen** (lineaire ketens van disachariden). Van de GAG's zijn er twee types: **hyaluronzuur/hyaluronan** en de **gesulfateerde GAG's** (bv. **chondroïtinesulfaat**, keratansulfaat), die gebonden op een centraal eiwit **proteoglycanen** vormen. Dit is dezelfde ECM als in H3."
+      }
+     ]
+    },
+    {
+     "id": "hs6-vezels",
+     "titel": "Vezels",
+     "blokken": [
+      {
+       "t": "p",
+       "tekst": "**Collageen** bestaat in **28 types** en vormt **25% van alle humane eiwitten**. ~(les)~ Enkel de eerste vier moet je kennen, met waar ze voorkomen:"
+      },
+      {
+       "t": "ul",
+       "items": [
+        "**Type I** (90%): huid, pezen, ligamenten, dentine, gewoon bindweefsel, endomysium (bindweefsel in de spier).",
+        "**Type II**: **kraakbeen**.",
+        "**Type III**: **reticulaire vezels**; arteriewand, ingewanden, uterus.",
+        "**Type IV**: **basale membraan** (lamina densa)."
+       ]
+      },
+      {
+       "t": "p",
+       "tekst": "De bouw gaat stap voor stap van klein naar groot. Het basismolecule is **tropocollageen**, een **triple helix** van **3 polypeptideketens**. Die ordenen zich lineair tot **filamenten**, die bundelen tot **fibrillen** (op EM met **periodieke dwarsstreping**), en die vormen **vezels**, die **lichtoptisch** zichtbaar zijn. ~(les)~ De afmetingen hoef je niet te kennen. De vezels kunnen **losmazig of dens** liggen, en **geordend** (parallel) of **niet-geordend** (kriskras)."
+      },
+      {
+       "t": "figuur",
+       "bestand": "H6_016.jpg",
+       "bijschrift": "Opbouw van collageen",
+       "bron": "Bron: H6 dia 16"
+      },
+      {
+       "t": "p",
+       "tekst": "Collageen is **weinig uitrekbaar**: het verhindert uitrekking en zorgt voor **vasthechting** en **steun** (~(les)~ een soort skelet van het weefsel). Het is **acidofiel** en kleurt **blauw** met trichroom van **Masson**, **rood** met **Van Gieson** en **rood/roze** met **eosine**."
+      },
+      {
+       "t": "p",
+       "tekst": "**Reticulaire vezels** (reticuline) zijn een bijzondere vorm: **collageen type III**. Ze zijn **dunner**, liggen enkel of in kleine bundeltjes, **crosslinken** en vormen een **fijn steunnetwerk** rond spiervezels, bloedvaten, zenuwen en klierstructuren. Ze zijn **sterk en uitrekbaar** (~(les)~ tussen collageen en elastine in). Ze kleuren **niet met H&E**, maar zijn **argyrofiel**: met een **zilverkleuring** worden ze zwarte lijntjes. ~(les)~ In de lever zie je zo een netwerk rond de hepatocyten; in het beenmerg zitten ze ook in de bloedvatwand, met de bloedvormende cellen ertussen."
+      },
+      {
+       "t": "figuur",
+       "bestand": "H6_018.jpg",
+       "bijschrift": "Reticulaire vezels in de lever: H&E versus zilverkleuring",
+       "bron": "Bron: H6 dia 18"
+      },
+      {
+       "t": "p",
+       "tekst": "**Elastische vezels** hebben een **massa elastine** omgeven door een **huls van buisvormige filamenten** (glycoproteïnen). Ze worden gemaakt door **fibroblasten**, **kraakbeencellen** (elastisch kraakbeen) en **gladde spiercellen** in de wand van grotere bloedvaten. De cel secreteert eerst **glycoproteïnen**, die buiten de cel **filamenten** vormen, en daarna **pro-elastine**, dat buiten de cel **elastine** wordt; de filamenten migreren naar de buitenkant van de elastinemassa. Functie: **elasticiteit** (zeer uitrekbaar, ze veren terug, maar zijn minder sterk). Ze zitten in **huid, long, arteriën, venen**, bindweefsel en elastisch kraakbeen. ~(les)~ Op H&E zie je ze als golvende, eerder donkere draadjes. **Macroscopisch** zijn ze **geel** (bv. **ligamenta flava** van de wervelkolom). Specifieke kleuringen: **orceïne** (donkerbruin-zwart) en **elastica** (donkergrijs-zwart)."
+      },
+      {
+       "t": "figuur",
+       "bestand": "H6_023.jpg",
+       "bijschrift": "Elastische vezels in een arteriewand: orceïne, elastica-Van Gieson en H&E",
+       "bron": "Bron: H6 dia 23"
+      },
+      {
+       "t": "callout",
+       "soort": "ezelsbruggetje",
+       "tekst": "collageen = touw (sterk, rekt niet), elastine = elastiek (rekt en veert terug, minder sterk), reticuline = fijn visnet (een beetje van beide)."
+      }
+     ]
+    },
+    {
+     "id": "hs6-gewone-bindweefsels",
+     "titel": "Gewone bindweefsels",
+     "blokken": [
+      {
+       "t": "p",
+       "tekst": "**Losmazig bindweefsel** vormt het **stroma van vele organen**. Het heeft **vooral dunne collagene vezels** en wat elastische, **weinig cellen** en **veel grondsubstantie en weefselvocht**. Het is **teer, vervormbaar** en **rijk gevasculariseerd**. ~(les)~ Op een preparaat zie je veel \"wit\" met de vezels ver uit elkaar; de dunste draadjes zijn elastisch, de dikkere collageen."
+      },
+      {
+       "t": "figuur",
+       "bestand": "H6_027.jpg",
+       "bijschrift": "Losmazig bindweefsel",
+       "bron": "Bron: H6 dia 27"
+      },
+      {
+       "t": "p",
+       "tekst": "**Dens bindweefsel** heeft **dikke bundels vezels** en **weinig cellen**. Het is **dens collageneus** (= dens fibreus) of **dens elastisch** (bv. **ligamenta flava**; ~(les)~ ook de aortawand met orceïne). Het dens collageneus bindweefsel is **geordend** (parallelle vezels, in de richting van de trekkracht) in **pezen, ligamenten en aponeurosen** (en fascies), en **niet-geordend** (kriskras, trekkracht uit alle richtingen) in de **dermis** van de huid en de **kapsels rond inwendige organen**. ~(les)~ Het kapsel van de milt is zo'n witte strook rond het parenchym vol witte bloedcellen."
+      },
+      {
+       "t": "figuur",
+       "bestand": "H6_032.jpg",
+       "bijschrift": "Geordend en niet-geordend dens collageneus bindweefsel",
+       "bron": "Bron: H6 dia 32"
+      },
+      {
+       "t": "figuur",
+       "bestand": "H6_035.jpg",
+       "bijschrift": "Dens elastisch bindweefsel: ligamentum flavum (H&E) en aortawand (orceïne)",
+       "bron": "Bron: H6 dia 35"
+      },
+      {
+       "t": "p",
+       "tekst": "~(les)~ Poll 1 (dia 36): het type bindweefsel is **losmazig bindweefsel** (veel wit, vezels ver uit elkaar, bloedvaatjes ertussen)."
+      },
+      {
+       "t": "figuur",
+       "bestand": "H6_036.jpg",
+       "bijschrift": "Poll 1: welk type bindweefsel?",
+       "bron": "Bron: H6 dia 36"
+      },
+      {
+       "t": "p",
+       "tekst": "~(werkzitting)~ In preparaat 1 (Masson) vond je **dens niet-geordend bindweefsel**, en in de speekselklier (preparaat 12) **losmazig bindweefsel** tussen de acini."
+      }
+     ]
+    },
+    {
+     "id": "hs6-bindweefselaandoeningen",
+     "titel": "Bindweefselaandoeningen",
+     "blokken": [
+      {
+       "t": "p",
+       "tekst": "**Genetische** en **nutritionele** defecten verstoren de biosynthese, assemblage, posttranslationele modificaties of secretie van collageen en ECM. **Scheurbuik** (scorbut) is een tekort aan **vitamine C** (ascorbinezuur), dat nodig is om collageen goed aan te maken. ~(les)~ Gevolg: fragiele bloedvatwanden met tandvleesbloedingen, tanden die uitvallen en bloedingen in de spieren. Het trof zeelieden die maandenlang zonder vers fruit op zee waren; het is reversibel met vitamine C."
+      },
+      {
+       "t": "figuur",
+       "bestand": "H6_038.jpg",
+       "bijschrift": "Scheurbuik",
+       "bron": "Bron: H6 dia 38"
+      },
+      {
+       "t": "p",
+       "tekst": "Het **syndroom van Marfan** is een **mutatie in het FBN1-gen**, dat codeert voor **fibrilline-1**, een glycoproteïne van de ECM. ~(les)~ Patiënten zijn groot en lang, met lange vingers en tenen, grote handen, lakse gewrichten en een lang gezicht (Rachmaninoff had het mogelijk, maar dat is niet bewezen). Gevaarlijk zijn de **verzwakte wanden van de grote bloedvaten**: de aorta kan verbreden tot een **aneurysma**, en als dat scheurt, bloed je binnen minuten leeg. Daarom krijgen patiënten jaarlijks een echografie bij de cardioloog en zo nodig een operatie."
+      },
+      {
+       "t": "figuur",
+       "bestand": "H6_039.jpg",
+       "bijschrift": "Syndroom van Marfan",
+       "bron": "Bron: H6 dia 39"
+      }
+     ]
+    },
+    {
+     "id": "hs6-muceus-bindweefsel",
+     "titel": "Muceus bindweefsel",
+     "blokken": [
+      {
+       "t": "p",
+       "tekst": "**Muceus** of **mucoïd bindweefsel** bevat **veel hyaluronan** en is daardoor **gelatineus**. Het komt vooral voor in de **embryonale ontwikkeling**, bijvoorbeeld als de **gelei van Wharton** in de **navelstreng** (~(les)~ rond 2 arteriën en 1 vene), waar het **afknellen van de bloedvaten voorkomt**. Bij de volwassene vind je het enkel in de **tandpulpa**."
+      },
+      {
+       "t": "figuur",
+       "bestand": "H6_042.jpg",
+       "bijschrift": "Gelei van Wharton in de navelstreng",
+       "bron": "Bron: H6 dia 42"
+      }
+     ]
+    },
+    {
+     "id": "hs6-vetweefsel",
+     "titel": "Vetweefsel",
+     "blokken": [
+      {
+       "t": "p",
+       "tekst": "Er zijn twee types: **wit (uniloculair)** en **bruin (multiloculair)** vetweefsel."
+      },
+      {
+       "t": "p",
+       "tekst": "**Wit vetweefsel** bestaat uit **lipocyten** (= **adipocyten**; ~(les)~ het equivalent van de fibroblast) met **weinig ECM en vezels**. Functies: **thermische isolatie**; **depotvet** (vooral **onderhuids**), waar triglyceriden worden opgestapeld en gemobiliseerd (~(les)~ dat verdwijnt als je vermagert); **structureel vet** dat anatomische structuren in stand houdt (**handpalm, voetzool, orbita**; ~(les)~ het laatste vet dat verdwijnt); **opvang van mechanische schokken**; en **hormoonproductie** (**leptine**, ~(les)~ komt bij endocrinologie)."
+      },
+      {
+       "t": "p",
+       "tekst": "De lipocyt **ontstaat uit ronde lipoblasten** met kleine vetdruppeltjes, die samensmelten. De rijpe cel is **groot en polyedrisch** met **één grote vetdruppel**, een **smalle flard cytoplasma** en een **afgeplatte, perifere kern**, en is **omgeven door een basale membraan**. Bij routinebewerking lossen **alcohol en xyleen** het vet op, zodat de cel er in paraffinecoupes uitziet als een smalle ring cytoplasma rond een lege vacuole, met de kern als \"steen\": de **zegelringcel**. Het vetweefsel is in **lobben** verdeeld door **bindweefselsepta** met **zenuwen en bloedvaten**. ~(les)~ Macroscopisch is het witgeel."
+      },
+      {
+       "t": "callout",
+       "soort": "letop",
+       "tekst": "de diameter van de lipocyt is **50–200 µm** op dia 45, maar **15–150 µm** in de overzichtstabel op dia 51. ~(les)~ Afmetingen moet je niet kennen; onthoud \"zeer groot\"."
+      },
+      {
+       "t": "figuur",
+       "bestand": "H6_046.jpg",
+       "bijschrift": "Zegelringcellen in wit vetweefsel",
+       "bron": "Bron: H6 dia 46"
+      },
+      {
+       "t": "figuur",
+       "bestand": "H6_047.jpg",
+       "bijschrift": "Bindweefselsepta in wit vetweefsel",
+       "bron": "Bron: H6 dia 47"
+      },
+      {
+       "t": "p",
+       "tekst": "**Bruin vetweefsel** heeft **kleinere cellen** met **veel kleine vetdruppels** en een meer centrale kern, **veel mitochondriën** (vandaar de **bruine kleur**) en veel capillairen. Functie: **warmteproductie door vetzuuroxidatie**; ~(les)~ het bloed dat erdoor stroomt wordt opgewarmd. Het zit vooral bij de **foetus en pasgeborene** (~(les)~ die nog niet kunnen rillen): **tussen de schouderbladen, rond de grote bloedvaten, rond de nieren en in de oksel**. Bij volwassenen is er weinig. ~(les)~ Het wordt pas in het **derde trimester** aangemaakt, waardoor **prematuren** het missen en in een **couveuse** moeten; volwassenen in koude gebieden maken er opnieuw meer van aan."
+      },
+      {
+       "t": "figuur",
+       "bestand": "H6_050.jpg",
+       "bijschrift": "Bruin vetweefsel: lichtmicroscopie en EM (veel mitochondriën)",
+       "bron": "Bron: H6 dia 50"
+      },
+      {
+       "t": "figuur",
+       "bestand": "WZ_003.jpg",
+       "bijschrift": "Werkzitting: wit en bruin vetweefsel",
+       "bron": "Bron: werkzitting, geannoteerd preparaat 2 (slokdarm, Masson)"
+      },
+      {
+       "t": "p",
+       "tekst": "~(werkzitting)~ In preparaat 2 liggen **wit en bruin vetweefsel** naast elkaar: wit met grote lege cellen, bruin met kleine schuimige cellen. In preparaat 1 zag je **uniloculair** vetweefsel. ~(les)~ De vergelijkende tabel wit/bruin (dia 51) werd niet besproken maar helpt bij het studeren."
+      }
+     ]
+    },
+    {
+     "id": "hs6-kraakbeen",
+     "titel": "Kraakbeen",
+     "blokken": [
+      {
+       "t": "p",
+       "tekst": "**Kraakbeen** is een speciale vorm van bindweefsel met een **elastisch karakter**. ~(les)~ Het bevat veel water en is daardoor veerkrachtig. Functies: **schokdemper** in gewrichten (~(les)~ de witte, blinkende laag op een gewricht; bot zelf is keihard), **vormhandhaving** (neus, oorschelp, strottenhoofd), **voorkomen dat buisvormige organen dichtklappen** (kraakbeenringen van trachea en grote bronchi) en **groei**: de **groeikraakbeenschijf** zorgt voor de lengtegroei van lange beenderen, en het **foetale skelet** wordt eerst in kraakbeen aangelegd."
+      },
+      {
+       "t": "p",
+       "tekst": "De enige cellen zijn **chondrocyten**. Er zijn **geen bloedvaten, lymfevaten of zenuwen**, waardoor kraakbeen **geschikt is voor transplantatie** (~(les)~ de afweer kan er niet bij). De vezels zijn **collageen type II**. De grondsubstantie bevat **hyaluronan**, **proteoglycanen** met veel **chondroïtinesulfaat** dat **water bindt** (~(les)~ dat geeft de elasticiteit) en glycoproteïnen. Door al die suikers is de matrix **PAS-positief**. ~(les)~ Op H&E is de matrix paarsig."
+      },
+      {
+       "t": "p",
+       "tekst": "**Chondrocyten** zijn **rond tot ovaal**, met veel **RER** (eiwitsecretie, matrixproductie). Hun cytoplasma bevat veel **water, glycogeen en vet** en **krimpt bij fixatie**: daardoor lijken ze in een hokje te liggen, de **chondroplast** (lacune). ~(les)~ In werkelijkheid vult de cel haar hokje volledig; de ruimte is een artefact."
+      },
+      {
+       "t": "figuur",
+       "bestand": "H6_056.jpg",
+       "bijschrift": "Chondrocyt in zijn chondroplast",
+       "bron": "Bron: H6 dia 56"
+      },
+      {
+       "t": "p",
+       "tekst": "Er zijn **drie types** kraakbeen:"
+      },
+      {
+       "t": "ul",
+       "items": [
+        "**Hyalien kraakbeen**: onregelmatig gerangschikte **collagene vezels type II**. Het **meest frequente** type: luchtwegen, neus, ribben, gewrichten en het foetale skelet (→ bot). ~(les)~ Het snelst herkenbaar.",
+        "**Elastisch kraakbeen**: een **groot aantal elastische vezels**: **buis van Eustachius, oorschelp, epiglottis**.",
+        "**Fibreus kraakbeen**: een **mengsel van kraakbeen en bindweefsel** met **collageen type I** (~(les)~ lijkt op dens geordend collageneus bindweefsel): **tussenwervelschijven, symfyse van de pubis, kniemeniscus**."
+       ]
+      },
+      {
+       "t": "figuur",
+       "bestand": "H6_059.jpg",
+       "bijschrift": "De drie types kraakbeen",
+       "bron": "Bron: H6 dia 59"
+      },
+      {
+       "t": "callout",
+       "soort": "ezelsbruggetje",
+       "tekst": "elastisch kraakbeen zit in alles wat je kan plooien rond het oor en de keel (oorschelp, buis van Eustachius, epiglottis); fibreus kraakbeen zit waar grote drukkrachten zijn (tussenwervelschijf, symfyse, meniscus)."
+      },
+      {
+       "t": "p",
+       "tekst": "Omdat er **geen bloedvaten** zijn, gebeuren **voeding en afvoer** van afvalstoffen via **diffusie**, geholpen door een **pompwerking bij belasting** (~(les)~ in gewrichten). Daardoor herstelt kraakbeen **langzamer** dan andere bindweefsels. Er zijn ook **geen zenuwen**."
+      },
+      {
+       "t": "p",
+       "tekst": "Hyalien en elastisch kraakbeen zijn bedekt met **perichondrium** (behalve op het **gewrichtsvlak**): bindweefsel **rijk aan bloedvaatjes**, met **chondrogene cellen** (~(les)~ potentiële nieuwe chondrocyten) en fijne collagene vezels. Functie: **voeding, groei en herstel**. Fibreus kraakbeen heeft geen perichondrium."
+      },
+      {
+       "t": "figuur",
+       "bestand": "H6_062.jpg",
+       "bijschrift": "Perichondrium",
+       "bron": "Bron: H6 dia 62"
+      },
+      {
+       "t": "p",
+       "tekst": "**Histogenese.** **Mesenchymcellen** worden **chondroblasten** die **kraakbeenmatrix secreteren**; daarin raken ze **ingemuurd** en worden ze **chondrocyten**. Die delen (**mitosen**) en vormen zo **isogene groepen**: meerdere chondrocyten in één chondroplast, afkomstig van één cel. Aan het oppervlak wordt het mesenchym **perichondrium**."
+      },
+      {
+       "t": "p",
+       "tekst": "**Groei** gebeurt op twee manieren. Bij **interstitiële groei** (van binnenuit) delen bestaande chondrocyten tot isogene groepen en maakt elke cel nieuwe matrix. De matrix vlak rond de isogene groep (de jongste) heet **territoriale matrix**, de matrix verder weg (ouder) **interterritoriale matrix**. Bij **appositionele groei** (aan de buitenkant) differentiëren de binnenste **chondrogene cellen** van het perichondrium tot **chondroblasten**, die matrix afzetten tegen het bestaande kraakbeen, ingemuurd raken en chondrocyten worden (~(les)~ die daarna zelf weer interstitieel kunnen delen)."
+      },
+      {
+       "t": "figuur",
+       "bestand": "H6_065.jpg",
+       "bijschrift": "Interstitiële groei: isogene groep, territoriale en interterritoriale matrix",
+       "bron": "Bron: H6 dia 65"
+      },
+      {
+       "t": "figuur",
+       "bestand": "H6_067.jpg",
+       "bijschrift": "Appositionele groei vanuit het perichondrium",
+       "bron": "Bron: H6 dia 67"
+      },
+      {
+       "t": "callout",
+       "soort": "ezelsbruggetje",
+       "tekst": "interstitieel = in het midden (van binnen naar buiten), appositioneel = apart ertegenaan (laagje bovenop)."
+      },
+      {
+       "t": "p",
+       "tekst": "**Regeneratie** is bij de volwassene **moeilijk** en gebeurt enkel een beetje vanuit het perichondrium. Beschadigd kraakbeen (~(les)~ bv. door slijtage of artrose) wordt meestal vervangen door **dens fibreus bindweefsel**: een **bindweefsellitteken**."
+      },
+      {
+       "t": "p",
+       "tekst": "~(les)~ Poll 2 (dia 70): duid het **perichondrium** aan: de bindweefsellaag tegen het hyaliene kraakbeen."
+      },
+      {
+       "t": "p",
+       "tekst": "~(werkzitting)~ In de trachea (preparaat 7) en de hals (preparaat 11) zie je **hyalien kraakbeen** met **chondrocyten in chondroplasten** en een **perichondrium**. In preparaat 11 zijn beide groeiwijzen te zien: **interstitieel** (isogene groepen binnenin) en **appositioneel** (vanuit het perichondrium)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "HS7",
+   "titel": "Beenweefsel",
+   "secties": [
+    {
+     "id": "hs7-inleiding",
+     "titel": "Inleiding",
+     "blokken": [
+      {
+       "t": "p",
+       "tekst": "Dit hoofdstuk is gebaseerd op de dia's van H7 (dia 1–59) en les 5. ~(les)~ De prof noemde het een lang hoofdstuk met \"ambetante dingen\", vooral de histogenese, die je best rustig thuis in de cursus naleest. Leerdoelen: samenstelling (celtypes en ECM), histologische types en macroscopische configuraties, periost en endost, types beenvorming, remodelatie en histofysiologie."
+      }
+     ]
+    },
+    {
+     "id": "hs7-functies-algemene-kenmerken",
+     "titel": "Functies en algemene kenmerken",
+     "blokken": [
+      {
+       "t": "p",
+       "tekst": "Bot zorgt voor **ondersteuning van de weke delen** (~(les)~ anders zouden we \"puddingen\"), **bescherming** (ribben rond longen en hart), **krachtoverbrenging** (samen met de spieren), de **aanmaak van bloedcellen** in het beenmerg, en het is het belangrijkste **calciumreservoir**."
+      },
+      {
+       "t": "p",
+       "tekst": "De ECM bevat **organische elementen**, die **stevigheid** geven, en wordt **gemineraliseerd** (verkalkt), wat **hardheid** geeft. ~(les)~ Los je de organische elementen op, dan wordt bot breekbaar; ontkalk je bot, dan blijft de vorm maar wordt het plooibaar. Bot is een **dynamisch** weefsel: het wordt **continu geremodelleerd** onder invloed van **krachten en Ca²⁺**, en de vorming, groei en instandhouding staan onder invloed van **hormonen en vitamines**."
+      },
+      {
+       "t": "p",
+       "tekst": "~(les)~ Twee indelingen die je niet mag verwarren: **macroscopisch** is bot **compact** (zonder holten) of **spongieus** (met holten); **histologisch** is bot **fibreus** of **lamellair**."
+      },
+      {
+       "t": "p",
+       "tekst": "Anatomisch zijn er **lange beenderen** (een lange centrale schaft = **diafyse**, de gewrichtsuiteinden = **epifysen**, en bij jongeren de **groeikraakbeenschijf** = **metafyse**), **korte beenderen** (spongieus bot omgeven door compact bot), **platte beenderen** (spongieus bot tussen een binnenste en buitenste laag compact bot, bv. de schedel) en **onregelmatige beenderen** (bv. wervels). ~(les)~ Altijd zit spongieus bot centraal en compact bot aan de buitenkant."
+      }
+     ]
+    },
+    {
+     "id": "hs7-samenstelling",
+     "titel": "Samenstelling",
+     "blokken": [
+      {
+       "t": "p",
+       "tekst": "Bot is een gespecialiseerd bindweefsel. De **cellen** zijn **osteoblasten**, **osteocyten** en **osteoclasten**; de **vezels** zijn **collageen type I**. De **grondsubstantie** heeft een **organische matrix** (GAG's en glycoproteïnen) en een **anorganische matrix** (Ca en PO₄ als **hydroxyapatietkristallen**). Collageen + organische matrix vormen samen het **osteoïd**; door **calcificatie** wordt osteoïd **osseïne**. Ruwweg is **35%** organisch (osteoïd en cellen) en **65%** anorganisch."
+      },
+      {
+       "t": "p",
+       "tekst": "**Osteoblasten** liggen aan het **oppervlak** van het beenweefsel, zijn **kubisch** (kuboïdaal), hebben veel **RER** (eiwitsecretie) en **produceren osteoïd**: collageen I en de andere botmatrixeiwitten. Zodra een osteoblast **ingemuurd** raakt in zijn eigen matrix, wordt hij een **osteocyt**. Die ligt in een **lacune**, de **osteoplast** (~(les)~ vergelijk met de chondroplast), is afgeplat, heeft **weinig organellen**, **onderhoudt de matrix** en heeft **fijne uitlopers in canaliculi**, waarmee hij via **nexus** contact maakt met naburige osteocyten."
+      },
+      {
+       "t": "figuur",
+       "bestand": "H7_013.jpg",
+       "bijschrift": "Osteoblast (A), osteocyt (B), osteoïd (C), cementlijn (D) en osseïne (E)",
+       "bron": "Bron: H7 dia 13"
+      },
+      {
+       "t": "p",
+       "tekst": "~(les)~ Op H&E is het osteoïd lichtroze en de osseïne donkerroze; osteoblasten liggen tegen de lamellen, osteocyten erin."
+      },
+      {
+       "t": "p",
+       "tekst": "De **osteoclast** is een **zeer grote, meerkernige** cel (**2 tot 50 kernen**) die **bot afbreekt** (**osteolyse**; ~(les)~ hij \"knabbelt\" het weg). Hij heeft **veel lysosomen** en een **plooirand** aan het celoppervlak, de **ruffled border**, en ligt in een uitholling die hij zelf maakt: de **lacune van Howship**."
+      },
+      {
+       "t": "figuur",
+       "bestand": "H7_014.jpg",
+       "bijschrift": "Osteoclasten met ruffled border in een lacune van Howship",
+       "bron": "Bron: H7 dia 14"
+      },
+      {
+       "t": "p",
+       "tekst": "~(les)~ Op één beenlamel zie je vaak aan de ene kant **aanmaak** (osteoblasten) en aan de andere kant **afbraak** (osteoclasten): dat is remodelatie in actie."
+      },
+      {
+       "t": "figuur",
+       "bestand": "H7_015.jpg",
+       "bijschrift": "Zijde van botaanmaak en zijde van botafbraak",
+       "bron": "Bron: H7 dia 15"
+      },
+      {
+       "t": "p",
+       "tekst": "~(les)~ Poll 1 (dia 16): **A = osteocyt** (in de trabekel), **B = osteoclast** (groot, meerkernig, tegen de rand), **C = osteoblast** (kubisch, in een rijtje tegen de rand)."
+      },
+      {
+       "t": "figuur",
+       "bestand": "H7_016.jpg",
+       "bijschrift": "Poll 1: A, B en C",
+       "bron": "Bron: H7 dia 16"
+      },
+      {
+       "t": "p",
+       "tekst": "De **oorsprong** verschilt: osteoblasten en osteocyten komen uit **mesenchymale stamcellen** (via de pre-osteoblast), de osteoclast uit **hematopoëtische stamcellen** via monocyt/macrofaag en pre-osteoclast. ~(les)~ De osteoclast is dus een **gespecialiseerde macrofaag**: een macrofaag eet vreemd materiaal en kapotte cellen op, een osteoclast doet dat met bot."
+      },
+      {
+       "t": "figuur",
+       "bestand": "H7_017.jpg",
+       "bijschrift": "Oorsprong van osteoblast/osteocyt (A) en osteoclast (B)",
+       "bron": "Bron: H7 dia 17"
+      }
+     ]
+    },
+    {
+     "id": "hs7-histologische-types",
+     "titel": "Histologische types",
+     "blokken": [
+      {
+       "t": "p",
+       "tekst": "**Fibreus bot** (= plexiform = geweven, ~woven bone~) heeft **kriskras liggende collageenvezels** en **veel osteocyten**. Het is het **primaire** bot: ~(les)~ nieuw bot is altijd eerst fibreus. Het wordt **snel gevormd** maar is **onregelmatig** en heeft een **geringe draagkracht**. Bij de **pasgeborene** is bot nog grotendeels fibreus en wordt het nadien lamellair. Bij de **volwassene** blijft het in de **schedelnaden**, aan de **aanhechting van pezen en ligamenten** en tijdens **fractuurherstel**."
+      },
+      {
+       "t": "p",
+       "tekst": "**Lamellair bot** is het **secundaire** bot: collageenvezels en osteocyten liggen **evenwijdig** in platte platen, de **lamellen** (3–7 µm dik). Het is steviger en heeft minder osteocyten. Lamellair bot komt in twee **macroscopische configuraties** voor: **spongieus of trabeculair** (centraal) en **compact** (perifeer)."
+      },
+      {
+       "t": "figuur",
+       "bestand": "H7_019.jpg",
+       "bijschrift": "Fibreus en lamellair bot",
+       "bron": "Bron: H7 dia 19"
+      }
+     ]
+    },
+    {
+     "id": "hs7-schikking-diafyse",
+     "titel": "Schikking in de diafyse",
+     "blokken": [
+      {
+       "t": "p",
+       "tekst": "**Spongieus (trabeculair) bot** ligt **centraal** in het bot (epifyse en diafyse). Het is een **3D-netwerk van anastomoserende trabekels** van lamellair bot dat **mechanische sterkte** geeft; de holten zijn opgevuld met **beenmerg**."
+      },
+      {
+       "t": "figuur",
+       "bestand": "H7_020.jpg",
+       "bijschrift": "Spongieus lamellair bot met beenmerg",
+       "bron": "Bron: H7 dia 20"
+      },
+      {
+       "t": "figuur",
+       "bestand": "H7_023.jpg",
+       "bijschrift": "Compact en spongieus bot in de diafyse",
+       "bron": "Bron: H7 dia 23"
+      },
+      {
+       "t": "p",
+       "tekst": "**Compact bot** ligt **perifeer**. De **buitenste laag** bestaat uit **grote circumferentiële lamellen** die het bot volledig omgeven. De **binnenste laag** bestaat uit **osteonen** (= **zuilen van Havers**): 8 tot 15 cilindrische lamellen, **concentrisch** rond een **centraal kanaal van Havers** met een bloedvat. **Dwarse kanalen van Volkmann**, niet omgeven door lamellen, brengen bloedvaten vanuit het beenmerg naar de kanalen van Havers. Tussen de osteonen liggen **interstitiële lamellen**: resten van vroegere osteonen en circumferentiële lamellen, ~(les)~ een gevolg van remodelatie."
+      },
+      {
+       "t": "figuur",
+       "bestand": "H7_030.jpg",
+       "bijschrift": "Compact bot: osteon (O), kanaal van Havers (HC), kanaal van Volkmann (VC), interstitiële (IL) en circumferentiële lamellen (CL)",
+       "bron": "Bron: H7 dia 30"
+      },
+      {
+       "t": "figuur",
+       "bestand": "WZ_006.jpg",
+       "bijschrift": "Werkzitting: compact lamellair bot",
+       "bron": "Bron: werkzitting, geannoteerd preparaat 4 (compact bot)"
+      },
+      {
+       "t": "p",
+       "tekst": "~(werkzitting)~ In preparaat 4 herken je een **osteon** met een **kanaal van Havers**, een **kanaal van Volkmann**, **osteocyten** en de **osteoplasten** (de opheldering, het hokje waarin de cel ligt)."
+      }
+     ]
+    },
+    {
+     "id": "hs7-periost-endost-beenmerg",
+     "titel": "Periost, endost en beenmerg",
+     "blokken": [
+      {
+       "t": "p",
+       "tekst": "Het **periost** bedekt het bot **overal, behalve op het gewrichtsvlak** (daar ligt kraakbeen) en aan de **aanhechting van pezen en ligamenten**. De **binnenste laag** (**cambiumlaag** = **osteogene laag**) is celrijk bindweefsel met **osteogene cellen** (~(les)~ een soort stamcellen), osteoblasten en osteoclasten. De **buitenste laag** is **dens collageneus bindweefsel**. **Vezels van Sharpey** dringen dwars het bot binnen en **hechten het periost aan het bot**. Het periost bevat **bloedvaten, lymfevaten en zenuwen** en speelt een rol bij **groei, herstel en remodelatie**. ~(les)~ Rustend periost heeft afgeplatte osteogene cellen; actief periost heeft grotere, kubische osteoblasten. Het periost is voor bot wat het perichondrium is voor kraakbeen."
+      },
+      {
+       "t": "callout",
+       "soort": "letop",
+       "tekst": "in de les zei de prof dat osteogene cellen \"osteoclasten\" worden; dat was een verspreking. Osteogene cellen worden **osteoblasten**; osteoclasten komen uit het bloed (hematopoëtische stamcellen)."
+      },
+      {
+       "t": "figuur",
+       "bestand": "H7_032.jpg",
+       "bijschrift": "Periost met circumferentiële lamellen",
+       "bron": "Bron: H7 dia 32"
+      },
+      {
+       "t": "figuur",
+       "bestand": "H7_034.jpg",
+       "bijschrift": "Periost (P), osteogene cellen (Op), osteoblasten (Ob) en osteocyten (Oc)",
+       "bron": "Bron: H7 dia 34"
+      },
+      {
+       "t": "p",
+       "tekst": "Het **endost** is een **dun, discontinu laagje** cellen dat **alle holten** in het bot aflijnt (mergholte, kanalen van Havers en Volkmann), met **osteogene cellen, osteoblasten en osteoclasten**. Het is minder ontwikkeld dan het periost en wordt actief bij **groei, herstel en remodelatie**."
+      },
+      {
+       "t": "p",
+       "tekst": "Het **beenmerg** ligt in de **mazen van het spongieuze bot**. Het bestaat uit **reticulair bindweefsel**, **bloedsinussen** (~(les)~ \"bloedplassen\"), **hematopoëtische cellen** en een variabele hoeveelheid **vet**. **Rood** beenmerg is hematopoëtisch **actief** (weinig vet), **geel** beenmerg **inactief** (veel vet). Bij de **neonaat** is al het beenmerg rood. Bij de **volwassene** blijft rood beenmerg in **schedel, ribben, wervels, sternum, sleutelbeenderen, bekken** en de **koppen van femur en humerus**. ~(les)~ Een beenmergbiopsie neem je uit het sternum of de bekkenkam. Details komen in de tweede bachelor."
+      },
+      {
+       "t": "figuur",
+       "bestand": "H7_036.jpg",
+       "bijschrift": "Beenmerg",
+       "bron": "Bron: H7 dia 36"
+      }
+     ]
+    },
+    {
+     "id": "hs7-histogenese-vier-types-beenvorming",
+     "titel": "Histogenese: vier types beenvorming",
+     "blokken": [
+      {
+       "t": "p",
+       "tekst": "Er zijn vier types, die verschillen in **waar** ze gebeuren en **waarop** (de steun) het nieuwe bot wordt gemaakt:"
+      },
+      {
+       "t": "ul",
+       "items": [
+        "**Endesmaal** (= intramembraneus): in **bindweefsel**; steun = **bindweefselmatrix**. Vormt **fibreus bot** in **spongieuze** configuratie (**primaire spongiosa**). Zo ontstaan de **platte beenderen**.",
+        "**Enchondraal**: in **kraakbeen**; steun = **verkalkte kraakbeenmatrix**. Vormt ook **fibreus bot** als **primaire spongiosa**. Zo ontstaan **korte en lange beenderen**, de **lengtegroei** van lange beenderen en het **fractuurherstel**.",
+        "**Endostaal**: door het **endost**; steun = **reeds aanwezig bot**. Vormt **lamellair** compact of spongieus bot en **vervangt fibreus door lamellair bot**; voor remodelatie en herstel.",
+        "**Periostaal**: door de **osteogene laag van het periost**; steun = **reeds aanwezig bot**. Vormt **lamellair compact** bot; voor **diktegroei**, remodelatie en herstel."
+       ]
+      },
+      {
+       "t": "callout",
+       "soort": "ezelsbruggetje",
+       "tekst": "de eerste twee (endesmaal, enchondraal) maken altijd eerst fibreus bot op een \"zachte\" steun; de laatste twee (endostaal, periostaal) maken lamellair bot op bestaand bot."
+      },
+      {
+       "t": "p",
+       "tekst": "**Plat been.** Het embryonale **mesenchym** wordt **cel- en vezelrijk bindweefsel**; mesenchymcellen worden **osteoblasten** die **fibreuze beentrabekels** maken: de **primaire spongiosa** (endesmaal). Die wordt later (na de geboorte) vervangen door **secundaire spongiosa** (lamellair bot). In de **periferie** vormt het mesenchym een **periost**, dat door **periostale beenvorming** de **corticale platen** (compact lamellair bot) aan binnen- en buitenkant maakt. Het spongieuze bot tussen de twee compacte lagen van de schedel heet de **diploë** (met beenmerg in de mazen). Het platte been **groeit verder door periostale beenvorming** aan de buitenkant, terwijl ~(les)~ aan de binnenkant compact bot wordt afgebroken zodat de spongiosa mee uitbreidt."
+      },
+      {
+       "t": "figuur",
+       "bestand": "H7_040.jpg",
+       "bijschrift": "Endesmale beenvorming: fibreuze beentrabekels met osteoblasten",
+       "bron": "Bron: H7 dia 40"
+      },
+      {
+       "t": "p",
+       "tekst": "**Lang been: ontstaan (enchondraal).** Uit het mesenchym ontstaat eerst een **kraakbeenmodel**. In het midden **zwellen de chondrocyten op en sterven ze af**, en de matrix **verkalkt**: **hypertrofisch verkalkt kraakbeen**. Osteoblasten uit het omgevende mesenchym maken een **botmanchet** rond de diafyse. Daarna dringen **bloedvaten** met osteoblasten het verkalkte kraakbeen binnen en vormen ze **fibreus spongieus bot**: de **primaire spongiosa** = de **primaire beenkern** in de diafyse. Die wordt later **endostaal** omgebouwd tot **lamellair bot** (**secundaire spongiosa**). ~(les)~ Daarna ontstaan in de epifysen de **secundaire beenkernen**; tussen epifyse en diafyse blijft kraakbeen over: de **groeikraakbeenschijf**."
+      },
+      {
+       "t": "figuur",
+       "bestand": "H7_043.jpg",
+       "bijschrift": "Ontstaan van een lang been",
+       "bron": "Bron: H7 dia 43"
+      },
+      {
+       "t": "p",
+       "tekst": "**Diktegroei** gebeurt door **periostale beenvorming** aan de buitenkant, terwijl **osteoclasten** aan de binnenkant bot afbreken (~(les)~ zodat de wand niet steeds dikker wordt en de mergholte meegroeit)."
+      },
+      {
+       "t": "figuur",
+       "bestand": "H7_044.jpg",
+       "bijschrift": "Diktegroei: periostale beenvorming en osteoclasie",
+       "bron": "Bron: H7 dia 44"
+      },
+      {
+       "t": "p",
+       "tekst": "**Lengtegroei** is **enchondraal** ter hoogte van de **groeikraakbeenschijf**. Van epifyse naar diafyse zie je de zones:"
+      },
+      {
+       "t": "ol",
+       "items": [
+        "**Rustzone**: **reservekraakbeen**.",
+        "**Proliferatiezone**: **geserieerd kraakbeen**, chondrocyten in rijtjes (interstitiële groei).",
+        "**Zwellingszone**: **hypertrofisch kraakbeen** (hypertrofie van de chondrocyten).",
+        "**Verkalkingszone**: chondrocyten **sterven af**, de matrix **verkalkt**.",
+        "**Invasiezone**: **bloedvaatjes vanuit de mergholte** brengen osteoblasten.",
+        "**Botvormingszone**: **fibreus bot**, dat later wordt omgebouwd tot **lamellair bot**."
+       ]
+      },
+      {
+       "t": "figuur",
+       "bestand": "H7_045.jpg",
+       "bijschrift": "Lengtegroei in de groeikraakbeenschijf",
+       "bron": "Bron: H7 dia 45"
+      },
+      {
+       "t": "figuur",
+       "bestand": "WZ_004.jpg",
+       "bijschrift": "Werkzitting: groeikraakbeenschijf van een embryonale femur/tibia",
+       "bron": ""
+      },
+      {
+       "t": "figuur",
+       "bestand": "WZ_005.jpg",
+       "bijschrift": "",
+       "bron": "Bron: werkzitting, geannoteerd preparaat 3"
+      },
+      {
+       "t": "p",
+       "tekst": "~(werkzitting)~ In preparaat 3 herken je de zones **reservekraakbeen, geserieerd kraakbeen, hypertrofisch kraakbeen en verkalkingszone, invasie en botvorming**; in detail ook **osteoblasten, osteocyten, osteoclasten** en beenmatrix. Dit is **enchondrale** beenvorming."
+      }
+     ]
+    },
+    {
+     "id": "hs7-remodelatie",
+     "titel": "Remodelatie",
+     "blokken": [
+      {
+       "t": "p",
+       "tekst": "Bot wordt continu **afgebroken en aangemaakt**, voor **groei** en voor de **calciumhuishouding**. Als de oriëntatie van de **drukkrachten** verandert, worden **osteonen en trabekels geheroriënteerd** tot ze de mechanische belasting optimaal opvangen: de **wet van Wolff**. Daarom leidt **immobilisatie** tot **ontkalking** (~(les)~ bv. bij bedlegerige patiënten). ~(les)~ Er ontstaan zo generaties osteonen; de resten van oude osteonen zijn de interstitiële lamellen."
+      },
+      {
+       "t": "figuur",
+       "bestand": "H7_047.jpg",
+       "bijschrift": "Remodelatie",
+       "bron": "Bron: H7 dia 47"
+      }
+     ]
+    },
+    {
+     "id": "hs7-synoviale-gewrichten",
+     "titel": "Synoviale gewrichten",
+     "blokken": [
+      {
+       "t": "p",
+       "tekst": "~(les)~ Poll 2 (dia 50): het kraakbeen in synoviale gewrichten is **hyalien kraakbeen**."
+      },
+      {
+       "t": "p",
+       "tekst": "Een synoviaal gewricht heeft **hyalien gewrichtskraakbeen** (**articulair kraakbeen**), zonder perichondrium. Het **synoviaal vocht** is helder en lichtgeel, **viskeus** door **veel hyaluronan**, **voedt** het gewrichtskraakbeen en is **schokdempend en smerend**. De **synoviale membraan** is **geplooid**, **vaatrijk** (~(les)~ het vocht komt uit de bloedvaatjes), bestaat uit **losmazig bindweefsel**, en de cellen aan het oppervlak **produceren hyaluronan**. De buitenste laag is **dens fibreus bindweefsel**: het **gewrichtskapsel**."
+      },
+      {
+       "t": "figuur",
+       "bestand": "H7_051.jpg",
+       "bijschrift": "Synoviaal gewricht",
+       "bron": "Bron: H7 dia 51"
+      },
+      {
+       "t": "figuur",
+       "bestand": "H7_052.jpg",
+       "bijschrift": "Synoviale membraan",
+       "bron": "Bron: H7 dia 52"
+      }
+     ]
+    },
+    {
+     "id": "hs7-fractuurherstel",
+     "titel": "Fractuurherstel",
+     "blokken": [
+      {
+       "t": "p",
+       "tekst": "Herstel verloopt in vier fasen:"
+      },
+      {
+       "t": "ol",
+       "items": [
+        "**Bloeding** (~(les)~ bot is sterk doorbloed) en **granulatieweefsel**: nieuwe bloedvaatjes en immuuncellen, o.a. macrofagen, ruimen het hematoom en de kapotte stukjes op.",
+        "**Fibreuze/fibrocartilagineuze callus**: een mengsel van hyalien kraakbeen en bindweefsel. ~(les)~ Die is nog niet stevig, daarom immobiliseer je met gips of een chirurgische pin.",
+        "**Benige callus**: enchondraal wordt **fibreus bot in spongieuze configuratie** gevormd.",
+        "**Secundaire ossificatie**: omvorming tot **lamellair bot** vanuit periost en endost, ~(les)~ tot het bot weer even stevig is."
+       ]
+      },
+      {
+       "t": "figuur",
+       "bestand": "H7_055.jpg",
+       "bijschrift": "Fractuurherstel in vier fasen",
+       "bron": "Bron: H7 dia 55"
+      }
+     ]
+    },
+    {
+     "id": "hs7-histofysiologie",
+     "titel": "Histofysiologie",
+     "blokken": [
+      {
+       "t": "p",
+       "tekst": "Bot bevat **99% van al het calcium** en werkt ~(les)~ als een thermostaat voor de calciumspiegel. Is het calcium **laag**, dan maakt de **bijschildklier** (parathyroïd) **parathormoon (PTH)**, dat **osteoclasten activeert** → Ca²⁺ wordt uit het bot gemobiliseerd → calcium stijgt. Is het calcium **hoog**, dan maakt de **schildklier calcitonine**, dat **osteoclasten remt** → calcium daalt. Te **weinig PTH** geeft een laag calcium met **tetanie** (krampen, spasmen); te **veel PTH** geeft overmatige afbraak: **osteïtis fibrosa cystica**, waarbij beenweefsel vervangen wordt door fibreus bindweefsel."
+      },
+      {
+       "t": "figuur",
+       "bestand": "H7_057.jpg",
+       "bijschrift": "Calciumhomeostase",
+       "bron": "Bron: H7 dia 57"
+      },
+      {
+       "t": "callout",
+       "soort": "ezelsbruggetje",
+       "tekst": "PTH = Pakt calcium uit het bot (osteoclasten aan), calcitonine = Calcium In het bot (osteoclasten af)."
+      },
+      {
+       "t": "p",
+       "tekst": "**Vitamines**: **A** voor de **enchondrale groei**; **C** is **essentieel voor collageensynthese** (scheurbuik, H6); **D** voor de **Ca²⁺-absorptie in de dunne darm**. Een tekort aan vitamine D geeft **rachitis** bij kinderen en **osteomalacie** bij volwassenen; een teveel geeft **hypercalcificatie**. ~(les)~ Kinderen krijgen tot ongeveer 6 jaar dagelijks vitamine D (vroeger levertraan); de prof raadde iedereen aan in de winter te supplementeren. **Hormonen**: **groeihormoon** (hypofyse) stimuleert de **enchondrale en periostale** beenvorming; **oestrogeen en testosteron** hebben een complexe invloed (endocrinologie)."
+      },
+      {
+       "t": "figuur",
+       "bestand": "H7_059.jpg",
+       "bijschrift": "Rachitis door vitamine D-tekort",
+       "bron": "Bron: H7 dia 59"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "HS8",
+   "titel": "Spierweefsel",
+   "secties": [
+    {
+     "id": "hs8-inleiding-terminologie",
+     "titel": "Inleiding en terminologie",
+     "blokken": [
+      {
+       "t": "p",
+       "tekst": "Dit hoofdstuk is gebaseerd op de dia's van H8 (dia 1–49) en les 6. Leerdoelen: de specifieke terminologie; voor de 3 types spierweefsel de kenmerken, histologie, ultrastructuur, bezenuwing, embryogenese, groei en regeneratie; en vooral **de 3 types van elkaar onderscheiden op een preparaat**."
+      },
+      {
+       "t": "p",
+       "tekst": "Een **spiercel** is een cel met een **contractiele functie**: ze kan samentrekken. Omdat ze **vezelvormig** is, heet ze ook **spiervezel** (~(les)~ beide woorden zijn synoniemen). Voor haar onderdelen gebruiken we eigen namen, met het voorvoegsel **sarco** (Gr. ~sarx~, vlees; zie de kapstok uit H6): het cytoplasma heet **sarcoplasma**, het endoplasmatisch reticulum **sarcoplasmatisch reticulum (SR)** en de celmembraan **sarcolemma**."
+      },
+      {
+       "t": "p",
+       "tekst": "Er zijn **drie soorten** spierweefsel:"
+      },
+      {
+       "t": "tabel",
+       "rijen": [
+        [
+         "",
+         "Skeletspier",
+         "Gladde spier",
+         "Hartspier"
+        ],
+        [
+         "Macroscopie",
+         "Rood",
+         "Wit",
+         "Rood"
+        ],
+        [
+         "Microscopie",
+         "Gestreept",
+         "Glad",
+         "Gestreept"
+        ],
+        [
+         "Controle",
+         "Somatisch (motorisch) ZS",
+         "Autonoom ZS",
+         "Autonoom ZS"
+        ]
+       ]
+      },
+      {
+       "t": "p",
+       "tekst": "~(les)~ Het somatisch zenuwstelsel staat onder controle van onze wil, het autonome niet."
+      },
+      {
+       "t": "figuur",
+       "bestand": "H8_003.jpg",
+       "bijschrift": "Drie types spierweefsel (schema)",
+       "bron": "Bron: H8 dia 3"
+      }
+     ]
+    },
+    {
+     "id": "hs8-skeletspierweefsel-bouw-spier",
+     "titel": "Skeletspierweefsel: bouw van de spier",
+     "blokken": [
+      {
+       "t": "p",
+       "tekst": "Skeletspierweefsel vormt de **skeletspieren**: de spieren van romp, ledematen, hoofd en hals (~(les)~ die je in anatomie leert). De bouw gaat van klein naar groot, telkens met een eigen bindweefsellaag:"
+      },
+      {
+       "t": "ul",
+       "items": [
+        "Elke **spiervezel** (cel) is omgeven door een dun laagje bindweefsel: het **endomysium**.",
+        "Meerdere vezels vormen een **spierbundel** of **fascikel**, omgeven door het dikkere **perimysium**.",
+        "Meerdere bundels vormen de **spier**, omgeven door het **epimysium** (= **fascia propria**, ~(les)~ de spierfascie uit anatomie), dat verbonden is met **pees, aponeurose of periost**."
+       ]
+      },
+      {
+       "t": "callout",
+       "soort": "ezelsbruggetje",
+       "tekst": "endo = binnenin (rond elke vezel), peri = rondom (de bundel), epi = erop (de hele spier)."
+      },
+      {
+       "t": "figuur",
+       "bestand": "H8_006.jpg",
+       "bijschrift": "Endomysium, perimysium en epimysium",
+       "bron": "Bron: H8 dia 6"
+      },
+      {
+       "t": "figuur",
+       "bestand": "H8_008.jpg",
+       "bijschrift": "Dwarse doorsnede: epimysium, perimysium, endomysium",
+       "bron": "Bron: H8 dia 8"
+      },
+      {
+       "t": "p",
+       "tekst": "~(les)~ Poll 1 (dia 9): de aangeduide bindweefsellaag rond een bundel is het **perimysium**."
+      },
+      {
+       "t": "figuur",
+       "bestand": "H8_009.jpg",
+       "bijschrift": "Poll 1",
+       "bron": "Bron: H8 dia 9"
+      }
+     ]
+    },
+    {
+     "id": "hs8-skeletspiervezel-dwarsstreping",
+     "titel": "De skeletspiervezel en de dwarsstreping",
+     "blokken": [
+      {
+       "t": "p",
+       "tekst": "De skeletspiervezel is **cilindrisch**, met een diameter van **10–100 µm** en een **lengte van gemiddeld 3 cm** (~(les)~ enorm lang voor een cel; enkel axonen zijn langer). Ze heeft **meerdere langwerpige kernen** (soms **meer dan 500**), die **subsarcolemmaal** liggen: aan de rand, net onder het sarcolemma. Rond het sarcolemma ligt een **basale membraan**. De vezel zit vol **myofibrillen**: draadvormige structuren die parallel lopen volgens de lengteas (~(les)~ lichtmicroscopisch zie je ze niet afzonderlijk)."
+      },
+      {
+       "t": "p",
+       "tekst": "Op een overlangse doorsnede zie je **dwarsstreping**: een afwisseling van **donkere A-banden** en **heldere I-banden**."
+      },
+      {
+       "t": "figuur",
+       "bestand": "H8_011.jpg",
+       "bijschrift": "Overlangse doorsnede: dwarsstreping en perifere kernen",
+       "bron": "Bron: H8 dia 11"
+      },
+      {
+       "t": "p",
+       "tekst": "Op EM zie je de details van één myofibril:"
+      },
+      {
+       "t": "ul",
+       "items": [
+        "**A-band** (anisotroop, donker), met in het midden een bleke zone, de **H-schijf** (schijf van **Hensen**), en daarin een donkere **M-streep**.",
+        "**I-band** (isotroop, bleek), met in het midden een donkere **Z-schijf**.",
+        "Het stuk myofibril tussen **twee opeenvolgende Z-schijven** is een **sarcomeer**: de bouwsteen van de myofibril."
+       ]
+      },
+      {
+       "t": "figuur",
+       "bestand": "H8_012.jpg",
+       "bijschrift": "Ultrastructuur: myofibril en sarcomeer (EM)",
+       "bron": "Bron: H8 dia 12"
+      },
+      {
+       "t": "p",
+       "tekst": "Waar komt die streping vandaan? Een myofibril bestaat uit evenwijdige **myofilamenten** van twee soorten: dunne **actinefilamenten** (= **I-filamenten**, Ø 6 nm) en dikke **myosinefilamenten** (= **A-filamenten**, Ø 15 nm). In de **I-band** liggen **enkel actinefilamenten** (dun, dus bleek); ter hoogte van de **Z-schijf** zijn ze verbonden door **dwarse actinebruggen**. In de **A-band** liggen de **myosinefilamenten** (dik, dus donker), ter hoogte van de **M-streep** verbonden door **dwarse myosinebruggen**; de actinefilamenten dringen ertussen tot aan de H-schijf. De **H-schijf** is bleker omdat daar **geen actine** meer ligt, enkel myosine."
+      },
+      {
+       "t": "figuur",
+       "bestand": "H8_017.jpg",
+       "bijschrift": "Schikking van actine en myosine in het sarcomeer",
+       "bron": "Bron: H8 dia 17"
+      },
+      {
+       "t": "p",
+       "tekst": "~(les)~ De moleculaire bouw komt verder in celbiologie/celfysiologie. Een **actinefilament** bestaat uit drie moleculen: **actinemoleculen** (als knikkers in een **dubbele spiraal**), staafvormige **tropomyosine** die errond gedrapeerd ligt, en **troponine** met een globulair uiteinde dat op tropomyosine vastzit. Een **myosinefilament** heeft een **licht fragment** (~light meromyosin~, **LMM**: staafvormig, 2 eiwitketens) en een **zwaar fragment** (~heavy meromyosin~, **HMM**: een kort staafje met **2 globulaire hoofdjes**, als een \"golfstick\")."
+      },
+      {
+       "t": "p",
+       "tekst": "**Contractie** verloopt volgens de **sliding-filament-hypothese van Huxley**: de actinefilamenten **schuiven tussen de myosinefilamenten** naar het centrum van het sarcomeer. Daardoor worden de **I-banden en H-banden smaller**, terwijl de **A-banden behouden** blijven; alle sarcomeren worden tegelijk korter. ~(les)~ De myosinehoofdjes binden cyclisch aan actine en laten weer los; **vrij Ca²⁺** maakt de bindingsplaatsen vrij en het loslaten verbruikt **ATP**."
+      },
+      {
+       "t": "figuur",
+       "bestand": "H8_020.jpg",
+       "bijschrift": "Sliding-filament-hypothese",
+       "bron": "Bron: H8 dia 20"
+      }
+     ]
+    },
+    {
+     "id": "hs8-sarcoplasmatisch-reticulum-triaden",
+     "titel": "Sarcoplasmatisch reticulum en triaden",
+     "blokken": [
+      {
+       "t": "p",
+       "tekst": "Het **SR** regelt de **hoeveelheid vrij Ca²⁺** in het sarcoplasma en is daarom sterk ontwikkeld. Ter hoogte van de **I-band** vormt het **parallelle buisjes**, ter hoogte van de **A-band** een **netwerk**. Aan beide zijden van de grens tussen A- en I-band verzamelen de buisjes zich in een afgeplatte **terminale cisterne**, die **ringvormig rond de myofibril** loopt. Tussen twee terminale cisternen dringt een vingervormige instulping van het **sarcolemma** binnen: de **T-tubulus** (transverse tubulus). Twee terminale cisternen + één T-tubulus = een **triade**. Zo bereikt een actiepotentiaal snel **alle delen van de vezel tegelijk** en trekken alle sarcomeren gelijktijdig samen. ~(les)~ Dat is nodig omdat skeletspiervezels zo groot zijn."
+      },
+      {
+       "t": "figuur",
+       "bestand": "H8_022.jpg",
+       "bijschrift": "SR, terminale cisternen en T-tubuli",
+       "bron": "Bron: H8 dia 22"
+      }
+     ]
+    },
+    {
+     "id": "hs8-types-skeletspiervezels",
+     "titel": "Types skeletspiervezels",
+     "blokken": [
+      {
+       "t": "p",
+       "tekst": "Er zijn **rode (type I)**, **witte (type II)** en **intermediaire** vezels (~(les)~ met kenmerken van beide). Rode vezels zijn **kleiner**, hebben minder myofibrillen, minder SR en T-systeem, maar **meer mitochondriën** en **meer myoglobine en cytochroom** (daarom rood). Ze halen energie uit **oxidatieve fosforylering** en geven **trage, tonische** contracties die lang aanhouden. Witte vezels zijn **groter**, met meer myofibrillen, SR en T-systeem, minder mitochondriën en myoglobine; ze werken met **anaerobe glycolyse** en geven **vlugge, fasische** en **krachtigere** contracties. ~(les)~ Elke spier is een mix: houdingsspieren van de rug hebben veel rode vezels, en ook genetisch verschilt de mix (sprinters)."
+      }
+     ]
+    },
+    {
+     "id": "hs8-embryogenese-regeneratie-groei",
+     "titel": "Embryogenese, regeneratie en groei",
+     "blokken": [
+      {
+       "t": "p",
+       "tekst": "Skeletspiervezels zijn van **mesodermale** origine. **Mesenchymcellen** worden **myoblasten**, die **samensmelten** en op een rij gaan liggen. Ze maken myofibrillen aan en vormen een **myotube** (= **sarcoblast**) met nog **centrale** kernen; daarna migreren de kernen naar **subsarcolemmaal**. Een cel ontstaan uit samengesmolten cellen heet een **syncytium**: ~(les)~ dat verklaart waarom de vezel zo groot is en zoveel kernen heeft."
+      },
+      {
+       "t": "figuur",
+       "bestand": "H8_024.jpg",
+       "bijschrift": "Embryogenese: myoblasten → myotube → syncytium",
+       "bron": "Bron: H8 dia 24"
+      },
+      {
+       "t": "p",
+       "tekst": "**Regeneratie** gebeurt vanuit **satellietcellen** (= **persisterende myoblasten**): kleine cellen die nauw tegen de spiervezel liggen, **binnen de basale membraan**. Bij schade maken ze nieuwe myofibrillen. ~(les)~ Hun aantal daalt met de leeftijd; lukt herstel niet, dan komt er bindweefsel (litteken)."
+      },
+      {
+       "t": "figuur",
+       "bestand": "H8_025.jpg",
+       "bijschrift": "Regeneratie via satellietcellen",
+       "bron": "Bron: H8 dia 25"
+      },
+      {
+       "t": "p",
+       "tekst": "**Groei**: bij **hypertrofie** wordt elke cel groter (meer water, bouwstoffen, sarcoplasma en contractiele eiwitten), **zonder meer cellen** (~(les)~ zo groeit de spiermassa van een bodybuilder). Bij **hyperplasie** neemt het **aantal** cellen toe; ~(les)~ dat gebeurt vooral vóór de geboorte en enkele maanden erna. Het omgekeerde van hypertrofie is **hypotrofie** (krimpen door inactiviteit)."
+      }
+     ]
+    },
+    {
+     "id": "hs8-bezenuwing-skeletspier",
+     "titel": "Bezenuwing van skeletspier",
+     "blokken": [
+      {
+       "t": "p",
+       "tekst": "Skeletspier wordt bezenuwd door het **somatisch zenuwstelsel**: **elke spiervezel** krijgt een **motorische zenuwvezel**. Bij de meeste spieren vertakt één axon naar **meerdere vezels**; ~(les)~ bij de **oogspieren** niet, daar heeft elke vezel haar eigen motorneuron voor heel fijne bewegingen. Een **motorische eenheid** = **één motorneuron + alle vezels die het bezenuwt**. Alle vezels in één eenheid zijn **van hetzelfde type**, en bij activatie trekken ze **allemaal samen**. De **kracht** hangt af van het **aantal, de omvang en de samenstelling** van de motorische eenheden die geprikkeld worden."
+      },
+      {
+       "t": "figuur",
+       "bestand": "H8_027.jpg",
+       "bijschrift": "Motorische eenheden",
+       "bron": "Bron: H8 dia 27"
+      },
+      {
+       "t": "p",
+       "tekst": "In de spier zitten **spanningsreceptoren**. **Spierspoelen** (gemiddeld **50–60 per skeletspier**) zijn spoelvormige lengte- en spanningsreceptoren met een **bindweefselkapsel** rond **2–10 gewijzigde, intrafusale spiervezels**, die parallel lopen met de gewone, **extrafusale** vezels. De intrafusale vezels zijn lange **kernzakvezels** (kernen op een hoopje) en kortere **kernkettingvezels** (kernen op een rij). Verder bevatten ze bindweefsel, bloedvaten en zenuwvezels; de **polaire zones** bevatten zenuwvezels die de gevoeligheid regelen. ~(les)~ Wordt de spier passief gerekt, dan sturen ze via het ruggenmerg een signaal om samen te trekken (en omgekeerd); zo blijft lengte en spanning stabiel. **Peesspoelen** liggen dicht bij de **spier-pees-junctie**, zijn **minder gevoelig** en **verhinderen dat de spier losscheurt** van de pees."
+      },
+      {
+       "t": "figuur",
+       "bestand": "H8_028.jpg",
+       "bijschrift": "Spierspoel",
+       "bron": "Bron: H8 dia 28"
+      },
+      {
+       "t": "figuur",
+       "bestand": "H8_029.jpg",
+       "bijschrift": "Spierspoelen op preparaat (H&E)",
+       "bron": "Bron: H8 dia 29"
+      }
+     ]
+    },
+    {
+     "id": "hs8-hartspierweefsel",
+     "titel": "Hartspierweefsel",
+     "blokken": [
+      {
+       "t": "p",
+       "tekst": "Hartspiervezels (**cardiomyocyten**) vormen in de hartwand een **3D-netwerk van vertakkende vezels**. Ze zijn **cilindrisch** (10–20 µm), **relatief kort** (100–150 µm) en **vertakt**, met **1 of 2 centraal gelegen kernen**. Ze hebben overlangse myofibrillen en dus **dwarsstreping**, plus **dense zwarte strepen**: de **intercalaire schijven**, waar twee vezels contact maken. Ze zijn omgeven door een **basale membraan**, behalve ter hoogte van de intercalaire schijven. De bezenuwing is **autonoom**, en er zijn **geen satellietcellen**, dus **geen regeneratie**."
+      },
+      {
+       "t": "figuur",
+       "bestand": "H8_032.jpg",
+       "bijschrift": "Skeletspier versus hartspier",
+       "bron": "Bron: H8 dia 32"
+      },
+      {
+       "t": "figuur",
+       "bestand": "H8_033.jpg",
+       "bijschrift": "Intercalaire schijven",
+       "bron": "Bron: H8 dia 33"
+      },
+      {
+       "t": "callout",
+       "soort": "letop",
+       "tekst": "~(les)~ op een **dwarse doorsnede** onderscheid je hartspier van skeletspier vooral aan de **positie van de kern**: **centraal** bij hartspier, **perifeer** bij skeletspier (naast het feit dat hartspiercellen kleiner zijn)."
+      },
+      {
+       "t": "p",
+       "tekst": "**Ultrastructuur**: de myofibrillen liggen zoals bij skeletspier. Er zijn **T-tubuli**, zelfs **breder** dan bij skeletspier, maar **geen terminale cisternen en dus geen triaden**. De intercalaire schijven hebben een **trapvormig** verloop. Op de **transversale** delen (dwars op de lengteas) liggen **desmosomen en zonulae adhaerentes** (aanhechting); op de **laterale** delen **nexus/gap junctions**, die de prikkel **vlug en onverzwakt** doorgeven: een **functioneel syncytium**."
+      },
+      {
+       "t": "figuur",
+       "bestand": "H8_036.jpg",
+       "bijschrift": "Intercalaire schijf: zonula adhaerens (A), desmosoom (B), nexus (C)",
+       "bron": "Bron: H8 dia 36"
+      },
+      {
+       "t": "p",
+       "tekst": "**Bezenuwing**: het hart trekt **autogeen** samen. Prikkels ontstaan in de **pacemakers**: **2 knopen** van gewijzigde hartspiercellen (~(les)~ sinusknoop en AV-knoop), samen het **impulsvormend stelsel**. Ze worden verspreid via het **impulsgeleidend stelsel** (via gap junctions): de **bundel van His**, opgebouwd uit **Purkinjevezels** (ook gewijzigde hartspiercellen). Zo is de contractie **ritmisch en gecoördineerd**; het **autonome zenuwstelsel** wijzigt enkel het **ritme** (~(les)~ sneller bij stress). Details volgen in de tweede bachelor."
+      },
+      {
+       "t": "figuur",
+       "bestand": "H8_037.jpg",
+       "bijschrift": "Impulsvormend en impulsgeleidend stelsel",
+       "bron": "Bron: H8 dia 37"
+      },
+      {
+       "t": "p",
+       "tekst": "**Embryogenese, groei en regeneratie**: mesodermaal, van mesenchymcel via **ovale myoblasten** tot **vertakte, anastomoserende vezels**. Postnatale groei gebeurt doordat de vezels **groter** worden. Bij **adaptatie** treedt **hypertrofie** op: verdikking van de hartspier, het **sporthart** (vooral bij duursporten; meestal omkeerbaar als de training stopt). **Regeneratie** is **nihil**: na een infarct ontstaat een **litteken**, eventueel met **compenserende hypertrofie** van de overgebleven vezels. ~(les)~ Daarom volgen patiënten na een infarct een revalidatieprogramma."
+      }
+     ]
+    },
+    {
+     "id": "hs8-glad-spierweefsel",
+     "titel": "Glad spierweefsel",
+     "blokken": [
+      {
+       "t": "p",
+       "tekst": "Gladde spiercellen zijn **langwerpig** (20–200 µm) en **spoelvormig**, met **1 centrale, spoelvormige kern** en een **homogeen cytoplasma zonder streping**. Ze zijn omgeven door een **basale membraan** en **verbonden door nexus**. Ze liggen **in de wand van organen**: maag-darmstelsel, luchtwegen, urogenitale tractus, bloed- en lymfevaten. Er is ook **actine-myosine-interactie**, maar **niet in myofibrillen** geordend, en er zijn **desmine**-intermediaire filamenten. De contractie verloopt **langzamer** maar houdt **langer** aan. De bezenuwing is **autonoom**. ~(les)~ Overlangs aangesneden hebben ze vaak een golvend verloop."
+      },
+      {
+       "t": "figuur",
+       "bestand": "H8_041.jpg",
+       "bijschrift": "Skeletspier versus gladde spier",
+       "bron": "Bron: H8 dia 41"
+      },
+      {
+       "t": "figuur",
+       "bestand": "H8_044.jpg",
+       "bijschrift": "Glad spierweefsel in de wand van een bloedvat",
+       "bron": "Bron: H8 dia 44"
+      },
+      {
+       "t": "p",
+       "tekst": "**Ultrastructuur**: actine en myosine liggen overlangs en parallel, maar **niet in myofibrillen**; contractie gebeurt ook door verschuiven van actine ten opzichte van myosine, met een rol voor **vrij Ca²⁺**. Een **netwerk van intermediaire filamenten**, vooral **desmine**, geeft structuur. Het **SR is weinig ontwikkeld**: **geen T-tubuli, geen triaden**. In de plaats zijn er **caveolae intracellulares**, instulpingen van het sarcolemma (~(les)~ het homoloog van de T-tubuli). Rond de cel ligt een basale membraan, behalve ter hoogte van de nexus."
+      },
+      {
+       "t": "figuur",
+       "bestand": "H8_045.jpg",
+       "bijschrift": "Ultrastructuur van de gladde spiercel",
+       "bron": "Bron: H8 dia 45"
+      },
+      {
+       "t": "figuur",
+       "bestand": "H8_046.jpg",
+       "bijschrift": "Caveolae (TEM)",
+       "bron": "Bron: H8 dia 46"
+      },
+      {
+       "t": "p",
+       "tekst": "**Embryogenese, groei en regeneratie**: mesodermaal (mesenchymcel → ovale myoblasten → gladde spiercellen verbonden door nexus). Groei gebeurt door **groter worden van vezels, mitosen én differentiatie van mesenchymcellen**. Adaptatie kan door **hypertrofie, hyperplasie en apoptose** (~(les)~ de uterus groeit tijdens de zwangerschap door hypertrofie én hyperplasie). **Regeneratie** is variabel, maar **groter dan bij skeletspier**."
+      },
+      {
+       "t": "p",
+       "tekst": "**Bezenuwing**: slechts **een deel** van de vezels krijgt **autonome motorische zenuwvezels**; de rest krijgt de prikkel via de **nexus** of door **diffusie van transmitterstof**. Sommige trekken **spontaan ritmisch** samen (**lozingsgangen van de testes**) of onder invloed van **hormonen** (**uterus**, **oxytocine**)."
+      },
+      {
+       "t": "p",
+       "tekst": "~(les)~ Poll 2 (dia 49): **hartspier** (vertakte vezels, centrale kernen, dwarsstreping en intercalaire schijven)."
+      },
+      {
+       "t": "figuur",
+       "bestand": "H8_049.jpg",
+       "bijschrift": "Poll 2",
+       "bron": "Bron: H8 dia 49"
+      },
+      {
+       "t": "figuur",
+       "bestand": "WZ_007.jpg",
+       "bijschrift": "Werkzitting: skeletspier en glad spierweefsel in de slokdarm",
+       "bron": "Bron: werkzitting, geannoteerd preparaat 5 (slokdarm)"
+      },
+      {
+       "t": "p",
+       "tekst": "~(werkzitting)~ In preparaat 5 liggen **skeletspiervezels en gladde spiervezels** naast elkaar, telkens in **overlangse en dwarse** doorsnede. Skeletspier herken je aan de grote vezels met perifere kernen en streping, glad spierweefsel aan de kleine spoelvormige cellen met één centrale kern. Ook in preparaat 1, 6, 8 en 10 zie je glad spierweefsel; in preparaat 11 skeletspier."
+      },
+      {
+       "t": "tabel",
+       "rijen": [
+        [
+         "",
+         "Skeletspier",
+         "Hartspier",
+         "Gladde spier"
+        ],
+        [
+         "Vorm",
+         "Cilindrisch, zeer lang (3 cm)",
+         "Cilindrisch, kort (100–150 µm), vertakt",
+         "Spoelvormig (20–200 µm)"
+        ],
+        [
+         "Kernen",
+         "Veel (> 500), perifeer",
+         "1–2, centraal",
+         "1, centraal"
+        ],
+        [
+         "Streping",
+         "Ja",
+         "Ja + intercalaire schijven",
+         "Nee"
+        ],
+        [
+         "T-tubuli / triaden",
+         "Ja / ja",
+         "Ja (breed) / nee",
+         "Nee (caveolae) / nee"
+        ],
+        [
+         "Bezenuwing",
+         "Somatisch",
+         "Autonoom (autogeen)",
+         "Autonoom (deels), nexus, hormonen"
+        ],
+        [
+         "Regeneratie",
+         "Beperkt (satellietcellen)",
+         "Nihil (litteken)",
+         "Variabel, het best"
+        ]
+       ]
+      },
+      {
+       "t": "p",
+       "tekst": "~(aanvulling)~ Deze overzichtstabel staat niet zo op de dia's; ze vat het hoofdstuk samen."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "HS9",
+   "titel": "Zenuwweefsel",
+   "secties": [
+    {
+     "id": "hs9-inleiding",
+     "titel": "Inleiding",
+     "blokken": [
+      {
+       "t": "p",
+       "tekst": "Dit hoofdstuk is gebaseerd op de dia's van H9 (dia 1–54) en les 7, de laatste les. ~!! Let op:~ ~(les)~ de cursustekst bevat bij dit hoofdstuk **veel meer** dan de dia's, maar **enkel wat in de les en op de dia's staat is examenstof**. Het hoofdstuk werd voor het nieuwe curriculum ingekort tot wat je nodig hebt voor neurowetenschappen in de tweede bachelor. Leerdoelen: de bouw van neuronen en neuroglia, het verschil tussen witte en grijze stof, de bloed-hersenbarrière, en de samenstelling van perifere zenuwen en ganglia."
+      },
+      {
+       "t": "p",
+       "tekst": "Het zenuwstelsel zorgt voor **snelle en specifieke communicatie** tussen groepen cellen op **grote afstand**. Microscopisch bestaat het uit **neuronen** (zenuwcellen) en **gliacellen**. **Anatomisch** onderscheiden we het **centraal zenuwstelsel** (hersenen en ruggenmerg, met grijze en witte stof) en het **perifeer zenuwstelsel** (zenuwen en ganglia). **Fysiologisch** is er het **somatisch** (willekeurig) en het **autonoom** (visceraal, vegetatief) zenuwstelsel, met een **orthosympathisch** (~(les)~ stress) en **parasympathisch** (~(les)~ rust) deel."
+      },
+      {
+       "t": "p",
+       "tekst": "Zenuwweefsel is een **complex communicatiesysteem** met **sterke differentiatie**: neuronen **nemen prikkels op**, **vormen ze om tot zenuwimpulsen** en **dragen die over** naar andere neuronen of **effectorcellen** (spiercellen, kliercellen) ter hoogte van de **synaps**. Door die specialisatie hebben neuronen **geen delingscapaciteit**. Er bestaan wel **adulte neuronale stamcellen**, maar ~(les)~ hun rol wordt nog onderzocht."
+      }
+     ]
+    },
+    {
+     "id": "hs9-neuronen",
+     "titel": "Neuronen",
+     "blokken": [
+      {
+       "t": "p",
+       "tekst": "Er zijn zo'n **100 miljard** neuronen, de **structurele en functionele eenheid** van zenuwweefsel. Een neuron bestaat uit een **cellichaam** (**perikaryon**) met **kern** en cytoplasma (**axoplasma**), en **neurieten**: de **dendrieten** (afferent) en het **axon** (efferent). Cellichamen liggen in de **grijze stof**, in **ganglia** (perifeer zenuwstelsel) en in **nuclei** (centraal zenuwstelsel)."
+      },
+      {
+       "t": "p",
+       "tekst": "De **kern** is **groot, rond en vesiculair** (blaasvormig), **centraal**, met een duidelijke **nucleolus**. ~(les)~ Daardoor herken je neuronen gemakkelijk op een preparaat. Het cytoplasma bevat naast de klassieke organellen twee karakteristieke structuren. **Neurofibrillen** (microtubuli + neurofilamenten) vormen het cytoskelet en zijn **argyrofiel** (zilverkleuring). **Nisslse korrels** (lichaampjes van Nissl) zijn ophopingen van **RER en ribosomen** en zijn **basofiel**. De plaats waar het axon vertrekt heet de **axonheuvel**."
+      },
+      {
+       "t": "figuur",
+       "bestand": "H9_006.jpg",
+       "bijschrift": "Cellichaam: neurofibrillen, Nisslse korrels en axonheuvel",
+       "bron": "Bron: H9 dia 6"
+      },
+      {
+       "t": "figuur",
+       "bestand": "H9_007.jpg",
+       "bijschrift": "Axonheuvel (EM en H&E)",
+       "bron": "Bron: H9 dia 7"
+      },
+      {
+       "t": "figuur",
+       "bestand": "H9_008.jpg",
+       "bijschrift": "Neuronen in het ruggenmerg met Nisslse korrels",
+       "bron": "Bron: H9 dia 8"
+      },
+      {
+       "t": "p",
+       "tekst": "~(les)~ Op H&E kleuren de Nissl-lichaampjes met hematoxyline als blauwe korrels."
+      },
+      {
+       "t": "p",
+       "tekst": "**Dendrieten en axon** verschillen zo:"
+      },
+      {
+       "t": "tabel",
+       "rijen": [
+        [
+         "",
+         "Dendrieten",
+         "Axon"
+        ],
+        [
+         "Functie",
+         "Afferent (naar het cellichaam)",
+         "Efferent (weg van het cellichaam)"
+        ],
+        [
+         "Aantal",
+         "Meestal > 1",
+         "1"
+        ],
+        [
+         "Lengte",
+         "Vrij kort",
+         "Lang (tot > 1 m)"
+        ],
+        [
+         "Ontstaat uit",
+         "Cellichaam",
+         "Axonheuvel"
+        ],
+        [
+         "Collateralen (vertakkingen)",
+         "Ja",
+         "Ja"
+        ],
+        [
+         "Nisslse korrels",
+         "Ja",
+         "Nee"
+        ],
+        [
+         "Neurofibrillen",
+         "Ja",
+         "Ja"
+        ]
+       ]
+      },
+      {
+       "t": "p",
+       "tekst": "Neuronen worden ingedeeld **naar vorm**: **bipolair** (1 dendriet, 1 axon), **multipolair** (veel dendrieten, 1 axon; ~(les)~ het meest frequent, vooral in het centraal zenuwstelsel) en **pseudo-unipolair** (~(les)~ oorspronkelijk bipolair, maar dendriet en axon zijn naar elkaar gemigreerd tot een T-vorm; typisch in de **perifere ganglia**). En **naar functie**: **efferente** neuronen (centraal → periferie, prototype het **motorneuron**), **afferente** neuronen (periferie → centraal, prototype het **sensorisch neuron**) en **integratieve** neuronen ertussen (~(les)~ **piramidale cellen** in de hersenschors, **interneuronen** in het ruggenmerg, **Purkinjecellen** in het cerebellum)."
+      },
+      {
+       "t": "figuur",
+       "bestand": "H9_010.jpg",
+       "bijschrift": "Indeling naar vorm",
+       "bron": "Bron: H9 dia 10"
+      },
+      {
+       "t": "figuur",
+       "bestand": "H9_011.jpg",
+       "bijschrift": "Indeling naar functie",
+       "bron": "Bron: H9 dia 11"
+      },
+      {
+       "t": "p",
+       "tekst": "Een **synaps** is de plaats waar zenuwimpulsen worden **overgedragen** naar neuronen of effectorcellen: een **presynaptisch deel**, de **synaptische spleet** (met **neurotransmitter**) en een **postsynaptisch deel**. ~(les)~ Dit is celfysiologie."
+      }
+     ]
+    },
+    {
+     "id": "hs9-neuroglia-overzicht",
+     "titel": "Neuroglia: overzicht",
+     "blokken": [
+      {
+       "t": "p",
+       "tekst": "~Glia~ is Grieks voor **lijm**. In het centraal zenuwstelsel is er **geen bindweefsel** (behalve rond bloedvaten); gliacellen geven **mechanische en metabole ondersteuning**. ~(les)~ Neuronen zijn \"verwende cellen\" die een heel bataljon gliacellen nodig hebben."
+      },
+      {
+       "t": "figuur",
+       "bestand": "H9_014.jpg",
+       "bijschrift": "Overzicht van de gliacellen: waar, functie en oorsprong",
+       "bron": "Bron: H9 dia 14"
+      },
+      {
+       "t": "ul",
+       "items": [
+        "**Microglia**: CZS, protectief, **mesoderm**.",
+        "**Macroglia** (allemaal **neurectoderm**): **Schwanncellen** (PZS, isolatie, neurale kam), **kapsel/satellietcellen** (PZS, steun, neurale kam), **astrocyten** (CZS, steun en herstel, neurale buis), **oligodendrocyten** (CZS, isolatie, neurale buis), **ependymcellen** (CZS, bekleding van holten, neurale buis) en **choroïdplexuscellen** (CZS, aanmaak vloeistof, neurale buis)."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "hs9-microglia",
+     "titel": "Microglia",
+     "blokken": [
+      {
+       "t": "p",
+       "tekst": "**Microgliacellen** zijn de **kleinste** gliacellen, enkel in het **CZS**. Het zijn **macrofagen** (veel **lysosomen**, korte uitlopers); ~(les)~ daarom zijn ze van **mesodermale** oorsprong, zoals alle bloedcellen, en vormen ze het \"immuunsysteem\" van het CZS. Ze kunnen **fagocyteren** (afgestorven neuronen tijdens de **embryonale ontwikkeling**, waar veel meer neuronen worden aangelegd dan er overblijven, en **vreemd materiaal**), **groeifactoren en ontstekingsmediatoren secreteren** en **bewegen**. Op H&E herken je ze niet met zekerheid; met **immunohistochemie voor CD68** (macrofaagmerker) wel. ~(les)~ De prof gaat op het examen **nooit** vragen om een microgliacel op een gewone kleuring te benoemen."
+      },
+      {
+       "t": "figuur",
+       "bestand": "H9_015.jpg",
+       "bijschrift": "Microglia (CD68)",
+       "bron": "Bron: H9 dia 15"
+      }
+     ]
+    },
+    {
+     "id": "hs9-macroglia-perifeer-zenuwstelsel",
+     "titel": "Macroglia van het perifeer zenuwstelsel",
+     "blokken": [
+      {
+       "t": "p",
+       "tekst": "**Schwanncellen** vormen in het **PZS** een **huls rond neurieten** (meestal axonen). Neuriet + Schwanncelhuls = **zenuwvezel** (axo-Schwanncomplex). Ze vormen zowel **gemyeliniseerde als niet-gemyeliniseerde** vezels en hebben een **basale membraan**. Functies: **myelineschedes vormen en onderhouden**, **uitwisseling** van stoffen tussen neurieten en omgevend bindweefsel, **structurele steun**, **collageen** maken voor het omgevende bindweefsel, en **regeneratie van neurieten** (~(les)~ het cellichaam regenereert niet, de uitlopers wel)."
+      },
+      {
+       "t": "p",
+       "tekst": "In een **niet-gemyeliniseerde** vezel liggen **meerdere neurieten per Schwanncel**, elk in een plooi van de celmembraan. De smalle extracellulaire ruimte tussen twee plooien heet het **mesaxon**."
+      },
+      {
+       "t": "figuur",
+       "bestand": "H9_018.jpg",
+       "bijschrift": "Niet-gemyeliniseerde zenuwvezel: meerdere neurieten en mesaxonen",
+       "bron": "Bron: H9 dia 18"
+      },
+      {
+       "t": "p",
+       "tekst": "In een **gemyeliniseerde** vezel zorgt **1 Schwanncel voor 1 axon**. Het mesaxon verlengt en draait **spiraalvormig** rond het axon (~(les)~ als een \"zwitserse rol\"). Daarna verdwijnen cytoplasma en extracellulaire ruimte tussen de lagen en sluiten de membranen aan: **compactie**. Op EM zie je een afwisseling van donkere **periodische lijnen** (versmelting van de **dense binnenste** lagen van de plasmamembraan) en minder dense **intraperiodische lijnen** (versmelting van de **buitenste** lagen). ~(les)~ Myeline is dus een dikke laag vet (fosfolipiden)."
+      },
+      {
+       "t": "figuur",
+       "bestand": "H9_019.jpg",
+       "bijschrift": "Ontstaan van de myelineschede: compactie",
+       "bron": "Bron: H9 dia 19"
+      },
+      {
+       "t": "figuur",
+       "bestand": "H9_020.jpg",
+       "bijschrift": "Periodische en intraperiodische lijn (EM)",
+       "bron": "Bron: H9 dia 20"
+      },
+      {
+       "t": "p",
+       "tekst": "Twee bijzonderheden zie je ook lichtmicroscopisch. **Spleten van Schmidt-Lantermann** zijn plaatsen waar **cytoplasma overbleef** na onvolledige compactie; dat cytoplasma loopt als een **helix** rond het axon. **Knopen van Ranvier** zijn insnoeringen waar het cytoplasma en de myelineschede van **één Schwanncel eindigt en de volgende begint** (~(les)~ een axon van een meter heeft veel Schwanncellen nodig). De **basale membraan loopt door**, en er liggen **paranodale cytoplasmazakjes**. ~(les)~ Ze maken sprongsgewijze geleiding mogelijk."
+      },
+      {
+       "t": "figuur",
+       "bestand": "H9_021.jpg",
+       "bijschrift": "Spleten van Schmidt-Lantermann en knopen van Ranvier",
+       "bron": "Bron: H9 dia 21"
+      },
+      {
+       "t": "figuur",
+       "bestand": "H9_022.jpg",
+       "bijschrift": "Gemyeliniseerde versus ongemyeliniseerde zenuwvezel",
+       "bron": "Bron: H9 dia 22"
+      },
+      {
+       "t": "p",
+       "tekst": "**Kapsel- of satellietcellen** vormen in het **PZS** een **eenlagig kapsel rond het cellichaam van elk neuron in de ganglia** en zorgen voor **steun, bescherming en voeding**. Een neuron in een ganglion heet een **ganglioncel**."
+      },
+      {
+       "t": "figuur",
+       "bestand": "H9_023.jpg",
+       "bijschrift": "Spinaal ganglion: ganglioncellen (GC) met kapselcellen (pijlen)",
+       "bron": "Bron: H9 dia 23"
+      }
+     ]
+    },
+    {
+     "id": "hs9-macroglia-centraal-zenuwstelsel",
+     "titel": "Macroglia van het centraal zenuwstelsel",
+     "blokken": [
+      {
+       "t": "p",
+       "tekst": "**Astrocyten** zijn **stervormige** gliacellen van het CZS met **gliafilamenten** (**GFAP**, ~glial fibrillary acidic protein~); ~(les)~ met een GFAP-kleuring identificeer je ze met zekerheid. Ze zijn de \"manusjes-van-alles\". Functies: (1) **ontwikkeling**: **neuronale migratie** (~(les)~ ze leiden neuronen naar de juiste laag) en de **bloed-hersenbarrière**; (2) **activiteit**: **regulatie van de elektrolietenbalans** extracellulair (Na⁺, K⁺; ~(les)~ verstoring kan epilepsie geven), **secretie** van **groeifactoren** en **neuroactieve stoffen**, **metabolisatie van neurotransmitters** (bv. **glutamine synthetase**: GABA + glutamaat → glutamine, waarbij het toxische **ammonium** wordt verbruikt) en **isolatie** van neurieten (~(les)~ tegen \"kortsluiting\"); (3) **herstel**: **reactieve gliosis** met een **gliaal litteken** (~(les)~ het gat van afgestorven neuronen wordt opgevuld door delende astrocyten)."
+      },
+      {
+       "t": "p",
+       "tekst": "Er zijn twee soorten: **protoplasmatische** astrocyten (korte, brede, sterk vertakte uitlopers; **grijze stof**) en **fibreuze** astrocyten (lange, dunne, weinig vertakte uitlopers; **witte stof**). Beide hebben **eindvoetjes** die **bloedvaten en neuronen omhullen**: voor **steun** en voor de **bloed-hersenbarrière**."
+      },
+      {
+       "t": "figuur",
+       "bestand": "H9_026.jpg",
+       "bijschrift": "Protoplasmatische en fibreuze astrocyten (GFAP)",
+       "bron": "Bron: H9 dia 26"
+      },
+      {
+       "t": "p",
+       "tekst": "De **bloed-hersenbarrière** beschermt het CZS tegen **fluctuaties van stoffen in het bloed** (ionen, aminozuren, hormonen). **O₂, CO₂ en kleine vetoplosbare moleculen** passeren vrij (~(les)~ ook cafeïne, ethanol en bepaalde drugs; sommige geneesmiddelen niet, wat in farmacologie terugkomt). Ze bestaat uit drie elementen: **tight junctions** (zonulae occludentes) tussen de **endotheelcellen**, een **dikke basale membraan** en de **eindvoetjes van astrocyten**. ~(les)~ Nodige stoffen gaan erdoor via specifieke transporters."
+      },
+      {
+       "t": "figuur",
+       "bestand": "H9_027.jpg",
+       "bijschrift": "Bloed-hersenbarrière",
+       "bron": "Bron: H9 dia 27"
+      },
+      {
+       "t": "callout",
+       "soort": "ezelsbruggetje",
+       "tekst": "bloed-hersenbarrière = rits (tight junction) + dikke basale membraan + astrocytenvoetjes."
+      },
+      {
+       "t": "p",
+       "tekst": "**Oligodendrocyten** zijn **stervormig**, **kleiner** en met **minder uitlopers** dan astrocyten. Ze **vormen de myelineschedes in het CZS** (het **homoloog van de Schwanncel**), **voeden** neuronen en **isoleren**. Verschillen met de Schwanncel: **1 oligodendrocyt myeliniseert meerdere axonen**, het **cellichaam ligt niet tegen de myelineschede**, er is **geen basale membraan** en **geen spleten van Schmidt-Lantermann**, wel **knopen van Ranvier**. ~(les)~ Op H&E lijken ze \"spiegeleitjes\" (helder cytoplasma met centrale kern), maar zonder immunohistochemie ben je nooit zeker."
+      },
+      {
+       "t": "figuur",
+       "bestand": "H9_028.jpg",
+       "bijschrift": "Oligodendrocyt (pijl) en astrocyt (pijlpunt)",
+       "bron": "Bron: H9 dia 28"
+      },
+      {
+       "t": "callout",
+       "soort": "ezelsbruggetje",
+       "tekst": "Schwann = Single (1 axon, PZS); oligo = \"weinig\", maar myeliniseert er veel tegelijk (CZS)."
+      },
+      {
+       "t": "p",
+       "tekst": "**Choroïdplexuscellen** (CZS) vormen de **plexus choroideus** in de **ventrikels** (laterale, derde en vierde ventrikel). Ze zijn **kuboïdaal**, met **talrijke microvilli** en enkele trilharen, **zonulae occludentes** (barrière) en een **basale membraan**. Functie: **aanmaak van cerebrospinaal vocht**."
+      },
+      {
+       "t": "figuur",
+       "bestand": "H9_029.jpg",
+       "bijschrift": "Choroïdplexuscellen",
+       "bron": "Bron: H9 dia 29"
+      },
+      {
+       "t": "p",
+       "tekst": "**Ependymcellen** (CZS) **bekleden de ventrikels en het centraal kanaal van het ruggenmerg** (**ependymkanaal**). Ze zijn **kuboïdaal tot cilindrisch**, **zonder basale membraan**, met enkele microvilli en vooral **trilharen**. Functie: **circulatie** van cerebrospinaal vocht."
+      },
+      {
+       "t": "figuur",
+       "bestand": "H9_030.jpg",
+       "bijschrift": "Ependymcellen rond het centraal kanaal",
+       "bron": "Bron: H9 dia 30"
+      },
+      {
+       "t": "callout",
+       "soort": "letop",
+       "tekst": "plexuscellen **maken** het cerebrospinaal vocht (microvilli, wél basale membraan), ependymcellen **laten het circuleren** (trilharen, géén basale membraan)."
+      }
+     ]
+    },
+    {
+     "id": "hs9-centraal-zenuwstelsel",
+     "titel": "Centraal zenuwstelsel",
+     "blokken": [
+      {
+       "t": "p",
+       "tekst": "Het CZS omvat de **hersenen** (cerebrum, cerebellum, hersenstam) en het **ruggenmerg**. Grijze en witte stof liggen rond de **hersenventrikels** en het **ependymkanaal**. Het geheel is omgeven door de **meningen**: van buiten naar binnen **dura mater** (stug), **arachnoidea** (spinnenwebvlies) en **pia mater** (dun, op de hersenen). ~(les)~ Meer detail staat in de cursus maar is geen examenstof."
+      },
+      {
+       "t": "p",
+       "tekst": "**Grijze stof** bevat de **cellichamen van neuronen**, **vooral niet-gemyeliniseerde** zenuwvezels, **protoplasmatische** astrocyten, oligodendrocyten en microglia. **Witte stof** bevat **vooral gemyeliniseerde** zenuwvezels, **fibreuze** astrocyten, oligodendrocyten en microglia, maar **geen cellichamen van neuronen**. ~(les)~ Het wit komt van de myeline (vet). In de **hersenen** ligt de grijze stof **buiten** (cortex) en de witte stof **binnen** (medulla); in het **ruggenmerg** is het **omgekeerd**."
+      },
+      {
+       "t": "figuur",
+       "bestand": "H9_033.jpg",
+       "bijschrift": "Grijze versus witte stof",
+       "bron": "Bron: H9 dia 33"
+      },
+      {
+       "t": "p",
+       "tekst": "De **cerebrale cortex** (grijze stof) heeft **10 000–30 000 neuronen/mm³** in **meerdere lagen** (~(les)~ door neuronale migratie; als die misloopt kan epilepsie ontstaan). ~(les)~ De namen van de zes lagen hoef je **niet** te kennen. Specifiek zijn de **piramidale cellen**. De **cerebrale medulla** (witte stof) bevat vooral gemyeliniseerde vezels, fibreuze astrocyten, oligodendrocyten en microglia; ~(les)~ ze ziet er gevacuoliseerd uit omdat de myeline bij de bewerking uitspoelt."
+      },
+      {
+       "t": "figuur",
+       "bestand": "H9_036.jpg",
+       "bijschrift": "Piramidale neuronen in de cerebrale cortex",
+       "bron": "Bron: H9 dia 36"
+      },
+      {
+       "t": "figuur",
+       "bestand": "H9_037.jpg",
+       "bijschrift": "Cerebrale medulla: witte stof",
+       "bron": "Bron: H9 dia 37"
+      },
+      {
+       "t": "p",
+       "tekst": "~(les)~ Poll 1 (dia 38): de aangeduide cel is een **neuron** (groot cellichaam, grote ronde kern), geen astrocyt of oligodendrocyt. ~(les)~ Zo'n duidelijke foto kan op het examen komen."
+      },
+      {
+       "t": "figuur",
+       "bestand": "H9_038.jpg",
+       "bijschrift": "Poll 1",
+       "bron": "Bron: H9 dia 38"
+      },
+      {
+       "t": "p",
+       "tekst": "Het **cerebellum** bestaat uit windingen (**folia**) met een kern van **witte stof** (vooral gemyeliniseerde vezels en gliacellen) en daarbuiten **grijze stof in 3 lagen**: de **moleculaire laag** (weinig cellichamen), de **ganglionaire laag** (één laag grote **Purkinjecellen**, peervormig met een sterk vertakte dendrietboom) en de **granulaire laag** (korrellaag, veel cellichamen)."
+      },
+      {
+       "t": "figuur",
+       "bestand": "H9_040.jpg",
+       "bijschrift": "Cerebellum: drie lagen grijze stof",
+       "bron": "Bron: H9 dia 40"
+      },
+      {
+       "t": "figuur",
+       "bestand": "H9_041.jpg",
+       "bijschrift": "Purkinjecellen",
+       "bron": "Bron: H9 dia 41"
+      },
+      {
+       "t": "figuur",
+       "bestand": "WZ_017.jpg",
+       "bijschrift": "Werkzitting: cerebellum",
+       "bron": "Bron: werkzitting, geannoteerd preparaat 14 (cerebellum, Luxol fast blue/cresylviolet)"
+      },
+      {
+       "t": "p",
+       "tekst": "~(werkzitting)~ In preparaat 14 herken je de **witte stof**, de **granulaire laag**, de **Purkinjecellen** en de **moleculaire laag**."
+      }
+     ]
+    },
+    {
+     "id": "hs9-perifeer-zenuwstelsel",
+     "titel": "Perifeer zenuwstelsel",
+     "blokken": [
+      {
+       "t": "p",
+       "tekst": "Het PZS omvat de **perifere zenuwen** en de **ganglia**. Er zijn **12 paar craniale zenuwen** (n. I–XII, ontspringen aan de onderkant van de hersenen of de hersenstam) en **31 paar spinale zenuwen**. Een spinale zenuw ontstaat uit de **sensibele (afferente) dorsale wortel**, met het **spinaal ganglion**, en de **motorische (efferente) ventrale wortel**."
+      },
+      {
+       "t": "figuur",
+       "bestand": "H9_044.jpg",
+       "bijschrift": "Structuur van een spinale zenuw",
+       "bron": "Bron: H9 dia 44"
+      },
+      {
+       "t": "p",
+       "tekst": "Een **perifere zenuw** bestaat uit **meerdere bundels (fascikels)** van gemyeliniseerde én niet-gemyeliniseerde, sensibele én motorische vezels. Er zijn drie **bindweefselhulzen** (structurele steun, elasticiteit):"
+      },
+      {
+       "t": "ul",
+       "items": [
+        "Het **epineurium** ligt **rond de hele zenuw**: collageen bindweefsel, vetweefsel, kleine bloedvaatjes.",
+        "Het **perineurium** ligt **rond elke bundel**: **1–10 concentrische lagen afgeplatte perineurale cellen**, bedekt met een **basale membraan**, en collagene vezels. De perineurale cellen zijn verbonden door **tight junctions**: de **bloed-zenuwbarrière**, die beschermt tegen schadelijke stoffen uit het bloed.",
+        "Het **endoneurium** is een **dun laagje bindweefsel rond elke zenuwvezel**: collagene vezels en een netwerk van **bloedcapillairen** met **tight junctions** (~(les)~ ook deel van de bloed-zenuwbarrière)."
+       ]
+      },
+      {
+       "t": "callout",
+       "soort": "ezelsbruggetje",
+       "tekst": "dezelfde logica als bij spier: endo-, peri-, epi-neurium = endo-, peri-, epi-mysium."
+      },
+      {
+       "t": "figuur",
+       "bestand": "H9_045.jpg",
+       "bijschrift": "Schematische voorstelling van een perifere zenuw",
+       "bron": "Bron: H9 dia 45"
+      },
+      {
+       "t": "figuur",
+       "bestand": "H9_047.jpg",
+       "bijschrift": "Dwarse doorsnede door een perifere zenuw",
+       "bron": "Bron: H9 dia 47"
+      },
+      {
+       "t": "p",
+       "tekst": "Een **monofasciculaire** zenuw (één bundel) heeft **enkel perineurium en endoneurium**, **geen epineurium**. Op een **overlangse** doorsnede hebben de vezels een **golvend** uitzicht, met de donkere kernen van **Schwanncellen** ertussen; het perineurium zie je het best op een **dwarse** doorsnede. Met **toluïdineblauw** kleurt de myeline: dwars zie je de myelineringen, overlangs de **spleten van Schmidt-Lantermann** en de **knopen van Ranvier**."
+      },
+      {
+       "t": "figuur",
+       "bestand": "H9_048.jpg",
+       "bijschrift": "Monofasciculaire zenuw: perineurium",
+       "bron": "Bron: H9 dia 48"
+      },
+      {
+       "t": "figuur",
+       "bestand": "H9_049.jpg",
+       "bijschrift": "Perifere zenuw: H&E",
+       "bron": "Bron: H9 dia 49"
+      },
+      {
+       "t": "figuur",
+       "bestand": "H9_050.jpg",
+       "bijschrift": "Perifere zenuw: toluïdineblauw (myeline)",
+       "bron": "Bron: H9 dia 50"
+      },
+      {
+       "t": "figuur",
+       "bestand": "WZ_011.jpg",
+       "bijschrift": "Werkzitting: perifere zenuw",
+       "bron": "Bron: werkzitting, geannoteerd preparaat 9"
+      },
+      {
+       "t": "p",
+       "tekst": "~(werkzitting)~ In preparaat 9 zie je een perifere zenuw **overlangs en dwars**, met **Schwanncelkernen**, **endoneurium** en een **adipocyt** ernaast; het korrelige materiaal tussen de vezels is **myeline**. Ook in preparaat 1, 2 en 11 zie je zenuwen."
+      },
+      {
+       "t": "p",
+       "tekst": "Een **ganglion** bevat **cellichamen van neuronen** (**ganglioncellen**), **steuncellen** (**satellietcellen** = kapselcellen, en Schwanncellen) en een **bindweefselkapsel**."
+      },
+      {
+       "t": "figuur",
+       "bestand": "H9_052.jpg",
+       "bijschrift": "Spinaal ganglion: ganglioncel en satellietcellen",
+       "bron": "Bron: H9 dia 52"
+      },
+      {
+       "t": "p",
+       "tekst": "~(werkzitting)~ In preparaat 13 (accessoire speekselklier) vond je een **ganglion** met **neuronen en satellietcellen**."
+      },
+      {
+       "t": "p",
+       "tekst": "**Receptoren** zijn zenuwuiteinden die prikkels uit de periferie waarnemen. **Niet-omkapselde** sensibele zenuwuiteinden zijn het **knotsvormige begin van een dendriet**: de **meest voorkomende**, overal maar vooral in de **huid**, voor **pijn en temperatuur**. **Omkapselde** sensibele zenuwuiteinden zijn de lichaampjes van **Meissner** (tast), **Krause** (mechanoreceptor, tast- en drukzin), **Ruffini** (mechanoreceptor, uitrekking) en **Vater-Pacini** (druk). ~(les)~ Ook spier- en peesspoelen zijn omkapselde receptoren. Die moet je niet in detail kennen; wel weten dat ze bestaan en ze herkennen als receptor."
+      },
+      {
+       "t": "figuur",
+       "bestand": "H9_054.jpg",
+       "bijschrift": "Receptoren",
+       "bron": "Bron: H9 dia 54"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "grotelijn": {
+  "id": "grote-lijn",
+  "titel": "De grote lijn",
+  "secties": [
+   {
+    "id": "grote-lijn-grote-lijn",
+    "titel": "De grote lijn",
+    "blokken": [
+     {
+      "t": "p",
+      "tekst": "Het hele vak draait om één idee: **de vorm volgt de functie**, en elk weefsel is een andere mix van **cellen** en **extracellulaire matrix**. Wie die mix kent, kan elk preparaat lezen."
+     },
+     {
+      "t": "p",
+      "tekst": "**H1** gaf het gereedschap: van weefsel naar coupe (fixatie, inbedding, snijden, kleuring) en de microscopen. H&E kleurt **basofiele** structuren (kern, RER) blauw-paars en **acidofiele** (cytoplasma, collageen) roze; speciale kleuringen (PAS, zilver, orceïne, Masson) en immunohistochemie tonen wat H&E mist. **H3** legde uit hoe cellen samenhangen: integrinen naar de matrix, de **basale membraan** tussen epitheel en bindweefsel, en vier **celjuncties** (rits, velcro, drukknop, tunneltje)."
+     },
+     {
+      "t": "p",
+      "tekst": "Daarna kwamen de vier **algemene weefsels**, die je telkens herkent aan dezelfde vragen: hoeveel cellen, hoeveel matrix, welke vorm van kern, waar ligt de kern?"
+     },
+     {
+      "t": "ul",
+      "items": [
+       "**Epitheel (H4–H5)**: aaneengesloten cellen, weinig matrix, avasculair, op een basale membraan. Je benoemt het op **aantal lagen + vorm van de bovenste laag + extraatjes**. Klieren zijn epitheel dat in het bindweefsel is gegroeid: exocrien mét afvoergang, endocrien zonder.",
+       "**Bindweefsel (H6–H7)**: veel matrix, weinig cellen, allemaal uit het **mesenchym**. Wat het weefsel maakt, zegt de cel: **fibro**blast (gewoon bindweefsel), **lipo**blast (vet), **chondro**blast (kraakbeen), **osteo**blast (bot). De verhouding vezels/grondsubstantie bepaalt losmazig of dens; kraakbeen heeft geen bloedvaten (diffusie, traag herstel), bot wordt verkalkt en continu geremodelleerd.",
+       "**Spierweefsel (H8)**: contractiele cellen. Kijk naar **streping en kern**: gestreept met veel perifere kernen = skeletspier; gestreept met 1–2 centrale kernen en intercalaire schijven = hartspier; ongestreept, spoelvormig, 1 centrale kern = gladde spier.",
+       "**Zenuwweefsel (H9)**: neuronen met een grote vesiculaire kern en Nissl-korrels, omringd door gliacellen in plaats van bindweefsel. Myeline komt van Schwanncellen (PZS) of oligodendrocyten (CZS)."
+      ]
+     },
+     {
+      "t": "p",
+      "tekst": "Een paar patronen komen steeds terug en verbinden de hoofdstukken:"
+     },
+     {
+      "t": "ul",
+      "items": [
+       "**Endo-, peri-, epi-**: endomysium/perimysium/epimysium bij spier en endoneurium/perineurium/epineurium bij zenuw volgen dezelfde logica.",
+       "**Perichondrium en periost** zijn de \"vliezen\" van waaruit kraakbeen en bot groeien en herstellen (appositioneel / periostaal).",
+       "**Regeneratie** daalt met de specialisatie: epitheel en gladde spier herstellen goed, skeletspier een beetje (satellietcellen), kraakbeen moeizaam, hartspier en neuronen niet (litteken).",
+       "**Barrières** bestaan telkens uit **tight junctions + basale membraan**: de bloed-hersenbarrière (+ astrocytenvoetjes), de bloed-zenuwbarrière (perineurium) en de plexus choroideus.",
+       "**Ziektebeelden** illustreren de bouw: Goodpasture (collageen IV), pemphigus (desmogleïne), scheurbuik (vitamine C → collageen), Marfan (fibrilline-1), Barrett (metaplasie), rachitis (vitamine D)."
+      ]
+     },
+     {
+      "t": "p",
+      "tekst": "~(les)~ Op het examen komen vooral **foto's om te herkennen** (type epitheel, klier, bindweefsel, kraakbeen, botcel, spiertype, neuron) en de structuren die in de polls en de werkzitting aan bod kwamen."
+     }
+    ]
+   }
+  ]
+ },
+ "oefenvragen": {
+  "id": "oefenvragen-met-uitgewerkte-antwoorden",
+  "titel": "Oefenvragen met uitgewerkte antwoorden",
+  "secties": [
+   {
+    "id": "oefenvragen-met-uitgewerkte-antwoorden-oefenvragen-met-uitgewerkte-antwoorden",
+    "titel": "Oefenvragen met uitgewerkte antwoorden",
+    "blokken": [
+     {
+      "t": "p",
+      "tekst": "Deze vragen zijn gebaseerd op de polls uit de les, de werkzittingsopdrachten en de leerdoelen. Probeer eerst zelf te antwoorden."
+     },
+     {
+      "t": "p",
+      "tekst": "**1. Waarom kleurt de kern op H&E blauw-paars en het cytoplasma roze?** (H1)"
+     },
+     {
+      "t": "p",
+      "tekst": "Hematoxyline is een basische kleurstof en bindt aan **zure (basofiele)** structuren, zoals het DNA in de kern en het RNA in het RER; die worden blauw-paars. Eosine is zuur en bindt aan **basische (acidofiele/eosinofiele)** structuren, zoals de eiwitten in het cytoplasma en collageen; die worden roze."
+     },
+     {
+      "t": "p",
+      "tekst": "**2. Op een schema van ECM, membraan en cytoskelet zijn transmembranaire eiwitten aangeduid die fibronectine binden. Wat zijn ze, en waarmee verbinden ze intracellulair?** (H3, poll)"
+     },
+     {
+      "t": "p",
+      "tekst": "Het zijn **integrinen**. Extracellulair binden ze glycoproteïnen zoals fibronectine; intracellulair hechten ze via koppelproteïnen aan **actinefilamenten** of **intermediaire filamenten**."
+     },
+     {
+      "t": "p",
+      "tekst": "**3. Tussen epitheelcellen van de huid zie je lichtmicroscopisch fijne lijntjes. Welke junctie is dat, en welke ziekte toont hun belang?** (H3, poll)"
+     },
+     {
+      "t": "p",
+      "tekst": "Het zijn **desmosomen** (maculae adhaerentes): grote, stevige vlekvormige juncties met desmogleïne en desmocolline, verankerd op intermediaire filamenten. Bij **pemphigus vulgaris** maakt het lichaam antistoffen tegen desmogleïne, waardoor de cellen loskomen en er blaren ontstaan."
+     },
+     {
+      "t": "p",
+      "tekst": "**4. Benoem: één laag hoge cellen met ovale, basale kernen, met een borstelzoom en hier en daar een heldere bekervormige cel.** (H4)"
+     },
+     {
+      "t": "p",
+      "tekst": "**Eenlagig cilindrisch epitheel met microvilli en slijmbekercellen**: het epitheel van de **dunne darm** (werkzitting preparaat 8, jejunum)."
+     },
+     {
+      "t": "p",
+      "tekst": "**5. Wat is het verschil tussen meerlagig en pseudomeerlagig epitheel? Waar vind je het tweede?** (H4)"
+     },
+     {
+      "t": "p",
+      "tekst": "Bij **pseudomeerlagig** epitheel raken **alle cellen de basale membraan**; de kernen liggen enkel op verschillende hoogtes, zodat het meerlagig lijkt. Bij echt meerlagig epitheel zitten enkel de basale cellen op de basale membraan. Pseudomeerlagig cilindrisch trilhaardragend epitheel met slijmbekercellen bekleedt de **luchtwegen** (trachea, bronchi)."
+     },
+     {
+      "t": "p",
+      "tekst": "**6. Hoe past het blaasepitheel zich aan een volle blaas aan?** (H4, werkzitting)"
+     },
+     {
+      "t": "p",
+      "tekst": "Op twee manieren: de **membraanplaques** in de apicale membraan ontvouwen zich, en de peervormige cellen van het **overgangsepitheel** schuiven over elkaar, zodat het epitheel **uitrekt en dunner wordt**."
+     },
+     {
+      "t": "p",
+      "tekst": "**7. Een roker krijgt in zijn bronchi een meerlagig plaveiselepitheel. Hoe heet dat proces, en is het kwaadaardig?** (H4)"
+     },
+     {
+      "t": "p",
+      "tekst": "**Metaplasie**: de reversibele vervanging van een epitheeltype door een ander, normaal epitheeltype, door reprogrammatie van stamcellen. Het is **niet kwaadaardig**, maar het nieuwe epitheel vervult de functie niet (geen cilia, geen slijmbekercellen). Een ander voorbeeld is de Barrett-slokdarm bij reflux."
+     },
+     {
+      "t": "p",
+      "tekst": "**8. In een speekselklier zie je acini met helder, gevacuoliseerd cytoplasma en een afgeplatte basale kern, naast acini met een paarse basis. Welke zijn welke?** (H5, poll)"
+     },
+     {
+      "t": "p",
+      "tekst": "De heldere acini met afgeplatte kern zijn **muceus/mucineus**; de acini met basofiele basis (veel RER) en ronde kern zijn **sereus**. Een klier met beide is **gemengd seromucineus**, zoals de submandibulaire klier."
+     },
+     {
+      "t": "p",
+      "tekst": "**9. Hoe secreteert een talgklier, en hoe een melkklier?** (H5)"
+     },
+     {
+      "t": "p",
+      "tekst": "De talgklier is **holocrien**: de hele cel gaat kapot en het secreet is product + celinhoud. De melkklier is **apocrien**: enkel het apicale cytoplasma gaat mee met het product."
+     },
+     {
+      "t": "p",
+      "tekst": "**10. Hoe herken je een steroïdhormoon-producerende cel?** (H5)"
+     },
+     {
+      "t": "p",
+      "tekst": "Aan een **vacuolair** uitzicht door vetdruppels (cholesterol) zonder membraan, veel **glad ER** en veel mitochondriën; het hormoon wordt niet opgeslagen. Een proteïnehormooncel is fijn granulair met secretiekorrels, veel RER en Golgi."
+     },
+     {
+      "t": "p",
+      "tekst": "**11. Je ziet een weefsel met veel lege ruimte, dunne vezels ver uit elkaar en kleine bloedvaatjes. Welk bindweefsel is dit?** (H6, poll)"
+     },
+     {
+      "t": "p",
+      "tekst": "**Losmazig bindweefsel**: weinig cellen, veel grondsubstantie en weefselvocht, dunne collagene en wat elastische vezels, rijk gevasculariseerd."
+     },
+     {
+      "t": "p",
+      "tekst": "**12. Welke collageentypes moet je kennen en waar komen ze voor?** (H6)"
+     },
+     {
+      "t": "p",
+      "tekst": "**Type I**: huid, pezen, ligamenten, dentine, gewoon bindweefsel (90%). **Type II**: kraakbeen. **Type III**: reticulaire vezels (arteriewand, ingewanden, uterus, lever, beenmerg). **Type IV**: basale membraan."
+     },
+     {
+      "t": "p",
+      "tekst": "**13. Waarom ziet een vetcel er op een paraffinecoupe uit als een zegelring?** (H6)"
+     },
+     {
+      "t": "p",
+      "tekst": "Alcohol en xyleen lossen het vet op tijdens de bewerking. Er blijft een smalle ring cytoplasma over rond een lege vacuole, met de afgeplatte perifere kern als \"steen\"."
+     },
+     {
+      "t": "p",
+      "tekst": "**14. Welk type kraakbeen vind je in de oorschelp, in de tussenwervelschijf en in het gewricht?** (H6–H7, werkzitting, poll)"
+     },
+     {
+      "t": "p",
+      "tekst": "Oorschelp: **elastisch**. Tussenwervelschijf: **fibreus**. Gewricht: **hyalien** (articulair kraakbeen)."
+     },
+     {
+      "t": "p",
+      "tekst": "**15. Wat is het verschil tussen interstitiële en appositionele kraakbeengroei?** (H6, werkzitting)"
+     },
+     {
+      "t": "p",
+      "tekst": "**Interstitieel**: bestaande chondrocyten delen binnenin tot **isogene groepen** en maken nieuwe matrix. **Appositioneel**: chondrogene cellen van het **perichondrium** worden chondroblasten die matrix tegen het bestaande kraakbeen afzetten."
+     },
+     {
+      "t": "p",
+      "tekst": "**16. Op een beentrabekel zie je (A) cellen ín de matrix, (B) een grote meerkernige cel in een uitholling aan de rand, (C) een rij kubische cellen tegen de rand. Benoem ze.** (H7, poll)"
+     },
+     {
+      "t": "p",
+      "tekst": "**A = osteocyt** (in een osteoplast), **B = osteoclast** (in een lacune van Howship, met ruffled border), **C = osteoblast** (maakt osteoïd)."
+     },
+     {
+      "t": "p",
+      "tekst": "**17. Benoem de zones van de groeikraakbeenschijf van epifyse naar diafyse.** (H7, werkzitting preparaat 3)"
+     },
+     {
+      "t": "p",
+      "tekst": "Reservekraakbeen (rustzone) → geserieerd kraakbeen (proliferatie) → hypertrofisch kraakbeen → verkalkingszone → invasiezone (bloedvaatjes uit de mergholte) → botvorming (fibreus bot, later lamellair). Dit is **enchondrale** beenvorming."
+     },
+     {
+      "t": "p",
+      "tekst": "**18. Wat bevat een osteon, en wat zijn interstitiële lamellen?** (H7, werkzitting preparaat 4)"
+     },
+     {
+      "t": "p",
+      "tekst": "Een osteon (zuil van Havers) bestaat uit 8–15 concentrische lamellen rond een **kanaal van Havers** met een bloedvat; dwarse **kanalen van Volkmann** verbinden de kanalen. **Interstitiële lamellen** zijn resten van oude osteonen en circumferentiële lamellen, overgebleven na remodelatie."
+     },
+     {
+      "t": "p",
+      "tekst": "**19. Hoe stijgt het calcium in het bloed als het te laag is?** (H7)"
+     },
+     {
+      "t": "p",
+      "tekst": "De **bijschildklier** maakt **parathormoon**, dat **osteoclasten activeert**; die breken bot af en mobiliseren Ca²⁺. Calcitonine van de schildklier doet het omgekeerde."
+     },
+     {
+      "t": "p",
+      "tekst": "**20. Op een dwarse doorsnede door een spier is een bindweefsellaag rond een groep vezels aangeduid. Welke laag is dat?** (H8, poll)"
+     },
+     {
+      "t": "p",
+      "tekst": "Het **perimysium** (rond een spierbundel). Het endomysium ligt rond elke vezel, het epimysium rond de hele spier."
+     },
+     {
+      "t": "p",
+      "tekst": "**21. Wat gebeurt er met de banden van een sarcomeer bij contractie?** (H8)"
+     },
+     {
+      "t": "p",
+      "tekst": "De actinefilamenten schuiven tussen de myosinefilamenten (sliding-filament-hypothese van Huxley): **I-banden en H-banden worden smaller**, de **A-band blijft even breed**."
+     },
+     {
+      "t": "p",
+      "tekst": "**22. Hoe onderscheid je op een dwarse doorsnede hartspier van skeletspier?** (H8, les)"
+     },
+     {
+      "t": "p",
+      "tekst": "Aan de **kern**: bij hartspier ligt die **centraal** (1–2 per cel), bij skeletspier **perifeer** (subsarcolemmaal, veel kernen). Hartspiercellen zijn ook kleiner. Overlangs zie je bij hartspier vertakkingen en intercalaire schijven."
+     },
+     {
+      "t": "p",
+      "tekst": "**23. Waarom regenereert hartspier niet en skeletspier een beetje?** (H8)"
+     },
+     {
+      "t": "p",
+      "tekst": "Skeletspier heeft **satellietcellen** (persisterende myoblasten binnen de basale membraan) die nieuwe myofibrillen kunnen maken. Hartspier heeft er **geen**; afgestorven cellen worden een litteken, eventueel met compenserende hypertrofie."
+     },
+     {
+      "t": "p",
+      "tekst": "**24. Op een foto van de hersenschors wijst een pijl naar een grote driehoekige cel met een grote ronde kern. Is dit een astrocyt, een oligodendrocyt of een neuron?** (H9, poll)"
+     },
+     {
+      "t": "p",
+      "tekst": "Een **neuron** (een piramidale cel). Astrocyten en oligodendrocyten herken je niet met zekerheid op H&E; daarvoor heb je immunohistochemie nodig (GFAP, CD68 voor microglia)."
+     },
+     {
+      "t": "p",
+      "tekst": "**25. Noem drie verschillen tussen een Schwanncel en een oligodendrocyt.** (H9)"
+     },
+     {
+      "t": "p",
+      "tekst": "Een oligodendrocyt (CZS) myeliniseert **meerdere axonen**, zijn cellichaam ligt **niet tegen** de myelineschede, hij heeft **geen basale membraan** en er zijn **geen spleten van Schmidt-Lantermann** (wel knopen van Ranvier). Een Schwanncel (PZS) myeliniseert één axon."
+     },
+     {
+      "t": "p",
+      "tekst": "**26. Waaruit bestaat de bloed-hersenbarrière, en wat passeert vrij?** (H9)"
+     },
+     {
+      "t": "p",
+      "tekst": "Uit **tight junctions** tussen endotheelcellen, een **dikke basale membraan** en **eindvoetjes van astrocyten**. O₂, CO₂ en kleine vetoplosbare moleculen passeren vrij."
+     },
+     {
+      "t": "p",
+      "tekst": "**27. Welke bindweefselhuls van een perifere zenuw vormt de bloed-zenuwbarrière?** (H9)"
+     },
+     {
+      "t": "p",
+      "tekst": "Het **perineurium**: concentrische lagen perineurale cellen verbonden door tight junctions, met een basale membraan. Ook de capillairen in het endoneurium hebben tight junctions."
+     },
+     {
+      "t": "p",
+      "tekst": "**28. In een ganglion zie je grote ronde cellen met een centrale kern, elk omringd door een krans kleine cellen. Wat zijn die?** (H9, werkzitting preparaat 13)"
+     },
+     {
+      "t": "p",
+      "tekst": "De grote cellen zijn **ganglioncellen** (cellichamen van neuronen); de kleine cellen errond zijn **satelliet- of kapselcellen** (steun, bescherming, voeding)."
+     }
+    ]
+   }
+  ]
+ },
+ "intro": {
+  "id": "inleiding",
+  "titel": "Inleiding",
+  "secties": [
+   {
+    "id": "inleiding-inleiding",
+    "titel": "Inleiding",
+    "blokken": [
+     {
+      "t": "p",
+      "tekst": "Deze samenvatting behandelt alle hoofdstukken van **Histologie** (OLA binnen Anatomie I en histologie, 1e bachelor Geneeskunde KU Leuven, prof. dr. Anne-Sophie Van Rompuy): H1 methoden en technieken, H3 celadhesie, H4 epitheel, H5 klierweefsel, H6 bindweefsel (met vet en kraakbeen), H7 beenweefsel, H8 spierweefsel en H9 zenuwweefsel. Ze is gebaseerd op de **powerpointdia's van Toledo**, de **transcripties van de zeven lesopnames** (22/9 tot 10/11), de **cursustekst** (Thorrez & Van Rompuy) en de **werkzitting** (SmartZoom-opdrachten met oplossingen en de geannoteerde preparaten). Hoofdstuk 2 (de cel) heeft geen dia's en is geen examenstof."
+     }
+    ]
+   },
+   {
+    "id": "inleiding-wat-is-examenstof",
+    "titel": "Wat is examenstof?",
+    "blokken": [
+     {
+      "t": "p",
+      "tekst": "De prof was hier heel duidelijk: **de dia's plus alles wat in de les gezegd wordt** zijn examenstof. De cursustekst is in theorie ook leerstof, maar wat zij in de les niet vermeldt, hoef je niet te kennen. De **kleine lettertjes** in de cursus en **hoofdstuk 2** (de cel) zijn geen examenstof; H2 raadt ze wel aan om eens te lezen, ook voor celbiologie. Ook de inhoud van de **eerste werkzitting** (preparaten herkennen op SmartZoom) is examenstof. In deze samenvatting staat daarom wat op de dia's staat en wat in de les verteld werd; stof die alleen in de cursus staat is enkel opgenomen waar ze iets verduidelijkt."
+     },
+     {
+      "t": "p",
+      "tekst": "Het examen van Anatomie I en histologie gebeurt op hetzelfde moment: **histologie telt voor 1/3**, anatomie voor 2/3. Histologie wordt getoetst met **meerkeuzevragen met giscorrectie**, en een **groot deel van de vragen bestaat uit een histologische foto** waarop je een structuur moet herkennen, benoemen of er iets over moet weten. Oefenen met preparaten is dus essentieel. ~(les)~ Een vraag kan ook een schematische tekening zijn waarin je de juiste structuur moet aanduiden."
+     }
+    ]
+   },
+   {
+    "id": "inleiding-hoe-prof-lesgeeft",
+    "titel": "Hoe de prof lesgeeft",
+    "blokken": [
+     {
+      "t": "p",
+      "tekst": "Prof. Van Rompuy is **patholoog-anatoom** in UZ Leuven: een arts die zuiver diagnostisch werkt en op basis van weefselonderzoek diagnoses stelt. Haar rode draad is de **relatie tussen vorm (morfologie) en functie**: elke structuur heeft de vorm die bij haar functie past. Ze legt in de les nadruk op wat belangrijk is (\"reliëf aanbrengen\"): waar ze langer bij stilstaat, is belangrijker. Klinische voorbeelden staan op dia's met een **groene achtergrond**. Normale histologie verandert niet, dus een oude atlas (bv. ~Junqueira's Basic Histology~ of ~Stevens & Lowe's Human Histology~) is prima als naslag, maar niet verplicht."
+     },
+     {
+      "t": "p",
+      "tekst": "Het vak bestaat uit 12 uur hoorcollege en 4 uur werkzittingen: werkzitting 1 (SmartZoom-preparaten, interactief, niet opgenomen), werkzitting 2 (proefexamen met voorbeeldvragen via Poll Everywhere) en een vragen- en herhalingsles. Op Toledo staan ook \"Shotgun histology\"-video's per weefsel om je weg te leren vinden in preparaten."
+     },
+     {
+      "t": "p",
+      "tekst": "~(dia)~ Op dia 10 van H1 staat in de notities van de docent dat de dia over de examenvorm nog gewijzigd moest worden; controleer de definitieve examenvorm op Toledo."
+     }
+    ]
+   }
+  ]
+ },
+ "nietverwerkt": {
+  "id": "wat-niet-verwerkt-is",
+  "titel": "Wat niet verwerkt is",
+  "secties": [
+   {
+    "id": "wat-niet-verwerkt-is-wat-niet-verwerkt-is",
+    "titel": "Wat niet verwerkt is",
+    "blokken": [
+     {
+      "t": "ul",
+      "items": [
+       "**Hoofdstuk 2 (de cel)** is geen examenstof en is niet samengevat; enkel het cytoskelet, dat de prof gebruikte, staat bij H3.",
+       "**Proefexamen en concept checks**: werkzitting 2 was een proefexamen via Poll Everywhere, maar de vragen staan niet op Toledo. Concept checks zijn er voor dit vak niet gepost. De oefenvragen hierboven zijn dus zelf opgesteld op basis van de polls en de werkzitting.",
+       "**Polls zonder inhoud op de dia**: bij H4 poll 2 (dia 40) werd het juiste antwoord in de les niet uitgesproken; het antwoord hier (meerlagig niet-verhoornd plaveiselepitheel) is een interpretatie van de foto.",
+       "**Video's** op de dia's (YouTube-links bij H1 over de microtoom, H7 dia 17 en 45) en de **Shotgun histology**-video's uit de werkzitting zijn niet bekeken.",
+       "**De werkzitting zelf** werd niet opgenomen; verwerkt zijn de opdrachten met oplossingen en de geannoteerde preparaten.",
+       "**H8 dia 18**: de figuur van het actinefilament is beschadigd in het bestand op Toledo en kon niet worden weergegeven; de tekst ervan staat wel in de samenvatting.",
+       "**Cursustekst H9**: de cursus bevat veel meer dan de dia's (bv. meningen, lagen van de cortex). Volgens de prof is dat geen examenstof en het is dus bewust weggelaten.",
+       "**Overzichtstabellen** die de prof niet besprak (epitheeltypes dia 41, wit/bruin vet dia 51, rode/witte spiervezels dia 23) zijn samengevat maar niet als aparte leerstof behandeld.",
+       "**Transcripties** zijn automatisch gemaakt (Whisper) en bevatten soms verkeerd gehoorde vaktermen; die zijn waar nodig gecorrigeerd met de dia's."
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

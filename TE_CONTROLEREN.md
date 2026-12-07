@@ -140,86 +140,6 @@ Controleer ze in de labeleditor (`/editor`, vink ‘Posities nagekeken’ aan).
 - Huidtakken van de plexus cervicalis (`fig-h8-huidtakken`, 7 labels) — H8 dia 62
 - Suprahyoïdale spieren (lateraal) (`fig-h8-suprahyoid`, 13 labels) — H8 dia 71
 
-## Hist1 — Methoden en technieken voor microscopie
-
-### Structuren met twijfel (0)
-
-
-### Figuren waarvan de labelposities visueel geschat zijn (0)
-
-Controleer ze in de labeleditor (`/editor`, vink ‘Posities nagekeken’ aan).
-
-
-## Hist3 — Cel-cel- en cel-matrixinteracties
-
-### Structuren met twijfel (0)
-
-
-### Figuren waarvan de labelposities visueel geschat zijn (0)
-
-Controleer ze in de labeleditor (`/editor`, vink ‘Posities nagekeken’ aan).
-
-
-## Hist4 — Epitheelweefsel
-
-### Structuren met twijfel (0)
-
-
-### Figuren waarvan de labelposities visueel geschat zijn (0)
-
-Controleer ze in de labeleditor (`/editor`, vink ‘Posities nagekeken’ aan).
-
-
-## Hist5 — Klierweefsel
-
-### Structuren met twijfel (0)
-
-
-### Figuren waarvan de labelposities visueel geschat zijn (0)
-
-Controleer ze in de labeleditor (`/editor`, vink ‘Posities nagekeken’ aan).
-
-
-## Hist6 — Bindweefsel, vetweefsel en kraakbeen
-
-### Structuren met twijfel (0)
-
-
-### Figuren waarvan de labelposities visueel geschat zijn (0)
-
-Controleer ze in de labeleditor (`/editor`, vink ‘Posities nagekeken’ aan).
-
-
-## Hist7 — Beenweefsel
-
-### Structuren met twijfel (0)
-
-
-### Figuren waarvan de labelposities visueel geschat zijn (0)
-
-Controleer ze in de labeleditor (`/editor`, vink ‘Posities nagekeken’ aan).
-
-
-## Hist8 — Spierweefsel
-
-### Structuren met twijfel (0)
-
-
-### Figuren waarvan de labelposities visueel geschat zijn (0)
-
-Controleer ze in de labeleditor (`/editor`, vink ‘Posities nagekeken’ aan).
-
-
-## Hist9 — Zenuwweefsel
-
-### Structuren met twijfel (0)
-
-
-### Figuren waarvan de labelposities visueel geschat zijn (0)
-
-Controleer ze in de labeleditor (`/editor`, vink ‘Posities nagekeken’ aan).
-
-
 # Biochemie
 
 ## Algemeen
@@ -363,3 +283,53 @@ Controleer ze in de labeleditor (`/editor`, vink ‘Posities nagekeken’ aan).
 - **Bij een patiënt met multiple sclerose is de drempel −60 mV en gaat myeline verloren.** (`cb:ex:ms-saltatie`, 9 januari 2026) — Getallen uit de reconstructie ontbreken gedeeltelijk.
 - **Wat hebben prostaglandine E₂, NO en testosteron gemeen?** (`cb:ex:pge2-no`, 14 januari 2026) — Studenten waren het niet eens over het antwoord van deze reconstructie.
 - **Een membraaneiwit met N-terminus in het cytosol heeft 6 transmembraansegmenten. Noem de stukken 1 (N-terminus) tot 7 (C-terminus). Tussen welke stukken kan een disulfidebrug?** (`cb:ex:disulfide-3-7`, 9 januari 2026) — De reconstructie vermeldt lussen 3 en 7 bij een andere nummering; hier is de vraag met eigen nummering herschreven.
+
+# Histologie
+
+## Examenvragen met twijfel (4)
+
+- `hs:ex:meerlagig-kubisch` Welk weefsel is dit? — Antwoord volgens de discussie in de reconstructie; de examenfoto is niet beschikbaar.
+- `hs:ex:junctie-em` Welke junctie zie je op dit elektronenmicroscopisch beeld? — De examenfoto is niet bewaard; het antwoord volgt de discussie in de reconstructie.
+- `hs:ex:urotheel-foto` Welk epitheel is hier afgebeeld? — Antwoord afgeleid: de reconstructie vermeldt het niet.
+- `hs:ex:ganglioncel` Welke cel is aangeduid? — De examenfoto is niet bewaard.
+
+## Examenvragen waarvan opties zelf zijn aangevuld (19)
+
+De reconstructie gaf niet alle opties; de ontbrekende afleiders komen uit de samenvatting.
+
+- `hs:ex:desmosoom-actine` Welke stelling over celjuncties klopt NIET?
+- `hs:ex:unicellulair` Welke structuur is op deze foto aangeduid?
+- `hs:ex:osteon-foto` Welke structuur is hier te zien?
+- `hs:ex:epitheel-indeling-basaal` Welke stelling klopt NIET?
+- `hs:ex:elastine-tropocollageen` Welke stelling over bindweefselvezels klopt NIET?
+- `hs:ex:vriescoupe-enzym` Welke stelling over weefselverwerking klopt NIET?
+- `hs:ex:grondsubstantie` Welke stelling klopt NIET?
+- `hs:ex:proteoglycaan-juist` Welke stelling is juist?
+- `hs:ex:astrocyt-csv` Welke stelling is FOUT?
+- `hs:ex:pseudo-combi` Welke combinatie is op deze foto te zien?
+- `hs:ex:reticuline-type3` Welke stelling klopt?
+- `hs:ex:paraffine-fout` Wat is FOUT over paraffinecoupes?
+- `hs:ex:havers-periost` Wat is FOUT?
+- `hs:ex:sereus-basaal` Wat is FOUT?
+- `hs:ex:resolutie-lm` Wat is de resolutie van een lichtmicroscoop?
+- `hs:ex:oud-kraakbeen-herstel` Waarom herstelt kraakbeen slecht?
+- `hs:ex:oud-bm-synoniem` Welke uitspraak is juist?
+- `hs:ex:oud-cnb` Wat is NIET correct over een naaldbiopt (CNB)?
+- `hs:ex:oud-elastisch-kb` Waar vind je elastisch kraakbeen?
+
+## Werkzitting (0)
+
+
+## Preparaten met een opmerking (5)
+
+- H4_018_1 (H4 dia 18): De dia vermeldt de kleuring niet; ingeschat als toluïdineblauw.
+- H5_015_1 (H5 dia 15): Kleuring niet vermeld op de dia.
+- H6_066_1 (H6 dia 66): De omcirkelde isogene groep op de dia is afgedekt tot je geantwoord hebt.
+- H8_031_1 (H8 dia 31): Positie van de intercalaire schijf geschat.
+- H9_028_3 (H9 dia 28): Op H&E is een oligodendrocyt of astrocyt nooit zeker (les); de aanduiding volgt de dia.
+
+## Preparaten met aangeduide punten die jij nog niet hebt nagekeken (145)
+
+De punten zijn op zicht geplaatst. Kijk ze na in de labeleditor (`/histo/editor` in `npm run dev`) en vink ‘Posities nagekeken’ aan.
+
+H1_074_2, H1_076_1, H1_078_1, H1_079_1, H1_079_3, H1_104_1, H3_012_1, H3_012_2, H3_012_3, H3_018_1, H3_022_2, H4_016_1, H4_018_1, H4_019_1, H4_029_1, H4_029_2, H4_030_1, H4_030_2, H4_031_1, H4_031_2, H4_032_1, H4_033_1, H4_034_1, H4_037_1, H4_037_2, H4_038_1, H4_039_1, H4_039_2, H4_040_1, H4_044_1, H4_045_1, H5_010_2, H5_015_1, H5_016_1, H5_017_1, H5_018_1, H5_019_1, H5_020_1, H5_024_2, H5_025_2, H5_026_1, H5_032_1, H5_032_2, H5_033_1, H6_007_1, H6_012_1, H6_013_1, H6_016_1, H6_017_1, H6_018_1, H6_019_1, H6_023_1, H6_023_3, H6_029_1, H6_029_2, H6_031_1, H6_031_2, H6_033_1, H6_034_1, H6_035_1, H6_035_2, H6_042_1, H6_046_1, H6_047_1, H6_049_1, H6_050_1a, H6_050_1b, H6_053_1, H6_055_1, H6_056_2, H6_059_1, H6_059_2, H6_059_3, H6_062_1, H6_066_1, H6_070_1, H7_012_1, H7_013_1, H7_014_1, H7_015_1, H7_016_1, H7_019_1, H7_019_3, H7_020_1, H7_030_1a, H7_030_1b, H7_030_2, H7_033_1, H7_040_1, H7_045_1, H7_050_1, H7_052_2, H8_007_1, H8_008_1, H8_009_1, H8_011_1, H8_016_1, H8_029_1, H8_031_1, H8_034_2, H8_040_1, H8_043_1, H8_044_1, H8_046_1, H9_007_2, H9_008_1, H9_015_2, H9_018_1, H9_020_1, H9_023_1, H9_026_2, H9_028_3, H9_029_4, H9_030_1, H9_036_1, H9_037_1, H9_038_1, H9_039_1, H9_040_1, H9_041_1, H9_048_1, H9_048_2, H9_050_1a, H9_050_1b, H9_051_1, H9_052_1, H9_054_2, H9_054_3, WZ1, WZ2, WZ3a, WZ3b, WZ4, WZ5, WZ6, WZ7, WZ8a, WZ8b, WZ9, WZ10, WZ11a, WZ11b, WZ12, WZ13, WZ14

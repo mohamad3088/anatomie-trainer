@@ -1,0 +1,5245 @@
+[
+ {
+  "id": "H1_040_3",
+  "bestand": "H1_040_3.jpg",
+  "b": 1031,
+  "h": 773,
+  "bron": "H1 dia 40",
+  "hoofdstuk": 1,
+  "weefsel": "biopsie-endoscopisch",
+  "orgaan": "darm",
+  "kleuring": "H&E",
+  "structuren": [],
+  "labelsGeschat": true
+ },
+ {
+  "id": "H1_041_4",
+  "bestand": "H1_041_4.jpg",
+  "b": 953,
+  "h": 599,
+  "bron": "H1 dia 41",
+  "hoofdstuk": 1,
+  "weefsel": "biopsie-cnb",
+  "kleuring": "H&E",
+  "structuren": [],
+  "labelsGeschat": true
+ },
+ {
+  "id": "H1_041_5",
+  "bestand": "H1_041_5.jpg",
+  "b": 600,
+  "h": 589,
+  "bron": "H1 dia 41",
+  "hoofdstuk": 1,
+  "weefsel": "biopsie-punch",
+  "orgaan": "huid",
+  "kleuring": "H&E",
+  "structuren": [],
+  "labelsGeschat": true
+ },
+ {
+  "id": "H1_043_3",
+  "bestand": "H1_043_3.jpg",
+  "b": 962,
+  "h": 746,
+  "bron": "H1 dia 43",
+  "hoofdstuk": 1,
+  "weefsel": "cytologie-fnac",
+  "orgaan": "schildklier",
+  "structuren": [],
+  "labelsGeschat": true
+ },
+ {
+  "id": "H1_070_3",
+  "bestand": "H1_070_3.jpg",
+  "b": 549,
+  "h": 581,
+  "bron": "H1 dia 70",
+  "hoofdstuk": 1,
+  "weefsel": "vriescoupe",
+  "kleuring": "H&E",
+  "structuren": [],
+  "labelsGeschat": true
+ },
+ {
+  "id": "H1_074_2",
+  "bestand": "H1_074_2.jpg",
+  "b": 558,
+  "h": 419,
+  "bron": "H1 dia 74",
+  "hoofdstuk": 1,
+  "weefsel": "kleuring-he",
+  "kleuring": "H&E",
+  "structuren": [
+   {
+    "id": "kern",
+    "x": 0.42,
+    "y": 0.44
+   },
+   {
+    "id": "cytoplasma",
+    "x": 0.5,
+    "y": 0.62
+   },
+   {
+    "id": "lumen",
+    "x": 0.12,
+    "y": 0.2
+   }
+  ],
+  "labelsGeschat": true
+ },
+ {
+  "id": "H1_076_1",
+  "bestand": "H1_076_1.jpg",
+  "b": 374,
+  "h": 272,
+  "bron": "H1 dia 76",
+  "hoofdstuk": 1,
+  "weefsel": "kleuring-pas",
+  "orgaan": "dunne darm",
+  "vergroting": "hoog",
+  "kleuring": "PAS",
+  "structuren": [
+   {
+    "id": "slijmbekercel",
+    "x": 0.31,
+    "y": 0.3
+   },
+   {
+    "id": "slijmbekercel",
+    "x": 0.7,
+    "y": 0.55
+   },
+   {
+    "id": "borstelzoom",
+    "x": 0.52,
+    "y": 0.62
+   }
+  ],
+  "labelsGeschat": true
+ },
+ {
+  "id": "H1_077_1",
+  "bestand": "H1_077_1.jpg",
+  "b": 480,
+  "h": 360,
+  "bron": "H1 dia 77",
+  "hoofdstuk": 1,
+  "weefsel": "kleuring-atpase",
+  "orgaan": "skeletspier",
+  "doorsnede": "dwars",
+  "kleuring": "ATPase",
+  "structuren": [],
+  "labelsGeschat": true
+ },
+ {
+  "id": "H1_078_1",
+  "bestand": "H1_078_1.jpg",
+  "b": 339,
+  "h": 600,
+  "bron": "H1 dia 78",
+  "hoofdstuk": 1,
+  "weefsel": "kleuring-masson",
+  "orgaan": "huid",
+  "kleuring": "Masson",
+  "structuren": [
+   {
+    "id": "hoornlaag",
+    "x": 0.5,
+    "y": 0.072
+   },
+   {
+    "id": "collageen",
+    "x": 0.2,
+    "y": 0.7
+   }
+  ],
+  "labelsGeschat": true
+ },
+ {
+  "id": "H1_079_1",
+  "bestand": "H1_079_1.jpg",
+  "b": 480,
+  "h": 384,
+  "bron": "H1 dia 79",
+  "hoofdstuk": 1,
+  "weefsel": "kleuring-nissl",
+  "kleuring": "Nissl",
+  "structuren": [
+   {
+    "id": "neuron",
+    "x": 0.31,
+    "y": 0.58
+   },
+   {
+    "id": "neuron",
+    "x": 0.34,
+    "y": 0.84
+   }
+  ],
+  "maskers": [
+   {
+    "x": 0.8,
+    "y": 0.86,
+    "w": 0.2,
+    "h": 0.14
+   }
+  ],
+  "labelsGeschat": true
+ },
+ {
+  "id": "H1_079_2",
+  "bestand": "H1_079_2.jpg",
+  "b": 755,
+  "h": 390,
+  "bron": "H1 dia 79",
+  "hoofdstuk": 1,
+  "weefsel": "kleuring-reticuline",
+  "orgaan": "beenmerg",
+  "kleuring": "zilver",
+  "structuren": [],
+  "labelsGeschat": true
+ },
+ {
+  "id": "H1_079_3",
+  "bestand": "H1_079_3.jpg",
+  "b": 480,
+  "h": 289,
+  "bron": "H1 dia 79",
+  "hoofdstuk": 1,
+  "weefsel": "kleuring-elastica",
+  "orgaan": "bloedvat",
+  "doorsnede": "dwars",
+  "kleuring": "elastica-Van Gieson",
+  "structuren": [
+   {
+    "id": "elastisch",
+    "x": 0.47,
+    "y": 0.22
+   },
+   {
+    "id": "bloedvat",
+    "x": 0.5,
+    "y": 0.55
+   }
+  ],
+  "labelsGeschat": true
+ },
+ {
+  "id": "H1_087_1",
+  "bestand": "H1_087_1.jpg",
+  "b": 576,
+  "h": 378,
+  "bron": "H1 dia 87",
+  "hoofdstuk": 1,
+  "weefsel": "ihc-cytoplasma",
+  "kleuring": "IHC",
+  "structuren": [],
+  "labelsGeschat": true
+ },
+ {
+  "id": "H1_091_1",
+  "bestand": "H1_091_1.jpg",
+  "b": 349,
+  "h": 480,
+  "bron": "H1 dia 91",
+  "hoofdstuk": 1,
+  "weefsel": "ihc-kern",
+  "orgaan": "huid",
+  "kleuring": "IHC",
+  "structuren": [],
+  "labelsGeschat": true
+ },
+ {
+  "id": "H1_091_2",
+  "bestand": "H1_091_2.jpg",
+  "b": 951,
+  "h": 758,
+  "bron": "H1 dia 91",
+  "hoofdstuk": 1,
+  "weefsel": "ihc-membraan",
+  "kleuring": "IHC",
+  "structuren": [],
+  "maskers": [
+   {
+    "x": 0.76,
+    "y": 0.92,
+    "w": 0.24,
+    "h": 0.08
+   }
+  ],
+  "labelsGeschat": true
+ },
+ {
+  "id": "H1_091_3",
+  "bestand": "H1_091_3.jpg",
+  "b": 780,
+  "h": 490,
+  "bron": "H1 dia 91",
+  "hoofdstuk": 1,
+  "weefsel": "ihc-cytoplasma",
+  "kleuring": "IHC",
+  "structuren": [],
+  "labelsGeschat": true
+ },
+ {
+  "id": "H1_097_1",
+  "bestand": "H1_097_1.jpg",
+  "b": 516,
+  "h": 339,
+  "bron": "H1 dia 97",
+  "hoofdstuk": 1,
+  "weefsel": "artefact-krimp",
+  "kleuring": "H&E",
+  "structuren": [],
+  "labelsGeschat": true
+ },
+ {
+  "id": "H1_097_2",
+  "bestand": "H1_097_2.jpg",
+  "b": 811,
+  "h": 537,
+  "bron": "H1 dia 97",
+  "hoofdstuk": 1,
+  "weefsel": "artefact-scheur",
+  "kleuring": "H&E",
+  "structuren": [],
+  "labelsGeschat": true
+ },
+ {
+  "id": "H1_097_3",
+  "bestand": "H1_097_3.jpg",
+  "b": 694,
+  "h": 557,
+  "bron": "H1 dia 97",
+  "hoofdstuk": 1,
+  "weefsel": "artefact-plooi",
+  "kleuring": "H&E",
+  "structuren": [],
+  "labelsGeschat": true
+ },
+ {
+  "id": "H1_097_4",
+  "bestand": "H1_097_4.jpg",
+  "b": 805,
+  "h": 607,
+  "bron": "H1 dia 97",
+  "hoofdstuk": 1,
+  "weefsel": "artefact-vet",
+  "kleuring": "H&E",
+  "structuren": [],
+  "labelsGeschat": true
+ },
+ {
+  "id": "H1_097_5",
+  "bestand": "H1_097_5.jpg",
+  "b": 777,
+  "h": 485,
+  "bron": "H1 dia 97",
+  "hoofdstuk": 1,
+  "weefsel": "artefact-cholesterol",
+  "kleuring": "H&E",
+  "structuren": [],
+  "labelsGeschat": true
+ },
+ {
+  "id": "H1_101_1",
+  "bestand": "H1_101_1.jpg",
+  "b": 360,
+  "h": 324,
+  "bron": "H1 dia 101",
+  "hoofdstuk": 1,
+  "weefsel": "tem-beeld",
+  "kleuring": "EM",
+  "structuren": [],
+  "labelsGeschat": true
+ },
+ {
+  "id": "H1_101_2",
+  "bestand": "H1_101_2.jpg",
+  "b": 1200,
+  "h": 914,
+  "bron": "H1 dia 101",
+  "hoofdstuk": 1,
+  "weefsel": "sem-beeld",
+  "kleuring": "EM",
+  "structuren": [],
+  "labelsGeschat": true
+ },
+ {
+  "id": "H1_104_1",
+  "bestand": "H1_104_1.jpg",
+  "b": 491,
+  "h": 256,
+  "bron": "H1 dia 104",
+  "hoofdstuk": 1,
+  "weefsel": "em-microvilli",
+  "kleuring": "EM",
+  "structuren": [
+   {
+    "id": "microvilli",
+    "x": 0.17,
+    "y": 0.5
+   }
+  ],
+  "labelsGeschat": true,
+  "maskers": [
+   {
+    "x": 0.035,
+    "y": 0.705,
+    "w": 0.62,
+    "h": 0.2
+   }
+  ]
+ },
+ {
+  "id": "H3_012_1",
+  "bestand": "H3_012_1.jpg",
+  "b": 504,
+  "h": 300,
+  "bron": "H3 dia 12",
+  "hoofdstuk": 3,
+  "weefsel": "epitheel-meerlagig-plaveisel",
+  "kleuring": "H&E",
+  "herken": false,
+  "structuren": [
+   {
+    "id": "basale-membraan",
+    "x": 0.405,
+    "y": 0.73
+   },
+   {
+    "id": "basale-membraan",
+    "x": 0.75,
+    "y": 0.63
+   }
+  ],
+  "labelsGeschat": true
+ },
+ {
+  "id": "H3_012_2",
+  "bestand": "H3_012_2.jpg",
+  "b": 477,
+  "h": 309,
+  "bron": "H3 dia 12",
+  "hoofdstuk": 3,
+  "weefsel": "epitheel-eenlagig-cilindrisch",
+  "kleuring": "H&E",
+  "structuren": [
+   {
+    "id": "basale-membraan",
+    "x": 0.55,
+    "y": 0.595
+   },
+   {
+    "id": "kern",
+    "x": 0.5,
+    "y": 0.52
+   }
+  ],
+  "labelsGeschat": true
+ },
+ {
+  "id": "H3_012_3",
+  "bestand": "H3_012_3.jpg",
+  "b": 432,
+  "h": 287,
+  "bron": "H3 dia 12",
+  "hoofdstuk": 3,
+  "weefsel": "basale-membraan-nier",
+  "orgaan": "nier",
+  "kleuring": "zilver",
+  "structuren": [
+   {
+    "id": "basale-membraan",
+    "x": 0.27,
+    "y": 0.47
+   }
+  ],
+  "labelsGeschat": true
+ },
+ {
+  "id": "H3_018_1",
+  "bestand": "H3_018_1.jpg",
+  "b": 530,
+  "h": 743,
+  "bron": "H3 dia 18",
+  "hoofdstuk": 3,
+  "weefsel": "em-tight-junction",
+  "kleuring": "EM",
+  "structuren": [
+   {
+    "id": "zonula-occludens",
+    "x": 0.5824,
+    "y": 0.6514
+   }
+  ],
+  "labelsGeschat": true
+ },
+ {
+  "id": "H3_022_2",
+  "bestand": "H3_022_2.jpg",
+  "b": 574,
+  "h": 678,
+  "bron": "H3 dia 22",
+  "hoofdstuk": 3,
+  "weefsel": "em-desmosoom",
+  "kleuring": "EM",
+  "structuren": [
+   {
+    "id": "desmosoom",
+    "x": 0.5366,
+    "y": 0.4592
+   }
+  ],
+  "labelsGeschat": true
+ },
+ {
+  "id": "H4_016_1",
+  "bestand": "H4_016_1.jpg",
+  "b": 485,
+  "h": 465,
+  "bron": "H4 dia 16",
+  "hoofdstuk": 4,
+  "weefsel": "em-microvilli",
+  "kleuring": "EM",
+  "structuren": [
+   {
+    "id": "microvilli",
+    "x": 0.55,
+    "y": 0.3
+   }
+  ],
+  "labelsGeschat": true
+ },
+ {
+  "id": "H4_018_1",
+  "bestand": "H4_018_1.jpg",
+  "b": 602,
+  "h": 392,
+  "bron": "H4 dia 18",
+  "hoofdstuk": 4,
+  "weefsel": "epitheel-pseudomeerlagig",
+  "teControleren": "De dia vermeldt de kleuring niet; ingeschat als toluïdineblauw.",
+  "kleuring": "toluïdineblauw",
+  "structuren": [
+   {
+    "id": "cilia",
+    "x": 0.43,
+    "y": 0.22
+   },
+   {
+    "id": "basale-plaat",
+    "x": 0.47,
+    "y": 0.26
+   },
+   {
+    "id": "slijmbekercel",
+    "x": 0.22,
+    "y": 0.52
+   },
+   {
+    "id": "basale-membraan",
+    "x": 0.4,
+    "y": 0.84
+   }
+  ],
+  "labelsGeschat": true
+ },
+ {
+  "id": "H4_019_1",
+  "bestand": "H4_019_1.jpg",
+  "b": 785,
+  "h": 575,
+  "bron": "H4 dia 19",
+  "hoofdstuk": 4,
+  "weefsel": "em-cilia",
+  "kleuring": "EM",
+  "structuren": [
+   {
+    "id": "cilia",
+    "x": 0.38,
+    "y": 0.35
+   },
+   {
+    "id": "basaal-lichaam",
+    "x": 0.69,
+    "y": 0.76
+   },
+   {
+    "id": "microvilli",
+    "x": 0.62,
+    "y": 0.55
+   }
+  ],
+  "maskers": [
+   {
+    "x": 0.62,
+    "y": 0.52,
+    "w": 0.07,
+    "h": 0.07
+   },
+   {
+    "x": 0.66,
+    "y": 0.77,
+    "w": 0.04,
+    "h": 0.05
+   }
+  ],
+  "labelsGeschat": true
+ },
+ {
+  "id": "H4_029_1",
+  "bestand": "H4_029_1.jpg",
+  "b": 289,
+  "h": 576,
+  "bron": "H4 dia 29",
+  "hoofdstuk": 4,
+  "weefsel": "epitheel-eenlagig-plaveisel",
+  "structuren": [
+   {
+    "id": "endotheel",
+    "x": 0.4,
+    "y": 0.2
+   },
+   {
+    "id": "endotheel",
+    "x": 0.31,
+    "y": 0.68
+   },
+   {
+    "id": "lumen",
+    "x": 0.55,
+    "y": 0.45
+   }
+  ],
+  "maskers": [
+   {
+    "x": 0.54,
+    "y": 0.4,
+    "w": 0.25,
+    "h": 0.055
+   }
+  ],
+  "labelsGeschat": true
+ },
+ {
+  "id": "H4_029_2",
+  "bestand": "H4_029_2.jpg",
+  "b": 1181,
+  "h": 381,
+  "bron": "H4 dia 29",
+  "hoofdstuk": 4,
+  "weefsel": "epitheel-eenlagig-plaveisel",
+  "kleuring": "H&E",
+  "structuren": [
+   {
+    "id": "mesotheel",
+    "x": 0.43,
+    "y": 0.2
+   },
+   {
+    "id": "adipocyt",
+    "x": 0.38,
+    "y": 0.65
+   }
+  ],
+  "labelsGeschat": true
+ },
+ {
+  "id": "H4_030_1",
+  "bestand": "H4_030_1.jpg",
+  "b": 755,
+  "h": 482,
+  "bron": "H4 dia 30",
+  "hoofdstuk": 4,
+  "weefsel": "epitheel-eenlagig-kubisch",
+  "orgaan": "nier",
+  "kleuring": "H&E",
+  "structuren": [
+   {
+    "id": "lumen",
+    "x": 0.5,
+    "y": 0.4651
+   },
+   {
+    "id": "kern",
+    "x": 0.49,
+    "y": 0.314
+   }
+  ],
+  "labelsGeschat": true
+ },
+ {
+  "id": "H4_030_2",
+  "bestand": "H4_030_2.jpg",
+  "b": 390,
+  "h": 578,
+  "bron": "H4 dia 30",
+  "hoofdstuk": 4,
+  "weefsel": "epitheel-eenlagig-kubisch",
+  "orgaan": "nier",
+  "structuren": [
+   {
+    "id": "lumen",
+    "x": 0.55,
+    "y": 0.35
+   }
+  ],
+  "labelsGeschat": true
+ },
+ {
+  "id": "H4_031_1",
+  "bestand": "H4_031_1.jpg",
+  "b": 701,
+  "h": 523,
+  "bron": "H4 dia 31",
+  "hoofdstuk": 4,
+  "weefsel": "epitheel-eenlagig-cilindrisch",
+  "kleuring": "H&E",
+  "structuren": [
+   {
+    "id": "kern",
+    "x": 0.25,
+    "y": 0.56
+   },
+   {
+    "id": "lumen",
+    "x": 0.2,
+    "y": 0.2
+   }
+  ],
+  "labelsGeschat": true
+ },
+ {
+  "id": "H4_031_2",
+  "bestand": "H4_031_2.jpg",
+  "b": 464,
+  "h": 379,
+  "bron": "H4 dia 31",
+  "hoofdstuk": 4,
+  "weefsel": "epitheel-eenlagig-cilindrisch",
+  "kleuring": "Masson",
+  "structuren": [
+   {
+    "id": "slijmbekercel",
+    "x": 0.63,
+    "y": 0.24
+   },
+   {
+    "id": "kern",
+    "x": 0.32,
+    "y": 0.55
+   },
+   {
+    "id": "borstelzoom",
+    "x": 0.2,
+    "y": 0.13
+   }
+  ],
+  "maskers": [
+   {
+    "x": 0.57,
+    "y": 0.27,
+    "w": 0.09,
+    "h": 0.09
+   }
+  ],
+  "labelsGeschat": true
+ },
+ {
+  "id": "H4_032_1",
+  "bestand": "H4_032_1.jpg",
+  "b": 787,
+  "h": 516,
+  "bron": "H4 dia 32",
+  "hoofdstuk": 4,
+  "weefsel": "epitheel-eenlagig-cilindrisch",
+  "orgaan": "dunne darm",
+  "kleuring": "PAS",
+  "structuren": [
+   {
+    "id": "slijmbekercel",
+    "x": 0.5303,
+    "y": 0.5697
+   },
+   {
+    "id": "slijmbekercel",
+    "x": 0.7323,
+    "y": 0.3152
+   },
+   {
+    "id": "borstelzoom",
+    "x": 0.6111,
+    "y": 0.7636
+   },
+   {
+    "id": "lumen",
+    "x": 0.6465,
+    "y": 0.3394
+   }
+  ],
+  "maskers": [
+   {
+    "x": 0.4091,
+    "y": 0.3636,
+    "w": 0.101,
+    "h": 0.0606
+   },
+   {
+    "x": 0.3586,
+    "y": 0.7394,
+    "w": 0.1313,
+    "h": 0.0545
+   },
+   {
+    "x": 0,
+    "y": 0.8848,
+    "w": 0.0657,
+    "h": 0.1152
+   }
+  ],
+  "labelsGeschat": true
+ },
+ {
+  "id": "H4_033_1",
+  "bestand": "H4_033_1.jpg",
+  "b": 715,
+  "h": 562,
+  "bron": "H4 dia 33",
+  "hoofdstuk": 4,
+  "weefsel": "epitheel-pseudomeerlagig",
+  "orgaan": "luchtwegen",
+  "kleuring": "H&E",
+  "structuren": [
+   {
+    "id": "cilia",
+    "x": 0.57,
+    "y": 0.28
+   },
+   {
+    "id": "slijmbekercel",
+    "x": 0.62,
+    "y": 0.45
+   },
+   {
+    "id": "kern",
+    "x": 0.4,
+    "y": 0.62
+   }
+  ],
+  "labelsGeschat": true
+ },
+ {
+  "id": "H4_034_1",
+  "bestand": "H4_034_1.jpg",
+  "b": 615,
+  "h": 320,
+  "bron": "H4 dia 34",
+  "hoofdstuk": 4,
+  "weefsel": "epitheel-eenlagig-cilindrisch",
+  "kleuring": "H&E",
+  "structuren": [
+   {
+    "id": "lumen",
+    "x": 0.6,
+    "y": 0.15
+   },
+   {
+    "id": "kern",
+    "x": 0.42,
+    "y": 0.34
+   }
+  ],
+  "labelsGeschat": true
+ },
+ {
+  "id": "H4_037_1",
+  "bestand": "H4_037_1.jpg",
+  "b": 436,
+  "h": 531,
+  "bron": "H4 dia 37",
+  "hoofdstuk": 4,
+  "weefsel": "epitheel-meerlagig-plaveisel",
+  "structuren": [
+   {
+    "id": "kern-basaal",
+    "x": 0.45,
+    "y": 0.62
+   },
+   {
+    "id": "lumen",
+    "x": 0.3,
+    "y": 0.05
+   }
+  ],
+  "maskers": [
+   {
+    "x": 0,
+    "y": 0.93,
+    "w": 0.09,
+    "h": 0.07
+   }
+  ],
+  "labelsGeschat": true
+ },
+ {
+  "id": "H4_037_2",
+  "bestand": "H4_037_2.jpg",
+  "b": 524,
+  "h": 591,
+  "bron": "H4 dia 37",
+  "hoofdstuk": 4,
+  "weefsel": "epitheel-meerlagig-verhoornd",
+  "orgaan": "huid",
+  "kleuring": "H&E",
+  "structuren": [
+   {
+    "id": "hoornlaag",
+    "x": 0.45,
+    "y": 0.28
+   },
+   {
+    "id": "kern-basaal",
+    "x": 0.25,
+    "y": 0.9
+   }
+  ],
+  "maskers": [
+   {
+    "x": 0,
+    "y": 0.93,
+    "w": 0.09,
+    "h": 0.07
+   }
+  ],
+  "labelsGeschat": true
+ },
+ {
+  "id": "H4_038_1",
+  "bestand": "H4_038_1.jpg",
+  "b": 1200,
+  "h": 576,
+  "bron": "H4 dia 38",
+  "hoofdstuk": 4,
+  "weefsel": "epitheel-meerlagig-kubisch",
+  "orgaan": "zweetklier",
+  "kleuring": "H&E",
+  "structuren": [
+   {
+    "id": "lumen",
+    "x": 0.55,
+    "y": 0.52
+   },
+   {
+    "id": "afvoergang",
+    "x": 0.3,
+    "y": 0.3
+   }
+  ],
+  "labelsGeschat": true
+ },
+ {
+  "id": "H4_039_1",
+  "bestand": "H4_039_1.jpg",
+  "b": 632,
+  "h": 599,
+  "bron": "H4 dia 39",
+  "hoofdstuk": 4,
+  "weefsel": "epitheel-overgang",
+  "orgaan": "urinewegen",
+  "kleuring": "H&E",
+  "structuren": [
+   {
+    "id": "parapluucel",
+    "x": 0.37,
+    "y": 0.24
+   },
+   {
+    "id": "lumen",
+    "x": 0.5,
+    "y": 0.1
+   }
+  ],
+  "labelsGeschat": true
+ },
+ {
+  "id": "H4_039_2",
+  "bestand": "H4_039_2.jpg",
+  "b": 418,
+  "h": 482,
+  "bron": "H4 dia 39",
+  "hoofdstuk": 4,
+  "weefsel": "epitheel-overgang",
+  "orgaan": "urinewegen",
+  "kleuring": "H&E",
+  "structuren": [
+   {
+    "id": "parapluucel",
+    "x": 0.45,
+    "y": 0.22
+   },
+   {
+    "id": "kern-basaal",
+    "x": 0.3,
+    "y": 0.7
+   }
+  ],
+  "labelsGeschat": true
+ },
+ {
+  "id": "H4_040_1",
+  "bestand": "H4_040_1.jpg",
+  "b": 1200,
+  "h": 449,
+  "bron": "H4 dia 40",
+  "hoofdstuk": 4,
+  "weefsel": "epitheel-meerlagig-plaveisel",
+  "poll": true,
+  "kleuring": "H&E",
+  "structuren": [
+   {
+    "id": "lumen",
+    "x": 0.5,
+    "y": 0.08
+   }
+  ],
+  "labelsGeschat": true
+ },
+ {
+  "id": "H4_044_1",
+  "bestand": "H4_044_1.jpg",
+  "b": 504,
+  "h": 331,
+  "bron": "H4 dia 44",
+  "hoofdstuk": 4,
+  "weefsel": "metaplasie-barrett",
+  "orgaan": "slokdarm",
+  "kleuring": "H&E",
+  "structuren": [
+   {
+    "id": "metaplasie-cilindrisch",
+    "x": 0.3,
+    "y": 0.3
+   },
+   {
+    "id": "plaveiselepitheel",
+    "x": 0.88,
+    "y": 0.5
+   }
+  ],
+  "labelsGeschat": true
+ },
+ {
+  "id": "H4_045_1",
+  "bestand": "H4_045_1.jpg",
+  "b": 610,
+  "h": 738,
+  "bron": "H4 dia 45",
+  "hoofdstuk": 4,
+  "weefsel": "plaveiselcelcarcinoom",
+  "kleuring": "H&E",
+  "structuren": [
+   {
+    "id": "hoornparel",
+    "x": 0.35,
+    "y": 0.75
+   },
+   {
+    "id": "hoornparel",
+    "x": 0.8,
+    "y": 0.65
+   }
+  ],
+  "labelsGeschat": true
+ },
+ {
+  "id": "H4_045_2",
+  "bestand": "H4_045_2.jpg",
+  "b": 480,
+  "h": 339,
+  "bron": "H4 dia 45",
+  "hoofdstuk": 4,
+  "weefsel": "ihc-kern",
+  "kleuring": "IHC",
+  "structuren": [],
+  "labelsGeschat": true
+ },
+ {
+  "id": "H5_010_2",
+  "bestand": "H5_010_2.jpg",
+  "b": 401,
+  "h": 255,
+  "bron": "H5 dia 10",
+  "hoofdstuk": 5,
+  "weefsel": "slijmbekercellen",
+  "kleuring": "H&E",
+  "structuren": [
+   {
+    "id": "slijmbekercel",
+    "x": 0.3,
+    "y": 0.25
+   },
+   {
+    "id": "slijmbekercel",
+    "x": 0.78,
+    "y": 0.25
+   }
+  ],
+  "labelsGeschat": true
+ },
+ {
+  "id": "H5_015_1",
+  "bestand": "H5_015_1.jpg",
+  "b": 700,
+  "h": 522,
+  "bron": "H5 dia 15",
+  "hoofdstuk": 5,
+  "weefsel": "klier-sereus",
+  "teControleren": "Kleuring niet vermeld op de dia.",
+  "structuren": [
+   {
+    "id": "acinus-sereus",
+    "x": 0.45,
+    "y": 0.45
+   }
+  ],
+  "labelsGeschat": true
+ },
+ {
+  "id": "H5_016_1",
+  "bestand": "H5_016_1.jpg",
+  "b": 1020,
+  "h": 670,
+  "bron": "H5 dia 16",
+  "hoofdstuk": 5,
+  "weefsel": "klier-sereus",
+  "orgaan": "exocriene pancreas",
+  "kleuring": "H&E",
+  "structuren": [
+   {
+    "id": "acinus-sereus",
+    "x": 0.3788,
+    "y": 0.5938
+   },
+   {
+    "id": "secretiekorrels",
+    "x": 0.2677,
+    "y": 0.3646
+   },
+   {
+    "id": "afvoergang",
+    "x": 0.7222,
+    "y": 0.7083
+   }
+  ],
+  "maskers": [
+   {
+    "x": 0.3283,
+    "y": 0.3021,
+    "w": 0.0707,
+    "h": 0.0938
+   },
+   {
+    "x": 0.6616,
+    "y": 0.5833,
+    "w": 0.0707,
+    "h": 0.0833
+   }
+  ],
+  "labelsGeschat": true
+ },
+ {
+  "id": "H5_017_1",
+  "bestand": "H5_017_1.jpg",
+  "b": 435,
+  "h": 656,
+  "bron": "H5 dia 17",
+  "hoofdstuk": 5,
+  "weefsel": "klier-muceus",
+  "kleuring": "H&E",
+  "structuren": [
+   {
+    "id": "acinus-muceus",
+    "x": 0.4,
+    "y": 0.45
+   },
+   {
+    "id": "afvoergang",
+    "x": 0.68,
+    "y": 0.86
+   }
+  ],
+  "maskers": [
+   {
+    "x": 0,
+    "y": 0.94,
+    "w": 0.09,
+    "h": 0.06
+   }
+  ],
+  "labelsGeschat": true
+ },
+ {
+  "id": "H5_018_1",
+  "bestand": "H5_018_1.jpg",
+  "b": 1051,
+  "h": 686,
+  "bron": "H5 dia 18",
+  "hoofdstuk": 5,
+  "weefsel": "klier-muceus",
+  "orgaan": "maag",
+  "kleuring": "H&E",
+  "structuren": [
+   {
+    "id": "slijmbekercel",
+    "x": 0.0758,
+    "y": 0.2604
+   },
+   {
+    "id": "lumen",
+    "x": 0.3788,
+    "y": 0.3125
+   }
+  ],
+  "labelsGeschat": true
+ },
+ {
+  "id": "H5_019_1",
+  "bestand": "H5_019_1.jpg",
+  "b": 705,
+  "h": 498,
+  "bron": "H5 dia 19",
+  "hoofdstuk": 5,
+  "weefsel": "klier-gemengd",
+  "orgaan": "speekselklier",
+  "kleuring": "H&E",
+  "structuren": [
+   {
+    "id": "acinus-muceus",
+    "x": 0.26,
+    "y": 0.5
+   },
+   {
+    "id": "acinus-muceus",
+    "x": 0.36,
+    "y": 0.8
+   },
+   {
+    "id": "acinus-sereus",
+    "x": 0.6,
+    "y": 0.72
+   }
+  ],
+  "maskers": [
+   {
+    "x": 0.39,
+    "y": 0.22,
+    "w": 0.05,
+    "h": 0.06
+   },
+   {
+    "x": 0.76,
+    "y": 0.33,
+    "w": 0.05,
+    "h": 0.06
+   },
+   {
+    "x": 0.9,
+    "y": 0.56,
+    "w": 0.06,
+    "h": 0.07
+   },
+   {
+    "x": 0.24,
+    "y": 0.47,
+    "w": 0.04,
+    "h": 0.06
+   },
+   {
+    "x": 0.55,
+    "y": 0.44,
+    "w": 0.05,
+    "h": 0.07
+   },
+   {
+    "x": 0.34,
+    "y": 0.75,
+    "w": 0.05,
+    "h": 0.06
+   },
+   {
+    "x": 0,
+    "y": 0.9,
+    "w": 0.08,
+    "h": 0.1
+   }
+  ],
+  "labelsGeschat": true
+ },
+ {
+  "id": "H5_020_1",
+  "bestand": "H5_020_1.jpg",
+  "b": 1200,
+  "h": 956,
+  "bron": "H5 dia 20",
+  "hoofdstuk": 5,
+  "weefsel": "klier-gemengd",
+  "orgaan": "speekselklier",
+  "poll": true,
+  "kleuring": "H&E",
+  "structuren": [
+   {
+    "id": "acinus-muceus",
+    "x": 0.22,
+    "y": 0.5
+   },
+   {
+    "id": "acinus-muceus",
+    "x": 0.49,
+    "y": 0.5
+   },
+   {
+    "id": "acinus-sereus",
+    "x": 0.34,
+    "y": 0.76
+   },
+   {
+    "id": "acinus-sereus",
+    "x": 0.25,
+    "y": 0.28
+   },
+   {
+    "id": "afvoergang",
+    "x": 0.76,
+    "y": 0.41
+   },
+   {
+    "id": "adipocyt",
+    "x": 0.8,
+    "y": 0.6
+   }
+  ],
+  "labelsGeschat": true
+ },
+ {
+  "id": "H5_024_2",
+  "bestand": "H5_024_2.jpg",
+  "b": 624,
+  "h": 467,
+  "bron": "H5 dia 24",
+  "hoofdstuk": 5,
+  "weefsel": "klier-talg",
+  "orgaan": "huid",
+  "structuren": [
+   {
+    "id": "talgcel",
+    "x": 0.5,
+    "y": 0.4
+   },
+   {
+    "id": "talgcel",
+    "x": 0.35,
+    "y": 0.65
+   }
+  ],
+  "labelsGeschat": true
+ },
+ {
+  "id": "H5_025_2",
+  "bestand": "H5_025_2.jpg",
+  "b": 587,
+  "h": 388,
+  "bron": "H5 dia 25",
+  "hoofdstuk": 5,
+  "weefsel": "klier-apocrien",
+  "orgaan": "melkklier",
+  "kleuring": "H&E",
+  "structuren": [
+   {
+    "id": "apicale-snuit",
+    "x": 0.63,
+    "y": 0.65
+   },
+   {
+    "id": "lumen",
+    "x": 0.45,
+    "y": 0.45
+   }
+  ],
+  "labelsGeschat": true
+ },
+ {
+  "id": "H5_026_1",
+  "bestand": "H5_026_1.jpg",
+  "b": 625,
+  "h": 627,
+  "bron": "H5 dia 26",
+  "hoofdstuk": 5,
+  "weefsel": "em-myoepitheel",
+  "kleuring": "EM",
+  "structuren": [
+   {
+    "id": "myoepitheelcel",
+    "x": 0.68,
+    "y": 0.7
+   }
+  ],
+  "maskers": [
+   {
+    "x": 0.6,
+    "y": 0.67,
+    "w": 0.13,
+    "h": 0.08
+   }
+  ],
+  "labelsGeschat": true
+ },
+ {
+  "id": "H5_032_1",
+  "bestand": "H5_032_1.jpg",
+  "b": 560,
+  "h": 859,
+  "bron": "H5 dia 32",
+  "hoofdstuk": 5,
+  "weefsel": "em-steroidcel",
+  "kleuring": "EM",
+  "structuren": [
+   {
+    "id": "glad-er",
+    "x": 0.2,
+    "y": 0.33
+   },
+   {
+    "id": "mitochondrie",
+    "x": 0.42,
+    "y": 0.55
+   },
+   {
+    "id": "vetdruppel",
+    "x": 0.7,
+    "y": 0.72
+   }
+  ],
+  "maskers": [
+   {
+    "x": 0.15,
+    "y": 0.27,
+    "w": 0.13,
+    "h": 0.05
+   },
+   {
+    "x": 0.76,
+    "y": 0.42,
+    "w": 0.08,
+    "h": 0.05
+   },
+   {
+    "x": 0.38,
+    "y": 0.54,
+    "w": 0.08,
+    "h": 0.05
+   },
+   {
+    "x": 0.47,
+    "y": 0.65,
+    "w": 0.09,
+    "h": 0.05
+   },
+   {
+    "x": 0.67,
+    "y": 0.71,
+    "w": 0.08,
+    "h": 0.05
+   },
+   {
+    "x": 0.1,
+    "y": 0.9,
+    "w": 0.1,
+    "h": 0.06
+   }
+  ],
+  "labelsGeschat": true
+ },
+ {
+  "id": "H5_032_2",
+  "bestand": "H5_032_2.jpg",
+  "b": 520,
+  "h": 250,
+  "bron": "H5 dia 32",
+  "hoofdstuk": 5,
+  "weefsel": "endocrien-steroid",
+  "kleuring": "H&E",
+  "structuren": [
+   {
+    "id": "vacuolair-cytoplasma",
+    "x": 0.65,
+    "y": 0.2
+   }
+  ],
+  "labelsGeschat": true
+ },
+ {
+  "id": "H5_033_1",
+  "bestand": "H5_033_1.jpg",
+  "b": 417,
+  "h": 378,
+  "bron": "H5 dia 33",
+  "hoofdstuk": 5,
+  "weefsel": "endocrien-proteine",
+  "kleuring": "H&E",
+  "structuren": [
+   {
+    "id": "granulair-cytoplasma",
+    "x": 0.45,
+    "y": 0.55
+   }
+  ],
+  "labelsGeschat": true
+ },
+ {
+  "id": "H6_007_1",
+  "bestand": "H6_007_1.jpg",
+  "b": 800,
+  "h": 528,
+  "bron": "H6 dia 7",
+  "hoofdstuk": 6,
+  "weefsel": "mesenchym",
+  "kleuring": "H&E",
+  "structuren": [
+   {
+    "id": "mesenchymcel",
+    "x": 0.43,
+    "y": 0.5
+   }
+  ],
+  "labelsGeschat": true
+ },
+ {
+  "id": "H6_012_1",
+  "bestand": "H6_012_1.jpg",
+  "b": 653,
+  "h": 453,
+  "bron": "H6 dia 12",
+  "hoofdstuk": 6,
+  "weefsel": "bw-losmazig",
+  "herken": false,
+  "structuren": [
+   {
+    "id": "fibroblast",
+    "x": 0.455,
+    "y": 0.5
+   },
+   {
+    "id": "fibroblast",
+    "x": 0.7,
+    "y": 0.73
+   }
+  ],
+  "labelsGeschat": true
+ },
+ {
+  "id": "H6_013_1",
+  "bestand": "H6_013_1.jpg",
+  "b": 524,
+  "h": 391,
+  "bron": "H6 dia 13",
+  "hoofdstuk": 6,
+  "weefsel": "bw-dens-geordend",
+  "kleuring": "H&E",
+  "structuren": [
+   {
+    "id": "fibroblast",
+    "x": 0.6947,
+    "y": 0.1702
+   }
+  ],
+  "maskers": [
+   {
+    "x": 0.5684,
+    "y": 0.0638,
+    "w": 0.1474,
+    "h": 0.0957
+   },
+   {
+    "x": 0,
+    "y": 0.8936,
+    "w": 0.0842,
+    "h": 0.1064
+   }
+  ],
+  "labelsGeschat": true
+ },
+ {
+  "id": "H6_016_1",
+  "bestand": "H6_016_1.jpg",
+  "b": 656,
+  "h": 405,
+  "bron": "H6 dia 16",
+  "hoofdstuk": 6,
+  "weefsel": "em-collageen",
+  "kleuring": "EM",
+  "structuren": [
+   {
+    "id": "collageenfibril",
+    "x": 0.3,
+    "y": 0.45
+   },
+   {
+    "id": "collageenfibril",
+    "x": 0.72,
+    "y": 0.4
+   }
+  ],
+  "labelsGeschat": true
+ },
+ {
+  "id": "H6_017_1",
+  "bestand": "H6_017_1.jpg",
+  "b": 877,
+  "h": 658,
+  "bron": "H6 dia 17",
+  "hoofdstuk": 6,
+  "weefsel": "kleuring-masson",
+  "orgaan": "long (bronchiole)",
+  "kleuring": "Masson",
+  "structuren": [
+   {
+    "id": "collageen",
+    "x": 0.2,
+    "y": 0.55
+   },
+   {
+    "id": "lumen",
+    "x": 0.45,
+    "y": 0.45
+   },
+   {
+    "id": "glad-spier",
+    "x": 0.76,
+    "y": 0.35
+   }
+  ],
+  "labelsGeschat": true
+ },
+ {
+  "id": "H6_018_1",
+  "bestand": "H6_018_1.jpg",
+  "b": 800,
+  "h": 462,
+  "bron": "H6 dia 18",
+  "hoofdstuk": 6,
+  "weefsel": "bw-reticulair",
+  "orgaan": "lever",
+  "kleuring": "zilver",
+  "structuren": [
+   {
+    "id": "reticulaire-vezel",
+    "x": 0.3,
+    "y": 0.7
+   }
+  ],
+  "labelsGeschat": true
+ },
+ {
+  "id": "H6_019_1",
+  "bestand": "H6_019_1.jpg",
+  "b": 1200,
+  "h": 900,
+  "bron": "H6 dia 19",
+  "hoofdstuk": 6,
+  "weefsel": "bw-reticulair",
+  "kleuring": "zilver",
+  "structuren": [
+   {
+    "id": "reticulaire-vezel",
+    "x": 0.46,
+    "y": 0.45
+   }
+  ],
+  "maskers": [
+   {
+    "x": 0.025,
+    "y": 0.025,
+    "w": 0.3,
+    "h": 0.09
+   },
+   {
+    "x": 0.05,
+    "y": 0.32,
+    "w": 0.2,
+    "h": 0.11
+   }
+  ],
+  "labelsGeschat": true
+ },
+ {
+  "id": "H6_023_1",
+  "bestand": "H6_023_1.jpg",
+  "b": 432,
+  "h": 286,
+  "bron": "H6 dia 23",
+  "hoofdstuk": 6,
+  "weefsel": "kleuring-elastica",
+  "orgaan": "arteriewand",
+  "kleuring": "elastica",
+  "structuren": [
+   {
+    "id": "elastisch",
+    "x": 0.35,
+    "y": 0.47
+   }
+  ],
+  "labelsGeschat": true
+ },
+ {
+  "id": "H6_023_3",
+  "bestand": "H6_023_3.jpg",
+  "b": 512,
+  "h": 483,
+  "bron": "H6 dia 23",
+  "hoofdstuk": 6,
+  "weefsel": "bw-dens-elastisch",
+  "examenfoto": "De golvende elastische vezels op H&E: klassieke vraag over het ligamentum flavum.",
+  "kleuring": "H&E",
+  "structuren": [
+   {
+    "id": "elastisch",
+    "x": 0.5,
+    "y": 0.45
+   }
+  ],
+  "labelsGeschat": true
+ },
+ {
+  "id": "H6_029_1",
+  "bestand": "H6_029_1.jpg",
+  "b": 557,
+  "h": 522,
+  "bron": "H6 dia 29",
+  "hoofdstuk": 6,
+  "weefsel": "bw-losmazig",
+  "kleuring": "H&E",
+  "structuren": [
+   {
+    "id": "bloedvat",
+    "x": 0.66,
+    "y": 0.87
+   },
+   {
+    "id": "collageen",
+    "x": 0.2,
+    "y": 0.4
+   }
+  ],
+  "labelsGeschat": true
+ },
+ {
+  "id": "H6_029_2",
+  "bestand": "H6_029_2.jpg",
+  "b": 399,
+  "h": 399,
+  "bron": "H6 dia 29",
+  "hoofdstuk": 6,
+  "weefsel": "bw-dens-ongeordend",
+  "kleuring": "H&E",
+  "structuren": [
+   {
+    "id": "collageen",
+    "x": 0.2,
+    "y": 0.2
+   },
+   {
+    "id": "collageen",
+    "x": 0.55,
+    "y": 0.5
+   }
+  ],
+  "labelsGeschat": true
+ },
+ {
+  "id": "H6_031_1",
+  "bestand": "H6_031_1.jpg",
+  "b": 300,
+  "h": 376,
+  "bron": "H6 dia 31",
+  "hoofdstuk": 6,
+  "weefsel": "bw-dens-geordend",
+  "orgaan": "pees",
+  "kleuring": "Van Gieson",
+  "structuren": [
+   {
+    "id": "collageen",
+    "x": 0.12,
+    "y": 0.2021
+   },
+   {
+    "id": "skeletspier",
+    "x": 0.8,
+    "y": 0.5213
+   }
+  ],
+  "maskers": [
+   {
+    "x": 0.08,
+    "y": 0.3404,
+    "w": 0.32,
+    "h": 0.0532
+   },
+   {
+    "x": 0.72,
+    "y": 0.766,
+    "w": 0.2,
+    "h": 0.0957
+   },
+   {
+    "x": 0.16,
+    "y": 0.8936,
+    "w": 0.34,
+    "h": 0.0532
+   }
+  ],
+  "labelsGeschat": true
+ },
+ {
+  "id": "H6_031_2",
+  "bestand": "H6_031_2.jpg",
+  "b": 300,
+  "h": 376,
+  "bron": "H6 dia 31",
+  "hoofdstuk": 6,
+  "weefsel": "bw-dens-ongeordend",
+  "orgaan": "borst",
+  "kleuring": "H&E",
+  "structuren": [
+   {
+    "id": "collageen",
+    "x": 0.5,
+    "y": 0.2021
+   },
+   {
+    "id": "bloedvat",
+    "x": 0.72,
+    "y": 0.8511
+   }
+  ],
+  "maskers": [
+   {
+    "x": 0.5,
+    "y": 0.3511,
+    "w": 0.33,
+    "h": 0.0532
+   },
+   {
+    "x": 0.03,
+    "y": 0.734,
+    "w": 0.36,
+    "h": 0.0957
+   },
+   {
+    "x": 0.65,
+    "y": 0.7021,
+    "w": 0.3,
+    "h": 0.0532
+   }
+  ],
+  "labelsGeschat": true
+ },
+ {
+  "id": "H6_033_1",
+  "bestand": "H6_033_1.jpg",
+  "b": 799,
+  "h": 532,
+  "bron": "H6 dia 33",
+  "hoofdstuk": 6,
+  "weefsel": "bw-dens-geordend",
+  "orgaan": "pees",
+  "kleuring": "H&E",
+  "structuren": [
+   {
+    "id": "collageen",
+    "x": 0.25,
+    "y": 0.4
+   },
+   {
+    "id": "fibrocyt",
+    "x": 0.47,
+    "y": 0.3
+   }
+  ],
+  "labelsGeschat": true
+ },
+ {
+  "id": "H6_034_1",
+  "bestand": "H6_034_1.jpg",
+  "b": 873,
+  "h": 574,
+  "bron": "H6 dia 34",
+  "hoofdstuk": 6,
+  "weefsel": "bw-dens-ongeordend",
+  "kleuring": "H&E",
+  "structuren": [
+   {
+    "id": "fibroblast",
+    "x": 0.43,
+    "y": 0.14
+   },
+   {
+    "id": "bloedvat",
+    "x": 0.71,
+    "y": 0.15
+   },
+   {
+    "id": "collageen",
+    "x": 0.2,
+    "y": 0.3
+   }
+  ],
+  "maskers": [
+   {
+    "x": 0.56,
+    "y": 0.12,
+    "w": 0.05,
+    "h": 0.06
+   },
+   {
+    "x": 0.52,
+    "y": 0.65,
+    "w": 0.05,
+    "h": 0.06
+   }
+  ],
+  "labelsGeschat": true
+ },
+ {
+  "id": "H6_035_1",
+  "bestand": "H6_035_1.jpg",
+  "b": 599,
+  "h": 447,
+  "bron": "H6 dia 35",
+  "hoofdstuk": 6,
+  "weefsel": "bw-dens-elastisch",
+  "orgaan": "ligamentum flavum",
+  "kleuring": "H&E",
+  "structuren": [
+   {
+    "id": "elastisch",
+    "x": 0.4,
+    "y": 0.45
+   }
+  ],
+  "labelsGeschat": true
+ },
+ {
+  "id": "H6_035_2",
+  "bestand": "H6_035_2.jpg",
+  "b": 443,
+  "h": 295,
+  "bron": "H6 dia 35",
+  "hoofdstuk": 6,
+  "weefsel": "bw-dens-elastisch",
+  "orgaan": "aorta",
+  "kleuring": "orceïne",
+  "structuren": [
+   {
+    "id": "elastisch",
+    "x": 0.5,
+    "y": 0.55
+   }
+  ],
+  "labelsGeschat": true
+ },
+ {
+  "id": "H6_042_1",
+  "bestand": "H6_042_1.jpg",
+  "b": 1024,
+  "h": 768,
+  "bron": "H6 dia 42",
+  "hoofdstuk": 6,
+  "weefsel": "bw-mucoid",
+  "orgaan": "navelstreng",
+  "vergroting": "laag",
+  "kleuring": "H&E",
+  "structuren": [
+   {
+    "id": "bloedvat",
+    "x": 0.55,
+    "y": 0.22
+   },
+   {
+    "id": "gelei-wharton",
+    "x": 0.35,
+    "y": 0.4
+   }
+  ],
+  "labelsGeschat": true
+ },
+ {
+  "id": "H6_046_1",
+  "bestand": "H6_046_1.jpg",
+  "b": 620,
+  "h": 419,
+  "bron": "H6 dia 46",
+  "hoofdstuk": 6,
+  "weefsel": "vet-wit",
+  "kleuring": "H&E",
+  "structuren": [
+   {
+    "id": "adipocyt",
+    "x": 0.2,
+    "y": 0.12
+   },
+   {
+    "id": "kern-adipocyt",
+    "x": 0.27,
+    "y": 0.72
+   }
+  ],
+  "maskers": [
+   {
+    "x": 0.4,
+    "y": 0.07,
+    "w": 0.22,
+    "h": 0.07
+   },
+   {
+    "x": 0.15,
+    "y": 0.59,
+    "w": 0.11,
+    "h": 0.07
+   },
+   {
+    "x": 0.57,
+    "y": 0.88,
+    "w": 0.33,
+    "h": 0.06
+   }
+  ],
+  "labelsGeschat": true
+ },
+ {
+  "id": "H6_047_1",
+  "bestand": "H6_047_1.jpg",
+  "b": 650,
+  "h": 489,
+  "bron": "H6 dia 47",
+  "hoofdstuk": 6,
+  "weefsel": "vet-wit",
+  "kleuring": "Masson",
+  "structuren": [
+   {
+    "id": "bindweefselseptum",
+    "x": 0.62,
+    "y": 0.62
+   },
+   {
+    "id": "adipocyt",
+    "x": 0.575,
+    "y": 0.335
+   },
+   {
+    "id": "bloedvat",
+    "x": 0.28,
+    "y": 0.09
+   }
+  ],
+  "maskers": [
+   {
+    "x": 0.24,
+    "y": 0.07,
+    "w": 0.09,
+    "h": 0.06
+   },
+   {
+    "x": 0.72,
+    "y": 0.19,
+    "w": 0.18,
+    "h": 0.1
+   },
+   {
+    "x": 0.12,
+    "y": 0.35,
+    "w": 0.18,
+    "h": 0.1
+   },
+   {
+    "x": 0.41,
+    "y": 0.44,
+    "w": 0.2,
+    "h": 0.1
+   },
+   {
+    "x": 0.6,
+    "y": 0.83,
+    "w": 0.2,
+    "h": 0.1
+   }
+  ],
+  "labelsGeschat": true
+ },
+ {
+  "id": "H6_049_1",
+  "bestand": "H6_049_1.jpg",
+  "b": 406,
+  "h": 600,
+  "bron": "H6 dia 49",
+  "hoofdstuk": 6,
+  "weefsel": "vet-bruin",
+  "kleuring": "H&E",
+  "structuren": [
+   {
+    "id": "bruine-vetcel",
+    "x": 0.45,
+    "y": 0.45
+   }
+  ],
+  "labelsGeschat": true
+ },
+ {
+  "id": "H6_050_1a",
+  "bestand": "H6_050_1a.jpg",
+  "b": 524,
+  "h": 700,
+  "bron": "H6 dia 50",
+  "hoofdstuk": 6,
+  "weefsel": "vet-bruin",
+  "kleuring": "H&E",
+  "structuren": [
+   {
+    "id": "bruine-vetcel",
+    "x": 0.4583,
+    "y": 0.5515
+   }
+  ],
+  "maskers": [
+   {
+    "x": 0.8125,
+    "y": 0.6856,
+    "w": 0.0833,
+    "h": 0.0722
+   },
+   {
+    "x": 0,
+    "y": 0.9124,
+    "w": 0.0833,
+    "h": 0.0825
+   },
+   {
+    "x": 0.8333,
+    "y": 0.634,
+    "w": 0.0937,
+    "h": 0.0722
+   }
+  ],
+  "labelsGeschat": true
+ },
+ {
+  "id": "H6_050_1b",
+  "bestand": "H6_050_1b.jpg",
+  "b": 530,
+  "h": 700,
+  "bron": "H6 dia 50",
+  "hoofdstuk": 6,
+  "weefsel": "em-bruin-vet",
+  "kleuring": "EM",
+  "structuren": [
+   {
+    "id": "vetdruppel",
+    "x": 0.3299,
+    "y": 0.2732
+   },
+   {
+    "id": "mitochondrie",
+    "x": 0.433,
+    "y": 0.7268
+   }
+  ],
+  "maskers": [
+   {
+    "x": 0.3093,
+    "y": 0.0052,
+    "w": 0.0825,
+    "h": 0.0619
+   },
+   {
+    "x": 0.7216,
+    "y": 0.1598,
+    "w": 0.0825,
+    "h": 0.0619
+   },
+   {
+    "x": 0.268,
+    "y": 0.2474,
+    "w": 0.1031,
+    "h": 0.0722
+   },
+   {
+    "x": 0.7835,
+    "y": 0.4897,
+    "w": 0.0825,
+    "h": 0.0619
+   },
+   {
+    "x": 0.2268,
+    "y": 0.7268,
+    "w": 0.1031,
+    "h": 0.0722
+   },
+   {
+    "x": 0.4742,
+    "y": 0.6649,
+    "w": 0.1649,
+    "h": 0.0619
+   },
+   {
+    "x": 0.0206,
+    "y": 0.9124,
+    "w": 0.1031,
+    "h": 0.0825
+   }
+  ],
+  "labelsGeschat": true
+ },
+ {
+  "id": "H6_053_1",
+  "bestand": "H6_053_1.jpg",
+  "b": 512,
+  "h": 384,
+  "bron": "H6 dia 53",
+  "hoofdstuk": 6,
+  "weefsel": "kraakbeen-hyalien",
+  "kleuring": "H&E",
+  "structuren": [
+   {
+    "id": "chondrocyt",
+    "x": 0.62,
+    "y": 0.36
+   },
+   {
+    "id": "perichondrium",
+    "x": 0.5,
+    "y": 0.04
+   },
+   {
+    "id": "kraakbeenmatrix",
+    "x": 0.47,
+    "y": 0.55
+   }
+  ],
+  "labelsGeschat": true
+ },
+ {
+  "id": "H6_055_1",
+  "bestand": "H6_055_1.jpg",
+  "b": 388,
+  "h": 480,
+  "bron": "H6 dia 55",
+  "hoofdstuk": 6,
+  "weefsel": "kraakbeen-hyalien",
+  "kleuring": "H&E",
+  "structuren": [
+   {
+    "id": "perichondrium",
+    "x": 0.93,
+    "y": 0.25
+   },
+   {
+    "id": "isogene-groep",
+    "x": 0.58,
+    "y": 0.58
+   },
+   {
+    "id": "kraakbeenmatrix",
+    "x": 0.62,
+    "y": 0.42
+   }
+  ],
+  "maskers": [
+   {
+    "x": 0.9,
+    "y": 0.08,
+    "w": 0.07,
+    "h": 0.07
+   },
+   {
+    "x": 0.37,
+    "y": 0.37,
+    "w": 0.07,
+    "h": 0.07
+   },
+   {
+    "x": 0.57,
+    "y": 0.4,
+    "w": 0.07,
+    "h": 0.07
+   },
+   {
+    "x": 0.1,
+    "y": 0.85,
+    "w": 0.07,
+    "h": 0.06
+   }
+  ],
+  "labelsGeschat": true
+ },
+ {
+  "id": "H6_056_2",
+  "bestand": "H6_056_2.jpg",
+  "b": 432,
+  "h": 576,
+  "bron": "H6 dia 56",
+  "hoofdstuk": 6,
+  "weefsel": "kraakbeen-hyalien",
+  "kleuring": "H&E",
+  "structuren": [
+   {
+    "id": "chondrocyt",
+    "x": 0.54,
+    "y": 0.165
+   },
+   {
+    "id": "chondroplast",
+    "x": 0.65,
+    "y": 0.375
+   }
+  ],
+  "labelsGeschat": true
+ },
+ {
+  "id": "H6_059_1",
+  "bestand": "H6_059_1.jpg",
+  "b": 332,
+  "h": 500,
+  "bron": "H6 dia 59",
+  "hoofdstuk": 6,
+  "weefsel": "kraakbeen-hyalien",
+  "kleuring": "H&E",
+  "structuren": [
+   {
+    "id": "isogene-groep",
+    "x": 0.45,
+    "y": 0.28
+   },
+   {
+    "id": "chondrocyt",
+    "x": 0.5,
+    "y": 0.95
+   }
+  ],
+  "labelsGeschat": true
+ },
+ {
+  "id": "H6_059_2",
+  "bestand": "H6_059_2.jpg",
+  "b": 462,
+  "h": 663,
+  "bron": "H6 dia 59",
+  "hoofdstuk": 6,
+  "weefsel": "kraakbeen-elastisch",
+  "kleuring": "H&E",
+  "structuren": [
+   {
+    "id": "elastisch",
+    "x": 0.4,
+    "y": 0.55
+   },
+   {
+    "id": "chondrocyt",
+    "x": 0.5,
+    "y": 0.39
+   },
+   {
+    "id": "perichondrium",
+    "x": 0.25,
+    "y": 0.92
+   }
+  ],
+  "maskers": [
+   {
+    "x": 0.14,
+    "y": 0.06,
+    "w": 0.42,
+    "h": 0.045
+   },
+   {
+    "x": 0.62,
+    "y": 0.02,
+    "w": 0.33,
+    "h": 0.07
+   },
+   {
+    "x": 0.01,
+    "y": 0.85,
+    "w": 0.32,
+    "h": 0.05
+   },
+   {
+    "x": 0.66,
+    "y": 0.82,
+    "w": 0.32,
+    "h": 0.075
+   },
+   {
+    "x": 0.52,
+    "y": 0.93,
+    "w": 0.42,
+    "h": 0.055
+   }
+  ],
+  "labelsGeschat": true
+ },
+ {
+  "id": "H6_059_3",
+  "bestand": "H6_059_3.jpg",
+  "b": 320,
+  "h": 427,
+  "bron": "H6 dia 59",
+  "hoofdstuk": 6,
+  "weefsel": "kraakbeen-fibreus",
+  "kleuring": "H&E",
+  "structuren": [
+   {
+    "id": "chondrocyt",
+    "x": 0.07,
+    "y": 0.74
+   },
+   {
+    "id": "collageen",
+    "x": 0.65,
+    "y": 0.55
+   }
+  ],
+  "maskers": [
+   {
+    "x": 0.04,
+    "y": 0.36,
+    "w": 0.25,
+    "h": 0.1
+   },
+   {
+    "x": 0.6,
+    "y": 0.72,
+    "w": 0.4,
+    "h": 0.1
+   }
+  ],
+  "labelsGeschat": true
+ },
+ {
+  "id": "H6_062_1",
+  "bestand": "H6_062_1.jpg",
+  "b": 490,
+  "h": 788,
+  "bron": "H6 dia 62",
+  "hoofdstuk": 6,
+  "weefsel": "kraakbeen-hyalien",
+  "kleuring": "H&E",
+  "structuren": [
+   {
+    "id": "perichondrium",
+    "x": 0.4702,
+    "y": 0.09
+   },
+   {
+    "id": "chondrocyt",
+    "x": 0.3775,
+    "y": 0.29
+   },
+   {
+    "id": "kraakbeenmatrix",
+    "x": 0.2715,
+    "y": 0.56
+   }
+  ],
+  "labelsGeschat": true
+ },
+ {
+  "id": "H6_066_1",
+  "bestand": "H6_066_1.jpg",
+  "b": 400,
+  "h": 470,
+  "bron": "H6 dia 66",
+  "hoofdstuk": 6,
+  "weefsel": "kraakbeen-hyalien",
+  "orgaan": "trachea",
+  "teControleren": "De omcirkelde isogene groep op de dia is afgedekt tot je geantwoord hebt.",
+  "kleuring": "H&E",
+  "structuren": [
+   {
+    "id": "isogene-groep",
+    "x": 0.34,
+    "y": 0.6064
+   },
+   {
+    "id": "territoriale-matrix",
+    "x": 0.72,
+    "y": 0.383
+   },
+   {
+    "id": "interterritoriale-matrix",
+    "x": 0.76,
+    "y": 0.6915
+   }
+  ],
+  "maskers": [
+   {
+    "x": 0.49,
+    "y": 0.2447,
+    "w": 0.32,
+    "h": 0.0479
+   },
+   {
+    "x": 0.18,
+    "y": 0.4362,
+    "w": 0.32,
+    "h": 0.0479
+   },
+   {
+    "x": 0.58,
+    "y": 0.7553,
+    "w": 0.38,
+    "h": 0.0479
+   }
+  ],
+  "labelsGeschat": true
+ },
+ {
+  "id": "H6_070_1",
+  "bestand": "H6_070_1.jpg",
+  "b": 1000,
+  "h": 692,
+  "bron": "H6 dia 70",
+  "hoofdstuk": 6,
+  "weefsel": "kraakbeen-hyalien",
+  "poll": true,
+  "kleuring": "Masson",
+  "structuren": [
+   {
+    "id": "perichondrium",
+    "x": 0.35,
+    "y": 0.14
+   },
+   {
+    "id": "chondrocyt",
+    "x": 0.6,
+    "y": 0.65
+   }
+  ],
+  "labelsGeschat": true
+ },
+ {
+  "id": "H7_012_1",
+  "bestand": "H7_012_1.jpg",
+  "b": 523,
+  "h": 844,
+  "bron": "H7 dia 12",
+  "hoofdstuk": 7,
+  "weefsel": "bot-geslepen",
+  "structuren": [
+   {
+    "id": "osteoplast",
+    "x": 0.32,
+    "y": 0.46
+   },
+   {
+    "id": "canaliculi",
+    "x": 0.8,
+    "y": 0.62
+   }
+  ],
+  "maskers": [
+   {
+    "x": 0.45,
+    "y": 0.32,
+    "w": 0.07,
+    "h": 0.05
+   },
+   {
+    "x": 0.35,
+    "y": 0.76,
+    "w": 0.06,
+    "h": 0.05
+   },
+   {
+    "x": 0.82,
+    "y": 0.72,
+    "w": 0.06,
+    "h": 0.05
+   }
+  ],
+  "labelsGeschat": true
+ },
+ {
+  "id": "H7_013_1",
+  "bestand": "H7_013_1.jpg",
+  "b": 599,
+  "h": 433,
+  "bron": "H7 dia 13",
+  "hoofdstuk": 7,
+  "weefsel": "bot-fibreus",
+  "kleuring": "H&E",
+  "herken": false,
+  "structuren": [
+   {
+    "id": "osteoblast",
+    "x": 0.27,
+    "y": 0.43
+   },
+   {
+    "id": "osteocyt",
+    "x": 0.345,
+    "y": 0.31
+   },
+   {
+    "id": "osteoid",
+    "x": 0.44,
+    "y": 0.32
+   },
+   {
+    "id": "cementlijn",
+    "x": 0.52,
+    "y": 0.235
+   },
+   {
+    "id": "osseine",
+    "x": 0.56,
+    "y": 0.12
+   }
+  ],
+  "maskers": [
+   {
+    "x": 0.245,
+    "y": 0.25,
+    "w": 0.04,
+    "h": 0.07
+   },
+   {
+    "x": 0.325,
+    "y": 0.11,
+    "w": 0.04,
+    "h": 0.07
+   },
+   {
+    "x": 0.43,
+    "y": 0.12,
+    "w": 0.04,
+    "h": 0.07
+   },
+   {
+    "x": 0.5,
+    "y": 0.05,
+    "w": 0.045,
+    "h": 0.07
+   },
+   {
+    "x": 0.695,
+    "y": 0.045,
+    "w": 0.045,
+    "h": 0.075
+   }
+  ],
+  "labelsGeschat": true
+ },
+ {
+  "id": "H7_014_1",
+  "bestand": "H7_014_1.jpg",
+  "b": 524,
+  "h": 814,
+  "bron": "H7 dia 14",
+  "hoofdstuk": 7,
+  "weefsel": "bot-fibreus",
+  "herken": false,
+  "structuren": [
+   {
+    "id": "osteoclast",
+    "x": 0.7,
+    "y": 0.4
+   },
+   {
+    "id": "howship",
+    "x": 0.73,
+    "y": 0.69
+   }
+  ],
+  "maskers": [
+   {
+    "x": 0.82,
+    "y": 0.07,
+    "w": 0.14,
+    "h": 0.05
+   },
+   {
+    "x": 0.46,
+    "y": 0.29,
+    "w": 0.11,
+    "h": 0.05
+   },
+   {
+    "x": 0.82,
+    "y": 0.59,
+    "w": 0.14,
+    "h": 0.05
+   },
+   {
+    "x": 0.27,
+    "y": 0.96,
+    "w": 0.11,
+    "h": 0.04
+   }
+  ],
+  "labelsGeschat": true
+ },
+ {
+  "id": "H7_015_1",
+  "bestand": "H7_015_1.jpg",
+  "b": 504,
+  "h": 672,
+  "bron": "H7 dia 15",
+  "hoofdstuk": 7,
+  "weefsel": "bot-fibreus",
+  "kleuring": "H&E",
+  "herken": false,
+  "structuren": [
+   {
+    "id": "osteoclast",
+    "x": 0.82,
+    "y": 0.31
+   },
+   {
+    "id": "osteoblast",
+    "x": 0.13,
+    "y": 0.68
+   }
+  ],
+  "maskers": [
+   {
+    "x": 0.84,
+    "y": 0.34,
+    "w": 0.16,
+    "h": 0.045
+   },
+   {
+    "x": 0.24,
+    "y": 0.655,
+    "w": 0.2,
+    "h": 0.045
+   }
+  ],
+  "labelsGeschat": true
+ },
+ {
+  "id": "H7_016_1",
+  "bestand": "H7_016_1.jpg",
+  "b": 799,
+  "h": 530,
+  "bron": "H7 dia 16",
+  "hoofdstuk": 7,
+  "weefsel": "bot-spongieus",
+  "poll": true,
+  "kleuring": "H&E",
+  "structuren": [
+   {
+    "id": "osteocyt",
+    "x": 0.34,
+    "y": 0.47
+   },
+   {
+    "id": "osteoclast",
+    "x": 0.58,
+    "y": 0.27
+   },
+   {
+    "id": "osteoblast",
+    "x": 0.2,
+    "y": 0.55
+   }
+  ],
+  "labelsGeschat": true
+ },
+ {
+  "id": "H7_019_1",
+  "bestand": "H7_019_1.jpg",
+  "b": 506,
+  "h": 629,
+  "bron": "H7 dia 19",
+  "hoofdstuk": 7,
+  "weefsel": "bot-fibreus",
+  "kleuring": "H&E",
+  "structuren": [
+   {
+    "id": "osteocyt",
+    "x": 0.5051,
+    "y": 0.4588
+   }
+  ],
+  "maskers": [
+   {
+    "x": 0.9133,
+    "y": 0.9433,
+    "w": 0.0816,
+    "h": 0.0567
+   }
+  ],
+  "labelsGeschat": true
+ },
+ {
+  "id": "H7_019_3",
+  "bestand": "H7_019_3.jpg",
+  "b": 482,
+  "h": 603,
+  "bron": "H7 dia 19",
+  "hoofdstuk": 7,
+  "weefsel": "bot-compact",
+  "kleuring": "H&E",
+  "structuren": [
+   {
+    "id": "osteon",
+    "x": 0.285,
+    "y": 0.5309
+   },
+   {
+    "id": "havers",
+    "x": 0.3472,
+    "y": 0.4072
+   },
+   {
+    "id": "osteocyt",
+    "x": 0.5751,
+    "y": 0.3247
+   }
+  ],
+  "maskers": [
+   {
+    "x": 0.7617,
+    "y": 0.4072,
+    "w": 0.0829,
+    "h": 0.0619
+   },
+   {
+    "x": 0.3057,
+    "y": 0.6753,
+    "w": 0.0829,
+    "h": 0.0619
+   },
+   {
+    "x": 0.9067,
+    "y": 0.9433,
+    "w": 0.0933,
+    "h": 0.0567
+   },
+   {
+    "x": 0.5959,
+    "y": 0.4175,
+    "w": 0.342,
+    "h": 0.0361
+   },
+   {
+    "x": 0.1295,
+    "y": 0.6907,
+    "w": 0.3731,
+    "h": 0.0361
+   }
+  ],
+  "labelsGeschat": true
+ },
+ {
+  "id": "H7_020_1",
+  "bestand": "H7_020_1.jpg",
+  "b": 1075,
+  "h": 702,
+  "bron": "H7 dia 20",
+  "hoofdstuk": 7,
+  "weefsel": "bot-spongieus",
+  "kleuring": "H&E",
+  "structuren": [
+   {
+    "id": "trabekel",
+    "x": 0.4,
+    "y": 0.42
+   },
+   {
+    "id": "beenmerg",
+    "x": 0.5,
+    "y": 0.75
+   }
+  ],
+  "labelsGeschat": true
+ },
+ {
+  "id": "H7_030_1a",
+  "bestand": "H7_030_1a.jpg",
+  "b": 490,
+  "h": 700,
+  "bron": "H7 dia 30",
+  "hoofdstuk": 7,
+  "weefsel": "bot-compact",
+  "kleuring": "geslepen",
+  "structuren": [
+   {
+    "id": "havers",
+    "x": 0.53,
+    "y": 0.44
+   },
+   {
+    "id": "interstitiele-lamel",
+    "x": 0.6,
+    "y": 0.9
+   }
+  ],
+  "maskers": [
+   {
+    "x": 0.47,
+    "y": 0.41,
+    "w": 0.13,
+    "h": 0.09
+   },
+   {
+    "x": 0.12,
+    "y": 0.39,
+    "w": 0.1,
+    "h": 0.08
+   },
+   {
+    "x": 0.18,
+    "y": 0.79,
+    "w": 0.1,
+    "h": 0.09
+   },
+   {
+    "x": 0.58,
+    "y": 0.82,
+    "w": 0.12,
+    "h": 0.08
+   }
+  ],
+  "labelsGeschat": true
+ },
+ {
+  "id": "H7_030_1b",
+  "bestand": "H7_030_1b.jpg",
+  "b": 979,
+  "h": 686,
+  "bron": "H7 dia 30",
+  "hoofdstuk": 7,
+  "weefsel": "bot-compact",
+  "kleuring": "geslepen",
+  "herken": false,
+  "structuren": [
+   {
+    "id": "osteon",
+    "x": 0.37,
+    "y": 0.2653
+   },
+   {
+    "id": "havers",
+    "x": 0.45,
+    "y": 0.4286
+   },
+   {
+    "id": "volkmann",
+    "x": 0.9,
+    "y": 0.6939
+   }
+  ],
+  "maskers": [
+   {
+    "x": 0.35,
+    "y": 0.0306,
+    "w": 0.06,
+    "h": 0.0612
+   },
+   {
+    "x": 0.33,
+    "y": 0.3469,
+    "w": 0.07,
+    "h": 0.0714
+   },
+   {
+    "x": 0.72,
+    "y": 0.1939,
+    "w": 0.07,
+    "h": 0.0714
+   },
+   {
+    "x": 0.07,
+    "y": 0.4694,
+    "w": 0.1,
+    "h": 0.0714
+   },
+   {
+    "x": 0.5,
+    "y": 0.6224,
+    "w": 0.07,
+    "h": 0.0714
+   },
+   {
+    "x": 0.8,
+    "y": 0.602,
+    "w": 0.08,
+    "h": 0.0714
+   }
+  ],
+  "labelsGeschat": true
+ },
+ {
+  "id": "H7_030_2",
+  "bestand": "H7_030_2.jpg",
+  "b": 503,
+  "h": 670,
+  "bron": "H7 dia 30",
+  "hoofdstuk": 7,
+  "weefsel": "bot-compact",
+  "kleuring": "H&E",
+  "structuren": [
+   {
+    "id": "havers",
+    "x": 0.6,
+    "y": 0.34
+   },
+   {
+    "id": "havers",
+    "x": 0.3,
+    "y": 0.8
+   },
+   {
+    "id": "interstitiele-lamel",
+    "x": 0.42,
+    "y": 0.49
+   },
+   {
+    "id": "osteoplast",
+    "x": 0.47,
+    "y": 0.63
+   }
+  ],
+  "maskers": [
+   {
+    "x": 0.69,
+    "y": 0.325,
+    "w": 0.31,
+    "h": 0.035
+   },
+   {
+    "x": 0.58,
+    "y": 0.48,
+    "w": 0.34,
+    "h": 0.035
+   },
+   {
+    "x": 0.57,
+    "y": 0.625,
+    "w": 0.15,
+    "h": 0.035
+   }
+  ],
+  "labelsGeschat": true
+ },
+ {
+  "id": "H7_033_1",
+  "bestand": "H7_033_1.jpg",
+  "b": 500,
+  "h": 260,
+  "bron": "H7 dia 33",
+  "hoofdstuk": 7,
+  "weefsel": "periost-bot",
+  "kleuring": "H&E",
+  "structuren": [
+   {
+    "id": "periost",
+    "x": 0.36,
+    "y": 0.2949
+   },
+   {
+    "id": "osteocyt",
+    "x": 0.78,
+    "y": 0.5513
+   }
+  ],
+  "maskers": [
+   {
+    "x": 0.2,
+    "y": 0.8333,
+    "w": 0.8,
+    "h": 0.1667
+   }
+  ],
+  "labelsGeschat": true
+ },
+ {
+  "id": "H7_040_1",
+  "bestand": "H7_040_1.jpg",
+  "b": 822,
+  "h": 534,
+  "bron": "H7 dia 40",
+  "hoofdstuk": 7,
+  "weefsel": "bot-endesmaal",
+  "kleuring": "H&E",
+  "structuren": [
+   {
+    "id": "osteoblast",
+    "x": 0.58,
+    "y": 0.38
+   },
+   {
+    "id": "trabekel",
+    "x": 0.65,
+    "y": 0.55
+   },
+   {
+    "id": "osteocyt",
+    "x": 0.25,
+    "y": 0.6
+   },
+   {
+    "id": "bloedvat",
+    "x": 0.67,
+    "y": 0.78
+   }
+  ],
+  "maskers": [
+   {
+    "x": 0.86,
+    "y": 0.29,
+    "w": 0.07,
+    "h": 0.05
+   },
+   {
+    "x": 0.63,
+    "y": 0.53,
+    "w": 0.07,
+    "h": 0.05
+   },
+   {
+    "x": 0.7,
+    "y": 0.89,
+    "w": 0.07,
+    "h": 0.05
+   },
+   {
+    "x": 0.08,
+    "y": 0.4,
+    "w": 0.03,
+    "h": 0.05
+   },
+   {
+    "x": 0.645,
+    "y": 0.76,
+    "w": 0.035,
+    "h": 0.05
+   },
+   {
+    "x": 0.33,
+    "y": 0.88,
+    "w": 0.035,
+    "h": 0.05
+   }
+  ],
+  "labelsGeschat": true
+ },
+ {
+  "id": "H7_045_1",
+  "bestand": "H7_045_1.jpg",
+  "b": 672,
+  "h": 492,
+  "bron": "H7 dia 45",
+  "hoofdstuk": 7,
+  "weefsel": "bot-groeischijf",
+  "kleuring": "H&E",
+  "structuren": [
+   {
+    "id": "zone-rust",
+    "x": 0.4963,
+    "y": 0.035
+   },
+   {
+    "id": "zone-proliferatie",
+    "x": 0.4963,
+    "y": 0.25
+   },
+   {
+    "id": "zone-hypertrofie",
+    "x": 0.4963,
+    "y": 0.6
+   },
+   {
+    "id": "zone-verkalking",
+    "x": 0.4963,
+    "y": 0.76
+   },
+   {
+    "id": "zone-botvorming",
+    "x": 0.4963,
+    "y": 0.93
+   }
+  ],
+  "labelsGeschat": true
+ },
+ {
+  "id": "H7_050_1",
+  "bestand": "H7_050_1.jpg",
+  "b": 1106,
+  "h": 822,
+  "bron": "H7 dia 50",
+  "hoofdstuk": 7,
+  "weefsel": "kraakbeen-hyalien",
+  "orgaan": "gewricht",
+  "kleuring": "H&E",
+  "structuren": [
+   {
+    "id": "kraakbeenmatrix",
+    "x": 0.5,
+    "y": 0.55
+   },
+   {
+    "id": "chondrocyt",
+    "x": 0.3,
+    "y": 0.55
+   }
+  ],
+  "maskers": [
+   {
+    "x": 0,
+    "y": 0.9,
+    "w": 0.14,
+    "h": 0.1
+   }
+  ],
+  "labelsGeschat": true
+ },
+ {
+  "id": "H7_052_2",
+  "bestand": "H7_052_2.jpg",
+  "b": 1031,
+  "h": 832,
+  "bron": "H7 dia 52",
+  "hoofdstuk": 7,
+  "weefsel": "synoviale-membraan",
+  "kleuring": "H&E",
+  "structuren": [
+   {
+    "id": "synoviale-cel",
+    "x": 0.45,
+    "y": 0.2
+   },
+   {
+    "id": "bloedvat",
+    "x": 0.58,
+    "y": 0.77
+   }
+  ],
+  "labelsGeschat": true
+ },
+ {
+  "id": "H8_007_1",
+  "bestand": "H8_007_1.jpg",
+  "b": 640,
+  "h": 480,
+  "bron": "H8 dia 7",
+  "hoofdstuk": 8,
+  "weefsel": "spier-skelet",
+  "doorsnede": "dwars",
+  "kleuring": "H&E",
+  "structuren": [
+   {
+    "id": "perimysium",
+    "x": 0.4,
+    "y": 0.62
+   },
+   {
+    "id": "kern-perifeer",
+    "x": 0.71,
+    "y": 0.4
+   },
+   {
+    "id": "skeletspiervezel",
+    "x": 0.62,
+    "y": 0.55
+   }
+  ],
+  "maskers": [
+   {
+    "x": 0.37,
+    "y": 0.22,
+    "w": 0.12,
+    "h": 0.09
+   },
+   {
+    "x": 0.47,
+    "y": 0.45,
+    "w": 0.12,
+    "h": 0.09
+   },
+   {
+    "x": 0.69,
+    "y": 0.31,
+    "w": 0.12,
+    "h": 0.09
+   },
+   {
+    "x": 0.3,
+    "y": 0.685,
+    "w": 0.17,
+    "h": 0.05
+   }
+  ],
+  "labelsGeschat": true
+ },
+ {
+  "id": "H8_008_1",
+  "bestand": "H8_008_1.jpg",
+  "b": 600,
+  "h": 409,
+  "bron": "H8 dia 8",
+  "hoofdstuk": 8,
+  "weefsel": "spier-skelet",
+  "doorsnede": "dwars",
+  "structuren": [
+   {
+    "id": "epimysium",
+    "x": 0.08,
+    "y": 0.45
+   },
+   {
+    "id": "perimysium",
+    "x": 0.33,
+    "y": 0.22
+   },
+   {
+    "id": "endomysium",
+    "x": 0.67,
+    "y": 0.4
+   }
+  ],
+  "maskers": [
+   {
+    "x": 0,
+    "y": 0.3,
+    "w": 0.2,
+    "h": 0.08
+   },
+   {
+    "x": 0.32,
+    "y": 0.34,
+    "w": 0.21,
+    "h": 0.09
+   },
+   {
+    "x": 0.55,
+    "y": 0.25,
+    "w": 0.23,
+    "h": 0.08
+   }
+  ],
+  "labelsGeschat": true
+ },
+ {
+  "id": "H8_009_1",
+  "bestand": "H8_009_1.jpg",
+  "b": 1128,
+  "h": 1006,
+  "bron": "H8 dia 9",
+  "hoofdstuk": 8,
+  "weefsel": "spier-skelet",
+  "doorsnede": "dwars",
+  "poll": true,
+  "kleuring": "H&E",
+  "structuren": [
+   {
+    "id": "perimysium",
+    "x": 0.31,
+    "y": 0.65
+   },
+   {
+    "id": "kern-perifeer",
+    "x": 0.55,
+    "y": 0.37
+   }
+  ],
+  "labelsGeschat": true
+ },
+ {
+  "id": "H8_011_1",
+  "bestand": "H8_011_1.jpg",
+  "b": 478,
+  "h": 480,
+  "bron": "H8 dia 11",
+  "hoofdstuk": 8,
+  "weefsel": "spier-skelet",
+  "doorsnede": "overlangs",
+  "structuren": [
+   {
+    "id": "kern-perifeer",
+    "x": 0.2,
+    "y": 0.16
+   },
+   {
+    "id": "skeletspiervezel",
+    "x": 0.55,
+    "y": 0.72
+   }
+  ],
+  "labelsGeschat": true
+ },
+ {
+  "id": "H8_016_1",
+  "bestand": "H8_016_1.jpg",
+  "b": 480,
+  "h": 336,
+  "bron": "H8 dia 16",
+  "hoofdstuk": 8,
+  "weefsel": "em-sarcomeer",
+  "kleuring": "EM",
+  "structuren": [
+   {
+    "id": "z-schijf",
+    "x": 0.11,
+    "y": 0.5
+   },
+   {
+    "id": "a-band",
+    "x": 0.36,
+    "y": 0.45
+   },
+   {
+    "id": "m-streep",
+    "x": 0.5,
+    "y": 0.5
+   },
+   {
+    "id": "i-band",
+    "x": 0.18,
+    "y": 0.6
+   }
+  ],
+  "labelsGeschat": true
+ },
+ {
+  "id": "H8_029_1",
+  "bestand": "H8_029_1.jpg",
+  "b": 576,
+  "h": 432,
+  "bron": "H8 dia 29",
+  "hoofdstuk": 8,
+  "weefsel": "spier-skelet",
+  "doorsnede": "dwars",
+  "kleuring": "H&E",
+  "structuren": [
+   {
+    "id": "spierspoel",
+    "x": 0.45,
+    "y": 0.5
+   }
+  ],
+  "labelsGeschat": true
+ },
+ {
+  "id": "H8_031_1",
+  "bestand": "H8_031_1.jpg",
+  "b": 522,
+  "h": 471,
+  "bron": "H8 dia 31",
+  "hoofdstuk": 8,
+  "weefsel": "spier-hart",
+  "doorsnede": "overlangs",
+  "teControleren": "Positie van de intercalaire schijf geschat.",
+  "kleuring": "H&E",
+  "structuren": [
+   {
+    "id": "intercalaire-schijf",
+    "x": 0.43,
+    "y": 0.285
+   },
+   {
+    "id": "kern-centraal",
+    "x": 0.18,
+    "y": 0.37
+   }
+  ],
+  "labelsGeschat": true
+ },
+ {
+  "id": "H8_034_2",
+  "bestand": "H8_034_2.jpg",
+  "b": 400,
+  "h": 470,
+  "bron": "H8 dia 34",
+  "hoofdstuk": 8,
+  "weefsel": "spier-hart",
+  "doorsnede": "dwars",
+  "kleuring": "H&E",
+  "structuren": [
+   {
+    "id": "kern-centraal",
+    "x": 0.4,
+    "y": 0.6915
+   },
+   {
+    "id": "hartspiervezel",
+    "x": 0.4,
+    "y": 0.234
+   }
+  ],
+  "maskers": [
+   {
+    "x": 0.78,
+    "y": 0.0585,
+    "w": 0.22,
+    "h": 0.0372
+   },
+   {
+    "x": 0.1,
+    "y": 0.2021,
+    "w": 0.18,
+    "h": 0.0372
+   },
+   {
+    "x": 0.46,
+    "y": 0.3511,
+    "w": 0.28,
+    "h": 0.0372
+   },
+   {
+    "x": 0.08,
+    "y": 0.633,
+    "w": 0.12,
+    "h": 0.0372
+   },
+   {
+    "x": 0.18,
+    "y": 0.2234,
+    "w": 0.15,
+    "h": 0.0957
+   }
+  ],
+  "labelsGeschat": true
+ },
+ {
+  "id": "H8_040_1",
+  "bestand": "H8_040_1.jpg",
+  "b": 1200,
+  "h": 960,
+  "bron": "H8 dia 40",
+  "hoofdstuk": 8,
+  "weefsel": "spier-glad",
+  "doorsnede": "overlangs",
+  "kleuring": "H&E",
+  "structuren": [
+   {
+    "id": "kern-glad",
+    "x": 0.29,
+    "y": 0.73
+   }
+  ],
+  "labelsGeschat": true
+ },
+ {
+  "id": "H8_043_1",
+  "bestand": "H8_043_1.jpg",
+  "b": 594,
+  "h": 406,
+  "bron": "H8 dia 43",
+  "hoofdstuk": 8,
+  "weefsel": "spier-glad",
+  "doorsnede": "overlangs",
+  "kleuring": "H&E",
+  "structuren": [
+   {
+    "id": "kern-glad",
+    "x": 0.37,
+    "y": 0.74
+   }
+  ],
+  "labelsGeschat": true
+ },
+ {
+  "id": "H8_044_1",
+  "bestand": "H8_044_1.jpg",
+  "b": 606,
+  "h": 386,
+  "bron": "H8 dia 44",
+  "hoofdstuk": 8,
+  "weefsel": "spier-glad",
+  "orgaan": "bloedvat",
+  "kleuring": "H&E",
+  "structuren": [
+   {
+    "id": "glad-spier",
+    "x": 0.2,
+    "y": 0.3
+   },
+   {
+    "id": "rode-bloedcel",
+    "x": 0.45,
+    "y": 0.5
+   },
+   {
+    "id": "lumen",
+    "x": 0.4,
+    "y": 0.45
+   }
+  ],
+  "labelsGeschat": true
+ },
+ {
+  "id": "H8_046_1",
+  "bestand": "H8_046_1.jpg",
+  "b": 750,
+  "h": 535,
+  "bron": "H8 dia 46",
+  "hoofdstuk": 8,
+  "weefsel": "em-gladde-spier",
+  "kleuring": "EM",
+  "structuren": [
+   {
+    "id": "caveolae",
+    "x": 0.55,
+    "y": 0.52
+   },
+   {
+    "id": "mitochondrie",
+    "x": 0.27,
+    "y": 0.1
+   }
+  ],
+  "maskers": [
+   {
+    "x": 0.29,
+    "y": 0.06,
+    "w": 0.05,
+    "h": 0.05
+   },
+   {
+    "x": 0.65,
+    "y": 0.69,
+    "w": 0.05,
+    "h": 0.05
+   },
+   {
+    "x": 0.33,
+    "y": 0.95,
+    "w": 0.05,
+    "h": 0.05
+   }
+  ],
+  "labelsGeschat": true
+ },
+ {
+  "id": "H9_007_2",
+  "bestand": "H9_007_2.jpg",
+  "b": 397,
+  "h": 647,
+  "bron": "H9 dia 7",
+  "hoofdstuk": 9,
+  "weefsel": "neuron",
+  "kleuring": "H&E",
+  "structuren": [
+   {
+    "id": "axonheuvel",
+    "x": 0.5,
+    "y": 0.52
+   },
+   {
+    "id": "nucleolus",
+    "x": 0.56,
+    "y": 0.335
+   }
+  ],
+  "maskers": [
+   {
+    "x": 0.52,
+    "y": 0.31,
+    "w": 0.08,
+    "h": 0.05
+   }
+  ],
+  "labelsGeschat": true
+ },
+ {
+  "id": "H9_008_1",
+  "bestand": "H9_008_1.jpg",
+  "b": 963,
+  "h": 1200,
+  "bron": "H9 dia 8",
+  "hoofdstuk": 9,
+  "weefsel": "neuron",
+  "kleuring": "Nissl",
+  "structuren": [
+   {
+    "id": "nissl",
+    "x": 0.3846,
+    "y": 0.7577
+   },
+   {
+    "id": "nucleolus",
+    "x": 0.7538,
+    "y": 0.232
+   },
+   {
+    "id": "gliakern",
+    "x": 0.0872,
+    "y": 0.2526
+   }
+  ],
+  "maskers": [
+   {
+    "x": 0.2821,
+    "y": 0.0773,
+    "w": 0.2051,
+    "h": 0.0825
+   },
+   {
+    "x": 0.6821,
+    "y": 0.3866,
+    "w": 0.1744,
+    "h": 0.0412
+   },
+   {
+    "x": 0.0769,
+    "y": 0.6443,
+    "w": 0.1436,
+    "h": 0.0412
+   },
+   {
+    "x": 0.5487,
+    "y": 0.7371,
+    "w": 0.2359,
+    "h": 0.0412
+   },
+   {
+    "x": 0.9179,
+    "y": 0.9742,
+    "w": 0.0821,
+    "h": 0.0258
+   },
+   {
+    "x": 0.0974,
+    "y": 0.0825,
+    "w": 0.2051,
+    "h": 0.0124
+   }
+  ],
+  "labelsGeschat": true
+ },
+ {
+  "id": "H9_015_2",
+  "bestand": "H9_015_2.jpg",
+  "b": 354,
+  "h": 480,
+  "bron": "H9 dia 15",
+  "hoofdstuk": 9,
+  "weefsel": "microglia-cd68",
+  "kleuring": "IHC",
+  "structuren": [
+   {
+    "id": "microglia",
+    "x": 0.7,
+    "y": 0.67
+   }
+  ],
+  "labelsGeschat": true
+ },
+ {
+  "id": "H9_018_1",
+  "bestand": "H9_018_1.jpg",
+  "b": 1008,
+  "h": 773,
+  "bron": "H9 dia 18",
+  "hoofdstuk": 9,
+  "weefsel": "em-ongemyeliniseerd",
+  "kleuring": "EM",
+  "structuren": [
+   {
+    "id": "axon",
+    "x": 0.2222,
+    "y": 0.7742
+   },
+   {
+    "id": "schwanncel-kern",
+    "x": 0.5972,
+    "y": 0.4731
+   },
+   {
+    "id": "mesaxon",
+    "x": 0.176,
+    "y": 0.825
+   }
+  ],
+  "maskers": [
+   {
+    "x": 0.1458,
+    "y": 0,
+    "w": 0.0556,
+    "h": 0.0323
+   },
+   {
+    "x": 0.0694,
+    "y": 0.2581,
+    "w": 0.0556,
+    "h": 0.0645
+   },
+   {
+    "x": 0,
+    "y": 0.6129,
+    "w": 0.0139,
+    "h": 0.0645
+   },
+   {
+    "x": 0.2083,
+    "y": 0.7097,
+    "w": 0.0556,
+    "h": 0.0645
+   },
+   {
+    "x": 0.6667,
+    "y": 0.8387,
+    "w": 0.0556,
+    "h": 0.0645
+   },
+   {
+    "x": 0.8611,
+    "y": 0.5484,
+    "w": 0.0556,
+    "h": 0.0645
+   },
+   {
+    "x": 0.5972,
+    "y": 0.4194,
+    "w": 0.0556,
+    "h": 0.0645
+   },
+   {
+    "x": 0.5486,
+    "y": 0.1828,
+    "w": 0.0556,
+    "h": 0.0645
+   },
+   {
+    "x": 0.5278,
+    "y": 0.0645,
+    "w": 0.0694,
+    "h": 0.0753
+   },
+   {
+    "x": 0.8819,
+    "y": 0,
+    "w": 0.0972,
+    "h": 0.0215
+   }
+  ],
+  "labelsGeschat": true
+ },
+ {
+  "id": "H9_020_1",
+  "bestand": "H9_020_1.jpg",
+  "b": 502,
+  "h": 290,
+  "bron": "H9 dia 20",
+  "hoofdstuk": 9,
+  "weefsel": "em-gemyeliniseerd",
+  "kleuring": "EM",
+  "structuren": [
+   {
+    "id": "myeline",
+    "x": 0.4969,
+    "y": 0.2556
+   },
+   {
+    "id": "axon",
+    "x": 0.5217,
+    "y": 0.5222
+   }
+  ],
+  "labelsGeschat": true
+ },
+ {
+  "id": "H9_023_1",
+  "bestand": "H9_023_1.jpg",
+  "b": 657,
+  "h": 432,
+  "bron": "H9 dia 23",
+  "hoofdstuk": 9,
+  "weefsel": "ganglion",
+  "kleuring": "Masson",
+  "structuren": [
+   {
+    "id": "ganglioncel",
+    "x": 0.16,
+    "y": 0.55
+   },
+   {
+    "id": "satellietcel",
+    "x": 0.27,
+    "y": 0.4
+   }
+  ],
+  "maskers": [
+   {
+    "x": 0.13,
+    "y": 0.57,
+    "w": 0.06,
+    "h": 0.07
+   },
+   {
+    "x": 0.63,
+    "y": 0.77,
+    "w": 0.06,
+    "h": 0.07
+   }
+  ],
+  "labelsGeschat": true
+ },
+ {
+  "id": "H9_026_2",
+  "bestand": "H9_026_2.jpg",
+  "b": 882,
+  "h": 581,
+  "bron": "H9 dia 26",
+  "hoofdstuk": 9,
+  "weefsel": "astrocyten-gfap",
+  "kleuring": "IHC",
+  "structuren": [
+   {
+    "id": "astrocyt",
+    "x": 0.5556,
+    "y": 0.2755
+   }
+  ],
+  "maskers": [
+   {
+    "x": 0.9683,
+    "y": 0.9286,
+    "w": 0.0317,
+    "h": 0.0714
+   }
+  ],
+  "labelsGeschat": true
+ },
+ {
+  "id": "H9_028_3",
+  "bestand": "H9_028_3.jpg",
+  "b": 380,
+  "h": 261,
+  "bron": "H9 dia 28",
+  "hoofdstuk": 9,
+  "weefsel": "zn-witte-stof",
+  "teControleren": "Op H&E is een oligodendrocyt of astrocyt nooit zeker (les); de aanduiding volgt de dia.",
+  "kleuring": "H&E",
+  "herken": false,
+  "structuren": [
+   {
+    "id": "oligodendrocyt",
+    "x": 0.47,
+    "y": 0.6
+   },
+   {
+    "id": "astrocyt",
+    "x": 0.12,
+    "y": 0.63
+   }
+  ],
+  "labelsGeschat": true
+ },
+ {
+  "id": "H9_029_4",
+  "bestand": "H9_029_4.jpg",
+  "b": 903,
+  "h": 1200,
+  "bron": "H9 dia 29",
+  "hoofdstuk": 9,
+  "weefsel": "plexus-choroideus",
+  "kleuring": "H&E",
+  "structuren": [
+   {
+    "id": "plexuscel",
+    "x": 0.57,
+    "y": 0.5
+   }
+  ],
+  "labelsGeschat": true
+ },
+ {
+  "id": "H9_030_1",
+  "bestand": "H9_030_1.jpg",
+  "b": 599,
+  "h": 837,
+  "bron": "H9 dia 30",
+  "hoofdstuk": 9,
+  "weefsel": "ependym",
+  "orgaan": "ruggenmerg",
+  "structuren": [
+   {
+    "id": "ependymcel",
+    "x": 0.3131,
+    "y": 0.4513
+   },
+   {
+    "id": "centraal-kanaal",
+    "x": 0.5354,
+    "y": 0.5026
+   }
+  ],
+  "maskers": [
+   {
+    "x": 0.9192,
+    "y": 0.9128,
+    "w": 0.0808,
+    "h": 0.0821
+   }
+  ],
+  "labelsGeschat": true
+ },
+ {
+  "id": "H9_036_1",
+  "bestand": "H9_036_1.jpg",
+  "b": 750,
+  "h": 563,
+  "bron": "H9 dia 36",
+  "hoofdstuk": 9,
+  "weefsel": "zn-cortex",
+  "kleuring": "H&E",
+  "structuren": [
+   {
+    "id": "piramidale-cel",
+    "x": 0.345,
+    "y": 0.56
+   },
+   {
+    "id": "gliakern",
+    "x": 0.13,
+    "y": 0.57
+   }
+  ],
+  "maskers": [
+   {
+    "x": 0.48,
+    "y": 0.36,
+    "w": 0.27,
+    "h": 0.05
+   }
+  ],
+  "labelsGeschat": true
+ },
+ {
+  "id": "H9_037_1",
+  "bestand": "H9_037_1.jpg",
+  "b": 432,
+  "h": 324,
+  "bron": "H9 dia 37",
+  "hoofdstuk": 9,
+  "weefsel": "zn-witte-stof",
+  "kleuring": "H&E",
+  "structuren": [
+   {
+    "id": "gliakern",
+    "x": 0.3,
+    "y": 0.55
+   }
+  ],
+  "labelsGeschat": true
+ },
+ {
+  "id": "H9_038_1",
+  "bestand": "H9_038_1.jpg",
+  "b": 372,
+  "h": 298,
+  "bron": "H9 dia 38",
+  "hoofdstuk": 9,
+  "weefsel": "zn-cortex",
+  "poll": true,
+  "kleuring": "H&E",
+  "structuren": [
+   {
+    "id": "piramidale-cel",
+    "x": 0.49,
+    "y": 0.51
+   }
+  ],
+  "labelsGeschat": true
+ },
+ {
+  "id": "H9_039_1",
+  "bestand": "H9_039_1.jpg",
+  "b": 600,
+  "h": 384,
+  "bron": "H9 dia 39",
+  "hoofdstuk": 9,
+  "weefsel": "zn-cerebellum",
+  "vergroting": "laag",
+  "kleuring": "H&E",
+  "structuren": [
+   {
+    "id": "witte-stof",
+    "x": 0.73,
+    "y": 0.6
+   },
+   {
+    "id": "granulaire-laag",
+    "x": 0.45,
+    "y": 0.21
+   }
+  ],
+  "labelsGeschat": true
+ },
+ {
+  "id": "H9_040_1",
+  "bestand": "H9_040_1.jpg",
+  "b": 522,
+  "h": 765,
+  "bron": "H9 dia 40",
+  "hoofdstuk": 9,
+  "weefsel": "zn-cerebellum",
+  "structuren": [
+   {
+    "id": "purkinje",
+    "x": 0.4,
+    "y": 0.27
+   },
+   {
+    "id": "moleculaire-laag",
+    "x": 0.2,
+    "y": 0.15
+   },
+   {
+    "id": "granulaire-laag",
+    "x": 0.5,
+    "y": 0.42
+   },
+   {
+    "id": "witte-stof",
+    "x": 0.55,
+    "y": 0.73
+   }
+  ],
+  "maskers": [
+   {
+    "x": 0.62,
+    "y": 0.12,
+    "w": 0.28,
+    "h": 0.045
+   },
+   {
+    "x": 0.04,
+    "y": 0.2,
+    "w": 0.37,
+    "h": 0.04
+   },
+   {
+    "x": 0.39,
+    "y": 0.4,
+    "w": 0.18,
+    "h": 0.035
+   },
+   {
+    "x": 0.47,
+    "y": 0.715,
+    "w": 0.17,
+    "h": 0.035
+   },
+   {
+    "x": 0.63,
+    "y": 0.875,
+    "w": 0.17,
+    "h": 0.035
+   },
+   {
+    "x": 0.01,
+    "y": 0.95,
+    "w": 0.07,
+    "h": 0.05
+   }
+  ],
+  "labelsGeschat": true
+ },
+ {
+  "id": "H9_041_1",
+  "bestand": "H9_041_1.jpg",
+  "b": 655,
+  "h": 435,
+  "bron": "H9 dia 41",
+  "hoofdstuk": 9,
+  "weefsel": "zn-cerebellum",
+  "structuren": [
+   {
+    "id": "purkinje",
+    "x": 0.45,
+    "y": 0.8
+   },
+   {
+    "id": "moleculaire-laag",
+    "x": 0.3,
+    "y": 0.4
+   },
+   {
+    "id": "granulaire-laag",
+    "x": 0.6,
+    "y": 0.96
+   }
+  ],
+  "maskers": [
+   {
+    "x": 0.57,
+    "y": 0.31,
+    "w": 0.18,
+    "h": 0.05
+   },
+   {
+    "x": 0.43,
+    "y": 0.61,
+    "w": 0.13,
+    "h": 0.05
+   },
+   {
+    "x": 0.59,
+    "y": 0.95,
+    "w": 0.12,
+    "h": 0.05
+   },
+   {
+    "x": 0.01,
+    "y": 0.93,
+    "w": 0.05,
+    "h": 0.07
+   }
+  ],
+  "labelsGeschat": true
+ },
+ {
+  "id": "H9_048_1",
+  "bestand": "H9_048_1.jpg",
+  "b": 430,
+  "h": 332,
+  "bron": "H9 dia 48",
+  "hoofdstuk": 9,
+  "weefsel": "zenuw-overlangs",
+  "doorsnede": "overlangs",
+  "kleuring": "H&E",
+  "structuren": [
+   {
+    "id": "perineurium",
+    "x": 0.5,
+    "y": 0.1
+   },
+   {
+    "id": "schwanncel-kern",
+    "x": 0.42,
+    "y": 0.47
+   }
+  ],
+  "labelsGeschat": true
+ },
+ {
+  "id": "H9_048_2",
+  "bestand": "H9_048_2.jpg",
+  "b": 427,
+  "h": 332,
+  "bron": "H9 dia 48",
+  "hoofdstuk": 9,
+  "weefsel": "zenuw-dwars",
+  "doorsnede": "dwars",
+  "kleuring": "H&E",
+  "structuren": [
+   {
+    "id": "perineurium",
+    "x": 0.2,
+    "y": 0.55
+   },
+   {
+    "id": "endoneurium",
+    "x": 0.5,
+    "y": 0.5
+   }
+  ],
+  "labelsGeschat": true
+ },
+ {
+  "id": "H9_050_1a",
+  "bestand": "H9_050_1a.jpg",
+  "b": 678,
+  "h": 817,
+  "bron": "H9 dia 50",
+  "hoofdstuk": 9,
+  "weefsel": "zenuw-dwars",
+  "doorsnede": "dwars",
+  "kleuring": "toluïdineblauw",
+  "structuren": [
+   {
+    "id": "myeline",
+    "x": 0.2376,
+    "y": 0.5189
+   },
+   {
+    "id": "axon",
+    "x": 0.3512,
+    "y": 0.7459
+   }
+  ],
+  "maskers": [
+   {
+    "x": 0.562,
+    "y": 0.2595,
+    "w": 0.0826,
+    "h": 0.0649
+   },
+   {
+    "x": 0.2996,
+    "y": 0.4649,
+    "w": 0.0826,
+    "h": 0.0649
+   },
+   {
+    "x": 0.7645,
+    "y": 0.6541,
+    "w": 0.0826,
+    "h": 0.0649
+   },
+   {
+    "x": 0.1529,
+    "y": 0.7676,
+    "w": 0.0826,
+    "h": 0.0649
+   },
+   {
+    "x": 0.4132,
+    "y": 0.9297,
+    "w": 0.0826,
+    "h": 0.0649
+   },
+   {
+    "x": 0.8471,
+    "y": 0,
+    "w": 0.0826,
+    "h": 0.0649
+   },
+   {
+    "x": 0.9401,
+    "y": 0.9405,
+    "w": 0.0599,
+    "h": 0.0595
+   }
+  ],
+  "labelsGeschat": true
+ },
+ {
+  "id": "H9_050_1b",
+  "bestand": "H9_050_1b.jpg",
+  "b": 671,
+  "h": 865,
+  "bron": "H9 dia 50",
+  "hoofdstuk": 9,
+  "weefsel": "zenuw-overlangs",
+  "doorsnede": "overlangs",
+  "kleuring": "toluïdineblauw",
+  "structuren": [
+   {
+    "id": "ranvier",
+    "x": 0.4614,
+    "y": 0.5306
+   },
+   {
+    "id": "schmidt-lantermann",
+    "x": 0.3006,
+    "y": 0.7449
+   },
+   {
+    "id": "axon",
+    "x": 0.4468,
+    "y": 0.3265
+   }
+  ],
+  "maskers": [
+   {
+    "x": 0.405,
+    "y": 0.1224,
+    "w": 0.0835,
+    "h": 0.051
+   },
+   {
+    "x": 0.4154,
+    "y": 0.3061,
+    "w": 0.0626,
+    "h": 0.051
+   },
+   {
+    "x": 0.8747,
+    "y": 0.3571,
+    "w": 0.0626,
+    "h": 0.051
+   },
+   {
+    "x": 0.5407,
+    "y": 0.5102,
+    "w": 0.0835,
+    "h": 0.051
+   },
+   {
+    "x": 0.2484,
+    "y": 0.7143,
+    "w": 0.0835,
+    "h": 0.051
+   },
+   {
+    "x": 0.4154,
+    "y": 0.7857,
+    "w": 0.0939,
+    "h": 0.051
+   },
+   {
+    "x": 0.8747,
+    "y": 0.6327,
+    "w": 0.0939,
+    "h": 0.051
+   },
+   {
+    "x": 0.6973,
+    "y": 0.9082,
+    "w": 0.0626,
+    "h": 0.051
+   },
+   {
+    "x": 0.9478,
+    "y": 0.949,
+    "w": 0.0522,
+    "h": 0.051
+   }
+  ],
+  "labelsGeschat": true
+ },
+ {
+  "id": "H9_051_1",
+  "bestand": "H9_051_1.jpg",
+  "b": 954,
+  "h": 1200,
+  "bron": "H9 dia 51",
+  "hoofdstuk": 9,
+  "weefsel": "ganglion",
+  "kleuring": "Masson",
+  "structuren": [
+   {
+    "id": "ganglioncel",
+    "x": 0.3,
+    "y": 0.39
+   },
+   {
+    "id": "zenuwvezels",
+    "x": 0.45,
+    "y": 0.55
+   },
+   {
+    "id": "dens-bindweefsel",
+    "x": 0.14,
+    "y": 0.2
+   }
+  ],
+  "maskers": [
+   {
+    "x": 0.12,
+    "y": 0.11,
+    "w": 0.09,
+    "h": 0.05
+   },
+   {
+    "x": 0.71,
+    "y": 0.15,
+    "w": 0.09,
+    "h": 0.05
+   },
+   {
+    "x": 0.51,
+    "y": 0.25,
+    "w": 0.09,
+    "h": 0.05
+   },
+   {
+    "x": 0.36,
+    "y": 0.59,
+    "w": 0.09,
+    "h": 0.05
+   },
+   {
+    "x": 0.34,
+    "y": 0.76,
+    "w": 0.09,
+    "h": 0.05
+   },
+   {
+    "x": 0.88,
+    "y": 0.94,
+    "w": 0.07,
+    "h": 0.05
+   }
+  ],
+  "labelsGeschat": true
+ },
+ {
+  "id": "H9_052_1",
+  "bestand": "H9_052_1.jpg",
+  "b": 719,
+  "h": 469,
+  "bron": "H9 dia 52",
+  "hoofdstuk": 9,
+  "weefsel": "ganglion",
+  "kleuring": "H&E",
+  "structuren": [
+   {
+    "id": "ganglioncel",
+    "x": 0.4,
+    "y": 0.69
+   },
+   {
+    "id": "satellietcel",
+    "x": 0.49,
+    "y": 0.8
+   },
+   {
+    "id": "nucleolus",
+    "x": 0.64,
+    "y": 0.44
+   }
+  ],
+  "labelsGeschat": true
+ },
+ {
+  "id": "H9_054_2",
+  "bestand": "H9_054_2.jpg",
+  "b": 450,
+  "h": 359,
+  "bron": "H9 dia 54",
+  "hoofdstuk": 9,
+  "weefsel": "receptor-meissner",
+  "kleuring": "H&E",
+  "structuren": [
+   {
+    "id": "meissner",
+    "x": 0.55,
+    "y": 0.45
+   }
+  ],
+  "maskers": [
+   {
+    "x": 0.27,
+    "y": 0.5,
+    "w": 0.05,
+    "h": 0.09
+   }
+  ],
+  "labelsGeschat": true
+ },
+ {
+  "id": "H9_054_3",
+  "bestand": "H9_054_3.jpg",
+  "b": 544,
+  "h": 502,
+  "bron": "H9 dia 54",
+  "hoofdstuk": 9,
+  "weefsel": "receptor-pacini",
+  "kleuring": "H&E",
+  "structuren": [
+   {
+    "id": "vater-pacini",
+    "x": 0.27,
+    "y": 0.73
+   }
+  ],
+  "maskers": [
+   {
+    "x": 0.84,
+    "y": 0.9,
+    "w": 0.15,
+    "h": 0.09
+   }
+  ],
+  "labelsGeschat": true
+ },
+ {
+  "id": "WZ1",
+  "bestand": "WZ1.jpg",
+  "b": 1200,
+  "h": 872,
+  "bron": "werkzitting preparaat 1",
+  "hoofdstuk": 0,
+  "weefsel": "wz-overzicht",
+  "orgaan": "bloedvat met vet en zenuw",
+  "preparaat": 1,
+  "kleuring": "Masson",
+  "herken": false,
+  "structuren": [
+   {
+    "id": "adipocyt",
+    "x": 0.7077,
+    "y": 0.1657
+   },
+   {
+    "id": "kern-adipocyt",
+    "x": 0.6872,
+    "y": 0.28
+   },
+   {
+    "id": "glad-spier",
+    "x": 0.4,
+    "y": 0.6114
+   },
+   {
+    "id": "endotheel",
+    "x": 0.4718,
+    "y": 0.7886
+   },
+   {
+    "id": "dens-bindweefsel",
+    "x": 0.2154,
+    "y": 0.4514
+   }
+  ],
+  "labelsGeschat": true
+ },
+ {
+  "id": "WZ2",
+  "bestand": "WZ2.jpg",
+  "b": 1200,
+  "h": 721,
+  "bron": "werkzitting preparaat 2",
+  "hoofdstuk": 0,
+  "weefsel": "wz-overzicht",
+  "orgaan": "slokdarm",
+  "preparaat": 2,
+  "kleuring": "Masson",
+  "herken": false,
+  "structuren": [
+   {
+    "id": "bruine-vetcel",
+    "x": 0.5333,
+    "y": 0.0857
+   },
+   {
+    "id": "adipocyt",
+    "x": 0.3487,
+    "y": 0.1771
+   },
+   {
+    "id": "zenuw",
+    "x": 0.2359,
+    "y": 0.0971
+   },
+   {
+    "id": "zenuw",
+    "x": 0.0359,
+    "y": 0.2114
+   },
+   {
+    "id": "plaveiselepitheel",
+    "x": 0.5538,
+    "y": 0.9543
+   },
+   {
+    "id": "skeletspier",
+    "x": 0.4615,
+    "y": 0.5657
+   }
+  ],
+  "labelsGeschat": true
+ },
+ {
+  "id": "WZ3a",
+  "bestand": "WZ3a.jpg",
+  "b": 1200,
+  "h": 719,
+  "bron": "werkzitting preparaat 3",
+  "hoofdstuk": 0,
+  "weefsel": "bot-groeischijf",
+  "orgaan": "femur en tibia van een embryo",
+  "preparaat": 3,
+  "kleuring": "Masson",
+  "herken": false,
+  "structuren": [
+   {
+    "id": "zone-rust",
+    "x": 0.6256,
+    "y": 0.5657
+   },
+   {
+    "id": "zone-proliferatie",
+    "x": 0.5949,
+    "y": 0.6457
+   },
+   {
+    "id": "zone-verkalking",
+    "x": 0.5436,
+    "y": 0.7257
+   },
+   {
+    "id": "zone-botvorming",
+    "x": 0.4821,
+    "y": 0.7829
+   }
+  ],
+  "labelsGeschat": true
+ },
+ {
+  "id": "WZ3b",
+  "bestand": "WZ3b.jpg",
+  "b": 1200,
+  "h": 713,
+  "bron": "werkzitting preparaat 3",
+  "hoofdstuk": 0,
+  "weefsel": "bot-spongieus",
+  "orgaan": "femur en tibia van een embryo",
+  "preparaat": 3,
+  "kleuring": "Masson",
+  "herken": false,
+  "structuren": [
+   {
+    "id": "osteoblast",
+    "x": 0.6769,
+    "y": 0.2057
+   },
+   {
+    "id": "osteoclast",
+    "x": 0.2872,
+    "y": 0.52
+   },
+   {
+    "id": "osteoclast",
+    "x": 0.3897,
+    "y": 0.6229
+   },
+   {
+    "id": "beenmatrix",
+    "x": 0.5487,
+    "y": 0.7771
+   },
+   {
+    "id": "osteocyt",
+    "x": 0.1641,
+    "y": 0.8057
+   },
+   {
+    "id": "osteocyt",
+    "x": 0.3282,
+    "y": 0.96
+   }
+  ],
+  "labelsGeschat": true
+ },
+ {
+  "id": "WZ4",
+  "bestand": "WZ4.jpg",
+  "b": 1200,
+  "h": 606,
+  "bron": "werkzitting preparaat 4",
+  "hoofdstuk": 0,
+  "weefsel": "bot-compact",
+  "orgaan": "compact bot",
+  "preparaat": 4,
+  "herken": false,
+  "structuren": [
+   {
+    "id": "osteoplast",
+    "x": 0.6308,
+    "y": 0.0514
+   },
+   {
+    "id": "havers",
+    "x": 0.6256,
+    "y": 0.44
+   },
+   {
+    "id": "havers",
+    "x": 0.7077,
+    "y": 0.6343
+   },
+   {
+    "id": "volkmann",
+    "x": 0.3487,
+    "y": 0.2114
+   },
+   {
+    "id": "osteocyt",
+    "x": 0.5026,
+    "y": 0.8857
+   },
+   {
+    "id": "osteon",
+    "x": 0.2051,
+    "y": 0.8171
+   }
+  ],
+  "labelsGeschat": true
+ },
+ {
+  "id": "WZ5",
+  "bestand": "WZ5.jpg",
+  "b": 1200,
+  "h": 618,
+  "bron": "werkzitting preparaat 5",
+  "hoofdstuk": 0,
+  "weefsel": "wz-overzicht",
+  "orgaan": "slokdarm",
+  "preparaat": 5,
+  "kleuring": "Masson",
+  "herken": false,
+  "structuren": [
+   {
+    "id": "skeletspier-overlangs",
+    "x": 0.6872,
+    "y": 0.28
+   },
+   {
+    "id": "skeletspier-dwars",
+    "x": 0.085,
+    "y": 0.6
+   },
+   {
+    "id": "glad-spier-dwars",
+    "x": 0.3487,
+    "y": 0.12
+   },
+   {
+    "id": "glad-spier-overlangs",
+    "x": 0.8205,
+    "y": 0.4857
+   }
+  ],
+  "labelsGeschat": true
+ },
+ {
+  "id": "WZ6",
+  "bestand": "WZ6.jpg",
+  "b": 1200,
+  "h": 618,
+  "bron": "werkzitting preparaat 6",
+  "hoofdstuk": 0,
+  "weefsel": "wz-overzicht",
+  "orgaan": "maag",
+  "preparaat": 6,
+  "kleuring": "Masson",
+  "herken": false,
+  "structuren": [
+   {
+    "id": "endotheel",
+    "x": 0.0513,
+    "y": 0.2229
+   },
+   {
+    "id": "glad-spier",
+    "x": 0.1744,
+    "y": 0.3714
+   },
+   {
+    "id": "dens-bindweefsel",
+    "x": 0.6564,
+    "y": 0.1314
+   },
+   {
+    "id": "muceuze-klier",
+    "x": 0.3897,
+    "y": 0.8971
+   },
+   {
+    "id": "cilindrisch-epitheel",
+    "x": 0.6513,
+    "y": 0.9086
+   }
+  ],
+  "labelsGeschat": true
+ },
+ {
+  "id": "WZ7",
+  "bestand": "WZ7.jpg",
+  "b": 1200,
+  "h": 614,
+  "bron": "werkzitting preparaat 7",
+  "hoofdstuk": 0,
+  "weefsel": "wz-overzicht",
+  "orgaan": "trachea",
+  "preparaat": 7,
+  "kleuring": "H&E",
+  "herken": false,
+  "structuren": [
+   {
+    "id": "perichondrium",
+    "x": 0.5179,
+    "y": 0.2343
+   },
+   {
+    "id": "perichondrium",
+    "x": 0.0462,
+    "y": 0.0514
+   },
+   {
+    "id": "chondrocyt",
+    "x": 0.3179,
+    "y": 0.3829
+   },
+   {
+    "id": "chondroplast",
+    "x": 0.1087,
+    "y": 0.8286
+   },
+   {
+    "id": "cilia",
+    "x": 0.9128,
+    "y": 0.5886
+   },
+   {
+    "id": "slijmbekercel",
+    "x": 0.8513,
+    "y": 0.6571
+   },
+   {
+    "id": "hyalien-kraakbeen",
+    "x": 0.2256,
+    "y": 0.3486
+   }
+  ],
+  "labelsGeschat": true
+ },
+ {
+  "id": "WZ8a",
+  "bestand": "WZ8a.jpg",
+  "b": 1200,
+  "h": 792,
+  "bron": "werkzitting preparaat 8",
+  "hoofdstuk": 0,
+  "weefsel": "epitheel-eenlagig-cilindrisch",
+  "orgaan": "dunne darm (jejunum)",
+  "preparaat": 8,
+  "kleuring": "Masson",
+  "herken": false,
+  "structuren": [
+   {
+    "id": "slijmbekercel",
+    "x": 0.2667,
+    "y": 0.4629
+   },
+   {
+    "id": "slijmbekercel",
+    "x": 0.4308,
+    "y": 0.5657
+   },
+   {
+    "id": "microvilli",
+    "x": 0.5846,
+    "y": 0.5886
+   },
+   {
+    "id": "microvilli",
+    "x": 0.6872,
+    "y": 0.52
+   },
+   {
+    "id": "cilindrisch-epitheel",
+    "x": 0.6667,
+    "y": 0.7143
+   }
+  ],
+  "labelsGeschat": true
+ },
+ {
+  "id": "WZ8b",
+  "bestand": "WZ8b.jpg",
+  "b": 1200,
+  "h": 607,
+  "bron": "werkzitting preparaat 8",
+  "hoofdstuk": 0,
+  "weefsel": "wz-overzicht",
+  "orgaan": "dunne darm (jejunum)",
+  "preparaat": 8,
+  "kleuring": "Masson",
+  "herken": false,
+  "structuren": [
+   {
+    "id": "glad-spier",
+    "x": 0.4667,
+    "y": 0.1771
+   }
+  ],
+  "labelsGeschat": true
+ },
+ {
+  "id": "WZ9",
+  "bestand": "WZ9.jpg",
+  "b": 1200,
+  "h": 632,
+  "bron": "werkzitting preparaat 9",
+  "hoofdstuk": 0,
+  "weefsel": "wz-overzicht",
+  "orgaan": "perifere zenuw",
+  "preparaat": 9,
+  "kleuring": "Masson",
+  "herken": false,
+  "structuren": [
+   {
+    "id": "zenuw-overlangs-s",
+    "x": 0.5333,
+    "y": 0.237
+   },
+   {
+    "id": "zenuw-dwars-s",
+    "x": 0.2533,
+    "y": 0.6012
+   },
+   {
+    "id": "adipocyt",
+    "x": 0.6718,
+    "y": 0.8382
+   }
+  ],
+  "labelsGeschat": true
+ },
+ {
+  "id": "WZ10",
+  "bestand": "WZ10.jpg",
+  "b": 1200,
+  "h": 617,
+  "bron": "werkzitting preparaat 10",
+  "hoofdstuk": 0,
+  "weefsel": "wz-overzicht",
+  "orgaan": "blaas",
+  "preparaat": 10,
+  "kleuring": "Masson",
+  "herken": false,
+  "structuren": [
+   {
+    "id": "kern-glad",
+    "x": 0.7282,
+    "y": 0.3486
+   },
+   {
+    "id": "kern-glad",
+    "x": 0.8205,
+    "y": 0.0857
+   },
+   {
+    "id": "fibroblast",
+    "x": 0.3487,
+    "y": 0.8229
+   },
+   {
+    "id": "urotheel",
+    "x": 0.2051,
+    "y": 0.8514
+   }
+  ],
+  "labelsGeschat": true
+ },
+ {
+  "id": "WZ11a",
+  "bestand": "WZ11a.jpg",
+  "b": 1200,
+  "h": 613,
+  "bron": "werkzitting preparaat 11",
+  "hoofdstuk": 0,
+  "weefsel": "wz-overzicht",
+  "orgaan": "hals (trachea)",
+  "preparaat": 11,
+  "kleuring": "Masson",
+  "herken": false,
+  "structuren": [
+   {
+    "id": "kubisch-epitheel",
+    "x": 0.5128,
+    "y": 0.1886
+   },
+   {
+    "id": "exocriene-klier",
+    "x": 0.8154,
+    "y": 0.6
+   },
+   {
+    "id": "cilia",
+    "x": 0.2051,
+    "y": 0.8171
+   },
+   {
+    "id": "slijmbekercel",
+    "x": 0.3385,
+    "y": 0.9314
+   },
+   {
+    "id": "pseudomeerlagig-epitheel",
+    "x": 0.2256,
+    "y": 0.7829
+   }
+  ],
+  "labelsGeschat": true
+ },
+ {
+  "id": "WZ11b",
+  "bestand": "WZ11b.jpg",
+  "b": 1200,
+  "h": 630,
+  "bron": "werkzitting preparaat 11",
+  "hoofdstuk": 0,
+  "weefsel": "wz-overzicht",
+  "orgaan": "hals",
+  "preparaat": 11,
+  "kleuring": "Masson",
+  "herken": false,
+  "structuren": [
+   {
+    "id": "muceuze-klier",
+    "x": 0.2051,
+    "y": 0.28
+   },
+   {
+    "id": "skeletspier",
+    "x": 0.3282,
+    "y": 0.3143
+   },
+   {
+    "id": "zenuw-dwars-s",
+    "x": 0.5487,
+    "y": 0.3714
+   },
+   {
+    "id": "perichondrium",
+    "x": 0.4677,
+    "y": 0.6343
+   },
+   {
+    "id": "hyalien-kraakbeen",
+    "x": 0.4308,
+    "y": 0.7257
+   },
+   {
+    "id": "plaveiselepitheel",
+    "x": 0.0462,
+    "y": 0.0857
+   }
+  ],
+  "labelsGeschat": true
+ },
+ {
+  "id": "WZ12",
+  "bestand": "WZ12.jpg",
+  "b": 1200,
+  "h": 623,
+  "bron": "werkzitting preparaat 12",
+  "hoofdstuk": 0,
+  "weefsel": "klier-gemengd",
+  "orgaan": "submandibulaire speekselklier",
+  "preparaat": 12,
+  "kleuring": "H&E",
+  "herken": false,
+  "structuren": [
+   {
+    "id": "acinus-sereus",
+    "x": 0.1436,
+    "y": 0.1561
+   },
+   {
+    "id": "acinus-sereus",
+    "x": 0.0718,
+    "y": 0.4913
+   },
+   {
+    "id": "afvoergang",
+    "x": 0.2974,
+    "y": 0.3642
+   },
+   {
+    "id": "acinus-muceus",
+    "x": 0.5897,
+    "y": 0.4566
+   },
+   {
+    "id": "acinus-muceus",
+    "x": 0.5026,
+    "y": 0.7457
+   }
+  ],
+  "labelsGeschat": true
+ },
+ {
+  "id": "WZ13",
+  "bestand": "WZ13.jpg",
+  "b": 1200,
+  "h": 648,
+  "bron": "werkzitting preparaat 13",
+  "hoofdstuk": 0,
+  "weefsel": "wz-overzicht",
+  "orgaan": "accessoire speekselklier",
+  "preparaat": 13,
+  "kleuring": "H&E",
+  "herken": false,
+  "structuren": [
+   {
+    "id": "afvoergang",
+    "x": 0.2769,
+    "y": 0.0686
+   },
+   {
+    "id": "muceuze-klier",
+    "x": 0.3077,
+    "y": 0.1886
+   },
+   {
+    "id": "muceuze-klier",
+    "x": 0.3846,
+    "y": 0.2297
+   },
+   {
+    "id": "endotheel",
+    "x": 0.8923,
+    "y": 0.3771
+   },
+   {
+    "id": "losmazig-bindweefsel",
+    "x": 0.1333,
+    "y": 0.4171
+   },
+   {
+    "id": "ganglion-s",
+    "x": 0.2462,
+    "y": 0.8857
+   }
+  ],
+  "labelsGeschat": true
+ },
+ {
+  "id": "WZ14",
+  "bestand": "WZ14.jpg",
+  "b": 1200,
+  "h": 614,
+  "bron": "werkzitting preparaat 14",
+  "hoofdstuk": 0,
+  "weefsel": "zn-cerebellum",
+  "orgaan": "cerebellum",
+  "preparaat": 14,
+  "kleuring": "Luxol fast blue / cresylviolet",
+  "herken": false,
+  "structuren": [
+   {
+    "id": "granulaire-laag",
+    "x": 0.2974,
+    "y": 0.4743
+   },
+   {
+    "id": "moleculaire-laag",
+    "x": 0.1436,
+    "y": 0.8286
+   },
+   {
+    "id": "witte-stof",
+    "x": 0.5128,
+    "y": 0.5771
+   },
+   {
+    "id": "purkinje",
+    "x": 0.2051,
+    "y": 0.6229
+   },
+   {
+    "id": "purkinje",
+    "x": 0.2615,
+    "y": 0.7143
+   },
+   {
+    "id": "purkinje",
+    "x": 0.375,
+    "y": 0.965
+   }
+  ],
+  "labelsGeschat": true
+ }
+]

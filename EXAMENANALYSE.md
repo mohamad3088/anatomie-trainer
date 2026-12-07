@@ -1,5 +1,7 @@
 # Hoe vragen de examens het? (vergelijking met de trainer)
 
+> Histologie is nu een apart vak met foto’s; zie `EXAMENANALYSE_HISTOLOGIE.md`. Wat hieronder over histologie staat, beschrijft de oudere opzet.
+
 Bronnen: examenreconstructies Ana1 & Histo van jan 2025, aug 2025 (herexamen) en 8 + 15 jan 2026 (gele en groene bundel), de oefenvragen en Q&A uit de gedeelde Drive-mappen. Het zijn reconstructies door studenten: de exacte vragen en antwoorden kunnen afwijken.
 
 ## Wat de examens echt vragen

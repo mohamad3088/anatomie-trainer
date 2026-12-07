@@ -13,7 +13,13 @@ export default defineConfig({
     VitePWA({
       registerType: "autoUpdate",
       includeAssets: ["icon.svg", "figs/*", "figs-bio/*", "figs-cel/*"],
-      workbox: { globPatterns: ["**/*.{js,css,html,svg,png,jpg,jpeg,json}"], maximumFileSizeToCacheInBytes: 8 * 1024 * 1024 },
+      workbox: {
+        globPatterns: ["**/*.{js,css,html,svg,png,jpg,jpeg,json}"],
+        maximumFileSizeToCacheInBytes: 8 * 1024 * 1024,
+        // de histologiefoto's zijn groot: niet vooraf downloaden, wel bewaren zodra je ze gezien hebt
+        globIgnores: ["figs-histo/**"],
+        runtimeCaching: [{ urlPattern: /\/figs-histo\//, handler: "CacheFirst", options: { cacheName: "figs-histo", expiration: { maxEntries: 600 } } }],
+      },
       manifest: {
         name: "Anatomie Trainer", short_name: "Anatomie", lang: "nl", display: "standalone",
         background_color: "#0f172a", theme_color: "#0f766e", start_url: "./", scope: "./",

@@ -1,6 +1,6 @@
 # Anatomie Trainer — projectgids (voor volgende sessies)
 
-Persoonlijke, **lokale** leer- en examenwebsite voor Anatomie I (en Histologie), 1e bachelor Geneeskunde KU Leuven. De figuren komen uit beschermde atlassen (Gray's, Sobotta, Delaere): **publiek gedeployed op GitHub Pages met uitdrukkelijke toestemming van de gebruiker**. Interface volledig in het Nederlands.
+Persoonlijke, **lokale** leer- en examenwebsite voor Anatomie I, Histologie, Biochemie en Celbiologie, 1e bachelor Geneeskunde KU Leuven. De figuren komen uit beschermde atlassen (Gray's, Sobotta, Delaere): **publiek gedeployed op GitHub Pages met uitdrukkelijke toestemming van de gebruiker**. Interface volledig in het Nederlands.
 
 ## Regels
 - Werk enkel in `anatomie-trainer/`. Bronnen staan in `../histologie en anatomie 1/` (alleen lezen); ruwe biochemiebronnen in `bronnen/` (gitignored, nooit online).
@@ -17,11 +17,11 @@ Vite + React + TypeScript, Tailwind v4 (`@tailwindcss/vite`), Dexie (IndexedDB),
 - `src/lib/questions.ts` — `genereerKaarten(ctx)` maakt **stabiele kaart-id's** (`fig:`, `klik:`, `eig:`, `rev:`, `func:`, `casus:`, `volg:`, `etym:`, `letop:`, `verw:`, `inh:`, `open:`); `maakVraag(spec, ctx, opts)` bouwt de concrete vraag (afleiders: zelfde type + hoofdstuk, eerst `verwar`); `beoordeel(vraag, invoer)`.
 - `src/lib/check.ts` — antwoordcontrole (afkortingen, synoniemen, uitgangsfout = "bijna" = ½ punt, stamfout = fout), meervoud, volgorde, klik.
 - `src/lib/srs.ts` (ts-fsrs, rating 1–4), `db.ts` (Dexie: `kaarten`, `logs`, `kv`, `examens`; export/import JSON), `sessie.ts` (planner: vervallen + nieuw + zwak, geïnterleaved), `exam.ts` (giscorrectie, samenstelling, verdeling per gewicht), `planning.ts` (examenplanning: nieuwe kaarten ≥14 dagen voor het examen, 3 herhalingen), `stats.ts` (heatmap, vergeetlijst, verwarringen, voorspelling), `leren.ts`, `claude.ts` (open antwoorden via `/api/claude`).
-- `scripts/devApi.ts` — Vite-dev-plugin: `/api/save-labels`, `/api/patch-structuur`, `/api/figs`, `/api/claude` (sleutel `ANTHROPIC_API_KEY` in `.env.local`, nooit in code). Alleen in `npm run dev`.
+- `scripts/devApi.ts` — Vite-dev-plugin: `/api/save-labels`, `/api/save-preparaat`, `/api/patch-structuur`, `/api/figs`, `/api/claude` (sleutel `ANTHROPIC_API_KEY` in `.env.local`, nooit in code). Alleen in `npm run dev`.
 - `src/pages/*` — Home (dagelijkse sessie), Sessie, Leren, Oefenen, Examen, Rapport, Overzicht(+Structuur), Editor (`/editor`, dev), Instellingen. `components/VraagRunner.tsx` rendert alle vraagvormen (mc, typ, klik, multi, volgorde, kaart, open).
 
 ## Conventies
-- Hoofdstukken: `H1–H8` (anatomie) en `Hist1, Hist3–Hist9` (histologie). Structuren met dezelfde naam in meerdere hoofdstukken worden gededupliceerd (`Bouwer.extern`/`alias`); verwijzingen (`verwar`, functievragen) mogen naar andere hoofdstukken.
+- Hoofdstukken: `H1–H8` (anatomie). Histologie is een apart vak (zie onderaan). Structuren met dezelfde naam in meerdere hoofdstukken worden gededupliceerd (`Bouwer.extern`/`alias`); verwijzingen (`verwar`, functievragen) mogen naar andere hoofdstukken.
 - id's: `<prefix>-<slug>`, bv. `m-sternocleidomastoideus`, `botdeel-lingula-mandibulae`, `nerv-phrenicus`. Spieren moeten hun origo/insertie/innervatie met de **exacte Latijnse naam** van het botonderdeel/de zenuw noemen: daaruit worden de omgekeerde vragen automatisch afgeleid (`noemt()` in questions.ts).
 - `bron`: `"H8 dia 18"` of `"samenvatting H8"`. Etymologie in het formaat `Gr. woord = betekenis` (wordt geparsed voor etymologievragen).
 - Lesuren-gewicht voor het examen is benaderd met de omvang van het hoofdstuk in de samenvatting (veld `lesuren`).
@@ -47,3 +47,13 @@ Vite + React + TypeScript, Tailwind v4 (`@tailwindcss/vite`), Dexie (IndexedDB),
 - **Een generator toevoegen**: schrijf `(rng, moeilijkheid) => Opgave` met precies 4 verschillende opties en 1 juiste; geef foute opties een `mis` uit `misvattingen.ts` en liefst een `waarom`; gebruik alleen `rng` voor toeval en de helpers uit `basis.ts`; registreer ze (`id: 'cb:gen:…'`, hoofdstuk, vaardigheid, `sectie`, eventueel `klassieker`) in de lijst van het bestand; een nieuw bestand ook in `gen/index.ts`. De test over 500 seeds neemt ze automatisch mee. Een id nooit hernoemen (voortgang).
 - Controle en rapporten: `npm run validate`, `node scripts/cel/rapporten.mjs` (schrijft `EXAMENANALYSE_CELBIOLOGIE.md` en `bronnen/celbiologie/steekproef.md`), `python scripts/te_controleren.py`.
 - Examenfoto's en ruwe reconstructies gaan nooit online: figuren in vragen zijn eigen SVG-tekeningen (`ui/Visueel.tsx`).
+
+## Histologie (`src/vakken/histologie/`)
+- Zelfde gedeelde kern (Dexie-schema ongewijzigd). Kaart-id's `hs:gen:*` en `hs:ex:*`; hoofdstukken `HS1, HS3–HS9`; instellingen in `kv` onder `histo:*`; routes onder `/histo`. Getoonde varianten staan in `localStorage` (`histo:gezien`). H2 is geen examenstof.
+- Het oude histologiedeel van Anatomie (`Hist*.json`) is verwijderd; de bestanden staan in `bronnen/histologie/oud-anatomievak/`. Het echte examen (Anatomie I 2/3 + Histologie 1/3) staat als preset in de anatomie-examensimulatie.
+- **Preparatenbank**: `data/preparaten.json` (foto in `public/figs-histo/`, weefsel, bron, `structuren` als punten met relatieve coördinaten, `maskers` over verklappende tekst, `labelsGeschat`). Namen in `data/weefsels.ts` en `data/structuren.ts`. Punten verplaatsen: labeleditor `/histo/editor` in `npm run dev`.
+- Feiten in `data/feiten/*.ts`, tabellen in `matrices.ts`, `volgordes.ts`, `techniek.ts`; oude examenvragen in `data/examen.ts` (alleen H1 en H3–H9); `werkzitting.ts` (14 preparaten); `kijkwijzer.ts` (beslisboom).
+- `gen/foto.ts` (herkennen, aanduiden, lookalike-duels) en `gen/tekst.ts`; `gen/beeld.ts` bepaalt uitsnede, draai, spiegeling en pijlen; `ui/Foto.tsx` tekent het als SVG.
+- **Een generator toevoegen**: `(rng, moeilijkheid) => Opgave` met precies 4 verschillende opties en 1 juiste, registreren in de lijst van het bestand. De test neemt ze automatisch mee. Een id nooit hernoemen (voortgang).
+- Controle en rapporten: `npm run validate`, `node scripts/histo/rapporten.mjs` (schrijft `EXAMENANALYSE_HISTOLOGIE.md`), `python scripts/te_controleren.py`.
+- Examenfoto's uit reconstructies gaan nooit online: `foto` in een oude vraag verwijst naar de dia die er het meest op lijkt. Dia- en werkzittingbeelden pas publiceren na expliciete toestemming van de gebruiker.

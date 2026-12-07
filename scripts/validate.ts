@@ -18,5 +18,8 @@ for (const h of ok) {
 }
 if (fouten.length) { console.error(fouten.join("\n")); process.exit(1); }
 console.log("Validatie geslaagd.");
-// celbiologie heeft zijn eigen controle (laadt de TypeScript via Vite)
-process.exitCode = spawnSync(process.execPath, ["scripts/cel/rapporten.mjs", "--valideer"], { stdio: "inherit" }).status ?? 1;
+// celbiologie en histologie hebben hun eigen controle (laden de TypeScript via Vite)
+for (const vak of ["cel", "histo"]) {
+  const status = spawnSync(process.execPath, [`scripts/${vak}/rapporten.mjs`, "--valideer"], { stdio: "inherit" }).status ?? 1;
+  if (status) process.exitCode = status;
+}

@@ -1,4 +1,5 @@
 import CelVisueel from "../vakken/celbiologie/ui/Visueel";
+import { Fotos } from "../vakken/histologie/ui/Foto";
 import { useEffect, useRef, useState } from "react";
 import { Link } from "react-router-dom";
 import FiguurView from "./FiguurView";
@@ -257,6 +258,7 @@ export default function VraagRunner({ vraag, ctx, onKlaar, fsrsKnoppen = true, e
       )}
       {v.visual && <Visueel visual={v.visual} />}
       {v.celVisual && <CelVisueel visual={v.celVisual} />}
+      {v.histoBeelden && <Fotos beelden={v.histoBeelden} zonderMaskers={gecheckt} />}
       <VraagInvoer vraag={v} st={st} set={set} vergrendeld={gecheckt} />
       {gecheckt && v.vorm === "serie" && <SerieFeedback vraag={v} teksten={st.serie} />}
       {gecheckt && bespreek && (

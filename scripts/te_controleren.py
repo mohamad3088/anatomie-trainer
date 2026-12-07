@@ -23,5 +23,7 @@ regels += bio_regels(root)
 import subprocess
 cel = subprocess.run(["node", "scripts/cel/rapporten.mjs", "--te-controleren"], cwd=root, capture_output=True, encoding="utf-8", check=True)
 regels += ["", *cel.stdout.rstrip().splitlines()]
+histo = subprocess.run(["node", "scripts/histo/rapporten.mjs", "--te-controleren"], cwd=root, capture_output=True, encoding="utf-8", check=True)
+regels += ["", *histo.stdout.rstrip().splitlines()]
 (root / "TE_CONTROLEREN.md").write_text("\n".join(regels), encoding="utf-8")
 print("TE_CONTROLEREN.md geschreven")

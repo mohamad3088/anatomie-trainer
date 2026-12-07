@@ -24,8 +24,8 @@ export default function OefenenPage() {
       <p className="text-sm text-slate-600 dark:text-slate-400">Oefenen beïnvloedt de FSRS-planning niet, maar telt wel mee in je rapport.</p>
       <Keuzes titel="Hoofdstuk" opties={ctx.hoofdstukken.map((x) => x.hoofdstuk)} gekozen={h} set={setH} />
       <Keuzes titel="Type structuur" opties={STRUCTUUR_TYPES} gekozen={t} set={setT} />
-      <Keuzes titel="Prof" opties={PROFS} gekozen={p} set={setP} />
-      <Keuzes titel="Vraagtype" opties={Object.keys(VRAAGTYPE_LABEL) as VraagType[]} gekozen={v} set={setV} label={(o) => VRAAGTYPE_LABEL[o]} />
+      <Keuzes titel="Prof" opties={PROFS.filter((x) => x !== "Histologie")} gekozen={p} set={setP} />
+      <Keuzes titel="Vraagtype" opties={(Object.keys(VRAAGTYPE_LABEL) as VraagType[]).filter((x) => x !== "histo")} gekozen={v} set={setV} label={(o) => VRAAGTYPE_LABEL[o]} />
       <label className="block text-sm">Aantal vragen: <input type="number" min={5} max={200} className="input !w-24" value={aantal} onChange={(e) => setAantal(Number(e.target.value) || 20)} /></label>
       <button className="btn btn-primary" disabled={!filtered.length} onClick={() => setRij(shuffle(filtered).slice(0, aantal))}>Start ({Math.min(aantal, filtered.length)} van {filtered.length} mogelijke kaarten)</button>
     </div>
