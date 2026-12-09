@@ -7,6 +7,8 @@ import { GROTE_LIJN, HOOFDSTUKKEN, INTRO, OEFENVRAGEN, SECTIES, nummerVanSectie,
 import { HISTO_SPECS, type HistoSpec } from '../kaarten'
 import { useHistoInstellingen, useLeesStatus, useNotities, type Notities } from '../opslag'
 import Tekst from '../ui/Tekst'
+import VideoUitleg from '../../../components/VideoUitleg'
+import { videosVoorSectie } from '../../videos'
 
 const VOLGORDE = HOOFDSTUKKEN.flatMap((h) => h.secties.map((s) => s.id))
 
@@ -213,6 +215,8 @@ export function LeesSectie() {
       <div style={{ fontSize: inst.lettergrootte }} className="break-words leading-relaxed">
         <Blokken sectie={sectie} blokken={s.blokken} zin={zin} notities={notities} setNotitie={(k, n) => setNotities({ [k]: n })} />
       </div>
+
+      <VideoUitleg videos={videosVoorSectie(sectie)} />
 
       {isLeerstof && (
         <section className="card space-y-3">

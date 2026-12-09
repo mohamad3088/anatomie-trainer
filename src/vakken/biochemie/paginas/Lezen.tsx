@@ -4,6 +4,8 @@ import { db } from '../../../lib/db'
 import { shuffle } from '../../../lib/questions'
 import SessieRunner from '../../../components/SessieRunner'
 import Blokken from '../ui/Blokken'
+import VideoUitleg from '../../../components/VideoUitleg'
+import { videosVoorBegrip, videosVoorSectie } from '../../videos'
 import { BIO_SPECS, type BioSpec } from '../kaarten'
 import { BEGRIPPEN, HOOFDSTUKKEN, SECTIES, fragmenten, hoofdstukVanSectie, plat, zinnen } from '../inhoud'
 import { useBioInstellingen, useLeesStatus, useNotities } from '../opslag'
@@ -117,6 +119,7 @@ function BegripPaneel({ term, onSluit }: { term: string; onSluit: () => void }) 
             <p>{begrip?.zin ?? zoek(term)[0]?.zin ?? 'Geen aparte uitleg gevonden.'}</p>
             {begrip && <p className="text-xs text-slate-500">{hoofdstukVanSectie(begrip.sectie)} · {SECTIES.get(begrip.sectie)!.titel} · <Link className="underline" to={`/bio/lezen/${begrip.sectie}?zin=${encodeURIComponent(begrip.zin)}`} onClick={onSluit}>naar de tekst</Link></p>}
             {kaarten.length > 0 && <button className="btn btn-primary" onClick={() => setOefen(shuffle([...kaarten]).slice(0, 5))}>Oefen hierover</button>}
+            <VideoUitleg videos={videosVoorBegrip(term)} compact />
           </>
         )}
       </div>
@@ -187,6 +190,8 @@ export function LeesSectie() {
       <div style={{ fontSize: inst.lettergrootte }} className="leading-relaxed">
         <Blokken sectie={sectie} blokken={s.blokken} zin={zin} onBegrip={setBegrip} notities={notities} setNotitie={(k, n) => setNotities({ [k]: n })} />
       </div>
+
+      <VideoUitleg videos={videosVoorSectie(sectie)} />
 
       {aantal > 0 && (
         <section className="card space-y-3">

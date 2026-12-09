@@ -77,3 +77,9 @@ Vite + React + TypeScript, Tailwind v4 (`@tailwindcss/vite`), Dexie (IndexedDB),
 - Controle en rapporten: `npm run validate`, `node scripts/psy/rapporten.mjs` (schrijft `EXAMENANALYSE_PSYCHOLOGIE.md` en `bronnen/psychologie/{vragenbank,steekproef}.md`), `python scripts/te_controleren.py`.
 - **H10 deel 5 toevoegen** (denkfouten, psychologie van de arts; les 8/12/2026): samenvatting bijwerken en het extractiescript opnieuw draaien, daarna families/vragen toevoegen in `data/hoofdstukken/h10.ts` en bij de al bestaande examenvragen over denkfouten de `sectie` en `teControleren` aanpassen.
 - **Nieuwe examenzitting**: vragen toevoegen in `data/examen-recent.ts` met een zittingscode die ook in `ZITTINGEN` van `scripts/psy/rapporten.mjs` en in `bouw.ts` bekend is. Kaart-id's nooit hernoemen (voortgang).
+
+## Video-uitleg (YouTube)
+- `src/vakken/videos.ts`: `VIDEOS` (sectie-id → video's, sleutels zijn uniek over alle vakken) en `BEGRIP_REGELS` (bij aangeklikte begrippen in biochemie). Component `components/VideoUitleg.tsx` toont een knop; pas na een klik laadt de ingebedde speler (`youtube-nocookie`), met `start`/`einde` in seconden. Niets wordt gedownload.
+- **Alleen kanalen die de gebruiker goedkeurde: nu enkel Ninja Nerd.** Nieuwe kanalen pas toevoegen na zijn/haar akkoord.
+- Per video eerst het transcript nalezen (YouTube-transcriptpaneel in de browser) en de start-/eindtijd daaruit halen; controleer met `https://www.youtube.com/oembed?url=…` dat inbedden mag. `src/vakken/videos.test.ts` bewaakt dat de sectie-id's bestaan en de tijden kloppen.
+- Starttijden zijn bij benadering; klopt er een niet, pas ze aan in `videos.ts`.

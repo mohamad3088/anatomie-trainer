@@ -8,6 +8,8 @@ import { CEL_SPECS, type CelSpec } from '../kaarten'
 import { useCelInstellingen, useLeesStatus, useNotities, type Notities } from '../opslag'
 import Formule from '../ui/Formule'
 import Tekst from '../ui/Tekst'
+import VideoUitleg from '../../../components/VideoUitleg'
+import { videosVoorSectie } from '../../videos'
 
 const VOLGORDE = HOOFDSTUKKEN.flatMap((h) => h.secties.map((s) => s.id))
 
@@ -213,6 +215,8 @@ export function LeesSectie() {
       <div style={{ fontSize: inst.lettergrootte }} className="break-words leading-relaxed">
         <Blokken sectie={sectie} blokken={s.blokken} zin={zin} notities={notities} setNotitie={(k, n) => setNotities({ [k]: n })} />
       </div>
+
+      <VideoUitleg videos={videosVoorSectie(sectie)} />
 
       {aantal > 0 && (
         <section className="card space-y-3">

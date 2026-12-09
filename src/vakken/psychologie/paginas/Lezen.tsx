@@ -7,6 +7,8 @@ import { GROTE_LIJN, HOOFDSTUKKEN, SECTIES, nummerVanSectie, plat, zoek, type Bl
 import { PSY_SPECS, type PsySpec } from '../kaarten'
 import { useLeesStatus, useNotities, usePsyInstellingen, type Notities } from '../opslag'
 import Tekst from '../ui/Tekst'
+import VideoUitleg from '../../../components/VideoUitleg'
+import { videosVoorSectie } from '../../videos'
 
 const VOLGORDE = HOOFDSTUKKEN.flatMap((h) => h.secties.map((s) => s.id))
 
@@ -219,6 +221,8 @@ export function LeesSectie() {
       <div style={{ fontSize: inst.lettergrootte }} className="break-words leading-relaxed">
         <Blokken sectie={sectie} blokken={s.blokken} zin={zin} notities={notities} setNotitie={(k, n) => setNotities({ [k]: n })} />
       </div>
+
+      <VideoUitleg videos={videosVoorSectie(sectie)} />
 
       <section className="card space-y-3">
         <h2 className="text-lg font-semibold">Oefen dit stuk</h2>

@@ -8,6 +8,8 @@ import { ALLE_DELEN, DELEN, GROTE_LIJN, SECTIES, deelLabel, deelVan, plat, zoek,
 import { specsVanSectie } from '../koppeling'
 import { useLeesOpmaak, useLeesStatus, useNotities, type Notities } from '../opslag'
 import Tekst from '../ui/Tekst'
+import VideoUitleg from '../../../components/VideoUitleg'
+import { videosVoorSectie } from '../../videos'
 
 const VOLGORDE = ALLE_DELEN.flatMap((h) => h.secties.map((s) => s.id))
 
@@ -196,6 +198,8 @@ export function LeesSectie() {
       <div style={{ fontSize: opmaak.lettergrootte }} className="break-words leading-relaxed">
         <Blokken sectie={sectie} blokken={s.blokken} zin={zin} notities={notities} setNotitie={(k, n) => setNotities({ [k]: n })} />
       </div>
+
+      <VideoUitleg videos={videosVoorSectie(sectie)} />
 
       <section className="card space-y-3">
         {eigen.length > 0 && <h2 className="text-lg font-semibold">Oefen dit stuk</h2>}

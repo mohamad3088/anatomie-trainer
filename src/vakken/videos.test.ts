@@ -1,0 +1,33 @@
+import { describe, expect, it } from 'vitest'
+import anatomie from './anatomie/inhoud/samenvatting.json'
+import biochemie from './biochemie/inhoud/samenvatting.json'
+import celbiologie from './celbiologie/inhoud/samenvatting.json'
+import histologie from './histologie/inhoud/samenvatting.json'
+import psychologie from './psychologie/inhoud/samenvatting.json'
+import { VIDEOS, videosVoorBegrip } from './videos'
+
+type Inhoud = { hoofdstukken?: { secties?: { id: string }[] }[] } | { secties?: { id: string }[] }[]
+const ids = (d: Inhoud) => {
+  const h = (Array.isArray(d) ? d : d.hoofdstukken ?? []) as { secties?: { id: string }[] }[]
+  return new Set(h.flatMap((c) => (c.secties ?? []).map((s) => s.id)))
+}
+const alle = new Set([anatomie, biochemie, celbiologie, histologie, psychologie].flatMap((d) => [...ids(d as Inhoud)]))
+
+describe('video-koppelingen', () => {
+  it('verwijzen naar bestaande secties', () => {
+    const onbekend = Object.keys(VIDEOS).filter((k) => !alle.has(k))
+    expect(onbekend).toEqual([])
+  })
+  it('hebben een geldig YouTube-id en kloppende tijden', () => {
+    for (const [sectie, lijst] of Object.entries(VIDEOS))
+      for (const v of lijst) {
+        expect(v.id, sectie).toMatch(/^[A-Za-z0-9_-]{11}$/)
+        if (v.start !== undefined) expect(v.start, sectie).toBeGreaterThanOrEqual(0)
+        if (v.einde !== undefined) expect(v.einde, sectie).toBeGreaterThan(v.start ?? 0)
+      }
+  })
+  it('vindt video’s bij begrippen', () => {
+    expect(videosVoorBegrip('glycolyse').length).toBeGreaterThan(0)
+    expect(videosVoorBegrip('iets heel anders')).toEqual([])
+  })
+})
