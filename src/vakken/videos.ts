@@ -294,7 +294,44 @@ const EXTRA: Record<string, VideoVerwijzing[]> = {
   'ps4-werkgeheugen': [pd('PQDiUKwXLVI', 'Informatieopslag en de hersenen: leren en geheugen')],
   'ps8-a4-psychologische-dimensies-stress': [pd('zUafO9dJYlY', 'De fysiologie van emotie en stress')],
 }
-for (const [id, lijst] of Object.entries(EXTRA)) VIDEOS[id] = [...(VIDEOS[id] ?? []), ...lijst]
+// Extra koppelingen met hoofdstuktijden uit YouTube (hoofdstukindeling van de Ninja Nerd-video's), seconden.
+const nn = (id: string, titel: string, start: number, einde?: number, opmerking?: string) => v(id, titel, start, einde, opmerking)
+const TR = (onderdeel: string, start: number, einde: number) => nn(TRANSPORT, `${TRANSPORT_TITEL}: ${onderdeel}`, start, einde)
+const AP = (onderdeel: string, start: number, einde: number) => nn(RUSTPOTENTIAAL, `Rustmembraan, gegradeerd en actiepotentialen: ${onderdeel}`, start, einde)
+const EXTRA2: Record<string, VideoVerwijzing[]> = {
+  'cb3-macroscopische-diffusie-eerste-wet': [TR('eenvoudige diffusie', 31, 637)],
+  'cb3-indeling-membraantransport': [TR('overzicht van passief en actief transport', 31, 3429)],
+  'cb3-mechanisme-uniporter': [TR('gefaciliteerde diffusie', 637, 1606)],
+  'cb3-eigenschappen-carriertransport-specificiteit-saturatie': [TR('gefaciliteerde diffusie', 637, 1606)],
+  'cb3-asymmetrische-ionenverdeling-vereist-actief': [TR('primair actief transport (Na⁺/K⁺-ATPase)', 1606, 2397)],
+  'cb3-toepassing-glucose-vochtopname-dunne': [TR('secundair actief transport', 2397, 3429)],
+  'cb3-geladen-deeltjes-elektrochemische-gradient': [AP('Nernst-potentiaal', 743, 1024)],
+  'cb4-passieve-voortgeleiding-kabelmodel': [AP('gegradeerde potentialen', 1024, 1521)],
+  'cb4-hoe-wordt-drempel-bereikt': [AP('sommatie en actiepotentiaal', 1521, 2742)],
+  'cb4-stimulatie-onder-boven-drempel': [AP('mechanisme van het actiepotentiaal', 1885, 2742)],
+  'cb4-elektrische-synaps': [nn('gmlA8V2zMv4', 'Celverbindingen: gap junctions', 2286, 2724)],
+  'cb4-presynaps-aanmaak-opslag-vrijstelling': [nn('OGTMvG7fN-M', 'Neuromusculaire verbinding: calcium, acetylcholine en vesikels', 435, 1438)],
+  'cb6-aanmeren-fusie-rab-snare': [nn('OGTMvG7fN-M', 'Neuromusculaire verbinding: SNARE-eiwitten en vrijstelling', 984, 1438)],
+  'cb6-botulinumtoxine': [nn('OGTMvG7fN-M', 'Neuromusculaire verbinding: SNARE-eiwitten en vrijstelling', 984, 1438)],
+  'cb3-zuur-basestoornissen': [nn('tW1oXP9sw98', 'Acid-base disorders', 11, undefined, 'Klinisch en uitgebreid (± 90 min): kijk vooral naar de pathofysiologie per stoornis.')],
+  'an4-hefbomen': [nn('uZ5Sm2NFuGM', 'Spiermechanica: hefbomen en voorbeelden in het lichaam', 844, 2123)],
+  'an4-krachtmoment': [nn('uZ5Sm2NFuGM', 'Spiermechanica: principes van hefbomen', 844, 1401)],
+  'an1-spieractie-beweging': [nn('uZ5Sm2NFuGM', 'Spiermechanica: isometrische en isotone contracties', 68, 844)],
+  'h9-s2': [pd('-6VyMFQ7rRo', 'Metabolisme en ATP')],
+  'h6-s4': [pd('H_1ULIKzwfA', 'Enzymen: de fabrieksarbeiders van de natuur')],
+  'h6-s6': [pd('H_1ULIKzwfA', 'Enzymen: de fabrieksarbeiders van de natuur')],
+  'h16-s3': [pd('ma7MVU8sjkI', 'Menselijk immunodeficiëntievirus (hiv)', 'Retrovirus: omgekeerde transcriptie.')],
+  'hs4-functies-morfologie': [pd('oe-Z9t0KBfU', 'Types of tissue part 1: epithelial tissue')],
+  'hs6-functies-oorsprong': [pd('ec0PT0UQ_zo', 'Soorten weefsel deel 2: bindweefsel')],
+  'hs6-extracellulaire-matrix': [pd('ec0PT0UQ_zo', 'Soorten weefsel deel 2: bindweefsel')],
+  'hs5-endocriene-klieren': [pd('8TveCTps_Xw', 'Het endocriene stelsel')],
+  'ps8-b2-routes-hoe-kan': [pd('zUafO9dJYlY', 'De fysiologie van emotie en stress')],
+  'h25-s12': [nn('mg6tXQaiBaI', 'Bacteriële genetica: conjugatie', 147, 869)],
+}
+for (const [id, lijst] of [...Object.entries(EXTRA), ...Object.entries(EXTRA2)]) {
+  const bestaand = VIDEOS[id] ?? []
+  VIDEOS[id] = [...bestaand, ...lijst.filter(x => !bestaand.some(b => b.id === x.id && b.start === x.start))]
+}
 
 /** Begrippen waarbij een video past; de eerste regel die past wint (max. 2 video's per begrip). */
 const BEGRIP_REGELS: [RegExp, VideoVerwijzing[]][] = [
