@@ -80,6 +80,6 @@ Vite + React + TypeScript, Tailwind v4 (`@tailwindcss/vite`), Dexie (IndexedDB),
 
 ## Video-uitleg (YouTube)
 - `src/vakken/videos.ts`: `VIDEOS` (sectie-id → video's, sleutels zijn uniek over alle vakken) en `BEGRIP_REGELS` (bij aangeklikte begrippen in biochemie). Component `components/VideoUitleg.tsx` toont een knop; pas na een klik laadt de ingebedde speler (`youtube-nocookie`), met `start`/`einde` in seconden. Niets wordt gedownload.
-- **Alleen kanalen die de gebruiker goedkeurde: nu enkel Ninja Nerd.** Nieuwe kanalen pas toevoegen na zijn/haar akkoord.
+- **Alleen kanalen die de gebruiker goedkeurde: nu Ninja Nerd, Kenhub (anatomie/histologie) en Professor Dave Explains (algemeen).** Nieuwe kanalen pas toevoegen na zijn/haar akkoord.
 - Per video eerst het transcript nalezen (YouTube-transcriptpaneel in de browser) en de start-/eindtijd daaruit halen; controleer met `https://www.youtube.com/oembed?url=…` dat inbedden mag. `src/vakken/videos.test.ts` bewaakt dat de sectie-id's bestaan en de tijden kloppen.
 - Starttijden zijn bij benadering; klopt er een niet, pas ze aan in `videos.ts`.

@@ -2,7 +2,7 @@ import type { VideoVerwijzing } from '../components/VideoUitleg'
 
 /**
  * YouTube-uitleg per sectie van de samenvattingen (sleutel = sectie-id, uniek over alle vakken) en per begrip.
- * Alleen kanalen die de gebruiker goedkeurde (nu: Ninja Nerd). `start` en `einde` (seconden) zetten de speler op het
+ * Alleen kanalen die de gebruiker goedkeurde (nu: Ninja Nerd, Kenhub, Professor Dave Explains). `start` en `einde` (seconden) zetten de speler op het
  * juiste onderwerp. Tijden komen uit het transcript en zijn bij benadering: klopt een starttijd niet, pas ze hier aan.
  * Per video nakijken wat erin zit: lange video's (replicatie, transcriptie, translatie) bevatten meerdere onderwerpen.
  */
@@ -207,6 +207,94 @@ export const VIDEOS: Record<string, VideoVerwijzing[]> = {
   'ps8-a3-fysiologie-stress': [v('rk2b3X6CU4w', 'Adrenal gland: cortisol'), v('afzWLmd72Rk', 'Adrenal medulla: catecholamines')],
   'ps10-pijn': [v('8IhN6T3mT04', 'Pain modulation: gate control theory')],
 }
+
+// ——— Tweede en derde kanaal: Kenhub (anatomie/histologie) en Professor Dave Explains (algemeen).
+// Titels uit de zoekresultaten van het kanaal; geen starttijden (korte video's, of gewoon vanaf het begin).
+const kh = (id: string, titel: string, opmerking?: string): VideoVerwijzing => ({ id, titel, kanaal: 'Kenhub', opmerking })
+const pd = (id: string, titel: string, opmerking?: string): VideoVerwijzing => ({ id, titel, kanaal: 'Professor Dave Explains', opmerking })
+const PREVIEW = 'Korte voorproef (± 3 min) van Kenhub.'
+
+const EXTRA: Record<string, VideoVerwijzing[]> = {
+  // Anatomie (Kenhub)
+  'an1-termen-voor-beweging': [kh('KySZ-WQZ5j4', 'Types of body movements', PREVIEW)],
+  'an1-skelet-botten': [kh('e33A3IWrG3g', 'Types of bones in the human skeleton'), kh('yIJ0dHmkMwE', 'Skeletal system: anatomical terminology')],
+  'an1-arthrologie-botverbindingen': [kh('bfiUnhAHt8Q', 'Soorten gewrichten in het menselijk lichaam')],
+  'an1-synoviale-gewricht': [kh('S3pdFxXQNiY', 'Types of synovial joints', PREVIEW)],
+  'an1-huid-fasciae': [kh('whO2ndoMnsQ', 'Integumentary system: anatomical terminology')],
+  'an1-myologie-spieren': [kh('VUzhweM2YDQ', 'Muscular system: anatomical terminology'), kh('1h5l78st7wQ', 'Hoe worden spieren benoemd?')],
+  'an1-zenuwstelsel-andere-orgaanstelsels': [kh('FNYn3HhLw8U', 'Nervous system: anatomical terminology')],
+  'an2-krommingen-wervelkolom': [kh('n8PNzmZoAWI', 'What would happen if your spine had no curves?')],
+  'an2-gemeenschappelijke-kenmerken-wervel': [kh('PM8-C6Lzpso', 'Thoracic vertebrae vs. lumbar vertebrae')],
+  'an2-2-3-syndesmologie-verbindingen': [kh('hEjdBY6CZr8', 'Craniovertebral ligaments and joints', PREVIEW), kh('nwmf-jV6N7Y', 'Costovertebral joints and ligaments', PREVIEW)],
+  'an2-2-4-bewegingen-wervelkolom': [kh('hruccsw8nQE', 'Wervelkolom: anatomie en functie')],
+  'an5-bewegingen-scapula': [kh('f3I0288WoDM', 'Shoulder girdle: muscles and movements')],
+  'an5-bewegingen-nek-hoofd': [kh('hcDHwSs9DI0', 'Scalene muscles of the neck', PREVIEW)],
+  'an7-functie-bezenuwing-buikspieren': [kh('_G__kbKFRFg', 'Muscles of the abdominal wall')],
+  'an7-lieskanaal': [kh('kyysICQWXH4', 'Anatomy of the inguinal canal')],
+  'an7-dijkanaal-lendendriehoek': [kh('8yZBBpOx-mU', 'Boundaries of the adductor canal')],
+  'an8-os-hyoideum': [kh('YBDWOm1RSOk', 'Hyoid bone: cartilages, membranes and ligaments'), kh('0AxsGqGY1qw', 'Muscles attached to the hyoid bone')],
+  // Mechanica (Professor Dave)
+  'an4-wetten-newton': [pd('1XSyyjcEHo0', 'De eerste bewegingswet van Newton'), pd('xzA6IBWUEDE', "Newton's second law: F = ma"), pd('y61_VPKH2B4', "Newton's third law")],
+  'an4-krachtmoment': [pd('jNc2SflUl9U', 'Angular motion and torque')],
+  'an4-arbeid-vectoren': [pd('KBSCMTYaH1s', 'Inleiding tot vectoren'), pd('zVRH9d5PW8g', 'Arbeid en energie')],
+  // Histologie (Kenhub)
+  'hs1-kleuren-coupes': [kh('1wiQsGNg0T0', 'Basic histological staining methods', PREVIEW)],
+  'hs1-lichtmicroscoop': [kh('P4ZVFc3K6nM', 'How to examine histology slides', PREVIEW)],
+  'hs4-algemene-kenmerken': [kh('J-U51Z4Pr7o', '4 basic tissue types'), kh('2EhySgXAX9A', 'Simple epithelium', PREVIEW)],
+  'hs4-indeling-epithelen': [kh('2EhySgXAX9A', 'Simple epithelium', PREVIEW), kh('ZzAKjxqVHlA', 'What is stratified epithelium?', PREVIEW)],
+  'hs5-exocriene-klieren': [kh('OCwFj9ow-Tk', 'What is a gland?'), kh('QdGjw1mDADU', 'Sweat glands', PREVIEW)],
+  'hs5-wat-is-kliercel': [kh('OCwFj9ow-Tk', 'What is a gland?')],
+  'hs6-vezels': [kh('YZINLeviTIs', 'Reticular connective tissue', PREVIEW)],
+  'hs6-gewone-bindweefsels': [kh('uMNYOTJqsHs', 'What is loose connective tissue?', PREVIEW), kh('R76OZQaCcrw', 'Dense connective tissue', PREVIEW)],
+  'hs6-kraakbeen': [kh('YXXi8JaSxLg', 'Hyaline cartilage', PREVIEW), kh('Qshz_deDO0Y', 'Elastic cartilage', PREVIEW), kh('jf1ymnvVX7s', 'Fibrocartilage', PREVIEW)],
+  'hs7-histologische-types': [kh('4AmOnF0V4Vw', 'Bone tissue: structure and histology', PREVIEW)],
+  'hs7-samenstelling': [kh('4AmOnF0V4Vw', 'Bone tissue: structure and histology', PREVIEW)],
+  'hs7-histogenese-vier-types-beenvorming': [kh('b3S39a_ESlE', 'Histology of intramembranous ossification'), kh('3WBz2S9_mn8', 'Histology of endochondral ossification')],
+  'hs8-hartspierweefsel': [kh('KJ6GNcN8Ggc', 'Histology of cardiomyocytes')],
+  'hs9-perifeer-zenuwstelsel': [kh('q1qpOvy-q7s', 'Peripheral nerves', PREVIEW), kh('gP-udTSPeK0', 'Histology of ganglion cells')],
+  'hs9-centraal-zenuwstelsel': [kh('nm3jPxNYajI', 'Cerebral cortex', PREVIEW)],
+  // Biochemie (Professor Dave)
+  'h2-s2': [pd('ULiLt2rtpAg', 'Koolstof: het element van het leven')],
+  'h3-s2': [pd('EweuU2fEgjw', 'Protein structure')],
+  'h3-s3': [pd('J6R8zDAl_vw', 'Amino acids')],
+  'h3-s4': [pd('EweuU2fEgjw', 'Protein structure')],
+  'h3-s5': [pd('EweuU2fEgjw', 'Protein structure')],
+  'h3-s6': [pd('EweuU2fEgjw', 'Protein structure')],
+  'h3-s10': [pd('wFYsufJ9XMM', 'Carbohydrates part 1: simple sugars')],
+  'h3-s11': [pd('FILqt0nSiRo', 'Carbohydrates part 2: polysaccharides')],
+  'h3-s12': [pd('kNDh1Ba0U9k', 'Lipids part 1: TAGs and fatty acids'), pd('3z4XNWCnY-I', 'Lipids part 2: steroids')],
+  'h5-s4': [pd('8N1BxHgsoOw', 'De wetten van de thermodynamica, entropie en Gibbs-vrije energie')],
+  'h5-s5': [pd('8N1BxHgsoOw', 'De wetten van de thermodynamica, entropie en Gibbs-vrije energie')],
+  'h6-s2': [pd('fEXq_RvnYgI', 'Energy diagrams, catalysts and reaction mechanisms')],
+  'h6-s3': [pd('H_1ULIKzwfA', 'Enzymen: de fabrieksarbeiders van de natuur')],
+  'h17-s8': [pd('sX6LncNjTFU', 'Mechanismen van DNA-schade en -herstel')],
+  'h17-s9': [pd('sX6LncNjTFU', 'Mechanismen van DNA-schade en -herstel')],
+  'h17-s11': [pd('IiPL5HgPehs', 'CRISPR-Cas9-technologie voor genoomeditie')],
+  'h20-s2': [pd('J9jhg90A7Lw', 'Regulatie van genexpressie: operons, epigenetica en transcriptiefactoren')],
+  'h24-s7': [pd('Ft-2LCqmdQY', 'Apoptose: geprogrammeerde celdood')],
+  'h25-s3': [pd('k2DBsovDXxE', 'Meiose, gameten en de menselijke levenscyclus')],
+  'h25-s6': [pd('mKnbGnEQO8M', 'Verandering van het aantal chromosomen en de structuur ervan')],
+  'h25-s8': [pd('3f_eisNPpnc', 'Mendeliaanse genetica en Punnett-vierkanten')],
+  'h25-s9': [pd('wrtLyLwt51o', 'Genkoppeling en genetische kaarten')],
+  // Celbiologie (Professor Dave)
+  'cb1-drie-levensdomeinen': [pd('EC-U6tv6Wf4', 'Eencellig leven deel 1: bacteriën'), pd('viJhnEJhj54', 'Eencellig leven deel 2: archaea en protisten')],
+  'cb3-osmolariteit-versus-toniciteit': [pd('AcrqIxt8am8', 'Structure of the cell membrane: active and passive transport')],
+  'cb4-neurotransmitters': [pd('LOHKVp8hn7o', 'Neurotransmitters: type, structuur en functie')],
+  'cb4-synaptische-communicatie': [pd('zHJ3h675nNk', 'Neurale geleiding, actiepotentiaal en synaptische transmissie')],
+  'cb5-g-proteinegekoppelde-receptoren': [pd('VatdTJka3_M', 'Receptors: signal transduction and phosphorylation cascade')],
+  // Psychologie (Professor Dave)
+  'ps1-voorlopers-psychologie': [pd('_qqwq8EmTY4', 'Een korte geschiedenis van de psychologie')],
+  'ps1-eerste-scholen-psychologie': [pd('_qqwq8EmTY4', 'Een korte geschiedenis van de psychologie')],
+  'ps1-onderzoeksmethoden-psychologie': [pd('DcxL7hhVruk', 'Methods of testing in psychology')],
+  'ps1-psychotherapeutische-orientaties': [pd('Tj78hi1c9Bk', 'Klinische psychologie deel 1: Freud en de psychoanalyse'), pd('Z6D_epfNxQ4', 'Clinical psychology part 2: present-day therapy')],
+  'ps2-kindertijd-b2-cognitieve-ontwikkeling': [pd('eJTIo_MhG3M', 'Inleiding tot de ontwikkelingspsychologie: Piagets stadia')],
+  'ps3-waarom-hebben-we-emoties': [pd('DpNHiR1DIKc', 'De psychologie van emotie')],
+  'ps3-theorieen-over-hoe-emotie': [pd('DpNHiR1DIKc', 'De psychologie van emotie')],
+  'ps4-geheugenmodel-atkinson-shiffrin': [pd('PQDiUKwXLVI', 'Informatieopslag en de hersenen: leren en geheugen')],
+  'ps4-werkgeheugen': [pd('PQDiUKwXLVI', 'Informatieopslag en de hersenen: leren en geheugen')],
+  'ps8-a4-psychologische-dimensies-stress': [pd('zUafO9dJYlY', 'De fysiologie van emotie en stress')],
+}
+for (const [id, lijst] of Object.entries(EXTRA)) VIDEOS[id] = [...(VIDEOS[id] ?? []), ...lijst]
 
 /** Begrippen waarbij een video past; de eerste regel die past wint (max. 2 video's per begrip). */
 const BEGRIP_REGELS: [RegExp, VideoVerwijzing[]][] = [
