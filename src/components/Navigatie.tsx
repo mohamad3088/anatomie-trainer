@@ -34,7 +34,7 @@ export function Zijbalk({ vak }: { vak: Vak | null }) {
           </div>
         ))}
       </nav>
-      <div className="mt-auto pt-4"><NavLink to="/instellingen" className={regel}><Icoon teken="⚙️" />Instellingen</NavLink></div>
+      <div className="mt-auto space-y-1 pt-4"><NavLink to="/zoek" className={regel}><Icoon teken="🔎" />Zoeken</NavLink><NavLink to="/instellingen" className={regel}><Icoon teken="⚙️" />Instellingen</NavLink></div>
     </aside>
   );
 }
@@ -104,6 +104,7 @@ export function Gsmbalken({ vak }: { vak: Vak | null }) {
       {open === "meer" && huidig && (
         <Blad titel={huidig.naam} sluit={() => setOpen(null)}>
           {paginas.slice(4).map((p) => <NavLink key={p.to} to={p.to} end={p.end} onClick={() => setOpen(null)} className={groot}><Icoon teken={p.icon} />{p.label}</NavLink>)}
+          <NavLink to="/zoek" onClick={() => setOpen(null)} className={groot}><Icoon teken="🔎" />Zoeken</NavLink>
           <NavLink to="/instellingen" onClick={() => setOpen(null)} className={groot}><Icoon teken="⚙️" />Instellingen</NavLink>
         </Blad>
       )}

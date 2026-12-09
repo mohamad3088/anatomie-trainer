@@ -1,3 +1,4 @@
+import HerhaalVideos from '../../../components/HerhaalVideos'
 import { useEffect, useRef, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { useApp } from '../../../state'
@@ -148,6 +149,7 @@ export default function BioExamen() {
           {tabelVan('Per hoofdstuk', groep((u) => u.vraag.hoofdstukLabel!))}
           {tabelVan('Per vaardigheid', groep((u) => VAARDIGHEID_LABEL[u.vraag.soort as Vaardigheid]))}
         </div>
+        <HerhaalVideos vragen={uitslag.filter((u) => u.b.oordeel !== 'juist').map((u) => u.vraag)} />
         <div className="flex flex-wrap items-center gap-2">
           <button className="btn btn-primary" onClick={() => { laatsteRapport = null; setUitslag(null) }}>Nieuw examen</button>
           <Link className="btn" to="/bio/rapport">Naar rapport</Link>

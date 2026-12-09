@@ -83,3 +83,7 @@ Vite + React + TypeScript, Tailwind v4 (`@tailwindcss/vite`), Dexie (IndexedDB),
 - **Alleen kanalen die de gebruiker goedkeurde: nu Ninja Nerd, Kenhub (anatomie/histologie) en Professor Dave Explains (algemeen).** Nieuwe kanalen pas toevoegen na zijn/haar akkoord.
 - Per video eerst het transcript nalezen (YouTube-transcriptpaneel in de browser) en de start-/eindtijd daaruit halen; controleer met `https://www.youtube.com/oembed?url=…` dat inbedden mag. `src/vakken/videos.test.ts` bewaakt dat de sectie-id's bestaan en de tijden kloppen.
 - Starttijden zijn bij benadering; klopt er een niet, pas ze aan in `videos.ts`.
+- Video's bij vragen: `Feedback` (`components/VraagRunner.tsx`) toont bij een fout of "bijna" antwoord de video's van `vraag.lees.sectie` (geldt voor alle vakken die `lees` invullen; anatomie-vragen hebben geen sectie). `components/HerhaalVideos.tsx` zet in de examenrapporten van bio/cel/histo/psy per sectie met fouten de link naar de sectie plus video's.
+
+## Zoeken
+- `/zoek` (`pages/ZoekPage.tsx`, `lib/zoek.ts`): doorzoekt de samenvattingen van alle vijf de vakken (alle woorden moeten voorkomen, accent- en hoofdletteronafhankelijk, titeltreffers wegen zwaarder). Link in de zijbalk en onder "Meer" op gsm. Een nieuw vak toevoegen = bron toevoegen aan `BRONNEN` in `lib/zoek.ts` (test `zoek.test.ts` verwacht de vijf huidige vakken).

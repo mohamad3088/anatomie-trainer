@@ -1,0 +1,64 @@
+// Zoeken over de samenvattingen van alle vakken.
+import anatomie from "../vakken/anatomie/inhoud/samenvatting.json";
+import biochemie from "../vakken/biochemie/inhoud/samenvatting.json";
+import celbiologie from "../vakken/celbiologie/inhoud/samenvatting.json";
+import histologie from "../vakken/histologie/inhoud/samenvatting.json";
+import psychologie from "../vakken/psychologie/inhoud/samenvatting.json";
+
+type Blok = { t: string; tekst?: string; items?: string[]; rijen?: string[][]; bijschrift?: string };
+type Ruw = { hoofdstukken: { id: string; titel: string; secties: { id: string; titel: string; blokken: Blok[] }[] }[] };
+
+const BRONNEN: { vak: string; naam: string; basis: string; data: Ruw }[] = [
+  { vak: "anatomie", naam: "Anatomie", basis: "/anatomie", data: anatomie as unknown as Ruw },
+  { vak: "histologie", naam: "Histologie", basis: "/histo", data: histologie as unknown as Ruw },
+  { vak: "biochemie", naam: "Biochemie", basis: "/bio", data: biochemie as unknown as Ruw },
+  { vak: "celbiologie", naam: "Celbiologie", basis: "/cel", data: celbiologie as unknown as Ruw },
+  { vak: "psychologie", naam: "Psychologie", basis: "/psy", data: psychologie as unknown as Ruw },
+];
+
+export type ZoekItem = { vak: string; naam: string; basis: string; hoofdstuk: string; sectie: string; titel: string; tekst: string; norm: string; normTitel: string };
+export type ZoekResultaat = ZoekItem & { score: number; fragment: string };
+
+/** Kleine letters, zonder accenten, zonder opmaaktekens (**, _). */
+export const normaliseer = (s: string) => s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[*_`]/g, "").toLowerCase();
+
+const blokTekst = (b: Blok): string => b.tekst ?? (b.items ? b.items.join(" ") : b.rijen ? b.rijen.map((r) => r.join(" ")).join(" ") : b.bijschrift ?? "");
+
+let index: ZoekItem[] | null = null;
+export function zoekIndex(): ZoekItem[] {
+  if (index) return index;
+  index = BRONNEN.flatMap((br) =>
+    br.data.hoofdstukken.flatMap((h) =>
+      h.secties.map((s) => {
+        const tekst = s.blokken.map(blokTekst).join(" ").replace(/\*\*/g, "").replace(/\s+/g, " ");
+        return { vak: br.vak, naam: br.naam, basis: br.basis, hoofdstuk: h.titel, sectie: s.id, titel: s.titel, tekst, norm: normaliseer(tekst), normTitel: normaliseer(s.titel) };
+      }),
+    ),
+  );
+  return index;
+}
+
+/** Alle woorden moeten voorkomen; titeltreffers wegen zwaarder. Sorteert op score. */
+export function zoek(vraag: string, vak?: string, max = 40): ZoekResultaat[] {
+  const woorden = normaliseer(vraag).split(/\s+/).filter((w) => w.length > 1);
+  if (woorden.length === 0) return [];
+  const uit: ZoekResultaat[] = [];
+  for (const it of zoekIndex()) {
+    if (vak && it.vak !== vak) continue;
+    let score = 0;
+    let ok = true;
+    for (const w of woorden) {
+      const inTitel = it.normTitel.includes(w);
+      let n = 0;
+      for (let p = it.norm.indexOf(w); p !== -1 && n < 20; p = it.norm.indexOf(w, p + w.length)) n++;
+      if (!inTitel && n === 0) { ok = false; break; }
+      score += (inTitel ? 10 : 0) + Math.min(n, 20);
+    }
+    if (!ok) continue;
+    const pos = it.norm.indexOf(woorden[0]);
+    const van = Math.max(0, pos - 60);
+    const fragment = pos < 0 ? it.tekst.slice(0, 140) : (van > 0 ? "…" : "") + it.tekst.slice(van, van + 180) + "…";
+    uit.push({ ...it, score, fragment });
+  }
+  return uit.sort((a, b) => b.score - a.score).slice(0, max);
+}

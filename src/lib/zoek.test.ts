@@ -1,0 +1,23 @@
+import { describe, expect, it } from "vitest";
+import { normaliseer, zoek, zoekIndex } from "./zoek";
+
+describe("zoeken in de samenvattingen", () => {
+  it("indexeert alle vijf de vakken", () => {
+    const vakken = new Set(zoekIndex().map((i) => i.vak));
+    expect([...vakken].sort()).toEqual(["anatomie", "biochemie", "celbiologie", "histologie", "psychologie"]);
+  });
+  it("vindt een begrip en sorteert titeltreffers eerst", () => {
+    const r = zoek("glycolyse");
+    expect(r.length).toBeGreaterThan(0);
+    expect(r[0].score).toBeGreaterThanOrEqual(r[r.length - 1].score);
+  });
+  it("negeert accenten en hoofdletters", () => {
+    expect(normaliseer("Ca²⁺-Signaal é")).toBe(normaliseer("ca²⁺-signaal E"));
+    expect(zoek("LIESKANAAL").length).toBe(zoek("lieskanaal").length);
+  });
+  it("filtert op vak en geeft niets bij onzin of een te kort woord", () => {
+    expect(zoek("lieskanaal", "psychologie")).toEqual([]);
+    expect(zoek("qzxqzxqzx")).toEqual([]);
+    expect(zoek("a")).toEqual([]);
+  });
+});

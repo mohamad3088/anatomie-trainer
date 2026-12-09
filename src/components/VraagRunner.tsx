@@ -9,6 +9,8 @@ import { controleerAntwoord } from "../lib/check";
 import { beoordeel, voorstelRating, VRAAGTYPE_LABEL, type Beoordeling, type Ctx, type Invoer, type Vraag } from "../lib/questions";
 import { beoordeelOpenAntwoord } from "../lib/claude";
 import { RATING_LABEL } from "../lib/srs";
+import VideoUitleg from "./VideoUitleg";
+import { videosVoorSectie } from "../vakken/videos";
 
 export type InvoerState = { tekst: string; tekst2: string; keuze: string | null; keuzes: string[]; volgorde: string[]; serie: string[]; check: boolean[]; matrix: (string | null)[]; klik: { x: number; y: number; ratio: number } | null; getoond: boolean };
 export const leegInvoer = (v: Vraag): InvoerState => ({ tekst: "", tekst2: "", keuze: null, keuzes: [], volgorde: v.items ?? [], serie: (v.serieItems ?? []).map(() => ""), check: (v.checklist ?? []).map(() => false), matrix: (v.matrix ?? []).map(() => null), klik: null, getoond: false });
@@ -170,6 +172,7 @@ export function Feedback({ vraag, b, ezel, ctx, gegeven, gekozen }: { vraag: Vra
       )}
       {vraag.teControleren && <p className="rounded bg-amber-50 p-2 text-amber-900 dark:bg-amber-900/30 dark:text-amber-100">⚠ Te controleren: {vraag.teControleren}</p>}
       {vraag.lees && <p><Link className="font-medium text-teal-700 underline dark:text-teal-400" to={`${vraag.lees.basis ?? "/bio"}/lezen/${vraag.lees.sectie}${vraag.lees.zin ? `?zin=${encodeURIComponent(vraag.lees.zin)}` : ""}`}>Lees dit na →</Link></p>}
+      {vraag.lees && b && !b.blanco && b.oordeel !== "juist" && <VideoUitleg videos={videosVoorSectie(vraag.lees.sectie)} compact />}
       {vraag.functieTekst && <p><span className="font-medium">Functie/betekenis:</span> {vraag.functieTekst}</p>}
       <p className="text-slate-600 dark:text-slate-400">Bron: {vraag.bron}{bronLink && <> · <Link className="underline" to={bronLink}>structuur bekijken</Link></>}</p>
       {vraag.letOp?.map((t, i) => <p key={i} className="rounded bg-amber-50 p-2 text-amber-900 dark:bg-amber-900/30 dark:text-amber-100">⚠ Let op: {t}</p>)}

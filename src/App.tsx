@@ -52,6 +52,7 @@ import RapportPage from "./pages/RapportPage";
 import OverzichtPage, { StructuurPage } from "./pages/OverzichtPage";
 import EditorPage from "./pages/EditorPage";
 import InstellingenPage from "./pages/InstellingenPage";
+import ZoekPage from "./pages/ZoekPage";
 
 /** Het vak volgt uit de route; "Instellingen" is gedeeld en houdt het laatste vak. */
 function useVak(): Vak | null {
@@ -86,6 +87,7 @@ export default function App() {
           <Route path="/structuur/:id" element={<StructuurPage />} />
           <Route path="/editor" element={<EditorPage />} />
           <Route path="/instellingen" element={<InstellingenPage />} />
+          <Route path="/zoek" element={<ZoekPage />} />
           <Route path="/histo" element={<HistoStart />} />
           <Route path="/histo/sessie" element={<HistoSessie />} />
           <Route path="/histo/lezen" element={<HistoInhoud />} />
