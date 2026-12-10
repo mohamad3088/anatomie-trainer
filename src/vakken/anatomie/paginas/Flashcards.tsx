@@ -55,7 +55,7 @@ function Kaart({ k, omgedraaid, draai }: { k: AnkiKaart; omgedraaid: boolean; dr
 export default function Flashcards() {
   const [alle, setAlle] = useState<AnkiKaart[] | null>(null)
   const [boek, zet, klaar] = useBoek()
-  const [hoofdstuk, setHoofdstuk] = useState(ALLE_EXAMEN)
+  const [hoofdstuk, setHoofdstuk] = useState('')
   const [soort, setSoort] = useState('')
   const [vorm, setVorm] = useState('')
   const [gekozen, setModus] = useState<Modus | null>(null)
@@ -151,7 +151,7 @@ export default function Flashcards() {
         De kaarten uit de Anki-deck “Anatomie ARMIK drive”: afbeeldingen waarop je de afgedekte structuur moet raden, en tekstkaarten met invulgaten. Deze herhaling staat los van de dagelijkse sessie. De kaarten over de bovenste en onderste ledematen horen bij Anatomie II en staan apart.
       </p>
       <div className="grid grid-cols-2 gap-3">
-        {keuze('Hoofdstuk', hoofdstuk, setHoofdstuk, [[ALLE_EXAMEN, 'Alle examenstof Anatomie I'], ['', 'Alles (ook ledematen)'], ...hoofdstukken.map((h) => [h, h] as [string, string])])}
+        {keuze('Hoofdstuk', hoofdstuk, setHoofdstuk, [['', 'Alles (alle 3343 kaarten)'], [ALLE_EXAMEN, 'Alleen examenstof Anatomie I (zonder ledematen)'], ...hoofdstukken.map((h) => [h, h] as [string, string])])}
         {keuze('Soort', soort, setSoort, [['', 'Alle'], ...soorten.map((s) => [s, s] as [string, string])])}
         {keuze('Type kaart', vorm, setVorm, [['', 'Alle'], ['io', 'Afbeelding (masker)'], ['cl', 'Tekst (invullen)']])}
         {keuze('Welke kaarten', modus, (v) => setModus(v as Modus), [['due', `Te herhalen (${due})`], ['nieuw', `Nieuwe (${nieuw})`], ['alles', `Alles (${pool.length})`]])}
