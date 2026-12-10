@@ -175,7 +175,7 @@ function Heatmap({ rows }: { rows: MatrixRij[] }) {
 
 type Niveau = { q?: string[]; vak: string; niveau: "A" | "B" | "C" | "D"; partim: string; concept: string; jaren: number; jaren_lijst?: string; laatst?: string; vragen?: string; n_vragen: number; letterlijk: number; theorie?: string; status?: string };
 
-type Vr = { e: string; n: number; v: string; o?: string; a?: string };
+type Vr = { f?: string[]; e: string; n: number; v: string; o?: string; a?: string };
 const BRON_ROUTE: Record<string, string> = { "Samenvatting Anatomie I": "/anatomie", "Samenvatting Histologie": "/histo", "Samenvatting Biochemie en moleculaire biologie": "/bio", "Samenvatting Celbiologie": "/cel", "Samenvatting Psychologie voor artsen": "/psy" };
 type Ref = { tekst: string; route?: string; kennen?: string };
 /** Splitst het veld "theorie" in verwijzingen; met sectie-id wordt het een link naar die sectie in de samenvatting. */
@@ -256,6 +256,7 @@ function NiveauBlok({ vak, kern }: { vak: string; kern: Kern }) {
                           <div key={i} className="rx-vraag">
                             <div className="rx-klein">{x.e} · vraag {x.n}</div>
                             <div>{x.v}</div>
+                            {x.f?.map((f) => <img key={f} src={`${import.meta.env.BASE_URL}figs-oud-examen/${f}`} alt={`Afbeelding bij ${x.e}, vraag ${x.n}`} loading="lazy" className="rx-foto" />)}
                             {x.o && <div className="rx-klein">{x.o}</div>}
                             {x.a && <div className="rx-klein"><b>Antwoord (volgens de reconstructie, kan onzeker zijn):</b> {x.a}</div>}
                           </div>

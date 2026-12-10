@@ -87,3 +87,4 @@
 .rx-vragen { background: var(--color-panel); }
 .rx-vraag { padding: .4rem 0; border-bottom: 1px solid var(--color-border-line); }
 .rx-vraag:last-child { border-bottom: 0; }
+.rx-foto { display: block; max-width: min(100%, 36rem); max-height: 24rem; height: auto; margin: .4rem 0; border: 1px solid var(--color-border-line); border-radius: 4px; background: #fff; }
