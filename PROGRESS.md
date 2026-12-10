@@ -119,6 +119,7 @@ Open:
 ## Anatomie in dezelfde layout als de andere vakken
 - Nieuwe startpagina, Lezen met de volledige samenvatting (zoeken, markeren, notities, check jezelf, grote lijn). Leerpad en Structuren staan onder Meer / in de zijbalk. Inhoud en kaart-id's van alle vakken ongewijzigd.
 
-## Anatomie-flashcards
-- `/anatomie/flashcards` (`src/vakken/anatomie/flashcards.ts`): naam → kenmerken en kenmerken → naam, eigen dozenherhaling in `kv` onder `anat:flash`, los van FSRS en de dagelijkse sessie.
-- Flashcards met foto: richting "Foto → naam" (149 kaarten uit de gelabelde atlasfiguren) en samenvattingsfiguren op de achterkant waar het bijschrift de structuur noemt.
+## Anatomie-flashcards (Anki-deck)
+- De eerdere zelfgemaakte flashcards zijn vervangen door de deck "Anatomie ARMIK drive" (3343 kaarten: 3177 afbeeldingen met maskers, 166 tekstkaarten met invulgaten). Pagina `/anatomie/flashcards`, code in `src/vakken/anatomie/anki.ts`.
+- Omzetting: `python -I scripts/anat/anki_import.py "<pad naar .apkg>"` (Python 3.14, Pillow) schrijft `inhoud/anki.json` en verkleinde webp-afbeeldingen naar `public/figs-anki/`. Het .apkg-bestand zelf staat niet in het project.
+- Eigen dozenherhaling in `kv` onder `anat:ak`, los van FSRS. Kaarten over bovenste/onderste lidmaat (Anatomie II) staan apart en zitten niet in de standaardselectie.
