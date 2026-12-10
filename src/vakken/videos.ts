@@ -435,6 +435,42 @@ const VERFIJN: Record<string, VideoVerwijzing[]> = {
     { ...v('qKz3LmaxKuE', 'Skull anatomy: mandibula', 1640, 1925), bij: 'De mandibula in detail', dekt: 'De mandibula en een samenvatting ervan.', mist: 'Het kaakgewricht (articulatio temporomandibularis): niet in de hoofdstukindeling.' },
     { ...v('qKz3LmaxKuE', 'Skull anatomy: schedelbasis, os temporale, sphenoidale en ethmoidale', 358, 1275), bij: 'Onderaanzicht en schedelbasis', dekt: 'De schedelbasis, het os temporale, het os sphenoidale (foramina en markeringen) en het os ethmoidale.', mist: 'De twaalf hersenzenuwen: niet in de hoofdstukindeling.' },
   ],
+  // Psychologie: de video's van Professor Dave zijn korte overzichten; de details (begrippen, namen, studies) staan in de samenvatting.
+  'ps1-voorlopers-psychologie': [{ ...pd('_qqwq8EmTY4', 'Een korte geschiedenis van de psychologie'), dekt: 'Overzicht van de geschiedenis van de psychologie (± 12 min, geen hoofdstukken).', mist: 'De details per voorloper uit de samenvatting.' }],
+  'ps1-eerste-scholen-psychologie': [{ ...pd('_qqwq8EmTY4', 'Een korte geschiedenis van de psychologie'), dekt: 'Overzicht van de geschiedenis van de psychologie (± 12 min, geen hoofdstukken).', mist: 'De details per school uit de samenvatting.' }],
+  'ps1-onderzoeksmethoden-psychologie': [{ ...pd('DcxL7hhVruk', 'Methods of testing in psychology'), dekt: 'Onderzoeksmethoden in de psychologie (± 8 min, geen hoofdstukken).', mist: 'De details uit de samenvatting.' }],
+  'ps1-psychotherapeutische-orientaties': [
+    { ...pd('Tj78hi1c9Bk', 'Klinische psychologie deel 1: Freud en de psychoanalyse'), dekt: 'Freud en de psychoanalyse (± 14 min, geen hoofdstukken).' },
+    { ...pd('Z6D_epfNxQ4', 'Clinical psychology part 2: present-day therapy'), dekt: 'Hedendaagse therapievormen (± 10 min, geen hoofdstukken).', mist: 'De volledige indeling in oriëntaties uit de samenvatting.' },
+  ],
+  'ps2-kindertijd-b2-cognitieve-ontwikkeling': [{ ...pd('eJTIo_MhG3M', 'Inleiding tot de ontwikkelingspsychologie: Piagets stadia'), dekt: 'Inleiding tot de ontwikkelingspsychologie en de stadia van Piaget (± 12 min, geen hoofdstukken).' }],
+  'ps3-waarom-hebben-we-emoties': [{ ...pd('DpNHiR1DIKc', 'De psychologie van emotie'), dekt: 'Overzicht van de psychologie van emotie (± 12 min, geen hoofdstukken).' }],
+  'ps3-theorieen-over-hoe-emotie': [{ ...pd('DpNHiR1DIKc', 'De psychologie van emotie'), dekt: 'Overzicht van de psychologie van emotie (± 12 min, geen hoofdstukken).', mist: 'De details per theorie uit de samenvatting.' }],
+  'ps4-geheugenmodel-atkinson-shiffrin': [{ ...pd('PQDiUKwXLVI', 'Informatieopslag en de hersenen: soorten geheugen'), start: 57, einde: 269, dekt: 'Soorten geheugen, amnesie en expliciet geheugen.', mist: 'Het model van Atkinson-Shiffrin (sensorisch, kortetermijn- en langetermijngeheugen): niet in de hoofdstukindeling.' }],
+  'ps4-werkgeheugen': [{ ...pd('PQDiUKwXLVI', 'Informatieopslag en de hersenen: inleiding'), einde: 98, dekt: 'Inleiding en soorten geheugen.', mist: 'Het werkgeheugen zelf: niet in de hoofdstukindeling.' }],
+  'ps8-a3-fysiologie-stress': [
+    { ...v('rk2b3X6CU4w', 'Adrenal gland: cortisol'), dekt: 'Cortisol: synthese, effecten, stimuli, chronische stress en feedback (± 29 min).' },
+    { ...v('afzWLmd72Rk', 'Adrenal medulla: catecholamines'), dekt: 'Het bijniermerg: bouw, zenuwregeling, effecten en de fysiologische stressreactie (± 26 min).' },
+  ],
+  'ps8-a4-psychologische-dimensies-stress': [{ ...pd('zUafO9dJYlY', 'De fysiologie van emotie en stress: de stressreactie'), start: 639, dekt: 'De stressreactie en stressstoornissen.', mist: 'Controleerbaarheid en voorspelbaarheid, Henry & Meehan en het Job Demand-Control-model: niet in de hoofdstukindeling.' }],
+  'ps8-b2-routes-hoe-kan': [{ ...pd('zUafO9dJYlY', 'De fysiologie van emotie en stress: de stressreactie'), start: 639, bij: '1. De fysiologische route', dekt: 'De stressreactie en stressstoornissen.', mist: 'De gedragsroute, de sociale route en de tekst "Stressen over stress": niet in de hoofdstukindeling.' }],
+  'ps10-pijn': [
+    { ...v('8IhN6T3mT04', 'Pain modulation: de poortcontroletheorie', 83, 726), bij: 'De pijnpoort op cel-niveau', dekt: 'De poortcontroletheorie.', mist: 'De twee pijnsystemen, sickness behaviour en de invloed van emoties op pijn: niet in de hoofdstukindeling.' },
+    { ...v('8IhN6T3mT04', 'Pain modulation: het dalende analgetische systeem', 726, 1267), bij: 'Dalende antinociceptieve banen', dekt: 'Het dalende analgetische systeem.' },
+  ],
+  // Histologie
+  'hs3-celjuncties': [{ ...v('gmlA8V2zMv4', 'Cell junctions', 141), dekt: 'Tight junctions, adherens junctions, desmosomen, hemidesmosomen en gap junctions (± 43 min).' }],
+  'hs4-functies-morfologie': [{ ...pd('oe-Z9t0KBfU', 'Types of tissue part 1: epithelial tissue'), start: 64, einde: 295, dekt: 'De kenmerken van epitheelweefsel.' }],
+  'hs4-indeling-epithelen': [...VIDEOS['hs4-indeling-epithelen'], { ...pd('oe-Z9t0KBfU', 'Types of tissue part 1: classificatie van epitheel'), start: 295, einde: 503, dekt: 'De indeling van epitheel.' }],
+  'hs5-endocriene-klieren': [{ ...pd('8TveCTps_Xw', 'Het endocriene stelsel'), dekt: 'Overzicht van de endocriene organen en hun hormonen (± 13 min).', mist: 'De histologie van de endocriene klieren (celtypes, bouw): niet in de hoofdstukindeling.' }],
+  'hs6-functies-oorsprong': [{ ...pd('ec0PT0UQ_zo', 'Soorten weefsel deel 2: bindweefsel'), start: 0, einde: 259, dekt: 'Inleiding, de componenten van weefsel, onrijpe en rijpe cellen.' }],
+  'hs6-extracellulaire-matrix': [{ ...pd('ec0PT0UQ_zo', 'Soorten weefsel deel 2: bindweefsel'), start: 66, einde: 259, dekt: 'De componenten van weefsel: cellen en matrix.' }],
+  'hs8-skeletspierweefsel-bouw-spier': [{ ...v('UKgbfxPTn_s', 'Skeletal muscle structure and function'), dekt: 'Eigenschappen en functies van skeletspier, macroscopische bouw, pezen en aanhechting (± 32 min).' }],
+  'hs8-skeletspiervezel-dwarsstreping': [{ ...v('Nrf_g5m8fVM', 'Sarcomere structure: actin & myosin'), dekt: 'Het sarcomeer: zones, A- en I-banden, dunne en dikke filamenten, H-zone en dystrofine (± 36 min).' }],
+  'hs8-sarcoplasmatisch-reticulum-triaden': [{ ...v('A96kAMPZXv8', 'Excitation-contraction coupling: T-tubuli, triaden en calciumvrijgave', 1406, 2056), dekt: 'T-tubuli en triaden, en de vrijgave van calcium.' }],
+  'hs8-types-skeletspiervezels': [{ ...v('EH_Eem-VBZg', 'Muscle fibers: type I'), dekt: 'Type I-vezels: bouw, doorbloeding, metabolisme, snelheid en vermoeidheid (± 23 min).', mist: 'De type II-vezels: alleen type I wordt behandeld.' }],
+  'hs8-glad-spierweefsel': [{ ...v('2EeUy7xopdo', 'Smooth muscle', 107), dekt: 'Microscopische bouw en soorten gladde spier, regulatie, pacemakeractiviteit, calciumsignalering, contractie en relaxatie (± 44 min).' }],
+  'hs9-neuronen': [{ ...v('qOmmqu6_g3s', 'Neuron Anatomy & Function'), dekt: 'De bouw van een neuron, soma en dendrieten, axonaal transport en de structurele en functionele indeling van neuronen (± 45 min).' }],
 }
 Object.assign(VIDEOS, VERFIJN)
 
