@@ -96,7 +96,7 @@ export const VAKKEN: VakInfo[] = [
 
 /** Welk vak hoort bij deze route? null = geen vak (vakkenoverzicht of instellingen). */
 export function vakVanRoute(pad: string): Vak | null {
-  if (pad === "/" || pad === "/instellingen") return null;
+  if (pad === "/" || pad === "/instellingen" || pad === "/analyse") return null;
   const onder = (basis: string) => pad === basis || pad.startsWith(basis + "/");
   // anatomie heeft geen eigen voorvoegsel en is dus de rest
   return VAKKEN.find((v) => v.id !== "anatomie" && onder(v.basis))?.id ?? "anatomie";

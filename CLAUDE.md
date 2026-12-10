@@ -91,3 +91,8 @@ Vite + React + TypeScript, Tailwind v4 (`@tailwindcss/vite`), Dexie (IndexedDB),
 
 ## Stijl
 - Design system in `src/index.css`: "slate" (marine/lavendel) en "teal" (= paars accent) zijn in `@theme` opnieuw ingekleurd, plus afrondingen, schaduwen (`--shadow-kaart`), `.card`, `.btn`, `.btn-primary`, animaties en `<details>`/tabelstijl. Alle vakken delen nu dezelfde paarse accentkleur (de oude per-vak kleuren `[data-vak]` zijn weggehaald, ondanks wat hierboven bij "een vak toevoegen" staat).
+
+## Oud examen analyse
+- `/analyse` (`pages/OudExamenAnalysePage.tsx`, zijbalk onder de vakken): hoeveel van elk examen al eerder gevraagd werd (letterlijk of zelfde concept), voor anatomie, biochemie, celbiologie en psychologie. Geen eigen vak (`vakVanRoute` geeft `null`).
+- Data: `src/data/oud-examen-analyse.json` (alleen tellingen en conceptlabels, geen vraagteksten) komt uit de skill `examen-recyclage` (`../recyclage/out/*.json` + `../recyclage/config.json`). Bijwerken = de skill opnieuw draaien en de json samenvoegen; `src/data/oud-examen-analyse.test.ts` bewaakt de vorm.
+- De ruwe reconstructies blijven buiten deze map en gaan nooit online.

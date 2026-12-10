@@ -48,6 +48,7 @@ export function Zijbalk({ vak }: { vak: Vak | null }) {
             )}
           </div>
         ))}
+        <div className="pt-2"><NavLink to="/analyse" className={regel}><Icoon teken="📈" />Oud examen analyse</NavLink></div>
       </nav>
       <div className="mt-auto space-y-1 pt-4"><NavLink to="/zoek" className={regel}><Icoon teken="🔎" />Zoeken</NavLink><NavLink to="/instellingen" className={regel}><Icoon teken="⚙️" />Instellingen</NavLink><ThemaKnop volledig /></div>
     </aside>
@@ -115,12 +116,14 @@ export function Gsmbalken({ vak }: { vak: Vak | null }) {
               <Link to={v.basis} onClick={() => setOpen(null)} aria-current={vak === v.id ? "true" : undefined} className={groot({ isActive: vak === v.id })}><Icoon teken={v.icon} />{v.naam}</Link>
             </div>
           ))}
+          <NavLink to="/analyse" onClick={() => setOpen(null)} className={groot}><Icoon teken="📈" />Oud examen analyse</NavLink>
         </Blad>
       )}
       {open === "meer" && huidig && (
         <Blad titel={huidig.naam} sluit={() => setOpen(null)}>
           {paginas.slice(4).map((p) => <NavLink key={p.to} to={p.to} end={p.end} onClick={() => setOpen(null)} className={groot}><Icoon teken={p.icon} />{p.label}</NavLink>)}
           <NavLink to="/zoek" onClick={() => setOpen(null)} className={groot}><Icoon teken="🔎" />Zoeken</NavLink>
+          <NavLink to="/analyse" onClick={() => setOpen(null)} className={groot}><Icoon teken="📈" />Oud examen analyse</NavLink>
           <NavLink to="/instellingen" onClick={() => setOpen(null)} className={groot}><Icoon teken="⚙️" />Instellingen</NavLink>
         </Blad>
       )}
