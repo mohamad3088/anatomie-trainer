@@ -3,9 +3,10 @@
 import { useEffect, useState } from 'react'
 import { db } from '../../lib/db'
 import { eigenschapTekst, noemt, type Ctx } from '../../lib/questions'
-import type { Structuur } from '../../content/schema'
+import type { Figuur, Structuur } from '../../content/schema'
+import { DELEN } from './inhoud'
 
-export type Richting = 'voor' | 'terug'
+export type Richting = 'voor' | 'terug' | 'foto'
 export type Flash = { id: string; structuurId: string; hoofdstuk: string; type: string; richting: Richting }
 export type Deel = { label: string; tekst: string }
 
@@ -32,10 +33,40 @@ export function flashVraagDelen(s: Structuur): Deel[] {
   return flashDelen(s).filter((x) => ['Origo', 'Insertie', 'Innervatie', 'Segmenten (wortels)', 'Kenmerken', 'Verloop', 'Functie'].includes(x.label) && !noemt(x.tekst, s) && x.tekst.length <= 260)
 }
 
+// ---------- foto's ----------
+export type MetLabel = { fig: Figuur; x: number; y: number }
+export type SamFiguur = { bestand: string; bijschrift: string; bron: string }
+
+/** Figuren met labels (uit de atlassen) waarop deze structuur is aangeduid. */
+export function labelFiguren(ctx: Ctx, s: Structuur): MetLabel[] {
+  const uit: MetLabel[] = []
+  for (const f of ctx.figuren) {
+    const l = f.labels.find((x) => x.structuurId === s.id)
+    if (l) uit.push({ fig: f, x: l.x, y: l.y })
+  }
+  return uit
+}
+
+const kaal = (t: string) => ' ' + t.toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f]/g, '').replace(/\*\*|~/g, '').replace(/[^a-z0-9]+/g, ' ').trim() + ' '
+const zonderVoorvoegsel = (n: string) => n.replace(/^(m|n|a|v|lig|os|mm|nn|aa|vv|ligg|proc|processus|musculus|nervus)\.?\s+/i, '')
+
+/** Afbeeldingen uit de samenvatting (zelfde hoofdstuk) waarvan het bijschrift de structuur noemt. */
+export function samenvattingFiguren(s: Structuur, max = 2): SamFiguur[] {
+  const namen = [s.naam, ...(s.synoniemen ?? [])].flatMap((n) => [n, zonderVoorvoegsel(n)]).map(kaal).filter((n) => n.trim().length >= 5)
+  if (!namen.length) return []
+  const uit: SamFiguur[] = []
+  for (const deel of DELEN.filter((d) => d.id === s.hoofdstuk))
+    for (const sec of deel.secties)
+      for (const b of sec.blokken)
+        if (b.t === 'figuur' && b.bijschrift && namen.some((n) => kaal(b.bijschrift).includes(n))) uit.push({ bestand: b.bestand, bijschrift: b.bijschrift, bron: b.bron })
+  return uit.slice(0, max)
+}
+
 export function bouwFlashcards(ctx: Ctx): Flash[] {
   const uit: Flash[] = []
   for (const s of ctx.structuren) {
     if (flashDelen(s).length === 0) continue
+    if (labelFiguren(ctx, s).length) uit.push({ id: `fl:${s.id}:f`, structuurId: s.id, hoofdstuk: s.hoofdstuk, type: s.type, richting: 'foto' })
     uit.push({ id: `fl:${s.id}:v`, structuurId: s.id, hoofdstuk: s.hoofdstuk, type: s.type, richting: 'voor' })
     if (flashVraagDelen(s).length >= 2) uit.push({ id: `fl:${s.id}:t`, structuurId: s.id, hoofdstuk: s.hoofdstuk, type: s.type, richting: 'terug' })
   }

@@ -88,3 +88,6 @@ Vite + React + TypeScript, Tailwind v4 (`@tailwindcss/vite`), Dexie (IndexedDB),
 ## Zoeken
 - `/zoek` (`pages/ZoekPage.tsx`, `lib/zoek.ts`): doorzoekt de samenvattingen van alle vijf de vakken (alle woorden moeten voorkomen, accent- en hoofdletteronafhankelijk, titeltreffers wegen zwaarder). Link in de zijbalk en onder "Meer" op gsm. Een nieuw vak toevoegen = bron toevoegen aan `BRONNEN` in `lib/zoek.ts` (test `zoek.test.ts` verwacht de vijf huidige vakken).
 - Video's-pagina per vak (`/anatomie|histo|bio|cel|psy/videos`, `pages/VideosPage.tsx`): alle video's per hoofdstuk en sectie; knop staat in `vakken/register.ts` (onder "Meer" op gsm, behalve histologie).
+
+## Stijl
+- Design system in `src/index.css`: "slate" (marine/lavendel) en "teal" (= paars accent) zijn in `@theme` opnieuw ingekleurd, plus afrondingen, schaduwen (`--shadow-kaart`), `.card`, `.btn`, `.btn-primary`, animaties en `<details>`/tabelstijl. Alle vakken delen nu dezelfde paarse accentkleur (de oude per-vak kleuren `[data-vak]` zijn weggehaald, ondanks wat hierboven bij "een vak toevoegen" staat).

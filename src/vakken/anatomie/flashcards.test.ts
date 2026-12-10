@@ -30,3 +30,16 @@ describe("flashcards anatomie", () => {
     expect(c.doos).toBe(0); expect(isDue(c, nu)).toBe(true);
   });
 });
+
+describe("flashcards met foto's", () => {
+  const ctx = maakCtx(hoofdstukken);
+  it("fotokaarten bestaan en hebben een label", async () => {
+    const { labelFiguren, samenvattingFiguren } = await import("./flashcards");
+    const foto = bouwFlashcards(ctx).filter((k) => k.richting === "foto");
+    expect(foto.length).toBeGreaterThan(40);
+    for (const k of foto) expect(labelFiguren(ctx, ctx.byId.get(k.structuurId)!).length).toBeGreaterThan(0);
+    const metSam = ctx.structuren.filter((s) => samenvattingFiguren(s).length);
+    console.log("fotokaarten:", foto.length, "structuren met samenvattingsfiguur:", metSam.length, "van", ctx.structuren.length);
+    expect(metSam.length).toBeGreaterThan(30);
+  });
+});

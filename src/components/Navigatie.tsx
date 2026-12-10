@@ -3,11 +3,26 @@ import { useEffect, useState, type ReactNode } from "react";
 import { Link, NavLink, useLocation } from "react-router-dom";
 import type { Vak } from "../lib/vakken";
 import { VAKKEN, type Pagina } from "../vakken/register";
+import { useApp } from "../state";
 
 const zichtbaar = (p: Pagina[]) => p.filter((x) => !x.alleenDev || import.meta.env.DEV);
 
 const regel = ({ isActive }: { isActive: boolean }) =>
   `flex items-center gap-3 rounded-xl px-3 py-2 text-sm transition ${isActive ? "bg-teal-100 font-semibold text-teal-800 shadow-sm dark:bg-teal-600/25 dark:text-teal-100" : "text-slate-600 hover:bg-slate-100 dark:text-slate-300 dark:hover:bg-slate-700/60"}`;
+
+/** Wisselt tussen licht en donker; de keuze wordt bewaard bij de instellingen (daar kan je ook "automatisch" kiezen). */
+function ThemaKnop({ volledig = false }: { volledig?: boolean }) {
+  const { inst, setInst } = useApp();
+  const donker = inst.thema === "donker" || (inst.thema === "auto" && typeof window !== "undefined" && window.matchMedia("(prefers-color-scheme: dark)").matches);
+  const label = donker ? "Lichte modus" : "Donkere modus";
+  return (
+    <button type="button" onClick={() => setInst({ thema: donker ? "licht" : "donker" })} aria-label={`Schakel naar ${label.toLowerCase()}`} title={label}
+      className={volledig ? "flex w-full cursor-pointer items-center gap-3 rounded-xl px-3 py-2 text-left text-sm text-slate-600 transition hover:bg-slate-100 dark:text-slate-300 dark:hover:bg-slate-700/60" : "flex h-10 w-10 shrink-0 cursor-pointer items-center justify-center rounded-xl text-xl transition hover:bg-slate-100 dark:hover:bg-slate-700"}>
+      <span className={volledig ? "w-5 text-center" : ""} aria-hidden>{donker ? "☀️" : "🌙"}</span>
+      {volledig && label}
+    </button>
+  );
+}
 
 function Icoon({ teken }: { teken: string }) {
   return <span className="w-5 text-center" aria-hidden>{teken}</span>;
@@ -34,7 +49,7 @@ export function Zijbalk({ vak }: { vak: Vak | null }) {
           </div>
         ))}
       </nav>
-      <div className="mt-auto space-y-1 pt-4"><NavLink to="/zoek" className={regel}><Icoon teken="🔎" />Zoeken</NavLink><NavLink to="/instellingen" className={regel}><Icoon teken="⚙️" />Instellingen</NavLink></div>
+      <div className="mt-auto space-y-1 pt-4"><NavLink to="/zoek" className={regel}><Icoon teken="🔎" />Zoeken</NavLink><NavLink to="/instellingen" className={regel}><Icoon teken="⚙️" />Instellingen</NavLink><ThemaKnop volledig /></div>
     </aside>
   );
 }
@@ -77,6 +92,7 @@ export function Gsmbalken({ vak }: { vak: Vak | null }) {
           <span className="truncate">{huidig ? `${huidig.icon} ${huidig.naam}` : "Kies een vak"}</span>
           <span className="text-slate-500" aria-hidden>▾</span>
         </button>
+        <ThemaKnop />
       </header>
 
       {huidig && (
