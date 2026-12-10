@@ -2,7 +2,7 @@
 // berekend uit studentenreconstructies. Opmaak en grafieken volgen het oorspronkelijke recyclage-dashboard
 // (stijl in oud-examen-analyse.css). Data: src/data/oud-examen-analyse.json (alleen tellingen en conceptlabels,
 // geen vraagteksten of figuren uit de reconstructies).
-import { useEffect, useRef, useState, type ReactNode } from "react";
+import { useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import data from "../data/oud-examen-analyse.json";
 import "./oud-examen-analyse.css";
 
@@ -171,6 +171,68 @@ function Heatmap({ rows }: { rows: MatrixRij[] }) {
   );
 }
 
+
+type Niveau = { vak: string; niveau: "A" | "B" | "C" | "D"; partim: string; concept: string; jaren: number; jaren_lijst?: string; laatst?: string; vragen?: string; n_vragen: number; letterlijk: number; theorie?: string; status?: string };
+const NIVEAU_SLEUTEL = (r: Niveau) => `oude-examens-studiegids:${r.vak}:${r.partim}:${r.concept}`;
+const leesVink = (k: string) => { try { return localStorage.getItem(k) === "1"; } catch { return false; } };
+const schrijfVink = (k: string, v: boolean) => { try { if (v) localStorage.setItem(k, "1"); else localStorage.removeItem(k); } catch { /* geen opslag */ } };
+
+/** "Wat moet ik leren?": alle concepten van het vak per niveau, met afvinkvakje (bewaard in deze browser). */
+function NiveauBlok({ vak, kern }: { vak: string; kern: Kern }) {
+  const [alle, setAlle] = useState<Niveau[] | null>(null);
+  useEffect(() => { void import("../data/oud-examen-niveaus.json").then((m) => setAlle(m.default as Niveau[])); }, []);
+  const rows = useMemo(() => (alle ?? []).filter((r) => r.vak === vak), [alle, vak]);
+  const [filter, setFilter] = useState<string>(kern.n_A > 0 ? "A" : "alles");
+  const [, bijwerken] = useState(0);
+  const zichtbaar = rows.filter((r) => filter === "alles" || r.niveau === filter);
+  const af = zichtbaar.filter((r) => leesVink(NIVEAU_SLEUTEL(r))).length;
+  const tel = (f: string) => (f === "alles" ? rows.length : rows.filter((r) => r.niveau === f).length);
+  return (
+    <div className="rx-card" style={{ marginBottom: "var(--cds-gap-md)" }}>
+      <h3>Wat moet ik leren? Niveau A tot D</h3>
+      <p className="rx-note">Elk concept uit de oude examens en de lesstof, ingedeeld naar hoe vaak en hoe recent het gevraagd werd. Begin met <b>A</b> (vaak en recent), dan <b>B</b> (regelmatig), dan C (zelden). D staat in de lesstof maar werd nog nooit gevraagd. Vink af wat je kent: dat wordt bewaard in deze browser.</p>
+      <div className="rx-tiles">
+        <div className="rx-tile"><div className="rx-tile-label">A · vaak en recent</div><div className="rx-big">{kern.n_A}</div></div>
+        <div className="rx-tile"><div className="rx-tile-label">B · regelmatig</div><div className="rx-big">{kern.n_B}</div></div>
+        <div className="rx-tile"><div className="rx-tile-label">C · zelden</div><div className="rx-big">{kern.n_C}</div></div>
+        <div className="rx-tile"><div className="rx-tile-label">D · nooit gevraagd</div><div className="rx-big">{kern.n_D}</div></div>
+      </div>
+      {alle === null ? <p className="rx-note">Laden…</p> : (
+        <>
+          <div className="rx-filter">
+            {["A", "B", "C", "D", "alles"].map((f) => (
+              <button key={f} type="button" aria-pressed={f === filter} onClick={() => setFilter(f)}>{f === "alles" ? "Alles" : f} ({tel(f)})</button>
+            ))}
+            <span className="rx-voortgang">{af} van {zichtbaar.length} afgevinkt</span>
+          </div>
+          <div className="rx-table-wrap rx-niveau-wrap">
+            <table className="rx-table">
+              <thead><tr><th>Kan ik</th><th>Niveau</th><th>Concept</th><th className="num">Jaren</th><th className="rx-narrow-hide">Voorbeeldvragen</th><th className="num rx-narrow-hide">Letterlijk</th><th>Waar in de lesstof</th></tr></thead>
+              <tbody>
+                {zichtbaar.map((r) => {
+                  const k = NIVEAU_SLEUTEL(r);
+                  const klaar = leesVink(k);
+                  return (
+                    <tr key={r.partim + r.concept} className={klaar ? "rx-tr-af" : ""}>
+                      <td><input type="checkbox" checked={klaar} aria-label={`Ik ken: ${r.concept}`} onChange={(e) => { schrijfVink(k, e.target.checked); bijwerken((n) => n + 1); }} /></td>
+                      <td><span className={`rx-niv rx-niv-${r.niveau}`}>{r.niveau}</span></td>
+                      <td>{r.concept}<div className="rx-klein">{r.partim}</div>{r.status && <div className="rx-klein">{r.status}</div>}</td>
+                      <td className="num" title={r.jaren_lijst}>{r.jaren}</td>
+                      <td className="rx-klein rx-narrow-hide">{r.vragen || "—"}</td>
+                      <td className="num rx-narrow-hide">{r.letterlijk ? `${r.letterlijk}×` : "—"}</td>
+                      <td className="rx-klein">{r.theorie || "—"}</td>
+                    </tr>
+                  );
+                })}
+              </tbody>
+            </table>
+          </div>
+        </>
+      )}
+    </div>
+  );
+}
+
 function Bar({ lett, conc }: { lett: number; conc: number }) {
   return <span className="rx-bar"><span style={{ width: `${lett}%`, background: C0 }} /><span style={{ width: `${conc}%`, background: C1 }} /></span>;
 }
@@ -195,6 +257,7 @@ function VakSectie({ id }: { id: string }) {
         <div className="rx-tile"><div className="rx-tile-label">Waarvan zelfde concept</div><div className="rx-big">{k.gem5_conc_pct}%</div></div>
         <div className="rx-tile"><div className="rx-tile-label">Recyclage in het recentste examen</div><div className="rx-big">{k.recentst_totaal_pct}%</div></div>
       </div>
+      <NiveauBlok vak={id} kern={k} />
       <div className="rx-grid">
         <div className="rx-card">
           <h3>Per examen</h3>
@@ -291,6 +354,7 @@ export default function OudExamenAnalysePage() {
           <dt>Letterlijk</dt><dd>Dezelfde vraag stond al in een ouder examen: zelfde vraagstelling en zelfde juiste antwoord, hooguit anders verwoord of met de opties in een andere volgorde.</dd>
           <dt>Zelfde concept</dt><dd>Hetzelfde specifieke feit, mechanisme of dezelfde structuur werd al eerder gevraagd, maar met een andere vraag of andere opties. Wie de oudere vraag goed kent, kan de kern van deze beantwoorden.</dd>
           <dt>Vergelijking</dt><dd>Elk examen wordt vergeleken met alle oudere examens in de reeks. Een tweede zittijd wordt ook met de eerste zittijd van hetzelfde jaar vergeleken.</dd>
+          <dt>Niveau A tot D</dt><dd>A: in minstens 2 examenjaren, in minstens de helft van alle jaren en nog in de laatste 3 jaar gevraagd. B: regelmatig (minstens de helft van de jaren, maar niet recent, of in minstens 3 jaren). C: in 1 of 2 jaren. D: staat in je samenvatting maar werd nog nooit gevraagd. Meer dan 5 jaar niet meer gevraagd = één niveau lager. Bij vakken met maar 2 of 3 examenjaren is A ruimer en B leeg. De plaats in de lesstof verwijst naar je eigen samenvatting, en D-concepten zijn een inschatting van wat examenwaardig is.</dd>
           <dt>Lees letterlijk als ondergrens</dt><dd>Reconstructies verschillen in woordkeuze en zijn vaak onvolledig, dus een vraag die letterlijk terugkwam, valt soms onder "zelfde concept". Het totaal (letterlijk plus concept) is het betrouwbaarste cijfer. De beoordelingen zijn door een taalmodel gedaan en niet allemaal nagekeken.</dd>
           <dt>Weggelaten</dt><dd>{weggelaten} Partims met minder dan drie vragen in de recente examens staan niet in de partimtabel.</dd>
         </dl>

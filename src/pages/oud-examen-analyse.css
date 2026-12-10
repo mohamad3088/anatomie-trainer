@@ -68,3 +68,16 @@
 .rx-foot dt { font-weight: var(--cds-font-weight-medium); color: var(--color-fg); margin-top: var(--cds-gap-sm); }
 .rx-foot dd { margin: 2px 0 0 0; }
 @media (max-width: 600px) { .rx-narrow-hide { display: none; } }
+
+/* Niveau A tot D (studiegids) */
+.rx-niv { display: inline-block; min-width: 1.4rem; text-align: center; border-radius: 4px; padding: 0 .3rem; font-weight: 600; font-size: var(--cds-font-size-caption); border: 1px solid var(--color-border-line); }
+.rx-niv-A { background: var(--color-fg); color: var(--color-bg); }
+.rx-niv-B { background: var(--color-fg-muted); color: var(--color-bg); }
+.rx-filter { display: flex; flex-wrap: wrap; gap: var(--cds-gap-xs); margin: 0 0 var(--cds-gap-sm); }
+.rx-filter button { font: inherit; font-size: var(--cds-font-size-caption); padding: 2px var(--cds-pad-sm); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); background: var(--color-bg); color: var(--color-fg); cursor: pointer; }
+.rx-filter button[aria-pressed="true"] { border-color: var(--color-fg-muted); font-weight: var(--cds-font-weight-medium); background: var(--color-panel); }
+.rx-voortgang { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); margin-left: auto; align-self: center; }
+.rx-klein { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
+.rx-tr-af td { opacity: .45; }
+.rx-tr-af td:first-child { opacity: 1; }
+.rx-niveau-wrap { max-height: 40rem; }
