@@ -7,7 +7,7 @@ import { VAKKEN, type Pagina } from "../vakken/register";
 const zichtbaar = (p: Pagina[]) => p.filter((x) => !x.alleenDev || import.meta.env.DEV);
 
 const regel = ({ isActive }: { isActive: boolean }) =>
-  `flex items-center gap-3 rounded-lg px-3 py-2 text-sm ${isActive ? "bg-teal-100 font-semibold text-teal-900 dark:bg-teal-900/50 dark:text-teal-100" : "text-slate-600 hover:bg-slate-100 dark:text-slate-300 dark:hover:bg-slate-700"}`;
+  `flex items-center gap-3 rounded-xl px-3 py-2 text-sm transition ${isActive ? "bg-teal-100 font-semibold text-teal-800 shadow-sm dark:bg-teal-600/25 dark:text-teal-100" : "text-slate-600 hover:bg-slate-100 dark:text-slate-300 dark:hover:bg-slate-700/60"}`;
 
 function Icoon({ teken }: { teken: string }) {
   return <span className="w-5 text-center" aria-hidden>{teken}</span>;
@@ -16,18 +16,18 @@ function Icoon({ teken }: { teken: string }) {
 /** Computer: alle vakken onder elkaar, het gekozen vak toont zijn pagina's. */
 export function Zijbalk({ vak }: { vak: Vak | null }) {
   return (
-    <aside className="sticky top-0 hidden h-screen w-60 shrink-0 flex-col overflow-y-auto border-r border-slate-200 bg-white p-3 dark:border-slate-700 dark:bg-slate-800 md:flex">
-      <Link to="/" className="mb-4 block rounded-lg px-3 py-1 text-lg font-bold">Geneeskunde Trainer</Link>
+    <aside className="sticky top-0 hidden h-screen w-60 shrink-0 flex-col overflow-y-auto border-r border-slate-200/80 bg-white/90 p-4 backdrop-blur dark:border-slate-700/70 dark:bg-slate-800/70 md:flex">
+      <Link to="/" className="mb-5 flex items-center gap-3 rounded-xl px-2 py-1 text-base font-bold leading-tight"><span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-gradient-to-br from-teal-600 to-violet-500 text-xl shadow-md shadow-teal-700/30" aria-hidden>🎓</span><span>Geneeskunde Trainer</span></Link>
       <nav className="space-y-1">
         <NavLink to="/" end className={regel}><Icoon teken="🏠" />Mijn vakken</NavLink>
         <p className="px-3 pb-1 pt-4 text-xs font-semibold uppercase tracking-wide text-slate-400">Vakken</p>
         {VAKKEN.map((v) => (
           <div key={v.id} data-vak={v.id}>
-            <Link to={v.basis} aria-current={vak === v.id ? "true" : undefined} className={`flex items-center gap-3 rounded-lg px-3 py-2 text-sm ${vak === v.id ? "font-bold text-teal-800 dark:text-teal-200" : "text-slate-700 hover:bg-slate-100 dark:text-slate-200 dark:hover:bg-slate-700"}`}>
+            <Link to={v.basis} aria-current={vak === v.id ? "true" : undefined} className={`flex items-center gap-3 rounded-xl px-3 py-2 text-sm transition ${vak === v.id ? "font-bold text-teal-700 dark:text-teal-200" : "text-slate-700 hover:bg-slate-100 dark:text-slate-200 dark:hover:bg-slate-700/60"}`}>
               <Icoon teken={v.icon} />{v.naam}
             </Link>
             {vak === v.id && (
-              <div className="mb-2 ml-5 space-y-0.5 border-l-2 border-teal-200 pl-2 dark:border-teal-800">
+              <div className="mb-2 ml-5 space-y-0.5 border-l-2 border-teal-200 pl-2 dark:border-teal-700/60">
                 {zichtbaar(v.paginas).map((p) => <NavLink key={p.to} to={p.to} end={p.end} className={regel}><Icoon teken={p.icon} />{p.label}</NavLink>)}
               </div>
             )}
@@ -49,7 +49,7 @@ function Blad({ titel, sluit, children }: { titel: string; sluit: () => void; ch
   return (
     <div className="fixed inset-0 z-30 flex items-end md:hidden" role="dialog" aria-modal="true" aria-label={titel}>
       <button className="absolute inset-0 bg-black/40" aria-label="Sluiten" onClick={sluit} />
-      <div className="relative max-h-[80vh] w-full overflow-y-auto rounded-t-2xl bg-white p-3 pb-[calc(env(safe-area-inset-bottom)+1rem)] shadow-xl dark:bg-slate-800">
+      <div className="relative max-h-[80vh] w-full overflow-y-auto rounded-t-3xl bg-white p-3 pb-[calc(env(safe-area-inset-bottom)+1rem)] shadow-xl dark:bg-slate-800">
         <div className="mb-2 flex items-center justify-between px-2">
           <h2 className="font-bold">{titel}</h2>
           <button className="btn" onClick={sluit}>Sluiten</button>
@@ -71,16 +71,16 @@ export function Gsmbalken({ vak }: { vak: Vak | null }) {
   const onder = "flex flex-1 flex-col items-center gap-0.5 py-2 text-[11px]";
   return (
     <>
-      <header className="sticky top-0 z-20 flex items-center gap-2 border-b border-slate-200 bg-white/95 px-3 py-2 backdrop-blur dark:border-slate-700 dark:bg-slate-800/95 md:hidden">
+      <header className="sticky top-0 z-20 flex items-center gap-2 border-b border-slate-200/80 bg-white/85 px-3 py-2 backdrop-blur-md dark:border-slate-700/70 dark:bg-slate-800/80 md:hidden">
         <Link to="/" className="flex h-10 w-10 items-center justify-center rounded-lg text-xl hover:bg-slate-100 dark:hover:bg-slate-700" aria-label="Mijn vakken">🏠</Link>
-        <button className="flex h-10 min-w-0 flex-1 items-center justify-between gap-2 rounded-lg bg-slate-100 px-3 text-left font-semibold dark:bg-slate-900" aria-haspopup="dialog" aria-expanded={open === "vakken"} onClick={() => setOpen("vakken")}>
+        <button className="flex h-10 min-w-0 flex-1 items-center justify-between gap-2 rounded-xl bg-slate-100 px-3 text-left font-semibold dark:bg-slate-900/80" aria-haspopup="dialog" aria-expanded={open === "vakken"} onClick={() => setOpen("vakken")}>
           <span className="truncate">{huidig ? `${huidig.icon} ${huidig.naam}` : "Kies een vak"}</span>
           <span className="text-slate-500" aria-hidden>▾</span>
         </button>
       </header>
 
       {huidig && (
-        <nav className="fixed inset-x-0 bottom-0 z-20 flex border-t border-slate-200 bg-white pb-[env(safe-area-inset-bottom)] dark:border-slate-700 dark:bg-slate-800 md:hidden">
+        <nav className="fixed inset-x-0 bottom-0 z-20 flex rounded-t-3xl border-t border-slate-200/80 bg-white/90 pb-[env(safe-area-inset-bottom)] shadow-[0_-8px_28px_-10px_rgb(80_70_170/0.25)] backdrop-blur-md dark:border-slate-700/70 dark:bg-slate-800/90 md:hidden">
           {paginas.slice(0, 4).map((p) => (
             <NavLink key={p.to} to={p.to} end={p.end} className={({ isActive }) => `${onder} ${isActive ? "font-semibold text-teal-700 dark:text-teal-300" : "text-slate-500"}`}>
               <span className="text-lg" aria-hidden>{p.icon}</span>{p.label}

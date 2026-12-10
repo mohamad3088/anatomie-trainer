@@ -22,7 +22,7 @@ export default defineConfig({
       },
       manifest: {
         name: "Geneeskunde Trainer", short_name: "Geneeskunde", lang: "nl", display: "standalone",
-        background_color: "#0f172a", theme_color: "#0f766e", start_url: "./", scope: "./",
+        background_color: "#12112a", theme_color: "#6d5bf0", start_url: "./", scope: "./",
         icons: [{ src: "icon.svg", sizes: "any", type: "image/svg+xml", purpose: "any maskable" }],
       },
     }),
