@@ -3,9 +3,12 @@
 import { useEffect, useState } from 'react'
 import { db } from '../../lib/db'
 
-export type Vorm = [number, number, number, number]
+/** Masker in pixels van de afbeelding: [x, y, b, h] of [x, y, b, h, graden, cx, cy] als het gedraaid is. */
+export type Vorm = number[]
+/** Vaste labels op de afbeelding: witte vakjes en tekst [x, y, grootte, tekst, transform, vet]. */
+export type Labels = { r: number[][]; t: [number, number, number, string, string, number][] }
 type Basis = { i: number; h: string; s: string; extra?: string[] }
-export type IoKaart = Basis & { t: 'io'; kop: string; img: string; w: number; hh: number; v: Vorm[]; a: number }
+export type IoKaart = Basis & { t: 'io'; kop: string; img: string; w: number; hh: number; v: Vorm[]; a: number[]; lab?: Labels }
 export type ClozeKaart = Basis & { t: 'cl'; tekst: string }
 export type AnkiKaart = IoKaart | ClozeKaart
 

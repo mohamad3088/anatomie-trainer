@@ -6,13 +6,16 @@ describe("flashcards uit de Anki-deck", () => {
   it("bevat alle kaarten met bestaande afbeeldingen en geldige maskers", async () => {
     const k = await laadAnki();
     expect(k.length).toBe(3343);
+    // gedraaide maskers en vaste labels blijven bewaard
+    expect(k.some((x) => x.t === "io" && x.v.some((r) => r.length === 7))).toBe(true);
+    expect(k.some((x) => x.t === "io" && x.lab)).toBe(true);
     expect(new Set(k.map((x) => x.i)).size).toBe(k.length);
     for (const x of k) {
       if (x.t !== "io") continue;
       expect(existsSync(`public/figs-anki/${x.img}`), x.img).toBe(true);
-      expect(x.a).toBeGreaterThanOrEqual(0);
-      expect(x.a).toBeLessThan(x.v.length);
-      for (const r of x.v) for (const n of r) expect(n > -0.1 && n < 1.1).toBe(true);
+      expect(x.a.length).toBeGreaterThan(0);
+      for (const i of x.a) expect(i).toBeLessThan(x.v.length);
+      for (const r of x.v) { expect(r.length === 4 || r.length === 7).toBe(true); expect(r[0] > -x.w * 0.1 && r[0] + r[2] < x.w * 1.1).toBe(true); }
     }
     const png = k.flatMap((x) => (x.extra ?? []).concat(x.t === "cl" ? [x.tekst] : [])).join("").match(/src="([^"]+)"/g) ?? [];
     for (const s of png) expect(existsSync(`public/figs-anki/${s.slice(5, -1)}`), s).toBe(true);

@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useState } from 'react'
-import { Link } from 'react-router-dom'
+import { Link, useSearchParams } from 'react-router-dom'
 import { shuffle } from '../../../lib/questions'
 import { BUITEN_EXAMEN, clozeHtml, isDue, kaartId, laadAnki, metBasis, useBoek, type AnkiKaart, type IoKaart } from '../anki'
 
@@ -9,13 +9,17 @@ const ALLE_EXAMEN = '__examen'
 function Afbeelding({ k, antwoord, alles }: { k: IoKaart; antwoord: boolean; alles: boolean }) {
   return (
     <div className="relative inline-block max-w-full select-none overflow-hidden rounded-lg">
-      <img src={`${import.meta.env.BASE_URL}figs-anki/${k.img}`} alt={k.kop.replace(/<[^>]+>/g, ' ')} draggable={false} className="block h-auto max-h-[75vh] w-auto max-w-full rounded-lg bg-white" />
-      {!alles &&
-        k.v.map((r, i) => {
-          const actief = i === k.a
-          if (actief && antwoord) return null
-          return <span key={i} className="absolute border border-[#2d2d2d]" style={{ left: `${r[0] * 100}%`, top: `${r[1] * 100}%`, width: `${r[2] * 100}%`, height: `${r[3] * 100}%`, background: actief ? '#ff7e7e' : '#000' }} />
-        })}
+      <img src={`${import.meta.env.BASE_URL}figs-anki/${k.img}`} alt={k.kop.replace(/<[^>]+>/g, ' ')} draggable={false} className="block h-auto max-h-[75vh] w-auto max-w-full bg-white" />
+      <svg viewBox={`0 0 ${k.w} ${k.hh}`} preserveAspectRatio="none" className="pointer-events-none absolute inset-0 h-full w-full">
+        {k.lab?.r.map((r, i) => <rect key={`lr${i}`} x={r[0]} y={r[1]} width={r[2]} height={r[3]} fill="#fff" />)}
+        {k.lab?.t.map((t, i) => <text key={`lt${i}`} x={t[0]} y={t[1]} fontSize={t[2]} fontFamily="Arial, Helvetica, sans-serif" textAnchor="middle" fontWeight={t[5] ? 'bold' : 'normal'} transform={t[4] || undefined} fill="#000">{t[3]}</text>)}
+        {!alles &&
+          k.v.map((r, i) => {
+            const actief = k.a.includes(i)
+            if (actief && antwoord) return null
+            return <rect key={i} x={r[0]} y={r[1]} width={r[2]} height={r[3]} transform={r.length > 4 ? `rotate(${r[4]} ${r[5]} ${r[6]})` : undefined} fill={actief ? '#ff7e7e' : '#000'} stroke="#2d2d2d" strokeWidth={1} />
+          })}
+      </svg>
     </div>
   )
 }
@@ -60,7 +64,14 @@ export default function Flashcards() {
   const [i, setI] = useState(0)
   const [omgedraaid, setOmgedraaid] = useState(false)
   const [score, setScore] = useState({ 1: 0, 2: 0, 3: 0 })
+  const [params] = useSearchParams()
   useEffect(() => { void laadAnki().then(setAlle) }, [])
+  // ?kaart=<id> opent die ene kaart (handig om een kaart terug te vinden of door te sturen)
+  useEffect(() => {
+    const id = params.get('kaart')
+    const k = id && alle?.find((x) => String(x.i) === id)
+    if (k) { setRij([k]); setI(0); setOmgedraaid(false) }
+  }, [alle, params])
 
   const hoofdstukken = useMemo(() => [...new Set((alle ?? []).map((k) => k.h))].sort((a, b) => Number(BUITEN_EXAMEN.test(a)) - Number(BUITEN_EXAMEN.test(b)) || a.localeCompare(b)), [alle])
   const soorten = useMemo(() => [...new Set((alle ?? []).map((k) => k.s).filter(Boolean))].sort(), [alle])

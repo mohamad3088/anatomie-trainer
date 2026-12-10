@@ -83,18 +83,46 @@ def schoon(html: str, bestandsnaam) -> str:
     return re.sub(r"(<br>\s*){3,}", "<br><br>", html).strip()
 
 
+def getal(x):
+    return round(float(x), 1)
+
+
+def attrs(tekst):
+    return dict(re.findall(r'([\w:-]+)="([^"]*)"', tekst))
+
+
 def svg_vormen(svg: str):
+    """Maskers (met draaiing) en vaste labels uit een image-occlusion-svg, in pixels van de originele afbeelding.
+
+    Maskers: [x, y, breedte, hoogte] of [x, y, breedte, hoogte, graden, cx, cy] bij een gedraaid masker.
+    Labels (witte vakjes met tekst, altijd zichtbaar): {"r": [[x, y, b, h]], "t": [[x, y, grootte, tekst, transform, vet]]}.
+    """
     w = float(re.search(r'width="([\d.]+)', svg).group(1))
     h = float(re.search(r'height="([\d.]+)', svg).group(1))
-    vormen, actief = [], -1
-    for m in re.finditer(r"<rect\b([^>]*)/?>", svg):
-        a = dict(re.findall(r'([\w-]+)="([^"]*)"', m.group(1)))
+    labels = None
+    m = re.search(r"<title>Labels</title>(.*?)</g>", svg, re.S)
+    if m:
+        svg = svg[: m.start()] + svg[m.end() :]
+        r = [[getal(a["x"]), getal(a["y"]), getal(a["width"]), getal(a["height"])] for a in (attrs(x) for x in re.findall(r"<rect\b([^>]*)/?>", m.group(1))) if "x" in a and a.get("fill", "").lower() == "#ffffff"]
+        t = []
+        for tm in re.finditer(r"<text\b([^>]*)>(.*?)</text>", m.group(1), re.S):
+            a = attrs(tm.group(1))
+            t.append([getal(a.get("x", 0)), getal(a.get("y", 0)), getal(a.get("font-size", 24)), re.sub(r"<[^>]+>", "", tm.group(2)).strip(), (a.get("transform") or "").strip(), 1 if a.get("font-weight") == "bold" else 0])
+        if r or t:
+            labels = {"r": r, "t": t}
+    vormen, actief = [], []
+    for rm in re.finditer(r"<rect\b([^>]*)/?>", svg):
+        a = attrs(rm.group(1))
         if not all(k in a for k in ("x", "y", "width", "height")):
             continue
+        vorm = [getal(a["x"]), getal(a["y"]), getal(a["width"]), getal(a["height"])]
+        d = re.match(r"rotate\(\s*([-\d.eE+]+)[ ,]+([-\d.eE+]+)[ ,]+([-\d.eE+]+)", a.get("transform", ""))
+        if d and abs(float(d.group(1))) > 0.01:
+            vorm += [getal(d.group(1)), getal(d.group(2)), getal(d.group(3))]
         if "qshape" in a.get("class", ""):
-            actief = len(vormen)
-        vormen.append([round(float(a["x"]) / w, 4), round(float(a["y"]) / h, 4), round(float(a["width"]) / w, 4), round(float(a["height"]) / h, 4)])
-    return vormen, actief, w, h
+            actief.append(len(vormen))
+        vormen.append(vorm)
+    return vormen, actief, w, h, labels
 
 
 def main():
@@ -155,11 +183,13 @@ def main():
             q = re.search(r'src="([^"]+)"', f[3])
             if not plaatje or not q or q.group(1) not in index:
                 continue
-            vormen, actief, w, h = svg_vormen(lees(q.group(1)).decode("utf-8", "replace"))
+            vormen, actief, w, h, labels = svg_vormen(lees(q.group(1)).decode("utf-8", "replace"))
             img = webp(plaatje.group(1))
-            if not img or actief < 0:
+            if not img or not actief:
                 continue
             kaart = {"i": nid, "t": "io", "h": hoofdstuk, "s": soort, "kop": schoon(f[1], webp), "img": img, "w": int(round(w)), "hh": int(round(h)), "v": vormen, "a": actief}
+            if labels:
+                kaart["lab"] = labels
             extra = [schoon(x, webp) for x in (f[4], f[5], f[6], f[7], f[8])]
             if any(extra):
                 kaart["extra"] = [x for x in extra if x]
