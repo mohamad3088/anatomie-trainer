@@ -2,7 +2,8 @@
 // berekend uit studentenreconstructies. Opmaak en grafieken volgen het oorspronkelijke recyclage-dashboard
 // (stijl in oud-examen-analyse.css). Data: src/data/oud-examen-analyse.json (alleen tellingen en conceptlabels,
 // geen vraagteksten of figuren uit de reconstructies).
-import { useEffect, useMemo, useRef, useState, type ReactNode } from "react";
+import { Fragment, useEffect, useMemo, useRef, useState, type ReactNode } from "react";
+import { Link } from "react-router-dom";
 import data from "../data/oud-examen-analyse.json";
 import "./oud-examen-analyse.css";
 
@@ -172,7 +173,23 @@ function Heatmap({ rows }: { rows: MatrixRij[] }) {
 }
 
 
-type Niveau = { vak: string; niveau: "A" | "B" | "C" | "D"; partim: string; concept: string; jaren: number; jaren_lijst?: string; laatst?: string; vragen?: string; n_vragen: number; letterlijk: number; theorie?: string; status?: string };
+type Niveau = { q?: string[]; vak: string; niveau: "A" | "B" | "C" | "D"; partim: string; concept: string; jaren: number; jaren_lijst?: string; laatst?: string; vragen?: string; n_vragen: number; letterlijk: number; theorie?: string; status?: string };
+
+type Vr = { e: string; n: number; v: string; o?: string; a?: string };
+const BRON_ROUTE: Record<string, string> = { "Samenvatting Anatomie I": "/anatomie", "Samenvatting Histologie": "/histo", "Samenvatting Biochemie en moleculaire biologie": "/bio", "Samenvatting Celbiologie": "/cel", "Samenvatting Psychologie voor artsen": "/psy" };
+type Ref = { tekst: string; route?: string; kennen?: string };
+/** Splitst het veld "theorie" in verwijzingen; met sectie-id wordt het een link naar die sectie in de samenvatting. */
+function parseTheorie(t?: string): Ref[] {
+  if (!t) return [];
+  return t.split(/(?=Samenvatting (?:Anatomie I|Histologie|Biochemie|Celbiologie|Psychologie))/).map((deel) => {
+    const bron = Object.keys(BRON_ROUTE).find((b) => deel.startsWith(b));
+    const m = deel.match(/\[([a-z0-9][a-z0-9-]*)\]/i);
+    const split = deel.match(/^(.*?\[[^\]]+\])\s*\((.*)\)\s*$/s);
+    const tekst = (split ? split[1] : deel).trim();
+    const kennen = split?.[2];
+    return { tekst, kennen, route: bron && m ? `${BRON_ROUTE[bron]}/lezen/${m[1]}` : undefined };
+  });
+}
 const NIVEAU_SLEUTEL = (r: Niveau) => `oude-examens-studiegids:${r.vak}:${r.partim}:${r.concept}`;
 const leesVink = (k: string) => { try { return localStorage.getItem(k) === "1"; } catch { return false; } };
 const schrijfVink = (k: string, v: boolean) => { try { if (v) localStorage.setItem(k, "1"); else localStorage.removeItem(k); } catch { /* geen opslag */ } };
@@ -184,6 +201,9 @@ function NiveauBlok({ vak, kern }: { vak: string; kern: Kern }) {
   const rows = useMemo(() => (alle ?? []).filter((r) => r.vak === vak), [alle, vak]);
   const [filter, setFilter] = useState<string>(kern.n_A > 0 ? "A" : "alles");
   const [, bijwerken] = useState(0);
+  const [vr, setVr] = useState<Record<string, Vr> | null>(null);
+  const [open, setOpen] = useState<string | null>(null);
+  useEffect(() => { void import("../data/oud-examen-vragen.json").then((m) => setVr((m.default as Record<string, Record<string, Vr>>)[vak])); }, [vak]);
   const zichtbaar = rows.filter((r) => filter === "alles" || r.niveau === filter);
   const af = zichtbaar.filter((r) => leesVink(NIVEAU_SLEUTEL(r))).length;
   const tel = (f: string) => (f === "alles" ? rows.length : rows.filter((r) => r.niveau === f).length);
@@ -213,15 +233,36 @@ function NiveauBlok({ vak, kern }: { vak: string; kern: Kern }) {
                   const k = NIVEAU_SLEUTEL(r);
                   const klaar = leesVink(k);
                   return (
-                    <tr key={r.partim + r.concept} className={klaar ? "rx-tr-af" : ""}>
+                    <Fragment key={r.partim + r.concept}>
+                    <tr className={klaar ? "rx-tr-af" : ""}>
                       <td><input type="checkbox" checked={klaar} aria-label={`Ik ken: ${r.concept}`} onChange={(e) => { schrijfVink(k, e.target.checked); bijwerken((n) => n + 1); }} /></td>
                       <td><span className={`rx-niv rx-niv-${r.niveau}`}>{r.niveau}</span></td>
-                      <td>{r.concept}<div className="rx-klein">{r.partim}</div>{r.status && <div className="rx-klein">{r.status}</div>}</td>
+                      <td>
+                        {r.q?.length ? (
+                          <button type="button" className="rx-link" aria-expanded={open === k} onClick={() => setOpen(open === k ? null : k)}>{open === k ? "▾" : "▸"} {r.concept}</button>
+                        ) : r.concept}
+                        <div className="rx-klein">{r.partim}{r.q?.length ? ` · klik voor de ${r.q.length} vragen` : ""}</div>{r.status && <div className="rx-klein">{r.status}</div>}
+                      </td>
                       <td className="num" title={r.jaren_lijst}>{r.jaren}</td>
                       <td className="rx-klein rx-narrow-hide">{r.vragen || "—"}</td>
                       <td className="num rx-narrow-hide">{r.letterlijk ? `${r.letterlijk}×` : "—"}</td>
-                      <td className="rx-klein">{r.theorie || "—"}</td>
+                      <td className="rx-klein">{parseTheorie(r.theorie).map((x, i) => (
+                        <div key={i} className="rx-ref">{x.route ? <Link to={x.route} className="rx-link">{x.tekst.replace(/^Samenvatting [^,]+, /, "").replace(/\s*\[[^\]]+\]$/, "")}</Link> : x.tekst || "—"}{x.kennen && <div>{x.kennen}</div>}</div>
+                      ))}{!r.theorie && "—"}</td>
                     </tr>
+                    {open === k && (
+                      <tr><td colSpan={7} className="rx-vragen">
+                        {vr === null ? "Laden…" : (r.q ?? []).map((id) => vr[id]).filter(Boolean).map((x, i) => (
+                          <div key={i} className="rx-vraag">
+                            <div className="rx-klein">{x.e} · vraag {x.n}</div>
+                            <div>{x.v}</div>
+                            {x.o && <div className="rx-klein">{x.o}</div>}
+                            {x.a && <div className="rx-klein"><b>Antwoord (volgens de reconstructie, kan onzeker zijn):</b> {x.a}</div>}
+                          </div>
+                        ))}
+                      </td></tr>
+                    )}
+                    </Fragment>
                   );
                 })}
               </tbody>

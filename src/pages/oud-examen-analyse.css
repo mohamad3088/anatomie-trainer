@@ -81,3 +81,9 @@
 .rx-tr-af td { opacity: .45; }
 .rx-tr-af td:first-child { opacity: 1; }
 .rx-niveau-wrap { max-height: 40rem; }
+
+.rx-link { background: none; border: 0; padding: 0; font: inherit; color: var(--color-fg); text-align: left; cursor: pointer; text-decoration: underline; text-underline-offset: 2px; }
+.rx-ref { margin-bottom: .4rem; }
+.rx-vragen { background: var(--color-panel); }
+.rx-vraag { padding: .4rem 0; border-bottom: 1px solid var(--color-border-line); }
+.rx-vraag:last-child { border-bottom: 0; }
