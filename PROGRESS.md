@@ -121,3 +121,4 @@ Open:
 
 ## Anatomie-flashcards
 - `/anatomie/flashcards` (`src/vakken/anatomie/flashcards.ts`): naam → kenmerken en kenmerken → naam, eigen dozenherhaling in `kv` onder `anat:flash`, los van FSRS en de dagelijkse sessie.
+- Flashcards met foto: richting "Foto → naam" (149 kaarten uit de gelabelde atlasfiguren) en samenvattingsfiguren op de achterkant waar het bijschrift de structuur noemt.
