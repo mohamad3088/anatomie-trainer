@@ -10,6 +10,7 @@ import { planCel, useCelInstellingen } from '../opslag'
 
 const TEGELS = [
   ['/cel/lezen', '📖', 'Lezen'],
+  ['/cel/videos', '▶️', "Video's"],
   ['/cel/oefenen', '🎯', 'Oefenen'],
   ['/cel/examen', '📝', 'Examen'],
   ['/cel/trainer', '🧮', 'Trainers'],

@@ -11,6 +11,7 @@ import { binnenSelectie, planPsy, usePsyInstellingen, usePsyLogs } from '../opsl
 
 const TEGELS = [
   ['/psy/lezen', '📖', 'Lezen'],
+  ['/psy/videos', '▶️', "Video's"],
   ['/psy/oefenen', '🎯', 'Oefenen'],
   ['/psy/examen', '📝', 'Proefexamen'],
   ['/psy/begrippen', '🔀', 'Begrippenkaarten'],

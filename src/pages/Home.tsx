@@ -10,6 +10,7 @@ import { berekenPlanning } from "../lib/planning";
 
 const TEGELS = [
   ["/anatomie/lezen", "📖", "Lezen"],
+  ["/anatomie/videos", "▶️", "Video's"],
   ["/oefenen", "🎯", "Oefenen"],
   ["/examen", "📝", "Proefexamen"],
   ["/leren", "🪜", "Leerpad"],
@@ -55,7 +56,7 @@ export default function Home() {
         )}
       </section>
 
-      <section className="grid grid-cols-2 gap-3 sm:grid-cols-5">
+      <section className="grid grid-cols-2 gap-3 sm:grid-cols-4">
         {TEGELS.map(([to, icoon, naam]) => (
           <Link key={to} to={to} className="card !p-3 text-center hover:border-teal-500">
             <span className="block text-2xl">{icoon}</span>

@@ -47,9 +47,10 @@ export default function BioStart() {
         <p className="text-sm"><Link className="underline" to="/bio/sessie?vak=alles">Gemengde sessie: anatomie én biochemie</Link></p>
       </section>
 
-      <section className="grid grid-cols-2 gap-3 sm:grid-cols-3">
+      <section className="grid grid-cols-2 gap-3 sm:grid-cols-4">
         {[
           ['/bio/lezen', '📖', 'Lezen'],
+          ['/bio/videos', '▶️', "Video's"],
           ['/bio/oefenen', '🎯', 'Oefenen'],
           ['/bio/examen', '📝', 'Examen'],
           ['/bio/reken', '🧮', 'Rekentrainer'],

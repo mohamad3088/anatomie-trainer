@@ -14,6 +14,7 @@ const TEGELS = [
   ['/histo/werkzitting', '🧫', 'Werkzitting'],
   ['/histo/kijkwijzer', '👁️', 'Kijkwijzer'],
   ['/histo/lezen', '📖', 'Lezen'],
+  ['/histo/videos', '▶️', "Video's"],
   ['/histo/oefenen', '🎯', 'Oefenen'],
   ['/histo/oefenen?soort=duel', '⚖️', 'Lookalikes'],
   ['/histo/examen', '📝', 'Examen'],
