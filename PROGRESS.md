@@ -118,3 +118,6 @@ Open:
 
 ## Anatomie in dezelfde layout als de andere vakken
 - Nieuwe startpagina, Lezen met de volledige samenvatting (zoeken, markeren, notities, check jezelf, grote lijn). Leerpad en Structuren staan onder Meer / in de zijbalk. Inhoud en kaart-id's van alle vakken ongewijzigd.
+
+## Anatomie-flashcards
+- `/anatomie/flashcards` (`src/vakken/anatomie/flashcards.ts`): naam → kenmerken en kenmerken → naam, eigen dozenherhaling in `kv` onder `anat:flash`, los van FSRS en de dagelijkse sessie.

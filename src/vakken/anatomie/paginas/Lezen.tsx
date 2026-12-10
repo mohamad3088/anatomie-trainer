@@ -37,6 +37,7 @@ export function Inhoudstafel() {
       <h1 className="text-2xl font-bold">Lezen</h1>
       <div className="flex flex-wrap gap-2 text-sm">
         <Link className="btn" to="/anatomie/grote-lijn">🗺️ De grote lijn</Link>
+        <Link className="btn" to="/anatomie/flashcards">🃏 Flashcards</Link>
         <Link className="btn" to="/leren">🪜 Leren stap voor stap</Link>
         <Link className="btn" to="/overzicht">🗂️ Structuren</Link>
       </div>

@@ -30,6 +30,7 @@ export const VAKKEN: VakInfo[] = [
       { to: "/examen", label: "Examen", icon: "📝" },
       { to: "/anatomie/videos", label: "Video's", icon: "▶️" },
       { to: "/rapport", label: "Rapport", icon: "📊" },
+      { to: "/anatomie/flashcards", label: "Flashcards", icon: "🃏" },
       { to: "/leren", label: "Leerpad", icon: "🪜" },
       { to: "/overzicht", label: "Structuren", icon: "🗂️" },
       { to: "/editor", label: "Labeleditor", icon: "✏️", alleenDev: true },

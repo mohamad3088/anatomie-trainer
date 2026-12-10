@@ -13,6 +13,7 @@ const TEGELS = [
   ["/anatomie/videos", "▶️", "Video's"],
   ["/oefenen", "🎯", "Oefenen"],
   ["/examen", "📝", "Proefexamen"],
+  ["/anatomie/flashcards", "🃏", "Flashcards"],
   ["/leren", "🪜", "Leerpad"],
   ["/rapport", "📊", "Rapport"],
 ];
