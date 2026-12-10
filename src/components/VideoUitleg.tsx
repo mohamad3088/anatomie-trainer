@@ -33,12 +33,12 @@ export function youtubeUrl(v: VideoVerwijzing): string {
   return `https://www.youtube.com/watch?v=${v.id}${v.start ? `&t=${v.start}s` : ''}`
 }
 
-export default function VideoUitleg({ videos, compact = false }: { videos: VideoVerwijzing[]; compact?: boolean }) {
+export default function VideoUitleg({ videos, compact = false, zonderTitel = false }: { videos: VideoVerwijzing[]; compact?: boolean; zonderTitel?: boolean }) {
   const [open, setOpen] = useState<number | null>(null)
   if (videos.length === 0) return null
   return (
     <section className={compact ? 'space-y-2' : 'card space-y-3'} aria-label="Video-uitleg">
-      {compact ? <h3 className="text-sm font-semibold">Video-uitleg</h3> : <h2 className="text-lg font-semibold">Extra uitleg in video</h2>}
+      {zonderTitel ? null : compact ? <h3 className="text-sm font-semibold">Video-uitleg</h3> : <h2 className="text-lg font-semibold">Extra uitleg in video</h2>}
       <ul className="space-y-3">
         {videos.map((v, i) => (
           <li key={`${v.id}-${v.start ?? 0}`} className="space-y-2">

@@ -8,7 +8,7 @@ import psychologie from "../vakken/psychologie/inhoud/samenvatting.json";
 type Blok = { t: string; tekst?: string; items?: string[]; rijen?: string[][]; bijschrift?: string };
 type Ruw = { hoofdstukken: { id: string; titel: string; secties: { id: string; titel: string; blokken: Blok[] }[] }[] };
 
-const BRONNEN: { vak: string; naam: string; basis: string; data: Ruw }[] = [
+export const BRONNEN: { vak: string; naam: string; basis: string; data: Ruw }[] = [
   { vak: "anatomie", naam: "Anatomie", basis: "/anatomie", data: anatomie as unknown as Ruw },
   { vak: "histologie", naam: "Histologie", basis: "/histo", data: histologie as unknown as Ruw },
   { vak: "biochemie", naam: "Biochemie", basis: "/bio", data: biochemie as unknown as Ruw },
