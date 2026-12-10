@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState, type ReactNode } from 'react'
+import { Fragment, useEffect, useMemo, useState, type ReactNode } from 'react'
 import { Link, useParams, useSearchParams } from 'react-router-dom'
 import SessieRunner from '../../../components/SessieRunner'
 import { db } from '../../../lib/db'
@@ -7,7 +7,8 @@ import { GROTE_LIJN, HOOFDSTUKKEN, SECTIES, nummerVanSectie, plat, zoek, type Bl
 import { PSY_SPECS, type PsySpec } from '../kaarten'
 import { useLeesStatus, useNotities, usePsyInstellingen, type Notities } from '../opslag'
 import Tekst from '../ui/Tekst'
-import VideoUitleg from '../../../components/VideoUitleg'
+import VideoUitleg, { type VideoVerwijzing } from '../../../components/VideoUitleg'
+import { plaatsVideos } from '../../videoPlaats'
 import { videosVoorSectie } from '../../videos'
 
 const VOLGORDE = HOOFDSTUKKEN.flatMap((h) => h.secties.map((s) => s.id))
@@ -95,7 +96,7 @@ function Figuur({ bestand, bijschrift, bron }: { bestand: string; bijschrift: st
   )
 }
 
-function Blokken({ sectie, blokken, zin, notities, setNotitie }: { sectie: string; blokken: Blok[]; zin?: string; notities?: Notities; setNotitie?: (sleutel: string, n: { tekst?: string; gemarkeerd?: boolean }) => void }) {
+function Blokken({ sectie, blokken, zin, notities, setNotitie, videosNaBlok }: { sectie: string; blokken: Blok[]; zin?: string; videosNaBlok?: Map<number, VideoVerwijzing[]>; notities?: Notities; setNotitie?: (sleutel: string, n: { tekst?: string; gemarkeerd?: boolean }) => void }) {
   const [bewerk, setBewerk] = useState<number | null>(null)
   const t = (tekst: string) => <Tekst tekst={tekst} zin={zin} />
   const item = (x: string, i: number) => (x.startsWith('↳ ') ? <li key={i} className="ml-5 list-[circle]">{t(x.slice(2))}</li> : <li key={i}>{t(x)}</li>)
@@ -142,7 +143,8 @@ function Blokken({ sectie, blokken, zin, notities, setNotitie }: { sectie: strin
         const sleutel = `${sectie}:${i}`
         const n = notities?.[sleutel]
         return (
-          <div key={sleutel} className={`group relative ${n?.gemarkeerd ? '-mx-2 rounded-lg bg-yellow-100/70 px-2 py-1 dark:bg-yellow-500/10' : ''}`}>
+          <Fragment key={sleutel}>
+          <div className={`group relative ${n?.gemarkeerd ? '-mx-2 rounded-lg bg-yellow-100/70 px-2 py-1 dark:bg-yellow-500/10' : ''}`}>
             {inhoud(b)}
             {setNotitie && (
               <div className="flex justify-end gap-1 text-sm opacity-30 focus-within:opacity-100 group-hover:opacity-100">
@@ -156,6 +158,8 @@ function Blokken({ sectie, blokken, zin, notities, setNotitie }: { sectie: strin
               n?.tekst && <p className="whitespace-pre-line rounded-lg border border-dashed border-teal-500 px-2 py-1 text-sm">📝 {n.tekst}</p>
             )}
           </div>
+          {videosNaBlok?.get(i) && <VideoUitleg videos={videosNaBlok.get(i)!} compact zonderTitel />}
+          </Fragment>
         )
       })}
     </div>
@@ -200,6 +204,7 @@ export function LeesSectie() {
   const vorige = i > 0 ? VOLGORDE[i - 1] : undefined
   const volgende = i >= 0 ? VOLGORDE[i + 1] : undefined
   const status = gelezen[sectie] ?? {}
+  const { naBlok, onderaan } = plaatsVideos(s.blokken, videosVoorSectie(sectie))
   const markeer = (deel: { gelezen?: number; begrepen?: number }) => setGelezen({ [sectie]: { ...status, ...deel } })
   const hoofdstuk = HOOFDSTUKKEN.find((h) => h.secties.includes(s))
 
@@ -219,10 +224,10 @@ export function LeesSectie() {
       </header>
 
       <div style={{ fontSize: inst.lettergrootte }} className="break-words leading-relaxed">
-        <Blokken sectie={sectie} blokken={s.blokken} zin={zin} notities={notities} setNotitie={(k, n) => setNotities({ [k]: n })} />
+        <Blokken sectie={sectie} blokken={s.blokken} zin={zin} notities={notities} setNotitie={(k, n) => setNotities({ [k]: n })} videosNaBlok={naBlok} />
       </div>
 
-      <VideoUitleg videos={videosVoorSectie(sectie)} />
+      <VideoUitleg videos={onderaan} />
 
       <section className="card space-y-3">
         <h2 className="text-lg font-semibold">Oefen dit stuk</h2>

@@ -377,6 +377,64 @@ const VERFIJN: Record<string, VideoVerwijzing[]> = {
     verfijn(ETC_1, { start: 293, bij: 'Complex I (NADH-dehydrogenase)', dekt: 'De complexen I tot en met IV, het pompen van protonen en de gradiënt.', mist: 'ΔG°′ = −nFΔE₀′ en de reductiepotentialen: niet in de hoofdstukindeling.' }),
     verfijn(ETC_OVER, { dekt: 'Overzicht van de keten en, vanaf 26:05, de berekening van de ATP-opbrengst.' }),
   ],
+  // Celbiologie: de transportvideo's leggen het mechanisme uit, de formules en rekenvoorbeelden uit de samenvatting zitten er niet in.
+  'cb3-eenvoudige-diffusie-random-walk': [
+    { ...v(TRANSPORT, TRANSPORT_TITEL + ': eenvoudige diffusie', 31, 637), bij: 'Brownse b', dekt: 'Eenvoudige diffusie: wat het is en wat de snelheid bepaalt.', mist: 'De formule voor de gemiddelde afstand (√(2Dt)) en het rekenvoorbeeld met glucose: niet in de hoofdstukindeling.' },
+  ],
+  'cb3-macroscopische-diffusie-eerste-wet': [
+    { ...v(TRANSPORT, TRANSPORT_TITEL + ': eenvoudige diffusie', 31, 637), bij: 'eerste wet van Fick', dekt: 'Eenvoudige diffusie: wat het is en wat de snelheid bepaalt.', mist: 'De wet van Fick (J = −D·dC/dx), de partitiecoëfficiënt en permeabiliteit, en de gaswisseling in de long: niet in de hoofdstukindeling.' },
+  ],
+  'cb3-geladen-deeltjes-elektrochemische-gradient': [
+    { ...v(RUSTPOTENTIAAL, 'Resting Membrane, Graded & Action Potentials: Nernst-potentiaal', 743, 1024), bij: 'De wet van Fick houdt', dekt: 'Het berekenen van de Nernst-potentiaal.', mist: 'ΔG = RT·ln(Cᵢ/Cₒ) + zFVₘ en de voorbeelden met K⁺ en Na⁺: niet in de hoofdstukindeling.' },
+  ],
+  'cb3-eigenschappen-carriertransport-specificiteit-saturatie': [
+    { ...v(TRANSPORT, TRANSPORT_TITEL + ': gefaciliteerde diffusie', 637, 1606), bij: 'Omdat er een eiwit', dekt: 'Gefaciliteerde diffusie: kanalen en carriers.', mist: 'De Michaelis-Menten-formule voor transport en de oefening over Vmax en Km: niet in de hoofdstukindeling.' },
+    { ...MM, bij: 'Hier is v de', dekt: 'Dezelfde formule, uitgelegd voor enzymen: de afleiding en wat Km zegt over affiniteit.', mist: 'Toepassing op transporters: de formule is hetzelfde, de uitleg gaat over enzymen.' },
+  ],
+  'cb3-primair-actief-transport-pompen': [
+    { ...v(TRANSPORT, TRANSPORT_TITEL + ': primair actief transport', 1606, 2397), bij: 'Post-Albers', dekt: 'Primair actief transport, met de Na⁺/K⁺-pomp.', mist: 'ABC-transporters en multidrugresistentie (MDR1), V- en F-type pompen: niet in de hoofdstukindeling.' },
+  ],
+  'cb3-toepassing-glucose-vochtopname-dunne': [
+    { ...v(TRANSPORT, TRANSPORT_TITEL + ': secundair actief transport', 2397, 3429), bij: 'darmepitheel', dekt: 'Secundair actief transport, onder meer de Na⁺/glucose-cotransporter.', mist: 'De berekening tot welke luminale concentratie glucose wordt opgenomen (formule met n en Vₘ) en het gekoppelde vochttransport: niet in de hoofdstukindeling.' },
+  ],
+  'cb3-evenwichtspotentiaal': [
+    { ...v(RUSTPOTENTIAAL, 'Resting Membrane, Graded & Action Potentials: Nernst-potentiaal', 743, 1024), bij: 'Stel ΔG', dekt: 'Het berekenen van de Nernst-potentiaal.', mist: 'De afleiding uit ΔG = 0 en het condensator-argument (hoeveel ionen moeten bewegen): niet in de hoofdstukindeling.' },
+  ],
+  'cb3-rustpotentiaal': [
+    { ...v(RUSTPOTENTIAAL, 'Resting Membrane, Graded & Action Potentials: rustmembraanpotentiaal', 36, 743), bij: 'Vₘ verandert zolang', dekt: 'De rustmembraanpotentiaal.', mist: 'De formule met gewogen conductanties (Eₘ = Σ g·E / Σ g) en de oefening met kanalen en γ: niet in de hoofdstukindeling.' },
+  ],
+  // Anatomie: de modelvideo's zijn kort en lopen over het hele onderwerp; de details per structuur (origo, insertie, innervatie) staan in de samenvatting.
+  'an2-2-5-myologie-rugspieren': [
+    { ...v('ZpJFOn-9NCs', 'Muscles of the back: anatomy model'), dekt: 'De rugspieren aan een anatomisch model (± 11 min, geen hoofdstukken).', mist: 'Origo, insertie en innervatie per spier staan alleen in de samenvatting.' },
+  ],
+  'an3-3-1-osteologie-syndesmologie': [
+    { ...v('tdlmHi0n0Ss', 'Hip bone & pelvis'), dekt: 'Het heupbeen en het bekken aan een model (± 5 min, geen hoofdstukken).', mist: 'De details van de ligamenten van de bekkenwand en het verschil tussen man en vrouw staan alleen in de samenvatting.' },
+  ],
+  'an3-3-2-bekkenbodem': [
+    { ...v('LVazkGgtlfA', 'Muscles of the male and female pelvic floor: model'), dekt: 'De bekkenbodemspieren bij man en vrouw aan een model (± 4 min, geen hoofdstukken).', mist: 'Origo, insertie en innervatie per spier staan alleen in de samenvatting.' },
+  ],
+  'an8-spieren-hals-nek': [
+    { ...v('F_O0Rj3IWn8', 'Muscles of the head & neck: anatomy model'), dekt: 'De spieren van hoofd en hals aan een model (± 10 min, geen hoofdstukken).', mist: 'Origo, insertie en innervatie per spier staan alleen in de samenvatting.' },
+  ],
+  'an7-schuine-buikspieren': [
+    { ...v('QisaWVtTC4E', 'Muscles of the thorax & abdomen: abdominal wall muscles', 487), bij: 'M. obliquus externus abdominis', dekt: 'De buikwandspieren, oppervlakkig en diep (vanaf 8:07).', mist: 'De rectusschede en de fascia transversalis: niet in de hoofdstukindeling.' },
+  ],
+  'an2-2-6-zenuwstelsel-rug': [
+    { ...v('6XtPzcXAqBc', 'Spinal cord and spinal nerves: overview and segments', 0, 377), bij: 'Indeling van het zenuwstelsel', dekt: 'Inleiding en de segmenten van het ruggenmerg.' },
+    { ...v('6XtPzcXAqBc', 'Spinal cord and spinal nerves: aantal zenuwen, einde en verdikkingen', 377, 1056), bij: 'Nummering en de cauda equina', dekt: 'Spinale zenuwen en hun aantal, de terminale structuren en de verdikkingen van het ruggenmerg.' },
+    { ...v('6XtPzcXAqBc', 'Spinal cord and spinal nerves: de spinale zenuw', 1763, 2080), bij: 'De spinale zenuw', dekt: 'De bouw van een spinale zenuw.', mist: 'De zenuwen per niveau (cervicaal, thoracaal, lumbaal) en de plexus lumbalis: niet in de hoofdstukindeling.' },
+  ],
+  'an3-3-3-zenuwstelsel-bekken': [
+    { ...v('f7Zig8eBCqY', 'Sacral plexus: de takken', 0, 1232), bij: 'De plexus sacralis', dekt: 'De takken: n. glutealis superior en inferior, n. obturatorius internus, n. cutaneus femoris posterior, n. ischiadicus met n. tibialis en n. fibularis communis, en de zenuw naar de m. piriformis.', mist: 'De pathologie van de gluteale zenuwen en het cauda-equinasyndroom: niet in de hoofdstukindeling.' },
+    { ...v('f7Zig8eBCqY', 'Sacral plexus: de n. pudendus', 1232, 1452), bij: 'De n. pudendus', dekt: 'De n. pudendus.' },
+    { ...v('f7Zig8eBCqY', 'Sacral plexus: de plexus coccygeus', 1452, 1523), bij: 'De plexus coccygeus', dekt: 'De plexus coccygeus.' },
+  ],
+  'an8-schedel': [
+    { ...v('qKz3LmaxKuE', 'Skull anatomy: os frontale', 126, 249), bij: 'Vooraanzicht', dekt: 'Het os frontale.' },
+    { ...v('qKz3LmaxKuE', 'Skull anatomy: os zygomaticum, maxilla en neusholte', 1275, 1640), bij: 'Vooraanzicht', dekt: 'Het jukbeen en de jukboog, de maxilla en de neusholte.' },
+    { ...v('qKz3LmaxKuE', 'Skull anatomy: mandibula', 1640, 1925), bij: 'De mandibula in detail', dekt: 'De mandibula en een samenvatting ervan.', mist: 'Het kaakgewricht (articulatio temporomandibularis): niet in de hoofdstukindeling.' },
+    { ...v('qKz3LmaxKuE', 'Skull anatomy: schedelbasis, os temporale, sphenoidale en ethmoidale', 358, 1275), bij: 'Onderaanzicht en schedelbasis', dekt: 'De schedelbasis, het os temporale, het os sphenoidale (foramina en markeringen) en het os ethmoidale.', mist: 'De twaalf hersenzenuwen: niet in de hoofdstukindeling.' },
+  ],
 }
 Object.assign(VIDEOS, VERFIJN)
 

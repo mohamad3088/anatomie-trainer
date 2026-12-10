@@ -33,16 +33,19 @@ describe('video-koppelingen', () => {
 })
 
 describe('video’s bij een onderdeel van een sectie (`bij`)', () => {
-  it('vinden hun onderdeel in de samenvatting van biochemie', async () => {
-    const { plaatsVideos } = await import('./biochemie/ui/videoPlaats')
-    const { SECTIES } = await import('./biochemie/inhoud')
+  it('vinden hun onderdeel in de samenvatting van het eigen vak', async () => {
+    const { plaatsVideos } = await import('./videoPlaats')
+    const blokken = new Map<string, never[]>()
+    for (const d of [anatomie, biochemie, celbiologie, histologie, psychologie]) {
+      const h = (Array.isArray(d) ? d : (d as { hoofdstukken?: unknown[] }).hoofdstukken ?? []) as { secties?: { id: string; blokken: never[] }[] }[]
+      for (const c of h) for (const s of c.secties ?? []) blokken.set(s.id, s.blokken)
+    }
     for (const [sectie, lijst] of Object.entries(VIDEOS)) {
       const metBij = lijst.filter((x) => x.bij)
       if (metBij.length === 0) continue
-      const s = SECTIES.get(sectie)
-      expect(s, `${sectie} moet een biochemiesectie zijn`).toBeTruthy()
-      const { onderaan } = plaatsVideos(s!.blokken, metBij)
-      expect(onderaan.map((x) => x.bij), sectie).toEqual([])
+      const b = blokken.get(sectie)
+      expect(b, `${sectie} bestaat`).toBeTruthy()
+      expect(plaatsVideos(b!, metBij).onderaan.map((x) => x.bij), sectie).toEqual([])
     }
   })
 })
