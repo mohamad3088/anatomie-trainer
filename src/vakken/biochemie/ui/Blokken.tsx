@@ -1,5 +1,6 @@
 // Alle blokken van een sectie, precies in de volgorde en bewoording van de samenvatting.
-import { useState, type ReactNode } from 'react'
+import { Fragment, useState, type ReactNode } from 'react'
+import VideoUitleg, { type VideoVerwijzing } from '../../../components/VideoUitleg'
 import { plat, type Blok } from '../inhoud'
 import type { Notities } from '../opslag'
 import Tekst from './Tekst'
@@ -48,9 +49,11 @@ type Props = {
   notities?: Notities
   setNotitie?: (sleutel: string, n: { tekst?: string; gemarkeerd?: boolean }) => void
   links?: boolean
+  /** Video's die onder een bepaald blok horen (zie `plaatsVideos`). */
+  videosNaBlok?: Map<number, VideoVerwijzing[]>
 }
 
-export default function Blokken({ sectie, blokken, zin, onBegrip, notities, setNotitie, links }: Props) {
+export default function Blokken({ sectie, blokken, zin, onBegrip, notities, setNotitie, links, videosNaBlok }: Props) {
   const [bewerk, setBewerk] = useState<number | null>(null)
   const t = (tekst: string) => <Tekst tekst={tekst} zin={zin} onBegrip={onBegrip} links={links} />
 
@@ -98,7 +101,8 @@ export default function Blokken({ sectie, blokken, zin, onBegrip, notities, setN
         const sleutel = `${sectie}:${i}`
         const n = notities?.[sleutel]
         return (
-          <div key={i} className={`group relative ${n?.gemarkeerd ? '-mx-2 rounded-lg bg-yellow-100/70 px-2 py-1 dark:bg-yellow-500/10' : ''}`}>
+          <Fragment key={i}>
+          <div className={`group relative ${n?.gemarkeerd ? '-mx-2 rounded-lg bg-yellow-100/70 px-2 py-1 dark:bg-yellow-500/10' : ''}`}>
             {inhoud(b)}
             {setNotitie && (
               <div className="flex justify-end gap-1 text-sm opacity-40 focus-within:opacity-100 group-hover:opacity-100">
@@ -112,6 +116,8 @@ export default function Blokken({ sectie, blokken, zin, onBegrip, notities, setN
               n?.tekst && <p className="whitespace-pre-line rounded-lg border border-dashed border-teal-500 px-2 py-1 text-sm">📝 {n.tekst}</p>
             )}
           </div>
+          {videosNaBlok?.get(i) && <VideoUitleg videos={videosNaBlok.get(i)!} compact zonderTitel />}
+          </Fragment>
         )
       })}
     </div>

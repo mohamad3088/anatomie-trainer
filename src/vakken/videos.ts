@@ -333,6 +333,53 @@ for (const [id, lijst] of [...Object.entries(EXTRA), ...Object.entries(EXTRA2)])
   VIDEOS[id] = [...bestaand, ...lijst.filter(x => !bestaand.some(b => b.id === x.id && b.start === x.start))]
 }
 
+// Verfijning per sectie: waar de video past (`bij`), wat hij behandelt (`dekt`) en wat van de samenvatting er níét in zit (`mist`).
+// `dekt` en `mist` zijn gebaseerd op de hoofdstukindeling/beschrijving op YouTube, niet op het volledige transcript. Een lijst hier vervangt de lijst van die sectie.
+const ZUURBASE = 'jdmHjFp_35I'
+const HH_OEFENING = '7BU2yTYKm0c'
+const THERMO = '8N1BxHgsoOw'
+const verfijn = (b: VideoVerwijzing, x: Partial<VideoVerwijzing>): VideoVerwijzing => ({ ...b, ...x })
+const VERFIJN: Record<string, VideoVerwijzing[]> = {
+  'h2-s3': [
+    { ...pd(ZUURBASE, 'Zuur-base-evenwichten en buffers'), start: 163, bij: 'log ([A', dekt: 'Buffers en de Henderson-Hasselbalch-vergelijking (algemene scheikunde).', mist: 'De koppeling met biologische groepen: die staat alleen in de samenvatting.' },
+    { ...pd(HH_OEFENING, 'Henderson-Hasselbalch: rekenvoorbeeld'), bij: 'log ([A', dekt: 'Eén berekening met de Henderson-Hasselbalch-vergelijking, stap voor stap.' },
+  ],
+  'h3-s2': [
+    { ...pd('J6R8zDAl_vw', 'Aminozuren: bouw'), start: 56, einde: 141, bij: 'α-koolstofatoom', dekt: 'De bouw van een aminozuur.' },
+    { ...pd(ZUURBASE, 'Zuur-base-evenwichten en buffers'), start: 163, bij: 'zwitterionen', dekt: 'Buffers en de Henderson-Hasselbalch-vergelijking (algemene scheikunde).', mist: 'De toepassing op de carboxyl- en aminogroep van aminozuren (pKa ≈ 2 en ≈ 9): alleen in de samenvatting.' },
+    { ...pd(HH_OEFENING, 'Henderson-Hasselbalch: rekenvoorbeeld'), bij: 'zwitterionen', dekt: 'Eén berekening met de Henderson-Hasselbalch-vergelijking, stap voor stap.' },
+    { ...pd('EweuU2fEgjw', 'Protein structure'), dekt: 'Primaire tot en met quaternaire eiwitstructuur.', mist: 'De eigenschappen van aminozuren en de lading bij een bepaalde pH.' },
+  ],
+  'h3-s3': [
+    { ...pd('J6R8zDAl_vw', 'Amino acids'), dekt: 'De bouw van een aminozuur, essentiële en niet-essentiële aminozuren, en pH en polymerisatie.', mist: 'De twintig aminozuren afzonderlijk en de pKa van histidine.' },
+  ],
+  'h5-s5': [
+    { ...pd(THERMO, 'Gibbs-vrije energie en spontaniteit'), start: 223, einde: 431, bij: 'T is in kelvin', dekt: 'Gibbs-vrije energie en spontaniteit, spontane orde (zeep) en een controlevraag.', mist: 'Voorbeelden uit de cel (oxidatie van glucose, eiwitvouwing).' },
+    { ...pd('fICs5vjBuX0', 'Rekenvoorbeeld: de vrije-energieverandering berekenen'), bij: 'T is in kelvin', dekt: 'ΔG berekenen uit ΔH, ΔS en de temperatuur.' },
+  ],
+  'h5-s7': [
+    { ...pd('1GiZzCzmO5Q', 'Chemisch evenwicht en reactiequotiënt'), bij: 'prevailing', dekt: 'Evenwicht en reactiequotiënt (algemene scheikunde).', mist: 'ΔG′ = ΔG°′ + RT ln(…) en ΔG°′ = −RT ln K′eq: voor deze formules is geen video gevonden.' },
+  ],
+  'h5-s8': [
+    { ...pd('-6VyMFQ7rRo', 'ATP als energiemunt'), start: 130, bij: 'ATP + H₂O → ADP', dekt: 'ATP en cellulaire energie.', mist: 'Het optellen van ΔG°′-waarden (koppeling) en de regel van 1,36 kcal/mol: geen video gevonden.' },
+  ],
+  'h6-s8': [
+    verfijn(MM, { bij: 'Km is de substraatconcentratie', dekt: 'De afleiding van de Michaelis-Menten-vergelijking (steady state) en wat Km zegt over affiniteit.', mist: 'De Lineweaver-Burk-grafiek: zie de volgende video.' }),
+    verfijn(MM_LB, { bij: 'Lineweaver-Burk-grafiek', dekt: 'Michaelis-Menten-kinetiek en de Lineweaver-Burk-grafiek (volgens titel en beschrijving; geen hoofdstukken).' }),
+  ],
+  'h6-s9': [
+    verfijn(INHIB, { opmerking: undefined, start: 110, einde: 584, bij: 'Bij competitieve inhibitie', dekt: 'Competitieve inhibitie.' }),
+    verfijn(INHIB, { opmerking: undefined, start: 584, einde: 1103, bij: 'zuiver niet-competitieve', dekt: 'Niet-competitieve inhibitie.' }),
+    verfijn(INHIB, { opmerking: undefined, start: 1103, einde: 1640, bij: 'oncompetitieve', dekt: 'Oncompetitieve (unconcurrente) inhibitie.' }),
+    verfijn(INHIB, { opmerking: undefined, start: 1640, bij: 'Onomkeerbare inhibitoren', dekt: 'Onomkeerbare inhibitie.' }),
+  ],
+  'h10-s8': [
+    verfijn(ETC_1, { start: 293, bij: 'Complex I (NADH-dehydrogenase)', dekt: 'De complexen I tot en met IV, het pompen van protonen en de gradiënt.', mist: 'ΔG°′ = −nFΔE₀′ en de reductiepotentialen: niet in de hoofdstukindeling.' }),
+    verfijn(ETC_OVER, { dekt: 'Overzicht van de keten en, vanaf 26:05, de berekening van de ATP-opbrengst.' }),
+  ],
+}
+Object.assign(VIDEOS, VERFIJN)
+
 /** Begrippen waarbij een video past; de eerste regel die past wint (max. 2 video's per begrip). */
 const BEGRIP_REGELS: [RegExp, VideoVerwijzing[]][] = [
   [/glycolyse/i, [GLYCOLYSE, REG_GLYC]],

@@ -12,6 +12,12 @@ export interface VideoVerwijzing {
   kanaal: string
   /** Korte uitleg van wat je in dit stuk te zien krijgt. */
   opmerking?: string
+  /** Wat de video behandelt (volgens de hoofdstukindeling of beschrijving op YouTube). */
+  dekt?: string
+  /** Wat van dit onderdeel in de samenvatting níét in de video zit. */
+  mist?: string
+  /** Stukje tekst uit de sectie: de video verschijnt bij dat onderdeel in plaats van onderaan (alleen biochemie). */
+  bij?: string
 }
 
 export function tijd(sec: number): string {
@@ -72,6 +78,12 @@ export default function VideoUitleg({ videos, compact = false, zonderTitel = fal
               </button>
             )}
             {open !== i && v.opmerking && <p className="text-xs text-slate-500">{v.opmerking}</p>}
+            {(v.dekt || v.mist) && (
+              <p className="space-y-0.5 text-xs text-slate-500">
+                {v.dekt && <span className="block"><strong className="font-semibold text-slate-600 dark:text-slate-300">Behandelt:</strong> {v.dekt}</span>}
+                {v.mist && <span className="block"><strong className="font-semibold text-amber-700 dark:text-amber-400">Ontbreekt:</strong> {v.mist}</span>}
+              </p>
+            )}
           </li>
         ))}
       </ul>

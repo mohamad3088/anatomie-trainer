@@ -4,6 +4,7 @@ import { db } from '../../../lib/db'
 import { shuffle } from '../../../lib/questions'
 import SessieRunner from '../../../components/SessieRunner'
 import Blokken from '../ui/Blokken'
+import { plaatsVideos } from '../ui/videoPlaats'
 import VideoUitleg from '../../../components/VideoUitleg'
 import { videosVoorBegrip, videosVoorSectie } from '../../videos'
 import { BIO_SPECS, type BioSpec } from '../kaarten'
@@ -169,6 +170,7 @@ export function LeesSectie() {
   const vorige = VOLGORDE[i - 1]
   const volgende = VOLGORDE[i + 1]
   const status = gelezen[sectie] ?? {}
+  const { naBlok, onderaan } = plaatsVideos(s.blokken, videosVoorSectie(sectie))
   const markeer = (deel: { gelezen?: number; begrepen?: number }) => setGelezen({ [sectie]: { ...status, ...deel } })
 
   return (
@@ -188,10 +190,10 @@ export function LeesSectie() {
       </header>
 
       <div style={{ fontSize: inst.lettergrootte }} className="leading-relaxed">
-        <Blokken sectie={sectie} blokken={s.blokken} zin={zin} onBegrip={setBegrip} notities={notities} setNotitie={(k, n) => setNotities({ [k]: n })} />
+        <Blokken sectie={sectie} blokken={s.blokken} zin={zin} onBegrip={setBegrip} notities={notities} setNotitie={(k, n) => setNotities({ [k]: n })} videosNaBlok={naBlok} />
       </div>
 
-      <VideoUitleg videos={videosVoorSectie(sectie)} />
+      <VideoUitleg videos={onderaan} />
 
       {aantal > 0 && (
         <section className="card space-y-3">

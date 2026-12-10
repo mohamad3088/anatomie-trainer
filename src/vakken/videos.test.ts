@@ -31,3 +31,18 @@ describe('video-koppelingen', () => {
     expect(videosVoorBegrip('iets heel anders')).toEqual([])
   })
 })
+
+describe('video’s bij een onderdeel van een sectie (`bij`)', () => {
+  it('vinden hun onderdeel in de samenvatting van biochemie', async () => {
+    const { plaatsVideos } = await import('./biochemie/ui/videoPlaats')
+    const { SECTIES } = await import('./biochemie/inhoud')
+    for (const [sectie, lijst] of Object.entries(VIDEOS)) {
+      const metBij = lijst.filter((x) => x.bij)
+      if (metBij.length === 0) continue
+      const s = SECTIES.get(sectie)
+      expect(s, `${sectie} moet een biochemiesectie zijn`).toBeTruthy()
+      const { onderaan } = plaatsVideos(s!.blokken, metBij)
+      expect(onderaan.map((x) => x.bij), sectie).toEqual([])
+    }
+  })
+})
