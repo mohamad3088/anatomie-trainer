@@ -202,8 +202,9 @@ function NiveauBlok({ vak, kern }: { vak: string; kern: Kern }) {
   const [filter, setFilter] = useState<string>(kern.n_A > 0 ? "A" : "alles");
   const [, bijwerken] = useState(0);
   const [vr, setVr] = useState<Record<string, Vr> | null>(null);
+  const [vrFout, setVrFout] = useState(false);
   const [open, setOpen] = useState<string | null>(null);
-  useEffect(() => { void import("../data/oud-examen-vragen.json").then((m) => setVr((m.default as Record<string, Record<string, Vr>>)[vak])); }, [vak]);
+  useEffect(() => { void import("../data/oud-examen-vragen.json").then((m) => setVr((m.default as Record<string, Record<string, Vr>>)[vak] ?? {})).catch(() => setVrFout(true)); }, [vak]);
   const zichtbaar = rows.filter((r) => filter === "alles" || r.niveau === filter);
   const af = zichtbaar.filter((r) => leesVink(NIVEAU_SLEUTEL(r))).length;
   const tel = (f: string) => (f === "alles" ? rows.length : rows.filter((r) => r.niveau === f).length);
@@ -252,7 +253,7 @@ function NiveauBlok({ vak, kern }: { vak: string; kern: Kern }) {
                     </tr>
                     {open === k && (
                       <tr><td colSpan={7} className="rx-vragen">
-                        {vr === null ? "Laden…" : (r.q ?? []).map((id) => vr[id]).filter(Boolean).map((x, i) => (
+                        {vrFout ? "De vragen konden niet geladen worden. Ververs de pagina met Ctrl+F5 (of sluit de app en open ze opnieuw)." : vr === null ? "Laden…" : (r.q ?? []).map((id) => vr[id]).filter(Boolean).map((x, i) => (
                           <div key={i} className="rx-vraag">
                             <div className="rx-klein">{x.e} · vraag {x.n}</div>
                             <div>{x.v}</div>
