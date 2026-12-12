@@ -37,6 +37,11 @@ export const VAKKEN: VakInfo[] = [
     ],
   },
   {
+    id: "anatomie2", naam: "Anatomie II", kort: "Anatomie II", icon: "💪", basis: "/anatomie2", sessie: "/anatomie2",
+    uitleg: "Flashcards over de ledematen",
+    paginas: [{ to: "/anatomie2", label: "Flashcards", icon: "🃏", end: true }],
+  },
+  {
     id: "histologie", naam: "Histologie", kort: "Histo", icon: "🔬", basis: "/histo", sessie: "/histo/sessie",
     uitleg: "Preparaten herkennen en stellingen",
     paginas: [

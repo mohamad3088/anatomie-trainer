@@ -4,7 +4,6 @@ import { shuffle } from '../../../lib/questions'
 import { BUITEN_EXAMEN, clozeHtml, isDue, kaartId, laadAnki, metBasis, useBoek, type AnkiKaart, type IoKaart } from '../anki'
 
 type Modus = 'due' | 'nieuw' | 'alles'
-const ALLE_EXAMEN = '__examen'
 
 function Afbeelding({ k, antwoord, alles }: { k: IoKaart; antwoord: boolean; alles: boolean }) {
   return (
@@ -52,7 +51,8 @@ function Kaart({ k, omgedraaid, draai }: { k: AnkiKaart; omgedraaid: boolean; dr
   )
 }
 
-export default function Flashcards() {
+/** deel 1 = examenstof Anatomie I, deel 2 = de ledematen (Anatomie II). */
+export default function Flashcards({ deel }: { deel: 1 | 2 }) {
   const [alle, setAlle] = useState<AnkiKaart[] | null>(null)
   const [boek, zet, klaar] = useBoek()
   const [hoofdstuk, setHoofdstuk] = useState('')
@@ -73,11 +73,12 @@ export default function Flashcards() {
     if (k) { setRij([k]); setI(0); setOmgedraaid(false) }
   }, [alle, params])
 
-  const hoofdstukken = useMemo(() => [...new Set((alle ?? []).map((k) => k.h))].sort((a, b) => Number(BUITEN_EXAMEN.test(a)) - Number(BUITEN_EXAMEN.test(b)) || a.localeCompare(b)), [alle])
-  const soorten = useMemo(() => [...new Set((alle ?? []).map((k) => k.s).filter(Boolean))].sort(), [alle])
+  const vanDeel = useMemo(() => (alle ?? []).filter((k) => BUITEN_EXAMEN.test(k.h) === (deel === 2)), [alle, deel])
+  const hoofdstukken = useMemo(() => [...new Set(vanDeel.map((k) => k.h))].sort((a, b) => a.localeCompare(b)), [vanDeel])
+  const soorten = useMemo(() => [...new Set(vanDeel.map((k) => k.s).filter(Boolean))].sort(), [vanDeel])
   const pool = useMemo(
-    () => (alle ?? []).filter((k) => (hoofdstuk === ALLE_EXAMEN ? !BUITEN_EXAMEN.test(k.h) : !hoofdstuk || k.h === hoofdstuk) && (!soort || k.s === soort) && (!vorm || k.t === vorm)),
-    [alle, hoofdstuk, soort, vorm],
+    () => vanDeel.filter((k) => (!hoofdstuk || k.h === hoofdstuk) && (!soort || k.s === soort) && (!vorm || k.t === vorm)),
+    [vanDeel, hoofdstuk, soort, vorm],
   )
   const due = pool.filter((k) => boek[kaartId(k)] && isDue(boek[kaartId(k)])).length
   const nieuw = pool.filter((k) => !boek[kaartId(k)]).length
@@ -140,7 +141,7 @@ export default function Flashcards() {
 
   return (
     <div className="space-y-4">
-      <h1 className="text-2xl font-bold">Flashcards</h1>
+      <h1 className="text-2xl font-bold">{deel === 2 ? 'Anatomie II · Flashcards' : 'Flashcards'}</h1>
       {rij && (
         <div className="card text-center">
           <p className="font-semibold">Reeks klaar 🎉</p>
@@ -148,10 +149,10 @@ export default function Flashcards() {
         </div>
       )}
       <p className="text-sm text-slate-600 dark:text-slate-400">
-        De kaarten uit de Anki-deck “Anatomie ARMIK drive”: afbeeldingen waarop je de afgedekte structuur moet raden, en tekstkaarten met invulgaten. Deze herhaling staat los van de dagelijkse sessie. De kaarten over de bovenste en onderste ledematen horen bij Anatomie II en staan apart.
+        De kaarten uit de Anki-deck “Anatomie ARMIK drive”: afbeeldingen waarop je de afgedekte structuur moet raden, en tekstkaarten met invulgaten. Deze herhaling staat los van de dagelijkse sessie. {deel === 2 ? 'Hier staan de kaarten over de bovenste en onderste ledematen.' : <>De kaarten over de ledematen staan bij <Link className="underline" to="/anatomie2">Anatomie II</Link>.</>}
       </p>
       <div className="grid grid-cols-2 gap-3">
-        {keuze('Hoofdstuk', hoofdstuk, setHoofdstuk, [['', 'Alles (alle 3343 kaarten)'], [ALLE_EXAMEN, 'Alleen examenstof Anatomie I (zonder ledematen)'], ...hoofdstukken.map((h) => [h, h] as [string, string])])}
+        {keuze('Hoofdstuk', hoofdstuk, setHoofdstuk, [['', `Alle hoofdstukken (${vanDeel.length} kaarten)`], ...hoofdstukken.map((h) => [h, h.replace(BUITEN_EXAMEN, '').trim()] as [string, string])])}
         {keuze('Soort', soort, setSoort, [['', 'Alle'], ...soorten.map((s) => [s, s] as [string, string])])}
         {keuze('Type kaart', vorm, setVorm, [['', 'Alle'], ['io', 'Afbeelding (masker)'], ['cl', 'Tekst (invullen)']])}
         {keuze('Welke kaarten', modus, (v) => setModus(v as Modus), [['due', `Te herhalen (${due})`], ['nieuw', `Nieuwe (${nieuw})`], ['alles', `Alles (${pool.length})`]])}
@@ -159,7 +160,7 @@ export default function Flashcards() {
       <label className="block w-40 text-sm">Aantal kaarten<input type="number" min={1} max={500} className="input mt-1" value={aantal} onChange={(e) => setAantal(Math.max(1, Number(e.target.value) || 20))} /></label>
       <button className="btn btn-primary !px-8 !py-3" disabled={!teDoen.length} onClick={start}>Start ({Math.min(aantal, teDoen.length)} kaarten)</button>
       {!teDoen.length && <p className="text-sm text-slate-500">Geen kaarten in deze selectie. Kies “Nieuwe” of “Alles”.</p>}
-      <p className="text-sm"><Link className="underline" to="/anatomie">Terug naar start</Link></p>
+      <p className="text-sm"><Link className="underline" to={deel === 2 ? '/' : '/anatomie'}>Terug naar start</Link></p>
     </div>
   )
 }

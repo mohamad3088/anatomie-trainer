@@ -6,7 +6,7 @@ import { maakCelVraag } from "../vakken/celbiologie/kaarten";
 import { maakHistoVraag } from "../vakken/histologie/kaarten";
 import { maakPsyVraag } from "../vakken/psychologie/kaarten";
 
-export type Vak = "anatomie" | "biochemie" | "celbiologie" | "histologie" | "psychologie";
+export type Vak = "anatomie" | "anatomie2" | "biochemie" | "celbiologie" | "histologie" | "psychologie";
 
 export const BIO_PREFIX = "bc:";
 export const isBioKaart = (id: string) => id.startsWith(BIO_PREFIX);

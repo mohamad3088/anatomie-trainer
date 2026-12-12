@@ -37,6 +37,7 @@ Vite + React + TypeScript, Tailwind v4 (`@tailwindcss/vite`), Dexie (IndexedDB),
 ## Anatomie: samenvatting en startpagina
 - Zelfde layout als de andere vakken: `pages/Home.tsx` (`/anatomie`) en Lezen onder `/anatomie/lezen` (`src/vakken/anatomie/`). Vraaggenerator en inhoud blijven in `src/lib` en `src/content`.
 - `inhoud/samenvatting.json` + `public/figs-anatomie/` komen uit `scripts/anat/extract_samenvatting.py` (bron: `Anatomie I - Samenvatting.pdf`, alleen lezen). Leesstatus en notities in `kv` onder `anat:*`.
+- Flashcards uit een Anki-deck (`scripts/anat/anki_import.py` → `inhoud/anki.json`, `public/figs-anki/`). `/anatomie/flashcards` toont Anatomie I; de kaarten over de ledematen staan in het vak **Anatomie II** (`/anatomie2`, alleen flashcards). Voortgang van beide in `kv` `anat:ak`.
 
 ## Biochemie (`src/vakken/biochemie/`)
 - Kern gedeeld: zelfde `Vraag`-formaat, `VraagRunner`, FSRS en Dexie (versie 1, ongewijzigd). `src/lib/vakken.ts` scheidt de vakken: biochemiekaarten beginnen met `bc:`, hoofdstukcodes met `BC`; `useKaarten` geeft standaard alleen anatomie. Instellingen, leesstatus en notities staan in `kv` onder `bio:*`.

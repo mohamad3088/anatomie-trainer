@@ -82,7 +82,8 @@ export default function App() {
           <Route path="/anatomie/lezen" element={<AnatInhoud />} />
           <Route path="/anatomie/lezen/:sectie" element={<AnatLeesSectie />} />
           <Route path="/anatomie/grote-lijn" element={<AnatGroteLijn />} />
-          <Route path="/anatomie/flashcards" element={<Flashcards />} />
+          <Route path="/anatomie/flashcards" element={<Flashcards key="1" deel={1} />} />
+          <Route path="/anatomie2" element={<Flashcards key="2" deel={2} />} />
           <Route path="/sessie" element={<SessiePage />} />
           <Route path="/leren" element={<LerenPage />} />
           <Route path="/oefenen" element={<OefenenPage />} />

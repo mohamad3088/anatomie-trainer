@@ -1,11 +1,12 @@
 // "Mijn vakken": het startscherm. Per vak wat er vandaag te doen is en hoever je staat.
-import { useMemo } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { Link } from "react-router-dom";
 import { useApp } from "../state";
 import { useKaarten, vandaagStart } from "../lib/hooks";
 import { planSessie } from "../lib/sessie";
 import { berekenPlanning } from "../lib/planning";
 import type { Vak } from "../lib/vakken";
+import { BUITEN_EXAMEN, kaartId, laadAnki, useBoek } from "../vakken/anatomie/anki";
 import { VAKKEN, type VakInfo } from "../vakken/register";
 import { BIO_SPECS } from "../vakken/biochemie/kaarten";
 import { planBio, useBioInstellingen, useLeesStatus } from "../vakken/biochemie/opslag";
@@ -16,8 +17,8 @@ import { planCel, useCelInstellingen } from "../vakken/celbiologie/opslag";
 import { HISTO_SPECS } from "../vakken/histologie/kaarten";
 import { planHisto, useHistoInstellingen } from "../vakken/histologie/opslag";
 
-/** null zolang er nog geladen wordt */
-type Stand = { vandaag: number; gestart: number; totaal: number; dagen: number } | null;
+/** null zolang er nog geladen wordt; dagen is null voor een vak zonder examenplanning */
+type Stand = { vandaag: number; gestart: number; totaal: number; dagen: number | null } | null;
 
 function stand(vandaag: number, ids: string[], gestarteIds: string[], examendatum: string, startdatum: string): Stand {
   const alle = new Set(ids);
@@ -77,8 +78,16 @@ function usePsy(): Stand {
   }, [klaar, instKlaar, kaarten, inst]);
 }
 
+/** Anatomie II heeft alleen flashcards: geen dagelijkse sessie en geen examendatum. */
+function useAnatomie2(): Stand {
+  const [ids, setIds] = useState<string[] | null>(null);
+  const [boek, , klaar] = useBoek();
+  useEffect(() => { void laadAnki().then((k) => setIds(k.filter((x) => BUITEN_EXAMEN.test(x.h)).map(kaartId))); }, []);
+  return ids && klaar ? { vandaag: 0, gestart: ids.filter((id) => boek[id]).length, totaal: ids.length, dagen: null } : null;
+}
+
 /** Een nieuw vak moet hier zijn stand aanleveren; TypeScript dwingt dat af. */
-const STAND: Record<Vak, () => Stand> = { anatomie: useAnatomie, biochemie: useBio, celbiologie: useCel, histologie: useHisto, psychologie: usePsy };
+const STAND: Record<Vak, () => Stand> = { anatomie: useAnatomie, anatomie2: useAnatomie2, biochemie: useBio, celbiologie: useCel, histologie: useHisto, psychologie: usePsy };
 
 function VakKaart({ vak }: { vak: VakInfo }) {
   const useStand = STAND[vak.id];
@@ -98,15 +107,19 @@ function VakKaart({ vak }: { vak: VakInfo }) {
         <div className="h-2 overflow-hidden rounded-full bg-slate-100 dark:bg-slate-700" role="progressbar" aria-valuenow={procent} aria-valuemin={0} aria-valuemax={100} aria-label={`Voortgang ${vak.naam}`}>
           <div className="h-full rounded-full bg-teal-600" style={{ width: `${procent}%` }} />
         </div>
-        <p className="mt-1 text-xs text-slate-500 dark:text-slate-400">{s ? `${s.gestart} van ${s.totaal} kaarten gestart · examen over ${s.dagen} dagen` : "Laden…"}</p>
+        <p className="mt-1 text-xs text-slate-500 dark:text-slate-400">{s ? `${s.gestart} van ${s.totaal} kaarten gestart${s.dagen === null ? "" : ` · examen over ${s.dagen} dagen`}` : "Laden…"}</p>
       </div>
       <div className="mt-auto flex gap-2">
+        {vak.id === "anatomie2" ? (
+          <Link to={vak.basis} className="btn flex-1">Flashcards openen</Link>
+        ) : (<>
         {s && s.vandaag > 0 ? (
           <Link to={vak.sessie} className="btn btn-primary flex-1">Start sessie · {s.vandaag}</Link>
         ) : (
           <Link to={vak.basis} className="btn flex-1">{s ? "Vandaag klaar 🎉" : "Openen"}</Link>
         )}
         <Link to={vak.paginas.find((p) => p.label === "Oefenen")?.to ?? vak.basis} className="btn">Oefenen</Link>
+        </>)}
       </div>
     </li>
   );
