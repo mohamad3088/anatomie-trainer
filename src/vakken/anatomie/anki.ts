@@ -16,8 +16,9 @@ export const kaartId = (k: AnkiKaart) => `ak:${k.i}`
 export const BUITEN_EXAMEN = /\(Anatomie II\)$/
 
 export async function laadAnki(): Promise<AnkiKaart[]> {
-  const m = await import('./inhoud/anki.json')
-  return (m.default as unknown as { kaarten: AnkiKaart[] }).kaarten
+  const [m, rug] = await Promise.all([import('./inhoud/anki.json'), import('./inhoud/rugzenuwen.json')])
+  // rugzenuwen.json: zelf gemaakte maskerkaarten uit de slides (scripts/anat/rugzenuwen/)
+  return [...(m.default as unknown as { kaarten: AnkiKaart[] }).kaarten, ...(rug.default as unknown as { kaarten: AnkiKaart[] }).kaarten]
 }
 
 /** Cloze: {{c1::antwoord}} of {{c1::antwoord::hint}} verbergen of tonen. */

@@ -5,7 +5,8 @@ import { clozeHtml, isDue, laadAnki, volgende } from "./anki";
 describe("flashcards uit de Anki-deck", () => {
   it("bevat alle kaarten met bestaande afbeeldingen en geldige maskers", async () => {
     const k = await laadAnki();
-    expect(k.length).toBe(3343);
+    expect(k.length).toBe(3343 + 279);
+    expect(k.filter((x) => x.h === 'De rug' && x.s === 'Zenuwen').length).toBe(279);
     // gedraaide maskers en vaste labels blijven bewaard
     expect(k.some((x) => x.t === "io" && x.v.some((r) => r.length === 7))).toBe(true);
     expect(k.some((x) => x.t === "io" && x.lab)).toBe(true);

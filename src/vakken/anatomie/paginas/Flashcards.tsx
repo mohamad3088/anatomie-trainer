@@ -149,7 +149,7 @@ export default function Flashcards({ deel }: { deel: 1 | 2 }) {
         </div>
       )}
       <p className="text-sm text-slate-600 dark:text-slate-400">
-        De kaarten uit de Anki-deck “Anatomie ARMIK drive”: afbeeldingen waarop je de afgedekte structuur moet raden, en tekstkaarten met invulgaten. Deze herhaling staat los van de dagelijkse sessie. {deel === 2 ? 'Hier staan de kaarten over de bovenste en onderste ledematen.' : <>De kaarten over de ledematen staan bij <Link className="underline" to="/anatomie2">Anatomie II</Link>.</>}
+        De kaarten uit de Anki-deck “Anatomie ARMIK drive”: afbeeldingen waarop je de afgedekte structuur moet raden, en tekstkaarten met invulgaten. Deze herhaling staat los van de dagelijkse sessie. {deel === 2 ? 'Hier staan de kaarten over de bovenste en onderste ledematen.' : <>De zenuwen van de rug (Hoofdstuk “De rug”, Soort “Zenuwen”) zijn gemaakt uit de slides van Prof. Moke, in dezelfde stijl. De kaarten over de ledematen staan bij <Link className="underline" to="/anatomie2">Anatomie II</Link>.</>}
       </p>
       <div className="grid grid-cols-2 gap-3">
         {keuze('Hoofdstuk', hoofdstuk, setHoofdstuk, [['', `Alle hoofdstukken (${vanDeel.length} kaarten)`], ...hoofdstukken.map((h) => [h, h.replace(BUITEN_EXAMEN, '').trim()] as [string, string])])}
