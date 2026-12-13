@@ -10,6 +10,7 @@ import { beoordeel, voorstelRating, VRAAGTYPE_LABEL, type Beoordeling, type Ctx,
 import { beoordeelOpenAntwoord } from "../lib/claude";
 import { RATING_LABEL } from "../lib/srs";
 import VideoUitleg from "./VideoUitleg";
+import NefroBeeld from "../vakken/nefro/ui/Beeld";
 import { videosVoorSectie } from "../vakken/videos";
 
 export type InvoerState = { tekst: string; tekst2: string; keuze: string | null; keuzes: string[]; volgorde: string[]; serie: string[]; check: boolean[]; matrix: (string | null)[]; klik: { x: number; y: number; ratio: number } | null; getoond: boolean };
@@ -264,6 +265,7 @@ export default function VraagRunner({ vraag, ctx, onKlaar, fsrsKnoppen = true, e
       {v.celVisual && <CelVisueel visual={v.celVisual} />}
       {v.histoBeelden && <Fotos beelden={v.histoBeelden} zonderMaskers={gecheckt} />}
       {v.psyVisual && <PsyVisueel visual={v.psyVisual} />}
+      {v.nefroBeeld && <NefroBeeld key={v.kaartId} beeld={v.nefroBeeld} zonderMaskers={gecheckt} />}
       <VraagInvoer vraag={v} st={st} set={set} vergrendeld={gecheckt} />
       {gecheckt && v.vorm === "serie" && <SerieFeedback vraag={v} teksten={st.serie} />}
       {gecheckt && bespreek && (

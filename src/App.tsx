@@ -42,6 +42,12 @@ import { WerkzittingOverzicht, WerkzittingPreparaat } from "./vakken/histologie/
 import Kijkwijzer from "./vakken/histologie/paginas/Kijkwijzer";
 import HistoEditor from "./vakken/histologie/paginas/Editor";
 import type { Vak } from "./lib/vakken";
+import NefroStart from "./vakken/nefro/paginas/Start";
+import NefroSessie from "./vakken/nefro/paginas/Sessie";
+import { GroteLijn as NefroGroteLijn, Inhoudstafel as NefroInhoud, LeesSectie as NefroLeesSectie } from "./vakken/nefro/paginas/Lezen";
+import NefroOefenen from "./vakken/nefro/paginas/Oefenen";
+import NefroExamen from "./vakken/nefro/paginas/Examen";
+import NefroRapport from "./vakken/nefro/paginas/Rapport";
 import { GroteLijn as AnatGroteLijn, Inhoudstafel as AnatInhoud, LeesSectie as AnatLeesSectie } from "./vakken/anatomie/paginas/Lezen";
 import Flashcards from "./vakken/anatomie/paginas/Flashcards";
 import Home from "./pages/Home";
@@ -100,6 +106,15 @@ export default function App() {
           <Route path="/bio/videos" element={<VideosPage vak="biochemie" />} />
           <Route path="/cel/videos" element={<VideosPage vak="celbiologie" />} />
           <Route path="/psy/videos" element={<VideosPage vak="psychologie" />} />
+          <Route path="/nefro" element={<NefroStart />} />
+          <Route path="/nefro/sessie" element={<NefroSessie />} />
+          <Route path="/nefro/lezen" element={<NefroInhoud />} />
+          <Route path="/nefro/lezen/:sectie" element={<NefroLeesSectie />} />
+          <Route path="/nefro/grote-lijn" element={<NefroGroteLijn />} />
+          <Route path="/nefro/oefenen" element={<NefroOefenen />} />
+          <Route path="/nefro/examen" element={<NefroExamen />} />
+          <Route path="/nefro/rapport" element={<NefroRapport />} />
+          <Route path="/nefro/videos" element={<VideosPage vak="nefro" />} />
           <Route path="/histo" element={<HistoStart />} />
           <Route path="/histo/sessie" element={<HistoSessie />} />
           <Route path="/histo/lezen" element={<HistoInhoud />} />

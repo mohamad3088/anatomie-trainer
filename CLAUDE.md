@@ -1,6 +1,6 @@
 # Anatomie Trainer — projectgids (voor volgende sessies)
 
-Persoonlijke, **lokale** leer- en examenwebsite voor Anatomie I, Histologie, Biochemie, Celbiologie en Psychologie voor artsen, 1e bachelor Geneeskunde KU Leuven. De figuren komen uit beschermde atlassen (Gray's, Sobotta, Delaere): **publiek gedeployed op GitHub Pages met uitdrukkelijke toestemming van de gebruiker**. Interface volledig in het Nederlands.
+Persoonlijke, **lokale** leer- en examenwebsite voor Anatomie I, Histologie, Biochemie, Celbiologie en Psychologie voor artsen (1e bachelor) en Nier en urinewegen (2e bachelor), Geneeskunde KU Leuven. De figuren komen uit beschermde atlassen (Gray's, Sobotta, Delaere): **publiek gedeployed op GitHub Pages met uitdrukkelijke toestemming van de gebruiker**. Interface volledig in het Nederlands.
 
 ## Regels
 - Werk enkel in `anatomie-trainer/`. Bronnen staan in `../histologie en anatomie 1/` (alleen lezen); ruwe biochemiebronnen in `bronnen/` (gitignored, nooit online).
@@ -79,6 +79,15 @@ Vite + React + TypeScript, Tailwind v4 (`@tailwindcss/vite`), Dexie (IndexedDB),
 - **H10 deel 5 toevoegen** (denkfouten, psychologie van de arts; les 8/12/2026): samenvatting bijwerken en het extractiescript opnieuw draaien, daarna families/vragen toevoegen in `data/hoofdstukken/h10.ts` en bij de al bestaande examenvragen over denkfouten de `sectie` en `teControleren` aanpassen.
 - **Nieuwe examenzitting**: vragen toevoegen in `data/examen-recent.ts` met een zittingscode die ook in `ZITTINGEN` van `scripts/psy/rapporten.mjs` en in `bouw.ts` bekend is. Kaart-id's nooit hernoemen (voortgang).
 
+## Nier en urinewegen (`src/vakken/nefro/`, 2e bachelor)
+- Zelfde gedeelde kern (Dexie-schema ongewijzigd). Kaart-id's `nu:h<H>-<nr>` (= vraag-id zonder `nu-`): nooit hernoemen; hoofdstukken `NU1`–`NU12` (`NU0` inleiding, `NU13` oefenvragen, `NU14` niet verwerkt: alleen lezen); instellingen in `kv` onder `nefro:*`; routes onder `/nefro`.
+- **Alle inhoud is gegenereerd**: `node scripts/nefro/extract.mjs` leest (alleen lezen) `../2e bachelor/MFP nier en urinewegen/{_bron_samenvatting,vragen}` en `../voorstellen/videos_nier-urinewegen.json` en schrijft `inhoud/{samenvatting,vragen,videos}.json` en `public/figs-nefro/`. Niet met de hand aanpassen: verbeter de bron en draai opnieuw. De samenvatting is van de gebruiker en wordt woordelijk overgenomen (het script controleert dat geen woord ontbreekt).
+- Sectie-id's komen uit de kopnamen (`nu5-…`, bij dubbele namen `-2`): een hernoemde kop breekt leesstatus en notities van die sectie.
+- `data/maskers.ts`: afdekvlakken per vraag-id voor dia-figuren die het antwoord verklappen (met de hand geplaatst; nakijken als een figuur verandert).
+- `examen.ts`: proefexamen volgens `EXAMENANALYSE.md` in de vakmap (1 tekenvraag, 15 juist/fout met +1/−1, 5 beeld, grote casus van 5, 9 kleine casussen/meerkeuze). Examendatum (12/01/2027) en duur (120 min) zijn schattingen.
+- Video's komen uit `inhoud/videos.json` (in `vakken/videos.ts` samengevoegd). Eigen blauwe accentkleur (`[data-vak="nefro"]` in `index.css`); `register.ts` heeft `jaar: "2e bachelor"`.
+- Controle: `npm run validate`, `src/vakken/nefro/nefro.test.ts`. Oude examenfoto's en reconstructies gaan niet in de site. H9 mist vragen over extracellulaire dehydratie, hypo- en hypernatriëmie (bekend; niet zelf maken).
+
 ## Video-uitleg (YouTube)
 - `src/vakken/videos.ts`: `VIDEOS` (sectie-id → video's, sleutels zijn uniek over alle vakken) en `BEGRIP_REGELS` (bij aangeklikte begrippen in biochemie). Component `components/VideoUitleg.tsx` toont een knop; pas na een klik laadt de ingebedde speler (`youtube-nocookie`), met `start`/`einde` in seconden. Niets wordt gedownload.
 - **Alleen kanalen die de gebruiker goedkeurde: nu Ninja Nerd, Kenhub (anatomie/histologie) en Professor Dave Explains (algemeen).** Nieuwe kanalen pas toevoegen na zijn/haar akkoord.
@@ -88,11 +97,11 @@ Vite + React + TypeScript, Tailwind v4 (`@tailwindcss/vite`), Dexie (IndexedDB),
 - Video's bij vragen: `Feedback` (`components/VraagRunner.tsx`) toont bij een fout of "bijna" antwoord de video's van `vraag.lees.sectie` (geldt voor alle vakken die `lees` invullen; anatomie-vragen hebben geen sectie). `components/HerhaalVideos.tsx` zet in de examenrapporten van bio/cel/histo/psy per sectie met fouten de link naar de sectie plus video's.
 
 ## Zoeken
-- `/zoek` (`pages/ZoekPage.tsx`, `lib/zoek.ts`): doorzoekt de samenvattingen van alle vijf de vakken (alle woorden moeten voorkomen, accent- en hoofdletteronafhankelijk, titeltreffers wegen zwaarder). Link in de zijbalk en onder "Meer" op gsm. Een nieuw vak toevoegen = bron toevoegen aan `BRONNEN` in `lib/zoek.ts` (test `zoek.test.ts` verwacht de vijf huidige vakken).
-- Video's-pagina per vak (`/anatomie|histo|bio|cel|psy/videos`, `pages/VideosPage.tsx`): alle video's per hoofdstuk en sectie; knop staat in `vakken/register.ts` (onder "Meer" op gsm, behalve histologie).
+- `/zoek` (`pages/ZoekPage.tsx`, `lib/zoek.ts`): doorzoekt de samenvattingen van alle vakken (alle woorden moeten voorkomen, accent- en hoofdletteronafhankelijk, titeltreffers wegen zwaarder). Link in de zijbalk en onder "Meer" op gsm. Een nieuw vak toevoegen = bron toevoegen aan `BRONNEN` in `lib/zoek.ts` (test `zoek.test.ts` verwacht de huidige vakken).
+- Video's-pagina per vak (`/anatomie|histo|bio|cel|psy|nefro/videos`, `pages/VideosPage.tsx`): alle video's per hoofdstuk en sectie; knop staat in `vakken/register.ts` (onder "Meer" op gsm, behalve histologie).
 
 ## Stijl
-- Design system in `src/index.css`: "slate" (marine/lavendel) en "teal" (= paars accent) zijn in `@theme` opnieuw ingekleurd, plus afrondingen, schaduwen (`--shadow-kaart`), `.card`, `.btn`, `.btn-primary`, animaties en `<details>`/tabelstijl. Alle vakken delen nu dezelfde paarse accentkleur (de oude per-vak kleuren `[data-vak]` zijn weggehaald, ondanks wat hierboven bij "een vak toevoegen" staat).
+- Design system in `src/index.css`: "slate" (marine/lavendel) en "teal" (= paars accent) zijn in `@theme` opnieuw ingekleurd, plus afrondingen, schaduwen (`--shadow-kaart`), `.card`, `.btn`, `.btn-primary`, animaties en `<details>`/tabelstijl. Alle vakken delen nu dezelfde paarse accentkleur, behalve Nier en urinewegen (blauw) (de oude per-vak kleuren `[data-vak]` zijn weggehaald, ondanks wat hierboven bij "een vak toevoegen" staat).
 
 ## Oud examen analyse
 - `/analyse` (`pages/OudExamenAnalysePage.tsx`, zijbalk onder de vakken): hoeveel van elk examen al eerder gevraagd werd (letterlijk of zelfde concept), voor anatomie, biochemie, celbiologie en psychologie. Geen eigen vak (`vakVanRoute` geeft `null`).

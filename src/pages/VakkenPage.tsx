@@ -14,6 +14,8 @@ import { PSY_SPECS } from "../vakken/psychologie/kaarten";
 import { binnenSelectie, planPsy, usePsyInstellingen } from "../vakken/psychologie/opslag";
 import { CEL_SPECS } from "../vakken/celbiologie/kaarten";
 import { planCel, useCelInstellingen } from "../vakken/celbiologie/opslag";
+import { NEFRO_SPECS } from "../vakken/nefro/kaarten";
+import { binnenSelectie as nefroSelectie, planNefro, useNefroInstellingen } from "../vakken/nefro/opslag";
 import { HISTO_SPECS } from "../vakken/histologie/kaarten";
 import { planHisto, useHistoInstellingen } from "../vakken/histologie/opslag";
 
@@ -78,6 +80,16 @@ function usePsy(): Stand {
   }, [klaar, instKlaar, kaarten, inst]);
 }
 
+function useNefro(): Stand {
+  const { kaarten, map, klaar } = useKaarten(0, "nefro");
+  const [inst, , instKlaar] = useNefroInstellingen();
+  return useMemo(() => {
+    if (!klaar || !instKlaar) return null;
+    const ids = NEFRO_SPECS.filter((s) => nefroSelectie(s, inst)).map((s) => s.id);
+    return stand(planNefro(inst, map).volgorde.length, ids, kaarten.map((k) => k.id), inst.examendatum, inst.startdatum);
+  }, [klaar, instKlaar, kaarten, inst]);
+}
+
 /** Anatomie II heeft alleen flashcards: geen dagelijkse sessie en geen examendatum. */
 function useAnatomie2(): Stand {
   const [ids, setIds] = useState<string[] | null>(null);
@@ -87,7 +99,7 @@ function useAnatomie2(): Stand {
 }
 
 /** Een nieuw vak moet hier zijn stand aanleveren; TypeScript dwingt dat af. */
-const STAND: Record<Vak, () => Stand> = { anatomie: useAnatomie, anatomie2: useAnatomie2, biochemie: useBio, celbiologie: useCel, histologie: useHisto, psychologie: usePsy };
+const STAND: Record<Vak, () => Stand> = { anatomie: useAnatomie, anatomie2: useAnatomie2, biochemie: useBio, celbiologie: useCel, histologie: useHisto, psychologie: usePsy, nefro: useNefro };
 
 function VakKaart({ vak }: { vak: VakInfo }) {
   const useStand = STAND[vak.id];
@@ -98,7 +110,7 @@ function VakKaart({ vak }: { vak: VakInfo }) {
       <Link to={vak.basis} className="flex items-center gap-3 rounded-lg">
         <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-teal-100 text-2xl dark:bg-teal-900/50" aria-hidden>{vak.icon}</span>
         <span className="min-w-0 flex-1">
-          <span className="block text-lg font-bold leading-tight">{vak.naam}</span>
+          <span className="block text-lg font-bold leading-tight">{vak.naam}{vak.jaar && <span className="chip ml-2 align-middle font-normal">{vak.jaar}</span>}</span>
           <span className="block text-sm text-slate-500 dark:text-slate-400">{vak.uitleg}</span>
         </span>
         <span className="text-slate-400" aria-hidden>›</span>

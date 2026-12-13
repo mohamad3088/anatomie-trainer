@@ -1,4 +1,5 @@
 import type { VideoVerwijzing } from '../components/VideoUitleg'
+import NEFRO from './nefro/inhoud/videos.json'
 
 /**
  * YouTube-uitleg per sectie van de samenvattingen (sleutel = sectie-id, uniek over alle vakken) en per begrip.
@@ -473,6 +474,8 @@ const VERFIJN: Record<string, VideoVerwijzing[]> = {
   'hs9-neuronen': [{ ...v('qOmmqu6_g3s', 'Neuron Anatomy & Function'), dekt: 'De bouw van een neuron, soma en dendrieten, axonaal transport en de structurele en functionele indeling van neuronen (± 45 min).' }],
 }
 Object.assign(VIDEOS, VERFIJN)
+// Nier en urinewegen: uit scripts/nefro/extract.mjs (sectie-id's beginnen met "nu", dus geen overlap)
+Object.assign(VIDEOS, NEFRO)
 
 /** Begrippen waarbij een video past; de eerste regel die past wint (max. 2 video's per begrip). */
 const BEGRIP_REGELS: [RegExp, VideoVerwijzing[]][] = [

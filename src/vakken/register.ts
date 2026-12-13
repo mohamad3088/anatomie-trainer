@@ -14,6 +14,8 @@ export type VakInfo = {
   /** startpagina van het vak */
   basis: string;
   uitleg: string;
+  /** alleen vermeld voor vakken buiten de eerste bachelor */
+  jaar?: string;
   sessie: string;
   /** de eerste vier komen op gsm in de onderbalk, de rest onder "Meer" */
   paginas: Pagina[];
@@ -95,6 +97,18 @@ export const VAKKEN: VakInfo[] = [
       { to: "/psy/videos", label: "Video's", icon: "▶️" },
       { to: "/psy/rapport", label: "Rapport", icon: "📊" },
       { to: "/psy/begrippen", label: "Begrippen", icon: "🔀" },
+    ],
+  },
+  {
+    id: "nefro", naam: "Nier en urinewegen", kort: "Nier", icon: "🫘", basis: "/nefro", sessie: "/nefro/sessie", jaar: "2e bachelor",
+    uitleg: "MFP: juist/fout, beelden en casussen",
+    paginas: [
+      { to: "/nefro", label: "Start", icon: "🏠", end: true },
+      { to: "/nefro/lezen", label: "Lezen", icon: "📖" },
+      { to: "/nefro/oefenen", label: "Oefenen", icon: "🎯" },
+      { to: "/nefro/examen", label: "Examen", icon: "📝" },
+      { to: "/nefro/videos", label: "Video's", icon: "▶️" },
+      { to: "/nefro/rapport", label: "Rapport", icon: "📊" },
     ],
   },
 ];

@@ -28,6 +28,10 @@ function Icoon({ teken }: { teken: string }) {
   return <span className="w-5 text-center" aria-hidden>{teken}</span>;
 }
 
+function Jaar({ tekst }: { tekst?: string }) {
+  return tekst ? <span className="ml-auto shrink-0 text-[10px] font-semibold uppercase text-slate-400" title={tekst}>{tekst.replace("bachelor", "ba")}</span> : null;
+}
+
 /** Computer: alle vakken onder elkaar, het gekozen vak toont zijn pagina's. */
 export function Zijbalk({ vak }: { vak: Vak | null }) {
   return (
@@ -39,7 +43,7 @@ export function Zijbalk({ vak }: { vak: Vak | null }) {
         {VAKKEN.map((v) => (
           <div key={v.id} data-vak={v.id}>
             <Link to={v.basis} aria-current={vak === v.id ? "true" : undefined} className={`flex items-center gap-3 rounded-xl px-3 py-2 text-sm transition ${vak === v.id ? "font-bold text-teal-700 dark:text-teal-200" : "text-slate-700 hover:bg-slate-100 dark:text-slate-200 dark:hover:bg-slate-700/60"}`}>
-              <Icoon teken={v.icon} />{v.naam}
+              <Icoon teken={v.icon} />{v.naam}<Jaar tekst={v.jaar} />
             </Link>
             {vak === v.id && (
               <div className="mb-2 ml-5 space-y-0.5 border-l-2 border-teal-200 pl-2 dark:border-teal-700/60">
@@ -113,7 +117,7 @@ export function Gsmbalken({ vak }: { vak: Vak | null }) {
         <Blad titel="Kies een vak" sluit={() => setOpen(null)}>
           {VAKKEN.map((v) => (
             <div key={v.id} data-vak={v.id}>
-              <Link to={v.basis} onClick={() => setOpen(null)} aria-current={vak === v.id ? "true" : undefined} className={groot({ isActive: vak === v.id })}><Icoon teken={v.icon} />{v.naam}</Link>
+              <Link to={v.basis} onClick={() => setOpen(null)} aria-current={vak === v.id ? "true" : undefined} className={groot({ isActive: vak === v.id })}><Icoon teken={v.icon} />{v.naam}<Jaar tekst={v.jaar} /></Link>
             </div>
           ))}
           <NavLink to="/analyse" onClick={() => setOpen(null)} className={groot}><Icoon teken="📈" />Oud examen analyse</NavLink>

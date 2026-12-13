@@ -395,3 +395,9 @@ H1_074_2, H1_076_1, H1_078_1, H1_079_1, H1_079_3, H1_104_1, H3_012_1, H3_012_2, 
 - **Bij welk gespreksmodel hoort het “ontwikkelen van discrepantie”?** (`ps:ex:discrepantie`) — Motiverende gespreksvoering staat niet in de dia’s van dit jaar.
 - **De trechterbenadering (eerst open, dan gerichter vragen) hoort thuis in welke aanpak?** (`ps:ex:trechter`) — Vraag onvolledig gereconstrueerd.
 - **Een patiënt met een hoge dwarslaesie voelt nauwelijks nog signalen uit zijn lichaam, maar beschrijft nog duidelijk angst en vreugde. Voor welke theorie is dit het moeilijkst te verklaren?** (`ps:vig:q:h3-22`) — Dit voorbeeld staat niet letterlijk in de samenvatting; het is een toepassing van het argument van Cannon (emotie zonder lichamelijke terugkoppeling).
+
+## Nier en urinewegen
+
+1 vraag/vragen met een onzeker antwoord.
+
+- `nu:h1-097` (H1): De ductus papillares van Bellini hebben een meerlagig urotheel. → Fout. Terecht fout: Het zijn verzamelbuizen met eenlagig kubisch tot cilindrisch epitheel; urotheel begint aan de kelken. Sommige studenten noemden op het examen 'meerlagig' juist; de samenvatting zegt enkellagig.

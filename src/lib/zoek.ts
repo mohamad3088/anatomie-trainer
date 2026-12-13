@@ -4,6 +4,7 @@ import biochemie from "../vakken/biochemie/inhoud/samenvatting.json";
 import celbiologie from "../vakken/celbiologie/inhoud/samenvatting.json";
 import histologie from "../vakken/histologie/inhoud/samenvatting.json";
 import psychologie from "../vakken/psychologie/inhoud/samenvatting.json";
+import nefro from "../vakken/nefro/inhoud/samenvatting.json";
 
 type Blok = { t: string; tekst?: string; items?: string[]; rijen?: string[][]; bijschrift?: string };
 type Ruw = { hoofdstukken: { id: string; titel: string; secties: { id: string; titel: string; blokken: Blok[] }[] }[] };
@@ -14,6 +15,7 @@ export const BRONNEN: { vak: string; naam: string; basis: string; data: Ruw }[] 
   { vak: "biochemie", naam: "Biochemie", basis: "/bio", data: biochemie as unknown as Ruw },
   { vak: "celbiologie", naam: "Celbiologie", basis: "/cel", data: celbiologie as unknown as Ruw },
   { vak: "psychologie", naam: "Psychologie", basis: "/psy", data: psychologie as unknown as Ruw },
+  { vak: "nefro", naam: "Nier en urinewegen", basis: "/nefro", data: nefro as unknown as Ruw },
 ];
 
 export type ZoekItem = { vak: string; naam: string; basis: string; hoofdstuk: string; sectie: string; titel: string; tekst: string; norm: string; normTitel: string };
