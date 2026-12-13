@@ -18,6 +18,7 @@ export type Verdeling = keyof typeof VERDELINGEN
 
 export type NefroExamenConfig = { vak: 'nefro'; verdeling: Verdeling; duurMin: number; hoofdstukken: number[] }
 export type ExamenItem = { deel: Deel; vraag: BronVraag }
+const ZUURBASE = 10
 
 // vragen per hoofdstuk H1–H12 op het huidige examen (EXAMENANALYSE.md §3): juist/fout en kleine casus
 const GEWICHT: Record<'juistfout' | 'beeld' | 'klein', number[]> = {
@@ -56,7 +57,9 @@ export function bouwNefroExamen(cfg: NefroExamenConfig, rng: Rng): ExamenItem[] 
 
   const casussen = new Map<string, BronVraag[]>()
   for (const v of mag) if (v.casusId) casussen.set(v.casusId, [...(casussen.get(v.casusId) ?? []), v])
-  const grote = shuffle([...casussen.values()].filter((c) => c.length >= AANTAL.groot), rng)[0]?.slice(0, AANTAL.groot) ?? []
+  // de grote casus op het examen begint bij de zuur-basestoornis (EXAMENANALYSE.md): alleen H10, met minstens 5 meerkeuzevragen
+  const kandidaten = [...casussen.values()].filter((c) => c[0].hoofdstuk === ZUURBASE && c.filter((v) => v.type === 'mc').length >= AANTAL.groot)
+  const grote = shuffle(kandidaten, rng)[0]?.filter((v) => v.type === 'mc').slice(0, AANTAL.groot) ?? []
 
   // kleine casussen: telkens de eerste vraag van een andere casus, aangevuld met losse meerkeuze- en rekenvragen
   const eersten = [...casussen].filter(([id]) => id !== grote[0]?.casusId).map(([, c]) => c[0])

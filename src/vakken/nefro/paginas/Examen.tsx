@@ -193,7 +193,7 @@ export default function NefroExamen() {
           <div className="card text-sm">
             <h2 className="mb-1 font-semibold">Gokken of blanco laten?</h2>
             <p>Bij juist/fout levert blind gokken gemiddeld niets op: antwoord zodra je meer dan 50 % zeker bent. Bij de beeldvragen en casussen laat je niets open.</p>
-            <p className="mt-1">Je hebt {jfJuist} stellingen juist en {jfFout} fout: netto {Math.max(0, jfJuist - jfFout)} van {jf.length}.</p>
+            <p className="mt-1">Je hebt {jfJuist} {jfJuist === 1 ? 'stelling' : 'stellingen'} juist en {jfFout} fout: netto {Math.max(0, jfJuist - jfFout)} van {jf.length}.</p>
           </div>
         )}
         <div className="card text-sm">

@@ -150,6 +150,9 @@ fs.writeFileSync(path.join(uit, 'samenvatting.json'), JSON.stringify({ hoofdstuk
 // ---------- figuren ----------
 fs.mkdirSync(figUit, { recursive: true })
 for (const f of fs.readdirSync(path.join(bron, 'figuren'))) fs.copyFileSync(path.join(bron, 'figuren', f), path.join(figUit, f))
+// eigen uitsneden uit de dia's (waar die in de bron afgesneden zijn) gaan voor
+const eigen = path.join(import.meta.dirname, 'figuren')
+for (const f of fs.readdirSync(eigen)) fs.copyFileSync(path.join(eigen, f), path.join(figUit, f))
 
 // ---------- vragen ----------
 const vragen = []

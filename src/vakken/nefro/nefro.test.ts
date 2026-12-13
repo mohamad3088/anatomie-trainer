@@ -46,7 +46,9 @@ describe('nier en urinewegen: proefexamen', () => {
       const items = bouwNefroExamen(cfg, mulberry32(seed))
       for (const d of DELEN) expect(items.filter((x) => x.deel === d)).toHaveLength(AANTAL[d])
       expect(new Set(items.map((x) => x.vraag.id)).size).toBe(items.length)
-      expect(new Set(items.filter((x) => x.deel === 'groot').map((x) => x.vraag.casusId)).size).toBe(1)
+      const groot = items.filter((x) => x.deel === 'groot').map((x) => x.vraag)
+      expect(new Set(groot.map((v) => v.casusId)).size).toBe(1)
+      expect(groot.every((v) => v.hoofdstuk === 10 && v.type === 'mc')).toBe(true)
     }
   })
 

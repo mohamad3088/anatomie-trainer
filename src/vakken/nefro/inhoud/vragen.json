@@ -335,7 +335,7 @@
   "vraag": "Welke uitspraak over de buurstructuren van de nieren is juist?",
   "opties": [
    "Aan de hilus van de rechter nier loopt de v. cava inferior, aan die van de linker de aorta abdominalis",
-   "Beide nieren rusten mediaal op de m. quadratus lumborum en lateraal op de m. psoas major",
+   "Beide nieren rusten mediaal tegen de m. quadratus lumborum en met hun laterale rand tegen de m. psoas major",
    "De bijnier ligt aan beide kanten tegen de onderpool van de nier, binnen de capsula adiposa",
    "De linker nier is in de regel iets kleiner en ligt een halve wervel lager dan de rechter"
   ],
@@ -977,7 +977,7 @@
   "type": "mc",
   "vraag": "Welke uitspraak over de benaming van het 'dik dalend deel' van de lis van Henle is juist?",
   "opties": [
-   "Het is een afgeplat plaveiselepitheel dat histologisch niet van het dunne segment te onderscheiden is",
+   "Het is een afgeplat plaveiselepitheel dat histologisch op geen enkele manier van het dunne segment te onderscheiden is",
    "Het is histologisch en fysiologisch hetzelfde segment als de dikke stijgende lis (TAL)",
    "Histologisch is het de pars recta van de proximale tubulus; in de fysiologie bestaat het niet als apart lissegment",
    "Histologisch is het de pars recta van de distale tubulus, die in de medulla naar beneden loopt"
@@ -1562,7 +1562,7 @@
    "Cellen en matrix tussen de capillaire lissen, die het kluwen ophangen",
    "De buitenste plaveiselcellen van het kapsel van Bowman",
    "Gewijzigde gladde spiercellen die renine maken",
-   "De cellen met voetjes op de buitenzijde van de capillairen"
+   "De cellen met voetjes die de buitenzijde van de glomerulaire capillairen bedekken"
   ],
   "juist": 0,
   "waarom": [
@@ -1701,9 +1701,9 @@
   "juist": 0,
   "waarom": [
    "Fout effect: angiotensine II stimuleert aldosteron.",
-   "Dat klopt.",
-   "Dat klopt; zo vergroot het extracellulair volume.",
-   "Dat klopt, een hoofdeffect."
+   "Deze uitspraak is juist, dus niet het gevraagde antwoord.",
+   "Deze uitspraak is juist, dus niet het gevraagde antwoord. Zo vergroot het extracellulair volume.",
+   "Deze uitspraak is juist, dus niet het gevraagde antwoord. Een hoofdeffect."
   ],
   "teControleren": false,
   "hoofdstuk": 1,
@@ -2011,7 +2011,7 @@
   "vraag": "Waarom heeft de proximale tubuluscel veel endocytosevesikels en lysosomen?",
   "opties": [
    "Om gefilterde kleine eiwitten op te nemen en af te breken",
-   "Om onder ADH aquaporine-2 te recycleren",
+   "Om onder invloed van ADH aquaporine-2 voortdurend te recycleren",
    "Om het tubulusvocht met zuurblaasjes te verdunnen",
    "Om renine op te slaan"
   ],
@@ -2278,7 +2278,7 @@
   "opties": [
    "Mesonefros (cervicaal), pronefros, metanefros",
    "Pronefros (sacraal), mesonefros, metanefros (cervicaal)",
-   "Metanefros (cervicaal), mesonefros, pronefros (sacraal)",
+   "Metanefros (cervicaal), mesonefros (thoracolumbaal), pronefros (sacraal)",
    "Pronefros (cervicaal), mesonefros (thoracolumbaal), metanefros (sacraal)"
   ],
   "juist": 3,
@@ -2299,7 +2299,7 @@
   "vraag": "Een man heeft aan één kant twee nierarteriën. Hoe verklaart de embryologie dit?",
   "opties": [
    "Tijdens het stijgen krijgt de nier bloed van steeds hogere aortatakken; een lagere tak is blijven bestaan",
-   "De ureterknop heeft zich te vroeg gesplitst en elke tak trok een eigen arterie mee",
+   "De ureterknop heeft zich veel te vroeg in twee takken gesplitst en elke tak heeft een eigen nierarterie uit de aorta meegetrokken",
    "De pronefros is blijven bestaan en heeft zijn oorspronkelijke arterie behouden",
    "Een stuk van het kanaal van Wolff is tijdens het stijgen tot een arterie omgevormd"
   ],
@@ -2679,7 +2679,7 @@
   "figuur": "MORF_p103.jpg",
   "opties": [
    "De basale membraan verdwijnt tijdelijk",
-   "De bovenste lagen worden afgestoten en later opnieuw gevormd",
+   "De bovenste lagen worden bij het vullen afgestoten en na de mictie opnieuw gevormd",
    "Ze schuiven naast elkaar en platten af, zonder dat er cellen verdwijnen",
    "De cellen delen zich snel om het grotere oppervlak te bedekken"
   ],
@@ -2837,7 +2837,7 @@
    "Ze is over de hele lengte met cilindrisch epitheel bekleed",
    "Ze heeft geen externe sfincter",
    "Ze is 3 tot 5 cm lang en vooral met niet-verhoornend plaveiselepitheel bekleed",
-   "Ze is ongeveer 20 cm lang en heeft drie delen"
+   "Ze is ongeveer 20 cm lang en bestaat uit drie delen met elk een eigen type epitheel"
   ],
   "juist": 2,
   "waarom": [
@@ -3090,7 +3090,7 @@
    "Ontstoken, verstopte kluwens filteren minder, zodat zout en water zich opstapelen",
    "De tubuli scheiden veel te veel water uit",
    "Bacteriën verstoppen mechanisch beide ureters",
-   "De filtratie stijgt sterk waardoor het plasma ingedikt raakt"
+   "De filtratie in de kluwens stijgt zo sterk dat het plasma ingedikt raakt en de druk oploopt"
   ],
   "juist": 0,
   "waarom": [
@@ -3107,21 +3107,21 @@
  {
   "id": "nu-h1-155",
   "type": "beeld",
-  "vraag": "Het biopt van deze patiënt wordt getoond. Wat zie je in de twee groene immunofluorescentiebeelden?",
+  "vraag": "Het biopt van deze patiënt wordt getoond. Welk patroon zie je in de twee groene immunofluorescentiebeelden?",
   "casusId": "nu-h1-c2",
   "casus": "Een 20-jarige man heeft sinds enkele dagen oedeem van gezicht en benen, is misselijk en plast weinig. Zijn bloeddruk is 160/100 mmHg. Hij had kort tevoren een keelinfectie. Bloedplaatjes, witte bloedcellen, auto-antistoffen en lipiden zijn normaal.",
   "figuur": "MORF_p111.jpg",
   "opties": [
-   "Een gladde aankleuring van enkel het kapsel van Bowman",
-   "Aankleuring van enkel de afferente arteriool",
-   "Een korrelige neerslag van IgG en C3 in het glomerulaire kluwen",
-   "Aankleuring van de borstelzoom van de proximale tubuli"
+   "Een gladde, lineaire aankleuring van enkel het kapsel van Bowman",
+   "Een scherpe, ononderbroken lijn langs de hele glomerulaire basale membraan",
+   "Een korrelige neerslag verspreid in het glomerulaire kluwen",
+   "Een egale aankleuring van de borstelzoom van de proximale tubuli"
   ],
   "juist": 2,
   "waarom": [
    "De aankleuring zit korrelig in het kluwen.",
-   "De neerslag zit verspreid over het hele kluwen.",
-   "Granulair patroon door immuuncomplexen.",
+   "Het patroon is korrelig, niet lineair.",
+   "Granulair patroon door immuuncomplexen (hier IgG en C3).",
    "Het beeld toont een glomerulair kluwen."
   ],
   "teControleren": false,
@@ -3179,7 +3179,7 @@
  {
   "id": "nu-h1-158",
   "type": "beeld",
-  "vraag": "Dit schema toont de afweer in de blaaswand. Welk proces bij letter d verwijdert bacteriën samen met de gastheercel?",
+  "vraag": "Dit schema toont de afweer in de blaaswand. Rechtsboven (letter d) ondergaat een oppervlakkige cel met bacteriën een caspase-activatie. Welk proces verwijdert zo de bacteriën samen met de gastheercel?",
   "figuur": "MORF_p126.jpg",
   "opties": [
    "Afstoten van geïnfecteerde paraplucellen, waarna basale cellen regenereren",
@@ -3745,8 +3745,8 @@
   "type": "mc",
   "vraag": "Welke nefronsegmenten horen bij de 'klassieke distale tubulus' in fysiologische termen?",
   "opties": [
-   "tDLH, tALH en TAL",
-   "DCT en connecting tubule (CNT)",
+   "tDLH, tALH, TAL",
+   "DCT en CNT",
    "PCT en PST",
    "OMCD en IMCD"
   ],
@@ -4412,7 +4412,7 @@
   "waarom": [
    "Verwisselt de verhouding.",
    "Verkeerde deling.",
-   "120 x 600 gedeeld door 1000; de filtratiefractie is een quotient.",
+   "Een filtratiefractie is GFR gedeeld door RPF: 120 / 600, niet 72%.",
    "120 / 600 = 0,2."
   ],
   "teControleren": false,
@@ -4723,7 +4723,7 @@
  {
   "id": "nu-h2-064",
   "type": "reken",
-  "vraag": "Hoeveel van stof X wordt per minuut gereabsorbeerd?",
+  "vraag": "Hoe groot is het netto tubulaire transport van stof X?",
   "casusId": "nu-h2-c1",
   "casus": "Bij een proefpersoon worden inuline en PAH in continu infuus gegeven. Metingen: urinedebiet 2 mL/min. Inuline: plasma 25 mg/dL, urine 1500 mg/dL. PAH: plasma 2 mg/dL, urine 600 mg/dL. Stof X (vrij filtreerbaar): plasma 10 mg/dL, urine 200 mg/dL.",
   "opties": [
@@ -5966,7 +5966,7 @@
   "opties": [
    "De efferente arteriool verslapt, waardoor de glomerulaire druk daalt",
    "De ACE-remmer blokkeert de creatinineproductie",
-   "De afferente arteriool vernauwt door minder angiotensine II",
+   "De afferente arteriool vernauwt sterk doordat er veel minder angiotensine II is",
    "De RPF daalt door verstopping van het kluwen"
   ],
   "juist": 0,
@@ -5991,7 +5991,7 @@
    "Ze verhoogt de oncotische druk in Bowman",
    "Ze remt de vaatverwijdende prostaglandines, zodat de afferente constrictie ongeremd is",
    "Ze blokkeert NKCC2 in de lis",
-   "Ze verwijdt de efferente arteriool via remming van angiotensine II"
+   "Ze verwijdt de efferente arteriool doordat ze de vorming van angiotensine II afremt"
   ],
   "juist": 1,
   "waarom": [
@@ -6446,7 +6446,7 @@
    "Extra gefilterd vocht wordt meteen afgeremd, zodat het in het lichaam blijft",
    "Zo wordt renine onderdrukt ongeacht het volume",
    "Zo stijgt de GFR om afvalstoffen sneller te lozen",
-   "Zo wordt meer zout uitgescheiden om het volume te normaliseren"
+   "Zo wordt meer zout en water uitgescheiden om het circulerend volume te normaliseren"
   ],
   "juist": 0,
   "waarom": [
@@ -6491,7 +6491,7 @@
   "opties": [
    "Efferente dilatatie verlaagt de glomerulaire druk",
    "Een minder gevoelige TGF geeft hyperfiltratie en hoge glomerulaire druk, die de filter beschadigt",
-   "Het supplement wordt ongewijzigd door de glomerulus gefilterd en als albumine uitgeplast",
+   "Het eiwitsupplement wordt ongewijzigd door de glomerulus gefilterd en daarna als albumine in de urine uitgeplast",
    "Een gevoeligere TGF verlaagt de GFR tot eiwit ophoopt in de urine"
   ],
   "juist": 1,
@@ -6516,7 +6516,7 @@
    "Geen aanpassing: eiwit heeft geen invloed op de filter",
    "Meer zout en water innemen om de GFR te verhogen",
    "De eiwitsupplementen stoppen om de intraglomerulaire druk te verlagen",
-   "De eiwitinname verder verhogen om verlies te compenseren"
+   "De eiwitinname nog verder verhogen om het verlies via de urine volledig te compenseren"
   ],
   "juist": 2,
   "waarom": [
@@ -7134,7 +7134,7 @@
   "opties": [
    "Water volgt K+ uit de cel",
    "Het lumen wordt netto positief, waardoor kationen paracellulair naar het bloed worden geduwd",
-   "Het lumen wordt sterk negatief, waardoor Cl- paracellulair naar het bloed gaat",
+   "Het lumen wordt sterk negatief, waardoor vooral Cl- paracellulair naar het bloed wordt geduwd",
    "K+ wordt netto in grote hoeveelheid uit het bloed gesecreteerd als hoofdfunctie"
   ],
   "juist": 1,
@@ -7410,7 +7410,7 @@
   "opties": [
    "Door pendrine aan de apicale zijde",
    "Door solvent drag en het licht negatieve lumen dat Cl- wegduwt",
-   "Door actief pompen met ATP in de tight junction",
+   "Door actief pompen van Cl- met ATP doorheen de tight junctions tussen de cellen",
    "Door het sterk positieve lumen dat Cl- aantrekt"
   ],
   "juist": 1,
@@ -7433,7 +7433,7 @@
   "opties": [
    "Water volgt de opgeloste stoffen evenredig: de reabsorptie is iso-osmotisch",
    "De proximale tubulus is waterondoorlaatbaar",
-   "Na+ wordt in gelijke mate gesecreteerd als gereabsorbeerd",
+   "Na+ wordt er in precies dezelfde mate gesecreteerd als het ook weer wordt gereabsorbeerd",
    "Er wordt in de proximale tubulus geen Na+ teruggenomen"
   ],
   "juist": 0,
@@ -7928,11 +7928,11 @@
   ],
   "juist": 2,
   "waarom": [
-   "Dat doet het wel.",
-   "Dat doet het wel.",
+   "Deze uitspraak is juist, dus niet het gevraagde antwoord.",
+   "Deze uitspraak is juist, dus niet het gevraagde antwoord.",
    "NKCC2 zit in de TAL, niet in de principal cell.",
-   "Dat doet het wel.",
-   "Dat doet het wel."
+   "Deze uitspraak is juist, dus niet het gevraagde antwoord.",
+   "Deze uitspraak is juist, dus niet het gevraagde antwoord."
   ],
   "teControleren": false,
   "hoofdstuk": 4,
@@ -8014,14 +8014,14 @@
   "casusId": "nu-h4-c1",
   "casus": "Een patiënt heeft een aldosteronproducerende tumor van de bijnier. Na enkele dagen daalt zijn Na+-excretie niet verder maar keert ze terug naar het oorspronkelijke niveau, en hij heeft geen uitgesproken oedeem.",
   "opties": [
-   "Volume-expansie verhoogt bloeddruk en GFR, waardoor proximaal minder wordt teruggenomen en de distale capaciteit wordt overschreden",
+   "Volume-expansie verhoogt druk en GFR, zodat proximaal minder wordt teruggenomen",
    "De tumor raakt na enkele dagen uitgeput en maakt veel minder aldosteron, waardoor de spiegel weer normaal wordt",
-   "De sympathicus neemt de rol van aldosteron volledig over en houdt nog meer Na+ vast in de proximale tubulus",
+   "De sympathicus neemt de rol van aldosteron volledig over en houdt nog veel meer Na+ vast in de proximale tubulus",
    "ENaC wordt onbeperkt opgereguleerd, waardoor Na+ door de vele kanalen passief terug naar het lumen lekt"
   ],
   "juist": 0,
   "waarom": [
-   "Drukdiurese.",
+   "Daardoor wordt de distale capaciteit overschreden en volgt natriurese.",
    "De hormoonspiegel blijft hoog.",
    "Dat zou de natriurese niet herstellen.",
    "Niet het mechanisme."
@@ -8180,9 +8180,9 @@
   "juist": 0,
   "waarom": [
    "Het komt uit de voorkamers van het hart.",
-   "Dat klopt.",
-   "Dat klopt.",
-   "Dat klopt."
+   "Deze uitspraak is juist, dus niet het gevraagde antwoord.",
+   "Deze uitspraak is juist, dus niet het gevraagde antwoord.",
+   "Deze uitspraak is juist, dus niet het gevraagde antwoord."
   ],
   "teControleren": false,
   "hoofdstuk": 4,
@@ -8241,7 +8241,7 @@
   "casus": "Een man komt op de spoed na drie dagen braken en diarree. Hij is duidelijk ondervuld: lage bloeddruk, snelle pols.",
   "opties": [
    "Activatie van RAAS, sympathicus en ADH met meer Na+-reabsorptie",
-   "Lagere filtratiefractie en minder proximale reabsorptie",
+   "Een lagere filtratiefractie met minder proximale Na+-reabsorptie en meer Na+ in de urine",
    "Onderdrukt renine en aldosteron",
    "Hoge ANP met natriurese"
   ],
@@ -8265,9 +8265,9 @@
   "casus": "Een man komt op de spoed na drie dagen braken en diarree. Hij is duidelijk ondervuld: lage bloeddruk, snelle pols.",
   "opties": [
    "Daling van de FF verlaagt de oncotische druk",
-   "Afferente dilatatie verhoogt de hydrostatische druk in de peritubulaire capillairen",
+   "Afferente dilatatie verhoogt de hydrostatische druk in de peritubulaire capillairen en zo de reabsorptie",
    "Stijging van de hydrostatische druk in de ruimte van Bowman",
-   "Efferente constrictie verhoogt de filtratiefractie en de oncotische druk in de peritubulaire capillairen"
+   "Efferente constrictie verhoogt de filtratiefractie en de peritubulaire oncotische druk"
   ],
   "juist": 3,
   "waarom": [
@@ -8436,7 +8436,7 @@
  {
   "id": "nu-h5-009",
   "type": "mc",
-  "vraag": "In het meest distale deel van de dunne dalende lis passeert ureum de tubuluscellen via UT-A2. In welke richting en op welke manier?",
+  "vraag": "In het meest distale deel van de dunne dalende lis passeert ureum de tubuluswand. In welke richting en op welke manier?",
   "opties": [
    "Van het interstitium naar het lumen met een Na+-cotransporter",
    "Van het interstitium naar het lumen, via gefaciliteerde diffusie",
@@ -8446,7 +8446,7 @@
   "juist": 1,
   "waarom": [
    "Het is geen secundair actief transport.",
-   "Secretie via UT-A2.",
+   "Het is secretie door gefaciliteerde diffusie.",
    "Het is secretie, en ureumtransport is altijd passief.",
    "Dat hoort bij de proximale tubulus."
   ],
@@ -8636,7 +8636,7 @@
  {
   "id": "nu-h5-019",
   "type": "mc",
-  "vraag": "SGLT2 kan glucose ongeveer 70-voudig in de cel accumuleren. Waarom kan SGLT1 een veel steilere gradiënt opbouwen?",
+  "vraag": "Waarom kan SGLT1 een veel steilere glucosegradiënt opbouwen dan SGLT2?",
   "opties": [
    "SGLT1 is een kanaal in plaats van een drager",
    "SGLT1 koppelt glucose aan twee Na+",
@@ -9081,7 +9081,7 @@
   "opties": [
    "Verhoogde creatinineproductie door glucosurie",
    "Verwacht hemodynamisch effect door daling van de glomerulaire druk",
-   "Acute tubulusnecrose waardoor het middel moet stoppen",
+   "Een acute tubulusnecrose, zodat het middel meteen en definitief moet worden gestopt",
    "Obstructie van de urinewegen"
   ],
   "juist": 1,
@@ -9385,7 +9385,7 @@
   "opties": [
    "Het wordt afgebroken tot vrije aminozuren die basolateraal de cel verlaten",
    "Het blijft permanent in de cel opgeslagen",
-   "Het wordt via NKCC2 naar het interstitium getransporteerd",
+   "Het wordt intact via NKCC2 door de cel naar het interstitium en zo terug naar het bloed getransporteerd",
    "Het wordt intact terug in het lumen gesecreteerd"
   ],
   "juist": 0,
@@ -9927,7 +9927,7 @@
   "opties": [
    "Laag fosfaat met sterk verhoogd 1,25-vitamine D",
    "Laag fosfaat door fosfaatverlies, met geremde vitamine D-activatie",
-   "Hoog fosfaat met hoog 1,25-vitamine D",
+   "Hoog fosfaat door verminderde uitscheiding, met een sterk verhoogde vitamine D-activatie",
    "Normaal fosfaat omdat de nier niet reageert op FGF23"
   ],
   "juist": 1,
@@ -10081,7 +10081,7 @@
   "opties": [
    "De bijschildklier valt tijdelijk stil",
    "Respiratoire alkalose doet albumine meer Ca2+ binden, zodat het geïoniseerde calcium daalt",
-   "Acidose maakt Ca2+ vrij van albumine, zodat het geïoniseerde calcium stijgt",
+   "Een acidose maakt Ca2+ vrij van albumine, zodat het geïoniseerde calcium in het plasma sterk stijgt",
    "Het totale calcium daalt sterk door verlies in de urine"
   ],
   "juist": 1,
@@ -10565,14 +10565,14 @@
   "type": "mc",
   "vraag": "Welke twee basolaterale transporters brengen Ca2+ uit de DCT-cel?",
   "opties": [
-   "De Ca2+-ATPase (PMCA1b) en de Na+/Ca2+-uitwisselaar NCX1",
+   "PMCA1b (een Ca2+-ATPase) en NCX1",
    "De apicale calciumkanalen TRPV5 en TRPV6",
    "De Na+/K+/2Cl--cotransporter en het ROMK-kanaal",
    "De calcium-sensing receptor en calbindine"
   ],
   "juist": 0,
   "waarom": [
-   "Primair respectievelijk secundair actief.",
+   "De Ca2+-ATPase en de Na+/Ca2+-uitwisselaar pompen Ca2+ naar het bloed.",
    "Die zitten apicaal.",
    "Zitten in de TAL, apicaal.",
    "Sensor en bindingseiwit."
@@ -10588,7 +10588,7 @@
   "vraag": "Waarom is er zo'n grote drijvende kracht voor Ca2+ om apicaal de DCT-cel binnen te gaan?",
   "opties": [
    "Ca2+ lift mee met NCC in dezelfde transporter",
-   "Het lumen is sterk negatief tegenover het bloed en trekt Ca2+ de cel in",
+   "Het lumen is sterk negatief tegenover het bloed en trekt Ca2+ daardoor krachtig de tubuluscel in",
    "Het intracellulaire Ca2+ is hoger dan in het lumen",
    "De membraanspanning is ongeveer -70 mV en het vrije intracellulaire Ca2+ is zeer laag"
   ],
@@ -10859,7 +10859,7 @@
   "type": "mc",
   "vraag": "Waarom geeft een lisdiureticum meer calciumverlies?",
   "opties": [
-   "Het blokkeert de TRPV5-kanalen in de DCT, zodat Ca2+ daar de cel niet meer in kan",
+   "Het blokkeert de TRPV5-kanalen in de DCT, zodat Ca2+ daar de tubuluscel niet meer in kan komen",
    "Het doet de proximale tubulus extra Ca2+ secreteren, dat verderop niet meer terug kan",
    "Het lumenpositieve potentiaal in de TAL daalt, zodat de paracellulaire Ca2+-reabsorptie afneemt",
    "Het stimuleert de CaSR op de bijschildklier, waardoor de PTH-spiegel daalt"
@@ -11215,11 +11215,11 @@
   ],
   "juist": 3,
   "waarom": [
-   "Dat doet het wel.",
-   "Dat doet het wel.",
-   "Dat doet het wel.",
+   "Deze uitspraak is juist, dus niet het gevraagde antwoord.",
+   "Deze uitspraak is juist, dus niet het gevraagde antwoord.",
+   "Deze uitspraak is juist, dus niet het gevraagde antwoord.",
    "Die is PTH-onafhankelijk.",
-   "Dat doet het wel."
+   "Deze uitspraak is juist, dus niet het gevraagde antwoord."
   ],
   "teControleren": false,
   "hoofdstuk": 6,
@@ -11805,7 +11805,7 @@
  {
   "id": "nu-h6-096",
   "type": "mc",
-  "vraag": "Welk middel remt volgens de samenvatting de vrijzetting van calcium uit het bot?",
+  "vraag": "Welk middel remt de vrijzetting van calcium uit het bot?",
   "opties": [
    "PTH",
    "Glucocorticoïden",
@@ -11879,14 +11879,14 @@
   "casusId": "nu-h6-c1",
   "casus": "Een vrouw van 58 jaar komt met vermoeidheid, constipatie, veel dorst en herhaalde nierstenen. Totaal calcium 11,8 mg/dL, fosfaat laag, PTH duidelijk verhoogd, nierfunctie normaal.",
   "opties": [
-   "Ca2+ activeert de CaSR in de TAL, remt NKCC2 en maakt de nier minder gevoelig voor ADH",
+   "Ca2+ activeert de CaSR in de TAL en maakt de nier minder gevoelig voor ADH",
    "Door PTH ontstaat glucosurie, en de glucose houdt water in de tubulus vast",
    "PTH blokkeert rechtstreeks de aquaporines in de medullaire verzamelbuis",
    "Het hoge calcium doet de hypofyse veel meer ADH afgeven dan normaal"
   ],
   "juist": 0,
   "waarom": [
-   "Nefrogene diabetes insipidus.",
+   "De CaSR remt NKCC2 en de nier reageert minder op ADH: een nefrogene diabetes insipidus.",
    "Geen glucoseprobleem.",
    "Niet de beschreven weg.",
    "Dat zou juist water vasthouden."
@@ -12049,7 +12049,7 @@
   "opties": [
    "De bijschildklier wordt via de CaSR correct geremd door het hoge calcium",
    "Calcitonine blokkeert de PTH-test",
-   "De bijschildklier is verwoest door de tumor",
+   "De bijschildklier is door uitzaaiingen van de tumor zo goed als volledig verwoest",
    "PTH wordt door de nier versneld afgebroken bij hoog calcium"
   ],
   "juist": 0,
@@ -12374,7 +12374,7 @@
   "opties": [
    "Acidose, aldosteron, hyperosmolaliteit",
    "Acidose, bètablokkade, hyperglykemie bij insulinetekort",
-   "Bèta-2-agonist, mannitol, alkalose",
+   "Bèta-2-agonist, mannitol-infuus, metabole alkalose",
    "Alkalose, insuline, adrenaline"
   ],
   "juist": 1,
@@ -12394,14 +12394,14 @@
   "vraag": "Waarom stijgt het kalium bij ernstige hyperglykemie door insulinetekort?",
   "teControleren": false,
   "opties": [
-   "Insuline ontbreekt om de Na+/K+-pomp te stimuleren en de hyperosmolaliteit trekt water en kalium uit de cel",
-   "De osmotische diurese houdt kalium vast in de nier",
+   "Insuline ontbreekt en de hyperosmolaliteit trekt water en K+ uit de cel",
+   "De osmotische diurese houdt kalium in de nier vast, zodat het zich in het plasma opstapelt",
    "De cellen nemen water op en geven daarbij kalium af",
    "Glucose blokkeert rechtstreeks ROMK in de principal cell"
   ],
   "juist": 0,
   "waarom": [
-   "Juist. Beide mechanismen verschuiven kalium naar buiten.",
+   "Zonder insuline wordt de Na+/K+-pomp niet gestimuleerd, en de watershift neemt K+ mee.",
    "Fout. Osmotische diurese geeft meer flow en dus meer kaliumverlies.",
    "Fout. Bij hyperosmolaliteit verliezen cellen water, ze zwellen niet.",
    "Fout. Zo'n mechanisme is er niet; bij glucosurie is er juist meer renaal kaliumverlies."
@@ -12489,9 +12489,9 @@
   "teControleren": false,
   "opties": [
    "Reabsorptie in de hele tubulus zonder secretie",
-   "Reabsorptie in proximale tubulus en lis, secretie in de corticale en in de volledige medullaire verzamelbuis",
+   "Reabsorptie in de proximale tubulus en de lis, secretie in zowel de corticale als de volledige medullaire verzamelbuis",
    "Secretie in de proximale tubulus, reabsorptie in alle distale segmenten",
-   "Reabsorptie in proximale tubulus en lis, secretie in de corticale verzamelbuis, reabsorptie in de diepe medullaire verzamelbuis"
+   "Reabsorptie proximaal en in de lis, secretie corticaal, reabsorptie diep medullair"
   ],
   "juist": 3,
   "waarom": [
@@ -12669,10 +12669,10 @@
   ],
   "juist": 2,
   "waarom": [
-   "Fout. Dit klopt wel.",
-   "Fout. Dit klopt wel.",
-   "Juist. Die pomp neemt kalium juist op en is geen doelwit van lisdiuretica.",
-   "Fout. Dit klopt wel."
+   "Deze uitspraak is juist, dus niet het gevraagde antwoord.",
+   "Deze uitspraak is juist, dus niet het gevraagde antwoord.",
+   "Die pomp neemt kalium juist op en is geen doelwit van lisdiuretica.",
+   "Deze uitspraak is juist, dus niet het gevraagde antwoord."
   ],
   "hoofdstuk": 7,
   "sectie": "nu7-kaliumtransport-segment-per-segment",
@@ -12733,9 +12733,9 @@
   "figuur": "DV2_p045.jpg",
   "teControleren": false,
   "opties": [
-   "Haar activiteit neemt toe, zodat meer kalium wordt teruggenomen en meer H+ wordt uitgescheiden",
+   "Ze wordt actiever: meer K+ terug en meer H+ uitgescheiden",
    "Haar activiteit neemt af om H+ te sparen",
-   "Ze keert om en secreteert kalium",
+   "Ze keert van richting om en gaat kalium secreteren naar het tubuluslumen",
    "Ze verhuist naar de principal cell en vervangt ENaC"
   ],
   "juist": 0,
@@ -12919,7 +12919,7 @@
   "opties": [
    "ADH stijgt sterk en blokkeert ROMK",
    "Aldosteron stijgt en de flow daalt",
-   "De secretie verhuist volledig naar de proximale tubulus",
+   "De kaliumsecretie verhuist tijdelijk volledig van de verzamelbuis naar de proximale tubulus",
    "Minder aldosteron remt de secretie, maar de hogere distale flow stimuleert ze"
   ],
   "juist": 3,
@@ -12939,7 +12939,7 @@
   "vraag": "Een patiënt is uitgesproken ondervuld en heeft hoog angiotensine II en aldosteron. Waarom verliest hij toch niet massaal kalium?",
   "teControleren": false,
   "opties": [
-   "ANP blokkeert de Na+/K+-pomp in de principal cell",
+   "ANP stijgt sterk en blokkeert de Na+/K+-pomp in de principal cell, zodat er geen K+ kan worden gesecreteerd",
    "Angiotensine II verhoogt de proximale reabsorptie en remt ROMK, zodat de distale secretie beperkt blijft",
    "De GFR valt volledig weg",
    "Aldosteron werkt niet bij ondervulling"
@@ -12962,7 +12962,7 @@
   "teControleren": false,
   "opties": [
    "Thiazides verlagen aldosteron",
-   "Thiazides blokkeren ook NKCC2",
+   "Thiazides blokkeren in deze dosis vooral ook NKCC2 in de dikke stijgende lis, net als een lisdiureticum",
    "Het stimulerende effect van het extra distale Na+ weegt zwaarder dan de remming door Cl-",
    "Cl- stimuleert de KCC"
   ],
@@ -13218,10 +13218,10 @@
   ],
   "juist": 3,
   "waarom": [
-   "Fout. Geeft kaliumverlies via de dikke darm.",
-   "Fout. Thiazides geven renaal kaliumverlies.",
-   "Fout. Verzadigt 11-bèta-HSD en geeft kaliumverlies.",
-   "Juist. ACE-remmers verminderen de aldosteronwerking en verhogen het kalium."
+   "Niet het gevraagde antwoord. Geeft kaliumverlies via de dikke darm.",
+   "Niet het gevraagde antwoord. Thiazides geven renaal kaliumverlies.",
+   "Niet het gevraagde antwoord. Verzadigt 11-bèta-HSD en geeft kaliumverlies.",
+   "ACE-remmers verminderen de aldosteronwerking en verhogen het kalium."
   ],
   "hoofdstuk": 7,
   "sectie": "nu7-pathogenese",
@@ -13233,7 +13233,7 @@
   "vraag": "Waarom geeft bicarbonaattherapie bij proximale renale tubulaire acidose (type 2) een verdere daling van het kalium?",
   "teControleren": false,
   "opties": [
-   "HCO3- wordt in de proximale tubulus tegen kalium uitgewisseld",
+   "HCO3- wordt in de proximale tubulus rechtstreeks tegen K+ uitgewisseld, zodat er veel kalium in het lumen komt",
    "De GFR daalt sterk onder bicarbonaat",
    "Meer niet-gereabsorbeerd HCO3- brengt meer flow en Na+ distaal, wat de kaliumsecretie verhoogt",
    "HCO3- blokkeert ROMK"
@@ -13258,7 +13258,7 @@
    "Het defect zit in de proximale tubulus",
    "Bij een defect van de H+-ATPase gaat om elektroneutraliteit meer K+ verloren in de plaats van H+",
    "Ze geeft typisch hyperkaliëmie",
-   "De acidose is altijd milder dan bij type 2"
+   "De acidose is bij type 1 altijd veel milder dan bij een proximale tubulaire acidose van type 2"
   ],
   "juist": 1,
   "waarom": [
@@ -13315,9 +13315,9 @@
   "casus": "Een 19-jarige met type 1-diabetes komt op de spoed met braken, sufheid en diepe ademhaling. Glucose 650 mg/dL, ketonen sterk positief, pH 7,10, plasma-K+ 5,4 mmol/L. Men start vocht en intraveneuze insuline.",
   "teControleren": false,
   "opties": [
-   "Er is wellicht een groot totaal tekort dat gemaskeerd wordt door verschuiving naar buiten",
+   "Wellicht is er een groot tekort dat door verschuiving gemaskeerd is",
    "De waarde is zeker een pseudohyperkaliëmie",
-   "Het totale lichaamskalium is verhoogd",
+   "Het totale lichaamskalium is fors verhoogd door de gestoorde uitscheiding",
    "De hoge waarde komt door een verminderde distale flow"
   ],
   "juist": 0,
@@ -13370,10 +13370,10 @@
   ],
   "juist": 0,
   "waarom": [
-   "Juist. Er is juist een insulinetekort, en verschuiving is geen renaal verlies.",
-   "Fout. Aldosteron bevordert de secretie.",
-   "Fout. Meer flow geeft meer kaliumsecretie.",
-   "Fout. Ze houden Na+ in het lumen en verhogen de secretie."
+   "Er is juist een insulinetekort, en verschuiving is geen renaal verlies.",
+   "Niet het gevraagde antwoord. Aldosteron bevordert de secretie.",
+   "Niet het gevraagde antwoord. Meer flow geeft meer kaliumsecretie.",
+   "Niet het gevraagde antwoord. Ze houden Na+ in het lumen en verhogen de secretie."
   ],
   "hoofdstuk": 7,
   "sectie": "nu7-klinisch-voorbeeld-diabetische-ketoacidose",
@@ -13500,10 +13500,10 @@
   ],
   "juist": 1,
   "waarom": [
-   "Fout. Kan bij ernstige hypokaliëmie.",
-   "Juist. Hypokaliëmie verzwakt gladde spier: paralytische ileus, geen hypermotiliteit.",
-   "Fout. Typisch voor hypokaliëmie.",
-   "Fout. Door verlies van concentrerend vermogen."
+   "Niet het gevraagde antwoord. Kan bij ernstige hypokaliëmie.",
+   "Hypokaliëmie verzwakt gladde spier: paralytische ileus, geen hypermotiliteit.",
+   "Niet het gevraagde antwoord. Typisch voor hypokaliëmie.",
+   "Niet het gevraagde antwoord. Door verlies van concentrerend vermogen."
   ],
   "hoofdstuk": 7,
   "sectie": "nu7-pathogenese",
@@ -13708,8 +13708,8 @@
   ],
   "juist": 0,
   "waarom": [
-   "De stelling klopt. Parenterale toediening omzeilt de buffering via de darm.",
-   "De stelling is niet fout. Parenterale toediening omzeilt de buffering via de darm."
+   "De stelling klopt. Via de mond geeft dit zelden hyperkaliëmie, omdat de cellen de lading snel bufferen en de nier ze uitscheidt. Bij snelle parenterale toediening kan het wel.",
+   "De stelling is niet fout. Via de mond geeft dit zelden hyperkaliëmie, omdat de cellen de lading snel bufferen en de nier ze uitscheidt. Bij snelle parenterale toediening kan het wel."
   ],
   "hoofdstuk": 7,
   "sectie": "nu7-pathogenese-2",
@@ -13744,9 +13744,9 @@
   "teControleren": false,
   "opties": [
    "Overmaat aan aldosteron",
-   "Metabole alkalose",
+   "Een metabole alkalose die kalium uit de cellen duwt",
    "Te hoge inname via de voeding",
-   "Vrijzetting van intracellulair kalium uit beschadigd spierweefsel"
+   "Vrijzetting van K+ uit beschadigd spierweefsel"
   ],
   "juist": 3,
   "waarom": [
@@ -13772,10 +13772,10 @@
   ],
   "juist": 1,
   "waarom": [
-   "Fout. Klopt: minder secretie.",
-   "Juist. Bij ondervulling komt er juist weinig flow en Na+ distaal.",
-   "Fout. Klopt: minder excretie.",
-   "Fout. Klopt: minder secretie."
+   "Deze uitspraak is juist, dus niet het gevraagde antwoord. Minder secretie.",
+   "Bij ondervulling komt er juist weinig flow en Na+ distaal.",
+   "Deze uitspraak is juist, dus niet het gevraagde antwoord. Minder excretie.",
+   "Deze uitspraak is juist, dus niet het gevraagde antwoord. Minder secretie."
   ],
   "hoofdstuk": 7,
   "sectie": "nu7-pathogenese-2",
@@ -14108,7 +14108,7 @@
    "Alleen de oorzaak behandelen en afwachten",
    "Hart beschermen, kalium in de cellen schuiven, kalium uit het lichaam verwijderen",
    "Kalium verwijderen, hart beschermen, kalium verschuiven",
-   "Kalium verschuiven, verwijderen, pas daarna het hart beschermen"
+   "Kalium verschuiven, daarna verwijderen, en pas als laatste het hart beschermen"
   ],
   "juist": 1,
   "waarom": [
@@ -14265,7 +14265,7 @@
   "vraag": "Waarom krijgen mensen die heel weinig eten en veel drinken sneller een hyponatriëmie?",
   "teControleren": false,
   "opties": [
-   "Ze scheiden te veel ADH af door honger",
+   "Door de honger maken ze veel te veel ADH aan, ook wanneer ze al veel water gedronken hebben",
    "Ze hebben te weinig osmolen om al het water mee uit te plassen",
    "Hun nier kan niet meer verdunnen",
    "Voedsel bevat de enige bron van water"
@@ -14465,14 +14465,14 @@
   "vraag": "Een patiënt maakt 3 L urine per dag met Uosm 450 mOsm/kg bij Posm 300 mOsm/kg. Wat klopt?",
   "teControleren": false,
   "opties": [
-   "CH2O = -1,5 L/dag: ondanks het grote volume houdt de nier vrij water vast",
+   "CH2O = -1,5 L/dag: netto houdt de nier vrij water vast",
    "CH2O = +3 L/dag",
    "CH2O = 0: iso-osmotische urine",
-   "CH2O = +1,5 L/dag: waterdiurese"
+   "CH2O = +1,5 L/dag: netto een waterdiurese"
   ],
   "juist": 0,
   "waarom": [
-   "Juist. Cosm = 4,5 L; dit past bij een osmotische diurese.",
+   "Cosm = 450 x 3 / 300 = 4,5 L/dag, dus CH2O = 3 - 4,5 = -1,5 L/dag.",
    "Fout. Dan zou de urine geen osmolen bevatten.",
    "Fout. Uosm verschilt van Posm.",
    "Fout. De urine is geconcentreerder dan plasma, dus CH2O is negatief."
@@ -14505,7 +14505,7 @@
   "vraag": "Hoe maakt de nier verdunde urine?",
   "teControleren": false,
   "opties": [
-   "Door water terug te nemen zonder zout",
+   "Door in de hele verzamelbuis water terug te nemen zonder dat daarbij ook zout wordt teruggenomen",
    "Door AQP2 in te bouwen in de verzamelbuis",
    "Door zout terug te nemen in een segment dat ondoorlaatbaar is voor water",
    "Door water actief in het lumen te pompen"
@@ -14791,7 +14791,7 @@
    "De filtratie in het glomerulus neemt toe",
    "Water verlaat de buis passief via AQP2 naar een steeds hypertonere medulla",
    "Ureum wordt massaal in het lumen gesecreteerd",
-   "Zout wordt actief in het lumen gesecreteerd",
+   "Zout en ureum worden actief in het lumen gesecreteerd, zodat het tubulusvocht steeds hypertoner wordt",
    "Water wordt actief uit het lumen gepompt"
   ],
   "juist": 1,
@@ -14816,7 +14816,7 @@
    "De medulla is daar hypotoon",
    "Er wordt zout teruggenomen terwijl de wand nauwelijks water doorlaat",
    "AQP2 is maximaal ingebouwd",
-   "Er wordt water gesecreteerd in het lumen"
+   "Er wordt in die segmenten voortdurend water vanuit het interstitium in het lumen gesecreteerd"
   ],
   "juist": 1,
   "waarom": [
@@ -15015,10 +15015,10 @@
   "figuur": "DV2_p108.jpg",
   "teControleren": false,
   "opties": [
-   "De osmolaliteit onderaan stijgt sneller",
+   "De osmolaliteit onderaan de medulla stijgt dan nog sneller dan voordien",
    "Alleen het bovenste niveau verandert",
    "Het stijgende deel wordt nog hypotoner",
-   "De osmolaliteit onderaan stijgt niet meer en de gradiënt verdwijnt"
+   "Onderaan stijgt ze niet meer en de gradiënt verdwijnt"
   ],
   "juist": 3,
   "waarom": [
@@ -15052,7 +15052,7 @@
  {
   "id": "nu-h8-048",
   "type": "juistfout",
-  "vraag": "Bij maximale antidiurese bestaat de urine voor de helft uit ureum-osmolen en voor de helft uit NaCl, net als een vaste regel voor elke urine.",
+  "vraag": "Bij maximale antidiurese bestaat de urine altijd voor de helft uit ureum en voor de helft uit NaCl.",
   "teControleren": false,
   "opties": [
    "Juist",
@@ -15182,9 +15182,9 @@
   "teControleren": false,
   "opties": [
    "De OMCD wordt doorlaatbaar voor ureum",
-   "De dikke stijgende lis wordt waterdoorlaatbaar",
+   "De dikke stijgende lis van Henle wordt nu ook doorlaatbaar voor water",
    "De medulla wordt hypotoon",
-   "De verzamelbuis wordt meer doorlaatbaar voor water en de IMCD ook voor ureum"
+   "De verzamelbuis laat meer water door en de IMCD ook ureum"
   ],
   "juist": 3,
   "waarom": [
@@ -15205,7 +15205,7 @@
   "teControleren": false,
   "opties": [
    "NKCC2 transporteert ureum in de binnenste medulla",
-   "De vasa recta voeren ureum actief aan",
+   "De vasa recta voeren ureum met een actieve pomp aan en zetten het tegen zijn gradiënt af in de papil",
    "Ureum gaat via UT-A1 en UT-A3 uit de binnenste medullaire verzamelbuis naar het interstitium",
    "Ureum wordt actief gesecreteerd door de dikke stijgende lis"
   ],
@@ -15264,16 +15264,16 @@
  {
   "id": "nu-h8-059",
   "type": "juistfout",
-  "vraag": "De vasa recta ontstaan uit de efferente arteriolen van de oppervlakkige corticale nefronen.",
+  "vraag": "De vasa recta wisselen water en opgeloste stoffen passief uit met het interstitium.",
   "teControleren": false,
   "opties": [
    "Juist",
    "Fout"
   ],
-  "juist": 1,
+  "juist": 0,
   "waarom": [
-   "De stelling klopt niet. Ze komen van de juxtamedullaire nefronen.",
-   "De stelling is inderdaad fout. Ze komen van de juxtamedullaire nefronen."
+   "De stelling klopt. Die passieve uitwisseling maakt de tegenstroomwisseling mogelijk.",
+   "De stelling is niet fout. Die passieve uitwisseling maakt de tegenstroomwisseling mogelijk."
   ],
   "hoofdstuk": 8,
   "sectie": "nu8-3-de-vasa-recta-als-tegenstroomwisselaar",
@@ -15339,10 +15339,10 @@
   "vraag": "Waarom wast een haarspeldvormig vat de medulla minder uit dan een recht vat?",
   "teControleren": false,
   "opties": [
-   "Het zout dat het dalende been opneemt, wordt in het stijgende been grotendeels weer afgegeven",
+   "Zout dat het dalende been opneemt, gaat er stijgend grotendeels weer uit",
    "Er stroomt geen bloed door het stijgende been",
    "Een recht vat neemt geen zout op",
-   "Het stijgende been is waterondoorlaatbaar en pompt zout actief uit"
+   "Het stijgende been is waterondoorlaatbaar en pompt al het opgenomen zout actief weer uit"
   ],
   "juist": 0,
   "waarom": [
@@ -15364,8 +15364,8 @@
   "opties": [
    "Water wordt in B actief teruggepompt",
    "Het rechte vat bewaart de gradiënt beter",
-   "De haarspeldvorm voert minder osmolen uit de medulla af, zodat de gradiënt beter behouden blijft",
-   "De haarspeld pompt actief zout in het interstitium"
+   "De haarspeld voert minder osmolen af en spaart zo de gradiënt",
+   "De haarspeld pompt actief zout in het interstitium en bouwt zo zelf de gradiënt op"
   ],
   "juist": 2,
   "waarom": [
@@ -15435,14 +15435,14 @@
   "figuur": "DV2_p118.jpg",
   "teControleren": false,
   "opties": [
-   "De NaCl-concentratie in het lumen is daar hoger dan in het interstitium, dat ook veel ureum bevat",
+   "De NaCl-concentratie is er in het lumen hoger dan erbuiten",
    "Aldosteron activeert daar ENaC",
    "Er zit daar veel NKCC2",
-   "Water stroomt daar mee uit en sleurt NaCl mee"
+   "Water stroomt op die plaats massaal mee uit het lumen en sleurt het NaCl via solvent drag mee"
   ],
   "juist": 0,
   "waarom": [
-   "Juist. Dit maakt het single effect in de dunne stijgende lis passief.",
+   "Het interstitium dankt een deel van zijn osmolaliteit aan ureum, dus bevat het lumen meer NaCl.",
    "Fout. Aldosteron werkt distaal.",
    "Fout. NKCC2 zit in het dikke deel.",
    "Fout. Dit segment is waterondoorlaatbaar."
@@ -15613,10 +15613,10 @@
   ],
   "juist": 3,
   "waarom": [
-   "Fout. Hoort bij ADH.",
-   "Fout. Hoort bij ADH.",
-   "Fout. Kerneffect van ADH.",
-   "Juist. AQP1 is constitutief aanwezig."
+   "Niet het gevraagde antwoord. Hoort bij ADH.",
+   "Niet het gevraagde antwoord. Hoort bij ADH.",
+   "Niet het gevraagde antwoord. Kerneffect van ADH.",
+   "AQP1 is constitutief aanwezig."
   ],
   "hoofdstuk": 8,
   "sectie": "nu8-vasopressine-adh-avp-de-regelaar",
@@ -15631,7 +15631,7 @@
    "De binnenste medullaire verzamelbuis wordt meer doorlaatbaar voor ureum",
    "De stijgende lis laat water door",
    "De vasa recta krijgen veel meer flow",
-   "De dalende lis wordt voor het eerst waterdoorlaatbaar"
+   "De dalende lis van Henle wordt nu pas voor het eerst doorlaatbaar voor water"
   ],
   "juist": 0,
   "waarom": [
@@ -15669,15 +15669,15 @@
   "teControleren": false,
   "opties": [
    "Het daalt lineair tot nul",
-   "Het blijft constant tot een drempel en stijgt dan",
-   "Het daalt steil bij de eerste stijging van ADH en vlakt daarna af (hyperbolisch verband)",
+   "Het blijft constant tot een drempelwaarde van ADH en stijgt daarna steil",
+   "Eerst daalt het steil, daarna vlakt de curve af",
    "Het stijgt lineair met ADH"
   ],
   "juist": 2,
   "waarom": [
    "Fout. Er blijft altijd een minimaal volume voor de osmolen.",
    "Fout. Meer ADH verlaagt het debiet.",
-   "Juist. V = osmolen / Uosm, met een maximum voor Uosm.",
+   "Een hyperbolisch verband.",
    "Fout. ADH is antidiuretisch."
   ],
   "hoofdstuk": 8,
@@ -15754,7 +15754,7 @@
   "opties": [
    "AQP3 is basolateraal verdwenen",
    "ADH is onderdrukt, zodat AQP2 niet in de apicale membraan zit",
-   "De lis van Henle is gestopt met zouttransport",
+   "De lis van Henle is gestopt met het terugnemen van zout, zodat er geen gradiënt meer is",
    "De proximale tubulus neemt geen water meer terug"
   ],
   "juist": 1,
@@ -15778,15 +15778,15 @@
   "opties": [
    "Vrij-waterklaring nul",
    "Positieve vrij-waterklaring waardoor de osmolaliteit nog verder daalt",
-   "Negatieve vrij-waterklaring met verder dalende plasma-osmolaliteit",
-   "Positieve vrij-waterklaring, waardoor de plasma-osmolaliteit weer stijgt naar normaal"
+   "Negatieve vrij-waterklaring, met een nog verder dalende plasma-osmolaliteit",
+   "Positieve vrij-waterklaring, met herstel van de osmolaliteit"
   ],
   "juist": 3,
   "waarom": [
    "Fout. De urine is niet iso-osmotisch.",
    "Fout. Water uitscheiden verhoogt de osmolaliteit.",
    "Fout. Dat zou bij ongepaste ADH zijn.",
-   "Juist. Vrij water wordt uitgescheiden."
+   "Ze plast vrij water uit, zodat de plasma-osmolaliteit weer naar normaal stijgt."
   ],
   "hoofdstuk": 8,
   "sectie": "nu8-vasopressine-adh-avp-de-regelaar",
@@ -15807,10 +15807,10 @@
   ],
   "juist": 2,
   "waarom": [
-   "Fout. ADH zet de IMCD open voor ureum.",
-   "Fout. AQP2 is ingebouwd.",
-   "Juist. Onder ADH daalt ze.",
-   "Fout. Geconcentreerde urine."
+   "Niet het gevraagde antwoord. ADH zet de IMCD open voor ureum.",
+   "Niet het gevraagde antwoord. AQP2 is ingebouwd.",
+   "Onder ADH daalt ze.",
+   "Niet het gevraagde antwoord. Geconcentreerde urine."
   ],
   "hoofdstuk": 8,
   "sectie": "nu8-vasopressine-adh-avp-de-regelaar",
@@ -15842,63 +15842,75 @@
  },
  {
   "id": "nu-h8-087",
-  "type": "juistfout",
-  "vraag": "De osmolaliteit van het interstitium in de cortex is altijd ongeveer gelijk aan die van plasma.",
+  "type": "mc",
+  "vraag": "Welke prikkel zet bij hem de vrijzetting van ADH het meest in gang?",
   "casusId": "nu-h8-woestijn",
   "casus": "Een wandelaar loopt een hele dag door de woestijn zonder voldoende te drinken. Zijn urine is donker en schaars.",
   "teControleren": false,
   "opties": [
-   "Juist",
-   "Fout"
-  ],
-  "juist": 0,
-  "waarom": [
-   "De stelling klopt. Ongeveer 290-300 mOsm/kg, bij diurese en antidiurese.",
-   "De stelling is niet fout. Ongeveer 290-300 mOsm/kg, bij diurese en antidiurese."
-  ],
-  "hoofdstuk": 8,
-  "sectie": "nu8-de-corticomedullaire-osmolaliteitsgradient",
-  "kop": "De corticomedullaire osmolaliteitsgradiënt"
- },
- {
-  "id": "nu-h8-088",
-  "type": "juistfout",
-  "vraag": "De corticomedullaire gradiënt verdwijnt volledig bij waterdiurese.",
-  "casusId": "nu-h8-woestijn",
-  "casus": "Een wandelaar loopt een hele dag door de woestijn zonder voldoende te drinken. Zijn urine is donker en schaars.",
-  "teControleren": false,
-  "opties": [
-   "Juist",
-   "Fout"
+   "Een gedaalde plasma-osmolaliteit, gemeten door de macula densa",
+   "Een gestegen plasma-osmolaliteit, gemeten door osmoreceptoren",
+   "Een sterkere rek van de voorkamers door een groter bloedvolume",
+   "Een gestegen urine-osmolaliteit, gemeten in de verzamelbuis"
   ],
   "juist": 1,
   "waarom": [
-   "De stelling klopt niet. Ze bestaat altijd (minstens ongeveer 500 diep in de medulla), maar is minder steil.",
-   "De stelling is inderdaad fout. Ze bestaat altijd (minstens ongeveer 500 diep in de medulla), maar is minder steil."
+   "Bij waterverlies stijgt de osmolaliteit, en de macula densa regelt ADH niet.",
+   "Waterverlies zonder drinken concentreert het plasma, wat de osmoreceptoren prikkelt.",
+   "Hij verliest vocht, en meer rek zou ADH juist remmen.",
+   "De nier meet haar eigen urine niet om ADH te regelen."
   ],
   "hoofdstuk": 8,
-  "sectie": "nu8-de-corticomedullaire-osmolaliteitsgradient",
-  "kop": "De corticomedullaire osmolaliteitsgradiënt"
+  "sectie": "nu8-vasopressine-adh-avp-de-regelaar",
+  "kop": "Vasopressine (ADH, AVP): de regelaar"
  },
  {
-  "id": "nu-h8-089",
-  "type": "juistfout",
-  "vraag": "Drie mechanismen houden de gradiënt in stand: de tegenstroomversterker, ureumrecycling en de vasa recta als tegenstroomwisselaar.",
+  "id": "nu-h8-088",
+  "type": "mc",
+  "vraag": "Welk waterkanaal wordt onder invloed van ADH bij hem extra ingebouwd, en waar?",
   "casusId": "nu-h8-woestijn",
   "casus": "Een wandelaar loopt een hele dag door de woestijn zonder voldoende te drinken. Zijn urine is donker en schaars.",
   "teControleren": false,
   "opties": [
-   "Juist",
-   "Fout"
+   "AQP1, in het apicale membraan van de dunne dalende lis",
+   "AQP3, in het apicale membraan van de dikke stijgende lis",
+   "AQP2, in het apicale membraan van de verzamelbuis",
+   "AQP2, in het basolaterale membraan van de proximale tubulus"
   ],
-  "juist": 0,
+  "juist": 2,
   "waarom": [
-   "De stelling klopt. De verzamelbuis gebruikt de gradiënt daarna.",
-   "De stelling is niet fout. De verzamelbuis gebruikt de gradiënt daarna."
+   "AQP1 is daar altijd aanwezig en niet door ADH geregeld.",
+   "AQP3 zit basolateraal in de verzamelbuis, en de dikke stijgende lis blijft waterdicht.",
+   "Vesikels met AQP2 versmelten met de apicale membraan.",
+   "AQP2 zit apicaal in de verzamelbuis, niet proximaal."
   ],
   "hoofdstuk": 8,
-  "sectie": "nu8-de-corticomedullaire-osmolaliteitsgradient",
-  "kop": "De corticomedullaire osmolaliteitsgradiënt"
+  "sectie": "nu8-watertransport-is-altijd-passief",
+  "kop": "Watertransport is altijd passief"
+ },
+ {
+  "id": "nu-h8-089",
+  "type": "reken",
+  "vraag": "Hij moet 600 mOsm per dag uitscheiden en concentreert maximaal tot 1200 mOsm/kg. Hoeveel urine maakt hij dan minstens per dag?",
+  "casusId": "nu-h8-woestijn",
+  "casus": "Een wandelaar loopt een hele dag door de woestijn zonder voldoende te drinken. Zijn urine is donker en schaars.",
+  "teControleren": false,
+  "opties": [
+   "0,12 L",
+   "0,5 L",
+   "2 L",
+   "12 L"
+  ],
+  "juist": 1,
+  "waarom": [
+   "Daarvoor zou de urine 5000 mOsm/kg moeten zijn.",
+   "600 / 1200 = 0,5 L.",
+   "Dat is de deling omgekeerd (1200 / 600).",
+   "Dat is het maximale volume bij een urine van 50 mOsm/kg."
+  ],
+  "hoofdstuk": 8,
+  "sectie": "nu8-uitscheiding-van-opgeloste-stoffen",
+  "kop": "Uitscheiding van opgeloste stoffen"
  },
  {
   "id": "nu-h8-090",
@@ -15919,6 +15931,60 @@
    "Fout. Dan was er geen gradiënt.",
    "Juist. De gradiënt is bij antidiurese veel steiler.",
    "Fout. Onderschat beide."
+  ],
+  "hoofdstuk": 8,
+  "sectie": "nu8-de-corticomedullaire-osmolaliteitsgradient",
+  "kop": "De corticomedullaire osmolaliteitsgradiënt"
+ },
+ {
+  "id": "nu-h8-091",
+  "type": "juistfout",
+  "vraag": "De osmolaliteit van het interstitium in de cortex is altijd ongeveer gelijk aan die van plasma.",
+  "teControleren": false,
+  "opties": [
+   "Juist",
+   "Fout"
+  ],
+  "juist": 0,
+  "waarom": [
+   "De stelling klopt. Ongeveer 290-300 mOsm/kg, bij diurese en antidiurese.",
+   "De stelling is niet fout. Ongeveer 290-300 mOsm/kg, bij diurese en antidiurese."
+  ],
+  "hoofdstuk": 8,
+  "sectie": "nu8-de-corticomedullaire-osmolaliteitsgradient",
+  "kop": "De corticomedullaire osmolaliteitsgradiënt"
+ },
+ {
+  "id": "nu-h8-092",
+  "type": "juistfout",
+  "vraag": "De corticomedullaire gradiënt verdwijnt volledig bij waterdiurese.",
+  "teControleren": false,
+  "opties": [
+   "Juist",
+   "Fout"
+  ],
+  "juist": 1,
+  "waarom": [
+   "De stelling klopt niet. Ze bestaat altijd (minstens ongeveer 500 diep in de medulla), maar is minder steil.",
+   "De stelling is inderdaad fout. Ze bestaat altijd (minstens ongeveer 500 diep in de medulla), maar is minder steil."
+  ],
+  "hoofdstuk": 8,
+  "sectie": "nu8-de-corticomedullaire-osmolaliteitsgradient",
+  "kop": "De corticomedullaire osmolaliteitsgradiënt"
+ },
+ {
+  "id": "nu-h8-093",
+  "type": "juistfout",
+  "vraag": "Drie mechanismen houden de gradiënt in stand: de tegenstroomversterker, ureumrecycling en de vasa recta als tegenstroomwisselaar.",
+  "teControleren": false,
+  "opties": [
+   "Juist",
+   "Fout"
+  ],
+  "juist": 0,
+  "waarom": [
+   "De stelling klopt. De verzamelbuis gebruikt de gradiënt daarna.",
+   "De stelling is niet fout. De verzamelbuis gebruikt de gradiënt daarna."
   ],
   "hoofdstuk": 8,
   "sectie": "nu8-de-corticomedullaire-osmolaliteitsgradient",
@@ -16005,7 +16071,7 @@
    "Door de eiwitexcretie",
    "Door aanpassing van de waterexcretie (ADH) en de waterinname (dorst)",
    "Door de bicarbonaatexcretie",
-   "Door de natriumexcretie via aldosteron aan te passen"
+   "Door vooral de natriumuitscheiding via aldosteron voortdurend aan te passen"
   ],
   "juist": 1,
   "waarom": [
@@ -16180,7 +16246,7 @@
   "opties": [
    "De nier kan niet meer dan 70 mmol per dag uitscheiden",
    "De darm neemt het natrium pas na dagen op",
-   "ANP daalt na een zoutrijk dieet",
+   "Een zoutrijk dieet onderdrukt ANP meteen, zodat de nier enkele dagen lang het extra zout actief blijft vasthouden",
    "De nier past de natriumexcretie pas aan naarmate het extracellulair volume toeneemt"
   ],
   "juist": 3,
@@ -16539,10 +16605,10 @@
   ],
   "juist": 3,
   "waarom": [
-   "Fout. Klopt, indirect effect.",
-   "Fout. Klopt.",
-   "Fout. Klopt.",
-   "Juist. De FF stijgt en de proximale reabsorptie neemt toe."
+   "Deze uitspraak is juist, dus niet het gevraagde antwoord. Indirect effect.",
+   "Deze uitspraak is juist, dus niet het gevraagde antwoord.",
+   "Deze uitspraak is juist, dus niet het gevraagde antwoord.",
+   "De FF stijgt en de proximale reabsorptie neemt toe."
   ],
   "hoofdstuk": 9,
   "sectie": "nu9-de-effectoren-vier-parallelle-wegen",
@@ -16556,7 +16622,7 @@
   "opties": [
    "De RPF daalt sterker dan de GFR, zodat de filtratiefractie stijgt",
    "De RPF stijgt en de FF daalt",
-   "De GFR daalt sterker dan de RPF, zodat de FF daalt",
+   "De GFR daalt veel sterker dan de RPF, zodat de filtratiefractie uitgesproken daalt",
    "De natriumexcretie stijgt om de nier te beschermen"
   ],
   "juist": 0,
@@ -16601,9 +16667,9 @@
   "teControleren": false,
   "opties": [
    "Bij elke kleine volumetoename",
-   "Alleen bij hypoxemie",
+   "Alleen wanneer er tegelijk een hypoxemie is",
    "Alleen bij hyperglykemie",
-   "Bij een daling van het circulerend volume van meer dan 5-10%"
+   "Pas bij een volumedaling van meer dan 5-10%"
   ],
   "juist": 3,
   "waarom": [
@@ -16818,7 +16884,7 @@
   "opties": [
    "De osmoreceptoren werken alleen bij ondervulling",
    "Het volume verschuift de drempel en verandert de helling van de ADH-respons",
-   "Het natrium is bij de ondervulde persoon per definitie hoger",
+   "Het plasmanatrium is bij de ondervulde persoon per definitie veel hoger dan bij de andere",
    "ADH wordt bij overvulling niet meer gemaakt in de hypofyse"
   ],
   "juist": 1,
@@ -17005,7 +17071,7 @@
   "teControleren": false,
   "opties": [
    "De osmolaliteit in de cellen stijgt mee en er is geen blijvende waterverschuiving",
-   "Het extracellulair volume wordt groter door wateraantrekking",
+   "Het extracellulair volume wordt blijvend veel groter doordat ureum water uit de cellen trekt",
    "De cellen zwellen blijvend",
    "De cellen krimpen blijvend"
   ],
@@ -17027,8 +17093,8 @@
   "teControleren": false,
   "opties": [
    "Beide compartimenten worden kleiner bij hogere osmolaliteit",
-   "Beide compartimenten worden groter bij lagere osmolaliteit",
-   "Het extracellulair volume wordt groter, het intracellulaire kleiner en de osmolaliteit stijgt",
+   "Beide compartimenten worden flink groter, terwijl de osmolaliteit in allebei daalt",
+   "Extracellulair groter, intracellulair kleiner, osmolaliteit hoger",
    "Alleen het intracellulaire volume wordt groter"
   ],
   "juist": 2,
@@ -17099,7 +17165,7 @@
   ],
   "juist": 1,
   "waarom": [
-   "Fout. Natrium niet verdubbeld.",
+   "Dat is 320 - 138: natrium niet verdubbeld en ureum en glucose niet meegeteld.",
    "Juist. Berekend 276 + 6 + 5 = 287; 320 - 287 = 33.",
    "Fout. De gemeten waarde ligt duidelijk hoger dan berekend.",
    "Fout. Ureum en glucose niet meegerekend."
@@ -17211,7 +17277,7 @@
    "Een hogere capillaire permeabiliteit, waardoor de interstitiële oncotische druk stijgt",
    "Uitsluitend een afsluiting van lymfevaten",
    "Een lagere capillaire permeabiliteit",
-   "Een daling van de interstitiële oncotische druk"
+   "Een daling van de oncotische druk in het interstitium, waardoor er vocht uit de capillairen lekt"
   ],
   "juist": 0,
   "waarom": [
@@ -17286,8 +17352,8 @@
   "opties": [
    "Fors zweten",
    "Lisdiureticagebruik",
-   "Afzuigen van maagvocht",
-   "Drainage van pancreassap via een fistel"
+   "Langdurig afzuigen van maagvocht",
+   "Een pancreasfistel met drainage"
   ],
   "juist": 3,
   "waarom": [
@@ -17433,7 +17499,7 @@
  {
   "id": "nu-h9-079",
   "type": "juistfout",
-  "vraag": "Bij overmaat aan aldosteron door zoethout treedt na enkele dagen aldosteron-escape op.",
+  "vraag": "Bij een mineralocorticoïde overmaat door zoethout treedt na enkele dagen escape op.",
   "teControleren": false,
   "opties": [
    "Juist",
@@ -17493,7 +17559,7 @@
    "De zieke, slecht doorbloede nier maakt renine en scheidt minder natrium uit",
    "Er is een tekort aan aldosteron",
    "De nier verliest te veel natrium",
-   "Het hartdebiet valt sterk weg"
+   "Het hartdebiet valt sterk weg, waardoor de bloeddruk reflexmatig te hoog wordt"
   ],
   "juist": 0,
   "waarom": [
@@ -17514,14 +17580,14 @@
   "opties": [
    "SIADH bij euvolemie",
    "Onderdrukt ADH met natriumverlies via de nier",
-   "Laag effectief circulerend volume met RAAS-activatie, niet-osmotische ADH en sterke natriumretentie",
-   "Verminderde proximale natriumreabsorptie"
+   "Laag effectief circulerend volume met RAAS, ADH en Na+-retentie",
+   "Verminderde proximale natriumreabsorptie, zodat er veel water met het natrium in het buikvocht terechtkomt"
   ],
   "juist": 2,
   "waarom": [
    "Fout. SIADH geeft hoog urine-Na en geen oedeem.",
    "Fout. Urine-Na is juist zeer laag.",
-   "Juist. Laag urine-Na en hyponatriëmie samen.",
+   "Niet-osmotische ADH geeft de hyponatriëmie, de sterke Na+-retentie het lage urine-Na+.",
    "Fout. Die is verhoogd."
   ],
   "hoofdstuk": 9,
@@ -17737,14 +17803,14 @@
   "teControleren": false,
   "opties": [
    "Hydrochloorthiazide",
-   "Acetazolamide (koolzuuranhydraseremmer)",
+   "Acetazolamide",
    "Spironolacton",
    "Furosemide"
   ],
   "juist": 1,
   "waarom": [
    "Fout. Geeft alkalose.",
-   "Juist. Bicarbonaatverlies (acidose) en kaliumverlies.",
+   "De koolzuuranhydraseremmer geeft bicarbonaatverlies (acidose) en kaliumverlies.",
    "Fout. Spaart kalium en geeft acidose.",
    "Fout. Geeft alkalose."
   ],
@@ -17780,9 +17846,9 @@
   "vraag": "Waarom versterkt een thiazide het effect van een lisdiureticum?",
   "teControleren": false,
   "opties": [
-   "Het blokkeert het volgende segment, dat na NKCC2-blokkade meer natrium zou terugnemen",
+   "Het blokkeert het segment erna, dat anders meer Na+ terugneemt",
    "Het verhoogt de filtratie in het glomerulus sterk",
-   "Het remt de afbraak van het lisdiureticum",
+   "Het remt de afbraak van het lisdiureticum in de lever, zodat de spiegel veel hoger blijft",
    "Het blokkeert dezelfde transporter sterker"
   ],
   "juist": 0,
@@ -17970,15 +18036,15 @@
   "opties": [
    "De andere buffers werken alleen in de urine",
    "Bicarbonaat is de enige buffer in het lichaam",
-   "De andere buffers veranderen niet bij acidose",
-   "Volgens het isohydrisch principe verdeelt een H+-belasting zich in een vaste verhouding over alle buffers"
+   "De andere buffers in het plasma en in de cellen veranderen helemaal niet bij een acidose",
+   "Door het isohydrisch principe zijn alle buffers in evenwicht"
   ],
   "juist": 3,
   "waarom": [
    "Fout. Ze werken ook in bloed en cellen.",
    "Fout. Er zijn ook Hb, eiwitten en fosfaten.",
    "Fout. Ze worden mee verbruikt.",
-   "Juist. Ken je één buffer, dan ken je de andere."
+   "Een H+-belasting verdeelt zich in een vaste verhouding over alle buffers, dus één paar volstaat."
   ],
   "hoofdstuk": 10,
   "sectie": "nu10-buffers",
@@ -18348,7 +18414,7 @@
   "vraag": "Welke buffer draagt bij tot het niet-titreerbaar zuur?",
   "teControleren": false,
   "opties": [
-   "Creatinine",
+   "Creatinine in de urine",
    "Ammoniak (NH3/NH4+)",
    "Fosfaat",
    "Urinezuur"
@@ -18372,7 +18438,7 @@
   "opties": [
    "H2PO4- wordt slechter door NaPi opgenomen en acidose remt de NaPi-synthese",
    "HPO42- wordt omgezet in NH4+",
-   "Fosfaat wordt distaal actief gesecreteerd door ROMK",
+   "Fosfaat wordt bij acidose in het distale nefron actief via ROMK-kanalen in het lumen gesecreteerd",
    "De GFR stijgt sterk bij acidose"
   ],
   "juist": 0,
@@ -18579,10 +18645,10 @@
   ],
   "juist": 2,
   "waarom": [
-   "Fout. Klopt.",
-   "Fout. Klopt.",
-   "Juist. Ze houdt NH3 juist hoog in de medulla en laag in de cortex.",
-   "Fout. Klopt."
+   "Deze uitspraak is juist, dus niet het gevraagde antwoord.",
+   "Deze uitspraak is juist, dus niet het gevraagde antwoord.",
+   "Ze houdt NH3 juist hoog in de medulla en laag in de cortex.",
+   "Deze uitspraak is juist, dus niet het gevraagde antwoord."
   ],
   "hoofdstuk": 10,
   "sectie": "nu10-de-drie-acties-van-de-nier",
@@ -18595,8 +18661,8 @@
   "figuur": "BB3_p067.jpg",
   "teControleren": false,
   "opties": [
-   "NH3 uit het medullaire interstitium diffundeert in het zure lumen van de verzamelbuis en wordt daar als NH4+ gevangen",
-   "Glutamine wordt door de tubuluscel gemaakt uit ureum",
+   "NH3 diffundeert in het zure lumen en wordt er als NH4+ gevangen",
+   "Glutamine wordt in de tubuluscel van de verzamelbuis opnieuw opgebouwd uit ureum en bicarbonaat",
    "HCO3- wordt gesecreteerd in ruil voor Cl-",
    "NH3 recirculeert naar het dalende deel van de lis"
   ],
@@ -18619,9 +18685,9 @@
   "teControleren": false,
   "opties": [
    "Het wordt als NH3 uitgeademd",
-   "Het wordt omgezet in ureum en glutamine, en glutamine dient weer als substraat in de nier",
+   "Er ontstaan ureum en glutamine, en de glutamine dient de nier weer",
    "Het wordt onveranderd in gal uitgescheiden",
-   "Het wordt in de lever omgezet in HCO3- dat als gas verdwijnt"
+   "Het wordt in de lever volledig omgezet in HCO3-, dat daarna als gas via de longen verdwijnt"
   ],
   "juist": 1,
   "waarom": [
@@ -18642,16 +18708,16 @@
   "teControleren": false,
   "opties": [
    "Er ontstaat een metabole alkalose",
-   "HCO3- wordt dan paracellulair volledig teruggenomen",
+   "Al het gefilterde HCO3- wordt dan paracellulair tussen de cellen door teruggenomen",
    "De urine wordt sterk zuur",
-   "HCO3- blijft in het lumen en de H+-secretie loopt vast doordat H+ niet wordt geneutraliseerd"
+   "HCO3- blijft in het lumen en de H+-secretie loopt vast"
   ],
   "juist": 3,
   "waarom": [
    "Fout. Bicarbonaatverlies geeft acidose.",
    "Fout. Er is geen compenserende paracellulaire route van belang.",
    "Fout. Ze wordt juist alkalischer door bicarbonaat.",
-   "Juist. Zonder CA IV geen CO2-vorming in het lumen."
+   "Het gesecreteerde H+ wordt niet meer geneutraliseerd."
   ],
   "hoofdstuk": 10,
   "sectie": "nu10-de-drie-acties-van-de-nier",
@@ -19178,20 +19244,20 @@
  {
   "id": "nu-h10-072",
   "type": "mc",
-  "vraag": "pH 7,30, HCO3- 20 mmol/L, pCO2 35 mmHg. Wat is de juiste interpretatie?",
+  "vraag": "pH 7,31, HCO3- 17 mmol/L, pCO2 35 mmHg. Wat is de juiste interpretatie?",
   "teControleren": false,
   "opties": [
-   "Respiratoire acidose",
-   "Metabole alkalose",
-   "Respiratoire alkalose",
-   "Metabole acidose; de lage pCO2 hoort bij de compensatie (controleer met de formule)"
+   "Respiratoire acidose met renale compensatie",
+   "Metabole alkalose met respiratoire compensatie",
+   "Respiratoire alkalose met renale compensatie",
+   "Metabole acidose met passende compensatie"
   ],
   "juist": 3,
   "waarom": [
-   "Fout. Daarvoor moet de pCO2 verhoogd zijn.",
-   "Fout. HCO3- is verlaagd en de pH laag.",
-   "Fout. De pH is acidotisch.",
-   "Juist. Een lage pCO2 kan geen acidose verklaren."
+   "Daarvoor moet de pCO2 verhoogd zijn.",
+   "HCO3- is verlaagd en de pH is laag.",
+   "De pH is acidotisch.",
+   "Verwacht 1,5 x 17 + 8 = 33,5 (± 2), en 35 past daarbij. Een lage pCO2 kan geen acidose verklaren."
   ],
   "hoofdstuk": 10,
   "sectie": "nu10-het-stappenplan",
@@ -19310,7 +19376,7 @@
  {
   "id": "nu-h10-078",
   "type": "reken",
-  "vraag": "pH 7,23, HCO3- 10, pCO2 23, Na+ 132, Cl- 93 (mmol/L). Wat is de anion gap zonder kalium?",
+  "vraag": "pH 7,26, HCO3- 10, pCO2 23, Na+ 132, Cl- 93 (mmol/L). Wat is de anion gap zonder kalium?",
   "teControleren": false,
   "opties": [
    "29 mmol/L",
@@ -19335,16 +19401,16 @@
   "vraag": "Na+ 140, K+ 4, Cl- 115, HCO3- 14 (mmol/L). Wat klopt voor de anion gap?",
   "teControleren": false,
   "opties": [
-   "25: high anion gap",
-   "1: negatieve gap",
-   "11 zonder kalium: een non-anion gap acidose bij deze lage HCO3-",
-   "29: high anion gap"
+   "25 zonder kalium: een acidose met een hoge anion gap",
+   "1 zonder kalium: een negatieve anion gap door labofout",
+   "11 zonder kalium: een acidose met normale anion gap",
+   "29 zonder kalium: een acidose met een hoge anion gap"
   ],
   "juist": 2,
   "waarom": [
    "Fout. Cl- niet meegeteld.",
    "Fout. Verkeerde aftrekking.",
-   "Juist. 140 - 129 = 11; Cl- is verhoogd.",
+   "140 - (115 + 14) = 11, met een laag HCO3-.",
    "Fout. Rekenfout."
   ],
   "hoofdstuk": 10,
@@ -19602,10 +19668,10 @@
   ],
   "juist": 0,
   "waarom": [
-   "Juist. Geeft metabole alkalose.",
-   "Fout. Staat erin.",
-   "Fout. Staat erin.",
-   "Fout. Staat erin."
+   "Geeft metabole alkalose.",
+   "Niet het gevraagde antwoord. Staat erin.",
+   "Niet het gevraagde antwoord. Staat erin.",
+   "Niet het gevraagde antwoord. Staat erin."
   ],
   "hoofdstuk": 10,
   "sectie": "nu10-high-anion-gap-kussmale",
@@ -19638,7 +19704,7 @@
   "type": "mc",
   "vraag": "Hoe beoordeel je de compensatie?",
   "casusId": "nu-h10-dka10",
-  "casus": "Een 22-jarige met type 1-diabetes heeft sinds twee dagen gastro-enteritis en heeft haar insuline verminderd. Ze ademt diep en snel. pH 7,16, HCO3- 9 mmol/L, pCO2 22 mmHg, Na+ 134 mmol/L, Cl- 98 mmol/L, glucose 540 mg/dL.",
+  "casus": "Een 22-jarige met type 1-diabetes heeft sinds twee dagen gastro-enteritis en heeft haar insuline verminderd. Ze ademt diep en snel. pH 7,23, HCO3- 9 mmol/L, pCO2 22 mmHg, Na+ 134 mmol/L, Cl- 98 mmol/L, glucose 540 mg/dL.",
   "teControleren": false,
   "opties": [
    "Er is een bijkomende respiratoire alkalose",
@@ -19662,7 +19728,7 @@
   "type": "reken",
   "vraag": "Wat is de anion gap (zonder kalium)?",
   "casusId": "nu-h10-dka10",
-  "casus": "Een 22-jarige met type 1-diabetes heeft sinds twee dagen gastro-enteritis en heeft haar insuline verminderd. Ze ademt diep en snel. pH 7,16, HCO3- 9 mmol/L, pCO2 22 mmHg, Na+ 134 mmol/L, Cl- 98 mmol/L, glucose 540 mg/dL.",
+  "casus": "Een 22-jarige met type 1-diabetes heeft sinds twee dagen gastro-enteritis en heeft haar insuline verminderd. Ze ademt diep en snel. pH 7,23, HCO3- 9 mmol/L, pCO2 22 mmHg, Na+ 134 mmol/L, Cl- 98 mmol/L, glucose 540 mg/dL.",
   "teControleren": false,
   "opties": [
    "36 mmol/L",
@@ -19686,7 +19752,7 @@
   "type": "mc",
   "vraag": "Wat is de meest waarschijnlijke oorzaak van de zuur-basestoornis?",
   "casusId": "nu-h10-dka10",
-  "casus": "Een 22-jarige met type 1-diabetes heeft sinds twee dagen gastro-enteritis en heeft haar insuline verminderd. Ze ademt diep en snel. pH 7,16, HCO3- 9 mmol/L, pCO2 22 mmHg, Na+ 134 mmol/L, Cl- 98 mmol/L, glucose 540 mg/dL.",
+  "casus": "Een 22-jarige met type 1-diabetes heeft sinds twee dagen gastro-enteritis en heeft haar insuline verminderd. Ze ademt diep en snel. pH 7,23, HCO3- 9 mmol/L, pCO2 22 mmHg, Na+ 134 mmol/L, Cl- 98 mmol/L, glucose 540 mg/dL.",
   "teControleren": false,
   "opties": [
    "Verlies van bicarbonaat door diarree alleen",
@@ -19710,13 +19776,13 @@
   "type": "mc",
   "vraag": "Wat is juist over haar kalium?",
   "casusId": "nu-h10-dka10",
-  "casus": "Een 22-jarige met type 1-diabetes heeft sinds twee dagen gastro-enteritis en heeft haar insuline verminderd. Ze ademt diep en snel. pH 7,16, HCO3- 9 mmol/L, pCO2 22 mmHg, Na+ 134 mmol/L, Cl- 98 mmol/L, glucose 540 mg/dL.",
+  "casus": "Een 22-jarige met type 1-diabetes heeft sinds twee dagen gastro-enteritis en heeft haar insuline verminderd. Ze ademt diep en snel. pH 7,23, HCO3- 9 mmol/L, pCO2 22 mmHg, Na+ 134 mmol/L, Cl- 98 mmol/L, glucose 540 mg/dL.",
   "teControleren": false,
   "opties": [
-   "Na insuline zal het plasmakalium stijgen",
-   "Ze heeft zeker een verhoogd totaal lichaamskalium",
+   "Na het starten van insuline zal haar plasmakalium verder stijgen",
+   "Een normaal plasmakalium sluit een totaal tekort bij haar uit",
    "Kalium speelt geen rol bij deze stoornis",
-   "Het plasmakalium kan normaal of hoog zijn terwijl er een tekort in het lichaam is"
+   "Het plasmakalium kan normaal zijn bij een totaal tekort"
   ],
   "juist": 3,
   "waarom": [
@@ -19724,6 +19790,30 @@
    "Fout. Er is juist verlies.",
    "Fout. Het is essentieel bij de behandeling.",
    "Juist. Verschuiving naar buiten en renaal verlies."
+  ],
+  "hoofdstuk": 10,
+  "sectie": "nu10-high-anion-gap-kussmale",
+  "kop": "High anion gap: KUSSMALE"
+ },
+ {
+  "id": "nu-h10-166",
+  "type": "mc",
+  "casus": "Een 22-jarige met type 1-diabetes heeft sinds twee dagen gastro-enteritis en heeft haar insuline verminderd. Ze ademt diep en snel. pH 7,23, HCO3- 9 mmol/L, pCO2 22 mmHg, Na+ 134 mmol/L, Cl- 98 mmol/L, glucose 540 mg/dL.",
+  "casusId": "nu-h10-dka10",
+  "vraag": "Waarom verliest ze de laatste dagen veel water en kalium via de urine?",
+  "opties": [
+   "Door insulinetekort wordt NKCC2 in de lis van Henle geblokkeerd",
+   "De ketonen blokkeren de kaliumsecretie en houden het water in de cel",
+   "Glucose boven de drempel geeft osmotische diurese met meer distale flow",
+   "De hyperglykemie legt de filtratie stil, zodat alleen water nog passeert"
+  ],
+  "juist": 2,
+  "teControleren": false,
+  "waarom": [
+   "NKCC2 hangt niet op die manier van insuline af.",
+   "Ketonen zijn niet-resorbeerbare anionen die net meer K+-verlies geven.",
+   "De osmotische diurese voert water en kalium mee.",
+   "Er is juist glucosurie, dus er wordt wel gefilterd."
   ],
   "hoofdstuk": 10,
   "sectie": "nu10-high-anion-gap-kussmale",
@@ -19868,10 +19958,10 @@
   ],
   "juist": 2,
   "waarom": [
-   "Fout. Klopt.",
-   "Fout. Klopt.",
-   "Juist. NaCl 0,9% bevat geen organisch zuur; het is een non-gap acidose.",
-   "Fout. Klopt."
+   "Deze uitspraak is juist, dus niet het gevraagde antwoord.",
+   "Deze uitspraak is juist, dus niet het gevraagde antwoord.",
+   "NaCl 0,9% bevat geen organisch zuur; het is een non-gap acidose.",
+   "Deze uitspraak is juist, dus niet het gevraagde antwoord."
   ],
   "hoofdstuk": 10,
   "sectie": "nu10-normal-non-anion-gap-metabole-acidose",
@@ -19886,7 +19976,7 @@
    "Een koolzuuranhydraseremmer",
    "Amiloride",
    "Spironolacton",
-   "Een thiazide"
+   "Een thiazidediureticum in hoge dosis"
   ],
   "juist": 0,
   "waarom": [
@@ -19908,7 +19998,7 @@
    "Respiratoire alkalose als primaire stoornis",
    "Metabole alkalose",
    "Metabole acidose met normale anion gap en hoog chloor",
-   "Metabole acidose met hoge anion gap"
+   "Metabole acidose met een hoge anion gap door opstapeling van zuren uit het sap"
   ],
   "juist": 2,
   "waarom": [
@@ -19999,7 +20089,7 @@
   "vraag": "Urine-Na+ 30, urine-K+ 20, urine-Cl- 90 mmol/L bij een non-gap acidose. Wat klopt?",
   "teControleren": false,
   "opties": [
-   "Urinaire anion gap 140: high gap acidose",
+   "Urinaire anion gap +140: pleit voor een acidose met hoge gap",
    "Urinaire anion gap +40: pleit voor RTA",
    "Urinaire anion gap -60: pleit voor distale RTA",
    "Urinaire anion gap -40: pleit voor een gastro-intestinale oorzaak"
@@ -20042,12 +20132,12 @@
   "type": "mc",
   "vraag": "Welke zuur-basestoornis heeft ze?",
   "casusId": "nu-h10-sjogren",
-  "casus": "Een vrouw van 38 met het syndroom van Sjögren heeft spierzwakte. pH 7,29, HCO3- 15 mmol/L, pCO2 31 mmHg, Na+ 139 mmol/L, K+ 2,8 mmol/L, Cl- 114 mmol/L, urine-pH 6,6. Ze neemt nog geen medicatie.",
+  "casus": "Een vrouw van 38 met het syndroom van Sjögren heeft spierzwakte. pH 7,31, HCO3- 15 mmol/L, pCO2 31 mmHg, Na+ 139 mmol/L, K+ 2,8 mmol/L, Cl- 114 mmol/L, urine-pH 6,6. Ze neemt nog geen medicatie.",
   "teControleren": false,
   "opties": [
    "Metabole acidose met normale anion gap en passende compensatie",
-   "High anion gap metabole acidose",
-   "Metabole acidose met respiratoire acidose",
+   "Metabole acidose met hoge anion gap en passende compensatie",
+   "Metabole acidose met normale anion gap en respiratoire acidose",
    "Respiratoire alkalose met metabole compensatie"
   ],
   "juist": 0,
@@ -20066,7 +20156,7 @@
   "type": "mc",
   "vraag": "Wat is de meest waarschijnlijke oorzaak?",
   "casusId": "nu-h10-sjogren",
-  "casus": "Een vrouw van 38 met het syndroom van Sjögren heeft spierzwakte. pH 7,29, HCO3- 15 mmol/L, pCO2 31 mmHg, Na+ 139 mmol/L, K+ 2,8 mmol/L, Cl- 114 mmol/L, urine-pH 6,6. Ze neemt nog geen medicatie.",
+  "casus": "Een vrouw van 38 met het syndroom van Sjögren heeft spierzwakte. pH 7,31, HCO3- 15 mmol/L, pCO2 31 mmHg, Na+ 139 mmol/L, K+ 2,8 mmol/L, Cl- 114 mmol/L, urine-pH 6,6. Ze neemt nog geen medicatie.",
   "teControleren": false,
   "opties": [
    "Lactaatacidose",
@@ -20090,7 +20180,7 @@
   "type": "mc",
   "vraag": "Waar zit het defect?",
   "casusId": "nu-h10-sjogren",
-  "casus": "Een vrouw van 38 met het syndroom van Sjögren heeft spierzwakte. pH 7,29, HCO3- 15 mmol/L, pCO2 31 mmHg, Na+ 139 mmol/L, K+ 2,8 mmol/L, Cl- 114 mmol/L, urine-pH 6,6. Ze neemt nog geen medicatie.",
+  "casus": "Een vrouw van 38 met het syndroom van Sjögren heeft spierzwakte. pH 7,31, HCO3- 15 mmol/L, pCO2 31 mmHg, Na+ 139 mmol/L, K+ 2,8 mmol/L, Cl- 114 mmol/L, urine-pH 6,6. Ze neemt nog geen medicatie.",
   "teControleren": false,
   "opties": [
    "In de HCO3--reabsorptie in de proximale tubulus",
@@ -20114,18 +20204,18 @@
   "type": "mc",
   "vraag": "Waarom is haar kalium laag?",
   "casusId": "nu-h10-sjogren",
-  "casus": "Een vrouw van 38 met het syndroom van Sjögren heeft spierzwakte. pH 7,29, HCO3- 15 mmol/L, pCO2 31 mmHg, Na+ 139 mmol/L, K+ 2,8 mmol/L, Cl- 114 mmol/L, urine-pH 6,6. Ze neemt nog geen medicatie.",
+  "casus": "Een vrouw van 38 met het syndroom van Sjögren heeft spierzwakte. pH 7,31, HCO3- 15 mmol/L, pCO2 31 mmHg, Na+ 139 mmol/L, K+ 2,8 mmol/L, Cl- 114 mmol/L, urine-pH 6,6. Ze neemt nog geen medicatie.",
   "teControleren": false,
   "opties": [
-   "Acidose duwt altijd kalium de cellen in",
-   "Kalium wordt distaal in plaats van H+ gesecreteerd of onvoldoende teruggenomen door een defecte pomp",
+   "Elke acidose duwt kalium de cellen in, zodat het plasmakalium daalt",
+   "Distaal gaat K+ verloren in de plaats van H+",
    "Haar GFR is sterk gedaald",
    "Ze heeft een overmaat aan insuline"
   ],
   "juist": 1,
   "waarom": [
    "Fout. Acidose duwt kalium juist eruit.",
-   "Juist. Dit hoort bij type 1.",
+   "Door K+-secretie in de plaats van H+ of een defecte H+/K+-pomp.",
    "Fout. Dat zou kalium verhogen.",
    "Fout. Geen aanwijzing."
   ],
@@ -20141,8 +20231,8 @@
   "casus": "Een man van 45 gebruikt tenofovir. pH 7,32, HCO3- 17 mmol/L, pCO2 33 mmHg, normale anion gap, K+ 3,1 mmol/L, urine-pH 5,3. In de urine zit glucose bij een normale glycemie.",
   "teControleren": false,
   "opties": [
-   "Proximale renale tubulaire acidose in het kader van een Fanconisyndroom",
-   "Distale renale tubulaire acidose",
+   "Proximale RTA bij een Fanconisyndroom",
+   "Distale renale tubulaire acidose (type 1)",
    "Diabetische ketoacidose",
    "Type 4 renale tubulaire acidose"
   ],
@@ -20167,8 +20257,8 @@
   "opties": [
    "Het kalium stijgt sterk",
    "De anion gap stijgt fors",
-   "De urine blijft sterk zuur",
-   "De urine-pH stijgt en veel van het bicarbonaat gaat verloren"
+   "De urine blijft ook dan sterk zuur, met een pH onder 5",
+   "De urine-pH stijgt en er gaat veel HCO3- verloren"
   ],
   "juist": 3,
   "waarom": [
@@ -20505,15 +20595,15 @@
   "opties": [
    "Chloortekort",
    "Hypokaliëmie",
-   "Een volledig hersteld volume met normaal chloor en kalium",
-   "Volumecontractie"
+   "Hersteld volume, chloor en kalium",
+   "Aanhoudende volumecontractie"
   ],
   "juist": 2,
   "waarom": [
-   "Fout. Onderhoudt.",
-   "Fout. Onderhoudt.",
-   "Juist. Dan kan de nier het bicarbonaat uitplassen.",
-   "Fout. Onderhoudt."
+   "Niet het gevraagde antwoord. Onderhoudt.",
+   "Niet het gevraagde antwoord. Onderhoudt.",
+   "Dan kan de nier het bicarbonaat uitplassen.",
+   "Niet het gevraagde antwoord. Onderhoudt."
   ],
   "hoofdstuk": 10,
   "sectie": "nu10-2-metabole-alkalose",
@@ -20527,10 +20617,10 @@
   "casus": "Een 30-jarige braakt al vier dagen na een feest. Ze heeft een droge mond en orthostatische klachten. pH 7,50, HCO3- 36 mmol/L, pCO2 48 mmHg, K+ 2,9 mmol/L, Cl- 86 mmol/L.",
   "teControleren": false,
   "opties": [
-   "Metabole alkalose met passende respiratoire compensatie",
+   "Metabole alkalose met passende compensatie",
    "Respiratoire alkalose",
-   "Metabole alkalose met respiratoire acidose",
-   "Respiratoire acidose met renale compensatie"
+   "Metabole alkalose met een respiratoire acidose",
+   "Respiratoire acidose met passende renale compensatie"
   ],
   "juist": 0,
   "waarom": [
@@ -20578,7 +20668,7 @@
    "Vooral via het braaksel",
    "Via de nieren, door aldosteron en de alkalose",
    "Via zweet",
-   "Via de ademhaling"
+   "Via de ademhaling bij hypoventilatie"
   ],
   "juist": 1,
   "waarom": [
@@ -20616,6 +20706,30 @@
   "kop": "2. Metabole alkalose"
  },
  {
+  "id": "nu-h10-167",
+  "type": "mc",
+  "casus": "Een 30-jarige braakt al vier dagen na een feest. Ze heeft een droge mond en orthostatische klachten. pH 7,50, HCO3- 36 mmol/L, pCO2 48 mmHg, K+ 2,9 mmol/L, Cl- 86 mmol/L.",
+  "casusId": "nu-h10-braken",
+  "vraag": "Na herstel van volume, chloor en kalium: wat gebeurt er met het teveel aan bicarbonaat?",
+  "opties": [
+   "De nier houdt het vast doordat angiotensine II nu sterk stijgt",
+   "De nier kan het weer uitplassen, zodat de pH opnieuw daalt",
+   "De maag neemt extra protonen op zonder dat de nier iets verandert",
+   "Het blijft in de cellen opgeslagen tot de lever het afbreekt"
+  ],
+  "juist": 1,
+  "teControleren": false,
+  "waarom": [
+   "Met herstel van het volume daalt het RAAS.",
+   "Zonder onderhoudende factoren plast een gezonde nier een HCO3--overschot vlot uit.",
+   "De onderhoudende factor zat in de nier, en die verandert net wel.",
+   "Zo wordt een overschot aan bicarbonaat niet verwerkt."
+  ],
+  "hoofdstuk": 10,
+  "sectie": "nu10-2-metabole-alkalose",
+  "kop": "2. Metabole alkalose"
+ },
+ {
   "id": "nu-h10-143",
   "type": "mc",
   "vraag": "Welke meting is nu het meest richtinggevend?",
@@ -20625,7 +20739,7 @@
   "opties": [
    "Renine en aldosteron in plasma",
    "Osmolar gap",
-   "Urine-glucose",
+   "Glucose en ketonen in de urine",
    "D-lactaat"
   ],
   "juist": 0,
@@ -20673,14 +20787,14 @@
   "opties": [
    "Aldosteron houdt geen natrium vast",
    "De hypokaliëmie voert al het water af",
-   "Door aldosteron-escape scheidt de nier na een tijd weer evenveel natrium uit als wordt ingenomen",
-   "De alkalose onderdrukt de natriumopname volledig"
+   "Na enkele dagen treedt aldosteron-escape op",
+   "De metabole alkalose onderdrukt de natriumopname in de nier volledig"
   ],
   "juist": 2,
   "waarom": [
    "Fout. Het doet dat wel.",
    "Fout. Niet de verklaring.",
-   "Juist. Nieuw evenwicht bij groter volume.",
+   "De nier scheidt dan weer evenveel Na+ uit als wordt ingenomen.",
    "Fout. Zo niet."
   ],
   "hoofdstuk": 10,
@@ -20807,8 +20921,8 @@
   "opties": [
    "Metabole acidose",
    "Metabole alkalose met respiratoire compensatie",
-   "Chronische respiratoire acidose met passende renale compensatie",
-   "Acute respiratoire acidose"
+   "Chronische respiratoire acidose met compensatie",
+   "Acute respiratoire acidose zonder andere stoornis"
   ],
   "juist": 2,
   "waarom": [
@@ -20944,14 +21058,14 @@
   "teControleren": false,
   "opties": [
    "Metabole alkalose",
-   "Fysiologische chronische respiratoire alkalose met compensatie",
+   "Respiratoire alkalose van de zwangerschap",
    "Respiratoire acidose",
    "Metabole acidose die dringend behandeld moet worden"
   ],
   "juist": 1,
   "waarom": [
    "Fout. HCO3- is verlaagd.",
-   "Juist. Past bij zwangerschap.",
+   "Fysiologisch bij zwangerschap (progesteron), met renale compensatie: HCO3- licht gedaald.",
    "Fout. pCO2 is verlaagd.",
    "Fout. De pH is niet acidotisch."
   ],
@@ -21019,8 +21133,8 @@
   "vraag": "Een COPD-patiënt met een infectie heeft pH 7,27, pCO2 70 mmHg, HCO3- 31 mmol/L. Wat is het meest waarschijnlijk?",
   "teControleren": false,
   "opties": [
-   "Zuivere chronische respiratoire acidose",
-   "Chronische respiratoire acidose met daarbovenop een acute verslechtering",
+   "Een zuivere chronische respiratoire acidose met passende compensatie",
+   "Chronische met daarbovenop een acute respiratoire acidose",
    "Zuivere acute respiratoire acidose",
    "Zuivere metabole alkalose"
   ],
@@ -21078,6 +21192,366 @@
   "hoofdstuk": 10,
   "sectie": "nu10-mengvormen",
   "kop": "Mengvormen"
+ },
+ {
+  "id": "nu-h10-168",
+  "type": "mc",
+  "casus": "Een vrouw van 74 jaar met hartfalen is moe en duizelig bij het rechtstaan. Sinds twee weken is haar furosemide verdubbeld en kwam er hydrochloorthiazide bij. Verder neemt ze paracetamol. Labo: pH 7,48, HCO3- 34 mmol/L, pCO2 47 mmHg, Na+ 133 mmol/L, K+ 2,8 mmol/L, Cl- 88 mmol/L.",
+  "casusId": "nu-h10-diuretica",
+  "vraag": "Welke zuur-basestoornis heeft ze?",
+  "opties": [
+   "Respiratoire acidose met passende renale compensatie",
+   "Metabole alkalose met passende respiratoire compensatie",
+   "Metabole alkalose met een bijkomende respiratoire acidose",
+   "Respiratoire alkalose met passende metabole compensatie"
+  ],
+  "juist": 1,
+  "teControleren": false,
+  "waarom": [
+   "De pH is alkalotisch, dus een acidose kan niet de primaire stoornis zijn.",
+   "pH en HCO3- zijn hoog, en 0,9 x 34 + 16 = 46,6 (± 5) past bij pCO2 47.",
+   "De pCO2 ligt binnen het verwachte bereik.",
+   "Bij een respiratoire alkalose is de pCO2 verlaagd."
+  ],
+  "hoofdstuk": 10,
+  "sectie": "nu10-2-metabole-alkalose",
+  "kop": "2. Metabole alkalose"
+ },
+ {
+  "id": "nu-h10-169",
+  "type": "mc",
+  "casus": "Een vrouw van 74 jaar met hartfalen is moe en duizelig bij het rechtstaan. Sinds twee weken is haar furosemide verdubbeld en kwam er hydrochloorthiazide bij. Verder neemt ze paracetamol. Labo: pH 7,48, HCO3- 34 mmol/L, pCO2 47 mmHg, Na+ 133 mmol/L, K+ 2,8 mmol/L, Cl- 88 mmol/L.",
+  "casusId": "nu-h10-diuretica",
+  "vraag": "Wat is de meest waarschijnlijke oorzaak van haar zuur-basestoornis?",
+  "opties": [
+   "Verlies van bicarbonaat in de urine doordat beide plaspillen de proximale tubulus blokkeren",
+   "Verlies van NaCl en water door de plaspillen, met meer distaal Na+-aanbod",
+   "Opstapeling van organische zuren doordat paracetamol de lever belast",
+   "Een tekort aan aldosteron als gevolg van het gedaalde circulerend volume"
+  ],
+  "juist": 1,
+  "teControleren": false,
+  "waarom": [
+   "Lis- en thiazidediuretica werken niet proximaal en geven geen bicarbonaatverlies.",
+   "Contractie, RAAS en meer Na+ distaal verhogen de H+-secretie.",
+   "Opstapeling van zuren zou een acidose geven.",
+   "Ondervulling verhoogt aldosteron juist."
+  ],
+  "hoofdstuk": 10,
+  "sectie": "nu10-2-metabole-alkalose",
+  "kop": "2. Metabole alkalose"
+ },
+ {
+  "id": "nu-h10-170",
+  "type": "mc",
+  "casus": "Een vrouw van 74 jaar met hartfalen is moe en duizelig bij het rechtstaan. Sinds twee weken is haar furosemide verdubbeld en kwam er hydrochloorthiazide bij. Verder neemt ze paracetamol. Labo: pH 7,48, HCO3- 34 mmol/L, pCO2 47 mmHg, Na+ 133 mmol/L, K+ 2,8 mmol/L, Cl- 88 mmol/L.",
+  "casusId": "nu-h10-diuretica",
+  "vraag": "Wat verklaart haar lage kalium het best?",
+  "opties": [
+   "Meer Na+ en flow in het distale nefron, bij een hoog aldosteron",
+   "Rechtstreekse blokkade van ENaC in de principal cell door beide plaspillen",
+   "Een onderdrukt RAAS, waardoor de principal cell veel meer kalium secreteert",
+   "Verlies van kalium vooral via de huid en het oedeemvocht in de benen"
+  ],
+  "juist": 0,
+  "teControleren": false,
+  "waarom": [
+   "De principal cell ruilt dan meer Na+ tegen K+.",
+   "Furosemide en thiazide blokkeren NKCC2 en NCC, niet ENaC.",
+   "Bij ondervulling is het RAAS geactiveerd, niet onderdrukt.",
+   "Het verlies verloopt via de nier."
+  ],
+  "hoofdstuk": 10,
+  "sectie": "nu10-regeling-van-de-renale-zuurexcretie",
+  "kop": "Regeling van de renale zuurexcretie"
+ },
+ {
+  "id": "nu-h10-171",
+  "type": "mc",
+  "casus": "Een vrouw van 74 jaar met hartfalen is moe en duizelig bij het rechtstaan. Sinds twee weken is haar furosemide verdubbeld en kwam er hydrochloorthiazide bij. Verder neemt ze paracetamol. Labo: pH 7,48, HCO3- 34 mmol/L, pCO2 47 mmHg, Na+ 133 mmol/L, K+ 2,8 mmol/L, Cl- 88 mmol/L.",
+  "casusId": "nu-h10-diuretica",
+  "vraag": "De arts voegt spironolacton toe. Wat doet dat in de verzamelbuis?",
+  "opties": [
+   "Meer K+-secretie en minder H+-secretie doordat ENaC wordt geopend",
+   "Minder K+-secretie, maar meer H+-secretie door de α-intercalated cell",
+   "Minder K+- en H+-secretie doordat het aldosteroneffect wegvalt",
+   "Minder HCO3--reabsorptie doordat het koolzuuranhydrase remt"
+  ],
+  "juist": 2,
+  "teControleren": false,
+  "waarom": [
+   "Spironolacton opent ENaC niet en spaart juist kalium.",
+   "Aldosteron stimuleert ook de H+-pomp, dus ook de H+-secretie daalt.",
+   "Het effect op de principal én de α-intercalated cell valt weg.",
+   "Dat is het werk van acetazolamide."
+  ],
+  "hoofdstuk": 10,
+  "sectie": "nu10-regeling-van-de-renale-zuurexcretie",
+  "kop": "Regeling van de renale zuurexcretie"
+ },
+ {
+  "id": "nu-h10-172",
+  "type": "mc",
+  "casus": "Een vrouw van 74 jaar met hartfalen is moe en duizelig bij het rechtstaan. Sinds twee weken is haar furosemide verdubbeld en kwam er hydrochloorthiazide bij. Verder neemt ze paracetamol. Labo: pH 7,48, HCO3- 34 mmol/L, pCO2 47 mmHg, Na+ 133 mmol/L, K+ 2,8 mmol/L, Cl- 88 mmol/L.",
+  "casusId": "nu-h10-diuretica",
+  "vraag": "Welke klacht kun je door haar kaliumwaarde verwachten?",
+  "opties": [
+   "Tetanie met carpopedaalspasmen doordat kalium albumine verdringt",
+   "Spierzwakte en een trage darm met een opgezette buik",
+   "Levendige peesreflexen doordat de spiercel makkelijker depolariseert",
+   "Diarree door een overactieve gladde darmspier"
+  ],
+  "juist": 1,
+  "teControleren": false,
+  "waarom": [
+   "Tetanie hangt samen met een laag geïoniseerd calcium.",
+   "Hypokaliëmie hyperpolariseert de cel: zwakte en paralytische ileus.",
+   "De cel hyperpolariseert, dus reflexen verminderen.",
+   "De gladde darmspier wordt net trager."
+  ],
+  "hoofdstuk": 10,
+  "sectie": "nu10-2-metabole-alkalose",
+  "kop": "2. Metabole alkalose"
+ },
+ {
+  "id": "nu-h10-173",
+  "type": "mc",
+  "casus": "Een man van 81 jaar heeft sinds vijf dagen waterige diarree, eet nauwelijks en is slap. Hij neemt loperamide, paracetamol en amlodipine. Labo: pH 7,31, HCO3- 14 mmol/L, pCO2 29 mmHg, Na+ 137 mmol/L, K+ 2,9 mmol/L, Cl- 112 mmol/L.",
+  "casusId": "nu-h10-diarree",
+  "vraag": "Welke zuur-basestoornis heeft hij?",
+  "opties": [
+   "Metabole acidose met hoge anion gap en passende compensatie",
+   "Metabole acidose met normale anion gap en passende compensatie",
+   "Metabole acidose met bijkomende respiratoire acidose",
+   "Respiratoire alkalose met passende metabole compensatie"
+  ],
+  "juist": 1,
+  "teControleren": false,
+  "waarom": [
+   "De anion gap is 137 - (112 + 14) = 11, dus normaal.",
+   "Gap 11, en 1,5 x 14 + 8 = 29 klopt met de gemeten pCO2.",
+   "De pCO2 is precies wat je als compensatie verwacht.",
+   "De pH is acidotisch."
+  ],
+  "hoofdstuk": 10,
+  "sectie": "nu10-normal-non-anion-gap-metabole-acidose",
+  "kop": "Normal (non) anion gap metabole acidose"
+ },
+ {
+  "id": "nu-h10-174",
+  "type": "mc",
+  "casus": "Een man van 81 jaar heeft sinds vijf dagen waterige diarree, eet nauwelijks en is slap. Hij neemt loperamide, paracetamol en amlodipine. Labo: pH 7,31, HCO3- 14 mmol/L, pCO2 29 mmHg, Na+ 137 mmol/L, K+ 2,9 mmol/L, Cl- 112 mmol/L.",
+  "casusId": "nu-h10-diarree",
+  "vraag": "Wat is de meest waarschijnlijke oorzaak van zijn zuur-basestoornis?",
+  "opties": [
+   "Opstapeling van ketonzuren doordat hij al dagen weinig eet",
+   "Verlies van bicarbonaatrijk darmvocht met de stoelgang",
+   "Een gestoorde H+-secretie in de α-intercalated cells van de nier",
+   "Verdunning van het bicarbonaat doordat hij veel thee drinkt"
+  ],
+  "juist": 1,
+  "teControleren": false,
+  "waarom": [
+   "Ketonzuren geven een hoge anion gap.",
+   "Verlies van HCO3- met reciproke stijging van Cl-.",
+   "Er is een duidelijke extrarenale verklaring, en niets wijst op een distale RTA.",
+   "Dilutie-acidose ontstaat bij snelle infusie van Cl--rijk vocht."
+  ],
+  "hoofdstuk": 10,
+  "sectie": "nu10-normal-non-anion-gap-metabole-acidose",
+  "kop": "Normal (non) anion gap metabole acidose"
+ },
+ {
+  "id": "nu-h10-175",
+  "type": "mc",
+  "casus": "Een man van 81 jaar heeft sinds vijf dagen waterige diarree, eet nauwelijks en is slap. Hij neemt loperamide, paracetamol en amlodipine. Labo: pH 7,31, HCO3- 14 mmol/L, pCO2 29 mmHg, Na+ 137 mmol/L, K+ 2,9 mmol/L, Cl- 112 mmol/L.",
+  "casusId": "nu-h10-diarree",
+  "vraag": "Wat verklaart zijn lage kalium het best?",
+  "opties": [
+   "Verschuiving van kalium uit de cellen naar het plasma door de acidose",
+   "Verlies met de stoelgang, met daarbij aldosteron door de ondervulling",
+   "Een sterk verminderde kaliumsecretie doordat aldosteron hoog is",
+   "Remming van de Na+/K+-ATPase in alle cellen door loperamide"
+  ],
+  "juist": 1,
+  "teControleren": false,
+  "waarom": [
+   "Die verschuiving zou het plasmakalium verhogen.",
+   "Diarree voert K+ af en het RAAS verhoogt het renale verlies.",
+   "Aldosteron verhoogt de kaliumsecretie.",
+   "Remming van die pomp zou het plasmakalium verhogen."
+  ],
+  "hoofdstuk": 10,
+  "sectie": "nu10-reactie-en-symptomen-bij-metabole-acidose",
+  "kop": "Reactie en symptomen bij metabole acidose"
+ },
+ {
+  "id": "nu-h10-176",
+  "type": "mc",
+  "casus": "Een man van 81 jaar heeft sinds vijf dagen waterige diarree, eet nauwelijks en is slap. Hij neemt loperamide, paracetamol en amlodipine. Labo: pH 7,31, HCO3- 14 mmol/L, pCO2 29 mmHg, Na+ 137 mmol/L, K+ 2,9 mmol/L, Cl- 112 mmol/L.",
+  "casusId": "nu-h10-diarree",
+  "vraag": "Men geeft snel enkele liters NaCl 0,9%. Wat kan dat met zijn zuur-basetoestand doen?",
+  "opties": [
+   "De anion gap stijgt door de organische zuren in het infuus",
+   "Er ontstaat meteen een contractie-alkalose door het extra volume",
+   "De acidose kan toenemen door verdunning en extra chloor",
+   "Het HCO3- stijgt doordat het chloor in de darm wordt uitgewisseld"
+  ],
+  "juist": 2,
+  "teControleren": false,
+  "waarom": [
+   "NaCl 0,9% bevat geen organische zuren.",
+   "Contractie-alkalose ontstaat bij volumeverlies, niet bij volumetoevoer.",
+   "Dilutie-acidose: HCO3- wordt verdund en meer Cl- teruggenomen.",
+   "Een infuus met NaCl levert geen bicarbonaat."
+  ],
+  "hoofdstuk": 10,
+  "sectie": "nu10-normal-non-anion-gap-metabole-acidose",
+  "kop": "Normal (non) anion gap metabole acidose"
+ },
+ {
+  "id": "nu-h10-177",
+  "type": "mc",
+  "casus": "Een man van 81 jaar heeft sinds vijf dagen waterige diarree, eet nauwelijks en is slap. Hij neemt loperamide, paracetamol en amlodipine. Labo: pH 7,31, HCO3- 14 mmol/L, pCO2 29 mmHg, Na+ 137 mmol/L, K+ 2,9 mmol/L, Cl- 112 mmol/L.",
+  "casusId": "nu-h10-diarree",
+  "vraag": "Welke ECG-afwijking past bij zijn kalium?",
+  "opties": [
+   "Spitse hoge T-toppen met een verbreed QRS-complex",
+   "Een verkorte QT-tijd met een trage sinusregelmaat",
+   "Verdwenen P-golven met een sinusgolfpatroon",
+   "Afgevlakte T-golven, ST-depressie en een U-golf"
+  ],
+  "juist": 3,
+  "teControleren": false,
+  "waarom": [
+   "Dat past bij hyperkaliëmie.",
+   "Een verkorte QT-tijd past bij hypercalciëmie.",
+   "Dat past bij ernstige hyperkaliëmie.",
+   "Typisch voor hypokaliëmie."
+  ],
+  "hoofdstuk": 10,
+  "sectie": "nu10-reactie-en-symptomen-bij-metabole-acidose",
+  "kop": "Reactie en symptomen bij metabole acidose"
+ },
+ {
+  "id": "nu-h10-178",
+  "type": "mc",
+  "casus": "Een man van 72 jaar met ernstige COPD en gekende CO2-retentie heeft ook hartfalen. Sinds drie weken neemt hij een hoge dosis furosemide en methylprednisolon (Medrol), en hij vernevelt vaak salbutamol. Labo: pH 7,41, HCO3- 40 mmol/L, pCO2 65 mmHg, K+ 3,0 mmol/L, Cl- 86 mmol/L.",
+  "casusId": "nu-h10-copd",
+  "vraag": "Hoe beoordeel je zijn zuur-basetoestand?",
+  "opties": [
+   "Zuivere chronische respiratoire acidose met passende compensatie",
+   "Geen zuur-basestoornis, want de pH ligt volledig binnen de norm",
+   "Metabole alkalose met uitsluitend respiratoire compensatie",
+   "Chronische respiratoire acidose met bijkomende metabole alkalose"
+  ],
+  "juist": 3,
+  "teControleren": false,
+  "waarom": [
+   "Chronisch verwacht je HCO3- 24 + 0,4 x 25 = 34, gemeten is het 40.",
+   "Een normale pH met sterk afwijkende pCO2 en HCO3- wijst op twee processen.",
+   "Een pCO2 van 65 is hoger dan 0,9 x 40 + 16 = 52 (± 5), en de COPD geeft zelf al retentie.",
+   "Het HCO3- is veel meer gestegen dan de renale compensatie verklaart."
+  ],
+  "hoofdstuk": 10,
+  "sectie": "nu10-mengvormen",
+  "kop": "Mengvormen"
+ },
+ {
+  "id": "nu-h10-179",
+  "type": "mc",
+  "casus": "Een man van 72 jaar met ernstige COPD en gekende CO2-retentie heeft ook hartfalen. Sinds drie weken neemt hij een hoge dosis furosemide en methylprednisolon (Medrol), en hij vernevelt vaak salbutamol. Labo: pH 7,41, HCO3- 40 mmol/L, pCO2 65 mmHg, K+ 3,0 mmol/L, Cl- 86 mmol/L.",
+  "casusId": "nu-h10-copd",
+  "vraag": "Wat doen zijn geneesmiddelen met de H+-secretie in het distale nefron?",
+  "opties": [
+   "Salbutamol doet ze sterk dalen, met verlies van HCO3- in de urine",
+   "Furosemide en methylprednisolon doen ze allebei toenemen",
+   "Furosemide doet ze dalen doordat het de HCO3--reabsorptie blokkeert",
+   "Methylprednisolon doet ze dalen door de aldosteronreceptor af te sluiten"
+  ],
+  "juist": 1,
+  "teControleren": false,
+  "waarom": [
+   "Salbutamol verschuift vooral kalium.",
+   "Ondervulling, K+-verlies en een mineralocorticoïd effect jagen de H+-secretie aan.",
+   "Een lisdiureticum geeft alkalose, geen verlies van HCO3-.",
+   "Glucocorticoïden in hoge dosis prikkelen die receptor juist."
+  ],
+  "hoofdstuk": 10,
+  "sectie": "nu10-2-metabole-alkalose",
+  "kop": "2. Metabole alkalose"
+ },
+ {
+  "id": "nu-h10-180",
+  "type": "mc",
+  "casus": "Een man van 72 jaar met ernstige COPD en gekende CO2-retentie heeft ook hartfalen. Sinds drie weken neemt hij een hoge dosis furosemide en methylprednisolon (Medrol), en hij vernevelt vaak salbutamol. Labo: pH 7,41, HCO3- 40 mmol/L, pCO2 65 mmHg, K+ 3,0 mmol/L, Cl- 86 mmol/L.",
+  "casusId": "nu-h10-copd",
+  "vraag": "Welke combinatie verklaart zijn lage kalium het volledigst?",
+  "opties": [
+   "Renaal verlies door furosemide en Medrol, en verschuiving door salbutamol",
+   "Verschuiving uit de cellen door de hoge pCO2, met retentie door de nier",
+   "Remming van ENaC door furosemide, met minder secretie van kalium",
+   "Te lage inname alleen, want de nier spaart op dit moment maximaal"
+  ],
+  "juist": 0,
+  "teControleren": false,
+  "waarom": [
+   "Meer distaal Na+ en mineralocorticoïd effect, plus bèta-agonist.",
+   "Dat zou het plasmakalium verhogen.",
+   "Furosemide remt NKCC2, en minder secretie zou kalium sparen.",
+   "Furosemide en Medrol doen de nier net kalium verliezen."
+  ],
+  "hoofdstuk": 10,
+  "sectie": "nu10-2-metabole-alkalose",
+  "kop": "2. Metabole alkalose"
+ },
+ {
+  "id": "nu-h10-181",
+  "type": "mc",
+  "casus": "Een man van 72 jaar met ernstige COPD en gekende CO2-retentie heeft ook hartfalen. Sinds drie weken neemt hij een hoge dosis furosemide en methylprednisolon (Medrol), en hij vernevelt vaak salbutamol. Labo: pH 7,41, HCO3- 40 mmol/L, pCO2 65 mmHg, K+ 3,0 mmol/L, Cl- 86 mmol/L.",
+  "casusId": "nu-h10-copd",
+  "vraag": "Na aanvullen van kalium overweegt men acetazolamide. Wat doet dat middel?",
+  "opties": [
+   "Het verhoogt de HCO3--reabsorptie in de proximale tubulus",
+   "Het remt NKCC2, zodat het plasmabicarbonaat verder stijgt",
+   "Het doet HCO3- verloren gaan in de urine, ook met kaliumverlies",
+   "Het spaart kalium en laat het bicarbonaat daarbij ongemoeid"
+  ],
+  "juist": 2,
+  "teControleren": false,
+  "waarom": [
+   "Koolzuuranhydrase is nodig voor die reabsorptie, dus remming verlaagt ze.",
+   "Dat is het aangrijpingspunt van een lisdiureticum.",
+   "Meer Na+ en HCO3- distaal, dus ook meer K+-secretie: blijf kalium volgen.",
+   "Het is niet kaliumsparend."
+  ],
+  "hoofdstuk": 10,
+  "sectie": "nu10-de-benodigdheden-transporters-en-enzymen",
+  "kop": "De benodigdheden: transporters en enzymen"
+ },
+ {
+  "id": "nu-h10-182",
+  "type": "mc",
+  "casus": "Een man van 72 jaar met ernstige COPD en gekende CO2-retentie heeft ook hartfalen. Sinds drie weken neemt hij een hoge dosis furosemide en methylprednisolon (Medrol), en hij vernevelt vaak salbutamol. Labo: pH 7,41, HCO3- 40 mmol/L, pCO2 65 mmHg, K+ 3,0 mmol/L, Cl- 86 mmol/L.",
+  "casusId": "nu-h10-copd",
+  "vraag": "Hij raakt uitgeput en wordt beademd. Welke instelling van zijn pCO2 is het verstandigst?",
+  "opties": [
+   "Zo snel mogelijk normaliseren tot 40 mmHg",
+   "Verder verlagen tot 30 mmHg om elke acidose uit te sluiten",
+   "Slechts gedeeltelijk en geleidelijk verlagen, bv. tot ongeveer 55",
+   "De pCO2 ongemoeid hoog laten en extra bicarbonaat toedienen"
+  ],
+  "juist": 2,
+  "teControleren": false,
+  "waarom": [
+   "De renale compensatie loopt nog dagen door: posthypercapnische alkalose.",
+   "Dat geeft een nog sterkere alkalose.",
+   "Permissieve hypercapnie voorkomt een rebound-alkalose.",
+   "Extra bicarbonaat verergert de alkalose."
+  ],
+  "hoofdstuk": 10,
+  "sectie": "nu10-2-metabole-alkalose",
+  "kop": "2. Metabole alkalose"
  },
  {
   "id": "nu-h11-001",
@@ -21204,10 +21678,10 @@
   ],
   "juist": 2,
   "waarom": [
-   "Fout. Eerste vernauwing.",
-   "Fout. Derde vernauwing.",
-   "Juist. Geen van de drie vernauwingen.",
-   "Fout. Tweede vernauwing."
+   "Niet het gevraagde antwoord. Eerste vernauwing.",
+   "Niet het gevraagde antwoord. Derde vernauwing.",
+   "Geen van de drie vernauwingen.",
+   "Niet het gevraagde antwoord. Tweede vernauwing."
   ],
   "hoofdstuk": 11,
   "sectie": "nu11-functionele-anatomie",
@@ -21446,10 +21920,10 @@
   ],
   "juist": 3,
   "waarom": [
-   "Fout. Klopt.",
-   "Fout. Klopt.",
-   "Fout. Klopt.",
-   "Juist. De druk stijgt juist."
+   "Deze uitspraak is juist, dus niet het gevraagde antwoord.",
+   "Deze uitspraak is juist, dus niet het gevraagde antwoord.",
+   "Deze uitspraak is juist, dus niet het gevraagde antwoord.",
+   "De druk stijgt juist."
   ],
   "hoofdstuk": 11,
   "sectie": "nu11-fysiologie-actief-zonder-stase-zonder-reflux",
@@ -21737,15 +22211,15 @@
   "opties": [
    "Afwachten op spontane passage",
    "Een bèta-3-agonist starten",
-   "Zoveel mogelijk drinken",
-   "Drainage met nefrostomie of DJ-stent en controle van kalium en vulling"
+   "Zoveel mogelijk laten drinken om de steen met de urine uit te spoelen",
+   "Met spoed de nier draineren en kalium en vulling opvolgen"
   ],
   "juist": 3,
   "waarom": [
    "Fout. Te gevaarlijk bij anurie.",
    "Fout. Geen behandeling van obstructie.",
    "Fout. Verhoogt de druk boven de obstructie.",
-   "Juist. Acute nierinsufficiëntie bij solitaire nier."
+   "Drainage met nefrostomie of DJ-stent: bij een solitaire nier is dit een urgentie."
   ],
   "hoofdstuk": 11,
   "sectie": "nu11-pathofysiologie-1-obstructie-van-de-hoge-urinewegen",
@@ -21764,10 +22238,10 @@
   ],
   "juist": 1,
   "waarom": [
-   "Fout. Belangrijk.",
-   "Juist. Niet van belang.",
-   "Fout. Belangrijk.",
-   "Fout. Belangrijk."
+   "Niet het gevraagde antwoord. Belangrijk.",
+   "Niet van belang.",
+   "Niet het gevraagde antwoord. Belangrijk.",
+   "Niet het gevraagde antwoord. Belangrijk."
   ],
   "hoofdstuk": 11,
   "sectie": "nu11-pathofysiologie-1-obstructie-van-de-hoge-urinewegen",
@@ -22417,10 +22891,10 @@
   "figuur": "LUW_p057.jpg",
   "teControleren": false,
   "opties": [
-   "Ze stijgt tot een maximum tijdens de flow",
+   "Ze stijgt geleidelijk en bereikt haar maximum tijdens de flow",
    "Ze verandert niet",
    "Ze is alleen actief wanneer de flow het hoogst is",
-   "Ze daalt: de sfincter ontspant voordat en terwijl de detrusor druk opbouwt"
+   "Ze daalt: de sfincter ontspant vóór en tijdens de flow"
   ],
   "juist": 3,
   "waarom": [
@@ -22637,9 +23111,9 @@
   "teControleren": false,
   "opties": [
    "Om het blaasvolume te berekenen",
-   "Om de sfincterspanning rechtstreeks te meten",
+   "Om de spanning van de externe urethrale sfincter rechtstreeks te meten",
    "Om de urineflow te meten",
-   "Om de bijdrage van de buikdruk af te trekken en de detrusordruk te kennen"
+   "Om de buikdruk af te trekken en zo de detrusordruk te kennen"
   ],
   "juist": 3,
   "waarom": [
@@ -22665,10 +23139,10 @@
   ],
   "juist": 2,
   "waarom": [
-   "Fout. Voorwaarde.",
-   "Fout. Voorwaarde.",
-   "Juist. De detrusor moet ontspannen zijn.",
-   "Fout. Voorwaarde."
+   "Niet het gevraagde antwoord. Voorwaarde.",
+   "Niet het gevraagde antwoord. Voorwaarde.",
+   "De detrusor moet ontspannen zijn.",
+   "Niet het gevraagde antwoord. Voorwaarde."
   ],
   "hoofdstuk": 11,
   "sectie": "nu11-opslag-aan-lage-druk-vier-voorwaarden-vier-pathologieen",
@@ -22808,7 +23282,7 @@
   "opties": [
    "Een te lage blaasdruk",
    "Alleen een verminderde dorst",
-   "Een te grote capaciteit met overloop",
+   "Een te grote blaascapaciteit met overloopverlies van kleine beetjes",
    "Hoge blaasdruk met hydronefrose en nierschade"
   ],
   "juist": 3,
@@ -22953,7 +23427,7 @@
    "Pves en Pabd pieken samen, Pdet blijft vlak, met een kleine flow",
    "Geen drukverandering",
    "Een piek in Pdet zonder verandering van Pabd",
-   "Een vlakke Pves met stijgende Pdet"
+   "Een vlakke Pves met een geleidelijk stijgende Pdet en geen flow"
   ],
   "juist": 0,
   "waarom": [
@@ -22997,8 +23471,8 @@
   "figuur": "LUW_p052.jpg",
   "teControleren": false,
   "opties": [
-   "De abdominale druk blijft vlak",
-   "De detrusordruk (Pves min Pabd) blijft vlak tijdens de pieken",
+   "De abdominale druk blijft vlak tijdens de pieken",
+   "Pdet (Pves min Pabd) blijft vlak bij de pieken",
    "De blaasdruk stijgt niet",
    "Er is geen flow"
   ],
@@ -23016,21 +23490,21 @@
  {
   "id": "nu-h11-102",
   "type": "beeld",
-  "vraag": "Welke klacht past bij deze curve als de blaasdruk de sfincterdruk niet overschrijdt?",
+  "vraag": "Deze urodynamica is opgenomen tijdens de vulling van de blaas. Waaraan zie je dat de drukpieken in de blaas van de detrusor komen en niet van de buikpers?",
   "figuur": "LUW_p048.jpg",
   "teControleren": false,
   "opties": [
-   "Pijnloze retentie",
-   "Verlies bij hoesten",
-   "Een zwakke straal door een onderactieve detrusor",
-   "Plotse hevige plasdrang zonder verlies"
+   "Pabd piekt telkens samen met Pves, terwijl Pdet daarbij vlak blijft",
+   "Het EMG valt stil terwijl alleen Pabd en Pves tegelijk oplopen",
+   "De flow blijft op nul terwijl Pves en Pabd samen sterk dalen",
+   "Pabd blijft nagenoeg vlak terwijl Pdet samen met Pves stijgt"
   ],
   "juist": 3,
   "waarom": [
-   "Fout. Niet bij overactiviteit.",
-   "Fout. Stresspatroon.",
-   "Fout. De detrusor is hier juist te actief.",
-   "Juist. Urgency door onwillekeurige contracties."
+   "Dat is het patroon bij hoesten of persen, zoals bij stressincontinentie.",
+   "Het EMG meet de sfincter en bekkenbodem, en Pabd loopt hier niet op.",
+   "Tijdens de pieken is er net flow, en Pabd daalt niet.",
+   "Pdet = Pves min Pabd: stijgt Pves zonder Pabd, dan komt de druk van de detrusor."
   ],
   "hoofdstuk": 11,
   "sectie": "nu11-opslag-aan-lage-druk-vier-voorwaarden-vier-pathologieen",
@@ -23171,14 +23645,14 @@
    "Stressincontinentie bij hoesten",
    "Hesitancy",
    "Onderbroken straal",
-   "Zwakke straal"
+   "Een zwakke en dunne urinestraal"
   ],
   "juist": 0,
   "waarom": [
-   "Juist. Dat is een opslagprobleem.",
-   "Fout. Voiding.",
-   "Fout. Voiding.",
-   "Fout. Voiding."
+   "Dat is een opslagprobleem.",
+   "Niet het gevraagde antwoord. Voiding.",
+   "Niet het gevraagde antwoord. Voiding.",
+   "Niet het gevraagde antwoord. Voiding."
   ],
   "hoofdstuk": 11,
   "sectie": "nu11-de-ledigingsfase-fysiologie-en-stoornissen",
@@ -23270,14 +23744,14 @@
   "opties": [
    "Stressincontinentie",
    "Twee gelijktijdige ureterstenen",
-   "Chronische retentie door bladder outlet obstruction met overloop",
-   "Een overactieve blaas met normale sfincter"
+   "Chronische retentie met overloop door obstructie",
+   "Een overactieve blaas met een normaal werkende sfincter"
   ],
   "juist": 2,
   "waarom": [
    "Fout. Verklaart de retentie niet.",
    "Fout. Weinig waarschijnlijk en niet passend bij de volle blaas.",
-   "Juist. Hoge druk blokkeert beide ureters.",
+   "Bladder outlet obstruction bij de prostaat.",
    "Fout. Die ledigt wel."
   ],
   "hoofdstuk": 11,
@@ -23294,15 +23768,15 @@
   "opties": [
    "Een anticholinergicum starten",
    "Alleen vocht beperken",
-   "Twee nefrostomieën plaatsen",
-   "De blaas draineren met een sonde en de diurese en elektrolyten opvolgen"
+   "Meteen aan beide zijden een nefrostomie plaatsen om de nieren te ontlasten",
+   "De blaas sonderen en diurese en ionen volgen"
   ],
   "juist": 3,
   "waarom": [
    "Fout. Verergert de retentie.",
    "Fout. Lost de obstructie niet op.",
    "Fout. Het probleem zit onder de blaas.",
-   "Juist. Druk ontlasten."
+   "Drainage met een blaassonde, met opvolging van diurese en elektrolyten."
   ],
   "hoofdstuk": 11,
   "sectie": "nu11-de-ledigingsfase-fysiologie-en-stoornissen",
@@ -23316,16 +23790,16 @@
   "casus": "Een man van 68 heeft sinds maanden een zwakke straal en lekt nu de hele dag. De blaas is tot aan de navel voelbaar en het creatinine is gestegen. Echo toont beiderzijds hydronefrose.",
   "teControleren": false,
   "opties": [
-   "Longoedeem door waterretentie",
+   "Longoedeem doordat de nieren het water nu volledig vasthouden",
    "Niets, dit sluit een nierprobleem uit",
-   "Dehydratie, elektrolytenstoornissen en hypotensie door postobstructieve hyperdiurese",
+   "Dehydratie, ionenstoornissen en hypotensie",
    "Hypercalciëmie door drainage"
   ],
   "juist": 2,
   "waarom": [
    "Fout. Hij verliest juist veel.",
    "Fout. Het wijst juist op tubulaire schade.",
-   "Juist. Concentrerend vermogen verloren.",
+   "Postobstructieve hyperdiurese.",
    "Fout. Niet typisch."
   ],
   "hoofdstuk": 11,
@@ -23455,9 +23929,9 @@
   "teControleren": false,
   "opties": [
    "Atone blaas met retentie",
-   "Overactieve blaas met gecoördineerde sfincter",
+   "Overactieve blaas, gecoördineerde sfincter",
    "Alleen stressincontinentie",
-   "Detrusor-sfincterdyssynergie"
+   "Detrusor-sfincterdyssynergie met een hoog residu"
   ],
   "juist": 1,
   "waarom": [
@@ -23478,8 +23952,8 @@
   "opties": [
    "Suprapontien: overactieve blaas",
    "Cervicaal: dyssynergie",
-   "PMC: verlies van coördinatie",
-   "Perifeer: onderactieve blaas door schade aan de pelviene plexus"
+   "Pontien mictiecentrum: verlies van coördinatie tussen detrusor en sfincter",
+   "Perifeer: onderactieve blaas door letsel van de pelviene plexus"
   ],
   "juist": 3,
   "waarom": [
@@ -23501,7 +23975,7 @@
   "teControleren": false,
   "opties": [
    "Onwillekeurige detrusorcontracties met gelijktijdige sfincteractiviteit en hoge drukken",
-   "Vlakke detrusor zonder enige contractie",
+   "Een volledig vlakke detrusorcurve zonder enige contractie bij vulling of mictie",
    "Normale vulling en gecoördineerde mictie",
    "Alleen verlies bij hoesten met vlakke Pdet"
   ],
@@ -23898,10 +24372,10 @@
   ],
   "juist": 1,
   "waarom": [
-   "Fout. Kenmerk.",
-   "Juist. Het albumine is juist laag.",
-   "Fout. Kenmerk.",
-   "Fout. Kenmerk."
+   "Niet het gevraagde antwoord. Kenmerk.",
+   "Het albumine is juist laag.",
+   "Niet het gevraagde antwoord. Kenmerk.",
+   "Niet het gevraagde antwoord. Kenmerk."
   ],
   "hoofdstuk": 12,
   "sectie": "nu12-het-nefrotisch-syndroom",
@@ -24027,7 +24501,7 @@
   "opties": [
    "Alleen plasmacreatinine",
    "Urinedipstick",
-   "Urinesediment op cilinders",
+   "Urinesediment op cellen en cilinders in een vers staal",
    "Albumine-creatinineratio in een urinestaal"
   ],
   "juist": 3,
@@ -24049,7 +24523,7 @@
   "casus": "Een man van 72 heeft botpijn en anemie. De dipstick is zwak positief, maar de sulfosalicylzuurtest is sterk positief.",
   "teControleren": false,
   "opties": [
-   "Massale albuminurie",
+   "Massale albuminurie door schade aan de filtratiebarrière",
    "Veel eiwit dat geen albumine is, zoals lichte ketens",
    "Glucosurie",
    "Een bacteriële infectie zonder eiwit"
@@ -24110,16 +24584,16 @@
  {
   "id": "nu-h12-030",
   "type": "juistfout",
-  "vraag": "De creatinineklaring onderschat de GFR omdat creatinine tubulair gereabsorbeerd wordt.",
+  "vraag": "Vroeger benaderde de creatinineklaring de GFR goed doordat twee meetfouten elkaar ongeveer ophieven.",
   "teControleren": false,
   "opties": [
    "Juist",
    "Fout"
   ],
-  "juist": 1,
+  "juist": 0,
   "waarom": [
-   "De stelling klopt niet. Ze overschat door tubulaire secretie.",
-   "De stelling is inderdaad fout. Ze overschat door tubulaire secretie."
+   "De stelling klopt. Tubulaire secretie verhoogt de teller en de colorimetrische bepaling overschatte ook het plasmacreatinine in de noemer.",
+   "De stelling is niet fout. Tubulaire secretie verhoogt de teller en de colorimetrische bepaling overschatte ook het plasmacreatinine in de noemer."
   ],
   "hoofdstuk": 12,
   "sectie": "nu12-nierfunctie-meten-gfr-en-creatinine",
@@ -24288,9 +24762,9 @@
   "figuur": "BB5_p025.jpg",
   "teControleren": false,
   "opties": [
-   "Bij een goede nierfunctie stijgt creatinine heel sterk bij kleine daling",
+   "Bij een goede nierfunctie stijgt creatinine al heel sterk bij een kleine daling van de GFR",
    "De spiermassa speelt geen rol",
-   "Bij een goede nierfunctie kan een forse GFR-daling gemist worden omdat creatinine weinig stijgt",
+   "Een forse GFR-daling kan gemist worden bij een weinig stijgend creatinine",
    "Creatinine is onafhankelijk van de GFR"
   ],
   "juist": 2,
@@ -24311,9 +24785,9 @@
   "teControleren": false,
   "opties": [
    "De bodybuilder heeft de slechtste nierfunctie",
-   "De GFR van de bodybuilder kan normaal zijn, die van de vrouw sterk gedaald",
+   "Zijn GFR kan normaal zijn, de hare sterk gedaald",
    "Beiden hebben dezelfde GFR",
-   "Creatinine zegt niets over de vrouw maar alles over de man"
+   "Creatinine zegt alles over zijn nierfunctie maar niets over de hare"
   ],
   "juist": 1,
   "waarom": [
@@ -24524,7 +24998,7 @@
   "vraag": "Bij een eGFR van 20 die je voor het eerst ziet, wat wil je eerst weten?",
   "teControleren": false,
   "opties": [
-   "De naam van de glomerulopathie",
+   "De precieze naam van de onderliggende glomerulaire aandoening",
    "Het urineresidu na een jaar",
    "De lengte van de patiënt",
    "Hoe lang die al zo is, met oudere waarden"
@@ -24641,16 +25115,16 @@
   "figuur": "BB5_p036.jpg",
   "teControleren": false,
   "opties": [
-   "Een zuiver acute tubulusnecrose na een uur",
+   "Een zuivere acute tubulusnecrose die hooguit enkele uren oud is",
    "Een normale nier",
-   "De microscopische heterogeniteit van verlies en compensatie bij chronische nierziekte",
+   "Heterogeen verlies en compensatie bij chronische nierziekte",
    "Een artefact zonder betekenis"
   ],
   "juist": 2,
   "waarom": [
    "Fout. Littekens wijzen op chroniciteit.",
    "Fout. Er is sclerose en fibrose.",
-   "Juist. Obsolete en hypertrofe glomeruli.",
+   "Microscopisch bestaan verloren en vergrote (compenserende) structuren naast elkaar.",
    "Fout. Het is typisch."
   ],
   "hoofdstuk": 12,
@@ -24768,20 +25242,20 @@
  {
   "id": "nu-h12-064",
   "type": "mc",
-  "vraag": "Welke factor versnelt de progressie van chronische nierziekte NIET volgens de besproken lijst?",
+  "vraag": "Welke van deze versnelt de progressie van chronische nierziekte NIET?",
   "teControleren": false,
   "opties": [
-   "Een normale bloeddruk zonder proteïnurie",
+   "Behandeling met een sartaan",
    "Metabole acidose",
-   "Proteïnurie",
+   "Een verhoogd urinezuur",
    "Fosfaatretentie"
   ],
   "juist": 0,
   "waarom": [
-   "Juist. Beschermend.",
-   "Fout. Versnelt.",
-   "Fout. Versnelt.",
-   "Fout. Versnelt."
+   "Een sartaan ontspant de efferente arteriool, verlaagt de glomerulaire druk en de proteïnurie, en beschermt dus.",
+   "Versnelt de progressie.",
+   "Versnelt de progressie.",
+   "Versnelt de progressie."
   ],
   "hoofdstuk": 12,
   "sectie": "nu12-de-brennerhypothese-compensatie-die-zelf-schaadt",
@@ -24794,9 +25268,9 @@
   "teControleren": false,
   "opties": [
    "Lagere snGFR om zichzelf te sparen",
-   "Vernauwing van de afferente arteriool",
+   "Sterke vernauwing van de afferente arteriool met lagere druk",
    "Krimp van de glomeruli",
-   "Hogere renale plasmaflow, hogere glomerulaire druk en filtratiefractie"
+   "Meer plasmaflow, hogere glomerulaire druk en FF"
   ],
   "juist": 3,
   "waarom": [
@@ -24817,9 +25291,9 @@
   "teControleren": false,
   "opties": [
    "Ze daalt",
-   "Ze stijgt, en daarmee de filtratie per nefron",
+   "Ze stijgt, en ook de filtratie",
    "Ze blijft altijd gelijk",
-   "De filtratie stopt"
+   "De filtratie per nefron valt stil"
   ],
   "juist": 1,
   "waarom": [

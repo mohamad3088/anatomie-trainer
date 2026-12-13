@@ -125,12 +125,12 @@ Open:
 - Eigen dozenherhaling in `kv` onder `anat:ak`, los van FSRS. Kaarten over bovenste/onderste lidmaat (Anatomie II) staan apart en zitten niet in de standaardselectie.
 
 ## Nier en urinewegen (2e bachelor, 14 december 2026)
-Zesde vak, nog niet gecommit of gepubliceerd.
-- Lezen (volledige samenvatting H0–H12, grote lijn, oefenvragen, niet verwerkt; 200 secties, 72 figuren), 1252 kaarten in de dagelijkse planning, oefenen per hoofdstuk/soort/casus/sectie, proefexamen in de echte vorm, rapport, video's bij 111 secties (41 video's: Ninja Nerd, Kenhub, Professor Dave; inbedden gecontroleerd via oEmbed).
+Zesde vak, online sinds 14/12 (commit eb3618a), met de correcties na de controle.
+- Lezen (volledige samenvatting H0–H12, grote lijn, oefenvragen, niet verwerkt; 200 secties, 72 figuren), 1272 kaarten in de dagelijkse planning, oefenen per hoofdstuk/soort/casus/sectie, proefexamen in de echte vorm, rapport, video's bij 111 secties (41 video's: Ninja Nerd, Kenhub, Professor Dave; inbedden gecontroleerd via oEmbed).
+- 14/12: verbeterde vragen overgenomen (159 gewijzigd, 20 nieuw); afdekvlakken bijgewerkt; `DV2_p110.jpg` opnieuw uit de dia (`scripts/nefro/figuren/`); grote casus alleen zuur-base (H10); rapport "1 stelling".
 - Inhoud opnieuw opbouwen: `node scripts/nefro/extract.mjs`.
 
 ### Nog door jou te doen
-- Toestemming geven voor publicatie: de dia-figuren van de docenten en je eigen samenvatting (ook de oefenvragen uit Z2 en aanhalingen van docenten) komen dan online.
 - Examendatum (12/01/2027, schatting) en duur van het proefexamen (120 min, schatting) nakijken.
-- Afdekvlakken op 19 beeldvragen en de starttijden van de video's (uit de hoofdstukindelingen, niet uit transcripten) steekproefsgewijs nakijken.
+- Afdekvlakken op 22 beeldvragen en de starttijden van de video's (uit de hoofdstukindelingen, niet uit transcripten) steekproefsgewijs nakijken.
 - `nu:h1-097` (urotheel van de ductus papillares) staat in `TE_CONTROLEREN.md`.
