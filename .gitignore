@@ -8,3 +8,9 @@ tsconfig.tsbuildinfo
 bronnen/
 PROMPT_PSYCHOLOGIE.md
 
+
+# Firebase-emulators
+firebase-debug.log
+firestore-debug.log
+ui-debug.log
+.firebase/

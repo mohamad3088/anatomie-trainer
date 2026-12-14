@@ -2,6 +2,7 @@ import { useRef, useState } from "react";
 import { useApp } from "../state";
 import { exportVoortgang, importVoortgang, db } from "../lib/db";
 import { claudeBeschikbaar } from "../lib/claude";
+import { AccountKaart } from "../components/Account";
 
 export default function InstellingenPage() {
   const { inst, setInst, ctx } = useApp();
@@ -16,6 +17,7 @@ export default function InstellingenPage() {
   return (
     <div className="space-y-5">
       <h1 className="text-2xl font-bold">Instellingen</h1>
+      <AccountKaart />
       <div className="grid gap-4 sm:grid-cols-2">
         {veld("Nieuwe kaarten per dag", <input type="number" min={0} max={200} className="input" value={inst.nieuwPerDag} onChange={(e) => setInst({ nieuwPerDag: Number(e.target.value) || 0 })} />)}
         {veld("Maximum kaarten per sessie", <input type="number" min={10} max={500} className="input" value={inst.maxPerSessie} onChange={(e) => setInst({ maxPerSessie: Number(e.target.value) || 100 })} />)}
@@ -33,7 +35,7 @@ export default function InstellingenPage() {
         <div className="flex flex-wrap gap-2"><button className="btn" onClick={exporteer}>Exporteer (JSON)</button><button className="btn" onClick={() => fileRef.current?.click()}>Importeer…</button>
           <button className="btn !text-rose-600" onClick={async () => { if (confirm("ALLE voortgang wissen? Dit kan niet ongedaan gemaakt worden.")) { await Promise.all([db.kaarten.clear(), db.logs.clear(), db.examens.clear()]); setMsg("Voortgang gewist."); } }}>Voortgang wissen</button></div>
         <input ref={fileRef} type="file" accept="application/json" hidden onChange={(e) => e.target.files?.[0] && importeer(e.target.files[0])} />
-        <p className="text-xs text-slate-500">Alles staat lokaal in je browser (IndexedDB). Maak regelmatig een back-up, zeker als je de browsergegevens wist.</p></section>
+        <p className="text-xs text-slate-500">Zonder account staat alles alleen in deze browser (IndexedDB): maak dan regelmatig een back-up. Ben je ingelogd, dan wordt "Voortgang wissen" ook op je andere toestellen uitgevoerd.</p></section>
       {msg && <p className="rounded bg-slate-200 p-2 text-sm dark:bg-slate-700">{msg}</p>}
     </div>
   );

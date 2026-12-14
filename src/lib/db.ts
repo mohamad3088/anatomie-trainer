@@ -1,17 +1,18 @@
 import Dexie, { type Table } from "dexie";
 import type { Card } from "ts-fsrs";
+import { syncMiddleware } from "../sync/wachtrij";
 
 export type KaartRec = Card & {
   id: string; hoofdstuk: string; prof: string; type: string; soort: string; structuurId?: string;
   laatsteRating?: number; eersteKeer: number;
 };
 export type LogRec = {
-  id?: number; kaartId: string; ts: number; rating: number; punten: number; ms: number;
+  id?: number; sid?: string; kaartId: string; ts: number; rating: number; punten: number; ms: number;
   hoofdstuk: string; soort: string; type: string; prof: string; structuurId?: string; bron: "sessie" | "oefenen" | "leren";
   gegeven?: string;
 };
 export type ExamRec = {
-  id?: number; ts: number; score: number; maxScore: number; procent: number; duurSec: number; aantal: number;
+  id?: number; sid?: string; ts: number; score: number; maxScore: number; procent: number; duurSec: number; aantal: number;
   perHoofdstuk: Record<string, { punten: number; max: number }>; config: unknown; vragen: unknown;
 };
 export type Instellingen = {
@@ -40,6 +41,8 @@ class AnatomieDB extends Dexie {
   }
 }
 export const db = new AnatomieDB();
+// Elke wijziging aan de voortgang wordt bijgehouden voor de cloudsynchronisatie (src/sync).
+db.use(syncMiddleware);
 
 export async function laadInstellingen(): Promise<Instellingen> {
   const r = await db.kv.get("instellingen");
