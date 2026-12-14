@@ -401,3 +401,84 @@ H1_074_2, H1_076_1, H1_078_1, H1_079_1, H1_079_3, H1_104_1, H3_012_1, H3_012_2, 
 1 vraag/vragen met een onzeker antwoord.
 
 - `nu:h1-097` (H1): De ductus papillares van Bellini hebben een meerlagig urotheel. → Fout. Terecht fout: Het zijn verzamelbuizen met eenlagig kubisch tot cilindrisch epitheel; urotheel begint aan de kelken. Sommige studenten noemden op het examen 'meerlagig' juist; de samenvatting zegt enkellagig.
+
+## MFP ademhalingsstelsel
+
+26 vragen, 1 oefeningen, 11 open vragen en 38 oude meerkeuzevragen met een onzeker antwoord.
+
+- `ad:h1-038` (H1): Waarom worden de klachten van een sinusitis typisch erger bij vooroverbuigen? → Druk en ophoping van etter in de sinussen nemen toe; de klachten volgen uit de ligging. Juist: Pijn in de wang of boven de ogen die verergert bij vooroverbuigen is een klassiek symptoom op de dia.
+- `ad:h2-070` (H2): Op welke plaats van de larynx ligt GEEN plaveiselepitheel? → Ventriculus laryngis (sinus van Morgagni) en de valse stembanden. Juist: Daar ligt respiratoir epitheel.
+- `ad:h3-003` (H3): Een patiënt in rugligging aspireert een vreemd voorwerp. Waar komt het meestal terecht? → Het apicaal segment van de onderkwab (rechts). Juist: Het voorwerp valt met de zwaartekracht naar het laagste segment.
+- `ad:h3-004` (H3): Een patiënt ligt in rechter zijligging en aspireert. Waar komt het voorwerp meestal terecht? → De laterale porties van het basaal segment van de bovenkwab. Juist: Zo staat het in de samenvatting voor rechter zijligging.
+- `ad:h3-134` (H3): Welke longtumor ligt volgens de samenvatting eerder perifeer? → Adenocarcinoom. Juist: SCC en SCLC liggen eerder centraal in de grote luchtwegen.
+- `ad:h6-060` (H6): Iemand ademt in tot ongeveer 2 L boven zijn FRC en houdt de adem in. Welke neiging heeft zijn thoraxwand? → Naar binnen: boven ±FRC + 1 L is de thorax overrekt. Juist: bij zeer grote volumes keert de neiging van de thoraxwand om.
+- `ad:h8-024` (H8): Een patiënt met ernstige anemie heeft altijd een lage saturatie op de pulsoximeter. → Fout. Terecht fout: De saturatie is het percentage beladen Hb; bij anemie kan dat normaal zijn terwijl de content laag is.
+- `ad:h8-037` (H8): De O₂-curve verschuift naar links. Wat gebeurt er met de O₂-content van bloed bij dezelfde PO₂ (zelfde Hb)? → Ze stijgt, omdat de saturatie bij dezelfde PO₂ hoger is. Juist volgens de samenvatting: content = 1,35 × Hb × sat + 0,003 × PO₂; de saturatie stijgt.
+- `ad:h9-036` (H9): Bij een extreem lage bloedflow kan de opname van CO... → perfusiegelimiteerd worden: het bloed stroomt zo traag dat er toch equilibratie komt. Juist: fysiologisch niet leefbaar, maar het toont het principe.
+- `ad:h9-042` (H9): De contacttijd in het longcapillair is in rust ±0,75 s. Na hoeveel tijd is O₂ ongeveer geëquilibreerd? → ±0,25 s (een derde). Juist: equilibratie na ±1/3 van de passage.
+- `ad:h9-064` (H9): Welke ingreep verhoogt volgens de les de arteriële PO₂ van een gezonde persoon (een beetje)? → Hyperventileren: de alveolaire PO₂ stijgt en het bloed equilibreert met die hogere waarde. Juist volgens de samenvatting; het effect is klein omdat het bloed al bijna volledig gesatureerd is.
+- `ad:h12-016` (H12): Welk deel van de medulla wordt beschouwd als de belangrijkste kandidaat voor de ritmegenerator zelf? → Het pre-Bötzinger-complex (intermediaire VRG). Het is inspiratoir actief; dat het de ritmegenerator is, staat als aanvulling in de samenvatting.
+- `ad:h12-053` (H12): Rekreceptoren in de long kunnen via de n. vagus de inspiratie afremmen bij een grote longvulling (Hering-Breuer-reflex). → Juist. Juist: Dat is mechanische feedback; de details zijn een aanvulling en geen kernleerstof.
+- `ad:h13-038` (H13): Welke aandoening geeft in de eerste plaats een obstructief patroon? → Cystic fibrosis (mucoviscidose). Op de dia staat ze bij de obstructieve aandoeningen (taai slijm); later kan er een restrictieve component bijkomen.
+- `ad:h14-051` (H14): Een bedlegerige patiënt met veel pijn ademt oppervlakkig en heeft een saturatie van 86%. Welke combinatie van mechanismen past het best? → Hypoventilatie (klein teugvolume) en een relatieve shunt door atelectase. Oppervlakkig ademen verlaagt V̇_A; langdurige bedrust met kleine teugvolumes laat basale zones platvallen.
+- `ad:h15-005` (H15): Bereken de netto filtratiedruk volgens Starling: P_c 10, P_i -2, π_c 25, π_i 15 mmHg, reflectiecoëfficiënt σ 0,8. → 4 mmHg, naar buiten (filtratie). (P_c − P_i) − σ(π_c − π_i) = (10 − (-2)) − 0,8 × (25 − 15) = 12 − 8 = 4 mmHg.
+- `ad:h15-006` (H15): Bereken de netto filtratiedruk volgens Starling: P_c 25, P_i -2, π_c 25, π_i 15 mmHg, reflectiecoëfficiënt σ 0,8. → 19 mmHg, naar buiten (filtratie). (P_c − P_i) − σ(π_c − π_i) = (25 − (-2)) − 0,8 × (25 − 15) = 27 − 8 = 19 mmHg.
+- `ad:h15-007` (H15): Bereken de netto filtratiedruk volgens Starling: P_c 10, P_i -2, π_c 25, π_i 15 mmHg, reflectiecoëfficiënt σ 0,3. → 9 mmHg, naar buiten (filtratie). (P_c − P_i) − σ(π_c − π_i) = (10 − (-2)) − 0,3 × (25 − 15) = 12 − 3 = 9 mmHg.
+- `ad:h15-016` (H15): Bereken de P/F-ratio bij een P_aO₂ van 100 mmHg en een F_IO₂ van 0,21. → ±476, boven de ARDS-grens (> 300). P/F = P_aO₂/F_IO₂ = 100/0,21 ≈ 476. Normaal ±475; bij ARDS ≤ 300.
+- `ad:h15-017` (H15): Bereken de P/F-ratio bij een P_aO₂ van 90 mmHg en een F_IO₂ van 0,50. → ±180, passend bij ARDS (≤ 300). P/F = P_aO₂/F_IO₂ = 90/0,50 ≈ 180. Normaal ±475; bij ARDS ≤ 300.
+- `ad:h15-018` (H15): Bereken de P/F-ratio bij een P_aO₂ van 60 mmHg en een F_IO₂ van 0,40. → ±150, passend bij ARDS (≤ 300). P/F = P_aO₂/F_IO₂ = 60/0,40 ≈ 150. Normaal ±475; bij ARDS ≤ 300.
+- `ad:h15-019` (H15): Bereken de P/F-ratio bij een P_aO₂ van 120 mmHg en een F_IO₂ van 0,60. → ±200, passend bij ARDS (≤ 300). P/F = P_aO₂/F_IO₂ = 120/0,60 ≈ 200. Normaal ±475; bij ARDS ≤ 300.
+- `ad:h15-020` (H15): Waarom deel je de P_aO₂ door de F_IO₂ bij ARDS? → Om patiënten te kunnen vergelijken die verschillende hoeveelheden zuurstof krijgen. Hoe lager de P/F-ratio, hoe ernstiger de oxygenatiestoornis.
+- `ad:h15-028` (H15): Een beademde patiënt: inspiratoire flow 0,5 L/s, luchtwegweerstand 10 cmH₂O/(L/s), teugvolume 0,5 L, compliantie 0,050 L/cmH₂O. Hoe groot is de piekdruk (resistief + elastisch deel) aan het einde van de inspiratie? → 15 cmH₂O. Resistief: 0,5 × 10 = 5; elastisch: 0,5/0,050 = 10; samen 15 cmH₂O.
+- `ad:h15-029` (H15): Een beademde patiënt: inspiratoire flow 0,8 L/s, luchtwegweerstand 10 cmH₂O/(L/s), teugvolume 0,5 L, compliantie 0,050 L/cmH₂O. Hoe groot is de piekdruk (resistief + elastisch deel) aan het einde van de inspiratie? → 18 cmH₂O. Resistief: 0,8 × 10 = 8; elastisch: 0,5/0,050 = 10; samen 18 cmH₂O.
+- `ad:h15-030` (H15): Een beademde patiënt: inspiratoire flow 0,5 L/s, luchtwegweerstand 10 cmH₂O/(L/s), teugvolume 0,5 L, compliantie 0,025 L/cmH₂O. Hoe groot is de piekdruk (resistief + elastisch deel) aan het einde van de inspiratie? → 25 cmH₂O. Resistief: 0,5 × 10 = 5; elastisch: 0,5/0,025 = 20; samen 25 cmH₂O.
+- `ad:oef-12` (H3): Longhilus: wat ligt het hoogst?
+- `ad:open-h1-04` (H1): Teken de algemene opbouw van de wand van het gasgeleidingsstelsel en bespreek hoe elke laag verandert van neusholte tot alveolus.
+- `ad:open-h2-06` (H2): Bespreek de intrinsieke larynxspieren per functiegroep en hun innervatie. Welke spier bepaalt de spanning van de stembanden en hoe?
+- `ad:open-h3-01` (H3): Teken de longhili (rechts en links) en duid de hoofdstambronchus, a. pulmonalis en vv. pulmonales aan. Bespreek hun posities en de groeven op de mediale longzijde.
+- `ad:open-h5-04` (H5): Teken de zuurstoftransportcascade van de atmosfeer tot de mitochondriën bij een gezonde persoon op zeeniveau, met de PO₂ bij elke trap. Waardoor wordt elke trap bepaald, en waarvoor kan je de cascade klinisch gebruiken?
+- `ad:open-h6-05` (H6): Teken en bespreek de druk-volumerelatie van de long, van de thoraxwand en van long en thorax samen. Wat willen long en thoraxwand bij RV, bij FRC en bij TLC?
+- `ad:open-h12-02` (H12): Wat weet je over de central pattern generator en de organisatie van de respiratoire neuronen in de medulla?
+- `ad:open-h14-02` (H14): Drie patiënten hebben een lage P_aO₂: (1) een verdikte diffusiemembraan, (2) te weinig ademen, (3) een rechts-linksshunt door een ventrikelseptumdefect. Welk effect heeft het inademen van 100% zuurstof op hun P_aO₂? Verklaar.
+- `ad:open-h14-03` (H14): Twee patiënten op spoed ademen kamerlucht op zeeniveau. Patiënt A (opiatenintoxicatie): P_aO₂ 50 mmHg, P_aCO₂ 80 mmHg. Patiënt B (pneumonie): P_aO₂ 52 mmHg, P_aCO₂ 32 mmHg. Bereken voor beiden de P_AO₂ en de A-a-gradiënt (RQ 0,8), benoem het mechanisme van de hypoxie en de behandeling.
+- `ad:open-h15-02` (H15): Wat is ARDS en wat zijn de belangrijkste fysiologische effecten? Hoe wordt een ARDS-patiënt beademd en waarom helpt buikligging?
+- `ad:open-h15-03` (H15): Bespreek de krachten over de capillaire wand in de long en de twee types longoedeem. Waarom geeft longoedeem hypoxie?
+- `ad:open-h15-05` (H15): Bespreek atelectase bij de anesthesie en beademing: hoe vaak, waarom, welk gevolg voor de gasuitwisseling, en hoe beschermt protectieve beademing de long?
+- `ad:oud-mc-002` (H6): Definitie transpulmonale druk → D *twijfel* (januari 2026 (29/01) nr B6)
+- `ad:oud-mc-003` (H6): Compliantie en benodigde transpulmonale druk → verschilt per versie, zie het antwoord onder elke versie hierboven *twijfel* (2021-2022 nr 6)
+- `ad:oud-mc-004` (H6): Surfactant verhoogt de compliantie → C (steilere druk-volumerelatie) - betwist: D *twijfel* (januari 2026 (22/01) nr A11)
+- `ad:oud-mc-006` (H6): Maximaal inademen: long en thorax willen samentrekken → verschilt per versie, zie het antwoord onder elke versie hierboven *twijfel* (2022-2023 nr 1; 2021-2022 nr 3)
+- `ad:oud-mc-011` (H7): Geforceerde expiratie: hogere weerstand bij COPD/emfyseem → verschilt per versie, zie het antwoord onder elke versie hierboven *twijfel* (2023-2024 nr 5)
+- `ad:oud-mc-013` (H7): Pursed lips: hoge druk in de luchtwegen bij expiratie → D - betwist: B *twijfel* (januari 2026 (29/01) nr B7)
+- `ad:oud-mc-014` (H8): Linksverschuiving O2-dissociatiecurve en content → verschilt per versie, zie het antwoord onder elke versie hierboven *twijfel* (januari 2026 (22/01) nr A10; januari 2025 nr 6; 2021-2022 nr 1; 2020-2021 nr 11)
+- `ad:oud-mc-015` (H8): Rechtsverschuiving O2-dissociatiecurve → verschilt per versie, zie het antwoord onder elke versie hierboven *twijfel* (januari 2026 (29/01) nr B9)
+- `ad:oud-mc-018` (H8): Oxygen delivery berekenen → verschilt per versie, zie het antwoord onder elke versie hierboven *twijfel* (januari 2025 nr 3; 2020-2021 nr 1)
+- `ad:oud-mc-022` (H9): CO is diffusiegelimiteerd → B (diffusiegelimiteerd) *twijfel* (2023-2024 nr 8)
+- `ad:oud-mc-032` (H10): Transmurale druk in zone 1 van West negatief → A (negatief) *twijfel* (2023-2024 nr Z1)
+- `ad:oud-mc-034` (H10): Hypoxische pulmonale vasoconstrictie bij atelectase → B - betwist: A *twijfel* (januari 2026 (22/01) nr A12)
+- `ad:oud-mc-017` (H11): CO2 minder gevoelig voor V/Q-mismatch: lineaire curve → D *twijfel* (januari 2026 (22/01) nr A1)
+- `ad:oud-mc-020` (H11): PO2 of O2-opname verhogen bij gezonde persoon → verschilt per versie, zie het antwoord onder elke versie hierboven *twijfel* (januari 2026 (22/01) nr A5; januari 2025 nr 14; 2023-2024 nr 7b; 2022-2023 nr 10; 2021-2022 nr 9)
+- `ad:oud-mc-023` (H11): Adem inhouden: alveolair gas wordt gemengd veneus → verschilt per versie, zie het antwoord onder elke versie hierboven *twijfel* (januari 2026 (22/01) nr A13; januari 2025 nr 7)
+- `ad:oud-mc-024` (H11): Alveolaire lucht lijkt het meest op het gas in de FRC → A (lucht in FRC) *twijfel* (herexamen augustus 2025 nr 1)
+- `ad:oud-mc-031` (H11): Ventilatie laagst apicaal (hogere transpulmonale druk) → A (apicaal, transpulmonale druk hoger) *twijfel* (2020-2021 nr 5)
+- `ad:oud-mc-039` (H13): Expirogram herkennen: restrictief patroon → D (restrictief) - onzeker *twijfel* (januari 2026 (29/01) nr B2)
+- `ad:oud-mc-019` (H14): O2 via masker: hogere FIO2 zonder drukverhoging → B *twijfel* (januari 2026 (22/01) nr A6)
+- `ad:oud-mc-043` (H14): Coma door intoxicatie: hypoventilatie, hypoxie met hypercapnie → C volgens samenvatting H14 - betwist: D *twijfel* (januari 2025 nr 11)
+- `ad:oud-mc-044` (H14): Hypoxemie door hypoventilatie en shunt (atelectase) → A (hypoventilatie en shunt) *twijfel* (januari 2025 nr 4)
+- `ad:oud-mc-005` (H15): Atelectase: shunt, makkelijker bij hoge oppervlaktespanning → verschilt per versie, zie het antwoord onder elke versie hierboven *twijfel* (januari 2026 (29/01) nr B5; januari 2026 (29/01) nr B11)
+- `ad:oud-mc-037` (H15): ARDS: permeabiliteitsoedeem, shunt, lage compliantie → verschilt per versie, zie het antwoord onder elke versie hierboven *twijfel* (januari 2025 nr 1)
+- `ad:oud-mc-040` (H15): Hoge beademingsdruk door secreties: luchtwegweerstand → D (verhoogde weerstand in de luchtwegen) *twijfel* (januari 2025 nr 9)
+- `ad:oud-mc-042` (H15): Buikligging: homogenere ventilatie → onbekend; D is volgens H15 fout (ventilatie wordt meer homogeen) *twijfel* (januari 2026 (29/01) nr B8)
+- `ad:oud-mc-045` (H0): Onbekende vraag 2023-2024 nr 7 → onbekend (discussie: 'C? yep') *twijfel* (2023-2024 nr 7)
+- `ad:oud-mc-046` (H0): Zuur-base: respiratoire acidose met compensatie → B (met compensatie) *twijfel* (Kulak 2024-2025 nr K1)
+- `ad:oud-mc-054` (H12): Grote hoogte, eerste uren: respiratoire alkalose → A (respiratoire alkalose) *twijfel* (Kulak 2025-2026 nr K5)
+- `ad:oud-mc-055` (H8): Carboxyhemoglobine verschuift niet naar rechts → C (carboxyhemoglobine) *twijfel* (Kulak 2025-2026 nr K6)
+- `ad:oud-mc-056` (H0): Aanpassing aan grote hoogte die pas na weken optreedt → geen antwoord in de bron *twijfel* (oud curriculum 2019-2020 nr 4)
+- `ad:oud-mc-057` (H0): Terugkeer van grote hoogte naar zeeniveau → D (PAO2 stijgt) - afgeleid *twijfel* (oud curriculum 2018-2019 nr B-MC; oud curriculum 2014-2015 nr R1-4)
+- `ad:oud-mc-058` (H12): Volgorde van respiratoire aanpassingen in de tijd → geen antwoord in de bron *twijfel* (oud curriculum 2014-2015 nr R1-6)
+- `ad:oud-mc-059` (H5): Spirogram en stopwatch meten geen FRC → D (FRC) *twijfel* (oud curriculum 2014-2015 nr R2-2; oud curriculum 2012-2013 nr 6)
+- `ad:oud-mc-060` (H11): Groter in de longtop: grootte van de alveolen → verschilt per versie, zie het antwoord onder elke versie hierboven *twijfel* (oud curriculum 2012-2013 nr 5; oud curriculum 2011-2012 nr 5)
+- `ad:oud-mc-061` (H11): V/Q-verschillen meten: alveolaire en arteriële PO2 → C *twijfel* (oud curriculum 2012-2013 nr 7)
+- `ad:oud-mc-062` (H15): Drukken bij artificiële beademing → geen antwoord in de bron *twijfel* (oud curriculum 2011-2012 nr 4)
+- `ad:oud-mc-063` (H0): Plethysmograaf: uitademen tegen gesloten mondstuk → geen antwoord in de bron *twijfel* (oud curriculum 2011-2012 nr 6)
+- `ad:oud-mc-064` (H7): Toename luchtwegweerstand: sigarettenrook → geen antwoord in de bron *twijfel* (oud curriculum 2011-2012 nr 7)

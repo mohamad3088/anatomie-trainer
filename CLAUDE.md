@@ -1,6 +1,6 @@
 # Anatomie Trainer — projectgids (voor volgende sessies)
 
-Persoonlijke, **lokale** leer- en examenwebsite voor Anatomie I, Histologie, Biochemie, Celbiologie en Psychologie voor artsen (1e bachelor) en Nier en urinewegen (2e bachelor), Geneeskunde KU Leuven. De figuren komen uit beschermde atlassen (Gray's, Sobotta, Delaere): **publiek gedeployed op GitHub Pages met uitdrukkelijke toestemming van de gebruiker**. Interface volledig in het Nederlands.
+Persoonlijke, **lokale** leer- en examenwebsite voor Anatomie I, Histologie, Biochemie, Celbiologie en Psychologie voor artsen (1e bachelor) en Nier en urinewegen en MFP ademhalingsstelsel (2e bachelor), Geneeskunde KU Leuven. De figuren komen uit beschermde atlassen (Gray's, Sobotta, Delaere): **publiek gedeployed op GitHub Pages met uitdrukkelijke toestemming van de gebruiker**. Interface volledig in het Nederlands.
 
 ## Regels
 - Werk enkel in `anatomie-trainer/`. Bronnen staan in `../histologie en anatomie 1/` (alleen lezen); ruwe biochemiebronnen in `bronnen/` (gitignored, nooit online).
@@ -89,6 +89,16 @@ Vite + React + TypeScript, Tailwind v4 (`@tailwindcss/vite`), Dexie (IndexedDB),
 - Video's komen uit `inhoud/videos.json` (in `vakken/videos.ts` samengevoegd). Eigen blauwe accentkleur (`[data-vak="nefro"]` in `index.css`); `register.ts` heeft `jaar: "2e bachelor"`.
 - Controle: `npm run validate`, `src/vakken/nefro/nefro.test.ts`. Oude examenfoto's en reconstructies gaan niet in de site. H9 mist vragen over extracellulaire dehydratie, hypo- en hypernatriëmie (bekend; niet zelf maken).
 
+## MFP ademhalingsstelsel (`src/vakken/adem/`, 2e bachelor)
+- Zelfde gedeelde kern (Dexie-schema ongewijzigd). Kaart-id's `ad:h<H>-<nr>` (vraag), `ad:mis-*` (misvatting), `ad:oef-*`, `ad:fig-<figuur>`, `ad:open-*`, `ad:oud-mc-<nr>` / `ad:oud-open-<nr>` (oude examenvragen), `ad:gen:<naam>` (generator): nooit hernoemen. Hoofdstukken `AD0`–`AD15` (`AD16` oefenvragen, `AD17` niet verwerkt: alleen lezen); instellingen in `kv` onder `adem:*`; routes onder `/adem`.
+- **Inhoud is gegenereerd**: `node scripts/adem/extract.mjs` leest (alleen lezen) `../2e bachelor/MFP ademhalingsstelsel/{_bron_samenvatting,vragen,OUDE_VRAGEN.md}` en `../voorstellen/videos_mfp-ademhaling.json` en schrijft `inhoud/*.json` en `public/figs-adem/`. Niet met de hand aanpassen. De samenvatting wordt woordelijk overgenomen (gecontroleerd). Sectie-id's (`ad<H>-…`) komen uit de kopnamen.
+- `scripts/adem/oud.mjs` leest de oude-vragenbank; `oudkeuze.mjs` kiest per oude meerkeuzevraag met de hand welke versie de kaart wordt en welke "waarom fout" bij welke optie hoort. Het script stopt als dat niet meer past. Oude vragen zonder zekere opties (8 stuks) zijn "toon antwoord"-kaarten.
+- `data/figuren.ts` (figuurkaarten en afdekvlakken, met de hand) en `data/modellen.ts` + `ui/Schema.tsx` (eigen modeltekeningen bij open vragen; koppeling per bron-id in `PER_VRAAG`). Tekeningen zijn schematisch.
+- **De waarheid van de generatoren komt uit code**: `fysica.ts` (formules) en `generatoren.ts`; `adem.test.ts` test ze over 300 seeds en tegen rekenvoorbeelden. Een generator toevoegen: `(rng) => Opgave` en registreren in `GENERATOREN`.
+- Open vragen: op papier, knop "Toon model", zelf afvinken (puntenlijst met gewichten, `checklist.gewicht`). Geen Claude-beoordeling.
+- Pagina's: Lezen, Oefenen, Oude vragen (`/adem/oud`), Tekentraining (`/adem/tekenen`), Grafieken met schuifjes (`/adem/schuiven`), proefexamen (`examen.ts`: 15 meerkeuze +1/−1/3 en 3 open op 20/20/10 voor Neyrinck, 4 open voor Weynand; de exacte correctie en de duur zijn onzeker), Rapport. Examendatum staat leeg tot de gebruiker ze invult (januari 2027): dan is er geen aftelling.
+- Controle: `npm run validate`, `src/vakken/adem/adem.test.ts`.
+
 ## Video-uitleg (YouTube)
 - `src/vakken/videos.ts`: `VIDEOS` (sectie-id → video's, sleutels zijn uniek over alle vakken) en `BEGRIP_REGELS` (bij aangeklikte begrippen in biochemie). Component `components/VideoUitleg.tsx` toont een knop; pas na een klik laadt de ingebedde speler (`youtube-nocookie`), met `start`/`einde` in seconden. Niets wordt gedownload.
 - **Alleen kanalen die de gebruiker goedkeurde: nu Ninja Nerd, Kenhub (anatomie/histologie) en Professor Dave Explains (algemeen).** Nieuwe kanalen pas toevoegen na zijn/haar akkoord.
@@ -99,10 +109,10 @@ Vite + React + TypeScript, Tailwind v4 (`@tailwindcss/vite`), Dexie (IndexedDB),
 
 ## Zoeken
 - `/zoek` (`pages/ZoekPage.tsx`, `lib/zoek.ts`): doorzoekt de samenvattingen van alle vakken (alle woorden moeten voorkomen, accent- en hoofdletteronafhankelijk, titeltreffers wegen zwaarder). Link in de zijbalk en onder "Meer" op gsm. Een nieuw vak toevoegen = bron toevoegen aan `BRONNEN` in `lib/zoek.ts` (test `zoek.test.ts` verwacht de huidige vakken).
-- Video's-pagina per vak (`/anatomie|histo|bio|cel|psy|nefro/videos`, `pages/VideosPage.tsx`): alle video's per hoofdstuk en sectie; knop staat in `vakken/register.ts` (onder "Meer" op gsm, behalve histologie).
+- Video's-pagina per vak (`/anatomie|histo|bio|cel|psy|nefro|adem/videos`, `pages/VideosPage.tsx`): alle video's per hoofdstuk en sectie; knop staat in `vakken/register.ts` (onder "Meer" op gsm, behalve histologie).
 
 ## Stijl
-- Design system in `src/index.css`: "slate" (marine/lavendel) en "teal" (= paars accent) zijn in `@theme` opnieuw ingekleurd, plus afrondingen, schaduwen (`--shadow-kaart`), `.card`, `.btn`, `.btn-primary`, animaties en `<details>`/tabelstijl. Alle vakken delen nu dezelfde paarse accentkleur, behalve Nier en urinewegen (blauw) (de oude per-vak kleuren `[data-vak]` zijn weggehaald, ondanks wat hierboven bij "een vak toevoegen" staat).
+- Design system in `src/index.css`: "slate" (marine/lavendel) en "teal" (= paars accent) zijn in `@theme` opnieuw ingekleurd, plus afrondingen, schaduwen (`--shadow-kaart`), `.card`, `.btn`, `.btn-primary`, animaties en `<details>`/tabelstijl. Alle vakken delen nu dezelfde paarse accentkleur, behalve Nier en urinewegen en Ademhalingsstelsel (blauw) (de oude per-vak kleuren `[data-vak]` zijn weggehaald, ondanks wat hierboven bij "een vak toevoegen" staat).
 
 ## Oud examen analyse
 - `/analyse` (`pages/OudExamenAnalysePage.tsx`, zijbalk onder de vakken): hoeveel van elk examen al eerder gevraagd werd (letterlijk of zelfde concept), voor anatomie, biochemie, celbiologie en psychologie. Geen eigen vak (`vakVanRoute` geeft `null`).

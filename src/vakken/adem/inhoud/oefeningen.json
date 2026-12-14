@@ -1,0 +1,441 @@
+[
+ {
+  "id": "ad-oef-01",
+  "type": "volgorde",
+  "titel": "Epithelia van proximaal naar distaal",
+  "sectie": "ad3-overzicht-de-wand-van-trachea-tot-terminale-bronchiolus",
+  "items": [
+   "Vestibulum nasi: huid (gekeratiniseerd plaveiselepitheel)",
+   "Neusholte en conchae: respiratoir epitheel",
+   "Nasofarynx: respiratoir epitheel met tonsilla pharyngea",
+   "Orofarynx: niet-gekeratiniseerd plaveiselepitheel",
+   "Ware stembanden: niet-gekeratiniseerd plaveiselepitheel",
+   "Trachea en bronchi: respiratoir epitheel",
+   "Terminale bronchiolus: éénlagig kuboïdaal met Club cellen",
+   "Respiratoire bronchiolus: kuboïdaal, onderbroken door alveolen",
+   "Alveolen: type I- en type II-cellen"
+  ],
+  "uitleg": "Plaveisel waar wrijving is (vestibulum, orofarynx, ware stembanden), respiratoir waar lucht schoongemaakt moet worden, kuboïdaal en dun naar de gasuitwisseling toe. (H1 › De epithelia van het gasgeleidingsstelsel; H2 › Histologie en slijmvlies van de larynx; H3 › Overzicht)",
+  "hoofdstuk": 3,
+  "kop": "Overzicht: de wand van trachea tot terminale bronchiolus"
+ },
+ {
+  "id": "ad-oef-02",
+  "type": "volgorde",
+  "titel": "Van trachea tot alveool",
+  "sectie": "ad3-van-hoofdbronchus-tot-acinus",
+  "items": [
+   "Trachea",
+   "Stambronchus (primair)",
+   "Lobaire bronchus (secundair)",
+   "Segmentbronchus (tertiair)",
+   "Bronchiolus",
+   "Terminale bronchiolus",
+   "Respiratoire bronchiolus",
+   "Ductulus alveolaris",
+   "Sacculus alveolaris"
+  ],
+  "uitleg": "Tot en met de terminale bronchiolus geleidend, de respiratoire bronchiolus is het overgangstype, ductuli en sacculi zijn respiratoir. Eén terminale bronchiolus met alles erna = acinus.",
+  "hoofdstuk": 3,
+  "kop": "De vertakking van de luchtwegen"
+ },
+ {
+  "id": "ad-oef-03",
+  "type": "tabel",
+  "titel": "Wand van trachea tot respiratoire bronchiolus",
+  "sectie": "ad3-overzicht-de-wand-van-trachea-tot-terminale-bronchiolus",
+  "kolommen": [
+   "Luchtweg",
+   "Kraakbeen",
+   "Klieren",
+   "Glad spierweefsel",
+   "Epitheel"
+  ],
+  "rijen": [
+   [
+    "Trachea",
+    "C-ringen, dorsaal open",
+    "seromucineus",
+    "dorsaal, in paries membranacea",
+    "respiratoir"
+   ],
+   [
+    "Stambronchi",
+    "volledige ring",
+    "seromucineus",
+    "circulaire lagen, vlechtwerk",
+    "respiratoir"
+   ],
+   [
+    "Lob- en segmentbronchi",
+    "kleinere plaatjes in fibro-elastisch membraan",
+    "minder",
+    "proportioneel meer",
+    "respiratoir"
+   ],
+   [
+    "Bronchioli",
+    "geen",
+    "aanwezig in de grotere",
+    "sterk ontwikkeld",
+    "respiratoir (grote), slijmbekercellen afnemend"
+   ],
+   [
+    "Terminale bronchioli",
+    "geen",
+    "geen",
+    "sterk",
+    "éénlagig kuboïdaal, Club cellen, geen slijmbekercellen"
+   ],
+   [
+    "Respiratoire bronchioli",
+    "geen",
+    "geen",
+    "weinig, onvolledig",
+    "kuboïdaal, vooral Club cellen, onderbroken door alveolen"
+   ]
+  ],
+  "uitleg": "Kraakbeen verdwijnt vanaf de bronchiolen, klieren vanaf de terminale bronchiolen. Het glad spier is relatief het sterkst in de bronchiolen, wat hun diameter zeer veranderlijk maakt (astma).",
+  "hoofdstuk": 3,
+  "kop": "Overzicht: de wand van trachea tot terminale bronchiolus"
+ },
+ {
+  "id": "ad-oef-04",
+  "type": "koppel",
+  "titel": "Larynxspier en functie",
+  "sectie": "ad2-extrinsiek-en-intrinsiek",
+  "paren": [
+   {
+    "links": "M. crico-arytenoideus posterior",
+    "rechts": "opent de stemspleet (enige abductor)"
+   },
+   {
+    "links": "M. crico-arytenoideus lateralis",
+    "rechts": "sluit: processus vocalis naar mediaal"
+   },
+   {
+    "links": "M. arytenoideus (transversus en obliquus)",
+    "rechts": "sluit: trekt beide arytenoïden naar elkaar"
+   },
+   {
+    "links": "M. cricothyroideus",
+    "rechts": "spant de stemband (kantelt cricoidea naar achter)"
+   },
+   {
+    "links": "M. vocalis",
+    "rechts": "verlaagt de spanning van de stemband"
+   },
+   {
+    "links": "M. ary-epiglotticus",
+    "rechts": "vernauwt de aditus laryngis bij slikken"
+   }
+  ],
+  "uitleg": "'Posterior = oPenen'. Lateraal draaien van de processus vocalis opent, mediaal sluit, de voor-achterafstand vergroten spant.",
+  "hoofdstuk": 2,
+  "kop": "De spieren"
+ },
+ {
+  "id": "ad-oef-05",
+  "type": "koppel",
+  "titel": "Uitmondingen in de neusholte",
+  "sectie": "ad1-uitwendige-neus-en-neusholte",
+  "paren": [
+   {
+    "links": "Recessus spheno-ethmoidalis",
+    "rechts": "sinus sphenoidalis"
+   },
+   {
+    "links": "Meatus nasi superior",
+    "rechts": "cellulae ethmoidales posteriores"
+   },
+   {
+    "links": "Meatus nasi medius (hiatus semilunaris)",
+    "rechts": "sinus frontalis, sinus maxillaris, cellulae ethmoidales anteriores"
+   },
+   {
+    "links": "Meatus nasi inferior",
+    "rechts": "ductus nasolacrimalis"
+   }
+  ],
+  "uitleg": "Traanvocht valt naar beneden: onderaan. De grote sinussen monden allemaal in de middelste gang.",
+  "hoofdstuk": 1,
+  "kop": "De neus en de neusholte"
+ },
+ {
+  "id": "ad-oef-06",
+  "type": "tabel",
+  "titel": "Fibroblastplug (OP) tegenover fibroblastfocus (UIP)",
+  "sectie": "ad4-obstructief-en-restrictief-longlijden",
+  "kolommen": [
+   "Kenmerk",
+   "Fibroblastplug (OP)",
+   "Fibroblastfocus (UIP)"
+  ],
+  "rijen": [
+   [
+    "Collageen",
+    "type III, makkelijk afbreekbaar",
+    "evolueert naar type I, niet afbreekbaar"
+   ],
+   [
+    "Ligging",
+    "intra-alveolair en in kleine bronchiolen, via poriën van Kohn",
+    "in het interstitium, tussen oude fibrose"
+   ],
+   [
+    "Beeld",
+    "homogeen, alles in dezelfde fase",
+    "heterogeen: oude fibrose naast actieve foci"
+   ],
+   [
+    "Evolutie",
+    "reversibel, volledig herstel",
+    "progressief en irreversibel"
+   ],
+   [
+    "Type longlijden",
+    "acuut",
+    "chronisch, restrictief"
+   ]
+  ],
+  "uitleg": "Examenvraag januari 2025. Beide starten met afschilfering, histiocyten en fibroblasten in een myxoïde matrix; het verschil zit in wat er daarna gebeurt.",
+  "hoofdstuk": 4,
+  "kop": "Obstructief en restrictief longlijden"
+ },
+ {
+  "id": "ad-oef-07",
+  "type": "koppel",
+  "titel": "Mediastinum: compartiment en inhoud",
+  "sectie": "ad3-bezenuwing",
+  "paren": [
+   {
+    "links": "Mediastinum superius",
+    "rechts": "arcus aortae, v. cava superior, trachea, thymus"
+   },
+   {
+    "links": "Mediastinum anterius",
+    "rechts": "thymus, lymfeklieren, vet"
+   },
+   {
+    "links": "Mediastinum medius",
+    "rechts": "hart, pericard, longhilus"
+   },
+   {
+    "links": "Mediastinum posterius",
+    "rechts": "aorta thoracica, v. azygos, truncus sympathicus"
+   }
+  ],
+  "uitleg": "De sternale hoek scheidt superius en inferius; het inferius bestaat uit anterius, medius en posterius.",
+  "hoofdstuk": 3,
+  "kop": "Bezenuwing, lymfe en mediastinum"
+ },
+ {
+  "id": "ad-oef-08",
+  "type": "tabel",
+  "titel": "Pulmonale tegenover bronchiale circulatie",
+  "sectie": "ad3-twee-circulaties-met-een-verschillende-taak",
+  "kolommen": [
+   "Kenmerk",
+   "Pulmonaal",
+   "Bronchiaal"
+  ],
+  "rijen": [
+   [
+    "Functie",
+    "gasuitwisseling (functioneel)",
+    "voeding longweefsel en pleura visceralis"
+   ],
+   [
+    "Oorsprong",
+    "rechterventrikel (truncus pulmonalis)",
+    "aorta (vooral links) of a. intercostalis (vooral rechts)"
+   ],
+   [
+    "Wandbouw arterie",
+    "elastisch",
+    "klein, spierig, elastica interna, geen externa"
+   ],
+   [
+    "Verloop arterie",
+    "met de luchtwegen tot respiratoire bronchioli, dan capillair netwerk in septa",
+    "volgt de luchtwegen, stopt bij respiratoire bronchioli"
+   ],
+   [
+    "Venen",
+    "perilobulair in interlobulaire septa",
+    "peribronchiale veneuze plexus"
+   ],
+   [
+    "Arterieel bloed",
+    "laag O2, hoog CO2",
+    "hoog O2, laag CO2"
+   ]
+  ],
+  "uitleg": "Ter hoogte van de respiratoire bronchioli vervloeien beide netwerken; bronchiaal veneus bloed in de pulmonale venen is een deel van de fysiologische shunt.",
+  "hoofdstuk": 3,
+  "kop": "De bloedvaten van de long: een dubbele bloedsomloop"
+ },
+ {
+  "id": "ad-oef-09",
+  "type": "tabel",
+  "titel": "Larynxepitheel per plaats",
+  "sectie": "ad2-de-plooien-en-etages",
+  "kolommen": [
+   "Plaats",
+   "Epitheel",
+   "Waarom"
+  ],
+  "rijen": [
+   [
+    "Ware stembanden (plicae vocales)",
+    "niet-gekeratiniseerd plaveiselepitheel",
+    "trillen en botsen tegen elkaar"
+   ],
+   [
+    "Plicae ary-epiglotticae",
+    "niet-gekeratiniseerd plaveiselepitheel",
+    "mechanische belasting aan de ingang"
+   ],
+   [
+    "Grootste deel van de epiglottis",
+    "niet-gekeratiniseerd plaveiselepitheel",
+    "voedsel glijdt erover"
+   ],
+   [
+    "Valse stembanden (plicae ventriculares) en rest",
+    "respiratoir epitheel",
+    "lucht schoonmaken"
+   ]
+  ],
+  "uitleg": "Wrijving vraagt plaveiselepitheel; de rest van de larynx heeft respiratoir epitheel. Geen klieren ter hoogte van de ware stembanden.",
+  "hoofdstuk": 2,
+  "kop": "Histologie en slijmvlies van de larynx"
+ },
+ {
+  "id": "ad-oef-10",
+  "type": "volgorde",
+  "titel": "Van geurmolecule tot hersenen",
+  "sectie": "ad1-bouw",
+  "items": [
+   "Geurmolecule lost op in het slijm van de klieren van Bowman",
+   "Binding op een receptor op de niet-beweeglijke cilia (dendriet)",
+   "Actiepotentiaal in de zintuigcel (bipolair neuron)",
+   "Axon vertrekt aan de basis van de zintuigcel",
+   "Axonen bundelen tot fila olfactoria",
+   "Fila lopen door de lamina cribrosa van het os ethmoidale",
+   "Synaps in de bulbus olfactorius (glomeruli)"
+  ],
+  "uitleg": "Volg de zintuigcel van apex tot basis (examen januari 2026).",
+  "hoofdstuk": 1,
+  "kop": "Het reukslijmvlies"
+ },
+ {
+  "id": "ad-oef-11",
+  "type": "volgorde",
+  "titel": "Wondheling bij organiserende pneumonie",
+  "sectie": "ad4-organiserende-pneumonie-wondheling-in-de-alveool",
+  "items": [
+   "Hemostase: fibrine sluit het lek na afschilfering",
+   "Inflammatie: histiocyten ruimen op",
+   "Proliferatie: fibroblasten vormen intra-alveolaire pluggen",
+   "Remodellering: collageen III afgebroken, volledig herstel"
+  ],
+  "uitleg": "Zoals bij een huidwonde; de afbreekbaarheid van collageen type III maakt OP reversibel.",
+  "hoofdstuk": 4,
+  "kop": "Acuut longlijden"
+ },
+ {
+  "id": "ad-oef-12",
+  "type": "koppel",
+  "titel": "Longhilus: wat ligt het hoogst?",
+  "sectie": "ad3-de-pleura",
+  "paren": [
+   {
+    "links": "Rechter longhilus, hoogste structuur",
+    "rechts": "stambronchus (eparteriëel)"
+   },
+   {
+    "links": "Linker longhilus, hoogste structuur",
+    "rechts": "a. pulmonalis"
+   },
+   {
+    "links": "Vv. pulmonales (beide kanten)",
+    "rechts": "ventraal en caudaal"
+   },
+   {
+    "links": "Groeve craniaal van de rechter hilus, dorsaal naar ventraal",
+    "rechts": "v. azygos"
+   },
+   {
+    "links": "Groeve craniaal van de linker hilus",
+    "rechts": "arcus aortae"
+   }
+  ],
+  "uitleg": "De posities in de hilus zijn het klassieke patroon (aanvulling in de samenvatting; niet uitgeschreven op de dia's).",
+  "teControleren": true,
+  "hoofdstuk": 3,
+  "kop": "Pleura, longen en longhilus"
+ },
+ {
+  "id": "ad-oef-13",
+  "type": "koppel",
+  "titel": "Celtype en functie",
+  "sectie": "ad3-bronchi",
+  "paren": [
+   {
+    "links": "Basale cel (respiratoir epitheel)",
+    "rechts": "stamcel"
+   },
+   {
+    "links": "Neuro-endocriene cel",
+    "rechts": "hypoxiegevoelige chemoreceptor (serotonine)"
+   },
+   {
+    "links": "Club cel",
+    "rechts": "glycosaminoglycanen, detoxificatie via P-450"
+   },
+   {
+    "links": "Type II-alveolaire cel",
+    "rechts": "surfactant en regeneratie"
+   },
+   {
+    "links": "Type I-alveolaire cel",
+    "rechts": "gasuitwisseling (±95% van het oppervlak)"
+   },
+   {
+    "links": "Alveolaire macrofaag",
+    "rechts": "fagocytose, surfactantresorptie, hartfoutcellen"
+   },
+   {
+    "links": "Steuncel (reukepitheel)",
+    "rechts": "microvilli, lipofuscine (gele kleur)"
+   }
+  ],
+  "uitleg": "Een overzicht van de functionele celtypes uit H1 en H3.",
+  "hoofdstuk": 3,
+  "kop": "Histologie van de geleidende luchtwegen"
+ },
+ {
+  "id": "ad-oef-14",
+  "type": "koppel",
+  "titel": "Larynxzenuwen",
+  "sectie": "ad2-vaten-en-zenuwen",
+  "paren": [
+   {
+    "links": "Ramus externus n. laryngeus superior",
+    "rechts": "m. cricothyroideus"
+   },
+   {
+    "links": "Ramus internus n. laryngeus superior",
+    "rechts": "sensibel slijmvlies, door de membrana thyrohyoidea"
+   },
+   {
+    "links": "N. laryngeus inferior (recurrens)",
+    "rechts": "alle andere intrinsieke spieren en slijmvlies infraglottisch"
+   }
+  ],
+  "uitleg": "Beide zenuwen zijn takken van de n. vagus.",
+  "hoofdstuk": 2,
+  "kop": "Vaten en zenuwen"
+ }
+]

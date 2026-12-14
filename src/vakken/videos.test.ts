@@ -5,6 +5,7 @@ import celbiologie from './celbiologie/inhoud/samenvatting.json'
 import histologie from './histologie/inhoud/samenvatting.json'
 import psychologie from './psychologie/inhoud/samenvatting.json'
 import nefro from './nefro/inhoud/samenvatting.json'
+import adem from './adem/inhoud/samenvatting.json'
 import { VIDEOS, videosVoorBegrip } from './videos'
 
 type Inhoud = { hoofdstukken?: { secties?: { id: string }[] }[] } | { secties?: { id: string }[] }[]
@@ -12,7 +13,7 @@ const ids = (d: Inhoud) => {
   const h = (Array.isArray(d) ? d : d.hoofdstukken ?? []) as { secties?: { id: string }[] }[]
   return new Set(h.flatMap((c) => (c.secties ?? []).map((s) => s.id)))
 }
-const alle = new Set([anatomie, biochemie, celbiologie, histologie, psychologie, nefro].flatMap((d) => [...ids(d as Inhoud)]))
+const alle = new Set([anatomie, biochemie, celbiologie, histologie, psychologie, nefro, adem].flatMap((d) => [...ids(d as Inhoud)]))
 
 describe('video-koppelingen', () => {
   it('verwijzen naar bestaande secties', () => {
@@ -37,7 +38,7 @@ describe('video’s bij een onderdeel van een sectie (`bij`)', () => {
   it('vinden hun onderdeel in de samenvatting van het eigen vak', async () => {
     const { plaatsVideos } = await import('./videoPlaats')
     const blokken = new Map<string, never[]>()
-    for (const d of [anatomie, biochemie, celbiologie, histologie, psychologie, nefro]) {
+    for (const d of [anatomie, biochemie, celbiologie, histologie, psychologie, nefro, adem]) {
       const h = (Array.isArray(d) ? d : (d as { hoofdstukken?: unknown[] }).hoofdstukken ?? []) as { secties?: { id: string; blokken: never[] }[] }[]
       for (const c of h) for (const s of c.secties ?? []) blokken.set(s.id, s.blokken)
     }

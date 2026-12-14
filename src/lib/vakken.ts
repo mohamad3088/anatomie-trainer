@@ -6,8 +6,9 @@ import { maakCelVraag } from "../vakken/celbiologie/kaarten";
 import { maakHistoVraag } from "../vakken/histologie/kaarten";
 import { maakPsyVraag } from "../vakken/psychologie/kaarten";
 import { maakNefroVraag } from "../vakken/nefro/kaarten";
+import { maakAdemVraag } from "../vakken/adem/kaarten";
 
-export type Vak = "anatomie" | "anatomie2" | "biochemie" | "celbiologie" | "histologie" | "psychologie" | "nefro";
+export type Vak = "anatomie" | "anatomie2" | "biochemie" | "celbiologie" | "histologie" | "psychologie" | "nefro" | "adem";
 
 export const BIO_PREFIX = "bc:";
 export const isBioKaart = (id: string) => id.startsWith(BIO_PREFIX);
@@ -19,9 +20,13 @@ export const PSY_PREFIX = "ps:";
 export const isPsyKaart = (id: string) => id.startsWith(PSY_PREFIX);
 export const NEFRO_PREFIX = "nu:";
 export const isNefroKaart = (id: string) => id.startsWith(NEFRO_PREFIX);
-export const vakVan = (id: string): Vak => (isNefroKaart(id) ? "nefro" : isBioKaart(id) ? "biochemie" : isCelKaart(id) ? "celbiologie" : isHistoKaart(id) ? "histologie" : isPsyKaart(id) ? "psychologie" : "anatomie");
+export const ADEM_PREFIX = "ad:";
+export const isAdemKaart = (id: string) => id.startsWith(ADEM_PREFIX);
+export const vakVan = (id: string): Vak => (isAdemKaart(id) ? "adem" : isNefroKaart(id) ? "nefro" : isBioKaart(id) ? "biochemie" : isCelKaart(id) ? "celbiologie" : isHistoKaart(id) ? "histologie" : isPsyKaart(id) ? "psychologie" : "anatomie");
 
 export const isNefroExamen = (e: { config: unknown }) => (e.config as { vak?: string } | null)?.vak === "nefro";
+
+export const isAdemExamen = (e: { config: unknown }) => (e.config as { vak?: string } | null)?.vak === "adem";
 
 export const isPsyExamen = (e: { config: unknown }) => (e.config as { vak?: string } | null)?.vak === "psychologie";
 
@@ -32,6 +37,7 @@ export const isCelExamen = (e: { config: unknown }) => (e.config as { vak?: stri
 export const isBioExamen = (e: { config: unknown }) => (e.config as { vak?: string } | null)?.vak === "biochemie";
 
 export function maakVraagVoor(spec: KaartSpec, ctx: Ctx, opt: MaakOpties = {}): Vraag | null {
+  if (spec.type === "adem") return maakAdemVraag(spec, opt);
   if (spec.type === "nefro") return maakNefroVraag(spec, opt);
   if (spec.type === "psy") return maakPsyVraag(spec, opt);
   if (spec.type === "cel") return maakCelVraag(spec, opt);

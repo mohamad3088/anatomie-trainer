@@ -48,6 +48,15 @@ import { GroteLijn as NefroGroteLijn, Inhoudstafel as NefroInhoud, LeesSectie as
 import NefroOefenen from "./vakken/nefro/paginas/Oefenen";
 import NefroExamen from "./vakken/nefro/paginas/Examen";
 import NefroRapport from "./vakken/nefro/paginas/Rapport";
+import AdemStart from "./vakken/adem/paginas/Start";
+import AdemSessie from "./vakken/adem/paginas/Sessie";
+import { GroteLijn as AdemGroteLijn, Inhoudstafel as AdemInhoud, LeesSectie as AdemLeesSectie } from "./vakken/adem/paginas/Lezen";
+import AdemOefenen from "./vakken/adem/paginas/Oefenen";
+import AdemOud from "./vakken/adem/paginas/Oud";
+import AdemTekenen from "./vakken/adem/paginas/Tekenen";
+import AdemSchuiven from "./vakken/adem/paginas/Schuiven";
+import AdemExamen from "./vakken/adem/paginas/Examen";
+import AdemRapport from "./vakken/adem/paginas/Rapport";
 import { GroteLijn as AnatGroteLijn, Inhoudstafel as AnatInhoud, LeesSectie as AnatLeesSectie } from "./vakken/anatomie/paginas/Lezen";
 import Flashcards from "./vakken/anatomie/paginas/Flashcards";
 import Home from "./pages/Home";
@@ -119,6 +128,18 @@ export default function App() {
           <Route path="/nefro/examen" element={<NefroExamen />} />
           <Route path="/nefro/rapport" element={<NefroRapport />} />
           <Route path="/nefro/videos" element={<VideosPage vak="nefro" />} />
+          <Route path="/adem" element={<AdemStart />} />
+          <Route path="/adem/sessie" element={<AdemSessie />} />
+          <Route path="/adem/lezen" element={<AdemInhoud />} />
+          <Route path="/adem/lezen/:sectie" element={<AdemLeesSectie />} />
+          <Route path="/adem/grote-lijn" element={<AdemGroteLijn />} />
+          <Route path="/adem/oefenen" element={<AdemOefenen />} />
+          <Route path="/adem/oud" element={<AdemOud />} />
+          <Route path="/adem/tekenen" element={<AdemTekenen />} />
+          <Route path="/adem/schuiven" element={<AdemSchuiven />} />
+          <Route path="/adem/examen" element={<AdemExamen />} />
+          <Route path="/adem/rapport" element={<AdemRapport />} />
+          <Route path="/adem/videos" element={<VideosPage vak="adem" />} />
           <Route path="/histo" element={<HistoStart />} />
           <Route path="/histo/sessie" element={<HistoSessie />} />
           <Route path="/histo/lezen" element={<HistoInhoud />} />

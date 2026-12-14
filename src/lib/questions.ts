@@ -7,16 +7,18 @@ import type { CelVisual, Vaardigheid as CelVaardigheid } from "../vakken/celbiol
 import type { HistoBeeld, Vaardigheid as HistoVaardigheid } from "../vakken/histologie/types";
 import type { PsyType, PsyVisual } from "../vakken/psychologie/types";
 import type { NefroBeeld, NefroSoort } from "../vakken/nefro/types";
+import type { AdemBeeld, AdemSoort, AdemVisual } from "../vakken/adem/types";
+import type { AdemModel } from "../vakken/adem/ui/Model";
 export type Vorm = "mc" | "typ" | "klik" | "kaart" | "multi" | "volgorde" | "open" | "serie" | "bespreek" | "matrix";
-export type VraagType = "fig-benoem" | "fig-klik" | "eigenschap" | "omgekeerd" | "functioneel" | "casus" | "volgorde" | "etymologie" | "letop" | "verwar" | "open" | "inhoud" | "serie" | "bespreek" | "stelling" | "beschrijving" | "gov" | "tweestellingen" | "bio" | "cel" | "histo" | "psy" | "nefro";
-export type Soort = "figuren" | "origo" | "insertie" | "innervatie" | "functie" | "klinisch" | "letop" | "overig" | Vaardigheid | CelVaardigheid | HistoVaardigheid | PsyType | NefroSoort;
+export type VraagType = "fig-benoem" | "fig-klik" | "eigenschap" | "omgekeerd" | "functioneel" | "casus" | "volgorde" | "etymologie" | "letop" | "verwar" | "open" | "inhoud" | "serie" | "bespreek" | "stelling" | "beschrijving" | "gov" | "tweestellingen" | "bio" | "cel" | "histo" | "psy" | "nefro" | "adem";
+export type Soort = "figuren" | "origo" | "insertie" | "innervatie" | "functie" | "klinisch" | "letop" | "overig" | Vaardigheid | CelVaardigheid | HistoVaardigheid | PsyType | NefroSoort | AdemSoort;
 export const SOORTEN: Soort[] = ["origo", "insertie", "innervatie", "functie", "klinisch", "figuren", "letop", "overig"];
 export const VRAAGTYPE_LABEL: Record<VraagType, string> = {
   "fig-benoem": "Figuur benoemen", "fig-klik": "Klik op de figuur", eigenschap: "Eigenschap", omgekeerd: "Omgekeerde eigenschap",
   functioneel: "Functioneel", casus: "Casus", volgorde: "Volgorde/lagen", etymologie: "Etymologie", letop: "Let op", verwar: "Verwarringspaar",
   open: "Open: benoem + functie", inhoud: "Kennis (kaart)",
   serie: "Examenstijl: benoem genummerde structuren", bespreek: "Examenstijl: bespreek (origo, bezenuwing, symptomen)",
-  bio: "Biochemie", cel: "Celbiologie", histo: "Histologie", psy: "Psychologie", nefro: "Nier en urinewegen", tweestellingen: "Examenstijl: twee stellingen (juist/fout)", gov: "Examenstijl: grote open vraag (bespreek de anatomie van…)", stelling: "Examenstijl: welke stelling klopt niet?", beschrijving: "Examenstijl: herken uit beschrijving",
+  bio: "Biochemie", cel: "Celbiologie", histo: "Histologie", psy: "Psychologie", nefro: "Nier en urinewegen", adem: "Ademhalingsstelsel", tweestellingen: "Examenstijl: twee stellingen (juist/fout)", gov: "Examenstijl: grote open vraag (bespreek de anatomie van…)", stelling: "Examenstijl: welke stelling klopt niet?", beschrijving: "Examenstijl: herken uit beschrijving",
 };
 
 export type Ctx = {
@@ -244,7 +246,11 @@ export type Vraag = {
   mcN?: number;
   functieTekst?: string; // open vraag: modelantwoord functie
   serieItems?: SerieItem[];
-  checklist?: { label: string; tekst: string }[];
+  /** `gewicht` telt zwaarder bij het afvinken (standaard 1) */
+  checklist?: { label: string; tekst: string; gewicht?: number }[];
+  ademBeeld?: AdemBeeld;
+  ademVisual?: AdemVisual;
+  ademModel?: AdemModel;
   // onderstaande velden worden door andere vakken dan anatomie gebruikt
   typeLabel?: string;
   hoofdstukLabel?: string;
@@ -538,8 +544,9 @@ export function beoordeel(v: Vraag, inv: Invoer | null): Beoordeling {
       return { punten, oordeel: volledig ? "juist" : punten > 0 ? "bijna" : "fout", toelichting: volledig ? undefined : `${per.filter((x) => x >= 1).length} van ${items.length} juist.` };
     }
     case "checklist": {
+      const gewichten = v.checklist?.map((c) => c.gewicht ?? 1) ?? inv.gehaald.map(() => 1);
       const n = Math.max(1, v.checklist?.length ?? inv.gehaald.length);
-      const punten = inv.gehaald.filter(Boolean).length / n;
+      const punten = inv.gehaald.reduce((som, g, i) => som + (g ? (gewichten[i] ?? 1) : 0), 0) / Math.max(1e-9, gewichten.reduce((a, b) => a + b, 0));
       return { punten, oordeel: punten >= 0.999 ? "juist" : punten > 0 ? "bijna" : "fout", toelichting: `${inv.gehaald.filter(Boolean).length} van ${n} onderdelen.` };
     }
     case "matrix": {

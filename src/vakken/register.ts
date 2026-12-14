@@ -111,6 +111,20 @@ export const VAKKEN: VakInfo[] = [
       { to: "/nefro/rapport", label: "Rapport", icon: "📊" },
     ],
   },
+  {
+    id: "adem", naam: "Ademhalingsstelsel", kort: "Adem", icon: "🫁", basis: "/adem", sessie: "/adem/sessie", jaar: "2e bachelor",
+    uitleg: "MFP: meerkeuze, open vragen en tekenen",
+    paginas: [
+      { to: "/adem", label: "Start", icon: "🏠", end: true },
+      { to: "/adem/lezen", label: "Lezen", icon: "📖" },
+      { to: "/adem/oefenen", label: "Oefenen", icon: "🎯" },
+      { to: "/adem/examen", label: "Examen", icon: "📝" },
+      { to: "/adem/tekenen", label: "Tekenen", icon: "✏️" },
+      { to: "/adem/oud", label: "Oude vragen", icon: "🗂️" },
+      { to: "/adem/videos", label: "Video's", icon: "▶️" },
+      { to: "/adem/rapport", label: "Rapport", icon: "📊" },
+    ],
+  },
 ];
 
 /** Welk vak hoort bij deze route? null = geen vak (vakkenoverzicht of instellingen). */

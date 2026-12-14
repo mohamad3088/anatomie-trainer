@@ -29,5 +29,7 @@ psy = subprocess.run(["node", "scripts/psy/rapporten.mjs", "--te-controleren"], 
 regels += ["", *psy.stdout.rstrip().splitlines()]
 nefro = subprocess.run(["node", "scripts/nefro/rapporten.mjs", "--te-controleren"], cwd=root, capture_output=True, encoding="utf-8", check=True)
 regels += ["", *nefro.stdout.rstrip().splitlines()]
+adem = subprocess.run(["node", "scripts/adem/rapporten.mjs", "--te-controleren"], cwd=root, capture_output=True, encoding="utf-8", check=True)
+regels += ["", *adem.stdout.rstrip().splitlines()]
 (root / "TE_CONTROLEREN.md").write_text("\n".join(regels), encoding="utf-8")
 print("TE_CONTROLEREN.md geschreven")

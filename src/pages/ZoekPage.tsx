@@ -3,7 +3,7 @@ import { Link } from "react-router-dom";
 import { zoek, normaliseer } from "../lib/zoek";
 import { videosVoorSectie } from "../vakken/videos";
 
-const VAKKEN = [["", "Alle vakken"], ["anatomie", "Anatomie"], ["histologie", "Histologie"], ["biochemie", "Biochemie"], ["celbiologie", "Celbiologie"], ["psychologie", "Psychologie"], ["nefro", "Nier en urinewegen"]] as const;
+const VAKKEN = [["", "Alle vakken"], ["anatomie", "Anatomie"], ["histologie", "Histologie"], ["biochemie", "Biochemie"], ["celbiologie", "Celbiologie"], ["psychologie", "Psychologie"], ["nefro", "Nier en urinewegen"], ["adem", "Ademhalingsstelsel"]] as const;
 
 /** Markeer de zoekwoorden in een fragment (accent-onafhankelijk). */
 function Gemarkeerd({ tekst, woorden }: { tekst: string; woorden: string[] }) {

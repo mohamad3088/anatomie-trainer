@@ -16,6 +16,8 @@ import { CEL_SPECS } from "../vakken/celbiologie/kaarten";
 import { planCel, useCelInstellingen } from "../vakken/celbiologie/opslag";
 import { NEFRO_SPECS } from "../vakken/nefro/kaarten";
 import { binnenSelectie as nefroSelectie, planNefro, useNefroInstellingen } from "../vakken/nefro/opslag";
+import { ADEM_SPECS } from "../vakken/adem/kaarten";
+import { binnenSelectie as ademSelectie, planAdem, useAdemInstellingen } from "../vakken/adem/opslag";
 import { HISTO_SPECS } from "../vakken/histologie/kaarten";
 import { planHisto, useHistoInstellingen } from "../vakken/histologie/opslag";
 
@@ -80,6 +82,18 @@ function usePsy(): Stand {
   }, [klaar, instKlaar, kaarten, inst]);
 }
 
+function useAdem(): Stand {
+  const { kaarten, map, klaar } = useKaarten(0, "adem");
+  const [inst, , instKlaar] = useAdemInstellingen();
+  return useMemo(() => {
+    if (!klaar || !instKlaar) return null;
+    const ids = ADEM_SPECS.filter((s) => ademSelectie(s, inst)).map((s) => s.id);
+    const uit = stand(planAdem(inst, map).volgorde.length, ids, kaarten.map((k) => k.id), inst.examendatum, inst.startdatum)!;
+    // zonder examendatum is er geen aftelling
+    return inst.examendatum ? uit : { ...uit, dagen: null };
+  }, [klaar, instKlaar, kaarten, inst]);
+}
+
 function useNefro(): Stand {
   const { kaarten, map, klaar } = useKaarten(0, "nefro");
   const [inst, , instKlaar] = useNefroInstellingen();
@@ -99,7 +113,7 @@ function useAnatomie2(): Stand {
 }
 
 /** Een nieuw vak moet hier zijn stand aanleveren; TypeScript dwingt dat af. */
-const STAND: Record<Vak, () => Stand> = { anatomie: useAnatomie, anatomie2: useAnatomie2, biochemie: useBio, celbiologie: useCel, histologie: useHisto, psychologie: usePsy, nefro: useNefro };
+const STAND: Record<Vak, () => Stand> = { anatomie: useAnatomie, anatomie2: useAnatomie2, biochemie: useBio, celbiologie: useCel, histologie: useHisto, psychologie: usePsy, nefro: useNefro, adem: useAdem };
 
 function VakKaart({ vak }: { vak: VakInfo }) {
   const useStand = STAND[vak.id];

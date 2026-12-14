@@ -11,6 +11,9 @@ import { beoordeelOpenAntwoord } from "../lib/claude";
 import { RATING_LABEL } from "../lib/srs";
 import VideoUitleg from "./VideoUitleg";
 import NefroBeeld from "../vakken/nefro/ui/Beeld";
+import AdemBeeld from "../vakken/adem/ui/Beeld";
+import AdemGrafiek from "../vakken/adem/ui/Grafiek";
+import AdemModel from "../vakken/adem/ui/Model";
 import { videosVoorSectie } from "../vakken/videos";
 
 export type InvoerState = { tekst: string; tekst2: string; keuze: string | null; keuzes: string[]; volgorde: string[]; serie: string[]; check: boolean[]; matrix: (string | null)[]; klik: { x: number; y: number; ratio: number } | null; getoond: boolean };
@@ -266,8 +269,11 @@ export default function VraagRunner({ vraag, ctx, onKlaar, fsrsKnoppen = true, e
       {v.histoBeelden && <Fotos beelden={v.histoBeelden} zonderMaskers={gecheckt} />}
       {v.psyVisual && <PsyVisueel visual={v.psyVisual} />}
       {v.nefroBeeld && <NefroBeeld key={v.kaartId} beeld={v.nefroBeeld} zonderMaskers={gecheckt} />}
+      {v.ademBeeld && <AdemBeeld key={v.kaartId} beeld={v.ademBeeld} zonderMaskers={gecheckt} />}
+      {v.ademVisual && <AdemGrafiek g={v.ademVisual} />}
       <VraagInvoer vraag={v} st={st} set={set} vergrendeld={gecheckt} />
       {gecheckt && v.vorm === "serie" && <SerieFeedback vraag={v} teksten={st.serie} />}
+      {gecheckt && v.ademModel && <AdemModel key={v.kaartId} model={v.ademModel} />}
       {gecheckt && bespreek && (
         <div className="space-y-1 rounded-xl border border-teal-300 p-3 text-sm dark:border-teal-700">
           <p className="font-medium">Vink aan wat je had (eerlijk zijn!):</p>
@@ -283,7 +289,7 @@ export default function VraagRunner({ vraag, ctx, onKlaar, fsrsKnoppen = true, e
       {bezig && <p className="text-sm text-slate-500">Claude beoordeelt je antwoord…</p>}
       {!gecheckt ? (
         <div className="flex gap-2">
-          <button className="btn btn-primary" onClick={() => void controleer()} disabled={!kanControleren}>{v.vorm === "kaart" || bespreek ? "Toon antwoord" : "Controleer"}</button>
+          <button className="btn btn-primary" onClick={() => void controleer()} disabled={!kanControleren}>{v.ademModel ? "Toon model" : v.vorm === "kaart" || bespreek ? "Toon antwoord" : "Controleer"}</button>
           {v.vorm !== "kaart" && v.vorm !== "volgorde" && !bespreek && <button className="btn" onClick={() => { setB({ punten: 0, oordeel: "fout", blanco: true }); setGecheckt(true); }}>Weet ik niet</button>}
           <span className="hidden self-center text-xs text-slate-500 sm:inline">Enter om te controleren</span>
         </div>

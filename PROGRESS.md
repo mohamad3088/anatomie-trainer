@@ -134,3 +134,17 @@ Zesde vak, online sinds 14/12 (commit eb3618a), met de correcties na de controle
 - Examendatum (12/01/2027, schatting) en duur van het proefexamen (120 min, schatting) nakijken.
 - Afdekvlakken op 22 beeldvragen en de starttijden van de video's (uit de hoofdstukindelingen, niet uit transcripten) steekproefsgewijs nakijken.
 - `nu:h1-097` (urotheel van de ductus papillares) staat in `TE_CONTROLEREN.md`.
+
+## MFP ademhalingsstelsel (2e bachelor, 14 december 2026)
+Zevende vak, lokaal gebouwd, nog niet gecommit of gepubliceerd.
+- Lezen (H0–H15, grote lijn, oefenvragen, niet verwerkt; 240 secties) met figuren, video's (87 fragmenten, Ninja Nerd / Kenhub / Professor Dave) en "oefen deze sectie".
+- 1629 kaarten: 1217 meerkeuze/juist-fout/beeld, 162 misvattingen, 14 volgorde/koppel/tabel, 10 figuren met afgedekte labels, 78 eigen open vragen, 64 oude meerkeuze en 56 oude open vragen, 29 generatoren.
+- Oude-vragenbank met "klassieker N×", versies, "waarom fout" en "antwoord onzeker" (38 van de 64); 61 voorbeeldvragen van Neyrinck in de tekentraining.
+- Tekentraining met eigen modeltekeningen bij de klassiekers, grafieken met schuifjes, proefexamen in de echte vorm, rapport.
+- Inhoud opnieuw opbouwen: `node scripts/adem/extract.mjs`.
+
+### Nog door jou te doen
+- Examendatum invullen op `/adem` zodra gekend; duur (120 min) en giscorrectie (−1/3) zijn onzeker.
+- Modeltekeningen vergelijken met je cursus (schematisch) en afdekvlakken steekproefsgewijs nakijken.
+- De onzekere antwoorden in `TE_CONTROLEREN.md`.
+- Video's: starttijden niet afgespeeld of nagekeken.
