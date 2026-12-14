@@ -9,7 +9,8 @@
 //   gebruikers/{uid}/examens/{sid}      één examenresultaat               (j = JSON-object)
 // Elk document heeft ook g (generatie: "Voortgang wissen" verhoogt die), t (servertijd) en eventueel del.
 import { initializeApp, type FirebaseApp } from "firebase/app";
-import { connectAuthEmulator, getAuth, GoogleAuthProvider, onAuthStateChanged, signInWithPopup, signInWithRedirect, signOut, getRedirectResult, signInWithCredential, type Auth, type User } from "firebase/auth";
+import { connectAuthEmulator, getAuth, GoogleAuthProvider, onAuthStateChanged, signInWithPopup, signInWithRedirect, signOut, getRedirectResult, signInWithCredential,
+  signInWithEmailAndPassword, createUserWithEmailAndPassword, sendPasswordResetEmail, updateProfile, type Auth, type User } from "firebase/auth";
 import {
   collection, connectFirestoreEmulator, doc, getDoc, getDocs, getFirestore, increment, query, serverTimestamp, setDoc, Timestamp, where, writeBatch, type Firestore,
 } from "firebase/firestore";
@@ -379,7 +380,34 @@ export async function aanmelden(): Promise<void> {
     return;
   }
   await koppel(u);
+  naarStart();
+}
+
+/** Na het inloggen naar "Mijn vakken" en herladen, zodat alles de samengevoegde voortgang toont. */
+function naarStart() {
+  location.hash = "#/";
   location.reload();
+}
+
+export async function aanmeldenMetEmail(email: string, wachtwoord: string): Promise<void> {
+  init();
+  const u = (await signInWithEmailAndPassword(auth, email.trim(), wachtwoord)).user;
+  await koppel(u);
+  naarStart();
+}
+
+export async function registreren(naam: string, email: string, wachtwoord: string): Promise<void> {
+  init();
+  const u = (await createUserWithEmailAndPassword(auth, email.trim(), wachtwoord)).user;
+  if (naam.trim()) await updateProfile(u, { displayName: naam.trim() });
+  await koppel(u);
+  naarStart();
+}
+
+export async function wachtwoordVergeten(email: string): Promise<void> {
+  init();
+  auth.languageCode = "nl";
+  await sendPasswordResetEmail(auth, email.trim());
 }
 
 /** Afmelden: de voortgang blijft op dit toestel staan, maar wordt niet meer gesynchroniseerd. */
@@ -400,7 +428,7 @@ export async function naDoorverwijzing(): Promise<void> {
   const r = await getRedirectResult(auth).catch((e) => { console.error("Aanmelden na doorverwijzing mislukt", e); return null; });
   localStorage.removeItem("sync:aanmelden");
   const u = r?.user ?? (await wachtOpGebruiker());
-  if (u) { await koppel(u); location.reload(); }
+  if (u) { await koppel(u); naarStart(); }
 }
 
 export const nuSynchroniseren = () => stap("alles");

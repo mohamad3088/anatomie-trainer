@@ -62,6 +62,8 @@ import InstellingenPage from "./pages/InstellingenPage";
 import ZoekPage from "./pages/ZoekPage";
 import VideosPage from "./pages/VideosPage";
 import OudExamenAnalysePage from "./pages/OudExamenAnalysePage";
+import LoginPage from "./pages/LoginPage";
+import { AccountKnop } from "./components/Account";
 
 /** Het vak volgt uit de route; "Instellingen" is gedeeld en houdt het laatste vak. */
 function useVak(): Vak | null {
@@ -81,6 +83,7 @@ export default function App() {
     <div className="flex min-h-screen flex-col md:flex-row">
       <Zijbalk vak={vak} />
       <Gsmbalken vak={vak} />
+      <div className="fixed right-6 top-5 z-30 hidden md:block"><AccountKnop /></div>
       <main className={`mx-auto w-full flex-1 p-4 pb-24 md:px-6 md:py-8 ${pathname === "/analyse" ? "max-w-[75rem]" : "max-w-3xl"}`}>
         <Routes>
           <Route path="/" element={<VakkenPage />} />
@@ -99,6 +102,7 @@ export default function App() {
           <Route path="/structuur/:id" element={<StructuurPage />} />
           <Route path="/editor" element={<EditorPage />} />
           <Route path="/instellingen" element={<InstellingenPage />} />
+          <Route path="/login" element={<LoginPage />} />
           <Route path="/zoek" element={<ZoekPage />} />
           <Route path="/analyse" element={<OudExamenAnalysePage />} />
           <Route path="/anatomie/videos" element={<VideosPage vak="anatomie" />} />

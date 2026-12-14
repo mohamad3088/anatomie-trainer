@@ -1,49 +1,67 @@
-// Inloggen met Google en de status van de synchronisatie. Zonder Firebase-configuratie wordt niets getoond.
-import { useState } from "react";
-import { Link } from "react-router-dom";
-import { aanmelden, afmelden, nuSynchroniseren, syncBeschikbaar } from "../sync";
-import { meld, useSyncStatus } from "../sync/status";
+// Inlogknop, accountmenu en de status van de synchronisatie. Zonder Firebase-configuratie wordt niets getoond.
+import { useEffect, useState } from "react";
+import { Link, useLocation } from "react-router-dom";
+import { afmelden, nuSynchroniseren, syncBeschikbaar } from "../sync";
+import { meld, useSyncStatus, type Gebruiker } from "../sync/status";
 
 const tijd = (ms?: number) => (ms ? new Date(ms).toLocaleTimeString("nl-BE", { hour: "2-digit", minute: "2-digit" }) : "");
 
-function useAanmelden() {
-  const [bezig, setBezig] = useState(false);
-  const [fout, setFout] = useState("");
-  const start = async () => {
-    setBezig(true); setFout("");
-    try { await aanmelden(); } catch (e) { setFout(e instanceof Error ? e.message : String(e)); } finally { setBezig(false); }
-  };
-  return { bezig, fout, start };
+function Foto({ g, klein = false }: { g: Gebruiker; klein?: boolean }) {
+  const maat = klein ? "h-7 w-7 text-xs" : "h-9 w-9 text-sm";
+  return g.foto
+    ? <img src={g.foto} alt="" className={`${maat} rounded-full`} referrerPolicy="no-referrer" />
+    : <span className={`${maat} flex items-center justify-center rounded-full bg-teal-600 font-bold text-white`}>{g.naam[0]?.toUpperCase()}</span>;
 }
 
-/** Compacte regel onderaan de zijbalk (computer) of in de bovenbalk (gsm). */
-export function AccountRegel({ compact = false }: { compact?: boolean }) {
+/** Knop rechtsboven: "Inloggen", of je profielfoto met een klein menu. */
+export function AccountKnop({ compact = false }: { compact?: boolean }) {
   const s = useSyncStatus();
-  const { bezig, start } = useAanmelden();
+  const [open, setOpen] = useState(false);
+  const { pathname } = useLocation();
+  useEffect(() => setOpen(false), [pathname]);
   if (!syncBeschikbaar()) return null;
   if (!s.gebruiker) {
-    return compact
-      ? <button className="flex h-10 shrink-0 items-center rounded-xl px-2 text-xs font-semibold text-teal-700 hover:bg-slate-100 dark:text-teal-300 dark:hover:bg-slate-700" onClick={start} disabled={bezig}>{bezig ? "…" : "Inloggen"}</button>
-      : <button className="flex w-full cursor-pointer items-center gap-3 rounded-xl px-3 py-2 text-left text-sm font-semibold text-teal-700 transition hover:bg-slate-100 dark:text-teal-300 dark:hover:bg-slate-700/60" onClick={start} disabled={bezig}><span className="w-5 text-center" aria-hidden>👤</span>{bezig ? "Bezig…" : "Inloggen om voortgang te bewaren"}</button>;
+    if (pathname === "/login") return null;
+    return (
+      <Link to="/login" className={compact
+        ? "flex h-10 shrink-0 items-center rounded-xl bg-teal-600 px-3 text-sm font-semibold text-white shadow-sm hover:bg-teal-700"
+        : "btn btn-primary !px-5 shadow-md"}>
+        Inloggen
+      </Link>
+    );
   }
   const stip = s.toestand === "fout" ? "bg-rose-500" : s.toestand === "bezig" ? "bg-amber-400" : s.toestand === "offline" ? "bg-slate-400" : "bg-emerald-500";
-  const uitleg = s.toestand === "fout" ? "Synchroniseren mislukt" : s.toestand === "bezig" ? "Bezig met synchroniseren" : s.toestand === "offline" ? "Offline: wordt later verstuurd" : `Gesynchroniseerd ${tijd(s.laatst)}`;
-  const foto = s.gebruiker.foto
-    ? <img src={s.gebruiker.foto} alt="" className="h-6 w-6 rounded-full" referrerPolicy="no-referrer" />
-    : <span className="flex h-6 w-6 items-center justify-center rounded-full bg-teal-600 text-xs font-bold text-white">{s.gebruiker.naam[0]?.toUpperCase()}</span>;
-  if (compact) return <Link to="/instellingen" className="relative flex h-10 w-10 shrink-0 items-center justify-center rounded-xl hover:bg-slate-100 dark:hover:bg-slate-700" title={`${s.gebruiker.naam} · ${uitleg}`} aria-label={`Account: ${uitleg}`}>{foto}<span className={`absolute bottom-1.5 right-1.5 h-2.5 w-2.5 rounded-full ring-2 ring-white dark:ring-slate-800 ${stip}`} /></Link>;
+  const uitleg = s.toestand === "fout" ? "Synchroniseren mislukt" : s.toestand === "bezig" ? "Bezig met synchroniseren" : s.toestand === "offline" ? "Offline: wordt later verstuurd" : `Opgeslagen ${tijd(s.laatst)}`;
   return (
-    <Link to="/instellingen" className="flex items-center gap-3 rounded-xl px-3 py-2 text-sm text-slate-600 transition hover:bg-slate-100 dark:text-slate-300 dark:hover:bg-slate-700/60" title={uitleg}>
-      {foto}
-      <span className="min-w-0 flex-1"><span className="block truncate font-medium">{s.gebruiker.naam}</span><span className="flex items-center gap-1 text-xs text-slate-500"><span className={`h-2 w-2 rounded-full ${stip}`} />{uitleg}</span></span>
-    </Link>
+    <div className="relative">
+      <button className={`relative flex items-center gap-2 rounded-full ${compact ? "h-10 w-10 justify-center" : "bg-white/90 py-1 pl-1 pr-3 shadow-md ring-1 ring-slate-200 dark:bg-slate-800/90 dark:ring-slate-700"} hover:bg-slate-100 dark:hover:bg-slate-700`}
+        aria-haspopup="menu" aria-expanded={open} aria-label={`Account: ${s.gebruiker.naam}, ${uitleg}`} onClick={() => setOpen((o) => !o)}>
+        <span className="relative"><Foto g={s.gebruiker} klein={compact} /><span className={`absolute -bottom-0.5 -right-0.5 h-2.5 w-2.5 rounded-full ring-2 ring-white dark:ring-slate-800 ${stip}`} /></span>
+        {!compact && <span className="max-w-40 truncate text-sm font-medium">{s.gebruiker.naam}</span>}
+      </button>
+      {open && (
+        <>
+          <button className="fixed inset-0 z-40 cursor-default" aria-label="Menu sluiten" onClick={() => setOpen(false)} />
+          <div role="menu" className="absolute right-0 z-50 mt-2 w-64 rounded-2xl bg-white p-2 shadow-xl ring-1 ring-slate-200 dark:bg-slate-800 dark:ring-slate-700">
+            <div className="px-3 py-2">
+              <p className="truncate font-semibold">{s.gebruiker.naam}</p>
+              {s.gebruiker.email && <p className="truncate text-xs text-slate-500">{s.gebruiker.email}</p>}
+              <p className="mt-1 flex items-center gap-1.5 text-xs text-slate-500"><span className={`h-2 w-2 rounded-full ${stip}`} />{uitleg}</p>
+            </div>
+            <div className="my-1 h-px bg-slate-200 dark:bg-slate-700" />
+            <Link role="menuitem" to="/instellingen" className="block rounded-xl px-3 py-2 text-sm hover:bg-slate-100 dark:hover:bg-slate-700">Account en instellingen</Link>
+            <button role="menuitem" className="block w-full rounded-xl px-3 py-2 text-left text-sm hover:bg-slate-100 dark:hover:bg-slate-700" onClick={() => { setOpen(false); void nuSynchroniseren(); }}>Nu synchroniseren</button>
+            <button role="menuitem" className="block w-full rounded-xl px-3 py-2 text-left text-sm text-rose-600 hover:bg-slate-100 dark:hover:bg-slate-700" onClick={async () => { setOpen(false); if (confirm("Afmelden? Je voortgang blijft op dit toestel staan, maar wordt niet meer gesynchroniseerd tot je opnieuw inlogt.")) await afmelden(); }}>Afmelden</button>
+          </div>
+        </>
+      )}
+    </div>
   );
 }
 
 /** Blok op de pagina Instellingen. */
 export function AccountKaart() {
   const s = useSyncStatus();
-  const { bezig, fout, start } = useAanmelden();
   if (!syncBeschikbaar()) return null;
   return (
     <section className="card space-y-2">
@@ -63,9 +81,8 @@ export function AccountKaart() {
         </>
       ) : (
         <>
-          <p className="text-sm">Log in met je Google-account om je voortgang veilig te bewaren en op je gsm, laptop en tablet dezelfde voortgang te hebben. Wat je al op dit toestel gedaan hebt, gaat mee naar je account.</p>
-          <button className="btn btn-primary" onClick={start} disabled={bezig}>{bezig ? "Bezig…" : "Inloggen met Google"}</button>
-          {fout && <p className="text-sm text-rose-600">Inloggen mislukt: {fout}</p>}
+          <p className="text-sm">Log in om je voortgang veilig te bewaren en op je gsm, laptop en tablet dezelfde voortgang te hebben. Wat je al op dit toestel gedaan hebt, gaat mee naar je account.</p>
+          <Link to="/login" className="btn btn-primary inline-block">Inloggen of account maken</Link>
           <p className="text-xs text-slate-500">Zonder in te loggen blijft alles alleen in deze browser staan.</p>
         </>
       )}

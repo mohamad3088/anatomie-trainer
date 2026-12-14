@@ -4,7 +4,7 @@ import { Link, NavLink, useLocation } from "react-router-dom";
 import type { Vak } from "../lib/vakken";
 import { VAKKEN, type Pagina } from "../vakken/register";
 import { useApp } from "../state";
-import { AccountRegel } from "./Account";
+import { AccountKnop } from "./Account";
 
 const zichtbaar = (p: Pagina[]) => p.filter((x) => !x.alleenDev || import.meta.env.DEV);
 
@@ -55,7 +55,7 @@ export function Zijbalk({ vak }: { vak: Vak | null }) {
         ))}
         <div className="pt-2"><NavLink to="/analyse" className={regel}><Icoon teken="📈" />Oud examen analyse</NavLink></div>
       </nav>
-      <div className="mt-auto space-y-1 pt-4"><AccountRegel /><NavLink to="/zoek" className={regel}><Icoon teken="🔎" />Zoeken</NavLink><NavLink to="/instellingen" className={regel}><Icoon teken="⚙️" />Instellingen</NavLink><ThemaKnop volledig /></div>
+      <div className="mt-auto space-y-1 pt-4"><NavLink to="/zoek" className={regel}><Icoon teken="🔎" />Zoeken</NavLink><NavLink to="/instellingen" className={regel}><Icoon teken="⚙️" />Instellingen</NavLink><ThemaKnop volledig /></div>
     </aside>
   );
 }
@@ -98,8 +98,8 @@ export function Gsmbalken({ vak }: { vak: Vak | null }) {
           <span className="truncate">{huidig ? `${huidig.icon} ${huidig.naam}` : "Kies een vak"}</span>
           <span className="text-slate-500" aria-hidden>▾</span>
         </button>
-        <AccountRegel compact />
         <ThemaKnop />
+        <AccountKnop compact />
       </header>
 
       {huidig && (

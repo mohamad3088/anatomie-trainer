@@ -27,5 +27,8 @@ export async function startSync(maxMs = 4000): Promise<void> {
 }
 
 export const aanmelden = () => laad().then((m) => m.aanmelden());
+export const aanmeldenMetEmail = (email: string, wachtwoord: string) => laad().then((m) => m.aanmeldenMetEmail(email, wachtwoord));
+export const registreren = (naam: string, email: string, wachtwoord: string) => laad().then((m) => m.registreren(naam, email, wachtwoord));
+export const wachtwoordVergeten = (email: string) => laad().then((m) => m.wachtwoordVergeten(email));
 export const afmelden = () => laad().then((m) => m.afmelden());
 export const nuSynchroniseren = () => laad().then((m) => m.nuSynchroniseren());
