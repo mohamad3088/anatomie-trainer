@@ -2,11 +2,12 @@
 import { TEKENINGEN, type TekeningNaam, type Tekening } from '../data/modellen'
 import Beeld from './Beeld'
 import Grafiek from './Grafiek'
-import { Compressie, West } from './Schema'
+import { CascadeOorzaken, Compressie, Thorax, West } from './Schema'
 
 export type AdemModel = { tekeningen: TekeningNaam[]; beschrijving?: string; antwoord?: string; figuren: string[] }
 
-export const Teken = ({ t }: { t: Tekening }) => (t === 'west' ? <West /> : t === 'compressie' ? <Compressie /> : <Grafiek g={t} hoogte={t.y[1] <= 2 ? 150 : 220} />)
+const SCHEMA = { west: <West />, westHandstand: <West handstand />, compressie: <Compressie />, thorax: <Thorax />, cascadeOorzaken: <CascadeOorzaken /> }
+export const Teken = ({ t }: { t: Tekening }) => (typeof t === 'string' ? SCHEMA[t] : <Grafiek g={t} hoogte={t.y[1] <= 2 ? 150 : 220} />)
 
 export default function Model({ model }: { model: AdemModel }) {
   const tekeningen = model.tekeningen.flatMap((n) => TEKENINGEN[n] as Tekening[])

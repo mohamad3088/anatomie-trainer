@@ -97,7 +97,7 @@ export default function AdemTekenen() {
         <p className="mt-2 text-sm text-slate-500">Werk uit op papier. Bij vragen met een verwante oude examenvraag kan je die hier oefenen; bij de andere controleer je met de samenvatting.</p>
         <ol className="mt-2 divide-y divide-slate-200 text-sm dark:divide-slate-700">
           {VOORBEELD.map((v) => {
-            const oud = v.zie.filter((z) => OUDE_OPEN.some((q) => q.id === z))
+            const oud = v.zie.filter((z) => OUDE_OPEN.some((q) => q.id === z && !q.geenKaart))
             return (
               <li key={v.id} className="space-y-1 py-2">
                 <p>{v.vraag}</p>

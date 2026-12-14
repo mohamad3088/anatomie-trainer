@@ -59,7 +59,8 @@ export function planAdem(inst: AdemInstellingen, kaarten: Map<string, KaartRec>,
   const nieuwVandaag = [...kaarten.values()].filter((k) => k.eersteKeer >= vandaagStart()).length
   const plan = planSessie({
     // voor het mengen telt de soort vraag
-    specs: ADEM_SPECS.filter((s) => binnenSelectie(s, inst)).map((s) => ({ ...s, type: s.soort as AdemSpec['type'] })),
+    // AD0 gaat over de cursus en het examen zelf: wel in Oefenen, niet in de dagelijkse planning
+    specs: ADEM_SPECS.filter((s) => s.hoofdstuk !== 'AD0' && binnenSelectie(s, inst)).map((s) => ({ ...s, type: s.soort as AdemSpec['type'] })),
     kaarten,
     now,
     nieuwPerDag: inst.nieuwPerDag,

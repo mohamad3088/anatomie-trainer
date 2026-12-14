@@ -23,7 +23,8 @@ const golf = (t: number) => (1 - Math.cos((Math.PI * t) / 2)) / 2
 const adem = [
   cyclus('Longvolume', 'L', [3, 3.9], [3.2, 3.45, 3.7], (t) => 3.2 + 0.5 * golf(t)),
   cyclus('Alveolaire druk P_A', 'cmH₂O', [-2, 2], [-1.25, 0, 1.25], (t) => -1.25 * Math.sin((Math.PI * t) / 2)),
-  cyclus('Intrapleurale druk P_IP', 'cmH₂O', [-9, -3], [-7.5, -5], (t) => -5 - 2.5 * golf(t)),
+  // blokgolf: het diafragma brengt P_IP in één keer naar −7,5 en laat bij het einde van de inspiratie los (H7)
+  cyclus('Intrapleurale druk P_IP', 'cmH₂O', [-9, -3], [-7.5, -5], (t) => (t > 0 && t <= 2 ? -7.5 : -5)),
   cyclus('Transpulmonale druk P_TP = P_A − P_IP', 'cmH₂O', [4, 8.5], [5, 6.25, 7.5], (t) => 5 + 2.5 * golf(t)),
   cyclus('Luchtstroom (+ = naar binnen)', 'flow', [-1.4, 1.4], [0], (t) => Math.sin((Math.PI * t) / 2)),
 ]
@@ -36,6 +37,13 @@ const o2Ziek = g({
   titel: 'O₂ bij een dikker membraan', xLabel: 'tijd in de capillair (s)', yLabel: 'PO₂ (mmHg)', x: [0, 0.75], y: [0, 110], xTicks: [0, 0.25, 0.5, 0.75], yTicks: [0, 40, 100],
   reeksen: [lijn('normaal', reeks(0, 0.75, 75, (t) => 40 + 60 * (1 - Math.exp(-t / 0.065)))), lijn('lagere D_L', reeks(0, 0.75, 75, (t) => 40 + 60 * (1 - Math.exp(-t / 0.18)))), lijn('sterk verlaagde D_L', reeks(0, 0.75, 75, (t) => 40 + 60 * (1 - Math.exp(-t / 0.6))))],
 })
+// hoogte: alveolair ±50, veneus ±20 mmHg; bij inspanning stopt de curve al na de kortere contacttijd
+const op = (start: number, eind: number, tau: number) => (t: number) => start + (eind - start) * (1 - Math.exp(-t / tau))
+const o2Extreem = g({
+  titel: 'O₂ bij inspanning en op grote hoogte', xLabel: 'tijd in de capillair (s)', yLabel: 'PO₂ (mmHg)', x: [0, 0.75], y: [0, 115], xTicks: [0, 0.25, 0.5, 0.75], yTicks: [0, 20, 50, 100],
+  reeksen: [lijn('inspanning, zeeniveau', reeks(0, 0.25, 25, op(40, 100, 0.065))), lijn('hoogte, rust', reeks(0, 0.75, 75, op(20, 50, 0.18))), lijn('hoogte + inspanning', reeks(0, 0.25, 25, op(20, 50, 0.22)), true), lijn('alveolair op hoogte', [[0, 50], [0.75, 50]], true)],
+  merken: [{ x: 0.27, y: 36, tekst: 'gap', anker: 'start' }, { x: 0.27, y: 101, tekst: 'nipt gehaald', anker: 'start' }],
+})
 
 /** volume-tijdcurve van rustig ademen, maximaal in en maximaal uit (L, t in s) */
 function spiro(): [number, number][] {
@@ -46,7 +54,7 @@ function spiro(): [number, number][] {
 const volumes = g({
   titel: 'Spirogram: volumes en capaciteiten', xLabel: 'tijd', yLabel: 'longvolume (L)', x: [0, 34], y: [0, 6.4], xTicks: [], yTicks: [0, 1.2, 3.2, 3.7, 6],
   reeksen: [lijn('spirogram', spiro()), lijn('RV 1,2 L', [[0, 1.2], [34, 1.2]], true), lijn('FRC 3,2 L', [[0, 3.2], [34, 3.2]], true), lijn('TLC 6 L', [[0, 6], [34, 6]], true)],
-  merken: [{ x: 31, y: 0.5, tekst: 'RV*' }, { x: 31, y: 2.1, tekst: 'ERV' }, { x: 31, y: 3.4, tekst: 'TV' }, { x: 31, y: 4.8, tekst: 'IRV' }, { x: 4, y: 0.4, tekst: '* niet met spirometer' }, { x: 8, y: 4.3, tekst: 'IC = TV+IRV' }, { x: 8, y: 2.4, tekst: 'FRC = RV+ERV' }],
+  merken: [{ x: 31, y: 0.5, tekst: 'RV*' }, { x: 31, y: 2.1, tekst: 'ERV' }, { x: 31, y: 3.4, tekst: 'TV' }, { x: 31, y: 4.8, tekst: 'IRV' }, { x: 4, y: 0.4, tekst: '* niet met spirometer' }, { x: 8, y: 4.3, tekst: 'IC = TV+IRV' }, { x: 8, y: 2.4, tekst: 'FRC = RV+ERV' }, { x: 8, y: 4.9, tekst: 'VC = IRV+TV+ERV' }, { x: 8, y: 5.5, tekst: 'TLC = VC+RV' }],
 })
 const fev = g({
   titel: 'Geforceerde uitademing (FEV₁ = volume na 1 s)', xLabel: 'tijd (s)', yLabel: 'uitgeademd (L)', x: [0, 6], y: [0, 4.2], xTicks: [0, 1, 2, 3, 4, 5, 6], yTicks: [0, 1, 2, 3, 4],
@@ -117,12 +125,20 @@ const drukGestuurd = [
   beademing('Drukgestuurd: volume (volgt)', 'volume', [lijn('soepele long', [...reeks(0, 1, 30, (t) => 1 - Math.exp(-t / 0.3)), ...reeks(1.02, 3, 40, (t) => Math.exp(-(t - 1) / 0.35))]), lijn('stijve long', [...reeks(0, 1, 30, (t) => 0.55 * (1 - Math.exp(-t / 0.2))), ...reeks(1.02, 3, 40, (t) => 0.55 * Math.exp(-(t - 1) / 0.25))], true)]),
 ]
 
-/** 'west' en 'compressie' zijn eigen schema's (ui/Schema.tsx). */
-export type Tekening = Grafiek | 'west' | 'compressie'
+const beademingPv = g({
+  titel: 'Druk-volumecurve bij beademing (C = ΔV/ΔP)', xLabel: 'druk (cmH₂O)', yLabel: 'volume (% TLC)', x: [0, 30], y: [0, 105], xTicks: [0, 10, 20, 30], yTicks: [0, 50, 100],
+  reeksen: [lijn('soepele long, inademen', reeks(0, 30, 60, (p) => 12 + 88 / (1 + Math.exp(-(p - 13) / 3.2)) - 2)), lijn('soepele long, uitademen', reeks(0, 30, 60, (p) => 12 + 88 * (1 - Math.exp(-p / 7.5))), true), lijn('stijve long', reeks(0, 30, 60, (p) => 10 + 50 * (1 - Math.exp(-p / 22))))],
+})
+
+/** De namen zijn eigen schema's (ui/Schema.tsx). */
+export type Tekening = Grafiek | 'west' | 'westHandstand' | 'compressie' | 'thorax' | 'cascadeOorzaken'
 export const TEKENINGEN = {
   cascade: [cascade],
+  cascadeOorzaken: ['cascadeOorzaken'],
+  thorax: ['thorax'],
+  westHandstand: ['westHandstand'],
   cyclus: adem,
-  limitatie: [limitatie, o2Ziek],
+  limitatie: [limitatie, o2Ziek, o2Extreem],
   west: ['west'],
   spirogram: [volumes, fev],
   compressie: ['compressie'],
@@ -135,7 +151,7 @@ export const TEKENINGEN = {
   ventPco2: [ventPco2],
   o2co2: [o2co2],
   flowvolume: [fev, flowvolume],
-  beademing: [...volumeGestuurd, ...drukGestuurd],
+  beademing: [...volumeGestuurd, ...drukGestuurd, beademingPv],
 } satisfies Record<string, Tekening[]>
 export type TekeningNaam = keyof typeof TEKENINGEN
 
@@ -145,21 +161,21 @@ const PER_VRAAG: Record<string, TekeningNaam[]> = {
   'ad-open-h6-02': ['pvLong'],
   'ad-open-h6-05': ['pvSysteem'],
   'ad-open-h7-01': ['cyclus'],
-  'ad-open-h7-02': ['cyclus'],
+  'ad-open-h7-02': ['thorax', 'cyclus'],
   'ad-open-h7-05': ['compressie'],
   'ad-open-h8-01': ['dissociatie'],
   'ad-open-h8-03': ['co2curve'],
   'ad-open-h9-01': ['limitatie'],
   'ad-open-h10-01': ['west'],
   'ad-open-h10-02': ['pvr'],
-  'ad-open-h10-06': ['west'],
+  'ad-open-h10-06': ['westHandstand'],
   'ad-open-h11-01': ['cascade'],
   'ad-open-h11-02': ['ventPco2'],
   'ad-open-h11-03': ['o2co2'],
   'ad-open-h12-03': ['respons'],
   'ad-open-h13-01': ['spirogram'],
   'ad-open-h13-03': ['flowvolume'],
-  'ad-open-h14-01': ['cascade'],
+  'ad-open-h14-01': ['cascadeOorzaken'],
   'ad-open-h15-01': ['beademing'],
   'OV-OPEN-019': ['cascade'],
   'OV-OPEN-020': ['west'],

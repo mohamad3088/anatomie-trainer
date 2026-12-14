@@ -136,9 +136,9 @@ Zesde vak, online sinds 14/12 (commit eb3618a), met de correcties na de controle
 - `nu:h1-097` (urotheel van de ductus papillares) staat in `TE_CONTROLEREN.md`.
 
 ## MFP ademhalingsstelsel (2e bachelor, 14 december 2026)
-Zevende vak, lokaal gebouwd, nog niet gecommit of gepubliceerd.
+Zevende vak, online sinds 14/12 (commit 7f7c0ad). De correcties hieronder zijn nog niet gecommit of gepubliceerd.
 - Lezen (H0–H15, grote lijn, oefenvragen, niet verwerkt; 240 secties) met figuren, video's (87 fragmenten, Ninja Nerd / Kenhub / Professor Dave) en "oefen deze sectie".
-- 1629 kaarten: 1217 meerkeuze/juist-fout/beeld, 162 misvattingen, 14 volgorde/koppel/tabel, 10 figuren met afgedekte labels, 78 eigen open vragen, 64 oude meerkeuze en 56 oude open vragen, 29 generatoren.
+- 1623 kaarten: 1217 meerkeuze/juist-fout/beeld, 162 misvattingen, 14 volgorde/koppel/tabel, 10 figuren met afgedekte labels, 78 eigen open vragen, 64 oude meerkeuze en 50 oude open vragen (6 van de 56 zijn geen kaart), 29 generatoren.
 - Oude-vragenbank met "klassieker N×", versies, "waarom fout" en "antwoord onzeker" (38 van de 64); 61 voorbeeldvragen van Neyrinck in de tekentraining.
 - Tekentraining met eigen modeltekeningen bij de klassiekers, grafieken met schuifjes, proefexamen in de echte vorm, rapport.
 - Inhoud opnieuw opbouwen: `node scripts/adem/extract.mjs`.
@@ -148,3 +148,9 @@ Zevende vak, lokaal gebouwd, nog niet gecommit of gepubliceerd.
 - Modeltekeningen vergelijken met je cursus (schematisch) en afdekvlakken steekproefsgewijs nakijken.
 - De onzekere antwoorden in `TE_CONTROLEREN.md`.
 - Video's: starttijden niet afgespeeld of nagekeken.
+
+### Correcties na de controle (14 december 2026, `voorstellen/controle_adem.md`)
+- Oude vragen: OV-MC-022 (juist: perfusiegelimiteerd bij zeer lage flow), OV-MC-023 en -043 "toon antwoord"; open vragen zonder afvinkbaar punt of foto zijn geen kaart meer. `OUDE_VRAGEN.md` mee verbeterd.
+- Generatoren (compressie bij inademing, hypoxemie, negatieve drukken, onmogelijke combinaties, expirogram, obstructiegrens 80 %), ademcyclustekening (P_IP), handstand, ontbrekende onderdelen in modeltekeningen, schuifjes, proefexamen (blijft staan bij navigeren), rapport, afdekvlakken, video bij de pleura.
+- Herschreven `vragen/H0–H15.json` opgenomen; 80 misvattingen met een veel langere juiste uitspraak ingekort.
+- Niet hersteld: `ad-h3-003/004` (basaal segment van de bovenkwab) volgt de samenvatting en blijft in `TE_CONTROLEREN.md`; juist/fout en meerkeuze zijn door de herschrijving aangepakt, niet hier.

@@ -55,9 +55,9 @@ export const westDrijf = (pa: number, ppa: number, ppv: number) => {
 }
 
 export type Patroon = 'normaal' | 'obstructief' | 'restrictief'
-/** Spirometriepatroon: index < 70 % = obstructie; anders lage FVC (< 80 % van voorspeld) = restrictie */
+/** Spirometriepatroon: index < 80 % = obstructie (grens van de samenvatting, H13); anders lage FVC (< 80 % van voorspeld) = restrictie */
 export function patroon(fev1: number, fvc: number, voorspeld: number): Patroon {
-  if (tiffeneau(fev1, fvc) < 0.7) return 'obstructief'
+  if (tiffeneau(fev1, fvc) < 0.8) return 'obstructief'
   return fvc / voorspeld < 0.8 ? 'restrictief' : 'normaal'
 }
 

@@ -20,6 +20,21 @@ type Verslag = { u: Uitslag[]; cfg: AdemExamenConfig; ts: number; examenId: numb
 
 // zo blijft het rapport staan als je via "Lees dit na" even naar de tekst gaat
 let laatsteVerslag: Verslag | null = null
+// een lopend examen overleeft een tik op de navigatie: de klok loopt door tot de eindtijd
+type Lopend = { items: Item[]; antw: InvoerState[]; vlag: boolean[]; i: number; start: number; einde: number; cfg: AdemExamenConfig }
+let lopend: Lopend | null = null
+const ingediend = new Set<number>()
+/** logregel per nagekeken open vraag (voor het rapport per hoofdstuk) */
+const openLogs = new Map<string, Promise<number>>()
+
+function logOpen(ts: number, k: number, u: Uitslag) {
+  const deel = aandeel(u)
+  const rating = deel >= 0.5 ? (deel >= 0.999 ? 3 : 2) : 1
+  const sleutel = `${ts}:${k}`
+  const bestaat = openLogs.get(sleutel)
+  if (bestaat) void bestaat.then((id) => db.logs.update(id, { rating, punten: deel }))
+  else openLogs.set(sleutel, db.logs.add(logVan(SPEC_BY_ID.get(u.vraag.kaartId)!, rating, deel, 0, 'oefenen', new Date())))
+}
 
 const rond = (x: number) => Math.round(x * 100) / 100
 /** afgevinkt deel van de puntenlijst, met de gewichten */
@@ -40,20 +55,23 @@ function alsRecord(r: Verslag): ExamRec {
 export default function AdemExamen() {
   const { ctx } = useApp()
   const [inst, setInst, instKlaar] = useAdemInstellingen()
-  const [cfg, setCfg] = useState<AdemExamenConfig>({ vak: 'adem', duurMin: 120, delen: 'alles' })
+  const [cfg, setCfg] = useState<AdemExamenConfig>(() => lopend?.cfg ?? { vak: 'adem', duurMin: 120, delen: 'alles' })
   const [verslag, setVerslag] = useState<Verslag | null>(laatsteVerslag)
-  const [items, setItems] = useState<Item[] | null>(null)
-  const [antw, setAntw] = useState<InvoerState[]>([])
-  const [vlag, setVlag] = useState<boolean[]>([])
-  const [i, setI] = useState(0)
-  const [rest, setRest] = useState(0)
+  const [items, setItems] = useState<Item[] | null>(() => lopend?.items ?? null)
+  const [antw, setAntw] = useState<InvoerState[]>(() => lopend?.antw ?? [])
+  const [vlag, setVlag] = useState<boolean[]>(() => lopend?.vlag ?? [])
+  const [i, setI] = useState(() => lopend?.i ?? 0)
+  const [rest, setRest] = useState(() => (lopend ? Math.ceil((lopend.einde - Date.now()) / 1000) : 0))
   const [alleenFout, setAlleenFout] = useState(false)
-  const start = useRef(0)
-  const einde = useRef(0)
+  const start = useRef(lopend?.start ?? 0)
+  const einde = useRef(lopend?.einde ?? 0)
 
   useEffect(() => {
-    if (instKlaar) setCfg((c) => ({ ...c, duurMin: inst.examenMinuten }))
+    if (instKlaar && !lopend) setCfg((c) => ({ ...c, duurMin: inst.examenMinuten }))
   }, [instKlaar])
+  useEffect(() => {
+    if (items && !ingediend.has(start.current)) lopend = { items, antw, vlag, i, start: start.current, einde: einde.current, cfg }
+  }, [items, antw, vlag, i, cfg])
 
   const toon = (r: Verslag | null) => {
     laatsteVerslag = r
@@ -61,12 +79,15 @@ export default function AdemExamen() {
   }
 
   const indienen = async (lijst: Item[], a: InvoerState[]) => {
+    if (ingediend.has(start.current)) return
+    ingediend.add(start.current)
+    lopend = null
     const u: Uitslag[] = lijst.map((q, k) => {
       if (q.deel !== 'mc') return { ...q, st: a[k], juist: false, blanco: false }
       const b = beoordeel(q.vraag, naarInvoer(q.vraag, a[k]))
       return { ...q, st: a[k], juist: b.oordeel === 'juist', blanco: !!b.blanco }
     })
-    const r: Verslag = { u, cfg, ts: Date.now(), examenId: null, duurSec: Math.round((Date.now() - start.current) / 1000) }
+    const r: Verslag = { u, cfg, ts: Date.now(), examenId: null, duurSec: Math.min(cfg.duurMin * 60, Math.round((Date.now() - start.current) / 1000)) }
     toon(r)
     setItems(null)
     window.scrollTo(0, 0)
@@ -84,6 +105,7 @@ export default function AdemExamen() {
     const u = verslag.u.map((x, j) => (j === k ? { ...x, st: { ...x.st, check: x.st.check.map((c, m) => (m === n ? !c : c)) } } : x))
     const r = { ...verslag, u }
     toon(r)
+    logOpen(r.ts, k, u[k])
     if (r.examenId != null) {
       const { score: s, procent, perHoofdstuk } = alsRecord(r)
       void db.examens.update(r.examenId, { score: s, procent, perHoofdstuk })

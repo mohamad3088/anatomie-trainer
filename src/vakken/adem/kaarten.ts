@@ -69,7 +69,7 @@ for (const v of FIGUREN) voeg(figKaartId(v.naam), { k: 'fig', v }, 'figuur', v.h
 for (const v of OPEN) voeg(kaartIdVan(v.id), { k: 'open', v }, 'open', v.hoofdstuk, v.sectie)
 // oude examenvragen: klassiekers eerst, zo komen ze ook eerst als nieuwe kaart aan bod
 for (const v of [...OUDE_MC].sort((a, b) => b.keer - a.keer)) voeg(oudKaartId(v.id), { k: 'oudmc', v }, 'oud', v.hoofdstuk, v.sectie, v.keer)
-for (const v of [...OUDE_OPEN].sort((a, b) => b.keer - a.keer)) voeg(oudKaartId(v.id), { k: 'oudopen', v }, 'open', v.hoofdstuk, v.sectie, v.keer)
+for (const v of [...OUDE_OPEN].filter((q) => !q.geenKaart).sort((a, b) => b.keer - a.keer)) voeg(oudKaartId(v.id), { k: 'oudopen', v }, 'open', v.hoofdstuk, v.sectie, v.keer)
 for (const v of GENERATOREN) voeg(v.id, { k: 'gen', v }, 'reken', v.hoofdstuk, v.sectie)
 
 export const ADEM_SPECS: readonly AdemSpec[] = specs
@@ -185,7 +185,8 @@ export function maakAdemVraag(spec: KaartSpec, opt: MaakOpties = {}): Vraag | nu
         prompt: v.vraag,
         sub: 'Zeg of schrijf de namen, toon dan de figuur en vink af wat je had.',
         ademBeeld: { bestand: v.bestand, maskers: v.maskers },
-        checklist: v.labels.map((tekst, i) => ({ label: String(i + 1), tekst })),
+        // geen nummers: de figuren zelf hebben er geen
+        checklist: v.labels.map((tekst) => ({ label: '', tekst })),
         antwoordTekst: v.labels.join(' · '),
       }
     }
@@ -206,20 +207,22 @@ export function maakAdemVraag(spec: KaartSpec, opt: MaakOpties = {}): Vraag | nu
     case 'oudopen': {
       const v = b.v
       const eigen = openBijOud(v.id)
-      const versie = volledigsteVersie(v)
+      const versie = v.kaart?.versie === undefined ? volledigsteVersie(v) : v.versies[v.kaart.versie]
+      const buiten = v.kaart?.buiten.length ? ` Niet afvinken: ${v.kaart.buiten.join(' ').replace(/\*/g, '')}` : ''
+      const punten = v.kaart?.punten ?? v.punten
       return {
         ...basis,
         typeLabel: `Oud examen · ${klassiekerLabel(v.keer)}${v.onzeker ? ' · antwoord onzeker' : ''}`,
         vorm: 'bespreek',
         prompt: versie.vraag,
-        sub: `${REEKS_LABEL[v.reeks]} · ${versie.bron}. Werk eerst op papier uit (teken waar dat kan), toon dan het model en vink af.`,
-        checklist: v.punten.map((tekst, i) => ({ label: String(i + 1), tekst: tekst.replace(/\*/g, '') })),
+        sub: `${REEKS_LABEL[v.reeks]} · ${versie.bron}. Werk eerst op papier uit (teken waar dat kan), toon dan het model en vink af.${buiten}`,
+        checklist: punten.map((tekst, i) => ({ label: String(i + 1), tekst: tekst.replace(/\*/g, '') })),
         ademModel: {
           tekeningen: tekeningenVoor(v.id, ...eigen.map((o) => o.id)),
           beschrijving: eigen.find((o) => o.modeltekening)?.modeltekening ?? undefined,
           figuren: [...new Set(eigen.flatMap((o) => o.figuur))],
         },
-        antwoordTekst: v.punten.join(' · '),
+        antwoordTekst: punten.join(' · '),
         bron: `Oude examenvragen ${v.id}: ${v.bronnen}`,
         teControleren: v.onzeker ? 'Antwoord onzeker: een deel van dit antwoord staat niet vast.' : undefined,
       }
@@ -230,7 +233,8 @@ export function maakAdemVraag(spec: KaartSpec, opt: MaakOpties = {}): Vraag | nu
         ...basis,
         typeLabel: `Oud examen · ${klassiekerLabel(v.keer)}${v.onzeker ? ' · antwoord onzeker' : ''}`,
         bron: `Oude examenvragen ${v.id}: ${v.bronnen}`,
-        teControleren: v.onzeker ? `Antwoord onzeker. ${v.juistTekst.replace(/\*/g, '')}` : undefined,
+        // geen juistTekst: die noemt optieletters die na het schudden niets betekenen
+        teControleren: v.onzeker ? 'Antwoord onzeker: de reconstructies of bronnen zijn het niet eens. Lees de uitleg en de samenvatting.' : undefined,
       }
       if (v.kaart) {
         const bewaard = v.versies[v.kaart.versie]
@@ -248,7 +252,7 @@ export function maakAdemVraag(spec: KaartSpec, opt: MaakOpties = {}): Vraag | nu
         ...extra,
         vorm: 'kaart',
         prompt: versie.opties.length ? `${stam}\n\n${versie.opties.map((o, i) => `${String.fromCharCode(65 + i)}) ${o}`).join('\n')}` : stam,
-        sub: `${REEKS_LABEL[v.reeks]} · ${versie.bron} · niet alle opties of het antwoord zijn bewaard`,
+        sub: `${REEKS_LABEL[v.reeks]} · ${versie.bron} · geen meerkeuzekaart, want de opties of het antwoord staan niet vast`,
         antwoordTekst: v.juistTekst.replace(/\*/g, ''),
         uitleg: v.waarom,
       }

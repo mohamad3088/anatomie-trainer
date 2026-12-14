@@ -278,7 +278,7 @@ export default function VraagRunner({ vraag, ctx, onKlaar, fsrsKnoppen = true, e
         <div className="space-y-1 rounded-xl border border-teal-300 p-3 text-sm dark:border-teal-700">
           <p className="font-medium">Vink aan wat je had (eerlijk zijn!):</p>
           {v.checklist!.map((c, i) => (
-            <label key={c.label} className="flex items-start gap-2"><input type="checkbox" className="mt-1" checked={st.check[i]} onChange={() => set({ check: st.check.map((x, k) => (k === i ? !x : x)) })} /><span><span className="font-medium">{c.label}:</span> {c.tekst}</span></label>
+            <label key={c.label || i} className="flex items-start gap-2"><input type="checkbox" className="mt-1" checked={st.check[i]} onChange={() => set({ check: st.check.map((x, k) => (k === i ? !x : x)) })} /><span>{c.label && <span className="font-medium">{c.label}: </span>}{c.tekst}</span></label>
           ))}
           <p className="text-slate-500">{bNu?.toelichting}</p>
         </div>

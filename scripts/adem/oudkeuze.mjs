@@ -2,6 +2,8 @@
 // en welke uitleg uit "Foute opties" bij welke optie hoort. Getal = nummer van die regel; tekst = eigen korte
 // uitleg uit het "Waarom" van dezelfde vraag; null = het juiste antwoord. Ontbreekt een vraag hier (of is het
 // antwoord onbekend), dan wordt het een "toon antwoord"-kaart.
+// Bewust zonder keuze: OV-MC-023 (in geen versie staat een letterlijk juiste optie die uitleg geeft) en
+// OV-MC-043 (betwist): geen enkel antwoord mag daar als juist of fout tellen.
 export const KEUZE = {
   'OV-MC-001': [0, [null, 0, 1, 'Geen drukverschil over de long meer: +10 is geen waarde die bij een pneumothorax past.']],
   'OV-MC-002': [0, [0, 0, 1, null]],
@@ -23,8 +25,7 @@ export const KEUZE = {
   'OV-MC-018': [1, [null, 0, 1, 2]],
   'OV-MC-019': [0, [0, null]],
   'OV-MC-020': [1, [null, 1, 0, 3]],
-  'OV-MC-022': [0, [0, null, 1]],
-  'OV-MC-023': [1, [0, null, 2]],
+  'OV-MC-022': [0, [0, 1, null]],
   'OV-MC-024': [0, [null, 0, 1, 1]],
   'OV-MC-025': [1, [1, null, 0, 1]],
   'OV-MC-026': [0, [0, null, 1, 'De verklaring is een hogere alveolaire ventilatie.']],
@@ -43,7 +44,6 @@ export const KEUZE = {
   'OV-MC-039': [0, [1, 'De grafiek is niet bewaard; een astma-aanval is een obstructief beeld.', 'De grafiek is niet bewaard; het antwoord is onzeker.', null]],
   'OV-MC-040': [0, ['Secreties zitten in de luchtwegen; de obstructie zelf was mogelijk geen echte optie.', 0, 1, null]],
   'OV-MC-041': [0, [0, null, 1, 2]],
-  'OV-MC-043': [0, [0, 1, null, 3]],
   'OV-MC-044': [0, [null, 0, 0, 1]],
   'OV-MC-046': [0, [0, null, 1, 2]],
   'OV-MC-047': [0, [0, 1, null, 2, 2]],
@@ -59,4 +59,21 @@ export const KEUZE = {
   'OV-MC-059': [0, [0, 0, 0, null, 0]],
   'OV-MC-060': [0, [1, 0, null, 2]],
   'OV-MC-061': [0, ['', '', null, '', '']],
+}
+
+// Oude open vragen die niet zoals ze zijn een kaart kunnen worden. `false` = geen kaart (geen afvinkbaar punt
+// in de leerstof, of de foto ontbreekt). `versie` = tekstfragment van de bron van de versie die op zichzelf te
+// beantwoorden is; `buiten` = fragmenten van punten die niet in de leerstof zitten (getoond, niet afvinkbaar).
+export const OPEN_KEUZE = {
+  'OV-OPEN-018': { buiten: ['farynxconstrictoren staan niet'] },
+  'OV-OPEN-033': false,
+  'OV-OPEN-035': false,
+  'OV-OPEN-039': false,
+  'OV-OPEN-043': false,
+  'OV-OPEN-044': { buiten: ["Wet van 't Hoff: niet"] },
+  'OV-OPEN-045': { buiten: ['niet (volledig) in de huidige leerstof'] },
+  'OV-OPEN-046': false,
+  'OV-OPEN-051': { versie: '2018-2019, vraag B-G', buiten: ['De andere grafieken'] },
+  'OV-OPEN-052': { versie: '2018-2019, vraag B-F', buiten: ['Hering-Breuer-reflex en zuur-base-nomogram'] },
+  'OV-OPEN-056': false,
 }

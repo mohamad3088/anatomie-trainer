@@ -38,7 +38,8 @@ function Cascade() {
   const [aa, setAa] = useState(8)
   const droog = f.pDroog(fio2 / 100, pb)
   const trachea = f.pTrachea(fio2 / 100, pb)
-  const alveool = Math.max(0, f.pAO2(paco2, fio2 / 100, pb))
+  const berekend = f.pAO2(paco2, fio2 / 100, pb)
+  const alveool = Math.max(0, berekend)
   const arterie = Math.max(0, alveool - aa)
   const trappen = [droog, trachea, alveool, arterie]
   const top = Math.max(170, Math.ceil(droog / 100) * 100)
@@ -50,7 +51,7 @@ function Cascade() {
       <Schuif naam="FIO₂" waarde={fio2} eenheid="%" min={21} max={100} zet={setFio2} />
       <Schuif naam="PaCO₂ (ventilatie)" waarde={paco2} eenheid="mmHg" min={20} max={80} zet={setPaco2} />
       <Schuif naam="A-a-gradiënt" waarde={aa} eenheid="mmHg" min={0} max={50} zet={setAa} />
-      <p className="text-sm">P_AO₂ = {fmt(fio2 / 100)} × ({pb} − 47) − {paco2}/0,8 = <b>{Math.round(alveool)} mmHg</b> · PaO₂ <b>{Math.round(arterie)} mmHg</b>{arterie < 60 ? ' · hypoxemie' : ''}</p>
+      <p className="text-sm">P_AO₂ = {fmt(fio2 / 100)} × ({pb} − 47) − {paco2}/0,8 = <b>{fmt(Math.round(berekend))} mmHg</b>{berekend - aa > 0 ? <> · PaO₂ <b>{Math.round(arterie)} mmHg</b>{arterie < 60 ? ' · hypoxemie' : ''}</> : ' · deze combinatie kan niet voorkomen: bij zo’n lage barometerdruk moet de PaCO₂ lager zijn'}</p>
     </section>
   )
 }
@@ -60,11 +61,16 @@ function Zones() {
   const [ppa, setPpa] = useState(10)
   const [ppv, setPpv] = useState(4)
   const zone = f.westZone(pa, ppa, ppv)
+  /** de veneuze druk kan nooit hoger zijn dan de arteriële */
+  const zetArterieel = (n: number) => {
+    setPpa(n)
+    setPpv((v) => Math.min(v, n))
+  }
   return (
     <section className="card space-y-2">
       <h2 className="font-semibold">Zones van West</h2>
       <Schuif naam="Alveolaire druk P_A" waarde={pa} eenheid="cmH₂O" min={-5} max={25} zet={setPa} />
-      <Schuif naam="Arteriële druk P_a" waarde={ppa} eenheid="cmH₂O" min={0} max={30} zet={setPpa} />
+      <Schuif naam="Arteriële druk P_a" waarde={ppa} eenheid="cmH₂O" min={0} max={30} zet={zetArterieel} />
       <Schuif naam="Veneuze druk P_v" waarde={ppv} eenheid="cmH₂O" min={-5} max={ppa} zet={setPpv} />
       <p className="text-lg font-semibold">Zone {zone}</p>
       <p className="text-sm">{zone === 1 ? 'P_A > P_a: het capillair is dichtgedrukt, geen flow.' : zone === 2 ? `P_a > P_A > P_v: flow bepaald door P_a − P_A = ${f.westDrijf(pa, ppa, ppv)} cmH₂O.` : `P_a > P_v > P_A: flow bepaald door P_a − P_v = ${f.westDrijf(pa, ppa, ppv)} cmH₂O.`}</p>

@@ -49,7 +49,7 @@ export function bouwAdemExamen(cfg: AdemExamenConfig, rng: Rng): ExamenItem[] {
     uit.push(...trek(mcPool(), AANTAL.mc, rng).map((k) => ({ deel: 'mc' as const, kaartId: k.kaartId, hoofdstuk: k.hoofdstuk, punten: 1 })))
     // open: zijn oude examenvragen (vaker gevraagd = meer kans), aangevuld met de eigen open vragen; elk uit een ander hoofdstuk
     const open = [
-      ...OUDE_OPEN.filter((q) => q.reeks === 'leuven' && q.hoofdstuk >= 5).map((q) => ({ kaartId: oudKaartId(q.id), hoofdstuk: q.hoofdstuk, w: 3 * q.keer })),
+      ...OUDE_OPEN.filter((q) => !q.geenKaart && q.reeks === 'leuven' && q.hoofdstuk >= 5).map((q) => ({ kaartId: oudKaartId(q.id), hoofdstuk: q.hoofdstuk, w: 3 * q.keer })),
       ...OPEN.filter((q) => q.hoofdstuk >= 5).map((q) => ({ kaartId: kaartIdVan(q.id), hoofdstuk: q.hoofdstuk, w: q.bronOud.length ? 1 : 0.4 })),
     ]
     uit.push(...trek(open, AANTAL.fysio, rng, (k) => k.hoofdstuk).map((k, i) => ({ deel: 'fysio' as const, kaartId: k.kaartId, hoofdstuk: k.hoofdstuk, punten: FYSIO_PUNTEN[i] })))
@@ -58,7 +58,7 @@ export function bouwAdemExamen(cfg: AdemExamenConfig, rng: Rng): ExamenItem[] {
     // een vraag per les van Weynand (H1–H4)
     for (const h of shuffle([1, 2, 3, 4], rng)) {
       const pool = [
-        ...OUDE_OPEN.filter((q) => q.reeks === 'leuven' && q.hoofdstuk === h).map((q) => ({ kaartId: oudKaartId(q.id), hoofdstuk: h, w: 3 * q.keer })),
+        ...OUDE_OPEN.filter((q) => !q.geenKaart && q.reeks === 'leuven' && q.hoofdstuk === h).map((q) => ({ kaartId: oudKaartId(q.id), hoofdstuk: h, w: 3 * q.keer })),
         ...OPEN.filter((q) => q.hoofdstuk === h).map((q) => ({ kaartId: kaartIdVan(q.id), hoofdstuk: h, w: 1 })),
       ]
       uit.push(...trek(pool, 1, rng).map((k) => ({ deel: 'morfo' as const, kaartId: k.kaartId, hoofdstuk: h, punten: 10 })))

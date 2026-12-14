@@ -37,7 +37,7 @@ export default function Grafiek({ g, hoogte = 250 }: { g: G; hoogte?: number }) 
           <polyline key={r.naam} fill="none" stroke={KLEUR[i % KLEUR.length]} strokeWidth="2" strokeDasharray={r.streep ? '5 4' : undefined} points={r.punten.map(([x, y]) => `${X(x).toFixed(1)},${Y(y).toFixed(1)}`).join(' ')} />
         ))}
         {g.merken?.map((m) => (
-          <text key={m.tekst} x={X(m.x)} y={Y(m.y)} textAnchor={m.anker ?? 'middle'} fontWeight="600">{m.tekst}</text>
+          <text key={`${m.x}-${m.tekst}`} x={X(m.x)} y={Y(m.y)} textAnchor={m.anker ?? 'middle'} fontWeight="600">{m.tekst}</text>
         ))}
       </svg>
       {g.reeksen.length > 1 && (

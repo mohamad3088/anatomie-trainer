@@ -1,4 +1,6 @@
-// Eigen schema's die geen grafiek zijn: zones van West en dynamische compressie.
+// Eigen schema's die geen grafiek zijn: zones van West, dynamische compressie, long in thorax en de cascade met oorzaken.
+import { fmt } from '../../celbiologie/basis'
+import { COMPRESSIE, CYCLUS } from '../generatoren'
 
 const ZONES = [
   { naam: 'Zone 1', regel: 'P_A > P_a > P_v', flow: 'dicht: geen flow', links: 3, rechts: 3 },
@@ -7,10 +9,10 @@ const ZONES = [
   { naam: 'Zone 4', regel: 'P_IP minder negatief', flow: 'extra-alveolair nauwer: minder flow', links: 14, rechts: 12 },
 ]
 
-export function West() {
+export function West({ handstand }: { handstand?: boolean }) {
   return (
     <figure className="mx-auto w-full max-w-md">
-      <figcaption className="text-center text-sm font-medium">Zones van West (rechtopstaand, van apex naar basis)</figcaption>
+      <figcaption className="text-center text-sm font-medium">{handstand ? 'Zones van West in handstand (boven = longbasis, onder = longapex)' : 'Zones van West (rechtopstaand, van apex naar basis)'}</figcaption>
       <svg viewBox="0 0 360 372" className="h-auto w-full" role="img" aria-label="Zones van West met per zone het capillair en de rangorde van de drukken" fill="currentColor" fontSize="11">
         {ZONES.map((z, i) => {
           const y = 8 + i * 88
@@ -34,10 +36,13 @@ export function West() {
   )
 }
 
-const PANELEN = [
-  { titel: 'Krachtige inademing', pip: '−20', pa: '−15', punten: ['−12', '−8', '−4'], tm: ['+8', '+12', '+16'], breedte: [20, 20, 20], mond: '0' },
-  { titel: 'Krachtige uitademing', pip: '+10', pa: '+15', punten: ['+12', '+8', '+4'], tm: ['+2', '−2', '−6'], breedte: [18, 9, 4], mond: '0' },
-  { titel: 'Uitademen met getuite lippen', pip: '+10', pa: '+15', punten: ['+14', '+13', '+12'], tm: ['+4', '+3', '+2'], breedte: [18, 17, 16], mond: '+10' },
+// drukken in de luchtweg en transmurale drukken komen uit dezelfde tabel als de generator
+const teken = (x: number) => (x > 0 ? '+' : '') + fmt(x)
+const paneel = (titel: string, c: (typeof COMPRESSIE)[keyof typeof COMPRESSIE], pa: string, breedte: number[], mond: string) => ({ titel, pip: teken(c.pip), pa, punten: c.lucht.map(teken), tm: c.lucht.map((x) => teken(x - c.pip)), breedte, mond })
+export const PANELEN = [
+  paneel('Krachtige inademing', COMPRESSIE.inspiratie, '−15', [20, 20, 20], '0'),
+  paneel('Krachtige uitademing', COMPRESSIE.expiratie, '+15', [18, 9, 4], '0'),
+  paneel('Uitademen met getuite lippen', COMPRESSIE.lippen, '+15', [18, 17, 16], '+10'),
 ]
 
 export function Compressie() {
@@ -63,6 +68,69 @@ export function Compressie() {
         </svg>
       ))}
       <p className="text-xs text-slate-500">Transmuraal (TM) = druk in de luchtweg − P_IP. Waar TM 0 wordt (gelijkedrukpunt) begint stroomafwaarts de compressie.</p>
+    </figure>
+  )
+}
+
+/** Long en thoraxwand halfweg de uitademing (moment D van de ademcyclus). */
+export function Thorax() {
+  const d = CYCLUS[3]
+  return (
+    <figure className="mx-auto w-full max-w-md">
+      <figcaption className="text-center text-sm font-medium">Long in thorax, halfweg de uitademing (cmH₂O)</figcaption>
+      <svg viewBox="0 0 360 270" className="h-auto w-full" role="img" aria-label={`Alveool in de thorax: alveolaire druk ${teken(d.pa)}, intrapleurale druk ${fmt(d.pip)}, lucht stroomt naar buiten`} fill="currentColor" fontSize="12">
+        <rect x="60" y="62" width="240" height="160" rx="14" fill="none" stroke="currentColor" strokeWidth="5" />
+        <text x="180" y="240" textAnchor="middle">thoraxwand</text>
+        <circle cx="180" cy="152" r="52" fill="var(--color-teal-500)" opacity="0.3" stroke="var(--color-teal-700)" />
+        <path d="M170 101 L170 30 M190 101 L190 30" stroke="var(--color-teal-700)" fill="none" />
+        <path d="M180 92 L180 40 M180 30 L172 46 L188 46 Z" stroke="currentColor" strokeWidth="4" fill="currentColor" />
+        <text x="198" y="34">mond: P_B = 0</text>
+        <text x="198" y="52" fontWeight="600">lucht naar buiten</text>
+        <text x="180" y="156" textAnchor="middle" fontWeight="700">P_A = {teken(d.pa)}</text>
+        <text x="70" y="156" fontWeight="700">P_IP = {fmt(d.pip)}</text>
+        {([[180, 210, 0, -1], [225, 182, -0.83, -0.55], [135, 182, 0.83, -0.55], [225, 122, -0.83, 0.55]] as const).map(([x, y, dx, dy]) => (
+          <g key={`${x}-${y}`} stroke="var(--color-teal-700)" strokeWidth="2">
+            <line x1={x} y1={y} x2={x + dx * 18} y2={y + dy * 18} />
+            <path d="M5 0 L-4 -5 L-4 5 Z" fill="var(--color-teal-700)" stroke="none" transform={`translate(${x + dx * 18} ${y + dy * 18}) rotate(${(Math.atan2(dy, dx) * 180) / Math.PI})`} />
+          </g>
+        ))}
+        <text x="180" y="262" textAnchor="middle" fontSize="11">pijltjes: elastische terugvering van de long</text>
+      </svg>
+      <p className="text-center text-xs text-slate-500">P_TP = P_A − P_IP = {teken(d.pa - d.pip)} (statisch, volume nog boven FRC) · P_A = {teken(d.pa)} (dynamisch, drijft de flow)</p>
+    </figure>
+  )
+}
+
+const TRAPPEN = [['lucht', 159], ['trachea', 150], ['alveool', 100], ['arterie', 92], ['capillair', 50], ['mitoch.', 30]] as const
+const OORZAKEN = [
+  { x: 40, po2: 159, tekst: 'lage P_IO₂ (hoogte, lage F_IO₂): A-a normaal' },
+  { x: 152, po2: 100, tekst: 'alveolaire hypoventilatie (CO₂ ↑): A-a normaal' },
+  { x: 180, po2: 92, tekst: 'diffusiestoornis, V̇/Q̇-mismatch, shunt: A-a ↑' },
+]
+
+export function CascadeOorzaken() {
+  const Y = (p: number) => 180 - p
+  return (
+    <figure className="mx-auto w-full max-w-md">
+      <figcaption className="text-center text-sm font-medium">Zuurstofcascade met de oorzaken van hypoxemie (PO₂ in mmHg)</figcaption>
+      <svg viewBox="0 -18 360 218" className="h-auto w-full" role="img" aria-label={`Zuurstofcascade. ${OORZAKEN.map((o, i) => `${i + 1}: ${o.tekst}`).join('. ')}`} fill="currentColor" fontSize="11">
+        <path d={TRAPPEN.map(([, p], i) => `${i ? 'L' : 'M'}${12 + i * 56} ${Y(p)} L${12 + (i + 1) * 56} ${Y(p)}`).join(' ')} fill="none" stroke="var(--color-teal-600)" strokeWidth="2.5" />
+        {TRAPPEN.map(([naam, p], i) => (
+          <g key={naam}>
+            <text x={40 + i * 56} y={Y(p) + 14} textAnchor="middle">{p}</text>
+            <text x={40 + i * 56} y="196" textAnchor="middle">{naam}</text>
+          </g>
+        ))}
+        {OORZAKEN.map((o, i) => (
+          <g key={o.tekst}>
+            <path d={`M${o.x} ${Y(o.po2) - 28} L${o.x} ${Y(o.po2) - 4} M${o.x - 4} ${Y(o.po2) - 10} L${o.x} ${Y(o.po2) - 3} L${o.x + 4} ${Y(o.po2) - 10}`} stroke="#ef4444" strokeWidth="2" fill="none" />
+            <text x={o.x + 7} y={Y(o.po2) - 18} fontWeight="700">{i + 1}</text>
+          </g>
+        ))}
+      </svg>
+      <ol className="list-decimal pl-5 text-xs">
+        {OORZAKEN.map((o) => <li key={o.tekst}>{o.tekst}</li>)}
+      </ol>
     </figure>
   )
 }

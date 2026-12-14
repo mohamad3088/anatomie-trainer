@@ -76,6 +76,10 @@ export type OudeOpen = {
   hoofdstuk: number
   sectie: string
   onzeker: boolean
+  /** geen kaart: geen afvinkbaar punt in de leerstof, of de foto van de vraag ontbreekt */
+  geenKaart?: boolean
+  /** met de hand: welke versie de kaart wordt en welke punten afvinkbaar zijn (`buiten` = niet in de leerstof) */
+  kaart?: { versie?: number; punten: string[]; buiten: string[] }
 }
 export type Voorbeeldvraag = { id: string; les: number; vraag: string; sectieTekst: string; hoofdstuk: number; sectie: string; zie: string[] }
 

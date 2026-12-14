@@ -8,6 +8,8 @@ const heel = (x: number) => String(Math.round(x)).replace('-', '−')
 const teken = (x: number) => (x > 0 ? '+' : '') + fmt(x)
 const getal = (juist: number, fouten: Fout[], eenheid: string, rng: Rng, toon: (x: number) => string = (x) => fmt(x)) =>
   getalOpties(juist, fouten, (x) => `${toon(x)}${eenheid ? ` ${eenheid}` : ''}`, rng)
+/** Een partiële druk of een percentage kan niet negatief zijn: zulke afleiders vallen weg. */
+const positief = (fouten: Fout[]) => fouten.filter((x) => x.waarde > 0)
 /** Keuze uit vaste tekstopties; de volgorde wordt geschud. */
 const keuze = (juist: string, fout: [string, string][], rng: Rng): GenOptie[] =>
   shuffle<GenOptie>([{ tekst: juist, juist: true }, ...fout.map(([tekst, waarom]) => ({ tekst, waarom }))], rng)
@@ -21,11 +23,11 @@ export function gaswet(rng: Rng): Opgave {
   const juist = droog ? f.pDroog(f.FIO2, pb) : f.pTrachea(f.FIO2, pb)
   return {
     vraag: `Wat is de PO₂ van ${droog ? 'droge buitenlucht' : 'de ingeademde lucht in de trachea (volledig bevochtigd)'} ${plaats}? Barometerdruk ${pb} mmHg, FIO₂ 0,21${droog ? '' : ', waterdampspanning 47 mmHg'}.`,
-    opties: getal(juist, [
+    opties: getal(juist, positief([
       { waarde: droog ? f.pTrachea(f.FIO2, pb) : f.pDroog(f.FIO2, pb), waarom: droog ? 'Waterdamp afgetrokken, maar droge lucht bevat geen waterdamp.' : 'Waterdampspanning vergeten: eerst 47 mmHg van de barometerdruk aftrekken.' },
       { waarde: f.FIO2 * pb - f.PH2O, waarom: '47 mmHg na het vermenigvuldigen afgetrokken; de waterdamp gaat van de totale druk af.' },
       { waarde: f.pAO2(40, f.FIO2, pb), waarom: 'Dit is de alveolaire PO₂ (ook CO₂ afgetrokken).' },
-    ], 'mmHg', rng, heel),
+    ]), 'mmHg', rng, heel),
     uitleg: [droog ? `PO₂ = FIO₂ × PB = 0,21 × ${pb} = ${heel(juist)} mmHg.` : `PO₂ = FIO₂ × (PB − PH₂O) = 0,21 × (${pb} − 47) = ${heel(juist)} mmHg.`, 'De fractie O₂ blijft 21 %, de partiële druk hangt af van de totale druk.'],
   }
 }
@@ -183,7 +185,8 @@ export function poiseuille(rng: Rng): Opgave {
 
 /** Dynamische compressie: drukken in cmH2O uit de generatorspecificatie. */
 export const COMPRESSIE = {
-  inspiratie: { naam: 'geforceerde inademing', pip: -20, lucht: [-4, -8, -12] },
+  // telkens van de alveool naar de mond
+  inspiratie: { naam: 'geforceerde inademing', pip: -20, lucht: [-12, -8, -4] },
   expiratie: { naam: 'geforceerde uitademing', pip: 10, lucht: [12, 8, 4] },
   lippen: { naam: 'uitademing met getuite lippen (pursed lips)', pip: 10, lucht: [14, 13, 12] },
 } as const
@@ -212,8 +215,14 @@ export function compressie(rng: Rng): Opgave {
 }
 
 // ---------- H8: content, DO2, VO2, dissociatiecurve ----------
+/** [PaO₂, saturatie] die samen op de dissociatiecurve liggen */
+export const PO2_SAT = [[40, 75], [50, 85], [60, 90], [70, 93], [80, 95], [100, 98]] as const
 export function contentOpgave(rng: Rng, vast?: { hb: number; sat: number; po2: number }): Opgave {
-  const { hb, sat, po2 } = vast ?? { hb: kies([8, 9, 10, 12, 15, 17], rng), sat: kies([75, 80, 85, 90, 95, 98], rng), po2: kies([40, 50, 70, 80, 100], rng) }
+  const trek = () => {
+    const [po2, sat] = kies(PO2_SAT, rng)
+    return { hb: kies([8, 9, 10, 12, 15, 17], rng), sat, po2 }
+  }
+  const { hb, sat, po2 } = vast ?? trek()
   const juist = f.content(hb, sat / 100, po2)
   return {
     vraag: `Hb ${hb} g/dL, saturatie ${sat} %, PaO₂ ${po2} mmHg. Hoeveel zuurstof bevat 100 mL arterieel bloed?`,
@@ -228,7 +237,11 @@ export function contentOpgave(rng: Rng, vast?: { hb: number; sat: number; po2: n
 }
 
 export function do2Opgave(rng: Rng, vast?: { hb: number; sat: number; po2: number; hr: number; sv: number; zonderHr?: boolean }): Opgave {
-  const v = vast ?? { hb: kies([8, 9, 10, 12, 15], rng), sat: kies([75, 80, 85, 90, 95], rng), po2: kies([50, 60, 70, 80, 95], rng), hr: kies([60, 80, 100, 130], rng), sv: kies([25, 50, 70, 80], rng), zonderHr: rng() < 0.15 }
+  const trek = () => {
+    const [po2, sat] = kies(PO2_SAT.slice(1), rng)
+    return { hb: kies([8, 9, 10, 12, 15], rng), sat, po2, hr: kies([60, 80, 100, 130], rng), sv: kies([25, 50, 70, 80], rng), zonderHr: rng() < 0.15 }
+  }
+  const v: { hb: number; sat: number; po2: number; hr: number; sv: number; zonderHr?: boolean } = vast ?? trek()
   const gegevens = `Hb ${v.hb} g/dL, SaO₂ ${v.sat} %, PaO₂ ${v.po2} mmHg, slagvolume ${v.sv} mL${v.zonderHr ? '' : `, hartfrequentie ${v.hr}/min`}`
   const ca = f.content(v.hb, v.sat / 100, v.po2)
   const co = f.hartdebiet(v.hr, v.sv)
@@ -256,7 +269,8 @@ export function do2Opgave(rng: Rng, vast?: { hb: number; sat: number; po2: numbe
 export function vo2Opgave(rng: Rng): Opgave {
   const co = kies([4, 5, 6, 10, 15], rng)
   const ca = kies([18, 19, 20], rng)
-  const cv = kies([15, 14, 12, 10, 6], rng)
+  // een hoge extractie hoort bij een hoog debiet (inspanning), niet bij rust
+  const cv = ca - kies(co <= 6 ? [4, 5, 6] : [11, 12, 13], rng)
   if (rng() < 0.5) {
     const juist = f.vo2(co, ca, cv)
     return {
@@ -268,7 +282,7 @@ export function vo2Opgave(rng: Rng): Opgave {
   const juist = f.extractie(ca, cv) * 100
   return {
     vraag: `Arteriële O₂-content ${ca} mL/100 mL, gemengd veneuze content ${cv} mL/100 mL. Wat is de zuurstofextractie?`,
-    opties: getal(juist, [{ waarde: (cv / ca) * 100, waarom: 'Dit is het deel dat niet opgenomen wordt.' }, { waarde: ca - cv, waarom: 'Dit is het arterioveneuze verschil in mL/100 mL, geen percentage.' }, { waarde: ((ca - cv) / cv) * 100, waarom: 'Door de veneuze content gedeeld in plaats van door de arteriële.' }], '%', rng, heel),
+    opties: getal(juist, [{ waarde: (cv / ca) * 100, waarom: 'Dit is het deel dat niet opgenomen wordt.' }, { waarde: ((ca - cv) / (ca + cv)) * 100, waarom: 'Door de som van beide contents gedeeld in plaats van door de arteriële.' }, { waarde: (cv / (ca + cv)) * 100, waarom: 'Teller en noemer fout: extractie = (CaO₂ − CvO₂)/CaO₂.' }, { waarde: juist / 2, waarom: 'Rekenfout met een factor 2.' }, { waarde: juist / 4, waarom: 'Rekenfout met een factor 4.' }], '%', rng, heel),
     uitleg: [`Extractie = (CaO₂ − CvO₂)/CaO₂ = (${ca} − ${cv})/${ca} = ${heel(juist)} %.`],
   }
 }
@@ -403,29 +417,30 @@ export function pvrVolume(rng: Rng): Opgave {
 export function gasvergelijking(rng: Rng, vast?: { paco2: number; fio2?: number; pb?: number }): Opgave {
   const fio2 = vast?.fio2 ?? kies([0.21, 0.21, 0.21, 0.3, 0.4], rng)
   const pb = vast?.pb ?? (fio2 === 0.21 ? kies([760, 760, 560, 380], rng) : 760)
-  let paco2 = vast?.paco2 ?? kies([20, 30, 40, 40, 50, 60, 80], rng)
-  if (f.pAO2(paco2, fio2, pb) < 25) paco2 = 30
+  // op hoogte hyperventileert men: een hoge PaCO₂ zou daar een onmogelijk lage PO₂ geven
+  const paco2 = vast?.paco2 ?? kies(pb === 380 ? [20, 25] : pb === 560 ? [30, 40] : [20, 30, 40, 40, 50, 60, 80], rng)
   const juist = f.pAO2(paco2, fio2, pb)
   const pi = f.pTrachea(fio2, pb)
   const uitleg = [`P_IO₂ = ${fmt(fio2)} × (${pb} − 47) = ${heel(pi)} mmHg.`, `P_AO₂ = P_IO₂ − P_ACO₂/0,8 = ${heel(pi)} − ${paco2}/0,8 = ${heel(juist)} mmHg.`]
   const gegevens = `FIO₂ ${fmt(fio2)}, barometerdruk ${pb} mmHg, waterdampspanning 47 mmHg, PaCO₂ ${paco2} mmHg, RQ 0,8`
   if (!vast && rng() < 0.35) {
-    const aa = kies([5, 8, 30, 45], rng)
+    // de gemeten PaO₂ moet leefbaar blijven
+    const aa = kies([5, 8, 30, 45].filter((x) => Math.round(juist) - x >= 30), rng)
     const gemeten = Math.round(juist) - aa
     return {
       vraag: `${gegevens}. De gemeten PaO₂ is ${gemeten} mmHg. Hoe groot is de A-a-gradiënt?`,
-      opties: getal(aa, [{ waarde: pi - gemeten, waarom: 'Met de ingeademde PO₂ in plaats van de alveolaire.' }, { waarde: gemeten - paco2, waarom: 'Dit is geen A-a-gradiënt.' }, { waarde: fio2 * pb - gemeten, waarom: 'Waterdamp en CO₂ vergeten.' }, { waarde: juist, waarom: 'Dit is de P_AO₂ zelf.' }], 'mmHg', rng, heel),
+      opties: getal(aa, positief([{ waarde: pi - gemeten, waarom: 'Met de ingeademde PO₂ in plaats van de alveolaire.' }, { waarde: gemeten - paco2, waarom: 'Dit is geen A-a-gradiënt.' }, { waarde: fio2 * pb - gemeten, waarom: 'Waterdamp en CO₂ vergeten.' }, { waarde: juist, waarom: 'Dit is de P_AO₂ zelf.' }]), 'mmHg', rng, heel),
       uitleg: [...uitleg, `A-a = ${heel(juist)} − ${gemeten} = ${aa} mmHg (${aa <= 10 ? 'normaal' : 'verhoogd: de long zelf is mee betrokken'}).`],
     }
   }
   return {
     vraag: `${gegevens}. Wat is de alveolaire PO₂?`,
-    opties: getal(juist, [
+    opties: getal(juist, positief([
       { waarde: pi, waarom: 'De CO₂ vergeten: dit is de PO₂ van de ingeademde lucht.' },
       { waarde: pi - paco2, waarom: 'Niet door het RQ gedeeld.' },
       { waarde: fio2 * pb - paco2 / f.RQ, waarom: 'De waterdampspanning vergeten.' },
       { waarde: pi - paco2 * f.RQ, waarom: 'Met RQ vermenigvuldigd in plaats van gedeeld.' },
-    ], 'mmHg', rng, heel),
+    ]), 'mmHg', rng, heel),
     uitleg,
   }
 }
@@ -500,13 +515,16 @@ export function chemo(rng: Rng): Opgave {
 }
 
 // ---------- H13: spirometrie ----------
+const tempo = (fev1: number, fvc: number) => -Math.log(1 - Math.min(0.99, fev1 / fvc))
+/** Seconden tot 98 % van de FVC uitgeademd is (minstens 6): bij obstructie duurt dat veel langer. */
+export const expiratieDuur = (fev1: number, fvc: number) => Math.max(6, Math.ceil(Math.log(50) / tempo(fev1, fvc)))
 /** Volume-tijdcurve van een geforceerde uitademing: FEV1 op 1 s, FVC als eindwaarde. */
-export function expirogram(naam: string, fev1: number, fvc: number, streep?: boolean): Curve {
-  const k = -Math.log(1 - Math.min(0.99, fev1 / fvc))
-  return { naam, streep, punten: Array.from({ length: 61 }, (_, i) => [i / 10, fvc * (1 - Math.exp(-k * (i / 10)))] as [number, number]) }
+export function expirogram(naam: string, fev1: number, fvc: number, streep?: boolean, duur = 6): Curve {
+  const k = tempo(fev1, fvc)
+  return { naam, streep, punten: Array.from({ length: duur * 10 + 1 }, (_, i) => [i / 10, fvc * (1 - Math.exp(-k * (i / 10)))] as [number, number]) }
 }
-export const spiroBeeld = (reeksen: Curve[], max: number): Grafiek => ({
-  soort: 'grafiek', xLabel: 'Tijd (s)', yLabel: 'Uitgeademd volume (L)', reeksen, x: [0, 6], y: [0, max], xTicks: [0, 1, 2, 3, 4, 5, 6], yTicks: Array.from({ length: max + 1 }, (_, i) => i),
+export const spiroBeeld = (reeksen: Curve[], max: number, duur = 6): Grafiek => ({
+  soort: 'grafiek', xLabel: 'Tijd (s)', yLabel: 'Uitgeademd volume (L)', reeksen, x: [0, duur], y: [0, max], xTicks: Array.from({ length: duur + 1 }, (_, i) => i).filter((i) => duur <= 8 || i === 1 || i % 2 === 0), yTicks: Array.from({ length: max + 1 }, (_, i) => i),
 })
 
 /** [FEV1, FVC, voorspelde FVC] */
@@ -520,6 +538,7 @@ export function spirometrie(rng: Rng): Opgave {
   const [fev1, fvc, voorspeld] = kies(SPIRO, rng)
   const p = f.patroon(fev1, fvc, voorspeld)
   const index = `${heel(f.tiffeneau(fev1, fvc) * 100)} %`
+  const duur = expiratieDuur(fev1, fvc)
   return {
     vraag: `Geforceerde uitademing: FEV₁ ${fmt(fev1)} L, FVC ${fmt(fvc)} L, voorspelde FVC ${fmt(voorspeld)} L. Bepaal het patroon.`,
     matrix: [
@@ -527,7 +546,7 @@ export function spirometrie(rng: Rng): Opgave {
       rij('Patroon', ['normaal', 'obstructief', 'restrictief'], p, p === 'obstructief' ? 'Verlaagde index: de uitademing is vertraagd.' : p === 'restrictief' ? 'Index behouden maar FVC duidelijk lager dan voorspeld.' : 'Index en FVC normaal.'),
       rij('Past bij', ['gezonde long', 'astma of COPD', 'longfibrose of thoraxwandstijfheid'], p === 'normaal' ? 'gezonde long' : p === 'obstructief' ? 'astma of COPD' : 'longfibrose of thoraxwandstijfheid'),
     ],
-    visual: spiroBeeld([expirogram('patiënt', fev1, fvc), expirogram('referentie', voorspeld * 0.82, voorspeld, true)], Math.ceil(voorspeld)),
+    visual: spiroBeeld([expirogram('patiënt', fev1, fvc, false, duur), expirogram('referentie', voorspeld * 0.82, voorspeld, true, duur)], Math.ceil(voorspeld), duur),
     uitleg: ['Normaal is de index ongeveer 80–85 %. Een spirometer meet het restvolume niet: restrictie bevestig je met de TLC.'],
   }
 }
@@ -543,8 +562,9 @@ const HYPOXIE_OPTIE: Record<f.HypoxieOorzaak, [string, string]> = {
 export function hypoxie(rng: Rng): Opgave {
   const soort = kies(Object.keys(HYPOXIE_OPTIE) as f.HypoxieOorzaak[], rng)
   const hoogte = soort === 'lage ingeademde PO2'
-  const paco2 = soort === 'hypoventilatie' ? kies([60, 70, 80], rng) : hoogte ? kies([28, 30], rng) : kies([32, 36, 40], rng)
-  const aa = soort === 'hypoventilatie' || hoogte ? kies([5, 8], rng) : kies([30, 40, 50], rng)
+  // de waarden zijn zo gekozen dat de PaO₂ altijd onder 60 ligt: er is echt hypoxemie
+  const paco2 = soort === 'hypoventilatie' ? kies([70, 80], rng) : hoogte ? kies([28, 30], rng) : kies([36, 40], rng)
+  const aa = soort === 'hypoventilatie' || hoogte ? kies([5, 8], rng) : kies([50, 55, 60], rng)
   const pao2 = Math.round(f.pAO2(paco2, f.FIO2, hoogte ? 450 : 760) - aa)
   const reageert = soort !== 'shunt'
   const juist = f.hypoxieOorzaak({ paco2, aa, reageertOpO2: reageert })

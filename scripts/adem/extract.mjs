@@ -1,11 +1,12 @@
 // Zet de bronnen van "MFP ademhalingsstelsel" om naar de inhoud van de site. Leest alleen; wijzigt geen woord.
 //   node scripts/adem/extract.mjs
+//   node scripts/adem/extract.mjs --zonder-vragen   (laat vragen.json staan en leest de H*.json niet)
 // Bronnen: ../2e bachelor/MFP ademhalingsstelsel/{_bron_samenvatting,vragen,OUDE_VRAGEN.md} en ../voorstellen/videos_mfp-ademhaling.json
 // Uit: src/vakken/adem/inhoud/*.json en public/figs-adem/
 import fs from 'node:fs'
 import path from 'node:path'
 import { oudeVragen } from './oud.mjs'
-import { KEUZE } from './oudkeuze.mjs'
+import { KEUZE, OPEN_KEUZE } from './oudkeuze.mjs'
 
 const root = path.resolve(import.meta.dirname, '../..')
 const vak = path.resolve(root, '../2e bachelor/MFP ademhalingsstelsel')
@@ -161,8 +162,9 @@ const figNaam = (f) => {
   if (!fs.existsSync(path.join(figUit, naam))) throw new Error(`figuur ontbreekt: ${f}`)
   return naam
 }
+const zonderVragen = process.argv.includes('--zonder-vragen')
 const vragen = []
-for (let n = 0; n <= 15; n++) {
+for (let n = 0; n <= 15 && !zonderVragen; n++) {
   const secties = gewoon[n].koppen
   let vorige = 0
   for (const q of json(`H${n}.json`)) {
@@ -178,7 +180,7 @@ for (let n = 0; n <= 15; n++) {
     vragen.push({ ...r, ...(figuur ? { figuur: figNaam(figuur) } : {}), hoofdstuk: n, sectie: s.id, kop })
   }
 }
-schrijf('vragen.json', vragen)
+if (!zonderVragen) schrijf('vragen.json', vragen)
 
 /** sectie-id bij een kopnaam, liefst in het hoofdstuk uit het id */
 function sectieVan(kop, n) {
@@ -212,6 +214,17 @@ for (const q of oud.mc) {
   if (v.juist === null || opties.filter((o) => o.juist).length !== 1 || uitleg[v.juist] !== null || uitleg.some((u) => typeof u === 'number' && q.fout[u] === undefined)) throw new Error(`${q.id}: keuze klopt niet met versie ${i} (juist ${v.juist})`)
   q.kaart = { versie: i, bron: v.bron, vraag: v.vraag, opties }
 }
+for (const [id, k] of Object.entries(OPEN_KEUZE)) {
+  const q = oud.open.find((x) => x.id === id)
+  if (!q) throw new Error(`${id}: onbekende open vraag`)
+  if (!k) { q.geenKaart = true; continue }
+  const versie = k.versie ? q.versies.findIndex((v) => v.bron.includes(k.versie)) : undefined
+  if (versie === -1) throw new Error(`${id}: versie "${k.versie}" niet gevonden`)
+  for (const f of k.buiten) if (!q.punten.some((p) => p.includes(f))) throw new Error(`${id}: punt "${f}" niet gevonden`)
+  const isBuiten = (p) => k.buiten.some((f) => p.includes(f))
+  q.kaart = { ...(versie === undefined ? {} : { versie }), punten: q.punten.filter((p) => !isBuiten(p)), buiten: q.punten.filter(isBuiten) }
+  if (!q.kaart.punten.length) throw new Error(`${id}: geen afvinkbaar punt over`)
+}
 schrijf('oud.json', oud)
 
 // ---------- video's ----------
@@ -238,5 +251,5 @@ const inBron = tel(bestanden.flatMap((f) => woorden(lees(path.join(bron, f)))))
 const tekstVan = (b) => ('items' in b ? b.items.join('\n') : 'rijen' in b ? b.rijen.map((r) => r.join(' ')).join('\n') : b.t === 'figuur' ? `${b.bijschrift}\n${b.bron}` : b.tekst)
 const inSite = tel([...hoofdstukken, grotelijn].flatMap((h) => woorden([h.titel, ...h.secties.flatMap((s) => [s.titel, s.groep ?? '', ...s.blokken.map(tekstVan)])].join('\n'))))
 const kwijt = [...inBron].filter(([w, n]) => (inSite.get(w) ?? 0) < n).map(([w, n]) => `${w} (${n - (inSite.get(w) ?? 0)})`)
-console.log(`${hoofdstukken.length} hoofdstukken, ${hoofdstukken.reduce((n, h) => n + h.secties.length, 0)} secties, ${vragen.length} vragen, ${open.length} open, ${oud.mc.length} oude MC, ${oud.open.length} oude open, ${oud.voorbeeld.length} voorbeeldvragen, ${Object.keys(videos).length} secties met video, ${Object.values(videos).flat().length} video-fragmenten`)
+console.log(`${hoofdstukken.length} hoofdstukken, ${hoofdstukken.reduce((n, h) => n + h.secties.length, 0)} secties, ${zonderVragen ? 'vragen overgeslagen,' : `${vragen.length} vragen,`} ${open.length} open, ${oud.mc.length} oude MC, ${oud.open.length} oude open, ${oud.voorbeeld.length} voorbeeldvragen, ${Object.keys(videos).length} secties met video, ${Object.values(videos).flat().length} video-fragmenten`)
 console.log(kwijt.length ? `Niet teruggevonden woorden (${kwijt.length}): ${kwijt.slice(0, 80).join(', ')}` : 'Alle woorden van de samenvatting zitten in de site.')

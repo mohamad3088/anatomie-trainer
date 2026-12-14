@@ -1262,18 +1262,18 @@
       "is diffusie gelimiteerd bij trage bloedstromingen??",
       "is enkel perfusie gelimiteerd bij zeer lage bloeddoorstroming"
      ],
-     "antwoord": "B (diffusiegelimiteerd)",
-     "juist": 1,
-     "nota": "Geen discussie; antwoord volgens H9 (CO = diffusiegelimiteerd).",
+     "antwoord": "C (enkel bij zeer lage flow perfusiegelimiteerd)",
+     "juist": 2,
+     "nota": "De reconstructie gaf B (diffusiegelimiteerd); volgens H9 (extremen) is C juist. De vraag is onvolledig gereconstrueerd.",
      "onvolledig": true
     }
    ],
-   "juistTekst": "B (diffusiegelimiteerd) *twijfel* (2023-2024 nr 8)",
+   "juistTekst": "C: enkel bij een zeer lage bloeddoorstroming is CO perfusiegelimiteerd *twijfel* (2023-2024 nr 8)",
    "onzeker": true,
-   "waarom": "CO bindt zeer sterk aan Hb, de partiële druk in het bloed stijgt nauwelijks: het bloed equilibreert nooit, ook niet bij trage stroming. CO is het typevoorbeeld van een diffusiegelimiteerd gas.",
+   "waarom": "CO is normaal het typevoorbeeld van een diffusiegelimiteerd gas: CO bindt zeer sterk aan Hb, de partiële druk in het bloed stijgt nauwelijks en er blijft een gap. Bij een zeer lage bloedflow stroomt het bloed zo traag dat er toch equilibratie komt: dan wordt de opname perfusiegelimiteerd.",
    "fout": [
-    "*altijd perfusiegelimiteerd*: CO is net diffusiegelimiteerd",
-    "*enkel perfusiegelimiteerd bij zeer lage bloeddoorstroming*: de samenvatting zegt dat CO ook bij trage stroming niet equilibreert"
+    "*altijd perfusiegelimiteerd*: CO is in normale omstandigheden net diffusiegelimiteerd",
+    "*diffusiegelimiteerd bij trage bloedstroming*: bij een zeer lage flow komt er juist wel equilibratie, dus dan is CO niet meer diffusiegelimiteerd"
    ],
    "sectieTekst": "H9 › Diffusielimitatie: CO",
    "hoofdstuk": 9,
@@ -1286,17 +1286,17 @@
      {
       "tekst": "is altijd perfusie gelimiteerd?",
       "juist": false,
-      "waarom": "*altijd perfusiegelimiteerd*: CO is net diffusiegelimiteerd"
+      "waarom": "*altijd perfusiegelimiteerd*: CO is in normale omstandigheden net diffusiegelimiteerd"
      },
      {
       "tekst": "is diffusie gelimiteerd bij trage bloedstromingen??",
-      "juist": true,
-      "waarom": "CO bindt zeer sterk aan Hb, de partiële druk in het bloed stijgt nauwelijks: het bloed equilibreert nooit, ook niet bij trage stroming. CO is het typevoorbeeld van een diffusiegelimiteerd gas."
+      "juist": false,
+      "waarom": "*diffusiegelimiteerd bij trage bloedstroming*: bij een zeer lage flow komt er juist wel equilibratie, dus dan is CO niet meer diffusiegelimiteerd"
      },
      {
       "tekst": "is enkel perfusie gelimiteerd bij zeer lage bloeddoorstroming",
-      "juist": false,
-      "waarom": "*enkel perfusiegelimiteerd bij zeer lage bloeddoorstroming*: de samenvatting zegt dat CO ook bij trage stroming niet equilibreert"
+      "juist": true,
+      "waarom": "CO is normaal het typevoorbeeld van een diffusiegelimiteerd gas: CO bindt zeer sterk aan Hb, de partiële druk in het bloed stijgt nauwelijks en er blijft een gap. Bij een zeer lage bloedflow stroomt het bloed zo traag dat er toch equilibratie komt: dan wordt de opname perfusiegelimiteerd."
      }
     ]
    }
@@ -1708,7 +1708,7 @@
      "nota": "Volgens een student liet de prof uitschijnen dat de vraag geneutraliseerd zou worden omdat 'pulmonaal' in optie B ontbrak."
     }
    ],
-   "juistTekst": "verschilt per versie, zie het antwoord onder elke versie hierboven *twijfel* (januari 2026 (22/01) nr A13; januari 2025 nr 7)",
+   "juistTekst": "het alveolaire gas gaat lijken op gemengd veneus bloed (het bloed in de a. pulmonalis), niet op arterieel bloed, en dat zonder diffusielimitatie. In de versie van januari 2026 is dat D (geen van de bovenstaande); in de versie van januari 2025 ontbreekt het woord 'pulmonaal' in optie B *twijfel* (januari 2026 (22/01) nr A13; januari 2025 nr 7)",
    "onzeker": true,
    "waarom": "Als je de adem inhoudt, stopt de ventilatie maar loopt de perfusie door: V/Q → 0 en het alveolaire gas evolueert naar de samenstelling van het gemengd veneus (pulmonaal arterieel) bloed, en dat zonder diffusielimitatie. In 2026 waren alle opties met een foute reden opgesteld, dus 'geen van bovenstaande'.",
    "fout": [
@@ -1719,29 +1719,7 @@
    ],
    "sectieTekst": "H11 › Let op (adem inhouden); H9 › Let op",
    "hoofdstuk": 11,
-   "sectie": "ad11-ventilatie-en-perfusie-moeten-elkaar-vinden",
-   "kaart": {
-    "versie": 1,
-    "bron": "januari 2025, vraag 7",
-    "vraag": "Als je je adem voor lange tijd inhoudt, wat gebeurt er met de alveolaire gassamenstelling?",
-    "opties": [
-     {
-      "tekst": "lijkt op pulmonaal arteriële bloed omdat er diffusie-limitatie is",
-      "juist": false,
-      "waarom": "*lijkt op pulmonaal arterieel bloed door diffusielimitatie*: de reden is fout: O2 en CO2 zijn niet diffusiegelimiteerd"
-     },
-     {
-      "tekst": "lijkt op arteriële bloed omdat er geen diffusie-limitatie is",
-      "juist": true,
-      "waarom": "Als je de adem inhoudt, stopt de ventilatie maar loopt de perfusie door: V/Q → 0 en het alveolaire gas evolueert naar de samenstelling van het gemengd veneus (pulmonaal arterieel) bloed, en dat zonder diffusielimitatie. In 2026 waren alle opties met een foute reden opgesteld, dus 'geen van bovenstaande'."
-     },
-     {
-      "tekst": "de alveolaire gas gaat lijken op de ingeademde gas",
-      "juist": false,
-      "waarom": "*lijkt op de ingeademde lucht*: dat is V/Q = ∞ (dode ruimte)"
-     }
-    ]
-   }
+   "sectie": "ad11-ventilatie-en-perfusie-moeten-elkaar-vinden"
   },
   {
    "id": "OV-MC-024",
@@ -2573,7 +2551,7 @@
      "nota": "Discussie verdeeld C/D. Optie C zegt 'enkel hypoxie', terwijl hypoventilatie ook hypercapnie geeft; D (PAO2 < 100) volgt uit de gasvergelijking."
     }
    ],
-   "juistTekst": "C volgens samenvatting H14 - betwist: D *twijfel* (januari 2025 nr 11)",
+   "juistTekst": "betwist. De samenvatting (H14) noemt hypoxie omwille van hypoventilatie, met hypercapnie: dat is optie C, maar het woord 'enkel' spreekt de hypercapnie tegen. Optie D (PAO2 lager dan 100 mmHg) volgt uit de gasvergelijking *twijfel* (januari 2025 nr 11)",
    "onzeker": true,
    "waarom": "Centrale onderdrukking geeft alveolaire hypoventilatie: hypoxie met hypercapnie, met een normale A-a-gradiënt.",
    "fout": [
@@ -2584,34 +2562,7 @@
    ],
    "sectieTekst": "H14 › Oorzaak 1: alveolaire hypoventilatie (Let op MC januari 2025)",
    "hoofdstuk": 14,
-   "sectie": "ad14-oorzaak-1-alveolaire-hypoventilatie",
-   "kaart": {
-    "versie": 0,
-    "bron": "januari 2025, vraag 11",
-    "vraag": "Patiënt op spoed met acute drugsintoxicatie waarbij centraal zenuwstelsel sterk onderdrukt wordt (de pt is dus in coma).",
-    "opties": [
-     {
-      "tekst": "Patiënt heeft zeker hypercapnie in arterieel bloed omwille van een diffusie defect",
-      "juist": false,
-      "waarom": "*hypercapnie door een diffusiedefect*: er is geen diffusiestoornis"
-     },
-     {
-      "tekst": "Patiënt heeft zeker hypercapnie omwille van hyperventilatie",
-      "juist": false,
-      "waarom": "*hypercapnie door hyperventilatie*: hyperventilatie verlaagt de PCO2"
-     },
-     {
-      "tekst": "Patiënt heeft enkel hypoxie omwille van hypoventilatie",
-      "juist": true,
-      "waarom": "Centrale onderdrukking geeft alveolaire hypoventilatie: hypoxie met hypercapnie, met een normale A-a-gradiënt."
-     },
-     {
-      "tekst": "PAO2 is lager dan 100mmHg",
-      "juist": false,
-      "waarom": "*P_AO2 lager dan 100 mmHg*: volgt uit de gasvergelijking en werd door studenten gekozen; de samenvatting noemt 'hypoxie door hypoventilatie' *twijfel*"
-     }
-    ]
-   }
+   "sectie": "ad14-oorzaak-1-alveolaire-hypoventilatie"
   },
   {
    "id": "OV-MC-044",
@@ -4544,7 +4495,18 @@
    "sectieTekst": "H1 › De farynx; H2 › De spieren (1. lengte en spanning); Z2 A7",
    "hoofdstuk": 1,
    "sectie": "ad1-de-farynx",
-   "onzeker": true
+   "onzeker": true,
+   "kaart": {
+    "punten": [
+     "Indeling van de farynx (naso-, oro-, hypofarynx) met grenzen.",
+     "M. cricothyroideus kantelt de cricoidea naar achter en spant de stemband.",
+     "M. vocalis brengt de aanhechtingen dichter bij elkaar en ontspant.",
+     "Aanvullen met openers en sluiters."
+    ],
+    "buiten": [
+     "De farynxconstrictoren staan niet in de dia's (Z3) *twijfel*: de reconstructie is te kort om te weten wat gevraagd werd."
+    ]
+   }
   },
   {
    "id": "OV-OPEN-019",
@@ -4943,7 +4905,8 @@
    "sectieTekst": "Niet in de Leuvense leerstof",
    "hoofdstuk": 0,
    "sectie": "",
-   "onzeker": false
+   "onzeker": false,
+   "geenKaart": true
   },
   {
    "id": "OV-OPEN-034",
@@ -4988,7 +4951,8 @@
    "sectieTekst": "Niet in de Leuvense leerstof",
    "hoofdstuk": 0,
    "sectie": "",
-   "onzeker": false
+   "onzeker": false,
+   "geenKaart": true
   },
   {
    "id": "OV-OPEN-036",
@@ -5078,7 +5042,8 @@
    "sectieTekst": "Niet in de Leuvense leerstof",
    "hoofdstuk": 0,
    "sectie": "",
-   "onzeker": false
+   "onzeker": false,
+   "geenKaart": true
   },
   {
    "id": "OV-OPEN-041",
@@ -5155,7 +5120,8 @@
    "sectieTekst": "H3 › Histologie van de geleidende luchtwegen; Z2 A19",
    "hoofdstuk": 3,
    "sectie": "ad3-bronchi",
-   "onzeker": false
+   "onzeker": false,
+   "geenKaart": true
   },
   {
    "id": "OV-OPEN-044",
@@ -5200,7 +5166,19 @@
    "sectieTekst": "H5 › De lucht en de gaswetten; H6 › Laplace; H9 › De wet van Fick; Z2 E",
    "hoofdstuk": 5,
    "sectie": "ad5-samenstelling-van-de-lucht",
-   "onzeker": false
+   "onzeker": false,
+   "kaart": {
+    "punten": [
+     "Dalton: totale druk = som van de partiële drukken; P_gas = F × P_totaal.",
+     "Henry: opgeloste hoeveelheid ∝ partiële druk (opgeloste O2 = 0,003 × PO2).",
+     "Boyle: P × V constant bij constante temperatuur.",
+     "Graham: diffusiesnelheid ∝ 1/√MW.",
+     "Fick: V̇gas = A/T × D × (P1 − P2). Laplace: P = 2T/r. Ideale gaswet: PV = nRT."
+    ],
+    "buiten": [
+     "Wet van 't Hoff: niet in de samenvatting."
+    ]
+   }
   },
   {
    "id": "OV-OPEN-045",
@@ -5231,13 +5209,29 @@
     }
    ],
    "punten": [
-    "Begrippenlijsten; per begrip een korte definitie. Waar de samenvatting ze behandelt: dode ruimte, ventilatie- en gasvergelijking, RQ, A-a-gradiënt (H11); oppervlaktespanning, surfactant, transmurale druk, statische mechanica (H6); dynamische compressie, gelijke-drukpunt, airway closure (H7, H13); FEV1, FVC, PEF (H13); Thebesiaanse venen (H11).",
+    "Dode ruimte, ventilatie- en gasvergelijking, RQ, A-a-gradiënt: elk een korte definitie (H11).",
+    "Oppervlaktespanning, surfactant, transmurale druk, statische mechanica (H6).",
+    "Dynamische compressie, gelijke-drukpunt, airway closure (H7, H13).",
+    "FEV1, FVC, PEF (H13).",
+    "Thebesiaanse venen (H11).",
     "BTPS, ATPS, STPD, pneumotachometer, Hering-Breuer-reflex, chloride-shift: niet (volledig) in de huidige leerstof (Z3)."
    ],
    "sectieTekst": "H5-H15 (zie de verwijzingen in Z2 deel E)",
    "hoofdstuk": 5,
    "sectie": "ad5-wat-is-ademhaling",
-   "onzeker": false
+   "onzeker": false,
+   "kaart": {
+    "punten": [
+     "Dode ruimte, ventilatie- en gasvergelijking, RQ, A-a-gradiënt: elk een korte definitie (H11).",
+     "Oppervlaktespanning, surfactant, transmurale druk, statische mechanica (H6).",
+     "Dynamische compressie, gelijke-drukpunt, airway closure (H7, H13).",
+     "FEV1, FVC, PEF (H13).",
+     "Thebesiaanse venen (H11)."
+    ],
+    "buiten": [
+     "BTPS, ATPS, STPD, pneumotachometer, Hering-Breuer-reflex, chloride-shift: niet (volledig) in de huidige leerstof (Z3)."
+    ]
+   }
   },
   {
    "id": "OV-OPEN-046",
@@ -5265,7 +5259,8 @@
    "sectieTekst": "Z3 (inspanning niet verwerkt)",
    "hoofdstuk": 0,
    "sectie": "",
-   "onzeker": false
+   "onzeker": false,
+   "geenKaart": true
   },
   {
    "id": "OV-OPEN-047",
@@ -5388,13 +5383,24 @@
     }
    ],
    "punten": [
-    "Alleen de CO2-spanning in het longcapillair over 0,75 s sluit aan bij H9 (snelle equilibratie, perfusiegelimiteerd).",
+    "CO2-spanning in het longcapillair over 0,75 s: snelle equilibratie (H9).",
+    "CO2 is perfusiegelimiteerd (H9).",
     "De andere grafieken (inspanning, zwaarlijvigheid, paniekaanval) vallen buiten de huidige leerstof."
    ],
    "sectieTekst": "Z3 (inspanning, paniekaanval niet verwerkt); H9 (CO2 in het capillair)",
    "hoofdstuk": 9,
    "sectie": "ad9-wat-is-diffusie",
-   "onzeker": false
+   "onzeker": false,
+   "kaart": {
+    "versie": 0,
+    "punten": [
+     "CO2-spanning in het longcapillair over 0,75 s: snelle equilibratie (H9).",
+     "CO2 is perfusiegelimiteerd (H9)."
+    ],
+    "buiten": [
+     "De andere grafieken (inspanning, zwaarlijvigheid, paniekaanval) vallen buiten de huidige leerstof."
+    ]
+   }
   },
   {
    "id": "OV-OPEN-052",
@@ -5425,13 +5431,24 @@
     }
    ],
    "punten": [
-    "Fenomenen benoemen: TLC, VC, RV (H5); platdrukken van bronchiolen (H7, dynamische compressie/airway closure).",
+    "Totale longcapaciteit (TLC) omschreven (H5).",
+    "Platdrukken van de bronchiolen: dynamische compressie / airway closure (H7).",
     "Hering-Breuer-reflex en zuur-base-nomogram: niet in de huidige leerstof."
    ],
    "sectieTekst": "H5, H7; Z3",
    "hoofdstuk": 5,
    "sectie": "ad5-wat-is-ademhaling",
-   "onzeker": false
+   "onzeker": false,
+   "kaart": {
+    "versie": 1,
+    "punten": [
+     "Totale longcapaciteit (TLC) omschreven (H5).",
+     "Platdrukken van de bronchiolen: dynamische compressie / airway closure (H7)."
+    ],
+    "buiten": [
+     "Hering-Breuer-reflex en zuur-base-nomogram: niet in de huidige leerstof."
+    ]
+   }
   },
   {
    "id": "OV-OPEN-053",
@@ -5526,7 +5543,8 @@
    "sectieTekst": "H3 › Histologie van de geleidende luchtwegen; Z2 A19",
    "hoofdstuk": 3,
    "sectie": "ad3-bronchi",
-   "onzeker": false
+   "onzeker": false,
+   "geenKaart": true
   },
   {
    "id": "OV-OPEN-057",

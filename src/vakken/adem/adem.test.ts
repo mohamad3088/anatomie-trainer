@@ -4,11 +4,12 @@ import { beoordeel, mulberry32 } from '../../lib/questions'
 import { TEKENINGEN, VRAGEN_MET_TEKENING, tekeningenVoor } from './data/modellen'
 import { AANTAL, FYSIO_PUNTEN, bouwAdemExamen, score, type AdemExamenConfig, type Antwoord } from './examen'
 import * as f from './fysica'
-import { GENERATOREN, do2Opgave, gasvergelijking } from './generatoren'
+import { COMPRESSIE, CYCLUS, GENERATOREN, SPIRO, compressie, contentOpgave, do2Opgave, expiratieDuur, expirogram, gasvergelijking, gaswet, hypoxie, vo2Opgave } from './generatoren'
 import { SECTIES } from './inhoud'
 import { ADEM_SPECS, OPEN, OUDE_MC, OUDE_OPEN, SPEC_BY_ID, VOORBEELD, VRAGEN, kaartIdVan, maakAdemVraag, oudKaartId } from './kaarten'
 import { ADEM_STANDAARD, planAdem } from './opslag'
-import type { Opgave } from './types'
+import type { Grafiek, Opgave } from './types'
+import { PANELEN } from './ui/Schema'
 
 const juisteTekst = (o: Opgave) => ('opties' in o && o.opties ? o.opties.find((x) => x.juist)!.tekst : '')
 
@@ -79,7 +80,7 @@ describe('adem: kaarten', () => {
     expect(SPEC_BY_ID.has('ad:h3-001')).toBe(true)
     expect(OUDE_MC).toHaveLength(64)
     for (const q of OUDE_MC) expect(SPEC_BY_ID.has(oudKaartId(q.id))).toBe(true)
-    for (const q of OUDE_OPEN) expect(SPEC_BY_ID.has(oudKaartId(q.id))).toBe(true)
+    for (const q of OUDE_OPEN.filter((x) => !x.geenKaart)) expect(SPEC_BY_ID.has(oudKaartId(q.id))).toBe(true)
   })
   it('bouwt van elke kaart een beantwoordbare vraag', () => {
     for (const s of ADEM_SPECS) {
@@ -140,5 +141,83 @@ describe('adem: proefexamen', () => {
     const open: Antwoord[] = [{ deel: 'fysio', punten: 20, juist: false, blanco: false, aandeel: 0.5 }]
     expect(score(open).fysio).toBe(10)
     expect(isAdemExamen({ config: cfg })).toBe(true)
+  })
+})
+
+describe('adem: generatorwaarden zijn fysiologisch mogelijk', () => {
+  const trekkingen = (maak: (rng: () => number) => Opgave, n = 1500) => Array.from({ length: n }, (_, i) => maak(mulberry32(i + 1)))
+  const getallen = (o: Opgave) => ('opties' in o && o.opties ? o.opties.map((x) => Number(x.tekst.split(' ')[0].replace('−', '-').replace(',', '.'))).filter(Number.isFinite) : [])
+
+  it('geen negatieve partiële drukken en een leefbare PaO₂', () => {
+    for (const o of [...trekkingen(gaswet), ...trekkingen(gasvergelijking)]) {
+      expect(Math.min(...getallen(o)), o.vraag).toBeGreaterThan(0)
+      const gemeten = /gemeten PaO₂ is (\S+) mmHg/.exec(o.vraag)?.[1]
+      if (gemeten) expect(Number(gemeten), o.vraag).toBeGreaterThanOrEqual(30)
+      else if (/alveolaire PO₂\?/.test(o.vraag)) expect(Number(juisteTekst(o).split(' ')[0]), o.vraag).toBeGreaterThanOrEqual(30)
+    }
+  })
+  it('vraagt alleen naar de oorzaak van hypoxemie bij PaO₂ onder 60', () => {
+    for (const o of trekkingen(hypoxie)) expect(Number(/PaO₂ (\d+) mmHg/.exec(o.vraag)![1]), o.vraag).toBeLessThan(60)
+  })
+  it('laat de druk in de luchtweg richting mond naar de atmosfeer gaan, in vraag en tekening', () => {
+    for (const [i, c] of [COMPRESSIE.inspiratie, COMPRESSIE.expiratie, COMPRESSIE.lippen].entries()) {
+      const lucht = c.lucht.map(Math.abs)
+      expect([...lucht].sort((a, b) => b - a), c.naam).toEqual(lucht)
+      expect(PANELEN[i].punten.map((x) => Number(x.replace('−', '-')))).toEqual([...c.lucht])
+    }
+    for (const o of trekkingen(compressie, 200)) {
+      if (/inademing.*Dicht bij de alveool/.test(o.vraag)) expect(juisteTekst(o)).toContain('+8')
+    }
+  })
+  it('houdt saturatie en PaO₂ samen op de curve en de extractie binnen de grenzen', () => {
+    for (const o of [...trekkingen(contentOpgave), ...trekkingen(do2Opgave)]) {
+      const sat = Number(/(?:saturatie|SaO₂) (\d+) %/.exec(o.vraag)![1])
+      const po2 = Number(/PaO₂ (\d+) mmHg/.exec(o.vraag)![1])
+      expect(Math.abs(f.hill(po2) - sat), o.vraag).toBeLessThan(8)
+    }
+    for (const o of trekkingen(vo2Opgave)) {
+      if (!/extractie/.test(o.vraag)) continue
+      expect(Number(juisteTekst(o).split(' ')[0]), o.vraag).toBeLessThanOrEqual(75)
+      expect(Math.max(...getallen(o)), o.vraag).toBeLessThanOrEqual(100)
+      expect('opties' in o && o.opties!.every((x) => x.tekst.endsWith('%'))).toBe(true)
+    }
+  })
+  it('tekent een expirogram dat op de FVC uitkomt', () => {
+    for (const [fev1, fvc] of SPIRO) {
+      const p = expirogram('x', fev1, fvc, false, expiratieDuur(fev1, fvc)).punten
+      expect(p[10][1]).toBeCloseTo(fev1, 1)
+      expect(p.at(-1)![1]).toBeGreaterThanOrEqual(0.975 * fvc)
+    }
+    expect(f.patroon(3, 4, 4)).toBe('obstructief')
+  })
+})
+
+describe('adem: modeltekeningen en oude vragen', () => {
+  it('tekent in de ademcyclus de waarden van moment A tot D', () => {
+    const waarde = (deel: number, t: number) => (TEKENINGEN.cyclus[deel] as Grafiek).reeksen[0].punten.find(([x]) => x === t)![1]
+    CYCLUS.forEach((m, t) => {
+      expect(waarde(0, t), `volume ${m.kort}`).toBeCloseTo(m.volume)
+      expect(waarde(1, t), `P_A ${m.kort}`).toBeCloseTo(m.pa)
+      expect(waarde(2, t), `P_IP ${m.kort}`).toBeCloseTo(m.pip)
+      expect(waarde(3, t), `P_TP ${m.kort}`).toBeCloseTo(m.pa - m.pip)
+    })
+  })
+  it('maakt geen kaart zonder afvinkbaar punt of met een ontbrekende foto', () => {
+    for (const q of OUDE_OPEN) {
+      expect(SPEC_BY_ID.has(oudKaartId(q.id)), q.id).toBe(!q.geenKaart)
+      if (q.geenKaart) continue
+      const v = maakAdemVraag(SPEC_BY_ID.get(oudKaartId(q.id))!)!
+      expect(v.checklist!.map((c) => c.tekst).join(' '), q.id).not.toMatch(/geen basis|niet in de (samenvatting|huidige|dia)|buiten de huidige/i)
+      expect(v.prompt, q.id).not.toMatch(/afbeelding|foto|diagram|Spirogram: wat|Pijl naar/i)
+    }
+  })
+  it('rekent bij betwiste of omstreden vragen geen antwoord juist of fout', () => {
+    const q = OUDE_MC.find((x) => x.id === 'OV-MC-022')!
+    expect(q.kaart!.opties.find((o) => o.juist)!.tekst).toContain('zeer lage bloeddoorstroming')
+    for (const id of ['OV-MC-023', 'OV-MC-043']) expect(OUDE_MC.find((x) => x.id === id)!.kaart, id).toBeUndefined()
+    for (const s of ADEM_SPECS.filter((x) => x.kaartSoort === 'oud')) {
+      const v = maakAdemVraag(s)!
+      if (v.vorm === 'mc') expect(v.teControleren ?? '', s.id).not.toMatch(/\b[A-H]\b[)/]|\b[A-H] volgens/)
+    }
   })
 })
