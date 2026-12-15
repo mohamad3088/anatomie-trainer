@@ -504,3 +504,166 @@ H1_074_2, H1_076_1, H1_078_1, H1_079_1, H1_079_3, H1_104_1, H3_012_1, H3_012_2, 
 - `bs-H13` (H9): Welke correlatie binnen een cluster impliceert een GLMM met enkel een random intercept, zoals in de cursus besproken? → Een positieve correlatie (of geen, als de variantie 0 is) (Reconstructie onzeker: studenten vermoedden ook "positief en negatief"; de cursus bespreekt enkel de positieve correlatie.)
 - `bs-H15` (H9): Een BMI-studie met tijd, behandeling (sportarts of niet) en hun interactie toont een dalende BMI, random intercept en random helling; in de tabel met vaste effecten is p = 0,41 voor de groepsterm (verschil bij de start). Welke uitspraak is FOUT? → Wie door een sportarts gevolgd werd, had bij de start een significant hogere BMI. (Reconstructie onzeker: de oorspronkelijke uitvoer is niet bewaard; studenten waren het oneens.)
 - `bs-I07b` (H11): Een Kaplan-Meier-curve met als gebeurtenis "uitval uit de studie" vergelijkt bewoners van een woonzorgcentrum (WZC) met thuiswonenden. De WZC-curve ligt lager. Wat betekent dat? → WZC-bewoners vallen sneller uit de studie. (Reconstructie onzeker: de oorspronkelijke dropout-vraag is onvolledig bewaard en studenten waren het oneens.)
+
+## Oncologie
+
+53 kaarten staan als "te controleren" gemarkeerd in de bron.
+
+- `on:v:h3-011` (H3): Een oude bron beschrijft acht gevallen van borstgezwellen die weggebrand werden met een ‘fire drill’, met de opmerking dat er geen behandeli
+- `on:v:h3-012` (H3): Wat betekent de afkorting CMR bij carcinogenen, die rond 1915 in beeld kwamen?
+- `on:v:h3-112` (H3): Welke stelling over de tumorondersteunende eigenschappen (2022) klopt?
+- `on:v:h4-048` (H4): Eén gemuteerd TP53-allel volstaat in een sporadische tumorcel om meteen en volledig de TP53-functie te verliezen.
+- `on:v:h6-011` (H6): Welke stelling over neoadjuvante en adjuvante therapie klopt?
+- `on:v:h6-042` (H6): Rangschik de reconstructieve technieken van eenvoudig naar complex.
+- `on:v:h6-110` (H6): Hoeveel pancreascentra, oesofaguscentra en erkende borstcentra zijn er in België (2025)?
+- `on:v:h6-120` (H6): Welke stelling over AI in robotchirurgie klopt?
+- `on:v:h7-096` (H7): Het risico op coronaire events stijgt lineair met 7,4 % per Gy gemiddelde hartdosis, zonder drempel. Een DIBH-techniek verlaagt de gemiddeld
+- `on:v:h7-151` (H7): Welke beeldvorming is primair functioneel/moleculair en toont metabole processen?
+- `on:v:h7-152` (H7): Waarom is MRI heel goed voor stadiëring?
+- `on:v:h7-153` (H7): Wat is een nadeel van echografie?
+- `on:v:h7-154` (H7): Wat betekent ALARA?
+- `on:v:h7-155` (H7): Wat is een nadeel van SPECT ten opzichte van PET?
+- `on:v:h7-156` (H7): Welke beeldvorming kan zowel diagnostisch als therapeutisch gebruikt worden?
+- `on:v:h7-157` (H7): Welke bron geeft de hoogste effectieve dosis?
+- `on:v:h8-029` (H8): Welke fase van de celcyclus duurt het kortst (30–60 minuten)?
+- `on:v:h8-067` (H8): Welke koppeling van ontdekkingsstrategie en voorbeeld klopt?
+- `on:v:h8-104` (H8): Een tumor draagt een ESR1-mutatie (oestrogeenonafhankelijke receptoractivatie). Welk anti-oestrogeen is ook in die situatie actief?
+- `on:v:h8-134` (H8): Welke koppeling klopt?
+- `on:v:h8-317` (H8): In een studie bij hoofd-halskanker werd immuuntherapie vergeleken met de beste keuze van de onderzoeker, en werd de tijd tot verslechtering 
+- `on:v:h8-391` (H8): Welke dosering van olanzapine wordt genoemd voor uitgestelde nausea?
+- `on:v:h8-407` (H8): Welke nevenwerking hoort bij VEGFR-TKI's volgens de samenvatting (zenuwstelsel)?
+- `on:v:h8-413` (H8): Wanneer treedt mucositis na chemotherapie op, en hoe lang duurt ze?
+- `on:v:h8-420` (H8): Wanneer treedt alopecia op en wanneer herstelt de haargroei?
+- `on:v:h9-034` (H9): Juist of fout? In het MOC wordt voor elke nieuwe oncologische diagnose een behandelplan opgesteld.
+- `on:v:h9-116` (H9): Welk instrument gebruikt UZ Leuven in het geriatrisch assessment voor depressie?
+- `on:kr:012` (H9): Waarom is een PARP-remmer een logische keuze bij een BRCA-gemuteerde tumor?
+- `on:kr:016` (H9): Welke rol speelt de patiënt volgens H9 in de therapeutische ratio van het hele vak (zo groot mogelijk verschil tussen tumorcontrole en schad
+- `on:ex:z2-003` (H3): Wat zijn de hallmarks van kanker? Verklaar twee ervan en geef bij elk een geneesmiddel dat de hallmark aanvalt.
+- `on:ex:z2-007` (H5): Bij een letsel van 1,5 cm wordt een biopsie van 4 mm genomen: hooggradige dysplasie, spinocellulair carcinoma in situ. Welke uitspraak is he
+- `on:ex:z2-013` (H5): Welke van deze uitspraken is fout?
+- `on:ex:z2-018` (H1): Welke kwaadaardige tumor komt zeldzaam voor bij vrouwen?
+- `on:ex:z2-030` (H2): Wat is juist over obesitas en kanker?
+- `on:ex:z2-063` (H8): Een nieuw geneesmiddel wordt bij de diagnose gegeven aan patiënten met een vaak al gemetastaseerde tumor; de nevenwerkingen zijn draaglijk v
+- `on:ex:jan26-leuven-02` (H5): Een letsel van 1,5 cm; biopsie van 4 mm toont hooggradige dysplasie, spinocellulair carcinoma in situ. Wat is juist?
+- `on:ex:jan26-leuven-10` (H1): Welke kwaadaardige kanker komt zeldzaam voor bij vrouwen?
+- `on:ex:jan26-leuven-11` (H8): Wat veroorzaakt arteriële hypertensie?
+- `on:ex:jan26-leuven-16` (H8): Geneesmiddel X wordt bij diagnose gegeven bij vaak al gemetastaseerde ziekte, draaglijk voor 90 %. Wat is het primaire eindpunt van fase III
+- `on:ex:jan26-leuven-24` (H4): Wat is waar over mismatch-repairdeficiëntie?
+- `on:ex:jan26-leuven-29` (H4): Wat is genomische instabiliteit?
+- `on:ex:jan26-kulak-10` (H9): Wat is yoga?
+- `on:ex:jan26-kulak-13` (H4): Wat is waar over deficiënte mismatch repair?
+- `on:ex:jan26-kulak-25` (H8): Wat is een fase I-onderzoek?
+- `on:ex:jan26-kulak-34` (H5): Wat is fout?
+- `on:ex:oud-2025-01` (H1): Wat klopt over de incidentie van kanker in Europa en Noord-Amerika?
+- `on:ex:oud-2024-04` (H1): Welke tumor heeft een hoge prevalentie én een uitstekende 5-jaarsoverleving?
+- `on:ex:oud-2018-09` (H8): Welke outcome-parameter is de gouden standaard in studies in de oncologie?
+- `on:ex:oud-2015-10` (H8): Welke uitspraak past niet bij palliatieve behandeling?
+- `on:ex:oud-2025-24` (H7): Welke cellen zijn het meest gevoelig voor radiotherapie?
+- `on:ex:oud-2018-29` (H8): Wat klopt over de Karnofsky-score?
+- `on:ex:forum-01` (H2): Een screeningstest mist weinig zieken. Welke eigenschap is goed?
+- `on:ex:forum-05` (H3): Wat zijn polymorfe microbiomen in het hallmark-kader?
+
+### Vragenmaker: H1H2
+
+# Te controleren (H1 en H2)
+
+- H1, Let op ON1-LO3 (leeftijdspercentages): vraag gesteld met afleiders die ver van 3/4 en 2/3 liggen (1/4–1/3, 1/2, 95 %); de dia-cijfers 80 %/70 % en 62–66 % komen bewust niet als optie voor.
+- H1: koortsgrens 38,3 °C (koorts e.c.i.) en 38,5 °C (B-symptomen) staan in de samenvatting; twee aparte vragen met elkaar als afleider. Controleer of de prof dit onderscheid zo vraagt.
+- H1 (genezingskans): afleider "een tumor die bij diagnose al uitgezaaid is" als ongunstige factor is afgeleid, niet letterlijk in de samenvatting.
+- H1: "Wereldwijd 2018 (> 18 miljoen)" naast 2020 (9,3 + 8,8 miljoen); beide in de samenvatting, vraag volgt 2018.
+- H2: de vraag "welke kanker staat niet in de virus-tabel" (glioblastoom) steunt op Z2 nr. 29, niet op de samenvatting zelf.
+- H2: HPV-vaccinatietypes (6, 11, 16, 18, 31, 33, 45, 52, 58) staan alleen in modelantwoord en element; geen feitenvraag (te veel detail).
+- H2: lead-time bias en ABCD-regel zijn (aanvulling), niet op de dia's.
+- H2: cervixscreening 25–60 (notitie) wordt bewust niet als optie gebruikt.
+- Lengte-balans: de juiste optie is bij 26 % (H1) en 29 % (H2) van de mc-vragen strikt de langste; de rest is gelijk of korter.
+
+### Vragenmaker: H3
+
+# Te controleren, hoofdstuk 3
+
+- on-h3-011 en on-h3-012 (geschiedenis: Edwin Smith-papyrus, CMR): Z3 zegt dat de geschiedenis van pathologie/oncologie niet gevraagd wordt; onzeker of de korte geschiedenis in H3 meetelt. Bewust slechts twee vragen, beide gemarkeerd.
+- on-h3-112 (ondersteunende eigenschappen): H3 plaatst inflammatie en microbioom onder die kop, terwijl de evolutietabel inflammatie als enabling characteristic van 2011 noemt. Indeling afleiden uit de kopstructuur.
+- Voor les 3 bestaat geen opname: er zijn geen (les)-markers, dus mondelinge toevoegingen ontbreken.
+- PD-L1 zit op de tumor: in H3 niet expliciet gezegd (alleen PD-1 op T-cellen); vragen vermijden die stelling als enig antwoord.
+- BIOKEY: 54 patiënten, respons bij 9 van de 29 (geanalyseerde) patiënten; vraag 29 vs 54 volgens de samenvatting.
+- Dia vermeldt "€ 7.336" voor checkpointinhibitoren zonder eenheid: geen vraag gemaakt.
+- on-h3-084 en on-h3-066: afleiders bevatten RECIST en resectie-uitleg die niet letterlijk in H3 staan; ze zijn fout volgens de samenvatting.
+
+### Vragenmaker: H4
+
+# Te controleren, H4
+
+- Stelling over het volledig verlies van TP53 bij één gemuteerd allel is mijn toepassing van 'eerst één allel, later het tweede'; de bron zegt dat dit typisch is. Gemarkeerd teControleren.
+- Venetoclax, 'gatekeeper-genen' staan alleen als afleider (niet in H4.md).
+- Z2 geeft telomerase in ± 85-90 % van de tumoren; H4.md noemt dat getal niet, dus niet gebruikt.
+- Het aantal hallmarks in deze les (vijf) staat in H4.md als *(aanvulling)*; alleen als afleider gebruikt.
+- Oude examenvragen noemen genomische instabiliteit mogelijk nog een hallmark (2026-update, ON4-LO1).
+
+### Vragenmaker: H5
+
+# Te controleren (H5)
+
+- Let op 2 (T2): de prof zegt dat op de dia bij kwaadaardig een fout staat; welke fout precies is onbekend. Vragen gebruiken de tekst "frequent" (goedaardig: nooit tot zeer zeldzaam). Z2 vraag 13 zegt "nooit" voor goedaardig; de samenvatting zegt "nooit tot zeer zeldzaam".
+- Graderingscriterium "grootte" (GR): onduidelijk of celgrootte of tumorgrootte; niet gebruikt in vragen.
+- Schildklier/lever/CIN-voorbeelden: ingevuld uit de samenvatting; geen extra feiten toegevoegd.
+- Geschiedenis (G): geen examenstof; slechts 2 vragen, 1 koppel/tabel-oefening en enkele elementen.
+- Combi-vraag "ST" over cTNM/pTNM: de samenvatting zegt alleen dat ze niet noodzakelijk gelijk zijn.
+- Antwoordpositie: in ± 55 % van de mc-vragen is de juiste optie de langste; de bouwer of controleur kan afleiders verlengen.
+
+### Vragenmaker: H6
+
+# Te controleren H6
+- Ezelsbruggetje ERAS ("L" = Early in de slide) is vreemd; enkel als element opgenomen, niet als vraag.
+- on-h6: neoadjuvant/adjuvant-stelling (adjuvant = curatief gericht) steunt op Z2 nr. 44, niet op H6 zelf.
+- BRCA-reken en zorgpad: geen detail van borstzorgpad gevraagd (prof: niet van buiten).
+- Centrumaantallen (15/10/72, 29 coördinerend) zijn getalvragen met teControleren; controleer tegen dia's.
+- Les 7 opname stopt bij centralisatie: WOO, less is more, innovatie berusten op dia's.
+- AI-robotchirurgie-stelling en prehabilitatie-details: dia-gebaseerd.
+- Waarom-teksten bij foute opties zijn deels beknopt (automatisch aangevuld met het juiste antwoord).
+- Zeker-fout combi's: controleer dat precies één combinatie klopt (zelf nagerekend).
+
+### Vragenmaker: H7
+
+# Te controleren (H7 radiotherapie)
+
+- Beeldvormingsvragen (PET functioneel/FDG, MRI, echo, ALARA, SPECT vs PET, endoscopie, PET/CT hoogste dosis; Z2 nr. 72-78): les 6 had geen materiaal, alles marker `aanvulling` en `teControleren: true`. Kop is de dichtstbijzijnde sectie ("Radionuclidentherapie en theranostiek") omdat H7.md geen beeldvormingssectie heeft.
+- Reken-vraag hartrisico (3 Gy x 7,4 % = 22 %): de samenvatting zegt niet of 7,4 % relatief of absoluut is; vraag is `teControleren`.
+- Vraag over roken en tumorcontrole ("halveert ongeveer"): in de samenvatting onduidelijk waartegenover.
+- EQD2-vragen met 62 Gy/20 fr (prostaat) en 26 Gy/5 x 5,2 Gy (borst, alfa/beta 4): schema's komen uit de samenvatting, de uitkomsten zijn zelf berekend met de formule (gecontroleerd met Python).
+- Afleiders zijn bij een groot deel van de mc-vragen aangevuld met neutrale clausules om de lengte van de juiste optie niet te verraden; inhoud ongewijzigd, maar de formulering van sommige afleiders kan wat houterig zijn.
+- Aantal combi-, volgorde- en figuurvragen is onder de 8 per soort (hoofdstuk laat weinig toe).
+
+### Vragenmaker: H8_a
+
+# Te controleren H8 deel A
+- Z2/getal: duur van celcyclusfasen (M 30-60 min) staat in de bron maar is lijstkennis; vraag is als teControleren gemarkeerd.
+- Vraag over elacestrant bij ESR1-mutatie en ontbrekend ESR1-kenmerk bij raloxifeen: afgeleid uit de bronzin, controleer de nuance.
+- Durvalumab als anti-PD-L1: de bron noemt durvalumab alleen bij longkanker; de klasse is aanvulling uit algemene kennis.
+- Combinatievraag "drug repurposing/rationeel ontwerp" gemarkeerd: de afleiders gaan uit van de bronvoorbeelden.
+- Dezelfde stof (doxorubicine) staat in de bron zowel bij topo-II als bij antitumorale antibiotica; geen vraag stelt klasse-indeling van doxorubicine.
+- Geen Ezelsbruggetjes in mijn deel van H8.md.
+
+### Vragenmaker: H8_b
+
+# Te controleren H8 deel B
+
+- on-h8-301 e.v.: vraag over QoL-studie hoofd-halskanker (vijf van zes schalen): hoe de bron het formuleert is beknopt; controleer tegen de dia.
+- Vragen over olanzapine max. 10 mg, mucositis-timing en alopecia-timing: precieze getallen uit de samenvatting, maar de docent vraagt mogelijk geen cijfers.
+- Vraag over PRES bij VEGFR-TKI's: detail uit de orgaantabel, mogelijk buiten wat de docent vraagt.
+- RECIST-casus met nadir (100 -> 50 -> 62 mm): de samenvatting vermeldt geen absolute 5 mm-regel (RECIST 1.1); de vraag gebruikt enkel de 20 %-regel.
+- Lymfeklier-reken- en lange-as-vragen steunen op de Let op (korte as); de transcriptie is dubbelzinnig, de dia is leidend.
+- Marker "aanvulling" bij de vraag over OS als primair eindpunt: komt uit Z2 nr. 63 (onduidelijk geformuleerd op het examen).
+- Orgaantoxiciteit- en huidvragen per geneesmiddel zijn beperkt tot klassen die in de samenvatting prominent zijn (geen lijsten).
+
+### Vragenmaker: H9
+
+# Te controleren (H9)
+
+- on-h9 MOC-juistfout (K): feit komt uit Z2 (H6, vraag 43), niet uit H9 zelf; H9 noemt het MOC alleen in de casus.
+- on-h9 GDS-15 (instrumenten UZ Leuven): detail van de dia's; mogelijk geen examenstof.
+- on-kr PARP/BRCA (H4) en therapeutische ratio bij ouderen: gebaseerd op de grote lijn (Z1), niet op H9; formulering controleren.
+- Let op: de opdracht noemt zorgpaden, PROM/PREM en palliatieve zorg, maar die staan niet in H9.md en zijn dus niet gevraagd.
+- Yoga: enkel de definitie 'samenspel van beweging, ademhaling, relaxatie en meditatie' is gebruikt (Z3: vormen zijn geen examenstof); de indeling van yoga onder 'fysiek' komt uit de dia.
+- Aantal zorgverleners (18) en G8-afkap (14) komen uit dia's; nakijken op Toledo.
+- Elementen: aanvullende kaarten zijn automatisch uit vette zinnen van H9 gegenereerd (definitie = bronzin).
+- H9.json is na de bouw handmatig aangepast (optielengtes); niet opnieuw bouwen met de bouwscripts.

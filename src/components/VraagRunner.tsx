@@ -16,6 +16,7 @@ import AdemGrafiek from "../vakken/adem/ui/Grafiek";
 import AdemModel from "../vakken/adem/ui/Model";
 import { videosVoorSectie } from "../vakken/videos";
 import BsVisueel from "../vakken/biostatistiek/ui/Visueel";
+import OncoVisueel from "../vakken/oncologie/ui/Visueel";
 import Formule from "../vakken/celbiologie/ui/Formule";
 
 export type InvoerState = { tekst: string; tekst2: string; keuze: string | null; keuzes: string[]; volgorde: string[]; serie: string[]; check: boolean[]; matrix: (string | null)[]; klik: { x: number; y: number; ratio: number } | null; getoond: boolean };
@@ -53,6 +54,8 @@ export function gegevenTekst(v: Vraag, s: InvoerState): string {
 
 /** Logboekwaarde die verwarringen mogelijk maakt: "id:<structuurId>" van het gekozen/getypte alternatief. */
 export function gegevenId(v: Vraag, s: InvoerState, ctx: Ctx): string | undefined {
+  // Oncologie, open vragen: afgevinkte kernpunten en je eigen tekst blijven in het logboek
+  if (v.vorm === "bespreek" && v.kaartId.startsWith("on:")) return `open:${s.check.map((c) => (c ? 1 : 0)).join("")}|${s.tekst.slice(0, 1500)}`;
   if (v.vorm === "mc" && s.keuze && v.misvattingen?.[s.keuze]) return `mis:${v.misvattingen[s.keuze]}`;
   if (v.vorm === "mc" && s.keuze && ctx.byId.has(s.keuze)) return `id:${s.keuze}`;
   if (v.vorm === "typ" || v.vorm === "open") {
@@ -275,6 +278,7 @@ export default function VraagRunner({ vraag, ctx, onKlaar, fsrsKnoppen = true, e
       {v.ademBeeld && <AdemBeeld key={v.kaartId} beeld={v.ademBeeld} zonderMaskers={gecheckt} />}
       {v.ademVisual && <AdemGrafiek g={v.ademVisual} />}
       {v.bsVisual && <BsVisueel visual={v.bsVisual} />}
+      {v.oncoVisual && <OncoVisueel visual={v.oncoVisual} />}
       <VraagInvoer vraag={v} st={st} set={set} vergrendeld={gecheckt} />
       {gecheckt && v.vorm === "serie" && <SerieFeedback vraag={v} teksten={st.serie} />}
       {gecheckt && v.ademModel && <AdemModel key={v.kaartId} model={v.ademModel} />}

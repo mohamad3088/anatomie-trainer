@@ -142,6 +142,23 @@ export const VAKKEN: VakInfo[] = [
       { to: "/biostat/info", label: "Bronnen", icon: "ℹ️" },
     ],
   },
+  {
+    id: "oncologie", naam: "Oncologie", kort: "Onco", icon: "🎗️", basis: "/onco", sessie: "/onco/sessie", jaar: "3e bachelor",
+    uitleg: "Begrippen, mechanismen en open vragen",
+    paginas: [
+      { to: "/onco", label: "Start", icon: "🏠", end: true },
+      { to: "/onco/lezen", label: "Lezen", icon: "📖" },
+      { to: "/onco/oefenen", label: "Oefenen", icon: "🎯" },
+      { to: "/onco/examen", label: "Examen", icon: "📝" },
+      { to: "/onco/leerpad", label: "Leerpad", icon: "🪜" },
+      { to: "/onco/begrippen", label: "Begrippen", icon: "🔀" },
+      { to: "/onco/matrices", label: "Matrices", icon: "🧮" },
+      { to: "/onco/open", label: "Open vragen", icon: "✍️" },
+      { to: "/onco/oud", label: "Oude examens", icon: "🗂️" },
+      { to: "/onco/rapport", label: "Rapport", icon: "📊" },
+      { to: "/onco/planning", label: "Planning", icon: "📅" },
+    ],
+  },
 ];
 
 /** Welk vak hoort bij deze route? null = geen vak (vakkenoverzicht of instellingen). */

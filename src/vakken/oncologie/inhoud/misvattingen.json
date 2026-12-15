@@ -1,0 +1,2767 @@
+[
+ {
+  "id": "on-mis-h1-01",
+  "hoofdstuk": 1,
+  "kop": "Drie basisbegrippen",
+  "misvatting": "Een tumor met een hoge incidentie is een gevaarlijke tumor.",
+  "juist": "Incidentie zegt alleen hoe vaak de ziekte ontstaat; pas de verhouding met de mortaliteit zegt hoe gevaarlijk ze is.",
+  "waarom": "Prostaat- en borstkanker: hoge incidentie, lage mortaliteit. Pancreas: incidentie ≈ mortaliteit.",
+  "letop": "ON1-LO1",
+  "familie": "incidentie-prevalentie-mortaliteit",
+  "sectie": "on1-drie-basisbegrippen"
+ },
+ {
+  "id": "on-mis-h1-02",
+  "hoofdstuk": 1,
+  "kop": "Drie basisbegrippen",
+  "misvatting": "Prevalentie en incidentie zijn hetzelfde, het ene is gewoon de oudere term.",
+  "juist": "Incidentie = nieuwe diagnoses per 100.000 per jaar; prevalentie = het aantal patiënten op een bepaald moment.",
+  "waarom": "Incidentie meet het ontstaan of ontdekken, prevalentie het leven met de ziekte.",
+  "familie": "incidentie-prevalentie-mortaliteit",
+  "sectie": "on1-drie-basisbegrippen"
+ },
+ {
+  "id": "on-mis-h1-03",
+  "hoofdstuk": 1,
+  "kop": "Drie basisbegrippen",
+  "misvatting": "Een ziekte met een lage incidentie heeft ook altijd een lage prevalentie.",
+  "juist": "Bij lange overleving stapelen patiënten zich op: lage incidentie kan toch een hoge prevalentie geven.",
+  "waarom": "Prevalentie hangt af van incidentie én duur van de ziekte.",
+  "familie": "incidentie-prevalentie-mortaliteit",
+  "sectie": "on1-drie-basisbegrippen"
+ },
+ {
+  "id": "on-mis-h1-04",
+  "hoofdstuk": 1,
+  "kop": "De wereld en België in cijfers",
+  "misvatting": "Kanker komt bij vrouwen frequenter voor dan bij mannen.",
+  "juist": "Kanker is bij mannen iets frequenter (± 40.000 versus 35.000 diagnoses in België; 1 op 3 versus 1 op 4).",
+  "waarom": "Het is een geslachtsgebonden effect.",
+  "sectie": "on1-wereld-belgie-cijfers"
+ },
+ {
+  "id": "on-mis-h1-05",
+  "hoofdstuk": 1,
+  "kop": "De wereld en België in cijfers",
+  "misvatting": "Bij mannen is prostaatkanker wereldwijd de frequentste nieuwe diagnose.",
+  "juist": "Longkanker staat nipt eerst (15,4 %), prostaat tweede (15,1 %), colorectaal derde (11,4 %).",
+  "waarom": "Bij vrouwen is borstkanker eerst (26 %).",
+  "sectie": "on1-wereld-belgie-cijfers"
+ },
+ {
+  "id": "on-mis-h1-06",
+  "hoofdstuk": 1,
+  "kop": "De wereld en België in cijfers",
+  "misvatting": "Boven 85 jaar blijft kanker de belangrijkste doodsoorzaak.",
+  "juist": "Boven 85 jaar is hart- en vaatziekte opnieuw een grotere doodsoorzaak dan kanker.",
+  "waarom": "Er is een ‘ommekeer’ in de doodsoorzaak; de hoogste kankermortaliteit zit vanaf 65 jaar.",
+  "sectie": "on1-wereld-belgie-cijfers"
+ },
+ {
+  "id": "on-mis-h1-07",
+  "hoofdstuk": 1,
+  "kop": "Incidentie versus mortaliteit: hoe agressief is een tumor?",
+  "misvatting": "Elke tumor is dodelijk als de incidentie hoog is.",
+  "juist": "Hoge incidentie met lage mortaliteit (prostaat, borst) wijst op een goed behandelbare of trage tumor; incidentie ≈ mortaliteit (pancreas, slokdarm) wijst op bijna altijd dodelijk.",
+  "waarom": "Pas de verhouding telt.",
+  "sectie": "on1-incidentie-versus-mortaliteit-hoe"
+ },
+ {
+  "id": "on-mis-h1-08",
+  "hoofdstuk": 1,
+  "kop": "Trends: wat beweegt de cijfers echt?",
+  "misvatting": "Een goede screeningtest geeft geen vals-positieve of vals-negatieve resultaten.",
+  "juist": "Een ideale screeningtest bestaat niet: alle testen geven vals-positieven en vals-negatieven.",
+  "waarom": "Zelfs radiologische en biochemische testen zijn niet foutloos.",
+  "letop": "ON1-LO2",
+  "sectie": "on1-trends-wat-beweegt-cijfers"
+ },
+ {
+  "id": "on-mis-h1-09",
+  "hoofdstuk": 1,
+  "kop": "Trends: wat beweegt de cijfers echt?",
+  "misvatting": "De piek in de incidentie van prostaatkanker in de VS rond 1990 was een echte epidemie.",
+  "juist": "Het was een detectie-artefact: de PSA-test vond plots veel tumoren die anders onopgemerkt waren gebleven.",
+  "waarom": "Een nieuwe test geeft een scherpe piek, geen echte epidemie.",
+  "familie": "echt-of-artefact",
+  "sectie": "on1-trends-wat-beweegt-cijfers"
+ },
+ {
+  "id": "on-mis-h1-10",
+  "hoofdstuk": 1,
+  "kop": "Trends: wat beweegt de cijfers echt?",
+  "misvatting": "De stijging van borstkanker in de jaren ’80–’90 betekent dat vrouwen plots veel vaker ziek werden.",
+  "juist": "De stijging volgt de invoering van mammografiescreening, die diagnoses naar vroegere stadia verschuift.",
+  "waarom": "Aangetoond bij vrouwen > 40 jaar; bij < 40 jaar geen verschil.",
+  "familie": "echt-of-artefact",
+  "sectie": "on1-trends-wat-beweegt-cijfers"
+ },
+ {
+  "id": "on-mis-h1-11",
+  "hoofdstuk": 1,
+  "kop": "Trends: wat beweegt de cijfers echt?",
+  "misvatting": "Longkanker bij vrouwen volgt het rookgedrag zonder vertraging.",
+  "juist": "De tumor volgt het rookgedrag met tientallen jaren vertraging omdat carcinogenese traag verloopt; daarom stijgt hij bij vrouwen nog.",
+  "waarom": "Vrouwen begonnen in de jaren ’60 en stopten later dan mannen.",
+  "familie": "echt-of-artefact",
+  "sectie": "on1-trends-wat-beweegt-cijfers"
+ },
+ {
+  "id": "on-mis-h1-12",
+  "hoofdstuk": 1,
+  "kop": "Trends: wat beweegt de cijfers echt?",
+  "misvatting": "Maagkanker daalt omdat we meer zout en pekel gebruiken om voedsel te bewaren.",
+  "juist": "Door koelkasten gingen we net minder roken en pekelen, waardoor we minder nitraat/nitriet en minder schimmels/bacteriën (aflatoxine) opnemen.",
+  "waarom": "Dat is de koelkasthypothese.",
+  "familie": "echt-of-artefact",
+  "sectie": "on1-trends-wat-beweegt-cijfers"
+ },
+ {
+  "id": "on-mis-h1-13",
+  "hoofdstuk": 1,
+  "kop": "Kanker en leeftijd",
+  "misvatting": "Meer dan 90 % van de mannen is ouder dan 60 jaar bij de diagnose van kanker.",
+  "juist": "Ongeveer 3/4 van de mannen en 2/3 van de vrouwen is 60 jaar of ouder bij de diagnose (de dia’s variëren, de orde van grootte telt).",
+  "waarom": "Onthoud de breuken 3/4 en 2/3.",
+  "letop": "ON1-LO3",
+  "sectie": "on1-kanker-leeftijd"
+ },
+ {
+  "id": "on-mis-h1-14",
+  "hoofdstuk": 1,
+  "kop": "Kanker en leeftijd",
+  "misvatting": "De kankerincidentie stijgt lineair met de leeftijd.",
+  "juist": "De incidentie neemt exponentieel toe met de leeftijd.",
+  "waarom": "Carcinogenese is een opeenstapeling van genetische schade, en daar is tijd voor nodig.",
+  "sectie": "on1-kanker-leeftijd"
+ },
+ {
+  "id": "on-mis-h1-15",
+  "hoofdstuk": 1,
+  "kop": "Kanker en leeftijd",
+  "misvatting": "Kanker bij kinderen en leukemie spelen een grote rol in de epidemiologie.",
+  "juist": "Ze zijn epidemiologisch klein: ± 0,6 % van alle tumoren, 300–400 kinderen per jaar in België.",
+  "waarom": "Dat de leek ze overschat, is de paradox.",
+  "sectie": "on1-kanker-leeftijd"
+ },
+ {
+  "id": "on-mis-h1-16",
+  "hoofdstuk": 1,
+  "kop": "Kanker en leeftijd",
+  "misvatting": "AYA’s zijn adolescenten tot 18 jaar.",
+  "juist": "AYA = adolescents and young adults, 16–35 jaar (ook de studenten geneeskunde).",
+  "waarom": "Samen met de kinderen vormen ze ± 2 % van alle diagnoses.",
+  "sectie": "on1-kanker-leeftijd"
+ },
+ {
+  "id": "on-mis-h1-17",
+  "hoofdstuk": 1,
+  "kop": "Kans op genezing",
+  "misvatting": "De overleving van pancreas- en slokdarmkanker is de voorbije 20 jaar spectaculair verbeterd.",
+  "juist": "Dat geldt voor prostaat, melanoom, borst en colon; bij pancreas en slokdarm blijven de uitkomsten teleurstellend.",
+  "waarom": "Dit is ook te zien in de incidentie ≈ mortaliteit.",
+  "sectie": "on1-kans-genezing"
+ },
+ {
+  "id": "on-mis-h1-18",
+  "hoofdstuk": 1,
+  "kop": "Dynamiek: lange stille fase, korte klinische fase",
+  "misvatting": "Kanker wordt laat ontdekt omdat hij zo snel groeit.",
+  "juist": "Kanker wordt laat ontdekt omdat de stille fase jaren tot decennia duurt en we geen betrouwbare instrumenten hebben om hem in die fase op te sporen.",
+  "waarom": "De klinische fase is kort, de preklinische lang.",
+  "letop": "ON1-LO4",
+  "sectie": "on1-dynamiek-lange-stille-fase"
+ },
+ {
+  "id": "on-mis-h1-19",
+  "hoofdstuk": 1,
+  "kop": "Dynamiek: lange stille fase, korte klinische fase",
+  "misvatting": "Een grote tumor geeft altijd klachten.",
+  "juist": "Patiënten met een grote tumor kunnen volledig asymptomatisch zijn; symptomen hangen ook af van invasiviteit en plaats.",
+  "waarom": "Grootte alleen bepaalt de klachten niet.",
+  "sectie": "on1-dynamiek-lange-stille-fase"
+ },
+ {
+  "id": "on-mis-h1-20",
+  "hoofdstuk": 1,
+  "kop": "Hoe presenteert kanker zich?",
+  "misvatting": "Er zijn typische symptomen die bewijzen dat iemand kanker heeft.",
+  "juist": "Er bestaan bijna geen pathognomonische symptomen: alles komt ook bij andere ziekten voor.",
+  "waarom": "Daarom blijft kanker in de differentiële diagnose bij onduidelijke, persisterende klachten.",
+  "sectie": "on1-hoe-presenteert-kanker-zich"
+ },
+ {
+  "id": "on-mis-h1-21",
+  "hoofdstuk": 1,
+  "kop": "Hoe presenteert kanker zich?",
+  "misvatting": "Leukemie groeit altijd als een massa, net zoals carcinomen.",
+  "juist": "Leukemie is een vloeibare tumor in bloed of beenmerg; zelden groeit ze als weefselmassa (chloroma).",
+  "waarom": "Carcinomen en sarcomen zijn de solide tumoren.",
+  "sectie": "on1-hoe-presenteert-kanker-zich"
+ },
+ {
+  "id": "on-mis-h1-22",
+  "hoofdstuk": 1,
+  "kop": "De klassieke mechanismen en symptomen",
+  "misvatting": "B-symptomen en koorts van ongekende oorsprong zijn hetzelfde.",
+  "juist": "B-symptomen gelden vooral bij lymfomen (triade); koorts e.c.i. is een bredere term voor onverklaarde koorts bij allerlei kankers.",
+  "waarom": "De koortsgrenzen verschillen ook: > 38,5 °C (B) versus > 38,3 °C (e.c.i.).",
+  "letop": "ON1-LO5",
+  "familie": "koorts-b-paraneoplastisch",
+  "sectie": "on1-klassieke-mechanismen-symptomen"
+ },
+ {
+  "id": "on-mis-h1-23",
+  "hoofdstuk": 1,
+  "kop": "De klassieke mechanismen en symptomen",
+  "misvatting": "KNG staat voor Koorts, Nachtzweten en Gewichtsverlies van meer dan 5 %.",
+  "juist": "KNG = Koorts, Nachtzweten, Gewichtsverlies (> 10 %).",
+  "waarom": "Het is een triade met koorts > 38,5 °C.",
+  "familie": "koorts-b-paraneoplastisch",
+  "sectie": "on1-klassieke-mechanismen-symptomen"
+ },
+ {
+  "id": "on-mis-h1-24",
+  "hoofdstuk": 1,
+  "kop": "De klassieke mechanismen en symptomen",
+  "misvatting": "Een paraneoplastisch syndroom ontstaat doordat de tumor een zenuw of orgaan binnendringt.",
+  "juist": "Het komt niet rechtstreeks door de tumor of een metastase maar door humorale factoren die de tumor aanmaakt of uitlokt.",
+  "waarom": "Invasie van een zenuw geeft pijn (Pancoasttumor).",
+  "familie": "koorts-b-paraneoplastisch",
+  "sectie": "on1-klassieke-mechanismen-symptomen"
+ },
+ {
+  "id": "on-mis-h1-25",
+  "hoofdstuk": 1,
+  "kop": "De klassieke mechanismen en symptomen",
+  "misvatting": "Pijnbestrijding is pas belangrijk in het terminale stadium.",
+  "juist": "Pijnbestrijding heeft in élk stadium de hoogste prioriteit, ook al geeft niet elke tumor pijn.",
+  "waarom": "Pijn komt niet bij elke tumor voor, maar als ze er is, is ze prioriteit.",
+  "sectie": "on1-klassieke-mechanismen-symptomen"
+ },
+ {
+  "id": "on-mis-h1-26",
+  "hoofdstuk": 1,
+  "kop": "De klassieke mechanismen en symptomen",
+  "misvatting": "Gewichtsverlies telt pas als B-symptoom vanaf 5 % en geeft zelden aanleiding tot nader onderzoek.",
+  "juist": "Onverklaard gewichtsverlies is > 10 % in 6 maanden; bij B-symptomen eveneens > 10 %.",
+  "waarom": "Het is deel van de triade en van het mechanisme ‘onverklaarde klachten’.",
+  "sectie": "on1-klassieke-mechanismen-symptomen"
+ },
+ {
+  "id": "on-mis-h2-01",
+  "hoofdstuk": 2,
+  "kop": "Het principe: kanker is multifactorieel",
+  "misvatting": "Elke kanker heeft één duidelijke oorzaak.",
+  "juist": "Kanker is multifactorieel: genetische aanleg, carcinogenen en tijd stapelen op (multicausaliteit).",
+  "waarom": "De bijdrage van één risicofactor aan één patiënt is vaak moeilijk te bepalen.",
+  "sectie": "on2-principe-kanker-is-multifactorieel"
+ },
+ {
+  "id": "on-mis-h2-02",
+  "hoofdstuk": 2,
+  "kop": "Erfelijk versus verworven",
+  "misvatting": "De meeste kankers zijn erfelijk.",
+  "juist": "Slechts 5–10 % is erfelijk; 90–95 % is verworven.",
+  "waarom": "Verworven = carcinogenen en toeval bij celdelingen.",
+  "familie": "erfelijk-verworven",
+  "sectie": "on2-erfelijk-versus-verworven"
+ },
+ {
+  "id": "on-mis-h2-03",
+  "hoofdstuk": 2,
+  "kop": "Erfelijk versus verworven",
+  "misvatting": "Kinderen hebben het hoogste aantal mutaties in hun tumoren.",
+  "juist": "Pediatrische tumoren hebben veel minder mutaties dan tumoren door chronische blootstelling aan carcinogenen.",
+  "waarom": "Ze hadden minder tijd om mutaties op te stapelen.",
+  "familie": "erfelijk-verworven",
+  "sectie": "on2-erfelijk-versus-verworven"
+ },
+ {
+  "id": "on-mis-h2-04",
+  "hoofdstuk": 2,
+  "kop": "Verworven kanker: de carcinogenen",
+  "misvatting": "Immuunsuppressiva zijn geen carcinogenen omdat ze geen kankermedicatie zijn.",
+  "juist": "Medicatie (hormonen, chemotherapie, immuunsuppressiva) kan een kanker uitlokken.",
+  "waarom": "Immuunsuppressie geeft lymfomen via DNA-schade en oncogene virussen.",
+  "familie": "erfelijk-verworven",
+  "sectie": "on2-verworven-kanker-carcinogenen"
+ },
+ {
+  "id": "on-mis-h2-05",
+  "hoofdstuk": 2,
+  "kop": "Medicatie",
+  "misvatting": "Chemotherapie kan nooit een nieuwe kanker veroorzaken.",
+  "juist": "Chemotherapie kan myeloïde kankers (bv. AML) uitlokken via DNA-schade.",
+  "waarom": "Ironisch: geneesmiddelen die kanker behandelen kunnen een volgende kanker uitlokken.",
+  "sectie": "on2-medicatie"
+ },
+ {
+  "id": "on-mis-h2-06",
+  "hoofdstuk": 2,
+  "kop": "Virussen",
+  "misvatting": "HIV veroorzaakt leverkanker.",
+  "juist": "HBV en HCV geven levercarcinoom; HIV geeft Kaposisarcoom en lymfomen.",
+  "waarom": "HHV8 (= KSHV) hoort ook bij Kaposisarcoom.",
+  "sectie": "on2-virussen"
+ },
+ {
+  "id": "on-mis-h2-07",
+  "hoofdstuk": 2,
+  "kop": "Virussen",
+  "misvatting": "Virussen verklaren vrijwel alle kankers.",
+  "juist": "Enkel een deel van de kankers is virus-gerelateerd (HPV, EBV, HBV, HCV, HIV, HHV8).",
+  "waarom": "Roken is de belangrijkste vermijdbare bijdrage.",
+  "sectie": "on2-virussen"
+ },
+ {
+  "id": "on-mis-h2-08",
+  "hoofdstuk": 2,
+  "kop": "Beroeps- en omgevingsfactoren",
+  "misvatting": "Asbest veroorzaakt blaaskanker en benzeen mesothelioom.",
+  "juist": "Asbest geeft long- en pleurakanker (mesothelioom); benzeen blaas- en hematologische kankers.",
+  "waarom": "Verwisseling van de twee voorbeelden.",
+  "sectie": "on2-beroeps-omgevingsfactoren"
+ },
+ {
+  "id": "on-mis-h2-09",
+  "hoofdstuk": 2,
+  "kop": "Straling",
+  "misvatting": "Ioniserende straling veroorzaakt de meeste kankers.",
+  "juist": "Ze veroorzaakt slechts 2–3 % van de kankers; het grootste deel van de stralingsgerelateerde kankers is UV (huid).",
+  "waarom": "Bronnen: natuurlijk, medisch, fall-out, nucleaire ongevallen.",
+  "sectie": "on2-straling"
+ },
+ {
+  "id": "on-mis-h2-10",
+  "hoofdstuk": 2,
+  "kop": "Roken, alcohol, gewicht, voeding",
+  "misvatting": "BMI = kg/cm².",
+  "juist": "BMI = kg/m² (gewicht gedeeld door lengte in meter in het kwadraat).",
+  "waarom": "Dia 16 bevat een fout.",
+  "letop": "ON2-LO1",
+  "sectie": "on2-roken-alcohol-gewicht-voeding"
+ },
+ {
+  "id": "on-mis-h2-11",
+  "hoofdstuk": 2,
+  "kop": "Roken, alcohol, gewicht, voeding",
+  "misvatting": "Het risico van overgewicht is even duidelijk als dat van roken.",
+  "juist": "De associatie met overgewicht is minder duidelijk dan voor roken; vooral slokdarm- en baarmoederkanker.",
+  "waarom": "Roken is de belangrijkste vermijdbare factor.",
+  "sectie": "on2-roken-alcohol-gewicht-voeding"
+ },
+ {
+  "id": "on-mis-h2-12",
+  "hoofdstuk": 2,
+  "kop": "Roken, alcohol, gewicht, voeding",
+  "misvatting": "Alle vlees verhoogt het kankerrisico.",
+  "juist": "De associatie is enkel aangetoond voor rood en bewerkt vlees.",
+  "waarom": "Bewerkt = gerookt, gepekeld, bewaard.",
+  "sectie": "on2-roken-alcohol-gewicht-voeding"
+ },
+ {
+  "id": "on-mis-h2-13",
+  "hoofdstuk": 2,
+  "kop": "Roken, alcohol, gewicht, voeding",
+  "misvatting": "Pakjaren = aantal sigaretten per dag × aantal jaren.",
+  "juist": "Pakjaren = (sigaretten per dag / 20) × jaren; een pakje is 20 sigaretten.",
+  "waarom": "30 sigaretten × 20 jaar = 30 pakjaren.",
+  "sectie": "on2-roken-alcohol-gewicht-voeding"
+ },
+ {
+  "id": "on-mis-h2-14",
+  "hoofdstuk": 2,
+  "kop": "Primaire preventie: oorzaken vermijden",
+  "misvatting": "Stoppen met roken heeft geen zin meer als je al rookt.",
+  "juist": "Stoppen werkt ook voor wie al rookt: de overleving verbetert, des te meer naarmate je vroeger stopt.",
+  "waarom": "Primaire preventie omvat ook stoppen.",
+  "familie": "primair-secundair",
+  "sectie": "on2-primaire-preventie-oorzaken-vermijden"
+ },
+ {
+  "id": "on-mis-h2-15",
+  "hoofdstuk": 2,
+  "kop": "Primaire preventie: oorzaken vermijden",
+  "misvatting": "Poliepen en erfelijkheid bij colorectale kanker vallen onder primaire preventie.",
+  "juist": "Ze vallen onder secundaire preventie (screening van precancereuze letsels).",
+  "waarom": "De algemene levensstijlprincipes zijn primaire preventie.",
+  "familie": "primair-secundair",
+  "sectie": "on2-primaire-preventie-oorzaken-vermijden"
+ },
+ {
+  "id": "on-mis-h2-16",
+  "hoofdstuk": 2,
+  "kop": "Secundaire preventie: screening",
+  "misvatting": "Secundaire preventie voorkomt dat kanker ontstaat.",
+  "juist": "De kanker is er al; secundaire preventie is screening: vroeg vinden voor hogere genezingskans.",
+  "waarom": "Strikt geen preventie.",
+  "familie": "primair-secundair",
+  "sectie": "on2-secundaire-preventie-screening"
+ },
+ {
+  "id": "on-mis-h2-17",
+  "hoofdstuk": 2,
+  "kop": "Secundaire preventie: screening",
+  "misvatting": "Een eerder ontdekte kanker betekent altijd dat de patiënt langer leeft.",
+  "juist": "Bij lead-time bias wordt enkel de tijd dat de patiënt weet dat hij ziek is langer; de overleving niet.",
+  "waarom": "Screening is zinvol als vroege behandeling de kanker doet overleven.",
+  "familie": "sens-spec",
+  "sectie": "on2-secundaire-preventie-screening"
+ },
+ {
+  "id": "on-mis-h2-18",
+  "hoofdstuk": 2,
+  "kop": "Wat is een goede screeningstest?",
+  "misvatting": "Weinig vals-negatieven betekent een goede specificiteit.",
+  "juist": "Weinig vals-negatieven = goede sensitiviteit; weinig vals-positieven = goede specificiteit.",
+  "waarom": "Op dia 29 staan ze omgekeerd.",
+  "letop": "ON2-LO2",
+  "familie": "sens-spec",
+  "sectie": "on2-wat-is-goede-screeningstest"
+ },
+ {
+  "id": "on-mis-h2-19",
+  "hoofdstuk": 2,
+  "kop": "Wat is een goede screeningstest?",
+  "misvatting": "Overdiagnose betekent dat een tumor gemist wordt.",
+  "juist": "Overdiagnose is het ontdekken en behandelen van tumoren die nooit klachten zouden gegeven hebben (borst, schildklier, nier, prostaat).",
+  "waarom": "Een gemiste tumor is een vals-negatief.",
+  "familie": "sens-spec",
+  "sectie": "on2-wat-is-goede-screeningstest"
+ },
+ {
+  "id": "on-mis-h2-20",
+  "hoofdstuk": 2,
+  "kop": "Borstkanker",
+  "misvatting": "Mammografiescreening in België geldt voor vrouwen van 25 tot 64 jaar.",
+  "juist": "Mammografie is voor vrouwen van 50 tot en met 69 jaar; 25–64 jaar is de baarmoederhalsscreening.",
+  "waarom": "Verwisseling van twee leeftijdsgroepen.",
+  "sectie": "on2-borstkanker"
+ },
+ {
+  "id": "on-mis-h2-21",
+  "hoofdstuk": 2,
+  "kop": "Baarmoederhalskanker",
+  "misvatting": "De baarmoederhalsscreening loopt tot 60 jaar.",
+  "juist": "Onthoud 25–64 jaar met de tweedeling 25–29 (elke 3 jaar, eerst afwijkende cellen) en 30–64 (elke 5 jaar, eerst HPV).",
+  "waarom": "De notitie onder dia 37 zegt 60, de dia zelf 64.",
+  "letop": "ON2-LO3",
+  "sectie": "on2-baarmoederhalskanker"
+ },
+ {
+  "id": "on-mis-h2-22",
+  "hoofdstuk": 2,
+  "kop": "Baarmoederhalskanker",
+  "misvatting": "HPV 6 en 11 veroorzaken baarmoederhalskanker.",
+  "juist": "HPV 6 en 11 (low risk) geven genitale wratten; HPV 16 en 18 (high risk) geven kanker.",
+  "waarom": "Low risk versus high risk.",
+  "familie": "hpv-risico",
+  "sectie": "on2-baarmoederhalskanker"
+ },
+ {
+  "id": "on-mis-h2-23",
+  "hoofdstuk": 2,
+  "kop": "Baarmoederhalskanker",
+  "misvatting": "HPV-vaccinatie is alleen voor meisjes.",
+  "juist": "Vaccinatie wordt aan jongens én meisjes gegeven; het is primaire preventie.",
+  "waarom": "Het uitstrijkje is secundaire preventie.",
+  "familie": "primair-secundair",
+  "sectie": "on2-baarmoederhalskanker"
+ },
+ {
+  "id": "on-mis-h2-24",
+  "hoofdstuk": 2,
+  "kop": "Longkanker",
+  "misvatting": "In België is longscreening met lage-dosis-CT al ingevoerd voor alle rokers.",
+  "juist": "De studies (NLST, NELSON) tonen een effect enkel bij rokers, maar in België is er nog geen programma.",
+  "waarom": "Discussie over de doelpopulatie.",
+  "sectie": "on2-longkanker"
+ },
+ {
+  "id": "on-mis-h2-25",
+  "hoofdstuk": 2,
+  "kop": "Prostaatkanker",
+  "misvatting": "PSA-screening is de ideale test voor prostaatkanker.",
+  "juist": "PSA is geen ideale test (vals-negatieven en vals-positieven); relatieve risicoreductie 27 % maar zware nadelen, geen consensus.",
+  "waarom": "Overdiagnose en behandelingsgevolgen.",
+  "sectie": "on2-prostaatkanker"
+ },
+ {
+  "id": "on-mis-h3-01",
+  "hoofdstuk": 3,
+  "kop": "Basisbegrippen",
+  "misvatting": "Een tumorsuppressor valt uit door één gemuteerd allel, net als een oncogen.",
+  "juist": "Een oncogen heeft aan één gemuteerd allel genoeg; een tumorsuppressor moet doorgaans aan beide kanten uitvallen, tenzij je al een defect allel erft.",
+  "waarom": "Het gaspedaal blijft al ingedrukt met één kapot allel, maar de rem werkt nog zolang één allel intact is.",
+  "letop": "ON3-LO1",
+  "familie": "oncogen-tumorsuppressor",
+  "sectie": "on3-basisbegrippen"
+ },
+ {
+  "id": "on-mis-h3-02",
+  "hoofdstuk": 3,
+  "kop": "Basisbegrippen",
+  "misvatting": "Een oncogeen is een gen dat de celdeling remt; tumorsuppressoren zijn het gaspedaal.",
+  "juist": "Oncogen = gaspedaal (gain of function); tumorsuppressor = rem (loss of function).",
+  "waarom": "Ezelsbruggetje: een mutatie klemt het gaspedaal open of breekt de rem.",
+  "familie": "oncogen-tumorsuppressor",
+  "sectie": "on3-basisbegrippen"
+ },
+ {
+  "id": "on-mis-h3-03",
+  "hoofdstuk": 3,
+  "kop": "Basisbegrippen",
+  "misvatting": "RB en TP53 zijn oncogenen, want hun mutatie veroorzaakt kanker.",
+  "juist": "RB en TP53 zijn tumorsuppressoren; B-RAF en PIK3CA zijn (proto-)oncogenen.",
+  "waarom": "Het gaat om het type verandering: loss of function bij tumorsuppressoren.",
+  "familie": "oncogen-tumorsuppressor",
+  "sectie": "on3-basisbegrippen"
+ },
+ {
+  "id": "on-mis-h3-04",
+  "hoofdstuk": 3,
+  "kop": "Hallmark 1: aanhoudende groeistimulatie (*sustaining proliferative signalling*)",
+  "misvatting": "Hoe meer groeisignaal, hoe beter voor de tumorcel.",
+  "juist": "Te veel signaal van RAS en RAF kan senescentie of apoptose uitlokken; de tumorcel moet een compromis vinden en senescentie-circuits uitschakelen, bv. via p53.",
+  "waarom": "Overstimulatie is een intrinsiek afweermechanisme dat cellen uit de cyclus haalt.",
+  "letop": "ON3-LO2",
+  "sectie": "on3-hallmark-1-aanhoudende-groeistimulatie"
+ },
+ {
+  "id": "on-mis-h3-05",
+  "hoofdstuk": 3,
+  "kop": "Hallmark 1: aanhoudende groeistimulatie (*sustaining proliferative signalling*)",
+  "misvatting": "Autocriene stimulatie betekent dat buurcellen de groeifactor maken.",
+  "juist": "Autocrien: de tumorcel maakt zelf de groeifactor; paracrien: ze zet buurcellen aan om die te maken.",
+  "waarom": "Auto = zelf, para = naast.",
+  "familie": "strategie-groeisignaal",
+  "sectie": "on3-hallmark-1-aanhoudende-groeistimulatie"
+ },
+ {
+  "id": "on-mis-h3-06",
+  "hoofdstuk": 3,
+  "kop": "Hallmark 1: aanhoudende groeistimulatie (*sustaining proliferative signalling*)",
+  "misvatting": "Een mTOR-remmer remt altijd ook de PI3K-AKT-route.",
+  "juist": "mTOR remt via negatieve feedback normaal PI3K; bij mTOR-remming verdwijnt die rem en kan PI3K-AKT geactiveerd worden, wat resistentie verklaart.",
+  "waarom": "Het wegvallen van de feedback is de oorzaak van het verminderde effect.",
+  "familie": "strategie-groeisignaal",
+  "sectie": "on3-hallmark-1-aanhoudende-groeistimulatie"
+ },
+ {
+  "id": "on-mis-h3-07",
+  "hoofdstuk": 3,
+  "kop": "Hallmark 2: ontsnappen aan groeionderdrukkers (*evading growth suppressors*)",
+  "misvatting": "p53 is de poortwachter van G1/S en RB de bewaker van het genoom.",
+  "juist": "RB = poortwachter van G1/S, p53 = bewaker van het genoom.",
+  "waarom": "Bij schade: p53 → p21 → CDK uit → RB blijft actief → E2F vast → pauze.",
+  "familie": "rb-p53",
+  "sectie": "on3-hallmark-2-ontsnappen-aan"
+ },
+ {
+  "id": "on-mis-h3-08",
+  "hoofdstuk": 3,
+  "kop": "Hallmark 2: ontsnappen aan groeionderdrukkers (*evading growth suppressors*)",
+  "misvatting": "Gefosforyleerd RB houdt E2F vast en blokkeert de S-fase.",
+  "juist": "Gefosforyleerd RB is inactief en laat E2F los; de cel gaat naar de S-fase. Hypofosforylatie houdt RB actief.",
+  "waarom": "Fosforylering door CDK4/6-cycline D schakelt RB uit.",
+  "familie": "rb-p53",
+  "sectie": "on3-hallmark-2-ontsnappen-aan"
+ },
+ {
+  "id": "on-mis-h3-09",
+  "hoofdstuk": 3,
+  "kop": "Hallmark 2: ontsnappen aan groeionderdrukkers (*evading growth suppressors*)",
+  "misvatting": "TGF-α is de belangrijkste antigroeifactor.",
+  "juist": "TGF-β is de best gedocumenteerde antigroeifactor (voorkomt RB-fosforylering); TGF-α is een autocriene groeifactor bij sarcomen.",
+  "waarom": "Alfa en bèta zijn tegengesteld.",
+  "familie": "rb-p53",
+  "sectie": "on3-hallmark-2-ontsnappen-aan"
+ },
+ {
+  "id": "on-mis-h3-10",
+  "hoofdstuk": 3,
+  "kop": "Hallmark 2: ontsnappen aan groeionderdrukkers (*evading growth suppressors*)",
+  "misvatting": "p21 en p27 zijn kinases die RB fosforyleren.",
+  "juist": "p21 en p27 zijn CDK-remmers; CDK4/6-cycline D fosforyleert RB.",
+  "waarom": "De CDK's zijn de motor, p21/p27 de rem.",
+  "familie": "rb-p53",
+  "sectie": "on3-hallmark-2-ontsnappen-aan"
+ },
+ {
+  "id": "on-mis-h3-11",
+  "hoofdstuk": 3,
+  "kop": "Hallmark 3: invasie en metastasering (*activating invasion and metastasis*)",
+  "misvatting": "Metastasering is een zeldzame complicatie die weinig bijdraagt aan sterfte.",
+  "juist": "Metastasering veroorzaakt ± 90 % van de kankersterfte.",
+  "waarom": "Het is net de belangrijkste doodsoorzaak.",
+  "sectie": "on3-hallmark-3-invasie-metastasering"
+ },
+ {
+  "id": "on-mis-h3-12",
+  "hoofdstuk": 3,
+  "kop": "Hallmark 3: invasie en metastasering (*activating invasion and metastasis*)",
+  "misvatting": "EMT komt alleen voor bij kanker.",
+  "juist": "EMT is ook fysiologisch essentieel in embryogenese en wondheling; pathologisch bij kanker en fibrose.",
+  "waarom": "Het proces zelf is niet kwaadaardig.",
+  "familie": "invasievormen",
+  "sectie": "on3-hallmark-3-invasie-metastasering"
+ },
+ {
+  "id": "on-mis-h3-13",
+  "hoofdstuk": 3,
+  "kop": "Hallmark 3: invasie en metastasering (*activating invasion and metastasis*)",
+  "misvatting": "Intravasatie is het ontsnappen uit het bloedvat naar een ver weefsel.",
+  "juist": "Intravasatie is binnendringen in een vat; extravasatie is ontsnappen naar het parenchym.",
+  "waarom": "Intra = in, extra = uit het vat.",
+  "familie": "invasievormen",
+  "sectie": "on3-hallmark-3-invasie-metastasering"
+ },
+ {
+  "id": "on-mis-h3-14",
+  "hoofdstuk": 3,
+  "kop": "Hallmark 3: invasie en metastasering (*activating invasion and metastasis*)",
+  "misvatting": "Na een geslaagde resectie van de primaire tumor zijn micrometastasen altijd onschadelijk.",
+  "juist": "De primaire tumor kan systemische suppressorfactoren afscheiden; na resectie kan explosieve groei van metastasen volgen, en dormancy kan laat metastasen geven.",
+  "waarom": "Micrometastasen kunnen slapen en later ontwaken.",
+  "sectie": "on3-hallmark-3-invasie-metastasering"
+ },
+ {
+  "id": "on-mis-h3-15",
+  "hoofdstuk": 3,
+  "kop": "Hallmark 3: invasie en metastasering (*activating invasion and metastasis*)",
+  "misvatting": "Tumoren met collectieve invasie metastaseren het vaakst.",
+  "juist": "Collectieve invasie (bv. squameus carcinoom) gaat gepaard met zeldzame metastasering.",
+  "waarom": "Een hele groep samen verplaatsen is niet hetzelfde als metastaseren.",
+  "familie": "invasievormen",
+  "sectie": "on3-hallmark-3-invasie-metastasering"
+ },
+ {
+  "id": "on-mis-h3-16",
+  "hoofdstuk": 3,
+  "kop": "Hallmark 4: ontwijken van immuundestructie (*avoiding immune destruction*)",
+  "misvatting": "De aangeboren immuniteit is specifiek en heeft geheugen.",
+  "juist": "Aangeboren: snel, niet-specifiek, geen geheugen; verworven: traag, specifiek, met geheugen (T- en B-cellen).",
+  "waarom": "Dit is een veelgemaakte verwisseling; let op het onderscheid in de samenvatting.",
+  "familie": "innate-adaptief",
+  "sectie": "on3-hallmark-4-ontwijken-immuundestructie"
+ },
+ {
+  "id": "on-mis-h3-17",
+  "hoofdstuk": 3,
+  "kop": "Hallmark 4: ontwijken van immuundestructie (*avoiding immune destruction*)",
+  "misvatting": "M2-macrofagen zijn de antitumorale vorm.",
+  "juist": "De tumor buigt macrofagen van M1 (antitumoraal) naar M2 (tumorbevorderend).",
+  "waarom": "Dit is een veelgemaakte verwisseling; let op het onderscheid in de samenvatting.",
+  "familie": "innate-adaptief",
+  "sectie": "on3-hallmark-4-ontwijken-immuundestructie"
+ },
+ {
+  "id": "on-mis-h3-18",
+  "hoofdstuk": 3,
+  "kop": "Hallmark 4: ontwijken van immuundestructie (*avoiding immune destruction*)",
+  "misvatting": "PD-1 zit op de tumorcel.",
+  "juist": "PD-1 zit op uitgeputte CD4⁺- en CD8⁺-T-cellen; blokkade van PD-1 of PD-L1 haalt de rem weg.",
+  "waarom": "Dit is een veelgemaakte verwisseling; let op het onderscheid in de samenvatting.",
+  "sectie": "on3-hallmark-4-ontwijken-immuundestructie"
+ },
+ {
+  "id": "on-mis-h3-19",
+  "hoofdstuk": 3,
+  "kop": "Senescente cellen",
+  "misvatting": "Senescente cellen zijn dode cellen.",
+  "juist": "Senescente cellen delen niet meer maar blijven metabool actief en scheiden een SASP uit.",
+  "waarom": "Dit is een veelgemaakte verwisseling; let op het onderscheid in de samenvatting.",
+  "familie": "celdood-senescentie",
+  "sectie": "on3-senescente-cellen"
+ },
+ {
+  "id": "on-mis-h3-20",
+  "hoofdstuk": 3,
+  "kop": "Senescente cellen",
+  "misvatting": "Senescentie is altijd gunstig voor de patiënt.",
+  "juist": "Senescentie heeft een dubbele rol: anti-tumoraal bij een gunstige SASP, pro-tumoraal bij een schadelijke SASP en in stroma-, immuun- en endotheelcellen.",
+  "waarom": "Dit is een veelgemaakte verwisseling; let op het onderscheid in de samenvatting.",
+  "familie": "celdood-senescentie",
+  "sectie": "on3-senescente-cellen"
+ },
+ {
+  "id": "on-mis-h3-21",
+  "hoofdstuk": 3,
+  "kop": "Senescente cellen",
+  "misvatting": "Apoptose is passieve celdood met ontstekingsreactie.",
+  "juist": "Apoptose is geprogrammeerd (opruimen van defecte cellen); necrose is passief door schade en geeft ontsteking.",
+  "waarom": "Dit is een veelgemaakte verwisseling; let op het onderscheid in de samenvatting.",
+  "familie": "celdood-senescentie",
+  "sectie": "on3-senescente-cellen"
+ },
+ {
+  "id": "on-mis-h3-22",
+  "hoofdstuk": 3,
+  "kop": "Tumorbevorderende inflammatie",
+  "misvatting": "Chronische ontsteking verhoogt de kans op kanker niet.",
+  "juist": "Chronische ontsteking geeft een hogere kans op tumoren (bv. H. pylori-gastritis), een agressievere tumor en een slechtere overleving.",
+  "waarom": "Dit is een veelgemaakte verwisseling; let op het onderscheid in de samenvatting.",
+  "familie": "acuut-chronisch",
+  "sectie": "on3-tumorbevorderende-inflammatie"
+ },
+ {
+  "id": "on-mis-h3-23",
+  "hoofdstuk": 3,
+  "kop": "Tumorbevorderende inflammatie",
+  "misvatting": "ROS zijn altijd schadelijk voor de tumor.",
+  "juist": "ROS veroorzaken DNA-schade, angiogenese en metastase, maar chemo en radiotherapie werken juist door ROS te verhogen, en kankercellen versterken hun antioxidantenverdediging.",
+  "waarom": "Dit is een veelgemaakte verwisseling; let op het onderscheid in de samenvatting.",
+  "familie": "acuut-chronisch",
+  "sectie": "on3-tumorbevorderende-inflammatie"
+ },
+ {
+  "id": "on-mis-h3-24",
+  "hoofdstuk": 3,
+  "kop": "Klinische relevantie van de hallmarks",
+  "misvatting": "De hallmarks zijn enkel een therapie-lijst en klinisch weinig relevant.",
+  "juist": "De hallmarks zijn een concept om de complexiteit van kanker te begrijpen en zijn klinisch relevant voor diagnostiek, therapie, monitoring van de respons en precisiegeneeskunde.",
+  "waarom": "Take home message van de dia's.",
+  "letop": "ON3-LO3",
+  "sectie": "on3-klinische-relevantie-hallmarks"
+ },
+ {
+  "id": "on-mis-h3-25",
+  "hoofdstuk": 3,
+  "kop": "Polymorfe microbiomen",
+  "misvatting": "Het microbioom is bij iedereen gelijk.",
+  "juist": "Het microbioom is polymorf: sterk variabel tussen personen en lichaamsdelen, met invloed op therapierespons.",
+  "waarom": "Dit is een veelgemaakte verwisseling; let op het onderscheid in de samenvatting.",
+  "sectie": "on3-polymorfe-microbiomen"
+ },
+ {
+  "id": "on-mis-h4-01",
+  "hoofdstuk": 4,
+  "kop": "Hallmarks 2026: negen capaciteiten, faciliterende kenmerken, TME-cellen, systemische interacties",
+  "misvatting": "Genomische instabiliteit is een van de hallmarks of cancer.",
+  "juist": "In 2026 is genomische instabiliteit een faciliterend kenmerk, geen hallmark meer.",
+  "waarom": "Ze verleent op zichzelf geen functie maar maakt het verwerven van de hallmarks makkelijker. Het is een kwestie van nomenclatuur: let op bij oude examenvragen.",
+  "letop": "ON4-LO1",
+  "familie": "hallmark-of-faciliterend",
+  "sectie": "on4-hallmarks-2026-negen-capaciteiten"
+ },
+ {
+  "id": "on-mis-h4-02",
+  "hoofdstuk": 4,
+  "kop": "Hallmarks 2026: negen capaciteiten, faciliterende kenmerken, TME-cellen, systemische interacties",
+  "misvatting": "Faciliterende kenmerken zijn gewoon extra hallmarks die er in 2026 bijkwamen.",
+  "juist": "Faciliterende kenmerken zijn processen die zelf geen functie hebben maar het verwerven van de negen hallmarks vergemakkelijken.",
+  "waarom": "De echte hallmarks zijn de negen verworven functionele capaciteiten; verlies van genomische integriteit, niet-mutationele epigenetische herprogrammering en innervatie zijn faciliterend.",
+  "familie": "hallmark-of-faciliterend",
+  "sectie": "on4-hallmarks-2026-negen-capaciteiten"
+ },
+ {
+  "id": "on-mis-h4-03",
+  "hoofdstuk": 4,
+  "kop": "De vraag achter de hallmarks",
+  "misvatting": "De hallmarks gelden onveranderd voor alle tumortypes, dus een mechanisme bij carcinomen geldt ook bij sarcomen.",
+  "juist": "De hallmarks zijn een poging om de belangrijkste principes samen te vatten; er is weefselspecificiteit en heterogeniteit.",
+  "waarom": "Carcinomen, lymfomen, sarcomen en melanomen hebben een eigen biologie; kanker is bovendien dynamisch en niet alle cellen van een tumor zijn identiek.",
+  "sectie": "on4-vraag-achter-hallmarks"
+ },
+ {
+  "id": "on-mis-h4-04",
+  "hoofdstuk": 4,
+  "kop": "Hallmark: replicatieve onsterfelijkheid (*enabling replicative immortality*) *(studietip)*",
+  "misvatting": "Telomeren verkorten omdat telomerase bij elke celdeling een stukje afbreekt.",
+  "juist": "Telomeren verkorten omdat het DNA-polymerase het allerlaatste stukje van de streng niet kan kopiëren (eindreplicatieprobleem).",
+  "waarom": "Telomerase is net het enzym dat telomeren verlengt, en komt niet voor in somatische cellen.",
+  "familie": "telomeer-telomerase-alt",
+  "sectie": "on4-hallmark-replicatieve-onsterfelijkheid"
+ },
+ {
+  "id": "on-mis-h4-05",
+  "hoofdstuk": 4,
+  "kop": "Hallmark: replicatieve onsterfelijkheid (*enabling replicative immortality*) *(studietip)*",
+  "misvatting": "Telomerase is in alle cellen actief, daarom kunnen alle cellen onbeperkt delen.",
+  "juist": "Telomerase komt onder fysiologische omstandigheden enkel in kiemcellen tot expressie, niet in somatische cellen.",
+  "waarom": "Daarom is het aantal celdelingen van een somatische cel beperkt (moleculaire klok).",
+  "familie": "telomeer-telomerase-alt",
+  "sectie": "on4-hallmark-replicatieve-onsterfelijkheid"
+ },
+ {
+  "id": "on-mis-h4-06",
+  "hoofdstuk": 4,
+  "kop": "Hallmark: replicatieve onsterfelijkheid (*enabling replicative immortality*) *(studietip)*",
+  "misvatting": "Telomeeronderhoud in tumoren gebeurt altijd via telomerase.",
+  "juist": "De meeste carcinomen reactiveren telomerase, maar veel mesenchymale en neuro-epitheliale kankers (bv. sarcomen) gebruiken ALT via homologe recombinatie.",
+  "waarom": "ALT is telomerase-onafhankelijk.",
+  "familie": "telomeer-telomerase-alt",
+  "sectie": "on4-hallmark-replicatieve-onsterfelijkheid"
+ },
+ {
+  "id": "on-mis-h4-07",
+  "hoofdstuk": 4,
+  "kop": "Hallmark: replicatieve onsterfelijkheid (*enabling replicative immortality*) *(studietip)*",
+  "misvatting": "Telomeererosie vóór de activatie van TERT of ALT is altijd goed, want de cel bereikt haar limiet.",
+  "juist": "Telomeererosie vóór de activatie van TERT of ALT bevordert chromosomale instabiliteit en selectie.",
+  "waarom": "In voorloperletsels kan verkorting beschermen, maar bij verlies van TP53 blijven chromosomale afwijkingen behouden en werkt de verkorting oncogeen.",
+  "letop": "ON4-LO2",
+  "familie": "telomeer-telomerase-alt",
+  "sectie": "on4-hallmark-replicatieve-onsterfelijkheid"
+ },
+ {
+  "id": "on-mis-h4-08",
+  "hoofdstuk": 4,
+  "kop": "Hallmark: weerstand tegen geprogrammeerde celdood (*resisting cell death*) *(studietip)*",
+  "misvatting": "Cytochroom c in het cytoplasma betekent dat de cel gezond is.",
+  "juist": "Het vrijkomen van cytochroom c in het cytoplasma is een pro-apoptotisch signaal dat de caspasen activeert.",
+  "waarom": "Het lek ontstaat doordat BAX/BAK het mitochondriaal membraan permeabel maken; BCL2 voorkomt dat.",
+  "familie": "bcl2-familie",
+  "sectie": "on4-hallmark-weerstand-tegen-geprogrammeerde"
+ },
+ {
+  "id": "on-mis-h4-09",
+  "hoofdstuk": 4,
+  "kop": "Hallmark: weerstand tegen geprogrammeerde celdood (*resisting cell death*) *(studietip)*",
+  "misvatting": "BCL2 is een pro-apoptotisch eiwit; BAX en BAK beschermen het mitochondrion.",
+  "juist": "BCL2 is anti-apoptotisch (beschermer van het mitochondrion), BAX en BAK zijn pro-apoptotisch (ze breken het open).",
+  "waarom": "Ezelsbruggetje: BCL2 = beschermer, BAX/BAK = breken.",
+  "familie": "bcl2-familie",
+  "sectie": "on4-hallmark-weerstand-tegen-geprogrammeerde"
+ },
+ {
+  "id": "on-mis-h4-10",
+  "hoofdstuk": 4,
+  "kop": "Hallmark: weerstand tegen geprogrammeerde celdood (*resisting cell death*) *(studietip)*",
+  "misvatting": "BH3-only-eiwitten zijn de effectoren van apoptose.",
+  "juist": "BH3-only-eiwitten zijn sensoren van schade: ze remmen BCL2 en activeren BAX/BAK. De effectoren zijn de caspasen.",
+  "waarom": "Sensor, regulator en effector zijn verschillende lagen in de keten.",
+  "familie": "bcl2-familie",
+  "sectie": "on4-hallmark-weerstand-tegen-geprogrammeerde"
+ },
+ {
+  "id": "on-mis-h4-11",
+  "hoofdstuk": 4,
+  "kop": "Hallmark: weerstand tegen geprogrammeerde celdood (*resisting cell death*) *(studietip)*",
+  "misvatting": "Bij DNA-schade verloopt apoptose via de extrinsieke route.",
+  "juist": "Bij DNA-schade loopt apoptose via TP53 en de BH3-only-eiwitten: de intrinsieke (mitochondriale) route.",
+  "waarom": "De intrinsieke route is die je moet kennen.",
+  "familie": "bcl2-familie",
+  "sectie": "on4-hallmark-weerstand-tegen-geprogrammeerde"
+ },
+ {
+  "id": "on-mis-h4-12",
+  "hoofdstuk": 4,
+  "kop": "Hallmark: weerstand tegen geprogrammeerde celdood (*resisting cell death*) *(studietip)*",
+  "misvatting": "Bij folliculair lymfoom komt BCL2 naast een IgA-promotor te liggen.",
+  "juist": "Bij folliculair lymfoom (t(14;18)) komt BCL2 naast het IGH-gen (immunoglobuline zware keten, chromosoom 14) onder een sterke promotor.",
+  "waarom": "De opname klinkt als IgA, maar de dia zegt IGH; het resultaat is overexpressie van BCL2.",
+  "letop": "ON4-LO3",
+  "sectie": "on4-hallmark-weerstand-tegen-geprogrammeerde"
+ },
+ {
+  "id": "on-mis-h4-13",
+  "hoofdstuk": 4,
+  "kop": "Hallmark: weerstand tegen geprogrammeerde celdood (*resisting cell death*) *(studietip)*",
+  "misvatting": "Voor de volledige uitval van TP53 volstaat het dat één allel gemuteerd is.",
+  "juist": "Typisch verliest de tumorcel eerst één allel (mutatie) en later het tweede wild-type allel; pas dan is de functie volledig weg.",
+  "waarom": "In somatische tumoren ligt ± 80 % van de missense-mutaties in het DNA-bindend domein.",
+  "sectie": "on4-hallmark-weerstand-tegen-geprogrammeerde"
+ },
+ {
+  "id": "on-mis-h4-14",
+  "hoofdstuk": 4,
+  "kop": "Hallmark: weerstand tegen geprogrammeerde celdood (*resisting cell death*) *(studietip)*",
+  "misvatting": "Apoptose en necrose zijn hetzelfde: beide geven een ontstekingsreactie.",
+  "juist": "Bij apoptose is er geen ontstekingsreactie, bij necrose barst de cel open en komt er een inflammatoire respons.",
+  "waarom": "Fagocyten ruimen de apoptotische lichaampjes op zonder dat celinhoud vrijkomt.",
+  "familie": "celdoodvormen",
+  "sectie": "on4-hallmark-weerstand-tegen-geprogrammeerde"
+ },
+ {
+  "id": "on-mis-h4-15",
+  "hoofdstuk": 4,
+  "kop": "Hallmark: weerstand tegen geprogrammeerde celdood (*resisting cell death*) *(studietip)*",
+  "misvatting": "Necrose is voor een tumor altijd gunstig, want er zijn minder tumorcellen.",
+  "juist": "Necrose is dubbelzinnig: de inflammatoire respons met rekrutering van inflammatoire cellen kan tumorigenese bevorderen.",
+  "waarom": "Het effect hangt dus af van de balans tussen celverlies en inflammatie.",
+  "familie": "celdoodvormen",
+  "sectie": "on4-hallmark-weerstand-tegen-geprogrammeerde"
+ },
+ {
+  "id": "on-mis-h4-16",
+  "hoofdstuk": 4,
+  "kop": "Hallmark: bloedvaten induceren of benutten (*inducing or accessing vasculature*) *(studietip)*",
+  "misvatting": "Tumorvaten zijn robuuster dan normale vaten, met meer pericyten en een intact basaalmembraan.",
+  "juist": "Tumorvaten zijn kronkelig, zonder pericyten, met onderbroken of afwezig basaalmembraan en verbrede verbindingen: de permeabiliteit is verhoogd.",
+  "waarom": "Doordat de stimulatie blijft, zijn de neovaten slecht, met zones van hypoxie ondanks angiogenese.",
+  "sectie": "on4-hallmark-bloedvaten-induceren-of"
+ },
+ {
+  "id": "on-mis-h4-17",
+  "hoofdstuk": 4,
+  "kop": "Hallmark: bloedvaten induceren of benutten (*inducing or accessing vasculature*) *(studietip)*",
+  "misvatting": "Bevacizumab bindt de VEGF-receptor op endotheelcellen.",
+  "juist": "Bevacizumab is een monoklonaal antilichaam dat VEGF (het ligand) bindt en zo de binding aan de receptor verhindert.",
+  "waarom": "De receptoren VEGFR1-2-3 zitten op endotheelcellen, maar bevacizumab richt zich tegen het ligand.",
+  "familie": "doelgerichte-geneesmiddelen",
+  "sectie": "on4-hallmark-bloedvaten-induceren-of"
+ },
+ {
+  "id": "on-mis-h4-18",
+  "hoofdstuk": 4,
+  "kop": "Hallmark: bloedvaten induceren of benutten (*inducing or accessing vasculature*) *(studietip)*",
+  "misvatting": "Een tumor groeit altijd via angiogenese; angiogeneseremming volstaat dus altijd.",
+  "juist": "Tumoren kunnen ook groeien langs bestaande bloedvaten (vasculaire co-optie), zonder angiogenese uit te lokken.",
+  "waarom": "Daarom heet de hallmark nu 'bloedvaten induceren of benutten'; angiogenese remmen alleen is soms niet voldoende.",
+  "familie": "angiogenese-co-optie",
+  "sectie": "on4-hallmark-bloedvaten-induceren-of"
+ },
+ {
+  "id": "on-mis-h4-19",
+  "hoofdstuk": 4,
+  "kop": "Hallmark: ontregeld cellulair metabolisme (*deregulating cellular metabolism*) *(studietip)*",
+  "misvatting": "Het Warburg-effect betekent dat tumorcellen enkel glycolyse gebruiken omdat ze geen zuurstof hebben.",
+  "juist": "Het Warburg-effect is aerobe glycolyse: de tumorcel kiest glycolyse ook mét zuurstof.",
+  "waarom": "Het levert minder ATP maar veel tussenproducten voor biosynthese; volgens 2026 zijn veel tumorcellen metabole hybriden.",
+  "familie": "metabole-begrippen",
+  "sectie": "on4-hallmark-ontregeld-cellulair-metabolisme"
+ },
+ {
+  "id": "on-mis-h4-20",
+  "hoofdstuk": 4,
+  "kop": "Hallmark: ontregeld cellulair metabolisme (*deregulating cellular metabolism*) *(studietip)*",
+  "misvatting": "Het metabolisme en de epigenetica van een tumorcel staan los van elkaar.",
+  "juist": "Metabole routes en epigenetica hangen samen: een oncometaboliet (2-hydroxyglutaraat bij gemuteerd IDH) kan het epigenoom ontregelen.",
+  "waarom": "Dit is een voorbeeld van een hallmark met hallmark-overstijgende werking.",
+  "letop": "ON4-LO4",
+  "familie": "epigenetica",
+  "sectie": "on4-hallmark-ontregeld-cellulair-metabolisme"
+ },
+ {
+  "id": "on-mis-h4-21",
+  "hoofdstuk": 4,
+  "kop": "Hallmark: ontregeld cellulair metabolisme (*deregulating cellular metabolism*) *(studietip)*",
+  "misvatting": "Gemuteerd IDH maakt meer α-ketoglutaraat en geeft hypomethylering.",
+  "juist": "Gemuteerd IDH (gain-of-function) maakt 2-hydroxyglutaraat, dat de demethylasen remt: hypermethylering.",
+  "waarom": "Ivosidenib remt specifiek gemuteerd IDH1.",
+  "familie": "metabole-begrippen",
+  "sectie": "on4-hallmark-ontregeld-cellulair-metabolisme"
+ },
+ {
+  "id": "on-mis-h4-22",
+  "hoofdstuk": 4,
+  "kop": "Hallmark: fenotypische plasticiteit ontsluiten (*unlocking phenotypic plasticity*)",
+  "misvatting": "Terminale differentiatie is een mechanisme dat tumorcellen gebruiken om te groeien.",
+  "juist": "Terminale differentiatie is een barrière tegen tumortransformatie; de tumorcel moet ze omzeilen.",
+  "waarom": "Eens gedifferentieerd is verdere groei niet meer mogelijk; de tumorcel gebruikt dedifferentiatie, geblokkeerde differentiatie of transdifferentiatie.",
+  "familie": "differentiatie",
+  "sectie": "on4-hallmark-fenotypische-plasticiteit-ontsluiten"
+ },
+ {
+  "id": "on-mis-h4-23",
+  "hoofdstuk": 4,
+  "kop": "Faciliterend kenmerk 1: verlies van genomische integriteit (*genomic instability*) *(studietip)*",
+  "misvatting": "De genen die de genomische stabiliteit bewaken heten 'critical genes' en het MMR-complex bevat MSA2 en MSA6.",
+  "juist": "Het zijn caretaker-genen en het MMR-complex bevat MLH1, PMS2, MSH2 en MSH6.",
+  "waarom": "De transcriptie van de opname klinkt verkeerd; de vaktermen zijn caretaker en MSH2/MSH6.",
+  "letop": "ON4-LO5",
+  "familie": "dna-herstel",
+  "sectie": "on4-faciliterend-kenmerk-1-verlies"
+ },
+ {
+  "id": "on-mis-h4-24",
+  "hoofdstuk": 4,
+  "kop": "Faciliterend kenmerk 1: verlies van genomische integriteit (*genomic instability*) *(studietip)*",
+  "misvatting": "Genomische instabiliteit voorkomt de cumulatie van mutaties in een tumor.",
+  "juist": "Ze verhoogt de snelheid van mutatieverwerving en bevordert zo het verwerven van de andere hallmarks.",
+  "waarom": "Hoe meer mutaties, hoe groter de statistische kans op een oncogene mutatie.",
+  "sectie": "on4-faciliterend-kenmerk-1-verlies"
+ },
+ {
+  "id": "on-mis-h4-25",
+  "hoofdstuk": 4,
+  "kop": "Faciliterend kenmerk 1: verlies van genomische integriteit (*genomic instability*) *(studietip)*",
+  "misvatting": "Tumortransformatie vereist slechts 1 tot 3 mutaties.",
+  "juist": "Tumortransformatie is een meerstappenproces dat een groot aantal mutaties vereist.",
+  "waarom": "Klonale evolutie: reeks klonale expansies na toevallig verworven 'enabling' genotypes.",
+  "sectie": "on4-faciliterend-kenmerk-1-verlies"
+ },
+ {
+  "id": "on-mis-h4-26",
+  "hoofdstuk": 4,
+  "kop": "Voorbeeld 1: mismatch-repairdeficiëntie (MMR)",
+  "misvatting": "MMR-deficiëntie komt alleen voor bij het erfelijke Lynch-syndroom.",
+  "juist": "MMRd komt ook sporadisch voor bij colorectale, endometrium- en maagadenocarcinomen.",
+  "waarom": "Lynch (HNPCC) is de erfelijke vorm door een kiembaan-loss-of-function-mutatie in MLH1 of MSH2.",
+  "familie": "dna-herstel",
+  "sectie": "on4-voorbeeld-1-mismatch-repairdeficientie"
+ },
+ {
+  "id": "on-mis-h4-27",
+  "hoofdstuk": 4,
+  "kop": "Voorbeeld 1: mismatch-repairdeficiëntie (MMR)",
+  "misvatting": "Bij MMRd colorectaal carcinoom werkt 5-fluorouracil extra goed en is immunotherapie nutteloos.",
+  "juist": "Bij MMRd colorectaal carcinoom geeft 5-FU geen overlevingsvoordeel, en de tumor is gevoeliger voor immunotherapie door meer neoantigenen.",
+  "waarom": "De vele mutaties maken de tumor immunogeen; de prognose is beter.",
+  "sectie": "on4-voorbeeld-1-mismatch-repairdeficientie"
+ },
+ {
+  "id": "on-mis-h4-28",
+  "hoofdstuk": 4,
+  "kop": "Voorbeeld 1: mismatch-repairdeficiëntie (MMR)",
+  "misvatting": "Microsatellieten behouden hun lengte bij MMR-deficiëntie.",
+  "juist": "Bij MMR-deficiëntie varieert de lengte van de microsatellieten willekeurig (MSI); bij intacte MMR blijft ze constant.",
+  "waarom": "MSI is een indirect teken van een defect in de MMR-genen.",
+  "familie": "dna-herstel",
+  "sectie": "on4-voorbeeld-1-mismatch-repairdeficientie"
+ },
+ {
+  "id": "on-mis-h4-29",
+  "hoofdstuk": 4,
+  "kop": "Voorbeeld 2: BRCA1/BRCA2",
+  "misvatting": "PARP herstelt dubbelstrengsbreuken en BRCA1/2 herstellen enkelstrengsbreuken.",
+  "juist": "PARP herstelt enkelstrengsbreuken; BRCA1/2 herstellen dubbelstrengsbreuken via homologe recombinatie.",
+  "waarom": "Daarom werkt de combinatie PARP-remmer + BRCA-defect dodelijk (synthetic lethality).",
+  "familie": "dna-herstel",
+  "sectie": "on4-voorbeeld-2-brca1-brca2"
+ },
+ {
+  "id": "on-mis-h4-30",
+  "hoofdstuk": 4,
+  "kop": "Voorbeeld 2: BRCA1/BRCA2",
+  "misvatting": "Olaparib doodt alle cellen, ook gezonde cellen met intacte BRCA1/2, even efficiënt.",
+  "juist": "Olaparib is selectief: in gezonde cellen worden de dubbelstrengsbreuken via BRCA1/2 hersteld, in BRCA-deficiënte tumorcellen niet.",
+  "waarom": "Twee slechte reparaties tegelijk is dodelijk, alleen in de tumorcel.",
+  "familie": "doelgerichte-geneesmiddelen",
+  "sectie": "on4-voorbeeld-2-brca1-brca2"
+ },
+ {
+  "id": "on-mis-h4-31",
+  "hoofdstuk": 4,
+  "kop": "Faciliterend kenmerk 2: niet-mutationele epigenetische herprogrammering",
+  "misvatting": "Epigenetische veranderingen zijn mutaties in de DNA-sequentie.",
+  "juist": "Epigenetische veranderingen wijzigen de genexpressie zonder de DNA-sequentie te veranderen.",
+  "waarom": "Wel kunnen mutaties in genen van de chromatinearchitectuur (bv. IDH) epigenetische herprogrammering veroorzaken (mutationele vorm).",
+  "familie": "epigenetica",
+  "sectie": "on4-faciliterend-kenmerk-2-niet"
+ },
+ {
+  "id": "on-mis-h4-32",
+  "hoofdstuk": 4,
+  "kop": "Faciliterend kenmerk 3: innervatie",
+  "misvatting": "Innervatie van een tumor is hetzelfde als perineurale invasie.",
+  "juist": "Innervatie is meer dan perineurale invasie: axonen moduleren actief kankercellen en andere TME-cellen, ook als de cellen niet langs een zenuw lopen.",
+  "waarom": "Perineurale invasie is de klassieke vorm en geeft locoregionale verspreiding.",
+  "sectie": "on4-faciliterend-kenmerk-3-innervatie"
+ },
+ {
+  "id": "on-mis-h4-33",
+  "hoofdstuk": 4,
+  "kop": "Faciliterend kenmerk 3: innervatie",
+  "misvatting": "Zenuwen bevorderen tumoren altijd.",
+  "juist": "De context is bepalend: neuronale effecten kunnen tumorbevorderend of tumorremmend zijn.",
+  "waarom": "Communicatie loopt bovendien in beide richtingen.",
+  "letop": "ON4-LO6",
+  "sectie": "on4-faciliterend-kenmerk-3-innervatie"
+ },
+ {
+  "id": "on-mis-h5-01",
+  "hoofdstuk": 5,
+  "kop": "Het pathologieverslag deel 1: wat is een tumor? (tumortype) *(studietip)*",
+  "misvatting": "Als een tumor niet precies beantwoordt aan de beschrijving in het handboek, is het geen kwaadaardige tumor.",
+  "juist": "Tumoren houden zich niet altijd aan de boeken (CAVE: tumors don't read books); atypische beelden komen voor, dus blijf alert.",
+  "waarom": "De classificatie is het basiswerk, maar de realiteit kent uitzonderingen.",
+  "letop": "ON5-LO1",
+  "sectie": "on5-pathologieverslag-deel-1-wat"
+ },
+ {
+  "id": "on-mis-h5-02",
+  "hoofdstuk": 5,
+  "kop": "Het pathologieverslag deel 2: biologisch gedrag (goed- of kwaadaardig) *(studietip)*",
+  "misvatting": "Een goedaardige tumor is altijd onschuldig.",
+  "juist": "Goedaardig is niet altijd onschuldig: ze kan bloeden of een vitaal orgaan (hersenen, hart, luchtweg) afsluiten.",
+  "waarom": "Gedrag en locatie bepalen het gevaar, niet enkel het woord goedaardig.",
+  "letop": "ON5-LO2",
+  "familie": "benigne-maligne",
+  "sectie": "on5-pathologieverslag-deel-2-biologisch"
+ },
+ {
+  "id": "on-mis-h5-03",
+  "hoofdstuk": 5,
+  "kop": "Het pathologieverslag deel 2: biologisch gedrag (goed- of kwaadaardig) *(studietip)*",
+  "misvatting": "Kwaadaardige tumoren metastaseren soms; goedaardige nooit.",
+  "juist": "Kwaadaardige tumoren metastaseren frequent; goedaardige nooit tot zeer zeldzaam (uitzonderingen in weke delen en CZS).",
+  "waarom": "De dia bevatte hier een fout; let op het woord frequent en op de zeldzame uitzonderingen.",
+  "letop": "ON5-LO2",
+  "familie": "benigne-maligne",
+  "sectie": "on5-pathologieverslag-deel-2-biologisch"
+ },
+ {
+  "id": "on-mis-h5-04",
+  "hoofdstuk": 5,
+  "kop": "Het pathologieverslag deel 2: biologisch gedrag (goed- of kwaadaardig) *(studietip)*",
+  "misvatting": "Invasie (doorbraak van het basaalmembraan) kan je bij elke kwaadaardige tumor op dezelfde manier definiëren.",
+  "juist": "De definitie via het basaalmembraan werkt enkel bij carcinomen; lymfocyten en mesenchymale cellen hebben geen basaalmembraan.",
+  "waarom": "Bij lymfomen en sarcomen geldt die definitie niet echt.",
+  "letop": "ON5-LO3",
+  "familie": "in-situ-invasief",
+  "sectie": "on5-pathologieverslag-deel-2-biologisch"
+ },
+ {
+  "id": "on-mis-h5-05",
+  "hoofdstuk": 5,
+  "kop": "Het fenotype, op weefsel- en celniveau",
+  "misvatting": "Een omkapselde tumor is goedaardig.",
+  "juist": "Een kapsel alleen volstaat niet: ook kwaadaardige tumoren (bv. hepatocellulair carcinoom) kunnen omkapseld zijn, en een kapsel kan doorbroken worden door invasieve strengen.",
+  "waarom": "Kijk naar de invasie; algemene regels hebben uitzonderingen.",
+  "letop": "ON5-LO4",
+  "familie": "benigne-maligne",
+  "sectie": "on5-fenotype-weefsel-celniveau"
+ },
+ {
+  "id": "on-mis-h5-06",
+  "hoofdstuk": 5,
+  "kop": "Dysplasie en carcinoma in situ",
+  "misvatting": "Een sarcoom of lymfoom kan ook in situ zijn.",
+  "juist": "In situ geldt alleen voor epitheliale tumoren met een basaalmembraan; sarcomen en lymfomen hebben geen in-situcomponent.",
+  "waarom": "In situ = pre-invasief = basaalmembraan nog intact.",
+  "letop": "ON5-LO5",
+  "familie": "in-situ-invasief",
+  "sectie": "on5-dysplasie-carcinoma-situ"
+ },
+ {
+  "id": "on-mis-h5-07",
+  "hoofdstuk": 5,
+  "kop": "Differentiatiegraad",
+  "misvatting": "Een sterk anaplastische tumor herken je onder de microscoop meteen aan zijn oorsprong.",
+  "juist": "Hoe minder gedifferentieerd en hoe anaplastischer, hoe minder de tumor zijn identiteit toont; IHC en moleculaire analyse zijn nodig.",
+  "waarom": "Anaplastische melanomen, carcinomen, lymfomen en sarcomen kunnen er identiek uitzien.",
+  "letop": "ON5-LO6",
+  "familie": "graad-stadium",
+  "sectie": "on5-differentiatiegraad"
+ },
+ {
+  "id": "on-mis-h5-08",
+  "hoofdstuk": 5,
+  "kop": "Het pathologieverslag deel 4: stadiëring (TNM) *(studietip)*",
+  "misvatting": "Een hooggradige tumor is altijd stadium IV.",
+  "juist": "Graad (hoe kwaadaardig de cellen eruitzien) en stadium (hoe ver de ziekte reikt) zijn onafhankelijk: een graad 3-tumor kan stadium I zijn en een graad 1-tumor stadium IV.",
+  "waarom": "Gradering ≠ stadiëring.",
+  "letop": "ON5-LO7",
+  "familie": "graad-stadium",
+  "sectie": "on5-pathologieverslag-deel-4-stadiering"
+ },
+ {
+  "id": "on-mis-h5-09",
+  "hoofdstuk": 5,
+  "kop": "Cytopathologie *(studietip)*",
+  "misvatting": "Met een uitstrijkje kan je ook zien of een carcinoom invasief is.",
+  "juist": "Via cytologie kan je nooit invasie bepalen: er is geen basaalmembraan en geen stroma.",
+  "waarom": "Daarvoor is histologie nodig.",
+  "letop": "ON5-LO8",
+  "familie": "cytologie-histologie",
+  "sectie": "on5-cytopathologie"
+ },
+ {
+  "id": "on-mis-h5-10",
+  "hoofdstuk": 5,
+  "kop": "Cytopathologie *(studietip)*",
+  "misvatting": "Cytologie is de beste keuze voor de diagnose van een lymfoom of sarcoom omdat ze snel en weinig invasief is.",
+  "juist": "Cytologie is niet het beste onderzoek voor lymfoom- of sarcoomdiagnostiek: daarvoor is de architectuur van het weefsel nodig.",
+  "waarom": "Snel en weinig invasief is een voordeel, geen garantie op een diagnose.",
+  "letop": "ON5-LO8",
+  "familie": "cytologie-histologie",
+  "sectie": "on5-cytopathologie"
+ },
+ {
+  "id": "on-mis-h5-11",
+  "hoofdstuk": 5,
+  "kop": "Het pathologieverslag deel 1: wat is een tumor? (tumortype) *(studietip)*",
+  "misvatting": "Hypertrofie en hyperplasie zijn allebei een toename van het aantal cellen.",
+  "juist": "Hypertrofie = toename van het celvolume; hyperplasie = toename van het aantal cellen. Beide zijn gecontroleerd en géén neoplasie.",
+  "waarom": "Volume versus aantal.",
+  "familie": "hypertrofie-hyperplasie",
+  "sectie": "on5-pathologieverslag-deel-1-wat"
+ },
+ {
+  "id": "on-mis-h5-12",
+  "hoofdstuk": 5,
+  "kop": "Het pathologieverslag deel 1: wat is een tumor? (tumortype) *(studietip)*",
+  "misvatting": "Een hamartoom is matuur weefsel op een plaats waar het normaal niet voorkomt.",
+  "juist": "Dat is een choristoom (ectopie). Een hamartoom is een goedaardige karikaturale verhouding van normaal aanwezige weefselcomponenten.",
+  "waarom": "Verkeerde plaats (choristoom) versus verkeerde verhouding (hamartoom); teratoom heeft weefsel uit meerdere kiembladen.",
+  "familie": "oma-geen-tumor",
+  "sectie": "on5-pathologieverslag-deel-1-wat"
+ },
+ {
+  "id": "on-mis-h5-13",
+  "hoofdstuk": 5,
+  "kop": "Het pathologieverslag deel 1: wat is een tumor? (tumortype) *(studietip)*",
+  "misvatting": "Tumor, neoplasie en kanker zijn volledig synoniem en altijd kwaadaardig.",
+  "juist": "Tumor en neoplasie kunnen goed- of kwaadaardig zijn; kanker is per definitie kwaadaardig.",
+  "waarom": "Enkel kanker = maligne.",
+  "familie": "tumor-neoplasie-kanker",
+  "sectie": "on5-pathologieverslag-deel-1-wat"
+ },
+ {
+  "id": "on-mis-h5-14",
+  "hoofdstuk": 5,
+  "kop": "Het fenotype, op weefsel- en celniveau",
+  "misvatting": "Anisokaryose en pleiomorfie zijn hetzelfde.",
+  "juist": "Anisokaryose = ongelijke vorm en grootte van de kernen; pleiomorfie = onderlinge veelvormigheid van de cellen; anaplasie = verlies van celfunctiespecifieke kenmerken; atypie = structurele abnormaliteit van een cel.",
+  "waarom": "Kern versus cel versus functieverlies.",
+  "familie": "celniveau",
+  "sectie": "on5-fenotype-weefsel-celniveau"
+ },
+ {
+  "id": "on-mis-h5-15",
+  "hoofdstuk": 5,
+  "kop": "Histopathologie *(studietip)*",
+  "misvatting": "Een vriescoupe geeft dezelfde kwaliteit als FFPE maar sneller.",
+  "juist": "Een vriescoupe (< 1 uur) is een compromis: vriesartefacten (gekraakte kernen) en suboptimale cytomorfologie; FFPE (24-48 uur) is optimaal.",
+  "waarom": "Tijd tegenover kwaliteit.",
+  "familie": "ffpe-vers",
+  "sectie": "on5-histopathologie"
+ },
+ {
+  "id": "on-mis-h5-16",
+  "hoofdstuk": 5,
+  "kop": "Dysplasie en carcinoma in situ",
+  "misvatting": "Carcinoma in situ is CIN 1.",
+  "juist": "CIN 1 is laaggradig (± een derde van de dikte); CIN 3 (volledige dikte) is synoniem van carcinoma in situ.",
+  "waarom": "Hoe dikker de dysplasie, hoe hoger de CIN.",
+  "familie": "cin",
+  "sectie": "on5-dysplasie-carcinoma-situ"
+ },
+ {
+  "id": "on-mis-h5-17",
+  "hoofdstuk": 5,
+  "kop": "Beperkingen: CAVE",
+  "misvatting": "De graad en differentiatie van een tumor kunnen we altijd uit de biopsie met zekerheid afleiden.",
+  "juist": "Een biopsie is een heel klein stuk (sampling bias); prognose voorspellen is een statistische oefening, en differentiatie is niet automatisch gelijk aan histogenese.",
+  "waarom": "Het verslag van biopsie en resectie kan verschillen.",
+  "sectie": "on5-beperkingen-cave"
+ },
+ {
+  "id": "on-mis-h5-18",
+  "hoofdstuk": 5,
+  "kop": "Histopathologie *(studietip)*",
+  "misvatting": "Een negatieve punchbiopsie sluit een tumor uit.",
+  "juist": "Kleine stalen kunnen vals-negatief zijn; een incisiebiopsie (meer weefsel) toonde bij een litteken alsnog een melanoom.",
+  "waarom": "Meer weefsel = minder kans op vals-negatief.",
+  "familie": "cytologie-histologie",
+  "sectie": "on5-histopathologie"
+ },
+ {
+  "id": "on-mis-h5-19",
+  "hoofdstuk": 5,
+  "kop": "Tissue is the issue: de juiste staalname",
+  "misvatting": "De diagnose hangt enkel af van de patholoog; de afname van het staal speelt geen rol.",
+  "juist": "Tissue is the issue: een diagnose is nooit beter dan het weefsel en de klinische informatie (garbage in, garbage out); vraag advies vóór de staalname.",
+  "waarom": "Goede staalname en goed ingevuld aanvraagformulier zijn cruciaal.",
+  "sectie": "on5-tissue-is-the-issue"
+ },
+ {
+  "id": "on-mis-h5-20",
+  "hoofdstuk": 5,
+  "kop": "Het pathologieverslag deel 4: stadiëring (TNM) *(studietip)*",
+  "misvatting": "cTNM en pTNM zijn altijd gelijk.",
+  "juist": "Ze zijn niet noodzakelijk gelijk; bij een discrepantie zoek je de oorzaak en overleg je bij twijfel met de patholoog.",
+  "waarom": "c = klinisch, p = pathologisch.",
+  "familie": "graad-stadium",
+  "sectie": "on5-pathologieverslag-deel-4-stadiering"
+ },
+ {
+  "id": "on-mis-h6-01",
+  "hoofdstuk": 6,
+  "kop": "Zorgpaden",
+  "misvatting": "PROM en PREM zijn hetzelfde: beide meten hoe tevreden de patiënt is over de zorg.",
+  "juist": "PROM = patient reported outcome measure (de uitkomst zoals de patiënt ze beleeft, bv. pijn of functie); PREM = patient reported experience measure (de ervaring van de zorg zelf).",
+  "waarom": "Het ene gaat over de uitkomst van de behandeling, het andere over de beleving van het zorgtraject (wachttijd, communicatie).",
+  "letop": "ON6-LO1",
+  "familie": "prom-prem",
+  "sectie": "on6-zorgpaden"
+ },
+ {
+  "id": "on-mis-h6-02",
+  "hoofdstuk": 6,
+  "kop": "Zorgpaden",
+  "misvatting": "Een zorgpad is een lijst van chirurgische technieken per tumortype.",
+  "juist": "Een zorgpad is een gestructureerde aanpak van diagnose en behandeling én nazorg, met per fase de rol van huisarts en ziekenhuis en de richtlijnen.",
+  "waarom": "Het gaat over organisatie van de zorg van begin tot einde, niet over technieken.",
+  "sectie": "on6-zorgpaden"
+ },
+ {
+  "id": "on-mis-h6-03",
+  "hoofdstuk": 6,
+  "kop": "Chirurgie bij oncologische complicaties",
+  "misvatting": "Patiënten worden goed ingelicht over alle complicaties van hun behandeling; bij bestraling is er niets bijzonders.",
+  "juist": "Patiënten klagen vaak dat iedereen hen informeerde over complicaties van chirurgie maar niemand over die van bestraling: daar moet meer bij stilgestaan worden.",
+  "waarom": "De prof benadrukt dit als reden om bestralingscomplicaties actiever te bespreken.",
+  "letop": "ON6-LO2",
+  "sectie": "on6-chirurgie-oncologische-complicaties"
+ },
+ {
+  "id": "on-mis-h6-04",
+  "hoofdstuk": 6,
+  "kop": "Chirurgie-geïnduceerde reacties: pre-, intra- en postoperatief",
+  "misvatting": "Bloedtransfusie veroorzaakt zeker een slechtere overleving; je mag dus nooit transfuseren.",
+  "juist": "De correlatie tussen aantal eenheden packed cells en overleving is mogelijk een associatie (zware ingreep bij slechte tumor) en niet noodzakelijk oorzakelijk; ijzersuppletie waar kan, transfusie als het moet.",
+  "waarom": "Associatie is geen causaliteit; transfusie wordt gegeven als het nodig is.",
+  "letop": "ON6-LO3",
+  "sectie": "on6-chirurgie-geinduceerde-reacties-pre"
+ },
+ {
+  "id": "on-mis-h6-05",
+  "hoofdstuk": 6,
+  "kop": "Neoadjuvante systeemtherapie",
+  "misvatting": "Neoadjuvante therapie is chemotherapie na de operatie om micrometastasen te behandelen.",
+  "juist": "Neoadjuvant = vóór de operatie; adjuvant = na de operatie (curatief gericht, op basis van pathologie).",
+  "waarom": "Het voorvoegsel neo- verwijst naar het tijdstip vóór de ingreep; ook immuno- en doelgerichte therapie vallen eronder.",
+  "familie": "neoadjuvant-adjuvant",
+  "sectie": "on6-neoadjuvante-systeemtherapie"
+ },
+ {
+  "id": "on-mis-h6-06",
+  "hoofdstuk": 6,
+  "kop": "Neoadjuvante systeemtherapie",
+  "misvatting": "Als een tumor tijdens neoadjuvante chemo doorgroeit, is dat een ramp zonder gevolgen voor het beleid.",
+  "juist": "Je ziet dan dat de tumor niet reageert en kan overschakelen op een andere therapie; dat kan bij primaire chirurgie niet omdat er geen meetbare tumor meer is.",
+  "waarom": "De meetbare tumor is juist een voordeel van neoadjuvante therapie.",
+  "sectie": "on6-neoadjuvante-systeemtherapie"
+ },
+ {
+  "id": "on-mis-h6-07",
+  "hoofdstuk": 6,
+  "kop": "Neoadjuvante systeemtherapie",
+  "misvatting": "Een volledige pathologische respons (pCR) heeft geen invloed op de prognose.",
+  "juist": "pCR geeft een betere overleving.",
+  "waarom": "pCR is prognostische informatie.",
+  "sectie": "on6-neoadjuvante-systeemtherapie"
+ },
+ {
+  "id": "on-mis-h6-08",
+  "hoofdstuk": 6,
+  "kop": "Multidisciplinaire oncologische zorg",
+  "misvatting": "Het MOC bespreekt alleen de moeilijke gevallen.",
+  "juist": "Elke nieuwe oncologische diagnose wordt case by case besproken.",
+  "waarom": "Het MOC is systematisch en wekelijks.",
+  "familie": "overleg-raadpleging",
+  "sectie": "on6-multidisciplinaire-oncologische-zorg"
+ },
+ {
+  "id": "on-mis-h6-09",
+  "hoofdstuk": 6,
+  "kop": "Multidisciplinaire oncologische zorg",
+  "misvatting": "Het MOC en de multidisciplinaire raadpleging zijn hetzelfde.",
+  "juist": "Het MOC is het overleg tussen zorgverleners; in de raadpleging ziet de patiënt per traject de belangrijkste zorgverlener.",
+  "waarom": "Twee verschillende momenten in het zorgtraject.",
+  "familie": "overleg-raadpleging",
+  "sectie": "on6-multidisciplinaire-oncologische-zorg"
+ },
+ {
+  "id": "on-mis-h6-10",
+  "hoofdstuk": 6,
+  "kop": "Multidisciplinaire oncologische zorg",
+  "misvatting": "Elke patiënt met dezelfde diagnose krijgt in het MOC hetzelfde plan.",
+  "juist": "Het plan is gepersonaliseerd: leeftijd en comorbiditeit tellen mee; een te zware chemo die de patiënt niet doorstaat leidt nooit tot de operatie.",
+  "waarom": "Doel van het MOC is een gepersonaliseerd plan.",
+  "sectie": "on6-multidisciplinaire-oncologische-zorg"
+ },
+ {
+  "id": "on-mis-h6-11",
+  "hoofdstuk": 6,
+  "kop": "Staging: cTNM en pTNM",
+  "misvatting": "Het M-stadium wordt na de operatie pathologisch bepaald op het resectiestuk.",
+  "juist": "Het M-stadium blijft klinisch, tenzij je een metastase biopteert.",
+  "waarom": "Het resectiestuk bevat de primaire tumor en klieren, niet de afstandsmetastasen.",
+  "familie": "c-p-staging",
+  "sectie": "on6-staging-ctnm-ptnm"
+ },
+ {
+  "id": "on-mis-h6-12",
+  "hoofdstuk": 6,
+  "kop": "Staging: cTNM en pTNM",
+  "misvatting": "Hematogene metastasering sluit curatieve behandeling niet uit; lymfogene wel.",
+  "juist": "Lymfogene metastasering naar locoregionale klierstations kan curatief aangepakt worden; hematogene maakt een curatieve aanpak bijna nooit mogelijk.",
+  "waarom": "Verwisseling van de twee routes.",
+  "familie": "lymfogeen-hematogeen",
+  "sectie": "on6-staging-ctnm-ptnm"
+ },
+ {
+  "id": "on-mis-h6-13",
+  "hoofdstuk": 6,
+  "kop": "Staging: cTNM en pTNM",
+  "misvatting": "Betere beeldvorming geeft altijd een correctere staging zonder nadelen.",
+  "juist": "Betere beeldvorming geeft upstaging, vals-positieven, bijkomend onderzoek en uitstel van therapie: risico op over- én understaging.",
+  "waarom": "Gevoeliger onderzoek vindt ook toevalsvondsten.",
+  "sectie": "on6-staging-ctnm-ptnm"
+ },
+ {
+  "id": "on-mis-h6-14",
+  "hoofdstuk": 6,
+  "kop": "Types van oncologische resectie",
+  "misvatting": "Salvagechirurgie is palliatief omdat de eerste behandeling gefaald heeft.",
+  "juist": "Salvage is chirurgie in een tweede tijd na falen van een niet-chirurgische aanpak, nog steeds met curatieve intentie.",
+  "waarom": "Het faillissement van de eerste aanpak verandert de intentie niet.",
+  "familie": "resectie-intentie",
+  "sectie": "on6-types-oncologische-resectie"
+ },
+ {
+  "id": "on-mis-h6-15",
+  "hoofdstuk": 6,
+  "kop": "Types van oncologische resectie",
+  "misvatting": "Debulking en curatieve resectie zijn hetzelfde, want beide verwijderen tumor.",
+  "juist": "Curatief: tumor beperkt tot één orgaan, cM0, vrije snederanden. Debulking: tumorload verkleinen als de tumor niet in zijn geheel weg kan.",
+  "waarom": "Debulking laat bewust tumor achter.",
+  "familie": "resectie-intentie",
+  "sectie": "on6-types-oncologische-resectie"
+ },
+ {
+  "id": "on-mis-h6-16",
+  "hoofdstuk": 6,
+  "kop": "Types van oncologische resectie",
+  "misvatting": "HIPEC en PIPAC zijn dezelfde techniek met een andere naam.",
+  "juist": "HIPEC is een operatie met spoelen van de buik met verwarmde chemotherapie; PIPAC is aërosol tijdens laparoscopie, niet verwarmd, minder zwaar en meestal palliatief.",
+  "waarom": "Verschil in verwarming, techniek, zwaarte en indicatie.",
+  "familie": "hipec-pipac",
+  "sectie": "on6-types-oncologische-resectie"
+ },
+ {
+  "id": "on-mis-h6-17",
+  "hoofdstuk": 6,
+  "kop": "Types van oncologische resectie",
+  "misvatting": "Preventieve chirurgie is enkel zinvol als de kanker al aanwezig is.",
+  "juist": "Preventieve chirurgie verwijdert gezond of precancereus weefsel bij quasi zekere kanker (BRCA, MEN2/RET, FAP).",
+  "waarom": "Bij BRCA daalt het risico van 60–80 % naar 1–2 %.",
+  "sectie": "on6-types-oncologische-resectie"
+ },
+ {
+  "id": "on-mis-h6-18",
+  "hoofdstuk": 6,
+  "kop": "Reconstructieve technieken",
+  "misvatting": "Een gesteelde flap en een vrije flap zijn hetzelfde.",
+  "juist": "Gesteelde flap: weefsel verplaatst met behoud van zijn bloedvoorziening (latissimus dorsi); vrije flap: bloedvaten worden doorgeknipt en elders heraangesloten (microchirurgie: DIEP, fibula).",
+  "waarom": "Het verschil zit in het al dan niet doorknippen van de bloedvaten.",
+  "familie": "flaps",
+  "sectie": "on6-reconstructieve-technieken"
+ },
+ {
+  "id": "on-mis-h6-19",
+  "hoofdstuk": 6,
+  "kop": "Reconstructieve technieken",
+  "misvatting": "Een borstprothese is levenslang en heeft nooit complicaties.",
+  "juist": "Een prothese kan kapselvorming, huidnecrose, lekkage of verplaatsing geven, moet bij infectie weg en wordt na 10–15 jaar vervangen.",
+  "waarom": "Eigen weefsel is complexer maar natuurlijker.",
+  "sectie": "on6-reconstructieve-technieken"
+ },
+ {
+  "id": "on-mis-h6-20",
+  "hoofdstuk": 6,
+  "kop": "Anatomisch versus niet-anatomisch",
+  "misvatting": "Een wigexcisie van de long is een anatomische resectie.",
+  "juist": "Anatomisch: volgens anatomische grenzen (segmentectomie, lobectomie, mastectomie); wigexcisie en brede excisie zijn niet-anatomisch.",
+  "waarom": "Een wig volgt geen anatomische grens.",
+  "familie": "anatomisch",
+  "sectie": "on6-anatomisch-versus-niet-anatomisch"
+ },
+ {
+  "id": "on-mis-h6-21",
+  "hoofdstuk": 6,
+  "kop": "Compartimentele resectie",
+  "misvatting": "Compartimentele resectie is een standaard voor carcinomen met in-situcomponent.",
+  "juist": "Het is vooral voor weke-delentumoren (sarcomen): tumor plus bijhorend compartiment en bloc.",
+  "waarom": "Sarcomen hebben geen in-situcomponent; de ingreep is voor agressieve sarcomen.",
+  "sectie": "on6-compartimentele-resectie"
+ },
+ {
+  "id": "on-mis-h6-22",
+  "hoofdstuk": 6,
+  "kop": "Snederanden: de R-classificatie",
+  "misvatting": "R1 betekent macroscopisch residuele tumor.",
+  "juist": "R1 = microscopisch; R2 = macroscopisch; R0 = geen residuele tumor.",
+  "waarom": "Ezelsbruggetje: R0 nul, R1 micro, R2 macro.",
+  "familie": "r-classificatie",
+  "sectie": "on6-snederanden-r-classificatie"
+ },
+ {
+  "id": "on-mis-h6-23",
+  "hoofdstuk": 6,
+  "kop": "Snederanden: de R-classificatie",
+  "misvatting": "R0 betekent dat de patiënt genezen is.",
+  "juist": "R0 betekent geen residuele tumor na de operatie (vrije snederanden), maar zegt niets over metastasen op afstand of over zeker genezing.",
+  "waarom": "R is een voorspeller van prognose, geen garantie.",
+  "familie": "r-classificatie",
+  "sectie": "on6-snederanden-r-classificatie"
+ },
+ {
+  "id": "on-mis-h6-24",
+  "hoofdstuk": 6,
+  "kop": "Snederanden: de R-classificatie",
+  "misvatting": "De marge die je neemt is voor alle tumoren dezelfde.",
+  "juist": "Melanoom: diepte (Breslow) belangrijker dan breedte; sarcoom ± 2 cm of meer; slokdarm zeer ruim (≥ 3,5 cm); borst ± 1 cm en no tumor on ink.",
+  "waarom": "De marge hangt af van tumortype en spreidingsgedrag.",
+  "sectie": "on6-snederanden-r-classificatie"
+ },
+ {
+  "id": "on-mis-h6-25",
+  "hoofdstuk": 6,
+  "kop": "Chirurgische toegangswegen",
+  "misvatting": "Open chirurgie heeft een betere oncologische uitkomst dan minimaal invasieve.",
+  "juist": "MIS geeft een gelijkwaardige of zelfs betere oncologische uitkomst; men is teruggekomen van het idee dat open beter is.",
+  "waarom": "Minder weefselschade en complicaties.",
+  "familie": "open-mis",
+  "sectie": "on6-chirurgische-toegangswegen"
+ },
+ {
+  "id": "on-mis-h6-26",
+  "hoofdstuk": 6,
+  "kop": "Chirurgische toegangswegen",
+  "misvatting": "Robotchirurgie is voor de patiënt beter dan laparoscopie.",
+  "juist": "Voor de meeste ingrepen is er geen aangetoond bijkomend voordeel voor de patiënt, wel hogere kost, geen tactiele feedback en langere operatietijd.",
+  "waarom": "Voordelen gelden vooral voor de chirurg (3D, ergonomie).",
+  "familie": "open-mis",
+  "sectie": "on6-chirurgische-toegangswegen"
+ },
+ {
+  "id": "on-mis-h6-27",
+  "hoofdstuk": 6,
+  "kop": "Metastasechirurgie",
+  "misvatting": "Bij elke metastase is chirurgie aangewezen omdat je de tumorload verlaagt.",
+  "juist": "Hematogene metastasering is een systeemziekte: meestal geen chirurgie; lymfogeen enkel in het drainagegebied; oligometastasen kunnen overwogen worden.",
+  "waarom": "Studies zijn tegenstrijdig en kampen met selectiebias.",
+  "familie": "lymfogeen-hematogeen",
+  "sectie": "on6-metastasechirurgie"
+ },
+ {
+  "id": "on-mis-h6-28",
+  "hoofdstuk": 6,
+  "kop": "Metastasechirurgie",
+  "misvatting": "Synchroon en metachroon verwijzen naar de plaats van de metastasen.",
+  "juist": "Synchroon = metastasen bij de diagnose; metachroon = tijdens de follow-up.",
+  "waarom": "Het gaat om timing.",
+  "familie": "synchroon-metachroon",
+  "sectie": "on6-metastasechirurgie"
+ },
+ {
+  "id": "on-mis-h6-29",
+  "hoofdstuk": 6,
+  "kop": "Hygiënische chirurgie",
+  "misvatting": "Hygiënische chirurgie is chirurgie om de tumor te genezen met steriele techniek.",
+  "juist": "Hygiënische chirurgie wordt toegepast als de patiënt niet meer genezen kan worden, bij ulcererende, bloedende, necrotische of stinkende tumoren.",
+  "waarom": "Het doel is comfort en hygiëne, niet genezing.",
+  "sectie": "on6-hygienische-chirurgie"
+ },
+ {
+  "id": "on-mis-h6-30",
+  "hoofdstuk": 6,
+  "kop": "Chirurgie-geïnduceerde reacties: pre-, intra- en postoperatief",
+  "misvatting": "Anesthesie heeft geen invloed op de oncologische uitkomst; alle technieken zijn gelijkwaardig.",
+  "juist": "Opiaten en gasanesthesie (sevofluraan) kunnen immuunverzwakkend werken; propofol (TIVA), loco-regionale anesthesie en COX-2-remmers zijn gunstiger; de meeste studies zijn niet conclusief.",
+  "waarom": "De redenering gaat over immuniteit en stress.",
+  "familie": "anesthesie",
+  "sectie": "on6-chirurgie-geinduceerde-reacties-pre"
+ },
+ {
+  "id": "on-mis-h6-31",
+  "hoofdstuk": 6,
+  "kop": "Chirurgie-geïnduceerde reacties: pre-, intra- en postoperatief",
+  "misvatting": "Een circulerende tumorcel vormt altijd een metastase.",
+  "juist": "Een CTC moet kunnen rusten, zelfonderhoudend zijn, differentiëren en een tumor vormen; zonder nisje lukt dat niet.",
+  "waarom": "CTC's nemen na chirurgie toe, maar dat hoeft geen probleem.",
+  "sectie": "on6-chirurgie-geinduceerde-reacties-pre"
+ },
+ {
+  "id": "on-mis-h6-32",
+  "hoofdstuk": 6,
+  "kop": "Chirurgie-geïnduceerde reacties: pre-, intra- en postoperatief",
+  "misvatting": "Hypothermie tijdens de operatie is gunstig voor de patiënt.",
+  "juist": "Hypothermie verhoogt catecholamines en immunosuppressie, verlaagt plaatjesfunctie en geeft een vicieuze cirkel; opwarmen (Bair Hugger).",
+  "waarom": "Beschermend effect bestaat niet.",
+  "sectie": "on6-chirurgie-geinduceerde-reacties-pre"
+ },
+ {
+  "id": "on-mis-h6-33",
+  "hoofdstuk": 6,
+  "kop": "ERAS-programma",
+  "misvatting": "ERAS betekent: zo lang mogelijk in bed blijven om te herstellen.",
+  "juist": "ERAS bevordert vroege mobilisatie, vroege orale voeding en vroeg verwijderen van katheters.",
+  "waarom": "Vroeg herstel is het principe.",
+  "sectie": "on6-eras-programma"
+ },
+ {
+  "id": "on-mis-h6-34",
+  "hoofdstuk": 6,
+  "kop": "Centralisatie van de oncologische zorg",
+  "misvatting": "Elk ziekenhuis moet alle kankeroperaties kunnen uitvoeren voor de patiënt dicht bij huis.",
+  "juist": "Pancreas-, slokdarm- en borstkankerzorg zijn bij wet gecentraliseerd; hoger volume geeft lagere mortaliteit.",
+  "waarom": "Practice makes perfect.",
+  "sectie": "on6-centralisatie-oncologische-zorg"
+ },
+ {
+  "id": "on-mis-h6-35",
+  "hoofdstuk": 6,
+  "kop": "Window of opportunity (WOO)",
+  "misvatting": "Het window of opportunity is de periode na de operatie waarin adjuvante therapie moet starten.",
+  "juist": "Het is het tijdsvenster tussen diagnose en start van de therapie, dat je kan benutten om nieuwe geneesmiddelen te bestuderen.",
+  "waarom": "WOO ligt vóór de therapie.",
+  "sectie": "on6-window-of-opportunity"
+ },
+ {
+  "id": "on-mis-h6-36",
+  "hoofdstuk": 6,
+  "kop": "\"Less is more\" (de-escalatie)",
+  "misvatting": "Less is more betekent dat alle patiënten minder chemotherapie krijgen om kosten te besparen.",
+  "juist": "Therapie wordt gespaard bij wie er geen voordeel van heeft, zonder verlies van oncologische uitkomst (bv. okselklieruitruiming vermijden via sentinelklierbiopsie).",
+  "waarom": "De-escalatie is patiëntgericht en gebaseerd op evidentie.",
+  "sectie": "on6-less-is-more"
+ },
+ {
+  "id": "on-mis-h6-37",
+  "hoofdstuk": 6,
+  "kop": "Locoregionaal herval",
+  "misvatting": "Een nieuwe letsel na eerdere bestraling is altijd op beeldvorming zichtbaar.",
+  "juist": "Een angiosarcoom na bestraling is enkel klinisch herkenbaar; triple diagnostiek (klinisch, radiologisch, histologisch) is nodig.",
+  "waarom": "Beeldvorming kan normaal zijn bij een agressief herval.",
+  "sectie": "on6-locoregionaal-herval"
+ },
+ {
+  "id": "on-mis-h7-01",
+  "hoofdstuk": 7,
+  "kop": "Fysica: ioniserende straling",
+  "misvatting": "Een MRI-scan gebruikt straling, dus is ze net als een CT-scan ioniserend.",
+  "juist": "MRI gebruikt radiogolven, die niet ioniserend zijn; X-stralen van CT en γ-stralen van kobalt-60 wel.",
+  "waarom": "ioniserend betekent genoeg energie (vanaf ± 10 eV) om een elektron uit een atoom te slaan.",
+  "letop": "ON7-LO1",
+  "familie": "ioniserend",
+  "sectie": "on7-fysica-ioniserende-straling"
+ },
+ {
+  "id": "on-mis-h7-02",
+  "hoofdstuk": 7,
+  "kop": "De 6 R's van de radiobiologie *(studietip)*",
+  "misvatting": "Er zijn vier R's en alle even belangrijk.",
+  "juist": "Er zijn zes R's: oorspronkelijk vier (repair, repopulatie, reoxygenatie, redistributie), later radiosensitiviteit en reactivatie; de nadruk ligt op repair, repopulatie en reoxygenatie.",
+  "waarom": "Redistributie is theoretisch en het abscopaal effect moet je niet kennen.",
+  "letop": "ON7-LO2",
+  "familie": "r6",
+  "sectie": "on7-6-r-s-radiobiologie"
+ },
+ {
+  "id": "on-mis-h7-03",
+  "hoofdstuk": 7,
+  "kop": "Wat is radiotherapie?",
+  "misvatting": "Radiotherapie is een systemische behandeling.",
+  "juist": "Ze is lokaal en niet-invasief.",
+  "waarom": "Systemische therapie (H8) is de derde pijler.",
+  "sectie": "on7-wat-is-radiotherapie"
+ },
+ {
+  "id": "on-mis-h7-04",
+  "hoofdstuk": 7,
+  "kop": "Fysica: ioniserende straling",
+  "misvatting": "Fotonen ioniseren rechtstreeks, protonen indirect.",
+  "juist": "Fotonen zijn indirect ioniserend (via vrijgemaakte elektronen), geladen deeltjes zoals protonen direct.",
+  "waarom": "geladen deeltjes hebben lading en ioniseren zelf.",
+  "familie": "stralingstypen",
+  "sectie": "on7-fysica-ioniserende-straling"
+ },
+ {
+  "id": "on-mis-h7-05",
+  "hoofdstuk": 7,
+  "kop": "Protontherapie",
+  "misvatting": "Protonen zijn zwaar en dus hoge-LET-straling die sterker werkt dan fotonen.",
+  "juist": "Protonen hebben een lage LET en dezelfde biologische werking; ze zijn preciezer in de diepte (Braggpiek).",
+  "waarom": "alfadeeltjes en koolstofionen hebben hoge LET.",
+  "familie": "stralingstypen",
+  "sectie": "on7-protontherapie"
+ },
+ {
+  "id": "on-mis-h7-06",
+  "hoofdstuk": 7,
+  "kop": "Fysica: ioniserende straling",
+  "misvatting": "Radiotherapie doodt tumorcellen door ze op te warmen.",
+  "juist": "De dosis van 70 Gy verwarmt slechts ± 0,017 °C; het effect komt van DNA-schade.",
+  "waarom": "1 Gy = 1 J/kg; de plaats van de energie (het DNA) telt.",
+  "sectie": "on7-fysica-ioniserende-straling"
+ },
+ {
+  "id": "on-mis-h7-07",
+  "hoofdstuk": 7,
+  "kop": "Hoe beschadigt straling een cel?",
+  "misvatting": "Enkelstrengsbreuken zijn de dodelijke letsels omdat ze het talrijkst zijn.",
+  "juist": "Dubbelstrengsbreuken (± 40/Gy) zijn de dodelijke letsels; enkelstrengsbreuken (± 1000/Gy) worden meestal snel hersteld.",
+  "waarom": "aantal is niet gelijk aan letaliteit.",
+  "sectie": "on7-hoe-beschadigt-straling-cel"
+ },
+ {
+  "id": "on-mis-h7-08",
+  "hoofdstuk": 7,
+  "kop": "Hoe beschadigt straling een cel?",
+  "misvatting": "Hypoxische cellen zijn gevoeliger voor straling, want ze hebben minder zuurstof om te beschermen.",
+  "juist": "Zuurstof fixeert de DNA-schade; hypoxische cellen zijn 2,5-3 keer minder gevoelig (OER).",
+  "waarom": "daarom reoxygenatie, nimorazol, rookstop.",
+  "sectie": "on7-hoe-beschadigt-straling-cel"
+ },
+ {
+  "id": "on-mis-h7-09",
+  "hoofdstuk": 7,
+  "kop": "Waarom fractioneren we? De radiobiologie",
+  "misvatting": "Eén grote dosis is beter dan veel kleine omdat de tumor geen tijd krijgt om te herstellen.",
+  "juist": "Fractionatie benut het verschil in herstel: gezond weefsel herstelt tussen fracties beter dan de tumor.",
+  "waarom": "de rammen: gespreid evengoed steriel zonder huidschade.",
+  "sectie": "on7-waarom-fractioneren-we-radiobiologie"
+ },
+ {
+  "id": "on-mis-h7-10",
+  "hoofdstuk": 7,
+  "kop": "Het lineair-kwadratisch model en de α/β-ratio",
+  "misvatting": "Weefsels met een hoge α/β zijn het gevoeligst voor de fractiegrootte.",
+  "juist": "Een lage α/β (laat reagerend weefsel, prostaat) is sterk gevoelig voor de fractiegrootte; hoge α/β weinig.",
+  "waarom": "de curve van hoge α/β is vooral lineair.",
+  "familie": "alfa-beta",
+  "sectie": "on7-lineair-kwadratisch-model-alfa"
+ },
+ {
+  "id": "on-mis-h7-11",
+  "hoofdstuk": 7,
+  "kop": "Het lineair-kwadratisch model en de α/β-ratio",
+  "misvatting": "Bij prostaatkanker gebruik je best veel zeer kleine fracties.",
+  "juist": "Een lage α/β van de tumor (± 1,5) pleit voor hypofractionatie, bv. 5 × 7,25 Gy.",
+  "waarom": "de grote fracties geven de tumor meer EQD2 dan het rectum.",
+  "familie": "alfa-beta",
+  "sectie": "on7-lineair-kwadratisch-model-alfa"
+ },
+ {
+  "id": "on-mis-h7-12",
+  "hoofdstuk": 7,
+  "kop": "Het lineair-kwadratisch model en de α/β-ratio",
+  "misvatting": "Als de fysische dosis gelijk is, is het biologisch effect ook gelijk.",
+  "juist": "50 Gy in 5 × 10 Gy geeft ± 83 Gy EQD2 voor de tumor maar ± 130 Gy voor laat weefsel.",
+  "waarom": "EQD2 corrigeert voor de fractiegrootte en α/β.",
+  "familie": "alfa-beta",
+  "sectie": "on7-lineair-kwadratisch-model-alfa"
+ },
+ {
+  "id": "on-mis-h7-13",
+  "hoofdstuk": 7,
+  "kop": "De 6 R's van de radiobiologie *(studietip)*",
+  "misvatting": "Een weekje pauze tijdens de bestralingskuur van hoofd-halskanker is onschuldig.",
+  "juist": "Een onderbreking laat de tumor repopuleren (na ± 3-4 weken delen cellen sneller); de behandelduur moet kort blijven.",
+  "waarom": "gemiste dagen worden ingehaald.",
+  "familie": "r6",
+  "sectie": "on7-6-r-s-radiobiologie"
+ },
+ {
+  "id": "on-mis-h7-14",
+  "hoofdstuk": 7,
+  "kop": "De 6 R's van de radiobiologie *(studietip)*",
+  "misvatting": "Redistributie is klinisch een belangrijk principe en het abscopaal effect is veel gezien.",
+  "juist": "Redistributie is theoretisch en nauwelijks benut; het abscopaal effect is zelden gezien en moet je niet kennen.",
+  "waarom": "de nadruk ligt op repair, repopulatie, reoxygenatie.",
+  "letop": "ON7-LO2",
+  "familie": "r6",
+  "sectie": "on7-6-r-s-radiobiologie"
+ },
+ {
+  "id": "on-mis-h7-15",
+  "hoofdstuk": 7,
+  "kop": "De 6 R's van de radiobiologie *(studietip)*",
+  "misvatting": "De late S-fase is het gevoeligst voor straling.",
+  "juist": "M en G2 zijn het gevoeligst, G1 intermediair en late S het meest resistent.",
+  "waarom": "late S herstelt via homologe recombinatie.",
+  "familie": "r6",
+  "sectie": "on7-6-r-s-radiobiologie"
+ },
+ {
+  "id": "on-mis-h7-16",
+  "hoofdstuk": 7,
+  "kop": "Acute en late toxiciteit",
+  "misvatting": "Acute toxiciteit hangt vooral af van de dosis per fractie en late van de totale dosis.",
+  "juist": "Acuut: totale dosis en behandelduur; laat: dosis per fractie.",
+  "waarom": "late weefsels hebben een lage α/β.",
+  "familie": "acuut-laat",
+  "sectie": "on7-acute-late-toxiciteit"
+ },
+ {
+  "id": "on-mis-h7-17",
+  "hoofdstuk": 7,
+  "kop": "Acute en late toxiciteit",
+  "misvatting": "Late toxiciteit herstelt meestal volledig, acute is onomkeerbaar.",
+  "juist": "Acute toxiciteit herstelt meestal volledig; late toxiciteit (fibrose, vasculaire schade) is vaak onomkeerbaar.",
+  "waarom": "late schade treft traag delend weefsel.",
+  "familie": "acuut-laat",
+  "sectie": "on7-acute-late-toxiciteit"
+ },
+ {
+  "id": "on-mis-h7-18",
+  "hoofdstuk": 7,
+  "kop": "Acute en late toxiciteit",
+  "misvatting": "Radiotherapie geeft bijwerkingen in het hele lichaam.",
+  "juist": "Bijwerkingen ontstaan alleen in het bestraalde gebied.",
+  "waarom": "borst: huid en hart; long: slokdarm en longfibrose.",
+  "sectie": "on7-acute-late-toxiciteit"
+ },
+ {
+  "id": "on-mis-h7-19",
+  "hoofdstuk": 7,
+  "kop": "Doelvolumes: GTV, CTV, PTV, OAR *(studietip)*",
+  "misvatting": "Het CTV is wat je op de scan ziet.",
+  "juist": "Dat is het GTV; het CTV voegt de microscopische uitbreiding toe.",
+  "waarom": "PTV = set-upfout, ITV = beweging.",
+  "familie": "doelvolumes",
+  "sectie": "on7-doelvolumes-gtv-ctv-ptv"
+ },
+ {
+  "id": "on-mis-h7-20",
+  "hoofdstuk": 7,
+  "kop": "Doelvolumes: GTV, CTV, PTV, OAR *(studietip)*",
+  "misvatting": "Het PTV bevat de marge voor ademhalingsbeweging.",
+  "juist": "De interne beweging zit in het ITV; het PTV vangt de dagelijkse set-upfout op.",
+  "waarom": "elke marge heeft zijn eigen volume.",
+  "familie": "doelvolumes",
+  "sectie": "on7-doelvolumes-gtv-ctv-ptv"
+ },
+ {
+  "id": "on-mis-h7-21",
+  "hoofdstuk": 7,
+  "kop": "Techniek: lineaire versneller, IMRT, IGRT",
+  "misvatting": "IMRT is de dagelijkse beeldcontrole met cone-beam CT.",
+  "juist": "Dat is IGRT; IMRT moduleert met de MLC de intensiteit binnen één bundel.",
+  "waarom": "IMRT spaart OAR, IGRT verkleint marges.",
+  "familie": "technieken",
+  "sectie": "on7-techniek-lineaire-versneller-imrt"
+ },
+ {
+  "id": "on-mis-h7-22",
+  "hoofdstuk": 7,
+  "kop": "SBRT (stereotactische bestraling)",
+  "misvatting": "SBRT is veilig zonder immobilisatie, want de dosis per fractie is laag.",
+  "juist": "SBRT geeft zeer hoge doses in 1-8 fracties en vereist immobilisatie, dagelijkse beeldsturing en bewegingsbeheer.",
+  "waarom": "steile dosisval en mm-precisie.",
+  "familie": "technieken",
+  "sectie": "on7-sbrt"
+ },
+ {
+  "id": "on-mis-h7-23",
+  "hoofdstuk": 7,
+  "kop": "Protontherapie",
+  "misvatting": "Protonen zijn altijd beter en enkel voor kinderen.",
+  "juist": "Protonen zijn niet sterker; de techniek kies je per patiënt, bv. na planvergelijking (Sarah).",
+  "waarom": "ze worden ook bij zeldzame tumoren > 70 Gy gebruikt.",
+  "familie": "stralingstypen",
+  "sectie": "on7-protontherapie"
+ },
+ {
+  "id": "on-mis-h7-24",
+  "hoofdstuk": 7,
+  "kop": "Brachytherapie",
+  "misvatting": "Brachytherapie is niet-invasief en voor elke tumor geschikt.",
+  "juist": "Ze is invasief en enkel voor toegankelijke tumoren (cervix, prostaat, huid, oog).",
+  "waarom": "voordeel: zeer hoge lokale dosis.",
+  "familie": "bestralingsvormen",
+  "sectie": "on7-brachytherapie"
+ },
+ {
+  "id": "on-mis-h7-25",
+  "hoofdstuk": 7,
+  "kop": "Brachytherapie",
+  "misvatting": "De dosis daalt lineair met de afstand tot de bron.",
+  "juist": "Ze daalt met 1/r²: twee keer verder = vier keer minder.",
+  "waarom": "100 % op 1 cm → 25 % op 2 cm.",
+  "familie": "bestralingsvormen",
+  "sectie": "on7-brachytherapie"
+ },
+ {
+  "id": "on-mis-h7-26",
+  "hoofdstuk": 7,
+  "kop": "Radionuclidentherapie en theranostiek",
+  "misvatting": "Alfastraling heeft een groot bereik en crossfire.",
+  "juist": "Alfa: 50-100 µm, hoge LET; bèta heeft crossfire.",
+  "waarom": "Lu-177 ± 2 mm, Y-90 ± 11 mm.",
+  "familie": "radionuclide",
+  "sectie": "on7-radionuclidentherapie-theranostiek"
+ },
+ {
+  "id": "on-mis-h7-27",
+  "hoofdstuk": 7,
+  "kop": "Radionuclidentherapie en theranostiek",
+  "misvatting": "Theranostiek kan bij elke tumor.",
+  "juist": "Je hebt een doelwit nodig, aangetoond met PET.",
+  "waarom": "zonder opname heeft therapie geen zin.",
+  "familie": "radionuclide",
+  "sectie": "on7-radionuclidentherapie-theranostiek"
+ },
+ {
+  "id": "on-mis-h7-28",
+  "hoofdstuk": 7,
+  "kop": "Radionuclidentherapie en theranostiek",
+  "misvatting": "Na elke vorm van radiotherapie is de patiënt radioactief.",
+  "juist": "Alleen bij radionuclidentherapie (tijdelijk); bij uitwendige RT niet, bij brachytherapie beperkt.",
+  "waarom": "isolatie bij radionuclidentherapie.",
+  "familie": "bestralingsvormen",
+  "sectie": "on7-radionuclidentherapie-theranostiek"
+ },
+ {
+  "id": "on-mis-h7-29",
+  "hoofdstuk": 7,
+  "kop": "Fysica: ioniserende straling",
+  "misvatting": "Hoge LET geeft goed herstelbare diffuse schade.",
+  "juist": "Hoge LET (α, neutronen, koolstofionen) geeft geclusterde, moeilijk herstelbare schade; lage LET diffuse schade.",
+  "waarom": "hoe hoger de LET, hoe groter het effect per Gy.",
+  "familie": "stralingstypen",
+  "sectie": "on7-fysica-ioniserende-straling"
+ },
+ {
+  "id": "on-mis-h7-30",
+  "hoofdstuk": 7,
+  "kop": "Hoe beschadigt straling een cel?",
+  "misvatting": "Straling treft enkel tumorcellen.",
+  "juist": "Straling treft tumor en gezond weefsel; het therapeutisch venster komt uit het slechtere herstel van de tumor.",
+  "waarom": "tweesnijdend zwaard.",
+  "sectie": "on7-hoe-beschadigt-straling-cel"
+ },
+ {
+  "id": "on-mis-h8-01",
+  "hoofdstuk": 8,
+  "kop": "De klassen",
+  "misvatting": "Voor het examen moet ik alle chemotherapieproducten per klasse van buiten kennen.",
+  "juist": "Per klasse volstaan één mechanisme en één typevoorbeeld (bv. cisplatine, 5-FU, doxorubicine, paclitaxel, vincristine).",
+  "waarom": "De docent zegt dat niemand lijsten van buiten kent; de indeling is een geheugensteun voor het mechanisme.",
+  "letop": "ON8-LO1",
+  "familie": "klassen-chemo",
+  "sectie": "on8-klassen"
+ },
+ {
+  "id": "on-mis-h8-02",
+  "hoofdstuk": 8,
+  "kop": "Receptortyrosinekinasen (RTK) en hun remmers *(typevoorbeelden)*",
+  "misvatting": "Als een tumor een gen amplificeert waarvoor een goede remmer bestaat, werkt die remmer zeker.",
+  "juist": "Je moet nagaan of het doelwit een echte driver is; amplificatie en het bestaan van een remmer volstaan niet.",
+  "waarom": "Passenger-alteraties sturen de tumor niet; daarom gebruikt men genexpressieprofielen (NGS, RNA-sequencing).",
+  "letop": "ON8-LO2",
+  "familie": "rtk-doelwitten",
+  "sectie": "on8-receptortyrosinekinasen-hun-remmers"
+ },
+ {
+  "id": "on-mis-h8-03",
+  "hoofdstuk": 8,
+  "kop": "Principes van geneesmiddelen in de oncologie",
+  "misvatting": "Chemotherapie is selectief voor kankercellen.",
+  "juist": "Chemotherapie is niet selectief; ze treft alle snel delende cellen.",
+  "waarom": "Gezonde prolifererende cellen herstellen schade beter dan tumorcellen en daarom is er een therapeutisch effect.",
+  "familie": "chemo-doelgericht-immuun",
+  "sectie": "on8-principes-geneesmiddelen-oncologie"
+ },
+ {
+  "id": "on-mis-h8-04",
+  "hoofdstuk": 8,
+  "kop": "Principes van geneesmiddelen in de oncologie",
+  "misvatting": "Een grotere absolute marge tussen MTD en MED betekent een grotere therapeutische index.",
+  "juist": "De therapeutische index is de verhouding MTD / MED.",
+  "waarom": "Een ratio, niet een verschil (Z2: de verhouding is bepalend).",
+  "sectie": "on8-principes-geneesmiddelen-oncologie"
+ },
+ {
+  "id": "on-mis-h8-05",
+  "hoofdstuk": 8,
+  "kop": "Principes van geneesmiddelen in de oncologie",
+  "misvatting": "Adjuvante chemotherapie wordt gegeven vóór de heelkunde.",
+  "juist": "Adjuvant is na de heelkunde; neoadjuvant is vóór de heelkunde.",
+  "waarom": "Adjuvant betekent aanvullend op de ingreep, om micrometastasen en recidief te voorkomen.",
+  "familie": "chemo-timing",
+  "sectie": "on8-principes-geneesmiddelen-oncologie"
+ },
+ {
+  "id": "on-mis-h8-06",
+  "hoofdstuk": 8,
+  "kop": "Principes van geneesmiddelen in de oncologie",
+  "misvatting": "Concomitante chemoradiotherapie betekent chemotherapie na de radiotherapie.",
+  "juist": "Concomitant = gelijktijdig met de radiotherapie.",
+  "waarom": "Chemo werkt daarbij als radiosensitisator.",
+  "familie": "chemo-timing",
+  "sectie": "on8-principes-geneesmiddelen-oncologie"
+ },
+ {
+  "id": "on-mis-h8-07",
+  "hoofdstuk": 8,
+  "kop": "Principes van geneesmiddelen in de oncologie",
+  "misvatting": "Chemotherapie is bij gemetastaseerde ziekte nooit curatief.",
+  "juist": "Bij seminoom en Hodgkin kan ze ook bij gemetastaseerde ziekte curatief zijn.",
+  "waarom": "Die tumoren zijn zeer chemo- en radiogevoelig.",
+  "sectie": "on8-principes-geneesmiddelen-oncologie"
+ },
+ {
+  "id": "on-mis-h8-08",
+  "hoofdstuk": 8,
+  "kop": "Modellen van tumorgroei en chemosensitiviteit",
+  "misvatting": "Bij Skipper-Schabel-Wilcox groeit een kleine tumor sneller dan een grote.",
+  "juist": "Dat is Norton-Simon (Gompertz); bij Skipper-Schabel-Wilcox is de verdubbelingstijd constant.",
+  "waarom": "Twee verschillende groeimodellen met verschillende therapeutische gevolgen.",
+  "familie": "groeimodellen",
+  "sectie": "on8-modellen-tumorgroei-chemosensitiviteit"
+ },
+ {
+  "id": "on-mis-h8-09",
+  "hoofdstuk": 8,
+  "kop": "Modellen van tumorgroei en chemosensitiviteit",
+  "misvatting": "Hryniuk beschrijft resistentie door genetische instabiliteit.",
+  "juist": "Dat is Goldie-Coldman; Hryniuk beschrijft dosisintensiteit (dosis per tijd).",
+  "waarom": "Verwarring tussen de twee namen leidt tot verkeerde gevolgen (alternerend versus dose-dense).",
+  "familie": "groeimodellen",
+  "sectie": "on8-modellen-tumorgroei-chemosensitiviteit"
+ },
+ {
+  "id": "on-mis-h8-10",
+  "hoofdstuk": 8,
+  "kop": "Cytotoxische chemotherapie",
+  "misvatting": "Cytotoxische chemotherapie treft ook cellen in G0.",
+  "juist": "Cellen in G0 worden niet getroffen.",
+  "waarom": "Rustende cellen delen niet en ontsnappen aan chemotherapie.",
+  "sectie": "on8-cytotoxische-chemotherapie"
+ },
+ {
+  "id": "on-mis-h8-11",
+  "hoofdstuk": 8,
+  "kop": "De klassen",
+  "misvatting": "Cisplatine is een antimetaboliet.",
+  "juist": "Cisplatine is een platinaderivaat en dus een alkylerend middel (crosslinks in DNA).",
+  "waarom": "Antimetabolieten (5-FU, methotrexaat) imiteren purines/pyrimidines.",
+  "familie": "klassen-chemo",
+  "sectie": "on8-klassen"
+ },
+ {
+  "id": "on-mis-h8-12",
+  "hoofdstuk": 8,
+  "kop": "De klassen",
+  "misvatting": "Vincristine en paclitaxel werken op dezelfde manier op de microtubuli.",
+  "juist": "Vincristine destabiliseert microtubuli, paclitaxel stabiliseert ze.",
+  "waarom": "Beide blokkeren de mitose, maar via tegengestelde mechanismen.",
+  "letop": "ON8-LO1",
+  "familie": "klassen-chemo",
+  "sectie": "on8-klassen"
+ },
+ {
+  "id": "on-mis-h8-13",
+  "hoofdstuk": 8,
+  "kop": "De klassen",
+  "misvatting": "Een gemethyleerd MGMT-gen maakt een glioblastoom resistent tegen temozolomide.",
+  "juist": "Methylering schakelt MGMT uit, waardoor temozolomide beter werkt.",
+  "waarom": "MGMT herstelt alkyleringsschade; zonder MGMT blijft de schade bestaan.",
+  "familie": "klassen-chemo",
+  "sectie": "on8-klassen"
+ },
+ {
+  "id": "on-mis-h8-14",
+  "hoofdstuk": 8,
+  "kop": "Doelgerichte therapie",
+  "misvatting": "PARP-remmers werken bij elke tumor even goed.",
+  "juist": "Ze werken vooral bij BRCA-deficiënte tumoren (synthetic lethality).",
+  "waarom": "Zonder tekort in homologe recombinatie kan de cel de dubbelstrengsbreuken herstellen.",
+  "familie": "doelgericht-concepten",
+  "sectie": "on8-doelgerichte-therapie"
+ },
+ {
+  "id": "on-mis-h8-15",
+  "hoofdstuk": 8,
+  "kop": "Doelgerichte therapie",
+  "misvatting": "-umab, -zumab en -ximab zijn willekeurige uitgangen.",
+  "juist": "-ximab is chimeer, -zumab gehumaniseerd, -umab humaan.",
+  "waarom": "De uitgang weerspiegelt het aandeel muiseiwit.",
+  "familie": "naamgeving",
+  "sectie": "on8-doelgerichte-therapie"
+ },
+ {
+  "id": "on-mis-h8-16",
+  "hoofdstuk": 8,
+  "kop": "Doelgerichte therapie",
+  "misvatting": "Een uitgang -rafenib wijst op een MEK-remmer.",
+  "juist": "-rafenib = BRAF-remmer; -metinib = MEK-remmer.",
+  "waarom": "BRAF en MEK liggen in hetzelfde pad maar hebben verschillende uitgangen.",
+  "familie": "naamgeving",
+  "sectie": "on8-doelgerichte-therapie"
+ },
+ {
+  "id": "on-mis-h8-17",
+  "hoofdstuk": 8,
+  "kop": "Receptortyrosinekinasen (RTK) en hun remmers *(typevoorbeelden)*",
+  "misvatting": "Cetuximab werkt bij alle colorectale tumoren.",
+  "juist": "Enkel bij KRAS-wildtype tumoren.",
+  "waarom": "KRAS-activerende mutaties maken de tumor onafhankelijk van EGFR.",
+  "familie": "rtk-doelwitten",
+  "sectie": "on8-receptortyrosinekinasen-hun-remmers"
+ },
+ {
+  "id": "on-mis-h8-18",
+  "hoofdstuk": 8,
+  "kop": "Receptortyrosinekinasen (RTK) en hun remmers *(typevoorbeelden)*",
+  "misvatting": "Bevacizumab bindt de VEGF-receptor.",
+  "juist": "Bevacizumab bindt het ligand VEGF; ramucirumab bindt de receptor VEGFR.",
+  "waarom": "Ligand versus receptor.",
+  "familie": "rtk-doelwitten",
+  "sectie": "on8-receptortyrosinekinasen-hun-remmers"
+ },
+ {
+  "id": "on-mis-h8-19",
+  "hoofdstuk": 8,
+  "kop": "Receptortyrosinekinasen (RTK) en hun remmers *(typevoorbeelden)*",
+  "misvatting": "Een BRAF V600E-remmer werkt in elke tumor met de mutatie even goed.",
+  "juist": "Niet in alle tumoren met V600E; het effect hangt af van of de mutatie een driver is.",
+  "waarom": "Driver versus passenger; bij melanoom en haarcelleukemie werkt het goed.",
+  "familie": "rtk-doelwitten",
+  "sectie": "on8-receptortyrosinekinasen-hun-remmers"
+ },
+ {
+  "id": "on-mis-h8-20",
+  "hoofdstuk": 8,
+  "kop": "Hormonale therapie",
+  "misvatting": "Aromataseremmers kan je bij elke vrouw met borstkanker geven.",
+  "juist": "Enkel bij postmenopauzale vrouwen of na uitschakeling van de ovariële functie.",
+  "waarom": "Bij premenopauzale vrouwen produceren de ovaria nog oestrogeen.",
+  "familie": "hormonaal",
+  "sectie": "on8-hormonale-therapie"
+ },
+ {
+  "id": "on-mis-h8-21",
+  "hoofdstuk": 8,
+  "kop": "Hormonale therapie",
+  "misvatting": "Fulvestrant en tamoxifen werken identiek.",
+  "juist": "Tamoxifen is een niet-steroïdale competitieve inhibitor; fulvestrant is een steroïdale SERD die de receptor afbreekt.",
+  "waarom": "Tamoxifen is bovendien pro-oestrogeen in bot, cardiovasculair en uterus.",
+  "familie": "hormonaal",
+  "sectie": "on8-hormonale-therapie"
+ },
+ {
+  "id": "on-mis-h8-22",
+  "hoofdstuk": 8,
+  "kop": "Immuuntherapie",
+  "misvatting": "Immuuntherapie is een vorm van doelgerichte hormonale therapie.",
+  "juist": "Immuuntherapie is de derde golf; ze activeert het immuunsysteem.",
+  "waarom": "Het doelwit ligt in het immuunsysteem, niet in een oncogene afhankelijkheid van de tumorcel.",
+  "familie": "chemo-doelgericht-immuun",
+  "sectie": "on8-immuuntherapie"
+ },
+ {
+  "id": "on-mis-h8-23",
+  "hoofdstuk": 8,
+  "kop": "Immuuntherapie",
+  "misvatting": "B7-CD28 is een remmend checkpoint.",
+  "juist": "B7-CD28 is de costimulatie (gaspedaal); PD-1/PD-L1 en CTLA-4 zijn de remmen.",
+  "waarom": "Een checkpointremmer haalt de rem weg; het gaspedaal blijft.",
+  "sectie": "on8-immuuntherapie"
+ },
+ {
+  "id": "on-mis-h8-24",
+  "hoofdstuk": 8,
+  "kop": "Immuunactiverende middelen (niet-specifiek)",
+  "misvatting": "BCG werkt systemisch via intraveneuze toediening bij blaaskanker.",
+  "juist": "BCG wordt intravesicaal gegeven bij oppervlakkig blaascarcinoom.",
+  "waarom": "Lokale stimulatie van cytokines en T-celinfiltratie in de blaaswand.",
+  "familie": "immuunactiverend",
+  "sectie": "on8-immuunactiverende-middelen"
+ },
+ {
+  "id": "on-mis-h8-25",
+  "hoofdstuk": 8,
+  "kop": "Monoclonale antistoffen",
+  "misvatting": "ADCC loopt via het complementsysteem.",
+  "juist": "ADCC loopt via NK-cellen; CDC loopt via complement.",
+  "waarom": "Beide zijn Fc-afhankelijk maar met verschillende effectoren.",
+  "familie": "antistoffen",
+  "sectie": "on8-monoclonale-antistoffen"
+ },
+ {
+  "id": "on-mis-h8-26",
+  "hoofdstuk": 8,
+  "kop": "Monoclonale antistoffen",
+  "misvatting": "T-DM1 en T-DXd zijn volledig gelijk, enkel de naam verschilt.",
+  "juist": "T-DM1: non-cleavable linker en DM1; T-DXd: cleavable linker, topo-I-remmer en bystander-effect.",
+  "waarom": "Het linkertype bepaalt of de payload naburige cellen bereikt.",
+  "familie": "antistoffen",
+  "sectie": "on8-monoclonale-antistoffen"
+ },
+ {
+  "id": "on-mis-h8-27",
+  "hoofdstuk": 8,
+  "kop": "Monoclonale antistoffen",
+  "misvatting": "Een BiTE brengt een chemotherapeuticum naar de tumor.",
+  "juist": "Een BiTE bindt tumorantigen en CD3 en activeert T-cellen; het chemotherapeuticum is de payload van een ADC.",
+  "waarom": "Verschillend mechanisme, verschillende nevenwerking (CRS).",
+  "familie": "antistoffen",
+  "sectie": "on8-monoclonale-antistoffen"
+ },
+ {
+  "id": "on-mis-h8-28",
+  "hoofdstuk": 8,
+  "kop": "Immuuncheckpointremmers *(studietip)*",
+  "misvatting": "Immuungerelateerde bijwerkingen treden meteen bij de eerste toediening op.",
+  "juist": "Ze treden weken tot maanden later op en kunnen in elk orgaan voorkomen.",
+  "waarom": "Het is een geleidelijk verlies van tolerantie.",
+  "familie": "chemo-doelgericht-immuun",
+  "sectie": "on8-immuuncheckpointremmers"
+ },
+ {
+  "id": "on-mis-h8-29",
+  "hoofdstuk": 8,
+  "kop": "Immuuncheckpointremmers *(studietip)*",
+  "misvatting": "Een immuungerelateerde colitis behandel je met enkel loperamide.",
+  "juist": "Tijdig herkennen en meteen hoge dosis corticosteroïden.",
+  "waarom": "Het is een immuunreactie en geen gewone chemotherapiediarree.",
+  "sectie": "on8-immuuncheckpointremmers"
+ },
+ {
+  "id": "on-mis-h8-30",
+  "hoofdstuk": 8,
+  "kop": "Adoptieve celtherapie: CAR-T",
+  "misvatting": "CAR-T werkt even goed bij solide tumoren als bij hematologische tumoren.",
+  "juist": "CAR-T werkt vooral bij hematologische maligniteiten (CD19); bij solide tumoren zijn er off-target-effecten.",
+  "waarom": "Antigenen van solide tumoren zijn niet specifiek genoeg.",
+  "familie": "celtherapie",
+  "sectie": "on8-adoptieve-celtherapie-car-t"
+ },
+ {
+  "id": "on-mis-h8-31",
+  "hoofdstuk": 8,
+  "kop": "Adoptieve celtherapie: CAR-T",
+  "misvatting": "CRS en ICANS zijn hetzelfde.",
+  "juist": "CRS is cytokinegedreven (koorts, hypotensie); ICANS is neurotoxiciteit (verwardheid, epilepsie).",
+  "waarom": "Twee verschillende syndromen na cellulaire therapie.",
+  "familie": "celtherapie",
+  "sectie": "on8-adoptieve-celtherapie-car-t"
+ },
+ {
+  "id": "on-mis-h8-51",
+  "hoofdstuk": 8,
+  "kop": "Beoordeling van de hoofddoelstellingen: overleving en levenskwaliteit",
+  "misvatting": "Een fase II-studie met een historische controle bewijst dat het nieuwe middel beter is, dus een fase III is overbodig.",
+  "juist": "Fase II heeft een klein aantal patiënten, selectiebias en vaak geen ITT of onafhankelijke review; een fase III blijft vereist.",
+  "waarom": "Je selecteert in fase II betere patiënten (meetbare letsels), dus een historische controle kan misleiden.",
+  "letop": "ON8-LO3",
+  "familie": "fase-studies",
+  "sectie": "on8-beoordeling-hoofddoelstellingen-overleving-levenskwaliteit"
+ },
+ {
+  "id": "on-mis-h8-52",
+  "hoofdstuk": 8,
+  "kop": "Beoordeling van de hoofddoelstellingen: overleving en levenskwaliteit",
+  "misvatting": "Een gerandomiseerde fase II is formeel vergelijkend en vervangt de fase III.",
+  "juist": "Een gerandomiseerde fase II vermindert enkel de selectiebias; ze is niet formeel vergelijkend en de random error blijft even groot.",
+  "waarom": "Randomisatie met kleine aantallen lost het random effect niet op; bevestiging in fase III blijft nodig.",
+  "letop": "ON8-LO3",
+  "familie": "fase-studies",
+  "sectie": "on8-beoordeling-hoofddoelstellingen-overleving-levenskwaliteit"
+ },
+ {
+  "id": "on-mis-h8-53",
+  "hoofdstuk": 8,
+  "kop": "Beoordeling van de hoofddoelstellingen: overleving en levenskwaliteit",
+  "misvatting": "Fase I bij kankermiddelen gebeurt zoals bij andere geneesmiddelen bij gezonde vrijwilligers.",
+  "juist": "Fase I gebeurt bij patiënten die er baat bij kunnen hebben.",
+  "waarom": "Cytotoxische middelen zijn te toxisch voor gezonde vrijwilligers; fase 0 gebruikt wel een subtherapeutische dosis.",
+  "familie": "fase-studies",
+  "sectie": "on8-beoordeling-hoofddoelstellingen-overleving-levenskwaliteit"
+ },
+ {
+  "id": "on-mis-h8-54",
+  "hoofdstuk": 8,
+  "kop": "Beoordeling van de hoofddoelstellingen: overleving en levenskwaliteit",
+  "misvatting": "Bij doelgerichte therapie zoek je in fase I net als bij chemotherapie de maximaal getolereerde dosis.",
+  "juist": "Bij doelgerichte therapie zoek je het moleculair targeteffect: de minimale dosis die het doelwit volledig inhibeert.",
+  "waarom": "Hogere dosissen verhogen enkel de off-targettoxiciteit, terwijl bij chemotherapie meer dosis ook meer effect geeft.",
+  "familie": "fase-studies",
+  "sectie": "on8-beoordeling-hoofddoelstellingen-overleving-levenskwaliteit"
+ },
+ {
+  "id": "on-mis-h8-55",
+  "hoofdstuk": 8,
+  "kop": "Beoordeling van de hoofddoelstellingen: overleving en levenskwaliteit",
+  "misvatting": "PFS is een goede maat voor levenskwaliteit.",
+  "juist": "PFS meet de tumorcontrole; een zeer toxische therapie kan PFS verlengen en de QoL verslechteren.",
+  "waarom": "QoL moet je rechtstreeks meten met vragenlijsten zoals de EORTC QLQ-C30.",
+  "sectie": "on8-beoordeling-hoofddoelstellingen-overleving-levenskwaliteit"
+ },
+ {
+  "id": "on-mis-h8-56",
+  "hoofdstuk": 8,
+  "kop": "Beoordeling van de respons: RECIST 1.1 *(studietip)*",
+  "misvatting": "Bij RECIST meet je lymfeklieren op de langste diameter, zoals alle andere letsels.",
+  "juist": "Lymfeklieren meet je op de kortste as (langste loodrechte diameter).",
+  "waarom": "De dia zegt 'langste perpendiculaire as'; de transcriptie 'overlangste' is misleidend.",
+  "letop": "ON8-LO4",
+  "familie": "recist",
+  "sectie": "on8-beoordeling-respons-recist-1"
+ },
+ {
+  "id": "on-mis-h8-57",
+  "hoofdstuk": 8,
+  "kop": "Beoordeling van de respons: RECIST 1.1 *(studietip)*",
+  "misvatting": "De RECIST-grenzen van 30 % en 20 % zijn biologisch exacte drempels.",
+  "juist": "De grenzen zijn arbitrair, een conventie.",
+  "waarom": "Daarom interpreteer je beeldvorming altijd samen met het klinisch beeld.",
+  "letop": "ON8-LO4",
+  "familie": "recist",
+  "sectie": "on8-beoordeling-respons-recist-1"
+ },
+ {
+  "id": "on-mis-h8-58",
+  "hoofdstuk": 8,
+  "kop": "Beoordeling van de respons: RECIST 1.1 *(studietip)*",
+  "misvatting": "Ziekteprogressie bereken je ten opzichte van de baseline-SLD.",
+  "juist": "PD is > 20 % groter ten opzichte van het nadir (kleinste meting), of nieuwe letsels.",
+  "waarom": "Een tumor die eerst sterk kromp en dan weer groeit, is al PD tegenover het nadir, ook als hij nog kleiner is dan baseline.",
+  "familie": "recist",
+  "sectie": "on8-beoordeling-respons-recist-1"
+ },
+ {
+  "id": "on-mis-h8-59",
+  "hoofdstuk": 8,
+  "kop": "Beoordeling van de respons: RECIST 1.1 *(studietip)*",
+  "misvatting": "Als de bekende letsels stabiel blijven, is de ziekte stabiel, ook bij nieuwe letsels.",
+  "juist": "Nieuwe letsels = PD, ongeacht wat de target lesions doen.",
+  "waarom": "SD is 'niets van PR of PD', en nieuwe letsels zijn PD.",
+  "familie": "recist",
+  "sectie": "on8-beoordeling-respons-recist-1"
+ },
+ {
+  "id": "on-mis-h8-60",
+  "hoofdstuk": 8,
+  "kop": "Beoordeling van de respons: RECIST 1.1 *(studietip)*",
+  "misvatting": "De klinisch-benefitrate is hetzelfde als de responsrate.",
+  "juist": "RR = (CR + PR)/alle; CBR = (CR + PR + SD)/alle.",
+  "waarom": "De CBR omvat ook stabiele ziekte en hangt af van de scanfrequentie.",
+  "familie": "recist",
+  "sectie": "on8-beoordeling-respons-recist-1"
+ },
+ {
+  "id": "on-mis-h8-61",
+  "hoofdstuk": 8,
+  "kop": "Beoordeling van de respons: RECIST 1.1 *(studietip)*",
+  "misvatting": "Als de beelden beter worden, doet de patiënt het sowieso beter.",
+  "juist": "Bij pseudorespons (bv. MR onder bevacizumab) lijken de beelden beter terwijl de patiënt klinisch achteruitgaat.",
+  "waarom": "De normalisatie van de doorlaatbaarheid van bloedvaten vertekent de beelden.",
+  "familie": "pseudo",
+  "sectie": "on8-beoordeling-respons-recist-1"
+ },
+ {
+  "id": "on-mis-h8-62",
+  "hoofdstuk": 8,
+  "kop": "Beoordeling van de respons: RECIST 1.1 *(studietip)*",
+  "misvatting": "Groeit een letsel onder immuuntherapie, dan is het altijd echte progressie.",
+  "juist": "Bij pseudoprogressie lijken de beelden slechter maar verbeteren ze spontaan bij een patiënt die het goed doet.",
+  "waarom": "Inflammatoire reacties met tijdelijke zwelling bij immuuntherapie of radionecrose; interpreteer klinisch beeld en beeldvorming samen.",
+  "familie": "pseudo",
+  "sectie": "on8-beoordeling-respons-recist-1"
+ },
+ {
+  "id": "on-mis-h8-63",
+  "hoofdstuk": 8,
+  "kop": "Eindpunten in fase III en surrogaten",
+  "misvatting": "Totale overleving is een surrogaat-eindpunt en PFS het reële eindpunt.",
+  "juist": "OS is het reële eindpunt; PFS, DFS en tijd tot volgende therapie zijn surrogaten.",
+  "waarom": "Surrogaten zijn sneller beschikbaar maar kunnen misleiden.",
+  "sectie": "on8-eindpunten-fase-iii-surrogaten"
+ },
+ {
+  "id": "on-mis-h8-64",
+  "hoofdstuk": 8,
+  "kop": "Eindpunten in fase III en surrogaten",
+  "misvatting": "Een langere PFS betekent altijd een langere OS.",
+  "juist": "PFS voorspelt OS niet altijd; de associatie wordt zwakker hoe verder het event in de toekomst ligt.",
+  "waarom": "Een therapielijn is een schema: A + B samen is één lijn, A dan B zijn twee lijnen, met mogelijk een andere PFS.",
+  "sectie": "on8-eindpunten-fase-iii-surrogaten"
+ },
+ {
+  "id": "on-mis-h8-65",
+  "hoofdstuk": 8,
+  "kop": "Toxiciteitsscore: NCI-CTC *(studietip)*",
+  "misvatting": "NCI-CTC beoordeelt of de tumor verkleint.",
+  "juist": "NCI-CTC graadt toxiciteit; de tumorrespons beoordeel je met RECIST.",
+  "waarom": "Het gaat om twee verschillende instrumenten, naast Karnofsky/ECOG voor de algemene toestand.",
+  "sectie": "on8-toxiciteitsscore-nci-ctc"
+ },
+ {
+  "id": "on-mis-h8-66",
+  "hoofdstuk": 8,
+  "kop": "Toxiciteitsscore: NCI-CTC *(studietip)*",
+  "misvatting": "Een toxiciteit die hospitalisatie vereist is graad 4.",
+  "juist": "Hospitalisatie en beperking van zelfzorg = graad 3; graad 4 is levensbedreigend met urgente interventie.",
+  "waarom": "Graad 5 is de dood.",
+  "sectie": "on8-toxiciteitsscore-nci-ctc"
+ },
+ {
+  "id": "on-mis-h8-67",
+  "hoofdstuk": 8,
+  "kop": "Resistentie",
+  "misvatting": "Resistentie ontstaat altijd pas tijdens de therapie.",
+  "juist": "Er is ook primaire resistentie: ongevoelige cellen zijn al aanwezig, bv. in sanctuary sites zoals hersenen en testis.",
+  "waarom": "Verworven resistentie ontstaat onder selectiedruk door een secundaire mutatie (bv. T790M) of mechanismen zoals MDR1-overexpressie.",
+  "familie": "resistentie",
+  "sectie": "on8-resistentie"
+ },
+ {
+  "id": "on-mis-h8-68",
+  "hoofdstuk": 8,
+  "kop": "Myelosuppressie en hematopoëtische groeifactoren",
+  "misvatting": "G-CSF geef je best onmiddellijk bij de chemotherapie.",
+  "juist": "G-CSF geeft men 24–72 uur na de chemotherapie.",
+  "waarom": "Primaire profylaxe bij ≥ 20 % risico op neutropene koorts; secundaire na een episode.",
+  "familie": "groeifactoren",
+  "sectie": "on8-myelosuppressie-hematopoetische-groeifactoren"
+ },
+ {
+  "id": "on-mis-h8-69",
+  "hoofdstuk": 8,
+  "kop": "Myelosuppressie en hematopoëtische groeifactoren",
+  "misvatting": "ESA's zijn de eerste keuze bij anemie bij elke kankerpatiënt, ook bij curatief opzet.",
+  "juist": "IV-ijzer is de eerste keuze, transfusie de tweede; ESA's enkel als QoL het doel is en nooit bij Hb > 13 g/dl.",
+  "waarom": "ESA's gaven slechtere overleving, hogere vroege mortaliteit en meer trombo-embolieën.",
+  "familie": "groeifactoren",
+  "sectie": "on8-myelosuppressie-hematopoetische-groeifactoren"
+ },
+ {
+  "id": "on-mis-h8-70",
+  "hoofdstuk": 8,
+  "kop": "Myelosuppressie en hematopoëtische groeifactoren",
+  "misvatting": "Bij neutropene koorts geeft men best preventief breedspectrumantibiotica en is hospitalisatie altijd nodig.",
+  "juist": "Antibiotica laagdrempelig bij koorts, niet preventief; laag risico kan ambulant met oraal amoxicilline/clavulaanzuur + chinolon, bij persisterende koorts na 48 uur opname.",
+  "waarom": "Bij alarmtekens is hospitalisatie wel altijd nodig.",
+  "sectie": "on8-myelosuppressie-hematopoetische-groeifactoren"
+ },
+ {
+  "id": "on-mis-h8-71",
+  "hoofdstuk": 8,
+  "kop": "Misselijkheid en braken (CINV)",
+  "misvatting": "Een 5-HT3-antagonist is de beste keuze bij nausea drie dagen na de chemotherapie.",
+  "juist": "Bij uitgestelde nausea grijp je eerder naar een steroïd of olanzapine.",
+  "waarom": "5-HT3-antagonisten werken vooral acuut.",
+  "familie": "anti-emetica",
+  "sectie": "on8-misselijkheid-braken"
+ },
+ {
+  "id": "on-mis-h8-72",
+  "hoofdstuk": 8,
+  "kop": "Misselijkheid en braken (CINV)",
+  "misvatting": "Alcoholici hebben het hoogste risico op CINV.",
+  "juist": "Het hoogste risico hebben jonge vrouwen die nooit alcohol dronken; alcoholici hebben minder last.",
+  "waarom": "Ook reisziekte en vroeger misselijk zijn risicofactoren.",
+  "familie": "anti-emetica",
+  "sectie": "on8-misselijkheid-braken"
+ },
+ {
+  "id": "on-mis-h8-73",
+  "hoofdstuk": 8,
+  "kop": "Diarree en constipatie",
+  "misvatting": "Diarree door immuuncheckpointremmers behandel je met loperamide.",
+  "juist": "Bij immuuntherapie geef je hoge dosis corticosteroïden, geen loperamide.",
+  "waarom": "Het is een immuun-gerelateerde colitis.",
+  "sectie": "on8-diarree-constipatie"
+ },
+ {
+  "id": "on-mis-h8-74",
+  "hoofdstuk": 8,
+  "kop": "Orgaantoxiciteit",
+  "misvatting": "De cardiotoxiciteit van trastuzumab is cumulatief en irreversibel zoals bij anthracyclines.",
+  "juist": "Anthracyclines: cumulatieve irreversibele cardiomyopathie; trastuzumab: meestal reversibele daling van de linkerventrikel-EF.",
+  "waarom": "Daarom is er een maximale cumulatieve dosis voor anthracyclines.",
+  "sectie": "on8-orgaantoxiciteit"
+ },
+ {
+  "id": "on-mis-h8-75",
+  "hoofdstuk": 8,
+  "kop": "Orgaantoxiciteit",
+  "misvatting": "Longfibrose door bleomycine is reversibel met steroïden en zuurstof is veilig.",
+  "juist": "Bleomycinefibrose is irreversibel en het risico stijgt bij zuivere zuurstof.",
+  "waarom": "Steroïden werken bij pneumonitis door checkpointremmers.",
+  "sectie": "on8-orgaantoxiciteit"
+ },
+ {
+  "id": "on-mis-h8-76",
+  "hoofdstuk": 8,
+  "kop": "Orgaantoxiciteit",
+  "misvatting": "Hemorragische cystitis na cyclofosfamide voorkom je met allopurinol.",
+  "juist": "Voorkom ze met voldoende diurese en mesna (uromitexan), dat acroleïne bindt.",
+  "waarom": "Allopurinol hoort bij het tumorlysissyndroom.",
+  "sectie": "on8-orgaantoxiciteit"
+ },
+ {
+  "id": "on-mis-h8-77",
+  "hoofdstuk": 8,
+  "kop": "Mucositis",
+  "misvatting": "Bij 5-FU-mucositis geef je foliumzuur als antidotum gelijktijdig.",
+  "juist": "Foliumzuur/levofolinezuur is het antidotum voor methotrexaat; bij 5-FU niet gelijktijdig.",
+  "waarom": "Voor mucositis zijn er ook orale cryotherapie en low level laser.",
+  "sectie": "on8-mucositis"
+ },
+ {
+  "id": "on-mis-h8-78",
+  "hoofdstuk": 8,
+  "kop": "Botversterkers",
+  "misvatting": "Denosumab geeft minder osteonecrose van de kaak dan zoledronaat.",
+  "juist": "Denosumab is efficiënter maar geeft meer hypocalciëmie en meer osteonecrose van de kaak.",
+  "waarom": "Daarom: calcium en vitamine D bijgeven en vóór de start naar de tandarts.",
+  "familie": "botversterkers",
+  "sectie": "on8-botversterkers"
+ },
+ {
+  "id": "on-mis-h8-79",
+  "hoofdstuk": 8,
+  "kop": "Tumorlysissyndroom",
+  "misvatting": "Het tumorlysissyndroom geeft hypercalciëmie en hypokaliëmie.",
+  "juist": "Het geeft hyperurikemie, hyperkaliëmie, hyperfosfatemie en hypocalciëmie, met nierinsufficiëntie.",
+  "waarom": "Preventie met hydratatie en allopurinol; rasburicase bij ernst.",
+  "sectie": "on8-tumorlysissyndroom"
+ },
+ {
+  "id": "on-mis-h8-80",
+  "hoofdstuk": 8,
+  "kop": "Interacties",
+  "misvatting": "Pompelmoes induceert CYP3A4 en Sint-Janskruid remt het.",
+  "juist": "Sint-Janskruid induceert, pompelmoes remt CYP3A4.",
+  "waarom": "Substraten zoals TKI's en mTOR-remmers worden dan sneller of trager afgebroken.",
+  "familie": "cyp3a4",
+  "sectie": "on8-interacties"
+ },
+ {
+  "id": "on-mis-h9-01",
+  "hoofdstuk": 9,
+  "kop": "Integratieve oncologie (IO)",
+  "misvatting": "Kruiden en supplementen zijn natuurlijk, dus ze kunnen onmogelijk met de kankertherapie interageren.",
+  "juist": "Kruiden, supplementen en dergelijke kunnen interageren met de therapie (bv. Sint-Janskruid induceert CYP3A4); bespreek ze met het team.",
+  "waarom": "Natuurlijk betekent niet inert: interacties zijn een echt risico.",
+  "letop": "ON9-LO1",
+  "familie": "alt-comp-integr",
+  "sectie": "on9-integratieve-oncologie"
+ },
+ {
+  "id": "on-mis-h9-02",
+  "hoofdstuk": 9,
+  "kop": "Integratieve oncologie (IO)",
+  "misvatting": "Complementaire geneeskunde en alternatieve geneeskunde zijn hetzelfde.",
+  "juist": "Alternatief = in plaats van de klassieke behandeling; complementair = samen met; integratief = samen met, op een persoonlijke, wetenschappelijke en veilige manier.",
+  "waarom": "Alternatief ≠ complementair ≠ integratief: enkel alternatief vervangt de klassieke behandeling.",
+  "familie": "alt-comp-integr",
+  "sectie": "on9-integratieve-oncologie"
+ },
+ {
+  "id": "on-mis-h9-03",
+  "hoofdstuk": 9,
+  "kop": "Integratieve oncologie (IO)",
+  "misvatting": "Integratieve oncologie betekent dat je yoga of kruiden kiest in plaats van chemotherapie.",
+  "juist": "IO is nooit in plaats van de klassieke behandeling, maar een aanvulling.",
+  "waarom": "Vervanging is alternatief.",
+  "familie": "alt-comp-integr",
+  "sectie": "on9-integratieve-oncologie"
+ },
+ {
+  "id": "on-mis-h9-04",
+  "hoofdstuk": 9,
+  "kop": "Integratieve oncologie (IO)",
+  "misvatting": "Empathisch zijn betekent de gevoelens van de patiënt overnemen.",
+  "juist": "Empathisch: ik versta en luister, neem je gevoelens niet over en oordeel niet; assertief: ik respecteer mezelf en jou.",
+  "waarom": "Empathie is begrijpen zonder over te nemen.",
+  "familie": "communicatie-io",
+  "sectie": "on9-integratieve-oncologie"
+ },
+ {
+  "id": "on-mis-h9-05",
+  "hoofdstuk": 9,
+  "kop": "Integratieve oncologie (IO)",
+  "misvatting": "In shared decision making is de patiënt de expert van de geneeskunde.",
+  "juist": "De arts is de expert van de geneeskunde, de patiënt is de expert van zijn leven, waarden en persoonlijke situatie.",
+  "waarom": "Beide expertises zijn nodig.",
+  "sectie": "on9-integratieve-oncologie"
+ },
+ {
+  "id": "on-mis-h9-06",
+  "hoofdstuk": 9,
+  "kop": "Integratieve oncologie (IO)",
+  "misvatting": "Slaap is een vaste pijler van het gepersonaliseerde leefstijlplan.",
+  "juist": "Vaste pijlers: beweging, voeding, stress en ontspanning, alcohol en tabak. Slaap is optioneel (7–9 u).",
+  "waarom": "De vier vaste pijlers zijn anders.",
+  "familie": "vast-optioneel",
+  "sectie": "on9-integratieve-oncologie"
+ },
+ {
+  "id": "on-mis-h9-07",
+  "hoofdstuk": 9,
+  "kop": "Casus: van diagnose tot nazorg (AJ, 45 jaar)",
+  "misvatting": "Een gerust 'het komt zeker goed' is de beste manier om een patiënte bij de diagnose te steunen.",
+  "juist": "Valse geruststelling is een valkuil; erken, dedramatiseer en werk stap voor stap.",
+  "waarom": "Je kan de afloop niet garanderen; dedramatiseren is niet geruststellen met een belofte.",
+  "familie": "communicatie-diagnose",
+  "sectie": "on9-casus-diagnose-tot-nazorg"
+ },
+ {
+  "id": "on-mis-h9-08",
+  "hoofdstuk": 9,
+  "kop": "Casus: van diagnose tot nazorg (AJ, 45 jaar)",
+  "misvatting": "Bij gemetastaseerde borstkanker (M+) begin je met mastectomie.",
+  "juist": "Bij M+: chemotherapie met anti-HER2-therapie en antihormonale therapie, geen operatie; het doel verschuift naar controle.",
+  "waarom": "Heelkunde is bij M+ niet het eerste doel.",
+  "sectie": "on9-casus-diagnose-tot-nazorg"
+ },
+ {
+  "id": "on-mis-h9-09",
+  "hoofdstuk": 9,
+  "kop": "Casus: van diagnose tot nazorg (AJ, 45 jaar)",
+  "misvatting": "Als een CT een onzeker letsel toont, wacht je met de behandeling van de borstkanker tot dat letsel duidelijk is.",
+  "juist": "Eerlijk zeggen wat bekend en onbekend is; de eerste stap is de behandeling van de borstkanker, met controle-CT na 3 maanden.",
+  "waarom": "Onzekerheid is geen reden voor uitstel.",
+  "sectie": "on9-casus-diagnose-tot-nazorg"
+ },
+ {
+  "id": "on-mis-h9-10",
+  "hoofdstuk": 9,
+  "kop": "Cognitieve problemen tijdens en na de behandeling",
+  "misvatting": "Cognitieve problemen na chemotherapie zijn enkel een gevolg van directe neurotoxiciteit.",
+  "juist": "Het is een complexe interactie van directe en indirecte neurotoxiciteit, hormonale, genetische, fysiologische en psychologische factoren; een deel heeft ze al vóór de behandeling.",
+  "waarom": "Meerdere factoren, niet één oorzaak.",
+  "sectie": "on9-cognitieve-problemen-tijdens-na"
+ },
+ {
+  "id": "on-mis-h9-11",
+  "hoofdstuk": 9,
+  "kop": "Symptomen: vermoeidheid, pijn, angst, slapeloosheid",
+  "misvatting": "Duloxetine werkt na 2–3 weken zowel op pijn als op het humeur.",
+  "juist": "Op pijn na 2–3 weken, op het humeur pas na ± 12 weken.",
+  "waarom": "De timing verschilt.",
+  "familie": "duloxetine-termijn",
+  "sectie": "on9-symptomen-vermoeidheid-pijn-angst"
+ },
+ {
+  "id": "on-mis-h9-12",
+  "hoofdstuk": 9,
+  "kop": "Symptomen: vermoeidheid, pijn, angst, slapeloosheid",
+  "misvatting": "Yoga is de best bewezen behandeling van slapeloosheid.",
+  "juist": "CGT-I is de best bewezen behandeling; yoga is een samenspel van beweging, ademhaling, relaxatie en meditatie.",
+  "waarom": "Yoga kan helpen maar is niet de best bewezen behandeling.",
+  "sectie": "on9-symptomen-vermoeidheid-pijn-angst"
+ },
+ {
+  "id": "on-mis-h9-13",
+  "hoofdstuk": 9,
+  "kop": "Het belang van staging en concordante diagnostiek",
+  "misvatting": "Een klachtenvrije patiënte met een kleine tumor en een licht verhoogde tumormerker heeft geen uitgebreide ziekte.",
+  "juist": "Zonder volledige staging blijf je bij de verkeerde conclusie (SA had uitgebreide metastasen met dreigend leverfalen).",
+  "waarom": "Klachten, tumorgrootte en tumormerker voorspellen de uitbreiding niet.",
+  "sectie": "on9-belang-staging-concordante-diagnostiek"
+ },
+ {
+  "id": "on-mis-h9-14",
+  "hoofdstuk": 9,
+  "kop": "Het belang van staging en concordante diagnostiek",
+  "misvatting": "Een PET/CT met veel letsels bewijst metastasen; een biopsie is overbodig.",
+  "juist": "Beeldvorming kan fout-positief zijn (GM: sarcoïdose); biopteer indien het resultaat het beleid verandert.",
+  "waarom": "Concordantie met pathologie is nodig.",
+  "sectie": "on9-belang-staging-concordante-diagnostiek"
+ },
+ {
+  "id": "on-mis-h9-15",
+  "hoofdstuk": 9,
+  "kop": "Het belang van staging en concordante diagnostiek",
+  "misvatting": "Alle borstkankers groeien snel.",
+  "juist": "Van 1 cel tot 0,5 cm duurt gemiddeld 4–6 jaar; er bestaan indolente en agressieve vormen.",
+  "waarom": "Groeisnelheid varieert sterk.",
+  "sectie": "on9-belang-staging-concordante-diagnostiek"
+ },
+ {
+  "id": "on-mis-h9-16",
+  "hoofdstuk": 9,
+  "kop": "Opvolging: denk altijd aan herval",
+  "misvatting": "Normale mammo, echo en tumormerker sluiten een nieuwe tumor uit.",
+  "juist": "Nieuwe symptomen verdienen een volledig onderzoek (PET/CT toonde een cervixcarcinoom).",
+  "waarom": "De tumormerker en borstbeeldvorming dekken andere tumoren niet.",
+  "sectie": "on9-opvolging-denk-altijd-aan"
+ },
+ {
+  "id": "on-mis-h9-17",
+  "hoofdstuk": 9,
+  "kop": "Opvolging: denk altijd aan herval",
+  "misvatting": "Herval komt enkel in de eerste jaren voor.",
+  "juist": "Laat herval is mogelijk bij hormoongevoelige borstkanker (metastasen na 20 jaar).",
+  "waarom": "Late recidieven bestaan.",
+  "sectie": "on9-opvolging-denk-altijd-aan"
+ },
+ {
+  "id": "on-mis-h9-18",
+  "hoofdstuk": 9,
+  "kop": "Jonge patiënten (AYA: adolescenten en jongvolwassenen)",
+  "misvatting": "Een hormonaal spiraaltje is veilig na borstkanker omdat het lokaal werkt.",
+  "juist": "Hormonale contraceptie is gecontra-indiceerd; opties: condoom, koperspiraaltje, sterilisatie.",
+  "waarom": "Ook het hormonale spiraaltje wordt verwijderd.",
+  "sectie": "on9-jonge-patienten"
+ },
+ {
+  "id": "on-mis-h9-19",
+  "hoofdstuk": 9,
+  "kop": "Jonge patiënten (AYA: adolescenten en jongvolwassenen)",
+  "misvatting": "Bij BRCA1 is preventieve ovariëctomie vóór 50 jaar aanbevolen en bij BRCA2 vóór 40.",
+  "juist": "BRCA1: vóór 40 jaar; BRCA2: vóór 50 jaar.",
+  "waarom": "De volgorde wordt vaak omgekeerd.",
+  "familie": "brca-leeftijd",
+  "sectie": "on9-jonge-patienten"
+ },
+ {
+  "id": "on-mis-h9-20",
+  "hoofdstuk": 9,
+  "kop": "Jonge patiënten (AYA: adolescenten en jongvolwassenen)",
+  "misvatting": "CHEK2, ATM, PALB2 en PTEN zijn hoge-penetrantiegenen net als BRCA1/2.",
+  "juist": "Hoge penetrantie: BRCA1, BRCA2 en TP53; matige penetrantie: o.a. CHEK2, ATM, PALB2, PTEN.",
+  "waarom": "Het onderscheid is de penetrantie.",
+  "familie": "penetrantie",
+  "sectie": "on9-jonge-patienten"
+ },
+ {
+  "id": "on-mis-h9-21",
+  "hoofdstuk": 9,
+  "kop": "Jonge patiënten (AYA: adolescenten en jongvolwassenen)",
+  "misvatting": "Reconstructie met een prothese is een lange complexe ingreep; eigen weefsel is eenvoudig.",
+  "juist": "Prothese: korte, eenvoudige ingreep, snelle revalidatie; eigen weefsel (bv. buikflap): lange, complexe ingreep, mooier resultaat, verlies flap 2–3 %.",
+  "waarom": "De eigenschappen worden verwisseld.",
+  "familie": "reconstructie",
+  "sectie": "on9-jonge-patienten"
+ },
+ {
+  "id": "on-mis-h9-22",
+  "hoofdstuk": 9,
+  "kop": "Jonge patiënten (AYA: adolescenten en jongvolwassenen)",
+  "misvatting": "Bestraling kan tijdens de zwangerschap als de foetus afgeschermd wordt.",
+  "juist": "Bestraling wordt niet tijdens de zwangerschap gegeven; chirurgie kan, chemotherapie niet in het eerste trimester.",
+  "waarom": "Veiligheid van de foetus.",
+  "sectie": "on9-jonge-patienten"
+ },
+ {
+  "id": "on-mis-h9-23",
+  "hoofdstuk": 9,
+  "kop": "Oudere patiënten (geriatrische oncologie)",
+  "misvatting": "Chronologische leeftijd bepaalt of een oudere kankerpatiënt chemotherapie kan krijgen.",
+  "juist": "Biologische en functionele reserve (frailty) tellen; chemotherapie is in principe haalbaar met goede selectie.",
+  "waarom": "Leeftijd alleen volstaat niet.",
+  "sectie": "on9-oudere-patienten"
+ },
+ {
+  "id": "on-mis-h9-24",
+  "hoofdstuk": 9,
+  "kop": "Oudere patiënten (geriatrische oncologie)",
+  "misvatting": "Bij ouderen neemt de nierexcretie toe en daalt de toxiciteit.",
+  "juist": "Absorptie, verdelingsvolume, leverstofwisseling en nierexcretie dalen: meer toxiciteit.",
+  "waarom": "Verminderde klaring verhoogt de toxiciteit.",
+  "sectie": "on9-oudere-patienten"
+ },
+ {
+  "id": "on-mis-h9-25",
+  "hoofdstuk": 9,
+  "kop": "Oudere patiënten (geriatrische oncologie)",
+  "misvatting": "Een G8 > 14 betekent dat een geriatrisch assessment verplicht is.",
+  "juist": "G8 ≤ 14: risico (± 50 %), assessment nuttig; G8 > 14: fit, assessment zelden nodig maar blijf alert.",
+  "waarom": "De afkap is 14.",
+  "familie": "g8",
+  "sectie": "on9-oudere-patienten"
+ },
+ {
+  "id": "on-mis-h9-26",
+  "hoofdstuk": 9,
+  "kop": "Oudere patiënten (geriatrische oncologie)",
+  "misvatting": "Klinische studies tonen direct wat werkt bij alle ouderen.",
+  "juist": "Ouderen zijn ondervertegenwoordigd: de resultaten gelden voor selectie fitte ouderen.",
+  "waarom": "Selectiebias.",
+  "sectie": "on9-oudere-patienten"
+ }
+]

@@ -57,6 +57,18 @@ import AdemTekenen from "./vakken/adem/paginas/Tekenen";
 import AdemSchuiven from "./vakken/adem/paginas/Schuiven";
 import AdemExamen from "./vakken/adem/paginas/Examen";
 import AdemRapport from "./vakken/adem/paginas/Rapport";
+import OncoStart from "./vakken/oncologie/paginas/Start";
+import OncoSessie from "./vakken/oncologie/paginas/Sessie";
+import { GroteLijn as OncoGroteLijn, Inhoudstafel as OncoInhoud, LeesSectie as OncoLeesSectie } from "./vakken/oncologie/paginas/Lezen";
+import OncoLeerpad from "./vakken/oncologie/paginas/Leerpad";
+import OncoOefenen from "./vakken/oncologie/paginas/Oefenen";
+import OncoBegrippen from "./vakken/oncologie/paginas/Begrippen";
+import OncoMatrices from "./vakken/oncologie/paginas/Matrices";
+import OncoOpen from "./vakken/oncologie/paginas/Open";
+import OncoOud from "./vakken/oncologie/paginas/Oud";
+import OncoExamen from "./vakken/oncologie/paginas/Examen";
+import OncoRapport from "./vakken/oncologie/paginas/Rapport";
+import OncoPlanning from "./vakken/oncologie/paginas/Planning";
 import BiostatStart from "./vakken/biostatistiek/paginas/Start";
 import BiostatSessie from "./vakken/biostatistiek/paginas/Sessie";
 import { GroteLijn as BiostatGroteLijn, Inhoudstafel as BiostatInhoud, LeesSectie as BiostatLeesSectie } from "./vakken/biostatistiek/paginas/Lezen";
@@ -151,6 +163,20 @@ export default function App() {
           <Route path="/adem/examen" element={<AdemExamen />} />
           <Route path="/adem/rapport" element={<AdemRapport />} />
           <Route path="/adem/videos" element={<VideosPage vak="adem" />} />
+          <Route path="/onco" element={<OncoStart />} />
+          <Route path="/onco/sessie" element={<OncoSessie />} />
+          <Route path="/onco/lezen" element={<OncoInhoud />} />
+          <Route path="/onco/lezen/:sectie" element={<OncoLeesSectie />} />
+          <Route path="/onco/grote-lijn" element={<OncoGroteLijn />} />
+          <Route path="/onco/leerpad" element={<OncoLeerpad />} />
+          <Route path="/onco/oefenen" element={<OncoOefenen />} />
+          <Route path="/onco/begrippen" element={<OncoBegrippen />} />
+          <Route path="/onco/matrices" element={<OncoMatrices />} />
+          <Route path="/onco/open" element={<OncoOpen />} />
+          <Route path="/onco/oud" element={<OncoOud />} />
+          <Route path="/onco/examen" element={<OncoExamen />} />
+          <Route path="/onco/rapport" element={<OncoRapport />} />
+          <Route path="/onco/planning" element={<OncoPlanning />} />
           <Route path="/biostat" element={<BiostatStart />} />
           <Route path="/biostat/sessie" element={<BiostatSessie />} />
           <Route path="/biostat/lezen" element={<BiostatInhoud />} />

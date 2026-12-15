@@ -1,0 +1,5917 @@
+[
+ {
+  "id": "on-oef-h1-01",
+  "hoofdstuk": 1,
+  "kop": "De wereld en België in cijfers",
+  "titel": "Top 3 nieuwe diagnoses wereldwijd (2020)",
+  "uitleg": "Vul de tabel in: welke kankers staan bij vrouwen en mannen op rang 1, 2 en 3, met het percentage?",
+  "type": "tabel",
+  "kolommen": [
+   "Rang",
+   "Vrouwen",
+   "Mannen"
+  ],
+  "rijen": [
+   [
+    "1",
+    "borst (26 %)",
+    "long (15,4 %)"
+   ],
+   [
+    "2",
+    "colorectaal (9,9 %)",
+    "prostaat (15,1 %)"
+   ],
+   [
+    "3",
+    "long (8,8 %)",
+    "colorectaal (11,4 %)"
+   ]
+  ],
+  "sectie": "on1-wereld-belgie-cijfers"
+ },
+ {
+  "id": "on-oef-h1-02",
+  "hoofdstuk": 1,
+  "kop": "De wereld en België in cijfers",
+  "titel": "Cijfers wereldwijd en in België",
+  "uitleg": "Vul de kerngetallen in.",
+  "type": "tabel",
+  "kolommen": [
+   "Maat",
+   "Cijfer"
+  ],
+  "rijen": [
+   [
+    "Nieuwe gevallen wereldwijd (2018)",
+    "> 18 miljoen"
+   ],
+   [
+    "Overlijdens wereldwijd per jaar",
+    "bijna 10 miljoen"
+   ],
+   [
+    "Nieuwe diagnoses België per jaar (2021)",
+    "± 75.000 (40.000 mannen, 35.000 vrouwen)"
+   ],
+   [
+    "Levenslang risico België",
+    "1 op 3 mannen, 1 op 4 vrouwen"
+   ],
+   [
+    "Mortaliteit België per jaar",
+    "> 27.000 (± een kwart van alle overlijdens)"
+   ],
+   [
+    "Hart- en vaatziekte opnieuw grotere doodsoorzaak",
+    "boven 85 jaar"
+   ]
+  ],
+  "sectie": "on1-wereld-belgie-cijfers"
+ },
+ {
+  "id": "on-oef-h1-03",
+  "hoofdstuk": 1,
+  "kop": "De wereld en België in cijfers",
+  "titel": "Sterfte in België per geslacht",
+  "uitleg": "Welke kankers geven de meeste sterfte? Koppel.",
+  "type": "koppel",
+  "paren": [
+   {
+    "links": "Mannen",
+    "rechts": "long, prostaat, colorectaal, pancreas"
+   },
+   {
+    "links": "Vrouwen",
+    "rechts": "long, borst, colorectaal, pancreas"
+   }
+  ],
+  "sectie": "on1-wereld-belgie-cijfers"
+ },
+ {
+  "id": "on-oef-h1-04",
+  "hoofdstuk": 1,
+  "kop": "Incidentie versus mortaliteit: hoe agressief is een tumor?",
+  "titel": "Incidentie en mortaliteit samen lezen",
+  "uitleg": "Koppel de tumor aan de verhouding.",
+  "type": "koppel",
+  "paren": [
+   {
+    "links": "Prostaatkanker",
+    "rechts": "hoge incidentie, lage mortaliteit"
+   },
+   {
+    "links": "Borstkanker",
+    "rechts": "hoge incidentie, lage mortaliteit"
+   },
+   {
+    "links": "Pancreascarcinoom",
+    "rechts": "incidentie ≈ mortaliteit, bijna altijd dodelijk"
+   },
+   {
+    "links": "Slokdarmcarcinoom",
+    "rechts": "incidentie ≈ mortaliteit, bijna altijd dodelijk"
+   }
+  ],
+  "sectie": "on1-incidentie-versus-mortaliteit-hoe"
+ },
+ {
+  "id": "on-oef-h1-05",
+  "hoofdstuk": 1,
+  "kop": "Trends: wat beweegt de cijfers echt?",
+  "titel": "Trends: echt of artefact?",
+  "uitleg": "Koppel elke trend aan de verklaring.",
+  "type": "koppel",
+  "paren": [
+   {
+    "links": "Prostaatkanker VS ± 1990: scherpe piek",
+    "rechts": "PSA-test (detectie-artefact)"
+   },
+   {
+    "links": "Borstkanker jaren ’80–’90: stijging",
+    "rechts": "mammografiescreening, vroegere stadia"
+   },
+   {
+    "links": "Longkanker bij vrouwen blijft stijgen",
+    "rechts": "late start en latere stop met roken, tientallen jaren vertraging"
+   },
+   {
+    "links": "Maagkanker daalt",
+    "rechts": "koelkasthypothese: minder roken/pekelen, nitraat/nitriet en aflatoxine"
+   }
+  ],
+  "sectie": "on1-trends-wat-beweegt-cijfers"
+ },
+ {
+  "id": "on-oef-h1-06",
+  "hoofdstuk": 1,
+  "kop": "Kanker en leeftijd",
+  "titel": "Kanker bij AYA’s",
+  "uitleg": "Koppel de groep aan de frequentste tumoren.",
+  "type": "koppel",
+  "paren": [
+   {
+    "links": "Mannelijke AYA’s",
+    "rechts": "testiskanker, melanoom, Hodgkinlymfoom, hersentumoren"
+   },
+   {
+    "links": "Vrouwelijke AYA’s",
+    "rechts": "borstkanker, melanoom, cervixcarcinoom, schildkliertumoren, Hodgkinlymfoom"
+   },
+   {
+    "links": "Kinderen tot 14 jaar",
+    "rechts": "leukemie, hersentumoren, bepaalde niertumoren, sarcomen"
+   }
+  ],
+  "sectie": "on1-kanker-leeftijd"
+ },
+ {
+  "id": "on-oef-h1-07",
+  "hoofdstuk": 1,
+  "kop": "Kanker en leeftijd",
+  "titel": "Mortaliteit per leeftijd",
+  "uitleg": "Vul de tabel in.",
+  "type": "tabel",
+  "kolommen": [
+   "Groep",
+   "Belangrijkste doodsoorzaak door kanker"
+  ],
+  "rijen": [
+   [
+    "0–29 jaar",
+    "leukemie, hersen- en botkanker"
+   ],
+   [
+    "vanaf 30 jaar, vrouwen",
+    "borstkanker"
+   ],
+   [
+    "vanaf 30 jaar, mannen",
+    "longkanker"
+   ],
+   [
+    "vanaf 45 jaar, mannen",
+    "1 op 3 sterfgevallen is longkanker"
+   ],
+   [
+    "vanaf 45 jaar, vrouwen",
+    "1 op 5 sterfgevallen is borstkanker"
+   ]
+  ],
+  "sectie": "on1-kanker-leeftijd"
+ },
+ {
+  "id": "on-oef-h1-08",
+  "hoofdstuk": 1,
+  "kop": "Dynamiek: lange stille fase, korte klinische fase",
+  "titel": "Natuurlijke dynamiek van een tumor",
+  "uitleg": "Zet in de juiste volgorde.",
+  "type": "volgorde",
+  "items": [
+   "Tumor groeit jaren tot decennia (preklinische, asymptomatische fase)",
+   "Tumor wordt groot genoeg voor massa-effect, invasie of metastasen",
+   "Korte klinische fase met symptomen en radiologische afwijkingen",
+   "Diagnose, vaak al in een gevorderd stadium"
+  ],
+  "sectie": "on1-dynamiek-lange-stille-fase"
+ },
+ {
+  "id": "on-oef-h1-09",
+  "hoofdstuk": 1,
+  "kop": "De klassieke mechanismen en symptomen",
+  "titel": "De mechanismen en symptomen",
+  "uitleg": "Koppel het mechanisme aan een voorbeeld.",
+  "type": "koppel",
+  "paren": [
+   {
+    "links": "Afsluiting of compressie van een hol orgaan",
+    "rechts": "VCS-syndroom"
+   },
+   {
+    "links": "Massavorming",
+    "rechts": "knobbel in de borst of epilepsie bij hersentumor"
+   },
+   {
+    "links": "Ulceratie, soms met bloeding",
+    "rechts": "niet-genezende aft of anemie door maagbloeding"
+   },
+   {
+    "links": "Pijn",
+    "rechts": "Pancoasttumor (superior sulcus)"
+   },
+   {
+    "links": "Onverklaarde klachten",
+    "rechts": "gewichtsverlies > 10 % in 6 maanden, anorexie, cachexie, foetor ex ore"
+   },
+   {
+    "links": "Effusie en ascites",
+    "rechts": "pleuravocht, pericardvocht, buikvocht"
+   },
+   {
+    "links": "Koorts van ongekende oorsprong",
+    "rechts": "lymfoom, leukemie, niercarcinoom"
+   },
+   {
+    "links": "B-symptomen",
+    "rechts": "koorts > 38,5 °C, nachtzweten, gewichtsverlies > 10 %"
+   },
+   {
+    "links": "Paraneoplastisch syndroom",
+    "rechts": "myasthenia gravis, acanthosis nigricans"
+   }
+  ],
+  "sectie": "on1-klassieke-mechanismen-symptomen"
+ },
+ {
+  "id": "on-oef-h1-10",
+  "hoofdstuk": 1,
+  "kop": "De klassieke mechanismen en symptomen",
+  "titel": "KNG: B-symptomen",
+  "uitleg": "Vul de drie elementen van de B-symptomen in.",
+  "type": "tabel",
+  "kolommen": [
+   "Letter",
+   "Symptoom",
+   "Grens"
+  ],
+  "rijen": [
+   [
+    "K",
+    "Koorts",
+    "> 38,5 °C"
+   ],
+   [
+    "N",
+    "Nachtzweten",
+    "–"
+   ],
+   [
+    "G",
+    "Gewichtsverlies",
+    "> 10 %"
+   ]
+  ],
+  "sectie": "on1-klassieke-mechanismen-symptomen"
+ },
+ {
+  "id": "on-oef-h1-11",
+  "hoofdstuk": 1,
+  "kop": "De klassieke mechanismen en symptomen",
+  "titel": "Koortsgrenzen",
+  "uitleg": "Koppel de grens aan het begrip.",
+  "type": "koppel",
+  "paren": [
+   {
+    "links": "Koorts van ongekende oorsprong (e.c.i.)",
+    "rechts": "> 38,3 °C"
+   },
+   {
+    "links": "B-symptomen (koorts)",
+    "rechts": "> 38,5 °C"
+   }
+  ],
+  "sectie": "on1-klassieke-mechanismen-symptomen"
+ },
+ {
+  "id": "on-oef-h1-12",
+  "hoofdstuk": 1,
+  "kop": "De klassieke mechanismen en symptomen",
+  "titel": "Paraneoplastische syndromen",
+  "uitleg": "Koppel het voorbeeld aan het type.",
+  "type": "koppel",
+  "paren": [
+   {
+    "links": "Myasthenia gravis (antistoffen tegen acetylcholinereceptor)",
+    "rechts": "neurologisch"
+   },
+   {
+    "links": "Onverklaarde anemie",
+    "rechts": "hematologisch"
+   },
+   {
+    "links": "Acanthosis nigricans, acrokeratosis paraneoplastica",
+    "rechts": "cutaan"
+   },
+   {
+    "links": "Syndroom van Raynaud",
+    "rechts": "vasculair/cutaan paraneoplastisch voorbeeld"
+   }
+  ],
+  "sectie": "on1-klassieke-mechanismen-symptomen"
+ },
+ {
+  "id": "on-oef-h2-01",
+  "hoofdstuk": 2,
+  "kop": "Medicatie",
+  "titel": "Medicatie als carcinogeen",
+  "uitleg": "Vul de tabel in.",
+  "type": "tabel",
+  "kolommen": [
+   "Medicatie",
+   "Kanker (voorbeelden)",
+   "Mechanisme"
+  ],
+  "rijen": [
+   [
+    "Hormonen",
+    "borst, vrouwelijke geslachtsorganen",
+    "via hormoonreceptoren"
+   ],
+   [
+    "Chemotherapie",
+    "myeloïde kankers (bv. acute myeloïde leukemie)",
+    "DNA-schade"
+   ],
+   [
+    "Immuunsuppressie",
+    "lymfomen",
+    "DNA-schade, oncogene virussen"
+   ]
+  ],
+  "sectie": "on2-medicatie"
+ },
+ {
+  "id": "on-oef-h2-02",
+  "hoofdstuk": 2,
+  "kop": "Virussen",
+  "titel": "Virussen en kankers",
+  "uitleg": "Vul de tabel in.",
+  "type": "tabel",
+  "kolommen": [
+   "Virus",
+   "Kanker"
+  ],
+  "rijen": [
+   [
+    "HPV (humaan papillomavirus)",
+    "hoofd-hals, baarmoederhals"
+   ],
+   [
+    "EBV (Epstein-Barr)",
+    "hoofd-hals, maag, lymfomen"
+   ],
+   [
+    "HBV, HCV (hepatitis B en C)",
+    "lever"
+   ],
+   [
+    "HIV",
+    "Kaposisarcoom, lymfomen"
+   ],
+   [
+    "HHV8 (= KSHV)",
+    "Kaposisarcoom"
+   ]
+  ],
+  "sectie": "on2-virussen"
+ },
+ {
+  "id": "on-oef-h2-03",
+  "hoofdstuk": 2,
+  "kop": "Overzicht",
+  "titel": "Overzicht preventie en screening (deel 1)",
+  "uitleg": "Vul de tabel in.",
+  "type": "tabel",
+  "kolommen": [
+   "Kanker",
+   "Primaire preventie",
+   "Screening"
+  ],
+  "rijen": [
+   [
+    "Borst",
+    "gezonde levensstijl",
+    "mammografie 50–69 jaar"
+   ],
+   [
+    "Baarmoederhals",
+    "HPV-vaccinatie, condoom",
+    "uitstrijkje/HPV-test 25–64 jaar"
+   ],
+   [
+    "Colorectaal",
+    "levensstijl",
+    "FOB, bij positief coloscopie"
+   ]
+  ],
+  "sectie": "on2-overzicht"
+ },
+ {
+  "id": "on-oef-h2-04",
+  "hoofdstuk": 2,
+  "kop": "Overzicht",
+  "titel": "Overzicht preventie en screening (deel 2)",
+  "uitleg": "Vul de tabel in.",
+  "type": "tabel",
+  "kolommen": [
+   "Kanker",
+   "Primaire preventie",
+   "Screening"
+  ],
+  "rijen": [
+   [
+    "Long",
+    "niet roken",
+    "lage-dosis-CT bij rokers (nog niet in België)"
+   ],
+   [
+    "Prostaat",
+    "–",
+    "PSA (omstreden)"
+   ],
+   [
+    "Huid (melanoom)",
+    "UV-bescherming",
+    "dermatologisch onderzoek (ABCD)"
+   ]
+  ],
+  "sectie": "on2-overzicht"
+ },
+ {
+  "id": "on-oef-h2-05",
+  "hoofdstuk": 2,
+  "kop": "Erfelijk versus verworven",
+  "titel": "Syndromen en genen",
+  "uitleg": "Koppel het syndroom aan het gen of de oorzaak.",
+  "type": "koppel",
+  "paren": [
+   {
+    "links": "Li-Fraumeni",
+    "rechts": "TP53"
+   },
+   {
+    "links": "Ataxia telangiectasia",
+    "rechts": "ATM"
+   },
+   {
+    "links": "Down",
+    "rechts": "trisomie 21"
+   },
+   {
+    "links": "Neurofibromatose",
+    "rechts": "NF1"
+   },
+   {
+    "links": "Fanconi",
+    "rechts": "meerdere genen"
+   },
+   {
+    "links": "Retinoblastoom",
+    "rechts": "RB1"
+   }
+  ],
+  "sectie": "on2-erfelijk-versus-verworven"
+ },
+ {
+  "id": "on-oef-h2-06",
+  "hoofdstuk": 2,
+  "kop": "Baarmoederhalskanker",
+  "titel": "Natuurlijk verloop van baarmoederhalskanker",
+  "uitleg": "Zet in de juiste volgorde.",
+  "type": "volgorde",
+  "items": [
+   "Piek van HPV-infecties (15–20 jaar, kort na start seksuele activiteit)",
+   "Piek van precancereuze letsels (± 10 jaar later)",
+   "Piek van invasieve kankers (40–50 jaar)"
+  ],
+  "sectie": "on2-baarmoederhalskanker"
+ },
+ {
+  "id": "on-oef-h2-07",
+  "hoofdstuk": 2,
+  "kop": "Baarmoederhalskanker",
+  "titel": "Screening baarmoederhals sinds 1 januari 2025",
+  "uitleg": "Vul de tabel in.",
+  "type": "tabel",
+  "kolommen": [
+   "Leeftijd",
+   "Interval",
+   "Eerste onderzoek"
+  ],
+  "rijen": [
+   [
+    "25–29 jaar",
+    "elke 3 jaar",
+    "afwijkende cellen; bij afwijking onmiddellijk HPV"
+   ],
+   [
+    "30–64 jaar",
+    "elke 5 jaar",
+    "HPV; bij positief afwijkende cellen"
+   ]
+  ],
+  "sectie": "on2-baarmoederhalskanker"
+ },
+ {
+  "id": "on-oef-h2-08",
+  "hoofdstuk": 2,
+  "kop": "Baarmoederhalskanker",
+  "titel": "HPV-types",
+  "uitleg": "Koppel het type aan de gevolgen.",
+  "type": "koppel",
+  "paren": [
+   {
+    "links": "Low risk: HPV 6 en 11",
+    "rechts": "genitale wratten"
+   },
+   {
+    "links": "High risk: HPV 16 en 18",
+    "rechts": "kanker"
+   }
+  ],
+  "sectie": "on2-baarmoederhalskanker"
+ },
+ {
+  "id": "on-oef-h2-09",
+  "hoofdstuk": 2,
+  "kop": "Voorwaarden voor populatiescreening",
+  "titel": "Soorten screeningstest",
+  "uitleg": "Koppel het testtype aan voorbeelden.",
+  "type": "koppel",
+  "paren": [
+   {
+    "links": "Klinisch onderzoek",
+    "rechts": "borst-, huidonderzoek"
+   },
+   {
+    "links": "Labotest",
+    "rechts": "PSA, FOB (fecaal occult bloed)"
+   },
+   {
+    "links": "Beeldvorming",
+    "rechts": "mammografie"
+   }
+  ],
+  "sectie": "on2-voorwaarden-voor-populatiescreening"
+ },
+ {
+  "id": "on-oef-h2-10",
+  "hoofdstuk": 2,
+  "kop": "Beroeps- en omgevingsfactoren",
+  "titel": "Beroepsfactoren",
+  "uitleg": "Koppel de factor aan de kanker.",
+  "type": "koppel",
+  "paren": [
+   {
+    "links": "Asbest",
+    "rechts": "long, pleura (mesothelioom)"
+   },
+   {
+    "links": "Benzeen",
+    "rechts": "blaas, hematologische kankers"
+   }
+  ],
+  "sectie": "on2-beroeps-omgevingsfactoren"
+ },
+ {
+  "id": "on-oef-h2-11",
+  "hoofdstuk": 2,
+  "kop": "Primaire preventie: oorzaken vermijden",
+  "titel": "Preventieniveau",
+  "uitleg": "Koppel de maatregel aan het niveau.",
+  "type": "koppel",
+  "paren": [
+   {
+    "links": "HPV-vaccinatie",
+    "rechts": "primaire preventie"
+   },
+   {
+    "links": "Niet roken",
+    "rechts": "primaire preventie"
+   },
+   {
+    "links": "Mammografie",
+    "rechts": "secundaire preventie"
+   },
+   {
+    "links": "FOB-test",
+    "rechts": "secundaire preventie"
+   },
+   {
+    "links": "Dermatologisch onderzoek (ABCD)",
+    "rechts": "secundaire preventie"
+   }
+  ],
+  "sectie": "on2-primaire-preventie-oorzaken-vermijden"
+ },
+ {
+  "id": "on-oef-h2-12",
+  "hoofdstuk": 2,
+  "kop": "Longkanker",
+  "titel": "Screening in België",
+  "uitleg": "Koppel de kanker aan de screeningsstatus.",
+  "type": "koppel",
+  "paren": [
+   {
+    "links": "Borst",
+    "rechts": "mammografie 50–69 jaar"
+   },
+   {
+    "links": "Colorectaal",
+    "rechts": "FOB en coloscopie"
+   },
+   {
+    "links": "Long",
+    "rechts": "lage-dosis-CT, nog geen programma"
+   },
+   {
+    "links": "Prostaat",
+    "rechts": "PSA, geen consensus"
+   }
+  ],
+  "sectie": "on2-longkanker"
+ },
+ {
+  "id": "on-oef-h3-01",
+  "hoofdstuk": 3,
+  "kop": "De evolutie van het hallmark-concept",
+  "titel": "Evolutie van het hallmark-concept",
+  "uitleg": "Wat is nieuw per jaar?",
+  "type": "tabel",
+  "kolommen": [
+   "Jaar",
+   "Wat is nieuw"
+  ],
+  "rijen": [
+   [
+    "2000",
+    "6 hallmarks"
+   ],
+   [
+    "2011",
+    "2 extra hallmarks (energiemetabolisme, ontsnappen aan het immuunsysteem) en 2 enabling characteristics (tumorbevorderende inflammatie, genoominstabiliteit en mutatie)"
+   ],
+   [
+    "2022",
+    "fenotypische plasticiteit ontgrendelen, senescente cellen; ondersteunend: epigenetische herprogrammering en polymorfe microbiomen"
+   ],
+   [
+    "2026",
+    "integratie in vier conceptuele dimensies"
+   ]
+  ],
+  "sectie": "on3-evolutie-hallmark-concept"
+ },
+ {
+  "id": "on-oef-h3-02",
+  "hoofdstuk": 3,
+  "kop": "De evolutie van het hallmark-concept",
+  "titel": "De zes hallmarks van 2000 en hun vergelijking",
+  "uitleg": "Koppel elke eigenschap aan zijn eenvoudige vergelijking.",
+  "type": "tabel",
+  "kolommen": [
+   "Eigenschap",
+   "Vergelijking"
+  ],
+  "rijen": [
+   [
+    "zelfvoorziening in groeisignalen",
+    "het gaspedaal blijft ingedrukt"
+   ],
+   [
+    "ongevoeligheid voor groeiremmende signalen",
+    "de remmen werken niet"
+   ],
+   [
+    "ontwijken van geprogrammeerde celdood",
+    "de cel sterft niet als het lichaam een defecte cel zou vernietigen"
+   ],
+   [
+    "onbeperkt replicatievermogen",
+    "oneindig veel generaties nakomelingen"
+   ],
+   [
+    "aanhoudende vorming van nieuwe bloedvaten",
+    "de tumor laat zich door het lichaam voorzien van bloed"
+   ],
+   [
+    "weefselinvasie en metastasering",
+    "ingroei in omliggend weefsel en verspreiding in het lichaam"
+   ]
+  ],
+  "sectie": "on3-evolutie-hallmark-concept"
+ },
+ {
+  "id": "on-oef-h3-03",
+  "hoofdstuk": 3,
+  "kop": "De evolutie van het hallmark-concept",
+  "titel": "De vier dimensies van 2026",
+  "uitleg": "Koppel de vraag aan de dimensie.",
+  "type": "koppel",
+  "paren": [
+   {
+    "links": "Wat kan de tumorcel doen?",
+    "rechts": "functionele eigenschappen"
+   },
+   {
+    "links": "Hoe kan ze die eigenschappen krijgen?",
+    "rechts": "omstandigheden die hallmarks mogelijk maken"
+   },
+   {
+    "links": "Welke cellen helpen haar?",
+    "rechts": "cellen uit de tumoromgeving"
+   },
+   {
+    "links": "Hoe beïnvloeden tumor en organisme elkaar?",
+    "rechts": "systemische interacties (o.a. cachexie)"
+   }
+  ],
+  "sectie": "on3-evolutie-hallmark-concept"
+ },
+ {
+  "id": "on-oef-h3-04",
+  "hoofdstuk": 3,
+  "kop": "De evolutie van het hallmark-concept",
+  "titel": "Evolutie van het concept in volgorde",
+  "uitleg": "Zet in chronologische volgorde.",
+  "type": "volgorde",
+  "items": [
+   "6 hallmarks (2000)",
+   "2 extra hallmarks en 2 enabling characteristics (2011)",
+   "fenotypische plasticiteit en senescente cellen (2022)",
+   "vier conceptuele dimensies (2026)"
+  ],
+  "sectie": "on3-evolutie-hallmark-concept"
+ },
+ {
+  "id": "on-oef-h3-05",
+  "hoofdstuk": 3,
+  "kop": "Een korte geschiedenis",
+  "titel": "Geschiedenis van de kankertheorieën",
+  "uitleg": "Koppel de periode aan de gebeurtenis of theorie.",
+  "type": "koppel",
+  "paren": [
+   {
+    "links": "± 3000 v.C.",
+    "rechts": "Edwin Smith-papyrus"
+   },
+   {
+    "links": "17e–18e eeuw",
+    "rechts": "lymfetheorie"
+   },
+   {
+    "links": "19e eeuw",
+    "rechts": "trauma-, irritatie- en infectietheorie"
+   },
+   {
+    "links": "± 1915",
+    "rechts": "virale en chemische carcinogenen (CMR)"
+   },
+   {
+    "links": "na 1970",
+    "rechts": "oncogenen en tumorsuppressorgenen ontdekt"
+   }
+  ],
+  "sectie": "on3-korte-geschiedenis"
+ },
+ {
+  "id": "on-oef-h3-06",
+  "hoofdstuk": 3,
+  "kop": "Basisbegrippen",
+  "titel": "Tumorgenese",
+  "uitleg": "Zet de stappen in volgorde.",
+  "type": "volgorde",
+  "items": [
+   "Initiatie: mutatie, veelal onomkeerbaar",
+   "Promotie: wijziging in genexpressie met klonale expansie",
+   "Progressie: instabiliteit, invasie, metastasen en resistentie"
+  ],
+  "sectie": "on3-basisbegrippen"
+ },
+ {
+  "id": "on-oef-h3-07",
+  "hoofdstuk": 3,
+  "kop": "Basisbegrippen",
+  "titel": "Oncogenen versus tumorsuppressorgenen",
+  "uitleg": "Vul de vergelijking in.",
+  "type": "tabel",
+  "kolommen": [
+   "Kenmerk",
+   "(Proto-)oncogenen",
+   "Tumorsuppressorgenen"
+  ],
+  "rijen": [
+   [
+    "Normale rol",
+    "celdeling en reproductie omhoog",
+    "celdeling omlaag, apoptose omhoog"
+   ],
+   [
+    "Mutatie geeft",
+    "gain of function",
+    "loss of function"
+   ],
+   [
+    "Beeld",
+    "volle gas vooruit",
+    "alle remmen los"
+   ],
+   [
+    "Voorbeelden",
+    "B-RAF, PIK3CA",
+    "RB, TP53"
+   ]
+  ],
+  "sectie": "on3-basisbegrippen"
+ },
+ {
+  "id": "on-oef-h3-08",
+  "hoofdstuk": 3,
+  "kop": "Basisbegrippen",
+  "titel": "Normale cel versus tumorcel",
+  "uitleg": "Vergelijk.",
+  "type": "tabel",
+  "kolommen": [
+   "Kenmerk",
+   "Normale cel",
+   "Tumorcel"
+  ],
+  "rijen": [
+   [
+    "Deling",
+    "gecontroleerd, stopt bij stopsignalen",
+    "ongecontroleerd, negeert stopsignalen"
+   ],
+   [
+    "Structuur",
+    "vaste structuur (cel-cel- en cel-matrixadhesies)",
+    "losse structuur, kan metastaseren"
+   ],
+   [
+    "Bij schade",
+    "apoptose",
+    "omzeilt apoptose"
+   ]
+  ],
+  "sectie": "on3-basisbegrippen"
+ },
+ {
+  "id": "on-oef-h3-09",
+  "hoofdstuk": 3,
+  "kop": "Hallmark 1: aanhoudende groeistimulatie (*sustaining proliferative signalling*)",
+  "titel": "Strategieën van groeistimulatie en voorbeelden",
+  "uitleg": "Koppel voorbeeld en strategie.",
+  "type": "koppel",
+  "paren": [
+   {
+    "links": "PDGF bij glioblastoom",
+    "rechts": "autocriene stimulatie (extracellulair)"
+   },
+   {
+    "links": "TGF-α bij sarcomen",
+    "rechts": "autocriene stimulatie (extracellulair)"
+   },
+   {
+    "links": "HER2/neu-overexpressie",
+    "rechts": "receptor ontregeld (upstream)"
+   },
+   {
+    "links": "Ras-mutatie in ± 25 % van de tumoren",
+    "rechts": "intracellulaire circuits (downstream)"
+   },
+   {
+    "links": "PI3K-mutatie met hyperactivatie van PI3K/Akt/mTOR",
+    "rechts": "intracellulaire circuits (downstream)"
+   },
+   {
+    "links": "Verlies van PTEN",
+    "rechts": "falen van negatieve feedback"
+   },
+   {
+    "links": "mTOR-remming met activatie van PI3K-AKT",
+    "rechts": "wegvallen van de negatieve feedback"
+   }
+  ],
+  "sectie": "on3-hallmark-1-aanhoudende-groeistimulatie"
+ },
+ {
+  "id": "on-oef-h3-10",
+  "hoofdstuk": 3,
+  "kop": "Hallmark 1: aanhoudende groeistimulatie (*sustaining proliferative signalling*)",
+  "titel": "Ras-mutatiefrequenties",
+  "uitleg": "Koppel tumor en frequentie.",
+  "type": "koppel",
+  "paren": [
+   {
+    "links": "alle tumoren",
+    "rechts": "± 25 %"
+   },
+   {
+    "links": "colontumoren",
+    "rechts": "50 %"
+   },
+   {
+    "links": "melanomen",
+    "rechts": "40 %"
+   }
+  ],
+  "sectie": "on3-hallmark-1-aanhoudende-groeistimulatie"
+ },
+ {
+  "id": "on-oef-h3-11",
+  "hoofdstuk": 3,
+  "kop": "Hallmark 2: ontsnappen aan groeionderdrukkers (*evading growth suppressors*)",
+  "titel": "RB-route bij een groeisignaal",
+  "uitleg": "Zet in volgorde.",
+  "type": "volgorde",
+  "items": [
+   "groeisignaal",
+   "CDK4/6 met cycline D geactiveerd",
+   "RB gefosforyleerd (inactief)",
+   "E2F komt vrij",
+   "S-fase"
+  ],
+  "sectie": "on3-hallmark-2-ontsnappen-aan"
+ },
+ {
+  "id": "on-oef-h3-12",
+  "hoofdstuk": 3,
+  "kop": "Hallmark 2: ontsnappen aan groeionderdrukkers (*evading growth suppressors*)",
+  "titel": "p53-route bij DNA-schade",
+  "uitleg": "Zet in volgorde (ezelsbrug).",
+  "type": "volgorde",
+  "items": [
+   "DNA-schade of stress",
+   "p53 geactiveerd",
+   "p21 aangezet",
+   "cycline-CDK-complexen geremd (CDK uit)",
+   "RB blijft actief, E2F vast",
+   "pauze in G1 tot het DNA hersteld is"
+  ],
+  "sectie": "on3-hallmark-2-ontsnappen-aan"
+ },
+ {
+  "id": "on-oef-h3-13",
+  "hoofdstuk": 3,
+  "kop": "Hallmark 2: ontsnappen aan groeionderdrukkers (*evading growth suppressors*)",
+  "titel": "Fasen van de celcyclus",
+  "uitleg": "Wat gebeurt in elke fase?",
+  "type": "tabel",
+  "kolommen": [
+   "Fase",
+   "Wat gebeurt er"
+  ],
+  "rijen": [
+   [
+    "G1",
+    "groei, nieuwe organellen en enzymen"
+   ],
+   [
+    "S",
+    "DNA-replicatie: elk chromosoom krijgt twee identieke chromatiden"
+   ],
+   [
+    "G2",
+    "extra eiwitten en energie, klaar voor deling"
+   ],
+   [
+    "M-fase",
+    "mitose (profase, prometafase, metafase, anafase, telofase)"
+   ],
+   [
+    "Cytokinese",
+    "twee genetisch identieke dochtercellen"
+   ]
+  ],
+  "sectie": "on3-hallmark-2-ontsnappen-aan"
+ },
+ {
+  "id": "on-oef-h3-14",
+  "hoofdstuk": 3,
+  "kop": "Hallmark 2: ontsnappen aan groeionderdrukkers (*evading growth suppressors*)",
+  "titel": "Spelers van de celcyclus",
+  "uitleg": "Koppel eiwit en rol.",
+  "type": "koppel",
+  "paren": [
+   {
+    "links": "RB",
+    "rechts": "tumorsuppressor die E2F vasthoudt, poortwachter van G1/S"
+   },
+   {
+    "links": "p53",
+    "rechts": "bewaker van het genoom; zet p21 aan"
+   },
+   {
+    "links": "p21 en p27",
+    "rechts": "CDK-remmers"
+   },
+   {
+    "links": "CDK4/6 met cycline D",
+    "rechts": "fosforyleren RB"
+   },
+   {
+    "links": "TGF-β",
+    "rechts": "oplosbare antigroeifactor, voorkomt fosforylering van RB"
+   },
+   {
+    "links": "NF2",
+    "rechts": "verlies geeft verminderde cel-celcontactinhibitie"
+   },
+   {
+    "links": "abemaciclib",
+    "rechts": "CDK4/6-remmer"
+   }
+  ],
+  "sectie": "on3-hallmark-2-ontsnappen-aan"
+ },
+ {
+  "id": "on-oef-h3-15",
+  "hoofdstuk": 3,
+  "kop": "Hallmark 3: invasie en metastasering (*activating invasion and metastasis*)",
+  "titel": "De invasie-metastasecascade",
+  "uitleg": "Zet de stappen in volgorde.",
+  "type": "volgorde",
+  "items": [
+   "Lokale invasie door het basaalmembraan",
+   "Intravasatie in bloed- of lymfevaten",
+   "Transit in de circulatie",
+   "Extravasatie naar het parenchym",
+   "Micrometastasen (kleine noduli)",
+   "Kolonisatie tot macrometastase"
+  ],
+  "sectie": "on3-hallmark-3-invasie-metastasering"
+ },
+ {
+  "id": "on-oef-h3-16",
+  "hoofdstuk": 3,
+  "kop": "Hallmark 3: invasie en metastasering (*activating invasion and metastasis*)",
+  "titel": "Invasie: begrippen en omschrijving",
+  "uitleg": "Koppel.",
+  "type": "koppel",
+  "paren": [
+   {
+    "links": "EMT",
+    "rechts": "epitheliale cel wordt mesenchymaal, beweeglijk en invasief"
+   },
+   {
+    "links": "MET",
+    "rechts": "omgekeerde transitie voor kolonievorming"
+   },
+   {
+    "links": "Snail",
+    "rechts": "onderdrukt E-cadherine"
+   },
+   {
+    "links": "MMP's",
+    "rechts": "breken de extracellulaire matrix af"
+   },
+   {
+    "links": "CCL5/RANTES",
+    "rechts": "afgescheiden door mesenchymale stamcellen, stimuleert invasie"
+   },
+   {
+    "links": "collectieve invasie",
+    "rechts": "hele groep samen, bv. squameus carcinoom"
+   },
+   {
+    "links": "amoeboïde invasie",
+    "rechts": "individuele cellen kronkelen door de matrix"
+   },
+   {
+    "links": "dormancy",
+    "rechts": "slapende micrometastasen"
+   }
+  ],
+  "sectie": "on3-hallmark-3-invasie-metastasering"
+ },
+ {
+  "id": "on-oef-h3-17",
+  "hoofdstuk": 3,
+  "kop": "Hallmark 4: ontwijken van immuundestructie (*avoiding immune destruction*)",
+  "titel": "Aangeboren versus verworven immuniteit",
+  "uitleg": "Vergelijk.",
+  "type": "tabel",
+  "kolommen": [
+   "Kenmerk",
+   "Aangeboren (innate)",
+   "Verworven (adaptief)"
+  ],
+  "rijen": [
+   [
+    "Snelheid",
+    "snel: minuten tot uren",
+    "traag: dagen bij eerste contact, daarna sneller"
+   ],
+   [
+    "Specificiteit",
+    "niet-specifiek (algemene patronen)",
+    "specifiek (antigenen)"
+   ],
+   [
+    "Geheugen",
+    "geen",
+    "wel"
+   ],
+   [
+    "Cellen",
+    "macrofagen, dendritische cellen, granulocyten, mestcellen, NK-cellen",
+    "T- en B-cellen"
+   ]
+  ],
+  "sectie": "on3-hallmark-4-ontwijken-immuundestructie"
+ },
+ {
+  "id": "on-oef-h3-18",
+  "hoofdstuk": 3,
+  "kop": "Hallmark 4: ontwijken van immuundestructie (*avoiding immune destruction*)",
+  "titel": "T-celactivatie",
+  "uitleg": "Zet in volgorde.",
+  "type": "volgorde",
+  "items": [
+   "APC presenteert antigeen op MHC; TCR herkent het (eerste signaal)",
+   "APC geeft co-stimulerende moleculen en cytokines af (tweede signaal)",
+   "T-cel prolifereert, differentieert tot effector-T-cel en migreert naar het bloed"
+  ],
+  "sectie": "on3-hallmark-4-ontwijken-immuundestructie"
+ },
+ {
+  "id": "on-oef-h3-19",
+  "hoofdstuk": 3,
+  "kop": "Hallmark 4: ontwijken van immuundestructie (*avoiding immune destruction*)",
+  "titel": "Immuno-editing",
+  "uitleg": "Zet de 3 E's in volgorde.",
+  "type": "volgorde",
+  "items": [
+   "Eliminatie",
+   "Equilibrium",
+   "Escape"
+  ],
+  "sectie": "on3-hallmark-4-ontwijken-immuundestructie"
+ },
+ {
+  "id": "on-oef-h3-20",
+  "hoofdstuk": 3,
+  "kop": "Senescente cellen",
+  "titel": "Celdood versus celsenescentie",
+  "uitleg": "Vergelijk.",
+  "type": "tabel",
+  "kolommen": [
+   "Vorm",
+   "Aard",
+   "Kenmerk"
+  ],
+  "rijen": [
+   [
+    "Apoptose",
+    "geprogrammeerd (actief, gereguleerd)",
+    "opruimen van defecte cellen"
+   ],
+   [
+    "Ferroptose",
+    "geprogrammeerd",
+    "vorm van geprogrammeerde celdood"
+   ],
+   [
+    "Necrose",
+    "niet-geprogrammeerd (passief)",
+    "trauma, zuurstoftekort, toxines; ontstekingsreactie"
+   ],
+   [
+    "Senescentie",
+    "deling stopt",
+    "metabole activiteit blijft; SASP; door celstress, schade of ontregelde signaalnetwerken"
+   ]
+  ],
+  "sectie": "on3-senescente-cellen"
+ },
+ {
+  "id": "on-oef-h3-21",
+  "hoofdstuk": 3,
+  "kop": "Senescente cellen",
+  "titel": "Rol van senescentie",
+  "uitleg": "Wanneer anti- of pro-tumoraal?",
+  "type": "tabel",
+  "kolommen": [
+   "Context",
+   "Rol",
+   "Gevolg"
+  ],
+  "rijen": [
+   [
+    "Tumorcel, gunstige SASP",
+    "anti-tumoraal",
+    "apoptose geactiveerd; bv. abemaciclib"
+   ],
+   [
+    "Tumorcel, schadelijke SASP",
+    "pro-tumoraal",
+    "angiogenese en verzwakt immuunsysteem; bv. cisplatine"
+   ],
+   [
+    "Stromacel",
+    "pro-tumoraal",
+    "omgeving verandert, verzwakte immuniteit"
+   ],
+   [
+    "Immuuncel",
+    "pro-tumoraal",
+    "verzwakte immuniteit"
+   ],
+   [
+    "Endotheelcel",
+    "pro-tumoraal",
+    "verzwakte junction-integriteit"
+   ]
+  ],
+  "sectie": "on3-senescente-cellen"
+ },
+ {
+  "id": "on-oef-h3-22",
+  "hoofdstuk": 3,
+  "kop": "Tumorbevorderende inflammatie",
+  "titel": "Acute versus chronische ontsteking",
+  "uitleg": "Vergelijk.",
+  "type": "tabel",
+  "kolommen": [
+   "Kenmerk",
+   "Acuut",
+   "Chronisch"
+  ],
+  "rijen": [
+   [
+    "Duur",
+    "uren tot dagen",
+    "weken tot jaren"
+   ],
+   [
+    "Cellen",
+    "neutrofielen",
+    "macrofagen, lymfocyten"
+   ],
+   [
+    "Doel",
+    "snel herstel en opruiming",
+    "aanhoudende reactie"
+   ],
+   [
+    "Gevolg",
+    "genezing, of overgang naar chronisch",
+    "weefselbeschadiging"
+   ],
+   [
+    "Voorbeeld",
+    "wondinfectie",
+    "chronische hepatitis"
+   ],
+   [
+    "ROS",
+    "kort, nuttig",
+    "langdurig, schadelijk"
+   ]
+  ],
+  "sectie": "on3-tumorbevorderende-inflammatie"
+ },
+ {
+  "id": "on-oef-h3-23",
+  "hoofdstuk": 3,
+  "kop": "Tumorbevorderende inflammatie",
+  "titel": "Mechanismen van tumorbevorderende inflammatie",
+  "uitleg": "Vul in.",
+  "type": "tabel",
+  "kolommen": [
+   "Mechanisme",
+   "Moleculen/cellen",
+   "Effect"
+  ],
+  "rijen": [
+   [
+    "DNA-schade",
+    "ROS, RNI",
+    "mutaties"
+   ],
+   [
+    "proliferatiesignalen",
+    "TNF, IL-1, IL-6, EGF",
+    "celgroei"
+   ],
+   [
+    "angiogenese",
+    "VEGF",
+    "voeding van de tumor"
+   ],
+   [
+    "matrixafbraak",
+    "MMP's",
+    "invasie, metastasering"
+   ],
+   [
+    "immuunontwijking",
+    "Treg, MDSC, TAM",
+    "tumoroverleving"
+   ]
+  ],
+  "sectie": "on3-tumorbevorderende-inflammatie"
+ },
+ {
+  "id": "on-oef-h3-24",
+  "hoofdstuk": 3,
+  "kop": "Klinische relevantie van de hallmarks",
+  "titel": "Klinische toepassing van hallmarks",
+  "uitleg": "Koppel.",
+  "type": "koppel",
+  "paren": [
+   {
+    "links": "BRAF-mutatie",
+    "rechts": "classificatie van melanoom"
+   },
+   {
+    "links": "afwezigheid van E-cadherine",
+    "rechts": "invasief lobulair borstcarcinoom"
+   },
+   {
+    "links": "HER2-tracer",
+    "rechts": "PET-diagnose van HER2-positieve tumoren"
+   },
+   {
+    "links": "CEA, CA125, CA15.3, CA19.9",
+    "rechts": "eiwit-biomerkers in het bloed"
+   },
+   {
+    "links": "PD-L1",
+    "rechts": "eiwit-biomerker op de tumor"
+   },
+   {
+    "links": "ctDNA en micro-arrays",
+    "rechts": "nucleïnezuur-biomerkers, basis van precisiegeneeskunde"
+   }
+  ],
+  "sectie": "on3-klinische-relevantie-hallmarks"
+ },
+ {
+  "id": "on-oef-h4-01",
+  "hoofdstuk": 4,
+  "kop": "Hallmark: weerstand tegen geprogrammeerde celdood (*resisting cell death*) *(studietip)*",
+  "titel": "De BCL2-familie",
+  "uitleg": "Wie behoudt, wie breekt, wie voelt?",
+  "type": "tabel",
+  "kolommen": [
+   "Groep",
+   "Leden",
+   "Functie"
+  ],
+  "rijen": [
+   [
+    "Anti-apoptotisch",
+    "BCL2, BCL-XL, MCL1",
+    "behouden de integriteit van het mitochondriaal membraan; voorkomen dat cytochroom c naar het cytoplasma lekt"
+   ],
+   [
+    "Pro-apoptotisch",
+    "BAX, BAK",
+    "verhogen de permeabiliteit van het mitochondriaal membraan: cytochroom c lekt"
+   ],
+   [
+    "Sensoren",
+    "BH3-only-eiwitten (bv. PUMA)",
+    "detecteren de schade; remmen BCL2 en activeren BAX/BAK"
+   ]
+  ],
+  "sectie": "on4-hallmark-weerstand-tegen-geprogrammeerde"
+ },
+ {
+  "id": "on-oef-h4-02",
+  "hoofdstuk": 4,
+  "kop": "Samenvatting van deel 1 en 2",
+  "titel": "Samenvatting hallmarks en faciliterende kenmerken (deel 1)",
+  "uitleg": "Normale cel, tumorcel en klinisch gegeven per hallmark.",
+  "type": "tabel",
+  "kolommen": [
+   "Hallmark / kenmerk",
+   "Normale cel",
+   "Wat de tumorcel doet",
+   "Klinisch"
+  ],
+  "rijen": [
+   [
+    "Replicatieve onsterfelijkheid",
+    "telomeren verkorten, geen telomerase in somatische cellen",
+    "laattijdige reactivatie van telomerase (of ALT)",
+    ""
+   ],
+   [
+    "Weerstand tegen celdood",
+    "DNA-schade → p53 → BH3-only → BAX/BAK → apoptose",
+    "verlies van p53, ↑ BCL2, ↓ BAX/BAK",
+    "t(14;18) bij folliculair lymfoom"
+   ],
+   [
+    "Vasculatuur",
+    "angiogenese tijdelijk (wondheling)",
+    "angiogenic switch, VEGF, afwijkende vaten; of co-optie",
+    "bevacizumab"
+   ],
+   [
+    "Metabolisme",
+    "katabool, oxidatieve fosforylering",
+    "anabool, Warburg, PI3K/AKT, MYC",
+    "PET-CT (FDG); ivosidenib (IDH1)"
+   ]
+  ],
+  "sectie": "on4-samenvatting-deel-1-2"
+ },
+ {
+  "id": "on-oef-h4-03",
+  "hoofdstuk": 4,
+  "kop": "Samenvatting van deel 1 en 2",
+  "titel": "Samenvatting hallmarks en faciliterende kenmerken (deel 2)",
+  "uitleg": "Plasticiteit en de drie faciliterende kenmerken.",
+  "type": "tabel",
+  "kolommen": [
+   "Hallmark / kenmerk",
+   "Normale cel",
+   "Wat de tumorcel doet",
+   "Klinisch"
+  ],
+  "rijen": [
+   [
+    "Fenotypische plasticiteit",
+    "terminale differentiatie = barrière",
+    "dedifferentiatie, geblokkeerde en transdifferentiatie",
+    ""
+   ],
+   [
+    "Genomische instabiliteit (faciliterend)",
+    "caretaker-genen herstellen DNA",
+    "MMRd/MSI, BRCA1/2-verlies",
+    "geen 5-FU bij MMRd; immunotherapie; olaparib"
+   ],
+   [
+    "Epigenetica (faciliterend)",
+    "",
+    "niet-mutationele herprogrammering",
+    ""
+   ],
+   [
+    "Innervatie (faciliterend)",
+    "",
+    "axonen moduleren tumor en TME",
+    ""
+   ]
+  ],
+  "sectie": "on4-samenvatting-deel-1-2"
+ },
+ {
+  "id": "on-oef-h4-04",
+  "hoofdstuk": 4,
+  "kop": "Hallmark: weerstand tegen geprogrammeerde celdood (*resisting cell death*) *(studietip)*",
+  "titel": "Intrinsieke apoptoseroute",
+  "uitleg": "Zet de stappen na DNA-schade in volgorde.",
+  "type": "volgorde",
+  "items": [
+   "DNA-schade",
+   "TP53 zet BH3-only-eiwit PUMA aan",
+   "BH3-only remt BCL2 en activeert BAX/BAK",
+   "Mitochondriaal membraan wordt permeabel: cytochroom c lekt",
+   "Caspasen worden geactiveerd",
+   "Apoptose: apoptotische lichaampjes, opgeruimd door fagocyten"
+  ],
+  "sectie": "on4-hallmark-weerstand-tegen-geprogrammeerde"
+ },
+ {
+  "id": "on-oef-h4-05",
+  "hoofdstuk": 4,
+  "kop": "Hallmark: bloedvaten induceren of benutten (*inducing or accessing vasculature*) *(studietip)*",
+  "titel": "Stappen van neoangiogenese",
+  "uitleg": "Van trigger tot nieuwe tubuli.",
+  "type": "volgorde",
+  "items": [
+   "Trigger: hypoxie, inflammatie, mutaties in oncogenen en tumorsuppressorgenen",
+   "Activatie van endotheelcellen door groeifactoren (bv. VEGF)",
+   "Afbraak van het basaalmembraan en de extracellulaire matrix door proteasen",
+   "Proliferatie en migratie van endotheelcellen naar de tumor",
+   "Vorming van nieuwe tubuli"
+  ],
+  "sectie": "on4-hallmark-bloedvaten-induceren-of"
+ },
+ {
+  "id": "on-oef-h4-06",
+  "hoofdstuk": 4,
+  "kop": "Hallmark: replicatieve onsterfelijkheid (*enabling replicative immortality*) *(studietip)*",
+  "titel": "Telomeren in de tumorcel: twee fasen",
+  "uitleg": "Volgorde van de gebeurtenissen.",
+  "type": "volgorde",
+  "items": [
+   "Hoge proliferatie zonder telomeraseactiviteit",
+   "Snelle telomeerverkorting met chromosomale afwijkingen",
+   "Laattijdige activatie van telomerase (of ALT)",
+   "Selectief voordeel: klonale expansie van cellen met afwijkend karyotype"
+  ],
+  "sectie": "on4-hallmark-replicatieve-onsterfelijkheid"
+ },
+ {
+  "id": "on-oef-h4-07",
+  "hoofdstuk": 4,
+  "kop": "De vraag achter de hallmarks",
+  "titel": "Carcinogenese in een epitheel",
+  "uitleg": "Van normaal epitheel tot metastase.",
+  "type": "volgorde",
+  "items": [
+   "Normaal epitheel op intact basaalmembraan met behouden polariteit",
+   "Laaggradige dysplasie",
+   "Hooggradige dysplasie",
+   "Invasief carcinoom doorbreekt het basaalmembraan",
+   "Metastasering"
+  ],
+  "sectie": "on4-vraag-achter-hallmarks"
+ },
+ {
+  "id": "on-oef-h4-08",
+  "hoofdstuk": 4,
+  "kop": "Voorbeeld 2: BRCA1/BRCA2",
+  "titel": "Synthetic lethality met olaparib",
+  "uitleg": "Volgorde van gebeurtenissen in een BRCA-deficiënte tumorcel.",
+  "type": "volgorde",
+  "items": [
+   "PARP-remmer (olaparib) blokkeert herstel van enkelstrengsbreuken",
+   "Enkelstrengsbreuk wordt een dubbelstrengsbreuk",
+   "BRCA1/2-deficiënte cel kan de dubbelstrengsbreuk niet herstellen (homologe recombinatie)",
+   "Apoptose van de tumorcel"
+  ],
+  "sectie": "on4-voorbeeld-2-brca1-brca2"
+ },
+ {
+  "id": "on-oef-h4-09",
+  "hoofdstuk": 4,
+  "kop": "Hallmark: weerstand tegen geprogrammeerde celdood (*resisting cell death*) *(studietip)*",
+  "titel": "Vormen van celdood",
+  "uitleg": "Koppel de vorm aan zijn kenmerk.",
+  "type": "koppel",
+  "paren": [
+   {
+    "links": "Apoptose",
+    "rechts": "apoptotische lichaampjes, caspasen, geen ontstekingsreactie"
+   },
+   {
+    "links": "Necroptose",
+    "rechts": "RIPK1, RIPK3 en MLKL"
+   },
+   {
+    "links": "Ferroptose",
+    "rechts": "ijzerafhankelijk, lipideperoxidatie, GPX4"
+   },
+   {
+    "links": "Pyroptose",
+    "rechts": "inflammasomen en gasderminen, IL-1β en IL-18"
+   },
+   {
+    "links": "Autofagie",
+    "rechts": "autofagosomen fuseren met lysosomen (recyclage)"
+   },
+   {
+    "links": "Mitofagie",
+    "rechts": "selectieve autofagie van beschadigde mitochondriën"
+   },
+   {
+    "links": "Necrose",
+    "rechts": "cel barst open; inflammatoire respons"
+   }
+  ],
+  "sectie": "on4-hallmark-weerstand-tegen-geprogrammeerde"
+ },
+ {
+  "id": "on-oef-h4-10",
+  "hoofdstuk": 4,
+  "kop": "Hallmark: bloedvaten induceren of benutten (*inducing or accessing vasculature*) *(studietip)*",
+  "titel": "Angiogenese: moleculen en middelen",
+  "uitleg": "Koppel aan hun rol.",
+  "type": "koppel",
+  "paren": [
+   {
+    "links": "VEGF-A",
+    "rechts": "belangrijkste activator (ligand)"
+   },
+   {
+    "links": "VEGFR1-2-3",
+    "rechts": "receptoren op endotheelcellen"
+   },
+   {
+    "links": "FGF",
+    "rechts": "bijkomende activator"
+   },
+   {
+    "links": "Thrombospondine-1 (TSP-1)",
+    "rechts": "remmer van angiogenese"
+   },
+   {
+    "links": "Bevacizumab",
+    "rechts": "monoklonaal antilichaam dat VEGF bindt"
+   }
+  ],
+  "sectie": "on4-hallmark-bloedvaten-induceren-of"
+ },
+ {
+  "id": "on-oef-h4-11",
+  "hoofdstuk": 4,
+  "kop": "Samenvatting van deel 1 en 2",
+  "titel": "Klinische doelwitten",
+  "uitleg": "Koppel geneesmiddel of onderzoek aan zijn doelwit.",
+  "type": "koppel",
+  "paren": [
+   {
+    "links": "Bevacizumab",
+    "rechts": "VEGF (angiogenese)"
+   },
+   {
+    "links": "Ivosidenib",
+    "rechts": "gemuteerd IDH1 (metabolisme)"
+   },
+   {
+    "links": "Olaparib",
+    "rechts": "PARP, bij BRCA1/2-deficiëntie"
+   },
+   {
+    "links": "PET-CT met 18F-FDG",
+    "rechts": "verhoogde glucoseopname van tumorcellen"
+   },
+   {
+    "links": "Geen 5-fluorouracil",
+    "rechts": "MMR-deficiënt colorectaal carcinoom"
+   }
+  ],
+  "sectie": "on4-samenvatting-deel-1-2"
+ },
+ {
+  "id": "on-oef-h4-12",
+  "hoofdstuk": 4,
+  "kop": "Faciliterend kenmerk 1: verlies van genomische integriteit (*genomic instability*) *(studietip)*",
+  "titel": "Niveaus van genomische instabiliteit",
+  "uitleg": "Koppel het niveau aan zijn voorbeeld.",
+  "type": "koppel",
+  "paren": [
+   {
+    "links": "Nucleotide-instabiliteit",
+    "rechts": "mismatch repair en microsatellieten"
+   },
+   {
+    "links": "Chromosomale instabiliteit",
+    "rechts": "BRCA1/2 en homologe recombinatie"
+   },
+   {
+    "links": "MMR-complex",
+    "rechts": "MLH1, PMS2, MSH2, MSH6"
+   },
+   {
+    "links": "Lynch-syndroom (HNPCC)",
+    "rechts": "kiembaanmutatie in MLH1 of MSH2"
+   }
+  ],
+  "sectie": "on4-faciliterend-kenmerk-1-verlies"
+ },
+ {
+  "id": "on-oef-h4-13",
+  "hoofdstuk": 4,
+  "kop": "Hallmarks 2026: negen capaciteiten, faciliterende kenmerken, TME-cellen, systemische interacties",
+  "titel": "Hallmark of faciliterend?",
+  "uitleg": "Koppel aan de juiste categorie.",
+  "type": "koppel",
+  "paren": [
+   {
+    "links": "Weerstand tegen celdood",
+    "rechts": "hallmark (capaciteit)"
+   },
+   {
+    "links": "Fenotypische plasticiteit",
+    "rechts": "hallmark (capaciteit)"
+   },
+   {
+    "links": "Genomische instabiliteit",
+    "rechts": "faciliterend kenmerk"
+   },
+   {
+    "links": "Innervatie",
+    "rechts": "faciliterend kenmerk"
+   },
+   {
+    "links": "Cachexie",
+    "rechts": "systemische interactie"
+   }
+  ],
+  "sectie": "on4-hallmarks-2026-negen-capaciteiten"
+ },
+ {
+  "id": "on-oef-h4-14",
+  "hoofdstuk": 4,
+  "kop": "Hallmark: fenotypische plasticiteit ontsluiten (*unlocking phenotypic plasticity*)",
+  "titel": "Fenotypische plasticiteit",
+  "uitleg": "Koppel de term aan zijn omschrijving.",
+  "type": "koppel",
+  "paren": [
+   {
+    "links": "Terminale differentiatie",
+    "rechts": "barrière tegen tumortransformatie"
+   },
+   {
+    "links": "Dedifferentiatie",
+    "rechts": "terug naar een onrijpere toestand"
+   },
+   {
+    "links": "Geblokkeerde differentiatie",
+    "rechts": "cel kan niet verder differentiëren"
+   },
+   {
+    "links": "Transdifferentiatie",
+    "rechts": "omschakelen naar een andere celidentiteit"
+   }
+  ],
+  "sectie": "on4-hallmark-fenotypische-plasticiteit-ontsluiten"
+ },
+ {
+  "id": "on-oef-h4-15",
+  "hoofdstuk": 4,
+  "kop": "Hallmark: replicatieve onsterfelijkheid (*enabling replicative immortality*) *(studietip)*",
+  "titel": "Telomeren: begrippen",
+  "uitleg": "Koppel aan de omschrijving.",
+  "type": "koppel",
+  "paren": [
+   {
+    "links": "Telomeren",
+    "rechts": "TTAGGG-herhalingen met eiwitten aan de chromosoomuiteinden"
+   },
+   {
+    "links": "Telomerase",
+    "rechts": "reverse transcriptase die telomeren verlengt"
+   },
+   {
+    "links": "TERT",
+    "rechts": "katalytisch onderdeel; ook telomeeronafhankelijke functies"
+   },
+   {
+    "links": "ALT",
+    "rechts": "telomeerbehoud via homologe recombinatie"
+   }
+  ],
+  "sectie": "on4-hallmark-replicatieve-onsterfelijkheid"
+ },
+ {
+  "id": "on-oef-h5-01",
+  "hoofdstuk": 5,
+  "kop": "Korte geschiedenis: van lichaam naar organen, cel en genoom",
+  "titel": "Geschiedenis: niveau en mijlpaal",
+  "uitleg": "Koppel elk niveau aan zijn mijlpalen (geen examenstof in detail; het concept lichaam, orgaan, cel, genoom telt).",
+  "type": "tabel",
+  "kolommen": [
+   "Niveau",
+   "Mijlpaal"
+  ],
+  "rijen": [
+   [
+    "lichaam",
+    "Edwin Smith-papyrus (± 1600 v.C.): eerste wetenschappelijke beschrijving van het lichaam, botletsels en ulceratieve gezwellen (kanker?); Hippocrates (humorale theorie); Herophilos en Erasistratos (eerste dissecties); Galenus (krabachtige groei van kanker, vijfde teken van ontsteking: functieverlies); 15e–16e eeuw Benivieni (111 casussen, 20 autopsies) en Vesalius (bouw van het lichaam)"
+   ],
+   [
+    "orgaan",
+    "Morgagni (symptomen koppelen aan anatomische afwijkingen), John Hunter (microscoop, ontsteking als herstel- en afweerproces), Baillie (eerste systematisch handboek pathologie)"
+   ],
+   [
+    "cel",
+    "Müller en zijn leerling Virchow: routinematig gebruik van de microscoop; geboorte van de histopathologie (Die Cellularpathologie, 1858). Virchow: ziekte begrijp je pas als je beseft dat de uiteindelijke afwijking in de cel ligt"
+   ],
+   [
+    "genoom",
+    "Lawley en Brookes: DNA-schade (mosterdgas) als oorzaak van kanker; daarna sequencing van de eerste, tweede en derde generatie"
+   ]
+  ],
+  "sectie": "on5-korte-geschiedenis-lichaam-naar"
+ },
+ {
+  "id": "on-oef-h5-02",
+  "hoofdstuk": 5,
+  "kop": "Het pathologieverslag deel 1: wat is een tumor? (tumortype) *(studietip)*",
+  "titel": "Woordenschat: tumor, neoplasie, kanker, hypertrofie, hyperplasie, dysplasie",
+  "uitleg": "Wat betekent elk begrip? Verwar ze niet.",
+  "type": "tabel",
+  "kolommen": [
+   "Begrip",
+   "Betekenis"
+  ],
+  "rijen": [
+   [
+    "Tumor",
+    "strikt: abnormale massavorming (gezwel), goed- of kwaadaardig; in de praktijk synoniem van neoplasie"
+   ],
+   [
+    "Neoplasie",
+    "abnormale en excessieve groei van weefsel; goedaardig of kwaadaardig"
+   ],
+   [
+    "Kanker",
+    "kwaadaardige (maligne) tumor of neoplasie (zie hallmarks, H3-H4)"
+   ],
+   [
+    "Hypertrofie",
+    "vergroting van een orgaan/weefsel door toename van het celvolume (tegenover atrofie); gecontroleerd, géén neoplasie"
+   ],
+   [
+    "Hyperplasie",
+    "vergroting door toename van het aantal cellen (tegenover hypoplasie); reactief en gecontroleerd, géén neoplasie"
+   ],
+   [
+    "Dysplasie",
+    "de mate waarin atypische cellen in een weefsel aanwezig zijn; bij carcinomen zijn dysplastische letsels precursors"
+   ]
+  ],
+  "sectie": "on5-pathologieverslag-deel-1-wat"
+ },
+ {
+  "id": "on-oef-h5-03",
+  "hoofdstuk": 5,
+  "kop": "Het pathologieverslag deel 2: biologisch gedrag (goed- of kwaadaardig) *(studietip)*",
+  "titel": "Goedaardig versus kwaadaardig: gedrag",
+  "uitleg": "Vul het gedrag in.",
+  "type": "tabel",
+  "kolommen": [
+   "Kenmerk",
+   "Goedaardig",
+   "Kwaadaardig"
+  ],
+  "rijen": [
+   [
+    "Groei",
+    "traag",
+    "snel"
+   ],
+   [
+    "Metastase",
+    "nooit tot zeer zeldzaam",
+    "frequent"
+   ],
+   [
+    "Invasie/destructie van naburige weefsels",
+    "afwezig",
+    "aanwezig"
+   ],
+   [
+    "Overleving/prognose",
+    "uitstekend",
+    "slecht"
+   ]
+  ],
+  "sectie": "on5-pathologieverslag-deel-2-biologisch"
+ },
+ {
+  "id": "on-oef-h5-04",
+  "hoofdstuk": 5,
+  "kop": "Het fenotype, op weefsel- en celniveau",
+  "titel": "Goedaardig versus kwaadaardig: weefsel- en celniveau",
+  "uitleg": "Welke kenmerken op weefsel- en celniveau?",
+  "type": "tabel",
+  "kolommen": [
+   "Kenmerk",
+   "Goedaardig",
+   "Kwaadaardig"
+  ],
+  "rijen": [
+   [
+    "Weefselniveau",
+    "scherp begrensd, omkapseld",
+    "slecht begrensd, uitlopers, niet omkapseld, vaatinvasie, perineurale invasie, uitzaaiing"
+   ],
+   [
+    "Celniveau",
+    "",
+    "anaplasie: pleiomorfie, hyperchromasie, prominente nucleoli, ↑ kerngrootte, ↑ (atypische) mitosen, ↑ nucleo-cytoplasmatische ratio, ↑ basofilie"
+   ]
+  ],
+  "sectie": "on5-fenotype-weefsel-celniveau"
+ },
+ {
+  "id": "on-oef-h5-05",
+  "hoofdstuk": 5,
+  "kop": "Het pathologieverslag deel 4: stadiëring (TNM) *(studietip)*",
+  "titel": "Stadia 0 tot IV",
+  "uitleg": "Welk TNM en welke betekenis hoort bij elk stadium?",
+  "type": "tabel",
+  "kolommen": [
+   "Stadium",
+   "TNM",
+   "Betekenis"
+  ],
+  "rijen": [
+   [
+    "0",
+    "TisN0M0",
+    "carcinoma in situ"
+   ],
+   [
+    "I en II",
+    "TxN0M0",
+    "tumor beperkt tot het orgaan van oorsprong"
+   ],
+   [
+    "III",
+    "N ≥ 1, M0",
+    "positieve lymfeklieren, geen metastasen op afstand"
+   ],
+   [
+    "IV",
+    "M ≥ 1",
+    "metastasen op afstand"
+   ]
+  ],
+  "sectie": "on5-pathologieverslag-deel-4-stadiering"
+ },
+ {
+  "id": "on-oef-h5-06",
+  "hoofdstuk": 5,
+  "kop": "Cytopathologie *(studietip)*",
+  "titel": "Cytologie: voor- en nadelen",
+  "uitleg": "Welke voor- en nadelen heeft cytologie?",
+  "type": "tabel",
+  "kolommen": [
+   "Voordeel",
+   "Nadeel"
+  ],
+  "rijen": [
+   [
+    "snel",
+    "weinig weefsel: beperkte mogelijkheid voor extra testen (IHC, NGS)"
+   ],
+   [
+    "weinig ingrijpend (minder pijn)",
+    "geen architectuur en geen beoordeling van invasie (geen basaalmembraan of stroma)"
+   ],
+   [
+    "veilig, weinig complicaties",
+    "expertise van patholoog én van de clinicus die het staal afneemt"
+   ],
+   [
+    "relatief goedkoop",
+    "technische limitaties (andere fixatie: sommige testen niet mogelijk of gevalideerd); hoger risico op vals-negatief (bloed of ander weefsel; staal dat niet representatief is)"
+   ]
+  ],
+  "sectie": "on5-cytopathologie"
+ },
+ {
+  "id": "on-oef-h5-07",
+  "hoofdstuk": 5,
+  "kop": "Histopathologie *(studietip)*",
+  "titel": "FFPE versus vers (vriescoupe)",
+  "uitleg": "Vergelijk beide technieken.",
+  "type": "tabel",
+  "kolommen": [
+   "Kenmerk",
+   "FFPE (formol-fixatie, paraffine-inbedding)",
+   "Vers (flash frozen, vriescoupe)"
+  ],
+  "rijen": [
+   [
+    "Tijd",
+    "24–48 uur vóór evaluatie",
+    "< 1 uur"
+   ],
+   [
+    "Cytomorfologie",
+    "optimaal",
+    "suboptimaal: vriesartefacten (gekraakte kernen)"
+   ],
+   [
+    "Moleculaire testen",
+    "compatibel met de meeste",
+    "compatibel met alle; ook immunofluorescentie voor (auto-)immuuncomplexen"
+   ],
+   [
+    "Overig",
+    "",
+    "patholoog kan het weefsel verdelen voor cytogenetica en elektronenmicroscopie"
+   ]
+  ],
+  "sectie": "on5-histopathologie"
+ },
+ {
+  "id": "on-oef-h5-08",
+  "hoofdstuk": 5,
+  "kop": "Histopathologie *(studietip)*",
+  "titel": "Naaldbiopsie versus incisie-/excisiebiopsie",
+  "uitleg": "Vergelijk beide biopsietypes.",
+  "type": "tabel",
+  "kolommen": [
+   "Kenmerk",
+   "Naaldbiopsie",
+   "Incisiebiopsie / excisiebiopsie"
+  ],
+  "rijen": [
+   [
+    "Invasiviteit",
+    "minder invasief: minder complicaties, sneller herstel, minder pijn",
+    "meer invasief"
+   ],
+   [
+    "Weefsel",
+    "minder weefsel",
+    "meer weefsel: minder kans op vals-negatief, meer gedetailleerde beoordeling (heterogeniteit), meer extra testen mogelijk"
+   ]
+  ],
+  "sectie": "on5-histopathologie"
+ },
+ {
+  "id": "on-oef-h5-09",
+  "hoofdstuk": 5,
+  "kop": "Het pathologieverslag deel 1: wat is een tumor? (tumortype) *(studietip)*",
+  "titel": "Tumortype en oorsprong",
+  "uitleg": "Koppel het type aan de oorsprong.",
+  "type": "koppel",
+  "paren": [
+   {
+    "links": "Carcinoom",
+    "rechts": "epitheliale origine, meestal cohesief"
+   },
+   {
+    "links": "Sarcoom",
+    "rechts": "mesenchymale origine"
+   },
+   {
+    "links": "Lymfoom",
+    "rechts": "lymfocytaire origine"
+   },
+   {
+    "links": "Melanoom",
+    "rechts": "melanocyten"
+   },
+   {
+    "links": "Teratoom",
+    "rechts": "tumor uit verschillende kiembladen"
+   },
+   {
+    "links": "Hamartoom",
+    "rechts": "goedaardige karikaturale verhouding van normale weefselcomponenten"
+   },
+   {
+    "links": "Choristoom",
+    "rechts": "ectopie: matuur weefsel op een plaats waar het niet thuishoort"
+   }
+  ],
+  "sectie": "on5-pathologieverslag-deel-1-wat"
+ },
+ {
+  "id": "on-oef-h5-10",
+  "hoofdstuk": 5,
+  "kop": "Het pathologieverslag deel 1: wat is een tumor? (tumortype) *(studietip)*",
+  "titel": "Goedaardig en kwaadaardig: naamgeving",
+  "uitleg": "Koppel de goedaardige aan de kwaadaardige tegenhanger.",
+  "type": "koppel",
+  "paren": [
+   {
+    "links": "Adenoom",
+    "rechts": "adenocarcinoom"
+   },
+   {
+    "links": "Squameus papilloom",
+    "rechts": "spinocellulair (plaveisel)carcinoom"
+   },
+   {
+    "links": "Leiomyoom",
+    "rechts": "leiomyosarcoom"
+   }
+  ],
+  "sectie": "on5-pathologieverslag-deel-1-wat"
+ },
+ {
+  "id": "on-oef-h5-11",
+  "hoofdstuk": 5,
+  "kop": "Het pathologieverslag deel 1: wat is een tumor? (tumortype) *(studietip)*",
+  "titel": "Huidtumoren",
+  "uitleg": "Koppel tumor, cel van oorsprong en kenmerk.",
+  "type": "koppel",
+  "paren": [
+   {
+    "links": "Spinocellulair carcinoom (SCC)",
+    "rechts": "stratum spinosum: keratine, hoornparels"
+   },
+   {
+    "links": "Basocellulair carcinoom (BCC)",
+    "rechts": "stratum basale: nesten basaloïde cellen"
+   },
+   {
+    "links": "Melanoom",
+    "rechts": "melanocyten: melanine in nevoïde celnesten"
+   }
+  ],
+  "sectie": "on5-pathologieverslag-deel-1-wat"
+ },
+ {
+  "id": "on-oef-h5-12",
+  "hoofdstuk": 5,
+  "kop": "Het fenotype, op weefsel- en celniveau",
+  "titel": "Begrippen op celniveau",
+  "uitleg": "Koppel begrip en definitie.",
+  "type": "koppel",
+  "paren": [
+   {
+    "links": "Atypie",
+    "rechts": "structurele abnormaliteit van een cel"
+   },
+   {
+    "links": "Anaplasie",
+    "rechts": "verlies van celfunctiespecifieke kenmerken"
+   },
+   {
+    "links": "Pleiomorfie",
+    "rechts": "onderlinge veelvormigheid van de cellen"
+   },
+   {
+    "links": "Anisokaryose",
+    "rechts": "ongelijke vorm en grootte van de kernen"
+   },
+   {
+    "links": "Dysplasie",
+    "rechts": "mate waarin atypische cellen aanwezig zijn (weefselniveau)"
+   },
+   {
+    "links": "Differentiatiegraad",
+    "rechts": "mate waarin de originele weefselstructuur nagebootst wordt (weefselniveau)"
+   }
+  ],
+  "sectie": "on5-fenotype-weefsel-celniveau"
+ },
+ {
+  "id": "on-oef-h5-13",
+  "hoofdstuk": 5,
+  "kop": "Dysplasie en carcinoma in situ",
+  "titel": "CIN en epitheeldikte",
+  "uitleg": "Koppel de graad aan de dikte.",
+  "type": "koppel",
+  "paren": [
+   {
+    "links": "CIN 1",
+    "rechts": "± een derde van de dikte, koilocyten"
+   },
+   {
+    "links": "CIN 2",
+    "rechts": "± twee derde van de dikte"
+   },
+   {
+    "links": "CIN 3",
+    "rechts": "volledige dikte = carcinoma in situ"
+   }
+  ],
+  "sectie": "on5-dysplasie-carcinoma-situ"
+ },
+ {
+  "id": "on-oef-h5-14",
+  "hoofdstuk": 5,
+  "kop": "Dysplasie en carcinoma in situ",
+  "titel": "Blaasmucosa: van normaal naar invasief",
+  "uitleg": "Zet in de juiste volgorde.",
+  "type": "volgorde",
+  "items": [
+   "Normaal urotheel",
+   "Lichte dysplasie",
+   "Ernstige dysplasie",
+   "Invasief carcinoom"
+  ],
+  "sectie": "on5-dysplasie-carcinoma-situ"
+ },
+ {
+  "id": "on-oef-h5-15",
+  "hoofdstuk": 5,
+  "kop": "Differentiatiegraad",
+  "titel": "SCC: differentiatiegraad",
+  "uitleg": "Koppel graad en beeld.",
+  "type": "koppel",
+  "paren": [
+   {
+    "links": "Goed gedifferentieerd",
+    "rechts": "lagen epidermis herkenbaar, veel keratine"
+   },
+   {
+    "links": "Matig gedifferentieerd",
+    "rechts": "dyskeratotische cellen, architectuur verloren"
+   },
+   {
+    "links": "Weinig gedifferentieerd",
+    "rechts": "geen keratine; IHC nodig (p40 positief)"
+   }
+  ],
+  "sectie": "on5-differentiatiegraad"
+ },
+ {
+  "id": "on-oef-h5-16",
+  "hoofdstuk": 5,
+  "kop": "Het pathologieverslag deel 3: gradering *(studietip)*",
+  "titel": "Gradering borstadenocarcinoom",
+  "uitleg": "Koppel de graad aan het beeld.",
+  "type": "koppel",
+  "paren": [
+   {
+    "links": "Graad 1 (laaggradig)",
+    "rechts": "goed gedifferentieerd, regelmatige klierbuizen, weinig anisokaryose"
+   },
+   {
+    "links": "Graad 3 (hooggradig)",
+    "rechts": "weinig gedifferentieerd, geen klierstructuren, uitgesproken anaplasie"
+   }
+  ],
+  "sectie": "on5-pathologieverslag-deel-3-gradering"
+ },
+ {
+  "id": "on-oef-h5-17",
+  "hoofdstuk": 5,
+  "kop": "Het pathologieverslag deel 4: stadiëring (TNM) *(studietip)*",
+  "titel": "TNM",
+  "uitleg": "Koppel letter en betekenis.",
+  "type": "koppel",
+  "paren": [
+   {
+    "links": "T",
+    "rechts": "lokale tumor: afmeting of invasiediepte"
+   },
+   {
+    "links": "N",
+    "rechts": "positieve lokale lymfeklieren"
+   },
+   {
+    "links": "M",
+    "rechts": "metastasen op afstand ja of nee"
+   }
+  ],
+  "sectie": "on5-pathologieverslag-deel-4-stadiering"
+ },
+ {
+  "id": "on-oef-h5-18",
+  "hoofdstuk": 5,
+  "kop": "Het pathologieverslag deel 4: stadiëring (TNM) *(studietip)*",
+  "titel": "Notaties van de T",
+  "uitleg": "Koppel notatie en betekenis.",
+  "type": "koppel",
+  "paren": [
+   {
+    "links": "T0",
+    "rechts": "geen primaire tumor bekend"
+   },
+   {
+    "links": "pTis",
+    "rechts": "primaire tumor is carcinoma in situ"
+   },
+   {
+    "links": "ypT0",
+    "rechts": "geen primaire tumor meer na neoadjuvante therapie"
+   },
+   {
+    "links": "rpT1",
+    "rechts": "recidief van een pT1-tumor"
+   },
+   {
+    "links": "pT1(m)",
+    "rechts": "meerdere primaire pT1-tumoren"
+   }
+  ],
+  "sectie": "on5-pathologieverslag-deel-4-stadiering"
+ },
+ {
+  "id": "on-oef-h5-19",
+  "hoofdstuk": 5,
+  "kop": "Cytopathologie *(studietip)*",
+  "titel": "Cytologie: afnamewijzen",
+  "uitleg": "Koppel de wijze aan het voorbeeld.",
+  "type": "koppel",
+  "paren": [
+   {
+    "links": "Afschrapen van mucosa",
+    "rechts": "cervixuitstrijkje (Papje)"
+   },
+   {
+    "links": "Aspiratie met een fijne naald",
+    "rechts": "bv. liquor"
+   },
+   {
+    "links": "Collectie van vocht",
+    "rechts": "bv. urine"
+   }
+  ],
+  "sectie": "on5-cytopathologie"
+ },
+ {
+  "id": "on-oef-h5-20",
+  "hoofdstuk": 5,
+  "kop": "Histopathologie *(studietip)*",
+  "titel": "FFPE-verwerking",
+  "uitleg": "Zet in de juiste volgorde.",
+  "type": "volgorde",
+  "items": [
+   "Ontvangst en registratie",
+   "Fixatie in formol (6-24 u)",
+   "Dehydratatie (water naar ethanol)",
+   "Clearing (ethanol naar xyleen)",
+   "Infiltratie (xyleen naar paraffine)",
+   "Inbedding in een paraffineblok (12-24 u)",
+   "Coupes snijden",
+   "Kleuring (H&E of IHC)",
+   "Scannen",
+   "Evaluatie"
+  ],
+  "sectie": "on5-histopathologie"
+ },
+ {
+  "id": "on-oef-h5-21",
+  "hoofdstuk": 5,
+  "kop": "Samengevat: wat staat er in een pathologieverslag van een tumor?",
+  "titel": "Onderdelen van het pathologieverslag",
+  "uitleg": "Zet in de juiste volgorde.",
+  "type": "volgorde",
+  "items": [
+   "Tumortype (WHO-classificatie)",
+   "Biologisch gedrag (goed- of kwaadaardig)",
+   "Gradering (graad 1-3)",
+   "Stadiëring (pTNM)",
+   "Resectiemarges en IHC/moleculaire gegevens"
+  ],
+  "sectie": "on5-samengevat-wat-staat-er"
+ },
+ {
+  "id": "on-oef-h5-22",
+  "hoofdstuk": 5,
+  "kop": "Immunohistochemie (IHC)",
+  "titel": "IHC-componenten",
+  "uitleg": "Koppel component en rol.",
+  "type": "koppel",
+  "paren": [
+   {
+    "links": "Antigen",
+    "rechts": "het eiwit dat je wilt zien (bv. cytokeratine)"
+   },
+   {
+    "links": "Primair antilichaam",
+    "rechts": "bindt specifiek aan het antigen"
+   },
+   {
+    "links": "Secundair antilichaam",
+    "rechts": "herkent het primaire antilichaam en versterkt het signaal"
+   },
+   {
+    "links": "Peroxidase + DAB",
+    "rechts": "geeft een bruin neerslag"
+   }
+  ],
+  "sectie": "on5-immunohistochemie"
+ },
+ {
+  "id": "on-oef-h5-23",
+  "hoofdstuk": 5,
+  "kop": "Korte geschiedenis: van lichaam naar organen, cel en genoom",
+  "titel": "Niveaus van de geschiedenis",
+  "uitleg": "Van groot naar klein niveau.",
+  "type": "volgorde",
+  "items": [
+   "Lichaam",
+   "Orgaan",
+   "Cel",
+   "Genoom"
+  ],
+  "sectie": "on5-korte-geschiedenis-lichaam-naar"
+ },
+ {
+  "id": "on-oef-h5-24",
+  "hoofdstuk": 5,
+  "kop": "Wat is pathologie en waarom is ze zo belangrijk?",
+  "titel": "Niveaus van onderzoek bij de patholoog",
+  "uitleg": "Koppel niveau en techniek.",
+  "type": "koppel",
+  "paren": [
+   {
+    "links": "Orgaan",
+    "rechts": "macroscopisch onderzoek"
+   },
+   {
+    "links": "Weefsel en cel",
+    "rechts": "microscopisch onderzoek"
+   },
+   {
+    "links": "Eiwit in het weefsel",
+    "rechts": "immuunkleuringen (IHC)"
+   },
+   {
+    "links": "Organellen",
+    "rechts": "ultrastructureel onderzoek (elektronenmicroscopie)"
+   },
+   {
+    "links": "Chromosomen en genen",
+    "rechts": "moleculaire technieken"
+   }
+  ],
+  "sectie": "on5-wat-is-pathologie-waarom"
+ },
+ {
+  "id": "on-oef-h6-01",
+  "hoofdstuk": 6,
+  "kop": "Types van oncologische resectie",
+  "titel": "Types van resectie (deel 1)",
+  "uitleg": "Vul in wat en waarom bij elk type.",
+  "type": "tabel",
+  "kolommen": [
+   "Type",
+   "Wat en waarom"
+  ],
+  "rijen": [
+   [
+    "Diagnostisch",
+    "weefsel nemen: punch-, incisie- of excisiebiopsie; bij incisie niet volledig weg, bij excisie wel"
+   ],
+   [
+    "Staging",
+    "uitbreiding bepalen, bv. laparoscopie bij ovariumcarcinoom of lever-exploratie"
+   ],
+   [
+    "Curatief",
+    "tumor beperkt tot één orgaan of plaats, cM0, vrije snederanden; vaak met neoadjuvante/adjuvante therapie"
+   ],
+   [
+    "Salvage",
+    "chirurgie in een tweede tijd na falen van een niet-chirurgische aanpak (bv. chemoradiotherapie bij anus, rectum, long, hoofd-hals); curatief"
+   ],
+   [
+    "Palliatief",
+    "niet curatief, supportief: pijn, obstructie, incontinentie, bloeding; bv. ontlastend stoma, palliatieve mastectomie"
+   ],
+   [
+    "Debulking",
+    "tumorload verkleinen als de tumor niet in zijn geheel weg kan, bv. ovariumcarcinoom"
+   ],
+   [
+    "HIPEC",
+    "operatie plus spoelen van de buikholte met verwarmde chemotherapie voor peritoneaal gemetastaseerde tumoren"
+   ]
+  ],
+  "sectie": "on6-types-oncologische-resectie"
+ },
+ {
+  "id": "on-oef-h6-02",
+  "hoofdstuk": 6,
+  "kop": "Types van oncologische resectie",
+  "titel": "Types van resectie (deel 2)",
+  "uitleg": "Vul in wat en waarom bij elk type.",
+  "type": "tabel",
+  "kolommen": [
+   "Type",
+   "Wat en waarom"
+  ],
+  "rijen": [
+   [
+    "PIPAC",
+    "chemotherapie als aërosol tijdens laparoscopie, niet verwarmd, meestal palliatief"
+   ],
+   [
+    "Regionale chemotherapie",
+    "hoge lokale dosis met lage systemische toxiciteit: lidmaatperfusie, intravesicaal, intrathecaal, intraperitoneaal"
+   ],
+   [
+    "Access",
+    "toegang voor therapie: Port-a-Cath of PICC; onder lokale verdoving"
+   ],
+   [
+    "Preventief",
+    "gezond of precancereus weefsel verwijderen bij quasi zekere kanker: MEN2/RET thyroïdectomie, FAP colectomie, leukoplakie, BRCA mastectomie"
+   ],
+   [
+    "Reconstructief",
+    "functioneel herstel of herstel van het lichaamsbeeld"
+   ]
+  ],
+  "sectie": "on6-types-oncologische-resectie"
+ },
+ {
+  "id": "on-oef-h6-03",
+  "hoofdstuk": 6,
+  "kop": "Types van oncologische resectie",
+  "titel": "Preventieve ingreep per aandoening",
+  "uitleg": "Koppel de aandoening aan de preventieve ingreep.",
+  "type": "koppel",
+  "paren": [
+   {
+    "links": "MEN2 (RET-mutatie)",
+    "rechts": "thyroïdectomie"
+   },
+   {
+    "links": "FAP",
+    "rechts": "(sub)totale colectomie met pouch"
+   },
+   {
+    "links": "BRCA1/2",
+    "rechts": "preventieve mastectomie (± salpingo-ovariëctomie)"
+   },
+   {
+    "links": "Leukoplakie van de tong",
+    "rechts": "verwijdering van het precancereuze letsel"
+   }
+  ],
+  "sectie": "on6-types-oncologische-resectie"
+ },
+ {
+  "id": "on-oef-h6-04",
+  "hoofdstuk": 6,
+  "kop": "Types van oncologische resectie",
+  "titel": "Regionale chemotherapie",
+  "uitleg": "Koppel de techniek aan de situatie.",
+  "type": "koppel",
+  "paren": [
+   {
+    "links": "Geïsoleerde lidmaatperfusie",
+    "rechts": "melanoom met in-transitmetastasen aan het been"
+   },
+   {
+    "links": "Intravesicale chemotherapie",
+    "rechts": "oppervlakkig blaascarcinoom"
+   },
+   {
+    "links": "Intrathecale chemotherapie",
+    "rechts": "ruggenmerg- of hersenmetastasen via lumbaalpunctie"
+   },
+   {
+    "links": "Intraperitoneale chemotherapie",
+    "rechts": "peritoneale metastasen (HIPEC/PIPAC)"
+   }
+  ],
+  "sectie": "on6-types-oncologische-resectie"
+ },
+ {
+  "id": "on-oef-h6-05",
+  "hoofdstuk": 6,
+  "kop": "Types van oncologische resectie",
+  "titel": "HIPEC of PIPAC",
+  "uitleg": "Koppel het kenmerk aan de techniek.",
+  "type": "koppel",
+  "paren": [
+   {
+    "links": "Verwarmde chemotherapie tijdens operatie",
+    "rechts": "HIPEC"
+   },
+   {
+    "links": "Aërosol tijdens laparoscopie",
+    "rechts": "PIPAC"
+   },
+   {
+    "links": "Zware ingreep met intensieve zorg erna",
+    "rechts": "HIPEC"
+   },
+   {
+    "links": "Veel minder zwaar, meestal palliatief",
+    "rechts": "PIPAC"
+   }
+  ],
+  "sectie": "on6-types-oncologische-resectie"
+ },
+ {
+  "id": "on-oef-h6-06",
+  "hoofdstuk": 6,
+  "kop": "Types van oncologische resectie",
+  "titel": "Access",
+  "uitleg": "Koppel het hulpmiddel aan de omschrijving.",
+  "type": "koppel",
+  "paren": [
+   {
+    "links": "Port-a-Cath (PAC)",
+    "rechts": "doosje onderhuids met katheter naar een centraal vat"
+   },
+   {
+    "links": "PICC",
+    "rechts": "perifeer ingebrachte centrale katheter, kan na de therapie getrokken worden, patiënt kan niet zwemmen"
+   }
+  ],
+  "sectie": "on6-types-oncologische-resectie"
+ },
+ {
+  "id": "on-oef-h6-07",
+  "hoofdstuk": 6,
+  "kop": "Reconstructieve technieken",
+  "titel": "Reconstructieve technieken",
+  "uitleg": "Van eenvoudig naar complex.",
+  "type": "volgorde",
+  "items": [
+   "verschuivingsplastiek",
+   "gesteelde flap",
+   "vrije flap"
+  ],
+  "sectie": "on6-reconstructieve-technieken"
+ },
+ {
+  "id": "on-oef-h6-08",
+  "hoofdstuk": 6,
+  "kop": "Reconstructieve technieken",
+  "titel": "Flaps",
+  "uitleg": "Koppel de techniek aan het voorbeeld.",
+  "type": "koppel",
+  "paren": [
+   {
+    "links": "Verschuivingsplastiek",
+    "rechts": "lokale huid verschuiven in huidplooien"
+   },
+   {
+    "links": "Gesteelde flap",
+    "rechts": "latissimus dorsi-flap"
+   },
+   {
+    "links": "Vrije flap",
+    "rechts": "DIEP-flap van de buik of fibula voor de kaak (microchirurgie)"
+   },
+   {
+    "links": "Omentumplastiek",
+    "rechts": "goed gevasculariseerd weefsel dat heling bevordert"
+   }
+  ],
+  "sectie": "on6-reconstructieve-technieken"
+ },
+ {
+  "id": "on-oef-h6-09",
+  "hoofdstuk": 6,
+  "kop": "Reconstructieve technieken",
+  "titel": "Borstreconstructie: prothese versus eigen weefsel",
+  "uitleg": "Vergelijk beide technieken.",
+  "type": "tabel",
+  "kolommen": [
+   "",
+   "Prothese",
+   "Eigen weefsel (autoloog)"
+  ],
+  "rijen": [
+   [
+    "Ingreep",
+    "korte, eenvoudige ingreep, snelle revalidatie, geen extra littekens",
+    "lange, complexe ingreep (8–10 uur bij beide zijden)"
+   ],
+   [
+    "Nadelen",
+    "kapselvorming, huidnecrose, lekkage of verplaatsing, bij infectie weg, vervanging na 10–15 jaar",
+    "meer complicaties (flapverlies 2–3 %, huidnecrose), extra littekens"
+   ],
+   [
+    "Resultaat",
+    "–",
+    "mooier, natuurlijker, groeit mee met het lichaam"
+   ]
+  ],
+  "sectie": "on6-reconstructieve-technieken"
+ },
+ {
+  "id": "on-oef-h6-10",
+  "hoofdstuk": 6,
+  "kop": "Anatomisch versus niet-anatomisch",
+  "titel": "Anatomisch of niet-anatomisch",
+  "uitleg": "Koppel de ingreep aan het type.",
+  "type": "koppel",
+  "paren": [
+   {
+    "links": "Segmentectomie van de lever",
+    "rechts": "anatomisch"
+   },
+   {
+    "links": "Lobectomie van de long",
+    "rechts": "anatomisch"
+   },
+   {
+    "links": "Mastectomie",
+    "rechts": "anatomisch"
+   },
+   {
+    "links": "Wigexcisie van long of lever",
+    "rechts": "niet-anatomisch"
+   },
+   {
+    "links": "Borstsparende operatie (brede excisie)",
+    "rechts": "niet-anatomisch"
+   }
+  ],
+  "sectie": "on6-anatomisch-versus-niet-anatomisch"
+ },
+ {
+  "id": "on-oef-h6-11",
+  "hoofdstuk": 6,
+  "kop": "Snederanden: de R-classificatie",
+  "titel": "R-classificatie",
+  "uitleg": "Vul de betekenis in.",
+  "type": "tabel",
+  "kolommen": [
+   "R",
+   "Residuele tumor"
+  ],
+  "rijen": [
+   [
+    "R0",
+    "geen residuele tumor: curatieve, complete resectie, vrije snederanden"
+   ],
+   [
+    "R1",
+    "microscopisch residuele tumor"
+   ],
+   [
+    "R2",
+    "macroscopisch residuele tumor"
+   ]
+  ],
+  "sectie": "on6-snederanden-r-classificatie"
+ },
+ {
+  "id": "on-oef-h6-12",
+  "hoofdstuk": 6,
+  "kop": "Snederanden: de R-classificatie",
+  "titel": "R van minst naar meest residu",
+  "uitleg": "Zet de R-categorieën van geen naar macroscopisch residu.",
+  "type": "volgorde",
+  "items": [
+   "R0 (nul)",
+   "R1 (micro)",
+   "R2 (macro)"
+  ],
+  "sectie": "on6-snederanden-r-classificatie"
+ },
+ {
+  "id": "on-oef-h6-13",
+  "hoofdstuk": 6,
+  "kop": "Snederanden: de R-classificatie",
+  "titel": "Marge per tumortype",
+  "uitleg": "Koppel het tumortype aan de marge.",
+  "type": "koppel",
+  "paren": [
+   {
+    "links": "Melanoom",
+    "rechts": "de diepte is belangrijker dan de breedte (Breslow-dikte)"
+   },
+   {
+    "links": "Sarcoom",
+    "rechts": "grote marges, minstens ± 2 cm"
+   },
+   {
+    "links": "Slokdarmkanker",
+    "rechts": "zeer ruime resectie, proximale marge ≥ 3,5 cm"
+   },
+   {
+    "links": "Borstkanker",
+    "rechts": "en bloc, macroscopisch ± 1 cm, microscopisch no tumor on ink"
+   }
+  ],
+  "sectie": "on6-snederanden-r-classificatie"
+ },
+ {
+  "id": "on-oef-h6-14",
+  "hoofdstuk": 6,
+  "kop": "Chirurgische toegangswegen",
+  "titel": "Open versus minimaal invasief",
+  "uitleg": "Vul de kolommen in.",
+  "type": "tabel",
+  "kolommen": [
+   "",
+   "Open",
+   "Minimaal invasief (MIS)"
+  ],
+  "rijen": [
+   [
+    "Voorbeelden",
+    "laparotomie, thoracotomie, sternotomie, craniotomie",
+    "laparoscopie, thoracoscopie (VATS), endoscopie, robotchirurgie, ablatieve technieken"
+   ],
+   [
+    "Kenmerken",
+    "majeure chirurgie, grote littekens, lang herstel, meer complicaties",
+    "kleine incisies met poorten, camera en monitor, CO2-pneumoperitoneum (10–15 mmHg), aangepaste instrumenten"
+   ]
+  ],
+  "sectie": "on6-chirurgische-toegangswegen"
+ },
+ {
+  "id": "on-oef-h6-15",
+  "hoofdstuk": 6,
+  "kop": "Chirurgische toegangswegen",
+  "titel": "Robotchirurgie",
+  "uitleg": "Koppel voor- of nadeel aan de uitspraak.",
+  "type": "koppel",
+  "paren": [
+   {
+    "links": "3D-visualisatie, ergonomie, EndoWrist",
+    "rechts": "voordeel"
+   },
+   {
+    "links": "Geen aangetoond bijkomend voordeel voor de patiënt",
+    "rechts": "nadeel"
+   },
+   {
+    "links": "Geen tactiele feedback",
+    "rechts": "nadeel"
+   },
+   {
+    "links": "Nuttig in een smal bekken (prostatectomie)",
+    "rechts": "voordeel"
+   },
+   {
+    "links": "Langere operatietijd door docking",
+    "rechts": "nadeel"
+   }
+  ],
+  "sectie": "on6-chirurgische-toegangswegen"
+ },
+ {
+  "id": "on-oef-h6-16",
+  "hoofdstuk": 6,
+  "kop": "Metastasechirurgie",
+  "titel": "Synchroon of metachroon",
+  "uitleg": "Koppel de term aan de omschrijving.",
+  "type": "koppel",
+  "paren": [
+   {
+    "links": "Synchroon",
+    "rechts": "metastasen bij de diagnose"
+   },
+   {
+    "links": "Metachroon",
+    "rechts": "metastasen die tijdens de follow-up verschijnen"
+   }
+  ],
+  "sectie": "on6-metastasechirurgie"
+ },
+ {
+  "id": "on-oef-h6-17",
+  "hoofdstuk": 6,
+  "kop": "Chirurgie bij oncologische complicaties",
+  "titel": "Obstructie: waar en aanpak",
+  "uitleg": "Vul de aanpak in.",
+  "type": "tabel",
+  "kolommen": [
+   "Waar",
+   "Aanpak"
+  ],
+  "rijen": [
+   [
+    "colon",
+    "resectie van de tumor"
+   ],
+   [
+    "distaal rectum",
+    "ontlastend colostoma"
+   ],
+   [
+    "dunne darm door adhesies",
+    "adhesiolyse"
+   ],
+   [
+    "dunne darm door tumor",
+    "ontlastend stoma; opgelet voor high-output stoma of short bowel"
+   ],
+   [
+    "maag",
+    "percutane gastro-/jejunostomie"
+   ],
+   [
+    "slokdarm",
+    "stenting (hoog risico op perforatie)"
+   ],
+   [
+    "galwegen",
+    "stenting"
+   ],
+   [
+    "urinewegen",
+    "stenting, percutane drainage"
+   ]
+  ],
+  "sectie": "on6-chirurgie-oncologische-complicaties"
+ },
+ {
+  "id": "on-oef-h6-18",
+  "hoofdstuk": 6,
+  "kop": "Chirurgie bij oncologische complicaties",
+  "titel": "Perforatie: aanpak",
+  "uitleg": "Koppel de situatie aan de aanpak.",
+  "type": "koppel",
+  "paren": [
+   {
+    "links": "Zeer beperkte perforatie",
+    "rechts": "antibiotica"
+   },
+   {
+    "links": "Lokale ophoping",
+    "rechts": "radiologische percutane drainage"
+   },
+   {
+    "links": "Diffuse perforatie",
+    "rechts": "dringende operatie (anders sepsis)"
+   }
+  ],
+  "sectie": "on6-chirurgie-oncologische-complicaties"
+ },
+ {
+  "id": "on-oef-h6-19",
+  "hoofdstuk": 6,
+  "kop": "Chirurgie-geïnduceerde reacties: pre-, intra- en postoperatief",
+  "titel": "Interventies pre-, per- en postoperatief",
+  "uitleg": "Vul de interventies in per moment.",
+  "type": "tabel",
+  "kolommen": [
+   "Pre-op",
+   "Per-op",
+   "Post-op"
+  ],
+  "rijen": [
+   [
+    "voedingsstatus ↑, fysieke conditie ↑, psychologische ondersteuning, comorbiditeiten behandelen",
+    "MIS, R0-resectie, goede hemostase, no-touch-techniek, temperatuur bewaken, loco-regionale anesthesie, COX-remmers",
+    "antitrombotica, vroege mobilisatie, vroege voeding, optimale analgesie"
+   ]
+  ],
+  "sectie": "on6-chirurgie-geinduceerde-reacties-pre"
+ },
+ {
+  "id": "on-oef-h6-20",
+  "hoofdstuk": 6,
+  "kop": "Chirurgie-geïnduceerde reacties: pre-, intra- en postoperatief",
+  "titel": "Anesthesie en immuniteit",
+  "uitleg": "Koppel aan het effect.",
+  "type": "koppel",
+  "paren": [
+   {
+    "links": "Opiaten",
+    "rechts": "ongunstig: ↓ anti-metastatische immuniteit"
+   },
+   {
+    "links": "Sevofluraan",
+    "rechts": "immunosuppressief, NK-cytotoxiciteit ↓"
+   },
+   {
+    "links": "Propofol (TIVA)",
+    "rechts": "gunstig: PGE2 ↓, NK-activiteit behouden"
+   },
+   {
+    "links": "Ketamine",
+    "rechts": "negatief, vermijden"
+   },
+   {
+    "links": "Loco-regionale anesthesie en COX-2-remmers",
+    "rechts": "gunstig, opiaatsparend"
+   }
+  ],
+  "sectie": "on6-chirurgie-geinduceerde-reacties-pre"
+ },
+ {
+  "id": "on-oef-h6-21",
+  "hoofdstuk": 6,
+  "kop": "Chirurgie-geïnduceerde reacties: pre-, intra- en postoperatief",
+  "titel": "Vijf intraoperatieve factoren",
+  "uitleg": "Koppel de factor aan het effect.",
+  "type": "koppel",
+  "paren": [
+   {
+    "links": "Chirurgisch trauma",
+    "rechts": "stress, inflammatie"
+   },
+   {
+    "links": "Tumor handling",
+    "rechts": "en bloc, no-touch; CTC's"
+   },
+   {
+    "links": "Bloedtransfusie",
+    "rechts": "↑ prostaglandine, ↓ NK-activiteit, immunosuppressie"
+   },
+   {
+    "links": "Anesthesie",
+    "rechts": "opiaten en gasanesthesie ongunstig"
+   },
+   {
+    "links": "Hypothermie",
+    "rechts": "vicieuze cirkel, opwarmen met Bair Hugger"
+   }
+  ],
+  "sectie": "on6-chirurgie-geinduceerde-reacties-pre"
+ },
+ {
+  "id": "on-oef-h6-22",
+  "hoofdstuk": 6,
+  "kop": "ERAS-programma",
+  "titel": "ERAS: pre-, per- en postoperatief",
+  "uitleg": "Vul de maatregelen in.",
+  "type": "tabel",
+  "kolommen": [
+   "Pre-op",
+   "Per-op",
+   "Post-op"
+  ],
+  "rijen": [
+   [
+    "rookstop, frailty en malnutritie corrigeren, patiënteneducatie, pre-anesthesieconsultatie, prehabilitatie",
+    "hypothermie vermijden, minimaal invasieve technieken",
+    "niet-opioïde analgesie, anti-emetica, vroegtijdig verwijderen maagsonde en blaaskatheter, vroege orale voeding, vroege mobilisatie"
+   ]
+  ],
+  "sectie": "on6-eras-programma"
+ },
+ {
+  "id": "on-oef-h6-23",
+  "hoofdstuk": 6,
+  "kop": "Centralisatie van de oncologische zorg",
+  "titel": "Centra in België (2025)",
+  "uitleg": "Koppel het type centrum aan het aantal.",
+  "type": "koppel",
+  "paren": [
+   {
+    "links": "Pancreascentra",
+    "rechts": "15"
+   },
+   {
+    "links": "Oesofaguscentra",
+    "rechts": "10"
+   },
+   {
+    "links": "Erkende borstcentra",
+    "rechts": "72"
+   },
+   {
+    "links": "Coördinerende borstcentra",
+    "rechts": "29"
+   }
+  ],
+  "sectie": "on6-centralisatie-oncologische-zorg"
+ },
+ {
+  "id": "on-oef-h6-24",
+  "hoofdstuk": 6,
+  "kop": "Centralisatie van de oncologische zorg",
+  "titel": "Volumedrempels borstcentra",
+  "uitleg": "Koppel het type aan het minimale aantal nieuwe diagnoses per jaar.",
+  "type": "koppel",
+  "paren": [
+   {
+    "links": "Coördinerend centrum",
+    "rechts": "> 125"
+   },
+   {
+    "links": "Geaffilieerd centrum",
+    "rechts": "> 60"
+   }
+  ],
+  "sectie": "on6-centralisatie-oncologische-zorg"
+ },
+ {
+  "id": "on-oef-h6-25",
+  "hoofdstuk": 6,
+  "kop": "Innovatie: toekomst van de oncologische chirurgie",
+  "titel": "Innovaties",
+  "uitleg": "Koppel de innovatie aan de omschrijving.",
+  "type": "koppel",
+  "paren": [
+   {
+    "links": "ICG-fluorescentie",
+    "rechts": "indocyanine-groen: perfusie, sentinelklier, precisiechirurgie"
+   },
+   {
+    "links": "NOTES",
+    "rechts": "toegang via natuurlijke openingen (transgastrisch, transvaginaal, transrectaal)"
+   },
+   {
+    "links": "ARAS",
+    "rechts": "augmented reality, computerbeeld over het zicht van de chirurg"
+   },
+   {
+    "links": "AI-robotchirurgie",
+    "rechts": "identificatie van structuren, veilige sectievlakken, veilige of positieve snederand, trekkracht"
+   },
+   {
+    "links": "Virtual reality en simulatoren",
+    "rechts": "veilige training zonder levende dieren of kadavers"
+   }
+  ],
+  "sectie": "on6-innovatie-toekomst-oncologische-chirurgie"
+ },
+ {
+  "id": "on-oef-h6-26",
+  "hoofdstuk": 6,
+  "kop": "Neoadjuvante systeemtherapie",
+  "titel": "Doelen neoadjuvante therapie",
+  "uitleg": "Koppel het doel aan de toelichting.",
+  "type": "koppel",
+  "paren": [
+   {
+    "links": "Downstaging",
+    "rechts": "niet-operabele tumor operabel maken en minder uitgebreide chirurgie"
+   },
+   {
+    "links": "Micrometastasen",
+    "rechts": "vroege behandeling van circulerende tumorcellen"
+   },
+   {
+    "links": "Tumorbiologie",
+    "rechts": "bij doorgroei overschakelen op andere therapie"
+   },
+   {
+    "links": "Prognose",
+    "rechts": "pCR geeft betere overleving"
+   },
+   {
+    "links": "M-status",
+    "rechts": "krimpend nodulus was waarschijnlijk een metastase"
+   }
+  ],
+  "sectie": "on6-neoadjuvante-systeemtherapie"
+ },
+ {
+  "id": "on-oef-h6-27",
+  "hoofdstuk": 6,
+  "kop": "Zorgpaden",
+  "titel": "PROM en PREM",
+  "uitleg": "Koppel de afkorting aan de betekenis.",
+  "type": "koppel",
+  "paren": [
+   {
+    "links": "PROM",
+    "rechts": "patient reported outcome measure"
+   },
+   {
+    "links": "PREM",
+    "rechts": "patient reported experience measure"
+   }
+  ],
+  "sectie": "on6-zorgpaden"
+ },
+ {
+  "id": "on-oef-h6-28",
+  "hoofdstuk": 6,
+  "kop": "Multidisciplinaire oncologische zorg",
+  "titel": "Deelnemers MOC",
+  "uitleg": "Koppel de discipline aan haar rol.",
+  "type": "koppel",
+  "paren": [
+   {
+    "links": "Chirurg",
+    "rechts": "opereert en denkt mee over het plan"
+   },
+   {
+    "links": "Patholoog",
+    "rechts": "histopathologie"
+   },
+   {
+    "links": "(Interventioneel) radioloog",
+    "rechts": "beeldvorming"
+   },
+   {
+    "links": "Allied health professionals",
+    "rechts": "autonome, gediplomeerde zorgverleners die geen arts, tandarts of verpleegkundige zijn"
+   }
+  ],
+  "sectie": "on6-multidisciplinaire-oncologische-zorg"
+ },
+ {
+  "id": "on-oef-h6-29",
+  "hoofdstuk": 6,
+  "kop": "Postoperatieve complicaties",
+  "titel": "Postoperatieve complicaties",
+  "uitleg": "Koppel de complicatie aan de typische omstandigheid.",
+  "type": "koppel",
+  "paren": [
+   {
+    "links": "Seroom",
+    "rechts": "vaak na mastectomie, puncteren"
+   },
+   {
+    "links": "Longembolie",
+    "rechts": "verhoogd tromboserisico, antistolling"
+   },
+   {
+    "links": "Vertraagde wondheling",
+    "rechts": "op hoekjes met onvoldoende bloedtoevoer"
+   },
+   {
+    "links": "Lymfoedeem",
+    "rechts": "na klierverwijdering (arm na okselklieruitruiming, been na liesklieren)"
+   }
+  ],
+  "sectie": "on6-postoperatieve-complicaties"
+ },
+ {
+  "id": "on-oef-h7-01",
+  "hoofdstuk": 7,
+  "kop": "Wat is radiotherapie?",
+  "titel": "De vijf rollen van radiotherapie",
+  "uitleg": "Vul rol, betekenis en voorbeeld in.",
+  "type": "tabel",
+  "kolommen": [
+   "Rol",
+   "Wat?",
+   "Voorbeeld"
+  ],
+  "rijen": [
+   [
+    "Curatief",
+    "hoofdbehandeling, al dan niet met chemotherapie",
+    "hoofd-halskanker, cervix, prostaat, longkanker stadium III"
+   ],
+   [
+    "Neoadjuvant",
+    "vóór chirurgie, om te verkleinen of lokaal recidief te voorkomen",
+    "rectum, slokdarm"
+   ],
+   [
+    "Adjuvant",
+    "na chirurgie, microscopische rest vernietigen",
+    "borstkanker na borstsparende heelkunde"
+   ],
+   [
+    "Oligometastatisch",
+    "hoge lokale dosis op enkele uitzaaiingen",
+    "SBRT op long-, lever- of hersenmetastasen"
+   ],
+   [
+    "Palliatief",
+    "symptoomcontrole: pijn, bloeding, compressie",
+    "botmetastasen: 1 × 8 Gy"
+   ]
+  ],
+  "sectie": "on7-wat-is-radiotherapie"
+ },
+ {
+  "id": "on-oef-h7-02",
+  "hoofdstuk": 7,
+  "kop": "Fysica: ioniserende straling",
+  "titel": "Soorten ioniserende straling",
+  "uitleg": "Massa ten opzichte van een elektron, lading en gebruik.",
+  "type": "tabel",
+  "kolommen": [
+   "Type",
+   "Massa (× e⁻)",
+   "Lading",
+   "Gebruik"
+  ],
+  "rijen": [
+   [
+    "Fotonen (X, γ)",
+    "0",
+    "0",
+    "standaard: lineaire versneller (megavolt)"
+   ],
+   [
+    "Elektronen (e⁻, β⁻)",
+    "1",
+    "−1",
+    "oppervlakkige tumoren (huid); β⁻ in radionuclidentherapie"
+   ],
+   [
+    "Protonen (p⁺)",
+    "1836",
+    "+1",
+    "protontherapie: weefsel achter de tumor sparen"
+   ],
+   [
+    "Neutronen",
+    "1839",
+    "0",
+    "historisch, experimenteel"
+   ],
+   [
+    "Alfadeeltjes (α)",
+    "± 7300",
+    "+2",
+    "radionuclidentherapie (radium-223, actinium-225)"
+   ],
+   [
+    "Koolstofionen",
+    "± 22 000",
+    "+6",
+    "enkele centra wereldwijd"
+   ]
+  ],
+  "sectie": "on7-fysica-ioniserende-straling"
+ },
+ {
+  "id": "on-oef-h7-03",
+  "hoofdstuk": 7,
+  "kop": "Het lineair-kwadratisch model en de α/β-ratio",
+  "titel": "EQD2-voorbeeld uit de les",
+  "uitleg": "EQD2 voor tumor (α/β 10) en laat weefsel (α/β 3).",
+  "type": "tabel",
+  "kolommen": [
+   "Schema",
+   "EQD2 tumor (α/β 10)",
+   "EQD2 laat weefsel (α/β 3)"
+  ],
+  "rijen": [
+   [
+    "50 Gy in 25 × 2 Gy",
+    "50 Gy",
+    "50 Gy"
+   ],
+   [
+    "50 Gy in 5 × 10 Gy",
+    "83 Gy",
+    "130 Gy"
+   ]
+  ],
+  "sectie": "on7-lineair-kwadratisch-model-alfa"
+ },
+ {
+  "id": "on-oef-h7-04",
+  "hoofdstuk": 7,
+  "kop": "De 6 R's van de radiobiologie *(studietip)*",
+  "titel": "De 6 R's en hun klinische consequentie",
+  "uitleg": "Wat houdt elke R in en wat is de consequentie?",
+  "type": "tabel",
+  "kolommen": [
+   "R",
+   "Wat?",
+   "Klinische consequentie"
+  ],
+  "rijen": [
+   [
+    "1 Repair",
+    "gezond weefsel herstelt subletale schade beter dan de tumor; klaar na ± 6 uur",
+    "veel kleine fracties; minstens 6 uur tussen 2 fracties per dag"
+   ],
+   [
+    "2 Repopulatie",
+    "na ± 3-4 weken delen overlevende tumorcellen sneller",
+    "korte totale behandelduur, geen onderbrekingen"
+   ],
+   [
+    "3 Reoxygenatie",
+    "hypoxische tumorcellen krijgen tussen de fracties opnieuw zuurstof",
+    "fractioneren; nimorazol; anemie corrigeren; rookstop"
+   ],
+   [
+    "4 Redistributie",
+    "M en G2 meest gevoelig, G1 intermediair, late S meest resistent",
+    "klinisch nauwelijks benut"
+   ],
+   [
+    "5 Radiosensitiviteit",
+    "intrinsiek verschil tussen tumoren en weefsels",
+    "indeling in heel gevoelig, gevoelig, resistent"
+   ],
+   [
+    "6 Reactivatie van het immuunsysteem",
+    "RT werkt immunomodulerend; abscopaal effect",
+    "combinatie met immuuntherapie"
+   ]
+  ],
+  "sectie": "on7-6-r-s-radiobiologie"
+ },
+ {
+  "id": "on-oef-h7-05",
+  "hoofdstuk": 7,
+  "kop": "De 6 R's van de radiobiologie *(studietip)*",
+  "titel": "R5 Radiosensitiviteit: indeling van tumoren",
+  "uitleg": "Dosis en voorbeelden per gevoeligheidsklasse.",
+  "type": "tabel",
+  "kolommen": [
+   "Gevoeligheid",
+   "Dosis",
+   "Voorbeelden"
+  ],
+  "rijen": [
+   [
+    "Heel gevoelig",
+    "20-36 Gy",
+    "lymfoom (Sarah), seminoom"
+   ],
+   [
+    "Gevoelig",
+    "50-80 Gy",
+    "borst (Lies), prostaat (Jan), hoofd-hals, long"
+   ],
+   [
+    "Resistent",
+    "≥ 60-70 Gy",
+    "glioblastoom, sarcoom, melanoom"
+   ]
+  ],
+  "sectie": "on7-6-r-s-radiobiologie"
+ },
+ {
+  "id": "on-oef-h7-06",
+  "hoofdstuk": 7,
+  "kop": "Acute en late toxiciteit",
+  "titel": "Acute versus late toxiciteit",
+  "uitleg": "Vergelijk beide.",
+  "type": "tabel",
+  "kolommen": [
+   "Kenmerk",
+   "Acute toxiciteit",
+   "Late toxiciteit"
+  ],
+  "rijen": [
+   [
+    "Wanneer?",
+    "tijdens of kort na RT (dagen tot weken)",
+    "maanden tot jaren later"
+   ],
+   [
+    "Weefsel",
+    "snel delend: huid, mucosa, darm, beenmerg (hoge α/β)",
+    "traag delend: bindweefsel, bloedvaten, zenuw, hart, long (lage α/β)"
+   ],
+   [
+    "Mechanisme",
+    "inflammatie, verlies van stamcellen",
+    "fibrose, vasculaire schade"
+   ],
+   [
+    "Hangt vooral af van",
+    "totale dosis en behandelduur",
+    "dosis per fractie"
+   ],
+   [
+    "Herstel?",
+    "meestal volledig",
+    "vaak onomkeerbaar"
+   ],
+   [
+    "Voorbeeld",
+    "huidreactie, mucositis, vermoeidheid",
+    "xerostomie, longfibrose, hartziekte"
+   ]
+  ],
+  "sectie": "on7-acute-late-toxiciteit"
+ },
+ {
+  "id": "on-oef-h7-07",
+  "hoofdstuk": 7,
+  "kop": "Doelvolumes: GTV, CTV, PTV, OAR *(studietip)*",
+  "titel": "Doelvolumes",
+  "uitleg": "Wat omvat elk volume?",
+  "type": "tabel",
+  "kolommen": [
+   "Volume",
+   "Omschrijving"
+  ],
+  "rijen": [
+   [
+    "GTV (gross tumour volume)",
+    "wat je ziet: de tumor op beeld of bij onderzoek"
+   ],
+   [
+    "CTV (clinical target volume)",
+    "GTV + microscopische uitbreiding die je niet ziet"
+   ],
+   [
+    "ITV (internal target volume)",
+    "CTV + interne beweging (bv. ademhaling)"
+   ],
+   [
+    "PTV (planning target volume)",
+    "+ marge voor dagelijkse set-upfout"
+   ],
+   [
+    "OAR (organ at risk)",
+    "risico-organen: hart, long, ruggenmerg, ..."
+   ]
+  ],
+  "sectie": "on7-doelvolumes-gtv-ctv-ptv"
+ },
+ {
+  "id": "on-oef-h7-08",
+  "hoofdstuk": 7,
+  "kop": "SBRT (stereotactische bestraling)",
+  "titel": "De R's omgezet in klinische keuzes",
+  "uitleg": "Strategie, basis en voorbeeld.",
+  "type": "tabel",
+  "kolommen": [
+   "Strategie",
+   "Gebaseerd op",
+   "Voorbeeld"
+  ],
+  "rijen": [
+   [
+    "veel kleine fracties",
+    "repair, reoxygenatie, redistributie",
+    "hoofd-hals 35 × 2 Gy of hyperfractionatie"
+   ],
+   [
+    "grote fracties (hypofractionatie)",
+    "lage α/β van de tumor",
+    "prostaat 5 × 7,25 Gy, borst 5 × 5,2 Gy"
+   ],
+   [
+    "korte behandelduur",
+    "repopulatie",
+    "geen onderbrekingen, versnelde schema's"
+   ],
+   [
+    "combineren met chemotherapie",
+    "radiosensitiviteit, redistributie",
+    "cisplatine bij hoofd-hals en cervix"
+   ],
+   [
+    "hypoxie aanpakken",
+    "reoxygenatie",
+    "nimorazol, rookstop"
+   ],
+   [
+    "combineren met immuuntherapie",
+    "reactivatie",
+    "durvalumab na chemoradiotherapie (long)"
+   ]
+  ],
+  "sectie": "on7-sbrt"
+ },
+ {
+  "id": "on-oef-h7-09",
+  "hoofdstuk": 7,
+  "kop": "Radionuclidentherapie en theranostiek",
+  "titel": "Radionuclidenproducten",
+  "uitleg": "Straling, vector en indicatie.",
+  "type": "tabel",
+  "kolommen": [
+   "Product",
+   "Straling",
+   "Vector / mechanisme",
+   "Indicatie"
+  ],
+  "rijen": [
+   [
+    "Jodium-131",
+    "β⁻",
+    "jodium zelf (opname door schildkliercellen)",
+    "schildklierkanker, hyperthyreoïdie"
+   ],
+   [
+    "Lu-177-DOTATATE",
+    "β⁻",
+    "somatostatinereceptor (SSTR)",
+    "neuro-endocriene tumoren"
+   ],
+   [
+    "Lu-177-PSMA-617",
+    "β⁻",
+    "PSMA",
+    "gemetastaseerde prostaatkanker"
+   ],
+   [
+    "Radium-223",
+    "α",
+    "calciumanaloog, ingebouwd in bot",
+    "botmetastasen bij prostaatkanker"
+   ]
+  ],
+  "sectie": "on7-radionuclidentherapie-theranostiek"
+ },
+ {
+  "id": "on-oef-h7-10",
+  "hoofdstuk": 7,
+  "kop": "Radionuclidentherapie en theranostiek",
+  "titel": "Vergelijking van de bestralingsvormen",
+  "uitleg": "Externe RT, brachytherapie en radionuclidentherapie.",
+  "type": "tabel",
+  "kolommen": [
+   "Kenmerk",
+   "Externe RT (EBRT)",
+   "Brachytherapie",
+   "Radionuclidentherapie"
+  ],
+  "rijen": [
+   [
+    "Bron",
+    "buiten het lichaam (linac)",
+    "verzegelde bron in of tegen de tumor",
+    "open bron, via bloed of lokaal"
+   ],
+   [
+    "Bereik",
+    "lokaal of locoregionaal",
+    "zeer lokaal (1/r²)",
+    "systemisch (of locoregionaal: SIRT)"
+   ],
+   [
+    "Selectie",
+    "beeldvorming en intekening",
+    "toegankelijke, afgelijnde tumor",
+    "doelwit op PET (theranostiek)"
+   ],
+   [
+    "Voorbeelden",
+    "Sarah, Lies, Jan (SBRT)",
+    "cervix, prostaat, huid",
+    "neuro-endocrien, prostaat, schildklier, bot"
+   ],
+   [
+    "Toxiciteit",
+    "in het bestraalde gebied",
+    "zeer lokaal",
+    "waar de vector heen gaat (beenmerg, nier, speekselklier)"
+   ],
+   [
+    "Patiënt radioactief?",
+    "nee",
+    "tijdelijk (permanente implantaten: beperkt)",
+    "ja, tijdelijk"
+   ]
+  ],
+  "sectie": "on7-radionuclidentherapie-theranostiek"
+ },
+ {
+  "id": "on-oef-h7-11",
+  "hoofdstuk": 7,
+  "kop": "De klinische radiotherapie: van consult tot bestraling",
+  "titel": "De zes stappen van de patiënt",
+  "uitleg": "Zet in de juiste volgorde.",
+  "type": "volgorde",
+  "items": [
+   "Consult",
+   "Simulatie",
+   "Intekening",
+   "Planning",
+   "Bestraling",
+   "Opvolging"
+  ],
+  "sectie": "on7-klinische-radiotherapie-consult-tot"
+ },
+ {
+  "id": "on-oef-h7-12",
+  "hoofdstuk": 7,
+  "kop": "Korte geschiedenis",
+  "titel": "Mijlpalen in de radiotherapie",
+  "uitleg": "Chronologisch.",
+  "type": "volgorde",
+  "items": [
+   "1895: Röntgen ontdekt de X-stralen",
+   "1896: Becquerel ontdekt de radioactiviteit",
+   "1899: eerste gedocumenteerde genezing (basocellulair carcinoom)",
+   "Jaren 1920: brachytherapie met radium",
+   "Kobalt-60",
+   "Lineaire versneller (linac)"
+  ],
+  "sectie": "on7-korte-geschiedenis"
+ },
+ {
+  "id": "on-oef-h7-13",
+  "hoofdstuk": 7,
+  "kop": "Doelvolumes: GTV, CTV, PTV, OAR *(studietip)*",
+  "titel": "Doelvolumes van klein naar groot",
+  "uitleg": "Elk volume bouwt op het vorige.",
+  "type": "volgorde",
+  "items": [
+   "GTV",
+   "CTV",
+   "ITV",
+   "PTV"
+  ],
+  "sectie": "on7-doelvolumes-gtv-ctv-ptv"
+ },
+ {
+  "id": "on-oef-h7-14",
+  "hoofdstuk": 7,
+  "kop": "Radionuclidentherapie en theranostiek",
+  "titel": "De drie stappen van theranostiek",
+  "uitleg": "Zien, behandelen, controleren.",
+  "type": "volgorde",
+  "items": [
+   "Zien: PET met Ga-68- of F-18-ligand",
+   "Behandelen: hetzelfde ligand met Lu-177 of Ac-225",
+   "Controleren: SPECT na therapie en PET voor respons"
+  ],
+  "sectie": "on7-radionuclidentherapie-theranostiek"
+ },
+ {
+  "id": "on-oef-h7-15",
+  "hoofdstuk": 7,
+  "kop": "Techniek: lineaire versneller, IMRT, IGRT",
+  "titel": "Van elektron tot bestraling in de linac",
+  "uitleg": "Volgorde in de keten.",
+  "type": "volgorde",
+  "items": [
+   "Elektronen worden versneld (elektronenkanon)",
+   "Elektronen botsen op een metaal",
+   "Remstraling (bremsstrahlung) levert fotonen",
+   "Multileafcollimator vormt de bundel",
+   "Bundel bestraalt de patiënt"
+  ],
+  "sectie": "on7-techniek-lineaire-versneller-imrt"
+ },
+ {
+  "id": "on-oef-h7-16",
+  "hoofdstuk": 7,
+  "kop": "Brachytherapie",
+  "titel": "Dosis volgens 1/r²",
+  "uitleg": "Van hoge naar lage dosis (afstand van 1 cm naar 4 cm).",
+  "type": "volgorde",
+  "items": [
+   "100 % op 1 cm",
+   "44 % op 1,5 cm",
+   "25 % op 2 cm",
+   "11 % op 3 cm",
+   "6 % op 4 cm"
+  ],
+  "sectie": "on7-brachytherapie"
+ },
+ {
+  "id": "on-oef-h7-17",
+  "hoofdstuk": 7,
+  "kop": "Het lineair-kwadratisch model en de α/β-ratio",
+  "titel": "Weefsel of tumor en α/β",
+  "uitleg": "Koppel aan hoge of lage α/β.",
+  "type": "koppel",
+  "paren": [
+   {
+    "links": "Huid, mucosa, darmepitheel, beenmerg",
+    "rechts": "hoge α/β (± 10)"
+   },
+   {
+    "links": "Hoofd-hals- en longcarcinoom",
+    "rechts": "hoge α/β (± 10)"
+   },
+   {
+    "links": "Ruggenmerg, long, nier, lever, blaas",
+    "rechts": "lage α/β (± 2-3)"
+   },
+   {
+    "links": "Prostaatkanker",
+    "rechts": "lage α/β (± 1,5)"
+   },
+   {
+    "links": "Borstkanker",
+    "rechts": "lage α/β (± 3-4)"
+   }
+  ],
+  "sectie": "on7-lineair-kwadratisch-model-alfa"
+ },
+ {
+  "id": "on-oef-h7-18",
+  "hoofdstuk": 7,
+  "kop": "De 6 R's van de radiobiologie *(studietip)*",
+  "titel": "Celcyclusfase en stralingsgevoeligheid",
+  "uitleg": "Koppel fase en gevoeligheid.",
+  "type": "koppel",
+  "paren": [
+   {
+    "links": "M en G2",
+    "rechts": "meest gevoelig (compact DNA)"
+   },
+   {
+    "links": "G1",
+    "rechts": "intermediair"
+   },
+   {
+    "links": "Late S",
+    "rechts": "meest resistent (homologe recombinatie)"
+   }
+  ],
+  "sectie": "on7-6-r-s-radiobiologie"
+ },
+ {
+  "id": "on-oef-h7-19",
+  "hoofdstuk": 7,
+  "kop": "Wat is radiotherapie?",
+  "titel": "De drie patiënten Sarah, Lies en Jan",
+  "uitleg": "Koppel patiënt en kenmerk.",
+  "type": "koppel",
+  "paren": [
+   {
+    "links": "Sarah",
+    "rechts": "Hodgkinlymfoom, 30 Gy in 15 fracties, IMRT, eventueel protonen"
+   },
+   {
+    "links": "Lies",
+    "rechts": "borstkanker, diepe-inspiratie breath-hold"
+   },
+   {
+    "links": "Jan",
+    "rechts": "prostaatkanker, SBRT 5 × 7,25 Gy, later Lu-177-PSMA"
+   }
+  ],
+  "sectie": "on7-wat-is-radiotherapie"
+ },
+ {
+  "id": "on-oef-h7-20",
+  "hoofdstuk": 7,
+  "kop": "Radionuclidentherapie en theranostiek",
+  "titel": "Bereik van de radionuclidestraling",
+  "uitleg": "Koppel straling en bereik.",
+  "type": "koppel",
+  "paren": [
+   {
+    "links": "Alfa (Ac-225, Ra-223)",
+    "rechts": "50-100 µm"
+   },
+   {
+    "links": "Lu-177 (β⁻)",
+    "rechts": "± 2 mm"
+   },
+   {
+    "links": "Y-90 (β⁻)",
+    "rechts": "± 11 mm"
+   }
+  ],
+  "sectie": "on7-radionuclidentherapie-theranostiek"
+ },
+ {
+  "id": "on-oef-h7-21",
+  "hoofdstuk": 7,
+  "kop": "Fysica: ioniserende straling",
+  "titel": "LET per stralingstype",
+  "uitleg": "Hoge of lage LET.",
+  "type": "koppel",
+  "paren": [
+   {
+    "links": "Fotonen",
+    "rechts": "lage LET"
+   },
+   {
+    "links": "Elektronen",
+    "rechts": "lage LET"
+   },
+   {
+    "links": "Protonen",
+    "rechts": "lage LET"
+   },
+   {
+    "links": "Alfadeeltjes",
+    "rechts": "hoge LET"
+   },
+   {
+    "links": "Neutronen",
+    "rechts": "hoge LET"
+   },
+   {
+    "links": "Koolstofionen",
+    "rechts": "hoge LET"
+   }
+  ],
+  "sectie": "on7-fysica-ioniserende-straling"
+ },
+ {
+  "id": "on-oef-h7-22",
+  "hoofdstuk": 7,
+  "kop": "Hoe beschadigt straling een cel?",
+  "titel": "DNA-schade per Gy",
+  "uitleg": "Koppel type en aantal.",
+  "type": "koppel",
+  "paren": [
+   {
+    "links": "Enkelstrengsbreuken",
+    "rechts": "± 1000 per Gy"
+   },
+   {
+    "links": "Dubbelstrengsbreuken",
+    "rechts": "± 30-40 per Gy (dodelijk)"
+   },
+   {
+    "links": "Basewijzigingen en baseverlies",
+    "rechts": "± 1000 per Gy"
+   },
+   {
+    "links": "DNA-eiwitcrosslinks",
+    "rechts": "1 per Gy"
+   },
+   {
+    "links": "Intra-/interstrengcrosslinks",
+    "rechts": "< 1 per Gy"
+   }
+  ],
+  "sectie": "on7-hoe-beschadigt-straling-cel"
+ },
+ {
+  "id": "on-oef-h8-01",
+  "hoofdstuk": 8,
+  "kop": "Modellen van tumorgroei en chemosensitiviteit",
+  "titel": "Groeimodellen en chemosensitiviteit",
+  "uitleg": "Vul per model de inhoud en het gevolg in.",
+  "type": "tabel",
+  "kolommen": [
+   "Model",
+   "Inhoud",
+   "Gevolg"
+  ],
+  "rijen": [
+   [
+    "Skipper-Schabel-Wilcox",
+    "exponentiële groei: constante verdubbelingstijd en constant percentage celdood per dosis (log cell kill)",
+    "herhaalde cycli nodig; een kleine tumor is makkelijker"
+   ],
+   [
+    "Norton-Simon",
+    "Gompertz-groei: groeisnelheid en celdood niet constant (kleine tumor sneller, grote trager)",
+    "dosis-dense schema's (korter interval)"
+   ],
+   [
+    "Hryniuk",
+    "dosisintensiteit = dosis per tijd",
+    "hoge-dosischemotherapie, dose-dense regimens"
+   ],
+   [
+    "Goldie-Coldman",
+    "resistentie door genetische instabiliteit en constante mutatiesnelheid; elke kanker heeft ten minste één resistente kloon",
+    "alternerende niet-kruisresistente schema's; een kleine tumor is beter te genezen"
+   ]
+  ],
+  "sectie": "on8-modellen-tumorgroei-chemosensitiviteit"
+ },
+ {
+  "id": "on-oef-h8-02",
+  "hoofdstuk": 8,
+  "kop": "De klassen",
+  "titel": "Klassen van chemotherapie (mechanisme en voorbeeld)",
+  "uitleg": "Vul klasse, mechanisme, voorbeelden en aandachtspunt in.",
+  "type": "tabel",
+  "kolommen": [
+   "Klasse",
+   "Werkingsmechanisme",
+   "Voorbeelden",
+   "Aandachtspunten"
+  ],
+  "rijen": [
+   [
+    "Alkylerende middelen",
+    "alkylgroepen binden covalent aan DNA (vooral N7 van guanine): crosslinking, enkel- en dubbelstrengsbreuken; celcyclus-niet-specifiek",
+    "stikstofmosterd (cyclofosfamide, ifosfamide, bendamustine), nitrosourea (lomustine, carmustine), platina (cisplatine, carboplatine, oxaliplatine), dacarbazine, temozolomide",
+    "MGMT herstelt de schade: gemethyleerd MGMT-gen = betere respons op temozolomide bij glioblastoom"
+   ],
+   [
+    "Antimetabolieten",
+    "gelijkenis met purines/pyrimidines; remmen sleutelenzymen (DHFR) of worden ingebouwd in DNA/RNA",
+    "DHFR-remmers: methotrexaat, pemetrexed; pyrimidine-analogen: 5-FU, capecitabine, gemcitabine, cytarabine; purine-analogen: mercaptopurine, fludarabine",
+    "S-fase-specifiek"
+   ],
+   [
+    "Topo-isomeraseremmers",
+    "topo I (enkelstrengsbreuk) en topo II (dubbelstrengsbreuk); remmers laten de breuk niet sluiten",
+    "topo I: irinotecan, topotecan; topo II: etoposide, teniposide, doxorubicine",
+    "irinotecan geeft vroege en late diarree"
+   ],
+   [
+    "Microtubuliremmers",
+    "binden tubuline: destabiliseren of stabiliseren microtubuli, geblokkeerde mitose",
+    "destabiliserend: vinca-alkaloïden (vincristine, vinblastine, vinorelbine), eribuline; stabiliserend: taxanen (paclitaxel, docetaxel)",
+    "vinca: perifere en autonome neuropathie; taxanen: neuropathie, alopecia"
+   ],
+   [
+    "Antitumorale antibiotica",
+    "topo-II-remming, directe DNA-schade, remming DNA-synthese",
+    "anthracyclines (doxorubicine, epirubicine, daunorubicine, idarubicine), mitoxantron, bleomycine, mitomycine C",
+    "anthracyclines: cumulatieve cardiotoxiciteit; bleomycine: longfibrose"
+   ],
+   [
+    "DNA-minor groove binders",
+    "binden in de kleine groeve van het DNA (ook RNA-polymeraseremming)",
+    "actinomycine D (dactinomycine), trabectedine",
+    "geen specifiek aandachtspunt in de bron"
+   ]
+  ],
+  "sectie": "on8-klassen"
+ },
+ {
+  "id": "on-oef-h8-03",
+  "hoofdstuk": 8,
+  "kop": "Receptortyrosinekinasen (RTK) en hun remmers *(typevoorbeelden)*",
+  "titel": "RTK en hun remmers (deel 1)",
+  "uitleg": "Doelwit, voorbeeld en kernpunt.",
+  "type": "tabel",
+  "kolommen": [
+   "Doelwit",
+   "Voorbeeld",
+   "Klinische toepassing en kernpunt"
+  ],
+  "rijen": [
+   [
+    "BCR-ABL (Philadelphia-chromosoom, CML)",
+    "imatinib (eerste TKI), dasatinib, nilotinib, ponatinib, asciminib",
+    "imatinib maakte van CML een chronisch behandelbare ziekte; werkt ook op KIT (GIST)"
+   ],
+   [
+    "KIT (GIST)",
+    "imatinib, sunitinib, regorafenib, ripretinib, avapritinib",
+    "uitbuiten van een specifieke mutatie"
+   ],
+   [
+    "VEGF/VEGFR (angiogenese)",
+    "bevacizumab (anti-VEGF-ligand), ramucirumab (anti-VEGFR), TKI's: sunitinib, sorafenib, pazopanib, axitinib, cabozantinib, lenvatinib",
+    "anti-angiogenese; hypertensie, vermoeidheid, diarree, hand-voetsyndroom"
+   ],
+   [
+    "RET",
+    "selpercatinib, pralsetinib",
+    "MEN2-syndroom, schildklier- en longkanker"
+   ],
+   [
+    "ALK (fusies)",
+    "crizotinib, alectinib, brigatinib, ceritinib, lorlatinib",
+    "ALK-gefuseerde longkanker"
+   ],
+   [
+    "FLT3",
+    "midostaurin, gilteritinib, quizartinib",
+    "AML met FLT3-mutatie; anemie, cytopenie"
+   ],
+   [
+    "FGFR (7 % solide tumoren)",
+    "erdafitinib (blaas), pemigatinib (cholangiocarcinoom)",
+    "hyperfosfatemie, retinopathie, anorexie, dysgeusie"
+   ],
+   [
+    "EGFR/HER",
+    "gefitinib, erlotinib (reversibel); afatinib (irreversibel); osimertinib (ook T790M); cetuximab, panitumumab; amivantamab (EGFR en MET)",
+    "EGFR-mutaties bij NSCLC (niet-rokers, vrouwen, Azië); colon enkel bij KRAS-wildtype; acneïforme rash, xerosis, paronychia"
+   ],
+   [
+    "HER2",
+    "trastuzumab, pertuzumab (ander epitoop, blokkeert dimerisatie met HER3), lapatinib, tucatinib",
+    "amplificatie borst (15–20 %), maag (10–20 %), speekselklier (30–40 %); trastuzumab: cardiotoxiciteit, pertuzumab: diarree"
+   ],
+   [
+    "NTRK-fusies",
+    "larotrectinib",
+    "tumor-agnostisch: zeldzaam bij veel tumoren, dus screening nodig"
+   ]
+  ],
+  "sectie": "on8-receptortyrosinekinasen-hun-remmers"
+ },
+ {
+  "id": "on-oef-h8-04",
+  "hoofdstuk": 8,
+  "kop": "Receptortyrosinekinasen (RTK) en hun remmers *(typevoorbeelden)*",
+  "titel": "RTK en hun remmers (deel 2)",
+  "uitleg": "Doelwit, voorbeeld en kernpunt.",
+  "type": "tabel",
+  "kolommen": [
+   "Doelwit",
+   "Voorbeeld",
+   "Klinische toepassing en kernpunt"
+  ],
+  "rijen": [
+   [
+    "BRAF V600E (52 % van de melanomen)",
+    "vemurafenib, dabrafenib, encorafenib (+ MEK-remmers trametinib, cobimetinib, binimetinib)",
+    "constitutief actieve BRAF, ook haarcelleukemie; meestal secundaire resistentie; driver versus passenger"
+   ],
+   [
+    "MEK",
+    "selumetinib, mirdametinib",
+    "ook bij neurofibromatose"
+   ],
+   [
+    "PI3K (PIK3CA-mutaties: 50 % endometrium, 40 % borst)",
+    "alpelisib; idelalisib (PI3K-δ bij NHL/CLL)",
+    "beperkt gebruik door verhouding toxiciteit/activiteit"
+   ],
+   [
+    "BTK",
+    "ibrutinib, acalabrutinib, zanubrutinib, pirtobrutinib",
+    "CLL, lymfomen"
+   ],
+   [
+    "CDK4/6",
+    "palbociclib, ribociclib, abemaciclib",
+    "hormoongevoelige borstkanker; neutropenie, aften (abemaciclib: meer diarree)"
+   ],
+   [
+    "mTOR",
+    "everolimus, temsirolimus",
+    "TSC1/2-mutaties; ook immunosuppressie"
+   ],
+   [
+    "Hedgehog",
+    "vismodegib, sonidegib",
+    "Gorlin-syndroom, basaalcelcarcinoom"
+   ],
+   [
+    "IDH1/2 (2-HG remt TET en histon-demethylasen: hypermethylering)",
+    "enasidenib, ivosidenib, vorasidenib",
+    "IDH-gemuteerde gliomen en AML"
+   ]
+  ],
+  "sectie": "on8-receptortyrosinekinasen-hun-remmers"
+ },
+ {
+  "id": "on-oef-h8-05",
+  "hoofdstuk": 8,
+  "kop": "Monoclonale antistoffen",
+  "titel": "ADC's: T-DM1 versus T-DXd",
+  "uitleg": "Vul antistof, linker, payload en eigenschap in.",
+  "type": "tabel",
+  "kolommen": [
+   "ADC",
+   "Antistof",
+   "Linker",
+   "Payload",
+   "Eigenschap"
+  ],
+  "rijen": [
+   [
+    "T-DM1 (trastuzumab emtansine)",
+    "trastuzumab (HER2)",
+    "non-cleavable",
+    "DM1 (microtubuli-remmer)",
+    "payload komt enkel vrij in de doelcel"
+   ],
+   [
+    "T-DXd (trastuzumab deruxtecan)",
+    "trastuzumab",
+    "cleavable",
+    "topo-I-remmer",
+    "bystander-effect: voordeel bij heterogene expressie, nadeel meer systemische toxiciteit"
+   ]
+  ],
+  "sectie": "on8-monoclonale-antistoffen"
+ },
+ {
+  "id": "on-oef-h8-06",
+  "hoofdstuk": 8,
+  "kop": "Doelgerichte therapie",
+  "titel": "Naamgeving small molecules",
+  "uitleg": "Koppel de uitgang aan de klasse.",
+  "type": "koppel",
+  "paren": [
+   {
+    "links": "-tinib",
+    "rechts": "tyrosinekinaseremmer (imatinib)"
+   },
+   {
+    "links": "-rafenib",
+    "rechts": "BRAF-remmer (vemurafenib)"
+   },
+   {
+    "links": "-metinib",
+    "rechts": "MEK-remmer (trametinib)"
+   },
+   {
+    "links": "-anib",
+    "rechts": "angiogeneseremmer (vandetanib)"
+   },
+   {
+    "links": "-olimus",
+    "rechts": "mTOR-remmer (temsirolimus)"
+   },
+   {
+    "links": "-lisib",
+    "rechts": "PI3K-remmer (alpelisib)"
+   },
+   {
+    "links": "-ciclib",
+    "rechts": "CDK-remmer (palbociclib)"
+   },
+   {
+    "links": "-zomib",
+    "rechts": "proteasoomremmer (bortezomib)"
+   },
+   {
+    "links": "-parib",
+    "rechts": "PARP-remmer (olaparib)"
+   }
+  ],
+  "sectie": "on8-doelgerichte-therapie"
+ },
+ {
+  "id": "on-oef-h8-07",
+  "hoofdstuk": 8,
+  "kop": "Doelgerichte therapie",
+  "titel": "Naamgeving antistoffen",
+  "uitleg": "Koppel de uitgang aan het type antistof.",
+  "type": "koppel",
+  "paren": [
+   {
+    "links": "-ximab",
+    "rechts": "chimeer (cetuximab)"
+   },
+   {
+    "links": "-zumab",
+    "rechts": "gehumaniseerd (trastuzumab)"
+   },
+   {
+    "links": "-umab",
+    "rechts": "humaan (ipilimumab)"
+   }
+  ],
+  "sectie": "on8-doelgerichte-therapie"
+ },
+ {
+  "id": "on-oef-h8-08",
+  "hoofdstuk": 8,
+  "kop": "Doelgerichte therapie",
+  "titel": "Ontwikkeling van antistoffen",
+  "uitleg": "Zet in volgorde van muis tot humaan.",
+  "type": "volgorde",
+  "items": [
+   "muis (-o-)",
+   "chimeer (-xi-)",
+   "gehumaniseerd (-zu-)",
+   "humaan (-u-)"
+  ],
+  "sectie": "on8-doelgerichte-therapie"
+ },
+ {
+  "id": "on-oef-h8-09",
+  "hoofdstuk": 8,
+  "kop": "Principes van geneesmiddelen in de oncologie",
+  "titel": "Drie golven van geneesmiddelen",
+  "uitleg": "Zet de golven in chronologische volgorde.",
+  "type": "volgorde",
+  "items": [
+   "cytotoxische chemotherapie (serendipiteit)",
+   "doelgerichte therapie (DNA-sequencing van mutaties)",
+   "immuuntherapie"
+  ],
+  "sectie": "on8-principes-geneesmiddelen-oncologie"
+ },
+ {
+  "id": "on-oef-h8-10",
+  "hoofdstuk": 8,
+  "kop": "Cytotoxische chemotherapie",
+  "titel": "De celcyclus",
+  "uitleg": "Zet de fasen in volgorde van de celcyclus.",
+  "type": "volgorde",
+  "items": [
+   "G1 (voorbereiding DNA-synthese)",
+   "S (kopie van het DNA)",
+   "G2 (voorbereiding mitose)",
+   "M (mitose)"
+  ],
+  "sectie": "on8-cytotoxische-chemotherapie"
+ },
+ {
+  "id": "on-oef-h8-11",
+  "hoofdstuk": 8,
+  "kop": "Immuuntherapie",
+  "titel": "De kanker-immuniteitscyclus",
+  "uitleg": "Zet de stappen in volgorde.",
+  "type": "volgorde",
+  "items": [
+   "tumorcellen sterven en antigenen komen vrij",
+   "dendritische cellen brengen antigenen naar de lymfeklier",
+   "priming en activatie van T-lymfocyten",
+   "T-cellen infiltreren de tumor en herkennen het antigeen",
+   "cytokines en vernietiging van de tumorcel (meer antigenen)"
+  ],
+  "sectie": "on8-immuuntherapie"
+ },
+ {
+  "id": "on-oef-h8-12",
+  "hoofdstuk": 8,
+  "kop": "Adoptieve celtherapie: CAR-T",
+  "titel": "Stappen van CAR-T",
+  "uitleg": "Zet de stappen in volgorde.",
+  "type": "volgorde",
+  "items": [
+   "aferese van witte bloedcellen",
+   "T-cellen krijgen een chimere antigeenreceptor (ex vivo)",
+   "lymfodepletie door chemotherapie",
+   "eenmalige terugtoediening van de CAR-T-cellen"
+  ],
+  "sectie": "on8-adoptieve-celtherapie-car-t"
+ },
+ {
+  "id": "on-oef-h8-13",
+  "hoofdstuk": 8,
+  "kop": "Principes van geneesmiddelen in de oncologie",
+  "titel": "Chemotherapie volgens het doel",
+  "uitleg": "Koppel de vorm aan de beschrijving.",
+  "type": "koppel",
+  "paren": [
+   {
+    "links": "neoadjuvant",
+    "rechts": "vóór de heelkunde"
+   },
+   {
+    "links": "adjuvant",
+    "rechts": "na de heelkunde, om micrometastasen en recidief te voorkomen"
+   },
+   {
+    "links": "concomitante chemoradiotherapie",
+    "rechts": "gelijktijdig met de radiotherapie"
+   },
+   {
+    "links": "curatief",
+    "rechts": "genezing, bv. seminoom en Hodgkin"
+   },
+   {
+    "links": "palliatief",
+    "rechts": "geen genezing, levensverlenging en symptoomcontrole"
+   }
+  ],
+  "sectie": "on8-principes-geneesmiddelen-oncologie"
+ },
+ {
+  "id": "on-oef-h8-14",
+  "hoofdstuk": 8,
+  "kop": "De klassen",
+  "titel": "Klasse en typevoorbeeld",
+  "uitleg": "Koppel typevoorbeeld en kenmerk.",
+  "type": "koppel",
+  "paren": [
+   {
+    "links": "cisplatine",
+    "rechts": "alkylerend: crosslinks in het DNA"
+   },
+   {
+    "links": "5-FU",
+    "rechts": "antimetaboliet (S-fase)"
+   },
+   {
+    "links": "doxorubicine",
+    "rechts": "topo-II-remmer en cardiotoxisch"
+   },
+   {
+    "links": "paclitaxel",
+    "rechts": "stabiliseert microtubuli"
+   },
+   {
+    "links": "vincristine",
+    "rechts": "destabiliseert microtubuli"
+   },
+   {
+    "links": "irinotecan",
+    "rechts": "topo-I-remmer, diarree"
+   },
+   {
+    "links": "bleomycine",
+    "rechts": "antitumoraal antibioticum, longfibrose"
+   }
+  ],
+  "sectie": "on8-klassen"
+ },
+ {
+  "id": "on-oef-h8-15",
+  "hoofdstuk": 8,
+  "kop": "Monoclonale antistoffen",
+  "titel": "Antistof en doelwit",
+  "uitleg": "Koppel het antistof aan het doelwit.",
+  "type": "koppel",
+  "paren": [
+   {
+    "links": "rituximab",
+    "rechts": "CD20"
+   },
+   {
+    "links": "trastuzumab",
+    "rechts": "HER2"
+   },
+   {
+    "links": "cetuximab",
+    "rechts": "EGFR"
+   },
+   {
+    "links": "bevacizumab",
+    "rechts": "VEGF"
+   },
+   {
+    "links": "ramucirumab",
+    "rechts": "VEGFR"
+   },
+   {
+    "links": "nivolumab",
+    "rechts": "PD-1"
+   },
+   {
+    "links": "ipilimumab",
+    "rechts": "CTLA-4"
+   }
+  ],
+  "sectie": "on8-monoclonale-antistoffen"
+ },
+ {
+  "id": "on-oef-h8-16",
+  "hoofdstuk": 8,
+  "kop": "Monoclonale antistoffen",
+  "titel": "Werkingsmechanismen van antistoffen",
+  "uitleg": "Koppel het mechanisme aan de beschrijving.",
+  "type": "koppel",
+  "paren": [
+   {
+    "links": "directe blokkade",
+    "rechts": "ligandbinding, dimerisatie of internalisatie van de receptor geblokkeerd"
+   },
+   {
+    "links": "CDC",
+    "rechts": "complement, membrane attack complex, cytolyse"
+   },
+   {
+    "links": "ADCC",
+    "rechts": "NK-cellen herkennen het Fc-deel"
+   },
+   {
+    "links": "ADP en antigeenpresentatie",
+    "rechts": "dendritische cellen nemen apoptotische resten op en activeren T-cellen"
+   }
+  ],
+  "sectie": "on8-monoclonale-antistoffen"
+ },
+ {
+  "id": "on-oef-h8-17",
+  "hoofdstuk": 8,
+  "kop": "Hormonale therapie",
+  "titel": "Hormonale middelen en mechanisme",
+  "uitleg": "Koppel middel en mechanisme.",
+  "type": "koppel",
+  "paren": [
+   {
+    "links": "tamoxifen",
+    "rechts": "niet-steroïdale competitieve ER-inhibitor"
+   },
+   {
+    "links": "fulvestrant",
+    "rechts": "SERD, breekt de oestrogeenreceptor af"
+   },
+   {
+    "links": "raloxifeen",
+    "rechts": "anti-oestrogeen in borst en uterus, pro-oestrogeen in bot"
+   },
+   {
+    "links": "abirateron",
+    "rechts": "remt de testosteronsynthese (17α-hydroxylase)"
+   },
+   {
+    "links": "enzalutamide",
+    "rechts": "anti-androgeen"
+   },
+   {
+    "links": "LHRH-agonist",
+    "rechts": "chemische castratie"
+   },
+   {
+    "links": "octreotide",
+    "rechts": "somatostatine-analoog, carcinoïdsyndroom"
+   }
+  ],
+  "sectie": "on8-hormonale-therapie"
+ },
+ {
+  "id": "on-oef-h8-18",
+  "hoofdstuk": 8,
+  "kop": "Immuunactiverende middelen (niet-specifiek)",
+  "titel": "Immuunactiverende middelen",
+  "uitleg": "Koppel middel en toepassing.",
+  "type": "koppel",
+  "paren": [
+   {
+    "links": "BCG",
+    "rechts": "intravesicaal bij oppervlakkig blaascarcinoom"
+   },
+   {
+    "links": "imiquimod",
+    "rechts": "topische TLR-agonist bij basaalcelcarcinoom"
+   },
+   {
+    "links": "T-VEC",
+    "rechts": "oncolytisch HSV-1 met GM-CSF bij melanoom"
+   },
+   {
+    "links": "interleukine-2",
+    "rechts": "cytokine, grotendeels verlaten wegens toxiciteit"
+   }
+  ],
+  "sectie": "on8-immuunactiverende-middelen"
+ },
+ {
+  "id": "on-oef-h8-19",
+  "hoofdstuk": 8,
+  "kop": "Immuuncheckpointremmers *(studietip)*",
+  "titel": "Checkpointremmers en nevenwerkingen",
+  "uitleg": "Koppel het concept aan de beschrijving.",
+  "type": "koppel",
+  "paren": [
+   {
+    "links": "PD-1",
+    "rechts": "checkpoint op de T-cel (nivolumab, pembrolizumab)"
+   },
+   {
+    "links": "CTLA-4",
+    "rechts": "checkpoint; ipilimumab het eerste"
+   },
+   {
+    "links": "immuungerelateerde nevenwerking",
+    "rechts": "weken tot maanden later; corticosteroïden"
+   },
+   {
+    "links": "nivolumab + ipilimumab",
+    "rechts": "meer dan de helft in leven na vijf jaar bij melanoom"
+   }
+  ],
+  "sectie": "on8-immuuncheckpointremmers"
+ },
+ {
+  "id": "on-oef-h8-20",
+  "hoofdstuk": 8,
+  "kop": "Receptortyrosinekinasen (RTK) en hun remmers *(typevoorbeelden)*",
+  "titel": "Doelwit en middel",
+  "uitleg": "Koppel het doelwit aan een typevoorbeeld.",
+  "type": "koppel",
+  "paren": [
+   {
+    "links": "BCR-ABL",
+    "rechts": "imatinib"
+   },
+   {
+    "links": "HER2",
+    "rechts": "trastuzumab"
+   },
+   {
+    "links": "EGFR (T790M)",
+    "rechts": "osimertinib"
+   },
+   {
+    "links": "BRAF V600E",
+    "rechts": "vemurafenib / dabrafenib"
+   },
+   {
+    "links": "MEK",
+    "rechts": "trametinib"
+   },
+   {
+    "links": "CDK4/6",
+    "rechts": "palbociclib"
+   },
+   {
+    "links": "BTK",
+    "rechts": "ibrutinib"
+   },
+   {
+    "links": "mTOR",
+    "rechts": "everolimus"
+   },
+   {
+    "links": "PARP",
+    "rechts": "olaparib"
+   }
+  ],
+  "sectie": "on8-receptortyrosinekinasen-hun-remmers"
+ },
+ {
+  "id": "on-oef-h8-21",
+  "hoofdstuk": 8,
+  "kop": "Receptortyrosinekinasen (RTK) en hun remmers *(typevoorbeelden)*",
+  "titel": "Bijwerkingen van doelgerichte klassen",
+  "uitleg": "Koppel doelwit en kenmerkende bijwerking.",
+  "type": "koppel",
+  "paren": [
+   {
+    "links": "EGFR-remmers",
+    "rechts": "acneïforme rash"
+   },
+   {
+    "links": "VEGF(R)-remmers",
+    "rechts": "hypertensie, hand-voetsyndroom"
+   },
+   {
+    "links": "trastuzumab",
+    "rechts": "cardiotoxiciteit"
+   },
+   {
+    "links": "FGFR-remmers",
+    "rechts": "hyperfosfatemie, retinopathie"
+   },
+   {
+    "links": "CDK4/6-remmers",
+    "rechts": "neutropenie, aften"
+   },
+   {
+    "links": "FLT3-remmers",
+    "rechts": "anemie, cytopenie"
+   }
+  ],
+  "sectie": "on8-receptortyrosinekinasen-hun-remmers"
+ },
+ {
+  "id": "on-oef-h8-51",
+  "hoofdstuk": 8,
+  "kop": "Beoordeling van de hoofddoelstellingen: overleving en levenskwaliteit",
+  "titel": "Fasen van geneesmiddelenstudies",
+  "uitleg": "Vul per fase doel en eindpunt in.",
+  "type": "tabel",
+  "kolommen": [
+   "Fase",
+   "Doel",
+   "Eindpunten en kenmerken"
+  ],
+  "rijen": [
+   [
+    "0",
+    "micro-PK, subtherapeutische dosis maar farmacologisch actief",
+    "geen therapeutisch eindpunt"
+   ],
+   [
+    "I",
+    "toxiciteit en dosisbepaling bij patiënten die er baat bij kunnen hebben",
+    "MTD bij chemotherapie; moleculair targeteffect bij doelgerichte therapie"
+   ],
+   [
+    "II",
+    "werkzaamheid bij een vaste dosis in een grotere populatie",
+    "responsrate (RR) als surrogaat-eindpunt"
+   ],
+   [
+    "III",
+    "gerandomiseerd vergelijkend; reële eindpunten",
+    "OS, levenskwaliteit (PRO/QoL), soms surrogaten (PFS, DFS)"
+   ]
+  ],
+  "sectie": "on8-beoordeling-hoofddoelstellingen-overleving-levenskwaliteit"
+ },
+ {
+  "id": "on-oef-h8-52",
+  "hoofdstuk": 8,
+  "kop": "Beoordeling van de hoofddoelstellingen: overleving en levenskwaliteit",
+  "titel": "Volgorde van de fasen",
+  "uitleg": "Zet de studiefasen in volgorde.",
+  "type": "volgorde",
+  "items": [
+   "Fase 0 (micro-PK)",
+   "Fase I (toxiciteit en dosis)",
+   "Fase II (werkzaamheid, RR)",
+   "Fase III (gerandomiseerd, OS)"
+  ],
+  "sectie": "on8-beoordeling-hoofddoelstellingen-overleving-levenskwaliteit"
+ },
+ {
+  "id": "on-oef-h8-53",
+  "hoofdstuk": 8,
+  "kop": "Beoordeling van de hoofddoelstellingen: overleving en levenskwaliteit",
+  "titel": "Problemen van fase II",
+  "uitleg": "Koppel probleem aan de uitleg.",
+  "type": "koppel",
+  "paren": [
+   {
+    "links": "Klein aantal patiënten",
+    "rechts": "sterker random effect"
+   },
+   {
+    "links": "Selectiebias",
+    "rechts": "enkel patiënten met meetbare letsels (botmetastasen moeilijk meetbaar)"
+   },
+   {
+    "links": "Historische controle",
+    "rechts": "kan misleiden omdat je betere patiënten selecteert"
+   },
+   {
+    "links": "Gerandomiseerde fase II",
+    "rechts": "vermindert selectiebias maar niet formeel vergelijkend; fase III blijft vereist"
+   }
+  ],
+  "sectie": "on8-beoordeling-hoofddoelstellingen-overleving-levenskwaliteit"
+ },
+ {
+  "id": "on-oef-h8-54",
+  "hoofdstuk": 8,
+  "kop": "Beoordeling van de respons: RECIST 1.1 *(studietip)*",
+  "titel": "RECIST-categorieën",
+  "uitleg": "Koppel de respons aan de definitie.",
+  "type": "koppel",
+  "paren": [
+   {
+    "links": "CR",
+    "rechts": "alle tumor verdwenen"
+   },
+   {
+    "links": "PR",
+    "rechts": "SLD ≥ 30 % kleiner zonder nieuwe letsels"
+   },
+   {
+    "links": "PD",
+    "rechts": "SLD > 20 % groter ten opzichte van het nadir, of nieuwe letsels"
+   },
+   {
+    "links": "SD",
+    "rechts": "niets van het voorgaande"
+   },
+   {
+    "links": "RR",
+    "rechts": "(CR + PR)/(CR + PR + SD + PD)"
+   },
+   {
+    "links": "CBR",
+    "rechts": "(CR + PR + SD)/(CR + PR + SD + PD)"
+   }
+  ],
+  "sectie": "on8-beoordeling-respons-recist-1"
+ },
+ {
+  "id": "on-oef-h8-55",
+  "hoofdstuk": 8,
+  "kop": "Beoordeling van de respons: RECIST 1.1 *(studietip)*",
+  "titel": "RECIST-regels voor target lesions",
+  "uitleg": "Koppel regel en waarde.",
+  "type": "koppel",
+  "paren": [
+   {
+    "links": "Aantal target lesions",
+    "rechts": "maximaal 5, maximaal 2 per orgaan"
+   },
+   {
+    "links": "Meting van een letsel",
+    "rechts": "langste diameter"
+   },
+   {
+    "links": "Meting van een lymfeklier",
+    "rechts": "kortste as (langste loodrechte diameter)"
+   },
+   {
+    "links": "Maat voor opvolging",
+    "rechts": "som van de langste diameters (SLD)"
+   },
+   {
+    "links": "Referentie voor PD",
+    "rechts": "nadir (kleinste meting)"
+   }
+  ],
+  "sectie": "on8-beoordeling-respons-recist-1"
+ },
+ {
+  "id": "on-oef-h8-56",
+  "hoofdstuk": 8,
+  "kop": "Beoordeling van de respons: RECIST 1.1 *(studietip)*",
+  "titel": "Andere criteria en fenomenen",
+  "uitleg": "Koppel aan het juiste begrip.",
+  "type": "koppel",
+  "paren": [
+   {
+    "links": "iRECIST",
+    "rechts": "criteria voor immuuntherapie"
+   },
+   {
+    "links": "RANO",
+    "rechts": "criteria voor hersentumoren"
+   },
+   {
+    "links": "Pseudorespons",
+    "rechts": "beelden beter (bv. MR onder bevacizumab), patiënt klinisch slechter"
+   },
+   {
+    "links": "Pseudoprogressie",
+    "rechts": "beelden slechter, patiënt doet het goed; later spontaan beter"
+   }
+  ],
+  "sectie": "on8-beoordeling-respons-recist-1"
+ },
+ {
+  "id": "on-oef-h8-57",
+  "hoofdstuk": 8,
+  "kop": "Eindpunten in fase III en surrogaten",
+  "titel": "Eindpunten: reëel of surrogaat",
+  "uitleg": "Koppel eindpunt en type.",
+  "type": "koppel",
+  "paren": [
+   {
+    "links": "Totale overleving (OS)",
+    "rechts": "reëel eindpunt"
+   },
+   {
+    "links": "Levenskwaliteit (PRO)",
+    "rechts": "reëel eindpunt"
+   },
+   {
+    "links": "PFS",
+    "rechts": "surrogaat"
+   },
+   {
+    "links": "Tijd tot volgende therapie",
+    "rechts": "surrogaat"
+   },
+   {
+    "links": "Responsrate",
+    "rechts": "surrogaat in fase II"
+   }
+  ],
+  "sectie": "on8-eindpunten-fase-iii-surrogaten"
+ },
+ {
+  "id": "on-oef-h8-58",
+  "hoofdstuk": 8,
+  "kop": "Beoordeling van de hoofddoelstellingen: overleving en levenskwaliteit",
+  "titel": "Algemene toestand",
+  "uitleg": "Koppel ECOG en Karnofsky.",
+  "type": "koppel",
+  "paren": [
+   {
+    "links": "ECOG 0",
+    "rechts": "Karnofsky 100 %"
+   },
+   {
+    "links": "ECOG 3",
+    "rechts": "meer dan de helft van de tijd in bed of zetel, Karnofsky ≤ 50 %"
+   },
+   {
+    "links": "ECOG 5",
+    "rechts": "dood"
+   }
+  ],
+  "sectie": "on8-beoordeling-hoofddoelstellingen-overleving-levenskwaliteit"
+ },
+ {
+  "id": "on-oef-h8-59",
+  "hoofdstuk": 8,
+  "kop": "Toxiciteitsscore: NCI-CTC *(studietip)*",
+  "titel": "NCI-CTC graden",
+  "uitleg": "Vul de betekenis per graad in.",
+  "type": "tabel",
+  "kolommen": [
+   "Graad",
+   "Betekenis"
+  ],
+  "rijen": [
+   [
+    "1 Mild",
+    "asymptomatisch of milde symptomen; geen interventie"
+   ],
+   [
+    "2 Matig",
+    "minimale interventie; beperking van instrumentele dagelijkse activiteiten"
+   ],
+   [
+    "3 Ernstig",
+    "hospitalisatie (of verlenging) aangewezen; beperking van zelfzorg"
+   ],
+   [
+    "4 Levensbedreigend",
+    "urgente interventie vereist"
+   ],
+   [
+    "5",
+    "dood (toxische dood)"
+   ]
+  ],
+  "sectie": "on8-toxiciteitsscore-nci-ctc"
+ },
+ {
+  "id": "on-oef-h8-60",
+  "hoofdstuk": 8,
+  "kop": "Toxiciteitsscore: NCI-CTC *(studietip)*",
+  "titel": "Volgorde NCI-CTC",
+  "uitleg": "Zet de graden van mild naar dood.",
+  "type": "volgorde",
+  "items": [
+   "Graad 1: mild",
+   "Graad 2: matig",
+   "Graad 3: ernstig (hospitalisatie)",
+   "Graad 4: levensbedreigend",
+   "Graad 5: dood"
+  ],
+  "sectie": "on8-toxiciteitsscore-nci-ctc"
+ },
+ {
+  "id": "on-oef-h8-61",
+  "hoofdstuk": 8,
+  "kop": "Resistentie",
+  "titel": "Resistentie",
+  "uitleg": "Koppel type of mechanisme aan uitleg.",
+  "type": "koppel",
+  "paren": [
+   {
+    "links": "Primaire resistentie",
+    "rechts": "ongevoelige cellen al aanwezig, bv. sanctuary sites (hersenen, testis)"
+   },
+   {
+    "links": "Verworven resistentie",
+    "rechts": "secundaire mutatie geeft nieuwe kloon onder selectiedruk"
+   },
+   {
+    "links": "MDR1/P-glycoproteïne",
+    "rechts": "efflux van het middel"
+   },
+   {
+    "links": "Prodrugs",
+    "rechts": "verminderde activatie"
+   },
+   {
+    "links": "T790M",
+    "rechts": "secundaire mutatie bij EGFR"
+   }
+  ],
+  "sectie": "on8-resistentie"
+ },
+ {
+  "id": "on-oef-h8-62",
+  "hoofdstuk": 8,
+  "kop": "Myelosuppressie en hematopoëtische groeifactoren",
+  "titel": "Cytopenieën en behandeling",
+  "uitleg": "Vul de behandeling per cytopenie in.",
+  "type": "tabel",
+  "kolommen": [
+   "Cytopenie",
+   "Behandeling"
+  ],
+  "rijen": [
+   [
+    "Neutropenie",
+    "antibiotica, G-CSF (filgrastim, pegfilgrastim, lipegfilgrastim)"
+   ],
+   [
+    "Anemie",
+    "ijzer (liefst IV), EPO/ESA, transfusies"
+   ],
+   [
+    "Trombopenie",
+    "plaatjestransfusie; TPO-receptoragonisten (romiplostim, eltrombopag)"
+   ]
+  ],
+  "sectie": "on8-myelosuppressie-hematopoetische-groeifactoren"
+ },
+ {
+  "id": "on-oef-h8-63",
+  "hoofdstuk": 8,
+  "kop": "Myelosuppressie en hematopoëtische groeifactoren",
+  "titel": "Groeifactoren",
+  "uitleg": "Koppel groeifactor aan cellijn.",
+  "type": "koppel",
+  "paren": [
+   {
+    "links": "EPO",
+    "rechts": "rode reeks"
+   },
+   {
+    "links": "G-CSF",
+    "rechts": "granulocyten"
+   },
+   {
+    "links": "TPO",
+    "rechts": "bloedplaatjes (vooral in de lever gemaakt)"
+   }
+  ],
+  "sectie": "on8-myelosuppressie-hematopoetische-groeifactoren"
+ },
+ {
+  "id": "on-oef-h8-64",
+  "hoofdstuk": 8,
+  "kop": "Misselijkheid en braken (CINV)",
+  "titel": "Anti-emetica per fase",
+  "uitleg": "Geef per middel aan wanneer het werkt.",
+  "type": "tabel",
+  "kolommen": [
+   "Middel",
+   "Anticipatoir",
+   "Acuut",
+   "Uitgesteld"
+  ],
+  "rijen": [
+   [
+    "Steroïden (dexamethason)",
+    "nee",
+    "ja",
+    "ja"
+   ],
+   [
+    "5-HT3-antagonisten (ondansetron, palonosetron)",
+    "nee",
+    "ja",
+    "nee"
+   ],
+   [
+    "NK1-receptorantagonisten (aprepitant, netupitant)",
+    "nee",
+    "ja",
+    "ja"
+   ],
+   [
+    "Olanzapine (dopamine-antagonist)",
+    "nee",
+    "ja",
+    "ja"
+   ],
+   [
+    "Benzodiazepines (lorazepam, alprazolam)",
+    "ja",
+    "nee",
+    "nee"
+   ]
+  ],
+  "sectie": "on8-misselijkheid-braken"
+ },
+ {
+  "id": "on-oef-h8-65",
+  "hoofdstuk": 8,
+  "kop": "Misselijkheid en braken (CINV)",
+  "titel": "Emetogeen risico",
+  "uitleg": "Koppel categorie en risico zonder profylaxe.",
+  "type": "koppel",
+  "paren": [
+   {
+    "links": "Hoog",
+    "rechts": "> 90 % (bv. cisplatine)"
+   },
+   {
+    "links": "Gemiddeld",
+    "rechts": "30–90 %"
+   },
+   {
+    "links": "Laag",
+    "rechts": "10–30 %"
+   },
+   {
+    "links": "Minimaal",
+    "rechts": "< 10 %"
+   }
+  ],
+  "sectie": "on8-misselijkheid-braken"
+ },
+ {
+  "id": "on-oef-h8-66",
+  "hoofdstuk": 8,
+  "kop": "Misselijkheid en braken (CINV)",
+  "titel": "Vormen van CINV in de tijd",
+  "uitleg": "Zet in chronologische volgorde.",
+  "type": "volgorde",
+  "items": [
+   "Anticipatoir (reactie op de omgeving, vóór de chemo)",
+   "Acuut (dag van toediening)",
+   "Uitgesteld (dagen erna)"
+  ],
+  "sectie": "on8-misselijkheid-braken"
+ },
+ {
+  "id": "on-oef-h8-67",
+  "hoofdstuk": 8,
+  "kop": "Orgaantoxiciteit",
+  "titel": "Orgaantoxiciteit (deel 1)",
+  "uitleg": "Vul de belangrijkste voorbeelden per orgaan in.",
+  "type": "tabel",
+  "kolommen": [
+   "Orgaan",
+   "Belangrijkste voorbeelden"
+  ],
+  "rijen": [
+   [
+    "Long",
+    "pneumonitis (checkpointremmers, steroïden), fibrose (bleomycine, irreversibel; zuivere zuurstof vermijden), pleura-uitstorting (docetaxel), radiopneumonitis"
+   ],
+   [
+    "Zenuwstelsel",
+    "neuropathie bij vinca-alkaloïden (ook autonoom), cisplatine (axonaal, hoge tonen), taxanen; hilotherapie; encefalopathie; PRES bij VEGFR-TKI's; SIADH"
+   ],
+   [
+    "Nier",
+    "cisplatine (tubulusnecrose, geforceerde diurese), methotrexaat (neerslag bij lage pH), ifosfamide (tubulaire acidose), gemcitabine (TMA/HUS), immuuntherapie (nefritis)"
+   ],
+   [
+    "Urinewegen",
+    "cyclofosfamide en ifosfamide: acroleïne, hemorragische cystitis, mesna; late TCC"
+   ]
+  ],
+  "sectie": "on8-orgaantoxiciteit"
+ },
+ {
+  "id": "on-oef-h8-68",
+  "hoofdstuk": 8,
+  "kop": "Orgaantoxiciteit",
+  "titel": "Orgaantoxiciteit (deel 2)",
+  "uitleg": "Vul de belangrijkste voorbeelden per orgaan in.",
+  "type": "tabel",
+  "kolommen": [
+   "Orgaan",
+   "Belangrijkste voorbeelden"
+  ],
+  "rijen": [
+   [
+    "Hart",
+    "anthracyclines (cumulatief, irreversibel), trastuzumab (reversibele EF-daling), TKI's, 5-FU/vinca (ritme, infarct); echocardiogram; myocarditis bij immuuntherapie"
+   ],
+   [
+    "Lever",
+    "toxische hepatitis; auto-immuunhepatitis bij immuuntherapie; levermetastasen, portatrombose, cholestase, steatose"
+   ],
+   [
+    "Slijmvliezen",
+    "zie mucositis"
+   ],
+   [
+    "Voortplanting",
+    "premature menopauze, steriliteit, teratogeniciteit; oncofreezing; GnRH-analogen enkel bij borstkanker; chemo veilig vanaf tweede trimester"
+   ]
+  ],
+  "sectie": "on8-orgaantoxiciteit"
+ },
+ {
+  "id": "on-oef-h8-69",
+  "hoofdstuk": 8,
+  "kop": "Orgaantoxiciteit",
+  "titel": "Middel en typische toxiciteit",
+  "uitleg": "Koppel middel aan nevenwerking.",
+  "type": "koppel",
+  "paren": [
+   {
+    "links": "Bleomycine",
+    "rechts": "irreversibele longfibrose"
+   },
+   {
+    "links": "Cisplatine",
+    "rechts": "neuropathie, hoge-tonengehoorsdaling, tubulusnecrose"
+   },
+   {
+    "links": "Cyclofosfamide/ifosfamide",
+    "rechts": "hemorragische cystitis (acroleïne; mesna)"
+   },
+   {
+    "links": "Anthracyclines",
+    "rechts": "cumulatieve, irreversibele cardiomyopathie"
+   },
+   {
+    "links": "Trastuzumab",
+    "rechts": "meestal reversibele EF-daling"
+   },
+   {
+    "links": "Vinca-alkaloïden",
+    "rechts": "neuropathie, constipatie, paralytische ileus"
+   },
+   {
+    "links": "Methotrexaat",
+    "rechts": "neerslag in de nier bij lage pH; antidotum foliumzuur bij mucositis"
+   },
+   {
+    "links": "Doxorubicine",
+    "rechts": "necrose bij extravasatie"
+   }
+  ],
+  "sectie": "on8-orgaantoxiciteit"
+ },
+ {
+  "id": "on-oef-h8-70",
+  "hoofdstuk": 8,
+  "kop": "Diarree en constipatie",
+  "titel": "Diarree en constipatie",
+  "uitleg": "Koppel oorzaak aan aanpak.",
+  "type": "koppel",
+  "paren": [
+   {
+    "links": "Immuuncheckpointremmer (colitis)",
+    "rechts": "hoge dosis corticosteroïden, geen loperamide"
+   },
+   {
+    "links": "Irinotecan",
+    "rechts": "acute (atropine voorkomt) en uitgestelde diarree"
+   },
+   {
+    "links": "TKI",
+    "rechts": "onderbreken en herstarten aan lagere dosis; loperamide"
+   },
+   {
+    "links": "Vinca-alkaloïden",
+    "rechts": "constipatie, cave paralytische ileus"
+   }
+  ],
+  "sectie": "on8-diarree-constipatie"
+ },
+ {
+  "id": "on-oef-h8-71",
+  "hoofdstuk": 8,
+  "kop": "Mucositis",
+  "titel": "Mucositis",
+  "uitleg": "Koppel aan uitleg.",
+  "type": "koppel",
+  "paren": [
+   {
+    "links": "Middelen",
+    "rechts": "5-FU, methotrexaat, cytarabine, mTOR-remmers, TKI's"
+   },
+   {
+    "links": "Start",
+    "rechts": "5–7 dagen na de chemotherapie, tot maximaal 3 weken"
+   },
+   {
+    "links": "Methotrexaat",
+    "rechts": "foliumzuur/levofolinezuur als antidotum"
+   },
+   {
+    "links": "Maatregelen",
+    "rechts": "mondhygiëne, orale cryotherapie, lidocaïnecocktails, low level laser"
+   }
+  ],
+  "sectie": "on8-mucositis"
+ },
+ {
+  "id": "on-oef-h8-72",
+  "hoofdstuk": 8,
+  "kop": "Huid, haar, ogen en andere",
+  "titel": "Huid, haar en ogen",
+  "uitleg": "Koppel nevenwerking aan oorzaak of maatregel.",
+  "type": "koppel",
+  "paren": [
+   {
+    "links": "Alopecia",
+    "rechts": "na 3–4 weken; koelkap bij taxanen"
+   },
+   {
+    "links": "Hand-voetsyndroom",
+    "rechts": "5-FU, capecitabine, VEGFR-TKI's; warmte en druk"
+   },
+   {
+    "links": "Dermatografisme",
+    "rechts": "bleomycine"
+   },
+   {
+    "links": "Extravasatienecrose",
+    "rechts": "doxorubicine; poort"
+   },
+   {
+    "links": "Recall-fenomeen",
+    "rechts": "doxorubicine, methotrexaat"
+   },
+   {
+    "links": "Periorbitaal oedeem",
+    "rechts": "imatinib"
+   }
+  ],
+  "sectie": "on8-huid-haar-ogen-andere"
+ },
+ {
+  "id": "on-oef-h8-73",
+  "hoofdstuk": 8,
+  "kop": "Botversterkers",
+  "titel": "Botversterkers",
+  "uitleg": "Koppel aan uitleg.",
+  "type": "koppel",
+  "paren": [
+   {
+    "links": "Zoledronaat",
+    "rechts": "bisfosfonaat, IV"
+   },
+   {
+    "links": "Denosumab",
+    "rechts": "anti-RANKL, 120 mg subcutaan elke 4 weken"
+   },
+   {
+    "links": "Nadeel denosumab",
+    "rechts": "meer hypocalciëmie en meer osteonecrose van de kaak"
+   },
+   {
+    "links": "MRONJ",
+    "rechts": "blootliggend kaakbeen > 8 weken zonder radiotherapie op de kaak of kaakmetastasen"
+   },
+   {
+    "links": "Preventie",
+    "rechts": "vóór de start naar de tandarts"
+   }
+  ],
+  "sectie": "on8-botversterkers"
+ },
+ {
+  "id": "on-oef-h8-74",
+  "hoofdstuk": 8,
+  "kop": "Tumorlysissyndroom",
+  "titel": "Tumorlysissyndroom",
+  "uitleg": "Koppel stoornis of maatregel.",
+  "type": "koppel",
+  "paren": [
+   {
+    "links": "Urinezuur",
+    "rechts": "hyperurikemie"
+   },
+   {
+    "links": "Kalium",
+    "rechts": "hyperkaliëmie"
+   },
+   {
+    "links": "Fosfaat",
+    "rechts": "hyperfosfatemie"
+   },
+   {
+    "links": "Calcium",
+    "rechts": "hypocalciëmie"
+   },
+   {
+    "links": "Allopurinol",
+    "rechts": "remt xanthine, dus urinezuurvorming"
+   },
+   {
+    "links": "Rasburicase",
+    "rechts": "zet urinezuur om in allantoïne"
+   }
+  ],
+  "sectie": "on8-tumorlysissyndroom"
+ },
+ {
+  "id": "on-oef-h8-75",
+  "hoofdstuk": 8,
+  "kop": "Interacties",
+  "titel": "Interacties",
+  "uitleg": "Koppel aan effect.",
+  "type": "koppel",
+  "paren": [
+   {
+    "links": "Sint-Janskruid",
+    "rechts": "induceert CYP3A4"
+   },
+   {
+    "links": "Pompelmoes",
+    "rechts": "remt CYP3A4"
+   },
+   {
+    "links": "Methotrexaat",
+    "rechts": "geen NSAID's, sulfonamiden, tetracyclines, macroliden, hoge dosis vitamine C; geen PPI bij hoge dosis"
+   },
+   {
+    "links": "VEGFR-TKI's",
+    "rechts": "hypertensie, vermoeidheid, diarree, hand-voetsyndroom"
+   }
+  ],
+  "sectie": "on8-interacties"
+ },
+ {
+  "id": "on-oef-h8-76",
+  "hoofdstuk": 8,
+  "kop": "Myelosuppressie en hematopoëtische groeifactoren",
+  "titel": "Neutropene koorts",
+  "uitleg": "Zet de aanpak in volgorde.",
+  "type": "volgorde",
+  "items": [
+   "Herken de koorts bij neutropenie (< 500/mm³, > 38,5 °C)",
+   "Schat het risico in (rillingen, katheter, pneumonie, algemene toestand)",
+   "Neem hemoculturen en start laagdrempelig breedspectrumantibiotica",
+   "Alarmtekens: hospitalisatie; laag risico: ambulante orale behandeling",
+   "Persisterende koorts na 48 uur: opname"
+  ],
+  "sectie": "on8-myelosuppressie-hematopoetische-groeifactoren"
+ },
+ {
+  "id": "on-oef-h9-01",
+  "hoofdstuk": 9,
+  "kop": "Integratieve oncologie (IO)",
+  "titel": "Vaste pijlers van het leefstijlplan",
+  "uitleg": "Vul de richtwaarde in per vaste pijler.",
+  "type": "tabel",
+  "kolommen": [
+   "Vaste pijler",
+   "Richtwaarde"
+  ],
+  "rijen": [
+   [
+    "Beweging",
+    "30 min/dag matig intensief, 2× per week krachtoefeningen, zitonderbreking elke 30–60 min"
+   ],
+   [
+    "Voeding",
+    "Mediterraans dieet"
+   ],
+   [
+    "Stress en ontspanning",
+    "10–15 min ontspanningsoefeningen per dag"
+   ],
+   [
+    "Alcohol en tabak",
+    "Zoveel mogelijk vermijden"
+   ]
+  ],
+  "sectie": "on9-integratieve-oncologie"
+ },
+ {
+  "id": "on-oef-h9-02",
+  "hoofdstuk": 9,
+  "kop": "Integratieve oncologie (IO)",
+  "titel": "Optionele pijlers van het leefstijlplan",
+  "uitleg": "Vul de richtwaarde in per optionele pijler.",
+  "type": "tabel",
+  "kolommen": [
+   "Optionele pijler",
+   "Richtwaarde"
+  ],
+  "rijen": [
+   [
+    "Slaap",
+    "7–9 u/dag kwalitatieve slaap"
+   ],
+   [
+    "Spiritualiteit en zingeving",
+    "Stilstaan bij wat belangrijk is"
+   ],
+   [
+    "Emotioneel welzijn",
+    "Emotioneel bewustzijn en regulatie verbeteren"
+   ],
+   [
+    "Verbinding en sociale steun",
+    "Steun zoeken en gebruiken"
+   ]
+  ],
+  "sectie": "on9-integratieve-oncologie"
+ },
+ {
+  "id": "on-oef-h9-03",
+  "hoofdstuk": 9,
+  "kop": "Integratieve oncologie (IO)",
+  "titel": "Alternatief, complementair of integratief",
+  "uitleg": "Koppel het begrip aan de omschrijving.",
+  "type": "koppel",
+  "paren": [
+   {
+    "links": "Alternatief",
+    "rechts": "In plaats van de klassieke behandeling"
+   },
+   {
+    "links": "Complementair",
+    "rechts": "Samen met de klassieke behandeling"
+   },
+   {
+    "links": "Integratief",
+    "rechts": "Samen met de klassieke behandeling, persoonlijk, wetenschappelijk en veilig"
+   }
+  ],
+  "sectie": "on9-integratieve-oncologie"
+ },
+ {
+  "id": "on-oef-h9-04",
+  "hoofdstuk": 9,
+  "kop": "Integratieve oncologie (IO)",
+  "titel": "Complementaire gezondheidsbenaderingen",
+  "uitleg": "Koppel de benadering aan de groep van de dia.",
+  "type": "koppel",
+  "paren": [
+   {
+    "links": "Acupunctuur, reflexologie, yoga, tai chi en qigong, manipulatie",
+    "rechts": "Fysiek"
+   },
+   {
+    "links": "Hypnose, mindfulness, relaxatie, energetisch",
+    "rechts": "Mind-body"
+   },
+   {
+    "links": "Aromatherapie, kruiden, vitamines, mineralen, probiotica",
+    "rechts": "Natuurlijk"
+   },
+   {
+    "links": "Traditionele Chinese geneeskunde, ayurveda, homeopathie, naturopathie",
+    "rechts": "Andere"
+   }
+  ],
+  "sectie": "on9-integratieve-oncologie"
+ },
+ {
+  "id": "on-oef-h9-05",
+  "hoofdstuk": 9,
+  "kop": "Integratieve oncologie (IO)",
+  "titel": "Communicatieprincipes van IO",
+  "uitleg": "Koppel de term aan de omschrijving.",
+  "type": "koppel",
+  "paren": [
+   {
+    "links": "Assertief",
+    "rechts": "Ik respecteer mezelf en jou"
+   },
+   {
+    "links": "Empathisch",
+    "rechts": "Ik versta en luister, neem je gevoelens niet over en oordeel niet"
+   },
+   {
+    "links": "Arts",
+    "rechts": "Expert van de geneeskunde"
+   },
+   {
+    "links": "Patiënt",
+    "rechts": "Expert van zijn leven, waarden en persoonlijke situatie"
+   }
+  ],
+  "sectie": "on9-integratieve-oncologie"
+ },
+ {
+  "id": "on-oef-h9-06",
+  "hoofdstuk": 9,
+  "kop": "Casus: van diagnose tot nazorg (AJ, 45 jaar)",
+  "titel": "Zeven stappen van het traject van AJ",
+  "uitleg": "Zet de stappen in de volgorde van de casus.",
+  "type": "volgorde",
+  "items": [
+   "Diagnose en opvang",
+   "Loco-regionale staging (MR)",
+   "Metastasestaging en onzeker letsel (CT, MOC)",
+   "Start chemotherapie",
+   "Preoperatieve raadpleging",
+   "Postoperatief en nabehandeling",
+   "Na de behandeling: premature menopauze, angst voor herval"
+  ],
+  "sectie": "on9-casus-diagnose-tot-nazorg"
+ },
+ {
+  "id": "on-oef-h9-07",
+  "hoofdstuk": 9,
+  "kop": "Casus: van diagnose tot nazorg (AJ, 45 jaar)",
+  "titel": "Aanpak en valkuilen bij de diagnose",
+  "uitleg": "Welke handeling is aanpak en welke valkuil?",
+  "type": "tabel",
+  "kolommen": [
+   "Aanpak",
+   "Valkuil"
+  ],
+  "rijen": [
+   [
+    "Erkennen",
+    "Valse geruststelling"
+   ],
+   [
+    "Dedramatiseren",
+    "Meegaan in de rush"
+   ],
+   [
+    "Goede dossierkennis",
+    "Te veel informatie willen geven"
+   ],
+   [
+    "Duidelijke afspraken die nagekomen worden",
+    "Behandelplan voorstellen zonder volledige informatie"
+   ],
+   [
+    "Stap voor stap, antikankerteam samenstellen",
+    "–"
+   ]
+  ],
+  "sectie": "on9-casus-diagnose-tot-nazorg"
+ },
+ {
+  "id": "on-oef-h9-08",
+  "hoofdstuk": 9,
+  "kop": "Casus: van diagnose tot nazorg (AJ, 45 jaar)",
+  "titel": "Plan bij M0 versus M+",
+  "uitleg": "Vul het plan in.",
+  "type": "tabel",
+  "kolommen": [
+   "Stadium",
+   "Plan"
+  ],
+  "rijen": [
+   [
+    "M0",
+    "Neoadjuvante chemotherapie + anti-HER2, mastectomie, antihormonale therapie en menopauze-inductie"
+   ],
+   [
+    "M+",
+    "Chemotherapie + anti-HER2, geen operatie (doel: controle), antihormonale therapie"
+   ]
+  ],
+  "sectie": "on9-casus-diagnose-tot-nazorg"
+ },
+ {
+  "id": "on-oef-h9-09",
+  "hoofdstuk": 9,
+  "kop": "Symptomen: vermoeidheid, pijn, angst, slapeloosheid",
+  "titel": "Pijnladder",
+  "uitleg": "Zet de stappen in volgorde.",
+  "type": "volgorde",
+  "items": [
+   "Paracetamol",
+   "Ibuprofen",
+   "Tramadol"
+  ],
+  "sectie": "on9-symptomen-vermoeidheid-pijn-angst"
+ },
+ {
+  "id": "on-oef-h9-10",
+  "hoofdstuk": 9,
+  "kop": "Symptomen: vermoeidheid, pijn, angst, slapeloosheid",
+  "titel": "Duloxetine: timing",
+  "uitleg": "Koppel effect en tijd.",
+  "type": "koppel",
+  "paren": [
+   {
+    "links": "Misselijkheid",
+    "rechts": "Bij de start"
+   },
+   {
+    "links": "Effect op pijn",
+    "rechts": "Na 2–3 weken"
+   },
+   {
+    "links": "Effect op humeur",
+    "rechts": "Na ± 12 weken"
+   }
+  ],
+  "sectie": "on9-symptomen-vermoeidheid-pijn-angst"
+ },
+ {
+  "id": "on-oef-h9-11",
+  "hoofdstuk": 9,
+  "kop": "Cognitieve problemen tijdens en na de behandeling",
+  "titel": "Factoren bij chemobrein",
+  "uitleg": "Koppel de factor aan het voorbeeld.",
+  "type": "koppel",
+  "paren": [
+   {
+    "links": "Directe neurotoxiciteit",
+    "rechts": "Rechtstreeks effect van de behandeling op de hersenen"
+   },
+   {
+    "links": "Indirecte neurotoxiciteit",
+    "rechts": "Laaggradige ontsteking, neuro-inflammatie, oxidatieve stress"
+   },
+   {
+    "links": "Genetische factoren",
+    "rechts": "APOE4"
+   },
+   {
+    "links": "Fysiologische factoren",
+    "rechts": "Vermoeidheid en slaapproblemen"
+   },
+   {
+    "links": "Psychologische factoren",
+    "rechts": "Angst, stress, depressie"
+   },
+   {
+    "links": "Hormonale veranderingen",
+    "rechts": "Bijdrage aan de klachten"
+   }
+  ],
+  "sectie": "on9-cognitieve-problemen-tijdens-na"
+ },
+ {
+  "id": "on-oef-h9-12",
+  "hoofdstuk": 9,
+  "kop": "Jonge patiënten (AYA: adolescenten en jongvolwassenen)",
+  "titel": "HBOC-panel: penetrantie",
+  "uitleg": "Plaats de genen.",
+  "type": "tabel",
+  "kolommen": [
+   "Gen",
+   "Penetrantie"
+  ],
+  "rijen": [
+   [
+    "BRCA1",
+    "Hoog"
+   ],
+   [
+    "BRCA2",
+    "Hoog"
+   ],
+   [
+    "TP53 (Li-Fraumeni)",
+    "Hoog"
+   ],
+   [
+    "CHEK2",
+    "Matig"
+   ],
+   [
+    "ATM",
+    "Matig"
+   ],
+   [
+    "PALB2",
+    "Matig"
+   ],
+   [
+    "PTEN",
+    "Matig"
+   ]
+  ],
+  "sectie": "on9-jonge-patienten"
+ },
+ {
+  "id": "on-oef-h9-13",
+  "hoofdstuk": 9,
+  "kop": "Jonge patiënten (AYA: adolescenten en jongvolwassenen)",
+  "titel": "Preventieve chirurgie bij BRCA",
+  "uitleg": "Vul de leeftijdsgrens in.",
+  "type": "tabel",
+  "kolommen": [
+   "Mutatie",
+   "Bilaterale mastectomie en ovariëctomie"
+  ],
+  "rijen": [
+   [
+    "BRCA1",
+    "Vóór 40 jaar"
+   ],
+   [
+    "BRCA2",
+    "Vóór 50 jaar"
+   ]
+  ],
+  "sectie": "on9-jonge-patienten"
+ },
+ {
+  "id": "on-oef-h9-14",
+  "hoofdstuk": 9,
+  "kop": "Jonge patiënten (AYA: adolescenten en jongvolwassenen)",
+  "titel": "Prothese versus eigen weefsel",
+  "uitleg": "Vergelijk beide reconstructies.",
+  "type": "tabel",
+  "kolommen": [
+   "Kenmerk",
+   "Prothese",
+   "Eigen weefsel (bv. buikflap)"
+  ],
+  "rijen": [
+   [
+    "Ingreep",
+    "Eenvoudig, kort",
+    "Lang, complex"
+   ],
+   [
+    "Revalidatie",
+    "Snel",
+    "Langer"
+   ],
+   [
+    "Cosmetisch resultaat",
+    "Minder mooi",
+    "Mooier"
+   ],
+   [
+    "Nadelen",
+    "Kapselvorming, huidnecrose, lekkage, dislocatie, bestraling is een probleem",
+    "Verlies van flap 2–3 %, huidnecrose, bijkomende littekens"
+   ]
+  ],
+  "sectie": "on9-jonge-patienten"
+ },
+ {
+  "id": "on-oef-h9-15",
+  "hoofdstuk": 9,
+  "kop": "Jonge patiënten (AYA: adolescenten en jongvolwassenen)",
+  "titel": "Fertiliteitsadvies",
+  "uitleg": "Koppel de maatregel aan het detail.",
+  "type": "koppel",
+  "paren": [
+   {
+    "links": "Cryopreservatie van eicellen",
+    "rechts": "± 14 dagen ovariële stimulatie onder aromataseremmer"
+   },
+   {
+    "links": "GnRH-analoog",
+    "rechts": "1×/maand tijdens de chemotherapie"
+   },
+   {
+    "links": "AMH",
+    "rechts": "Ovariële reserve; herhalen 1 jaar na de chemo"
+   }
+  ],
+  "sectie": "on9-jonge-patienten"
+ },
+ {
+  "id": "on-oef-h9-16",
+  "hoofdstuk": 9,
+  "kop": "Jonge patiënten (AYA: adolescenten en jongvolwassenen)",
+  "titel": "Kanker en zwangerschap",
+  "uitleg": "Wat kan wanneer?",
+  "type": "tabel",
+  "kolommen": [
+   "Behandeling",
+   "Tijdens de zwangerschap"
+  ],
+  "rijen": [
+   [
+    "Chirurgie",
+    "Kan, met foetale monitoring"
+   ],
+   [
+    "Chemotherapie",
+    "Niet in het eerste trimester"
+   ],
+   [
+    "Bestraling",
+    "Niet tijdens de zwangerschap"
+   ]
+  ],
+  "sectie": "on9-jonge-patienten"
+ },
+ {
+  "id": "on-oef-h9-17",
+  "hoofdstuk": 9,
+  "kop": "Oudere patiënten (geriatrische oncologie)",
+  "titel": "Farmacokinetiek bij ouderen",
+  "uitleg": "Geef de richting.",
+  "type": "tabel",
+  "kolommen": [
+   "Parameter",
+   "Bij ouderen"
+  ],
+  "rijen": [
+   [
+    "Absorptie",
+    "Daalt"
+   ],
+   [
+    "Verdelingsvolume",
+    "Daalt"
+   ],
+   [
+    "Leverstofwisseling",
+    "Daalt"
+   ],
+   [
+    "Nierexcretie",
+    "Daalt"
+   ]
+  ],
+  "sectie": "on9-oudere-patienten"
+ },
+ {
+  "id": "on-oef-h9-18",
+  "hoofdstuk": 9,
+  "kop": "Oudere patiënten (geriatrische oncologie)",
+  "titel": "Vijf stappen implementatie geriatrische oncologie",
+  "uitleg": "Zet in volgorde.",
+  "type": "volgorde",
+  "items": [
+   "Geriatrische screening",
+   "Geriatrisch assessment (GA)",
+   "Geriatrische adviezen",
+   "Informatie naar behandelende arts, huisarts en andere zorgverleners",
+   "Follow-up (met GA)"
+  ],
+  "sectie": "on9-oudere-patienten"
+ },
+ {
+  "id": "on-oef-h9-19",
+  "hoofdstuk": 9,
+  "kop": "Oudere patiënten (geriatrische oncologie)",
+  "titel": "G8-interpretatie",
+  "uitleg": "Interpreteer de score.",
+  "type": "tabel",
+  "kolommen": [
+   "G8",
+   "Betekenis",
+   "Assessment"
+  ],
+  "rijen": [
+   [
+    "≤ 14",
+    "Risico op geriatrische problemen (± 50 %)",
+    "Kan nuttig zijn"
+   ],
+   [
+    "> 14",
+    "Fit (± 50 %)",
+    "Zelden nodig, blijf alert"
+   ]
+  ],
+  "sectie": "on9-oudere-patienten"
+ },
+ {
+  "id": "on-oef-h9-20",
+  "hoofdstuk": 9,
+  "kop": "Oudere patiënten (geriatrische oncologie)",
+  "titel": "Instrumenten in UZ Leuven",
+  "uitleg": "Koppel het domein aan het instrument.",
+  "type": "koppel",
+  "paren": [
+   {
+    "links": "Functionele status",
+    "rechts": "ADL/IADL"
+   },
+   {
+    "links": "Valproblematiek",
+    "rechts": "Elderly Fall Screening Test"
+   },
+   {
+    "links": "Voeding",
+    "rechts": "MNA-SF"
+   },
+   {
+    "links": "Cognitie",
+    "rechts": "Mini-COG/MMSE"
+   },
+   {
+    "links": "Depressie",
+    "rechts": "GDS-15"
+   },
+   {
+    "links": "Vermoeidheid/pijn",
+    "rechts": "VAS"
+   }
+  ],
+  "sectie": "on9-oudere-patienten"
+ },
+ {
+  "id": "on-oef-h9-21",
+  "hoofdstuk": 9,
+  "kop": "Het belang van staging en concordante diagnostiek",
+  "titel": "Casussen: leerpunt",
+  "uitleg": "Koppel de casus aan het leerpunt.",
+  "type": "koppel",
+  "paren": [
+   {
+    "links": "SA (cT2N1, ER−/PR−/HER2+)",
+    "rechts": "Zonder staging blijf je bij de verkeerde conclusie"
+   },
+   {
+    "links": "GM (PET/CT, mediastinoscopie)",
+    "rechts": "Beeldvorming kan fout-positief zijn: biopteer"
+   },
+   {
+    "links": "Cervixcarcinoom na borstkanker",
+    "rechts": "Nieuwe symptomen verdienen volledig onderzoek"
+   },
+   {
+    "links": "Recidief na bilaterale mastectomie",
+    "rechts": "Ontkenning is een normale fase"
+   },
+   {
+    "links": "Herval na 20 jaar",
+    "rechts": "Laat herval mogelijk bij hormoongevoelige borstkanker"
+   }
+  ],
+  "sectie": "on9-belang-staging-concordante-diagnostiek"
+ }
+]

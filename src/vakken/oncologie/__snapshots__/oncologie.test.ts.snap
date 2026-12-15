@@ -1,0 +1,17 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`kaarten > stabiele id’s van generatoren 1`] = `
+[
+  "on:gen:eqd2",
+  "on:gen:fig-overleving",
+  "on:gen:fig-waterfall",
+  "on:gen:incidentie-mortaliteit",
+  "on:gen:oncogen-suppressor",
+  "on:gen:preventieniveau",
+  "on:gen:r-classificatie",
+  "on:gen:recist",
+  "on:gen:rr-cbr",
+  "on:gen:schemakeuze",
+  "on:gen:sens-spec",
+]
+`;

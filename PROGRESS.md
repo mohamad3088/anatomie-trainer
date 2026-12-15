@@ -176,3 +176,8 @@ Fase 1–3 gebouwd (fase 4, widgets, bewust niet). Niet gecommit of gepubliceerd
 - De 12 onzekere reconstructies, o.a. `bs-F03` (`TE_CONTROLEREN.md`).
 - Zinnen in de samenvatting die volgens de vragenmaker niet kloppen: `../2e bachelor/Biostatistiek/vragen/TE_CONTROLEREN.md`, deel C (bron niet aangepast; de lezer toont ze dus zo).
 - Examendatum invullen op `/biostat`.
+
+## Oncologie (3e bachelor, lokaal gebouwd, niet gepubliceerd)
+- Vak `/onco` in `src/vakken/oncologie/`: lezer (164 secties, filters op markering), leerpad, Oefenen (filters hoofdstuk/docent/soort/markering/fouten, `?sectie=`), begrippen (flashcards en MC), matrices (kiezen en invullen), open vragen, oude examens (set oud vak uit), proefexamen (40 MC + 1 open, sliders, presets), rapport, planning, 11 generatoren.
+- Inhoud via `scripts/onco/extract_samenvatting.py` en `import.mjs`; tests in `oncologie.test.ts` (generatoren 300 seeds, dekking Let op/tabelrijen/termen, proefexamen, gokcorrectie).
+- Nog te doen: vraag om publiceren (dia-uitsneden `public/figs-onco/` pas na apart ja), examendatum invullen, TE_CONTROLEREN nalezen, optioneel Claude-beoordeling en extra figuren.

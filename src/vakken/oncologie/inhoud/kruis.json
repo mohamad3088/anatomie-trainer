@@ -1,0 +1,583 @@
+[
+ {
+  "id": "on-kr-001",
+  "hoofdstuk": 9,
+  "kop": "Jonge patiënten (AYA: adolescenten en jongvolwassenen)",
+  "type": "mc",
+  "soort": "mechanisme",
+  "vraag": "BRCA1 en BRCA2 horen tot de tumorsuppressorgenen. Wat is het gevolg van uitval voor de cel?",
+  "opties": [
+   "Activatie van een oncogen dat de proliferatie van de cel blijvend stimuleert.",
+   "Een betere DNA-herstelcapaciteit.",
+   "Verhoogde celdood door herstelde apoptose.",
+   "Geen effect, omdat erfelijke mutaties enkel via het HBOC-panel zichtbaar zijn voor de cel.",
+   "Genomische instabiliteit, de motor die de andere hallmarks versnelt."
+  ],
+  "juist": 4,
+  "waarom": [
+   "BRCA is een tumorsuppressor, geen oncogen.",
+   "uitval verslechtert herstel.",
+   "niet het gevolg van uitval.",
+   "mutaties hebben wel biologische gevolgen.",
+   "Juist: uitval van een tumorsuppressorgen (BRCA, TP53, RB1) laat mutaties zich opstapelen."
+  ],
+  "marker": "les",
+  "bron": "H9 › Jonge patiënten (AYA: adolescenten en jongvolwassenen)",
+  "teControleren": false,
+  "extraHoofdstukken": [
+   3,
+   4
+  ],
+  "sectie": "on9-jonge-patienten"
+ },
+ {
+  "id": "on-kr-002",
+  "hoofdstuk": 9,
+  "kop": "Oudere patiënten (geriatrische oncologie)",
+  "type": "mc",
+  "soort": "mechanisme",
+  "vraag": "Waarom stijgt de kankerincidentie met de leeftijd en waarom is geriatrische oncologie daardoor belangrijk?",
+  "opties": [
+   "Omdat oudere cellen minder snel delen en dus minder fouten maken in hun DNA.",
+   "Omdat ouderen vermijdbare risicofactoren beter vermijden dan jongere mensen en dus minder mutaties oplopen in hun leven, waardoor kanker vooral bij jongeren voorkomt.",
+   "Kanker is een ziekte van mutaties die zich opstapelen; de verouderende bevolking brengt meer oudere patiënten.",
+   "Omdat screening bij ouderen kanker veroorzaakt door de herhaalde onderzoeken.",
+   "Omdat kanker enkel door virussen ontstaat."
+  ],
+  "juist": 2,
+  "waarom": [
+   "mutaties stapelen op, ze verminderen niet.",
+   "niet de verklaring.",
+   "Juist: dit verbindt oorzaken (H1–H2) met de geriatrische zorg (H9).",
+   "screening vindt ziekte vroeg, veroorzaakt ze niet.",
+   "kanker is multifactorieel."
+  ],
+  "marker": "les",
+  "bron": "H9 › Oudere patiënten (geriatrische oncologie)",
+  "teControleren": false,
+  "extraHoofdstukken": [
+   1,
+   2
+  ],
+  "sectie": "on9-oudere-patienten"
+ },
+ {
+  "id": "on-kr-003",
+  "hoofdstuk": 9,
+  "kop": "Het belang van staging en concordante diagnostiek",
+  "type": "mc",
+  "soort": "begrip",
+  "vraag": "SA heeft cT2N1 invasief ductaal carcinoom graad III. Welke uitspraak plaatst graad en stadium correct?",
+  "opties": [
+   "Graad III zegt iets over de agressiviteit van de cellen; cT2N1 is het stadium (TNM).",
+   "Graad III is de uitbreiding van de ziekte en cT2N1 de kwaadaardigheid van de cellen in de tumor.",
+   "Beide gaan over de uitgebreidheid van de ziekte en niet over de cellen.",
+   "Beide gaan over de agressiviteit van de cellen.",
+   "Graad III betekent dat er al metastasen zijn."
+  ],
+  "juist": 0,
+  "waarom": [
+   "Juist: graad en stadium mag je niet verwarren (H5).",
+   "omgekeerd.",
+   "graad gaat over de cellen.",
+   "TNM beschrijft uitbreiding.",
+   "metastasen horen bij het stadium (M)."
+  ],
+  "marker": "les",
+  "bron": "H9 › Het belang van staging en concordante diagnostiek",
+  "teControleren": false,
+  "familie": "graad-stadium",
+  "extraHoofdstukken": [
+   5
+  ],
+  "sectie": "on9-belang-staging-concordante-diagnostiek"
+ },
+ {
+  "id": "on-kr-004",
+  "hoofdstuk": 9,
+  "kop": "Het belang van staging en concordante diagnostiek",
+  "type": "mc",
+  "soort": "casus",
+  "vraag": "Bij GM wil men een PET/CT-verdacht mediastinaal letsel bevestigen. Welke combinatie van principes klopt?",
+  "opties": [
+   "De beeldvorming bepaalt de diagnose; weefsel is enkel nodig voor de graad van de tumor en het type.",
+   "Een vriescoupe tijdens de operatie is altijd nodig vóór de beeldvorming kan gebeuren.",
+   "Cytologie is nooit mogelijk bij lymfeklieren.",
+   "De pathologie bepaalt wat het is: biopteer wanneer het beleid erdoor verandert.",
+   "Een negatieve PET sluit altijd uit dat er een letsel is."
+  ],
+  "juist": 3,
+  "waarom": [
+   "weefsel bepaalt type, graad en stadium.",
+   "niet het principe.",
+   "dit staat niet in de les.",
+   "Juist: weefsel is de basis van de diagnose (H5), beeldvorming kan fout-positief zijn.",
+   "niet het principe."
+  ],
+  "marker": "les",
+  "bron": "H9 › Het belang van staging en concordante diagnostiek",
+  "teControleren": false,
+  "extraHoofdstukken": [
+   5
+  ],
+  "sectie": "on9-belang-staging-concordante-diagnostiek"
+ },
+ {
+  "id": "on-kr-005",
+  "hoofdstuk": 9,
+  "kop": "Casus: van diagnose tot nazorg (AJ, 45 jaar)",
+  "type": "mc",
+  "soort": "situatie",
+  "vraag": "AJ ontdekte haar borstkanker na een eerste mammo/echo-screening, zonder klachten. Welk soort preventie is dit?",
+  "opties": [
+   "Primaire preventie, die de oorzaak van de ziekte vermijdt.",
+   "Secundaire preventie: screening vindt de ziekte vroeg.",
+   "Tertiaire preventie, die de gevolgen na de ziekte beperkt.",
+   "Geen preventie, want ze was premenopauzaal.",
+   "Primaire preventie omdat ze klachtenvrij was bij de screening."
+  ],
+  "juist": 1,
+  "waarom": [
+   "die vermijdt de oorzaak (roken, UV, vaccinatie).",
+   "Juist: primaire preventie vermijdt de oorzaak.",
+   "die beperkt gevolgen na de ziekte.",
+   "screening is secundaire preventie.",
+   "klachtenvrij zijn bepaalt het niveau niet."
+  ],
+  "marker": "les",
+  "bron": "H9 › Casus: van diagnose tot nazorg (AJ, 45 jaar)",
+  "teControleren": false,
+  "familie": "preventie",
+  "extraHoofdstukken": [
+   1
+  ],
+  "sectie": "on9-casus-diagnose-tot-nazorg"
+ },
+ {
+  "id": "on-kr-006",
+  "hoofdstuk": 9,
+  "kop": "Casus: van diagnose tot nazorg (AJ, 45 jaar)",
+  "type": "mc",
+  "soort": "casus",
+  "vraag": "Bij AJ wordt de borstkanker eerst medicamenteus behandeld en daarna geopereerd. Welke term hoort bij chemotherapie vóór de ingreep?",
+  "opties": [
+   "Adjuvant.",
+   "Palliatief, omdat het doel enkel de symptoomcontrole is.",
+   "Curatief-adjuvant na de operatie.",
+   "Profylactisch, zoals een preventieve ingreep bij een gezonde patiënte.",
+   "Neoadjuvant."
+  ],
+  "juist": 4,
+  "waarom": [
+   "na de lokale behandeling.",
+   "dat is niet het doel bij M0.",
+   "de chemotherapie gebeurt vóór de operatie.",
+   "geen term voor deze timing.",
+   "Juist: vóór de lokale behandeling."
+  ],
+  "marker": "les",
+  "bron": "H9 › Casus: van diagnose tot nazorg (AJ, 45 jaar)",
+  "teControleren": false,
+  "extraHoofdstukken": [
+   6,
+   8
+  ],
+  "sectie": "on9-casus-diagnose-tot-nazorg"
+ },
+ {
+  "id": "on-kr-007",
+  "hoofdstuk": 9,
+  "kop": "Casus: van diagnose tot nazorg (AJ, 45 jaar)",
+  "type": "mc",
+  "soort": "casus",
+  "vraag": "Bij AJ kan de borstkanker na de neoadjuvante therapie operatief verwijderd worden. Welk doel heeft heelkunde bij vrije snijranden volgens de grote lijn van het vak?",
+  "opties": [
+   "Een R2-resectie is het streefdoel.",
+   "R1 is een voldoende resultaat zonder gevolgen voor de prognose van de patiënte.",
+   "Een R0-resectie is een prognostische factor; heelkunde wordt minder verminkend.",
+   "Heelkunde is steeds verminkender geworden en vervangt de systemische therapie.",
+   "Heelkunde vervangt systemische therapie."
+  ],
+  "juist": 2,
+  "waarom": [
+   "R2 betekent macroscopisch residu.",
+   "R0 is de prognostische factor.",
+   "Juist: dit is het principe van heelkunde (H6).",
+   "het tegenovergestelde.",
+   "lokale en systemische middelen worden gecombineerd."
+  ],
+  "marker": "les",
+  "bron": "H9 › Casus: van diagnose tot nazorg (AJ, 45 jaar)",
+  "teControleren": false,
+  "extraHoofdstukken": [
+   6
+  ],
+  "sectie": "on9-casus-diagnose-tot-nazorg"
+ },
+ {
+  "id": "on-kr-008",
+  "hoofdstuk": 9,
+  "kop": "Casus: van diagnose tot nazorg (AJ, 45 jaar)",
+  "type": "mc",
+  "soort": "zeker-fout",
+  "vraag": "Welke ondersteunende maatregel hoort zeker niet bij de supportieve zorg zoals beschreven in de nabehandeling van AJ en de grote lijn?",
+  "opties": [
+   "Het vermijden van elke vorm van beweging tijdens de behandeling.",
+   "Calcium en vitamine D met botmeting ± bisfosfonaat tijdens de nabehandeling.",
+   "Anti-emetica en corticosteroïden tijdens de chemotherapie.",
+   "Hoofdhuidkoeling.",
+   "G-CSF bij neutropenie."
+  ],
+  "juist": 0,
+  "waarom": [
+   "Juist: beweging is een pijler; supportieve zorg omvat o.a. calcium, vitamine D, botmeting ± bisfosfonaat.",
+   "botversterkers zijn supportieve zorg.",
+   "supportieve zorg.",
+   "supportieve maatregel.",
+   "supportieve zorg uit de grote lijn."
+  ],
+  "marker": "les",
+  "bron": "H9 › Casus: van diagnose tot nazorg (AJ, 45 jaar)",
+  "teControleren": false,
+  "extraHoofdstukken": [
+   8
+  ],
+  "sectie": "on9-casus-diagnose-tot-nazorg"
+ },
+ {
+  "id": "on-kr-009",
+  "hoofdstuk": 9,
+  "kop": "Oudere patiënten (geriatrische oncologie)",
+  "type": "mc",
+  "soort": "situatie",
+  "vraag": "Een oudere patiënt neemt een NSAID bij methotrexaat. Welk principe uit de farmacologie van de chemotherapie illustreert dit?",
+  "opties": [
+   "Een therapeutisch voordeel waardoor de dosis methotrexaat verlaagd kan worden bij ouderen.",
+   "Een synergisme zonder bijwerking.",
+   "Een probleem enkel van immuuntherapie, niet van methotrexaat of andere cytostatica.",
+   "Een interactie die de toxiciteit verhoogt, belangrijk bij polyfarmacie.",
+   "Een reden om de nierfunctie te negeren bij het kiezen van de dosis."
+  ],
+  "juist": 3,
+  "waarom": [
+   "de toxiciteit stijgt.",
+   "de interactie is schadelijk.",
+   "het betreft methotrexaat.",
+   "Juist: dit is een voorbeeld uit H8 in H9.",
+   "nierfunctie en hydratatie zijn aandachtspunten."
+  ],
+  "marker": "les",
+  "bron": "H9 › Oudere patiënten (geriatrische oncologie)",
+  "teControleren": false,
+  "extraHoofdstukken": [
+   8
+  ],
+  "sectie": "on9-oudere-patienten"
+ },
+ {
+  "id": "on-kr-010",
+  "hoofdstuk": 9,
+  "kop": "Symptomen: vermoeidheid, pijn, angst, slapeloosheid",
+  "type": "mc",
+  "soort": "begrip",
+  "vraag": "Welke instrumenten meten respectievelijk toxiciteit van therapie, respons en levenskwaliteit?",
+  "opties": [
+   "Toxiciteit: RECIST; respons: NCI-CTC; levenskwaliteit: G8-screening van ouderen.",
+   "Toxiciteit: NCI-CTC; respons: RECIST; levenskwaliteit: EORTC QLQ-C30.",
+   "Toxiciteit: EORTC QLQ-C30; respons: G8-screening; levenskwaliteit: RECIST.",
+   "Toxiciteit: VAS; respons: GDS-15; levenskwaliteit: MNA-SF.",
+   "Toxiciteit: TNM; respons: graad; levenskwaliteit: stadium."
+  ],
+  "juist": 1,
+  "waarom": [
+   "RECIST meet respons, G8 is een geriatrische screening.",
+   "Juist: dit staat in de grote lijn; supportieve zorg maakt de behandeling mogelijk.",
+   "verwisseld.",
+   "dit zijn geriatrische instrumenten.",
+   "dit zijn pathologiebegrippen."
+  ],
+  "marker": "",
+  "bron": "H9 › Symptomen: vermoeidheid, pijn, angst, slapeloosheid",
+  "teControleren": false,
+  "extraHoofdstukken": [
+   8
+  ],
+  "sectie": "on9-symptomen-vermoeidheid-pijn-angst"
+ },
+ {
+  "id": "on-kr-011",
+  "hoofdstuk": 9,
+  "kop": "Jonge patiënten (AYA: adolescenten en jongvolwassenen)",
+  "type": "mc",
+  "soort": "casus",
+  "vraag": "Een jonge patiënte met een HER2-positieve borstkanker krijgt anti-HER2-therapie. Welk principe van doelgerichte therapie ligt hieraan ten grondslag?",
+  "opties": [
+   "Aspecifieke DNA-schade bij snel delende cellen, zoals bij cytotoxische chemotherapie met een smalle therapeutische index.",
+   "Het wegnemen van een rem op T-cellen zodat het immuunsysteem de tumor aanvalt.",
+   "Herstel van het tumorsuppressorgen TP53 in de tumorcellen.",
+   "Directe ioniserende straling die het DNA van de tumorcellen beschadigt.",
+   "Oncogene addiction: de tumor hangt af van één oncogen, dat men gericht remt."
+  ],
+  "juist": 4,
+  "waarom": [
+   "dat is cytotoxische chemotherapie.",
+   "dat is immuuntherapie.",
+   "geen principe van anti-HER2.",
+   "dat is radiotherapie.",
+   "Juist: dit is de logica van doelgerichte therapie (H4)."
+  ],
+  "marker": "les",
+  "bron": "H9 › Jonge patiënten (AYA: adolescenten en jongvolwassenen)",
+  "teControleren": false,
+  "extraHoofdstukken": [
+   4
+  ],
+  "sectie": "on9-jonge-patienten"
+ },
+ {
+  "id": "on-kr-012",
+  "hoofdstuk": 9,
+  "kop": "Jonge patiënten (AYA: adolescenten en jongvolwassenen)",
+  "type": "mc",
+  "soort": "mechanisme",
+  "vraag": "Waarom is een PARP-remmer een logische keuze bij een BRCA-gemuteerde tumor?",
+  "opties": [
+   "PARP-remmers herstellen de BRCA-functie in de tumorcel en maken de cel zo opnieuw gezond en gevoelig voor groeiremmers.",
+   "PARP-remmers blokkeren de HER2-receptor en stoppen de groeisignalen.",
+   "BRCA-deficiënte cellen herstellen DNA slecht; een tweede herstelweg blokkeren geeft synthetic lethality.",
+   "PARP-remmers stimuleren het immuunsysteem rechtstreeks, zoals checkpointremmers.",
+   "BRCA-tumoren hebben geen DNA-schade en reageren daarom op elke behandeling."
+  ],
+  "juist": 2,
+  "waarom": [
+   "ze vervangen BRCA niet.",
+   "geen werkingsmechanisme.",
+   "Juist: dit is de logica van de hallmarks en doelgerichte therapie.",
+   "dit is immuuntherapie.",
+   "ze hebben juist instabiel DNA."
+  ],
+  "marker": "les",
+  "bron": "H9 › Jonge patiënten (AYA: adolescenten en jongvolwassenen)",
+  "teControleren": true,
+  "extraHoofdstukken": [
+   3,
+   4
+  ],
+  "sectie": "on9-jonge-patienten"
+ },
+ {
+  "id": "on-kr-013",
+  "hoofdstuk": 9,
+  "kop": "Jonge patiënten (AYA: adolescenten en jongvolwassenen)",
+  "type": "mc",
+  "soort": "getal",
+  "vraag": "Welke kansen horen bij BRCA1/2-mutaties volgens de les rond erfelijkheid (H2)?",
+  "opties": [
+   "60–80 % op borstkanker en ± 50 % op een tweede borstkanker.",
+   "5–10 % op borstkanker en 1 % op een tweede borstkanker bij draagsters.",
+   "100 % en 100 %.",
+   "60–80 % op een tweede borstkanker en ± 50 % op een eerste borstkanker bij draagsters.",
+   "20 % en 80 %."
+  ],
+  "juist": 0,
+  "waarom": [
+   "Juist: dit zijn de cijfers uit de les.",
+   "te laag.",
+   "nooit absoluut.",
+   "verwisseld.",
+   "niet de cijfers."
+  ],
+  "marker": "les",
+  "bron": "H9 › Jonge patiënten (AYA: adolescenten en jongvolwassenen)",
+  "teControleren": false,
+  "extraHoofdstukken": [
+   2
+  ],
+  "sectie": "on9-jonge-patienten"
+ },
+ {
+  "id": "on-kr-014",
+  "hoofdstuk": 9,
+  "kop": "Opvolging: denk altijd aan herval",
+  "type": "mc",
+  "soort": "mechanisme",
+  "vraag": "Een tumor groeit lang stil en geeft pas laat klachten. Welke casus uit de les illustreert dit?",
+  "opties": [
+   "Een tumor veroorzaakt altijd vroeg specifieke klachten van het aangetaste orgaan en wordt snel ontdekt.",
+   "Tumoren groeien steeds exponentieel en worden in enkele weken zichtbaar.",
+   "Klachten zijn bij elke kanker specifiek voor het orgaan en komen vroeg.",
+   "Gemiddeld 4–6 jaar van 1 cel tot 0,5 cm; indolente en agressieve vormen.",
+   "Herval komt nooit meer voor na vijf jaar zonder ziekte."
+  ],
+  "juist": 3,
+  "waarom": [
+   "dat is fout.",
+   "dit is niet de gemiddelde evolutie.",
+   "klachten zijn vaak aspecifiek.",
+   "Juist: dit verbindt de natuurlijke evolutie met het klachtenverloop.",
+   "late recidieven bestaan."
+  ],
+  "marker": "",
+  "bron": "H9 › Opvolging: denk altijd aan herval",
+  "teControleren": false,
+  "extraHoofdstukken": [
+   1,
+   2
+  ],
+  "sectie": "on9-opvolging-denk-altijd-aan"
+ },
+ {
+  "id": "on-kr-015",
+  "hoofdstuk": 9,
+  "kop": "Symptomen: vermoeidheid, pijn, angst, slapeloosheid",
+  "type": "mc",
+  "soort": "stelling",
+  "vraag": "Welke stelling over de keten diagnose, behandeling en supportieve zorg klopt?",
+  "opties": [
+   "Supportieve zorg start pas na het einde van de behandeling, wanneer de nevenwerkingen duidelijk zijn geworden.",
+   "Supportieve zorg loopt tijdens én na de therapie; IO vult aan en vervangt nooit de klassieke behandeling.",
+   "Integratieve oncologie vervangt chemotherapie bij een goede prognose van de patiënt.",
+   "Supportieve zorg is enkel palliatief en niet bedoeld voor curatieve patiënten.",
+   "Levenskwaliteit speelt geen rol in de evaluatie van succes, enkel de overleving telt."
+  ],
+  "juist": 1,
+  "waarom": [
+   "ze loopt ook tijdens.",
+   "Juist: samenvatting van H8 en H9.",
+   "nooit in plaats van.",
+   "ze hoort bij de standaardzorg.",
+   "succes meet je met overleving én levenskwaliteit."
+  ],
+  "marker": "",
+  "bron": "H9 › Symptomen: vermoeidheid, pijn, angst, slapeloosheid",
+  "teControleren": false,
+  "extraHoofdstukken": [
+   8
+  ],
+  "sectie": "on9-symptomen-vermoeidheid-pijn-angst"
+ },
+ {
+  "id": "on-kr-016",
+  "hoofdstuk": 9,
+  "kop": "Oudere patiënten (geriatrische oncologie)",
+  "type": "mc",
+  "soort": "stelling",
+  "vraag": "Welke rol speelt de patiënt volgens H9 in de therapeutische ratio van het hele vak (zo groot mogelijk verschil tussen tumorcontrole en schade aan gezond weefsel) bij oudere patiënten?",
+  "opties": [
+   "Leeftijd alleen bepaalt de therapeutische ratio van de behandeling.",
+   "Bij ouderen bestaat geen therapeutische ratio omdat de tumor niet meer groeit en cellen trager delen.",
+   "De ratio is bij ouderen altijd gunstiger omdat hun cellen trager delen.",
+   "De ratio wordt enkel door de tumorgrootte en niet door de patiënt bepaald.",
+   "Het geriatrisch assessment helpt een behandeling te kiezen met kleine schade en haalbare tumorcontrole."
+  ],
+  "juist": 4,
+  "waarom": [
+   "biologische reserve telt.",
+   "ze bestaat bij elke patiënt.",
+   "meer toxiciteit door farmacokinetiek.",
+   "de patiënt speelt mee.",
+   "Juist: dit verbindt de therapeutische ratio met frailty."
+  ],
+  "marker": "les",
+  "bron": "H9 › Oudere patiënten (geriatrische oncologie)",
+  "teControleren": true,
+  "extraHoofdstukken": [
+   7
+  ],
+  "sectie": "on9-oudere-patienten"
+ },
+ {
+  "id": "on-kr-017",
+  "hoofdstuk": 9,
+  "kop": "Jonge patiënten (AYA: adolescenten en jongvolwassenen)",
+  "type": "mc",
+  "soort": "casus",
+  "vraag": "Een 29-jarige zwangere patiënte heeft borstkanker. Welke combinatie van behandelmodaliteiten past?",
+  "opties": [
+   "Bestraling als eerste keuze omdat het lokaal werkt en de foetus kan afgeschermd worden door een loden schort.",
+   "Chemotherapie vanaf de eerste weken voor snelle controle van de tumor.",
+   "Chirurgie met foetale monitoring kan; geen chemotherapie in het eerste trimester; geen bestraling.",
+   "Geen behandeling tot na de bevalling in alle gevallen, omdat elke ingreep gevaarlijk is.",
+   "Enkel hormonale therapie met tamoxifen, omdat dat de foetus spaart."
+  ],
+  "juist": 2,
+  "waarom": [
+   "niet tijdens de zwangerschap.",
+   "niet in het eerste trimester.",
+   "Juist: lokale en systemische middelen worden afgewogen tegen de veiligheid van de foetus.",
+   "chirurgie kan.",
+   "tamoxifen is mogelijk teratogeen."
+  ],
+  "marker": "les",
+  "bron": "H9 › Jonge patiënten (AYA: adolescenten en jongvolwassenen)",
+  "teControleren": false,
+  "extraHoofdstukken": [
+   6,
+   7,
+   8
+  ],
+  "sectie": "on9-jonge-patienten"
+ },
+ {
+  "id": "on-kr-018",
+  "hoofdstuk": 9,
+  "kop": "Casus: van diagnose tot nazorg (AJ, 45 jaar)",
+  "type": "mc",
+  "soort": "casus",
+  "vraag": "Een 45-jarige moeder van twee kinderen krijgt de diagnose HER2-positieve borstkanker met een tumor van 10 cm zonder metastasen; een CT toont ook een onzekere longverdichting. Welk plan combineert de principes van heel het vak?",
+  "opties": [
+   "MOC-bespreking, staging en controle van het longletsel, neoadjuvante chemotherapie met anti-HER2, mastectomie, supportieve zorg en open communicatie.",
+   "Onmiddellijk palliatieve zorg omdat de tumor groot is en er een verdacht letsel in de long zit dat nog niet is onderzocht.",
+   "Operatie eerst, daarna nadenken over de longverdichting tijdens de nabehandeling.",
+   "Enkel alternatieve therapie op vraag van de patiënte, zonder klassieke behandeling.",
+   "Behandelen zonder het team, om snel te starten en vertraging te vermijden."
+  ],
+  "juist": 0,
+  "waarom": [
+   "Juist: geïntegreerd beleid in het team.",
+   "M0, dus curatief doel.",
+   "de aard van het letsel beïnvloedt het beleid; het MOC bespreekt het.",
+   "alternatief ≠ integratief.",
+   "multidisciplinair overleg is een pijler."
+  ],
+  "marker": "les",
+  "bron": "H9 › Casus: van diagnose tot nazorg (AJ, 45 jaar)",
+  "teControleren": false,
+  "extraHoofdstukken": [
+   6,
+   8
+  ],
+  "sectie": "on9-casus-diagnose-tot-nazorg"
+ },
+ {
+  "id": "on-kr-019",
+  "hoofdstuk": 9,
+  "kop": "Integratieve oncologie (IO)",
+  "type": "mc",
+  "soort": "zeker-fout",
+  "vraag": "Wat is zeker fout over de plaats van integratieve oncologie in de totale zorg?",
+  "opties": [
+   "Een leefstijlplan hoort bij de standaardzorg.",
+   "Kruiden worden besproken wegens CYP3A4-interacties.",
+   "IO is wetenschappelijk onderbouwd, op de patiënt gericht en persoonlijk afgestemd op zijn waarden.",
+   "IO vervangt de klassieke therapie zodra de patiënt zich beter voelt.",
+   "Complementaire therapie gebeurt samen met de klassieke behandeling, niet erdoor vervangen en met overleg."
+  ],
+  "juist": 3,
+  "waarom": [
+   "dit klopt.",
+   "dit klopt (H8).",
+   "dit klopt.",
+   "Juist: IO is nooit in plaats van de klassieke behandeling.",
+   "dit klopt."
+  ],
+  "marker": "les",
+  "bron": "H9 › Integratieve oncologie (IO)",
+  "teControleren": false,
+  "letop": "ON9-LO1",
+  "extraHoofdstukken": [
+   8
+  ],
+  "sectie": "on9-integratieve-oncologie"
+ }
+]

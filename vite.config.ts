@@ -15,7 +15,7 @@ export default defineConfig({
       includeAssets: ["icon.svg", "figs/*", "figs-bio/*", "figs-cel/*"],
       workbox: {
         globPatterns: ["**/*.{js,css,html,svg,png,jpg,jpeg,json}"],
-        maximumFileSizeToCacheInBytes: 8 * 1024 * 1024,
+        maximumFileSizeToCacheInBytes: 16 * 1024 * 1024,
         // de histologiefoto's zijn groot: niet vooraf downloaden, wel bewaren zodra je ze gezien hebt
         globIgnores: ["figs-oud-examen/**", "figs-histo/**", "figs-anatomie/**", "figs-anki/**", "figs-nefro/**", "figs-adem/**"],
         runtimeCaching: [{ urlPattern: /\/figs-adem\//, handler: "CacheFirst", options: { cacheName: "figs-adem", expiration: { maxEntries: 200 } } }, { urlPattern: /\/figs-nefro\//, handler: "CacheFirst", options: { cacheName: "figs-nefro", expiration: { maxEntries: 200 } } }, { urlPattern: /\/figs-oud-examen\//, handler: "CacheFirst", options: { cacheName: "figs-oud-examen", expiration: { maxEntries: 200 } } }, { urlPattern: /\/figs-histo\//, handler: "CacheFirst", options: { cacheName: "figs-histo", expiration: { maxEntries: 600 } } }, { urlPattern: /\/figs-anki\//, handler: "CacheFirst", options: { cacheName: "figs-anki", expiration: { maxEntries: 500 } } }, { urlPattern: /\/figs-anatomie\//, handler: "CacheFirst", options: { cacheName: "figs-anatomie", expiration: { maxEntries: 300 } } }],

@@ -21,6 +21,8 @@ import { CONCEPT_SPECS as BIOSTAT_CONCEPTEN } from "../vakken/biostatistiek/kaar
 import { laadPlan as laadBiostatPlan } from "../vakken/biostatistiek/laad";
 import { useBiostatInstellingen } from "../vakken/biostatistiek/opslag";
 import { binnenSelectie as ademSelectie, planAdem, useAdemInstellingen } from "../vakken/adem/opslag";
+import { ONCO_SPECS } from "../vakken/oncologie/kaarten";
+import { binnenSelectie as oncoSelectie, planOnco, useOncoInstellingen, leesOudVak } from "../vakken/oncologie/opslag";
 import { HISTO_SPECS } from "../vakken/histologie/kaarten";
 import { planHisto, useHistoInstellingen } from "../vakken/histologie/opslag";
 
@@ -97,6 +99,19 @@ function useAdem(): Stand {
   }, [klaar, instKlaar, kaarten, inst]);
 }
 
+function useOnco(): Stand {
+  const { kaarten, map, klaar } = useKaarten(0, "oncologie");
+  const [inst, , instKlaar] = useOncoInstellingen();
+  const [oud, setOud] = useState<boolean | null>(null);
+  useEffect(() => { void leesOudVak().then(setOud); }, []);
+  return useMemo(() => {
+    if (!klaar || !instKlaar || oud === null) return null;
+    const ids = ONCO_SPECS.filter((s) => oncoSelectie(s, inst, oud)).map((s) => s.id);
+    const uit = stand(planOnco(inst, map, oud).volgorde.length, ids, kaarten.map((k) => k.id), inst.examendatum, inst.startdatum)!;
+    return inst.examendatum ? uit : { ...uit, dagen: null };
+  }, [klaar, instKlaar, kaarten, inst, oud]);
+}
+
 /** Biostatistiek plant per concept: gestart en totaal tellen concepten. */
 function useBiostat(): Stand {
   const { kaarten, klaar } = useKaarten(0, "biostatistiek");
@@ -132,7 +147,7 @@ function useAnatomie2(): Stand {
 }
 
 /** Een nieuw vak moet hier zijn stand aanleveren; TypeScript dwingt dat af. */
-const STAND: Record<Vak, () => Stand> = { anatomie: useAnatomie, anatomie2: useAnatomie2, biochemie: useBio, celbiologie: useCel, histologie: useHisto, psychologie: usePsy, nefro: useNefro, adem: useAdem, biostatistiek: useBiostat };
+const STAND: Record<Vak, () => Stand> = { anatomie: useAnatomie, anatomie2: useAnatomie2, biochemie: useBio, celbiologie: useCel, histologie: useHisto, psychologie: usePsy, nefro: useNefro, adem: useAdem, biostatistiek: useBiostat, oncologie: useOnco };
 
 function VakKaart({ vak }: { vak: VakInfo }) {
   const useStand = STAND[vak.id];

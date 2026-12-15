@@ -1,0 +1,5854 @@
+[
+ {
+  "id": "on-ex-z2-001",
+  "set": "huidig",
+  "herkomst": "Z2 nr. 1",
+  "jaar": 2026,
+  "hoofdstuk": 5,
+  "kop": "Cytopathologie *(studietip)*",
+  "soort": "open",
+  "type": "open",
+  "vraag": "Wat is een cytologisch staal? Geef de voor- en nadelen.",
+  "opties": [],
+  "juist": null,
+  "waarom": [],
+  "punten": 8,
+  "puntenlijst": [
+   {
+    "punt": "Definitie: een cytologisch staal bevat losse cellen of kleine celgroepjes, zonder weefselarchitectuur",
+    "gewicht": 1
+   },
+   {
+    "punt": "Verkrijgen: afschrapen (baarmoederhalsuitstrijkje), fijne-naaldaspiratie (FNAC) of vochtcytologie",
+    "gewicht": 1
+   },
+   {
+    "punt": "Voordeel: weinig ingrijpend en veilig, weinig complicaties",
+    "gewicht": 1
+   },
+   {
+    "punt": "Voordeel: snel en relatief goedkoop",
+    "gewicht": 1
+   },
+   {
+    "punt": "Nadeel: geen architectuur, dus nooit een uitspraak over invasie (in situ versus invasief)",
+    "gewicht": 1.5
+   },
+   {
+    "punt": "Nadeel: weinig materiaal, dus beperkt voor extra testen (IHC, moleculair)",
+    "gewicht": 1
+   },
+   {
+    "punt": "Nadeel: hoger risico op fout-negatieve uitslag door een niet-representatief staal ('tissue is the issue')",
+    "gewicht": 1
+   },
+   {
+    "punt": "Nadeel: afhankelijk van expertise; niet geschikt voor lymfoom- of sarcoomdiagnostiek; bij twijfel volgt een histologische biopsie",
+    "gewicht": 0.5
+   }
+  ],
+  "modelantwoord": "Een cytologisch staal bevat losse cellen of kleine celgroepjes zonder de weefselarchitectuur. Je bekomt ze door afschrapen (cervixuitstrijkje), aspiratie met een fijne naald (FNAC) of door vocht te verzamelen. Voordelen: weinig ingrijpend, veilig met weinig complicaties, snel en relatief goedkoop. Nadelen: er is geen architectuur en dus geen beoordeling van invasie (nooit onderscheid in situ versus invasief); er is weinig materiaal voor immunohistochemie of moleculaire testen; het risico op een fout-negatieve uitslag is groter omdat het staal niet representatief kan zijn; het vraagt expertise en is niet geschikt voor lymfoom of sarcoom. Bij twijfel volgt een histologische biopsie.",
+  "onzeker": false,
+  "klassieker": 1,
+  "bron": "H5 › Cytopathologie",
+  "teControleren": false,
+  "sectie": "on5-cytopathologie"
+ },
+ {
+  "id": "on-ex-z2-002",
+  "set": "huidig",
+  "herkomst": "Z2 nr. 2",
+  "jaar": 2026,
+  "hoofdstuk": 5,
+  "kop": "Het pathologieverslag deel 3: gradering *(studietip)*",
+  "soort": "open",
+  "type": "open",
+  "vraag": "Wat is gradering en stadiëring van tumoren? Leg uit (schematisch).",
+  "opties": [],
+  "juist": null,
+  "waarom": [],
+  "punten": 9,
+  "puntenlijst": [
+   {
+    "punt": "Gradering = graad van kwaadaardigheid van de tumorcellen op histologie (enkel voor kwaadaardige tumoren)",
+    "gewicht": 1.5
+   },
+   {
+    "punt": "Criteria gradering: differentiatiegraad, anaplasie (pleomorfie), proliferatie/mitosen, necrose",
+    "gewicht": 1
+   },
+   {
+    "punt": "Hogere graad (G1 tot G3) = agressiever gedrag en slechtere prognose",
+    "gewicht": 1
+   },
+   {
+    "punt": "Stadiëring = uitgebreidheid van de ziekte, niet de agressiviteit",
+    "gewicht": 1.5
+   },
+   {
+    "punt": "TNM: T = primaire tumor (grootte of invasiediepte), N = regionale lymfeklieren, M = metastasen op afstand",
+    "gewicht": 1.5
+   },
+   {
+    "punt": "Samengevat in stadium 0 tot IV; elke metastase op afstand (M1) is stadium IV; Tis = in situ",
+    "gewicht": 1
+   },
+   {
+    "punt": "cTNM (klinisch) versus pTNM (pathologisch, na resectie)",
+    "gewicht": 0.5
+   },
+   {
+    "punt": "Graad zegt iets over de tumorcel, stadium over de uitbreiding bij de patiënt; beide bepalen prognose en therapie",
+    "gewicht": 1
+   }
+  ],
+  "modelantwoord": "Gradering is de graad van kwaadaardigheid van de tumorcellen op histologie, op basis van differentiatiegraad, anaplasie, proliferatie en necrose (graad 1 tot 3). Hoe hoger de graad, hoe agressiever de tumor en hoe slechter de prognose. Stadiëring is de uitgebreidheid van de ziekte volgens het TNM-systeem: T de primaire tumor (grootte of invasiediepte), N de aangetaste regionale lymfeklieren, M de metastasen op afstand, samengevat in stadium 0 tot IV (Tis = carcinoma in situ, elke M1 = stadium IV). Er bestaan een klinisch (c) en een pathologisch (p) stadium. Gradering gaat over de tumorcel, stadiëring over de uitbreiding bij de patiënt; samen sturen ze prognose en behandeling.",
+  "onzeker": false,
+  "klassieker": 1,
+  "bron": "H5 › Het pathologieverslag deel 3: gradering",
+  "teControleren": false,
+  "sectie": "on5-pathologieverslag-deel-3-gradering"
+ },
+ {
+  "id": "on-ex-z2-003",
+  "set": "huidig",
+  "herkomst": "Z2 nr. 3",
+  "jaar": 2026,
+  "hoofdstuk": 3,
+  "kop": "Waarom hallmarks?",
+  "soort": "open",
+  "type": "open",
+  "vraag": "Wat zijn de hallmarks van kanker? Verklaar twee ervan en geef bij elk een geneesmiddel dat de hallmark aanvalt.",
+  "opties": [],
+  "juist": null,
+  "waarom": [],
+  "punten": 9,
+  "puntenlijst": [
+   {
+    "punt": "Definitie: fundamentele eigenschappen die kankercellen tijdens tumorigenese verwerven",
+    "gewicht": 2
+   },
+   {
+    "punt": "Hallmark 1 correct benoemd (bv. aanhoudende proliferatiesignalering) met uitleg (oncogene receptor of pathway altijd aan)",
+    "gewicht": 2
+   },
+   {
+    "punt": "Geneesmiddel bij hallmark 1 (bv. trastuzumab anti-HER2, osimertinib EGFR-TKI)",
+    "gewicht": 1
+   },
+   {
+    "punt": "Hallmark 2 correct benoemd (bv. ontwijken van immuundestructie) met uitleg (PD-L1 op de tumor activeert PD-1 op de T-cel)",
+    "gewicht": 2
+   },
+   {
+    "punt": "Geneesmiddel bij hallmark 2 (pembrolizumab of nivolumab, PD-1-remmer)",
+    "gewicht": 1
+   },
+   {
+    "punt": "Verwijzing naar andere hallmarks (telomerase, BCL2 en venetoclax, angiogenese en bevacizumab) of naar genomische instabiliteit als faciliterend kenmerk",
+    "gewicht": 1
+   }
+  ],
+  "modelantwoord": "De hallmarks zijn de fundamentele eigenschappen die kankercellen tijdens de tumorigenese verwerven om te groeien, te overleven en zich te verspreiden. Voorbeeld 1, aanhoudende proliferatiesignalering: een oncogene receptor (EGFR, HER2) of zijn pathway (RAS-RAF-MEK, PI3K-AKT-mTOR) staat voortdurend aan; trastuzumab blokkeert HER2, osimertinib remt EGFR. Voorbeeld 2, ontwijken van immuundestructie: de tumor gebruikt PD-L1 om PD-1 op de T-cel te activeren en zo de T-cel stil te leggen; pembrolizumab of nivolumab blokkeert PD-1, waardoor de T-cel de tumor opnieuw aanvalt. Andere voorbeelden: telomerase, BCL2 (venetoclax), angiogenese (bevacizumab). Genomische instabiliteit is geen hallmark meer maar een faciliterend kenmerk.",
+  "onzeker": false,
+  "klassieker": 2,
+  "bron": "H3 › Waarom hallmarks?",
+  "teControleren": true,
+  "sectie": "on3-waarom-hallmarks"
+ },
+ {
+  "id": "on-ex-z2-004",
+  "set": "huidig",
+  "herkomst": "Z2 nr. 4",
+  "jaar": 2026,
+  "hoofdstuk": 7,
+  "kop": "De 6 R's van de radiobiologie *(studietip)*",
+  "soort": "open",
+  "type": "open",
+  "vraag": "Leg uit waarom we radiotherapie fractioneren (de 6 R's van de radiobiologie).",
+  "opties": [],
+  "juist": null,
+  "waarom": [],
+  "punten": 9,
+  "puntenlijst": [
+   {
+    "punt": "Principe: straling beschadigt tumor én gezond weefsel; fractioneren benut het verschil in herstel en vergroot het therapeutisch venster",
+    "gewicht": 1.5
+   },
+   {
+    "punt": "Repair: gezond weefsel herstelt subletale schade tussen de fracties beter dan de tumor",
+    "gewicht": 1.5
+   },
+   {
+    "punt": "Repopulatie: na ± 3-4 weken delen overlevende tumorcellen sneller, dus korte totale behandelduur en geen onderbrekingen",
+    "gewicht": 1.5
+   },
+   {
+    "punt": "Reoxygenatie: hypoxische tumorcellen krijgen tussen de fracties opnieuw zuurstof en worden gevoeliger (zuurstof fixeert de schade)",
+    "gewicht": 1.5
+   },
+   {
+    "punt": "Redistributie: overlevende cellen schuiven naar gevoeligere celcyclusfasen (G2/M gevoelig, late S resistent)",
+    "gewicht": 1
+   },
+   {
+    "punt": "Radiosensitiviteit: intrinsiek verschil tussen tumoren en weefsels",
+    "gewicht": 1
+   },
+   {
+    "punt": "Reactivatie van het immuunsysteem (immunomodulerend effect, combinatie met immuuntherapie)",
+    "gewicht": 1
+   }
+  ],
+  "modelantwoord": "Straling beschadigt tumor en gezond weefsel. Door de dosis over veel kleine fracties te spreiden benutten we de verschillen tussen beide. Repair: gezond weefsel herstelt subletale schade tussen de fracties beter dan tumorweefsel. Repopulatie: na ongeveer drie tot vier weken gaan overlevende tumorcellen sneller delen, dus de totale behandelduur moet kort blijven. Reoxygenatie: hypoxische tumorcellen krijgen tussen de fracties opnieuw zuurstof en worden gevoeliger, omdat zuurstof de schade fixeert. Redistributie: cellen schuiven naar gevoeligere celcyclusfasen (G2 en M gevoelig, late S resistent). Radiosensitiviteit: elke tumor en elk weefsel heeft een eigen gevoeligheid. Reactivatie van het immuunsysteem: straling werkt immunomodulerend. Het resultaat is een groter therapeutisch venster.",
+  "onzeker": false,
+  "klassieker": 2,
+  "bron": "H7 › De 6 R's van de radiobiologie",
+  "teControleren": false,
+  "sectie": "on7-6-r-s-radiobiologie"
+ },
+ {
+  "id": "on-ex-z2-005",
+  "set": "huidig",
+  "herkomst": "Z2 nr. 5",
+  "jaar": 2026,
+  "hoofdstuk": 8,
+  "kop": "Principes van geneesmiddelen in de oncologie",
+  "soort": "open",
+  "type": "open",
+  "vraag": "Leg het verschil uit tussen chemotherapie, doelgerichte therapie en immuuntherapie. Geef telkens één klasse en één voorbeeld.",
+  "opties": [],
+  "juist": null,
+  "waarom": [],
+  "punten": 9,
+  "puntenlijst": [
+   {
+    "punt": "Chemotherapie: tast snel delende cellen aan, niet selectief voor kankercellen, vooral via DNA-schade en apoptose",
+    "gewicht": 1.5
+   },
+   {
+    "punt": "Chemotherapie: klasse en voorbeeld (bv. alkylerende middelen: cisplatine)",
+    "gewicht": 1
+   },
+   {
+    "punt": "Chemotherapie werkt omdat gezonde prolifererende cellen beter herstellen; smalle therapeutische index; nevenwerkingen: myelosuppressie, mucositis, alopecia",
+    "gewicht": 1
+   },
+   {
+    "punt": "Doelgerichte therapie: viseert een afhankelijkheid van de tumor (oncogene addiction of synthetic lethality)",
+    "gewicht": 1.5
+   },
+   {
+    "punt": "Doelgerichte therapie: klasse en voorbeeld (bv. TKI imatinib bij BCR-ABL; PARP-remmer bij BRCA-deficiëntie)",
+    "gewicht": 1
+   },
+   {
+    "punt": "Doelgerichte therapie vraagt moleculaire diagnostiek; nevenwerkingen: rash, hypertensie",
+    "gewicht": 0.5
+   },
+   {
+    "punt": "Immuuntherapie: activeert het immuunsysteem tegen de tumor (rem wegnemen of T-cellen naar de tumor brengen)",
+    "gewicht": 1.5
+   },
+   {
+    "punt": "Immuuntherapie: klasse en voorbeeld (bv. checkpointremmer pembrolizumab; CAR-T; BiTE) en auto-immune nevenwerkingen",
+    "gewicht": 1
+   }
+  ],
+  "modelantwoord": "Chemotherapie werkt op snel delende cellen en is niet selectief voor kankercellen: ze veroorzaakt vooral DNA-schade en apoptose. Ze is bruikbaar omdat gezonde prolifererende cellen beter herstellen; de therapeutische index is smal. Klasse en voorbeeld: alkylerende middelen zoals cisplatine. Typische nevenwerkingen: myelosuppressie, mucositis, alopecia. Doelgerichte therapie viseert een afhankelijkheid van de tumor (oncogene addiction of synthetic lethality), bv. een TKI zoals imatinib bij BCR-ABL of een PARP-remmer bij BRCA-deficiëntie; ze vraagt moleculaire diagnostiek en geeft onder meer rash en hypertensie. Immuuntherapie activeert het immuunsysteem: checkpointremmers (pembrolizumab) halen de rem weg, CAR-T en BiTE brengen T-cellen naar de tumor; nevenwerkingen zijn auto-immuun van aard.",
+  "onzeker": false,
+  "klassieker": 1,
+  "bron": "H8 › Principes van geneesmiddelen in de oncologie",
+  "teControleren": false,
+  "sectie": "on8-principes-geneesmiddelen-oncologie"
+ },
+ {
+  "id": "on-ex-z2-006",
+  "set": "huidig",
+  "herkomst": "Z2 nr. 6",
+  "jaar": 2026,
+  "hoofdstuk": 5,
+  "kop": "Het pathologieverslag deel 4: stadiëring (TNM) *(studietip)*",
+  "soort": "zeker-fout",
+  "type": "mc",
+  "vraag": "Een patiënte heeft een kanker in stadium III. Welke van de volgende beweringen is zeker fout?",
+  "opties": [
+   "Er zijn metastasen op afstand aanwezig (TxNxM1).",
+   "Meer dan vier lokale lymfeklieren zijn aangetast.",
+   "Minder dan drie lokale lymfeklieren zijn aangetast.",
+   "Er is geen invasie en geen metastase (TxNxM0), met positieve lokale klieren."
+  ],
+  "juist": 0,
+  "waarom": [
+   "Juist: M1 betekent altijd stadium IV; stadium III is N ≥ 1 zonder metastasen op afstand.",
+   "Fout: Aantasting van lokale klieren zonder metastasen op afstand past bij stadium III.",
+   "Fout: Ook een beperkt aantal positieve lokale klieren (N ≥ 1, M0) kan stadium III zijn.",
+   "Fout: Zonder metastasen op afstand blijft stadium III mogelijk als klieren aangetast zijn; dit is dus niet zeker fout."
+  ],
+  "onzeker": false,
+  "klassieker": 3,
+  "bron": "H5 › Het pathologieverslag deel 4: stadiëring (TNM)",
+  "teControleren": false,
+  "sectie": "on5-pathologieverslag-deel-4-stadiering"
+ },
+ {
+  "id": "on-ex-z2-007",
+  "set": "huidig",
+  "herkomst": "Z2 nr. 7",
+  "jaar": 2026,
+  "hoofdstuk": 5,
+  "kop": "Dysplasie en carcinoma in situ",
+  "soort": "casus",
+  "type": "mc",
+  "vraag": "Bij een letsel van 1,5 cm wordt een biopsie van 4 mm genomen: hooggradige dysplasie, spinocellulair carcinoma in situ. Welke uitspraak is het best verdedigbaar?",
+  "opties": [
+   "Er is zeker geen lymfekliermetastase.",
+   "Bij de volledige excisie kan alsnog doorbraak van het basaalmembraan gevonden worden.",
+   "Er is minstens matige atypie aanwezig.",
+   "De tumor is beperkt tot de basale laag van de mucosa.",
+   "Alle voorgaande uitspraken zijn fout."
+  ],
+  "juist": 1,
+  "waarom": [
+   "Fout: Een biopsie is een steekproef: met 4 mm van 15 mm kan je invasie of een kliermetastase elders in het letsel niet uitsluiten; 'zeker' is zelden verdedigbaar.",
+   "Juist: Sampling bias: de biopsie toont maar een klein deel van het letsel, dus de resectie kan invasie tonen. Dit is de veiligste uitspraak.",
+   "Fout: Dit is een uitspraak op celniveau terwijl de casus dysplasie (weefselniveau) beschrijft; studenten vonden dit onduidelijk, en het is niet het gevraagde punt (sampling bias).",
+   "Fout: Bij carcinoma in situ is de volledige dikte van het epitheel aangetast (vgl. CIN 3), niet enkel de basale laag; wat beperkt blijft is de ligging boven het basaalmembraan.",
+   "Fout: Uitspraak B is verdedigbaar, dus 'allemaal fout' klopt niet."
+  ],
+  "onzeker": true,
+  "klassieker": 1,
+  "bron": "H5 › Dysplasie en carcinoma in situ",
+  "teControleren": true,
+  "sectie": "on5-dysplasie-carcinoma-situ"
+ },
+ {
+  "id": "on-ex-z2-008",
+  "set": "huidig",
+  "herkomst": "Z2 nr. 8",
+  "jaar": 2026,
+  "hoofdstuk": 5,
+  "kop": "Het pathologieverslag deel 1: wat is een tumor? (tumortype) *(studietip)*",
+  "soort": "begrip",
+  "type": "mc",
+  "vraag": "Wat is het verschil tussen hypertrofie en hyperplasie?",
+  "opties": [
+   "Hypertrofie is een toename van het celvolume; hyperplasie is een toename van het aantal cellen.",
+   "Hypertrofie is een toename van het aantal cellen; hyperplasie is een toename van het celvolume.",
+   "Hypertrofie is een toename van het celvolume; hyperplasie is het ontstaan van meer abnormale cellen.",
+   "Hypertrofie is een afname van het celvolume; hyperplasie is een toename van het aantal cellen."
+  ],
+  "juist": 0,
+  "waarom": [
+   "Juist: Beide zijn gecontroleerde, reactieve vergrotingen van een weefsel, geen neoplasie.",
+   "Fout: Dit zijn de twee begrippen omgewisseld.",
+   "Fout: Meer abnormale cellen heeft met dysplasie of neoplasie te maken; hyperplasie is gecontroleerd en reactief.",
+   "Fout: Een afname van het celvolume heet atrofie, niet hypertrofie."
+  ],
+  "onzeker": false,
+  "klassieker": 2,
+  "bron": "H5 › Het pathologieverslag deel 1: wat is een tumor? (tumortype)",
+  "teControleren": false,
+  "sectie": "on5-pathologieverslag-deel-1-wat"
+ },
+ {
+  "id": "on-ex-z2-009",
+  "set": "huidig",
+  "herkomst": "Z2 nr. 9",
+  "jaar": 2026,
+  "hoofdstuk": 5,
+  "kop": "Het pathologieverslag deel 1: wat is een tumor? (tumortype) *(studietip)*",
+  "soort": "begrip",
+  "type": "mc",
+  "vraag": "Wat is de definitie van een hamartoom?",
+  "opties": [
+   "Een karikaturale verhouding van normaal aanwezige weefselcomponenten.",
+   "Een karikaturale verhouding van componenten uit verschillende kiembladen.",
+   "Een karikaturale verhouding van abnormaal aanwezige weefselcomponenten.",
+   "Een kwaadaardige tumor uit één kiemblad."
+  ],
+  "juist": 0,
+  "waarom": [
+   "Juist: Een goedaardige verkeerde mengverhouding (te veel, op de verkeerde plaats) van weefsels die er thuishoren.",
+   "Fout: Een tumor uit verschillende kiembladen is een teratoom.",
+   "Fout: Matuur weefsel op een plaats waar het normaal niet voorkomt is een choristoom (ectopie); bij hamartoom zijn de componenten normaal aanwezig.",
+   "Fout: Een hamartoom is goedaardig en geen echte tumor."
+  ],
+  "onzeker": false,
+  "klassieker": 3,
+  "bron": "H5 › Het pathologieverslag deel 1: wat is een tumor? (tumortype)",
+  "teControleren": false,
+  "sectie": "on5-pathologieverslag-deel-1-wat"
+ },
+ {
+  "id": "on-ex-z2-010",
+  "set": "huidig",
+  "herkomst": "Z2 nr. 10",
+  "jaar": 2026,
+  "hoofdstuk": 5,
+  "kop": "Het fenotype, op weefsel- en celniveau",
+  "soort": "stelling",
+  "type": "mc",
+  "vraag": "Welke combinatie van kenmerken past bij een kwaadaardige tumor?",
+  "opties": [
+   "Slecht begrensd, niet omkapseld, necrose, pleomorfie, anisokaryose en perineurale of lymfovasculaire invasie.",
+   "Slecht begrensd, niet omkapseld, necrose, maar zonder pleomorfie of anisokaryose.",
+   "Scherp begrensd, niet omkapseld, necrose, pleomorfie en anisokaryose.",
+   "Scherp begrensd en omkapseld, met uniforme kernen en weinig mitosen."
+  ],
+  "juist": 0,
+  "waarom": [
+   "Juist: Dit is het volledige beeld van invasieve, anaplastische groei; 'kies het ergste'.",
+   "Fout: Anaplasie met pleomorfie en anisokaryose hoort bij kwaadaardigheid.",
+   "Fout: Een kwaadaardige tumor is net slecht begrensd met uitlopers.",
+   "Fout: Dit is het beeld van een goedaardige tumor."
+  ],
+  "onzeker": false,
+  "klassieker": 1,
+  "bron": "H5 › Het fenotype, op weefsel- en celniveau",
+  "teControleren": false,
+  "sectie": "on5-fenotype-weefsel-celniveau"
+ },
+ {
+  "id": "on-ex-z2-011",
+  "set": "huidig",
+  "herkomst": "Z2 nr. 11",
+  "jaar": 2026,
+  "hoofdstuk": 5,
+  "kop": "Het pathologieverslag deel 3: gradering *(studietip)*",
+  "soort": "begrip",
+  "type": "mc",
+  "vraag": "Wat is tumorgradering?",
+  "opties": [
+   "Een graad voor de kwaadaardigheid van de tumor: hoe hoger de graad, hoe slechter de prognose.",
+   "Een graad voor de differentiatie waarbij een hogere graad een betere prognose geeft.",
+   "Een graad voor de kwaadaardigheid waarbij een lagere graad een slechtere prognose geeft.",
+   "Een graad voor de uitgebreidheid van de tumor.",
+   "Een indeling op basis van tumorgrootte, aantal aangetaste klieren en metastasen."
+  ],
+  "juist": 0,
+  "waarom": [
+   "Juist: Gradering beschrijft hoe kwaadaardig de cellen er uitzien (differentiatie, anaplasie, mitosen, necrose).",
+   "Fout: Hoe minder gedifferentieerd (hogere graad), hoe slechter de prognose.",
+   "Fout: Het verband is omgekeerd: een lage graad is gunstig.",
+   "Fout: Uitgebreidheid is stadiëring.",
+   "Fout: Dat is het TNM-systeem, dus stadiëring."
+  ],
+  "onzeker": false,
+  "klassieker": 2,
+  "bron": "H5 › Het pathologieverslag deel 3: gradering",
+  "teControleren": false,
+  "sectie": "on5-pathologieverslag-deel-3-gradering"
+ },
+ {
+  "id": "on-ex-z2-012",
+  "set": "huidig",
+  "herkomst": "Z2 nr. 12",
+  "jaar": 2025,
+  "hoofdstuk": 5,
+  "kop": "Histopathologie *(studietip)*",
+  "soort": "getal",
+  "type": "mc",
+  "vraag": "Een chirurg stuurt tijdens een operatie een vriescoupe op om na te gaan of het verwijderde stuk representatief weefsel bevat. Binnen welke tijd mag hij het antwoord verwachten?",
+  "opties": [
+   "Ongeveer 15 minuten (minder dan één uur).",
+   "Ongeveer 2 dagen.",
+   "Ongeveer 5 dagen.",
+   "Ongeveer 10 dagen."
+  ],
+  "juist": 0,
+  "waarom": [
+   "Juist: Een vriescoupe (vers weefsel) duurt minder dan 1 uur.",
+   "Fout: Dat is de duur van de FFPE-verwerking (24-48 uur), niet van een vriescoupe.",
+   "Fout: Te lang voor een peroperatieve vraag; zelfs de standaard FFPE-verwerking duurt 24-48 uur.",
+   "Fout: Dit is veel langer dan eender welke routinehistologie."
+  ],
+  "onzeker": false,
+  "klassieker": 3,
+  "bron": "H5 › Histopathologie",
+  "teControleren": false,
+  "sectie": "on5-histopathologie"
+ },
+ {
+  "id": "on-ex-z2-013",
+  "set": "huidig",
+  "herkomst": "Z2 nr. 13",
+  "jaar": 2026,
+  "hoofdstuk": 5,
+  "kop": "Het pathologieverslag deel 2: biologisch gedrag (goed- of kwaadaardig) *(studietip)*",
+  "soort": "zeker-fout",
+  "type": "mc",
+  "vraag": "Welke van deze uitspraken is fout?",
+  "opties": [
+   "Goedaardige tumoren kunnen zelden metastaseren.",
+   "Differentiatie bestuderen we goed met radiologische technieken.",
+   "Differentiatie kan verschillen van histogenese.",
+   "Tumoren kunnen slecht gedifferentieerd zijn."
+  ],
+  "juist": null,
+  "waarom": [
+   "Volgens de samenvatting metastaseren goedaardige tumoren 'nooit tot zeer zeldzaam', dus deze uitspraak is verdedigbaar juist; de reconstructie gaf dit toch als antwoord (betwist).",
+   "Fout volgens de samenvatting: differentiatie beoordeel je op histologie (en aanvullend IHC), niet met radiologie.",
+   "Juist: een tumor kan op een bepaald weefsel lijken zonder daaruit te ontstaan (PDAC komt uit acinaire cellen).",
+   "Juist: dat is de graad van differentiatie, gekoppeld aan agressiviteit."
+  ],
+  "onzeker": true,
+  "klassieker": 2,
+  "bron": "H5 › Het pathologieverslag deel 2: biologisch gedrag (goed- of kwaadaardig)",
+  "teControleren": true,
+  "sectie": "on5-pathologieverslag-deel-2-biologisch"
+ },
+ {
+  "id": "on-ex-z2-014",
+  "set": "huidig",
+  "herkomst": "Z2 nr. 14",
+  "jaar": 2026,
+  "hoofdstuk": 6,
+  "kop": "Staging: cTNM en pTNM",
+  "soort": "casus",
+  "type": "mc",
+  "vraag": "Een vrouw met borstkanker krijgt klinisch en radiologisch stadium cT1N2M0. Na heelkunde met volledige okselklierevidement meldt de patholoog pT1N1Mx. Wat is de beste volgende stap?",
+  "opties": [
+   "De patholoog heeft onvoldoende gezocht naar klieruitbreiding.",
+   "Dit kan niet: het klinische en pathologische stadium moeten gelijk zijn.",
+   "De patholoog heeft gelijk en er moet niets meer gebeurd.",
+   "De discrepantie verder onderzoeken en bij twijfel de patholoog contacteren.",
+   "Verder niets doen."
+  ],
+  "juist": 3,
+  "waarom": [
+   "Fout: Je mag de patholoog niet zomaar wantrouwen; het pathologisch stadium is de standaard, de oorzaak moet onderzocht worden.",
+   "Fout: cTNM en pTNM zijn niet noodzakelijk gelijk (overstaging op beeldvorming, onvolledig onderzoek).",
+   "Fout: Het verschil verdient een verklaring, ook al is pTNM de standaard.",
+   "Juist: Zoek de oorzaak van het verschil (beeldvorming, onvolledig onderzoek) en bespreek het in het multidisciplinair overleg.",
+   "Fout: Een onverklaard verschil tussen klinisch en pathologisch stadium negeren is geen goede praktijk."
+  ],
+  "onzeker": false,
+  "klassieker": 1,
+  "bron": "H6 › Staging: cTNM en pTNM",
+  "teControleren": false,
+  "sectie": "on6-staging-ctnm-ptnm"
+ },
+ {
+  "id": "on-ex-z2-015",
+  "set": "huidig",
+  "herkomst": "Z2 nr. 15",
+  "jaar": 2026,
+  "hoofdstuk": 1,
+  "kop": "Drie basisbegrippen",
+  "soort": "begrip",
+  "type": "mc",
+  "vraag": "Wat is de incidentie van kanker?",
+  "opties": [
+   "Het aantal nieuwe diagnoses per 100.000 personen per jaar.",
+   "Het aantal overlijdens per 100.000 personen per jaar.",
+   "Het aantal patiënten dat op een bepaald moment de ziekte heeft.",
+   "Het aantal toevallig ontdekte kankers per 100.000 per jaar."
+  ],
+  "juist": 0,
+  "waarom": [
+   "Juist: Dit is de incidence rate: hoe vaak de ziekte ontstaat of ontdekt wordt.",
+   "Fout: Dit is de mortaliteit.",
+   "Fout: Dit is de prevalentie.",
+   "Fout: Incidentie omvat alle nieuwe diagnoses, niet alleen toevalsvondsten."
+  ],
+  "onzeker": false,
+  "klassieker": 5,
+  "bron": "H1 › Drie basisbegrippen",
+  "teControleren": false,
+  "sectie": "on1-drie-basisbegrippen"
+ },
+ {
+  "id": "on-ex-z2-016",
+  "set": "huidig",
+  "herkomst": "Z2 nr. 16",
+  "jaar": 2026,
+  "hoofdstuk": 1,
+  "kop": "Incidentie versus mortaliteit: hoe agressief is een tumor?",
+  "soort": "stelling",
+  "type": "mc",
+  "vraag": "Wat klopt over de verhouding tussen incidentie en mortaliteit van een tumor?",
+  "opties": [
+   "Ze is altijd gelijk aan 1.",
+   "Ze hangt af van de behandelmogelijkheden en de evolutie van de behandeling.",
+   "Ze is altijd ongunstig.",
+   "Ze is klinisch irrelevant."
+  ],
+  "juist": 1,
+  "waarom": [
+   "Fout: Alleen bij zeer dodelijke tumoren (pancreas, slokdarm) komt ze in de buurt; bij prostaat en borst is de mortaliteit veel lager dan de incidentie.",
+   "Juist: Betere behandeling verlaagt de mortaliteit en dus de verhouding; ze verschilt ook per tumor.",
+   "Fout: Voor goed behandelbare tumoren is de verhouding gunstig.",
+   "Fout: Ze geeft net aan hoe agressief of goed behandelbaar een tumor is."
+  ],
+  "onzeker": false,
+  "klassieker": 4,
+  "bron": "H1 › Incidentie versus mortaliteit: hoe agressief is een tumor?",
+  "teControleren": false,
+  "sectie": "on1-incidentie-versus-mortaliteit-hoe"
+ },
+ {
+  "id": "on-ex-z2-017",
+  "set": "huidig",
+  "herkomst": "Z2 nr. 17",
+  "jaar": 2026,
+  "hoofdstuk": 1,
+  "kop": "Kanker en leeftijd",
+  "soort": "situatie",
+  "type": "mc",
+  "vraag": "Welke van deze tumoren komt het meest voor bij jongvolwassenen (AYA's, ongeveer studenten)?",
+  "opties": [
+   "Prostaatkanker.",
+   "Colorectaal carcinoom.",
+   "Lymfoom (Hodgkin).",
+   "Chondrosarcoom."
+  ],
+  "juist": 2,
+  "waarom": [
+   "Fout: Typisch een ziekte van oudere mannen.",
+   "Fout: Komt vooral op oudere leeftijd voor; niet typisch voor jongvolwassenen.",
+   "Juist: Hodgkinlymfoom is bij zowel mannelijke als vrouwelijke AYA's een van de frequentste tumoren.",
+   "Fout: Zeldzaam; geen van de frequentste tumoren bij AYA's."
+  ],
+  "onzeker": false,
+  "klassieker": 1,
+  "bron": "H1 › Kanker en leeftijd",
+  "teControleren": false,
+  "sectie": "on1-kanker-leeftijd"
+ },
+ {
+  "id": "on-ex-z2-018",
+  "set": "huidig",
+  "herkomst": "Z2 nr. 18",
+  "jaar": 2026,
+  "hoofdstuk": 1,
+  "kop": "De wereld en België in cijfers",
+  "soort": "situatie",
+  "type": "mc",
+  "vraag": "Welke kwaadaardige tumor komt zeldzaam voor bij vrouwen?",
+  "opties": [
+   "Pancreascarcinoom.",
+   "Longcarcinoom.",
+   "Borstcarcinoom.",
+   "Colorectaal carcinoom.",
+   "Baarmoederkanker (corpus)."
+  ],
+  "juist": 0,
+  "waarom": [
+   "Juist: Staat niet in de top 3 van nieuwe diagnoses bij vrouwen; zeldzaam maar met incidentie bijna gelijk aan mortaliteit.",
+   "Fout: Staat in de top 3 van nieuwe diagnoses bij vrouwen (8,8 %).",
+   "Fout: Meest frequente tumor bij vrouwen (26 %).",
+   "Fout: Tweede in de top 3 bij vrouwen (9,9 %).",
+   "Fout: Veel frequenter dan pancreaskanker; geen zeldzame tumor."
+  ],
+  "onzeker": false,
+  "klassieker": 2,
+  "bron": "H1 › De wereld en België in cijfers",
+  "teControleren": true,
+  "sectie": "on1-wereld-belgie-cijfers"
+ },
+ {
+  "id": "on-ex-z2-019",
+  "set": "huidig",
+  "herkomst": "Z2 nr. 19",
+  "jaar": 2026,
+  "hoofdstuk": 1,
+  "kop": "Kanker en leeftijd",
+  "soort": "getal",
+  "type": "mc",
+  "vraag": "Hoeveel kinderen (0-14 jaar) krijgen in België jaarlijks de diagnose kanker?",
+  "opties": [
+   "Meer dan 30.",
+   "Meer dan 300.",
+   "Meer dan 3.000.",
+   "Meer dan 10.000.",
+   "Meer dan 30.000."
+  ],
+  "juist": 1,
+  "waarom": [
+   "Fout: Veel te laag; het zijn er enkele honderden.",
+   "Juist: In België zijn dat 300-400 kinderen per jaar (355).",
+   "Fout: Veel te hoog; kinderen vormen minder dan 1 % van alle tumoren.",
+   "Fout: Veel te hoog.",
+   "Fout: Veel te hoog; kinderen vormen minder dan 1 % van alle tumoren."
+  ],
+  "onzeker": false,
+  "klassieker": 4,
+  "bron": "H1 › Kanker en leeftijd",
+  "teControleren": false,
+  "sectie": "on1-kanker-leeftijd"
+ },
+ {
+  "id": "on-ex-z2-020",
+  "set": "huidig",
+  "herkomst": "Z2 nr. 20",
+  "jaar": 2026,
+  "hoofdstuk": 1,
+  "kop": "Kanker en leeftijd",
+  "soort": "begrip",
+  "type": "mc",
+  "vraag": "Waarvoor staat de afkorting AYA in de oncologie?",
+  "opties": [
+   "Adolescents and young adults, 16 tot 35 jaar.",
+   "Een Amerikaanse vereniging van oncologen.",
+   "Adolescents and young adults, 0 tot 14 jaar.",
+   "Een lijst van zeldzame kankers."
+  ],
+  "juist": 0,
+  "waarom": [
+   "Juist: Dat is ook de leeftijdsgroep van studenten.",
+   "Fout: Het is geen organisatie maar een leeftijdscategorie.",
+   "Fout: 0-14 jaar zijn kinderen; AYA is 16-35 jaar.",
+   "Fout: Het is geen tumorlijst."
+  ],
+  "onzeker": false,
+  "klassieker": 1,
+  "bron": "H1 › Kanker en leeftijd",
+  "teControleren": false,
+  "sectie": "on1-kanker-leeftijd"
+ },
+ {
+  "id": "on-ex-z2-021",
+  "set": "huidig",
+  "herkomst": "Z2 nr. 21",
+  "jaar": 2025,
+  "hoofdstuk": 8,
+  "kop": "Modellen van tumorgroei en chemosensitiviteit",
+  "soort": "stelling",
+  "type": "mc",
+  "vraag": "Wat is waar over een kleine tumor ten opzichte van een grote?",
+  "opties": [
+   "Ze is eenvoudiger op te sporen.",
+   "Ze is altijd onder controle te houden met heelkunde, radiotherapie en chemotherapie.",
+   "Ze is beter te genezen dan een grote tumor.",
+   "Ze is nooit kwaadaardig."
+  ],
+  "juist": 2,
+  "waarom": [
+   "Fout: Een kleine tumor is net moeilijker te detecteren (detectielimieten van staging).",
+   "Fout: 'Altijd' is nooit juist; ook kleine tumoren kunnen resistent of agressief zijn.",
+   "Juist: Minder cellen, minder kans op een resistente kloon (Goldie-Coldman), lager stadium.",
+   "Fout: Grootte zegt niets over goed- of kwaadaardigheid."
+  ],
+  "onzeker": false,
+  "klassieker": 2,
+  "bron": "H8 › Modellen van tumorgroei en chemosensitiviteit",
+  "teControleren": false,
+  "sectie": "on8-modellen-tumorgroei-chemosensitiviteit"
+ },
+ {
+  "id": "on-ex-z2-022",
+  "set": "huidig",
+  "herkomst": "Z2 nr. 22",
+  "jaar": 2025,
+  "hoofdstuk": 1,
+  "kop": "Hoe presenteert kanker zich?",
+  "soort": "stelling",
+  "type": "mc",
+  "vraag": "Wat klopt over de symptomen bij een nieuwe diagnose van kanker?",
+  "opties": [
+   "Ze zijn vaak aspecifiek en er zijn vaak al lang klachten voor de diagnose.",
+   "Ze zijn meestal zeer specifiek voor het tumortype.",
+   "Ze zijn altijd zeer ernstig en acuut.",
+   "Ze verschijnen altijd pas kort voor de diagnose."
+  ],
+  "juist": 0,
+  "waarom": [
+   "Juist: Er bestaan bijna geen pathognomonische symptomen en de stille fase duurt lang.",
+   "Fout: Bijna geen symptoom is pathognomonisch.",
+   "Fout: Patiënten met een grote tumor kunnen volledig asymptomatisch zijn.",
+   "Fout: De preklinische fase duurt jaren tot decennia; de klinische fase is vaak kort, maar klachten bestaan vaak al langer."
+  ],
+  "onzeker": false,
+  "klassieker": 3,
+  "bron": "H1 › Hoe presenteert kanker zich?",
+  "teControleren": false,
+  "sectie": "on1-hoe-presenteert-kanker-zich"
+ },
+ {
+  "id": "on-ex-z2-023",
+  "set": "huidig",
+  "herkomst": "Z2 nr. 23",
+  "jaar": 2026,
+  "hoofdstuk": 2,
+  "kop": "Wat is een goede screeningstest?",
+  "soort": "stelling",
+  "type": "mc",
+  "vraag": "Wat is juist bij een screeningstest voor vroege diagnose van kanker?",
+  "opties": [
+   "Hij geeft nooit vals-positieve resultaten.",
+   "Hij geeft nooit vals-negatieve resultaten.",
+   "Hij kan juiste resultaten geven.",
+   "Hij wordt gebruikt voor heel veel tumoren.",
+   "Hij is een vorm van primaire preventie."
+  ],
+  "juist": 2,
+  "waarom": [
+   "Fout: Geen enkele test is perfect; vals-positieven bestaan.",
+   "Fout: Ook vals-negatieven bestaan.",
+   "Juist: Een goede test heeft weinig vals-positieven en vals-negatieven, maar is nooit foutloos.",
+   "Fout: Screening is maar voor enkele tumoren zinvol (borst, baarmoederhals, colon, long bij rokers).",
+   "Fout: Screening is secundaire preventie."
+  ],
+  "onzeker": false,
+  "klassieker": 3,
+  "bron": "H2 › Wat is een goede screeningstest?",
+  "teControleren": false,
+  "sectie": "on2-wat-is-goede-screeningstest"
+ },
+ {
+  "id": "on-ex-z2-024",
+  "set": "huidig",
+  "herkomst": "Z2 nr. 24",
+  "jaar": 2025,
+  "hoofdstuk": 2,
+  "kop": "Secundaire preventie: screening",
+  "soort": "situatie",
+  "type": "mc",
+  "vraag": "Welke kanker kan je op een zinvolle manier screenen?",
+  "opties": [
+   "Colorectaal carcinoom.",
+   "Osteosarcoom.",
+   "Maagcarcinoom.",
+   "Speekselkliercarcinoom."
+  ],
+  "juist": 0,
+  "waarom": [
+   "Juist: FOB-test en coloscopie sporen poliepen en vroege tumoren op.",
+   "Fout: Zeldzaam; geen screeningsprogramma.",
+   "Fout: Geen screeningsprogramma in België.",
+   "Fout: Te zeldzaam en geen aanvaarde screening."
+  ],
+  "onzeker": false,
+  "klassieker": 3,
+  "bron": "H2 › Secundaire preventie: screening",
+  "teControleren": false,
+  "sectie": "on2-secundaire-preventie-screening"
+ },
+ {
+  "id": "on-ex-z2-025",
+  "set": "huidig",
+  "herkomst": "Z2 nr. 25",
+  "jaar": 2025,
+  "hoofdstuk": 2,
+  "kop": "Primaire preventie: oorzaken vermijden",
+  "soort": "begrip",
+  "type": "mc",
+  "vraag": "Wat is primaire preventie van kanker?",
+  "opties": [
+   "Risicofactoren vermijden of onder controle houden.",
+   "De tumor vroegtijdig opsporen via screening.",
+   "De tumor behandelen om herval te voorkomen.",
+   "Een mammografie nemen bij vrouwen van 50 tot 69 jaar."
+  ],
+  "juist": 0,
+  "waarom": [
+   "Juist: Primaire preventie voorkomt dat de ziekte ontstaat (roken, UV, vaccinatie).",
+   "Fout: Dat is secundaire preventie.",
+   "Fout: Dit is behandeling of nazorg, geen primaire preventie.",
+   "Fout: Dit is screening, dus secundaire preventie."
+  ],
+  "onzeker": false,
+  "klassieker": 4,
+  "bron": "H2 › Primaire preventie: oorzaken vermijden",
+  "teControleren": false,
+  "sectie": "on2-primaire-preventie-oorzaken-vermijden"
+ },
+ {
+  "id": "on-ex-z2-026",
+  "set": "huidig",
+  "herkomst": "Z2 nr. 26",
+  "jaar": 2025,
+  "hoofdstuk": 2,
+  "kop": "Erfelijk versus verworven",
+  "soort": "getal",
+  "type": "mc",
+  "vraag": "Welk percentage van alle kankers is erfelijk of familiaal?",
+  "opties": [
+   "Minder dan 0,1 %.",
+   "Ongeveer 5 tot 10 % (minder dan 10 %).",
+   "Meer dan 30 %.",
+   "Meer dan 50 %."
+  ],
+  "juist": 1,
+  "waarom": [
+   "Fout: Veel te laag.",
+   "Juist: Ongeveer 5-10 % is erfelijk, 90-95 % verworven.",
+   "Fout: Veel te hoog.",
+   "Fout: De meeste kankers zijn verworven."
+  ],
+  "onzeker": false,
+  "klassieker": 5,
+  "bron": "H2 › Erfelijk versus verworven",
+  "teControleren": false,
+  "sectie": "on2-erfelijk-versus-verworven"
+ },
+ {
+  "id": "on-ex-z2-027",
+  "set": "huidig",
+  "herkomst": "Z2 nr. 27",
+  "jaar": 2026,
+  "hoofdstuk": 2,
+  "kop": "Baarmoederhalskanker",
+  "soort": "stelling",
+  "type": "mc",
+  "vraag": "Wat is HPV-vaccinatie?",
+  "opties": [
+   "Primaire preventie, voor meisjes en voor jongens.",
+   "Primaire preventie, enkel voor meisjes.",
+   "Secundaire preventie.",
+   "Het heeft geen enkel nut."
+  ],
+  "juist": 0,
+  "waarom": [
+   "Juist: Vaccinatie voorkomt de infectie en wordt aan beide geslachten gegeven.",
+   "Fout: Jongens worden ook gevaccineerd.",
+   "Fout: Secundaire preventie is het baarmoederhalsuitstrijkje.",
+   "Fout: Het voorkomt cervixcarcinoom en andere HPV-gerelateerde tumoren."
+  ],
+  "onzeker": false,
+  "klassieker": 2,
+  "bron": "H2 › Baarmoederhalskanker",
+  "teControleren": false,
+  "sectie": "on2-baarmoederhalskanker"
+ },
+ {
+  "id": "on-ex-z2-028",
+  "set": "huidig",
+  "herkomst": "Z2 nr. 28",
+  "jaar": 2026,
+  "hoofdstuk": 2,
+  "kop": "Straling",
+  "soort": "situatie",
+  "type": "mc",
+  "vraag": "Welke straling veroorzaakt het grootste aantal kankers?",
+  "opties": [
+   "UV-straling.",
+   "Ioniserende straling uit medische toepassingen.",
+   "Infraroodstraling.",
+   "Zichtbaar licht."
+  ],
+  "juist": 0,
+  "waarom": [
+   "Juist: Veroorzaakt een groot percentage van de huidtumoren, de meest voorkomende kanker.",
+   "Fout: Ioniserende straling veroorzaakt slechts 2-3 % van de kankers.",
+   "Fout: Niet gekend als kankerverwekkend.",
+   "Fout: Niet gekend als kankerverwekkend."
+  ],
+  "onzeker": false,
+  "klassieker": 1,
+  "bron": "H2 › Straling",
+  "teControleren": false,
+  "sectie": "on2-straling"
+ },
+ {
+  "id": "on-ex-z2-029",
+  "set": "huidig",
+  "herkomst": "Z2 nr. 29",
+  "jaar": 2025,
+  "hoofdstuk": 2,
+  "kop": "Virussen",
+  "soort": "situatie",
+  "type": "mc",
+  "vraag": "Welke tumor kan niet door een virus veroorzaakt worden?",
+  "opties": [
+   "Nasofarynxcarcinoom.",
+   "Hepatocellulair carcinoom.",
+   "Glioblastoom.",
+   "Kaposisarcoom."
+  ],
+  "juist": 2,
+  "waarom": [
+   "Fout: EBV is een oorzaak.",
+   "Fout: HBV en HCV zijn oorzaken.",
+   "Juist: Geen virale oorzaak gekend.",
+   "Fout: HHV8 (KSHV) en HIV spelen een rol."
+  ],
+  "onzeker": false,
+  "klassieker": 2,
+  "bron": "H2 › Virussen",
+  "teControleren": false,
+  "sectie": "on2-virussen"
+ },
+ {
+  "id": "on-ex-z2-030",
+  "set": "huidig",
+  "herkomst": "Z2 nr. 30",
+  "jaar": 2025,
+  "hoofdstuk": 2,
+  "kop": "Roken, alcohol, gewicht, voeding",
+  "soort": "stelling",
+  "type": "mc",
+  "vraag": "Wat is juist over obesitas en kanker?",
+  "opties": [
+   "Obesitas is een etiologische factor voor onder meer colon-, nier- en pancreaskanker.",
+   "Obesitas verlaagt de incidentie van kanker.",
+   "Overgewicht geeft slechts een verwaarloosbaar risico.",
+   "Het is voor alle kankerpatiënten aangeraden af te vallen."
+  ],
+  "juist": 0,
+  "waarom": [
+   "Juist: Overgewicht verhoogt het risico op meerdere tumoren.",
+   "Fout: Er is geen beschermend effect.",
+   "Fout: Het risico is niet verwaarloosbaar, al is de associatie minder duidelijk dan voor roken.",
+   "Fout: Dit is niet voor alle patiënten aangeraden."
+  ],
+  "onzeker": false,
+  "klassieker": 3,
+  "bron": "H2 › Roken, alcohol, gewicht, voeding",
+  "teControleren": true,
+  "sectie": "on2-roken-alcohol-gewicht-voeding"
+ },
+ {
+  "id": "on-ex-z2-031",
+  "set": "huidig",
+  "herkomst": "Z2 nr. 31",
+  "jaar": 2026,
+  "hoofdstuk": 4,
+  "kop": "Hallmark: weerstand tegen geprogrammeerde celdood (*resisting cell death*) *(studietip)*",
+  "soort": "mechanisme",
+  "type": "mc",
+  "vraag": "Via welke weg zorgt DNA-schade in normale cellen voor apoptose?",
+  "opties": [
+   "Via p53 en BH3-only-eiwitten (intrinsieke, mitochondriale route).",
+   "Uitsluitend via de extrinsieke route.",
+   "Via indirecte activatie van BCL2.",
+   "Dit is de enige mogelijke manier om apoptose uit te lokken."
+  ],
+  "juist": 0,
+  "waarom": [
+   "Juist: BH3-only sensoren remmen BCL2 en activeren BAX en BAK; cytochroom c komt vrij.",
+   "Fout: Bij DNA-schade is de intrinsieke route bepalend.",
+   "Fout: BCL2 is anti-apoptotisch; het wordt geremd, niet geactiveerd.",
+   "Fout: Er bestaan twee routes: intrinsiek en extrinsiek."
+  ],
+  "onzeker": false,
+  "klassieker": 1,
+  "bron": "H4 › Hallmark: weerstand tegen geprogrammeerde celdood (*resisting cell death*)",
+  "teControleren": false,
+  "sectie": "on4-hallmark-weerstand-tegen-geprogrammeerde"
+ },
+ {
+  "id": "on-ex-z2-032",
+  "set": "huidig",
+  "herkomst": "Z2 nr. 32",
+  "jaar": 2026,
+  "hoofdstuk": 3,
+  "kop": "Senescente cellen",
+  "soort": "stelling",
+  "type": "mc",
+  "vraag": "Wat is het antitumorale effect van senescentie in tumorcellen?",
+  "opties": [
+   "Het induceert apoptose in tumorcellen via een gunstige SASP.",
+   "Het activeert angiogenese.",
+   "Het verzwakt het immuunsysteem.",
+   "Het verzwakt de junction-integriteit van endotheelcellen."
+  ],
+  "juist": 0,
+  "waarom": [
+   "Juist: Dit is de anti-tumorale rol.",
+   "Fout: Dat is het pro-tumorale effect van een schadelijke SASP.",
+   "Fout: Pro-tumoraal.",
+   "Fout: Dit is een pro-tumoraal effect in endotheelcellen."
+  ],
+  "onzeker": false,
+  "klassieker": 1,
+  "bron": "H3 › Senescente cellen",
+  "teControleren": false,
+  "sectie": "on3-senescente-cellen"
+ },
+ {
+  "id": "on-ex-z2-033",
+  "set": "huidig",
+  "herkomst": "Z2 nr. 33",
+  "jaar": 2026,
+  "hoofdstuk": 4,
+  "kop": "Faciliterend kenmerk 1: verlies van genomische integriteit (*genomic instability*) *(studietip)*",
+  "soort": "stelling",
+  "type": "mc",
+  "vraag": "Wat is de rol van genomische instabiliteit in de hallmarks van kanker (2026)?",
+  "opties": [
+   "Ze bevordert de vorming van de andere hallmarks (faciliterend kenmerk).",
+   "Ze voorkomt dat mutaties zich opstapelen.",
+   "Ze is een van de negen hallmarks en verleent op zichzelf een functionele capaciteit.",
+   "Ze heeft enkel invloed op chromosomen en nooit op puntmutaties."
+  ],
+  "juist": 0,
+  "waarom": [
+   "Juist: Ze verleent zelf geen functie, maar maakt het verwerven van de andere eigenschappen makkelijker.",
+   "Fout: Ze verhoogt juist de mutatiesnelheid.",
+   "Fout: In 2026 is het geen hallmark meer maar een faciliterend kenmerk.",
+   "Fout: Instabiliteit zit op verschillende niveaus: nucleotiden (MMR) en chromosomen (BRCA)."
+  ],
+  "onzeker": false,
+  "klassieker": 2,
+  "bron": "H4 › Faciliterend kenmerk 1: verlies van genomische integriteit (*genomic instability*)",
+  "teControleren": false,
+  "sectie": "on4-faciliterend-kenmerk-1-verlies"
+ },
+ {
+  "id": "on-ex-z2-034",
+  "set": "huidig",
+  "herkomst": "Z2 nr. 34",
+  "jaar": 2026,
+  "hoofdstuk": 4,
+  "kop": "Voorbeeld 1: mismatch-repairdeficiëntie (MMR)",
+  "soort": "stelling",
+  "type": "mc",
+  "vraag": "Wat is waar over mismatch-repairdeficiëntie (dMMR)?",
+  "opties": [
+   "De lengte van microsatellieten varieert (microsatellietinstabiliteit).",
+   "dMMR-tumoren maken minder neoantigenen dan pMMR-tumoren.",
+   "dMMR komt enkel erfelijk voor (Lynch).",
+   "dMMR-colorectale tumoren hebben het meeste baat bij 5-fluorouracil.",
+   "dMMR komt door een gain-of-function-mutatie."
+  ],
+  "juist": 0,
+  "waarom": [
+   "Juist: Een indirect teken van een MMR-defect.",
+   "Fout: dMMR geeft meer neoantigenen en dus gevoeligheid voor immuuntherapie.",
+   "Fout: Ook sporadisch, in colon-, endometrium- en maagadenocarcinoom.",
+   "Fout: Geen overlevingsvoordeel van 5-FU bij dMMR.",
+   "Fout: Het is een verlies van functie van MMR-genen (MLH1, MSH2, ...)."
+  ],
+  "onzeker": false,
+  "klassieker": 2,
+  "bron": "H4 › Voorbeeld 1: mismatch-repairdeficiëntie (MMR)",
+  "teControleren": false,
+  "sectie": "on4-voorbeeld-1-mismatch-repairdeficientie"
+ },
+ {
+  "id": "on-ex-z2-035",
+  "set": "huidig",
+  "herkomst": "Z2 nr. 35",
+  "jaar": 2026,
+  "hoofdstuk": 4,
+  "kop": "Voorbeeld 2: BRCA1/BRCA2",
+  "soort": "stelling",
+  "type": "mc",
+  "vraag": "Wat klopt over BRCA1 en BRCA2?",
+  "opties": [
+   "Tumorsuppressorgenen voor herstel van dubbelstrengsbreuken via homologe recombinatie; mutaties geven borst- en ovariumkanker.",
+   "Ze herstellen enkelstrengsbreuken.",
+   "Ze zijn een onderdeel van base excision repair.",
+   "BRCA-deficiënte tumoren behandel je met bevacizumab."
+  ],
+  "juist": 0,
+  "waarom": [
+   "Juist: Caretaker-genen; zonder herstel ontstaan chromosoombreuken.",
+   "Fout: Dat doet PARP (base excision repair).",
+   "Fout: BRCA staat voor homologe recombinatie.",
+   "Fout: De doelgerichte therapie is een PARP-remmer (synthetic lethality)."
+  ],
+  "onzeker": false,
+  "klassieker": 2,
+  "bron": "H4 › Voorbeeld 2: BRCA1/BRCA2",
+  "teControleren": false,
+  "sectie": "on4-voorbeeld-2-brca1-brca2"
+ },
+ {
+  "id": "on-ex-z2-036",
+  "set": "huidig",
+  "herkomst": "Z2 nr. 36",
+  "jaar": 2026,
+  "hoofdstuk": 4,
+  "kop": "Hallmark: replicatieve onsterfelijkheid (*enabling replicative immortality*) *(studietip)*",
+  "soort": "getal",
+  "type": "mc",
+  "vraag": "Wat klopt over telomerase?",
+  "opties": [
+   "Het wordt in ongeveer 85-90 % van de menselijke tumorcellen opnieuw geactiveerd.",
+   "Het is aanwezig in gewone somatische cellen.",
+   "Het is de chromatinestructuur aan de uiteinden van de chromosomen.",
+   "Het is een enzym dat in tumorcellen vertraagd geactiveerd wordt om tumorsuppressief te werken."
+  ],
+  "juist": 0,
+  "waarom": [
+   "Juist: Telomerase is in somatische cellen uit, maar in de meeste carcinomen terug aan.",
+   "Fout: Het komt niet tot expressie in somatische cellen, wel in kiemcellen.",
+   "Fout: Dat zijn de telomeren; telomerase is het enzym (reverse transcriptase) dat ze verlengt.",
+   "Fout: Telomerase-activatie geeft extra groeipotentieel en is oncogeen."
+  ],
+  "onzeker": false,
+  "klassieker": 2,
+  "bron": "H4 › Hallmark: replicatieve onsterfelijkheid (*enabling replicative immortality*)",
+  "teControleren": false,
+  "sectie": "on4-hallmark-replicatieve-onsterfelijkheid"
+ },
+ {
+  "id": "on-ex-z2-037",
+  "set": "huidig",
+  "herkomst": "Z2 nr. 37",
+  "jaar": 2026,
+  "hoofdstuk": 4,
+  "kop": "Hallmark: ontregeld cellulair metabolisme (*deregulating cellular metabolism*) *(studietip)*",
+  "soort": "mechanisme",
+  "type": "mc",
+  "vraag": "Wat doet een kankercel om de proliferatie te bevorderen?",
+  "opties": [
+   "Meer glucose opnemen.",
+   "Meer glutamine opnemen.",
+   "Het Warburg-effect gebruiken.",
+   "Glycolyse gebruiken, zelfs bij voldoende zuurstof.",
+   "Alle voorgaande mogelijkheden."
+  ],
+  "juist": 4,
+  "waarom": [
+   "Fout: Waar, maar niet de enige juiste mogelijkheid; ook de andere zijn juist.",
+   "Fout: Waar, als bron voor biosynthese.",
+   "Fout: Waar: aerobe glycolyse levert bouwstenen.",
+   "Fout: Waar (aerobe glycolyse).",
+   "Juist: Alle voorgaande mogelijkheden zijn juist; zo neemt tumorweefsel ook FDG op in PET."
+  ],
+  "onzeker": false,
+  "klassieker": 2,
+  "bron": "H4 › Hallmark: ontregeld cellulair metabolisme (*deregulating cellular metabolism*)",
+  "teControleren": false,
+  "sectie": "on4-hallmark-ontregeld-cellulair-metabolisme"
+ },
+ {
+  "id": "on-ex-z2-038",
+  "set": "huidig",
+  "herkomst": "Z2 nr. 38",
+  "jaar": 2026,
+  "hoofdstuk": 3,
+  "kop": "Hallmark 3: invasie en metastasering (*activating invasion and metastasis*)",
+  "soort": "begrip",
+  "type": "mc",
+  "vraag": "Wat is epitheliaal-mesenchymale transitie (EMT)?",
+  "opties": [
+   "Een proces waarbij epitheliale cellen eigenschappen van mesenchymale cellen aannemen.",
+   "Een proces waarbij mesenchymale cellen epitheliale eigenschappen aannemen.",
+   "Een vorm van apoptose.",
+   "Het afbreken van het basaalmembraan door proteasen.",
+   "Een proces dat uitsluitend in tumorcellen voorkomt."
+  ],
+  "juist": 0,
+  "waarom": [
+   "Juist: De cel wordt beweeglijk en invasief; EMT komt ook fysiologisch voor (embryogenese, wondheling).",
+   "Fout: Dat is het omgekeerde (MET).",
+   "Fout: EMT is geen celdood.",
+   "Fout: Dit gebeurt bij invasie (MMP's), maar is niet de definitie van EMT.",
+   "Fout: EMT is ook fysiologisch in embryogenese en wondheling."
+  ],
+  "onzeker": false,
+  "klassieker": 1,
+  "bron": "H3 › Hallmark 3: invasie en metastasering (*activating invasion and metastasis*)",
+  "teControleren": false,
+  "sectie": "on3-hallmark-3-invasie-metastasering"
+ },
+ {
+  "id": "on-ex-z2-039",
+  "set": "huidig",
+  "herkomst": "Z2 nr. 39",
+  "jaar": 2026,
+  "hoofdstuk": 3,
+  "kop": "Tumorbevorderende inflammatie",
+  "soort": "stelling",
+  "type": "mc",
+  "vraag": "Wat is juist over chronische inflammatie en kanker?",
+  "opties": [
+   "Ze bevordert tumorgroei (DNA-schade, groeifactoren, angiogenese).",
+   "Ze werkt altijd tumoronderdrukkend.",
+   "Ze heeft geen invloed op tumorgroei.",
+   "Enkel acute ontsteking bevordert tumoren, chronische niet."
+  ],
+  "juist": 0,
+  "waarom": [
+   "Juist: ROS veroorzaken DNA-schade; EGF, VEGF en MMP's ondersteunen groei en invasie.",
+   "Fout: Een tumor is 'een wonde die nooit geneest'; chronische ontsteking bevordert kanker.",
+   "Fout: Ze geeft hogere kans op tumoren, agressievere tumoren en slechtere overleving.",
+   "Fout: Het is net omgekeerd: de langdurige, chronische vorm is schadelijk."
+  ],
+  "onzeker": false,
+  "klassieker": 1,
+  "bron": "H3 › Tumorbevorderende inflammatie",
+  "teControleren": false,
+  "sectie": "on3-tumorbevorderende-inflammatie"
+ },
+ {
+  "id": "on-ex-z2-040",
+  "set": "huidig",
+  "herkomst": "Z2 nr. 40",
+  "jaar": 2026,
+  "hoofdstuk": 4,
+  "kop": "Hallmark: ontregeld cellulair metabolisme (*deregulating cellular metabolism*) *(studietip)*",
+  "soort": "mechanisme",
+  "type": "mc",
+  "vraag": "Een intrahepatisch cholangiocarcinoom draagt een IDH1-mutatie. Wat is het gevolg van die mutatie?",
+  "opties": [
+   "Hypermethylering: het mutante enzym maakt 2-hydroxyglutaraat dat histon- en DNA-demethylasen remt.",
+   "Activatie van DNA-demethylasen.",
+   "Rechtstreekse inductie van angiogenese via VEGF.",
+   "Gevoeligheid voor behandeling met bevacizumab."
+  ],
+  "juist": 0,
+  "waarom": [
+   "Juist: 2-HG is een oncometaboliet; ivosidenib is de specifieke IDH1-remmer.",
+   "Fout: Ze worden juist geremd.",
+   "Fout: Het mechanisme loopt via epigenetische en metabole ontregeling, niet via VEGF.",
+   "Fout: De doelgerichte therapie is ivosidenib (IDH1-remmer), niet bevacizumab."
+  ],
+  "onzeker": false,
+  "klassieker": 1,
+  "bron": "H4 › Hallmark: ontregeld cellulair metabolisme (*deregulating cellular metabolism*)",
+  "teControleren": false,
+  "sectie": "on4-hallmark-ontregeld-cellulair-metabolisme"
+ },
+ {
+  "id": "on-ex-z2-041",
+  "set": "huidig",
+  "herkomst": "Z2 nr. 41",
+  "jaar": 2026,
+  "hoofdstuk": 6,
+  "kop": "Snederanden: de R-classificatie",
+  "soort": "stelling",
+  "type": "mc",
+  "vraag": "Wat is waar over vrije snedevlakken (resectieranden) bij een tumorresectie?",
+  "opties": [
+   "Ze zijn een predictor van de prognose (R0 versus R1/R2).",
+   "De oncoloog beslist of de rand vrij is.",
+   "Ze zijn niet belangrijk bij tumoren groter dan 5 cm.",
+   "Ze zijn niet relevant voor de klinische praktijk."
+  ],
+  "juist": 0,
+  "waarom": [
+   "Juist: Positieve snederanden betekenen meer herval en slechtere overleving.",
+   "Fout: Dat bepaalt de patholoog op het resectiestuk.",
+   "Fout: De R-classificatie geldt ongeacht de tumorgrootte.",
+   "Fout: Ze sturen het beleid (heringreep, nabehandeling) en de prognose."
+  ],
+  "onzeker": false,
+  "klassieker": 3,
+  "bron": "H6 › Snederanden: de R-classificatie",
+  "teControleren": false,
+  "sectie": "on6-snederanden-r-classificatie"
+ },
+ {
+  "id": "on-ex-z2-042",
+  "set": "huidig",
+  "herkomst": "Z2 nr. 42",
+  "jaar": 2026,
+  "hoofdstuk": 6,
+  "kop": "Types van oncologische resectie",
+  "soort": "begrip",
+  "type": "mc",
+  "vraag": "Wat is intracavitaire chemotherapie?",
+  "opties": [
+   "Chemotherapie in een lichaamsholte, zoals de intraperitoneale ruimte (HIPEC).",
+   "Chemotherapie die via een centrale katheter in de bloedbaan loopt.",
+   "Chemotherapie die gegeven wordt in de periode tussen twee andere behandelingen.",
+   "Chemotherapie die enkel tijdens de operatie in het weefsel gespoten wordt zonder holte."
+  ],
+  "juist": 0,
+  "waarom": [
+   "Juist: Hoge lokale dosis met lage systemische toxiciteit.",
+   "Fout: Dat is intraveneuze toediening via een access (PAC of PICC).",
+   "Fout: Dat is onderhoudstherapie of consolidatie, geen locatie.",
+   "Fout: Het kenmerk is toediening in een natuurlijke lichaamsholte."
+  ],
+  "onzeker": false,
+  "klassieker": 1,
+  "bron": "H6 › Types van oncologische resectie",
+  "teControleren": false,
+  "sectie": "on6-types-oncologische-resectie"
+ },
+ {
+  "id": "on-ex-z2-043",
+  "set": "huidig",
+  "herkomst": "Z2 nr. 43",
+  "jaar": 2026,
+  "hoofdstuk": 6,
+  "kop": "Multidisciplinaire oncologische zorg",
+  "soort": "stelling",
+  "type": "mc",
+  "vraag": "Wat is waar over het multidisciplinair oncologisch consult (MOC)?",
+  "opties": [
+   "Alle nieuwe oncologische diagnoses worden besproken en er wordt een behandelplan opgesteld.",
+   "Enkel patiënten met uitgezaaide tumoren worden besproken.",
+   "De patiënt wordt gevraagd het consult bij te wonen.",
+   "Er is geen ruimte voor het opstellen van een behandelplan."
+  ],
+  "juist": 0,
+  "waarom": [
+   "Juist: Chirurg, oncoloog, radiotherapeut, radioloog, patholoog en anderen overleggen wekelijks.",
+   "Fout: Alle nieuwe diagnoses komen aan bod.",
+   "Fout: Het MOC is een overleg tussen zorgverleners; de patiënt is er niet bij.",
+   "Fout: Het opstellen van het behandelplan is net de kern."
+  ],
+  "onzeker": false,
+  "klassieker": 1,
+  "bron": "H6 › Multidisciplinaire oncologische zorg",
+  "teControleren": false,
+  "sectie": "on6-multidisciplinaire-oncologische-zorg"
+ },
+ {
+  "id": "on-ex-z2-044",
+  "set": "huidig",
+  "herkomst": "Z2 nr. 44",
+  "jaar": 2025,
+  "hoofdstuk": 8,
+  "kop": "Principes van geneesmiddelen in de oncologie",
+  "soort": "begrip",
+  "type": "mc",
+  "vraag": "Welk doel heeft adjuvante therapie?",
+  "opties": [
+   "Curatief: na de heelkunde micrometastasen en recidief voorkomen.",
+   "Downsizing van de tumor.",
+   "Palliatief: symptomen verlichten.",
+   "Supportief: nevenwerkingen behandelen."
+  ],
+  "juist": 0,
+  "waarom": [
+   "Juist: Adjuvant betekent na de heelkunde en maakt deel uit van curatieve behandeling.",
+   "Fout: Downsizing/downstaging is het doel van neoadjuvante therapie (vóór de heelkunde).",
+   "Fout: Palliatieve therapie is niet curatief.",
+   "Fout: Supportieve zorg behandelt klachten, geen tumor."
+  ],
+  "onzeker": false,
+  "klassieker": 4,
+  "bron": "H8 › Principes van geneesmiddelen in de oncologie",
+  "teControleren": false,
+  "sectie": "on8-principes-geneesmiddelen-oncologie"
+ },
+ {
+  "id": "on-ex-z2-045",
+  "set": "huidig",
+  "herkomst": "Z2 nr. 45",
+  "jaar": 2025,
+  "hoofdstuk": 8,
+  "kop": "Doelgerichte therapie",
+  "soort": "begrip",
+  "type": "mc",
+  "vraag": "Welke van deze behandelingen is een vorm van systemische therapie?",
+  "opties": [
+   "Geïsoleerde lidmaatperfusie.",
+   "Intralesionale chemotherapie.",
+   "Stereotactische bestraling.",
+   "Orale inname van een tyrosinekinaseremmer."
+  ],
+  "juist": 3,
+  "waarom": [
+   "Fout: Regionale therapie: hoge lokale dosis met lage systemische toxiciteit.",
+   "Fout: Lokale behandeling.",
+   "Fout: Lokale behandeling (radiotherapie).",
+   "Juist: Het geneesmiddel wordt opgenomen en bereikt het hele lichaam."
+  ],
+  "onzeker": false,
+  "klassieker": 1,
+  "bron": "H8 › Doelgerichte therapie",
+  "teControleren": false,
+  "sectie": "on8-doelgerichte-therapie"
+ },
+ {
+  "id": "on-ex-z2-046",
+  "set": "huidig",
+  "herkomst": "Z2 nr. 46",
+  "jaar": 2026,
+  "hoofdstuk": 7,
+  "kop": "Hoe beschadigt straling een cel?",
+  "soort": "stelling",
+  "type": "mc",
+  "vraag": "Wat is juist over zuurstof bij radiotherapie?",
+  "opties": [
+   "Zuurstof fixeert de schade en maakt ze onherstelbaar.",
+   "Zuurstof beschermt tumoren tegen radiotherapie.",
+   "Zuurstof vermindert de DNA-schade doordat het herstel bevordert.",
+   "Zuurstofgebrek maakt tumorcellen gevoeliger voor straling."
+  ],
+  "juist": 0,
+  "waarom": [
+   "Juist: Het DNA-radicaal reageert met O₂ tot een stabiel peroxide.",
+   "Fout: Net omgekeerd: hypoxie beschermt (OER 2,5-3).",
+   "Fout: Zonder zuurstof kan een thiol het radicaal herstellen.",
+   "Fout: Hypoxische cellen zijn juist 2,5 tot 3 keer minder gevoelig."
+  ],
+  "onzeker": false,
+  "klassieker": 3,
+  "bron": "H7 › Hoe beschadigt straling een cel?",
+  "teControleren": false,
+  "sectie": "on7-hoe-beschadigt-straling-cel"
+ },
+ {
+  "id": "on-ex-z2-047",
+  "set": "huidig",
+  "herkomst": "Z2 nr. 47",
+  "jaar": 2025,
+  "hoofdstuk": 7,
+  "kop": "De 6 R's van de radiobiologie *(studietip)*",
+  "soort": "stelling",
+  "type": "mc",
+  "vraag": "Welke celcyclusfase is het meest radioresistent?",
+  "opties": [
+   "Late S-fase.",
+   "G1-fase.",
+   "G2-fase.",
+   "M-fase.",
+   "Alle fasen zijn even gevoelig."
+  ],
+  "juist": 0,
+  "waarom": [
+   "Juist: Herstel via homologe recombinatie.",
+   "Fout: Intermediair gevoelig.",
+   "Fout: Samen met M het meest gevoelig (compact DNA).",
+   "Fout: Meest gevoelig.",
+   "Fout: De gevoeligheid verschilt per fase (redistributie)."
+  ],
+  "onzeker": false,
+  "klassieker": 6,
+  "bron": "H7 › De 6 R's van de radiobiologie",
+  "teControleren": false,
+  "sectie": "on7-6-r-s-radiobiologie"
+ },
+ {
+  "id": "on-ex-z2-048",
+  "set": "huidig",
+  "herkomst": "Z2 nr. 48",
+  "jaar": 2026,
+  "hoofdstuk": 7,
+  "kop": "Hoe beschadigt straling een cel?",
+  "soort": "begrip",
+  "type": "mc",
+  "vraag": "Wat is de therapeutische ratio van radiotherapie?",
+  "opties": [
+   "De balans tussen de kans op tumorcontrole en de kans op complicaties van gezond weefsel.",
+   "Het verschil in dosis tussen tumor en huid.",
+   "De verhouding van het aantal fracties tot de dosis over de tijd.",
+   "De verhouding tussen de totale dosis en de behandelduur."
+  ],
+  "juist": 0,
+  "waarom": [
+   "Juist: Het venster tussen de tumorcontrolecurve en de complicatiecurve.",
+   "Fout: Een dosisverschil is een fysische maat, niet de ratio.",
+   "Fout: Dat beschrijft het schema, niet het effect.",
+   "Fout: Dat is dosisintensiteit."
+  ],
+  "onzeker": false,
+  "klassieker": 2,
+  "bron": "H7 › Hoe beschadigt straling een cel?",
+  "teControleren": false,
+  "sectie": "on7-hoe-beschadigt-straling-cel"
+ },
+ {
+  "id": "on-ex-z2-049",
+  "set": "huidig",
+  "herkomst": "Z2 nr. 49",
+  "jaar": 2026,
+  "hoofdstuk": 7,
+  "kop": "Hoe beschadigt straling een cel?",
+  "soort": "begrip",
+  "type": "mc",
+  "vraag": "Wat is het verschil tussen directe en indirecte DNA-schade door straling?",
+  "opties": [
+   "Direct: de straling breekt zelf bindingen in het DNA; indirect: radiolyse van water geeft radicalen die het DNA aanvallen.",
+   "Direct komt door lage LET en indirect door hoge LET.",
+   "Direct wordt veroorzaakt door fotonen, indirect door protonen.",
+   "Direct gebeurt in de S-fase, indirect in G1."
+  ],
+  "juist": 0,
+  "waarom": [
+   "Juist: Bij fotonen is indirecte schade (± 2/3) belangrijker.",
+   "Fout: Hoge LET geeft vooral directe geclusterde schade; het onderscheid gaat over het mechanisme.",
+   "Fout: Het onderscheid is niet gebonden aan het type straling.",
+   "Fout: Het gaat niet om de celcyclus."
+  ],
+  "onzeker": false,
+  "klassieker": 4,
+  "bron": "H7 › Hoe beschadigt straling een cel?",
+  "teControleren": false,
+  "sectie": "on7-hoe-beschadigt-straling-cel"
+ },
+ {
+  "id": "on-ex-z2-050",
+  "set": "huidig",
+  "herkomst": "Z2 nr. 50",
+  "jaar": 2026,
+  "hoofdstuk": 7,
+  "kop": "Fysica: ioniserende straling",
+  "soort": "begrip",
+  "type": "mc",
+  "vraag": "Wat is ioniserende straling?",
+  "opties": [
+   "Straling die een elektron uit een atoom kan losmaken.",
+   "Straling die elektronen enkel naar een hogere schil brengt.",
+   "Straling die met magnetische velden werkt, zoals bij MRI.",
+   "Straling die enkel warmte afgeeft."
+  ],
+  "juist": 0,
+  "waarom": [
+   "Juist: Ionisatie levert ionen en vrije radicalen op.",
+   "Fout: Dat is excitatie.",
+   "Fout: Radiogolven van MRI zijn niet-ioniserend.",
+   "Fout: Een curatieve dosis verwarmt het weefsel nauwelijks (± 0,017 °C); het effect zit in het DNA."
+  ],
+  "onzeker": false,
+  "klassieker": 1,
+  "bron": "H7 › Fysica: ioniserende straling",
+  "teControleren": false,
+  "sectie": "on7-fysica-ioniserende-straling"
+ },
+ {
+  "id": "on-ex-z2-051",
+  "set": "huidig",
+  "herkomst": "Z2 nr. 51",
+  "jaar": 2026,
+  "hoofdstuk": 7,
+  "kop": "Protontherapie",
+  "soort": "stelling",
+  "type": "mc",
+  "vraag": "Wat is het verschil tussen protonen- en fotontherapie?",
+  "opties": [
+   "Protonen geven hun dosis af in een Braggpiek, waarna er geen dosis meer achter de tumor is.",
+   "Protontherapie is goedkoper.",
+   "Protonen doden tumorcellen via een volledig ander mechanisme.",
+   "Fotonen geven enkel indirecte en protonen enkel directe schade."
+  ],
+  "juist": 0,
+  "waarom": [
+   "Juist: Dit spaart het weefsel achter de tumor.",
+   "Fout: Protontherapie is duurder (cyclotron, gantry).",
+   "Fout: Het werkingsmechanisme (DNA-schade) is hetzelfde.",
+   "Fout: Beide veroorzaken vooral DNA-schade via ionisatie; dit is niet het onderscheid."
+  ],
+  "onzeker": false,
+  "klassieker": 2,
+  "bron": "H7 › Protontherapie",
+  "teControleren": false,
+  "sectie": "on7-protontherapie"
+ },
+ {
+  "id": "on-ex-z2-052",
+  "set": "huidig",
+  "herkomst": "Z2 nr. 52",
+  "jaar": 2026,
+  "hoofdstuk": 7,
+  "kop": "De 6 R's van de radiobiologie *(studietip)*",
+  "soort": "stelling",
+  "type": "mc",
+  "vraag": "Wat is juist over fractionatie bij radiotherapie?",
+  "opties": [
+   "Fractionatie laat reoxygenatie toe.",
+   "Kankercellen herstellen sneller dan gezonde cellen.",
+   "Lage-LET-straling geeft meer schade dan hoge-LET-straling.",
+   "Hoe langer de totale behandelduur, hoe beter, want dan is er minder repopulatie.",
+   "Fractionatie vermindert het herstel van gezond weefsel."
+  ],
+  "juist": 0,
+  "waarom": [
+   "Juist: Hypoxische tumorcellen krijgen tussen de fracties opnieuw zuurstof.",
+   "Fout: Tumoren herstellen schade slechter; dat maakt fractioneren nuttig.",
+   "Fout: Hoge LET geeft geclusterde, moeilijk herstelbare schade en meer effect per Gy.",
+   "Fout: Een lange duur geeft meer repopulatie van de tumor.",
+   "Fout: Fractionatie laat net herstel van gezond weefsel toe."
+  ],
+  "onzeker": false,
+  "klassieker": 6,
+  "bron": "H7 › De 6 R's van de radiobiologie",
+  "teControleren": false,
+  "sectie": "on7-6-r-s-radiobiologie"
+ },
+ {
+  "id": "on-ex-z2-053",
+  "set": "huidig",
+  "herkomst": "Z2 nr. 53",
+  "jaar": 2026,
+  "hoofdstuk": 8,
+  "kop": "Principes van geneesmiddelen in de oncologie",
+  "soort": "begrip",
+  "type": "mc",
+  "vraag": "Wat betekent concomitante chemotherapie bij radiotherapie?",
+  "opties": [
+   "Chemotherapie op hetzelfde moment als de radiotherapie.",
+   "Chemotherapie vóór de radiotherapie.",
+   "Chemotherapie en radiotherapie afwisselend.",
+   "Chemotherapie na afloop van de radiotherapie."
+  ],
+  "juist": 0,
+  "waarom": [
+   "Juist: Radiosensitisatie door gelijktijdige toediening.",
+   "Fout: Dat is inductie- of neoadjuvante chemotherapie.",
+   "Fout: Dat is sequentieel, niet gelijktijdig.",
+   "Fout: Dat is adjuvante chemotherapie."
+  ],
+  "onzeker": false,
+  "klassieker": 1,
+  "bron": "H8 › Principes van geneesmiddelen in de oncologie",
+  "teControleren": false,
+  "sectie": "on8-principes-geneesmiddelen-oncologie"
+ },
+ {
+  "id": "on-ex-z2-054",
+  "set": "huidig",
+  "herkomst": "Z2 nr. 54",
+  "jaar": 2026,
+  "hoofdstuk": 7,
+  "kop": "Radionuclidentherapie en theranostiek",
+  "soort": "begrip",
+  "type": "mc",
+  "vraag": "Wat betekent theranostiek?",
+  "opties": [
+   "De combinatie van diagnostiek en therapie met één vector.",
+   "Het gebruik van thermische energie als behandeling.",
+   "Een diagnose- en therapiemolecule met telkens een andere vector.",
+   "Het combineren van chemotherapie met radiotherapie."
+  ],
+  "juist": 0,
+  "waarom": [
+   "Juist: Bv. een ligand gelabeld met Ga-68 voor PET en met Lu-177 voor therapie.",
+   "Fout: Dat is hyperthermie.",
+   "Fout: Het principe is net één vector die doelwit toont én behandelt.",
+   "Fout: Dat is chemoradiotherapie."
+  ],
+  "onzeker": false,
+  "klassieker": 1,
+  "bron": "H7 › Radionuclidentherapie en theranostiek",
+  "teControleren": false,
+  "sectie": "on7-radionuclidentherapie-theranostiek"
+ },
+ {
+  "id": "on-ex-z2-055",
+  "set": "huidig",
+  "herkomst": "Z2 nr. 55",
+  "jaar": 2026,
+  "hoofdstuk": 8,
+  "kop": "Cytotoxische chemotherapie",
+  "soort": "begrip",
+  "type": "mc",
+  "vraag": "Wat is serendipiteit bij de ontdekking van geneesmiddelen?",
+  "opties": [
+   "Een geneesmiddel dat bij toeval ontdekt werd tijdens het bestuderen van iets anders.",
+   "Een geneesmiddel dat ontwikkeld werd door screening van mutaties.",
+   "Een geneesmiddel ontdekt met kennis van een pathway (bv. PI3K).",
+   "Een geneesmiddel afkomstig van een biologisch agens."
+  ],
+  "juist": 0,
+  "waarom": [
+   "Juist: Bv. stikstofmosterd uit yperiet.",
+   "Fout: Dat is rationele, genomische ontwikkeling.",
+   "Fout: Dat is doelgericht ontwerp.",
+   "Fout: Dat is een natuurproduct of biologisch middel, niet toeval."
+  ],
+  "onzeker": false,
+  "klassieker": 1,
+  "bron": "H8 › Cytotoxische chemotherapie",
+  "teControleren": false,
+  "sectie": "on8-cytotoxische-chemotherapie"
+ },
+ {
+  "id": "on-ex-z2-056",
+  "set": "huidig",
+  "herkomst": "Z2 nr. 56",
+  "jaar": 2026,
+  "hoofdstuk": 8,
+  "kop": "De klassen",
+  "soort": "begrip",
+  "type": "mc",
+  "vraag": "Alkylerende middelen binden covalent aan welke DNA-base?",
+  "opties": [
+   "Guanine (N7).",
+   "Uracil.",
+   "Thymine.",
+   "Adenine.",
+   "Cytosine."
+  ],
+  "juist": 0,
+  "waarom": [
+   "Juist: Crosslinking en strengbreuken.",
+   "Fout: Uracil zit in RNA, niet in DNA.",
+   "Fout: Niet het voornaamste doelwit.",
+   "Fout: Niet het voornaamste doelwit.",
+   "Fout: Niet het voornaamste doelwit."
+  ],
+  "onzeker": false,
+  "klassieker": 1,
+  "bron": "H8 › De klassen",
+  "teControleren": false,
+  "sectie": "on8-klassen"
+ },
+ {
+  "id": "on-ex-z2-057",
+  "set": "huidig",
+  "herkomst": "Z2 nr. 57",
+  "jaar": 2026,
+  "hoofdstuk": 8,
+  "kop": "Modellen van tumorgroei en chemosensitiviteit",
+  "soort": "begrip",
+  "type": "mc",
+  "vraag": "De therapeutische index van geneesmiddel A is groter dan die van geneesmiddel B. Wat betekent dat?",
+  "opties": [
+   "De verhouding tussen de maximaal getolereerde en de minimaal effectieve dosis is groter voor A.",
+   "Het absolute verschil tussen die doses is groter voor A.",
+   "Het absolute verschil tussen die doses is kleiner voor A.",
+   "De verhouding is kleiner voor A."
+  ],
+  "juist": 0,
+  "waarom": [
+   "Juist: Index = MTD / minimaal effectieve dosis, een ratio.",
+   "Fout: Het is een verhouding, geen absoluut verschil.",
+   "Fout: Idem.",
+   "Fout: Een grotere index betekent een bredere veiligheidsmarge."
+  ],
+  "onzeker": false,
+  "klassieker": 1,
+  "bron": "H8 › Modellen van tumorgroei en chemosensitiviteit",
+  "teControleren": false,
+  "sectie": "on8-modellen-tumorgroei-chemosensitiviteit"
+ },
+ {
+  "id": "on-ex-z2-058",
+  "set": "huidig",
+  "herkomst": "Z2 nr. 58",
+  "jaar": 2026,
+  "hoofdstuk": 8,
+  "kop": "Doelgerichte therapie",
+  "soort": "situatie",
+  "type": "mc",
+  "vraag": "Tot welke klasse behoort lazertinib?",
+  "opties": [
+   "Tyrosinekinaseremmer (EGFR-TKI).",
+   "mTOR-remmer.",
+   "PI3K-remmer.",
+   "Oestrogeenreceptorremmer."
+  ],
+  "juist": 0,
+  "waarom": [
+   "Juist: De uitgang -tinib wijst op een TKI.",
+   "Fout: Dat zijn de -olimus-middelen.",
+   "Fout: Dat zijn de -lisib-middelen.",
+   "Fout: Hormonale middelen eindigen anders (bv. tamoxifen, fulvestrant)."
+  ],
+  "onzeker": false,
+  "klassieker": 1,
+  "bron": "H8 › Doelgerichte therapie",
+  "teControleren": false,
+  "sectie": "on8-doelgerichte-therapie"
+ },
+ {
+  "id": "on-ex-z2-059",
+  "set": "huidig",
+  "herkomst": "Z2 nr. 59",
+  "jaar": 2026,
+  "hoofdstuk": 8,
+  "kop": "Monoclonale antistoffen",
+  "soort": "mechanisme",
+  "type": "mc",
+  "vraag": "Waarom maakt men een antilichaam-geneesmiddelconjugaat?",
+  "opties": [
+   "Het antilichaam brengt het geneesmiddel in hoge concentratie dicht bij de tumor.",
+   "Om de werking van het geneesmiddel te stoppen.",
+   "Om het effect van het geneesmiddel te verlengen.",
+   "Om de antistof beter te laten opnemen."
+  ],
+  "juist": 0,
+  "waarom": [
+   "Juist: De payload komt na internalisatie intracellulair vrij en spaart gezond weefsel.",
+   "Fout: Het doel is gerichte afgifte.",
+   "Fout: Het gaat om selectiviteit, niet om duur.",
+   "Fout: Het is net het geneesmiddel dat naar de tumor getransporteerd wordt."
+  ],
+  "onzeker": false,
+  "klassieker": 2,
+  "bron": "H8 › Monoclonale antistoffen",
+  "teControleren": false,
+  "sectie": "on8-monoclonale-antistoffen"
+ },
+ {
+  "id": "on-ex-z2-060",
+  "set": "huidig",
+  "herkomst": "Z2 nr. 60",
+  "jaar": 2026,
+  "hoofdstuk": 8,
+  "kop": "Immuuncheckpointremmers *(studietip)*",
+  "soort": "begrip",
+  "type": "mc",
+  "vraag": "Tot welke groep behoren PD-1-remmers?",
+  "opties": [
+   "Immuuncheckpointinhibitoren.",
+   "Chemotherapie.",
+   "Radiotherapie.",
+   "Bispecifieke T-cel engagers."
+  ],
+  "juist": 0,
+  "waarom": [
+   "Juist: Ze halen de rem op de T-cel weg (bv. nivolumab, pembrolizumab).",
+   "Fout: Het zijn antistoffen, geen cytotoxica.",
+   "Fout: Geen straling.",
+   "Fout: Die binden tumorantigen en CD3; PD-1-remmers zijn ongeconjugeerde antistoffen."
+  ],
+  "onzeker": false,
+  "klassieker": 1,
+  "bron": "H8 › Immuuncheckpointremmers",
+  "teControleren": false,
+  "sectie": "on8-immuuncheckpointremmers"
+ },
+ {
+  "id": "on-ex-z2-061",
+  "set": "huidig",
+  "herkomst": "Z2 nr. 61",
+  "jaar": 2026,
+  "hoofdstuk": 8,
+  "kop": "Receptortyrosinekinasen (RTK) en hun remmers *(typevoorbeelden)*",
+  "soort": "begrip",
+  "type": "mc",
+  "vraag": "Wat is een NTRK-fusie?",
+  "opties": [
+   "Een tumor-agnostische genfusie die bij veel tumortypes voorkomt, maar met lage frequentie.",
+   "Een samenwerking tussen bepaalde ziekenhuizen.",
+   "Een combinatie van geneesmiddelen.",
+   "Een resistentiemutatie in EGFR."
+  ],
+  "juist": 0,
+  "waarom": [
+   "Juist: Behandeling: larotrectinib; screening nodig.",
+   "Fout: Onzin; het is een genetische afwijking.",
+   "Fout: Het is een molecuul-afwijking.",
+   "Fout: T790M is de EGFR-resistentiemutatie."
+  ],
+  "onzeker": false,
+  "klassieker": 1,
+  "bron": "H8 › Receptortyrosinekinasen (RTK) en hun remmers *(typevoorbeelden)*",
+  "teControleren": false,
+  "sectie": "on8-receptortyrosinekinasen-hun-remmers"
+ },
+ {
+  "id": "on-ex-z2-062",
+  "set": "huidig",
+  "herkomst": "Z2 nr. 62",
+  "jaar": 2026,
+  "hoofdstuk": 8,
+  "kop": "Receptortyrosinekinasen (RTK) en hun remmers *(typevoorbeelden)*",
+  "soort": "situatie",
+  "type": "mc",
+  "vraag": "Welk middel kan arteriële hypertensie veroorzaken?",
+  "opties": [
+   "Een oestrogeenantagonist.",
+   "Een anti-VEGF-middel (bevacizumab, VEGFR-TKI's).",
+   "Een immuuncheckpointremmer.",
+   "Een telomeraseremmer.",
+   "Een somatostatine-analoog."
+  ],
+  "juist": 1,
+  "waarom": [
+   "Fout: Geen typische oorzaak van hypertensie.",
+   "Juist: Hypertensie is een klassieke nevenwerking, tot PRES.",
+   "Fout: Geeft auto-immune nevenwerkingen (colitis, hepatitis, ...).",
+   "Fout: Geen typisch effect op de bloeddruk.",
+   "Fout: Gebruikt voor het carcinoïdsyndroom; geen hypertensie."
+  ],
+  "onzeker": false,
+  "klassieker": 1,
+  "bron": "H8 › Receptortyrosinekinasen (RTK) en hun remmers *(typevoorbeelden)*",
+  "teControleren": false,
+  "sectie": "on8-receptortyrosinekinasen-hun-remmers"
+ },
+ {
+  "id": "on-ex-z2-063",
+  "set": "huidig",
+  "herkomst": "Z2 nr. 63",
+  "jaar": 2026,
+  "hoofdstuk": 8,
+  "kop": "Eindpunten in fase III en surrogaten",
+  "soort": "studie",
+  "type": "mc",
+  "vraag": "Een nieuw geneesmiddel wordt bij de diagnose gegeven aan patiënten met een vaak al gemetastaseerde tumor; de nevenwerkingen zijn draaglijk voor 90 %. De onderzoekers willen de werking bij start van de behandeling kennen. Welk primair eindpunt kiezen ze in de fase III-studie?",
+  "opties": [
+   "Progressievrije overleving.",
+   "Tijd tot volgende behandeling.",
+   "Tijd tot herval.",
+   "Totale overleving.",
+   "Kwaliteit van leven."
+  ],
+  "juist": 3,
+  "waarom": [
+   "Fout: Een surrogaat-eindpunt; niet het reële eindpunt.",
+   "Fout: Surrogaat.",
+   "Fout: Surrogaat.",
+   "Juist: Het reële eindpunt van een fase III-studie.",
+   "Fout: Kan primair zijn als comfort het doel is, maar dat is niet gesteld."
+  ],
+  "onzeker": true,
+  "klassieker": 2,
+  "bron": "H8 › Eindpunten in fase III en surrogaten",
+  "teControleren": true,
+  "sectie": "on8-eindpunten-fase-iii-surrogaten"
+ },
+ {
+  "id": "on-ex-z2-064",
+  "set": "huidig",
+  "herkomst": "Z2 nr. 64",
+  "jaar": 2026,
+  "hoofdstuk": 8,
+  "kop": "Beoordeling van de respons: RECIST 1.1 *(studietip)*",
+  "soort": "casus",
+  "type": "mc",
+  "vraag": "Een vrouw met borstkanker krijgt chemotherapie. Na 3 cycli zijn de letsels kleiner. Na 6 cycli zijn de letsels niet meer veranderd, maar er zijn twee nieuwe letsels. Wat is de respons volgens RECIST?",
+  "opties": [
+   "Stabiele ziekte.",
+   "Partiële respons.",
+   "Complete respons.",
+   "Progressieve ziekte."
+  ],
+  "juist": 3,
+  "waarom": [
+   "Fout: Nieuwe letsels sluiten stabiele ziekte uit.",
+   "Fout: Een partiële respons vereist ≥ 30 % krimp zonder nieuwe letsels.",
+   "Fout: Niet alle tumor is verdwenen.",
+   "Juist: Nieuwe letsels zijn op zich PD, ongeacht de rest."
+  ],
+  "onzeker": false,
+  "klassieker": 2,
+  "bron": "H8 › Beoordeling van de respons: RECIST 1.1",
+  "teControleren": false,
+  "sectie": "on8-beoordeling-respons-recist-1"
+ },
+ {
+  "id": "on-ex-z2-065",
+  "set": "huidig",
+  "herkomst": "Z2 nr. 65",
+  "jaar": 2025,
+  "hoofdstuk": 8,
+  "kop": "Beoordeling van de respons: RECIST 1.1 *(studietip)*",
+  "soort": "begrip",
+  "type": "mc",
+  "vraag": "Wat is het clinical benefit (de clinical benefit rate)?",
+  "opties": [
+   "CR + PR + SD.",
+   "Enkel CR.",
+   "CR + PR.",
+   "Enkel SD."
+  ],
+  "juist": 0,
+  "waarom": [
+   "Juist: Alle patiënten bij wie de ziekte niet progressief is.",
+   "Fout: Dit is de complete responsrate.",
+   "Fout: Dit is de responsrate.",
+   "Fout: Stabiele ziekte alleen is slechts een deel."
+  ],
+  "onzeker": false,
+  "klassieker": 3,
+  "bron": "H8 › Beoordeling van de respons: RECIST 1.1",
+  "teControleren": false,
+  "sectie": "on8-beoordeling-respons-recist-1"
+ },
+ {
+  "id": "on-ex-z2-066",
+  "set": "huidig",
+  "herkomst": "Z2 nr. 66",
+  "jaar": 2026,
+  "hoofdstuk": 8,
+  "kop": "Toxiciteitsscore: NCI-CTC *(studietip)*",
+  "soort": "stelling",
+  "type": "mc",
+  "vraag": "Welke uitspraak over RECIST en toxiciteit klopt?",
+  "opties": [
+   "RECIST beoordeelt de tumorrespons (max. 5 target lesions, max. 2 per orgaan); toxiciteit meet je met NCI-CTC(AE).",
+   "Toxiciteit meet je met RECIST.",
+   "RECIST laat tot 5 target lesions per orgaan toe.",
+   "De Karnofsky-score is een beslisregel om een therapie toe te kennen of te weigeren."
+  ],
+  "juist": 0,
+  "waarom": [
+   "Juist: Twee aparte systemen: respons versus toxiciteit.",
+   "Fout: RECIST meet tumorrespons.",
+   "Fout: Het is maximaal 5 in totaal en 2 per orgaan.",
+   "Fout: Ze beschrijft functioneren, geen beslisregel op zich."
+  ],
+  "onzeker": false,
+  "klassieker": 3,
+  "bron": "H8 › Toxiciteitsscore: NCI-CTC",
+  "teControleren": false,
+  "sectie": "on8-toxiciteitsscore-nci-ctc"
+ },
+ {
+  "id": "on-ex-z2-067",
+  "set": "huidig",
+  "herkomst": "Z2 nr. 67",
+  "jaar": 2026,
+  "hoofdstuk": 8,
+  "kop": "Myelosuppressie en hematopoëtische groeifactoren",
+  "soort": "stelling",
+  "type": "mc",
+  "vraag": "Waarom geeft men G-CSF bij chemotherapie?",
+  "opties": [
+   "Om het risico op neutropene koorts te verlagen.",
+   "Om de diepte en duur van de neutropenie te verminderen.",
+   "Om de chemotherapie volgens schema en met voldoende dosisintensiteit te kunnen geven.",
+   "Om neutropene koorts volledig te voorkomen.",
+   "Alle redenen die onder de eerste drie staan."
+  ],
+  "juist": 4,
+  "waarom": [
+   "Fout: Waar, maar niet de enige reden.",
+   "Fout: Waar, maar niet de enige reden.",
+   "Fout: Waar, maar niet de enige reden.",
+   "Fout: G-CSF verlaagt het risico, maar voorkomt het niet volledig.",
+   "Juist: G-CSF verlaagt het risico op neutropene koorts, verkort en verzacht de neutropenie en laat chemotherapie volgens plan toe."
+  ],
+  "onzeker": false,
+  "klassieker": 2,
+  "bron": "H8 › Myelosuppressie en hematopoëtische groeifactoren",
+  "teControleren": false,
+  "sectie": "on8-myelosuppressie-hematopoetische-groeifactoren"
+ },
+ {
+  "id": "on-ex-z2-068",
+  "set": "huidig",
+  "herkomst": "Z2 nr. 68",
+  "jaar": 2026,
+  "hoofdstuk": 8,
+  "kop": "Botversterkers",
+  "soort": "situatie",
+  "type": "mc",
+  "vraag": "Welk geneesmiddel kan osteonecrose van de kaak geven?",
+  "opties": [
+   "Cetuximab.",
+   "Trastuzumab.",
+   "Botversterkers (bisfosfonaten, denosumab).",
+   "Imatinib."
+  ],
+  "juist": 2,
+  "waarom": [
+   "Fout: Geeft acneïforme rash en infusiereacties.",
+   "Fout: Geeft cardiotoxiciteit.",
+   "Juist: Osteonecrose van de kaak, vooral na tandingrepen.",
+   "Fout: Geeft o.a. periorbitaal oedeem."
+  ],
+  "onzeker": false,
+  "klassieker": 1,
+  "bron": "H8 › Botversterkers",
+  "teControleren": false,
+  "sectie": "on8-botversterkers"
+ },
+ {
+  "id": "on-ex-z2-069",
+  "set": "huidig",
+  "herkomst": "Z2 nr. 69",
+  "jaar": 2026,
+  "hoofdstuk": 8,
+  "kop": "Misselijkheid en braken (CINV)",
+  "soort": "casus",
+  "type": "mc",
+  "vraag": "Een patiënt heeft misselijkheid in de dagen na de chemotherapie (uitgestelde fase). Wat is een goede keuze?",
+  "opties": [
+   "Een steroïd (dexamethason) of olanzapine.",
+   "Enkel een 5-HT3-antagonist.",
+   "Een benzodiazepine als eerste keuze.",
+   "Loperamide."
+  ],
+  "juist": 0,
+  "waarom": [
+   "Juist: Werkzaam in de acute én uitgestelde fase.",
+   "Fout: 5-HT3-antagonisten werken vooral acuut.",
+   "Fout: Dit is vooral voor anticipatoire misselijkheid.",
+   "Fout: Dat is voor diarree, niet voor misselijkheid."
+  ],
+  "onzeker": false,
+  "klassieker": 1,
+  "bron": "H8 › Misselijkheid en braken (CINV)",
+  "teControleren": false,
+  "sectie": "on8-misselijkheid-braken"
+ },
+ {
+  "id": "on-ex-z2-070",
+  "set": "huidig",
+  "herkomst": "Z2 nr. 70",
+  "jaar": 2026,
+  "hoofdstuk": 9,
+  "kop": "Integratieve oncologie (IO)",
+  "soort": "begrip",
+  "type": "mc",
+  "vraag": "Wat is integratieve oncologie?",
+  "opties": [
+   "De combinatie van klassieke behandeling met leefstijl en wetenschappelijk onderbouwde complementaire therapie, persoonlijk en veilig.",
+   "Complementaire therapie als vervanging van de klassieke behandeling.",
+   "Een benadering gericht enkel op de ziekte.",
+   "Alternatieve therapie zonder klassieke behandeling."
+  ],
+  "juist": 0,
+  "waarom": [
+   "Juist: Samen met de klassieke behandeling, gericht op de zieke.",
+   "Fout: Dat is alternatieve geneeskunde.",
+   "Fout: IO verschuift van 'de ziekte' naar 'de zieke'.",
+   "Fout: Alternatief = in plaats van."
+  ],
+  "onzeker": false,
+  "klassieker": 2,
+  "bron": "H9 › Integratieve oncologie (IO)",
+  "teControleren": false,
+  "sectie": "on9-integratieve-oncologie"
+ },
+ {
+  "id": "on-ex-z2-071",
+  "set": "huidig",
+  "herkomst": "Z2 nr. 71",
+  "jaar": 2026,
+  "hoofdstuk": 9,
+  "kop": "Symptomen: vermoeidheid, pijn, angst, slapeloosheid",
+  "soort": "stelling",
+  "type": "mc",
+  "vraag": "Welke behandeling is de beste bewezen aanpak van slapeloosheid bij kankerpatiënten?",
+  "opties": [
+   "Cognitieve gedragstherapie voor insomnie (CGT-I).",
+   "Melatonine.",
+   "Lichttherapie.",
+   "Slaapmedicatie met benzodiazepines."
+  ],
+  "juist": 0,
+  "waarom": [
+   "Juist: Richt zich op gedachten en gedragingen die slapeloosheid in stand houden.",
+   "Fout: Niet de best bewezen behandeling.",
+   "Fout: Niet de eerste keuze.",
+   "Fout: Niet de eerste keuze; gedragstherapie is beter onderbouwd."
+  ],
+  "onzeker": false,
+  "klassieker": 1,
+  "bron": "H9 › Symptomen: vermoeidheid, pijn, angst, slapeloosheid",
+  "teControleren": false,
+  "sectie": "on9-symptomen-vermoeidheid-pijn-angst"
+ },
+ {
+  "id": "on-ex-z2-072",
+  "set": "huidig",
+  "herkomst": "Z2 nr. 72",
+  "jaar": 2026,
+  "hoofdstuk": 7,
+  "kop": "Radionuclidentherapie en theranostiek",
+  "soort": "begrip",
+  "type": "mc",
+  "vraag": "Welke beeldvorming wordt in de eerste plaats functioneel of moleculair genoemd en toont metabole processen?",
+  "opties": [
+   "PET.",
+   "MRI.",
+   "Echografie.",
+   "Röntgen.",
+   "CT."
+  ],
+  "juist": 0,
+  "waarom": [
+   "Juist: FDG toont glucose-opname (Warburg-effect).",
+   "Fout: Primair anatomisch.",
+   "Fout: Primair anatomisch.",
+   "Fout: Primair anatomisch.",
+   "Fout: Primair anatomisch."
+  ],
+  "onzeker": false,
+  "klassieker": 1,
+  "bron": "H7 › Radionuclidentherapie en theranostiek",
+  "teControleren": false,
+  "marker": "aanvulling",
+  "sectie": "on7-radionuclidentherapie-theranostiek"
+ },
+ {
+  "id": "on-ex-z2-073",
+  "set": "huidig",
+  "herkomst": "Z2 nr. 73",
+  "jaar": 2026,
+  "hoofdstuk": 7,
+  "kop": "",
+  "soort": "mechanisme",
+  "type": "mc",
+  "vraag": "Waarom is MRI heel goed voor stadiëring?",
+  "opties": [
+   "Ze geeft 3D-beelden met zeer goed contrast tussen weke weefsels.",
+   "Het onderzoek duurt enkele seconden.",
+   "Ze is zeer goedkoop en overal beschikbaar.",
+   "Er zijn geen contra-indicaties bij metalen.",
+   "Ze gebruikt X-stralen met lage stralingsbelasting."
+  ],
+  "juist": 0,
+  "waarom": [
+   "Juist: Dit en de afwezigheid van ioniserende straling zijn de troeven.",
+   "Fout: Een MRI duurt veel langer dan een CT.",
+   "Fout: MRI is duur en minder wijd beschikbaar.",
+   "Fout: Pacemakers en sommige metalen zijn contra-indicaties.",
+   "Fout: MRI gebruikt magneetvelden en radiogolven, geen X-stralen."
+  ],
+  "onzeker": false,
+  "klassieker": 1,
+  "bron": "H7 › aanvulling (beeldvorming, les 6)",
+  "teControleren": false,
+  "marker": "aanvulling",
+  "sectie": ""
+ },
+ {
+  "id": "on-ex-z2-074",
+  "set": "huidig",
+  "herkomst": "Z2 nr. 74",
+  "jaar": 2026,
+  "hoofdstuk": 7,
+  "kop": "",
+  "soort": "begrip",
+  "type": "mc",
+  "vraag": "Wat is een nadeel van echografie?",
+  "opties": [
+   "Ze is niet bruikbaar om bot en lucht in beeld te brengen.",
+   "Het beeld is altijd 2D met slecht contrast van weke weefsels.",
+   "Een pacemaker is een contra-indicatie.",
+   "Er is een risico op perforatie."
+  ],
+  "juist": 0,
+  "waarom": [
+   "Juist: Geluid wordt daar gereflecteerd.",
+   "Fout: Echo heeft een goed contrast voor weke weefsels.",
+   "Fout: Dat geldt voor MRI.",
+   "Fout: Dat is een risico van endoscopie."
+  ],
+  "onzeker": false,
+  "klassieker": 1,
+  "bron": "H7 › aanvulling (beeldvorming, les 6)",
+  "teControleren": false,
+  "marker": "aanvulling",
+  "sectie": ""
+ },
+ {
+  "id": "on-ex-z2-075",
+  "set": "huidig",
+  "herkomst": "Z2 nr. 75",
+  "jaar": 2026,
+  "hoofdstuk": 7,
+  "kop": "Fysica: ioniserende straling",
+  "soort": "begrip",
+  "type": "mc",
+  "vraag": "Wat betekent ALARA?",
+  "opties": [
+   "As low as reasonably achievable: de stralingsdosis zo laag als redelijkerwijs haalbaar.",
+   "Always low and radioactively active.",
+   "As large as reasonably allowed.",
+   "Alle lage activiteit voor risicopatiënten."
+  ],
+  "juist": 0,
+  "waarom": [
+   "Juist: Principe van stralingsbescherming.",
+   "Fout: Verzonnen.",
+   "Fout: Net het tegenovergestelde.",
+   "Fout: Verzonnen."
+  ],
+  "onzeker": false,
+  "klassieker": 1,
+  "bron": "H7 › Fysica: ioniserende straling",
+  "teControleren": false,
+  "marker": "aanvulling",
+  "sectie": "on7-fysica-ioniserende-straling"
+ },
+ {
+  "id": "on-ex-z2-076",
+  "set": "huidig",
+  "herkomst": "Z2 nr. 76",
+  "jaar": 2026,
+  "hoofdstuk": 7,
+  "kop": "Radionuclidentherapie en theranostiek",
+  "soort": "begrip",
+  "type": "mc",
+  "vraag": "Wat is een nadeel van SPECT ten opzichte van PET?",
+  "opties": [
+   "SPECT heeft een lagere resolutie.",
+   "SPECT is duurder.",
+   "SPECT heeft een kortere halfwaardetijd.",
+   "PET is breder beschikbaar dan SPECT."
+  ],
+  "juist": 0,
+  "waarom": [
+   "Juist: PET heeft een betere resolutie.",
+   "Fout: PET is doorgaans duurder.",
+   "Fout: Dit is geen kenmerkend nadeel.",
+   "Fout: SPECT is eerder breed beschikbaar; dit is geen nadeel van SPECT."
+  ],
+  "onzeker": false,
+  "klassieker": 1,
+  "bron": "H7 › Radionuclidentherapie en theranostiek",
+  "teControleren": false,
+  "marker": "aanvulling",
+  "sectie": "on7-radionuclidentherapie-theranostiek"
+ },
+ {
+  "id": "on-ex-z2-077",
+  "set": "huidig",
+  "herkomst": "Z2 nr. 77",
+  "jaar": 2026,
+  "hoofdstuk": 7,
+  "kop": "",
+  "soort": "begrip",
+  "type": "mc",
+  "vraag": "Welke beeldvormende techniek kan zowel diagnostisch als therapeutisch gebruikt worden?",
+  "opties": [
+   "Endoscopie (biopsie, resectie).",
+   "Virtuele endoscopie.",
+   "Capsule-endoscopie.",
+   "Röntgen.",
+   "Echografie buiten het lichaam."
+  ],
+  "juist": 0,
+  "waarom": [
+   "Juist: Je kan er letsels mee nemen en verwijderen.",
+   "Fout: Enkel beeldvorming op CT.",
+   "Fout: Enkel diagnostisch.",
+   "Fout: Enkel diagnostisch.",
+   "Fout: Enkel diagnostisch."
+  ],
+  "onzeker": false,
+  "klassieker": 1,
+  "bron": "H7 › aanvulling (beeldvorming, les 6)",
+  "teControleren": false,
+  "marker": "aanvulling",
+  "sectie": ""
+ },
+ {
+  "id": "on-ex-z2-078",
+  "set": "huidig",
+  "herkomst": "Z2 nr. 78",
+  "jaar": 2026,
+  "hoofdstuk": 7,
+  "kop": "Fysica: ioniserende straling",
+  "soort": "getal",
+  "type": "mc",
+  "vraag": "Welke bron geeft de hoogste effectieve stralingsdosis?",
+  "opties": [
+   "PET/CT.",
+   "CT-scan.",
+   "Een jaar natuurlijke achtergrondstraling.",
+   "Een vlucht New York-Brussel.",
+   "Röntgenfoto."
+  ],
+  "juist": 0,
+  "waarom": [
+   "Juist: Hoogste dosis van de lijst.",
+   "Fout: Lager dan PET/CT.",
+   "Fout: Lager.",
+   "Fout: Zeer laag.",
+   "Fout: Zeer laag."
+  ],
+  "onzeker": false,
+  "klassieker": 1,
+  "bron": "H7 › Fysica: ioniserende straling",
+  "teControleren": false,
+  "marker": "aanvulling",
+  "sectie": "on7-fysica-ioniserende-straling"
+ },
+ {
+  "id": "on-ex-jan26-leuven-open",
+  "set": "huidig",
+  "herkomst": "Leuven jan 2026",
+  "jaar": 2026,
+  "hoofdstuk": 5,
+  "kop": "Cytopathologie *(studietip)*",
+  "soort": "open",
+  "type": "open",
+  "vraag": "Wat is een cytologisch staal? Geef de voordelen en de nadelen.",
+  "opties": [],
+  "juist": null,
+  "waarom": [],
+  "punten": 8,
+  "puntenlijst": [
+   {
+    "punt": "Losse cellen of celgroepjes zonder architectuur (uitstrijkje, FNAC, vochtcytologie)",
+    "gewicht": 2
+   },
+   {
+    "punt": "Voordelen: minimaal invasief, veilig, snel, goedkoop",
+    "gewicht": 2
+   },
+   {
+    "punt": "Nadeel: geen architectuur, dus geen uitspraak over invasie",
+    "gewicht": 2
+   },
+   {
+    "punt": "Nadeel: weinig materiaal voor IHC/moleculair en meer fout-negatieven (tissue is the issue)",
+    "gewicht": 2
+   }
+  ],
+  "modelantwoord": "Een cytologisch staal bevat losse cellen zonder weefselarchitectuur. Voordelen: weinig ingrijpend, veilig, snel en goedkoop. Nadelen: geen beoordeling van invasie, weinig materiaal voor extra testen, hoger risico op fout-negatief; bij twijfel volgt een biopsie.",
+  "onzeker": false,
+  "klassieker": 1,
+  "bron": "H5 › Cytopathologie",
+  "teControleren": false,
+  "sectie": "on5-cytopathologie"
+ },
+ {
+  "id": "on-ex-jan26-leuven-01",
+  "set": "huidig",
+  "herkomst": "Leuven jan 2026",
+  "jaar": 2026,
+  "hoofdstuk": 5,
+  "kop": "Het pathologieverslag deel 4: stadiëring (TNM) *(studietip)*",
+  "soort": "zeker-fout",
+  "type": "mc",
+  "vraag": "Bij een patiënte met stadium III kanker: wat is zeker fout?",
+  "opties": [
+   "Ze heeft een metastase op afstand (TxNxM1).",
+   "Meer dan vier lokale lymfeklieren zijn aangetast, zonder afstandsmetastasen.",
+   "Minder dan drie lokale klieren zijn aangetast.",
+   "Er is geen metastase op afstand en er zijn aangetaste lokale klieren."
+  ],
+  "juist": 0,
+  "waarom": [
+   "Juist: M1 is altijd stadium IV.",
+   "Fout: Past bij stadium III.",
+   "Fout: Past bij stadium III (N ≥ 1, M0).",
+   "Fout: Dit is net de definitie van stadium III."
+  ],
+  "onzeker": false,
+  "klassieker": 2,
+  "bron": "H5 › Het pathologieverslag deel 4: stadiëring (TNM)",
+  "teControleren": false,
+  "sectie": "on5-pathologieverslag-deel-4-stadiering"
+ },
+ {
+  "id": "on-ex-jan26-leuven-02",
+  "set": "huidig",
+  "herkomst": "Leuven jan 2026",
+  "jaar": 2026,
+  "hoofdstuk": 5,
+  "kop": "Dysplasie en carcinoma in situ",
+  "soort": "casus",
+  "type": "mc",
+  "vraag": "Een letsel van 1,5 cm; biopsie van 4 mm toont hooggradige dysplasie, spinocellulair carcinoma in situ. Wat is juist?",
+  "opties": [
+   "Er is zeker geen lymfekliermetastase.",
+   "Bij excisie kan toch aantasting van het basaalmembraan gevonden worden.",
+   "Er is minstens matige atypie.",
+   "De tumor blijft beperkt tot het basale compartiment van de mucosa.",
+   "Alles is fout."
+  ],
+  "juist": 1,
+  "waarom": [
+   "Fout: Een biopsie is een steekproef; 'zeker' kan niet.",
+   "Juist: Sampling bias: elders in het letsel kan invasie zitten.",
+   "Fout: Uitspraak op celniveau; dubbelzinnig, studenten betwistten dit.",
+   "Fout: Bij in situ is de volledige epitheeldikte aangetast.",
+   "Fout: B is verdedigbaar."
+  ],
+  "onzeker": true,
+  "klassieker": 1,
+  "bron": "H5 › Dysplasie en carcinoma in situ",
+  "teControleren": true,
+  "sectie": "on5-dysplasie-carcinoma-situ"
+ },
+ {
+  "id": "on-ex-jan26-leuven-03",
+  "set": "huidig",
+  "herkomst": "Leuven jan 2026",
+  "jaar": 2026,
+  "hoofdstuk": 7,
+  "kop": "Hoe beschadigt straling een cel?",
+  "soort": "stelling",
+  "type": "mc",
+  "vraag": "Wat is juist over zuurstof bij radiotherapie?",
+  "opties": [
+   "Zuurstof fixeert de schade en maakt ze onherstelbaar.",
+   "Zuurstof beschermt tumoren tegen radiotherapie.",
+   "Zuurstof vermindert de DNA-schade.",
+   "Zuurstof speelt geen rol."
+  ],
+  "juist": 0,
+  "waarom": [
+   "Juist: Peroxidevorming op het DNA-radicaal.",
+   "Fout: Hypoxie beschermt, zuurstof sensitiseert.",
+   "Fout: Zonder O₂ is herstel mogelijk.",
+   "Fout: OER 2,5-3."
+  ],
+  "onzeker": false,
+  "klassieker": 2,
+  "bron": "H7 › Hoe beschadigt straling een cel?",
+  "teControleren": false,
+  "sectie": "on7-hoe-beschadigt-straling-cel"
+ },
+ {
+  "id": "on-ex-jan26-leuven-04",
+  "set": "huidig",
+  "herkomst": "Leuven jan 2026",
+  "jaar": 2026,
+  "hoofdstuk": 5,
+  "kop": "Het pathologieverslag deel 1: wat is een tumor? (tumortype) *(studietip)*",
+  "soort": "begrip",
+  "type": "mc",
+  "vraag": "Wat zijn hypertrofie en hyperplasie?",
+  "opties": [
+   "Hypertrofie: groter celvolume; hyperplasie: meer cellen.",
+   "Hypertrofie: meer cellen; hyperplasie: groter volume.",
+   "Hypertrofie: groter volume; hyperplasie: meer abnormale cellen.",
+   "Hypertrofie: afname van het volume; hyperplasie: toename van het aantal cellen"
+  ],
+  "juist": 0,
+  "waarom": [
+   "Juist: Beide gecontroleerd en reactief.",
+   "Fout: Verwisseld.",
+   "Fout: Abnormale cellen = dysplasie/neoplasie.",
+   "Fout: Afname van volume heet atrofie."
+  ],
+  "onzeker": false,
+  "klassieker": 1,
+  "bron": "H5 › Het pathologieverslag deel 1: wat is een tumor? (tumortype)",
+  "teControleren": false,
+  "sectie": "on5-pathologieverslag-deel-1-wat"
+ },
+ {
+  "id": "on-ex-jan26-leuven-05",
+  "set": "huidig",
+  "herkomst": "Leuven jan 2026",
+  "jaar": 2026,
+  "hoofdstuk": 8,
+  "kop": "De klassen",
+  "soort": "begrip",
+  "type": "mc",
+  "vraag": "Aan welke base bindt een alkylerend middel (via N7)?",
+  "opties": [
+   "Guanine",
+   "Uracil",
+   "Thymine",
+   "Adenine",
+   "Cytosine"
+  ],
+  "juist": 0,
+  "waarom": [
+   "Juist: N7 van guanine is het doelwit.",
+   "Fout: Zit in RNA.",
+   "Fout: Niet het hoofddoelwit.",
+   "Fout: Niet het hoofddoelwit.",
+   "Fout: Niet het hoofddoelwit."
+  ],
+  "onzeker": false,
+  "klassieker": 1,
+  "bron": "H8 › De klassen",
+  "teControleren": false,
+  "sectie": "on8-klassen"
+ },
+ {
+  "id": "on-ex-jan26-leuven-06",
+  "set": "huidig",
+  "herkomst": "Leuven jan 2026",
+  "jaar": 2026,
+  "hoofdstuk": 5,
+  "kop": "Het pathologieverslag deel 1: wat is een tumor? (tumortype) *(studietip)*",
+  "soort": "begrip",
+  "type": "mc",
+  "vraag": "Wat is de definitie van een hamartoom?",
+  "opties": [
+   "Karikaturale verhouding van normaal aanwezige weefselcomponenten.",
+   "Karikaturale verhouding van componenten uit verschillende kiembladen.",
+   "Karikaturale verhouding van componenten uit één kiemblad.",
+   "Karikaturale verhouding van abnormaal aanwezige componenten."
+  ],
+  "juist": 0,
+  "waarom": [
+   "Juist: Goedaardige foute mengverhouding.",
+   "Fout: Teratoom.",
+   "Fout: Niet de definitie.",
+   "Fout: Choristoom (ectopie)."
+  ],
+  "onzeker": false,
+  "klassieker": 2,
+  "bron": "H5 › Het pathologieverslag deel 1: wat is een tumor? (tumortype)",
+  "teControleren": false,
+  "sectie": "on5-pathologieverslag-deel-1-wat"
+ },
+ {
+  "id": "on-ex-jan26-leuven-07",
+  "set": "huidig",
+  "herkomst": "Leuven jan 2026",
+  "jaar": 2026,
+  "hoofdstuk": 5,
+  "kop": "Het fenotype, op weefsel- en celniveau",
+  "soort": "stelling",
+  "type": "mc",
+  "vraag": "Welke beschrijving past bij een kwaadaardige tumor?",
+  "opties": [
+   "Slecht begrensd, niet omkapseld, necrose, pleomorfie, anisokaryose, perineurale invasie.",
+   "Slecht begrensd, niet omkapseld, necrose, geen pleomorfie, geen anisokaryose.",
+   "Goed begrensd, niet omkapseld, necrose, pleomorfie, anisokaryose.",
+   "Scherp begrensd, omkapseld, uniforme kernen"
+  ],
+  "juist": 0,
+  "waarom": [
+   "Juist: Volledig kwaadaardig beeld.",
+   "Fout: Anaplasie hoort erbij.",
+   "Fout: Kwaadaardig is slecht begrensd.",
+   "Fout: Beeld van een goedaardige tumor."
+  ],
+  "onzeker": false,
+  "klassieker": 1,
+  "bron": "H5 › Het fenotype, op weefsel- en celniveau",
+  "teControleren": false,
+  "sectie": "on5-fenotype-weefsel-celniveau"
+ },
+ {
+  "id": "on-ex-jan26-leuven-08",
+  "set": "huidig",
+  "herkomst": "Leuven jan 2026",
+  "jaar": 2026,
+  "hoofdstuk": 1,
+  "kop": "Kanker en leeftijd",
+  "soort": "situatie",
+  "type": "mc",
+  "vraag": "Welke tumor komt het meest voor bij studenten (jongvolwassenen)?",
+  "opties": [
+   "Lymfoom",
+   "Prostaatkanker",
+   "Colorectaal carcinoom",
+   "Chondrosarcoom"
+  ],
+  "juist": 0,
+  "waarom": [
+   "Juist: Hodgkinlymfoom is frequent bij AYA's.",
+   "Fout: Oudere mannen.",
+   "Fout: Oudere leeftijd.",
+   "Fout: Zeldzaam."
+  ],
+  "onzeker": false,
+  "klassieker": 1,
+  "bron": "H1 › Kanker en leeftijd",
+  "teControleren": false,
+  "sectie": "on1-kanker-leeftijd"
+ },
+ {
+  "id": "on-ex-jan26-leuven-09",
+  "set": "huidig",
+  "herkomst": "Leuven jan 2026",
+  "jaar": 2026,
+  "hoofdstuk": 2,
+  "kop": "Wat is een goede screeningstest?",
+  "soort": "stelling",
+  "type": "mc",
+  "vraag": "Wat is juist over een screeningstest voor vroege diagnose?",
+  "opties": [
+   "Nooit vals-positief.",
+   "Nooit vals-negatief.",
+   "Kan juiste resultaten geven.",
+   "Wordt voor heel veel ziekten gebruikt.",
+   "Is primaire preventie."
+  ],
+  "juist": 2,
+  "waarom": [
+   "Fout: Onmogelijk.",
+   "Fout: Onmogelijk.",
+   "Juist: Maar niet foutloos.",
+   "Fout: Slechts enkele tumoren.",
+   "Fout: Secundaire preventie."
+  ],
+  "onzeker": false,
+  "klassieker": 2,
+  "bron": "H2 › Wat is een goede screeningstest?",
+  "teControleren": false,
+  "sectie": "on2-wat-is-goede-screeningstest"
+ },
+ {
+  "id": "on-ex-jan26-leuven-10",
+  "set": "huidig",
+  "herkomst": "Leuven jan 2026",
+  "jaar": 2026,
+  "hoofdstuk": 1,
+  "kop": "De wereld en België in cijfers",
+  "soort": "situatie",
+  "type": "mc",
+  "vraag": "Welke kwaadaardige kanker komt zeldzaam voor bij vrouwen?",
+  "opties": [
+   "Pancreas",
+   "Long",
+   "Borst",
+   "Baarmoeder",
+   "Colorectaal"
+  ],
+  "juist": 0,
+  "waarom": [
+   "Juist: Zeldzaam, incidentie ≈ mortaliteit.",
+   "Fout: Top 3 bij vrouwen.",
+   "Fout: Meest frequent.",
+   "Fout: Frequenter dan pancreas.",
+   "Fout: Top 3."
+  ],
+  "onzeker": false,
+  "klassieker": 1,
+  "bron": "H1 › De wereld en België in cijfers",
+  "teControleren": true,
+  "sectie": "on1-wereld-belgie-cijfers"
+ },
+ {
+  "id": "on-ex-jan26-leuven-11",
+  "set": "huidig",
+  "herkomst": "Leuven jan 2026",
+  "jaar": 2026,
+  "hoofdstuk": 8,
+  "kop": "Receptortyrosinekinasen (RTK) en hun remmers *(typevoorbeelden)*",
+  "soort": "situatie",
+  "type": "mc",
+  "vraag": "Wat veroorzaakt arteriële hypertensie?",
+  "opties": [
+   "Een oestrogeenantagonist",
+   "Anti-VEGF",
+   "Een immuuncheckpointremmer",
+   "Een telomeraseremmer",
+   "Een somatostatine-analoog"
+  ],
+  "juist": 1,
+  "waarom": [
+   "Fout: Niet typisch.",
+   "Juist: Klassieke nevenwerking.",
+   "Fout: Auto-immune nevenwerkingen.",
+   "Fout: Niet typisch.",
+   "Fout: Niet typisch."
+  ],
+  "onzeker": true,
+  "klassieker": 1,
+  "bron": "H8 › Receptortyrosinekinasen (RTK) en hun remmers *(typevoorbeelden)*",
+  "teControleren": true,
+  "sectie": "on8-receptortyrosinekinasen-hun-remmers"
+ },
+ {
+  "id": "on-ex-jan26-leuven-12",
+  "set": "huidig",
+  "herkomst": "Leuven jan 2026",
+  "jaar": 2026,
+  "hoofdstuk": 8,
+  "kop": "Doelgerichte therapie",
+  "soort": "situatie",
+  "type": "mc",
+  "vraag": "Tot welke klasse behoort lazertinib?",
+  "opties": [
+   "Tyrosinekinaseremmer",
+   "mTOR-remmer",
+   "PI3K-remmer",
+   "Oestrogeenreceptorremmer"
+  ],
+  "juist": 0,
+  "waarom": [
+   "Juist: -tinib.",
+   "Fout: -olimus.",
+   "Fout: -lisib.",
+   "Fout: Hormonaal."
+  ],
+  "onzeker": false,
+  "klassieker": 1,
+  "bron": "H8 › Doelgerichte therapie",
+  "teControleren": false,
+  "sectie": "on8-doelgerichte-therapie"
+ },
+ {
+  "id": "on-ex-jan26-leuven-13",
+  "set": "huidig",
+  "herkomst": "Leuven jan 2026",
+  "jaar": 2026,
+  "hoofdstuk": 1,
+  "kop": "Drie basisbegrippen",
+  "soort": "begrip",
+  "type": "mc",
+  "vraag": "Wat is de incidentie rate?",
+  "opties": [
+   "Aantal nieuwe diagnoses per 100.000 per jaar.",
+   "Aantal doden per 100.000 per jaar.",
+   "Aantal studenten dat naar de lessen komt.",
+   "Aantal patiënten op een bepaald moment."
+  ],
+  "juist": 0,
+  "waarom": [
+   "Juist: Definitie.",
+   "Fout: Mortaliteit.",
+   "Fout: Grap.",
+   "Fout: Prevalentie."
+  ],
+  "onzeker": false,
+  "klassieker": 5,
+  "bron": "H1 › Drie basisbegrippen",
+  "teControleren": false,
+  "sectie": "on1-drie-basisbegrippen"
+ },
+ {
+  "id": "on-ex-jan26-leuven-14",
+  "set": "huidig",
+  "herkomst": "Leuven jan 2026",
+  "jaar": 2026,
+  "hoofdstuk": 1,
+  "kop": "Incidentie versus mortaliteit: hoe agressief is een tumor?",
+  "soort": "stelling",
+  "type": "mc",
+  "vraag": "Wat klopt over de incidentie/mortaliteitsratio?",
+  "opties": [
+   "Altijd 1.",
+   "Niet ziekte-specifiek.",
+   "Hangt af van de evolutie van de behandeling.",
+   "Altijd ongunstig.",
+   "Klinisch irrelevant."
+  ],
+  "juist": 2,
+  "waarom": [
+   "Fout: Alleen bij zeer dodelijke tumoren.",
+   "Fout: Ze verschilt per tumor.",
+   "Juist: Betere therapie verlaagt mortaliteit.",
+   "Fout: Niet bij goed behandelbare tumoren.",
+   "Fout: Ze toont de agressiviteit."
+  ],
+  "onzeker": false,
+  "klassieker": 4,
+  "bron": "H1 › Incidentie versus mortaliteit: hoe agressief is een tumor?",
+  "teControleren": false,
+  "sectie": "on1-incidentie-versus-mortaliteit-hoe"
+ },
+ {
+  "id": "on-ex-jan26-leuven-15",
+  "set": "huidig",
+  "herkomst": "Leuven jan 2026",
+  "jaar": 2026,
+  "hoofdstuk": 1,
+  "kop": "Kanker en leeftijd",
+  "soort": "begrip",
+  "type": "mc",
+  "vraag": "Waarvoor staat AYA?",
+  "opties": [
+   "Een Amerikaanse vereniging van oncologen.",
+   "Leeftijd tussen 16 en 35 jaar.",
+   "Een lijst van kankers.",
+   "Adolescents and young adults, 0 tot 14 jaar"
+  ],
+  "juist": 1,
+  "waarom": [
+   "Fout: Geen organisatie.",
+   "Juist: Adolescents and young adults.",
+   "Fout: Nee.",
+   "Fout: Dat zijn kinderen; AYA is 16-35 jaar."
+  ],
+  "onzeker": false,
+  "klassieker": 1,
+  "bron": "H1 › Kanker en leeftijd",
+  "teControleren": false,
+  "sectie": "on1-kanker-leeftijd"
+ },
+ {
+  "id": "on-ex-jan26-leuven-16",
+  "set": "huidig",
+  "herkomst": "Leuven jan 2026",
+  "jaar": 2026,
+  "hoofdstuk": 8,
+  "kop": "Eindpunten in fase III en surrogaten",
+  "soort": "studie",
+  "type": "mc",
+  "vraag": "Geneesmiddel X wordt bij diagnose gegeven bij vaak al gemetastaseerde ziekte, draaglijk voor 90 %. Wat is het primaire eindpunt van fase III?",
+  "opties": [
+   "Progressievrije overleving",
+   "Tijd tot volgende behandeling",
+   "Tijd tot herval",
+   "Totale overleving",
+   "Kwaliteit van leven"
+  ],
+  "juist": 3,
+  "waarom": [
+   "Fout: Surrogaat.",
+   "Fout: Surrogaat.",
+   "Fout: Surrogaat.",
+   "Juist: Reëel eindpunt.",
+   "Fout: Enkel als comfort het doel is."
+  ],
+  "onzeker": true,
+  "klassieker": 1,
+  "bron": "H8 › Eindpunten in fase III en surrogaten",
+  "teControleren": true,
+  "sectie": "on8-eindpunten-fase-iii-surrogaten"
+ },
+ {
+  "id": "on-ex-jan26-leuven-17",
+  "set": "huidig",
+  "herkomst": "Leuven jan 2026",
+  "jaar": 2026,
+  "hoofdstuk": 3,
+  "kop": "Waarom hallmarks?",
+  "soort": "begrip",
+  "type": "mc",
+  "vraag": "Wat zijn de hallmarks van kanker?",
+  "opties": [
+   "Een lijst met alle kankers",
+   "Een lijst met alle behandelingen",
+   "Fundamentele eigenschappen die kankercellen tijdens tumorigenese verwerven",
+   "Fundamentele eigenschappen van enkel de tumorstroma"
+  ],
+  "juist": 2,
+  "waarom": [
+   "Fout: Nee.",
+   "Fout: Nee.",
+   "Juist: Definitie.",
+   "Fout: De hallmarks gaan over tumorcellen en hun omgeving, maar de definitie is het verwerven van eigenschappen door kankercellen."
+  ],
+  "onzeker": false,
+  "klassieker": 1,
+  "bron": "H3 › Waarom hallmarks?",
+  "teControleren": false,
+  "sectie": "on3-waarom-hallmarks"
+ },
+ {
+  "id": "on-ex-jan26-leuven-18",
+  "set": "huidig",
+  "herkomst": "Leuven jan 2026",
+  "jaar": 2026,
+  "hoofdstuk": 4,
+  "kop": "Hallmark: weerstand tegen geprogrammeerde celdood (*resisting cell death*) *(studietip)*",
+  "soort": "mechanisme",
+  "type": "mc",
+  "vraag": "Welke weg zorgt bij DNA-schade in normale cellen voor apoptose?",
+  "opties": [
+   "Via TP53 en BH3-only-eiwitten",
+   "Extrinsieke route",
+   "Indirecte activatie van BCL2",
+   "Dit is de enige mogelijke weg"
+  ],
+  "juist": 0,
+  "waarom": [
+   "Juist: Intrinsieke route.",
+   "Fout: Niet bij DNA-schade.",
+   "Fout: BCL2 is anti-apoptotisch.",
+   "Fout: Er zijn twee routes."
+  ],
+  "onzeker": false,
+  "klassieker": 1,
+  "bron": "H4 › Hallmark: weerstand tegen geprogrammeerde celdood (*resisting cell death*)",
+  "teControleren": false,
+  "sectie": "on4-hallmark-weerstand-tegen-geprogrammeerde"
+ },
+ {
+  "id": "on-ex-jan26-leuven-19",
+  "set": "huidig",
+  "herkomst": "Leuven jan 2026",
+  "jaar": 2026,
+  "hoofdstuk": 3,
+  "kop": "Senescente cellen",
+  "soort": "stelling",
+  "type": "mc",
+  "vraag": "Wat is een antitumoraal effect van senescentie in tumorcellen?",
+  "opties": [
+   "Apoptose induceren",
+   "Immunosuppressief werken",
+   "De omgeving veranderen via stromacellen",
+   "Angiogenese activeren en immuunsysteem verzwakken",
+   "Junction-integriteit van endotheel verzwakken"
+  ],
+  "juist": 0,
+  "waarom": [
+   "Juist: Gunstige SASP.",
+   "Fout: Pro-tumoraal.",
+   "Fout: Pro-tumoraal.",
+   "Fout: Pro-tumoraal.",
+   "Fout: Pro-tumoraal."
+  ],
+  "onzeker": false,
+  "klassieker": 1,
+  "bron": "H3 › Senescente cellen",
+  "teControleren": false,
+  "sectie": "on3-senescente-cellen"
+ },
+ {
+  "id": "on-ex-jan26-leuven-20",
+  "set": "huidig",
+  "herkomst": "Leuven jan 2026",
+  "jaar": 2026,
+  "hoofdstuk": 9,
+  "kop": "Integratieve oncologie (IO)",
+  "soort": "begrip",
+  "type": "mc",
+  "vraag": "Wat is integratieve oncologie?",
+  "opties": [
+   "Complementaire therapie als vervanging van conventionele therapie",
+   "Complementaire therapie als aanvulling op conventionele therapie",
+   "Gericht op de ziekte",
+   "Alternatieve therapie"
+  ],
+  "juist": 1,
+  "waarom": [
+   "Fout: Alternatief.",
+   "Juist: Met leefstijl, persoonlijk en veilig.",
+   "Fout: Gericht op de zieke.",
+   "Fout: In plaats van."
+  ],
+  "onzeker": false,
+  "klassieker": 3,
+  "bron": "H9 › Integratieve oncologie (IO)",
+  "teControleren": false,
+  "sectie": "on9-integratieve-oncologie"
+ },
+ {
+  "id": "on-ex-jan26-leuven-21",
+  "set": "huidig",
+  "herkomst": "Leuven jan 2026",
+  "jaar": 2026,
+  "hoofdstuk": 8,
+  "kop": "Monoclonale antistoffen",
+  "soort": "mechanisme",
+  "type": "mc",
+  "vraag": "Waarom maakt men een antilichaam-geneesmiddelconjugaat?",
+  "opties": [
+   "Het antilichaam brengt het geneesmiddel in hogere concentratie dicht bij de tumor.",
+   "Om de werking te stoppen.",
+   "Om het effect te verlengen.",
+   "Voor betere opname door menging."
+  ],
+  "juist": 0,
+  "waarom": [
+   "Juist: Gerichte afgifte.",
+   "Fout: Nee.",
+   "Fout: Niet het doel.",
+   "Fout: Nee."
+  ],
+  "onzeker": false,
+  "klassieker": 2,
+  "bron": "H8 › Monoclonale antistoffen",
+  "teControleren": false,
+  "sectie": "on8-monoclonale-antistoffen"
+ },
+ {
+  "id": "on-ex-jan26-leuven-22",
+  "set": "huidig",
+  "herkomst": "Leuven jan 2026",
+  "jaar": 2026,
+  "hoofdstuk": 7,
+  "kop": "De 6 R's van de radiobiologie *(studietip)*",
+  "soort": "stelling",
+  "type": "mc",
+  "vraag": "Welke celcyclusfase is het meest radioresistent?",
+  "opties": [
+   "S (late S)",
+   "G1",
+   "G2",
+   "M",
+   "Alle fasen zijn gelijk"
+  ],
+  "juist": 0,
+  "waarom": [
+   "Juist: Herstel via homologe recombinatie.",
+   "Fout: Intermediair.",
+   "Fout: Gevoelig.",
+   "Fout: Gevoelig.",
+   "Fout: Nee."
+  ],
+  "onzeker": false,
+  "klassieker": 6,
+  "bron": "H7 › De 6 R's van de radiobiologie",
+  "teControleren": false,
+  "sectie": "on7-6-r-s-radiobiologie"
+ },
+ {
+  "id": "on-ex-jan26-leuven-23",
+  "set": "huidig",
+  "herkomst": "Leuven jan 2026",
+  "jaar": 2026,
+  "hoofdstuk": 4,
+  "kop": "Voorbeeld 2: BRCA1/BRCA2",
+  "soort": "stelling",
+  "type": "mc",
+  "vraag": "Wat klopt over BRCA1 en BRCA2?",
+  "opties": [
+   "Tumorsuppressorgenen bij borst- en ovariumkanker",
+   "Herstellen enkelstrengsbreuken",
+   "Behandeld met bevacizumab",
+   "Deel van base excision repair"
+  ],
+  "juist": 0,
+  "waarom": [
+   "Juist: Dubbelstrengsherstel.",
+   "Fout: Dat doet PARP.",
+   "Fout: PARP-remmers.",
+   "Fout: Homologe recombinatie."
+  ],
+  "onzeker": false,
+  "klassieker": 2,
+  "bron": "H4 › Voorbeeld 2: BRCA1/BRCA2",
+  "teControleren": false,
+  "sectie": "on4-voorbeeld-2-brca1-brca2"
+ },
+ {
+  "id": "on-ex-jan26-leuven-24",
+  "set": "huidig",
+  "herkomst": "Leuven jan 2026",
+  "jaar": 2026,
+  "hoofdstuk": 4,
+  "kop": "Voorbeeld 1: mismatch-repairdeficiëntie (MMR)",
+  "soort": "stelling",
+  "type": "mc",
+  "vraag": "Wat is waar over mismatch-repairdeficiëntie?",
+  "opties": [
+   "Gekenmerkt door variabele lengte van microsatellieten",
+   "MMR-proficiënte tumoren worden uitsluitend met 5-FU behandeld",
+   "pMMR wordt gelijk behandeld als dMMR",
+   "dMMR is enkel erfelijk",
+   "dMMR maakt minder neoantigenen"
+  ],
+  "juist": 0,
+  "waarom": [
+   "Juist: MSI.",
+   "Fout: Overstatement; dMMR krijgt geen 5-FU maar immuuntherapie.",
+   "Fout: Nee.",
+   "Fout: Ook sporadisch.",
+   "Fout: Meer."
+  ],
+  "onzeker": true,
+  "klassieker": 1,
+  "bron": "H4 › Voorbeeld 1: mismatch-repairdeficiëntie (MMR)",
+  "teControleren": true,
+  "sectie": "on4-voorbeeld-1-mismatch-repairdeficientie"
+ },
+ {
+  "id": "on-ex-jan26-leuven-25",
+  "set": "huidig",
+  "herkomst": "Leuven jan 2026",
+  "jaar": 2026,
+  "hoofdstuk": 5,
+  "kop": "Het pathologieverslag deel 3: gradering *(studietip)*",
+  "soort": "begrip",
+  "type": "mc",
+  "vraag": "Wat is tumorgradering?",
+  "opties": [
+   "Graad van kwaadaardigheid; hoe hoger, hoe slechter de prognose",
+   "Graad van differentiatie; hoe hoger, hoe slechter",
+   "Graad van kwaadaardigheid; hoe lager, hoe slechter",
+   "Graad van uitgebreidheid",
+   "Op basis van grootte, klieren en metastasen"
+  ],
+  "juist": 0,
+  "waarom": [
+   "Juist: Gradering.",
+   "Fout: Gradering beslaat meer dan differentiatie.",
+   "Fout: Omgekeerd.",
+   "Fout: Stadiëring.",
+   "Fout: TNM."
+  ],
+  "onzeker": false,
+  "klassieker": 2,
+  "bron": "H5 › Het pathologieverslag deel 3: gradering",
+  "teControleren": false,
+  "sectie": "on5-pathologieverslag-deel-3-gradering"
+ },
+ {
+  "id": "on-ex-jan26-leuven-26",
+  "set": "huidig",
+  "herkomst": "Leuven jan 2026",
+  "jaar": 2026,
+  "hoofdstuk": 4,
+  "kop": "Hallmark: ontregeld cellulair metabolisme (*deregulating cellular metabolism*) *(studietip)*",
+  "soort": "mechanisme",
+  "type": "mc",
+  "vraag": "Wat doet een kankercel om proliferatie te bevorderen?",
+  "opties": [
+   "Meer glucose opnemen",
+   "Meer glutamine opnemen",
+   "Warburg-effect gebruiken",
+   "Glycolyse zelfs bij zuurstof",
+   "Alles is juist"
+  ],
+  "juist": 4,
+  "waarom": [
+   "Fout: Juist, maar niet alleen.",
+   "Fout: Juist, maar niet alleen.",
+   "Fout: Juist, maar niet alleen.",
+   "Fout: Juist, maar niet alleen.",
+   "Juist: Alle vier."
+  ],
+  "onzeker": false,
+  "klassieker": 2,
+  "bron": "H4 › Hallmark: ontregeld cellulair metabolisme (*deregulating cellular metabolism*)",
+  "teControleren": false,
+  "sectie": "on4-hallmark-ontregeld-cellulair-metabolisme"
+ },
+ {
+  "id": "on-ex-jan26-leuven-27",
+  "set": "huidig",
+  "herkomst": "Leuven jan 2026",
+  "jaar": 2026,
+  "hoofdstuk": 7,
+  "kop": "Hoe beschadigt straling een cel?",
+  "soort": "begrip",
+  "type": "mc",
+  "vraag": "Wat is de therapeutische ratio van radiotherapie?",
+  "opties": [
+   "Verschil in dosis tussen tumor en huid",
+   "Verhouding tumorcontrole en maximaal tolereerbare dosis",
+   "Balans tussen tumorcontrole en sparen van gezond weefsel",
+   "Aantal fracties versus dosis over de tijd"
+  ],
+  "juist": 2,
+  "waarom": [
+   "Fout: Geen definitie.",
+   "Fout: Niet de definitie.",
+   "Juist: Definitie.",
+   "Fout: Schema."
+  ],
+  "onzeker": false,
+  "klassieker": 2,
+  "bron": "H7 › Hoe beschadigt straling een cel?",
+  "teControleren": false,
+  "sectie": "on7-hoe-beschadigt-straling-cel"
+ },
+ {
+  "id": "on-ex-jan26-leuven-28",
+  "set": "huidig",
+  "herkomst": "Leuven jan 2026",
+  "jaar": 2026,
+  "hoofdstuk": 7,
+  "kop": "Protontherapie",
+  "soort": "stelling",
+  "type": "mc",
+  "vraag": "Wat onderscheidt protontherapie van fotontherapie?",
+  "opties": [
+   "Bragg-piek: geen dosis achter de tumor",
+   "Protontherapie is goedkoper",
+   "Ander werkingsmechanisme",
+   "De ene geeft indirecte, de andere directe schade"
+  ],
+  "juist": 0,
+  "waarom": [
+   "Juist: Juist.",
+   "Fout: Duurder.",
+   "Fout: Zelfde DNA-schade.",
+   "Fout: Niet het verschil."
+  ],
+  "onzeker": false,
+  "klassieker": 2,
+  "bron": "H7 › Protontherapie",
+  "teControleren": false,
+  "sectie": "on7-protontherapie"
+ },
+ {
+  "id": "on-ex-jan26-leuven-29",
+  "set": "huidig",
+  "herkomst": "Leuven jan 2026",
+  "jaar": 2026,
+  "hoofdstuk": 4,
+  "kop": "Faciliterend kenmerk 1: verlies van genomische integriteit (*genomic instability*) *(studietip)*",
+  "soort": "stelling",
+  "type": "mc",
+  "vraag": "Wat is genomische instabiliteit?",
+  "opties": [
+   "Ze voorkomt cumulatie van mutaties",
+   "Ze bevordert de vorming van andere hallmarks",
+   "Ze is nog steeds geen echte hallmark maar wordt gezien als tumorbevorderende factor",
+   "Het is een zelfstandige hallmark die zelf een functionele capaciteit geeft"
+  ],
+  "juist": 1,
+  "waarom": [
+   "Fout: Ze verhoogt mutaties.",
+   "Juist: Faciliterend.",
+   "Fout: Dicht bij faciliterend kenmerk; de exameninterpretatie koos B.",
+   "Fout: In 2026 een faciliterend kenmerk."
+  ],
+  "onzeker": true,
+  "klassieker": 1,
+  "bron": "H4 › Faciliterend kenmerk 1: verlies van genomische integriteit (*genomic instability*)",
+  "teControleren": true,
+  "sectie": "on4-faciliterend-kenmerk-1-verlies"
+ },
+ {
+  "id": "on-ex-jan26-leuven-30",
+  "set": "huidig",
+  "herkomst": "Leuven jan 2026",
+  "jaar": 2026,
+  "hoofdstuk": 7,
+  "kop": "Radionuclidentherapie en theranostiek",
+  "soort": "begrip",
+  "type": "mc",
+  "vraag": "Welke beeldvorming is primair functioneel/moleculair en toont metabole processen?",
+  "opties": [
+   "PET",
+   "MRI",
+   "Echo",
+   "Rx",
+   "CT"
+  ],
+  "juist": 0,
+  "waarom": [
+   "Juist: Juist.",
+   "Fout: Anatomisch.",
+   "Fout: Anatomisch.",
+   "Fout: Anatomisch.",
+   "Fout: Anatomisch."
+  ],
+  "onzeker": false,
+  "klassieker": 1,
+  "bron": "H7 › Radionuclidentherapie en theranostiek",
+  "teControleren": false,
+  "marker": "aanvulling",
+  "sectie": "on7-radionuclidentherapie-theranostiek"
+ },
+ {
+  "id": "on-ex-jan26-leuven-31",
+  "set": "huidig",
+  "herkomst": "Leuven jan 2026",
+  "jaar": 2026,
+  "hoofdstuk": 8,
+  "kop": "Modellen van tumorgroei en chemosensitiviteit",
+  "soort": "begrip",
+  "type": "mc",
+  "vraag": "De therapeutische index van A is groter dan die van B. Wat betekent dat?",
+  "opties": [
+   "Groter relatief verschil tussen maximaal getolereerde en minimaal effectieve dosis voor A",
+   "Groter absoluut verschil",
+   "Kleiner absoluut verschil",
+   "Kleiner relatief verschil"
+  ],
+  "juist": 0,
+  "waarom": [
+   "Juist: Ratio.",
+   "Fout: Ratio, niet absoluut.",
+   "Fout: Nee.",
+   "Fout: Omgekeerd."
+  ],
+  "onzeker": false,
+  "klassieker": 1,
+  "bron": "H8 › Modellen van tumorgroei en chemosensitiviteit",
+  "teControleren": false,
+  "sectie": "on8-modellen-tumorgroei-chemosensitiviteit"
+ },
+ {
+  "id": "on-ex-jan26-leuven-32",
+  "set": "huidig",
+  "herkomst": "Leuven jan 2026",
+  "jaar": 2026,
+  "hoofdstuk": 7,
+  "kop": "Fysica: ioniserende straling",
+  "soort": "begrip",
+  "type": "mc",
+  "vraag": "Wat betekent ALARA?",
+  "opties": [
+   "As low as reasonably achievable",
+   "Always low ...",
+   "Ask ...",
+   "As large as reasonably allowed"
+  ],
+  "juist": 0,
+  "waarom": [
+   "Juist: Dosis zo laag mogelijk.",
+   "Fout: Verzonnen.",
+   "Fout: Verzonnen.",
+   "Fout: Het principe is net zo laag mogelijk."
+  ],
+  "onzeker": false,
+  "klassieker": 1,
+  "bron": "H7 › Fysica: ioniserende straling",
+  "teControleren": false,
+  "marker": "aanvulling",
+  "sectie": "on7-fysica-ioniserende-straling"
+ },
+ {
+  "id": "on-ex-jan26-leuven-33",
+  "set": "huidig",
+  "herkomst": "Leuven jan 2026",
+  "jaar": 2026,
+  "hoofdstuk": 7,
+  "kop": "Fysica: ioniserende straling",
+  "soort": "begrip",
+  "type": "mc",
+  "vraag": "Wat is ioniserende straling?",
+  "opties": [
+   "Een elektron losmaken",
+   "Elektronen naar een hoger niveau brengen zonder los te maken",
+   "Iets met magnetisme",
+   "Straling die enkel warmte afgeeft",
+   "Straling met radiogolven zoals MRI"
+  ],
+  "juist": 0,
+  "waarom": [
+   "Juist: Ionisatie.",
+   "Fout: Excitatie.",
+   "Fout: MRI is niet-ioniserend.",
+   "Fout: Het effect zit in het DNA, niet in warmte.",
+   "Fout: Niet-ioniserend."
+  ],
+  "onzeker": false,
+  "klassieker": 1,
+  "bron": "H7 › Fysica: ioniserende straling",
+  "teControleren": false,
+  "sectie": "on7-fysica-ioniserende-straling"
+ },
+ {
+  "id": "on-ex-jan26-leuven-34",
+  "set": "huidig",
+  "herkomst": "Leuven jan 2026",
+  "jaar": 2026,
+  "hoofdstuk": 7,
+  "kop": "",
+  "soort": "begrip",
+  "type": "mc",
+  "vraag": "Wat is een nadeel van echografie?",
+  "opties": [
+   "Niet bruikbaar voor bot en lucht",
+   "2D met slecht contrast van weke delen",
+   "Pacemaker is contra-indicatie",
+   "Risico op perforatie"
+  ],
+  "juist": 0,
+  "waarom": [
+   "Juist: Reflectie.",
+   "Fout: Goed contrast.",
+   "Fout: MRI.",
+   "Fout: Endoscopie."
+  ],
+  "onzeker": false,
+  "klassieker": 1,
+  "bron": "H7 › aanvulling (beeldvorming, les 6)",
+  "teControleren": false,
+  "marker": "aanvulling",
+  "sectie": ""
+ },
+ {
+  "id": "on-ex-jan26-leuven-35",
+  "set": "huidig",
+  "herkomst": "Leuven jan 2026",
+  "jaar": 2026,
+  "hoofdstuk": 8,
+  "kop": "Myelosuppressie en hematopoëtische groeifactoren",
+  "soort": "stelling",
+  "type": "mc",
+  "vraag": "Waarom geeft men G-CSF?",
+  "opties": [
+   "Risico op neutropene koorts verminderen",
+   "Diepte van de neutropenie verminderen",
+   "Chemo volgens schema kunnen geven",
+   "Neutropene koorts voorkomen",
+   "Alle bovenstaande"
+  ],
+  "juist": 4,
+  "waarom": [
+   "Fout: Waar.",
+   "Fout: Waar.",
+   "Fout: Waar.",
+   "Fout: Verlaagt het risico, geen volledige preventie.",
+   "Juist: Alle redenen kloppen."
+  ],
+  "onzeker": false,
+  "klassieker": 2,
+  "bron": "H8 › Myelosuppressie en hematopoëtische groeifactoren",
+  "teControleren": false,
+  "sectie": "on8-myelosuppressie-hematopoetische-groeifactoren"
+ },
+ {
+  "id": "on-ex-jan26-leuven-36",
+  "set": "huidig",
+  "herkomst": "Leuven jan 2026",
+  "jaar": 2026,
+  "hoofdstuk": 8,
+  "kop": "Cytotoxische chemotherapie",
+  "soort": "begrip",
+  "type": "mc",
+  "vraag": "Wat betekent serendipiteit?",
+  "opties": [
+   "Geneesmiddel bij toeval ontdekt bij het bestuderen van iets anders",
+   "Ontwikkeld door screening van mutaties",
+   "Ontdekt met kennis van een pathway",
+   "Afkomstig van een biologisch agens"
+  ],
+  "juist": 0,
+  "waarom": [
+   "Juist: Juist.",
+   "Fout: Nee.",
+   "Fout: Nee.",
+   "Fout: Nee."
+  ],
+  "onzeker": false,
+  "klassieker": 1,
+  "bron": "H8 › Cytotoxische chemotherapie",
+  "teControleren": false,
+  "sectie": "on8-cytotoxische-chemotherapie"
+ },
+ {
+  "id": "on-ex-jan26-leuven-37",
+  "set": "huidig",
+  "herkomst": "Leuven jan 2026",
+  "jaar": 2026,
+  "hoofdstuk": 7,
+  "kop": "Hoe beschadigt straling een cel?",
+  "soort": "begrip",
+  "type": "mc",
+  "vraag": "Wat zijn directe en indirecte DNA-schade?",
+  "opties": [
+   "Direct: chemische bindingen breken; indirect: radiolyse van water met radicalen",
+   "Direct door lage LET, indirect door hoge LET",
+   "Direct: door fotonen; indirect: door protonen",
+   "Direct enkel in S-fase; indirect enkel in G1",
+   "Direct: schade aan RNA; indirect: schade aan DNA"
+  ],
+  "juist": 0,
+  "waarom": [
+   "Juist: Juist.",
+   "Fout: Niet het onderscheid.",
+   "Fout: Niet gebonden aan stralingstype.",
+   "Fout: Niet celcyclusgebonden.",
+   "Fout: Het DNA is het doelwit in beide gevallen."
+  ],
+  "onzeker": false,
+  "klassieker": 3,
+  "bron": "H7 › Hoe beschadigt straling een cel?",
+  "teControleren": false,
+  "sectie": "on7-hoe-beschadigt-straling-cel"
+ },
+ {
+  "id": "on-ex-jan26-leuven-38",
+  "set": "huidig",
+  "herkomst": "Leuven jan 2026",
+  "jaar": 2026,
+  "hoofdstuk": 6,
+  "kop": "Snederanden: de R-classificatie",
+  "soort": "stelling",
+  "type": "mc",
+  "vraag": "Wat is waar over vrije snedevlakken?",
+  "opties": [
+   "De oncoloog bepaalt ze",
+   "Ze zijn een predictor van prognose",
+   "Niet belangrijk bij tumoren > 5 cm",
+   "Niet relevant in de praktijk",
+   "Iets met na neoadjuvante therapie"
+  ],
+  "juist": 1,
+  "waarom": [
+   "Fout: Patholoog.",
+   "Juist: Juist.",
+   "Fout: Altijd belangrijk.",
+   "Fout: Wel relevant.",
+   "Fout: Ook dan belangrijk, maar niet de kern."
+  ],
+  "onzeker": false,
+  "klassieker": 2,
+  "bron": "H6 › Snederanden: de R-classificatie",
+  "teControleren": false,
+  "sectie": "on6-snederanden-r-classificatie"
+ },
+ {
+  "id": "on-ex-jan26-leuven-39",
+  "set": "huidig",
+  "herkomst": "Leuven jan 2026",
+  "jaar": 2026,
+  "hoofdstuk": 7,
+  "kop": "",
+  "soort": "mechanisme",
+  "type": "mc",
+  "vraag": "Waarom is MRI heel goed voor stadiëring?",
+  "opties": [
+   "3D-beeld met zeer goede differentiatie van weke weefsels",
+   "Duurt enkele seconden",
+   "Zeer goedkoop en overal beschikbaar",
+   "Geen contra-indicaties bij metalen",
+   "X-stralen en lage stralingsbelasting"
+  ],
+  "juist": 0,
+  "waarom": [
+   "Juist: Juist.",
+   "Fout: Lang.",
+   "Fout: Nee.",
+   "Fout: Wel.",
+   "Fout: Geen X-stralen."
+  ],
+  "onzeker": false,
+  "klassieker": 1,
+  "bron": "H7 › aanvulling (beeldvorming, les 6)",
+  "teControleren": false,
+  "marker": "aanvulling",
+  "sectie": ""
+ },
+ {
+  "id": "on-ex-jan26-leuven-40",
+  "set": "huidig",
+  "herkomst": "Leuven jan 2026",
+  "jaar": 2026,
+  "hoofdstuk": 4,
+  "kop": "Hallmark: replicatieve onsterfelijkheid (*enabling replicative immortality*) *(studietip)*",
+  "soort": "stelling",
+  "type": "mc",
+  "vraag": "Wat klopt over telomerase?",
+  "opties": [
+   "Sequentie TTAAGGG",
+   "±90 % van de menselijke tumorcellen reactiveert het",
+   "Chromatinestructuur aan de chromosoomuiteinden",
+   "Wordt in tumorcellen vertraagd geactiveerd met tumorsuppressief effect",
+   "Vertraagde activiteit vermindert oncogeen effect"
+  ],
+  "juist": 1,
+  "waarom": [
+   "Fout: Telomeerrepeat is TTAGGG.",
+   "Juist: Juist.",
+   "Fout: Dat zijn telomeren.",
+   "Fout: Oncogeen.",
+   "Fout: Nee."
+  ],
+  "onzeker": false,
+  "klassieker": 2,
+  "bron": "H4 › Hallmark: replicatieve onsterfelijkheid (*enabling replicative immortality*)",
+  "teControleren": false,
+  "sectie": "on4-hallmark-replicatieve-onsterfelijkheid"
+ },
+ {
+  "id": "on-ex-jan26-kulak-open",
+  "set": "huidig",
+  "herkomst": "Kulak jan 2026",
+  "jaar": 2026,
+  "hoofdstuk": 5,
+  "kop": "Het pathologieverslag deel 3: gradering *(studietip)*",
+  "soort": "open",
+  "type": "open",
+  "vraag": "Wat is gradering en stadiëring van tumoren? Leg uit (schematisch).",
+  "opties": [],
+  "juist": null,
+  "waarom": [],
+  "punten": 9,
+  "puntenlijst": [
+   {
+    "punt": "Gradering = kwaadaardigheid van de tumorcellen (differentiatie, anaplasie, mitosen, necrose), G1-G3",
+    "gewicht": 2
+   },
+   {
+    "punt": "Hogere graad = agressiever, slechtere prognose",
+    "gewicht": 1
+   },
+   {
+    "punt": "Stadiëring = uitgebreidheid van de ziekte",
+    "gewicht": 2
+   },
+   {
+    "punt": "TNM: T primaire tumor, N regionale klieren, M afstandsmetastasen",
+    "gewicht": 2
+   },
+   {
+    "punt": "Stadium 0-IV; M1 = stadium IV; c versus p",
+    "gewicht": 1
+   },
+   {
+    "punt": "Graad = tumorcel, stadium = uitbreiding; beide bepalen prognose en therapie",
+    "gewicht": 1
+   }
+  ],
+  "modelantwoord": "Gradering is de mate van kwaadaardigheid van de tumorcellen (graad 1-3): hoe hoger, hoe slechter de prognose. Stadiëring is de uitgebreidheid volgens TNM (T tumor, N klieren, M metastasen), samengevat in stadium 0-IV; elke M1 is stadium IV. Graad gaat over de cel, stadium over de uitbreiding.",
+  "onzeker": false,
+  "klassieker": 1,
+  "bron": "H5 › Het pathologieverslag deel 3: gradering",
+  "teControleren": false,
+  "sectie": "on5-pathologieverslag-deel-3-gradering"
+ },
+ {
+  "id": "on-ex-jan26-kulak-01",
+  "set": "huidig",
+  "herkomst": "Kulak jan 2026",
+  "jaar": 2026,
+  "hoofdstuk": 5,
+  "kop": "Het pathologieverslag deel 4: stadiëring (TNM) *(studietip)*",
+  "soort": "zeker-fout",
+  "type": "mc",
+  "vraag": "Een patiënte heeft stadium III kanker. Wat is zeker fout?",
+  "opties": [
+   "Metastase op afstand (TxNxM1)",
+   "Meer dan vier lokale klieren aangetast",
+   "Minder dan drie lokale klieren aangetast",
+   "Geen invasie en geen metastase maar met klierinvolvement",
+   "Geen van de bovenstaande"
+  ],
+  "juist": 0,
+  "waarom": [
+   "Juist: M1 = IV.",
+   "Fout: Past bij III.",
+   "Fout: Past bij III.",
+   "Fout: Past bij III.",
+   "Fout: A is zeker fout."
+  ],
+  "onzeker": false,
+  "klassieker": 2,
+  "bron": "H5 › Het pathologieverslag deel 4: stadiëring (TNM)",
+  "teControleren": false,
+  "sectie": "on5-pathologieverslag-deel-4-stadiering"
+ },
+ {
+  "id": "on-ex-jan26-kulak-02",
+  "set": "huidig",
+  "herkomst": "Kulak jan 2026",
+  "jaar": 2026,
+  "hoofdstuk": 7,
+  "kop": "Hoe beschadigt straling een cel?",
+  "soort": "stelling",
+  "type": "mc",
+  "vraag": "Wat is juist over O₂ bij radiotherapie?",
+  "opties": [
+   "O₂ fixeert de schade en maakt ze onherstelbaar",
+   "O₂ beschermt tumoren tegen radiotherapie",
+   "O₂ vermindert de DNA-schade door herstel",
+   "O₂ speelt geen rol"
+  ],
+  "juist": 0,
+  "waarom": [
+   "Juist: Juist.",
+   "Fout: Omgekeerd.",
+   "Fout: Nee.",
+   "Fout: OER."
+  ],
+  "onzeker": false,
+  "klassieker": 2,
+  "bron": "H7 › Hoe beschadigt straling een cel?",
+  "teControleren": false,
+  "sectie": "on7-hoe-beschadigt-straling-cel"
+ },
+ {
+  "id": "on-ex-jan26-kulak-03",
+  "set": "huidig",
+  "herkomst": "Kulak jan 2026",
+  "jaar": 2026,
+  "hoofdstuk": 5,
+  "kop": "Het pathologieverslag deel 1: wat is een tumor? (tumortype) *(studietip)*",
+  "soort": "begrip",
+  "type": "mc",
+  "vraag": "Definitie van hamartoom?",
+  "opties": [
+   "Karikaturale verhouding van normaal aanwezige weefselcomponenten",
+   "Componenten uit verschillende kiembladen",
+   "Componenten uit één kiemblad",
+   "Van abnormaal aanwezige componenten",
+   "Van normaal mesenchymale componenten"
+  ],
+  "juist": 0,
+  "waarom": [
+   "Juist: Juist.",
+   "Fout: Teratoom.",
+   "Fout: Nee.",
+   "Fout: Choristoom.",
+   "Fout: Te beperkt."
+  ],
+  "onzeker": false,
+  "klassieker": 2,
+  "bron": "H5 › Het pathologieverslag deel 1: wat is een tumor? (tumortype)",
+  "teControleren": false,
+  "sectie": "on5-pathologieverslag-deel-1-wat"
+ },
+ {
+  "id": "on-ex-jan26-kulak-04",
+  "set": "huidig",
+  "herkomst": "Kulak jan 2026",
+  "jaar": 2026,
+  "hoofdstuk": 1,
+  "kop": "De wereld en België in cijfers",
+  "soort": "situatie",
+  "type": "mc",
+  "vraag": "Welke kanker komt het minst voor bij mannen?",
+  "opties": [
+   "Pancreaskanker",
+   "Longkanker",
+   "Prostaatkanker",
+   "Colorectaal",
+   "Alle bovenstaande"
+  ],
+  "juist": 0,
+  "waarom": [
+   "Juist: Zeldzaamst van de lijst.",
+   "Fout: Top 1 bij mannen.",
+   "Fout: Top 2.",
+   "Fout: Top 3.",
+   "Fout: Niet allemaal."
+  ],
+  "onzeker": false,
+  "klassieker": 1,
+  "bron": "H1 › De wereld en België in cijfers",
+  "teControleren": false,
+  "sectie": "on1-wereld-belgie-cijfers"
+ },
+ {
+  "id": "on-ex-jan26-kulak-05",
+  "set": "huidig",
+  "herkomst": "Kulak jan 2026",
+  "jaar": 2026,
+  "hoofdstuk": 2,
+  "kop": "Wat is een goede screeningstest?",
+  "soort": "stelling",
+  "type": "mc",
+  "vraag": "Wat is juist bij een screeningstest?",
+  "opties": [
+   "Nooit vals-positief",
+   "Nooit vals-negatief",
+   "Kan juiste resultaten geven",
+   "Voor heel veel ziekten gebruikt",
+   "Primaire preventie"
+  ],
+  "juist": 2,
+  "waarom": [
+   "Fout: Nee.",
+   "Fout: Nee.",
+   "Juist: Juist.",
+   "Fout: Weinig.",
+   "Fout: Secundair."
+  ],
+  "onzeker": false,
+  "klassieker": 2,
+  "bron": "H2 › Wat is een goede screeningstest?",
+  "teControleren": false,
+  "sectie": "on2-wat-is-goede-screeningstest"
+ },
+ {
+  "id": "on-ex-jan26-kulak-06",
+  "set": "huidig",
+  "herkomst": "Kulak jan 2026",
+  "jaar": 2026,
+  "hoofdstuk": 1,
+  "kop": "Incidentie versus mortaliteit: hoe agressief is een tumor?",
+  "soort": "stelling",
+  "type": "mc",
+  "vraag": "Wat klopt over de incidentie/mortaliteitsratio?",
+  "opties": [
+   "Altijd 1",
+   "Niet ziekte-specifiek",
+   "Hangt af van de evolutie van de behandeling",
+   "Altijd ongunstig",
+   "Klinisch irrelevant"
+  ],
+  "juist": 2,
+  "waarom": [
+   "Fout: Nee.",
+   "Fout: Wel specifiek.",
+   "Juist: Juist.",
+   "Fout: Nee.",
+   "Fout: Nee."
+  ],
+  "onzeker": false,
+  "klassieker": 4,
+  "bron": "H1 › Incidentie versus mortaliteit: hoe agressief is een tumor?",
+  "teControleren": false,
+  "sectie": "on1-incidentie-versus-mortaliteit-hoe"
+ },
+ {
+  "id": "on-ex-jan26-kulak-07",
+  "set": "huidig",
+  "herkomst": "Kulak jan 2026",
+  "jaar": 2026,
+  "hoofdstuk": 8,
+  "kop": "Beoordeling van de respons: RECIST 1.1 *(studietip)*",
+  "soort": "casus",
+  "type": "mc",
+  "vraag": "Een vrouw met borstkanker: na 3 cycli kleinere letsels, na 6 cycli letsels onveranderd maar twee nieuwe letsels. Wat is dit?",
+  "opties": [
+   "Stabiele ziekte",
+   "Partiële respons",
+   "Complete respons",
+   "Progressieve ziekte"
+  ],
+  "juist": 3,
+  "waarom": [
+   "Fout: Nieuwe letsels = PD.",
+   "Fout: Nee.",
+   "Fout: Nee.",
+   "Juist: Juist."
+  ],
+  "onzeker": false,
+  "klassieker": 1,
+  "bron": "H8 › Beoordeling van de respons: RECIST 1.1",
+  "teControleren": false,
+  "sectie": "on8-beoordeling-respons-recist-1"
+ },
+ {
+  "id": "on-ex-jan26-kulak-08",
+  "set": "huidig",
+  "herkomst": "Kulak jan 2026",
+  "jaar": 2026,
+  "hoofdstuk": 9,
+  "kop": "Integratieve oncologie (IO)",
+  "soort": "begrip",
+  "type": "mc",
+  "vraag": "Wat is integratieve oncologie?",
+  "opties": [
+   "Complementaire therapie als vervanging",
+   "Complementaire therapie als aanvulling op conventionele therapie",
+   "Gericht op de ziekte",
+   "Alternatieve therapie",
+   "Kwaliteit van leven"
+  ],
+  "juist": 1,
+  "waarom": [
+   "Fout: Alternatief.",
+   "Juist: Juist.",
+   "Fout: Op de zieke.",
+   "Fout: Nee.",
+   "Fout: Te vaag; niet de definitie."
+  ],
+  "onzeker": false,
+  "klassieker": 3,
+  "bron": "H9 › Integratieve oncologie (IO)",
+  "teControleren": false,
+  "sectie": "on9-integratieve-oncologie"
+ },
+ {
+  "id": "on-ex-jan26-kulak-09",
+  "set": "huidig",
+  "herkomst": "Kulak jan 2026",
+  "jaar": 2026,
+  "hoofdstuk": 9,
+  "kop": "Symptomen: vermoeidheid, pijn, angst, slapeloosheid",
+  "soort": "stelling",
+  "type": "mc",
+  "vraag": "Wat is de beste complementaire behandeling voor slaapproblemen?",
+  "opties": [
+   "Slaaprestrictie",
+   "Cognitieve gedragstherapie",
+   "Lichttherapie",
+   "Melatonine",
+   "Stimuluscontrole"
+  ],
+  "juist": 1,
+  "waarom": [
+   "Fout: Onderdeel, niet beste op zich.",
+   "Juist: Beste bewezen.",
+   "Fout: Niet eerste keuze.",
+   "Fout: Niet eerste keuze.",
+   "Fout: Onderdeel van CGT."
+  ],
+  "onzeker": false,
+  "klassieker": 1,
+  "bron": "H9 › Symptomen: vermoeidheid, pijn, angst, slapeloosheid",
+  "teControleren": false,
+  "sectie": "on9-symptomen-vermoeidheid-pijn-angst"
+ },
+ {
+  "id": "on-ex-jan26-kulak-10",
+  "set": "huidig",
+  "herkomst": "Kulak jan 2026",
+  "jaar": 2026,
+  "hoofdstuk": 9,
+  "kop": "Integratieve oncologie (IO)",
+  "soort": "stelling",
+  "type": "mc",
+  "vraag": "Wat is yoga?",
+  "opties": [
+   "Samenspel van beweging, ademhaling, relaxatie en meditatie",
+   "Enkel fysiek welzijn",
+   "Enkel mentaal welzijn",
+   "Geen impact",
+   "Enkel statische posities"
+  ],
+  "juist": 0,
+  "waarom": [
+   "Juist: Juist.",
+   "Fout: Ook mentaal.",
+   "Fout: Ook fysiek.",
+   "Fout: Wel impact.",
+   "Fout: Niet."
+  ],
+  "onzeker": false,
+  "klassieker": 1,
+  "bron": "H9 › Integratieve oncologie (IO)",
+  "teControleren": true,
+  "sectie": "on9-integratieve-oncologie"
+ },
+ {
+  "id": "on-ex-jan26-kulak-11",
+  "set": "huidig",
+  "herkomst": "Kulak jan 2026",
+  "jaar": 2026,
+  "hoofdstuk": 8,
+  "kop": "Monoclonale antistoffen",
+  "soort": "mechanisme",
+  "type": "mc",
+  "vraag": "Waarom een antilichaam-geneesmiddelconjugaat?",
+  "opties": [
+   "Antilichaam brengt geneesmiddel in hogere concentratie dichtbij tumor",
+   "Werking stoppen",
+   "Effect verlengen",
+   "Beter opgenomen",
+   "DNA-schade veroorzaken door het antilichaam zelf"
+  ],
+  "juist": 0,
+  "waarom": [
+   "Juist: Juist.",
+   "Fout: Nee.",
+   "Fout: Nee.",
+   "Fout: Nee.",
+   "Fout: De payload doet dat."
+  ],
+  "onzeker": false,
+  "klassieker": 2,
+  "bron": "H8 › Monoclonale antistoffen",
+  "teControleren": false,
+  "sectie": "on8-monoclonale-antistoffen"
+ },
+ {
+  "id": "on-ex-jan26-kulak-12",
+  "set": "huidig",
+  "herkomst": "Kulak jan 2026",
+  "jaar": 2026,
+  "hoofdstuk": 2,
+  "kop": "Baarmoederhalskanker",
+  "soort": "stelling",
+  "type": "mc",
+  "vraag": "Wat is HPV-vaccinatie?",
+  "opties": [
+   "Primaire preventie, enkel meisjes",
+   "Primaire preventie, enkel jongens",
+   "Geen nut",
+   "Secundaire preventie",
+   "Primaire preventie voor meisjes en jongens"
+  ],
+  "juist": 4,
+  "waarom": [
+   "Fout: Ook jongens.",
+   "Fout: Ook meisjes.",
+   "Fout: Wel.",
+   "Fout: Primair.",
+   "Juist: Juist."
+  ],
+  "onzeker": false,
+  "klassieker": 1,
+  "bron": "H2 › Baarmoederhalskanker",
+  "teControleren": false,
+  "sectie": "on2-baarmoederhalskanker"
+ },
+ {
+  "id": "on-ex-jan26-kulak-13",
+  "set": "huidig",
+  "herkomst": "Kulak jan 2026",
+  "jaar": 2026,
+  "hoofdstuk": 4,
+  "kop": "Voorbeeld 1: mismatch-repairdeficiëntie (MMR)",
+  "soort": "stelling",
+  "type": "mc",
+  "vraag": "Wat is waar over deficiënte mismatch repair?",
+  "opties": [
+   "Gain-of-function van MLH1, PMS2, MSH2, MSH6",
+   "Zorgt voor microsatellietstabiliteit",
+   "Aantoonbaar met PCR en immunohistochemie",
+   "Genoomstabiliteit",
+   "Geeft enkel coloncarcinoom"
+  ],
+  "juist": 2,
+  "waarom": [
+   "Fout: Loss of function.",
+   "Fout: Instabiliteit.",
+   "Juist: Juist.",
+   "Fout: Instabiliteit.",
+   "Fout: Ook endometrium, maag."
+  ],
+  "onzeker": true,
+  "klassieker": 1,
+  "bron": "H4 › Voorbeeld 1: mismatch-repairdeficiëntie (MMR)",
+  "teControleren": true,
+  "sectie": "on4-voorbeeld-1-mismatch-repairdeficientie"
+ },
+ {
+  "id": "on-ex-jan26-kulak-14",
+  "set": "huidig",
+  "herkomst": "Kulak jan 2026",
+  "jaar": 2026,
+  "hoofdstuk": 4,
+  "kop": "Hallmark: ontregeld cellulair metabolisme (*deregulating cellular metabolism*) *(studietip)*",
+  "soort": "begrip",
+  "type": "mc",
+  "vraag": "Wat is het Warburg-effect?",
+  "opties": [
+   "Verhoogde glucose-opname omgezet in lactaat, ook bij zuurstof",
+   "Glucose via oxidatieve fosforylering",
+   "Tumorcellen nemen FDG gemakkelijker op en metaboliseren minder snel",
+   "Werking van de PSMA-tracer",
+   "Annihilatie van positronen"
+  ],
+  "juist": 0,
+  "waarom": [
+   "Juist: Juist.",
+   "Fout: Normale cel.",
+   "Fout: Gevolg, niet de definitie.",
+   "Fout: Nee.",
+   "Fout: PET-fysica."
+  ],
+  "onzeker": false,
+  "klassieker": 1,
+  "bron": "H4 › Hallmark: ontregeld cellulair metabolisme (*deregulating cellular metabolism*)",
+  "teControleren": false,
+  "sectie": "on4-hallmark-ontregeld-cellulair-metabolisme"
+ },
+ {
+  "id": "on-ex-jan26-kulak-15",
+  "set": "huidig",
+  "herkomst": "Kulak jan 2026",
+  "jaar": 2026,
+  "hoofdstuk": 7,
+  "kop": "Hoe beschadigt straling een cel?",
+  "soort": "begrip",
+  "type": "mc",
+  "vraag": "Wat is de therapeutische ratio?",
+  "opties": [
+   "Verhouding dosisverschil tumor en huid",
+   "Balans tussen tumorcontrole en sparen van gezond weefsel",
+   "Verhouding werkingsduur",
+   "Verhouding tussen aantal fracties en totale dosis",
+   "Verhouding totale dosis tot behandelduur"
+  ],
+  "juist": 1,
+  "waarom": [
+   "Fout: Nee.",
+   "Juist: Juist.",
+   "Fout: Nee.",
+   "Fout: Beschrijft het schema.",
+   "Fout: Dosisintensiteit."
+  ],
+  "onzeker": false,
+  "klassieker": 1,
+  "bron": "H7 › Hoe beschadigt straling een cel?",
+  "teControleren": false,
+  "sectie": "on7-hoe-beschadigt-straling-cel"
+ },
+ {
+  "id": "on-ex-jan26-kulak-16",
+  "set": "huidig",
+  "herkomst": "Kulak jan 2026",
+  "jaar": 2026,
+  "hoofdstuk": 7,
+  "kop": "Protontherapie",
+  "soort": "stelling",
+  "type": "mc",
+  "vraag": "Wat is het voordeel van protontherapie?",
+  "opties": [
+   "Bragg-piek, geen dosis achter de tumor",
+   "Goedkoper",
+   "Compleet ander mechanisme",
+   "Eén indirect, ander direct",
+   "Fotonen duurder en complexer"
+  ],
+  "juist": 0,
+  "waarom": [
+   "Juist: Juist.",
+   "Fout: Duurder.",
+   "Fout: Zelfde.",
+   "Fout: Nee.",
+   "Fout: Omgekeerd."
+  ],
+  "onzeker": false,
+  "klassieker": 2,
+  "bron": "H7 › Protontherapie",
+  "teControleren": false,
+  "sectie": "on7-protontherapie"
+ },
+ {
+  "id": "on-ex-jan26-kulak-17",
+  "set": "huidig",
+  "herkomst": "Kulak jan 2026",
+  "jaar": 2026,
+  "hoofdstuk": 7,
+  "kop": "",
+  "soort": "begrip",
+  "type": "mc",
+  "vraag": "Welke beeldvorming kan diagnostisch en therapeutisch zijn?",
+  "opties": [
+   "Virtuele endoscopie",
+   "Capsule-endoscopie",
+   "Rx",
+   "Echografie",
+   "Endoscopie"
+  ],
+  "juist": 4,
+  "waarom": [
+   "Fout: Enkel diagnostisch.",
+   "Fout: Enkel diagnostisch.",
+   "Fout: Enkel diagnostisch.",
+   "Fout: Enkel diagnostisch.",
+   "Juist: Biopsie en resectie."
+  ],
+  "onzeker": false,
+  "klassieker": 1,
+  "bron": "H7 › aanvulling (beeldvorming, les 6)",
+  "teControleren": false,
+  "marker": "aanvulling",
+  "sectie": ""
+ },
+ {
+  "id": "on-ex-jan26-kulak-18",
+  "set": "huidig",
+  "herkomst": "Kulak jan 2026",
+  "jaar": 2026,
+  "hoofdstuk": 6,
+  "kop": "Snederanden: de R-classificatie",
+  "soort": "stelling",
+  "type": "mc",
+  "vraag": "Wat is waar over vrije snedevlakken?",
+  "opties": [
+   "Oncoloog bepaalt ze",
+   "Predictor van prognose",
+   "Niet belangrijk bij tumoren > 5 cm",
+   "Niet relevant",
+   "Na neoadjuvante therapie belangrijk"
+  ],
+  "juist": 1,
+  "waarom": [
+   "Fout: Patholoog.",
+   "Juist: Juist.",
+   "Fout: Wel.",
+   "Fout: Wel.",
+   "Fout: Ook, maar niet de kern."
+  ],
+  "onzeker": false,
+  "klassieker": 2,
+  "bron": "H6 › Snederanden: de R-classificatie",
+  "teControleren": false,
+  "sectie": "on6-snederanden-r-classificatie"
+ },
+ {
+  "id": "on-ex-jan26-kulak-19",
+  "set": "huidig",
+  "herkomst": "Kulak jan 2026",
+  "jaar": 2026,
+  "hoofdstuk": 4,
+  "kop": "Hallmark: replicatieve onsterfelijkheid (*enabling replicative immortality*) *(studietip)*",
+  "soort": "stelling",
+  "type": "mc",
+  "vraag": "Wat klopt over telomerase?",
+  "opties": [
+   "Sequentie TTAAGGG",
+   "90 % van de humane tumorcellen reactiveert het",
+   "Chromatinestructuur aan de uiteinden",
+   "Vertraagd geactiveerd, tumorsuppressief",
+   "Aanwezig in somatische cellen"
+  ],
+  "juist": 1,
+  "waarom": [
+   "Fout: TTAGGG.",
+   "Juist: Juist.",
+   "Fout: Telomeren.",
+   "Fout: Oncogeen.",
+   "Fout: Niet."
+  ],
+  "onzeker": false,
+  "klassieker": 2,
+  "bron": "H4 › Hallmark: replicatieve onsterfelijkheid (*enabling replicative immortality*)",
+  "teControleren": false,
+  "sectie": "on4-hallmark-replicatieve-onsterfelijkheid"
+ },
+ {
+  "id": "on-ex-jan26-kulak-20",
+  "set": "huidig",
+  "herkomst": "Kulak jan 2026",
+  "jaar": 2026,
+  "hoofdstuk": 1,
+  "kop": "Kanker en leeftijd",
+  "soort": "getal",
+  "type": "mc",
+  "vraag": "Hoeveel kinderen krijgen in België jaarlijks kanker?",
+  "opties": [
+   "> 30",
+   "> 300",
+   "> 3000",
+   "> 10.000",
+   "> 30.000"
+  ],
+  "juist": 1,
+  "waarom": [
+   "Fout: Te laag.",
+   "Juist: Juist.",
+   "Fout: Te hoog.",
+   "Fout: Te hoog.",
+   "Fout: Te hoog."
+  ],
+  "onzeker": false,
+  "klassieker": 3,
+  "bron": "H1 › Kanker en leeftijd",
+  "teControleren": false,
+  "sectie": "on1-kanker-leeftijd"
+ },
+ {
+  "id": "on-ex-jan26-kulak-21",
+  "set": "huidig",
+  "herkomst": "Kulak jan 2026",
+  "jaar": 2026,
+  "hoofdstuk": 6,
+  "kop": "Staging: cTNM en pTNM",
+  "soort": "casus",
+  "type": "mc",
+  "vraag": "cT1N2M0 bij borstkanker; na ingreep pT1N1Mx. Volgende stap?",
+  "opties": [
+   "Patholoog zocht onvoldoende",
+   "Dit kan niet: c en p moeten gelijk zijn",
+   "Patholoog heeft gelijk, klaar",
+   "Discrepantie onderzoeken, bij twijfel patholoog bellen",
+   "Niets doen"
+  ],
+  "juist": 3,
+  "waarom": [
+   "Fout: Niet aannemen.",
+   "Fout: Kan wel verschillen.",
+   "Fout: Verklaring zoeken.",
+   "Juist: Juist.",
+   "Fout: Nee."
+  ],
+  "onzeker": false,
+  "klassieker": 1,
+  "bron": "H6 › Staging: cTNM en pTNM",
+  "teControleren": false,
+  "sectie": "on6-staging-ctnm-ptnm"
+ },
+ {
+  "id": "on-ex-jan26-kulak-22",
+  "set": "huidig",
+  "herkomst": "Kulak jan 2026",
+  "jaar": 2026,
+  "hoofdstuk": 3,
+  "kop": "Hallmark 3: invasie en metastasering (*activating invasion and metastasis*)",
+  "soort": "begrip",
+  "type": "mc",
+  "vraag": "Wat is EMT?",
+  "opties": [
+   "Iets met apoptose",
+   "Epitheliale cellen krijgen mesenchymale eigenschappen",
+   "Mesenchymale cellen krijgen epitheliale eigenschappen",
+   "Een lichaamsvreemde immuunreactie tegen tumoren",
+   "Enkel in tumorcellen"
+  ],
+  "juist": 1,
+  "waarom": [
+   "Fout: Nee.",
+   "Juist: Juist.",
+   "Fout: MET.",
+   "Fout: Nee.",
+   "Fout: Ook fysiologisch."
+  ],
+  "onzeker": false,
+  "klassieker": 1,
+  "bron": "H3 › Hallmark 3: invasie en metastasering (*activating invasion and metastasis*)",
+  "teControleren": false,
+  "sectie": "on3-hallmark-3-invasie-metastasering"
+ },
+ {
+  "id": "on-ex-jan26-kulak-23",
+  "set": "huidig",
+  "herkomst": "Kulak jan 2026",
+  "jaar": 2026,
+  "hoofdstuk": 6,
+  "kop": "Types van oncologische resectie",
+  "soort": "begrip",
+  "type": "mc",
+  "vraag": "Wat is intracavitaire chemotherapie?",
+  "opties": [
+   "Alles fout",
+   "Chemo in holtes zoals de intraperitoneale ruimte",
+   "Chemo bij cavia's",
+   "Chemo tussen twee andere behandelingen"
+  ],
+  "juist": 1,
+  "waarom": [
+   "Fout: Nee.",
+   "Juist: Juist.",
+   "Fout: Onzin.",
+   "Fout: Nee."
+  ],
+  "onzeker": false,
+  "klassieker": 1,
+  "bron": "H6 › Types van oncologische resectie",
+  "teControleren": false,
+  "sectie": "on6-types-oncologische-resectie"
+ },
+ {
+  "id": "on-ex-jan26-kulak-24",
+  "set": "huidig",
+  "herkomst": "Kulak jan 2026",
+  "jaar": 2026,
+  "hoofdstuk": 6,
+  "kop": "Multidisciplinaire oncologische zorg",
+  "soort": "stelling",
+  "type": "mc",
+  "vraag": "Wat is een oncologisch multidisciplinair consult?",
+  "opties": [
+   "Enkel administratie, geen behandeling",
+   "Alle nieuwe diagnoses worden besproken",
+   "Enkel uitgezaaide tumoren",
+   "De patiënt volgt het consult mee",
+   "Geen behandelplan"
+  ],
+  "juist": 1,
+  "waarom": [
+   "Fout: Nee.",
+   "Juist: Juist.",
+   "Fout: Nee.",
+   "Fout: Nee.",
+   "Fout: Wel."
+  ],
+  "onzeker": false,
+  "klassieker": 1,
+  "bron": "H6 › Multidisciplinaire oncologische zorg",
+  "teControleren": false,
+  "sectie": "on6-multidisciplinaire-oncologische-zorg"
+ },
+ {
+  "id": "on-ex-jan26-kulak-25",
+  "set": "huidig",
+  "herkomst": "Kulak jan 2026",
+  "jaar": 2026,
+  "hoofdstuk": 8,
+  "kop": "Eindpunten in fase III en surrogaten",
+  "soort": "studie",
+  "type": "mc",
+  "vraag": "Wat is een fase I-onderzoek?",
+  "opties": [
+   "De eerste keer dat het middel bij mensen getest wordt",
+   "De eerste keer op diermodellen",
+   "Een genetisch/cellulair essay",
+   "Na marktintroductie",
+   "Eerste keer op levende cellen"
+  ],
+  "juist": 0,
+  "waarom": [
+   "Juist: Toxiciteit en dosisbepaling.",
+   "Fout: Preklinisch.",
+   "Fout: Preklinisch.",
+   "Fout: Fase IV.",
+   "Fout: Preklinisch."
+  ],
+  "onzeker": false,
+  "klassieker": 1,
+  "bron": "H8 › Eindpunten in fase III en surrogaten",
+  "teControleren": true,
+  "sectie": "on8-eindpunten-fase-iii-surrogaten"
+ },
+ {
+  "id": "on-ex-jan26-kulak-26",
+  "set": "huidig",
+  "herkomst": "Kulak jan 2026",
+  "jaar": 2026,
+  "hoofdstuk": 7,
+  "kop": "Radionuclidentherapie en theranostiek",
+  "soort": "begrip",
+  "type": "mc",
+  "vraag": "Nadeel van SPECT t.o.v. PET?",
+  "opties": [
+   "Duurder",
+   "Lage resolutie",
+   "Kortere halfwaardetijd",
+   "PET breder beschikbaar"
+  ],
+  "juist": 1,
+  "waarom": [
+   "Fout: PET duurder.",
+   "Juist: Juist.",
+   "Fout: Nee.",
+   "Fout: Geen nadeel van SPECT."
+  ],
+  "onzeker": false,
+  "klassieker": 1,
+  "bron": "H7 › Radionuclidentherapie en theranostiek",
+  "teControleren": false,
+  "marker": "aanvulling",
+  "sectie": "on7-radionuclidentherapie-theranostiek"
+ },
+ {
+  "id": "on-ex-jan26-kulak-27",
+  "set": "huidig",
+  "herkomst": "Kulak jan 2026",
+  "jaar": 2026,
+  "hoofdstuk": 8,
+  "kop": "Receptortyrosinekinasen (RTK) en hun remmers *(typevoorbeelden)*",
+  "soort": "begrip",
+  "type": "mc",
+  "vraag": "Wat is een NTRK-fusie?",
+  "opties": [
+   "Samenwerking tussen ziekenhuizen",
+   "Tumor-agnostische genfusie, laag voorkomen",
+   "Combinatie van geneesmiddelen",
+   "Een resistentiemutatie van EGFR"
+  ],
+  "juist": 1,
+  "waarom": [
+   "Fout: Onzin.",
+   "Juist: Juist.",
+   "Fout: Nee.",
+   "Fout: T790M."
+  ],
+  "onzeker": false,
+  "klassieker": 1,
+  "bron": "H8 › Receptortyrosinekinasen (RTK) en hun remmers *(typevoorbeelden)*",
+  "teControleren": false,
+  "sectie": "on8-receptortyrosinekinasen-hun-remmers"
+ },
+ {
+  "id": "on-ex-jan26-kulak-28",
+  "set": "huidig",
+  "herkomst": "Kulak jan 2026",
+  "jaar": 2026,
+  "hoofdstuk": 2,
+  "kop": "Straling",
+  "soort": "situatie",
+  "type": "mc",
+  "vraag": "Welke straling veroorzaakt het meeste kankers?",
+  "opties": [
+   "Infrarood",
+   "UV",
+   "Elektromagnetische straling (algemeen)",
+   "Zichtbaar licht",
+   "X-stralen"
+  ],
+  "juist": 1,
+  "waarom": [
+   "Fout: Nee.",
+   "Juist: Juist.",
+   "Fout: Te vaag.",
+   "Fout: Nee.",
+   "Fout: 2-3 % ioniserend."
+  ],
+  "onzeker": false,
+  "klassieker": 1,
+  "bron": "H2 › Straling",
+  "teControleren": false,
+  "sectie": "on2-straling"
+ },
+ {
+  "id": "on-ex-jan26-kulak-29",
+  "set": "huidig",
+  "herkomst": "Kulak jan 2026",
+  "jaar": 2026,
+  "hoofdstuk": 7,
+  "kop": "Fysica: ioniserende straling",
+  "soort": "getal",
+  "type": "mc",
+  "vraag": "Welke bron geeft de hoogste effectieve dosis?",
+  "opties": [
+   "PET/CT",
+   "CT",
+   "Een jaar achtergrondstraling",
+   "Vlucht New York-Brussel",
+   "Rx"
+  ],
+  "juist": 0,
+  "waarom": [
+   "Juist: Hoogste.",
+   "Fout: Lager.",
+   "Fout: Lager.",
+   "Fout: Laag.",
+   "Fout: Laag."
+  ],
+  "onzeker": false,
+  "klassieker": 1,
+  "bron": "H7 › Fysica: ioniserende straling",
+  "teControleren": false,
+  "marker": "aanvulling",
+  "sectie": "on7-fysica-ioniserende-straling"
+ },
+ {
+  "id": "on-ex-jan26-kulak-30",
+  "set": "huidig",
+  "herkomst": "Kulak jan 2026",
+  "jaar": 2026,
+  "hoofdstuk": 3,
+  "kop": "Hallmark 1: aanhoudende groeistimulatie (*sustaining proliferative signalling*)",
+  "soort": "begrip",
+  "type": "mc",
+  "vraag": "Wat betekent aanhoudende proliferatie bij tumorcellen?",
+  "opties": [
+   "Blijvend groeien door mutaties in signaalroutes",
+   "Remmen van antiproliferatieve signalen",
+   "Stopzetten van de celcyclus",
+   "Verlies van celdood"
+  ],
+  "juist": 0,
+  "waarom": [
+   "Juist: Juist.",
+   "Fout: Dat is hallmark 2.",
+   "Fout: Nee.",
+   "Fout: Hallmark 'weerstand tegen celdood'."
+  ],
+  "onzeker": false,
+  "klassieker": 1,
+  "bron": "H3 › Hallmark 1: aanhoudende groeistimulatie (*sustaining proliferative signalling*)",
+  "teControleren": false,
+  "sectie": "on3-hallmark-1-aanhoudende-groeistimulatie"
+ },
+ {
+  "id": "on-ex-jan26-kulak-31",
+  "set": "huidig",
+  "herkomst": "Kulak jan 2026",
+  "jaar": 2026,
+  "hoofdstuk": 3,
+  "kop": "Tumorbevorderende inflammatie",
+  "soort": "stelling",
+  "type": "mc",
+  "vraag": "Wat is juist over chronische inflammatie?",
+  "opties": [
+   "Altijd tumoronderdrukkend",
+   "Geen invloed",
+   "Bevordert tumorgroei via DNA-schade, celcycluseffect e.a.",
+   "Enkel acute bevordert tumoren"
+  ],
+  "juist": 2,
+  "waarom": [
+   "Fout: Nee.",
+   "Fout: Nee.",
+   "Juist: Juist.",
+   "Fout: Omgekeerd."
+  ],
+  "onzeker": false,
+  "klassieker": 1,
+  "bron": "H3 › Tumorbevorderende inflammatie",
+  "teControleren": false,
+  "sectie": "on3-tumorbevorderende-inflammatie"
+ },
+ {
+  "id": "on-ex-jan26-kulak-32",
+  "set": "huidig",
+  "herkomst": "Kulak jan 2026",
+  "jaar": 2026,
+  "hoofdstuk": 4,
+  "kop": "Hallmark: ontregeld cellulair metabolisme (*deregulating cellular metabolism*) *(studietip)*",
+  "soort": "mechanisme",
+  "type": "mc",
+  "vraag": "Hoe werkt een IDH1-mutatie bij cholangiocarcinoom?",
+  "opties": [
+   "Hypermethylatie",
+   "Activeert DNA-demethylasen",
+   "Induceert angiogenese",
+   "Behandeld met bevacizumab"
+  ],
+  "juist": 0,
+  "waarom": [
+   "Juist: Juist.",
+   "Fout: Remt.",
+   "Fout: Niet het mechanisme.",
+   "Fout: Ivosidenib."
+  ],
+  "onzeker": false,
+  "klassieker": 1,
+  "bron": "H4 › Hallmark: ontregeld cellulair metabolisme (*deregulating cellular metabolism*)",
+  "teControleren": false,
+  "sectie": "on4-hallmark-ontregeld-cellulair-metabolisme"
+ },
+ {
+  "id": "on-ex-jan26-kulak-33",
+  "set": "huidig",
+  "herkomst": "Kulak jan 2026",
+  "jaar": 2026,
+  "hoofdstuk": 9,
+  "kop": "Integratieve oncologie (IO)",
+  "soort": "stelling",
+  "type": "mc",
+  "vraag": "Wat is waar over complementaire therapieën?",
+  "opties": [
+   "Er is geen evidentie",
+   "Kunnen standaard in de zorgplanning zitten",
+   "Hebben geen nut",
+   "Vervangen conventionele therapie"
+  ],
+  "juist": 1,
+  "waarom": [
+   "Fout: Sommige onderbouwd.",
+   "Juist: Juist.",
+   "Fout: Nee.",
+   "Fout: Dat is alternatief."
+  ],
+  "onzeker": false,
+  "klassieker": 1,
+  "bron": "H9 › Integratieve oncologie (IO)",
+  "teControleren": false,
+  "sectie": "on9-integratieve-oncologie"
+ },
+ {
+  "id": "on-ex-jan26-kulak-34",
+  "set": "huidig",
+  "herkomst": "Kulak jan 2026",
+  "jaar": 2026,
+  "hoofdstuk": 5,
+  "kop": "Het pathologieverslag deel 2: biologisch gedrag (goed- of kwaadaardig) *(studietip)*",
+  "soort": "zeker-fout",
+  "type": "mc",
+  "vraag": "Wat is fout?",
+  "opties": [
+   "Goedaardige tumoren kunnen zelden metastaseren",
+   "Differentiatie bestudeer je goed met radiologie",
+   "Differentiatie kan verschillen van histogenese",
+   "Tumoren zijn slecht gedifferentieerd"
+  ],
+  "juist": null,
+  "waarom": [
+   "Verdedigbaar juist ('nooit tot zeer zeldzaam').",
+   "Fout: histologie.",
+   "Juist.",
+   "Mogelijk."
+  ],
+  "onzeker": true,
+  "klassieker": 1,
+  "bron": "H5 › Het pathologieverslag deel 2: biologisch gedrag (goed- of kwaadaardig)",
+  "teControleren": true,
+  "sectie": "on5-pathologieverslag-deel-2-biologisch"
+ },
+ {
+  "id": "on-ex-jan26-kulak-36",
+  "set": "huidig",
+  "herkomst": "Kulak jan 2026",
+  "jaar": 2026,
+  "hoofdstuk": 8,
+  "kop": "Immuuncheckpointremmers *(studietip)*",
+  "soort": "begrip",
+  "type": "mc",
+  "vraag": "Welk soort therapie zijn PD-1-remmers?",
+  "opties": [
+   "Chemotherapie",
+   "Radiotherapie",
+   "Bispecifieke T-cel engagers",
+   "Immuuncheckpointinhibitoren"
+  ],
+  "juist": 3,
+  "waarom": [
+   "Fout: Nee.",
+   "Fout: Nee.",
+   "Fout: Andere klasse.",
+   "Juist: Juist."
+  ],
+  "onzeker": false,
+  "klassieker": 1,
+  "bron": "H8 › Immuuncheckpointremmers",
+  "teControleren": false,
+  "sectie": "on8-immuuncheckpointremmers"
+ },
+ {
+  "id": "on-ex-jan26-kulak-37",
+  "set": "huidig",
+  "herkomst": "Kulak jan 2026",
+  "jaar": 2026,
+  "hoofdstuk": 7,
+  "kop": "Radionuclidentherapie en theranostiek",
+  "soort": "begrip",
+  "type": "mc",
+  "vraag": "Wat betekent theranostiek?",
+  "opties": [
+   "Combinatie van diagnostiek en therapie met één vector",
+   "Thermische energie als behandeling",
+   "Combinatie van twee verschillende vectoren voor diagnose en therapie",
+   "Combinatie van chemotherapie en radiotherapie"
+  ],
+  "juist": 0,
+  "waarom": [
+   "Juist: Juist.",
+   "Fout: Nee.",
+   "Fout: Eén vector.",
+   "Fout: Chemoradiotherapie."
+  ],
+  "onzeker": false,
+  "klassieker": 1,
+  "bron": "H7 › Radionuclidentherapie en theranostiek",
+  "teControleren": false,
+  "sectie": "on7-radionuclidentherapie-theranostiek"
+ },
+ {
+  "id": "on-ex-jan26-kulak-38",
+  "set": "huidig",
+  "herkomst": "Kulak jan 2026",
+  "jaar": 2026,
+  "hoofdstuk": 8,
+  "kop": "Principes van geneesmiddelen in de oncologie",
+  "soort": "begrip",
+  "type": "mc",
+  "vraag": "Wat betekent chemotherapie concomitant aan radiotherapie?",
+  "opties": [
+   "Voor de radiotherapie",
+   "Op hetzelfde moment",
+   "Afwisselend",
+   "Chemotherapie na het einde van de radiotherapie"
+  ],
+  "juist": 1,
+  "waarom": [
+   "Fout: Nee.",
+   "Juist: Juist.",
+   "Fout: Nee.",
+   "Fout: Adjuvant."
+  ],
+  "onzeker": false,
+  "klassieker": 1,
+  "bron": "H8 › Principes van geneesmiddelen in de oncologie",
+  "teControleren": false,
+  "sectie": "on8-principes-geneesmiddelen-oncologie"
+ },
+ {
+  "id": "on-ex-jan26-kulak-39",
+  "set": "huidig",
+  "herkomst": "Kulak jan 2026",
+  "jaar": 2026,
+  "hoofdstuk": 8,
+  "kop": "Botversterkers",
+  "soort": "situatie",
+  "type": "mc",
+  "vraag": "Welk geneesmiddel geeft osteonecrose van de kaak?",
+  "opties": [
+   "Cetuximab",
+   "Trastuzumab",
+   "Botversterkers",
+   "Imatinib"
+  ],
+  "juist": 2,
+  "waarom": [
+   "Fout: Rash.",
+   "Fout: Cardiotoxiciteit.",
+   "Juist: Juist.",
+   "Fout: Oedeem."
+  ],
+  "onzeker": false,
+  "klassieker": 1,
+  "bron": "H8 › Botversterkers",
+  "teControleren": false,
+  "sectie": "on8-botversterkers"
+ },
+ {
+  "id": "on-ex-oud-2025-01",
+  "set": "huidig",
+  "herkomst": "oud examen 2025",
+  "jaar": 2025,
+  "hoofdstuk": 1,
+  "kop": "Trends: wat beweegt de cijfers echt?",
+  "soort": "stelling",
+  "type": "mc",
+  "vraag": "Wat klopt over de incidentie van kanker in Europa en Noord-Amerika?",
+  "opties": [
+   "Ze daalt bij de meeste solide tumoren dankzij preventie",
+   "Ze daalt duidelijk voor sommige tumoren",
+   "Ze blijft stabiel",
+   "Ze stijgt voor alle solide tumoren"
+  ],
+  "juist": 1,
+  "waarom": [
+   "Fout: Overstatement; veel tumoren stabiel of stijgend.",
+   "Juist: Bv. maagkanker; longkanker bij mannen.",
+   "Fout: Niet voor alle tumoren.",
+   "Fout: Nee."
+  ],
+  "onzeker": false,
+  "klassieker": 2,
+  "bron": "H1 › Trends: wat beweegt de cijfers echt?",
+  "teControleren": true,
+  "sectie": "on1-trends-wat-beweegt-cijfers"
+ },
+ {
+  "id": "on-ex-oud-2025-03",
+  "set": "huidig",
+  "herkomst": "oud examen 2025",
+  "jaar": 2025,
+  "hoofdstuk": 2,
+  "kop": "Primaire preventie: oorzaken vermijden",
+  "soort": "stelling",
+  "type": "mc",
+  "vraag": "Wat is juist over levensstijl en kanker?",
+  "opties": [
+   "Er zijn te weinig epidemiologische gegevens",
+   "Levensstijl beïnvloedt enkel het cardiovasculair risico",
+   "Levensstijl beïnvloedt ook de incidentie én mortaliteit van kanker",
+   "Het effect van levensstijl op kanker is verwaarloosbaar"
+  ],
+  "juist": 2,
+  "waarom": [
+   "Fout: Ruim onderbouwd.",
+   "Fout: Ook kanker.",
+   "Juist: Juist.",
+   "Fout: Bijna de helft van de gevallen is vermijdbaar."
+  ],
+  "onzeker": false,
+  "klassieker": 1,
+  "bron": "H2 › Primaire preventie: oorzaken vermijden",
+  "teControleren": false,
+  "sectie": "on2-primaire-preventie-oorzaken-vermijden"
+ },
+ {
+  "id": "on-ex-oud-2024-04",
+  "set": "oud-vak",
+  "herkomst": "oud examen 2024",
+  "jaar": 2024,
+  "hoofdstuk": 1,
+  "kop": "Incidentie versus mortaliteit: hoe agressief is een tumor?",
+  "soort": "situatie",
+  "type": "mc",
+  "vraag": "Welke tumor heeft een hoge prevalentie én een uitstekende 5-jaarsoverleving?",
+  "opties": [
+   "Glioblastoom",
+   "Pancreasadenocarcinoom",
+   "Prostaatcarcinoom",
+   "Kleincellig bronchuscarcinoom"
+  ],
+  "juist": 2,
+  "waarom": [
+   "Fout: Slechte overleving.",
+   "Fout: Incidentie ≈ mortaliteit.",
+   "Juist: Hoge incidentie, lage mortaliteit.",
+   "Fout: Slechte overleving."
+  ],
+  "onzeker": false,
+  "klassieker": 1,
+  "bron": "H1 › Incidentie versus mortaliteit: hoe agressief is een tumor?",
+  "teControleren": true,
+  "sectie": "on1-incidentie-versus-mortaliteit-hoe"
+ },
+ {
+  "id": "on-ex-oud-2023-05",
+  "set": "huidig",
+  "herkomst": "oud examen 2023",
+  "jaar": 2023,
+  "hoofdstuk": 1,
+  "kop": "Kanker en leeftijd",
+  "soort": "stelling",
+  "type": "mc",
+  "vraag": "Wat klopt over kanker bij kinderen?",
+  "opties": [
+   "Het is zeldzaam",
+   "Het is moeilijker te behandelen dan bij volwassenen",
+   "Het heeft een bijzonder slechte prognose",
+   "Kinderen zijn minder gevoelig voor chemotherapie"
+  ],
+  "juist": 0,
+  "waarom": [
+   "Juist: Minder dan 1 % van alle tumoren.",
+   "Fout: Vaak goede prognose.",
+   "Fout: Vaak goed.",
+   "Fout: Vaak chemogevoelig."
+  ],
+  "onzeker": false,
+  "klassieker": 4,
+  "bron": "H1 › Kanker en leeftijd",
+  "teControleren": false,
+  "sectie": "on1-kanker-leeftijd"
+ },
+ {
+  "id": "on-ex-oud-2019-06",
+  "set": "huidig",
+  "herkomst": "oud examen 2019",
+  "jaar": 2019,
+  "hoofdstuk": 1,
+  "kop": "De klassieke mechanismen en symptomen",
+  "soort": "zeker-fout",
+  "type": "mc",
+  "vraag": "Welke van deze is geen B-symptoom?",
+  "opties": [
+   "Gewichtsverlies",
+   "Koorts",
+   "Nachtzweten",
+   "Alopecia"
+  ],
+  "juist": 3,
+  "waarom": [
+   "Fout: Hoort bij KNG.",
+   "Fout: Hoort bij KNG.",
+   "Fout: Hoort bij KNG.",
+   "Juist: Geen B-symptoom."
+  ],
+  "onzeker": false,
+  "klassieker": 1,
+  "bron": "H1 › De klassieke mechanismen en symptomen",
+  "teControleren": false,
+  "sectie": "on1-klassieke-mechanismen-symptomen"
+ },
+ {
+  "id": "on-ex-oud-2018-07",
+  "set": "huidig",
+  "herkomst": "oud examen 2018",
+  "jaar": 2018,
+  "hoofdstuk": 8,
+  "kop": "Beoordeling van de respons: RECIST 1.1 *(studietip)*",
+  "soort": "stelling",
+  "type": "mc",
+  "vraag": "Wat klopt over RECIST 1.1?",
+  "opties": [
+   "Maximaal 5 target lesions, maximaal 2 per orgaan",
+   "Maximaal 5 letsels per orgaan",
+   "Enkel tumoren die voldoende verkleind zijn worden beoordeeld",
+   "Het meet de toxiciteit (CTCAE)"
+  ],
+  "juist": 0,
+  "waarom": [
+   "Juist: Juist.",
+   "Fout: Fout.",
+   "Fout: Nee.",
+   "Fout: Respons."
+  ],
+  "onzeker": false,
+  "klassieker": 3,
+  "bron": "H8 › Beoordeling van de respons: RECIST 1.1",
+  "teControleren": false,
+  "sectie": "on8-beoordeling-respons-recist-1"
+ },
+ {
+  "id": "on-ex-oud-2018-08",
+  "set": "huidig",
+  "herkomst": "oud examen 2018",
+  "jaar": 2018,
+  "hoofdstuk": 8,
+  "kop": "Beoordeling van de respons: RECIST 1.1 *(studietip)*",
+  "soort": "begrip",
+  "type": "mc",
+  "vraag": "Wat is de objective response rate?",
+  "opties": [
+   "CR + PR",
+   "CR + PR + SD",
+   "CR + PD",
+   "SD + PD"
+  ],
+  "juist": 0,
+  "waarom": [
+   "Juist: Juist.",
+   "Fout: Clinical benefit rate.",
+   "Fout: Nee.",
+   "Fout: Nee."
+  ],
+  "onzeker": false,
+  "klassieker": 3,
+  "bron": "H8 › Beoordeling van de respons: RECIST 1.1",
+  "teControleren": false,
+  "sectie": "on8-beoordeling-respons-recist-1"
+ },
+ {
+  "id": "on-ex-oud-2018-09",
+  "set": "huidig",
+  "herkomst": "oud examen 2018",
+  "jaar": 2018,
+  "hoofdstuk": 8,
+  "kop": "Eindpunten in fase III en surrogaten",
+  "soort": "studie",
+  "type": "mc",
+  "vraag": "Welke outcome-parameter is de gouden standaard in studies in de oncologie?",
+  "opties": [
+   "Objective response rate",
+   "Progressievrije overleving",
+   "Kwaliteit van leven",
+   "Totale overleving"
+  ],
+  "juist": 3,
+  "waarom": [
+   "Fout: Surrogaat.",
+   "Fout: Surrogaat.",
+   "Fout: Belangrijk, maar niet gouden standaard.",
+   "Juist: Reëel eindpunt."
+  ],
+  "onzeker": false,
+  "klassieker": 1,
+  "bron": "H8 › Eindpunten in fase III en surrogaten",
+  "teControleren": true,
+  "sectie": "on8-eindpunten-fase-iii-surrogaten"
+ },
+ {
+  "id": "on-ex-oud-2015-10",
+  "set": "huidig",
+  "herkomst": "oud examen 2015",
+  "jaar": 2015,
+  "hoofdstuk": 8,
+  "kop": "Principes van geneesmiddelen in de oncologie",
+  "soort": "zeker-fout",
+  "type": "mc",
+  "vraag": "Welke uitspraak past niet bij palliatieve behandeling?",
+  "opties": [
+   "Symptoomverlichting",
+   "Levenskwaliteit verbeteren of behouden",
+   "Adjuvante chemotherapie bij een vastweefselmaligniteit",
+   "Verlengen van de ziektevrije overleving"
+  ],
+  "juist": 2,
+  "waarom": [
+   "Fout: Past.",
+   "Fout: Past.",
+   "Juist: Curatief.",
+   "Fout: Kan bij palliatieve systeemtherapie."
+  ],
+  "onzeker": false,
+  "klassieker": 1,
+  "bron": "H8 › Principes van geneesmiddelen in de oncologie",
+  "teControleren": true,
+  "sectie": "on8-principes-geneesmiddelen-oncologie"
+ },
+ {
+  "id": "on-ex-oud-2016-11",
+  "set": "huidig",
+  "herkomst": "oud examen 2016",
+  "jaar": 2016,
+  "hoofdstuk": 8,
+  "kop": "Principes van geneesmiddelen in de oncologie",
+  "soort": "stelling",
+  "type": "mc",
+  "vraag": "Wat is juist over neoadjuvante chemotherapie?",
+  "opties": [
+   "Een nieuw soort behandeling",
+   "Wordt gegeven na de chirurgie",
+   "Is onderdeel van curatieve therapie",
+   "Is altijd goed bij metastasen"
+  ],
+  "juist": 2,
+  "waarom": [
+   "Fout: Nee.",
+   "Fout: Dat is adjuvant.",
+   "Juist: Juist.",
+   "Fout: Nee."
+  ],
+  "onzeker": false,
+  "klassieker": 1,
+  "bron": "H8 › Principes van geneesmiddelen in de oncologie",
+  "teControleren": false,
+  "sectie": "on8-principes-geneesmiddelen-oncologie"
+ },
+ {
+  "id": "on-ex-oud-2018-12",
+  "set": "huidig",
+  "herkomst": "oud examen 2018",
+  "jaar": 2018,
+  "hoofdstuk": 8,
+  "kop": "Modellen van tumorgroei en chemosensitiviteit",
+  "soort": "situatie",
+  "type": "mc",
+  "vraag": "Welke tumor is het meest chemogevoelig?",
+  "opties": [
+   "Glioblastoom",
+   "Kiemceltumor",
+   "Pancreascarcinoom",
+   "Osteosarcoom met resistent gedrag"
+  ],
+  "juist": 1,
+  "waarom": [
+   "Fout: Slecht.",
+   "Juist: Curatief met chemotherapie.",
+   "Fout: Slecht.",
+   "Fout: Niet de meest."
+  ],
+  "onzeker": false,
+  "klassieker": 3,
+  "bron": "H8 › Modellen van tumorgroei en chemosensitiviteit",
+  "teControleren": false,
+  "sectie": "on8-modellen-tumorgroei-chemosensitiviteit"
+ },
+ {
+  "id": "on-ex-oud-2013-13",
+  "set": "oud-vak",
+  "herkomst": "oud examen 2013",
+  "jaar": 2013,
+  "hoofdstuk": 8,
+  "kop": "De klassen",
+  "soort": "begrip",
+  "type": "mc",
+  "vraag": "Tot welke groep behoren de taxanen en de vinca-alkaloïden?",
+  "opties": [
+   "Alkylantia",
+   "Antimetabolieten",
+   "Metafaseremmers (microtubuliremmers)",
+   "Topo-isomeraseremmers"
+  ],
+  "juist": 2,
+  "waarom": [
+   "Fout: Binden DNA.",
+   "Fout: Imiteren purines/pyrimidines.",
+   "Juist: Juist.",
+   "Fout: Andere klasse."
+  ],
+  "onzeker": false,
+  "klassieker": 2,
+  "bron": "H8 › De klassen",
+  "teControleren": false,
+  "sectie": "on8-klassen"
+ },
+ {
+  "id": "on-ex-oud-2023-14",
+  "set": "huidig",
+  "herkomst": "oud examen 2023",
+  "jaar": 2023,
+  "hoofdstuk": 2,
+  "kop": "Medicatie",
+  "soort": "situatie",
+  "type": "mc",
+  "vraag": "Wat kan wel een nieuwe kanker veroorzaken?",
+  "opties": [
+   "Stadiëring",
+   "Biopsie",
+   "Excisie",
+   "Etoposide (chemotherapie)"
+  ],
+  "juist": 3,
+  "waarom": [
+   "Fout: Nee.",
+   "Fout: Nee.",
+   "Fout: Nee.",
+   "Juist: DNA-schade, secundaire maligniteit."
+  ],
+  "onzeker": false,
+  "klassieker": 3,
+  "bron": "H2 › Medicatie",
+  "teControleren": false,
+  "sectie": "on2-medicatie"
+ },
+ {
+  "id": "on-ex-oud-2015-15",
+  "set": "huidig",
+  "herkomst": "oud examen 2015",
+  "jaar": 2015,
+  "hoofdstuk": 8,
+  "kop": "Orgaantoxiciteit",
+  "soort": "zeker-fout",
+  "type": "mc",
+  "vraag": "Welke is geen blijvende late nevenwerking van chemotherapie?",
+  "opties": [
+   "Haarverlies",
+   "Hartfalen door anthracyclines",
+   "Longfibrose door bleomycine",
+   "Perifere neuropathie door cisplatine"
+  ],
+  "juist": 0,
+  "waarom": [
+   "Juist: Hergroei na 6-8 weken.",
+   "Fout: Cumulatief en irreversibel.",
+   "Fout: Irreversibel.",
+   "Fout: Kan blijvend zijn."
+  ],
+  "onzeker": false,
+  "klassieker": 1,
+  "bron": "H8 › Orgaantoxiciteit",
+  "teControleren": false,
+  "sectie": "on8-orgaantoxiciteit"
+ },
+ {
+  "id": "on-ex-oud-2016-16",
+  "set": "huidig",
+  "herkomst": "oud examen 2016",
+  "jaar": 2016,
+  "hoofdstuk": 7,
+  "kop": "Hoe beschadigt straling een cel?",
+  "soort": "mechanisme",
+  "type": "mc",
+  "vraag": "Welke DNA-schade correleert het best met celdood?",
+  "opties": [
+   "Schade aan één base",
+   "Enkelstrengsbreuk",
+   "Dubbelstrengsbreuk",
+   "Binding aan DNA-eiwitten"
+  ],
+  "juist": 2,
+  "waarom": [
+   "Fout: Wordt hersteld.",
+   "Fout: Meestal snel hersteld.",
+   "Juist: Dodelijke letsels.",
+   "Fout: Eén per Gy."
+  ],
+  "onzeker": false,
+  "klassieker": 3,
+  "bron": "H7 › Hoe beschadigt straling een cel?",
+  "teControleren": false,
+  "sectie": "on7-hoe-beschadigt-straling-cel"
+ },
+ {
+  "id": "on-ex-oud-2013-17",
+  "set": "huidig",
+  "herkomst": "oud examen 2013",
+  "jaar": 2013,
+  "hoofdstuk": 7,
+  "kop": "De 6 R's van de radiobiologie *(studietip)*",
+  "soort": "stelling",
+  "type": "mc",
+  "vraag": "Welke celcyclusfase is het meest radiosensitief?",
+  "opties": [
+   "Late S",
+   "Vroege S",
+   "G1",
+   "G2"
+  ],
+  "juist": 3,
+  "waarom": [
+   "Fout: Resistent.",
+   "Fout: Intermediair.",
+   "Fout: Intermediair.",
+   "Juist: Samen met M het gevoeligst."
+  ],
+  "onzeker": false,
+  "klassieker": 1,
+  "bron": "H7 › De 6 R's van de radiobiologie",
+  "teControleren": false,
+  "sectie": "on7-6-r-s-radiobiologie"
+ },
+ {
+  "id": "on-ex-oud-2013-18",
+  "set": "huidig",
+  "herkomst": "oud examen 2013",
+  "jaar": 2013,
+  "hoofdstuk": 7,
+  "kop": "Hoe beschadigt straling een cel?",
+  "soort": "stelling",
+  "type": "mc",
+  "vraag": "Wat klopt over DNA-herstel?",
+  "opties": [
+   "Efficiënter in normale weefsels dan in tumoren",
+   "Gebeurt enkel in de S-fase",
+   "Heeft maar één mechanisme",
+   "Is gelijk in alle weefsels"
+  ],
+  "juist": 0,
+  "waarom": [
+   "Juist: Basis van de therapeutische ratio.",
+   "Fout: Nee.",
+   "Fout: Meerdere.",
+   "Fout: Nee."
+  ],
+  "onzeker": false,
+  "klassieker": 3,
+  "bron": "H7 › Hoe beschadigt straling een cel?",
+  "teControleren": false,
+  "sectie": "on7-hoe-beschadigt-straling-cel"
+ },
+ {
+  "id": "on-ex-oud-2012-19",
+  "set": "huidig",
+  "herkomst": "oud examen 2012",
+  "jaar": 2012,
+  "hoofdstuk": 7,
+  "kop": "Het lineair-kwadratisch model en de α/β-ratio",
+  "soort": "mechanisme",
+  "type": "mc",
+  "vraag": "Waarom fractioneren we bij bestraling?",
+  "opties": [
+   "Omdat de α/β hoog is bij laat reagerende weefsels",
+   "Omdat de α/β laag is bij laat reagerende weefsels",
+   "Omdat de α/β hoog is bij acuut reagerende weefsels en laag in de tumor",
+   "Omdat de α/β laag is bij acuut reagerende weefsels"
+  ],
+  "juist": 1,
+  "waarom": [
+   "Fout: Omgekeerd.",
+   "Juist: Juist.",
+   "Fout: Niet de redenering.",
+   "Fout: Acuut: hoog."
+  ],
+  "onzeker": false,
+  "klassieker": 3,
+  "bron": "H7 › Het lineair-kwadratisch model en de α/β-ratio",
+  "teControleren": false,
+  "sectie": "on7-lineair-kwadratisch-model-alfa"
+ },
+ {
+  "id": "on-ex-oud-2023-20",
+  "set": "huidig",
+  "herkomst": "oud examen 2023",
+  "jaar": 2023,
+  "hoofdstuk": 7,
+  "kop": "De 6 R's van de radiobiologie *(studietip)*",
+  "soort": "zeker-fout",
+  "type": "mc",
+  "vraag": "Wat klopt NIET over de R's van de radiobiologie?",
+  "opties": [
+   "Fractionatie laat reoxygenatie toe",
+   "Kankercellen herstellen DNA-schade beter dan gewone cellen",
+   "Hoe langer de totale duur, hoe meer repopulatie",
+   "Redistributie schuift cellen naar andere celcyclusfasen"
+  ],
+  "juist": 1,
+  "waarom": [
+   "Fout: Juist.",
+   "Juist: Fout.",
+   "Fout: Juist.",
+   "Fout: Juist."
+  ],
+  "onzeker": false,
+  "klassieker": 4,
+  "bron": "H7 › De 6 R's van de radiobiologie",
+  "teControleren": false,
+  "sectie": "on7-6-r-s-radiobiologie"
+ },
+ {
+  "id": "on-ex-oud-2018-21",
+  "set": "huidig",
+  "herkomst": "oud examen 2018",
+  "jaar": 2018,
+  "hoofdstuk": 7,
+  "kop": "Hoe beschadigt straling een cel?",
+  "soort": "zeker-fout",
+  "type": "mc",
+  "vraag": "Wat is fout over ioniserende straling?",
+  "opties": [
+   "Er is een latentieperiode voor late effecten",
+   "DNA-aantasting gebeurt voornamelijk door directe schade",
+   "Radicalen zijn een belangrijke oorzaak van DNA-schade",
+   "Dubbelstrengsbreuken zijn de dodelijke letsels"
+  ],
+  "juist": 1,
+  "waarom": [
+   "Fout: Juist.",
+   "Fout: indirect ± 2/3.",
+   "Fout: Juist.",
+   "Fout: Juist."
+  ],
+  "onzeker": false,
+  "klassieker": 4,
+  "bron": "H7 › Hoe beschadigt straling een cel?",
+  "teControleren": false,
+  "sectie": "on7-hoe-beschadigt-straling-cel"
+ },
+ {
+  "id": "on-ex-oud-2022-22",
+  "set": "huidig",
+  "herkomst": "oud examen 2022",
+  "jaar": 2022,
+  "hoofdstuk": 7,
+  "kop": "Hoe beschadigt straling een cel?",
+  "soort": "stelling",
+  "type": "mc",
+  "vraag": "Wat klopt over straling en DNA-schade?",
+  "opties": [
+   "Radicalen zijn de belangrijkste vorm van schade",
+   "DNA-schade zorgt altijd voor apoptose",
+   "Kankercellen herstellen sneller dan gezonde",
+   "Directe schade is de belangrijkste vorm bij fotonen"
+  ],
+  "juist": 0,
+  "waarom": [
+   "Juist: Juist.",
+   "Fout: Ook herstel of mutatie.",
+   "Fout: Trager.",
+   "Fout: Indirect."
+  ],
+  "onzeker": false,
+  "klassieker": 1,
+  "bron": "H7 › Hoe beschadigt straling een cel?",
+  "teControleren": false,
+  "sectie": "on7-hoe-beschadigt-straling-cel"
+ },
+ {
+  "id": "on-ex-oud-2018-23",
+  "set": "huidig",
+  "herkomst": "oud examen 2018",
+  "jaar": 2018,
+  "hoofdstuk": 7,
+  "kop": "Hoe beschadigt straling een cel?",
+  "soort": "begrip",
+  "type": "mc",
+  "vraag": "Wat is mitosedood?",
+  "opties": [
+   "De cel sterft onmiddellijk, onafhankelijk van de celfase",
+   "De cel sterft bij de volgende deling",
+   "De cel verliest haar biochemische functie",
+   "Alle cellen komen in G2"
+  ],
+  "juist": 1,
+  "waarom": [
+   "Fout: Nee.",
+   "Juist: Uitgestelde celdood.",
+   "Fout: Nee.",
+   "Fout: Nee."
+  ],
+  "onzeker": false,
+  "klassieker": 1,
+  "bron": "H7 › Hoe beschadigt straling een cel?",
+  "teControleren": false,
+  "sectie": "on7-hoe-beschadigt-straling-cel"
+ },
+ {
+  "id": "on-ex-oud-2025-24",
+  "set": "oud-vak",
+  "herkomst": "oud examen 2025",
+  "jaar": 2025,
+  "hoofdstuk": 7,
+  "kop": "De 6 R's van de radiobiologie *(studietip)*",
+  "soort": "stelling",
+  "type": "mc",
+  "vraag": "Welke cellen zijn het meest gevoelig voor radiotherapie?",
+  "opties": [
+   "Minder gedifferentieerde cellen",
+   "Cellen met weinig zuurstof",
+   "Weefsel dat snel DNA-schade herstelt",
+   "Cellen in de late S-fase"
+  ],
+  "juist": 0,
+  "waarom": [
+   "Juist: Klassiek meer gevoelig.",
+   "Fout: Resistent.",
+   "Fout: Resistenter.",
+   "Fout: Resistent."
+  ],
+  "onzeker": true,
+  "klassieker": 2,
+  "bron": "H7 › De 6 R's van de radiobiologie",
+  "teControleren": true,
+  "sectie": "on7-6-r-s-radiobiologie"
+ },
+ {
+  "id": "on-ex-oud-2012-25",
+  "set": "huidig",
+  "herkomst": "oud examen 2012",
+  "jaar": 2012,
+  "hoofdstuk": 4,
+  "kop": "Hallmark: weerstand tegen geprogrammeerde celdood (*resisting cell death*) *(studietip)*",
+  "soort": "mechanisme",
+  "type": "mc",
+  "vraag": "Wat is het gevolg van overexpressie van BCL2 door t(14;18)?",
+  "opties": [
+   "Minder apoptose",
+   "Stimulatie van de G1-fase",
+   "Meer apoptose",
+   "Betere binding aan antigeen"
+  ],
+  "juist": 0,
+  "waarom": [
+   "Juist: Juist.",
+   "Fout: Nee.",
+   "Fout: Omgekeerd.",
+   "Fout: Nee."
+  ],
+  "onzeker": false,
+  "klassieker": 3,
+  "bron": "H4 › Hallmark: weerstand tegen geprogrammeerde celdood (*resisting cell death*)",
+  "teControleren": false,
+  "sectie": "on4-hallmark-weerstand-tegen-geprogrammeerde"
+ },
+ {
+  "id": "on-ex-oud-2018-26",
+  "set": "huidig",
+  "herkomst": "oud examen 2018",
+  "jaar": 2018,
+  "hoofdstuk": 4,
+  "kop": "Voorbeeld 1: mismatch-repairdeficiëntie (MMR)",
+  "soort": "stelling",
+  "type": "mc",
+  "vraag": "Wat klopt over HNPCC (Lynch)?",
+  "opties": [
+   "Verhoogd risico op endometriumcarcinoom",
+   "Meer dan 100 poliepen",
+   "Autosomaal recessief",
+   "Totale colectomie voor 30 jaar"
+  ],
+  "juist": 0,
+  "waarom": [
+   "Juist: Juist.",
+   "Fout: Dat is FAP.",
+   "Fout: Dominant.",
+   "Fout: Niet standaard."
+  ],
+  "onzeker": false,
+  "klassieker": 3,
+  "bron": "H4 › Voorbeeld 1: mismatch-repairdeficiëntie (MMR)",
+  "teControleren": false,
+  "sectie": "on4-voorbeeld-1-mismatch-repairdeficientie"
+ },
+ {
+  "id": "on-ex-oud-2016-27",
+  "set": "oud-vak",
+  "herkomst": "oud examen 2016",
+  "jaar": 2016,
+  "hoofdstuk": 8,
+  "kop": "Receptortyrosinekinasen (RTK) en hun remmers *(typevoorbeelden)*",
+  "soort": "getal",
+  "type": "mc",
+  "vraag": "Hoeveel procent van de borstkankers vertoont HER2-amplificatie?",
+  "opties": [
+   "5 %",
+   "20 %",
+   "50 %",
+   "80 %"
+  ],
+  "juist": 1,
+  "waarom": [
+   "Fout: Te laag.",
+   "Juist: 15-20 %.",
+   "Fout: Te hoog.",
+   "Fout: Te hoog."
+  ],
+  "onzeker": false,
+  "klassieker": 1,
+  "bron": "H8 › Receptortyrosinekinasen (RTK) en hun remmers *(typevoorbeelden)*",
+  "teControleren": false,
+  "sectie": "on8-receptortyrosinekinasen-hun-remmers"
+ },
+ {
+  "id": "on-ex-oud-2015-28",
+  "set": "oud-vak",
+  "herkomst": "oud examen 2015",
+  "jaar": 2015,
+  "hoofdstuk": 8,
+  "kop": "Receptortyrosinekinasen (RTK) en hun remmers *(typevoorbeelden)*",
+  "soort": "situatie",
+  "type": "mc",
+  "vraag": "Aan welke patiënt geef je een tyrosinekinaseremmer?",
+  "opties": [
+   "Polycythemia vera",
+   "Essentiële trombocytose",
+   "CML",
+   "Myelofibrose"
+  ],
+  "juist": 2,
+  "waarom": [
+   "Fout: Niet BCR-ABL.",
+   "Fout: Niet BCR-ABL.",
+   "Juist: Imatinib.",
+   "Fout: Andere strategie."
+  ],
+  "onzeker": false,
+  "klassieker": 1,
+  "bron": "H8 › Receptortyrosinekinasen (RTK) en hun remmers *(typevoorbeelden)*",
+  "teControleren": false,
+  "sectie": "on8-receptortyrosinekinasen-hun-remmers"
+ },
+ {
+  "id": "on-ex-oud-2018-29",
+  "set": "huidig",
+  "herkomst": "oud examen 2018",
+  "jaar": 2018,
+  "hoofdstuk": 8,
+  "kop": "Beoordeling van de hoofddoelstellingen: overleving en levenskwaliteit",
+  "soort": "stelling",
+  "type": "mc",
+  "vraag": "Wat klopt over de Karnofsky-score?",
+  "opties": [
+   "Het is een percentage dat het functioneren beschrijft",
+   "Het bepaalt automatisch of chemo wordt toegediend",
+   "Het kiest tussen chemo, radio of immuuntherapie",
+   "Het meet de tumorrespons"
+  ],
+  "juist": 0,
+  "waarom": [
+   "Juist: Juist.",
+   "Fout: Geen beslisregel.",
+   "Fout: Nee.",
+   "Fout: RECIST."
+  ],
+  "onzeker": true,
+  "klassieker": 3,
+  "bron": "H8 › Beoordeling van de hoofddoelstellingen: overleving en levenskwaliteit",
+  "teControleren": true,
+  "sectie": "on8-beoordeling-hoofddoelstellingen-overleving-levenskwaliteit"
+ },
+ {
+  "id": "on-ex-forum-01",
+  "set": "huidig",
+  "herkomst": "studentenforum",
+  "jaar": 2026,
+  "hoofdstuk": 2,
+  "kop": "Wat is een goede screeningstest?",
+  "soort": "valkuil",
+  "type": "mc",
+  "vraag": "Een screeningstest mist weinig zieken. Welke eigenschap is goed?",
+  "opties": [
+   "Hoge sensitiviteit",
+   "Hoge specificiteit",
+   "Hoge prevalentie",
+   "Hoge incidentie"
+  ],
+  "juist": 0,
+  "waarom": [
+   "Juist: Weinig vals-negatieven.",
+   "Fout: Weinig vals-positieven.",
+   "Fout: Geen testeigenschap.",
+   "Fout: Geen testeigenschap."
+  ],
+  "onzeker": false,
+  "klassieker": 1,
+  "bron": "H2 › Wat is een goede screeningstest?",
+  "teControleren": true,
+  "sectie": "on2-wat-is-goede-screeningstest"
+ },
+ {
+  "id": "on-ex-forum-02",
+  "set": "huidig",
+  "herkomst": "studentenforum",
+  "jaar": 2026,
+  "hoofdstuk": 7,
+  "kop": "Het lineair-kwadratisch model en de α/β-ratio",
+  "soort": "mechanisme",
+  "type": "mc",
+  "vraag": "Welk weefsel is het gevoeligst voor de grootte van de fractie?",
+  "opties": [
+   "Weefsel met lage α/β (laat reagerend)",
+   "Weefsel met hoge α/β (acuut reagerend)",
+   "Beenmerg",
+   "Mucosa"
+  ],
+  "juist": 0,
+  "waarom": [
+   "Juist: Juist.",
+   "Fout: Weinig gevoelig voor fractiegrootte.",
+   "Fout: Hoge α/β.",
+   "Fout: Hoge α/β."
+  ],
+  "onzeker": false,
+  "klassieker": 1,
+  "bron": "H7 › Het lineair-kwadratisch model en de α/β-ratio",
+  "teControleren": false,
+  "sectie": "on7-lineair-kwadratisch-model-alfa"
+ },
+ {
+  "id": "on-ex-forum-03",
+  "set": "huidig",
+  "herkomst": "studentenforum",
+  "jaar": 2026,
+  "hoofdstuk": 6,
+  "kop": "Types van oncologische resectie",
+  "soort": "stelling",
+  "type": "mc",
+  "vraag": "Wanneer kies je PIPAC?",
+  "opties": [
+   "Eerst bij elke peritoneale metastase",
+   "Bij patiënten die te zwak zijn voor HIPEC",
+   "Als curatieve behandeling van levermetastasen",
+   "Enkel tijdens open chirurgie"
+  ],
+  "juist": 1,
+  "waarom": [
+   "Fout: Nee.",
+   "Juist: Juist.",
+   "Fout: Nee.",
+   "Fout: Laparoscopisch."
+  ],
+  "onzeker": false,
+  "klassieker": 1,
+  "bron": "H6 › Types van oncologische resectie",
+  "teControleren": false,
+  "sectie": "on6-types-oncologische-resectie"
+ },
+ {
+  "id": "on-ex-forum-04",
+  "set": "huidig",
+  "herkomst": "studentenforum",
+  "jaar": 2026,
+  "hoofdstuk": 3,
+  "kop": "Hallmark 1: aanhoudende groeistimulatie (*sustaining proliferative signalling*)",
+  "soort": "mechanisme",
+  "type": "mc",
+  "vraag": "Wat gebeurt er met PI3K-signalering als je mTOR remt?",
+  "opties": [
+   "Ze kan toenemen door verlies van negatieve feedback",
+   "Ze daalt altijd",
+   "Ze verandert niet",
+   "Enkel RAS wordt geactiveerd"
+  ],
+  "juist": 0,
+  "waarom": [
+   "Juist: Juist.",
+   "Fout: Nee.",
+   "Fout: Nee.",
+   "Fout: Nee."
+  ],
+  "onzeker": false,
+  "klassieker": 1,
+  "bron": "H3 › Hallmark 1: aanhoudende groeistimulatie (*sustaining proliferative signalling*)",
+  "teControleren": false,
+  "sectie": "on3-hallmark-1-aanhoudende-groeistimulatie"
+ },
+ {
+  "id": "on-ex-forum-05",
+  "set": "huidig",
+  "herkomst": "studentenforum",
+  "jaar": 2026,
+  "hoofdstuk": 3,
+  "kop": "Polymorfe microbiomen",
+  "soort": "stelling",
+  "type": "mc",
+  "vraag": "Wat zijn polymorfe microbiomen in het hallmark-kader?",
+  "opties": [
+   "Tumorondersteunende eigenschap",
+   "Een van de negen hallmarks",
+   "Enkel relevant in de darm",
+   "Een faciliterend kenmerk van genomische instabiliteit"
+  ],
+  "juist": 0,
+  "waarom": [
+   "Juist: Juist.",
+   "Fout: Nee.",
+   "Fout: Ook systemisch.",
+   "Fout: Nee."
+  ],
+  "onzeker": false,
+  "klassieker": 1,
+  "bron": "H3 › Polymorfe microbiomen",
+  "teControleren": true,
+  "sectie": "on3-polymorfe-microbiomen"
+ },
+ {
+  "id": "on-ex-forum-06",
+  "set": "huidig",
+  "herkomst": "studentenforum",
+  "jaar": 2026,
+  "hoofdstuk": 6,
+  "kop": "Types van oncologische resectie",
+  "soort": "begrip",
+  "type": "mc",
+  "vraag": "Wat is het doel van debulking?",
+  "opties": [
+   "De tumorlast verkleinen als de tumor niet volledig weg kan",
+   "Altijd genezing",
+   "Alleen diagnose",
+   "Vrije snederanden garanderen"
+  ],
+  "juist": 0,
+  "waarom": [
+   "Juist: Juist.",
+   "Fout: Niet.",
+   "Fout: Nee.",
+   "Fout: Nee."
+  ],
+  "onzeker": false,
+  "klassieker": 1,
+  "bron": "H6 › Types van oncologische resectie",
+  "teControleren": false,
+  "sectie": "on6-types-oncologische-resectie"
+ }
+]

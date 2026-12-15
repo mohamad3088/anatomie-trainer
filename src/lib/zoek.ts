@@ -6,6 +6,7 @@ import histologie from "../vakken/histologie/inhoud/samenvatting.json";
 import psychologie from "../vakken/psychologie/inhoud/samenvatting.json";
 import nefro from "../vakken/nefro/inhoud/samenvatting.json";
 import adem from "../vakken/adem/inhoud/samenvatting.json";
+import oncologie from "../vakken/oncologie/inhoud/samenvatting.json";
 import biostat from "../vakken/biostatistiek/inhoud/samenvatting.json";
 
 type Blok = { t: string; tekst?: string; items?: string[]; rijen?: string[][]; bijschrift?: string };
@@ -19,6 +20,7 @@ export const BRONNEN: { vak: string; naam: string; basis: string; data: Ruw }[] 
   { vak: "psychologie", naam: "Psychologie", basis: "/psy", data: psychologie as unknown as Ruw },
   { vak: "nefro", naam: "Nier en urinewegen", basis: "/nefro", data: nefro as unknown as Ruw },
   { vak: "adem", naam: "Ademhalingsstelsel", basis: "/adem", data: adem as unknown as Ruw },
+  { vak: "oncologie", naam: "Oncologie", basis: "/onco", data: oncologie as unknown as Ruw },
   { vak: "biostatistiek", naam: "Biostatistiek", basis: "/biostat", data: biostat as unknown as Ruw },
 ];
 
