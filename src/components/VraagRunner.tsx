@@ -15,6 +15,8 @@ import AdemBeeld from "../vakken/adem/ui/Beeld";
 import AdemGrafiek from "../vakken/adem/ui/Grafiek";
 import AdemModel from "../vakken/adem/ui/Model";
 import { videosVoorSectie } from "../vakken/videos";
+import BsVisueel from "../vakken/biostatistiek/ui/Visueel";
+import Formule from "../vakken/celbiologie/ui/Formule";
 
 export type InvoerState = { tekst: string; tekst2: string; keuze: string | null; keuzes: string[]; volgorde: string[]; serie: string[]; check: boolean[]; matrix: (string | null)[]; klik: { x: number; y: number; ratio: number } | null; getoond: boolean };
 export const leegInvoer = (v: Vraag): InvoerState => ({ tekst: "", tekst2: "", keuze: null, keuzes: [], volgorde: v.items ?? [], serie: (v.serieItems ?? []).map(() => ""), check: (v.checklist ?? []).map(() => false), matrix: (v.matrix ?? []).map(() => null), klik: null, getoond: false });
@@ -174,6 +176,7 @@ export function Feedback({ vraag, b, ezel, ctx, gegeven, gekozen }: { vraag: Vra
           </ul>
         </details>
       )}
+      {vraag.bsFormule && <div className="overflow-x-auto"><Formule tex={vraag.bsFormule} blok /></div>}
       {vraag.teControleren && <p className="rounded bg-amber-50 p-2 text-amber-900 dark:bg-amber-900/30 dark:text-amber-100">⚠ Te controleren: {vraag.teControleren}</p>}
       {vraag.lees && <p><Link className="font-medium text-teal-700 underline dark:text-teal-400" to={`${vraag.lees.basis ?? "/bio"}/lezen/${vraag.lees.sectie}${vraag.lees.zin ? `?zin=${encodeURIComponent(vraag.lees.zin)}` : ""}`}>Lees dit na →</Link></p>}
       {vraag.lees && b && !b.blanco && b.oordeel !== "juist" && <VideoUitleg videos={videosVoorSectie(vraag.lees.sectie)} compact />}
@@ -271,6 +274,7 @@ export default function VraagRunner({ vraag, ctx, onKlaar, fsrsKnoppen = true, e
       {v.nefroBeeld && <NefroBeeld key={v.kaartId} beeld={v.nefroBeeld} zonderMaskers={gecheckt} />}
       {v.ademBeeld && <AdemBeeld key={v.kaartId} beeld={v.ademBeeld} zonderMaskers={gecheckt} />}
       {v.ademVisual && <AdemGrafiek g={v.ademVisual} />}
+      {v.bsVisual && <BsVisueel visual={v.bsVisual} />}
       <VraagInvoer vraag={v} st={st} set={set} vergrendeld={gecheckt} />
       {gecheckt && v.vorm === "serie" && <SerieFeedback vraag={v} teksten={st.serie} />}
       {gecheckt && v.ademModel && <AdemModel key={v.kaartId} model={v.ademModel} />}

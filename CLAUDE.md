@@ -1,6 +1,6 @@
 # Anatomie Trainer — projectgids (voor volgende sessies)
 
-Persoonlijke, **lokale** leer- en examenwebsite voor Anatomie I, Histologie, Biochemie, Celbiologie en Psychologie voor artsen (1e bachelor) en Nier en urinewegen en MFP ademhalingsstelsel (2e bachelor), Geneeskunde KU Leuven. De figuren komen uit beschermde atlassen (Gray's, Sobotta, Delaere): **publiek gedeployed op GitHub Pages met uitdrukkelijke toestemming van de gebruiker**. Interface volledig in het Nederlands.
+Persoonlijke, **lokale** leer- en examenwebsite voor Anatomie I, Histologie, Biochemie, Celbiologie en Psychologie voor artsen (1e bachelor) en Nier en urinewegen, MFP ademhalingsstelsel en Biostatistiek (2e bachelor), Geneeskunde KU Leuven. De figuren komen uit beschermde atlassen (Gray's, Sobotta, Delaere): **publiek gedeployed op GitHub Pages met uitdrukkelijke toestemming van de gebruiker**. Interface volledig in het Nederlands.
 
 ## Regels
 - Werk enkel in `anatomie-trainer/`. Bronnen staan in `../histologie en anatomie 1/` (alleen lezen); ruwe biochemiebronnen in `bronnen/` (gitignored, nooit online).
@@ -100,6 +100,17 @@ Vite + React + TypeScript, Tailwind v4 (`@tailwindcss/vite`), Dexie (IndexedDB),
 - Open vragen: op papier, knop "Toon model", zelf afvinken (puntenlijst met gewichten, `checklist.gewicht`). Geen Claude-beoordeling.
 - Pagina's: Lezen, Oefenen, Oude vragen (`/adem/oud`), Tekentraining (`/adem/tekenen`), Grafieken met schuifjes (`/adem/schuiven`), proefexamen (`examen.ts`: 15 meerkeuze +1/−1/3 en 3 open op 20/20/10 voor Neyrinck, 4 open voor Weynand; de exacte correctie en de duur zijn onzeker), Rapport. Examendatum staat leeg tot de gebruiker ze invult (januari 2027): dan is er geen aftelling.
 - Controle: `npm run validate`, `src/vakken/adem/adem.test.ts`.
+
+## Biostatistiek (`src/vakken/biostatistiek/`, 2e bachelor)
+- Zelfde gedeelde kern (Dexie-schema ongewijzigd). Id `biostatistiek`, routes onder `/biostat`, `kv` onder `biostat:*`, blauw, geen video's. Kaart-id's: `bs:<id>` (bankvraag zonder `bs-`), `bs:mis:*` (uitspraken), `bs:gen:beslis-*|uit-*|rk-*` (generatoren), `bs:boom:<scenario>` (keuzeboomtrainer, alleen logs), `bs:concept:<tag>`: nooit hernoemen. Hoofdstukken `BS0`–`BS13` (`BS14` oefenvragen, `BS15` niet verwerkt: alleen lezen).
+- **Beslisvak: FSRS plant per concept, niet per vraag.** Alleen `bs:concept:*` heeft een schema; de sessie (`plan.ts`) geeft per concept tot 3 vragen van verschillende soort, minst geziene eerst. De concepttags staan in `concepten.ts`; elke vraag heeft er 1 of 2.
+- **Inhoud is gegenereerd**: `python scripts/biostat/extract_samenvatting.py` (bron `../2e bachelor/Biostatistiek/_bron_samenvatting`) schrijft `inhoud/samenvatting.json` en `public/figs-biostat/`; `node scripts/biostat/import.mjs [--droog]` leest (alleen lezen) `../2e bachelor/Biostatistiek/vragen/*.json` en schrijft `data/`. Niet met de hand aanpassen: verbeter de bron en draai opnieuw. Markdown-tabellen in een stam worden door `bouw.ts` als tabel getoond.
+- `gen/beslis.ts` (scenario's + drie assen: type uitkomst, groepen/predictoren, samenhang), `gen/uitvoer.ts` (nagemaakte SPSS-tabellen; waarheid van elke uitspraak volgt uit de getallen), `reken.ts` (hoofdrekenen), `misvattingen.ts`. **Een uitvoerregel toevoegen** = ook een controle in `uitvoer.test.ts`, die de waarheid opnieuw uit de afgedrukte tabellen afleidt (een regel zonder controle laat de test falen).
+- Onzekere reconstructies (`onzeker`) staan alleen in Oefenen, met label; niet in sessie, proefexamen of rapport. Antwoorden zijn beredeneerd, geen officiële oplossing (info-pagina `/biostat/info`).
+- Uitspraakvragen (`misvattingen.ts`): een juiste en een foute uitspraak die bijna elkaars spiegelbeeld zijn (`isSpiegel`, woordoverlap) staan nooit samen in een vraag; wat tekort is komt uit een verwante groep en dan noemt de stam geen onderwerp.
+- `examen.ts`: 27 theorie + 13 werkzitting (SPSS), +1 / −1/3 / 0, niet meer dan enkele vragen per concept. Duur (90 min) en examendatum zijn niet gekend: datum staat leeg tot de gebruiker ze invult.
+- Fase 4: `/biostat/intuitie` (`paginas/Intuitie.tsx`): vier leerhulpen (n-schuif, gepaard/ongepaard met ρ, Kaplan-Meier-bouwer, α/β/power) met eigen SVG. Rekenlogica in `intuitie.ts` (getest in `intuitie.test.ts`). Geen examenvragen, geen kaarten, niet in rapport.
+- Controle: `npm run validate` (`scripts/biostat/rapporten.mjs`), `biostat.test.ts`, `uitvoer.test.ts`.
 
 ## Video-uitleg (YouTube)
 - `src/vakken/videos.ts`: `VIDEOS` (sectie-id → video's, sleutels zijn uniek over alle vakken) en `BEGRIP_REGELS` (bij aangeklikte begrippen in biochemie). Component `components/VideoUitleg.tsx` toont een knop; pas na een klik laadt de ingebedde speler (`youtube-nocookie`), met `start`/`einde` in seconden. Niets wordt gedownload.

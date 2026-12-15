@@ -9,16 +9,18 @@ import type { PsyType, PsyVisual } from "../vakken/psychologie/types";
 import type { NefroBeeld, NefroSoort } from "../vakken/nefro/types";
 import type { AdemBeeld, AdemSoort, AdemVisual } from "../vakken/adem/types";
 import type { AdemModel } from "../vakken/adem/ui/Model";
+import type { Concept } from "../vakken/biostatistiek/concepten";
+import type { BsVisual } from "../vakken/biostatistiek/types";
 export type Vorm = "mc" | "typ" | "klik" | "kaart" | "multi" | "volgorde" | "open" | "serie" | "bespreek" | "matrix";
-export type VraagType = "fig-benoem" | "fig-klik" | "eigenschap" | "omgekeerd" | "functioneel" | "casus" | "volgorde" | "etymologie" | "letop" | "verwar" | "open" | "inhoud" | "serie" | "bespreek" | "stelling" | "beschrijving" | "gov" | "tweestellingen" | "bio" | "cel" | "histo" | "psy" | "nefro" | "adem";
-export type Soort = "figuren" | "origo" | "insertie" | "innervatie" | "functie" | "klinisch" | "letop" | "overig" | Vaardigheid | CelVaardigheid | HistoVaardigheid | PsyType | NefroSoort | AdemSoort;
+export type VraagType = "fig-benoem" | "fig-klik" | "eigenschap" | "omgekeerd" | "functioneel" | "casus" | "volgorde" | "etymologie" | "letop" | "verwar" | "open" | "inhoud" | "serie" | "bespreek" | "stelling" | "beschrijving" | "gov" | "tweestellingen" | "bio" | "cel" | "histo" | "psy" | "nefro" | "adem" | "biostat";
+export type Soort = "figuren" | "origo" | "insertie" | "innervatie" | "functie" | "klinisch" | "letop" | "overig" | Vaardigheid | CelVaardigheid | HistoVaardigheid | PsyType | NefroSoort | AdemSoort | Concept;
 export const SOORTEN: Soort[] = ["origo", "insertie", "innervatie", "functie", "klinisch", "figuren", "letop", "overig"];
 export const VRAAGTYPE_LABEL: Record<VraagType, string> = {
   "fig-benoem": "Figuur benoemen", "fig-klik": "Klik op de figuur", eigenschap: "Eigenschap", omgekeerd: "Omgekeerde eigenschap",
   functioneel: "Functioneel", casus: "Casus", volgorde: "Volgorde/lagen", etymologie: "Etymologie", letop: "Let op", verwar: "Verwarringspaar",
   open: "Open: benoem + functie", inhoud: "Kennis (kaart)",
   serie: "Examenstijl: benoem genummerde structuren", bespreek: "Examenstijl: bespreek (origo, bezenuwing, symptomen)",
-  bio: "Biochemie", cel: "Celbiologie", histo: "Histologie", psy: "Psychologie", nefro: "Nier en urinewegen", adem: "Ademhalingsstelsel", tweestellingen: "Examenstijl: twee stellingen (juist/fout)", gov: "Examenstijl: grote open vraag (bespreek de anatomie van…)", stelling: "Examenstijl: welke stelling klopt niet?", beschrijving: "Examenstijl: herken uit beschrijving",
+  bio: "Biochemie", cel: "Celbiologie", histo: "Histologie", psy: "Psychologie", nefro: "Nier en urinewegen", adem: "Ademhalingsstelsel", biostat: "Biostatistiek", tweestellingen: "Examenstijl: twee stellingen (juist/fout)", gov: "Examenstijl: grote open vraag (bespreek de anatomie van…)", stelling: "Examenstijl: welke stelling klopt niet?", beschrijving: "Examenstijl: herken uit beschrijving",
 };
 
 export type Ctx = {
@@ -251,6 +253,9 @@ export type Vraag = {
   ademBeeld?: AdemBeeld;
   ademVisual?: AdemVisual;
   ademModel?: AdemModel;
+  /** Biostatistiek: SPSS-achtige tabellen, en de formule (TeX) die na het antwoord getoond wordt */
+  bsVisual?: BsVisual;
+  bsFormule?: string;
   // onderstaande velden worden door andere vakken dan anatomie gebruikt
   typeLabel?: string;
   hoofdstukLabel?: string;

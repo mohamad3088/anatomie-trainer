@@ -1,0 +1,175 @@
+import { useEffect, useMemo, useState } from 'react'
+import { Link, useParams, useSearchParams } from 'react-router-dom'
+import SessieRunner from '../../../components/SessieRunner'
+import { db } from '../../../lib/db'
+import { GROTE_LIJN, HOOFDSTUKKEN, LEERSTOF, SECTIES, kort, zoek } from '../inhoud'
+import { SPEC_BY_ID, checkVragen, type BsSpec } from '../kaarten'
+import { useBiostatInstellingen, useLeesStatus, useNotities } from '../opslag'
+import Blokken from '../ui/Blokken'
+
+const VOLGORDE = HOOFDSTUKKEN.flatMap((h) => h.secties.map((s) => s.id))
+
+function useGeoefend() {
+  const [set, setSet] = useState(new Set<string>())
+  useEffect(() => {
+    db.logs.where('kaartId').startsWith('bs:').toArray().then((logs) => {
+      setSet(new Set(logs.map((l) => SPEC_BY_ID.get(l.kaartId)?.sectie).filter((x): x is string => !!x)))
+    })
+  }, [])
+  return set
+}
+
+export function Inhoudstafel() {
+  const [gelezen] = useLeesStatus()
+  const geoefend = useGeoefend()
+  const [q, setQ] = useState('')
+  const treffers = useMemo(() => zoek(q), [q])
+  const leer = LEERSTOF.flatMap((h) => h.secties)
+  const pct = (n: number) => Math.round((100 * n) / leer.length)
+  return (
+    <div className="space-y-4">
+      <h1 className="text-2xl font-bold">Lezen</h1>
+      <div className="flex flex-wrap gap-2 text-sm">
+        <Link className="btn" to="/biostat/grote-lijn">🗺️ De grote lijn en keuzeboom</Link>
+        <Link className="btn" to="/biostat/info">ℹ️ Wat niet verwerkt is</Link>
+      </div>
+      <p className="text-sm text-slate-600 dark:text-slate-400">
+        {pct(leer.filter((s) => gelezen[s.id]?.gelezen).length)} % gelezen · {pct(leer.filter((s) => gelezen[s.id]?.begrepen).length)} % begrepen · {pct(leer.filter((s) => geoefend.has(s.id)).length)} % geoefend
+      </p>
+      <input className="input" type="search" placeholder="Zoek in de samenvatting…" aria-label="Zoek in de samenvatting" value={q} onChange={(e) => setQ(e.target.value)} />
+      {q.trim().length >= 2 ? (
+        <ul className="space-y-2">
+          {treffers.length === 0 && <li className="text-slate-500">Niets gevonden.</li>}
+          {treffers.map((t, i) => (
+            <li key={i} className="card !p-3">
+              <Link to={`/biostat/lezen/${t.sectie}?zin=${encodeURIComponent(t.zin)}`}>
+                <span className="block text-xs font-semibold text-teal-700 dark:text-teal-400">{SECTIES.get(t.sectie)!.titel}</span>
+                <span className="break-words text-sm">{t.zin}</span>
+              </Link>
+            </li>
+          ))}
+        </ul>
+      ) : (
+        HOOFDSTUKKEN.map((h) => (
+          <details key={h.id} className="card">
+            <summary className="cursor-pointer font-semibold">
+              {kort(h.id) && `${kort(h.id)} · `}{h.titel} <span className="text-sm font-normal text-slate-500">{h.secties.filter((s) => gelezen[s.id]?.begrepen).length}/{h.secties.length} begrepen</span>
+            </summary>
+            <ul className="mt-2 divide-y divide-slate-200 dark:divide-slate-700">
+              {h.secties.map((s) => (
+                <li key={s.id}>
+                  {s.groep && <p className="pt-3 text-xs font-semibold uppercase tracking-wide text-slate-500">{s.groep}</p>}
+                  <Link className="flex items-center justify-between gap-2 py-2 text-sm" to={`/biostat/lezen/${s.id}`}>
+                    <span>{s.titel}</span>
+                    <span className="shrink-0 text-xs">
+                      {gelezen[s.id]?.gelezen && <span className="chip">gelezen</span>} {gelezen[s.id]?.begrepen && <span className="chip !bg-emerald-200 dark:!bg-emerald-800">begrepen</span>} {geoefend.has(s.id) && <span className="chip !bg-sky-200 dark:!bg-sky-800">geoefend</span>}
+                    </span>
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </details>
+        ))
+      )}
+    </div>
+  )
+}
+
+export function LeesSectie() {
+  const { sectie = '' } = useParams()
+  const [params] = useSearchParams()
+  const zin = params.get('zin') ?? undefined
+  const s = SECTIES.get(sectie)
+  const [gelezen, setGelezen] = useLeesStatus()
+  const [notities, setNotities] = useNotities()
+  const [inst, setInst] = useBiostatInstellingen()
+  const [check, setCheck] = useState<{ vragen: BsSpec[]; nr: number } | null>(null)
+  const [gehaald, setGehaald] = useState<string | null>(null)
+
+  useEffect(() => {
+    setCheck(null)
+    setGehaald(null)
+    const t = setTimeout(() => {
+      const m = document.querySelector('[data-gemarkeerd]')
+      if (m) m.scrollIntoView({ block: 'center' })
+      else window.scrollTo(0, 0)
+    }, 80)
+    return () => clearTimeout(t)
+  }, [sectie, zin])
+
+  if (!s) return <p>Sectie niet gevonden. <Link className="underline" to="/biostat/lezen">Terug</Link></p>
+  const i = VOLGORDE.indexOf(sectie)
+  const vorige = i > 0 ? VOLGORDE[i - 1] : undefined
+  const volgende = i >= 0 ? VOLGORDE[i + 1] : undefined
+  const status = gelezen[sectie] ?? {}
+  const markeer = (deel: { gelezen?: number; begrepen?: number }) => setGelezen({ [sectie]: { ...status, ...deel } })
+  const hoofdstuk = HOOFDSTUKKEN.find((h) => h.secties.includes(s))
+  // alleen bij de leerstof; de oefenvragen en "niet verwerkt" hebben geen check
+  const metCheck = !!hoofdstuk && !!kort(hoofdstuk.id)
+  const startCheck = () => {
+    setGehaald(null)
+    setCheck((c) => ({ vragen: checkVragen(sectie, hoofdstuk!.id), nr: (c?.nr ?? 0) + 1 }))
+    markeer({ gelezen: status.gelezen ?? Date.now() })
+  }
+
+  return (
+    <article className="space-y-4">
+      <header className="space-y-1">
+        <p className="text-sm"><Link className="underline" to="/biostat/lezen">Inhoud</Link>{hoofdstuk && ` · ${kort(hoofdstuk.id)} ${hoofdstuk.titel}`}</p>
+        <h1 className="text-2xl font-bold">{s.titel}</h1>
+        <div className="flex flex-wrap items-center gap-2 text-xs text-slate-500">
+          {status.gelezen && <span className="chip">gelezen</span>}
+          {status.begrepen && <span className="chip !bg-emerald-200 dark:!bg-emerald-800">begrepen</span>}
+          <span className="ml-auto flex gap-1">
+            <button className="btn !px-2 !py-1" aria-label="Kleinere letters" onClick={() => setInst({ lettergrootte: Math.max(13, inst.lettergrootte - 1) })}>A−</button>
+            <button className="btn !px-2 !py-1" aria-label="Grotere letters" onClick={() => setInst({ lettergrootte: Math.min(24, inst.lettergrootte + 1) })}>A+</button>
+          </span>
+        </div>
+      </header>
+
+      <div style={{ fontSize: inst.lettergrootte }} className="break-words leading-relaxed">
+        <Blokken sectie={sectie} blokken={s.blokken} zin={zin} notities={notities} setNotitie={(k, n) => setNotities({ [k]: n })} />
+      </div>
+
+      <section className="card space-y-3">
+        <h2 className="text-lg font-semibold">{metCheck ? 'Heb je het begrepen?' : 'Klaar met dit stuk?'}</h2>
+        {check ? (
+          gehaald ? (
+            <>
+              <p className="font-medium text-emerald-600">{gehaald}</p>
+              <button className="btn" onClick={startCheck}>Nog 3 vragen</button>
+            </>
+          ) : (
+            <SessieRunner key={check.nr} specs={check.vragen} modus="oefenen" onKlaar={(r) => setGehaald(`Klaar: ${r.juist} van ${r.totaal} juist bij de eerste poging.`)} />
+          )
+        ) : (
+          metCheck && <button className="btn btn-primary" onClick={startCheck}>3 korte conceptvragen</button>
+        )}
+        <div className="flex flex-wrap gap-2">
+          {!status.gelezen && <button className="btn" onClick={() => markeer({ gelezen: Date.now() })}>Markeer als gelezen</button>}
+          {!status.begrepen && <button className="btn" onClick={() => markeer({ gelezen: status.gelezen ?? Date.now(), begrepen: Date.now() })}>Markeer als begrepen</button>}
+        </div>
+      </section>
+
+      <nav className="flex justify-between gap-2 pt-2 text-sm">
+        {vorige ? <Link className="btn" to={`/biostat/lezen/${vorige}`}>← Vorige</Link> : <span />}
+        {volgende && <Link className="btn btn-primary" to={`/biostat/lezen/${volgende}`}>Volgende →</Link>}
+      </nav>
+    </article>
+  )
+}
+
+export function GroteLijn() {
+  return (
+    <div className="space-y-4">
+      <p className="text-sm"><Link className="underline" to="/biostat/lezen">Inhoud</Link></p>
+      <h1 className="text-2xl font-bold">De grote lijn</h1>
+      {GROTE_LIJN.secties.map((s) => (
+        <section key={s.id} className="space-y-3 break-words">
+          {GROTE_LIJN.secties.length > 1 && <h2 className="text-lg font-semibold">{s.titel}</h2>}
+          <Blokken sectie={s.id} blokken={s.blokken} />
+        </section>
+      ))}
+    </div>
+  )
+}

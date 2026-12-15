@@ -125,6 +125,23 @@ export const VAKKEN: VakInfo[] = [
       { to: "/adem/rapport", label: "Rapport", icon: "📊" },
     ],
   },
+  {
+    id: "biostatistiek", naam: "Biostatistiek", kort: "Biostat", icon: "📈", basis: "/biostat", sessie: "/biostat/sessie", jaar: "2e bachelor",
+    uitleg: "Techniekkeuze, SPSS-uitvoer en examenvragen",
+    paginas: [
+      { to: "/biostat", label: "Start", icon: "🏠", end: true },
+      { to: "/biostat/lezen", label: "Lezen", icon: "📖" },
+      { to: "/biostat/oefenen", label: "Oefenen", icon: "🎯" },
+      { to: "/biostat/examen", label: "Examen", icon: "📝" },
+      { to: "/biostat/keuzeboom", label: "Keuzeboom", icon: "🌳" },
+      { to: "/biostat/uitvoer", label: "SPSS-uitvoer", icon: "🧾" },
+      { to: "/biostat/rapport", label: "Rapport", icon: "📊" },
+      { to: "/biostat/rekenen", label: "Rekenen", icon: "🧮" },
+      { to: "/biostat/casussen", label: "Casussen", icon: "🩺" },
+      { to: "/biostat/intuitie", label: "Intuïtie", icon: "🎚️" },
+      { to: "/biostat/info", label: "Bronnen", icon: "ℹ️" },
+    ],
+  },
 ];
 
 /** Welk vak hoort bij deze route? null = geen vak (vakkenoverzicht of instellingen). */

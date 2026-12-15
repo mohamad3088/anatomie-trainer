@@ -482,3 +482,25 @@ H1_074_2, H1_076_1, H1_078_1, H1_079_1, H1_079_3, H1_104_1, H3_012_1, H3_012_2, 
 - `ad:oud-mc-062` (H15): Drukken bij artificiële beademing → geen antwoord in de bron *twijfel* (oud curriculum 2011-2012 nr 4)
 - `ad:oud-mc-063` (H0): Plethysmograaf: uitademen tegen gesloten mondstuk → geen antwoord in de bron *twijfel* (oud curriculum 2011-2012 nr 6)
 - `ad:oud-mc-064` (H7): Toename luchtwegweerstand: sigarettenrook → geen antwoord in de bron *twijfel* (oud curriculum 2011-2012 nr 7)
+
+## Biostatistiek
+
+0 vragen om na te kijken, 12 onzekere reconstructies (tellen niet mee in examen en rapport), 0 groepen uitspraken. Alle antwoorden zijn beredeneerd, geen officiële oplossing.
+
+### Na te kijken
+
+
+### Onzekere reconstructies
+
+- `bs-C03b` (H3): Bij een gepaarde analyse is Shapiro-Wilk op de verschillen significant (p = 0,001). De uitvoer en de opgave geven geen enkele informatie over de steekproefgrootte. Wat besluit je? → Je kan niets besluiten over H₀, want normaliteit is niet voldaan. (Reconstructie onzeker: studenten waren het oneens over wat er over de steekproefgrootte gegeven was.)
+- `bs-D09b` (H4): Wat doe je met invloedrijke observaties in een 3 × 4-kruistabel? → Het probleem stelt zich niet: in een kruistabel zijn er geen. (Reconstructie onzeker: studenten waren het oneens; de slides spreken expliciet over 2 × 2-tabellen en volledig categorische modellen.)
+- `bs-D12b` (H5): ANOVA-uitvoer: Shapiro-Wilk is sterk significant, de Levene-toets "gebaseerd op het gemiddelde" is sterk significant, die "gebaseerd op de mediaan" niet. Er is niets gezegd dat de steekproef groot is. Welke stelling is juist? → Je mag de ANOVA-uitvoer niet interpreteren. (Reconstructie onvolledig: welke Levene-rij en welke steekproefgrootte bedoeld waren, is niet bekend.)
+- `bs-D13b` (H5): Een F(n₁, n₂)-verdeling heeft n₁ vrijheidsgraden in de teller en n₂ = 20 in de noemer. Bij n₁ = 1 is de kritieke waarde (α = 0,05) 4,35. Wat gebeurt er als n₁ stijgt? → De kritieke waarde daalt. (Reconstructie onzeker: studentenreconstructies spraken elkaar tegen (stijgt/daalt) en de precieze vraagstelling is onbekend.)
+- `bs-D14` (H9): Twee groepen hebben elk een kwadratisch profiel: Y = β₁ + β₂t + β₃t² en Y = β₄ + β₅t + β₆t². β₃ en β₆ verschillen niet significant. Wat is de beste vereenvoudiging? → Eén gemeenschappelijke kwadratische term voor beide groepen gebruiken. (Reconstructie onduidelijk; het antwoord volgt uit een algemeen principe dat niet letterlijk in H9 staat.)
+- `bs-F03` (H7): Belgische gezondheidsenquête: welk drietal bestaat volledig uit stratificatoren (in een ontwerp met oversampling van ouderen)? → Regio, provincie en leeftijd van de referentiepersoon (De samenvatting noemt enkel regio en provincie als stratificator; dat de leeftijd meetelt komt uit de redenering bij de oude examenvraag.)
+- `bs-F07` (H7): Wat is FOUT over de meertrapsbemonstering in de Belgische gezondheidsenquête? → Ze leidt op zich tot vertekende schattingen, ook bij correcte weging. (Reconstructie onzeker: studenten waren het oneens welke optie bedoeld was (precisie of vertekening).)
+- `bs-F08` (H7): Wat is het effect van het systematisch in groepen bemonsteren van respondenten per gemeente? → Het veldwerk wordt makkelijker. (Reconstructie onvolledig: de examenopties combineerden veldwerk met precisie, en studenten waren het oneens over de precisie.)
+- `bs-G05b` (H8): Een experimenteel implantaat wordt vergeleken met een gewoon implantaat; de chirurg ziet bij het plaatsen welk type het is. Wat is juist? → Hoogstens de patiënt kan geblindeerd worden (enkelblind). (Reconstructie onzeker: studenten twijfelden; H8 noemt toestellen en chirurgie bij de open studies.)
+- `bs-H13` (H9): Welke correlatie binnen een cluster impliceert een GLMM met enkel een random intercept, zoals in de cursus besproken? → Een positieve correlatie (of geen, als de variantie 0 is) (Reconstructie onzeker: studenten vermoedden ook "positief en negatief"; de cursus bespreekt enkel de positieve correlatie.)
+- `bs-H15` (H9): Een BMI-studie met tijd, behandeling (sportarts of niet) en hun interactie toont een dalende BMI, random intercept en random helling; in de tabel met vaste effecten is p = 0,41 voor de groepsterm (verschil bij de start). Welke uitspraak is FOUT? → Wie door een sportarts gevolgd werd, had bij de start een significant hogere BMI. (Reconstructie onzeker: de oorspronkelijke uitvoer is niet bewaard; studenten waren het oneens.)
+- `bs-I07b` (H11): Een Kaplan-Meier-curve met als gebeurtenis "uitval uit de studie" vergelijkt bewoners van een woonzorgcentrum (WZC) met thuiswonenden. De WZC-curve ligt lager. Wat betekent dat? → WZC-bewoners vallen sneller uit de studie. (Reconstructie onzeker: de oorspronkelijke dropout-vraag is onvolledig bewaard en studenten waren het oneens.)

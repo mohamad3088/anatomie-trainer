@@ -1,0 +1,1754 @@
+{
+ "groepen": [
+  {
+   "id": "bs-m-se-steekproefgrootte",
+   "concept": "se-steekproefgrootte",
+   "hoofdstuk": 1,
+   "sectie": "Steekproef en populatie",
+   "juist": [
+    {
+     "tekst": "Als de steekproef groter wordt, daalt de standaardfout van het gemiddelde.",
+     "waarom": "SE = s/√n."
+    },
+    {
+     "tekst": "Vier keer zoveel personen halveert de standaardfout van het gemiddelde.",
+     "waarom": "De wortel van 4 is 2."
+    },
+    {
+     "tekst": "De standaardfout zegt hoe sterk een gemiddelde schommelt tussen steekproeven.",
+     "waarom": "Dat is haar definitie."
+    }
+   ],
+   "fout": [
+    {
+     "tekst": "Als de steekproef groter wordt, daalt de standaarddeviatie van de metingen.",
+     "waarom": "De standaarddeviatie beschrijft de spreiding tussen personen en verandert niet systematisch met n."
+    },
+    {
+     "tekst": "Vier keer zoveel personen maakt de standaardfout van het gemiddelde vier keer kleiner.",
+     "waarom": "Ze daalt met de wortel van n, dus ze halveert."
+    },
+    {
+     "tekst": "De standaardfout zegt hoe sterk de individuele personen onderling verschillen.",
+     "waarom": "Dat is de standaarddeviatie."
+    }
+   ],
+   "bron": "samenvatting H1"
+  },
+  {
+   "id": "bs-m-bi-formule",
+   "concept": "bi-formule",
+   "hoofdstuk": 1,
+   "sectie": "Het betrouwbaarheidsinterval",
+   "juist": [
+    {
+     "tekst": "Een 99 %-betrouwbaarheidsinterval is breder dan een 95 %-interval uit dezelfde data.",
+     "waarom": "Meer zekerheid vraagt een breder interval."
+    },
+    {
+     "tekst": "Een 95 %-interval voor een gemiddelde is het gemiddelde ± 1,96 standaardfouten.",
+     "waarom": "Bij grote n of bekende σ."
+    },
+    {
+     "tekst": "Bij herhaalde studies bevat ongeveer 95 % van de 95 %-intervallen de ware waarde.",
+     "waarom": "Dat is de betekenis van het betrouwbaarheidsniveau."
+    }
+   ],
+   "fout": [
+    {
+     "tekst": "Een 99 %-betrouwbaarheidsinterval is smaller dan een 95 %-interval uit dezelfde data.",
+     "waarom": "Meer zekerheid vraagt een breder interval, niet een smaller."
+    },
+    {
+     "tekst": "Een 95 %-interval voor een gemiddelde is het gemiddelde ± 1,96 standaarddeviaties.",
+     "waarom": "Je gebruikt de standaardfout s/√n."
+    },
+    {
+     "tekst": "Een 95 %-interval bevat ongeveer 95 % van de individuele metingen uit de populatie.",
+     "waarom": "Het gaat over de onzekerheid over μ, niet over de spreiding van personen."
+    }
+   ],
+   "bron": "samenvatting H1"
+  },
+  {
+   "id": "bs-m-bi-p-waarde",
+   "concept": "bi-p-waarde",
+   "hoofdstuk": 1,
+   "sectie": "Hypothesen toetsen",
+   "juist": [
+    {
+     "tekst": "Ligt de nulwaarde buiten het 95 %-interval, dan is p kleiner dan 0,05.",
+     "waarom": "Interval en tweezijdige toets komen overeen."
+    },
+    {
+     "tekst": "Ligt de nulwaarde binnen het 95 %-interval, dan is p minstens 0,05.",
+     "waarom": "Dan wordt H₀ niet verworpen."
+    },
+    {
+     "tekst": "Voor een odds ratio kijk je of het interval de waarde 1 bevat.",
+     "waarom": "1 betekent geen effect."
+    }
+   ],
+   "fout": [
+    {
+     "tekst": "Ligt de nulwaarde binnen het 95 %-interval, dan is p kleiner dan 0,05.",
+     "waarom": "Het is omgekeerd: dan verwerp je H₀ niet."
+    },
+    {
+     "tekst": "De nulwaarde ligt enkel in het 95 %-interval als p precies 0,05 is.",
+     "waarom": "Ze ligt erin voor elke p van minstens 0,05."
+    },
+    {
+     "tekst": "Voor een odds ratio kijk je of het interval de waarde 0 bevat.",
+     "waarom": "Een OR is altijd positief; de nulwaarde is 1."
+    }
+   ],
+   "bron": "samenvatting H1"
+  },
+  {
+   "id": "bs-m-p-interpretatie",
+   "concept": "p-interpretatie",
+   "hoofdstuk": 1,
+   "sectie": "Hypothesen toetsen",
+   "juist": [
+    {
+     "tekst": "Een niet-significante p-waarde bewijst niet dat er geen effect is.",
+     "waarom": "Afwezigheid van bewijs is geen bewijs van afwezigheid."
+    },
+    {
+     "tekst": "Met p = 0,048 wordt H₀ verworpen op zowel het 5 %- als het 10 %-niveau.",
+     "waarom": "0,048 is kleiner dan beide."
+    },
+    {
+     "tekst": "Met p = 0,889 wordt H₀ niet verworpen op het 10 %-niveau.",
+     "waarom": "0,889 is groter dan 0,10."
+    }
+   ],
+   "fout": [
+    {
+     "tekst": "Een niet-significante p-waarde bewijst dat er in de populatie geen effect is.",
+     "waarom": "De studie kan te klein zijn geweest."
+    },
+    {
+     "tekst": "De p-waarde is de kans dat de nulhypothese waar is, gegeven de data.",
+     "waarom": "Ze wordt berekend in de veronderstelling dat H₀ waar is."
+    },
+    {
+     "tekst": "Met p = 0,048 wordt H₀ verworpen op 5 % maar niet op het 10 %-niveau.",
+     "waarom": "Wat op 5 % verworpen wordt, wordt ook op 10 % verworpen."
+    }
+   ],
+   "bron": "samenvatting H1 en H13"
+  },
+  {
+   "id": "bs-m-clt",
+   "concept": "clt",
+   "hoofdstuk": 1,
+   "sectie": "Onder de motorkap: standaardfout, 1,96 en de z-statistiek",
+   "juist": [
+    {
+     "tekst": "Bij grote n is het steekproefgemiddelde bij benadering normaal verdeeld.",
+     "waarom": "Dat is de centrale limietstelling."
+    },
+    {
+     "tekst": "De centrale limietstelling geldt ook als de ruwe data scheef verdeeld zijn.",
+     "waarom": "Ze gaat over het gemiddelde."
+    },
+    {
+     "tekst": "Het gemiddelde van n metingen heeft een variantie die n keer kleiner is.",
+     "waarom": "σ²/n."
+    }
+   ],
+   "fout": [
+    {
+     "tekst": "Bij grote n worden de individuele metingen zelf bij benadering normaal verdeeld.",
+     "waarom": "De data houden hun vorm; het gemiddelde wordt normaal."
+    },
+    {
+     "tekst": "De centrale limietstelling geldt enkel als de ruwe data al normaal verdeeld zijn.",
+     "waarom": "Juist bij niet-normale data is ze nuttig."
+    },
+    {
+     "tekst": "Het gemiddelde van n metingen heeft dezelfde variantie als één enkele meting.",
+     "waarom": "De variantie is n keer kleiner."
+    }
+   ],
+   "bron": "samenvatting H1"
+  },
+  {
+   "id": "bs-m-type-fouten-power",
+   "concept": "type-fouten-power",
+   "hoofdstuk": 1,
+   "sectie": "Fouten bij beslissingen: type I, type II en power",
+   "juist": [
+    {
+     "tekst": "Een type II-fout is een foute nulhypothese toch niet verwerpen.",
+     "waarom": "Je mist een echt effect."
+    },
+    {
+     "tekst": "De power is de kans om een foute nulhypothese terecht te verwerpen.",
+     "waarom": "Power = 1 − β."
+    },
+    {
+     "tekst": "Bij gelijke effectgrootte geeft een grotere steekproef een hogere power.",
+     "waarom": "Kleinere standaardfout."
+    }
+   ],
+   "fout": [
+    {
+     "tekst": "Een type II-fout is een ware nulhypothese toch ten onrechte verwerpen.",
+     "waarom": "Dat is de type I-fout."
+    },
+    {
+     "tekst": "De power is de kans om een ware nulhypothese ten onrechte te verwerpen.",
+     "waarom": "Dat is α."
+    },
+    {
+     "tekst": "Bij gelijke effectgrootte geeft een grotere standaarddeviatie een hogere power.",
+     "waarom": "Meer ruis verlaagt de power."
+    }
+   ],
+   "bron": "samenvatting H1 en H13"
+  },
+  {
+   "id": "bs-m-meervoudig-toetsen",
+   "concept": "meervoudig-toetsen",
+   "hoofdstuk": 1,
+   "sectie": "Meervoudig toetsen",
+   "juist": [
+    {
+     "tekst": "Bij veel toetsen stijgt de kans op minstens één vals-positief resultaat.",
+     "waarom": "Elke toets geeft een nieuwe kans op een type I-fout."
+    },
+    {
+     "tekst": "Een eenvoudige correctie toetst elke p-waarde op ongeveer α/k.",
+     "waarom": "Zo blijft de totale kans op een type I-fout rond α."
+    },
+    {
+     "tekst": "Bij drie groepen voorkomt een ANOVA de opstapeling van drie t-toetsen.",
+     "waarom": "Eén globale toets."
+    }
+   ],
+   "fout": [
+    {
+     "tekst": "Bij veel toetsen op 5 % blijft de totale kans op een vals-positief 5 %.",
+     "waarom": "Bij 20 onafhankelijke toetsen is dat al ongeveer 64 %."
+    },
+    {
+     "tekst": "Een eenvoudige correctie toetst elke p-waarde op α vermenigvuldigd met k.",
+     "waarom": "Je deelt α door het aantal toetsen."
+    },
+    {
+     "tekst": "Drie t-toetsen op 5 % houden samen de type I-fout precies op 5 %.",
+     "waarom": "Ze loopt op tot ongeveer 14 %."
+    }
+   ],
+   "bron": "samenvatting H1"
+  },
+  {
+   "id": "bs-m-equivalentie",
+   "concept": "equivalentie",
+   "hoofdstuk": 1,
+   "sectie": "Equivalentie en non-inferioriteit",
+   "juist": [
+    {
+     "tekst": "Bij een equivalentietoets stelt de nulhypothese dat het verschil minstens Δ is.",
+     "waarom": "H₀ en H_A zijn omgewisseld."
+    },
+    {
+     "tekst": "Een equivalentietoets vraagt vooraf een klinisch aanvaardbare tolerantiegrens Δ.",
+     "waarom": "Zonder Δ is equivalentie niet gedefinieerd."
+    },
+    {
+     "tekst": "Een niet-significant verschil bij een gewone toets toont geen equivalentie aan.",
+     "waarom": "De studie kan te weinig power hebben."
+    }
+   ],
+   "fout": [
+    {
+     "tekst": "Bij een equivalentietoets stelt de nulhypothese dat beide gemiddelden gelijk zijn.",
+     "waarom": "Dat is de klassieke toets."
+    },
+    {
+     "tekst": "Een niet-significant verschil bij een gewone toets bewijst dat beide equivalent zijn.",
+     "waarom": "Niet verwerpen is geen bewijs."
+    },
+    {
+     "tekst": "Een equivalentietoets komt neer op een gewone toets met een hogere α.",
+     "waarom": "De hypothesen zijn anders opgebouwd."
+    }
+   ],
+   "bron": "samenvatting H1"
+  },
+  {
+   "id": "bs-m-significant-relevant",
+   "concept": "significant-relevant",
+   "hoofdstuk": 1,
+   "sectie": "Significantie versus relevantie",
+   "juist": [
+    {
+     "tekst": "Een zeer grote studie kan een klinisch onbelangrijk verschil significant maken.",
+     "waarom": "De standaardfout wordt zeer klein."
+    },
+    {
+     "tekst": "Een kleine studie kan een klinisch belangrijk verschil als niet significant missen.",
+     "waarom": "Lage power."
+    },
+    {
+     "tekst": "Klinische relevantie beoordeel je op de grootte van het effect.",
+     "waarom": "Niet op de p-waarde."
+    }
+   ],
+   "fout": [
+    {
+     "tekst": "Een kleine p-waarde betekent dat het gevonden effect klinisch belangrijk is.",
+     "waarom": "Ze zegt niets over de grootte."
+    },
+    {
+     "tekst": "Een niet-significant verschil is per definitie ook klinisch onbelangrijk.",
+     "waarom": "De studie kan te klein zijn."
+    },
+    {
+     "tekst": "De p-waarde meet hoe groot het effect van de behandeling is.",
+     "waarom": "Ze hangt ook van n en de spreiding af."
+    }
+   ],
+   "bron": "samenvatting H1"
+  },
+  {
+   "id": "bs-m-techniekkeuze",
+   "concept": "techniekkeuze",
+   "hoofdstuk": 2,
+   "sectie": "Parametrisch of niet-parametrisch?",
+   "juist": [
+    {
+     "tekst": "Voor een continue uitkomst in drie onafhankelijke groepen past een eenweg-ANOVA.",
+     "waarom": "Eén categorische factor, continue respons."
+    },
+    {
+     "tekst": "Voor twee gepaarde binaire metingen past de McNemar-toets.",
+     "waarom": "Gepaard en binair."
+    },
+    {
+     "tekst": "Voor een binaire uitkomst met een continue predictor past logistische regressie.",
+     "waarom": "Kans binnen 0 en 1."
+    }
+   ],
+   "fout": [
+    {
+     "tekst": "Voor een continue uitkomst in drie onafhankelijke groepen past een χ²-toets.",
+     "waarom": "χ² is voor kruistabellen."
+    },
+    {
+     "tekst": "Voor twee gepaarde binaire metingen past de gewone χ²-toets op onafhankelijkheid.",
+     "waarom": "Die toetst samenhang, niet het verschil tussen de gepaarde proporties."
+    },
+    {
+     "tekst": "Voor een binaire uitkomst met een continue predictor past lineaire regressie.",
+     "waarom": "Ze kan kansen buiten 0 en 1 voorspellen."
+    }
+   ],
+   "bron": "samenvatting H2, H3 en H5"
+  },
+  {
+   "id": "bs-m-df-kruistabel",
+   "concept": "df-kruistabel",
+   "hoofdstuk": 2,
+   "sectie": "Uitbreiding: R × C-tabellen",
+   "juist": [
+    {
+     "tekst": "Een kruistabel van 3 rijen op 4 kolommen heeft 6 vrijheidsgraden.",
+     "waarom": "(3 − 1)(4 − 1)."
+    },
+    {
+     "tekst": "Een 2 × 2-tabel heeft bij de χ²-toets precies 1 vrijheidsgraad.",
+     "waarom": "(2 − 1)(2 − 1)."
+    },
+    {
+     "tekst": "Met meer vrijheidsgraden ligt de kritieke waarde van χ² hoger.",
+     "waarom": "De verdeling schuift naar rechts."
+    }
+   ],
+   "fout": [
+    {
+     "tekst": "Een kruistabel van 3 rijen op 4 kolommen heeft 12 vrijheidsgraden.",
+     "waarom": "Dat is het aantal cellen."
+    },
+    {
+     "tekst": "Een 2 × 2-tabel heeft bij de χ²-toets precies 4 vrijheidsgraden.",
+     "waarom": "Het is 1."
+    },
+    {
+     "tekst": "Met meer vrijheidsgraden ligt de kritieke waarde van χ² lager.",
+     "waarom": "Ze stijgt."
+    }
+   ],
+   "bron": "samenvatting H2"
+  },
+  {
+   "id": "bs-m-chi2-fisher",
+   "concept": "chi2-fisher",
+   "hoofdstuk": 2,
+   "sectie": "De exacte toets van Fisher",
+   "juist": [
+    {
+     "tekst": "De exacte toets van Fisher is ook geldig bij kleine verwachte aantallen.",
+     "waarom": "Ze gebruikt geen benadering."
+    },
+    {
+     "tekst": "De χ²-toets steunt op een benadering die grote aantallen vereist.",
+     "waarom": "Vandaar de vuistregel voor verwachte aantallen."
+    },
+    {
+     "tekst": "De vuistregel voor χ² kijkt naar de verwachte aantallen onder H₀.",
+     "waarom": "Niet naar de waargenomen aantallen."
+    }
+   ],
+   "fout": [
+    {
+     "tekst": "De χ²-toets is exact en daarom ook geschikt bij zeer kleine aantallen.",
+     "waarom": "Ze is een benadering."
+    },
+    {
+     "tekst": "De vuistregel voor χ² kijkt enkel naar de waargenomen aantallen in de cellen.",
+     "waarom": "Het gaat om de verwachte aantallen."
+    },
+    {
+     "tekst": "De exacte toets van Fisher mag je enkel bij grote aantallen gebruiken.",
+     "waarom": "Ze is juist bedoeld voor kleine."
+    }
+   ],
+   "bron": "samenvatting H2"
+  },
+  {
+   "id": "bs-m-mcnemar",
+   "concept": "mcnemar",
+   "hoofdstuk": 2,
+   "sectie": "Gepaarde binaire data: de toets van McNemar",
+   "juist": [
+    {
+     "tekst": "McNemar gebruikt enkel de discordante paren van de 2 × 2-tabel.",
+     "waarom": "De concordante paren zeggen niets over het verschil."
+    },
+    {
+     "tekst": "McNemar toetst of twee gepaarde proporties van elkaar verschillen.",
+     "waarom": "Bij dezelfde personen."
+    },
+    {
+     "tekst": "Twee tests op dezelfde personen leveren gekoppelde paren, geen twee onafhankelijke groepen.",
+     "waarom": "Daarom een gepaarde toets."
+    }
+   ],
+   "fout": [
+    {
+     "tekst": "McNemar gebruikt enkel de concordante paren van de 2 × 2-tabel.",
+     "waarom": "Het zijn de discordante paren."
+    },
+    {
+     "tekst": "McNemar toetst of twee gepaarde metingen met elkaar samenhangen.",
+     "waarom": "Samenhang is wat χ² toetst."
+    },
+    {
+     "tekst": "McNemar vergelijkt de proporties in twee onafhankelijke groepen patiënten.",
+     "waarom": "Daarvoor dient χ² of Fisher."
+    }
+   ],
+   "bron": "samenvatting H2"
+  },
+  {
+   "id": "bs-m-cmh",
+   "concept": "cmh",
+   "hoofdstuk": 2,
+   "sectie": "Gestratificeerde analyse: Cochran-Mantel-Haenszel",
+   "juist": [
+    {
+     "tekst": "Cochran-Mantel-Haenszel toetst een verband, gecorrigeerd voor een categorische variabele.",
+     "waarom": "Gestratificeerde 2 × 2-tabellen."
+    },
+    {
+     "tekst": "Een gemeenschappelijke odds ratio vat het verband over de strata samen.",
+     "waarom": "Mantel-Haenszel-schatter."
+    },
+    {
+     "tekst": "Stratificeren kan een schijnbaar verband door confounding doen verdwijnen.",
+     "waarom": "Binnen de strata is de confounder constant."
+    }
+   ],
+   "fout": [
+    {
+     "tekst": "Cochran-Mantel-Haenszel corrigeert rechtstreeks voor een continue confounder.",
+     "waarom": "Daarvoor dient logistische regressie."
+    },
+    {
+     "tekst": "Cochran-Mantel-Haenszel vergelijkt twee gepaarde metingen zonder verdere strata.",
+     "waarom": "Dat is McNemar."
+    },
+    {
+     "tekst": "De ruwe odds ratio is altijd gelijk aan de gestratificeerde odds ratio.",
+     "waarom": "Bij confounding verschillen ze."
+    }
+   ],
+   "bron": "samenvatting H2"
+  },
+  {
+   "id": "bs-m-gepaard-correlatie",
+   "concept": "gepaard-correlatie",
+   "hoofdstuk": 3,
+   "sectie": "Gepaard of ongepaard: waarom gepaard beter is",
+   "juist": [
+    {
+     "tekst": "Bij positieve correlatie schat je een verschil binnen personen preciezer.",
+     "waarom": "De variabiliteit tussen personen valt weg."
+    },
+    {
+     "tekst": "Bij positieve correlatie schat je een gemiddelde over alle metingen minder precies.",
+     "waarom": "De metingen dragen overlappende informatie."
+    },
+    {
+     "tekst": "Of gepaard preciezer is, hangt af van het teken van de correlatie.",
+     "waarom": "Bij negatieve correlatie keert het om."
+    }
+   ],
+   "fout": [
+    {
+     "tekst": "Gepaard toetsen is altijd preciezer dan ongepaard, wat de correlatie ook is.",
+     "waarom": "Bij negatieve correlatie is het verschil juist minder precies."
+    },
+    {
+     "tekst": "Bij positieve correlatie schat je zowel verschillen als gemiddelden preciezer.",
+     "waarom": "Het gemiddelde wordt minder precies."
+    },
+    {
+     "tekst": "De correlatie binnen personen speelt geen rol voor de standaardfout van een verschil.",
+     "waarom": "Ze zit er rechtstreeks in."
+    }
+   ],
+   "bron": "samenvatting H3 en H9"
+  },
+  {
+   "id": "bs-m-levene-shapiro",
+   "concept": "levene-shapiro",
+   "hoofdstuk": 3,
+   "sectie": "In SPSS (werkzitting 2)",
+   "juist": [
+    {
+     "tekst": "Een significante Shapiro-Wilk-toets wijst op afwijking van normaliteit.",
+     "waarom": "H₀ is normaliteit."
+    },
+    {
+     "tekst": "Een significante Levene-toets wijst op ongelijke varianties.",
+     "waarom": "H₀ is gelijke varianties."
+    },
+    {
+     "tekst": "Bij een gepaarde t-toets kijk je naar de normaliteit van de verschillen.",
+     "waarom": "De toets werkt op de verschillen."
+    }
+   ],
+   "fout": [
+    {
+     "tekst": "Een significante Shapiro-Wilk-toets bevestigt dat de data normaal verdeeld zijn.",
+     "waarom": "Significant betekent afwijking."
+    },
+    {
+     "tekst": "Een significante Levene-toets bevestigt dat de varianties gelijk zijn.",
+     "waarom": "Significant betekent ongelijk."
+    },
+    {
+     "tekst": "Bij een gepaarde t-toets kijk je naar de gelijkheid van beide varianties.",
+     "waarom": "Er is één reeks verschillen."
+    }
+   ],
+   "bron": "samenvatting H3 en H5"
+  },
+  {
+   "id": "bs-m-t-toets-uitvoer",
+   "concept": "t-toets-uitvoer",
+   "hoofdstuk": 3,
+   "sectie": "De ongepaarde t-toets (twee onafhankelijke groepen)",
+   "juist": [
+    {
+     "tekst": "De t-statistiek is een verschil gedeeld door de standaardfout ervan.",
+     "waarom": "Signaal gedeeld door ruis."
+    },
+    {
+     "tekst": "Een ongepaarde t-toets met gelijke varianties heeft n₁ + n₂ − 2 vrijheidsgraden.",
+     "waarom": "Twee gemiddelden geschat."
+    },
+    {
+     "tekst": "Met meer vrijheidsgraden nadert de t-verdeling de standaardnormale verdeling.",
+     "waarom": "De kritieke waarde gaat naar 1,96."
+    }
+   ],
+   "fout": [
+    {
+     "tekst": "De t-statistiek is een verschil gedeeld door de standaarddeviatie van de data.",
+     "waarom": "De noemer is de standaardfout."
+    },
+    {
+     "tekst": "Een ongepaarde t-toets met gelijke varianties heeft n₁ + n₂ vrijheidsgraden.",
+     "waarom": "Het is n₁ + n₂ − 2."
+    },
+    {
+     "tekst": "Met meer vrijheidsgraden stijgt de kritieke waarde van de t-verdeling.",
+     "waarom": "Ze daalt."
+    }
+   ],
+   "bron": "samenvatting H3"
+  },
+  {
+   "id": "bs-m-regressie-interpretatie",
+   "concept": "regressie-interpretatie",
+   "hoofdstuk": 4,
+   "sectie": "Interpretatie: het ADL–MMSE-voorbeeld",
+   "juist": [
+    {
+     "tekst": "De helling geeft het verwachte verschil in Y per eenheid verschil in x.",
+     "waarom": "Bij meervoudige regressie met de rest constant."
+    },
+    {
+     "tekst": "Het intercept is de verwachte Y bij x = 0, ook al ligt 0 buiten de data.",
+     "waarom": "Dan heeft het geen inhoudelijke betekenis."
+    },
+    {
+     "tekst": "Bij een interactie hangt het effect van x af van een andere variabele.",
+     "waarom": "De hellingen verschillen."
+    }
+   ],
+   "fout": [
+    {
+     "tekst": "De helling geeft het verwachte verschil in x per eenheid verschil in Y.",
+     "waarom": "Richting omgekeerd."
+    },
+    {
+     "tekst": "Een negatief intercept betekent dat het verband tussen x en Y negatief is.",
+     "waarom": "De richting volgt uit de helling."
+    },
+    {
+     "tekst": "Een coëfficiënt met een kleine waarde wijst altijd op een zwak effect.",
+     "waarom": "Dat hangt van de eenheid van x af."
+    }
+   ],
+   "bron": "samenvatting H4"
+  },
+  {
+   "id": "bs-m-r2-f",
+   "concept": "r2-f",
+   "hoofdstuk": 4,
+   "sectie": "Variantie-opdeling: SSTO, SSR, SSE en R²",
+   "juist": [
+    {
+     "tekst": "R² is het aandeel van de variabiliteit in Y dat het model verklaart.",
+     "waarom": "SSR/SSTO."
+    },
+    {
+     "tekst": "Bij enkelvoudige regressie is R² het kwadraat van de correlatiecoëfficiënt.",
+     "waarom": "r = ±√R²."
+    },
+    {
+     "tekst": "Een kleine R² kan samengaan met een significant verband.",
+     "waarom": "Bij grote n."
+    }
+   ],
+   "fout": [
+    {
+     "tekst": "R² is het aandeel van de variabiliteit in x dat het model verklaart.",
+     "waarom": "Het gaat over de uitkomst Y."
+    },
+    {
+     "tekst": "R² = 0,095 betekent dat het model 0,095 % van de variabiliteit verklaart.",
+     "waarom": "Het is 9,5 %."
+    },
+    {
+     "tekst": "Een significante F-toets betekent dat R² dicht bij 1 moet liggen.",
+     "waarom": "Significantie is geen verklaringskracht."
+    }
+   ],
+   "bron": "samenvatting H4"
+  },
+  {
+   "id": "bs-m-regressie-aannames",
+   "concept": "regressie-aannames",
+   "hoofdstuk": 4,
+   "sectie": "Modelaannames en diagnostiek",
+   "juist": [
+    {
+     "tekst": "Lineaire regressie veronderstelt onafhankelijke waarnemingen.",
+     "waarom": "Basisaanname."
+    },
+    {
+     "tekst": "Een term x² kan in een model dat nog altijd lineaire regressie heet.",
+     "waarom": "Lineair in de parameters."
+    },
+    {
+     "tekst": "Een waaiervormig residuplot wijst op een niet-constante variantie.",
+     "waarom": "Heteroscedasticiteit."
+    }
+   ],
+   "fout": [
+    {
+     "tekst": "Lineaire regressie veronderstelt dat de predictor x normaal verdeeld is.",
+     "waarom": "De aanname gaat over de fouten."
+    },
+    {
+     "tekst": "Een term x² maakt van het model een niet-lineair regressiemodel.",
+     "waarom": "Het blijft lineair in de parameters."
+    },
+    {
+     "tekst": "Een waaiervormig residuplot wijst op een probleem met de onafhankelijkheid.",
+     "waarom": "Het wijst op niet-constante variantie."
+    }
+   ],
+   "bron": "samenvatting H4"
+  },
+  {
+   "id": "bs-m-invloedrijk",
+   "concept": "invloedrijk",
+   "hoofdstuk": 4,
+   "sectie": "Invloedrijke waarnemingen",
+   "juist": [
+    {
+     "tekst": "Een invloedrijke waarneming verandert het model sterk als je ze weglaat.",
+     "waarom": "Definitie, Cook's distance."
+    },
+    {
+     "tekst": "Of je een invloedrijke waarneming verwijdert, hangt af van de context.",
+     "waarom": "Eerst controleren en inhoudelijk nadenken."
+    },
+    {
+     "tekst": "Bij een 2 × 2-tabel bestaan er geen invloedrijke waarnemingen zoals bij regressie.",
+     "waarom": "Alleen celaantallen."
+    }
+   ],
+   "fout": [
+    {
+     "tekst": "Een invloedrijke waarneming moet je altijd verwijderen uit de analyse.",
+     "waarom": "Alleen soms, afhankelijk van de context."
+    },
+    {
+     "tekst": "Elke waarneming met een groot residu is automatisch ook invloedrijk.",
+     "waarom": "De positie op de x-as telt ook."
+    },
+    {
+     "tekst": "Invloedrijke waarnemingen kunnen enkel bij kleine kruistabellen voorkomen.",
+     "waarom": "Ze horen bij regressie en ANOVA."
+    }
+   ],
+   "bron": "samenvatting H4 en H6"
+  },
+  {
+   "id": "bs-m-regressie-bi",
+   "concept": "regressie-bi",
+   "hoofdstuk": 4,
+   "sectie": "Statistische inferentie",
+   "juist": [
+    {
+     "tekst": "Een 95 %-interval voor β is ongeveer b ± 1,96 standaardfouten.",
+     "waarom": "Bij grote n."
+    },
+    {
+     "tekst": "Bevat het interval voor β de waarde 0, dan is de term niet significant.",
+     "waarom": "H₀: β = 0."
+    },
+    {
+     "tekst": "Is de helling tweemaal haar standaardfout of meer, dan is ze ongeveer significant.",
+     "waarom": "t ≈ 2."
+    }
+   ],
+   "fout": [
+    {
+     "tekst": "Bevat het interval voor β de waarde 1, dan is de term niet significant.",
+     "waarom": "De nulwaarde bij lineaire regressie is 0."
+    },
+    {
+     "tekst": "Een 95 %-interval voor β is ongeveer b ± 1,96 standaarddeviaties van Y.",
+     "waarom": "Je gebruikt de standaardfout van b."
+    },
+    {
+     "tekst": "Een grote waarde van b is altijd significant, ongeacht de standaardfout.",
+     "waarom": "Significantie hangt af van b/s.e."
+    }
+   ],
+   "bron": "samenvatting H4"
+  },
+  {
+   "id": "bs-m-anova",
+   "concept": "anova",
+   "hoofdstuk": 5,
+   "sectie": "1-weg ANOVA: signaal tegenover ruis",
+   "juist": [
+    {
+     "tekst": "Een significante ANOVA zegt dat niet alle groepsgemiddelden gelijk zijn.",
+     "waarom": "Niet welke verschillen."
+    },
+    {
+     "tekst": "ANOVA vergelijkt de variatie tussen groepen met de variatie binnen groepen.",
+     "waarom": "F = MS tussen / MS binnen."
+    },
+    {
+     "tekst": "ANOVA veronderstelt gelijke varianties in alle groepen.",
+     "waarom": "Homogeniteit van variantie."
+    }
+   ],
+   "fout": [
+    {
+     "tekst": "Een significante ANOVA zegt dat alle groepsgemiddelden onderling verschillen.",
+     "waarom": "Minstens twee verschillen."
+    },
+    {
+     "tekst": "Een F-waarde kan negatief zijn als de eerste groep het laagst scoort.",
+     "waarom": "F is een verhouding van kwadraten."
+    },
+    {
+     "tekst": "ANOVA veronderstelt een lineair verband tussen de groep en de uitkomst.",
+     "waarom": "Een categorische factor heeft geen lineaire vorm."
+    }
+   ],
+   "bron": "samenvatting H5"
+  },
+  {
+   "id": "bs-m-logistisch-or",
+   "concept": "logistisch-or",
+   "hoofdstuk": 6,
+   "sectie": "Odds ratio en relatief risico",
+   "juist": [
+    {
+     "tekst": "In logistische regressie is e^β de odds ratio per eenheid van x.",
+     "waarom": "β is de log-odds ratio."
+    },
+    {
+     "tekst": "Een negatieve β hoort bij een odds ratio kleiner dan 1.",
+     "waarom": "e tot een negatieve macht."
+    },
+    {
+     "tekst": "Voor 10 eenheden verschil is de odds ratio gelijk aan e^(10β).",
+     "waarom": "Optellen op logit-schaal."
+    }
+   ],
+   "fout": [
+    {
+     "tekst": "In logistische regressie is β zelf de odds ratio per eenheid van x.",
+     "waarom": "De OR is e^β."
+    },
+    {
+     "tekst": "Voor 10 eenheden verschil is de odds ratio gelijk aan 10 keer e^β.",
+     "waarom": "Het is (e^β) tot de tiende macht."
+    },
+    {
+     "tekst": "In logistische regressie is e^β het relatief risico per eenheid van x.",
+     "waarom": "Het is een OR; die benadert het RR enkel bij zeldzame uitkomsten."
+    }
+   ],
+   "bron": "samenvatting H6"
+  },
+  {
+   "id": "bs-m-kans-odds",
+   "concept": "kans-odds",
+   "hoofdstuk": 6,
+   "sectie": "Waarom niet gewoon lineaire regressie?",
+   "juist": [
+    {
+     "tekst": "De odds zijn de kans gedeeld door de tegenkans.",
+     "waarom": "π/(1 − π)."
+    },
+    {
+     "tekst": "Een kans van 0,2 komt overeen met odds van 0,25.",
+     "waarom": "0,2/0,8."
+    },
+    {
+     "tekst": "Bij een zeldzame aandoening ligt de odds ratio dicht bij het relatief risico.",
+     "waarom": "Odds ≈ kans."
+    }
+   ],
+   "fout": [
+    {
+     "tekst": "De odds zijn hetzelfde als de kans op de gebeurtenis.",
+     "waarom": "Odds = kans/tegenkans."
+    },
+    {
+     "tekst": "Een odds ratio van 2 betekent altijd dat de kans verdubbelt.",
+     "waarom": "De odds verdubbelen, de kans niet noodzakelijk."
+    },
+    {
+     "tekst": "Een kans van 0,2 komt overeen met odds van 0,20.",
+     "waarom": "Het is 0,25."
+    }
+   ],
+   "bron": "samenvatting H6"
+  },
+  {
+   "id": "bs-m-or-nulhypothese",
+   "concept": "or-nulhypothese",
+   "hoofdstuk": 6,
+   "sectie": "Voorbeeld: vroege uitval in de analgesic-trial",
+   "juist": [
+    {
+     "tekst": "Geen effect komt overeen met een odds ratio van 1.",
+     "waarom": "e^0 = 1."
+    },
+    {
+     "tekst": "H₀: β = 0 is dezelfde hypothese als H₀: OR = 1.",
+     "waarom": "OR = e^β."
+    },
+    {
+     "tekst": "Een interval voor de odds ratio dat 1 bevat, is niet significant.",
+     "waarom": "1 is de nulwaarde."
+    }
+   ],
+   "fout": [
+    {
+     "tekst": "Geen effect komt overeen met een odds ratio van 0.",
+     "waarom": "Een OR is altijd positief."
+    },
+    {
+     "tekst": "H₀: OR = 0 is dezelfde hypothese als H₀: β = 0.",
+     "waarom": "β = 0 geeft OR = 1."
+    },
+    {
+     "tekst": "Een interval voor de odds ratio dat 0 niet bevat, is significant.",
+     "waarom": "Een OR-interval bevat 0 nooit; kijk naar 1."
+    }
+   ],
+   "bron": "samenvatting H6"
+  },
+  {
+   "id": "bs-m-lr-toets",
+   "concept": "lr-toets",
+   "hoofdstuk": 6,
+   "sectie": "Confounding en correctie",
+   "juist": [
+    {
+     "tekst": "Een likelihood ratio-toets vergelijkt twee geneste modellen.",
+     "waarom": "Het ene is een speciaal geval van het andere."
+    },
+    {
+     "tekst": "Het aantal vrijheidsgraden is het verschil in aantal parameters.",
+     "waarom": "Tussen beide modellen."
+    },
+    {
+     "tekst": "Bij een goodness-of-fit-toets wijst een kleine p op een slechte passing.",
+     "waarom": "H₀: het model past."
+    }
+   ],
+   "fout": [
+    {
+     "tekst": "Een likelihood ratio-toets mag ook tussen niet-geneste modellen.",
+     "waarom": "Enkel geneste modellen."
+    },
+    {
+     "tekst": "Bij een goodness-of-fit-toets wijst een kleine p op een goede passing.",
+     "waarom": "H₀ is dat het model past; kleine p verwerpt dat."
+    },
+    {
+     "tekst": "Het verzadigde model is het beste model omdat het perfect past.",
+     "waarom": "Het is te complex; kies het spaarzaamste model dat past."
+    }
+   ],
+   "bron": "samenvatting H6"
+  },
+  {
+   "id": "bs-m-confounding",
+   "concept": "confounding",
+   "hoofdstuk": 6,
+   "sectie": "Confounding en correctie",
+   "juist": [
+    {
+     "tekst": "Een confounder kan een verband tussen blootstelling en ziekte vertekenen.",
+     "waarom": "Verstorende factor."
+    },
+    {
+     "tekst": "Met logistische regressie kan je voor meerdere confounders tegelijk corrigeren.",
+     "waarom": "Van elk type."
+    },
+    {
+     "tekst": "Zelfs na correctie kan er onbekende confounding overblijven.",
+     "waarom": "Je meet nooit alles."
+    }
+   ],
+   "fout": [
+    {
+     "tekst": "Een niet-significante confounder moet je altijd uit het model halen.",
+     "waarom": "Leeftijd als confounder houd je in het model."
+    },
+    {
+     "tekst": "Na correctie voor gemeten variabelen is causaliteit zeker aangetoond.",
+     "waarom": "Ongemeten confounders blijven mogelijk."
+    },
+    {
+     "tekst": "Enkel categorische variabelen kunnen als confounder in logistische regressie.",
+     "waarom": "Elk type kan."
+    }
+   ],
+   "bron": "samenvatting H6"
+  },
+  {
+   "id": "bs-m-prospectief-retrospectief",
+   "concept": "prospectief-retrospectief",
+   "hoofdstuk": 6,
+   "sectie": "Prospectief of retrospectief",
+   "juist": [
+    {
+     "tekst": "In een case-control studie kan je de odds ratio wel schatten.",
+     "waarom": "De OR is onafhankelijk van de richting."
+    },
+    {
+     "tekst": "In een case-control studie kan je het absolute risico niet schatten.",
+     "waarom": "De verhouding zieken/niet-zieken is zelf gekozen."
+    },
+    {
+     "tekst": "Logistische regressie kan zowel prospectief als retrospectief gebruikt worden.",
+     "waarom": "Dankzij de invariantie van de OR."
+    }
+   ],
+   "fout": [
+    {
+     "tekst": "In een case-control studie schat je rechtstreeks het absolute ziekterisico.",
+     "waarom": "Dat risico ligt vast door het ontwerp."
+    },
+    {
+     "tekst": "Logistische regressie mag enkel bij prospectieve studies gebruikt worden.",
+     "waarom": "Ook bij retrospectieve."
+    },
+    {
+     "tekst": "Een retrospectieve studie toont een oorzakelijk verband even sterk aan als randomisatie.",
+     "waarom": "Zonder randomisatie dreigt confounding."
+    }
+   ],
+   "bron": "samenvatting H6"
+  },
+  {
+   "id": "bs-m-clustering-strata",
+   "concept": "clustering-strata",
+   "hoofdstuk": 7,
+   "sectie": "Het ontwerp: stratificatie en meertrapsbemonstering",
+   "juist": [
+    {
+     "tekst": "In de gezondheidsenquête zijn regio en provincie stratificatoren.",
+     "waarom": "In elk blok wordt getrokken."
+    },
+    {
+     "tekst": "In de gezondheidsenquête zorgen gemeente en huishouden voor clustering.",
+     "waarom": "Trapsgewijze bemonstering."
+    },
+    {
+     "tekst": "Leden van eenzelfde huishouden leveren minder onafhankelijke informatie.",
+     "waarom": "Ze lijken op elkaar."
+    }
+   ],
+   "fout": [
+    {
+     "tekst": "In de gezondheidsenquête zijn gemeente en huishouden stratificatoren.",
+     "waarom": "Ze zijn de clusters."
+    },
+    {
+     "tekst": "In de gezondheidsenquête zorgen regio en provincie voor de clustering.",
+     "waarom": "Ze zijn de strata."
+    },
+    {
+     "tekst": "Meer interviews per huishouden verhogen de precisie evenveel als nieuwe huishoudens.",
+     "waarom": "Door de correlatie binnen het huishouden niet."
+    }
+   ],
+   "bron": "samenvatting H7"
+  },
+  {
+   "id": "bs-m-weging",
+   "concept": "weging",
+   "hoofdstuk": 7,
+   "sectie": "Weging: ongelijke selectiekansen rechtzetten",
+   "juist": [
+    {
+     "tekst": "Weging corrigeert voor ongelijke selectiekansen in de steekproef.",
+     "waarom": "Oververtegenwoordigde groepen tellen minder."
+    },
+    {
+     "tekst": "Een oververtegenwoordigde groep krijgt een lager gewicht in de analyse.",
+     "waarom": "Downweighting."
+    },
+    {
+     "tekst": "Rekening houden met het ontwerp maakt de standaardfouten meestal groter.",
+     "waarom": "Clustering en weging."
+    }
+   ],
+   "fout": [
+    {
+     "tekst": "Een oververtegenwoordigde groep krijgt een hoger gewicht in de analyse.",
+     "waarom": "Ze krijgt een lager gewicht."
+    },
+    {
+     "tekst": "Rekening houden met het ontwerp maakt de standaardfouten meestal kleiner.",
+     "waarom": "Ze nemen meestal toe."
+    },
+    {
+     "tekst": "Door overbemonstering is de ruwe steekproef al representatief voor de bevolking.",
+     "waarom": "Daarom moet je wegen."
+    }
+   ],
+   "bron": "samenvatting H7"
+  },
+  {
+   "id": "bs-m-survey-ontwerp",
+   "concept": "survey-ontwerp",
+   "hoofdstuk": 7,
+   "sectie": "Waarom is de steekproefgrootte per regio (ongeveer) gelijk?",
+   "juist": [
+    {
+     "tekst": "De precisie van een gemiddelde hangt vooral af van de steekproefgrootte.",
+     "waarom": "N zit nauwelijks in de formule."
+    },
+    {
+     "tekst": "Een gelijke steekproef per regio geeft ongeveer gelijke precisie per regio.",
+     "waarom": "Zelfde n, zelfde precisie."
+    },
+    {
+     "tekst": "Een enquête spreiden over een jaar vermijdt vertekening door het seizoen.",
+     "waarom": "Alle seizoenen vertegenwoordigd."
+    }
+   ],
+   "fout": [
+    {
+     "tekst": "De precisie van een gemiddelde hangt vooral af van de grootte van de populatie.",
+     "waarom": "Bij een kleine steekproeffractie speelt N nauwelijks."
+    },
+    {
+     "tekst": "Een grote regio heeft voor gelijke precisie een veel grotere steekproef nodig.",
+     "waarom": "Dezelfde n volstaat."
+    },
+    {
+     "tekst": "Een survey is in de eerste plaats bedoeld om behandelingen causaal te vergelijken.",
+     "waarom": "Ze wil een representatief beeld."
+    }
+   ],
+   "bron": "samenvatting H7"
+  },
+  {
+   "id": "bs-m-ethiek-placebo",
+   "concept": "ethiek-placebo",
+   "hoofdstuk": 8,
+   "sectie": "Ethische aspecten",
+   "juist": [
+    {
+     "tekst": "Clinical equipoise betekent echte onzekerheid over welke behandeling beter is.",
+     "waarom": "Voorwaarde om te mogen randomiseren."
+    },
+    {
+     "tekst": "Bestaat er een goede standaardzorg, dan is een actieve controle aangewezen.",
+     "waarom": "Niemand mag standaardzorg ontzegd worden."
+    },
+    {
+     "tekst": "Een deelnemer met informed consent mag op elk moment uit de studie stappen.",
+     "waarom": "Toestemming is intrekbaar."
+    }
+   ],
+   "fout": [
+    {
+     "tekst": "Na een getekende informed consent moet de patiënt de studie volledig uitdoen.",
+     "waarom": "Stoppen mag altijd."
+    },
+    {
+     "tekst": "Placebo is altijd de beste controle, ook als er een werkende behandeling bestaat.",
+     "waarom": "Dan hoort de standaardzorg in de controlearm."
+    },
+    {
+     "tekst": "Clinical equipoise betekent dat men al zeker weet dat het nieuwe middel beter is.",
+     "waarom": "Dan is randomiseren niet ethisch."
+    }
+   ],
+   "bron": "samenvatting H8"
+  },
+  {
+   "id": "bs-m-randomisatie",
+   "concept": "randomisatie",
+   "hoofdstuk": 8,
+   "sectie": "Randomisatie",
+   "juist": [
+    {
+     "tekst": "Randomisatie maakt de groepen vergelijkbaar, ook voor onbekende risicofactoren.",
+     "waarom": "Toeval verdeelt ook wat je niet meet."
+    },
+    {
+     "tekst": "Een 1:1-verdeling geeft in de regel de meest precieze vergelijking.",
+     "waarom": "Kleinste standaardfouten."
+    },
+    {
+     "tekst": "Geblokte randomisatie houdt de groepsgroottes in evenwicht tijdens de studie.",
+     "waarom": "Per blok gelijk verdeeld."
+    }
+   ],
+   "fout": [
+    {
+     "tekst": "Randomisatie garandeert dat de deelnemers representatief zijn voor de bevolking.",
+     "waarom": "Ze maakt groepen vergelijkbaar, niet representatief."
+    },
+    {
+     "tekst": "Om de beurt A en B toewijzen is een geldige vorm van randomisatie.",
+     "waarom": "De toewijzing is voorspelbaar."
+    },
+    {
+     "tekst": "Een 1:2-verdeling is bij eenzelfde totaal preciezer dan een 1:1-verdeling.",
+     "waarom": "Ze is minder efficiënt."
+    }
+   ],
+   "bron": "samenvatting H8"
+  },
+  {
+   "id": "bs-m-blindering",
+   "concept": "blindering",
+   "hoofdstuk": 8,
+   "sectie": "Blindering",
+   "juist": [
+    {
+     "tekst": "Bij een dubbelblinde studie kennen patiënt en onderzoeker de toewijzing niet.",
+     "waarom": "Definitie."
+    },
+    {
+     "tekst": "Blindering vermijdt vertekening bij het meten en beoordelen van de uitkomst.",
+     "waarom": "Verwachtingen spelen niet."
+    },
+    {
+     "tekst": "Niet elke studie kan geblindeerd worden, bijvoorbeeld in de chirurgie.",
+     "waarom": "Open studie."
+    }
+   ],
+   "fout": [
+    {
+     "tekst": "Bij een dubbelblinde studie weet de onderzoeker wel wat de patiënt krijgt.",
+     "waarom": "Dat is enkelblind met geblindeerde patiënt."
+    },
+    {
+     "tekst": "Een niet-geblindeerde studie is nooit een aanvaardbare optie in onderzoek.",
+     "waarom": "Soms is blinderen onmogelijk."
+    },
+    {
+     "tekst": "Blindering zorgt ervoor dat de groepen bij de start vergelijkbaar zijn.",
+     "waarom": "Dat doet randomisatie."
+    }
+   ],
+   "bron": "samenvatting H8"
+  },
+  {
+   "id": "bs-m-itt",
+   "concept": "itt",
+   "hoofdstuk": 8,
+   "sectie": "Intention-to-treat (ITT)",
+   "juist": [
+    {
+     "tekst": "Intention-to-treat analyseert elke patiënt in de gerandomiseerde groep.",
+     "waarom": "Ongeacht wat er daarna gebeurt."
+    },
+    {
+     "tekst": "Intention-to-treat behoudt de vergelijkbaarheid die de randomisatie gaf.",
+     "waarom": "Niemand verplaatst."
+    },
+    {
+     "tekst": "As-treated deelt patiënten in volgens de behandeling die ze echt kregen.",
+     "waarom": "Definitie."
+    }
+   ],
+   "fout": [
+    {
+     "tekst": "Intention-to-treat analyseert elke patiënt volgens de gekregen behandeling.",
+     "waarom": "Dat is as-treated."
+    },
+    {
+     "tekst": "Intention-to-treat sluit patiënten uit die het protocol niet volgden.",
+     "waarom": "Ze blijven erin."
+    },
+    {
+     "tekst": "As-treated behoudt de vergelijkbaarheid van de randomisatie het best.",
+     "waarom": "Wisselen kan selectie geven."
+    }
+   ],
+   "bron": "samenvatting H8"
+  },
+  {
+   "id": "bs-m-cross-over",
+   "concept": "cross-over",
+   "hoofdstuk": 8,
+   "sectie": "Cross-over studies",
+   "juist": [
+    {
+     "tekst": "In een cross-over studie is elke patiënt zijn eigen controle.",
+     "waarom": "Beide behandelingen na elkaar."
+    },
+    {
+     "tekst": "Een cross-over studie heeft meestal minder patiënten nodig dan een parallelle.",
+     "waarom": "De variabiliteit tussen personen valt weg."
+    },
+    {
+     "tekst": "Een cross-over studie past niet bij een behandeling die de ziekte geneest.",
+     "waarom": "Periode 2 kan dan niet meer."
+    }
+   ],
+   "fout": [
+    {
+     "tekst": "Een cross-over studie vraagt meer patiënten dan een parallelle studie.",
+     "waarom": "Juist minder."
+    },
+    {
+     "tekst": "Carry-over is bij een AB-BA-ontwerp goed te scheiden van de interactie.",
+     "waarom": "Ze zijn confounded."
+    },
+    {
+     "tekst": "Een cross-over studie is geschikt voor curatieve behandelingen.",
+     "waarom": "Het effect moet omkeerbaar zijn."
+    }
+   ],
+   "bron": "samenvatting H8"
+  },
+  {
+   "id": "bs-m-surrogaat",
+   "concept": "surrogaat",
+   "hoofdstuk": 8,
+   "sectie": "Surrogaateindpunten",
+   "juist": [
+    {
+     "tekst": "Een surrogaat moet het behandelingseffect op het klinische eindpunt voorspellen.",
+     "waarom": "Dat is de eis."
+    },
+    {
+     "tekst": "Een surrogaateindpunt kan de studie korter en kleiner maken.",
+     "waarom": "Frequenter of sneller."
+    },
+    {
+     "tekst": "CAST toonde dat een beter surrogaat met meer sterfte kan samengaan.",
+     "waarom": "Encainide en flecainide."
+    }
+   ],
+   "fout": [
+    {
+     "tekst": "Een sterke correlatie met het klinische eindpunt volstaat voor een surrogaat.",
+     "waarom": "Niet voldoende: het behandelingseffect moet voorspeld worden."
+    },
+    {
+     "tekst": "Een surrogaat moet van hetzelfde datatype zijn als het klinische eindpunt.",
+     "waarom": "Dat hoeft niet."
+    },
+    {
+     "tekst": "Een surrogaat bewaart alle informatie van het ware klinische eindpunt.",
+     "waarom": "Er gaat altijd informatie verloren."
+    }
+   ],
+   "bron": "samenvatting H8"
+  },
+  {
+   "id": "bs-m-herhaalde-metingen",
+   "concept": "herhaalde-metingen",
+   "hoofdstuk": 9,
+   "sectie": "Wat zijn herhaalde metingen?",
+   "juist": [
+    {
+     "tekst": "Meerdere metingen bij dezelfde patiënt zijn doorgaans gecorreleerd.",
+     "waarom": "Niet onafhankelijk."
+    },
+    {
+     "tekst": "Een longitudinale studie kan verandering binnen personen onderscheiden.",
+     "waarom": "Tussen versus binnen."
+    },
+    {
+     "tekst": "Gegevens over kinderen binnen gezinnen zijn geclusterde herhaalde metingen.",
+     "waarom": "Cluster als eenheid."
+    }
+   ],
+   "fout": [
+    {
+     "tekst": "Tijd tot een gebeurtenis is een typisch voorbeeld van herhaalde metingen.",
+     "waarom": "Eén tijd per persoon."
+    },
+    {
+     "tekst": "Een cross-sectioneel verband met leeftijd toont hoe een persoon verandert.",
+     "waarom": "Het vergelijkt verschillende personen."
+    },
+    {
+     "tekst": "Correlatie tussen metingen negeren kan het besluit niet veranderen.",
+     "waarom": "Het kan tot een ander of omgekeerd besluit leiden."
+    }
+   ],
+   "bron": "samenvatting H9"
+  },
+  {
+   "id": "bs-m-lmm-effecten",
+   "concept": "lmm-effecten",
+   "hoofdstuk": 9,
+   "sectie": "Het lineaire gemengde model (LMM)",
+   "juist": [
+    {
+     "tekst": "Een random effect past bij eenheden die een steekproef uit een populatie zijn.",
+     "waarom": "Moeders, kinderen, ziekenhuizen."
+    },
+    {
+     "tekst": "Met enkel een random intercept lopen de individuele profielen evenwijdig.",
+     "waarom": "Enkel verticale verschuiving."
+    },
+    {
+     "tekst": "Een random helling laat de verandering in de tijd per persoon verschillen.",
+     "waarom": "Eigen helling."
+    }
+   ],
+   "fout": [
+    {
+     "tekst": "De dertig moeders van de hagedissen modelleer je best als vast effect.",
+     "waarom": "Ze zijn een steekproef: random."
+    },
+    {
+     "tekst": "Met een random intercept en helling lopen alle profielen evenwijdig.",
+     "waarom": "De helling verschilt per persoon."
+    },
+    {
+     "tekst": "Bij positieve correlatie tussen intercept en helling convergeren de profielen.",
+     "waarom": "Dan divergeren ze."
+    }
+   ],
+   "bron": "samenvatting H9"
+  },
+  {
+   "id": "bs-m-icc",
+   "concept": "icc",
+   "hoofdstuk": 9,
+   "sectie": "Het hagedissenvoorbeeld: waarom correlatie ertoe doet",
+   "juist": [
+    {
+     "tekst": "De ICC is de clustervariantie gedeeld door de totale variantie.",
+     "waarom": "σ²_tussen/(σ²_tussen + σ²_res)."
+    },
+    {
+     "tekst": "Een ICC dicht bij 1 betekent sterk gelijkende metingen binnen een cluster.",
+     "waarom": "Weinig variatie binnen."
+    },
+    {
+     "tekst": "Een ICC van 0 betekent dat de cluster geen variatie verklaart.",
+     "waarom": "σ² tussen is nul."
+    }
+   ],
+   "fout": [
+    {
+     "tekst": "De ICC is de clustervariantie gedeeld door de residuele variantie.",
+     "waarom": "Deel door de som."
+    },
+    {
+     "tekst": "Een ICC dicht bij 1 betekent grote verschillen binnen eenzelfde cluster.",
+     "waarom": "Juist weinig verschil binnen."
+    },
+    {
+     "tekst": "De ICC is de correlatie tussen metingen van verschillende clusters.",
+     "waarom": "Binnen dezelfde cluster."
+    }
+   ],
+   "bron": "samenvatting H9"
+  },
+  {
+   "id": "bs-m-gee-glmm",
+   "concept": "gee-glmm",
+   "hoofdstuk": 9,
+   "sectie": "Binaire respons: GEE en GLMM",
+   "juist": [
+    {
+     "tekst": "GEE is een marginaal model voor de gemiddelde kans in de populatie.",
+     "waarom": "Populatiegemiddeld."
+    },
+    {
+     "tekst": "Een GLMM bevat een random effect en is eenheid-specifiek.",
+     "waarom": "Conditioneel op b_i."
+    },
+    {
+     "tekst": "Een GLMM met maximum likelihood is geldig onder MAR.",
+     "waarom": "Ignorabel."
+    }
+   ],
+   "fout": [
+    {
+     "tekst": "GEE bevat een random effect voor elke afzonderlijke patiënt.",
+     "waarom": "Dat doet het GLMM."
+    },
+    {
+     "tekst": "GEE en GLMM geven bij binaire data steeds identieke coëfficiënten.",
+     "waarom": "Ze beantwoorden een andere vraag."
+    },
+    {
+     "tekst": "Standaard-GEE is zonder aanpassing geldig onder MAR.",
+     "waarom": "Het vraagt MCAR, of weging (WGEE)."
+    }
+   ],
+   "bron": "samenvatting H9 en H10"
+  },
+  {
+   "id": "bs-m-mar-mcar-mnar",
+   "concept": "mar-mcar-mnar",
+   "hoofdstuk": 10,
+   "sectie": "De drie mechanismen: MCAR, MAR, MNAR",
+   "juist": [
+    {
+     "tekst": "Onder MAR mag het ontbreken afhangen van eerder waargenomen uitkomsten.",
+     "waarom": "Waargenomen informatie."
+    },
+    {
+     "tekst": "Onder MNAR hangt het ontbreken ook af van de niet-waargenomen waarden.",
+     "waarom": "Definitie."
+    },
+    {
+     "tekst": "MAR en MNAR zijn op basis van de data alleen niet te onderscheiden.",
+     "waarom": "De ontbrekende waarden heb je niet."
+    }
+   ],
+   "fout": [
+    {
+     "tekst": "Onder MAR heeft elke patiënt dezelfde kans op een ontbrekende waarde.",
+     "waarom": "De kans mag van waargenomen gegevens afhangen."
+    },
+    {
+     "tekst": "Onder MCAR hangt het ontbreken af van de niet-waargenomen uitkomsten.",
+     "waarom": "Dat is MNAR."
+    },
+    {
+     "tekst": "Met een statistische toets kan je aantonen dat de data niet MNAR zijn.",
+     "waarom": "Niet uit de data alleen."
+    }
+   ],
+   "bron": "samenvatting H10"
+  },
+  {
+   "id": "bs-m-missing-methoden",
+   "concept": "missing-methoden",
+   "hoofdstuk": 10,
+   "sectie": "Geldige methoden onder MAR",
+   "juist": [
+    {
+     "tekst": "Complete-caseanalyse is in het algemeen enkel onvertekend onder MCAR.",
+     "waarom": "Anders selectie."
+    },
+    {
+     "tekst": "Multipele imputatie verwerkt de onzekerheid over de ingevulde waarden.",
+     "waarom": "Variantie tussen imputaties."
+    },
+    {
+     "tekst": "Directe likelihood gebruikt alle waargenomen metingen zonder in te vullen.",
+     "waarom": "Ignorabiliteit."
+    }
+   ],
+   "fout": [
+    {
+     "tekst": "Complete-caseanalyse is onvertekend, omdat er niets verzonnen wordt.",
+     "waarom": "Weglaten selecteert patiënten."
+    },
+    {
+     "tekst": "LOCF is onvertekend, omdat elke patiënt in de analyse blijft.",
+     "waarom": "Een constant profiel na uitval is onrealistisch."
+    },
+    {
+     "tekst": "Met ontbrekende gegevens is geen onvertekende analyse meer mogelijk.",
+     "waarom": "Onder MAR bestaan geldige methoden."
+    }
+   ],
+   "bron": "samenvatting H10"
+  },
+  {
+   "id": "bs-m-censurering",
+   "concept": "censurering",
+   "hoofdstuk": 11,
+   "sectie": "Censurering",
+   "juist": [
+    {
+     "tekst": "Bij rechtscensurering weet je enkel dat de gebeurtenis later valt.",
+     "waarom": "Of nog niet gebeurd is."
+    },
+    {
+     "tekst": "De standaardmethoden veronderstellen dat censurering niet informatief is.",
+     "waarom": "Onafhankelijke tijden."
+    },
+    {
+     "tekst": "Gecensureerde personen tellen mee zolang ze nog gevolgd worden.",
+     "waarom": "In de noemer at risk."
+    }
+   ],
+   "fout": [
+    {
+     "tekst": "Een gecensureerde waarneming behandel je als een gebeurtenis op dat moment.",
+     "waarom": "Te pessimistisch."
+    },
+    {
+     "tekst": "Gecensureerde patiënten laat je weg, dat geeft een onvertekende schatting.",
+     "waarom": "Te optimistisch."
+    },
+    {
+     "tekst": "Uitval omdat het slechter gaat is onschuldige, toevallige censurering.",
+     "waarom": "Dan is censurering informatief."
+    }
+   ],
+   "bron": "samenvatting H11"
+  },
+  {
+   "id": "bs-m-kaplan-meier",
+   "concept": "kaplan-meier",
+   "hoofdstuk": 11,
+   "sectie": "Kaplan-Meier-schatting",
+   "juist": [
+    {
+     "tekst": "De Kaplan-Meier-curve daalt enkel op tijdstippen met een gebeurtenis.",
+     "waarom": "Trapfunctie."
+    },
+    {
+     "tekst": "De mediane overleving is waar de curve onder 0,50 komt.",
+     "waarom": "Definitie."
+    },
+    {
+     "tekst": "Is de langste waarneming gecensureerd, dan bereikt de curve geen 0.",
+     "waarom": "Geen laatste stap."
+    }
+   ],
+   "fout": [
+    {
+     "tekst": "De Kaplan-Meier-curve maakt ook een stap bij elke censurering.",
+     "waarom": "Enkel de noemer daalt."
+    },
+    {
+     "tekst": "De Kaplan-Meier-curve eindigt altijd op 0 bij het einde van de studie.",
+     "waarom": "Niet bij censurering op het einde."
+    },
+    {
+     "tekst": "Bij twee curves heeft de laagste curve de langste mediane overleving.",
+     "waarom": "Juist de kortste."
+    }
+   ],
+   "bron": "samenvatting H11"
+  },
+  {
+   "id": "bs-m-logrank-wilcoxon",
+   "concept": "logrank-wilcoxon",
+   "hoofdstuk": 11,
+   "sectie": "Overlevingscurves vergelijken",
+   "juist": [
+    {
+     "tekst": "De logranktoets heeft meer power voor late verschillen tussen curves.",
+     "waarom": "Weegt alle tijdstippen gelijk."
+    },
+    {
+     "tekst": "De Wilcoxon-toets heeft meer power voor vroege verschillen.",
+     "waarom": "Meer gewicht bij veel personen at risk."
+    },
+    {
+     "tekst": "Beide toetsen vergelijken overlevingscurves met gecensureerde waarnemingen.",
+     "waarom": "Daarvoor zijn ze gemaakt."
+    }
+   ],
+   "fout": [
+    {
+     "tekst": "De logranktoets heeft meer power voor vroege verschillen tussen curves.",
+     "waarom": "Voor late."
+    },
+    {
+     "tekst": "De Wilcoxon-toets heeft meer power voor late verschillen tussen curves.",
+     "waarom": "Voor vroege."
+    },
+    {
+     "tekst": "Een niet-significante logranktoets bewijst dat beide curves gelijk zijn.",
+     "waarom": "Niet verwerpen is geen bewijs."
+    }
+   ],
+   "bron": "samenvatting H11"
+  },
+  {
+   "id": "bs-m-cox",
+   "concept": "cox",
+   "hoofdstuk": 11,
+   "sectie": "Regressie voor overlevingsdata: het Cox-model",
+   "juist": [
+    {
+     "tekst": "Een positieve β in het Cox-model betekent een hoger risico.",
+     "waarom": "HR = e^β > 1."
+    },
+    {
+     "tekst": "Een hazard ratio van 1 betekent dat de covariaat geen effect heeft.",
+     "waarom": "β = 0."
+    },
+    {
+     "tekst": "Een Cox-model kan meerdere covariaten tegelijk corrigeren.",
+     "waarom": "Regressiemodel."
+    }
+   ],
+   "fout": [
+    {
+     "tekst": "Een positieve β in het Cox-model betekent een langere overleving.",
+     "waarom": "Hoger risico, kortere overleving."
+    },
+    {
+     "tekst": "Een hazard ratio van 0 betekent dat de covariaat geen effect heeft.",
+     "waarom": "De nulwaarde is 1."
+    },
+    {
+     "tekst": "Een Cox-model kan niet met gecensureerde waarnemingen omgaan.",
+     "waarom": "Het is ervoor gemaakt."
+    }
+   ],
+   "bron": "samenvatting H11"
+  },
+  {
+   "id": "bs-m-poisson",
+   "concept": "poisson",
+   "hoofdstuk": 12,
+   "sectie": "Poisson-regressie met offset",
+   "juist": [
+    {
+     "tekst": "Poisson-regressie dient om aantallen te modelleren.",
+     "waarom": "Niet-negatieve gehele getallen."
+    },
+    {
+     "tekst": "Poisson-regressie gebruikt de logaritme als linkfunctie.",
+     "waarom": "Voorspellingen blijven positief."
+    },
+    {
+     "tekst": "Een offset corrigeert voor een verschillende opvolgingsduur.",
+     "waarom": "ln n_i met coëfficiënt 1."
+    }
+   ],
+   "fout": [
+    {
+     "tekst": "Poisson-regressie gebruikt de logit als linkfunctie.",
+     "waarom": "De logit hoort bij binaire uitkomsten."
+    },
+    {
+     "tekst": "De offset is een covariaat waarvan de coëfficiënt geschat wordt.",
+     "waarom": "De coëfficiënt ligt vast op 1."
+    },
+    {
+     "tekst": "In Poisson-regressie is β het verschil in aantallen per eenheid x.",
+     "waarom": "e^β is een verhouding van gemiddelden."
+    }
+   ],
+   "bron": "samenvatting H12"
+  },
+  {
+   "id": "bs-m-steekproefgrootte",
+   "concept": "steekproefgrootte",
+   "hoofdstuk": 13,
+   "sectie": "Steekproefgrootte berekenen",
+   "juist": [
+    {
+     "tekst": "Een kleiner verwacht effect vraagt een grotere steekproef.",
+     "waarom": "Moeilijker op te sporen."
+    },
+    {
+     "tekst": "Een hogere gewenste power vraagt meer proefpersonen.",
+     "waarom": "Minder type II-fouten."
+    },
+    {
+     "tekst": "De effectgrootte schat je uit pilootstudies of eerder onderzoek.",
+     "waarom": "Ze is vooraf onbekend."
+    }
+   ],
+   "fout": [
+    {
+     "tekst": "Een kleiner verwacht effect vraagt een kleinere steekproef.",
+     "waarom": "Een grotere."
+    },
+    {
+     "tekst": "Een strengere α vraagt bij dezelfde power minder proefpersonen.",
+     "waarom": "Meer."
+    },
+    {
+     "tekst": "Een grotere spreiding in de uitkomst vraagt minder proefpersonen.",
+     "waarom": "Meer ruis vraagt meer personen."
+    }
+   ],
+   "bron": "samenvatting H13"
+  }
+ ]
+}

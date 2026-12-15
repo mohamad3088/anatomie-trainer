@@ -57,6 +57,17 @@ import AdemTekenen from "./vakken/adem/paginas/Tekenen";
 import AdemSchuiven from "./vakken/adem/paginas/Schuiven";
 import AdemExamen from "./vakken/adem/paginas/Examen";
 import AdemRapport from "./vakken/adem/paginas/Rapport";
+import BiostatStart from "./vakken/biostatistiek/paginas/Start";
+import BiostatSessie from "./vakken/biostatistiek/paginas/Sessie";
+import { GroteLijn as BiostatGroteLijn, Inhoudstafel as BiostatInhoud, LeesSectie as BiostatLeesSectie } from "./vakken/biostatistiek/paginas/Lezen";
+import BiostatOefenen from "./vakken/biostatistiek/paginas/Oefenen";
+import BiostatExamen from "./vakken/biostatistiek/paginas/Examen";
+import BiostatKeuzeboom from "./vakken/biostatistiek/paginas/Keuzeboom";
+import BiostatGeneratoren from "./vakken/biostatistiek/paginas/Generatoren";
+import BiostatCasussen from "./vakken/biostatistiek/paginas/Casussen";
+import BiostatRapport from "./vakken/biostatistiek/paginas/Rapport";
+import BiostatIntuitie from "./vakken/biostatistiek/paginas/Intuitie";
+import BiostatInfo from "./vakken/biostatistiek/paginas/Info";
 import { GroteLijn as AnatGroteLijn, Inhoudstafel as AnatInhoud, LeesSectie as AnatLeesSectie } from "./vakken/anatomie/paginas/Lezen";
 import Flashcards from "./vakken/anatomie/paginas/Flashcards";
 import Home from "./pages/Home";
@@ -140,6 +151,20 @@ export default function App() {
           <Route path="/adem/examen" element={<AdemExamen />} />
           <Route path="/adem/rapport" element={<AdemRapport />} />
           <Route path="/adem/videos" element={<VideosPage vak="adem" />} />
+          <Route path="/biostat" element={<BiostatStart />} />
+          <Route path="/biostat/sessie" element={<BiostatSessie />} />
+          <Route path="/biostat/lezen" element={<BiostatInhoud />} />
+          <Route path="/biostat/lezen/:sectie" element={<BiostatLeesSectie />} />
+          <Route path="/biostat/grote-lijn" element={<BiostatGroteLijn />} />
+          <Route path="/biostat/oefenen" element={<BiostatOefenen />} />
+          <Route path="/biostat/examen" element={<BiostatExamen />} />
+          <Route path="/biostat/keuzeboom" element={<BiostatKeuzeboom />} />
+          <Route path="/biostat/uitvoer" element={<BiostatGeneratoren key="uitvoer" groep="uitvoer" />} />
+          <Route path="/biostat/rekenen" element={<BiostatGeneratoren key="reken" groep="reken" />} />
+          <Route path="/biostat/casussen" element={<BiostatCasussen />} />
+          <Route path="/biostat/rapport" element={<BiostatRapport />} />
+          <Route path="/biostat/intuitie" element={<BiostatIntuitie />} />
+          <Route path="/biostat/info" element={<BiostatInfo />} />
           <Route path="/histo" element={<HistoStart />} />
           <Route path="/histo/sessie" element={<HistoSessie />} />
           <Route path="/histo/lezen" element={<HistoInhoud />} />

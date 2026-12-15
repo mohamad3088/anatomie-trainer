@@ -154,3 +154,25 @@ Zevende vak, online sinds 14/12 (commit 7f7c0ad). De correcties hieronder zijn n
 - Generatoren (compressie bij inademing, hypoxemie, negatieve drukken, onmogelijke combinaties, expirogram, obstructiegrens 80 %), ademcyclustekening (P_IP), handstand, ontbrekende onderdelen in modeltekeningen, schuifjes, proefexamen (blijft staan bij navigeren), rapport, afdekvlakken, video bij de pleura.
 - Herschreven `vragen/H0–H15.json` opgenomen; 80 misvattingen met een veel langere juiste uitspraak ingekort.
 - Niet hersteld: `ad-h3-003/004` (basaal segment van de bovenkwab) volgt de samenvatting en blijft in `TE_CONTROLEREN.md`; juist/fout en meerkeuze zijn door de herschrijving aangepakt, niet hier.
+
+## Biostatistiek (14 december 2026, plan: `voorstellen/plan_biostatistiek.md`)
+Fase 1–3 gebouwd (fase 4, widgets, bewust niet). Niet gecommit of gepubliceerd.
+- Lezer (H0–H13, grote lijn, oefenvragen, "niet verwerkt"), 5 figuren, 3 conceptvragen na elke sectie.
+- Examenbank 212 vragen + 5 casussen (23 vragen) + 50 groepen uitspraken; keuzeboomtrainer, 11 soorten SPSS-uitvoer, hoofdrekenen, proefexamen 27 + 13, rapport (heatmap hoofdstuk × concept, "dit vergeet je steeds", misvattingen, gemiste assen, verloop).
+
+### Fase 4 (15 december 2026)
+`/biostat/intuitie`: vier leerhulpen met schuifjes (n-schuif, gepaard/ongepaard met ρ, Kaplan-Meier-bouwer met censurering, α/β/power). Logica in `intuitie.ts` met tests; eigen SVG; geen kaarten of examenvragen. De KM-bouwer heeft een eigen pure functie (de generator in `reken.ts` heeft geen losse stapfunctie); een test rekent het generatorvoorbeeld na.
+
+### Keuzes (zelf beslist)
+- Vak-id `biostatistiek`, pad `/biostat`, blauw, geen video-pagina.
+- FSRS per concept; 8 nieuwe concepten per dag (op examenfrequentie geordend), max. 60 vragen per sessie. Fout op een vraag met 2 concepten: ook het tweede concept vervalt opnieuw als het al loopt.
+- Onzekere vragen (12): wel in Oefenen, niet in sessie, examen of rapport.
+- Proefexamen: theorie = 4 keuzeboom + 3 uitspraken + 20 bankvragen; werkzitting = 5 gegenereerde uitvoer + 8 bankvragen. Score op 20 evenredig uit de punten.
+- 90 minuten is een schatting; examendatum leeg.
+- Na de controle (`voorstellen/controle_biostatistiek_2026-12-14.md`): verbeterde bron opnieuw geïmporteerd; een juiste en foute uitspraak die elkaars spiegelbeeld zijn staan nooit samen. Gevolg: in ongeveer 2 op 3 uitspraakvragen komt één uitspraak uit een verwant onderwerp.
+- SPSS-tabellen zijn nagemaakt met verzonnen, onderling kloppende getallen; p-waarden vlak bij 0,05 worden vermeden.
+
+### Nog na te kijken
+- De 12 onzekere reconstructies, o.a. `bs-F03` (`TE_CONTROLEREN.md`).
+- Zinnen in de samenvatting die volgens de vragenmaker niet kloppen: `../2e bachelor/Biostatistiek/vragen/TE_CONTROLEREN.md`, deel C (bron niet aangepast; de lezer toont ze dus zo).
+- Examendatum invullen op `/biostat`.

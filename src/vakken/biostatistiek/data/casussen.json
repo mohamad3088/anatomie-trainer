@@ -1,0 +1,739 @@
+{
+ "casussen": [
+  {
+   "id": "bs-c-bhis",
+   "titel": "De Belgische gezondheidsenquête",
+   "tekst": "Onderzoekers willen een representatief beeld van de gezondheid in België. Ze verdelen het land in regio's en provincies. Daarbinnen trekken ze gemeenten (proportioneel aan hun grootte), dan huishoudens en dan personen, met maximaal 4 interviews per huishouden. Men streefde in 1997 naar 3500 personen in Vlaanderen, 3500 in Wallonië en 3000 in Brussel.",
+   "hoofdstuk": 7,
+   "vragen": [
+    {
+     "id": "bs-c-bhis-1",
+     "stam": "Welk koppel bestaat uit de stratificatoren van dit ontwerp?",
+     "opties": [
+      "Huishouden en individu",
+      "Regio en gemeente",
+      "Gemeente en huishouden",
+      "Regio en provincie"
+     ],
+     "antwoord": 3,
+     "uitleg": "In elke regio en provincie wordt een steekproef getrokken.",
+     "waaromFout": [
+      "Dat zijn trappen van de bemonstering.",
+      "De gemeente is de primaire steekproefeenheid, geen stratum.",
+      "Dat zijn de niveaus van clustering.",
+      ""
+     ],
+     "hoofdstuk": 7,
+     "sectie": "Het ontwerp: stratificatie en meertrapsbemonstering",
+     "concept": [
+      "clustering-strata"
+     ],
+     "type": "casus",
+     "deel": "theorie",
+     "bron": "samenvatting H7 en H9",
+     "onzeker": false,
+     "bijOnzeker": "",
+     "teControleren": false,
+     "negatief": false
+    },
+    {
+     "id": "bs-c-bhis-2",
+     "stam": "Waarom is het aantal interviews per huishouden beperkt tot 4?",
+     "opties": [
+      "Huisgenoten lijken op elkaar en voegen steeds minder informatie toe.",
+      "Vanaf het vijfde interview wordt de standaardfout vanzelf weer groter.",
+      "Grotere gezinnen horen niet tot de doelpopulatie van de enquête.",
+      "Meer dan vier interviews zou de steekproef niet meer aselect maken."
+     ],
+     "antwoord": 0,
+     "uitleg": "Correlatie binnen het huishouden.",
+     "waaromFout": [
+      "",
+      "Extra gegevens maken de standaardfout niet groter; ze helpen alleen weinig.",
+      "Ze horen er wel bij.",
+      "Aselectheid is niet de reden."
+     ],
+     "hoofdstuk": 7,
+     "sectie": "Het ontwerp: stratificatie en meertrapsbemonstering",
+     "concept": [
+      "clustering-strata"
+     ],
+     "type": "casus",
+     "deel": "theorie",
+     "bron": "samenvatting H7 en H9",
+     "onzeker": false,
+     "bijOnzeker": "",
+     "teControleren": false,
+     "negatief": false
+    },
+    {
+     "id": "bs-c-bhis-3",
+     "stam": "Brussel heeft veel minder inwoners dan Vlaanderen, maar een bijna even grote steekproef. Waarom is dat zinvol?",
+     "opties": [
+      "Zo hoef je bij de analyse geen rekening meer te houden met de stratificatie.",
+      "De precisie hangt van n af, dus elke regio wordt ongeveer even precies geschat.",
+      "Zo vermijd je dat de gemeenten in Brussel en Vlaanderen clusters vormen.",
+      "Zo wordt de ruwe steekproef vanzelf representatief voor de Belgische bevolking."
+     ],
+     "antwoord": 1,
+     "uitleg": "De populatiegrootte speelt nauwelijks een rol.",
+     "waaromFout": [
+      "Het ontwerp moet in de analyse verwerkt worden.",
+      "",
+      "Clustering blijft bestaan.",
+      "Integendeel: Brussel is oververtegenwoordigd, dus wegen is nodig."
+     ],
+     "hoofdstuk": 7,
+     "sectie": "Waarom is de steekproefgrootte per regio (ongeveer) gelijk?",
+     "concept": [
+      "survey-ontwerp"
+     ],
+     "type": "casus",
+     "deel": "theorie",
+     "bron": "samenvatting H7 en H9",
+     "onzeker": false,
+     "bijOnzeker": "",
+     "teControleren": false,
+     "negatief": false
+    },
+    {
+     "id": "bs-c-bhis-4",
+     "stam": "Een onderzoeker analyseert de data alsof het een eenvoudige aselecte steekproef is. Wat is het typische gevolg?",
+     "opties": [
+      "De standaardfouten zijn te groot en de gemiddelden blijven zeker juist.",
+      "Enkel de gemiddelden veranderen, de standaardfouten blijven dezelfde.",
+      "De standaardfouten zijn te klein en gemiddelden kunnen vertekend zijn.",
+      "Er verandert niets, omdat de steekproef meer dan 10 000 personen telt."
+     ],
+     "antwoord": 2,
+     "uitleg": "Clustering en ongelijke selectiekansen worden genegeerd.",
+     "waaromFout": [
+      "Door de clustering zijn ze eerder te klein.",
+      "In het voorbeeld nemen vooral de standaardfouten toe.",
+      "",
+      "Een grote n heft bias of clustering niet op."
+     ],
+     "hoofdstuk": 7,
+     "sectie": "Weging: ongelijke selectiekansen rechtzetten",
+     "concept": [
+      "weging",
+      "clustering-strata"
+     ],
+     "type": "casus",
+     "deel": "theorie",
+     "bron": "samenvatting H7 en H9",
+     "onzeker": false,
+     "bijOnzeker": "",
+     "teControleren": false,
+     "negatief": false
+    },
+    {
+     "id": "bs-c-bhis-5",
+     "stam": "Voor ln(BMI) is de variantie tussen huishoudens 0,0043 en de residuele variantie 0,0243. Wat is de intrahuishoudencorrelatie?",
+     "opties": [
+      "Ongeveer 0,15",
+      "Ongeveer 0,03",
+      "Ongeveer 0,85",
+      "Ongeveer 0,18"
+     ],
+     "antwoord": 0,
+     "uitleg": "0,0043/(0,0043 + 0,0243).",
+     "waaromFout": [
+      "",
+      "De som van de varianties is geen correlatie.",
+      "Dat is het aandeel van de residuele variantie.",
+      "Dat is de verhouding 0,0043/0,0243."
+     ],
+     "hoofdstuk": 9,
+     "sectie": "Gemengde modellen in de gezondheidsenquête",
+     "concept": [
+      "icc"
+     ],
+     "type": "casus",
+     "deel": "werkzitting",
+     "bron": "samenvatting H7 en H9",
+     "onzeker": false,
+     "bijOnzeker": "",
+     "teControleren": false,
+     "negatief": false
+    }
+   ]
+  },
+  {
+   "id": "bs-c-lizards",
+   "titel": "Hagedissen en hun moeders",
+   "tekst": "Bij 102 jonge hagedissen van 30 moeders telt men de dorsale schilden. De vraag is of dat aantal samenhangt met het geslacht. Nakomelingen van dezelfde moeder lijken op elkaar. Men past drie modellen: zonder moeder (p voor geslacht = 0,1024), met moeder als vast effect (p = 0,0091) en met moeder als random effect (p = 0,0121).",
+   "hoofdstuk": 9,
+   "vragen": [
+    {
+     "id": "bs-c-lizards-1",
+     "stam": "Welke analyse verdient de voorkeur?",
+     "opties": [
+      "Een gepaarde t-toets die elke zoon koppelt aan een dochter.",
+      "Het model met moeder als vast effect, want de p-waarde is het kleinst.",
+      "Het gemengde model met moeder als random effect.",
+      "Het model zonder moeder, want de vraag gaat enkel over het geslacht."
+     ],
+     "antwoord": 2,
+     "uitleg": "De moeders zijn een steekproef uit een grote populatie.",
+     "waaromFout": [
+      "Er zijn geen natuurlijke paren.",
+      "Je kiest een model niet op de kleinste p-waarde.",
+      "",
+      "Het negeert de correlatie en is inefficiënt."
+     ],
+     "hoofdstuk": 9,
+     "sectie": "Het hagedissenvoorbeeld: waarom correlatie ertoe doet",
+     "concept": [
+      "lmm-effecten"
+     ],
+     "type": "casus",
+     "deel": "theorie",
+     "bron": "samenvatting H9",
+     "onzeker": false,
+     "bijOnzeker": "",
+     "teControleren": false,
+     "negatief": false
+    },
+    {
+     "id": "bs-c-lizards-2",
+     "stam": "Waarom is de p-waarde in het model zonder moeder zo veel groter?",
+     "opties": [
+      "Zonder moeder is de correlatie negatief en daalt daardoor de precisie.",
+      "Het model zonder moeder gebruikt minder hagedissen dan de andere twee.",
+      "De variatie tussen moeders wordt dan bij het geslachtseffect opgeteld.",
+      "De variatie tussen moeders zit dan in de ruis en vergroot de standaardfout."
+     ],
+     "antwoord": 3,
+     "uitleg": "Signaal gedeeld door meer ruis.",
+     "waaromFout": [
+      "De correlatie binnen een moeder is positief.",
+      "Het aantal dieren is hetzelfde.",
+      "Ze komt in de foutterm terecht.",
+      ""
+     ],
+     "hoofdstuk": 9,
+     "sectie": "Het hagedissenvoorbeeld: waarom correlatie ertoe doet",
+     "concept": [
+      "herhaalde-metingen",
+      "gepaard-correlatie"
+     ],
+     "type": "casus",
+     "deel": "theorie",
+     "bron": "samenvatting H9",
+     "onzeker": false,
+     "bijOnzeker": "",
+     "teControleren": false,
+     "negatief": false
+    },
+    {
+     "id": "bs-c-lizards-3",
+     "stam": "Wat is het bezwaar tegen moeder als vast effect?",
+     "opties": [
+      "Een vast effect kan niet meer dan twee categorieën hebben.",
+      "De besluiten gelden dan enkel voor deze 30 moeders.",
+      "Een vast effect veronderstelt dat moeders normaal verdeeld zijn.",
+      "Een vast effect houdt geen rekening met verschillen tussen moeders."
+     ],
+     "antwoord": 1,
+     "uitleg": "Bij herhaling heb je andere moeders.",
+     "waaromFout": [
+      "Een vast effect mag meer categorieën hebben.",
+      "",
+      "Die verdeling hoort bij een random effect.",
+      "Het corrigeert daar wel voor, maar veralgemeent niet."
+     ],
+     "hoofdstuk": 9,
+     "sectie": "Het hagedissenvoorbeeld: waarom correlatie ertoe doet",
+     "concept": [
+      "lmm-effecten"
+     ],
+     "type": "casus",
+     "deel": "theorie",
+     "bron": "samenvatting H9",
+     "onzeker": false,
+     "bijOnzeker": "",
+     "teControleren": false,
+     "negatief": false
+    },
+    {
+     "id": "bs-c-lizards-4",
+     "stam": "De variantie tussen moeders is 1,78 en de residuele variantie 2,25. Wat is de ICC?",
+     "opties": [
+      "Ongeveer 0,79",
+      "Ongeveer 0,56",
+      "Ongeveer 0,44",
+      "Ongeveer 4,03"
+     ],
+     "antwoord": 2,
+     "uitleg": "1,78/(1,78 + 2,25).",
+     "waaromFout": [
+      "Dat is 1,78/2,25.",
+      "Dat is het aandeel binnen moeders.",
+      "",
+      "Dat is de totale variantie; een ICC ligt tussen 0 en 1."
+     ],
+     "hoofdstuk": 9,
+     "sectie": "Het hagedissenvoorbeeld: waarom correlatie ertoe doet",
+     "concept": [
+      "icc"
+     ],
+     "type": "casus",
+     "deel": "werkzitting",
+     "bron": "samenvatting H9",
+     "onzeker": false,
+     "bijOnzeker": "",
+     "teControleren": false,
+     "negatief": false
+    }
+   ]
+  },
+  {
+   "id": "bs-c-ile-et-vilaine",
+   "titel": "Slokdarmkanker en tabak in Ille-et-Vilaine",
+   "tekst": "Een onderzoek naar slokdarmkanker en tabaksverbruik (minder dan 20 g per dag tegenover 20 g of meer), met leeftijd in zes klassen. Logistische modellen: model 2 (leeftijd categorisch) heeft deviantie 90,56; model 3 (leeftijd + tabak) heeft deviantie 11,04 op 5 df (p = 0,0506) en β voor tabak = 1,6699 (s.e. 0,1896).",
+   "hoofdstuk": 6,
+   "vragen": [
+    {
+     "id": "bs-c-ile-et-vilaine-1",
+     "stam": "Waarom wordt leeftijd in het model opgenomen?",
+     "opties": [
+      "Leeftijd is de uitkomst waarvan men de kans wil voorspellen in dit model.",
+      "Leeftijd is een mogelijke confounder van het verband tussen tabak en kanker.",
+      "Leeftijd maakt de studie prospectief, zodat men causaliteit kan besluiten.",
+      "Logistische regressie vereist altijd minstens twee predictoren in het model."
+     ],
+     "antwoord": 1,
+     "uitleg": "Ze kan het verband vertekenen.",
+     "waaromFout": [
+      "De uitkomst is slokdarmkanker.",
+      "",
+      "Een covariaat verandert het ontwerp niet.",
+      "Eén predictor kan ook."
+     ],
+     "hoofdstuk": 6,
+     "sectie": "Confounding en correctie",
+     "concept": [
+      "confounding"
+     ],
+     "type": "casus",
+     "deel": "theorie",
+     "bron": "samenvatting H6",
+     "onzeker": false,
+     "bijOnzeker": "",
+     "teControleren": false,
+     "negatief": false
+    },
+    {
+     "id": "bs-c-ile-et-vilaine-2",
+     "stam": "Wat is de odds ratio voor tabak, gecorrigeerd voor leeftijd?",
+     "opties": [
+      "e^1,6699, ongeveer 5,3",
+      "1,6699 zelf",
+      "1,6699 / 0,1896, ongeveer 8,8",
+      "e^0,1896, ongeveer 1,2"
+     ],
+     "antwoord": 0,
+     "uitleg": "OR = e^β.",
+     "waaromFout": [
+      "",
+      "Dat is de log-odds ratio.",
+      "Dat is de Wald-z-waarde.",
+      "Dat is de exponent van de standaardfout."
+     ],
+     "hoofdstuk": 6,
+     "sectie": "Confounding en correctie",
+     "concept": [
+      "logistisch-or"
+     ],
+     "type": "casus",
+     "deel": "werkzitting",
+     "bron": "samenvatting H6",
+     "onzeker": false,
+     "bijOnzeker": "",
+     "teControleren": false,
+     "negatief": false
+    },
+    {
+     "id": "bs-c-ile-et-vilaine-3",
+     "stam": "Met welke berekening toets je het tabakseffect via een likelihood ratio-toets?",
+     "opties": [
+      "90,56 + 11,04, vergeleken met χ² met 1 df",
+      "11,04 alleen, vergeleken met χ² met 1 df",
+      "90,56 − 11,04, vergeleken met χ² met 5 df",
+      "90,56 − 11,04, vergeleken met χ² met 1 df"
+     ],
+     "antwoord": 3,
+     "uitleg": "Het verschil in deviantie tussen de geneste modellen 2 en 3.",
+     "waaromFout": [
+      "Je neemt het verschil.",
+      "11,04 is de goodness-of-fit van model 3.",
+      "df is het verschil in aantal parameters: 1.",
+      ""
+     ],
+     "hoofdstuk": 6,
+     "sectie": "Confounding en correctie",
+     "concept": [
+      "lr-toets"
+     ],
+     "type": "casus",
+     "deel": "werkzitting",
+     "bron": "samenvatting H6",
+     "onzeker": false,
+     "bijOnzeker": "",
+     "teControleren": false,
+     "negatief": false
+    },
+    {
+     "id": "bs-c-ile-et-vilaine-4",
+     "stam": "Wat betekent p = 0,0506 bij de goodness-of-fit van model 3?",
+     "opties": [
+      "Op 5 % wordt niet verworpen dat het model past, al is het nipt.",
+      "Het tabakseffect is op 5 % net niet significant in dit model.",
+      "Het model past significant slecht, dus moet leeftijd eruit.",
+      "Er is 5,06 % kans dat model 3 het juiste model is."
+     ],
+     "antwoord": 0,
+     "uitleg": "H₀ is dat het model goed past.",
+     "waaromFout": [
+      "",
+      "De p hoort bij de passing, niet bij tabak.",
+      "0,0506 is niet kleiner dan 0,05.",
+      "Een p-waarde is geen kans dat een model juist is."
+     ],
+     "hoofdstuk": 6,
+     "sectie": "Confounding en correctie",
+     "concept": [
+      "lr-toets",
+      "p-interpretatie"
+     ],
+     "type": "casus",
+     "deel": "werkzitting",
+     "bron": "samenvatting H6",
+     "onzeker": false,
+     "bijOnzeker": "",
+     "teControleren": false,
+     "negatief": false
+    },
+    {
+     "id": "bs-c-ile-et-vilaine-5",
+     "stam": "Men kiest zieken en niet-zieken en vraagt daarna naar hun tabaksgebruik. Wat kan je met zo'n case-control ontwerp niet schatten?",
+     "opties": [
+      "Het effect van tabak gecorrigeerd voor de leeftijdsklasse",
+      "De standaardfout van de log-odds ratio voor tabak",
+      "Het absolute risico op slokdarmkanker bij rokers",
+      "De odds ratio voor het verband tussen tabak en kanker"
+     ],
+     "antwoord": 2,
+     "uitleg": "De verhouding zieken/niet-zieken is vooraf gekozen.",
+     "waaromFout": [
+      "Dat kan met logistische regressie.",
+      "Die volgt uit het model.",
+      "",
+      "De OR kan wel."
+     ],
+     "hoofdstuk": 6,
+     "sectie": "Prospectief of retrospectief",
+     "concept": [
+      "prospectief-retrospectief"
+     ],
+     "type": "casus",
+     "deel": "theorie",
+     "bron": "samenvatting H6",
+     "onzeker": false,
+     "bijOnzeker": "",
+     "teControleren": false,
+     "negatief": false
+    }
+   ]
+  },
+  {
+   "id": "bs-c-cast",
+   "titel": "CAST: antiaritmica na een hartinfarct",
+   "tekst": "Na een hartinfarct verhogen aritmieën het risico op overlijden. Encainide en flecainide verminderden die aritmieën en werden door de FDA goedgekeurd. De gerandomiseerde CAST-studie vond daarna een ongeveer drievoudige totale sterfte.",
+   "hoofdstuk": 8,
+   "vragen": [
+    {
+     "id": "bs-c-cast-1",
+     "stam": "Welke rol speelden de aritmieën in de eerdere studies?",
+     "opties": [
+      "Ze waren een confounder die men door loting uitschakelt.",
+      "Ze waren een surrogaateindpunt voor overlijden.",
+      "Ze waren een stratificatiefactor bij de randomisatie.",
+      "Ze waren het ware klinische eindpunt van de behandeling."
+     ],
+     "antwoord": 1,
+     "uitleg": "Een snel meetbare vervanger.",
+     "waaromFout": [
+      "Ze zijn een gevolg van de behandeling.",
+      "",
+      "Het ging om de uitkomst, niet om de indeling.",
+      "Het ware eindpunt is sterfte."
+     ],
+     "hoofdstuk": 8,
+     "sectie": "Surrogaateindpunten",
+     "concept": [
+      "surrogaat"
+     ],
+     "type": "casus",
+     "deel": "theorie",
+     "bron": "samenvatting H8",
+     "onzeker": false,
+     "bijOnzeker": "",
+     "teControleren": false,
+     "negatief": false
+    },
+    {
+     "id": "bs-c-cast-2",
+     "stam": "Wat is de belangrijkste les uit CAST?",
+     "opties": [
+      "Een surrogaat is enkel bruikbaar als het continu gemeten wordt.",
+      "Een surrogaat vraagt altijd meer patiënten dan het ware eindpunt.",
+      "Een surrogaat is betrouwbaar zodra het sterk met sterfte samenhangt.",
+      "Een gunstig effect op een surrogaat garandeert geen klinisch voordeel."
+     ],
+     "antwoord": 3,
+     "uitleg": "Het effect op het ware eindpunt kan omgekeerd zijn.",
+     "waaromFout": [
+      "Het datatype is niet de eis.",
+      "Meestal juist minder.",
+      "Samenhang volstaat niet.",
+      ""
+     ],
+     "hoofdstuk": 8,
+     "sectie": "Surrogaateindpunten",
+     "concept": [
+      "surrogaat"
+     ],
+     "type": "casus",
+     "deel": "theorie",
+     "bron": "samenvatting H8",
+     "onzeker": false,
+     "bijOnzeker": "",
+     "teControleren": false,
+     "negatief": false
+    },
+    {
+     "id": "bs-c-cast-3",
+     "stam": "Wanneer is een biomarker een aanvaardbaar surrogaat?",
+     "opties": [
+      "Als ze het behandelingseffect op het klinische eindpunt voorspelt.",
+      "Als ze bij patiënten sterk gecorreleerd is met het eindpunt.",
+      "Als ze sneller en goedkoper te meten is dan het eindpunt.",
+      "Als de behandeling er een zeer significant effect op heeft."
+     ],
+     "antwoord": 0,
+     "uitleg": "Dat moet aangetoond zijn.",
+     "waaromFout": [
+      "",
+      "Correlatie alleen is niet genoeg.",
+      "Dat is een reden om ze te willen, geen bewijs.",
+      "Dat was bij CAST zo, en toch ging het fout."
+     ],
+     "hoofdstuk": 8,
+     "sectie": "Surrogaateindpunten",
+     "concept": [
+      "surrogaat"
+     ],
+     "type": "casus",
+     "deel": "theorie",
+     "bron": "samenvatting H8",
+     "onzeker": false,
+     "bijOnzeker": "",
+     "teControleren": false,
+     "negatief": false
+    },
+    {
+     "id": "bs-c-cast-4",
+     "stam": "Waarom kon CAST besluiten dat de middelen de hogere sterfte veroorzaakten?",
+     "opties": [
+      "Omdat een surrogaat in de analyse voor confounding corrigeerde.",
+      "Door randomisatie waren de groepen vergelijkbaar, op de behandeling na.",
+      "Omdat de deelnemers een aselecte steekproef van de bevolking waren.",
+      "Omdat de studie de patiënten achteraf selecteerde op hun uitkomst."
+     ],
+     "antwoord": 1,
+     "uitleg": "Ook voor onbekende factoren.",
+     "waaromFout": [
+      "Een surrogaat corrigeert niet.",
+      "",
+      "Randomisatie is niet hetzelfde als representativiteit.",
+      "Dat zou case-control zijn en geen causaal bewijs."
+     ],
+     "hoofdstuk": 8,
+     "sectie": "Randomisatie",
+     "concept": [
+      "randomisatie"
+     ],
+     "type": "casus",
+     "deel": "theorie",
+     "bron": "samenvatting H8",
+     "onzeker": false,
+     "bijOnzeker": "",
+     "teControleren": false,
+     "negatief": false
+    }
+   ]
+  },
+  {
+   "id": "bs-c-pneumonie",
+   "titel": "Longontsteking in het eerste levensjaar",
+   "tekst": "Men volgt 3470 kinderen tot een eerste ziekenhuisopname voor longontsteking, maximaal tot de leeftijd van 1 jaar; 73 kinderen (2,10 %) worden opgenomen. Cox-modellen: roken van de moeder β = 0,7958 (p = 0,0007, enkelvoudig), leeftijd van de moeder β = −0,0985 (p = 0,0275, enkelvoudig). Stedelijke omgeving en armoede zijn in het meervoudige model niet meer significant (p = 0,1616 en 0,2586).",
+   "hoofdstuk": 11,
+   "vragen": [
+    {
+     "id": "bs-c-pneumonie-1",
+     "stam": "Waarom is overlevingsanalyse hier aangewezen?",
+     "opties": [
+      "De groepen met en zonder roken zijn door randomisatie samengesteld.",
+      "De uitkomst is een continue meting die normaal verdeeld is per kind.",
+      "De uitkomst is per kind meerdere keren herhaald gemeten in de tijd.",
+      "De uitkomst is een tijd tot gebeurtenis en veel tijden zijn gecensureerd."
+     ],
+     "antwoord": 3,
+     "uitleg": "De meeste kinderen hebben na 1 jaar geen opname.",
+     "waaromFout": [
+      "Dit is geen gerandomiseerde studie.",
+      "Overlevingstijden zijn scheef en onvolledig.",
+      "Er is één tijd per kind.",
+      ""
+     ],
+     "hoofdstuk": 11,
+     "sectie": "Censurering",
+     "concept": [
+      "censurering"
+     ],
+     "type": "casus",
+     "deel": "theorie",
+     "bron": "samenvatting H11",
+     "onzeker": false,
+     "bijOnzeker": "",
+     "teControleren": false,
+     "negatief": false
+    },
+    {
+     "id": "bs-c-pneumonie-2",
+     "stam": "Wat betekent β = 0,7958 voor roken van de moeder?",
+     "opties": [
+      "Een risico dat 0,80 procentpunt hoger ligt dan bij niet-rokers.",
+      "Een hazard ratio van 0,80, dus een lager risico op opname.",
+      "Een hoger risico op opname, met hazard ratio e^0,7958.",
+      "Een langere opnamevrije periode, met hazard ratio e^0,7958."
+     ],
+     "antwoord": 2,
+     "uitleg": "Positieve β is meer risico.",
+     "waaromFout": [
+      "β is een log-hazard ratio, geen risicoverschil.",
+      "De HR is e^β, groter dan 1.",
+      "",
+      "Positieve β geeft kortere opnamevrije tijd."
+     ],
+     "hoofdstuk": 11,
+     "sectie": "Regressie voor overlevingsdata: het Cox-model",
+     "concept": [
+      "cox"
+     ],
+     "type": "casus",
+     "deel": "werkzitting",
+     "bron": "samenvatting H11",
+     "onzeker": false,
+     "bijOnzeker": "",
+     "teControleren": false,
+     "negatief": false
+    },
+    {
+     "id": "bs-c-pneumonie-3",
+     "stam": "Hoe lees je de negatieve β voor de leeftijd van de moeder?",
+     "opties": [
+      "Een oudere moeder gaat samen met een hoger risico op opname.",
+      "Een oudere moeder gaat samen met een lager risico op opname.",
+      "De hazard ratio is negatief, dus het model is niet bruikbaar.",
+      "Leeftijd heeft geen effect, omdat β dicht bij nul ligt."
+     ],
+     "antwoord": 1,
+     "uitleg": "HR < 1.",
+     "waaromFout": [
+      "Dat hoort bij een positieve β.",
+      "",
+      "e^β is altijd positief.",
+      "β is per levensjaar en p = 0,0275."
+     ],
+     "hoofdstuk": 11,
+     "sectie": "Regressie voor overlevingsdata: het Cox-model",
+     "concept": [
+      "cox"
+     ],
+     "type": "casus",
+     "deel": "werkzitting",
+     "bron": "samenvatting H11",
+     "onzeker": false,
+     "bijOnzeker": "",
+     "teControleren": false,
+     "negatief": false
+    },
+    {
+     "id": "bs-c-pneumonie-4",
+     "stam": "Waarom zijn stedelijke omgeving en armoede in het meervoudige model niet meer significant?",
+     "opties": [
+      "Ze hangen samen met roken en het aantal broers of zussen (confounding).",
+      "Een Cox-model kan hoogstens drie significante covariaten tegelijk bevatten.",
+      "Het is bewezen dat armoede en omgeving niets met longontsteking te maken hebben.",
+      "Door de censurering kunnen ze niet in een meervoudig model geschat worden."
+     ],
+     "antwoord": 0,
+     "uitleg": "Hun effect loopt deels via die factoren.",
+     "waaromFout": [
+      "",
+      "Zo'n grens bestaat niet.",
+      "Niet significant is geen bewijs van geen effect.",
+      "Ze zijn wel geschat."
+     ],
+     "hoofdstuk": 11,
+     "sectie": "Regressie voor overlevingsdata: het Cox-model",
+     "concept": [
+      "confounding",
+      "cox"
+     ],
+     "type": "casus",
+     "deel": "theorie",
+     "bron": "samenvatting H11",
+     "onzeker": false,
+     "bijOnzeker": "",
+     "teControleren": false,
+     "negatief": false
+    },
+    {
+     "id": "bs-c-pneumonie-5",
+     "stam": "De geschatte kans om geen longontsteking te krijgen (97,7 %) ligt iets onder het waargenomen percentage (97,8 %). Waarom?",
+     "opties": [
+      "Kaplan-Meier telt elke gecensureerde waarneming als een ziekenhuisopname.",
+      "Kaplan-Meier laat alle gecensureerde kinderen weg uit de berekening.",
+      "Het ruwe percentage corrigeert voor de leeftijd van de moeder, de curve niet.",
+      "Het ruwe percentage negeert dat sommige kinderen vroeg gecensureerd zijn."
+     ],
+     "antwoord": 3,
+     "uitleg": "Kaplan-Meier houdt rekening met wie nog at risk is.",
+     "waaromFout": [
+      "Dat zou te pessimistisch zijn en doet ze niet.",
+      "Ze tellen mee zolang ze gevolgd worden.",
+      "Het ruwe percentage corrigeert voor niets.",
+      ""
+     ],
+     "hoofdstuk": 11,
+     "sectie": "Kaplan-Meier-schatting",
+     "concept": [
+      "kaplan-meier",
+      "censurering"
+     ],
+     "type": "casus",
+     "deel": "theorie",
+     "bron": "samenvatting H11",
+     "onzeker": false,
+     "bijOnzeker": "",
+     "teControleren": false,
+     "negatief": false
+    }
+   ]
+  }
+ ]
+}

@@ -17,6 +17,9 @@ import { planCel, useCelInstellingen } from "../vakken/celbiologie/opslag";
 import { NEFRO_SPECS } from "../vakken/nefro/kaarten";
 import { binnenSelectie as nefroSelectie, planNefro, useNefroInstellingen } from "../vakken/nefro/opslag";
 import { ADEM_SPECS } from "../vakken/adem/kaarten";
+import { CONCEPT_SPECS as BIOSTAT_CONCEPTEN } from "../vakken/biostatistiek/kaarten";
+import { laadPlan as laadBiostatPlan } from "../vakken/biostatistiek/laad";
+import { useBiostatInstellingen } from "../vakken/biostatistiek/opslag";
 import { binnenSelectie as ademSelectie, planAdem, useAdemInstellingen } from "../vakken/adem/opslag";
 import { HISTO_SPECS } from "../vakken/histologie/kaarten";
 import { planHisto, useHistoInstellingen } from "../vakken/histologie/opslag";
@@ -94,6 +97,22 @@ function useAdem(): Stand {
   }, [klaar, instKlaar, kaarten, inst]);
 }
 
+/** Biostatistiek plant per concept: gestart en totaal tellen concepten. */
+function useBiostat(): Stand {
+  const { kaarten, klaar } = useKaarten(0, "biostatistiek");
+  const [inst, , instKlaar] = useBiostatInstellingen();
+  const [vandaag, setVandaag] = useState<number | null>(null);
+  useEffect(() => {
+    if (instKlaar) void laadBiostatPlan(inst).then((p) => setVandaag(p.volgorde.length));
+  }, [instKlaar, inst]);
+  return useMemo(() => {
+    if (!klaar || !instKlaar || vandaag === null) return null;
+    const ids = BIOSTAT_CONCEPTEN.filter((s) => !inst.hoofdstukken || inst.hoofdstukken.includes(s.hoofdstuk)).map((s) => s.id);
+    const uit = stand(vandaag, ids, kaarten.map((k) => k.id), inst.examendatum, inst.startdatum)!;
+    return inst.examendatum ? uit : { ...uit, dagen: null };
+  }, [klaar, instKlaar, kaarten, inst, vandaag]);
+}
+
 function useNefro(): Stand {
   const { kaarten, map, klaar } = useKaarten(0, "nefro");
   const [inst, , instKlaar] = useNefroInstellingen();
@@ -113,7 +132,7 @@ function useAnatomie2(): Stand {
 }
 
 /** Een nieuw vak moet hier zijn stand aanleveren; TypeScript dwingt dat af. */
-const STAND: Record<Vak, () => Stand> = { anatomie: useAnatomie, anatomie2: useAnatomie2, biochemie: useBio, celbiologie: useCel, histologie: useHisto, psychologie: usePsy, nefro: useNefro, adem: useAdem };
+const STAND: Record<Vak, () => Stand> = { anatomie: useAnatomie, anatomie2: useAnatomie2, biochemie: useBio, celbiologie: useCel, histologie: useHisto, psychologie: usePsy, nefro: useNefro, adem: useAdem, biostatistiek: useBiostat };
 
 function VakKaart({ vak }: { vak: VakInfo }) {
   const useStand = STAND[vak.id];
