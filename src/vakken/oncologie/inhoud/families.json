@@ -3232,6 +3232,285 @@
   "sectie": "on8-interacties"
  },
  {
+  "id": "fasen-traject-les",
+  "hoofdstuk": 8,
+  "titel": "Welke fase in het traject?",
+  "dimensies": [
+   "doel",
+   "bestrijdt de ziekte zelf?",
+   "voorbeeld"
+  ],
+  "leden": [
+   {
+    "naam": "Curatieve therapie",
+    "waarden": [
+     "genezing",
+     "ja",
+     "chirurgie, radiotherapie, soms chemo"
+    ],
+    "kenmerk": "genezing is het doel"
+   },
+   {
+    "naam": "Supportieve therapie",
+    "waarden": [
+     "behandeling draaglijker maken",
+     "nee",
+     "anti-emetica, transfusie, kunstvoeding"
+    ],
+    "kenmerk": "ondersteunt andere behandelingen"
+   },
+   {
+    "naam": "Palliatieve therapie",
+    "waarden": [
+     "leven verlengen zonder genezing",
+     "ja",
+     "palliatieve chemo"
+    ],
+    "kenmerk": "nog gericht op de ziekte"
+   },
+   {
+    "naam": "Palliatieve zorg",
+    "waarden": [
+     "symptoomcontrole en comfort",
+     "nee",
+     "pijn- en symptoombestrijding"
+    ],
+    "kenmerk": "niet meer op het mechanisme gericht"
+   },
+   {
+    "naam": "Terminale zorg",
+    "waarden": [
+     "zorg in de laatste dagen",
+     "nee",
+     "comfortzorg bij het levenseinde"
+    ],
+    "kenmerk": "laatste dagen"
+   }
+  ],
+  "bron": "H8 › Principes van geneesmiddelen in de oncologie",
+  "sectie": "on8-principes-geneesmiddelen-oncologie"
+ },
+ {
+  "id": "chemo-doel-les",
+  "hoofdstuk": 8,
+  "titel": "Welke vorm van chemotherapie?",
+  "dimensies": [
+   "moment",
+   "kenmerk"
+  ],
+  "leden": [
+   {
+    "naam": "Inductie",
+    "waarden": [
+     "vóór een andere therapie",
+     "kleinere tumor, efficiënter bestraald"
+    ],
+    "kenmerk": "vóór bestraling of andere therapie"
+   },
+   {
+    "naam": "Neoadjuvant",
+    "waarden": [
+     "vóór de operatie",
+     "bewezen adjuvant effect; respons zichtbaar, viabel tumorweefsel"
+    ],
+    "kenmerk": "vóór heelkunde"
+   },
+   {
+    "naam": "Concomitant",
+    "waarden": [
+     "tegelijk met radiotherapie",
+     "synergistisch, meer toxiciteit"
+    ],
+    "kenmerk": "samen met RT"
+   },
+   {
+    "naam": "Onderhoud",
+    "waarden": [
+     "na een respons",
+     "zelfde chemo verderzetten"
+    ],
+    "kenmerk": "verderzetten"
+   },
+   {
+    "naam": "Consolidatie",
+    "waarden": [
+     "na de eerste fase",
+     "lager gedoseerd ander type (hersenlymfoom)"
+    ],
+    "kenmerk": "ander type"
+   },
+   {
+    "naam": "Palliatief",
+    "waarden": [
+     "ongeneeslijke ziekte",
+     "prognose en klachten verbeteren"
+    ],
+    "kenmerk": "zonder genezing"
+   }
+  ],
+  "bron": "H8 › Principes van geneesmiddelen in de oncologie",
+  "sectie": "on8-principes-geneesmiddelen-oncologie"
+ },
+ {
+  "id": "toediening-les",
+  "hoofdstuk": 8,
+  "titel": "Welke toedieningsweg?",
+  "dimensies": [
+   "hoe",
+   "waarom of wanneer"
+  ],
+  "leden": [
+   {
+    "naam": "Intraveneus",
+    "waarden": [
+     "via perifere ader of verblijfskatheter",
+     "de meeste chemo; katheter wegens extravasatie"
+    ],
+    "kenmerk": "standaard"
+   },
+   {
+    "naam": "Per os",
+    "waarden": [
+     "pil",
+     "minderheid van de chemo"
+    ],
+    "kenmerk": "minderheid"
+   },
+   {
+    "naam": "Intra-arterieel",
+    "waarden": [
+     "in de slagader van het doelorgaan",
+     "hogere concentratie in het doelorgaan (uitzonderlijk)"
+    ],
+    "kenmerk": "lokaal hoge concentratie"
+   },
+   {
+    "naam": "Intracavitair",
+    "waarden": [
+     "in een lichaamsholte",
+     "intraperitoneaal bij ovariumcarcinoom"
+    ],
+    "kenmerk": "holte"
+   },
+   {
+    "naam": "Topisch",
+    "waarden": [
+     "crème of zalf",
+     "huidkanker"
+    ],
+    "kenmerk": "huid"
+   },
+   {
+    "naam": "Geïsoleerde perfusie",
+    "waarden": [
+     "hoge dosis in lidmaat of lever (a. hepatica, ballon v. cava, filter)",
+     "rest van het lichaam krijgt het product niet"
+    ],
+    "kenmerk": "geïsoleerd circuit"
+   }
+  ],
+  "bron": "H8 › Principes van geneesmiddelen in de oncologie",
+  "sectie": "on8-principes-geneesmiddelen-oncologie"
+ },
+ {
+  "id": "tamoxifen-ai-les",
+  "hoofdstuk": 8,
+  "titel": "Tamoxifen of aromataseremmer?",
+  "dimensies": [
+   "werking",
+   "effect op bot",
+   "andere nevenwerking"
+  ],
+  "leden": [
+   {
+    "naam": "Tamoxifen",
+    "waarden": [
+     "competitieve, partiële anti-oestrogeen",
+     "beschermt het bot",
+     "endometriumcarcinoom, trombo-embolie"
+    ],
+    "kenmerk": "pro-oestrogeen op bot en baarmoeder"
+   },
+   {
+    "naam": "Aromataseremmer",
+    "waarden": [
+     "blokkeert omzetting androgenen naar oestrogenen",
+     "osteoporose",
+     "artralgie en myalgie"
+    ],
+    "kenmerk": "alle oestrogeen weg"
+   }
+  ],
+  "bron": "H8 › Hormonale therapie",
+  "sectie": "on8-hormonale-therapie"
+ },
+ {
+  "id": "immuun-indeling-les",
+  "hoofdstuk": 8,
+  "titel": "Passieve of actieve immuuntherapie?",
+  "dimensies": [
+   "gericht tegen",
+   "voorbeeld"
+  ],
+  "leden": [
+   {
+    "naam": "Passieve immuuntherapie",
+    "waarden": [
+     "de tumor",
+     "monoclonale antistoffen (trastuzumab, rituximab)"
+    ],
+    "kenmerk": "richt zich rechtstreeks op de tumor"
+   },
+   {
+    "naam": "Actieve immuuntherapie",
+    "waarden": [
+     "het immuunsysteem stimuleren of de rem opheffen",
+     "cytokines, immuuncheckpointremmers"
+    ],
+    "kenmerk": "stimuleert de afweer"
+   }
+  ],
+  "bron": "H8 › Immuuntherapie",
+  "sectie": "on8-immuuntherapie"
+ },
+ {
+  "id": "respons-chemo-les",
+  "hoofdstuk": 8,
+  "titel": "Welk responspatroon?",
+  "dimensies": [
+   "beeld",
+   "betekenis"
+  ],
+  "leden": [
+   {
+    "naam": "Gemengde respons",
+    "waarden": [
+     "sommige letsels kleiner, andere groter of nieuw",
+     "bij chemo: ziekteprogressie"
+    ],
+    "kenmerk": "mengeling, telt als PD"
+   },
+   {
+    "naam": "Responding resistance",
+    "waarden": [
+     "letsels kleiner, maar hergroei tegen de volgende cyclus",
+     "tumor herstelt even snel als normale cellen"
+    ],
+    "kenmerk": "krimp maar snelle hergroei"
+   },
+   {
+    "naam": "Pseudoprogressie",
+    "waarden": [
+     "beelden slechter, patiënt goed, spontaan herstel",
+     "therapiegebonden (radionecrose, inflammatie bij immuuntherapie)"
+    ],
+    "kenmerk": "schijnbare groei"
+   }
+  ],
+  "bron": "H8 › Cytotoxische chemotherapie",
+  "sectie": "on8-cytotoxische-chemotherapie"
+ },
+ {
   "id": "alt-comp-integr",
   "hoofdstuk": 9,
   "titel": "Alternatief, complementair of integratief?",
@@ -3529,5 +3808,360 @@
   ],
   "bron": "H9 › Oudere patiënten (geriatrische oncologie)",
   "sectie": "on9-oudere-patienten"
+ },
+ {
+  "id": "modaliteiten-bv",
+  "hoofdstuk": 10,
+  "titel": "Welke modaliteit?",
+  "dimensies": [
+   "principe",
+   "sterkte",
+   "beperking"
+  ],
+  "leden": [
+   {
+    "naam": "Endoscopie",
+    "waarden": [
+     "buis met camera en lichtbron, rechtstreeks kijken",
+     "directe visualisatie, biopsie of behandeling in dezelfde procedure",
+     "invasief: perforatie en bloeding; bereik van de scoop"
+    ],
+    "kenmerk": "enige die rechtstreeks kijkt en meteen kan behandelen"
+   },
+   {
+    "naam": "Echografie",
+    "waarden": [
+     "hoogfrequente geluidsgolven weerkaatst op dichtheidsovergangen",
+     "veilig, goedkoop, bedside, real time punctiegeleiding",
+     "operatorafhankelijk; geen beeld door bot of lucht"
+    ],
+    "kenmerk": "real time en bedside"
+   },
+   {
+    "naam": "Rx",
+    "waarden": [
+     "röntgenstralen verschillend geabsorbeerd: 2D-projectie",
+     "snel, goedkoop, lage dosis (0,1 mSv)",
+     "2D van 3D, slecht wekedelencontrast"
+    ],
+    "kenmerk": "2D-projectie"
+   },
+   {
+    "naam": "CT",
+    "waarden": [
+     "roterende röntgenbuis, 3D-reconstructie",
+     "3D-anatomie, snel, hoog detail; elektronendichtheid voor RT-planning",
+     "straling (5–7 mSv), jodiumcontrast"
+    ],
+    "kenmerk": "3D met röntgen"
+   },
+   {
+    "naam": "MRI",
+    "waarden": [
+     "magneetveld 1,5–3 T en radiogolven; waterstofprotonen",
+     "geen straling, uitstekend wekedelencontrast, ook functioneel",
+     "duur, lang, claustrofobie; pacemaker"
+    ],
+    "kenmerk": "beste wekedelencontrast zonder straling"
+   },
+   {
+    "naam": "Scintigrafie/SPECT",
+    "waarden": [
+     "gammastraler (Tc-99m) en gammacamera",
+     "hele lichaam, toont functie",
+     "lage resolutie, weinig anatomie"
+    ],
+    "kenmerk": "gammacamera"
+   },
+   {
+    "naam": "PET/CT",
+    "waarden": [
+     "positronstraler, annihilatie tot 2 × 511 keV",
+     "zeer gevoelig, tracer naar keuze",
+     "vals-positief bij ontsteking, duur, 20–25 mSv"
+    ],
+    "kenmerk": "positronen + CT"
+   }
+  ],
+  "bron": "H10 › De modaliteiten één voor één",
+  "sectie": "on10-modaliteiten-voor"
+ },
+ {
+  "id": "anatomisch-functioneel",
+  "hoofdstuk": 10,
+  "titel": "Anatomisch of functioneel?",
+  "dimensies": [
+   "wat toont het",
+   "voorbeelden",
+   "toepassing"
+  ],
+  "leden": [
+   {
+    "naam": "Anatomisch",
+    "waarden": [
+     "structuur: waar, hoe groot, vorm, doorgroei",
+     "CT, MRI",
+     "diagnose, planning"
+    ],
+    "kenmerk": "vorm"
+   },
+   {
+    "naam": "Functioneel / moleculair",
+    "waarden": [
+     "werking: metabole, cellulaire, fysiologische processen",
+     "PET, fMRI, spectroscopie",
+     "karakterisatie, therapie-evaluatie"
+    ],
+    "kenmerk": "werking"
+   }
+  ],
+  "bron": "H10 › Anatomisch versus functioneel",
+  "sectie": "on10-anatomisch-versus-functioneel"
+ },
+ {
+  "id": "ioniserend-bv",
+  "hoofdstuk": 10,
+  "titel": "Ioniserend of niet?",
+  "dimensies": [
+   "energie",
+   "voorbeelden",
+   "gevolg"
+  ],
+  "leden": [
+   {
+    "naam": "Ioniserend",
+    "waarden": [
+     "genoeg om elektronen los te maken",
+     "Rx, CT, scintigrafie, SPECT, PET",
+     "schade aan cel en DNA: ALARA"
+    ],
+    "kenmerk": "maakt elektronen los"
+   },
+   {
+    "naam": "Niet-ioniserend",
+    "waarden": [
+     "laag, verandert geen atomen",
+     "MRI, echografie, endoscopie",
+     "geen DNA-schade door straling"
+    ],
+    "kenmerk": "geluid, magneet, licht"
+   }
+  ],
+  "bron": "H10 › Ioniserend versus niet-ioniserend",
+  "sectie": "on10-ioniserend-versus-niet-ioniserend"
+ },
+ {
+  "id": "spect-pet",
+  "hoofdstuk": 10,
+  "titel": "SPECT of PET?",
+  "dimensies": [
+   "straling",
+   "resolutie",
+   "kost"
+  ],
+  "leden": [
+   {
+    "naam": "SPECT",
+    "waarden": [
+     "gammastralers (Tc-99m, I-123)",
+     "7–12 mm",
+     "lage kost, wijdverspreid"
+    ],
+    "kenmerk": "gammacamera, goedkoop"
+   },
+   {
+    "naam": "PET",
+    "waarden": [
+     "β⁺-stralers (F-18, Ga-68)",
+     "3–5 mm",
+     "duurder, korte halfwaardetijd"
+    ],
+    "kenmerk": "annihilatie, gevoeliger"
+   }
+  ],
+  "bron": "H10 › SPECT versus PET",
+  "sectie": "on10-spect-versus-pet"
+ },
+ {
+  "id": "radionucliden",
+  "hoofdstuk": 10,
+  "titel": "Welke radionuclide?",
+  "dimensies": [
+   "halfwaardetijd",
+   "straling",
+   "toepassing"
+  ],
+  "leden": [
+   {
+    "naam": "F-18",
+    "waarden": [
+     "110 minuten",
+     "positronen (β⁺)",
+     "PET"
+    ],
+    "kenmerk": "cyclotron, PET-standaard"
+   },
+   {
+    "naam": "Tc-99m",
+    "waarden": [
+     "6 uur",
+     "gammastraling",
+     "SPECT en scintigrafie"
+    ],
+    "kenmerk": "nucleaire reactor"
+   },
+   {
+    "naam": "I-123",
+    "waarden": [
+     "13 uur",
+     "gammastraling",
+     "schildklierpathologie"
+    ],
+    "kenmerk": "schildklier"
+   },
+   {
+    "naam": "Ga-68",
+    "waarden": [
+     "1 uur",
+     "positronen (β⁺)",
+     "PET"
+    ],
+    "kenmerk": "chemisch geproduceerd"
+   }
+  ],
+  "bron": "H10 › Nucleaire beeldvorming: het principe",
+  "sectie": "on10-nucleaire-beeldvorming-principe"
+ },
+ {
+  "id": "pet-tracers",
+  "hoofdstuk": 10,
+  "titel": "Welke PET-tracer?",
+  "dimensies": [
+   "wat meet je",
+   "tumor",
+   "tracer"
+  ],
+  "leden": [
+   {
+    "naam": "FDG",
+    "waarden": [
+     "metabole activiteit (glucose)",
+     "lymfoom",
+     "F-18-FDG"
+    ],
+    "kenmerk": "glucosemetabolisme"
+   },
+   {
+    "naam": "PSMA",
+    "waarden": [
+     "PSMA-expressie",
+     "prostaatkanker",
+     "F-18-PSMA-1007"
+    ],
+    "kenmerk": "prostaat"
+   },
+   {
+    "naam": "DOTATATE/octreotide",
+    "waarden": [
+     "SSTR-expressie",
+     "neuro-endocriene tumor",
+     "Al-F-18-NOTA-octreotide of Ga-68-DOTATATE"
+    ],
+    "kenmerk": "somatostatinereceptor"
+   }
+  ],
+  "bron": "H10 › PET/CT",
+  "sectie": "on10-pet-ct"
+ },
+ {
+  "id": "biopsie",
+  "hoofdstuk": 10,
+  "titel": "Welke biopsietechniek?",
+  "dimensies": [
+   "wat krijg je",
+   "voorbeeld",
+   "letsel uit de koppeloefening"
+  ],
+  "leden": [
+   {
+    "naam": "Fijne-naaldaspiratie",
+    "waarden": [
+     "cellen → cytologie",
+     "schildkliernodule, lymfeklier",
+     "mediastinale klier via EBUS-TBNA"
+    ],
+    "kenmerk": "enkel cellen"
+   },
+   {
+    "naam": "Naaldbiopsie (core needle)",
+    "waarden": [
+     "weefselcilinder → histologie + moleculair",
+     "borst, prostaat, lever, long",
+     "knobbel in de borst (echogeleid), perifere longnodule (CT-geleid)"
+    ],
+    "kenmerk": "weefselcilinder"
+   },
+   {
+    "naam": "Incisiebiopsie",
+    "waarden": [
+     "een deel van het letsel",
+     "grote wekedelentumor",
+     "sarcoom in een expertisecentrum"
+    ],
+    "kenmerk": "deel van het letsel"
+   },
+   {
+    "naam": "Excisiebiopsie",
+    "waarden": [
+     "het volledige letsel",
+     "verdacht pigmentletsel",
+     "mogelijk melanoom op de rug"
+    ],
+    "kenmerk": "hele letsel"
+   },
+   {
+    "naam": "Chirurgische stadiëring",
+    "waarden": [
+     "klieren, peritoneum",
+     "sentinelklier, mediastinoscopie, laparoscopie",
+     "borstkanker met klinisch negatieve oksel"
+    ],
+    "kenmerk": "stadiëring, geen diagnose van de tumor zelf"
+   }
+  ],
+  "bron": "H10 › Tissue is the issue: interventionele diagnostiek",
+  "sectie": "on10-tissue-is-the-issue"
+ },
+ {
+  "id": "screening",
+  "hoofdstuk": 10,
+  "titel": "PLCO of NELSON?",
+  "dimensies": [
+   "populatie",
+   "techniek",
+   "resultaat"
+  ],
+  "leden": [
+   {
+    "naam": "PLCO",
+    "waarden": [
+     "hoogrisico, 154 901",
+     "Rx thorax",
+     "geen overlevingswinst"
+    ],
+    "kenmerk": "Rx: geen winst"
+   },
+   {
+    "naam": "NELSON",
+    "waarden": [
+     "hoogrisico (30 pakjaren), 15 789",
+     "CT met volumetrie",
+     "wel overlevingswinst"
+    ],
+    "kenmerk": "CT: wel winst"
+   }
+  ],
+  "bron": "H10 › Screening: kanker of niet, screenen of niet?",
+  "sectie": "on10-screening-kanker-of-niet"
  }
 ]

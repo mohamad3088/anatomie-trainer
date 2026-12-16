@@ -76,7 +76,7 @@ describe('kaarten', () => {
     }
   })
   it('200 trekkingen per hoofdstuk geven minstens 90 % verschillende stammen', () => {
-    for (let h = 1; h <= 9; h++) {
+    for (let h = 1; h <= 10; h++) {
       const pool = ONCO_SPECS.filter((s) => s.nummer === h && !s.oudVak)
       if (pool.length < 10) continue
       const rng = mulberry32(h)

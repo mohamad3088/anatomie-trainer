@@ -1925,7 +1925,7 @@
   "misvatting": "Voor het examen moet ik alle chemotherapieproducten per klasse van buiten kennen.",
   "juist": "Per klasse volstaan één mechanisme en één typevoorbeeld (bv. cisplatine, 5-FU, doxorubicine, paclitaxel, vincristine).",
   "waarom": "De docent zegt dat niemand lijsten van buiten kent; de indeling is een geheugensteun voor het mechanisme.",
-  "letop": "ON8-LO1",
+  "letop": "ON8-LO2",
   "familie": "klassen-chemo",
   "sectie": "on8-klassen"
  },
@@ -1936,7 +1936,7 @@
   "misvatting": "Als een tumor een gen amplificeert waarvoor een goede remmer bestaat, werkt die remmer zeker.",
   "juist": "Je moet nagaan of het doelwit een echte driver is; amplificatie en het bestaan van een remmer volstaan niet.",
   "waarom": "Passenger-alteraties sturen de tumor niet; daarom gebruikt men genexpressieprofielen (NGS, RNA-sequencing).",
-  "letop": "ON8-LO2",
+  "letop": "ON8-LO4",
   "familie": "rtk-doelwitten",
   "sectie": "on8-receptortyrosinekinasen-hun-remmers"
  },
@@ -2034,7 +2034,7 @@
   "misvatting": "Vincristine en paclitaxel werken op dezelfde manier op de microtubuli.",
   "juist": "Vincristine destabiliseert microtubuli, paclitaxel stabiliseert ze.",
   "waarom": "Beide blokkeren de mitose, maar via tegengestelde mechanismen.",
-  "letop": "ON8-LO1",
+  "letop": "ON8-LO2",
   "familie": "klassen-chemo",
   "sectie": "on8-klassen"
  },
@@ -2233,7 +2233,7 @@
   "misvatting": "Een fase II-studie met een historische controle bewijst dat het nieuwe middel beter is, dus een fase III is overbodig.",
   "juist": "Fase II heeft een klein aantal patiënten, selectiebias en vaak geen ITT of onafhankelijke review; een fase III blijft vereist.",
   "waarom": "Je selecteert in fase II betere patiënten (meetbare letsels), dus een historische controle kan misleiden.",
-  "letop": "ON8-LO3",
+  "letop": "ON8-LO5",
   "familie": "fase-studies",
   "sectie": "on8-beoordeling-hoofddoelstellingen-overleving-levenskwaliteit"
  },
@@ -2244,7 +2244,7 @@
   "misvatting": "Een gerandomiseerde fase II is formeel vergelijkend en vervangt de fase III.",
   "juist": "Een gerandomiseerde fase II vermindert enkel de selectiebias; ze is niet formeel vergelijkend en de random error blijft even groot.",
   "waarom": "Randomisatie met kleine aantallen lost het random effect niet op; bevestiging in fase III blijft nodig.",
-  "letop": "ON8-LO3",
+  "letop": "ON8-LO5",
   "familie": "fase-studies",
   "sectie": "on8-beoordeling-hoofddoelstellingen-overleving-levenskwaliteit"
  },
@@ -2284,7 +2284,7 @@
   "misvatting": "Bij RECIST meet je lymfeklieren op de langste diameter, zoals alle andere letsels.",
   "juist": "Lymfeklieren meet je op de kortste as (langste loodrechte diameter).",
   "waarom": "De dia zegt 'langste perpendiculaire as'; de transcriptie 'overlangste' is misleidend.",
-  "letop": "ON8-LO4",
+  "letop": "ON8-LO6",
   "familie": "recist",
   "sectie": "on8-beoordeling-respons-recist-1"
  },
@@ -2295,7 +2295,7 @@
   "misvatting": "De RECIST-grenzen van 30 % en 20 % zijn biologisch exacte drempels.",
   "juist": "De grenzen zijn arbitrair, een conventie.",
   "waarom": "Daarom interpreteer je beeldvorming altijd samen met het klinisch beeld.",
-  "letop": "ON8-LO4",
+  "letop": "ON8-LO6",
   "familie": "recist",
   "sectie": "on8-beoordeling-respons-recist-1"
  },
@@ -2517,6 +2517,242 @@
   "waarom": "Substraten zoals TKI's en mTOR-remmers worden dan sneller of trager afgebroken.",
   "familie": "cyp3a4",
   "sectie": "on8-interacties"
+ },
+ {
+  "id": "on-mis-h8-81",
+  "hoofdstuk": 8,
+  "kop": "Modellen van tumorgroei en chemosensitiviteit",
+  "misvatting": "De 'theorie van Ringuk' is een apart groeimodel.",
+  "juist": "Het gaat om Hryniuk (dosisintensiteit), zoals op de dia; 'Ringuk' is een transcriptiefout.",
+  "waarom": "Hryniuk: dosis per tijd, basis van dose-dense en hoge-dosisschema's.",
+  "letop": "ON8-LO1",
+  "familie": "groeimodellen",
+  "sectie": "on8-modellen-tumorgroei-chemosensitiviteit"
+ },
+ {
+  "id": "on-mis-h8-82",
+  "hoofdstuk": 8,
+  "kop": "Doelgerichte therapie",
+  "misvatting": "Osimertinib is een monoclonale antistof en cetuximab een TKI.",
+  "juist": "Osimertinib is een TKI (-tinib), cetuximab een (chimere) monoclonale antistof (-ximab).",
+  "waarom": "De uitgang van de naam verraadt de klasse.",
+  "letop": "ON8-LO3",
+  "familie": "naamgeving",
+  "sectie": "on8-doelgerichte-therapie"
+ },
+ {
+  "id": "on-mis-h8-83",
+  "hoofdstuk": 8,
+  "kop": "De klassen",
+  "misvatting": "Je moet alle chemoproducten per klasse van buiten kennen.",
+  "juist": "Per klasse één mechanisme en één typevoorbeeld volstaat.",
+  "waarom": "De indeling is een geheugensteun voor het mechanisme.",
+  "letop": "ON8-LO2",
+  "familie": "klassen-chemo",
+  "sectie": "on8-klassen"
+ },
+ {
+  "id": "on-mis-h8-84",
+  "hoofdstuk": 8,
+  "kop": "Receptortyrosinekinasen (RTK) en hun remmers",
+  "misvatting": "Een geamplificeerd doelwit met een goede remmer is altijd een goede indicatie.",
+  "juist": "Je moet nagaan of het doelwit een echte driver is.",
+  "waarom": "Genexpressieprofielen, NGS en RNA-sequencing.",
+  "letop": "ON8-LO4",
+  "familie": "testen-les",
+  "sectie": "on8-receptortyrosinekinasen-hun-remmers"
+ },
+ {
+  "id": "on-mis-h8-85",
+  "hoofdstuk": 8,
+  "kop": "Beoordeling van de hoofddoelstellingen: overleving en levenskwaliteit",
+  "misvatting": "Een positieve fase II-studie maakt een fase III overbodig.",
+  "juist": "Fase II heeft weinig patiënten en selectiebias; een fase III blijft vereist.",
+  "waarom": "Een historische controle kan misleiden.",
+  "letop": "ON8-LO5",
+  "familie": "fase-studies",
+  "sectie": "on8-beoordeling-hoofddoelstellingen-overleving-levenskwaliteit"
+ },
+ {
+  "id": "on-mis-h8-86",
+  "hoofdstuk": 8,
+  "kop": "Beoordeling van de respons: RECIST 1.1",
+  "misvatting": "Lymfeklieren meet je in RECIST op de langste as.",
+  "juist": "Lymfeklieren meet je op de kortste as (langste loodrechte diameter).",
+  "waarom": "De transcriptie is misleidend; de dia is leidend.",
+  "letop": "ON8-LO6",
+  "familie": "respons-recist",
+  "sectie": "on8-beoordeling-respons-recist-1"
+ },
+ {
+  "id": "on-mis-h8-87",
+  "hoofdstuk": 8,
+  "kop": "Principes van geneesmiddelen in de oncologie",
+  "misvatting": "Chemotherapie is de belangrijkste genezende behandeling van kanker.",
+  "juist": "Genezing gebeurt grotendeels door chirurgie en radiotherapie; chemo is maar in een kleiner aantal gevallen curatief.",
+  "waarom": "Elk middel wordt met een specifiek doel gegeven.",
+  "familie": "fasen-traject-les",
+  "sectie": "on8-principes-geneesmiddelen-oncologie"
+ },
+ {
+  "id": "on-mis-h8-88",
+  "hoofdstuk": 8,
+  "kop": "Principes van geneesmiddelen in de oncologie",
+  "misvatting": "Palliatieve therapie en palliatieve zorg zijn hetzelfde.",
+  "juist": "Palliatieve therapie bestrijdt nog de ziekte zelf; palliatieve zorg richt zich op symptoomcontrole en comfort.",
+  "waarom": "Terminale zorg is nog iets anders: de laatste dagen.",
+  "familie": "fasen-traject-les",
+  "sectie": "on8-principes-geneesmiddelen-oncologie"
+ },
+ {
+  "id": "on-mis-h8-89",
+  "hoofdstuk": 8,
+  "kop": "Principes van geneesmiddelen in de oncologie",
+  "misvatting": "Onderhoud en consolidatie zijn synoniemen.",
+  "juist": "Onderhoud = chemo verderzetten bij een respons; consolidatie = daarna een ander, lager gedoseerd type (bv. hersenlymfoom).",
+  "waarom": "Verschil: zelfde behandeling verderzetten versus wisselen.",
+  "familie": "chemo-doel-les",
+  "sectie": "on8-principes-geneesmiddelen-oncologie"
+ },
+ {
+  "id": "on-mis-h8-90",
+  "hoofdstuk": 8,
+  "kop": "Principes van geneesmiddelen in de oncologie",
+  "misvatting": "Neoadjuvant mag je elke nieuwe experimentele therapie geven.",
+  "juist": "Neoadjuvant geef je enkel een zeer efficiënte, veilige therapie met een bewezen effect in de adjuvante setting.",
+  "waarom": "Anders riskeer je dat de operatie uitgesteld wordt zonder winst.",
+  "familie": "chemo-doel-les",
+  "sectie": "on8-principes-geneesmiddelen-oncologie"
+ },
+ {
+  "id": "on-mis-h8-91",
+  "hoofdstuk": 8,
+  "kop": "Principes van geneesmiddelen in de oncologie",
+  "misvatting": "De meeste chemotherapie wordt per os gegeven.",
+  "juist": "Per os is de minderheid; de meeste chemo gaat intraveneus.",
+  "waarom": "Vaak via een verblijfskatheter wegens het risico op extravasatie.",
+  "familie": "toediening-les",
+  "sectie": "on8-principes-geneesmiddelen-oncologie"
+ },
+ {
+  "id": "on-mis-h8-92",
+  "hoofdstuk": 8,
+  "kop": "Cytotoxische chemotherapie",
+  "misvatting": "Een gemengde respons onder chemotherapie is stabiele ziekte.",
+  "juist": "Bij chemotherapie beschouw je een gemengde respons als ziekteprogressie.",
+  "waarom": "Nieuwe of groeiende letsels wegen door.",
+  "familie": "respons-recist",
+  "sectie": "on8-cytotoxische-chemotherapie"
+ },
+ {
+  "id": "on-mis-h8-93",
+  "hoofdstuk": 8,
+  "kop": "De klassen",
+  "misvatting": "Folinezuur verzwakt de werking van 5-FU, net zoals het methotrexaat neutraliseert.",
+  "juist": "Folinezuur is het antidotum van methotrexaat, maar versterkt de werking (en toxiciteit) van 5-FU.",
+  "waarom": "Folinezuur omzeilt DHFR, maar stabiliseert de remming van thymidylaatsynthase.",
+  "familie": "klassen-chemo",
+  "sectie": "on8-klassen"
+ },
+ {
+  "id": "on-mis-h8-94",
+  "hoofdstuk": 8,
+  "kop": "De klassen",
+  "misvatting": "Een gemethyleerde MGMT-promotor maakt de tumor resistenter voor temozolomide.",
+  "juist": "Een gemethyleerde MGMT-promotor maakt de tumor gevoeliger: er wordt geen nieuw herstelenzym gemaakt.",
+  "waarom": "MGMT is een suicide enzyme dat opgebruikt wordt.",
+  "familie": "klassen-chemo",
+  "sectie": "on8-klassen"
+ },
+ {
+  "id": "on-mis-h8-95",
+  "hoofdstuk": 8,
+  "kop": "Receptortyrosinekinasen (RTK) en hun remmers",
+  "misvatting": "FGFR-afwijkingen in 7 % van de solide tumoren betekenen dat 7 % met een FGFR-remmer geneest.",
+  "juist": "De tumor moet ook afhankelijk zijn van FGFR; aanwezigheid alleen volstaat niet.",
+  "waarom": "Afhankelijkheid (oncogene addiction) is de voorwaarde.",
+  "familie": "rtk-doelwitten",
+  "sectie": "on8-receptortyrosinekinasen-hun-remmers"
+ },
+ {
+  "id": "on-mis-h8-96",
+  "hoofdstuk": 8,
+  "kop": "Receptortyrosinekinasen (RTK) en hun remmers",
+  "misvatting": "Doelgerichte therapie geeft geen nevenwerkingen.",
+  "juist": "Het is niet omdat een therapie doelgericht is, dat ze geen nevenwerkingen heeft (bv. FGFR: hyperfosfatemie, retinopathie).",
+  "waarom": "Ook normale cellen kunnen het doelwit gebruiken.",
+  "familie": "rtk-doelwitten",
+  "sectie": "on8-receptortyrosinekinasen-hun-remmers"
+ },
+ {
+  "id": "on-mis-h8-97",
+  "hoofdstuk": 8,
+  "kop": "Receptortyrosinekinasen (RTK) en hun remmers",
+  "misvatting": "De nagelbedproblemen onder EGFR-remmers zijn een primaire infectie.",
+  "juist": "Ze lijken op paronychia en kunnen surinfecteren, maar zijn niet primair een infectie.",
+  "waarom": "Het is een deel van de huidtoxiciteit van EGFR-remming.",
+  "familie": "rtk-doelwitten",
+  "sectie": "on8-receptortyrosinekinasen-hun-remmers"
+ },
+ {
+  "id": "on-mis-h8-98",
+  "hoofdstuk": 8,
+  "kop": "Receptortyrosinekinasen (RTK) en hun remmers",
+  "misvatting": "Vismodegib is een tyrosinekinaseremmer.",
+  "juist": "Vismodegib verandert de vorm van de smoothened-receptor zodat die geen cholesterol kan binden: geen TKI.",
+  "waarom": "Wel een middel op een membraanreceptor.",
+  "familie": "rtk-doelwitten",
+  "sectie": "on8-receptortyrosinekinasen-hun-remmers"
+ },
+ {
+  "id": "on-mis-h8-99",
+  "hoofdstuk": 8,
+  "kop": "Receptortyrosinekinasen (RTK) en hun remmers",
+  "misvatting": "Je kan MEK of mTOR met een monoclonale antistof remmen.",
+  "juist": "Intracellulaire doelwitten bereik je enkel met small molecules.",
+  "waarom": "Een antistof moet zijn doelwit kunnen bereiken (buitenkant van de cel of ligand).",
+  "familie": "doelgericht-concepten",
+  "sectie": "on8-receptortyrosinekinasen-hun-remmers"
+ },
+ {
+  "id": "on-mis-h8-100",
+  "hoofdstuk": 8,
+  "kop": "Hormonale therapie",
+  "misvatting": "Tamoxifen geeft, net als aromataseremmers, osteoporose.",
+  "juist": "Tamoxifen beschermt het bot; aromataseremmers geven osteoporose.",
+  "waarom": "Tamoxifen werkt pro-oestrogeen op bot en uterus.",
+  "familie": "tamoxifen-ai-les",
+  "sectie": "on8-hormonale-therapie"
+ },
+ {
+  "id": "on-mis-h8-101",
+  "hoofdstuk": 8,
+  "kop": "Hormonale therapie",
+  "misvatting": "Een LHRH-agonist verlaagt het testosteron meteen.",
+  "juist": "Een LHRH-agonist geeft eerst een tijdelijke flare; daarom eerst twee weken een anti-androgeen.",
+  "waarom": "De uitschakeling gebeurt pas via feedback.",
+  "familie": "hormonaal",
+  "sectie": "on8-hormonale-therapie"
+ },
+ {
+  "id": "on-mis-h8-102",
+  "hoofdstuk": 8,
+  "kop": "Immuuntherapie",
+  "misvatting": "Checkpointremmers zijn passieve immuuntherapie omdat het antistoffen zijn.",
+  "juist": "Volgens de les vallen checkpointremmers onder de actieve immuuntherapie: ze heffen de rem op.",
+  "waarom": "Passief = gericht tegen de tumor (bv. trastuzumab).",
+  "familie": "immuun-indeling-les",
+  "sectie": "on8-immuuntherapie"
+ },
+ {
+  "id": "on-mis-h8-103",
+  "hoofdstuk": 8,
+  "kop": "Immuunactiverende middelen (niet-specifiek)",
+  "misvatting": "T-VEC infecteert en doodt normale en tumorcellen evenveel.",
+  "juist": "Door de attenuatie schakelen normale cellen het virus uit, tumorcellen niet.",
+  "waarom": "Daardoor gaat vooral de tumorcel in cytolyse.",
+  "familie": "immuunactiverend",
+  "sectie": "on8-immuunactiverende-middelen"
  },
  {
   "id": "on-mis-h9-01",
@@ -2763,5 +2999,211 @@
   "juist": "Ouderen zijn ondervertegenwoordigd: de resultaten gelden voor selectie fitte ouderen.",
   "waarom": "Selectiebias.",
   "sectie": "on9-oudere-patienten"
+ },
+ {
+  "id": "on-mis-h10-01",
+  "hoofdstuk": 10,
+  "kop": "Anatomisch versus functioneel",
+  "misvatting": "MRI is puur anatomisch, net als CT.",
+  "juist": "MRI is in de eerste plaats anatomisch, maar kan ook functioneel werken (perfusie, diffusie, spectroscopie, fMRI).",
+  "waarom": "PET is het typevoorbeeld van functionele beeldvorming, maar MRI kan ook functie meten.",
+  "letop": "ON10-LO1",
+  "familie": "anatomisch-functioneel",
+  "sectie": "on10-anatomisch-versus-functioneel"
+ },
+ {
+  "id": "on-mis-h10-02",
+  "hoofdstuk": 10,
+  "kop": "Röntgen (Rx)",
+  "misvatting": "Een jaarlijkse Rx thorax is een goede screening voor longkanker bij rokers.",
+  "juist": "Een Rx thorax is géén screening voor longkanker: de PLCO-studie toonde geen overlevingswinst.",
+  "waarom": "Low-dose CT (NELSON) gaf wel winst; Rx ziet een kleine tumor te laat.",
+  "letop": "ON10-LO2",
+  "familie": "screening",
+  "sectie": "on10-rontgen"
+ },
+ {
+  "id": "on-mis-h10-03",
+  "hoofdstuk": 10,
+  "kop": "PET/CT",
+  "misvatting": "Sterke FDG-opname op PET bewijst dat het letsel kanker is.",
+  "juist": "FDG-opname bewijst geen kanker: ook ontsteking kan FDG opnemen, en PET vervangt geen biopsie.",
+  "waarom": "Inflammatoire cellen gebruiken veel glucose; enkel weefsel geeft de diagnose.",
+  "letop": "ON10-LO3",
+  "familie": "pet-valkuil",
+  "sectie": "on10-pet-ct"
+ },
+ {
+  "id": "on-mis-h10-04",
+  "hoofdstuk": 10,
+  "kop": "Eén patiënt, vele keuzes: de casussen long en rectum",
+  "misvatting": "Met een goede PET/CT of MRI heb je geen biopsie meer nodig.",
+  "juist": "Geen enkel beeldvormend onderzoek geeft weefsel; alleen punctie, endoscopie en chirurgie leveren materiaal voor de patholoog.",
+  "waarom": "Beeldvorming wijst de weg naar weefsel, maar vervangt het niet.",
+  "letop": "ON10-LO4",
+  "familie": "modaliteit-keuze",
+  "sectie": "on10-patient-vele-keuzes-casussen"
+ },
+ {
+  "id": "on-mis-h10-05",
+  "hoofdstuk": 10,
+  "kop": "Tissue is the issue: interventionele diagnostiek",
+  "misvatting": "Bij uitgezaaide longkanker met typische beelden kan je zonder histologie starten.",
+  "juist": "Geen behandeling zonder histologische diagnose, behalve in uitzonderlijke situaties.",
+  "waarom": "Zonder histologie en moleculaire merkers (EGFR, ALK, PD-L1) weet je niet welke therapie zinvol is.",
+  "letop": "ON10-LO5",
+  "familie": "biopsie",
+  "sectie": "on10-tissue-is-the-issue"
+ },
+ {
+  "id": "on-mis-h10-06",
+  "hoofdstuk": 10,
+  "kop": "Screening: kanker of niet, screenen of niet?",
+  "misvatting": "PLCO en NELSON spreken elkaar tegen, dus longkankerscreening werkt niet.",
+  "juist": "Het verschil zit in de techniek: Rx (2D, slecht contrast) is te laat, low-dose CT (3D) vindt de tumor vroeg genoeg.",
+  "waarom": "Dezelfde vraag krijgt een ander antwoord naargelang het onderzoek.",
+  "letop": "ON10-LO6",
+  "familie": "screening",
+  "sectie": "on10-screening-kanker-of-niet"
+ },
+ {
+  "id": "on-mis-h10-07",
+  "hoofdstuk": 10,
+  "kop": "Ioniserend versus niet-ioniserend",
+  "misvatting": "MRI gebruikt ioniserende straling omdat er 'straling' (radiogolven) bij komt kijken.",
+  "juist": "MRI gebruikt radiogolven en magneten: niet-ioniserend.",
+  "waarom": "Alleen röntgen of een radioactieve tracer is ioniserend; echo, MRI en endoscopie niet.",
+  "familie": "ioniserend-bv",
+  "sectie": "on10-ioniserend-versus-niet-ioniserend"
+ },
+ {
+  "id": "on-mis-h10-08",
+  "hoofdstuk": 10,
+  "kop": "Ioniserend versus niet-ioniserend",
+  "misvatting": "Scintigrafie is niet-ioniserend omdat er geen röntgenbuis is.",
+  "juist": "Scintigrafie gebruikt een radioactieve tracer (gammastraler) en is dus ioniserend.",
+  "waarom": "De straling komt uit de patiënt, maar het blijft ioniserende straling.",
+  "familie": "ioniserend-bv",
+  "sectie": "on10-ioniserend-versus-niet-ioniserend"
+ },
+ {
+  "id": "on-mis-h10-09",
+  "hoofdstuk": 10,
+  "kop": "Echografie",
+  "misvatting": "Echografie is ideaal voor een perifere longnodule.",
+  "juist": "Echo geeft geen beeld door bot of lucht; een perifere longnodule biopteer je CT-geleid.",
+  "waarom": "Long = lucht.",
+  "familie": "biopsie",
+  "sectie": "on10-echografie"
+ },
+ {
+  "id": "on-mis-h10-10",
+  "hoofdstuk": 10,
+  "kop": "Endoscopie",
+  "misvatting": "Virtuele endoscopie (CT-colonografie) vervangt de coloscopie volledig.",
+  "juist": "Virtuele endoscopie geeft geen biopsie, geen visuele evaluatie, heeft vals-positieven en de voorbereiding blijft nodig.",
+  "waarom": "Na een positieve iFOBT doe je een coloscopie.",
+  "familie": "modaliteiten-bv",
+  "sectie": "on10-endoscopie"
+ },
+ {
+  "id": "on-mis-h10-11",
+  "hoofdstuk": 10,
+  "kop": "SPECT versus PET",
+  "misvatting": "SPECT heeft een betere resolutie dan PET.",
+  "juist": "PET: 3–5 mm, SPECT: 7–12 mm; PET is ook gevoeliger.",
+  "waarom": "SPECT is wel goedkoper en wijdverspreid.",
+  "familie": "spect-pet",
+  "sectie": "on10-spect-versus-pet"
+ },
+ {
+  "id": "on-mis-h10-12",
+  "hoofdstuk": 10,
+  "kop": "Nucleaire beeldvorming: het principe",
+  "misvatting": "Tc-99m is een positronstraler voor PET.",
+  "juist": "Tc-99m is een gammastraler (6 uur, nucleaire reactor) voor SPECT en scintigrafie; F-18 en Ga-68 zijn positronstralers.",
+  "waarom": "β⁺ = PET, γ = gammacamera.",
+  "familie": "radionucliden",
+  "sectie": "on10-nucleaire-beeldvorming-principe"
+ },
+ {
+  "id": "on-mis-h10-13",
+  "hoofdstuk": 10,
+  "kop": "Hoeveel straling?",
+  "misvatting": "Een CT thorax geeft ongeveer evenveel straling als 2 Rx thorax.",
+  "juist": "Een CT thorax (5–7 mSv) is ± 50–70 Rx thorax (0,1 mSv).",
+  "waarom": "0,1 – 5 – 20.",
+  "familie": "dosis",
+  "sectie": "on10-hoeveel-straling"
+ },
+ {
+  "id": "on-mis-h10-14",
+  "hoofdstuk": 10,
+  "kop": "Hoeveel straling?",
+  "misvatting": "Een PET/CT geeft ongeveer evenveel straling als één jaar natuurlijke achtergrond.",
+  "juist": "Een FDG-PET/CT (20–25 mSv) is ± 8 jaar natuurlijke achtergrondstraling (2,5–3 mSv per jaar).",
+  "waarom": "Een CT thorax is ± 2 jaar, een Rx thorax ± 10 dagen.",
+  "familie": "dosis",
+  "sectie": "on10-hoeveel-straling"
+ },
+ {
+  "id": "on-mis-h10-15",
+  "hoofdstuk": 10,
+  "kop": "Casus long",
+  "misvatting": "Een PET/CT ziet hersenmetastasen goed, dus een MRI van de hersenen is niet meer nodig.",
+  "juist": "De hersenen nemen zelf veel FDG op; vóór een curatieve behandeling zoek je met MRI naar hersenmetastasen.",
+  "waarom": "In de casus toonde de MRI 16 metastasen: van curatief naar palliatief.",
+  "familie": "modaliteit-keuze",
+  "sectie": "on10-casus-long"
+ },
+ {
+  "id": "on-mis-h10-16",
+  "hoofdstuk": 10,
+  "kop": "Casus long",
+  "misvatting": "Bij longkanker biopteer je altijd de primaire tumor.",
+  "juist": "Biopteer het letsel dat het hoogste stadium bewijst: een positieve mediastinale klier geeft diagnose én N-stadium.",
+  "waarom": "Een tumorbiopsie geeft alleen de diagnose.",
+  "familie": "biopsie",
+  "sectie": "on10-casus-long"
+ },
+ {
+  "id": "on-mis-h10-17",
+  "hoofdstuk": 10,
+  "kop": "Casus rectum",
+  "misvatting": "Lokale stadiëring van rectumkanker doe je met een CT abdomen.",
+  "juist": "Lokale T- en N-stadiëring van het rectum doe je met MRI bekken.",
+  "waarom": "CT thorax-abdomen dient voor afstandsmetastasen.",
+  "familie": "modaliteit-keuze",
+  "sectie": "on10-casus-rectum"
+ },
+ {
+  "id": "on-mis-h10-18",
+  "hoofdstuk": 10,
+  "kop": "PET/CT",
+  "misvatting": "FDG wordt in de tumorcel volledig afgebroken, zoals glucose.",
+  "juist": "FDG wordt gefosforyleerd tot FDG-6-fosfaat maar niet verder gemetaboliseerd: het blijft gevangen (trapping).",
+  "waarom": "Daardoor kan je het meten.",
+  "familie": "pet-tracers",
+  "sectie": "on10-pet-ct"
+ },
+ {
+  "id": "on-mis-h10-19",
+  "hoofdstuk": 10,
+  "kop": "PET/CT",
+  "misvatting": "Elke tumor is zichtbaar op FDG-PET.",
+  "juist": "Niet elke tumor is glucosehongerig: neuro-endocriene tumoren zie je beter met Ga-68-DOTATATE (SSTR).",
+  "waarom": "De tracer volgt de biologie van de tumor.",
+  "familie": "pet-tracers",
+  "sectie": "on10-pet-ct"
+ },
+ {
+  "id": "on-mis-h10-20",
+  "hoofdstuk": 10,
+  "kop": "Tissue is the issue: interventionele diagnostiek",
+  "misvatting": "Fijne-naaldaspiratie geeft een weefselcilinder voor histologie.",
+  "juist": "FNA geeft cellen voor cytologie; de core needle geeft een weefselcilinder voor histologie en moleculaire analyse.",
+  "waarom": "Cytologie versus histologie (zie H5).",
+  "familie": "biopsie",
+  "sectie": "on10-tissue-is-the-issue"
  }
 ]

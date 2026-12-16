@@ -202,7 +202,7 @@ def lees(pad: Path, code: str, hoofdletter: str):
 
 
 def main():
-    hoofdstukken = [lees(BRON / "H0.md", "on0", "ON0")] + [lees(BRON / f"H{i}.md", f"on{i}", f"ON{i}") for i in range(1, 10)]
+    hoofdstukken = [lees(BRON / "H0.md", "on0", "ON0")] + [lees(BRON / f"H{i}.md", f"on{i}", f"ON{i}") for i in range(1, 11)]
     delen = {
         "grotelijn": lees(BRON / "Z1_grotelijn.md", "onz1", "ONZ1"),
         "oefenvragen": lees(BRON / "Z2_oefenvragen.md", "onz2", "ONZ2"),

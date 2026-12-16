@@ -70,7 +70,7 @@ function eenId(r, voorvoegsel) {
   uniek.add(r.id)
   return true
 }
-const hoofdstukGeldig = (r) => Number.isInteger(r.hoofdstuk) && r.hoofdstuk >= 1 && r.hoofdstuk <= 9
+const hoofdstukGeldig = (r) => Number.isInteger(r.hoofdstuk) && r.hoofdstuk >= 1 && r.hoofdstuk <= 10
 const schoon = ({ __bestand, ...rest }) => rest
 
 const resultaat = {}

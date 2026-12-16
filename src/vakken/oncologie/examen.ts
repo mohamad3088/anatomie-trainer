@@ -11,7 +11,7 @@ export const GROEP_LABEL: Record<Groep, string> = { H1: 'H1 Epidemiologie', H2: 
 export const groepDocent = (g: Groep): Docent => (g === 'BV' ? 'Lambrecht' : docentVan(Number(g.slice(1))))
 /** Verdeling uit de analyse van de twee examens van januari 2026 (40 MC): zie EXAMENANALYSE_ONCOLOGIE.md. */
 export const STANDAARD_VERDELING: Record<Groep, number> = { H1: 4, H2: 3, H3: 3, H4: 5, H5: 5, H6: 2, H7: 6, BV: 3, H8: 7, H9: 2 }
-export const groepVan = (s: OncoSpec): Groep => (s.beeld ? 'BV' : (`H${s.nummer}` as Groep))
+export const groepVan = (s: OncoSpec): Groep => (s.beeld || s.nummer === 10 ? 'BV' : (`H${s.nummer}` as Groep))
 
 export type Preset = 'echt' | 'mc' | 'open' | 'hoofdstuk' | 'docent' | 'fouten'
 export const PRESET_LABEL: Record<Preset, string> = { echt: 'Echt examen', mc: 'Alleen MC', open: 'Alleen open', hoofdstuk: 'Per hoofdstuk', docent: 'Per docent', fouten: 'Moeilijke vragen (mijn fouten)' }
@@ -37,7 +37,7 @@ export function presetConfig(p: Preset, basis: OncoExamenConfig, keuze?: { hoofd
   const c: OncoExamenConfig = { ...basis, preset: p, verdeling: { ...STANDAARD_VERDELING }, aantalOpen: 1, alleenFouten: false }
   if (p === 'mc') c.aantalOpen = 0
   if (p === 'open') { c.verdeling = leeg; c.aantalOpen = 3; c.duurMin = 60 }
-  if (p === 'hoofdstuk') { const g = `H${keuze?.hoofdstuk ?? 5}` as Groep; c.verdeling = { ...leeg, [g]: 40 } }
+  if (p === 'hoofdstuk') { const g = (keuze?.hoofdstuk === 10 ? 'BV' : `H${keuze?.hoofdstuk ?? 5}`) as Groep; c.verdeling = { ...leeg, [g]: 40 } }
   if (p === 'docent') {
     const gr = GROEPEN.filter((g) => groepDocent(g) === (keuze?.docent ?? 'Clement'))
     const totaal = Object.entries(STANDAARD_VERDELING).filter(([g]) => gr.includes(g as Groep)).reduce((a, [, n]) => a + n, 0) || 1

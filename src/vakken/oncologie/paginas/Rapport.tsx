@@ -23,7 +23,7 @@ export default function OncoRapport() {
   if (laatste.length) voorspelling = Math.round((laatste.reduce((a, e) => a + e.score, 0) / laatste.length) * 10) / 10
   else if (logs.length) {
     let w = 0, som = 0
-    for (const h of LEERSTOF) { const n = nummer(h.id); const gewicht = (STANDAARD_VERDELING[`H${n}` as keyof typeof STANDAARD_VERDELING] ?? 0) + (n === 7 ? STANDAARD_VERDELING.BV : 0); const l = logs.filter((x) => ONCO_SPECS.find((s) => s.id === x.kaartId)?.nummer === n); if (l.length) { som += gewicht * (l.reduce((a, x) => a + x.punten, 0) / l.length); w += gewicht } }
+    for (const h of LEERSTOF) { const n = nummer(h.id); const gewicht = (STANDAARD_VERDELING[`H${n}` as keyof typeof STANDAARD_VERDELING] ?? 0) + (n === 7 || n === 10 ? STANDAARD_VERDELING.BV : 0); const l = logs.filter((x) => ONCO_SPECS.find((s) => s.id === x.kaartId)?.nummer === n); if (l.length) { som += gewicht * (l.reduce((a, x) => a + x.punten, 0) / l.length); w += gewicht } }
     voorspelling = w ? Math.round((som / w) * 200) / 10 : null
   }
   return (

@@ -5337,6 +5337,285 @@
   "sectie": "on8-myelosuppressie-hematopoetische-groeifactoren"
  },
  {
+  "id": "on-oef-h8-81",
+  "hoofdstuk": 8,
+  "kop": "Principes van geneesmiddelen in de oncologie",
+  "titel": "Historiek van de kankerbehandeling",
+  "uitleg": "Zet in chronologische volgorde.",
+  "type": "volgorde",
+  "items": [
+   "Chirurgie (tot ± 125 jaar geleden de enige behandeling)",
+   "Radiotherapie (Pierre en Marie Curie)",
+   "Chemotherapie (na de Tweede Wereldoorlog)",
+   "Doelgerichte therapie in de kliniek (jaren '90)",
+   "Immuuntherapie (laatste 10–15 jaar)"
+  ],
+  "sectie": "on8-principes-geneesmiddelen-oncologie"
+ },
+ {
+  "id": "on-oef-h8-82",
+  "hoofdstuk": 8,
+  "kop": "Principes van geneesmiddelen in de oncologie",
+  "titel": "Vormen van chemotherapie volgens het doel",
+  "uitleg": "Koppel de vorm aan de omschrijving uit de les.",
+  "type": "koppel",
+  "paren": [
+   {
+    "links": "Inductie",
+    "rechts": "vóór een andere therapie, bv. vóór bestraling"
+   },
+   {
+    "links": "Neoadjuvant",
+    "rechts": "vóór de operatie, met bewezen adjuvant effect"
+   },
+   {
+    "links": "Concomitante chemoradiotherapie",
+    "rechts": "synergistisch, maar meer toxiciteit"
+   },
+   {
+    "links": "Onderhoud",
+    "rechts": "verderzetten bij een reeds behaalde respons"
+   },
+   {
+    "links": "Consolidatie",
+    "rechts": "lager gedoseerd ander type na hoge dosis (hersenlymfoom)"
+   },
+   {
+    "links": "Palliatief",
+    "rechts": "prognose en klachten verbeteren zonder genezing"
+   }
+  ],
+  "sectie": "on8-principes-geneesmiddelen-oncologie"
+ },
+ {
+  "id": "on-oef-h8-83",
+  "hoofdstuk": 8,
+  "kop": "Principes van geneesmiddelen in de oncologie",
+  "titel": "Toedieningswegen van chemotherapie",
+  "uitleg": "Koppel de toedieningsweg aan het voorbeeld of de reden.",
+  "type": "koppel",
+  "paren": [
+   {
+    "links": "Intraveneus via verblijfskatheter",
+    "rechts": "extravasatie via een perifere ader vermijden"
+   },
+   {
+    "links": "Intra-arterieel",
+    "rechts": "hogere concentratie in het doelorgaan"
+   },
+   {
+    "links": "Intracavitair",
+    "rechts": "intraperitoneaal bij ovariumcarcinoom"
+   },
+   {
+    "links": "Topisch",
+    "rechts": "crème of zalf bij huidkanker"
+   },
+   {
+    "links": "Geïsoleerde perfusie van de lever",
+    "rechts": "a. hepatica, ballon in de v. cava, bloed gefilterd"
+   }
+  ],
+  "sectie": "on8-principes-geneesmiddelen-oncologie"
+ },
+ {
+  "id": "on-oef-h8-84",
+  "hoofdstuk": 8,
+  "kop": "Cytotoxische chemotherapie",
+  "titel": "Celcyclusfase per klasse",
+  "uitleg": "Koppel de klasse aan de fase waarin ze aangrijpt.",
+  "type": "koppel",
+  "paren": [
+   {
+    "links": "Hormonale therapie",
+    "rechts": "G1"
+   },
+   {
+    "links": "Antimetabolieten",
+    "rechts": "S"
+   },
+   {
+    "links": "Topo-isomeraseremmers",
+    "rechts": "G2"
+   },
+   {
+    "links": "Microtubuliremmers",
+    "rechts": "M"
+   }
+  ],
+  "sectie": "on8-cytotoxische-chemotherapie"
+ },
+ {
+  "id": "on-oef-h8-85",
+  "hoofdstuk": 8,
+  "kop": "Receptortyrosinekinasen (RTK) en hun remmers",
+  "titel": "Signalisatie van een receptortyrosinekinase",
+  "uitleg": "Zet de stappen in volgorde.",
+  "type": "volgorde",
+  "items": [
+   "Ligand bindt aan het extracellulair domein",
+   "Dimerisatie",
+   "Fosforylatie door het intracellulair kinasedomein",
+   "Downstream-signalisatie (RAS-RAF-MEK-ERK)",
+   "Signaal om te prolifereren"
+  ],
+  "sectie": "on8-receptortyrosinekinasen-hun-remmers"
+ },
+ {
+  "id": "on-oef-h8-86",
+  "hoofdstuk": 8,
+  "kop": "Receptortyrosinekinasen (RTK) en hun remmers",
+  "titel": "Doelwit en kernpunt uit de les",
+  "uitleg": "Koppel elk doelwit aan het kernpunt uit de mondelinge uitleg.",
+  "type": "koppel",
+  "paren": [
+   {
+    "links": "BCR-ABL",
+    "rechts": "fusie-eiwit t(9;22), niet in normale cellen; imatinib in de ATP-bindingsplaats"
+   },
+   {
+    "links": "KIT",
+    "rechts": "GIST: imatinib-pil beter dan doxorubicine"
+   },
+   {
+    "links": "RET",
+    "rechts": "MEN2: medullair schildkliercarcinoom, feochromocytoom, hyperparathyreoïdie"
+   },
+   {
+    "links": "ALK",
+    "rechts": "fusie werkt onafhankelijk van ligandbinding"
+   },
+   {
+    "links": "FGFR",
+    "rechts": "7 % van solide tumoren, maar afhankelijkheid nodig"
+   },
+   {
+    "links": "NTRK",
+    "rechts": "tumoragnostisch, speld in een hooiberg"
+   },
+   {
+    "links": "BRAF V600",
+    "rechts": "constant groeisignaal; bij colon escape-mechanismen"
+   },
+   {
+    "links": "MEK",
+    "rechts": "ook bij neurofibromatose"
+   },
+   {
+    "links": "mTOR",
+    "rechts": "TSC1/2; ook immunosuppressivum"
+   },
+   {
+    "links": "Hedgehog",
+    "rechts": "smoothened kan geen cholesterol binden; geen TKI"
+   },
+   {
+    "links": "IDH",
+    "rechts": "2-HG; remmer treft enkel het mutante enzym"
+   }
+  ],
+  "sectie": "on8-receptortyrosinekinasen-hun-remmers"
+ },
+ {
+  "id": "on-oef-h8-87",
+  "hoofdstuk": 8,
+  "kop": "Hormonale therapie",
+  "titel": "Start van een LHRH-agonist",
+  "uitleg": "Zet in volgorde.",
+  "type": "volgorde",
+  "items": [
+   "Eerst twee weken een klassiek anti-androgeen",
+   "LHRH-agonist starten",
+   "Tijdelijke flare (opstoot van testosteron), opgevangen door het anti-androgeen",
+   "Via feedback uitschakeling van de testosteronproductie"
+  ],
+  "sectie": "on8-hormonale-therapie"
+ },
+ {
+  "id": "on-oef-h8-88",
+  "hoofdstuk": 8,
+  "kop": "Hormonale therapie",
+  "titel": "Nevenwerkingen van anti-oestrogene therapie",
+  "uitleg": "Vul de tabel in.",
+  "type": "tabel",
+  "kolommen": [
+   "Middel",
+   "Bot",
+   "Andere nevenwerkingen"
+  ],
+  "rijen": [
+   [
+    "Tamoxifen",
+    "beschermt het bot tegen osteoporose",
+    "licht verhoogd risico op endometriumcarcinoom, trombo-embolie, opvliegers"
+   ],
+   [
+    "Aromataseremmer",
+    "osteoporose",
+    "artralgie en myalgie, opvliegers"
+   ]
+  ],
+  "sectie": "on8-hormonale-therapie"
+ },
+ {
+  "id": "on-oef-h8-89",
+  "hoofdstuk": 8,
+  "kop": "Immuunactiverende middelen (niet-specifiek)",
+  "titel": "Immuunactiverende middelen (les)",
+  "uitleg": "Koppel het middel aan het kernpunt uit de les.",
+  "type": "koppel",
+  "paren": [
+   {
+    "links": "BCG",
+    "rechts": "oudste immuuntherapie, koortsreactie"
+   },
+   {
+    "links": "Interferon",
+    "rechts": "hype in de jaren '70, twee decennia standaard, nu verlaten"
+   },
+   {
+    "links": "Imiquimod (TLR-agonist)",
+    "rechts": "herkent motieven van micro-organismen; actinische keratose"
+   },
+   {
+    "links": "T-VEC",
+    "rechts": "normale cellen schakelen het virus uit, tumorcellen niet"
+   }
+  ],
+  "sectie": "on8-immuunactiverende-middelen"
+ },
+ {
+  "id": "on-oef-h8-90",
+  "hoofdstuk": 8,
+  "kop": "De klassen",
+  "titel": "Antimetabolieten en hun doelwit",
+  "uitleg": "Koppel middel en doelwit of effect.",
+  "type": "koppel",
+  "paren": [
+   {
+    "links": "Methotrexaat",
+    "rechts": "dihydrofolaatreductase (DHFR)"
+   },
+   {
+    "links": "5-FU",
+    "rechts": "thymidylaatsynthase (uracilanaloog)"
+   },
+   {
+    "links": "Pemetrexed",
+    "rechts": "meerdere enzymatische stappen"
+   },
+   {
+    "links": "Folinezuur",
+    "rechts": "antidotum van methotrexaat, versterkt 5-FU"
+   },
+   {
+    "links": "Purine-analogen",
+    "rechts": "ingebouwd in het DNA, foute codes"
+   }
+  ],
+  "sectie": "on8-klassen"
+ },
+ {
   "id": "on-oef-h9-01",
   "hoofdstuk": 9,
   "kop": "Integratieve oncologie (IO)",
@@ -5913,5 +6192,717 @@
    }
   ],
   "sectie": "on9-belang-staging-concordante-diagnostiek"
+ },
+ {
+  "id": "on-oef-h10-01",
+  "hoofdstuk": 10,
+  "kop": "Waarom beeldvorming? Eén patiënte, één beslissing",
+  "titel": "Vijf vragen van de beeldvorming",
+  "uitleg": "Koppel elke fase aan haar vraag.",
+  "type": "koppel",
+  "paren": [
+   {
+    "links": "Vroege opsporing",
+    "rechts": "Is er iets?"
+   },
+   {
+    "links": "Diagnose",
+    "rechts": "Wat is het?"
+   },
+   {
+    "links": "Uitgebreidheid (staging)",
+    "rechts": "Waar zit het?"
+   },
+   {
+    "links": "Behandeling",
+    "rechts": "Hoe behandelen we?"
+   },
+   {
+    "links": "Evaluatie",
+    "rechts": "Werkt de behandeling?"
+   }
+  ],
+  "sectie": "on10-waarom-beeldvorming-patiente-beslissing"
+ },
+ {
+  "id": "on-oef-h10-02",
+  "hoofdstuk": 10,
+  "kop": "Anatomisch versus functioneel",
+  "titel": "Anatomisch versus functioneel",
+  "uitleg": "Vul de tabel van dia 8 in.",
+  "type": "tabel",
+  "kolommen": [
+   "",
+   "Anatomisch",
+   "Functioneel / moleculair"
+  ],
+  "rijen": [
+   [
+    "Wat doet het?",
+    "toont de structuur van het lichaam",
+    "toont werking of activiteit"
+   ],
+   [
+    "Doel",
+    "waar zit het, hoe groot, welke vorm, is er doorgroei?",
+    "metabole, cellulaire of fysiologische processen meten"
+   ],
+   [
+    "Voorbeelden",
+    "CT, MRI",
+    "PET, fMRI, spectroscopie"
+   ],
+   [
+    "Toepassing",
+    "diagnose, planning (chirurgie, radiotherapie)",
+    "karakterisatie, therapie-evaluatie"
+   ]
+  ],
+  "sectie": "on10-anatomisch-versus-functioneel"
+ },
+ {
+  "id": "on-oef-h10-03",
+  "hoofdstuk": 10,
+  "kop": "Ioniserend versus niet-ioniserend",
+  "titel": "Ioniserend of niet-ioniserend?",
+  "uitleg": "Koppel elk onderzoek aan het soort straling.",
+  "type": "koppel",
+  "paren": [
+   {
+    "links": "Rx",
+    "rechts": "ioniserend"
+   },
+   {
+    "links": "CT",
+    "rechts": "ioniserend"
+   },
+   {
+    "links": "Scintigrafie",
+    "rechts": "ioniserend"
+   },
+   {
+    "links": "SPECT",
+    "rechts": "ioniserend"
+   },
+   {
+    "links": "PET",
+    "rechts": "ioniserend"
+   },
+   {
+    "links": "MRI",
+    "rechts": "niet-ioniserend (radiogolven en magneten)"
+   },
+   {
+    "links": "Echografie",
+    "rechts": "niet-ioniserend (geluidsgolven)"
+   },
+   {
+    "links": "Endoscopie",
+    "rechts": "niet-ioniserend (zichtbaar licht, infrarood)"
+   }
+  ],
+  "sectie": "on10-ioniserend-versus-niet-ioniserend"
+ },
+ {
+  "id": "on-oef-h10-04",
+  "hoofdstuk": 10,
+  "kop": "De modaliteiten één voor één",
+  "titel": "Raad de modaliteit: de volgorde van de quiz",
+  "uitleg": "Zet de modaliteiten in de volgorde van de les.",
+  "type": "volgorde",
+  "items": [
+   "Endoscopie",
+   "Echografie",
+   "Rx",
+   "CT",
+   "MRI",
+   "Scintigrafie (botscan)",
+   "PET/CT"
+  ],
+  "sectie": "on10-modaliteiten-voor"
+ },
+ {
+  "id": "on-oef-h10-05",
+  "hoofdstuk": 10,
+  "kop": "De modaliteiten één voor één",
+  "titel": "Sterkte en beperking per modaliteit",
+  "uitleg": "Vul per modaliteit de sterkte en de beperking in.",
+  "type": "tabel",
+  "kolommen": [
+   "Modaliteit",
+   "Sterkte",
+   "Beperking"
+  ],
+  "rijen": [
+   [
+    "Endoscopie",
+    "directe visualisatie, zonder straling, biopsie of behandeling in dezelfde procedure",
+    "invasief (perforatie en bloeding), voorbereiding, bereik van de scoop"
+   ],
+   [
+    "Echografie",
+    "veilig, goedkoop, bedside, real time",
+    "operatorafhankelijk, toegankelijkheid, geen beeld door bot of lucht"
+   ],
+   [
+    "Rx",
+    "snel, goedkoop, breed beschikbaar, lage dosis",
+    "2D-beeld van een 3D-structuur, slecht wekedelencontrast, ioniserend"
+   ],
+   [
+    "CT",
+    "3D-anatomische informatie, snel, hoog detail, reproduceerbaar",
+    "straling, jodiumcontrast (allergie, nierfunctie)"
+   ],
+   [
+    "MRI",
+    "geen straling, uitstekend wekedelencontrast, ook functioneel",
+    "duur, lang, lawaaierig, claustrofobie; pacemaker, metalen implantaten"
+   ],
+   [
+    "Scintigrafie/SPECT",
+    "het hele lichaam, toont functie",
+    "lage resolutie, weinig anatomie, ioniserend"
+   ],
+   [
+    "PET/CT",
+    "zeer gevoelig, het hele lichaam, tracer naar keuze",
+    "vals-positief bij ontsteking, duur, hogere dosis"
+   ]
+  ],
+  "sectie": "on10-modaliteiten-voor"
+ },
+ {
+  "id": "on-oef-h10-06",
+  "hoofdstuk": 10,
+  "kop": "Röntgen (Rx)",
+  "titel": "Drie stappen van het röntgenbeeld",
+  "uitleg": "Zet in de juiste volgorde.",
+  "type": "volgorde",
+  "items": [
+   "Straling genereren in de röntgenbuis",
+   "Doorgang door het lichaam (geabsorbeerd, verstrooid of onveranderd)",
+   "Opvangen op een detector"
+  ],
+  "sectie": "on10-rontgen"
+ },
+ {
+  "id": "on-oef-h10-07",
+  "hoofdstuk": 10,
+  "kop": "MRI",
+  "titel": "Drie stappen van MRI",
+  "uitleg": "Zet in de juiste volgorde.",
+  "type": "volgorde",
+  "items": [
+   "Magnetisatie: protonen richten zich naar het magneetveld",
+   "Excitatie: een radiogolf brengt ze uit evenwicht",
+   "Relaxatie: ze keren terug en zenden signaal uit"
+  ],
+  "sectie": "on10-mri"
+ },
+ {
+  "id": "on-oef-h10-08",
+  "hoofdstuk": 10,
+  "kop": "Nucleaire beeldvorming: het principe",
+  "titel": "De belangrijkste radionucliden in de diagnostiek",
+  "uitleg": "Vul de tabel van dia 54 in.",
+  "type": "tabel",
+  "kolommen": [
+   "Radionuclide",
+   "Halfwaardetijd",
+   "Type straling",
+   "Productie",
+   "Toepassing"
+  ],
+  "rijen": [
+   [
+    "F-18",
+    "110 minuten",
+    "positronen (β⁺)",
+    "cyclotron",
+    "PET"
+   ],
+   [
+    "Tc-99m",
+    "6 uur",
+    "gammastraling",
+    "nucleaire reactor",
+    "SPECT (en scintigrafie)"
+   ],
+   [
+    "I-123",
+    "13 uur",
+    "gammastraling",
+    "cyclotron",
+    "schildklierpathologie"
+   ],
+   [
+    "Ga-68",
+    "1 uur",
+    "positronen (β⁺)",
+    "chemisch",
+    "PET"
+   ]
+  ],
+  "sectie": "on10-nucleaire-beeldvorming-principe"
+ },
+ {
+  "id": "on-oef-h10-09",
+  "hoofdstuk": 10,
+  "kop": "Nucleaire beeldvorming: het principe",
+  "titel": "Bouwplan van een radiofarmacon",
+  "uitleg": "Koppel elk deel aan zijn functie.",
+  "type": "koppel",
+  "paren": [
+   {
+    "links": "Vectormolecule",
+    "rechts": "interactie met het doelwit (receptor, transporter, enzym)"
+   },
+   {
+    "links": "Linker",
+    "rechts": "verbindt de radionuclide met de vector"
+   },
+   {
+    "links": "Radionuclide",
+    "rechts": "zendt straling uit door radioactief verval"
+   }
+  ],
+  "sectie": "on10-nucleaire-beeldvorming-principe"
+ },
+ {
+  "id": "on-oef-h10-10",
+  "hoofdstuk": 10,
+  "kop": "PET/CT",
+  "titel": "Andere tracers voor andere tumoren",
+  "uitleg": "Vul de tabel in.",
+  "type": "tabel",
+  "kolommen": [
+   "Wat meet je?",
+   "Tumor (voorbeeld)",
+   "Tracer"
+  ],
+  "rijen": [
+   [
+    "metabole activiteit van de tumorcellen",
+    "lymfoom",
+    "F-18-FDG"
+   ],
+   [
+    "PSMA-expressie",
+    "prostaatkanker",
+    "F-18-PSMA-1007"
+   ],
+   [
+    "SSTR-expressie",
+    "neuro-endocriene tumor",
+    "Al-F-18-NOTA-octreotide (of Ga-68-DOTATATE)"
+   ]
+  ],
+  "sectie": "on10-pet-ct"
+ },
+ {
+  "id": "on-oef-h10-11",
+  "hoofdstuk": 10,
+  "kop": "SPECT versus PET",
+  "titel": "SPECT versus PET",
+  "uitleg": "Vul de tabel van dia 76 in.",
+  "type": "tabel",
+  "kolommen": [
+   "",
+   "SPECT",
+   "PET"
+  ],
+  "rijen": [
+   [
+    "Afkorting",
+    "single photon emission computed tomography",
+    "positron emission tomography"
+   ],
+   [
+    "Straling",
+    "gammastralers (Tc-99m, I-123)",
+    "β⁺-stralers (F-18, Ga-68)"
+   ],
+   [
+    "Sensitiviteit",
+    "laag",
+    "hoog"
+   ],
+   [
+    "Resolutie",
+    "7–12 mm",
+    "3–5 mm"
+   ],
+   [
+    "Voordelen",
+    "lage kost, wijdverspreid, betaalbaar",
+    "hogere resolutie, betere kwantificatie, gevoeligere detectie"
+   ],
+   [
+    "Nadelen",
+    "lage resolutie",
+    "duurder; korte halfwaardetijd van de tracers (F-18: 110 minuten, dus snel gebruiken)"
+   ]
+  ],
+  "sectie": "on10-spect-versus-pet"
+ },
+ {
+  "id": "on-oef-h10-12",
+  "hoofdstuk": 10,
+  "kop": "Hoeveel straling?",
+  "titel": "Hoeveel straling?",
+  "uitleg": "Vul dosis en vergelijking met de natuurlijke achtergrondstraling in.",
+  "type": "tabel",
+  "kolommen": [
+   "Onderzoek",
+   "Gemiddelde effectieve dosis",
+   "Vergelijking met de natuurlijke achtergrondstraling"
+  ],
+  "rijen": [
+   [
+    "Rx thorax",
+    "≈ 0,1 mSv",
+    "± 10 dagen"
+   ],
+   [
+    "CT thorax",
+    "≈ 5–7 mSv",
+    "± 2 jaar"
+   ],
+   [
+    "PET/CT (FDG)",
+    "≈ 20–25 mSv",
+    "± 8 jaar"
+   ]
+  ],
+  "sectie": "on10-hoeveel-straling"
+ },
+ {
+  "id": "on-oef-h10-13",
+  "hoofdstuk": 10,
+  "kop": "Eén patiënt, vele keuzes: de casussen long en rectum",
+  "titel": "De gereedschapskist",
+  "uitleg": "Vul per onderzoek straling, invasiviteit, snelheid en weefsel in.",
+  "type": "tabel",
+  "kolommen": [
+   "Onderzoek",
+   "Straling",
+   "Invasief",
+   "Snelheid",
+   "Geeft weefsel?"
+  ],
+  "rijen": [
+   [
+    "Rx thorax",
+    "laag",
+    "nee",
+    "+++",
+    "nee"
+   ],
+   [
+    "CT met contrast",
+    "middel",
+    "nee (contrast)",
+    "+++",
+    "nee"
+   ],
+   [
+    "MRI",
+    "geen",
+    "nee",
+    "+",
+    "nee"
+   ],
+   [
+    "FDG-PET/CT",
+    "middel–hoog",
+    "nee",
+    "+",
+    "nee"
+   ],
+   [
+    "Echo(-geleide punctie)",
+    "geen",
+    "beperkt",
+    "++",
+    "ja"
+   ],
+   [
+    "Endoscopie / EBUS",
+    "geen",
+    "ja",
+    "++",
+    "ja"
+   ],
+   [
+    "Stagingchirurgie",
+    "geen",
+    "ja, hoog",
+    "–",
+    "ja"
+   ]
+  ],
+  "sectie": "on10-patient-vele-keuzes-casussen"
+ },
+ {
+  "id": "on-oef-h10-14",
+  "hoofdstuk": 10,
+  "kop": "Casus long",
+  "titel": "Casus long: de stappen",
+  "uitleg": "Zet de onderzoeken van de longcasus in de volgorde van de les.",
+  "type": "volgorde",
+  "items": [
+   "Rx thorax bij de huisarts: massa rechts hilair",
+   "Stap 1 (dia 86): CT thorax-bovenbuik met contrast",
+   "Stap 2 (dia 88): FDG-PET/CT",
+   "Stap 3 (dia 90): EBUS-TBNA van klier 4R",
+   "Stap 4 (dia 93): MRI van de hersenen"
+  ],
+  "sectie": "on10-casus-long"
+ },
+ {
+  "id": "on-oef-h10-15",
+  "hoofdstuk": 10,
+  "kop": "Casus long",
+  "titel": "Welk onderzoek beantwoordt welke vraag?",
+  "uitleg": "Koppel (dia 96).",
+  "type": "koppel",
+  "paren": [
+   {
+    "links": "Rx",
+    "rechts": "is er iets?"
+   },
+   {
+    "links": "CT",
+    "rechts": "waar?"
+   },
+   {
+    "links": "PET",
+    "rechts": "hoe ver?"
+   },
+   {
+    "links": "MRI",
+    "rechts": "de hersenen?"
+   }
+  ],
+  "sectie": "on10-casus-long"
+ },
+ {
+  "id": "on-oef-h10-16",
+  "hoofdstuk": 10,
+  "kop": "Casus rectum",
+  "titel": "Casus rectum: de stappen",
+  "uitleg": "Koppel elke vraag aan het onderzoek.",
+  "type": "koppel",
+  "paren": [
+   {
+    "links": "Stap 1 (dia 97): positieve iFOBT",
+    "rechts": "coloscopie"
+   },
+   {
+    "links": "Stap 2 (dia 99): lokaal T- en N-stadium",
+    "rechts": "MRI bekken"
+   },
+   {
+    "links": "Stap 3 (dia 101): afstandsmetastasen",
+    "rechts": "CT thorax-abdomen met contrast"
+   },
+   {
+    "links": "Stap 4 (dia 103): respons na neoadjuvante behandeling",
+    "rechts": "MRI bekken + endoscopie"
+   }
+  ],
+  "sectie": "on10-casus-rectum"
+ },
+ {
+  "id": "on-oef-h10-17",
+  "hoofdstuk": 10,
+  "kop": "Tissue is the issue: interventionele diagnostiek",
+  "titel": "Drie vragen aan het weefsel",
+  "uitleg": "Vul in wat de patholoog bepaalt.",
+  "type": "tabel",
+  "kolommen": [
+   "Vraag",
+   "Wat bepaalt de patholoog?"
+  ],
+  "rijen": [
+   [
+    "Wat is het?",
+    "histologie en cytologie: goed- of kwaadaardig, welk tumortype"
+   ],
+   [
+    "Hoe agressief?",
+    "histologische graad, proliferatie (bv. Ki-67), pathologisch stadium (pTNM)"
+   ],
+   [
+    "Welke behandeling?",
+    "moleculaire merkers: long: EGFR, ALK, PD-L1, ...; colon: RAS, MMR/MSI; borst: ER, PR, HER2"
+   ]
+  ],
+  "sectie": "on10-tissue-is-the-issue"
+ },
+ {
+  "id": "on-oef-h10-18",
+  "hoofdstuk": 10,
+  "kop": "Tissue is the issue: interventionele diagnostiek",
+  "titel": "Biopsietechnieken",
+  "uitleg": "Vul de tabel van dia 108 in.",
+  "type": "tabel",
+  "kolommen": [
+   "Techniek",
+   "Wat krijg je?",
+   "Typisch voorbeeld"
+  ],
+  "rijen": [
+   [
+    "Fijne-naaldaspiratie (FNA)",
+    "cellen → cytologie",
+    "schildkliernodule, lymfeklier (EBUS-TBNA)"
+   ],
+   [
+    "Naaldbiopsie (core needle)",
+    "weefselcilinder → histologie + moleculair",
+    "borst, prostaat, lever, long (CT-geleid)"
+   ],
+   [
+    "Endoscopische biopsie",
+    "fragmenten via de scoop",
+    "coloscopie, gastroscopie, bronchoscopie"
+   ],
+   [
+    "Incisiebiopsie",
+    "een deel van het letsel",
+    "grote wekedelentumor (sarcoom: in een expertisecentrum)"
+   ],
+   [
+    "Excisiebiopsie",
+    "het volledige letsel",
+    "verdacht pigmentletsel (melanoom)"
+   ],
+   [
+    "Chirurgische stadiëring",
+    "klieren, peritoneum",
+    "sentinelklier, mediastinoscopie, laparoscopie"
+   ]
+  ],
+  "sectie": "on10-tissue-is-the-issue"
+ },
+ {
+  "id": "on-oef-h10-19",
+  "hoofdstuk": 10,
+  "kop": "Tissue is the issue: interventionele diagnostiek",
+  "titel": "Koppel het letsel aan de techniek",
+  "uitleg": "Kies voor elk letsel de juiste biopsietechniek (dia 109).",
+  "type": "tabel",
+  "kolommen": [
+   "Letsel",
+   "Techniek",
+   "Waarom"
+  ],
+  "rijen": [
+   [
+    "1. knobbel van 2 cm in de borst",
+    "echogeleide naaldbiopsie",
+    "echo is het onderzoek van de borst en geleidt de punctie in real time"
+   ],
+   [
+    "2. vergrote mediastinale klier",
+    "EBUS-TBNA",
+    "klier naast de luchtweg, minimaal invasief"
+   ],
+   [
+    "3. perifere longnodule van 2 cm",
+    "CT-geleide naaldbiopsie",
+    "perifeer, buiten het bereik van de bronchoscoop; long = lucht, dus geen echo"
+   ],
+   [
+    "4. verdacht pigmentletsel op de rug",
+    "excisiebiopsie",
+    "bij een mogelijk melanoom neem je het hele letsel weg (een punch kan het missen)"
+   ],
+   [
+    "5. borstkanker, oksel klinisch negatief",
+    "sentinelklierbiopsie",
+    "chirurgische stadiëring van de oksel"
+   ]
+  ],
+  "sectie": "on10-tissue-is-the-issue"
+ },
+ {
+  "id": "on-oef-h10-20",
+  "hoofdstuk": 10,
+  "kop": "Screening: kanker of niet, screenen of niet?",
+  "titel": "Twee studies: PLCO versus NELSON",
+  "uitleg": "Vul de tabel van dia 113–114 in.",
+  "type": "tabel",
+  "kolommen": [
+   "",
+   "PLCO (Oken et al., JAMA 2011)",
+   "NELSON (de Koning et al., NEJM 2020)"
+  ],
+  "rijen": [
+   [
+    "Populatie",
+    "hoogrisicopopulatie, 154 901 deelnemers",
+    "hoogrisicopopulatie (30 pakjaren), 15 789 deelnemers"
+   ],
+   [
+    "Vergelijking",
+    "screening met Rx thorax versus gewone zorg",
+    "CT met volumetrie versus gewone zorg"
+   ],
+   [
+    "Resultaat",
+    "geen overlevingswinst (geen daling van de longkankermortaliteit)",
+    "wel overlevingswinst"
+   ]
+  ],
+  "sectie": "on10-screening-kanker-of-niet"
+ },
+ {
+  "id": "on-oef-h10-21",
+  "hoofdstuk": 10,
+  "kop": "Screening: kanker of niet, screenen of niet?",
+  "titel": "Screening heeft ook een prijs",
+  "uitleg": "Vul winst en kost in (dia 115).",
+  "type": "tabel",
+  "kolommen": [
+   "Winst",
+   "Kost"
+  ],
+  "rijen": [
+   [
+    "minder sterfte aan longkanker met CT-screening bij hoogrisicopersonen (NELSON)",
+    "vals-positieven: veel noduli, extra onderzoeken, angst"
+   ],
+   [
+    "geen winst met Rx thorax (PLCO)",
+    "overdiagnose: tumoren die nooit klachten zouden geven"
+   ],
+   [
+    "tumoren in een vroeger stadium",
+    "straling, kost en capaciteit"
+   ],
+   [
+    "",
+    "wie selecteer je, en hoe vaak?"
+   ]
+  ],
+  "sectie": "on10-screening-kanker-of-niet"
+ },
+ {
+  "id": "on-oef-h10-22",
+  "hoofdstuk": 10,
+  "kop": "Multimodaliteit",
+  "titel": "Waarom multimodaliteit?",
+  "uitleg": "Vul de vier voordelen aan.",
+  "type": "volgorde",
+  "items": [
+   "complementaire beeldvorming → accurate stadiëring",
+   "betere detectie en karakterisatie (tumor, inflammatie, fibrose; gerichte biopsiename)",
+   "hulp bij de behandeling (radiotherapie, chirurgie)",
+   "betere evaluatie van de therapierespons"
+  ],
+  "sectie": "on10-multimodaliteit"
  }
 ]

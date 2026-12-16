@@ -3754,6 +3754,182 @@
   "sectie": "on8-orgaantoxiciteit"
  },
  {
+  "id": "on-open-h8-81",
+  "hoofdstuk": 8,
+  "kop": "Principes van geneesmiddelen in de oncologie",
+  "vraag": "Leg de vormen van chemotherapie volgens het doel uit (inductie, neoadjuvant, concomitant, onderhoud, consolidatie, palliatief) en geef het voordeel van neoadjuvante tegenover adjuvante chemotherapie.",
+  "punten": 8,
+  "puntenlijst": [
+   {
+    "punt": "Inductie: vóór een andere therapie, bv. vóór bestraling zodat een kleinere tumor efficiënter bestraald wordt",
+    "gewicht": 1
+   },
+   {
+    "punt": "Neoadjuvant: vóór de operatie, met een therapie die al een bewezen effect heeft in de adjuvante setting",
+    "gewicht": 1
+   },
+   {
+    "punt": "Voordeel neoadjuvant: je ziet meteen het effect en de patholoog ziet of er nog viabel tumorweefsel is",
+    "gewicht": 1
+   },
+   {
+    "punt": "Bij adjuvant is de tumor macroscopisch weg en weet je niet of er nog microscopische ziekte is",
+    "gewicht": 1
+   },
+   {
+    "punt": "Concomitante chemoradiotherapie: synergistisch, maar de toxiciteit kan toenemen; niet elk middel is veilig met RT",
+    "gewicht": 1
+   },
+   {
+    "punt": "Onderhoud: chemo verderzetten bij een reeds behaalde respons",
+    "gewicht": 1
+   },
+   {
+    "punt": "Consolidatie: na hoge dosis een lager gedoseerd ander type (bv. hersenlymfoom)",
+    "gewicht": 1
+   },
+   {
+    "punt": "Palliatief: prognose en klachten verbeteren zonder genezing",
+    "gewicht": 1
+   }
+  ],
+  "modelantwoord": "Inductie: vóór een andere therapie, bv. vóór bestraling zodat een kleinere tumor efficiënter bestraald wordt. Neoadjuvant: vóór de operatie, met een therapie die al een bewezen effect heeft in de adjuvante setting. Voordeel neoadjuvant: je ziet meteen het effect en de patholoog ziet of er nog viabel tumorweefsel is. Bij adjuvant is de tumor macroscopisch weg en weet je niet of er nog microscopische ziekte is. Concomitante chemoradiotherapie: synergistisch, maar de toxiciteit kan toenemen; niet elk middel is veilig met RT. Onderhoud: chemo verderzetten bij een reeds behaalde respons. Consolidatie: na hoge dosis een lager gedoseerd ander type (bv. hersenlymfoom). Palliatief: prognose en klachten verbeteren zonder genezing.",
+  "marker": "les",
+  "bron": "H8 › Principes van geneesmiddelen in de oncologie",
+  "teControleren": false,
+  "sectie": "on8-principes-geneesmiddelen-oncologie"
+ },
+ {
+  "id": "on-open-h8-82",
+  "hoofdstuk": 8,
+  "kop": "Receptortyrosinekinasen (RTK) en hun remmers",
+  "vraag": "Wat maakt een goed doelwit voor doelgerichte therapie? Illustreer met BCR-ABL en KIT, en leg uit waarom de aanwezigheid van een afwijking (bv. FGFR in 7 %) niet volstaat.",
+  "punten": 8,
+  "puntenlijst": [
+   {
+    "punt": "Het doelwit is specifiek voor de kanker en essentieel voor haar overleving (overactieve pathway)",
+    "gewicht": 1
+   },
+   {
+    "punt": "Idealiter niet aanwezig in normale cellen: selectief, minder nevenwerkingen",
+    "gewicht": 1
+   },
+   {
+    "punt": "BCR-ABL: fusie-eiwit door t(9;22), constitutief actief, niet in normale cellen",
+    "gewicht": 1
+   },
+   {
+    "punt": "Imatinib bindt de ATP-bindingsplaats; eerste vorm van doelgerichte therapie",
+    "gewicht": 1
+   },
+   {
+    "punt": "KIT: imatinib remt ook c-KIT; de GIST is afhankelijk van de KIT-mutatie en de pil werkt beter dan klassieke chemo",
+    "gewicht": 1
+   },
+   {
+    "punt": "FGFR in 7 % betekent niet dat 7 % geneest: de tumor moet er afhankelijk van zijn",
+    "gewicht": 1
+   },
+   {
+    "punt": "Je moet nagaan of het doelwit een echte driver is (NGS, RNA-sequencing)",
+    "gewicht": 1
+   },
+   {
+    "punt": "Doelgericht betekent niet zonder nevenwerkingen",
+    "gewicht": 1
+   }
+  ],
+  "modelantwoord": "Het doelwit is specifiek voor de kanker en essentieel voor haar overleving (overactieve pathway). Idealiter niet aanwezig in normale cellen: selectief, minder nevenwerkingen. BCR-ABL: fusie-eiwit door t(9;22), constitutief actief, niet in normale cellen. Imatinib bindt de ATP-bindingsplaats; eerste vorm van doelgerichte therapie. KIT: imatinib remt ook c-KIT; de GIST is afhankelijk van de KIT-mutatie en de pil werkt beter dan klassieke chemo. FGFR in 7 % betekent niet dat 7 % geneest: de tumor moet er afhankelijk van zijn. Je moet nagaan of het doelwit een echte driver is (NGS, RNA-sequencing). Doelgericht betekent niet zonder nevenwerkingen.",
+  "marker": "les",
+  "bron": "H8 › Receptortyrosinekinasen (RTK) en hun remmers",
+  "teControleren": false,
+  "sectie": "on8-receptortyrosinekinasen-hun-remmers"
+ },
+ {
+  "id": "on-open-h8-83",
+  "hoofdstuk": 8,
+  "kop": "Hormonale therapie",
+  "vraag": "Bespreek de hormonale therapie van borst- en prostaatkanker volgens de les: werking van tamoxifen en aromataseremmers, hun nevenwerkingen, en de aanpak van androgeendeprivatie met een LHRH-agonist.",
+  "punten": 8,
+  "puntenlijst": [
+   {
+    "punt": "Hormoonreceptorpositieve borstkanker is een indicatie; triple-negatief (geen ER, PR, HER2) niet",
+    "gewicht": 1
+   },
+   {
+    "punt": "Tamoxifen: partieel; het complex bindt nog aan DNA maar cofactoren worden geblokkeerd",
+    "gewicht": 1
+   },
+   {
+    "punt": "Aromataseremmers blokkeren de omzetting van androgenen naar oestrogenen (postmenopauzaal)",
+    "gewicht": 1
+   },
+   {
+    "punt": "± 40 % opvliegers bij anti-oestrogene therapie",
+    "gewicht": 1
+   },
+   {
+    "punt": "Aromataseremmers: artralgie, myalgie, osteoporose; tamoxifen beschermt het bot maar geeft endometriumcarcinoom en trombo-embolie",
+    "gewicht": 1
+   },
+   {
+    "punt": "Chemische castratie verkozen omdat ze reversibel is",
+    "gewicht": 1
+   },
+   {
+    "punt": "LHRH-agonist: eerst flare, dus eerst twee weken anti-androgeen; daarna uitschakeling via feedback",
+    "gewicht": 1
+   },
+   {
+    "punt": "Totale androgeenblokkade = anti-androgeen + LHRH-agonist of -antagonist",
+    "gewicht": 1
+   }
+  ],
+  "modelantwoord": "Hormoonreceptorpositieve borstkanker is een indicatie; triple-negatief (geen ER, PR, HER2) niet. Tamoxifen: partieel; het complex bindt nog aan DNA maar cofactoren worden geblokkeerd. Aromataseremmers blokkeren de omzetting van androgenen naar oestrogenen (postmenopauzaal). ± 40 % opvliegers bij anti-oestrogene therapie. Aromataseremmers: artralgie, myalgie, osteoporose; tamoxifen beschermt het bot maar geeft endometriumcarcinoom en trombo-embolie. Chemische castratie verkozen omdat ze reversibel is. LHRH-agonist: eerst flare, dus eerst twee weken anti-androgeen; daarna uitschakeling via feedback. Totale androgeenblokkade = anti-androgeen + LHRH-agonist of -antagonist.",
+  "marker": "les",
+  "bron": "H8 › Hormonale therapie",
+  "teControleren": false,
+  "sectie": "on8-hormonale-therapie"
+ },
+ {
+  "id": "on-open-h8-84",
+  "hoofdstuk": 8,
+  "kop": "De klassen",
+  "vraag": "Leg uit hoe MGMT de gevoeligheid voor temozolomide bepaalt en hoe folinezuur interageert met methotrexaat en 5-FU.",
+  "punten": 6,
+  "puntenlijst": [
+   {
+    "punt": "Alkylerende middelen alkyleren meestal N7, maar ook O6 van guanine",
+    "gewicht": 1
+   },
+   {
+    "punt": "MGMT is een herstelenzym dat de alkylering op O6 ongedaan maakt",
+    "gewicht": 1
+   },
+   {
+    "punt": "MGMT is een suicide enzyme: het wordt opgebruikt",
+    "gewicht": 1
+   },
+   {
+    "punt": "Bij een gemethyleerde MGMT-promotor wordt geen nieuw MGMT gemaakt: de tumor is gevoeliger, bij glioblastoom betere prognose",
+    "gewicht": 1
+   },
+   {
+    "punt": "Methotrexaat remt DHFR in de foliumzuurcyclus (thymidine-aanmaak)",
+    "gewicht": 1
+   },
+   {
+    "punt": "Folinezuur is niet afhankelijk van DHFR: antidotum van methotrexaat, maar versterkt de werking en toxiciteit van 5-FU",
+    "gewicht": 1
+   }
+  ],
+  "modelantwoord": "Alkylerende middelen alkyleren meestal N7, maar ook O6 van guanine. MGMT is een herstelenzym dat de alkylering op O6 ongedaan maakt. MGMT is een suicide enzyme: het wordt opgebruikt. Bij een gemethyleerde MGMT-promotor wordt geen nieuw MGMT gemaakt: de tumor is gevoeliger, bij glioblastoom betere prognose. Methotrexaat remt DHFR in de foliumzuurcyclus (thymidine-aanmaak). Folinezuur is niet afhankelijk van DHFR: antidotum van methotrexaat, maar versterkt de werking en toxiciteit van 5-FU.",
+  "marker": "les",
+  "bron": "H8 › De klassen",
+  "teControleren": false,
+  "sectie": "on8-klassen"
+ },
+ {
   "id": "on-open-h9-01",
   "hoofdstuk": 9,
   "kop": "Casus: van diagnose tot nazorg (AJ, 45 jaar)",
@@ -4150,5 +4326,273 @@
   "bron": "H9 › Oudere patiënten (geriatrische oncologie)",
   "teControleren": false,
   "sectie": "on9-oudere-patienten"
+ },
+ {
+  "id": "on-open-h10-01",
+  "hoofdstuk": 10,
+  "kop": "Anatomisch versus functioneel",
+  "vraag": "Leg de twee basisonderscheiden in de beeldvorming uit (anatomisch versus functioneel, ioniserend versus niet-ioniserend), telkens met voorbeelden. Waarom combineert men modaliteiten?",
+  "punten": 8,
+  "puntenlijst": [
+   {
+    "punt": "Anatomische beeldvorming toont de structuur: waar, hoe groot, welke vorm, doorgroei (CT, MRI)",
+    "gewicht": 1
+   },
+   {
+    "punt": "Functionele beeldvorming meet metabole, cellulaire of fysiologische processen (PET, fMRI, spectroscopie)",
+    "gewicht": 1
+   },
+   {
+    "punt": "MRI is in de eerste plaats anatomisch maar kan ook functioneel werken",
+    "gewicht": 1
+   },
+   {
+    "punt": "Ioniserende straling maakt elektronen los en beschadigt cel en DNA: Rx, CT, scintigrafie, SPECT, PET",
+    "gewicht": 1
+   },
+   {
+    "punt": "Daarom het ALARA-principe, met voorzichtigheid bij kinderen en zwangeren",
+    "gewicht": 1
+   },
+   {
+    "punt": "Niet-ioniserend: MRI, echografie, endoscopie",
+    "gewicht": 1
+   },
+   {
+    "punt": "Multimodaliteit geeft accurate stadiëring, betere karakterisatie (tumor, inflammatie, fibrose) en gerichte biopsie",
+    "gewicht": 1
+   },
+   {
+    "punt": "Multimodaliteit helpt bij de behandeling en de evaluatie van de therapierespons",
+    "gewicht": 1
+   }
+  ],
+  "modelantwoord": "Anatomische beeldvorming toont de structuur: waar, hoe groot, welke vorm, doorgroei (CT, MRI). Functionele beeldvorming meet metabole, cellulaire of fysiologische processen (PET, fMRI, spectroscopie). MRI is in de eerste plaats anatomisch maar kan ook functioneel werken. Ioniserende straling maakt elektronen los en beschadigt cel en DNA: Rx, CT, scintigrafie, SPECT, PET. Daarom het ALARA-principe, met voorzichtigheid bij kinderen en zwangeren. Niet-ioniserend: MRI, echografie, endoscopie. Multimodaliteit geeft accurate stadiëring, betere karakterisatie (tumor, inflammatie, fibrose) en gerichte biopsie. Multimodaliteit helpt bij de behandeling en de evaluatie van de therapierespons.",
+  "marker": "dia",
+  "bron": "H10 › Anatomisch versus functioneel",
+  "teControleren": false,
+  "sectie": "on10-anatomisch-versus-functioneel"
+ },
+ {
+  "id": "on-open-h10-02",
+  "hoofdstuk": 10,
+  "kop": "PET/CT",
+  "vraag": "Leg het principe van FDG-PET/CT uit: hoe ontstaat het signaal, waarom nemen tumoren FDG op, waarom zit er een CT bij, en wat zijn de valkuilen?",
+  "punten": 8,
+  "puntenlijst": [
+   {
+    "punt": "De tracer bevat een positronstraler (F-18); het positron annihileert met een elektron tot twee fotonen van 511 keV in tegengestelde richting",
+    "gewicht": 1
+   },
+   {
+    "punt": "FDG wordt via GLUT-transporters opgenomen zoals glucose",
+    "gewicht": 1
+   },
+   {
+    "punt": "FDG wordt gefosforyleerd tot FDG-6-fosfaat maar niet verder gemetaboliseerd: trapping",
+    "gewicht": 1
+   },
+   {
+    "punt": "Warburg-effect: zelfs aeroob 85 % pyruvaat naar lactaat, dus grotere glucoseconsumptie",
+    "gewicht": 1
+   },
+   {
+    "punt": "De CT dient voor attenuatiecorrectie en anatomische lokalisatie in dezelfde houding",
+    "gewicht": 1
+   },
+   {
+    "punt": "Valkuil: inflammatoire cellen nemen ook FDG op, dus vals-positief bij ontsteking",
+    "gewicht": 1
+   },
+   {
+    "punt": "Hersenen en hartspier nemen normaal veel FDG op; hersenmetastasen zie je beter met MRI",
+    "gewicht": 1
+   },
+   {
+    "punt": "FDG-opname bewijst geen kanker: PET vervangt geen biopsie",
+    "gewicht": 1
+   }
+  ],
+  "modelantwoord": "De tracer bevat een positronstraler (F-18); het positron annihileert met een elektron tot twee fotonen van 511 keV in tegengestelde richting. FDG wordt via GLUT-transporters opgenomen zoals glucose. FDG wordt gefosforyleerd tot FDG-6-fosfaat maar niet verder gemetaboliseerd: trapping. Warburg-effect: zelfs aeroob 85 % pyruvaat naar lactaat, dus grotere glucoseconsumptie. De CT dient voor attenuatiecorrectie en anatomische lokalisatie in dezelfde houding. Valkuil: inflammatoire cellen nemen ook FDG op, dus vals-positief bij ontsteking. Hersenen en hartspier nemen normaal veel FDG op; hersenmetastasen zie je beter met MRI. FDG-opname bewijst geen kanker: PET vervangt geen biopsie.",
+  "marker": "dia",
+  "bron": "H10 › PET/CT",
+  "teControleren": false,
+  "sectie": "on10-pet-ct"
+ },
+ {
+  "id": "on-open-h10-03",
+  "hoofdstuk": 10,
+  "kop": "Casus long",
+  "vraag": "Een man van 64 jaar, zware roker, heeft een massa rechts hilair op Rx thorax. Beschrijf stap voor stap de beeldvorming en weefselname tot de behandelingskeuze, en verantwoord elke keuze.",
+  "punten": 8,
+  "puntenlijst": [
+   {
+    "punt": "CT thorax-bovenbuik met contrast: waar zit het, hoe groot (bovenbuik voor lever en bijnieren)",
+    "gewicht": 1
+   },
+   {
+    "punt": "FDG-PET/CT: hoe ver, klieren en afstandsmetastasen",
+    "gewicht": 1
+   },
+   {
+    "punt": "EBUS-TBNA van de verdachte mediastinale klier",
+    "gewicht": 1
+   },
+   {
+    "punt": "Biopteer het letsel dat het hoogste stadium bewijst: diagnose én N-stadium in één ingreep",
+    "gewicht": 1
+   },
+   {
+    "punt": "EBUS-TBNA is minder invasief dan mediastinoscopie",
+    "gewicht": 1
+   },
+   {
+    "punt": "Een PET volstaat nooit: FDG-opname is geen bewijs van kanker",
+    "gewicht": 1
+   },
+   {
+    "punt": "MRI van de hersenen vóór curatieve behandeling, want PET ziet de hersenen slecht",
+    "gewicht": 1
+   },
+   {
+    "punt": "Eén onderzoek kan alles veranderen: 16 hersenmetastasen betekent van curatief naar palliatief",
+    "gewicht": 1
+   }
+  ],
+  "modelantwoord": "CT thorax-bovenbuik met contrast: waar zit het, hoe groot (bovenbuik voor lever en bijnieren). FDG-PET/CT: hoe ver, klieren en afstandsmetastasen. EBUS-TBNA van de verdachte mediastinale klier. Biopteer het letsel dat het hoogste stadium bewijst: diagnose én N-stadium in één ingreep. EBUS-TBNA is minder invasief dan mediastinoscopie. Een PET volstaat nooit: FDG-opname is geen bewijs van kanker. MRI van de hersenen vóór curatieve behandeling, want PET ziet de hersenen slecht. Eén onderzoek kan alles veranderen: 16 hersenmetastasen betekent van curatief naar palliatief.",
+  "marker": "dia",
+  "bron": "H10 › Casus long",
+  "teControleren": false,
+  "sectie": "on10-casus-long"
+ },
+ {
+  "id": "on-open-h10-04",
+  "hoofdstuk": 10,
+  "kop": "Tissue is the issue: interventionele diagnostiek",
+  "vraag": "'Tissue is the issue.' Leg uit waarom weefsel nodig blijft, welke drie vragen het weefsel beantwoordt, en hoe je de biopsietechniek kiest per letsel (met voorbeelden).",
+  "punten": 8,
+  "puntenlijst": [
+   {
+    "punt": "Beeldvorming toont een letsel, weefsel geeft de diagnose; geen behandeling zonder histologische diagnose behalve uitzonderlijk",
+    "gewicht": 1
+   },
+   {
+    "punt": "Wat is het: histologie en cytologie, goed- of kwaadaardig, tumortype",
+    "gewicht": 1
+   },
+   {
+    "punt": "Hoe agressief: histologische graad, proliferatie (Ki-67), pTNM",
+    "gewicht": 1
+   },
+   {
+    "punt": "Welke behandeling: moleculaire merkers (long EGFR, ALK, PD-L1; colon RAS, MMR/MSI; borst ER, PR, HER2)",
+    "gewicht": 1
+   },
+   {
+    "punt": "FNA geeft cellen voor cytologie; core needle geeft een weefselcilinder voor histologie en moleculair",
+    "gewicht": 1
+   },
+   {
+    "punt": "Knobbel in de borst: echogeleide naaldbiopsie; mediastinale klier: EBUS-TBNA",
+    "gewicht": 1
+   },
+   {
+    "punt": "Perifere longnodule: CT-geleide naaldbiopsie (long = lucht, geen echo)",
+    "gewicht": 1
+   },
+   {
+    "punt": "Verdacht pigmentletsel: excisiebiopsie; grote wekedelentumor: incisiebiopsie in een expertisecentrum; oksel: sentinelklierbiopsie",
+    "gewicht": 1
+   }
+  ],
+  "modelantwoord": "Beeldvorming toont een letsel, weefsel geeft de diagnose; geen behandeling zonder histologische diagnose behalve uitzonderlijk. Wat is het: histologie en cytologie, goed- of kwaadaardig, tumortype. Hoe agressief: histologische graad, proliferatie (Ki-67), pTNM. Welke behandeling: moleculaire merkers (long EGFR, ALK, PD-L1; colon RAS, MMR/MSI; borst ER, PR, HER2). FNA geeft cellen voor cytologie; core needle geeft een weefselcilinder voor histologie en moleculair. Knobbel in de borst: echogeleide naaldbiopsie; mediastinale klier: EBUS-TBNA. Perifere longnodule: CT-geleide naaldbiopsie (long = lucht, geen echo). Verdacht pigmentletsel: excisiebiopsie; grote wekedelentumor: incisiebiopsie in een expertisecentrum; oksel: sentinelklierbiopsie.",
+  "marker": "dia",
+  "bron": "H10 › Tissue is the issue: interventionele diagnostiek",
+  "teControleren": false,
+  "sectie": "on10-tissue-is-the-issue"
+ },
+ {
+  "id": "on-open-h10-05",
+  "hoofdstuk": 10,
+  "kop": "Screening: kanker of niet, screenen of niet?",
+  "vraag": "Bespreek longkankerscreening met beeldvorming aan de hand van PLCO en NELSON: wat werd vergeleken, wat was het resultaat, waarom verschillen ze, en wat zijn de kosten van screening?",
+  "punten": 8,
+  "puntenlijst": [
+   {
+    "punt": "PLCO: hoogrisicopopulatie, 154 901 deelnemers, Rx thorax versus gewone zorg",
+    "gewicht": 1
+   },
+   {
+    "punt": "PLCO: geen overlevingswinst",
+    "gewicht": 1
+   },
+   {
+    "punt": "NELSON: hoogrisico (30 pakjaren), 15 789 deelnemers, CT met volumetrie versus gewone zorg",
+    "gewicht": 1
+   },
+   {
+    "punt": "NELSON: wel overlevingswinst",
+    "gewicht": 1
+   },
+   {
+    "punt": "Het verschil zit in de techniek: Rx (2D, slecht contrast) is te laat, low-dose CT (3D) vindt de tumor vroeg genoeg",
+    "gewicht": 1
+   },
+   {
+    "punt": "Kost: vals-positieven (veel noduli, extra onderzoeken, angst)",
+    "gewicht": 1
+   },
+   {
+    "punt": "Kost: overdiagnose van tumoren die nooit klachten zouden geven",
+    "gewicht": 1
+   },
+   {
+    "punt": "Kost: straling, kost en capaciteit; wie selecteer je en hoe vaak?",
+    "gewicht": 1
+   }
+  ],
+  "modelantwoord": "PLCO: hoogrisicopopulatie, 154 901 deelnemers, Rx thorax versus gewone zorg. PLCO: geen overlevingswinst. NELSON: hoogrisico (30 pakjaren), 15 789 deelnemers, CT met volumetrie versus gewone zorg. NELSON: wel overlevingswinst. Het verschil zit in de techniek: Rx (2D, slecht contrast) is te laat, low-dose CT (3D) vindt de tumor vroeg genoeg. Kost: vals-positieven (veel noduli, extra onderzoeken, angst). Kost: overdiagnose van tumoren die nooit klachten zouden geven. Kost: straling, kost en capaciteit; wie selecteer je en hoe vaak?.",
+  "marker": "dia",
+  "bron": "H10 › Screening: kanker of niet, screenen of niet?",
+  "teControleren": false,
+  "sectie": "on10-screening-kanker-of-niet"
+ },
+ {
+  "id": "on-open-h10-06",
+  "hoofdstuk": 10,
+  "kop": "Hoeveel straling?",
+  "vraag": "Vergelijk de stralingsdosis van Rx thorax, CT thorax en FDG-PET/CT met elkaar en met de natuurlijke achtergrondstraling. Welk principe volgt hieruit, en welke onderzoeken geven geen ioniserende straling?",
+  "punten": 6,
+  "puntenlijst": [
+   {
+    "punt": "Rx thorax ≈ 0,1 mSv, ± 10 dagen achtergrond, zoals een vlucht Brussel–New York heen en terug",
+    "gewicht": 1
+   },
+   {
+    "punt": "CT thorax ≈ 5–7 mSv, ± 2 jaar achtergrond, ± 50–70 Rx thorax",
+    "gewicht": 1
+   },
+   {
+    "punt": "FDG-PET/CT ≈ 20–25 mSv, ± 8 jaar achtergrond",
+    "gewicht": 1
+   },
+   {
+    "punt": "Natuurlijke achtergrondstraling in België ± 2,5–3 mSv per jaar",
+    "gewicht": 1
+   },
+   {
+    "punt": "Ioniserende straling beschadigt cel en DNA: ALARA, zeker bij kinderen en zwangeren",
+    "gewicht": 1
+   },
+   {
+    "punt": "Echo, MRI en endoscopie geven geen ioniserende straling",
+    "gewicht": 1
+   }
+  ],
+  "modelantwoord": "Rx thorax ≈ 0,1 mSv, ± 10 dagen achtergrond, zoals een vlucht Brussel–New York heen en terug. CT thorax ≈ 5–7 mSv, ± 2 jaar achtergrond, ± 50–70 Rx thorax. FDG-PET/CT ≈ 20–25 mSv, ± 8 jaar achtergrond. Natuurlijke achtergrondstraling in België ± 2,5–3 mSv per jaar. Ioniserende straling beschadigt cel en DNA: ALARA, zeker bij kinderen en zwangeren. Echo, MRI en endoscopie geven geen ioniserende straling.",
+  "marker": "dia",
+  "bron": "H10 › Hoeveel straling?",
+  "teControleren": false,
+  "sectie": "on10-hoeveel-straling"
  }
 ]

@@ -50,7 +50,7 @@
          "S. Pirenne (met Marcelis)"
         ],
         [
-         "*(les 6: beeldvorming en radionucliden, M. Lambrecht: geen materiaal beschikbaar, zie Z3)*",
+         "H10 Beeldvorming in de oncologie *(staat achteraan, hoort logisch hier)*",
          "6",
          "M. Lambrecht"
         ],
@@ -94,7 +94,7 @@
       },
       {
        "t": "p",
-       "tekst": "**Hoe is de tekst opgebouwd?** Elk hoofdstuk begint bij het **principe**, gaat dan naar het **mechanisme** en eindigt bij de **klinische toepassing**. Waar de docent een dia als **studietip** aanduidde (bij pathologie, hallmarks 2 en radiotherapie), staat dat in de kop. Wat de docent in de les zei en niet op de dia's staat, is aangeduid met *(les)*. Hoofdstukken waarvoor er geen opname bestaat, zijn uitsluitend op de dia's (inclusief de notities onder de dia's) gebouwd; welke dat zijn staat in Z3. Transcriptiefouten uit de opnames (spraakherkenning) zijn gecorrigeerd met de dia's en de logica.",
+       "tekst": "**Hoe is de tekst opgebouwd?** **H10 (beeldvorming in de oncologie) hoort bij les 6** en komt **logisch na H5**: de beeldvorming toont een letsel en wijst de weg naar het weefsel, de pathologie stelt de diagnose. Het staat achteraan omdat de dia's pas later beschikbaar waren en de andere hoofdstukken hun nummer houden. Elk hoofdstuk begint bij het **principe**, gaat dan naar het **mechanisme** en eindigt bij de **klinische toepassing**. Waar de docent een dia als **studietip** aanduidde (bij pathologie, hallmarks 2 en radiotherapie), staat dat in de kop. Wat de docent in de les zei en niet op de dia's staat, is aangeduid met *(les)*. Hoofdstukken waarvoor er geen opname bestaat, zijn uitsluitend op de dia's (inclusief de notities onder de dia's) gebouwd; welke dat zijn staat in Z3. Transcriptiefouten uit de opnames (spraakherkenning) zijn gecorrigeerd met de dia's en de logica.",
        "m": [
         "les"
        ]
@@ -2661,6 +2661,13 @@
       {
        "t": "p",
        "tekst": "*Garbage in, garbage out:* een goede diagnose vergt **goed weefsel én goede klinische en radiologische gegevens** (aanvraagformulier). **Elk type onderzoek heeft indicaties en beperkingen: vraag bij twijfel advies aan de patholoog, vóór de staalname.** Een aspecifiek histologisch beeld vraagt goede beeldvorming (bv. kraakbeentumor: goed- of kwaadaardig kan je niet zonder radiologie)."
+      },
+      {
+       "t": "p",
+       "tekst": "*(dia)* Hoe de **beeldvorming** de weg wijst naar het weefsel (welk letsel biopteer je, en met welke techniek: echogeleide of CT-geleide naaldbiopsie, EBUS-TBNA, endoscopische biopsie, excisiebiopsie, sentinelklier), staat in **H10** (les 6, M. Lambrecht), dat logisch na dit hoofdstuk komt. De regel daar: **biopteer het letsel dat het hoogste stadium bewijst**, en **geen behandeling zonder histologische diagnose**.",
+       "m": [
+        "dia"
+       ]
       }
      ]
     },
@@ -3584,7 +3591,7 @@
       {
        "t": "callout",
        "soort": "letop",
-       "tekst": "radiogolven van een MRI-toestel zijn **niet** ioniserend; X-stralen van een CT-scan en γ-stralen van kobalt-60 wel.",
+       "tekst": "radiogolven van een MRI-toestel zijn **niet** ioniserend; X-stralen van een CT-scan en γ-stralen van kobalt-60 wel. Welke **beeldvormende onderzoeken** ioniserend zijn, het **ALARA-principe** en de **stralingsdosis** van Rx, CT en PET/CT staan in **H10**.",
        "m": [
         "letop"
        ]
@@ -4236,7 +4243,7 @@
       },
       {
        "t": "p",
-       "tekst": "**Theranostiek** = *zie wat je behandelt, behandel wat je ziet*: (1) **zien:** PET met een **Ga-68- of F-18-ligand**: heeft de tumor het doelwit?; (2) **behandelen:** hetzelfde ligand met **Lu-177 of Ac-225**; (3) **controleren:** SPECT na therapie en PET voor respons. Voorbeeld: twee patiënten met een neuro-endocriene tumor en Ga-68-DOTATATE: bij de patiënt zonder opname heeft therapie geen zin, bij de patiënt met sterke opname geef je Lu-177-DOTATATE. *Voordelen:* diagnostiek en therapie in één platform, hoge therapeutische efficiëntie, sterk gepersonaliseerd. *Nadelen:* **niet voor elke tumor** (je hebt een doelwit nodig), **radioactieve bron: isolatie** (patiënt radioactief, secreties moeten opgevangen worden), **beenmergtoxiciteit, droge mond** (opname in de speekselklieren), misselijkheid. De patiënt is **dus bij radionuclidentherapie wel radioactief; bij uitwendige RT en (meestal) brachytherapie niet** (tijdelijk of bij permanente implantaten beperkt)."
+       "tekst": "**Theranostiek** = *zie wat je behandelt, behandel wat je ziet*: (1) **zien:** PET met een **Ga-68- of F-18-ligand**: heeft de tumor het doelwit?; (2) **behandelen:** hetzelfde ligand met **Lu-177 of Ac-225**; (3) **controleren:** SPECT na therapie en PET voor respons. Het principe van **PET** (annihilatie, FDG), **SPECT** en de diagnostische **radionucliden** (F-18, Tc-99m, Ga-68) staat in **H10**. Voorbeeld: twee patiënten met een neuro-endocriene tumor en Ga-68-DOTATATE: bij de patiënt zonder opname heeft therapie geen zin, bij de patiënt met sterke opname geef je Lu-177-DOTATATE. *Voordelen:* diagnostiek en therapie in één platform, hoge therapeutische efficiëntie, sterk gepersonaliseerd. *Nadelen:* **niet voor elke tumor** (je hebt een doelwit nodig), **radioactieve bron: isolatie** (patiënt radioactief, secreties moeten opgevangen worden), **beenmergtoxiciteit, droge mond** (opname in de speekselklieren), misselijkheid. De patiënt is **dus bij radionuclidentherapie wel radioactief; bij uitwendige RT en (meestal) brachytherapie niet** (tijdelijk of bij permanente implantaten beperkt)."
       },
       {
        "t": "p",
@@ -4330,7 +4337,7 @@
      "blokken": [
       {
        "t": "p",
-       "tekst": "*Docent: prof. P. Clement (coördinator van het vak). Bronnen: de dia's van **les 10** (inleiding, chemotherapie, doelgerichte, hormonale en immuuntherapie; geen opname) en **les 11** (beoordeling van de hoofddoelstellingen, nevenwerkingen en supportieve therapie; de les begint bij de ongeconjugeerde antistoffen), plus de opname van les 11 (transcript door spraakherkenning; één stuk met een herhaalde zin is weggelaten). De docent zegt tijdens de les herhaaldelijk dat je **lijsten (producten, graderingen, doseringen) niet van buiten moet kennen**: \"niemand kent dat van buiten\". Wat telt: de principes, de logica per klasse en de typevoorbeelden. Voorbeelden van producten komen uit de dia's; je hoeft ze niet allemaal te kennen, maar de **vetgedrukte typevoorbeelden** wel.*"
+       "tekst": "*Docent: prof. P. Clement (coördinator van het vak). Bronnen: de dia's van **les 10** (inleiding, chemotherapie, doelgerichte, hormonale en immuuntherapie; geen opname) en **les 11** (beoordeling van de hoofddoelstellingen, nevenwerkingen en supportieve therapie; de les begint bij de ongeconjugeerde antistoffen), plus de opnames van les 10 en les 11 (transcript door spraakherkenning; in les 11 is één stuk met een herhaalde zin weggelaten). De opname van les 10 loopt van de inleiding tot de humanisatie van de monoclonale antistoffen; de rest van het deck (antistoffen, checkpointremmers, CAR-T) werd in les 11 behandeld. De docent zegt tijdens de les herhaaldelijk dat je **lijsten (producten, graderingen, doseringen) niet van buiten moet kennen**: \"niemand kent dat van buiten\". Wat telt: de principes, de logica per klasse en de typevoorbeelden. Voorbeelden van producten komen uit de dia's; je hoeft ze niet allemaal te kennen, maar de **vetgedrukte typevoorbeelden** wel.*"
       }
      ]
     },
@@ -4340,7 +4347,28 @@
      "blokken": [
       {
        "t": "p",
+       "tekst": "*(les)* **Waarom dit in een apart vak?** Het is eigenlijk farmacologie, maar door de eigenheid van de oncologie wordt het niet in de leerlijn farmacologie gegeven. Tot ongeveer **125 jaar geleden** was **chirurgie** de enige behandeling; dan kwam de **radiotherapie** (Pierre en Marie Curie, samen met de röntgendiagnostiek), na de **Tweede Wereldoorlog** de eerste chemotherapie, **doelgerichte therapie** als concept in de jaren '80 maar in de kliniek pas in de **jaren '90**, en **immuuntherapie** pas de laatste **10–15 jaar**. Het onderscheid tussen de klassen is **soms arbitrair**: **hormonale therapie** is eigenlijk ook een zeer doelgerichte therapie, en **monoclonale antistoffen** zitten tussen doelgerichte therapie en immuuntherapie in.",
+       "m": [
+        "les"
+       ]
+      },
+      {
+       "t": "p",
        "tekst": "**Evolutie van de strategie.** Het geneesmiddelenarsenaal groeide in drie golven: (1) **cytotoxische chemotherapie** (vaak door toeval ontdekt: *serendipiteit*), (2) **\"doelgerichte\" therapie** (hormonale therapie, monoclonale antistoffen, kleine moleculen) dankzij **DNA-sequencing van mutaties** (oncogenen, tumorsuppressorgenen, zie H3), (3) **immuuntherapie**. In het ziekteverloop schuift de nadruk van **curatieve therapie** naar **palliatieve therapie**, met daaronder altijd **supportieve zorg**; de **palliatieve zorg** neemt toe naarmate de ziekte evolueert, tot de terminale fase."
+      },
+      {
+       "t": "p",
+       "tekst": "*(les)* **Serendipiteit, het voorbeeld van cisplatine.** Een onderzoeker die naar iets anders zocht, gebruikte een **platina-elektrode** in een oplossing met ammoniumchloride (men dacht dat platina chemisch inert was). Het platina loste op en vormde **cisplatine**; de **bacteriën** in het experiment **bleven leven en groeien, maar deelden niet meer**. Zo ontdekte men een middel tegen delende cellen, en daarna tegen kankercellen. **Doelgerichte therapie** ontstond daarentegen niet door toeval, maar uit **kennis van de biologie van kanker** (oncogenen, tumorsuppressorgenen, overlevingsmechanismen): men zocht gericht naar moleculaire aangrijpingspunten.",
+       "m": [
+        "les"
+       ]
+      },
+      {
+       "t": "p",
+       "tekst": "*(les)* **De fasen in het traject van de patiënt** (belangrijk als achtergrond, want elk middel wordt met een specifiek doel gegeven). **Genezing** gebeurt grotendeels door **chirurgie** en ook **radiotherapie**; chemotherapie is maar in een **kleiner aantal gevallen** zelf curatief. **Supportieve therapie** maakt behandelingen draaglijker (anti-emetica tegen misselijkheid en braken, een bloedtransfusie, tijdelijk kunstmatige voeding). Daarna is er een **scharniermoment** van curatieve naar palliatieve intentie (of een patiënt presenteert zich meteen met een ongeneeslijke ziekte). **Palliatieve therapie** bestrijdt nog **de ziekte zelf** zonder te kunnen genezen en kan het **leven verlengen**; **palliatieve zorg** richt zich niet meer op het mechanisme van de kanker maar op **symptoomcontrole en comfort**; **terminale zorg** is de zorg in de **laatste dagen**. Kanker wordt nog sterk geassocieerd met ongeneeslijkheid, wat **in vele gevallen niet meer klopt**.",
+       "m": [
+        "les"
+       ]
       },
       {
        "t": "p",
@@ -4348,13 +4376,52 @@
       },
       {
        "t": "p",
+       "tekst": "*(les)* **Wat betekenen die termen?**",
+       "m": [
+        "les"
+       ]
+      },
+      {
+       "t": "ul",
+       "items": [
+        "**Inductiechemotherapie:** gegeven **vóór een andere therapie**, bv. vóór bestraling: een **kleinere tumor** wordt **efficiënter bestraald**.",
+        "**Neoadjuvante chemotherapie:** een vorm van inductie vóór de operatie, met een therapie die **al een bewezen effect heeft in de adjuvante setting** (bv. hoogrisicoborstkanker). Bijkomend **voordeel**: je **ziet meteen het effect** (de tumor krimpt; bij de operatie kan de patholoog nagaan of er nog **viabel tumorweefsel** is). Bij adjuvante chemo kan dat niet, want de tumor is dan macroscopisch weg en je weet niet of er nog microscopische ziekte is. Neoadjuvant geef je enkel een **zeer efficiënte** therapie die **veilig** kan.",
+        "**Concomitante chemoradiotherapie:** beide hebben een antitumoraal effect én werken **synergistisch** (de chemo versterkt de bestraling), maar de **toxiciteit kan toenemen**; sommige middelen zijn daarom **niet veilig** samen met radiotherapie.",
+        "**Onderhoudschemotherapie:** verderzetten van chemo bij een **reeds behaalde respons**.",
+        "**Consolidatiechemotherapie:** bv. bij een **hersenlymfoom** eerst hoge dosis chemo, daarna een **lager gedoseerd ander type** als consolidatie.",
+        "**Palliatieve chemotherapie:** prognose en klachten verbeteren zonder genezing te verwachten (een groot deel van de praktijk)."
+       ]
+      },
+      {
+       "t": "p",
+       "tekst": "*(les)* Schema's krijgen **letterwoorden** naar de middelen in de \"cocktail\", bv. **ABVD** (Adriamycine, Bleomycine, Vinblastine, Dacarbazine) bij Hodgkin: **\"dat hoeft u allemaal niet te kennen\"**.",
+       "m": [
+        "les"
+       ]
+      },
+      {
+       "t": "p",
        "tekst": "**Wat chemotherapie is.** Middelen **gericht tegen snel delende cellen**, meestal via **DNA-schade en apoptose**, **niet selectief voor kankercellen**. Waarom werkt dat toch? **Gezonde prolifererende cellen hebben betere herstelmechanismen** dan tumorcellen (zie H7: repair). Daarom geeft men chemotherapie in **cycli** (duur afhankelijk van herstel van het beenmerg en de slijmvliezen) en kan je **monotherapie** of **combinatiechemotherapie** geven (synergisme en **verschillende nevenwerkingsprofielen** zodat dosissen niet overlappen). Indicaties: nagenoeg **alle hematologische en solide tumoren**; uitzonderingen: **goedaardige tumoren** en **primair resistente tumoren**. Chemotherapie wordt geleidelijk vervangen door minder toxische alternatieven (bv. immuuntherapie). Toediening: per os, **intraveneus** (ambulant in daghospitalisatie), perifere of verblijfskatheter (poort), intra-arterieel, intracavitair, topisch, perfusie van lidmaat of lever (zie H6)."
+      },
+      {
+       "t": "p",
+       "tekst": "*(les)* Bij **combinaties** speelt ook mee dat sommige schema's **heel specifiek zijn voor een bepaald type kanker** en minder of niet werken bij een ander. **Notoir resistente solide tumoren** zijn bv. het **niercelcarcinoom** en het **melanoom**. Chemo wordt vandaag ook gecombineerd met immuuntherapie en doelgerichte therapie. *Toediening in de les:* **per os is de minderheid**, de meeste chemo gaat **intraveneus**; een **verblijfskatheter** omdat **extravasatie** via een perifere ader ernstige letsels kan geven; **intra-arterieel** (uitzonderlijk) voor een **hogere concentratie in het doelorgaan**; **intracavitair** bv. **intraperitoneaal bij ovariumcarcinoom**; **topisch** als crème of zalf bij **huidkanker**; **geïsoleerde perfusie** van een lidmaat met hoge dosis, zonder dat de rest van het lichaam het product krijgt; bij de **lever**: hoge dosis via de **a. hepatica**, een **ballon in de v. cava**, en het bloed wordt **gefilterd** voor het teruggaat naar de patiënt.",
+       "m": [
+        "les"
+       ]
       },
       {
        "t": "p",
        "tekst": "**Algemene principes** *(dia)*: (1) lokale therapie verdient de voorkeur zolang de ziekte niet systemisch uitgezaaid is; (2) wees bewust van de **detectielimieten van staging** (zie H1/H6); (3) **curatie vereist 100 % maligne celdood** (*total cell kill*); (4) **prognose én levenskwaliteit** (de twee hoofddoelstellingen) moeten beide meegenomen worden.",
        "m": [
         "dia"
+       ]
+      },
+      {
+       "t": "p",
+       "tekst": "*(les)* Chemotherapie gebruik je **in de regel** wanneer de ziekte **uitgezaaid** is (uitzondering: de adjuvante setting); zonder metastasen heeft lokale therapie de voorkeur. De technieken om metastasen op te sporen zijn sterk verbeterd (zie H10), maar **\"het is niet omdat we iets niet zien dat het er niet is\"**. De studie-eindpunten zijn rechtstreeks of onrechtstreeks afgestemd op de twee hoofddoelstellingen, en je zoekt altijd een **evenwicht**: als je een patiënt **kan genezen**, ben je bereid **meer nevenwerkingen** te aanvaarden.",
+       "m": [
+        "les"
        ]
       }
      ]
@@ -4395,10 +4462,27 @@
        ]
       },
       {
-       "t": "p",
-       "tekst": "**De therapeutische index** = **maximaal getolereerde dosis / minimaal effectieve dosis** (voor chemotherapie smal: ± 1). *(dia)*",
+       "t": "callout",
+       "soort": "letop",
+       "tekst": "*(les)* de transcriptie schrijft \"theorie van Ringuk\": het gaat om **Hryniuk** (dosisintensiteit), zoals op de dia.",
        "m": [
-        "dia"
+        "les",
+        "letop"
+       ]
+      },
+      {
+       "t": "p",
+       "tekst": "*(les)* **Uitleg bij de modellen.** Het oudste model (**Skipper-Schabel-Wilcox**) gaat uit van een **constante verdubbelingstijd** en een **constante celdood**; in de praktijk klopt dat niet helemaal, vandaar **Norton-Simon** (**Gompertz-groei**: naarmate de tumor groter wordt, neemt de groeisnelheid relatief af). Op een **normale (niet-logaritmische) schaal** is de curve van een onbehandelde tumor toch grotendeels **exponentieel** en remt ze pas af als de tumor **heel groot** wordt. **Hryniuk:** dezelfde dosis in **kortere tijd** (hogere dosisintensiteit), of een hogere dosis bij gelijk interval, werkt beter; daarom zocht men bij de ontwikkeling van chemo naar de **maximaal verdragen dosis**, en daarop steunen **hoge-dosischemotherapie** en **dose-dense regimens** (korter interval tussen de cycli, mogelijk dankzij **hematologische groeifactoren**). **Goldie-Coldman:** dat een kleine tumor beter te genezen is, ziet men ook in de **radiotherapie**.",
+       "m": [
+        "les"
+       ]
+      },
+      {
+       "t": "p",
+       "tekst": "**De therapeutische index** = **maximaal getolereerde dosis / minimaal effectieve dosis** (voor chemotherapie smal: ± 1). *(dia)* *(les)* Die index **wordt kleiner naarmate de ontwikkeling vordert**: in preklinische modellen liggen werkzame en toxische dosis nog ver uit elkaar, in diermodellen minder (relatief meer concentratie nodig voor effect, minder voor toxiciteit), en **bij de mens nog minder**.",
+       "m": [
+        "dia",
+        "les"
        ]
       }
      ]
@@ -4409,11 +4493,32 @@
      "blokken": [
       {
        "t": "p",
-       "tekst": "**Geschiedenis.** *Yperiet of mosterdgas* → **1942** eerste chemotherapie (**mustine**, stikstofmosterd; gericht tegen prolifererende cellen). **Sydney Farber** (1947): **antifolaten** (aminopterine) gaven tijdelijke remissies bij acute leukemie bij kinderen (zij verergerden de \"acceleratie\" van de ziekte bij foliumzuurtoediening)."
+       "tekst": "**Geschiedenis.** *Yperiet of mosterdgas* (*(les)* in de Eerste Wereldoorlog door de Duitsers voor het eerst gebruikt in **Ieper**, vandaar de naam) → **1942** eerste chemotherapie (**mustine**, stikstofmosterd; gericht tegen prolifererende cellen). **Sydney Farber** (1947): **antifolaten** (aminopterine) gaven tijdelijke remissies bij acute leukemie bij kinderen (zij verergerden de \"acceleratie\" van de ziekte bij foliumzuurtoediening).",
+       "m": [
+        "les"
+       ]
       },
       {
        "t": "p",
-       "tekst": "**Celcyclus en chemotherapie.** Cellen in **G0 (rustfase) worden niet getroffen**. Cyclus: **G1** (voorbereiding DNA-synthese, 18–30 u), **S** (kopie van het DNA, 18–20 u), **G2** (voorbereiding mitose, 2–10 u), **M** (mitose, 30–60 min). Sommige middelen werken **celcyclusspecifiek** (bv. antimetabolieten in de S-fase, microtubuliremmers in M), andere **niet-specifiek** (alkylerende middelen)."
+       "tekst": "**Celcyclus en chemotherapie.** Cellen in **G0 (rustfase) worden niet getroffen**. Cyclus: **G1** (voorbereiding DNA-synthese, 18–30 u), **S** (kopie van het DNA, 18–20 u), **G2** (voorbereiding mitose, 2–10 u), **M** (mitose, 30–60 min). Sommige middelen werken **celcyclusspecifiek** (bv. antimetabolieten in de S-fase, microtubuliremmers in M), andere **niet-specifiek** (alkylerende middelen). *(les)* Per fase: **hormonale therapie** in **G1**, **antimetabolieten** in **S** (ze grijpen rechtstreeks in op de DNA-synthese), **topo-isomeraseremmers** in **G2**, **microtubuliremmers** in **M**.",
+       "m": [
+        "les"
+       ]
+      },
+      {
+       "t": "p",
+       "tekst": "*(les)* **Waarom in cycli?** Normale cellen herstellen beter, en cellen in **G0** lopen minder schade op. Het **interval** hangt af van het schema: sommige schema's zijn **wekelijks**, andere vragen **zes weken** omdat het herstel van bv. de **hematopoëse** zo lang duurt. Ook de verdeling verschilt (bv. twee middelen samen om de drie weken, of de helft van de dosis op dag 1 en de andere helft op dag 8, dan een week pauze); studies zoeken de **hoogste effectiviteit voor de laagste toxiciteit**.",
+       "m": [
+        "les"
+       ]
+      },
+      {
+       "t": "p",
+       "tekst": "**Het concept van progressie** *(dia)*: **groei van gekende letsels** of **nieuwe letsels**. *(les)* Bij een **gemengde respons** worden sommige letsels kleiner en andere groter (of er komen nieuwe bij): **bij chemotherapie beschouw je een gemengde respons als ziekteprogressie**. Bij **responding resistance** worden de letsels wel kleiner, maar de tumor **begint al opnieuw te groeien** op het moment dat de normale cellen hersteld zijn en je de volgende cyclus kan geven.",
+       "m": [
+        "dia",
+        "les"
+       ]
       },
       {
        "t": "figuur",
@@ -4476,6 +4581,24 @@
        ]
       },
       {
+       "t": "p",
+       "tekst": "*(les)* **Uitleg bij de klassen.**",
+       "m": [
+        "les"
+       ]
+      },
+      {
+       "t": "ul",
+       "items": [
+        "**Alkylerende middelen** (de oudste): de alkylgroep (bv. een methylgroep) gaat meestal op **N7**, maar kan ook op **O6 van guanine**. Dat laatste is van belang voor de **predictie**: **MGMT** (*O⁶-methylguanine-methyltransferase*) is een **herstelenzym** dat de alkylering ongedaan maakt, en het is een **\"suicide enzyme\"**: het wordt **opgebruikt** als het zijn werk doet. Is de **MGMT-promotor gemethyleerd** (een normaal biologisch silencingproces, vaak op cytosine, los van de chemo), dan wordt er **geen nieuw MGMT** gemaakt en is de tumor **gevoeliger** voor temozolomide; bij **glioblastoom** is de prognose dan beter.",
+        "**Antimetabolieten:** terug naar **Farber** en de **foliumzuurcyclus**, nodig voor de aanmaak van **thymidine**. **5-FU** (een analoog van **uracil**) remt **thymidylaatsynthase**; **methotrexaat** (lijkt sterk op foliumzuur: een hydroxylgroep vervangen door een aminogroep en een gemethyleerd stikstofatoom) remt zeer selectief **dihydrofolaatreductase (DHFR)**; **pemetrexed** remt meerdere enzymatische stappen. **Folinezuur** is niet afhankelijk van DHFR en is daarom het **antidotum van methotrexaat**, maar het **versterkt** omgekeerd **de werking (en toxiciteit) van 5-FU**. De **purine-analogen** worden **in het DNA ingebouwd** en geven foute codes.",
+        "**Topo-isomeraseremmers:** chemo is lang niet altijd \"chemisch\": veel middelen zijn **gifstoffen uit planten**. **Topo-isomerase I** maakt bij **supercoiling** een **enkelstrengsbreuk** en sluit die daarna weer; **topo II** maakt **dubbelstrengsbreuken**. Camptothecines (topo I), podofyllotoxines (etoposide, teniposide; topo II); **doxorubicine** is onder andere ook een topo-II-remmer.",
+        "**Microtubuliremmers:** verstoren de **spoelfiguur** bij de mitose. **Vincristine** komt uit ***Vinca rosea***; **halichondrines** (eribuline) uit een **spons** (*Halichondria okadai*); **taxanen** uit de **taxus** (*Taxus baccata*, de Europese taxus; volgens de les worden docetaxel en paclitaxel uit de Amerikaanse taxus gewonnen). Vandaag worden ze **synthetisch** gemaakt.",
+        "**Antitumorale antibiotica:** paradoxaal genoeg **uit bacteriën** (meestal ***Streptomyces***); grote moleculen met complexe, **soms nog niet volledig begrepen** werking. **Doxorubicine** (het typevoorbeeld) is **rood** gekleurd, **mitoxantron** (synthetisch) **blauw**. Doxorubicine werkt via **topo-II-remming, directe DNA-schade, remming van de DNA-synthese** en remming van enzymen zoals **prolyl-4-hydroxylase** (belangrijk voor collageen).",
+        "**DNA-bindende middelen:** **actinomycine D** (uit *Actinomyces*) en **trabectedine** (uit een **zakpijpsoort uit de Caraïben**)."
+       ]
+      },
+      {
        "t": "callout",
        "soort": "letop",
        "tekst": "de indeling is een **geheugensteun voor het mechanisme**, niet het examenprogramma; weet **per klasse één mechanisme en één typevoorbeeld** (bv. cisplatine: crosslinks in het DNA; 5-FU: antimetaboliet; doxorubicine: topo-II en cardiotoxisch; paclitaxel: microtubuli stabiliseren; vincristine: microtubuli destabiliseren).",
@@ -4495,18 +4618,52 @@
       },
       {
        "t": "p",
+       "tekst": "*(les)* **Wat maakt een goede doelgerichte therapie?** Een doelwit dat **specifiek** is voor de kanker en **essentieel** voor haar overleving (de pathway moet **overactief** zijn), en dat idealiter **niet aanwezig is in normale cellen**: dan tref je de tumorcel selectief, met minder nevenwerkingen. Het **\"paard van Troje\"**: een antistof tegen een tumorspecifiek membraaneiwit, gekoppeld aan een cytotoxisch middel, brengt dat middel **enkel in de kankercel** (ADC, zie verder). *In de praktijk* is niet elke doelgerichte therapie zo selectief, en werkt de strategie vooral bij kankers met **één typisch mechanisme** en weinig andere mutaties. De **frequentste kankers** hebben **veel heterogene processen** tegelijk en **secundaire mutaties** (secundaire resistentie), waardoor één pathway onderbreken **niet werkt of niet blijft werken**.",
+       "m": [
+        "les"
+       ]
+      },
+      {
+       "t": "p",
        "tekst": "**Twee grote families:**"
       },
       {
        "t": "ul",
        "items": [
-        "**\"Small molecules\"** (kleine moleculen, per os): **tyrosinekinaseremmers** (imatinib, osimertinib), **serine/threoninekinaseremmers** (dabrafenib, everolimus), **enzymremmers** (vorasidenib, olaparib), **eiwit-interactieremmers** (**venetoclax**, BCL2).",
-        "**Monoclonale antistoffen:** gericht tegen liganden of receptoren; **antilichaam-geneesmiddelconjugaten**, bispecifieke antistoffen en T-cell engagers."
+        "**\"Small molecules\"** (kleine moleculen, per os): **tyrosinekinaseremmers** (imatinib, osimertinib), **serine/threoninekinaseremmers** (dabrafenib, everolimus), **enzymremmers** (vorasidenib, olaparib), **eiwit-interactieremmers** (**venetoclax**, BCL2). *(les)* De **grootste groep** zijn **fosfokinaseremmers**: drie aminozuren kunnen gefosforyleerd worden (**tyrosine, serine, threonine**). **Antisense-oligonucleotiden** werden geprobeerd, maar hebben (nog) **geen klinische toepassing**.",
+        "**Monoclonale antistoffen:** gericht tegen liganden of receptoren; **antilichaam-geneesmiddelconjugaten**, bispecifieke antistoffen en T-cell engagers. *(les)* Een antistof moet zijn doelwit kunnen **bereiken**: dus een eiwit **aan de buitenkant van de cel** (receptor) of een **ligand**. **Bispecifieke antistoffen** (tegen twee eiwitten) kunnen een kankercel **selectiever** binden."
+       ],
+       "im": [
+        [
+         "les"
+        ],
+        [
+         "les"
+        ]
+       ],
+       "m": [
+        "les"
        ]
       },
       {
        "t": "p",
        "tekst": "**Naamgeving** *(dia: handig om klasse te herkennen):* **-tinib** = tyrosinekinaseremmer (imatinib); **-rafenib** = BRAF-remmer (vemurafenib); **-metinib** = MEK-remmer (trametinib); **-anib** = angiogeneseremmer (vandetanib); **-olimus** = mTOR-remmer (temsirolimus); **-lisib** = PI3K-remmer (alpelisib); **-ciclib** = CDK-remmer (palbociclib); **-zomib** = proteasoomremmer (bortezomib); **-parib** = PARP-remmer (olaparib); **-ximab** = **chimere** antistof (cetuximab); **-zumab** = **gehumaniseerde** antistof (trastuzumab); **-umab** = **humane** antistof (ipilimumab)."
+      },
+      {
+       "t": "p",
+       "tekst": "*(les)* Alles wat op **-ib** eindigt, is doorgaans een **small molecule** (doelgerichte therapie). Het doelwit in de naam zegt waarvoor het middel **oorspronkelijk gemaakt** werd, niet noodzakelijk de uiteindelijke indicatie; soms zit er meer dan één in (bv. **cabozantinib**: **-anib** + **-tinib**, een TKI die ook angiogenese remt). Bij de antistoffen staat **-mab** voor *monoclonal antibody*; ook de tussenlettergrepen hebben een logica (bv. \"tu\" voor tumor, \"li\" voor lymfocyt).",
+       "m": [
+        "les"
+       ]
+      },
+      {
+       "t": "callout",
+       "soort": "letop",
+       "tekst": "*(les)* **De generische namen hoef je niet van buiten te kennen**, maar de docent verwacht **wel** dat je bv. weet dat **osimertinib een tyrosinekinaseremmer** is en **geen monoclonale antistof**, en dat **cetuximab een monoclonale antistof** is en **geen tyrosinekinaseremmer**. Dat haal je uit de uitgang.",
+       "m": [
+        "les",
+        "letop"
+       ]
       },
       {
        "t": "p",
@@ -4521,6 +4678,13 @@
       {
        "t": "p",
        "tekst": "Verdere screening: chemische bibliotheken (NCI-60 cellijnen, DNA-barcoding), **natuurproducten**, **drug repurposing** (thalidomide bij multipel myeloom) en **rationeel ontwerp** op kristalstructuren (venetoclax als BCL2-remmer bij CLL)."
+      },
+      {
+       "t": "p",
+       "tekst": "*(les)* De activiteit van moleculen test men in **cell-free assays** (het enzym met en zonder remmer) en historisch in het panel van **60 kankercellijnen van het NCI**, niet om te zien of het overal werkt, maar of het **meer werkt tegen een bepaald tumortype**. Bij **DNA-barcoding** wordt elk molecule met een stukje DNA gelabeld en worden **miljoenen moleculen tegelijk** met een doelwiteiwit samengebracht: je ziet welke binden. **Thalidomide** werd als **Softenon** gebruikt tegen **zwangerschapsmisselijkheid** en verdween door de **teratogene effecten** (**fokomelie**: kinderen zonder armen en benen); onder **zeer strenge voorwaarden** bleek het werkzaam bij maligniteiten.",
+       "m": [
+        "les"
+       ]
       }
      ]
     },
@@ -4532,6 +4696,13 @@
       {
        "t": "p",
        "tekst": "**Receptortyrosinekinasen** (EGFR, HER2, VEGFR, PDGFR, KIT, FGFR, MET, ALK, RET, ...) spelen een centrale rol in de oncogenese door **overexpressie, hyperactivatie of mutatie** (zie H3: sustained proliferative signalling)."
+      },
+      {
+       "t": "p",
+       "tekst": "*(les)* **Hoe werkt een RTK?** Een **extracellulair domein** en een **intracellulair kinasedomein**. Een **ligand** bindt → **dimerisatie** en **fosforylatie** (de ene molecule fosforyleert de andere) → **downstream-signalisatie** (bv. **RAS-RAF-MEK-ERK**) → signaal om te **prolifereren**. In kanker kan dat ontsporen op drie manieren: **meer receptoren** (overexpressie), **meer liganden**, of een **mutatie** waardoor de receptor **constitutief actief** is, los van het ligand.",
+       "m": [
+        "les"
+       ]
       },
       {
        "t": "tabel",
@@ -4634,6 +4805,32 @@
        ]
       },
       {
+       "t": "p",
+       "tekst": "*(les)* **Uitleg bij de tabel.**",
+       "m": [
+        "les"
+       ]
+      },
+      {
+       "t": "ul",
+       "items": [
+        "**BCR-ABL:** door de **translocatie t(9;22)** (Philadelphia-chromosoom) ontstaat een **fusie-eiwit**, een **constitutief actief** tyrosinekinase dat **niet in normale cellen** voorkomt: het ideale doelwit, en de **eerste vorm van doelgerichte therapie**. **Imatinib** bindt in de **ATP-bindingsplaats** (het kinase gebruikt ATP als fosfaatbron) en blokkeert zo de functie.",
+        "**KIT:** imatinib is niet selectief voor BCR-ABL en remt ook **c-KIT**, dat gemuteerd is in de **GIST** (gastro-intestinale stromale tumor, een vorm van **sarcoom van de darm**). Normaal activeert **stamcelfactor** de KIT-receptor (dimerisatie, fosforylatie); de GIST is zo **afhankelijk** van de KIT-mutatie dat deze **pil** de ziekte **veel beter controleert dan klassieke chemo** (doxorubicine).",
+        "**VEGF/VEGFR:** tumoren hebben voedingsstoffen en zuurstof nodig en lokken **sprouting** uit bestaande bloedvaten uit, met **abnormale vaten** in de tumor (zie H4). Er bestaan **antistoffen tegen het ligand én tegen de receptor**, en **TKI's** tegen de VEGFR.",
+        "**RET:** gemuteerd bij **MEN2** (**medullair schildkliercarcinoom, feochromocytoom, hyperparathyreoïdie**). Oudere, weinig selectieve remmers troffen ook andere receptoren en gaven **meer nevenwerkingen**; **selectieve** remmers (selpercatinib) zijn **efficiënter met minder nevenwerkingen**.",
+        "**ALK:** normaal een ligandafhankelijke RTK; bij de **fusie** ontstaat een eiwit dat **onafhankelijk van ligandbinding** werkt (het kan zelfs geen ligand meer binden). De **laatste generaties** remmers worden met succes gebruikt bij dit type longkanker.",
+        "**FGFR:** mutaties of fusies in **7 % van de solide tumoren**, maar **dat betekent niet dat je 7 % met een FGFR-remmer kan genezen**: de tumor moet er ook **afhankelijk** van zijn. Plaats bij **blaaskanker** (betere totale overleving dan chemo) en **cholangiocarcinoom**. Nevenwerkingen: **hyperfosfatemie**, gewrichtsklachten, misselijkheid, **retinopathie** (visusstoornissen). **\"Het is niet omdat een therapie doelgericht is, dat ze geen nevenwerkingen heeft.\"**",
+        "**HER-familie (HER1 tot HER4; HER1 = EGFR):** **twee groepen** middelen: **TKI's** (selectief of tegen meerdere HER-receptoren, **reversibel of irreversibel**, één ook tegen de **resistentiemutatie**) en **monoclonale antistoffen**; daarnaast **bispecifieke antistoffen** tegen **EGFR en MET**, of **EGFR en LGR5** (een **stamcelmerker**; petosemtamab). EGFR is soms **geamplificeerd**, soms **gemuteerd**; mutaties die de receptor overactief maken zijn het sterkste argument om hem te viseren. De **acneïforme rash** zit, net als jeugdpuistjes, in het **gelaat en het bovenste deel van de rug**, lijkt ook op **rosacea** (rode zone rond de neus), kan **jeuken**, gaat samen met een **droge huid** en na langere tijd **nagelbedproblemen** (lijkt op paronychia; kan surinfecteren, maar is **niet primair een infectie**). Het **haar** wordt dikker (\"een beetje een haargroeimiddel, maar te toxisch daarvoor\"), en na het stoppen kunnen **littekens** blijven.",
+        "**HER2:** **trastuzumab** was de eerste antistof en **verbetert de overleving bij borst- en maagkanker**; de **cardiotoxiciteit** (daling van de linkerventrikel-ejectiefractie) is **gelukkig reversibel**, maar kan een tijdelijke of definitieve stop vereisen. Werking van trastuzumab: het verhindert het **afsplitsen van het extracellulaire domein**, de **dimerisatie**, het leidt tot **endocytose en afbraak** van de receptor, en het activeert **ADCC** (zie immuuntherapie). **Pertuzumab** bindt een **ander epitoop** (transcriptie: \"postdoc\") en verhindert de **dimerisatie met HER3**: bijkomend effect naast trastuzumab.",
+        "**Welke doelwitten testen?** Sommige zijn gelinkt aan het tumortype (**BCR-ABL** bij CML; **ALK- en ROS-fusies** bij longkanker: daar doet men **reflextesting** om niets te missen). **Alles bij elke kanker testen is te duur**: je test als er **geen goede andere behandeling** is of als de kans op een **druggable target** groter is. **NTRK-fusies** zijn **tumoragnostisch**, in veel tumoren maar aan **zeer lage frequentie** (iets meer bij kinderen); **> 90 %** komt enkel voor in zeldzame tumoren, bij volwassenen het **secretoir carcinoom van de speekselklier** (één van de 21 soorten speekselklierkanker; er zijn in België niet veel meer dan 100 nieuwe diagnoses speekselklierkanker per jaar) en het **secretoir borstcarcinoom**. Een **speld in een hooiberg**, maar als je ze vindt: een middel met **weinig nevenwerkingen** en soms **duurzame respons** (vaak 100 % reductie van het tumorvolume).",
+        "**Intracellulaire doelwitten** (PI3K, RAF, MEK, mTOR): daar kom je **met antistoffen niet bij**, enkel met **small molecules**. **BRAF V600** (52 % van de melanomen) geeft een **constant groeisignaal** zonder dat de receptor erboven nodig is; remmers werken bij **melanoom** en **haarcelleukemie**, maar meestal ontstaat **secundaire resistentie** (een andere pathway neemt over). Bij **colonkanker** met BRAF V600E werken ze minder door **escape-mechanismen**: is het een **driver- of een passengermutatie**? Omdat **MEK** downstream van BRAF ligt, combineert men bij melanoom **BRAF- en MEK-remming**. **MEK-remmers** helpen soms ook bij **neurofibromatose** (neurofibromen met jeuk en hygiënische klachten; de RAS-RAF-MEK-ERK-pathway is er ook overactief), steeds afgewogen tegen de nevenwerkingen.",
+        "**PI3K** is centraal en vaak gemuteerd, maar de remmers zijn **behoorlijk toxisch**: beperkt gebruik. **BTK** (Bruton-tyrosinekinase) is van belang in **B-lymfocyten**: remmers bij **B-cellymfomen**. **CDK4/6** zijn **serine/threoninekinasen** (celcyclus); de remmers werken bij **borstkanker in combinatie met hormonale therapie** (bv. ribociclib versus placebo), worden **langdurig oraal** genomen en die patiënten zie je dus ook als **huisarts**: **neutropenie, aften**, soms **diarree**.",
+        "**mTOR** (*mammalian target of rapamycin*) is overactief bij mutaties in **TSC1 of TSC2** (bv. **PEComa's**, **tubereuze sclerose**); mTOR-remmers zijn ook **immunosuppressiva** na orgaantransplantatie.",
+        "**Hedgehog** is overactief bij het **basaalcelcarcinoom** van de huid. Meestal is dat **makkelijk weg te snijden** of te **bestralen**; enkel bij **zeer veel letsels** behandel je medicamenteus. **Vismodegib en sonidegib** veranderen de vorm van de **smoothened-receptor**, zodat die **geen cholesterol** meer kan binden (nodig voor de signalisatie): **geen TKI**, maar wel een middel op een membraanreceptor.",
+        "**IDH** (een **epigenetische** remmer): normaal zet **isocitraatdehydrogenase** (actief als **dimeer**) isocitraat om in **α-ketoglutaraat** (Krebscyclus, cofactor van veel enzymen). Bij een **heterodimeer** van normaal en **mutant** IDH wordt α-ketoglutaraat verder omgezet in **2-hydroxyglutaraat (2-HG)**, dat α-ketoglutaraat **competitief remt** en zelf de enzymen remt die het **DNA demethyleren**; een dimeer van twee mutanten is inactief. De remmer treft **enkel het mutante** enzym. Bij **gliomen** is de IDH-mutatie een **vroege**, dus tumorspecifieke mutatie; de remmer geeft **bijzonder weinig nevenwerkingen** en houdt de progressie in belangrijke mate tegen."
+       ]
+      },
+      {
        "t": "callout",
        "soort": "letop",
        "tekst": "**amplificatie van een gen of eiwit en het bestaan van een goede remmer zijn alleen niet voldoende**: je moet nagaan of het doelwit een echte driver is. Daarom: **genexpressieprofielen** (NGS-panels voor DNA; RNA-sequencing voor oncogene fusies zoals BCR-ABL, ALK, ROS, NTRK; mRNA-expressie en methyleringsprofiel).",
@@ -4643,7 +4840,7 @@
       },
       {
        "t": "p",
-       "tekst": "*Nevenwerkingen van EGFR-remmers (les 11):* een zeer frequente **acneïforme rash** (bij cetuximab o.a. rosaceaachtig, xerosis, paronychia). Aanpak: **minocycline, metronidazol, hydratatie van de huid, correctie van hypomagnesemie**. Cetuximab (chimeer, muiseiwitten en suikers) kan bij mensen met een **α-gal-allergie (vleesallergie door tekenbeet)** ernstige infusiereacties met cytokine release geven."
+       "tekst": "*Nevenwerkingen van EGFR-remmers (les 10 en 11):* een zeer frequente **acneïforme rash** (bij cetuximab o.a. rosaceaachtig, xerosis, paronychia). Aanpak: **minocycline, metronidazol, hydratatie van de huid, correctie van hypomagnesemie**. Cetuximab (chimeer, muiseiwitten en suikers) kan bij mensen met een **α-gal-allergie (vleesallergie door tekenbeet)** ernstige infusiereacties met cytokine release geven."
       }
      ]
     },
@@ -4652,16 +4849,73 @@
      "titel": "Hormonale therapie",
      "blokken": [
       {
+       "t": "p",
+       "tekst": "*(les)* Hormonale therapie is **ouder dan de term doelgerichte therapie**, maar is er eigenlijk een vorm van. De **oudste** zijn de **glucocorticoïden**, vandaag **meer supportief dan antitumoraal** gebruikt.",
+       "m": [
+        "les"
+       ]
+      },
+      {
        "t": "ul",
        "items": [
         "**Glucocorticoïden:** actieve antikankerbehandeling bij **lymfoïde kankers (inductie van apoptose)**; **supportief** (anti-emeticum, vermindering van inflammatie en oedeem rond de tumor, bv. hersenoedeem; symptoomcontrole: koorts, pijn).",
         "**Hormoongevoelige tumoren** (bv. borst: **oestrogeen- (ER) en progesteronreceptor (PR)**; prostaat: androgeenreceptor):",
         "↳ **Anti-oestrogenen:** **tamoxifen** (niet-steroïdaal, **competitieve inhibitor**; pro-oestrogene effecten in bot, cardiovasculair en uterus; blokkeert de co-activatorbindingsplaats (AF2) maar niet het DNA-bindend domein); **raloxifeen** (anti-oestrogeen in borst en uterus, pro-oestrogeen in bot en cardiovasculair); **fulvestrant** (steroïdaal, \"puur\" anti-oestrogeen: breekt de oestrogeenreceptor af; **SERD**: selectieve oestrogeenreceptor-downregulator); **elacestrant** (SERD, ook actief bij **ESR1-mutatie**, oestrogeenonafhankelijke receptoractivatie).",
-        "↳ **Aromataseremmers:** enkel bij **postmenopauzale** vrouwen of na uitschakeling van de ovariële functie.",
-        "↳ **Mannelijke hormonen:** **90 % van de gemetastaseerde prostaatkanker** reageert op **androgeendeprivatie**: castratie (weinig morbiditeit, lage kost, hoge compliance) of **chemische castratie** (reversibel): **LHRH-agonisten of -antagonisten** (inhibitie van LHRH), **abirateron** (+ prednison; remt de testosteronsynthese: 17α-hydroxylase), 5α-reductaseremmers (finasteride), **anti-androgenen** (cyproteron, flutamide, bicalutamide, **enzalutamide**, apalutamide, darolutamide).",
-        "↳ **Progesteronreceptoren** bij meningiomen (dia).",
-        "↳ **Somatostatine-analogen** (lanreotide, octreotide): symptoomcontrole bij het **carcinoïdsyndroom** en effect op de groei van laaggradige neuro-endocriene tumoren (zie H7: Lu-DOTATATE).",
-        "↳ Bij **maligne darmobstructie** helpen corticosteroïden (dia)."
+        "↳ **Aromataseremmers:** enkel bij **postmenopauzale** vrouwen of na uitschakeling van de ovariële functie. *(les)* Ze blokkeren de **omzetting van androgenen (testosteron) naar oestrogenen**, zodat er minder oestrogeen is.",
+        "↳ *(les)* **Triple-negatieve borstkanker** = geen (over)expressie van **ER, PR én HER2**. Is de tumor **hormoonreceptorpositief** (de meeste borstkankers), dan is dat een indicatie voor hormonale therapie. Waarom tamoxifen **partieel** werkt: het oestrogeenreceptorcomplex **bindt nog aan het DNA**, maar bepaalde **cofactoren** worden geblokkeerd, zodat sommige transcriptie doorgaat en andere niet (partieel anti-oestrogeen, partieel oestrogeen). Fulvestrant en elacestrant **degraderen** de receptor of het complex.",
+        "↳ *(les)* **Nevenwerkingen van de anti-oestrogene therapie:** **± 40 %** krijgt **opvliegers** (*hot flashes*, vapeurs). **Aromataseremmers:** **artralgie en myalgie** (soms zo erg dat de patiënt stopt) en **osteoporose**. **Tamoxifen** daarentegen **beschermt het bot** tegen osteoporose, maar geeft door het pro-oestrogene effect op de uterus een **licht verhoogd risico op endometriumcarcinoom** en een verhoogd risico op **trombo-embolie** (zoals de anticonceptiepil)."
+       ],
+       "im": [
+        [],
+        [],
+        [],
+        [
+         "les"
+        ],
+        [
+         "les"
+        ],
+        [
+         "les"
+        ]
+       ],
+       "m": [
+        "les"
+       ]
+      },
+      {
+       "t": "callout",
+       "soort": "ezelsbruggetje",
+       "tekst": "*(aanvulling)* tamoxifen werkt **oestrogeen op bot en baarmoeder** (dus: bot beschermd, maar endometriumkanker en trombose), aromataseremmers halen **alle oestrogeen weg** (dus: osteoporose en gewrichtspijn).",
+       "m": [
+        "aanvulling",
+        "ezelsbruggetje"
+       ]
+      },
+      {
+       "t": "ul",
+       "items": [
+        "↳ **Mannelijke hormonen:** **90 % van de gemetastaseerde prostaatkanker** reageert op **androgeendeprivatie**: castratie (weinig morbiditeit, lage kost, hoge compliance) of **chemische castratie** (reversibel): **LHRH-agonisten of -antagonisten** (inhibitie van LHRH), **abirateron** (+ prednison; remt de testosteronsynthese: 17α-hydroxylase), 5α-reductaseremmers (finasteride), **anti-androgenen** (cyproteron, flutamide, bicalutamide, **enzalutamide**, apalutamide, darolutamide). *(les)* Een man kent geen menopauze; **chirurgische castratie** kan, maar men kiest vandaag voor **chemische castratie omdat die reversibel is**, zelfs bij gemetastaseerde ziekte. **LHRH-agonisten** geven eerst een **tijdelijke flare** (opstoot van testosteron) en schakelen pas daarna via **feedback** de testosteronproductie uit; daarom geeft men **eerst twee weken een klassiek anti-androgeen** om die flare op te vangen. **Totale androgeenblokkade** = anti-androgeen + LHRH-agonist of -antagonist. De syntheseremmers (17α-hydroxylase, 5α-reductase) zijn **perorale** middelen.",
+        "↳ **Progesteronreceptoren** bij meningiomen (dia). *(les)* Sommige anti-androgenen (bv. **cyproteronacetaat**) hebben een **progestageen effect**: bij patiënten met een tumor die progesteronreceptoren draagt (vaak **meningiomen**) kan een **zeer groot meningioom** ontstaan dat geopereerd moet worden; **na stoppen van de medicatie regresseert** het.",
+        "↳ **Somatostatine-analogen** (lanreotide, octreotide): symptoomcontrole bij het **carcinoïdsyndroom** en effect op de groei van laaggradige neuro-endocriene tumoren (zie H7: Lu-DOTATATE). *(les)* **Somatostatine** remt de secretie van andere hormonen; neuro-endocriene tumoren maken zelf hormonen, en het carcinoïdsyndroom (**flushes, diarree**) is het gevolg daarvan.",
+        "↳ Bij **maligne darmobstructie** helpen corticosteroïden (dia). *(les)* Maligne darmobstructie ontstaat bij tumoren op **meerdere plaatsen in de darm** of **peritoneale metastasen**; op **één niveau** kan je opereren, op meerdere niveaus niet, en dan behandel je symptomatisch. Ook de **somatostatine-analogen** helpen hier: ze **remmen de secretie van darmsappen**, met **minder misselijkheid** en een beter gerapporteerd welbevinden (dia 90, lanreotide). **Corticosteroïden** remmen ook de secretie en werken **decongestief**: de **obstructie lost vaker op** en de patiënt is **minder afhankelijk van een sonde** (dia 91)."
+       ],
+       "im": [
+        [
+         "les"
+        ],
+        [
+         "les"
+        ],
+        [
+         "les"
+        ],
+        [
+         "les"
+        ]
+       ],
+       "m": [
+        "les"
        ]
       }
      ]
@@ -4673,6 +4927,13 @@
       {
        "t": "p",
        "tekst": "**Het principe.** Een tumor wordt immunologisch herkend in een cyclus: tumorcellen sterven (hypoxie, eigen turnover) → **antigenen** komen vrij → **antigeenpresenterende cellen (dendritische cellen, \"de verkenners\")** brengen ze naar de lymfeklier (\"de kazerne\") → **priming en activatie van T-lymfocyten** → die infiltreren de tumor, herkennen het antigeen, zetten cytokines vrij en vernietigen de tumorcel → er komen weer meer antigenen vrij. Voor volledige activatie heb je naast het antigeen (signaal 1: peptide-HLA aan de TCR) een **costimulatie** nodig (signaal 2: **B7 aan CD28**): het **gaspedaal**. De tumor misbruikt daarnaast de **remmen (immune checkpoints)**."
+      },
+      {
+       "t": "p",
+       "tekst": "*(les)* **Indeling van de immuuntherapie:** **passieve** immuuntherapie is **gericht tegen de tumor** (bv. monoclonale antistoffen); **actieve** immuuntherapie stimuleert het immuunsysteem (bv. **cytokines** toedienen of een cytokinerelease uitlokken) en daaronder valt ook **de belangrijkste groep: de immuuncheckpointremmers**, die de rem opheffen die de tumor (lichaamseigen) misbruikt; in de regel ook monoclonale antistoffen.",
+       "m": [
+        "les"
+       ]
       },
       {
        "t": "p",
@@ -4694,10 +4955,27 @@
       {
        "t": "ul",
        "items": [
-        "**BCG** (*Bacillus Calmette-Guérin*): levend verzwakte *M. bovis*; **intravesicaal** ter preventie van recidief van **oppervlakkig blaascarcinoom**; stimuleert antineoplastische cytokines (IL-2, TNF-α, IFN-γ) en T-celinfiltratie in de blaaswand.",
-        "**Cytokines:** interferon-α (haarcelleukemie, nier, melanoom), **interleukine-2** (nier, melanoom): grotendeels verlaten wegens toxiciteit.",
-        "**TLR-agonisten:** **imiquimod** (synthetisch, topisch) bij oppervlakkig basaalcelcarcinoom, genitale wratten en actinische keratose (TLR op macrofagen en dendritische cellen → innate respons).",
-        "**Oncolytische virussen:** **talimogeen laherparepvec (T-VEC)**: genetisch gemodificeerd, geattenueerd HSV-1 dat GM-CSF produceert; lokale behandeling van melanoom."
+        "**BCG** (*Bacillus Calmette-Guérin*): levend verzwakte *M. bovis*; **intravesicaal** ter preventie van recidief van **oppervlakkig blaascarcinoom**; stimuleert antineoplastische cytokines (IL-2, TNF-α, IFN-γ) en T-celinfiltratie in de blaaswand. *(les)* De **oudste** immuuntherapie; typisch geeft ze een **koortsreactie** na de toediening.",
+        "**Cytokines:** interferon-α (haarcelleukemie, nier, melanoom), **interleukine-2** (nier, melanoom): grotendeels verlaten wegens toxiciteit. *(les)* In de **jaren '70** was er een grote **hype** rond interferon (\"dat gaat kanker oplossen\"), die **lelijk tegenviel**; het was wel **twee decennia** de standaard bij chemo-ongevoelige gemetastaseerde tumoren (niercelcarcinoom, melanoom), met **beperkt effect**. Nu verlaten wegens **toxiciteit en betere alternatieven**.",
+        "**TLR-agonisten:** **imiquimod** (synthetisch, topisch) bij oppervlakkig basaalcelcarcinoom, genitale wratten en actinische keratose (TLR op macrofagen en dendritische cellen → innate respons). *(les)* Toll-like receptoren herkennen **motieven van micro-organismen**; er komen **cytokines** vrij en via de antigeenpresenterende cellen ook een **T-celrespons**. **Actinische keratose** is een **precancereuze** aandoening.",
+        "**Oncolytische virussen:** **talimogeen laherparepvec (T-VEC)**: genetisch gemodificeerd, geattenueerd HSV-1 dat GM-CSF produceert; lokale behandeling van melanoom. *(les)* Door de attenuatie kunnen **normale cellen het virus uitschakelen, tumorcellen niet**: die gaan in **cytolyse**. Het vrijgekomen **GM-CSF** trekt **dendritische cellen** aan en zet **macrofagen en monocyten** aan tot cytokinevrijzetting. Het virus wordt **intralesioneel** ingespoten, maar heeft toch **een beetje systemisch effect**."
+       ],
+       "im": [
+        [
+         "les"
+        ],
+        [
+         "les"
+        ],
+        [
+         "les"
+        ],
+        [
+         "les"
+        ]
+       ],
+       "m": [
+        "les"
        ]
       }
      ]
@@ -4709,7 +4987,10 @@
      "blokken": [
       {
        "t": "p",
-       "tekst": "Ontwikkeling: muis (*-o-*) → **chimeer (*-xi-*)** → **gehumaniseerd (*-zu-*)** → **humaan (*-u-*)**; muiseiwitten worden niet goed herkend door menselijke immuuncellen en lichaamsvreemde antistoffen kunnen niet herhaaldelijk gegeven worden."
+       "tekst": "Ontwikkeling: muis (*-o-*) → **chimeer (*-xi-*)** → **gehumaniseerd (*-zu-*)** → **humaan (*-u-*)**; muiseiwitten worden niet goed herkend door menselijke immuuncellen en lichaamsvreemde antistoffen kunnen niet herhaaldelijk gegeven worden. *(les)* Antistoffen worden meestal in **knaagdieren** gemaakt; daarom worden ze **geleidelijk gehumaniseerd** (een chimere antistof draagt nog een stukje muis), en vandaag bestaan ook **volledig menselijke** antistoffen.",
+       "m": [
+        "les"
+       ]
       },
       {
        "t": "p",
@@ -5579,6 +5860,1108 @@
      ]
     }
    ]
+  },
+  {
+   "id": "ON10",
+   "titel": "Beeldvorming in de oncologie",
+   "secties": [
+    {
+     "id": "on10-inleiding",
+     "titel": "Inleiding",
+     "blokken": [
+      {
+       "t": "p",
+       "tekst": "*Docent: prof. dr. M. Lambrecht (Radiotherapie-Oncologie, UZ Leuven; dezelfde docent als H7). Bron: de dia's van **les 6** (\"Beeldvorming en interventionele diagnostiek in de oncologie\", 126 dia's). **Er is geen opname** van deze les: wat de docent mondeling toevoegde, ontbreekt hier (zie Z3). Dit hoofdstuk staat achteraan als H10 om de nummering van de andere hoofdstukken niet te verstoren, maar het hoort **logisch na H5** (pathologie): eerst toont de beeldvorming een letsel, dan geeft het weefsel de diagnose.*"
+      },
+      {
+       "t": "p",
+       "tekst": "*Hoe de les werkt (dia 2):* de les is interactief: de studenten stemmen anoniem met hun smartphone op vragen **in examenstijl** (\"raad de modaliteit\", schattingen, casussen). De vragen staan hieronder in de tekst. **De antwoorddia's zijn beelden zonder tekst**; waar het antwoord niet letterlijk op een dia staat, is het afgeleid uit de andere dia's van de les en staat dat erbij. Volgens H0 zei de docent dat een **open vraag** over de beeldvorming weinig waarschijnlijk is; meerkeuzevragen wel."
+      },
+      {
+       "t": "p",
+       "tekst": "**Leerdoelen** *(dia 7)*: na deze les kan je (1) voor een klinische vraag **het juiste onderzoek kiezen en je keuze verantwoorden**; (2) van elke modaliteit **de belangrijkste sterkte en beperking** benoemen; (3) **de juiste biopsietechniek** kiezen: *tissue is the issue*; (4) **valkuilen** herkennen: **vals-positieven, overdiagnose, straling**."
+      },
+      {
+       "t": "p",
+       "tekst": "*Bron: Lambrecht, les 6 dia 1, 2 en 7*"
+      }
+     ]
+    },
+    {
+     "id": "on10-waarom-beeldvorming-patiente-beslissing",
+     "titel": "Waarom beeldvorming? Eén patiënte, één beslissing",
+     "blokken": [
+      {
+       "t": "p",
+       "tekst": "De les opent met een casus die aan het einde terugkomt *(dia)*: een **vrouw van 67 jaar** met een **nieuwe diagnose longkanker**; de **CT van de hersenen toont 1 metastase**. Wat doe je nu? (A) stereotactische radiotherapie van die ene metastase, (B) **MRI van de hersenen**, (C) biopsie van het hersenletsel, (D) palliatieve zorg. *Antwoord (afgeleid uit dia 95, 106 en 123):* **B, MRI van de hersenen**. MRI met contrast is **het gevoeligste onderzoek voor hersenmetastasen** (voorbeeldvraag 3); later in de les blijkt dat de MRI niet 1 maar **16 hersenmetastasen** toont, en dat verandert het hele plan (van curatief naar palliatief). Wie meteen de ene metastase bestraalt, behandelt de patiënte op basis van een onvolledig beeld.",
+       "m": [
+        "dia"
+       ]
+      },
+      {
+       "t": "p",
+       "tekst": "**Het doel van beeldvorming** is structuren of processen in het lichaam in beeld brengen. In de oncologie beantwoordt ze vijf vragen *(dia 6)*:"
+      },
+      {
+       "t": "tabel",
+       "rijen": [
+        [
+         "Fase",
+         "Vraag"
+        ],
+        [
+         "**Vroege opsporing**",
+         "**Is er iets?**"
+        ],
+        [
+         "**Diagnose**",
+         "**Wat** is het?"
+        ],
+        [
+         "**Uitgebreidheid (staging)**",
+         "**Waar** zit het?"
+        ],
+        [
+         "**Behandeling**",
+         "**Hoe** behandelen we?"
+        ],
+        [
+         "**Evaluatie**",
+         "**Werkt** de behandeling?"
+        ]
+       ]
+      },
+      {
+       "t": "p",
+       "tekst": "*Bron: Lambrecht, les 6 dia 4 en 6*"
+      }
+     ]
+    },
+    {
+     "id": "on10-anatomisch-versus-functioneel",
+     "titel": "Anatomisch versus functioneel",
+     "groep": "Basisconcepten",
+     "blokken": [
+      {
+       "t": "p",
+       "tekst": "Het eerste onderscheid gaat over **wat** een beeld toont: de **vorm** of de **werking** *(dia 8)*."
+      },
+      {
+       "t": "tabel",
+       "rijen": [
+        [
+         "",
+         "**Anatomisch**",
+         "**Functioneel / moleculair**"
+        ],
+        [
+         "Wat doet het?",
+         "toont de **structuur** van het lichaam",
+         "toont **werking of activiteit**"
+        ],
+        [
+         "Doel",
+         "**waar** zit het, hoe **groot**, welke **vorm**, is er **doorgroei**?",
+         "**metabole, cellulaire of fysiologische processen** meten"
+        ],
+        [
+         "Voorbeelden",
+         "**CT**, **MRI**",
+         "**PET**, **fMRI**, **spectroscopie**"
+        ],
+        [
+         "Toepassing",
+         "diagnose, **planning** (chirurgie, radiotherapie)",
+         "**karakterisatie**, **therapie-evaluatie**"
+        ]
+       ]
+      },
+      {
+       "t": "p",
+       "tekst": "Het voorbeeld op de dia (een man van 41 jaar met een hersenletsel, dia 9) toont hetzelfde letsel anatomisch en functioneel: de twee vullen elkaar aan."
+      },
+      {
+       "t": "callout",
+       "soort": "letop",
+       "tekst": "MRI is in de eerste plaats anatomisch, maar kan **ook functioneel** werken (perfusie, diffusie, spectroscopie, fMRI; dia 44). PET is het typevoorbeeld van functionele beeldvorming.",
+       "m": [
+        "letop"
+       ]
+      },
+      {
+       "t": "p",
+       "tekst": "*Bron: Lambrecht, les 6 dia 8–9*"
+      }
+     ]
+    },
+    {
+     "id": "on10-ioniserend-versus-niet-ioniserend",
+     "titel": "Ioniserend versus niet-ioniserend",
+     "groep": "Basisconcepten",
+     "blokken": [
+      {
+       "t": "p",
+       "tekst": "Het tweede onderscheid gaat over **de prijs** van het beeld *(dia 10–11)*."
+      },
+      {
+       "t": "ul",
+       "items": [
+        "**Ioniserende straling** heeft **genoeg energie om elektronen los te maken** uit atomen of moleculen. Daardoor **veroorzaakt ze biologische schade aan cel en DNA** (het mechanisme staat in H7: directe en indirecte DNA-schade). Ioniserende straling is dus **risicovol**: daarom geldt het **ALARA-principe** (*as low as reasonably achievable*: zo laag als redelijk haalbaar), met bijzondere voorzichtigheid bij **kinderen en zwangeren**. Voorbeelden: **Rx, CT, scintigrafie, SPECT, PET**.",
+        "**Niet-ioniserende straling** heeft een **lage energie** en **verandert geen atomen of moleculen**. Voorbeelden: **MRI** (radiogolven en magneten), **echografie** (geluidsgolven), **endoscopie** (zichtbaar licht, infrarood)."
+       ]
+      },
+      {
+       "t": "p",
+       "tekst": "*Soorten straling (dia 12–13):* **elektromagnetische** straling = hoogenergetische **fotonen** (**X-stralen**, **gammastralen**) en **deeltjes** (basis: p⁺, e⁻ (β⁻), β⁺, neutronen; complex: α-deeltjes, ionen zoals koolstof). **Bij beeldvorming gaat het meestal om elektromagnetische straling.** De eigenschappen van de deeltjes (massa, lading, LET) staan in H7."
+      },
+      {
+       "t": "callout",
+       "soort": "ezelsbruggetje",
+       "tekst": "*(aanvulling)* \"geluid, magneet en licht doen geen kwaad\": **echo, MRI en endoscopie** zijn de drie niet-ioniserende onderzoeken. Alles met röntgen (Rx, CT) of met een radioactieve tracer (scintigrafie, SPECT, PET) is ioniserend.",
+       "m": [
+        "aanvulling",
+        "ezelsbruggetje"
+       ]
+      },
+      {
+       "t": "p",
+       "tekst": "*Bron: Lambrecht, les 6 dia 10–13*"
+      }
+     ]
+    },
+    {
+     "id": "on10-multimodaliteit",
+     "titel": "Multimodaliteit",
+     "groep": "Basisconcepten",
+     "blokken": [
+      {
+       "t": "p",
+       "tekst": "Geen enkel onderzoek kan alles. Daarom combineert de oncologie verschillende modaliteiten *(dia 14)*:"
+      },
+      {
+       "t": "ol",
+       "items": [
+        "**complementaire beeldvorming** → **accurate stadiëring**;",
+        "**betere detectie en karakterisatie**: sneller, onderscheid tussen **tumor, inflammatie en fibrose**, **gerichte biopsiename**;",
+        "**hulp bij de behandeling**: radiotherapie (intekening, zie H7) en chirurgie;",
+        "**betere evaluatie van de therapierespons**."
+       ]
+      },
+      {
+       "t": "p",
+       "tekst": "*Bron: Lambrecht, les 6 dia 14–15*"
+      }
+     ]
+    },
+    {
+     "id": "on10-modaliteiten-voor",
+     "titel": "De modaliteiten één voor één",
+     "blokken": [
+      {
+       "t": "p",
+       "tekst": "De docent overloopt de modaliteiten als quiz: **\"Raad de modaliteit\"** *(dia, 7 beelden)*. De beelden zelf staan niet in de tekst van de dia's, maar na elke quizvraag volgt de dia over de juiste modaliteit; zo is de volgorde: **endoscopie, echografie, Rx, CT, MRI, scintigrafie (botscan), PET/CT**. Voor elke modaliteit geeft de docent een vast schema: **principe, sterkte, beperking, gebruik in de oncologie**. Dat schema is precies wat leerdoel 2 vraagt."
+      }
+     ]
+    },
+    {
+     "id": "on10-endoscopie",
+     "titel": "Endoscopie",
+     "groep": "De modaliteiten één voor één",
+     "blokken": [
+      {
+       "t": "p",
+       "tekst": "*Raad de modaliteit, beeld 1 (dia 17):* echografie, **endoscopie**, CT-colonografie of MRI? De volgende dia gaat over endoscopie."
+      },
+      {
+       "t": "p",
+       "tekst": "**Principe.** Een **buis (rigide of flexibel)** met **camera en lichtbron**: je **kijkt rechtstreeks** in holtes en organen."
+      },
+      {
+       "t": "p",
+       "tekst": "**Sterkte.** **Directe visualisatie, zonder straling**, en **biopsie of behandeling in dezelfde procedure**. Endoscopie is daardoor zowel **diagnostisch** (afwijkingen zien: poliepen, tumoren; biopsie tijdens de procedure) als **therapeutisch** (poliepen of tumoren verwijderen, **dilatatie** van vernauwingen, **stents** plaatsen)."
+      },
+      {
+       "t": "p",
+       "tekst": "**Beperking.** **Invasief**: risico op **perforatie en bloeding**; **voorbereiding** nodig; beperkt tot **het bereik van de scoop**."
+      },
+      {
+       "t": "p",
+       "tekst": "**In de oncologie.** **Coloscopie na een positieve iFOBT** (bevolkingsonderzoek, zie H2), **bronchoscopie, gastroscopie, cystoscopie**, en met een echosonde: **EUS** (endoscopische echografie) en **EBUS** (endobronchiale echografie)."
+      },
+      {
+       "t": "p",
+       "tekst": "**Virtuele endoscopie** (bv. **CT-colonografie**): de patiënt krijgt een CT of MRI, het volume wordt **3D gereconstrueerd** en je **navigeert door het lumen**. *Voordeel:* **niet invasief, veilig**. *Nadelen:* **geen biopsie**, **geen visuele evaluatie** (geen echte kleur en slijmvlies), **vals-positieven**, en **de voorbereiding blijft nodig**."
+      },
+      {
+       "t": "p",
+       "tekst": "*Bron: Lambrecht, les 6 dia 17–22*"
+      }
+     ]
+    },
+    {
+     "id": "on10-echografie",
+     "titel": "Echografie",
+     "groep": "De modaliteiten één voor één",
+     "blokken": [
+      {
+       "t": "p",
+       "tekst": "*Raad de modaliteit, beeld 2 (dia 23):* mammografie, MRI, **echografie** of CT? De volgende dia gaat over echografie."
+      },
+      {
+       "t": "p",
+       "tekst": "**Principe.** **Hoogfrequente geluidsgolven** worden **weerkaatst op overgangen in dichtheid**; uit die echo's bouwt het toestel het beeld."
+      },
+      {
+       "t": "p",
+       "tekst": "**Sterkte.** **Veilig, goedkoop, bedside** (aan het bed), en **real time**: ideaal om **een punctie te geleiden** (echogeleide punctie)."
+      },
+      {
+       "t": "p",
+       "tekst": "**Beperking.** **Operatorafhankelijk**, **toegankelijkheid** (niet elk orgaan is bereikbaar), en **geen beeld door bot of lucht**."
+      },
+      {
+       "t": "p",
+       "tekst": "**In de oncologie.** **Borst, schildklier, lever, lymfeklieren**; **echogeleide biopsie**; geleiding bij **brachytherapie van de prostaat** (zie H7)."
+      },
+      {
+       "t": "p",
+       "tekst": "**Echo-endoscopie** = een echografiesonde **op een endoscoop** gemonteerd. Waarom? Zo kom je met de echo **dicht bij het letsel** zonder bot of lucht ertussen. Toepassingen: (1) **de uitgebreidheid van een tumor** zien (bv. **slokdarmtumor**: hoe diep groeit hij in de wand?); (2) **kleine letsels** zien en biopteren (bv. **EBUS-miniprobe**); (3) **aanliggende letsels** zien en biopteren: **lymfeknopen** of **bijniermetastasen**."
+      },
+      {
+       "t": "p",
+       "tekst": "*Bron: Lambrecht, les 6 dia 23–29*"
+      }
+     ]
+    },
+    {
+     "id": "on10-rontgen",
+     "titel": "Röntgen (Rx)",
+     "groep": "De modaliteiten één voor één",
+     "blokken": [
+      {
+       "t": "p",
+       "tekst": "*Raad de modaliteit, beeld 3 (dia 30):* **Rx thorax**, CT thorax, scintigrafie of PET? De volgende dia gaat over Rx."
+      },
+      {
+       "t": "p",
+       "tekst": "**Principe.** Röntgenstralen worden **verschillend geabsorbeerd naargelang de densiteit**; resultaat: een **2D-projectiebeeld**. In drie stappen *(dia 33–35)*:"
+      },
+      {
+       "t": "ol",
+       "items": [
+        "**Straling genereren** in de **röntgenbuis**: elektronen worden versneld en **interageren met metaal**, waarbij röntgenstraling vrijkomt (hetzelfde principe als in de linac, zie H7).",
+        "**Doorgang door het lichaam**: de straling wordt **geabsorbeerd**, **verstrooid** of gaat **onveranderd** door, afhankelijk van **dichtheid en samenstelling**. **Hoge dichtheid (bot): veel absorptie**; **lage dichtheid (long): weinig absorptie**.",
+        "**Opvangen op een detector**: vroeger **röntgenfilm**, nu een **digitale detector**."
+       ]
+      },
+      {
+       "t": "p",
+       "tekst": "**Sterkte.** **Snel, goedkoop, breed beschikbaar**, **lage dosis** (**Rx thorax ≈ 0,1 mSv**)."
+      },
+      {
+       "t": "p",
+       "tekst": "**Beperking.** Een **2D-beeld van een 3D-structuur** (structuren liggen over elkaar), **slecht wekedelencontrast**, en **ioniserend**."
+      },
+      {
+       "t": "p",
+       "tekst": "**In de oncologie.** **Mammografie** voor de **borstkankerscreening: vrouwen van 50–69 jaar, om de 2 jaar** (zie H2)."
+      },
+      {
+       "t": "callout",
+       "soort": "letop",
+       "tekst": "**een Rx thorax is géén screening voor longkanker**: de **PLCO-studie** toonde geen overlevingswinst (zie het deel screening hieronder).",
+       "m": [
+        "letop"
+       ]
+      },
+      {
+       "t": "p",
+       "tekst": "*Bron: Lambrecht, les 6 dia 30–36*"
+      }
+     ]
+    },
+    {
+     "id": "on10-computertomografie",
+     "titel": "Computertomografie (CT)",
+     "groep": "De modaliteiten één voor één",
+     "blokken": [
+      {
+       "t": "p",
+       "tekst": "*Raad de modaliteit, beeld 4 (dia 37):* PET, MRI, Rx of **CT**? De volgende dia gaat over CT."
+      },
+      {
+       "t": "p",
+       "tekst": "**Principe.** Een **roterende röntgenbuis met detectoren** rond de patiënt; de computer maakt een **3D-reconstructie** van het lichaam **in seconden**."
+      },
+      {
+       "t": "p",
+       "tekst": "**Sterkte.** **3D-anatomische informatie**, **breed toepasbaar**, **snel** (seconden), **hoog detail**, **contrast** mogelijk, **reproduceerbaar**. De CT meet de **elektronendichtheid** van de weefsels: dat is **de basis van de radiotherapieplanning** (de planning-CT, zie H7)."
+      },
+      {
+       "t": "p",
+       "tekst": "**Beperking.** **Straling** (**CT thorax ≈ 5–7 mSv**); **jodiumcontrast**: risico op **allergie** en aandacht voor de **nierfunctie**."
+      },
+      {
+       "t": "p",
+       "tekst": "**In de oncologie.** **Stadiëring thorax-abdomen**, **CT-geleide punctie** en interventies, **low-dose CT-screening voor longkanker** (**NELSON**)."
+      },
+      {
+       "t": "p",
+       "tekst": "*Bron: Lambrecht, les 6 dia 37–41*"
+      }
+     ]
+    },
+    {
+     "id": "on10-mri",
+     "titel": "MRI",
+     "groep": "De modaliteiten één voor één",
+     "blokken": [
+      {
+       "t": "p",
+       "tekst": "*Raad de modaliteit, beeld 5 (dia 42):* **MRI**, CT met contrast, PET of echografie? De volgende dia gaat over MRI."
+      },
+      {
+       "t": "p",
+       "tekst": "**Principe.** Een **sterk magneetveld (1,5–3 tesla)** en **radiogolven**. Het signaal komt van de **waterstofprotonen** (water) in het lichaam. In drie stappen *(dia 46)*: (1) **magnetisatie**: de protonen richten zich naar het externe magneetveld; (2) **excitatie**: een radiogolf brengt ze uit evenwicht; (3) **relaxatie**: ze keren terug en zenden daarbij signaal uit. Hoe snel dat gebeurt, verschilt per weefsel: de **T2-relaxatie is lang in vocht (liquor, water)** en **kort in witte stof** *(dia 47)*. Door de instellingen te variëren krijg je verschillende **sequenties**: **T1**, **T2**, **T2/FLAIR** (T2 waarin het vrije vocht donker wordt, *(aanvulling)*) en **T1 met contrast** *(dia 48)*.",
+       "m": [
+        "aanvulling"
+       ]
+      },
+      {
+       "t": "p",
+       "tekst": "**Sterkte.** **Geen straling**, **uitstekend wekedelencontrast**, en **ook functioneel**: **perfusie, diffusie, spectroscopie**."
+      },
+      {
+       "t": "p",
+       "tekst": "**Beperking.** **Duur, lang, lawaaierig, claustrofobie**; **contra-indicaties**: **pacemaker, metalen implantaten**."
+      },
+      {
+       "t": "p",
+       "tekst": "**In de oncologie.** **Hersenen: metastasen** (gevoeligste onderzoek, zie de openingscasus); **rectum en prostaat: lokale stadiëring**; **intekening** voor radiotherapie en chirurgie."
+      },
+      {
+       "t": "p",
+       "tekst": "*Bron: Lambrecht, les 6 dia 42–49*"
+      }
+     ]
+    },
+    {
+     "id": "on10-nucleaire-beeldvorming-principe",
+     "titel": "Nucleaire beeldvorming: het principe",
+     "groep": "De modaliteiten één voor één",
+     "blokken": [
+      {
+       "t": "p",
+       "tekst": "Bij nucleaire (moleculaire) beeldvorming komt de straling **uit de patiënt**: hij krijgt een **radiofarmacon** toegediend dat zich ophoopt waar een bepaald proces actief is. Het radiofarmacon heeft drie delen *(dia 53)*: een **vectormolecule** (zorgt voor de interactie met het **doelwit**: receptor, transporter, enzym), een **linker** (verbindt de radionuclide met de vector) en een **radionuclide** (zendt straling uit door **radioactief verval**). Het is **hetzelfde bouwplan als bij radionuclidentherapie** (zie H7, theranostiek): voor beeldvorming kies je een nuclide die straling uitzendt die de camera kan opvangen, voor therapie een die de cel vernietigt."
+      },
+      {
+       "t": "p",
+       "tekst": "**De belangrijkste radionucliden in de diagnostiek** *(dia 54)*:"
+      },
+      {
+       "t": "tabel",
+       "rijen": [
+        [
+         "Radionuclide",
+         "Halfwaardetijd",
+         "Type straling",
+         "Productie",
+         "Toepassing"
+        ],
+        [
+         "**F-18**",
+         "**110 minuten**",
+         "**positronen (β⁺)**",
+         "cyclotron",
+         "**PET**"
+        ],
+        [
+         "**Tc-99m**",
+         "**6 uur**",
+         "**gammastraling**",
+         "nucleaire reactor",
+         "**SPECT** (en scintigrafie)"
+        ],
+        [
+         "**I-123**",
+         "13 uur",
+         "gammastraling",
+         "cyclotron",
+         "schildklierpathologie"
+        ],
+        [
+         "**Ga-68**",
+         "1 uur",
+         "positronen (β⁺)",
+         "chemisch",
+         "PET"
+        ]
+       ]
+      },
+      {
+       "t": "callout",
+       "soort": "ezelsbruggetje",
+       "tekst": "*(aanvulling)* **β⁺ (positron) = PET**, **γ = gammacamera (scintigrafie, SPECT)**.",
+       "m": [
+        "aanvulling",
+        "ezelsbruggetje"
+       ]
+      },
+      {
+       "t": "p",
+       "tekst": "*Bron: Lambrecht, les 6 dia 53–54*"
+      }
+     ]
+    },
+    {
+     "id": "on10-scintigrafie-spect",
+     "titel": "Scintigrafie en SPECT",
+     "groep": "De modaliteiten één voor één",
+     "blokken": [
+      {
+       "t": "p",
+       "tekst": "*Raad de modaliteit, beeld 6 (dia 50):* PET, Rx skelet, **scintigrafie (botscan)** of MRI hele lichaam? De volgende dia gaat over scintigrafie."
+      },
+      {
+       "t": "p",
+       "tekst": "**Principe.** Een **radiofarmacon met een gammastraler** (meestal **Tc-99m**); een **gammacamera** vangt de straling op. Dat geeft een **2D-beeld** (scintigrafie) of een **3D-beeld met SPECT** (*single photon emission computed tomography*)."
+      },
+      {
+       "t": "p",
+       "tekst": "**Sterkte.** **Het hele lichaam in één onderzoek**, en het toont **functie, niet enkel anatomie**."
+      },
+      {
+       "t": "p",
+       "tekst": "**Beperking.** **Lage resolutie, weinig anatomie**; **ioniserende straling**."
+      },
+      {
+       "t": "p",
+       "tekst": "**In de oncologie.** De **botscan** met **Tc-99m-bisfosfonaat** bij (verdenking van) **botmetastasen**: *(aanvulling)* het bisfosfonaat hecht zich aan bot dat actief wordt omgebouwd.",
+       "m": [
+        "aanvulling"
+       ]
+      },
+      {
+       "t": "p",
+       "tekst": "*Bron: Lambrecht, les 6 dia 50–52 en 55–56*"
+      }
+     ]
+    },
+    {
+     "id": "on10-pet-ct",
+     "titel": "PET/CT",
+     "groep": "De modaliteiten één voor één",
+     "blokken": [
+      {
+       "t": "p",
+       "tekst": "*Raad de modaliteit, beeld 7 (dia 57):* CT met contrast, SPECT, MRI of **PET/CT**? De volgende dia gaat over PET/CT."
+      },
+      {
+       "t": "p",
+       "tekst": "**Principe.** De tracer bevat een **positronstraler** (bv. **F-18**). Het positron (β⁺) botst na een heel korte afstand op een elektron: ze **annihileren** (massa wordt energie, E = mc²) tot **twee fotonen van 511 keV** die **in tegengestelde richting (180°)** vertrekken *(dia 59–64)*. *(aanvulling)* De ring van detectoren rond de patiënt registreert twee fotonen die **tegelijk** aankomen; de bron ligt dan op de lijn ertussen. Zo kan de computer de plaats van de tracer in 3D berekenen. De **CT** in hetzelfde toestel dient voor **attenuatiecorrectie en anatomie** (zie verder).",
+       "m": [
+        "aanvulling"
+       ]
+      },
+      {
+       "t": "p",
+       "tekst": "**FDG, de standaardtracer** *(dia 65–66)*. **F-18-fluoro-2-deoxy-D-glucose (FDG)** wordt **net als glucose via GLUT-transporters** opgenomen. Waar? In weefsels die veel glucose gebruiken: **hersenen, hartspier, tumorcellen** en **inflammatoire cellen**. In de cel wordt FDG gefosforyleerd tot FDG-6-fosfaat, maar **niet verder gemetaboliseerd**: het **blijft in de cel gevangen** (*trapping*) en kan zo gemeten worden. Waarom nemen tumoren zoveel op? Door het **Warburg-effect** (zie H4): **zelfs in aerobe omstandigheden wordt 85 % van het pyruvaat omgezet in lactaat**; die inefficiënte energiewinning vraagt een **grotere glucoseconsumptie**, en dus meer FDG-opname."
+      },
+      {
+       "t": "p",
+       "tekst": "**Waarom de CT erbij?** *(dia 67–69)* (1) De CT wordt gebruikt om de ruwe PET-beelden te **corrigeren voor de verzwakking** van de fotonen in het lichaam (**attenuatiecorrectie**: op de dia het verschil tussen \"NAC\", niet gecorrigeerd, en \"AC\", gecorrigeerd). (2) PET en CT worden **in dezelfde houding** gemaakt, zodat je **anatomische en biologische informatie combineert**: je ziet niet alleen dát er iets actief is, maar ook wáár. *Voorbeeld (dia 69):* een vrouw van 52 jaar, rookster, met nieuw ontdekte **levermetastasen**; de **CT toont geen botmetastasen**, maar de PET levert **complementaire informatie** (het resultaat staat alleen in het beeld)."
+      },
+      {
+       "t": "p",
+       "tekst": "**Sterkte.** **Zeer gevoelig**, **het hele lichaam** in één onderzoek, en **de tracer naar keuze**: **FDG** (glucosemetabolisme), **PSMA** (prostaatkanker), **DOTATATE** (somatostatinereceptor, neuro-endocriene tumoren)."
+      },
+      {
+       "t": "p",
+       "tekst": "**Beperking.** **Vals-positief bij ontsteking** (inflammatoire cellen nemen ook FDG op); **duur**; **hogere dosis (≈ 20–25 mSv)**."
+      },
+      {
+       "t": "p",
+       "tekst": "**In de oncologie.** **Stadiëring** (bv. **long, lymfoom**), **responsevaluatie**, en **zoeken naar de primaire tumor** (bij een uitzaaiing zonder gekende oorsprong)."
+      },
+      {
+       "t": "p",
+       "tekst": "*Bron: Lambrecht, les 6 dia 57–69*"
+      },
+      {
+       "t": "p",
+       "tekst": "**Kanker of niet? De valkuil van de vals-positieve PET** *(dia, twee pollvragen)*"
+      },
+      {
+       "t": "ul",
+       "items": [
+        "**Casus 1 (dia 70):** een man van 62 jaar, **8 jaar in de scheepsbouw** (asbest), met een **epitheliaal mesothelioom**, eerder behandeld met **talkpleurodese** (talk in de pleuraholte om de bladen te laten verkleven). De PET toont **sterke FDG-opname in de pleura**. Is dit tumorprogressie? (A) ja, tumor, (B) nee, ontsteking, (C) **op PET alleen niet te onderscheiden**. *Antwoord (afgeleid uit dia 59 en 65, de antwoorddia is een beeld):* **C**. *(aanvulling)* Talk lokt een ontstekingsreactie uit, en **inflammatoire cellen nemen ook FDG op**: op PET alleen kan je tumor en ontsteking hier niet met zekerheid scheiden.",
+        "**Casus 2 (dia 72):** een man van 65 jaar met een **spinocellulair carcinoom** en een **metastase in het sternum**. Na de behandeling zijn de tumorletsels weg, maar **het hele beenmerg neemt FDG op**. Wat zie je? (A) diffuse beenmergmetastasen, (B) **reactieve beenmergactivatie**, (C) een technisch artefact. *Antwoord (afgeleid, de antwoorddia is een beeld):* **B**. Diffuse opname in het hele beenmerg terwijl de tumorletsels verdwenen zijn, past bij **beenmerg dat actief wordt** (meer glucoseverbruik), niet bij nieuwe tumor."
+       ],
+       "im": [
+        [
+         "aanvulling"
+        ],
+        []
+       ],
+       "m": [
+        "aanvulling"
+       ]
+      },
+      {
+       "t": "callout",
+       "soort": "letop",
+       "tekst": "**FDG-opname bewijst geen kanker**: **ook ontsteking kan FDG opnemen** (voorbeeldvraag 2 van de docent, dia 122). En **PET vervangt geen biopsie** (zie *tissue is the issue*).",
+       "m": [
+        "letop"
+       ]
+      },
+      {
+       "t": "p",
+       "tekst": "**Andere tracers voor andere tumoren** *(dia 74–75)*. Niet elke tumor is glucosehongerig. Bij **neuro-endocriene tumoren** (\"waar is de tumor?\") ziet de **FDG-PET** weinig, terwijl **Ga-68-DOTATATE** (bindt de **somatostatinereceptor**, SSTR) de tumor duidelijk toont. De tracer volgt dus de biologie van de tumor:"
+      },
+      {
+       "t": "tabel",
+       "rijen": [
+        [
+         "Wat meet je?",
+         "Tumor (voorbeeld)",
+         "Tracer"
+        ],
+        [
+         "**metabole activiteit** van de tumorcellen",
+         "**lymfoom**",
+         "**F-18-FDG**"
+        ],
+        [
+         "**PSMA-expressie**",
+         "**prostaatkanker**",
+         "F-18-PSMA-1007"
+        ],
+        [
+         "**SSTR-expressie**",
+         "**neuro-endocriene tumor**",
+         "Al-F-18-NOTA-octreotide (of Ga-68-DOTATATE)"
+        ]
+       ]
+      },
+      {
+       "t": "p",
+       "tekst": "Dezelfde doelwitten (PSMA, SSTR) worden ook gebruikt voor **radionuclidentherapie** (Lu-177-PSMA, Lu-177-DOTATATE): dat is de **theranostiek** uit H7."
+      },
+      {
+       "t": "p",
+       "tekst": "*Bron: Lambrecht, les 6 dia 70–75*"
+      }
+     ]
+    },
+    {
+     "id": "on10-spect-versus-pet",
+     "titel": "SPECT versus PET",
+     "groep": "De modaliteiten één voor één",
+     "blokken": [
+      {
+       "t": "p",
+       "tekst": "*(dia 76)*"
+      },
+      {
+       "t": "tabel",
+       "rijen": [
+        [
+         "",
+         "**SPECT**",
+         "**PET**"
+        ],
+        [
+         "Afkorting",
+         "*single photon emission computed tomography*",
+         "*positron emission tomography*"
+        ],
+        [
+         "Straling",
+         "**gammastralers** (Tc-99m, I-123)",
+         "**β⁺-stralers** (F-18, Ga-68)"
+        ],
+        [
+         "Sensitiviteit",
+         "**laag**",
+         "**hoog**"
+        ],
+        [
+         "Resolutie",
+         "**7–12 mm**",
+         "**3–5 mm**"
+        ],
+        [
+         "Voordelen",
+         "**lage kost, wijdverspreid, betaalbaar**",
+         "**hogere resolutie, betere kwantificatie, gevoeligere detectie**"
+        ],
+        [
+         "Nadelen",
+         "**lage resolutie**",
+         "**duurder**; **korte halfwaardetijd** van de tracers (F-18: 110 minuten, dus snel gebruiken)"
+        ]
+       ]
+      },
+      {
+       "t": "p",
+       "tekst": "*Bron: Lambrecht, les 6 dia 76*"
+      }
+     ]
+    },
+    {
+     "id": "on10-hoeveel-straling",
+     "titel": "Hoeveel straling?",
+     "blokken": [
+      {
+       "t": "p",
+       "tekst": "De docent laat eerst **schatten, dan pas de cijfers** zien *(dia 77–82)*."
+      },
+      {
+       "t": "ul",
+       "items": [
+        "*Schat eens (dia 78):* een Rx thorax geeft ongeveer 0,1 mSv. Eén CT thorax komt overeen met hoeveel Rx thorax? (A) ± 2, (B) ± 10, (C) **± 50–70**, (D) ± 500. *Antwoord (berekend uit dia 82):* **C**: 5–7 mSv gedeeld door 0,1 mSv = **50–70**.",
+        "*Schat eens (dia 80):* een vlucht Brussel–New York heen en terug geeft ongeveer 0,1 mSv. Eén FDG-PET/CT komt overeen met hoeveel van die vluchten? (A) ± 5, (B) ± 20, (C) **± 200–250**, (D) ± 2000. *Antwoord (berekend uit dia 82):* **C**: 20–25 mSv gedeeld door 0,1 mSv = **200–250**."
+       ]
+      },
+      {
+       "t": "tabel",
+       "rijen": [
+        [
+         "Onderzoek",
+         "Gemiddelde effectieve dosis",
+         "Vergelijking met de natuurlijke achtergrondstraling"
+        ],
+        [
+         "**Rx thorax**",
+         "**≈ 0,1 mSv**",
+         "± **10 dagen**"
+        ],
+        [
+         "**CT thorax**",
+         "**≈ 5–7 mSv**",
+         "± **2 jaar**"
+        ],
+        [
+         "**PET/CT (FDG)**",
+         "**≈ 20–25 mSv**",
+         "± **8 jaar**"
+        ]
+       ]
+      },
+      {
+       "t": "p",
+       "tekst": "Ter vergelijking: de **gemiddelde natuurlijke achtergrondstraling in België** is **± 2,5–3 mSv per jaar**; een **vlucht Brussel–New York (heen en terug)** geeft **± 0,1 mSv**, ongeveer evenveel als één Rx thorax."
+      },
+      {
+       "t": "callout",
+       "soort": "ezelsbruggetje",
+       "tekst": "*(aanvulling)* **0,1 – 5 – 20**: Rx – CT – PET/CT, telkens een flinke stap hoger (× 50, dan × 4). Eén PET/CT is zoveel als **acht jaar** natuurlijke achtergrondstraling.",
+       "m": [
+        "aanvulling",
+        "ezelsbruggetje"
+       ]
+      },
+      {
+       "t": "p",
+       "tekst": "*Bron: Lambrecht, les 6 dia 77–82*"
+      }
+     ]
+    },
+    {
+     "id": "on10-patient-vele-keuzes-casussen",
+     "titel": "Eén patiënt, vele keuzes: de casussen long en rectum",
+     "blokken": [
+      {
+       "t": "p",
+       "tekst": "**Je gereedschapskist** *(dia 84)*. Bij elke keuze vraag je: **wat levert het op, en wat kost het** (straling, risico, tijd, geld)?"
+      },
+      {
+       "t": "tabel",
+       "rijen": [
+        [
+         "Onderzoek",
+         "Straling",
+         "Invasief",
+         "Snelheid",
+         "Geeft weefsel?"
+        ],
+        [
+         "**Rx thorax**",
+         "laag",
+         "nee",
+         "+++",
+         "nee"
+        ],
+        [
+         "**CT met contrast**",
+         "middel",
+         "nee (contrast)",
+         "+++",
+         "nee"
+        ],
+        [
+         "**MRI**",
+         "geen",
+         "nee",
+         "+",
+         "nee"
+        ],
+        [
+         "**FDG-PET/CT**",
+         "middel–hoog",
+         "nee",
+         "+",
+         "nee"
+        ],
+        [
+         "**Echo(-geleide punctie)**",
+         "geen",
+         "beperkt",
+         "++",
+         "**ja**"
+        ],
+        [
+         "**Endoscopie / EBUS**",
+         "geen",
+         "ja",
+         "++",
+         "**ja**"
+        ],
+        [
+         "**Stagingchirurgie**",
+         "geen",
+         "**ja, hoog**",
+         "–",
+         "**ja**"
+        ]
+       ]
+      },
+      {
+       "t": "callout",
+       "soort": "letop",
+       "tekst": "**geen enkel beeldvormend onderzoek geeft weefsel.** Alleen punctie, endoscopie en chirurgie leveren materiaal voor de patholoog (zie H5).",
+       "m": [
+        "letop"
+       ]
+      },
+      {
+       "t": "p",
+       "tekst": "*Bron: Lambrecht, les 6 dia 84*"
+      }
+     ]
+    },
+    {
+     "id": "on10-casus-long",
+     "titel": "Casus long",
+     "groep": "Eén patiënt, vele keuzes: de casussen long en rectum",
+     "blokken": [
+      {
+       "t": "p",
+       "tekst": "**Stadiëring van longkanker volgens TNM** *(dia 85)*: de uitgebreidheid **lokaal, regionaal en op afstand** in beeld brengen. **T** (tumor): Rx thorax, CT thorax, FDG-PET/CT; **N** (klieren): **FDG-PET/CT**; **M** (metastasen): **FDG-PET/CT**, en voor de hersenen **CT of MRI van de hersenen** (zie H5 voor TNM)."
+      },
+      {
+       "t": "ul",
+       "items": [
+        "**Stap 1 (dia 86).** Een man van 64 jaar, **roker (40 pakjaren)**, al 2 maanden **hoest** en **5 kg gewichtsverlies**. De **Rx thorax** bij de huisarts toont een **massa rechts hilair**. Volgende onderzoek? (A) bronchoscopie met biopsie, (B) **CT thorax-bovenbuik met contrast**, (C) FDG-PET/CT, (D) MRI thorax. *Antwoord (afgeleid uit dia 96: \"Rx: is er iets? CT: waar?\"):* **B**. Na de Rx (er is iets) wil je weten **waar** het zit en hoe groot het is; de bovenbuik neem je mee voor lever en bijnieren.",
+        "**Stap 2 (dia 88).** De CT toont een **tumor van 4 cm in de rechterbovenkwab** en een **vergrote mediastinale klier rechts paratracheaal (station 4R, 1,8 cm)**, verder geen letsels. Volgende stap? (A) EBUS-biopsie van de klier, (B) **FDG-PET/CT**, (C) meteen chirurgie, (D) controle-CT over 3 maanden. *Antwoord (afgeleid uit dia 90 en 96: \"PET: hoe ver?\"):* **B** past bij het verloop van de casus (stap 3 begint met het PET-resultaat). **Let op:** op de dia staat de notitie \"maar ook B eig\", wat erop wijst dat de antwoorddia mogelijk **A** gaf en dat **B ook verdedigbaar** is: beide stappen zijn nodig, de vraag is welke eerst (zie Z3). **Meteen chirurgie** of **afwachten** zijn in elk geval fout.",
+        "**Stap 3 (dia 90).** De PET/CT toont **FDG-opname in de tumor en in klier 4R**, **geen afstandsmetastasen**. Hoe bevestig je **diagnose én N-stadium in één ingreep**? (A) CT-geleide biopsie van de tumor, (B) **EBUS-TBNA van klier 4R**, (C) mediastinoscopie, (D) geen biopsie: de PET volstaat. *Antwoord (afgeleid uit dia 96, 108 en voorbeeldvraag 4):* **B**. **Biopteer het letsel dat het hoogste stadium bewijst**: een positieve klier 4R bewijst tegelijk dat het kanker is (diagnose) én dat het N2 is (stadium). Een biopsie van de tumor zou alleen de diagnose geven. EBUS-TBNA (*(aanvulling)* *endobronchial ultrasound-guided transbronchial needle aspiration*: een naald via de bronchoscoop, onder echogeleiding, in de klier naast de luchtweg) is **minder invasief** dan een mediastinoscopie. En **een PET volstaat nooit**: FDG-opname is geen bewijs van kanker.",
+        "**Stap 4 (dia 93).** EBUS: **adenocarcinoom in klier 4R**; stadium **cT2aN2M0 (IIIA)**. Het MOC overweegt een **curatieve** behandeling. Welk onderzoek is nog nodig? (A) **MRI van de hersenen**, (B) botscan, (C) echografie van de buik, (D) geen: de stadiëring is rond. *Antwoord (afgeleid uit dia 85, 95 en 96):* **A**. Een PET ziet de hersenen slecht (de hersenen nemen zelf veel FDG op, dia 65), dus vóór een zware curatieve behandeling zoek je met een **MRI** naar hersenmetastasen. Hier toont de MRI **16 metastasen** (dia 95)."
+       ],
+       "im": [
+        [],
+        [],
+        [
+         "aanvulling"
+        ],
+        []
+       ],
+       "m": [
+        "aanvulling"
+       ]
+      },
+      {
+       "t": "p",
+       "tekst": "**Wat leert deze casus?** *(dia 96)*"
+      },
+      {
+       "t": "ol",
+       "items": [
+        "**Elk onderzoek beantwoordt een vraag.** **Rx**: is er iets? **CT**: waar? **PET**: hoe ver? **MRI**: de hersenen?",
+        "**Beeldvorming wijst de weg naar weefsel.** **Biopteer het letsel dat het hoogste stadium bewijst.**",
+        "**Multimodaliteit**: de combinatie van **anatomie (CT, MRI)** en **functie (PET)**.",
+        "**Eén onderzoek kan alles veranderen**: van **1 naar 16 hersenmetastasen** betekent **van curatief naar palliatief**."
+       ]
+      },
+      {
+       "t": "p",
+       "tekst": "*Bron: Lambrecht, les 6 dia 85–96*"
+      }
+     ]
+    },
+    {
+     "id": "on10-casus-rectum",
+     "titel": "Casus rectum",
+     "groep": "Eén patiënt, vele keuzes: de casussen long en rectum",
+     "blokken": [
+      {
+       "t": "ul",
+       "items": [
+        "**Stap 1 (dia 97).** Een vrouw van 58 jaar, **positieve iFOBT in het bevolkingsonderzoek**, geen klachten. Volgende stap? (A) CT abdomen, (B) **coloscopie**, (C) iFOBT herhalen, (D) CT-colonografie. *Antwoord (dia 19: \"coloscopie na positieve iFOBT\"):* **B**. Alleen de coloscopie laat zien **én** biopteren (virtuele endoscopie geeft geen biopsie, dia 22); een positieve test herhaal je niet.",
+        "**Stap 2 (dia 99).** Coloscopie: tumor op **8 cm van de anale rand**; biopsie: **adenocarcinoom**. Hoe bepaal je het **lokale T- en N-stadium**? (A) CT abdomen, (B) **MRI bekken**, (C) FDG-PET/CT, (D) echografie van de buik. *Antwoord (dia 44: MRI voor \"rectum en prostaat: lokale stadiëring\"):* **B**. Het uitstekende wekedelencontrast toont de wandlagen, de mesorectale klieren en de **mesorectale fascie**.",
+        "**Stap 3 (dia 101, eerst alleen stemmen, dan 2 minuten overleggen met je buur, dan opnieuw).** MRI bekken: **cT3N1**, de **mesorectale fascie is vrij**. Hoe zoek je naar **afstandsmetastasen**? (A) **CT thorax-abdomen met contrast**, (B) FDG-PET/CT bij iedereen, (C) botscan, (D) MRI hersenen. *Antwoord (afgeleid uit dia 39: CT voor \"stadiëring thorax-abdomen\"; de antwoorddia is een beeld):* **A**. *(aanvulling)* Rectumkanker zaait vooral uit naar **lever en long**; een CT thorax-abdomen ziet die snel, met minder straling dan een PET/CT, die je dus niet \"bij iedereen\" doet.",
+        "**Stap 4 (dia 103).** Na **neoadjuvante behandeling** is de tumor endoscopisch **bijna niet meer zichtbaar**. Hoe evalueer je de **respons**? (A) **MRI bekken + endoscopie**, (B) enkel de tumormerker CEA, (C) Rx thorax, (D) echografie van de buik. *Antwoord (afgeleid uit dia 14 en 44):* **A**: dezelfde modaliteit als bij de stadiëring (MRI bekken) **plus** directe visualisatie (endoscopie). Een tumormerker alleen volstaat niet (zie ook H8: respons beoordeel je bij voorkeur met dezelfde beeldvorming)."
+       ],
+       "im": [
+        [],
+        [],
+        [
+         "aanvulling"
+        ],
+        []
+       ],
+       "m": [
+        "aanvulling"
+       ]
+      },
+      {
+       "t": "p",
+       "tekst": "*Bron: Lambrecht, les 6 dia 97–104*"
+      }
+     ]
+    },
+    {
+     "id": "on10-tissue-is-the-issue",
+     "titel": "Tissue is the issue: interventionele diagnostiek",
+     "blokken": [
+      {
+       "t": "p",
+       "tekst": "*(dia 106)* Terug naar de patiënte van 67 jaar: **nieuwe longkanker, 16 hersenmetastasen op MRI**. Jullie zijn het **multidisciplinair oncologisch consult (MOC)**. Wat heeft het MOC nog nodig vóór de behandelingskeuze? (A) niets: start bestraling van de hersenen, (B) **weefsel met moleculaire analyse**, (C) een biopsie van een hersenmetastase, (D) een tweede MRI. *Antwoord (afgeleid uit dia 107):* **B**. Zonder histologie weet je niet welk type longkanker het is, en zonder **moleculaire analyse (EGFR, ALK, PD-L1)** weet je niet of een doelgerichte therapie of immuuntherapie (zie H8) zinvol is, wat bij uitgezaaide ziekte juist de keuze bepaalt. *(aanvulling)* Het weefsel neem je op de **makkelijkst bereikbare plaats**, niet noodzakelijk in de hersenen (afleiding, niet letterlijk op de dia).",
+       "m": [
+        "aanvulling"
+       ]
+      },
+      {
+       "t": "p",
+       "tekst": "**Beeldvorming toont een letsel, weefsel geeft de diagnose** *(dia 107)*. Het weefsel beantwoordt drie vragen (zie H5 voor het pathologieverslag):"
+      },
+      {
+       "t": "tabel",
+       "rijen": [
+        [
+         "Vraag",
+         "Wat bepaalt de patholoog?"
+        ],
+        [
+         "**Wat is het?**",
+         "**histologie en cytologie**: **goed- of kwaadaardig**, **welk tumortype**"
+        ],
+        [
+         "**Hoe agressief?**",
+         "**histologische graad**, **proliferatie** (bv. **Ki-67**), **pathologisch stadium (pTNM)**"
+        ],
+        [
+         "**Welke behandeling?**",
+         "moleculaire merkers: **long**: EGFR, ALK, PD-L1, ...; **colon**: RAS, MMR/MSI; **borst**: ER, PR, HER2"
+        ]
+       ]
+      },
+      {
+       "t": "callout",
+       "soort": "letop",
+       "tekst": "**geen behandeling zonder histologische diagnose**, behalve in **uitzonderlijke situaties** *(dia 107)*.",
+       "m": [
+        "letop"
+       ]
+      },
+      {
+       "t": "p",
+       "tekst": "**Biopsietechnieken** *(dia 108)*. De voor- en nadelen van cytologie versus histologie en van naald- versus incisie- of excisiebiopsie staan in **H5 (Tissue is the issue)**; hier staat de keuze **per letsel**:"
+      },
+      {
+       "t": "tabel",
+       "rijen": [
+        [
+         "Techniek",
+         "Wat krijg je?",
+         "Typisch voorbeeld"
+        ],
+        [
+         "**Fijne-naaldaspiratie (FNA)**",
+         "**cellen → cytologie**",
+         "schildkliernodule, lymfeklier (**EBUS-TBNA**)"
+        ],
+        [
+         "**Naaldbiopsie (core needle)**",
+         "**weefselcilinder → histologie + moleculair**",
+         "borst, prostaat, lever, long (**CT-geleid**)"
+        ],
+        [
+         "**Endoscopische biopsie**",
+         "**fragmenten via de scoop**",
+         "coloscopie, gastroscopie, bronchoscopie"
+        ],
+        [
+         "**Incisiebiopsie**",
+         "**een deel van het letsel**",
+         "grote wekedelentumor (**sarcoom: in een expertisecentrum**)"
+        ],
+        [
+         "**Excisiebiopsie**",
+         "**het volledige letsel**",
+         "verdacht pigmentletsel (**melanoom**)"
+        ],
+        [
+         "**Chirurgische stadiëring**",
+         "**klieren, peritoneum**",
+         "**sentinelklier**, **mediastinoscopie**, **laparoscopie**"
+        ]
+       ]
+      },
+      {
+       "t": "p",
+       "tekst": "**Koppel het letsel aan de techniek** *(dia 109)*:"
+      },
+      {
+       "t": "tabel",
+       "rijen": [
+        [
+         "Letsel",
+         "Techniek",
+         "Waarom (uit dia 25, 108)"
+        ],
+        [
+         "1. **knobbel van 2 cm in de borst**",
+         "**echogeleide naaldbiopsie**",
+         "echo is het onderzoek van de borst en geleidt de punctie in real time"
+        ],
+        [
+         "2. **vergrote mediastinale klier**",
+         "**EBUS-TBNA**",
+         "klier naast de luchtweg, minimaal invasief"
+        ],
+        [
+         "3. **perifere longnodule van 2 cm**",
+         "**CT-geleide naaldbiopsie**",
+         "perifeer, buiten het bereik van de bronchoscoop; long = lucht, dus geen echo"
+        ],
+        [
+         "4. **verdacht pigmentletsel op de rug**",
+         "**excisiebiopsie**",
+         "bij een mogelijk melanoom neem je het hele letsel weg (zie ook H5: een punch kan het missen)"
+        ],
+        [
+         "5. **borstkanker, oksel klinisch negatief**",
+         "**sentinelklierbiopsie**",
+         "chirurgische stadiëring van de oksel (zie H6)"
+        ]
+       ]
+      },
+      {
+       "t": "p",
+       "tekst": "*Bron: Lambrecht, les 6 dia 105–109 (de koppeling staat niet letterlijk op de dia; ze volgt uit de tabel van dia 108)*"
+      }
+     ]
+    },
+    {
+     "id": "on10-screening-kanker-of-niet",
+     "titel": "Screening: kanker of niet, screenen of niet?",
+     "blokken": [
+      {
+       "t": "p",
+       "tekst": "**Debat (dia 111, stemmen vóór en na de uitleg, dia 116):** \"**Alle zware rokers vanaf 50 jaar moeten een low-dose CT thorax krijgen.**\" Akkoord, niet akkoord, of ik twijfel? Er is geen \"juist\" antwoord op de dia; de docent zet winst en kost naast elkaar (de algemene principes van screening staan in **H2**)."
+      },
+      {
+       "t": "p",
+       "tekst": "**Twee studies** *(dia 113–114)*:"
+      },
+      {
+       "t": "tabel",
+       "rijen": [
+        [
+         "",
+         "**PLCO** (Oken et al., JAMA 2011)",
+         "**NELSON** (de Koning et al., NEJM 2020)"
+        ],
+        [
+         "Populatie",
+         "**hoogrisicopopulatie**, **154 901** deelnemers",
+         "**hoogrisicopopulatie (30 pakjaren)**, **15 789** deelnemers"
+        ],
+        [
+         "Vergelijking",
+         "screening met **Rx thorax** versus gewone zorg",
+         "**CT met volumetrie** versus gewone zorg"
+        ],
+        [
+         "Resultaat",
+         "**geen overlevingswinst** (geen daling van de longkankermortaliteit)",
+         "**wel overlevingswinst**"
+        ]
+       ]
+      },
+      {
+       "t": "p",
+       "tekst": "**Screening heeft ook een prijs** *(dia 115)*:"
+      },
+      {
+       "t": "tabel",
+       "rijen": [
+        [
+         "Winst",
+         "Kost"
+        ],
+        [
+         "**minder sterfte aan longkanker** met **CT-screening bij hoogrisicopersonen** (NELSON)",
+         "**vals-positieven**: veel noduli, extra onderzoeken, **angst**"
+        ],
+        [
+         "**geen winst met Rx thorax** (PLCO)",
+         "**overdiagnose**: tumoren die **nooit klachten** zouden geven"
+        ],
+        [
+         "tumoren in een **vroeger stadium**",
+         "**straling, kost en capaciteit**"
+        ],
+        [
+         "",
+         "**wie selecteer je, en hoe vaak?**"
+        ]
+       ]
+      },
+      {
+       "t": "callout",
+       "soort": "letop",
+       "tekst": "het verschil tussen PLCO en NELSON zit in de **techniek**: een Rx (2D, slecht contrast) ziet een kleine longtumor te laat, een low-dose CT (3D) vindt hem vroeg genoeg om de sterfte te verminderen. Dezelfde vraag (\"screenen?\") krijgt dus een ander antwoord naargelang het onderzoek.",
+       "m": [
+        "letop"
+       ]
+      },
+      {
+       "t": "p",
+       "tekst": "*Bron: Lambrecht, les 6 dia 110–117*"
+      }
+     ]
+    },
+    {
+     "id": "on10-conclusie-beeldvorming-oncologie",
+     "titel": "Conclusie: beeldvorming in de oncologie",
+     "blokken": [
+      {
+       "t": "p",
+       "tekst": "*(dia 118)* Beeldvorming is **onmisbaar** in de aanpak van oncologische problemen, in elke fase: **opsporing, diagnose, staging, behandeling en evaluatie na behandeling**. De **basisconcepten** om te onthouden: **anatomisch versus functioneel**, **ioniserend versus niet-ioniserend**, **multimodaliteit**, en **weefsel blijft nodig: tissue is the issue**."
+      },
+      {
+       "t": "p",
+       "tekst": "**De vijf voorbeeldvragen van de docent** (examenstijl, dia 120–126) staan met hun antwoorden in **Z2**: echografie naast de mammografie bij een voelbare knobbel, ontsteking kan FDG opnemen, MRI met contrast is het gevoeligst voor hersenmetastasen, EBUS-TBNA is de eerste keuze voor een mediastinale klier, en MRI gebruikt geen ioniserende straling."
+      },
+      {
+       "t": "p",
+       "tekst": "*Bron: Lambrecht, les 6 dia 118–126*"
+      }
+     ]
+    }
+   ]
   }
  ],
  "grotelijn": {
@@ -5609,7 +6992,7 @@
      {
       "t": "ol",
       "items": [
-       "**Diagnose is weefsel: de pathologie bepaalt wat het is, hoe agressief en hoe uitgebreid (H5).** Het verslag zegt **type, goed- of kwaadaardig, gradering (kwaadaardigheid van de tumorcellen) en stadium (uitgebreidheid, TNM)**. Verwar graad en stadium niet. De juiste staalname (cytologie voor een snelle, minimaal invasieve uitspraak; weefsel voor architectuur en invasie; vriescoupe tijdens de operatie in 15–60 minuten, FFPE in 24–48 uur) bepaalt de kwaliteit van elke beslissing erna."
+       "**Beeldvorming toont waar het zit, weefsel zegt wat het is (H10, H5).** Elk beeldvormend onderzoek beantwoordt een vraag (**Rx**: is er iets? **CT**: waar? **PET**: hoe ver? **MRI**: de hersenen, de lokale uitbreiding?) en heeft een prijs (straling: Rx ≈ 0,1, CT thorax ≈ 5–7, PET/CT ≈ 20–25 mSv; invasiviteit; vals-positieven zoals FDG-opname bij ontsteking). **Anatomische** (CT, MRI) en **functionele** beeldvorming (PET) vullen elkaar aan (multimodaliteit), maar **geen enkel beeld geeft weefsel**: biopteer het letsel dat het hoogste stadium bewijst. **Diagnose is weefsel: de pathologie bepaalt wat het is, hoe agressief en hoe uitgebreid (H5).** Het verslag zegt **type, goed- of kwaadaardig, gradering (kwaadaardigheid van de tumorcellen) en stadium (uitgebreidheid, TNM)**. Verwar graad en stadium niet. De juiste staalname (cytologie voor een snelle, minimaal invasieve uitspraak; weefsel voor architectuur en invasie; vriescoupe tijdens de operatie in 15–60 minuten, FFPE in 24–48 uur) bepaalt de kwaliteit van elke beslissing erna."
       ],
       "start": 3
      },
@@ -5645,7 +7028,7 @@
     "blokken": [
      {
       "t": "p",
-      "tekst": "*De vragen komen uit de oude examens: het examen van januari 2026 (Leuven, met discussie, en Kulak) en de oude examenvragen 2011–2025 van het vroegere vak hematologie-oncologie, voor zover ze over **deze** leerstof gaan. De hematologievragen uit dat oude vak (anemie, leukemie, lymfoom, transfusie, enz.) horen bij een ander vak en staan hier niet. Probeer eerst zelf te antwoorden. Bij vragen over de beeldvorming (les 6, geen materiaal beschikbaar) is het antwoord een* *(aanvulling)*.",
+      "tekst": "*De vragen komen uit de oude examens: het examen van januari 2026 (Leuven, met discussie, en Kulak) en de oude examenvragen 2011–2025 van het vroegere vak hematologie-oncologie, voor zover ze over **deze** leerstof gaan. De hematologievragen uit dat oude vak (anemie, leukemie, lymfoom, transfusie, enz.) horen bij een ander vak en staan hier niet. Probeer eerst zelf te antwoorden. Bij de vragen over de beeldvorming waren de antwoorden eerst een* *(aanvulling)*; *ze zijn nu nagekeken met de dia's van les 6 (zie H10).*",
       "m": [
        "aanvulling"
       ]
@@ -5896,7 +7279,10 @@
      },
      {
       "t": "p",
-      "tekst": "**55. (H8) Wat is serendipiteit?** *Antwoord:* **een geneesmiddel dat bij toeval ontdekt werd bij het bestuderen van iets anders** (stikstofmosterd)."
+      "tekst": "**55. (H8) Wat is serendipiteit?** *Antwoord:* **een geneesmiddel dat bij toeval ontdekt werd bij het bestuderen van iets anders** (stikstofmosterd). *(les)* Het voorbeeld dat de docent in les 10 uitwerkte, is **cisplatine** (ontdekt bij een experiment met een platina-elektrode: de bacteriën stopten met delen).",
+      "m": [
+       "les"
+      ]
      },
      {
       "t": "p",
@@ -5970,31 +7356,90 @@
     "blokken": [
      {
       "t": "p",
-      "tekst": "**72. Welke beeldvorming is primair functioneel/moleculair en toont metabole processen?** *Antwoord:* **PET** (FDG: glucose-opname, Warburg-effect). MRI, echo, Rx en CT zijn in eerste instantie anatomisch."
+      "tekst": "*(dia)* De dia's van les 6 zijn intussen beschikbaar: de antwoorden hieronder zijn nagekeken en aangevuld met H10 (geen opname van de les).",
+      "m": [
+       "dia"
+      ]
      },
      {
       "t": "p",
-      "tekst": "**73. Waarom is MRI heel goed voor stadiëring?** *Antwoord:* **3D-beeldvorming met zeer goed contrast tussen weke weefsels** (en zonder ioniserende straling); contra-indicaties zijn pacemakers en sommige metalen."
+      "tekst": "**72. (H10) Welke beeldvorming is primair functioneel/moleculair en toont metabole processen?** *Antwoord:* **PET** (FDG: glucose-opname, Warburg-effect). CT en MRI zijn in eerste instantie anatomisch (Rx en echo ook). *(dia)* Op de dia staan als functionele voorbeelden **PET, fMRI en spectroscopie**: MRI kan dus **ook functioneel** werken (perfusie, diffusie, spectroscopie), maar PET is het typevoorbeeld. *Bron: H10, les 6 dia 8 en 44.*",
+      "m": [
+       "dia"
+      ]
      },
      {
       "t": "p",
-      "tekst": "**74. Nadeel van echografie?** *Antwoord:* **ze is niet bruikbaar om botten en lucht in beeld te brengen** (geluid wordt gereflecteerd)."
+      "tekst": "**73. (H10) Waarom is MRI heel goed voor stadiëring?** *Antwoord:* **3D-beeldvorming met zeer goed contrast tussen weke weefsels** (en zonder ioniserende straling); contra-indicaties zijn pacemakers en sommige metalen. *(dia)* Daarom is MRI het onderzoek voor de **lokale stadiëring van rectum en prostaat**, voor **hersenmetastasen** en voor de **intekening** bij radiotherapie en chirurgie. Nadelen: duur, lang, lawaaierig, claustrofobie. *Bron: H10, les 6 dia 44 en 49.*",
+      "m": [
+       "dia"
+      ]
      },
      {
       "t": "p",
-      "tekst": "**75. Wat betekent ALARA?** *Antwoord:* **as low as reasonably achievable**: de stralingsdosis zo laag als redelijkerwijs haalbaar."
+      "tekst": "**74. (H10) Nadeel van echografie?** *Antwoord:* **ze is niet bruikbaar om botten en lucht in beeld te brengen** (geluid wordt gereflecteerd). *(dia)* Andere beperkingen op de dia: **operatorafhankelijk** en **toegankelijkheid**. *Bron: H10, les 6 dia 25.*",
+      "m": [
+       "dia"
+      ]
      },
      {
       "t": "p",
-      "tekst": "**76. Nadeel van SPECT ten opzichte van PET?** *Antwoord:* **lagere resolutie.**"
+      "tekst": "**75. (H10) Wat betekent ALARA?** *Antwoord:* **as low as reasonably achievable**: de stralingsdosis zo laag als redelijkerwijs haalbaar. *(dia)* Extra voorzichtig bij **kinderen en zwangeren**. *Bron: H10, les 6 dia 10.*",
+      "m": [
+       "dia"
+      ]
      },
      {
       "t": "p",
-      "tekst": "**77. Welke beeldvorming kan zowel diagnostisch als therapeutisch gebruikt worden?** *Antwoord:* **endoscopie** (biopsie, resectie)."
+      "tekst": "**76. (H10) Nadeel van SPECT ten opzichte van PET?** *Antwoord:* **lagere resolutie** (*(dia)* 7–12 mm versus 3–5 mm) en **lagere sensitiviteit**. Voordelen van SPECT: goedkoper, wijdverspreid. *Bron: H10, les 6 dia 76.*",
+      "m": [
+       "dia"
+      ]
      },
      {
       "t": "p",
-      "tekst": "**78. Welke bron geeft de hoogste effectieve dosis? (PET/CT, CT, een jaar achtergrondstraling, een vlucht New York-Brussel, Rx)** *Antwoord:* **PET/CT** in deze lijst."
+      "tekst": "**77. (H10) Welke beeldvorming kan zowel diagnostisch als therapeutisch gebruikt worden?** *Antwoord:* **endoscopie** (biopsie, resectie). *(dia)* Therapeutisch: poliepen of tumoren **verwijderen**, **dilatatie** van vernauwingen, **stents** plaatsen. *Bron: H10, les 6 dia 19–21.*",
+      "m": [
+       "dia"
+      ]
+     },
+     {
+      "t": "p",
+      "tekst": "**78. (H10) Welke bron geeft de hoogste effectieve dosis? (PET/CT, CT, een jaar achtergrondstraling, een vlucht New York-Brussel, Rx)** *Antwoord:* **PET/CT** in deze lijst. *(dia)* De cijfers: **PET/CT ≈ 20–25 mSv**, **CT thorax ≈ 5–7 mSv**, **een jaar natuurlijke achtergrondstraling in België ± 2,5–3 mSv**, **vlucht Brussel–New York heen en terug ± 0,1 mSv**, **Rx thorax ≈ 0,1 mSv**. *Bron: H10, les 6 dia 82.*",
+      "m": [
+       "dia"
+      ]
+     },
+     {
+      "t": "p",
+      "tekst": "**79. (H10) *(dia, voorbeeldvraag 1 van de docent)* Vrouw, 45 jaar, voelbare knobbel in de borst. Welk onderzoek doe je naast de mammografie? (echografie, PET/CT, CT thorax, botscan)** *Antwoord:* **echografie**. Echo is het onderzoek van de borst en kan meteen een **echogeleide naaldbiopsie** geleiden. *Bron: H10, les 6 dia 25 en 121, antwoord op dia 126.*"
+     },
+     {
+      "t": "p",
+      "tekst": "**80. (H10) *(dia, voorbeeldvraag 2)* Welke uitspraak over FDG-PET is juist? (FDG-opname bewijst kanker; ook ontsteking kan FDG opnemen; PET geeft geen ioniserende straling; PET vervangt een biopsie)** *Antwoord:* **ook ontsteking kan FDG opnemen** (inflammatoire cellen nemen glucose op via GLUT): vals-positief. PET is ioniserend (≈ 20–25 mSv met de CT) en vervangt nooit weefsel. *Bron: H10, les 6 dia 65 en 122, antwoord op dia 126.*"
+     },
+     {
+      "t": "p",
+      "tekst": "**81. (H10) *(dia, voorbeeldvraag 3)* Welk onderzoek is het gevoeligst voor hersenmetastasen? (CT met contrast, MRI met contrast, FDG-PET, Rx schedel)** *Antwoord:* **MRI met contrast**. In de casus van de les toonde de CT 1 metastase en de MRI er 16. *Bron: H10, les 6 dia 95 en 123, antwoord op dia 126.*"
+     },
+     {
+      "t": "p",
+      "tekst": "**82. (H10) *(dia, voorbeeldvraag 4)* Je wil een vergrote mediastinale klier aanprikken. Wat is de eerste keuze? (mediastinoscopie, EBUS-TBNA, thoracotomie, excisiebiopsie)** *Antwoord:* **EBUS-TBNA**: minimaal invasief, en bewijst in één ingreep de diagnose én het N-stadium. *Bron: H10, les 6 dia 90, 108 en 124, antwoord op dia 126.*"
+     },
+     {
+      "t": "p",
+      "tekst": "**83. (H10) *(dia, voorbeeldvraag 5)* Welk onderzoek gebruikt géén ioniserende straling? (CT, scintigrafie, MRI, PET/CT)** *Antwoord:* **MRI** (magneetveld en radiogolven). CT is röntgen, scintigrafie en PET/CT gebruiken een radioactieve tracer. *Bron: H10, les 6 dia 11 en 125, antwoord op dia 126.*"
+     },
+     {
+      "t": "p",
+      "tekst": "**84. (H10) *(dia)* Een Rx thorax geeft ongeveer 0,1 mSv. Eén CT thorax komt overeen met hoeveel Rx thorax? (± 2, ± 10, ± 50–70, ± 500)** *Antwoord:* **± 50–70** (5–7 mSv gedeeld door 0,1 mSv). En één FDG-PET/CT is ± **200–250** vluchten Brussel–New York heen en terug. *Bron: H10, les 6 dia 78, 80 en 82.*",
+      "m": [
+       "dia"
+      ]
+     },
+     {
+      "t": "p",
+      "tekst": "**85. *(les, H8)* Is osimertinib een tyrosinekinaseremmer of een monoclonale antistof? En cetuximab?** *Antwoord:* **osimertinib = tyrosinekinaseremmer** (uitgang **-tinib**, small molecule, per os); **cetuximab = monoclonale antistof** (uitgang **-ximab**: chimeer). De docent zei dat je de generische namen niet van buiten moet kennen, maar **dit onderscheid wel**. *Bron: H8, les 10 (opname).*"
      }
     ]
    }
@@ -6011,8 +7456,10 @@
      {
       "t": "ul",
       "items": [
-       "**Les 6: beeldvorming en radionucliden (M. Lambrecht).** Er zijn **geen dia's en geen opname** in de zip. Het hoofdstuk ontbreekt daarom. Oude examenvragen over PET, MRI, echo, ALARA, SPECT en stralingsdosis zijn in Z2 beantwoord als *(aanvulling)*. Het deel over radionucliden en theranostiek in H7 komt uit de radiotherapielessen. **Zoek de dia's van les 6 op Toledo en vul dit hoofdstuk aan.**",
-       "**Lessen zonder opname:** les 1, 2, 3, 6, 8, 10 en 12. Voor die lessen steunt de tekst uitsluitend op de dia's, inclusief de notities onder de dia's; wat de docent mondeling toevoegde (en dus examenstof is) ontbreekt. **Opnames bestaan voor les 4, 5, 7, 9 en 11.**",
+       "**Les 6: beeldvorming in de oncologie (M. Lambrecht).** De **dia's zijn er nu** (126 dia's, enkel als tekst van de pdf-viewer: de beelden zelf ontbreken) en vormen **H10** (staat achteraan, hoort logisch na H5). Er is **nog geen opname** (\"geen opname in Toledo\", nagekeken op 11/12/2026): wat de docent mondeling toevoegde, ontbreekt. De oude examenvragen 72–78 in Z2 zijn nagekeken met de dia's (de antwoorden klopten; ze zijn aangevuld), en de vijf voorbeeldvragen van de docent staan erbij (79–83).",
+       "**H10, pollvragen zonder antwoordtekst:** de antwoorddia's van de interactieve vragen zijn **beelden** waarvan geen tekst beschikbaar is. De antwoorden in H10 zijn **afgeleid uit de andere dia's** en staan zo aangeduid. Twijfelgevallen: (1) **casus long stap 2** (na de CT: EBUS-biopsie van klier 4R of eerst FDG-PET/CT?): het verloop van de casus wijst op PET/CT eerst, maar op de dia staat de notitie \"maar ook B eig\", wat erop kan wijzen dat de antwoorddia A gaf; (2) **casus rectum stap 3** (CT thorax-abdomen) en **stap 4** (MRI bekken + endoscopie); (3) de twee **\"kanker of niet?\"-casussen** (talkpleurodese: niet te onderscheiden op PET; diffuse beenmergopname na therapie: reactieve activatie); (4) de **koppeling letsel-techniek** (dia 109) is afgeleid uit de tabel van dia 108; (5) de casus long is een **man van 64 jaar** met na MRI 16 hersenmetastasen, terwijl het MOC op dia 106 spreekt over \"onze patiënte van 67 jaar\" met 16 hersenmetastasen (de openingscasus): de dia's lijken de twee casussen samen te voegen. Zoek de pdf met de beelden of de opname om dit te bevestigen.",
+       "**Lessen zonder opname:** les 1, 2, 3, 6, 8 en 12. Voor die lessen steunt de tekst uitsluitend op de dia's, inclusief de notities onder de dia's; wat de docent mondeling toevoegde (en dus examenstof is) ontbreekt. **Opnames bestaan voor les 4, 5, 7, 9, 10 en 11.** De opname van **les 10** (geneesmiddelen deel 1) is op 16/12/2026 verwerkt in H8 (gemarkeerd *(les)*); ze stopt bij de humanisatie van de monoclonale antistoffen, de rest van het deck kwam in les 11.",
+       "**Les 10, transcriptiefouten:** \"Ringuk\" = **Hryniuk**; \"Harry-cel leukemie\" = **haarcelleukemie**; \"postdoc\" (pertuzumab) = **epitoop**; \"rode Baxter\" (doxorubicine) is onduidelijk: in H8 staat enkel dat doxorubicine **rood** is; \"situximab\" bij de uitleg van de naamgeving is niet zeker te identificeren en is weggelaten. Dat de docent de lettergrepen \"tu\" (tumor) en \"li\" (lymfocyt) uitlegt, staat er wel in.",
        "**Les 7 (oncologische heelkunde):** de opname stopt bij het begin van de centralisatie van zorg. **Window of opportunity, \"less is more\" en innovatie** zijn alleen op de dia's gebouwd.",
        "**Les 11:** een passage in de opname (fase 2-studies) is door de spraakherkenning in een herhalingslus terechtgekomen en onbruikbaar; ze is vervangen door de dia's (\"fase 2: surrogaat eindpunt, bv. response rate\").",
        "**Geen werkzittingen, concept checks of proefexamens** beschikbaar voor dit vak; de markers *(werkzitting)*, *(concept check)* en *(proefexamen)* komen dus niet voor.",
@@ -6024,8 +7471,10 @@
        "**Figuren:** alleen echte afbeeldingen zijn overgenomen; tabellen, lijsten en stroomschema's zijn in tekst herbouwd."
       ],
       "im": [
+       [],
+       [],
        [
-        "aanvulling"
+        "les"
        ],
        [],
        [],
@@ -6047,6 +7496,7 @@
       "m": [
        "aanvulling",
        "concept-check",
+       "les",
        "proefexamen",
        "werkzitting"
       ]

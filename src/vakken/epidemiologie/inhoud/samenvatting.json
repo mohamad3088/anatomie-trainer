@@ -65,7 +65,7 @@
        "t": "ul",
        "items": [
         "de **dia's** van les 1 (introductie), les 2 (causaliteit), les 3 (studiedesigns, 20 oktober), het EU-PARC-college, de guided workshop en de dia's van prof. Vermeersch;",
-        "de **transcripties van de opnames**: Module 1 (introductie, 42 min), Module 1bis (frequentiematen A en B), Module 2 (causaliteit, 36 min, en de video over rookgedrag en studiedesigns), Module 3 (bias, confounding en studiemethodes, 1 u), Module 3B (de kennisclip over wereldgezondheid, \"How to critically read an epidemiological paper\" en \"Policy EU-PARC project\");",
+        "de **transcripties van de opnames**: Module 1 (introductie, 42 min), Module 1bis (frequentiematen A en B), Module 2 (causaliteit, 36 min, en de video over rookgedrag en studiedesigns), Module 3 (bias, confounding en studiemethodes, 1 u), Module 3B (de kennisclip over wereldgezondheid, \"How to critically read an epidemiological paper\" en \"Policy EU-PARC project\"), Module 5 (public health en screening, prof. Vermeersch, les van 14 december 2026, ±1u25);",
         "het **theorie-artikel van Rothman en Greenland** over causaliteit (examenstof, module 2);",
         "de **oefeningen** H1-2 en H3-5 met sleutel, het formularium H2 en de sleutels van de Toledo-quizzen;",
         "de **workshop** (module 4) met de vragenlijsten en sleutelantwoorden bij twee artikels;",
@@ -157,6 +157,7 @@
         "*(dia, Toledo)* De **workshopartikels** (Zhang, Dal Maso, Sørensen) zijn **geen examenleerstof**. De **methode** om zo'n artikel te bespreken moet je wel kunnen toepassen: dat is precies wat de artikelvragen op het examen toetsen (H6).",
         "*(syllabus)* De **video's** die in de les getoond werden (bv. Hans Rosling, de video over longkanker en studiedesigns) zijn examenstof: \"deze voorbeelden dienen gekend te zijn\". Hetzelfde geldt voor de **grote studies en databanken** die besproken werden (Framingham, Life Span Study, Nurses' Health Study, NEST, NHANES, het **PARC-project**).",
         "*(Toledo)* De leerstof van drs. Casella over PARC zit in de **samenvatting** op Toledo; de grote lijnen volstaan.",
+        "*(les, prof. Vermeersch, 14 december 2026)* Over module 5 (H8): het examen is **meerkeuze**. De **criteria van Wilson en Jungner** moet je kennen, maar **niet als opsomming**: je moet bij een gegeven reden kunnen zeggen of het een criterium is (zinnig of onzinnig). \"Echt belangrijk\" zijn de **testperformantie en de impact van de prevalentie**, **wanneer je wel en niet screent**, de **ethische aspecten** en vooral de **evaluatie van bevolkingsonderzoek met de bias** (lead time, length time, volunteer bias: \"een van de kernzaken\"). De **databanken** zijn achtergrond (\"geen rechtstreekse kennis\"). Bij het Vlaamse bevolkingsonderzoek vraagt hij **niet** naar participatiegraden, percentages zonder vervolgonderzoek of welke aandoeningen gescreend worden, wel naar de **uitdagingen** (deelname, opvolging).",
         "Er werd geen rekenmachine vermeld in de examenregeling. De berekeningen (RR, OR, prevalentie) zijn met eenvoudige getallen."
        ],
        "im": [
@@ -170,11 +171,17 @@
          "syllabus"
         ],
         [],
+        [
+         "les",
+         "vermeersch"
+        ],
         []
        ],
        "m": [
         "dia",
-        "syllabus"
+        "les",
+        "syllabus",
+        "vermeersch"
        ]
       }
      ]
@@ -4410,6 +4417,23 @@
        ]
       },
       {
+       "t": "p",
+       "tekst": "*(les, Vermeersch)* De uitleg van prof. Vermeersch (de begrippen kennen jullie ook uit laboratoriumgeneeskunde):",
+       "m": [
+        "les",
+        "vermeersch"
+       ]
+      },
+      {
+       "t": "ul",
+       "items": [
+        "**Precisie**: meet tien keer na elkaar hetzelfde, bv. tien keer de thermometer erin; heeft die genoeg cijfers na de komma, dan zie je kleine verschillen.",
+        "**Juistheid**: hoe dicht zit het gemiddelde van herhaalde metingen bij de **juiste waarde**? Die juiste waarde is een relatief begrip: de meter is gedefinieerd via de lichtsnelheid, maar van **albumine** heeft niemand een gram zuivere stof (je krijgt het nooit 99,9999% zuiver, er zijn mutaties). Van het ene weten we de juiste waarde beter dan van het andere.",
+        "**Nauwkeurigheid** is in de laboratoriumdiagnostiek (en bij screening) het belangrijkst, anders dan in wetenschappelijk onderzoek waar je naar correlaties kijkt: bij één patiënt \"you only get a single shot\". Je meet bij elk kind één keer, niet tien keer om dan het gemiddelde te nemen.",
+        "Op de schietschijven: **links** hoge precisie (altijd op dezelfde plaats), maar lage juistheid en dus lage nauwkeurigheid; **rechts** lage precisie met gemiddeld een hoge juistheid, maar \"dat gemiddelde speelt geen rol\": ook lage nauwkeurigheid."
+       ]
+      },
+      {
        "t": "figuur",
        "bestand": "V_p028.jpg",
        "bijschrift": "Precisie, juistheid en nauwkeurigheid",
@@ -4524,7 +4548,7 @@
       {
        "t": "ul",
        "items": [
-        "**Zelfselectie / volunteer bias**: wie deelneemt, verschilt van wie niet deelneemt. *(les)* Kennen de deelnemers het doel van een studie over levensstijl en gewichtstoename, dan doen sterk obese mensen misschien **selectief niet mee**. *(Vermeersch)* Deelnemers aan screening zijn vaak hoger opgeleid en gezondheidsbewuster (H8).",
+        "**Zelfselectie / volunteer bias**: wie deelneemt, verschilt van wie niet deelneemt. *(les)* Kennen de deelnemers het doel van een studie over levensstijl en gewichtstoename, dan doen sterk obese mensen misschien **selectief niet mee**. *(Vermeersch)* Deelnemers aan screening zijn vaak hoger opgeleid en gezondheidsbewuster (H8). *(les, Vermeersch)* Zijn voorbeeld: de Pearl-index van de pil is in studies bij studentes geneeskunde en verpleegkunde ±0,1%, in het echte leven enkele procenten: wat goed werkt in een studie met gemotiveerde deelnemers, werkt niet vanzelf even goed in het echte leven (H8).",
         "**Healthy worker effect**: *(les)* in een studie op de werkvloer blijven de **gezonde** werknemers over; wie rugpijn of migraine had, ziek thuis zat of de job verliet, valt weg. *(concept check, proefexamen 2024)* **Stuntmannen** hebben een lagere morbiditeit en mortaliteit dan de algemene bevolking: dat komt door het **healthy worker effect** (alleen wie fit is, wordt en blijft stuntman), niet door een gezondere levensstijl.",
         "**Survivor effect**: wie stierf aan de ziekte, wordt niet meer gemeten (vooral bij cross-sectionele studies).",
         "**Loss to follow-up**: *(Casella)* deelnemers verlaten de studie, en de kans dat ze vertrekken **hangt samen met de blootstelling én de uitkomst**. Dat is typisch voor (prospectieve) cohorten. *(aanvulling)* Vallen in beide groepen even veel mensen uit **om redenen los van blootstelling en ziekte**, dan verlies je vooral precisie en geen validiteit.",
@@ -5913,9 +5937,11 @@
       },
       {
        "t": "p",
-       "tekst": "De kaarten tonen de ongelijkheid: de **incidentie** is het hoogst in Noord-Amerika, West-Europa en Australië, maar de **mortaliteit** is relatief hoog in Afrika en delen van Azië, waar de toegang tot diagnose en behandeling slechter is. *(dia)* Er is ook **ongelijkheid in screening**: in 2019 nam in Europa ±66% van de vrouwen van 50–69 jaar deel aan borstkankerscreening, van meer dan 80% in sommige landen tot minder dan 10% in andere, vooral in Oost-Europa (Eurostat).",
+       "tekst": "De kaarten tonen de ongelijkheid: de **incidentie** is het hoogst in Noord-Amerika, West-Europa en Australië, maar de **mortaliteit** is relatief hoog in Afrika en delen van Azië, waar de toegang tot diagnose en behandeling slechter is. *(dia)* Er is ook **ongelijkheid in screening**: in 2019 nam in Europa ±66% van de vrouwen van 50–69 jaar deel aan borstkankerscreening, van meer dan 80% in sommige landen tot minder dan 10% in andere, vooral in Oost-Europa (Eurostat). *(les, Vermeersch)* Prof. Vermeersch toonde een WHO-kaart van de incidentie van borstkanker bij vrouwen van 50–69 jaar: België zit in de groep met de **hoogste** waarde. Een opvallend lage incidentie in een land kan betekenen dat de **diagnostiek** er minder goed is (niet elke vrouw met borstkanker wordt gevonden), en verschillen in deelname aan screening spelen mee (H8).",
        "m": [
-        "dia"
+        "dia",
+        "les",
+        "vermeersch"
        ]
       },
       {
@@ -5949,8 +5975,9 @@
       },
       {
        "t": "p",
-       "tekst": "*(Vermeersch)* Ook binnen België verschilt de levensverwachting van de minst en de meest bevoorrechte groep in 2020 gemiddeld **8 jaar** (H8).",
+       "tekst": "*(Vermeersch)* Ook binnen België verschilt de levensverwachting van de minst en de meest bevoorrechte groep in 2020 gemiddeld **8 jaar** (H8). *(les, Vermeersch)* Hoger opgeleide en rijkere mensen worden gemiddeld ouder, maar dat is **geen causaal verband**: er spelen veel factoren, o.a. de levensstijl. En een gemiddelde verbergt verschillen: in Thailand is de vaccinatiegraad nationaal 80 tot 90%, met grote verschillen tussen provincies (aanvaarding, bereikbaarheid, logistiek); in Ghana is de groeiachterstand vooral een probleem van het armste inkomenskwintiel (H8).",
        "m": [
+        "les",
         "vermeersch"
        ]
       }
@@ -6566,9 +6593,36 @@
       },
       {
        "t": "p",
-       "tekst": "*(dia, kernbegrippen)* Je moet kennen: de nationale en internationale databanken, ongelijkheid in preventieve zorg, het doel van bevolkingsonderzoek, de **principes van Wilson en Jungner**, de testperformantie en de **impact van de prevalentie**, de ethiek van bevolkingsonderzoek, de **evaluatie van bevolkingsonderzoek en de oorzaken van bias**, en het bevolkingsonderzoek in Vlaanderen. Er is **geen opname** van deze les; alles komt uit de dia's.",
+       "tekst": "*(dia, kernbegrippen)* Je moet kennen: de nationale en internationale databanken, ongelijkheid in preventieve zorg, het doel van bevolkingsonderzoek, de **principes van Wilson en Jungner**, de testperformantie en de **impact van de prevalentie**, de ethiek van bevolkingsonderzoek, de **evaluatie van bevolkingsonderzoek en de oorzaken van bias**, en het bevolkingsonderzoek in Vlaanderen. *(les, 14 december 2026)* Er is nu wel een opname van de les; wat prof. Vermeersch er mondeling aan toevoegde, staat hieronder als *(les)*. Hij stelde zich voor als klinisch bioloog voor de zeldzame ziekten en verantwoordelijke van de **neonatale screening in Leuven**: vandaar zijn vele voorbeelden uit de hielprik.",
        "m": [
-        "dia"
+        "dia",
+        "les"
+       ]
+      },
+      {
+       "t": "p",
+       "tekst": "*(les)* **Wat hij als examenstof aanduidde** (bij de dia met de kernbegrippen):",
+       "m": [
+        "les"
+       ]
+      },
+      {
+       "t": "ul",
+       "items": [
+        "de **databanken** zijn \"geen rechtstreekse kennis\", eerder achtergrond: waar vind je data voor een masterproef of een beursaanvraag? De lijst met OECD-statistieken \"moet je niet gaan leren\";",
+        "**ongelijkheid in preventieve zorg** moet je begrijpen: iedereen moet toegang hebben, de behandelingen moeten terugbetaald zijn;",
+        "het **doel** van bevolkingsonderzoek moet je begrijpen;",
+        "de **criteria van Wilson en Jungner** \"moet je kennen\", **niet als opsomlijst**, maar zo dat je bij een gegeven reden kunt zeggen of het een criterium is (of de reden zinnig of onzinnig is). Het examen is meerkeuze;",
+        "**testperformantie en de impact van de prevalentie** is \"echt wel belangrijk\", net als **wanneer je wel en niet screent** en de **ethische aspecten**;",
+        "de **evaluatie van bevolkingsonderzoek en de bias** (lead time, length time, volunteer bias) is \"een van de kernzaken\";",
+        "bij het **Vlaamse bevolkingsonderzoek** vraagt hij **niet** naar de participatiegraad, het percentage zonder correct vervolgonderzoek of welke aandoeningen in het programma zitten (\"algemene vorming\"), en de frequenties van de neonatale aandoeningen moet je niet van buiten leren. De **uitdagingen** (mensen doen komen, het vervolgonderzoek laten doen: wat de performantie van een programma beïnvloedt) moet je wel kennen."
+       ]
+      },
+      {
+       "t": "p",
+       "tekst": "*(les)* **Waarom screening een bevoegdheid van de gemeenschappen is.** In België organiseren de **gemeenschappen** het preventieve bevolkingsonderzoek, de **federale** overheid de curatieve zorg. Dat is niet uitzonderlijk: in Duitsland is volksgezondheid een bevoegdheid van de deelstaten, in Frankrijk is alles nationaal. Het werd geen federale materie omdat de **keuzes verschillen**, bv. hoeveel **vals-positieven** men aanvaardt.",
+       "m": [
+        "les"
        ]
       }
      ]
@@ -6591,9 +6645,19 @@
       {
        "t": "ul",
        "items": [
-        "**Sciensano**: een openbare instelling voor **volks- en diergezondheid** die opdrachten uitvoert op **vijf niveaus**: federaal, regionaal, gemeenschap, Europees en internationaal. Sciensano publiceert bv. het rapport over **levensverwachting en levenskwaliteit** (de *Health Status Report*).",
+        "**Sciensano**: een openbare instelling voor **volks- en diergezondheid** die opdrachten uitvoert op **vijf niveaus**: federaal, regionaal, gemeenschap, Europees en internationaal. *(les)* Sciensano ontstond uit de **fusie** van het vroegere Wetenschappelijk Instituut Volksgezondheid met de diergeneeskundige afdeling: dierengezondheid raakt ook de mens (tbc in een koeienstal kan mensen besmetten). Sciensano publiceert bv. het rapport over **levensverwachting en levenskwaliteit** (de *Health Status Report*).",
         "**Statbel** (\"België in cijfers\"): het Belgische **statistiekbureau**, dat betrouwbare cijfers verzamelt over economie, samenleving en grondgebied.",
         "**www.gezondbelgie.be**: een samenwerking tussen de federale overheid, Sciensano, het **Federaal Kenniscentrum (KCE)** en het **RIZIV/INAMI**."
+       ],
+       "im": [
+        [
+         "les"
+        ],
+        [],
+        []
+       ],
+       "m": [
+        "les"
        ]
       },
       {
@@ -6601,6 +6665,21 @@
        "tekst": "*(dia)* Voorbeelden uit die bronnen: de **levensverwachting bij de geboorte** in België (2000–2024) stijgt, voor vrouwen hoger dan voor mannen (met een dip in 2020 door COVID); België ligt net boven het gemiddelde van de EU-14; en de sterfte in 2020–2021 verschilde sterk volgens sociodemografische kenmerken.",
        "m": [
         "dia"
+       ]
+      },
+      {
+       "t": "p",
+       "tekst": "*(les)* Wat de prof erbij zei:",
+       "m": [
+        "les"
+       ]
+      },
+      {
+       "t": "ul",
+       "items": [
+        "de **knik in 2020** in de levensverwachting komt door de **COVID-pandemie**; België scoort voor de mortaliteit rond het **gemiddelde**;",
+        "de samenhang met **welvaart** is niet één op één: Duitsland scoort lager, o.a. omdat er **meer gerookt** wordt;",
+        "**hoger opgeleide** (en rijkere) mensen worden gemiddeld **ouder**, bij mannen én vrouwen. Dat is **geen causaal verband**: er spelen veel factoren, o.a. de **levensstijl**, die indirect aan het inkomen hangt (in de VS is fastfood economisch de goedkoopste manier om aan calorieën te komen, medisch allesbehalve)."
        ]
       },
       {
@@ -6623,6 +6702,13 @@
        ],
        "m": [
         "dia"
+       ]
+      },
+      {
+       "t": "p",
+       "tekst": "*(les)* De **WHO** is voor wereldwijde data de **enige echte speler**: ook het World Economic Forum (de \"leading causes of death\") en de Europese Unie gebruiken voor de doodsoorzaken **WHO-data**. Het verzamelen is zo complex dat die data **nooit heel recent** kunnen zijn.",
+       "m": [
+        "les"
        ]
       },
       {
@@ -6674,9 +6760,41 @@
       },
       {
        "t": "p",
+       "tekst": "*(les)* De prof voegde toe:",
+       "m": [
+        "les"
+       ]
+      },
+      {
+       "t": "ul",
+       "items": [
+        "wereldwijd zijn **kinderen van lager opgeleide ouders** beduidend minder gevaccineerd. Bij ons speelt dat minder, in ontwikkelingslanden sterk: vaccinatiecampagnes moeten daarom inzetten op **outreach** en het **tegengaan van desinformatie**;",
+        "**Thailand** heeft nationaal een redelijke vaccinatiegraad (80 tot 90%), maar binnen het land zijn er grote verschillen door de **aanvaarding** bij de mensen, de **bereikbaarheid** en de **logistieke keten**. **Oorlog** is een typisch problematische factor (niet in Thailand, wel bv. in het Grote Merengebied);",
+        "in **Ghana** is de groeiachterstand (een maat voor ondervoeding of slechtere zorg), ingedeeld in **inkomenskwintielen**, vooral een probleem van het **armste vijfde**: ook binnen lage-inkomenslanden zijn de verschillen groot;",
+        "ook de **leerachterstand** in België is een voorbeeld van verschillen binnen een land."
+       ]
+      },
+      {
+       "t": "p",
        "tekst": "*(dia)* **Cardiovasculair risico.** De **SCORE2**-algoritmen voorspellen het 10-jaarsrisico op CVD, gekalibreerd per Europese risicoregio (laag, gemiddeld, hoog, zeer hoog): een 50-jarige roker met dezelfde bloeddruk en cholesterol heeft een ander risico in een laag- dan in een zeer hoog-risicoland. *(dia)* Een NEJM-studie (2023) van het Global Cardiovascular Risk Consortium berekende dat **vijf modificeerbare risicofactoren** (BMI, systolische bloeddruk, non-HDL-cholesterol, roken en diabetes) samen **57,2%** (vrouwen) en **52,6%** (mannen) van de 10-jaarsincidentie van CVD verklaren, en **22,2%** en **19,1%** van de sterfte door alle oorzaken. Die **populatie-attributieve fracties** verschillen per regio.",
        "m": [
         "dia"
+       ]
+      },
+      {
+       "t": "p",
+       "tekst": "*(les)* Hoe de prof die studie las: ongelijkheid speelt niet alleen in de epidemiologische data (sterfte, ondervoeding), maar ook in de **impact van de gezondheidszorg**. De relevante vraag is niet alleen welke risicofactoren er zijn, maar of we ze **op bevolkingsniveau efficiënt kunnen behandelen**.",
+       "m": [
+        "les"
+       ]
+      },
+      {
+       "t": "ul",
+       "items": [
+        "In **Europa** (en Australië) verklaren de vijf risicofactoren een goede **50% van de incidentie**, maar **minder dan 20% van de mortaliteit**. Dat is goed nieuws: de risicofactoren voorspellen de events goed, en de **behandeling lijkt te werken**.",
+        "In **Azië, Noord-Afrika en het Midden-Oosten** is hun bijdrage aan de incidentie even groot (of iets groter), maar aan de **mortaliteit veel groter**: de risicofactoren zijn gekend en aanwezig, maar worden er **onvoldoende behandeld**. Ook in de **VS** en **Zuid-Amerika** ligt de mortaliteit wat hoger.",
+        "In **Afrika bezuiden de Sahara** zou je maar ±30% van de events en van de mortaliteit verklaren; de prof betwijfelt dat er daar andere risicofactoren spelen en denkt eerder aan **onvoldoende data**.",
+        "Bij **roken** is het cardiovasculaire effect, anders dan bij kanker, vrij **acuut**: wie stopt, verbetert snel. Vrouwen hebben op dezelfde leeftijd een lager risico dan mannen."
        ]
       }
      ]
@@ -6690,6 +6808,20 @@
        "tekst": "*(dia, WHO 2020)* **Definitie**: *\"Het doel van screening is mensen te identificeren in een schijnbaar gezonde populatie die een hoger risico hebben op een gezondheidsprobleem, zodat een vroege behandeling of interventie aangeboden kan worden en zo de incidentie en/of de mortaliteit van dat probleem in de populatie dalen.\"*",
        "m": [
         "dia"
+       ]
+      },
+      {
+       "t": "p",
+       "tekst": "*(les)* Een **schijnbaar gezonde populatie** (*apparently healthy*) is bv. alle pasgeborenen die niet kritisch ziek zijn, of alle vrouwen van 50 jaar voor borstkanker (een 70-jarige hoeft niet kerngezond te zijn). Iemand met een **verhoogd risico** identificeren is **niet hetzelfde** als zeggen dat hij de aandoening heeft. En de premisse is dat vroeger opsporen leidt tot een vroegere behandeling en zo tot minder incidentie of sterfte.",
+       "m": [
+        "les"
+       ]
+      },
+      {
+       "t": "p",
+       "tekst": "*(les)* **Verschil met curatieve zorg.** Bij een arts kun je buitengaan met de diagnose van een onbehandelbare kanker. In een screeningsprogramma kan dat in principe niet: in de neonatale screening worden **onbehandelbare aandoeningen niet opgespoord en niet gerapporteerd**.",
+       "m": [
+        "les"
        ]
       }
      ]
@@ -6713,6 +6845,20 @@
         "screeningstests **sorteren schijnbaar gezonde personen** in wie de ziekte **waarschijnlijk** heeft en wie **waarschijnlijk niet**;",
         "**een screeningstest is niet bedoeld als diagnose**;",
         "wie een positief of verdacht resultaat heeft, moet **doorverwezen** worden naar de arts voor diagnose en behandeling."
+       ]
+      },
+      {
+       "t": "p",
+       "tekst": "*(les)* De achtergrond: de eerste moderne screening was die op **fenylketonurie** (een erfelijk defect in de omzetting van fenylalanine naar tyrosine), begin jaren 60 in de VS als groot proefproject bij ongeveer **500.000 pasgeborenen**, daarna snel uitgerold in de westerse wereld. De \"tests, onderzoeken of procedures\" zijn breed op te vatten: bij borstkankerscreening is dat een RX-onderzoek, bij neonatale screening een labotest.",
+       "m": [
+        "les"
+       ]
+      },
+      {
+       "t": "p",
+       "tekst": "*(les)* **Moderne screening wordt continu aangeboden.** Iedereen in een dorp screenen bij een **uitbraak van tbc**, of screenen op **COVID**, valt **niet** onder preventief bevolkingsonderzoek.",
+       "m": [
+        "les"
        ]
       }
      ]
@@ -6745,6 +6891,36 @@
        ]
       },
       {
+       "t": "p",
+       "tekst": "*(les)* De uitleg en voorbeelden van de prof bij de principes:",
+       "m": [
+        "les"
+       ]
+      },
+      {
+       "t": "ul",
+       "items": [
+        "**Aanvaarde behandeling (2, 8).** Er moet een **gestandaardiseerd zorgtraject** zijn dat **op voorhand vastligt**. Het mag niet zo zijn dat ouders met een positief resultaat in ziekenhuis A horen dat hun kind gaat sterven, in B dat er niets aan de hand is en in C iets ertussenin. Daarmee hangt het afgesproken beleid over **wie je behandelt** samen.",
+        "**Voorzieningen voor diagnose en behandeling (3).** Je mag **niet screenen op aandoeningen zonder behandeling**. Een \"beproefde strategie\" van de farmaceutische industrie: een firma met een duur geneesmiddel (40.000 tot 100.000 euro per jaar) dat nog niet terugbetaald is, betaalt zelf een screening om patiënten te vinden en zo de overheid tot terugbetaling te dwingen. Voorbeeld: **SMA** en **baby Pia**, waarbij een pr-bureau de ouders begeleidde om via de media terugbetaling te krijgen.",
+        "**Latente of vroeg-symptomatische fase (4).** Maakt vroeg opsporen geen verschil, dan maak je mensen alleen ongerust. Waarom ouders op zes dagen vertellen dat hun kind een ziekte heeft die pas op zes jaar uitbreekt, als je de behandeling toch pas dan start? Zonder impact op de levensverwachting doe je dat niet.",
+        "**Geschikte test (5).** Er moet een goed onderzoek zijn om de aandoening te **bevestigen**: genetisch, biochemisch, beeldvorming.",
+        "**Aanvaardbaar voor de bevolking (6).** Bv. **next generation sequencing** bij de neonatale screening: is dat aanvaardbaar? In België gebeurt het niet in eerste lijn.",
+        "**Natuurlijk verloop gekend (7).** Een genetische screening op een aandoening met een **lage penetrantie** is per definitie geen goed idee. Voorbeeld: **acute porfyrie**, penetrantie minder dan 5%: je maakt mensen ongerust over een levenslang risico van minder dan 5%, en je gaat geen geneesmiddel van 40.000 euro per jaar geven aan iemand zonder aanvallen. Je moet de mensen identificeren die **effectief klinisch ziek zullen worden**, zonder veel mensen onterecht te behandelen. Dat verklaart mee waarom sommige aandoeningen in sommige landen wel en in andere niet gescreend worden.",
+        "**Kosten (9).** Economisch aanvaardbaar, **inclusief diagnose en behandeling**.",
+        "**Continu (10).** Je kunt niet \"het jaar voor de verkiezingen\" eenmalig een screeningsactie organiseren en dan stoppen. Dat kan een **pilootproject** zijn, maar geen bevolkingsonderzoek."
+       ]
+      },
+      {
+       "t": "callout",
+       "soort": "letop",
+       "tekst": "*(les)* De prof vraagt de criteria niet als opsomming. Op het examen krijg je redenen om (niet) te screenen en moet je herkennen welke zinnig zijn en welke een Wilson-Jungner-criterium zijn.",
+       "m": [
+        "les",
+        "letop"
+       ],
+       "lo": "EP8-LO1"
+      },
+      {
        "t": "callout",
        "soort": "ezelsbruggetje",
        "tekst": "Groepeer ze in vier vragen. **De ziekte** (1 belangrijk, 4 latente fase, 7 natuurlijk verloop gekend). **De test** (5 geschikt, 6 aanvaardbaar). **De zorg erna** (2 behandeling, 3 voorzieningen, 8 wie behandelen). **De organisatie** (9 kosten, 10 continu).",
@@ -6768,6 +6944,13 @@
       },
       {
        "t": "p",
+       "tekst": "*(les)* Je beoordeelt dus niet alleen of de test de aandoening goed opspoort, maar de **volledige pathway**: de doelgroep identificeren, de mensen **bereiken en overtuigen** (de **participatiegraad**), testen, wie afwijkend is doorsturen, en dan moet die persoon ook echt een behandeling met een positieve uitkomst krijgen. \"We leven niet in een stalinistische dictatuur\": mensen zijn **vrij**. Kiest wie een afwijkend resultaat heeft om zich niet te laten behandelen, dan daalt de efficiëntie van het programma. De prof toont verderop programma's die daarom (of om andere redenen) werden afgevoerd.",
+       "m": [
+        "les"
+       ]
+      },
+      {
+       "t": "p",
        "tekst": "*(dia)* Er zijn **vier momenten** waarop men kan screenen:",
        "m": [
         "dia"
@@ -6780,6 +6963,13 @@
         "**antenataal**: bv. de **NIPT** (niet-invasieve prenatale test);",
         "**neonataal**: **alle** pasgeborenen;",
         "**postnataal**: een geselecteerde groep, bv. **borstkankerscreening**."
+       ]
+      },
+      {
+       "t": "p",
+       "tekst": "*(les)* Over de preconceptionele screening: in **België** kan een koppel zich **tegen betaling** laten screenen op een panel van aandoeningen. Zijn beiden drager van een recessieve aandoening, dan is het risico 25%; soms is dan **pre-implantatiediagnostiek** mogelijk. In de **Verenigde Arabische Emiraten** is het **verplicht**: wie zich niet laat screenen, mag niet trouwen (vermoedelijk alleen voor Emirati's, niet voor de vele immigranten). Volgens onze ethische principes is zo'n verplichting niet aanvaardbaar (zie autonomie hieronder).",
+       "m": [
+        "les"
        ]
       }
      ]
@@ -6810,6 +7000,32 @@
       },
       {
        "t": "p",
+       "tekst": "*(les)* Wie beslist wat in de screening komt, heeft een **ethisch reflectiekader** nodig. In Vlaanderen (en Nederland) \"begint men niet in het wild te screenen\": er is een **werkgroep preventieve gezondheidszorg** en het voorstel passeert nog andere instanties. De voorbeelden van de prof per kader:",
+       "m": [
+        "les"
+       ]
+      },
+      {
+       "t": "ul",
+       "items": [
+        "**Deontologisch.** De schade bij de gezonden weegt niet op tegen het mogelijke voordeel voor de zieken. Dat weegt zwaar in **Noord-Europa**. **Vlaanderen aanvaardt minder vals-positieven dan Franstalig België**, dus liggen de **cut-offs hoger**. In **Noorwegen** wordt elk afwijkend resultaat van de neonatale screening eerst nog **genetisch bevestigd** vóór het meegedeeld wordt (ook omdat het land zo groot is: iemand 500 km laten vliegen kost 1.000 à 2.000 euro, bij ons rijd je 20 km of word je thuis geprikt). In de **VS** daarentegen weegt het **recht om te weten** van de burger zwaarder.",
+        "**Utilitaristisch.** Redeneren op bevolkingsniveau: wat kost het, wat brengt het op? Voorbeeld: in **Denemarken** werd **IVF** terugbetaald na de berekening dat vooral hoger opgeleide koppels in een stabiele relatie zonder IVF geen kinderen krijgen, en dat hun kinderen netto bijdragen aan de maatschappij. \"Elke euro kan maar één keer uitgegeven worden\": de overheid denkt soms utilitaristisch, daar moeten we eerlijk in zijn.",
+        "**Pragmatisch**, met de WHO-principes:",
+        "↳ **autonomie**: in de Emiraten, waar je zonder screening niet mag trouwen, speelt autonomie nauwelijks; **waardigheid** betekent ook dat je mensen respecteert die niet willen meedoen en niemand dwingt;",
+        "↳ **non-maleficence** (*primum non nocere*) en **beneficence**: geen schade aan de grote groep die de aandoening **niet** heeft. Gescreende aandoeningen hebben typisch een prevalentie **onder 1 op 1.000**, dus zelfs een klein percentage vals-positieven levert **veel meer vals-positieven dan echt-positieven**;",
+        "↳ **rechtvaardigheid en billijkheid**: alle groepen moeten toegang hebben tot de behandeling, proportioneel. In **Frankrijk** screende men eerst alleen op **sikkelcelanemie** als op het kaartje een vakje \"West-Afrikaanse origine\" aangekruist was; wie het kruisje vergat, miste een diagnose, dus screent men nu iedereen. In **Vlaanderen** zit sikkelcelanemie **niet** in de screening (op bevolkingsniveau te weinig voordeel voor de kost), in **Brussel en Franstalig België wel** (meer patiënten). In **Engeland** kwamen mucoviscidose (\"Noord-Europees\") en sikkelcelanemie er samen in, op vraag van de Afrikaanse gemeenschap;",
+        "↳ **eerlijkheid en transparantie**: duidelijk uitleggen waarom je keuzes maakt. Er zijn **belangengroepen** (bv. fabrikanten van een geneesmiddel van 40.000 euro per jaar die blijven lobbyen en aanbieden de screening te betalen) waarvan de belangen soms haaks staan op de volksgezondheid."
+       ]
+      },
+      {
+       "t": "p",
+       "tekst": "*(les)* De andere kant: wie **te dogmatisch** redeneert, gaat te traag. In **Engeland** kwam **SMA** pas nu in de screening, mee door brieven in The Lancet van een collega (lobbying \"in positieve zin\"), hoewel de grote SMA-studies er gebeurden; **SCID** zit er officieel niet in, maar iedereen wordt getest via een studie bij honderdduizenden baby's. Daar duurt het 10 à 15 jaar door de vele gezondheidseconomische studies. De prof vindt het **goed dat SMA in Vlaanderen in de screening zit**. Uiteindelijk maken de **beleidsmakers**, die de burgers vertegenwoordigen, de afweging.",
+       "m": [
+        "les"
+       ]
+      },
+      {
+       "t": "p",
        "tekst": "*(dia)* Het **evenwicht tussen voordelen en schade**: de voordelen zijn minder sterfte, minder ernstige of ingrijpende behandeling, minder incidentie, minder doden; de schade zijn **overdiagnose**, **vals-negatieven**, **vals-positieven** en de **nadelen van de opvolgtests**. De beleidsmaker moet alles afwegen in de context van zijn gezondheidssysteem en waarden.",
        "m": [
         "dia"
@@ -6831,9 +7047,24 @@
       },
       {
        "t": "p",
-       "tekst": "*(dia)* De begrippen **precisie, juistheid en nauwkeurigheid** staan in H5 (de schietschijf).",
+       "tekst": "*(les)* De screeningstest moet vooral **economisch verantwoord** zijn: je zoekt **kostenefficiënt in grote groepen**. Een voorbeeld: een **aminozuurprofiel** kost in de screening ±4 euro, klinisch ±50 euro; het klinische profiel scheidt alle aminozuren, vindt meer aandoeningen en heeft een **4 à 5 keer kleinere imprecisie**. Met een **glucometer** diagnosticeer je geen diabetes, en met de neonatale screening geen **maple syrup urine disease (MSUD)**: je kunt het **vermoeden**, de diagnose vraagt duurdere technieken, die je om economische redenen niet voor screening gebruikt. Hetzelfde principe (screeningstest, bij afwijking een diagnostische test) geldt voor de screening op dikkedarm-, baarmoederhals- en borstkanker.",
        "m": [
-        "dia"
+        "les"
+       ]
+      },
+      {
+       "t": "p",
+       "tekst": "*(les)* Wie positief is, wordt doorverwezen naar een **arts**, ook voor de **omkadering**: het resultaat moet uitgelegd worden. De **ongerustheid**, zeker bij de vals-positieven, is een van de belangrijkste ongewilde effecten van screening.",
+       "m": [
+        "les"
+       ]
+      },
+      {
+       "t": "p",
+       "tekst": "*(dia)* De begrippen **precisie, juistheid en nauwkeurigheid** staan in H5 (de schietschijf). *(les)* Voor screening telt vooral de **nauwkeurigheid (accuracy)**: bij één patiënt \"you only get a single shot\", je meet bij elk kind één keer, niet tien keer om een gemiddelde te nemen.",
+       "m": [
+        "dia",
+        "les"
        ]
       }
      ]
@@ -6897,6 +7128,20 @@
        ]
       },
       {
+       "t": "p",
+       "tekst": "*(les)* Dat is precies **waarom Se en Sp zo populair** zijn in wetenschappelijke artikels en bijsluiters: je kunt ze berekenen **zonder de prevalentie te kennen**. Voor de sensitiviteit neem je 100 zieken, voor de specificiteit 100 niet-zieken. Voor de **PPV** moet je de prevalentie wel kennen.",
+       "m": [
+        "les"
+       ]
+      },
+      {
+       "t": "p",
+       "tekst": "*(les)* **De epidemioloog denkt in groepen, de clinicus in individuen.** \"Een epidemioloog is een communist, die denkt in groepen; een clinicus is een individualist.\" De overheid kijkt op populatieniveau: als we 11 miljoen Belgen screenen, hoeveel positieven, negatieven en behandelden levert dat op? Een screening houdt geen rekening met het individuele risico: **iedereen wordt gelijk gescreend** op borstkanker, of je moeder BRCA1-positief is of niet. Een clinicus begint met een anamnese en kijkt naar de risico's van zijn patiënt; hij heeft (ook juridisch) een arts-patiëntrelatie en moet maximaal voor die ene patiënt zorgen, en mag dus ook een diagnose geven waaraan de patiënt overlijdt.",
+       "m": [
+        "les"
+       ]
+      },
+      {
        "t": "callout",
        "soort": "ezelsbruggetje",
        "tekst": "**Se en Sp lees je verticaal (vertrek van de ziekte), PPV en NPV horizontaal (vertrek van de test).** De patiënt kent alleen zijn testresultaat: voor hem tellen de PPV en de NPV.",
@@ -6939,6 +7184,28 @@
        "bron": "Bron: Vermeersch dia 30"
       },
       {
+       "t": "p",
+       "tekst": "*(les)* De prof formuleerde het zo: kies de drempel zodat je het aantal **vals-negatieven beperkt met zo weinig mogelijk vals-positieven**. Hoe groot de overlap is, hangt af van de aandoening en de test. Sommige tests zijn gewoon niet goed: **mucoviscidose** (een defect in de CFTR-transporter) spoor je op met **immunoreactief trypsine (IRT)**, maar daarvoor moet er iets in de bloedbaan lekken; er bestaat geen optimale bloedtest. Erfelijke metabole ziekten van de **lever** zijn daarentegen vaak makkelijk op te sporen in het bloed. Als **hoge waarden positief** zijn:",
+       "m": [
+        "les"
+       ]
+      },
+      {
+       "t": "ul",
+       "items": [
+        "**cut-off verhogen**: sensitiviteit **daalt**, specificiteit **stijgt**;",
+        "**cut-off verlagen**: sensitiviteit **stijgt**, specificiteit **daalt**;",
+        "je kunt door de cut-off te verschuiven **nooit Se en Sp allebei verhogen**; hetzelfde geldt voor de PPV en de NPV."
+       ]
+      },
+      {
+       "t": "p",
+       "tekst": "*(les)* Is de overlap een probleem, dan zijn er twee uitwegen: een **second-tier test** (een afwijkend resultaat eerst **bevestigen met een tweede techniek** vóór je het meedeelt of de patiënt doorverwijst), of een **andere test** (al is de vraag dan waarom je de slechte test gebruikte, tenzij het een nieuwe test was).",
+       "m": [
+        "les"
+       ]
+      },
+      {
        "t": "callout",
        "soort": "letop",
        "tekst": "*(proefexamen oud curriculum)* \"Als men de cut-off verlaagt, dalen de sensitiviteit én de specificiteit\" of \"stijgen de PPV én de NPV\": **geen van beide** klopt. Sensitiviteit en specificiteit bewegen **in tegengestelde richting**.",
@@ -6946,7 +7213,7 @@
         "letop",
         "proefexamen"
        ],
-       "lo": "EP8-LO1"
+       "lo": "EP8-LO2"
       }
      ]
     },
@@ -7048,6 +7315,29 @@
       },
       {
        "t": "p",
+       "tekst": "*(les)* Wat de prof bij het voorbeeld benadrukte:",
+       "m": [
+        "les"
+       ]
+      },
+      {
+       "t": "ul",
+       "items": [
+        "de **NPV** is in beide gevallen zeer goed, en dat **moet** ook: een screeningsprogramma met een slechte NPV kan niet;",
+        "een prevalentie van **1% is voor screening al zeer veel**: de meeste gescreende aandoeningen zijn veel zeldzamer, in de neonatale screening soms **1 op een miljoen**. Een PPV van 20 à 33% zou voor de neonatale metabole screening een **heel slechte performantie** zijn: met 19 aandoeningen zou je dan een groot deel van de baby's moeten hertesten. Borstkanker is een tumor die moeilijk te diagnosticeren is, dus daar liggen die cijfers anders;",
+        "de prevalentie bepaalt hoeveel vals-positieven je hebt en verklaart dus, **los van de kost per gevonden geval**, waarom een aandoening in het ene land wel en in het andere niet in het programma zit."
+       ]
+      },
+      {
+       "t": "p",
+       "tekst": "*(les, dia 33)* Een WHO-kaart van de **incidentie van borstkanker bij vrouwen van 50 tot 69 jaar** (de groep die wij screenen) toont dat **België in de groep met de hoogste prevalentie** zit: gunstig voor de PPV. Landen met een opvallend lage prevalentie kun je op twee manieren lezen: daar zullen er **meer vals-positieven** zijn, of de **diagnostiek** is er minder goed en worden niet alle vrouwen met borstkanker gevonden.",
+       "m": [
+        "dia",
+        "les"
+       ]
+      },
+      {
+       "t": "p",
        "tekst": "*(aanvulling)* De PPV kun je ook direct berekenen met de formule van Bayes:",
        "m": [
         "aanvulling"
@@ -7082,6 +7372,53 @@
        "m": [
         "dia"
        ]
+      },
+      {
+       "t": "p",
+       "tekst": "*(les)* De prof noemde dit deel \"echt wel belangrijk\": \"met cijfers wordt er heel veel gehokeld\", zeker in de kankerdiagnostiek. Bij de dia met alle mogelijke uitkomsten (dia 36) zei hij: \"leer dit niet van buiten\". Wat je wel moet begrijpen:",
+       "m": [
+        "les"
+       ]
+      },
+      {
+       "t": "ul",
+       "items": [
+        "**negatief en niet ziek**: goed; **negatief maar wel ziek** (vals-negatief): niet goed voor de patiënt, en mogelijk een rechtszaak of een krantenartikel;",
+        "**positief, echt ziek, behandeld en een betere uitkomst**: dat is wat we willen, en eigenlijk **de enige netto positieve uitkomst**;",
+        "positief en echt ziek, maar de persoon gaat niet naar de dokter, of sterft even vroeg of zelfs vroeger (bv. door een beenmergtransplantatie): niet goed;",
+        "**vals-positief**: kost van extra onderzoeken, maar ook **verlies van vertrouwen** van de bevolking in het programma. Ouders willen niet dat hun pasgeborene vals-negatief test, maar ook niet vals-positief."
+       ]
+      },
+      {
+       "t": "p",
+       "tekst": "*(les)* Ook een echt-positief resultaat leidt niet vanzelf tot behandeling. Bij de screening op baarmoederhalskanker krijgt de patiënte een brief (die ze in eHealth moet openen): misschien kent ze geen Nederlands, vergeet ze de brief of ziet ze op tegen een onderzoek bij de gynaecoloog. Alleen wie via een positief resultaat **én een behandeling** een betere uitkomst heeft, heeft er netto baat bij.",
+       "m": [
+        "les"
+       ]
+      },
+      {
+       "t": "p",
+       "tekst": "*(les)* **Participatie en vertrouwen.** De neonatale screening haalt een \"stalinistische\" deelname van meer dan 99%: de kinderen kunnen niet zelf kiezen, af en toe weigert een ouder. Bij borstkankerscreening ligt de deelname rond 60%.",
+       "m": [
+        "les"
+       ]
+      },
+      {
+       "t": "callout",
+       "soort": "letop",
+       "tekst": "*(les)* De prof zegt hier \"rond 60%, één op vier vrouwen doet niet mee\"; dat rijmt niet (60% is twee op vijf die niet meedoen). Later in de les noemt hij ±65%, de dia geeft 67% (2024: 66,9%). Hij vraagt de percentages niet op het examen; onthoud \"ongeveer twee derde\".",
+       "m": [
+        "les",
+        "letop"
+       ],
+       "lo": "EP8-LO3"
+      },
+      {
+       "t": "p",
+       "tekst": "*(les)* In de **VS** screent men ruimer en tot op hogere leeftijd: daar is de *need to know* groter, zijn vals-positieven minder een probleem en is het **vertrouwen** in de gezondheidszorg lager. In België en Noorwegen vertrouwen mensen erop dat de overheid en de zorgverleners de juiste beslissingen nemen.",
+       "m": [
+        "les"
+       ]
       }
      ]
     },
@@ -7095,6 +7432,13 @@
        "tekst": "*(dia)* **Lead time** is de **extra tijd tussen de opsporing door screening en het moment waarop de aandoening via symptomen en een klinische diagnose ontdekt zou zijn**. Het natuurlijke verloop: biologisch begin → opspoorbaar door screening → begin van de symptomen → dood. Zonder screening start de \"overleving na diagnose\" bij de symptomen; met screening start ze vroeger, bij de opsporing.",
        "m": [
         "dia"
+       ]
+      },
+      {
+       "t": "p",
+       "tekst": "*(les)* Het voorbeeld van de prof: een mammografie bij een vrouw van **50** jaar vindt een knobbeltje. Zonder screening zou ze pas op **60** symptomen krijgen (bv. aan de tepel) en klinisch gediagnosticeerd worden. De diagnose valt dus 10 jaar vroeger, en zelfs als we niets doen, leeft ze **10 jaar langer na de diagnose**. Overlijdt ze in beide scenario's op **70**, dan is er geen gezondheidswinst, maar mogelijk **gezondheidsverlies**: 10 jaar vroeger een mastectomie en chemotherapie, en 20 jaar ongerust in plaats van 10.",
+       "m": [
+        "les"
        ]
       },
       {
@@ -7120,6 +7464,13 @@
       {
        "t": "p",
        "tekst": "**1. Lead time bias.** Screening kan de **overlevingstijd sinds de diagnose verlengen** zonder het **moment van overlijden** te veranderen: de persoon leeft niet langer, hij leeft alleen **langer met een diagnose**. Screening kan dus de overlevingsduur doen stijgen zonder de **mortaliteit** te veranderen."
+      },
+      {
+       "t": "p",
+       "tekst": "*(les)* De prof omschreef lead time bias als de extra tijd tussen diagnose en overlijden bij screening ten opzichte van zonder screening, **als de behandeling geen netto positief effect heeft**. De overleving na een diagnose in de asymptomatische fase is **inherent** langer: \"ge leeft schijnbaar langer\", maar zonder effect op morbiditeit of mortaliteit is dat gewoon **slecht** (je behandelt mensen jaren langer zonder nut).",
+       "m": [
+        "les"
+       ]
       },
       {
        "t": "p",
@@ -7167,6 +7518,13 @@
        ]
       },
       {
+       "t": "p",
+       "tekst": "*(les)* Bij man 2 krijgt hij pillen \"die iets doen\", maar toch symptomen op 65 en de dood op 80: **zero benefit**, alleen 30 in plaats van 15 jaar met een diagnose prostaatkanker (\"ik kies voor optie één\"). Bij man 3 is er een goede (dure, *targeted*) behandeling: symptomen pas op 78, dood op 83, dus winst in **morbiditeit én mortaliteit**. Alleen naar de overleving na diagnose kijken volstaat dus niet om een programma te beoordelen. Prostaatkanker kan extreem agressief maar ook extreem traag zijn (\"je kunt **met** prostaatkanker doodgaan\"); borstkanker heeft daar ook iets van.",
+       "m": [
+        "les"
+       ]
+      },
+      {
        "t": "callout",
        "soort": "letop",
        "tekst": "*(werkzitting, concept check)* Wat is **fout** over lead time bias? **\"Bij lead time bias wordt de levensduur van de mensen foutief verlengd.\"** De levensduur verandert niet; het **lijkt** alleen dat mensen langer leven, omdat ze langer met de ziekte \"leven\" (sinds de diagnose). Juist is ook: lead time bias is **groter bij traag groeiende tumoren** (met een lange preklinische fase) dan bij snelgroeiende.",
@@ -7175,7 +7533,7 @@
         "letop",
         "werkzitting"
        ],
-       "lo": "EP8-LO2"
+       "lo": "EP8-LO4"
       },
       {
        "t": "p",
@@ -7221,9 +7579,23 @@
       },
       {
        "t": "p",
+       "tekst": "*(les)* De prof rekende het uit: screen je **om de 10 jaar**, dan vind je alle patiënten zoals man 1 (10 jaar opspoorbaar vóór de symptomen), maar maar **de helft** van de patiënten zoals man 2 (5 jaar opspoorbaar) vóór ze symptomen hebben. De **case mix** van de gescreende patiënten bevat dus disproportioneel de mildere vormen. Een tweede voorbeeld: screen je **om de 5 jaar** op borstkanker, dan vind je alle trage tumoren die **6 jaar** opspoorbaar zijn vóór de symptomen, maar van de agressieve tumoren met een venster van **3 jaar** maar een deel. Het is dus logisch dat wie via screening gevonden wordt gemiddeld langer leeft, zelfs een hogere levensverwachting heeft, dan wie klinisch gevonden wordt.",
+       "m": [
+        "les"
+       ]
+      },
+      {
+       "t": "p",
        "tekst": "*(dia)* Het extreme geval is **overdiagnose**. In **Italië** nam de **opportunistische screening op schildklierkanker** toe: het aantal gevonden gevallen (de **incidentie**) steeg sterk, vooral bij vrouwen, maar de **mortaliteit** bleef gelijk. De meest waarschijnlijke verklaring: **overdiagnose**.",
        "m": [
         "dia"
+       ]
+      },
+      {
+       "t": "p",
+       "tekst": "*(les)* De incidentie werd bij **mannen ongeveer verdubbeld** en bij **vrouwen meer dan verdubbeld**, de mortaliteit bleef gelijk: veel meer mensen met een diagnose, geen enkel voordeel op populatieniveau. \"Dit screenen we dus niet.\" De prof: \"de weg naar de hel is geplaveid met goede voornemens\", maar je moet zo'n screening wel **testen**, anders kun je het niet weten.",
+       "m": [
+        "les"
        ]
       },
       {
@@ -7237,6 +7609,20 @@
        "tekst": "**3. Volunteer bias.** Behalve bij de **neonatale** screening (deelname > 99%) is deelname **vrijwillig**, en ze ligt hoger bij mensen die **hoger opgeleid** en **gezondheidsbewuster** zijn. Die mensen hebben sowieso een **betere overleving en levensverwachting dan gemiddeld**. Wie deelnemers met niet-deelnemers vergelijkt, ziet dus een verschil dat niet (alleen) aan de screening ligt: een vorm van **selectiebias** (H5)."
       },
       {
+       "t": "p",
+       "tekst": "*(les)* Bij klassieke screeningsprogramma's ligt de deelname rond **60%** (soms 70, soms minder). Wie laat zich screenen? Wie de **brief begrijpt** (moet de brief in andere talen?), wie een **vast adres** heeft (daklozen worden niet gevonden), wie **hoger opgeleid** is, en wie **gemotiveerder** is en gezonder leeft. Opleiding en gezondheidsbewustzijn kunnen tot \"totaal verkeerde conclusies\" leiden.",
+       "m": [
+        "les"
+       ]
+      },
+      {
+       "t": "p",
+       "tekst": "*(les)* De prof vergeleek het met de **Pearl-index** bij anticonceptie (het aantal ongeplande zwangerschappen): de pil scoort in studies bij studentes geneeskunde en verpleegkunde ±0,1%, maar in het echte leven enkele procenten. De **kalendermethode** haalt in bepaalde groepen een vergelijkbare performantie, omdat wie haar gebruikt sterk gemotiveerd is. Je mag de real-life Pearl-index van de pil dus niet vergelijken met die van de kalendermethode in een subgroep. Omgekeerd: **wat goed werkt in een studie, werkt niet vanzelf goed in het echte leven**.",
+       "m": [
+        "les"
+       ]
+      },
+      {
        "t": "callout",
        "soort": "letop",
        "tekst": "*(concept check, proefexamen 2026)* De klassieke examenvragen over het **Vlaamse bevolkingsonderzoek dikkedarmkanker**:",
@@ -7245,7 +7631,7 @@
         "letop",
         "proefexamen"
        ],
-       "lo": "EP8-LO3"
+       "lo": "EP8-LO5"
       },
       {
        "t": "ul",
@@ -7266,6 +7652,14 @@
        "tekst": "*(dia)* **De overlevingsrate is geen betrouwbare maat voor het succes van een bevolkingsonderzoek** (door lead time en length bias). Ook een stijging van het aantal gevonden gevallen bewijst niets: dat kan overdiagnose zijn. **Alleen als de toename in opsporing samengaat met een daling van de mortaliteit**, toont ze de effectiviteit van een programma aan. *(dia)* En: studies die de performantie van bevolkingsonderzoek evalueren, zijn meestal **niet gerandomiseerd** (met de bias die daarbij hoort).",
        "m": [
         "dia"
+       ]
+      },
+      {
+       "t": "p",
+       "tekst": "*(les)* Waarom niet gerandomiseerd? Een programma wordt **aan iedereen** aangeboden: je kunt niet de helft van Vlaanderen een uitnodiging sturen en de andere helft niet, of in Oost- en West-Vlaanderen niet screenen en in Limburg en Antwerpen wel. Dat is politiek en ethisch onhoudbaar. De prof verwees naar de **Tuskegee**-studie als voorbeeld van wat niet mag: zwarte mannen met **syfilis** werd bewust niet verteld dat er een betere (antimicrobiële) behandeling bestond, zodat men hen kon blijven opvolgen als een soort controlegroep. \"Crimineel\", totaal onethisch. *(aanvulling)* In de opname spreekt de prof van de \"Tuskegee Airmen\" en \"leden van de US Air Force\"; de bekende Tuskegee-syfilisstudie (VS, 1932–1972) ging echter over zwarte mannen uit Alabama, niet over de piloten met die naam. Daardoor blijft de netto winst van sommige programma's (bv. borstkanker) een discussiepunt. Vindt een programma meer gevallen zonder dat de mortaliteit daalt, dan kost het geld en maakt het mensen ongerust: dan is het **niet effectief**.",
+       "m": [
+        "aanvulling",
+        "les"
        ]
       },
       {
@@ -7292,6 +7686,13 @@
        ]
       },
       {
+       "t": "p",
+       "tekst": "*(les)* De prof noemde dit \"een dramatisch voorbeeld van een screeningsprogramma dat volledig de mist is ingegaan\": meer tumoren, allemaal geopereerd, incontinentie en erectiestoornissen, en **geen enkel overlevingsvoordeel**. De brede populatiescreening werd **afgeschaft**; wie in de **risicogroep** zit, krijgt de test wel terugbetaald. De verklaring: prostaatkanker is een van de **meest frequente** tumoren bij mannen, maar **helemaal niet zo dodelijk**. **Longkanker** staat qua frequentie pas op de vierde plaats, maar scoort qua mortaliteit veel hoger (dia 44, Sciensano).",
+       "m": [
+        "les"
+       ]
+      },
+      {
        "t": "figuur",
        "bestand": "V_p043.jpg",
        "bijschrift": "Incidentie van prostaatkanker in de VS volgens afkomst, 1975–2009",
@@ -7308,6 +7709,13 @@
        "tekst": "*(dia)* In België is screening een **bevoegdheid van de gemeenschappen** (Vlaamse, Franse en Duitstalige). In Vlaanderen (www.bevolkingsonderzoek.be) zijn er vier programma's:",
        "m": [
         "dia"
+       ]
+      },
+      {
+       "t": "p",
+       "tekst": "*(les)* Franstalig België heeft een eigen programma; de Duitstaligen willen er een opzetten, maar doen het voorlopig mee met de Franstaligen. De **kankerprogramma's** worden georganiseerd door het **Centrum voor Kankeropsporing (CvKO)**. Een vijfde, minder bekend programma is de screening op **gehoorverlies** bij pasgeborenen, maar die gebeurt via **Kind en Gezin**.",
+       "m": [
+        "les"
        ]
       }
      ]
@@ -7339,9 +7747,37 @@
       },
       {
        "t": "p",
+       "tekst": "*(les)* De prof gaf bij de neonatale screening deze uitleg:",
+       "m": [
+        "les"
+       ]
+      },
+      {
+       "t": "ul",
+       "items": [
+        "**Geschiedenis.** In de VS kwam de doorbraak toen **Robert Guthrie** een **microbiële inhibitietest** voor PKU vond, op een moment dat er ook een behandeling was. België (toen nog op Belgisch niveau) voerde de screening eind jaren 60 in, als een van de eerste landen, vóór bv. Nederland.",
+        "**Geboortes.** Vlaanderen telt ±62.000 geboortes per jaar, België ruim 100.000. In 2025 was het aantal geboortes voor het eerst in jaren hoger dan het jaar ervoor; in 2007–2008 waren het er nog ruim 68.000.",
+        "**Verschillen tussen de gemeenschappen.** Vlaanderen screent op 19 aandoeningen, Franstalig België op ruim 20. **Sikkelcelanemie** zit er in Franstalig België wel in en in Vlaanderen niet; **SCID** in Vlaanderen wel en in Franstalig België niet.",
+        "**Vals-positieven en communicatie.** Met 19 aandoeningen is het beperken van vals-positieven niet eenvoudig. Je spreekt met ouders \"op een roze wolk\": de **communicatie** moet goed gebeuren.",
+        "**Thuisprik.** In Vlaanderen wordt bijna 50% van de baby's thuis geprikt (Belgisch gemiddelde ±25%), omdat de overheid inzet op een steeds **kortere verblijfsduur** na de bevalling.",
+        "**Unieke identificatie.** Je hebt in België **tot dag 10** om een kind bij de gemeente te registreren (zodat bv. een moeder na een keizersnede het zelf kan doen); in Nederland moet dat veel sneller. De kaartjes vermelden soms alleen \"jongen\" of \"meisje\", handgeschreven, en voor- en familienaam kunnen nog veranderen. Positieve resultaten vindt men wel terug (men weet waar het kaartje vandaan komt), maar de **negatieve** zijn niet goed te koppelen. In de meeste Europese landen komt het resultaat in het dossier van elk kind; België heeft wel een centraal (en als enige tweetalig) elektronisch dossier, net als o.a. Denemarken en Estland.",
+        "**Omgekeerd bij de kankerscreening.** Daar vertrekt men van het **rijksregister** (ook niet-Belgen hebben een nummer) en krijgt men een uitnodigingsbrief. Wie niet geregistreerd is, wordt gewoon **niet uitgenodigd**.",
+        "**Diagnostiek.** De neonatale screening is vooral **biochemisch**, met beperkt genetisch onderzoek: bij **mucoviscidose** moleculaire diagnostiek bij gestegen waarden, en bij een grijzezoneresultaat voor **SCID** (±60 kinderen per jaar) een gericht genpanel met next generation sequencing. Bij mucoviscidose worden **alleen mutaties gerapporteerd waarvoor een terugbetaald geneesmiddel bestaat**: die lijst legde de **federale** overheid vast (zij betaalt de moleculaire diagnostiek), niet de screeningscentra.",
+        "**Frequenties.** Veel aandoeningen komen voor in **minder dan 1 op 100.000**: met slecht ingestelde cut-offs eindig je met massaal veel vals-positieven. De twee **meest frequente** zijn **congenitale hypothyreoïdie** en **mucoviscidose** (elk ±1 per maand in Vlaanderen). Congenitale hypothyreoïdie opsporen heeft een **massieve impact**: de baby's lijken asymptomatisch, maar lopen permanente schade op. Bij mucoviscidose is het doel de diagnose **vóór de leeftijd van twee maanden**, om de behandeling te kunnen starten. De meeste aandoeningen zijn **metabool** (aminozuren, vetzuuroxidatie) of **endocrien** (CAH, congenitale hypothyreoïdie); mucoviscidose en SCID zijn de \"vreemde eenden in de bijt\". \"Leer die frequenties natuurlijk niet van buiten.\""
+       ]
+      },
+      {
+       "t": "p",
        "tekst": "*(aanvulling)* De neonatale screening is het schoolvoorbeeld van een programma dat aan Wilson en Jungner voldoet: belangrijke en behandelbare aandoeningen (PKU: een dieet voorkomt de mentale achterstand, zie Rothman in H3), een latente fase, een eenvoudige en aanvaardbare test, en een bijna volledige deelname (dus geen volunteer bias).",
        "m": [
         "aanvulling"
+       ]
+      },
+      {
+       "t": "p",
+       "tekst": "*(les)* **Kanker en leeftijd.** Kanker is een **ouderdomsgeassocieerde** ziekte. Bij jonge mensen is de prevalentie te laag om te screenen; bij heel oude mensen is ze hoog, maar werkt de therapie mogelijk niet meer. Daarom kiest men voor kankerscreening een **tijdsvenster** (leeftijdsgroep).",
+       "m": [
+        "les"
        ]
       }
      ]
@@ -7356,6 +7792,13 @@
        "tekst": "*(dia)* Voor mannen en vrouwen van **50 tot en met 74 jaar** (±2,15 miljoen personen): het afnamemateriaal (een **stoelgangtest**) wordt **naar de patiënt thuis gestuurd**. In 2024 werd **64,7%** gescreend (de dia vermeldt globaal \"slechts 65%\"). De deelname is lager bij **mannen** en in de **jongste groepen** (50–54 jaar: 48,8% van de mannen, 56,8% van de vrouwen). Een afwijkende test was er bij ±7,3% (mannen) en 4,9% (vrouwen); **73%** van de gevonden kankers werd **vroegtijdig** ontdekt. **Uitdagingen**: de **participatiegraad** en de **opvolging van afwijkende resultaten** (±14% kreeg na een afwijkende stoelgangtest geen correct vervolgonderzoek, een coloscopie).",
        "m": [
         "dia"
+       ]
+      },
+      {
+       "t": "p",
+       "tekst": "*(les)* De prof vond die **14% zonder opvolging** \"heel, heel veel\" en \"meer dan ongelukkig\". Vooral **jongere mannen** (jong is hier: vanaf 50) doen slecht mee, en **34%** deed nog **nooit** mee, hoewel je meerdere uitnodigingen krijgt. Zijn verklaring: bij de neonatale screening is er altijd een **zorgverlener** bij (in het ziekenhuis of de vroedvrouw thuis), hier krijgen de mensen een **testkit thuis** opgestuurd. Dat verklaart waarschijnlijk de lagere deelname en de slechtere opvolging. Het blijft vrijwillig: \"de politie gaat u niet oppikken\" voor een coloscopie.",
+       "m": [
+        "les"
        ]
       }
      ]
@@ -7380,6 +7823,24 @@
         "een **mammografie verhoogt licht het risico op kanker** (straling);",
         "de screening **mist onvermijdelijk een aantal tumoren** (vals-negatieven, intervalkankers)."
        ]
+      },
+      {
+       "t": "p",
+       "tekst": "*(les)* De uitleg van de prof bij de borstkankerscreening:",
+       "m": [
+        "les"
+       ]
+      },
+      {
+       "t": "ul",
+       "items": [
+        "borstkanker is bij vrouwen wat prostaatkanker bij mannen is: veruit de **meest frequente** tumor (Sciensano);",
+        "ook hier is er een groep die **nooit** deelnam, en doen de jongere vrouwen iets minder mee. Bij een **vervolgscreening** vindt men meer tumoren dan bij de eerste, wat logisch is: met de leeftijd stijgt de prevalentie;",
+        "de **opvolging** van afwijkende resultaten is hier een stuk **beter** dan bij de darmkankerscreening, hoewel hetzelfde centrum (CvKO) beide organiseert: een mammografie kun je niet thuis doen, en bij het onderzoek krijg je **uitleg**. Dat contact leidt meer dan waarschijnlijk tot een betere opvolging (in Leuven rijdt er ook een mammobiel);",
+        "**wie screenen** is wetenschappelijk niet eenvoudig: 90-jarigen screenen heeft weinig zin, Vlaanderen screent **tot 69**, de VS **tot 74**; het hangt af van hoe je de kosteneffectiviteit en de vals-positieven weegt. **Onder de 50** is mammografie problematisch: bij premenopauzale vrouwen is het borstweefsel **denser**, de mammografie minder goed en doet men eerder een echografie. Je kunt niet starten vanaf 35 jaar;",
+        "anders dan de neonatale en de darmkankerscreening **veroorzaakt deze screening zelf kankers**: alle vrouwen om de twee jaar bestralen geeft een (laag) extra risico, en dat hoort in de afweging;",
+        "een deel van de tumoren wordt **gemist** (bij longkanker is dat nog een groter probleem: daar vindt men de tumor soms pas via de metastase). En anders dan bij baarmoederhals- of darmkankerscreening leidt een positief resultaat **niet bijna altijd tot een zeer succesvolle behandeling**. Dat is niet evident om aan de bevolking uit te leggen."
+       ]
       }
      ]
     },
@@ -7393,6 +7854,13 @@
        "tekst": "*(dia)* Voor vrouwen van **25 tot en met 64 jaar** (±1,75 miljoen): in 2024 werd **65,9%** gescreend. Baarmoederhalskanker kan **efficiënt in een vroeg stadium** worden opgespoord: van de 4.073 gevonden gevallen was **94% in stadium 0**. **Uitdagingen**: de **participatiegraad** (globaal 66%) en dat **17,7%** **geen correct vervolgonderzoek** kreeg na een afwijkend uitstrijkje.",
        "m": [
         "dia"
+       ]
+      },
+      {
+       "t": "p",
+       "tekst": "*(les)* De prof noemde dit \"een voorbeeld van een **extreem efficiënte** vorm van screening\": ±7,9% heeft een afwijkend resultaat (vooral **precancereuze** letsels), en wie het juiste vervolg krijgt, wordt in 94% van de gevallen in stadium 0 opgespoord. Mits het correcte vervolgonderzoek, want \"hou u vast\": ±18% krijgt dat niet. Ook hier ligt de deelname rond 65%.",
+       "m": [
+        "les"
        ]
       },
       {
@@ -8992,13 +9460,13 @@
      {
       "t": "ul",
       "items": [
-       "**Toledo is niet geraadpleegd.** Alles komt uit de zip met het Toledo-materiaal (nagekeken op 11 december 2026, transcripten van 12 december). Zijn er daarna nog aankondigingen, dia's of opnames bijgekomen (bv. van het responsiecollege of van de les van prof. Vermeersch op 15 december), dan staan die er **niet** in.",
+       "**Toledo is niet geraadpleegd.** Alles komt uit de zip met het Toledo-materiaal (nagekeken op 11 december 2026, transcripten van 12 december). Zijn er daarna nog aankondigingen, dia's of opnames bijgekomen (bv. van het responsiecollege), dan staan die er **niet** in. *(Update 16 december 2026: de opname van de les van prof. Vermeersch, gegeven op 14 december, is wel verwerkt; zie hieronder.)*",
        "**Geen Stuvia- of ouderejaarssamenvatting.** In de zip zat geen samenvatting van ouderejaars. De gevraagde controle \"heb ik iets gemist?\" kon dus niet tegen zo'n samenvatting gebeuren. In de plaats daarvan is de samenvatting gecontroleerd tegen de **syllabus met doelstellingen**, alle **Toledo-quizzen** (±150 vragen met officiële antwoorden) en alle **oude examenvragen**: elke vraag over de leerstof van dit vak is met de samenvatting te beantwoorden.",
        "**Lessen en onderdelen zonder transcript.** Voor deze onderdelen zijn alleen de dia's en documenten gebruikt:",
        "↳ het **hoorcollege van 20 oktober** (module 3, studiedesigns, dia's van prof. Soubry): geen opname. Het transcript \"Module 3 – Studiemethodes\" is een **videoles uit 2023** over dezelfde stof; wat prof. Soubry live extra zei bij de dia's (vlamvertragers, Kosovo, NHANES, de bewijspiramide), is alleen uit de dia's verwerkt;",
        "↳ de live **hoorcolleges van 22 september (les 1) en 6 oktober (les 2)**: de transcripten van module 1 en 2 zijn de **kennisclips/videolessen uit 2023**. De dia's van dit jaar (bv. de \"kankerhotspots\", de AI-uitleg over borstkanker in België, de gepoolde OR's voor longkanker) zijn uit de dia's verwerkt;",
        "↳ **module 4 (workshop)**: geen opname. Verwerkt uit de vragenlijsten en de sleutelantwoorden;",
-       "↳ **module 5 (prof. Vermeersch, screening en beleid)**: geen opname. Volledig uit de 58 dia's;",
+       "↳ **module 5 (prof. Vermeersch, screening en beleid)**: sinds 16 december 2026 verwerkt met de **opname van de les van 14 december 2026** (±1u25, automatisch transcript zonder tijdstempels), naast de 58 dia's. De aanvullingen staan als *(les)* in H8 (en kort in H5 en H7); wat de prof als examenstof aanduidde, staat in H0. Enkele passages in het transcript zijn onduidelijk en niet overgenomen: een zin over borstkanker als \"mesodermale\" of \"dermale\" tumor, het geboortecijfer \"263.000\" en een anekdote over dopingcontrole in de Oostkantons (geen leerstof). De \"Tuskegee Airmen\" uit de les is als *(aanvulling)* verduidelijkt (H8);",
        "↳ de transcripten \"Rookgedrag en studiedesigns\" en \"Wereldgezondheid\" hebben geen video in de zip; ze zijn volledig uit het transcript verwerkt.",
        "**De video's in les 3.** \"Video 1\" over **vlamvertragers** (het beleidsdilemma) staat niet in de zip: alleen de dia-opdracht (exposure, outcome, causaliteit, subgroepen, tijdslijn, beleid) en de krantenkop zijn verwerkt (H7). \"Video 2\" is de video van Hans Rosling (wel verwerkt).",
        "**Module 3B, deel 1 (20 oktober): \"Dilemma's in het beleid\".** Volgens het overzicht staan daar alleen links. Een dia met het citaat van **Voltaire** (toeval = oorzaken die we nog niet kennen) en dia's over de blootstelling van de vader vóór de conceptie werden in het vragenforum vermeld, maar zitten **niet** in het materiaal van dit jaar. Voltaire is opgenomen in H1 en Z2 (vraag 22) op basis van het Kulak-examen en het vragenforum.",
@@ -9008,7 +9476,7 @@
        "↳ **biostatistiek**: Kaplan-Meier en Cox-curves, missing data (MCAR/MAR), multiple imputation, regressie-output, vrijheidsgraden, surrogate endpoints, data monitoring committees, equipoise, cross-over-studies;",
        "↳ de **Intego**-huisartsendatabank en de vragen over primaire en secundaire registers, pseudonimisering;",
        "↳ **ROC-curves, likelihood ratio's**, funnel plots en heterogeniteit in meta-analyses;",
-       "↳ de **Pearl-index** (contraceptie).",
+       "↳ de **Pearl-index** (contraceptie). *(Prof. Vermeersch gebruikte de Pearl-index in zijn les van 14 december wel als voorbeeld van volunteer bias; dat voorbeeld staat nu in H8 en H5, maar de berekening blijft buiten de leerstof.)*",
        "**Vragen zonder officieel antwoord of met verdeelde studenten** zijn in Z2 als zodanig aangeduid: de vleesconsumptie en colonkanker (Leuven 2026, vraag 9), tattoo en auto-ongelukken (Kulak 2026), de BNP-screening in twee dorpen (2024), de baby's en diabetes (Kulak 2026), \"coding bias\" (Kulak 2026). Leer de **redenering**, niet het letterlijke antwoord.",
        "**Een kleine inconsistentie in een bron**: de video \"Rookgedrag en studiedesigns\" noemt de British Doctors Study een **descriptieve** studie; in de rest van het vak (en op de dia) hoort een cohort bij de **analytische** studies. Dit staat in H4 als \"Let op\".",
        "**Figuren.** 22 figuren zijn bewaard (curves, grafieken, schema's die je op het examen kunt krijgen). Dia's met tabellen of tekst (de cholera-tabel van Snow, de DES-tabel, de prevalentietabellen van de screening, de Wilson-Jungner-principes, de bias-tabel) zijn als Markdown-tabel of tekst nagemaakt. De infografieken van het Vlaamse bevolkingsonderzoek zijn alleen als cijfers in de tekst verwerkt."
@@ -9020,7 +9488,10 @@
        [],
        [],
        [],
-       [],
+       [
+        "aanvulling",
+        "les"
+       ],
        [],
        [],
        [],
@@ -9038,7 +9509,8 @@
        []
       ],
       "m": [
-       "aanvulling"
+       "aanvulling",
+       "les"
       ]
      }
     ]
@@ -9156,6 +9628,11 @@
         "H8 (en H5: precisie/juistheid)"
        ],
        [
+        "08 Module 5: transcript les Public Health, prof. Vermeersch (14 december 2026, ±1u25)",
+        "opname",
+        "H8 (*(les)*), H5 (precisie, Pearl-index), H7 (ongelijkheid), H0 (examen)"
+       ],
+       [
         "00 Oude examens: Leuven januari 2026 met discussie",
         "reconstructie",
         "Z2 deel A, en in de hoofdstukken"
@@ -9183,7 +9660,7 @@
        [
         "`_OPNAME online … .webloc`, `_GEEN OPNAME in Toledo.txt`",
         "verwijzingen, geen inhoud",
-        "geen opname: module 4, module 5 (zie boven)"
+        "geen opname: module 4 (zie boven); voor module 5 is er sinds 14 december wel een opname"
        ]
       ],
       "im": [
@@ -9208,6 +9685,9 @@
        [],
        [],
        [],
+       [
+        "les"
+       ],
        [],
        [],
        [],
@@ -9218,7 +9698,8 @@
        []
       ],
       "m": [
-       "concept-check"
+       "concept-check",
+       "les"
       ]
      }
     ]

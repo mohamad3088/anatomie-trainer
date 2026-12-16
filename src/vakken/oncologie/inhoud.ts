@@ -17,7 +17,7 @@ export type Sectie = { id: string; titel: string; /** de ###-kop waar deze ####-
 export type Hoofdstuk = { id: string; titel: string; secties: Sectie[] }
 
 const data = ruw as unknown as { hoofdstukken: Hoofdstuk[]; grotelijn: Hoofdstuk; oefenvragen: Hoofdstuk; nietverwerkt: Hoofdstuk }
-/** ON0 inleiding, ON1–ON9 de leerstof */
+/** ON0 inleiding, ON1–ON10 de leerstof */
 export const HOOFDSTUKKEN = data.hoofdstukken
 export const GROTE_LIJN = data.grotelijn
 export const OEFENVRAGEN = data.oefenvragen
@@ -33,10 +33,10 @@ export const kort = (code: string) => (nummer(code) >= 1 ? `H${nummer(code)}` : 
 export const sectieTitel = (id: string) => SECTIES.get(id)?.titel ?? id
 export const hoofdstukTitel = (code: string) => HOOFDSTUKKEN.find((h) => h.id === code)?.titel ?? code
 
-/** Docent per hoofdstuk (FORMAAT.md): Schöffski H1–H2, Smeets H3/H6/H9, Pirenne H4–H5, Lambrecht H7, Clement H8. */
+/** Docent per hoofdstuk (FORMAAT.md): Schöffski H1–H2, Smeets H3/H6/H9, Pirenne H4–H5, Lambrecht H7 en H10 (beeldvorming), Clement H8. */
 export const DOCENTEN = ['Schöffski', 'Smeets', 'Pirenne', 'Lambrecht', 'Clement'] as const
 export type Docent = (typeof DOCENTEN)[number]
-export const DOCENT_VAN: Record<number, Docent> = { 1: 'Schöffski', 2: 'Schöffski', 3: 'Smeets', 4: 'Pirenne', 5: 'Pirenne', 6: 'Smeets', 7: 'Lambrecht', 8: 'Clement', 9: 'Smeets' }
+export const DOCENT_VAN: Record<number, Docent> = { 1: 'Schöffski', 2: 'Schöffski', 3: 'Smeets', 4: 'Pirenne', 5: 'Pirenne', 6: 'Smeets', 7: 'Lambrecht', 8: 'Clement', 9: 'Smeets', 10: 'Lambrecht' }
 export const docentVan = (hoofdstuk: number): Docent => DOCENT_VAN[hoofdstuk] ?? 'Smeets'
 export const hoofdstukkenVan = (d: Docent) => Object.entries(DOCENT_VAN).filter(([, x]) => x === d).map(([h]) => Number(h))
 

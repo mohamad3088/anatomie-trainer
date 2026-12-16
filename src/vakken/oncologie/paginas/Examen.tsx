@@ -200,7 +200,7 @@ export default function OncoExamen() {
       <div className="flex flex-wrap gap-2" role="group" aria-label="Voorinstelling">
         {(Object.keys(PRESET_LABEL) as Preset[]).map((p) => <button key={p} aria-pressed={cfg.preset === p} className={`btn !py-1 text-sm ${cfg.preset === p ? 'btn-primary' : ''}`} onClick={() => preset(p)}>{PRESET_LABEL[p]}</button>)}
       </div>
-      {cfg.preset === 'hoofdstuk' && <label className="block w-48 text-sm">Hoofdstuk<select className="input mt-1" value={keuzeH} onChange={(e) => { const h = Number(e.target.value); setKeuzeH(h); setCfg(presetConfig('hoofdstuk', cfg, { hoofdstuk: h })) }}>{[1, 2, 3, 4, 5, 6, 7, 8, 9].map((h) => <option key={h} value={h}>H{h}</option>)}</select></label>}
+      {cfg.preset === 'hoofdstuk' && <label className="block w-48 text-sm">Hoofdstuk<select className="input mt-1" value={keuzeH} onChange={(e) => { const h = Number(e.target.value); setKeuzeH(h); setCfg(presetConfig('hoofdstuk', cfg, { hoofdstuk: h })) }}>{[1, 2, 3, 4, 5, 6, 7, 8, 9, 10].map((h) => <option key={h} value={h}>{h === 10 ? 'H10 Beeldvorming' : `H${h}`}</option>)}</select></label>}
       {cfg.preset === 'docent' && <label className="block w-48 text-sm">Docent<select className="input mt-1" value={keuzeD} onChange={(e) => { const d = e.target.value as Docent; setKeuzeD(d); setCfg(presetConfig('docent', cfg, { docent: d })) }}>{DOCENTEN.map((d) => <option key={d}>{d}</option>)}</select></label>}
       <div className="card space-y-2">
         <h2 className="font-semibold">Verdeling van de {som} meerkeuzevragen</h2>

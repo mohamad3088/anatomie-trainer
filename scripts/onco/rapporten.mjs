@@ -51,12 +51,12 @@ function schrijf() {
   const specs = K.ONCO_SPECS
   const rij = ['# Vragenbank Oncologie (gegenereerd door scripts/onco/rapporten.mjs)', '', 'Handgeschreven = bankvragen, casussen en kruisvragen. Varianten = geschat aantal verschillende te tonen vormen (misvattingen 4, begrippen 5, stellingen 6 per kaart, tabelkaarten per deel van 4 rijen); generatoren geven elke keer nieuwe getallen.', '', '| Hoofdstuk | Handgeschreven | Generatoren | Open vragen | Misvattingen | Begrippen | Families | Matrices | Combinatiestellingen | Oud (huidig) | Varianten totaal |', '|---|---|---|---|---|---|---|---|---|---|---|']
   const tel = (h, f) => specs.filter((s) => s.nummer === h && f(s)).length
-  for (let h = 1; h <= 9; h++) {
+  for (let h = 1; h <= 10; h++) {
     const varianten = specs.filter((s) => s.nummer === h && !s.oudVak).reduce((a, s) => a + ({ misvatting: 4, element: 5, stelling: 6, generator: 0 }[s.kaartSoort] ?? 1), 0)
     rij.push(`| ON${h} | ${tel(h, (s) => ['vraag', 'casus', 'kruis'].includes(s.kaartSoort))} | ${tel(h, (s) => s.kaartSoort === 'generator')} | ${tel(h, (s) => s.soort === 'open' && s.kaartSoort === 'open')} | ${tel(h, (s) => s.kaartSoort === 'misvatting')} | ${tel(h, (s) => s.kaartSoort === 'element')} | ${tel(h, (s) => s.kaartSoort === 'familie')} | ${tel(h, (s) => s.kaartSoort === 'oefening')} | ${tel(h, (s) => s.kaartSoort === 'stelling')} | ${tel(h, (s) => s.kaartSoort === 'oud' && !s.oudVak)} | ${varianten} |`)
   }
   rij.push('', '## Verdeling over soorten vraag (alle bankvragen)', '', '| Hoofdstuk | ' + Object.keys(K.SOORT_LABEL).slice(0, 14).join(' | ') + ' |', '|---|' + '---|'.repeat(14))
-  for (let h = 1; h <= 9; h++) rij.push(`| ON${h} | ` + Object.keys(K.SOORT_LABEL).slice(0, 14).map((so) => tel(h, (s) => s.soort === so && ['vraag', 'casus', 'kruis'].includes(s.kaartSoort))).join(' | ') + ' |')
+  for (let h = 1; h <= 10; h++) rij.push(`| ON${h} | ` + Object.keys(K.SOORT_LABEL).slice(0, 14).map((so) => tel(h, (s) => s.soort === so && ['vraag', 'casus', 'kruis'].includes(s.kaartSoort))).join(' | ') + ' |')
   fs.writeFileSync(path.join(root, 'bronnen/oncologie/vragenbank.md'), rij.join('\n') + '\n')
   console.log('bronnen/oncologie/dekking.md en vragenbank.md geschreven')
 }
