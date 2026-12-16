@@ -175,13 +175,19 @@ function Heatmap({ rows }: { rows: MatrixRij[] }) {
 
 type Niveau = { q?: string[]; vak: string; niveau: "A" | "B" | "C" | "D"; partim: string; concept: string; jaren: number; jaren_lijst?: string; laatst?: string; vragen?: string; n_vragen: number; letterlijk: number; theorie?: string; status?: string };
 
-type Vr = { f?: string[]; e: string; n: number; v: string; o?: string; a?: string };
-const BRON_ROUTE: Record<string, string> = { "Samenvatting Anatomie I": "/anatomie", "Samenvatting Histologie": "/histo", "Samenvatting Biochemie en moleculaire biologie": "/bio", "Samenvatting Celbiologie": "/cel", "Samenvatting Psychologie voor artsen": "/psy" };
+type Vr = { f?: string[]; e: string; n: number | string; v: string; o?: string; a?: string };
+const BRON_ROUTE: Record<string, string> = {
+  "Samenvatting Anatomie I": "/anatomie", "Samenvatting Histologie": "/histo", "Samenvatting Biochemie en moleculaire biologie": "/bio",
+  "Samenvatting Celbiologie": "/cel", "Samenvatting Psychologie voor artsen": "/psy", "Samenvatting Biostatistiek": "/biostat",
+  "Samenvatting MFP ademhalingsstelsel": "/adem", "Samenvatting MFP nier en urinewegen": "/nefro",
+  "Samenvatting Epidemiologie": "/epi", "Samenvatting Oncologie": "/onco",
+};
+const BRON_SPLIT = new RegExp(`(?=${Object.keys(BRON_ROUTE).map((b) => b.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).join("|")})`);
 type Ref = { tekst: string; route?: string; kennen?: string };
 /** Splitst het veld "theorie" in verwijzingen; met sectie-id wordt het een link naar die sectie in de samenvatting. */
 function parseTheorie(t?: string): Ref[] {
   if (!t) return [];
-  return t.split(/(?=Samenvatting (?:Anatomie I|Histologie|Biochemie|Celbiologie|Psychologie))/).map((deel) => {
+  return t.split(BRON_SPLIT).filter((d) => d.trim()).map((deel) => {
     const bron = Object.keys(BRON_ROUTE).find((b) => deel.startsWith(b));
     const m = deel.match(/\[([a-z0-9][a-z0-9-]*)\]/i);
     const split = deel.match(/^(.*?\[[^\]]+\])\s*\((.*)\)\s*$/s);
@@ -354,6 +360,7 @@ function VakSectie({ id }: { id: string }) {
 export default function OudExamenAnalysePage() {
   const [gekozen, setGekozen] = useState(data.vakken[0].id);
   const weggelaten = data.vakken.filter((v) => v.weggelaten).map((v) => `${v.naam}: ${v.weggelaten}.`).join(" ");
+  const groepen = [...new Set(data.vakken.map((v) => v.groep ?? ""))];
   return (
     <div className="rx-page">
       <h2 className="rx-title">Oud examen analyse</h2>
@@ -381,11 +388,14 @@ export default function OudExamenAnalysePage() {
       </div>
 
       <div className="rx-tabs" role="tablist">
-        <div className="rx-tabgroep">
-          {data.vakken.map((v) => (
-            <button key={v.id} className="rx-tab" type="button" role="tab" aria-selected={v.id === gekozen} onClick={() => setGekozen(v.id)}>{v.id === "bcmb" ? "BC&MB" : v.kort}</button>
-          ))}
-        </div>
+        {groepen.map((g) => (
+          <div key={g} className="rx-tabgroep" role="group" aria-label={g || "Vakken"}>
+            {g && <span className="rx-groep">{g}</span>}
+            {data.vakken.filter((v) => (v.groep ?? "") === g).map((v) => (
+              <button key={v.id} className="rx-tab" type="button" role="tab" aria-selected={v.id === gekozen} onClick={() => setGekozen(v.id)}>{v.id === "bcmb" ? "BC&MB" : v.kort}</button>
+            ))}
+          </div>
+        ))}
       </div>
 
       <Wel><VakSectie key={gekozen} id={gekozen} /></Wel>
@@ -397,7 +407,7 @@ export default function OudExamenAnalysePage() {
           <dt>Letterlijk</dt><dd>Dezelfde vraag stond al in een ouder examen: zelfde vraagstelling en zelfde juiste antwoord, hooguit anders verwoord of met de opties in een andere volgorde.</dd>
           <dt>Zelfde concept</dt><dd>Hetzelfde specifieke feit, mechanisme of dezelfde structuur werd al eerder gevraagd, maar met een andere vraag of andere opties. Wie de oudere vraag goed kent, kan de kern van deze beantwoorden.</dd>
           <dt>Vergelijking</dt><dd>Elk examen wordt vergeleken met alle oudere examens in de reeks. Een tweede zittijd wordt ook met de eerste zittijd van hetzelfde jaar vergeleken.</dd>
-          <dt>Niveau A tot D</dt><dd>A: in minstens 2 examenjaren, in minstens de helft van alle jaren en nog in de laatste 3 jaar gevraagd. B: regelmatig (minstens de helft van de jaren, maar niet recent, of in minstens 3 jaren). C: in 1 of 2 jaren. D: staat in je samenvatting maar werd nog nooit gevraagd. Meer dan 5 jaar niet meer gevraagd = één niveau lager. Bij vakken met maar 2 of 3 examenjaren is A ruimer en B leeg. De plaats in de lesstof verwijst naar je eigen samenvatting, en D-concepten zijn een inschatting van wat examenwaardig is.</dd>
+          <dt>Niveau A tot D</dt><dd>A: in minstens 2 examenjaren, in minstens de helft van alle jaren en nog in de laatste 3 jaar gevraagd. B: regelmatig (minstens de helft van de jaren, maar niet recent, of in minstens 3 jaren). C: in 1 of 2 jaren. D: staat in je samenvatting maar werd nog nooit gevraagd. Meer dan 5 jaar niet meer gevraagd = één niveau lager. Bij vakken met maar 2 of 3 examenjaren is A ruimer en B leeg. De plaats in de lesstof verwijst naar je eigen samenvatting, en D-concepten zijn een inschatting van wat examenwaardig is. Vakken zonder eigen samenvatting (Medische praktijkvoering, MFP bloedsomloop, Inleiding tot de anesthesiologie, heelkunde en intensieve geneeskunde, en de twee ziekteleervakken) hebben geen D en geen verwijzing naar de lesstof.</dd>
           <dt>Lees letterlijk als ondergrens</dt><dd>Reconstructies verschillen in woordkeuze en zijn vaak onvolledig, dus een vraag die letterlijk terugkwam, valt soms onder "zelfde concept". Het totaal (letterlijk plus concept) is het betrouwbaarste cijfer. De beoordelingen zijn door een taalmodel gedaan en niet allemaal nagekeken.</dd>
           <dt>Weggelaten</dt><dd>{weggelaten} Partims met minder dan drie vragen in de recente examens staan niet in de partimtabel.</dd>
         </dl>
