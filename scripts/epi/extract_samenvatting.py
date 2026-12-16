@@ -1,5 +1,5 @@
 """Zet de samenvatting Epidemiologie en gezondheidsbeleid (Markdown, 3e bachelor) om naar gestructureerde JSON.
-De dia-figuren worden NIET gekopieerd (pas na een ja van de gebruiker): figuurblokken bewaren alleen de bestandsnaam.
+De dia-figuren worden naar public/figs-epi/ gekopieerd (gepubliceerd met toestemming van de gebruiker, 16/12/2026).
 
 Gebaseerd op scripts/cel/extract_samenvatting.py. De tekst wordt letterlijk overgenomen (ruwe markdown:
 **vet**, *cursief*; de componenten tonen die zelf). Nieuw: de markers (les), (dia), (aanvulling),
@@ -7,13 +7,14 @@ Gebaseerd op scripts/cel/extract_samenvatting.py. De tekst wordt letterlijk over
 `im` (per lijstitem of tabelrij), zodat Lezen erop kan filteren.
 Bron wordt alleen gelezen. Gebruik (vanuit anatomie-trainer/):  python scripts/epi/extract_samenvatting.py
 """
-import json, re, sys, unicodedata
+import json, re, shutil, sys, unicodedata
 from pathlib import Path
 
 sys.stdout.reconfigure(encoding="utf-8")
 WORTEL = Path(__file__).resolve().parents[2]
 BRON = WORTEL.parent / "3e bachelor" / "Epidemiologie" / "_bron_samenvatting"
 UIT = WORTEL / "src" / "vakken" / "epidemiologie" / "inhoud" / "samenvatting.json"
+FIGS = WORTEL / "public" / "figs-epi"
 
 SLEUTELS = ["les", "dia", "aanvulling", "werkzitting", "concept check", "proefexamen", "syllabus", "formularium", "Casella", "Vermeersch", "Soubry", "vragenforum", "Rothman", "workshop", "video", "handboek", "quiz"]
 # een herkomstmarkering: *(les)*, *(proefexamen 2022)*, *(les, concept check)*, *(video "…", examenstof)*
@@ -225,6 +226,9 @@ def main():
     ontbreekt = [f for f in sorted(figs) if not (BRON / "figuren" / f).exists()]
     if ontbreekt:
         print("figuren ontbreken in de bron:", ontbreekt)
+    FIGS.mkdir(parents=True, exist_ok=True)
+    for f in sorted(figs - set(ontbreekt)):
+        shutil.copy2(BRON / "figuren" / f, FIGS / f)
     # "Let op"-kaders nummeren per hoofdstuk: EP<n>-LO<k> (zoals in vragen/FORMAAT.md)
     for h in hoofdstukken:
         k = 0
@@ -236,7 +240,7 @@ def main():
     UIT.write_text(json.dumps({"hoofdstukken": hoofdstukken, **delen}, ensure_ascii=False, indent=1), encoding="utf-8")
     for h in hoofdstukken + list(delen.values()):
         print(h["id"], h["titel"], "-", len(h["secties"]), "secties")
-    print("figuren (niet gekopieerd):", len(figs))
+    print("figuren gekopieerd naar public/figs-epi:", len(figs) - len(ontbreekt))
 
 
 main()

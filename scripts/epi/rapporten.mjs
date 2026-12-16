@@ -39,6 +39,7 @@ function valideer() {
   for (const g of K.GENERATOREN) if (!I.sectieBijKop(g.hoofdstuk, g.kop)) fouten.push(`${g.id}: kop "${g.kop}" niet in H${g.hoofdstuk}`)
   const figuren = I.ALLE_DELEN.flatMap((d) => d.secties.flatMap((s) => s.blokken.filter((b) => b.t === 'figuur')))
   const online = figuren.filter((b) => fs.existsSync(path.join(root, 'public/figs-epi', b.bestand))).length
+  for (const b of figuren) if (!fs.existsSync(path.join(root, 'public/figs-epi', b.bestand))) fouten.push(`figuur ${b.bestand} ontbreekt in public/figs-epi (draai scripts/epi/extract_samenvatting.py)`)
   const oud = B.BANK.oud
   console.log(
     `Epidemiologie: ${I.LEERSTOF.length} hoofdstukken, ${I.SECTIES.size} secties, ${K.VRAAG_SPECS.length} vragen en generatoren (${K.GENERATOREN.length} generatoren, ${B.SCENARIO.sjablonen.length} sjablonen), ${K.CONCEPT_SPECS.length} conceptkaarten, ${oud.filter((v) => v.onzeker || v.juist === null).length} onzekere oude vragen, ${K.VRAAG_SPECS.filter((s) => s.teControleren).length} te controleren, dia-figuren online ${online}/${figuren.length}`,

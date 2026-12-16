@@ -5,13 +5,18 @@ import type { Blok } from '../inhoud'
 import type { Notities } from '../opslag'
 import Tekst from './Tekst'
 
-/** Dia-figuren staan niet online: zonder toestemming van de gebruiker worden ze niet naar public/ gekopieerd.
- *  Daarom alleen een verwijzing (bijschrift en dia). Na een ja: figuren naar public/figs-epi/ en hier een <img> tonen. */
+/** Dia-figuur uit public/figs-epi/ (gepubliceerd met toestemming van de gebruiker, 16/12/2026), lui geladen, klik = groot. */
 function Figuur({ bestand, bijschrift, bron }: { bestand: string; bijschrift: string; bron: string }) {
+  const src = `${import.meta.env.BASE_URL}figs-epi/${bestand}`
   return (
-    <figure className="rounded-lg border border-dashed border-slate-300 px-3 py-2 text-[0.85em] text-slate-600 dark:border-slate-600 dark:text-slate-400" title={bestand}>
-      <span aria-hidden>🖼 </span>Figuur uit de les (niet online): <Tekst tekst={bijschrift} />
-      <span className="block text-[0.85em] opacity-70">{bron}</span>
+    <figure className="text-center">
+      <a href={src} target="_blank" rel="noreferrer" title="Open de figuur groot">
+        <img src={src} alt={bijschrift.replace(/[*_]/g, '') || bron} loading="lazy" decoding="async" className="mx-auto h-auto max-w-full rounded-lg bg-white" />
+      </a>
+      <figcaption className="mt-1 text-[0.85em] text-slate-600 dark:text-slate-400">
+        {bijschrift && <Tekst tekst={bijschrift} />}
+        <span className="block text-[0.85em] opacity-70">{bron}</span>
+      </figcaption>
     </figure>
   )
 }
