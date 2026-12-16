@@ -7,10 +7,14 @@ import { embedUrl, tijd, youtubeUrl, type VideoVerwijzing } from "../components/
 import { BRONNEN } from "../lib/zoek";
 import { videosVoorSectie } from "../vakken/videos";
 
-type Item = { sleutel: string; video: VideoVerwijzing; sectie: { id: string; titel: string }; hoofdstuk: string };
+/** Eén fragment van een video: het stuk dat bij een sectie hoort. */
+type Deel = { sleutel: string; video: VideoVerwijzing; sectie: { id: string; titel: string } };
+/** Eén video in de lijst van een hoofdstuk, met al zijn fragmenten (meestal één). */
+type Item = { sleutel: string; delen: Deel[]; hoofdstuk: string };
 
 const sleutelVan = (v: VideoVerwijzing) => `${v.id}@${v.start ?? 0}`;
 const duur = (v: VideoVerwijzing) => (v.start !== undefined && v.einde ? tijd(v.einde - v.start) : v.start ? `vanaf ${tijd(v.start)}` : "hele video");
+const stuk = (v: VideoVerwijzing) => (v.start !== undefined && v.einde ? `${tijd(v.start)} – ${tijd(v.einde)}` : v.start ? `vanaf ${tijd(v.start)}` : "hele video");
 const miniatuur = (v: VideoVerwijzing) => `https://i.ytimg.com/vi/${v.id}/mqdefault.jpg`;
 
 /** Welke video's je al opende: per toestel bewaard. */
@@ -33,15 +37,18 @@ export default function VideosPage({ vak }: { vak: string }) {
     if (!bron) return [];
     return bron.data.hoofdstukken
       .map((h) => {
-        // dezelfde video kan bij meerdere secties staan: in de lijst één keer per hoofdstuk
-        const gezien = new Set<string>();
-        const items: Item[] = [];
+        // dezelfde video komt vaak bij meerdere secties terug: in de lijst één keer per hoofdstuk,
+        // met de fragmenten (start-eind per sectie) eronder
+        const perVideo = new Map<string, Item>();
         for (const s of h.secties) for (const v of videosVoorSectie(s.id)) {
+          let it = perVideo.get(v.id);
+          if (!it) perVideo.set(v.id, (it = { sleutel: `${h.id}|${v.id}`, delen: [], hoofdstuk: h.id }));
           const sleutel = sleutelVan(v);
-          if (gezien.has(sleutel)) continue;
-          gezien.add(sleutel);
-          items.push({ sleutel, video: v, sectie: { id: s.id, titel: s.titel }, hoofdstuk: h.id });
+          if (it.delen.some((d) => d.sleutel === sleutel)) continue;
+          it.delen.push({ sleutel, video: v, sectie: { id: s.id, titel: s.titel } });
         }
+        const items = [...perVideo.values()];
+        for (const it of items) it.delen.sort((a, b) => (a.video.start ?? 0) - (b.video.start ?? 0));
         return { id: h.id, titel: h.titel, items };
       })
       .filter((h) => h.items.length > 0);
@@ -49,23 +56,36 @@ export default function VideosPage({ vak }: { vak: string }) {
   const [tab, setTab] = useState<string | null>(null);
   const [q, setQ] = useState("");
   const [huidig, setHuidig] = useState<string | null>(null);
+  const [huidigDeel, setHuidigDeel] = useState<string | null>(null);
+  const [open, setOpen] = useState<Set<string>>(new Set());
   const [speelt, setSpeelt] = useState(false);
   const [bekeken, zetBekeken] = useBekeken();
-  useEffect(() => { setTab(null); setHuidig(null); setSpeelt(false); setQ(""); }, [vak]);
+  useEffect(() => { setTab(null); setHuidig(null); setSpeelt(false); setQ(""); setOpen(new Set()); }, [vak]);
 
   if (!bron) return null;
   const alle = hoofdstukken.flatMap((h) => h.items);
   const actief = hoofdstukken.find((h) => h.id === tab) ?? hoofdstukken[0];
   const zoek = q.trim().toLowerCase();
   const lijst = zoek
-    ? alle.filter((x) => `${x.video.titel} ${x.sectie.titel} ${x.video.kanaal}`.toLowerCase().includes(zoek))
+    ? alle.filter((x) => x.delen.some((d) => `${d.video.titel} ${d.sectie.titel} ${d.video.kanaal} ${d.video.dekt ?? ""}`.toLowerCase().includes(zoek)))
     : actief?.items ?? [];
-  const item = lijst.find((x) => x.sleutel === huidig) ?? alle.find((x) => x.sleutel === huidig) ?? lijst[0];
-  const plaats = item ? lijst.findIndex((x) => x.sleutel === item.sleutel) : -1;
-  const aantalBekeken = new Set(alle.map((x) => x.sleutel).filter((s) => bekeken.has(s))).size;
-  const uniek = new Set(alle.map((x) => x.sleutel)).size;
+  const groep = lijst.find((x) => x.sleutel === huidig) ?? alle.find((x) => x.sleutel === huidig) ?? lijst[0];
+  const deel = groep ? groep.delen.find((d) => d.sleutel === huidigDeel) ?? groep.delen[0] : undefined;
+  const item = groep && deel ? { ...deel, groep } : undefined;
+  // vorige/volgende loopt over alle fragmenten in de lijst
+  const stappen = lijst.flatMap((x) => x.delen.map((d) => ({ x, d })));
+  const plaats = item ? stappen.findIndex((s) => s.x.sleutel === item.groep.sleutel && s.d.sleutel === item.sleutel) : -1;
+  const volgende = plaats >= 0 ? stappen[plaats + 1] : undefined;
+  const klaar = (x: Item) => x.delen.every((d) => bekeken.has(d.sleutel));
+  const videoIds = (xs: Item[], alleen?: (x: Item) => boolean) => new Set(xs.filter((x) => !alleen || alleen(x)).map((x) => x.delen[0].video.id)).size;
+  const aantalBekeken = videoIds(alle, klaar);
+  const uniek = videoIds(alle);
 
-  const speel = (x: Item) => { setHuidig(x.sleutel); setSpeelt(true); zetBekeken(x.sleutel, true); };
+  const speel = (x: Item, d: Deel = x.delen.find((y) => !bekeken.has(y.sleutel)) ?? x.delen[0]) => {
+    setHuidig(x.sleutel); setHuidigDeel(d.sleutel); setSpeelt(true); zetBekeken(d.sleutel, true);
+    if (x.delen.length > 1) setOpen((o) => new Set(o).add(x.sleutel));
+  };
+  const wissel = (sleutel: string) => setOpen((o) => { const n = new Set(o); if (!n.delete(sleutel)) n.add(sleutel); return n; });
 
   return (
     <div className="space-y-5">
@@ -106,7 +126,7 @@ export default function VideosPage({ vak }: { vak: string }) {
                       <iframe key={item.sleutel} className="h-full w-full" src={`${embedUrl(item.video)}&autoplay=1`} title={`${item.video.titel} (${item.video.kanaal})`}
                         allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowFullScreen referrerPolicy="strict-origin-when-cross-origin" />
                     ) : (
-                      <button type="button" className="group absolute inset-0 cursor-pointer" onClick={() => speel(item)} aria-label={`Speel af: ${item.video.titel}`}>
+                      <button type="button" className="group absolute inset-0 cursor-pointer" onClick={() => speel(item.groep, item)} aria-label={`Speel af: ${item.video.titel}`}>
                         <img src={`https://i.ytimg.com/vi/${item.video.id}/hqdefault.jpg`} alt="" className="h-full w-full object-cover opacity-80 transition group-hover:opacity-100" />
                         <span className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/10 to-black/30" aria-hidden />
                         <span className="absolute left-1/2 top-1/2 flex h-16 w-16 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full bg-white/95 text-slate-900 shadow-xl transition group-hover:scale-110"><Icoon naam="CirclePlay" size={34} /></span>
@@ -116,7 +136,7 @@ export default function VideosPage({ vak }: { vak: string }) {
                   </div>
                   <div>
                     <h2 className="text-lg font-bold leading-snug">{item.video.titel}</h2>
-                    <p className="mt-0.5 text-sm text-slate-500 dark:text-slate-400">{item.video.kanaal} · {duur(item.video)}{item.video.start ? ` · start bij ${tijd(item.video.start)}` : ""} · hoort bij <Link className="font-medium text-teal-700 hover:underline dark:text-teal-300" to={`${bron.basis}/lezen/${item.sectie.id}`}>{item.sectie.titel}</Link></p>
+                    <p className="mt-0.5 text-sm text-slate-500 dark:text-slate-400">{item.video.kanaal} · {item.groep.delen.length > 1 ? `deel ${item.groep.delen.indexOf(deel!) + 1} van ${item.groep.delen.length} · ${stuk(item.video)}` : `${duur(item.video)}${item.video.start ? ` · start bij ${tijd(item.video.start)}` : ""}`} · hoort bij <Link className="font-medium text-teal-700 hover:underline dark:text-teal-300" to={`${bron.basis}/lezen/${item.sectie.id}`}>{item.sectie.titel}</Link></p>
                   </div>
                   {(item.video.opmerking || item.video.dekt || item.video.mist) && (
                     <div className="space-y-1.5 rounded-xl border border-amber-200 bg-amber-50 p-3 text-sm dark:border-amber-500/30 dark:bg-amber-500/10">
@@ -126,8 +146,8 @@ export default function VideosPage({ vak }: { vak: string }) {
                     </div>
                   )}
                   <div className="flex flex-wrap gap-2">
-                    <button className="btn" disabled={plaats <= 0} onClick={() => speel(lijst[plaats - 1])}>Vorige</button>
-                    <button className="btn btn-primary" disabled={plaats < 0 || plaats >= lijst.length - 1} onClick={() => speel(lijst[plaats + 1])}>Volgende video<Icoon naam="ArrowRight" size={16} /></button>
+                    <button className="btn" disabled={plaats <= 0} onClick={() => speel(stappen[plaats - 1].x, stappen[plaats - 1].d)}>Vorige</button>
+                    <button className="btn btn-primary" disabled={!volgende} onClick={() => volgende && speel(volgende.x, volgende.d)}>{volgende && volgende.x.sleutel === item.groep.sleutel ? "Volgend deel" : "Volgende video"}<Icoon naam="ArrowRight" size={16} /></button>
                     <Link className="btn" to={`${bron.basis}/lezen/${item.sectie.id}`}><Icoon naam="BookOpen" size={16} />Lees de sectie</Link>
                     <button className="btn" onClick={() => zetBekeken(item.sleutel, !bekeken.has(item.sleutel))}><Icoon naam="Check" size={16} className={bekeken.has(item.sleutel) ? "text-emerald-600" : "text-slate-400"} />{bekeken.has(item.sleutel) ? "Bekeken" : "Markeer als bekeken"}</button>
                     <a className="btn" href={youtubeUrl(item.video)} target="_blank" rel="noreferrer">Open op YouTube</a>
@@ -142,29 +162,62 @@ export default function VideosPage({ vak }: { vak: string }) {
             <aside className="card !p-0 lg:sticky lg:top-20" aria-label="Afspeellijst">
               <div className="border-b border-slate-200 px-4 py-3 dark:border-slate-800">
                 <h2 className="text-sm font-bold">{zoek ? "Zoekresultaten" : "Video's in dit hoofdstuk"}</h2>
-                <p className="truncate text-xs text-slate-500 dark:text-slate-400">{zoek ? `${lijst.length} gevonden` : `${actief.titel} · ${lijst.filter((x) => bekeken.has(x.sleutel)).length}/${lijst.length} bekeken`}</p>
+                <p className="truncate text-xs text-slate-500 dark:text-slate-400">{zoek ? `${lijst.length} gevonden` : `${actief.titel} · ${lijst.filter(klaar).length}/${lijst.length} bekeken`}</p>
               </div>
               <ol className="max-h-[32rem] overflow-y-auto p-2">
                 {lijst.map((x, i) => {
-                  const nu = item?.sleutel === x.sleutel;
+                  const nu = item?.groep.sleutel === x.sleutel;
+                  const v = x.delen[0].video;
+                  const meer = x.delen.length > 1;
+                  const uit = open.has(x.sleutel);
+                  const gedaan = x.delen.filter((d) => bekeken.has(d.sleutel)).length;
                   return (
-                    <li key={`${x.sectie.id}-${x.sleutel}`}>
+                    <li key={x.sleutel}>
                       <button type="button" onClick={() => speel(x)} aria-current={nu ? "true" : undefined}
                         className={`flex w-full cursor-pointer gap-3 rounded-xl p-2 text-left transition ${nu ? "bg-teal-50 dark:bg-teal-500/15" : "hover:bg-slate-100 dark:hover:bg-slate-800"}`}>
                         <span className="relative h-[3.6rem] w-24 shrink-0 overflow-hidden rounded-lg bg-slate-200 dark:bg-slate-800">
-                          <img src={miniatuur(x.video)} alt="" loading="lazy" className="h-full w-full object-cover" />
+                          <img src={miniatuur(v)} alt="" loading="lazy" className="h-full w-full object-cover" />
                           {nu && <span className="absolute inset-0 flex items-center justify-center bg-black/45 text-white"><Icoon naam="CirclePlay" size={22} /></span>}
                           <span className="absolute bottom-0.5 right-0.5 rounded bg-black/75 px-1 text-[10px] font-medium text-white">{i + 1}</span>
                         </span>
                         <span className="min-w-0 flex-1">
-                          <span className={`line-clamp-2 text-[13px] font-semibold leading-snug ${nu ? "text-teal-800 dark:text-teal-200" : ""}`}>{x.video.titel}</span>
+                          <span className={`line-clamp-2 text-[13px] font-semibold leading-snug ${nu ? "text-teal-800 dark:text-teal-200" : ""}`}>{v.titel}</span>
                           <span className="mt-0.5 flex flex-wrap items-center gap-x-1.5 text-[11px] text-slate-500 dark:text-slate-400">
-                            <span>{duur(x.video)}</span>
-                            {nu && speelt ? <span className="font-semibold text-teal-700 dark:text-teal-300">· Speelt nu</span> : bekeken.has(x.sleutel) ? <span className="inline-flex items-center gap-0.5 font-semibold text-emerald-600 dark:text-emerald-400">· <Icoon naam="Check" size={12} />Bekeken</span> : null}
+                            <span>{meer ? `${x.delen.length} delen` : duur(v)}</span>
+                            {nu && speelt ? <span className="font-semibold text-teal-700 dark:text-teal-300">· Speelt nu</span> : klaar(x) ? <span className="inline-flex items-center gap-0.5 font-semibold text-emerald-600 dark:text-emerald-400">· <Icoon naam="Check" size={12} />Bekeken</span> : meer && gedaan > 0 ? <span>· {gedaan}/{x.delen.length} bekeken</span> : null}
                           </span>
-                          <span className="block truncate text-[11px] text-slate-400">{x.sectie.titel}</span>
+                          {!meer && <span className="block truncate text-[11px] text-slate-400">{x.delen[0].sectie.titel}</span>}
                         </span>
                       </button>
+                      {meer && (
+                        <>
+                          <button type="button" onClick={() => wissel(x.sleutel)} aria-expanded={uit}
+                            className="ml-2 flex cursor-pointer items-center gap-1 rounded-lg px-2 py-1 text-[11px] font-semibold text-teal-700 hover:bg-slate-100 dark:text-teal-300 dark:hover:bg-slate-800">
+                            <Icoon naam="ChevronRight" size={14} className={`transition-transform ${uit ? "rotate-90" : ""}`} />
+                            Welke delen moet je kijken?
+                          </button>
+                          {uit && (
+                            <ol className="mb-2 ml-4 space-y-0.5 border-l-2 border-slate-200 pl-2 dark:border-slate-800">
+                              {x.delen.map((d) => {
+                                const actief = nu && item?.sleutel === d.sleutel;
+                                return (
+                                  <li key={d.sleutel}>
+                                    <button type="button" onClick={() => speel(x, d)} aria-current={actief ? "true" : undefined}
+                                      className={`block w-full cursor-pointer rounded-lg px-2 py-1.5 text-left transition ${actief ? "bg-teal-50 dark:bg-teal-500/15" : "hover:bg-slate-100 dark:hover:bg-slate-800"}`}>
+                                      <span className="flex items-center gap-1.5 text-[11px] font-semibold tabular-nums text-teal-700 dark:text-teal-300">
+                                        {stuk(d.video)}
+                                        {bekeken.has(d.sleutel) && <Icoon naam="Check" size={12} className="text-emerald-600 dark:text-emerald-400" />}
+                                      </span>
+                                      <span className="block text-[12px] font-medium leading-snug">{d.sectie.titel}</span>
+                                      {d.video.dekt && <span className="mt-0.5 line-clamp-3 block text-[11px] leading-snug text-slate-500 dark:text-slate-400">{d.video.dekt}</span>}
+                                    </button>
+                                  </li>
+                                );
+                              })}
+                            </ol>
+                          )}
+                        </>
+                      )}
                     </li>
                   );
                 })}
