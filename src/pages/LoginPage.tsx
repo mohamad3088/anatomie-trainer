@@ -1,6 +1,8 @@
+import { PaginaTitel } from "../components/Pagina";
 // Inlogpagina: inloggen of een account maken met Google of met e-mail en wachtwoord.
 import { useState, type FormEvent } from "react";
 import { Link } from "react-router-dom";
+import Icoon from "../components/Icoon";
 import { aanmelden, aanmeldenMetEmail, registreren, syncBeschikbaar, wachtwoordVergeten } from "../sync";
 import { useSyncStatus } from "../sync/status";
 
@@ -73,8 +75,8 @@ export default function LoginPage() {
   return (
     <div className="mx-auto max-w-md space-y-5 pt-2 md:pt-6">
       <div className="text-center">
-        <span className="mx-auto mb-3 flex h-14 w-14 items-center justify-center rounded-2xl bg-gradient-to-br from-teal-600 to-violet-500 text-3xl shadow-md shadow-teal-700/30" aria-hidden>🎓</span>
-        <h1 className="text-2xl font-bold">{titel}</h1>
+        <span className="mx-auto mb-3 flex h-14 w-14 items-center justify-center rounded-2xl bg-teal-600 text-white shadow-lg shadow-teal-600/30"><Icoon naam="GraduationCap" size={30} /></span>
+        <PaginaTitel>{titel}</PaginaTitel>
         <p className="mt-1 text-sm text-slate-500">
           {modus === "vergeten" ? "Vul je e-mailadres in, dan sturen we je een link om een nieuw wachtwoord te kiezen."
             : "Bewaar je voortgang veilig en gebruik ze op je gsm, laptop en tablet."}

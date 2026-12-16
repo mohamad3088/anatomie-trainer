@@ -1,3 +1,5 @@
+import { AantalVeld, OefenStart, OnderwerpKiezer } from '../../../components/Oefen'
+import { PaginaTitel, Stap, StapKop } from '../../../components/Pagina'
 import { useMemo, useState } from 'react'
 import { useSearchParams } from 'react-router-dom'
 import { DOCENTEN, LEERSTOF, kort, sectieTitel } from '../inhoud'
@@ -36,26 +38,29 @@ export default function OncoOefenen() {
   )
   return (
     <div className="space-y-4">
-      <h1 className="text-2xl font-bold">Oefenen</h1>
+      <PaginaTitel>Oefenen</PaginaTitel>
       {sectie ? (
         <div className="card flex flex-wrap items-center justify-between gap-2"><span>Je oefent nu: <b>{sectieTitel(sectie)}</b></span><button className="btn" onClick={() => setParams({})}>Alles tonen</button></div>
       ) : (
+        <>
+        <Stap nr={1} titel="Kies een onderwerp">
+          <OnderwerpKiezer eenheid="kaarten" onderwerpen={LEERSTOF.map((h) => ({ id: h.id, kort: kort(h.id), titel: h.titel, ids: ONCO_SPECS.filter((s) => s.hoofdstuk === h.id).map((s) => s.id) }))} gekozen={(id) => f.hoofdstuk === id} kies={(id) => setF({ ...f, hoofdstuk: f.hoofdstuk === id ? '' : id })} alles={{ aan: !f.hoofdstuk, kies: () => setF({ ...f, hoofdstuk: '' }) }} />
+        </Stap>
+        <StapKop nr={2} titel="Verfijn" onder="mag je overslaan" />
         <div className="grid gap-3 sm:grid-cols-2">
-          {keuze('Hoofdstuk', 'hoofdstuk', [['', 'Alle'], ...LEERSTOF.map((h) => [h.id, `${kort(h.id)} ${h.titel}`] as [string, string])])}
           {keuze('Docent', 'docent', [['', 'Alle'], ...DOCENTEN.map((d) => [d, d] as [string, string])])}
           {keuze('Soort kaart', 'kaartSoort', [['', 'Alle'], ...KAARTSOORTEN.map((s) => [s, KAARTSOORT_LABEL[s]] as [string, string])])}
           {keuze('Soort vraag', 'soort', [['', 'Alle'], ...SOORTEN.map((s) => [s, SOORT_LABEL[s]] as [string, string])])}
           {keuze('Familie van begrippen', 'familie', [['', 'Alle'], ...FAMILIES.map((x) => [x.id, x.titel] as [string, string])])}
           {keuze('Markering in de tekst', 'marker', [['', 'Alle'], ['les', 'Alleen wat de prof zei (les)'], ['dia', 'Dia'], ['aanvulling', 'Aanvulling'], ['letop', 'Let op']])}
         </div>
+        </>
       )}
       <div className="flex flex-wrap items-center gap-4">
-        <label className="block w-36 text-sm">Aantal<input type="number" min={1} max={200} className="input mt-1" value={f.aantal} onChange={(e) => setF({ ...f, aantal: Math.max(1, Number(e.target.value) || 20) })} /></label>
         <label className="flex items-center gap-2 text-sm"><input type="checkbox" checked={f.alleenFouten} onChange={(e) => setF({ ...f, alleenFouten: e.target.checked })} />Alleen mijn fouten</label>
         <label className="flex items-center gap-2 text-sm"><input type="checkbox" checked={oud} onChange={(e) => setOud(e.target.checked)} />Set “oud vak” (hematologie-oncologie) erbij</label>
       </div>
-      <button className="btn btn-primary !px-8 !py-3" disabled={!pool.length} onClick={() => { setRij(oefenLijst(pool, f.aantal, keren(logs))); window.scrollTo(0, 0) }}>Start ({pool.length} kaarten in de selectie)</button>
-      <p className="text-sm text-slate-500">Oefenen telt mee in het rapport, maar verandert je herhaalplanning niet. Je krijgt eerst wat je nog niet zag; elke kaart toont telkens een andere variant.</p>
+      <OefenStart aantal={pool.length} tekst="kaarten in de selectie" onStart={() => { setRij(oefenLijst(pool, f.aantal, keren(logs))); window.scrollTo(0, 0) }} links={<AantalVeld waarde={f.aantal} zet={(n) => setF({ ...f, aantal: n })} />}>Oefenen telt mee in het rapport, maar verandert je herhaalplanning niet. Je krijgt eerst wat je nog niet zag; elke kaart toont telkens een andere variant.</OefenStart>
     </div>
   )
 }

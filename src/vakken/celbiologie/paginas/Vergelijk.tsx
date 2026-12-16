@@ -1,3 +1,4 @@
+import { PaginaTitel } from '../../../components/Pagina'
 // Vergelijkingstabellen om te studeren; de vragen komen uit dezelfde gegevens.
 import { useState } from 'react'
 import { Link } from 'react-router-dom'
@@ -10,7 +11,7 @@ export default function Vergelijk() {
   const t = TABELLEN.find((x) => x.id === id)!
   return (
     <div className="space-y-4">
-      <h1 className="text-2xl font-bold">Vergelijken</h1>
+      <PaginaTitel>Vergelijken</PaginaTitel>
       <div className="flex flex-wrap gap-2">
         {TABELLEN.map((x) => <button key={x.id} className={`btn !py-1 text-sm ${x.id === id ? 'btn-primary' : ''}`} onClick={() => { setId(x.id); setGetoond(new Set()) }}>{x.titel}</button>)}
       </div>

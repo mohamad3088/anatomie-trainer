@@ -1,3 +1,4 @@
+import { PaginaTitel } from "../components/Pagina";
 import { useEffect, useMemo, useState } from "react";
 import { Link } from "react-router-dom";
 import { useApp } from "../state";
@@ -26,7 +27,7 @@ export default function RapportPage() {
   if (!klaar) return <p>Laden…</p>;
   return (
     <div className="space-y-6">
-      <h1 className="text-2xl font-bold">Rapport</h1>
+      <PaginaTitel>Rapport</PaginaTitel>
       <section className="card space-y-2"><h2 className="font-semibold">Voorspelde score op {inst.examendatum}</h2>
         <div className="grid grid-cols-3 gap-2 text-center"><div><p className="text-2xl font-bold">{vp.zonderStudie}%</p><p className="text-xs text-slate-500">zonder verdere studie</p></div><div><p className="text-2xl font-bold">{Math.round(vp.dekking)}%</p><p className="text-xs text-slate-500">stof gestart</p></div><div><p className="text-2xl font-bold">≈{vp.bijSchema}%</p><p className="text-xs text-slate-500">als je alles op schema leert</p></div></div>
         <p className="text-xs text-slate-500">Berekend uit de FSRS-retrievability op de examendatum; niet-gestarte kaarten tellen als 0 (blanco laten kost niets dankzij de giscorrectie).</p></section>

@@ -1,3 +1,5 @@
+import { PaginaTitel } from '../../../components/Pagina'
+import { StopKnop } from '../../../components/Oefen'
 import { useMemo, useState } from 'react'
 import { controleerAntwoord } from '../../../lib/check'
 import { db } from '../../../lib/db'
@@ -44,12 +46,12 @@ export default function OncoMatrices() {
   if (actief) {
     const o = OEFENINGEN.find((x) => x.id === actief.id)!
     const spec = SPEC_BY_ID.get(`on:oef:${o.id.replace(/^on-oef-/, '')}`)!
-    if (actief.modus === 'vul' && o.type === 'tabel') return <div className="space-y-3"><button className="btn !py-1 text-sm" onClick={() => setActief(null)}>← Stoppen</button><Invullen t={o} onKlaar={() => setActief(null)} /></div>
+    if (actief.modus === 'vul' && o.type === 'tabel') return <div className="space-y-3"><StopKnop onClick={() => setActief(null)} /><Invullen t={o} onKlaar={() => setActief(null)} /></div>
     return <Reeks specs={[spec]} modus="leren" onStop={() => setActief(null)} titel={o.titel} />
   }
   return (
     <div className="space-y-4">
-      <h1 className="text-2xl font-bold">Matrices</h1>
+      <PaginaTitel>Matrices</PaginaTitel>
       <p className="text-sm text-slate-600 dark:text-slate-400">Tabellen (geneesmiddelen, hallmarks, …), volgordes en koppelingen. Bij een tabel kies je per cel uit de opties, of vul je zelf in.</p>
       <label className="block w-64 text-sm">Hoofdstuk<select className="input mt-1" value={hoofdstuk} onChange={(e) => setHoofdstuk(e.target.value)}><option value="">Alle</option>{LEERSTOF.map((h) => <option key={h.id} value={h.id}>{kort(h.id)} {h.titel}</option>)}</select></label>
       <ul className="divide-y divide-slate-200 dark:divide-slate-700">

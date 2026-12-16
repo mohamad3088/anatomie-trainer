@@ -1,3 +1,5 @@
+import { PaginaTitel } from '../../../components/Pagina'
+import Icoon from '../../../components/Icoon'
 // Proefexamen: 14 theorie + 6 artikelvragen, 3 uur (instelbaar), blanco mag, giscorrectie instelbaar (standaard −1/3),
 // geen feedback tijdens het examen. Daarna: score, per vaardigheid en per vraag de uitleg.
 import { useEffect, useRef, useState } from 'react'
@@ -100,7 +102,7 @@ export default function EpiExamen() {
     return (
       <div className="space-y-4">
         <div className="card space-y-2 text-center">
-          <h1 className="text-2xl font-bold">{komma(s.op20)} / 20</h1>
+          <PaginaTitel>{komma(s.op20)} / 20</PaginaTitel>
           <p>{s.juist} juist · {s.fout} fout · {s.blanco} blanco · strafpunt {verslag.cfg.straf === 0 ? 'geen' : `−${verslag.cfg.straf === 1 / 3 ? '1/3' : verslag.cfg.straf === 0.25 ? '1/4' : verslag.cfg.straf}`} · {Math.round(verslag.duurSec / 60)} min</p>
           <div className="flex justify-center gap-2">
             <button className="btn btn-primary" onClick={() => { laatste = null; setVerslag(null) }}>Nieuw proefexamen</button>
@@ -144,7 +146,7 @@ export default function EpiExamen() {
     return (
       <div className="space-y-4">
         <div className="flex flex-wrap items-center gap-2 text-sm">
-          <span className="font-mono font-semibold">⏱ {Math.floor(rest / 3600)}:{String(Math.floor((rest % 3600) / 60)).padStart(2, '0')}:{String(Math.max(0, rest) % 60).padStart(2, '0')}</span>
+          <span className="font-mono font-semibold"><Icoon naam="Timer" size={16} className="inline-block align-[-0.15em]" /> {Math.floor(rest / 3600)}:{String(Math.floor((rest % 3600) / 60)).padStart(2, '0')}:{String(Math.max(0, rest) % 60).padStart(2, '0')}</span>
           <span>Vraag {run.i + 1} van {run.items.length} · {run.antw.filter((y) => y !== null).length} ingevuld</span>
           <button className="btn ml-auto" onClick={() => { if (confirm('Examen indienen?')) void indienen(run) }}>Indienen</button>
         </div>
@@ -174,7 +176,7 @@ export default function EpiExamen() {
           <ul className="space-y-2">
             {x.vraag.opties.map((o, j) => (
               <li key={o.id}>
-                <button className={`w-full rounded-lg border px-3 py-2 text-left ${run.antw[run.i] === o.id ? 'border-teal-600 bg-teal-50 dark:bg-teal-950/40' : 'border-slate-300 dark:border-slate-600'}`} onClick={() => zet(o.id)}>
+                <button className={`w-full rounded-xl border px-3 py-2 text-left ${run.antw[run.i] === o.id ? 'border-teal-600 bg-teal-50 dark:bg-teal-950/40' : 'border-slate-300 dark:border-slate-600'}`} onClick={() => zet(o.id)}>
                   <span className="flex gap-2"><b>{'ABCD'[j]}.</b><Md tekst={o.tekst} className="min-w-0 flex-1" /></span>
                 </button>
               </li>
@@ -192,7 +194,7 @@ export default function EpiExamen() {
 
   return (
     <div className="space-y-4">
-      <h1 className="text-2xl font-bold">Proefexamen</h1>
+      <PaginaTitel>Proefexamen</PaginaTitel>
       <p className="text-slate-600 dark:text-slate-400">20 meerkeuzevragen: 14 theorie (minstens 2 rekenen, 1 grafiek, 2 Hill, 3 design, 3 bias) en 6 over één artikel. Geen feedback tijdens het examen. Vragen die nog nagekeken worden en onzekere oude vragen doen niet mee.</p>
       <div className="card space-y-3">
         <label className="block text-sm">Duur (minuten)<input type="number" min={10} max={300} className="input mt-1 w-28" value={cfg.duurMin} onChange={(e) => setCfg({ ...cfg, duurMin: Number(e.target.value) || 180 })} /></label>

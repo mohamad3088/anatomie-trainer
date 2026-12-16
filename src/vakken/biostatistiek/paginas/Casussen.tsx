@@ -1,3 +1,5 @@
+import { PaginaTitel } from '../../../components/Pagina'
+import { StopKnop } from '../../../components/Oefen'
 // Casussen: één situatie, meerdere vragen na elkaar.
 import { useState } from 'react'
 import SessieRunner, { type Samenvatting } from '../../../components/SessieRunner'
@@ -12,14 +14,14 @@ export default function BiostatCasussen() {
   if (rij && !res)
     return (
       <div className="space-y-3">
-        <button className="btn !py-1 text-sm" onClick={() => setRij(null)}>← Stoppen</button>
+        <StopKnop onClick={() => setRij(null)} />
         <SessieRunner specs={rij} modus="oefenen" onKlaar={setRes} />
       </div>
     )
 
   return (
     <div className="space-y-4">
-      <h1 className="text-2xl font-bold">Casussen</h1>
+      <PaginaTitel>Casussen</PaginaTitel>
       {res && <div className="card">Casus klaar: {res.juist} van {res.totaal} juist.</div>}
       {!CASUSSEN.length && <p className="card">Er zijn nog geen casussen ingelezen.</p>}
       {CASUSSEN.map((c) => (

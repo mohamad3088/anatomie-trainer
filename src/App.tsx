@@ -1,6 +1,6 @@
 import { Suspense, lazy, useEffect, useState, type ReactNode } from "react";
 import { Route, Routes, useLocation } from "react-router-dom";
-import { Gsmbalken, Zijbalk } from "./components/Navigatie";
+import { Bovenbalk, Gsmbalken, Zijbalk } from "./components/Navigatie";
 import VakkenPage from "./pages/VakkenPage";
 import { VAKKEN, vakVanRoute } from "./vakken/register";
 import BioStart from "./vakken/biochemie/paginas/Start";
@@ -112,7 +112,6 @@ const EpiRapport = lazy(() => import("./vakken/epidemiologie/paginas/Rapport"));
 const epi = (el: ReactNode) => <Suspense fallback={<p className="text-slate-500">Laden…</p>}>{el}</Suspense>;
 import OudExamenAnalysePage from "./pages/OudExamenAnalysePage";
 import LoginPage from "./pages/LoginPage";
-import { AccountKnop } from "./components/Account";
 
 /** Het vak volgt uit de route; "Instellingen" is gedeeld en houdt het laatste vak. */
 function useVak(): Vak | null {
@@ -128,12 +127,15 @@ function useVak(): Vak | null {
 export default function App() {
   const vak = useVak();
   const { pathname } = useLocation();
+  // het overzicht en de startpagina van een vak mogen breder; leespagina's blijven smal
+  const breedte = pathname === "/analyse" ? "max-w-[75rem]" : pathname === "/" ? "max-w-6xl" : /\/videos$/.test(pathname) ? "max-w-6xl" : /\/(lezen|sessie|oefenen)$/.test(pathname) || VAKKEN.some((v) => v.basis === pathname && v.paginas.length > 1) ? "max-w-5xl" : "max-w-3xl";
   return (
     <div className="flex min-h-screen flex-col md:flex-row">
       <Zijbalk vak={vak} />
       <Gsmbalken vak={vak} />
-      <div className="fixed right-6 top-5 z-30 hidden md:block"><AccountKnop /></div>
-      <main className={`mx-auto w-full flex-1 p-4 pb-24 md:px-6 md:py-8 ${pathname === "/analyse" ? "max-w-[75rem]" : "max-w-3xl"}`}>
+      <div className="flex min-w-0 flex-1 flex-col">
+      <Bovenbalk vak={vak} />
+      <main className={`mx-auto w-full flex-1 p-4 pb-28 md:px-8 md:py-8 ${breedte}`}>
         <Routes>
           <Route path="/" element={<VakkenPage />} />
           <Route path="/anatomie" element={<Home />} />
@@ -276,6 +278,7 @@ export default function App() {
           <Route path="/bio/paden" element={<Padkaarten />} />
         </Routes>
       </main>
+      </div>
       {vak === "celbiologie" && <FormulariumKnop />}
     </div>
   );

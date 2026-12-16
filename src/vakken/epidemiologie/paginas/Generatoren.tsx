@@ -1,3 +1,4 @@
+import { PaginaTitel } from '../../../components/Pagina'
 // Rekentrainer en grafieklezer: eindeloos nieuwe getallen of grafieken. Afleiders zijn benoemde rekenfouten;
 // na het antwoord volgt de uitgewerkte 2×2-tabel met formule.
 import { useEffect, useMemo, useState } from 'react'
@@ -27,7 +28,7 @@ export default function EpiGeneratoren({ groep, onderdeel = false }: { groep: Ge
   const [titel, uitleg] = TITEL[groep]
   return (
     <div className="space-y-4">
-      {onderdeel ? <h2 className="text-lg font-semibold">{titel}</h2> : <h1 className="text-2xl font-bold">{titel}</h1>}
+      {onderdeel ? <h2 className="text-lg font-semibold">{titel}</h2> : <PaginaTitel>{titel}</PaginaTitel>}
       {uitleg && <p className="text-slate-600 dark:text-slate-400">{uitleg}</p>}
       <div className="card flex flex-wrap items-end gap-3">
         <label className="text-sm">Oefening

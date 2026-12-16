@@ -1,3 +1,6 @@
+import { PaginaTitel, Stap, StapKop, SessieKlaar } from '../../../components/Pagina'
+import { AantalVeld, OefenStart, OnderwerpKiezer, StopKnop } from '../../../components/Oefen'
+import Icoon from '../../../components/Icoon'
 import { useMemo, useState } from 'react'
 import { useSearchParams } from 'react-router-dom'
 import SessieRunner, { type Samenvatting } from '../../../components/SessieRunner'
@@ -48,7 +51,7 @@ export default function PsyOefenen() {
   if (rij && !res)
     return (
       <div className="space-y-3">
-        <button className="btn !py-1 text-sm" onClick={() => setRij(null)}>← Stoppen</button>
+        <StopKnop onClick={() => setRij(null)} />
         <SessieRunner specs={rij} modus="oefenen" onKlaar={setRes} />
       </div>
     )
@@ -64,8 +67,8 @@ export default function PsyOefenen() {
 
   return (
     <div className="space-y-4">
-      <h1 className="text-2xl font-bold">Oefenen</h1>
-      {res && <div className="card">Reeks klaar: {res.juist} van {res.totaal} juist.</div>}
+      <PaginaTitel>Oefenen</PaginaTitel>
+      {res && <div className="card text-center"><SessieKlaar res={res} titel="Reeks klaar" /></div>}
       {gericht ? (
         <div className="card flex flex-wrap items-center justify-between gap-2">
           <span>Je oefent nu: <b>{sectie ? sectieTitel(sectie) : 'één begrippenfamilie'}</b></span>
@@ -73,22 +76,23 @@ export default function PsyOefenen() {
         </div>
       ) : (
         <>
+          <Stap nr={1} titel="Kies een onderwerp">
+            <OnderwerpKiezer eenheid="kaarten" onderwerpen={HOOFDSTUKKEN.map((h) => ({ id: h.id, kort: h.id.replace('PS', 'H'), titel: h.titel, ids: PSY_SPECS.filter((s) => s.hoofdstuk === h.id).map((s) => s.id) }))} gekozen={(id) => f.hoofdstuk === id} kies={(id) => setF({ ...f, hoofdstuk: f.hoofdstuk === id ? '' : id })} alles={{ aan: !f.hoofdstuk, kies: () => setF({ ...f, hoofdstuk: '' }) }} />
+          </Stap>
+          <StapKop nr={2} titel="Verfijn" onder="mag je overslaan" />
           <div className="flex gap-2">
             <button className={`btn ${!klassiekers ? 'btn-primary' : ''}`} onClick={() => setParams({})}>Alles</button>
-            <button className={`btn ${klassiekers ? 'btn-primary' : ''}`} onClick={() => setParams({ klassiekers: '1' })}>⭐ Klassiekers</button>
+            <button className={`btn ${klassiekers ? 'btn-primary' : ''}`} onClick={() => setParams({ klassiekers: '1' })}><Icoon naam="Star" size={16} className="inline-block align-[-0.15em]" /> Klassiekers</button>
           </div>
-          <div className="grid grid-cols-2 gap-3">
+          <div className="grid gap-3 sm:grid-cols-2">
             {klassiekers && <div className="col-span-2">{keuze('Welke klassieker', 'klassieker', [['', 'Alle klassiekers'], ...Object.entries(KLASSIEKERS)])}</div>}
-            {keuze('Hoofdstuk', 'hoofdstuk', [['', 'Alle'], ...HOOFDSTUKKEN.map((h) => [h.id, `${h.id.replace('PS', 'H')} ${h.titel}`] as [string, string])])}
             {keuze('Deel', 'deel', [['', 'Alle'], ...(['I', 'II', 'III'] as Deel[]).map((d) => [d, DEEL_LABEL[d]] as [string, string])])}
             {keuze('Vraagtype', 'type', [['', 'Alle'], ...PSY_TYPES.map((t) => [t, TYPE_LABEL[t]] as [string, string])])}
             {keuze('Herkomst', 'herkomst', [['', 'Alles door elkaar'], ['oud', 'Uit oude examens'], ['nieuw', 'Nieuwe vragen'], ['oudcurriculum', 'Oud curriculum (vóór 2023)']])}
           </div>
         </>
       )}
-      <label className="block w-40 text-sm">Aantal vragen<input type="number" min={1} max={200} className="input mt-1" value={f.aantal} onChange={(e) => setF({ ...f, aantal: Math.max(1, Number(e.target.value) || 20) })} /></label>
-      <button className="btn btn-primary !px-8 !py-3" disabled={!pool.length} onClick={start}>Start ({pool.length} kaarten in de selectie)</button>
-      <p className="text-sm text-slate-500">Oefenen telt mee in het rapport, maar verandert je herhaalplanning niet. Je krijgt eerst varianten die je nog niet zag.</p>
+      <OefenStart aantal={pool.length} tekst="kaarten in de selectie" onStart={start} links={<AantalVeld waarde={f.aantal} zet={(n) => setF({ ...f, aantal: n })} />}>Oefenen telt mee in het rapport, maar verandert je herhaalplanning niet. Je krijgt eerst varianten die je nog niet zag.</OefenStart>
     </div>
   )
 }

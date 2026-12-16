@@ -1,3 +1,4 @@
+import { PaginaTitel } from '../../../components/Pagina'
 import { useMemo, useState } from 'react'
 import { OUD, ONCO_SPECS } from '../kaarten'
 import { kort } from '../inhoud'
@@ -17,7 +18,7 @@ export default function OncoOud() {
   if (rij) return <Reeks specs={rij} onStop={() => { setRij(null); setV((x) => x + 1) }} titel="Oude examenvragen" />
   return (
     <div className="space-y-4">
-      <h1 className="text-2xl font-bold">Oude examens</h1>
+      <PaginaTitel>Oude examens</PaginaTitel>
       <p className="text-sm text-slate-600 dark:text-slate-400">Vragen uit eerdere examens, in eigen woorden herschreven, met herkomst en jaar. Een klassieker kwam in meerdere jaren terug.</p>
       <div className="flex flex-wrap items-center gap-4">
         <label className="flex items-center gap-2 text-sm"><input type="checkbox" checked={oud} onChange={(e) => setOud(e.target.checked)} />Set “oud vak” (hematologie-oncologie, vóór 2026)</label>

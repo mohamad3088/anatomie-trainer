@@ -1,3 +1,4 @@
+import { SessieKlaar } from '../../../components/Pagina'
 import { useMemo, useState } from 'react'
 import { Link } from 'react-router-dom'
 import SessieRunner, { type Samenvatting } from '../../../components/SessieRunner'
@@ -16,8 +17,7 @@ export default function NefroSessie() {
   if (res)
     return (
       <div className="card space-y-3 text-center">
-        <h1 className="text-2xl font-bold">Sessie klaar 🎉</h1>
-        <p>{res.totaal} vragen · {res.juist} juist · {res.fout} fout · {res.nieuw} nieuw · {Math.round(res.ms / 60000)} min</p>
+        <SessieKlaar res={res} eenheid="vragen" />
         <div className="flex justify-center gap-2">
           <Link to="/nefro" className="btn btn-primary">Terug naar start</Link>
           <Link to="/nefro/rapport" className="btn">Rapport</Link>

@@ -1,3 +1,5 @@
+import { PaginaTitel, Stap, StapKop, SessieKlaar } from '../../../components/Pagina'
+import { AantalVeld, OefenStart, OnderwerpKiezer, StopKnop } from '../../../components/Oefen'
 import { useEffect, useMemo, useState } from 'react'
 import { useSearchParams } from 'react-router-dom'
 import SessieRunner, { type Samenvatting } from '../../../components/SessieRunner'
@@ -48,7 +50,7 @@ export default function NefroOefenen() {
   if (rij && !res)
     return (
       <div className="space-y-3">
-        <button className="btn !py-1 text-sm" onClick={() => setRij(null)}>← Stoppen</button>
+        <StopKnop onClick={() => setRij(null)} />
         <SessieRunner specs={rij} modus="oefenen" onKlaar={setRes} />
       </div>
     )
@@ -63,8 +65,8 @@ export default function NefroOefenen() {
 
   return (
     <div className="space-y-4">
-      <h1 className="text-2xl font-bold">Oefenen</h1>
-      {res && <div className="card">Reeks klaar: {res.juist} van {res.totaal} juist.</div>}
+      <PaginaTitel>Oefenen</PaginaTitel>
+      {res && <div className="card text-center"><SessieKlaar res={res} titel="Reeks klaar" /></div>}
       {sectie ? (
         <div className="card flex flex-wrap items-center justify-between gap-2">
           <span>Je oefent nu: <b>{sectieTitel(sectie)}</b></span>
@@ -72,16 +74,17 @@ export default function NefroOefenen() {
         </div>
       ) : (
         <>
+          <Stap nr={1} titel="Kies een onderwerp">
+            <OnderwerpKiezer eenheid="vragen" onderwerpen={LEERSTOF.map((h) => ({ id: h.id, kort: kort(h.id), titel: h.titel, ids: NEFRO_SPECS.filter((s) => s.hoofdstuk === h.id).map((s) => s.id) }))} gekozen={(id) => f.hoofdstuk === id} kies={(id) => setF({ ...f, hoofdstuk: f.hoofdstuk === id ? '' : id })} alles={{ aan: !f.hoofdstuk, kies: () => setF({ ...f, hoofdstuk: '' }) }} />
+          </Stap>
+          <StapKop nr={2} titel="Verfijn" onder="mag je overslaan" />
           <div className="grid gap-3 sm:grid-cols-2">
-            {keuze('Hoofdstuk', 'hoofdstuk', [['', 'Alle'], ...LEERSTOF.map((h) => [h.id, `${kort(h.id)} ${h.titel}`] as [string, string])])}
             {keuze('Soort vraag', 'soort', [['', 'Alle'], ...NEFRO_SOORTEN.map((s) => [s, TYPE_LABEL[s]] as [string, string])])}
           </div>
           <label className="flex items-center gap-2 text-sm"><input type="checkbox" checked={f.casus} onChange={(e) => setF({ ...f, casus: e.target.checked })} />Alleen casussen (alle vragen van een casus na elkaar)</label>
         </>
       )}
-      <label className="block w-40 text-sm">Aantal vragen<input type="number" min={1} max={200} className="input mt-1" value={f.aantal} onChange={(e) => setF({ ...f, aantal: Math.max(1, Number(e.target.value) || 20) })} /></label>
-      <button className="btn btn-primary !px-8 !py-3" disabled={!pool.length} onClick={start}>Start ({pool.length} vragen in de selectie)</button>
-      <p className="text-sm text-slate-500">Oefenen telt mee in het rapport, maar verandert je herhaalplanning niet. Je krijgt eerst de vragen die je nog niet zag.</p>
+      <OefenStart aantal={pool.length} tekst="vragen in de selectie" onStart={start} links={<AantalVeld waarde={f.aantal} zet={(n) => setF({ ...f, aantal: n })} />}>Oefenen telt mee in het rapport, maar verandert je herhaalplanning niet. Je krijgt eerst de vragen die je nog niet zag.</OefenStart>
     </div>
   )
 }

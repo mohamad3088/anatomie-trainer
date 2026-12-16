@@ -1,3 +1,5 @@
+import Icoon from '../../../components/Icoon'
+import { PaginaTitel } from '../../../components/Pagina'
 import HerhaalVideos from '../../../components/HerhaalVideos'
 import { useEffect, useRef, useState } from 'react'
 import { Link } from 'react-router-dom'
@@ -113,7 +115,7 @@ export default function HistoExamen() {
         <div className="flex flex-wrap gap-2 pb-4">
           <button className="btn" disabled={i === 0} onClick={() => setI(i - 1)}>← Vorige</button>
           <button className="btn btn-primary" disabled={i === vragen.length - 1} onClick={() => setI(i + 1)}>Volgende →</button>
-          <button className="btn" onClick={() => setVlag((f) => f.map((x, k) => (k === i ? !x : x)))}>{vlag[i] ? 'Vlag weg' : '🚩 Markeer'}</button>
+          <button className="btn" onClick={() => setVlag((f) => f.map((x, k) => (k === i ? !x : x)))}><Icoon naam="Flag" size={15} />{vlag[i] ? 'Vlag weg' : 'Markeer'}</button>
           <button className="btn" onClick={() => set({ keuze: null })}>Blanco laten</button>
         </div>
       </div>
@@ -143,7 +145,7 @@ export default function HistoExamen() {
     )
     return (
       <div className="space-y-4">
-        <h1 className="text-2xl font-bold">Examenrapport</h1>
+        <PaginaTitel>Examenrapport</PaginaTitel>
         <div className="card space-y-1 text-center">
           <p className="text-4xl font-bold">{t.opTwintig} / 20</p>
           <p>{t.punten} / {t.max} punten met giscorrectie · zonder correctie: {rond((20 * juist) / Math.max(1, uitslag.length))} / 20</p>
@@ -192,7 +194,7 @@ export default function HistoExamen() {
   )
   return (
     <div className="space-y-4">
-      <h1 className="text-2xl font-bold">Examensimulatie histologie</h1>
+      <PaginaTitel>Examensimulatie histologie</PaginaTitel>
       <p className="text-sm text-slate-600 dark:text-slate-400">20 meerkeuzevragen met vier opties: juist +1, fout −1/3, blanco 0. Feedback pas na het indienen. De verdeling over de hoofdstukken volgt de examenreconstructies.</p>
       <div className="flex flex-wrap gap-2">
         <button className="btn" onClick={() => setCfg({ ...cfg, ...STANDAARD_EXAMEN })}>Zoals het echte examen</button>

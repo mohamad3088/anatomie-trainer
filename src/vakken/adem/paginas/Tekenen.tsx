@@ -1,3 +1,5 @@
+import { PaginaTitel } from '../../../components/Pagina'
+import { StopKnop } from '../../../components/Oefen'
 // Tekentraining: open vraag, op papier uitwerken, model tonen, zelf afvinken. De score telt mee voor de herhaling.
 import { useEffect, useMemo, useState } from 'react'
 import { Link } from 'react-router-dom'
@@ -58,14 +60,14 @@ export default function AdemTekenen() {
   if (rij && !res)
     return (
       <div className="space-y-3">
-        <button className="btn !py-1 text-sm" onClick={() => setRij(null)}>← Stoppen</button>
+        <StopKnop onClick={() => setRij(null)} />
         <SessieRunner specs={rij} modus="sessie" onKlaar={setRes} />
       </div>
     )
 
   return (
     <div className="space-y-4">
-      <h1 className="text-2xl font-bold">Tekentraining en open vragen</h1>
+      <PaginaTitel>Tekentraining en open vragen</PaginaTitel>
       <p className="text-sm text-slate-600 dark:text-slate-400">Neem papier en pen. Teken en schrijf je antwoord uit, toon dan het model en vink af wat je had. Je beoordeelt jezelf; dat bepaalt wanneer de vraag terugkomt.</p>
       {res && <div className="card">Reeks klaar: {res.totaal} vragen.</div>}
       <div className="grid gap-3 sm:grid-cols-3">

@@ -1,3 +1,4 @@
+import Icoon from '../../../components/Icoon'
 // Epidemiologie (overgenomen van Biostatistiek). De blokken van de samenvatting: tekst, formules, tabellen, "Let op"- en ezelsbruggetjeskaders en figuren.
 import { useState, type ReactNode } from 'react'
 import Formule from '../../celbiologie/ui/Formule'
@@ -86,14 +87,14 @@ export default function Blokken({ sectie, blokken, zin, notities, setNotitie }: 
             {inhoud(b)}
             {setNotitie && (
               <div className="flex justify-end gap-1 text-sm opacity-30 focus-within:opacity-100 group-hover:opacity-100">
-                <button type="button" aria-label={n?.gemarkeerd ? 'Markering verwijderen' : 'Alinea markeren'} aria-pressed={!!n?.gemarkeerd} onClick={() => setNotitie(sleutel, { ...n, gemarkeerd: !n?.gemarkeerd })}>🖍</button>
-                <button type="button" aria-label="Notitie bij deze alinea" onClick={() => setBewerk(bewerk === i ? null : i)}>✎</button>
+                <button type="button" aria-label={n?.gemarkeerd ? 'Markering verwijderen' : 'Alinea markeren'} aria-pressed={!!n?.gemarkeerd} onClick={() => setNotitie(sleutel, { ...n, gemarkeerd: !n?.gemarkeerd })}><Icoon naam="Highlighter" size={16} className="inline-block align-[-0.15em]" /></button>
+                <button type="button" aria-label="Notitie bij deze alinea" onClick={() => setBewerk(bewerk === i ? null : i)}><Icoon naam="Pencil" size={16} className="inline-block align-[-0.15em]" /></button>
               </div>
             )}
             {setNotitie && bewerk === i ? (
               <textarea className="input min-h-20 text-sm" autoFocus defaultValue={n?.tekst ?? ''} placeholder="Jouw notitie…" onBlur={(e) => { setNotitie(sleutel, { ...n, tekst: e.target.value.trim() || undefined }); setBewerk(null) }} />
             ) : (
-              n?.tekst && <p className="whitespace-pre-line rounded-lg border border-dashed border-teal-500 px-2 py-1 text-sm">📝 {n.tekst}</p>
+              n?.tekst && <p className="whitespace-pre-line rounded-lg border border-dashed border-teal-500 px-2 py-1 text-sm"><Icoon naam="PenLine" size={16} className="inline-block align-[-0.15em]" /> {n.tekst}</p>
             )}
           </div>
         )

@@ -1,6 +1,7 @@
 import { useMemo } from 'react'
-import { Link, useNavigate } from 'react-router-dom'
+import { Link } from 'react-router-dom'
 import Inklapbaar from '../../../components/Inklapbaar'
+import { SessieKaart, VakKop, VakTegels } from '../../../components/VakStart'
 import { useKaarten } from '../../../lib/hooks'
 import { berekenPlanning } from '../../../lib/planning'
 import { schatMinuten } from '../../../lib/sessie'
@@ -8,20 +9,7 @@ import { LEERSTOF, kort } from '../inhoud'
 import { ADEM_SPECS } from '../kaarten'
 import { binnenSelectie, planAdem, useAdemInstellingen } from '../opslag'
 
-const TEGELS = [
-  ['/adem/lezen', '📖', 'Lezen'],
-  ['/adem/oud', '🗂️', 'Oude vragen'],
-  ['/adem/tekenen', '✏️', 'Tekentraining'],
-  ['/adem/oefenen', '🎯', 'Oefenen'],
-  ['/adem/examen', '📝', 'Proefexamen'],
-  ['/adem/schuiven', '🎚️', 'Grafieken'],
-  ['/adem/videos', '▶️', "Video's"],
-  ['/adem/grote-lijn', '🗺️', 'Grote lijn'],
-  ['/adem/rapport', '📊', 'Rapport'],
-]
-
 export default function AdemStart() {
-  const nav = useNavigate()
   const { kaarten, map, klaar } = useKaarten(0, 'adem')
   const [inst, setInst, instKlaar] = useAdemInstellingen()
   const plan = useMemo(() => (klaar && instKlaar ? planAdem(inst, map) : null), [klaar, instKlaar, kaarten, inst])
@@ -36,35 +24,13 @@ export default function AdemStart() {
   const alleCodes = LEERSTOF.map((h) => h.id)
   return (
     <div className="space-y-5">
-      <header>
-        <p className="chip">2e bachelor</p>
-        <h1 className="mt-1 text-2xl font-bold">MFP ademhalingsstelsel</h1>
-        <p className="text-slate-600 dark:text-slate-400">Fysiologie (Neyrinck): 15 meerkeuzevragen met giscorrectie en 3 open vragen. Morfologie (Weynand): 4 open vragen. Examen in januari 2027.</p>
-      </header>
+      <VakKop vak="adem" titel="MFP ademhalingsstelsel">Fysiologie (Neyrinck): 15 meerkeuzevragen met giscorrectie en 3 open vragen. Morfologie (Weynand): 4 open vragen. Examen in januari 2027.</VakKop>
 
-      <section className="card space-y-3 text-center">
-        {totaal ? (
-          <>
-            <p className="text-5xl font-bold">{totaal}</p>
-            <p>vragen · ongeveer <b>{schatMinuten(totaal)} min</b></p>
-            <p className="text-sm text-slate-600 dark:text-slate-400">{plan.due.length} te herhalen · {plan.nieuw.length} nieuw · {plan.zwak.length} zwakke punten</p>
-            <button className="btn btn-primary !px-10 !py-3 text-lg" onClick={() => nav('/adem/sessie')}>Start dagelijkse sessie</button>
-          </>
-        ) : (
-          <p className="text-xl font-semibold">Voor vandaag is alles gedaan 🎉</p>
-        )}
-      </section>
+      <SessieKaart totaal={totaal} eenheid="vragen" minuten={schatMinuten(totaal)} herhalen={plan.due.length} nieuw={plan.nieuw.length} zwak={plan.zwak.length} naar="/adem/sessie" />
 
-      <section className="grid grid-cols-3 gap-3 sm:grid-cols-5">
-        {TEGELS.map(([to, icoon, naam]) => (
-          <Link key={to} to={to} className="card !p-3 text-center hover:border-teal-500">
-            <span className="block text-2xl">{icoon}</span>
-            <span className="text-sm font-medium">{naam}</span>
-          </Link>
-        ))}
-      </section>
+      <VakTegels vak="adem" />
 
-      <section className="grid grid-cols-3 gap-3 text-center">
+      <section className="kerncijfers">
         <div className="card"><p className="text-2xl font-bold">{gestart}</p><p className="text-xs text-slate-500">gestart van {alle.length}</p></div>
         <div className="card"><p className="text-2xl font-bold">{Math.round((100 * gestart) / Math.max(1, alle.length))} %</p><p className="text-xs text-slate-500">van de vragen gezien</p></div>
         <div className="card"><p className="text-2xl font-bold">{planning ? planning.dagenTotExamen : '?'}</p><p className="text-xs text-slate-500">dagen tot examen</p></div>

@@ -1,6 +1,9 @@
+import { PaginaTitel } from '../../../components/Pagina'
+import Icoon from '../../../components/Icoon'
 import { useEffect, useMemo, useState } from 'react'
 import { Link, useParams, useSearchParams } from 'react-router-dom'
 import SessieRunner from '../../../components/SessieRunner'
+import { HoofdstukBlok } from '../../../components/Hoofdstuk'
 import { db } from '../../../lib/db'
 import { GROTE_LIJN, HOOFDSTUKKEN, LEERSTOF, SECTIES, kort, zoek } from '../inhoud'
 import { SPEC_BY_ID, checkVragen, type BsSpec } from '../kaarten'
@@ -28,10 +31,10 @@ export function Inhoudstafel() {
   const pct = (n: number) => Math.round((100 * n) / leer.length)
   return (
     <div className="space-y-4">
-      <h1 className="text-2xl font-bold">Lezen</h1>
+      <PaginaTitel>Lezen</PaginaTitel>
       <div className="flex flex-wrap gap-2 text-sm">
-        <Link className="btn" to="/biostat/grote-lijn">🗺️ De grote lijn en keuzeboom</Link>
-        <Link className="btn" to="/biostat/info">ℹ️ Wat niet verwerkt is</Link>
+        <Link className="btn" to="/biostat/grote-lijn"><Icoon naam="Kaart" size={16} className="inline-block align-[-0.15em]" /> De grote lijn en keuzeboom</Link>
+        <Link className="btn" to="/biostat/info"><Icoon naam="Info" size={16} className="inline-block align-[-0.15em]" /> Wat niet verwerkt is</Link>
       </div>
       <p className="text-sm text-slate-600 dark:text-slate-400">
         {pct(leer.filter((s) => gelezen[s.id]?.gelezen).length)} % gelezen · {pct(leer.filter((s) => gelezen[s.id]?.begrepen).length)} % begrepen · {pct(leer.filter((s) => geoefend.has(s.id)).length)} % geoefend
@@ -50,11 +53,8 @@ export function Inhoudstafel() {
           ))}
         </ul>
       ) : (
-        HOOFDSTUKKEN.map((h) => (
-          <details key={h.id} className="card">
-            <summary className="cursor-pointer font-semibold">
-              {kort(h.id) && `${kort(h.id)} · `}{h.titel} <span className="text-sm font-normal text-slate-500">{h.secties.filter((s) => gelezen[s.id]?.begrepen).length}/{h.secties.length} begrepen</span>
-            </summary>
+        <div className="hoofdstukken">{HOOFDSTUKKEN.map((h) => (
+          <HoofdstukBlok key={h.id} titel={<>{kort(h.id) && `${kort(h.id)} · `}{h.titel}</>} secties={h.secties} gelezen={gelezen} geoefend={geoefend} basis="/biostat/lezen">
             <ul className="mt-2 divide-y divide-slate-200 dark:divide-slate-700">
               {h.secties.map((s) => (
                 <li key={s.id}>
@@ -68,8 +68,8 @@ export function Inhoudstafel() {
                 </li>
               ))}
             </ul>
-          </details>
-        ))
+          </HoofdstukBlok>
+        ))}</div>
       )}
     </div>
   )
@@ -116,7 +116,7 @@ export function LeesSectie() {
     <article className="space-y-4">
       <header className="space-y-1">
         <p className="text-sm"><Link className="underline" to="/biostat/lezen">Inhoud</Link>{hoofdstuk && ` · ${kort(hoofdstuk.id)} ${hoofdstuk.titel}`}</p>
-        <h1 className="text-2xl font-bold">{s.titel}</h1>
+        <PaginaTitel>{s.titel}</PaginaTitel>
         <div className="flex flex-wrap items-center gap-2 text-xs text-slate-500">
           {status.gelezen && <span className="chip">gelezen</span>}
           {status.begrepen && <span className="chip !bg-emerald-200 dark:!bg-emerald-800">begrepen</span>}
@@ -163,7 +163,7 @@ export function GroteLijn() {
   return (
     <div className="space-y-4">
       <p className="text-sm"><Link className="underline" to="/biostat/lezen">Inhoud</Link></p>
-      <h1 className="text-2xl font-bold">De grote lijn</h1>
+      <PaginaTitel>De grote lijn</PaginaTitel>
       {GROTE_LIJN.secties.map((s) => (
         <section key={s.id} className="space-y-3 break-words">
           {GROTE_LIJN.secties.length > 1 && <h2 className="text-lg font-semibold">{s.titel}</h2>}

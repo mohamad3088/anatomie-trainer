@@ -1,3 +1,4 @@
+import Icoon from './Icoon'
 import { useState } from 'react'
 
 /** Eén YouTube-video bij een stuk samenvatting. Niets wordt gedownload: dit is de gewone ingebedde speler. */
@@ -70,7 +71,7 @@ export default function VideoUitleg({ videos, compact = false, zonderTitel = fal
               </>
             ) : (
               <button className="btn w-full !justify-start text-left" onClick={() => setOpen(i)}>
-                <span aria-hidden>▶</span>
+                <span aria-hidden><Icoon naam="CirclePlay" size={16} className="inline-block align-[-0.15em]" /></span>
                 <span className="min-w-0">
                   <span className="block text-sm font-medium">{v.titel}</span>
                   <span className="block text-xs text-slate-500">{v.kanaal}{v.start ? ` · start bij ${tijd(v.start)}` : ''}{v.einde && v.start ? ` · tot ${tijd(v.einde)}` : ''}</span>

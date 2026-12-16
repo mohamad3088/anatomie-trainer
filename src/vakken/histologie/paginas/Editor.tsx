@@ -1,3 +1,5 @@
+import { PaginaTitel } from '../../../components/Pagina'
+import Icoon from '../../../components/Icoon'
 // Labeleditor voor preparaten (alleen in `npm run dev`): punten en afdekvlakken plaatsen en nakijken.
 import { useRef, useState } from 'react'
 import { useSearchParams } from 'react-router-dom'
@@ -23,7 +25,7 @@ export default function Editor() {
 
   return (
     <div className="space-y-3">
-      <h1 className="text-2xl font-bold">Labeleditor preparaten</h1>
+      <PaginaTitel>Labeleditor preparaten</PaginaTitel>
       <p className="text-sm text-slate-600 dark:text-slate-400">Klik op de foto om een punt te zetten, sleep een stip om ze te verplaatsen. In maskeermodus sleep je een rechthoek over tekst die het antwoord verklapt.</p>
       <div className="flex flex-wrap items-center gap-2">
         <select className="input !w-auto" aria-label="Hoofdstuk" value={hoofdstuk} onChange={(e) => setHoofdstuk(e.target.value)}>
@@ -162,7 +164,7 @@ function Bewerk({ prep }: { prep: Preparaat }) {
         ))}
       </div>
       {p.teControleren && (
-        <p className="card !p-3 text-sm">⚠ {p.teControleren} <button className="underline" onClick={() => setP((v) => ({ ...v, teControleren: undefined }))}>Opgelost</button></p>
+        <p className="card !p-3 text-sm"><Icoon naam="TriangleAlert" size={16} className="inline-block align-[-0.15em]" /> {p.teControleren} <button className="underline" onClick={() => setP((v) => ({ ...v, teControleren: undefined }))}>Opgelost</button></p>
       )}
       <label className="flex items-center gap-2 text-sm"><input type="checkbox" checked={!p.labelsGeschat} onChange={(e) => setP((v) => ({ ...v, labelsGeschat: e.target.checked ? undefined : true }))} />Posities nagekeken</label>
       <button className="btn btn-primary" onClick={bewaar}>Opslaan</button>

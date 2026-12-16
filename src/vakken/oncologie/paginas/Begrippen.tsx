@@ -1,3 +1,4 @@
+import { PaginaTitel } from '../../../components/Pagina'
 import { useMemo, useState } from 'react'
 import { LEERSTOF, kort } from '../inhoud'
 import { ONCO_SPECS } from '../kaarten'
@@ -16,7 +17,7 @@ export default function OncoBegrippen() {
   if (rij) return <Reeks specs={rij} modus={vorm === 'kaart' ? 'leren' : 'oefenen'} maakOpties={{ vorm }} onStop={() => { setRij(null); setV((x) => x + 1) }} titel="Begrippen" />
   return (
     <div className="space-y-4">
-      <h1 className="text-2xl font-bold">Begrippen</h1>
+      <PaginaTitel>Begrippen</PaginaTitel>
       <p className="text-sm text-slate-600 dark:text-slate-400">Flashcards met FSRS-herhaling: je ziet het begrip, denkt na en beoordeelt jezelf. Of kies de meerkeuzevorm: verwante begrippen zijn dan de afleiders.</p>
       <div className="flex gap-2"><button className={`btn ${vorm === 'kaart' ? 'btn-primary' : ''}`} onClick={() => setVorm('kaart')}>Flashcards</button><button className={`btn ${vorm === 'mc' ? 'btn-primary' : ''}`} onClick={() => setVorm('mc')}>Meerkeuze</button></div>
       <div className="grid gap-3 sm:grid-cols-2">

@@ -6,7 +6,7 @@ export function SpssTabel({ t }: { t: Tabel }) {
   return (
     <figure className="max-w-full">
       {t.titel && <figcaption className="mb-1 text-sm font-semibold">{t.titel}</figcaption>}
-      <div className="overflow-x-auto rounded-lg border border-slate-300 dark:border-slate-600">
+      <div className="overflow-x-auto rounded-xl border border-slate-200 dark:border-slate-700">
         <table className="!my-0 w-full border-collapse text-xs sm:text-sm">
           <thead>
             <tr className="bg-slate-100 dark:bg-slate-700">

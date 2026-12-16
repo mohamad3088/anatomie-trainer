@@ -1,3 +1,4 @@
+import { PaginaTitel } from '../../../components/Pagina'
 // Interactieve membraan- en ionencalculator, met de formules van het formularium.
 import { useState } from 'react'
 import { Link } from 'react-router-dom'
@@ -117,7 +118,7 @@ function Koppeling() {
 export default function Rekenaar() {
   return (
     <div className="space-y-4">
-      <h1 className="text-2xl font-bold">Membraanrekenaar</h1>
+      <PaginaTitel>Membraanrekenaar</PaginaTitel>
       <p className="text-sm text-slate-600 dark:text-slate-400">Schuif aan de waarden en voorspel eerst zelf wat er verandert.</p>
       <div className="flex flex-wrap gap-2">
         {[['mem-richting', 'Stroomrichting'], ['mem-synaps', 'EPSP of IPSP'], ['mem-actief', 'Actief of passief'], ['mem-glucose', 'GLUT en SGLT']].map(([id, naam]) => (

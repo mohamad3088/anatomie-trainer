@@ -1,3 +1,4 @@
+import { PaginaTitel } from '../../../components/Pagina'
 // Eindeloos één vaardigheid of één generator oefenen: telkens een nieuwe variant.
 import { useEffect, useState } from 'react'
 import { Link, useParams } from 'react-router-dom'
@@ -13,7 +14,7 @@ import { VAARDIGHEDEN, VAARDIGHEID_LABEL, type Generator, type Moeilijkheid, typ
 export function TrainerKeuze() {
   return (
     <div className="space-y-4">
-      <h1 className="text-2xl font-bold">Trainers</h1>
+      <PaginaTitel>Trainers</PaginaTitel>
       <p className="text-sm text-slate-600 dark:text-slate-400">Elke klik geeft een nieuwe variant met nieuwe getallen, curven of scenario’s.</p>
       {VAARDIGHEDEN.map((v) => {
         const lijst = GENERATOREN.filter((g) => g.vaardigheid === v)
@@ -71,7 +72,7 @@ export function Trainer() {
           <option value={3}>Pittig</option>
         </select>
       </div>
-      <h1 className="text-xl font-bold">{VAARDIGHEID_LABEL[welke as Vaardigheid] ?? lijst[0].titel}</h1>
+      <PaginaTitel>{VAARDIGHEID_LABEL[welke as Vaardigheid] ?? lijst[0].titel}</PaginaTitel>
       {huidig && <VraagRunner key={nr} vraag={huidig.vraag} ctx={ctx} onKlaar={(r) => void klaar(r)} fsrsKnoppen={false} />}
     </div>
   )

@@ -1,3 +1,5 @@
+import { PaginaTitel } from '../../../components/Pagina'
+import Icoon from '../../../components/Icoon'
 import { useEffect, useState } from 'react'
 import { Link, useParams } from 'react-router-dom'
 import { STRUCTUUR } from '../data/structuren'
@@ -8,7 +10,7 @@ import Foto from '../ui/Foto'
 export function WerkzittingOverzicht() {
   return (
     <div className="space-y-4">
-      <h1 className="text-2xl font-bold">Werkzitting: 14 preparaten</h1>
+      <PaginaTitel>Werkzitting: 14 preparaten</PaginaTitel>
       <p className="text-sm text-slate-600 dark:text-slate-400">Per preparaat een rondleiding: eerst zelf zoeken, dan de oplossing met aanduiding.</p>
       <div className="grid grid-cols-2 gap-3 sm:grid-cols-3">
         {WERKZITTING.map((w) => (
@@ -49,7 +51,7 @@ export function WerkzittingPreparaat() {
   return (
     <div className="space-y-4">
       <p className="text-sm"><Link className="underline" to="/histo/werkzitting">← Alle preparaten</Link></p>
-      <h1 className="text-2xl font-bold">{w.nr}. {w.titel}</h1>
+      <PaginaTitel>{w.nr}. {w.titel}</PaginaTitel>
       {w.kleuring && <p className="text-sm text-slate-500">{w.kleuring}</p>}
       {w.fotos.map((f) => <Foto key={f} beeld={maakBeeld(PREPARAAT.get(f)!, () => 0, { volledig: true })} zonderMaskers={open} extra={open ? aanduidingen(f, t) : undefined} />)}
 
@@ -70,7 +72,7 @@ export function WerkzittingPreparaat() {
                 })}
               </ol>
             )}
-            {t.teControleren && <p className="text-amber-700 dark:text-amber-300">⚠ {t.teControleren}</p>}
+            {t.teControleren && <p className="text-amber-700 dark:text-amber-300"><Icoon naam="TriangleAlert" size={16} className="inline-block align-[-0.15em]" /> {t.teControleren}</p>}
           </div>
         ) : (
           <button className="btn btn-primary" onClick={() => setOpen(true)}>Toon oplossing</button>

@@ -1,3 +1,5 @@
+import { AantalVeld, OefenStart, OnderwerpKiezer, StopKnop } from '../../../components/Oefen'
+import { PaginaTitel, Stap, StapKop } from '../../../components/Pagina'
 // Vrij oefenen: kies hoofdstukken, vaardigheden en herkomst; telt niet voor de planning (wel voor het rapport).
 import { useMemo, useState } from 'react'
 import { shuffle } from '../../../lib/questions'
@@ -56,23 +58,24 @@ export default function EpiOefenen() {
   if (reeks)
     return (
       <div className="space-y-3">
-        <button className="btn" onClick={() => setReeks(null)}>← Andere keuze</button>
+        <StopKnop onClick={() => setReeks(null)}>Andere keuze</StopKnop>
         <EpiReeks key={reeks.nr} ids={reeks.ids} moeilijk={inst.moeilijk} />
       </div>
     )
   return (
     <div className="space-y-4">
-      <h1 className="text-2xl font-bold">Oefenen</h1>
+      <PaginaTitel>Oefenen</PaginaTitel>
+      <Stap nr={1} titel="Kies je hoofdstukken" onder="meerdere mogelijk">
+        <OnderwerpKiezer onderwerpen={LEERSTOF.map((h) => ({ id: h.id, kort: kort(h.id), titel: h.titel, ids: VRAAG_SPECS.filter((s) => s.hoofdstuk === h.id).map((s) => s.id) }))} gekozen={(id) => hs.size < codes.length && hs.has(id)} kies={(id) => { const n = new Set(hs.size === codes.length ? [] : hs); if (n.has(id)) n.delete(id); else n.add(id); setHs(n.size ? n : new Set(codes)) }} alles={{ aan: hs.size === codes.length, kies: () => setHs(new Set(codes)) }} />
+      </Stap>
+      <StapKop nr={2} titel="Verfijn" onder="mag je overslaan" />
       <div className="card space-y-3">
-        <Keuzes titel="Hoofdstukken" alle={codes} label={(c) => kort(c)} gekozen={hs} zet={setHs} />
         <Keuzes titel="Vaardigheden" alle={VAARDIGHEDEN} label={(v) => VAARDIGHEID_LABEL[v]} gekozen={vs} zet={setVs} />
         <Keuzes titel="Soort vraag" alle={HERKOMSTEN} label={(h) => HERKOMST_LABEL[h]} gekozen={hk} zet={setHk} />
         <label className="flex items-center gap-2 text-sm"><input type="checkbox" checked={onzeker} onChange={(e) => setOnzeker(e.target.checked)} />Ook oude vragen met een onzeker antwoord (tellen niet mee)</label>
         <label className="flex items-center gap-2 text-sm"><input type="checkbox" checked={inst.moeilijk} onChange={(e) => setInst({ moeilijk: e.target.checked })} />Moeilijke modus bij scenario's: eerst zelf de doorslaggevende woorden aanklikken</label>
-        <label className="text-sm">Aantal vragen <input type="number" min={1} max={100} className="input mt-1 w-24" value={aantal} onChange={(e) => setAantal(Number(e.target.value) || 10)} /></label>
-        <p className="text-sm text-slate-500">{pool.length} vragen en generatoren in deze keuze.</p>
-        <button className="btn btn-primary" disabled={!pool.length} onClick={start}>Start</button>
       </div>
+      <OefenStart aantal={pool.length} tekst="vragen en generatoren in deze keuze" onStart={start} links={<AantalVeld waarde={aantal} zet={setAantal} max={100} />}>Oefenen telt mee in het rapport, maar verandert je herhaalschema niet.</OefenStart>
     </div>
   )
 }

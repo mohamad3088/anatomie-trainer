@@ -1,3 +1,4 @@
+import { PaginaTitel } from '../../../components/Pagina'
 // Interactieve grafieken: met een schuifje zien wat verandert. Alle waarden komen uit fysica.ts.
 import { useState } from 'react'
 import { fmt } from '../../celbiologie/basis'
@@ -81,7 +82,7 @@ function Zones() {
 export default function AdemSchuiven() {
   return (
     <div className="space-y-4">
-      <h1 className="text-2xl font-bold">Grafieken om te verschuiven</h1>
+      <PaginaTitel>Grafieken om te verschuiven</PaginaTitel>
       <p className="text-sm text-slate-600 dark:text-slate-400">De curven zijn schematisch; de formules zijn die van de samenvatting.</p>
       <Dissociatie />
       <Cascade />

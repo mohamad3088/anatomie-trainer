@@ -1,3 +1,4 @@
+import { PaginaTitel } from '../../../components/Pagina'
 import { useEffect, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { db, type ExamRec, type LogRec } from '../../../lib/db'
@@ -47,7 +48,7 @@ export default function HistoRapport() {
 
   return (
     <div className="space-y-5">
-      <h1 className="text-2xl font-bold">Rapport histologie</h1>
+      <PaginaTitel>Rapport histologie</PaginaTitel>
       {!logs.length && <p className="card">Nog geen antwoorden. Doe eerst een <Link className="underline" to="/histo/sessie">sessie</Link> of een <Link className="underline" to="/histo/examen">proefexamen</Link>.</p>}
 
       <section className="grid grid-cols-3 gap-3 text-center">
@@ -136,7 +137,7 @@ export default function HistoRapport() {
           [...examens].sort((a, b) => b.ts - a.ts).slice(0, 12).map((e) => (
             <div key={e.ts} className="flex items-center gap-2 text-sm">
               <span className="w-24 shrink-0">{new Date(e.ts).toLocaleDateString('nl-BE')}</span>
-              <div className="h-3 flex-1 rounded bg-slate-200 dark:bg-slate-700"><div className="h-3 rounded bg-teal-600" style={{ width: `${e.opTwintig * 5}%` }} /></div>
+              <div className="h-3 flex-1 rounded-full bg-slate-100 dark:bg-slate-800"><div className="h-3 rounded bg-teal-600" style={{ width: `${e.opTwintig * 5}%` }} /></div>
               <b className="w-24 text-right">{e.opTwintig} /20 ({e.max})</b>
             </div>
           ))

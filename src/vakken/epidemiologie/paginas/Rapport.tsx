@@ -1,3 +1,4 @@
+import { PaginaTitel } from '../../../components/Pagina'
 // Rapport: heatmap vaardigheid × hoofdstuk, verwarringsmatrix, "dit vergeet je steeds", meest gemaakte rekenfouten,
 // verloop per week, proefexamens en een voorspelde score met giscorrectie. Onzekere oude vragen tellen niet mee.
 import { useEffect, useState } from 'react'
@@ -30,7 +31,7 @@ export default function EpiRapport() {
   const hs = LEERSTOF.map((h) => nummer(h.id))
   return (
     <div className="space-y-4">
-      <h1 className="text-2xl font-bold">Rapport</h1>
+      <PaginaTitel>Rapport</PaginaTitel>
 
       <section className="card space-y-1">
         <h2 className="text-lg font-semibold">Voorspelde score</h2>

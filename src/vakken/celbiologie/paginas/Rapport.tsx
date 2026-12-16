@@ -1,3 +1,4 @@
+import { PaginaTitel } from '../../../components/Pagina'
 import { useEffect, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { db, type ExamRec, type LogRec } from '../../../lib/db'
@@ -35,7 +36,7 @@ export default function CelRapport() {
 
   return (
     <div className="space-y-5">
-      <h1 className="text-2xl font-bold">Rapport celbiologie</h1>
+      <PaginaTitel>Rapport celbiologie</PaginaTitel>
       {!logs.length && <p className="card">Nog geen antwoorden. Doe eerst een <Link className="underline" to="/cel/sessie">sessie</Link> of een <Link className="underline" to="/cel/examen">proefexamen</Link>.</p>}
 
       <section className="grid grid-cols-3 gap-3 text-center">
@@ -110,7 +111,7 @@ export default function CelRapport() {
           [...examens].sort((a, b) => b.ts - a.ts).slice(0, 12).map((e) => (
             <div key={e.ts} className="flex items-center gap-2 text-sm">
               <span className="w-24 shrink-0">{new Date(e.ts).toLocaleDateString('nl-BE')}</span>
-              <div className="h-3 flex-1 rounded bg-slate-200 dark:bg-slate-700"><div className="h-3 rounded bg-teal-600" style={{ width: `${Math.max(0, e.procent)}%` }} /></div>
+              <div className="h-3 flex-1 rounded-full bg-slate-100 dark:bg-slate-800"><div className="h-3 rounded bg-teal-600" style={{ width: `${Math.max(0, e.procent)}%` }} /></div>
               <b className="w-24 text-right">{Math.round(e.procent * 2) / 10} /20 ({e.aantal})</b>
             </div>
           ))

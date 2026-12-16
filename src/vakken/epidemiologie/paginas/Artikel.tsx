@@ -1,3 +1,4 @@
+import { PaginaTitel } from '../../../components/Pagina'
 // Artikelmodus: een mini-artikel met afgedekte sleutelwoorden (████). Eerst begeleid (leesstappen met hints), later
 // zonder hints en met een tijdslimiet. Daarna de vragen zoals op het examen (design, maat, bias, beperking, …).
 import { useState } from 'react'
@@ -43,7 +44,7 @@ export default function EpiArtikel() {
   if (!keuze)
     return (
       <div className="space-y-4">
-        <h1 className="text-2xl font-bold">Artikels lezen</h1>
+        <PaginaTitel>Artikels lezen</PaginaTitel>
         <p className="text-slate-600 dark:text-slate-400">Op het examen gaan 6 van de 20 vragen over een artikel waarin design en maat onleesbaar gemaakt zijn: je leidt ze zelf af. Begin begeleid, oefen daarna zonder hints en met een tijdslimiet.</p>
         <div className="card flex flex-wrap gap-3 text-sm">
           {(['begeleid', 'zelf', 'tijd'] as Modus[]).map((m) => (
@@ -69,7 +70,7 @@ export default function EpiArtikel() {
     return (
       <div className="space-y-4">
         {terug}
-        <h1 className="text-xl font-bold">{a2026.titel}</h1>
+        <PaginaTitel>{a2026.titel}</PaginaTitel>
         <p className="text-sm text-slate-600 dark:text-slate-400">{a2026.examen}. {a2026.opmerking}</p>
         {s.onderzoeksvraag && <p><b>Onderzoeksvraag:</b> {s.onderzoeksvraag}</p>}
         {modus === 'begeleid' && <Leesstappen stappen={a2026.leesstappen} metHint />}
@@ -92,7 +93,7 @@ export default function EpiArtikel() {
     <div className="space-y-4">
       {terug}
       <article className="card space-y-3">
-        <h1 className="text-xl font-bold"><Md tekst={a.titel} /></h1>
+        <PaginaTitel><Md tekst={a.titel} /></PaginaTitel>
         <h2 className="font-semibold">Abstract</h2>
         <Md tekst={a.abstract} />
         {a.methode && <><h2 className="font-semibold">Methode</h2><Md tekst={a.methode} /></>}

@@ -1,3 +1,4 @@
+import { PaginaTitel } from '../../../components/Pagina'
 import { useState } from 'react'
 import { Link } from 'react-router-dom'
 import { EERSTE_VRAGEN, KIJKWIJZER, type Knoop } from '../data/kijkwijzer'
@@ -32,7 +33,7 @@ export default function Kijkwijzer() {
   }
   return (
     <div className="space-y-4">
-      <h1 className="text-2xl font-bold">Kijkwijzer</h1>
+      <PaginaTitel>Kijkwijzer</PaginaTitel>
       <div className="card text-sm">
         <h2 className="mb-1 font-semibold">Stel altijd eerst deze vragen</h2>
         <ol className="list-decimal space-y-1 pl-5">{EERSTE_VRAGEN.map((v) => <li key={v}>{v}</li>)}</ol>

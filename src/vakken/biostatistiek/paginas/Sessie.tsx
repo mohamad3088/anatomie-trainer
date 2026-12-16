@@ -1,3 +1,4 @@
+import { SessieKlaar } from '../../../components/Pagina'
 // Dagelijkse sessie: FSRS plant per concept, de vraag zelf wisselt.
 import { useEffect, useRef, useState } from 'react'
 import { Link } from 'react-router-dom'
@@ -35,8 +36,8 @@ export default function BiostatSessie() {
   if (!item)
     return (
       <div className="card space-y-3 text-center">
-        <h1 className="text-2xl font-bold">Sessie klaar 🎉</h1>
-        <p>{stand.current.juist + stand.current.fout} vragen · {stand.current.juist} juist · {stand.current.fout} fout · {gepland.current.size} concepten · {Math.round(stand.current.ms / 60000)} min</p>
+        <SessieKlaar res={{ totaal: stand.current.juist + stand.current.fout, juist: stand.current.juist, fout: stand.current.fout, ms: stand.current.ms }} />
+        <p className="text-sm text-slate-500">{gepland.current.size} concepten herhaald</p>
         <div className="flex justify-center gap-2">
           <Link to="/biostat" className="btn btn-primary">Terug naar start</Link>
           <Link to="/biostat/rapport" className="btn">Rapport</Link>
@@ -73,7 +74,7 @@ export default function BiostatSessie() {
 
   return (
     <div className="space-y-4">
-      <div className="h-2 overflow-hidden rounded bg-slate-200 dark:bg-slate-700"><div className="h-full bg-teal-600 transition-all" style={{ width: `${(100 * i) / rij.length}%` }} /></div>
+      <div className="h-2 overflow-hidden rounded-full bg-slate-100 dark:bg-slate-800"><div className="h-full bg-teal-600 transition-all" style={{ width: `${(100 * i) / rij.length}%` }} /></div>
       <p className="text-xs text-slate-500">Vraag {i + 1} van {rij.length}</p>
       {huidig?.i === i && huidig.vraag && <VraagRunner key={i} vraag={huidig.vraag} ctx={ctx} onKlaar={klaar} />}
     </div>

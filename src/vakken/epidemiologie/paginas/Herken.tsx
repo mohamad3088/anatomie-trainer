@@ -1,3 +1,4 @@
+import { PaginaTitel } from '../../../components/Pagina'
 // Herkentrainer: scenario's uit sjablonen (eindeloos varianten). Na het antwoord lichten de doorslaggevende woorden op
 // en zie je welke as je miste. Twee keer hetzelfde paar verward → het contrastsjabloon (verschilt op één woord of as) volgt.
 import { useEffect, useMemo, useRef, useState } from 'react'
@@ -43,13 +44,13 @@ export default function EpiHerken() {
   if (!SCENARIO.sjablonen.length)
     return (
       <div className="card space-y-2">
-        <h1 className="text-2xl font-bold">Herkennen</h1>
+        <PaginaTitel>Herkennen</PaginaTitel>
         <p>De scenario's (SCENARIO_*.json) zitten nog niet in de vragenbank. Zodra ze er zijn, verschijnen hier eindeloos varianten.</p>
       </div>
     )
   return (
     <div className="space-y-4">
-      <h1 className="text-2xl font-bold">Herkennen</h1>
+      <PaginaTitel>Herkennen</PaginaTitel>
       <div className="card flex flex-wrap items-end gap-3">
         <label className="text-sm">Soort
           <select className="input mt-1" value={soort} onChange={(e) => { setSoort(e.target.value); setHuidig(null) }}>

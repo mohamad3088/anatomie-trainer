@@ -19,10 +19,12 @@ export type Instellingen = {
   nieuwPerDag: number; maxPerSessie: number; extraZwak: number; examendatum: string; startdatum: string; retentie: number;
   thema: "auto" | "licht" | "donker"; typVoorkeur: boolean; hoofdstukken: string[] | null; claudeBeoordeling: boolean;
   examenWeging: Record<string, number> | null;
+  /** de vakken die je volgt (id's uit vakken/register.ts); null = nog niet gekozen, dus alle vakken */
+  gevolgd: string[] | null;
 };
 export const STANDAARD: Instellingen = {
   nieuwPerDag: 15, maxPerSessie: 120, extraZwak: 8, examendatum: "2027-01-11", startdatum: new Date().toISOString().slice(0, 10),
-  retentie: 0.9, thema: "auto", typVoorkeur: true, hoofdstukken: null, claudeBeoordeling: false, examenWeging: null,
+  retentie: 0.9, thema: "auto", typVoorkeur: true, hoofdstukken: null, claudeBeoordeling: false, examenWeging: null, gevolgd: null,
 };
 
 class AnatomieDB extends Dexie {

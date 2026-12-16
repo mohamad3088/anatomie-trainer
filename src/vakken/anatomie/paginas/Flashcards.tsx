@@ -1,3 +1,5 @@
+import { PaginaTitel } from '../../../components/Pagina'
+import { StopKnop } from '../../../components/Oefen'
 import { useEffect, useMemo, useState } from 'react'
 import { Link, useSearchParams } from 'react-router-dom'
 import { shuffle } from '../../../lib/questions'
@@ -117,7 +119,7 @@ export default function Flashcards({ deel }: { deel: 1 | 2 }) {
     return (
       <div className="space-y-3">
         <div className="flex items-center justify-between text-sm">
-          <button className="btn !py-1" onClick={() => setRij(null)}>← Stoppen</button>
+          <StopKnop onClick={() => setRij(null)} />
           <span className="text-slate-500">{i + 1} / {rij.length}</span>
         </div>
         <Kaart key={kaartId(kaart) + i} k={kaart} omgedraaid={omgedraaid} draai={() => setOmgedraaid(true)} />
@@ -141,10 +143,10 @@ export default function Flashcards({ deel }: { deel: 1 | 2 }) {
 
   return (
     <div className="space-y-4">
-      <h1 className="text-2xl font-bold">{deel === 2 ? 'Anatomie II · Flashcards' : 'Flashcards'}</h1>
+      <PaginaTitel>{deel === 2 ? 'Anatomie II · Flashcards' : 'Flashcards'}</PaginaTitel>
       {rij && (
         <div className="card text-center">
-          <p className="font-semibold">Reeks klaar 🎉</p>
+          <p className="font-semibold">Reeks klaar</p>
           <p className="text-sm text-slate-600 dark:text-slate-400">{score[3]} wist je · {score[2]} bijna · {score[1]} niet</p>
         </div>
       )}

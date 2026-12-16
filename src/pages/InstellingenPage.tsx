@@ -1,3 +1,4 @@
+import { PaginaTitel } from "../components/Pagina";
 import { useRef, useState } from "react";
 import { useApp } from "../state";
 import { exportVoortgang, importVoortgang, db } from "../lib/db";
@@ -16,7 +17,7 @@ export default function InstellingenPage() {
   const veld = (label: string, el: React.ReactNode, hint?: string) => <label className="block space-y-1"><span className="text-sm font-medium">{label}</span>{el}{hint && <span className="block text-xs text-slate-500">{hint}</span>}</label>;
   return (
     <div className="space-y-5">
-      <h1 className="text-2xl font-bold">Instellingen</h1>
+      <PaginaTitel>Instellingen</PaginaTitel>
       <AccountKaart />
       <div className="grid gap-4 sm:grid-cols-2">
         {veld("Nieuwe kaarten per dag", <input type="number" min={0} max={200} className="input" value={inst.nieuwPerDag} onChange={(e) => setInst({ nieuwPerDag: Number(e.target.value) || 0 })} />)}

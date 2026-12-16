@@ -1,6 +1,9 @@
+import { PaginaTitel } from '../../../components/Pagina'
+import Icoon from '../../../components/Icoon'
 import { Fragment, useEffect, useMemo, useState, type ReactNode } from 'react'
 import { Link, useParams, useSearchParams } from 'react-router-dom'
 import SessieRunner from '../../../components/SessieRunner'
+import { HoofdstukBlok } from '../../../components/Hoofdstuk'
 import { db } from '../../../lib/db'
 import { shuffle } from '../../../lib/questions'
 import Formule from '../../celbiologie/ui/Formule'
@@ -34,9 +37,9 @@ export function Inhoudstafel() {
   const pct = (n: number) => Math.round((100 * n) / leer.length)
   return (
     <div className="space-y-4">
-      <h1 className="text-2xl font-bold">Lezen</h1>
+      <PaginaTitel>Lezen</PaginaTitel>
       <div className="flex flex-wrap gap-2 text-sm">
-        <Link className="btn" to="/nefro/grote-lijn">🗺️ De grote lijn</Link>
+        <Link className="btn" to="/nefro/grote-lijn"><Icoon naam="Kaart" size={16} className="inline-block align-[-0.15em]" /> De grote lijn</Link>
       </div>
       <p className="text-sm text-slate-600 dark:text-slate-400">
         {pct(leer.filter((s) => gelezen[s.id]?.gelezen).length)} % gelezen · {pct(leer.filter((s) => gelezen[s.id]?.begrepen).length)} % begrepen · {pct(leer.filter((s) => geoefend.has(s.id)).length)} % geoefend
@@ -55,11 +58,8 @@ export function Inhoudstafel() {
           ))}
         </ul>
       ) : (
-        HOOFDSTUKKEN.map((h) => (
-          <details key={h.id} className="card">
-            <summary className="cursor-pointer font-semibold">
-              {kort(h.id) && `${kort(h.id)} · `}{h.titel} <span className="text-sm font-normal text-slate-500">{h.secties.filter((s) => gelezen[s.id]?.begrepen).length}/{h.secties.length} begrepen</span>
-            </summary>
+        <div className="hoofdstukken">{HOOFDSTUKKEN.map((h) => (
+          <HoofdstukBlok key={h.id} titel={<>{kort(h.id) && `${kort(h.id)} · `}{h.titel}</>} secties={h.secties} gelezen={gelezen} geoefend={geoefend} basis="/nefro/lezen">
             <ul className="mt-2 divide-y divide-slate-200 dark:divide-slate-700">
               {h.secties.map((s) => (
                 <li key={s.id}>
@@ -73,8 +73,8 @@ export function Inhoudstafel() {
                 </li>
               ))}
             </ul>
-          </details>
-        ))
+          </HoofdstukBlok>
+        ))}</div>
       )}
     </div>
   )
@@ -151,14 +151,14 @@ function Blokken({ sectie, blokken, zin, notities, setNotitie, videosNaBlok }: {
             {inhoud(b)}
             {setNotitie && (
               <div className="flex justify-end gap-1 text-sm opacity-30 focus-within:opacity-100 group-hover:opacity-100">
-                <button type="button" aria-label={n?.gemarkeerd ? 'Markering verwijderen' : 'Alinea markeren'} aria-pressed={!!n?.gemarkeerd} onClick={() => setNotitie(sleutel, { ...n, gemarkeerd: !n?.gemarkeerd })}>🖍</button>
-                <button type="button" aria-label="Notitie bij deze alinea" onClick={() => setBewerk(bewerk === i ? null : i)}>✎</button>
+                <button type="button" aria-label={n?.gemarkeerd ? 'Markering verwijderen' : 'Alinea markeren'} aria-pressed={!!n?.gemarkeerd} onClick={() => setNotitie(sleutel, { ...n, gemarkeerd: !n?.gemarkeerd })}><Icoon naam="Highlighter" size={16} className="inline-block align-[-0.15em]" /></button>
+                <button type="button" aria-label="Notitie bij deze alinea" onClick={() => setBewerk(bewerk === i ? null : i)}><Icoon naam="Pencil" size={16} className="inline-block align-[-0.15em]" /></button>
               </div>
             )}
             {setNotitie && bewerk === i ? (
               <textarea className="input min-h-20 text-sm" autoFocus defaultValue={n?.tekst ?? ''} placeholder="Jouw notitie…" onBlur={(e) => { setNotitie(sleutel, { ...n, tekst: e.target.value.trim() || undefined }); setBewerk(null) }} />
             ) : (
-              n?.tekst && <p className="whitespace-pre-line rounded-lg border border-dashed border-teal-500 px-2 py-1 text-sm">📝 {n.tekst}</p>
+              n?.tekst && <p className="whitespace-pre-line rounded-lg border border-dashed border-teal-500 px-2 py-1 text-sm"><Icoon naam="PenLine" size={16} className="inline-block align-[-0.15em]" /> {n.tekst}</p>
             )}
           </div>
           {videosNaBlok?.get(i) && <VideoUitleg videos={videosNaBlok.get(i)!} compact zonderTitel />}
@@ -213,7 +213,7 @@ export function LeesSectie() {
     <article className="space-y-4">
       <header className="space-y-1">
         <p className="text-sm"><Link className="underline" to="/nefro/lezen">Inhoud</Link>{hoofdstuk && ` · ${kort(hoofdstuk.id)} ${hoofdstuk.titel}`}</p>
-        <h1 className="text-2xl font-bold">{s.titel}</h1>
+        <PaginaTitel>{s.titel}</PaginaTitel>
         <div className="flex flex-wrap items-center gap-2 text-xs text-slate-500">
           {status.gelezen && <span className="chip">gelezen</span>}
           {status.begrepen && <span className="chip !bg-emerald-200 dark:!bg-emerald-800">begrepen</span>}
@@ -258,7 +258,7 @@ export function GroteLijn() {
   return (
     <div className="space-y-4">
       <p className="text-sm"><Link className="underline" to="/nefro/lezen">Inhoud</Link></p>
-      <h1 className="text-2xl font-bold">De grote lijn</h1>
+      <PaginaTitel>De grote lijn</PaginaTitel>
       {GROTE_LIJN.secties.map((s) => (
         <section key={s.id} className="space-y-3">
           {GROTE_LIJN.secties.length > 1 && <h2 className="text-lg font-semibold">{s.titel}</h2>}

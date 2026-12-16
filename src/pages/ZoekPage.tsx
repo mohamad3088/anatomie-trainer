@@ -1,3 +1,5 @@
+import { PaginaTitel } from "../components/Pagina";
+import Icoon from "../components/Icoon";
 import { useMemo, useState } from "react";
 import { Link } from "react-router-dom";
 import { zoek, normaliseer } from "../lib/zoek";
@@ -33,7 +35,7 @@ export default function ZoekPage() {
   const resultaten = useMemo(() => zoek(q, vak || undefined), [q, vak]);
   return (
     <div className="space-y-4">
-      <h1 className="text-2xl font-bold">Zoeken in de samenvattingen</h1>
+      <PaginaTitel>Zoeken in de samenvattingen</PaginaTitel>
       <div className="flex flex-wrap gap-2">
         <input autoFocus type="search" value={q} onChange={(e) => setQ(e.target.value)} placeholder="Zoek een begrip, bv. glycolyse of lieskanaal" className="min-w-0 flex-1 rounded-lg border border-slate-300 bg-white px-3 py-2 dark:border-slate-600 dark:bg-slate-800" />
         <select value={vak} onChange={(e) => setVak(e.target.value)} className="rounded-lg border border-slate-300 bg-white px-2 py-2 dark:border-slate-600 dark:bg-slate-800" aria-label="Vak">
@@ -53,7 +55,7 @@ export default function ZoekPage() {
                 <p>
                   <Link className="font-semibold text-teal-700 underline dark:text-teal-400" to={`${r.basis}/lezen/${r.sectie}`}>{r.titel}</Link>
                   <span className="text-slate-500"> · {r.naam} · {r.hoofdstuk}</span>
-                  {n > 0 && <span className="ml-2 rounded bg-sky-100 px-1.5 py-0.5 text-xs text-sky-900 dark:bg-sky-900/40 dark:text-sky-100">▶ video</span>}
+                  {n > 0 && <span className="ml-2 rounded bg-sky-100 px-1.5 py-0.5 text-xs text-sky-900 dark:bg-sky-900/40 dark:text-sky-100"><Icoon naam="CirclePlay" size={16} className="inline-block align-[-0.15em]" /> video</span>}
                 </p>
                 <p className="text-slate-600 dark:text-slate-300"><Gemarkeerd tekst={r.fragment} woorden={woorden} /></p>
               </li>

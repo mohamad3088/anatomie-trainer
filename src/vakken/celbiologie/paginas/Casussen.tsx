@@ -1,3 +1,4 @@
+import { PaginaTitel } from '../../../components/Pagina'
 import { useState } from 'react'
 import { Link } from 'react-router-dom'
 import VraagRunner from '../../../components/VraagRunner'
@@ -21,7 +22,7 @@ function Doorloop({ casus, terug }: { casus: Casus; terug: () => void }) {
   return (
     <div className="space-y-4">
       <button className="text-sm underline" onClick={terug}>← Alle casussen</button>
-      <h1 className="text-xl font-bold">{casus.titel}</h1>
+      <PaginaTitel>{casus.titel}</PaginaTitel>
       {casus.noot && <p className="text-xs text-slate-500">{casus.noot}</p>}
       {s ? (
         <>
@@ -54,7 +55,7 @@ export default function Casussen() {
   if (open) return <Doorloop casus={open} terug={() => setOpen(null)} />
   return (
     <div className="space-y-4">
-      <h1 className="text-2xl font-bold">Werkzittingen</h1>
+      <PaginaTitel>Werkzittingen</PaginaTitel>
       <p className="text-sm text-slate-600 dark:text-slate-400">Begeleide casussen, stap voor stap. Het examen pakt nieuwe situaties op dezelfde manier aan.</p>
       {([1, 2, 3, 4] as const).map((wz) => (
         <section key={wz} className="space-y-2">

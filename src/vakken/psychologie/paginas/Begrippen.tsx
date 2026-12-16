@@ -1,3 +1,4 @@
+import { PaginaTitel } from '../../../components/Pagina'
 // Begrippenkaarten: per familie van verwarbare begrippen een vergelijkingstabel naast elkaar.
 import { Link, useParams } from 'react-router-dom'
 import { FAMILIES } from '../data'
@@ -7,7 +8,7 @@ import { FAMILIE_BY_ID } from '../kaarten'
 export function BegrippenLijst() {
   return (
     <div className="space-y-4">
-      <h1 className="text-2xl font-bold">Begrippenkaarten</h1>
+      <PaginaTitel>Begrippenkaarten</PaginaTitel>
       <p className="text-sm text-slate-600 dark:text-slate-400">Het examen vraagt je het juiste begrip te herkennen tussen buren. Hier staan ze naast elkaar.</p>
       {HOOFDSTUKKEN.map((h) => (
         <details key={h.id} className="card">
@@ -35,7 +36,7 @@ export function BegrippenKaart() {
   return (
     <div className="space-y-4">
       <p className="text-sm"><Link className="underline" to="/psy/begrippen">Begrippenkaarten</Link> · H{f.hoofdstuk}</p>
-      <h1 className="text-2xl font-bold">{f.titel}</h1>
+      <PaginaTitel>{f.titel}</PaginaTitel>
       <div className="overflow-x-auto">
         <table className="w-full border-collapse text-sm">
           <thead>

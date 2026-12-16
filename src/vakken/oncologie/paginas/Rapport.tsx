@@ -1,3 +1,4 @@
+import { PaginaTitel } from '../../../components/Pagina'
 import { useEffect, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { db, type ExamRec } from '../../../lib/db'
@@ -28,7 +29,7 @@ export default function OncoRapport() {
   }
   return (
     <div className="space-y-5">
-      <h1 className="text-2xl font-bold">Rapport</h1>
+      <PaginaTitel>Rapport</PaginaTitel>
       {!logs.length && <p className="card text-sm">Nog niets geoefend. Start een sessie of een reeks in Oefenen.</p>}
       <section className="grid grid-cols-2 gap-3 text-center sm:grid-cols-4">
         <div className="card"><p className="text-2xl font-bold">{logs.length}</p><p className="text-xs text-slate-500">antwoorden</p></div>

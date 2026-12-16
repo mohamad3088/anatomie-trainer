@@ -1,3 +1,5 @@
+import Icoon from '../../../components/Icoon'
+import { PaginaTitel } from '../../../components/Pagina'
 import { useEffect, useRef, useState } from 'react'
 import { Link } from 'react-router-dom'
 import HerhaalVideos from '../../../components/HerhaalVideos'
@@ -148,7 +150,7 @@ export default function NefroExamen() {
         <div className="flex flex-wrap gap-2 pb-14">
           <button className="btn" disabled={i === 0} onClick={() => setI(i - 1)}>← Vorige</button>
           <button className="btn btn-primary" disabled={i === items.length - 1} onClick={() => setI(i + 1)}>Volgende →</button>
-          <button className="btn" onClick={() => setVlag((f) => f.map((x, k) => (k === i ? !x : x)))}>{vlag[i] ? 'Vlag weg' : '🚩 Markeer'}</button>
+          <button className="btn" onClick={() => setVlag((f) => f.map((x, k) => (k === i ? !x : x)))}><Icoon naam="Flag" size={15} />{vlag[i] ? 'Vlag weg' : 'Markeer'}</button>
           {deel !== 'open' && <button className="btn" onClick={() => set({ keuze: null })}>Blanco laten</button>}
         </div>
       </div>
@@ -178,7 +180,7 @@ export default function NefroExamen() {
     const aantalJuist = (d: Deel[]) => { const l = u.filter((x) => d.includes(x.deel)); return `${l.filter((x) => x.juist).length} van ${l.length} juist` }
     return (
       <div className="space-y-4">
-        <h1 className="text-2xl font-bold">Examenrapport</h1>
+        <PaginaTitel>Examenrapport</PaginaTitel>
         <div className="card space-y-1 text-center">
           <p className="text-4xl font-bold">{s.totaal} / 20</p>
           {u.some((x) => x.deel === 'open') && <p className="text-sm text-slate-500">Vink bij de tekenvraag hieronder af wat op je tekening stond: de score past zich aan.</p>}
@@ -243,7 +245,7 @@ export default function NefroExamen() {
   const v = VERDELINGEN[cfg.verdeling]
   return (
     <div className="space-y-4">
-      <h1 className="text-2xl font-bold">Proefexamen nier en urinewegen</h1>
+      <PaginaTitel>Proefexamen nier en urinewegen</PaginaTitel>
       <div className="card text-sm">
         <ul className="space-y-1">
           <li>{AANTAL.open} open tekenvraag (H1), zelf na te kijken: <b>{v.open} / 20</b></li>

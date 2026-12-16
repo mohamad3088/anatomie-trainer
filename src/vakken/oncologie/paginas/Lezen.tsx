@@ -1,6 +1,9 @@
+import { PaginaTitel } from '../../../components/Pagina'
+import Icoon from '../../../components/Icoon'
 import { useEffect, useMemo, useState, type ReactNode } from 'react'
 import { Link, useParams, useSearchParams } from 'react-router-dom'
 import SessieRunner from '../../../components/SessieRunner'
+import { HoofdstukBlok } from '../../../components/Hoofdstuk'
 import { db } from '../../../lib/db'
 import { shuffle } from '../../../lib/questions'
 import Formule from '../../celbiologie/ui/Formule'
@@ -63,10 +66,10 @@ export function Inhoudstafel() {
   const naar = (id: string) => `/onco/lezen/${id}${filter ? `?filter=${filter}` : ''}`
   return (
     <div className="space-y-4">
-      <h1 className="text-2xl font-bold">Lezen</h1>
+      <PaginaTitel>Lezen</PaginaTitel>
       <div className="flex flex-wrap gap-2 text-sm">
-        <Link className="btn" to="/onco/grote-lijn">🗺️ De grote lijn</Link>
-        <Link className="btn" to="/onco/leerpad">🪜 Leerpad</Link>
+        <Link className="btn" to="/onco/grote-lijn"><Icoon naam="Kaart" size={16} className="inline-block align-[-0.15em]" /> De grote lijn</Link>
+        <Link className="btn" to="/onco/leerpad"><Icoon naam="Route" size={16} className="inline-block align-[-0.15em]" /> Leerpad</Link>
         <Link className="btn" to="/onco/lezen/onz2-inleiding">Oefenvragen met antwoord</Link>
         <Link className="btn" to="/onco/lezen/onz3-inleiding">Wat niet verwerkt is</Link>
       </div>
@@ -81,14 +84,11 @@ export function Inhoudstafel() {
           ))}
         </ul>
       ) : (
-        HOOFDSTUKKEN.map((h) => {
+        <div className="hoofdstukken">{HOOFDSTUKKEN.map((h) => {
           const secties = filter ? h.secties.filter((s) => filterBlokken(s.blokken, filter).length) : h.secties
           if (!secties.length) return null
           return (
-            <details key={h.id} className="card" open={!!filter}>
-              <summary className="cursor-pointer font-semibold">
-                {kort(h.id) && `${kort(h.id)} · `}{h.titel} {kort(h.id) && <span className="text-sm font-normal text-slate-500">({docentVan(nummer(h.id))}) · {h.secties.filter((s) => gelezen[s.id]?.begrepen).length}/{h.secties.length} begrepen</span>}
-              </summary>
+            <HoofdstukBlok key={h.id} titel={<>{kort(h.id) && `${kort(h.id)} · `}{h.titel}</>} onder={kort(h.id) ? docentVan(nummer(h.id)) : undefined} secties={h.secties} gelezen={gelezen} geoefend={geoefend} basis="/onco/lezen" open={!!filter}>
               <ul className="mt-2 divide-y divide-slate-200 dark:divide-slate-700">
                 {secties.map((s) => (
                   <li key={s.id}>
@@ -100,9 +100,9 @@ export function Inhoudstafel() {
                   </li>
                 ))}
               </ul>
-            </details>
+            </HoofdstukBlok>
           )
-        })
+        })}</div>
       )}
     </div>
   )
@@ -153,11 +153,11 @@ function Blokken({ sectie, blokken, zin, notities, setNotitie }: { sectie: strin
             {inhoud(b)}
             {setNotitie && (
               <div className="flex justify-end gap-1 text-sm opacity-30 focus-within:opacity-100 group-hover:opacity-100">
-                <button type="button" aria-label={n?.gemarkeerd ? 'Markering verwijderen' : 'Alinea markeren'} aria-pressed={!!n?.gemarkeerd} onClick={() => setNotitie(sleutel, { ...n, gemarkeerd: !n?.gemarkeerd })}>🖍</button>
-                <button type="button" aria-label="Notitie bij deze alinea" onClick={() => setBewerk(bewerk === i ? null : i)}>✎</button>
+                <button type="button" aria-label={n?.gemarkeerd ? 'Markering verwijderen' : 'Alinea markeren'} aria-pressed={!!n?.gemarkeerd} onClick={() => setNotitie(sleutel, { ...n, gemarkeerd: !n?.gemarkeerd })}><Icoon naam="Highlighter" size={16} className="inline-block align-[-0.15em]" /></button>
+                <button type="button" aria-label="Notitie bij deze alinea" onClick={() => setBewerk(bewerk === i ? null : i)}><Icoon naam="Pencil" size={16} className="inline-block align-[-0.15em]" /></button>
               </div>
             )}
-            {setNotitie && bewerk === i ? <textarea className="input min-h-20 text-sm" autoFocus defaultValue={n?.tekst ?? ''} placeholder="Jouw notitie…" onBlur={(e) => { setNotitie(sleutel, { ...n, tekst: e.target.value.trim() || undefined }); setBewerk(null) }} /> : n?.tekst && <p className="whitespace-pre-line rounded-lg border border-dashed border-teal-500 px-2 py-1 text-sm">📝 {n.tekst}</p>}
+            {setNotitie && bewerk === i ? <textarea className="input min-h-20 text-sm" autoFocus defaultValue={n?.tekst ?? ''} placeholder="Jouw notitie…" onBlur={(e) => { setNotitie(sleutel, { ...n, tekst: e.target.value.trim() || undefined }); setBewerk(null) }} /> : n?.tekst && <p className="whitespace-pre-line rounded-lg border border-dashed border-teal-500 px-2 py-1 text-sm"><Icoon naam="PenLine" size={16} className="inline-block align-[-0.15em]" /> {n.tekst}</p>}
           </div>
         )
       })}
@@ -207,7 +207,7 @@ export function LeesSectie() {
     <article className="space-y-4">
       <header className="space-y-1">
         <p className="text-sm"><Link className="underline" to="/onco/lezen">Inhoud</Link>{hoofdstuk && kort(hoofdstuk.id) && ` · ${kort(hoofdstuk.id)} ${hoofdstuk.titel} (${docentVan(nummer(hoofdstuk.id))})`}</p>
-        <h1 className="text-2xl font-bold">{s.titel}</h1>
+        <PaginaTitel>{s.titel}</PaginaTitel>
         {s.groep && <p className="text-sm text-slate-500">{s.groep}</p>}
         <div className="flex flex-wrap items-center gap-2 text-xs text-slate-500">
           {status.gelezen && <span className="chip">gelezen</span>}
@@ -252,7 +252,7 @@ export function GroteLijn() {
   return (
     <div className="space-y-4">
       <p className="text-sm"><Link className="underline" to="/onco/lezen">Inhoud</Link></p>
-      <h1 className="text-2xl font-bold">De grote lijn</h1>
+      <PaginaTitel>De grote lijn</PaginaTitel>
       {GROTE_LIJN.secties.map((s) => <section key={s.id}><Blokken sectie={s.id} blokken={s.blokken.map((b, i) => ({ b, i }))} /></section>)}
     </div>
   )

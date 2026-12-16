@@ -1,3 +1,4 @@
+import { PaginaTitel } from "../components/Pagina";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { useApp } from "../state";
 import type { Figuur } from "../content/schema";
@@ -44,7 +45,7 @@ export default function EditorPage() {
 
   return (
     <div className="space-y-3">
-      <h1 className="text-2xl font-bold">Labeleditor</h1>
+      <PaginaTitel>Labeleditor</PaginaTitel>
       <p className="text-sm text-slate-600 dark:text-slate-400">Klik op de figuur om een label te plaatsen en kies de structuur. Sleep een stip om te verplaatsen. In maskeer-modus sleep je een rechthoek over tekst in de afbeelding die het antwoord verklapt.</p>
       <div className="flex flex-wrap items-center gap-2">
         <select className="input !w-auto" value={hoofdstuk} onChange={(e) => setHoofdstuk(e.target.value)}>{ctx.hoofdstukken.map((h) => <option key={h.hoofdstuk}>{h.hoofdstuk}</option>)}</select>

@@ -1,3 +1,5 @@
+import { PaginaTitel } from '../../../components/Pagina'
+import { StopKnop } from '../../../components/Oefen'
 // Eindeloos oefenen met nieuwe getallen: de SPSS-uitvoerlezer en de hoofdrekensommen.
 import { useState } from 'react'
 import VraagRunner, { type Resultaat } from '../../../components/VraagRunner'
@@ -43,7 +45,7 @@ export default function BiostatGeneratoren({ groep }: { groep: keyof typeof TEKS
     return (
       <div className="space-y-3">
         <div className="flex items-center justify-between gap-2 text-sm">
-          <button className="btn !py-1" onClick={() => setKeuze(null)}>← Stoppen</button>
+          <StopKnop onClick={() => setKeuze(null)} />
           <span>{stand.juist} van {stand.totaal} juist</span>
         </div>
         <VraagRunner key={huidig.nr} vraag={huidig.vraag} ctx={ctx} fsrsKnoppen={false} onKlaar={klaar} />
@@ -52,7 +54,7 @@ export default function BiostatGeneratoren({ groep }: { groep: keyof typeof TEKS
 
   return (
     <div className="space-y-4">
-      <h1 className="text-2xl font-bold">{TEKST[groep].titel}</h1>
+      <PaginaTitel>{TEKST[groep].titel}</PaginaTitel>
       <p className="text-slate-600 dark:text-slate-400">{TEKST[groep].uitleg}</p>
       <button className="btn btn-primary !px-8 !py-3" onClick={() => start('')}>Alles door elkaar</button>
       <div className="grid gap-2 sm:grid-cols-2">

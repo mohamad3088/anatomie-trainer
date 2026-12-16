@@ -1,6 +1,7 @@
 import { useMemo } from 'react'
-import { Link, useNavigate } from 'react-router-dom'
+import { Link } from 'react-router-dom'
 import Inklapbaar from '../../../components/Inklapbaar'
+import { SessieKaart, VakKop, VakTegels } from '../../../components/VakStart'
 import { useKaarten } from '../../../lib/hooks'
 import { berekenPlanning } from '../../../lib/planning'
 import { schatMinuten } from '../../../lib/sessie'
@@ -8,17 +9,7 @@ import { LEERSTOF, kort } from '../inhoud'
 import { NEFRO_SPECS } from '../kaarten'
 import { binnenSelectie, planNefro, useNefroInstellingen } from '../opslag'
 
-const TEGELS = [
-  ['/nefro/lezen', '📖', 'Lezen'],
-  ['/nefro/oefenen', '🎯', 'Oefenen'],
-  ['/nefro/examen', '📝', 'Proefexamen'],
-  ['/nefro/videos', '▶️', "Video's"],
-  ['/nefro/grote-lijn', '🗺️', 'Grote lijn'],
-  ['/nefro/rapport', '📊', 'Rapport'],
-]
-
 export default function NefroStart() {
-  const nav = useNavigate()
   const { kaarten, map, klaar } = useKaarten(0, 'nefro')
   const [inst, setInst, instKlaar] = useNefroInstellingen()
   const plan = useMemo(() => (klaar && instKlaar ? planNefro(inst, map) : null), [klaar, instKlaar, kaarten, inst])
@@ -32,35 +23,13 @@ export default function NefroStart() {
   const alleCodes = LEERSTOF.map((h) => h.id)
   return (
     <div className="space-y-5">
-      <header>
-        <p className="chip">2e bachelor</p>
-        <h1 className="mt-1 text-2xl font-bold">MFP nier en urinewegen</h1>
-        <p className="text-slate-600 dark:text-slate-400">35 vragen op het examen: tekenvraag, juist/fout met giscorrectie, beeldvragen en casussen.</p>
-      </header>
+      <VakKop vak="nefro" titel="MFP nier en urinewegen">35 vragen op het examen: tekenvraag, juist/fout met giscorrectie, beeldvragen en casussen.</VakKop>
 
-      <section className="card space-y-3 text-center">
-        {totaal ? (
-          <>
-            <p className="text-5xl font-bold">{totaal}</p>
-            <p>vragen · ongeveer <b>{schatMinuten(totaal)} min</b></p>
-            <p className="text-sm text-slate-600 dark:text-slate-400">{plan.due.length} te herhalen · {plan.nieuw.length} nieuw · {plan.zwak.length} zwakke punten</p>
-            <button className="btn btn-primary !px-10 !py-3 text-lg" onClick={() => nav('/nefro/sessie')}>Start dagelijkse sessie</button>
-          </>
-        ) : (
-          <p className="text-xl font-semibold">Voor vandaag is alles gedaan 🎉</p>
-        )}
-      </section>
+      <SessieKaart totaal={totaal} eenheid="vragen" minuten={schatMinuten(totaal)} herhalen={plan.due.length} nieuw={plan.nieuw.length} zwak={plan.zwak.length} naar="/nefro/sessie" />
 
-      <section className="grid grid-cols-3 gap-3 sm:grid-cols-6">
-        {TEGELS.map(([to, icoon, naam]) => (
-          <Link key={to} to={to} className="card !p-3 text-center hover:border-teal-500">
-            <span className="block text-2xl">{icoon}</span>
-            <span className="text-sm font-medium">{naam}</span>
-          </Link>
-        ))}
-      </section>
+      <VakTegels vak="nefro" />
 
-      <section className="grid grid-cols-3 gap-3 text-center">
+      <section className="kerncijfers">
         <div className="card"><p className="text-2xl font-bold">{gestart}</p><p className="text-xs text-slate-500">gestart van {alle.length}</p></div>
         <div className="card"><p className="text-2xl font-bold">{Math.round((100 * gestart) / Math.max(1, alle.length))} %</p><p className="text-xs text-slate-500">van de vragen gezien</p></div>
         <div className="card"><p className="text-2xl font-bold">{planning.dagenTotExamen}</p><p className="text-xs text-slate-500">dagen tot examen</p></div>

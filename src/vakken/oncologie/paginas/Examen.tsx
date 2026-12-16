@@ -1,3 +1,5 @@
+import Icoon from '../../../components/Icoon'
+import { PaginaTitel } from '../../../components/Pagina'
 import { useEffect, useRef, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { Feedback, VraagInvoer, gegevenTekst, leegInvoer, naarInvoer, type InvoerState } from '../../../components/VraagRunner'
@@ -133,7 +135,7 @@ export default function OncoExamen() {
         <div className="flex flex-wrap gap-2 pb-28">
           <button className="btn" disabled={i === 0} onClick={() => setI(i - 1)}>← Vorige</button>
           <button className="btn btn-primary" disabled={i === items.length - 1} onClick={() => setI(i + 1)}>Volgende →</button>
-          <button className="btn" onClick={() => setVlag((f) => f.map((x, k) => (k === i ? !x : x)))}>{vlag[i] ? 'Vlag weg' : '🚩 Markeer'}</button>
+          <button className="btn" onClick={() => setVlag((f) => f.map((x, k) => (k === i ? !x : x)))}><Icoon naam="Flag" size={15} />{vlag[i] ? 'Vlag weg' : 'Markeer'}</button>
           {deel === 'mc' && <button className="btn" onClick={() => set({ keuze: null })}>Blanco laten</button>}
         </div>
       </div>
@@ -151,7 +153,7 @@ export default function OncoExamen() {
     const perH = Object.entries(alsRecord(verslag).perHoofdstuk).sort((a, b) => a[0].localeCompare(b[0], 'nl', { numeric: true }))
     return (
       <div className="space-y-4">
-        <h1 className="text-2xl font-bold">Examenrapport</h1>
+        <PaginaTitel>Examenrapport</PaginaTitel>
         <div className="card space-y-1 text-center"><p className="text-4xl font-bold">{s.totaal} / 20</p><p className="text-sm text-slate-500">Schatting: meerkeuze telt voor 14/20, de open vraag voor 6/20. Vink bij de open vraag af wat je had: de score past zich aan.</p></div>
         <div className="card space-y-1 text-sm">
           <p className="flex justify-between"><span>Meerkeuze <span className="text-slate-500">· {mcJuist} juist, {mcl.length - mcJuist - mcBlanco} fout, {mcBlanco} blanco</span></span><b>{s.mc} / {s.mcMax}</b></p>
@@ -192,7 +194,7 @@ export default function OncoExamen() {
   const preset = (p: Preset) => setCfg(presetConfig(p, { ...cfg, duurMin: cfg.duurMin }, { hoofdstuk: keuzeH, docent: keuzeD }))
   return (
     <div className="space-y-4">
-      <h1 className="text-2xl font-bold">Proefexamen oncologie</h1>
+      <PaginaTitel>Proefexamen oncologie</PaginaTitel>
       <div className="card text-sm">
         <p><b>Echte vorm:</b> 40 meerkeuzevragen (5 opties, +1 juist, −¼ fout, blanco 0) en 1 open vraag; meerkeuze telt voor 14 van de 20 punten, de open vraag voor 6. Je leest geen uitleg tijdens het examen; erna volgt een rapport met uitleg, bronlink en docent per vraag.</p>
         <p className="mt-1 text-slate-500">Schattingen (niet bevestigd): de duur, de straf van −¼, blanco = 0 en de exacte punten per vraag. De verdeling per hoofdstuk komt uit de twee examens van januari 2026 (Leuven en Kulak) en staat hieronder met schuifjes.</p>

@@ -1,3 +1,4 @@
+import { PaginaTitel } from '../../../components/Pagina'
 import { useMemo, useState } from 'react'
 import VraagRunner, { type Resultaat } from '../../../components/VraagRunner'
 import { useApp } from '../../../state'
@@ -43,7 +44,7 @@ export default function RekenTrainer() {
   const start = (ids: string[]) => { setScore({ juist: 0, totaal: 0 }); setKeuze(ids) }
   return (
     <div className="space-y-4">
-      <h1 className="text-2xl font-bold">Rekentrainer</h1>
+      <PaginaTitel>Rekentrainer</PaginaTitel>
       <p className="text-sm text-slate-600 dark:text-slate-400">Elke keer nieuwe waarden. De uitkomst wordt berekend, met stap-voor-stap uitleg.</p>
       {GROEPEN.map((groep) => {
         const lijst = GENERATOREN.filter((g) => g.vaardigheid === groep)

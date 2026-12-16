@@ -1,3 +1,4 @@
+import { PaginaTitel } from '../../../components/Pagina'
 import { useMemo, useState } from 'react'
 import { DOCENTEN, LEERSTOF, kort } from '../inhoud'
 import { ONCO_SPECS, kaartTekst } from '../kaarten'
@@ -20,7 +21,7 @@ export default function OncoOpen() {
   for (const l of [...logs].sort((a, b) => a.ts - b.ts)) laatste.set(l.kaartId, l.punten)
   return (
     <div className="space-y-4">
-      <h1 className="text-2xl font-bold">Open vragen</h1>
+      <PaginaTitel>Open vragen</PaginaTitel>
       <p className="text-sm text-slate-600 dark:text-slate-400">Typ je antwoord zoals op het examen (30 % van de punten). Daarna zie je het model en vink je zelf de kernpunten aan die je had; je score is het gewogen aandeel.{gem.pct !== null && <> Tot nu toe gemiddeld <b>{gem.pct} %</b> van de kernpunten ({gem.n} pogingen).</>}</p>
       <div className="grid gap-3 sm:grid-cols-2">
         <label className="text-sm">Hoofdstuk<select className="input mt-1" value={hoofdstuk} onChange={(e) => setHoofdstuk(e.target.value)}><option value="">Alle</option>{LEERSTOF.map((h) => <option key={h.id} value={h.id}>{kort(h.id)} {h.titel}</option>)}</select></label>

@@ -1,3 +1,5 @@
+import { PaginaTitel } from "../components/Pagina";
+import Icoon from "../components/Icoon";
 import { useEffect, useMemo, useState } from "react";
 import SessieRunner, { type Samenvatting } from "../components/SessieRunner";
 import FiguurView from "../components/FiguurView";
@@ -38,7 +40,7 @@ export default function LerenPage() {
     return (
       <div className="space-y-4">
         <button className="text-sm underline" onClick={() => setActief(null)}>← alle stukken</button>
-        <h1 className="text-xl font-bold">{actief.titel}</h1>
+        <PaginaTitel>{actief.titel}</PaginaTitel>
         <p className="leading-relaxed">{actief.tekst}</p>
         {fig && (
           <div className="space-y-1"><FiguurView figuur={{ id: fig.id, bestand: fig.bestand, titel: fig.titel }} extraMarkers={fig.labels.map((l) => ({ x: l.x, y: l.y, label: ctx.byId.get(l.structuurId)?.naam, kleur: "bg-teal-600" }))} />
@@ -48,8 +50,8 @@ export default function LerenPage() {
           {structs.filter((s) => s && (s.etymologie || s.ezelsbruggetje || s.letOp?.length)).slice(0, 12).map((s) => s && (
             <div key={s.id} className="card !p-3 text-sm space-y-1"><p className="font-semibold">{s.naam}</p>
               {s.etymologie && <p className="text-slate-600 dark:text-slate-400">Etymologie: {s.etymologie}{parseEtymologie(s.etymologie).length ? "" : ""}</p>}
-              {s.ezelsbruggetje && <p className="text-sky-700 dark:text-sky-300">💡 {s.ezelsbruggetje}</p>}
-              {s.letOp?.map((t, i) => <p key={i} className="text-amber-700 dark:text-amber-300">⚠ {t}</p>)}</div>
+              {s.ezelsbruggetje && <p className="text-sky-700 dark:text-sky-300"><Icoon naam="Lightbulb" size={16} className="inline-block align-[-0.15em]" /> {s.ezelsbruggetje}</p>}
+              {s.letOp?.map((t, i) => <p key={i} className="text-amber-700 dark:text-amber-300"><Icoon naam="TriangleAlert" size={16} className="inline-block align-[-0.15em]" /> {t}</p>)}</div>
           ))}
         </div>
         <p className="text-xs text-slate-500">Bron: {actief.bron}</p>
@@ -60,13 +62,13 @@ export default function LerenPage() {
 
   return (
     <div className="space-y-4">
-      <h1 className="text-2xl font-bold">Leren stap voor stap</h1>
+      <PaginaTitel>Leren stap voor stap</PaginaTitel>
       <div className="flex flex-wrap gap-2">{hs.map((x) => <button key={x.hoofdstuk} className={`btn ${x.hoofdstuk === h ? "btn-primary" : ""}`} onClick={() => setH(x.hoofdstuk)}>{x.hoofdstuk} {x.titel}</button>)}</div>
       <ol className="space-y-2">
         {stukken.map((s, i) => (
           <li key={s.id}>
             <button disabled={status[s.id] === "vergrendeld"} onClick={() => { setActief(s); setFase("lezen"); }} className="card flex w-full items-center gap-3 text-left disabled:opacity-50">
-              <span className="text-xl">{status[s.id] === "klaar" ? "✅" : status[s.id] === "open" ? "▶️" : "🔒"}</span>
+              <Icoon naam={status[s.id] === "klaar" ? "Check" : status[s.id] === "open" ? "CirclePlay" : "Lock"} size={20} className={status[s.id] === "klaar" ? "text-emerald-600" : status[s.id] === "open" ? "text-teal-600" : "text-slate-400"} />
               <span><span className="block font-medium">{i + 1}. {s.titel}</span><span className="text-xs text-slate-500">{s.structuurIds.length} structuren · {s.bron}</span></span>
             </button>
           </li>

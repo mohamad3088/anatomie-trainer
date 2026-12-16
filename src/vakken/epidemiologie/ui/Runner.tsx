@@ -1,3 +1,5 @@
+import { SessieKader, SessieKlaar } from '../../../components/Pagina'
+import Icoon from '../../../components/Icoon'
 // De vraagweergave van Epidemiologie: één meerkeuzevraag met feedback (verklappende woorden oplichten, gemiste as,
 // uitgewerkte 2×2-tabel, waarom elke optie fout is, Let op-kader na twee keer fout) en een reeks met logging en FSRS.
 import { useEffect, useMemo, useRef, useState } from 'react'
@@ -97,7 +99,7 @@ export function EpiKaart({ vraag, onAntwoord, onVolgende, moeilijk = false, eerd
         <span className="chip">{vraag.label}</span>
         {o.teControleren && <span className="chip !bg-amber-200 dark:!bg-amber-800">wordt nog nagekeken</span>}
         {o.onzeker && <span className="chip !bg-amber-200 dark:!bg-amber-800" title={o.onzeker}>antwoord onzeker: telt niet mee</span>}
-        {tijd ? <span className={`ml-auto font-mono ${rest < 30 ? 'text-red-600' : ''}`}>⏱ {Math.floor(rest / 60)}:{String(rest % 60).padStart(2, '0')}</span> : null}
+        {tijd ? <span className={`ml-auto font-mono ${rest < 30 ? 'text-red-600' : ''}`}><Icoon naam="Timer" size={16} className="inline-block align-[-0.15em]" /> {Math.floor(rest / 60)}:{String(rest % 60).padStart(2, '0')}</span> : null}
       </div>
 
       {scenario && !klikKlaar ? (
@@ -258,15 +260,15 @@ export function EpiReeks({ ids, bron = 'oefenen', onKlaar, moeilijk, tijd }: { i
   const vraag = useMemo(() => (ids[i] ? maakEpiVraag(ids[i]) : null), [ids, i])
   if (i >= ids.length || !vraag) {
     return (
-      <div className="card space-y-2 text-center">
-        <p className="font-semibold">Klaar: {juist} van {ids.length} juist.</p>
+      <div className="card text-center">
+        <SessieKlaar res={{ totaal: ids.length, juist, fout: ids.length - juist }} titel="Reeks klaar" />
       </div>
     )
   }
   const eerder = Math.max(0, ...vraag.opgave.tags.map((t) => fouten.get(t) ?? 0))
   return (
-    <div className="space-y-2">
-      <p className="text-xs text-slate-500">Vraag {i + 1} van {ids.length}{beantwoord ? ` · ${vraag.opgave.tags.map((t) => CONCEPTEN[t].label).join(', ')}` : ''}</p>
+    <SessieKader positie={i + 1} totaal={ids.length} stand={{ juist, fout: i + (beantwoord ? 1 : 0) - juist }} zonderKaart>
+      {beantwoord && <p className="text-xs text-slate-500">{vraag.opgave.tags.map((t) => CONCEPTEN[t].label).join(', ')}</p>}
       <EpiKaart
         key={`${ids[i]}-${i}`}
         vraag={vraag}
@@ -286,6 +288,6 @@ export function EpiReeks({ ids, bron = 'oefenen', onKlaar, moeilijk, tijd }: { i
           setI(i + 1)
         }}
       />
-    </div>
+    </SessieKader>
   )
 }

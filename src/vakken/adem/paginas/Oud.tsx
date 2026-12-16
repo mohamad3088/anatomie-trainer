@@ -1,3 +1,5 @@
+import { PaginaTitel, SessieKlaar } from '../../../components/Pagina'
+import { StopKnop } from '../../../components/Oefen'
 // De oude-vragenbank: alle oude meerkeuzevragen met "klassieker N×", versies, antwoord en waarom de rest fout is.
 import { useMemo, useState } from 'react'
 import { Link } from 'react-router-dom'
@@ -33,16 +35,16 @@ export default function AdemOud() {
   if (rij && !res)
     return (
       <div className="space-y-3">
-        <button className="btn !py-1 text-sm" onClick={() => setRij(null)}>← Stoppen</button>
+        <StopKnop onClick={() => setRij(null)} />
         <SessieRunner specs={rij.map((id) => SPEC_BY_ID.get(id)!)} modus="sessie" onKlaar={setRes} />
       </div>
     )
 
   return (
     <div className="space-y-4">
-      <h1 className="text-2xl font-bold">Oude examenvragen</h1>
+      <PaginaTitel>Oude examenvragen</PaginaTitel>
       <p className="text-sm text-slate-600 dark:text-slate-400">{OUDE_MC.length} meerkeuzevragen uit studentenreconstructies, woordelijk overgenomen. Waar het antwoord niet vaststaat, staat er “antwoord onzeker”. De oude open vragen zitten in de <Link className="underline" to="/adem/tekenen">tekentraining</Link>.</p>
-      {res && <div className="card">Reeks klaar: {res.juist} van {res.totaal} juist.</div>}
+      {res && <div className="card text-center"><SessieKlaar res={res} titel="Reeks klaar" /></div>}
       <div className="grid gap-3 sm:grid-cols-3">
         <label className="text-sm">Volgorde<select className="input mt-1" value={sorteer} onChange={(e) => setSorteer(e.target.value as keyof typeof SORTEER)}>{Object.entries(SORTEER).map(([k, [n]]) => <option key={k} value={k}>{n}</option>)}</select></label>
         <label className="text-sm">Examen<select className="input mt-1" value={reeks} onChange={(e) => setReeks(e.target.value as Reeks | '')}><option value="">Alle</option>{Object.entries(REEKS).map(([k, n]) => <option key={k} value={k}>{n}</option>)}</select></label>

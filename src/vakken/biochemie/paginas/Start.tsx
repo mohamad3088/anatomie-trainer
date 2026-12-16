@@ -1,6 +1,7 @@
 import { useMemo } from 'react'
-import { Link, useNavigate } from 'react-router-dom'
+import { Link } from 'react-router-dom'
 import Inklapbaar from '../../../components/Inklapbaar'
+import { SessieKaart, VakKop, VakTegels } from '../../../components/VakStart'
 import { useKaarten } from '../../../lib/hooks'
 import { berekenPlanning } from '../../../lib/planning'
 import { schatMinuten } from '../../../lib/sessie'
@@ -9,7 +10,6 @@ import { LEERHOOFDSTUKKEN, bcCode } from '../inhoud'
 import { aantalGeleerd, planBio, useBioInstellingen, useLeesStatus } from '../opslag'
 
 export default function BioStart() {
-  const nav = useNavigate()
   const { kaarten, map, klaar } = useKaarten(0, 'biochemie')
   const [inst, setInst, instKlaar] = useBioInstellingen()
   const [gelezen, , leesKlaar] = useLeesStatus()
@@ -25,46 +25,13 @@ export default function BioStart() {
   const totaal = plan.volgorde.length
   return (
     <div className="space-y-5">
-      <header>
-        <h1 className="text-2xl font-bold">Biochemie en moleculaire biologie</h1>
-        <p className="text-slate-600 dark:text-slate-400">Lezen, begrijpen, oefenen en het examen nabootsen.</p>
-      </header>
+      <VakKop vak="biochemie" titel="Biochemie en moleculaire biologie">Lezen, begrijpen, oefenen en het examen nabootsen.</VakKop>
 
-      <section className="card space-y-3 text-center">
-        {totaal ? (
-          <>
-            <p className="text-5xl font-bold">{totaal}</p>
-            <p>kaarten · ongeveer <b>{schatMinuten(totaal)} min</b></p>
-            <p className="text-sm text-slate-600 dark:text-slate-400">{plan.due.length} te herhalen · {plan.nieuw.length} nieuw · {plan.zwak.length} zwakke punten</p>
-            <button className="btn btn-primary !px-10 !py-3 text-lg" onClick={() => nav('/bio/sessie')}>Start dagelijkse sessie</button>
-          </>
-        ) : (
-          <>
-            <p className="text-xl font-semibold">Voor vandaag is alles gedaan 🎉</p>
-            {inst.alleenGelezen && <p className="text-sm text-slate-500">Nieuwe kaarten komen pas na het lezen van een sectie.</p>}
-          </>
-        )}
-        <p className="text-sm"><Link className="underline" to="/bio/sessie?vak=alles">Gemengde sessie: anatomie én biochemie</Link></p>
-      </section>
+      <SessieKaart totaal={totaal} eenheid="kaarten" minuten={schatMinuten(totaal)} herhalen={plan.due.length} nieuw={plan.nieuw.length} zwak={plan.zwak.length} naar="/bio/sessie" leeg={inst.alleenGelezen ? 'Nieuwe kaarten komen pas na het lezen van een sectie.' : undefined} extra={<Link className="underline" to="/bio/sessie?vak=alles">Gemengde sessie: anatomie én biochemie</Link>} />
 
-      <section className="grid grid-cols-2 gap-3 sm:grid-cols-4">
-        {[
-          ['/bio/lezen', '📖', 'Lezen'],
-          ['/bio/videos', '▶️', "Video's"],
-          ['/bio/oefenen', '🎯', 'Oefenen'],
-          ['/bio/examen', '📝', 'Examen'],
-          ['/bio/reken', '🧮', 'Rekentrainer'],
-          ['/bio/paden', '🔁', 'Padkaarten'],
-          ['/bio/rapport', '📊', 'Rapport'],
-        ].map(([to, icoon, naam]) => (
-          <Link key={to} to={to} className="card text-center hover:border-teal-500">
-            <span className="block text-2xl">{icoon}</span>
-            <span className="text-sm font-medium">{naam}</span>
-          </Link>
-        ))}
-      </section>
+      <VakTegels vak="biochemie" />
 
-      <section className="grid grid-cols-3 gap-3 text-center">
+      <section className="kerncijfers">
         <div className="card"><p className="text-2xl font-bold">{gestart}</p><p className="text-xs text-slate-500">gestart van {alle.length}</p></div>
         <div className="card"><p className="text-2xl font-bold">{aantalGeleerd(kaarten)}</p><p className="text-xs text-slate-500">in lange termijn</p></div>
         <div className="card"><p className="text-2xl font-bold">{planning.dagenTotExamen}</p><p className="text-xs text-slate-500">dagen tot examen</p></div>

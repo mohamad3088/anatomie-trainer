@@ -1,3 +1,4 @@
+import { PaginaTitel } from '../../../components/Pagina'
 // Leerhulpen met schuifjes (geen examenvragen, geen kaarten): PPV en prevalentie, lead time en length time,
 // persoonsjaren in een open cohort, confounding en misclassificatie. Rekenlogica in ../intuitie.ts.
 import { useState, type ReactNode } from 'react'
@@ -144,7 +145,7 @@ function Misclassificatie() {
 export default function EpiSchuifjes() {
   return (
     <div className="space-y-4">
-      <h1 className="text-2xl font-bold">Leerhulpen met schuifjes</h1>
+      <PaginaTitel>Leerhulpen met schuifjes</PaginaTitel>
       <p className="text-slate-600 dark:text-slate-400">Geen examenvragen: hier zie je wat er gebeurt als je één ding verandert. De getallen zijn verzonnen.</p>
       <Ppv />
       <LeadLength />

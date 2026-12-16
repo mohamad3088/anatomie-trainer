@@ -1,3 +1,5 @@
+import { PaginaTitel } from '../../../components/Pagina'
+import Icoon from '../../../components/Icoon'
 import { useEffect, useRef, useState } from 'react'
 import { Link } from 'react-router-dom'
 import HerhaalVideos from '../../../components/HerhaalVideos'
@@ -174,7 +176,7 @@ export default function AdemExamen() {
         <div className="flex flex-wrap gap-2 pb-14">
           <button className="btn" disabled={i === 0} onClick={() => setI(i - 1)}>← Vorige</button>
           <button className="btn btn-primary" disabled={i === items.length - 1} onClick={() => setI(i + 1)}>Volgende →</button>
-          <button className="btn" onClick={() => setVlag((f) => f.map((x, k) => (k === i ? !x : x)))}>{vlag[i] ? 'Vlag weg' : '🚩 Markeer'}</button>
+          <button className="btn" onClick={() => setVlag((f) => f.map((x, k) => (k === i ? !x : x)))}><Icoon naam="Flag" size={15} />{vlag[i] ? 'Vlag weg' : 'Markeer'}</button>
           {deel === 'mc' && <button className="btn" onClick={() => set({ keuze: null })}>Blanco laten</button>}
         </div>
       </div>
@@ -194,7 +196,7 @@ export default function AdemExamen() {
     )
     return (
       <div className="space-y-4">
-        <h1 className="text-2xl font-bold">Examenrapport</h1>
+        <PaginaTitel>Examenrapport</PaginaTitel>
         <div className="card space-y-1 text-center">
           <p className="text-4xl font-bold">{s.totaal} / 20</p>
           <p className="text-sm text-slate-500">Schatting. Vink bij elke open vraag hieronder af wat je had: de score past zich aan.</p>
@@ -229,7 +231,7 @@ export default function AdemExamen() {
                     {x.vraag.checklist!.map((c, n) => (
                       <label key={c.label} className="flex items-start gap-2"><input type="checkbox" className="mt-1" checked={x.st.check[n]} onChange={() => vink(k, n)} /><span>{plat(c.tekst)}</span></label>
                     ))}
-                    {x.vraag.teControleren && <p className="rounded bg-amber-50 p-2 text-amber-900 dark:bg-amber-900/30 dark:text-amber-100">⚠ {x.vraag.teControleren}</p>}
+                    {x.vraag.teControleren && <p className="rounded bg-amber-50 p-2 text-amber-900 dark:bg-amber-900/30 dark:text-amber-100"><Icoon naam="TriangleAlert" size={16} className="inline-block align-[-0.15em]" /> {x.vraag.teControleren}</p>}
                     {x.vraag.lees && <p><Link className="font-medium text-teal-700 underline dark:text-teal-400" to={`/adem/lezen/${x.vraag.lees.sectie}`}>Lees dit na →</Link></p>}
                   </div>
                 ) : (
@@ -253,7 +255,7 @@ export default function AdemExamen() {
 
   return (
     <div className="space-y-4">
-      <h1 className="text-2xl font-bold">Proefexamen ademhalingsstelsel</h1>
+      <PaginaTitel>Proefexamen ademhalingsstelsel</PaginaTitel>
       <div className="card text-sm">
         <ul className="space-y-1">
           <li><b>Fysiologie (Neyrinck):</b> {AANTAL.mc} meerkeuzevragen (juist +1, fout −1/3, blanco 0) en {AANTAL.fysio} open vragen op {FYSIO_PUNTEN.join(', ')}.</li>

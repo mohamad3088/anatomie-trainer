@@ -1,13 +1,14 @@
 // "Mijn vakken": het startscherm. Per vak wat er vandaag te doen is en hoever je staat.
 import { useEffect, useMemo, useState } from "react";
-import { Link } from "react-router-dom";
+import { Link, useSearchParams } from "react-router-dom";
 import { useApp } from "../state";
 import { useKaarten, vandaagStart } from "../lib/hooks";
 import { planSessie } from "../lib/sessie";
 import { berekenPlanning } from "../lib/planning";
 import type { Vak } from "../lib/vakken";
 import { BUITEN_EXAMEN, kaartId, laadAnki, useBoek } from "../vakken/anatomie/anki";
-import { VAKKEN, type VakInfo } from "../vakken/register";
+import { JAREN, VAKKEN, jaarVan, type VakInfo } from "../vakken/register";
+import Icoon, { type IcoonNaam } from "../components/Icoon";
 import { BIO_SPECS } from "../vakken/biochemie/kaarten";
 import { planBio, useBioInstellingen, useLeesStatus } from "../vakken/biochemie/opslag";
 import { PSY_SPECS } from "../vakken/psychologie/kaarten";
@@ -175,47 +176,186 @@ function VakKaart({ vak }: { vak: VakInfo }) {
   const useStand = STAND[vak.id];
   const s = useStand();
   const procent = s && s.totaal ? Math.round((s.gestart / s.totaal) * 100) : 0;
+  const oefen = vak.paginas.find((p) => p.label === "Oefenen")?.to;
   return (
-    <li data-vak={vak.id} className="card flex flex-col gap-3">
-      <Link to={vak.basis} className="flex items-center gap-3 rounded-lg">
-        <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-teal-100 text-2xl dark:bg-teal-900/50" aria-hidden>{vak.icon}</span>
+    <li data-vak={vak.id} className="card group relative flex flex-col gap-4 !p-5 transition duration-200 hover:border-slate-300 hover:shadow-[var(--shadow-kaart-hover)] dark:hover:border-slate-700">
+      <Link to={vak.basis} className="flex items-start gap-3.5 rounded-xl after:absolute after:inset-0 after:rounded-2xl">
+        <span className="vak-badge h-11 w-11 rounded-xl"><Icoon naam={vak.icon} size={22} /></span>
         <span className="min-w-0 flex-1">
-          <span className="block text-lg font-bold leading-tight">{vak.naam}{vak.jaar && <span className="chip ml-2 align-middle font-normal">{vak.jaar}</span>}</span>
-          <span className="block text-sm text-slate-500 dark:text-slate-400">{vak.uitleg}</span>
+          <span className="block font-display text-[17px] font-bold leading-snug tracking-tight">{vak.naam}</span>
+          <span className="mt-0.5 block text-[13px] leading-snug text-slate-500 dark:text-slate-400">{vak.uitleg}</span>
         </span>
-        <span className="text-slate-400" aria-hidden>›</span>
+        {s && s.dagen !== null && <span className="shrink-0 rounded-full bg-slate-100 px-2 py-0.5 text-[11px] font-semibold tabular-nums text-slate-600 dark:bg-slate-800 dark:text-slate-300" title={`Examen over ${s.dagen} dagen`}>{s.dagen} d</span>}
       </Link>
-      <div>
-        <div className="h-2 overflow-hidden rounded-full bg-slate-100 dark:bg-slate-700" role="progressbar" aria-valuenow={procent} aria-valuemin={0} aria-valuemax={100} aria-label={`Voortgang ${vak.naam}`}>
-          <div className="h-full rounded-full bg-teal-600" style={{ width: `${procent}%` }} />
+      <div className="mt-auto">
+        <div className="mb-1.5 flex items-baseline justify-between text-xs text-slate-500 dark:text-slate-400">
+          <span>{s ? `${s.gestart} van ${s.totaal} gestart` : "Laden…"}</span>
+          <span className="font-semibold tabular-nums text-slate-700 dark:text-slate-200">{s ? `${procent} %` : ""}</span>
         </div>
-        <p className="mt-1 text-xs text-slate-500 dark:text-slate-400">{s ? `${s.gestart} van ${s.totaal} kaarten gestart${s.dagen === null ? "" : ` · examen over ${s.dagen} dagen`}` : "Laden…"}</p>
+        <div className="balk" role="progressbar" aria-valuenow={procent} aria-valuemin={0} aria-valuemax={100} aria-label={`Voortgang ${vak.naam}`}>
+          <div className="vak-balk" style={{ width: `${procent}%` }} />
+        </div>
       </div>
-      <div className="mt-auto flex gap-2">
+      <div className="relative z-10 flex gap-2">
         {vak.id === "anatomie2" ? (
           <Link to={vak.basis} className="btn flex-1">Flashcards openen</Link>
         ) : (<>
-        {s && s.vandaag > 0 ? (
-          <Link to={vak.sessie} className="btn btn-primary flex-1">Start sessie · {s.vandaag}</Link>
-        ) : (
-          <Link to={vak.basis} className="btn flex-1">{s ? "Vandaag klaar 🎉" : "Openen"}</Link>
-        )}
-        <Link to={vak.paginas.find((p) => p.label === "Oefenen")?.to ?? vak.basis} className="btn">Oefenen</Link>
+          {s && s.vandaag > 0 ? (
+            <Link to={vak.sessie} className="btn btn-primary flex-1">Start sessie<span className="rounded-full bg-white/20 px-1.5 text-xs tabular-nums">{s.vandaag}</span></Link>
+          ) : (
+            <Link to={vak.basis} className="btn flex-1">{s ? <><Icoon naam="Check" size={16} className="text-emerald-600" />Vandaag klaar</> : "Openen"}</Link>
+          )}
+          {oefen && <Link to={oefen} className="btn">Oefenen</Link>}
         </>)}
       </div>
     </li>
   );
 }
 
-export default function VakkenPage() {
+/** Eén kaart bovenaan: het vak waar je het laatst mee bezig was. */
+function Verder({ vak }: { vak: VakInfo }) {
+  const useStand = STAND[vak.id];
+  const s = useStand();
+  const teDoen = s && s.vandaag > 0;
   return (
-    <div className="space-y-5">
-      <header>
-        <h1 className="text-2xl font-bold">Mijn vakken</h1>
-        <p className="text-slate-600 dark:text-slate-400">{new Date().toLocaleDateString("nl-BE", { weekday: "long", day: "numeric", month: "long" })}</p>
+    <section data-vak={vak.id} className="card flex flex-col gap-4 !p-5 sm:flex-row sm:items-center" aria-label="Verder waar je gebleven was">
+      <span className="vak-badge h-12 w-12 rounded-2xl"><Icoon naam={vak.icon} size={24} /></span>
+      <div className="min-w-0 flex-1">
+        <p className="text-sm text-slate-500 dark:text-slate-400">Verder waar je gebleven was</p>
+        <p className="font-display text-xl font-bold tracking-tight">{vak.naam}</p>
+        <p className="mt-0.5 text-sm text-slate-500 dark:text-slate-400">{!s ? "Laden…" : teDoen ? `${s.vandaag} kaarten klaar voor vandaag${s.dagen === null ? "" : ` · examen over ${s.dagen} dagen`}` : "Voor vandaag is alles gedaan"}</p>
+      </div>
+      <div className="flex gap-2">
+        <Link to={vak.basis} className="btn">Open vak</Link>
+        {teDoen && vak.id !== "anatomie2" && <Link to={vak.sessie} className="btn btn-primary">Start dagelijkse sessie<Icoon naam="ArrowRight" size={16} /></Link>}
+      </div>
+    </section>
+  );
+}
+
+/** Aanvinken welke vakken je volgt: alleen die staan op het beginscherm en in de zijbalk. */
+function KiesVakken({ gevolgd, zet, klaar }: { gevolgd: string[]; zet: (ids: string[]) => void; klaar: () => void }) {
+  const wissel = (ids: string[], aan: boolean) => zet(VAKKEN.map((v) => v.id as string).filter((id) => (ids.includes(id) ? aan : gevolgd.includes(id))));
+  return (
+    <div className="space-y-6">
+      <header className="flex flex-wrap items-end justify-between gap-3">
+        <div>
+          <p className="kicker">Beginscherm</p>
+          <h1 className="mt-1 text-3xl font-bold">Welke vakken volg je?</h1>
+          <p className="mt-1 text-sm text-slate-600 dark:text-slate-400">Alleen de vakken die je aanvinkt staan op je beginscherm en in de zijbalk. Je voortgang in de andere vakken blijft bewaard.</p>
+        </div>
+        <button className="btn btn-primary" onClick={klaar}><Icoon naam="Check" size={16} />Klaar · {gevolgd.length} {gevolgd.length === 1 ? "vak" : "vakken"}</button>
       </header>
-      <ul className="grid gap-4 sm:grid-cols-2">{VAKKEN.map((v) => <VakKaart key={v.id} vak={v} />)}</ul>
-      <p className="text-sm"><Link className="underline" to="/examen?gecombineerd=1">Gecombineerd examen Anatomie I + Histologie</Link> · <Link className="underline" to="/instellingen">Instellingen en back-up</Link></p>
+      {JAREN.map((jaar) => {
+        const lijst = VAKKEN.filter((v) => jaarVan(v) === jaar);
+        const ids = lijst.map((v) => v.id as string);
+        const alles = ids.every((id) => gevolgd.includes(id));
+        return (
+          <section key={jaar} className="space-y-3" aria-label={jaar}>
+            <div className="flex items-center gap-3">
+              <h2 className="text-lg font-bold">{jaar}</h2>
+              <span className="h-px flex-1 bg-slate-200 dark:bg-slate-800" aria-hidden />
+              <button className="text-sm font-semibold text-teal-700 hover:underline dark:text-teal-300" onClick={() => wissel(ids, !alles)}>{alles ? "Niets van dit jaar" : "Alles van dit jaar"}</button>
+            </div>
+            <ul className="grid gap-3 sm:grid-cols-2 xl:grid-cols-3">
+              {lijst.map((v) => {
+                const aan = gevolgd.includes(v.id);
+                return (
+                  <li key={v.id} data-vak={v.id}>
+                    <button type="button" role="checkbox" aria-checked={aan} onClick={() => wissel([v.id], !aan)}
+                      className={`card flex w-full cursor-pointer items-center gap-3 !p-4 text-left transition ${aan ? "!border-teal-500 ring-2 ring-teal-500/20" : "opacity-70 hover:opacity-100"}`}>
+                      <span className="vak-badge h-10 w-10 rounded-xl"><Icoon naam={v.icon} size={20} /></span>
+                      <span className="min-w-0 flex-1"><span className="block truncate font-semibold">{v.naam}</span><span className="block truncate text-xs text-slate-500 dark:text-slate-400">{v.uitleg}</span></span>
+                      <span className={`flex h-6 w-6 shrink-0 items-center justify-center rounded-full border-2 transition ${aan ? "border-teal-600 bg-teal-600 text-white" : "border-slate-300 text-transparent dark:border-slate-600"}`}><Icoon naam="Check" size={14} /></span>
+                    </button>
+                  </li>
+                );
+              })}
+            </ul>
+          </section>
+        );
+      })}
+    </div>
+  );
+}
+
+const groet = () => { const u = new Date().getHours(); return u < 6 ? "Goedenacht" : u < 12 ? "Goedemorgen" : u < 18 ? "Goedemiddag" : "Goedenavond"; };
+
+const MEER: { to: string; icon: IcoonNaam; titel: string; uitleg: string }[] = [
+  { to: "/analyse", icon: "History", titel: "Oud examen analyse", uitleg: "Wat komt terug op de examens?" },
+  { to: "/examen?gecombineerd=1", icon: "ClipboardCheck", titel: "Gecombineerd examen", uitleg: "Anatomie I + Histologie samen" },
+  { to: "/zoek", icon: "Search", titel: "Zoeken", uitleg: "In alle samenvattingen" },
+  { to: "/instellingen", icon: "Settings", titel: "Instellingen", uitleg: "Thema, account en back-up" },
+];
+
+export default function VakkenPage() {
+  const { inst, setInst, klaar } = useApp();
+  const [params, setParams] = useSearchParams();
+  const kies = params.get("kies") === "1";
+  const alle = VAKKEN.map((v) => v.id as string);
+  const gevolgd = inst.gevolgd ?? alle;
+  const mijn = VAKKEN.filter((v) => gevolgd.includes(v.id));
+  // verder waar je gebleven was (alleen als je dat vak volgt)
+  const laatste = mijn.find((v) => v.id === (typeof localStorage === "undefined" ? null : localStorage.getItem("vak")));
+  if (!klaar) return <p className="text-slate-500">Laden…</p>;
+  if (kies) return <KiesVakken gevolgd={gevolgd} zet={(ids) => void setInst({ gevolgd: ids })} klaar={() => { if (!inst.gevolgd) void setInst({ gevolgd }); setParams({}); }} />;
+  return (
+    <div className="space-y-8">
+      <header className="flex flex-wrap items-end justify-between gap-3">
+        <div>
+          <p className="kicker">{new Date().toLocaleDateString("nl-BE", { weekday: "long", day: "numeric", month: "long" })}</p>
+          <h1 className="mt-1 text-3xl font-bold sm:text-4xl">{groet()}</h1>
+        </div>
+        <Link to="/?kies=1" className="btn"><Icoon naam="SlidersHorizontal" size={16} />Vakken kiezen</Link>
+      </header>
+
+      {laatste && <Verder key={laatste.id} vak={laatste} />}
+
+      {!inst.gevolgd && (
+        <section className="flex flex-col gap-3 rounded-2xl border border-teal-200 bg-teal-50 p-4 dark:border-teal-500/30 dark:bg-teal-500/10 sm:flex-row sm:items-center">
+          <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-teal-600 text-white"><Icoon naam="SlidersHorizontal" size={18} /></span>
+          <p className="min-w-0 flex-1 text-sm"><b>Je ziet nu alle {VAKKEN.length} vakken.</b> Kies de vakken die je dit jaar volgt, dan blijven je beginscherm en de zijbalk overzichtelijk.</p>
+          <div className="flex gap-2">
+            <button className="btn" onClick={() => void setInst({ gevolgd: alle })}>Alles houden</button>
+            <Link to="/?kies=1" className="btn btn-primary">Vakken kiezen</Link>
+          </div>
+        </section>
+      )}
+
+      {mijn.length === 0 && (
+        <section className="card !p-8 text-center">
+          <p className="font-display text-xl font-bold">Je volgt nog geen vakken</p>
+          <p className="mt-1 text-sm text-slate-500 dark:text-slate-400">Vink aan welke vakken je wil zien.</p>
+          <Link to="/?kies=1" className="btn btn-primary mt-4">Vakken kiezen</Link>
+        </section>
+      )}
+
+      {JAREN.map((jaar) => {
+        const lijst = mijn.filter((v) => jaarVan(v) === jaar);
+        if (!lijst.length) return null;
+        return (
+          <section key={jaar} className="space-y-3" aria-label={jaar}>
+            <div className="flex items-baseline gap-3">
+              <h2 className="text-lg font-bold">{jaar}</h2>
+              <span className="text-sm text-slate-500 dark:text-slate-400">{lijst.length} {lijst.length === 1 ? "vak" : "vakken"}</span>
+              <span className="h-px flex-1 self-center bg-slate-200 dark:bg-slate-800" aria-hidden />
+            </div>
+            <ul className="grid gap-4 sm:grid-cols-2 xl:grid-cols-3">{lijst.map((v) => <VakKaart key={v.id} vak={v} />)}</ul>
+          </section>
+        );
+      })}
+
+      <section className="space-y-3" aria-label="Meer">
+        <div className="flex items-baseline gap-3"><h2 className="text-lg font-bold">Meer</h2><span className="h-px flex-1 self-center bg-slate-200 dark:bg-slate-800" aria-hidden /></div>
+        <div className="grid grid-cols-2 gap-3 lg:grid-cols-4">
+          {MEER.map((m) => (
+            <Link key={m.to} to={m.to} className="card flex items-center gap-3 !p-3.5">
+              <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-slate-100 text-slate-700 dark:bg-slate-800 dark:text-slate-200"><Icoon naam={m.icon} size={18} /></span>
+              <span className="min-w-0"><span className="block truncate text-sm font-semibold">{m.titel}</span><span className="block truncate text-xs text-slate-500 dark:text-slate-400">{m.uitleg}</span></span>
+            </Link>
+          ))}
+        </div>
+      </section>
     </div>
   );
 }

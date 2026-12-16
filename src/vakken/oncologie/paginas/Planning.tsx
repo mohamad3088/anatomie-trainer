@@ -1,3 +1,4 @@
+import { PaginaTitel } from '../../../components/Pagina'
 import { Link } from 'react-router-dom'
 import { useKaarten } from '../../../lib/hooks'
 import { berekenPlanning } from '../../../lib/planning'
@@ -18,7 +19,7 @@ export default function OncoPlanning() {
   const p = inst.examendatum ? berekenPlanning(alle.length, gestart, inst.examendatum, inst.startdatum, new Date()) : null
   return (
     <div className="space-y-4">
-      <h1 className="text-2xl font-bold">Planning</h1>
+      <PaginaTitel>Planning</PaginaTitel>
       <div className="grid gap-3 sm:grid-cols-3">
         <label className="text-sm">Examendatum<input type="date" className="input mt-1" value={inst.examendatum} onChange={(e) => setInst({ examendatum: e.target.value })} /></label>
         <label className="text-sm">Startdatum<input type="date" className="input mt-1" value={inst.startdatum} onChange={(e) => setInst({ startdatum: e.target.value })} /></label>

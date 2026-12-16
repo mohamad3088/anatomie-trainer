@@ -1,3 +1,4 @@
+import Icoon from "./Icoon";
 import CelVisueel from "../vakken/celbiologie/ui/Visueel";
 import { Fotos } from "../vakken/histologie/ui/Foto";
 import PsyVisueel from "../vakken/psychologie/ui/Visueel";
@@ -82,9 +83,9 @@ export function VraagInvoer({ vraag, st, set, vergrendeld, ratioCb }: { vraag: V
             const aan = v.vorm === "mc" ? st.keuze === o.id : st.keuzes.includes(o.id);
             return (
               <button key={o.id} disabled={vergrendeld} onClick={() => (v.vorm === "mc" ? set({ keuze: aan ? null : o.id }) : toggle(o.id))}
-                className={`flex items-start gap-3 rounded-lg border px-3 py-2 text-left transition ${aan ? "border-teal-600 bg-teal-50 dark:bg-teal-900/40" : "border-slate-300 dark:border-slate-600 hover:bg-slate-100 dark:hover:bg-slate-700"}`}>
-                <span className="mt-0.5 inline-flex h-5 w-5 shrink-0 items-center justify-center rounded border text-xs">{v.vorm === "mc" ? i + 1 : aan ? "✓" : ""}</span>
-                <span>{o.tekst}</span>
+                className={`flex items-start gap-3 rounded-xl border px-3.5 py-3 text-left transition ${aan ? "border-teal-600 bg-teal-50 ring-1 ring-teal-600 dark:border-teal-400 dark:bg-teal-500/10 dark:ring-teal-400" : "border-slate-200 bg-white hover:border-slate-300 hover:bg-slate-50 dark:border-slate-700 dark:bg-slate-900 dark:hover:border-slate-600 dark:hover:bg-slate-800"} ${vergrendeld ? "cursor-default" : "cursor-pointer"}`}>
+                <span className={`inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-lg text-xs font-bold ${aan ? "bg-teal-600 text-white dark:bg-teal-500" : "bg-slate-100 text-slate-600 dark:bg-slate-800 dark:text-slate-300"}`}>{v.vorm === "mc" ? i + 1 : aan ? "✓" : ""}</span>
+                <span className="min-w-0 flex-1 pt-0.5">{o.tekst}</span>
               </button>
             );
           })}
@@ -111,7 +112,7 @@ export function VraagInvoer({ vraag, st, set, vergrendeld, ratioCb }: { vraag: V
         <ol className="space-y-2">
           {st.volgorde.map((it, i) => (
             <li key={it} draggable={!vergrendeld} onDragStart={() => setSleep(i)} onDragOver={(e) => e.preventDefault()} onDrop={() => { if (sleep != null) { const a = [...st.volgorde]; const [x] = a.splice(sleep, 1); a.splice(i, 0, x); set({ volgorde: a }); setSleep(null); } }}
-              className="flex items-center gap-2 rounded-lg border border-slate-300 dark:border-slate-600 bg-white dark:bg-slate-800 px-3 py-2">
+              className="flex items-center gap-2 rounded-xl border border-slate-200 bg-white px-3 py-2 dark:border-slate-700 dark:bg-slate-900">
               <span className="w-6 text-sm text-slate-500">{i + 1}.</span><span className="flex-1">{it}</span>
               {!vergrendeld && <><button className="btn !px-2 !py-1" onClick={() => verplaats(i, i - 1)} aria-label="Omhoog">↑</button><button className="btn !px-2 !py-1" onClick={() => verplaats(i, i + 1)} aria-label="Omlaag">↓</button></>}
             </li>
@@ -132,7 +133,7 @@ function MatrixInvoer({ vraag, st, set, vergrendeld }: { vraag: Vraag; st: Invoe
       {vraag.matrix!.map((r, i) => {
         const goed = st.matrix[i] === r.juist;
         return (
-          <li key={r.label} className={`rounded-lg border px-3 py-2 ${!vergrendeld ? "border-slate-300 dark:border-slate-600" : goed ? "border-emerald-500 bg-emerald-50 dark:bg-emerald-900/20" : "border-rose-500 bg-rose-50 dark:bg-rose-900/20"}`}>
+          <li key={r.label} className={`rounded-xl border px-3 py-2 ${!vergrendeld ? "border-slate-300 dark:border-slate-600" : goed ? "border-emerald-500 bg-emerald-50 dark:bg-emerald-900/20" : "border-rose-500 bg-rose-50 dark:bg-rose-900/20"}`}>
             <div className="mb-1 text-sm font-medium">{r.label}</div>
             <div className="flex flex-wrap gap-1.5">
               {r.opties.map((o) => (
@@ -164,7 +165,7 @@ export function SerieFeedback({ vraag, teksten }: { vraag: Vraag; teksten: strin
 export function Feedback({ vraag, b, ezel, ctx, gegeven, gekozen }: { vraag: Vraag; b: Beoordeling | null; ezel?: boolean; ctx: Ctx; gegeven?: string; gekozen?: string | null }) {
   const bronLink = vraag.structuurId ? `/structuur/${vraag.structuurId}` : undefined;
   return (
-    <div className="space-y-2 rounded-xl border border-slate-200 bg-white p-3 text-sm dark:border-slate-700 dark:bg-slate-800">
+    <div className={`space-y-2 rounded-2xl border p-4 text-sm ${!b || b.blanco ? "border-slate-200 bg-slate-50 dark:border-slate-800 dark:bg-slate-950/40" : b.oordeel === "juist" ? "border-emerald-200 bg-emerald-50/60 dark:border-emerald-500/30 dark:bg-emerald-500/5" : b.oordeel === "bijna" ? "border-amber-200 bg-amber-50/60 dark:border-amber-500/30 dark:bg-amber-500/5" : "border-rose-200 bg-rose-50/60 dark:border-rose-500/30 dark:bg-rose-500/5"}`}>
       {b && !b.blanco && <p className={`font-semibold ${b.oordeel === "juist" ? "text-emerald-600" : b.oordeel === "bijna" ? "text-amber-600" : "text-rose-600"}`}>{b.oordeel === "juist" ? "Juist!" : b.oordeel === "bijna" ? "Bijna juist" : "Fout"} {b.toelichting && <span className="font-normal">— {b.toelichting}</span>}</p>}
       {b?.blanco && <p className="font-semibold text-slate-500">Blanco</p>}
       {vraag.vorm === "serie" || vraag.vorm === "matrix" ? null : gegeven ? <p className="text-slate-500">Jouw antwoord: {gegeven}</p> : null}
@@ -180,13 +181,13 @@ export function Feedback({ vraag, b, ezel, ctx, gegeven, gekozen }: { vraag: Vra
         </details>
       )}
       {vraag.bsFormule && <div className="overflow-x-auto"><Formule tex={vraag.bsFormule} blok /></div>}
-      {vraag.teControleren && <p className="rounded bg-amber-50 p-2 text-amber-900 dark:bg-amber-900/30 dark:text-amber-100">⚠ Te controleren: {vraag.teControleren}</p>}
-      {vraag.lees && <p><Link className="font-medium text-teal-700 underline dark:text-teal-400" to={`${vraag.lees.basis ?? "/bio"}/lezen/${vraag.lees.sectie}${vraag.lees.zin ? `?zin=${encodeURIComponent(vraag.lees.zin)}` : ""}`}>Lees dit na →</Link></p>}
+      {vraag.teControleren && <p className="rounded bg-amber-50 p-2 text-amber-900 dark:bg-amber-900/30 dark:text-amber-100"><Icoon naam="TriangleAlert" size={16} className="inline-block align-[-0.15em]" /> Te controleren: {vraag.teControleren}</p>}
+      {vraag.lees && <p><Link className="font-medium text-teal-700 underline dark:text-teal-400" to={`${vraag.lees.basis ?? "/bio"}/lezen/${vraag.lees.sectie}${vraag.lees.zin ? `?zin=${encodeURIComponent(vraag.lees.zin)}` : ""}`}>Lees dit na<Icoon naam="ArrowRight" size={14} className="ml-1 inline-block align-[-0.15em]" /></Link></p>}
       {vraag.lees && b && !b.blanco && b.oordeel !== "juist" && <VideoUitleg videos={videosVoorSectie(vraag.lees.sectie)} compact />}
       {vraag.functieTekst && <p><span className="font-medium">Functie/betekenis:</span> {vraag.functieTekst}</p>}
       <p className="text-slate-600 dark:text-slate-400">Bron: {vraag.bron}{bronLink && <> · <Link className="underline" to={bronLink}>structuur bekijken</Link></>}</p>
-      {vraag.letOp?.map((t, i) => <p key={i} className="rounded bg-amber-50 p-2 text-amber-900 dark:bg-amber-900/30 dark:text-amber-100">⚠ Let op: {t}</p>)}
-      {ezel && vraag.ezelsbruggetje && <p className="rounded bg-sky-50 p-2 text-sky-900 dark:bg-sky-900/30 dark:text-sky-100">💡 Ezelsbruggetje: {vraag.ezelsbruggetje}</p>}
+      {vraag.letOp?.map((t, i) => <p key={i} className="rounded bg-amber-50 p-2 text-amber-900 dark:bg-amber-900/30 dark:text-amber-100"><Icoon naam="TriangleAlert" size={16} className="inline-block align-[-0.15em]" /> Let op: {t}</p>)}
+      {ezel && vraag.ezelsbruggetje && <p className="rounded bg-sky-50 p-2 text-sky-900 dark:bg-sky-900/30 dark:text-sky-100"><Icoon naam="Lightbulb" size={16} className="inline-block align-[-0.15em]" /> Ezelsbruggetje: {vraag.ezelsbruggetje}</p>}
       {vraag.verwarIds && vraag.verwarIds.length > 0 && <p className="text-xs text-slate-500">Vaak verward met: {vraag.verwarIds.map((i) => ctx.byId.get(i)?.naam).filter(Boolean).join(", ")}</p>}
     </div>
   );
@@ -262,7 +263,7 @@ export default function VraagRunner({ vraag, ctx, onKlaar, fsrsKnoppen = true, e
         <span className="chip">{v.typeLabel ?? VRAAGTYPE_LABEL[v.type]}</span><span className="chip">{v.hoofdstukLabel ?? v.hoofdstuk}</span>{v.teControleren && <span className="chip !bg-amber-100 !text-amber-900 dark:!bg-amber-900/40 dark:!text-amber-100">te controleren</span>}{label && <span className="chip">{label}</span>}
       </div>
       <div>
-        <h2 className="whitespace-pre-line break-words text-lg font-semibold leading-snug">{v.prompt}</h2>
+        <h2 className="whitespace-pre-line break-words text-lg font-bold leading-snug sm:text-xl">{v.prompt}</h2>
         {v.sub && <p className="mt-1 whitespace-pre-line text-sm text-slate-600 dark:text-slate-400">{v.sub}</p>}
       </div>
       {v.figuur && (
@@ -283,7 +284,7 @@ export default function VraagRunner({ vraag, ctx, onKlaar, fsrsKnoppen = true, e
       {gecheckt && v.vorm === "serie" && <SerieFeedback vraag={v} teksten={st.serie} />}
       {gecheckt && v.ademModel && <AdemModel key={v.kaartId} model={v.ademModel} />}
       {gecheckt && bespreek && (
-        <div className="space-y-1 rounded-xl border border-teal-300 p-3 text-sm dark:border-teal-700">
+        <div className="space-y-1 rounded-2xl border border-teal-200 bg-teal-50/50 p-4 text-sm dark:border-teal-500/30 dark:bg-teal-500/5">
           <p className="font-medium">Vink aan wat je had (eerlijk zijn!):</p>
           {v.checklist!.map((c, i) => (
             <label key={c.label || i} className="flex items-start gap-2"><input type="checkbox" className="mt-1" checked={st.check[i]} onChange={() => set({ check: st.check.map((x, k) => (k === i ? !x : x)) })} /><span>{c.label && <span className="font-medium">{c.label}: </span>}{c.tekst}</span></label>
@@ -296,8 +297,8 @@ export default function VraagRunner({ vraag, ctx, onKlaar, fsrsKnoppen = true, e
       {claudeTekst && <p className="rounded bg-violet-50 p-2 text-sm dark:bg-violet-900/30">{claudeTekst}</p>}
       {bezig && <p className="text-sm text-slate-500">Claude beoordeelt je antwoord…</p>}
       {!gecheckt ? (
-        <div className="flex gap-2">
-          <button className="btn btn-primary" onClick={() => void controleer()} disabled={!kanControleren}>{v.ademModel ? "Toon model" : v.vorm === "kaart" || bespreek ? "Toon antwoord" : "Controleer"}</button>
+        <div className="flex flex-wrap items-center gap-2 border-t border-slate-200 pt-4 dark:border-slate-800">
+          <button className="btn btn-primary !px-6" onClick={() => void controleer()} disabled={!kanControleren}>{v.ademModel ? "Toon model" : v.vorm === "kaart" || bespreek ? "Toon antwoord" : "Controleer"}</button>
           {v.vorm !== "kaart" && v.vorm !== "volgorde" && !bespreek && <button className="btn" onClick={() => { setB({ punten: 0, oordeel: "fout", blanco: true }); setGecheckt(true); }}>Weet ik niet</button>}
           <span className="hidden self-center text-xs text-slate-500 sm:inline">Enter om te controleren</span>
         </div>
@@ -313,7 +314,7 @@ export default function VraagRunner({ vraag, ctx, onKlaar, fsrsKnoppen = true, e
           <p className="text-center text-xs text-slate-500">Sneltoetsen 1–4 · Enter/spatie = voorgestelde keuze</p>
         </div>
       ) : (
-        <button className="btn btn-primary" onClick={() => klaar(suggestie, bNu!)}>Volgende</button>
+        <div className="border-t border-slate-200 pt-4 dark:border-slate-800"><button className="btn btn-primary !px-6" onClick={() => klaar(suggestie, bNu!)}>Volgende<Icoon naam="ArrowRight" size={16} /></button></div>
       )}
     </div>
   );

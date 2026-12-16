@@ -1,3 +1,4 @@
+import { PaginaTitel } from '../../../components/Pagina'
 // Hill en Rothman: de 9 criteria koppelen (kernvraag, lesvoorbeeld, Let op-voorbeelden), koppeloefeningen uit de bank
 // en meerkeuze met taartmodellen.
 import { useMemo, useState } from 'react'
@@ -59,7 +60,7 @@ export default function EpiHill() {
   const sets = BANK.koppel.filter((k) => k.hoofdstuk === 3)
   return (
     <div className="space-y-4">
-      <h1 className="text-2xl font-bold">Hill en Rothman</h1>
+      <PaginaTitel>Hill en Rothman</PaginaTitel>
       <p className="text-slate-600 dark:text-slate-400">Temporaliteit is het enige criterium dat je niet kan missen. Sterkte = één grote ratio; dosis-respons = een gradiënt over meerdere niveaus.</p>
       <Koppelen titel="De 9 criteria: welke kernvraag hoort bij welk criterium?" doelen={doelen} items={KERN} kaartId="ep:gen:hill-koppel" />
       <Koppelen titel="Voorbeelden uit de les en de werkzitting" doelen={doelen} items={VOORBEELDEN} kaartId="ep:gen:hill-koppel" />

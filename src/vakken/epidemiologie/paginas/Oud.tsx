@@ -1,3 +1,4 @@
+import { PaginaTitel } from '../../../components/Pagina'
 // Oude examenvragen (Z2): per deel en herkomst; onzekere antwoorden worden wel geoefend maar tellen nergens mee.
 import { useMemo, useState } from 'react'
 import { shuffle } from '../../../lib/questions'
@@ -24,7 +25,7 @@ export default function EpiOud() {
     )
   return (
     <div className="space-y-4">
-      <h1 className="text-2xl font-bold">Oude examens</h1>
+      <PaginaTitel>Oude examens</PaginaTitel>
       <p className="text-slate-600 dark:text-slate-400">Reconstructies door studenten. De antwoorden zijn beredeneerd uit de samenvatting, geen officiële oplossing. Vragen met een onzeker antwoord kan je oefenen; ze tellen niet mee in het proefexamen of het rapport.</p>
       <div className="card space-y-2">
         {Object.entries(DEEL).map(([d, naam]) => (

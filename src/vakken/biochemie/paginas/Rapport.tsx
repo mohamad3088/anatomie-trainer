@@ -1,3 +1,4 @@
+import { PaginaTitel } from '../../../components/Pagina'
 import { useEffect, useMemo, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { db, type ExamRec, type LogRec } from '../../../lib/db'
@@ -78,7 +79,7 @@ export default function BioRapport() {
 
   return (
     <div className="space-y-5">
-      <h1 className="text-2xl font-bold">Rapport biochemie</h1>
+      <PaginaTitel>Rapport biochemie</PaginaTitel>
 
       <section className="grid grid-cols-2 gap-3 text-center">
         <div className="card">
@@ -151,7 +152,7 @@ export default function BioRapport() {
             {verloop.map((e) => (
               <li key={e.ts} className="flex items-center gap-2">
                 <span className="w-24 shrink-0">{new Date(e.ts).toLocaleDateString('nl-BE')}</span>
-                <span className="h-3 flex-1 overflow-hidden rounded bg-slate-200 dark:bg-slate-700"><span className="block h-full bg-teal-600" style={{ width: `${e.procent}%` }} /></span>
+                <span className="h-3 flex-1 overflow-hidden rounded-full bg-slate-100 dark:bg-slate-800"><span className="block h-full bg-teal-600" style={{ width: `${e.procent}%` }} /></span>
                 <span className="w-16 shrink-0 text-right">{Math.round(e.procent * 2) / 10} / 20</span>
               </li>
             ))}
@@ -168,7 +169,7 @@ export default function BioRapport() {
           return (
             <Link key={h.id} to={`/bio/lezen/${h.secties[0].id}`} className="flex items-center gap-2 text-sm">
               <span className="w-10 shrink-0">{h.id}</span>
-              <span className="relative h-3 flex-1 overflow-hidden rounded bg-slate-200 dark:bg-slate-700">
+              <span className="relative h-3 flex-1 overflow-hidden rounded-full bg-slate-100 dark:bg-slate-800">
                 <span className="absolute inset-y-0 left-0 bg-teal-300" style={{ width: `${(100 * g) / n}%` }} />
                 <span className="absolute inset-y-0 left-0 bg-teal-700" style={{ width: `${(100 * b) / n}%` }} />
               </span>

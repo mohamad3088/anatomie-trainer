@@ -1,3 +1,4 @@
+import { PaginaTitel } from '../../../components/Pagina'
 // Stellingen, misvattingen, flashcards (alleen echt geheugenwerk, eigen FSRS) en koppeloefeningen buiten H3.
 import { useEffect, useMemo, useState } from 'react'
 import { db } from '../../../lib/db'
@@ -76,7 +77,7 @@ export default function EpiStellingen() {
   ]
   return (
     <div className="space-y-4">
-      <h1 className="text-2xl font-bold">Stellingen en geheugenwerk</h1>
+      <PaginaTitel>Stellingen en geheugenwerk</PaginaTitel>
       <div className="flex flex-wrap gap-2" role="tablist">
         {TABS.map(([t, naam, n]) => (
           <button key={t} role="tab" aria-selected={tab === t} className={`btn ${tab === t ? 'btn-primary' : ''}`} onClick={() => { setTab(t); setNr((x) => x + 1) }}>{naam} ({n})</button>

@@ -1,3 +1,5 @@
+import Icoon from '../../../components/Icoon'
+import { PaginaTitel } from '../../../components/Pagina'
 import HerhaalVideos from '../../../components/HerhaalVideos'
 import { useEffect, useRef, useState } from 'react'
 import { Link } from 'react-router-dom'
@@ -110,7 +112,7 @@ export default function BioExamen() {
         <div className="flex flex-wrap gap-2">
           <button className="btn" disabled={i === 0} onClick={() => setI(i - 1)}>← Vorige</button>
           <button className="btn" disabled={i === vragen.length - 1} onClick={() => setI(i + 1)}>Volgende →</button>
-          <button className="btn" onClick={() => setVlag((f) => f.map((x, k) => (k === i ? !x : x)))}>{vlag[i] ? 'Vlag weg' : '🚩 Markeer'}</button>
+          <button className="btn" onClick={() => setVlag((f) => f.map((x, k) => (k === i ? !x : x)))}><Icoon naam="Flag" size={15} />{vlag[i] ? 'Vlag weg' : 'Markeer'}</button>
           <button className="btn" onClick={() => set({ keuze: null })}>Blanco laten</button>
         </div>
       </div>
@@ -139,7 +141,7 @@ export default function BioExamen() {
     )
     return (
       <div className="space-y-4">
-        <h1 className="text-2xl font-bold">Examenrapport</h1>
+        <PaginaTitel>Examenrapport</PaginaTitel>
         <div className="card text-center">
           <p className="text-4xl font-bold">{t.opTwintig} / 20</p>
           <p>{t.punten} / {t.max} punten ({t.procent} %) met giscorrectie</p>
@@ -185,7 +187,7 @@ export default function BioExamen() {
   ]
   return (
     <div className="space-y-4">
-      <h1 className="text-2xl font-bold">Examensimulatie biochemie</h1>
+      <PaginaTitel>Examensimulatie biochemie</PaginaTitel>
       <p className="text-sm text-slate-600 dark:text-slate-400">Meerkeuze met giscorrectie: juist +1, fout −1/(n−1), blanco 0. Geen feedback tijdens het examen; daarna per vraag uitleg en een link naar de tekst.</p>
       <div className="flex flex-wrap gap-2">
         {presets.map(([p, naam, deel]) => <button key={p} className={`btn ${cfg.preset === p ? 'btn-primary' : ''}`} onClick={() => setCfg({ ...cfg, ...deel, preset: p })}>{naam}</button>)}

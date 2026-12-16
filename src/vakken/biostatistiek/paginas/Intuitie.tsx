@@ -1,3 +1,4 @@
+import { PaginaTitel } from '../../../components/Pagina'
 // Vier leerhulpen met schuifjes en eigen SVG-tekeningen. Geen examenvragen en geen herhaalkaarten.
 import { useState } from 'react'
 import Formule from '../../celbiologie/ui/Formule'
@@ -268,7 +269,7 @@ export default function Intuitie() {
   return (
     <div className="space-y-5">
       <header>
-        <h1 className="text-2xl font-bold">Intuïtie: schuif en kijk</h1>
+        <PaginaTitel>Intuïtie: schuif en kijk</PaginaTitel>
         <p className="text-slate-600 dark:text-slate-400">Vier leerhulpen om te zien wat een formule doet. Het zijn geen examenvragen en ze tellen niet mee in je herhaalschema of rapport.</p>
       </header>
       <NSchuif />

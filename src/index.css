@@ -1,95 +1,93 @@
 @import "tailwindcss";
 @custom-variant dark (&:where(.dark, .dark *));
 
-/* Stijl: zachte lavendel-achtergrond, witte afgeronde kaarten met een lichte schaduw en één paarse accentkleur
-   (licht en donker). Alle bestaande klassen blijven werken: "slate" en "teal" zijn hier opnieuw ingekleurd. */
+/* Stijl: zwart en blauw. Rustige, koele achtergrond, witte kaarten met een dunne rand, een zwarte zijbalk en één
+   blauwe accentkleur voor alle vakken (licht en donker). Alle bestaande klassen blijven werken: "slate" (neutraal)
+   en "teal" (= het blauwe accent) zijn hier opnieuw ingekleurd. Elk vak heeft alleen nog een eigen tint voor zijn icoon. */
 @theme {
-  --font-sans: "Inter", ui-sans-serif, system-ui, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-sans: "Inter Variable", "Inter", ui-sans-serif, system-ui, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-display: "Plus Jakarta Sans Variable", "Inter Variable", ui-sans-serif, system-ui, "Segoe UI", sans-serif;
 
-  /* neutraal: koel, met een vleugje paars (donkere tinten = marineblauw) */
-  --color-slate-50: #f6f6fc;
-  --color-slate-100: #eeeef9;
-  --color-slate-200: #e1e1f1;
-  --color-slate-300: #cbcbe2;
-  --color-slate-400: #9d9dbd;
-  --color-slate-500: #6f6f94;
-  --color-slate-600: #55557a;
-  --color-slate-700: #2c2a52;
-  --color-slate-800: #1c1a38;
-  --color-slate-900: #12112a;
-  --color-slate-950: #0b0a1d;
+  /* neutraal: koel grijs dat naar zwart loopt */
+  --color-slate-50: #f5f7fa;
+  --color-slate-100: #edf0f5;
+  --color-slate-200: #e0e4ec;
+  --color-slate-300: #c9cfdb;
+  --color-slate-400: #97a0b3;
+  --color-slate-500: #667085;
+  --color-slate-600: #4a5468;
+  --color-slate-700: #333b4d;
+  --color-slate-800: #1c2230;
+  --color-slate-900: #11151f;
+  --color-slate-950: #090c13;
 
-  /* accent: paars (de oude "teal"-klassen) */
-  --color-teal-50: #f5f3ff;
-  --color-teal-100: #ece9fe;
-  --color-teal-200: #ddd7fd;
-  --color-teal-300: #c3b8fb;
-  --color-teal-400: #a393f8;
-  --color-teal-500: #8573f4;
-  --color-teal-600: #6d5bf0;
-  --color-teal-700: #5b46e0;
-  --color-teal-800: #4a38b8;
-  --color-teal-900: #382d8c;
-  --color-teal-950: #21195a;
+  /* accent: helder blauw (de oude "teal"-klassen) */
+  --color-teal-50: #eef4ff;
+  --color-teal-100: #dce7ff;
+  --color-teal-200: #bfd2ff;
+  --color-teal-300: #93b3ff;
+  --color-teal-400: #6089ff;
+  --color-teal-500: #3b66f8;
+  --color-teal-600: #2449ec;
+  --color-teal-700: #1c38d2;
+  --color-teal-800: #1c30a8;
+  --color-teal-900: #1c2e85;
+  --color-teal-950: #131c52;
 
-  /* afrondingen: ruimer en overal gelijk */
-  --radius-md: 0.75rem;
-  --radius-lg: 0.875rem;
-  --radius-xl: 1.125rem;
-  --radius-2xl: 1.375rem;
-  --radius-3xl: 1.75rem;
+  /* afrondingen: strakker dan vroeger, overal gelijk */
+  --radius-md: 0.5rem;
+  --radius-lg: 0.625rem;
+  --radius-xl: 0.75rem;
+  --radius-2xl: 1rem;
+  --radius-3xl: 1.25rem;
 
-  --shadow-kaart: 0 4px 24px -6px rgb(80 70 170 / 0.14), 0 1px 3px rgb(80 70 170 / 0.06);
-  --shadow-kaart-hover: 0 10px 32px -8px rgb(80 70 170 / 0.24), 0 2px 6px rgb(80 70 170 / 0.08);
+  --shadow-kaart: 0 1px 2px rgb(16 24 40 / 0.05);
+  --shadow-kaart-hover: 0 10px 28px -12px rgb(16 24 40 / 0.22), 0 2px 6px rgb(16 24 40 / 0.05);
 }
 
 html, body, #root { min-height: 100%; }
 body {
-  @apply bg-slate-50 text-slate-900 dark:bg-slate-900 dark:text-slate-100 antialiased;
+  @apply bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100 antialiased;
   -webkit-tap-highlight-color: transparent;
-  background-image:
-    radial-gradient(900px 500px at 8% -8%, rgb(133 115 244 / 0.12), transparent 60%),
-    radial-gradient(700px 420px at 100% 0%, rgb(109 91 240 / 0.07), transparent 60%);
-  background-attachment: fixed;
-}
-.dark body {
-  background-image:
-    radial-gradient(900px 520px at 8% -8%, rgb(109 91 240 / 0.28), transparent 60%),
-    radial-gradient(700px 420px at 100% 0%, rgb(139 92 246 / 0.14), transparent 60%);
+  font-feature-settings: "cv11", "ss01";
 }
 
-.btn { @apply inline-flex min-h-10 cursor-pointer items-center justify-center gap-1 rounded-xl border border-slate-200 bg-white px-4 py-2 text-sm font-medium text-slate-700 shadow-sm transition hover:bg-slate-50 hover:shadow active:scale-[0.98] dark:border-slate-700 dark:bg-slate-800 dark:text-slate-100 dark:hover:bg-slate-700 disabled:cursor-default disabled:opacity-40; }
-.btn-primary { @apply border-transparent bg-teal-700 text-white shadow-md shadow-teal-700/30 hover:bg-teal-800 hover:shadow-lg dark:bg-teal-600 dark:text-white dark:hover:bg-teal-500; background-image: linear-gradient(135deg, #6d5bf0, #8b5cf6); }
-.btn-primary:hover { background-image: linear-gradient(135deg, #5b46e0, #7c4df0); }
-.card { @apply rounded-3xl border border-slate-200/70 bg-white p-4 dark:border-slate-700/70 dark:bg-slate-800/90; box-shadow: var(--shadow-kaart); }
-a.card { @apply transition hover:-translate-y-0.5; }
+/* ---------- Bouwstenen ---------- */
+.btn { @apply inline-flex min-h-10 cursor-pointer items-center justify-center gap-1.5 rounded-xl border border-slate-200 bg-white px-4 py-2 text-sm font-semibold text-slate-800 transition hover:border-slate-300 hover:bg-slate-50 active:scale-[0.98] dark:border-slate-700 dark:bg-slate-800 dark:text-slate-100 dark:hover:border-slate-600 dark:hover:bg-slate-700 disabled:cursor-default disabled:opacity-40; box-shadow: var(--shadow-kaart); }
+.btn-primary { @apply border-transparent bg-teal-600 text-white hover:border-transparent hover:bg-teal-700 dark:border-transparent dark:bg-teal-600 dark:text-white dark:hover:bg-teal-500; box-shadow: 0 1px 2px rgb(36 73 236 / 0.3), inset 0 1px 0 rgb(255 255 255 / 0.14); }
+.card { @apply rounded-2xl border border-slate-200 bg-white p-4 dark:border-slate-800 dark:bg-slate-900; box-shadow: var(--shadow-kaart); }
+a.card { @apply transition duration-200 hover:-translate-y-0.5 hover:border-teal-300 dark:hover:border-teal-700; }
 a.card:hover { box-shadow: var(--shadow-kaart-hover); }
-.input { @apply w-full rounded-xl border border-slate-300 bg-white px-3 py-2 dark:border-slate-600 dark:bg-slate-900; }
+.input { @apply w-full rounded-xl border border-slate-300 bg-white px-3 py-2 dark:border-slate-700 dark:bg-slate-950; }
 .input:focus, :where(input, select, textarea):focus { @apply border-teal-500; }
-.chip { @apply inline-block rounded-full bg-teal-100 px-2 py-0.5 text-xs text-teal-800 dark:bg-teal-900/60 dark:text-teal-100; }
+.chip { @apply inline-block rounded-full bg-teal-50 px-2.5 py-0.5 text-xs font-medium text-teal-700 ring-1 ring-inset ring-teal-600/15 dark:bg-teal-500/15 dark:text-teal-200 dark:ring-teal-400/20; }
 :where(a, button, input, select, summary, textarea):focus-visible { @apply outline-2 outline-offset-2 outline-teal-500; }
 
-/* Typografie: rustige hiërarchie met strakke koppen */
-h1, h2, h3 { @apply tracking-tight; }
-h1 { @apply font-extrabold; }
+/* klein opschrift boven een titel of blok */
+.kicker { @apply text-[11px] font-semibold uppercase tracking-[0.14em] text-slate-500 dark:text-slate-400; }
+
+/* ---------- Typografie ---------- */
+h1, h2, h3 { @apply tracking-tight; font-family: var(--font-display); }
+h1 { @apply font-extrabold; letter-spacing: -0.025em; }
 h2, h3 { @apply font-bold; }
 h1, h2 { text-wrap: balance; }
 p, li { text-wrap: pretty; }
-::selection { background: rgb(133 115 244 / 0.28); }
+.font-display { font-family: var(--font-display); }
+::selection { background: rgb(59 102 248 / 0.25); }
 a { transition: color .15s ease; }
 
-/* Samenvouwbare blokken (<details>): zacht, met een paars pijltje */
+/* Samenvouwbare blokken (<details>) */
 details > summary { @apply rounded-lg transition; }
-summary::marker { color: #8573f4; }
+summary::marker { color: #3b66f8; }
 details > summary:hover { @apply text-teal-700 dark:text-teal-300; }
 
 /* Tabellen en formuliervelden */
 table { @apply border-collapse; }
-th { @apply bg-teal-50 text-left font-semibold text-slate-700 dark:bg-slate-700/50 dark:text-slate-100; }
+th { @apply bg-slate-100 text-left font-semibold text-slate-700 dark:bg-slate-800 dark:text-slate-100; }
 td, th { @apply border-slate-200 dark:border-slate-700; }
-input[type="checkbox"], input[type="radio"], input[type="range"] { accent-color: #6d5bf0; }
+input[type="checkbox"], input[type="radio"], input[type="range"] { accent-color: #2449ec; }
 select, input:not([type="checkbox"]):not([type="radio"]):not([type="range"]), textarea { @apply rounded-xl; }
-progress { accent-color: #6d5bf0; }
+progress { accent-color: #2449ec; }
 
 /* Pagina's komen zacht binnen; wie minder beweging wil, krijgt die niet */
 @keyframes opkomen { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
@@ -100,99 +98,80 @@ main > * { animation: opkomen .32s cubic-bezier(.2, .7, .2, 1) both; }
 }
 
 /* Dunne, rustige scrollbalken */
-* { scrollbar-width: thin; scrollbar-color: rgb(157 157 189 / 0.5) transparent; }
+* { scrollbar-width: thin; scrollbar-color: rgb(151 160 179 / 0.45) transparent; }
 
-/* Nier en urinewegen heeft een eigen, blauw accent; de andere vakken blijven paars */
-[data-vak="nefro"] {
-  --color-teal-50: #eff6ff;
-  --color-teal-100: #dbeafe;
-  --color-teal-200: #bfdbfe;
-  --color-teal-300: #93c5fd;
-  --color-teal-400: #60a5fa;
-  --color-teal-500: #3b82f6;
-  --color-teal-600: #2563eb;
-  --color-teal-700: #1d4ed8;
-  --color-teal-800: #1e40af;
-  --color-teal-900: #1e3a8a;
-  --color-teal-950: #172554;
-}
-[data-vak="nefro"] .btn-primary { background-image: linear-gradient(135deg, #2563eb, #0ea5e9); }
-[data-vak="nefro"] .btn-primary:hover { background-image: linear-gradient(135deg, #1d4ed8, #0284c7); }
-[data-vak="nefro"] summary::marker { color: #3b82f6; }
-[data-vak="nefro"] input[type="checkbox"], [data-vak="nefro"] input[type="radio"] { accent-color: #2563eb; }
+/* ---------- Zijbalk: wit in de lichte modus, zwart in de donkere ---------- */
+.zijbalk { --zb-bg: #ffffff; --zb-tekst: #4a5468; --zb-sterk: #11151f; --zb-zacht: #97a0b3; --zb-hover: #edf0f5; --zb-rand: #e0e4ec; --zb-actief: #eef4ff; --zb-actief-tekst: #1c38d2; --zb-streep: #2449ec;
+  background: var(--zb-bg); color: var(--zb-tekst); border-color: var(--zb-rand); }
+.dark .zijbalk { --zb-bg: #090c13; --zb-tekst: #aab2c5; --zb-sterk: #ffffff; --zb-zacht: #5d667b; --zb-hover: rgb(255 255 255 / 0.06); --zb-rand: rgb(255 255 255 / 0.1); --zb-actief: rgb(59 102 248 / 0.2); --zb-actief-tekst: #ffffff; --zb-streep: #6089ff; scrollbar-color: rgb(255 255 255 / 0.14) transparent; }
+.zijbalk-regel { @apply flex min-h-9 items-center gap-3 rounded-lg px-3 py-1.5 text-sm transition; color: var(--zb-tekst); }
+.zijbalk-regel:hover { background: var(--zb-hover); color: var(--zb-sterk); }
+.zijbalk-regel[aria-current="page"], .zijbalk-regel.actief { background: var(--zb-actief); color: var(--zb-actief-tekst); font-weight: 600; box-shadow: inset 2px 0 0 var(--zb-streep); }
+.zijbalk-kop { @apply px-3 pb-1 pt-4 text-[10.5px] font-semibold uppercase tracking-[0.14em]; color: var(--zb-zacht); }
+.zb-sterk { color: var(--zb-sterk); }
+.zb-zacht { color: var(--zb-zacht); }
+.zb-rand { border-color: var(--zb-rand); }
+.zb-vak { border: 1px solid var(--zb-rand); color: var(--zb-sterk); }
+.zb-vak:hover { background: var(--zb-hover); }
 
-/* Ademhalingsstelsel: ook blauw */
-[data-vak="adem"] {
-  --color-teal-50: #eff6ff;
-  --color-teal-100: #dbeafe;
-  --color-teal-200: #bfdbfe;
-  --color-teal-300: #93c5fd;
-  --color-teal-400: #60a5fa;
-  --color-teal-500: #3b82f6;
-  --color-teal-600: #2563eb;
-  --color-teal-700: #1d4ed8;
-  --color-teal-800: #1e40af;
-  --color-teal-900: #1e3a8a;
-  --color-teal-950: #172554;
-}
-[data-vak="adem"] .btn-primary { background-image: linear-gradient(135deg, #2563eb, #0ea5e9); }
-[data-vak="adem"] .btn-primary:hover { background-image: linear-gradient(135deg, #1d4ed8, #0284c7); }
-[data-vak="adem"] summary::marker { color: #3b82f6; }
-[data-vak="adem"] input[type="checkbox"], [data-vak="adem"] input[type="radio"] { accent-color: #2563eb; }
+/* ---------- Vakicoon: de enige plaats waar een vak een eigen tint heeft ---------- */
+.vak-badge { @apply inline-flex shrink-0 items-center justify-center; color: var(--vak, #2449ec); background: color-mix(in srgb, var(--vak, #2449ec) 12%, transparent); }
+.dark .vak-badge { color: var(--vak-licht, #93b3ff); background: color-mix(in srgb, var(--vak-licht, #93b3ff) 16%, transparent); }
+.vak-balk { background: var(--vak, #2449ec); }
+.dark .vak-balk { background: var(--vak-licht, #6089ff); }
+[data-vak="anatomie"] { --vak: #2563eb; --vak-licht: #7aa5ff; }
+[data-vak="anatomie2"] { --vak: #0891b2; --vak-licht: #4fd1e8; }
+[data-vak="histologie"] { --vak: #c026d3; --vak-licht: #e79cf2; }
+[data-vak="biochemie"] { --vak: #ea580c; --vak-licht: #fca468; }
+[data-vak="celbiologie"] { --vak: #0d9488; --vak-licht: #4fd6c5; }
+[data-vak="psychologie"] { --vak: #7c3aed; --vak-licht: #b79cfb; }
+[data-vak="nefro"] { --vak: #d97706; --vak-licht: #fbc04a; }
+[data-vak="adem"] { --vak: #0284c7; --vak-licht: #5cc4f6; }
+[data-vak="biostatistiek"] { --vak: #4f46e5; --vak-licht: #9aa3fb; }
+[data-vak="oncologie"] { --vak: #e11d48; --vak-licht: #fb8196; }
+[data-vak="epidemiologie"] { --vak: #16a34a; --vak-licht: #5fdc8d; }
 
-/* Biostatistiek: ook blauw */
-[data-vak="biostatistiek"] {
-  --color-teal-50: #eff6ff;
-  --color-teal-100: #dbeafe;
-  --color-teal-200: #bfdbfe;
-  --color-teal-300: #93c5fd;
-  --color-teal-400: #60a5fa;
-  --color-teal-500: #3b82f6;
-  --color-teal-600: #2563eb;
-  --color-teal-700: #1d4ed8;
-  --color-teal-800: #1e40af;
-  --color-teal-900: #1e3a8a;
-  --color-teal-950: #172554;
+/* ---------- Blikvanger (dagelijkse sessie): lichtblauw in de lichte modus, zwart met blauwe gloed in de donkere ---------- */
+.hero {
+  @apply relative overflow-hidden rounded-3xl border border-teal-200/80 text-slate-900;
+  --h-zacht: #4a5468; --h-pil: rgb(36 73 236 / 0.08); --h-pil-tekst: #333b4d; --h-rand: rgb(36 73 236 / 0.14);
+  background:
+    radial-gradient(80% 140% at 100% 0%, rgb(59 102 248 / 0.16) 0%, rgb(59 102 248 / 0) 60%),
+    linear-gradient(180deg, #ffffff, #f3f7ff);
+  box-shadow: var(--shadow-kaart);
 }
-[data-vak="biostatistiek"] .btn-primary { background-image: linear-gradient(135deg, #2563eb, #0ea5e9); }
-[data-vak="biostatistiek"] .btn-primary:hover { background-image: linear-gradient(135deg, #1d4ed8, #0284c7); }
-[data-vak="biostatistiek"] summary::marker { color: #3b82f6; }
-[data-vak="biostatistiek"] input[type="checkbox"], [data-vak="biostatistiek"] input[type="radio"] { accent-color: #2563eb; }
+.dark .hero {
+  @apply border-transparent text-white;
+  --h-zacht: rgb(255 255 255 / 0.72); --h-pil: rgb(255 255 255 / 0.1); --h-pil-tekst: rgb(255 255 255 / 0.85); --h-rand: rgb(255 255 255 / 0.1);
+  background:
+    radial-gradient(90% 150% at 100% 0%, rgb(36 73 236 / 0.95) 0%, rgb(36 73 236 / 0) 60%),
+    radial-gradient(70% 120% at 0% 100%, rgb(96 137 255 / 0.22) 0%, rgb(96 137 255 / 0) 60%),
+    #0b0f1c;
+  box-shadow: 0 18px 40px -22px rgb(36 73 236 / 0.55), inset 0 0 0 1px rgb(255 255 255 / 0.06);
+}
+.hero .kicker, .hero-zacht { color: var(--h-zacht); }
+.hero-rand { border-color: var(--h-rand); }
+.hero-knop { @apply inline-flex min-h-12 shrink-0 cursor-pointer items-center justify-center gap-2 rounded-xl bg-teal-600 px-6 py-3 text-base font-bold text-white transition hover:bg-teal-700 active:scale-[0.98]; box-shadow: 0 8px 20px -10px rgb(36 73 236 / 0.7); }
+.dark .hero-knop { @apply bg-white text-slate-900 hover:bg-teal-50; box-shadow: 0 8px 24px -10px rgb(0 0 0 / 0.6); }
+.hero-pil { @apply inline-flex items-center gap-1.5 rounded-full px-2.5 py-1 text-xs font-medium; background: var(--h-pil); color: var(--h-pil-tekst); }
+.hero-pil b { @apply font-bold tabular-nums; }
 
-/* Oncologie: rozerood */
-[data-vak="oncologie"] {
-  --color-teal-50: #fff1f2;
-  --color-teal-100: #ffe4e6;
-  --color-teal-200: #fecdd3;
-  --color-teal-300: #fda4af;
-  --color-teal-400: #fb7185;
-  --color-teal-500: #f43f5e;
-  --color-teal-600: #e11d48;
-  --color-teal-700: #be123c;
-  --color-teal-800: #9f1239;
-  --color-teal-900: #881337;
-  --color-teal-950: #4c0519;
-}
-[data-vak="oncologie"] .btn-primary { background-image: linear-gradient(135deg, #e11d48, #f97316); }
-[data-vak="oncologie"] .btn-primary:hover { background-image: linear-gradient(135deg, #be123c, #ea580c); }
-[data-vak="oncologie"] summary::marker { color: #f43f5e; }
-[data-vak="oncologie"] input[type="checkbox"], [data-vak="oncologie"] input[type="radio"] { accent-color: #e11d48; }
+/* ---------- Kerncijfers op de startpagina van een vak ---------- */
+.kerncijfers { @apply grid grid-cols-3 gap-3; }
+.kerncijfers > .card { @apply px-4 py-3 text-left; }
+.kerncijfers > .card > p:first-child { @apply text-2xl font-extrabold tabular-nums tracking-tight sm:text-3xl; font-family: var(--font-display); }
+.kerncijfers > .card > p:last-child { @apply mt-0.5 text-xs text-slate-500 dark:text-slate-400; }
 
-/* Epidemiologie: groen */
-[data-vak="epidemiologie"] {
-  --color-teal-50: #ecfdf5;
-  --color-teal-100: #d1fae5;
-  --color-teal-200: #a7f3d0;
-  --color-teal-300: #6ee7b7;
-  --color-teal-400: #34d399;
-  --color-teal-500: #10b981;
-  --color-teal-600: #059669;
-  --color-teal-700: #047857;
-  --color-teal-800: #065f46;
-  --color-teal-900: #064e3b;
-  --color-teal-950: #022c22;
-}
-[data-vak="epidemiologie"] .btn-primary { background-image: linear-gradient(135deg, #059669, #0d9488); }
-[data-vak="epidemiologie"] .btn-primary:hover { background-image: linear-gradient(135deg, #047857, #0f766e); }
-[data-vak="epidemiologie"] summary::marker { color: #10b981; }
-[data-vak="epidemiologie"] input[type="checkbox"], [data-vak="epidemiologie"] input[type="radio"] { accent-color: #059669; }
+/* voortgangsbalk */
+.balk { @apply h-1.5 overflow-hidden rounded-full bg-slate-100 dark:bg-slate-800; }
+.balk > div { @apply h-full rounded-full; }
+
+/* ---------- Lezen: hoofdstukken als blokken ---------- */
+.hoofdstukken { @apply grid items-start gap-4; grid-template-columns: repeat(auto-fill, minmax(min(100%, 18rem), 1fr)); }
+.balk-dubbel { @apply relative h-2 overflow-hidden rounded-full bg-slate-100 dark:bg-slate-800; }
+.balk-dubbel > div { @apply absolute inset-y-0 left-0 rounded-full transition-[width] duration-500; }
+
+/* ---------- Tabbladen (hoofdstukken bij video's, jaren) ---------- */
+.tabs { @apply flex gap-1 overflow-x-auto border-b border-slate-200 dark:border-slate-800; scrollbar-width: none; }
+.tab { @apply -mb-px shrink-0 cursor-pointer whitespace-nowrap border-b-2 border-transparent px-3 py-2.5 text-sm font-medium text-slate-500 transition hover:text-slate-900 dark:text-slate-400 dark:hover:text-white; }
+.tab[aria-selected="true"] { @apply border-teal-600 font-semibold text-teal-700 dark:border-teal-400 dark:text-teal-300; }

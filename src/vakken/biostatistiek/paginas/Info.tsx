@@ -1,3 +1,4 @@
+import { PaginaTitel } from '../../../components/Pagina'
 // Eerlijk over de bronnen: wat beredeneerd is, wat onzeker is en wat niet verwerkt werd.
 import { Link } from 'react-router-dom'
 import { HOOFDSTUKKEN } from '../inhoud'
@@ -9,7 +10,7 @@ export default function BiostatInfo() {
   const nietVerwerkt = HOOFDSTUKKEN.find((h) => h.id === 'BS15')!
   return (
     <div className="space-y-5">
-      <h1 className="text-2xl font-bold">Over deze inhoud</h1>
+      <PaginaTitel>Over deze inhoud</PaginaTitel>
       <section className="card space-y-2 text-sm">
         <h2 className="font-semibold">De antwoorden zijn geen officiële oplossing</h2>
         <p>Van de oude examens bestaan alleen reconstructies door studenten, zonder verbetersleutel. De juiste antwoorden hier zijn <b>beredeneerd</b> uit de samenvatting en de slides. Bij elke vraag staat de bron; twijfel je, lees de sectie na.</p>

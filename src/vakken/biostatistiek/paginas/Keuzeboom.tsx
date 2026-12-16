@@ -1,3 +1,5 @@
+import { PaginaTitel } from '../../../components/Pagina'
+import { StopKnop } from '../../../components/Oefen'
 // Beslisboom-trainer: eerst de drie assen, dan de techniek. Wat je mist wordt per as bijgehouden.
 import { useState } from 'react'
 import { Link } from 'react-router-dom'
@@ -40,7 +42,7 @@ export default function BiostatKeuzeboom() {
     return (
       <div className="space-y-3">
         <div className="flex flex-wrap items-center justify-between gap-2 text-sm">
-          <button className="btn !py-1" onClick={() => setHuidig(null)}>← Stoppen</button>
+          <StopKnop onClick={() => setHuidig(null)} />
           <span>{stand.juist} van {stand.totaal} helemaal juist</span>
         </div>
         {Object.keys(stand.gemist).length > 0 && (
@@ -52,7 +54,7 @@ export default function BiostatKeuzeboom() {
 
   return (
     <div className="space-y-4">
-      <h1 className="text-2xl font-bold">Keuzeboom: welke techniek?</h1>
+      <PaginaTitel>Keuzeboom: welke techniek?</PaginaTitel>
       <p className="text-slate-600 dark:text-slate-400">Elke situatie ontleed je in drie assen voor je de techniek kiest. Mis je er een, dan zie je precies waar je redenering breekt.</p>
       <ol className="card list-decimal space-y-1 !pl-9 text-sm">
         <li><b>Type uitkomst:</b> continu, binair of categorisch, tijd tot een gebeurtenis, of een telling.</li>

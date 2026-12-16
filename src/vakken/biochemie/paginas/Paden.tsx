@@ -1,3 +1,4 @@
+import { PaginaTitel } from '../../../components/Pagina'
 import { useMemo, useState } from 'react'
 import { Link } from 'react-router-dom'
 import SessieRunner from '../../../components/SessieRunner'
@@ -100,7 +101,7 @@ export default function Padkaarten() {
 
   return (
     <div className="space-y-5">
-      <h1 className="text-2xl font-bold">Padkaarten</h1>
+      <PaginaTitel>Padkaarten</PaginaTitel>
       <div className="flex flex-wrap gap-2">
         {PADEN.map((p) => <button key={p.id} className={`btn !py-1 ${p.id === id ? 'btn-primary' : ''}`} onClick={() => setId(p.id)}>{p.naam}</button>)}
       </div>

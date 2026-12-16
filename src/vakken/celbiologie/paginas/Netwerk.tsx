@@ -1,3 +1,4 @@
+import { PaginaTitel } from '../../../components/Pagina'
 // Verken de signaalroutes: kies een ingreep en zie wat er stroomafwaarts verandert.
 import { useState } from 'react'
 import { Link } from 'react-router-dom'
@@ -20,7 +21,7 @@ export default function Netwerk() {
 
   return (
     <div className="space-y-4">
-      <h1 className="text-2xl font-bold">Signaalnetwerk</h1>
+      <PaginaTitel>Signaalnetwerk</PaginaTitel>
       <select className="input" aria-label="Route" value={id} onChange={(e) => { setId(e.target.value); setKeuze(null) }}>
         {MODULES.map((x) => <option key={x.id} value={x.id}>{x.titel}</option>)}
       </select>
@@ -29,7 +30,7 @@ export default function Netwerk() {
       <div className="flex flex-wrap gap-2">
         {m.ingrepen.map((i) => (
           <button key={i.naam} className={`rounded-full border px-3 py-1 text-sm ${keuze?.naam === i.naam ? 'border-teal-600 bg-teal-600 text-white' : 'border-slate-300 dark:border-slate-600'}`} onClick={() => setKeuze(keuze?.naam === i.naam ? null : i)}>
-            {i.mutatie ? '🧬 ' : '💊 '}{i.naam}
+            {i.naam}
           </button>
         ))}
       </div>

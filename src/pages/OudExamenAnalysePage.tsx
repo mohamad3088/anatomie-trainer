@@ -358,13 +358,43 @@ function VakSectie({ id }: { id: string }) {
 }
 
 export default function OudExamenAnalysePage() {
-  const [gekozen, setGekozen] = useState(data.vakken[0].id);
+  const [gekozenId, setGekozen] = useState(data.vakken[0].id);
+  // welke vakken je op deze pagina wil zien (per toestel bewaard); leeg = alles
+  const [toon, setToon] = useState<string[]>(() => { try { const t = JSON.parse(localStorage.getItem("analyse:vakken") ?? "[]"); return Array.isArray(t) ? t.filter((x) => data.vakken.some((v) => v.id === x)) : []; } catch { return []; } });
+  const [kiezen, setKiezen] = useState(false);
+  const zetToon = (t: string[]) => { const n = t.length === data.vakken.length ? [] : t; setToon(n); try { localStorage.setItem("analyse:vakken", JSON.stringify(n)); } catch { /* geen opslag */ } };
+  const zichtbaar = (id: string) => !toon.length || toon.includes(id);
+  const vakken = data.vakken.filter((v) => zichtbaar(v.id));
+  const gekozen = zichtbaar(gekozenId) ? gekozenId : vakken[0].id;
+  const wissel = (id: string) => zetToon(zichtbaar(id) ? (toon.length ? toon : data.vakken.map((v) => v.id)).filter((x) => x !== id) : [...toon, id]);
   const weggelaten = data.vakken.filter((v) => v.weggelaten).map((v) => `${v.naam}: ${v.weggelaten}.`).join(" ");
-  const groepen = [...new Set(data.vakken.map((v) => v.groep ?? ""))];
+  const alleGroepen = [...new Set(data.vakken.map((v) => v.groep ?? ""))];
+  const groepen = [...new Set(vakken.map((v) => v.groep ?? ""))];
   return (
     <div className="rx-page">
       <h2 className="rx-title">Oud examen analyse</h2>
       <p className="rx-lead">Hoeveel van elk examen al eerder gevraagd werd, volgens de examenreconstructies: letterlijk dezelfde vraag, of hetzelfde concept in een andere vraag. Per vak, per examen en per partim.</p>
+
+      <div className="rx-card rx-kies">
+        <div className="rx-kies-kop">
+          <p className="rx-note"><b>Vakken op deze pagina:</b> {toon.length ? `${vakken.length} van ${data.vakken.length}` : `alle ${data.vakken.length}`}</p>
+          <button type="button" className="rx-tab" aria-expanded={kiezen} onClick={() => setKiezen(!kiezen)}>{kiezen ? "Klaar" : "Vakken kiezen"}</button>
+        </div>
+        {kiezen && (
+          <div className="rx-kies-lijst">
+            {alleGroepen.map((g) => (
+              <div key={g} className="rx-tabgroep" role="group" aria-label={g || "Vakken"}>
+                {g && <span className="rx-groep">{g}</span>}
+                {data.vakken.filter((v) => (v.groep ?? "") === g).map((v) => {
+                  const aan = zichtbaar(v.id);
+                  return <label key={v.id} className="rx-kies-vak"><input type="checkbox" checked={aan} disabled={aan && vakken.length === 1} onChange={() => wissel(v.id)} />{v.naam}</label>;
+                })}
+              </div>
+            ))}
+            {toon.length > 0 && <button type="button" className="rx-link" onClick={() => zetToon([])}>Alle vakken tonen</button>}
+          </div>
+        )}
+      </div>
 
       <div className="rx-card rx-overzicht">
         <h3>Alle vakken naast elkaar</h3>
@@ -373,7 +403,7 @@ export default function OudExamenAnalysePage() {
           <table className="rx-table">
             <thead><tr><th className="rx-narrow-hide">Jaar</th><th>Vak</th><th className="num">Letterlijk %</th><th className="num">Concept %</th><th className="num">Totaal %</th><th className="num rx-narrow-hide">Recentste examen %</th><th className="num rx-narrow-hide">Examens</th></tr></thead>
             <tbody>
-              {data.kerncijfers.map((r) => (
+              {data.kerncijfers.filter((r) => vakken.some((v) => v.naam === r.vak_naam || v.id === r.vak)).map((r) => (
                 <tr key={r.vak}>
                   <td className="rx-groep rx-narrow-hide">{r.groep}</td>
                   <td><button type="button" className="rx-link" onClick={() => setGekozen(r.vak)}>{r.vak_naam}</button></td>
@@ -391,7 +421,7 @@ export default function OudExamenAnalysePage() {
         {groepen.map((g) => (
           <div key={g} className="rx-tabgroep" role="group" aria-label={g || "Vakken"}>
             {g && <span className="rx-groep">{g}</span>}
-            {data.vakken.filter((v) => (v.groep ?? "") === g).map((v) => (
+            {vakken.filter((v) => (v.groep ?? "") === g).map((v) => (
               <button key={v.id} className="rx-tab" type="button" role="tab" aria-selected={v.id === gekozen} onClick={() => setGekozen(v.id)}>{v.id === "bcmb" ? "BC&MB" : v.kort}</button>
             ))}
           </div>

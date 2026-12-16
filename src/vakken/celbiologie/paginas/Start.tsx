@@ -1,6 +1,8 @@
+import Icoon from '../../../components/Icoon'
 import { useMemo } from 'react'
-import { Link, useNavigate } from 'react-router-dom'
+import { Link } from 'react-router-dom'
 import Inklapbaar from '../../../components/Inklapbaar'
+import { SessieKaart, VakKop, VakTegels } from '../../../components/VakStart'
 import { useKaarten } from '../../../lib/hooks'
 import { berekenPlanning } from '../../../lib/planning'
 import { schatMinuten } from '../../../lib/sessie'
@@ -8,22 +10,7 @@ import { HOOFDSTUKKEN } from '../inhoud'
 import { CEL_SPECS } from '../kaarten'
 import { planCel, useCelInstellingen } from '../opslag'
 
-const TEGELS = [
-  ['/cel/lezen', '📖', 'Lezen'],
-  ['/cel/videos', '▶️', "Video's"],
-  ['/cel/oefenen', '🎯', 'Oefenen'],
-  ['/cel/examen', '📝', 'Examen'],
-  ['/cel/trainer', '🧮', 'Trainers'],
-  ['/cel/rekenaar', '🧫', 'Membraanrekenaar'],
-  ['/cel/topologie', '🧬', 'Topologie en route'],
-  ['/cel/vergelijk', '⚖️', 'Vergelijken'],
-  ['/cel/netwerk', '🔀', 'Signaalnetwerk'],
-  ['/cel/casussen', '🩺', 'Werkzittingen'],
-  ['/cel/rapport', '📊', 'Rapport'],
-]
-
 export default function CelStart() {
-  const nav = useNavigate()
   const { kaarten, map, klaar } = useKaarten(0, 'celbiologie')
   const [inst, setInst, instKlaar] = useCelInstellingen()
   const plan = useMemo(() => (klaar && instKlaar ? planCel(inst, map) : null), [klaar, instKlaar, kaarten, inst])
@@ -38,35 +25,13 @@ export default function CelStart() {
   const alleCodes = HOOFDSTUKKEN.map((h) => h.id)
   return (
     <div className="space-y-5">
-      <header>
-        <h1 className="text-2xl font-bold">Celbiologie</h1>
-        <p className="text-slate-600 dark:text-slate-400">50 meerkeuzevragen met giscorrectie: oefenen tot je elke variant herkent.</p>
-      </header>
+      <VakKop vak="celbiologie" titel="Celbiologie">50 meerkeuzevragen met giscorrectie: oefenen tot je elke variant herkent.</VakKop>
 
-      <section className="card space-y-3 text-center">
-        {totaal ? (
-          <>
-            <p className="text-5xl font-bold">{totaal}</p>
-            <p>vragen · ongeveer <b>{schatMinuten(totaal)} min</b></p>
-            <p className="text-sm text-slate-600 dark:text-slate-400">{plan.due.length} te herhalen · {plan.nieuw.length} nieuw · {plan.zwak.length} zwakke punten</p>
-            <button className="btn btn-primary !px-10 !py-3 text-lg" onClick={() => nav('/cel/sessie')}>Start dagelijkse sessie</button>
-          </>
-        ) : (
-          <p className="text-xl font-semibold">Voor vandaag is alles gedaan 🎉</p>
-        )}
-        <p className="text-sm"><Link className="underline" to="/cel/oefenen?klassiekers=1">⭐ Klassiekers: wat elk jaar terugkomt</Link></p>
-      </section>
+      <SessieKaart totaal={totaal} eenheid="vragen" minuten={schatMinuten(totaal)} herhalen={plan.due.length} nieuw={plan.nieuw.length} zwak={plan.zwak.length} naar="/cel/sessie" extra={<Link className="underline" to="/cel/oefenen?klassiekers=1"><Icoon naam="Star" size={16} className="inline-block align-[-0.15em]" /> Klassiekers: wat elk jaar terugkomt</Link>} />
 
-      <section className="grid grid-cols-2 gap-3 sm:grid-cols-5">
-        {TEGELS.map(([to, icoon, naam]) => (
-          <Link key={to} to={to} className="card !p-3 text-center hover:border-teal-500">
-            <span className="block text-2xl">{icoon}</span>
-            <span className="text-sm font-medium">{naam}</span>
-          </Link>
-        ))}
-      </section>
+      <VakTegels vak="celbiologie" />
 
-      <section className="grid grid-cols-3 gap-3 text-center">
+      <section className="kerncijfers">
         <div className="card"><p className="text-2xl font-bold">{gestart}</p><p className="text-xs text-slate-500">gestart van {alle.length}</p></div>
         <div className="card"><p className="text-2xl font-bold">{kaarten.filter((k) => k.reps >= 3).length}</p><p className="text-xs text-slate-500">≥ 3× herhaald</p></div>
         <div className="card"><p className="text-2xl font-bold">{planning.dagenTotExamen}</p><p className="text-xs text-slate-500">dagen tot examen</p></div>

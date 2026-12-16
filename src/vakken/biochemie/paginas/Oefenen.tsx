@@ -1,3 +1,5 @@
+import { PaginaTitel, SessieKlaar, Stap, StapKop } from '../../../components/Pagina'
+import { OefenStart, OnderwerpKiezer, StopKnop } from '../../../components/Oefen'
 import { useEffect, useMemo, useState } from 'react'
 import { db } from '../../../lib/db'
 import { shuffle, type MaakOpties } from '../../../lib/questions'
@@ -62,13 +64,12 @@ export default function BioOefenen() {
   if (rij)
     return res ? (
       <div className="card space-y-3 text-center">
-        <h1 className="text-xl font-bold">Klaar</h1>
-        <p>{res.totaal} vragen · {res.juist} juist · {res.bijna} bijna · {res.fout} fout</p>
+        <SessieKlaar res={res} titel="Reeks klaar" />
         <button className="btn btn-primary" onClick={() => { setRij(null); setRes(null) }}>Nieuwe selectie</button>
       </div>
     ) : (
       <div className="space-y-3">
-        <button className="btn !py-1" onClick={() => setRij(null)}>← Stoppen</button>
+        <StopKnop onClick={() => setRij(null)} />
         <SessieRunner specs={rij} modus="oefenen" onKlaar={setRes} maakOpties={opties} />
       </div>
     )
@@ -90,26 +91,21 @@ export default function BioOefenen() {
 
   return (
     <div className="space-y-4">
-      <h1 className="text-2xl font-bold">Oefenen</h1>
-      <p className="text-sm text-slate-600 dark:text-slate-400">Vrij oefenen telt niet mee voor de herhaalplanning, wel voor je rapport.</p>
+      <PaginaTitel>Oefenen</PaginaTitel>
+      <Stap nr={1} titel="Kies een onderwerp">
+        <OnderwerpKiezer onderwerpen={LEERHOOFDSTUKKEN.map((h) => ({ id: h.id, kort: h.id, titel: h.titel, ids: BIO_SPECS.filter((s) => s.hoofdstuk === bcCode(h.id)).map((s) => s.id) }))} gekozen={(id) => hoofdstuk === id} kies={(id) => { setHoofdstuk(hoofdstuk === id ? '' : id); setSectie('') }} alles={{ aan: !hoofdstuk, kies: () => { setHoofdstuk(''); setSectie('') } }} />
+      </Stap>
+      <StapKop nr={2} titel="Verfijn" onder="mag je overslaan" />
       <div className="grid gap-3 sm:grid-cols-2">
-        {keuze('Hoofdstuk', hoofdstuk, (v) => { setHoofdstuk(v); setSectie('') }, LEERHOOFDSTUKKEN.map((h) => [h.id, `${h.id} ${h.titel}`]))}
         {keuze('Sectie', sectie, setSectie, hoofdstuk ? LEERHOOFDSTUKKEN.find((h) => h.id === hoofdstuk)!.secties.map((s) => [s.id, SECTIES.get(s.id)!.titel]) : [], hoofdstuk ? 'Alle secties' : 'Kies eerst een hoofdstuk')}
         {keuze('Vaardigheid', vaardigheid, setVaardigheid, VAARDIGHEDEN.map((v) => [v, VAARDIGHEID_LABEL[v]]))}
         {keuze('Soort vraag', soort, setSoort, Object.entries(SOORT_LABEL))}
         {keuze('Vraagvorm (stellingen)', vorm, setVorm, [['niet', 'Welke klopt NIET?'], ['klopt', 'Welke klopt?'], ['stellingen', 'Twee stellingen'], ['invul', 'Vul aan']])}
         {keuze('Oud examen', zitting, setZitting, SESSIES.map((s) => [s, s]), 'Geen filter')}
-        <label className="block text-sm">
-          Aantal
-          <select className="input mt-1" value={aantal} onChange={(e) => setAantal(Number(e.target.value))}>
-            {[10, 20, 50].map((n) => <option key={n} value={n}>{n}</option>)}
-            <option value={0}>Alles</option>
-          </select>
-        </label>
       </div>
       <label className="flex items-center gap-2 text-sm"><input type="checkbox" checked={alleenFout} onChange={(e) => setAlleenFout(e.target.checked)} />Alleen wat ik de laatste keer fout had</label>
       <label className="flex items-center gap-2 text-sm"><input type="checkbox" checked={alleenControle} onChange={(e) => setAlleenControle(e.target.checked)} />Alleen examenvragen met label “te controleren”</label>
-      <button className="btn btn-primary" disabled={!selectie.length} onClick={start}>Start ({aantal ? Math.min(aantal, selectie.length) : selectie.length} van {selectie.length})</button>
+      <OefenStart aantal={selectie.length} tekst="kaarten in de selectie" onStart={start} links={<label className="flex items-center gap-2 text-sm text-slate-600 dark:text-slate-300">Aantal<select className="input !w-24 !py-1.5" value={aantal} onChange={(e) => setAantal(Number(e.target.value))}>{[10, 20, 50].map((n) => <option key={n} value={n}>{n}</option>)}<option value={0}>Alles</option></select></label>}>Vrij oefenen telt niet mee voor de herhaalplanning, wel voor je rapport.</OefenStart>
     </div>
   )
 }

@@ -1,3 +1,4 @@
+import { PaginaTitel } from '../../../components/Pagina'
 // Bouw zelf een membraaneiwit en volg eiwitten door de cel.
 import { useState } from 'react'
 import { Link } from 'react-router-dom'
@@ -64,7 +65,7 @@ function Route() {
 export default function TopologiePagina() {
   return (
     <div className="space-y-4">
-      <h1 className="text-2xl font-bold">Topologie en route</h1>
+      <PaginaTitel>Topologie en route</PaginaTitel>
       <div className="flex flex-wrap gap-2">
         <Link className="btn btn-primary !py-1 text-sm" to="/cel/trainer/topologie">Oefenvragen topologie en sortering</Link>
         <Link className="btn !py-1 text-sm" to="/cel/trainer/topo-tekening">Kies de juiste tekening</Link>

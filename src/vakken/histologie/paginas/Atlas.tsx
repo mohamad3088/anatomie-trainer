@@ -1,3 +1,5 @@
+import { PaginaTitel } from '../../../components/Pagina'
+import Icoon from '../../../components/Icoon'
 import { useState } from 'react'
 import { Link, useParams, useSearchParams } from 'react-router-dom'
 import { STRUCTUUR } from '../data/structuren'
@@ -18,7 +20,7 @@ export function AtlasOverzicht() {
   const lijst = WEEFSELS.filter((w) => vanWeefsel(w.id).length && w.groep !== 'werkzitting' && (zoek ? [w.naam, ...(w.synoniemen ?? [])].some((n) => n.toLowerCase().includes(zoek)) : w.hoofdstuk === h))
   return (
     <div className="space-y-4">
-      <h1 className="text-2xl font-bold">Atlas</h1>
+      <PaginaTitel>Atlas</PaginaTitel>
       <p className="text-sm text-slate-600 dark:text-slate-400">Blader per hoofdstuk. Open een weefsel om de structuren aan en uit te zetten en de lookalikes ernaast te leggen.</p>
       <input className="input" type="search" placeholder="Zoek een weefsel…" aria-label="Zoek een weefsel" value={q} onChange={(e) => setQ(e.target.value)} />
       {!zoek && (
@@ -67,7 +69,7 @@ function Preparaatkaart({ p, labels }: { p: Preparaat; labels: boolean }) {
           <b>{s.naam}.</b> {s.uitleg}{s.functie ? ` Functie: ${s.functie}.` : ''} <Link className="underline" to={`/histo/lezen/${s.sectie}`}>Lees na →</Link>
         </p>
       )}
-      {p.teControleren && <p className="text-xs text-amber-700 dark:text-amber-300">⚠ {p.teControleren}</p>}
+      {p.teControleren && <p className="text-xs text-amber-700 dark:text-amber-300"><Icoon naam="TriangleAlert" size={16} className="inline-block align-[-0.15em]" /> {p.teControleren}</p>}
     </div>
   )
 }
@@ -81,7 +83,7 @@ export function AtlasWeefsel() {
   return (
     <div className="space-y-4">
       <p className="text-sm"><Link className="underline" to={`/histo/atlas?h=${w.hoofdstuk}`}>← Atlas H{w.hoofdstuk}</Link></p>
-      <h1 className="text-2xl font-bold">{w.naam}</h1>
+      <PaginaTitel>{w.naam}</PaginaTitel>
       <div className="card text-sm">
         <h2 className="mb-1 font-semibold">Zo herken je het</h2>
         <ul className="list-disc space-y-0.5 pl-5">{w.kenmerken.map((k) => <li key={k}>{k}</li>)}</ul>

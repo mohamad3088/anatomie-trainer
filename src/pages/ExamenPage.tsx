@@ -1,3 +1,5 @@
+import Icoon from "../components/Icoon";
+import { PaginaTitel } from "../components/Pagina";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { Link, useSearchParams } from "react-router-dom";
 import { useApp } from "../state";
@@ -93,7 +95,7 @@ export default function ExamenPage() {
     );
     return (
       <div className="space-y-4">
-        <h1 className="text-2xl font-bold">Examensimulatie</h1>
+        <PaginaTitel>Examensimulatie</PaginaTitel>
         {gecombineerd && <p className="card !p-3 text-sm">Gecombineerd examen <b>Anatomie I + Histologie</b>: eerst de anatomievragen, daarna {cfg.aantalHisto} meerkeuzevragen histologie.</p>}
         <p className="text-sm text-slate-600 dark:text-slate-400">Opgebouwd zoals de echte examens (uit de reconstructies): figuren met genummerde structuren die je benoemt, “bespreek”-vragen (bv. n. gluteus superior: origo, bezenuwing, symptomen), meerkeuze met giscorrectie (juist +1, fout −1/(n−1), blanco 0) inclusief “welke stelling klopt niet?”. Geen feedback tijdens het examen.</p>
         <div className="flex flex-wrap gap-2 text-sm"><button className="btn" onClick={() => setCfg({ ...cfg, ...GECOMBINEERD })}>Anatomie I + Histologie (echt examen)</button><button className="btn" onClick={() => setCfg({ ...cfg, ...GECOMBINEERD, aantalMC: 25, aantalHisto: 0, duurMin: 90 })}>Alleen anatomie</button><Link className="btn" to="/histo/examen">Alleen histologie</Link><button className="btn" onClick={() => setCfg({ ...cfg, aantalMC: 0, aantalBenoem: 0, aantalOpen: 0, aantalSerie: 6, aantalBespreek: 3, aantalGov: 2, aantalHisto: 0, duurMin: 60 })}>Alleen open anatomie</button></div>
@@ -137,7 +139,7 @@ export default function ExamenPage() {
         <div className="flex flex-wrap gap-2">
           <button className="btn" disabled={i === 0} onClick={() => setI(i - 1)}>← Vorige</button>
           <button className="btn" disabled={i === vragen.length - 1} onClick={() => setI(i + 1)}>Volgende →</button>
-          <button className="btn" onClick={() => setVlag((f) => f.map((x, k) => (k === i ? !x : x)))}>{vlag[i] ? "Vlag weg" : "🚩 Markeer"}</button>
+          <button className="btn" onClick={() => setVlag((f) => f.map((x, k) => (k === i ? !x : x)))}><Icoon naam="Flag" size={15} />{vlag[i] ? "Vlag weg" : "Markeer"}</button>
           {(v.vorm === "mc" || v.vorm === "multi") && <button className="btn" onClick={() => set({ keuze: null, keuzes: [] })}>Blanco laten</button>}
         </div>
       </div>
@@ -149,7 +151,7 @@ export default function ExamenPage() {
   for (const u of uitslag) { const e = (perH[u.vraag.hoofdstuk] ??= { p: 0, m: 0 }); e.p += u.punten; e.m += u.max; }
   return (
     <div className="space-y-4">
-      <h1 className="text-2xl font-bold">Examenrapport</h1>
+      <PaginaTitel>Examenrapport</PaginaTitel>
       <div className="card text-center"><p className="text-4xl font-bold">{t.procent}%</p><p>{t.punten} / {t.max} punten · ≈ {t.opTwintig} / 20</p><p className="text-xs text-slate-500">Open vragen tellen voor de helft mee voor de naam; beoordeel hieronder je functie-uitleg en vink bij “bespreek”-vragen aan wat je had.</p></div>
       <div className="card text-sm">{Object.entries(perH).map(([h, e]) => <p key={h}>{h.startsWith("HS") ? `Histologie H${h.slice(2)}` : h}: {Math.round(e.p * 100) / 100} / {e.m}</p>)}</div>
       <div className="flex gap-2"><button className="btn btn-primary" onClick={() => setFase("config")}>Nieuw examen</button><Link className="btn" to="/rapport">Naar rapport</Link></div>

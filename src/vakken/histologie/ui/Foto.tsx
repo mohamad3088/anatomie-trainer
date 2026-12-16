@@ -1,3 +1,4 @@
+import Icoon from '../../../components/Icoon'
 // Toont een preparaatfoto als SVG: uitsnede, draai, spiegeling, tint, afdekvlakken en pijlen.
 import { useId, useState } from 'react'
 import type { HistoBeeld } from '../types'
@@ -93,7 +94,7 @@ export default function Foto({ beeld, zonderMaskers, extra, className }: Props) 
       </div>
       <figcaption className="flex flex-wrap items-center justify-center gap-2 text-xs text-slate-500">
         {beeld.benaderd && <span>benaderde foto (dia die op de examenfoto lijkt)</span>}
-        {beeld.detail && !uitgezoomd && <button type="button" className="btn !px-2 !py-0.5 text-xs" onClick={() => setUitgezoomd(true)}>🔍 Zoom uit</button>}
+        {beeld.detail && !uitgezoomd && <button type="button" className="btn !px-2 !py-0.5 text-xs" onClick={() => setUitgezoomd(true)}><Icoon naam="Search" size={16} className="inline-block align-[-0.15em]" /> Zoom uit</button>}
       </figcaption>
     </figure>
   )

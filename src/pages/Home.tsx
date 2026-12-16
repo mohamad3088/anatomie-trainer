@@ -1,27 +1,17 @@
 // Startpagina anatomie: zelfde opbouw als de startpagina's van de andere vakken.
 import { useMemo } from "react";
-import { Link, useNavigate } from "react-router-dom";
+import { Link } from "react-router-dom";
 import { State } from "ts-fsrs";
 import Inklapbaar from "../components/Inklapbaar";
+import { SessieKaart, VakKop, VakTegels } from "../components/VakStart";
 import { useApp } from "../state";
 import { useKaarten, vandaagStart } from "../lib/hooks";
 import { planSessie } from "../lib/sessie";
 import { berekenPlanning } from "../lib/planning";
 
-const TEGELS = [
-  ["/anatomie/lezen", "📖", "Lezen"],
-  ["/anatomie/videos", "▶️", "Video's"],
-  ["/oefenen", "🎯", "Oefenen"],
-  ["/examen", "📝", "Proefexamen"],
-  ["/anatomie/flashcards", "🃏", "Flashcards"],
-  ["/leren", "🪜", "Leerpad"],
-  ["/rapport", "📊", "Rapport"],
-];
-
 export default function Home() {
   const { ctx, specs, inst, setInst, klaar: instKlaar } = useApp();
   const { kaarten, map, klaar } = useKaarten();
-  const nav = useNavigate();
   const nu = useMemo(() => new Date(), []);
   const fsrsSpecs = useMemo(() => specs.filter((s) => s.fsrs && (!inst.hoofdstukken || inst.hoofdstukken.includes(s.hoofdstuk))), [specs, inst.hoofdstukken]);
   const plan = useMemo(() => {
@@ -39,34 +29,13 @@ export default function Home() {
   const codes = ctx.hoofdstukken.map((h) => h.hoofdstuk);
   return (
     <div className="space-y-5">
-      <header>
-        <h1 className="text-2xl font-bold">Anatomie I</h1>
-        <p className="text-slate-600 dark:text-slate-400">Meerkeuze met giscorrectie en open vragen: structuren benoemen, bespreken en op elkaar betrekken.</p>
-      </header>
+      <VakKop vak="anatomie">Meerkeuze met giscorrectie en open vragen: structuren benoemen, bespreken en op elkaar betrekken.</VakKop>
 
-      <section className="card space-y-3 text-center">
-        {totaal ? (
-          <>
-            <p className="text-5xl font-bold">{totaal}</p>
-            <p>vragen · ongeveer <b>{plan.minuten} min</b></p>
-            <p className="text-sm text-slate-600 dark:text-slate-400">{plan.due.length} te herhalen · {plan.nieuw.length} nieuw · {plan.zwak.length} zwakke punten</p>
-            <button className="btn btn-primary !px-10 !py-3 text-lg" onClick={() => nav("/sessie")}>Start dagelijkse sessie</button>
-          </>
-        ) : (
-          <p className="text-xl font-semibold">Voor vandaag is alles gedaan 🎉</p>
-        )}
-      </section>
+      <SessieKaart totaal={totaal} minuten={plan.minuten} herhalen={plan.due.length} nieuw={plan.nieuw.length} zwak={plan.zwak.length} naar="/sessie" />
 
-      <section className="grid grid-cols-2 gap-3 sm:grid-cols-4">
-        {TEGELS.map(([to, icoon, naam]) => (
-          <Link key={to} to={to} className="card !p-3 text-center hover:border-teal-500">
-            <span className="block text-2xl">{icoon}</span>
-            <span className="text-sm font-medium">{naam}</span>
-          </Link>
-        ))}
-      </section>
+      <VakTegels vak="anatomie" />
 
-      <section className="grid grid-cols-3 gap-3 text-center">
+      <section className="kerncijfers">
         <div className="card"><p className="text-2xl font-bold">{gestart}</p><p className="text-xs text-slate-500">gestart van {fsrsSpecs.length}</p></div>
         <div className="card"><p className="text-2xl font-bold">{geleerd}</p><p className="text-xs text-slate-500">in lange termijn</p></div>
         <div className="card"><p className="text-2xl font-bold">{planning.dagenTotExamen}</p><p className="text-xs text-slate-500">dagen tot examen</p></div>
