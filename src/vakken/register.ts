@@ -159,6 +159,26 @@ export const VAKKEN: VakInfo[] = [
       { to: "/onco/planning", label: "Planning", icon: "📅" },
     ],
   },
+  {
+    id: "epidemiologie", naam: "Epidemiologie en gezondheidsbeleid", kort: "Epi", icon: "🧫", basis: "/epi", sessie: "/epi/sessie", jaar: "3e bachelor",
+    uitleg: "Studiedesigns, bias, Hill, rekenen en artikels lezen",
+    paginas: [
+      { to: "/epi", label: "Start", icon: "🏠", end: true },
+      { to: "/epi/lezen", label: "Lezen", icon: "📖" },
+      { to: "/epi/oefenen", label: "Oefenen", icon: "🎯" },
+      { to: "/epi/examen", label: "Examen", icon: "📝" },
+      { to: "/epi/herkennen", label: "Herkennen", icon: "🔎" },
+      { to: "/epi/rekenen", label: "Rekenen", icon: "🧮" },
+      { to: "/epi/grafieken", label: "Grafieken", icon: "📉" },
+      { to: "/epi/artikel", label: "Artikels", icon: "📰" },
+      { to: "/epi/hill", label: "Hill en Rothman", icon: "🥧" },
+      { to: "/epi/stellingen", label: "Stellingen", icon: "🃏" },
+      { to: "/epi/schuifjes", label: "Schuifjes", icon: "🎚️" },
+      { to: "/epi/oud", label: "Oude examens", icon: "🗂️" },
+      { to: "/epi/videos", label: "Video's", icon: "▶️" },
+      { to: "/epi/rapport", label: "Rapport", icon: "📊" },
+    ],
+  },
 ];
 
 /** Welk vak hoort bij deze route? null = geen vak (vakkenoverzicht of instellingen). */

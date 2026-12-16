@@ -667,3 +667,331 @@ H1_074_2, H1_076_1, H1_078_1, H1_079_1, H1_079_3, H1_104_1, H3_012_1, H3_012_2, 
 - Aantal zorgverleners (18) en G8-afkap (14) komen uit dia's; nakijken op Toledo.
 - Elementen: aanvullende kaarten zijn automatisch uit vette zinnen van H9 gegenereerd (definitie = bronzin).
 - H9.json is na de bouw handmatig aangepast (optielengtes); niet opnieuw bouwen met de bouwscripts.
+
+## Epidemiologie
+
+40 kaarten zijn gemarkeerd "te controleren" (wel oefenen, niet in het proefexamen): Vragenbank 8, Herkentrainer (scenario) 4, Taartmodellen 7, Artikelvragen 21. 12 oude examenvragen hebben een onzeker antwoord (wel oefenen, niet meetellen).
+
+### Te controleren kaarten
+
+- `ep:v:h2-012` (H2): Wat is de mortinataliteit?
+- `ep:v:h3-057` (H3): In een cohort eet bijna niemand meer dan 2 porties vis per week, terwijl het verwachte effect op hartziekte pas bij veel hogere innames duid
+- `ep:v:h4-040` (H4): Een grafiek toont per land (2018) de vleesconsumptie per capita op de x-as en de incidentie rate van colonkanker bij vrouwen per 100.000 op 
+- `ep:v:h4-145` (H4): In dorp A worden alle 60- tot 79-jarigen om de 2 jaar uitgenodigd voor een bloeddrukmeting, in het vergelijkbare dorp B om de 5 jaar. De ond
+- `ep:v:h5-102` (H5): Een studie kan **niet adequaat controleren** voor een belangrijke confounder, omdat die nooit goed gemeten werd. Wat geeft dat volgens het o
+- `ep:v:h6-064` (H6): Een studie gebruikt bezoeken aan een apotheek als maat voor een aandoening in plaats van een artsenbezoek. Welke soort bias is dat het best?
+- `ep:v:h6-065` (H6): Een studie bevraagt 700 ouders over passief roken bij hun baby en vraagt de diabetesstatus van het kind op zeer jonge leeftijd na. 82% antwo
+- `ep:v:h6-067` (H6): In een registerstudie zit de volledige populatie van een beroepsgroep in de databank. Een student kiest als belangrijkste bias 'selectie van
+- `ep:sj:hill-dosis-4` (H3): Scenario: dosis-respons
+- `ep:sj:hill-temp-2` (H3): Scenario: temporaliteit
+- `ep:sj:hill-spec-2` (H3): Scenario: specificiteit
+- `ep:sj:design-ct-2` (H4): Scenario: community-trial
+- `ep:tq:h3-04-q1` (H3): Een infectieziekte: Een (fictieve) infectieziekte ontstaat via drie voldoende oorzaken. Model: taart 1 = ziekteverwekker + lage weerstand + hoge besmettingsdosi
+- `ep:tq:h3-04-q2` (H3): Een infectieziekte: Een (fictieve) infectieziekte ontstaat via drie voldoende oorzaken. Model: taart 1 = ziekteverwekker + lage weerstand + hoge besmettingsdosi
+- `ep:tq:h3-06-q1` (H3): Fenylketonurie: Bij fenylketonurie ontstaat een mentale achterstand (vereenvoudigd voorbeeld naar Rothman). Model: enige taart (vereenvoudigd) = PKU-mutatie + f
+- `ep:tq:h3-08-q1` (H3): Dezelfde factor, twee populaties: Twee studies meten het relatief risico van factor F op ziekte Z, in populatie 1 en in populatie 2. Het mechanisme is in beide 
+- `ep:tq:h3-08-q2` (H3): Dezelfde factor, twee populaties: Twee studies meten het relatief risico van factor F op ziekte Z, in populatie 1 en in populatie 2. Het mechanisme is in beide 
+- `ep:tq:h3-09-q1` (H3): Roken en longkanker: Longkanker ontstaat in dit vereenvoudigde model via drie voldoende oorzaken. Model: taart 1 = roken + gevoeligheidsfactor G1; taart 2 = rok
+- `ep:tq:h3-09-q2` (H3): Roken en longkanker: Longkanker ontstaat in dit vereenvoudigde model via drie voldoende oorzaken. Model: taart 1 = roken + gevoeligheidsfactor G1; taart 2 = rok
+- `ep:art:04:q1` (H4): Leisure-time physical activity in midlife and dementia in ci: Welk design werd gebruikt?
+- `ep:art:04:q2` (H2): Leisure-time physical activity in midlife and dementia in ci: Waarom gebruiken de auteurs persoonsjaren in plaats van het percentage dat demen
+- `ep:art:04:q3` (H1): Leisure-time physical activity in midlife and dementia in ci: Welke rol speelt opleiding in deze analyse?
+- `ep:art:04:q4` (H5): Leisure-time physical activity in midlife and dementia in ci: Welke bias is in deze studie het belangrijkst?
+- `ep:art:04:q5` (H3): Leisure-time physical activity in midlife and dementia in ci: Welke alternatieve verklaring moet je bij dit resultaat het eerst overwegen?
+- `ep:art:04:q6` (H6): Leisure-time physical activity in midlife and dementia in ci: Wat klopt NIET over de generaliseerbaarheid?
+- `ep:art:04:q7` (H6): Leisure-time physical activity in midlife and dementia in ci: Welke titel past het best?
+- `ep:art:05:q1` (H4): Pre-pregnancy body mass index and gestational diabetes in 4,: Welk design beschrijft deze studie het best?
+- `ep:art:05:q2` (H2): Pre-pregnancy body mass index and gestational diabetes in 4,: Mag men hier een relatief risico berekenen?
+- `ep:art:05:q3` (H5): Pre-pregnancy body mass index and gestational diabetes in 4,: Het RR voor obesitas is 2,0 bij vrouwen < 35 jaar en 4,0 bij vrouwen ≥ 35 jaar. 
+- `ep:art:05:q4` (H5): Pre-pregnancy body mass index and gestational diabetes in 4,: Het gewicht vóór de zwangerschap werd zelf gerapporteerd in week 8–14. Wat is de
+- `ep:art:05:q5` (H5): Pre-pregnancy body mass index and gestational diabetes in 4,: Wat is de belangrijkste beperking van deze studie inzake de selectie van de deel
+- `ep:art:05:q6` (H6): Pre-pregnancy body mass index and gestational diabetes in 4,: Wat is de beste uitspraak over de externe validiteit?
+- `ep:art:05:q7` (H6): Pre-pregnancy body mass index and gestational diabetes in 4,: Welke titel past het best?
+- `ep:art:11:q1` (H4): Monthly high-dose vitamin D and falls in nursing-home reside: Welk design werd gebruikt?
+- `ep:art:11:q2` (H2): Monthly high-dose vitamin D and falls in nursing-home reside: Hoe lees je het relatief risico van 0,75?
+- `ep:art:11:q3` (H4): Monthly high-dose vitamin D and falls in nursing-home reside: Waarom hoefden de auteurs, anders dan in observationele studies, nauwelijks voor
+- `ep:art:11:q4` (H5): Monthly high-dose vitamin D and falls in nursing-home reside: Welke bias wordt vooral voorkomen doordat de verpleegkundigen de toewijzing niet
+- `ep:art:11:q5` (H5): Monthly high-dose vitamin D and falls in nursing-home reside: In elke groep stierven of verhuisden 30 bewoners vóór het einde. Wat is daarvan 
+- `ep:art:11:q6` (H6): Monthly high-dose vitamin D and falls in nursing-home reside: Wat klopt NIET over deze studie?
+- `ep:art:11:q7` (H6): Monthly high-dose vitamin D and falls in nursing-home reside: Welke titel past het best?
+
+### Onzekere oude examenvragen
+
+- `ep-ex-A03` (Leuven jan 2026): Men vindt een associatie tussen Chinees spreken en maagkanker. Hoe kan deze associatie het best verklaard worden? → Studentenreconstructie zonder officiële sleutel; de studenten waren verdeeld (A, B, C en D werden allemaal gekozen) en iemand meende dat optie C op het examen anders stond. D is de enige optie die aan de drie voorwaarden van een confounder voldoet en is het antwoord van de samenvatting (H5).
+- `ep-ex-A09` (Leuven jan 2026): Een grafiek toont per land de vleesconsumptie per inwoner (x-as) en de incidentie rate van colonkanker bij vrouwen per 100.000 (y-as), voor  → Er is geen officieel antwoord bekend. B is alleen het antwoord van de studentenreconstructie, niet de officiële sleutel. De studenten waren verdeeld tussen B en D en stuurden een mail; de docenten verwezen naar het feedbackmoment. De les van de vraag: lees 'aantal' versus 'rate' en 'land' versus 'individu' heel nauwkeurig. Daarom staat juist op null.
+- `ep-ex-A16` (Leuven jan 2026): Examenartikel: 'Incidence of ankle sprains among active-duty members of the United States Armed Services from 1998 through 2006'. Het gaat o → In de Leuvense reconstructie stonden twee foute stellingen: B ('de incidentie rate is geen goede manier om het risico te bepalen') en D. Hier is B vervangen door een juiste stelling en is C in eigen woorden ingevuld, zodat de vraag één antwoord heeft; ze wijkt daardoor af van het examen. Studenten twijfelden ook tussen A en D (preventie stond niet bij de doelstellingen); volgens de prof (vragenforum) moest je het doel afleiden, dus D.
+- `ep-ex-A20` (Leuven jan 2026): Examenartikel: 'Incidence of ankle sprains among active-duty members of the United States Armed Services from 1998 through 2006'. Het gaat o → Geen officieel antwoord. De meerderheid van de studenten koos B en de samenvatting (H5, H6) volgt dat; een aanzienlijk deel koos C of D, met de redenering dat het 'enkel eerste en primair gecodeerde verstuikingen tellen' een keuze bij de selectie van cases is.
+- `ep-ex-B21` (Kulak jan 2026): Epidemiologen vinden een significante associatie tussen het hebben van een tattoo en auto-ongelukken. Wat is de meest voor de hand liggende  → Officieel antwoord onbekend; de studenten waren verdeeld tussen A en D (Z2: 'A of D'). Zeker is dat het om confounding gaat, niet om effectmodificatie. Daarom staat juist op null.
+- `ep-ex-B28` (Kulak jan 2026): Welke stelling is juist? → Geen officieel antwoord; de studenten twijfelden tussen A, C en D. D is de meest verdedigde keuze en staat zo in H1, maar de formulering ('een interventie is een vorm van preventie') is niet algemeen waar voor elke interventie.
+- `ep-ex-B29` (Kulak jan 2026): Een studie onderzoekt of passief roken bij baby's samenhangt met diabetes. De ouders worden telefonisch bevraagd over hun rookgedrag; op jon → Onduidelijk gereconstrueerd: de reconstructie gaf zes opties (a–f) en de studenten twijfelden tussen C en D. Twee opties ('er wordt te vroeg gecontroleerd' en 'uitval laag genoeg maar te korte opvolging') zeiden in wezen hetzelfde en zijn samengevoegd. In de les werd geen grens voor 'veel uitval' gegeven (vragenforum: 'internet zegt 20%').
+- `ep-ex-B34` (Kulak jan 2026): In een artikel werden voor de uitkomst de bezoeken aan een apotheek geregistreerd in plaats van de bezoeken aan een artsenpraktijk. De gegev → De term 'coding bias' werd niet in de les behandeld en er is geen officieel antwoord; C is de keuze van de studenten, logisch na het wegstrepen van de andere drie. De precieze context van het artikel is vaag gereconstrueerd.
+- `ep-ex-C40` (oud examen 2014–2025): In UZ Leuven daalde de gemiddelde diameter van borstkanker bij de eerste diagnose van 3 naar 2 cm sinds de invoering van de mammografiescree → Antwoord B volgt de officiële quizsleutel (1.23), maar H8 zegt dat alleen een daling van de mortaliteit de effectiviteit van screening aantoont; de tumorgrootte alleen bewijst dat niet (lead time, length time). Oefenen met die kanttekening, niet meetellen.
+- `ep-ex-C66` (oud examen 2014–2025): Onderzoekers denken dat ze op hartziekte kunnen screenen door BNP (B-type natriuretisch peptide) te meten met een vingerprik. Ze nemen twee  → Officieel antwoord onbekend; de studentendiscussie was sterk verdeeld (B, C en D). H4 (Let op) volgt de redenering 'experimenteel + gemeenschap = community trial'.
+- `ep-ex-C66b` (oud examen 2014–2025): Onderzoekers denken dat ze op hartziekte kunnen screenen door BNP (B-type natriuretisch peptide) te meten met een vingerprik. Ze nemen twee  → Officieel antwoord onbekend; de studenten waren verdeeld tussen A, B en C. Z2 noemt beide mechanismen, wat C het meest verdedigbaar maakt.
+- `ep-ex-C71` (oud examen 2014–2025): Een grafiek met vier lijnen: het aantal sigaretten per persoon per jaar en de longkankersterfte, bij mannen en bij vrouwen, over de 20e eeuw → De oorspronkelijke combinatie-opties zijn niet overgeleverd ('bv. alle 4, enkel 1 en 2, ...') en hier zelf opgesteld. Het officiële antwoord is onbekend; Leuven 2026 gaf bij dezelfde grafiek 'temporele associatie' als enige juiste optie, terwijl Z2 ook dosis-respons verdedigt.
+
+### Vragenmaker epidemiologie: H1H2
+
+# Te controleren — H1 en H2
+
+Items met twijfel of met een redenering die (deels) op een *(aanvulling)* van de samenvatting steunt.
+
+## Gemarkeerd met `teControleren: true`
+
+- **ep-h2-012** (mortinataliteit): de definitie komt uit de concept check ("doodgeborenen t.o.v. het totale aantal geborenen"). De afleider "sterfte in het eerste levensjaar, per 1.000 levendgeborenen" staat niet in de samenvatting; ze is bedoeld als fout, maar de benaming en vorm van die maat zijn niet uit de bron gecontroleerd.
+
+## Niet gemarkeerd, wel om na te kijken
+
+- **ep-h2-013** (kamp, barbecue): het antwoord "20% per dag" volgt de werkzitting ("incidentie rate is 20% (per dag)"). Strikt genomen is dat een proportie per dag; als een controleur vindt dat dit verwart met de IR-definitie (persoonsjaren), eventueel markeren.
+- **ep-h2-025, ep-h2-028, ep-h2-029, ep-h2-030, ep-h2-031** (P ≈ I × D): de formule is in H2 een *(aanvulling)*; de voorbeelden 23/45,9 en 200/500 komen wel uit concept check en oud examen. ep-h2-025 (duur halveert → prevalentie halveert) is een eigen toepassing van de aanvulling.
+- **ep-h1-011** (chocolade en Nobelprijzen): vaardigheid `bias` en tag `determinanten`; er is in H1 geen tag voor confounding. Eventueel tag aanpassen als de bouwer H5-tags in H1 toelaat (`confounding`).
+- **ep-h1-053** (eigen grafiek met aandeel meisjes): bewust een **eigen** grafiek gebruikt. In H1 staat dat de figuur van Engeland en Wales ook het totale aantal geboortes toont ("terwijl het totale aantal geboortes laag lag"), terwijl het examen 2026 zegt dat je "meer kinderen in de vorige periode" niet kunt afleiden. Die spanning in de bron is niet opgelost; daarom geen vraag op de originele figuur over het aantal geboortes.
+- **Z2 deel C nr. 67** ("de proportie zieken over een bepaalde tijd" = prevalentie volgens de quiz) botst met de H2-definitie van cumulatieve incidentie ("proportie die binnen een periode de ziekte ontwikkelt"). Hier niet gebruikt; let op bij OUD.json.
+- **KOPPEL ep-kp-h1-prev**: het doel "Behandeling" is geen begrip uit H1 zelf; het item (levensverlengende chemotherapie) komt uit H2 › De kraan en het bad. Als de bouwer liever enkel Preventie/Screening heeft, dat item schrappen.
+- **ep-h1-024** (Snow observeerde én greep in): de optie "het eerste ingrijpen kwam pas later" is fout omdat Jenner (1798) al een experiment deed; de samenvatting zegt dat Snow "als eerste een observationele én experimentele studie uitvoerde **op de Londense bevolking**" — de formulering in de vraag houdt daar rekening mee.
+- **Life-course**: weinig leerstof (één rij in de tabel + examen Kulak 2026); 2 bankvragen + stellingenpool + koppelitem. Meer vragen zouden leerstof moeten verzinnen.
+- **Preventieniveaus**: H1 kent enkel "preventie (= primaire preventie) versus screening (soms secundaire preventie)". Er is geen tertiaire preventie in de samenvatting, dus ook niet bevraagd.
+
+## Na de controle van 16/12/2026 (voorstellen/controle_epidemiologie_bank_2026-12-16.md)
+
+- **§0.3 obesitas en type 2-diabetes, OR 0,38 (H2.md › Wanneer is OR ≈ RR?) tegenover OR = 1 (Z2 nr. 59).** Nagekeken in `_bronnen_drive`:
+  - `03 …/2_cursus-Hoofdstuk_2_SLEUTEL_oefening.pdf` bevat alleen letters (quiz 2.1–2.37, zonder vragen of getallen), en `OefeningenH1_2_sleutel_Leuven_v2.pdf` vermeldt obesitas/diabetes niet. De 0,38 is dus niet te verifiëren.
+  - `00 Oude examens/Oude examenvragen 2014-2025 - met antwoorden.pdf` (vraag 8–9) geeft de examentabel: geen T2DM 50 / 100, wel T2DM 200 / 400. De opties waren 0,25 / 1 / 4 / 10, en de studenten kozen 1 zonder officiële bevestiging. Herberekend: (200 × 100)/(400 × 50) = 1.
+  - Besluit: met de examentabel is OR = 1 rekenkundig juist. De 0,38 komt waarschijnlijk uit een andere (quiz)dataset die niet in de bronnen staat, en is dus niet controleerbaar. In de bank zit geen vraag met een van beide getallen. In REKEN_H2.md § 10 is het anker geschrapt. De samenvatting is niet gewijzigd: dit is voor de samenvatter.
+- Hersteld volgens § 1:
+  - BANK: afleiders zonder (alleen) absolute woorden; ep-h1-095 herschreven (uitbraak na overstroming, geen klimaat-afleider meer); uitleg bij ep-h2-016 en ep-h2-042; weggevers en ongelukkige afleiders in ep-h1-024, -030, -032, -079, ep-h2-025, -068, -069, -071.
+  - STELLINGEN: alle pools zonder spiegels herschreven (ids gelijk). De stelling in ep-st-h2-22 is nu "… mag je ad/bc meteen invullen zonder de tabel te herschikken". Absolute woorden staan nu in 6 juiste en 5 foute stellingen.
+  - KOPPEL: ep-kp-h2-design, items vast cohort en RCT eenduidig gemaakt; ep-kp-h2-maat, bronnen bij lifetime risk en HbA1c verbeterd; ep-kp-h1-end, item "griepgolf" geschrapt.
+
+### Vragenmaker epidemiologie: H3
+
+# Te controleren: H3 (causaliteit, Hill, Rothman)
+
+Items met `teControleren: true` en andere twijfels uit het H3-deel. Bijgewerkt na de onafhankelijke controle (`voorstellen/controle_epidemiologie_bank_2026-12-16.md`, §0.1 en §2).
+
+## Fout in de samenvatting (niet aangepast, wel in de H3-bestanden)
+- **H3.md r. 206 en Z2 nr. 93 (cafeïne, concept check 3.16):** de samenvatting zegt dat de sleutel "de gradiënt alleen" aanvaardt. Dat klopt niet: sleutel 3.16 = **D = "biologische gradiënt én temporale associatie"** (`3_cursus-Hoofdstuk_3_oef_SLEUTEL.pdf`; quizschermafbeelding p. 32). De quiztekst zegt "voor en tijdens de zwangerschap".
+  - Aangepast: MISVATTINGEN ep-mis-h3-11 en SCENARIO ep-sj-hill-dosis-2 (uitleg; de cafeïne staat niet meer in de lijst `gradient`).
+  - Het cafeïne-item is uit KOPPEL ep-kp-hill-1 geschrapt, omdat het twee doelen heeft.
+  - De samenvatter moet H3.md r. 206 en Z2 nr. 93 nog verbeteren.
+
+## BANK_H3.json
+- **ep-h3-057** (vis, smalle spreiding → "vlakkere dosis-respons"): een eigen variant van de concept check over groenten en fruit. Sterkte staat niet bij de opties.
+- **ep-h3-064** (DOHaD): de vraag gaat nu over wat de bevestiging in dierproeven ondersteunt. Temporaliteit is vervangen door specificiteit, en de uitleg verwijst naar de juiste stelling van quiz 3.20.
+- **ep-h3-044** (sigarettengrafiek → temporele relatie): dosis-respons (Z2 vraag 71) staat niet bij de opties.
+- **ep-h3-059** (reclame en energiedranken → plausibiliteit): volgt het examenantwoord van 2026 (een studentenreconstructie).
+
+## SCENARIO_H3.json
+- **ep-sj-hill-dosis-4:** sterkte staat nu in `nietAlsAfleider`, want de concept check zegt dat een bredere spreiding een meer uitgesproken RR geeft.
+- **ep-sj-hill-temp-2:** het startjaar hoort nu bij de trend (vrouwen vanaf de jaren '40). `nietAlsAfleider` bevat dosis-respons en coherentie. Het voorbeeld van zonnebaden en melanomen is eigen.
+- **ep-sj-hill-spec-2:** de Rothman-uitzondering voor specificiteit in een eigen scenario.
+- **ep-sj-hill-dosis-2:** temporaliteit staat in `nietAlsAfleider`. De tekst vermeldt geen tijd, dus het antwoord is alleen de gradiënt. Bij quiz 3.16 was dat anders, zie hierboven.
+- **ep-sj-hill-coh-1:** temporaliteit en consistentie staan in `nietAlsAfleider`.
+- **ep-sj-rothman-geen-3:** beperkt tot "in deze gevallen" (Rothman). De lijst `rz` heeft maar één element: reumatoïde artritis, het enige voorbeeld uit de les.
+- **Algemeen:** de mechanismen, analogieën en stoffen in de lijsten `mech`, `mechbio`, `mechana`, `arbeid`, `acuut`, `spec`, `drempel` en `gradient` zijn verzonnen. Alleen de redenering komt uit H3. Grote ratio's (OR 25–200) staan alleen nog bij fictieve beroepsblootstellingen.
+
+## TAART_H3.json
+Alle gegevens staan nu in de vraagstam: de situatie en het model met de taarten. Elke vraag is beantwoordbaar zonder de uitleg.
+- **ep-taart-h3-04** (infectieziekte): de componenten naast de ziekteverwekker zijn verzonnen. "Transfusie met besmet bloed" is nu "bloedtransfusie".
+- **ep-taart-h3-06** (fenylketonurie): vereenvoudigd tot twee componenten. Het antwoord luidt nu "fenylalaninearm dieet".
+- **ep-taart-h3-08** (dezelfde factor in twee populaties) en **ep-taart-h3-09** (roken met G1/G2, radon met G3): eigen modellen.
+- **ep-taart-h3-01:** eigen model "naar figuur 1" van Rothman en Greenland.
+
+## Algemeen
+- **Vaardigheid "rothman"** in SCENARIO_H3.json: een aparte waarde voor de taartsjablonen (noodzakelijk / voldoende / component / geen-oorzaak). In FORMAAT.md bestaat die nog niet.
+- **Veld "vraag"** per sjabloon, en `nietAlsAfleider` waar nodig.
+
+### Vragenmaker epidemiologie: H4
+
+# Te controleren: H4 Studiedesigns
+
+Bestanden: `BANK_H4.json`, `SCENARIO_H4.json`, `STELLINGEN_H4.json`, `MISVATTINGEN_H4.json`, `FLASHCARDS_H4.json`, `KOPPEL_H4.json`.
+
+## Items met `teControleren: true`
+
+- **ep-h4-040** (EP4-LO4, vleesconsumptie per land en colonkanker): als juist antwoord staat de uitspraak op landniveau. De individuele, causale optie (B) is **niet** officieel: het is alleen het antwoord van de studentenreconstructie, de studenten waren verdeeld tussen B en D, en er is geen officiële sleutel (examen-pdf met discussie, p. 7–9; OPDRACHT_OEFENEN.md). Ook H4.md r. 124 noemt B ten onrechte "officieel"; dat moet de samenvatter rechtzetten (de samenvatting is niet gewijzigd). De uitleg in de bank is aangepast.
+- **ep-h4-145** en **ep-sj-design-ct-2** (EP4-LO8, twee dorpen met een verschillend screeningsschema): het antwoord is "community trial (experimenteel, per gemeenschap)", volgens de redenering in de samenvatting. Het officiële antwoord is niet bekend en de studenten waren verdeeld.
+
+## Twijfels zonder vlag (ter info)
+
+- **Nieuwe concepttag `design-indeling`**: gebruikt voor de koppen "Hoe deel je studies in?", "1. Experimenteel of observationeel", "2. Descriptief of analytisch", "3. Directionaliteit" en "4. Timing". Geen van de bestaande H4-tags past daar.
+- **Antwoordlabel `community-trial`** in `SCENARIO_H4.json` (`@antwoorden.design`): extra label naast de zeven designs, nodig voor de Let op over interventies in gemeenschappen. Field trials staan als term in de leerstof maar worden niet gedefinieerd, daarom is er geen apart label voor. Sjabloon ct-1 met "fluoride aan het drinkwater toevoegen" valt onder community trial.
+- **ep-sj-design-eco-4**: gemeenten die *op eigen initiatief* een maatregel invoerden, vergeleken via bestaande statistieken per gemeente, worden als ecologisch gelabeld (groepsniveau, onderzoeker grijpt niet in). Dat volgt uit de definitie in H4, maar het voorbeeld staat zelf niet in de les. Het dient als contrastpaar met community trial.
+- **"Drie parameters" in de video**: H4 › Hoe deel je studies in? spreekt van drie parameters maar heeft vier subkoppen (randomisatie, descriptief/analytisch, directionaliteit, timing). Daarom is er geen vraag gemaakt over het aantal parameters.
+- **ep-h4-149** (pollenseizoen en astma): het juiste antwoord gebruikt de formulering uit de les ("retrospectieve observationele studie met dossiers van kinderen met en zonder astma"). Die opzet lijkt sterk op een case-controlestudie. Er is bewust geen optie "case-controle" naast gezet, om dubbelzinnigheid te vermijden.
+- **British Doctors Study = prospectieve cohort** (KOPPEL ep-kp-design-studie, FLASHCARD): de samenvatting zegt "voorwaarts en prospectief" en noemt het in de aanvulling "een cohort die rokers en niet-rokers vergelijkt". Het woord "cohort" voor deze studie komt dus uit de aanvulling.
+- **Enkelverstuikingen bij militairen** (KOPPEL): hier gelabeld als retrospectieve cohort, conform H4 › Gesloten versus open cohort en Z2 vraag 15. Het is een koppelitem, geen kopie van de oude vraag.
+- **Eigen voorbeelden in scenario's** (koffie en hartritmestoornissen, benzeen en leukemie, lawaai en gehoorverlies, oplosmiddelen en nierziekte, dioxine-ongeval, fluoride, rookstopprogramma enz.) zijn verzonnen illustraties. Alleen de redenering komt uit H4, de verbanden zelf zijn geen leerstof.
+
+## Verwerkt na de controle van 16/12/2026 (voorstellen/controle_epidemiologie_bank_2026-12-16.md, §0.2 en §3)
+
+- **BANK**
+  - ep-h4-040: de uitleg zegt niet meer dat B officieel was.
+  - ep-h4-009 en ep-h4-066: bevatten nu elk een juiste stelling met een terecht absoluut woord ("nooit", "altijd").
+  - ep-h4-035: welvaart hangt samen met beide variabelen; "investeren in onderzoek" is geschrapt.
+  - ep-h4-002: "biostatistiek" vervangen door "statistisch toetsen".
+  - ep-h4-075: de uitleg verwijst niet meer naar "ook dat".
+  - Community-trialvragen (ep-h4-026, -145, -167): krijgen de nieuwe tag `community-trial`.
+- **SCENARIO**
+  - Label `case-controle` heet nu "Case-controlestudie (gewone, niet genest)". Daardoor is die afleider bij de nested-sjablonen eenduidig fout en blijft het belangrijke contrastpaar bestaan. `nietAlsAfleider` is daar dus niet nodig.
+  - rc-4: `nietAlsAfleider: ["cross-sectioneel"]`, en een eigen lijst `rc4` met splitsingen per uitkomst.
+  - ct-2: test en ziekte zijn gekoppeld via de lijst `screening`.
+  - Nieuwe sjablonen met contrastparen:
+    - rct-5 ↔ ct-5 (RCT ↔ community trial);
+    - pc-6 ↔ ncc-3 (prospectieve cohort ↔ nested).
+  - Geloofwaardigere invullingen:
+    - cs-2, cs-3, eco-2 en pc-2 gebruiken alleen frequente, meetbare uitkomsten (lijst `frequent`);
+    - cc-2 en cc-5 rekruteren geen "hoge bloeddruk" in ziekenhuizen (lijst `klinisch`);
+    - eco-1 koppelt het aantal aan het niveau (`niveau.n`);
+    - eco-2 en cs-2 koppelen het aantal gemeenten aan de regio (`gebied`);
+    - geen ziekenfondsregister meer als bron voor leefstijl.
+  - Tags van eco-4 en ct-1 t/m ct-5 rechtgezet.
+- **STELLINGEN**: acht spiegelstellingen vervangen (indeling, piramide, eco, NHANES, open/gesloten, retro, ccwanneer, rct).
+- **KOPPEL**: "snel inzicht in trends en burden" vervangen door "trends in de tijd en disparities".
+
+### Vragenmaker epidemiologie: H5
+
+# Te controleren: H5 (bias, misclassificatie, confounding, effectmodificatie)
+
+Bestanden: `BANK_H5.json`, `SCENARIO_H5.json`, `STELLINGEN_H5.json`, `MISVATTINGEN_H5.json`, `REKEN_H5.md`.
+
+## Items met `teControleren: true`
+- **ep-h5-102** (Hoe controleer je voor confounding?): "niet adequaat kunnen controleren voor confounding geeft ... informatiebias". Dat is het officiële concept-check-antwoord zoals H5 het vermeldt, met de aanvulling "residuele confounding". De redenering is zwak (velen zouden "residuele confounding" of "vertekening" verwachten); de afleiders zijn zo gekozen dat geen ervan verdedigbaar is, maar het item is gemarkeerd omdat het juiste antwoord op een sleutel steunt die studenten betwisten.
+
+## Inhoudelijke twijfels (items staan op `false`, maar kijk ze na)
+1. **Niet-differentieel → altijd naar 1.** H5 geeft dit als regel (aanvulling, vragenforum). In de vakliteratuur zijn er uitzonderingen (bv. alleen vals-negatieve uitkomsten met perfecte specificiteit: de RR blijft dan gelijk; blootstelling met meer dan twee categorieën). Daarom:
+   - de bankvraag over een test die 10 % van de zieken mist (ep-h5-075) vraagt alleen naar het **type** (niet-differentieel), niet naar de richting;
+   - de misclassificatiegenerator in `REKEN_H5.md` werkt alleen met blootstellingsfouten in een case-controlestudie (p + q < 1), waar de regel zonder uitzondering geldt.
+   De algemene stellingen en begripsvragen ("niet-differentieel trekt naar de nulwaarde") volgen de les letterlijk.
+2. **Self-reported gewicht, vrouwen lager dan mannen = differentieel** (ep-h5-065, ep-h5-066, sjabloon ep-sj-bias-diff-1, ep-mis-h5-12). H5 noemt het een differentiële misclassificatie "want afhankelijk van het geslacht". Strikt genomen is een fout differentieel als ze afhangt van de blootstelling of de uitkomst; geslacht is hier geen van beide in de oorspronkelijke studie (liftverbod en gewicht). We volgen H5 en het proefexamen.
+3. **Tattoo en auto-ongevallen** (ep-h5-083): het officiële antwoord is onbekend (leeftijd of alcohol). De vraag laat alleen "confounding door een derde factor, zoals leeftijd" als confounding-optie toe; alcohol staat niet bij de opties, zodat er één juist antwoord is.
+4. **Eigen voorbeelden, redenering uit H5** (geen nieuwe leerstof, wel controleren of ze geloofwaardig zijn):
+   - differentiële misclassificatie van de ziekte doordat alleen blootgestelden jaarlijks grondig onderzocht worden (ep-h5-074, sjabloon ep-sj-bias-diff-3); in de literatuur heet dit soms "detection bias", een term die H5 niet gebruikt;
+   - patiënten die hun huidig alcoholgebruik lager opgeven dan controles (ep-h5-073, ep-sj-bias-diff-2);
+   - healthy worker effect bij beroepsduikers, brandweerlieden, beroepsmilitairen, bouwvakkers, verpleegkundigen, magazijniers (sjablonen ep-sj-bias-hw-1/2/3); H5 noemt alleen stuntmannen en kraanwerkers;
+   - intermediaire factor "lichaamsbeweging → lager gewicht → minder type 2-diabetes" (lijst `med` in SCENARIO_H5);
+   - hospital-based selectie bij roken en een longziekte (ep-h5-045); de toevoeging "bv. in rookgedrag" in de uitleg is een eigen illustratie;
+   - zelfselectie bij een weging op het werk (sjabloon ep-sj-bias-sel-4).
+5. **Kanttekening intermediaire factor in de cijfers** (`REKEN_H5.md` § 1): "uit de cijfers kun je een intermediaire factor niet van een confounder onderscheiden" is afgeleid uit H5 (HDL: corrigeren haalt een deel van het echte effect weg), niet letterlijk zo gezegd.
+6. **Confounding kan naar én weg van de nulwaarde vertekenen** (ep-mis-h5-21, tabel T2 met ruwe OR 1,0, ep-h5-115): afgeleid uit de H5-voorbeelden (alcohol 2,8 → 2,0 weg van 1; statines 0,49 → 0,37, ruw dichter bij 1). Tabellen T1–T6 zijn eigen getallen (nagerekend).
+7. **Kust en sterfte met getallen** (ep-h5-120 en REKEN § 2): H5 geeft het voorbeeld zonder cijfers; de aantallen (1 % en 6 % sterfte) zijn verzonnen om de logica te tonen.
+
+## Formaat: afwijkingen en toevoegingen (voor de bouwer)
+- **Nieuwe tags** (geen bestaande H5-tag paste bij de koppen "Bias: een systematische fout", "Bias is niet hetzelfde als (on)precisie", "De richting van de bias", "Wanneer ontstaat bias?"): `bias-algemeen`, `bias-precisie`, `bias-richting`.
+- **SCENARIO_H5.json**:
+  - veld `vraag` per sjabloon (vraagzin met slots, zoals in SCENARIO_H3);
+  - veld `nietAlsAfleider`: labels die NOOIT als afleider mogen verschijnen, omdat ze een vorm van het juiste antwoord zijn of ermee overlappen (healthy worker is een selectiebias; recall bias is een differentiële misclassificatie; zelfrapportering kan als recall bias gelezen worden);
+  - voor de biassjablonen (geen confounding/effectmodificatie/intermediair) gebruiken de `assen` twee eigen assen: `fout-in` (selectie / informatie) en `fout-afhankelijk-van-andere-variabele`. De vier vaste assen (geassocieerd-met-blootstelling, risicofactor-uitkomst, niet-op-causale-weg, effect-per-subgroep) staan bij confounding, effectmodificatie en intermediaire factor.
+- **MISVATTINGEN_H5.json**: optioneel veld `verwarring` (het verwarringspaar).
+- **BANK_H5.json**: 12 cijfervragen hebben `vaardigheid: "rekenen"` (stratificatie en misclassificatie met tabellen); de rest `bias`.
+
+## Verwerkt na de onafhankelijke controle (16/12/2026)
+- ep-h5-069: uitleg bij optie 2,25 verbeterd: dat is een kwart van de blootgestelde cases (cases 60 / 40), niet "de fout bij de cases".
+- ep-h5-104: kop is nu "Hoe herken je confounding in de cijfers?" (daar staat het statinevoorbeeld); ook in REKEN_H5.md.
+- ep-h5-020: de afleider met het juiste label en de foute redenering heeft nu ook een fout label (overschatting).
+- ep-h5-092: de bijna-identieke "Nee"-optie is vervangen door een afleider over effectmodificatie. ep-h5-131: de gespiegelde afleider is vervangen.
+- "Significant" voor de ruwe DDT-OR is geschrapt (ep-h5-080, ep-mis-h5-15, stellingenpool confounding).
+- Gewicht bij vrouwen: de uitleg (ep-h5-065/066) zegt nu dat de les en het proefexamen dit differentieel noemen.
+- Raadbaarheid: de juiste optie is nu in 20/145 vragen (14 %) de langste en in 25/145 de kortste. Absolute woorden ("altijd", "nooit", "per definitie") zijn uit de meeste afleiders gehaald en staan nu ook in enkele juiste opties en stellingen.
+- SCENARIO_H5:
+  - DDT/borstkanker is uit de gedeelde lijst `paar` gehaald (geen "herinner je je DDT-gehalte", geen "volwassenen" bij borstkanker);
+  - ep-sj-bias-sel-2 gebruikt een aparte kankerlijst;
+  - conf-2 en em-2: de factor is beperkt tot leeftijd of geslacht, met `nietAlsAfleider: ["intermediaire-factor"]`;
+  - em-1: de inleidende zin staat per voorbeeld (DDT: ruwe OR 1,89; NEST: geen verband; Sørensen: neutraal; cholesterolmiddel: niet beter in de hele groep).
+- STELLINGEN_H5: de letterlijke spiegelparen in de pools info, wanneer, em, misclass-d, cijfers, bias en voorwaarden zijn vervangen door andere fouten.
+
+### Vragenmaker epidemiologie: H6
+
+# Te controleren: deel H6 (ARTIKELS.json, BANK_H6.json, STELLINGEN_H6.json, MISVATTINGEN_H6.json)
+
+## Vragen met `teControleren: true`
+
+- **ep-art-04-q5** (dementie en beweging): het antwoord "een beginnende, nog niet vastgestelde hersenziekte kan mensen al minder actief maken" steunt op H3 › Omgekeerde causaliteit (en het voorbeeld van reumatoïde artritis en minder bewegen). Het begrip "preklinische fase" bij dementie staat zelf niet in de samenvatting.
+- **ep-art-05-q2** (open geboortecohort, RR): de vrouwen stroomden doorlopend in (open cohort), maar elke vrouw werd tot dezelfde mijlpaal gevolgd (de OGTT op 24–28 weken). Daarom is een cumulatieve incidentie en een RR verdedigd. Dat kan botsen met de vuistregel "open cohort → persoonsjaren" (H2 zegt dat persoonsjaren "vooral nodig" zijn bij een dynamische populatie, niet dat ze verplicht zijn).
+- **ep-art-05-q4** (zelf opgegeven gewicht vóór de zwangerschap): aangenomen dat de onderrapportering los staat van de latere uitkomst, dus non-differentieel. Het voorbeeld in H5 (lift, vrouwen die systematisch minder opgeven) is differentieel volgens geslacht. Hier gaat het om de relatie met de uitkomst; controleren of dat onderscheid duidelijk genoeg is.
+- **ep-art-11-q5** (RCT, gelijke uitval in beide armen = vooral precisieverlies): steunt op een *(aanvulling)* in H5 › Vormen van selectiebias, niet op een dia.
+- **ep-h6-064** (apotheekbezoeken): "coding bias / classificatiebias" is het antwoord van de studenten, niet in de les behandeld (H6, Z2 nr. 34).
+- **ep-h6-065** (passief roken en diabetes bij baby's): de reconstructie van deze examenvraag is onduidelijk (Z2 nr. 29); het kritiekpunt "te korte follow-up" komt uit de discussie op het vragenforum.
+- **ep-h6-067** (registerstudie, "selectie van een gezonde subgroep" niet de beste keuze): steunt op het antwoord van de meerderheid van de studenten bij Z2 nr. 20, niet op een officiële sleutel.
+
+## Keuzes die de bouwer moet kennen
+
+- **Nieuwe concepttags** (geen bestaande tag paste bij deze koppen van H6): `artikel-leesstrategie` (De leesstrategie in tien stappen, De workshopvragenlijst), `artikel-structuur` (Waar vind je wat in een artikel?), `artikel-table1` (Table 1: zoek naar patronen), `artikel-validiteit` (interne validiteit; de externe blijft `artikel-generaliseerbaarheid`).
+- **Artikelvragen verwijzen naar het hoofdstuk van de redenering**, niet altijd naar H6: `hoofdstuk` en `kop` wijzen naar H1, H2, H3, H4, H5, H6 of H8 (bv. de designvraag naar "H4 › De retrospectieve cohort", de screeningsbias naar "H8 › Drie vormen van bias bij de evaluatie"). Het artikel zelf heeft als `bron` "H6 › Artikelvragen zoals op het examen".
+- **Titelvraag**: de laatste vraag van elk artikel is de titelvraag; `titelOpties` staat in dezelfde volgorde als de opties van die vraag, en `titelJuist` = haar `juist`.
+- **Extra veld** `titelJuist` (index van de passende titel) staat niet in FORMAAT §7, maar was nodig om "1 past" vast te leggen.
+- **design "screeningsevaluatie"** (ep-art-12): een registergebaseerde observationele vergelijking van deelnemers en niet-deelnemers (eigenlijk een retrospectieve cohort); de vragen toetsen H8 (lead time, length time, volunteer bias). Geen bestaande designsleutel uit FORMAAT §3.
+- **ep-art-01-q3** heeft een vaste optievolgorde ("Alle bovenstaande" als laatste, juist = 3), naar het model van de examenvraag over determinanten.
+- **Gemaskeerde titels**: elke titel is nu "<vaste stam>: ████"; de vier titelopties delen exact die stam en verschillen alleen in de designafsluiting (met lidwoord), zodat de woorden rond ████ niets verklappen. Inhoudelijke valstrikken in titels ("as a cause", "individual risk") zitten daardoor niet meer in de artikels, wel in BANK_H6 (ep-h6-061).
+- De abstracts zijn in het Engels (zoals op het examen); de vragen, uitleg, beperkingen en leesstappen in het Nederlands. Alle artikels, auteurs en getallen zijn verzonnen; er worden geen auteursnamen of tijdschriften genoemd.
+- Inhoud van de workshopartikels (Sørensen, Zhang, Dal Maso) wordt niet bevraagd; wel de methodische lessen eruit in eigen scenario's (bv. blootstelling alleen op het thuisadres → non-differentiële misclassificatie).
+
+## Herstel na de controle van 16/12/2026 (voorstellen/controle_epidemiologie_bank_2026-12-16.md, §5)
+
+- ep-art-06: 353 patiënten uitgenodigd, 300 (85%) namen deel; controles uitgenodigd tot er 4 per patiënt akkoord waren (1.200 deelnemers, 60% van de uitgenodigden). Tabel en OR gelden nu voor de deelnemers. q6: "cases uit het register én controles uit het bevolkingsregister".
+- ep-art-05: strata aangepast (normaal BMI 3,5% en 6%, obesitas 7% en 24%), zodat ze passen bij de ruwe 4% en 12%; RR's 2,0 en 4,0 blijven. q4 kreeg een zin over het verschil met het liftvoorbeeld.
+- Titels (alle 12): zie hierboven; validatie controleert nu dat elke titeloptie begint en eindigt met de woorden rond ████.
+- Designvragen (q1): de juiste optie heeft nu dezelfde vorm als de afleiders (allemaal met of allemaal zonder "want/omdat"); gecontroleerd door het script.
+- ep-art-09: "prevalence ratio" afgedekt in abstract en methode. ep-art-07/-08: neutrale hint bij leesstap 2. ep-art-08: "controls" in abstract/methode vervangen door "for comparison", q3 verwijst niet meer naar "een klassieke case-controlestudie". ep-art-11: "random"/"placebo" in abstract, methode en tabel omschreven (lot, inactieve capsules).
+- Kleine punten: ep-art-02-q2 uitleg genuanceerd (persoonsjaren zouden een verfijning zijn); ep-art-07-q5 "striktere significantiegrens"; ep-art-12-q1 "60%"; koppen ep-art-09-q3 (H4 › Voor- en nadelen) en ep-art-12-q1 (H8 › Hoe meet je dan het succes?); ep-h6-068 zonder het woord "controls"; ep-h6-016 uitleg; ep-h6-060 zonder "zeer actief"; ep-h6-032 soort "begrip", vlag weg.
+- Stellingen: spiegels vervangen in ep-st-h6-intern, -registers, -workshoplijst en -artikelvragen. Misvatting ep-mis-h6-02: "prevalentie" niet meer als aantal voorgesteld.
+- Lengte-evenwicht (ronde 3): 27 opties ingekort of afleiders verlengd zonder inhoudelijke wijziging, en 6 titelafsluitingen verlengd (bv. "a matched case-control study", "a population-based prospective cohort study"). De juiste optie is nu de langste in 29/156 vragen (18,6 %) en de kortste in 28/156.
+
+### Vragenmaker epidemiologie: H7H8
+
+# Te controleren: deel H7 + H8
+
+Bestanden: `BANK_H7H8.json`, `SCENARIO_H7H8.json`, `STELLINGEN_H7H8.json`, `MISVATTINGEN_H7H8.json`, `FLASHCARDS_H7H8.json`, `KOPPEL_H7H8.json`, `REKEN_H8.md`.
+
+## Gemarkeerd met `teControleren: true`
+
+Geen meer (na de controle van 16/12, zie onderaan).
+
+## Ontwerpkeuzes die de bouwer moet kennen
+
+- **Nieuw veld in SCENARIO: `nietAlsAfleider`** (lijst van antwoordlabels). Bij screening-bias overlappen de vertekeningen (bv. deelnemers vs niet-deelnemers met kanker: de examensleutel zegt "lead + length", maar volunteer bias is niet onzinnig). Labels in die lijst mogen bij dat sjabloon niet als afleider getoond worden. Er zijn 5 labels; per sjabloon is maximaal één label uitgesloten, zodat er altijd 3 afleiders overblijven. Een label staat nooit tegelijk in `verwarring` en `nietAlsAfleider` (het bouwscript controleert dat).
+- **Antwoordlabel `lead-en-length`** ("Zowel lead time bias als length time bias") bestaat omdat het examen die optie ("beide") letterlijk vraagt (Z2 deel A nr. 11, EP8-LO3).
+- **Nieuwe concepttags** (geen bestaande tag paste bij deze koppen): `exposure-assessment` (H7 › Blootstellingen zijn overal, exposure assessment, tijdstip, populatieniveau), `wetenschap-beleid` (H7 › dilemma van de regulator, vertaalkloof, inbreng regulatoren), `screening-programma-ethiek` (H8 › Een programma, geen test; Ethiek van screening; Uitkomsten meten), `overdiagnose` (H8 › Uitkomsten meten, Italië, prostaatkanker). Eén vraag (ep-h7-030, DES) draagt ook de H1-tag `life-course`.
+- **Rekenvragen**: alle getallen zijn eigen voorbeelden met N = 1.000 of 10.000 (behalve het handboekvoorbeeld met 40.000, ep-h8-067). Alle uitkomsten zijn in het bouwscript herberekend. De Bayes-vraag (ep-h8-066) steunt op de *(aanvulling)* in H8, niet op een dia.
+- **Juiste optie niet systematisch de langste**: de juiste optie is de langste in 31/89 (H7) en 33/127 (H8) vragen.
+
+## Kleine twijfels (niet gemarkeerd)
+
+- **ep-h8-075** (neonatale screening, drempel verlagen om geen baby te missen): de redenering (lagere drempel → Se ↑, meer vals-positieven) komt uit H8 › De drempelwaarde. Dat men bij de neonatale screening bewust zo kiest, staat niet in de samenvatting. Het is een eigen scenario dat aansluit bij de uitdaging "vals-positieven beperken (second-tier testing)".
+- **ep-h7-075** (welk agentschap is géén PARC-partner): de afleider EMA komt niet in de samenvatting voor. Hij is alleen gekozen als plausibel fout EU-agentschap. De drie juiste (ECHA, EFSA, EEA) staan in H7.
+- **ep-h7-058 / ep-h7-059** (AOP 18): H7 noemt de MIE "moleculair" en de lagere testosteronspiegels "cellulair". Dat "minder TSPO en StAR" een vroege moleculaire key event is, heb ik zelf afgeleid uit de volgorde in de keten.
+- **ep-h8-103** (UZ Leuven, tumordiameter 3 → 2 cm): gebruikt als "wat kun je NIET afleiden?" (juist = "de sterfte aan borstkanker in België is gedaald"). Daarmee volgt de vraag de officiële quizsleutel (die die optie fout noemt) zonder de omstreden juiste optie ("tonen de effectiviteit aan") als juist te moeten verdedigen. De oude vraag zelf hoort in OUD.json.
+- **ep-h8-105** (PSA-grafiek VS): de afleider "echte epidemie" is fout volgens de redenering van het college (stijging door opsporing, geen overlevingswinst). De samenvatting sluit een kleine echte toename niet letterlijk uit.
+- **ep-h7-018** (Zhang, OPE's en vroegere menopauze): de bron is de workshop (H6). Marker staat op "" omdat "workshop" geen toegestane marker is.
+- **ep-h8-015** (populatie-attributieve fractie): de term staat in H8 (NEJM-studie), maar wordt daar niet gedefinieerd. De vraag gebruikt alleen de naam.
+- **Interval van de Vlaamse programma's**: alleen borst heeft een interval in H8 ("elke twee jaar"). Nergens is een interval voor darm of baarmoederhals gebruikt of verzonnen. Foute opties gebruiken soms een fout interval ("elk jaar") bij borstkanker, en dat staat expliciet als fout gemarkeerd.
+
+## Verwerkt na de controle (voorstellen/controle_epidemiologie_bank_2026-12-16.md, §6)
+
+- KOPPEL ep-kp-maat-1: de drempel-items noemen nu de kolom ("aandeel zieken met een positieve test" / "aandeel gezonden met een negatieve test"), zodat PPV en NPV niet meer passen. ep-kp-bias-1: "verdubbelt" → "stijgt sterk".
+- SCENARIO: geen label meer tegelijk in `verwarring` en `nietAlsAfleider` (ll-1, over-1/2/3). lead-3: `nietAlsAfleider: ["lead-en-length"]`. ll-2/ll-3 herschreven: vergelijking binnen de deelnemers (screen-detected vs intervalkankers), dus volunteer bias valt weg; overdiagnose uitgesloten; vraag in enkelvoud; `teControleren` weg. length-3: overdiagnose uitgesloten. ll-1: meta-hint geschrapt. over-3: "hij" → "de tumor".
+- BANK: ep-h8-098 zonder "twee", vierde optie "Alleen volunteer bias" vervangen, niet meer te controleren. ep-h8-090 staat nu op zichzelf. ±25 vragen waar alle afleiders een absoluut woord hadden en de juiste optie niet: telkens één of twee afleiders zonder absoluut woord herschreven (blijven fout). Alleen ep-h8-090/098 houden "Alleen lead … / Alleen length …" omdat de opties daar paren zijn. Metadata: ep-h7-014..018 (tags wetenschap-beleid / exposure-assessment), ep-h7-034 (begrip), ep-h8-103 (begrip, vlaamse-screening). "Één" → "Eén" (ep-h8-035).
+- STELLINGEN: letterlijke spiegels vervangen in h7-moa-aop, h8-prevalentie, h8-cutoff, h8-lead, h8-volunteer, en bij een eigen nazicht ook in h7-ongelijk, h7-exposure, h8-databanken, h8-programma, h8-sesp, h8-length, h8-succes.
+- MISVATTINGEN ep-mis-h7-06/07 en FLASHCARDS ep-fc-h8-17 tekstueel verbeterd.
+- REKEN_H8.md: combinaties met niet-gehele cellen worden verworpen (geen afronding in de rekentrainer); afrondingsregel voor de prevalentieschuif vastgelegd; uitzondering in de tijdlijnvalidatie voor overdiagnose (geen symptomen).
+- Niet aangepast (KLEIN, bewust): ep-h8-005 optie over ECHA (foute optie, beschrijving algemeen); over-1..3 blijven het label "Overdiagnose" houden.
+
+### Vragenmaker epidemiologie: OUD
+
+# Te controleren: oude examenvragen (OUD.json, ARTIKEL_2026.json)
+
+- **ep-ex-A09** (vleesconsumptie en colonkanker): B is alleen het antwoord van de studentenreconstructie, niet het officiële. Geen officieel antwoord bekend → juist = null. Nakijken of er na het feedbackmoment een officieel antwoord kwam.
+- **ep-ex-A16**: opties B en C zelf ingevuld; de Leuvense reconstructie gaf voor B 'de incidentie rate is geen goede manier om risico te bepalen', wat ook een foute stelling zou zijn. Als iemand het examen of het artikel heeft: opties nakijken. Ook 'hoger risico bij vrouwen' (C en ARTIKEL_2026 › bevindingen) komt alleen uit de reconstructie.
+- **ep-ex-A20**: officieel antwoord onbekend (B door meerderheid).
+- **ep-ex-A03 / ep-ex-B21**: confounder-vragen zonder officiële sleutel; B21 staat op null (A of D).
+- **ep-ex-B28**: 'een interventie is een vorm van preventie' (D) is de meest verdedigde keuze, niet bevestigd.
+- **ep-ex-B29**: reconstructie met 6 opties; samengevoegd tot 4. Antwoord C (uitval laag genoeg, te korte opvolging) niet bevestigd.
+- **ep-ex-B34**: 'coding bias' werd niet in de les gezien; antwoord van de studenten.
+- **ep-ex-C66 / ep-ex-C66b**: BNP-screening in twee dorpen; officieel antwoord onbekend.
+- **ep-ex-C69**: uitleg bij optie D herschreven (gezondheidsenquête alleen als bevraging in H4); teControleren weer uit.
+- **ep-ex-C71**: combinatie-opties zelf opgesteld; officieel antwoord onbekend, en Leuven 2026 gaf bij dezelfde grafiek alleen 'temporele associatie'.
+- **ep-ex-C39**: eigen getallen (de examentabel is niet overgeleverd); alleen de valkuil 1/OR is dezelfde.
+- **ep-ex-C40**: nu onzeker: de officiële quizsleutel (B) botst met H8 ('alleen een daling van de mortaliteit bewijst effectiviteit').
+- **ep-ex-D93** (cafeïne): hersteld naar de officiële opties en sleutel 3.16 D ('biologische gradiënt en temporale associatie'). **H3 en Z2 nr. 93 zijn hier fout** ('alleen de gradiënt'); dat moet de samenvatter verbeteren.
+- **Klassiekers**: hertelling met de Leuvense discussie 2018–2019. De lijst 2024–2025 is identiek aan 2021–2022 en wordt niet meegeteld; was het een echt herhaald examen, dan komt er bij C36–C53 telkens 1× bij.
+- **ARTIKEL_2026.json**: ±1,3 miljoen militairen (optie A17) en 'hoger risico bij vrouwen' (optie A16-C) komen uit antwoordopties, niet uit gerapporteerde resultaten; zo vermeld.

@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { Suspense, lazy, useEffect, useState, type ReactNode } from "react";
 import { Route, Routes, useLocation } from "react-router-dom";
 import { Gsmbalken, Zijbalk } from "./components/Navigatie";
 import VakkenPage from "./pages/VakkenPage";
@@ -93,6 +93,23 @@ import EditorPage from "./pages/EditorPage";
 import InstellingenPage from "./pages/InstellingenPage";
 import ZoekPage from "./pages/ZoekPage";
 import VideosPage from "./pages/VideosPage";
+// Epidemiologie wordt pas geladen als je het vak opent (de vragenbank is groot)
+const EpiStart = lazy(() => import("./vakken/epidemiologie/paginas/Start"));
+const EpiSessie = lazy(() => import("./vakken/epidemiologie/paginas/Sessie"));
+const EpiInhoud = lazy(() => import("./vakken/epidemiologie/paginas/Lezen").then((m) => ({ default: m.Inhoudstafel })));
+const EpiLeesSectie = lazy(() => import("./vakken/epidemiologie/paginas/Lezen").then((m) => ({ default: m.LeesSectie })));
+const EpiGroteLijn = lazy(() => import("./vakken/epidemiologie/paginas/Lezen").then((m) => ({ default: m.GroteLijn })));
+const EpiOefenen = lazy(() => import("./vakken/epidemiologie/paginas/Oefenen"));
+const EpiExamen = lazy(() => import("./vakken/epidemiologie/paginas/Examen"));
+const EpiHerken = lazy(() => import("./vakken/epidemiologie/paginas/Herken"));
+const EpiGeneratoren = lazy(() => import("./vakken/epidemiologie/paginas/Generatoren"));
+const EpiArtikel = lazy(() => import("./vakken/epidemiologie/paginas/Artikel"));
+const EpiHill = lazy(() => import("./vakken/epidemiologie/paginas/Hill"));
+const EpiStellingen = lazy(() => import("./vakken/epidemiologie/paginas/Stellingen"));
+const EpiSchuifjes = lazy(() => import("./vakken/epidemiologie/paginas/Schuifjes"));
+const EpiOud = lazy(() => import("./vakken/epidemiologie/paginas/Oud"));
+const EpiRapport = lazy(() => import("./vakken/epidemiologie/paginas/Rapport"));
+const epi = (el: ReactNode) => <Suspense fallback={<p className="text-slate-500">Laden…</p>}>{el}</Suspense>;
 import OudExamenAnalysePage from "./pages/OudExamenAnalysePage";
 import LoginPage from "./pages/LoginPage";
 import { AccountKnop } from "./components/Account";
@@ -163,6 +180,23 @@ export default function App() {
           <Route path="/adem/examen" element={<AdemExamen />} />
           <Route path="/adem/rapport" element={<AdemRapport />} />
           <Route path="/adem/videos" element={<VideosPage vak="adem" />} />
+          <Route path="/epi" element={epi(<EpiStart />)} />
+          <Route path="/epi/sessie" element={epi(<EpiSessie />)} />
+          <Route path="/epi/lezen" element={epi(<EpiInhoud />)} />
+          <Route path="/epi/lezen/:sectie" element={epi(<EpiLeesSectie />)} />
+          <Route path="/epi/grote-lijn" element={epi(<EpiGroteLijn />)} />
+          <Route path="/epi/oefenen" element={epi(<EpiOefenen />)} />
+          <Route path="/epi/examen" element={epi(<EpiExamen />)} />
+          <Route path="/epi/herkennen" element={epi(<EpiHerken />)} />
+          <Route path="/epi/rekenen" element={epi(<EpiGeneratoren key="reken" groep="reken" />)} />
+          <Route path="/epi/grafieken" element={epi(<EpiGeneratoren key="grafiek" groep="grafiek" />)} />
+          <Route path="/epi/artikel" element={epi(<EpiArtikel />)} />
+          <Route path="/epi/hill" element={epi(<EpiHill />)} />
+          <Route path="/epi/stellingen" element={epi(<EpiStellingen />)} />
+          <Route path="/epi/schuifjes" element={epi(<EpiSchuifjes />)} />
+          <Route path="/epi/oud" element={epi(<EpiOud />)} />
+          <Route path="/epi/videos" element={<VideosPage vak="epidemiologie" />} />
+          <Route path="/epi/rapport" element={epi(<EpiRapport />)} />
           <Route path="/onco" element={<OncoStart />} />
           <Route path="/onco/sessie" element={<OncoSessie />} />
           <Route path="/onco/lezen" element={<OncoInhoud />} />
