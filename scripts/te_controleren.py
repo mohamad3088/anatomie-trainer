@@ -42,5 +42,9 @@ epi = subprocess.run(["node", "scripts/epi/rapporten.mjs", "--te-controleren"], 
 regels += ["", *epi.stdout.rstrip().splitlines()]
 for f in sorted((root.parent / "3e bachelor" / "Epidemiologie" / "vragen").glob("TE_CONTROLEREN_*.md")):
     regels += ["", f"### Vragenmaker epidemiologie: {f.stem.replace('TE_CONTROLEREN_', '')}", "", *f.read_text(encoding="utf-8").splitlines()]
+zorg = subprocess.run(["node", "scripts/zorg/rapporten.mjs", "--te-controleren"], cwd=root, capture_output=True, encoding="utf-8", check=True)
+regels += ["", *zorg.stdout.rstrip().splitlines()]
+for f in sorted((root.parent / "3e bachelor" / "inleiding tot de anesthesiologie, heelkunde en intensieve geneeskunde" / "vragen").glob("TE_CONTROLEREN_*.md")):
+    regels += ["", f"### Vragenmaker zorgtraject: {f.stem.replace('TE_CONTROLEREN_', '')}", "", *f.read_text(encoding="utf-8").splitlines()]
 (root / "TE_CONTROLEREN.md").write_text("\n".join(regels), encoding="utf-8")
 print("TE_CONTROLEREN.md geschreven")

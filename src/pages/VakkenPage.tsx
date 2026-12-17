@@ -21,6 +21,7 @@ import { ADEM_SPECS } from "../vakken/adem/kaarten";
 import { CONCEPT_SPECS as BIOSTAT_CONCEPTEN } from "../vakken/biostatistiek/kaarten";
 import { laadPlan as laadBiostatPlan } from "../vakken/biostatistiek/laad";
 import { useBiostatInstellingen } from "../vakken/biostatistiek/opslag";
+import { db } from "../lib/db";
 import { useEpiInstellingen } from "../vakken/epidemiologie/opslag";
 import { binnenSelectie as ademSelectie, planAdem, useAdemInstellingen } from "../vakken/adem/opslag";
 import { ONCO_SPECS } from "../vakken/oncologie/kaarten";
@@ -151,6 +152,24 @@ function useEpi(): Stand {
   }, [klaar, instKlaar, kaarten, inst, data]);
 }
 
+/** Heelkundig zorgtraject: nog geen vragenbank; de stand telt de trainers (lui geladen). */
+function useZorg(): Stand {
+  const [data, setData] = useState<{ vandaag: number; gestart: number; totaal: number; examendatum: string } | null>(null);
+  useEffect(() => {
+    // dynamisch: de vragenbank van dit vak blijft zo uit de hoofdbundel
+    void Promise.all([import("../vakken/zorgtraject/laad"), import("../vakken/zorgtraject/kaarten"), import("../vakken/zorgtraject/opslag"), db.kv.get("zorg:instellingen")]).then(async ([l, k, o, kv]) => {
+      const inst = { ...o.ZORG_STANDAARD, ...(kv?.value as object | undefined) };
+      const [plan, gestart] = await Promise.all([l.laadPlan(inst), db.kaarten.where("id").startsWith("zt:").count()]);
+      setData({ vandaag: plan.volgorde.length, gestart, totaal: k.FSRS_IDS.length, examendatum: inst.examendatum });
+    });
+  }, []);
+  return useMemo(() => {
+    if (!data) return null;
+    const dagen = data.examendatum ? Math.max(0, Math.ceil((new Date(data.examendatum).getTime() - Date.now()) / 86_400_000)) : null;
+    return { vandaag: data.vandaag, gestart: data.gestart, totaal: data.totaal, dagen };
+  }, [data]);
+}
+
 function useNefro(): Stand {
   const { kaarten, map, klaar } = useKaarten(0, "nefro");
   const [inst, , instKlaar] = useNefroInstellingen();
@@ -170,7 +189,7 @@ function useAnatomie2(): Stand {
 }
 
 /** Een nieuw vak moet hier zijn stand aanleveren; TypeScript dwingt dat af. */
-const STAND: Record<Vak, () => Stand> = { anatomie: useAnatomie, anatomie2: useAnatomie2, biochemie: useBio, celbiologie: useCel, histologie: useHisto, psychologie: usePsy, nefro: useNefro, adem: useAdem, biostatistiek: useBiostat, oncologie: useOnco, epidemiologie: useEpi };
+const STAND: Record<Vak, () => Stand> = { anatomie: useAnatomie, anatomie2: useAnatomie2, biochemie: useBio, celbiologie: useCel, histologie: useHisto, psychologie: usePsy, nefro: useNefro, adem: useAdem, biostatistiek: useBiostat, oncologie: useOnco, epidemiologie: useEpi, zorgtraject: useZorg };
 
 function VakKaart({ vak }: { vak: VakInfo }) {
   const useStand = STAND[vak.id];

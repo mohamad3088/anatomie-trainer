@@ -110,6 +110,21 @@ const EpiSchuifjes = lazy(() => import("./vakken/epidemiologie/paginas/Schuifjes
 const EpiOud = lazy(() => import("./vakken/epidemiologie/paginas/Oud"));
 const EpiRapport = lazy(() => import("./vakken/epidemiologie/paginas/Rapport"));
 const epi = (el: ReactNode) => <Suspense fallback={<p className="text-slate-500">Laden…</p>}>{el}</Suspense>;
+// Heelkundig zorgtraject: ook lui geladen
+const ZorgStart = lazy(() => import("./vakken/zorgtraject/paginas/Start"));
+const ZorgSessie = lazy(() => import("./vakken/zorgtraject/paginas/Sessie"));
+const ZorgInhoud = lazy(() => import("./vakken/zorgtraject/paginas/Lezen").then((m) => ({ default: m.Inhoudstafel })));
+const ZorgLeesSectie = lazy(() => import("./vakken/zorgtraject/paginas/Lezen").then((m) => ({ default: m.LeesSectie })));
+const ZorgGroteLijn = lazy(() => import("./vakken/zorgtraject/paginas/Lezen").then((m) => ({ default: m.GroteLijn })));
+const ZorgTrainers = lazy(() => import("./vakken/zorgtraject/paginas/Trainers"));
+const ZorgOefenen = lazy(() => import("./vakken/zorgtraject/paginas/Oefenen"));
+const ZorgCasussen = lazy(() => import("./vakken/zorgtraject/paginas/Casussen").then((m) => ({ default: m.CasussenLijst })));
+const ZorgCasus = lazy(() => import("./vakken/zorgtraject/paginas/Casussen").then((m) => ({ default: m.CasusSimulator })));
+const ZorgHoofdvragen = lazy(() => import("./vakken/zorgtraject/paginas/Hoofdvragen").then((m) => ({ default: m.HoofdvragenLijst })));
+const ZorgHoofdvraag = lazy(() => import("./vakken/zorgtraject/paginas/Hoofdvragen").then((m) => ({ default: m.HoofdvraagDetail })));
+const ZorgFlashcards = lazy(() => import("./vakken/zorgtraject/paginas/Flashcards"));
+const ZorgExamen = lazy(() => import("./vakken/zorgtraject/paginas/Examen"));
+const ZorgRapport = lazy(() => import("./vakken/zorgtraject/paginas/Rapport"));
 import OudExamenAnalysePage from "./pages/OudExamenAnalysePage";
 import LoginPage from "./pages/LoginPage";
 
@@ -199,6 +214,21 @@ export default function App() {
           <Route path="/epi/oud" element={epi(<EpiOud />)} />
           <Route path="/epi/videos" element={<VideosPage vak="epidemiologie" />} />
           <Route path="/epi/rapport" element={epi(<EpiRapport />)} />
+          <Route path="/zorg" element={epi(<ZorgStart />)} />
+          <Route path="/zorg/sessie" element={epi(<ZorgSessie />)} />
+          <Route path="/zorg/lezen" element={epi(<ZorgInhoud />)} />
+          <Route path="/zorg/lezen/:sectie" element={epi(<ZorgLeesSectie />)} />
+          <Route path="/zorg/grote-lijn" element={epi(<ZorgGroteLijn />)} />
+          <Route path="/zorg/oefenen" element={epi(<ZorgOefenen />)} />
+          <Route path="/zorg/casussen" element={epi(<ZorgCasussen />)} />
+          <Route path="/zorg/casussen/:id" element={epi(<ZorgCasus />)} />
+          <Route path="/zorg/hoofdvragen" element={epi(<ZorgHoofdvragen />)} />
+          <Route path="/zorg/hoofdvragen/:id" element={epi(<ZorgHoofdvraag />)} />
+          <Route path="/zorg/trainers" element={epi(<ZorgTrainers />)} />
+          <Route path="/zorg/flashcards" element={epi(<ZorgFlashcards />)} />
+          <Route path="/zorg/examen" element={epi(<ZorgExamen />)} />
+          <Route path="/zorg/rapport" element={epi(<ZorgRapport />)} />
+          <Route path="/zorg/videos" element={<VideosPage vak="zorgtraject" />} />
           <Route path="/onco" element={<OncoStart />} />
           <Route path="/onco/sessie" element={<OncoSessie />} />
           <Route path="/onco/lezen" element={<OncoInhoud />} />

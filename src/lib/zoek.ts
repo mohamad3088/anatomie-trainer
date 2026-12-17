@@ -9,6 +9,7 @@ import adem from "../vakken/adem/inhoud/samenvatting.json";
 import oncologie from "../vakken/oncologie/inhoud/samenvatting.json";
 import biostat from "../vakken/biostatistiek/inhoud/samenvatting.json";
 import epidemiologie from "../vakken/epidemiologie/inhoud/samenvatting.json";
+import zorgtraject from "../vakken/zorgtraject/inhoud/samenvatting.json";
 
 type Blok = { t: string; tekst?: string; items?: string[]; rijen?: string[][]; bijschrift?: string };
 type Ruw = { hoofdstukken: { id: string; titel: string; secties: { id: string; titel: string; blokken: Blok[] }[] }[] };
@@ -24,6 +25,7 @@ export const BRONNEN: { vak: string; naam: string; basis: string; data: Ruw }[] 
   { vak: "oncologie", naam: "Oncologie", basis: "/onco", data: oncologie as unknown as Ruw },
   { vak: "biostatistiek", naam: "Biostatistiek", basis: "/biostat", data: biostat as unknown as Ruw },
   { vak: "epidemiologie", naam: "Epidemiologie", basis: "/epi", data: epidemiologie as unknown as Ruw },
+  { vak: "zorgtraject", naam: "Heelkundig zorgtraject", basis: "/zorg", data: zorgtraject as unknown as Ruw },
 ];
 
 export type ZoekItem = { vak: string; naam: string; basis: string; hoofdstuk: string; sectie: string; titel: string; tekst: string; norm: string; normTitel: string };

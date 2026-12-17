@@ -209,6 +209,21 @@ export const VAKKEN: VakInfo[] = [
       rapport("/epi/rapport"),
     ],
   },
+  {
+    id: "zorgtraject", naam: "Heelkundig zorgtraject", kort: "HK·ANE·IZ", icon: "Hospital", basis: "/zorg", sessie: "/zorg/sessie", jaar: "3e bachelor",
+    uitleg: "Casussen, hoofdvragen en klinisch redeneren",
+    paginas: [
+      start("/zorg"),
+      lezen("/zorg"), videos("/zorg"), groteLijn("/zorg"),
+      oefenen("/zorg/oefenen"),
+      { to: "/zorg/casussen", label: "Casussen", icon: "Stethoscope", groep: "oefenen" },
+      { to: "/zorg/hoofdvragen", label: "Hoofdvragen", icon: "MessageSquareText", groep: "oefenen" },
+      { to: "/zorg/trainers", label: "Trainers", icon: "HeartPulse", groep: "oefenen" },
+      { to: "/zorg/flashcards", label: "Flashcards", icon: "Layers", groep: "oefenen" },
+      examen("/zorg/examen"),
+      rapport("/zorg/rapport"),
+    ],
+  },
 ];
 
 export const JAREN = ["1e bachelor", "2e bachelor", "3e bachelor"];

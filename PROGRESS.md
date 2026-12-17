@@ -188,3 +188,23 @@ Fase 1–3 gebouwd (fase 4, widgets, bewust niet). Niet gecommit of gepubliceerd
 - Dia-figuren (22) staan in `public/figs-epi/` en verschijnen in Lezen (toestemming van de gebruiker, 16/12/2026).
 - Herstel na de sitecontrole (`voorstellen/controle_epidemiologie_site_2026-12-16.md`): conceptlabel pas na het antwoord, "waarom" bij elke optie (ook examenverslag), juiste rekenfoutlabels (13 nieuwe), antwoord meteen bewaard bij het kiezen, grafiekvraag "wat kun je afleiden?", proefexamen volgt de verdeling per hoofdstuk (H8 0-1 ten koste van H1), moeilijke modus met juiste markering en vraagzin, verwarringsmatrix (ook Hill-koppelen), decimale komma, tegel Video's, epi-pagina's lui geladen (hoofdbundel 12,3 MB → 1,2 MB; bij opstarten samen 10,7 MB, de rest komt van andere vakken). Niet opgelost: de zwevende knop "Inloggen" (geldt voor de hele site, `components/Account.tsx`).
 - Nog te doen: publiceren na ja van de gebruiker; examendatum invullen; strafpunt en duur zijn niet officieel; TE_CONTROLEREN nalezen; REKEN_H2/H5/H8.md zijn ingelezen maar de generatoren zijn op de samenvatting gebouwd, niet opnieuw tegen die bestanden nagekeken.
+
+## Heelkundig zorgtraject (3e bachelor, 16–17 december 2026, fase 1–6, gepubliceerd 17/12/2026)
+- Vak `/zorg` in `src/vakken/zorgtraject/`: Start (examenvorm HK 30 / ANE 30 / IZ 30 / SEM 10, geen giscorrectie, gedeelde casus), Lezen (H0–H14 + grote lijn, oude vragen, niet verwerkt: 414 secties, 18 figuren, 161 kaders, 14 formules), dagelijkse sessie (FSRS + trainers), Trainers (bloedgas en ionen, rekenen en scores, shockprofielen, medicatiebeleid, herkennen: 34), video's (82 bij 78 secties uit `voorstellen/videos_zorgtraject.json`).
+- Bank geïmporteerd (17/12): 1262 meerkeuze, 409 stellingen, 470 kernfeiten, 36 korte open (incl. 176 oude examenvragen), 35 hoofdvragen, 26 casussen (236 vragen), 15 herkensets, 22 medicatie-items; Z2 1–130 volledig in de oud-index; elk hoofdstuk H1–H14 heeft vragen. 74 vragen "te controleren" (gele chip, lijst in TE_CONTROLEREN.md).
+- Fase 2–6: Oefenen met filters en stellingen (juist/fout + verbetering kiezen of typen), controlevragen in Lezen, dagelijkse sessie met FSRS (vragen, kernfeiten, bouwstenen; om beurt per onderdeel, trainers ertussen), Flashcards, Hoofdvragen (Blurten met voorvinken via trefwoorden, Skelet per kop, Opbouw met slepen ook op gsm; jaren, herhaal, "eigen"), casussimulator (alle vormen uit FORMAAT §5, stap pas na antwoord, varianten gemarkeerd), trainers Medicatiebeleid en Herkennen (ook beeldvragen), examensimulatie (4 presets, geen giscorrectie, timer 3 u, zelf scoren met roosters, getest), Rapport (per onderdeel en vaardigheid, vergeetlijst, dekking herhaalde hoofdvragen, examens, voorspelde score).
+
+- Herstelronde (17/12) na de sitecontrole: labo per casusstap, bloedgas stap voor stap, bronnen pas na de casus, video's in Lezen en een Video's-pagina, medicatie-drill met dagen en reden, Lee zonder tegenstrijdige patiënten, ruimer voorvinken, één knop "Ik ben klaar", Opbouw telt dezelfde kop als juist, spelling shocktrainer, jaren chronologisch, grotere examenknoppen op gsm. Bank opnieuw geïmporteerd (1263 MKV, 401 stellingen, 73 te controleren).
+
+### Keuzes (zelf beslist)
+- Icoon `Hospital` (lucide) in plaats van een emoji; tint limoen (#65a30d). Grote lijn als extra pagina in Leren.
+- Bloedgas: marge ±2 mmHg (of mmol/l) voor "adequate compensatie"; vertrekpunt HCO₃⁻ 24 / PaCO₂ 40 (staat niet als regel in de tekst, wel in de uitgewerkte lescasus van H13; in de uitleg vermeld). Respiratoire alkalose altijd acuut. Geen posthypercapnie (compensatie dubbelzinnig). K⁺ 5,3 komt bewust vaak voor (valkuil).
+- Nuchterheid volgens H1 (8 / 6 / 1 u); H6 noemt 2 u voor heldere dranken (twijfel in de bank).
+- Aldrete ≥ 9 (Rex), 8 (Van de Velde) als valkuil. 4-2-1-regel als aparte trainer met bron Z2 vraag 18 (aanvulling, niet op de dia's).
+- Weggelaten omdat de samenvatting geen getallen geeft: SOFA-punten per orgaan (ΔSOFA wordt gerekend uit gegeven subscores), Aldrete-niveaus per domein (subscores gegeven), AKI-graden 1–3 en urinedrempels, Lee-risico bij 0–2 factoren.
+- Dagelijkse sessie: FSRS-kaarten (max 40, 15 nieuw per dag) met 2 trainer-opgaven ertussen (instelbaar), nooit geoefend en zwak (< 80 %) eerst.
+
+### Nog te doen
+- Puntenverdeling binnen een onderdeel (examensimulatie) is een schatting: bijstellen als het echte examen meer prijsgeeft.
+- Twijfelitems nakijken (TE_CONTROLEREN.md, sectie Heelkundig zorgtraject).
+- Examendatum invullen.

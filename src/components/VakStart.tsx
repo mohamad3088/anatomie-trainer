@@ -76,7 +76,7 @@ export function SessieKaart({ totaal, eenheid = "vragen", minuten, herhalen, her
 export function VakTegels({ vak }: { vak: Vak }) {
   const paginas = zichtbaar(vakInfo(vak).paginas);
   return (
-    <section className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4" aria-label="Onderdelen van dit vak">
+    <section className="grid gap-3 sm:grid-cols-2 xl:grid-cols-4" aria-label="Onderdelen van dit vak">
       {GROEPEN.map((g, i) => {
         const lijst = paginas.filter((p) => p.groep === g.id);
         if (!lijst.length) return null;
@@ -94,7 +94,7 @@ export function VakTegels({ vak }: { vak: Vak }) {
                 <li key={p.to}>
                   <Link to={p.to} className={`group flex min-h-10 items-center gap-2.5 rounded-xl px-2 py-1.5 text-sm font-medium transition hover:bg-teal-50 hover:text-teal-700 dark:hover:bg-teal-500/15 dark:hover:text-teal-200 ${j === 0 ? "text-slate-900 dark:text-white" : "text-slate-600 dark:text-slate-300"}`}>
                     <span className={`flex h-7 w-7 shrink-0 items-center justify-center rounded-lg transition group-hover:bg-teal-600 group-hover:text-white ${j === 0 ? "bg-teal-600 text-white" : "bg-slate-100 text-slate-600 dark:bg-slate-800 dark:text-slate-300"}`}><Icoon naam={p.icon} size={15} /></span>
-                    <span className="min-w-0 flex-1 truncate">{p.label}</span>
+                    <span className="min-w-0 flex-1 break-words leading-tight">{p.label}</span>
                     <Icoon naam="ChevronRight" size={14} className="hidden text-slate-300 transition group-hover:translate-x-0.5 group-hover:text-teal-500 sm:block dark:text-slate-600" />
                   </Link>
                 </li>

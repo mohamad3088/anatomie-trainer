@@ -1,0 +1,895 @@
+{
+ "zt1-corticosteroiden-denk-aan-bijnier": [
+  {
+   "id": "e1Ok_Jd3oHo",
+   "start": 1238,
+   "einde": 1407,
+   "titel": "Adrenal Insufficiency | Clinical Medicine",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Chronisch gebruik van prednison onderdrukt de hypothalamus-hypofyse-as (minder CRH en ACTH), de bijnier atrofieert, en bij plots stoppen valt het cortisol weg: secundaire bijnierinsufficiëntie.",
+   "mist": "De perioperatieve stressdosis (hydrocortison) en wanneer je die geeft; de Addison-crisis als gevolg staat later in de video (vanaf 35:52)."
+  }
+ ],
+ "zt2-moleculaire-targets": [
+  {
+   "id": "-zY52qjSbZs",
+   "start": 35,
+   "einde": 125,
+   "titel": "Hypnotics, Sedatives, and Anxiolytic Drugs",
+   "kanaal": "Professor Dave Explains",
+   "dekt": "De GABA_A-receptor als chloridekanaal uit vijf subeenheden: GABA opent het kanaal, Cl⁻ stroomt in en het neuron hyperpolariseert; middelen die de receptor versterken werken sederend en hypnotisch.",
+   "mist": "Gaat over slaap- en kalmeringsmiddelen, niet over anesthetica: positieve allosterische modulatie door propofol en volatiele middelen, NMDA-antagonisme (ketamine, lachgas, xenon) en de K2P-kanalen ontbreken."
+  }
+ ],
+ "zt2-neuromusculaire-junctie": [
+  {
+   "id": "OGTMvG7fN-M",
+   "start": 319,
+   "einde": 1892,
+   "titel": "Musculoskeletal System | Neuromuscular Junction | Neuromuscular Transmission: Part 1",
+   "kanaal": "Ninja Nerd",
+   "dekt": "De neuromusculaire overdracht stap voor stap: actiepotentiaal in de motorische zenuw, Ca²⁺-instroom, aanmaak en opslag van acetylcholine in vesikels, SNARE-eiwitten en vrijzetting in de spleet.",
+   "mist": "Lang en fysiologisch. De binding op de nicotinerge receptor en de eindplaatpotentiaal komen pas in deel 2; curare en de link met spierrelaxantia ontbreken."
+  }
+ ],
+ "zt2-succinylcholine-snel-maar-gevaarlijk": [
+  {
+   "id": "31ri-1Nv61M",
+   "start": 1427,
+   "einde": 1558,
+   "titel": "Musculoskeletal System | Neuromuscular Junction Pathologies: Part 4",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Hoe succinylcholine werkt: het bindt als ACh-nabootser op de nicotinerge receptor, geeft een aanhoudende depolarisatie, de Na⁺-kanalen inactiveren en de spier verslapt; gebruikt bij intubatie.",
+   "mist": "Kort fragment. De bijwerkingen (hyperkaliëmie, ritmestoornissen, maligne hyperthermie, spierpijn, verhoogde druk), de RSI bij niet-nuchtere patiënten en de afbraak door pseudocholinesterase."
+  }
+ ],
+ "zt2-antagonisten": [
+  {
+   "id": "31ri-1Nv61M",
+   "start": 1237,
+   "einde": 1397,
+   "titel": "Musculoskeletal System | Neuromuscular Junction Pathologies: Part 4",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Acetylcholinesterase breekt ACh af in de spleet; remmers zoals neostigmine en fysostigmine verhogen de hoeveelheid ACh (uitgelegd bij myasthenia gravis).",
+   "mist": "Niet in de context van anesthesie: het verdringen van een competitief spierrelaxans, de muscarinerge bijwerkingen (bradycardie) met atropine/glycopyrrolaat erbij, en sugammadex."
+  }
+ ],
+ "zt3-spanningsafhankelijke-natriumkanaal": [
+  {
+   "id": "Jk_9IhHVOTk",
+   "start": 2856,
+   "einde": 3290,
+   "titel": "Neurology | Resting Membrane, Graded, Action Potentials",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Het spanningsafhankelijke Na⁺-kanaal met zijn activatie- en inactivatiepoort: rust, geactiveerd en geïnactiveerd, en waarom dat de refractaire periode verklaart.",
+   "mist": "Fysiologie, geen farmacologie: dat lokale anesthetica (als BH⁺, van binnenuit) aan het kanaal binden en de geactiveerde en geïnactiveerde toestand verkiezen (use-dependence)."
+  }
+ ],
+ "zt3-anatomie-weg-naald": [
+  {
+   "id": "OtwONFkH6Us",
+   "start": 53,
+   "einde": 682,
+   "titel": "Neurology | Spinal Cord Meninges",
+   "kanaal": "Ninja Nerd",
+   "dekt": "De anatomie voor een lumbaalpunctie: aanprikken op L3-L4 met de lijn van de cristae iliacae, en de lagen van buiten naar binnen (huid, lig. supraspinosum, lig. interspinosum, lig. flavum, epidurale ruimte met vet en venen, dura, arachnoidea, subarachnoïdale ruimte met liquor), plus de cauda equina.",
+   "mist": "Geen anesthesie: de verschillen tussen spinaal en epiduraal (loss of resistance, waar het product werkt) komen niet aan bod. Het model maakt nog een subdurale ruimte en een binnen- en buitenblad van de dura."
+  }
+ ],
+ "zt3-spinale-anesthesie": [
+  {
+   "id": "OtwONFkH6Us",
+   "start": 53,
+   "einde": 169,
+   "titel": "Neurology | Spinal Cord Meninges",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Waarom je lumbaal laag prikt: de landmarks (cristae iliacae, processus spinosus van L4) om tussen L3 en L4 binnen te gaan, onder het ruggenmerg.",
+   "mist": "Het eigenlijke spinale blok: de conus medullaris op L1-L2 (tot L3), de dunne naald, de verspreiding en de duur."
+  }
+ ],
+ "zt4-pijnbaan": [
+  {
+   "id": "8IhN6T3mT04",
+   "start": 727,
+   "einde": 1267,
+   "titel": "Ascending Tracts | Pain Modulation: Gate Control Theory",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Het dalende pijnremmende systeem: van de cortex en het periaqueductale grijs via de raphekernen naar de achterhoorn, waar endogene opioïden en serotonine de pijnoverdracht remmen.",
+   "mist": "Transductie (mediatoren, prostaglandines), transmissie via Aδ- en C-vezels, glutamaat en substantie P en de NMDA-receptor als aangrijpingspunt van ketamine."
+  }
+ ],
+ "zt4-nsaid-s": [
+  {
+   "id": "J3E0Gav45Kw",
+   "start": 152,
+   "einde": 440,
+   "titel": "Introduction to Nonsteroidal Anti-Inflammatory Drugs (NSAIDs)",
+   "kanaal": "Professor Dave Explains",
+   "dekt": "NSAID's remmen COX-1 en COX-2 en zo de aanmaak van prostaglandines uit arachidonzuur: pijnstillend, koortswerend en ontstekingsremmend; bijwerkingen op maag en nier.",
+   "mist": "Tromboxaan en prostacycline apart, dat COX-2 ook constitutief in nier en CZS zit, en de contra-indicaties postoperatief (bloeding, nierfunctie, astma)."
+  }
+ ],
+ "zt7-ontsteking-infectie": [
+  {
+   "id": "yIMz9pkT9xQ",
+   "start": 69,
+   "einde": 536,
+   "titel": "The Inflammatory Response",
+   "kanaal": "Professor Dave Explains",
+   "dekt": "Acute versus chronische ontsteking, de vasculaire reactie (vasodilatatie, verhoogde permeabiliteit), eiwitcascades en het rekruteren van leukocyten.",
+   "mist": "Geen chirurgische context (abces, cellulitis)."
+  }
+ ],
+ "zt7-lokale-tekens-waarom-rood": [
+  {
+   "id": "LArxUakFsFs",
+   "start": 510,
+   "einde": 974,
+   "titel": "Immunology | Inflammation: Vascular Events: Part 1",
+   "kanaal": "Ninja Nerd",
+   "dekt": "De vaatveranderingen bij ontsteking en de klassieke tekens: vasodilatatie (roodheid, warmte), lekkende capillairen (zwelling) en mediatoren zoals bradykinine en prostaglandines (pijn).",
+   "mist": "Functio laesa."
+  }
+ ],
+ "zt8-postoperatieve-ileus": [
+  {
+   "id": "6GhdESRDkqY",
+   "start": 590,
+   "einde": 898,
+   "titel": "Bowel Obstruction | Clinical Medicine",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Oorzaken van een functionele darmobstructie (paralytische ileus): na een buikoperatie en door medicatie zoals opioïden, naast elektrolytstoornissen.",
+   "mist": "Het woord ileus en de grens van vier dagen zonder flatus of stoelgang; het onderscheid met een mechanische ileus door adhesies (staat ervoor in de video)."
+  }
+ ],
+ "zt8-pathogenese-trias-virchow": [
+  {
+   "id": "0SVP95BOUNI",
+   "start": 14,
+   "einde": 301,
+   "titel": "Venous Thromboembolism (DVT, PE) | Clinical Medicine",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Waar een DVT ontstaat (proximaal: v. femoralis, poplitea, iliaca) en de trias van Virchow: stase, vaatwandschade en hypercoagulabiliteit, met risicofactoren (chirurgie, immobilisatie, kanker, factor V Leiden).",
+   "mist": "Het paradoxale embool via een PFO of ASD en de klier van Virchow."
+  }
+ ],
+ "zt8-symptomen-diagnose": [
+  {
+   "id": "0SVP95BOUNI",
+   "start": 363,
+   "einde": 549,
+   "titel": "Venous Thromboembolism (DVT, PE) | Clinical Medicine",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Diagnose van een DVT: de Wells-score, D-dimeren bij lage kans en duplex-echografie bij hoge kans.",
+   "mist": "Het teken van Homan en dat D-dimeren postoperatief bijna altijd verhoogd zijn."
+  }
+ ],
+ "zt8-preventie-therapie": [
+  {
+   "id": "0SVP95BOUNI",
+   "start": 549,
+   "einde": 634,
+   "titel": "Venous Thromboembolism (DVT, PE) | Clinical Medicine",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Behandeling van een DVT: antistolling, en bij uitgebreide proximale trombose soms trombectomie of trombolyse via katheter.",
+   "mist": "Kort. De Belgische schema's (Clexane 1 mg/kg per 12 u, DOAC 3-6 maanden) en de preventie (kousen, mobilisatie, pneumatische compressie, LMWH); profylaxe komt kort op het einde van de video (rond 22:20)."
+  }
+ ],
+ "zt9-mesenteriale-ischemie-valkuil": [
+  {
+   "id": "y6k7OEtoSXQ",
+   "start": 1521,
+   "einde": 2257,
+   "titel": "Intestinal Ischemia | Clinical Medicine",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Acute mesenteriale ischemie: de darmwand wordt ischemisch, lactaat stapelt op als de darm afsterft, en het klassieke beeld van pijn die niet in verhouding staat tot het klinisch onderzoek; daarna de CT-angiografie.",
+   "mist": "Dat het labo in het begin normaal is (acidose, lactaat en LDH zijn late tekens) staat er niet zo expliciet in."
+  }
+ ],
+ "zt9-syncope-vagaal-of-hypovolemisch": [
+  {
+   "id": "nTcI1cITnI0",
+   "start": 101,
+   "einde": 602,
+   "titel": "Syncope | Clinical Medicine",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Reflexsyncope (vasovagaal): de uitlokkers, de vagale reactie met bradycardie en vasodilatatie, en de prodromen.",
+   "mist": "Het onderscheid met een hypovolemische syncope via de pols (traag versus snel); orthostatische syncope volgt in de video vanaf 10:02."
+  }
+ ],
+ "zt9-pneumothorax": [
+  {
+   "id": "EAg-hXN8TSs",
+   "start": 689,
+   "einde": 1185,
+   "titel": "Pleural Diseases: Pleural Effusion, Pneumothorax | Clinical Medicine",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Pneumothorax: anamnese en klinisch onderzoek (dyspnoe, hypersonore percussie, verminderd ademgeruis) en de vormen (primair spontaan door een bleb, secundair, traumatisch).",
+   "mist": "De spanningspneumothorax met shock: die staat apart in de video (31:36 tot 36:38)."
+  },
+  {
+   "id": "EAg-hXN8TSs",
+   "start": 1896,
+   "einde": 2198,
+   "titel": "Pleural Diseases: Pleural Effusion, Pneumothorax | Clinical Medicine",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Spanningspneumothorax: de druk stijgt, het mediastinum verschuift, de veneuze terugvloei daalt en de patiënt gaat in shock.",
+   "mist": "De aanpak in het klinisch onderzoek uit de les."
+  }
+ ],
+ "zt9-visceraal-parietaal-gerefereerd": [
+  {
+   "id": "gjakvwkB6Gk",
+   "start": 476,
+   "einde": 600,
+   "titel": "Appendicitis | Clinical Medicine",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Bij appendicitis begint de pijn vaag rond de navel en verschuift ze naar de rechter onderbuik zodra het pariëtale peritoneum geprikkeld wordt.",
+   "mist": "De indeling visceraal/pariëtaal/gerefereerd in het algemeen en de embryologische indeling (foregut, midgut, hindgut)."
+  }
+ ],
+ "zt9-tekens-peritonitis": [
+  {
+   "id": "91BDft7ChW0",
+   "start": 1690,
+   "einde": 1800,
+   "titel": "Gastrointestinal Perforation | Clinical Medicine",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Tekens van peritonitis: een plankharde buik, spierverzet (guarding), loslaatpijn en pijn bij schudden aan het bed.",
+   "mist": "Het onderscheid tussen actieve en passieve (reflectoire) spierweerstand en de facies peritonealis."
+  }
+ ],
+ "zt9-klassieke-tekens": [
+  {
+   "id": "gjakvwkB6Gk",
+   "start": 476,
+   "einde": 694,
+   "titel": "Appendicitis | Clinical Medicine",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Klinische tekens van appendicitis: pijn op het punt van McBurney, het psoasteken, het obturatorteken en het teken van Rovsing.",
+   "mist": "Het teken van Murphy (cholecystitis) en de exacte ligging van het punt van McBurney."
+  }
+ ],
+ "zt9-technische-onderzoeken-vermoeden-appendicitis": [
+  {
+   "id": "gjakvwkB6Gk",
+   "start": 1690,
+   "einde": 1850,
+   "titel": "Appendicitis | Clinical Medicine",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Technische onderzoeken bij vermoeden van appendicitis: labo, echografie en CT van abdomen en bekken, en daarna antibiotica (ceftriaxon + metronidazol) en een appendectomie.",
+   "mist": "Dat het CRP pas na 12-24 uur stijgt, de RX abdomen en de Alvarado-score."
+  }
+ ],
+ "zt9-vrije-lucht-perforatie": [
+  {
+   "id": "91BDft7ChW0",
+   "start": 1445,
+   "einde": 1842,
+   "titel": "Gastrointestinal Perforation | Clinical Medicine",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Complicaties van een darmperforatie: lucht onder het diafragma op de RX (pneumoperitoneum), peritonitis met plankharde buik, spierverzet en loslaatpijn, en sepsis.",
+   "mist": "Het verdwijnen van de leverdofheid en het thoracaal ademen."
+  }
+ ],
+ "zt9-opgezette-buik-lucht-of": [
+  {
+   "id": "6GhdESRDkqY",
+   "start": 347,
+   "einde": 590,
+   "titel": "Bowel Obstruction | Clinical Medicine",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Oorzaken van een mechanische darmobstructie: adhesies na buikchirurgie (meest frequent in de dunne darm), hernia's, volvulus en tumoren in het colon.",
+   "mist": "De klinische verschillen tussen dunne- en dikkedarmobstructie (begin, distensie, braken) en de ascites als oorzaak van een opgezette buik."
+  }
+ ],
+ "zt9-levercirrose-portale-hypertensie": [
+  {
+   "id": "R1f1gWCyutA",
+   "start": 1038,
+   "einde": 1677,
+   "titel": "Cirrhosis | Clinical Medicine",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Portale hypertensie bij cirrose: portosystemische shunts met encefalopathie, slokdarmvarices en ascites.",
+   "mist": "Het caput medusae. De spider naevi (door verminderde afbraak van oestrogenen) komen verder in de video (rond 38:50)."
+  }
+ ],
+ "zt10-definitie": [
+  {
+   "id": "EgGOwekD1O8",
+   "start": 180,
+   "einde": 336,
+   "titel": "Acute Kidney Injury (AKI) | Clinical Medicine",
+   "kanaal": "Ninja Nerd",
+   "dekt": "De KDIGO-criteria: creatinine stijgt ≥ 0,3 mg/dl binnen 48 uur of ≥ 1,5 keer de baseline binnen 7 dagen, of een urinedebiet < 0,5 ml/kg/u gedurende ≥ 6 uur.",
+   "mist": "De drie graden (AKI-1 tot 3)."
+  }
+ ],
+ "zt10-oorzaken": [
+  {
+   "id": "EgGOwekD1O8",
+   "start": 336,
+   "einde": 1341,
+   "titel": "Acute Kidney Injury (AKI) | Clinical Medicine",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Het overzicht van de drie groepen: prerenaal (minder nierperfusie), renaal (schade aan glomerulus, tubuli of interstitium) en postrenaal (obstructie van de afvloei).",
+   "mist": "Lang en gedetailleerd (16 min); daarna volgt per groep nog een uitgebreid hoofdstuk. Sepsis en nefrotoxische medicatie als ICU-oorzaken staan verspreid."
+  }
+ ],
+ "zt10-gevolgen": [
+  {
+   "id": "EgGOwekD1O8",
+   "start": 4094,
+   "einde": 5318,
+   "titel": "Acute Kidney Injury (AKI) | Clinical Medicine",
+   "kanaal": "Ninja Nerd",
+   "dekt": "De gevolgen van een ernstige AKI: metabole acidose, hyperkaliëmie (ritmestoornissen), overvulling (longoedeem) en uremie.",
+   "mist": "Lang (20 min)."
+  }
+ ],
+ "zt10-diagnose": [
+  {
+   "id": "EgGOwekD1O8",
+   "start": 5318,
+   "einde": 6001,
+   "titel": "Acute Kidney Injury (AKI) | Clinical Medicine",
+   "kanaal": "Ninja Nerd",
+   "dekt": "De diagnose: echografie van nier en blaas (hydronefrose), een blaassonde, de fractionele natriumexcretie, de ureum/creatinine-ratio en het urinesediment om pre-, intra- en postrenaal te onderscheiden.",
+   "mist": "Doppler voor de doorbloeding; Amerikaanse eenheden."
+  }
+ ],
+ "zt10-behandeling": [
+  {
+   "id": "EgGOwekD1O8",
+   "start": 6038,
+   "einde": 6319,
+   "titel": "Acute Kidney Injury (AKI) | Clinical Medicine",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Supportieve behandeling: lisdiuretica bij overvulling, behandeling van hyperkaliëmie en acidose, en dialyse via een centraal veneuze katheter wanneer dat niet volstaat.",
+   "mist": "De preventieve maatregelen (nefrotoxische medicatie vermijden) en de causale aanpak, die volgt van 1:45:19 tot het einde."
+  },
+  {
+   "id": "EgGOwekD1O8",
+   "start": 6319,
+   "einde": 6943,
+   "titel": "Acute Kidney Injury (AKI) | Clinical Medicine",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Causale behandeling per oorzaak: vocht of inotropie bij prerenale AKI, de uitlokker stoppen bij intrarenale AKI, en een blaassonde of nefrostomie bij postrenale AKI."
+  }
+ ],
+ "zt10-nierfunctievervangende-therapie": [
+  {
+   "id": "EgGOwekD1O8",
+   "start": 6176,
+   "einde": 6319,
+   "titel": "Acute Kidney Injury (AKI) | Clinical Medicine",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Wanneer dialyse bij AKI: refractaire hyperkaliëmie, acidose of overvulling en uremische complicaties (encefalopathie, pericarditis, bloeding), via een centraal veneuze katheter.",
+   "mist": "Het ezelsbruggetje AEIOU (de intoxicatie) wordt niet als zodanig opgesomd."
+  }
+ ],
+ "zt11-hypoxisch-respiratoir-falen-zes": [
+  {
+   "id": "Tz_kvGImCkI",
+   "start": 200,
+   "einde": 1188,
+   "titel": "Respiratory Failure | Clinical Medicine",
+   "kanaal": "Ninja Nerd",
+   "dekt": "De oorzaken van hypoxemie bij respiratoir falen: V/Q-mismatch (vullen of dichtvallen van alveolen, longembool), hypoventilatie (CZS, neuromusculair, obstructie) en shunt (V/Q = 0, ARDS, PFO/VSD), en waarom zuurstof bij shunt weinig helpt.",
+   "mist": "Lage SvO₂, diffusiestoornis en lage inspiratoire PO₂ krijgen geen eigen uitleg."
+  }
+ ],
+ "zt11-1-v-q-mismatch": [
+  {
+   "id": "Tz_kvGImCkI",
+   "start": 200,
+   "einde": 545,
+   "titel": "Respiratory Failure | Clinical Medicine",
+   "kanaal": "Ninja Nerd",
+   "dekt": "V/Q-mismatch als meest frequente oorzaak van hypoxemie: slecht geventileerde alveolen (pus, vocht, collaps) of slecht doorbloede (longembool).",
+   "mist": "De invloed van de zwaartekracht en de formule van de zuurstofcontent (waarom sneller ademen de hypoxie niet oplost)."
+  },
+  {
+   "id": "yUtngVm93-c",
+   "start": 1561,
+   "einde": 1731,
+   "titel": "Respiratory | External Respiration: Ventilation Perfusion Coupling",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Het effect van de zwaartekracht: onderaan in de long is de perfusie relatief groter dan de ventilatie (lage V/Q), bovenaan omgekeerd.",
+   "mist": "Fysiologie zonder klinische toepassing (buiklig)."
+  }
+ ],
+ "zt11-2-rechts-linksshunt": [
+  {
+   "id": "Tz_kvGImCkI",
+   "start": 856,
+   "einde": 1188,
+   "titel": "Respiratory Failure | Clinical Medicine",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Shunt als extreme V/Q-mismatch: volledig gevulde of dichtgevallen alveolen (ARDS, ernstige pneumonie of longoedeem) en anatomische shunts (ASD, PFO, VSD); extra zuurstof helpt weinig.",
+   "mist": "De correctie (PEEP/CPAP, drainage van pleuravocht)."
+  }
+ ],
+ "zt11-3-hypoventilatie": [
+  {
+   "id": "Tz_kvGImCkI",
+   "start": 545,
+   "einde": 856,
+   "titel": "Respiratory Failure | Clinical Medicine",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Hypoventilatie: een te lage ademfrequentie of tidal volume door CZS-depressie (opioïden, sedativa), neuromusculaire zwakte of obstructie, met een stijgende PaCO₂.",
+   "mist": "De indeling centrum-pomp-belasting en de restcurarisatie."
+  }
+ ],
+ "zt11-supportieve-ladder": [
+  {
+   "id": "Tz_kvGImCkI",
+   "start": 1368,
+   "einde": 1476,
+   "titel": "Respiratory Failure | Clinical Medicine",
+   "kanaal": "Ninja Nerd",
+   "dekt": "De stappen van de ondersteuning: zuurstof en high-flow, niet-invasieve beademing (BiPAP) bij COPD en cardiaal longoedeem, en intubatie bij falen.",
+   "mist": "Buiklig en ECMO als volgende stappen."
+  }
+ ],
+ "zt11-niv-of-intubatie": [
+  {
+   "id": "Tz_kvGImCkI",
+   "start": 1368,
+   "einde": 1553,
+   "titel": "Respiratory Failure | Clinical Medicine",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Wanneer NIV (BiPAP) zinvol is en wanneer je overschakelt naar intubatie, plus de basis van de beademingsinstellingen (frequentie en tidal volume voor de CO₂).",
+   "mist": "De voorwaarden voor NIV via de risico's (bewustzijn, vrije luchtweg, aspiratie, hemodynamiek)."
+  }
+ ],
+ "zt11-wat-is-ards": [
+  {
+   "id": "bXWksu3APic",
+   "start": 33,
+   "einde": 220,
+   "titel": "Acute Respiratory Distress Syndrome (ARDS) | Clinical Medicine",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Wat ARDS is: acute hypoxemie met diffuse bilaterale infiltraten die niet door hartfalen verklaard worden.",
+   "mist": "De mortaliteit (10-45 %) en de long als onschuldige omstaander bij een systemische trigger."
+  }
+ ],
+ "zt11-definitie-berlijndefinitie": [
+  {
+   "id": "bXWksu3APic",
+   "start": 1495,
+   "einde": 1715,
+   "titel": "Acute Respiratory Distress Syndrome (ARDS) | Clinical Medicine",
+   "kanaal": "Ninja Nerd",
+   "dekt": "De diagnose volgens de Berlijndefinitie: ontstaan binnen een week, PaO₂/FiO₂ < 300 met de ernstgraden (200-300 mild, 100-200 matig, < 100 ernstig), bilaterale verdichtingen op RX of CT en geen cardiaal longoedeem (echo).",
+   "mist": "Dat de PEEP of CPAP minstens 5 cm H₂O moet zijn."
+  }
+ ],
+ "zt11-oorzaken-direct-of-indirect": [
+  {
+   "id": "bXWksu3APic",
+   "start": 590,
+   "einde": 744,
+   "titel": "Acute Respiratory Distress Syndrome (ARDS) | Clinical Medicine",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Directe oorzaken (schade vanuit de luchtweg, bv. pneumonie) en indirecte oorzaken (systemische inflammatie, bv. sepsis) van ARDS.",
+   "mist": "De volledige lijst uit de les (vetembolen, verdrinking, longcontusie, TRALI, pancreatitis, brandwonden) en de genetische predispositie."
+  }
+ ],
+ "zt11-pathofysiologie": [
+  {
+   "id": "bXWksu3APic",
+   "start": 220,
+   "einde": 590,
+   "titel": "Acute Respiratory Distress Syndrome (ARDS) | Clinical Medicine",
+   "kanaal": "Ninja Nerd",
+   "dekt": "De pathofysiologie: diffuse alveolaire schade aan type I- en type II-cellen, proteïnerijk exsudaat in de alveolen, verlies van surfactant met alveolaire collaps, en shunt als gevolg.",
+   "mist": "De microtrombi met dodenruimte."
+  }
+ ],
+ "zt11-evolutie": [
+  {
+   "id": "bXWksu3APic",
+   "start": 744,
+   "einde": 921,
+   "titel": "Acute Respiratory Distress Syndrome (ARDS) | Clinical Medicine",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Complicaties: hypoxische pulmonale vasoconstrictie met pulmonale hypertensie en rechterhartfalen.",
+   "mist": "Het fibroproliferatieve stadium (longfibrose, non-resolving ARDS)."
+  }
+ ],
+ "zt11-longprotectieve-beademing-waarom": [
+  {
+   "id": "bXWksu3APic",
+   "start": 1035,
+   "einde": 1495,
+   "titel": "Acute Respiratory Distress Syndrome (ARDS) | Clinical Medicine",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Ventilator-induced lung injury: barotrauma en volutrauma door te hoge drukken en volumes, atelectotrauma door herhaald dichtvallen en heropenen van alveolen, en zuurstoftoxiciteit.",
+   "mist": "De ballonvergelijking (units met een verschillende compliantie)."
+  }
+ ],
+ "zt11-longprotectieve-beademing-hoe": [
+  {
+   "id": "bXWksu3APic",
+   "start": 1715,
+   "einde": 2120,
+   "titel": "Acute Respiratory Distress Syndrome (ARDS) | Clinical Medicine",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Instellingen van de beademing: PEEP om alveolen open te houden, plateaudruk bewaken, frequentie aanpassen voor de CO₂, en lage tidal volumes (6 ml/kg ideaal gewicht) met sedatie en eventueel spierrelaxatie.",
+   "mist": "De driving pressure ≤ 15 cm H₂O, permissieve hypercapnie (pH ≥ 7,25) en de streefsaturatie van 90-92 %."
+  }
+ ],
+ "zt11-buiklig-ecmo-vocht-steroiden": [
+  {
+   "id": "bXWksu3APic",
+   "start": 2118,
+   "einde": 2265,
+   "titel": "Acute Respiratory Distress Syndrome (ARDS) | Clinical Medicine",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Buiklig (meer longunits open, betere gasuitwisseling) en veno-veneuze ECMO bij refractaire hypoxemie.",
+   "mist": "Het restrictieve vochtbeleid en steroïden in de fibroproliferatieve fase."
+  }
+ ],
+ "zt12-vier-vormen-circulatoire-shock": [
+  {
+   "id": "07N42Ragqas",
+   "start": 7,
+   "einde": 1283,
+   "titel": "Shock | Clinical Medicine",
+   "kanaal": "Ninja Nerd",
+   "dekt": "De vier vormen van shock met hun mechanisme: hypovolemisch, obstructief, distributief en cardiogeen.",
+   "mist": "Lang (21 min); elk type heeft ook een eigen fragment hieronder."
+  }
+ ],
+ "zt12-overzichtstabel": [
+  {
+   "id": "07N42Ragqas",
+   "start": 1961,
+   "einde": 2245,
+   "titel": "Shock | Clinical Medicine",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Het hemodynamische profiel per type: hartdebiet, systemische vaatweerstand, CVD en wiggedruk, en hoe je zo het type herkent.",
+   "mist": "De SvO₂ in de tabel."
+  }
+ ],
+ "zt12-hypovolemische-shock": [
+  {
+   "id": "07N42Ragqas",
+   "start": 58,
+   "einde": 336,
+   "titel": "Shock | Clinical Medicine",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Hypovolemische shock: verlies van volume (bloed, GI, brandwonden, nieren) → minder preload, slagvolume en hartdebiet → hypoperfusie.",
+   "mist": "Inwendige bloedingen en derde ruimte postoperatief."
+  }
+ ],
+ "zt12-cardiogene-shock": [
+  {
+   "id": "07N42Ragqas",
+   "start": 949,
+   "einde": 1280,
+   "titel": "Shock | Clinical Medicine",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Cardiogene shock: verminderde contractiliteit (infarct, kleplijden, decompensatie) en ritmestoornissen (tachy en brady) die het hartdebiet doen dalen.",
+   "mist": "Septische cardiomyopathie."
+  }
+ ],
+ "zt12-obstructieve-shock": [
+  {
+   "id": "07N42Ragqas",
+   "start": 336,
+   "einde": 586,
+   "titel": "Shock | Clinical Medicine",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Obstructieve shock: spanningspneumothorax en harttamponade (vulling belemmerd) en longembool (outflow belemmerd).",
+   "mist": "Grote pleurale effusie en abdominaal compartimentsyndroom."
+  }
+ ],
+ "zt12-distributieve-shock": [
+  {
+   "id": "07N42Ragqas",
+   "start": 586,
+   "einde": 949,
+   "titel": "Shock | Clinical Medicine",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Distributieve shock: vasodilatatie met lage systemische vaatweerstand; neurogene shock (bradycardie), septische shock (cytokines, capillair lek) en anafylaxie.",
+   "mist": "Anafylaxie in het OK (bètalactams, curares) en de Addison-crisis."
+  }
+ ],
+ "zt12-addison-crisis": [
+  {
+   "id": "e1Ok_Jd3oHo",
+   "start": 2152,
+   "einde": 2666,
+   "titel": "Adrenal Insufficiency | Clinical Medicine",
+   "kanaal": "Ninja Nerd",
+   "dekt": "De bijniercrisis: bij een atrofische bijnier (na chronisch steroïdgebruik) of bij Addison kan het lichaam bij stress niet genoeg cortisol maken → vasodilatatie en shock die vocht en vasopressoren vraagt, met een metabole acidose (normale anion gap).",
+   "mist": "Het Waterhouse-Friderichsen-syndroom en de bijnierresectie."
+  }
+ ],
+ "zt12-algemene-klinische-symptomen": [
+  {
+   "id": "07N42Ragqas",
+   "start": 1283,
+   "einde": 1961,
+   "titel": "Shock | Clinical Medicine",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Klinisch beeld: compensatie met tachycardie en vasoconstrictie (koud en gemarmerd) bij lage output tegenover warm en rood bij distributieve shock, en multipel orgaanfalen (encefalopathie, ischemie, AKI).",
+   "mist": "De concrete grenzen (systolisch < 90, MAP < 70) en de capillaire refill."
+  }
+ ],
+ "zt12-algemene-maatregelen": [
+  {
+   "id": "07N42Ragqas",
+   "start": 2245,
+   "einde": 2408,
+   "titel": "Shock | Clinical Medicine",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Behandeling per type: vocht of bloed bij hypovolemie, de obstructie opheffen, inotropie of mechanische ondersteuning bij cardiogene shock, vasopressie bij distributieve shock en antibiotica met broncontrole bij sepsis.",
+   "mist": "Zuurstof en het SOS-stappenplan uit de les."
+  }
+ ],
+ "zt12-iv-vocht-frank-starling": [
+  {
+   "id": "0O3FfHPE9PU",
+   "start": 1507,
+   "einde": 1945,
+   "titel": "Cardiovascular | Cardiac Output",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Preload als rek van de hartspier en de wet van Frank-Starling: hoe meer rek, hoe sterker de contractie en hoe groter het slagvolume.",
+   "mist": "Het vlakke deel van de curve (geen winst meer, wel longoedeem) en de vochtrespons."
+  }
+ ],
+ "zt12-circulatoire-medicatie": [
+  {
+   "id": "ucEYIW9oI-A",
+   "start": 1382,
+   "einde": 2590,
+   "titel": "Vasopressors: Inodilators, Inopressors, Pure Vasopressors, Methylene Blue, Midodrine",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Inopressoren: adrenaline, noradrenaline en dopamine, hun receptoren (α₁, β₁) en wanneer je ze gebruikt in shock.",
+   "mist": "Lang (20 min). Dobutamine en milrinon (inotropica) staan ervoor in de video (0:36 tot 23:02); afterloadreductie ontbreekt."
+  }
+ ],
+ "zt12-pathofysiologie": [
+  {
+   "id": "07N42Ragqas",
+   "start": 825,
+   "einde": 896,
+   "titel": "Shock | Clinical Medicine",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Septische shock: bacteriën in het bloed activeren het immuunsysteem, cytokines (IL, TNF) geven vasodilatatie en capillair lek.",
+   "mist": "Kort fragment. De Sepsis-3-definitie, de SOFA-score, Toll-like receptoren, het evenwicht tussen pro- en anti-inflammatoire cytokines en de immunoparalyse."
+  }
+ ],
+ "zt12-behandeling-sepsis": [
+  {
+   "id": "07N42Ragqas",
+   "start": 2340,
+   "einde": 2408,
+   "titel": "Shock | Clinical Medicine",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Septische shock behandelen: snel antibiotica en broncontrole, een vochtbolus van 30 ml/kg en vasopressie.",
+   "mist": "Kort fragment. Het gouden uur, de cultuurafnames en de supportieve doelen."
+  }
+ ],
+ "zt13-vochtcompartimenten": [
+  {
+   "id": "hgjlC7ZxBdI",
+   "start": 43,
+   "einde": 976,
+   "titel": "IV Fluids | Clinical Medicine",
+   "kanaal": "Ninja Nerd",
+   "dekt": "De fysiologie van infuusvloeistoffen: hypotone, isotone en hypertone kristalloïden en colloïden, en hoe water zich verplaatst tussen intracellulair, interstitieel en intravasculair.",
+   "mist": "De getallen van de compartimenten (60 %, 2/3 en 1/3, 42 l bij 70 kg)."
+  }
+ ],
+ "zt13-drie-soorten-infusievloeistoffen": [
+  {
+   "id": "hgjlC7ZxBdI",
+   "start": 1137,
+   "einde": 3690,
+   "titel": "IV Fluids | Clinical Medicine",
+   "kanaal": "Ninja Nerd",
+   "dekt": "De soorten vloeistoffen: hypotone, isotone en hypertone kristalloïden en colloïden (albumine), met hun indicaties en risico's.",
+   "mist": "Lang (42 min). Bloedproducten als derde groep."
+  }
+ ],
+ "zt13-plasma-expanderend-effect-hoeveel": [
+  {
+   "id": "hgjlC7ZxBdI",
+   "start": 976,
+   "einde": 1137,
+   "titel": "IV Fluids | Clinical Medicine",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Hoeveel van een liter in het bloedvat blijft: bij een hypotone of glucoseoplossing verdwijnt het meeste naar de cellen en het interstitium, bij isotoon zout blijft ongeveer een kwart in het plasma.",
+   "mist": "De volledige tabel (albumine 4-5 % en 20 %)."
+  }
+ ],
+ "zt13-bloedproducten": [
+  {
+   "id": "zH_wtXAw4CU",
+   "start": 42,
+   "einde": 699,
+   "titel": "Blood Transfusions | Clinical Medicine",
+   "kanaal": "Ninja Nerd",
+   "dekt": "De bloedproducten: packed cells, fresh frozen plasma en bloedplaatjes, met hun indicaties.",
+   "mist": "De volumes per eenheid en de transfusiedrempels uit de les."
+  }
+ ],
+ "zt13-abo-rhesuscompatibiliteit": [
+  {
+   "id": "9DnlP6AgQdQ",
+   "start": 0,
+   "einde": 969,
+   "titel": "Hematology | Blood Typing",
+   "kanaal": "Ninja Nerd",
+   "dekt": "De ABO- en rhesusbloedgroepen: antigenen op de rode bloedcel, antistoffen in het plasma, en wie van wie bloed kan krijgen.",
+   "mist": "Plasma-compatibiliteit (omgekeerd) en de universele donor van plasma (AB)."
+  }
+ ],
+ "zt13-hoeveel-vocht": [
+  {
+   "id": "hgjlC7ZxBdI",
+   "start": 3857,
+   "einde": 4564,
+   "titel": "IV Fluids | Clinical Medicine",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Aanpak van vochttoediening: bolus bij hypovolemie, fluid challenge en passieve beenheffing om de vochtrespons te testen, en onderhoudsvocht (4-2-1-regel).",
+   "mist": "Andere rekenregel dan de les (≈ 30 ml/kg/dag)."
+  }
+ ],
+ "zt13-klinische-tekenen-onder-overvulling": [
+  {
+   "id": "Q0jJaaOSWc4",
+   "start": 1527,
+   "einde": 2799,
+   "titel": "Volume Disorders | Clinical Medicine",
+   "kanaal": "Ninja Nerd",
+   "dekt": "De gevolgen en tekens van hypovolemie (tachycardie, hypotensie, oligurie) en hypervolemie (oedeem, longoedeem, verhoogde CVD).",
+   "mist": "Lang (21 min)."
+  }
+ ],
+ "zt13-hyponatriemie": [
+  {
+   "id": "WkCAia2Jxnk",
+   "start": 763,
+   "einde": 2651,
+   "titel": "Sodium Disorders | Clinical Medicine",
+   "kanaal": "Ninja Nerd",
+   "dekt": "De oorzaken van hyponatriëmie (gekozen op de hoofdstukindeling, transcript niet nagelezen).",
+   "mist": "Lang (31 min)."
+  }
+ ],
+ "zt13-hypernatriemie": [
+  {
+   "id": "WkCAia2Jxnk",
+   "start": 2651,
+   "einde": 4179,
+   "titel": "Sodium Disorders | Clinical Medicine",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Hypernatriëmie: pathofysiologie (waterverlies groter dan zoutverlies) en de oorzaken (diabetes insipidus, GI-verlies, niet kunnen drinken, hypertoon zout).",
+   "mist": "Lang (25 min)."
+  }
+ ],
+ "zt13-kalium": [
+  {
+   "id": "DTgPBOmPRcg",
+   "start": 6154,
+   "einde": 7020,
+   "titel": "Potassium Disorders | Clinical Medicine",
+   "kanaal": "Ninja Nerd",
+   "dekt": "De behandeling van hypokaliëmie en van hyperkaliëmie (gekozen op de hoofdstukindeling).",
+   "mist": "Symptomen en ECG-tekens staan eerder in de video (1:03:38 tot 1:35:23)."
+  }
+ ],
+ "zt13-zuur-base-analyse-stappen": [
+  {
+   "id": "tW1oXP9sw98",
+   "start": 4413,
+   "einde": 4530,
+   "titel": "Acid-Base Disorders | Clinical Medicine",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Een bloedgas stap voor stap: pH, primaire stoornis (respiratoir of metabool), anion gap bij een metabole acidose en de delta-ratio.",
+   "mist": "De controle van de compensatie (gemengde stoornis)."
+  }
+ ],
+ "zt13-metabole-acidose-anion-gap": [
+  {
+   "id": "tW1oXP9sw98",
+   "start": 45,
+   "einde": 336,
+   "titel": "Acid-Base Disorders | Clinical Medicine",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Wat de anion gap is: niet-gemeten anionen (organische zuren) vervangen het verloren bicarbonaat (hoge AG), tegenover bicarbonaatverlies via darm of nier waarbij chloride stijgt (normale AG).",
+   "mist": "Let op: de video rekent de AG zonder kalium (Na⁺ − Cl⁻ − HCO₃⁻, normaal ≤ 12); de les telt K⁺ mee."
+  },
+  {
+   "id": "tW1oXP9sw98",
+   "start": 683,
+   "einde": 1941,
+   "titel": "Acid-Base Disorders | Clinical Medicine",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Oorzaken van metabole acidose met een hoge anion gap (ketoacidose, lactaatacidose, nierfalen, intoxicaties) en met een normale anion gap (diarree, renale tubulaire acidose).",
+   "mist": "Lang (21 min)."
+  }
+ ],
+ "zt13-metabole-alkalose": [
+  {
+   "id": "tW1oXP9sw98",
+   "start": 1941,
+   "einde": 3073,
+   "titel": "Acid-Base Disorders | Clinical Medicine",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Metabole alkalose: pathofysiologie, complicaties en oorzaken (braken en maagsuctie, diuretica, hyperaldosteronisme).",
+   "mist": "Lang (19 min)."
+  }
+ ],
+ "zt13-respiratoire-acidose": [
+  {
+   "id": "tW1oXP9sw98",
+   "start": 3073,
+   "einde": 3910,
+   "titel": "Acid-Base Disorders | Clinical Medicine",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Respiratoire acidose: hypoventilatie met CO₂-stapeling, de gevolgen en de oorzaken (CZS-depressie, neuromusculair, obstructie).",
+   "mist": "Iatrogeen: een te laag ademminuutvolume bij beademing."
+  }
+ ],
+ "zt13-respiratoire-alkalose": [
+  {
+   "id": "tW1oXP9sw98",
+   "start": 3910,
+   "einde": 4413,
+   "titel": "Acid-Base Disorders | Clinical Medicine",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Respiratoire alkalose: hyperventilatie met CO₂-daling, gevolgen en oorzaken (angst, pijn, hypoxie, sepsis, longembool).",
+   "mist": "Iatrogeen: een te hoog ademminuutvolume bij beademing."
+  }
+ ],
+ "zt14-vervolg-vraag-11-uren": [
+  {
+   "id": "0SVP95BOUNI",
+   "start": 634,
+   "einde": 863,
+   "titel": "Venous Thromboembolism (DVT, PE) | Clinical Medicine",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Longembool: oorzaken (meestal een DVT), respiratoir falen door een perfusiedefect, en bij een groot embool overbelasting van de rechterkamer met shock.",
+   "mist": "De pijn bij diep inademen door infarcering en het onderscheid tussen beperkte en massieve embolen."
+  }
+ ],
+ "zt14-vraag-12-diagnostiek": [
+  {
+   "id": "0SVP95BOUNI",
+   "start": 863,
+   "einde": 1239,
+   "titel": "Venous Thromboembolism (DVT, PE) | Clinical Medicine",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Diagnostiek van een longembool: RX thorax, ECG, Wells-score en D-dimeren, CT-angiografie (eerste keuze) of V/Q-scan, en echo voor de rechterkamer.",
+   "mist": "De duur van de perfusiescan (2-3 u) als argument."
+  }
+ ],
+ "zt14-vraag-13-behandeling": [
+  {
+   "id": "0SVP95BOUNI",
+   "start": 1239,
+   "einde": 1404,
+   "titel": "Venous Thromboembolism (DVT, PE) | Clinical Medicine",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Behandeling van een longembool volgens de ernst: antistolling, en bij een massief embool met hemodynamische instabiliteit meer (trombolyse).",
+   "mist": "De Trendelenburgoperatie en de supportieve zorg (zuurstof, beademing, shockbehandeling)."
+  }
+ ],
+ "zt14-vraag-6-zondagnamiddag-angstig": [
+  {
+   "id": "uTOFL7l0zjY",
+   "start": 7537,
+   "einde": 8371,
+   "titel": "Pneumonia: Part 1 | Clinical Medicine",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Aspiratiepneumonitis tegenover aspiratiepneumonie: chemische schade door maagzuur versus een bacteriële infectie, risicofactoren (verminderd bewustzijn, anesthesie) en aanpak.",
+   "mist": "Lang (14 min). De de-escalatie van antibiotica en waarom deze jonge patiënt een pneumonie krijgt (herhaalde anesthesie, verminderde immuniteit)."
+  }
+ ]
+}

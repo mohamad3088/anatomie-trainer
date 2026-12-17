@@ -507,7 +507,7 @@ H1_074_2, H1_076_1, H1_078_1, H1_079_1, H1_079_3, H1_104_1, H3_012_1, H3_012_2, 
 
 ## Oncologie
 
-53 kaarten staan als "te controleren" gemarkeerd in de bron.
+57 kaarten staan als "te controleren" gemarkeerd in de bron.
 
 - `on:v:h3-011` (H3): Een oude bron beschrijft acht gevallen van borstgezwellen die weggebrand werden met een ‘fire drill’, met de opmerking dat er geen behandeli
 - `on:v:h3-012` (H3): Wat betekent de afkorting CMR bij carcinogenen, die rond 1915 in beeld kwamen?
@@ -534,8 +534,12 @@ H1_074_2, H1_076_1, H1_078_1, H1_079_1, H1_079_3, H1_104_1, H3_012_1, H3_012_2, 
 - `on:v:h8-407` (H8): Welke nevenwerking hoort bij VEGFR-TKI's volgens de samenvatting (zenuwstelsel)?
 - `on:v:h8-413` (H8): Wanneer treedt mucositis na chemotherapie op, en hoe lang duurt ze?
 - `on:v:h8-420` (H8): Wanneer treedt alopecia op en wanneer herstelt de haargroei?
+- `on:v:h8-544` (H8): Welke stelling over de herkomst van chemotherapeutica klopt?
 - `on:v:h9-034` (H9): Juist of fout? In het MOC wordt voor elke nieuwe oncologische diagnose een behandelplan opgesteld.
 - `on:v:h9-116` (H9): Welk instrument gebruikt UZ Leuven in het geriatrisch assessment voor depressie?
+- `on:v:h10-018` (H10): In welke volgorde overloopt de docent de modaliteiten in de quiz 'Raad de modaliteit'?
+- `on:vig:h10-090` (H10): Een CT toont een tumor van 4 cm in de rechterbovenkwab en een vergrote mediastinale klier rechts paratracheaal (station 4R, 1,8 cm), verder 
+- `on:v:h10-112` (H10): Volgens de les is de stelling 'alle zware rokers vanaf 50 jaar moeten een low-dose CT thorax krijgen' juist.
 - `on:kr:012` (H9): Waarom is een PARP-remmer een logische keuze bij een BRCA-gemuteerde tumor?
 - `on:kr:016` (H9): Welke rol speelt de patiënt volgens H9 in de therapeutische ratio van het hele vak (zo groot mogelijk verschil tussen tumorcontrole en schad
 - `on:ex:z2-003` (H3): Wat zijn de hallmarks van kanker? Verklaar twee ervan en geef bij elk een geneesmiddel dat de hallmark aanvalt.
@@ -562,6 +566,18 @@ H1_074_2, H1_076_1, H1_078_1, H1_079_1, H1_079_3, H1_104_1, H3_012_1, H3_012_2, 
 - `on:ex:oud-2018-29` (H8): Wat klopt over de Karnofsky-score?
 - `on:ex:forum-01` (H2): Een screeningstest mist weinig zieken. Welke eigenschap is goed?
 - `on:ex:forum-05` (H3): Wat zijn polymorfe microbiomen in het hallmark-kader?
+
+### Vragenmaker: H10
+
+# Te controleren H10 (Beeldvorming, les 6)
+
+Er is geen opname van les 6; de antwoorddia's zijn beelden zonder tekst. Alle antwoorden zijn afgeleid zoals in H10.md vermeld.
+
+- on-h10-018: volgorde van de quiz "Raad de modaliteit" (endoscopie, echografie, Rx, CT, MRI, scintigrafie, PET/CT) is afgeleid uit de dia's na elke quizvraag; vraag over volgorde van een quiz is mogelijk weinig examenrelevant.
+- on-h10-090: casus long stap 2. De antwoorddia gaf mogelijk A (EBUS) en B (PET/CT) is ook verdedigbaar (zie Z3); de vraag vraagt daarom wat zeker FOUT is (meteen chirurgie).
+- on-h10-112: het debat over low-dose CT bij rokers heeft geen "juist" antwoord op de dia; juist/fout-vraag toetst enkel dat de docent winst en kost naast elkaar zet.
+- Vragen met marker "aanvulling" (T2/FLAIR, ezelsbruggetjes, EBUS-TBNA-uitleg) steunen op aanvullingen in de samenvatting, niet op de dia's.
+- Casus rectum stap 3 (CT thorax-abdomen) en de koppeling letsel-techniek (dia 109) staan niet letterlijk op de dia's; ze volgen uit dia 39 en 108.
 
 ### Vragenmaker: H1H2
 
@@ -654,6 +670,14 @@ H1_074_2, H1_076_1, H1_078_1, H1_079_1, H1_079_3, H1_104_1, H3_012_1, H3_012_2, 
 - Lymfeklier-reken- en lange-as-vragen steunen op de Let op (korte as); de transcriptie is dubbelzinnig, de dia is leidend.
 - Marker "aanvulling" bij de vraag over OS als primair eindpunt: komt uit Z2 nr. 63 (onduidelijk geformuleerd op het examen).
 - Orgaantoxiciteit- en huidvragen per geneesmiddel zijn beperkt tot klassen die in de samenvatting prominent zijn (geen lijsten).
+
+### Vragenmaker: H8_c
+
+# Te controleren H8 deel C (nieuwe (les)-stukken, les 10)
+
+- on-h8-544: herkomst van chemotherapeutica (planten, spons, zakpijp). De docent zegt niet expliciet dat dit niet gevraagd wordt, maar het is detail; de vraag toetst vooral het principe "veel middelen zijn gifstoffen uit planten".
+- Getalvragen (immuuntherapie sinds 10-15 jaar, ± 40 % opvliegers) komen uit de transcriptie van les 10 (spraakherkenning).
+- Let op-nummering H8: door de twee nieuwe Let op's (Hryniuk en generische namen) verschuift de nummering. Nieuw: LO1 Hryniuk, LO2 indeling klassen, LO3 generische namen, LO4 amplificatie/driver, LO5 problemen fase II, LO6 lymfeklieren korte as. De bestaande bestanden H8_a/H8_b en MISVATTINGEN_H8_a/H8_b gebruiken nog de oude nummering (oud LO1 = indeling, LO2 = amplificatie, LO3 = fase II, LO4 = lymfeklieren). H8_c gebruikt de nieuwe nummering. Het veld letop in de oude bestanden moet nog omgezet worden (LO1→LO2, LO2→LO4, LO3→LO5, LO4→LO6); dat is niet gebeurd omdat bestaande bestanden niet gewijzigd mochten worden.
 
 ### Vragenmaker: H9
 
@@ -995,3 +1019,351 @@ Geen meer (na de controle van 16/12, zie onderaan).
 - **ep-ex-D93** (cafeïne): hersteld naar de officiële opties en sleutel 3.16 D ('biologische gradiënt en temporale associatie'). **H3 en Z2 nr. 93 zijn hier fout** ('alleen de gradiënt'); dat moet de samenvatter verbeteren.
 - **Klassiekers**: hertelling met de Leuvense discussie 2018–2019. De lijst 2024–2025 is identiek aan 2021–2022 en wordt niet meegeteld; was het een echt herhaald examen, dan komt er bij C36–C53 telkens 1× bij.
 - **ARTIKEL_2026.json**: ±1,3 miljoen militairen (optie A17) en 'hoger risico bij vrouwen' (optie A16-C) komen uit antwoordopties, niet uit gerapporteerde resultaten; zo vermeld.
+
+## Heelkundig zorgtraject
+
+Gemarkeerd "te controleren" (in de app met een gele chip; wel oefenen; in de examensimulatie alleen als er te weinig andere zijn): 73 vragen, 3 hoofdvragen, 15 casussen, 4 medicatie-items.
+
+### Vragen
+
+- `zt-ane-h1-057` (ANE, H1): Waarom wordt een ACE-remmer in de praktijk vaak niet gegeven op de ochtend van de ingreep?
+- `zt-ane-h3-021` (ANE, H3): Hoe verzoen je 'dunne vezels worden eerst geblokkeerd' met 'gemyeliniseerde vezels worden makkelijker geblokkeerd'?
+- `zt-ane-h3-035` (ANE, H3): Chloroprocaïne heeft een zeer hoge pKa (9,0), maar werkt toch zeer snel. Hoe verklaart de dia dat?
+- `zt-ane-h3-064` (ANE, H3): Welk effect verwacht je bijna altijd bij een interscaleen plexusblok voor schouderchirurgie?
+- `zt-ane-h3-067` (ANE, H3): Een patiënt krijgt een ingreep aan de voetrug. Kan je die doen met een popliteaal blok van de n. ischiadicus in de kniekuil?
+- `zt-ane-h4-004` (ANE, H4): Vanaf welke gemodificeerde Aldrete-score mag een patiënt van de PAZA naar de afdeling volgens prof. Rex?
+- `zt-ane-h4-033` (ANE, H4): Waarom geef je metamizol niet als snelle IV-bolus?
+- `zt-ane-h4-048` (ANE, H4): Hoeveel verlaagt elk anti-emeticum ongeveer het PONV-risico volgens Apfel (NEJM 2004)?
+- `zt-hk-h7-011` (HK, H7): Welke parameter hoort NIET bij de SIRS-criteria?
+- `zt-hk-h7-073` (HK, H7): Wat is een primaire peritonitis?
+- `zt-hk-h8-035` (HK, H8): Welk teken gaat volgens het modelantwoord van de oude examens vaak vooraf aan een evisceratie (platzbauch)?
+- `zt-hk-h8-036` (HK, H8): Waarom kiest men bij een evisceratie voor een resorbeerbare (Vicryl) mesh en bij een eventratie voor een synthetische?
+- `zt-hk-h8-044` (HK, H8): Bij wie en waar ontstaat een keloïd vaker?
+- `zt-hk-h8-094` (HK, H8): Waarop is de Clavien-Dindo-classificatie van complicaties gebaseerd?
+- `zt-hk-h8-112` (HK, H8): Hoe behandel je een bijtwonde?
+- `zt-hk-h8-113` (HK, H8): Waarom is een steekwonde gevaarlijker dan ze er uitwendig uitziet?
+- `zt-hk-h8-114` (HK, H8): Een brandwonde is wit, minder pijnlijk en reikt tot ver in de dermis. Welke graad en waarom is dat belangrijk?
+- `zt-hk-h8-115` (HK, H8): Volgens de regel van 9: hoeveel procent lichaamsoppervlak is verbrand als beide armen en de voorzijde van de romp aangetast zijn?
+- `zt-hk-h8-116` (HK, H8): Welk hechtmateriaal is natuurlijk én resorbeerbaar?
+- `zt-hk-h8-117` (HK, H8): Welke draad is synthetisch, resorbeerbaar en gevlochten (polyfilament)?
+- `zt-hk-h8-118` (HK, H8): Waarom gebruikt men alcoholische antiseptica niet op een open wonde?
+- `zt-hk-h8-119` (HK, H8): Een patiënt met een propere, kleine snijwonde is volledig gevaccineerd; de laatste dosis is 12 jaar geleden. Wat geef je volgens de tabel uit de oude examens?
+- `zt-hk-h8-120` (HK, H8): Een patiënt met een vuile wonde weet niet of hij ooit gevaccineerd werd. Wat geef je volgens de tabel uit de oude examens?
+- `zt-iz-h11-052` (IZ, H11): Een patiënt ontwikkelt na een slokdarmoperatie een melkachtige pleura-effusie. Waaraan denk je?
+- `zt-iz-h11-072` (IZ, H11): Een patiënt heeft bilaterale infiltraten en een P/F van 260 bij een PEEP van 3 cm H₂O. Wat besluit je?
+- `zt-iz-h12-075` (IZ, H12): Een patiënt met peritonitis komt binnen met BD 80/40 mmHg en lactaat 4 mmol/l. Hij kreeg nog geen vocht. Kan je nu al formeel van septische shock spreken?
+- `zt-iz-h13-052` (IZ, H13): Een patiënt van 110 kg zonder extra verliezen krijgt onderhoudsvocht. Welk debiet past bij de vuistregel van de les?
+- `zt-multi-h14-006` (MULTI, H14): Welke score gebruik je voor ontslag uit de ontwaakzone, en welke grens leer je voor dit examen?
+- `zt-sem-h9-012` (SEM, H9): Een patiënt heeft koorts en een rood, gezwollen onderbeen; het letsel is oppervlakkig, scherp begrensd en verheven. Welke diagnose past het best?
+- `zt-sem-h9-017` (SEM, H9): Een patiënt met galstenen heeft pijn in de rechterbovenbuik, koorts en icterus. Welk beeld en welk beleid?
+- `zt-sem-h9-025` (SEM, H9): Een verpleegkundige berekent bij een postoperatieve patiënt een early warning score (NEWS) van 3. Wat is de gepaste reactie?
+- `zt-sem-h9-053` (SEM, H9): Je palpeert de buik van een gezonde, slanke student. Welke structuur kan je normaal onder je vingers laten rollen?
+- `zt-st-h4-001` (ANE, H4): Verhuizing van de PAZA naar de gewone afdeling is mogelijk bij een Aldrete-score van 9 of meer op 10.
+- `zt-st-h7-006` (HK, H7): Een hartfrequentie boven 100/min en een ademhalingsfrequentie boven 20/min zijn SIRS-criteria.
+- `zt-st-h7-025` (HK, H7): Een spontane bacteriële peritonitis bij levercirrose met ascites is een primaire peritonitis.
+- `zt-st-h8-032` (HK, H8): Nylon (Ethilon®) is een natuurlijke, resorbeerbare draad.
+- `zt-st-h8-033` (HK, H8): Een Donati-steek is een verticale matrassteek.
+- `zt-st-h9-011` (SEM, H9): Het sigmoïd is volgens de prof ook bij een gezonde persoon palpabel.
+- `zt-kf-h7-005` (HK, H7): SIRS-criteria (≥ 2)?
+- `zt-kf-h7-023` (HK, H7): Secundaire versus primaire peritonitis?
+- `zt-kf-h8-002` (HK, H8): Clavien-Dindo-classificatie?
+- `zt-kf-h8-045` (HK, H8): Brandwondgraden?
+- `zt-kf-h8-046` (HK, H8): Regel van 9?
+- `zt-kf-h8-047` (HK, H8): Catgut, nylon, Vicryl, Prolene?
+- `zt-kf-h8-048` (HK, H8): HAC, VAC, Donati?
+- `zt-kf-h8-049` (HK, H8): Welk antisepticum is de vreemde eend tussen ethanol, joodtinctuur, eosine in alcohol en isopropylalcohol?
+- `zt-kf-h8-050` (HK, H8): Tetanusprofylaxe (tabel oude examens), propere kleine wonde?
+- `zt-kf-h8-051` (HK, H8): Tetanusprofylaxe (tabel oude examens), vuile wonde?
+- `zt-oud-9-c` (ANE, H1): Geef de vier NYHA-klassen.
+- `zt-oud-16-b` (ANE, H1): Bij Mallampati klasse 3 zie je enkel het weke verhemelte.
+- `zt-oud-18-a` (ANE, H13): Het onderhoudsinfuus voor een patiënt van 75 kg is 115 ml/u kristalloïd.
+- `zt-oud-18-b` (ANE, H13): Het onderhoudsinfuus voor een patiënt van 75 kg is 125 ml/u kristalloïd.
+- `zt-oud-18-c` (ANE, H13): Het onderhoudsinfuus voor een patiënt van 70 kg is 110 ml/u kristalloïd.
+- `zt-oud-18-d` (ANE, H13): Het onderhoudsinfuus voor een volwassene is 100 ml per minuut colloïd.
+- `zt-oud-26` (ANE, H1): Een ASA 3-patiënt heeft bij een urgente ingreep 10 % kans op overlijden.
+- `zt-oud-33` (ANE, H3): Prilocaïne krijgt de voorkeur voor langdurige postoperatieve pijnstilling na een knieprothese.
+- `zt-oud-34` (ANE, H3): Omdat de n. peroneus en de n. tibialis afsplitsen van de n. ischiadicus, kan je een ingreep aan de voetrug doen met een lokaal anestheticum in de knieholte.
+- `zt-oud-37` (ANE, H4): Wat is juist over ontslag na anesthesie?
+- `zt-oud-42` (ANE, H2): Welke stelling over spierverslappers is juist?
+- `zt-oud-71-c` (IZ, H11): Hypercapnie kan niet optreden zonder hypoxie.
+- `zt-oud-72-b` (IZ, H10): Uit de lijst metabole acidose, hypokaliëmie, anemie en overvulling: welke twee zijn geen indicatie voor nierfunctievervangende therapie?
+- `zt-oud-77` (IZ, H10): Baseline creatinine 0,6 mg/dl; bij opname 0,8; dag 1 0,9; dag 2 1,0 mg/dl. Wanneer had de patiënt AKI?
+- `zt-oud-80` (IZ, H12): Welke parameter is het minst geschikt om hypoperfusie (onvoldoende weefseloxygenatie) te beoordelen?
+- `zt-oud-93` (HK, H8): Welk ontsmettingsmiddel breng je niet aan op een open wonde?
+- `zt-oud-94-a` (HK, H8): Tetanusprofylaxe bij een schone, rechte snijwonde; volledige primovaccinatie, laatste dosis > 20 jaar geleden: wat geef je?
+- `zt-oud-94-b` (HK, H8): Tetanusprofylaxe bij een vuile wonde; volledige primovaccinatie, laatste dosis 10–20 jaar geleden: wat geef je?
+- `zt-oud-94-c` (HK, H8): Tetanusprofylaxe bij een propere wonde; volledige primovaccinatie, laatste dosis < 5 jaar geleden: wat geef je?
+- `zt-oud-94-d` (HK, H8): Tetanusprofylaxe bij een propere wonde; volledige primovaccinatie, laatste dosis 10–20 jaar geleden: wat geef je?
+- `zt-oud-99-b` (HK, H7): Wat behandelt de huisarts in principe niet zelf?
+- `zt-oud-99-c` (HK, H5): Welke deeldiscipline is geen onderdeel van de algemene heelkunde?
+- `zt-oud-111-b` (SEM, H9): Een vrouw heeft hevige mesogastrische pijn; je vermoedt dunnedarmischemie. Wat verwacht je bij klinisch onderzoek?
+- `zt-oud-116` (SEM, H9): Een patiënt heeft een tumor van het rechter colon met levermetastasen. Welk teken past er het minst bij?
+- `zt-oud-122-d` (SEM, H9): Wat is geen symptoom van een sluimerende (trage) gastro-intestinale bloeding?
+
+### Hoofdvragen
+
+- `zt-hv-nuchterheid` (ANE): Bespreek "nuchter zijn": doel, risico, risicogroepen, geldt het ook bij LRA, wat bij een niet-nuchtere patiënt? Hoeveel uur geen heldere vloeistof, lichte maalt
+- `zt-hv-paza` (ANE): Waar moet je op letten in de PAZA (ontwaakzaal)? Bespreek minstens 3 aandachtspunten en wanneer de patiënt de PAZA of het dagziekenhuis mag verlaten.
+- `zt-hv-wondtypes` (HK): Bespreek de soorten wonden (agens, klinische aspecten, aanpak). Hoe verzorg je een wonde?
+
+### Casussen
+
+- `zt-cs-juni2026` (examen): 80-jarige fietser met een pertrochantere fractuur (juni 2026)
+- `zt-cs-2025` (examen): 80-jarige fietser met een heupfractuur (variant 2025)
+- `zt-cs-2022` (examen): 80-jarige fietser met een heupfractuur (variant 2022)
+- `zt-cs-juni2026-chole` (examen): 70-jarige obese diabetica voor een cholecystectomie (juni 2026)
+- `zt-cs-aug2026` (examen): COPD-patiënt na een gastrectomie met partiële oesofagectomie (augustus 2026)
+- `zt-cs-2023` (examen): 75-jarige claudicant voor een aorto-bifemorale bypass (2023)
+- `zt-cs-oud-thoracotomie` (examen): COPD-patiënt voor een lobectomie na bestraling (2015–2021)
+- `zt-cs-oud-liesbreuk` (examen): 75-jarige onder Marcoumar voor een liesbreukherstel (2015–2021)
+- `zt-cs-oud-voet` (examen): 70-jarige diabetica voor een voetamputatie (2015–2021)
+- `zt-cs-oud-colitis` (examen): 25-jarige met colitis ulcerosa na een ileocolische anastomose (2015–2021)
+- `zt-cs-kc2-sigmoid` (klinisch-college): 75-jarige COPD-patiënt voor een sigmoïdresectie
+- `zt-cs-var-ileus-ards` (variant): Variant: buikpijn en braken na een vroegere appendectomie
+- `zt-cs-var-aaa-acs` (variant): Variant: electief open herstel van een aorta-aneurysma
+- `zt-cs-var-iddm-keto` (variant): Variant: type 1-diabeticus voor een hemicolectomie
+- `zt-cs-var-cabg-tamponade` (variant): Variant: CABG en mitralisklepherstel bij een 72-jarige
+
+### Medicatie
+
+- `zt-med-ace-inhibitor`: ACE-inhibitor
+- `zt-med-sartan`: Sartanen (ARB)
+- `zt-med-p2y12`: P2Y12-remmer (clopidogrel)
+- `zt-med-dabigatran`: Dabigatran (Pradaxa®)
+
+### Vragenmaker zorgtraject: ANE
+
+# Te controleren: anesthesie (H1–H4), eigen oefenvragen
+
+| id | wat | waarom | bron |
+|---|---|---|---|
+| zt-ane-h1-057 | Waarom wordt een ACE-remmer vaak niet gegeven op de ochtend van de ingreep? | De les zegt niets expliciet over ACE-remmers. De vraag steunt op een aanvulling in H1 en op studentenantwoorden in oude casussen ('stoppen'). | H1 › Chronische medicatie: doorgeven tenzij… |
+| zt-ane-h3-021 | 'Dunne vezels eerst' versus 'gemyeliniseerde vezels makkelijker geblokkeerd' | De verzoening (bij gelijke diameter helpt myeline, maar een dikke vezel blijft moeilijker te blokkeren) is een aanvulling in de samenvatting en staat niet letterlijk op de dia. | H3 › Zenuwvezels: dun gaat eerst |
+| zt-ane-h3-035 | Chloroprocaïne: hoge pKa en toch snel | Les en dia spreken elkaar tegen over de vetoplosbaarheid en de verklaring. De vraag volgt de dia (hoge concentratie). | H3 › Zuur en base: hoe een lokaal anestheticum binnenraakt |
+| zt-ane-h3-064 | Interscaleen blok geeft bijna altijd een parese van de n. phrenicus | Dit is een aanvulling, het staat niet uitdrukkelijk op de dia's. | H3 › Perifere zenuwblokken |
+| zt-ane-h3-067 | Een popliteaal blok volstaat voor een ingreep aan de voetrug | Komt uit een oude stelling (2015). De dia's gaan er niet op in. | H3 › Perifere zenuwblokken |
+| zt-ane-h4-004 | Aldrete-drempel voor de overplaatsing van PAZA naar de afdeling | Prof. Rex en het examen van juni 2026 zeggen ≥ 9. Prof. Van de Velde zei in het klinisch college '8 of meer'. De vraag gebruikt ≥ 9 en laat ≥ 8 weg uit de opties. | H4 › Van de PAZA naar de afdeling: de Aldrete-score |
+| zt-st-h4-001 | Overplaatsing bij een Aldrete-score ≥ 9/10 (waar) | Zelfde punt als zt-ane-h4-004. | H4 › Van de PAZA naar de afdeling: de Aldrete-score |
+| zt-ane-h4-033 | Metamizol niet als snelle IV-bolus (hypotensie) | Dit is een aanvulling. De les noemt hypotensie als bijwerking, maar niet uitdrukkelijk het verband met de toedieningssnelheid. | H4 › Metamizol |
+| zt-ane-h4-048 | Elk anti-emeticum verlaagt het PONV-risico met ± 20 % (Apfel) | Volgens H4 noemde de prof bij een andere studie 'ongeveer een halvering per middel'. De vraag gebruikt 20 % (Apfel, NEJM 2004). | H4 › Profylaxe en behandeling |
+
+## Opmerkingen zonder vlag
+
+- **Nuchterheid voor heldere dranken (zt-ane-h1-071, -077 en de kernfeiten).** H1 en Z2 geven 1 u (de regel van UZ Leuven). Het voorbeeld in FORMAAT.md noemt 2 u, de klassieke ASA-regel. De vragen volgen de bron (1 u) en gebruiken 2 u als afleider.
+- **Spinale anesthesie 'onder L3' (H3) versus 'onder L2' (Z2).** De vragen volgen H3 en vragen niet naar de exacte grens.
+- **Mallampati.** Voor klasse 3 bestaan in de literatuur twee omschrijvingen. De vragen gebruiken enkel de omschrijving uit H1.
+- **Clopidogrel.** H1 noemt geen stoptermijn voor P2Y12-remmers. Geen enkel ANE-item heeft een termijn als juist antwoord. De enige vermelding is een afleider in zt-ane-h1-067; die zegt nu "7 dagen", zoals H14 casus 3 en Z2 vraag 129.
+
+## Geschrapt (17/12/2026)
+
+22 stellingen zijn weggelaten omdat OUD.json dezelfde stelling al bevat; OUD blijft. Hun id's blijven gereserveerd en worden niet hernummerd (lijst `SCHRAP` in `_scripts/ane/build.py`):
+- **woordelijk dubbel:** zt-st-h2-005, -008, -012, -020, -021 en zt-st-h3-002, -003, -009, -023, -026;
+- **bijna woordelijk dubbel:** zt-st-h1-006, -015, zt-st-h2-003, -015, -017, -022 en zt-st-h3-001, -013, -014 (prilocaïne, stond hierboven), -025;
+- **zelfde inhoud:** zt-st-h3-010 (= zt-oud-24-a) en zt-st-h3-022 (= zt-oud-22-a/b).
+
+### Vragenmaker zorgtraject: CASUS
+
+# Te controleren: casussen en medicatie
+
+Items met `teControleren: true` in `CASUSSEN.json` en `MEDICATIE.json`. Per item: id, wat, waarom.
+
+## Labowaarden en bloedgassen
+
+| id | wat | waarom |
+|---|---|---|
+| zt-cs-juni2026-iz-4 | Bloedgas pH 7,2 / PaCO₂ 29 / HCO₃⁻ 12 | Z2 125 geeft in één versie HCO₃⁻ 20 en pCO₂ 33: dat geeft volgens Henderson-Hasselbalch een pH van 7,405, niet 7,2. Ik gebruikte de versie met 12/29 (berekend: pH 7,24). Ook die wijkt nog af van 7,2. |
+| zt-cs-juni2026-chole-iz-3 | Bloedgas pH 7,27 / PaCO₂ 20 / HCO₃⁻ 12 (Z2 126) | Met Henderson-Hasselbalch geven deze waarden een pH van 7,40. De waarden staan letterlijk zo in Z2 en zijn niet aangepast. De stappen gaan uit van een acidose. |
+| zt-cs-2023-iz-2 | Bloedgas 7,23 / 33,8 / 14,3: de compensatie wordt als "onvoldoende" geïnterpreteerd | De verwachte PaCO₂ is 40 − 1,2 × 9,7 ≈ 28,4. Gemeten is 33,8, dus "onvoldoende gecompenseerd" (bijkomende respiratoire component). Z2 128 geeft geen modelinterpretatie. |
+
+## Medicatiebeleid
+
+| id | wat | waarom |
+|---|---|---|
+| zt-cs-2025-ane-2 | ACE-inhibitor stoppen | Z2 125 f) vermeldt "ACE-i stoppen", maar in de medicatielijst van die versie staat geen ACE-inhibitor. Nagaan of die erin hoort. |
+| zt-cs-2023-ane-4, zt-med-dabigatran | Stoptermijn dabigatran | Volgens H1 is het 3–5 dagen naargelang de nierfunctie, maar in Z2 128 staat ± 2–4 dagen. In de vraag geldt H1 als norm. Beide termijnen worden vermeld. |
+| zt-med-ace-inhibitor, zt-med-sartan | Uitzondering "eventueel doorgeven bij slecht geregeld hartfalen of hypertensie" | De les zegt hier niets expliciet over. In de samenvatting is het een aanvulling ("argumenteer"). |
+| zt-cs-var-ileus-ards-ane-1 | Sartan stoppen op de dag van de ingreep | H1 noemt sartanen alleen als aanvulling naast de ACE-inhibitor. |
+| zt-cs-var-aaa-acs-ane-2 | Apixaban "langer bij nierinsufficiëntie" en insuline "aanpassen" | Voor apixaban geeft de samenvatting geen exact aantal dagen bij nierinsufficiëntie. Het insulinebeleid is overgenomen uit H14 casus 3. |
+| zt-med-p2y12, zt-cs-juni2026-chole-ane-3, zt-cs-kc3-wigexcisie-ane-2, zt-cs-var-cabg-tamponade-ane-1 | Stoptermijn clopidogrel: overal 7 dagen | H1 noemt geen aantal dagen. H14 casus 3 en Z2 129 zeggen 7 dagen, Z2 126 zegt 5–7 dagen. De bank volgt nu overal 7 dagen; bij de casus uit Z2 126 staat de 5–7 dagen in de reden. |
+| zt-cs-oud-voet-ane-1 | Clopidogrel "doorgeven" bij een dringende amputatie | Herwerkt na de controle (17/12). Z2 129 zegt "clopidogrel 7 dagen stoppen", maar de patiënte wordt pas de dag vooraf gezien en de infectie kan niet wachten. Daarom: doorgeven na multidisciplinair overleg, geen neuraxiale techniek. Dat is een eigen afleiding uit H1 (afweging bloeding versus trombose). |
+| zt-cs-var-iddm-keto-ane-1 | Insulinebeleid bij type 1-diabetes | Overgenomen van het schema in H14 casus 3 (type 2 met insuline). Dat een type 1-diabeticus zonder insuline een ketoacidose maakt, staat in H13 (LUK) en niet in een aparte sectie. |
+
+## Anesthesie
+
+| id | wat | waarom |
+|---|---|---|
+| zt-cs-aug2026-ane-2 | Punctieniveau thoracale epidurale | Z2 127 noemt T6–T8. H3 noemt T7–T9 of T8–T9 voor bovenbuikchirurgie. Het modelantwoord aanvaardt de midthoracale regio. |
+| zt-cs-oud-liesbreuk-ane-3 | Blokhoogte voor een liesbreuk: "T6–T10 (lage abdominale chirurgie)" | Uit de tabel in H3. Voor een liesbreuk wordt vaak T10 als ondergrens genoemd. Nakijken of T6–T10 als antwoord past. |
+| zt-cs-oud-voet-ane-3 | ASA-klasse | Gereconstrueerde opgave (Z2 129). De klasse hangt af van hoe ernstig de sepsis is. Er staat een aanvaardbaar alternatief bij. |
+
+## Rangschikken en interpretatie
+
+| id | wat | waarom |
+|---|---|---|
+| zt-cs-juni2026-iz-2, zt-cs-2022-iz-1, zt-cs-oud-thoracotomie-iz-1, zt-cs-oud-colitis-hk-2 | Volgorde van de oorzaken | Alleen het eerste item volgt rechtstreeks uit de casus. Over de volgorde van de rest valt te discussiëren. |
+| zt-cs-aug2026-iz-4 | Kortopen ARDS/empyeem na slokdarmchirurgie | Zelf opgebouwd modelantwoord. Z2 127 geeft geen sleutel. |
+| zt-cs-var-cabg-tamponade-hk-1 | "Een stolsel verstopt de drain" | Dit klinische mechanisme staat niet letterlijk in de samenvatting. Het volgt uit H8 › Cardiaal en H12 (tamponade). |
+
+## Indeling causaal/supportief: antibiotica
+
+| id | wat | waarom |
+|---|---|---|
+| zt-cs-juni2026-iz-3, zt-cs-2023-iz-3, zt-cs-oud-thoracotomie-iz-3, zt-cs-oud-voet-iz-2 | Antibiotica staan bij "causaal" | H12 (theorie sepsis) zegt "Causaal: antibiotica" + broncontrole. H14 › Vraag 11 zet ze bij casus 2 onder supportief. De bank volgt overal H12; de uitleg vermeldt de tegenspraak. In zt-cs-kc2-sigmoid-hk-1 (de casus uit H14 zelf) staan ze bewust niet in de oefening. De hemoculturen (diagnostiek) zijn uit juni2026-iz-3 gehaald. |
+
+## Succinylcholine bij sepsis
+
+| id | wat | waarom |
+|---|---|---|
+| zt-cs-kc2-sigmoid-ane3-1 | RSI bij de septische heringreep | H14 › Vraag 12 noemt succinylcholine of een hoge dosis rocuronium. H2 noemt sepsis een contra-indicatie voor succinylcholine. Het modelantwoord kiest rocuronium en vermeldt de tegenspraak; zt-cs-var-ileus-ards-ane-3 zegt hetzelfde. |
+
+## Hele casussen
+
+| id | waarom |
+|---|---|
+| zt-cs-oud-thoracotomie, zt-cs-oud-liesbreuk, zt-cs-oud-voet, zt-cs-oud-colitis | Z2 129 is een bundel losse oude vragen. Hoe ik die over vier casussen en over ANE/HK/IZ verdeelde, is mijn eigen reconstructie. |
+| zt-cs-juni2026, zt-cs-2025, zt-cs-2022, zt-cs-juni2026-chole, zt-cs-aug2026, zt-cs-2023 | Bevatten minstens één vraag hierboven (de vlag op casusniveau is daarvan afgeleid). |
+
+## Andere opmerkingen (geen vlag, wel nakijken)
+
+- Aldrete-ontslaggrens: ≥ 9 tegenover ≥ 8 in verschillende bronnen. Er gaat geen vraag over het exacte getal.
+- In de echte casussen heb ik ontbrekende labowaarden niet verzonnen. Waar een waarde nodig was, staat ze als "Stel: …" in de vraag (zt-cs-kc3-wigexcisie: glycemie 380 en TDD; zt-cs-oud-voet: lactaat > 2).
+
+### Vragenmaker zorgtraject: HK
+
+# Te controleren – heelkunde (H5–H8), eigen oefenvragen
+
+| id | wat | waarom | bron |
+|---|---|---|---|
+| zt-hk-h7-011 | Welke parameter hoort NIET bij de SIRS-criteria? | H7 geeft HF > 100/min als SIRS-criterium; de klassieke SIRS-definitie gebruikt HF > 90/min. Controleer de dia. | H7 › Algemene tekens: van SIRS tot septische shock |
+| zt-hk-h7-073 | Wat is een primaire peritonitis? | Primaire peritonitis staat niet op de dia's (aanvulling in H7, discussie in examens 2021/2023). | H7 › Secundaire peritonitis |
+| zt-st-h7-006 | Een hartfrequentie boven 100/min en een ademhalingsfrequentie boven 20/min zijn SIRS-criteria. | H7 geeft HF > 100/min als SIRS-criterium; de klassieke SIRS-definitie gebruikt HF > 90/min. Controleer de dia. | H7 › Algemene tekens: van SIRS tot septische shock |
+| zt-st-h7-025 | Een spontane bacteriële peritonitis bij levercirrose met ascites is een primaire peritonitis. | Primaire peritonitis staat niet op de dia's (aanvulling in H7, discussie in examens 2021/2023). | H7 › Secundaire peritonitis |
+| zt-kf-h7-005 | SIRS-criteria (≥ 2)? | H7 geeft HF > 100/min als SIRS-criterium; de klassieke SIRS-definitie gebruikt HF > 90/min. Controleer de dia. | H7 › Algemene tekens: van SIRS tot septische shock |
+| zt-kf-h7-023 | Secundaire versus primaire peritonitis? | Primaire peritonitis staat niet op de dia's (aanvulling in H7, discussie in examens 2021/2023). | H7 › Secundaire peritonitis |
+| zt-hk-h8-035 | Welk teken gaat volgens het modelantwoord van de oude examens vaak vooraf aan een evisceratie (platzbauch)? | Komt uit het modelantwoord Z2 vraag 84, niet uit H8 zelf (H8 les 4 zonder transcript). | Z2 vraag 84; H8 › Eventratie versus evisceratie |
+| zt-hk-h8-036 | Waarom kiest men bij een evisceratie voor een resorbeerbare (Vicryl) mesh en bij een eventratie voor een synthetische? | Redenering (besmet veld → resorbeerbare mesh) is afgeleid, niet letterlijk in H8. | H8 › Eventratie versus evisceratie; H7 › Laattijdige (chronische) wondinfectie en protheseinfecties |
+| zt-hk-h8-044 | Bij wie en waar ontstaat een keloïd vaker? | Risicoprofiel keloïd is een aanvulling (studentenantwoord), niet van de dia. | H8 › Verwikkelde wondheling |
+| zt-hk-h8-094 | Waarop is de Clavien-Dindo-classificatie van complicaties gebaseerd? | Clavien-Dindo is een aanvulling, niet uit de dia's/les. | H8 › Specifieke heelkundige verwikkelingen (urgenties) |
+| zt-hk-h8-112 | Hoe behandel je een bijtwonde? | Aanvulling uit oude examens/standaardkennis (wondtypes, brandwonden, hechtmateriaal, antiseptica): staat niet op de dia's 2026–2027 (Z3). | H8 › Aanvulling: wondtypes, hechtingen, antiseptica, tetanus en brandwonden uit de oude examens |
+| zt-hk-h8-113 | Waarom is een steekwonde gevaarlijker dan ze er uitwendig uitziet? | Aanvulling uit oude examens/standaardkennis (wondtypes, brandwonden, hechtmateriaal, antiseptica): staat niet op de dia's 2026–2027 (Z3). | H8 › Aanvulling: wondtypes, hechtingen, antiseptica, tetanus en brandwonden uit de oude examens |
+| zt-hk-h8-114 | Een brandwonde is wit, minder pijnlijk en reikt tot in de diepe dermis. Welke graad en waarom is dat belangrijk? | Aanvulling uit oude examens/standaardkennis (wondtypes, brandwonden, hechtmateriaal, antiseptica): staat niet op de dia's 2026–2027 (Z3). | H8 › Aanvulling: wondtypes, hechtingen, antiseptica, tetanus en brandwonden uit de oude examens |
+| zt-hk-h8-115 | Volgens de regel van 9: hoeveel procent lichaamsoppervlak is verbrand als beide armen en de voorzijde van de romp aangetast zijn? | Aanvulling uit oude examens/standaardkennis (wondtypes, brandwonden, hechtmateriaal, antiseptica): staat niet op de dia's 2026–2027 (Z3). | H8 › Aanvulling: wondtypes, hechtingen, antiseptica, tetanus en brandwonden uit de oude examens |
+| zt-hk-h8-116 | Welk hechtmateriaal is natuurlijk én resorbeerbaar? | Aanvulling uit oude examens/standaardkennis (wondtypes, brandwonden, hechtmateriaal, antiseptica): staat niet op de dia's 2026–2027 (Z3). | H8 › Aanvulling: wondtypes, hechtingen, antiseptica, tetanus en brandwonden uit de oude examens |
+| zt-hk-h8-117 | Welke draad is synthetisch, resorbeerbaar en gevlochten (polyfilament)? | Aanvulling uit oude examens/standaardkennis (wondtypes, brandwonden, hechtmateriaal, antiseptica): staat niet op de dia's 2026–2027 (Z3). | H8 › Aanvulling: wondtypes, hechtingen, antiseptica, tetanus en brandwonden uit de oude examens |
+| zt-hk-h8-118 | Waarom gebruikt men alcoholische antiseptica niet op een open wonde? | Aanvulling uit oude examens/standaardkennis (wondtypes, brandwonden, hechtmateriaal, antiseptica): staat niet op de dia's 2026–2027 (Z3). | H8 › Aanvulling: wondtypes, hechtingen, antiseptica, tetanus en brandwonden uit de oude examens |
+| zt-hk-h8-119 | Een patiënt met een propere, kleine snijwonde is volledig gevaccineerd; de laatste dosis is 12 jaar geleden. Wat geef je volgens de tabel uit de oude examens? | Tetanustabel volgt de antwoorden van oude examens; Z3 vraagt controle met de actuele HGR-richtlijn. | H8 › Aanvulling: wondtypes, hechtingen, antiseptica, tetanus en brandwonden uit de oude examens |
+| zt-hk-h8-120 | Een patiënt met een vuile wonde weet niet of hij ooit gevaccineerd werd. Wat geef je volgens de tabel uit de oude examens? | Tetanustabel volgt de antwoorden van oude examens; Z3 vraagt controle met de actuele HGR-richtlijn. | H8 › Aanvulling: wondtypes, hechtingen, antiseptica, tetanus en brandwonden uit de oude examens |
+| zt-st-h8-032 | Nylon (Ethilon®) is een natuurlijke, resorbeerbare draad. | Aanvulling uit oude examens/standaardkennis (wondtypes, brandwonden, hechtmateriaal, antiseptica): staat niet op de dia's 2026–2027 (Z3). | H8 › Aanvulling: wondtypes, hechtingen, antiseptica, tetanus en brandwonden uit de oude examens |
+| zt-st-h8-033 | Een Donati-steek is een verticale matrassteek. | Aanvulling uit oude examens/standaardkennis (wondtypes, brandwonden, hechtmateriaal, antiseptica): staat niet op de dia's 2026–2027 (Z3). | H8 › Aanvulling: wondtypes, hechtingen, antiseptica, tetanus en brandwonden uit de oude examens |
+| zt-kf-h8-002 | Clavien-Dindo-classificatie? | Clavien-Dindo is een aanvulling, niet uit de dia's/les. | H8 › Specifieke heelkundige verwikkelingen (urgenties) |
+| zt-kf-h8-045 | Brandwondgraden? | Aanvulling uit oude examens/standaardkennis (wondtypes, brandwonden, hechtmateriaal, antiseptica): staat niet op de dia's 2026–2027 (Z3). | H8 › Aanvulling: wondtypes, hechtingen, antiseptica, tetanus en brandwonden uit de oude examens |
+| zt-kf-h8-046 | Regel van 9? | Aanvulling uit oude examens/standaardkennis (wondtypes, brandwonden, hechtmateriaal, antiseptica): staat niet op de dia's 2026–2027 (Z3). | H8 › Aanvulling: wondtypes, hechtingen, antiseptica, tetanus en brandwonden uit de oude examens |
+| zt-kf-h8-047 | Catgut, nylon, Vicryl, Prolene? | Aanvulling uit oude examens/standaardkennis (wondtypes, brandwonden, hechtmateriaal, antiseptica): staat niet op de dia's 2026–2027 (Z3). | H8 › Aanvulling: wondtypes, hechtingen, antiseptica, tetanus en brandwonden uit de oude examens |
+| zt-kf-h8-048 | HAC, VAC, Donati? | Aanvulling uit oude examens/standaardkennis (wondtypes, brandwonden, hechtmateriaal, antiseptica): staat niet op de dia's 2026–2027 (Z3). | H8 › Aanvulling: wondtypes, hechtingen, antiseptica, tetanus en brandwonden uit de oude examens |
+| zt-kf-h8-049 | Welk antisepticum is de vreemde eend tussen ethanol, joodtinctuur, eosine in alcohol en isopropylalcohol? | Aanvulling uit oude examens/standaardkennis (wondtypes, brandwonden, hechtmateriaal, antiseptica): staat niet op de dia's 2026–2027 (Z3). | H8 › Aanvulling: wondtypes, hechtingen, antiseptica, tetanus en brandwonden uit de oude examens |
+| zt-kf-h8-050 | Tetanusprofylaxe (tabel oude examens), propere kleine wonde? | Tetanustabel volgt de antwoorden van oude examens; Z3 vraagt controle met de actuele HGR-richtlijn. | H8 › Aanvulling: wondtypes, hechtingen, antiseptica, tetanus en brandwonden uit de oude examens |
+| zt-kf-h8-051 | Tetanusprofylaxe (tabel oude examens), vuile wonde? | Tetanustabel volgt de antwoorden van oude examens; Z3 vraagt controle met de actuele HGR-richtlijn. | H8 › Aanvulling: wondtypes, hechtingen, antiseptica, tetanus en brandwonden uit de oude examens |
+
+## Algemene opmerkingen
+- H8 vanaf ‘Postoperatieve problemen’ steunt op dia's zonder transcript (Z3); vragen daarover volgen de samenvatting.
+- Z2 vraag 99 noemt cardiale heelkunde als ‘niet algemene heelkunde’, H5 zegt urologie (cardiaal is nu een hogere opleiding binnen de algemene chirurgie). De eigen vragen volgen H5.
+- H6 nuchterheid (2 u / 6 u) wijkt af van de anesthesie (H1: 1 u / 8 u). MKV vraagt enkel het doel; de kernfeitkaart noemt beide.
+- H7 verwijst voor Sepsis-3 naar H11; de definitie staat in H12.
+
+### Vragenmaker zorgtraject: HV
+
+# Te controleren: hoofdvragen
+
+| id | wat | waarom |
+|---|---|---|
+| zt-hv-nuchterheid | nuchterheid heldere vloeistof: 1 u of 2 u | H1 (anesthesie Leuven) zegt 1 u, H6 (heelkunde, les) zegt 2 u. Het modelantwoord leert 1 u (Leuven) en noemt 2 u als algemene richtlijn. teControleren = true. |
+| zt-hv-nuchterheid | b05 + b09: "4 risicogroepen naar keuze" | Trefwoorden kunnen "4 uit 8" niet exact tellen. Nu: b05 (1 punt) = minstens één van de 8 groepen; b09 (1 punt) = minstens één acute/mechanische groep én één groep met vertraagde lediging of reflux. Wie vier groepen uit één helft noemt, krijgt 1 van de 2 punten. |
+| zt-hv-paza | Aldrete-grens voor ontslag uit de PAZA | H4 geeft ≥ 9/10 (prof. Rex); een ander college (H14) noemt ≥ 8. Het rooster vraagt "9" (als ≥ 9, 9/10, minstens 9). teControleren = true. |
+| zt-hv-wondtypes | volledige hoofdvraag | De wondtypes staan niet meer op de dia's 2026–2027; alles komt uit de aanvulling in H8 op basis van oude examens en Z2. Mogelijk geen leerstof meer. teControleren = true. |
+| zt-hv-asa | bouwsteen NYHA (b07, gewicht 0,5) | De NYHA-indeling staat niet als eigen kop in de samenvatting; de bron is Z2 vraag 9. Laag gewicht gegeven. |
+| zt-hv-last | jaartallen | Z2 vraag 2 noemt 2025, H3 noemt 2024 voor dezelfde hoofdvraag. Ik volgde Z2. |
+| zt-hv-5w | jaartallen | Z2 vraag 81 noemt 2014, 2016, 2025, juni 2026 (1); H8 noemt 2016, 2024, juni 2026. Ik volgde Z2. |
+| zt-hv-sepsis, zt-hv-shock, zt-hv-aki, zt-hv-last | herhaal telt ook deelvragen | De korte vragen 53, 54, 55, 60 (en 12) zijn deelvragen van de hoofdvraag; hun jaren tellen mee in "jaren" en "herhaal". Enkel de letterlijke hoofdvraag: sepsis 1, shock 3, AKI 2, LAST 7. |
+| zt-hv-vochtbeleid, zt-hv-voeding, zt-hv-ileus | eigen hoofdvraag met verwante Z2-vragen | De vraag zelf is eigen formulering (eigen = true), maar `z2` en `jaren` bevatten nu de verwante oude vragen (56, 58, 64 / 59, 69 / casus 126, 127), zodat `herhaal` toont hoe vaak het onderwerp gevraagd werd (9, 7, 2). |
+| zt-hv-mis, zt-hv-eventratie, zt-hv-last, zt-hv-componenten | verwijderde bouwsteen-id's | Herstelronde 17/12: niet-gevraagde onderdelen geschrapt. Weg: mis-b01, b07, b08, b09; eventratie-b04, b05; last-b03, b10; componenten-b08. Nieuw: mis-b10, b11, b12; eventratie-b06, b07; nuchterheid-b09. Geen bestaande id kreeg een andere betekenis, behalve eventratie-b03 (was "urgentie en behandeling", nu enkel "urgentie"). |
+| zt-hv-epiduraalhematoom / zt-hv-neuraxiaal | kruistest 8,5/10 | Het modelantwoord van neuraxiaal behandelt het epiduraal hematoom als complicatie. Inhoudelijke overlap, geen fout in de trefwoorden. |
+| zt-hv-eventratie / zt-hv-wondheling | kruistest 5/10 | Het modelantwoord van wondheling bespreekt eventratie en evisceratie als wondverwikkeling. Inhoudelijke overlap. |
+| zt-hv-ponv / zt-hv-paza | kruistest 5/10 | Het PAZA-antwoord bevat de Apfel-percentages en de rescue-regel. Inhoudelijke overlap. |
+
+### Vragenmaker zorgtraject: IZ
+
+# Te controleren: intensieve geneeskunde (H10–H13) en multidisciplinair (H14), eigen vragen
+
+Bestanden: `MKV_IZ.json`, `STELLINGEN_IZ.json`, `KERNFEITEN_IZ.json`. Items hieronder staan op `teControleren: true`.
+
+| id | wat | waarom |
+|---|---|---|
+| zt-iz-h11-052 | Chylothorax na een slokdarmoperatie als casusdetail | H11 noemt enkel "letsel van de ductus thoracicus", zonder ingreep; de context is zelf gekozen. |
+| zt-iz-h11-072 | P/F 260 bij PEEP 3 cm H₂O = "formeel nog geen ARDS" | Afgeleid uit criterium 4 (PaO₂/FiO₂ ≤ 300 bij CPAP/PEEP ≥ 5); H11 zegt het expliciet enkel voor een spontaan ademende patiënt zonder CPAP. |
+| zt-iz-h12-075 | Vóór adequate vulling spreek je nog niet formeel van septische shock | Interpretatie van "in afwezigheid van hypovolemie (dus na adequate vochtresuscitatie)" uit H12; controleer of je dit zo wil bevragen. |
+| zt-iz-h13-052 | 110 kg × 30 ml/kg/dag = 137,5 ml/u → begrensd op 100 ml/u | H13 zegt "≈ 30 ml/kg/dag (max. 100 ml/u)", maar werkt de bovengrens bij zwaar gewicht niet uit. |
+| zt-multi-h14-006 | Aldrete-grens voor ontslag: ≥ 9/10 | H14 noemt ≥ 8 (prof. Van de Velde, les) én ≥ 9/10 (cursus prof. Rex, H4) en raadt aan ≥ 9 te leren. |
+
+Opmerkingen zonder vlag:
+- Twee H13-vragen steunen op een *(aanvulling)* in de samenvatting, niet op de dia: maagsap bevat maar ± 10 mmol/l K⁺ (hypokaliëmie bij braken is vooral renaal) en AB-plasma is de universele plasmadonor.
+- AKI-vragen gebruiken enkel de creatininecriteria uit H10 (≥ 0,3 mg/dl binnen 48 u of ≥ 50 % binnen 1 week t.o.v. de eigen baseline). H10 noemt urinedebietcriteria en graden AKI-1–3 zonder getallen; de "0,5 ml/kg/u gedurende 6 u" uit Z2 50 is bewust niet gebruikt. De naam "KDIGO" komt niet in de samenvatting voor en dus ook niet in de vragen.
+- `zt-iz-h13-107` gebruikt exact de bloedgaswaarden van de lescasus (aorta-interponaat, H13); de andere bloedgasvragen zijn varianten met eigen getallen.
+
+## Herstelronde 17/12 (controle_zorgtraject_bank_2026-12-17.md)
+- `zt-multi-h14-021`: H14 (vraag 12) noemt "succinylcholine of hoge dosis rocuronium" bij de septische patiënt, H2 noemt sepsis een contra-indicatie voor succinylcholine. De vraag volgt nu H2 (hoge dosis rocuronium) en vermeldt de tegenstrijdigheid in `waarom`; bron aangevuld met H2. Laat nakijken welke lijn de profs verwachten.
+- `zt-multi-h14-030`: de H14-kop bevat zelf een ";" (letterlijke kop, niet aangepast). Validators die `bron` op ";" splitsen moeten daar rekening mee houden.
+
+### Vragenmaker zorgtraject: OUD
+
+# Te controleren: oude examenvragen (OUD.json)
+
+Items met `teControleren: true`. Per regel: id, wat, waarom.
+
+| id | wat | waarom |
+|---|---|---|
+| `zt-oud-9-c` | NYHA-klassen | Staat niet in H0–H14, enkel als aanvulling in Z2 9 (Z3: niet op de dia's); formulering klasse I/II controleren. |
+| `zt-oud-16-b` | Mallampati klasse 3 'enkel het weke verhemelte' | H1 en Z2 noemen dit fout (basis van de uvula zichtbaar), maar studenten discussieerden of 'enkel het weke verhemelte' bij klasse 3 als juist bedoeld was. |
+| `zt-oud-18-a` | 4-2-1-regel onderhoudsinfuus | De 4-2-1-regel staat niet op de dia's (aanvulling Z2 18); prof. Gunst rekent met ≈ 30 ml/kg/dag (75 kg ≈ 94 ml/u). Antwoord hangt af van welke prof de vraag stelt. |
+| `zt-oud-18-b` | 4-2-1-regel onderhoudsinfuus | De 4-2-1-regel staat niet op de dia's (aanvulling Z2 18); prof. Gunst rekent met ≈ 30 ml/kg/dag (75 kg ≈ 94 ml/u). Antwoord hangt af van welke prof de vraag stelt. |
+| `zt-oud-18-c` | 4-2-1-regel onderhoudsinfuus | De 4-2-1-regel staat niet op de dia's (aanvulling Z2 18); prof. Gunst rekent met ≈ 30 ml/kg/dag (75 kg ≈ 94 ml/u). Antwoord hangt af van welke prof de vraag stelt. |
+| `zt-oud-18-d` | 4-2-1-regel onderhoudsinfuus | De 4-2-1-regel staat niet op de dia's (aanvulling Z2 18); prof. Gunst rekent met ≈ 30 ml/kg/dag (75 kg ≈ 94 ml/u). Antwoord hangt af van welke prof de vraag stelt. |
+| `zt-oud-26` | ASA 3E 10 % mortaliteit | Leerstof geeft geen percentage; Z2 beoordeelt 'fout' met een aanvulling (klassiek enkele procenten). Afleiders/verbetering nakijken. |
+| `zt-oud-33` | Werkingsduur prilocaïne | Z2 noemt prilocaïne 'kortwerkend', H3 plaatst het bij de intermediaire middelen; verbetering bewust neutraal geformuleerd. |
+| `zt-oud-34` | Popliteaal blok voetrug | H3 markeert dit als aanvulling: de dia's gaan er niet op in. |
+| `zt-oud-37` | Aldrete ≥ 9 vs ≥ 8 | Prof. Rex zegt ≥ 9/10; in het klinisch college zei prof. Van de Velde '8 of meer' (Z3). |
+| `zt-oud-42` | Diafragma als laatste/eerste | In de studentenreconstructie stond het omgekeerd; Z2 en H2 volgen het mechanisme (diafragma resistent). |
+| `zt-oud-71-c` | Afgeleide stelling 'hypercapnie kan niet zonder hypoxie' | Volgens Z2 een foute optie in de reconstructie; de exacte formulering en verbetering zijn afgeleid uit H11. |
+| `zt-oud-72-b` | Vorm van de oudere variant | Z2 geeft twee niet-indicaties (hypokaliëmie én anemie); de oorspronkelijke vraagvorm is onbekend, hier omgezet naar 'welke twee'. |
+| `zt-oud-77` | AKI dag 1 en dag 2 | Studenten twijfelden ('enkel dag 2'); H10 en Z2 verdedigen 'dag 1 en dag 2'. Officieel antwoord onbekend; opties gereconstrueerd. |
+| `zt-oud-80` | Onvolledige reconstructie | Z2: 'onvolledig gereconstrueerd', antwoord 'waarschijnlijk PaO₂'; enkel 'transport van hemoglobine' en 'PaO₂' zijn als opties bekend, de rest is uit H12 gereconstrueerd. |
+| `zt-oud-93` | Antisepticum op open wonde | Z2: 'waarschijnlijk' chloorhexidine bedoeld; studenten hadden dit niet gezien. De toevoeging '(alcoholische huidontsmetting)' is een interpretatie. |
+| `zt-oud-94-a` | Tetanusprofylaxe | De tetanustabel volgt de oude examenantwoorden; Z3 vraagt ze te checken met de actuele HGR-richtlijn. |
+| `zt-oud-94-b` | Tetanusprofylaxe | De tetanustabel volgt de oude examenantwoorden; Z3 vraagt ze te checken met de actuele HGR-richtlijn. |
+| `zt-oud-94-c` | Tetanusprofylaxe | De tetanustabel volgt de oude examenantwoorden; Z3 vraagt ze te checken met de actuele HGR-richtlijn. |
+| `zt-oud-94-d` | Tetanusprofylaxe | De tetanustabel volgt de oude examenantwoorden; Z3 vraagt ze te checken met de actuele HGR-richtlijn. |
+| `zt-oud-99-b` | Huisarts-vraag | De leerstof bespreekt niet wat een huisarts zelf doet; enkel het antwoord 'fistel' komt uit Z2. |
+| `zt-oud-99-c` | Cardiaal of urologie? | Z2 99 geeft 'cardiale heelkunde', H5 geeft 'urologie' (cardiaal is nu een bijzondere bekwaamheid binnen de algemene chirurgie). Hier H5 gevolgd. |
+| `zt-oud-111-b` | Dunnedarmischemie, juni 2026 | Officieel juist antwoord was volgens de reconstructie 'vage viscerale midgutpijn'; studenten twijfelden met 'vlotte palpatie'. Opties hier gereconstrueerd. |
+| `zt-oud-116` | Rechter colontumor | Opties onbekend; Z2 zegt dat reconstructies en studentendiscussie onzeker zijn. Opties uit H9 gereconstrueerd. |
+| `zt-oud-122-d` | Sluimerende GI-bloeding | Z2: 'afhankelijk van de opties' (acuut shockbeeld of icterus); opties hier gereconstrueerd. |
+
+## Metadata
+
+- Bij Z2 107, 108 en 110 staat in Z2 enkel '2014–2026' of 'bijna elk jaar'; `jaren` is daar uitgebreid tot alle examenjaren uit Z2 (2014, 2015, 2016, 2017, 2019, 2021, 2022, 2023, 2025, juni 2026), wat `herhaal` = 10 geeft. Bij Z2 103 ('2014–2019') en 104 ('2014–2023') staat het bereik letterlijk (`herhaal` = 1), omdat niet elk begrip elk jaar gevraagd werd.
+- Juni 2026 had twee examenmomenten: Z2 'juni 2026' staat als `"juni 2026 (1)"`, Z2 'examen 2 juni 2026' als `"juni 2026 (2)"`; 'herexamen augustus 2026' als `"aug 2026"`. OUD_INDEX gebruikt dezelfde labels voor alle 130 rijen (rijen van andere agents afgeleid uit de Z2-kop).
+- Z2 118 (koorts bij pneumonie) is een semiologievraag, maar de uitleg staat in H5 › Accuraatheid van een test: `onderdeel` SEM, `hoofdstuk` 5.
+
+### Vragenmaker zorgtraject: SEM
+
+# Te controleren: semiologie (H9) en HERKENNEN.json
+
+| id | wat | waarom |
+|---|---|---|
+| zt-sem-h9-012 | Erysipelas (oppervlakkig, scherp begrensd, verheven) vs cellulitis (dieper, onscherp) | Staat in H9 als *(aanvulling)*, niet uit les of dia's. |
+| zt-sem-h9-017 | Trias van Charcot = cholangitis → ERCP en stent | Charcot en het beleid zijn een *(aanvulling)* in H9; de les noemt enkel "pijnlijke icterus met koorts = cholangitis". |
+| zt-sem-h9-025 | NEWS: score 1 sneller herhalen, 2 arts, 3 upgrade van zorg | H9 schrijft "elke parameter krijgt een score" en koppelt de reactie aan "score 1/2/3"; onduidelijk of dat een totaalscore of een score per parameter is. |
+| zt-sem-h9-053, zt-st-h9-011 | Sigmoïd "steeds palpabel" | Antwoord volgens de prof (Z2 115), maar studenten twijfelden met de leverrand. |
+| HERKENNEN zt-hk-5w-welke, item "Hectische koorts en buikpijn rond dag 7–10…" → Wound | Diep intra-abdominaal abces onder "Wound" | De tabel in H8 zet het abces onder Wound, maar de aanvulling in H8 noemt ook een 5e W "weeks" voor een diep abces. |
+| HERKENNEN zt-hk-beeld-grafieken, item I3_p064 (echo wet/dry) | Boodschap "echo helpt overvulling en hypovolemie te onderscheiden" | H12 geeft geen uitleg bij de afzonderlijke echobeelden (hart, vena cava, long); de vraag blijft daarom algemeen. |
+| HERKENNEN zt-hk-beeld-diagnose, item HK3_p034 → Cutane sinus | Op de dia staat "methyleenblauw in fistel opspuiten", maar H7 toont de figuur als cutane sinus | De samenvatting gevolgd; de waarom legt het verschil sinus/fistel uit. (Herstelronde 17/12) |
+| HERKENNEN zt-hk-dermatomen, item ligamentum inguinale → T12 | Dia 47 bevat de tabel "Inguinal ligament T12" en een kadertje "L1 Lies" | H3 en de tabel geven T12; het kadertje is geïnterpreteerd als de liesstreek net onder het ligament (T12/L1-grens). (Herstelronde 17/12) |

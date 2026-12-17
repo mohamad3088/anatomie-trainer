@@ -10,7 +10,7 @@ import { maakAdemVraag } from "../vakken/adem/kaarten";
 import { maakBiostatVraag } from "../vakken/biostatistiek/kaarten";
 import { maakOncoVraag } from "../vakken/oncologie/kaarten";
 
-export type Vak = "anatomie" | "anatomie2" | "biochemie" | "celbiologie" | "histologie" | "psychologie" | "nefro" | "adem" | "biostatistiek" | "oncologie" | "epidemiologie";
+export type Vak = "anatomie" | "anatomie2" | "biochemie" | "celbiologie" | "histologie" | "psychologie" | "nefro" | "adem" | "biostatistiek" | "oncologie" | "epidemiologie" | "zorgtraject";
 
 export const BIO_PREFIX = "bc:";
 export const isBioKaart = (id: string) => id.startsWith(BIO_PREFIX);
@@ -30,11 +30,15 @@ export const ONCO_PREFIX = "on:";
 export const isOncoKaart = (id: string) => id.startsWith(ONCO_PREFIX);
 export const EPI_PREFIX = "ep:";
 export const isEpiKaart = (id: string) => id.startsWith(EPI_PREFIX);
-export const vakVan = (id: string): Vak => (isEpiKaart(id) ? "epidemiologie" : isOncoKaart(id) ? "oncologie" : isBiostatKaart(id) ? "biostatistiek" : isAdemKaart(id) ? "adem" : isNefroKaart(id) ? "nefro" : isBioKaart(id) ? "biochemie" : isCelKaart(id) ? "celbiologie" : isHistoKaart(id) ? "histologie" : isPsyKaart(id) ? "psychologie" : "anatomie");
+export const ZORG_PREFIX = "zt:";
+export const isZorgKaart = (id: string) => id.startsWith(ZORG_PREFIX);
+export const vakVan = (id: string): Vak => (isZorgKaart(id) ? "zorgtraject" : isEpiKaart(id) ? "epidemiologie" : isOncoKaart(id) ? "oncologie" : isBiostatKaart(id) ? "biostatistiek" : isAdemKaart(id) ? "adem" : isNefroKaart(id) ? "nefro" : isBioKaart(id) ? "biochemie" : isCelKaart(id) ? "celbiologie" : isHistoKaart(id) ? "histologie" : isPsyKaart(id) ? "psychologie" : "anatomie");
 
 export const isNefroExamen = (e: { config: unknown }) => (e.config as { vak?: string } | null)?.vak === "nefro";
 
 export const isAdemExamen = (e: { config: unknown }) => (e.config as { vak?: string } | null)?.vak === "adem";
+
+export const isZorgExamen = (e: { config: unknown }) => (e.config as { vak?: string } | null)?.vak === "zorgtraject";
 
 export const isEpiExamen = (e: { config: unknown }) => (e.config as { vak?: string } | null)?.vak === "epidemiologie";
 
@@ -53,6 +57,8 @@ export const isBioExamen = (e: { config: unknown }) => (e.config as { vak?: stri
 export function maakVraagVoor(spec: KaartSpec, ctx: Ctx, opt: MaakOpties = {}): Vraag | null {
   // Epidemiologie heeft een eigen vraagvorm en runner (vakken/epidemiologie/ui/Runner.tsx)
   if (spec.type === "epi") return null;
+  // Heelkundig zorgtraject heeft eigen trainers en runners (vakken/zorgtraject/ui)
+  if (spec.type === "zorg") return null;
   if (spec.type === "onco") return maakOncoVraag(spec, opt);
   if (spec.type === "biostat") return maakBiostatVraag(spec, opt);
   if (spec.type === "adem") return maakAdemVraag(spec, opt);
