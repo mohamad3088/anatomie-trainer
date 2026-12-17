@@ -1,0 +1,2268 @@
+[
+  {
+    "id": "deeldisciplines",
+    "naam": "De vier klassieke deeldomeinen van de filosofie",
+    "hoofdstukken": [
+      "FI1"
+    ],
+    "dimensies": [
+      "Nederlandse naam",
+      "centrale vraag"
+    ],
+    "leden": [
+      {
+        "naam": "metafysica",
+        "begrip": "metafysica",
+        "waarden": [
+          "zijnsleer",
+          "Wat betekent het dat iets bestaat? Wat bestaat er echt?"
+        ],
+        "kern": "de 'koningin', over wat voorbij het fysieke ligt; ook ontologie genoemd"
+      },
+      {
+        "naam": "logica",
+        "begrip": "logica",
+        "waarden": [
+          "redeneerkunde",
+          "Wat zijn geldige redeneringen?"
+        ],
+        "kern": "komt terug via noodzakelijke en voldoende voorwaarden, deductie en inductie"
+      },
+      {
+        "naam": "epistemologie",
+        "begrip": "epistemologie",
+        "waarden": [
+          "kennisleer",
+          "Wat is (wetenschappelijke) kennis?"
+        ],
+        "kern": "de wetenschapsleer (H5–H6) is ervan afgeleid"
+      },
+      {
+        "naam": "ethiek",
+        "begrip": "ethiek",
+        "waarden": [
+          "zedenleer, moraalfilosofie",
+          "Wat is goed of juist handelen?"
+        ],
+        "kern": "de praktische vraag wat ik moet doen"
+      }
+    ],
+    "valkuil": "Metafysica en ontologie worden in dit vak als hetzelfde beschouwd (A1: beide goed). Epistemologie gaat over kennis, niet over wat bestaat; in H9 komt het onderscheid ontologisch/epistemologisch terug.",
+    "bron": "H1 › De vier klassieke deeldomeinen"
+  },
+  {
+    "id": "geest-posities",
+    "naam": "Posities in het geest-lichaamprobleem",
+    "hoofdstukken": [
+      "FI3"
+    ],
+    "dimensies": [
+      "bestaan mentale fenomenen?",
+      "is het mentale iets anders dan het fysische?",
+      "vertegenwoordiger",
+      "kernargument of voorbeeld"
+    ],
+    "leden": [
+      {
+        "naam": "dualisme",
+        "begrip": "dualisme",
+        "waarden": [
+          "ja",
+          "ja: een andere substantie",
+          "René Descartes",
+          "onbetwijfelbaarheid en ondeelbaarheid van de geest"
+        ],
+        "kern": "lichaam ≠ geest (substantiedualisme)"
+      },
+      {
+        "naam": "eigenschapsdualisme",
+        "begrip": "eigenschapsdualisme",
+        "waarden": [
+          "ja",
+          "ja: andere eigenschappen, maar één ding (het brein)",
+          "— (gesteund door Jackson en Nagel)",
+          "qualia: Mary, de vleermuis"
+        ],
+        "kern": "één ding, twee soorten eigenschappen"
+      },
+      {
+        "naam": "materialisme",
+        "begrip": "materialisme",
+        "waarden": [
+          "ja, als eigenschap van de materie",
+          "nee: alles is materieel",
+          "Julien Offray de La Mettrie",
+          "L'homme machine"
+        ],
+        "kern": "de mens is één machine"
+      },
+      {
+        "naam": "eliminativistisch fysicalisme",
+        "begrip": "eliminativistisch-fysicalisme",
+        "waarden": [
+          "nee",
+          "nee",
+          "Paul en Patricia Churchland",
+          "flogiston → zuurstof"
+        ],
+        "kern": "de psychologie wordt geëlimineerd"
+      },
+      {
+        "naam": "reductionistisch fysicalisme",
+        "begrip": "reductionistisch-fysicalisme",
+        "waarden": [
+          "ja",
+          "nee: ze zijn hersenprocessen",
+          "Jack Smart",
+          "water = H₂O"
+        ],
+        "kern": "mentale fenomenen zijn herleidbaar tot hersenprocessen"
+      }
+    ],
+    "valkuil": "Reductionistisch = mentale fenomenen bestaan wél maar vallen samen met hersenprocessen (A2); eliminativistisch = ze bestaan niet (C4). Eigenschapsdualisme lijkt op La Mettries 'denken als eigenschap van de materie', maar bij La Mettrie is die eigenschap zelf materieel.",
+    "bron": "H3 › 5. Van materialisme naar fysicalisme"
+  },
+  {
+    "id": "ziekteposities",
+    "naam": "De vijf ziekteposities",
+    "hoofdstukken": [
+      "FI7"
+    ],
+    "dimensies": [
+      "schade nodig?",
+      "disfunctie nodig?",
+      "vertegenwoordiger",
+      "kern"
+    ],
+    "leden": [
+      {
+        "naam": "normativisme",
+        "begrip": "normativisme",
+        "waarden": [
+          "ja (centraal)",
+          "nee",
+          "Lawrie Reznek",
+          "ziekte = schending van een sociale norm (schade)"
+        ],
+        "kern": "schade-voorwaarde"
+      },
+      {
+        "naam": "naturalisme",
+        "begrip": "naturalisme",
+        "waarden": [
+          "nee (een stoornis kan zonder schade)",
+          "ja (centraal)",
+          "Christopher Boorse",
+          "ziekte = negatieve statistische afwijking van de biologische norm"
+        ],
+        "kern": "disfunctie-voorwaarde"
+      },
+      {
+        "naam": "hybridisme",
+        "begrip": "hybridisme",
+        "waarden": [
+          "ja (noodzakelijk)",
+          "ja (noodzakelijk)",
+          "Jerome Wakefield",
+          "ziekte = schadelijke disfunctie; samen voldoende"
+        ],
+        "kern": "schade + disfunctie"
+      },
+      {
+        "naam": "pluralisme",
+        "begrip": "pluralisme",
+        "waarden": [
+          "niet per se",
+          "niet per se",
+          "George Graham",
+          "geen vaste essentie: prototypes, randgevallen, familiegelijkenissen"
+        ],
+        "kern": "familiegelijkenissen"
+      },
+      {
+        "naam": "eliminativisme",
+        "begrip": "eliminativisme",
+        "waarden": [
+          "— (begrip overbodig)",
+          "— (begrip overbodig)",
+          "Marc Ereshefsky",
+          "het begrip ziekte is overbodig"
+        ],
+        "kern": "het begrip schrappen"
+      }
+    ],
+    "valkuil": "Normativisten vinden het begrip ziekte wel nuttig; enkel eliminativisten vinden het overbodig (A13). Bij het hybridisme zijn schade en disfunctie elk noodzakelijk en pas samen voldoende (C9). Pluralisme = geen vaste essentie (A4), niet 'meerdere essenties'.",
+    "bron": "H7 › Twee intuïties over ziekte"
+  },
+  {
+    "id": "popper-termen",
+    "naam": "Verificatie, falsificatie en verwante termen (zelfstandige naamwoorden)",
+    "hoofdstukken": [
+      "FI5",
+      "FI6"
+    ],
+    "dimensies": [
+      "betekenis",
+      "wat levert het op?",
+      "bij wie of welk criterium?"
+    ],
+    "leden": [
+      {
+        "naam": "verificatie",
+        "begrip": "verificatie",
+        "waarden": [
+          "bevestiging",
+          "hooguit waarschijnlijkheid, nooit definitief; eindeloos veel gevallen nodig",
+          "criterium III (Comte, Wiener Kreis)"
+        ],
+        "kern": "bevestigen"
+      },
+      {
+        "naam": "falsificatie",
+        "begrip": "falsificatie",
+        "waarden": [
+          "weerlegging",
+          "meteen zekerheid; één geval volstaat",
+          "Popper"
+        ],
+        "kern": "weerleggen"
+      },
+      {
+        "naam": "falsifieerbaarheid",
+        "begrip": "falsifieerbaarheid",
+        "waarden": [
+          "de eigenschap dat duidelijk is wanneer een uitspraak onwaar zou zijn",
+          "het demarcatiecriterium",
+          "Popper (criterium IV)"
+        ],
+        "kern": "kunnen weerlegd worden"
+      },
+      {
+        "naam": "corroboratie",
+        "begrip": "corroboratie",
+        "waarden": [
+          "versterking, steun: afgezwakte vorm van bevestiging",
+          "geen zekerheid, geen verificatie",
+          "Popper"
+        ],
+        "kern": "een geslaagd experiment corroboreert"
+      },
+      {
+        "naam": "verifieerbaarheid",
+        "begrip": "verificatie",
+        "waarden": [
+          "de eigenschap dat je kunt vaststellen of iets juist is",
+          "demarcatiecriterium III",
+          "Comte, Wiener Kreis"
+        ],
+        "kern": "kunnen vastgesteld worden"
+      }
+    ],
+    "valkuil": "Een wetenschappelijke theorie moet falsifieerbaar zijn, niet gefalsifieerd (C7). Een geslaagd experiment verifieert niet, het corroboreert. Verificatie geeft nooit definitieve zekerheid; falsificatie wel.",
+    "bron": "H5 › Verificatie tegenover falsificatie"
+  },
+  {
+    "id": "popper-eigenschappen",
+    "naam": "Falsifieerbaar, gefalsifieerd en verwante termen (bijvoeglijke vorm)",
+    "hoofdstukken": [
+      "FI5"
+    ],
+    "dimensies": [
+      "betekenis",
+      "voorbeeld"
+    ],
+    "leden": [
+      {
+        "naam": "falsifieerbaar",
+        "begrip": "falsifieerbaarheid",
+        "waarden": [
+          "kan weerlegd worden; het is duidelijk wanneer de uitspraak onwaar zou zijn",
+          "'alle zwanen zijn wit'"
+        ],
+        "kern": "voorwaarde voor wetenschap (Popper)"
+      },
+      {
+        "naam": "gefalsifieerd",
+        "begrip": "falsificatie",
+        "waarden": [
+          "al weerlegd",
+          "'alle zwanen zijn wit' na de zwarte zwanen in Oceanië"
+        ],
+        "kern": "geen voorwaarde voor wetenschap"
+      },
+      {
+        "naam": "geverifieerd",
+        "begrip": "verificatie",
+        "waarden": [
+          "definitief bevestigd",
+          "volgens Popper nooit mogelijk voor een algemene uitspraak"
+        ],
+        "kern": "wat verificatie belooft maar niet waarmaakt"
+      },
+      {
+        "naam": "gecorroboreerd",
+        "begrip": "corroboratie",
+        "waarden": [
+          "versterkt door een geslaagde test, zonder bewezen te zijn",
+          "witte zwanen in Noord-Amerika"
+        ],
+        "kern": "afgezwakte bevestiging"
+      }
+    ],
+    "valkuil": "Falsifieerbaar ≠ gefalsifieerd: 'alle zwanen zijn wit' is wetenschappelijk (falsifieerbaar) en tegelijk onwaar (gefalsifieerd).",
+    "bron": "H5 › Het zwanenvoorbeeld"
+  },
+  {
+    "id": "hume-voorwaarden",
+    "naam": "Humes voorwaarden voor causaliteit",
+    "hoofdstukken": [
+      "FI6"
+    ],
+    "dimensies": [
+      "wat?",
+      "biljartbal",
+      "tegenvoorbeeld (niet noodzakelijk)"
+    ],
+    "leden": [
+      {
+        "naam": "constante conjunctie",
+        "begrip": "constante-conjunctie",
+        "waarden": [
+          "X is universeel verbonden met Y: ze komen altijd samen voor",
+          "telkens de keu stoot, rolt de bal",
+          "roken veroorzaakt longkanker, maar niet elke roker krijgt het"
+        ],
+        "kern": "altijd samen"
+      },
+      {
+        "naam": "temporele prioriteit",
+        "begrip": "temporele-prioriteit",
+        "waarden": [
+          "X gaat vooraf aan Y",
+          "eerst de stoot, dan het rollen",
+          "Kant: een bal op een kussen maakt gelijktijdig een kuil"
+        ],
+        "kern": "eerst de oorzaak"
+      },
+      {
+        "naam": "contiguïteit",
+        "begrip": "contiguiteit",
+        "waarden": [
+          "X en Y zijn aangrenzend in ruimte en tijd",
+          "op dezelfde tafel, meteen",
+          "trauma in de kindertijd, stoornis jaren later"
+        ],
+        "kern": "dicht bij elkaar"
+      },
+      {
+        "naam": "continuïteit",
+        "begrip": null,
+        "waarden": [
+          "ononderbroken voortgang: géén voorwaarde van Hume",
+          "—",
+          "—"
+        ],
+        "kern": "valse vriend van contiguïteit"
+      }
+    ],
+    "valkuil": "Contiguïteit (aangrenzendheid) is iets anders dan continuïteit (ononderbroken voortgang). Elke voorwaarde apart is niet noodzakelijk, en de drie samen zijn niet voldoende.",
+    "bron": "H6 › Humes analyse van causaliteit"
+  },
+  {
+    "id": "observatie-problemen",
+    "naam": "Problemen met observatie, theorie en inductie",
+    "hoofdstukken": [
+      "FI6"
+    ],
+    "dimensies": [
+      "richting of kern",
+      "voorbeeld",
+      "wie?"
+    ],
+    "leden": [
+      {
+        "naam": "theoriegeladen observatie",
+        "begrip": "theoriegeladen-observaties",
+        "waarden": [
+          "theorie → observaties",
+          "tandbederf en hartfalen; een breuk op een RX-foto; jonge of oude vrouw",
+          "Kuhn, Feyerabend"
+        ],
+        "kern": "theorie stuurt wat (en hoe) we zien"
+      },
+      {
+        "naam": "onderdeterminering van de theorie",
+        "begrip": "onderdeterminering-van-de-theorie",
+        "waarden": [
+          "observaties → theorie",
+          "newtoniaanse en einsteiniaanse fysica delen voorspellingen; T1 en T2",
+          "—"
+        ],
+        "kern": "dezelfde gegevens passen bij meer dan één theorie"
+      },
+      {
+        "naam": "probleem van inductie",
+        "begrip": "probleem-van-inductie",
+        "waarden": [
+          "uit een eindig aantal gevallen volgt nooit met zekerheid een algemene wet",
+          "tussen honderd witte bonen kan een zwarte zitten",
+          "Hume"
+        ],
+        "kern": "inductie verdedigen met inductie is circulair"
+      },
+      {
+        "naam": "pessimistische meta-inductie",
+        "begrip": "pessimistische-meta-inductie",
+        "waarden": [
+          "theorieën werden vroeger vaak weerlegd, dus ook de huidige wellicht",
+          "succesvolle theorieën die later verkeerd bleken",
+          "Larry Laudan"
+        ],
+        "kern": "argument tegen het wetenschappelijk realisme"
+      }
+    ],
+    "valkuil": "Theoriegeladen observatie: de theorie beïnvloedt de observatie; onderdeterminering: de observaties volstaan niet om één theorie vast te leggen. De pessimistische meta-inductie is een argument tegen het wetenschappelijk realisme, niet tegen inductie zelf (ze gebruikt inductie).",
+    "bron": "H6 › Is observatie onafhankelijk van theorie?"
+  },
+  {
+    "id": "medicalisering",
+    "naam": "Pathologiseren en medicaliseren",
+    "hoofdstukken": [
+      "FI8"
+    ],
+    "dimensies": [
+      "aspect",
+      "betekenis",
+      "voorbeeld zonder het andere"
+    ],
+    "leden": [
+      {
+        "naam": "pathologiseren",
+        "begrip": "pathologiseren",
+        "waarden": [
+          "definiëren of diagnosticeren",
+          "iets als ziekte erkennen",
+          "zonder medicaliseren: theoretisch mogelijk, nauwelijks in de praktijk"
+        ],
+        "kern": "erkennen als ziekte"
+      },
+      {
+        "naam": "medicaliseren",
+        "begrip": "medicaliseren",
+        "waarden": [
+          "interveniëren of behandelen",
+          "iets met medische kennis of technologie behandelen",
+          "zonder pathologiseren: zwangerschap, kaalheid bij mannen, begeleiding van atleten"
+        ],
+        "kern": "medisch behandelen"
+      }
+    ],
+    "valkuil": "Zwangerschap is medicalisering zonder pathologisering (C10). 'Medicalisering' in de ruime (negatieve) betekenis van Illich is iets anders dan medicaliseren in enge zin.",
+    "bron": "H8 › Twee aspecten, twee activiteiten"
+  },
+  {
+    "id": "therapie-verbetering",
+    "naam": "Therapie en verbetering",
+    "hoofdstukken": [
+      "FI9"
+    ],
+    "dimensies": [
+      "doel",
+      "woord",
+      "voor wie?"
+    ],
+    "leden": [
+      {
+        "naam": "therapie",
+        "begrip": "therapie",
+        "waarden": [
+          "genezend",
+          "Grieks therapeia: dienst, verzorging",
+          "zieke mensen (terug gezond maken)"
+        ],
+        "kern": "genezen"
+      },
+      {
+        "naam": "verbetering",
+        "begrip": "verbetering",
+        "waarden": [
+          "niet-genezend",
+          "Engels enhancement: verhoging, versterking",
+          "gezonde mensen (boven het normale uittillen)"
+        ],
+        "kern": "verbeteren (enhancement)"
+      }
+    ],
+    "valkuil": "Human enhancement = gezonde mensen verbeteren hun capaciteiten; sensoren die enkel informatie geven, verbeteren niets (A14). Het onderscheid is vager dan het lijkt (migrainemiddel dat het IQ verhoogt; preventie is typisch therapeutisch).",
+    "bron": "H9 › Therapie en verbetering"
+  },
+  {
+    "id": "impairment-disability-handicap",
+    "naam": "Het ICIDH-schema",
+    "hoofdstukken": [
+      "FI10"
+    ],
+    "dimensies": [
+      "definitie (WHO)",
+      "niveau",
+      "kortom",
+      "waterfles"
+    ],
+    "leden": [
+      {
+        "naam": "impairment",
+        "begrip": "impairment",
+        "waarden": [
+          "verlies of abnormaliteit van functie",
+          "onderdelen van het lichaam (organen)",
+          "een disfunctie",
+          "de dop sluit niet meer"
+        ],
+        "kern": "disfunctie"
+      },
+      {
+        "naam": "disability",
+        "begrip": "disability",
+        "waarden": [
+          "(gedeeltelijk) onvermogen om een activiteit uit te voeren",
+          "de gehele persoon",
+          "een onvermogen",
+          "de fles houdt geen water meer"
+        ],
+        "kern": "onvermogen"
+      },
+      {
+        "naam": "handicap",
+        "begrip": "handicap",
+        "waarden": [
+          "nadeel voor het individu",
+          "de sociale inbedding",
+          "een nadeel",
+          "de fles wordt aan de kant geschoven"
+        ],
+        "kern": "nadeel"
+      }
+    ],
+    "valkuil": "De pijlen betekenen 'kan leiden tot', niet 'leidt altijd tot': een impairment leidt niet noodzakelijk tot een onvermogen (anonychia), en een onvermogen is niet altijd het gevolg van een disfunctie (linkshandigheid). Een impairment komt ook niet altijd van een ziekte (ongeval).",
+    "bron": "H10 › Het ICIDH-schema"
+  },
+  {
+    "id": "handicapmodellen",
+    "naam": "Modellen van handicap",
+    "hoofdstukken": [
+      "FI10"
+    ],
+    "dimensies": [
+      "waar komen de beperkingen vandaan?",
+      "wat is een handicap?",
+      "hoe remediëren?",
+      "verwant met"
+    ],
+    "leden": [
+      {
+        "naam": "medisch model",
+        "begrip": "medisch-model",
+        "waarden": [
+          "uit de impairment",
+          "een eigenschap van het individu",
+          "medisch: genezen, behandelen, hulpmiddelen",
+          "naturalisme; bad-difference view"
+        ],
+        "kern": "het probleem zit in het individu"
+      },
+      {
+        "naam": "sociaal model",
+        "begrip": "sociaal-model",
+        "waarden": [
+          "uit maatschappelijke situaties",
+          "een sociaal probleem",
+          "collectieve verantwoordelijkheid: de samenleving aanpassen",
+          "normativisme; mere-difference view"
+        ],
+        "kern": "het probleem zit in de samenleving"
+      },
+      {
+        "naam": "clusterconcept",
+        "begrip": "barnes",
+        "waarden": [
+          "zowel uit de impairment als uit de samenleving",
+          "een lijst kenmerken; hoe meer, hoe duidelijker een handicap",
+          "—",
+          "pluralisme (Elizabeth Barnes)"
+        ],
+        "kern": "medische én sociale kenmerken"
+      }
+    ],
+    "valkuil": "Het medische model is verwant met het naturalisme, het sociale met het normativisme (niet omgekeerd). Barnes' clusterconcept is pluralistisch en geen derde 'model' in de dia's, maar een voorstel dat elementen van beide bevat.",
+    "bron": "H10 › 2. Twee modellen van disability"
+  },
+  {
+    "id": "difference-views",
+    "naam": "Bad-difference en mere-difference view",
+    "hoofdstukken": [
+      "FI10"
+    ],
+    "dimensies": [
+      "de verschillen zijn…",
+      "sluit aan bij"
+    ],
+    "leden": [
+      {
+        "naam": "bad-difference view",
+        "begrip": "bad-difference-view",
+        "waarden": [
+          "nadelig",
+          "medisch model: genezing, aanpassing van het individu"
+        ],
+        "kern": "slechter af"
+      },
+      {
+        "naam": "mere-difference view",
+        "begrip": "mere-difference-view",
+        "waarden": [
+          "neutraal; het verschil is waardevol op zich",
+          "sociaal model: maatschappelijke aanpassing"
+        ],
+        "kern": "gewoon anders"
+      }
+    ],
+    "valkuil": "Rawls' sluier van onwetendheid lijkt de bad-difference view te bevestigen; aanhangers van het sociale model zien daarin een denken vanuit het medische model.",
+    "bron": "H10 › Slechter af of gewoon anders?"
+  },
+  {
+    "id": "sekse-gender",
+    "naam": "Sekse en gender",
+    "hoofdstukken": [
+      "FI11"
+    ],
+    "dimensies": [
+      "verwijst naar"
+    ],
+    "leden": [
+      {
+        "naam": "sekse",
+        "begrip": "sekse",
+        "waarden": [
+          "de anatomie (geslachtsorganen, hormonen)"
+        ],
+        "kern": "biologisch"
+      },
+      {
+        "naam": "gender",
+        "begrip": "gender",
+        "waarden": [
+          "de identiteit (hoe je jezelf ervaart)"
+        ],
+        "kern": "identiteit"
+      }
+    ],
+    "valkuil": "Sekse is biologisch (anatomie), gender gaat over identiteit. In H1 is 'sekse vs. gender' een voorbeeld van conceptuele analyse in de sociale wetenschappen.",
+    "bron": "H11 › 4. Seksuele gerichtheid"
+  },
+  {
+    "id": "seks-views",
+    "naam": "Pleasure view en intentional view",
+    "hoofdstukken": [
+      "FI11"
+    ],
+    "dimensies": [
+      "seksueel verlangen is…",
+      "gericht op"
+    ],
+    "leden": [
+      {
+        "naam": "pleasure view",
+        "begrip": "pleasure-view",
+        "waarden": [
+          "een drift",
+          "seksueel genot"
+        ],
+        "kern": "driftmatig"
+      },
+      {
+        "naam": "intentional view",
+        "begrip": "intentional-view",
+        "waarden": [
+          "intentioneel",
+          "andere personen (zie Nagel)"
+        ],
+        "kern": "gericht op personen"
+      }
+    ],
+    "valkuil": "Nagel past bij de intentional view: seksuele aantrekkingskracht is gericht op personen.",
+    "bron": "H11 › 1. Seksueel verlangen"
+  },
+  {
+    "id": "seks-houdingen",
+    "naam": "Houdingen tegenover seksualiteit",
+    "hoofdstukken": [
+      "FI11"
+    ],
+    "dimensies": [
+      "seksualiteit is…",
+      "wie?"
+    ],
+    "leden": [
+      {
+        "naam": "metafysisch pessimisme",
+        "begrip": "pessimisme-seksualiteit",
+        "waarden": [
+          "gevaarlijk en bedreigend",
+          "Thomas van Aquino, Immanuel Kant"
+        ],
+        "kern": "negatief"
+      },
+      {
+        "naam": "metafysisch optimisme",
+        "begrip": "optimisme",
+        "waarden": [
+          "gunstig en waardevol",
+          "Thomas Nagel"
+        ],
+        "kern": "positief"
+      },
+      {
+        "naam": "neutrale houding",
+        "begrip": "pausanias",
+        "waarden": [
+          "op zich niet goed of slecht; het hangt af van hoe",
+          "Pausanias"
+        ],
+        "kern": "neutraal"
+      }
+    ],
+    "valkuil": "Metafysisch pessimisme (H11) is iets anders dan het pessimisme van Schopenhauer over het leven (H4).",
+    "bron": "H11 › Filosofen over seks en seksualiteit"
+  },
+  {
+    "id": "morele-oordelen",
+    "naam": "Moreel, niet-moreel, immoreel, onnatuurlijk",
+    "hoofdstukken": [
+      "FI11"
+    ],
+    "dimensies": [
+      "betekenis",
+      "voorbeeld"
+    ],
+    "leden": [
+      {
+        "naam": "moreel",
+        "begrip": null,
+        "waarden": [
+          "over moreel goed of slecht (verplicht, toelaatbaar, niet-vereist, verboden)",
+          "overspel is moreel slecht"
+        ],
+        "kern": "moreel oordeel"
+      },
+      {
+        "naam": "niet-moreel",
+        "begrip": null,
+        "waarden": [
+          "amoreel: buiten het morele, bv. aangenaam/vervelend, schadelijk/onschadelijk",
+          "routineuze seks is niet-moreel slecht"
+        ],
+        "kern": "buiten het morele"
+      },
+      {
+        "naam": "immoreel",
+        "begrip": null,
+        "waarden": [
+          "moreel verkeerd, moreel onaanvaardbaar",
+          "bestialiteit vinden velen immoreel"
+        ],
+        "kern": "moreel slecht"
+      },
+      {
+        "naam": "onnatuurlijk",
+        "begrip": null,
+        "waarden": [
+          "pervers, ontaard; afwijkend van een norm (biologisch of psychologisch)",
+          "coprofilie: velen vinden het vies, maar niet immoreel"
+        ],
+        "kern": "pervers"
+      }
+    ],
+    "valkuil": "Niet-moreel betekent amoreel (buiten het morele), niet immoreel (C13; vorig jaar vaak fout). Onnatuurlijk is niet hetzelfde als moreel slecht, en ook niet als niet-moreel slecht.",
+    "bron": "H11 › Morele vs. niet-morele evaluatie"
+  },
+  {
+    "id": "instemming-vrijwilligheid",
+    "naam": "Instemming en vrijwilligheid",
+    "hoofdstukken": [
+      "FI11"
+    ],
+    "dimensies": [
+      "betekenis",
+      "aard"
+    ],
+    "leden": [
+      {
+        "naam": "instemming",
+        "begrip": "instemming",
+        "waarden": [
+          "akkoord gaan",
+          "gedrag (zichtbaar)"
+        ],
+        "kern": "akkoord gaan"
+      },
+      {
+        "naam": "vrijwilligheid",
+        "begrip": "vrijwilligheid",
+        "waarden": [
+          "uit eigen beweging, zonder dwang",
+          "een houding (mentaal, niet zichtbaar)"
+        ],
+        "kern": "uit eigen beweging"
+      }
+    ],
+    "valkuil": "Instemming is gedrag, vrijwilligheid een houding. Murphy's dreigementen en aanbiedingen gaan eigenlijk over vrijwilligheid, niet over instemming.",
+    "bron": "H11 › Vrijwilligheid"
+  },
+  {
+    "id": "dood-denkers",
+    "naam": "Denkers over lijden, dood en onsterfelijkheid",
+    "hoofdstukken": [
+      "FI4"
+    ],
+    "dimensies": [
+      "standpunt",
+      "kernargument"
+    ],
+    "leden": [
+      {
+        "naam": "Plato",
+        "begrip": "plato",
+        "waarden": [
+          "de dood is geen probleem: de ziel is onsterfelijk",
+          "filosoferen is leren sterven"
+        ],
+        "kern": "onsterfelijke ziel"
+      },
+      {
+        "naam": "Epicurus",
+        "begrip": "epicurus",
+        "waarden": [
+          "de dood belangt ons niet aan",
+          "niet onaangenaam, niet voor mij, niet slecht"
+        ],
+        "kern": "de dood is niets voor ons"
+      },
+      {
+        "naam": "Robert Nozick",
+        "begrip": "nozick",
+        "waarden": [
+          "er doet meer ertoe dan ervaringen (tegen het hedonisme)",
+          "de ervaringsmachine"
+        ],
+        "kern": "ervaringsmachine"
+      },
+      {
+        "naam": "Bernard Williams",
+        "begrip": "williams",
+        "waarden": [
+          "onsterfelijkheid is onwenselijk",
+          "eeuwig leven leidt tot verveling"
+        ],
+        "kern": "verveling"
+      },
+      {
+        "naam": "Martin Heidegger",
+        "begrip": "heidegger",
+        "waarden": [
+          "onsterfelijkheid is onmenselijk",
+          "mens-zijn is zijn-tot-de-dood"
+        ],
+        "kern": "onmenselijk"
+      },
+      {
+        "naam": "Arthur Schopenhauer",
+        "begrip": "schopenhauer",
+        "waarden": [
+          "het leven is een kwelling (pessimisme)",
+          "pijn weegt zwaarder dan genot"
+        ],
+        "kern": "pessimisme"
+      }
+    ],
+    "valkuil": "Williams = verveling (onwenselijk), Heidegger = onmenselijk (C5, A12). Plato en Epicurus zien de dood allebei als oplosbaar probleem, maar Plato is verwant met het dualisme, Epicurus met het materialisme.",
+    "bron": "H4 › 4. Is onsterfelijkheid wenselijk?"
+  },
+  {
+    "id": "perversie-criteria",
+    "naam": "Criteria voor perversie",
+    "hoofdstukken": [
+      "FI11"
+    ],
+    "dimensies": [
+      "soort criterium",
+      "wat kan pervers zijn?",
+      "norm",
+      "fetisjisme pervers?",
+      "masturbatie onnatuurlijk?"
+    ],
+    "leden": [
+      {
+        "naam": "Thomas van Aquino",
+        "begrip": "thomas-van-aquino",
+        "waarden": [
+          "fysiologisch",
+          "daden",
+          "biologische norm: geslachtsorganen gericht op voortplanting",
+          "ja",
+          "ja (onanie)"
+        ],
+        "kern": "natural law"
+      },
+      {
+        "naam": "Thomas Nagel",
+        "begrip": "nagel-perversie",
+        "waarden": [
+          "psychologisch",
+          "verlangens",
+          "multi-level interpersonal awareness",
+          "ja (blijft steken op niveau 1)",
+          "ja (je doet het alleen)"
+        ],
+        "kern": "gelaagd intermenselijk bewustzijn"
+      }
+    ],
+    "valkuil": "Beiden noemen fetisjisme pervers, maar om verschillende redenen (A9). Homoseksualiteit is voor Nagel geen perversie (C14); voortplanting als criterium hoort bij Thomas van Aquino.",
+    "bron": "H11 › Natuurlijk vs. onnatuurlijk"
+  },
+  {
+    "id": "denkers-wetenschap",
+    "naam": "Wetenschapsfilosofen (H5–H6)",
+    "hoofdstukken": [
+      "FI5",
+      "FI6"
+    ],
+    "dimensies": [
+      "kernidee",
+      "kernbegrip"
+    ],
+    "leden": [
+      {
+        "naam": "Karl Popper",
+        "begrip": "popper",
+        "waarden": [
+          "een uitspraak is wetenschappelijk als ze falsifieerbaar is",
+          "falsifieerbaarheid"
+        ],
+        "kern": "prescriptief"
+      },
+      {
+        "naam": "Thomas Kuhn",
+        "begrip": "kuhn",
+        "waarden": [
+          "wetenschap verloopt via paradigma's en revoluties; demarcatie is relatief",
+          "paradigma, incommensurabiliteit"
+        ],
+        "kern": "descriptief"
+      },
+      {
+        "naam": "David Hume",
+        "begrip": "hume",
+        "waarden": [
+          "causaliteit is een sterk geloof, geen zekerheid; inductie is niet te rechtvaardigen",
+          "constante conjunctie, probleem van inductie"
+        ],
+        "kern": "empirist en scepticus"
+      },
+      {
+        "naam": "Larry Laudan",
+        "begrip": "laudan",
+        "waarden": [
+          "onze huidige theorieën zijn wellicht ook verkeerd",
+          "pessimistische meta-inductie"
+        ],
+        "kern": "criticus van het wetenschappelijk realisme"
+      },
+      {
+        "naam": "Paul Feyerabend",
+        "begrip": "feyerabend",
+        "waarden": [
+          "ook de betekenis van wat we zien, wordt door theorie bepaald",
+          "theoriegeladen observaties"
+        ],
+        "kern": "jonge of oude vrouw"
+      },
+      {
+        "naam": "Auguste Comte",
+        "begrip": "comte",
+        "waarden": [
+          "drie stadia; wetenschappelijk is wat vaststelbaar is",
+          "positieve wetenschap"
+        ],
+        "kern": "verifieerbaarheid"
+      },
+      {
+        "naam": "Daniel Dennett",
+        "begrip": "dennett",
+        "waarden": [
+          "Intelligent Design is geen legitieme uitdaging van de evolutieleer",
+          "probleemoplossend vermogen"
+        ],
+        "kern": "kritiek op Intelligent Design"
+      }
+    ],
+    "valkuil": "Popper is prescriptief (zo hoort wetenschap te zijn), Kuhn descriptief (zo werkt ze). Carl Hempel staat in de bron niet bij de wetenschapsfilosofie maar bij de kritiek op het fysicalisme (H3).",
+    "bron": "H5 › Overzicht: vijf antwoorden op het demarcatieprobleem"
+  },
+  {
+    "id": "denkers-mechanisering",
+    "naam": "Denkers over mechanisering en doelgerichtheid (H1–H3)",
+    "hoofdstukken": [
+      "FI2"
+    ],
+    "dimensies": [
+      "doeloorzaken in de natuur?",
+      "kernidee"
+    ],
+    "leden": [
+      {
+        "naam": "Plato",
+        "begrip": "plato",
+        "waarden": [
+          "ja: een levend wezen verwezenlijkt zijn essentie",
+          "ideeënwereld, essentialisme"
+        ],
+        "kern": "essentialist"
+      },
+      {
+        "naam": "Aristoteles",
+        "begrip": "aristoteles",
+        "waarden": [
+          "ja, overal (natuur ≈ artefact)",
+          "vieroorzakenleer"
+        ],
+        "kern": "doeloorzaak overal"
+      },
+      {
+        "naam": "Galileo Galilei",
+        "begrip": "galilei",
+        "waarden": [
+          "nee, niet in de levenloze natuur",
+          "traagheidswet: mechanische oorzaken"
+        ],
+        "kern": "waardoor? in plaats van waartoe?"
+      },
+      {
+        "naam": "Isaac Newton",
+        "begrip": "newton",
+        "waarden": [
+          "— (traagheid en zwaartekracht volstaan voor de planeten)",
+          "mechanische verklaring van de kosmos"
+        ],
+        "kern": "Principia"
+      },
+      {
+        "naam": "René Descartes",
+        "begrip": "descartes",
+        "waarden": [
+          "— (het lichaam als automaat)",
+          "lichaam = automaat; geest = res cogitans"
+        ],
+        "kern": "dualist"
+      },
+      {
+        "naam": "Julien Offray de La Mettrie",
+        "begrip": "la-mettrie",
+        "waarden": [
+          "— (de mens is een machine)",
+          "L'homme machine"
+        ],
+        "kern": "materialist"
+      },
+      {
+        "naam": "Immanuel Kant",
+        "begrip": "kant",
+        "waarden": [
+          "we moeten doen alsof",
+          "antinomie van het oordeel; nooit een Newton van de biologie"
+        ],
+        "kern": "inwendige doelen"
+      },
+      {
+        "naam": "William Paley",
+        "begrip": "paley",
+        "waarden": [
+          "ja, door een ontwerper (God)",
+          "argument from design"
+        ],
+        "kern": "horlogemaker"
+      },
+      {
+        "naam": "Jean-Baptiste Lamarck",
+        "begrip": "lamarck",
+        "waarden": [
+          "ja: evolutie gestuurd door een doel",
+          "transmutationisme"
+        ],
+        "kern": "giraf: nek wordt langer omdat dat nodig is"
+      },
+      {
+        "naam": "Charles Darwin",
+        "begrip": "darwin",
+        "waarden": [
+          "nee: ontwerp zonder ontwerper",
+          "natuurlijke selectie"
+        ],
+        "kern": "blinde evolutie"
+      }
+    ],
+    "valkuil": "Lamarck en Darwin aanvaarden allebei evolutie; het verschil is de doeloorzaak. Kant voorspelde dat er nooit een 'Newton van de biologie' zou komen; Darwin weerlegde hem.",
+    "bron": "H2 › 3. Darwin en het darwinisme"
+  },
+  {
+    "id": "denkers-geest",
+    "naam": "Denkers over lichaam en geest (H3)",
+    "hoofdstukken": [
+      "FI3"
+    ],
+    "dimensies": [
+      "positie",
+      "kernidee"
+    ],
+    "leden": [
+      {
+        "naam": "René Descartes",
+        "begrip": "descartes",
+        "waarden": [
+          "substantiedualisme",
+          "ik denk, dus ik ben; res cogitans"
+        ],
+        "kern": "dualist"
+      },
+      {
+        "naam": "Julien Offray de La Mettrie",
+        "begrip": "la-mettrie",
+        "waarden": [
+          "materialisme",
+          "de mens is een machine"
+        ],
+        "kern": "eerste moderne materialist"
+      },
+      {
+        "naam": "Frank Jackson",
+        "begrip": "jackson",
+        "waarden": [
+          "eigenschapsdualisme (qualia)",
+          "Mary leert iets nieuws als ze rood ziet"
+        ],
+        "kern": "kennisargument"
+      },
+      {
+        "naam": "Thomas Nagel",
+        "begrip": "nagel-vleermuis",
+        "waarden": [
+          "eigenschapsdualisme (qualia)",
+          "de wetenschap kan nooit zeggen hoe het is om een vleermuis te zijn"
+        ],
+        "kern": "eerste- vs. derdepersoonsperspectief"
+      },
+      {
+        "naam": "Paul en Patricia Churchland",
+        "begrip": "churchland",
+        "waarden": [
+          "eliminativistisch fysicalisme",
+          "flogiston: de psychologie wordt geëlimineerd"
+        ],
+        "kern": "mentale fenomenen bestaan niet"
+      },
+      {
+        "naam": "Jack Smart",
+        "begrip": "smart",
+        "waarden": [
+          "reductionistisch fysicalisme",
+          "water = H₂O"
+        ],
+        "kern": "mentale fenomenen = hersenprocessen"
+      },
+      {
+        "naam": "Carl Hempel",
+        "begrip": "hempel",
+        "waarden": [
+          "kritiek op het fysicalisme",
+          "welke fysica?"
+        ],
+        "kern": "onwaar of leeg"
+      },
+      {
+        "naam": "Gottfried Wilhelm Leibniz",
+        "begrip": "leibniz",
+        "waarden": [
+          "principe van identiteit",
+          "verschillende eigenschappen → verschillende dingen"
+        ],
+        "kern": "identiteit"
+      }
+    ],
+    "valkuil": "Thomas Nagel van de vleermuis is dezelfde als die van 'Sexual Perversion' (H11), maar niet Thomas van Aquino.",
+    "bron": "H3 › Qualia: het sterkste argument voor het eigenschapsdualisme"
+  },
+  {
+    "id": "denkers-zorg",
+    "naam": "Denkers over ziekte, medicalisering en handicap (H7–H10)",
+    "hoofdstukken": [
+      "FI7",
+      "FI8",
+      "FI10"
+    ],
+    "dimensies": [
+      "hoofdstuk",
+      "kernidee"
+    ],
+    "leden": [
+      {
+        "naam": "Lawrie Reznek",
+        "begrip": "reznek",
+        "waarden": [
+          "H7",
+          "normativisme: ziekte = schending van een sociale norm"
+        ],
+        "kern": "schade"
+      },
+      {
+        "naam": "Christopher Boorse",
+        "begrip": "boorse",
+        "waarden": [
+          "H7, H10",
+          "naturalisme: ziekte = negatieve afwijking van de biologische norm"
+        ],
+        "kern": "disfunctie"
+      },
+      {
+        "naam": "Jerome Wakefield",
+        "begrip": "wakefield",
+        "waarden": [
+          "H7, H8",
+          "hybridisme: ziekte = schadelijke disfunctie"
+        ],
+        "kern": "harmful dysfunction"
+      },
+      {
+        "naam": "George Graham",
+        "begrip": "graham",
+        "waarden": [
+          "H7",
+          "pluralisme: geen vaste essentie"
+        ],
+        "kern": "familiegelijkenissen"
+      },
+      {
+        "naam": "Marc Ereshefsky",
+        "begrip": "ereshefsky",
+        "waarden": [
+          "H7",
+          "eliminativisme: ziekte is een overbodig begrip"
+        ],
+        "kern": "begrip schrappen"
+      },
+      {
+        "naam": "Germund Hesslow",
+        "begrip": "hesslow",
+        "waarden": [
+          "H7",
+          "het ziekteconcept speelt weinig rol"
+        ],
+        "kern": "behandeling, verzekering, recht"
+      },
+      {
+        "naam": "Ivan Illich",
+        "begrip": "illich",
+        "waarden": [
+          "H8",
+          "de gezondheidszorg maakt ziek: iatrogenese"
+        ],
+        "kern": "Medical Nemesis"
+      },
+      {
+        "naam": "Rachel Cooper",
+        "begrip": "cooper",
+        "waarden": [
+          "H8, H10",
+          "ziek zijn is een slechte zaak"
+        ],
+        "kern": "evident nadeel"
+      },
+      {
+        "naam": "Elizabeth Barnes",
+        "begrip": "barnes",
+        "waarden": [
+          "H10",
+          "handicap als clusterconcept"
+        ],
+        "kern": "The Minority Body"
+      },
+      {
+        "naam": "Ian Hacking",
+        "begrip": "hacking",
+        "waarden": [
+          "H10",
+          "sociale constructie: X hoefde niet te bestaan zoals het nu is"
+        ],
+        "kern": "sociaalconstructivisme"
+      },
+      {
+        "naam": "John Rawls",
+        "begrip": "rawls",
+        "waarden": [
+          "H10",
+          "sluier van onwetendheid"
+        ],
+        "kern": "herverdeling"
+      }
+    ],
+    "valkuil": "Wakefield (hybridisme) en Boorse (naturalisme) worden vaak verwisseld: Boorse heeft enkel disfunctie nodig voor een stoornis, Wakefield schade én disfunctie.",
+    "bron": "H7 › Twee intuïties over ziekte"
+  },
+  {
+    "id": "denkers-seksualiteit",
+    "naam": "Denkers over seksualiteit (H11)",
+    "hoofdstukken": [
+      "FI11"
+    ],
+    "dimensies": [
+      "houding",
+      "kernidee"
+    ],
+    "leden": [
+      {
+        "naam": "Thomas van Aquino",
+        "begrip": "thomas-van-aquino",
+        "waarden": [
+          "pessimistisch",
+          "fysiologisch criterium (natural law)"
+        ],
+        "kern": "voortplanting"
+      },
+      {
+        "naam": "Immanuel Kant",
+        "begrip": "kant-categorische-imperatief",
+        "waarden": [
+          "pessimistisch",
+          "objectivering schendt de categorische imperatief"
+        ],
+        "kern": "nooit louter als middel"
+      },
+      {
+        "naam": "Thomas Nagel",
+        "begrip": "nagel-perversie",
+        "waarden": [
+          "optimistisch",
+          "psychologisch criterium (multi-level interpersonal awareness)"
+        ],
+        "kern": "verlangens"
+      },
+      {
+        "naam": "Pausanias",
+        "begrip": "pausanias",
+        "waarden": [
+          "neutraal",
+          "twee Erossen; een handeling is op zich niet goed of slecht"
+        ],
+        "kern": "Symposium"
+      },
+      {
+        "naam": "Jeffrie Murphy",
+        "begrip": "murphy",
+        "waarden": [
+          "—",
+          "dreigementen en aanbiedingen (instemming noodzakelijk?)"
+        ],
+        "kern": "eigenlijk vrijwilligheid"
+      },
+      {
+        "naam": "Christine Gudorf",
+        "begrip": "gudorf",
+        "waarden": [
+          "—",
+          "kritiek op Thomas van Aquino: de clitoris dient enkel voor genot"
+        ],
+        "kern": "theologe"
+      },
+      {
+        "naam": "Alan Soble",
+        "begrip": "soble",
+        "waarden": [
+          "—",
+          "pessimisten vrezen de vulgaire Eros, optimisten zien seksualiteit als makkelijk hemels"
+        ],
+        "kern": "samenvatting"
+      }
+    ],
+    "valkuil": "Thomas van Aquino en Thomas Nagel noemen fetisjisme allebei pervers, maar met een ander criterium. Kant komt ook in H2 voor, in een andere rol.",
+    "bron": "H11 › Filosofen over seks en seksualiteit"
+  },
+  {
+    "id": "evolutie-termen",
+    "naam": "Termen uit de evolutieleer",
+    "hoofdstukken": [
+      "FI2"
+    ],
+    "dimensies": [
+      "betekenis",
+      "voorbeeld"
+    ],
+    "leden": [
+      {
+        "naam": "natuurlijke selectie",
+        "begrip": "natuurlijke-selectie",
+        "waarden": [
+          "het blinde mechanisme achter de evolutie",
+          "bruine kevers op een bruine stam"
+        ],
+        "kern": "mechanisme"
+      },
+      {
+        "naam": "reproductief overschot",
+        "begrip": "reproductief-overschot",
+        "waarden": [
+          "meer nakomelingen dan nodig om de soort in stand te houden",
+          "kikkerdril"
+        ],
+        "kern": "aanname 1, samen met schaarste"
+      },
+      {
+        "naam": "adaptatie",
+        "begrip": "adaptatie",
+        "waarden": [
+          "aanpassing: het resultaat van natuurlijke selectie",
+          "vogeltrek, antivries bij de arctische kabeljauw"
+        ],
+        "kern": "resultaat"
+      },
+      {
+        "naam": "mutatie",
+        "begrip": "mutatie",
+        "waarden": [
+          "een toevallige verandering waarmee de natuur 'probeert'",
+          "het antivrieseiwit van de arctische kabeljauw; de zwarte berkenspanner"
+        ],
+        "kern": "gaat vooraf aan selectie"
+      },
+      {
+        "naam": "rudiment",
+        "begrip": "rudiment",
+        "waarden": [
+          "orgaan dat niet meer tot ontwikkeling komt",
+          "appendix, staartbeen, wijsheidstanden"
+        ],
+        "kern": "probleem voor de darwiniaanse functie"
+      },
+      {
+        "naam": "trial and error",
+        "begrip": "trial-and-error",
+        "waarden": [
+          "blind proberen; wat mislukt verdwijnt, wat lukt wordt doorgegeven",
+          "het resultaat lijkt doelgericht, maar dat is schijn"
+        ],
+        "kern": "geen plan"
+      }
+    ],
+    "valkuil": "Een mutatie is niet hetzelfde als een adaptatie: de mutatie gaat vooraf, de adaptatie is het resultaat van selectie. Volgens Darwins definitie heeft een rudiment zoals de appendix wel een functie (C3).",
+    "bron": "H2 › Idee 2: natuurlijke selectie"
+  },
+  {
+    "id": "oorzaken-aristoteles",
+    "naam": "De vier oorzaken van Aristoteles",
+    "hoofdstukken": [
+      "FI2"
+    ],
+    "dimensies": [
+      "vraag",
+      "voorbeeld: de tafel"
+    ],
+    "leden": [
+      {
+        "naam": "formele oorzaak",
+        "begrip": null,
+        "waarden": [
+          "Wat is de vorm, de structuur?",
+          "een stevig vlak op minstens drie poten"
+        ],
+        "kern": "vorm"
+      },
+      {
+        "naam": "materiële oorzaak",
+        "begrip": null,
+        "waarden": [
+          "Waaruit bestaat het?",
+          "hout, glas, kunststof"
+        ],
+        "kern": "materiaal"
+      },
+      {
+        "naam": "bewerkstelligende oorzaak",
+        "begrip": null,
+        "waarden": [
+          "Wie of wat heeft het gemaakt?",
+          "de meubelmaker, of een fabriek"
+        ],
+        "kern": "maker"
+      },
+      {
+        "naam": "finale oorzaak",
+        "begrip": null,
+        "waarden": [
+          "Waartoe dient het?",
+          "om aan te eten, te studeren"
+        ],
+        "kern": "doeloorzaak"
+      }
+    ],
+    "valkuil": "De finale oorzaak is de doeloorzaak. De mechanische oorzaak (Galilei, 'waardoor?') is geen van de vier namen uit de vieroorzakenleer; ze verving de doeloorzaak.",
+    "bron": "H2 › Doeloorzaken tegenover mechanische oorzaken: de vieroorzakenleer van Aristoteles"
+  },
+  {
+    "id": "deontisch-vierkant",
+    "naam": "Het deontisch vierkant",
+    "hoofdstukken": [
+      "FI11"
+    ],
+    "dimensies": [
+      "in gewone taal",
+      "contradictoir met",
+      "betekenis"
+    ],
+    "leden": [
+      {
+        "naam": "verplicht",
+        "begrip": null,
+        "waarden": [
+          "moeten",
+          "niet-vereist",
+          "contrair met verboden: nooit samen waar"
+        ],
+        "kern": "moeten"
+      },
+      {
+        "naam": "verboden",
+        "begrip": null,
+        "waarden": [
+          "niet mogen",
+          "toelaatbaar",
+          "= moreel verkeerd"
+        ],
+        "kern": "niet mogen"
+      },
+      {
+        "naam": "toelaatbaar",
+        "begrip": null,
+        "waarden": [
+          "mogen",
+          "verboden",
+          "= moreel aanvaardbaar; subcontrair met niet-vereist"
+        ],
+        "kern": "mogen"
+      },
+      {
+        "naam": "niet-vereist",
+        "begrip": null,
+        "waarden": [
+          "niet moeten",
+          "verplicht",
+          "subcontrair met toelaatbaar: nooit samen onwaar"
+        ],
+        "kern": "niet moeten"
+      }
+    ],
+    "valkuil": "Contrair (verplicht–verboden) = nooit samen waar; subcontrair (toelaatbaar–niet-vereist) = nooit samen onwaar; contradictoir = altijd tegengestelde waarheidswaarde. De prof: 'dat moet je niet helemaal kennen'; vooral moreel verkeerd (verboden) vs. moreel aanvaardbaar (toelaatbaar).",
+    "bron": "H11 › Morele vs. niet-morele evaluatie"
+  },
+  {
+    "id": "getallen",
+    "naam": "Getallen in de leerstof",
+    "hoofdstukken": [
+      "FI1",
+      "FI2",
+      "FI4",
+      "FI5",
+      "FI6",
+      "FI7",
+      "FI8",
+      "FI9",
+      "FI11"
+    ],
+    "dimensies": [
+      "voorbeelden in de leerstof"
+    ],
+    "leden": [
+      {
+        "naam": "twee",
+        "begrip": null,
+        "waarden": [
+          "varianten van fysicalisme; argumenten van Descartes; vormen van iatrogenese; modellen van handicap; Erossen bij Pausanias"
+        ],
+        "kern": "2"
+      },
+      {
+        "naam": "drie",
+        "begrip": null,
+        "waarden": [
+          "voorwaarden van Hume; problemen met Popper; redenen van Nozick; argumenten tegen verbetering; componenten van stigmatisering; types inwendige doelen bij Kant; stadia van Comte; aannames van natuurlijke selectie"
+        ],
+        "kern": "3"
+      },
+      {
+        "naam": "vier",
+        "begrip": null,
+        "waarden": [
+          "deeldomeinen van de filosofie; oorzaken van Aristoteles; lichaamsvochten; concepten rond seksualiteit; vormen van genot; deontische termen; invalswegen om te pathologiseren"
+        ],
+        "kern": "4"
+      },
+      {
+        "naam": "vijf",
+        "begrip": null,
+        "waarden": [
+          "ziekteposities; antwoorden op het demarcatieprobleem; fasen van Kübler-Ross"
+        ],
+        "kern": "5"
+      }
+    ],
+    "valkuil": "Let op: Epicurus geeft drie argumenten, Nozick drie redenen, Popper heeft drie problemen; er zijn vijf ziekteposities maar twee centrale voorwaarden (schade, disfunctie).",
+    "bron": "H5 › Overzicht: vijf antwoorden op het demarcatieprobleem"
+  },
+  {
+    "id": "a-priori-a-posteriori",
+    "naam": "A priori en a posteriori",
+    "hoofdstukken": [
+      "FI2"
+    ],
+    "dimensies": [
+      "betekenis",
+      "steunt op"
+    ],
+    "leden": [
+      {
+        "naam": "a posteriori",
+        "begrip": "a-posteriori",
+        "waarden": [
+          "achteraf beschouwd",
+          "ervaring (Paleys godsbewijs)"
+        ],
+        "kern": "uit ervaring"
+      },
+      {
+        "naam": "a priori",
+        "begrip": "a-priori",
+        "waarden": [
+          "vooraf beschouwd",
+          "verstandsredeneringen, niet op ervaring"
+        ],
+        "kern": "zonder ervaring"
+      }
+    ],
+    "valkuil": "Paleys argument from design is een a posteriori godsbewijs: het vertrekt van wat hij in de natuur waarneemt.",
+    "bron": "H2 › Paley en het *argument from design*"
+  },
+  {
+    "id": "intrinsiek-extrinsiek",
+    "naam": "Intrinsiek en extrinsiek",
+    "hoofdstukken": [
+      "FI4",
+      "FI11"
+    ],
+    "dimensies": [
+      "betekenis",
+      "voorbeeld"
+    ],
+    "leden": [
+      {
+        "naam": "intrinsiek",
+        "begrip": "intrinsiek",
+        "waarden": [
+          "op zich waardevol",
+          "lijden op zich waardevol (overtuigt bijna niemand); genot is bevredigend op zich"
+        ],
+        "kern": "op zich"
+      },
+      {
+        "naam": "extrinsiek",
+        "begrip": "extrinsiek",
+        "waarden": [
+          "als middel tot iets anders (instrumenteel)",
+          "een pijnlijke cariësbehandeling in functie van een gezond gebit"
+        ],
+        "kern": "als middel"
+      }
+    ],
+    "valkuil": "Extrinsiek en instrumenteel betekenen hier hetzelfde. Extrinsiek zinvol lijden kent twee problemen: relatief (neem je het nog ernstig?) en absoluut (lijden vlak voor de dood).",
+    "bron": "H4 › Lijden en zin"
+  },
+  {
+    "id": "relatief-absoluut",
+    "naam": "Relatief en absoluut",
+    "hoofdstukken": [
+      "FI4"
+    ],
+    "dimensies": [
+      "probleem of kwaad",
+      "voorbeeld"
+    ],
+    "leden": [
+      {
+        "naam": "relatief",
+        "begrip": "relatief",
+        "waarden": [
+          "ten aanzien van iets anders (plannen, projecten)",
+          "het gestrafte kind mist wat het wilde doen; neem je extrinsiek lijden nog ernstig?"
+        ],
+        "kern": "ten aanzien van"
+      },
+      {
+        "naam": "absoluut",
+        "begrip": "absoluut",
+        "waarden": [
+          "op zich, zonder vergelijking",
+          "niet-bestaan is volgens Epicurus geen absoluut kwaad; lijden vlak voor de dood"
+        ],
+        "kern": "op zich"
+      }
+    ],
+    "valkuil": "Volgens Epicurus is niet-bestaan geen absoluut kwaad; de tegenwerping is dat het wel een relatief kwaad is.",
+    "bron": "H4 › 3. Is de dood een kwaad?"
+  },
+  {
+    "id": "dogmatisch-kritisch",
+    "naam": "Dogmatisch en kritisch",
+    "hoofdstukken": [
+      "FI5"
+    ],
+    "dimensies": [
+      "houding"
+    ],
+    "leden": [
+      {
+        "naam": "dogmatisch",
+        "begrip": "dogmatisch",
+        "waarden": [
+          "vasthouden aan de eigen theorie (wat Popper de pseudowetenschappers verwijt)"
+        ],
+        "kern": "vasthouden"
+      },
+      {
+        "naam": "kritisch",
+        "begrip": "kritisch",
+        "waarden": [
+          "actief zoeken naar weerlegging (Poppers ideaal)"
+        ],
+        "kern": "weerlegging zoeken"
+      }
+    ],
+    "valkuil": "Het derde probleem met Popper: wetenschappers zijn in de praktijk soms dogmatisch in plaats van kritisch.",
+    "bron": "H5 › Drie problemen met Poppers criterium"
+  },
+  {
+    "id": "prescriptief-descriptief",
+    "naam": "Prescriptief en descriptief",
+    "hoofdstukken": [
+      "FI5"
+    ],
+    "dimensies": [
+      "betekenis",
+      "wie?"
+    ],
+    "leden": [
+      {
+        "naam": "prescriptief",
+        "begrip": "prescriptief",
+        "waarden": [
+          "normatief: zo hoort wetenschap te zijn",
+          "Popper"
+        ],
+        "kern": "voorschrijvend"
+      },
+      {
+        "naam": "descriptief",
+        "begrip": "descriptief",
+        "waarden": [
+          "beschrijvend: zo werkt wetenschap",
+          "Kuhn"
+        ],
+        "kern": "beschrijvend"
+      }
+    ],
+    "valkuil": "Popper is prescriptief, Kuhn descriptief, niet omgekeerd. In H2 is 'descriptief vs. normatief' ook het verschil tussen wat een orgaan doet en wat het behoort te doen.",
+    "bron": "H5 › 4. Thomas Kuhn en incommensurabiliteit"
+  },
+  {
+    "id": "causaliteit-correlatie",
+    "naam": "Correlatie en causaliteit",
+    "hoofdstukken": [
+      "FI6"
+    ],
+    "dimensies": [
+      "wat?",
+      "richting"
+    ],
+    "leden": [
+      {
+        "naam": "correlatie",
+        "begrip": "correlatie",
+        "waarden": [
+          "een proportioneel verband tussen X en Y",
+          "symmetrisch"
+        ],
+        "kern": "samen variëren"
+      },
+      {
+        "naam": "causaliteit",
+        "begrip": "causaliteit",
+        "waarden": [
+          "een verband van oorzaak en gevolg",
+          "asymmetrisch"
+        ],
+        "kern": "oorzaak en gevolg"
+      }
+    ],
+    "valkuil": "Elk oorzakelijk verband veronderstelt een correlatie, niet omgekeerd; ook correlatie + tijd is geen causaliteit (derde variabele: de haan en de kerkklokken).",
+    "bron": "H6 › Correlatie en oorzakelijkheid"
+  },
+  {
+    "id": "deductie-inductie",
+    "naam": "Deductie en inductie",
+    "hoofdstukken": [
+      "FI6"
+    ],
+    "dimensies": [
+      "richting",
+      "zekerheid",
+      "informatief?"
+    ],
+    "leden": [
+      {
+        "naam": "deductie",
+        "begrip": "deductie",
+        "waarden": [
+          "van het algemene naar het concrete",
+          "zekerheid (geldige structuur)",
+          "triviaal"
+        ],
+        "kern": "algemeen → concreet"
+      },
+      {
+        "naam": "inductie",
+        "begrip": "inductie",
+        "waarden": [
+          "van het concrete naar het algemene",
+          "geen zekerheid",
+          "niet triviaal: nieuwe informatie"
+        ],
+        "kern": "concreet → algemeen"
+      }
+    ],
+    "valkuil": "Poppers falsificatie werkt via deductie, niet via inductie.",
+    "bron": "H6 › Deductie en inductie"
+  },
+  {
+    "id": "noodzakelijk-voldoende",
+    "naam": "Noodzakelijke en voldoende voorwaarde",
+    "hoofdstukken": [
+      "FI7",
+      "FI1"
+    ],
+    "dimensies": [
+      "betekenis",
+      "voorbeeld"
+    ],
+    "leden": [
+      {
+        "naam": "noodzakelijke voorwaarde",
+        "begrip": "noodzakelijke-voorwaarde",
+        "waarden": [
+          "zonder B geen A",
+          "Europeaan zijn is nodig om Belg te zijn"
+        ],
+        "kern": "nodig"
+      },
+      {
+        "naam": "voldoende voorwaarde",
+        "begrip": "voldoende-voorwaarde",
+        "waarden": [
+          "weet je A, dan weet je B",
+          "Belg zijn volstaat om Europeaan te zijn"
+        ],
+        "kern": "volstaat"
+      }
+    ],
+    "valkuil": "In 'als A, dan B' is A voldoende voor B en B noodzakelijk voor A. Een definitie vraagt voorwaarden die samen noodzakelijk én voldoende zijn.",
+    "bron": "H7 › Noodzakelijke en voldoende voorwaarden"
+  },
+  {
+    "id": "prototype-randgeval",
+    "naam": "Prototype en randgeval",
+    "hoofdstukken": [
+      "FI7"
+    ],
+    "dimensies": [
+      "betekenis",
+      "voorbeeld"
+    ],
+    "leden": [
+      {
+        "naam": "prototype",
+        "begrip": "prototype",
+        "waarden": [
+          "een duidelijk geval met veel typische kenmerken",
+          "cholera, chronische schizofrenie"
+        ],
+        "kern": "duidelijk geval"
+      },
+      {
+        "naam": "randgeval",
+        "begrip": "randgeval",
+        "waarden": [
+          "een geval waarvan we twijfelen, met weinig typische kenmerken",
+          "vaak nieuwe ziektecategorieën"
+        ],
+        "kern": "twijfelgeval"
+      }
+    ],
+    "valkuil": "Ook een randgeval hoort nog bij de familie (familiegelijkenissen).",
+    "bron": "H7 › Wittgenstein en de familiegelijkenissen"
+  },
+  {
+    "id": "naturalistisch-actuarieel",
+    "naam": "Naturalistische en actuariële definitie van ziekte",
+    "hoofdstukken": [
+      "FI8"
+    ],
+    "dimensies": [
+      "kijkt naar"
+    ],
+    "leden": [
+      {
+        "naam": "naturalistisch",
+        "begrip": "naturalistisch",
+        "waarden": [
+          "of er nu iets mis is in het lichaam"
+        ],
+        "kern": "nu"
+      },
+      {
+        "naam": "actuarieel",
+        "begrip": "actuarieel",
+        "waarden": [
+          "het risico dat er later iets misgaat (uit het verzekeringswezen)"
+        ],
+        "kern": "risico later"
+      }
+    ],
+    "valkuil": "Wie ziekte actuarieel definieert, kan veel meer toestanden als ziekte erkennen.",
+    "bron": "H8 › Waarom pathologiseren we?"
+  },
+  {
+    "id": "ontologisch-epistemologisch",
+    "naam": "Ontologisch en epistemologisch",
+    "hoofdstukken": [
+      "FI9"
+    ],
+    "dimensies": [
+      "gaat over",
+      "variant bij verbetering"
+    ],
+    "leden": [
+      {
+        "naam": "ontologisch",
+        "begrip": "ontologisch",
+        "waarden": [
+          "hoe iets is",
+          "zekerheid over verbetering = zekerheid over immoraliteit"
+        ],
+        "kern": "zijn"
+      },
+      {
+        "naam": "epistemologisch",
+        "begrip": "epistemologisch",
+        "waarden": [
+          "wat we weten",
+          "zekerheid over verbetering = mate van immoraliteit"
+        ],
+        "kern": "weten"
+      }
+    ],
+    "valkuil": "Opgelet: in de tabel van H9 hoort het 'ontologische' onderscheid bij 'mate van zekerheid over immoraliteit' en het 'epistemologische' bij 'mate van immoraliteit'; het probleem van de tweede is net dat immoraliteit dan afhangt van wat wij weten.",
+    "bron": "H9 › b) Medische therapie vs. medische verbetering"
+  },
+  {
+    "id": "stigma-componenten",
+    "naam": "De drie componenten van stigmatisering",
+    "hoofdstukken": [
+      "FI8"
+    ],
+    "dimensies": [
+      "wat?",
+      "voorbeeld"
+    ],
+    "leden": [
+      {
+        "naam": "stereotypes",
+        "begrip": null,
+        "waarden": [
+          "negatieve generaliserende overtuigingen",
+          "depressieven als 'zwakkelingen', psychotici als 'gekken'"
+        ],
+        "kern": "overtuiging"
+      },
+      {
+        "naam": "vooroordelen",
+        "begrip": null,
+        "waarden": [
+          "stereotypes gekoppeld aan (hevige) negatieve emoties",
+          "vijandigheid, afkeer, angst"
+        ],
+        "kern": "emotie"
+      },
+      {
+        "naam": "discriminatie",
+        "begrip": null,
+        "waarden": [
+          "benadeling in gedrag of praktijk",
+          "ontslag, geen verzekering, geen lening"
+        ],
+        "kern": "gedrag"
+      }
+    ],
+    "valkuil": "Stereotype = overtuiging, vooroordeel = emotie, discriminatie = gedrag (A8).",
+    "bron": "H8 › Nadelen"
+  },
+  {
+    "id": "verbetering-argumenten",
+    "naam": "De drie argumenten tegen verbetering",
+    "hoofdstukken": [
+      "FI9"
+    ],
+    "dimensies": [
+      "kern",
+      "waarom niet principieel / tegenargument"
+    ],
+    "leden": [
+      {
+        "naam": "menselijke natuur",
+        "begrip": null,
+        "waarden": [
+          "de natuur is een (hiërarchische) orde waaraan we niet mogen morrelen",
+          "in de natuur komen ook incest en moord voor; streven naar verbetering hoort bij onze natuur"
+        ],
+        "kern": "scala naturae"
+      },
+      {
+        "naam": "ongelijkheid",
+        "begrip": null,
+        "waarden": [
+          "enkel rijken kunnen het betalen: de kloof groeit (dystopie)",
+          "technieken kunnen goedkoop worden"
+        ],
+        "kern": "kloof arm-rijk"
+      },
+      {
+        "naam": "wapenwedloop",
+        "begrip": null,
+        "waarden": [
+          "competitief: als iedereen het doet, wint niemand",
+          "werkt niet bij iedereen even goed; neveneffecten hoeven niet negatief te zijn"
+        ],
+        "kern": "relatief voordeel"
+      }
+    ],
+    "valkuil": "Ongelijkheid en wapenwedloop zijn geen principiële argumenten.",
+    "bron": "H9 › 1. Is verbetering immoreel?"
+  },
+  {
+    "id": "seks-concepten",
+    "naam": "Vier concepten rond seksualiteit",
+    "hoofdstukken": [
+      "FI11"
+    ],
+    "dimensies": [
+      "woordenboekbetekenis",
+      "voorbeeld"
+    ],
+    "leden": [
+      {
+        "naam": "verlangen",
+        "begrip": null,
+        "waarden": [
+          "geslachtsdrift, geslachtsleven",
+          "X begeert Y"
+        ],
+        "kern": "verlangen"
+      },
+      {
+        "naam": "ervaring",
+        "begrip": null,
+        "waarden": [
+          "beleving van seksualiteit",
+          "X geniet hiervan"
+        ],
+        "kern": "ervaring"
+      },
+      {
+        "naam": "activiteit",
+        "begrip": null,
+        "waarden": [
+          "seksuele handeling, 'seks hebben'",
+          "X vrijt met Y"
+        ],
+        "kern": "activiteit"
+      },
+      {
+        "naam": "gerichtheid",
+        "begrip": null,
+        "waarden": [
+          "seksuele oriëntatie, geaardheid",
+          "X is lesbisch"
+        ],
+        "kern": "gerichtheid"
+      }
+    ],
+    "valkuil": "Seksueel genot is het fundamentele concept, de drijfveer achter de andere; seksuele activiteit is ruimer dan 'seks hebben'.",
+    "bron": "H11 › Definitie"
+  },
+  {
+    "id": "genot-vormen",
+    "naam": "Vier vormen van genot",
+    "hoofdstukken": [
+      "FI11"
+    ],
+    "dimensies": [
+      "aard",
+      "voorbeeld"
+    ],
+    "leden": [
+      {
+        "naam": "sensatie",
+        "begrip": null,
+        "waarden": [
+          "fysiek, in een specifiek lichaamsdeel",
+          "de zinnelijke gewaarwording van een orgasme"
+        ],
+        "kern": "fysiek"
+      },
+      {
+        "naam": "plezier",
+        "begrip": null,
+        "waarden": [
+          "mentaal, activiteit-afhankelijk",
+          "genieten van seks"
+        ],
+        "kern": "tijdens"
+      },
+      {
+        "naam": "gevoel",
+        "begrip": null,
+        "waarden": [
+          "mentaal, niet gericht op één activiteit",
+          "opgetogen zijn na seks"
+        ],
+        "kern": "erna"
+      },
+      {
+        "naam": "attitude",
+        "begrip": null,
+        "waarden": [
+          "mentaal, een houding tegenover iets",
+          "zich verheugen over seks"
+        ],
+        "kern": "houding"
+      }
+    ],
+    "valkuil": "Enkel sensatie is fysiek; de drie andere zijn mentaal.",
+    "bron": "H11 › 2. Seksuele ervaring"
+  },
+  {
+    "id": "demarcatie-antwoorden",
+    "naam": "Vijf antwoorden op het demarcatieprobleem",
+    "hoofdstukken": [
+      "FI5"
+    ],
+    "dimensies": [
+      "voorbeeld van pseudowetenschap",
+      "probleem"
+    ],
+    "leden": [
+      {
+        "naam": "onjuistheid",
+        "begrip": null,
+        "waarden": [
+          "creationisme",
+          "veel wetenschap is onjuist; niet alles wat juist is, is wetenschap"
+        ],
+        "kern": "I"
+      },
+      {
+        "naam": "geen observatie",
+        "begrip": null,
+        "waarden": [
+          "religie, filosofie",
+          "ook wetenschap werkt met onobserveerbare zaken"
+        ],
+        "kern": "II"
+      },
+      {
+        "naam": "geen verifieerbaarheid",
+        "begrip": null,
+        "waarden": [
+          "radiësthesie, wichelroede",
+          "metafysische onderzoeksprogramma's (Darwin, Einstein)"
+        ],
+        "kern": "III (Comte, Wiener Kreis)"
+      },
+      {
+        "naam": "geen falsifieerbaarheid",
+        "begrip": null,
+        "waarden": [
+          "psychoanalyse",
+          "te streng, tegenintuïtief, strookt niet met de praktijk"
+        ],
+        "kern": "IV (Popper)"
+      },
+      {
+        "naam": "niet probleemoplossend",
+        "begrip": null,
+        "waarden": [
+          "Intelligent Design",
+          "het criterium is relatief"
+        ],
+        "kern": "V (Kuhn)"
+      }
+    ],
+    "valkuil": "Het voorbeeld van criterium IV is de psychoanalyse, niet het creationisme (dat is criterium I).",
+    "bron": "H5 › Overzicht: vijf antwoorden op het demarcatieprobleem"
+  },
+  {
+    "id": "kant-doelen",
+    "naam": "Uitwendige en inwendige doelen bij Kant",
+    "hoofdstukken": [
+      "FI2"
+    ],
+    "dimensies": [
+      "betekenis",
+      "voorbeeld"
+    ],
+    "leden": [
+      {
+        "naam": "uitwendig doel",
+        "begrip": null,
+        "waarden": [
+          "bijkomstig: ligt niet in het orgaan zelf",
+          "een bril op de neus zetten"
+        ],
+        "kern": "bijkomstig"
+      },
+      {
+        "naam": "inwendig doel",
+        "begrip": null,
+        "waarden": [
+          "essentieel: ligt in het orgaan zelf",
+          "geur opvangen met de neus; reproductie, stofwisseling, behoud"
+        ],
+        "kern": "essentieel"
+      }
+    ],
+    "valkuil": "Ongeveer hetzelfde onderscheid als zwakke en eigenlijke functie (het hart: kloppend geluid vs. bloed rondpompen).",
+    "bron": "H2 › Uitwendige en inwendige doelen"
+  }
+]

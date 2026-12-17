@@ -2,7 +2,7 @@
 import { useEffect, useMemo, useState } from "react";
 import { Link } from "react-router-dom";
 import Icoon from "../components/Icoon";
-import { JAREN, jaarVan } from "../vakken/register";
+import { groepeer } from "../vakken/register";
 import { ALLE_VAKKEN, type Status } from "./toegang";
 import { alleAanvragen, verwijder, wijzig, type Aanvraag } from "./cloud";
 
@@ -58,13 +58,11 @@ function Rij({ a, ik, pas, wis }: { a: Aanvraag; ik: boolean; pas: (deel: Partia
             <input type="checkbox" checked={a.alles} onChange={(e) => pas({ alles: e.target.checked })} />
             Alle vakken, ook vakken die later bijkomen
           </label>
-          {!a.alles && JAREN.map((jaar) => {
-            const lijst = ALLE_VAKKEN.filter((v) => jaarVan(v) === jaar);
-            if (!lijst.length) return null;
+          {!a.alles && groepeer(ALLE_VAKKEN).map(({ sleutel, naam: jaar, vakken: lijst }) => {
             const ids = lijst.map((v) => v.id as string);
             const alles = ids.every((id) => a.vakken.includes(id));
             return (
-              <fieldset key={jaar} className="space-y-1.5">
+              <fieldset key={sleutel} className="space-y-1.5">
                 <legend className="flex items-center gap-3 text-xs font-semibold uppercase tracking-wide text-slate-500">{jaar}
                   <button type="button" className="font-medium normal-case tracking-normal text-teal-700 hover:underline dark:text-teal-300" onClick={() => wissel(ids, !alles)}>{alles ? "niets" : "alles"}</button>
                 </legend>

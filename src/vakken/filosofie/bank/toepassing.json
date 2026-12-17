@@ -1,0 +1,707 @@
+[
+  {
+    "id": "tp-bleken",
+    "label": "eigen vraag",
+    "vraag": "Een patiënt met gezonde tanden (geen ziekte, geen klachten) laat ze bleken om ze witter te maken. Is dat volgens de les therapie of verbetering?",
+    "opties": [
+      {
+        "tekst": "verbetering",
+        "juist": true,
+        "waarom": "het is een niet-genezende ingreep bij een gezond persoon: dat is verbetering (enhancement)"
+      },
+      {
+        "tekst": "therapie",
+        "juist": false,
+        "waarom": "therapie is genezend en gericht op zieke mensen; hier is niets te genezen"
+      },
+      {
+        "tekst": "geen van beide: het is enkel informatie",
+        "juist": false,
+        "waarom": "dat geldt voor sensoren die alleen meten (A14); bleken verandert wel iets aan het gebit"
+      }
+    ],
+    "uitleg": "Therapie maakt zieke mensen terug gezond; verbetering tilt gezonde mensen boven het normale uit.",
+    "concepten": [
+      "therapie",
+      "verbetering"
+    ],
+    "bron": "H9 › Therapie en verbetering",
+    "teControleren": false
+  },
+  {
+    "id": "tp-afwijking-normativisme",
+    "label": "eigen vraag",
+    "vraag": "Bij een patiënt vindt de tandarts een afwijking in het gebit die de natuurlijke functie verstoort (een disfunctie), maar die de patiënt geen pijn, last of andere schade bezorgt. Is dat volgens het normativisme een ziekte?",
+    "opties": [
+      {
+        "tekst": "nee",
+        "juist": true,
+        "waarom": "voor het normativisme staat de schade-voorwaarde centraal; zonder schade is er geen ziekte"
+      },
+      {
+        "tekst": "ja, want er is een disfunctie",
+        "juist": false,
+        "waarom": "voor de normativist is een biologische afwijking noch noodzakelijk noch voldoende"
+      },
+      {
+        "tekst": "ja, maar enkel als ze behandelbaar is",
+        "juist": false,
+        "waarom": "behandelbaarheid is een mogelijke bijkomende voorwaarde naast onwenselijkheid, niet in plaats van schade"
+      }
+    ],
+    "uitleg": "Normativisme: ziekte = schending van een sociale norm (schade, onwenselijkheid). Een disfunctie zonder schade volstaat niet.",
+    "concepten": [
+      "normativisme",
+      "disfunctie"
+    ],
+    "bron": "H7 › De biologische norm is niet nodig",
+    "teControleren": false
+  },
+  {
+    "id": "tp-afwijking-naturalisme",
+    "label": "eigen vraag",
+    "vraag": "Dezelfde patiënt: een afwijking in het gebit die de natuurlijke functie verstoort, zonder enige schade. Wat is dat volgens Christopher Boorse (naturalisme)?",
+    "opties": [
+      {
+        "tekst": "een stoornis (disease), maar geen ziekte (illness)",
+        "juist": true,
+        "waarom": "Boorse: een stoornis is een disfunctie, eventueel zonder schade; een ziekte (illness) heeft bijkomend schade"
+      },
+      {
+        "tekst": "helemaal niets: zonder schade is er geen probleem",
+        "juist": false,
+        "waarom": "dat is eerder de normativistische redenering; voor Boorse staat de disfunctie centraal"
+      },
+      {
+        "tekst": "een ziekte (illness)",
+        "juist": false,
+        "waarom": "voor illness is er bijkomend schade nodig, en die ontbreekt"
+      },
+      {
+        "tekst": "een handicap",
+        "juist": false,
+        "waarom": "een handicap is een nadeel op het niveau van de sociale inbedding (H10), daarover zegt de vraag niets"
+      }
+    ],
+    "uitleg": "Boorse onderscheidt disease (disfunctie) en illness (disfunctie met schade).",
+    "concepten": [
+      "naturalisme",
+      "boorse"
+    ],
+    "bron": "H7 › 3. Naturalisme",
+    "teControleren": false
+  },
+  {
+    "id": "tp-afwijking-hybridisme",
+    "label": "eigen vraag",
+    "vraag": "Dezelfde situatie: een disfunctie in het gebit zonder schade voor de patiënt of zijn omgeving. Is dat volgens Wakefields hybridisme een ziekte?",
+    "opties": [
+      {
+        "tekst": "nee",
+        "juist": true,
+        "waarom": "schade en disfunctie zijn elk noodzakelijk; zonder schade is er geen ziekte"
+      },
+      {
+        "tekst": "ja, want disfunctie is voldoende",
+        "juist": false,
+        "waarom": "volgens het hybridisme is disfunctie alleen niet voldoende (C9)"
+      },
+      {
+        "tekst": "dat valt niet te zeggen: ziekte heeft geen essentie",
+        "juist": false,
+        "waarom": "dat is het pluralisme, niet het hybridisme"
+      }
+    ],
+    "uitleg": "Hybridisme: ziekte = schadelijke disfunctie; beide voorwaarden zijn elk noodzakelijk en samen voldoende.",
+    "concepten": [
+      "hybridisme",
+      "harmful-dysfunction-analysis"
+    ],
+    "bron": "H7 › 4. Hybridisme",
+    "teControleren": false
+  },
+  {
+    "id": "tp-schade-zonder-disfunctie",
+    "label": "eigen vraag",
+    "vraag": "Een patiënt lijdt onder een toestand van zijn gebit (er is schade), maar er is gegeven dat er geen enkele disfunctie is. Volgens welke positie is dat toch een ziekte?",
+    "opties": [
+      {
+        "tekst": "normativisme",
+        "juist": true,
+        "waarom": "daar volstaat de schade-voorwaarde"
+      },
+      {
+        "tekst": "hybridisme",
+        "juist": false,
+        "waarom": "het hybridisme vraagt ook een disfunctie"
+      },
+      {
+        "tekst": "naturalisme",
+        "juist": false,
+        "waarom": "het naturalisme vraagt net een disfunctie"
+      },
+      {
+        "tekst": "eliminativisme",
+        "juist": false,
+        "waarom": "het eliminativisme vindt het begrip ziekte overbodig en spreekt zich niet uit"
+      }
+    ],
+    "uitleg": "Vergelijk zwaarlijvigheid in H8: schade ja, disfunctie meestal niet; enkel volgens het normativisme duidelijk een ziekte.",
+    "concepten": [
+      "normativisme",
+      "hybridisme"
+    ],
+    "bron": "H8 › Argumenten tegen de pathologisering",
+    "teControleren": false
+  },
+  {
+    "id": "tp-ontbrekende-tanden",
+    "label": "eigen vraag",
+    "vraag": "Een patiënt mist enkele tanden (geen volledig gebit), maar kan alles nog eten en spreken, en ondervindt geen enkel nadeel in zijn sociale leven. Welke stap(pen) van het ICIDH-schema zijn aanwezig?",
+    "opties": [
+      {
+        "tekst": "enkel een impairment",
+        "juist": true,
+        "waarom": "er is een verlies van functie van een onderdeel, maar dat leidt niet tot een onvermogen of een nadeel"
+      },
+      {
+        "tekst": "impairment en disability",
+        "juist": false,
+        "waarom": "er is geen onvermogen om een activiteit uit te voeren"
+      },
+      {
+        "tekst": "impairment, disability en handicap",
+        "juist": false,
+        "waarom": "de pijlen betekenen 'kan leiden tot', niet 'leidt altijd tot'"
+      },
+      {
+        "tekst": "enkel een handicap",
+        "juist": false,
+        "waarom": "een handicap is een sociaal nadeel, en dat ontbreekt"
+      }
+    ],
+    "uitleg": "Een impairment leidt niet noodzakelijk tot een onvermogen (anonychia, geen volledig gebit).",
+    "concepten": [
+      "impairment",
+      "disability",
+      "handicap"
+    ],
+    "bron": "H10 › Het ICIDH-schema",
+    "teControleren": false
+  },
+  {
+    "id": "tp-rolstoel-trap",
+    "label": "eigen vraag",
+    "vraag": "Een patiënt in een rolstoel kan een tandartspraktijk niet binnen, omdat er enkel trappen zijn. Waar ligt volgens het sociale model de oorzaak van zijn handicap?",
+    "opties": [
+      {
+        "tekst": "bij de samenleving, die trappen bouwde in plaats van hellingen",
+        "juist": true,
+        "waarom": "het sociale model ziet handicap als een sociaal probleem en een collectieve verantwoordelijkheid"
+      },
+      {
+        "tekst": "bij zijn impairment",
+        "juist": false,
+        "waarom": "dat is het medische model"
+      },
+      {
+        "tekst": "bij zijn eigen keuzes",
+        "juist": false,
+        "waarom": "daar spreekt geen van beide modellen over"
+      },
+      {
+        "tekst": "nergens: het is gewoon variatie zonder gevolgen",
+        "juist": false,
+        "waarom": "hij ondervindt wel degelijk een nadeel; de vraag is waar het vandaan komt"
+      }
+    ],
+    "uitleg": "Medisch model: eigenschap van het individu; sociaal model: hoe de samenleving georganiseerd is.",
+    "concepten": [
+      "sociaal-model",
+      "handicap"
+    ],
+    "bron": "H10 › 2. Twee modellen van disability",
+    "teControleren": false
+  },
+  {
+    "id": "tp-rolstoel-icidh",
+    "label": "eigen vraag",
+    "vraag": "Dezelfde patiënt in een rolstoel staat voor de trap van de praktijk en kan niet binnen. Op welk niveau van het ICIDH-schema situeert zich dat nadeel?",
+    "opties": [
+      {
+        "tekst": "handicap: het niveau van de sociale inbedding",
+        "juist": true,
+        "waarom": "een handicap is een nadeel voor het individu op het niveau van zijn sociale inbedding"
+      },
+      {
+        "tekst": "impairment: het niveau van de organen",
+        "juist": false,
+        "waarom": "de impairment is de disfunctie zelf, niet het nadeel bij de trap"
+      },
+      {
+        "tekst": "disability: het niveau van de gehele persoon",
+        "juist": false,
+        "waarom": "disability is het onvermogen om een activiteit uit te voeren; het nadeel door de trap is de volgende stap"
+      }
+    ],
+    "uitleg": "Impairment = disfunctie (organen), disability = onvermogen (persoon), handicap = nadeel (sociale inbedding).",
+    "concepten": [
+      "handicap",
+      "impairment",
+      "disability"
+    ],
+    "bron": "H10 › Het ICIDH-schema",
+    "teControleren": false
+  },
+  {
+    "id": "tp-caries-zonder-verdoving",
+    "label": "eigen vraag",
+    "vraag": "Een cariësbehandeling zonder verdoving doet pijn, maar de patiënt aanvaardt die pijn in functie van een gezond gebit. Op welke manier is dat lijden zinvol?",
+    "opties": [
+      {
+        "tekst": "extrinsiek (instrumenteel)",
+        "juist": true,
+        "waarom": "het lijden is een middel tot iets anders: een gezond gebit"
+      },
+      {
+        "tekst": "intrinsiek",
+        "juist": false,
+        "waarom": "intrinsiek zou betekenen dat de pijn op zich waardevol is"
+      },
+      {
+        "tekst": "absoluut",
+        "juist": false,
+        "waarom": "'absoluut' is het probleem van lijden vlak voor de dood, waar geen 'iets anders' meer is"
+      }
+    ],
+    "uitleg": "Dit is letterlijk het tandheelkundige voorbeeld van de prof bij lijden en zin.",
+    "concepten": [
+      "extrinsiek",
+      "intrinsiek"
+    ],
+    "bron": "H4 › Lijden en zin",
+    "teControleren": false
+  },
+  {
+    "id": "tp-mondspoeling-dubbel-effect",
+    "label": "eigen vraag",
+    "vraag": "Stel (fictief) een mondspoelmiddel tegen tandvleesontsteking dat als bijwerking de tanden witter maakt. Patiënt A heeft een ontsteking en gebruikt het daartegen; patiënt B heeft geen ontsteking en gebruikt het enkel om witter te worden. Hoe verklaart de doctrine van het dubbele effect dat velen B problematischer vinden?",
+    "opties": [
+      {
+        "tekst": "A beoogt genezing; het wittere gebit is voor A een niet-geïntendeerd neveneffect, B beoogt enkel de verbetering",
+        "juist": true,
+        "waarom": "zo past de doctrine het migrainevoorbeeld toe: de intentie verschilt, niet de handeling"
+      },
+      {
+        "tekst": "B gebruikt een ander middel dan A",
+        "juist": false,
+        "waarom": "beiden gebruiken hetzelfde middel"
+      },
+      {
+        "tekst": "bij B is het resultaat schadelijker",
+        "juist": false,
+        "waarom": "het resultaat is hetzelfde; het verschil zit in de intentie"
+      },
+      {
+        "tekst": "A handelt utilitaristisch, B niet",
+        "juist": false,
+        "waarom": "het utilitarisme kijkt enkel naar gevolgen en ziet hier dus geen verschil"
+      }
+    ],
+    "uitleg": "Naar analogie met het migrainemiddel dat het IQ verhoogt (H9).",
+    "concepten": [
+      "doctrine-van-het-dubbele-effect",
+      "verbetering"
+    ],
+    "bron": "H9 › Bijwerkingen: het migrainevoorbeeld",
+    "teControleren": false
+  },
+  {
+    "id": "tp-behandelen-zonder-ziekte",
+    "label": "eigen vraag",
+    "vraag": "Een toestand van het gebit wordt door niemand als ziekte beschouwd, maar wordt toch intensief met medische kennis en technologie opgevolgd en behandeld. Hoe heet dat?",
+    "opties": [
+      {
+        "tekst": "medicalisering zonder pathologisering",
+        "juist": true,
+        "waarom": "medicaliseren = medisch behandelen; pathologiseren = als ziekte erkennen, en dat gebeurt hier niet"
+      },
+      {
+        "tekst": "pathologisering zonder medicalisering",
+        "juist": false,
+        "waarom": "dan zou de toestand als ziekte erkend worden zonder behandeling; dat is omgekeerd"
+      },
+      {
+        "tekst": "disease mongering",
+        "juist": false,
+        "waarom": "disease mongering is steeds meer toestanden een ziektelabel geven; hier krijgt de toestand net geen label"
+      },
+      {
+        "tekst": "iatrogenese",
+        "juist": false,
+        "waarom": "iatrogenese is schade die door medisch ingrijpen veroorzaakt wordt"
+      }
+    ],
+    "uitleg": "Zoals zwangerschap (C10): geen ziekte, wel intensief medisch opgevolgd.",
+    "concepten": [
+      "medicaliseren",
+      "pathologiseren"
+    ],
+    "bron": "H8 › Twee aspecten, twee activiteiten",
+    "teControleren": false
+  },
+  {
+    "id": "tp-actuarieel",
+    "label": "eigen vraag",
+    "vraag": "Een tandarts noemt een tand 'ziek' omdat hij een verhoogd risico heeft om later te bederven, hoewel er nu niets mis is. Welke soort definitie van ziekte gebruikt hij?",
+    "opties": [
+      {
+        "tekst": "een actuariële definitie",
+        "juist": true,
+        "waarom": "een actuariële definitie kijkt naar het risico dat er later iets misgaat"
+      },
+      {
+        "tekst": "een naturalistische definitie",
+        "juist": false,
+        "waarom": "die kijkt of er nu iets mis is in het lichaam"
+      },
+      {
+        "tekst": "een normativistische definitie",
+        "juist": false,
+        "waarom": "die kijkt naar schade of onwenselijkheid, niet naar risico"
+      }
+    ],
+    "uitleg": "Wie ziekte actuarieel definieert, kan veel meer toestanden als ziekte erkennen.",
+    "concepten": [
+      "actuarieel",
+      "naturalistisch"
+    ],
+    "bron": "H8 › Waarom pathologiseren we?",
+    "teControleren": false
+  },
+  {
+    "id": "tp-stereotype",
+    "label": "eigen vraag",
+    "vraag": "Een tandartsassistent is ervan overtuigd dat alle patiënten met chronische pijnklachten 'aanstellers' zijn. Welke component van stigmatisering is dat?",
+    "opties": [
+      {
+        "tekst": "een stereotype",
+        "juist": true,
+        "waarom": "een negatieve, generaliserende overtuiging"
+      },
+      {
+        "tekst": "een vooroordeel",
+        "juist": false,
+        "waarom": "een vooroordeel koppelt het stereotype aan hevige negatieve emoties (vijandigheid, afkeer, angst)"
+      },
+      {
+        "tekst": "discriminatie",
+        "juist": false,
+        "waarom": "discriminatie is benadeling in gedrag of praktijk; hier gaat het om een overtuiging"
+      }
+    ],
+    "uitleg": "Stereotype = overtuiging, vooroordeel = emotie, discriminatie = gedrag (A8).",
+    "concepten": [
+      "stigmatisering"
+    ],
+    "bron": "H8 › Nadelen",
+    "teControleren": false
+  },
+  {
+    "id": "tp-discriminatie",
+    "label": "eigen vraag",
+    "vraag": "Een praktijk weigert een nieuwe patiënt omdat hij een psychose heeft gehad. Welke component van stigmatisering is dat?",
+    "opties": [
+      {
+        "tekst": "discriminatie",
+        "juist": true,
+        "waarom": "het is een benadeling in gedrag of praktijk"
+      },
+      {
+        "tekst": "een stereotype",
+        "juist": false,
+        "waarom": "een stereotype is een overtuiging, geen handeling"
+      },
+      {
+        "tekst": "een vooroordeel",
+        "juist": false,
+        "waarom": "een vooroordeel is een negatieve emotie; hier wordt er gehandeld"
+      }
+    ],
+    "uitleg": "Discriminatie: ontslag, uitsluiting, geen lening, geweigerd worden.",
+    "concepten": [
+      "stigmatisering"
+    ],
+    "bron": "H8 › Nadelen",
+    "teControleren": false
+  },
+  {
+    "id": "tp-validisme",
+    "label": "eigen vraag",
+    "vraag": "Een praktijk behandelt patiënten met een fysieke beperking systematisch minder goed omdat ze hen als minderwaardig ziet. Hoe heet die vorm van discriminatie?",
+    "opties": [
+      {
+        "tekst": "validisme (ableism)",
+        "juist": true,
+        "waarom": "sociale vooroordelen en stigma tegen mensen met een beperking"
+      },
+      {
+        "tekst": "iatrogenese",
+        "juist": false,
+        "waarom": "dat is schade door medisch ingrijpen"
+      },
+      {
+        "tekst": "sociaalconstructivisme",
+        "juist": false,
+        "waarom": "dat is de opvatting dat handicap een sociale constructie is, geen vorm van discriminatie"
+      },
+      {
+        "tekst": "disease mongering",
+        "juist": false,
+        "waarom": "dat is ziektezaaien"
+      }
+    ],
+    "uitleg": "Vergelijk met racisme voor etnische afkomst (A6).",
+    "concepten": [
+      "validisme"
+    ],
+    "bron": "H10 › 2. Twee modellen van disability",
+    "teControleren": false
+  },
+  {
+    "id": "tp-esthetisch-eliminativisme",
+    "label": "eigen vraag",
+    "vraag": "Een tandarts plaatst om louter esthetische redenen facings bij iemand zonder enige ziekte. Welke positie over ziekte gebruikt zulke voorbeelden om te tonen dat het ziekteconcept weinig rol speelt?",
+    "opties": [
+      {
+        "tekst": "eliminativisme",
+        "juist": true,
+        "waarom": "Hesslow: in de behandelingssfeer worden esthetische ingrepen uitgevoerd zonder dat er een ziekte is"
+      },
+      {
+        "tekst": "naturalisme",
+        "juist": false,
+        "waarom": "het naturalisme zoekt een disfunctie en gebruikt dit voorbeeld niet"
+      },
+      {
+        "tekst": "hybridisme",
+        "juist": false,
+        "waarom": "het hybridisme definieert ziekte als schadelijke disfunctie, het schaft het begrip niet af"
+      },
+      {
+        "tekst": "normativisme",
+        "juist": false,
+        "waarom": "bij het normativisme duikt esthetische chirurgie op als probleem voor 'onwenselijk + behandelbaar', niet als bewijs dat het begrip overbodig is"
+      }
+    ],
+    "uitleg": "Hesslow: behandelings-, verzekerings- en rechtssfeer.",
+    "concepten": [
+      "eliminativisme"
+    ],
+    "bron": "H7 › Voorbeelden: het ziekteconcept speelt weinig rol",
+    "teControleren": false
+  },
+  {
+    "id": "tp-mondhygiene-verantwoordelijkheid",
+    "label": "eigen vraag",
+    "vraag": "Een patiënt met een tandvleesziekte volgt de voorgeschreven mondhygiëne nooit op, waardoor de ziekte blijft aanslepen. Wat zegt de les over zijn verantwoordelijkheid?",
+    "opties": [
+      {
+        "tekst": "hij is mee verantwoordelijk voor het aanslepen (voorwerp: de gevolgen)",
+        "juist": true,
+        "waarom": "zoals de herniapatiënt die nooit naar de kinesist gaat"
+      },
+      {
+        "tekst": "hij is volledig vrijgesteld, want ziekte ontslaat altijd van verantwoordelijkheid",
+        "juist": false,
+        "waarom": "net dat 'altijd' wordt in de les genuanceerd"
+      },
+      {
+        "tekst": "verantwoordelijkheid speelt bij ziekte geen rol",
+        "juist": false,
+        "waarom": "verantwoordelijkheid is net het belangrijkste morele voordeel van pathologiseren"
+      }
+    ],
+    "uitleg": "Twee problemen: het voorwerp (oorzaken, gevolgen) en de aard (keuzevrijheid) van de verantwoordelijkheid.",
+    "concepten": [
+      "pathologiseren"
+    ],
+    "bron": "H8 › Voordelen",
+    "teControleren": false
+  },
+  {
+    "id": "tp-ziekenhuisinfectie",
+    "label": "eigen vraag",
+    "vraag": "Een patiënt loopt na een ingreep in de praktijk een infectie op die door de ingreep zelf veroorzaakt werd. Welke vorm van iatrogenese is dat volgens Illich?",
+    "opties": [
+      {
+        "tekst": "klinische iatrogenese",
+        "juist": true,
+        "waarom": "schade binnen de klinische praktijk zelf, zoals de ziekenhuisbacterie"
+      },
+      {
+        "tekst": "sociale iatrogenese",
+        "juist": false,
+        "waarom": "dat is schade aan samenleving en individu, zoals verlies van autonomie en zelfzorg"
+      },
+      {
+        "tekst": "disease mongering",
+        "juist": false,
+        "waarom": "dat is ziektezaaien, geen schade door een ingreep"
+      }
+    ],
+    "uitleg": "Iatrogenese = wat door medisch ingrijpen veroorzaakt wordt.",
+    "concepten": [
+      "iatrogenese",
+      "illich"
+    ],
+    "bron": "H8 › Een negatieve definitie, en Illichs kritiek",
+    "teControleren": false
+  },
+  {
+    "id": "tp-tanden-uitwendig-doel",
+    "label": "eigen vraag",
+    "vraag": "Iemand gebruikt zijn tanden om een flesje open te bijten. Welk soort doel is dat in Kants termen, als het inwendige doel van tanden het malen van voedsel is?",
+    "opties": [
+      {
+        "tekst": "een uitwendig doel",
+        "juist": true,
+        "waarom": "het is bijkomstig en ligt niet in het orgaan zelf, zoals een bril op de neus"
+      },
+      {
+        "tekst": "een inwendig doel",
+        "juist": false,
+        "waarom": "het inwendige doel is essentieel en ligt in het orgaan zelf; dat is het malen"
+      },
+      {
+        "tekst": "een finale oorzaak in de zin van Aristoteles",
+        "juist": false,
+        "waarom": "dat is een andere indeling (vieroorzakenleer), niet Kants onderscheid"
+      }
+    ],
+    "uitleg": "Kant: uitwendig = bijkomstig, inwendig = essentieel.",
+    "concepten": [
+      "kant",
+      "teleologie"
+    ],
+    "bron": "H2 › Uitwendige en inwendige doelen",
+    "teControleren": true,
+    "twijfel": "Het flesje is een eigen voorbeeld; de bron geeft de neus (bril) en de tanden (malen) als voorbeelden."
+  },
+  {
+    "id": "tp-rx-foto",
+    "label": "eigen vraag",
+    "vraag": "Op een RX-foto van een gebit ziet de tandarts meteen een breuk, terwijl de patiënt op dezelfde foto niets ziet. Waarvan is dat een voorbeeld?",
+    "opties": [
+      {
+        "tekst": "theoriegeladen observatie",
+        "juist": true,
+        "waarom": "wat we zien, vraagt theoretische interpretatie; de breuk zie je pas met medische scholing"
+      },
+      {
+        "tekst": "onderdeterminering van de theorie",
+        "juist": false,
+        "waarom": "dat gaat over dezelfde observaties die verschillende theorieën toelaten"
+      },
+      {
+        "tekst": "de pessimistische meta-inductie",
+        "juist": false,
+        "waarom": "dat gaat over het weerleggen van vroegere theorieën"
+      }
+    ],
+    "uitleg": "Het voorbeeld uit de les is een CT-scan of RX-foto van een botbreuk.",
+    "concepten": [
+      "theoriegeladen-observaties"
+    ],
+    "bron": "H6 › I. Theoriegeladen observaties",
+    "teControleren": false
+  },
+  {
+    "id": "tp-correlatie",
+    "label": "eigen vraag",
+    "vraag": "Een tandarts stelt vast dat twee kenmerken bij zijn patiënten sterk samen voorkomen, en dat het ene telkens vóór het andere optreedt. Mag hij volgens de les daaruit besluiten dat het ene het andere veroorzaakt?",
+    "opties": [
+      {
+        "tekst": "nee: correlatie plus tijd is nog geen causaliteit; er kan een derde variabele zijn",
+        "juist": true,
+        "waarom": "zoals de haan en de kerkklokken, die allebei door de dageraad veroorzaakt worden"
+      },
+      {
+        "tekst": "ja: correlatie plus temporele prioriteit is voldoende",
+        "juist": false,
+        "waarom": "precies dat wordt in de les weerlegd"
+      },
+      {
+        "tekst": "ja, want een correlatie is altijd oorzakelijk",
+        "juist": false,
+        "waarom": "elk oorzakelijk verband veronderstelt een correlatie, maar niet omgekeerd"
+      }
+    ],
+    "uitleg": "Om de oorzaak te vinden, grijp je in (tegenfeitelijk), zoals bij de roodharige kinderen of in een RCT.",
+    "concepten": [
+      "correlatie",
+      "causaliteit"
+    ],
+    "bron": "H6 › Correlatie en oorzakelijkheid",
+    "teControleren": false
+  },
+  {
+    "id": "tp-deontologie-relatie",
+    "label": "eigen vraag",
+    "vraag": "Een tandarts en een (volwassen) patiënt beginnen een relatie; beiden stemmen in. Welk argument uit de les toont dat instemming dan niet per se voldoende is voor morele aanvaardbaarheid?",
+    "opties": [
+      {
+        "tekst": "de rol van de deontologie (plichtenleer) in een professionele context",
+        "juist": true,
+        "waarom": "zoals bij baas en ondergeschikte of examinator en student: verboden, ook bij instemming"
+      },
+      {
+        "tekst": "Murphy's dreigementen en aanbiedingen",
+        "juist": false,
+        "waarom": "dat argument gaat over de vraag of instemming noodzakelijk is, en eigenlijk over vrijwilligheid"
+      },
+      {
+        "tekst": "het fysiologische criterium van Thomas van Aquino",
+        "juist": false,
+        "waarom": "dat gaat over natuurlijk/onnatuurlijk, niet over instemming"
+      }
+    ],
+    "uitleg": "Instemming is wellicht noodzakelijk maar waarschijnlijk niet voldoende (objectivering, schadelijkheid, deontologie).",
+    "concepten": [
+      "instemming",
+      "deontologie"
+    ],
+    "bron": "H11 › Instemming",
+    "teControleren": true,
+    "twijfel": "De bron noemt baas/ondergeschikte en examinator/student; de relatie tandarts-patiënt is een toepassing naar analogie."
+  },
+  {
+    "id": "tp-druk-vrijwilligheid",
+    "label": "eigen vraag",
+    "vraag": "Een praktijkhouder vraagt een assistente 'vrijblijvend' om iets, en zij stemt in uit angst voor haar baan. Wat ontbreekt er volgens de les mogelijk?",
+    "opties": [
+      {
+        "tekst": "vrijwilligheid",
+        "juist": true,
+        "waarom": "instemming (gedrag) is er, maar door subtiele druk en afhankelijkheid is de houding misschien niet vrijwillig"
+      },
+      {
+        "tekst": "instemming",
+        "juist": false,
+        "waarom": "ze heeft wel ingestemd; het probleem zit in de vrijwilligheid"
+      },
+      {
+        "tekst": "een deontische term",
+        "juist": false,
+        "waarom": "deontische termen (verplicht, verboden…) zijn een manier van oordelen, geen voorwaarde die ontbreekt"
+      }
+    ],
+    "uitleg": "Vrijwilligheid is niet altijd duidelijk (subtiele druk) of mogelijk (economische afhankelijkheid).",
+    "concepten": [
+      "vrijwilligheid",
+      "instemming"
+    ],
+    "bron": "H11 › Vrijwilligheid",
+    "teControleren": false
+  }
+]

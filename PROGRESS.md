@@ -214,3 +214,37 @@ Fase 1–3 gebouwd (fase 4, widgets, bewust niet). Niet gecommit of gepubliceerd
 - Bank (17/12): 3650 vragen, 646 misvattingen, 344 oefeningen, 41 algoritmes, 145 beelden, 629 oude vragen; alle oudConcept-verwijzingen (1130) gekoppeld.
 - Herstel na de eindcontrole (`voorstellen/controle_spijs_site_2026-12-17.md`): beeldfiguren met meerdere panelen (geen afleider die zelf op de figuur staat), gegenereerde vragen erven `teControleren` (56 nu uit het proefexamen), `beeldVerklapt` uit het proefexamen, casusmotor verklapt het antwoord niet meer (sleutelwoordfilter) en heeft geen botsende of 0-jarige leeftijden, afleiders bij behandeling uit familie of orgaan (174 behandelcasussen), situatie als leesbare bijzin, uitleg bij "Juist."-vragen, dubbel label weg, tegelnamen lopen door in plaats van afgekapt (gedeelde `VakTegels`).
 - Nog te doen: `/analyse` koppelen (lesstofkoppeling zlspijs ontbreekt nog); de 38 beeldLet-notities "niet verklappend" in `scripts/spijs/BEELDLET_RAPPORT.md` nalezen; examendatum invullen; verdeling, minima, straf en duur van het proefexamen zijn schattingen; publiceren na ja van de gebruiker.
+
+## Filosofie (ATHF) — tandheelkunde 1e bachelor (17 december 2026, fase 1, lokaal, niet gepubliceerd)
+Eerste vak van de opleiding **tandheelkunde** (worktree `anatomie-trainer-filo`, tak `filosofie`). Id `filosofie`, routes `/filo`, `kv` `filo:*`, kaartvoorvoegsel `fi:`.
+
+**Klaar in fase 1**
+- Opleidingen op de site: `VakInfo.opleiding` (ontbreekt = geneeskunde) en `groepeer()` in `register.ts`. Mijn vakken, vakkenkeuze (eerst opleiding kiezen), zijbalk en beheerpagina groeperen per opleiding en jaar ("Tandheelkunde · 1e bachelor"); lege groepen vallen weg. De kicker op de startpagina van elk vak toont nu ook de opleiding ("Geneeskunde · 2e bachelor").
+- Vak geregistreerd met Start, Lezen en Grote lijn. Start: kop met de examenvorm, een kaart "Nog geen sessie" (knop "Verder lezen" naar de eerste niet-begrepen sectie), tegels, kerncijfers, instellingen examendatum en examenduur (beide standaard leeg). Op "Mijn vakken": "x van y secties begrepen" en "Verder lezen".
+- `scripts/filo/extract_samenvatting.py`: 12 hoofdstukken + 3 Z-delen, 81 secties, 4 figuren naar `public/figs-filo/`, woordcontrole slaagt (geen woord verloren).
+- Zoeken (`BRONNEN`), `npm run validate` (`scripts/filo/rapporten.mjs`).
+
+**Beslissingen**
+- Elke `###` is een sectie, `####` blijft tussenkop: een filosofisch argument loopt over de hele ###-sectie en de id's blijven kort (`fi7-hybridisme`, `fi5-karl-popper-falsificatie`). Afwijkend van onco/zorg/spijs (daar is elke #### een sectie). `sectieBijKop` vindt ook ####-koppen (voor `bron` in de bank).
+- Tint roze (#db2777, vrij; violet en indigo zijn al van psychologie en biostatistiek), icoon `Lightbulb`; tabblad tandheelkunde bij het kiezen met icoon `Smile` (lucide heeft geen tand).
+- Het gewone codeblok in H10 (ICIDH-schema met pijlen) wordt als tekstschema getoond, de BMI-formule (H8, `latex`) met KaTeX.
+- Nog niet in het register: Wie zegt wat, Families, Oefenen, Trainers, Essays, Proefexamen, Oude examens, Rapport, Planning (latere fases). `/analyse`: geen data voor filosofie, niets toegevoegd.
+
+**Datamodel (voor fase 2 en verder)** — formaat van de vragenbank: `src/vakken/filosofie/bank/FORMAAT.md` (geschreven door de vragenmakers; de bouwer leest, wijzigt niet). Kaart-id's, nooit hernoemen:
+- `fi:beg:<begrip>` invulkaart (begrip ↔ omschrijving), `fi:stel:<id>` handgeschreven stelling, `fi:ess:<id>` essayvraag met bouwstenen, `fi:gen:<naam>` generator (o.a. stellingengenerator uit `uitspraken`), `fi:ex:<zitting>-<nr>` oude examenvraag (`vb2026-1` … `vb2026-15` = voorbeeldexamen), `fi:arg:<id>` argumentkaart, `fi:exp:<id>` gedachte-experiment.
+- **FSRS alleen op `fi:concept:<tag>`** (zoals epidemiologie en spijs): de sessie kiest per vervallen concept een of meer opgaven; alle andere id's krijgen alleen logs. Concepttags uit `bank/concepten.json`. FI0 nooit in de sessie.
+- Verbetering zoals op het examen: invul binair en streng (spelfout = fout, varianten uit de bank), stelling = juist/fout **en** reden (zonder reden 0), essay = zelf bouwstenen afvinken (gewogen), in volzinnen.
+
+**Tien voorbeeldopgaven** (uit H5, H6, H7, H11 en Z2 deel A; niets verzonnen)
+1. *Invul* (`fi:beg:falsifieerbaarheid`): "Volgens Popper is een uitspraak wetenschappelijk als duidelijk is wanneer ze onwaar zou zijn. Dat criterium heet …" → **falsifieerbaarheid** (H5 › IV. Pseudowetenschap = geen falsifieerbaarheid).
+2. *Omgekeerde invul* (`fi:beg:hybridisme`): "Hybridisme: geef de omschrijving" → ziekte = een **schadelijke disfunctie**: schade en disfunctie elk apart noodzakelijk, samen voldoende (Wakefield) (H7 › 4. Hybridisme).
+3. *Stelling juist* (`fi:ex:vb2026-12`): "Volgens Martin Heidegger is onsterfelijkheid niet alleen onwenselijk, maar ook onmenselijk." → **juist**: mens-zijn is een zijn-tot-de-dood; sterfelijkheid is de voorwaarde voor alle menselijke mogelijkheden (Z2 A12).
+4. *Stelling fout, fout woord* (`fi:ex:vb2026-13`): "Normativisten vinden dat het concept ziekte geen enkele meerwaarde heeft in de gezondheidszorg." → **fout**, fout woord **normativisten**: het zijn de **eliminativisten** (Z2 A13).
+5. *Essay met bouwstenen* (`fi:ex:vb2026-7`, 3 punten): "Welke drie problemen zijn verbonden met Poppers onderscheid tussen wetenschap en pseudowetenschap?" → bouwstenen: criterium = falsifieerbaarheid; te drastisch/te streng (niet elke schijnbare weerlegging is echt, ad-hochypothesen); tegenintuïtief (astrologie weerlegbaar, biomedische voorspellingen moeilijk); strookt niet met de praktijk (wetenschappers zoeken bevestiging). In volzinnen (Z2 A7).
+6. *Ziektecalculator* (`fi:gen:ziekte`): "Neerslachtigheid na de dood van een partner: veel leed, maar een proportionele reactie (geen disfunctie). Is het een ziekte volgens het normativisme, het naturalisme en het hybridisme?" → normativisme **ja** (schade volstaat), naturalisme **nee** (geen disfunctie), hybridisme **nee** (beide nodig) (H7 › Normativisme, Naturalisme, Hybridisme; voorbeeld klinische depressie).
+7. *Popper-check* (`fi:gen:popper`): "Is 'Alle zwanen zijn wit' wetenschappelijk volgens Popper?" → **ja**, ook al is ze onwaar: duidelijk wanneer ze onwaar is (één zwarte zwaan in Oceanië); en de psychoanalyse van Freud → **nee**, onduidelijk wanneer weerlegd, beschermingsmechanismen (H5 › Het zwanenvoorbeeld).
+8. *Hume* (`fi:gen:hume`): "Kant: een bal op een kussen maakt meteen een kuil. Welke voorwaarde van Hume is hier niet noodzakelijk?" → **temporele prioriteit** (oorzaak en gevolg gelijktijdig); afleiders constante conjunctie (roken–longkanker), contiguïteit (trauma–stoornis jaren later) (H6 › Humes analyse van causaliteit).
+9. *Deontisch vierkant* (`fi:gen:deontisch`): "Welke relatie is er tussen 'verplicht' en 'verboden'?" → **contrair**: nooit samen waar, wel samen onwaar; afleiders contradictoir, subcontrair, subaltern (H11 › Morele vs. niet-morele evaluatie).
+10. *Gedachte-experiment* (`fi:exp:roodharige-kinderen`): "Roodharige kinderen worden structureel mishandeld en halen slechtere schoolresultaten. Welke correlatie is oorzakelijk, en hoe test je dat?" → **mishandeling ↔ schoolresultaten**: stop de mishandeling bij een groeiend percentage roodharige kinderen, dan zwakt de correlatie roodharig ↔ resultaten af (H6 › Een gedachte-experiment: roodharige kinderen).
+
+**Open**: fase 2+ (bank importeren met Zod, sessie, oefenpagina's, generatoren, proefexamen, rapport); niet gecommit of gepusht.

@@ -1,0 +1,1443 @@
+[
+  {
+    "id": "paley-horloge",
+    "titel": "Het argument from design (Paley)",
+    "wie": "paley",
+    "hoofdstuk": "FI2",
+    "premissen": [
+      "Er is klaarblijkelijk ontwerp (design) in de natuur.",
+      "Als er ontwerp is, dan is er ook een ontwerper (designer)."
+    ],
+    "conclusie": "Er is een ontwerper: God.",
+    "tegen": [
+      {
+        "tekst": "Doelgerichtheid is soms gruwelijk (de sluipwesp) en doelmatigheid gebrekkig (aalscholvers, de ruggengraat, wijsheidstanden); toch kan premisse 1 blijven staan.",
+        "wie": null,
+        "valtWeg": null
+      },
+      {
+        "tekst": "Artefacten zijn geen levende natuur: niets verplicht ons de natuur te verklaren zoals een horloge.",
+        "wie": null,
+        "valtWeg": 1
+      },
+      {
+        "tekst": "Eindeloze regressie: een complexe ontwerper vraagt zelf ook een ontwerper.",
+        "wie": null,
+        "valtWeg": 1
+      },
+      {
+        "tekst": "Natuurlijke selectie geeft ontwerp zonder ontwerper, via blind trial and error over vele generaties.",
+        "wie": "darwin",
+        "valtWeg": 1
+      }
+    ],
+    "volgorde": [
+      "Je vindt een horloge op het strand.",
+      "Je ziet hoe ingenieus het in elkaar zit en besluit dat er een horlogemaker is.",
+      "De natuur (ogen, handen) is even ingenieus.",
+      "Dus heeft de natuur een ontwerper: God."
+    ],
+    "concepten": [
+      "the-argument-from-design",
+      "paley",
+      "natuurtheologie"
+    ],
+    "bron": "H2 › Paley en het *argument from design*",
+    "teControleren": false
+  },
+  {
+    "id": "darwin-natuurlijke-selectie",
+    "titel": "Natuurlijke selectie als mechanisme van de evolutie (Darwin)",
+    "wie": "darwin",
+    "hoofdstuk": "FI2",
+    "premissen": [
+      "Er is schaarste en tegelijk reproductief overschot.",
+      "Individuen van dezelfde soort verschillen (variatie).",
+      "Die variatie is deels erfelijk."
+    ],
+    "conclusie": "Eigenschappen die in de omstandigheden gunstig zijn, blijven behouden (adaptatie); doelgerichtheid ontstaat zonder ontwerper.",
+    "tegen": [
+      {
+        "tekst": "Intelligent Design: sommige structuren (het zweepstaartje van E. coli) zijn onreduceerbaar complex, dus zou de evolutie geen blind proces zijn.",
+        "wie": "intelligent-design",
+        "valtWeg": null
+      },
+      {
+        "tekst": "Dennett: Intelligent Design doet geen ware tegenvoorspelling, verklaart niet meer feiten en verenigt geen theorieën; het lost het probleem niet op.",
+        "wie": "dennett",
+        "valtWeg": null
+      }
+    ],
+    "volgorde": [
+      "Er komen meer nakomelingen dan er kunnen overleven.",
+      "Ze verschillen van elkaar, en dat verschil is deels erfelijk.",
+      "Wie toevallig beter aangepast is, krijgt meer nakomelingen.",
+      "Over vele generaties wordt de gunstige eigenschap dominant: een adaptatie."
+    ],
+    "concepten": [
+      "natuurlijke-selectie",
+      "darwin",
+      "adaptatie"
+    ],
+    "bron": "H2 › Idee 2: natuurlijke selectie",
+    "teControleren": false
+  },
+  {
+    "id": "darwin-functie",
+    "titel": "De darwiniaanse definitie van functie",
+    "wie": "darwin",
+    "hoofdstuk": "FI2",
+    "premissen": [
+      "De functie van een orgaan is de verzameling (toevallige) effecten die ervoor zorgen dat het orgaan bestaat.",
+      "Achter die effecten zit geen plan, dus geen doeloorzaak."
+    ],
+    "conclusie": "We kunnen de intuïtie van doelgerichtheid behouden zonder doeloorzaken in de natuur aan te nemen.",
+    "tegen": [
+      {
+        "tekst": "Rudimenten: volgens de definitie heeft de appendix wel een functie (cellulose afbreken), terwijl onze intuïtie zegt dat ze bij de mens geen functie meer heeft.",
+        "wie": null,
+        "valtWeg": 0
+      },
+      {
+        "tekst": "De berkenspanner: mutaties gaan vooraf aan selectie; de zwarte vlinder bestond al vóór zijn kleur een functie had. Wanneer ontstaat de functie dan precies?",
+        "wie": null,
+        "valtWeg": 0
+      }
+    ],
+    "volgorde": [
+      "Een functie is niet enkel wat een orgaan doet (descriptief), we hebben een norm nodig.",
+      "Darwin: de functie is wat ervoor zorgt dat het orgaan bestaat.",
+      "Het gaat om toevallige effecten, dus geen doeloorzaak."
+    ],
+    "concepten": [
+      "darwin",
+      "rudiment",
+      "teleologie"
+    ],
+    "bron": "H2 › 5. Functies en normen in de natuur",
+    "teControleren": false
+  },
+  {
+    "id": "kant-antinomie",
+    "titel": "De antinomie van het oordeel (Kant)",
+    "wie": "kant",
+    "hoofdstuk": "FI2",
+    "premissen": [
+      "Om wetenschappelijk te zijn, moeten we de natuur met mechanische oorzaken verklaren.",
+      "Levende wezens kunnen we niet begrijpen zonder inwendige doelen (reproductie, stofwisseling, behoud).",
+      "Die tegenstrijdigheid is niet echt op te lossen."
+    ],
+    "conclusie": "We moeten doen alsof de natuur doelgericht is; er zal nooit een 'Newton van de biologie' komen.",
+    "tegen": [
+      {
+        "tekst": "Darwin verklaart met de natuurlijke selectie de doelgerichtheid van levende wezens mechanisch, zonder doeloorzaken, en weerlegt zo Kants voorspelling.",
+        "wie": "darwin",
+        "valtWeg": 2
+      },
+      {
+        "tekst": "Kants oplossing ('doen alsof') is eigenlijk een schijnoplossing.",
+        "wie": null,
+        "valtWeg": null
+      }
+    ],
+    "volgorde": [],
+    "concepten": [
+      "antinomie-van-het-oordeel",
+      "kant",
+      "teleologie"
+    ],
+    "bron": "H2 › De antinomie van het oordeel",
+    "teControleren": true,
+    "twijfel": "Premisse 3 is een reconstructie van 'juist omdat de antinomie niet echt op te lossen leek'."
+  },
+  {
+    "id": "descartes-methodische-twijfel",
+    "titel": "De methodische twijfel (Descartes)",
+    "wie": "descartes",
+    "hoofdstuk": "FI3",
+    "premissen": [
+      "Aan de autoriteit (de traditie) kan ik twijfelen: geleerden vergissen zich.",
+      "Aan de zintuigen kan ik twijfelen: een stok in het water lijkt gebroken.",
+      "Aan de buitenwereld kan ik twijfelen: misschien droom ik.",
+      "Zelfs aan wiskunde en logica kan ik twijfelen: misschien bedriegt een malin génie mij.",
+      "Maar dat ik twijfel, kan ik niet betwijfelen; twijfelen is denken, en denken vraagt een ik."
+    ],
+    "conclusie": "Ik denk, dus ik ben (cogito ergo sum): ik ben een denkend ding (res cogitans).",
+    "tegen": [],
+    "volgorde": [
+      "autoriteit",
+      "zintuigen",
+      "buitenwereld",
+      "wiskunde en logica (malin génie)",
+      "cogito ergo sum"
+    ],
+    "concepten": [
+      "methodische-twijfel",
+      "descartes"
+    ],
+    "bron": "H3 › Van de methodische twijfel naar de *res cogitans*",
+    "teControleren": false
+  },
+  {
+    "id": "descartes-dualisme",
+    "titel": "Descartes' argumenten voor het substantiedualisme",
+    "wie": "descartes",
+    "hoofdstuk": "FI3",
+    "premissen": [
+      "Aan de geest kan ik niet twijfelen, aan het lichaam wel.",
+      "De geest is ondeelbaar en niet-ruimtelijk, het lichaam deelbaar en ruimtelijk.",
+      "Principe van identiteit: twee dingen met verschillende eigenschappen zijn verschillend."
+    ],
+    "conclusie": "Geest en lichaam zijn twee verschillende substanties.",
+    "tegen": [
+      {
+        "tekst": "Onbetwijfelbaarheid is geen eigenschap van het ding zelf maar hangt af van wie twijfelt: je kunt aan Superman twijfelen en niet aan Clark Kent.",
+        "wie": null,
+        "valtWeg": 0
+      },
+      {
+        "tekst": "Het denken is niet echt ondeelbaar: het bewustzijn valt weg in slaap of coma, is soms alert, soms verdwaasd.",
+        "wie": null,
+        "valtWeg": 1
+      },
+      {
+        "tekst": "Het causale probleem: hoe kan een immateriële geest inwerken op het lichaam? De pijnappelklier verklaart niets (Jaworski: een trein op perron 1 die botst met een trein op perron 7).",
+        "wie": null,
+        "valtWeg": null
+      },
+      {
+        "tekst": "Een immateriële geest die het lichaam beweegt, botst met de wet van behoud van energie.",
+        "wie": "fysicalisme",
+        "valtWeg": null
+      }
+    ],
+    "volgorde": [
+      "Methodische twijfel leidt tot het cogito.",
+      "Het cogito zegt niets over een lichaam.",
+      "Geest en lichaam hebben verschillende eigenschappen.",
+      "Dus zijn het verschillende substanties."
+    ],
+    "concepten": [
+      "dualisme",
+      "descartes",
+      "principe-van-identiteit"
+    ],
+    "bron": "H3 › Twee argumenten en het principe van identiteit",
+    "teControleren": false
+  },
+  {
+    "id": "la-mettrie-materialisme",
+    "titel": "De mens als machine (La Mettrie)",
+    "wie": "la-mettrie",
+    "hoofdstuk": "FI3",
+    "premissen": [
+      "Lichaam en geest zijn niet twee dingen in wisselwerking maar verstrengeld (zijn ervaring als arts).",
+      "De vermogens van de ziel hangen zo af van de organisatie van hersenen en lichaam dat ze schijnbaar alleen die organisatie zijn.",
+      "We doen geen beroep op obscure entiteiten zoals een ziel."
+    ],
+    "conclusie": "De mens is één machine; ook het denken is een (materiële) eigenschap van de materie.",
+    "tegen": [
+      {
+        "tekst": "De auto-analogie loopt mank: een auto heeft nog een chauffeur nodig, wat eerder voor Descartes pleit.",
+        "wie": null,
+        "valtWeg": null
+      },
+      {
+        "tekst": "Hoe het denken precies materieel is, blijft onduidelijk: het is een programmaverklaring.",
+        "wie": null,
+        "valtWeg": null
+      }
+    ],
+    "volgorde": [],
+    "concepten": [
+      "materialisme",
+      "la-mettrie"
+    ],
+    "bron": "H3 › 4. De mens als machine",
+    "teControleren": false
+  },
+  {
+    "id": "fysicalisme-succes",
+    "titel": "Waarom het fysicalisme zo succesvol is, en de kritiek",
+    "wie": "fysicalisme",
+    "hoofdstuk": "FI3",
+    "premissen": [
+      "Naturalistische verklaringen bleken beter dan bovennatuurlijke (magnetisme is geen magie, geestesziekte geen bezetenheid).",
+      "Wat observeerbaar is, bestaat; wat onobserveerbaar is, niet (gezond verstand).",
+      "Het fysicalisme kent geen probleem van mentale veroorzaking en geen conflict met de wet van behoud van energie."
+    ],
+    "conclusie": "Alles, ook de geest, is fysisch.",
+    "tegen": [
+      {
+        "tekst": "Het succesargument steunt op inductie: het geeft geen absolute zekerheid en garandeert niet dat niet-fysische fenomenen niet bestaan.",
+        "wie": null,
+        "valtWeg": 0
+      },
+      {
+        "tekst": "De fysica zelf aanvaardt onobserveerbare zaken: zwarte gaten, elementaire deeltjes.",
+        "wie": null,
+        "valtWeg": 1
+      },
+      {
+        "tekst": "Qualia blijven moeilijk in fysische termen te vatten (Mary, de vleermuis).",
+        "wie": null,
+        "valtWeg": null
+      },
+      {
+        "tekst": "Welke fysica? Volgens de huidige is het fysicalisme vermoedelijk onwaar, volgens een ideale is het leeg.",
+        "wie": "hempel",
+        "valtWeg": null
+      }
+    ],
+    "volgorde": [],
+    "concepten": [
+      "fysicalisme",
+      "hempel",
+      "qualia"
+    ],
+    "bron": "H3 › Waarom is het fysicalisme zo succesvol?",
+    "teControleren": false
+  },
+  {
+    "id": "eliminativisme-flogiston",
+    "titel": "Het flogistonargument van het eliminativistisch fysicalisme",
+    "wie": "churchland",
+    "hoofdstuk": "FI3",
+    "premissen": [
+      "Mentale begrippen (overtuigingen, verlangens) horen bij een primitieve theorie, de volkspsychologie.",
+      "De flogistontheorie werd geëlimineerd toen zuurstof een voldoende verklaring bood."
+    ],
+    "conclusie": "Zo zal ook de psychologie geëlimineerd worden: mentale fenomenen bestaan niet.",
+    "tegen": [
+      {
+        "tekst": "Reductionistisch fysicalisme: zoals water H₂O is en we toch zinvol over water blijven spreken, onderbouwt de wetenschap het gewone begrip in plaats van het te elimineren.",
+        "wie": "smart",
+        "valtWeg": 1
+      }
+    ],
+    "volgorde": [],
+    "concepten": [
+      "eliminativistisch-fysicalisme",
+      "flogistontheorie",
+      "folk-psychology"
+    ],
+    "bron": "H3 › Eliminativistisch fysicalisme (radicaal)",
+    "teControleren": true,
+    "twijfel": "De water-H₂O-analogie wordt in de bron als argument vóór het reductionisme gegeven, niet uitdrukkelijk als weerlegging van het flogistonargument."
+  },
+  {
+    "id": "plato-onsterfelijkheid",
+    "titel": "Plato: de dood is geen probleem",
+    "wie": "plato",
+    "hoofdstuk": "FI4",
+    "premissen": [
+      "De dood is alleen het einde van het lichaam, dat materieel en vergankelijk is.",
+      "De ziel wordt dan bevrijd van de materie en keert terug naar de immateriële ideeënwereld."
+    ],
+    "conclusie": "De dood is geen probleem; filosoferen is leren sterven.",
+    "tegen": [],
+    "volgorde": [],
+    "concepten": [
+      "plato",
+      "dualisme"
+    ],
+    "bron": "H4 › Twee antieke oplossingen voor de dood",
+    "teControleren": false
+  },
+  {
+    "id": "epicurus-dood",
+    "titel": "Epicurus: de dood belangt ons niet aan",
+    "wie": "epicurus",
+    "hoofdstuk": "FI4",
+    "premissen": [
+      "De dood is niet onaangenaam: ze is het einde van lichaam én ziel, en wie er niet meer is, voelt geen pijn.",
+      "De dood is niet voor mij: waar ik ben, is de dood niet; waar de dood is, ben ik niet meer.",
+      "De dood is niet slecht: ze is neutraal niet-zijn, zoals de periode vóór je geboorte."
+    ],
+    "conclusie": "De dood belangt ons niet aan; niet-bestaan is geen absoluut kwaad.",
+    "tegen": [
+      {
+        "tekst": "Dit miskent de waardering van het eigen leven: we vinden ons leven, onze keuzes en projecten waardevol.",
+        "wie": null,
+        "valtWeg": 1
+      },
+      {
+        "tekst": "Niet meer is niet hetzelfde als nog niet: je troost geen ouders door te zeggen dat hun kind nu is zoals vóór zijn geboorte; en we vrezen toekomstige pijn meer dan voorbije.",
+        "wie": null,
+        "valtWeg": 2
+      },
+      {
+        "tekst": "Niet-bestaan is wel een relatief kwaad, ten aanzien van onze plannen en projecten (het gestrafte kind dat niet mag buitenspelen).",
+        "wie": null,
+        "valtWeg": 2
+      }
+    ],
+    "volgorde": [],
+    "concepten": [
+      "epicurus",
+      "absoluut",
+      "relatief"
+    ],
+    "bron": "H4 › Twee antieke oplossingen voor de dood",
+    "teControleren": false
+  },
+  {
+    "id": "theodicee-leibniz",
+    "titel": "De theodicee van Leibniz",
+    "wie": "leibniz",
+    "hoofdstuk": "FI4",
+    "premissen": [
+      "God is algoed en almachtig ('geen underachiever').",
+      "Dus is de geschapen wereld de best mogelijke wereld."
+    ],
+    "conclusie": "Het lijden moet in die wereld een plaats en functie hebben, ook al is het op zich niet goed.",
+    "tegen": [
+      {
+        "tekst": "Voltaire (Candide): als de aardbeving van Lissabon (1755) plaatsvindt in de best mogelijke wereld, hoe zien de andere er dan uit?",
+        "wie": null,
+        "valtWeg": 1
+      },
+      {
+        "tekst": "Vandaag overtuigt dat weinig mensen.",
+        "wie": null,
+        "valtWeg": null
+      }
+    ],
+    "volgorde": [],
+    "concepten": [
+      "theodicee",
+      "leibniz"
+    ],
+    "bron": "H4 › Lijden en het bestaan van God: de theodicee",
+    "teControleren": false
+  },
+  {
+    "id": "nozick-ervaringsmachine",
+    "titel": "De ervaringsmachine tegen het hedonisme (Nozick)",
+    "wie": "nozick",
+    "hoofdstuk": "FI4",
+    "premissen": [
+      "Als alleen plezierige ervaringen telden (hedonisme), zouden we ons allemaal levenslang aansluiten.",
+      "De meeste mensen sluiten zich niet aan.",
+      "Reden 1: we willen echt dingen doen, niet enkel de ervaring hebben dat we ze doen.",
+      "Reden 2: we willen iemand zijn, geen drijvende massa in een tank.",
+      "Reden 3: we willen contact met een diepere realiteit, niet met een zelf geconstrueerde werkelijkheid."
+    ],
+    "conclusie": "Er doet meer ertoe dan onze ervaringen: het hedonisme klopt niet.",
+    "tegen": [],
+    "volgorde": [
+      "Stel een machine die je elke gewenste ervaring geeft.",
+      "Sluit de praktische bezwaren uit (bibliotheek, om de twee jaar buiten, iedereen kan inpluggen).",
+      "Vraag: zou je je levenslang aansluiten?",
+      "De meeste mensen weigeren.",
+      "Drie redenen.",
+      "Besluit: het hedonisme is weerlegd."
+    ],
+    "concepten": [
+      "nozick",
+      "the-experience-machine",
+      "hedonisme"
+    ],
+    "bron": "H4 › Nozick: *The Experience Machine*",
+    "teControleren": false
+  },
+  {
+    "id": "dood-als-kwaad",
+    "titel": "Waarom is de dood een kwaad? Drie pistes",
+    "wie": null,
+    "hoofdstuk": "FI4",
+    "premissen": [
+      "A. De dood is erg voor de nabestaanden.",
+      "B. De dood is onvoorstelbaar.",
+      "C. De dood is afwezigheid (niet-zijn)."
+    ],
+    "conclusie": "Geen van de drie pistes maakt op zich duidelijk waarom de dood een kwaad is; hooguit is niet-bestaan een relatief kwaad.",
+    "tegen": [
+      {
+        "tekst": "Afscheid ≠ dood: tussen afscheid door de dood en door een verre ruimtereis kiest bijna iedereen de ruimtereis; de dood is dus vooral erg voor wie sterft.",
+        "wie": null,
+        "valtWeg": 0
+      },
+      {
+        "tekst": "Niet alles wat onvoorstelbaar is, is problematisch: de oerknal en oneindigheid (neutraal), ouder worden (positief).",
+        "wie": null,
+        "valtWeg": 1
+      },
+      {
+        "tekst": "'Dood zijn is niet meer bestaan' is een pleonasme; en volgens Epicurus is niet-bestaan geen absoluut kwaad.",
+        "wie": "epicurus",
+        "valtWeg": 2
+      }
+    ],
+    "volgorde": [],
+    "concepten": [
+      "relatief",
+      "absoluut",
+      "epicurus"
+    ],
+    "bron": "H4 › 3. Is de dood een kwaad?",
+    "teControleren": false
+  },
+  {
+    "id": "williams-verveling",
+    "titel": "Onsterfelijkheid leidt tot verveling (Williams)",
+    "wie": "williams",
+    "hoofdstuk": "FI4",
+    "premissen": [
+      "Onbeperkte keuzemogelijkheden verlammen beslissingsvermogen en engagement.",
+      "Als je alles eindeloos kunt uitstellen, doet geen enkele beslissing er nog toe."
+    ],
+    "conclusie": "Eeuwig leven leidt tot verveling en is dus onwenselijk.",
+    "tegen": [
+      {
+        "tekst": "Adolescenten met een 'zee van tijd' vervelen zich niet.",
+        "wie": null,
+        "valtWeg": 0
+      },
+      {
+        "tekst": "Eindeloos leven is niet zonder beperkingen: ook anderen en de ruimte (zwaartekracht) beperken ons.",
+        "wie": null,
+        "valtWeg": 0
+      },
+      {
+        "tekst": "Eindeloos leven is niet zonder ontwikkeling: graduele ontwikkeling (nieuwe interesses) blijft mogelijk.",
+        "wie": null,
+        "valtWeg": 1
+      },
+      {
+        "tekst": "Eindeloos leven hoeft niet noodzakelijk onsterfelijk te zijn: een onsterfelijkheid waarin sterven een eigen keuze blijft, is moeilijk te weerleggen.",
+        "wie": null,
+        "valtWeg": null
+      }
+    ],
+    "volgorde": [],
+    "concepten": [
+      "williams",
+      "onsterfelijkheid"
+    ],
+    "bron": "H4 › Kritiek op Williams en Heidegger",
+    "teControleren": false
+  },
+  {
+    "id": "heidegger-onmenselijk",
+    "titel": "Onsterfelijkheid is onmenselijk (Heidegger)",
+    "wie": "heidegger",
+    "hoofdstuk": "FI4",
+    "premissen": [
+      "Mens-zijn is zijn-tot-de-dood.",
+      "De dood is niet alleen het einde, maar ook de voorwaarde van onze mogelijkheden: de horizon waartegen onze keuzes ertoe doen."
+    ],
+    "conclusie": "Onsterfelijkheid is niet alleen onwenselijk, maar ook onmenselijk.",
+    "tegen": [
+      {
+        "tekst": "Adolescenten: wie de wereld nog voor zich heeft, ervaart zijn keuzes niet als betekenisloos.",
+        "wie": null,
+        "valtWeg": 1
+      },
+      {
+        "tekst": "Eindeloos leven is niet zonder beperkingen en niet zonder (graduele) ontwikkeling.",
+        "wie": null,
+        "valtWeg": 1
+      },
+      {
+        "tekst": "Een onsterfelijkheid waarin sterven mogelijk blijft, is veel moeilijker te weerleggen.",
+        "wie": null,
+        "valtWeg": null
+      }
+    ],
+    "volgorde": [],
+    "concepten": [
+      "heidegger",
+      "zijn-tot-de-dood"
+    ],
+    "bron": "H4 › Probleem 2: eeuwig leven is onmenselijk (Martin Heidegger)",
+    "teControleren": false
+  },
+  {
+    "id": "verificatiecriterium",
+    "titel": "Pseudowetenschap = geen verifieerbaarheid (Comte, Wiener Kreis)",
+    "wie": "logisch-positivisme",
+    "hoofdstuk": "FI5",
+    "premissen": [
+      "Kennis is ofwel logisch, ofwel empirisch.",
+      "Wetenschappelijk is wat vaststelbaar (verifieerbaar) is."
+    ],
+    "conclusie": "Wat niet verifieerbaar is (radiësthesie, wichelroede, metafysica), is geen wetenschap.",
+    "tegen": [
+      {
+        "tekst": "Elke wetenschappelijke theorie vertrekt van metafysische onderzoeksprogramma's die toen niet te verifiëren waren: Darwins erfelijkheid, Einsteins afbuiging van licht.",
+        "wie": "popper",
+        "valtWeg": 1
+      }
+    ],
+    "volgorde": [],
+    "concepten": [
+      "verificatie",
+      "logisch-positivisme",
+      "wiener-kreis"
+    ],
+    "bron": "H5 › III. Pseudowetenschap = geen verifieerbaarheid",
+    "teControleren": false
+  },
+  {
+    "id": "popper-falsificatie",
+    "titel": "Falsifieerbaarheid als demarcatiecriterium (Popper)",
+    "wie": "popper",
+    "hoofdstuk": "FI5",
+    "premissen": [
+      "Verificatie geeft hooguit waarschijnlijkheid, nooit definitieve zekerheid.",
+      "Eén weerlegging volstaat om een algemene uitspraak definitief onwaar te maken (de zwarte zwaan).",
+      "Pseudowetenschap zoals de psychoanalyse kan niet weerlegd worden en immuniseert zich."
+    ],
+    "conclusie": "Een uitspraak is wetenschappelijk als ze falsifieerbaar is; wetenschappers moeten actief weerlegging zoeken.",
+    "tegen": [
+      {
+        "tekst": "Te streng (te drastisch): niet elke schijnbare weerlegging is echt (interfererende factoren, perceptie) en ad-hochypothesen kunnen falsificaties opvangen.",
+        "wie": null,
+        "valtWeg": 1
+      },
+      {
+        "tekst": "Tegenintuïtief: astrologie en creationisme zijn wel falsifieerbaar, biomedische statistische voorspellingen nauwelijks.",
+        "wie": null,
+        "valtWeg": null
+      },
+      {
+        "tekst": "Strookt niet met de wetenschappelijke praktijk: wetenschappers zoeken bevestiging en zijn soms dogmatisch.",
+        "wie": null,
+        "valtWeg": null
+      },
+      {
+        "tekst": "Kuhn: wetenschap werkt via paradigma's; Popper beschrijft een ideaal (prescriptief).",
+        "wie": "kuhn",
+        "valtWeg": null
+      }
+    ],
+    "volgorde": [
+      "Uitleggen wat falsifieerbaarheid is.",
+      "Probleem 1: te streng (ad hoc).",
+      "Probleem 2: tegenintuïtief.",
+      "Probleem 3: strookt niet met de praktijk.",
+      "Besluit: een normatief ideaalbeeld."
+    ],
+    "concepten": [
+      "popper",
+      "falsifieerbaarheid",
+      "drie-problemen-popper"
+    ],
+    "bron": "H5 › Drie problemen met Poppers criterium",
+    "teControleren": false
+  },
+  {
+    "id": "kuhn-paradigma",
+    "titel": "Kuhns beeld van wetenschap",
+    "wie": "kuhn",
+    "hoofdstuk": "FI5",
+    "premissen": [
+      "Binnen een paradigma is er geen discussie over het paradigma zelf.",
+      "Nieuwe feiten die niet passen, worden anomalieën; als ze het paradigma doen wankelen, volgen crisis en revolutie.",
+      "Paradigma's zijn incommensurabel."
+    ],
+    "conclusie": "Vooruitgang is er binnen een paradigma, over paradigma's heen weinig; het onderscheid wetenschap/pseudowetenschap is relatief (in ons paradigma: probleemoplossend).",
+    "tegen": [
+      {
+        "tekst": "Geen radicaal relativisme: eenvoud en voorspelbaarheid blijven standaarden in alle paradigma's, al verschilt het begrip ervan.",
+        "wie": "kuhn",
+        "valtWeg": 2
+      },
+      {
+        "tekst": "Het demarcatiecriterium is relatief: het geldt enkel voor ons paradigma.",
+        "wie": null,
+        "valtWeg": null
+      }
+    ],
+    "volgorde": [
+      "nieuwe feiten",
+      "anomalieën",
+      "crisis",
+      "revolutie (buitengewoon onderzoek)",
+      "nieuw paradigma"
+    ],
+    "concepten": [
+      "kuhn",
+      "paradigma",
+      "incommensurabiliteit"
+    ],
+    "bron": "H5 › Paradigma's en paradigmawissels",
+    "teControleren": false
+  },
+  {
+    "id": "intelligent-design-argument",
+    "titel": "Onreduceerbare complexiteit (Intelligent Design)",
+    "wie": "intelligent-design",
+    "hoofdstuk": "FI5",
+    "premissen": [
+      "Het zweepstaartje van E. coli bestaat uit een dertigtal eiwitcomponenten die enkel allemaal samen werken.",
+      "Blinde evolutie kan die dertig niet tegelijk samenbrengen."
+    ],
+    "conclusie": "Er zit een intelligent ontwerp achter.",
+    "tegen": [
+      {
+        "tekst": "Een legitieme uitdaging doet een ware tegenvoorspelling, verklaart meer feiten of verenigt theorieën; Intelligent Design deed dat nooit en lost het probleem niet op.",
+        "wie": "dennett",
+        "valtWeg": null
+      }
+    ],
+    "volgorde": [],
+    "concepten": [
+      "intelligent-design",
+      "dennett"
+    ],
+    "bron": "H5 › V. Pseudowetenschap = niet probleemoplossend",
+    "teControleren": false
+  },
+  {
+    "id": "hume-causaliteit",
+    "titel": "Humes analyse van causaliteit",
+    "wie": "hume",
+    "hoofdstuk": "FI6",
+    "premissen": [
+      "X is constant verbonden met Y (constante conjunctie).",
+      "X gaat vooraf aan Y (temporele prioriteit).",
+      "X en Y zijn aangrenzend in ruimte en tijd (contiguïteit)."
+    ],
+    "conclusie": "X veroorzaakt Y; maar het oorzakelijk verband zelf nemen we niet waar: causaliteit is een sterk geloof, geen zekerheid.",
+    "tegen": [
+      {
+        "tekst": "Roken veroorzaakt longkanker, maar niet elke roker krijgt het (niet noodzakelijk).",
+        "wie": null,
+        "valtWeg": 0
+      },
+      {
+        "tekst": "Een bal op een kussen veroorzaakt gelijktijdig een kuil (niet noodzakelijk).",
+        "wie": "kant",
+        "valtWeg": 1
+      },
+      {
+        "tekst": "Tussen een trauma en een latere stoornis kunnen jaren liggen (niet noodzakelijk).",
+        "wie": null,
+        "valtWeg": 2
+      },
+      {
+        "tekst": "Samen niet voldoende: een groep die na elkaar ziek wordt, kan hetzelfde bedorven voedsel gegeten hebben.",
+        "wie": null,
+        "valtWeg": null
+      }
+    ],
+    "volgorde": [],
+    "concepten": [
+      "hume",
+      "causaliteit",
+      "constante-conjunctie"
+    ],
+    "bron": "H6 › Humes analyse van causaliteit",
+    "teControleren": false
+  },
+  {
+    "id": "inductie-circulair",
+    "titel": "De verdediging van inductie en het probleem van inductie",
+    "wie": "hume",
+    "hoofdstuk": "FI6",
+    "premissen": [
+      "Inductie is altijd al betrouwbaar gebleken."
+    ],
+    "conclusie": "Dus zal inductie altijd betrouwbaar zijn.",
+    "tegen": [
+      {
+        "tekst": "Dat is zelf een inductieve redenering: een circulaire rechtvaardiging.",
+        "wie": "hume",
+        "valtWeg": null
+      }
+    ],
+    "volgorde": [],
+    "concepten": [
+      "probleem-van-inductie",
+      "inductie",
+      "hume"
+    ],
+    "bron": "H6 › Het probleem van inductie",
+    "teControleren": false
+  },
+  {
+    "id": "popper-inductie",
+    "titel": "Poppers oplossing voor het inductieprobleem",
+    "wie": "popper",
+    "hoofdstuk": "FI6",
+    "premissen": [
+      "Hypothese: alle bonen uit de zak zijn wit.",
+      "Observatie: sommige bonen uit de zak zijn toch niet-wit."
+    ],
+    "conclusie": "Deductief zeker: niet alle bonen uit de zak zijn wit. Wetenschap werkt met hypothesen die via falsificatie (deductie) getest worden.",
+    "tegen": [
+      {
+        "tekst": "Er kan iets mis zijn met het experiment zelf of met de perceptie ervan (zoals in H5).",
+        "wie": null,
+        "valtWeg": 1
+      },
+      {
+        "tekst": "Principieel: de observatie is zelf niet onafhankelijk van theorie (theoriegeladen observaties).",
+        "wie": "kuhn",
+        "valtWeg": 1
+      }
+    ],
+    "volgorde": [],
+    "concepten": [
+      "popper",
+      "deductie",
+      "falsificatie"
+    ],
+    "bron": "H6 › Poppers oplossing: hypothesen en falsificatie",
+    "teControleren": false
+  },
+  {
+    "id": "wetenschappelijk-realisme-pmi",
+    "titel": "Wetenschappelijk realisme en de pessimistische meta-inductie",
+    "wie": "wetenschappelijk-realisme",
+    "hoofdstuk": "FI6",
+    "premissen": [
+      "De wetenschappen verklaren en voorspellen goed en leveren technologie op.",
+      "Dat succes is het best te verklaren als de wetenschap de werkelijkheid beschrijft zoals ze is."
+    ],
+    "conclusie": "De wetenschap beschrijft de werkelijkheid zoals die echt is (wetenschappelijk realisme).",
+    "tegen": [
+      {
+        "tekst": "Pessimistische meta-inductie: succesvolle theorieën bleken vroeger vaak verkeerd; wie op inductie vertrouwt, moet besluiten dat ook de huidige wellicht verkeerd zijn.",
+        "wie": "laudan",
+        "valtWeg": 1
+      }
+    ],
+    "volgorde": [],
+    "concepten": [
+      "wetenschappelijk-realisme",
+      "pessimistische-meta-inductie",
+      "laudan"
+    ],
+    "bron": "H6 › Wetenschappelijk realisme en de pessimistische meta-inductie",
+    "teControleren": false
+  },
+  {
+    "id": "normativisme-argument",
+    "titel": "Normativisme: ziekte = onwenselijk",
+    "wie": "normativisme",
+    "hoofdstuk": "FI7",
+    "premissen": [
+      "Ziekte is de schending van een sociale norm: al wat vervelend, ongepast, schadelijk of onwenselijk is.",
+      "Een biologische afwijking is niet nodig (drapetomanie) en niet voldoende ('gay genes', blauwe ogen)."
+    ],
+    "conclusie": "De schade-voorwaarde bepaalt wat ziekte is.",
+    "tegen": [
+      {
+        "tekst": "Hufters, lelijkerds en terroristen zijn onwenselijk maar niet ziek: onwenselijkheid is niet voldoende.",
+        "wie": null,
+        "valtWeg": 0
+      },
+      {
+        "tekst": "Ook 'onwenselijk + behandelbaar' volstaat niet: lelijkheid (esthetische chirurgie), ongewenste zwangerschap (zwangerschapsonderbreking).",
+        "wie": null,
+        "valtWeg": 0
+      }
+    ],
+    "volgorde": [],
+    "concepten": [
+      "normativisme",
+      "drapetomanie"
+    ],
+    "bron": "H7 › 2. Normativisme",
+    "teControleren": false
+  },
+  {
+    "id": "naturalisme-argument",
+    "titel": "Naturalisme: ziekte = disfunctie",
+    "wie": "naturalisme",
+    "hoofdstuk": "FI7",
+    "premissen": [
+      "Ziekte is een negatieve statistische afwijking van de biologische norm.",
+      "Een afwijking is een bemoeilijking van overleving en voortplanting (Boorse)."
+    ],
+    "conclusie": "De disfunctie-voorwaarde bepaalt wat ziekte is (een stoornis is een disfunctie, eventueel zonder schade).",
+    "tegen": [
+      {
+        "tekst": "Minder dan tien vingers of één been is een disfunctie, maar geen ziekte: disfunctie is niet voldoende.",
+        "wie": null,
+        "valtWeg": 0
+      },
+      {
+        "tekst": "Dan wordt homoseksualiteit een stoornis, omdat ze de voortplanting bemoeilijkt, wat voor de meesten vreemd klinkt.",
+        "wie": null,
+        "valtWeg": 1
+      },
+      {
+        "tekst": "Wanneer disfunctioneert een orgaan? Organen gaan geleidelijk achteruit.",
+        "wie": null,
+        "valtWeg": 0
+      }
+    ],
+    "volgorde": [],
+    "concepten": [
+      "naturalisme",
+      "boorse",
+      "disfunctie"
+    ],
+    "bron": "H7 › 3. Naturalisme",
+    "teControleren": false
+  },
+  {
+    "id": "hybridisme-argument",
+    "titel": "Hybridisme: ziekte = schadelijke disfunctie",
+    "wie": "wakefield",
+    "hoofdstuk": "FI7",
+    "premissen": [
+      "Schade is noodzakelijk voor ziekte.",
+      "Disfunctie (verstoring van de natuurlijke, door selectie behouden functie) is noodzakelijk voor ziekte.",
+      "Schade en disfunctie zijn samen voldoende."
+    ],
+    "conclusie": "Ziekte is een schadelijke disfunctie (harmful dysfunction analysis).",
+    "tegen": [
+      {
+        "tekst": "Stoornissen zonder schade: de alzheimerpatiënt in een vroeg stadium (Wakefield: de omgeving lijdt), de fetisjist.",
+        "wie": null,
+        "valtWeg": 0
+      },
+      {
+        "tekst": "Stoornissen zonder natuurlijke disfunctie: dyslexie is pas een probleem omdat onze maatschappij lezen belangrijk vindt.",
+        "wie": null,
+        "valtWeg": 1
+      },
+      {
+        "tekst": "Wanneer disfunctioneert een orgaan? Reproductief succes van voorouders (geen data) of consensus (een afspraak, zoals 90/60).",
+        "wie": null,
+        "valtWeg": 1
+      }
+    ],
+    "volgorde": [],
+    "concepten": [
+      "hybridisme",
+      "harmful-dysfunction-analysis",
+      "wakefield"
+    ],
+    "bron": "H7 › 4. Hybridisme",
+    "teControleren": false
+  },
+  {
+    "id": "pluralisme-argument",
+    "titel": "Pluralisme: ziekte zonder vaste essentie",
+    "wie": "pluralisme",
+    "hoofdstuk": "FI7",
+    "premissen": [
+      "Taal (en spel) heeft geen essentie, wel familiegelijkenissen (Wittgenstein).",
+      "Ook bij ziekte zijn er prototypes en randgevallen, zonder gemeenschappelijke component."
+    ],
+    "conclusie": "Ziekte heeft geen vaste essentie (Graham).",
+    "tegen": [
+      {
+        "tekst": "Het geeft een vaag antwoord: geen scherpe lijn tussen ziekte en gezondheid.",
+        "wie": null,
+        "valtWeg": null
+      },
+      {
+        "tekst": "Het is vatbaar voor misbruik door lobbygroepen: een tweesnijdend zwaard (homoseksualiteit uit de DSM, maar ook medicalisering van het dagelijks leven).",
+        "wie": null,
+        "valtWeg": 1
+      }
+    ],
+    "volgorde": [],
+    "concepten": [
+      "pluralisme",
+      "familiegelijkenissen",
+      "graham"
+    ],
+    "bron": "H7 › 5. Pluralisme",
+    "teControleren": false
+  },
+  {
+    "id": "eliminativisme-argument",
+    "titel": "Eliminativisme: ziekte is overbodig",
+    "wie": "eliminativisme",
+    "hoofdstuk": "FI7",
+    "premissen": [
+      "De kerntaak van de geneeskunde is medische problemen beschrijven, verklaren en behandelen.",
+      "Het ziekteconcept speelt weinig rol, zelfs in de behandelings-, verzekerings- en rechtssfeer (Hesslow)."
+    ],
+    "conclusie": "Het begrip ziekte is overbodig (Ereshefsky).",
+    "tegen": [
+      {
+        "tekst": "In sommige contexten is ziekte wel relevant: wat neem je op in de ICD en de DSM?",
+        "wie": null,
+        "valtWeg": 1
+      },
+      {
+        "tekst": "Ziekte hoort bij de folk psychology; anders dan een warrig begrip als innateness schuif je dat niet zomaar opzij.",
+        "wie": null,
+        "valtWeg": null
+      }
+    ],
+    "volgorde": [],
+    "concepten": [
+      "eliminativisme",
+      "folk-psychology",
+      "ereshefsky"
+    ],
+    "bron": "H7 › 6. Eliminativisme",
+    "teControleren": false
+  },
+  {
+    "id": "ziekte-verantwoordelijkheid",
+    "titel": "Pathologisering ontslaat van verantwoordelijkheid",
+    "wie": null,
+    "hoofdstuk": "FI8",
+    "premissen": [
+      "Wie niet verantwoordelijk is, is niet schuldig.",
+      "Wie een ziekte heeft, kan er niets aan doen."
+    ],
+    "conclusie": "Pathologiseren ontslaat de patiënt van verantwoordelijkheid (bv. depressie als hersenziekte, niet als wilszwakte).",
+    "tegen": [
+      {
+        "tekst": "Het voorwerp van verantwoordelijkheid: een roker is ten dele verantwoordelijk voor zijn longkanker (oorzaken), een herniapatiënt die nooit naar de kinesist gaat voor het aanslepen (gevolgen).",
+        "wie": null,
+        "valtWeg": 1
+      },
+      {
+        "tekst": "Keuzevrijheid is grijs: de ene vriend is verslavingsgevoeliger dan de andere, een karaktertrek waarvoor hij niet koos.",
+        "wie": null,
+        "valtWeg": 0
+      }
+    ],
+    "volgorde": [],
+    "concepten": [
+      "pathologiseren",
+      "stigmatisering"
+    ],
+    "bron": "H8 › Voordelen",
+    "teControleren": false
+  },
+  {
+    "id": "zwaarlijvigheid-ziekte",
+    "titel": "Is zwaarlijvigheid een ziekte?",
+    "wie": null,
+    "hoofdstuk": "FI8",
+    "premissen": [
+      "De WHO noemt zwaarlijvigheid een grote medische uitdaging en een risicofactor voor andere ziekten.",
+      "In de ICD-11 is obesitas een ziekte (disease), overgewicht een aandoening (condition).",
+      "Volgens Wakefields definitie is er schade."
+    ],
+    "conclusie": "Zwaarlijvigheid wordt gepathologiseerd.",
+    "tegen": [
+      {
+        "tekst": "De BMI is een controversieel meetinstrument (vetpercentage, plaats van het vet, geslacht, spiermassa).",
+        "wie": null,
+        "valtWeg": 0
+      },
+      {
+        "tekst": "Licht overgewicht beschermt volgens sommige studies zelfs, vooral bij ouderen.",
+        "wie": null,
+        "valtWeg": 0
+      },
+      {
+        "tekst": "Er is meestal geen disfunctie: de oorzaak is de levensstijl, een maatschappelijk en geen biologisch probleem.",
+        "wie": "wakefield",
+        "valtWeg": 2
+      },
+      {
+        "tekst": "Zwaarlijvigen worden vooral ziek door de stigmatiserende blik van de maatschappij.",
+        "wie": null,
+        "valtWeg": null
+      },
+      {
+        "tekst": "Genealogie (Fat Studies): de redenen zijn vooral buitenwetenschappelijk: zelfbehoud, paniekzaaierij, opportunisme, winstbejag.",
+        "wie": null,
+        "valtWeg": null
+      }
+    ],
+    "volgorde": [],
+    "concepten": [
+      "fat-studies",
+      "genealogie",
+      "pathologiseren"
+    ],
+    "bron": "H8 › Argumenten tegen de pathologisering",
+    "teControleren": false
+  },
+  {
+    "id": "verbetering-menselijke-natuur",
+    "titel": "Argument 1 tegen verbetering: de menselijke natuur",
+    "wie": null,
+    "hoofdstuk": "FI9",
+    "premissen": [
+      "De natuur is een evenwicht, een hiërarchische orde (scala naturae).",
+      "Die orde is niet enkel descriptief maar ook normatief: herstellen mag, veranderen niet."
+    ],
+    "conclusie": "Gezonde mensen verbeteren is immoreel (goddelijke schepping respecteren; menselijke onvolmaaktheid waarderen).",
+    "tegen": [
+      {
+        "tekst": "Pas op met 'wat natuurlijk is': in de natuur komen ook incest, kannibalisme en moord voor.",
+        "wie": null,
+        "valtWeg": 1
+      },
+      {
+        "tekst": "Streven naar verbetering hoort juist bij onze natuur: prestatiedrang, sociaal leren, culturele innovatie.",
+        "wie": null,
+        "valtWeg": 1
+      }
+    ],
+    "volgorde": [],
+    "concepten": [
+      "scala-naturae",
+      "verbetering"
+    ],
+    "bron": "H9 › Argument 1: de menselijke natuur",
+    "teControleren": false
+  },
+  {
+    "id": "verbetering-ongelijkheid",
+    "titel": "Argument 2 tegen verbetering: ongelijkheid",
+    "wie": null,
+    "hoofdstuk": "FI9",
+    "premissen": [
+      "Verbetertechnieken zijn geavanceerd en duur; enkel vermogenden kunnen ze betalen.",
+      "Ze vergroten zo de kloof tussen arm en rijk."
+    ],
+    "conclusie": "Verbetering leidt tot een dystopie en is daarom af te wijzen.",
+    "tegen": [
+      {
+        "tekst": "Geen principieel argument: technieken kunnen goedkoop worden en voor iedereen beschikbaar (smartphones, zonnepanelen), al is dat niet gegarandeerd.",
+        "wie": null,
+        "valtWeg": 0
+      }
+    ],
+    "volgorde": [],
+    "concepten": [
+      "dystopie",
+      "verbetering"
+    ],
+    "bron": "H9 › Argument 2: ongelijkheid",
+    "teControleren": false
+  },
+  {
+    "id": "verbetering-wapenwedloop",
+    "titel": "Argument 3 tegen verbetering: de wapenwedloop",
+    "wie": null,
+    "hoofdstuk": "FI9",
+    "premissen": [
+      "Verbetertechnieken zijn competitief: het gaat om een relatief voordeel tegenover anderen.",
+      "Als iedereen ze gebruikt, kost het veel tijd en middelen zonder resultaat.",
+      "Er zijn mogelijk problematische neveneffecten."
+    ],
+    "conclusie": "Verbetering is zinloos en riskant.",
+    "tegen": [
+      {
+        "tekst": "Technieken werken mogelijk niet bij iedereen (even goed), dus het voordeel verdwijnt niet altijd.",
+        "wie": null,
+        "valtWeg": 1
+      },
+      {
+        "tekst": "Neveneffecten hoeven niet negatief te zijn (het migrainemiddel dat het IQ verhoogt).",
+        "wie": null,
+        "valtWeg": 2
+      }
+    ],
+    "volgorde": [],
+    "concepten": [
+      "verbetering",
+      "dystopie"
+    ],
+    "bron": "H9 › Argument 3: de wapenwedloop",
+    "teControleren": false
+  },
+  {
+    "id": "therapie-verbetering-hoop-zand",
+    "titel": "Is therapie/verbetering zoals zandkorrels en een hoop zand?",
+    "wie": null,
+    "hoofdstuk": "FI9",
+    "premissen": [
+      "Tussen zandkorrels en een hoop zand is er geen duidelijke grens, en toch is het onderscheid zinvol.",
+      "Tussen therapie en verbetering zijn er duidelijke gevallen aan beide kanten, met een grijze zone."
+    ],
+    "conclusie": "Het onderscheid tussen therapie en verbetering is zinvol genoeg om er een moreel oordeel op te baseren.",
+    "tegen": [
+      {
+        "tekst": "Morele relevantie: in de grijze zone kun je niet vaststellen of iets moreel is.",
+        "wie": null,
+        "valtWeg": 1
+      },
+      {
+        "tekst": "Een graduele kwestie werkt niet: ontologisch kunnen we dan nooit zeggen dát iets immoreel is; epistemologisch hangt immoraliteit af van wat wij weten.",
+        "wie": null,
+        "valtWeg": null
+      },
+      {
+        "tekst": "Afbakening: verbetering heeft vaak een preventieve werking, en dat is net typisch therapeutisch.",
+        "wie": null,
+        "valtWeg": 1
+      }
+    ],
+    "volgorde": [],
+    "concepten": [
+      "therapie",
+      "verbetering",
+      "ontologisch"
+    ],
+    "bron": "H9 › b) Medische therapie vs. medische verbetering",
+    "teControleren": false
+  },
+  {
+    "id": "dubbel-effect",
+    "titel": "De doctrine van het dubbele effect",
+    "wie": "thomas-van-aquino",
+    "hoofdstuk": "FI9",
+    "premissen": [
+      "Het is minder erg voorzienbare maar niet-geïntendeerde schade te veroorzaken dan doelbewust schade te veroorzaken.",
+      "Bij de hendel is de dood van de ene voorzienbaar maar niet geïntendeerd; bij het duwen gebruik je hem doelbewust als middel.",
+      "De migrainepatiënt beoogt genezing; het hogere IQ is een niet-geïntendeerd neveneffect."
+    ],
+    "conclusie": "De hendel mag, het duwen niet; het migrainemiddel voor de patiënt is therapie, voor wie geen migraine heeft verbetering.",
+    "tegen": [
+      {
+        "tekst": "Omstreden: ook wie duwt, wil misschien alleen de vijf redden en ziet de dood van de ene als bijkomstigheid.",
+        "wie": null,
+        "valtWeg": 1
+      },
+      {
+        "tekst": "Geneeskunde is vaak al gericht op verbetering (levensduur verlengen), zodat het doel van therapie en verbetering niet scherp te scheiden is.",
+        "wie": null,
+        "valtWeg": 2
+      }
+    ],
+    "volgorde": [],
+    "concepten": [
+      "doctrine-van-het-dubbele-effect",
+      "trolley-problem",
+      "thomas-van-aquino"
+    ],
+    "bron": "H9 › De doctrine van het dubbele effect",
+    "teControleren": false
+  },
+  {
+    "id": "technologieneutraliteit-argument",
+    "titel": "Technologieneutraliteit",
+    "wie": "technologieneutraliteit",
+    "hoofdstuk": "FI9",
+    "premissen": [
+      "Technologie is op zich amoreel: noch goed noch slecht.",
+      "Alleen de gebruiker is moreel verantwoordelijk (niet het wapen, de schutter)."
+    ],
+    "conclusie": "Over technologie zelf valt geen moreel oordeel te vellen.",
+    "tegen": [
+      {
+        "tekst": "Techniek draagt waarden via haar bedenkers: een wapen is ontworpen om te vernietigen.",
+        "wie": null,
+        "valtWeg": 0
+      },
+      {
+        "tekst": "Techniek draagt waarden via haar mogelijkheden: ze creëert ons gebruik en dwingt tot nieuwe keuzes (prenatale onderzoekstechnologie).",
+        "wie": null,
+        "valtWeg": 0
+      }
+    ],
+    "volgorde": [],
+    "concepten": [
+      "technologieneutraliteit"
+    ],
+    "bron": "H9 › Technologieneutraliteit",
+    "teControleren": false
+  },
+  {
+    "id": "handicap-woord",
+    "titel": "Is 'handicap' een aanstootgevend woord?",
+    "wie": null,
+    "hoofdstuk": "FI10",
+    "premissen": [
+      "'Handicap' wordt geassocieerd met bedelarij ('cap in hand').",
+      "Groepen mogen een beledigende benaming laten afschaffen."
+    ],
+    "conclusie": "Vervang 'handicap' door 'disability' (de WHO volgde in de ICF).",
+    "tegen": [
+      {
+        "tekst": "Volgens het etymologisch woordenboek komt het woord van een gokspel ('hand in cap'), niet van bedelarij.",
+        "wie": "boorse",
+        "valtWeg": 0
+      },
+      {
+        "tekst": "Mogen groepen kiezen hoe ze genoemd worden ('mensen van wijsheid')? Zwak argument: hij vergelijkt met een positieve benaming.",
+        "wie": "boorse",
+        "valtWeg": 1
+      },
+      {
+        "tekst": "Nadeel: het onderscheid tussen individueel onvermogen en sociaal nadeel verdwijnt.",
+        "wie": null,
+        "valtWeg": null
+      }
+    ],
+    "volgorde": [],
+    "concepten": [
+      "handicap",
+      "disability-rights-movement",
+      "boorse"
+    ],
+    "bron": "H10 › Kritiek op het schema",
+    "teControleren": false
+  },
+  {
+    "id": "mere-difference-argumenten",
+    "titel": "Drie argumenten voor de mere-difference view",
+    "wie": "mere-difference-view",
+    "hoofdstuk": "FI10",
+    "premissen": [
+      "Veel variatie: de grens tussen variatie en handicap is vaag en berust op consensus.",
+      "Verschillende getuigenissen: een handicap brengt soms unieke voordelen (Dostojevski, Barnes, Ladau).",
+      "De vergelijking met homoseksualiteit: van ziekte naar neutrale variatie."
+    ],
+    "conclusie": "Mensen met een handicap zijn niet slechter af, maar gewoon anders.",
+    "tegen": [
+      {
+        "tekst": "Rawls' sluier van onwetendheid lijkt te bevestigen dat een handicap een nadeel is (al zien aanhangers van het sociale model daarin medisch-model-denken).",
+        "wie": "rawls",
+        "valtWeg": null
+      }
+    ],
+    "volgorde": [],
+    "concepten": [
+      "mere-difference-view",
+      "bad-difference-view",
+      "barnes"
+    ],
+    "bron": "H10 › Drie argumenten voor de mere-difference view",
+    "teControleren": false
+  },
+  {
+    "id": "aquino-natuurlijk",
+    "titel": "Het fysiologische criterium van Thomas van Aquino",
+    "wie": "thomas-van-aquino",
+    "hoofdstuk": "FI11",
+    "premissen": [
+      "De geslachtsorganen zijn functioneel (biologie).",
+      "Ze zijn gericht op voortplanting, het doel van de schepping (teleologie)."
+    ],
+    "conclusie": "Natuurlijk is heteroseksuele geslachtsgemeenschap; onnatuurlijk (pervers) is wat van die biologische norm afwijkt.",
+    "tegen": [
+      {
+        "tekst": "Erg restrictief: onanie, fellatio en veel andere activiteiten worden onnatuurlijk.",
+        "wie": null,
+        "valtWeg": null
+      },
+      {
+        "tekst": "Gudorf: de clitoris dient enkel voor genot; wie de logica van de schepping volgt, moet besluiten dat God genot los van voortplanting wilde.",
+        "wie": "gudorf",
+        "valtWeg": 1
+      }
+    ],
+    "volgorde": [],
+    "concepten": [
+      "thomas-van-aquino",
+      "natural-law"
+    ],
+    "bron": "H11 › Thomas van Aquino: een fysiologisch criterium",
+    "teControleren": false
+  },
+  {
+    "id": "nagel-perversie-argument",
+    "titel": "Het psychologische criterium van Thomas Nagel",
+    "wie": "nagel-perversie",
+    "hoofdstuk": "FI11",
+    "premissen": [
+      "Perversie is typisch menselijk: een verlangen kan pervers zijn als het een psychologische structuur heeft (kookboeken eten vs. zand eten).",
+      "Seksueel verlangen is gericht op personen.",
+      "De volledige vorm is een multi-level interpersonal awareness (Romeo en Julia)."
+    ],
+    "conclusie": "Perversies zijn onvolledige versies: blijven steken op niveau 1 (fetisjisme, bestialiteit, pedofilie) of 2 (sadisme, masochisme).",
+    "tegen": [
+      {
+        "tekst": "Masturbatie blijft onnatuurlijk, wat vandaag weinigen pervers vinden.",
+        "wie": null,
+        "valtWeg": 2
+      },
+      {
+        "tekst": "Wie een fetisj (of coprofilie) in het liefdesspel integreert, kan nog op de ander gericht zijn en alle niveaus bereiken.",
+        "wie": null,
+        "valtWeg": 2
+      }
+    ],
+    "volgorde": [
+      "X senses Y (niveau 1)",
+      "X is zich bewust dat Y zich bewust is van X (niveau 2)",
+      "X is zich bewust dat Y zich bewust is dat X zich bewust is van Y (niveau 3)",
+      "fysiek contact als natuurlijke voortzetting"
+    ],
+    "concepten": [
+      "nagel-perversie",
+      "fetisjisme",
+      "intentional-view"
+    ],
+    "bron": "H11 › Thomas Nagel: een psychologisch criterium (\"Sexual Perversion\", 1969)",
+    "teControleren": false
+  },
+  {
+    "id": "kant-objectivering",
+    "titel": "Seks en de categorische imperatief (Kant)",
+    "wie": "kant-categorische-imperatief",
+    "hoofdstuk": "FI11",
+    "premissen": [
+      "Behandel een mens altijd als doel op zich en nooit louter als middel (categorische imperatief), ook jezelf.",
+      "Bij seks wordt een persoon een voorwerp van lust."
+    ],
+    "conclusie": "Seks schendt de categorische imperatief (metafysisch pessimisme).",
+    "tegen": [
+      {
+        "tekst": "Als argument tegen 'instemming is voldoende' overtuigt objectivering niet iedereen.",
+        "wie": null,
+        "valtWeg": 1
+      }
+    ],
+    "volgorde": [],
+    "concepten": [
+      "categorische-imperatief",
+      "kant-categorische-imperatief",
+      "pessimisme-seksualiteit"
+    ],
+    "bron": "H11 › Metafysisch pessimisme",
+    "teControleren": false
+  },
+  {
+    "id": "instemming",
+    "titel": "Is instemming noodzakelijk en voldoende?",
+    "wie": null,
+    "hoofdstuk": "FI11",
+    "premissen": [
+      "Instemming is een noodzakelijke voorwaarde voor moreel aanvaardbare seks.",
+      "Instemming is een voldoende voorwaarde voor moreel aanvaardbare seks."
+    ],
+    "conclusie": "Instemming is noodzakelijk en voldoende voor aanvaardbaarheid.",
+    "tegen": [
+      {
+        "tekst": "Dreigementen en aanbiedingen ('als je geen seks met mij hebt, zoek ik iemand anders'). Zwak: wie instemt, heeft ingestemd; het gaat eigenlijk over vrijwilligheid. Instemming is dus wellicht wel noodzakelijk.",
+        "wie": "murphy",
+        "valtWeg": 0
+      },
+      {
+        "tekst": "Objectivering: ook wie instemt, kan geobjectiveerd worden.",
+        "wie": "kant-categorische-imperatief",
+        "valtWeg": 1
+      },
+      {
+        "tekst": "Schadelijkheid: bewust een ernstige soa doorgeven blijft verkeerd, ook met instemming.",
+        "wie": null,
+        "valtWeg": 1
+      },
+      {
+        "tekst": "Deontologie (het sterkste argument): relaties tussen baas en ondergeschikte of examinator en student zijn verboden, ook als beiden instemmen.",
+        "wie": null,
+        "valtWeg": 1
+      }
+    ],
+    "volgorde": [
+      "Is instemming noodzakelijk? Wellicht wel (Murphy overtuigt niet).",
+      "Is ze voldoende? Waarschijnlijk niet: objectivering, schadelijkheid, deontologie.",
+      "Instemming (gedrag) moet bovendien vrijwillig (houding) zijn, en dat is niet altijd duidelijk of mogelijk."
+    ],
+    "concepten": [
+      "instemming",
+      "vrijwilligheid",
+      "deontologie"
+    ],
+    "bron": "H11 › Instemming",
+    "teControleren": false
+  }
+]

@@ -1,0 +1,476 @@
+[
+  {
+    "id": "brein-in-vat",
+    "naam": "Brein in een vat (brain in a vat)",
+    "bedenker": null,
+    "hoofdstuk": "FI1",
+    "beschrijving": "Hoe weet ik dat ik geen brein ben in een vat, dat door een geniale (kwaadaardige) wetenschapper zo gestimuleerd wordt dat ik dit allemaal denk te beleven? Een hedendaagse versie van Descartes' twijfel.",
+    "wilAantonen": "Dat het verrassend lastig is om te weerleggen dat onze ervaring van de buitenwereld bedrieglijk is: zekerheid over de buitenwereld is niet vanzelfsprekend.",
+    "tegenPositie": "het vanzelfsprekende vertrouwen dat onze ervaring ons de echte buitenwereld toont",
+    "afleidersAantonen": [
+      {
+        "tekst": "dat subjectieve ervaringen (qualia) iets toevoegen aan alle fysische kennis",
+        "waarom": "dat is wat Mary en de vleermuis willen aantonen (H3), niet dit experiment"
+      },
+      {
+        "tekst": "dat er meer ertoe doet dan plezierige ervaringen",
+        "waarom": "dat is de les van Nozicks ervaringsmachine (H4)"
+      },
+      {
+        "tekst": "dat filosofie de wetenschap wil verwerpen",
+        "waarom": "de prof benadrukt net dat filosofie de wetenschap niet wil verwerpen; niemand gelooft de hypothese, het gaat om de moeilijkheid ze te weerleggen"
+      }
+    ],
+    "concepten": [
+      "brain-in-a-vat",
+      "gedachte-experiment",
+      "methodische-twijfel"
+    ],
+    "bron": "H1 › 2. Methodologie: intuïties, conceptuele analyse, gedachte-experimenten",
+    "teControleren": false
+  },
+  {
+    "id": "trolley-problem",
+    "naam": "Het trolley problem (met de brugvariant)",
+    "bedenker": null,
+    "hoofdstuk": "FI1",
+    "beschrijving": "Een onbestuurde trein raast op vijf arbeiders af; met een hendel stuur je hem naar een zijspoor met één arbeider. In de brugvariant kun je de trein enkel stoppen door een zeer corpulente man van de brug te duwen. De uitkomst is telkens één dode en vijf geredden, maar de meesten trekken wel aan de hendel en duwen niet.",
+    "wilAantonen": "Dat onze morele intuïties verschillen bij dezelfde uitkomst, wat om een verklaring vraagt (bv. de doctrine van het dubbele effect: voorzienbaar vs. geïntendeerd).",
+    "tegenPositie": "het utilitarisme: enkel de gevolgen tellen (alleen utilitaristen duwen zonder aarzelen)",
+    "afleidersAantonen": [
+      {
+        "tekst": "dat het altijd verkeerd is om in te grijpen",
+        "waarom": "de meeste mensen vinden juist dat je de hendel moet overhalen"
+      },
+      {
+        "tekst": "dat een correlatie nog geen oorzakelijk verband is",
+        "waarom": "dat is de les van de roodharige kinderen (H6)"
+      },
+      {
+        "tekst": "dat onsterfelijkheid onmenselijk is",
+        "waarom": "dat is Heideggers stelling (H4) en heeft niets met dit experiment te maken"
+      }
+    ],
+    "concepten": [
+      "trolley-problem",
+      "doctrine-van-het-dubbele-effect",
+      "utilitarisme"
+    ],
+    "bron": "H1 › 2. Methodologie: intuïties, conceptuele analyse, gedachte-experimenten",
+    "teControleren": false
+  },
+  {
+    "id": "muller-lyer",
+    "naam": "De Müller-Lyer-illusie",
+    "bedenker": null,
+    "hoofdstuk": "FI1",
+    "beschrijving": "Twee even lange horizontale lijnen met pijlpunten naar binnen of naar buiten: de ene lijkt korter dan de andere (vooral voor westerse kijkers). Geen gedachte-experiment maar een gezichtsbedrog.",
+    "wilAantonen": "Dat de zintuigen ons soms bedriegen; daarom vertrouwde Descartes als rationalist enkel het verstand.",
+    "tegenPositie": "het onvoorwaardelijke vertrouwen in de zintuigen",
+    "afleidersAantonen": [
+      {
+        "tekst": "dat ook het verstand (logica, wiskunde) bedrieglijk kan zijn",
+        "waarom": "daarvoor gebruikt Descartes de malin génie, niet een zinsbegoocheling"
+      },
+      {
+        "tekst": "dat observatie altijd theoriegeladen is",
+        "waarom": "dat toont het ambigue beeld van de jonge of oude vrouw (Feyerabend, H6)"
+      },
+      {
+        "tekst": "dat subjectieve ervaringen (qualia) iets toevoegen aan alle fysische kennis",
+        "waarom": "dat is wat Mary en de vleermuis willen aantonen (H3), niet dit experiment"
+      }
+    ],
+    "concepten": [
+      "kritisch-denken",
+      "descartes"
+    ],
+    "bron": "H1 › 1. Attitude: kritisch denken",
+    "teControleren": true,
+    "twijfel": "Gevraagd als experiment; in de bron is het een illusie bij de attitude 'kritisch denken'. Wie de illusie bedacht, staat niet in de bron."
+  },
+  {
+    "id": "horloge-op-strand",
+    "naam": "Het horloge op het strand",
+    "bedenker": "William Paley",
+    "hoofdstuk": "FI2",
+    "beschrijving": "Vind je op het strand een horloge, dan besluit je na te zien hoe ingenieus het is, dat er een horlogemaker is. Kijk je even grondig naar de natuur (ogen, handen), dan moet je evenzeer een ontwerper besluiten: God.",
+    "wilAantonen": "Dat het ontwerp in de natuur een ontwerper veronderstelt (argument from design, a posteriori godsbewijs).",
+    "tegenPositie": "een verklaring van de natuur zonder ontwerper (later Darwins natuurlijke selectie)",
+    "afleidersAantonen": [
+      {
+        "tekst": "dat evolutie een blind proces is",
+        "waarom": "dat is net Dawkins' antwoord (The Blind Watchmaker), een knipoog naar Paley"
+      },
+      {
+        "tekst": "dat doelgerichtheid soms gruwelijk is",
+        "waarom": "dat is een bedenking bij premisse 1 (de sluipwesp), niet wat Paley wil aantonen"
+      },
+      {
+        "tekst": "dat artefacten doeloorzaken hebben maar de natuur niet",
+        "waarom": "Paley verklaart de natuur juist op dezelfde manier als een artefact"
+      }
+    ],
+    "concepten": [
+      "the-argument-from-design",
+      "paley"
+    ],
+    "bron": "H2 › Paley en het *argument from design*",
+    "teControleren": false
+  },
+  {
+    "id": "clark-kent-superman",
+    "naam": "Clark Kent en Superman",
+    "bedenker": null,
+    "hoofdstuk": "FI3",
+    "beschrijving": "Je kunt perfect geloven dat de journalist Clark Kent bestaat en tegelijk twijfelen aan Superman, terwijl het om dezelfde persoon gaat (voorbeeld van het handboek).",
+    "wilAantonen": "Dat onbetwijfelbaarheid geen eigenschap is van het ding zelf, maar afhangt van wie twijfelt; Descartes' eerste argument houdt dus geen stand.",
+    "tegenPositie": "Descartes' argument dat de geest verschilt van het lichaam omdat hij onbetwijfelbaar is",
+    "afleidersAantonen": [
+      {
+        "tekst": "dat het bewustzijn deelbaar is",
+        "waarom": "dat is de tweede kritiek (slaap, coma), over ondeelbaarheid"
+      },
+      {
+        "tekst": "dat geest en lichaam causaal niet op elkaar kunnen inwerken",
+        "waarom": "dat is kritiek op het substantiedualisme zelf (Jaworski), niet op de weg ernaartoe"
+      },
+      {
+        "tekst": "dat subjectieve ervaringen (qualia) iets toevoegen aan alle fysische kennis",
+        "waarom": "dat is wat Mary en de vleermuis willen aantonen (H3), niet dit experiment"
+      }
+    ],
+    "concepten": [
+      "dualisme",
+      "descartes",
+      "principe-van-identiteit"
+    ],
+    "bron": "H3 › Kritiek op de argumenten",
+    "teControleren": false
+  },
+  {
+    "id": "mary",
+    "naam": "Mary in de zwart-witte kamer (What Mary didn't know)",
+    "bedenker": "Frank Jackson",
+    "hoofdstuk": "FI3",
+    "beschrijving": "Mary weet alles over de fysica en neurobiologie van kleurwaarneming, maar leefde altijd in een zwart-witte kamer. Op een dag ziet ze een rode tomaat. Leert ze iets nieuws? De meesten zeggen ja: hoe het is om rood te zien.",
+    "wilAantonen": "Dat subjectieve ervaring (qualia) nieuwe kennis oplevert bovenop alle fysische kennis, dus dat mentale eigenschappen verschillen van fysische (kennisargument voor het eigenschapsdualisme).",
+    "tegenPositie": "het fysicalisme",
+    "afleidersAantonen": [
+      {
+        "tekst": "dat de wetenschap nooit kan beschrijven hoe echolocatie werkt",
+        "waarom": "Nagels vleermuis zegt net dat de wetenschap dat wél kan, maar niet hoe het voelt"
+      },
+      {
+        "tekst": "dat we niet zeker weten of anderen een geest hebben",
+        "waarom": "dat is het probleem van andere geesten"
+      },
+      {
+        "tekst": "dat geest en lichaam twee substanties zijn",
+        "waarom": "het steunt het eigenschapsdualisme, niet Descartes' substantiedualisme"
+      }
+    ],
+    "concepten": [
+      "qualia",
+      "jackson",
+      "eigenschapsdualisme"
+    ],
+    "bron": "H3 › Qualia: het sterkste argument voor het eigenschapsdualisme",
+    "teControleren": false
+  },
+  {
+    "id": "vleermuis",
+    "naam": "Hoe is het om een vleermuis te zijn?",
+    "bedenker": "Thomas Nagel",
+    "hoofdstuk": "FI3",
+    "beschrijving": "Een vleermuis brengt de wereld in kaart met echolocatie. De wetenschap kan dat perfect beschrijven (derdepersoonsperspectief), maar kan ons niet leren hoe het voelt om een vleermuis te zijn (eerstepersoonsperspectief).",
+    "wilAantonen": "Dat het wetenschappelijke derdepersoonsperspectief fundamenteel verschilt van de subjectieve eerstepersoonsbeleving (qualia); de wetenschap kan dat nooit overbruggen.",
+    "tegenPositie": "het fysicalisme (en de verwachting dat de wetenschap het ons vroeg of laat zal vertellen)",
+    "afleidersAantonen": [
+      {
+        "tekst": "dat de wetenschap het ons later wel zal vertellen, met betere technologie",
+        "waarom": "Nagel zegt net dat het geen kwestie van tijd of technologie is (A11)"
+      },
+      {
+        "tekst": "dat vleermuizen geen geest hebben",
+        "waarom": "Nagel gaat ervan uit dat er iets is 'hoe het is' om een vleermuis te zijn"
+      },
+      {
+        "tekst": "dat perversie een onvolledig gelaagd bewustzijn is",
+        "waarom": "dat is dezelfde Nagel, maar in 'Sexual Perversion' (H11)"
+      }
+    ],
+    "concepten": [
+      "qualia",
+      "nagel-vleermuis"
+    ],
+    "bron": "H3 › Qualia: het sterkste argument voor het eigenschapsdualisme",
+    "teControleren": false
+  },
+  {
+    "id": "alien-in-brein",
+    "naam": "De microscopische alien in het brein",
+    "bedenker": "Alva Noë",
+    "hoofdstuk": "FI3",
+    "beschrijving": "Stel dat je als microscopisch kleine alien in iemands brein rondloopt en alle neuronen ziet oplichten. Je weet niet of die persoon iets ervaart, en zelfs dan niet wat.",
+    "wilAantonen": "Dat we nog niet het begin hebben van een op het brein gebaseerde theorie over mentale toestanden.",
+    "tegenPositie": "Swaabs 'wij zijn ons brein'",
+    "afleidersAantonen": [
+      {
+        "tekst": "dat er meer ertoe doet dan plezierige ervaringen",
+        "waarom": "dat is de les van Nozicks ervaringsmachine (H4)"
+      },
+      {
+        "tekst": "dat mentale fenomenen niet bestaan",
+        "waarom": "dat is het eliminativistisch fysicalisme, waar Noë net niet mee instemt"
+      },
+      {
+        "tekst": "dat de zintuigen ons bedriegen",
+        "waarom": "dat toont de Müller-Lyer-illusie (H1)"
+      }
+    ],
+    "concepten": [
+      "dualisme",
+      "reductionistisch-fysicalisme"
+    ],
+    "bron": "H3 › 1. Hersenen en mentale toestanden: het debat",
+    "teControleren": false
+  },
+  {
+    "id": "ervaringsmachine",
+    "naam": "De ervaringsmachine (The Experience Machine)",
+    "bedenker": "Robert Nozick",
+    "hoofdstuk": "FI4",
+    "beschrijving": "Superduper neuropsychologen kunnen je elke gewenste ervaring geven terwijl je in een tank drijft met elektroden op je hoofd; je weet niet dat je erin zit. Praktische bezwaren zijn uitgesloten. Zou je je levenslang aansluiten?",
+    "wilAantonen": "Dat er meer ertoe doet dan onze ervaringen: we willen echt dingen doen, iemand zijn en contact hebben met de werkelijkheid.",
+    "tegenPositie": "het hedonisme",
+    "afleidersAantonen": [
+      {
+        "tekst": "dat de dood geen kwaad is",
+        "waarom": "dat is Epicurus (H4)"
+      },
+      {
+        "tekst": "dat we niet zeker kunnen weten dat de buitenwereld bestaat",
+        "waarom": "dat is de les van het brein in een vat (H1)"
+      },
+      {
+        "tekst": "dat lijden op zich waardevol is",
+        "waarom": "Nozick zegt niet dat lijden zinvol is; enkel de mogelijkheid van mislukking hoort bij dieper geluk"
+      }
+    ],
+    "concepten": [
+      "the-experience-machine",
+      "nozick",
+      "hedonisme"
+    ],
+    "bron": "H4 › Nozick: *The Experience Machine*",
+    "teControleren": false
+  },
+  {
+    "id": "ruimtereis-afscheid",
+    "naam": "Afscheid door de dood of door een ruimtereis",
+    "bedenker": null,
+    "hoofdstuk": "FI4",
+    "beschrijving": "Je moet kiezen: definitief afscheid nemen van iemand belangrijk door zijn dood, of door een verre ruimtereis zonder enig contact meer. Voor jou is het verlies hetzelfde, maar bijna iedereen kiest de ruimtereis.",
+    "wilAantonen": "Dat afscheid niet hetzelfde is als dood: we vinden de dood van naasten vreselijk voor hén, niet in de eerste plaats voor onszelf.",
+    "tegenPositie": "de opvatting dat de dood een kwaad is omdat ze erg is voor de nabestaanden",
+    "afleidersAantonen": [
+      {
+        "tekst": "dat de dood onvoorstelbaar is",
+        "waarom": "dat is piste B; niet alles wat onvoorstelbaar is, is problematisch"
+      },
+      {
+        "tekst": "dat onsterfelijkheid tot verveling leidt",
+        "waarom": "dat is Williams"
+      },
+      {
+        "tekst": "dat er meer ertoe doet dan plezierige ervaringen",
+        "waarom": "dat is de les van Nozicks ervaringsmachine (H4)"
+      }
+    ],
+    "concepten": [
+      "gedachte-experiment"
+    ],
+    "bron": "H4 › 3. Is de dood een kwaad?",
+    "teControleren": false
+  },
+  {
+    "id": "roodharige-kinderen",
+    "naam": "Roodharige kinderen",
+    "bedenker": null,
+    "hoofdstuk": "FI6",
+    "beschrijving": "In een (doelbewust absurde) maatschappij worden roodharige kinderen structureel mishandeld, andere niet; hun schoolresultaten zijn veel slechter. Stop je de mishandeling bij een groeiend percentage roodharigen, dan wordt het verband tussen roodharigheid en slechte resultaten zwakker.",
+    "wilAantonen": "Dat een correlatie (roodharig zijn en slechte resultaten) nog geen oorzakelijk verband is; door in te grijpen (tegenfeitelijk) vind je de echte oorzaak: de mishandeling.",
+    "tegenPositie": "de opvatting dat elke sterke correlatie een oorzakelijk verband is (hier: dat roodharigheid de oorzaak is)",
+    "afleidersAantonen": [
+      {
+        "tekst": "dat causaliteit gelijk is aan correlatie plus tijd",
+        "waarom": "het experiment toont net dat je een verband pas als oorzakelijk herkent door in te grijpen"
+      },
+      {
+        "tekst": "dat inductie circulair verdedigd wordt",
+        "waarom": "dat is het probleem van inductie (Hume)"
+      },
+      {
+        "tekst": "dat observaties theoriegeladen zijn",
+        "waarom": "dat is Kuhn en Feyerabend, niet dit experiment"
+      }
+    ],
+    "concepten": [
+      "correlatie",
+      "causaliteit",
+      "randomized-controlled-trials"
+    ],
+    "bron": "H6 › Een gedachte-experiment: roodharige kinderen",
+    "teControleren": false
+  },
+  {
+    "id": "steen-en-veer",
+    "naam": "De steen en de veer",
+    "bedenker": "Galileo Galilei",
+    "hoofdstuk": "FI6",
+    "beschrijving": "Een steen en een veer vallen even snel als je de luchtweerstand wegneemt (in een vacuüm, op de maan).",
+    "wilAantonen": "Dat experimenten het tegenfeitelijke feitelijk maken: interfererende factoren wegdenken of wegnemen.",
+    "tegenPositie": "de opvatting dat zware voorwerpen vanzelf sneller vallen",
+    "afleidersAantonen": [
+      {
+        "tekst": "dat een correlatie nog geen oorzakelijk verband is",
+        "waarom": "dat is de les van de roodharige kinderen (H6)"
+      },
+      {
+        "tekst": "dat planeten bezield zijn",
+        "waarom": "Galilei's traagheidswet maakt bezieling juist overbodig (H2)"
+      },
+      {
+        "tekst": "dat subjectieve ervaringen (qualia) iets toevoegen aan alle fysische kennis",
+        "waarom": "dat is wat Mary en de vleermuis willen aantonen (H3), niet dit experiment"
+      }
+    ],
+    "concepten": [
+      "causaliteit"
+    ],
+    "bron": "H6 › De tegenfeitelijke opvatting van causaliteit",
+    "teControleren": true,
+    "twijfel": "De tegenpositie staat niet letterlijk in de bron; enkel dat Galilei het in een gedachte-experiment voorspelde."
+  },
+  {
+    "id": "migraine-iq",
+    "naam": "Het migrainemiddel dat het IQ verhoogt",
+    "bedenker": null,
+    "hoofdstuk": "FI9",
+    "beschrijving": "Een (fictief) middel tegen migraine verhoogt ook het IQ. Een migrainepatiënt neemt het: een medicijn met een positieve bijwerking. Iemand zonder migraine neemt het enkel voor het hogere IQ. Brengt het iemand van IQ 70 naar 100 of van 100 naar 130?",
+    "wilAantonen": "Dat het onderscheid tussen therapie en verbetering onduidelijk is, en dat het morele verschil mogelijk in de intentie ligt (doctrine van het dubbele effect).",
+    "tegenPositie": "de opvatting dat therapie en verbetering scherp te onderscheiden zijn en een stevige basis voor een moreel oordeel vormen",
+    "afleidersAantonen": [
+      {
+        "tekst": "dat neveneffecten van verbetering altijd negatief zijn",
+        "waarom": "het voorbeeld toont net een positieve bijwerking; dat is een tegenargument tegen de wapenwedloop"
+      },
+      {
+        "tekst": "dat sensoren bij topsporters human enhancement zijn",
+        "waarom": "sensoren geven enkel informatie (A14)"
+      },
+      {
+        "tekst": "dat een correlatie nog geen oorzakelijk verband is",
+        "waarom": "dat is de les van de roodharige kinderen (H6)"
+      }
+    ],
+    "concepten": [
+      "therapie",
+      "verbetering",
+      "doctrine-van-het-dubbele-effect"
+    ],
+    "bron": "H9 › Bijwerkingen: het migrainevoorbeeld",
+    "teControleren": false
+  },
+  {
+    "id": "sluier-van-onwetendheid",
+    "naam": "De sluier van onwetendheid (veil of ignorance)",
+    "bedenker": "John Rawls",
+    "hoofdstuk": "FI10",
+    "beschrijving": "Kies de principes van een rechtvaardige samenleving zonder te weten wie je zult zijn: je plaats, klasse, status, natuurlijke vermogens en zelfs je opvatting van het goede.",
+    "wilAantonen": "Dat we dan zouden kiezen voor sterke herverdeling, omdat we ons verplaatsen in de minstbedeelden; toegepast op handicap lijkt dat te bevestigen dat een handicap een nadeel is.",
+    "tegenPositie": "de mere-difference view (toegepast op handicap); aanhangers van het sociale model zien in het experiment medisch-model-denken",
+    "afleidersAantonen": [
+      {
+        "tekst": "dat handicap een sociale constructie is",
+        "waarom": "dat is de stelling van het sociaalconstructivisme; Rawls' experiment wijst eerder op nadeel"
+      },
+      {
+        "tekst": "dat mensen met een handicap niet ongelukkiger zijn",
+        "waarom": "dat is een argument vóór de mere-difference view (getuigenissen)"
+      },
+      {
+        "tekst": "dat er meer ertoe doet dan plezierige ervaringen",
+        "waarom": "dat is de les van Nozicks ervaringsmachine (H4)"
+      }
+    ],
+    "concepten": [
+      "sluier-van-onwetendheid",
+      "rawls",
+      "bad-difference-view"
+    ],
+    "bron": "H10 › Tegenintuïtief? Rawls' sluier van onwetendheid",
+    "teControleren": true,
+    "twijfel": "Rawls' experiment staat niet in het handboek (enkel in de les); de toepassing op handicap volgt de les."
+  },
+  {
+    "id": "kookboeken-eten",
+    "naam": "Honger en kookboeken",
+    "bedenker": "Thomas Nagel",
+    "hoofdstuk": "FI11",
+    "beschrijving": "Wie graag hout, zand of papier eet, heeft vreemde smaken maar is niet pervers. Wie liever kookboeken eet dan gewoon voedsel, is wel pervers (gastronomisch fetisjisme).",
+    "wilAantonen": "Dat perversie zit in de eigenaardigheid van het verlangen zelf (een psychologische structuur), niet in de ongeschiktheid van het object voor de biologische functie.",
+    "tegenPositie": "het fysiologische criterium van Thomas van Aquino",
+    "afleidersAantonen": [
+      {
+        "tekst": "dat seksueel verlangen enkel op genot gericht is",
+        "waarom": "dat is de pleasure view; Nagel denkt eerder intentioneel"
+      },
+      {
+        "tekst": "dat fetisjisme moreel slecht is",
+        "waarom": "pervers is voor Nagel evaluatief, maar niet noodzakelijk moreel"
+      },
+      {
+        "tekst": "dat perversie een onvolledig gelaagd bewustzijn is",
+        "waarom": "dat toont het experiment van Romeo en Julia"
+      }
+    ],
+    "concepten": [
+      "nagel-perversie",
+      "fetisjisme"
+    ],
+    "bron": "H11 › Thomas Nagel: een psychologisch criterium (\"Sexual Perversion\", 1969)",
+    "teControleren": false
+  },
+  {
+    "id": "romeo-en-julia",
+    "naam": "Romeo en Julia in de cocktaillounge",
+    "bedenker": "Thomas Nagel",
+    "hoofdstuk": "FI11",
+    "beschrijving": "Romeo en Julia zitten aan de uiteinden van een cocktaillounge vol spiegels en observeren elkaar ongezien. Stap voor stap: X senses Y (1); X is zich bewust dat Y zich bewust is van X (2); X is zich bewust dat Y zich bewust is dat X zich bewust is van Y (3).",
+    "wilAantonen": "Dat volledige seksuele interactie een gelaagd intermenselijk bewustzijn is (multi-level interpersonal awareness); perversies zijn onvolledige versies die op een lager niveau blijven steken.",
+    "tegenPositie": "het fysiologische criterium van Thomas van Aquino (perversie als afwijking van voortplanting)",
+    "afleidersAantonen": [
+      {
+        "tekst": "dat instemming noodzakelijk en voldoende is",
+        "waarom": "dat is het debat in de seksuele ethiek (Murphy, deontologie)"
+      },
+      {
+        "tekst": "dat homoseksualiteit een perversie is",
+        "waarom": "Nagel laat net zien dat het volledige stelsel ook tussen twee personen van hetzelfde geslacht kan"
+      },
+      {
+        "tekst": "dat er twee Erossen zijn",
+        "waarom": "dat is Pausanias in Plato's Symposium"
+      }
+    ],
+    "concepten": [
+      "nagel-perversie",
+      "intentional-view",
+      "fetisjisme"
+    ],
+    "bron": "H11 › Thomas Nagel: een psychologisch criterium (\"Sexual Perversion\", 1969)",
+    "teControleren": false
+  }
+]

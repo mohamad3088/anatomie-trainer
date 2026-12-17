@@ -34,6 +34,11 @@ Vite + React + TypeScript, Tailwind v4 (`@tailwindcss/vite`), Dexie (IndexedDB),
 - Alle vakken staan in `src/vakken/register.ts`; `components/Navigatie.tsx` bouwt daaruit zijbalk, vakkiezer en onderbalk (de eerste vier pagina's, de rest onder "Meer").
 - Nieuw vak: id toevoegen aan `Vak` (`lib/vakken.ts`), regel in `register.ts`, routes in `App.tsx`, een `useStand`-hook in `VakkenPage.tsx` (TypeScript dwingt dit af) en een kleur `[data-vak="…"]` in `index.css`. De `teal`-klassen krijgen binnen een vak automatisch die kleur.
 
+### Opleidingen
+- `VakInfo.opleiding` (`"geneeskunde" | "tandheelkunde"`, ontbreekt = geneeskunde) en `jaar`. Helpers in `register.ts`: `opleidingVan`, `groepNaam(v)` ("Tandheelkunde · 1e bachelor", ook de kicker in `VakKop` en de vakknop in de zijbalk) en `groepeer(lijst)` (per opleiding en dan per jaar, lege groepen vallen weg). "Mijn vakken", de vakkenkeuze, de zijbalk en de beheerpagina (`toegang/Beheer.tsx`) gebruiken `groepeer`: wie alleen geneeskundevakken volgt, ziet geen tandheelkundegroep.
+- Vakken kiezen (`/?kies=1`): eerst de opleiding (tabbladen, standaard de opleiding met de meeste gevolgde vakken, anders geneeskunde), dan de vakken.
+- Een volgend tandheelkundevak = één regel in het register met `opleiding: "tandheelkunde", jaar: "1e bachelor"` (plus de gewone stappen hierboven). `/analyse` heeft zijn eigen vakkenlijst en hoeft niets te weten van vakken zonder analyse.
+
 ## Anatomie: samenvatting en startpagina
 - Zelfde layout als de andere vakken: `pages/Home.tsx` (`/anatomie`) en Lezen onder `/anatomie/lezen` (`src/vakken/anatomie/`). Vraaggenerator en inhoud blijven in `src/lib` en `src/content`.
 - `inhoud/samenvatting.json` + `public/figs-anatomie/` komen uit `scripts/anat/extract_samenvatting.py` (bron: `Anatomie I - Samenvatting.pdf`, alleen lezen). Leesstatus en notities in `kv` onder `anat:*`.
@@ -207,3 +212,11 @@ Vite + React + TypeScript, Tailwind v4 (`@tailwindcss/vite`), Dexie (IndexedDB),
 - Klassieker = concept in minstens 3 examenperiodes (`PERIODE` in `types.ts`: twee zittingen in dezelfde januari tellen als één; voorbeeldvragen Laleman/Roskams tellen niet).
 - `/analyse`: nog niet gekoppeld (er is geen `recyclage/work/zlspijs_lesstof.json`); zie `scripts/spijs/REGISTRATIE_TODO.md` §11.
 - Controle: `npm run validate` (`scripts/spijs/rapporten.mjs --valideer`: figuren en `import.mjs --droog`), `spijs.test.ts`, `examen.test.ts`, `oefeningen.test.ts`, `rapport.test.ts`, `gen/gen.test.ts`.
+
+## Filosofie (`src/vakken/filosofie/`, tandheelkunde 1e bachelor, ATHF E01A3A) — fase 1
+- Eerste vak van de opleiding tandheelkunde. Id `filosofie`, naam "Antropologische thema's uit de hedendaagse filosofie", kort "Filosofie", routes onder `/filo`, `kv` onder `filo:*` (instellingen: examendatum en examenduur, standaard leeg; leesstatus; notities), geziene varianten later in `localStorage` `filo:gezien`, icoon `Lightbulb`, tint roze (#db2777). Kaart-id-voorvoegsel `fi:` (`isFiloKaart`, `vakVan`); `maakVraagVoor` geeft `null` voor `type: "filo"` (eigen weergave volgt). Alle pagina's lui geladen; `useFilo` in `VakkenPage.tsx` laadt de samenvatting dynamisch (nog geen sessie: de kaart toont "x van y secties begrepen" en "Verder lezen").
+- Hoofdstukken `FI0`–`FI11` (FI0 = vak en examen: wel lezen/oefenen, niet in de dagelijkse sessie) en `FIZ1`–`FIZ3` (grote lijn, oefenvragen met het voorbeeldexamen, niet verwerkt: alleen lezen). **Elke `###` is een sectie** (`fi<H>-<slug>`, volgnummer weggelaten, bv. `fi5-karl-popper-falsificatie`), een `####` blijft een tussenkop (`kop4`) in die sectie; `sectieBijKop(n, kop)` vindt beide, zodat `bron: "H5 › <### of ####>"` uit de bank werkt.
+- **Samenvatting**: `python scripts/filo/extract_samenvatting.py` (bron `../tandheelkunde/Antropologische thema's uit de hedendaagse filosofie/_bron_samenvatting`, alleen lezen, met woordcontrole) → `inhoud/samenvatting.json` en de 4 dia-uitsneden naar `public/figs-filo/`. Markers `*(dia)*`, `*(les)*`, `*(oud examen)*`, `*(aanvulling)*` worden chips; `*!! Let op:*` een kader. **Toestemming van de gebruiker (17/12/2026): de samenvatting, de 4 dia-uitsneden en de vragen van het voorbeeldexamen mogen online.**
+- Fase 1 = Start, Lezen, Grote lijn. De overige pagina's (Wie zegt wat, Families, Oefenen, Trainers, Essays, Proefexamen, Oude examens, Rapport, Planning) staan nog niet in het register. De vragenbank (`bank/`, formaat `bank/FORMAAT.md`) wordt door andere agents geschreven en is nog niet geïmporteerd. Datamodel en kaart-id's: `PROGRESS.md`, sectie "Filosofie (ATHF)".
+- Controle: `npm run validate` (`scripts/filo/rapporten.mjs --valideer`: FI0–FI11 + FIZ1–3, unieke sectie-id's, 4 figuren aanwezig), `zoek.test.ts`.
+

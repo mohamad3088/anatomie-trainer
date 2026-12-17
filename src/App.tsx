@@ -139,6 +139,11 @@ const SpijsBeslissen = lazy(() => import("./vakken/spijs/paginas/Beslissen"));
 const SpijsMatrix = lazy(() => import("./vakken/spijs/paginas/Matrix"));
 const SpijsProefexamen = lazy(() => import("./vakken/spijs/paginas/Proefexamen"));
 const SpijsRapport = lazy(() => import("./vakken/spijs/paginas/Rapport"));
+// Filosofie (tandheelkunde) wordt pas geladen als je het vak opent
+const FiloStart = lazy(() => import("./vakken/filosofie/paginas/Start"));
+const FiloInhoud = lazy(() => import("./vakken/filosofie/paginas/Lezen").then((m) => ({ default: m.Inhoudstafel })));
+const FiloLeesSectie = lazy(() => import("./vakken/filosofie/paginas/Lezen").then((m) => ({ default: m.LeesSectie })));
+const FiloGroteLijn = lazy(() => import("./vakken/filosofie/paginas/Lezen").then((m) => ({ default: m.GroteLijn })));
 import OudExamenAnalysePage from "./pages/OudExamenAnalysePage";
 import LoginPage from "./pages/LoginPage";
 
@@ -256,6 +261,10 @@ export default function App() {
           <Route path="/spijs/matrix" element={epi(<SpijsMatrix />)} />
           <Route path="/spijs/proefexamen" element={epi(<SpijsProefexamen />)} />
           <Route path="/spijs/rapport" element={epi(<SpijsRapport />)} />
+          <Route path="/filo" element={epi(<FiloStart />)} />
+          <Route path="/filo/lezen" element={epi(<FiloInhoud />)} />
+          <Route path="/filo/lezen/:sectie" element={epi(<FiloLeesSectie />)} />
+          <Route path="/filo/grote-lijn" element={epi(<FiloGroteLijn />)} />
           <Route path="/onco" element={<OncoStart />} />
           <Route path="/onco/sessie" element={<OncoSessie />} />
           <Route path="/onco/lezen" element={<OncoInhoud />} />

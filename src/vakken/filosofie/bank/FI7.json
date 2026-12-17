@@ -1,0 +1,2308 @@
+{
+  "hoofdstuk": "FI7",
+  "begrippen": [
+    {
+      "id": "noodzakelijke-voorwaarde",
+      "begrip": "noodzakelijke voorwaarde",
+      "varianten": [],
+      "lijst": true,
+      "woorden": 2,
+      "familie": null,
+      "omschrijving": "in 'als A, dan B' is B de voorwaarde zonder welke A niet kan: zonder B geen A",
+      "zinnen": [
+        {
+          "soort": "voorbeeld",
+          "tekst": "In 'als je een Belg bent, dan ben je een Europeaan' is Europeaan zijn een ___ om Belg te zijn.",
+          "bron": "H7 › Noodzakelijke en voldoende voorwaarden"
+        },
+        {
+          "soort": "wie",
+          "tekst": "Volgens het hybridisme van Wakefield is schade een ___ voor ziekte: zonder schade geen ziekte.",
+          "bron": "H7 › 4. Hybridisme"
+        },
+        {
+          "soort": "definitie",
+          "tekst": "Een voorwaarde zonder welke iets anders niet kan bestaan, heet een ___.",
+          "bron": "H7 › Noodzakelijke en voldoende voorwaarden"
+        }
+      ],
+      "concepten": [
+        "noodzakelijke-voorwaarde",
+        "voldoende-voorwaarde"
+      ],
+      "bron": "H7 › Noodzakelijke en voldoende voorwaarden",
+      "teControleren": false
+    },
+    {
+      "id": "voldoende-voorwaarde",
+      "begrip": "voldoende voorwaarde",
+      "varianten": [],
+      "lijst": true,
+      "woorden": 2,
+      "familie": null,
+      "omschrijving": "in 'als A, dan B' is A de voorwaarde die volstaat: weet je A, dan weet je B",
+      "zinnen": [
+        {
+          "soort": "voorbeeld",
+          "tekst": "In 'als je een Belg bent, dan ben je een Europeaan' is Belg zijn een ___ om Europeaan te zijn.",
+          "bron": "H7 › Noodzakelijke en voldoende voorwaarden"
+        },
+        {
+          "soort": "wie",
+          "tekst": "Volgens Wakefield zijn schade en disfunctie samen een ___ voor ziekte.",
+          "bron": "H7 › 4. Hybridisme"
+        },
+        {
+          "soort": "context",
+          "tekst": "Dat hufters, lelijkerds en terroristen onwenselijk maar niet ziek zijn, toont dat onwenselijkheid geen ___ is voor ziekte.",
+          "bron": "H7 › Probleem"
+        }
+      ],
+      "concepten": [
+        "voldoende-voorwaarde",
+        "noodzakelijke-voorwaarde"
+      ],
+      "bron": "H7 › Noodzakelijke en voldoende voorwaarden",
+      "teControleren": false
+    },
+    {
+      "id": "normativisme",
+      "begrip": "normativisme",
+      "varianten": [],
+      "lijst": true,
+      "woorden": 1,
+      "familie": "ziekteposities",
+      "omschrijving": "de positie die ziekte opvat als al wat vervelend, ongepast, schadelijk of onwenselijk is; de schade-voorwaarde staat centraal",
+      "zinnen": [
+        {
+          "soort": "definitie",
+          "tekst": "De positie die ziekte opvat als al wat vervelend, ongepast, schadelijk of onwenselijk is, met de schade-voorwaarde centraal, heet ___.",
+          "bron": "H7 › 2. Normativisme"
+        },
+        {
+          "soort": "wie",
+          "tekst": "De psychiater Lawrie Reznek verdedigt in The Nature of Disease (1987) het ___.",
+          "bron": "H7 › 2. Normativisme"
+        },
+        {
+          "soort": "voorbeeld",
+          "tekst": "Drapetomanie en het schrappen van homoseksualiteit uit de DSM worden gebruikt als argumenten voor het ___.",
+          "bron": "H7 › Voorbeelden"
+        }
+      ],
+      "concepten": [
+        "normativisme",
+        "reznek",
+        "schade-voorwaarde"
+      ],
+      "bron": "H7 › 2. Normativisme",
+      "teControleren": false
+    },
+    {
+      "id": "drapetomanie",
+      "begrip": "drapetomanie",
+      "varianten": [],
+      "lijst": true,
+      "woorden": 1,
+      "familie": null,
+      "omschrijving": "de ziektecategorie die Samuel Cartwright in 1843 bedacht voor weglopende slaven",
+      "zinnen": [
+        {
+          "soort": "definitie",
+          "tekst": "De ziektecategorie die de Amerikaanse arts Samuel Cartwright in 1843 bedacht voor weglopende slaven, heet ___.",
+          "bron": "H7 › Voorbeelden"
+        },
+        {
+          "soort": "context",
+          "tekst": "Bij ___ was er geen biologische afwijking, alleen iets wat onwenselijk was voor de slavenhouders.",
+          "bron": "H7 › De biologische norm is niet nodig"
+        }
+      ],
+      "concepten": [
+        "drapetomanie",
+        "normativisme",
+        "cartwright"
+      ],
+      "bron": "H7 › Voorbeelden",
+      "teControleren": false
+    },
+    {
+      "id": "naturalisme",
+      "begrip": "naturalisme",
+      "varianten": [],
+      "lijst": true,
+      "woorden": 1,
+      "familie": "ziekteposities",
+      "omschrijving": "de positie die ziekte opvat als een negatieve statistische afwijking van de biologische norm; de disfunctie-voorwaarde staat centraal",
+      "zinnen": [
+        {
+          "soort": "definitie",
+          "tekst": "De positie die ziekte opvat als een negatieve statistische afwijking van de biologische norm, met de disfunctie-voorwaarde centraal, heet ___.",
+          "bron": "H7 › 3. Naturalisme"
+        },
+        {
+          "soort": "wie",
+          "tekst": "Christopher Boorse is de vertegenwoordiger van het ___.",
+          "bron": "H7 › 3. Naturalisme"
+        },
+        {
+          "soort": "context",
+          "tekst": "Volgens het ___ is homoseksualiteit een stoornis, omdat ze biologisch de voortplanting bemoeilijkt.",
+          "bron": "H7 › 3. Naturalisme"
+        }
+      ],
+      "concepten": [
+        "naturalisme",
+        "boorse",
+        "disfunctie"
+      ],
+      "bron": "H7 › 3. Naturalisme",
+      "teControleren": false
+    },
+    {
+      "id": "disfunctie",
+      "begrip": "disfunctie",
+      "varianten": [],
+      "lijst": true,
+      "woorden": 1,
+      "familie": null,
+      "omschrijving": "een verstoring van wat een orgaan door natuurlijke selectie behouden heeft (bv. het hart dat bloed rondpompt); bij Boorse een bemoeilijking van overleving en voortplanting",
+      "zinnen": [
+        {
+          "soort": "definitie",
+          "tekst": "Een verstoring van de natuurlijke werking van een orgaan, waarvoor het door natuurlijke selectie behouden bleef, heet een ___.",
+          "bron": "H7 › De twee voorwaarden"
+        },
+        {
+          "soort": "wie",
+          "tekst": "Bij Jerome Wakefield is ziekte een schadelijke ___.",
+          "bron": "H7 › 4. Hybridisme"
+        },
+        {
+          "soort": "voorbeeld",
+          "tekst": "Iemand die geboren wordt met minder dan tien vingers wijkt negatief af van de biologische norm: hij heeft een ___, maar is niet ziek.",
+          "bron": "H7 › 3. Naturalisme"
+        }
+      ],
+      "concepten": [
+        "disfunctie",
+        "naturalisme",
+        "hybridisme"
+      ],
+      "bron": "H7 › De twee voorwaarden",
+      "teControleren": false
+    },
+    {
+      "id": "hybridisme",
+      "begrip": "hybridisme",
+      "varianten": [],
+      "lijst": true,
+      "woorden": 1,
+      "familie": "ziekteposities",
+      "omschrijving": "de positie die ziekte opvat als een schadelijke disfunctie: schade en disfunctie zijn elk noodzakelijk en samen voldoende",
+      "zinnen": [
+        {
+          "soort": "definitie",
+          "tekst": "De Amerikaanse filosoof Jerome Wakefield omschrijft ziekte als een schadelijke disfunctie (harmful dysfunction). Die stroming heet ___.",
+          "bron": "H7 › 4. Hybridisme"
+        },
+        {
+          "soort": "context",
+          "tekst": "De positie waarin schade en disfunctie elk apart noodzakelijk en samen voldoende zijn voor ziekte, heet ___.",
+          "bron": "H7 › 4. Hybridisme"
+        },
+        {
+          "soort": "voorbeeld",
+          "tekst": "Zoals een auto met twee aandrijvingen, combineert het ___ de schade- en de disfunctie-voorwaarde.",
+          "bron": "H7 › 4. Hybridisme"
+        }
+      ],
+      "concepten": [
+        "hybridisme",
+        "wakefield",
+        "harmful-dysfunction-analysis"
+      ],
+      "bron": "H7 › 4. Hybridisme",
+      "teControleren": false
+    },
+    {
+      "id": "harmful-dysfunction-analysis",
+      "begrip": "harmful dysfunction analysis",
+      "varianten": [],
+      "lijst": true,
+      "woorden": 3,
+      "familie": null,
+      "omschrijving": "Wakefields analyse van ziekte als schadelijke disfunctie",
+      "zinnen": [
+        {
+          "soort": "wie",
+          "tekst": "De analyse van Jerome Wakefield, waarin ziekte een schadelijke disfunctie is, heet in het Engels de ___.",
+          "bron": "H7 › 4. Hybridisme"
+        },
+        {
+          "soort": "context",
+          "tekst": "Om te beoordelen of zwaarlijvigheid een ziekte is, gebruikt de les de meest bruikbare definitie: de ___ van Wakefield.",
+          "bron": "H8 › Argumenten tegen de pathologisering"
+        }
+      ],
+      "concepten": [
+        "harmful-dysfunction-analysis",
+        "wakefield",
+        "hybridisme"
+      ],
+      "bron": "H7 › 4. Hybridisme",
+      "teControleren": false
+    },
+    {
+      "id": "pluralisme",
+      "begrip": "pluralisme",
+      "varianten": [],
+      "lijst": true,
+      "woorden": 1,
+      "familie": "ziekteposities",
+      "omschrijving": "de positie dat ziekte geen vaste essentie heeft: er zijn prototypes en randgevallen, verbonden door familiegelijkenissen",
+      "zinnen": [
+        {
+          "soort": "definitie",
+          "tekst": "De stroming die stelt dat ziekte geen vaste essentie heeft, heet ___.",
+          "bron": "H7 › 5. Pluralisme"
+        },
+        {
+          "soort": "wie",
+          "tekst": "George Graham verdedigt in The Disordered Mind (2010) het ___.",
+          "bron": "H7 › 5. Pluralisme"
+        },
+        {
+          "soort": "context",
+          "tekst": "De positie die ziekte begrijpt via Wittgensteins familiegelijkenissen, met prototypes en randgevallen, heet ___.",
+          "bron": "H7 › Wittgenstein en de familiegelijkenissen"
+        }
+      ],
+      "concepten": [
+        "pluralisme",
+        "graham",
+        "familiegelijkenissen"
+      ],
+      "bron": "H7 › 5. Pluralisme",
+      "teControleren": false
+    },
+    {
+      "id": "prototype",
+      "begrip": "prototype",
+      "varianten": [],
+      "lijst": true,
+      "woorden": 1,
+      "familie": null,
+      "omschrijving": "een duidelijk geval van een categorie dat aan veel typische kenmerken voldoet (bv. cholera als ziekte)",
+      "zinnen": [
+        {
+          "soort": "definitie",
+          "tekst": "Een duidelijk geval van ziekte dat aan veel typische voorwaarden voldoet, zoals cholera, heet in het pluralisme een ___.",
+          "bron": "H7 › 5. Pluralisme"
+        },
+        {
+          "soort": "voorbeeld",
+          "tekst": "Op een grote familiefoto is wie alle typische trekjes heeft een ___; wie er maar één heeft, een randgeval.",
+          "bron": "H7 › Wittgenstein en de familiegelijkenissen"
+        }
+      ],
+      "concepten": [
+        "prototype",
+        "randgeval",
+        "pluralisme"
+      ],
+      "bron": "H7 › 5. Pluralisme",
+      "teControleren": false
+    },
+    {
+      "id": "randgeval",
+      "begrip": "randgeval",
+      "varianten": [],
+      "lijst": true,
+      "woorden": 1,
+      "familie": null,
+      "omschrijving": "een geval waarvan we twijfelen of het tot de categorie hoort (vaak een nieuwe ziektecategorie)",
+      "zinnen": [
+        {
+          "soort": "definitie",
+          "tekst": "Een toestand waarvan we twijfelen of het een ziekte is, vaak een nieuwe ziektecategorie, heet in het pluralisme een ___.",
+          "bron": "H7 › 5. Pluralisme"
+        },
+        {
+          "soort": "voorbeeld",
+          "tekst": "Wie op de familiefoto maar één typisch trekje heeft, is een ___, maar nog altijd familie.",
+          "bron": "H7 › Wittgenstein en de familiegelijkenissen"
+        }
+      ],
+      "concepten": [
+        "randgeval",
+        "prototype",
+        "pluralisme"
+      ],
+      "bron": "H7 › 5. Pluralisme",
+      "teControleren": false
+    },
+    {
+      "id": "familiegelijkenissen",
+      "begrip": "familiegelijkenissen",
+      "varianten": [],
+      "lijst": true,
+      "woorden": 1,
+      "familie": null,
+      "omschrijving": "overlappende gelijkenissen zonder één gemeenschappelijk kenmerk (Wittgenstein); bij Graham toegepast op ziekte",
+      "zinnen": [
+        {
+          "soort": "definitie",
+          "tekst": "Volgens de latere Wittgenstein hebben gezelschapsspelen, spelen bij de jeugdbeweging en de Olympische Spelen geen gemeenschappelijk kenmerk, maar wel ___.",
+          "bron": "H7 › Wittgenstein en de familiegelijkenissen"
+        },
+        {
+          "soort": "wie",
+          "tekst": "George Graham past Wittgensteins ___ toe op ziekte.",
+          "bron": "H7 › Wittgenstein en de familiegelijkenissen"
+        },
+        {
+          "soort": "context",
+          "tekst": "Marc Ereshefsky vindt dat artsen niet moeten zoeken naar noodzakelijke en voldoende voorwaarden voor ziekte, en ook niet naar ___.",
+          "bron": "H7 › 6. Eliminativisme"
+        }
+      ],
+      "concepten": [
+        "familiegelijkenissen",
+        "wittgenstein",
+        "pluralisme"
+      ],
+      "bron": "H7 › Wittgenstein en de familiegelijkenissen",
+      "teControleren": false
+    },
+    {
+      "id": "eliminativisme",
+      "begrip": "eliminativisme",
+      "varianten": [],
+      "lijst": true,
+      "woorden": 1,
+      "familie": "ziekteposities",
+      "omschrijving": "de positie dat ziekte een overbodig begrip is: de geneeskunde moet beschrijven, verklaren en behandelen, niet definiëren",
+      "zinnen": [
+        {
+          "soort": "definitie",
+          "tekst": "De positie die ziekte een overbodig begrip vindt, heet ___.",
+          "bron": "H7 › 6. Eliminativisme"
+        },
+        {
+          "soort": "wie",
+          "tekst": "Marc Ereshefsky is de vertegenwoordiger van het ___ in het debat over ziekte.",
+          "bron": "H7 › 6. Eliminativisme"
+        },
+        {
+          "soort": "context",
+          "tekst": "Het ___ is vergelijkbaar met het fysicalisme van de Churchlands, dat de psychologie overbodig vindt.",
+          "bron": "H7 › 6. Eliminativisme"
+        }
+      ],
+      "concepten": [
+        "eliminativisme",
+        "ereshefsky"
+      ],
+      "bron": "H7 › 6. Eliminativisme",
+      "teControleren": false
+    },
+    {
+      "id": "innateness",
+      "begrip": "innateness",
+      "varianten": [],
+      "lijst": true,
+      "woorden": 1,
+      "familie": null,
+      "omschrijving": "'aangeboren-zijn': een warrig wetenschappelijk concept uit het nature-nurture-debat dat inderdaad kan verdwijnen",
+      "zinnen": [
+        {
+          "soort": "definitie",
+          "tekst": "Het warrige concept 'aangeboren-zijn' uit het nature-nurture-debat heet in het Engels ___.",
+          "bron": "H7 › Problemen"
+        },
+        {
+          "soort": "context",
+          "tekst": "Als voorbeeld van een wetenschappelijk concept dat wel kan verdwijnen omdat het te veel betekenissen heeft, noemt de les ___.",
+          "bron": "H7 › Problemen"
+        }
+      ],
+      "concepten": [
+        "innateness",
+        "eliminativisme"
+      ],
+      "bron": "H7 › Problemen",
+      "teControleren": false
+    },
+    {
+      "id": "folk-psychology",
+      "begrip": "folk psychology",
+      "varianten": [],
+      "lijst": true,
+      "woorden": 2,
+      "familie": null,
+      "omschrijving": "het alledaagse kader waarmee we elkaars gedrag verklaren (overtuigingen, verlangens, ziek zijn)",
+      "zinnen": [
+        {
+          "soort": "definitie",
+          "tekst": "Het alledaagse kader waarmee we elkaars gedrag verklaren met overtuigingen en verlangens, heet in het Engels ___.",
+          "bron": "H7 › Problemen"
+        },
+        {
+          "soort": "context",
+          "tekst": "Ziekte is, net als overtuigingen en verlangens, een onderdeel van de ___, en kan daarom niet zomaar verdwijnen.",
+          "bron": "H7 › Problemen"
+        }
+      ],
+      "concepten": [
+        "folk-psychology",
+        "eliminativisme"
+      ],
+      "bron": "H7 › Problemen",
+      "teControleren": false
+    },
+    {
+      "id": "schade-voorwaarde",
+      "begrip": "schade-voorwaarde",
+      "varianten": [
+        "schadevoorwaarde"
+      ],
+      "lijst": false,
+      "woorden": 1,
+      "familie": null,
+      "omschrijving": "de intuïtie dat ziekte een ellendige toestand is; centraal in het normativisme",
+      "zinnen": [
+        {
+          "soort": "definitie",
+          "tekst": "De intuïtie dat ziekte een ellendige toestand is, heet de ___.",
+          "bron": "H7 › Twee intuïties over ziekte"
+        },
+        {
+          "soort": "context",
+          "tekst": "Volgens de les is zwaarlijvigheid voor het normativisme duidelijk een ziekte, omdat daar de ___ volstaat.",
+          "bron": "H8 › Argumenten tegen de pathologisering"
+        }
+      ],
+      "concepten": [
+        "schade-voorwaarde",
+        "normativisme"
+      ],
+      "bron": "H7 › Twee intuïties over ziekte",
+      "teControleren": false
+    },
+    {
+      "id": "prototype-resemblance-analysis",
+      "begrip": "prototype resemblance analysis",
+      "varianten": [],
+      "lijst": false,
+      "woorden": 3,
+      "familie": null,
+      "omschrijving": "de methode van het pluralisme om na te gaan in welke mate een toestand lijkt op prototypische ziekten",
+      "zinnen": [
+        {
+          "soort": "definitie",
+          "tekst": "De methode waarmee je nagaat in welke mate een toestand lijkt op duidelijke, typische ziekten, heet de ___.",
+          "bron": "H7 › Het pluralisme is niet zo pessimistisch als het lijkt"
+        },
+        {
+          "soort": "context",
+          "tekst": "Volgens het pluralisme is er geen volstrekte wanorde: met de ___ kun je verwantschappen opsporen.",
+          "bron": "H7 › Het pluralisme is niet zo pessimistisch als het lijkt"
+        }
+      ],
+      "concepten": [
+        "pluralisme",
+        "prototype"
+      ],
+      "bron": "H7 › Het pluralisme is niet zo pessimistisch als het lijkt",
+      "teControleren": false
+    },
+    {
+      "id": "conditionele-uitspraak",
+      "begrip": "conditionele uitspraak",
+      "varianten": [],
+      "lijst": false,
+      "woorden": 2,
+      "familie": null,
+      "omschrijving": "uitspraak van de vorm 'als A, dan B' of 'alle A zijn B', waarin A voldoende en B noodzakelijk is",
+      "zinnen": [
+        {
+          "soort": "definitie",
+          "tekst": "Een bewering van de vorm 'als A, dan B', waarin A voldoende en B noodzakelijk is, heet een ___.",
+          "bron": "H7 › Noodzakelijke en voldoende voorwaarden"
+        },
+        {
+          "soort": "voorbeeld",
+          "tekst": "'Alle katten zijn zoogdieren' is een ___, want niet alle zoogdieren zijn katten.",
+          "bron": "H7 › Noodzakelijke en voldoende voorwaarden"
+        }
+      ],
+      "concepten": [
+        "noodzakelijke-voorwaarde",
+        "voldoende-voorwaarde"
+      ],
+      "bron": "H7 › Noodzakelijke en voldoende voorwaarden",
+      "teControleren": false
+    },
+    {
+      "id": "stoornis",
+      "begrip": "stoornis",
+      "varianten": [],
+      "lijst": false,
+      "woorden": 1,
+      "familie": null,
+      "omschrijving": "bij Boorse: een disfunctie (disease), eventueel zonder schade; tegenover ziekte (illness) = disfunctie met schade",
+      "zinnen": [
+        {
+          "soort": "definitie",
+          "tekst": "Boorse noemt een disfunctie, eventueel zonder schade, een ___ (disease).",
+          "bron": "H7 › 3. Naturalisme"
+        },
+        {
+          "soort": "context",
+          "tekst": "Als alle disfuncties zo genoemd worden, is homoseksualiteit volgens Boorse een ___.",
+          "bron": "H7 › 3. Naturalisme"
+        }
+      ],
+      "concepten": [
+        "naturalisme",
+        "boorse"
+      ],
+      "bron": "H7 › 3. Naturalisme",
+      "teControleren": false
+    }
+  ],
+  "stellingen": [
+    {
+      "id": "fi7-st-a13",
+      "tekst": "In het debat over het concept ziekte zijn normativisten van mening dat het concept in kwestie geen enkele meerwaarde heeft in de gezondheidszorg.",
+      "juist": false,
+      "foutWoord": "normativisten",
+      "correct": "eliminativisten",
+      "correctAfleiders": [
+        {
+          "tekst": "naturalisten",
+          "waarom": "naturalisten definiëren ziekte via disfunctie; ze vinden het begrip wel nuttig."
+        },
+        {
+          "tekst": "hybridisten",
+          "waarom": "hybridisten (Wakefield) definiëren ziekte als schadelijke disfunctie; ze vinden het begrip wel nuttig."
+        },
+        {
+          "tekst": "pluralisten",
+          "waarom": "pluralisten zien geen vaste essentie, maar schaffen het begrip niet af."
+        }
+      ],
+      "reden": "Fout: normativisten bepalen ziekte uitsluitend op grond van de schadevoorwaarde, maar vinden het concept wel nuttig. Het zijn de eliminativisten die vinden dat het concept ziekte geen meerwaarde heeft.",
+      "concepten": [
+        "normativisme",
+        "eliminativisme"
+      ],
+      "bron": "H7 › Probleem",
+      "uitleg": "Voorbeeldexamen A13 (Z2 deel A). De prof: hier staat één woord verkeerd; zeg welk.",
+      "teControleren": false
+    },
+    {
+      "id": "fi7-st02",
+      "tekst": "Volgens het hybridisme is een disfunctie voldoende om van ziekte te spreken.",
+      "juist": false,
+      "foutWoord": "voldoende",
+      "correct": "noodzakelijk",
+      "correctAfleiders": [
+        {
+          "tekst": "overbodig",
+          "waarom": "disfunctie is net een van de twee vereiste voorwaarden."
+        },
+        {
+          "tekst": "irrelevant",
+          "waarom": "disfunctie is net een van de twee vereiste voorwaarden."
+        },
+        {
+          "tekst": "nooit nodig",
+          "waarom": "disfunctie is altijd nodig in het hybridisme."
+        }
+      ],
+      "reden": "Fout: volgens het hybridisme (Wakefield) zijn schade en disfunctie elk apart noodzakelijk en pas samen voldoende.",
+      "concepten": [
+        "hybridisme",
+        "voldoende-voorwaarde",
+        "noodzakelijke-voorwaarde"
+      ],
+      "bron": "H7 › 4. Hybridisme",
+      "uitleg": "Z2 deel C, vraag C9.",
+      "teControleren": false
+    },
+    {
+      "id": "fi7-st03",
+      "tekst": "Volgens het normativisme is een biologische afwijking geen noodzakelijke voorwaarde voor ziekte.",
+      "juist": true,
+      "reden": "Juist: bij drapetomanie was er geen biologische afwijking, alleen iets wat onwenselijk was voor de slavenhouders, en toch sprak men van ziekte.",
+      "redenAfleiders": [
+        {
+          "tekst": "Omdat blauwe ogen een ziekte zijn.",
+          "waarom": "blauwe ogen zijn een afwijking zonder ziekte; dat toont dat een afwijking niet voldoende is."
+        },
+        {
+          "tekst": "Omdat het begrip ziekte volgens normativisten geen meerwaarde heeft.",
+          "waarom": "dat is het eliminativisme."
+        },
+        {
+          "tekst": "Omdat 'gay genes' homoseksualiteit geen ziekte zouden maken.",
+          "waarom": "dat voorbeeld toont dat een afwijking niet voldoende is, niet dat ze niet nodig is."
+        }
+      ],
+      "concepten": [
+        "normativisme",
+        "noodzakelijke-voorwaarde",
+        "drapetomanie"
+      ],
+      "bron": "H7 › De biologische norm is niet nodig",
+      "uitleg": "Onderscheid: niet nodig (drapetomanie) en niet voldoende (gay genes, blauwe ogen).",
+      "teControleren": false
+    },
+    {
+      "id": "fi7-st04",
+      "tekst": "Drapetomanie werd in 1843 bedacht door Christopher Boorse.",
+      "juist": false,
+      "foutWoord": "Christopher Boorse",
+      "correct": "Samuel Cartwright",
+      "correctAfleiders": [
+        {
+          "tekst": "Lawrie Reznek",
+          "waarom": "Reznek is een hedendaagse normativist die het voorbeeld gebruikt, niet de bedenker."
+        },
+        {
+          "tekst": "Jerome Wakefield",
+          "waarom": "Wakefield is de hybridist."
+        },
+        {
+          "tekst": "George Graham",
+          "waarom": "Graham is de pluralist."
+        }
+      ],
+      "reden": "Fout: drapetomanie werd bedacht door de Amerikaanse arts Samuel Cartwright; Boorse is de hedendaagse vertegenwoordiger van het naturalisme.",
+      "concepten": [
+        "drapetomanie",
+        "cartwright",
+        "boorse"
+      ],
+      "bron": "H7 › Voorbeelden",
+      "uitleg": "",
+      "teControleren": false
+    },
+    {
+      "id": "fi7-st05",
+      "tekst": "Dat hufters, lelijkerds en terroristen niet ziek zijn, is een probleem voor het normativisme.",
+      "juist": true,
+      "reden": "Juist: ze zijn onwenselijk, maar niet ziek; de verzameling van wat onwenselijk is, is groter dan die van de ziekten, dus onwenselijkheid is geen voldoende voorwaarde.",
+      "redenAfleiders": [
+        {
+          "tekst": "Omdat ze geen disfunctie hebben.",
+          "waarom": "dat zou een argument zijn binnen het naturalisme of hybridisme, niet het probleem van het normativisme."
+        },
+        {
+          "tekst": "Omdat onwenselijkheid geen noodzakelijke voorwaarde is.",
+          "waarom": "het probleem is dat ze niet voldoende is."
+        },
+        {
+          "tekst": "Omdat ze behandelbaar zijn.",
+          "waarom": "net niet: voor hufterigheid of terrorisme bestaat geen medische behandeling."
+        }
+      ],
+      "concepten": [
+        "normativisme",
+        "voldoende-voorwaarde"
+      ],
+      "bron": "H7 › Probleem",
+      "uitleg": "",
+      "teControleren": false
+    },
+    {
+      "id": "fi7-st06",
+      "tekst": "Lelijkheid is een tegenvoorbeeld tegen het naturalisme: ze is onwenselijk en behandelbaar, maar geen ziekte.",
+      "juist": false,
+      "foutWoord": "naturalisme",
+      "correct": "normativisme",
+      "correctAfleiders": [
+        {
+          "tekst": "hybridisme",
+          "waarom": "voor het hybridisme is lelijkheid geen ziekte omdat er geen disfunctie is; ze is dus geen tegenvoorbeeld."
+        },
+        {
+          "tekst": "pluralisme",
+          "waarom": "het pluralisme gebruikt behandelbaarheid niet als sluitende voorwaarde."
+        },
+        {
+          "tekst": "eliminativisme",
+          "waarom": "het eliminativisme gebruikt esthetische ingrepen net als voorbeeld vóór zijn stelling."
+        }
+      ],
+      "reden": "Fout: lelijkheid (esthetische chirurgie) is een tegenvoorbeeld tegen het normativisme dat ziekte wil redden met 'onwenselijk + behandelbaar'.",
+      "concepten": [
+        "normativisme",
+        "naturalisme"
+      ],
+      "bron": "H7 › Probleem",
+      "uitleg": "",
+      "teControleren": false
+    },
+    {
+      "id": "fi7-st07",
+      "tekst": "Volgens Boorse is homoseksualiteit een stoornis.",
+      "juist": true,
+      "reden": "Juist: als alle disfuncties stoornissen zijn en een disfunctie een bemoeilijking van overleving en voortplanting is, dan valt homoseksualiteit eronder; Boorse benadrukt dat dat geen moreel oordeel is.",
+      "redenAfleiders": [
+        {
+          "tekst": "Omdat Boorse homoseksualiteit moreel afkeurt.",
+          "waarom": "Boorse benadrukt net dat het geen moreel oordeel is."
+        },
+        {
+          "tekst": "Omdat homoseksualiteit tot 1973 in de DSM stond.",
+          "waarom": "dat is het normativistische voorbeeld, niet Boorses redenering."
+        },
+        {
+          "tekst": "Omdat de omgeving er schade van ondervindt.",
+          "waarom": "schade is voor Boorse geen aparte voorwaarde; dat is hybridistisch denken."
+        }
+      ],
+      "concepten": [
+        "naturalisme",
+        "boorse",
+        "stoornis"
+      ],
+      "bron": "H7 › 3. Naturalisme",
+      "uitleg": "Dit is in de les een 'bijkomend probleem' voor het naturalisme.",
+      "teControleren": false
+    },
+    {
+      "id": "fi7-st08",
+      "tekst": "Volgens Boorse is een ziekte (illness) een disfunctie zonder schade.",
+      "juist": false,
+      "foutWoord": "zonder",
+      "correct": "met",
+      "correctAfleiders": [
+        {
+          "tekst": "los van",
+          "waarom": "een illness vraagt net bijkomend schade."
+        },
+        {
+          "tekst": "in plaats van",
+          "waarom": "een illness is nog altijd een disfunctie."
+        },
+        {
+          "tekst": "voorafgaand aan",
+          "waarom": "het gaat niet om tijdsvolgorde."
+        }
+      ],
+      "reden": "Fout: een ziekte (illness) is een disfunctie met bijkomend schade; een stoornis (disease) is een disfunctie, eventueel zonder schade.",
+      "concepten": [
+        "naturalisme",
+        "boorse",
+        "stoornis"
+      ],
+      "bron": "H7 › 3. Naturalisme",
+      "uitleg": "",
+      "teControleren": false
+    },
+    {
+      "id": "fi7-st09",
+      "tekst": "Volgens het naturalisme zijn nieren die beter werken dan gemiddeld geen ziekte.",
+      "juist": true,
+      "reden": "Juist: ziekte is een negatieve statistische afwijking van de biologische norm; een positieve afwijking is geen ziekte.",
+      "redenAfleiders": [
+        {
+          "tekst": "Omdat er geen schade is.",
+          "waarom": "het naturalisme stelt de disfunctie-voorwaarde centraal, niet schade."
+        },
+        {
+          "tekst": "Omdat het geen statistische afwijking is.",
+          "waarom": "het is wel een statistische afwijking, maar een positieve."
+        },
+        {
+          "tekst": "Omdat de samenleving het niet onwenselijk vindt.",
+          "waarom": "dat is normativistisch denken."
+        }
+      ],
+      "concepten": [
+        "naturalisme",
+        "disfunctie"
+      ],
+      "bron": "H7 › 3. Naturalisme",
+      "uitleg": "",
+      "teControleren": false
+    },
+    {
+      "id": "fi7-st10",
+      "tekst": "Jerome Wakefield is de vertegenwoordiger van het naturalisme.",
+      "juist": false,
+      "foutWoord": "naturalisme",
+      "correct": "hybridisme",
+      "correctAfleiders": [
+        {
+          "tekst": "normativisme",
+          "waarom": "dat is Lawrie Reznek."
+        },
+        {
+          "tekst": "pluralisme",
+          "waarom": "dat is George Graham."
+        },
+        {
+          "tekst": "eliminativisme",
+          "waarom": "dat is Marc Ereshefsky."
+        }
+      ],
+      "reden": "Fout: Wakefield is de hybridist (harmful dysfunction analysis); het naturalisme wordt vertegenwoordigd door Christopher Boorse.",
+      "concepten": [
+        "hybridisme",
+        "wakefield",
+        "naturalisme"
+      ],
+      "bron": "H7 › 4. Hybridisme",
+      "uitleg": "Reznek - normativisme; Boorse - naturalisme; Wakefield - hybridisme; Graham - pluralisme; Ereshefsky - eliminativisme.",
+      "teControleren": false
+    },
+    {
+      "id": "fi7-st11",
+      "tekst": "Volgens Wakefield kan de schade van een ziekte ook bij de omgeving van de patiënt liggen.",
+      "juist": true,
+      "reden": "Juist: schade is pijn of leed voor de patiënt zelf of voor diens entourage; zo antwoordt hij op het voorbeeld van de alzheimerpatiënt die zelf weinig last heeft.",
+      "redenAfleiders": [
+        {
+          "tekst": "Omdat schade voor Wakefield geen noodzakelijke voorwaarde is.",
+          "waarom": "schade is voor hem net noodzakelijk."
+        },
+        {
+          "tekst": "Omdat ziekte voor Wakefield een sociale constructie is.",
+          "waarom": "Wakefield vraagt ook een natuurlijke disfunctie."
+        },
+        {
+          "tekst": "Omdat disfunctie volstaat.",
+          "waarom": "disfunctie alleen volstaat niet."
+        }
+      ],
+      "concepten": [
+        "hybridisme",
+        "wakefield",
+        "schade-voorwaarde"
+      ],
+      "bron": "H7 › De twee voorwaarden",
+      "uitleg": "",
+      "teControleren": false
+    },
+    {
+      "id": "fi7-st12",
+      "tekst": "Bij een klinische depressie zijn verdriet en angst proportioneel.",
+      "juist": false,
+      "foutWoord": "proportioneel",
+      "correct": "buiten proportie",
+      "correctAfleiders": [
+        {
+          "tekst": "afwezig",
+          "waarom": "verdriet en angst zijn net sterk aanwezig."
+        },
+        {
+          "tekst": "tijdelijk",
+          "waarom": "het gaat net om neerslachtigheid zonder einde."
+        },
+        {
+          "tekst": "gerechtvaardigd",
+          "waarom": "het gaat om neerslachtigheid zonder duidelijke oorzaak."
+        }
+      ],
+      "reden": "Fout: verdriet bij rouw is proportioneel; bij een klinische depressie zijn verdriet en angst buiten proportie (zonder duidelijke oorzaak en/of zonder einde). Dat is de disfunctie-component.",
+      "concepten": [
+        "hybridisme",
+        "disfunctie"
+      ],
+      "bron": "H7 › Voorbeeld: klinische depressie",
+      "uitleg": "",
+      "teControleren": false
+    },
+    {
+      "id": "fi7-st13",
+      "tekst": "Dyslexie wordt gebruikt als mogelijk tegenvoorbeeld tegen het hybridisme.",
+      "juist": true,
+      "reden": "Juist: dyslexie lijkt een stoornis zonder natuurlijke disfunctie; ze is pas een probleem omdat onze maatschappij leesvaardigheid hoog inschat.",
+      "redenAfleiders": [
+        {
+          "tekst": "Omdat dyslexie geen schade veroorzaakt.",
+          "waarom": "het argument gaat over de ontbrekende natuurlijke disfunctie, niet over schade."
+        },
+        {
+          "tekst": "Omdat dyslexie in de DSM staat.",
+          "waarom": "dat is niet het argument uit de les."
+        },
+        {
+          "tekst": "Omdat dyslexie een prototypische ziekte is.",
+          "waarom": "dyslexie is eerder een randgeval."
+        }
+      ],
+      "concepten": [
+        "hybridisme",
+        "disfunctie"
+      ],
+      "bron": "H7 › Problemen",
+      "uitleg": "",
+      "teControleren": false
+    },
+    {
+      "id": "fi7-st14",
+      "tekst": "De voetenfetisjist wordt in de les gebruikt als voorbeeld van een stoornis zonder disfunctie.",
+      "juist": false,
+      "foutWoord": "disfunctie",
+      "correct": "schade",
+      "correctAfleiders": [
+        {
+          "tekst": "oorzaak",
+          "waarom": "het voorbeeld gaat over de schade-voorwaarde."
+        },
+        {
+          "tekst": "behandeling",
+          "waarom": "het voorbeeld gaat over de schade-voorwaarde."
+        },
+        {
+          "tekst": "diagnose",
+          "waarom": "het voorbeeld gaat over de schade-voorwaarde."
+        }
+      ],
+      "reden": "Fout: de fetisjist (en de alzheimerpatiënt) zijn voorbeelden van stoornissen zonder schade; dyslexie is het voorbeeld van een stoornis zonder natuurlijke disfunctie.",
+      "concepten": [
+        "hybridisme",
+        "schade-voorwaarde"
+      ],
+      "bron": "H7 › Problemen",
+      "uitleg": "",
+      "teControleren": false
+    },
+    {
+      "id": "fi7-st15",
+      "tekst": "Zowel het naturalisme als het hybridisme moet bepalen wanneer een orgaan disfunctioneert.",
+      "juist": true,
+      "reden": "Juist: organen gaan meestal geleidelijk achteruit; het reproductieve succes van voorouders kennen we niet, en medische consensus is een afspraak, geen natuurfeit.",
+      "redenAfleiders": [
+        {
+          "tekst": "Omdat beide de schade-voorwaarde centraal stellen.",
+          "waarom": "het naturalisme stelt de disfunctie centraal, niet de schade."
+        },
+        {
+          "tekst": "Omdat beide ziekte als overbodig begrip zien.",
+          "waarom": "dat is het eliminativisme."
+        },
+        {
+          "tekst": "Omdat beide geen essentie van ziekte aannemen.",
+          "waarom": "dat is het pluralisme."
+        }
+      ],
+      "concepten": [
+        "naturalisme",
+        "hybridisme",
+        "disfunctie"
+      ],
+      "bron": "H7 › Problemen",
+      "uitleg": "Dit fundamentele probleem leidt naar het pluralisme.",
+      "teControleren": false
+    },
+    {
+      "id": "fi7-st16",
+      "tekst": "Dat een bloeddruk onder ongeveer 90/60 te laag heet, steunt op het reproductieve succes van de voorouders.",
+      "juist": false,
+      "foutWoord": "het reproductieve succes van de voorouders",
+      "correct": "consensus in de medische praktijk",
+      "correctAfleiders": [
+        {
+          "tekst": "een disfunctie die precies op die grens begint",
+          "waarom": "op die grens gebeurt er niets bijzonders in het lichaam."
+        },
+        {
+          "tekst": "Wittgensteins familiegelijkenissen",
+          "waarom": "dat is het kader van het pluralisme, niet de reden voor de grens."
+        },
+        {
+          "tekst": "de schade-voorwaarde",
+          "waarom": "de grens is een afspraak van de praktijk."
+        }
+      ],
+      "reden": "Fout: die grens is een afspraak, een consensus in de medische praktijk; op die grens gebeurt er niets bijzonders in het lichaam.",
+      "concepten": [
+        "disfunctie",
+        "pluralisme"
+      ],
+      "bron": "H7 › Problemen",
+      "uitleg": "Het reproductieve succes is het eerste antwoord, met het voorbeeld van bradycardie.",
+      "teControleren": false
+    },
+    {
+      "id": "fi7-st17",
+      "tekst": "Volgens het pluralisme heeft ziekte geen vaste essentie.",
+      "juist": true,
+      "reden": "Juist: er is geen gemeenschappelijke component, enkel prototypes en randgevallen die verbonden zijn door familiegelijkenissen (Graham, naar Wittgenstein).",
+      "redenAfleiders": [
+        {
+          "tekst": "Omdat ziekte een overbodig begrip is.",
+          "waarom": "dat is het eliminativisme."
+        },
+        {
+          "tekst": "Omdat alleen de schade-voorwaarde telt.",
+          "waarom": "dat is het normativisme."
+        },
+        {
+          "tekst": "Omdat schade en disfunctie samen voldoende zijn.",
+          "waarom": "dat is het hybridisme."
+        }
+      ],
+      "concepten": [
+        "pluralisme",
+        "familiegelijkenissen"
+      ],
+      "bron": "H7 › 5. Pluralisme",
+      "uitleg": "Vergelijk met voorbeeldexamen A4.",
+      "teControleren": false
+    },
+    {
+      "id": "fi7-st18",
+      "tekst": "George Graham baseert zich op de vroege taalfilosofie van Wittgenstein.",
+      "juist": false,
+      "foutWoord": "vroege",
+      "correct": "latere",
+      "correctAfleiders": [
+        {
+          "tekst": "logisch-positivistische",
+          "waarom": "Graham steunt op de latere Wittgenstein, niet op de Wiener Kreis."
+        },
+        {
+          "tekst": "eerste",
+          "waarom": "de eerste fase is net niet bedoeld."
+        },
+        {
+          "tekst": "naturalistische",
+          "waarom": "het gaat om taalfilosofie van de latere Wittgenstein."
+        }
+      ],
+      "reden": "Fout: Graham baseert zich op de latere taalfilosofie van Wittgenstein ('Wittgenstein II'): taal heeft geen essentie, wel familiegelijkenissen.",
+      "concepten": [
+        "pluralisme",
+        "graham",
+        "wittgenstein"
+      ],
+      "bron": "H7 › Wittgenstein en de familiegelijkenissen",
+      "uitleg": "",
+      "teControleren": false
+    },
+    {
+      "id": "fi7-st19",
+      "tekst": "Het pluralisme ontkent niet dat essentialisme bij chemische elementen werkt.",
+      "juist": true,
+      "reden": "Juist: een element is bepaald door zijn aantal protonen; essentialisme is niet overal fout, alleen niet toepasbaar op ziekte.",
+      "redenAfleiders": [
+        {
+          "tekst": "Omdat het pluralisme alle categorieën essentieloos vindt.",
+          "waarom": "net niet: het pluralisme is niet zo pessimistisch."
+        },
+        {
+          "tekst": "Omdat ziekte ook door een aantal kenmerken exact bepaald is.",
+          "waarom": "ziekte heeft volgens het pluralisme net geen vaste essentie."
+        },
+        {
+          "tekst": "Omdat chemie een randgeval is.",
+          "waarom": "chemie is het voorbeeld waar essentialisme wel werkt."
+        }
+      ],
+      "concepten": [
+        "pluralisme"
+      ],
+      "bron": "H7 › Het pluralisme is niet zo pessimistisch als het lijkt",
+      "uitleg": "",
+      "teControleren": false
+    },
+    {
+      "id": "fi7-st20",
+      "tekst": "Volgens het pluralisme is er een scherpe lijn tussen ziekte en gezondheid.",
+      "juist": false,
+      "foutWoord": "een scherpe",
+      "correct": "geen scherpe",
+      "correctAfleiders": [
+        {
+          "tekst": "een biologische",
+          "waarom": "het pluralisme kent geen vaste essentie of biologische grens."
+        },
+        {
+          "tekst": "een vaste",
+          "waarom": "het pluralisme kent geen vaste essentie."
+        },
+        {
+          "tekst": "een wettelijke",
+          "waarom": "dat zegt het pluralisme niet."
+        }
+      ],
+      "reden": "Fout: het pluralisme geeft een vaag antwoord: er is geen scherpe lijn tussen ziekte en gezondheid. Dat is net een van de problemen.",
+      "concepten": [
+        "pluralisme"
+      ],
+      "bron": "H7 › Problemen",
+      "uitleg": "",
+      "teControleren": false
+    },
+    {
+      "id": "fi7-st21",
+      "tekst": "Het pluralisme is vatbaar voor misbruik door lobbygroepen.",
+      "juist": true,
+      "reden": "Juist: wie genoeg druk zet, kan een toestand als ziekte laten erkennen; dat is een tweesnijdend zwaard (homoseksualiteit uit de DSM versus de medicalisering van het dagelijks leven).",
+      "redenAfleiders": [
+        {
+          "tekst": "Omdat het pluralisme ziekte als overbodig ziet.",
+          "waarom": "dat is het eliminativisme."
+        },
+        {
+          "tekst": "Omdat het pluralisme alleen naar biologische afwijkingen kijkt.",
+          "waarom": "dat is het naturalisme."
+        },
+        {
+          "tekst": "Omdat lobbygroepen altijd onwenselijke resultaten opleveren.",
+          "waarom": "het kan ook wenselijke resultaten opleveren."
+        }
+      ],
+      "concepten": [
+        "pluralisme"
+      ],
+      "bron": "H7 › Problemen",
+      "uitleg": "",
+      "teControleren": false
+    },
+    {
+      "id": "fi7-st22",
+      "tekst": "Het eliminativisme in het ziektedebat is vergelijkbaar met het reductionistisch fysicalisme uit H3.",
+      "juist": false,
+      "foutWoord": "reductionistisch",
+      "correct": "eliminativistisch",
+      "correctAfleiders": [
+        {
+          "tekst": "dualistisch",
+          "waarom": "het dualisme neemt een aparte geest aan; dat is geen parallel."
+        },
+        {
+          "tekst": "naturalistisch",
+          "waarom": "het naturalisme is een andere ziektepositie."
+        },
+        {
+          "tekst": "materialistisch",
+          "waarom": "het gaat specifiek om de vorm die de psychologie overbodig vindt."
+        }
+      ],
+      "reden": "Fout: het is vergelijkbaar met het eliminativistisch fysicalisme (de Churchlands), dat de psychologie overbodig vindt, zoals eliminativisten het ziekteconcept overbodig vinden.",
+      "concepten": [
+        "eliminativisme"
+      ],
+      "bron": "H7 › 6. Eliminativisme",
+      "uitleg": "",
+      "teControleren": false
+    },
+    {
+      "id": "fi7-st23",
+      "tekst": "Volgens Hesslow wordt ziekteverlof toegekend op basis van een inschatting van het ongemak, niet van een diagnose.",
+      "juist": true,
+      "reden": "Juist: het is een voorbeeld uit de rechtssfeer dat het ziekteconcept in werkelijkheid weinig rol speelt, een argument voor het eliminativisme.",
+      "redenAfleiders": [
+        {
+          "tekst": "Omdat burn-out een prototypische ziekte is.",
+          "waarom": "dat is niet het punt van Hesslow."
+        },
+        {
+          "tekst": "Omdat de wet de harmful dysfunction analysis volgt.",
+          "waarom": "het punt is net dat de definitie van ziekte geen rol speelt."
+        },
+        {
+          "tekst": "Omdat Hesslow een normativist is.",
+          "waarom": "zijn voorbeelden steunen het eliminativisme."
+        }
+      ],
+      "concepten": [
+        "eliminativisme",
+        "hesslow"
+      ],
+      "bron": "H7 › Voorbeelden: het ziekteconcept speelt weinig rol",
+      "uitleg": "",
+      "teControleren": false
+    },
+    {
+      "id": "fi7-st24",
+      "tekst": "Volgens de les kan het begrip ziekte makkelijk verdwijnen, net zoals innateness.",
+      "juist": false,
+      "foutWoord": "makkelijk",
+      "correct": "niet zomaar",
+      "correctAfleiders": [
+        {
+          "tekst": "vanzelf",
+          "waarom": "ziekte hoort bij de folk psychology en verdwijnt niet vanzelf."
+        },
+        {
+          "tekst": "binnenkort",
+          "waarom": "ziekte hoort bij de folk psychology en verdwijnt niet zomaar."
+        },
+        {
+          "tekst": "volledig",
+          "waarom": "ziekte hoort bij de folk psychology en verdwijnt niet zomaar."
+        }
+      ],
+      "reden": "Fout: innateness is een warrig wetenschappelijk concept dat kan verdwijnen, maar ziekte is een onderdeel van de folk psychology en kan niet zomaar verdwijnen.",
+      "concepten": [
+        "eliminativisme",
+        "innateness",
+        "folk-psychology"
+      ],
+      "bron": "H7 › Problemen",
+      "uitleg": "",
+      "teControleren": false
+    },
+    {
+      "id": "fi7-st25",
+      "tekst": "Homoseksualiteit werd in 1973 uit de DSM geschrapt.",
+      "juist": true,
+      "reden": "Juist: na lobbywerk en een debat in de American Psychiatric Association, omdat de samenleving ze niet langer als schadelijk zag; het is een voorbeeld voor het normativisme.",
+      "redenAfleiders": [
+        {
+          "tekst": "Omdat men ontdekte dat er geen biologische afwijking was.",
+          "waarom": "de reden was een veranderde maatschappelijke waardering, niet een biologische ontdekking."
+        },
+        {
+          "tekst": "Omdat het naturalisme dat eiste.",
+          "waarom": "volgens Boorse is homoseksualiteit net een stoornis."
+        },
+        {
+          "tekst": "Omdat de WHO de DSM uitgeeft.",
+          "waarom": "de DSM wordt uitgegeven door de APA."
+        }
+      ],
+      "concepten": [
+        "normativisme"
+      ],
+      "bron": "H7 › Voorbeelden",
+      "uitleg": "",
+      "teControleren": false
+    },
+    {
+      "id": "fi7-st26",
+      "tekst": "De DSM wordt uitgegeven door de WHO.",
+      "juist": false,
+      "foutWoord": "WHO",
+      "correct": "APA",
+      "correctAfleiders": [
+        {
+          "tekst": "FWO",
+          "waarom": "het FWO financiert onderzoek; het geeft geen classificatie uit."
+        },
+        {
+          "tekst": "farmaceutische industrie",
+          "waarom": "die beïnvloedt soms ziektecategorieën, maar geeft de DSM niet uit."
+        },
+        {
+          "tekst": "ICD",
+          "waarom": "de ICD is zelf een classificatie, geen uitgever."
+        }
+      ],
+      "reden": "Fout: de DSM (psychische stoornissen, 5e versie, 2013) wordt uitgegeven door de APA; de WHO geeft de ICD uit (11e versie, 2018).",
+      "concepten": [
+        "normativisme"
+      ],
+      "bron": "H7 › Twee werkinstrumenten",
+      "uitleg": "",
+      "teControleren": true,
+      "twijfel": "concepttag 'normativisme' is een benadering; er is geen begrip-id voor DSM/ICD"
+    },
+    {
+      "id": "fi7-st27",
+      "tekst": "In een definitie zijn A en B zowel noodzakelijk als voldoende voor elkaar.",
+      "juist": true,
+      "reden": "Juist: in een definitie ('een cirkel is hetzelfde als een kring') vallen de verzamelingen samen; in een conditionele uitspraak is A enkel voldoende en B enkel noodzakelijk.",
+      "redenAfleiders": [
+        {
+          "tekst": "Omdat in 'alle A zijn B' A altijd een deelverzameling is van B.",
+          "waarom": "dat geldt voor een conditionele uitspraak, waar de verzamelingen niet samenvallen."
+        },
+        {
+          "tekst": "Omdat een definitie altijd de vorm 'als A, dan B' heeft.",
+          "waarom": "die vorm hoort bij een conditionele uitspraak."
+        },
+        {
+          "tekst": "Omdat noodzakelijk en voldoende hetzelfde betekenen.",
+          "waarom": "ze betekenen iets anders."
+        }
+      ],
+      "concepten": [
+        "noodzakelijke-voorwaarde",
+        "voldoende-voorwaarde",
+        "conditionele-uitspraak"
+      ],
+      "bron": "H7 › Noodzakelijke en voldoende voorwaarden",
+      "uitleg": "",
+      "teControleren": false
+    },
+    {
+      "id": "fi7-st28",
+      "tekst": "In 'alle katten zijn zoogdieren' is zoogdier zijn een voldoende voorwaarde om kat te zijn.",
+      "juist": false,
+      "foutWoord": "voldoende",
+      "correct": "noodzakelijke",
+      "correctAfleiders": [
+        {
+          "tekst": "overbodige",
+          "waarom": "zonder zoogdier te zijn kun je geen kat zijn."
+        },
+        {
+          "tekst": "toevallige",
+          "waarom": "het gaat om noodzakelijk tegenover voldoende."
+        },
+        {
+          "tekst": "temporele",
+          "waarom": "het gaat niet om tijd."
+        }
+      ],
+      "reden": "Fout: zoogdier zijn is noodzakelijk om kat te zijn, niet voldoende (niet alle zoogdieren zijn katten). Kat zijn is voldoende om zoogdier te zijn.",
+      "concepten": [
+        "noodzakelijke-voorwaarde",
+        "voldoende-voorwaarde"
+      ],
+      "bron": "H7 › Noodzakelijke en voldoende voorwaarden",
+      "uitleg": "",
+      "teControleren": false
+    }
+  ],
+  "essays": [
+    {
+      "id": "fi7-es01",
+      "soort": "overzicht",
+      "vraag": "Geef de vijf posities in het debat over het concept ziekte, telkens met hun kern en een vertegenwoordiger.",
+      "punten": 3,
+      "bouwstenen": [
+        {
+          "id": "kader",
+          "rol": "kader",
+          "tekst": "Filosofen zoeken noodzakelijke en voldoende voorwaarden voor ziekte; twee intuïties: schade-voorwaarde en disfunctie-voorwaarde.",
+          "gewicht": 0.5,
+          "trefwoorden": [
+            [
+              "schade"
+            ],
+            [
+              "disfunctie"
+            ]
+          ]
+        },
+        {
+          "id": "p1",
+          "rol": "kern",
+          "tekst": "Normativisme (Reznek): ziekte = schending van een sociale norm, schade-voorwaarde centraal.",
+          "gewicht": 0.5,
+          "trefwoorden": [
+            [
+              "normativ"
+            ]
+          ]
+        },
+        {
+          "id": "p2",
+          "rol": "kern",
+          "tekst": "Naturalisme (Boorse): negatieve statistische afwijking van de biologische norm, disfunctie centraal.",
+          "gewicht": 0.5,
+          "trefwoorden": [
+            [
+              "naturalis"
+            ]
+          ]
+        },
+        {
+          "id": "p3",
+          "rol": "kern",
+          "tekst": "Hybridisme (Wakefield): schadelijke disfunctie, beide elk noodzakelijk en samen voldoende.",
+          "gewicht": 0.5,
+          "trefwoorden": [
+            [
+              "hybrid"
+            ]
+          ]
+        },
+        {
+          "id": "p4",
+          "rol": "kern",
+          "tekst": "Pluralisme (Graham): geen vaste essentie, familiegelijkenissen, prototypes en randgevallen.",
+          "gewicht": 0.5,
+          "trefwoorden": [
+            [
+              "pluralis"
+            ]
+          ]
+        },
+        {
+          "id": "p5",
+          "rol": "kern",
+          "tekst": "Eliminativisme (Ereshefsky): ziekte is een overbodig begrip.",
+          "gewicht": 0.5,
+          "trefwoorden": [
+            [
+              "eliminativ"
+            ]
+          ]
+        }
+      ],
+      "afleiders": [
+        {
+          "tekst": "Relativisme (Kuhn): ziekte verschilt per paradigma.",
+          "waarom": "dat is geen positie uit H7."
+        },
+        {
+          "tekst": "Dualisme: ziekte zit in de geest.",
+          "waarom": "dualisme is H3."
+        },
+        {
+          "tekst": "Medicalisering: ziekte is wat artsen behandelen.",
+          "waarom": "medicalisering is H8, geen definitie van ziekte."
+        }
+      ],
+      "model": "In het debat over ziekte zoeken filosofen noodzakelijke en voldoende voorwaarden, en de posities verschillen in hoe ze omgaan met twee intuïties: ziekte is schadelijk, en bij ziekte loopt er iets mis. Het normativisme, verdedigd door Lawrie Reznek, ziet ziekte als de schending van een sociale norm, al wat onwenselijk of schadelijk is, en stelt de schade-voorwaarde centraal. Het naturalisme van Christopher Boorse ziet ziekte als een negatieve statistische afwijking van de biologische norm en stelt de disfunctie-voorwaarde centraal. Het hybridisme van Jerome Wakefield noemt ziekte een schadelijke disfunctie: schade en disfunctie zijn elk noodzakelijk en samen voldoende. Het pluralisme van George Graham stelt dat ziekte geen vaste essentie heeft, maar dat er prototypes en randgevallen zijn die verbonden zijn door familiegelijkenissen. Het eliminativisme ten slotte, met Marc Ereshefsky, vindt ziekte een overbodig begrip: de geneeskunde moet medische problemen beschrijven, verklaren en behandelen, niet definiëren.",
+      "concepten": [
+        "normativisme",
+        "naturalisme",
+        "hybridisme"
+      ],
+      "bron": "H7 › Twee intuïties over ziekte",
+      "z2": null,
+      "eigen": true,
+      "teControleren": false
+    },
+    {
+      "id": "fi7-es02",
+      "soort": "dicht",
+      "vraag": "Leg het normativisme uit en waarom het problematisch is.",
+      "punten": 3,
+      "bouwstenen": [
+        {
+          "id": "kader",
+          "rol": "kader",
+          "tekst": "Normativisme: ziekte is de schending van een sociale norm (vervelend, ongepast, schadelijk, onwenselijk); schade-voorwaarde centraal; Reznek.",
+          "gewicht": 0.75,
+          "trefwoorden": [
+            [
+              "normativ",
+              "schade",
+              "onwenselijk"
+            ]
+          ]
+        },
+        {
+          "id": "p1",
+          "rol": "kern",
+          "tekst": "Voorbeelden: drapetomanie (Cartwright, 1843) en homoseksualiteit uit de DSM (1973).",
+          "gewicht": 0.75,
+          "trefwoorden": [
+            [
+              "drapetoman",
+              "homoseksu"
+            ]
+          ]
+        },
+        {
+          "id": "p2",
+          "rol": "kern",
+          "tekst": "Probleem: onwenselijk is ruimer dan ziek (hufters, lelijkerds, terroristen): niet voldoende.",
+          "gewicht": 0.75,
+          "trefwoorden": [
+            [
+              "hufter",
+              "terroris",
+              "lelijk",
+              "voldoende"
+            ]
+          ]
+        },
+        {
+          "id": "p3",
+          "rol": "kern",
+          "tekst": "Redding met behandelbaarheid faalt: lelijkheid (esthetische chirurgie), ongewenste zwangerschap (abortus) zijn behandelbaar maar geen ziekte.",
+          "gewicht": 0.75,
+          "trefwoorden": [
+            [
+              "behandel"
+            ]
+          ]
+        }
+      ],
+      "afleiders": [
+        {
+          "tekst": "Het normativisme vindt het begrip ziekte overbodig.",
+          "waarom": "dat is het eliminativisme (zie A13)."
+        },
+        {
+          "tekst": "Het probleem is dat homoseksualiteit volgens normativisten een stoornis is.",
+          "waarom": "dat is een probleem van het naturalisme."
+        },
+        {
+          "tekst": "Normativisten eisen een biologische afwijking.",
+          "waarom": "volgens hen is die niet nodig en niet voldoende."
+        }
+      ],
+      "model": "Het normativisme, verdedigd door de psychiater Lawrie Reznek, ziet ziekte als de schending van een sociale norm: al wat vervelend, ongepast, schadelijk of onwenselijk is. De schade-voorwaarde staat centraal, en een biologische afwijking is niet nodig en niet voldoende. Normativisten wijzen op drapetomanie, de ziekte die Samuel Cartwright in 1843 bedacht voor weglopende slaven, en op homoseksualiteit, die in 1973 uit de DSM verdween omdat de samenleving ze niet langer schadelijk vond. Het probleem is dat de verzameling van wat onwenselijk is, groter is dan die van de ziekten: hufters, lelijkerds en terroristen zijn onwenselijk, maar niet ziek. Onwenselijkheid is dus geen voldoende voorwaarde. Een redding met behandelbaarheid als bijkomende voorwaarde lukt niet, want ook lelijkheid is behandelbaar met esthetische chirurgie en een ongewenste zwangerschap met een zwangerschapsonderbreking, terwijl dat geen ziekten zijn.",
+      "concepten": [
+        "normativisme",
+        "drapetomanie",
+        "reznek"
+      ],
+      "bron": "H7 › 2. Normativisme",
+      "z2": null,
+      "eigen": true,
+      "teControleren": false
+    },
+    {
+      "id": "fi7-es03",
+      "soort": "dicht",
+      "vraag": "Leg het hybridisme van Jerome Wakefield uit, met een voorbeeld en de problemen ervan.",
+      "punten": 3,
+      "bouwstenen": [
+        {
+          "id": "kader",
+          "rol": "kader",
+          "tekst": "Hybridisme: ziekte = schadelijke disfunctie (harmful dysfunction analysis); schade en disfunctie elk noodzakelijk, samen voldoende.",
+          "gewicht": 0.75,
+          "trefwoorden": [
+            [
+              "schadelijke disfunctie",
+              "harmful",
+              "hybrid"
+            ]
+          ]
+        },
+        {
+          "id": "p1",
+          "rol": "kern",
+          "tekst": "Schade = pijn of leed voor patiënt of entourage; disfunctie = verstoring van de natuurlijke functie (door selectie behouden).",
+          "gewicht": 0.5,
+          "trefwoorden": [
+            [
+              "leed",
+              "pijn",
+              "entourage",
+              "omgeving"
+            ],
+            [
+              "selectie",
+              "natuurlijk"
+            ]
+          ]
+        },
+        {
+          "id": "p2",
+          "rol": "kern",
+          "tekst": "Voorbeeld: klinische depressie; schade (geen eetlust, fut) en disfunctie (verdriet buiten proportie).",
+          "gewicht": 0.5,
+          "trefwoorden": [
+            [
+              "depressie"
+            ]
+          ]
+        },
+        {
+          "id": "p3",
+          "rol": "kern",
+          "tekst": "Problemen: stoornissen zonder schade (alzheimer, fetisjist) en zonder natuurlijke disfunctie (dyslexie).",
+          "gewicht": 0.75,
+          "trefwoorden": [
+            [
+              "alzheimer",
+              "fetisj",
+              "dyslexie"
+            ]
+          ]
+        },
+        {
+          "id": "p4",
+          "rol": "kern",
+          "tekst": "Fundamenteel probleem: wanneer disfunctioneert een orgaan? (reproductief succes onbekend, consensus is een afspraak).",
+          "gewicht": 0.5,
+          "trefwoorden": [
+            [
+              "grens",
+              "consensus",
+              "reproduct",
+              "geleidelijk"
+            ]
+          ]
+        }
+      ],
+      "afleiders": [
+        {
+          "tekst": "Volgens Wakefield volstaat disfunctie voor ziekte.",
+          "waarom": "dat is fout (C9)."
+        },
+        {
+          "tekst": "Wakefield is de vertegenwoordiger van het naturalisme.",
+          "waarom": "dat is Boorse."
+        },
+        {
+          "tekst": "Het hybridisme zegt dat ziekte geen essentie heeft.",
+          "waarom": "dat is het pluralisme."
+        }
+      ],
+      "model": "Het hybridisme van Jerome Wakefield, de harmful dysfunction analysis, ziet ziekte als een schadelijke disfunctie: schade en disfunctie zijn elk apart noodzakelijk en samen voldoende. Schade betekent pijn of leed, voor de patiënt zelf of voor zijn omgeving. Disfunctie is een verstoring van de natuurlijke functie, dat wil zeggen van de effecten waarvoor een orgaan door natuurlijke selectie behouden bleef, zoals het hart dat bloed rondpompt. Een klinische depressie voldoet aan beide: er is schade, zoals gebrek aan eetlust en levenslust, en een disfunctie, omdat verdriet en angst buiten proportie zijn. Toch zijn er tegenvoorbeelden: stoornissen zonder schade, zoals de vroege alzheimerpatiënt of de fetisjist, en stoornissen zonder natuurlijke disfunctie, zoals dyslexie. Bovendien is het moeilijk te bepalen wanneer een orgaan disfunctioneert, omdat organen geleidelijk achteruitgaan en de grens vaak een afspraak van de medische praktijk is.",
+      "concepten": [
+        "hybridisme",
+        "wakefield",
+        "harmful-dysfunction-analysis"
+      ],
+      "bron": "H7 › 4. Hybridisme",
+      "z2": null,
+      "eigen": true,
+      "teControleren": false
+    },
+    {
+      "id": "fi7-es04",
+      "soort": "inzicht",
+      "vraag": "Waarom is homoseksualiteit volgens het naturalisme van Boorse een stoornis, terwijl ze volgens het normativisme sinds 1973 geen ziekte meer is?",
+      "punten": 2,
+      "bouwstenen": [
+        {
+          "id": "kader",
+          "rol": "kader",
+          "tekst": "Naturalisme: disfunctie centraal; normativisme: schade/onwenselijkheid centraal.",
+          "gewicht": 0.5,
+          "trefwoorden": [
+            [
+              "disfunctie"
+            ],
+            [
+              "schade",
+              "onwenselijk",
+              "norm"
+            ]
+          ]
+        },
+        {
+          "id": "p1",
+          "rol": "kern",
+          "tekst": "Boorse: disfunctie = bemoeilijking van overleving en voortplanting; homoseksualiteit bemoeilijkt biologisch de voortplanting, dus stoornis (geen moreel oordeel).",
+          "gewicht": 0.75,
+          "trefwoorden": [
+            [
+              "voortplanting"
+            ]
+          ]
+        },
+        {
+          "id": "p2",
+          "rol": "kern",
+          "tekst": "Normativisme: de samenleving zag homoseksualiteit niet langer als schadelijk; na lobbywerk en debat werd ze in 1973 uit de DSM geschrapt.",
+          "gewicht": 0.75,
+          "trefwoorden": [
+            [
+              "1973",
+              "dsm",
+              "schadelijk",
+              "samenleving"
+            ]
+          ]
+        }
+      ],
+      "afleiders": [
+        {
+          "tekst": "Omdat Boorse homoseksualiteit moreel afkeurt.",
+          "waarom": "Boorse benadrukt dat het geen moreel oordeel is."
+        },
+        {
+          "tekst": "Omdat 'gay genes' ontdekt werden.",
+          "waarom": "dat is een gedachte-experiment, en voor normativisten zou zelfs dat geen ziekte maken."
+        },
+        {
+          "tekst": "Omdat het pluralisme dat beslist.",
+          "waarom": "het gaat om naturalisme en normativisme."
+        }
+      ],
+      "model": "Het verschil volgt uit de voorwaarde die elke positie centraal stelt. Het naturalisme van Christopher Boorse kijkt naar disfunctie: een negatieve afwijking van de biologische norm die overleving en voortplanting bemoeilijkt. Omdat homoseksualiteit biologisch de voortplanting bemoeilijkt, is ze volgens Boorse een stoornis, al benadrukt hij dat dit geen moreel oordeel is. Het normativisme kijkt daarentegen naar schade en onwenselijkheid in de ogen van de samenleving. Toen de samenleving homoseksualiteit niet langer als schadelijk zag, maar als een variatie van de menselijke seksualiteit, werd ze na lobbywerk en een debat in de APA in 1973 uit de DSM geschrapt. Voor de normativist is ze dus geen ziekte meer, ook niet als er ooit een biologische afwijking gevonden zou worden.",
+      "concepten": [
+        "naturalisme",
+        "normativisme",
+        "boorse"
+      ],
+      "bron": "H7 › 3. Naturalisme",
+      "z2": null,
+      "eigen": true,
+      "teControleren": false
+    },
+    {
+      "id": "fi7-es05",
+      "soort": "dicht",
+      "vraag": "Leg het pluralisme over ziekte uit, met zijn achtergrond bij Wittgenstein, en geef de problemen ervan.",
+      "punten": 3,
+      "bouwstenen": [
+        {
+          "id": "kader",
+          "rol": "kader",
+          "tekst": "Pluralisme (Graham): ziekte heeft geen vaste essentie; prototypes en randgevallen.",
+          "gewicht": 0.75,
+          "trefwoorden": [
+            [
+              "essentie"
+            ],
+            [
+              "prototype",
+              "randgeval"
+            ]
+          ]
+        },
+        {
+          "id": "p1",
+          "rol": "kern",
+          "tekst": "Latere Wittgenstein: taal (en spel) heeft geen essentie, wel familiegelijkenissen.",
+          "gewicht": 0.75,
+          "trefwoorden": [
+            [
+              "wittgenstein",
+              "familiegelijkenis"
+            ]
+          ]
+        },
+        {
+          "id": "p2",
+          "rol": "kern",
+          "tekst": "Niet zo pessimistisch: essentialisme werkt elders (chemie), duidelijke ziekten bestaan (cholera), prototype resemblance analysis.",
+          "gewicht": 0.5,
+          "trefwoorden": [
+            [
+              "chemie",
+              "proton",
+              "cholera",
+              "resemblance"
+            ]
+          ]
+        },
+        {
+          "id": "p3",
+          "rol": "kern",
+          "tekst": "Problemen: vaag antwoord zonder scherpe lijn; vatbaar voor lobbygroepen (tweesnijdend zwaard).",
+          "gewicht": 1,
+          "trefwoorden": [
+            [
+              "vaag",
+              "scherpe"
+            ],
+            [
+              "lobby"
+            ]
+          ]
+        }
+      ],
+      "afleiders": [
+        {
+          "tekst": "Graham baseert zich op de vroege Wittgenstein.",
+          "waarom": "het is de latere Wittgenstein."
+        },
+        {
+          "tekst": "Het pluralisme vindt ziekte een overbodig begrip.",
+          "waarom": "dat is het eliminativisme."
+        },
+        {
+          "tekst": "Volgens het pluralisme is alles volstrekte wanorde.",
+          "waarom": "de les zegt net dat het niet zo pessimistisch is."
+        }
+      ],
+      "model": "Het pluralisme, verdedigd door George Graham, stelt dat ziekte geen vaste essentie heeft: er is geen gemeenschappelijke component, wel prototypes, duidelijke ziekten die aan veel typische voorwaarden voldoen, en randgevallen waarover we twijfelen. Graham steunt op de latere taalfilosofie van Wittgenstein, volgens wie taal en ook 'spel' geen essentie hebben, maar familiegelijkenissen, zoals de trekjes die op een familiefoto bij sommigen wel en bij anderen niet voorkomen. Het pluralisme is minder pessimistisch dan het lijkt: essentialisme werkt elders wel, zoals in de chemie, er bestaan duidelijke ziekten zoals cholera, en met de prototype resemblance analysis kun je verwantschappen opsporen. Toch geeft het een vaag antwoord, zonder scherpe lijn tussen ziekte en gezondheid. Bovendien is het vatbaar voor misbruik door lobbygroepen, wat een tweesnijdend zwaard is: het kan homoseksualiteit uit de DSM halen, maar ook het dagelijks leven medicaliseren.",
+      "concepten": [
+        "pluralisme",
+        "familiegelijkenissen",
+        "graham"
+      ],
+      "bron": "H7 › 5. Pluralisme",
+      "z2": null,
+      "eigen": true,
+      "teControleren": false
+    },
+    {
+      "id": "fi7-es06",
+      "soort": "overzicht",
+      "vraag": "Wat stelt het eliminativisme over het begrip ziekte, met welke voorbeelden wordt het gesteund, en welke problemen heeft het?",
+      "punten": 3,
+      "bouwstenen": [
+        {
+          "id": "kader",
+          "rol": "kader",
+          "tekst": "Eliminativisme (Ereshefsky): ziekte is een overbodig begrip; de geneeskunde moet beschrijven, verklaren en behandelen; vergelijkbaar met het eliminativistisch fysicalisme.",
+          "gewicht": 0.75,
+          "trefwoorden": [
+            [
+              "overbodig",
+              "eliminativ"
+            ]
+          ]
+        },
+        {
+          "id": "p1",
+          "rol": "kern",
+          "tekst": "Hesslow: het concept speelt weinig rol in de behandelingssfeer (esthetische ingrepen), verzekeringssfeer (bevallingen) en rechtssfeer (ziekteverlof).",
+          "gewicht": 0.75,
+          "trefwoorden": [
+            [
+              "hesslow",
+              "esthetisch",
+              "bevalling",
+              "ziekteverlof"
+            ]
+          ]
+        },
+        {
+          "id": "p2",
+          "rol": "kern",
+          "tekst": "Probleem 1: ziekte is wel relevant, bv. wat neem je op in ICD en DSM?",
+          "gewicht": 0.75,
+          "trefwoorden": [
+            [
+              "icd",
+              "dsm"
+            ]
+          ]
+        },
+        {
+          "id": "p3",
+          "rol": "kern",
+          "tekst": "Probleem 2: innateness kan verdwijnen, maar ziekte hoort bij de folk psychology en verdwijnt niet zomaar.",
+          "gewicht": 0.75,
+          "trefwoorden": [
+            [
+              "folk",
+              "volkspsych",
+              "innateness"
+            ]
+          ]
+        }
+      ],
+      "afleiders": [
+        {
+          "tekst": "Het eliminativisme zoekt familiegelijkenissen tussen ziekten.",
+          "waarom": "Ereshefsky verwerpt ook dat."
+        },
+        {
+          "tekst": "Het eliminativisme ziet ziekte als schending van een sociale norm.",
+          "waarom": "dat is het normativisme."
+        },
+        {
+          "tekst": "Het eliminativisme is vergelijkbaar met het reductionistisch fysicalisme.",
+          "waarom": "het is vergelijkbaar met het eliminativistisch fysicalisme."
+        }
+      ],
+      "model": "Het eliminativisme, met Marc Ereshefsky als vertegenwoordiger, stelt dat ziekte een overbodig begrip is: de kerntaak van de geneeskunde is medische problemen beschrijven, verklaren en behandelen, niet ze definiëren, en artsen moeten dus geen noodzakelijke en voldoende voorwaarden of familiegelijkenissen zoeken. Het is vergelijkbaar met het eliminativistisch fysicalisme, dat de psychologie overbodig vindt. Germund Hesslow toont dat het ziekteconcept weinig rol speelt: esthetische ingrepen worden behandeld, bevallingen worden vergoed en ziekteverlof wordt toegekend op basis van een inschatting van het ongemak, zonder dat er sprake is van ziekte. Toch is ziekte in sommige contexten wel relevant, bijvoorbeeld bij de vraag wat in de ICD en de DSM hoort. Bovendien kunnen warrige wetenschappelijke begrippen zoals innateness verdwijnen, maar ziekte is een onderdeel van de folk psychology, waarmee we dagelijks elkaars gedrag verklaren, en zo'n begrip schuif je niet zomaar opzij.",
+      "concepten": [
+        "eliminativisme",
+        "ereshefsky",
+        "hesslow"
+      ],
+      "bron": "H7 › 6. Eliminativisme",
+      "z2": null,
+      "eigen": true,
+      "teControleren": false
+    },
+    {
+      "id": "fi7-es07",
+      "soort": "inzicht",
+      "vraag": "Een alzheimerpatiënt in een vroeg stadium heeft zelf weinig last. Is dat volgens het hybridisme een probleem, en hoe antwoordt Wakefield?",
+      "punten": 2,
+      "bouwstenen": [
+        {
+          "id": "kader",
+          "rol": "kader",
+          "tekst": "Hybridisme: ziekte = schadelijke disfunctie; schade is noodzakelijk.",
+          "gewicht": 0.5,
+          "trefwoorden": [
+            [
+              "schade"
+            ],
+            [
+              "disfunctie"
+            ]
+          ]
+        },
+        {
+          "id": "p1",
+          "rol": "kern",
+          "tekst": "Het lijkt een stoornis zonder schade en dus een tegenvoorbeeld: schade zou niet noodzakelijk zijn.",
+          "gewicht": 0.75,
+          "trefwoorden": [
+            [
+              "zonder schade",
+              "tegenvoorbeeld",
+              "geen schade"
+            ]
+          ]
+        },
+        {
+          "id": "p2",
+          "rol": "kern",
+          "tekst": "Wakefield: schade kan ook bij de entourage liggen; de omgeving lijdt eronder (zo ook bij psychopathie of pedofilie: slachtoffers).",
+          "gewicht": 0.75,
+          "trefwoorden": [
+            [
+              "omgeving",
+              "entourage",
+              "slachtoffer"
+            ]
+          ]
+        }
+      ],
+      "afleiders": [
+        {
+          "tekst": "Wakefield antwoordt dat disfunctie alleen volstaat.",
+          "waarom": "dat zou zijn eigen positie opgeven."
+        },
+        {
+          "tekst": "De alzheimerpatiënt toont dat dyslexie geen disfunctie is.",
+          "waarom": "dat zijn twee verschillende tegenvoorbeelden."
+        },
+        {
+          "tekst": "Wakefield zegt dat alzheimer geen ziekte is.",
+          "waarom": "hij behoudt de ziekte door schade bij de omgeving te leggen."
+        }
+      ],
+      "model": "Volgens het hybridisme van Wakefield is ziekte een schadelijke disfunctie, en zijn schade en disfunctie elk noodzakelijk. Een alzheimerpatiënt in een vroeg stadium die zelf weinig last heeft, lijkt daarom een stoornis zonder schade, en dus een tegenvoorbeeld tegen de stelling dat schade noodzakelijk is. Wakefield antwoordt dat schade niet alleen pijn of leed voor de patiënt zelf betekent, maar ook voor diens entourage: de omgeving van de alzheimerpatiënt lijdt wel degelijk. Op dezelfde manier kan hij antwoorden bij psychopathie of pedofilie, waar er slachtoffers zijn. Moeilijker wordt het bij de voetenfetisjist, die niemand schade hoeft te berokkenen.",
+      "concepten": [
+        "hybridisme",
+        "wakefield",
+        "schade-voorwaarde"
+      ],
+      "bron": "H7 › Problemen",
+      "z2": null,
+      "eigen": true,
+      "teControleren": false
+    },
+    {
+      "id": "fi7-es08",
+      "soort": "inzicht",
+      "vraag": "Wanneer disfunctioneert een orgaan? Bespreek de twee antwoorden uit de les en leg uit waarom dit probleem naar het pluralisme leidt.",
+      "punten": 2,
+      "bouwstenen": [
+        {
+          "id": "kader",
+          "rol": "kader",
+          "tekst": "Naturalisme en hybridisme hebben een criterium voor disfunctie nodig, maar organen gaan geleidelijk achteruit.",
+          "gewicht": 0.5,
+          "trefwoorden": [
+            [
+              "geleidelijk",
+              "grens"
+            ]
+          ]
+        },
+        {
+          "id": "p1",
+          "rol": "kern",
+          "tekst": "Antwoord 1: reproductief succes van de voorouders (bradycardie); die data hebben we niet, en 'gezond aantal nakomelingen' staat niet in de natuur.",
+          "gewicht": 0.5,
+          "trefwoorden": [
+            [
+              "reproduct",
+              "voorouder",
+              "bradycard"
+            ]
+          ]
+        },
+        {
+          "id": "p2",
+          "rol": "kern",
+          "tekst": "Antwoord 2: consensus in de medische praktijk (bloeddruk onder ongeveer 90/60): een afspraak.",
+          "gewicht": 0.5,
+          "trefwoorden": [
+            [
+              "consensus",
+              "afspraak",
+              "bloeddruk"
+            ]
+          ]
+        },
+        {
+          "id": "p3",
+          "rol": "kern",
+          "tekst": "Als de grens een afspraak is, heeft ziekte geen vaste natuurlijke essentie: dat is het pluralisme.",
+          "gewicht": 0.5,
+          "trefwoorden": [
+            [
+              "pluralis",
+              "essentie"
+            ]
+          ]
+        }
+      ],
+      "afleiders": [
+        {
+          "tekst": "Het antwoord is de harmful dysfunction analysis.",
+          "waarom": "die veronderstelt net een criterium voor disfunctie."
+        },
+        {
+          "tekst": "Een orgaan disfunctioneert zodra er schade is.",
+          "waarom": "schade en disfunctie zijn aparte voorwaarden."
+        },
+        {
+          "tekst": "Het probleem leidt naar het eliminativisme.",
+          "waarom": "de les zegt: dat brengt ons bij het pluralisme."
+        }
+      ],
+      "model": "Het naturalisme en het hybridisme hebben allebei een criterium nodig om te bepalen wanneer een orgaan disfunctioneert, maar organen zoals nieren of het gehoor gaan meestal geleidelijk achteruit. Een eerste antwoord kijkt naar het reproductieve succes van de voorouders: om te weten of bradycardie een ziekte is, zouden we moeten weten of voorouders met een lage hartslag minder gezonde nakomelingen kregen. Die gegevens hebben we niet, en zelfs dan moeten we nog beslissen hoeveel nakomelingen 'gezond' is, wat niet in de natuur geschreven staat. Een tweede antwoord verwijst naar consensus in de medische praktijk, zoals de grens van ongeveer 90/60 voor een te lage bloeddruk, waar in het lichaam niets bijzonders gebeurt. Als de grens een afspraak is, heeft ziekte geen vaste natuurlijke essentie, en dat brengt ons bij het pluralisme.",
+      "concepten": [
+        "disfunctie",
+        "naturalisme",
+        "pluralisme"
+      ],
+      "bron": "H7 › Problemen",
+      "z2": null,
+      "eigen": true,
+      "teControleren": false
+    }
+  ],
+  "uitspraken": [
+    {
+      "id": "fi7-u01",
+      "tekst": "Volgens het {p} is ziekte de schending van een sociale norm.",
+      "plekken": {
+        "p": {
+          "waarde": "normativisme",
+          "familie": "ziekteposities",
+          "ookJuist": []
+        }
+      },
+      "concepten": [
+        "normativisme"
+      ],
+      "bron": "H7 › 2. Normativisme"
+    },
+    {
+      "id": "fi7-u02",
+      "tekst": "Het {p} definieert ziekte als een negatieve statistische afwijking van de biologische norm.",
+      "plekken": {
+        "p": {
+          "waarde": "naturalisme",
+          "familie": "ziekteposities",
+          "ookJuist": []
+        }
+      },
+      "concepten": [
+        "naturalisme"
+      ],
+      "bron": "H7 › 3. Naturalisme"
+    },
+    {
+      "id": "fi7-u03",
+      "tekst": "Volgens het {p} zijn schade en disfunctie elk apart noodzakelijk en samen voldoende voor ziekte.",
+      "plekken": {
+        "p": {
+          "waarde": "hybridisme",
+          "familie": "ziekteposities",
+          "ookJuist": []
+        }
+      },
+      "concepten": [
+        "hybridisme"
+      ],
+      "bron": "H7 › 4. Hybridisme"
+    },
+    {
+      "id": "fi7-u04",
+      "tekst": "Het {p} beschrijft ziekte met prototypes en randgevallen.",
+      "plekken": {
+        "p": {
+          "waarde": "pluralisme",
+          "familie": "ziekteposities",
+          "ookJuist": []
+        }
+      },
+      "concepten": [
+        "pluralisme",
+        "prototype"
+      ],
+      "bron": "H7 › 5. Pluralisme"
+    },
+    {
+      "id": "fi7-u05",
+      "tekst": "Volgens het {p} is ziekte een overbodig begrip.",
+      "plekken": {
+        "p": {
+          "waarde": "eliminativisme",
+          "familie": "ziekteposities",
+          "ookJuist": []
+        }
+      },
+      "concepten": [
+        "eliminativisme"
+      ],
+      "bron": "H7 › 6. Eliminativisme"
+    },
+    {
+      "id": "fi7-u06",
+      "tekst": "Het {p} steunt op Wittgensteins familiegelijkenissen.",
+      "plekken": {
+        "p": {
+          "waarde": "pluralisme",
+          "familie": "ziekteposities",
+          "ookJuist": []
+        }
+      },
+      "concepten": [
+        "pluralisme",
+        "familiegelijkenissen"
+      ],
+      "bron": "H7 › Wittgenstein en de familiegelijkenissen"
+    },
+    {
+      "id": "fi7-u07",
+      "tekst": "{wie} omschrijft ziekte als een schadelijke disfunctie.",
+      "plekken": {
+        "wie": {
+          "waarde": "Jerome Wakefield",
+          "familie": "denkers-zorg",
+          "ookJuist": []
+        }
+      },
+      "concepten": [
+        "wakefield",
+        "hybridisme"
+      ],
+      "bron": "H7 › 4. Hybridisme"
+    },
+    {
+      "id": "fi7-u08",
+      "tekst": "{wie} is de vertegenwoordiger van het normativisme.",
+      "plekken": {
+        "wie": {
+          "waarde": "Lawrie Reznek",
+          "familie": "denkers-zorg",
+          "ookJuist": []
+        }
+      },
+      "concepten": [
+        "reznek",
+        "normativisme"
+      ],
+      "bron": "H7 › 2. Normativisme"
+    },
+    {
+      "id": "fi7-u09",
+      "tekst": "{wie} is de vertegenwoordiger van het naturalisme.",
+      "plekken": {
+        "wie": {
+          "waarde": "Christopher Boorse",
+          "familie": "denkers-zorg",
+          "ookJuist": []
+        }
+      },
+      "concepten": [
+        "boorse",
+        "naturalisme"
+      ],
+      "bron": "H7 › 3. Naturalisme"
+    },
+    {
+      "id": "fi7-u10",
+      "tekst": "{wie} verdedigt het pluralisme in The Disordered Mind.",
+      "plekken": {
+        "wie": {
+          "waarde": "George Graham",
+          "familie": "denkers-zorg",
+          "ookJuist": []
+        }
+      },
+      "concepten": [
+        "graham",
+        "pluralisme"
+      ],
+      "bron": "H7 › 5. Pluralisme"
+    },
+    {
+      "id": "fi7-u11",
+      "tekst": "{wie} vindt dat artsen niet moeten zoeken naar noodzakelijke en voldoende voorwaarden voor ziekte, en ook niet naar familiegelijkenissen.",
+      "plekken": {
+        "wie": {
+          "waarde": "Marc Ereshefsky",
+          "familie": "denkers-zorg",
+          "ookJuist": []
+        }
+      },
+      "concepten": [
+        "ereshefsky",
+        "eliminativisme"
+      ],
+      "bron": "H7 › 6. Eliminativisme"
+    },
+    {
+      "id": "fi7-u12",
+      "tekst": "Drapetomanie wordt gebruikt als argument voor het {p}.",
+      "plekken": {
+        "p": {
+          "waarde": "normativisme",
+          "familie": "ziekteposities",
+          "ookJuist": []
+        }
+      },
+      "concepten": [
+        "drapetomanie",
+        "normativisme"
+      ],
+      "bron": "H7 › Voorbeelden"
+    },
+    {
+      "id": "fi7-u13",
+      "tekst": "Het {p} is vergelijkbaar met het eliminativistisch fysicalisme uit het hoofdstuk over lichaam en geest.",
+      "plekken": {
+        "p": {
+          "waarde": "eliminativisme",
+          "familie": "ziekteposities",
+          "ookJuist": []
+        }
+      },
+      "concepten": [
+        "eliminativisme"
+      ],
+      "bron": "H7 › 6. Eliminativisme"
+    },
+    {
+      "id": "fi7-u14",
+      "tekst": "Volgens {wie} is homoseksualiteit een stoornis, omdat ze biologisch de voortplanting bemoeilijkt.",
+      "plekken": {
+        "wie": {
+          "waarde": "Christopher Boorse",
+          "familie": "denkers-zorg",
+          "ookJuist": []
+        }
+      },
+      "concepten": [
+        "boorse",
+        "naturalisme"
+      ],
+      "bron": "H7 › 3. Naturalisme"
+    },
+    {
+      "id": "fi7-u15",
+      "tekst": "Volgens {wie} speelt het concept ziekte in de behandelings-, verzekerings- en rechtssfeer weinig rol.",
+      "plekken": {
+        "wie": {
+          "waarde": "Germund Hesslow",
+          "familie": "denkers-zorg",
+          "ookJuist": [
+            "Marc Ereshefsky"
+          ]
+        }
+      },
+      "concepten": [
+        "hesslow",
+        "eliminativisme"
+      ],
+      "bron": "H7 › Voorbeelden: het ziekteconcept speelt weinig rol"
+    },
+    {
+      "id": "fi7-u16",
+      "tekst": "Wakefield vindt {n} voorwaarden elk apart noodzakelijk voor ziekte.",
+      "plekken": {
+        "n": {
+          "waarde": "twee",
+          "familie": "getallen",
+          "ookJuist": []
+        }
+      },
+      "concepten": [
+        "hybridisme",
+        "wakefield"
+      ],
+      "bron": "H7 › 4. Hybridisme"
+    }
+  ]
+}

@@ -28,6 +28,12 @@ export type Pagina = {
   alleenStart?: boolean;
 };
 
+export type Opleiding = "geneeskunde" | "tandheelkunde";
+export const OPLEIDINGEN: { id: Opleiding; naam: string }[] = [
+  { id: "geneeskunde", naam: "Geneeskunde" },
+  { id: "tandheelkunde", naam: "Tandheelkunde" },
+];
+
 export type VakInfo = {
   id: Vak;
   naam: string;
@@ -39,6 +45,8 @@ export type VakInfo = {
   uitleg: string;
   /** alleen vermeld voor vakken buiten de eerste bachelor */
   jaar?: string;
+  /** ontbreekt = geneeskunde; een tandheelkundevak = `opleiding: "tandheelkunde", jaar: "1e bachelor"` */
+  opleiding?: Opleiding;
   sessie: string;
   paginas: Pagina[];
 };
@@ -241,10 +249,32 @@ export const VAKKEN: VakInfo[] = [
       rapport("/spijs/rapport"),
     ],
   },
+  {
+    id: "filosofie", naam: "Antropologische thema's uit de hedendaagse filosofie", kort: "Filosofie", icon: "Lightbulb", basis: "/filo", sessie: "/filo",
+    jaar: "1e bachelor", opleiding: "tandheelkunde",
+    uitleg: "Wetenschap en zorg: begrippen, stellingen en essays",
+    // fase 1: alleen Start, Lezen en Grote lijn; de andere pagina's volgen in latere fases
+    paginas: [
+      start("/filo"),
+      lezen("/filo"), groteLijn("/filo"),
+    ],
+  },
 ];
 
 export const JAREN = ["1e bachelor", "2e bachelor", "3e bachelor"];
 export const jaarVan = (v: VakInfo) => v.jaar ?? "1e bachelor";
+export const opleidingVan = (v: VakInfo): Opleiding => v.opleiding ?? "geneeskunde";
+export const opleidingNaam = (o: Opleiding) => OPLEIDINGEN.find((x) => x.id === o)!.naam;
+/** "Geneeskunde · 1e bachelor" */
+export const groepNaam = (v: VakInfo) => `${opleidingNaam(opleidingVan(v))} · ${jaarVan(v)}`;
+
+export type VakGroep = { sleutel: string; opleiding: Opleiding; jaar: string; naam: string; vakken: VakInfo[] };
+/** Vakken per opleiding en dan per jaar, in de volgorde van OPLEIDINGEN en JAREN; lege groepen vallen weg. */
+export function groepeer(lijst: VakInfo[]): VakGroep[] {
+  return OPLEIDINGEN.flatMap((o) =>
+    JAREN.map((jaar) => ({ sleutel: `${o.id}|${jaar}`, opleiding: o.id, jaar, naam: `${o.naam} · ${jaar}`, vakken: lijst.filter((v) => opleidingVan(v) === o.id && jaarVan(v) === jaar) })),
+  ).filter((g) => g.vakken.length > 0);
+}
 export const vakInfo = (id: Vak) => VAKKEN.find((v) => v.id === id)!;
 
 /** De pagina's die je mag zien (de labeleditors bestaan alleen in `npm run dev`). */

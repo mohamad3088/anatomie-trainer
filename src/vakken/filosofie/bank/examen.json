@@ -1,0 +1,274 @@
+{
+  "zittingen": [
+    {
+      "code": "vb2026",
+      "naam": "Voorbeeldexamen van de prof (les 12, december 2026)",
+      "bron": "Toledo, les 12"
+    }
+  ],
+  "vragen": [
+    {
+      "zitting": "vb2026",
+      "nr": 1,
+      "vorm": "invul",
+      "verwijst": "metafysica",
+      "tekst": "De filosofische subdiscipline die zich bezighoudt met vragen over wat het betekent te bestaan, is de …",
+      "antwoord": "metafysica",
+      "varianten": [
+        "ontologie"
+      ],
+      "woorden": 1,
+      "uitleg": "In deze inleidende cursus maakt de prof geen onderscheid tussen metafysica en ontologie; beide zijn goed.",
+      "hoofdstuk": "FI1",
+      "concepten": [
+        "metafysica"
+      ],
+      "bron": "H1 › De vier klassieke deeldomeinen",
+      "z2": "A1"
+    },
+    {
+      "zitting": "vb2026",
+      "nr": 2,
+      "vorm": "invul",
+      "verwijst": "reductionistisch-fysicalisme",
+      "tekst": "De hedendaagse filosofische opvatting dat mentale fenomenen wel bestaan, maar dat ze geheel overeenkomen met gebeurtenissen in de hersenen, heet … …",
+      "antwoord": "reductionistisch fysicalisme",
+      "varianten": [],
+      "woorden": 2,
+      "uitleg": "De gematigde, moderne vorm van materialisme. Het eliminativistisch fysicalisme zegt dat mentale fenomenen niet bestaan.",
+      "hoofdstuk": "FI3",
+      "concepten": [
+        "reductionistisch-fysicalisme",
+        "eliminativistisch-fysicalisme"
+      ],
+      "bron": "H3 › Reductionistisch fysicalisme (gematigd)",
+      "z2": "A2"
+    },
+    {
+      "zitting": "vb2026",
+      "nr": 3,
+      "vorm": "invul",
+      "verwijst": "wetenschappelijk-realisme",
+      "tekst": "De opvatting dat de wetenschappen de wereld beschrijven zoals ze is, staat in de filosofie bekend als … …",
+      "antwoord": "wetenschappelijk realisme",
+      "varianten": [],
+      "woorden": 2,
+      "uitleg": "Het tegenargument is de pessimistische meta-inductie (Laudan).",
+      "hoofdstuk": "FI6",
+      "concepten": [
+        "wetenschappelijk-realisme",
+        "pessimistische-meta-inductie"
+      ],
+      "bron": "H6 › Wetenschappelijk realisme en de pessimistische meta-inductie",
+      "z2": "A3"
+    },
+    {
+      "zitting": "vb2026",
+      "nr": 4,
+      "vorm": "invul",
+      "verwijst": "pluralisme",
+      "tekst": "De stroming die stelt dat ziekte geen vaste essentie heeft, heet …",
+      "antwoord": "pluralisme",
+      "varianten": [],
+      "woorden": 1,
+      "uitleg": "Normativisme, naturalisme en hybridisme kiezen één of een combinatie van de twee voorwaarden (schade, disfunctie); het pluralisme zegt dat er geen essentie is, enkel familiegelijkenissen.",
+      "hoofdstuk": "FI7",
+      "concepten": [
+        "pluralisme",
+        "familiegelijkenissen"
+      ],
+      "bron": "H7 › 5. Pluralisme",
+      "z2": "A4"
+    },
+    {
+      "zitting": "vb2026",
+      "nr": 5,
+      "vorm": "invul",
+      "verwijst": "technologieneutraliteit",
+      "tekst": "De stelling dat wapens of robots zelf volkomen amoreel (op zich noch goed noch slecht) zijn, heet …",
+      "antwoord": "technologieneutraliteit",
+      "varianten": [],
+      "woorden": 1,
+      "uitleg": "Staat op het einde van de les over verbetering; het hoofdstuk is er geen pleidooi voor.",
+      "hoofdstuk": "FI9",
+      "concepten": [
+        "technologieneutraliteit"
+      ],
+      "bron": "H9 › Technologieneutraliteit",
+      "z2": "A5"
+    },
+    {
+      "zitting": "vb2026",
+      "nr": 6,
+      "vorm": "invul",
+      "verwijst": "validisme",
+      "tekst": "Discriminatie of stigmatisering van personen met een mentale of fysieke beperking heet …",
+      "antwoord": "validisme",
+      "varianten": [
+        "ableism"
+      ],
+      "woorden": 1,
+      "uitleg": "Engels: ableism. Vergelijk met racisme voor etnische afkomst.",
+      "hoofdstuk": "FI10",
+      "concepten": [
+        "validisme"
+      ],
+      "bron": "H10 › 2. Twee modellen van disability",
+      "z2": "A6"
+    },
+    {
+      "zitting": "vb2026",
+      "nr": 7,
+      "vorm": "essay",
+      "verwijst": null,
+      "punten": 3,
+      "tekst": "Welke drie problemen zijn verbonden met Karl Poppers opvatting over het onderscheid tussen wetenschap en pseudowetenschap?",
+      "antwoord": "Te drastisch (te streng), tegenintuïtief, en niet in overeenstemming met de wetenschappelijke praktijk. Begin bij het criterium zelf, daarna de drie problemen.",
+      "model": "Poppers demarcatiecriterium is falsifieerbaarheid: uitspraken zijn wetenschappelijk wanneer ze kunnen weerlegd worden, en daarom moeten wetenschappers actief zoeken naar de weerlegging van hun theorieën. Een eerste probleem is dat die opvatting te drastisch of te streng is. Er kunnen altijd problemen optreden bij een experiment of bij de waarneming ervan, die de theorie niet echt weerleggen: niet elke schijnbare weerlegging is een echte weerlegging. Bovendien kunnen er ad-hochypothesen ingevoerd worden om falsificaties op te vangen. Een tweede probleem is dat de opvatting tegenintuïtief is: sommige niet-wetenschappelijke uitspraken, zoals astrologische voorspellingen, zijn wel weerlegbaar of al weerlegd, terwijl bepaalde uitspraken die we wél als wetenschappelijk beschouwen, zoals biomedische voorspellingen, zich maar moeilijk laten weerleggen. Een derde probleem is dat de opvatting niet strookt met de wetenschappelijke praktijk: wetenschappers zoeken vaker naar bevestiging dan naar weerlegging van hun theorie, en sommigen houden zelfs dogmatisch vast aan hun opvatting.",
+      "hoofdstuk": "FI5",
+      "concepten": [
+        "popper",
+        "falsifieerbaarheid",
+        "drie-problemen-popper"
+      ],
+      "bron": "H5 › Drie problemen met Poppers criterium",
+      "z2": "A7"
+    },
+    {
+      "zitting": "vb2026",
+      "nr": 8,
+      "vorm": "essay",
+      "verwijst": null,
+      "punten": 3,
+      "tekst": "Welke componenten zitten er vervat in het complexe proces van stigmatisering?",
+      "antwoord": "Stereotypes, vooroordelen en discriminatie, telkens met een voorbeeld.",
+      "model": "Er zijn drie componenten. Ten eerste heeft stigmatisering te maken met stereotypes: negatieve, veralgemenende overtuigingen over bepaalde mensen. Mensen met een depressie worden bijvoorbeeld weggezet als zwakkelingen, mensen met een psychose als \"gek\". Ten tweede gaat het om vooroordelen: meningen die hevige negatieve emoties veroorzaken tegenover die mensen. Op vermeende zwakkelingen wordt men snel kwaad, voor vermeende gekken is men bang. Ten derde gaat het om discriminatie: bepaalde mensen worden doelbewust benadeeld. Mensen met een depressie worden sneller ontslagen of minder makkelijk aangenomen, en mensen met een psychose botsen op wantrouwen van hun omgeving of van instanties.",
+      "hoofdstuk": "FI8",
+      "concepten": [
+        "stigmatisering"
+      ],
+      "bron": "H8 › Nadelen",
+      "z2": "A8"
+    },
+    {
+      "zitting": "vb2026",
+      "nr": 9,
+      "vorm": "essay",
+      "verwijst": null,
+      "punten": 2,
+      "tekst": "Zouden Thomas van Aquino en Thomas Nagel fetisjisme als pervers omschrijven? Leg uit.",
+      "antwoord": "Ja, allebei, maar op grond van een verschillend criterium (inzichtsvraag).",
+      "model": "Fetisjisme is een aandoening waarbij seksuele lustgevoelens worden opgewekt door voorwerpen die met het seksuele niet of slechts indirect verband houden (bv. voetfetisjisme). Zowel volgens Thomas van Aquino als volgens Thomas Nagel is fetisjisme een perversie, maar om verschillende redenen. Thomas van Aquino gebruikt een fysiologisch criterium: menselijke daden zijn pervers als ze afwijken van een biologische norm, het gebruik van de geslachtsorganen gericht op voortplanting. Nagel gebruikt een psychologisch criterium: niet de daden, maar de verlangens naar andere personen (of delen van personen) zijn pervers als ze afwijken van de norm van een gelaagd intermenselijk bewustzijn, de multi-level interpersonal awareness. De fetisjist blijft op het eerste niveau steken, want een voorwerp kan het verlangen niet beantwoorden.",
+      "hoofdstuk": "FI11",
+      "concepten": [
+        "fetisjisme",
+        "thomas-van-aquino",
+        "nagel-perversie"
+      ],
+      "bron": "H11 › Thomas Nagel: een psychologisch criterium (\"Sexual Perversion\", 1969)",
+      "z2": "A9"
+    },
+    {
+      "zitting": "vb2026",
+      "nr": 10,
+      "vorm": "stelling",
+      "verwijst": null,
+      "tekst": "Artefacten hebben doeloorzaken.",
+      "juist": true,
+      "reden": "Artefacten zijn door mensen gemaakt en komen dus tot stand met een bepaald doel voor ogen: een tafel wordt door de meubelmaker eerst uitgedacht om aan te eten, te schrijven of te lezen.",
+      "hoofdstuk": "FI2",
+      "concepten": [
+        "vieroorzakenleer",
+        "teleologie"
+      ],
+      "bron": "H2 › Doeloorzaken tegenover mechanische oorzaken: de vieroorzakenleer van Aristoteles",
+      "z2": "A10"
+    },
+    {
+      "zitting": "vb2026",
+      "nr": 11,
+      "vorm": "stelling",
+      "verwijst": null,
+      "tekst": "Volgens Thomas Nagel zal de wetenschap ons vroeg of laat kunnen vertellen hoe het is om een vleermuis te zijn.",
+      "juist": false,
+      "foutWoord": "zal de wetenschap ons vroeg of laat kunnen vertellen",
+      "correct": "kan de wetenschap ons nooit vertellen",
+      "reden": "Volgens Nagel kan de wetenschap dat nooit, omdat het wetenschappelijke derdepersoonsperspectief (God's eye view) fundamenteel verschilt van het subjectieve eerstepersoonsperspectief van de beleving.",
+      "hoofdstuk": "FI3",
+      "concepten": [
+        "nagel-vleermuis",
+        "qualia"
+      ],
+      "bron": "H3 › Qualia: het sterkste argument voor het eigenschapsdualisme",
+      "z2": "A11"
+    },
+    {
+      "zitting": "vb2026",
+      "nr": 12,
+      "vorm": "stelling",
+      "verwijst": null,
+      "tekst": "Volgens Martin Heidegger is onsterfelijkheid niet alleen onwenselijk, maar ook onmenselijk.",
+      "juist": true,
+      "reden": "Heidegger definieert mens-zijn als zijn-tot-de-dood: sterfelijkheid is niet alleen het einde, maar ook de voorwaarde voor alle menselijke mogelijkheden, de horizon waartegen onze keuzes ertoe doen.",
+      "hoofdstuk": "FI4",
+      "concepten": [
+        "heidegger",
+        "zijn-tot-de-dood"
+      ],
+      "bron": "H4 › Probleem 2: eeuwig leven is onmenselijk (Martin Heidegger)",
+      "z2": "A12"
+    },
+    {
+      "zitting": "vb2026",
+      "nr": 13,
+      "vorm": "stelling",
+      "verwijst": null,
+      "tekst": "In het debat over het concept ziekte zijn normativisten van mening dat het concept in kwestie geen enkele meerwaarde heeft in de gezondheidszorg.",
+      "juist": false,
+      "foutWoord": "normativisten",
+      "correct": "eliminativisten",
+      "reden": "Normativisten bepalen ziekte uitsluitend op grond van de schadevoorwaarde, maar vinden het concept wel nuttig; het zijn de eliminativisten die vinden dat het geen meerwaarde heeft.",
+      "hoofdstuk": "FI7",
+      "concepten": [
+        "normativisme",
+        "eliminativisme"
+      ],
+      "bron": "H7 › 2. Normativisme",
+      "z2": "A13"
+    },
+    {
+      "zitting": "vb2026",
+      "nr": 14,
+      "vorm": "stelling",
+      "verwijst": null,
+      "tekst": "Het gebruik van sensoren die biologische signalen van topsporters meten tijdens hun trainingen, is een voorbeeld van human enhancement.",
+      "juist": false,
+      "foutWoord": "een voorbeeld",
+      "correct": "geen voorbeeld",
+      "reden": "Human enhancement betekent dat gezonde mensen technieken gebruiken die hun capaciteiten verbeteren; sensoren verbeteren niets, ze geven enkel informatie over die capaciteiten.",
+      "hoofdstuk": "FI9",
+      "concepten": [
+        "verbetering",
+        "therapie"
+      ],
+      "bron": "H9 › Therapie en verbetering",
+      "z2": "A14"
+    },
+    {
+      "zitting": "vb2026",
+      "nr": 15,
+      "vorm": "stelling",
+      "verwijst": null,
+      "tekst": "Een van de betekenissen van de uitspraak dat handicap een sociale constructie is, is dat de categorie \"handicap\" er helemaal anders had kunnen uitzien.",
+      "juist": true,
+      "reden": "Aanhangers van het sociale model wijzen op de vermijdbaarheid of het arbitraire karakter van de manier waarop de samenleving handicap begrijpt: het had er anders kunnen uitzien.",
+      "hoofdstuk": "FI10",
+      "concepten": [
+        "sociaalconstructivisme",
+        "sociaal-model"
+      ],
+      "bron": "H10 › 1. Waarom beweren mensen dat?",
+      "z2": "A15"
+    }
+  ]
+}

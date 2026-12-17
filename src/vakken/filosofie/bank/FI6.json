@@ -1,0 +1,2207 @@
+{
+  "hoofdstuk": "FI6",
+  "begrippen": [
+    {
+      "id": "observatie",
+      "begrip": "observatie",
+      "varianten": [],
+      "lijst": true,
+      "woorden": 1,
+      "familie": null,
+      "omschrijving": "zintuiglijke waarneming; de kern van het empirisme",
+      "zinnen": [
+        {
+          "soort": "definitie",
+          "tekst": "Zintuiglijke waarneming als bron van betrouwbare kennis heet ___; ze vormt de kern van het empirisme van Hume.",
+          "bron": "H6 › Betrouwbare kennis"
+        },
+        {
+          "soort": "context",
+          "tekst": "Onze intuïtie zegt dat een ___ gewoon een ontmoeting is tussen de zintuigen en de wereld; Thomas Kuhn noemt die intuïtie naïef.",
+          "bron": "H6 › Is observatie onafhankelijk van theorie?"
+        },
+        {
+          "soort": "voorbeeld",
+          "tekst": "Het tweede problematische demarcatiecriterium zegt dat pseudowetenschap niet op ___ steunt, maar ook de zwaartekracht zie je niet.",
+          "bron": "H5 › II. Pseudowetenschap = geen observatie"
+        }
+      ],
+      "concepten": [
+        "observatie",
+        "hume"
+      ],
+      "bron": "H6 › Betrouwbare kennis",
+      "teControleren": false
+    },
+    {
+      "id": "causaliteit",
+      "begrip": "causaliteit",
+      "varianten": [
+        "oorzakelijkheid"
+      ],
+      "lijst": true,
+      "woorden": 1,
+      "familie": null,
+      "omschrijving": "oorzakelijkheid: een asymmetrisch verband waarbij het ene het andere teweegbrengt; oorzaak en gevolg zijn niet om te wisselen",
+      "zinnen": [
+        {
+          "soort": "definitie",
+          "tekst": "Een asymmetrisch verband waarbij het ene het andere teweegbrengt en je de twee niet kunt omwisselen, heet ___.",
+          "bron": "H6 › Correlatie en oorzakelijkheid"
+        },
+        {
+          "soort": "wie",
+          "tekst": "Volgens Hume is ___ een sterk geloof, geen zekerheid: het verband zelf zien we niet, we projecteren het in de dingen.",
+          "bron": "H6 › Het probleem van de causaliteit"
+        },
+        {
+          "soort": "context",
+          "tekst": "Correlatie plus een vaste volgorde in de tijd is nog geen ___, want er kan altijd een derde variabele Z zijn die beide teweegbrengt.",
+          "bron": "H6 › Correlatie en oorzakelijkheid"
+        }
+      ],
+      "concepten": [
+        "causaliteit",
+        "hume",
+        "correlatie"
+      ],
+      "bron": "H6 › Correlatie en oorzakelijkheid",
+      "teControleren": false
+    },
+    {
+      "id": "correlatie",
+      "begrip": "correlatie",
+      "varianten": [],
+      "lijst": true,
+      "woorden": 1,
+      "familie": null,
+      "omschrijving": "een proportioneel, symmetrisch verband tussen X en Y: neemt het ene toe, dan ook het andere",
+      "zinnen": [
+        {
+          "soort": "definitie",
+          "tekst": "Een proportioneel en symmetrisch verband tussen X en Y (neemt het ene toe, dan ook het andere) heet ___.",
+          "bron": "H6 › Correlatie en oorzakelijkheid"
+        },
+        {
+          "soort": "voorbeeld",
+          "tekst": "Dat in de zomer meer ijsjes verkocht worden en er meer kwallen op het strand liggen, is een voorbeeld van ___ zonder causaliteit.",
+          "bron": "H6 › Correlatie en oorzakelijkheid"
+        },
+        {
+          "soort": "context",
+          "tekst": "Het kraaien van de haan en het luiden van de kerkklokken bij dageraad tonen een ___, maar de haan is niet de oorzaak.",
+          "bron": "H6 › Correlatie en oorzakelijkheid"
+        }
+      ],
+      "concepten": [
+        "correlatie",
+        "causaliteit"
+      ],
+      "bron": "H6 › Correlatie en oorzakelijkheid",
+      "teControleren": false
+    },
+    {
+      "id": "constante-conjunctie",
+      "begrip": "constante conjunctie",
+      "varianten": [],
+      "lijst": true,
+      "woorden": 2,
+      "familie": "hume-voorwaarden",
+      "omschrijving": "Humes eerste voorwaarde: X is universeel verbonden met Y; ze komen altijd samen voor",
+      "zinnen": [
+        {
+          "soort": "definitie",
+          "tekst": "Humes voorwaarde dat X universeel verbonden is met Y, zodat ze altijd samen voorkomen, heet ___.",
+          "bron": "H6 › Humes analyse van causaliteit"
+        },
+        {
+          "soort": "voorbeeld",
+          "tekst": "Dat roken longkanker veroorzaakt terwijl niet elke roker longkanker krijgt, toont dat ___ geen noodzakelijke voorwaarde is voor causaliteit.",
+          "bron": "H6 › Humes analyse van causaliteit"
+        },
+        {
+          "soort": "context",
+          "tekst": "Telkens de keu stoot, rolt de biljartbal: dat illustreert Humes voorwaarde van ___.",
+          "bron": "H6 › Humes analyse van causaliteit"
+        }
+      ],
+      "concepten": [
+        "constante-conjunctie",
+        "hume",
+        "causaliteit"
+      ],
+      "bron": "H6 › Humes analyse van causaliteit",
+      "teControleren": false
+    },
+    {
+      "id": "temporele-prioriteit",
+      "begrip": "temporele prioriteit",
+      "varianten": [],
+      "lijst": true,
+      "woorden": 2,
+      "familie": "hume-voorwaarden",
+      "omschrijving": "Humes tweede voorwaarde: de oorzaak X gaat vooraf aan het gevolg Y",
+      "zinnen": [
+        {
+          "soort": "definitie",
+          "tekst": "Humes voorwaarde dat de oorzaak voorafgaat aan het gevolg, heet ___.",
+          "bron": "H6 › Humes analyse van causaliteit"
+        },
+        {
+          "soort": "voorbeeld",
+          "tekst": "Kants voorbeeld van een zware bal die een kuil maakt in een kussen toont dat ___ geen noodzakelijke voorwaarde is: oorzaak en gevolg zijn gelijktijdig.",
+          "bron": "H6 › Humes analyse van causaliteit"
+        },
+        {
+          "soort": "context",
+          "tekst": "Bij de biljartbal is er eerst de stoot en dan het rollen: Humes voorwaarde van ___.",
+          "bron": "H6 › Humes analyse van causaliteit"
+        }
+      ],
+      "concepten": [
+        "temporele-prioriteit",
+        "hume",
+        "causaliteit"
+      ],
+      "bron": "H6 › Humes analyse van causaliteit",
+      "teControleren": false
+    },
+    {
+      "id": "contiguiteit",
+      "begrip": "contiguïteit",
+      "varianten": [],
+      "lijst": true,
+      "woorden": 1,
+      "familie": "hume-voorwaarden",
+      "omschrijving": "Humes derde voorwaarde: X en Y zijn spatio-temporeel aangrenzend (dicht bij elkaar in ruimte en tijd)",
+      "zinnen": [
+        {
+          "soort": "definitie",
+          "tekst": "Humes voorwaarde dat oorzaak en gevolg spatio-temporeel aangrenzend zijn, heet ___.",
+          "bron": "H6 › Humes analyse van causaliteit"
+        },
+        {
+          "soort": "voorbeeld",
+          "tekst": "Een trauma in de kindertijd kan vele jaren later een psychische stoornis veroorzaken; dat toont dat ___ geen noodzakelijke voorwaarde is.",
+          "bron": "H6 › Humes analyse van causaliteit"
+        },
+        {
+          "soort": "context",
+          "tekst": "Verwar ___ (aangrenzendheid) niet met continuïteit (ononderbroken voortgang).",
+          "bron": "H6 › Humes analyse van causaliteit"
+        }
+      ],
+      "concepten": [
+        "contiguiteit",
+        "hume",
+        "causaliteit"
+      ],
+      "bron": "H6 › Humes analyse van causaliteit",
+      "teControleren": false
+    },
+    {
+      "id": "deductie",
+      "begrip": "deductie",
+      "varianten": [],
+      "lijst": true,
+      "woorden": 1,
+      "familie": null,
+      "omschrijving": "redenering van het algemene naar het concrete: zekere conclusie, maar triviaal (weinig nieuwe informatie)",
+      "zinnen": [
+        {
+          "soort": "definitie",
+          "tekst": "Een redenering van het algemene naar het concrete, die zekerheid geeft over de conclusie maar weinig nieuwe informatie oplevert, heet ___.",
+          "bron": "H6 › Deductie en inductie"
+        },
+        {
+          "soort": "voorbeeld",
+          "tekst": "'Alle mensen zijn sterfelijk; Socrates is een mens; dus Socrates is sterfelijk' is een voorbeeld van ___.",
+          "bron": "H6 › Deductie en inductie"
+        },
+        {
+          "soort": "wie",
+          "tekst": "Falsificatie werkt volgens Popper via ___: uit 'sommige bonen uit de zak zijn niet wit' volgt met zekerheid dat niet alle bonen wit zijn.",
+          "bron": "H6 › Poppers oplossing: hypothesen en falsificatie"
+        }
+      ],
+      "concepten": [
+        "deductie",
+        "inductie"
+      ],
+      "bron": "H6 › Deductie en inductie",
+      "teControleren": false
+    },
+    {
+      "id": "inductie",
+      "begrip": "inductie",
+      "varianten": [],
+      "lijst": true,
+      "woorden": 1,
+      "familie": null,
+      "omschrijving": "redenering van het concrete naar het algemene: levert nieuwe informatie op, maar geen zekerheid",
+      "zinnen": [
+        {
+          "soort": "definitie",
+          "tekst": "Een redenering van het concrete naar het algemene, die nieuwe informatie oplevert maar geen zekerheid, heet ___.",
+          "bron": "H6 › Deductie en inductie"
+        },
+        {
+          "soort": "voorbeeld",
+          "tekst": "'Deze bonen komen uit de zak; deze bonen zijn wit; dus alle bonen uit de zak zijn wit' is in het voorbeeld van Peirce een ___.",
+          "bron": "H6 › Deductie en inductie"
+        },
+        {
+          "soort": "context",
+          "tekst": "Wie verwacht dat de prof de vijfde week te laat komt omdat hij al vier weken te laat kwam, redeneert via ___.",
+          "bron": "H6 › Het probleem van inductie"
+        }
+      ],
+      "concepten": [
+        "inductie",
+        "deductie",
+        "hume"
+      ],
+      "bron": "H6 › Deductie en inductie",
+      "teControleren": false
+    },
+    {
+      "id": "probleem-van-inductie",
+      "begrip": "probleem van inductie",
+      "varianten": [],
+      "lijst": true,
+      "woorden": 3,
+      "familie": null,
+      "omschrijving": "het besluiten van vele gevallen naar een algemene wet geeft nooit zekerheid, en elke verdediging daarvan is circulair",
+      "zinnen": [
+        {
+          "soort": "definitie",
+          "tekst": "Dat besluiten van een eindig aantal gevallen naar een algemene wet nooit zekerheid geeft, en dat elke verdediging daarvan circulair is, heet het ___.",
+          "bron": "H6 › Het probleem van inductie"
+        },
+        {
+          "soort": "wie",
+          "tekst": "Ook als we ons beperken tot universaliteit (constante conjunctie) blijft Hume twijfelen, door het ___.",
+          "bron": "H6 › Het probleem van de causaliteit"
+        },
+        {
+          "soort": "context",
+          "tekst": "Wie zegt 'het is altijd betrouwbaar gebleken, dus het zal dat altijd zijn', rechtvaardigt circulair en ontsnapt niet aan het ___.",
+          "bron": "H6 › Het probleem van inductie"
+        }
+      ],
+      "concepten": [
+        "probleem-van-inductie",
+        "inductie",
+        "hume"
+      ],
+      "bron": "H6 › Het probleem van inductie",
+      "teControleren": false
+    },
+    {
+      "id": "theoriegeladen-observaties",
+      "begrip": "theoriegeladen observaties",
+      "varianten": [],
+      "lijst": true,
+      "woorden": 2,
+      "familie": "observatie-problemen",
+      "omschrijving": "de invloed van theorie op waarneming: theorieën sturen onze interesse en wat we zien vraagt interpretatie",
+      "zinnen": [
+        {
+          "soort": "definitie",
+          "tekst": "Dat denkkaders en verwachtingen mee bepalen wat en hoe we waarnemen, heet ___.",
+          "bron": "H6 › I. Theoriegeladen observaties"
+        },
+        {
+          "soort": "voorbeeld",
+          "tekst": "Een botbreuk op een RX-foto zie je alleen als je medisch geschoold bent: een voorbeeld van ___.",
+          "bron": "H6 › I. Theoriegeladen observaties"
+        },
+        {
+          "soort": "context",
+          "tekst": "Het verband tussen tandbederf en hartfalen zie je pas als je het al vermoedt; het handboek geeft dat als voorbeeld van ___.",
+          "bron": "H6 › I. Theoriegeladen observaties"
+        },
+        {
+          "soort": "wie",
+          "tekst": "Paul Feyerabend illustreert ___ met het ambigue beeld waarin je een jonge of een oude vrouw ziet.",
+          "bron": "H6 › I. Theoriegeladen observaties"
+        }
+      ],
+      "concepten": [
+        "theoriegeladen-observaties",
+        "feyerabend",
+        "kuhn"
+      ],
+      "bron": "H6 › I. Theoriegeladen observaties",
+      "teControleren": false
+    },
+    {
+      "id": "onderdeterminering-van-de-theorie",
+      "begrip": "onderdeterminering van de theorie",
+      "varianten": [],
+      "lijst": true,
+      "woorden": 4,
+      "familie": "observatie-problemen",
+      "omschrijving": "de waarnemingen volstaan niet om één verklaring vast te leggen: dezelfde observaties laten verschillende verklaringen toe",
+      "zinnen": [
+        {
+          "soort": "definitie",
+          "tekst": "Dat dezelfde waarnemingen altijd verschillende verklaringen toelaten, heet de ___.",
+          "bron": "H6 › II. Onderdeterminering van de theorie"
+        },
+        {
+          "soort": "voorbeeld",
+          "tekst": "Dat de newtoniaanse en de einsteiniaanse fysica veel voorspellingen delen, illustreert de ___.",
+          "bron": "H6 › II. Onderdeterminering van de theorie"
+        },
+        {
+          "soort": "context",
+          "tekst": "De ___ werkt in de richting van de waarnemingen naar de verklaring; ze is de keerzijde van het probleem dat denkkaders onze waarneming sturen.",
+          "bron": "H6 › II. Onderdeterminering van de theorie"
+        }
+      ],
+      "concepten": [
+        "onderdeterminering-van-de-theorie",
+        "inductie"
+      ],
+      "bron": "H6 › II. Onderdeterminering van de theorie",
+      "teControleren": false
+    },
+    {
+      "id": "wetenschappelijk-realisme",
+      "begrip": "wetenschappelijk realisme",
+      "varianten": [],
+      "lijst": true,
+      "woorden": 2,
+      "familie": null,
+      "omschrijving": "de opvatting dat de wetenschap de werkelijkheid beschrijft zoals die echt is; verklaart het succes van de wetenschap",
+      "zinnen": [
+        {
+          "soort": "definitie",
+          "tekst": "De opvatting dat de wetenschappen de wereld beschrijven zoals ze is, staat in de filosofie bekend als ___.",
+          "bron": "H6 › Wetenschappelijk realisme en de pessimistische meta-inductie"
+        },
+        {
+          "soort": "context",
+          "tekst": "De meeste onderzoekers liggen niet wakker van onderdeterminering omdat ze het ___ aanhangen: hun theorieën beschrijven de werkelijkheid zoals die echt is.",
+          "bron": "H6 › Wetenschappelijk realisme en de pessimistische meta-inductie"
+        },
+        {
+          "soort": "wie",
+          "tekst": "Larry Laudan is een criticus van het ___; hij werpt er de pessimistische meta-inductie tegen op.",
+          "bron": "H6 › Wetenschappelijk realisme en de pessimistische meta-inductie"
+        }
+      ],
+      "concepten": [
+        "wetenschappelijk-realisme",
+        "laudan"
+      ],
+      "bron": "H6 › Wetenschappelijk realisme en de pessimistische meta-inductie",
+      "teControleren": true,
+      "twijfel": "de eerste zin is de letterlijke voorbeeldexamenvraag A3 en bevat 'wetenschappen' (zelfde stam als het antwoord); bewust zo gelaten"
+    },
+    {
+      "id": "pessimistische-meta-inductie",
+      "begrip": "pessimistische meta-inductie",
+      "varianten": [],
+      "lijst": true,
+      "woorden": 2,
+      "familie": null,
+      "omschrijving": "Laudans argument: succesvolle theorieën werden vroeger vaak weerlegd, dus ook onze huidige theorieën zijn wellicht verkeerd",
+      "zinnen": [
+        {
+          "soort": "definitie",
+          "tekst": "De redenering van Larry Laudan dat, omdat succesvolle theorieën in het verleden vaak weerlegd werden, ook onze huidige theorieën wellicht verkeerd zijn, heet de ___.",
+          "bron": "H6 › Wetenschappelijk realisme en de pessimistische meta-inductie"
+        },
+        {
+          "soort": "context",
+          "tekst": "Het argument tegen het wetenschappelijk realisme dat het vertrouwen in onze huidige theorieën ondermijnt met hun eigen redeneerwijze, heet de ___.",
+          "bron": "H6 › Wetenschappelijk realisme en de pessimistische meta-inductie"
+        }
+      ],
+      "concepten": [
+        "pessimistische-meta-inductie",
+        "laudan",
+        "wetenschappelijk-realisme"
+      ],
+      "bron": "H6 › Wetenschappelijk realisme en de pessimistische meta-inductie",
+      "teControleren": false
+    },
+    {
+      "id": "humoraaltheorie",
+      "begrip": "humoraaltheorie",
+      "varianten": [],
+      "lijst": true,
+      "woorden": 1,
+      "familie": null,
+      "omschrijving": "de leer van de vier lichaamsvochten (bloed, gele gal, zwarte gal, slijm); vroeger de unificerende theorie van de geneeskunde",
+      "zinnen": [
+        {
+          "soort": "definitie",
+          "tekst": "De leer van de vier lichaamsvochten, waarin gezondheid evenwicht betekent, heet de ___.",
+          "bron": "H6 › De humoraaltheorie"
+        },
+        {
+          "soort": "voorbeeld",
+          "tekst": "Een sanguinisch, cholerisch, melancholisch of flegmatisch temperament verklaarde men vroeger met de ___.",
+          "bron": "H6 › De humoraaltheorie"
+        },
+        {
+          "soort": "context",
+          "tekst": "In oudheid en middeleeuwen was de ___ de unificerende verklaring van de geneeskunde; zoiets bestaat vandaag niet meer.",
+          "bron": "H6 › Reële successen"
+        }
+      ],
+      "concepten": [
+        "humoraaltheorie"
+      ],
+      "bron": "H6 › De humoraaltheorie",
+      "teControleren": false
+    },
+    {
+      "id": "randomized-controlled-trials",
+      "begrip": "Randomized Controlled Trials",
+      "varianten": [],
+      "lijst": true,
+      "woorden": 3,
+      "familie": null,
+      "omschrijving": "onderzoek waarbij proefpersonen door toevallige toewijzing over een patiëntengroep en een controlegroep verdeeld worden (met blinderen)",
+      "zinnen": [
+        {
+          "soort": "definitie",
+          "tekst": "Onderzoek waarbij proefpersonen door toevallige toewijzing verdeeld worden over een patiëntengroep en een vergelijkingsgroep die een placebo krijgt, heet in het Engels ___.",
+          "bron": "H6 › Randomized Controlled Trials (RCT's)"
+        },
+        {
+          "soort": "context",
+          "tekst": "Blinderen en toevallige toewijzing zijn de twee sleutelbegrippen van ___.",
+          "bron": "H6 › Randomized Controlled Trials (RCT's)"
+        },
+        {
+          "soort": "voorbeeld",
+          "tekst": "Biomedisch onderzoek maakt het tegenfeitelijke feitelijk via ___, met zoveel mogelijk gelijke 'werelden'.",
+          "bron": "H6 › De tegenfeitelijke opvatting van causaliteit"
+        }
+      ],
+      "concepten": [
+        "randomized-controlled-trials",
+        "tegenfeitelijke-opvatting"
+      ],
+      "bron": "H6 › Randomized Controlled Trials (RCT's)",
+      "teControleren": false
+    },
+    {
+      "id": "placebo",
+      "begrip": "placebo",
+      "varianten": [],
+      "lijst": false,
+      "woorden": 1,
+      "familie": null,
+      "omschrijving": "schijnmiddel dat zo goed mogelijk op het echte middel lijkt (Latijn: 'ik zal behagen')",
+      "zinnen": [
+        {
+          "soort": "definitie",
+          "tekst": "Een schijnmiddel dat zo goed mogelijk op het echte middel lijkt en aan de controlegroep gegeven wordt, heet een ___.",
+          "bron": "H6 › Randomized Controlled Trials (RCT's)"
+        },
+        {
+          "soort": "context",
+          "tekst": "Bij een pil is een ___ makkelijk; bij een chirurgische ingreep ga je de controlegroep niet zomaar opensnijden.",
+          "bron": "H6 › Randomized Controlled Trials (RCT's)"
+        }
+      ],
+      "concepten": [
+        "randomized-controlled-trials"
+      ],
+      "bron": "H6 › Randomized Controlled Trials (RCT's)",
+      "teControleren": false
+    },
+    {
+      "id": "blinderen",
+      "begrip": "blinderen",
+      "varianten": [],
+      "lijst": false,
+      "woorden": 1,
+      "familie": null,
+      "omschrijving": "ervoor zorgen dat deelnemers (en bij dubbelblind ook de onderzoekers) niet weten wie in welke groep zit",
+      "zinnen": [
+        {
+          "soort": "definitie",
+          "tekst": "Ervoor zorgen dat de deelnemers niet weten in welke groep ze zitten, heet ___.",
+          "bron": "H6 › Randomized Controlled Trials (RCT's)"
+        },
+        {
+          "soort": "context",
+          "tekst": "Dubbel ___ betekent dat ook de onderzoekers die het middel toedienen niet weten wie in welke groep zit.",
+          "bron": "H6 › Randomized Controlled Trials (RCT's)"
+        }
+      ],
+      "concepten": [
+        "randomized-controlled-trials"
+      ],
+      "bron": "H6 › Randomized Controlled Trials (RCT's)",
+      "teControleren": true,
+      "twijfel": "tweede zin: 'dubbelblind' is één woord in de bron; zin geherformuleerd"
+    },
+    {
+      "id": "randomiseren",
+      "begrip": "randomiseren",
+      "varianten": [],
+      "lijst": false,
+      "woorden": 1,
+      "familie": null,
+      "omschrijving": "de groepen samenstellen door toevallige (willekeurige) toewijzing",
+      "zinnen": [
+        {
+          "soort": "definitie",
+          "tekst": "De groepen in een studie samenstellen door toevallige toewijzing heet ___.",
+          "bron": "H6 › Randomized Controlled Trials (RCT's)"
+        },
+        {
+          "soort": "context",
+          "tekst": "Wie de groepen verdeelt op geslacht of leeftijd in plaats van te ___, weet niet meer wat het effect veroorzaakte.",
+          "bron": "H6 › Randomized Controlled Trials (RCT's)"
+        }
+      ],
+      "concepten": [
+        "randomized-controlled-trials"
+      ],
+      "bron": "H6 › Randomized Controlled Trials (RCT's)",
+      "teControleren": false
+    },
+    {
+      "id": "tegenfeitelijke-opvatting",
+      "begrip": "tegenfeitelijke opvatting",
+      "varianten": [],
+      "lijst": false,
+      "woorden": 2,
+      "familie": null,
+      "omschrijving": "als C de oorzaak is van E, dan doet E zich in een alternatieve wereld zonder C niet voor",
+      "zinnen": [
+        {
+          "soort": "definitie",
+          "tekst": "Het idee dat C de oorzaak is van E als E zich in een alternatieve wereld zonder C niet zou voordoen, heet de ___ van causaliteit.",
+          "bron": "H6 › De tegenfeitelijke opvatting van causaliteit"
+        },
+        {
+          "soort": "context",
+          "tekst": "Experimenten bootsen de ___ van causaliteit na: ze nemen weg wat er wel is, of brengen aan wat er niet is.",
+          "bron": "H6 › De tegenfeitelijke opvatting van causaliteit"
+        }
+      ],
+      "concepten": [
+        "causaliteit",
+        "randomized-controlled-trials"
+      ],
+      "bron": "H6 › De tegenfeitelijke opvatting van causaliteit",
+      "teControleren": false
+    },
+    {
+      "id": "circulaire-rechtvaardiging",
+      "begrip": "circulaire rechtvaardiging",
+      "varianten": [],
+      "lijst": false,
+      "woorden": 2,
+      "familie": null,
+      "omschrijving": "een verdediging die gebruikt wat ze moet verdedigen, zoals inductie verdedigen met inductie",
+      "zinnen": [
+        {
+          "soort": "definitie",
+          "tekst": "Inductie verdedigen met 'inductie is altijd betrouwbaar gebleken, dus zal ze dat altijd zijn' is een ___: je gebruikt wat je wilt verdedigen.",
+          "bron": "H6 › Het probleem van inductie"
+        },
+        {
+          "soort": "context",
+          "tekst": "Volgens de les maakt een ___ de verdediging van inductie waardeloos, omdat ze zelf een inductieve redenering is.",
+          "bron": "H6 › Het probleem van inductie"
+        }
+      ],
+      "concepten": [
+        "probleem-van-inductie",
+        "inductie"
+      ],
+      "bron": "H6 › Het probleem van inductie",
+      "teControleren": false
+    }
+  ],
+  "stellingen": [
+    {
+      "id": "fi6-st01",
+      "tekst": "Volgens Hume projecteren wij het oorzakelijk verband in de dingen.",
+      "juist": true,
+      "reden": "Juist: we observeren alleen fenomenen die samen, na elkaar en dicht bij elkaar optreden; het oorzakelijk verband zelf zien we niet. Causaliteit is een sterk geloof, geen zekerheid.",
+      "redenAfleiders": [
+        {
+          "tekst": "Omdat Hume vindt dat we moeten ophouden in causaliteit te geloven.",
+          "waarom": "Hume zegt dat niet; hij zegt alleen dat we er niet zeker van zijn."
+        },
+        {
+          "tekst": "Omdat constante conjunctie volgens Hume causaliteit bewijst.",
+          "waarom": "net niet: de voorwaarden geven geen zekerheid."
+        },
+        {
+          "tekst": "Omdat Kant aantoonde dat oorzaak en gevolg gelijktijdig kunnen zijn.",
+          "waarom": "dat is een tegenvoorbeeld bij temporele prioriteit, niet de reden voor projectie."
+        }
+      ],
+      "concepten": [
+        "causaliteit",
+        "hume"
+      ],
+      "bron": "H6 › Het probleem van de causaliteit",
+      "uitleg": "",
+      "teControleren": false
+    },
+    {
+      "id": "fi6-st02",
+      "tekst": "Kants voorbeeld van de bal op het kussen toont dat contiguïteit geen noodzakelijke voorwaarde is voor causaliteit.",
+      "juist": false,
+      "foutWoord": "contiguïteit",
+      "correct": "temporele prioriteit",
+      "correctAfleiders": [
+        {
+          "tekst": "constante conjunctie",
+          "waarom": "daarvoor dient het voorbeeld van roken en longkanker."
+        },
+        {
+          "tekst": "correlatie",
+          "waarom": "correlatie is geen voorwaarde van Hume."
+        },
+        {
+          "tekst": "continuïteit",
+          "waarom": "continuïteit (ononderbroken voortgang) is iets anders dan contiguïteit en geen voorwaarde van Hume."
+        }
+      ],
+      "reden": "Fout: bal en kuil ontstaan gelijktijdig, dus het voorbeeld toont dat temporele prioriteit niet noodzakelijk is. Voor contiguïteit is het voorbeeld het trauma dat jaren later een stoornis veroorzaakt.",
+      "concepten": [
+        "temporele-prioriteit",
+        "contiguiteit",
+        "hume"
+      ],
+      "bron": "H6 › Humes analyse van causaliteit",
+      "uitleg": "Elke voorwaarde heeft zijn eigen tegenvoorbeeld: roken - Kants bal - trauma.",
+      "teControleren": false
+    },
+    {
+      "id": "fi6-st03",
+      "tekst": "Roken veroorzaakt longkanker, ook al krijgt niet elke roker longkanker.",
+      "juist": true,
+      "reden": "Juist: het is een tegenvoorbeeld bij constante conjunctie; die is dus geen noodzakelijke voorwaarde. Oorzaken in de geneeskunde zijn probabilistisch: ze verhogen de kans.",
+      "redenAfleiders": [
+        {
+          "tekst": "Omdat roken en longkanker niet contigu zijn.",
+          "waarom": "dat is niet het punt van dit voorbeeld."
+        },
+        {
+          "tekst": "Omdat er altijd een derde variabele is.",
+          "waarom": "dat argument dient om correlatie van causaliteit te onderscheiden."
+        },
+        {
+          "tekst": "Omdat correlatie hetzelfde is als causaliteit.",
+          "waarom": "dat is fout: correlatie is symmetrisch, causaliteit asymmetrisch."
+        }
+      ],
+      "concepten": [
+        "constante-conjunctie",
+        "causaliteit"
+      ],
+      "bron": "H6 › Humes analyse van causaliteit",
+      "uitleg": "",
+      "teControleren": false
+    },
+    {
+      "id": "fi6-st04",
+      "tekst": "Correlatie is asymmetrisch: oorzaak en gevolg kun je niet omwisselen.",
+      "juist": false,
+      "foutWoord": "Correlatie",
+      "correct": "Causaliteit",
+      "correctAfleiders": [
+        {
+          "tekst": "Contiguïteit",
+          "waarom": "contiguïteit is aangrenzendheid in ruimte en tijd, geen soort verband met een richting."
+        },
+        {
+          "tekst": "Inductie",
+          "waarom": "inductie is een redeneervorm."
+        },
+        {
+          "tekst": "Deductie",
+          "waarom": "deductie is een redeneervorm."
+        }
+      ],
+      "reden": "Fout: correlatie is symmetrisch (werkt in beide richtingen); causaliteit is asymmetrisch.",
+      "concepten": [
+        "correlatie",
+        "causaliteit"
+      ],
+      "bron": "H6 › Correlatie en oorzakelijkheid",
+      "uitleg": "",
+      "teControleren": false
+    },
+    {
+      "id": "fi6-st05",
+      "tekst": "Elk oorzakelijk verband veronderstelt een correlatie, maar niet omgekeerd.",
+      "juist": true,
+      "reden": "Juist: haan en kerkklokken, of ijsjes en kwallen, zijn gecorreleerd zonder dat het ene het andere veroorzaakt; vaak is er een derde variabele.",
+      "redenAfleiders": [
+        {
+          "tekst": "Omdat correlatie en causaliteit hetzelfde zijn.",
+          "waarom": "dan zou het verband wel omgekeerd gelden."
+        },
+        {
+          "tekst": "Omdat causaliteit symmetrisch is.",
+          "waarom": "causaliteit is asymmetrisch."
+        },
+        {
+          "tekst": "Omdat correlatie plus temporele volgorde altijd causaliteit is.",
+          "waarom": "nee: de haan kraait vóór de klokken en is toch niet de oorzaak."
+        }
+      ],
+      "concepten": [
+        "correlatie",
+        "causaliteit"
+      ],
+      "bron": "H6 › Correlatie en oorzakelijkheid",
+      "uitleg": "",
+      "teControleren": false
+    },
+    {
+      "id": "fi6-st06",
+      "tekst": "De drie voorwaarden van Hume zijn samen geen voldoende voorwaarde voor causaliteit.",
+      "juist": true,
+      "reden": "Juist: als mensen in een groep allemaal, na elkaar en dicht bij elkaar ziek worden, denk je aan besmetting, maar misschien aten ze allemaal bedorven voedsel of werden ze bestraald.",
+      "redenAfleiders": [
+        {
+          "tekst": "Omdat Kants bal op een kussen gelijktijdig een kuil maakt.",
+          "waarom": "dat toont dat temporele prioriteit niet noodzakelijk is, niet dat de drie samen niet voldoende zijn."
+        },
+        {
+          "tekst": "Omdat niet elke roker longkanker krijgt.",
+          "waarom": "dat gaat over het niet-noodzakelijk zijn van constante conjunctie."
+        },
+        {
+          "tekst": "Omdat Hume causaliteit als zekerheid beschouwt.",
+          "waarom": "Hume ziet causaliteit net als een sterk geloof."
+        }
+      ],
+      "concepten": [
+        "constante-conjunctie",
+        "temporele-prioriteit",
+        "contiguiteit"
+      ],
+      "bron": "H6 › Humes analyse van causaliteit",
+      "uitleg": "Onderscheid 'niet noodzakelijk' (elk apart) en 'niet voldoende' (samen).",
+      "teControleren": false
+    },
+    {
+      "id": "fi6-st07",
+      "tekst": "Deductie gaat van het concrete naar het algemene.",
+      "juist": false,
+      "foutWoord": "Deductie",
+      "correct": "Inductie",
+      "correctAfleiders": [
+        {
+          "tekst": "Falsificatie",
+          "waarom": "falsificatie werkt net via deductie."
+        },
+        {
+          "tekst": "Correlatie",
+          "waarom": "correlatie is een verband, geen redenering."
+        },
+        {
+          "tekst": "Causaliteit",
+          "waarom": "causaliteit is een verband, geen redenering."
+        }
+      ],
+      "reden": "Fout: deductie gaat van het algemene naar het concrete; inductie van het concrete naar het algemene.",
+      "concepten": [
+        "deductie",
+        "inductie"
+      ],
+      "bron": "H6 › Deductie en inductie",
+      "uitleg": "",
+      "teControleren": false
+    },
+    {
+      "id": "fi6-st08",
+      "tekst": "Een deductieve redenering geeft zekerheid over de conclusie, maar is triviaal.",
+      "juist": true,
+      "reden": "Juist: de structuur is geldig wat je ook invult, maar de conclusie zat al in de premissen, dus ze levert weinig nieuwe informatie.",
+      "redenAfleiders": [
+        {
+          "tekst": "Omdat ze van het concrete naar het algemene gaat.",
+          "waarom": "dat is inductie."
+        },
+        {
+          "tekst": "Omdat ze nieuwe informatie oplevert.",
+          "waarom": "dat is net het voordeel van inductie."
+        },
+        {
+          "tekst": "Omdat ze steunt op constante conjunctie.",
+          "waarom": "dat is een voorwaarde van Hume voor causaliteit."
+        }
+      ],
+      "concepten": [
+        "deductie"
+      ],
+      "bron": "H6 › Deductie en inductie",
+      "uitleg": "",
+      "teControleren": false
+    },
+    {
+      "id": "fi6-st09",
+      "tekst": "Inductie verdedigen met het argument dat ze altijd al betrouwbaar gebleken is, is een deductieve rechtvaardiging.",
+      "juist": false,
+      "foutWoord": "deductieve",
+      "correct": "circulaire",
+      "correctAfleiders": [
+        {
+          "tekst": "geldige",
+          "waarom": "de rechtvaardiging is net niet geldig."
+        },
+        {
+          "tekst": "falsifieerbare",
+          "waarom": "falsifieerbaarheid heeft hier niets mee te maken."
+        },
+        {
+          "tekst": "tegenfeitelijke",
+          "waarom": "de tegenfeitelijke opvatting gaat over causaliteit."
+        }
+      ],
+      "reden": "Fout: het is een circulaire rechtvaardiging, want het argument is zelf een inductieve redenering.",
+      "concepten": [
+        "probleem-van-inductie",
+        "circulaire-rechtvaardiging"
+      ],
+      "bron": "H6 › Het probleem van inductie",
+      "uitleg": "",
+      "teControleren": false
+    },
+    {
+      "id": "fi6-st10",
+      "tekst": "Popper ontwijkt het probleem van inductie door hypothesen via falsificatie te testen.",
+      "juist": true,
+      "reden": "Juist: falsificatie werkt via deductie: uit 'sommige bonen uit de zak zijn niet wit' volgt met zekerheid dat niet alle bonen wit zijn.",
+      "redenAfleiders": [
+        {
+          "tekst": "Omdat hij inductie rechtvaardigt met haar succes in het verleden.",
+          "waarom": "dat is circulair, en net wat Popper vermijdt."
+        },
+        {
+          "tekst": "Omdat corroboratie inductie zeker maakt.",
+          "waarom": "corroboratie geeft geen zekerheid."
+        },
+        {
+          "tekst": "Omdat Kuhn aantoonde dat inductie per paradigma verschilt.",
+          "waarom": "dat zegt Kuhn niet en het is niet Poppers redenering."
+        }
+      ],
+      "concepten": [
+        "popper",
+        "falsificatie",
+        "probleem-van-inductie"
+      ],
+      "bron": "H6 › Poppers oplossing: hypothesen en falsificatie",
+      "uitleg": "",
+      "teControleren": false
+    },
+    {
+      "id": "fi6-st11",
+      "tekst": "Volgens Larry Laudan wordt niet alleen wat we zien, maar ook de betekenis van wat we zien mee bepaald door theorie.",
+      "juist": false,
+      "foutWoord": "Larry Laudan",
+      "correct": "Paul Feyerabend",
+      "correctAfleiders": [
+        {
+          "tekst": "David Hume",
+          "waarom": "Hume analyseert causaliteit en inductie."
+        },
+        {
+          "tekst": "Karl Popper",
+          "waarom": "Popper werkt met falsificatie van hypothesen."
+        },
+        {
+          "tekst": "Charles Sanders Peirce",
+          "waarom": "Peirce geeft het bonenvoorbeeld voor deductie en inductie."
+        }
+      ],
+      "reden": "Fout: dat zegt Paul Feyerabend (het ambigue beeld van de jonge of oude vrouw). Laudan is bekend van de pessimistische meta-inductie.",
+      "concepten": [
+        "feyerabend",
+        "theoriegeladen-observaties"
+      ],
+      "bron": "H6 › I. Theoriegeladen observaties",
+      "uitleg": "",
+      "teControleren": false
+    },
+    {
+      "id": "fi6-st12",
+      "tekst": "Dat je een botbreuk op een RX-foto alleen ziet als je medisch geschoold bent, illustreert theoriegeladen observatie.",
+      "juist": true,
+      "reden": "Juist: wat we zien, vraagt theoretische interpretatie; theorie beïnvloedt de observatie.",
+      "redenAfleiders": [
+        {
+          "tekst": "Omdat dezelfde observatie verschillende verklaringen toelaat.",
+          "waarom": "dat is onderdeterminering van de theorie."
+        },
+        {
+          "tekst": "Omdat observatie gewoon een ontmoeting is tussen zintuigen en wereld.",
+          "waarom": "dat is net de naïeve intuïtie die hier weerlegd wordt."
+        },
+        {
+          "tekst": "Omdat RX-foto's onbetrouwbaar zijn.",
+          "waarom": "dat is niet het punt; het gaat om interpretatie."
+        }
+      ],
+      "concepten": [
+        "theoriegeladen-observaties"
+      ],
+      "bron": "H6 › I. Theoriegeladen observaties",
+      "uitleg": "",
+      "teControleren": false
+    },
+    {
+      "id": "fi6-st13",
+      "tekst": "Dat de newtoniaanse en de einsteiniaanse fysica veel voorspellingen delen, illustreert theoriegeladen observatie.",
+      "juist": false,
+      "foutWoord": "theoriegeladen observatie",
+      "correct": "onderdeterminering van de theorie",
+      "correctAfleiders": [
+        {
+          "tekst": "de pessimistische meta-inductie",
+          "waarom": "die gaat over het weerlegd worden van succesvolle theorieën."
+        },
+        {
+          "tekst": "het probleem van de causaliteit",
+          "waarom": "dat gaat over het niet waarneembaar zijn van het oorzakelijk verband."
+        },
+        {
+          "tekst": "de humoraaltheorie",
+          "waarom": "dat is een oude theorie van de geneeskunde."
+        }
+      ],
+      "reden": "Fout: tegengestelde theorieën met overlap tonen dat de observaties niet volstaan om één theorie vast te leggen: onderdeterminering van de theorie.",
+      "concepten": [
+        "onderdeterminering-van-de-theorie",
+        "theoriegeladen-observaties"
+      ],
+      "bron": "H6 › II. Onderdeterminering van de theorie",
+      "uitleg": "Theoriegeladen = theorie naar observatie; onderdeterminering = observatie naar theorie.",
+      "teControleren": false
+    },
+    {
+      "id": "fi6-st14",
+      "tekst": "De pessimistische meta-inductie is een argument tegen het wetenschappelijk realisme.",
+      "juist": true,
+      "reden": "Juist: als succesvolle theorieën vroeger vaak weerlegd werden, moeten we inductief besluiten dat ook onze huidige theorieën wellicht verkeerd zijn; dan beschrijft de wetenschap de werkelijkheid niet zomaar zoals ze is.",
+      "redenAfleiders": [
+        {
+          "tekst": "Omdat ze aantoont dat inductie altijd fout is.",
+          "waarom": "ze toont enkel dat inductie niet de zekerheid geeft die we eraan toeschrijven."
+        },
+        {
+          "tekst": "Omdat Laudan wetenschappers wil doen stoppen met onderzoek.",
+          "waarom": "het is een paradoxaal, filosofisch punt, niet bedoeld om wetenschappers te doen wankelen."
+        },
+        {
+          "tekst": "Omdat realisten inductie verwerpen.",
+          "waarom": "realisten vertrouwen net op inductie en op de wetenschap."
+        }
+      ],
+      "concepten": [
+        "pessimistische-meta-inductie",
+        "wetenschappelijk-realisme",
+        "laudan"
+      ],
+      "bron": "H6 › Wetenschappelijk realisme en de pessimistische meta-inductie",
+      "uitleg": "",
+      "teControleren": false
+    },
+    {
+      "id": "fi6-st15",
+      "tekst": "Larry Laudan is een verdediger van het wetenschappelijk realisme.",
+      "juist": false,
+      "foutWoord": "verdediger",
+      "correct": "criticus",
+      "correctAfleiders": [
+        {
+          "tekst": "grondlegger",
+          "waarom": "Laudan bekritiseert het realisme."
+        },
+        {
+          "tekst": "aanhanger",
+          "waarom": "Laudan bekritiseert het realisme."
+        },
+        {
+          "tekst": "vertegenwoordiger",
+          "waarom": "Laudan bekritiseert het realisme."
+        }
+      ],
+      "reden": "Fout: Laudan is een criticus van het wetenschappelijk realisme, met de pessimistische meta-inductie.",
+      "concepten": [
+        "laudan",
+        "wetenschappelijk-realisme"
+      ],
+      "bron": "H6 › Wetenschappelijk realisme en de pessimistische meta-inductie",
+      "uitleg": "",
+      "teControleren": false
+    },
+    {
+      "id": "fi6-st16",
+      "tekst": "Het wetenschappelijk realisme verklaart het succes van de wetenschappen.",
+      "juist": true,
+      "reden": "Juist: als de wetenschap de werkelijkheid beschrijft zoals ze is, verklaart dat waarom ze goed verklaart en voorspelt en technologie oplevert (MRI-scanners, vliegtuigen).",
+      "redenAfleiders": [
+        {
+          "tekst": "Omdat het realisme de pessimistische meta-inductie weerlegt.",
+          "waarom": "dat zegt de les niet; de meta-inductie is net een probleem voor het realisme."
+        },
+        {
+          "tekst": "Omdat wetenschappelijke theorieën nooit weerlegd worden.",
+          "waarom": "succesvolle theorieën bleken vroeger net vaak verkeerd."
+        },
+        {
+          "tekst": "Omdat observaties theoriegeladen zijn.",
+          "waarom": "dat is eerder een probleem dan een steun voor het realisme."
+        }
+      ],
+      "concepten": [
+        "wetenschappelijk-realisme"
+      ],
+      "bron": "H6 › Wetenschappelijk realisme en de pessimistische meta-inductie",
+      "uitleg": "",
+      "teControleren": false
+    },
+    {
+      "id": "fi6-st17",
+      "tekst": "In de humoraaltheorie hoort zwarte gal bij een sanguinisch temperament.",
+      "juist": false,
+      "foutWoord": "sanguinisch",
+      "correct": "melancholisch",
+      "correctAfleiders": [
+        {
+          "tekst": "cholerisch",
+          "waarom": "cholerisch hoort bij (gele) gal."
+        },
+        {
+          "tekst": "flegmatisch",
+          "waarom": "flegmatisch hoort bij slijm."
+        },
+        {
+          "tekst": "opvliegend",
+          "waarom": "opvliegend is het karakter van de cholericus (gele gal)."
+        }
+      ],
+      "reden": "Fout: zwarte gal hoort bij het melancholische temperament (neerslachtig, 'zwartgallig'); bloed hoort bij sanguinisch.",
+      "concepten": [
+        "humoraaltheorie"
+      ],
+      "bron": "H6 › De humoraaltheorie",
+      "uitleg": "Bloed - sanguinisch; gele gal - cholerisch; zwarte gal - melancholisch; slijm - flegmatisch.",
+      "teControleren": false
+    },
+    {
+      "id": "fi6-st18",
+      "tekst": "Vroeger was de humoraaltheorie de unificerende theorie van de geneeskunde.",
+      "juist": true,
+      "reden": "Juist: gezondheid was evenwicht tussen vier lichaamsvochten; vandaag is er niet langer één centrale unificerende theorie.",
+      "redenAfleiders": [
+        {
+          "tekst": "Omdat de humoraaltheorie wetenschappelijk bewezen werd.",
+          "waarom": "de theorie is achterhaald."
+        },
+        {
+          "tekst": "Omdat de fysica de koningin der wetenschappen was.",
+          "waarom": "dat gaat over de hiërarchie van de wetenschappen, niet over de geneeskunde."
+        },
+        {
+          "tekst": "Omdat aderlating een succesvolle therapie was.",
+          "waarom": "aan aderlatingen zijn net veel mensen gestorven."
+        }
+      ],
+      "concepten": [
+        "humoraaltheorie"
+      ],
+      "bron": "H6 › Reële successen",
+      "uitleg": "",
+      "teControleren": false
+    },
+    {
+      "id": "fi6-st19",
+      "tekst": "Randomiseren betekent dat de groepen samengesteld worden op basis van geslacht of leeftijd.",
+      "juist": false,
+      "foutWoord": "op basis van geslacht of leeftijd",
+      "correct": "door toevallige toewijzing",
+      "correctAfleiders": [
+        {
+          "tekst": "op basis van de ernst van de ziekte",
+          "waarom": "dan speelt die factor mee en weet je niet meer wat het effect veroorzaakt."
+        },
+        {
+          "tekst": "door de behandelende arts",
+          "waarom": "dat is geen toevallige toewijzing."
+        },
+        {
+          "tekst": "op basis van vrijwillige keuze",
+          "waarom": "dat is geen toevallige toewijzing."
+        }
+      ],
+      "reden": "Fout: randomiseren is toevallige (willekeurige) toewijzing. Verdeel je op geslacht of leeftijd, dan speelt die factor mee.",
+      "concepten": [
+        "randomiseren",
+        "randomized-controlled-trials"
+      ],
+      "bron": "H6 › Randomized Controlled Trials (RCT's)",
+      "uitleg": "",
+      "teControleren": false
+    },
+    {
+      "id": "fi6-st20",
+      "tekst": "Zwangere vrouwen worden meestal uitgesloten van RCT's.",
+      "juist": true,
+      "reden": "Juist: kwetsbare groepen worden terecht beschermd; daarom staat op de bijsluiter dat je het middel niet mag nemen tijdens de zwangerschap, omdat men het niet weet.",
+      "redenAfleiders": [
+        {
+          "tekst": "Omdat het middel zeker schadelijk is voor het ongeboren kind.",
+          "waarom": "men weet het net niet."
+        },
+        {
+          "tekst": "Omdat randomiseren bij zwangeren onmogelijk is.",
+          "waarom": "dat is niet de reden uit de les."
+        },
+        {
+          "tekst": "Omdat zwangerschap een ziekte is.",
+          "waarom": "zwangerschap is geen ziekte (H8)."
+        }
+      ],
+      "concepten": [
+        "randomized-controlled-trials"
+      ],
+      "bron": "H6 › Randomized Controlled Trials (RCT's)",
+      "uitleg": "Dit is de beperking 'hoe ruim is de rekrutering?'.",
+      "teControleren": false
+    },
+    {
+      "id": "fi6-st21",
+      "tekst": "Volgens de tegenfeitelijke opvatting is C de oorzaak van E als E zich ook voordoet in een alternatieve wereld zonder C.",
+      "juist": false,
+      "foutWoord": "ook",
+      "correct": "niet",
+      "correctAfleiders": [
+        {
+          "tekst": "altijd",
+          "waarom": "dan zou C net geen verschil maken."
+        },
+        {
+          "tekst": "eerder",
+          "waarom": "het gaat niet om tijdstip."
+        },
+        {
+          "tekst": "sterker",
+          "waarom": "het gaat om het al dan niet optreden van E."
+        }
+      ],
+      "reden": "Fout: als C de oorzaak is van E, dan doet E zich in een wereld zonder C niet voor.",
+      "concepten": [
+        "tegenfeitelijke-opvatting",
+        "causaliteit"
+      ],
+      "bron": "H6 › De tegenfeitelijke opvatting van causaliteit",
+      "uitleg": "",
+      "teControleren": false
+    },
+    {
+      "id": "fi6-st22",
+      "tekst": "In het gedachte-experiment met de roodharige kinderen is het verband tussen mishandeling en slechte schoolresultaten het oorzakelijke.",
+      "juist": true,
+      "reden": "Juist: als je de mishandeling stopt bij een groeiend percentage roodharige kinderen, wordt de correlatie tussen roodharig zijn en slechte resultaten zwakker.",
+      "redenAfleiders": [
+        {
+          "tekst": "Omdat roodharig zijn en slechte resultaten niet gecorreleerd zijn.",
+          "waarom": "ze zijn wel gecorreleerd, maar niet oorzakelijk verbonden."
+        },
+        {
+          "tekst": "Omdat mishandeling altijd vóór de schoolresultaten komt.",
+          "waarom": "tijdsvolgorde alleen bewijst geen causaliteit."
+        },
+        {
+          "tekst": "Omdat de maatschappij in het voorbeeld dat zo ziet.",
+          "waarom": "de maatschappij ziet de resultaten net als reden om door te gaan."
+        }
+      ],
+      "concepten": [
+        "causaliteit",
+        "correlatie",
+        "tegenfeitelijke-opvatting"
+      ],
+      "bron": "H6 › Een gedachte-experiment: roodharige kinderen",
+      "uitleg": "",
+      "teControleren": false
+    },
+    {
+      "id": "fi6-st23",
+      "tekst": "In fysisch onderzoek bootst men de tegenfeitelijke wereld na met gerandomiseerde controlegroepen.",
+      "juist": false,
+      "foutWoord": "fysisch",
+      "correct": "biomedisch",
+      "correctAfleiders": [
+        {
+          "tekst": "historisch",
+          "waarom": "historisch onderzoek wordt in de les niet zo besproken."
+        },
+        {
+          "tekst": "filosofisch",
+          "waarom": "filosofie werkt met gedachte-experimenten, niet met controlegroepen."
+        },
+        {
+          "tekst": "astronomisch",
+          "waarom": "de maan kun je net niet wegnemen: daar faalt manipulatie."
+        }
+      ],
+      "reden": "Fout: in biomedisch onderzoek gebruikt men gerandomiseerde controlegroepen; in fysisch onderzoek denkt men interfererende factoren weg of neemt men ze weg (vacuüm).",
+      "concepten": [
+        "tegenfeitelijke-opvatting",
+        "randomized-controlled-trials"
+      ],
+      "bron": "H6 › De tegenfeitelijke opvatting van causaliteit",
+      "uitleg": "",
+      "teControleren": false
+    },
+    {
+      "id": "fi6-st24",
+      "tekst": "Weten hoe roken longkanker veroorzaakt, laat gerichter ingrijpen toe dan alleen weten dat roken longkanker veroorzaakt.",
+      "juist": true,
+      "reden": "Juist: medisch onderzoek zoekt de mechanismen (onderliggende structuren en processen); weten hoe maakt gerichte interventies mogelijk, weten dat laat enkel toe roken te ontraden.",
+      "redenAfleiders": [
+        {
+          "tekst": "Omdat de oorzaken van longkanker niet probabilistisch zijn.",
+          "waarom": "ze zijn net probabilistisch."
+        },
+        {
+          "tekst": "Omdat er maar één oorzaak van longkanker is.",
+          "waarom": "er zijn verschillende oorzaken."
+        },
+        {
+          "tekst": "Omdat constante conjunctie volstaat voor causaliteit.",
+          "waarom": "dat volstaat niet."
+        }
+      ],
+      "concepten": [
+        "causaliteit"
+      ],
+      "bron": "H6 › Zoeken naar oorzaken en mechanismen: longkanker",
+      "uitleg": "",
+      "teControleren": false
+    },
+    {
+      "id": "fi6-st25",
+      "tekst": "Vandaag is de fysica nog steeds de koningin der wetenschappen, waaraan elke discipline wordt afgemeten.",
+      "juist": false,
+      "foutWoord": "nog steeds",
+      "correct": "niet langer",
+      "correctAfleiders": [
+        {
+          "tekst": "meer dan ooit",
+          "waarom": "het beeld van één centrale wetenschap is net achterhaald."
+        },
+        {
+          "tekst": "opnieuw",
+          "waarom": "het beeld van één centrale wetenschap is achterhaald."
+        },
+        {
+          "tekst": "uitsluitend",
+          "waarom": "het beeld van één centrale wetenschap is achterhaald."
+        }
+      ],
+      "reden": "Fout: dat was vroeger zo; vandaag benadrukt men de eigenheid van elke discipline. Wel zoeken de meeste wetenschappen oorzaken, formuleren ze hypothesen en testen ze die.",
+      "concepten": [
+        "causaliteit"
+      ],
+      "bron": "H6 › Een centrale wetenschap?",
+      "uitleg": "",
+      "teControleren": false
+    },
+    {
+      "id": "fi6-st26",
+      "tekst": "Dat een cirkel geen hoeken heeft, is noodzakelijk waar; dat een iglo geen hoeken heeft, is toevallig waar.",
+      "juist": true,
+      "reden": "Juist: natuurwetten zijn zoals het eerste noodzakelijk waar; dat iglo's rond zijn, had anders kunnen zijn.",
+      "redenAfleiders": [
+        {
+          "tekst": "Omdat iglo's niet bestaan.",
+          "waarom": "iglo's bestaan wel; het gaat om noodzakelijk tegenover toevallig."
+        },
+        {
+          "tekst": "Omdat de cirkel een fysische wet is.",
+          "waarom": "het gaat om het soort waarheid, niet om fysica."
+        },
+        {
+          "tekst": "Omdat dat inductief vastgesteld werd.",
+          "waarom": "noodzakelijke waarheid volgt niet uit inductie."
+        }
+      ],
+      "concepten": [],
+      "bron": "H6 › Een centrale wetenschap?",
+      "uitleg": "Zelfde idee als de bol goud (toevallig) tegenover de bol uranium (noodzakelijk).",
+      "teControleren": false
+    },
+    {
+      "id": "fi6-st27",
+      "tekst": "Observatie is de kern van het rationalisme.",
+      "juist": false,
+      "foutWoord": "rationalisme",
+      "correct": "empirisme",
+      "correctAfleiders": [
+        {
+          "tekst": "realisme",
+          "waarom": "het wetenschappelijk realisme gaat over wat wetenschap beschrijft, niet over bronnen van kennis."
+        },
+        {
+          "tekst": "relativisme",
+          "waarom": "relativisme komt bij Kuhn voor, niet als kennisbron."
+        },
+        {
+          "tekst": "dualisme",
+          "waarom": "dualisme gaat over lichaam en geest (H3)."
+        }
+      ],
+      "reden": "Fout: observatie is de kern van het empirisme (Hume); redeneren is de kern van het rationalisme (Descartes).",
+      "concepten": [
+        "observatie",
+        "hume"
+      ],
+      "bron": "H6 › Betrouwbare kennis",
+      "uitleg": "",
+      "teControleren": false
+    }
+  ],
+  "essays": [
+    {
+      "id": "fi6-es01",
+      "soort": "overzicht",
+      "vraag": "Wat zijn volgens Hume de voorwaarden om te zeggen dat X Y veroorzaakt, en waarom is dat een probleem?",
+      "punten": 3,
+      "bouwstenen": [
+        {
+          "id": "kader",
+          "rol": "kader",
+          "tekst": "Hume (empirist, scepticus) analyseert causaliteit met het voorbeeld van de biljartbal.",
+          "gewicht": 0.5,
+          "trefwoorden": [
+            [
+              "hume"
+            ]
+          ]
+        },
+        {
+          "id": "p1",
+          "rol": "kern",
+          "tekst": "Drie voorwaarden: constante conjunctie, temporele prioriteit, contiguïteit.",
+          "gewicht": 1,
+          "trefwoorden": [
+            [
+              "conjunctie"
+            ],
+            [
+              "prioriteit"
+            ],
+            [
+              "contigu"
+            ]
+          ]
+        },
+        {
+          "id": "p2",
+          "rol": "kern",
+          "tekst": "Het oorzakelijk verband zelf nemen we niet waar; causaliteit is een sterk geloof, geen zekerheid.",
+          "gewicht": 0.75,
+          "trefwoorden": [
+            [
+              "geloof",
+              "waarne",
+              "projecte",
+              "zekerheid"
+            ]
+          ]
+        },
+        {
+          "id": "p3",
+          "rol": "kern",
+          "tekst": "Elke voorwaarde apart niet noodzakelijk, samen niet voldoende; verband met het inductieprobleem.",
+          "gewicht": 0.75,
+          "trefwoorden": [
+            [
+              "noodzakelijk",
+              "voldoende",
+              "inductie"
+            ]
+          ]
+        }
+      ],
+      "afleiders": [
+        {
+          "tekst": "Een vierde voorwaarde is correlatie.",
+          "waarom": "Hume noemt drie voorwaarden; correlatie is er geen van."
+        },
+        {
+          "tekst": "Hume vindt dat we moeten stoppen met geloven in causaliteit.",
+          "waarom": "dat zegt Hume niet."
+        },
+        {
+          "tekst": "Causaliteit is volgens Hume symmetrisch.",
+          "waarom": "causaliteit is asymmetrisch; correlatie is symmetrisch."
+        },
+        {
+          "tekst": "Het probleem is dat observaties theoriegeladen zijn.",
+          "waarom": "dat is een ander probleem (Kuhn, Feyerabend)."
+        }
+      ],
+      "model": "Hume analyseert causaliteit aan de hand van een biljartbal die gaat rollen wanneer een keu ertegen stoot. Volgens hem veroorzaakt X Y als aan drie voorwaarden voldaan is: constante conjunctie (X en Y komen altijd samen voor), temporele prioriteit (X gaat Y vooraf) en contiguïteit (X en Y grenzen aan elkaar in ruimte en tijd). Het probleem is dat we het noodzakelijk verband zelf nooit waarnemen: we zien enkel fenomenen die samen, na elkaar en dicht bij elkaar optreden, en we besluiten uit gewoonte tot een oorzakelijk verband. Causaliteit is daarom een sterk geloof, geen zekerheid. Bovendien is elke voorwaarde apart niet noodzakelijk (roken en longkanker, Kants bal op het kussen, het trauma uit de kindertijd) en zijn ze samen niet voldoende. Dat sluit aan bij het inductieprobleem: uit een eindig aantal gevallen volgt nooit met zekerheid een algemene wet.",
+      "concepten": [
+        "hume",
+        "causaliteit",
+        "constante-conjunctie"
+      ],
+      "bron": "H6 › Humes analyse van causaliteit",
+      "z2": "C8",
+      "eigen": true,
+      "teControleren": false
+    },
+    {
+      "id": "fi6-es02",
+      "soort": "dicht",
+      "vraag": "Leg uit waarom de drie voorwaarden van Hume elk apart geen noodzakelijke en samen geen voldoende voorwaarde voor causaliteit zijn.",
+      "punten": 3,
+      "bouwstenen": [
+        {
+          "id": "kader",
+          "rol": "kader",
+          "tekst": "Hume: X veroorzaakt Y bij constante conjunctie, temporele prioriteit en contiguïteit.",
+          "gewicht": 0.5,
+          "trefwoorden": [
+            [
+              "conjunctie",
+              "prioriteit",
+              "contigu"
+            ]
+          ]
+        },
+        {
+          "id": "p1",
+          "rol": "kern",
+          "tekst": "Constante conjunctie niet noodzakelijk: roken veroorzaakt longkanker, maar niet elke roker krijgt het.",
+          "gewicht": 0.5,
+          "trefwoorden": [
+            [
+              "roke",
+              "rook"
+            ]
+          ]
+        },
+        {
+          "id": "p2",
+          "rol": "kern",
+          "tekst": "Temporele prioriteit niet noodzakelijk: Kants bal op een kussen, oorzaak en gevolg gelijktijdig.",
+          "gewicht": 0.5,
+          "trefwoorden": [
+            [
+              "kussen",
+              "kant"
+            ]
+          ]
+        },
+        {
+          "id": "p3",
+          "rol": "kern",
+          "tekst": "Contiguïteit niet noodzakelijk: trauma in de kindertijd en jaren later een stoornis.",
+          "gewicht": 0.5,
+          "trefwoorden": [
+            [
+              "trauma"
+            ]
+          ]
+        },
+        {
+          "id": "p4",
+          "rol": "kern",
+          "tekst": "Samen niet voldoende: groep wordt allemaal, na elkaar en in elkaars nabijheid ziek, maar misschien bedorven voedsel of bestraling.",
+          "gewicht": 1,
+          "trefwoorden": [
+            [
+              "voedsel",
+              "bestra",
+              "besmet"
+            ]
+          ]
+        }
+      ],
+      "afleiders": [
+        {
+          "tekst": "Correlatie is geen noodzakelijke voorwaarde.",
+          "waarom": "het gaat om Humes drie voorwaarden."
+        },
+        {
+          "tekst": "De haan en de kerkklokken tonen dat temporele prioriteit niet nodig is.",
+          "waarom": "dat voorbeeld toont dat correlatie plus tijd geen causaliteit is."
+        },
+        {
+          "tekst": "Inductie verdedigen met inductie is circulair.",
+          "waarom": "dat is het inductieprobleem, niet het tegenvoorbeeld bij Humes voorwaarden."
+        }
+      ],
+      "model": "Hume stelt dat X Y veroorzaakt als X en Y altijd samen voorkomen (constante conjunctie), als X aan Y voorafgaat (temporele prioriteit) en als ze in ruimte en tijd aan elkaar grenzen (contiguïteit). Toch is geen van die voorwaarden apart noodzakelijk. Roken veroorzaakt longkanker, maar niet elke roker krijgt longkanker en ook niet-rokers krijgen het, dus constante conjunctie is niet nodig. Kants voorbeeld van een zware bal die een kuil maakt in een kussen toont dat oorzaak en gevolg gelijktijdig kunnen zijn, zodat temporele prioriteit niet nodig is. Tussen een trauma in de kindertijd en een psychische stoornis kunnen vele jaren liggen, zodat ook contiguïteit niet nodig is. Samen zijn de voorwaarden evenmin voldoende: als mensen in een groep allemaal, na elkaar en in elkaars nabijheid ziek worden, denk je aan een besmettelijke ziekte, maar misschien aten ze allemaal hetzelfde bedorven voedsel of werden ze bestraald.",
+      "concepten": [
+        "hume",
+        "temporele-prioriteit",
+        "contiguiteit"
+      ],
+      "bron": "H6 › Humes analyse van causaliteit",
+      "z2": null,
+      "eigen": true,
+      "teControleren": false
+    },
+    {
+      "id": "fi6-es03",
+      "soort": "overzicht",
+      "vraag": "Leg het verschil uit tussen deductie en inductie en waarom inductie volgens Hume een probleem vormt.",
+      "punten": 3,
+      "bouwstenen": [
+        {
+          "id": "kader",
+          "rol": "kader",
+          "tekst": "Wetenschap steunt op redeneren; het voorbeeld van Peirce met de bonen toont twee redeneervormen.",
+          "gewicht": 0.5,
+          "trefwoorden": [
+            [
+              "peirce",
+              "bonen",
+              "redene"
+            ]
+          ]
+        },
+        {
+          "id": "p1",
+          "rol": "kern",
+          "tekst": "Deductie: van algemeen naar concreet; zekere conclusie, geldige structuur, maar triviaal.",
+          "gewicht": 0.75,
+          "trefwoorden": [
+            [
+              "deduc"
+            ],
+            [
+              "zeker",
+              "trivia"
+            ]
+          ]
+        },
+        {
+          "id": "p2",
+          "rol": "kern",
+          "tekst": "Inductie: van concreet naar algemeen; nieuwe informatie, maar geen zekerheid.",
+          "gewicht": 0.75,
+          "trefwoorden": [
+            [
+              "induc"
+            ],
+            [
+              "nieuwe",
+              "zekerheid"
+            ]
+          ]
+        },
+        {
+          "id": "p3",
+          "rol": "kern",
+          "tekst": "Probleem: inductie verdedigen met 'altijd betrouwbaar gebleken' is circulair.",
+          "gewicht": 1,
+          "trefwoorden": [
+            [
+              "circula",
+              "cirkel"
+            ]
+          ]
+        }
+      ],
+      "afleiders": [
+        {
+          "tekst": "Deductie geeft nieuwe informatie, inductie niet.",
+          "waarom": "het is net omgekeerd."
+        },
+        {
+          "tekst": "Inductie werkt via falsificatie.",
+          "waarom": "falsificatie werkt via deductie."
+        },
+        {
+          "tekst": "Het probleem van inductie is dat observaties theoriegeladen zijn.",
+          "waarom": "dat is een ander probleem."
+        }
+      ],
+      "model": "De wetenschap steunt op redeneringen, en het voorbeeld van Peirce met bonen uit een zak toont twee vormen. Bij deductie ga je van het algemene naar het concrete: als alle bonen uit de zak wit zijn en deze bonen uit de zak komen, dan zijn deze bonen wit. Deductie geeft zekerheid over de conclusie, want de structuur is geldig, maar ze is triviaal omdat de conclusie al in de premissen zat. Bij inductie ga je van het concrete naar het algemene: deze bonen komen uit de zak en zijn wit, dus alle bonen uit de zak zijn wit. Inductie levert nieuwe informatie op, maar geen zekerheid, want er kan altijd een zwarte boon tussen zitten. Het probleem van inductie is bovendien dat mensen haar verdedigen met het argument dat ze altijd betrouwbaar gebleken is, terwijl dat zelf een inductieve redenering is: een circulaire rechtvaardiging.",
+      "concepten": [
+        "deductie",
+        "inductie",
+        "probleem-van-inductie"
+      ],
+      "bron": "H6 › Deductie en inductie",
+      "z2": null,
+      "eigen": true,
+      "teControleren": false
+    },
+    {
+      "id": "fi6-es04",
+      "soort": "dicht",
+      "vraag": "Leg uit hoe observatie en theorie elkaar volgens de les in twee richtingen beïnvloeden.",
+      "punten": 3,
+      "bouwstenen": [
+        {
+          "id": "kader",
+          "rol": "kader",
+          "tekst": "Intuïtief is observatie onafhankelijk van theorie; Kuhn noemt dat naïef: denkkaders bepalen mee wat en hoe we observeren.",
+          "gewicht": 0.5,
+          "trefwoorden": [
+            [
+              "kuhn",
+              "naïef",
+              "naief",
+              "intuïtie",
+              "intuitie"
+            ]
+          ]
+        },
+        {
+          "id": "p1",
+          "rol": "kern",
+          "tekst": "Theoriegeladen observaties (theorie naar observatie): interesse gestuurd door theorie (tandbederf en hartfalen) en interpretatie nodig (botbreuk op RX).",
+          "gewicht": 1,
+          "trefwoorden": [
+            [
+              "theoriegeladen"
+            ],
+            [
+              "tandbederf",
+              "hartfalen",
+              "rx",
+              "botbreuk",
+              "ct"
+            ]
+          ]
+        },
+        {
+          "id": "p2",
+          "rol": "kern",
+          "tekst": "Feyerabend: ook de betekenis van wat we zien hangt af van theorie (jonge of oude vrouw).",
+          "gewicht": 0.5,
+          "trefwoorden": [
+            [
+              "feyerabend",
+              "betekenis",
+              "vrouw"
+            ]
+          ]
+        },
+        {
+          "id": "p3",
+          "rol": "kern",
+          "tekst": "Onderdeterminering van de theorie (observatie naar theorie): dezelfde observaties laten verschillende verklaringen toe (Newton en Einstein); waarom T1 boven T2?",
+          "gewicht": 1,
+          "trefwoorden": [
+            [
+              "onderdetermin"
+            ]
+          ]
+        }
+      ],
+      "afleiders": [
+        {
+          "tekst": "De pessimistische meta-inductie toont dat observaties onbetrouwbaar zijn.",
+          "waarom": "de meta-inductie gaat over het weerlegd worden van theorieën."
+        },
+        {
+          "tekst": "Hume toont dat we oorzaken niet waarnemen.",
+          "waarom": "dat hoort bij causaliteit, niet bij de relatie observatie en theorie."
+        },
+        {
+          "tekst": "Randomiseren lost de theoriegeladenheid op.",
+          "waarom": "dat staat niet in de les."
+        }
+      ],
+      "model": "Intuïtief denken we dat een observatie een ontmoeting is tussen de zintuigen en de wereld, en dat we uit observaties theorieën bouwen. Kuhn noemt die intuïtie naïef, omdat onze denkkaders mee bepalen wat en hoe we observeren. In een eerste richting beïnvloedt theorie de observaties: dat heet theoriegeladen observatie. Onze interesse wordt gestuurd door theorieën, zoals bij het verband tussen tandbederf en hartfalen, dat je pas ziet als je het vermoedt, en wat we zien vraagt interpretatie, zoals een botbreuk op een RX-foto die alleen een geschoolde kijker opmerkt. Feyerabend voegt toe dat ook de betekenis van wat we zien door theorie bepaald wordt, zoals bij het beeld van de jonge of oude vrouw. In de andere richting volstaan de observaties niet om één theorie vast te leggen: dat is de onderdeterminering van de theorie. Dezelfde observaties laten verschillende verklaringen toe, zoals de newtoniaanse en einsteiniaanse fysica die veel voorspellingen delen, en dan is het niet duidelijk waarom je de ene theorie boven de andere zou verkiezen.",
+      "concepten": [
+        "theoriegeladen-observaties",
+        "onderdeterminering-van-de-theorie",
+        "feyerabend"
+      ],
+      "bron": "H6 › 3. Theoretische observatie",
+      "z2": null,
+      "eigen": true,
+      "teControleren": false
+    },
+    {
+      "id": "fi6-es05",
+      "soort": "inzicht",
+      "vraag": "Waarom liggen de meeste wetenschappers niet wakker van de onderdeterminering van de theorie, en waarom zou Larry Laudan zeggen dat dat te makkelijk is?",
+      "punten": 2,
+      "bouwstenen": [
+        {
+          "id": "kader",
+          "rol": "kader",
+          "tekst": "Onderdeterminering: dezelfde observaties laten verschillende theorieën toe.",
+          "gewicht": 0.5,
+          "trefwoorden": [
+            [
+              "onderdetermin",
+              "verschillende"
+            ]
+          ]
+        },
+        {
+          "id": "p1",
+          "rol": "kern",
+          "tekst": "De meeste wetenschappers zijn wetenschappelijk realisten: de wetenschap beschrijft de werkelijkheid zoals ze is, wat haar succes verklaart.",
+          "gewicht": 0.75,
+          "trefwoorden": [
+            [
+              "realis"
+            ]
+          ]
+        },
+        {
+          "id": "p2",
+          "rol": "kern",
+          "tekst": "Laudan: pessimistische meta-inductie: succesvolle theorieën bleken vroeger vaak verkeerd, dus inductief zijn ook huidige theorieën wellicht verkeerd.",
+          "gewicht": 0.75,
+          "trefwoorden": [
+            [
+              "meta-inductie",
+              "meta inductie",
+              "laudan"
+            ],
+            [
+              "verleden",
+              "vroeger",
+              "weerlegd",
+              "verkeerd"
+            ]
+          ]
+        }
+      ],
+      "afleiders": [
+        {
+          "tekst": "Omdat ze Poppers falsificatie volgen.",
+          "waarom": "de les verbindt hun rust met het realisme, niet met Popper."
+        },
+        {
+          "tekst": "Omdat Laudan wil dat ze ophouden met onderzoek.",
+          "waarom": "het is een filosofisch, paradoxaal punt."
+        },
+        {
+          "tekst": "Omdat onderdeterminering in de praktijk nooit kan voorkomen.",
+          "waarom": "het komt zelden voor, maar is niet uit te sluiten."
+        }
+      ],
+      "model": "De onderdeterminering van de theorie houdt in dat dezelfde observaties verschillende theorieën toelaten, zodat niet duidelijk is waarom je de ene boven de andere verkiest. De meeste wetenschappers liggen daar niet wakker van, omdat ze wetenschappelijk realisten zijn: ze menen dat de wetenschap de werkelijkheid beschrijft zoals die echt is, en dat verklaart volgens hen het succes van de wetenschappen in verklaren, voorspellen en technologie. Larry Laudan werpt daar de pessimistische meta-inductie tegen op: in het verleden bleken succesvolle theorieën vaak verkeerd. Als we op inductie vertrouwen, moeten we dan besluiten dat ook onze huidige theorieën wellicht verkeerd zijn. Daarmee wil hij niet de wetenschap doen wankelen, maar tonen dat inductie niet de zekerheid geeft die realisten eraan toeschrijven.",
+      "concepten": [
+        "wetenschappelijk-realisme",
+        "pessimistische-meta-inductie",
+        "laudan"
+      ],
+      "bron": "H6 › Wetenschappelijk realisme en de pessimistische meta-inductie",
+      "z2": null,
+      "eigen": true,
+      "teControleren": false
+    },
+    {
+      "id": "fi6-es06",
+      "soort": "dicht",
+      "vraag": "Wat zijn de twee sleutelbegrippen van een randomized controlled trial, en wat zijn telkens de beperkingen?",
+      "punten": 3,
+      "bouwstenen": [
+        {
+          "id": "kader",
+          "rol": "kader",
+          "tekst": "Een RCT verdeelt proefpersonen over een patiëntengroep en een controlegroep en vergelijkt de effecten; ze maakt het tegenfeitelijke feitelijk.",
+          "gewicht": 0.5,
+          "trefwoorden": [
+            [
+              "controlegroep",
+              "tegenfeitelijk",
+              "patiëntengroep",
+              "patientengroep"
+            ]
+          ]
+        },
+        {
+          "id": "p1",
+          "rol": "kern",
+          "tekst": "Blinderen: deelnemers (en bij dubbelblind de onderzoekers) weten niet wie in welke groep zit; placebo als schijnmiddel.",
+          "gewicht": 0.75,
+          "trefwoorden": [
+            [
+              "blind"
+            ],
+            [
+              "placebo",
+              "weten"
+            ]
+          ]
+        },
+        {
+          "id": "p2",
+          "rol": "kern",
+          "tekst": "Beperking: hoe pas je het middel toe? Bij een chirurgische ingreep is een placebo moeilijk.",
+          "gewicht": 0.5,
+          "trefwoorden": [
+            [
+              "chirurg",
+              "ingreep"
+            ]
+          ]
+        },
+        {
+          "id": "p3",
+          "rol": "kern",
+          "tekst": "Randomiseren: toevallige toewijzing, zodat geen factor als geslacht of leeftijd meespeelt.",
+          "gewicht": 0.75,
+          "trefwoorden": [
+            [
+              "random",
+              "toeval",
+              "willekeur"
+            ]
+          ]
+        },
+        {
+          "id": "p4",
+          "rol": "kern",
+          "tekst": "Beperking: hoe ruim is de rekrutering? Zwangere vrouwen en kleine kinderen worden uitgesloten.",
+          "gewicht": 0.5,
+          "trefwoorden": [
+            [
+              "zwanger",
+              "rekrut",
+              "kinderen"
+            ]
+          ]
+        }
+      ],
+      "afleiders": [
+        {
+          "tekst": "Een RCT bewijst causaliteit met absolute zekerheid.",
+          "waarom": "dat zegt de les niet; er zijn moeilijkheden."
+        },
+        {
+          "tekst": "Bij randomiseren kiest de arts wie het middel krijgt.",
+          "waarom": "dat is net geen toevallige toewijzing."
+        },
+        {
+          "tekst": "Een placebo is een zwakkere dosis van het echte middel.",
+          "waarom": "een placebo is een schijnmiddel."
+        }
+      ],
+      "model": "Een randomized controlled trial verdeelt de proefpersonen over een patiëntengroep, die de behandeling krijgt, en een controlegroep, en vergelijkt de effecten; zo maakt men de tegenfeitelijke wereld zonder de oorzaak feitelijk. Een eerste sleutelbegrip is blinderen: de deelnemers weten niet in welke groep ze zitten, en bij dubbelblind onderzoek weten ook de onderzoekers die het middel toedienen het niet. De controlegroep krijgt daarom een placebo, een schijnmiddel dat zo goed mogelijk op het echte middel lijkt. De beperking is de vraag hoe je het middel toepast: bij een pil is dat makkelijk, maar bij een chirurgische ingreep snijd je de controlegroep niet zomaar open. Een tweede sleutelbegrip is randomiseren: de groepen worden door toevallige toewijzing samengesteld, zodat factoren als geslacht of leeftijd niet meespelen. De beperking daar is de rekrutering: kwetsbare groepen zoals zwangere vrouwen worden uitgesloten, zodat men vaak niet weet of een middel tijdens de zwangerschap veilig is.",
+      "concepten": [
+        "randomized-controlled-trials",
+        "blinderen",
+        "randomiseren"
+      ],
+      "bron": "H6 › Randomized Controlled Trials (RCT's)",
+      "z2": null,
+      "eigen": true,
+      "teControleren": false
+    },
+    {
+      "id": "fi6-es07",
+      "soort": "inzicht",
+      "vraag": "Gebruik het gedachte-experiment van de roodharige kinderen om uit te leggen hoe je een oorzakelijk verband van een loutere correlatie onderscheidt.",
+      "punten": 2,
+      "bouwstenen": [
+        {
+          "id": "kader",
+          "rol": "kader",
+          "tekst": "Correlatie is symmetrisch en proportioneel; causaliteit asymmetrisch. Een correlatie is nog geen oorzakelijk verband.",
+          "gewicht": 0.5,
+          "trefwoorden": [
+            [
+              "correlatie"
+            ],
+            [
+              "causal",
+              "oorzak"
+            ]
+          ]
+        },
+        {
+          "id": "p1",
+          "rol": "kern",
+          "tekst": "Twee correlaties: roodharig zijn en slechte resultaten, mishandeling en slechte resultaten.",
+          "gewicht": 0.5,
+          "trefwoorden": [
+            [
+              "roodharig",
+              "mishandel"
+            ]
+          ]
+        },
+        {
+          "id": "p2",
+          "rol": "kern",
+          "tekst": "Test: stop de mishandeling bij een groeiend percentage; correlatie 1 wordt zwakker, dus mishandeling is de oorzaak.",
+          "gewicht": 0.5,
+          "trefwoorden": [
+            [
+              "stop",
+              "percentage",
+              "zwakker"
+            ]
+          ]
+        },
+        {
+          "id": "p3",
+          "rol": "kern",
+          "tekst": "Tegenfeitelijke opvatting: zonder C (mishandeling) treedt E (slechte resultaten) niet op; experimenten maken het tegenfeitelijke feitelijk.",
+          "gewicht": 0.5,
+          "trefwoorden": [
+            [
+              "tegenfeitelijk",
+              "alternatieve wereld",
+              "zonder"
+            ]
+          ]
+        }
+      ],
+      "afleiders": [
+        {
+          "tekst": "Roodharig zijn veroorzaakt slechte resultaten, omdat het eerst komt.",
+          "waarom": "temporele volgorde is geen bewijs; het voorbeeld toont net het tegendeel."
+        },
+        {
+          "tekst": "De maatschappij heeft gelijk dat het een reden is om door te gaan.",
+          "waarom": "het voorbeeld is doelbewust absurd."
+        },
+        {
+          "tekst": "Je kunt dit nooit testen, want haarkleur is niet te manipuleren.",
+          "waarom": "je manipuleert de mishandeling, niet de haarkleur."
+        }
+      ],
+      "model": "Een correlatie is een proportioneel en symmetrisch verband, terwijl causaliteit een asymmetrisch verband van oorzaak en gevolg is; elke correlatie is dus nog geen oorzakelijk verband. In het gedachte-experiment worden roodharige kinderen structureel mishandeld en halen ze veel slechtere schoolresultaten. Er zijn dan twee correlaties: tussen roodharig zijn en slechte resultaten, en tussen mishandeling en slechte resultaten. Om te weten welke oorzakelijk is, stop je de mishandeling bij een groeiend percentage van de roodharige kinderen. Als de correlatie tussen roodharig zijn en slechte resultaten dan zwakker wordt, is de mishandeling de oorzaak. Dat sluit aan bij de tegenfeitelijke opvatting van causaliteit: als C de oorzaak is van E, dan doet E zich in een wereld zonder C niet voor, en experimenten maken die tegenfeitelijke wereld feitelijk.",
+      "concepten": [
+        "correlatie",
+        "causaliteit",
+        "tegenfeitelijke-opvatting"
+      ],
+      "bron": "H6 › Een gedachte-experiment: roodharige kinderen",
+      "z2": null,
+      "eigen": true,
+      "teControleren": false
+    }
+  ],
+  "uitspraken": [
+    {
+      "id": "fi6-u01",
+      "tekst": "Volgens {wie} is causaliteit een sterk geloof, geen zekerheid.",
+      "plekken": {
+        "wie": {
+          "waarde": "David Hume",
+          "familie": "denkers-wetenschap",
+          "ookJuist": []
+        }
+      },
+      "concepten": [
+        "hume",
+        "causaliteit"
+      ],
+      "bron": "H6 › Het probleem van de causaliteit"
+    },
+    {
+      "id": "fi6-u02",
+      "tekst": "Kants voorbeeld van een bal op een kussen toont dat {v} geen noodzakelijke voorwaarde is voor causaliteit.",
+      "plekken": {
+        "v": {
+          "waarde": "temporele prioriteit",
+          "familie": "hume-voorwaarden",
+          "ookJuist": []
+        }
+      },
+      "concepten": [
+        "temporele-prioriteit",
+        "hume"
+      ],
+      "bron": "H6 › Humes analyse van causaliteit"
+    },
+    {
+      "id": "fi6-u03",
+      "tekst": "Dat niet elke roker longkanker krijgt, toont dat {v} geen noodzakelijke voorwaarde is voor causaliteit.",
+      "plekken": {
+        "v": {
+          "waarde": "constante conjunctie",
+          "familie": "hume-voorwaarden",
+          "ookJuist": []
+        }
+      },
+      "concepten": [
+        "constante-conjunctie",
+        "hume"
+      ],
+      "bron": "H6 › Humes analyse van causaliteit"
+    },
+    {
+      "id": "fi6-u04",
+      "tekst": "Dat een trauma jaren later een stoornis kan veroorzaken, toont dat {v} geen noodzakelijke voorwaarde is voor causaliteit.",
+      "plekken": {
+        "v": {
+          "waarde": "contiguïteit",
+          "familie": "hume-voorwaarden",
+          "ookJuist": []
+        }
+      },
+      "concepten": [
+        "contiguiteit",
+        "hume"
+      ],
+      "bron": "H6 › Humes analyse van causaliteit"
+    },
+    {
+      "id": "fi6-u05",
+      "tekst": "De pessimistische meta-inductie werd geformuleerd door {wie}.",
+      "plekken": {
+        "wie": {
+          "waarde": "Larry Laudan",
+          "familie": "denkers-wetenschap",
+          "ookJuist": []
+        }
+      },
+      "concepten": [
+        "laudan",
+        "pessimistische-meta-inductie"
+      ],
+      "bron": "H6 › Wetenschappelijk realisme en de pessimistische meta-inductie"
+    },
+    {
+      "id": "fi6-u06",
+      "tekst": "Volgens {wie} bepaalt theorie niet alleen wat we zien, maar ook de betekenis van wat we zien.",
+      "plekken": {
+        "wie": {
+          "waarde": "Paul Feyerabend",
+          "familie": "denkers-wetenschap",
+          "ookJuist": []
+        }
+      },
+      "concepten": [
+        "feyerabend",
+        "theoriegeladen-observaties"
+      ],
+      "bron": "H6 › I. Theoriegeladen observaties"
+    },
+    {
+      "id": "fi6-u07",
+      "tekst": "Dat dezelfde observaties verschillende verklaringen toelaten, heet {p}.",
+      "plekken": {
+        "p": {
+          "waarde": "onderdeterminering van de theorie",
+          "familie": "observatie-problemen",
+          "ookJuist": []
+        }
+      },
+      "concepten": [
+        "onderdeterminering-van-de-theorie"
+      ],
+      "bron": "H6 › II. Onderdeterminering van de theorie"
+    },
+    {
+      "id": "fi6-u08",
+      "tekst": "Dat je een botbreuk op een RX-foto pas ziet als je medisch geschoold bent, illustreert {p}.",
+      "plekken": {
+        "p": {
+          "waarde": "theoriegeladen observatie",
+          "familie": "observatie-problemen",
+          "ookJuist": []
+        }
+      },
+      "concepten": [
+        "theoriegeladen-observaties"
+      ],
+      "bron": "H6 › I. Theoriegeladen observaties"
+    },
+    {
+      "id": "fi6-u09",
+      "tekst": "Hume noemt {n} voorwaarden waaronder X Y veroorzaakt.",
+      "plekken": {
+        "n": {
+          "waarde": "drie",
+          "familie": "getallen",
+          "ookJuist": []
+        }
+      },
+      "concepten": [
+        "hume",
+        "causaliteit"
+      ],
+      "bron": "H6 › Humes analyse van causaliteit"
+    },
+    {
+      "id": "fi6-u10",
+      "tekst": "De humoraaltheorie onderscheidt {n} lichaamsvochten.",
+      "plekken": {
+        "n": {
+          "waarde": "vier",
+          "familie": "getallen",
+          "ookJuist": []
+        }
+      },
+      "concepten": [
+        "humoraaltheorie"
+      ],
+      "bron": "H6 › De humoraaltheorie"
+    },
+    {
+      "id": "fi6-u11",
+      "tekst": "{wie} ontwijkt het probleem van inductie door hypothesen via falsificatie te toetsen.",
+      "plekken": {
+        "wie": {
+          "waarde": "Karl Popper",
+          "familie": "denkers-wetenschap",
+          "ookJuist": []
+        }
+      },
+      "concepten": [
+        "popper",
+        "probleem-van-inductie"
+      ],
+      "bron": "H6 › Poppers oplossing: hypothesen en falsificatie"
+    },
+    {
+      "id": "fi6-u12",
+      "tekst": "Volgens {wie} is de intuïtie dat observatie onafhankelijk is van theorie naïef.",
+      "plekken": {
+        "wie": {
+          "waarde": "Thomas Kuhn",
+          "familie": "denkers-wetenschap",
+          "ookJuist": [
+            "Paul Feyerabend"
+          ]
+        }
+      },
+      "concepten": [
+        "kuhn",
+        "theoriegeladen-observaties"
+      ],
+      "bron": "H6 › Is observatie onafhankelijk van theorie?"
+    },
+    {
+      "id": "fi6-u13",
+      "tekst": "Een RCT heeft {n} sleutelbegrippen: blinderen en randomiseren.",
+      "plekken": {
+        "n": {
+          "waarde": "twee",
+          "familie": "getallen",
+          "ookJuist": []
+        }
+      },
+      "concepten": [
+        "randomized-controlled-trials"
+      ],
+      "bron": "H6 › Randomized Controlled Trials (RCT's)"
+    }
+  ]
+}

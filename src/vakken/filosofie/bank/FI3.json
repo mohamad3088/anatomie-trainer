@@ -1,0 +1,2393 @@
+{
+  "hoofdstuk": "FI3",
+  "begrippen": [
+    {
+      "id": "dualisme",
+      "begrip": "dualisme",
+      "varianten": [],
+      "lijst": true,
+      "woorden": 1,
+      "familie": "geest-posities",
+      "omschrijving": "de opvatting dat lichaam en geest twee verschillende dingen zijn (lichaam ≠ geest)",
+      "zinnen": [
+        {
+          "soort": "definitie",
+          "tekst": "De positie in het geest-lichaamprobleem die stelt dat lichaam en geest verschillende dingen zijn, heet het ___.",
+          "bron": "H3 › 1. Hersenen en mentale toestanden: het debat"
+        },
+        {
+          "soort": "wie",
+          "tekst": "René Descartes, die bewustzijn en materie als twee verschillende substanties zag, geldt als de 'founding father' van het moderne ___.",
+          "bron": "H3 › Van de methodische twijfel naar de *res cogitans*"
+        },
+        {
+          "soort": "context",
+          "tekst": "Het grote probleem van het ___ is de causale relatie: hoe kan een immateriële geest inwerken op een materieel lichaam, en omgekeerd?",
+          "bron": "H3 › Het grote probleem: de causale relatie tussen lichaam en geest"
+        }
+      ],
+      "concepten": [
+        "dualisme",
+        "descartes"
+      ],
+      "bron": "H3 › 1. Hersenen en mentale toestanden: het debat",
+      "teControleren": false
+    },
+    {
+      "id": "materialisme",
+      "begrip": "materialisme",
+      "varianten": [],
+      "lijst": true,
+      "woorden": 1,
+      "familie": "geest-posities",
+      "omschrijving": "de opvatting dat de mens één geheel is en dat lichamelijke én mentale processen stoffelijk zijn, zonder beroep op een ziel",
+      "zinnen": [
+        {
+          "soort": "wie",
+          "tekst": "Julien Offray de La Mettrie, auteur van L'homme machine, is de eerste moderne vertegenwoordiger van het ___.",
+          "bron": "H3 › 4. De mens als machine"
+        },
+        {
+          "soort": "definitie",
+          "tekst": "De opvatting dat de mens één machine is en dat er geen beroep nodig is op obscure entiteiten zoals een ziel, heet het ___.",
+          "bron": "H3 › 4. De mens als machine"
+        },
+        {
+          "soort": "context",
+          "tekst": "Het fysicalisme van de 20e eeuw is de hedendaagse uitwerking van het ___.",
+          "bron": "H3 › 5. Van materialisme naar fysicalisme"
+        }
+      ],
+      "concepten": [
+        "materialisme",
+        "la-mettrie"
+      ],
+      "bron": "H3 › 4. De mens als machine",
+      "teControleren": false
+    },
+    {
+      "id": "methodische-twijfel",
+      "begrip": "methodische twijfel",
+      "varianten": [],
+      "lijst": true,
+      "woorden": 2,
+      "familie": null,
+      "omschrijving": "het als werkwijze voorlopig tussen haakjes zetten van alles wat niet zeker is, om een onwankelbaar fundament te vinden (Descartes)",
+      "zinnen": [
+        {
+          "soort": "definitie",
+          "tekst": "Descartes zet als werkwijze alles wat niet zeker is voorlopig tussen haakjes, niet uit echte existentiële onzekerheid; dat heet zijn ___.",
+          "bron": "H3 › Van de methodische twijfel naar de *res cogitans*"
+        },
+        {
+          "soort": "context",
+          "tekst": "Via zijn ___ stelt Descartes achtereenvolgens de traditie, de zintuigen, de buitenwereld en zelfs wiskunde en logica in vraag.",
+          "bron": "H1 › René Descartes (16e–17e eeuw): waar kan ik zeker van zijn?"
+        },
+        {
+          "soort": "voorbeeld",
+          "tekst": "Dat een stok in het water gebroken lijkt, gebruikt Descartes binnen zijn ___ als reden om de zintuigen niet te vertrouwen.",
+          "bron": "H1 › René Descartes (16e–17e eeuw): waar kan ik zeker van zijn?"
+        }
+      ],
+      "concepten": [
+        "methodische-twijfel",
+        "descartes"
+      ],
+      "bron": "H3 › Van de methodische twijfel naar de *res cogitans*",
+      "teControleren": false
+    },
+    {
+      "id": "substantie",
+      "begrip": "substantie",
+      "varianten": [],
+      "lijst": true,
+      "woorden": 1,
+      "familie": null,
+      "omschrijving": "een op zichzelf bestaand ding; voor Descartes zijn lichaam en geest er twee verschillende",
+      "zinnen": [
+        {
+          "soort": "definitie",
+          "tekst": "Volgens Descartes verschilt het bewustzijn fundamenteel van de materie: lichaam en geest zijn elk een aparte ___.",
+          "bron": "H3 › Van de methodische twijfel naar de *res cogitans*"
+        },
+        {
+          "soort": "wie",
+          "tekst": "Voor Descartes is de res cogitans, het denkende ding, een andere ___ dan het lichaam.",
+          "bron": "H3 › Van de methodische twijfel naar de *res cogitans*"
+        },
+        {
+          "soort": "context",
+          "tekst": "Anders dan Descartes neemt het eigenschapsdualisme maar één soort ___ aan, het brein, dat alles veroorzaakt.",
+          "bron": "H3 › Eigenschapsdualisme"
+        }
+      ],
+      "concepten": [
+        "substantie",
+        "substantiedualisme",
+        "descartes"
+      ],
+      "bron": "H3 › Van de methodische twijfel naar de *res cogitans*",
+      "teControleren": false
+    },
+    {
+      "id": "principe-van-identiteit",
+      "begrip": "principe van identiteit",
+      "varianten": [],
+      "lijst": true,
+      "woorden": 3,
+      "familie": null,
+      "omschrijving": "de regel dat twee dingen met dezelfde eigenschappen hetzelfde zijn, en twee dingen met verschillende eigenschappen verschillend",
+      "zinnen": [
+        {
+          "soort": "definitie",
+          "tekst": "De regel dat twee dingen met dezelfde eigenschappen hetzelfde zijn, en twee dingen met verschillende eigenschappen verschillend, heet het ___.",
+          "bron": "H3 › Twee argumenten en het principe van identiteit"
+        },
+        {
+          "soort": "wie",
+          "tekst": "Het ___, waar Descartes impliciet op steunt, werd later vooral door Leibniz geformuleerd.",
+          "bron": "H3 › Twee argumenten en het principe van identiteit"
+        },
+        {
+          "soort": "context",
+          "tekst": "Omdat de geest ondeelbaar en niet-ruimtelijk is en het lichaam deelbaar en ruimtelijk, besluit Descartes via het ___ dat het twee verschillende dingen zijn.",
+          "bron": "H3 › Twee argumenten en het principe van identiteit"
+        }
+      ],
+      "concepten": [
+        "principe-van-identiteit",
+        "descartes"
+      ],
+      "bron": "H3 › Twee argumenten en het principe van identiteit",
+      "teControleren": false
+    },
+    {
+      "id": "probleem-van-andere-geesten",
+      "begrip": "probleem van andere geesten",
+      "varianten": [],
+      "lijst": true,
+      "woorden": 4,
+      "familie": null,
+      "omschrijving": "de vraag hoe ik zeker kan weten dat medemensen ook een bewustzijn hebben zoals ik, terwijl ik alleen hun gedrag zie",
+      "zinnen": [
+        {
+          "soort": "definitie",
+          "tekst": "Ik heb rechtstreeks toegang tot mijn eigen mentale toestanden, maar bij medemensen zie ik alleen gedrag; de vraag hoe ik zeker weet dat ook zij een bewustzijn hebben, heet het ___.",
+          "bron": "H3 › Eigenschapsdualisme"
+        },
+        {
+          "soort": "voorbeeld",
+          "tekst": "Huilen kan verdriet uitdrukken, maar ook geluk, en iemand kan doen alsof: omdat we mentale toestanden van medemensen slechts indirect kennen, ontstaat het ___.",
+          "bron": "H3 › Eigenschapsdualisme"
+        },
+        {
+          "soort": "context",
+          "tekst": "Niemand gelooft echt dat zijn medemensen geen bewustzijn hebben; het ___ wijst er alleen op dat we daar geen zekerheid over hebben.",
+          "bron": "H3 › Eigenschapsdualisme"
+        }
+      ],
+      "concepten": [
+        "probleem-van-andere-geesten",
+        "eigenschapsdualisme"
+      ],
+      "bron": "H3 › Eigenschapsdualisme",
+      "teControleren": false
+    },
+    {
+      "id": "qualia",
+      "begrip": "qualia",
+      "varianten": [],
+      "lijst": true,
+      "woorden": 1,
+      "familie": null,
+      "omschrijving": "subjectieve of kwalitatieve ervaringen: hoe het voelt om jeuk te hebben, iets te proeven of verliefd te zijn",
+      "zinnen": [
+        {
+          "soort": "definitie",
+          "tekst": "De subjectieve, kwalitatieve beleving van een ervaring (hoe rood eruitziet, hoe pijn aanvoelt) noemt men ___.",
+          "bron": "H3 › Qualia: het sterkste argument voor het eigenschapsdualisme"
+        },
+        {
+          "soort": "voorbeeld",
+          "tekst": "Hoe het voelt om jeuk te hebben, iets zoets te proeven of verliefd te zijn: je moet zulke ___ zelf beleefd hebben om ze te kennen.",
+          "bron": "H3 › Qualia: het sterkste argument voor het eigenschapsdualisme"
+        },
+        {
+          "soort": "context",
+          "tekst": "Een eerste kritiek op het fysicalisme is dat subjectieve ervaringen of ___ moeilijk in fysische termen te vatten zijn.",
+          "bron": "H3 › Kritiek op het fysicalisme"
+        },
+        {
+          "soort": "wie",
+          "tekst": "Met hun gedachte-experimenten over Mary en over de vleermuis gebruiken Jackson en Nagel ___ als sterkste argument voor het eigenschapsdualisme.",
+          "bron": "H3 › Qualia: het sterkste argument voor het eigenschapsdualisme"
+        }
+      ],
+      "concepten": [
+        "qualia",
+        "jackson",
+        "nagel-vleermuis"
+      ],
+      "bron": "H3 › Qualia: het sterkste argument voor het eigenschapsdualisme",
+      "teControleren": false
+    },
+    {
+      "id": "eliminativistisch-fysicalisme",
+      "begrip": "eliminativistisch fysicalisme",
+      "varianten": [],
+      "lijst": true,
+      "woorden": 2,
+      "familie": "geest-posities",
+      "omschrijving": "de radicale opvatting dat mentale fenomenen niet bestaan: overtuigingen en verlangens horen bij een primitieve theorie die door de neurowetenschap vervangen zal worden",
+      "zinnen": [
+        {
+          "soort": "definitie",
+          "tekst": "De radicale hedendaagse opvatting dat mentale fenomenen zoals overtuigingen en verlangens niet bestaan, en dat alleen de neurowetenschap de juiste beschrijving geeft, heet ___.",
+          "bron": "H3 › Eliminativistisch fysicalisme (radicaal)"
+        },
+        {
+          "soort": "wie",
+          "tekst": "Het echtpaar Paul en Patricia Churchland verdedigt het ___.",
+          "bron": "H3 › Eliminativistisch fysicalisme (radicaal)"
+        },
+        {
+          "soort": "voorbeeld",
+          "tekst": "Zoals de verklaring met een onwaarneembare brandbare stof verdween toen zuurstof volstond, zo zal volgens het ___ ook de alledaagse taal over overtuigingen en verlangens verdwijnen.",
+          "bron": "H3 › Eliminativistisch fysicalisme (radicaal)"
+        }
+      ],
+      "concepten": [
+        "eliminativistisch-fysicalisme",
+        "flogistontheorie",
+        "volkspsychologie"
+      ],
+      "bron": "H3 › Eliminativistisch fysicalisme (radicaal)",
+      "teControleren": false
+    },
+    {
+      "id": "flogistontheorie",
+      "begrip": "flogistontheorie",
+      "varianten": [],
+      "lijst": true,
+      "woorden": 1,
+      "familie": null,
+      "omschrijving": "de verouderde verklaring van brandbaarheid met een onwaarneembare brandbare stof, die verdween toen zuurstof een voldoende verklaring bood",
+      "zinnen": [
+        {
+          "soort": "definitie",
+          "tekst": "Tot het einde van de 18e eeuw verklaarde men brandbaarheid met een onwaarneembare brandbare stof; die verklaring heet de ___.",
+          "bron": "H3 › Eliminativistisch fysicalisme (radicaal)"
+        },
+        {
+          "soort": "wie",
+          "tekst": "Paul en Patricia Churchland gebruiken de ___ als voorbeeld: zoals die verklaring van verbranding verdween toen zuurstof volstond, zo zal ook de volkspsychologie verdwijnen.",
+          "bron": "H3 › Eliminativistisch fysicalisme (radicaal)"
+        },
+        {
+          "soort": "context",
+          "tekst": "In de vergelijking van het eliminativistisch fysicalisme speelt zuurstof de rol van de neurowetenschap en de ___ die van de volkspsychologie.",
+          "bron": "H3 › Eliminativistisch fysicalisme (radicaal)"
+        }
+      ],
+      "concepten": [
+        "flogistontheorie",
+        "eliminativistisch-fysicalisme"
+      ],
+      "bron": "H3 › Eliminativistisch fysicalisme (radicaal)",
+      "teControleren": false
+    },
+    {
+      "id": "reductionistisch-fysicalisme",
+      "begrip": "reductionistisch fysicalisme",
+      "varianten": [],
+      "lijst": true,
+      "woorden": 2,
+      "familie": "geest-posities",
+      "omschrijving": "de gematigde opvatting dat mentale fenomenen wel bestaan, maar geheel overeenkomen met hersenprocessen",
+      "zinnen": [
+        {
+          "soort": "definitie",
+          "tekst": "De hedendaagse filosofische opvatting dat mentale fenomenen wel bestaan, maar dat ze geheel overeenkomen met gebeurtenissen in de hersenen, heet ___.",
+          "bron": "H3 › Reductionistisch fysicalisme (gematigd)"
+        },
+        {
+          "soort": "wie",
+          "tekst": "Jack Smart is een van de eerste vertegenwoordigers van het ___.",
+          "bron": "H3 › Reductionistisch fysicalisme (gematigd)"
+        },
+        {
+          "soort": "voorbeeld",
+          "tekst": "Dat we na de ontdekking van H₂O nog altijd zinvol over 'water' spreken, gebruikt het ___ als argument: de wetenschappelijke beschrijving onderbouwt het gewone begrip in plaats van het af te schaffen.",
+          "bron": "H3 › Reductionistisch fysicalisme (gematigd)"
+        },
+        {
+          "soort": "context",
+          "tekst": "Dick Swaabs titel 'Wij zijn ons brein' sluit aan bij het ___: verliefdheid bestaat, maar ze is een complex hersenproces.",
+          "bron": "H3 › Reductionistisch fysicalisme (gematigd)"
+        }
+      ],
+      "concepten": [
+        "reductionistisch-fysicalisme"
+      ],
+      "bron": "H3 › Reductionistisch fysicalisme (gematigd)",
+      "teControleren": false
+    },
+    {
+      "id": "eigenschapsdualisme",
+      "begrip": "eigenschapsdualisme",
+      "varianten": [],
+      "lijst": false,
+      "woorden": 1,
+      "familie": "geest-posities",
+      "omschrijving": "de opvatting dat er maar één soort ding is (het brein veroorzaakt alles), maar dat mentale eigenschappen verschillen van fysische eigenschappen",
+      "zinnen": [
+        {
+          "soort": "definitie",
+          "tekst": "De opvatting dat er maar één soort ding (het brein) is, maar dat mentale eigenschappen verschillen van fysische eigenschappen, heet ___.",
+          "bron": "H3 › Eigenschapsdualisme"
+        },
+        {
+          "soort": "context",
+          "tekst": "Het ___ is een afgezwakte versie van Descartes' positie, die het probleem van de causale relatie tussen lichaam en geest oplost.",
+          "bron": "H3 › Eigenschapsdualisme"
+        },
+        {
+          "soort": "wie",
+          "tekst": "Frank Jackson (Mary) en Thomas Nagel (de vleermuis) steunen met hun gedachte-experimenten over qualia het ___.",
+          "bron": "H3 › Qualia: het sterkste argument voor het eigenschapsdualisme"
+        }
+      ],
+      "concepten": [
+        "eigenschapsdualisme",
+        "qualia"
+      ],
+      "bron": "H3 › Eigenschapsdualisme",
+      "teControleren": false
+    },
+    {
+      "id": "substantiedualisme",
+      "begrip": "substantiedualisme",
+      "varianten": [],
+      "lijst": false,
+      "woorden": 1,
+      "familie": "geest-posities",
+      "omschrijving": "de opvatting van Descartes dat lichaam en geest twee verschillende, op zichzelf bestaande dingen zijn",
+      "zinnen": [
+        {
+          "soort": "definitie",
+          "tekst": "Descartes besluit dat bewustzijn en materie twee verschillende dingen zijn, elk met een eigen zelfstandig bestaan; die positie heet ___.",
+          "bron": "H3 › Van de methodische twijfel naar de *res cogitans*"
+        },
+        {
+          "soort": "voorbeeld",
+          "tekst": "Het beeld van een trein op perron 1 die botst met een trein op perron 7 (Jaworski) is kritiek op het ___ zelf, niet enkel op Descartes' argumenten.",
+          "bron": "H3 › Het grote probleem: de causale relatie tussen lichaam en geest"
+        },
+        {
+          "soort": "context",
+          "tekst": "In wetenschappelijke kringen wordt het ___ vandaag nauwelijks nog verdedigd; veel meer mensen hangen het fysicalisme aan.",
+          "bron": "H3 › Waarom is het fysicalisme zo succesvol?"
+        }
+      ],
+      "concepten": [
+        "substantiedualisme",
+        "descartes"
+      ],
+      "bron": "H3 › Van de methodische twijfel naar de *res cogitans*",
+      "teControleren": false
+    },
+    {
+      "id": "res-cogitans",
+      "begrip": "res cogitans",
+      "varianten": [],
+      "lijst": false,
+      "woorden": 2,
+      "familie": null,
+      "omschrijving": "het denkende ding: wat het 'ik' volgens Descartes is, los van elk lichaam",
+      "zinnen": [
+        {
+          "soort": "definitie",
+          "tekst": "Het 'ik' uit 'ik denk, dus ik ben' is voor Descartes alleen een denkend ding, in het Latijn de ___.",
+          "bron": "H3 › Van de methodische twijfel naar de *res cogitans*"
+        },
+        {
+          "soort": "context",
+          "tekst": "Over een lichaam zegt de zekerheid 'ik denk, dus ik ben' niets: Descartes kent zichzelf eerst enkel als ___.",
+          "bron": "H3 › Van de methodische twijfel naar de *res cogitans*"
+        },
+        {
+          "soort": "wie",
+          "tekst": "René Descartes noemt de geest, die hij als aparte substantie van het lichaam onderscheidt, de ___.",
+          "bron": "H3 › Van de methodische twijfel naar de *res cogitans*"
+        }
+      ],
+      "concepten": [
+        "res-cogitans",
+        "descartes"
+      ],
+      "bron": "H3 › Van de methodische twijfel naar de *res cogitans*",
+      "teControleren": false
+    },
+    {
+      "id": "volkspsychologie",
+      "begrip": "volkspsychologie",
+      "varianten": [],
+      "lijst": false,
+      "woorden": 1,
+      "familie": null,
+      "omschrijving": "de alledaagse, primitieve theorie met begrippen als overtuiging, verlangen en gevoel, die eliminativisten vergelijken met mythologische verklaringen",
+      "zinnen": [
+        {
+          "soort": "definitie",
+          "tekst": "Begrippen als overtuiging, verlangen en gevoel horen volgens eliminativisten bij een primitieve alledaagse theorie, de ___.",
+          "bron": "H3 › Eliminativistisch fysicalisme (radicaal)"
+        },
+        {
+          "soort": "wie",
+          "tekst": "Volgens Paul en Patricia Churchland is de ___ te vergelijken met mythologische verklaringen en zal ze verdwijnen zoals de flogistontheorie.",
+          "bron": "H3 › Eliminativistisch fysicalisme (radicaal)"
+        },
+        {
+          "soort": "voorbeeld",
+          "tekst": "Wie zegt 'ik voel me niet goed' in plaats van 'mijn endorfineniveau staat zo laag', spreekt in de taal van de ___.",
+          "bron": "H3 › Eliminativistisch fysicalisme (radicaal)"
+        }
+      ],
+      "concepten": [
+        "volkspsychologie",
+        "eliminativistisch-fysicalisme"
+      ],
+      "bron": "H3 › Eliminativistisch fysicalisme (radicaal)",
+      "teControleren": false
+    },
+    {
+      "id": "kennisargument",
+      "begrip": "kennisargument",
+      "varianten": [],
+      "lijst": false,
+      "woorden": 1,
+      "familie": null,
+      "omschrijving": "Frank Jacksons gedachte-experiment over Mary, die alles weet over kleurwaarneming en toch iets nieuws leert wanneer ze voor het eerst rood ziet",
+      "zinnen": [
+        {
+          "soort": "wie",
+          "tekst": "Frank Jacksons gedachte-experiment 'What Mary didn't know' (1986) staat ook bekend als het ___.",
+          "bron": "H3 › Qualia: het sterkste argument voor het eigenschapsdualisme"
+        },
+        {
+          "soort": "definitie",
+          "tekst": "Het argument dat Mary, die alles weet over de fysica van kleurwaarneming, toch iets nieuws leert wanneer ze voor het eerst een rode tomaat ziet, heet het ___.",
+          "bron": "H3 › Qualia: het sterkste argument voor het eigenschapsdualisme"
+        },
+        {
+          "soort": "context",
+          "tekst": "Het ___ besluit dat mentale eigenschappen verschillen van fysische, omdat de subjectieve ervaring iets toevoegt aan alle fysische informatie.",
+          "bron": "H3 › Qualia: het sterkste argument voor het eigenschapsdualisme"
+        }
+      ],
+      "concepten": [
+        "kennisargument",
+        "jackson",
+        "qualia"
+      ],
+      "bron": "H3 › Qualia: het sterkste argument voor het eigenschapsdualisme",
+      "teControleren": false
+    },
+    {
+      "id": "eerstepersoonsperspectief",
+      "begrip": "eerstepersoonsperspectief",
+      "varianten": [],
+      "lijst": false,
+      "woorden": 1,
+      "familie": null,
+      "omschrijving": "het subjectieve gezichtspunt van de beleving: hoe iets voelt voor wie het ervaart",
+      "zinnen": [
+        {
+          "soort": "definitie",
+          "tekst": "Hoe het voelt om een vleermuis te zijn, is volgens Nagel alleen toegankelijk vanuit het ___, het gezichtspunt van de subjectieve beleving.",
+          "bron": "H3 › Qualia: het sterkste argument voor het eigenschapsdualisme"
+        },
+        {
+          "soort": "wie",
+          "tekst": "Thomas Nagel stelt dat het objectieve gezichtspunt van de wetenschap fundamenteel verschilt van het ___.",
+          "bron": "H3 › Qualia: het sterkste argument voor het eigenschapsdualisme"
+        },
+        {
+          "soort": "context",
+          "tekst": "Dat de wetenschap nooit zal kunnen vertellen hoe het is om een vleermuis te zijn, is geen kwestie van tijd of technologie: haar objectieve blik kan het ___ niet vervangen.",
+          "bron": "H3 › Qualia: het sterkste argument voor het eigenschapsdualisme"
+        }
+      ],
+      "concepten": [
+        "eerstepersoonsperspectief",
+        "nagel-vleermuis",
+        "qualia"
+      ],
+      "bron": "H3 › Qualia: het sterkste argument voor het eigenschapsdualisme",
+      "teControleren": false
+    },
+    {
+      "id": "derdepersoonsperspectief",
+      "begrip": "derdepersoonsperspectief",
+      "varianten": [],
+      "lijst": false,
+      "woorden": 1,
+      "familie": null,
+      "omschrijving": "het objectieve, wetenschappelijke gezichtspunt van buitenaf (a God's eye view)",
+      "zinnen": [
+        {
+          "soort": "definitie",
+          "tekst": "Het objectieve, wetenschappelijke gezichtspunt, a God's eye view, heet bij Nagel het ___.",
+          "bron": "H3 › Qualia: het sterkste argument voor het eigenschapsdualisme"
+        },
+        {
+          "soort": "voorbeeld",
+          "tekst": "Hoe echolocatie werkt, tot in de hersenen van een vleermuis, kan de wetenschap perfect beschrijven vanuit het ___.",
+          "bron": "H3 › Qualia: het sterkste argument voor het eigenschapsdualisme"
+        },
+        {
+          "soort": "context",
+          "tekst": "Het materialisme van La Mettrie laat alleen gelden wat waarneembaar is, en kiest daarmee voor het ___.",
+          "bron": "H3 › 4. De mens als machine"
+        }
+      ],
+      "concepten": [
+        "derdepersoonsperspectief",
+        "nagel-vleermuis"
+      ],
+      "bron": "H3 › Qualia: het sterkste argument voor het eigenschapsdualisme",
+      "teControleren": false
+    },
+    {
+      "id": "programmaverklaring",
+      "begrip": "programmaverklaring",
+      "varianten": [],
+      "lijst": false,
+      "woorden": 1,
+      "familie": null,
+      "omschrijving": "een ambitieus project om iets (hier de geest) volledig met natuurlijke oorzaken te verklaren, ook al weten we nog niet hoe",
+      "zinnen": [
+        {
+          "soort": "definitie",
+          "tekst": "Omdat La Mettrie niet kon zeggen hoe de materie precies denkt, maar wel de mens volledig met natuurlijke oorzaken wilde verklaren, noemt men zijn materialisme een ___.",
+          "bron": "H3 › 4. De mens als machine"
+        },
+        {
+          "soort": "context",
+          "tekst": "Na Hempels kritiek blijkt ook het hedendaagse fysicalisme vooral een geloofsbelijdenis, een ___.",
+          "bron": "H3 › Kritiek op het fysicalisme"
+        },
+        {
+          "soort": "voorbeeld",
+          "tekst": "Dat Darwin erfelijkheid aannam zonder te weten hoe ze werkt, toont volgens de prof dat een ___ wetenschappelijk respectabel kan zijn.",
+          "bron": "H3 › 4. De mens als machine"
+        }
+      ],
+      "concepten": [
+        "programmaverklaring",
+        "la-mettrie",
+        "materialisme"
+      ],
+      "bron": "H3 › 4. De mens als machine",
+      "teControleren": false
+    }
+  ],
+  "stellingen": [
+    {
+      "id": "fi3-st01",
+      "tekst": "Volgens Thomas Nagel zal de wetenschap ons vroeg of laat kunnen vertellen hoe het is om een vleermuis te zijn.",
+      "juist": false,
+      "foutWoord": "vroeg of laat",
+      "correct": "nooit",
+      "correctAfleiders": [
+        {
+          "tekst": "met betere technologie",
+          "waarom": "volgens Nagel is het geen kwestie van tijd of technologie: het derdepersoonsperspectief verschilt fundamenteel van het eerstepersoonsperspectief"
+        },
+        {
+          "tekst": "via hersenonderzoek",
+          "waarom": "hersenonderzoek blijft een objectieve beschrijving van buitenaf; het zegt niets over hoe het voelt"
+        },
+        {
+          "tekst": "binnenkort",
+          "waarom": "ook dit maakt er een kwestie van tijd van, wat Nagel net ontkent"
+        }
+      ],
+      "reden": "Fout: volgens Nagel ('What is it like to be a bat?') kan de wetenschap dat nooit, omdat het wetenschappelijke derdepersoonsperspectief (God's eye view) fundamenteel verschilt van het subjectieve eerstepersoonsperspectief van de beleving.",
+      "concepten": [
+        "nagel-vleermuis",
+        "eerstepersoonsperspectief",
+        "qualia"
+      ],
+      "bron": "H3 › Qualia: het sterkste argument voor het eigenschapsdualisme",
+      "uitleg": "Voorbeeldexamen A11. De wetenschap kan echolocatie perfect beschrijven, maar niet hoe het voelt om een vleermuis te zijn.",
+      "teControleren": false
+    },
+    {
+      "id": "fi3-st02",
+      "tekst": "Het eliminativistisch fysicalisme beweert dat mentale fenomenen wel bestaan, maar samenvallen met hersentoestanden.",
+      "juist": false,
+      "foutWoord": "eliminativistisch fysicalisme",
+      "correct": "reductionistisch fysicalisme",
+      "correctAfleiders": [
+        {
+          "tekst": "eigenschapsdualisme",
+          "waarom": "volgens het eigenschapsdualisme verschillen mentale eigenschappen net van fysische; ze vallen dus niet samen"
+        },
+        {
+          "tekst": "substantiedualisme",
+          "waarom": "het substantiedualisme ziet de geest als een aparte substantie, los van het lichaam"
+        },
+        {
+          "tekst": "kennisargument",
+          "waarom": "het kennisargument (Mary) besluit dat mentale eigenschappen iets toevoegen aan alle fysische kennis, dus dat ze niet samenvallen"
+        }
+      ],
+      "reden": "Fout: dat is het reductionistisch fysicalisme. Het eliminativistisch fysicalisme zegt dat de mentale fenomenen van de alledaagse psychologie niet bestaan.",
+      "concepten": [
+        "eliminativistisch-fysicalisme",
+        "reductionistisch-fysicalisme"
+      ],
+      "bron": "H3 › 5. Van materialisme naar fysicalisme",
+      "uitleg": "Z2 C4. Verwar de twee vormen van fysicalisme niet: eliminativistisch = bestaan niet, reductionistisch = bestaan wel, maar zijn hersenprocessen.",
+      "teControleren": false
+    },
+    {
+      "id": "fi3-st03",
+      "tekst": "René Descartes geldt als de grondlegger van het moderne dualisme.",
+      "juist": true,
+      "reden": "Juist: Descartes besluit uit het cogito dat het 'ik' een denkend ding (res cogitans) is dat substantieel verschilt van de materie, ook van het lichaam; dat is het substantiedualisme.",
+      "redenAfleiders": [
+        {
+          "tekst": "Omdat hij als eerste stelde dat de mens een machine is.",
+          "waarom": "dat is La Mettrie (L'homme machine), de eerste moderne materialist"
+        },
+        {
+          "tekst": "Omdat hij stelde dat het brein alles veroorzaakt, maar dat mentale eigenschappen verschillen van fysische.",
+          "waarom": "dat is het eigenschapsdualisme, niet Descartes' substantiedualisme"
+        },
+        {
+          "tekst": "Omdat hij met de pijnappelklier overtuigend verklaarde hoe geest en lichaam op elkaar inwerken.",
+          "waarom": "de pijnappelklier verklaart niets; de causale relatie is net het grote probleem van zijn dualisme"
+        }
+      ],
+      "concepten": [
+        "descartes",
+        "dualisme",
+        "res-cogitans"
+      ],
+      "bron": "H3 › Van de methodische twijfel naar de *res cogitans*",
+      "uitleg": "Descartes is de 'founding father' van het moderne dualisme.",
+      "teControleren": false
+    },
+    {
+      "id": "fi3-st04",
+      "tekst": "La Mettrie geldt als de eerste moderne materialist.",
+      "juist": true,
+      "reden": "Juist: in L'homme machine (1748) stelt La Mettrie dat de mens één geheel, één machine is, en dat lichamelijke én mentale processen materieel zijn, zonder beroep op een ziel.",
+      "redenAfleiders": [
+        {
+          "tekst": "Omdat hij als arts aantoonde dat de geest via de pijnappelklier op het lichaam inwerkt.",
+          "waarom": "de pijnappelklier is Descartes' poging; La Mettrie zag geen wisselwerking tussen twee dingen maar een verstrengeling"
+        },
+        {
+          "tekst": "Omdat hij precies kon uitleggen hoe de materie denkt.",
+          "waarom": "dat kon hij net niet; daarom is zijn materialisme een programmaverklaring"
+        },
+        {
+          "tekst": "Omdat hij de psychologie wilde elimineren zoals de flogistontheorie.",
+          "waarom": "dat is het eliminativistisch fysicalisme van de Churchlands (20e eeuw)"
+        }
+      ],
+      "concepten": [
+        "la-mettrie",
+        "materialisme"
+      ],
+      "bron": "H3 › 4. De mens als machine",
+      "uitleg": "Descartes zag het lichaam al als automaat, maar liet het besturen door een ziel; La Mettrie denkt dat radicaal door.",
+      "teControleren": false
+    },
+    {
+      "id": "fi3-st05",
+      "tekst": "Volgens Descartes is de geest deelbaar en ruimtelijk.",
+      "juist": false,
+      "foutWoord": "geest",
+      "correct": "lichaam",
+      "correctAfleiders": [
+        {
+          "tekst": "res cogitans",
+          "waarom": "de res cogitans is net de geest, het denkende ding, dat volgens Descartes ondeelbaar en niet-ruimtelijk is"
+        },
+        {
+          "tekst": "bewustzijn",
+          "waarom": "het bewustzijn is voor Descartes de geest, die ondeelbaar en niet-ruimtelijk is"
+        },
+        {
+          "tekst": "ziel",
+          "waarom": "de ziel valt voor Descartes samen met de denkende geest, niet met het uitgebreide lichaam"
+        }
+      ],
+      "reden": "Fout: volgens Descartes is het lichaam deelbaar (op de dissectietafel) en ruimtelijk (volume in drie dimensies); de geest is ondeelbaar en niet-ruimtelijk.",
+      "concepten": [
+        "descartes",
+        "dualisme",
+        "principe-van-identiteit"
+      ],
+      "bron": "H3 › Twee argumenten en het principe van identiteit",
+      "uitleg": "Dit is Descartes' tweede argument voor het dualisme.",
+      "teControleren": false
+    },
+    {
+      "id": "fi3-st06",
+      "tekst": "Het principe van identiteit, waar Descartes impliciet op steunt, werd later vooral door La Mettrie geformuleerd.",
+      "juist": false,
+      "foutWoord": "La Mettrie",
+      "correct": "Leibniz",
+      "correctAfleiders": [
+        {
+          "tekst": "Jack Smart",
+          "waarom": "Smart is een vertegenwoordiger van het reductionistisch fysicalisme (20e eeuw)"
+        },
+        {
+          "tekst": "Frank Jackson",
+          "waarom": "Jackson bedacht het Mary-argument (kennisargument) voor het eigenschapsdualisme"
+        },
+        {
+          "tekst": "Carl Hempel",
+          "waarom": "Hempel gaf de kritiek 'welke fysica?' op het fysicalisme"
+        }
+      ],
+      "reden": "Fout: het principe van identiteit werd vooral door Leibniz geformuleerd; La Mettrie is de eerste moderne materialist (L'homme machine).",
+      "concepten": [
+        "principe-van-identiteit",
+        "la-mettrie"
+      ],
+      "bron": "H3 › Twee argumenten en het principe van identiteit",
+      "uitleg": "Twee dingen met dezelfde eigenschappen zijn hetzelfde; met verschillende eigenschappen verschillend.",
+      "teControleren": false
+    },
+    {
+      "id": "fi3-st07",
+      "tekst": "Volgens het principe van identiteit zijn twee dingen met verschillende eigenschappen ook verschillende dingen.",
+      "juist": true,
+      "reden": "Juist: het principe zegt dat dingen met dezelfde eigenschappen hetzelfde zijn en dingen met verschillende eigenschappen verschillend; daarom besluit Descartes dat geest en lichaam verschillen.",
+      "redenAfleiders": [
+        {
+          "tekst": "Omdat twee dingen die we kunnen betwijfelen altijd verschillend zijn.",
+          "waarom": "betwijfelbaarheid hangt af van de twijfelaar (Clark Kent/Superman) en zegt niets over identiteit"
+        },
+        {
+          "tekst": "Omdat het principe van identiteit door Descartes zelf expliciet geformuleerd werd.",
+          "waarom": "Descartes steunt er impliciet op; het werd vooral door Leibniz geformuleerd"
+        },
+        {
+          "tekst": "Omdat elke mentale toestand overeenkomt met een hersenproces.",
+          "waarom": "dat is de stelling van het reductionistisch fysicalisme en heeft niets met het principe te maken"
+        }
+      ],
+      "concepten": [
+        "principe-van-identiteit",
+        "descartes"
+      ],
+      "bron": "H3 › Twee argumenten en het principe van identiteit",
+      "uitleg": "Het principe heeft twee delen; dit is het tweede.",
+      "teControleren": false
+    },
+    {
+      "id": "fi3-st08",
+      "tekst": "Dat je kunt geloven dat Clark Kent bestaat en tegelijk twijfelen aan Superman, toont dat onbetwijfelbaarheid geen eigenschap van het ding zelf is.",
+      "juist": true,
+      "reden": "Juist: of iets betwijfeld wordt, hangt af van wie twijfelt, niet van het ding; Clark Kent en Superman zijn dezelfde persoon. Daardoor houdt Descartes' eerste argument (de geest is onbetwijfelbaar, het lichaam niet) geen stand.",
+      "redenAfleiders": [
+        {
+          "tekst": "Omdat Clark Kent en Superman verschillende eigenschappen hebben en dus volgens het principe van identiteit verschillend zijn.",
+          "waarom": "net omgekeerd: het gaat om dezelfde persoon, wat toont dat (on)betwijfelbaarheid geen echte eigenschap van het ding is"
+        },
+        {
+          "tekst": "Omdat het voorbeeld aantoont dat de geest deelbaar is.",
+          "waarom": "dat is de tweede kritiek (bewustzijn valt weg in slaap of coma)"
+        },
+        {
+          "tekst": "Omdat het voorbeeld het probleem van andere geesten illustreert.",
+          "waarom": "dat probleem gaat over hoe we weten dat anderen een geest hebben, niet over Descartes' argument"
+        }
+      ],
+      "concepten": [
+        "descartes",
+        "dualisme"
+      ],
+      "bron": "H3 › Kritiek op de argumenten",
+      "uitleg": "Deze kritiek richt zich op de weg naar Descartes' conclusie, nog niet op het dualisme zelf.",
+      "teControleren": false
+    },
+    {
+      "id": "fi3-st09",
+      "tekst": "Dat ons bewustzijn wegvalt in de slaap of in coma, is een argument tegen de onbetwijfelbaarheid van de geest.",
+      "juist": false,
+      "foutWoord": "onbetwijfelbaarheid",
+      "correct": "ondeelbaarheid",
+      "correctAfleiders": [
+        {
+          "tekst": "niet-ruimtelijkheid",
+          "waarom": "het wegvallen van bewustzijn zegt niets over een plaats in de ruimte"
+        },
+        {
+          "tekst": "onsterfelijkheid",
+          "waarom": "onsterfelijkheid van de ziel is geen argument van Descartes in H3"
+        },
+        {
+          "tekst": "onmiddellijke toegankelijkheid",
+          "waarom": "dat is een eigenschap van mentale toestanden in het eigenschapsdualisme, niet het punt van deze kritiek"
+        }
+      ],
+      "reden": "Fout: het is een argument tegen de ondeelbaarheid van de geest; het bewustzijn is geen ononderbroken stroom, dus ook de geest lijkt 'deelbaar'. De onbetwijfelbaarheid wordt weerlegd met Clark Kent en Superman.",
+      "concepten": [
+        "descartes",
+        "dualisme"
+      ],
+      "bron": "H3 › Kritiek op de argumenten",
+      "uitleg": "Twee argumenten van Descartes, twee kritieken: Clark Kent tegen onbetwijfelbaarheid, slaap/coma tegen ondeelbaarheid.",
+      "teControleren": false
+    },
+    {
+      "id": "fi3-st10",
+      "tekst": "Het beeld van een trein op perron 1 die botst met een trein op perron 7 is kritiek op het substantiedualisme zelf.",
+      "juist": true,
+      "reden": "Juist: het illustreert (Jaworski) het causale probleem: hoe kan een immateriële, niet-ruimtelijke geest inwerken op een materieel lichaam? Dat raakt het dualisme zelf, niet alleen de argumenten van Descartes.",
+      "redenAfleiders": [
+        {
+          "tekst": "Omdat het toont dat Descartes' argument van de onbetwijfelbaarheid niet klopt.",
+          "waarom": "dat is kritiek op de argumenten (Clark Kent/Superman), niet op het dualisme zelf"
+        },
+        {
+          "tekst": "Omdat het toont dat het brein alles veroorzaakt.",
+          "waarom": "dat is de stelling van het eigenschapsdualisme, geen kritiek"
+        },
+        {
+          "tekst": "Omdat het toont dat de pijnappelklier de overgangsplaats tussen lichaam en geest is.",
+          "waarom": "de pijnappelklier verklaart volgens de kritiek net niets"
+        }
+      ],
+      "concepten": [
+        "substantiedualisme",
+        "dualisme"
+      ],
+      "bron": "H3 › Het grote probleem: de causale relatie tussen lichaam en geest",
+      "uitleg": "Er is duidelijk wisselwerking (geluid → ergernis → wijzen), maar het substantiedualisme kan die niet verklaren.",
+      "teControleren": false
+    },
+    {
+      "id": "fi3-st11",
+      "tekst": "Volgens het substantiedualisme veroorzaakt het brein alles, ook de mentale toestanden.",
+      "juist": false,
+      "foutWoord": "substantiedualisme",
+      "correct": "eigenschapsdualisme",
+      "correctAfleiders": [
+        {
+          "tekst": "dualisme van Descartes",
+          "waarom": "Descartes ziet de geest als een aparte substantie die niet door het brein veroorzaakt wordt"
+        },
+        {
+          "tekst": "eliminativistisch fysicalisme",
+          "waarom": "dat ontkent dat mentale toestanden bestaan, dus kan het brein ze niet veroorzaken"
+        },
+        {
+          "tekst": "kennisargument",
+          "waarom": "het kennisargument is een gedachte-experiment over Mary, geen positie over wat alles veroorzaakt"
+        }
+      ],
+      "reden": "Fout: dat zegt het eigenschapsdualisme, dat maar één soort ding aanneemt (het brein) maar mentale eigenschappen wel onderscheidt van fysische; zo lost het het causale probleem van het substantiedualisme op.",
+      "concepten": [
+        "eigenschapsdualisme",
+        "substantiedualisme"
+      ],
+      "bron": "H3 › Eigenschapsdualisme",
+      "uitleg": "Substantiedualisme = twee dingen; eigenschapsdualisme = één ding met twee soorten eigenschappen.",
+      "teControleren": false
+    },
+    {
+      "id": "fi3-st12",
+      "tekst": "Volgens het eigenschapsdualisme zijn mentale toestanden niet publiek toegankelijk, maar wel onmiddellijk toegankelijk voor onszelf.",
+      "juist": true,
+      "reden": "Juist: anders dan het lichaam, dat iedereen kan zien, kent alleen ikzelf mijn mentale toestanden rechtstreeks; anderen kennen ze hooguit indirect via mijn gedrag.",
+      "redenAfleiders": [
+        {
+          "tekst": "Omdat de geest een andere substantie is dan het lichaam.",
+          "waarom": "dat is het substantiedualisme; het eigenschapsdualisme neemt maar één soort ding aan"
+        },
+        {
+          "tekst": "Omdat anderen onze geest rechtstreeks via ons gedrag kennen.",
+          "waarom": "gedrag geeft hooguit indirecte en soms misleidende toegang (huilen kan ook geluk zijn)"
+        },
+        {
+          "tekst": "Omdat mentale toestanden eigenlijk niet bestaan.",
+          "waarom": "dat is het eliminativistisch fysicalisme"
+        }
+      ],
+      "concepten": [
+        "eigenschapsdualisme",
+        "probleem-van-andere-geesten"
+      ],
+      "bron": "H3 › Eigenschapsdualisme",
+      "uitleg": "Uit die eigenschappen volgt het probleem van andere geesten.",
+      "teControleren": false
+    },
+    {
+      "id": "fi3-st13",
+      "tekst": "Het probleem van andere geesten ontstaat omdat we de geest van anderen alleen rechtstreeks kennen.",
+      "juist": false,
+      "foutWoord": "rechtstreeks",
+      "correct": "indirect",
+      "correctAfleiders": [
+        {
+          "tekst": "onmiddellijk",
+          "waarom": "onmiddellijke toegang hebben we alleen tot onze eigen geest"
+        },
+        {
+          "tekst": "volledig",
+          "waarom": "we kennen de geest van anderen net niet volledig, alleen via hun gedrag"
+        },
+        {
+          "tekst": "publiek",
+          "waarom": "mentale toestanden zijn volgens het eigenschapsdualisme net niet publiek toegankelijk"
+        }
+      ],
+      "reden": "Fout: we kennen de geest van anderen alleen indirect, via hun gedrag, en dat kan misleiden; daardoor hebben we geen zekerheid dat anderen een geest hebben zoals wij.",
+      "concepten": [
+        "probleem-van-andere-geesten",
+        "eigenschapsdualisme"
+      ],
+      "bron": "H3 › Eigenschapsdualisme",
+      "uitleg": "Rechtstreekse toegang heb ik alleen tot mijn eigen geest.",
+      "teControleren": false
+    },
+    {
+      "id": "fi3-st14",
+      "tekst": "In het gedachte-experiment van Frank Jackson leert Mary iets nieuws wanneer ze voor het eerst een rode tomaat ziet.",
+      "juist": true,
+      "reden": "Juist: Mary weet alles over de fysica van kleurwaarneming, maar leert pas buiten hoe het is om rood te zien; als die subjectieve ervaring nieuwe kennis oplevert, verschillen mentale eigenschappen van fysische.",
+      "redenAfleiders": [
+        {
+          "tekst": "Omdat ze voordien nog niets wist over de fysica van kleurwaarneming.",
+          "waarom": "Mary weet net alles over de fysica en neurobiologie van kleurwaarneming"
+        },
+        {
+          "tekst": "Omdat ze leert hoe het voelt om een vleermuis te zijn.",
+          "waarom": "dat is het gedachte-experiment van Nagel"
+        },
+        {
+          "tekst": "Omdat ze ontdekt dat haar geest een andere substantie is dan haar lichaam.",
+          "waarom": "het kennisargument steunt het eigenschapsdualisme, niet het substantiedualisme"
+        }
+      ],
+      "concepten": [
+        "kennisargument",
+        "jackson",
+        "qualia"
+      ],
+      "bron": "H3 › Qualia: het sterkste argument voor het eigenschapsdualisme",
+      "uitleg": "'What Mary didn't know' (1986), het kennisargument.",
+      "teControleren": false
+    },
+    {
+      "id": "fi3-st15",
+      "tekst": "Met het gedachte-experiment over Mary steunt Frank Jackson het reductionistisch fysicalisme.",
+      "juist": false,
+      "foutWoord": "reductionistisch fysicalisme",
+      "correct": "eigenschapsdualisme",
+      "correctAfleiders": [
+        {
+          "tekst": "eliminativistisch fysicalisme",
+          "waarom": "dat ontkent mentale fenomenen, terwijl Mary net toont dat de ervaring iets toevoegt"
+        },
+        {
+          "tekst": "materialisme",
+          "waarom": "het argument toont dat alle fysische kennis niet volstaat, wat tegen het materialisme ingaat"
+        },
+        {
+          "tekst": "substantiedualisme",
+          "waarom": "het argument gaat over eigenschappen (mentale vs. fysische), niet over twee substanties"
+        }
+      ],
+      "reden": "Fout: het Mary-argument steunt het eigenschapsdualisme: als de subjectieve ervaring van rood nieuwe kennis oplevert bovenop alle fysische kennis, dan verschillen mentale eigenschappen van fysische.",
+      "concepten": [
+        "kennisargument",
+        "jackson",
+        "eigenschapsdualisme"
+      ],
+      "bron": "H3 › Qualia: het sterkste argument voor het eigenschapsdualisme",
+      "uitleg": "Qualia zijn het sterkste argument voor het eigenschapsdualisme en de eerste kritiek op het fysicalisme.",
+      "teControleren": false
+    },
+    {
+      "id": "fi3-st16",
+      "tekst": "In 'What is it like to be a bat?' stelt Frank Jackson dat de wetenschap ons niet kan leren hoe het voelt om een vleermuis te zijn.",
+      "juist": false,
+      "foutWoord": "Frank Jackson",
+      "correct": "Thomas Nagel",
+      "correctAfleiders": [
+        {
+          "tekst": "Descartes",
+          "waarom": "Descartes is de grondlegger van het substantiedualisme; de vleermuis komt niet van hem"
+        },
+        {
+          "tekst": "La Mettrie",
+          "waarom": "La Mettrie is materialist en zou de geest net volledig natuurlijk willen verklaren"
+        },
+        {
+          "tekst": "Carl Hempel",
+          "waarom": "Hempel stelt de vraag 'welke fysica?' bij het fysicalisme"
+        }
+      ],
+      "reden": "Fout: 'What is it like to be a bat?' (1974) is van Thomas Nagel; Frank Jackson bedacht het gedachte-experiment over Mary ('What Mary didn't know').",
+      "concepten": [
+        "nagel-vleermuis",
+        "jackson"
+      ],
+      "bron": "H3 › Qualia: het sterkste argument voor het eigenschapsdualisme",
+      "uitleg": "Twee qualia-experimenten: Mary (Jackson) en de vleermuis (Nagel). Nagel komt ook terug in H11 (perversie): niet verwarren.",
+      "teControleren": false
+    },
+    {
+      "id": "fi3-st17",
+      "tekst": "Volgens Nagel kan de wetenschap perfect beschrijven hoe de echolocatie van een vleermuis werkt.",
+      "juist": true,
+      "reden": "Juist: vanuit het derdepersoonsperspectief kan de wetenschap het sonarsysteem tot in de hersenen beschrijven; wat ze niet kan, is ons leren hoe het voelt om een vleermuis te zijn (eerstepersoonsperspectief).",
+      "redenAfleiders": [
+        {
+          "tekst": "Omdat blinde mensen die goed horen hetzelfde beleven als een vleermuis.",
+          "waarom": "volgens de les komen ook zij niet in de buurt van hoe een vleermuis de wereld in kaart brengt"
+        },
+        {
+          "tekst": "Omdat het eerstepersoonsperspectief herleidbaar is tot het derdepersoonsperspectief.",
+          "waarom": "Nagel stelt net dat ze fundamenteel verschillen"
+        },
+        {
+          "tekst": "Omdat de vleermuis fylogenetisch ver van ons af staat.",
+          "waarom": "de vleermuis is net vrij verwant met ons; en dat verklaart niet wat de wetenschap kan"
+        }
+      ],
+      "concepten": [
+        "nagel-vleermuis",
+        "derdepersoonsperspectief"
+      ],
+      "bron": "H3 › Qualia: het sterkste argument voor het eigenschapsdualisme",
+      "uitleg": "De beperking van de wetenschap zit niet in de beschrijving van het mechanisme, maar in de subjectieve beleving.",
+      "teControleren": false
+    },
+    {
+      "id": "fi3-st18",
+      "tekst": "Het materialisme van La Mettrie heet een programmaverklaring omdat hij precies kon uitleggen hoe de materie denkt.",
+      "juist": false,
+      "foutWoord": "precies kon uitleggen",
+      "correct": "nog niet kon uitleggen",
+      "correctAfleiders": [
+        {
+          "tekst": "met de pijnappelklier aantoonde",
+          "waarom": "de pijnappelklier is Descartes' (vage) overgangsplaats tussen geest en lichaam"
+        },
+        {
+          "tekst": "via het DNA kon aantonen",
+          "waarom": "DNA werd pas in de 20e eeuw ontdekt; La Mettrie leefde in de 18e eeuw"
+        },
+        {
+          "tekst": "met de flogistontheorie verklaarde",
+          "waarom": "de flogistontheorie is het voorbeeld van de eliminativisten, niet van La Mettrie"
+        }
+      ],
+      "reden": "Fout: hoe de materie precies denkt, bleef in de 18e eeuw onduidelijk; daarom is zijn materialisme een programmaverklaring: een ambitieus project om de mens volledig natuurlijk te verklaren, ook al weten we nog niet hoe.",
+      "concepten": [
+        "programmaverklaring",
+        "la-mettrie",
+        "materialisme"
+      ],
+      "bron": "H3 › 4. De mens als machine",
+      "uitleg": "Vergelijk met Darwin, die erfelijkheid aannam zonder te weten hoe ze werkt.",
+      "teControleren": false
+    },
+    {
+      "id": "fi3-st19",
+      "tekst": "Volgens La Mettrie is het denken een eigenschap van de materie zelf.",
+      "juist": true,
+      "reden": "Juist: voor La Mettrie is het denken een eigenschap van de materie, en die eigenschap is zelf materieel, niet van een andere aard; dat onderscheidt hem van het eigenschapsdualisme.",
+      "redenAfleiders": [
+        {
+          "tekst": "Daarom is La Mettrie eigenlijk een eigenschapsdualist.",
+          "waarom": "nee: bij het eigenschapsdualisme zijn mentale eigenschappen niet-fysisch, bij La Mettrie zijn ze zelf materieel"
+        },
+        {
+          "tekst": "Omdat een immateriële ziel het lichaam bestuurt.",
+          "waarom": "dat is het beeld van Descartes; La Mettrie verwerpt de ziel als obscure entiteit"
+        },
+        {
+          "tekst": "Omdat mentale fenomenen volgens hem niet bestaan.",
+          "waarom": "dat is het eliminativistisch fysicalisme van de Churchlands"
+        }
+      ],
+      "concepten": [
+        "la-mettrie",
+        "materialisme",
+        "eigenschapsdualisme"
+      ],
+      "bron": "H3 › 4. De mens als machine",
+      "uitleg": "Het klinkt als eigenschapsdualisme, maar het cruciale verschil is dat de eigenschap materieel is.",
+      "teControleren": false
+    },
+    {
+      "id": "fi3-st20",
+      "tekst": "Dat een auto een chauffeur nodig heeft, pleit volgens de prof eerder voor Descartes dan voor La Mettrie.",
+      "juist": true,
+      "reden": "Juist: de auto-analogie voor het lichaam loopt mank, want een auto heeft een chauffeur of input van buitenaf nodig; zo'n extern sturend principe lijkt op Descartes' ziel die het lichaam bestuurt.",
+      "redenAfleiders": [
+        {
+          "tekst": "Omdat Descartes het lichaam niet als een automaat zag.",
+          "waarom": "Descartes zag het lichaam wel als automaat, maar liet het besturen door een ziel"
+        },
+        {
+          "tekst": "Omdat een auto brandstof en onderhoud nodig heeft.",
+          "waarom": "dat deel van de analogie past net bij La Mettries zelf-aangedreven machine"
+        },
+        {
+          "tekst": "Omdat La Mettrie aannam dat de ziel apart van het lichaam bestaat.",
+          "waarom": "La Mettrie verwerpt een aparte ziel; de mens is één machine"
+        }
+      ],
+      "concepten": [
+        "la-mettrie",
+        "descartes",
+        "materialisme"
+      ],
+      "bron": "H3 › 4. De mens als machine",
+      "uitleg": "Kritiek van de prof op de vergelijking uit het handboek.",
+      "teControleren": false
+    },
+    {
+      "id": "fi3-st21",
+      "tekst": "Volgens het reductionistisch fysicalisme zal de psychologie verdwijnen zoals de flogistontheorie.",
+      "juist": false,
+      "foutWoord": "reductionistisch fysicalisme",
+      "correct": "eliminativistisch fysicalisme",
+      "correctAfleiders": [
+        {
+          "tekst": "eigenschapsdualisme",
+          "waarom": "het eigenschapsdualisme erkent mentale eigenschappen net als iets eigens"
+        },
+        {
+          "tekst": "substantiedualisme",
+          "waarom": "het substantiedualisme ziet de geest als aparte substantie; de psychologie verdwijnt dan zeker niet"
+        },
+        {
+          "tekst": "kennisargument",
+          "waarom": "het kennisargument toont dat subjectieve ervaring iets toevoegt; het pleit niet voor het verdwijnen van de psychologie"
+        }
+      ],
+      "reden": "Fout: het eliminativistisch fysicalisme (Churchlands) voorspelt dat de volkspsychologie verdwijnt zoals de flogistontheorie; het reductionistisch fysicalisme laat ze zinvol blijven (water = H₂O).",
+      "concepten": [
+        "eliminativistisch-fysicalisme",
+        "flogistontheorie",
+        "reductionistisch-fysicalisme"
+      ],
+      "bron": "H3 › Eliminativistisch fysicalisme (radicaal)",
+      "uitleg": "Flogiston → eliminativistisch; water/H₂O → reductionistisch.",
+      "teControleren": false
+    },
+    {
+      "id": "fi3-st22",
+      "tekst": "Het reductionistisch fysicalisme gebruikt het voorbeeld van water als H₂O.",
+      "juist": true,
+      "reden": "Juist: de wetenschappelijke beschrijving H₂O schaft het gewone begrip 'water' niet af maar onderbouwt het; zo blijft spreken over overtuigingen zinvol, ook al zijn het hersenprocessen.",
+      "redenAfleiders": [
+        {
+          "tekst": "Om aan te tonen dat het woord 'water' zal verdwijnen zoals flogiston.",
+          "waarom": "net omgekeerd; het verdwijnen van een begrip is de redenering van het eliminativistisch fysicalisme"
+        },
+        {
+          "tekst": "Om aan te tonen dat mentale eigenschappen verschillen van fysische.",
+          "waarom": "dat is het eigenschapsdualisme"
+        },
+        {
+          "tekst": "Omdat Jack Smart de chemische structuur van water ontdekte.",
+          "waarom": "dat staat nergens; Smart is enkel een vertegenwoordiger van de positie"
+        }
+      ],
+      "concepten": [
+        "reductionistisch-fysicalisme"
+      ],
+      "bron": "H3 › Reductionistisch fysicalisme (gematigd)",
+      "uitleg": "Reductie elimineert niet, ze onderbouwt.",
+      "teControleren": false
+    },
+    {
+      "id": "fi3-st23",
+      "tekst": "Jack Smart is een vertegenwoordiger van het eliminativistisch fysicalisme.",
+      "juist": false,
+      "foutWoord": "eliminativistisch fysicalisme",
+      "correct": "reductionistisch fysicalisme",
+      "correctAfleiders": [
+        {
+          "tekst": "substantiedualisme",
+          "waarom": "dat is de positie van Descartes"
+        },
+        {
+          "tekst": "eigenschapsdualisme",
+          "waarom": "dat wordt gesteund door Jackson en Nagel, niet door Smart"
+        },
+        {
+          "tekst": "dualisme",
+          "waarom": "Smart is fysicalist: lichaam = geest"
+        }
+      ],
+      "reden": "Fout: Jack Smart is een van de eerste vertegenwoordigers van het reductionistisch fysicalisme; het eliminativistisch fysicalisme wordt verdedigd door Paul en Patricia Churchland.",
+      "concepten": [
+        "reductionistisch-fysicalisme",
+        "eliminativistisch-fysicalisme"
+      ],
+      "bron": "H3 › Reductionistisch fysicalisme (gematigd)",
+      "uitleg": "Smart = reductionistisch; Churchlands = eliminativistisch.",
+      "teControleren": false
+    },
+    {
+      "id": "fi3-st24",
+      "tekst": "Volgens het eliminativistisch fysicalisme is de volkspsychologie te vergelijken met mythologische verklaringen.",
+      "juist": true,
+      "reden": "Juist: begrippen als overtuiging en verlangen horen volgens de Churchlands bij een primitieve theorie die, zoals mythologie of de flogistontheorie, door de neurowetenschap vervangen zal worden.",
+      "redenAfleiders": [
+        {
+          "tekst": "Omdat de volkspsychologie mentale fenomenen herleidt tot hersenprocessen.",
+          "waarom": "herleiden is het reductionistisch fysicalisme; de volkspsychologie is net de alledaagse taal"
+        },
+        {
+          "tekst": "Omdat de volkspsychologie het bestaan van qualia bewijst.",
+          "waarom": "qualia zijn een argument voor het eigenschapsdualisme, niet het punt van de eliminativisten"
+        },
+        {
+          "tekst": "Omdat ze steunt op het voorbeeld van water als H₂O.",
+          "waarom": "dat is het voorbeeld van het reductionistisch fysicalisme"
+        }
+      ],
+      "concepten": [
+        "volkspsychologie",
+        "eliminativistisch-fysicalisme"
+      ],
+      "bron": "H3 › Eliminativistisch fysicalisme (radicaal)",
+      "uitleg": "Folk psychology = de alledaagse taal van overtuigingen en verlangens.",
+      "teControleren": false
+    },
+    {
+      "id": "fi3-st25",
+      "tekst": "Het fysicalisme komt niet in conflict met de wet van behoud van energie.",
+      "juist": true,
+      "reden": "Juist: voor de fysicalist is alles fysisch, dus is de wisselwerking tussen lichaam en geest een gewone fysische wisselwerking; een dualist moet uitleggen waar de energie vandaan komt als een immateriële geest het lichaam beweegt.",
+      "redenAfleiders": [
+        {
+          "tekst": "Omdat Helmholtz die wet pas na het ontstaan van het fysicalisme formuleerde.",
+          "waarom": "Helmholtz formuleerde ze in de 19e eeuw; en de volgorde is niet de reden"
+        },
+        {
+          "tekst": "Omdat de geest volgens het fysicalisme immaterieel is maar geen energie verbruikt.",
+          "waarom": "voor het fysicalisme is de geest net niet immaterieel"
+        },
+        {
+          "tekst": "Omdat de wet van behoud van energie op inductie steunt en dus niet zeker is.",
+          "waarom": "inductie is een kritiek op het argument van het succes van de wetenschap, niet de reden hier"
+        }
+      ],
+      "concepten": [
+        "dualisme",
+        "materialisme"
+      ],
+      "bron": "H3 › Waarom is het fysicalisme zo succesvol?",
+      "uitleg": "Een van de twee negatieve verklaringen voor het succes van het fysicalisme.",
+      "teControleren": false
+    },
+    {
+      "id": "fi3-st26",
+      "tekst": "Het argument dat naturalistische verklaringen in het verleden telkens beter bleken, steunt op deductie.",
+      "juist": false,
+      "foutWoord": "deductie",
+      "correct": "inductie",
+      "correctAfleiders": [
+        {
+          "tekst": "intuïtie",
+          "waarom": "het argument vertrekt van een reeks historische gevallen (magnetisme, bezetenheid), niet van een spontane overtuiging"
+        },
+        {
+          "tekst": "conceptuele analyse",
+          "waarom": "er worden geen noodzakelijke en voldoende voorwaarden van een begrip gezocht"
+        },
+        {
+          "tekst": "het principe van identiteit",
+          "waarom": "dat principe gebruikt Descartes voor het dualisme"
+        }
+      ],
+      "reden": "Fout: het steunt op inductie: uit een reeks gevallen (magnetisme is geen magie, geestesziekte geen bezetenheid) wordt een algemene regel besloten. Daarom geeft het geen absolute zekerheid en garandeert het niet dat niet-fysische fenomenen niet bestaan.",
+      "concepten": [
+        "materialisme",
+        "dualisme"
+      ],
+      "bron": "H3 › Waarom is het fysicalisme zo succesvol?",
+      "uitleg": "Witte zwanen: uit duizenden witte zwanen volgt niet dat alle zwanen wit zijn.",
+      "teControleren": false
+    },
+    {
+      "id": "fi3-st27",
+      "tekst": "Het voorbeeld van een zwart gat ondergraaft het gezond-verstandargument voor het fysicalisme.",
+      "juist": true,
+      "reden": "Juist: het gezond verstand zegt dat alleen het observeerbare bestaat, maar de fysica zelf aanvaardt dingen die niet rechtstreeks observeerbaar zijn, zoals een zwart gat (waaraan zelfs licht niet ontsnapt) of elementaire deeltjes.",
+      "redenAfleiders": [
+        {
+          "tekst": "Omdat een zwart gat steunt op inductie.",
+          "waarom": "inductie is de kritiek op het andere positieve argument (het succes van de wetenschap)"
+        },
+        {
+          "tekst": "Omdat zwarte gaten rechtstreeks waarneembaar zijn via deeltjesversnellers.",
+          "waarom": "een zwart gat is per definitie onobserveerbaar; deeltjesversnellers maken elementaire deeltjes indirect waarneembaar"
+        },
+        {
+          "tekst": "Omdat een zwart gat bewijst dat er een immateriële geest bestaat.",
+          "waarom": "het voorbeeld zegt niets over de geest, alleen dat de fysica zelf onobserveerbare dingen aanvaardt"
+        }
+      ],
+      "concepten": [
+        "materialisme"
+      ],
+      "bron": "H3 › Waarom is het fysicalisme zo succesvol?",
+      "uitleg": "Tweede positieve verklaring (gezond verstand) en waarom ze niet sluitend is.",
+      "teControleren": false
+    },
+    {
+      "id": "fi3-st28",
+      "tekst": "Volgens Carl Hempel is het fysicalisme een lege theorie als het steunt op de huidige fysica.",
+      "juist": false,
+      "foutWoord": "huidige",
+      "correct": "ideale toekomstige",
+      "correctAfleiders": [
+        {
+          "tekst": "newtoniaanse",
+          "waarom": "een vroegere fysica maakt het fysicalisme eerder onwaar dan leeg"
+        },
+        {
+          "tekst": "klassieke",
+          "waarom": "ook een bekende, voorbije fysica maakt het fysicalisme hooguit onwaar, niet leeg"
+        },
+        {
+          "tekst": "experimentele",
+          "waarom": "Hempels dilemma gaat over huidige versus ideale fysica, niet over experimentele fysica"
+        }
+      ],
+      "reden": "Fout: steunt het fysicalisme op de huidige fysica, dan is het vermoedelijk onwaar (de fysica verandert); steunt het op een ideale toekomstige fysica, dan is het leeg, want we weten nog niet hoe die eruitziet.",
+      "concepten": [
+        "hempel"
+      ],
+      "bron": "H3 › Kritiek op het fysicalisme",
+      "uitleg": "Hempels vraag: welke fysica? Huidige → onwaar; ideale → leeg.",
+      "teControleren": false
+    },
+    {
+      "id": "fi3-st29",
+      "tekst": "Volgens Hempel is het fysicalisme vermoedelijk onwaar als het zich beroept op de huidige fysica.",
+      "juist": true,
+      "reden": "Juist: de fysica verandert voortdurend (die van Einstein en Heisenberg is niet die van Newton en Galilei), dus de huidige fysica zal wel niet de laatste zijn.",
+      "redenAfleiders": [
+        {
+          "tekst": "Omdat de huidige fysica qualia al volledig verklaart.",
+          "waarom": "qualia blijven net moeilijk in fysische termen te vatten"
+        },
+        {
+          "tekst": "Omdat we nog niet weten hoe de ideale fysica eruitziet.",
+          "waarom": "dat argument maakt het fysicalisme leeg, niet onwaar; het hoort bij de andere hoorn van het dilemma"
+        },
+        {
+          "tekst": "Omdat de huidige fysica geen onobserveerbare dingen aanvaardt.",
+          "waarom": "de fysica aanvaardt net zwarte gaten en quarks"
+        }
+      ],
+      "concepten": [
+        "hempel"
+      ],
+      "bron": "H3 › Kritiek op het fysicalisme",
+      "uitleg": "Eerste hoorn van Hempels dilemma.",
+      "teControleren": false
+    },
+    {
+      "id": "fi3-st30",
+      "tekst": "Alva Noë schreef het boek 'Wij zijn ons brein'.",
+      "juist": false,
+      "foutWoord": "Alva Noë",
+      "correct": "Dick Swaab",
+      "correctAfleiders": [
+        {
+          "tekst": "Jack Smart",
+          "waarom": "Smart is filosoof en vertegenwoordiger van het reductionistisch fysicalisme; de titel sluit wel bij hem aan, maar het boek is niet van hem"
+        },
+        {
+          "tekst": "Frank Jackson",
+          "waarom": "Jackson schreef 'What Mary didn't know'"
+        },
+        {
+          "tekst": "Paul Churchland",
+          "waarom": "Churchland is eliminativist; het boek is van een Nederlandse hersenwetenschapper"
+        }
+      ],
+      "reden": "Fout: 'Wij zijn ons brein' (2010) is van de Nederlandse hersenwetenschapper Dick Swaab; de filosoof Alva Noë antwoordde met 'We zijn toch geen brein?' (2012).",
+      "concepten": [
+        "reductionistisch-fysicalisme"
+      ],
+      "bron": "H3 › 1. Hersenen en mentale toestanden: het debat",
+      "uitleg": "Over de aard van de link tussen brein en geest bestaat geen consensus.",
+      "teControleren": false
+    }
+  ],
+  "essays": [
+    {
+      "id": "fi3-es01",
+      "soort": "overzicht",
+      "vraag": "Leg het dualisme van Descartes uit: hoe komt hij ertoe, met welke argumenten onderbouwt hij het, en welke kritiek krijgt het?",
+      "punten": 3,
+      "bouwstenen": [
+        {
+          "id": "kader",
+          "rol": "kader",
+          "tekst": "Via de methodische twijfel blijft alleen 'ik denk, dus ik ben' over; dat ik is een denkend ding (res cogitans), substantieel verschillend van de materie: substantiedualisme.",
+          "gewicht": 1,
+          "trefwoorden": [
+            [
+              "twijfel"
+            ],
+            [
+              "denk",
+              "cogit"
+            ]
+          ]
+        },
+        {
+          "id": "arg",
+          "rol": "kern",
+          "tekst": "Twee argumenten: de geest is onbetwijfelbaar, het lichaam niet; de geest is ondeelbaar en niet-ruimtelijk, het lichaam deelbaar en ruimtelijk; via het principe van identiteit zijn het dus verschillende dingen.",
+          "gewicht": 1,
+          "trefwoorden": [
+            [
+              "onbetwijfel"
+            ],
+            [
+              "ondeelbaar",
+              "ruimtelijk"
+            ]
+          ]
+        },
+        {
+          "id": "krit-arg",
+          "rol": "kern",
+          "tekst": "Kritiek op de argumenten: onbetwijfelbaarheid hangt af van de twijfelaar (Clark Kent/Superman); het bewustzijn valt weg in slaap of coma, dus ook de geest lijkt deelbaar.",
+          "gewicht": 0.5,
+          "trefwoorden": [
+            [
+              "clark",
+              "superman",
+              "twijfelaar"
+            ]
+          ]
+        },
+        {
+          "id": "krit-dual",
+          "rol": "kern",
+          "tekst": "Kritiek op het dualisme zelf: hoe kan een immateriële geest causaal inwerken op een materieel lichaam? De pijnappelklier verklaart niets (trein op perron 1 en 7).",
+          "gewicht": 0.5,
+          "trefwoorden": [
+            [
+              "causa",
+              "wisselwerking",
+              "inwerk"
+            ]
+          ]
+        }
+      ],
+      "afleiders": [
+        {
+          "tekst": "Descartes ziet de mens als één machine zonder aparte ziel.",
+          "waarom": "dat is het materialisme van La Mettrie"
+        },
+        {
+          "tekst": "Descartes stelt dat het brein alles veroorzaakt, maar dat mentale eigenschappen anders zijn.",
+          "waarom": "dat is het eigenschapsdualisme, een latere afgezwakte versie"
+        },
+        {
+          "tekst": "Descartes steunt zijn dualisme op het gedachte-experiment van Mary.",
+          "waarom": "het Mary-argument is van Frank Jackson (1986) en steunt het eigenschapsdualisme"
+        }
+      ],
+      "model": "Descartes zoekt zekerheid via de methodische twijfel: hij zet de traditie, de zintuigen, de buitenwereld en zelfs de wiskunde tussen haakjes, tot alleen 'ik denk, dus ik ben' overblijft. Dat 'ik' is echter alleen een denkend ding, de res cogitans, en daaruit besluit hij dat het bewustzijn substantieel verschilt van de materie: dat is het substantiedualisme. Hij geeft twee argumenten. De geest is onbetwijfelbaar, want aan de geest kan ik niet twijfelen, aan het lichaam wel; bovendien is de geest ondeelbaar en niet-ruimtelijk, terwijl het lichaam deelbaar en ruimtelijk is. Via het principe van identiteit volgt dat dingen met verschillende eigenschappen verschillend zijn. Die argumenten krijgen kritiek: of iets betwijfeld wordt, hangt af van wie twijfelt, zoals je kunt geloven in Clark Kent en twijfelen aan Superman terwijl het dezelfde persoon is. Ook is het bewustzijn geen ononderbroken stroom, want het valt weg in de slaap of in coma. De zwaarste kritiek treft het dualisme zelf: als de geest immaterieel is, is niet te begrijpen hoe hij causaal op het lichaam inwerkt en omgekeerd; Descartes' verwijzing naar de pijnappelklier verklaart niets, het is als een trein op perron 1 die botst met een trein op perron 7.",
+      "concepten": [
+        "descartes",
+        "substantiedualisme",
+        "principe-van-identiteit"
+      ],
+      "bron": "H3 › 2. Het dualisme van Descartes",
+      "z2": null,
+      "eigen": false,
+      "teControleren": false
+    },
+    {
+      "id": "fi3-es02",
+      "soort": "overzicht",
+      "vraag": "Vergelijk het eliminativistisch en het reductionistisch fysicalisme.",
+      "punten": 3,
+      "bouwstenen": [
+        {
+          "id": "kader",
+          "rol": "kader",
+          "tekst": "Het fysicalisme is de 20e-eeuwse uitwerking van het materialisme (La Mettrie): lichaam = geest, alles is fysisch.",
+          "gewicht": 1,
+          "trefwoorden": [
+            [
+              "materialisme"
+            ]
+          ]
+        },
+        {
+          "id": "elim",
+          "rol": "kern",
+          "tekst": "Eliminativistisch (radicaal, Churchlands): mentale fenomenen bestaan niet; de volkspsychologie is als mythologie en wordt vervangen door de neurowetenschap.",
+          "gewicht": 0.75,
+          "trefwoorden": [
+            [
+              "bestaan niet",
+              "niet bestaan"
+            ],
+            [
+              "churchland"
+            ]
+          ]
+        },
+        {
+          "id": "flog",
+          "rol": "kern",
+          "tekst": "Argument: de flogistontheorie verdween toen zuurstof volstond.",
+          "gewicht": 0.25,
+          "trefwoorden": [
+            [
+              "flogiston"
+            ]
+          ]
+        },
+        {
+          "id": "red",
+          "rol": "kern",
+          "tekst": "Reductionistisch (gematigd, Jack Smart): mentale fenomenen bestaan wel, maar komen overeen met hersenprocessen en zijn ertoe te herleiden.",
+          "gewicht": 0.75,
+          "trefwoorden": [
+            [
+              "bestaan wel"
+            ],
+            [
+              "smart"
+            ]
+          ]
+        },
+        {
+          "id": "water",
+          "rol": "kern",
+          "tekst": "Argument: water = H₂O; de wetenschappelijke beschrijving onderbouwt het gewone begrip in plaats van het te elimineren.",
+          "gewicht": 0.25,
+          "trefwoorden": [
+            [
+              "water",
+              "h2o",
+              "h₂o"
+            ]
+          ]
+        }
+      ],
+      "afleiders": [
+        {
+          "tekst": "Het eliminativistisch fysicalisme stelt dat mentale eigenschappen verschillen van fysische eigenschappen.",
+          "waarom": "dat is het eigenschapsdualisme"
+        },
+        {
+          "tekst": "Volgens het reductionistisch fysicalisme zal de psychologie verdwijnen zoals de flogistontheorie.",
+          "waarom": "dat is net de eliminativistische positie"
+        },
+        {
+          "tekst": "Het reductionistisch fysicalisme steunt op het gedachte-experiment van de vleermuis.",
+          "waarom": "de vleermuis (Nagel) is een argument tegen het fysicalisme"
+        }
+      ],
+      "model": "Het fysicalisme is de 20e-eeuwse uitwerking van het materialisme van La Mettrie: lichaam en geest vallen samen en alles is fysisch. Het bestaat in twee varianten. Het eliminativistisch fysicalisme is de radicale variant, verdedigd door Paul en Patricia Churchland: mentale fenomenen zoals overtuigingen en verlangens bestaan niet, ze horen bij de volkspsychologie, een primitieve theorie die te vergelijken is met mythologische verklaringen en door de neurowetenschap vervangen zal worden. Hun argument is de flogistontheorie, die verdween toen zuurstof een voldoende verklaring bood voor verbranding. Het reductionistisch fysicalisme is de gematigde variant, met Jack Smart als een van de eerste vertegenwoordigers: mentale fenomenen bestaan wel, maar ze komen overeen met hersenprocessen en kunnen ertoe herleid worden. Hun argument is water: sinds we weten dat water H₂O is, spreken we nog altijd zinvol over water, omdat de wetenschappelijke beschrijving het gewone begrip onderbouwt in plaats van het te elimineren. Zo blijft ook spreken over overtuigingen zinvol.",
+      "concepten": [
+        "eliminativistisch-fysicalisme",
+        "reductionistisch-fysicalisme",
+        "materialisme"
+      ],
+      "bron": "H3 › 5. Van materialisme naar fysicalisme",
+      "z2": null,
+      "eigen": false,
+      "teControleren": false
+    },
+    {
+      "id": "fi3-es03",
+      "soort": "dicht",
+      "vraag": "Wat is het probleem van andere geesten, en hoe volgt het uit het eigenschapsdualisme?",
+      "punten": 2,
+      "bouwstenen": [
+        {
+          "id": "kader",
+          "rol": "kader",
+          "tekst": "Eigenschapsdualisme: het brein veroorzaakt alles, maar mentale eigenschappen verschillen van fysische.",
+          "gewicht": 0.5,
+          "trefwoorden": [
+            [
+              "eigenschap"
+            ],
+            [
+              "brein"
+            ]
+          ]
+        },
+        {
+          "id": "eig",
+          "rol": "kern",
+          "tekst": "Mentale toestanden zijn niet publiek toegankelijk, maar wel onmiddellijk voor onszelf.",
+          "gewicht": 0.5,
+          "trefwoorden": [
+            [
+              "publiek"
+            ],
+            [
+              "onmiddellijk",
+              "rechtstreeks"
+            ]
+          ]
+        },
+        {
+          "id": "gedrag",
+          "rol": "kern",
+          "tekst": "Anderen kennen mijn geest alleen indirect via gedrag, en dat kan misleiden (huilen van geluk, doen alsof).",
+          "gewicht": 0.5,
+          "trefwoorden": [
+            [
+              "indirect"
+            ],
+            [
+              "gedrag"
+            ]
+          ]
+        },
+        {
+          "id": "prob",
+          "rol": "kern",
+          "tekst": "Dus: hoe weet ik zeker dat anderen ook een geest hebben? Niemand twijfelt er echt aan, maar we hebben er geen zekerheid over.",
+          "gewicht": 0.5,
+          "trefwoorden": [
+            [
+              "zeker"
+            ]
+          ]
+        }
+      ],
+      "afleiders": [
+        {
+          "tekst": "Het probleem is dat de geest een aparte substantie is die niet op het lichaam kan inwerken.",
+          "waarom": "dat is het causale probleem van het substantiedualisme"
+        },
+        {
+          "tekst": "Veel mensen geloven echt dat anderen geen geest hebben.",
+          "waarom": "volgens de les gelooft niemand dat; het gaat om een filosofisch probleem van zekerheid"
+        },
+        {
+          "tekst": "De neurowetenschap lost het probleem op door hersenscans van anderen te maken.",
+          "waarom": "dat staat niet in de les; zelfs een alien in het brein zou niet weten of en wat iemand ervaart (Noë)"
+        }
+      ],
+      "model": "Het eigenschapsdualisme stelt dat er maar één soort ding is, het brein, dat alles veroorzaakt, maar dat mentale eigenschappen verschillen van fysische eigenschappen. Een van die eigenschappen is dat mentale toestanden niet publiek toegankelijk zijn, anders dan het lichaam dat iedereen kan zien, maar wel onmiddellijk toegankelijk voor onszelf. Anderen kennen mijn geest dus alleen indirect, via mijn gedrag, en dat gedrag kan misleiden: huilen kan verdriet zijn, maar ook geluk, en ik kan doen alsof. Daaruit volgt het probleem van andere geesten: ik heb rechtstreeks toegang tot mijn eigen geest, maar hoe weet ik zeker dat anderen ook een geest hebben zoals ik, als ik alleen hun gedrag zie? Niemand gelooft echt dat anderen geen geest hebben, maar het is een filosofisch probleem omdat we er geen zekerheid over hebben.",
+      "concepten": [
+        "probleem-van-andere-geesten",
+        "eigenschapsdualisme"
+      ],
+      "bron": "H3 › Eigenschapsdualisme",
+      "z2": null,
+      "eigen": false,
+      "teControleren": false
+    },
+    {
+      "id": "fi3-es04",
+      "soort": "dicht",
+      "vraag": "Wat zijn qualia, en hoe gebruikt Frank Jackson ze in zijn gedachte-experiment over Mary?",
+      "punten": 2,
+      "bouwstenen": [
+        {
+          "id": "kader",
+          "rol": "kader",
+          "tekst": "Qualia zijn subjectieve, kwalitatieve ervaringen (jeuk, proeven, verliefd zijn); je moet ze beleefd hebben om ze te kennen.",
+          "gewicht": 0.5,
+          "trefwoorden": [
+            [
+              "subjectie",
+              "kwalitatie"
+            ]
+          ]
+        },
+        {
+          "id": "mary",
+          "rol": "kern",
+          "tekst": "Mary weet alles over de fysica en neurobiologie van kleurwaarneming, maar leefde altijd in een zwart-witte kamer.",
+          "gewicht": 0.5,
+          "trefwoorden": [
+            [
+              "mary"
+            ],
+            [
+              "zwart-wit",
+              "zwart"
+            ]
+          ]
+        },
+        {
+          "id": "leert",
+          "rol": "kern",
+          "tekst": "Wanneer ze een rode tomaat ziet, leert ze iets nieuws: hoe het is om rood te zien.",
+          "gewicht": 0.5,
+          "trefwoorden": [
+            [
+              "nieuw"
+            ],
+            [
+              "rood",
+              "tomaat"
+            ]
+          ]
+        },
+        {
+          "id": "besluit",
+          "rol": "besluit",
+          "tekst": "Dus verschillen mentale eigenschappen van fysische: een argument voor het eigenschapsdualisme (kennisargument) en tegen het fysicalisme.",
+          "gewicht": 0.5,
+          "trefwoorden": [
+            [
+              "eigenschapsdualisme"
+            ]
+          ]
+        }
+      ],
+      "afleiders": [
+        {
+          "tekst": "Mary leert hoe het voelt om met echolocatie de wereld in kaart te brengen.",
+          "waarom": "dat is Nagels vleermuis"
+        },
+        {
+          "tekst": "Het experiment toont dat mentale fenomenen niet bestaan.",
+          "waarom": "het toont net dat de subjectieve ervaring iets toevoegt; dat is tegen het eliminativisme"
+        },
+        {
+          "tekst": "Het experiment toont dat geest en lichaam twee substanties zijn.",
+          "waarom": "het gaat om eigenschappen, niet om substanties"
+        }
+      ],
+      "model": "Qualia zijn subjectieve of kwalitatieve ervaringen, zoals hoe het voelt om jeuk te hebben, iets te proeven of verliefd te zijn; je moet ze zelf beleefd hebben om ze te kennen. Frank Jackson gebruikt ze in 'What Mary didn't know', ook het kennisargument genoemd. Mary is een briljante wetenschapster die alles weet over de fysica en neurobiologie van kleurwaarneming, maar ze heeft haar hele leven in een zwart-witte kamer geleefd en nooit een kleur gezien. Wanneer ze naar buiten stapt en een rode tomaat ziet, leert ze volgens de meeste mensen toch iets nieuws, namelijk hoe het is om rood te zien. Als die subjectieve ervaring nieuwe kennis oplevert bovenop alle fysische kennis, dan verschillen mentale eigenschappen van fysische. Daarmee is het een sterk argument voor het eigenschapsdualisme en tegen het fysicalisme.",
+      "concepten": [
+        "qualia",
+        "kennisargument",
+        "jackson"
+      ],
+      "bron": "H3 › Qualia: het sterkste argument voor het eigenschapsdualisme",
+      "z2": null,
+      "eigen": false,
+      "teControleren": false
+    },
+    {
+      "id": "fi3-es05",
+      "soort": "inzicht",
+      "vraag": "Een neurowetenschapper beweert dat we, met genoeg onderzoek naar het sonarsysteem van vleermuizen, ooit zullen weten hoe het is om een vleermuis te zijn. Wat zou Thomas Nagel daarop antwoorden, en wat betekent dat voor het fysicalisme?",
+      "punten": 2,
+      "bouwstenen": [
+        {
+          "id": "kader",
+          "rol": "kader",
+          "tekst": "Nagels 'What is it like to be a bat?': de vleermuis brengt de wereld in kaart met echolocatie.",
+          "gewicht": 0.5,
+          "trefwoorden": [
+            [
+              "echolocatie",
+              "sonar"
+            ]
+          ]
+        },
+        {
+          "id": "derde",
+          "rol": "kern",
+          "tekst": "De wetenschap kan dat mechanisme perfect beschrijven, tot in de hersenen: het derdepersoonsperspectief (God's eye view).",
+          "gewicht": 0.5,
+          "trefwoorden": [
+            [
+              "derde",
+              "objectie"
+            ]
+          ]
+        },
+        {
+          "id": "eerste",
+          "rol": "kern",
+          "tekst": "Hoe het voelt is het eerstepersoonsperspectief; dat verschilt fundamenteel, het is geen kwestie van tijd of technologie: de wetenschapper heeft dus ongelijk.",
+          "gewicht": 0.5,
+          "trefwoorden": [
+            [
+              "eerste",
+              "subjectie"
+            ],
+            [
+              "fundamenteel",
+              "nooit"
+            ]
+          ]
+        },
+        {
+          "id": "besluit",
+          "rol": "besluit",
+          "tekst": "Qualia blijven moeilijk in fysische termen te vatten: kritiek op het fysicalisme, steun voor het eigenschapsdualisme.",
+          "gewicht": 0.5,
+          "trefwoorden": [
+            [
+              "qualia",
+              "eigenschapsdualisme"
+            ]
+          ]
+        }
+      ],
+      "afleiders": [
+        {
+          "tekst": "Nagel zou zeggen dat blinde mensen die goed horen al weten hoe het is om een vleermuis te zijn.",
+          "waarom": "volgens de les komen zij niet in de buurt"
+        },
+        {
+          "tekst": "Nagel zou de wetenschapper gelijk geven, maar pas als de fysica ideaal is.",
+          "waarom": "het verschil is fundamenteel; de 'ideale fysica' komt uit Hempels kritiek"
+        },
+        {
+          "tekst": "Nagel zou antwoorden dat mentale toestanden niet bestaan.",
+          "waarom": "dat is het eliminativistisch fysicalisme; Nagel benadrukt net de subjectieve beleving"
+        }
+      ],
+      "model": "Thomas Nagel stelt in 'What is it like to be a bat?' dat een vleermuis de wereld in kaart brengt met echolocatie, een soort sonarsysteem. De wetenschap kan perfect beschrijven hoe dat werkt, tot in de hersenen van de vleermuis; dat is het derdepersoonsperspectief, het objectieve 'God's eye view'. Maar hoe het voelt om een vleermuis te zijn, is een kwestie van het eerstepersoonsperspectief, de subjectieve beleving. Volgens Nagel verschillen die twee perspectieven fundamenteel, zodat het geen kwestie is van meer onderzoek, meer tijd of betere technologie: de wetenschapper heeft dus ongelijk, de wetenschap zal ons dat nooit kunnen leren. Dat betekent dat subjectieve ervaringen of qualia moeilijk in fysische termen te vatten zijn, wat een belangrijke kritiek is op het fysicalisme en het eigenschapsdualisme steunt.",
+      "concepten": [
+        "nagel-vleermuis",
+        "eerstepersoonsperspectief",
+        "derdepersoonsperspectief"
+      ],
+      "bron": "H3 › Qualia: het sterkste argument voor het eigenschapsdualisme",
+      "z2": null,
+      "eigen": true,
+      "teControleren": false
+    },
+    {
+      "id": "fi3-es06",
+      "soort": "overzicht",
+      "vraag": "Waarom is het fysicalisme vandaag zo succesvol, en welke kritiek kun je erop geven?",
+      "punten": 3,
+      "bouwstenen": [
+        {
+          "id": "kader",
+          "rol": "kader",
+          "tekst": "Fysicalisme: lichaam = geest, alles is fysisch; vandaag veel populairder dan het dualisme.",
+          "gewicht": 0.5,
+          "trefwoorden": [
+            [
+              "fysisch"
+            ]
+          ]
+        },
+        {
+          "id": "neg",
+          "rol": "kern",
+          "tekst": "Negatief: geen probleem van mentale veroorzaking en geen conflict met de wet van behoud van energie (Helmholtz).",
+          "gewicht": 0.75,
+          "trefwoorden": [
+            [
+              "veroorzak",
+              "causa"
+            ],
+            [
+              "energie"
+            ]
+          ]
+        },
+        {
+          "id": "succes",
+          "rol": "kern",
+          "tekst": "Positief a: succes van de moderne wetenschap (magnetisme ≠ magie, geestesziekte ≠ bezetenheid), maar dat steunt op inductie en geeft geen zekerheid.",
+          "gewicht": 0.5,
+          "trefwoorden": [
+            [
+              "magnetisme",
+              "bezeten"
+            ],
+            [
+              "inductie"
+            ]
+          ]
+        },
+        {
+          "id": "gv",
+          "rol": "kern",
+          "tekst": "Positief b: gezond verstand (alleen het observeerbare bestaat), maar de fysica aanvaardt zelf onobserveerbare dingen (zwart gat, quarks).",
+          "gewicht": 0.5,
+          "trefwoorden": [
+            [
+              "observeer"
+            ],
+            [
+              "zwart gat",
+              "deeltje",
+              "quark"
+            ]
+          ]
+        },
+        {
+          "id": "krit",
+          "rol": "kern",
+          "tekst": "Kritiek: qualia (Mary, vleermuis) en Hempel: welke fysica? Huidige → onwaar, ideale → leeg; dus vooral een programmaverklaring.",
+          "gewicht": 0.75,
+          "trefwoorden": [
+            [
+              "qualia",
+              "mary",
+              "vleermuis"
+            ],
+            [
+              "hempel"
+            ]
+          ]
+        }
+      ],
+      "afleiders": [
+        {
+          "tekst": "Het fysicalisme is succesvol omdat Descartes' pijnappelklier de wisselwerking verklaarde.",
+          "waarom": "de pijnappelklier hoort bij Descartes' dualisme en verklaart niets"
+        },
+        {
+          "tekst": "Het succes-argument geeft absolute zekerheid omdat het op deductie steunt.",
+          "waarom": "het steunt op inductie en geeft dus net geen absolute zekerheid"
+        },
+        {
+          "tekst": "Volgens Hempel is het fysicalisme onwaar als het zich op een ideale fysica beroept.",
+          "waarom": "omgekeerd: ideale fysica → leeg, huidige fysica → onwaar"
+        }
+      ],
+      "model": "Het fysicalisme stelt dat lichaam en geest samenvallen en dat alles fysisch is; vandaag hangen veel meer mensen het aan dan het dualisme. Er zijn eerst negatieve verklaringen voor dat succes: het fysicalisme kent geen probleem van mentale veroorzaking, want de wisselwerking is een gewone fysische wisselwerking, en het komt niet in conflict met de wet van behoud van energie van Helmholtz. Daarnaast zijn er positieve verklaringen. Naturalistische verklaringen bleken telkens beter dan bovennatuurlijke: magnetisme is geen magie en geestesziekte geen bezetenheid. Dat argument steunt wel op inductie, dus het geeft geen absolute zekerheid en garandeert niet dat niet-fysische fenomenen niet bestaan. Verder lijkt het gezond verstand te zeggen dat alleen het observeerbare bestaat, maar de fysica aanvaardt zelf onobserveerbare dingen zoals zwarte gaten en elementaire deeltjes. Er is ook rechtstreekse kritiek: qualia, zoals in de gedachte-experimenten over Mary en de vleermuis, blijven moeilijk in fysische termen te vatten. En Hempel vraagt welke fysica bedoeld wordt: de huidige fysica maakt het fysicalisme vermoedelijk onwaar, een ideale toekomstige fysica maakt het leeg. Daarom is ook het fysicalisme vooral een programmaverklaring of geloofsbelijdenis.",
+      "concepten": [
+        "hempel",
+        "qualia",
+        "programmaverklaring"
+      ],
+      "bron": "H3 › Waarom is het fysicalisme zo succesvol?",
+      "z2": null,
+      "eigen": false,
+      "teControleren": false
+    },
+    {
+      "id": "fi3-es07",
+      "soort": "inzicht",
+      "vraag": "La Mettrie beschouwt het denken als een eigenschap van de materie. Is hij daarmee een eigenschapsdualist? Leg uit.",
+      "punten": 2,
+      "bouwstenen": [
+        {
+          "id": "kader",
+          "rol": "kader",
+          "tekst": "La Mettrie (L'homme machine) is de eerste moderne materialist: de mens is één machine, lichamelijke én mentale processen zijn materieel.",
+          "gewicht": 0.5,
+          "trefwoorden": [
+            [
+              "machine"
+            ],
+            [
+              "materialis"
+            ]
+          ]
+        },
+        {
+          "id": "ed",
+          "rol": "kern",
+          "tekst": "Eigenschapsdualisme: één soort ding (het brein), maar mentale eigenschappen verschillen van fysische.",
+          "gewicht": 0.5,
+          "trefwoorden": [
+            [
+              "eigenschapsdualisme"
+            ]
+          ]
+        },
+        {
+          "id": "verschil",
+          "rol": "kern",
+          "tekst": "Bij La Mettrie is de eigenschap 'denken' zelf materieel, niet van een andere aard: dus geen eigenschapsdualist.",
+          "gewicht": 0.5,
+          "trefwoorden": [
+            [
+              "zelf materieel",
+              "materieel"
+            ]
+          ]
+        },
+        {
+          "id": "besluit",
+          "rol": "besluit",
+          "tekst": "Hoe de materie denkt, kon hij niet uitleggen: zijn materialisme is een programmaverklaring.",
+          "gewicht": 0.5,
+          "trefwoorden": [
+            [
+              "programmaverklaring"
+            ]
+          ]
+        }
+      ],
+      "afleiders": [
+        {
+          "tekst": "La Mettrie is een substantiedualist omdat hij het lichaam als automaat ziet.",
+          "waarom": "Descartes zag het lichaam ook als automaat, maar La Mettrie verwerpt de aparte ziel"
+        },
+        {
+          "tekst": "La Mettrie is eliminativist: mentale fenomenen bestaan volgens hem niet.",
+          "waarom": "hij ontkent het denken niet; hij ziet het als materiële eigenschap"
+        },
+        {
+          "tekst": "La Mettrie verklaarde precies hoe de hersenen gedachten produceren.",
+          "waarom": "dat bleef in de 18e eeuw onduidelijk"
+        }
+      ],
+      "model": "La Mettrie is de eerste moderne materialist: in L'homme machine stelt hij dat de mens één geheel, één machine is, en dat zowel lichamelijke als mentale processen materieel zijn. Het denken ziet hij als een eigenschap van de materie zelf. Dat klinkt als eigenschapsdualisme, de opvatting dat er maar één soort ding is, het brein, maar dat mentale eigenschappen verschillen van fysische eigenschappen. Toch is hij geen eigenschapsdualist, want voor hem is die eigenschap zelf materieel en niet van een andere aard. Hoe de materie precies denkt, kon hij in de 18e eeuw niet uitleggen, en daarom is zijn materialisme een programmaverklaring: een ambitieus project om de mens volledig natuurlijk te verklaren, ook al weten we nog niet hoe.",
+      "concepten": [
+        "la-mettrie",
+        "eigenschapsdualisme",
+        "materialisme"
+      ],
+      "bron": "H3 › 4. De mens als machine",
+      "z2": null,
+      "eigen": true,
+      "teControleren": false
+    },
+    {
+      "id": "fi3-es08",
+      "soort": "dicht",
+      "vraag": "Leg de kritiek van Carl Hempel op het fysicalisme uit.",
+      "punten": 2,
+      "bouwstenen": [
+        {
+          "id": "kader",
+          "rol": "kader",
+          "tekst": "Het fysicalisme zegt dat alles fysisch is; Hempel vraagt: fysisch volgens welke fysica?",
+          "gewicht": 0.5,
+          "trefwoorden": [
+            [
+              "welke fysica"
+            ]
+          ]
+        },
+        {
+          "id": "huidig",
+          "rol": "kern",
+          "tekst": "Volgens de huidige fysica: dan vermoedelijk onwaar, want de fysica verandert (Newton → Einstein, Heisenberg).",
+          "gewicht": 0.5,
+          "trefwoorden": [
+            [
+              "huidig"
+            ],
+            [
+              "onwaar"
+            ]
+          ]
+        },
+        {
+          "id": "ideaal",
+          "rol": "kern",
+          "tekst": "Volgens een ideale toekomstige fysica: dan leeg, want we weten nog niet hoe die eruitziet.",
+          "gewicht": 0.5,
+          "trefwoorden": [
+            [
+              "ideal"
+            ],
+            [
+              "leeg",
+              "lege"
+            ]
+          ]
+        },
+        {
+          "id": "besluit",
+          "rol": "besluit",
+          "tekst": "Het fysicalisme is dus vooral een geloofsbelijdenis of programmaverklaring, zoals La Mettries materialisme.",
+          "gewicht": 0.5,
+          "trefwoorden": [
+            [
+              "programmaverklaring",
+              "geloofsbelijdenis"
+            ]
+          ]
+        }
+      ],
+      "afleiders": [
+        {
+          "tekst": "Hempel stelt dat het fysicalisme qualia niet kan verklaren.",
+          "waarom": "qualia zijn de eerste kritiek, maar niet Hempels argument"
+        },
+        {
+          "tekst": "Hempel stelt dat het fysicalisme op inductie steunt.",
+          "waarom": "inductie is de nuance bij het argument van het succes van de wetenschap"
+        },
+        {
+          "tekst": "Hempel verdedigt het substantiedualisme.",
+          "waarom": "dat staat nergens; hij bekritiseert alleen het fysicalisme"
+        }
+      ],
+      "model": "Het fysicalisme zegt dat alles fysisch is, maar Carl Hempel stelt de vraag: fysisch volgens welke fysica? Als men de huidige fysica bedoelt, is het fysicalisme vermoedelijk onwaar, want de fysica verandert voortdurend: die van Einstein en Heisenberg is niet die van Newton en Galilei, dus de fysica van vandaag zal wel niet de laatste zijn. Als men een ideale toekomstige fysica bedoelt, dan wordt het fysicalisme een lege theorie, omdat we nog niet weten hoe die fysica eruitziet. Daaruit volgt dat ook het hedendaagse fysicalisme, net als het materialisme van La Mettrie, vooral een geloofsbelijdenis of programmaverklaring is: de ambitie om de geest volledig naturalistisch te verklaren, zonder dat die rationeel sluitend te beargumenteren valt.",
+      "concepten": [
+        "hempel",
+        "programmaverklaring"
+      ],
+      "bron": "H3 › Kritiek op het fysicalisme",
+      "z2": null,
+      "eigen": false,
+      "teControleren": false
+    }
+  ],
+  "uitspraken": [
+    {
+      "id": "fi3-u01",
+      "tekst": "Volgens {descartes} is het 'ik' een denkend ding, de res cogitans, dat substantieel verschilt van het lichaam.",
+      "plekken": {
+        "descartes": {
+          "waarde": "René Descartes",
+          "familie": "denkers-geest",
+          "ookJuist": []
+        }
+      },
+      "concepten": [
+        "descartes",
+        "res-cogitans"
+      ],
+      "bron": "H3 › Van de methodische twijfel naar de *res cogitans*"
+    },
+    {
+      "id": "fi3-u02",
+      "tekst": "{lamettrie} schreef L'homme machine en geldt als de eerste moderne materialist.",
+      "plekken": {
+        "lamettrie": {
+          "waarde": "Julien Offray de La Mettrie",
+          "familie": "denkers-geest",
+          "ookJuist": []
+        }
+      },
+      "concepten": [
+        "la-mettrie",
+        "materialisme"
+      ],
+      "bron": "H3 › 4. De mens als machine"
+    },
+    {
+      "id": "fi3-u03",
+      "tekst": "Het {positie} stelt dat mentale fenomenen wel bestaan, maar geheel overeenkomen met hersenprocessen.",
+      "plekken": {
+        "positie": {
+          "waarde": "reductionistisch fysicalisme",
+          "familie": "geest-posities",
+          "ookJuist": [
+            "materialisme"
+          ]
+        }
+      },
+      "concepten": [
+        "reductionistisch-fysicalisme"
+      ],
+      "bron": "H3 › Reductionistisch fysicalisme (gematigd)"
+    },
+    {
+      "id": "fi3-u04",
+      "tekst": "Het {positie} stelt dat mentale fenomenen zoals overtuigingen en verlangens niet bestaan.",
+      "plekken": {
+        "positie": {
+          "waarde": "eliminativistisch fysicalisme",
+          "familie": "geest-posities",
+          "ookJuist": []
+        }
+      },
+      "concepten": [
+        "eliminativistisch-fysicalisme"
+      ],
+      "bron": "H3 › Eliminativistisch fysicalisme (radicaal)"
+    },
+    {
+      "id": "fi3-u05",
+      "tekst": "Het {positie} stelt dat lichaam en geest verschillende dingen zijn.",
+      "plekken": {
+        "positie": {
+          "waarde": "dualisme",
+          "familie": "geest-posities",
+          "ookJuist": []
+        }
+      },
+      "concepten": [
+        "dualisme"
+      ],
+      "bron": "H3 › 1. Hersenen en mentale toestanden: het debat"
+    },
+    {
+      "id": "fi3-u06",
+      "tekst": "Met het gedachte-experiment over Mary in de zwart-witte kamer steunt {jackson} het eigenschapsdualisme.",
+      "plekken": {
+        "jackson": {
+          "waarde": "Frank Jackson",
+          "familie": "denkers-geest",
+          "ookJuist": []
+        }
+      },
+      "concepten": [
+        "jackson",
+        "kennisargument"
+      ],
+      "bron": "H3 › Qualia: het sterkste argument voor het eigenschapsdualisme"
+    },
+    {
+      "id": "fi3-u07",
+      "tekst": "Volgens {nagel} kan de wetenschap ons nooit leren hoe het voelt om een vleermuis te zijn.",
+      "plekken": {
+        "nagel": {
+          "waarde": "Thomas Nagel",
+          "familie": "denkers-geest",
+          "ookJuist": []
+        }
+      },
+      "concepten": [
+        "nagel-vleermuis",
+        "eerstepersoonsperspectief"
+      ],
+      "bron": "H3 › Qualia: het sterkste argument voor het eigenschapsdualisme"
+    },
+    {
+      "id": "fi3-u08",
+      "tekst": "Volgens {hempel} is het fysicalisme onwaar als het steunt op de huidige fysica, en leeg als het steunt op een ideale fysica.",
+      "plekken": {
+        "hempel": {
+          "waarde": "Carl Hempel",
+          "familie": "denkers-geest",
+          "ookJuist": []
+        }
+      },
+      "concepten": [
+        "hempel"
+      ],
+      "bron": "H3 › Kritiek op het fysicalisme"
+    },
+    {
+      "id": "fi3-u09",
+      "tekst": "Descartes geeft {getal} argumenten voor het verschil tussen geest en lichaam: onbetwijfelbaarheid en ondeelbaarheid.",
+      "plekken": {
+        "getal": {
+          "waarde": "twee",
+          "familie": "getallen",
+          "ookJuist": []
+        }
+      },
+      "concepten": [
+        "descartes",
+        "dualisme"
+      ],
+      "bron": "H3 › Twee argumenten en het principe van identiteit"
+    },
+    {
+      "id": "fi3-u10",
+      "tekst": "Het fysicalisme heeft {getal} negatieve verklaringen voor zijn succes: geen probleem van mentale veroorzaking en geen conflict met de wet van behoud van energie.",
+      "plekken": {
+        "getal": {
+          "waarde": "twee",
+          "familie": "getallen",
+          "ookJuist": []
+        }
+      },
+      "concepten": [
+        "materialisme"
+      ],
+      "bron": "H3 › Waarom is het fysicalisme zo succesvol?"
+    },
+    {
+      "id": "fi3-u11",
+      "tekst": "{descartes} zag het lichaam al als een automaat, maar liet het besturen door een ziel van een andere orde.",
+      "plekken": {
+        "descartes": {
+          "waarde": "René Descartes",
+          "familie": "denkers-mechanisering",
+          "ookJuist": []
+        }
+      },
+      "concepten": [
+        "descartes",
+        "la-mettrie"
+      ],
+      "bron": "H3 › 4. De mens als machine"
+    },
+    {
+      "id": "fi3-u12",
+      "tekst": "Volgens het {positie} veroorzaakt het brein alles, maar verschillen mentale eigenschappen van fysische eigenschappen.",
+      "plekken": {
+        "positie": {
+          "waarde": "eigenschapsdualisme",
+          "familie": "geest-posities",
+          "ookJuist": []
+        }
+      },
+      "concepten": [
+        "eigenschapsdualisme"
+      ],
+      "bron": "H3 › Eigenschapsdualisme"
+    },
+    {
+      "id": "fi3-u13",
+      "tekst": "Het voorbeeld van water als H₂O is een argument voor het {positie}.",
+      "plekken": {
+        "positie": {
+          "waarde": "reductionistisch fysicalisme",
+          "familie": "geest-posities",
+          "ookJuist": []
+        }
+      },
+      "concepten": [
+        "reductionistisch-fysicalisme"
+      ],
+      "bron": "H3 › Reductionistisch fysicalisme (gematigd)"
+    },
+    {
+      "id": "fi3-u14",
+      "tekst": "Het voorbeeld van de flogistontheorie is een argument voor het {positie}.",
+      "plekken": {
+        "positie": {
+          "waarde": "eliminativistisch fysicalisme",
+          "familie": "geest-posities",
+          "ookJuist": []
+        }
+      },
+      "concepten": [
+        "eliminativistisch-fysicalisme",
+        "flogistontheorie"
+      ],
+      "bron": "H3 › Eliminativistisch fysicalisme (radicaal)"
+    },
+    {
+      "id": "fi3-u15",
+      "tekst": "Het {positie} van {lamettrie} is een programmaverklaring: het wil de mens volledig natuurlijk verklaren, ook al weet het nog niet hoe.",
+      "plekken": {
+        "positie": {
+          "waarde": "materialisme",
+          "familie": "geest-posities",
+          "ookJuist": []
+        },
+        "lamettrie": {
+          "waarde": "Julien Offray de La Mettrie",
+          "familie": "denkers-geest",
+          "ookJuist": []
+        }
+      },
+      "concepten": [
+        "materialisme",
+        "la-mettrie",
+        "programmaverklaring"
+      ],
+      "bron": "H3 › 4. De mens als machine"
+    }
+  ]
+}

@@ -1,0 +1,2245 @@
+{
+ "hoofdstuk": "FI10",
+ "begrippen": [
+  {
+   "id": "impairment",
+   "begrip": "impairment",
+   "varianten": [],
+   "lijst": true,
+   "woorden": 1,
+   "familie": "impairment-disability-handicap",
+   "omschrijving": "verlies of abnormaliteit van functie op het niveau van de onderdelen van het lichaam (organen): een disfunctie",
+   "zinnen": [
+    {
+     "soort": "definitie",
+     "tekst": "In de ICIDH van de WHO heet een verlies of abnormaliteit van functie op het niveau van de onderdelen van het lichaam (organen) een ___.",
+     "bron": "H10 › Het ICIDH-schema"
+    },
+    {
+     "soort": "voorbeeld",
+     "tekst": "In de vergelijking met de waterfles van de prof is de dop die niet meer goed sluit, een disfunctie van een onderdeel: een ___.",
+     "bron": "H10 › Het ICIDH-schema"
+    },
+    {
+     "soort": "context",
+     "tekst": "Christopher Boorse vindt dat het begrip ___ geen meerwaarde heeft, omdat het bij een naturalistische definitie van ziekte samenvalt met ziekte.",
+     "bron": "H10 › Kritiek op het schema"
+    },
+    {
+     "soort": "voorbeeld",
+     "tekst": "Het ontbreken van nagels aan vingers of tenen (anonychia) is een ___ die niet tot een onvermogen leidt.",
+     "bron": "H10 › Het ICIDH-schema"
+    }
+   ],
+   "concepten": [
+    "impairment",
+    "disfunctie"
+   ],
+   "bron": "H10 › Het ICIDH-schema",
+   "teControleren": false
+  },
+  {
+   "id": "disability",
+   "begrip": "disability",
+   "varianten": [],
+   "lijst": true,
+   "woorden": 1,
+   "familie": "impairment-disability-handicap",
+   "omschrijving": "(gedeeltelijk) onvermogen om een activiteit uit te voeren, op het niveau van de gehele persoon",
+   "zinnen": [
+    {
+     "soort": "definitie",
+     "tekst": "In de ICIDH heet een (gedeeltelijk) onvermogen om een activiteit uit te voeren, op het niveau van de gehele persoon, een ___.",
+     "bron": "H10 › Het ICIDH-schema"
+    },
+    {
+     "soort": "voorbeeld",
+     "tekst": "Omdat de waterfles met de slecht sluitende dop geen water meer kan vasthouden (haar taak), heeft ze in de vergelijking van de prof een ___.",
+     "bron": "H10 › Het ICIDH-schema"
+    },
+    {
+     "soort": "context",
+     "tekst": "Omdat 'handicap' in het Engels met bedelarij geassocieerd wordt ('cap in hand'), geeft men in het Engels de voorkeur aan het woord ___.",
+     "bron": "H10 › De juiste woorden vinden"
+    },
+    {
+     "soort": "voorbeeld",
+     "tekst": "Linkshandigheid in een rechtshandige maatschappij is in de ICIDH-termen een ___ die niet het gevolg is van een disfunctie.",
+     "bron": "H10 › Het ICIDH-schema"
+    }
+   ],
+   "concepten": [
+    "disability",
+    "impairment"
+   ],
+   "bron": "H10 › Het ICIDH-schema",
+   "teControleren": false
+  },
+  {
+   "id": "handicap",
+   "begrip": "handicap",
+   "varianten": [],
+   "lijst": true,
+   "woorden": 1,
+   "familie": "impairment-disability-handicap",
+   "omschrijving": "nadeel voor het individu, op het niveau van de sociale inbedding",
+   "zinnen": [
+    {
+     "soort": "definitie",
+     "tekst": "In de ICIDH heet een nadeel voor het individu, op het niveau van de sociale inbedding, een ___.",
+     "bron": "H10 › Het ICIDH-schema"
+    },
+    {
+     "soort": "voorbeeld",
+     "tekst": "Wie verlamd is en een gebouw niet in kan omdat er alleen trappen zijn, ondervindt in de termen van de ICIDH een ___.",
+     "bron": "H10 › Het ICIDH-schema"
+    },
+    {
+     "soort": "context",
+     "tekst": "Het taaladvies van de VRT raadt aan te spreken over 'een persoon met een ___', niet over 'een mindervalide' of 'een andersvalide'.",
+     "bron": "H10 › De juiste woorden vinden"
+    },
+    {
+     "soort": "voorbeeld",
+     "tekst": "In de vergelijking van de prof wordt de waterfles die geen water meer houdt, aan de kant geschoven voor een andere fles; dat nadeel is een ___.",
+     "bron": "H10 › Het ICIDH-schema"
+    }
+   ],
+   "concepten": [
+    "handicap",
+    "disability"
+   ],
+   "bron": "H10 › Het ICIDH-schema",
+   "teControleren": false
+  },
+  {
+   "id": "disability-rights-movement",
+   "begrip": "disability rights movement",
+   "varianten": [],
+   "lijst": true,
+   "woorden": 3,
+   "familie": null,
+   "omschrijving": "de beweging van en voor mensen met een beperking die kritiek gaf op het woord 'handicap' en het sociale model verdedigt",
+   "zinnen": [
+    {
+     "soort": "context",
+     "tekst": "De kritiek dat het woord 'handicap' aanstootgevend is en abnormaliteit veronderstelt, komt van de ___ (drie woorden, Engels).",
+     "bron": "H10 › Kritiek op het schema"
+    },
+    {
+     "soort": "context",
+     "tekst": "De WHO volgde de oproep van de ___ (drie woorden, Engels): in de ICF komt het woord 'handicap' niet meer voor.",
+     "bron": "H10 › Kritiek op het schema"
+    },
+    {
+     "soort": "definitie",
+     "tekst": "De beweging die stelt dat een beperking een sociale constructie is en dat mensen met een beperking niet slechter af zijn maar gewoon anders, heet in het Engels de ___ (drie woorden).",
+     "bron": "H10 › Handicap als sociale constructie"
+    }
+   ],
+   "concepten": [
+    "disability-rights-movement",
+    "sociaal-model"
+   ],
+   "bron": "H10 › Kritiek op het schema",
+   "teControleren": false
+  },
+  {
+   "id": "disability-activists",
+   "begrip": "disability activists",
+   "varianten": [],
+   "lijst": true,
+   "woorden": 2,
+   "familie": null,
+   "omschrijving": "de voorvechters van de rechten van mensen met een beperking, die vandaag beperkingen vieren met publieke optochten",
+   "zinnen": [
+    {
+     "soort": "context",
+     "tekst": "Volgens de ___ (twee woorden, Engels) heeft het denken van 'normale' mensen over mensen met een beperking een sterke invloed op hoe de sociale categorie vorm krijgt.",
+     "bron": "H10 › 3. Wie houdt zich bezig met dat construeren?"
+    },
+    {
+     "soort": "context",
+     "tekst": "De ___ (twee woorden, Engels) hopen dat het denken over beperking een evolutie doormaakt zoals bij homoseksualiteit: komaf maken met de veronderstelling dat een beperking 'slechter af' betekent.",
+     "bron": "H10 › Drie argumenten voor de mere-difference view"
+    },
+    {
+     "soort": "voorbeeld",
+     "tekst": "Aanvankelijk wilden de ___ (twee woorden, Engels) stigmatisering bestrijden en gelijkheid promoten; vandaag vieren ze beperkingen met publieke optochten naar het voorbeeld van de gay pride.",
+     "bron": "H10 › 3. Wie houdt zich bezig met dat construeren?"
+    }
+   ],
+   "concepten": [
+    "disability-activists",
+    "disability-rights-movement"
+   ],
+   "bron": "H10 › 3. Wie houdt zich bezig met dat construeren?",
+   "teControleren": false
+  },
+  {
+   "id": "validisme",
+   "begrip": "validisme",
+   "varianten": [
+    "ableism"
+   ],
+   "lijst": true,
+   "woorden": 1,
+   "familie": null,
+   "omschrijving": "sociale vooroordelen, stigma en discriminatie tegen mensen met een mentale of fysieke beperking",
+   "zinnen": [
+    {
+     "soort": "definitie",
+     "tekst": "Discriminatie of stigmatisering van personen met een mentale of fysieke beperking heet ___.",
+     "bron": "H10 › 2. Twee modellen van disability"
+    },
+    {
+     "soort": "context",
+     "tekst": "Het sociale model wijst op ___: sociale vooroordelen en stigma tegen mensen met een beperking, zoals racisme dat doet voor etnische afkomst.",
+     "bron": "H10 › 2. Twee modellen van disability"
+    },
+    {
+     "soort": "context",
+     "tekst": "Sommige aanhangers van het sociale model gaan zover te zeggen: 'zonder ___ geen handicap meer'; dan zouden we spreken van variatie.",
+     "bron": "H10 › 1. Waarom beweren mensen dat?"
+    }
+   ],
+   "concepten": [
+    "validisme",
+    "stigmatisering"
+   ],
+   "bron": "H10 › 2. Twee modellen van disability",
+   "teControleren": false
+  },
+  {
+   "id": "sociaalconstructivisme",
+   "begrip": "sociaalconstructivisme",
+   "varianten": [],
+   "lijst": true,
+   "woorden": 1,
+   "familie": null,
+   "omschrijving": "de opvatting dat iets (een categorie, een toestand) niet bepaald wordt door de natuur der dingen, maar door maatschappelijke krachten en geschiedenis, en dus anders had kunnen zijn",
+   "zinnen": [
+    {
+     "soort": "definitie",
+     "tekst": "De opvatting, populair in de menswetenschappen, dat iets als handicap niet bepaald wordt door de natuur der dingen maar door maatschappelijke krachten en geschiedenis, en dus ook anders had kunnen zijn, heet ___.",
+     "bron": "H10 › Handicap als sociale constructie"
+    },
+    {
+     "soort": "wie",
+     "tekst": "Volgens Ian Hacking zegt het ___ dat 'X niet hoefde te bestaan zoals het nu is' en dat 'X niet bepaald wordt door de natuur der dingen'.",
+     "bron": "H10 › 1. Waarom beweren mensen dat?"
+    },
+    {
+     "soort": "context",
+     "tekst": "Wie seksuele gerichtheden afhankelijk acht van plaats en tijd (bv. de pederastie in het oude Griekenland), en niet universeel, verdedigt tegenover het essentialisme het ___.",
+     "bron": "H11 › 4. Seksuele gerichtheid"
+    }
+   ],
+   "concepten": [
+    "sociaalconstructivisme"
+   ],
+   "bron": "H10 › Handicap als sociale constructie",
+   "teControleren": false
+  },
+  {
+   "id": "emancipatorisch-project",
+   "begrip": "emancipatorisch project",
+   "varianten": [],
+   "lijst": true,
+   "woorden": 2,
+   "familie": null,
+   "omschrijving": "een bevrijdingsambitie: door anders te leren denken over iets (bv. handicap) mensen bevrijden van stigma",
+   "zinnen": [
+    {
+     "soort": "definitie",
+     "tekst": "Wie handicap een sociale constructie noemt, vertrekt van een bevrijdingsambitie: wie anders leert denken over handicap, bevrijdt mensen van stigma. Dat uitgangspunt heet een ___ (twee woorden).",
+     "bron": "H10 › 1. Waarom beweren mensen dat?"
+    },
+    {
+     "soort": "context",
+     "tekst": "Achter de stelling dat handicap 'niet bepaald wordt door de natuur der dingen' en dus kan veranderen, zit een ___ (twee woorden): een ambitie om mensen met een beperking te bevrijden.",
+     "bron": "H10 › 1. Waarom beweren mensen dat?"
+    }
+   ],
+   "concepten": [
+    "emancipatorisch-project",
+    "sociaalconstructivisme"
+   ],
+   "bron": "H10 › 1. Waarom beweren mensen dat?",
+   "teControleren": false
+  },
+  {
+   "id": "bad-difference-view",
+   "begrip": "bad-difference view",
+   "varianten": [],
+   "lijst": true,
+   "woorden": 2,
+   "familie": "difference-views",
+   "omschrijving": "de opvatting dat de verschillen die een beperking meebrengt nadelig zijn; sluit aan bij het medische model",
+   "zinnen": [
+    {
+     "soort": "definitie",
+     "tekst": "De opvatting dat de verschillen die een beperking meebrengt nadelig zijn, zodat mensen met een beperking slechter af zijn, heet de ___ (Engels).",
+     "bron": "H10 › Slechter af of gewoon anders?"
+    },
+    {
+     "soort": "context",
+     "tekst": "De ___ (Engels) sluit aan bij het medische model: genezing, behandeling en aanpassing van het individu.",
+     "bron": "H10 › Slechter af of gewoon anders?"
+    },
+    {
+     "soort": "context",
+     "tekst": "Toegepast op handicap lijkt Rawls' gedachte-experiment de ___ (Engels) te bevestigen: wie het slechtst af is, verdient compensatie.",
+     "bron": "H10 › Tegenintuïtief? Rawls' sluier van onwetendheid"
+    }
+   ],
+   "concepten": [
+    "bad-difference-view",
+    "medisch-model"
+   ],
+   "bron": "H10 › Slechter af of gewoon anders?",
+   "teControleren": false
+  },
+  {
+   "id": "mere-difference-view",
+   "begrip": "mere-difference view",
+   "varianten": [],
+   "lijst": true,
+   "woorden": 2,
+   "familie": "difference-views",
+   "omschrijving": "de opvatting dat mensen met een beperking niet slechter af zijn, maar gewoon anders: de verschillen zijn neutraal; sluit aan bij het sociale model",
+   "zinnen": [
+    {
+     "soort": "definitie",
+     "tekst": "De opvatting dat mensen met een beperking niet slechter af zijn maar gewoon anders, omdat de verschillen neutraal zijn, heet de ___ (Engels).",
+     "bron": "H10 › Slechter af of gewoon anders?"
+    },
+    {
+     "soort": "context",
+     "tekst": "De ___ (Engels) sluit aan bij het sociale model: maatschappelijke aanpassing, en het verschil is waardevol op zich.",
+     "bron": "H10 › Slechter af of gewoon anders?"
+    },
+    {
+     "soort": "voorbeeld",
+     "tekst": "Dostojevski's gelukzaligheid voor een epileptische aanval en Barnes' 'hulp bij langzamer leven' zijn getuigenissen die pleiten voor de ___ (Engels).",
+     "bron": "H10 › Drie argumenten voor de mere-difference view"
+    }
+   ],
+   "concepten": [
+    "mere-difference-view",
+    "sociaal-model"
+   ],
+   "bron": "H10 › Slechter af of gewoon anders?",
+   "teControleren": false
+  },
+  {
+   "id": "sluier-van-onwetendheid",
+   "begrip": "sluier van onwetendheid",
+   "varianten": [],
+   "lijst": true,
+   "woorden": 3,
+   "familie": null,
+   "omschrijving": "Rawls' gedachte-experiment: de principes van een rechtvaardige samenleving kiezen zonder te weten wie je zult zijn (plaats, klasse, vermogens, opvatting van het goede)",
+   "zinnen": [
+    {
+     "soort": "definitie",
+     "tekst": "John Rawls stelt voor de principes van een rechtvaardige samenleving te kiezen zonder te weten wie je zult zijn (je plaats, klasse, natuurlijke vermogens); dat gedachte-experiment heet de ___ (drie woorden).",
+     "bron": "H10 › Tegenintuïtief? Rawls' sluier van onwetendheid"
+    },
+    {
+     "soort": "context",
+     "tekst": "Achter de ___ (drie woorden) zouden we volgens Rawls kiezen voor een samenleving met sterke herverdeling, omdat we ons in de positie van de minstbedeelden verplaatsen.",
+     "bron": "H10 › Tegenintuïtief? Rawls' sluier van onwetendheid"
+    },
+    {
+     "soort": "wie",
+     "tekst": "In A Theory of Justice (1971) introduceert John Rawls de ___ (drie woorden), in het Engels veil of ignorance.",
+     "bron": "H10 › Tegenintuïtief? Rawls' sluier van onwetendheid"
+    }
+   ],
+   "concepten": [
+    "sluier-van-onwetendheid",
+    "bad-difference-view"
+   ],
+   "bron": "H10 › Tegenintuïtief? Rawls' sluier van onwetendheid",
+   "teControleren": false
+  },
+  {
+   "id": "medisch-model",
+   "begrip": "medische model",
+   "varianten": [
+    "medisch model"
+   ],
+   "lijst": false,
+   "woorden": 2,
+   "familie": "handicapmodellen",
+   "omschrijving": "de opvatting waarin handicap een eigenschap van het individu is die voortkomt uit de impairment en opgelost wordt door genezen, behandelen of hulpmiddelen",
+   "zinnen": [
+    {
+     "soort": "definitie",
+     "tekst": "In het ___ (twee woorden) is handicap een eigenschap van het individu, voortkomend uit de impairment, die men oplost door te genezen, te behandelen of hulpmiddelen te geven.",
+     "bron": "H10 › 2. Twee modellen van disability"
+    },
+    {
+     "soort": "context",
+     "tekst": "Het ___ (twee woorden) heeft weinig uitdrukkelijke aanhangers, maar wordt wel vaak verondersteld: door gezondheidswerkers, wetenschappers en de ICIDH.",
+     "bron": "H10 › Kritiek op beide modellen"
+    },
+    {
+     "soort": "context",
+     "tekst": "Het ___ (twee woorden) is verwant met het naturalisme uit het debat over ziekte (H7).",
+     "bron": "H10 › 2. Twee modellen van disability"
+    }
+   ],
+   "concepten": [
+    "medisch-model",
+    "naturalisme"
+   ],
+   "bron": "H10 › 2. Twee modellen van disability",
+   "teControleren": false
+  },
+  {
+   "id": "sociaal-model",
+   "begrip": "sociale model",
+   "varianten": [
+    "sociaal model"
+   ],
+   "lijst": false,
+   "woorden": 2,
+   "familie": "handicapmodellen",
+   "omschrijving": "de opvatting waarin de beperkingen voortkomen uit hoe de samenleving georganiseerd is, en het remediëren een collectieve verantwoordelijkheid is",
+   "zinnen": [
+    {
+     "soort": "definitie",
+     "tekst": "In het ___ (twee woorden) komen de beperkingen voort uit hoe de samenleving georganiseerd is, en is het remediëren een collectieve verantwoordelijkheid.",
+     "bron": "H10 › 2. Twee modellen van disability"
+    },
+    {
+     "soort": "context",
+     "tekst": "Het ___ (twee woorden) is verwant met het normativisme uit het debat over ziekte (H7).",
+     "bron": "H10 › 2. Twee modellen van disability"
+    },
+    {
+     "soort": "context",
+     "tekst": "De UPIAS maakt in het ___ (twee woorden) een strikt onderscheid tussen impairment (medisch) en disability (maatschappelijk), en geeft de impairment geen rol meer.",
+     "bron": "H10 › Kritiek op beide modellen"
+    }
+   ],
+   "concepten": [
+    "sociaal-model",
+    "normativisme"
+   ],
+   "bron": "H10 › 2. Twee modellen van disability",
+   "teControleren": false
+  },
+  {
+   "id": "clusterconcept",
+   "begrip": "clusterconcept",
+   "varianten": [],
+   "lijst": false,
+   "woorden": 1,
+   "familie": null,
+   "omschrijving": "een begrip zonder eenduidige definitie, met een lijst kenmerken: hoe meer kenmerken iets heeft, hoe duidelijker het eronder valt",
+   "zinnen": [
+    {
+     "soort": "definitie",
+     "tekst": "Elizabeth Barnes ziet handicap niet als iets met een eenduidige definitie, maar als een ___.",
+     "bron": "H10 › Elizabeth Barnes: handicap als clusterconcept"
+    },
+    {
+     "soort": "context",
+     "tekst": "Een begrip zonder eenduidige definitie maar met een lijst kenmerken, waarbij een toestand er duidelijker onder valt naarmate ze meer kenmerken heeft, heet een ___.",
+     "bron": "H10 › Elizabeth Barnes: handicap als clusterconcept"
+    }
+   ],
+   "concepten": [
+    "clusterconcept",
+    "barnes"
+   ],
+   "bron": "H10 › Elizabeth Barnes: handicap als clusterconcept",
+   "teControleren": false
+  }
+ ],
+ "stellingen": [
+  {
+   "id": "fi10-st-a15",
+   "tekst": "Een van de betekenissen van de uitspraak dat handicap een sociale constructie is, is dat de categorie 'handicap' er helemaal anders had kunnen uitzien.",
+   "juist": true,
+   "reden": "Juist. Aanhangers van het sociale model die handicap als sociale constructie opvatten, wijzen op de vermijdbaarheid of het arbitraire karakter van de manier waarop handicap in en door de maatschappij begrepen wordt.",
+   "redenAfleiders": [
+    {
+     "tekst": "Omdat een handicap volgens het sociaalconstructivisme niet echt bestaat.",
+     "waarom": "het sociaalconstructivisme ontkent niet dat er beperkingen zijn; het wijst op de invloed van de samenleving"
+    },
+    {
+     "tekst": "Omdat de natuur der dingen bepaalt wat een handicap is, zoals bij de zwaartekracht.",
+     "waarom": "sociaalconstructivisme zegt net dat X niet bepaald wordt door de natuur der dingen"
+    },
+    {
+     "tekst": "Omdat de impairment volgens het medische model de beperking veroorzaakt.",
+     "waarom": "dat is de opvatting van het medische model, niet de betekenis van 'sociale constructie'"
+    }
+   ],
+   "concepten": [
+    "sociaalconstructivisme",
+    "sociaal-model"
+   ],
+   "bron": "H10 › 1. Waarom beweren mensen dat?",
+   "uitleg": "Voorbeeldexamen van de prof, Z2 A15.",
+   "teControleren": false
+  },
+  {
+   "id": "fi10-st01",
+   "tekst": "In het ICIDH-schema betekenen de pijlen tussen ziekte, impairment, disability en handicap 'leidt noodzakelijk tot'.",
+   "juist": false,
+   "foutWoord": "leidt noodzakelijk tot",
+   "correct": "kan leiden tot",
+   "correctAfleiders": [
+    {
+     "tekst": "is hetzelfde als",
+     "waarom": "de drie begrippen worden net onderscheiden, ze zijn geen synoniemen"
+    },
+    {
+     "tekst": "wordt veroorzaakt door",
+     "waarom": "de pijlen wijzen van de vorige naar de volgende stap, niet omgekeerd"
+    },
+    {
+     "tekst": "sluit uit",
+     "waarom": "de volgende stap veronderstelt de vorige net"
+    }
+   ],
+   "reden": "Fout. De pijlen betekenen 'kan leiden tot': de vorige stap is een gangbare, soms noodzakelijke stap naar de volgende, en de volgende stap veronderstelt de vorige, maar er is geen automatisme.",
+   "concepten": [
+    "impairment",
+    "disability",
+    "handicap"
+   ],
+   "bron": "H10 › Het ICIDH-schema",
+   "uitleg": "Voorbeelden: anonychia (impairment zonder onvermogen), verlies van ledematen bij een ongeval (impairment zonder ziekte).",
+   "teControleren": false
+  },
+  {
+   "id": "fi10-st02",
+   "tekst": "Een impairment is niet altijd het gevolg van een ziekte.",
+   "juist": true,
+   "reden": "Juist. Het verlies van ledematen bij een ongeval is een impairment die niet uit een ziekte voortkomt.",
+   "redenAfleiders": [
+    {
+     "tekst": "Omdat een impairment op het niveau van de sociale inbedding ligt.",
+     "waarom": "dat is de handicap; impairment ligt op het niveau van de lichaamsonderdelen"
+    },
+    {
+     "tekst": "Omdat een impairment nooit tot een onvermogen leidt.",
+     "waarom": "ze kan wel tot een onvermogen leiden, alleen niet noodzakelijk"
+    },
+    {
+     "tekst": "Omdat linkshandigheid een impairment is.",
+     "waarom": "linkshandigheid is net geen disfunctie maar een variatie"
+    }
+   ],
+   "concepten": [
+    "impairment"
+   ],
+   "bron": "H10 › Het ICIDH-schema",
+   "uitleg": "Dit is ook het antwoord van de WHO op de vraag wat de meerwaarde van het begrip impairment is.",
+   "teControleren": false
+  },
+  {
+   "id": "fi10-st03",
+   "tekst": "Linkshandigheid in een rechtshandige maatschappij is volgens de les een voorbeeld van een impairment.",
+   "juist": false,
+   "foutWoord": "impairment",
+   "correct": "disability",
+   "correctAfleiders": [
+    {
+     "tekst": "ziekte",
+     "waarom": "linkshandigheid is geen ziekte, maar een variatie"
+    },
+    {
+     "tekst": "disfunctie",
+     "waarom": "linkshandigheid is net geen disfunctie"
+    },
+    {
+     "tekst": "abnormaliteit van functie",
+     "waarom": "dat is de definitie van impairment, en dus even fout"
+    }
+   ],
+   "reden": "Fout. Linkshandigheid is geen disfunctie maar een variatie; ze toont dat een onvermogen (disability) niet altijd het gevolg is van een disfunctie (impairment).",
+   "concepten": [
+    "disability",
+    "impairment"
+   ],
+   "bron": "H10 › Het ICIDH-schema",
+   "uitleg": "De oom van de prof moest op school hardhandig leren met rechts schrijven.",
+   "teControleren": false
+  },
+  {
+   "id": "fi10-st04",
+   "tekst": "In de ICIDH situeert een handicap zich op het niveau van de sociale inbedding.",
+   "juist": true,
+   "reden": "Juist. Impairment ligt op het niveau van de lichaamsonderdelen (disfunctie), disability op het niveau van de gehele persoon (onvermogen) en handicap op het niveau van de sociale inbedding (nadeel).",
+   "redenAfleiders": [
+    {
+     "tekst": "Omdat een handicap een disfunctie van een orgaan is.",
+     "waarom": "dat is een impairment"
+    },
+    {
+     "tekst": "Omdat een handicap een onvermogen van de gehele persoon is.",
+     "waarom": "dat is een disability"
+    },
+    {
+     "tekst": "Omdat de ICIDH het woord handicap niet meer gebruikt.",
+     "waarom": "dat geldt voor de ICF, niet voor de ICIDH"
+    }
+   ],
+   "concepten": [
+    "handicap",
+    "disability"
+   ],
+   "bron": "H10 › Het ICIDH-schema",
+   "uitleg": "Waterfles: dop sluit niet (impairment), houdt geen water (disability), wordt aan de kant geschoven (handicap).",
+   "teControleren": false
+  },
+  {
+   "id": "fi10-st05",
+   "tekst": "Volgens de les is anonychia (geen nagels aan vingers of tenen) een voorbeeld van een disability.",
+   "juist": false,
+   "foutWoord": "disability",
+   "correct": "impairment",
+   "correctAfleiders": [
+    {
+     "tekst": "handicap",
+     "waarom": "er is geen onvermogen en dus ook geen nadeel dat eruit volgt"
+    },
+    {
+     "tekst": "sociale constructie",
+     "waarom": "de les gebruikt anonychia als voorbeeld uit het ICIDH-schema, niet bij het sociaalconstructivisme"
+    },
+    {
+     "tekst": "ziekte",
+     "waarom": "de les spreekt van een disfunctie, niet van een ziekte"
+    }
+   ],
+   "reden": "Fout. Anonychia is een impairment (een verlies van functie) die niet tot een onvermogen (disability) leidt: je kunt (bijna) alles nog.",
+   "concepten": [
+    "impairment",
+    "disability"
+   ],
+   "bron": "H10 › Het ICIDH-schema",
+   "uitleg": "Ook een onvolledig gebit wordt in de les als voorbeeld genoemd.",
+   "teControleren": false
+  },
+  {
+   "id": "fi10-st06",
+   "tekst": "Christopher Boorse vindt dat het begrip impairment geen meerwaarde heeft als men een naturalistische definitie van ziekte hanteert.",
+   "juist": true,
+   "reden": "Juist. Als ziekte een biologische disfunctie is (H7), vallen ziekte en impairment samen; gevolg is wel dat ook een ruggenmergletsel na een ongeval een 'ziekte' wordt, wat voor velen te ver gaat.",
+   "redenAfleiders": [
+    {
+     "tekst": "Omdat Boorse het sociale model verdedigt.",
+     "waarom": "Boorse verdedigt een naturalistische definitie van ziekte, niet het sociale model"
+    },
+    {
+     "tekst": "Omdat impairment volgens Boorse een sociale constructie is.",
+     "waarom": "Boorse redeneert net biologisch"
+    },
+    {
+     "tekst": "Omdat disfuncties volgens Boorse nooit impact hebben op het dagelijks leven.",
+     "waarom": "dat disfuncties niet altijd impact hebben, is een argument van de WHO voor het begrip"
+    }
+   ],
+   "concepten": [
+    "impairment",
+    "naturalisme"
+   ],
+   "bron": "H10 › Kritiek op het schema",
+   "uitleg": "De WHO antwoordt dat sommige disabilities door een ongeval ontstaan en dat disfuncties niet altijd impact hebben op het dagelijks leven.",
+   "teControleren": false
+  },
+  {
+   "id": "fi10-st07",
+   "tekst": "Volgens het etymologisch woordenboek komt het woord 'handicap' van bedelen met de pet in de hand.",
+   "juist": false,
+   "foutWoord": "bedelen met de pet in de hand",
+   "correct": "een gokspelletje waarbij men de inzet verborg",
+   "correctAfleiders": [
+    {
+     "tekst": "een Latijns woord voor gebrek",
+     "waarom": "de les noemt geen Latijnse oorsprong"
+    },
+    {
+     "tekst": "de ICIDH van de WHO",
+     "waarom": "de ICIDH gebruikte het woord, maar bedacht het niet"
+    },
+    {
+     "tekst": "het Nederlandse 'gebrekkig'",
+     "waarom": "'gebrekkig' is een ouder Nederlands woord dat 'gehandicapt' verving, geen oorsprong"
+    }
+   ],
+   "reden": "Fout. Volgens het etymologisch woordenboek komt het van een gokspelletje waarbij men de inzet verborg ('hand in cap'), later gebruikt in de paardensport; de associatie met 'cap in hand' (bedelen) klopt niet. Daarin heeft Boorse gelijk.",
+   "concepten": [
+    "handicap",
+    "disability-rights-movement"
+   ],
+   "bron": "H10 › Kritiek op het schema",
+   "uitleg": "De activisten vonden het woord aanstootgevend omwille van die (vermeende) associatie met bedelarij.",
+   "teControleren": false
+  },
+  {
+   "id": "fi10-st08",
+   "tekst": "In de ICF, de opvolger van de ICIDH, komt het woord 'handicap' niet meer voor.",
+   "juist": true,
+   "reden": "Juist. De WHO volgde de oproep van de disability rights movement om 'handicap' te vervangen door 'disability' of ze samen te voegen; nadeel is dat het onderscheid tussen het individuele niveau en de sociale rol verdwijnt.",
+   "redenAfleiders": [
+    {
+     "tekst": "Omdat de ICF ouder is dan de ICIDH.",
+     "waarom": "de ICF (2001–heden) is net de opvolger van de ICIDH (1980–2000)"
+    },
+    {
+     "tekst": "Omdat Boorse de WHO overtuigde.",
+     "waarom": "Boorse reageerde net kritisch op de activisten"
+    },
+    {
+     "tekst": "Omdat 'handicap' in de ICIDH een synoniem was van impairment.",
+     "waarom": "de ICIDH onderscheidde de begrippen net"
+    }
+   ],
+   "concepten": [
+    "handicap",
+    "disability-rights-movement"
+   ],
+   "bron": "H10 › Kritiek op het schema",
+   "uitleg": "Daarom focust de les op de oudere ICIDH: rijker begrippenapparaat.",
+   "teControleren": false
+  },
+  {
+   "id": "fi10-st09",
+   "tekst": "In de UPIAS-definitie van disability vallen impairment en disability samen.",
+   "juist": false,
+   "foutWoord": "impairment",
+   "correct": "handicap",
+   "correctAfleiders": [
+    {
+     "tekst": "ziekte",
+     "waarom": "de UPIAS-definitie vermeldt ziekte niet meer"
+    },
+    {
+     "tekst": "stigma",
+     "waarom": "stigma is geen begrip uit het ICIDH-schema"
+    },
+    {
+     "tekst": "validisme",
+     "waarom": "validisme is geen niveau uit het schema"
+    }
+   ],
+   "reden": "Fout. In de UPIAS-definitie vallen disability en handicap (onvermogen en nadeel) samen; ziekte en impairment worden niet meer vermeld.",
+   "concepten": [
+    "disability",
+    "sociaal-model"
+   ],
+   "bron": "H10 › Kritiek op het schema",
+   "uitleg": "UPIAS: disability = nadeel of beperking veroorzaakt door een hedendaagse sociale organisatie die weinig of geen rekening houdt met mensen met fysieke beperkingen.",
+   "teControleren": false
+  },
+  {
+   "id": "fi10-st10",
+   "tekst": "In het medische model komen de beperkingen voort uit de impairment.",
+   "juist": true,
+   "reden": "Juist. In het medische model is handicap een eigenschap van het individu die voortkomt uit een disfunctie, en remedieert men medisch (genezen, behandelen, hulpmiddelen).",
+   "redenAfleiders": [
+    {
+     "tekst": "Omdat de samenleving trappen bouwt in plaats van hellingen.",
+     "waarom": "dat is de redenering van het sociale model"
+    },
+    {
+     "tekst": "Omdat het medische model verwant is met het normativisme.",
+     "waarom": "het medische model is verwant met het naturalisme"
+    },
+    {
+     "tekst": "Omdat handicap volgens dat model een sociale constructie is.",
+     "waarom": "dat is de stelling van aanhangers van het sociale model"
+    }
+   ],
+   "concepten": [
+    "medisch-model",
+    "impairment"
+   ],
+   "bron": "H10 › 2. Twee modellen van disability",
+   "uitleg": "Tegenover: in het sociale model komen de beperkingen uit maatschappelijke situaties.",
+   "teControleren": false
+  },
+  {
+   "id": "fi10-st11",
+   "tekst": "Het sociale model van handicap is verwant met het naturalisme uit het debat over ziekte.",
+   "juist": false,
+   "foutWoord": "naturalisme",
+   "correct": "normativisme",
+   "correctAfleiders": [
+    {
+     "tekst": "eliminativisme",
+     "waarom": "het eliminativisme wil het begrip ziekte afschaffen; dat wordt niet met het sociale model verbonden"
+    },
+    {
+     "tekst": "hybridisme",
+     "waarom": "het hybridisme combineert schade en disfunctie; de les koppelt het niet aan een van beide modellen"
+    },
+    {
+     "tekst": "essentialisme",
+     "waarom": "essentialisme staat in de les tegenover sociaalconstructivisme, het is geen ziektepositie"
+    }
+   ],
+   "reden": "Fout. Het sociale model is verwant met het normativisme; het medische model is verwant met het naturalisme (ziekte als biologische disfunctie).",
+   "concepten": [
+    "sociaal-model",
+    "normativisme",
+    "naturalisme"
+   ],
+   "bron": "H10 › 2. Twee modellen van disability",
+   "uitleg": "Grote lijn: naturalisme (H7) hoort bij het medische model (H10) en bij het fysiologische criterium van Thomas van Aquino (H11).",
+   "teControleren": false
+  },
+  {
+   "id": "fi10-st12",
+   "tekst": "Het medische model heeft weinig uitdrukkelijke aanhangers, maar wordt wel vaak verondersteld.",
+   "juist": true,
+   "reden": "Juist. Gezondheidswerkers, wetenschappers en de ICIDH gaan er vaak stilzwijgend van uit; de kritiek is dat het de sociale realiteit (stigma, nadelen veroorzaakt door de samenleving) ontkent.",
+   "redenAfleiders": [
+    {
+     "tekst": "Omdat niemand het medische model gebruikt.",
+     "waarom": "het wordt net vaak verondersteld"
+    },
+    {
+     "tekst": "Omdat de UPIAS het medische model verdedigt.",
+     "waarom": "de UPIAS verdedigt het sociale model"
+    },
+    {
+     "tekst": "Omdat het medische model de biologische realiteit ontkent.",
+     "waarom": "dat is de kritiek op het sociale model"
+    }
+   ],
+   "concepten": [
+    "medisch-model"
+   ],
+   "bron": "H10 › Kritiek op beide modellen",
+   "uitleg": "Kritiek op het sociale model: het ontkent mogelijk de medische/biologische realiteit.",
+   "teControleren": false
+  },
+  {
+   "id": "fi10-st13",
+   "tekst": "Volgens Elizabeth Barnes heeft handicap een eenduidige definitie.",
+   "juist": false,
+   "foutWoord": "een eenduidige definitie",
+   "correct": "geen eenduidige definitie",
+   "correctAfleiders": [
+    {
+     "tekst": "een medische essentie",
+     "waarom": "Barnes ziet geen essentie, wel een lijst kenmerken"
+    },
+    {
+     "tekst": "een sociale essentie",
+     "waarom": "ook een sociale essentie is een eenduidige definitie"
+    },
+    {
+     "tekst": "een biologische definitie",
+     "waarom": "Barnes' kenmerken zijn zowel medisch als sociaal"
+    }
+   ],
+   "reden": "Fout. Barnes ziet handicap als een clusterconcept: er is geen eenduidige definitie, wel een lijst kenmerken; hoe meer een toestand er heeft, hoe duidelijker het een handicap is.",
+   "concepten": [
+    "clusterconcept",
+    "barnes"
+   ],
+   "bron": "H10 › Elizabeth Barnes: handicap als clusterconcept",
+   "uitleg": "The Minority Body. A Theory of Disability (2016).",
+   "teControleren": false
+  },
+  {
+   "id": "fi10-st14",
+   "tekst": "De benadering van Elizabeth Barnes is pluralistisch: ze bevat elementen van zowel het medische als het sociale model.",
+   "juist": true,
+   "reden": "Juist. Kenmerken zoals chronische pijn en medische zorg zijn medisch, sociaal stigma en een hindernis voor publieke ruimte en werk zijn sociaal; schaamte en als atypisch beschouwd worden zijn niet duidelijk het ene of het andere.",
+   "redenAfleiders": [
+    {
+     "tekst": "Omdat Barnes het medische model volledig verwerpt.",
+     "waarom": "haar lijst bevat net ook medische kenmerken"
+    },
+    {
+     "tekst": "Omdat Barnes handicap als een sociale constructie ziet.",
+     "waarom": "dat is de stelling van het sociaalconstructivisme, niet wat haar benadering pluralistisch maakt"
+    },
+    {
+     "tekst": "Omdat Barnes een eenduidige definitie geeft.",
+     "waarom": "ze geeft net geen eenduidige definitie"
+    }
+   ],
+   "concepten": [
+    "clusterconcept",
+    "barnes",
+    "pluralisme"
+   ],
+   "bron": "H10 › Elizabeth Barnes: handicap als clusterconcept",
+   "uitleg": "Vergelijk het pluralisme bij ziekte (H7).",
+   "teControleren": false
+  },
+  {
+   "id": "fi10-st15",
+   "tekst": "Chronische pijn is in de lijst van Barnes een kenmerk dat aansluit bij het sociale model.",
+   "juist": false,
+   "foutWoord": "sociale",
+   "correct": "medische",
+   "correctAfleiders": [
+    {
+     "tekst": "normativistische",
+     "waarom": "de les spreekt van medische en sociale kenmerken, en het normativisme hoort net bij de sociale kant"
+    },
+    {
+     "tekst": "sociaalconstructivistische",
+     "waarom": "chronische pijn is geen sociale constructie in de les"
+    },
+    {
+     "tekst": "emancipatorische",
+     "waarom": "het emancipatorisch project is een bevrijdingsambitie, geen model"
+    }
+   ],
+   "reden": "Fout. Chronische pijn (en medische zorg) zijn kenmerken die aansluiten bij het medische model; stigma en vooroordeel en een hindernis voor publieke ruimte en werk sluiten aan bij het sociale model.",
+   "concepten": [
+    "clusterconcept",
+    "medisch-model"
+   ],
+   "bron": "H10 › Elizabeth Barnes: handicap als clusterconcept",
+   "uitleg": "Schaamte en als atypisch beschouwd worden zijn niet duidelijk het ene of het andere.",
+   "teControleren": false
+  },
+  {
+   "id": "fi10-st16",
+   "tekst": "Ian Hacking vergelijkt de wildgroei aan sociale constructies met een kankercel.",
+   "juist": true,
+   "reden": "Juist. Het sociaalconstructivisme is populair in de menswetenschappen, en de kritiek luidt dat 'sociale constructies' ongebreideld groeien, zoals een kankercel.",
+   "redenAfleiders": [
+    {
+     "tekst": "Omdat Hacking handicap een ziekte noemt.",
+     "waarom": "Hacking spreekt over de groei van sociale constructies, niet over handicap als ziekte"
+    },
+    {
+     "tekst": "Omdat Hacking het sociaalconstructivisme volledig afwijst.",
+     "waarom": "hij omschrijft ook wat het betekent ('X hoefde niet te bestaan zoals het nu is')"
+    },
+    {
+     "tekst": "Omdat Pickering quarks een kankercel noemde.",
+     "waarom": "Pickering schreef over de keuze tussen theorieën over quarks"
+    }
+   ],
+   "concepten": [
+    "sociaalconstructivisme"
+   ],
+   "bron": "H10 › Handicap als sociale constructie",
+   "uitleg": "Ian Hacking is een Canadese wetenschapsfilosoof.",
+   "teControleren": false
+  },
+  {
+   "id": "fi10-st17",
+   "tekst": "Volgens Ian Hacking zegt het sociaalconstructivisme dat X bepaald wordt door de natuur der dingen.",
+   "juist": false,
+   "foutWoord": "bepaald wordt",
+   "correct": "niet bepaald wordt",
+   "correctAfleiders": [
+    {
+     "tekst": "volledig verklaard wordt",
+     "waarom": "het sociaalconstructivisme legt de nadruk net op maatschappelijke invloeden"
+    },
+    {
+     "tekst": "onvermijdelijk voortvloeit uit",
+     "waarom": "de nadruk ligt net op de vermijdelijkheid"
+    },
+    {
+     "tekst": "ontstaat zoals de zwaartekracht uit",
+     "waarom": "de zwaartekracht is het tegenvoorbeeld: die wordt wél door de natuur bepaald"
+    }
+   ],
+   "reden": "Fout. Volgens Hacking zegt het sociaalconstructivisme dat X niet hoefde te bestaan zoals het nu is en niet bepaald wordt door de natuur der dingen; het legt de nadruk op de vermijdelijkheid of het arbitraire karakter.",
+   "concepten": [
+    "sociaalconstructivisme"
+   ],
+   "bron": "H10 › 1. Waarom beweren mensen dat?",
+   "uitleg": "Het uitgangspunt is een emancipatorisch project.",
+   "teControleren": false
+  },
+  {
+   "id": "fi10-st18",
+   "tekst": "Andrew Pickering beweert niet dat quarks zelf sociaal geconstrueerd zijn.",
+   "juist": true,
+   "reden": "Juist. Pickering (Constructing Quarks, 1984) bedoelt dat de keuze tussen theorieën over quarks meer door retoriek en maatschappelijke factoren bepaald werd dan door feiten: het gaat om de constructie van ideeën, niet van dingen.",
+   "redenAfleiders": [
+    {
+     "tekst": "Omdat Pickering het sociaalconstructivisme verwerpt.",
+     "waarom": "hij is net een voorbeeld van sociaalconstructivisme over ideeën"
+    },
+    {
+     "tekst": "Omdat Pickering het over handicap heeft.",
+     "waarom": "hij schreef over quarks; handicap is het voorbeeld voor dingen"
+    },
+    {
+     "tekst": "Omdat Pickering beweert dat dingen geconstrueerd zijn en ideeën niet.",
+     "waarom": "het is omgekeerd: bij hem gaat het om ideeën (theorieën)"
+    }
+   ],
+   "concepten": [
+    "sociaalconstructivisme"
+   ],
+   "bron": "H10 › 2. Wat wordt geconstrueerd?",
+   "uitleg": "Bij handicap hangen ideeën en dingen veel sterker samen dan bij quarks.",
+   "teControleren": false
+  },
+  {
+   "id": "fi10-st19",
+   "tekst": "Bij handicap hangen ideeën en dingen minder sterk samen dan bij quarks.",
+   "juist": false,
+   "foutWoord": "minder sterk",
+   "correct": "veel sterker",
+   "correctAfleiders": [
+    {
+     "tekst": "even sterk",
+     "waarom": "de les zegt dat het bij handicap veel sterker is"
+    },
+    {
+     "tekst": "helemaal niet",
+     "waarom": "wat de samenleving denkt, beïnvloedt net hoe mensen met een handicap leven"
+    },
+    {
+     "tekst": "nooit",
+     "waarom": "ideeën en dingen hangen volgens de les vaak samen"
+    }
+   ],
+   "reden": "Fout. Bij handicap hangen ideeën en dingen veel sterker samen: wat de samenleving denkt over handicap, beïnvloedt hoe mensen met een handicap zichzelf zien en hoe ze leven.",
+   "concepten": [
+    "sociaalconstructivisme"
+   ],
+   "bron": "H10 › 2. Wat wordt geconstrueerd?",
+   "uitleg": "Daarom leidt een verandering in ideeën (van medisch naar sociaal model) tot een verandering in het leven.",
+   "teControleren": false
+  },
+  {
+   "id": "fi10-st20",
+   "tekst": "De doelstellingen van de disability activists zijn in de loop van de tijd veranderd.",
+   "juist": true,
+   "reden": "Juist. Aanvankelijk wilden ze stigmatisering bestrijden en gelijkheid promoten; vandaag willen ze beperkingen vieren, met publieke optochten zoals de Disability Pride Parade (New York, 2018).",
+   "redenAfleiders": [
+    {
+     "tekst": "Omdat ze vroeger beperkingen vierden en nu stigma bestrijden.",
+     "waarom": "het is net omgekeerd"
+    },
+    {
+     "tekst": "Omdat ze het medische model zijn gaan verdedigen.",
+     "waarom": "ze verdedigen het sociale model"
+    },
+    {
+     "tekst": "Omdat de WHO hen verbood het woord 'handicap' te gebruiken.",
+     "waarom": "de WHO volgde net hun oproep om het woord te schrappen"
+    }
+   ],
+   "concepten": [
+    "disability-activists"
+   ],
+   "bron": "H10 › 3. Wie houdt zich bezig met dat construeren?",
+   "uitleg": "Naar het voorbeeld van de gay pride.",
+   "teControleren": false
+  },
+  {
+   "id": "fi10-st21",
+   "tekst": "De mere-difference view sluit aan bij het medische model.",
+   "juist": false,
+   "foutWoord": "medische",
+   "correct": "sociale",
+   "correctAfleiders": [
+    {
+     "tekst": "naturalistische",
+     "waarom": "het naturalisme is verwant met het medische model, dus even fout"
+    },
+    {
+     "tekst": "biologische",
+     "waarom": "de mere-difference view benadrukt net maatschappelijke aanpassing"
+    },
+    {
+     "tekst": "ICIDH-",
+     "waarom": "de ICIDH sluit aan bij het medische model"
+    }
+   ],
+   "reden": "Fout. De mere-difference view (verschillen zijn neutraal) sluit aan bij het sociale model: maatschappelijke aanpassing, en het verschil is waardevol op zich. De bad-difference view sluit aan bij het medische model.",
+   "concepten": [
+    "mere-difference-view",
+    "sociaal-model"
+   ],
+   "bron": "H10 › Slechter af of gewoon anders?",
+   "uitleg": "Bad-difference: nadelig, genezing en aanpassing van het individu.",
+   "teControleren": false
+  },
+  {
+   "id": "fi10-st22",
+   "tekst": "Volgens de bad-difference view zijn de verschillen die een beperking meebrengt nadelig.",
+   "juist": true,
+   "reden": "Juist. De bad-difference view ziet de verschillen als nadelig en sluit aan bij het medische model (genezing, behandeling, aanpassing van het individu).",
+   "redenAfleiders": [
+    {
+     "tekst": "Omdat de verschillen volgens die view neutraal zijn.",
+     "waarom": "dat is de mere-difference view"
+    },
+    {
+     "tekst": "Omdat die view aansluit bij het sociale model.",
+     "waarom": "ze sluit aan bij het medische model"
+    },
+    {
+     "tekst": "Omdat Barnes die view verdedigt.",
+     "waarom": "Barnes noemt net voordelen van een beperking, wat de mere-difference view steunt"
+    }
+   ],
+   "concepten": [
+    "bad-difference-view",
+    "medisch-model"
+   ],
+   "bron": "H10 › Slechter af of gewoon anders?",
+   "uitleg": "Slechter af (bad difference) of gewoon anders (mere difference)?",
+   "teControleren": false
+  },
+  {
+   "id": "fi10-st23",
+   "tekst": "Toegepast op handicap lijkt Rawls' sluier van onwetendheid te bevestigen dat een handicap een neutraal verschil is.",
+   "juist": false,
+   "foutWoord": "een neutraal verschil",
+   "correct": "een nadeel",
+   "correctAfleiders": [
+    {
+     "tekst": "een sociale constructie",
+     "waarom": "Rawls' gedachte-experiment gaat over herverdeling, niet over constructie"
+    },
+    {
+     "tekst": "een waardevolle variatie",
+     "waarom": "dat is de mere-difference view, die Rawls net lijkt tegen te spreken"
+    },
+    {
+     "tekst": "een clusterconcept",
+     "waarom": "dat is de benadering van Barnes"
+    }
+   ],
+   "reden": "Fout. Achter de sluier verplaatsen we ons in de positie van de minstbedeelden; toegepast op handicap lijkt dat te bevestigen dat een handicap een nadeel is (wie het slechtst af is, verdient compensatie).",
+   "concepten": [
+    "sluier-van-onwetendheid",
+    "bad-difference-view"
+   ],
+   "bron": "H10 › Tegenintuïtief? Rawls' sluier van onwetendheid",
+   "uitleg": "Aanhangers van het sociale model zien daarin een denken vanuit het medische model. Rawls staat niet in het handboek.",
+   "teControleren": false
+  },
+  {
+   "id": "fi10-st24",
+   "tekst": "Volgens Elizabeth Barnes kan een beperking ook voordelen brengen.",
+   "juist": true,
+   "reden": "Juist. Barnes noemt het afremmen van vooroordelen, bevrijding van culturele normen, hulp bij langzamer leven en waardering van afhankelijkheid; dat is een argument voor de mere-difference view.",
+   "redenAfleiders": [
+    {
+     "tekst": "Omdat een beperking volgens Barnes geen enkel nadeel heeft.",
+     "waarom": "haar lijst bevat ook nadelen, zoals chronische pijn en stigma"
+    },
+    {
+     "tekst": "Omdat Barnes het medische model verdedigt.",
+     "waarom": "haar benadering is pluralistisch"
+    },
+    {
+     "tekst": "Omdat Dostojevski dat over Barnes schreef.",
+     "waarom": "Dostojevski is een ander, eigen getuigenis (gelukzaligheid voor een epileptische aanval)"
+    }
+   ],
+   "concepten": [
+    "barnes",
+    "mere-difference-view"
+   ],
+   "bron": "H10 › Drie argumenten voor de mere-difference view",
+   "uitleg": "Tweede argument voor de mere-difference view: verschillende getuigenissen.",
+   "teControleren": false
+  },
+  {
+   "id": "fi10-st25",
+   "tekst": "Dat mensen met een handicap per definitie inboeten aan levensvreugde en welzijn, is volgens de les een bewezen feit.",
+   "juist": false,
+   "foutWoord": "een bewezen feit",
+   "correct": "een misvatting",
+   "correctAfleiders": [
+    {
+     "tekst": "een medische wet",
+     "waarom": "de les noemt het net een misvatting van mensen zonder handicap"
+    },
+    {
+     "tekst": "de kern van het sociale model",
+     "waarom": "het sociale model ontkent dat net"
+    },
+    {
+     "tekst": "de stelling van Barnes",
+     "waarom": "Barnes wijst net op voordelen van een beperking"
+    }
+   ],
+   "reden": "Fout. Het is een misvatting (van mensen zonder handicap); onderzoek toont dat mensen met een handicap niet per definitie ongelukkiger zijn.",
+   "concepten": [
+    "mere-difference-view"
+   ],
+   "bron": "H10 › Drie argumenten voor de mere-difference view",
+   "uitleg": "Hoort bij het argument van de verschillende getuigenissen.",
+   "teControleren": false
+  },
+  {
+   "id": "fi10-st26",
+   "tekst": "De vergelijking met homoseksualiteit wordt aangehaald als argument voor de mere-difference view.",
+   "juist": true,
+   "reden": "Juist. Homoseksualiteit werd vroeger als ziekte (dus nadelig) gezien en vandaag als variatie; op zich neutraal, met voor- en nadelen bij vergelijking met de meerderheid. De activisten hopen op een vergelijkbare evolutie bij handicap.",
+   "redenAfleiders": [
+    {
+     "tekst": "Omdat homoseksualiteit volgens de les een handicap is.",
+     "waarom": "de les vergelijkt de evolutie in attitudes, ze stelt beide niet gelijk"
+    },
+    {
+     "tekst": "Omdat homoseksualiteit nog altijd als ziekte geldt.",
+     "waarom": "vandaag geldt ze als variatie van seksuele gerichtheid"
+    },
+    {
+     "tekst": "Omdat de vergelijking de bad-difference view bevestigt.",
+     "waarom": "ze ondersteunt net de mere-difference view"
+    }
+   ],
+   "concepten": [
+    "mere-difference-view",
+    "disability-activists"
+   ],
+   "bron": "H10 › Drie argumenten voor de mere-difference view",
+   "uitleg": "Derde argument; de andere twee: veel variatie en verschillende getuigenissen.",
+   "teControleren": false
+  },
+  {
+   "id": "fi10-st27",
+   "tekst": "Volgens Rachel Cooper is ziek zijn een neutrale zaak.",
+   "juist": false,
+   "foutWoord": "neutrale",
+   "correct": "slechte",
+   "correctAfleiders": [
+    {
+     "tekst": "goede",
+     "waarom": "niemand is graag ziek"
+    },
+    {
+     "tekst": "waardevolle",
+     "waarom": "dat zou eerder bij de mere-difference view over handicap passen, niet bij Cooper over ziekte"
+    },
+    {
+     "tekst": "sociale",
+     "waarom": "Cooper zegt niet dat ziekte een sociale zaak is"
+    }
+   ],
+   "reden": "Fout. Volgens Rachel Cooper is ziek zijn een slechte zaak: niemand is graag ziek, door de ziektetoestand zelf (pijn, ongemak) en door de gevolgen (stigmatisering, verlies).",
+   "concepten": [
+    "handicap"
+   ],
+   "bron": "H10 › Nadelen van ziekte",
+   "uitleg": "Voorbeeld van verlies: ALS (fysieke vermogens en sociale rollen).",
+   "teControleren": false
+  },
+  {
+   "id": "fi10-st28",
+   "tekst": "In het Engels verkiest men 'disability' boven 'handicap'.",
+   "juist": true,
+   "reden": "Juist. 'Handicap' wordt in het Engels geassocieerd met bedelarij ('cap in hand'); het Nederlands heeft geen goed equivalent voor 'disability', dus blijven we 'handicap' gebruiken.",
+   "redenAfleiders": [
+    {
+     "tekst": "Omdat 'handicap' in het Engels een medische term is.",
+     "waarom": "het probleem is de associatie met bedelarij"
+    },
+    {
+     "tekst": "Omdat de ICIDH het woord 'disability' niet kende.",
+     "waarom": "de ICIDH onderscheidde net impairment, disability en handicap"
+    },
+    {
+     "tekst": "Omdat het etymologisch woordenboek 'handicap' als scheldwoord geeft.",
+     "waarom": "het woordenboek geeft een gokspelletje als oorsprong"
+    }
+   ],
+   "concepten": [
+    "disability",
+    "handicap"
+   ],
+   "bron": "H10 › De juiste woorden vinden",
+   "uitleg": "Zie ook de taaladviezen van de VRT.",
+   "teControleren": false
+  },
+  {
+   "id": "fi10-st29",
+   "tekst": "De ICIDH van de WHO is in gebruik van 2001 tot heden.",
+   "juist": false,
+   "foutWoord": "2001 tot heden",
+   "correct": "1980 tot 2000",
+   "correctAfleiders": [
+    {
+     "tekst": "1950 tot 1980",
+     "waarom": "in de jaren 1950 sprak men van 'gehandicapt'; dat is geen periode van de ICIDH"
+    },
+    {
+     "tekst": "1971 tot 2001",
+     "waarom": "1971 is het jaar van Rawls' A Theory of Justice"
+    },
+    {
+     "tekst": "1984 tot 2016",
+     "waarom": "dat zijn de jaartallen van Pickering en Barnes"
+    }
+   ],
+   "reden": "Fout. De ICIDH liep van 1980 tot 2000; de ICF (International Classification of Functioning, Disability and Health) geldt van 2001 tot heden.",
+   "concepten": [
+    "impairment",
+    "disability",
+    "handicap"
+   ],
+   "bron": "H10 › Twee classificaties van de WHO",
+   "uitleg": "De les focust op de oudere ICIDH: rijker begrippenapparaat, aansluiting bij het dagelijks taalgebruik en bij het medische model.",
+   "teControleren": false
+  },
+  {
+   "id": "fi10-st30",
+   "tekst": "Boorse' tegenwerping dat groepen niet zomaar mogen kiezen hoe ze genoemd worden, is volgens de les een zwak argument.",
+   "juist": true,
+   "reden": "Juist. Boorse vergelijkt met een positieve benaming ('mensen van wijsheid' voor filosofieprofessoren), terwijl de activisten een beledigende benaming willen afschaffen, en dat vinden velen wel een goede reden.",
+   "redenAfleiders": [
+    {
+     "tekst": "Omdat Boorse ook ongelijk heeft over de etymologie.",
+     "waarom": "over de etymologie heeft Boorse net gelijk"
+    },
+    {
+     "tekst": "Omdat filosofieprofessoren zich zo laten noemen.",
+     "waarom": "dat is net het fictieve voorbeeld van Boorse"
+    },
+    {
+     "tekst": "Omdat Boorse het sociale model verdedigt.",
+     "waarom": "Boorse hanteert een naturalistische definitie van ziekte"
+    }
+   ],
+   "concepten": [
+    "disability-rights-movement",
+    "handicap"
+   ],
+   "bron": "H10 › Kritiek op het schema",
+   "uitleg": "Tweede reactie van Boorse (etymologie: gokspelletje 'hand in cap') is wel sterk.",
+   "teControleren": false
+  },
+  {
+   "id": "fi10-st31",
+   "tekst": "Het sociale model ziet het remediëren van handicap als een individuele verantwoordelijkheid.",
+   "juist": false,
+   "foutWoord": "individuele",
+   "correct": "collectieve",
+   "correctAfleiders": [
+    {
+     "tekst": "medische",
+     "waarom": "medisch remediëren hoort bij het medische model"
+    },
+    {
+     "tekst": "private",
+     "waarom": "dat is ook een individuele benadering"
+    },
+    {
+     "tekst": "familiale",
+     "waarom": "het sociale model legt de verantwoordelijkheid bij de hele samenleving"
+    }
+   ],
+   "reden": "Fout. Het sociale model ziet het als een collectieve verantwoordelijkheid: de samenleving aanpassen zodat iedereen kan deelnemen (bv. hellingen in plaats van trappen).",
+   "concepten": [
+    "sociaal-model"
+   ],
+   "bron": "H10 › 2. Twee modellen van disability",
+   "uitleg": "In het medische model is het een medische aangelegenheid: genezen, behandelen, hulpmiddelen.",
+   "teControleren": false
+  },
+  {
+   "id": "fi10-st32",
+   "tekst": "Volgens de precisering van het sociale model heeft de impairment wel een verklarende rol voor de beperkingen die mensen ervaren.",
+   "juist": true,
+   "reden": "Juist. In die gematigde versie van de UPIAS-definitie verklaart de impairment mee de beperkingen, maar wordt 'disability' voorbehouden voor de effecten van sociale uitsluiting en onderdrukking.",
+   "redenAfleiders": [
+    {
+     "tekst": "Omdat de UPIAS de impairment geen rol meer geeft.",
+     "waarom": "dat is net de strikte versie die gepreciseerd wordt"
+    },
+    {
+     "tekst": "Omdat de precisering terugkeert naar het medische model.",
+     "waarom": "disability blijft voorbehouden voor sociale effecten"
+    },
+    {
+     "tekst": "Omdat impairment en handicap daarin samenvallen.",
+     "waarom": "in de UPIAS-definitie vallen disability en handicap samen, niet impairment en handicap"
+    }
+   ],
+   "concepten": [
+    "sociaal-model",
+    "impairment"
+   ],
+   "bron": "H10 › Kritiek op beide modellen",
+   "uitleg": "Antwoord op de kritiek dat het sociale model de biologische realiteit ontkent.",
+   "teControleren": false
+  }
+ ],
+ "essays": [
+  {
+   "id": "fi10-es01",
+   "soort": "overzicht",
+   "vraag": "Vergelijk het medische en het sociale model van handicap.",
+   "punten": 3,
+   "bouwstenen": [
+    {
+     "id": "kader",
+     "rol": "kader",
+     "tekst": "Er bestaan twee modellen van disability (handicap); ze verschillen in waar de beperkingen vandaan komen, wat een handicap is en hoe je hem remedieert.",
+     "gewicht": 0.5,
+     "trefwoorden": [
+      [
+       "model"
+      ]
+     ]
+    },
+    {
+     "id": "medisch",
+     "rol": "kern",
+     "tekst": "Medische model: beperkingen komen voort uit de impairment (disfunctie), handicap is een eigenschap van het individu, remediëren is een medische aangelegenheid (genezen, behandelen, hulpmiddelen); verwant met het naturalisme.",
+     "gewicht": 0.75,
+     "trefwoorden": [
+      [
+       "medisch"
+      ],
+      [
+       "impairment",
+       "individu",
+       "disfunctie"
+      ]
+     ]
+    },
+    {
+     "id": "sociaal",
+     "rol": "kern",
+     "tekst": "Sociale model: beperkingen komen voort uit hoe de samenleving georganiseerd is, handicap is een sociaal probleem, remediëren is een collectieve verantwoordelijkheid (de samenleving aanpassen); verwant met het normativisme; wijst op validisme.",
+     "gewicht": 0.75,
+     "trefwoorden": [
+      [
+       "sociaal",
+       "sociale",
+       "samenleving"
+      ],
+      [
+       "collectie"
+      ]
+     ]
+    },
+    {
+     "id": "kritiek",
+     "rol": "kern",
+     "tekst": "Kritiek: het medische model heeft weinig uitdrukkelijke aanhangers maar wordt vaak verondersteld en ontkent de sociale realiteit; het sociale model (UPIAS) ontkent mogelijk de biologische realiteit, vandaar de precisering waarin impairment wel een verklarende rol heeft.",
+     "gewicht": 0.5,
+     "trefwoorden": [
+      [
+       "ontken"
+      ]
+     ]
+    },
+    {
+     "id": "barnes",
+     "rol": "besluit",
+     "tekst": "Barnes stelt handicap voor als een clusterconcept met elementen van beide modellen (pluralistisch).",
+     "gewicht": 0.5,
+     "trefwoorden": [
+      [
+       "barnes",
+       "cluster"
+      ]
+     ]
+    }
+   ],
+   "afleiders": [
+    {
+     "tekst": "Het medische model is verwant met het normativisme.",
+     "waarom": "het is verwant met het naturalisme"
+    },
+    {
+     "tekst": "Het sociale model ontkent dat er impairments bestaan.",
+     "waarom": "het geeft de impairment (in de strikte UPIAS-versie) geen rol in de definitie van disability, maar ontkent haar bestaan niet"
+    },
+    {
+     "tekst": "Technologie is op zich amoreel.",
+     "waarom": "technologieneutraliteit hoort bij H9"
+    },
+    {
+     "tekst": "Het medische model is uitgevonden door de disability activists.",
+     "waarom": "de activisten verdedigen net het sociale model"
+    }
+   ],
+   "model": "Er bestaan twee modellen van disability, die in deze les als synoniem van handicap gebruikt wordt. In het medische model komen de beperkingen voort uit de impairment, een disfunctie van het lichaam, en is een handicap een eigenschap van het individu. Je remedieert hem als een medische aangelegenheid, door te genezen of te behandelen, en anders met hulpmiddelen zoals een rolstoel; dit model is verwant met het naturalisme uit het debat over ziekte. In het sociale model komen de beperkingen voort uit maatschappelijke situaties, uit hoe de samenleving georganiseerd is, en is handicap een sociaal probleem. Remediëren is dan een collectieve verantwoordelijkheid: de samenleving aanpassen zodat iedereen kan deelnemen, zoals hellingen bouwen in plaats van trappen; dit model is verwant met het normativisme en wijst op validisme. Beide modellen krijgen kritiek: het medische model heeft weinig uitdrukkelijke aanhangers maar wordt vaak verondersteld en ontkent de sociale realiteit, terwijl het sociale model, zeker in de strikte versie van de UPIAS, de biologische realiteit lijkt te ontkennen. Daarom stelt men een precisering voor waarin de impairment wel een verklarende rol heeft, maar 'disability' voorbehouden blijft voor de effecten van sociale uitsluiting. Elizabeth Barnes ziet handicap ten slotte als een clusterconcept dat elementen van beide modellen bevat.",
+   "concepten": [
+    "medisch-model",
+    "sociaal-model"
+   ],
+   "bron": "H10 › 2. Twee modellen van disability",
+   "z2": "C12",
+   "eigen": false,
+   "teControleren": false
+  },
+  {
+   "id": "fi10-es02",
+   "soort": "dicht",
+   "vraag": "Leg het ICIDH-schema van de WHO uit, met de nuances bij elke stap.",
+   "punten": 3,
+   "bouwstenen": [
+    {
+     "id": "kader",
+     "rol": "kader",
+     "tekst": "De ICIDH (WHO, 1980–2000) onderscheidt ziekte → impairment → disability → handicap; de pijlen betekenen 'kan leiden tot', de volgende stap veronderstelt de vorige.",
+     "gewicht": 0.5,
+     "trefwoorden": [
+      [
+       "icidh",
+       "schema"
+      ],
+      [
+       "kan leiden"
+      ]
+     ]
+    },
+    {
+     "id": "begrippen",
+     "rol": "kern",
+     "tekst": "Impairment = verlies of abnormaliteit van functie op het niveau van de lichaamsonderdelen (disfunctie); disability = (gedeeltelijk) onvermogen om een activiteit uit te voeren, op het niveau van de gehele persoon; handicap = nadeel voor het individu, op het niveau van de sociale inbedding (waterfles).",
+     "gewicht": 1,
+     "trefwoorden": [
+      [
+       "disfunctie",
+       "abnormaliteit"
+      ],
+      [
+       "onvermogen"
+      ],
+      [
+       "nadeel"
+      ]
+     ]
+    },
+    {
+     "id": "n1",
+     "rol": "kern",
+     "tekst": "Ziekte → impairment: een impairment is niet altijd het gevolg van ziekte (verlies van ledematen bij een ongeval).",
+     "gewicht": 0.5,
+     "trefwoorden": [
+      [
+       "ongeval",
+       "ledemat"
+      ]
+     ]
+    },
+    {
+     "id": "n2",
+     "rol": "kern",
+     "tekst": "Impairment → disability: een impairment leidt niet noodzakelijk tot onvermogen (anonychia), en een onvermogen is niet altijd het gevolg van een disfunctie (linkshandigheid in een rechtshandige maatschappij).",
+     "gewicht": 0.75,
+     "trefwoorden": [
+      [
+       "anonychia",
+       "nagel"
+      ],
+      [
+       "linkshand"
+      ]
+     ]
+    },
+    {
+     "id": "n3",
+     "rol": "kern",
+     "tekst": "Disability → handicap: op het niveau van de sociale inbedding (een verlamde die een gebouw met alleen trappen niet in kan).",
+     "gewicht": 0.25,
+     "trefwoorden": [
+      [
+       "trap",
+       "sociale inbedding"
+      ]
+     ]
+    }
+   ],
+   "afleiders": [
+    {
+     "tekst": "De ICF onderscheidt impairment, disability en handicap nog scherper.",
+     "waarom": "in de ICF komt 'handicap' net niet meer voor"
+    },
+    {
+     "tekst": "Een handicap is een eigenschap van het individu volgens het sociale model.",
+     "waarom": "dat is de opvatting van het medische model"
+    },
+    {
+     "tekst": "Validisme is de laatste stap van het schema.",
+     "waarom": "validisme is geen stap van het ICIDH-schema"
+    }
+   ],
+   "model": "De WHO gebruikte van 1980 tot 2000 de ICIDH, met het schema ziekte, impairment, disability en handicap, waarbij de pijlen 'kan leiden tot' betekenen: de volgende stap veronderstelt de vorige. Een impairment is een verlies of abnormaliteit van functie op het niveau van de onderdelen van het lichaam, kortom een disfunctie; een disability is een (gedeeltelijk) onvermogen om een activiteit uit te voeren, op het niveau van de gehele persoon; een handicap is een nadeel voor het individu, op het niveau van de sociale inbedding. De prof vergelijkt het met een waterfles waarvan de dop niet meer sluit, die daardoor geen water meer houdt en uiteindelijk aan de kant geschoven wordt. Bij elke stap zijn er nuances. Een impairment is niet altijd het gevolg van een ziekte, zoals bij het verlies van ledematen door een ongeval. Een impairment leidt niet noodzakelijk tot een onvermogen, zoals bij anonychia, en omgekeerd is een onvermogen niet altijd het gevolg van een disfunctie, zoals linkshandigheid in een rechtshandige maatschappij. Ten slotte ontstaat de handicap pas op het niveau van de sociale inbedding, bijvoorbeeld wanneer iemand die verlamd is een gebouw met alleen trappen niet in kan.",
+   "concepten": [
+    "impairment",
+    "disability",
+    "handicap"
+   ],
+   "bron": "H10 › Het ICIDH-schema",
+   "z2": null,
+   "eigen": true,
+   "teControleren": false
+  },
+  {
+   "id": "fi10-es03",
+   "soort": "dicht",
+   "vraag": "Welke kritiek gaf de disability rights movement op het begrip 'handicap', en hoe reageerde Christopher Boorse?",
+   "punten": 3,
+   "bouwstenen": [
+    {
+     "id": "kader",
+     "rol": "kader",
+     "tekst": "In de ICIDH is handicap een nadeel voor het individu op het niveau van de sociale inbedding; de disability rights movement (de disability activists) had twee argumenten tegen het begrip.",
+     "gewicht": 0.5,
+     "trefwoorden": [
+      [
+       "disability rights",
+       "activist"
+      ]
+     ]
+    },
+    {
+     "id": "aanstoot",
+     "rol": "kern",
+     "tekst": "Het woord is aanstootgevend: het wordt geassocieerd met bedelarij ('cap in hand'); oproep om het te vervangen door disability of samen te voegen, wat de WHO in de ICF volgde (nadeel: het onderscheid individueel niveau/sociale rol verdwijnt).",
+     "gewicht": 0.75,
+     "trefwoorden": [
+      [
+       "bedel",
+       "cap in hand"
+      ]
+     ]
+    },
+    {
+     "id": "boorse",
+     "rol": "kern",
+     "tekst": "Boorse: mogen groepen kiezen hoe ze genoemd worden ('mensen van wijsheid')? Zwak, want hij vergelijkt met een positieve benaming. Klopt de associatie met bedelarij? Neen: volgens het etymologisch woordenboek komt het van een gokspelletje ('hand in cap'), later de paardensport; daarin heeft hij gelijk.",
+     "gewicht": 1,
+     "trefwoorden": [
+      [
+       "boorse"
+      ],
+      [
+       "gok",
+       "paard",
+       "etymolog"
+      ]
+     ]
+    },
+    {
+     "id": "abnorm",
+     "rol": "kern",
+     "tekst": "Het woord veronderstelt abnormaliteit: ligt de oorzaak van het nadeel bij het individu of bij de samenleving? De UPIAS definieert disability als een nadeel veroorzaakt door een sociale organisatie die geen rekening houdt met mensen met beperkingen; disability en handicap vallen samen en ziekte/impairment worden niet meer vermeld.",
+     "gewicht": 0.75,
+     "trefwoorden": [
+      [
+       "abnormal",
+       "upias",
+       "samenleving"
+      ]
+     ]
+    }
+   ],
+   "afleiders": [
+    {
+     "tekst": "Het begrip impairment heeft geen meerwaarde bij een naturalistische definitie van ziekte.",
+     "waarom": "dat is Boorse' kritiek op impairment, niet de kritiek van de activisten op handicap"
+    },
+    {
+     "tekst": "Handicap is een clusterconcept.",
+     "waarom": "dat is de benadering van Barnes"
+    },
+    {
+     "tekst": "Linkshandigheid is een onvermogen zonder disfunctie.",
+     "waarom": "dat is een nuance in het ICIDH-schema, geen kritiek op het woord handicap"
+    }
+   ],
+   "model": "In de ICIDH van de WHO is een handicap een nadeel voor het individu op het niveau van de sociale inbedding, maar de disability rights movement had twee argumenten tegen dat begrip. Ten eerste is het een aanstootgevend woord, omdat het geassocieerd wordt met bedelarij, met de pet in de hand ('cap in hand'). De activisten riepen op het te vervangen door 'disability' of de twee samen te voegen, en de WHO volgde: in de ICF komt 'handicap' niet meer voor, al verdwijnt zo het onderscheid tussen het individuele niveau en de sociale rol. Christopher Boorse reageerde dat groepen niet zomaar mogen kiezen hoe ze genoemd worden, zoals filosofieprofessoren zich niet 'mensen van wijsheid' kunnen laten noemen, maar dat argument is zwak, omdat hij vergelijkt met een positieve benaming terwijl de activisten een beledigende willen afschaffen. Hij betwijfelde ook de associatie met bedelarij, en daarin heeft hij gelijk: volgens het etymologisch woordenboek komt het woord van een gokspelletje waarbij men de inzet verborg, later gebruikt in de paardensport. Ten tweede veronderstelt het woord abnormaliteit: het legt de oorzaak van het nadeel bij het individu en niet bij de samenleving. De UPIAS definieert disability daarom als een nadeel veroorzaakt door een sociale organisatie die geen rekening houdt met mensen met fysieke beperkingen, waardoor disability en handicap samenvallen en ziekte en impairment niet meer vermeld worden.",
+   "concepten": [
+    "handicap",
+    "disability-rights-movement"
+   ],
+   "bron": "H10 › Kritiek op het schema",
+   "z2": null,
+   "eigen": true,
+   "teControleren": false
+  },
+  {
+   "id": "fi10-es04",
+   "soort": "overzicht",
+   "vraag": "Wat bedoelen aanhangers van het sociale model wanneer ze zeggen dat handicap een sociale constructie is?",
+   "punten": 3,
+   "bouwstenen": [
+    {
+     "id": "kader",
+     "rol": "kader",
+     "tekst": "Aanhangers van het sociale model zijn vaak sociaalconstructivisten, een opvatting die populair is in de menswetenschappen (met kritiek van Hacking op de wildgroei, 'kankercel'). Drie vragen helpen de stelling begrijpen.",
+     "gewicht": 0.5,
+     "trefwoorden": [
+      [
+       "sociaalconstructiv",
+       "sociale constructie"
+      ]
+     ]
+    },
+    {
+     "id": "waarom",
+     "rol": "kern",
+     "tekst": "Waarom? Een emancipatorisch project: mensen bevrijden van stigma. Volgens Hacking zegt sociaalconstructivisme dat X niet hoefde te bestaan zoals het nu is en niet bepaald wordt door de natuur der dingen: nadruk op vermijdelijkheid of arbitrair karakter; 'handicap als onvermijdelijk' is misleidend.",
+     "gewicht": 1,
+     "trefwoorden": [
+      [
+       "emancipat",
+       "bevrijd"
+      ],
+      [
+       "vermijd",
+       "arbitrair",
+       "anders"
+      ]
+     ]
+    },
+    {
+     "id": "wat",
+     "rol": "kern",
+     "tekst": "Wat? Ideeën (concepten, classificaties: Pickering over quarks) of dingen (mensen, toestanden: handicap). Bij handicap hangen ze sterk samen: een verandering in ideeën (van medisch naar sociaal model) verandert het leven; collectieve verantwoordelijkheid, mensen met een handicap zijn niet minderwaardig.",
+     "gewicht": 0.75,
+     "trefwoorden": [
+      [
+       "idee"
+      ],
+      [
+       "ding"
+      ]
+     ]
+    },
+    {
+     "id": "wie",
+     "rol": "kern",
+     "tekst": "Wie? Verschillende actoren, meestal onbewust (artsen, wetenschappers, gewone mensen); de activisten wijzen op de invloed van 'normale' mensen; hun doel verschoof van stigma bestrijden naar beperkingen vieren (Disability Pride Parade).",
+     "gewicht": 0.75,
+     "trefwoorden": [
+      [
+       "actor",
+       "arts",
+       "normale"
+      ]
+     ]
+    }
+   ],
+   "afleiders": [
+    {
+     "tekst": "Handicap bestaat volgens hen helemaal niet.",
+     "waarom": "het gaat over de invloed van de samenleving, niet over het ontkennen van beperkingen"
+    },
+    {
+     "tekst": "Handicap wordt bepaald door de natuur der dingen, zoals de zwaartekracht.",
+     "waarom": "dat is net wat het sociaalconstructivisme ontkent"
+    },
+    {
+     "tekst": "Pickering beweert dat quarks zelf geconstrueerd zijn.",
+     "waarom": "hij bedoelt de keuze tussen theorieën"
+    },
+    {
+     "tekst": "Een handicap is een eigenschap van het individu.",
+     "waarom": "dat is het medische model"
+    }
+   ],
+   "model": "Aanhangers van het sociale model zijn vaak sociaalconstructivisten en noemen handicap een sociale constructie, een opvatting die populair is in de menswetenschappen, al spreekt Ian Hacking van een wildgroei die hij met een kankercel vergelijkt. Drie vragen helpen de stelling begrijpen. Waarom beweren mensen dat? Het uitgangspunt is een emancipatorisch project: wie anders leert denken over handicap, bevrijdt mensen van stigma. Volgens Hacking zegt het sociaalconstructivisme dat iets niet hoefde te bestaan zoals het nu is en niet bepaald wordt door de natuur der dingen; het legt de nadruk op de vermijdelijkheid of het arbitraire karakter, zodat handicap als iets onvermijdelijk zien misleidend is. Wat wordt er geconstrueerd? Dat kunnen ideeën zijn, zoals de theorieën over quarks bij Pickering, of dingen, zoals mensen en toestanden. Bij handicap hangen ideeën en dingen sterk samen, zodat een overgang van het medische naar het sociale model ook het leven van mensen met een handicap verandert en verbetering een collectieve verantwoordelijkheid wordt. Wie construeert? Verschillende actoren, meestal onbewust, zoals artsen, wetenschappers en gewone mensen; de activisten wijzen vooral op de invloed van het denken van 'normale' mensen, en hun doel verschoof van stigma bestrijden naar beperkingen vieren.",
+   "concepten": [
+    "sociaalconstructivisme",
+    "emancipatorisch-project",
+    "sociaal-model"
+   ],
+   "bron": "H10 › Handicap als sociale constructie",
+   "z2": null,
+   "eigen": true,
+   "teControleren": false
+  },
+  {
+   "id": "fi10-es05",
+   "soort": "overzicht",
+   "vraag": "Welke drie argumenten pleiten voor de mere-difference view?",
+   "punten": 3,
+   "bouwstenen": [
+    {
+     "id": "kader",
+     "rol": "kader",
+     "tekst": "De mere-difference view stelt dat mensen met een beperking niet slechter af zijn maar gewoon anders (verschillen neutraal, sociaal model), tegenover de bad-difference view (verschillen nadelig, medisch model).",
+     "gewicht": 0.75,
+     "trefwoorden": [
+      [
+       "mere",
+       "neutra",
+       "anders"
+      ]
+     ]
+    },
+    {
+     "id": "variatie",
+     "rol": "kern",
+     "tekst": "Veel variatie: wat we handicap noemen is ruim en gevarieerd, met prototypes en randgevallen; sommige toestanden zijn onschadelijk (krachtverlies in één arm, selectieve leermoeilijkheid), sommige komen vaak voor en heten zelden handicap; de grens tussen variatie en handicap is vaag.",
+     "gewicht": 0.75,
+     "trefwoorden": [
+      [
+       "variatie",
+       "randgeval",
+       "prototype"
+      ]
+     ]
+    },
+    {
+     "id": "getuigenis",
+     "rol": "kern",
+     "tekst": "Getuigenissen: een handicap kan ook voordelen brengen (Dostojevski's gelukzaligheid bij epilepsie; Barnes: vooroordelen afremmen, bevrijding van culturele normen, langzamer leven, waardering van afhankelijkheid); dat mensen met een handicap ongelukkiger zijn, is een misvatting.",
+     "gewicht": 0.75,
+     "trefwoorden": [
+      [
+       "dostojevski",
+       "barnes",
+       "getuig",
+       "voordel"
+      ]
+     ]
+    },
+    {
+     "id": "homo",
+     "rol": "kern",
+     "tekst": "Vergelijking met homoseksualiteit: vroeger als ziekte (nadelig), vandaag als variatie (op zich neutraal, met voor- en nadelen bij vergelijking); de activisten hopen op een vergelijkbare evolutie.",
+     "gewicht": 0.75,
+     "trefwoorden": [
+      [
+       "homoseks"
+      ]
+     ]
+    }
+   ],
+   "afleiders": [
+    {
+     "tekst": "Rawls' sluier van onwetendheid toont dat een handicap een nadeel is.",
+     "waarom": "dat lijkt net de bad-difference view te bevestigen"
+    },
+    {
+     "tekst": "Een impairment leidt niet noodzakelijk tot een onvermogen.",
+     "waarom": "dat is een nuance in het ICIDH-schema"
+    },
+    {
+     "tekst": "Het medische model ontkent de sociale realiteit.",
+     "waarom": "dat is kritiek op het medische model, geen van de drie argumenten"
+    }
+   ],
+   "model": "De vraag is of mensen met een beperking slechter af zijn of gewoon anders. Volgens de bad-difference view zijn de verschillen nadelig, wat aansluit bij het medische model, terwijl de mere-difference view ze neutraal vindt, wat aansluit bij het sociale model. Een eerste argument voor de mere-difference view is de grote variatie: wat we handicap noemen, is ruim en zeer gevarieerd, met prototypes en randgevallen, sommige toestanden zijn onschadelijk, zoals krachtverlies in één arm, en sommige komen vaak voor zonder dat men ze een handicap noemt, zodat de grens tussen variatie en handicap vaag is. Een tweede argument zijn de getuigenissen: een handicap is niet enkel een nadeel en kan zelfs unieke voordelen brengen, zoals de gelukzaligheid die Dostojevski voor een epileptische aanval beschreef, of volgens Elizabeth Barnes het afremmen van vooroordelen, de bevrijding van culturele normen, hulp bij langzamer leven en de waardering van afhankelijkheid. Dat mensen met een handicap per definitie ongelukkiger zijn, is een misvatting. Een derde argument is de vergelijking met homoseksualiteit, die vroeger als ziekte en dus als nadelig gezien werd en vandaag als een neutrale variatie van seksuele gerichtheid. De disability activists hopen dat het denken over handicap een vergelijkbare evolutie doormaakt.",
+   "concepten": [
+    "mere-difference-view",
+    "barnes"
+   ],
+   "bron": "H10 › Drie argumenten voor de mere-difference view",
+   "z2": null,
+   "eigen": true,
+   "teControleren": false
+  },
+  {
+   "id": "fi10-es06",
+   "soort": "inzicht",
+   "vraag": "Waarom noemt men de benadering van Elizabeth Barnes pluralistisch, en hoe verhoudt ze zich tot de twee modellen van handicap?",
+   "punten": 2,
+   "bouwstenen": [
+    {
+     "id": "kader",
+     "rol": "kader",
+     "tekst": "Barnes (The Minority Body, 2016) ziet handicap als een clusterconcept: geen eenduidige definitie, wel een lijst kenmerken; hoe meer kenmerken, hoe duidelijker het een handicap is.",
+     "gewicht": 0.75,
+     "trefwoorden": [
+      [
+       "cluster"
+      ]
+     ]
+    },
+    {
+     "id": "kenmerken",
+     "rol": "kern",
+     "tekst": "Sommige kenmerken zijn medisch (chronische pijn, medische zorg noodzakelijk), andere sociaal (stigma en vooroordeel, hindernis voor publieke ruimte en werk), andere niet duidelijk het ene of het andere (schaamte, als atypisch beschouwd worden).",
+     "gewicht": 0.75,
+     "trefwoorden": [
+      [
+       "pijn",
+       "medische zorg"
+      ],
+      [
+       "stigma",
+       "hindernis"
+      ]
+     ]
+    },
+    {
+     "id": "pluralisme",
+     "rol": "besluit",
+     "tekst": "Daarom is de benadering pluralistisch, zoals het pluralisme bij ziekte (H7): ze verenigt elementen van het medische en het sociale model in plaats van te kiezen.",
+     "gewicht": 0.5,
+     "trefwoorden": [
+      [
+       "plural"
+      ]
+     ]
+    }
+   ],
+   "afleiders": [
+    {
+     "tekst": "Barnes verdedigt de bad-difference view.",
+     "waarom": "Barnes wijst net op voordelen van een beperking"
+    },
+    {
+     "tekst": "Barnes geeft een strikte definitie zoals de UPIAS.",
+     "waarom": "ze geeft net geen eenduidige definitie"
+    },
+    {
+     "tekst": "Barnes noemt handicap een emancipatorisch project.",
+     "waarom": "dat is het uitgangspunt van het sociaalconstructivisme"
+    }
+   ],
+   "model": "Elizabeth Barnes ziet handicap in The Minority Body (2016) als een clusterconcept: er is geen eenduidige definitie, wel een lijst kenmerken, en hoe meer kenmerken een toestand heeft, hoe duidelijker het een handicap is. Sommige van die kenmerken sluiten aan bij het medische model, zoals de oorzaak zijn van chronische pijn of medische zorg noodzakelijk maken. Andere sluiten aan bij het sociale model, zoals het voorwerp zijn van sociaal stigma en vooroordeel of een hindernis vormen voor toegang tot publieke ruimtes en werk. Nog andere, zoals de bron van schaamte zijn of als atypisch beschouwd worden, zijn niet duidelijk het ene of het andere. Daarom noemt men haar benadering pluralistisch, net zoals het pluralisme bij ziekte: ze kiest niet tussen beide modellen, maar verenigt elementen van allebei.",
+   "concepten": [
+    "clusterconcept",
+    "barnes",
+    "pluralisme"
+   ],
+   "bron": "H10 › Elizabeth Barnes: handicap als clusterconcept",
+   "z2": null,
+   "eigen": true,
+   "teControleren": false
+  },
+  {
+   "id": "fi10-es07",
+   "soort": "inzicht",
+   "vraag": "Rawls' sluier van onwetendheid lijkt te bevestigen dat een handicap een nadeel is. Leg uit waarom, en waarom aanhangers van het sociale model dat niet overtuigend vinden.",
+   "punten": 2,
+   "bouwstenen": [
+    {
+     "id": "kader",
+     "rol": "kader",
+     "tekst": "Rawls (A Theory of Justice, 1971): kies de principes van een rechtvaardige samenleving zonder te weten wie je zult zijn (plaats, klasse, vermogens, opvatting van het goede).",
+     "gewicht": 0.5,
+     "trefwoorden": [
+      [
+       "rawls",
+       "sluier"
+      ],
+      [
+       "weten",
+       "wie je"
+      ]
+     ]
+    },
+    {
+     "id": "nadeel",
+     "rol": "kern",
+     "tekst": "Rawls verwacht dat we dan kiezen voor sterke herverdeling, omdat we ons in de positie van de minstbedeelden verplaatsen; toegepast op handicap lijkt dat te bevestigen dat een handicap een nadeel is (wie het slechtst af is, verdient compensatie): de bad-difference view.",
+     "gewicht": 0.75,
+     "trefwoorden": [
+      [
+       "herverdel",
+       "minstbedeeld",
+       "compensatie"
+      ],
+      [
+       "nadeel",
+       "bad"
+      ]
+     ]
+    },
+    {
+     "id": "sociaal",
+     "rol": "kern",
+     "tekst": "Aanhangers van het sociale model zien daarin een denken vanuit het medische model: het nadeel wordt in het individu gelegd, terwijl volgens hen de verschillen neutraal zijn (mere-difference view) en de samenleving de beperkingen veroorzaakt.",
+     "gewicht": 0.75,
+     "trefwoorden": [
+      [
+       "medisch"
+      ],
+      [
+       "mere",
+       "neutra",
+       "samenleving"
+      ]
+     ]
+    }
+   ],
+   "afleiders": [
+    {
+     "tekst": "Rawls zelf was een disability activist.",
+     "waarom": "de les zegt dat niet; Rawls is grondlegger van de hedendaagse politieke filosofie"
+    },
+    {
+     "tekst": "Achter de sluier kiezen we voor een samenleving zonder herverdeling.",
+     "waarom": "Rawls verwacht net sterke herverdeling"
+    },
+    {
+     "tekst": "De sluier van onwetendheid is een argument voor technologieneutraliteit.",
+     "waarom": "dat heeft er niets mee te maken"
+    }
+   ],
+   "model": "John Rawls stelt in A Theory of Justice (1971) voor de principes van een rechtvaardige samenleving te kiezen achter een sluier van onwetendheid, zonder te weten wie je zult zijn: je plaats, je klasse, je natuurlijke vermogens en zelfs je opvatting van het goede. Hij verwacht dat we dan kiezen voor een samenleving met sterke herverdeling, omdat we ons in de positie van de minstbedeelden verplaatsen. Toegepast op handicap lijkt dat te bevestigen dat een handicap een nadeel is, want wie het slechtst af is, verdient compensatie; dat sluit aan bij de bad-difference view. Aanhangers van het sociale model vinden dat niet overtuigend, omdat ze daarin een denken vanuit het medische model zien: het nadeel wordt in het individu gelegd. Volgens hen zijn de verschillen op zich neutraal, zoals de mere-difference view stelt, en ontstaan de beperkingen vooral door hoe de samenleving georganiseerd is.",
+   "concepten": [
+    "sluier-van-onwetendheid",
+    "bad-difference-view",
+    "sociaal-model"
+   ],
+   "bron": "H10 › Tegenintuïtief? Rawls' sluier van onwetendheid",
+   "z2": null,
+   "eigen": true,
+   "teControleren": false
+  }
+ ],
+ "uitspraken": [
+  {
+   "id": "fi10-u01",
+   "tekst": "Een {a} is een verlies of abnormaliteit van functie op het niveau van de onderdelen van het lichaam.",
+   "plekken": {
+    "a": {
+     "waarde": "impairment",
+     "familie": "impairment-disability-handicap",
+     "ookJuist": []
+    }
+   },
+   "concepten": [
+    "impairment"
+   ],
+   "bron": "H10 › Het ICIDH-schema"
+  },
+  {
+   "id": "fi10-u02",
+   "tekst": "Een {a} is een (gedeeltelijk) onvermogen om een activiteit uit te voeren, op het niveau van de gehele persoon.",
+   "plekken": {
+    "a": {
+     "waarde": "disability",
+     "familie": "impairment-disability-handicap",
+     "ookJuist": []
+    }
+   },
+   "concepten": [
+    "disability"
+   ],
+   "bron": "H10 › Het ICIDH-schema"
+  },
+  {
+   "id": "fi10-u03",
+   "tekst": "Een {a} is in de ICIDH een nadeel voor het individu, op het niveau van de sociale inbedding.",
+   "plekken": {
+    "a": {
+     "waarde": "handicap",
+     "familie": "impairment-disability-handicap",
+     "ookJuist": []
+    }
+   },
+   "concepten": [
+    "handicap"
+   ],
+   "bron": "H10 › Het ICIDH-schema"
+  },
+  {
+   "id": "fi10-u04",
+   "tekst": "In de vergelijking met de waterfles is de dop die niet meer goed sluit een {a}.",
+   "plekken": {
+    "a": {
+     "waarde": "impairment",
+     "familie": "impairment-disability-handicap",
+     "ookJuist": []
+    }
+   },
+   "concepten": [
+    "impairment"
+   ],
+   "bron": "H10 › Het ICIDH-schema"
+  },
+  {
+   "id": "fi10-u05",
+   "tekst": "Anonychia (geen nagels aan vingers of tenen) is een {a} die niet tot een onvermogen leidt.",
+   "plekken": {
+    "a": {
+     "waarde": "impairment",
+     "familie": "impairment-disability-handicap",
+     "ookJuist": []
+    }
+   },
+   "concepten": [
+    "impairment"
+   ],
+   "bron": "H10 › Het ICIDH-schema"
+  },
+  {
+   "id": "fi10-u06",
+   "tekst": "In het {a} is handicap een eigenschap van het individu en een medische aangelegenheid.",
+   "plekken": {
+    "a": {
+     "waarde": "medisch model",
+     "familie": "handicapmodellen",
+     "ookJuist": []
+    }
+   },
+   "concepten": [
+    "medisch-model"
+   ],
+   "bron": "H10 › 2. Twee modellen van disability"
+  },
+  {
+   "id": "fi10-u07",
+   "tekst": "Volgens het {a} is het remediëren van handicap een collectieve verantwoordelijkheid.",
+   "plekken": {
+    "a": {
+     "waarde": "sociaal model",
+     "familie": "handicapmodellen",
+     "ookJuist": []
+    }
+   },
+   "concepten": [
+    "sociaal-model"
+   ],
+   "bron": "H10 › 2. Twee modellen van disability"
+  },
+  {
+   "id": "fi10-u08",
+   "tekst": "Volgens de les is het {a} verwant met het naturalisme uit het debat over ziekte.",
+   "plekken": {
+    "a": {
+     "waarde": "medisch model",
+     "familie": "handicapmodellen",
+     "ookJuist": []
+    }
+   },
+   "concepten": [
+    "medisch-model",
+    "naturalisme"
+   ],
+   "bron": "H10 › 2. Twee modellen van disability"
+  },
+  {
+   "id": "fi10-u09",
+   "tekst": "Volgens de les is het {a} verwant met het normativisme uit het debat over ziekte.",
+   "plekken": {
+    "a": {
+     "waarde": "sociaal model",
+     "familie": "handicapmodellen",
+     "ookJuist": []
+    }
+   },
+   "concepten": [
+    "sociaal-model",
+    "normativisme"
+   ],
+   "bron": "H10 › 2. Twee modellen van disability"
+  },
+  {
+   "id": "fi10-u10",
+   "tekst": "Volgens de {a} zijn de verschillen die een beperking meebrengt nadelig.",
+   "plekken": {
+    "a": {
+     "waarde": "bad-difference view",
+     "familie": "difference-views",
+     "ookJuist": []
+    }
+   },
+   "concepten": [
+    "bad-difference-view"
+   ],
+   "bron": "H10 › Slechter af of gewoon anders?"
+  },
+  {
+   "id": "fi10-u11",
+   "tekst": "Volgens de {a} zijn mensen met een beperking niet slechter af, maar gewoon anders.",
+   "plekken": {
+    "a": {
+     "waarde": "mere-difference view",
+     "familie": "difference-views",
+     "ookJuist": []
+    }
+   },
+   "concepten": [
+    "mere-difference-view"
+   ],
+   "bron": "H10 › Slechter af of gewoon anders?"
+  },
+  {
+   "id": "fi10-u12",
+   "tekst": "{a} ziet handicap als een clusterconcept, met kenmerken van zowel het medische als het sociale model.",
+   "plekken": {
+    "a": {
+     "waarde": "Elizabeth Barnes",
+     "familie": "denkers-zorg",
+     "ookJuist": []
+    }
+   },
+   "concepten": [
+    "clusterconcept",
+    "barnes"
+   ],
+   "bron": "H10 › Elizabeth Barnes: handicap als clusterconcept"
+  },
+  {
+   "id": "fi10-u13",
+   "tekst": "{a} vergelijkt de wildgroei aan sociale constructies met een kankercel.",
+   "plekken": {
+    "a": {
+     "waarde": "Ian Hacking",
+     "familie": "denkers-zorg",
+     "ookJuist": []
+    }
+   },
+   "concepten": [
+    "sociaalconstructivisme"
+   ],
+   "bron": "H10 › Handicap als sociale constructie"
+  },
+  {
+   "id": "fi10-u14",
+   "tekst": "{a} vindt dat het begrip impairment geen meerwaarde heeft bij een naturalistische definitie van ziekte.",
+   "plekken": {
+    "a": {
+     "waarde": "Christopher Boorse",
+     "familie": "denkers-zorg",
+     "ookJuist": []
+    }
+   },
+   "concepten": [
+    "impairment",
+    "naturalisme"
+   ],
+   "bron": "H10 › Kritiek op het schema"
+  },
+  {
+   "id": "fi10-u15",
+   "tekst": "De les geeft {n} argumenten voor de mere-difference view: veel variatie, verschillende getuigenissen en de vergelijking met homoseksualiteit.",
+   "plekken": {
+    "n": {
+     "waarde": "drie",
+     "familie": "getallen",
+     "ookJuist": []
+    }
+   },
+   "concepten": [
+    "mere-difference-view"
+   ],
+   "bron": "H10 › Drie argumenten voor de mere-difference view"
+  },
+  {
+   "id": "fi10-u16",
+   "tekst": "De disability rights movement had {n} argumenten tegen het begrip handicap: het is een aanstootgevend woord en het veronderstelt abnormaliteit.",
+   "plekken": {
+    "n": {
+     "waarde": "twee",
+     "familie": "getallen",
+     "ookJuist": []
+    }
+   },
+   "concepten": [
+    "disability-rights-movement",
+    "handicap"
+   ],
+   "bron": "H10 › Kritiek op het schema"
+  }
+ ]
+}
