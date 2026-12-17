@@ -33,6 +33,13 @@ function init() {
   }
 }
 
+/** Voor de toegangspoort (src/toegang): dezelfde verbinding, en wie er ingelogd is zodra Firebase dat weet. */
+export async function verbinding(): Promise<{ fs: Firestore; gebruiker: User | null }> {
+  init();
+  await auth.authStateReady();
+  return { fs, gebruiker: auth.currentUser };
+}
+
 // ---------- JSON met datums ----------
 export function naarJson(w: unknown): string {
   return JSON.stringify(w, function (this: Record<string, unknown>, k, v) {

@@ -9,16 +9,22 @@ import App from "./App";
 import { AppProvider } from "./state";
 import { startSync } from "./sync";
 import { NieuweGegevensBalk } from "./components/Account";
+import Poort from "./toegang/Poort";
+import { startToegang } from "./toegang/toegang";
 
 registerSW({ immediate: true });
 // Eerst (kort) de voortgang uit de cloud ophalen als dit toestel gekoppeld is, dan pas de pagina tonen.
 await startSync();
+// Toegangspoort: wie niet ingelogd en goedgekeurd is, ziet de site niet (src/toegang).
+startToegang();
 createRoot(document.getElementById("root")!).render(
   <React.StrictMode>
     <HashRouter>
       <AppProvider>
-        <App />
-        <NieuweGegevensBalk />
+        <Poort>
+          <App />
+          <NieuweGegevensBalk />
+        </Poort>
       </AppProvider>
     </HashRouter>
   </React.StrictMode>,

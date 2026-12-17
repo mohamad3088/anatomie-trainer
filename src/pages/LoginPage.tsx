@@ -36,7 +36,8 @@ function GoogleLogo() {
   );
 }
 
-export default function LoginPage() {
+/** `poort` = getoond door de toegangspoort (src/toegang): inloggen is dan verplicht. */
+export default function LoginPage({ poort = false }: { poort?: boolean }) {
   const s = useSyncStatus();
   const [modus, setModus] = useState<Modus>("inloggen");
   const [naam, setNaam] = useState("");
@@ -79,6 +80,7 @@ export default function LoginPage() {
         <PaginaTitel>{titel}</PaginaTitel>
         <p className="mt-1 text-sm text-slate-500">
           {modus === "vergeten" ? "Vul je e-mailadres in, dan sturen we je een link om een nieuw wachtwoord te kiezen."
+            : poort ? (modus === "registreren" ? "Maak een account. Daarna keurt de beheerder je aanvraag goed." : "Log in om de site te gebruiken. Nieuwe accounts moeten eerst goedgekeurd worden.")
             : "Bewaar je voortgang veilig en gebruik ze op je gsm, laptop en tablet."}
         </p>
       </div>
@@ -122,7 +124,7 @@ export default function LoginPage() {
         {modus === "registreren" && <>Heb je al een account? <button className="font-semibold text-teal-700 hover:underline dark:text-teal-300" onClick={() => wissel("inloggen")}>Inloggen</button></>}
         {modus === "vergeten" && <button className="font-semibold text-teal-700 hover:underline dark:text-teal-300" onClick={() => wissel("inloggen")}>Terug naar inloggen</button>}
       </p>
-      <p className="text-center text-xs text-slate-400">Wat je al in deze browser geoefend hebt, gaat mee naar je account. Zonder in te loggen blijft alles alleen op dit toestel.</p>
+      <p className="text-center text-xs text-slate-400">Wat je al in deze browser geoefend hebt, gaat mee naar je account.{!poort && " Zonder in te loggen blijft alles alleen op dit toestel."}</p>
     </div>
   );
 }
