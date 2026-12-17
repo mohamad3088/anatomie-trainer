@@ -7,6 +7,8 @@
 import type { Vak } from "../lib/vakken";
 import type { IcoonNaam } from "../components/Icoon";
 
+export type Opleiding = "geneeskunde" | "tandheelkunde";
+
 export type Groep = "leren" | "oefenen" | "examen" | "voortgang";
 
 export const GROEPEN: { id: Groep; naam: string; uitleg: string }[] = [
@@ -39,6 +41,8 @@ export type VakInfo = {
   uitleg: string;
   /** alleen vermeld voor vakken buiten de eerste bachelor */
   jaar?: string;
+  /** ontbreekt = geneeskunde; een tandheelkundevak krijgt een eigen groep op "Mijn vakken" en in de zijbalk (zie `groepVan`) */
+  opleiding?: Opleiding;
   sessie: string;
   paginas: Pagina[];
 };
@@ -241,10 +245,39 @@ export const VAKKEN: VakInfo[] = [
       rapport("/spijs/rapport"),
     ],
   },
+  {
+    id: "biofysica", naam: "Biofysica", kort: "Biofysica", icon: "Atom", basis: "/biofys", sessie: "/biofys", opleiding: "tandheelkunde",
+    uitleg: "Rotaties, elasticiteit, fluïda, golven en elektriciteit: rekenen en argumenteren",
+    paginas: [
+      start("/biofys"),
+      lezen("/biofys"), groteLijn("/biofys"),
+      { to: "/biofys/oefenvragen", label: "Oefenvragen (uitgewerkt)", icon: "MessageSquareText", groep: "examen" },
+    ],
+  },
 ];
 
 export const JAREN = ["1e bachelor", "2e bachelor", "3e bachelor"];
 export const jaarVan = (v: VakInfo) => v.jaar ?? "1e bachelor";
+
+// Andere takken schreven een tandheelkundevak als `jaar: "1e bachelor THK"`; dat telt ook als tandheelkunde.
+// Overschakelen naar het veld = die regel vervangen door `opleiding: "tandheelkunde"` (jaar weglaten of "1e bachelor").
+const THK_IN_JAAR = /\s*\b(THK|tandheelkunde)\b\s*/i;
+export const opleidingVan = (v: VakInfo): Opleiding => v.opleiding ?? (THK_IN_JAAR.test(v.jaar ?? "") ? "tandheelkunde" : "geneeskunde");
+
+/** De groepen op "Mijn vakken", in de zijbalk en op de beheerpagina, in deze volgorde: eerst de geneeskundejaren, dan tandheelkunde. */
+export const VAKGROEPEN = [...JAREN, ...JAREN.map((j) => `${j} tandheelkunde`)];
+
+/** Naam van de groep van een vak: het jaar voor geneeskunde ("2e bachelor"), "1e bachelor tandheelkunde" voor tandheelkunde. */
+export function groepVan(v: VakInfo): string {
+  const jaar = (v.jaar ?? "").replace(THK_IN_JAAR, " ").trim() || "1e bachelor";
+  return opleidingVan(v) === "tandheelkunde" ? `${jaar} tandheelkunde` : jaar;
+}
+
+/** De niet-lege groepen van een lijst vakken, in de volgorde van VAKGROEPEN (onbekende groepen achteraan). */
+export function vakGroepen(lijst: VakInfo[]): { naam: string; vakken: VakInfo[] }[] {
+  const namen = [...VAKGROEPEN, ...new Set(lijst.map(groepVan).filter((g) => !VAKGROEPEN.includes(g)))];
+  return namen.map((naam) => ({ naam, vakken: lijst.filter((v) => groepVan(v) === naam) })).filter((g) => g.vakken.length > 0);
+}
 export const vakInfo = (id: Vak) => VAKKEN.find((v) => v.id === id)!;
 
 /** De pagina's die je mag zien (de labeleditors bestaan alleen in `npm run dev`). */

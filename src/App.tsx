@@ -139,6 +139,12 @@ const SpijsBeslissen = lazy(() => import("./vakken/spijs/paginas/Beslissen"));
 const SpijsMatrix = lazy(() => import("./vakken/spijs/paginas/Matrix"));
 const SpijsProefexamen = lazy(() => import("./vakken/spijs/paginas/Proefexamen"));
 const SpijsRapport = lazy(() => import("./vakken/spijs/paginas/Rapport"));
+// Biofysica voor tandartsen (1e bachelor tandheelkunde) wordt pas geladen als je het vak opent
+const BiofysStart = lazy(() => import("./vakken/biofysica/paginas/Start"));
+const BiofysInhoud = lazy(() => import("./vakken/biofysica/paginas/Lezen").then((m) => ({ default: m.Inhoudstafel })));
+const BiofysLeesSectie = lazy(() => import("./vakken/biofysica/paginas/Lezen").then((m) => ({ default: m.LeesSectie })));
+const BiofysGroteLijn = lazy(() => import("./vakken/biofysica/paginas/Lezen").then((m) => ({ default: m.GroteLijn })));
+const BiofysOefenvragen = lazy(() => import("./vakken/biofysica/paginas/Oefenvragen"));
 import OudExamenAnalysePage from "./pages/OudExamenAnalysePage";
 import LoginPage from "./pages/LoginPage";
 
@@ -256,6 +262,11 @@ export default function App() {
           <Route path="/spijs/matrix" element={epi(<SpijsMatrix />)} />
           <Route path="/spijs/proefexamen" element={epi(<SpijsProefexamen />)} />
           <Route path="/spijs/rapport" element={epi(<SpijsRapport />)} />
+          <Route path="/biofys" element={epi(<BiofysStart />)} />
+          <Route path="/biofys/lezen" element={epi(<BiofysInhoud />)} />
+          <Route path="/biofys/lezen/:sectie" element={epi(<BiofysLeesSectie />)} />
+          <Route path="/biofys/grote-lijn" element={epi(<BiofysGroteLijn />)} />
+          <Route path="/biofys/oefenvragen" element={epi(<BiofysOefenvragen />)} />
           <Route path="/onco" element={<OncoStart />} />
           <Route path="/onco/sessie" element={<OncoSessie />} />
           <Route path="/onco/lezen" element={<OncoInhoud />} />

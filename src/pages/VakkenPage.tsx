@@ -7,7 +7,7 @@ import { planSessie } from "../lib/sessie";
 import { berekenPlanning } from "../lib/planning";
 import type { Vak } from "../lib/vakken";
 import { BUITEN_EXAMEN, kaartId, laadAnki, useBoek } from "../vakken/anatomie/anki";
-import { JAREN, VAKKEN, jaarVan, type VakInfo } from "../vakken/register";
+import { VAKKEN, vakGroepen, type VakInfo } from "../vakken/register";
 import Icoon, { type IcoonNaam } from "../components/Icoon";
 import { BIO_SPECS } from "../vakken/biochemie/kaarten";
 import { planBio, useBioInstellingen, useLeesStatus } from "../vakken/biochemie/opslag";
@@ -190,6 +190,13 @@ function useSpijs(): Stand {
   }, [klaar, instKlaar, kaarten, inst, data]);
 }
 
+/** Biofysica (tandheelkunde): de stand wordt lui geladen (samenvatting buiten de hoofdbundel); fase 1 telt gelezen secties. */
+function useBiofys(): Stand {
+  const [s, setS] = useState<Stand>(null);
+  useEffect(() => { void import("../vakken/biofysica/stand").then((m) => m.laadStand()).then(setS); }, []);
+  return s;
+}
+
 function useNefro(): Stand {
   const { kaarten, map, klaar } = useKaarten(0, "nefro");
   const [inst, , instKlaar] = useNefroInstellingen();
@@ -209,7 +216,7 @@ function useAnatomie2(): Stand {
 }
 
 /** Een nieuw vak moet hier zijn stand aanleveren; TypeScript dwingt dat af. */
-const STAND: Record<Vak, () => Stand> = { anatomie: useAnatomie, anatomie2: useAnatomie2, biochemie: useBio, celbiologie: useCel, histologie: useHisto, psychologie: usePsy, nefro: useNefro, adem: useAdem, biostatistiek: useBiostat, oncologie: useOnco, epidemiologie: useEpi, zorgtraject: useZorg, spijs: useSpijs };
+const STAND: Record<Vak, () => Stand> = { anatomie: useAnatomie, anatomie2: useAnatomie2, biochemie: useBio, celbiologie: useCel, histologie: useHisto, psychologie: usePsy, nefro: useNefro, adem: useAdem, biostatistiek: useBiostat, oncologie: useOnco, epidemiologie: useEpi, zorgtraject: useZorg, spijs: useSpijs, biofysica: useBiofys };
 
 function VakKaart({ vak }: { vak: VakInfo }) {
   const useStand = STAND[vak.id];
@@ -285,8 +292,7 @@ function KiesVakken({ gevolgd, zet, klaar }: { gevolgd: string[]; zet: (ids: str
         </div>
         <button className="btn btn-primary" onClick={klaar}><Icoon naam="Check" size={16} />Klaar · {gevolgd.length} {gevolgd.length === 1 ? "vak" : "vakken"}</button>
       </header>
-      {JAREN.map((jaar) => {
-        const lijst = VAKKEN.filter((v) => jaarVan(v) === jaar);
+      {vakGroepen(VAKKEN).map(({ naam: jaar, vakken: lijst }) => {
         const ids = lijst.map((v) => v.id as string);
         const alles = ids.every((id) => gevolgd.includes(id));
         return (
@@ -369,9 +375,7 @@ export default function VakkenPage() {
         </section>
       )}
 
-      {JAREN.map((jaar) => {
-        const lijst = mijn.filter((v) => jaarVan(v) === jaar);
-        if (!lijst.length) return null;
+      {vakGroepen(mijn).map(({ naam: jaar, vakken: lijst }) => {
         return (
           <section key={jaar} className="space-y-3" aria-label={jaar}>
             <div className="flex items-baseline gap-3">

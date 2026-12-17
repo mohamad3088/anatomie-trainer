@@ -132,6 +132,7 @@ main > * { animation: opkomen .32s cubic-bezier(.2, .7, .2, 1) both; }
 [data-vak="epidemiologie"] { --vak: #16a34a; --vak-licht: #5fdc8d; }
 [data-vak="zorgtraject"] { --vak: #65a30d; --vak-licht: #a3e635; }
 [data-vak="spijs"] { --vak: #b45309; --vak-licht: #f2a65a; }
+[data-vak="biofysica"] { --vak: #be185d; --vak-licht: #f472b6; }
 
 /* ---------- Blikvanger (dagelijkse sessie): lichtblauw in de lichte modus, zwart met blauwe gloed in de donkere ---------- */
 .hero {

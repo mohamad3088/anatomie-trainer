@@ -32,6 +32,7 @@ Vite + React + TypeScript, Tailwind v4 (`@tailwindcss/vite`), Dexie (IndexedDB),
 ## Navigatie en een vak toevoegen
 - `/` is "Mijn vakken" (`pages/VakkenPage.tsx`); de startpagina van anatomie is `/anatomie`.
 - Alle vakken staan in `src/vakken/register.ts`; `components/Navigatie.tsx` bouwt daaruit zijbalk, vakkiezer en onderbalk (de eerste vier pagina's, de rest onder "Meer").
+- Opleiding: `VakInfo.opleiding` (`geneeskunde` standaard, `tandheelkunde`). Groepen op Mijn vakken, in de zijbalk en op de beheerpagina komen uit `groepVan(v)` / `vakGroepen(lijst)` in `register.ts` (geneeskundejaren eerst, dan "1e bachelor tandheelkunde"); gebruik die, niet `jaarVan`/`JAREN`. Een jaar als "1e bachelor THK" telt ook als tandheelkunde.
 - Nieuw vak: id toevoegen aan `Vak` (`lib/vakken.ts`), regel in `register.ts`, routes in `App.tsx`, een `useStand`-hook in `VakkenPage.tsx` (TypeScript dwingt dit af) en een kleur `[data-vak="…"]` in `index.css`. De `teal`-klassen krijgen binnen een vak automatisch die kleur.
 
 ## Anatomie: samenvatting en startpagina
@@ -207,3 +208,10 @@ Vite + React + TypeScript, Tailwind v4 (`@tailwindcss/vite`), Dexie (IndexedDB),
 - Klassieker = concept in minstens 3 examenperiodes (`PERIODE` in `types.ts`: twee zittingen in dezelfde januari tellen als één; voorbeeldvragen Laleman/Roskams tellen niet).
 - `/analyse`: nog niet gekoppeld (er is geen `recyclage/work/zlspijs_lesstof.json`); zie `scripts/spijs/REGISTRATIE_TODO.md` §11.
 - Controle: `npm run validate` (`scripts/spijs/rapporten.mjs --valideer`: figuren en `import.mjs --droog`), `spijs.test.ts`, `examen.test.ts`, `oefeningen.test.ts`, `rapport.test.ts`, `gen/gen.test.ts`.
+
+## Biofysica voor tandartsen (`src/vakken/biofysica/`, 1e bachelor tandheelkunde)
+- Id `biofysica`, naam "Biofysica", `opleiding: "tandheelkunde"`, routes onder `/biofys`, `kv` onder `biofys:*`, kaart-id's `bf:…` (vanaf fase 2; nooit hernoemen), icoon `Atom`, tint roze. Hoofdstukken `BF0`–`BF6` (`BFZ1`–`BFZ3` grote lijn/oefenvragen/niet verwerkt: alleen lezen); sectie-id `bf<H>-<slug>`. Alle pagina's lui geladen; `useBiofys` in `VakkenPage.tsx` laadt `stand.ts` dynamisch. Plan in 6 fasen en beslissingen: `PROGRESS.md`; analyse: `EXAMENANALYSE_BIOFYSICA.md`.
+- **Samenvatting is gegenereerd**: `python scripts/biofys/extract_samenvatting.py` (bron `../tandheelkunde/Biofysica voor tandartsen/_bron_samenvatting`, alleen lezen, met woordcontrole) schrijft `inhoud/samenvatting.json`, de 33 figuren en `formularium.pdf` naar `public/figs-biofys/` (eigen samenvatting: mag online). Veralgemeend script: per vak alleen `VAK` bovenaan aanpassen. Niet met de hand aanpassen.
+- Pagina's (fase 1): Start (examendatum standaard `STANDAARD_EXAMENDATUM` in `opslag.ts`, een schatting), Lezen, Grote lijn, Oefenvragen (uitgewerkt, Z2; `splitsOefenvraag` in `inhoud.ts` verbergt de uitwerking).
+- `src/vakken/fundamenten/regel.ts`: de regel van "Wetenschappelijke fundamenten" (gemiddeld ≥ 10/20 en elk deel ≥ 8/20, overdracht ≥ 12); het proefexamen (fase 5) levert de deelscore van Biofysica, later ook Biologie en Chemie.
+- Controle: `npm run validate` (`scripts/biofys/rapporten.mjs`: hoofdstukken, unieke id's, figuren + formularium, elke formule met KaTeX, geen ruwe markdown, Z2 te splitsen, routes uit het register bestaan), `biofysica.test.ts`, `fundamenten/regel.test.ts`, `register.test.ts`.
