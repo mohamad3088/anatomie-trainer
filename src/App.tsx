@@ -139,6 +139,25 @@ const SpijsBeslissen = lazy(() => import("./vakken/spijs/paginas/Beslissen"));
 const SpijsMatrix = lazy(() => import("./vakken/spijs/paginas/Matrix"));
 const SpijsProefexamen = lazy(() => import("./vakken/spijs/paginas/Proefexamen"));
 const SpijsRapport = lazy(() => import("./vakken/spijs/paginas/Rapport"));
+// Ontleedkunde THK (1e bachelor tandheelkunde) wordt pas geladen als je het vak opent
+const ThkStart = lazy(() => import("./vakken/ontleedkunde-thk/paginas/Start"));
+const ThkSessie = lazy(() => import("./vakken/ontleedkunde-thk/paginas/Sessie"));
+const ThkStructuren = lazy(() => import("./vakken/ontleedkunde-thk/paginas/Structuren"));
+const ThkOefenen = lazy(() => import("./vakken/ontleedkunde-thk/paginas/Oefenen"));
+const ThkFlashcards = lazy(() => import("./vakken/ontleedkunde-thk/paginas/Flashcards"));
+const ThkBenoemen = lazy(() => import("./vakken/ontleedkunde-thk/paginas/Benoemen"));
+const ThkForamina = lazy(() => import("./vakken/ontleedkunde-thk/paginas/Foramina"));
+const ThkRoutes = lazy(() => import("./vakken/ontleedkunde-thk/paginas/Routes"));
+const ThkInnervatie = lazy(() => import("./vakken/ontleedkunde-thk/paginas/Innervatie"));
+const ThkSpierlogica = lazy(() => import("./vakken/ontleedkunde-thk/paginas/Spierlogica"));
+const ThkDetective = lazy(() => import("./vakken/ontleedkunde-thk/paginas/Detective"));
+const ThkStrikvragen = lazy(() => import("./vakken/ontleedkunde-thk/paginas/Strikvragen"));
+const ThkProefexamen = lazy(() => import("./vakken/ontleedkunde-thk/paginas/Proefexamen"));
+const ThkOud = lazy(() => import("./vakken/ontleedkunde-thk/paginas/Oud"));
+const ThkRapport = lazy(() => import("./vakken/ontleedkunde-thk/paginas/Rapport"));
+const ThkInhoudstafel = lazy(() => import("./vakken/ontleedkunde-thk/paginas/Lezen").then((m) => ({ default: m.Inhoudstafel })));
+const ThkLeesSectie = lazy(() => import("./vakken/ontleedkunde-thk/paginas/Lezen").then((m) => ({ default: m.LeesSectie })));
+const ThkGroteLijn = lazy(() => import("./vakken/ontleedkunde-thk/paginas/Lezen").then((m) => ({ default: m.GroteLijn })));
 import OudExamenAnalysePage from "./pages/OudExamenAnalysePage";
 import LoginPage from "./pages/LoginPage";
 
@@ -256,6 +275,24 @@ export default function App() {
           <Route path="/spijs/matrix" element={epi(<SpijsMatrix />)} />
           <Route path="/spijs/proefexamen" element={epi(<SpijsProefexamen />)} />
           <Route path="/spijs/rapport" element={epi(<SpijsRapport />)} />
+          <Route path="/thk-ontleed" element={epi(<ThkStart />)} />
+          <Route path="/thk-ontleed/sessie" element={epi(<ThkSessie />)} />
+          <Route path="/thk-ontleed/lezen" element={epi(<ThkInhoudstafel />)} />
+          <Route path="/thk-ontleed/lezen/:sectie" element={epi(<ThkLeesSectie />)} />
+          <Route path="/thk-ontleed/grote-lijn" element={epi(<ThkGroteLijn />)} />
+          <Route path="/thk-ontleed/structuren" element={epi(<ThkStructuren />)} />
+          <Route path="/thk-ontleed/oefenen" element={epi(<ThkOefenen />)} />
+          <Route path="/thk-ontleed/flashcards" element={epi(<ThkFlashcards />)} />
+          <Route path="/thk-ontleed/benoemen" element={epi(<ThkBenoemen />)} />
+          <Route path="/thk-ontleed/foramina" element={epi(<ThkForamina />)} />
+          <Route path="/thk-ontleed/routes" element={epi(<ThkRoutes />)} />
+          <Route path="/thk-ontleed/innervatie" element={epi(<ThkInnervatie />)} />
+          <Route path="/thk-ontleed/spierlogica" element={epi(<ThkSpierlogica />)} />
+          <Route path="/thk-ontleed/detective" element={epi(<ThkDetective />)} />
+          <Route path="/thk-ontleed/strikvragen" element={epi(<ThkStrikvragen />)} />
+          <Route path="/thk-ontleed/examen" element={epi(<ThkProefexamen />)} />
+          <Route path="/thk-ontleed/oud" element={epi(<ThkOud />)} />
+          <Route path="/thk-ontleed/rapport" element={epi(<ThkRapport />)} />
           <Route path="/onco" element={<OncoStart />} />
           <Route path="/onco/sessie" element={<OncoSessie />} />
           <Route path="/onco/lezen" element={<OncoInhoud />} />

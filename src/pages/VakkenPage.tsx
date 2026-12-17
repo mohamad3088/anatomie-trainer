@@ -24,6 +24,7 @@ import { useBiostatInstellingen } from "../vakken/biostatistiek/opslag";
 import { db } from "../lib/db";
 import { useEpiInstellingen } from "../vakken/epidemiologie/opslag";
 import { useSpijsInstellingen } from "../vakken/spijs/opslag";
+import { useThkInstellingen } from "../vakken/ontleedkunde-thk/opslag";
 import { binnenSelectie as ademSelectie, planAdem, useAdemInstellingen } from "../vakken/adem/opslag";
 import { ONCO_SPECS } from "../vakken/oncologie/kaarten";
 import { binnenSelectie as oncoSelectie, planOnco, useOncoInstellingen, leesOudVak } from "../vakken/oncologie/opslag";
@@ -190,6 +191,25 @@ function useSpijs(): Stand {
   }, [klaar, instKlaar, kaarten, inst, data]);
 }
 
+/** Ontleedkunde THK: FSRS per kaart; de kaarten (databank + generator) worden lui geladen. */
+function useThk(): Stand {
+  const { kaarten, klaar } = useKaarten(0, "ontleedkunde-thk");
+  const [inst, , instKlaar] = useThkInstellingen();
+  const [data, setData] = useState<{ vandaag: number; ids: { id: string; hoofdstuk: string }[] } | null>(null);
+  useEffect(() => {
+    if (!instKlaar) return;
+    void Promise.all([import("../vakken/ontleedkunde-thk/laad"), import("../vakken/ontleedkunde-thk/kaarten")]).then(([l, k]) =>
+      l.laadPlan(inst).then((p) => setData({ vandaag: p.volgorde.length, ids: k.SPECS.filter((s) => s.fsrs && s.herkomst !== "fc").map((s) => ({ id: s.id, hoofdstuk: s.hoofdstuk })) })),
+    );
+  }, [instKlaar, inst]);
+  return useMemo(() => {
+    if (!klaar || !instKlaar || data === null) return null;
+    const ids = data.ids.filter((s) => !inst.hoofdstukken || inst.hoofdstukken.includes(s.hoofdstuk)).map((s) => s.id);
+    const uit = stand(data.vandaag, ids, kaarten.map((k) => k.id), inst.examendatum, new Date().toISOString().slice(0, 10))!;
+    return inst.examendatum ? uit : { ...uit, dagen: null };
+  }, [klaar, instKlaar, kaarten, inst, data]);
+}
+
 function useNefro(): Stand {
   const { kaarten, map, klaar } = useKaarten(0, "nefro");
   const [inst, , instKlaar] = useNefroInstellingen();
@@ -209,7 +229,7 @@ function useAnatomie2(): Stand {
 }
 
 /** Een nieuw vak moet hier zijn stand aanleveren; TypeScript dwingt dat af. */
-const STAND: Record<Vak, () => Stand> = { anatomie: useAnatomie, anatomie2: useAnatomie2, biochemie: useBio, celbiologie: useCel, histologie: useHisto, psychologie: usePsy, nefro: useNefro, adem: useAdem, biostatistiek: useBiostat, oncologie: useOnco, epidemiologie: useEpi, zorgtraject: useZorg, spijs: useSpijs };
+const STAND: Record<Vak, () => Stand> = { anatomie: useAnatomie, anatomie2: useAnatomie2, biochemie: useBio, celbiologie: useCel, histologie: useHisto, psychologie: usePsy, nefro: useNefro, adem: useAdem, biostatistiek: useBiostat, oncologie: useOnco, epidemiologie: useEpi, zorgtraject: useZorg, spijs: useSpijs, "ontleedkunde-thk": useThk };
 
 function VakKaart({ vak }: { vak: VakInfo }) {
   const useStand = STAND[vak.id];

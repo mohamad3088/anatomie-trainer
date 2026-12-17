@@ -1,0 +1,2030 @@
+{
+  "hoofdstuk": "H3",
+  "entiteiten": [
+    {
+      "id": "n-trigeminus",
+      "naam": "n. trigeminus",
+      "synoniemen": [
+        "nervus trigeminus",
+        "V"
+      ],
+      "soort": "zenuw",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H3",
+      "bron": "H3 › Spieren die de onderkaak bewegen: overzicht",
+      "buitenExamen": false
+    },
+    {
+      "id": "n-mandibularis",
+      "naam": "n. mandibularis",
+      "synoniemen": [
+        "nervus mandibularis",
+        "V3"
+      ],
+      "soort": "zenuw",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H3",
+      "bron": "H3 › Spieren die de onderkaak bewegen: overzicht",
+      "buitenExamen": false
+    },
+    {
+      "id": "n-massetericus",
+      "naam": "n. massetericus",
+      "synoniemen": [
+        "nervus massetericus"
+      ],
+      "soort": "zenuw",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H3",
+      "bron": "H3 › M. masseter",
+      "buitenExamen": false
+    },
+    {
+      "id": "n-temporales-profundi",
+      "naam": "nn. temporales profundi",
+      "synoniemen": [
+        "nervi temporales profundi"
+      ],
+      "soort": "zenuw",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H3",
+      "bron": "H3 › M. temporalis",
+      "buitenExamen": false
+    },
+    {
+      "id": "n-pterygoideus-lateralis",
+      "naam": "n. pterygoideus lateralis",
+      "synoniemen": [
+        "nervus pterygoideus lateralis"
+      ],
+      "soort": "zenuw",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H3",
+      "bron": "H3 › M. pterygoideus lateralis",
+      "buitenExamen": false
+    },
+    {
+      "id": "n-pterygoideus-medialis",
+      "naam": "n. pterygoideus medialis",
+      "synoniemen": [
+        "nervus pterygoideus medialis"
+      ],
+      "soort": "zenuw",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H3",
+      "bron": "H3 › M. pterygoideus medialis",
+      "buitenExamen": false
+    },
+    {
+      "id": "n-mylohyoideus",
+      "naam": "n. mylohyoideus",
+      "synoniemen": [
+        "nervus mylohyoideus"
+      ],
+      "soort": "zenuw",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H3",
+      "bron": "H3 › M. mylohyoideus",
+      "buitenExamen": false
+    },
+    {
+      "id": "n-alveolaris-inferior",
+      "naam": "n. alveolaris inferior",
+      "synoniemen": [
+        "nervus alveolaris inferior"
+      ],
+      "soort": "zenuw",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H3",
+      "bron": "H3 › M. mylohyoideus",
+      "buitenExamen": false
+    },
+    {
+      "id": "n-facialis",
+      "naam": "n. facialis",
+      "synoniemen": [
+        "nervus facialis",
+        "VII"
+      ],
+      "soort": "zenuw",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H3",
+      "bron": "H3 › M. stylohyoideus",
+      "buitenExamen": false
+    },
+    {
+      "id": "n-plexus-cervicalis",
+      "naam": "plexus cervicalis",
+      "synoniemen": [],
+      "soort": "zenuw",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H3",
+      "bron": "H3 › M. geniohyoideus",
+      "buitenExamen": false
+    },
+    {
+      "id": "n-c1",
+      "naam": "C1",
+      "synoniemen": [],
+      "soort": "zenuw",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H3",
+      "bron": "H3 › M. geniohyoideus",
+      "buitenExamen": false
+    },
+    {
+      "id": "bot-mandibula",
+      "naam": "mandibula",
+      "synoniemen": [
+        "onderkaak"
+      ],
+      "soort": "bot",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H3",
+      "bron": "H3 › M. masseter",
+      "buitenExamen": false
+    },
+    {
+      "id": "bot-os-zygomaticum",
+      "naam": "os zygomaticum",
+      "synoniemen": [],
+      "soort": "bot",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H3",
+      "bron": "H3 › M. masseter",
+      "buitenExamen": false
+    },
+    {
+      "id": "bot-os-temporale",
+      "naam": "os temporale",
+      "synoniemen": [],
+      "soort": "bot",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H3",
+      "bron": "H3 › M. masseter",
+      "buitenExamen": false
+    },
+    {
+      "id": "bot-os-sphenoidale",
+      "naam": "os sphenoidale",
+      "synoniemen": [],
+      "soort": "bot",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H3",
+      "bron": "H3 › M. pterygoideus lateralis",
+      "buitenExamen": false
+    },
+    {
+      "id": "bot-os-palatinum",
+      "naam": "os palatinum",
+      "synoniemen": [],
+      "soort": "bot",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H3",
+      "bron": "H3 › M. pterygoideus medialis",
+      "buitenExamen": false
+    },
+    {
+      "id": "bot-maxilla",
+      "naam": "maxilla",
+      "synoniemen": [
+        "bovenkaak"
+      ],
+      "soort": "bot",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H3",
+      "bron": "H3 › M. pterygoideus medialis",
+      "buitenExamen": false
+    },
+    {
+      "id": "bot-os-hyoideum",
+      "naam": "os hyoideum",
+      "synoniemen": [
+        "hyoïd",
+        "tongbeen"
+      ],
+      "soort": "bot",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H3",
+      "bron": "H3 › De suprahyoïdale spieren",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-arcus-zygomaticus",
+      "naam": "arcus zygomaticus",
+      "synoniemen": [
+        "jukboog"
+      ],
+      "soort": "botonderdeel",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H3",
+      "bron": "H3 › M. masseter",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-processus-temporalis-ossis-zygomatici",
+      "naam": "processus temporalis (os zygomaticum)",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H3",
+      "bron": "H3 › M. masseter",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-processus-zygomaticus-ossis-temporalis",
+      "naam": "processus zygomaticus (os temporale)",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H3",
+      "bron": "H3 › M. masseter",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-ramus-mandibulae",
+      "naam": "ramus mandibulae",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H3",
+      "bron": "H3 › M. masseter",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-tuberositas-masseterica",
+      "naam": "tuberositas masseterica",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H3",
+      "bron": "H3 › M. masseter",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-angulus-mandibulae",
+      "naam": "angulus mandibulae",
+      "synoniemen": [
+        "kaakhoek"
+      ],
+      "soort": "botonderdeel",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H3",
+      "bron": "H3 › M. masseter",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-processus-coronoideus-mandibulae",
+      "naam": "processus coronoideus",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H3",
+      "bron": "H3 › M. temporalis",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-fossa-temporalis",
+      "naam": "fossa temporalis",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H3",
+      "bron": "H3 › M. temporalis",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-ala-major",
+      "naam": "ala major",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H3",
+      "bron": "H3 › M. pterygoideus lateralis",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-facies-infratemporalis-alae-majoris",
+      "naam": "facies infratemporalis van de ala major",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H3",
+      "bron": "H3 › M. pterygoideus lateralis",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-processus-pterygoideus",
+      "naam": "processus pterygoideus",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H3",
+      "bron": "H3 › M. pterygoideus lateralis",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-lamina-lateralis-processus-pterygoidei",
+      "naam": "lamina lateralis (processus pterygoideus)",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H3",
+      "bron": "H3 › M. pterygoideus lateralis",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-collum-mandibulae",
+      "naam": "collum mandibulae",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H3",
+      "bron": "H3 › M. pterygoideus lateralis",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-fovea-pterygoidea",
+      "naam": "fovea pterygoidea",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H3",
+      "bron": "H3 › M. pterygoideus lateralis",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-tuber-maxillae",
+      "naam": "tuber maxillae",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H3",
+      "bron": "H3 › M. pterygoideus medialis",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-processus-pyramidalis-ossis-palatini",
+      "naam": "processus pyramidalis (os palatinum)",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H3",
+      "bron": "H3 › M. pterygoideus medialis",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-fossa-pterygoidea",
+      "naam": "fossa pterygoidea",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H3",
+      "bron": "H3 › M. pterygoideus medialis",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-tuberositas-pterygoidea",
+      "naam": "tuberositas pterygoidea",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H3",
+      "bron": "H3 › M. pterygoideus medialis",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-linea-mylohyoidea",
+      "naam": "linea mylohyoidea",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H3",
+      "bron": "H3 › M. mylohyoideus",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-corpus-ossis-hyoidei",
+      "naam": "corpus ossis hyoidei",
+      "synoniemen": [
+        "corpus van het os hyoideum",
+        "corpus hyoidei"
+      ],
+      "soort": "botonderdeel",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H3",
+      "bron": "H3 › M. mylohyoideus",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-spina-mentalis-inferior",
+      "naam": "onderste spina mentalis",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H3",
+      "bron": "H3 › M. geniohyoideus",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-processus-styloideus",
+      "naam": "processus styloideus",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H3",
+      "bron": "H3 › M. stylohyoideus",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-cornu-majus-ossis-hyoidei",
+      "naam": "cornu majus (os hyoideum)",
+      "synoniemen": [
+        "cornu majus"
+      ],
+      "soort": "botonderdeel",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H3",
+      "bron": "H3 › M. stylohyoideus",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-processus-mastoideus",
+      "naam": "processus mastoideus",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H3",
+      "bron": "H3 › M. digastricus",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-incisura-mastoidea",
+      "naam": "incisura mastoidea",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H3",
+      "bron": "H3 › M. digastricus",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-fossa-digastrica",
+      "naam": "fossa digastrica",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H3",
+      "bron": "H3 › M. digastricus",
+      "buitenExamen": false
+    },
+    {
+      "id": "m-masseter",
+      "naam": "m. masseter",
+      "synoniemen": [
+        "musculus masseter",
+        "kauwspier"
+      ],
+      "soort": "spier",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H3",
+      "bron": "H3 › M. masseter",
+      "buitenExamen": false
+    },
+    {
+      "id": "m-masseter-pars-superficialis",
+      "naam": "m. masseter pars superficialis",
+      "synoniemen": [],
+      "soort": "spier",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H3",
+      "bron": "H3 › M. masseter",
+      "buitenExamen": false
+    },
+    {
+      "id": "m-masseter-pars-profunda",
+      "naam": "m. masseter pars profunda",
+      "synoniemen": [],
+      "soort": "spier",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H3",
+      "bron": "H3 › M. masseter",
+      "buitenExamen": false
+    },
+    {
+      "id": "m-temporalis",
+      "naam": "m. temporalis",
+      "synoniemen": [
+        "musculus temporalis"
+      ],
+      "soort": "spier",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H3",
+      "bron": "H3 › M. temporalis",
+      "buitenExamen": false
+    },
+    {
+      "id": "m-pterygoideus-lateralis",
+      "naam": "m. pterygoideus lateralis",
+      "synoniemen": [
+        "musculus pterygoideus lateralis"
+      ],
+      "soort": "spier",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H3",
+      "bron": "H3 › M. pterygoideus lateralis",
+      "buitenExamen": false
+    },
+    {
+      "id": "m-pterygoideus-lateralis-bovenste-kop",
+      "naam": "bovenste kop m. pterygoideus lateralis",
+      "synoniemen": [
+        "bovenste buik m. pterygoideus lateralis"
+      ],
+      "soort": "spier",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H3",
+      "bron": "H3 › M. pterygoideus lateralis",
+      "buitenExamen": false
+    },
+    {
+      "id": "m-pterygoideus-lateralis-onderste-kop",
+      "naam": "onderste kop m. pterygoideus lateralis",
+      "synoniemen": [
+        "onderste buik m. pterygoideus lateralis"
+      ],
+      "soort": "spier",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H3",
+      "bron": "H3 › M. pterygoideus lateralis",
+      "buitenExamen": false
+    },
+    {
+      "id": "m-pterygoideus-medialis",
+      "naam": "m. pterygoideus medialis",
+      "synoniemen": [
+        "musculus pterygoideus medialis"
+      ],
+      "soort": "spier",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H3",
+      "bron": "H3 › M. pterygoideus medialis",
+      "buitenExamen": false
+    },
+    {
+      "id": "m-pterygoideus-medialis-oppervlakkige-kop",
+      "naam": "oppervlakkige kop m. pterygoideus medialis",
+      "synoniemen": [],
+      "soort": "spier",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H3",
+      "bron": "H3 › M. pterygoideus medialis",
+      "buitenExamen": false
+    },
+    {
+      "id": "m-pterygoideus-medialis-diepe-kop",
+      "naam": "diepe kop m. pterygoideus medialis",
+      "synoniemen": [],
+      "soort": "spier",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H3",
+      "bron": "H3 › M. pterygoideus medialis",
+      "buitenExamen": false
+    },
+    {
+      "id": "m-mylohyoideus",
+      "naam": "m. mylohyoideus",
+      "synoniemen": [
+        "musculus mylohyoideus",
+        "diafragma van de mondbodem"
+      ],
+      "soort": "spier",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H3",
+      "bron": "H3 › M. mylohyoideus",
+      "buitenExamen": false
+    },
+    {
+      "id": "m-geniohyoideus",
+      "naam": "m. geniohyoideus",
+      "synoniemen": [
+        "musculus geniohyoideus"
+      ],
+      "soort": "spier",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H3",
+      "bron": "H3 › M. geniohyoideus",
+      "buitenExamen": false
+    },
+    {
+      "id": "m-stylohyoideus",
+      "naam": "m. stylohyoideus",
+      "synoniemen": [
+        "musculus stylohyoideus"
+      ],
+      "soort": "spier",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H3",
+      "bron": "H3 › M. stylohyoideus",
+      "buitenExamen": false
+    },
+    {
+      "id": "m-digastricus",
+      "naam": "m. digastricus",
+      "synoniemen": [
+        "musculus digastricus",
+        "tweebuikige spier"
+      ],
+      "soort": "spier",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H3",
+      "bron": "H3 › M. digastricus",
+      "buitenExamen": false
+    },
+    {
+      "id": "m-digastricus-venter-anterior",
+      "naam": "m. digastricus venter anterior",
+      "synoniemen": [
+        "voorbuik"
+      ],
+      "soort": "spier",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H3",
+      "bron": "H3 › M. digastricus",
+      "buitenExamen": false
+    },
+    {
+      "id": "m-digastricus-venter-posterior",
+      "naam": "m. digastricus venter posterior",
+      "synoniemen": [
+        "achterbuik"
+      ],
+      "soort": "spier",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H3",
+      "bron": "H3 › M. digastricus",
+      "buitenExamen": false
+    }
+  ],
+  "feiten": [
+    {
+      "id": "H3-f001",
+      "subject": "n-mandibularis",
+      "relatie": "tak_van",
+      "object": "n-trigeminus",
+      "bron": "H3 › Spieren die de onderkaak bewegen: overzicht",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H3-f002",
+      "subject": "n-massetericus",
+      "relatie": "tak_van",
+      "object": "n-mandibularis",
+      "bron": "H3 › M. masseter",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H3-f003",
+      "subject": "n-temporales-profundi",
+      "relatie": "tak_van",
+      "object": "n-mandibularis",
+      "bron": "H3 › M. temporalis",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H3-f004",
+      "subject": "n-pterygoideus-lateralis",
+      "relatie": "tak_van",
+      "object": "n-mandibularis",
+      "bron": "H3 › M. pterygoideus lateralis",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H3-f005",
+      "subject": "n-pterygoideus-medialis",
+      "relatie": "tak_van",
+      "object": "n-mandibularis",
+      "bron": "H3 › M. pterygoideus medialis",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H3-f006",
+      "subject": "n-mylohyoideus",
+      "relatie": "tak_van",
+      "object": "n-alveolaris-inferior",
+      "bron": "H3 › M. mylohyoideus",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H3-f007",
+      "subject": "n-alveolaris-inferior",
+      "relatie": "tak_van",
+      "object": "n-mandibularis",
+      "bron": "H3 › M. mylohyoideus",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H3-f008",
+      "subject": "bd-processus-temporalis-ossis-zygomatici",
+      "relatie": "deel_van",
+      "object": "bd-arcus-zygomaticus",
+      "bron": "H3 › M. masseter",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H3-f009",
+      "subject": "bd-processus-zygomaticus-ossis-temporalis",
+      "relatie": "deel_van",
+      "object": "bd-arcus-zygomaticus",
+      "bron": "H3 › M. masseter",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H3-f010",
+      "subject": "bd-processus-temporalis-ossis-zygomatici",
+      "relatie": "deel_van",
+      "object": "bot-os-zygomaticum",
+      "bron": "H3 › M. masseter",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H3-f011",
+      "subject": "bd-processus-zygomaticus-ossis-temporalis",
+      "relatie": "deel_van",
+      "object": "bot-os-temporale",
+      "bron": "H3 › M. masseter",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H3-f012",
+      "subject": "bd-processus-temporalis-ossis-zygomatici",
+      "relatie": "articuleert_met",
+      "object": "bd-processus-zygomaticus-ossis-temporalis",
+      "bron": "H3 › M. masseter",
+      "letOp": "verbonden door de sutura temporozygomatica",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H3-f013",
+      "subject": "bd-ramus-mandibulae",
+      "relatie": "deel_van",
+      "object": "bot-mandibula",
+      "bron": "H3 › M. masseter",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H3-f014",
+      "subject": "bd-tuberositas-masseterica",
+      "relatie": "deel_van",
+      "object": "bot-mandibula",
+      "bron": "H3 › M. masseter",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H3-f015",
+      "subject": "bd-angulus-mandibulae",
+      "relatie": "deel_van",
+      "object": "bot-mandibula",
+      "bron": "H3 › M. masseter",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H3-f016",
+      "subject": "bd-processus-coronoideus-mandibulae",
+      "relatie": "deel_van",
+      "object": "bot-mandibula",
+      "bron": "H3 › M. temporalis",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H3-f017",
+      "subject": "bd-ala-major",
+      "relatie": "deel_van",
+      "object": "bot-os-sphenoidale",
+      "bron": "H3 › M. pterygoideus lateralis",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H3-f018",
+      "subject": "bd-facies-infratemporalis-alae-majoris",
+      "relatie": "deel_van",
+      "object": "bd-ala-major",
+      "bron": "H3 › M. pterygoideus lateralis",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H3-f019",
+      "subject": "bd-processus-pterygoideus",
+      "relatie": "deel_van",
+      "object": "bot-os-sphenoidale",
+      "bron": "H3 › M. pterygoideus lateralis",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H3-f020",
+      "subject": "bd-lamina-lateralis-processus-pterygoidei",
+      "relatie": "deel_van",
+      "object": "bd-processus-pterygoideus",
+      "bron": "H3 › M. pterygoideus lateralis",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H3-f021",
+      "subject": "bd-collum-mandibulae",
+      "relatie": "deel_van",
+      "object": "bot-mandibula",
+      "bron": "H3 › M. pterygoideus lateralis",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H3-f022",
+      "subject": "bd-fovea-pterygoidea",
+      "relatie": "deel_van",
+      "object": "bd-collum-mandibulae",
+      "bron": "H3 › M. pterygoideus lateralis",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H3-f023",
+      "subject": "bd-tuber-maxillae",
+      "relatie": "deel_van",
+      "object": "bot-maxilla",
+      "bron": "H3 › M. pterygoideus medialis",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H3-f024",
+      "subject": "bd-processus-pyramidalis-ossis-palatini",
+      "relatie": "deel_van",
+      "object": "bot-os-palatinum",
+      "bron": "H3 › M. pterygoideus medialis",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H3-f025",
+      "subject": "bd-fossa-pterygoidea",
+      "relatie": "deel_van",
+      "object": "bd-processus-pterygoideus",
+      "bron": "H3 › M. pterygoideus medialis",
+      "letOp": "binnenkant van de lamina lateralis",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H3-f026",
+      "subject": "bd-tuberositas-pterygoidea",
+      "relatie": "deel_van",
+      "object": "bot-mandibula",
+      "bron": "H3 › M. pterygoideus medialis",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H3-f027",
+      "subject": "bd-linea-mylohyoidea",
+      "relatie": "deel_van",
+      "object": "bot-mandibula",
+      "bron": "H3 › M. mylohyoideus",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H3-f028",
+      "subject": "bd-corpus-ossis-hyoidei",
+      "relatie": "deel_van",
+      "object": "bot-os-hyoideum",
+      "bron": "H3 › M. mylohyoideus",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H3-f029",
+      "subject": "bd-spina-mentalis-inferior",
+      "relatie": "deel_van",
+      "object": "bot-mandibula",
+      "bron": "H3 › M. geniohyoideus",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H3-f030",
+      "subject": "bd-processus-styloideus",
+      "relatie": "deel_van",
+      "object": "bot-os-temporale",
+      "bron": "H3 › M. stylohyoideus",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H3-f031",
+      "subject": "bd-cornu-majus-ossis-hyoidei",
+      "relatie": "deel_van",
+      "object": "bot-os-hyoideum",
+      "bron": "H3 › M. stylohyoideus",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H3-f032",
+      "subject": "bd-incisura-mastoidea",
+      "relatie": "deel_van",
+      "object": "bd-processus-mastoideus",
+      "bron": "H3 › M. digastricus",
+      "letOp": "aan de mediale zijde van de processus mastoideus",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H3-f033",
+      "subject": "bd-fossa-digastrica",
+      "relatie": "deel_van",
+      "object": "bot-mandibula",
+      "bron": "H3 › M. digastricus",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H3-f034",
+      "subject": "m-masseter-pars-superficialis",
+      "relatie": "deel_van",
+      "object": "m-masseter",
+      "bron": "H3 › M. masseter",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H3-f035",
+      "subject": "m-masseter-pars-profunda",
+      "relatie": "deel_van",
+      "object": "m-masseter",
+      "bron": "H3 › M. masseter",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H3-f036",
+      "subject": "m-masseter",
+      "relatie": "origo",
+      "object": "bd-arcus-zygomaticus",
+      "bron": "H3 › M. masseter",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H3-f037",
+      "subject": "m-masseter-pars-superficialis",
+      "relatie": "origo",
+      "object": "onderrand en buitenzijde van de voorste 2/3 van de jukboog",
+      "bron": "H3 › M. masseter",
+      "letOp": "vezels schuin naar caudaal en dorsaal",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H3-f038",
+      "subject": "m-masseter-pars-profunda",
+      "relatie": "origo",
+      "object": "onderrand jukboog: buitenzijde achterste 1/3, binnenzijde volledig",
+      "bron": "H3 › M. masseter",
+      "letOp": "vezels verticaal naar caudaal",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H3-f039",
+      "subject": "m-masseter",
+      "relatie": "insertie",
+      "object": "bd-tuberositas-masseterica",
+      "bron": "H3 › M. masseter",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H3-f040",
+      "subject": "m-masseter",
+      "relatie": "insertie",
+      "object": "bd-ramus-mandibulae",
+      "bron": "H3 › M. masseter",
+      "letOp": "buitenzijde van de ramus, van processus coronoideus tot angulus mandibulae",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H3-f041",
+      "subject": "m-masseter",
+      "relatie": "functie",
+      "object": "sluiten van de mond (bilateraal: mandibula omhoog)",
+      "bron": "H3 › M. masseter",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H3-f042",
+      "subject": "m-masseter",
+      "relatie": "functie",
+      "object": "geringe bijdrage aan protrusie (en retrusie)",
+      "bron": "H3 › M. masseter",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H3-f043",
+      "subject": "m-masseter",
+      "relatie": "functie",
+      "object": "geringe bijdrage aan zijdelingse bewegingen",
+      "bron": "H3 › M. masseter",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H3-f044",
+      "subject": "n-massetericus",
+      "relatie": "innerveert",
+      "object": "m-masseter",
+      "bron": "H3 › M. masseter",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H3-f045",
+      "subject": "m-temporalis",
+      "relatie": "origo",
+      "object": "bd-fossa-temporalis",
+      "bron": "H3 › M. temporalis",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H3-f046",
+      "subject": "m-temporalis",
+      "relatie": "insertie",
+      "object": "bd-processus-coronoideus-mandibulae",
+      "bron": "H3 › M. temporalis",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H3-f047",
+      "subject": "m-temporalis",
+      "relatie": "insertie",
+      "object": "voorrand van de ramus mandibulae tot aan de wijsheidstand",
+      "bron": "H3 › M. temporalis",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H3-f048",
+      "subject": "m-temporalis",
+      "relatie": "functie",
+      "object": "sluiten van de mond (een van de krachtigste sluiters)",
+      "bron": "H3 › M. temporalis",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H3-f049",
+      "subject": "m-temporalis",
+      "relatie": "functie",
+      "object": "retrusie van de onderkaak (achterste horizontale vezels)",
+      "bron": "H3 › M. temporalis",
+      "letOp": "voorste vezels = verticaal = optillen; achterste = horizontaal = retrusie",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H3-f050",
+      "subject": "m-temporalis",
+      "relatie": "functie",
+      "object": "laterotrusie naar de zijde van de spier (unilateraal)",
+      "bron": "H3 › M. temporalis",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H3-f051",
+      "subject": "m-temporalis",
+      "relatie": "functie",
+      "object": "maalbeweging (unilaterale contractie)",
+      "bron": "H3 › M. temporalis",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H3-f052",
+      "subject": "n-temporales-profundi",
+      "relatie": "innerveert",
+      "object": "m-temporalis",
+      "bron": "H3 › M. temporalis",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H3-f053",
+      "subject": "m-pterygoideus-lateralis-bovenste-kop",
+      "relatie": "deel_van",
+      "object": "m-pterygoideus-lateralis",
+      "bron": "H3 › M. pterygoideus lateralis",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H3-f054",
+      "subject": "m-pterygoideus-lateralis-onderste-kop",
+      "relatie": "deel_van",
+      "object": "m-pterygoideus-lateralis",
+      "bron": "H3 › M. pterygoideus lateralis",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H3-f055",
+      "subject": "m-pterygoideus-lateralis",
+      "relatie": "origo",
+      "object": "bot-os-sphenoidale",
+      "bron": "H3 › M. pterygoideus lateralis",
+      "letOp": "beide koppen op het os sphenoidale",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H3-f056",
+      "subject": "m-pterygoideus-lateralis-bovenste-kop",
+      "relatie": "origo",
+      "object": "bd-facies-infratemporalis-alae-majoris",
+      "bron": "H3 › M. pterygoideus lateralis",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H3-f057",
+      "subject": "m-pterygoideus-lateralis-onderste-kop",
+      "relatie": "origo",
+      "object": "bd-lamina-lateralis-processus-pterygoidei",
+      "bron": "H3 › M. pterygoideus lateralis",
+      "letOp": "laterale zijde van de lamina lateralis",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H3-f058",
+      "subject": "m-pterygoideus-lateralis-bovenste-kop",
+      "relatie": "insertie",
+      "object": "gewrichtskapsel en discus articularis van het kaakgewricht",
+      "bron": "H3 › M. pterygoideus lateralis",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H3-f059",
+      "subject": "m-pterygoideus-lateralis-onderste-kop",
+      "relatie": "insertie",
+      "object": "bd-fovea-pterygoidea",
+      "bron": "H3 › M. pterygoideus lateralis",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H3-f060",
+      "subject": "m-pterygoideus-lateralis",
+      "relatie": "functie",
+      "object": "openen van de mond (condylus naar voor en onder)",
+      "bron": "H3 › M. pterygoideus lateralis",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H3-f061",
+      "subject": "m-pterygoideus-lateralis",
+      "relatie": "functie",
+      "object": "translatie van de condylus tijdens de rotatie en beweging van de discus",
+      "bron": "H3 › M. pterygoideus lateralis",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H3-f062",
+      "subject": "m-pterygoideus-lateralis",
+      "relatie": "functie",
+      "object": "gecontroleerde relaxatie bij sluiten: discus glijdt correct terug",
+      "bron": "H3 › M. pterygoideus lateralis",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H3-f063",
+      "subject": "m-pterygoideus-lateralis",
+      "relatie": "functie",
+      "object": "protrusie (bilateraal)",
+      "bron": "H3 › M. pterygoideus lateralis",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H3-f064",
+      "subject": "m-pterygoideus-lateralis",
+      "relatie": "functie",
+      "object": "laterotrusie naar de heterolaterale (andere) zijde (unilateraal)",
+      "bron": "H3 › M. pterygoideus lateralis",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H3-f065",
+      "subject": "n-pterygoideus-lateralis",
+      "relatie": "innerveert",
+      "object": "m-pterygoideus-lateralis",
+      "bron": "H3 › M. pterygoideus lateralis",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H3-f066",
+      "subject": "m-pterygoideus-medialis-oppervlakkige-kop",
+      "relatie": "deel_van",
+      "object": "m-pterygoideus-medialis",
+      "bron": "H3 › M. pterygoideus medialis",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H3-f067",
+      "subject": "m-pterygoideus-medialis-diepe-kop",
+      "relatie": "deel_van",
+      "object": "m-pterygoideus-medialis",
+      "bron": "H3 › M. pterygoideus medialis",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H3-f068",
+      "subject": "m-pterygoideus-medialis-oppervlakkige-kop",
+      "relatie": "origo",
+      "object": "bd-tuber-maxillae",
+      "bron": "H3 › M. pterygoideus medialis",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H3-f069",
+      "subject": "m-pterygoideus-medialis-oppervlakkige-kop",
+      "relatie": "origo",
+      "object": "bd-processus-pyramidalis-ossis-palatini",
+      "bron": "H3 › M. pterygoideus medialis",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H3-f070",
+      "subject": "m-pterygoideus-medialis-diepe-kop",
+      "relatie": "origo",
+      "object": "bd-fossa-pterygoidea",
+      "bron": "H3 › M. pterygoideus medialis",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H3-f071",
+      "subject": "m-pterygoideus-medialis",
+      "relatie": "insertie",
+      "object": "bd-tuberositas-pterygoidea",
+      "bron": "H3 › M. pterygoideus medialis",
+      "letOp": "mediale zijde van de ramus, van kaakhoek tot foramen mandibulae: spiegelbeeld van de masseter",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H3-f072",
+      "subject": "m-pterygoideus-medialis",
+      "relatie": "functie",
+      "object": "helpt bij het sluiten van de mond",
+      "bron": "H3 › M. pterygoideus medialis",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H3-f073",
+      "subject": "m-pterygoideus-medialis",
+      "relatie": "functie",
+      "object": "helpt de pterygoideus lateralis bij protrusie",
+      "bron": "H3 › M. pterygoideus medialis",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H3-f074",
+      "subject": "m-pterygoideus-medialis",
+      "relatie": "functie",
+      "object": "draaien (laterotrusie, vooral de terugbeweging)",
+      "bron": "H3 › M. pterygoideus medialis",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H3-f075",
+      "subject": "n-pterygoideus-medialis",
+      "relatie": "innerveert",
+      "object": "m-pterygoideus-medialis",
+      "bron": "H3 › M. pterygoideus medialis",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H3-f076",
+      "subject": "n-mandibularis",
+      "relatie": "innerveert",
+      "object": "m-masseter",
+      "bron": "H3 › Spieren die de onderkaak bewegen: overzicht",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H3-f077",
+      "subject": "n-mandibularis",
+      "relatie": "innerveert",
+      "object": "m-temporalis",
+      "bron": "H3 › Spieren die de onderkaak bewegen: overzicht",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H3-f078",
+      "subject": "n-mandibularis",
+      "relatie": "innerveert",
+      "object": "m-pterygoideus-lateralis",
+      "bron": "H3 › Spieren die de onderkaak bewegen: overzicht",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H3-f079",
+      "subject": "n-mandibularis",
+      "relatie": "innerveert",
+      "object": "m-pterygoideus-medialis",
+      "bron": "H3 › Spieren die de onderkaak bewegen: overzicht",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H3-f080",
+      "subject": "m-mylohyoideus",
+      "relatie": "origo",
+      "object": "bd-linea-mylohyoidea",
+      "bron": "H3 › M. mylohyoideus",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H3-f081",
+      "subject": "m-mylohyoideus",
+      "relatie": "insertie",
+      "object": "fibreuze raphe op de middellijn (symfyse tot hyoïd)",
+      "bron": "H3 › M. mylohyoideus",
+      "letOp": "voorste vezels",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H3-f082",
+      "subject": "m-mylohyoideus",
+      "relatie": "insertie",
+      "object": "bd-corpus-ossis-hyoidei",
+      "bron": "H3 › M. mylohyoideus",
+      "letOp": "achterste vezels; voorvlak, onderaan",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H3-f083",
+      "subject": "m-mylohyoideus",
+      "relatie": "functie",
+      "object": "mondbodem en hyoïd omhoog (eerste fase slikken; hyoïd niet gefixeerd)",
+      "bron": "H3 › M. mylohyoideus",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H3-f084",
+      "subject": "m-mylohyoideus",
+      "relatie": "functie",
+      "object": "helpt de mond openen (hyoïd gefixeerd)",
+      "bron": "H3 › M. mylohyoideus",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H3-f085",
+      "subject": "n-mylohyoideus",
+      "relatie": "innerveert",
+      "object": "m-mylohyoideus",
+      "bron": "H3 › M. mylohyoideus",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H3-f086",
+      "subject": "m-geniohyoideus",
+      "relatie": "origo",
+      "object": "bd-spina-mentalis-inferior",
+      "bron": "H3 › M. geniohyoideus",
+      "letOp": "de twee bovenste spinae mentales zijn voor de m. genioglossus",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H3-f087",
+      "subject": "m-geniohyoideus",
+      "relatie": "insertie",
+      "object": "bd-corpus-ossis-hyoidei",
+      "bron": "H3 › M. geniohyoideus",
+      "letOp": "ventrale zijde, boven de insertie van de mylohyoideus",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H3-f088",
+      "subject": "m-geniohyoideus",
+      "relatie": "functie",
+      "object": "hyoïd naar voor en boven (slikken; hyoïd niet gefixeerd)",
+      "bron": "H3 › M. geniohyoideus",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H3-f089",
+      "subject": "m-geniohyoideus",
+      "relatie": "functie",
+      "object": "zwakke bijdrage aan de mondopening (hyoïd gefixeerd)",
+      "bron": "H3 › M. geniohyoideus",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H3-f090",
+      "subject": "n-plexus-cervicalis",
+      "relatie": "innerveert",
+      "object": "m-geniohyoideus",
+      "bron": "H3 › M. geniohyoideus",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H3-f091",
+      "subject": "n-c1",
+      "relatie": "innerveert",
+      "object": "m-geniohyoideus",
+      "bron": "H3 › M. geniohyoideus",
+      "letOp": "vezels die meelopen met de n. hypoglossus",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H3-f092",
+      "subject": "m-stylohyoideus",
+      "relatie": "origo",
+      "object": "bd-processus-styloideus",
+      "bron": "H3 › M. stylohyoideus",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H3-f093",
+      "subject": "m-stylohyoideus",
+      "relatie": "insertie",
+      "object": "bd-cornu-majus-ossis-hyoidei",
+      "bron": "H3 › M. stylohyoideus",
+      "letOp": "niet het corpus",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H3-f094",
+      "subject": "m-stylohyoideus",
+      "relatie": "functie",
+      "object": "hyoïd naar boven en naar achter (slikken)",
+      "bron": "H3 › M. stylohyoideus",
+      "letOp": "draagt nooit bij tot de mondopening",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H3-f095",
+      "subject": "n-facialis",
+      "relatie": "innerveert",
+      "object": "m-stylohyoideus",
+      "bron": "H3 › M. stylohyoideus",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H3-f096",
+      "subject": "m-digastricus-venter-anterior",
+      "relatie": "deel_van",
+      "object": "m-digastricus",
+      "bron": "H3 › M. digastricus",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H3-f097",
+      "subject": "m-digastricus-venter-posterior",
+      "relatie": "deel_van",
+      "object": "m-digastricus",
+      "bron": "H3 › M. digastricus",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H3-f098",
+      "subject": "m-digastricus-venter-posterior",
+      "relatie": "origo",
+      "object": "bd-incisura-mastoidea",
+      "bron": "H3 › M. digastricus",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H3-f099",
+      "subject": "m-digastricus-venter-anterior",
+      "relatie": "insertie",
+      "object": "bd-fossa-digastrica",
+      "bron": "H3 › M. digastricus",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H3-f100",
+      "subject": "m-digastricus",
+      "relatie": "functie",
+      "object": "openen van de onderkaak (mandibula naar beneden en achter; hyoïd gefixeerd)",
+      "bron": "H3 › M. digastricus",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H3-f101",
+      "subject": "m-digastricus",
+      "relatie": "functie",
+      "object": "hyoïd omhoog (beide buiken samen; slikken)",
+      "bron": "H3 › M. digastricus",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H3-f102",
+      "subject": "m-digastricus",
+      "relatie": "functie",
+      "object": "fixeren van het hyoïd",
+      "bron": "H3 › M. digastricus",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H3-f103",
+      "subject": "n-mylohyoideus",
+      "relatie": "innerveert",
+      "object": "m-digastricus-venter-anterior",
+      "bron": "H3 › M. digastricus",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H3-f104",
+      "subject": "n-facialis",
+      "relatie": "innerveert",
+      "object": "m-digastricus-venter-posterior",
+      "bron": "H3 › M. digastricus",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H3-f105",
+      "subject": "m-digastricus",
+      "relatie": "functie",
+      "object": "mondopening (trekt mandibula naar beneden en achter)",
+      "bron": "H3 › Kaakbewegingen: welke spieren werken samen?",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H3-f106",
+      "subject": "m-pterygoideus-lateralis",
+      "relatie": "functie",
+      "object": "mondopening (trekt condylus naar beneden en voor)",
+      "bron": "H3 › Kaakbewegingen: welke spieren werken samen?",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H3-f107",
+      "subject": "m-temporalis",
+      "relatie": "functie",
+      "object": "mondsluiting: voorste deel controleert de eerste fase",
+      "bron": "H3 › Kaakbewegingen: welke spieren werken samen?",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H3-f108",
+      "subject": "m-pterygoideus-medialis",
+      "relatie": "functie",
+      "object": "mondsluiting: iets later dan de temporalis",
+      "bron": "H3 › Kaakbewegingen: welke spieren werken samen?",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H3-f109",
+      "subject": "m-masseter",
+      "relatie": "functie",
+      "object": "mondsluiting: de finale sluiting",
+      "bron": "H3 › Kaakbewegingen: welke spieren werken samen?",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H3-f110",
+      "subject": "m-pterygoideus-lateralis-onderste-kop",
+      "relatie": "functie",
+      "object": "protrusie",
+      "bron": "H3 › Kaakbewegingen: welke spieren werken samen?",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H3-f111",
+      "subject": "m-pterygoideus-medialis",
+      "relatie": "functie",
+      "object": "protrusie (alleen de initiële protrusie)",
+      "bron": "H3 › Kaakbewegingen: welke spieren werken samen?",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H3-f112",
+      "subject": "m-masseter",
+      "relatie": "functie",
+      "object": "protrusie vervolledigen (golf van anterieur naar posterieur)",
+      "bron": "H3 › Kaakbewegingen: welke spieren werken samen?",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H3-f113",
+      "subject": "m-temporalis",
+      "relatie": "functie",
+      "object": "retrusie (achterste deel trekt meer samen dan het voorste)",
+      "bron": "H3 › Kaakbewegingen: welke spieren werken samen?",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H3-f114",
+      "subject": "m-digastricus",
+      "relatie": "functie",
+      "object": "retrusie",
+      "bron": "H3 › Kaakbewegingen: welke spieren werken samen?",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H3-f115",
+      "subject": "m-pterygoideus-lateralis-bovenste-kop",
+      "relatie": "functie",
+      "object": "retrusie: stabiliseert de condylus bij terugkeer naar rust",
+      "bron": "H3 › Kaakbewegingen: welke spieren werken samen?",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H3-f116",
+      "subject": "m-pterygoideus-lateralis",
+      "relatie": "functie",
+      "object": "laterale beweging: de werkende (andere) zijde trekt de kaak naar de andere kant",
+      "bron": "H3 › Kaakbewegingen: welke spieren werken samen?",
+      "letOp": "kin naar rechts = linker pterygoideus lateralis; rechts slechts een beetje om de condylus te stabiliseren",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H3-f117",
+      "subject": "m-temporalis",
+      "relatie": "functie",
+      "object": "laterale beweging: aan de kant van de rotatie",
+      "bron": "H3 › Kaakbewegingen: welke spieren werken samen?",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H3-f118",
+      "subject": "m-pterygoideus-medialis",
+      "relatie": "functie",
+      "object": "laterale beweging: terugbeweging, antagonistisch met de temporalis",
+      "bron": "H3 › Kaakbewegingen: welke spieren werken samen?",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    }
+  ],
+  "verwarringen": [
+    {
+      "a": "m-pterygoideus-lateralis",
+      "b": "m-pterygoideus-medialis",
+      "uitleg": "Lateraal ligt horizontaal en opent de mond (protrusie, laterotrusie naar de andere kant); mediaal loopt verticaal zoals de masseter en sluit de mond.",
+      "bron": "H3 › M. pterygoideus medialis"
+    },
+    {
+      "a": "m-pterygoideus-lateralis",
+      "b": "m-temporalis",
+      "uitleg": "Unilateraal brengt de pterygoideus lateralis de kaak naar de andere kant; de temporalis (achterste vezels) naar dezelfde kant.",
+      "bron": "H3 › M. pterygoideus lateralis"
+    },
+    {
+      "a": "m-pterygoideus-lateralis",
+      "b": "m-stylohyoideus",
+      "uitleg": "De pterygoideus lateralis is een kaakspier die de mond opent maar geen suprahyoïdale spier; de stylohyoideus is wel suprahyoïdaal maar opent nooit de mond.",
+      "bron": "H3 › Spieren die de onderkaak bewegen: overzicht"
+    },
+    {
+      "a": "m-digastricus-venter-anterior",
+      "b": "m-digastricus-venter-posterior",
+      "uitleg": "Voorbuik: n. mylohyoideus (V3), insertie fossa digastrica. Achterbuik: n. facialis (VII), origo incisura mastoidea.",
+      "bron": "H3 › M. digastricus"
+    },
+    {
+      "a": "bd-fovea-pterygoidea",
+      "b": "bd-fossa-pterygoidea",
+      "uitleg": "Fovea pterygoidea (collum mandibulae) = insertie van de onderste kop van de pterygoideus lateralis; fossa pterygoidea (processus pterygoideus) = origo van de diepe kop van de pterygoideus medialis.",
+      "bron": "H3 › M. pterygoideus medialis"
+    }
+  ],
+  "routes": [
+    {
+      "id": "route-mondsluiting",
+      "titel": "Volgorde van de spieren bij het sluiten van de mond",
+      "stappen": [
+        "m. temporalis (voorste deel): eerste fase",
+        "m. pterygoideus medialis: iets later",
+        "m. masseter: finale sluiting"
+      ],
+      "bron": "H3 › Kaakbewegingen: welke spieren werken samen?"
+    },
+    {
+      "id": "route-m-digastricus",
+      "titel": "Verloop van de m. digastricus",
+      "stappen": [
+        "venter posterior vanaf incisura mastoidea",
+        "tussenpees door de m. stylohyoideus",
+        "door fibreuze lus aan het hyoïd",
+        "richtingsverandering",
+        "venter anterior naar ventraal en mediaal",
+        "insertie in fossa digastrica"
+      ],
+      "bron": "H3 › M. digastricus"
+    }
+  ],
+  "stellingen": [
+    {
+      "id": "H3-s01",
+      "stelling": "Origo en insertio zijn vaste eigenschappen van een spier.",
+      "waar": false,
+      "uitleg": "Ze hangen af van wat gefixeerd is; een spier kan het ene bot naar het andere trekken of omgekeerd.",
+      "bron": "H3 › Opbouw en contractie",
+      "callout": "letop"
+    },
+    {
+      "id": "H3-s02",
+      "stelling": "Bij de suprahyoïdale spieren kunnen origo en insertio van rol wisselen naargelang wat gefixeerd is.",
+      "waar": true,
+      "uitleg": "Het hyoïd vrij: hyoïd omhoog; hyoïd gefixeerd: mandibula omlaag.",
+      "bron": "H3 › Opbouw en contractie",
+      "callout": "letop"
+    },
+    {
+      "id": "H3-s03",
+      "stelling": "De m. pterygoideus lateralis is een suprahyoïdale spier.",
+      "waar": false,
+      "uitleg": "Het is een kaakspier die de mond opent, maar geen suprahyoïdale spier.",
+      "bron": "H3 › Spieren die de onderkaak bewegen: overzicht",
+      "callout": "letop"
+    },
+    {
+      "id": "H3-s04",
+      "stelling": "De m. stylohyoideus draagt bij tot de mondopening.",
+      "waar": false,
+      "uitleg": "De stylohyoideus is wel suprahyoïdaal, maar draagt nooit bij tot de mondopening.",
+      "bron": "H3 › Spieren die de onderkaak bewegen: overzicht",
+      "callout": "letop"
+    },
+    {
+      "id": "H3-s05",
+      "stelling": "De voorste vezels van de m. temporalis lopen horizontaal.",
+      "waar": false,
+      "uitleg": "Voorste vezels = verticaal = optillen; achterste vezels = horizontaal = retrusie.",
+      "bron": "H3 › M. temporalis",
+      "callout": "letop"
+    },
+    {
+      "id": "H3-s06",
+      "stelling": "De achterste vezels van de m. temporalis zorgen voor retrusie van de onderkaak.",
+      "waar": true,
+      "uitleg": "Achterste = horizontaal = retrusie.",
+      "bron": "H3 › M. temporalis",
+      "callout": "letop"
+    },
+    {
+      "id": "H3-s07",
+      "stelling": "Unilaterale contractie van de rechter m. pterygoideus lateralis brengt de kin naar links.",
+      "waar": true,
+      "uitleg": "Hij trekt de rechter condylus naar voor; de kaak gaat naar de andere kant.",
+      "bron": "H3 › M. pterygoideus lateralis",
+      "callout": "ezelsbruggetje"
+    },
+    {
+      "id": "H3-s08",
+      "stelling": "Unilaterale contractie van de m. temporalis brengt de kaak naar de andere kant.",
+      "waar": false,
+      "uitleg": "Bij de temporalis is het omgekeerd dan bij de pterygoideus lateralis: de kaak gaat naar dezelfde kant.",
+      "bron": "H3 › M. pterygoideus lateralis",
+      "callout": "ezelsbruggetje"
+    },
+    {
+      "id": "H3-s09",
+      "stelling": "De m. pterygoideus medialis loopt verticaal en helpt de mond sluiten.",
+      "waar": true,
+      "uitleg": "Mediaal = rechtop zoals de masseter, waarvan hij het spiegelbeeld is; sluit de mond.",
+      "bron": "H3 › M. pterygoideus medialis",
+      "callout": "ezelsbruggetje"
+    },
+    {
+      "id": "H3-s10",
+      "stelling": "De m. pterygoideus lateralis loopt verticaal en sluit de mond.",
+      "waar": false,
+      "uitleg": "Lateraal = Liggend (horizontaal) en Laat de mond open.",
+      "bron": "H3 › M. pterygoideus medialis",
+      "callout": "ezelsbruggetje"
+    },
+    {
+      "id": "H3-s11",
+      "stelling": "De venter anterior van de m. digastricus wordt door de n. facialis geïnnerveerd.",
+      "waar": false,
+      "uitleg": "Voorbuik: trigeminus (n. mylohyoideus); achterbuik: facialis.",
+      "bron": "H3 › M. digastricus",
+      "callout": "ezelsbruggetje"
+    },
+    {
+      "id": "H3-s12",
+      "stelling": "De venter posterior van de m. digastricus wordt door de n. facialis geïnnerveerd.",
+      "waar": true,
+      "uitleg": "De achterbuik hoort bij het oor/mastoïd: facialis, net als de stylohyoideus.",
+      "bron": "H3 › M. digastricus",
+      "callout": "ezelsbruggetje"
+    },
+    {
+      "id": "H3-s13",
+      "stelling": "Om de kin naar rechts te brengen, glijdt de linker condylus naar voor door de linker m. pterygoideus lateralis.",
+      "waar": true,
+      "uitleg": "De rechter condylus draait ter plaatse; de rechter temporalis houdt hem achteraan.",
+      "bron": "H3 › Kaakbewegingen: welke spieren werken samen?",
+      "callout": "letop"
+    },
+    {
+      "id": "H3-s14",
+      "stelling": "Om de kin naar rechts te brengen, trekt vooral de rechter m. pterygoideus lateralis.",
+      "waar": false,
+      "uitleg": "Mechanisch: de linker pterygoideus lateralis brengt de kin naar rechts; de dia's ('langs de kant van rotatie') zijn hier misleidend.",
+      "bron": "H3 › Kaakbewegingen: welke spieren werken samen?",
+      "callout": "letop"
+    },
+    {
+      "id": "H3-s15",
+      "stelling": "De horizontale voorste vezels van de m. temporalis zorgen voor translatie bij het sluiten.",
+      "waar": false,
+      "uitleg": "Fout in cursus en dia: de voorste vezels lopen verticaal, de achterste horizontaal.",
+      "bron": "H3 › M. temporalis",
+      "callout": "cursusfout"
+    }
+  ]
+}

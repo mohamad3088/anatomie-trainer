@@ -37,7 +37,7 @@ export type VakInfo = {
   /** startpagina van het vak */
   basis: string;
   uitleg: string;
-  /** alleen vermeld voor vakken buiten de eerste bachelor */
+  /** alleen vermeld voor vakken buiten de eerste bachelor geneeskunde; een waarde uit JAREN */
   jaar?: string;
   sessie: string;
   paginas: Pagina[];
@@ -241,9 +241,31 @@ export const VAKKEN: VakInfo[] = [
       rapport("/spijs/rapport"),
     ],
   },
+  {
+    id: "ontleedkunde-thk", naam: "Ontleedkunde", kort: "Ontleedkunde", icon: "Skull", basis: "/thk-ontleed", sessie: "/thk-ontleed/sessie", jaar: "1e bachelor THK",
+    uitleg: "Osteologie, spieren, vaten en zenuwen: relaties en benoemen",
+    paginas: [
+      start("/thk-ontleed"),
+      lezen("/thk-ontleed"), groteLijn("/thk-ontleed"),
+      { to: "/thk-ontleed/structuren", label: "Structuren", icon: "ListTree", groep: "leren" },
+      oefenen("/thk-ontleed/oefenen"),
+      { to: "/thk-ontleed/flashcards", label: "Flashcards", icon: "Layers", groep: "oefenen" },
+      { to: "/thk-ontleed/benoemen", label: "Benoem op beeld", icon: "Image", groep: "oefenen" },
+      { to: "/thk-ontleed/foramina", label: "Foramenkaart", icon: "Crosshair", groep: "oefenen" },
+      { to: "/thk-ontleed/routes", label: "Routepuzzels", icon: "Waypoints", groep: "oefenen" },
+      { to: "/thk-ontleed/innervatie", label: "Innervatie sorteren", icon: "Split", groep: "oefenen" },
+      { to: "/thk-ontleed/spierlogica", label: "Spierlogica", icon: "BicepsFlexed", groep: "oefenen" },
+      { to: "/thk-ontleed/detective", label: "Wervel- en botdetective", icon: "Bone", groep: "oefenen" },
+      { to: "/thk-ontleed/strikvragen", label: "Strikvragen", icon: "TriangleAlert", groep: "oefenen" },
+      examen("/thk-ontleed/examen"),
+      { to: "/thk-ontleed/oud", label: "Oude examenvragen", icon: "Archive", groep: "examen" },
+      rapport("/thk-ontleed/rapport"),
+    ],
+  },
 ];
 
-export const JAREN = ["1e bachelor", "2e bachelor", "3e bachelor"];
+/** De groepen op "Mijn vakken" en in de zijbalk. Tandheelkunde (THK) is een aparte groep, los van de geneeskundejaren. */
+export const JAREN = ["1e bachelor", "2e bachelor", "3e bachelor", "1e bachelor THK"];
 export const jaarVan = (v: VakInfo) => v.jaar ?? "1e bachelor";
 export const vakInfo = (id: Vak) => VAKKEN.find((v) => v.id === id)!;
 
