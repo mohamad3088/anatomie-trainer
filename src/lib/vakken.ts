@@ -10,7 +10,7 @@ import { maakAdemVraag } from "../vakken/adem/kaarten";
 import { maakBiostatVraag } from "../vakken/biostatistiek/kaarten";
 import { maakOncoVraag } from "../vakken/oncologie/kaarten";
 
-export type Vak = "anatomie" | "anatomie2" | "biochemie" | "celbiologie" | "histologie" | "psychologie" | "nefro" | "adem" | "biostatistiek" | "oncologie" | "epidemiologie" | "zorgtraject" | "spijs";
+export type Vak = "anatomie" | "anatomie2" | "biochemie" | "celbiologie" | "histologie" | "psychologie" | "nefro" | "adem" | "biostatistiek" | "oncologie" | "epidemiologie" | "zorgtraject" | "spijs" | "biologie-thk";
 
 export const BIO_PREFIX = "bc:";
 export const isBioKaart = (id: string) => id.startsWith(BIO_PREFIX);
@@ -34,13 +34,18 @@ export const ZORG_PREFIX = "zt:";
 export const isZorgKaart = (id: string) => id.startsWith(ZORG_PREFIX);
 export const SPIJS_PREFIX = "sp:";
 export const isSpijsKaart = (id: string) => id.startsWith(SPIJS_PREFIX);
-export const vakVan = (id: string): Vak => (isSpijsKaart(id) ? "spijs" : isZorgKaart(id) ? "zorgtraject" : isEpiKaart(id) ? "epidemiologie" : isOncoKaart(id) ? "oncologie" : isBiostatKaart(id) ? "biostatistiek" : isAdemKaart(id) ? "adem" : isNefroKaart(id) ? "nefro" : isBioKaart(id) ? "biochemie" : isCelKaart(id) ? "celbiologie" : isHistoKaart(id) ? "histologie" : isPsyKaart(id) ? "psychologie" : "anatomie");
+/** Biologie (1e bachelor tandheelkunde): alle kaarten beginnen met "bt:". */
+export const THKBIO_PREFIX = "bt:";
+export const isThkBioKaart = (id: string) => id.startsWith(THKBIO_PREFIX);
+export const vakVan = (id: string): Vak => (isThkBioKaart(id) ? "biologie-thk" : isSpijsKaart(id) ? "spijs" : isZorgKaart(id) ? "zorgtraject" : isEpiKaart(id) ? "epidemiologie" : isOncoKaart(id) ? "oncologie" : isBiostatKaart(id) ? "biostatistiek" : isAdemKaart(id) ? "adem" : isNefroKaart(id) ? "nefro" : isBioKaart(id) ? "biochemie" : isCelKaart(id) ? "celbiologie" : isHistoKaart(id) ? "histologie" : isPsyKaart(id) ? "psychologie" : "anatomie");
 
 export const isNefroExamen = (e: { config: unknown }) => (e.config as { vak?: string } | null)?.vak === "nefro";
 
 export const isAdemExamen = (e: { config: unknown }) => (e.config as { vak?: string } | null)?.vak === "adem";
 
 export const isZorgExamen = (e: { config: unknown }) => (e.config as { vak?: string } | null)?.vak === "zorgtraject";
+
+export const isThkBioExamen = (e: { config: unknown }) => (e.config as { vak?: string } | null)?.vak === "biologie-thk";
 
 export const isSpijsExamen = (e: { config: unknown }) => (e.config as { vak?: string } | null)?.vak === "spijs";
 

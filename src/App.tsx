@@ -139,6 +139,18 @@ const SpijsBeslissen = lazy(() => import("./vakken/spijs/paginas/Beslissen"));
 const SpijsMatrix = lazy(() => import("./vakken/spijs/paginas/Matrix"));
 const SpijsProefexamen = lazy(() => import("./vakken/spijs/paginas/Proefexamen"));
 const SpijsRapport = lazy(() => import("./vakken/spijs/paginas/Rapport"));
+// Biologie THK (1e bachelor tandheelkunde) wordt pas geladen als je het vak opent
+const ThkBioStart = lazy(() => import("./vakken/biologie-thk/paginas/Start"));
+const ThkBioSessie = lazy(() => import("./vakken/biologie-thk/paginas/Sessie"));
+const ThkBioInhoud = lazy(() => import("./vakken/biologie-thk/paginas/Lezen").then((m) => ({ default: m.Inhoudstafel })));
+const ThkBioLeesSectie = lazy(() => import("./vakken/biologie-thk/paginas/Lezen").then((m) => ({ default: m.LeesSectie })));
+const ThkBioGroteLijn = lazy(() => import("./vakken/biologie-thk/paginas/Lezen").then((m) => ({ default: m.GroteLijn })));
+const ThkBioVergelijken = lazy(() => import("./vakken/biologie-thk/paginas/Vergelijken"));
+const ThkBioBinnenkort = lazy(() => import("./vakken/biologie-thk/paginas/Binnenkort"));
+const ThkBioOefenen = lazy(() => import("./vakken/biologie-thk/paginas/Oefenen"));
+const ThkBioOud = lazy(() => import("./vakken/biologie-thk/paginas/Oud"));
+const ThkBioBegrippen = lazy(() => import("./vakken/biologie-thk/paginas/Begrippen"));
+const ThkBioWatAls = lazy(() => import("./vakken/biologie-thk/paginas/WatAls"));
 import OudExamenAnalysePage from "./pages/OudExamenAnalysePage";
 import LoginPage from "./pages/LoginPage";
 
@@ -256,6 +268,18 @@ export default function App() {
           <Route path="/spijs/matrix" element={epi(<SpijsMatrix />)} />
           <Route path="/spijs/proefexamen" element={epi(<SpijsProefexamen />)} />
           <Route path="/spijs/rapport" element={epi(<SpijsRapport />)} />
+          <Route path="/thk-bio" element={epi(<ThkBioStart />)} />
+          <Route path="/thk-bio/sessie" element={epi(<ThkBioSessie />)} />
+          <Route path="/thk-bio/lezen" element={epi(<ThkBioInhoud />)} />
+          <Route path="/thk-bio/lezen/:sectie" element={epi(<ThkBioLeesSectie />)} />
+          <Route path="/thk-bio/grote-lijn" element={epi(<ThkBioGroteLijn />)} />
+          <Route path="/thk-bio/vergelijken" element={epi(<ThkBioVergelijken />)} />
+          <Route path="/thk-bio/oefenen" element={epi(<ThkBioOefenen />)} />
+          <Route path="/thk-bio/begrippen" element={epi(<ThkBioBegrippen />)} />
+          <Route path="/thk-bio/wat-als" element={epi(<ThkBioWatAls />)} />
+          <Route path="/thk-bio/examen" element={epi(<ThkBioBinnenkort titel="Proefexamen" wat="20 meerkeuzevragen in 45 minuten met giscorrectie, samengesteld volgens de oude examens (verdeling en vorm zijn een schatting)." />)} />
+          <Route path="/thk-bio/oud" element={epi(<ThkBioOud />)} />
+          <Route path="/thk-bio/rapport" element={epi(<ThkBioBinnenkort titel="Rapport" wat="Je sterke en zwakke punten per hoofdstuk en per soort vraag, zodra je vragen beantwoordt." />)} />
           <Route path="/onco" element={<OncoStart />} />
           <Route path="/onco/sessie" element={<OncoSessie />} />
           <Route path="/onco/lezen" element={<OncoInhoud />} />

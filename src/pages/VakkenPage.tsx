@@ -24,6 +24,8 @@ import { useBiostatInstellingen } from "../vakken/biostatistiek/opslag";
 import { db } from "../lib/db";
 import { useEpiInstellingen } from "../vakken/epidemiologie/opslag";
 import { useSpijsInstellingen } from "../vakken/spijs/opslag";
+import { useLeesStatus as useThkBioLees, useThkBioInstellingen } from "../vakken/biologie-thk/opslag";
+import { LEERSTOF as THKBIO_LEERSTOF } from "../vakken/biologie-thk/inhoud";
 import { binnenSelectie as ademSelectie, planAdem, useAdemInstellingen } from "../vakken/adem/opslag";
 import { ONCO_SPECS } from "../vakken/oncologie/kaarten";
 import { binnenSelectie as oncoSelectie, planOnco, useOncoInstellingen, leesOudVak } from "../vakken/oncologie/opslag";
@@ -190,6 +192,19 @@ function useSpijs(): Stand {
   }, [klaar, instKlaar, kaarten, inst, data]);
 }
 
+/** Biologie THK: zolang de vragenbank er niet is, telt de voortgang in gelezen secties (begrepen = gestart). */
+function useThkBio(): Stand {
+  const [inst, , instKlaar] = useThkBioInstellingen();
+  const [gelezen, , leesKlaar] = useThkBioLees();
+  return useMemo(() => {
+    if (!instKlaar || !leesKlaar) return null;
+    const ids = THKBIO_LEERSTOF.flatMap((h) => h.secties.map((s) => s.id));
+    const begrepen = ids.filter((id) => gelezen[id]?.begrepen);
+    const uit = stand(Math.min(5, ids.length - begrepen.length), ids, begrepen, inst.examendatum, inst.startdatum)!;
+    return inst.examendatum ? uit : { ...uit, dagen: null };
+  }, [instKlaar, leesKlaar, inst, gelezen]);
+}
+
 function useNefro(): Stand {
   const { kaarten, map, klaar } = useKaarten(0, "nefro");
   const [inst, , instKlaar] = useNefroInstellingen();
@@ -209,7 +224,7 @@ function useAnatomie2(): Stand {
 }
 
 /** Een nieuw vak moet hier zijn stand aanleveren; TypeScript dwingt dat af. */
-const STAND: Record<Vak, () => Stand> = { anatomie: useAnatomie, anatomie2: useAnatomie2, biochemie: useBio, celbiologie: useCel, histologie: useHisto, psychologie: usePsy, nefro: useNefro, adem: useAdem, biostatistiek: useBiostat, oncologie: useOnco, epidemiologie: useEpi, zorgtraject: useZorg, spijs: useSpijs };
+const STAND: Record<Vak, () => Stand> = { anatomie: useAnatomie, anatomie2: useAnatomie2, biochemie: useBio, celbiologie: useCel, histologie: useHisto, psychologie: usePsy, nefro: useNefro, adem: useAdem, biostatistiek: useBiostat, oncologie: useOnco, epidemiologie: useEpi, zorgtraject: useZorg, spijs: useSpijs, "biologie-thk": useThkBio };
 
 function VakKaart({ vak }: { vak: VakInfo }) {
   const useStand = STAND[vak.id];

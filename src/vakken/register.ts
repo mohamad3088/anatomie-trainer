@@ -241,9 +241,26 @@ export const VAKKEN: VakInfo[] = [
       rapport("/spijs/rapport"),
     ],
   },
+  {
+    id: "biologie-thk", naam: "Biologie", kort: "Biologie", icon: "Leaf", basis: "/thk-bio", sessie: "/thk-bio/sessie", jaar: "1e bachelor THK",
+    uitleg: "Van molecule tot organisme: fysiologie, stamcellen en afweer",
+    paginas: [
+      start("/thk-bio"),
+      lezen("/thk-bio"), groteLijn("/thk-bio"),
+      { to: "/thk-bio/vergelijken", label: "Vergelijken", icon: "Scale", groep: "leren" },
+      { to: "/thk-bio/wat-als", label: "Wat als?", icon: "Network", groep: "leren" },
+      oefenen("/thk-bio/oefenen"),
+      { to: "/thk-bio/begrippen", label: "Begrippen", icon: "Layers", groep: "oefenen" },
+      { to: "/thk-bio/oefenen?tand=1", label: "Tandarts", icon: "Stethoscope", groep: "oefenen", alleenStart: true },
+      examen("/thk-bio/examen"),
+      { to: "/thk-bio/oud", label: "Oude vragen", icon: "Archive", groep: "examen" },
+      rapport("/thk-bio/rapport"),
+    ],
+  },
 ];
 
-export const JAREN = ["1e bachelor", "2e bachelor", "3e bachelor"];
+/** De groepen op "Mijn vakken" en in de zijbalk. Tandheelkunde (THK) is een aparte groep, los van de geneeskundejaren. */
+export const JAREN = ["1e bachelor", "2e bachelor", "3e bachelor", "1e bachelor THK"];
 export const jaarVan = (v: VakInfo) => v.jaar ?? "1e bachelor";
 export const vakInfo = (id: Vak) => VAKKEN.find((v) => v.id === id)!;
 
