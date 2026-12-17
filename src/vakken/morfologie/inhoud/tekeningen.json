@@ -1,0 +1,1472 @@
+[
+ {
+  "tand": "t11",
+  "bestand": "TOL_11.jpg",
+  "breedte": 1400,
+  "hoogte": 603,
+  "kaders": [
+   {
+    "aanzicht": "V",
+    "x": 0.0668,
+    "y": 0.2023,
+    "w": 0.1171,
+    "h": 0.7645
+   },
+   {
+    "aanzicht": "L",
+    "x": 0.3132,
+    "y": 0.2023,
+    "w": 0.1164,
+    "h": 0.7645
+   },
+   {
+    "aanzicht": "M",
+    "x": 0.5979,
+    "y": 0.2023,
+    "w": 0.0964,
+    "h": 0.7645
+   },
+   {
+    "aanzicht": "O",
+    "x": 0.8657,
+    "y": 0.3715,
+    "w": 0.1172,
+    "h": 0.2235
+   }
+  ],
+  "grens": [
+   {
+    "aanzicht": "V",
+    "y": 0.6285
+   },
+   {
+    "aanzicht": "L",
+    "y": 0.6285
+   },
+   {
+    "aanzicht": "M",
+    "y": 0.6285
+   }
+  ],
+  "punten": [
+   {
+    "id": "cm",
+    "label": "mesiaal contactpunt",
+    "aanzicht": "V",
+    "x": 0.183,
+    "y": 0.92,
+    "bron": "tekening prof (TOL_11.jpg): label 'cm' op de tekening (= mesiaal contactpunt)"
+   },
+   {
+    "id": "cd",
+    "label": "distaal contactpunt",
+    "aanzicht": "V",
+    "x": 0.066,
+    "y": 0.88,
+    "bron": "tekening prof (TOL_11.jpg): label 'cd' op de tekening (= distaal contactpunt)"
+   },
+   {
+    "id": "cv",
+    "label": "grootste contour vestibulair",
+    "aanzicht": "M",
+    "x": 0.599,
+    "y": 0.675,
+    "bron": "tekening prof (TOL_11.jpg): label 'cv' op de tekening (= grootste contour vestibulair)"
+   },
+   {
+    "id": "cl",
+    "label": "grootste contour palatinaal",
+    "aanzicht": "M",
+    "x": 0.692,
+    "y": 0.695,
+    "bron": "tekening prof (TOL_11.jpg): label 'cl' op de tekening (= grootste contour linguaal/palatinaal)"
+   },
+   {
+    "id": "cingulum",
+    "label": "cingulum",
+    "aanzicht": "L",
+    "x": 0.371,
+    "y": 0.705,
+    "bron": "tekening prof (TOL_11.jpg): tekening: boog van het cingulum boven de linguale fossa (L-aanzicht)"
+   },
+   {
+    "id": "snijrand",
+    "label": "snijrand",
+    "aanzicht": "M",
+    "x": 0.645,
+    "y": 0.962,
+    "bron": "tekening prof (TOL_11.jpg): tekening: incisale punt in het M-aanzicht"
+   },
+   {
+    "id": "apex",
+    "label": "wortelapex",
+    "aanzicht": "V",
+    "x": 0.121,
+    "y": 0.205,
+    "bron": "tekening prof (TOL_11.jpg): paarse stip op de tekening"
+   }
+  ]
+ },
+ {
+  "tand": "t12",
+  "bestand": "TOL_12.jpg",
+  "breedte": 1400,
+  "hoogte": 576,
+  "kaders": [
+   {
+    "aanzicht": "V",
+    "x": 0.0789,
+    "y": 0.2083,
+    "w": 0.0879,
+    "h": 0.7535
+   },
+   {
+    "aanzicht": "L",
+    "x": 0.3282,
+    "y": 0.2083,
+    "w": 0.0879,
+    "h": 0.7535
+   },
+   {
+    "aanzicht": "M",
+    "x": 0.6071,
+    "y": 0.2083,
+    "w": 0.0829,
+    "h": 0.7535
+   },
+   {
+    "aanzicht": "O",
+    "x": 0.88,
+    "y": 0.38,
+    "w": 0.088,
+    "h": 0.205
+   }
+  ],
+  "grens": [
+   {
+    "aanzicht": "V",
+    "y": 0.6606
+   },
+   {
+    "aanzicht": "L",
+    "y": 0.6606
+   },
+   {
+    "aanzicht": "M",
+    "y": 0.6693
+   }
+  ],
+  "punten": [
+   {
+    "id": "cm",
+    "label": "mesiaal contactpunt",
+    "aanzicht": "V",
+    "x": 0.168,
+    "y": 0.908,
+    "bron": "tekening prof (TOL_12.jpg): label 'cm' op de tekening (= mesiaal contactpunt)"
+   },
+   {
+    "id": "cd",
+    "label": "distaal contactpunt",
+    "aanzicht": "V",
+    "x": 0.079,
+    "y": 0.887,
+    "bron": "tekening prof (TOL_12.jpg): label 'cd' op de tekening (= distaal contactpunt)"
+   },
+   {
+    "id": "cv",
+    "label": "grootste contour vestibulair",
+    "aanzicht": "M",
+    "x": 0.608,
+    "y": 0.73,
+    "bron": "tekening prof (TOL_12.jpg): label 'cv' op de tekening (= grootste contour vestibulair)"
+   },
+   {
+    "id": "cl",
+    "label": "grootste contour palatinaal",
+    "aanzicht": "M",
+    "x": 0.691,
+    "y": 0.721,
+    "bron": "tekening prof (TOL_12.jpg): label 'cl' op de tekening (= grootste contour linguaal/palatinaal)"
+   },
+   {
+    "id": "linguale-put",
+    "label": "linguale put",
+    "aanzicht": "L",
+    "x": 0.372,
+    "y": 0.765,
+    "bron": "tekening prof (TOL_12.jpg): tekening: put waar de groeven boven het cingulum samenkomen (L-aanzicht)"
+   },
+   {
+    "id": "snijrand",
+    "label": "snijrand",
+    "aanzicht": "M",
+    "x": 0.646,
+    "y": 0.958,
+    "bron": "tekening prof (TOL_12.jpg): paarse stip op de tekening"
+   },
+   {
+    "id": "apex",
+    "label": "wortelapex",
+    "aanzicht": "V",
+    "x": 0.11,
+    "y": 0.213,
+    "bron": "tekening prof (TOL_12.jpg): paarse stip op de tekening"
+   }
+  ]
+ },
+ {
+  "tand": "t13",
+  "bestand": "TOL_13.jpg",
+  "breedte": 1400,
+  "hoogte": 736,
+  "kaders": [
+   {
+    "aanzicht": "V",
+    "x": 0.0761,
+    "y": 0.1576,
+    "w": 0.0978,
+    "h": 0.6685
+   },
+   {
+    "aanzicht": "L",
+    "x": 0.3182,
+    "y": 0.1576,
+    "w": 0.0979,
+    "h": 0.6685
+   },
+   {
+    "aanzicht": "M",
+    "x": 0.5893,
+    "y": 0.1576,
+    "w": 0.1043,
+    "h": 0.6685
+   },
+   {
+    "aanzicht": "O",
+    "x": 0.845,
+    "y": 0.448,
+    "w": 0.099,
+    "h": 0.2
+   }
+  ],
+  "grens": [
+   {
+    "aanzicht": "V",
+    "y": 0.5652
+   },
+   {
+    "aanzicht": "L",
+    "y": 0.5652
+   },
+   {
+    "aanzicht": "M",
+    "y": 0.5652
+   }
+  ],
+  "punten": [
+   {
+    "id": "cm",
+    "label": "mesiaal contactpunt",
+    "aanzicht": "V",
+    "x": 0.175,
+    "y": 0.771,
+    "bron": "tekening prof (TOL_13.jpg): label 'cm' op de tekening (= mesiaal contactpunt)"
+   },
+   {
+    "id": "cd",
+    "label": "distaal contactpunt",
+    "aanzicht": "V",
+    "x": 0.075,
+    "y": 0.734,
+    "bron": "tekening prof (TOL_13.jpg): label 'cd' op de tekening (= distaal contactpunt)"
+   },
+   {
+    "id": "cuspidetop",
+    "label": "cuspidetop",
+    "aanzicht": "V",
+    "x": 0.129,
+    "y": 0.826,
+    "bron": "tekening prof (TOL_13.jpg): paarse stip op de tekening"
+   },
+   {
+    "id": "cv",
+    "label": "grootste contour vestibulair",
+    "aanzicht": "M",
+    "x": 0.59,
+    "y": 0.625,
+    "bron": "tekening prof (TOL_13.jpg): label 'cv' op de tekening (= grootste contour vestibulair)"
+   },
+   {
+    "id": "cl",
+    "label": "grootste contour palatinaal",
+    "aanzicht": "M",
+    "x": 0.694,
+    "y": 0.619,
+    "bron": "tekening prof (TOL_13.jpg): label 'cp' op de tekening (= grootste contour palatinaal)"
+   },
+   {
+    "id": "cingulum",
+    "label": "cingulum",
+    "aanzicht": "O",
+    "x": 0.896,
+    "y": 0.646,
+    "bron": "tekening prof (TOL_13.jpg): label 'cingulum centraal' op de tekening (O-aanzicht)"
+   }
+  ]
+ },
+ {
+  "tand": "t14",
+  "bestand": "TOL_14.jpg",
+  "breedte": 1400,
+  "hoogte": 610,
+  "kaders": [
+   {
+    "aanzicht": "V",
+    "x": 0.0796,
+    "y": 0.2,
+    "w": 0.0965,
+    "h": 0.6852
+   },
+   {
+    "aanzicht": "L",
+    "x": 0.3339,
+    "y": 0.2,
+    "w": 0.0965,
+    "h": 0.6852
+   },
+   {
+    "aanzicht": "M",
+    "x": 0.6186,
+    "y": 0.2,
+    "w": 0.1257,
+    "h": 0.6852
+   },
+   {
+    "aanzicht": "O",
+    "x": 0.8771,
+    "y": 0.4697,
+    "w": 0.1061,
+    "h": 0.2877
+   }
+  ],
+  "grens": [
+   {
+    "aanzicht": "V",
+    "y": 0.6139
+   },
+   {
+    "aanzicht": "L",
+    "y": 0.6139
+   },
+   {
+    "aanzicht": "M",
+    "y": 0.6139
+   }
+  ],
+  "punten": [
+   {
+    "id": "cm",
+    "label": "mesiaal contactpunt",
+    "aanzicht": "V",
+    "x": 0.176,
+    "y": 0.822,
+    "bron": "tekening prof (TOL_14.jpg): label 'cm' op de tekening (= mesiaal contactpunt)"
+   },
+   {
+    "id": "cd",
+    "label": "distaal contactpunt",
+    "aanzicht": "V",
+    "x": 0.079,
+    "y": 0.805,
+    "bron": "tekening prof (TOL_14.jpg): label 'cd' op de tekening (= distaal contactpunt)"
+   },
+   {
+    "id": "cuspidetop",
+    "label": "vestibulaire cuspidetop",
+    "aanzicht": "V",
+    "x": 0.127,
+    "y": 0.884,
+    "bron": "tekening prof (TOL_14.jpg): stip op de tekening"
+   },
+   {
+    "id": "cv",
+    "label": "grootste contour vestibulair",
+    "aanzicht": "M",
+    "x": 0.619,
+    "y": 0.68,
+    "bron": "tekening prof (TOL_14.jpg): label 'cv' op de tekening (= grootste contour vestibulair)"
+   },
+   {
+    "id": "cl",
+    "label": "grootste contour palatinaal",
+    "aanzicht": "M",
+    "x": 0.744,
+    "y": 0.74,
+    "bron": "tekening prof (TOL_14.jpg): label 'cp' op de tekening (= grootste contour palatinaal)"
+   },
+   {
+    "id": "mes-marg-groeve",
+    "label": "mesiale marginale groeve",
+    "aanzicht": "M",
+    "x": 0.68,
+    "y": 0.815,
+    "bron": "tekening prof (TOL_14.jpg): tekening: groen streepje door de mesiale marginale kam (M-aanzicht)"
+   },
+   {
+    "id": "mes-concaviteit",
+    "label": "mesiale concaviteit",
+    "aanzicht": "M",
+    "x": 0.684,
+    "y": 0.6,
+    "straal": 0.03,
+    "bron": "tekening prof (TOL_14.jpg): label 'concaviteit' op de tekening (M-aanzicht, kroonhals)"
+   }
+  ]
+ },
+ {
+  "tand": "t15",
+  "bestand": "TOL_15.jpg",
+  "breedte": 1400,
+  "hoogte": 575,
+  "kaders": [
+   {
+    "aanzicht": "V",
+    "x": 0.0754,
+    "y": 0.1983,
+    "w": 0.0842,
+    "h": 0.6774
+   },
+   {
+    "aanzicht": "L",
+    "x": 0.3146,
+    "y": 0.1983,
+    "w": 0.0836,
+    "h": 0.6774
+   },
+   {
+    "aanzicht": "M",
+    "x": 0.5814,
+    "y": 0.1983,
+    "w": 0.1161,
+    "h": 0.6774
+   },
+   {
+    "aanzicht": "O",
+    "x": 0.842,
+    "y": 0.515,
+    "w": 0.093,
+    "h": 0.2798
+   }
+  ],
+  "grens": [
+   {
+    "aanzicht": "V",
+    "y": 0.6348
+   },
+   {
+    "aanzicht": "L",
+    "y": 0.6348
+   },
+   {
+    "aanzicht": "M",
+    "y": 0.6348
+   }
+  ],
+  "punten": [
+   {
+    "id": "cm",
+    "label": "mesiaal contactpunt",
+    "aanzicht": "V",
+    "x": 0.16,
+    "y": 0.811,
+    "bron": "tekening prof (TOL_15.jpg): label 'cm' op de tekening (= mesiaal contactpunt)"
+   },
+   {
+    "id": "cd",
+    "label": "distaal contactpunt",
+    "aanzicht": "V",
+    "x": 0.075,
+    "y": 0.797,
+    "bron": "tekening prof (TOL_15.jpg): label 'cd' op de tekening (= distaal contactpunt)"
+   },
+   {
+    "id": "cuspidetop",
+    "label": "vestibulaire cuspidetop",
+    "aanzicht": "V",
+    "x": 0.119,
+    "y": 0.871,
+    "bron": "tekening prof (TOL_15.jpg): paarse stip op de tekening"
+   },
+   {
+    "id": "cv",
+    "label": "grootste contour vestibulair",
+    "aanzicht": "M",
+    "x": 0.582,
+    "y": 0.703,
+    "bron": "tekening prof (TOL_15.jpg): label 'cv' op de tekening (= grootste contour vestibulair)"
+   },
+   {
+    "id": "cl",
+    "label": "grootste contour palatinaal",
+    "aanzicht": "M",
+    "x": 0.696,
+    "y": 0.75,
+    "bron": "tekening prof (TOL_15.jpg): label 'cl' op de tekening (= grootste contour linguaal/palatinaal)"
+   },
+   {
+    "id": "p-cuspide",
+    "label": "palatinale cuspidetop",
+    "aanzicht": "M",
+    "x": 0.668,
+    "y": 0.865,
+    "bron": "tekening prof (TOL_15.jpg): paarse stip op de tekening (M-aanzicht)"
+   },
+   {
+    "id": "transv-kam",
+    "label": "transversale kam",
+    "aanzicht": "O",
+    "x": 0.893,
+    "y": 0.65,
+    "straal": 0.03,
+    "bron": "tekening prof (TOL_15.jpg): label 'transversale kam' op de tekening (oranje, O-aanzicht)"
+   }
+  ]
+ },
+ {
+  "tand": "t16",
+  "bestand": "TOL_16.jpg",
+  "breedte": 1400,
+  "hoogte": 769,
+  "kaders": [
+   {
+    "aanzicht": "V",
+    "x": 0.0768,
+    "y": 0.3446,
+    "w": 0.1343,
+    "h": 0.5
+   },
+   {
+    "aanzicht": "L",
+    "x": 0.3196,
+    "y": 0.3446,
+    "w": 0.134,
+    "h": 0.5
+   },
+   {
+    "aanzicht": "M",
+    "x": 0.5907,
+    "y": 0.3446,
+    "w": 0.1493,
+    "h": 0.5
+   },
+   {
+    "aanzicht": "O",
+    "x": 0.846,
+    "y": 0.472,
+    "w": 0.135,
+    "h": 0.27
+   }
+  ],
+  "grens": [
+   {
+    "aanzicht": "V",
+    "y": 0.6603
+   },
+   {
+    "aanzicht": "L",
+    "y": 0.6603
+   },
+   {
+    "aanzicht": "M",
+    "y": 0.6603
+   }
+  ],
+  "punten": [
+   {
+    "id": "cm",
+    "label": "mesiaal contactpunt",
+    "aanzicht": "V",
+    "x": 0.211,
+    "y": 0.808,
+    "bron": "tekening prof (TOL_16.jpg): label 'cm' op de tekening (= mesiaal contactpunt)"
+   },
+   {
+    "id": "cd",
+    "label": "distaal contactpunt",
+    "aanzicht": "V",
+    "x": 0.078,
+    "y": 0.787,
+    "bron": "tekening prof (TOL_16.jpg): label 'cd' op de tekening (= distaal contactpunt)"
+   },
+   {
+    "id": "cv",
+    "label": "grootste contour vestibulair",
+    "aanzicht": "M",
+    "x": 0.592,
+    "y": 0.712,
+    "bron": "tekening prof (TOL_16.jpg): label 'cv' op de tekening (= grootste contour vestibulair)"
+   },
+   {
+    "id": "cl",
+    "label": "grootste contour palatinaal",
+    "aanzicht": "M",
+    "x": 0.74,
+    "y": 0.765,
+    "bron": "tekening prof (TOL_16.jpg): label 'cp' op de tekening (= grootste contour palatinaal)"
+   },
+   {
+    "id": "carabelli",
+    "label": "knobbel van Carabelli",
+    "aanzicht": "L",
+    "x": 0.345,
+    "y": 0.795,
+    "straal": 0.03,
+    "bron": "tekening prof (TOL_16.jpg): tekening + notitie 'knobbel v. Carabelli' (L-aanzicht, mesiopalatinaal)"
+   },
+   {
+    "id": "schuine-kam",
+    "label": "schuine kam",
+    "aanzicht": "O",
+    "x": 0.907,
+    "y": 0.655,
+    "straal": 0.035,
+    "bron": "tekening prof (TOL_16.jpg): notitie 'schuine kam'; oranje kam van MP naar DV (O-aanzicht)"
+   },
+   {
+    "id": "centrale-fossa",
+    "label": "centrale fossa",
+    "aanzicht": "O",
+    "x": 0.92,
+    "y": 0.595,
+    "bron": "tekening prof (TOL_16.jpg): tekening: kruising van de groene groeven mesiaal van de schuine kam"
+   }
+  ]
+ },
+ {
+  "tand": "t17",
+  "bestand": "TOL_17.jpg",
+  "breedte": 1400,
+  "hoogte": 705,
+  "kaders": [
+   {
+    "aanzicht": "V",
+    "x": 0.0761,
+    "y": 0.3277,
+    "w": 0.1257,
+    "h": 0.539
+   },
+   {
+    "aanzicht": "L",
+    "x": 0.3168,
+    "y": 0.3277,
+    "w": 0.1253,
+    "h": 0.539
+   },
+   {
+    "aanzicht": "M",
+    "x": 0.5857,
+    "y": 0.3277,
+    "w": 0.1468,
+    "h": 0.539
+   },
+   {
+    "aanzicht": "O",
+    "x": 0.866,
+    "y": 0.466,
+    "w": 0.125,
+    "h": 0.286
+   }
+  ],
+  "grens": [
+   {
+    "aanzicht": "V",
+    "y": 0.6785
+   },
+   {
+    "aanzicht": "L",
+    "y": 0.6785
+   },
+   {
+    "aanzicht": "M",
+    "y": 0.6785
+   }
+  ],
+  "punten": [
+   {
+    "id": "cm",
+    "label": "mesiaal contactpunt",
+    "aanzicht": "V",
+    "x": 0.203,
+    "y": 0.818,
+    "bron": "tekening prof (TOL_17.jpg): label 'cm' op de tekening (= mesiaal contactpunt)"
+   },
+   {
+    "id": "cd",
+    "label": "distaal contactpunt",
+    "aanzicht": "V",
+    "x": 0.077,
+    "y": 0.808,
+    "bron": "tekening prof (TOL_17.jpg): label 'cd' op de tekening (= distaal contactpunt)"
+   },
+   {
+    "id": "cv",
+    "label": "grootste contour vestibulair",
+    "aanzicht": "M",
+    "x": 0.588,
+    "y": 0.726,
+    "bron": "tekening prof (TOL_17.jpg): label 'cv' op de tekening (= grootste contour vestibulair)"
+   },
+   {
+    "id": "cl",
+    "label": "grootste contour palatinaal",
+    "aanzicht": "M",
+    "x": 0.733,
+    "y": 0.765,
+    "bron": "tekening prof (TOL_17.jpg): label 'cp' op de tekening (= grootste contour palatinaal)"
+   },
+   {
+    "id": "schuine-kam",
+    "label": "schuine kam",
+    "aanzicht": "O",
+    "x": 0.918,
+    "y": 0.66,
+    "straal": 0.035,
+    "bron": "tekening prof (TOL_17.jpg): tekening: rode kam van MP naar DV (O-aanzicht)"
+   },
+   {
+    "id": "centrale-fossa",
+    "label": "centrale fossa",
+    "aanzicht": "O",
+    "x": 0.934,
+    "y": 0.592,
+    "bron": "tekening prof (TOL_17.jpg): rode stip op de tekening (O-aanzicht)"
+   }
+  ]
+ },
+ {
+  "tand": "t41",
+  "bestand": "TOL_41.jpg",
+  "breedte": 1400,
+  "hoogte": 551,
+  "kaders": [
+   {
+    "aanzicht": "V",
+    "x": 0.0721,
+    "y": 0.0617,
+    "w": 0.07,
+    "h": 0.7133
+   },
+   {
+    "aanzicht": "L",
+    "x": 0.3175,
+    "y": 0.0617,
+    "w": 0.0693,
+    "h": 0.7133
+   },
+   {
+    "aanzicht": "M",
+    "x": 0.5914,
+    "y": 0.0617,
+    "w": 0.075,
+    "h": 0.7133
+   },
+   {
+    "aanzicht": "O",
+    "x": 0.847,
+    "y": 0.24,
+    "w": 0.077,
+    "h": 0.178
+   }
+  ],
+  "grens": [
+   {
+    "aanzicht": "V",
+    "y": 0.3203
+   },
+   {
+    "aanzicht": "L",
+    "y": 0.3203
+   },
+   {
+    "aanzicht": "M",
+    "y": 0.3203
+   }
+  ],
+  "punten": [
+   {
+    "id": "cm",
+    "label": "mesiaal contactpunt",
+    "aanzicht": "V",
+    "x": 0.142,
+    "y": 0.089,
+    "bron": "tekening prof (TOL_41.jpg): label 'cm' op de tekening (= mesiaal contactpunt)"
+   },
+   {
+    "id": "cd",
+    "label": "distaal contactpunt",
+    "aanzicht": "V",
+    "x": 0.072,
+    "y": 0.089,
+    "bron": "tekening prof (TOL_41.jpg): label 'cd' op de tekening (= distaal contactpunt)"
+   },
+   {
+    "id": "cv",
+    "label": "grootste contour vestibulair",
+    "aanzicht": "M",
+    "x": 0.59,
+    "y": 0.278,
+    "bron": "tekening prof (TOL_41.jpg): label 'cv' op de tekening (= grootste contour vestibulair)"
+   },
+   {
+    "id": "cl",
+    "label": "grootste contour linguaal",
+    "aanzicht": "M",
+    "x": 0.668,
+    "y": 0.282,
+    "bron": "tekening prof (TOL_41.jpg): label 'cl' op de tekening (= grootste contour linguaal/palatinaal)"
+   },
+   {
+    "id": "snijrand",
+    "label": "snijrand",
+    "aanzicht": "M",
+    "x": 0.635,
+    "y": 0.066,
+    "bron": "tekening prof (TOL_41.jpg): paarse stip op de tekening"
+   },
+   {
+    "id": "cingulum",
+    "label": "cingulum",
+    "aanzicht": "L",
+    "x": 0.352,
+    "y": 0.245,
+    "bron": "tekening prof (TOL_41.jpg): tekening: boogje van het cingulum (L-aanzicht)"
+   },
+   {
+    "id": "apex",
+    "label": "wortelapex",
+    "aanzicht": "L",
+    "x": 0.362,
+    "y": 0.768,
+    "bron": "tekening prof (TOL_41.jpg): paarse stip op de tekening"
+   }
+  ]
+ },
+ {
+  "tand": "t42",
+  "bestand": "TOL_42.jpg",
+  "breedte": 1400,
+  "hoogte": 640,
+  "kaders": [
+   {
+    "aanzicht": "V",
+    "x": 0.0757,
+    "y": 0.1969,
+    "w": 0.0743,
+    "h": 0.6531
+   },
+   {
+    "aanzicht": "L",
+    "x": 0.3193,
+    "y": 0.1969,
+    "w": 0.0739,
+    "h": 0.6531
+   },
+   {
+    "aanzicht": "M",
+    "x": 0.5914,
+    "y": 0.1969,
+    "w": 0.0793,
+    "h": 0.6531
+   },
+   {
+    "aanzicht": "O",
+    "x": 0.812,
+    "y": 0.35,
+    "w": 0.079,
+    "h": 0.165
+   }
+  ],
+  "grens": [
+   {
+    "aanzicht": "V",
+    "y": 0.432
+   },
+   {
+    "aanzicht": "L",
+    "y": 0.432
+   },
+   {
+    "aanzicht": "M",
+    "y": 0.432
+   }
+  ],
+  "punten": [
+   {
+    "id": "cm",
+    "label": "mesiaal contactpunt",
+    "aanzicht": "V",
+    "x": 0.149,
+    "y": 0.224,
+    "bron": "tekening prof (TOL_42.jpg): label 'cm' op de tekening (= mesiaal contactpunt)"
+   },
+   {
+    "id": "cd",
+    "label": "distaal contactpunt",
+    "aanzicht": "V",
+    "x": 0.076,
+    "y": 0.236,
+    "bron": "tekening prof (TOL_42.jpg): label 'cd' op de tekening (= distaal contactpunt)"
+   },
+   {
+    "id": "cv",
+    "label": "grootste contour vestibulair",
+    "aanzicht": "M",
+    "x": 0.591,
+    "y": 0.401,
+    "bron": "tekening prof (TOL_42.jpg): label 'cv' op de tekening (= grootste contour vestibulair)"
+   },
+   {
+    "id": "cl",
+    "label": "grootste contour linguaal",
+    "aanzicht": "M",
+    "x": 0.671,
+    "y": 0.399,
+    "bron": "tekening prof (TOL_42.jpg): label 'cl' op de tekening (= grootste contour linguaal/palatinaal)"
+   },
+   {
+    "id": "snijrand",
+    "label": "snijrand",
+    "aanzicht": "M",
+    "x": 0.638,
+    "y": 0.195,
+    "bron": "tekening prof (TOL_42.jpg): paarse stip op de tekening"
+   },
+   {
+    "id": "cingulum",
+    "label": "cingulum",
+    "aanzicht": "L",
+    "x": 0.348,
+    "y": 0.355,
+    "bron": "tekening prof (TOL_42.jpg): notitie 'cingulum iets meer naar distaal' + boogje (L-aanzicht)"
+   }
+  ]
+ },
+ {
+  "tand": "t43",
+  "bestand": "TOL_43.jpg",
+  "breedte": 1400,
+  "hoogte": 653,
+  "kaders": [
+   {
+    "aanzicht": "V",
+    "x": 0.0782,
+    "y": 0.1807,
+    "w": 0.0889,
+    "h": 0.7626
+   },
+   {
+    "aanzicht": "L",
+    "x": 0.3254,
+    "y": 0.1807,
+    "w": 0.0896,
+    "h": 0.7626
+   },
+   {
+    "aanzicht": "M",
+    "x": 0.6018,
+    "y": 0.1807,
+    "w": 0.1021,
+    "h": 0.7626
+   },
+   {
+    "aanzicht": "O",
+    "x": 0.821,
+    "y": 0.385,
+    "w": 0.103,
+    "h": 0.2
+   }
+  ],
+  "grens": [
+   {
+    "aanzicht": "V",
+    "y": 0.4931
+   },
+   {
+    "aanzicht": "L",
+    "y": 0.4931
+   },
+   {
+    "aanzicht": "M",
+    "y": 0.4931
+   }
+  ],
+  "punten": [
+   {
+    "id": "cm",
+    "label": "mesiaal contactpunt",
+    "aanzicht": "V",
+    "x": 0.167,
+    "y": 0.213,
+    "bron": "tekening prof (TOL_43.jpg): label 'cm' op de tekening (= mesiaal contactpunt)"
+   },
+   {
+    "id": "cd",
+    "label": "distaal contactpunt",
+    "aanzicht": "V",
+    "x": 0.078,
+    "y": 0.252,
+    "bron": "tekening prof (TOL_43.jpg): label 'cd' op de tekening (= distaal contactpunt)"
+   },
+   {
+    "id": "cuspidetop",
+    "label": "cuspidetop",
+    "aanzicht": "V",
+    "x": 0.126,
+    "y": 0.183,
+    "bron": "tekening prof (TOL_43.jpg): paarse stip op de tekening"
+   },
+   {
+    "id": "cv",
+    "label": "grootste contour vestibulair",
+    "aanzicht": "M",
+    "x": 0.604,
+    "y": 0.459,
+    "bron": "tekening prof (TOL_43.jpg): label 'cv' op de tekening (= grootste contour vestibulair)"
+   },
+   {
+    "id": "cl",
+    "label": "grootste contour linguaal",
+    "aanzicht": "M",
+    "x": 0.705,
+    "y": 0.456,
+    "bron": "tekening prof (TOL_43.jpg): label 'cl' op de tekening (= grootste contour linguaal/palatinaal)"
+   },
+   {
+    "id": "cingulum",
+    "label": "cingulum",
+    "aanzicht": "L",
+    "x": 0.371,
+    "y": 0.445,
+    "bron": "tekening prof (TOL_43.jpg): tekening: onderrand van de linguale fossa = cingulum (L-aanzicht)"
+   }
+  ]
+ },
+ {
+  "tand": "t44",
+  "bestand": "TOL_44.jpg",
+  "breedte": 1400,
+  "hoogte": 599,
+  "kaders": [
+   {
+    "aanzicht": "V",
+    "x": 0.0757,
+    "y": 0.2604,
+    "w": 0.0997,
+    "h": 0.6845
+   },
+   {
+    "aanzicht": "L",
+    "x": 0.3189,
+    "y": 0.2604,
+    "w": 0.0986,
+    "h": 0.6845
+   },
+   {
+    "aanzicht": "M",
+    "x": 0.59,
+    "y": 0.2604,
+    "w": 0.1093,
+    "h": 0.6845
+   },
+   {
+    "aanzicht": "O",
+    "x": 0.8079,
+    "y": 0.424,
+    "w": 0.0991,
+    "h": 0.2521
+   }
+  ],
+  "grens": [
+   {
+    "aanzicht": "V",
+    "y": 0.515
+   },
+   {
+    "aanzicht": "L",
+    "y": 0.515
+   },
+   {
+    "aanzicht": "M",
+    "y": 0.515
+   }
+  ],
+  "punten": [
+   {
+    "id": "cm",
+    "label": "mesiaal contactpunt",
+    "aanzicht": "V",
+    "x": 0.175,
+    "y": 0.33,
+    "bron": "tekening prof (TOL_44.jpg): label 'cm' op de tekening (= mesiaal contactpunt)"
+   },
+   {
+    "id": "cd",
+    "label": "distaal contactpunt",
+    "aanzicht": "V",
+    "x": 0.076,
+    "y": 0.304,
+    "bron": "tekening prof (TOL_44.jpg): label 'cd' op de tekening (= distaal contactpunt)"
+   },
+   {
+    "id": "cuspidetop",
+    "label": "vestibulaire cuspidetop",
+    "aanzicht": "V",
+    "x": 0.128,
+    "y": 0.258,
+    "bron": "tekening prof (TOL_44.jpg): paarse stip op de tekening"
+   },
+   {
+    "id": "cv",
+    "label": "grootste contour vestibulair",
+    "aanzicht": "M",
+    "x": 0.59,
+    "y": 0.425,
+    "bron": "tekening prof (TOL_44.jpg): label 'cv' op de tekening (= grootste contour vestibulair)"
+   },
+   {
+    "id": "cl",
+    "label": "grootste contour linguaal",
+    "aanzicht": "M",
+    "x": 0.7,
+    "y": 0.39,
+    "bron": "tekening prof (TOL_44.jpg): label 'cl' op de tekening (= grootste contour linguaal/palatinaal)"
+   },
+   {
+    "id": "l-cuspide",
+    "label": "linguale (niet-functionele) cuspide",
+    "aanzicht": "M",
+    "x": 0.689,
+    "y": 0.345,
+    "bron": "tekening prof (TOL_44.jpg): notitie 'niet functionele cuspide' met pijl (M-aanzicht)"
+   },
+   {
+    "id": "transv-kam",
+    "label": "transversale kam",
+    "aanzicht": "O",
+    "x": 0.857,
+    "y": 0.55,
+    "straal": 0.03,
+    "bron": "tekening prof (TOL_44.jpg): label 'transversale kam' op de tekening (oranje, O-aanzicht)"
+   }
+  ]
+ },
+ {
+  "tand": "t45",
+  "bestand": "TOL_45.jpg",
+  "breedte": 1400,
+  "hoogte": 546,
+  "kaders": [
+   {
+    "aanzicht": "V",
+    "x": 0.0746,
+    "y": 0.207,
+    "w": 0.089,
+    "h": 0.7234
+   },
+   {
+    "aanzicht": "L",
+    "x": 0.3118,
+    "y": 0.207,
+    "w": 0.0893,
+    "h": 0.7234
+   },
+   {
+    "aanzicht": "M",
+    "x": 0.5771,
+    "y": 0.207,
+    "w": 0.1133,
+    "h": 0.7234
+   },
+   {
+    "aanzicht": "O",
+    "x": 0.8425,
+    "y": 0.38,
+    "w": 0.0989,
+    "h": 0.29
+   }
+  ],
+  "grens": [
+   {
+    "aanzicht": "V",
+    "y": 0.4725
+   },
+   {
+    "aanzicht": "L",
+    "y": 0.4725
+   },
+   {
+    "aanzicht": "M",
+    "y": 0.4725
+   }
+  ],
+  "punten": [
+   {
+    "id": "cm",
+    "label": "mesiaal contactpunt",
+    "aanzicht": "V",
+    "x": 0.165,
+    "y": 0.255,
+    "bron": "tekening prof (TOL_45.jpg): label 'cm' op de tekening (= mesiaal contactpunt)"
+   },
+   {
+    "id": "cd",
+    "label": "distaal contactpunt",
+    "aanzicht": "V",
+    "x": 0.075,
+    "y": 0.27,
+    "bron": "tekening prof (TOL_45.jpg): label 'cd' op de tekening (= distaal contactpunt)"
+   },
+   {
+    "id": "cuspidetop",
+    "label": "vestibulaire cuspidetop",
+    "aanzicht": "V",
+    "x": 0.125,
+    "y": 0.203,
+    "bron": "tekening prof (TOL_45.jpg): paarse stip op de tekening"
+   },
+   {
+    "id": "cv",
+    "label": "grootste contour vestibulair",
+    "aanzicht": "M",
+    "x": 0.578,
+    "y": 0.4,
+    "bron": "tekening prof (TOL_45.jpg): label 'cv' op de tekening (= grootste contour vestibulair)"
+   },
+   {
+    "id": "cl",
+    "label": "grootste contour linguaal",
+    "aanzicht": "M",
+    "x": 0.69,
+    "y": 0.34,
+    "bron": "tekening prof (TOL_45.jpg): label 'cl' op de tekening (= grootste contour linguaal/palatinaal)"
+   },
+   {
+    "id": "linguale-groeve",
+    "label": "linguale groeve (tussen ML en DL)",
+    "aanzicht": "L",
+    "x": 0.366,
+    "y": 0.28,
+    "bron": "tekening prof (TOL_45.jpg): tekening: groeve tussen de twee linguale knobbels (L-aanzicht)"
+   },
+   {
+    "id": "centrale-put",
+    "label": "centrale put (Y-groeve)",
+    "aanzicht": "O",
+    "x": 0.888,
+    "y": 0.525,
+    "bron": "tekening prof (TOL_45.jpg): tekening: Y-vormig groene groevenpatroon (O-aanzicht)"
+   }
+  ]
+ },
+ {
+  "tand": "t46",
+  "bestand": "TOL_46.jpg",
+  "breedte": 1400,
+  "hoogte": 1152,
+  "kaders": [
+   {
+    "aanzicht": "V",
+    "x": 0.0954,
+    "y": 0.3724,
+    "w": 0.1428,
+    "h": 0.3316
+   },
+   {
+    "aanzicht": "L",
+    "x": 0.3304,
+    "y": 0.3724,
+    "w": 0.1428,
+    "h": 0.3316
+   },
+   {
+    "aanzicht": "M",
+    "x": 0.5932,
+    "y": 0.3724,
+    "w": 0.1286,
+    "h": 0.3316
+   },
+   {
+    "aanzicht": "O",
+    "x": 0.789,
+    "y": 0.453,
+    "w": 0.145,
+    "h": 0.157
+   }
+  ],
+  "grens": [
+   {
+    "aanzicht": "V",
+    "y": 0.4957
+   },
+   {
+    "aanzicht": "L",
+    "y": 0.4957
+   },
+   {
+    "aanzicht": "M",
+    "y": 0.4957
+   }
+  ],
+  "punten": [
+   {
+    "id": "cm",
+    "label": "mesiaal contactpunt",
+    "aanzicht": "V",
+    "x": 0.239,
+    "y": 0.394,
+    "bron": "tekening prof (TOL_46.jpg): label 'cm' op de tekening (= mesiaal contactpunt)"
+   },
+   {
+    "id": "cd",
+    "label": "distaal contactpunt",
+    "aanzicht": "V",
+    "x": 0.097,
+    "y": 0.401,
+    "bron": "tekening prof (TOL_46.jpg): label 'cd' op de tekening (= distaal contactpunt)"
+   },
+   {
+    "id": "cv",
+    "label": "grootste contour vestibulair",
+    "aanzicht": "M",
+    "x": 0.594,
+    "y": 0.469,
+    "bron": "tekening prof (TOL_46.jpg): label 'cv' op de tekening (= grootste contour vestibulair)"
+   },
+   {
+    "id": "cl",
+    "label": "grootste contour linguaal",
+    "aanzicht": "M",
+    "x": 0.722,
+    "y": 0.431,
+    "bron": "tekening prof (TOL_46.jpg): label 'cl' op de tekening (= grootste contour linguaal/palatinaal)"
+   },
+   {
+    "id": "v-put",
+    "label": "vestibulaire put",
+    "aanzicht": "V",
+    "x": 0.176,
+    "y": 0.43,
+    "bron": "tekening prof (TOL_46.jpg): notitie 'V put of fossa'; eind van de MV-groeve (V-aanzicht)"
+   },
+   {
+    "id": "centrale-fossa",
+    "label": "centrale fossa",
+    "aanzicht": "O",
+    "x": 0.861,
+    "y": 0.543,
+    "bron": "tekening prof (TOL_46.jpg): tekening: kruising van de W-vormige groeven (O-aanzicht)"
+   }
+  ]
+ },
+ {
+  "tand": "t47",
+  "bestand": "TOL_47.jpg",
+  "breedte": 1400,
+  "hoogte": 783,
+  "kaders": [
+   {
+    "aanzicht": "V",
+    "x": 0.1118,
+    "y": 0.2899,
+    "w": 0.1307,
+    "h": 0.4636
+   },
+   {
+    "aanzicht": "L",
+    "x": 0.3386,
+    "y": 0.2899,
+    "w": 0.1318,
+    "h": 0.4636
+   },
+   {
+    "aanzicht": "M",
+    "x": 0.5939,
+    "y": 0.2899,
+    "w": 0.1211,
+    "h": 0.4636
+   },
+   {
+    "aanzicht": "O",
+    "x": 0.806,
+    "y": 0.405,
+    "w": 0.13,
+    "h": 0.215
+   }
+  ],
+  "grens": [
+   {
+    "aanzicht": "V",
+    "y": 0.4534
+   },
+   {
+    "aanzicht": "L",
+    "y": 0.4534
+   },
+   {
+    "aanzicht": "M",
+    "y": 0.4534
+   }
+  ],
+  "punten": [
+   {
+    "id": "cm",
+    "label": "mesiaal contactpunt",
+    "aanzicht": "V",
+    "x": 0.244,
+    "y": 0.314,
+    "bron": "tekening prof (TOL_47.jpg): label 'cm' op de tekening (= mesiaal contactpunt)"
+   },
+   {
+    "id": "cd",
+    "label": "distaal contactpunt",
+    "aanzicht": "V",
+    "x": 0.112,
+    "y": 0.328,
+    "bron": "tekening prof (TOL_47.jpg): label 'cd' op de tekening (= distaal contactpunt)"
+   },
+   {
+    "id": "cv",
+    "label": "grootste contour vestibulair",
+    "aanzicht": "M",
+    "x": 0.595,
+    "y": 0.41,
+    "bron": "tekening prof (TOL_47.jpg): label 'cv' op de tekening (= grootste contour vestibulair)"
+   },
+   {
+    "id": "cl",
+    "label": "grootste contour linguaal",
+    "aanzicht": "M",
+    "x": 0.715,
+    "y": 0.363,
+    "bron": "tekening prof (TOL_47.jpg): label 'cl' op de tekening (= grootste contour linguaal/palatinaal)"
+   },
+   {
+    "id": "v-put",
+    "label": "vestibulaire put",
+    "aanzicht": "V",
+    "x": 0.18,
+    "y": 0.37,
+    "bron": "tekening prof (TOL_47.jpg): tekening: eind van de V-groeve (V-aanzicht)"
+   },
+   {
+    "id": "centrale-fossa",
+    "label": "centrale fossa",
+    "aanzicht": "O",
+    "x": 0.869,
+    "y": 0.515,
+    "bron": "tekening prof (TOL_47.jpg): tekening: kruising van de +-vormige groeven (O-aanzicht)"
+   }
+  ]
+ }
+]
