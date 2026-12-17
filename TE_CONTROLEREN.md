@@ -1453,3 +1453,7 @@ Feiten met `teControleren`: na te kijken in de dia's of bij de prof. Ze worden g
 - [ ] Foramenkaart (`paginas/Foramina.tsx`): de plaatsen van de openingen op de schematische schedelbasis zijn bij benadering getekend.
 - [ ] Benoem op beeld: nummers waarvan de legende een zin is ("… (3) …") zijn aan een naam uit de databank gekoppeld; dia's waar dat niet lukte, missen dat nummer.
 - [ ] Proefexamen: duur en puntenverdeling zijn schattingen uit de oude examens (Apollonia).
+
+## Chemie voor tandartsen
+
+Nog niets te controleren (fase 1: alleen drie tijdelijke voorbeeldvragen).
