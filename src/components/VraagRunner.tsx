@@ -18,6 +18,7 @@ import AdemModel from "../vakken/adem/ui/Model";
 import { videosVoorSectie } from "../vakken/videos";
 import BsVisueel from "../vakken/biostatistiek/ui/Visueel";
 import OncoVisueel from "../vakken/oncologie/ui/Visueel";
+import PmzVisueel from "../vakken/mondzorg/ui/Visueel";
 import Formule from "../vakken/celbiologie/ui/Formule";
 
 export type InvoerState = { tekst: string; tekst2: string; keuze: string | null; keuzes: string[]; volgorde: string[]; serie: string[]; check: boolean[]; matrix: (string | null)[]; klik: { x: number; y: number; ratio: number } | null; getoond: boolean };
@@ -280,6 +281,7 @@ export default function VraagRunner({ vraag, ctx, onKlaar, fsrsKnoppen = true, e
       {v.ademVisual && <AdemGrafiek g={v.ademVisual} />}
       {v.bsVisual && <BsVisueel visual={v.bsVisual} />}
       {v.oncoVisual && <OncoVisueel visual={v.oncoVisual} />}
+      {v.pmzVisual && <PmzVisueel visual={v.pmzVisual} />}
       <VraagInvoer vraag={v} st={st} set={set} vergrendeld={gecheckt} />
       {gecheckt && v.vorm === "serie" && <SerieFeedback vraag={v} teksten={st.serie} />}
       {gecheckt && v.ademModel && <AdemModel key={v.kaartId} model={v.ademModel} />}

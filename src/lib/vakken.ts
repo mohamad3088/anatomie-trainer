@@ -92,6 +92,8 @@ export function maakVraagVoor(spec: KaartSpec, ctx: Ctx, opt: MaakOpties = {}): 
   if (spec.type === "thk") return null;
   // Morfologie der tanden heeft een eigen weergave (vakken/morfologie)
   if (spec.type === "morf") return null;
+  // Preventieve mondzorg heeft een eigen reeks (vakken/mondzorg/ui/Reeks.tsx)
+  if (spec.type === "pmz") return null;
   if (spec.type === "onco") return maakOncoVraag(spec, opt);
   if (spec.type === "biostat") return maakBiostatVraag(spec, opt);
   if (spec.type === "adem") return maakAdemVraag(spec, opt);
