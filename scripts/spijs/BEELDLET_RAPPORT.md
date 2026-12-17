@@ -1,0 +1,48 @@
+# Figuren met beeldLet maar zonder masker
+
+Gemaakt door `node scripts/spijs/import.mjs`. Voeg in BEELDEN.json voor deze bestanden `maskers` toe (fracties 0–1) over het label dat het antwoord verklapt.
+
+## Verklapt het antwoord (de site toont een waarschuwing en zet de vraag niet in het proefexamen)
+
+Geen.
+
+## Volgens de beschrijving niet verklappend (ter controle)
+
+- `DH1_p025.jpg`: sp-h7-016 (geen diagnoselabel; enkel 'Anterior', 'RT/LT' en tijdsinfo)
+- `DH1_p090.jpg`: sp-h7-095 (geen tekstlabels; enkel datum)
+- `DH2_p031.jpg`: sp-h12-035 (geen tekstlabel; blauwe pijl toont het verwijderde deel)
+- `DH3_p014.jpg`: sp-h11-027 (label 'Intestine' bij C en E (geen diagnose genoemd))
+- `DH4_p015.jpg`: sp-h6-008 (geen tekstlabels met diagnose; enkel datum- en patiëntvelden)
+- `GDH1_p021.jpg`: sp-h13-024 (gele cirkels rond de slijmbekercellen (geen tekstlabel))
+- `GDH1_p046.jpg`: sp-h13-055 (gele omcirkelingen rond de granulomen (geen tekstlabel))
+- `GDH2_p007.jpg`: sp-h13-074 (paneellabels 14D–14G en gele pijlen (geen diagnose))
+- `GDH2_p014.jpg`: sp-h13-091 (paneellabels 28A–28D, pijlen en sterren (geen diagnose); onderste panelen tonen ischemisch-type colitis)
+- `GDH2_p028.jpg`: sp-h13-106 (paneellabels 24I/24J, gele pijl en omcirkeling (geen diagnose))
+- `GDH2_p033.jpg`: sp-h13-120 (paneellabels 26A–26C, gele pijlen en sterren (geen diagnose))
+- `KO1_p014.jpg`: sp-h15-009 (label 'C6' op de laterale opname (wervelniveau, verklapt de diagnose niet maar helpt)); sp-h15-222 (label 'C6' op de laterale opname)
+- `KO1_p018.jpg`: sp-h15-014 (geen tekstlabels of pijlen); sp-h15-223 (geen tekstlabels of pijlen)
+- `KO1_p102.jpg`: sp-h15-091 (tekst 'ABDOMEN + CONTRAST' onderaan rechts en rode pijl rechts; geen diagnoselabel); sp-h15-232 (tekst 'ABDOMEN + CONTRAST' en rode pijl rechts; geen diagnoselabel)
+- `KO2_p007.jpg`: sp-h15-100 (witte pijl in het middelste beeld; geen tekstlabel); sp-h15-227 (witte pijl in het middelste beeld; geen tekstlabel)
+- `KO2_p023.jpg`: sp-h15-118 (rode pijlen op rectum en colon descendens; geen tekstlabel); sp-h15-226 (rode pijlen op rectum en colon descendens; geen tekstlabel)
+- `KO2_p027.jpg`: sp-h15-123 (witte pijl op de colon-inloop; geen tekstlabel); sp-h15-225 (witte pijl op de colon-inloop; geen tekstlabel)
+- `KO2_p032.jpg`: sp-h15-130 (rode pijlen langs de wand van de lis; geen tekstlabel); sp-h15-224 (rode pijlen langs de wand van de lis; geen tekstlabel)
+- `KO2_p081.jpg`: sp-h15-176 (oranje pijlen (afstand tot mesorectale fascia) en witte pijl (klier); geen tekstlabel); sp-h15-230 (oranje pijlen en witte pijl; geen tekstlabel)
+- `KO2_p123.jpg`: sp-h15-215 (rode pijlen naar beide breukzakken; geen tekstlabel); sp-h15-231 (rode pijlen naar beide breukzakken; geen tekstlabel)
+- `KO3_p021.jpg`: sp-h24-018 (rode pijlen wijzen ascites en caudatus aan (geen tekst))
+- `KO3_p030.jpg`: sp-h24-025 (rode pijlen op caudatus en contour (geen tekst))
+- `KO3_p055.jpg`: sp-h24-055 (rode pijlen wijzen de cysten aan (geen tekst))
+- `KO4_p014.jpg`: sp-h24-098 (rode pijlen en meetkruisjes op de wand (geen tekst))
+- `KO4_p065.jpg`: sp-h24-128 (witte pijlen wijzen de koptumor en het stoppunt aan (geen tekst))
+- `LA3_p042.jpg`: sp-h18-046 (labels in het schema verklappen het antwoord niet)
+- `RO1_p011.jpg`: sp-h20-016 (geen tekstlabel; beeld zonder pijlen)
+- `RO1_p016.jpg`: sp-h20-023 (grijze pijlen, geen tekstlabel)
+- `RO1_p020.jpg`: sp-h20-030 (zwart sterretje en pijlpunt, geen tekstlabel)
+- `RO1_p029.jpg`: sp-h20-039 (grijze pijl, geen tekstlabel)
+- `RO1_p038.jpg`: sp-h20-116 (geen tekstlabel)
+- `RO1_p043.jpg`: sp-h20-057 (geen tekstlabel)
+- `RO1_p045.jpg`: sp-h20-059 (geen tekstlabel)
+- `RO1_p080.jpg`: sp-h20-084 (verklappen het antwoord niet: de letters 'P' markeren enkel de portavelden, zoals de stam ook zegt; het septatype en de oorzaak leidt de student zelf af)
+- `TK3_p064.jpg`: sp-h4-064 (pijl op de vogelbek; watermerk 'Medscape' links)
+- `TK4_p028.jpg`: sp-h5-007 (Engelse symptoomlabels en percentages onder elk paneel (45%, 30%, 35%); geen mechanismenamen)
+- `TKKC_p063.jpg`: sp-h5-108 (Engelse labels 'Resting', 'Squeezing', 'Straining', 'Defecating' en pijlen (niet verklappend voor de diagnose))
+- `TKKD_p026.jpg`: sp-h4-088 (datum en tekst links bovenaan in het endoscopiebeeld (niet verklappend))

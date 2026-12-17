@@ -208,3 +208,9 @@ Fase 1–3 gebouwd (fase 4, widgets, bewust niet). Niet gecommit of gepubliceerd
 - Puntenverdeling binnen een onderdeel (examensimulatie) is een schatting: bijstellen als het echte examen meer prijsgeeft.
 - Twijfelitems nakijken (TE_CONTROLEREN.md, sectie Heelkundig zorgtraject).
 - Examendatum invullen.
+
+## Ziekteleer van het spijsverteringsstelsel (3e bachelor, 16–17 december 2026, lokaal, niet gepubliceerd)
+- Vak `/spijs` in `src/vakken/spijs/` (amber, icoon soepkom): Start, dagelijkse sessie (FSRS per concept), Lezen (28 delen, 354 secties, 144 figuren) en Grote lijn, Ziektefiches (261), Tabellen (344 oefeningen), Oefenen, Trainers (casussen, rekenen, drempels, radiologische tekens, beelden, duels), Beslissen (41 beslisbomen), Proefexamen (50 vragen, 3 u, presets per docent), Oude examens (629), Rapport (klassiekers, docent × vaardigheid, heatmap, verwarringen, vergeetlijst).
+- Bank (17/12): 3650 vragen, 646 misvattingen, 344 oefeningen, 41 algoritmes, 145 beelden, 629 oude vragen; alle oudConcept-verwijzingen (1130) gekoppeld.
+- Herstel na de eindcontrole (`voorstellen/controle_spijs_site_2026-12-17.md`): beeldfiguren met meerdere panelen (geen afleider die zelf op de figuur staat), gegenereerde vragen erven `teControleren` (56 nu uit het proefexamen), `beeldVerklapt` uit het proefexamen, casusmotor verklapt het antwoord niet meer (sleutelwoordfilter) en heeft geen botsende of 0-jarige leeftijden, afleiders bij behandeling uit familie of orgaan (174 behandelcasussen), situatie als leesbare bijzin, uitleg bij "Juist."-vragen, dubbel label weg, tegelnamen lopen door in plaats van afgekapt (gedeelde `VakTegels`).
+- Nog te doen: `/analyse` koppelen (lesstofkoppeling zlspijs ontbreekt nog); de 38 beeldLet-notities "niet verklappend" in `scripts/spijs/BEELDLET_RAPPORT.md` nalezen; examendatum invullen; verdeling, minima, straf en duur van het proefexamen zijn schattingen; publiceren na ja van de gebruiker.

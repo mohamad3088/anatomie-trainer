@@ -125,6 +125,20 @@ const ZorgHoofdvraag = lazy(() => import("./vakken/zorgtraject/paginas/Hoofdvrag
 const ZorgFlashcards = lazy(() => import("./vakken/zorgtraject/paginas/Flashcards"));
 const ZorgExamen = lazy(() => import("./vakken/zorgtraject/paginas/Examen"));
 const ZorgRapport = lazy(() => import("./vakken/zorgtraject/paginas/Rapport"));
+// Ziekteleer spijsvertering wordt pas geladen als je het vak opent
+const SpijsStart = lazy(() => import("./vakken/spijs/paginas/Start"));
+const SpijsSessie = lazy(() => import("./vakken/spijs/paginas/Sessie"));
+const SpijsInhoud = lazy(() => import("./vakken/spijs/paginas/Lezen").then((m) => ({ default: m.Inhoudstafel })));
+const SpijsLeesSectie = lazy(() => import("./vakken/spijs/paginas/Lezen").then((m) => ({ default: m.LeesSectie })));
+const SpijsGroteLijn = lazy(() => import("./vakken/spijs/paginas/Lezen").then((m) => ({ default: m.GroteLijn })));
+const SpijsOefenen = lazy(() => import("./vakken/spijs/paginas/Oefenen"));
+const SpijsOud = lazy(() => import("./vakken/spijs/paginas/Oud"));
+const SpijsFiches = lazy(() => import("./vakken/spijs/paginas/Fiches"));
+const SpijsTrainen = lazy(() => import("./vakken/spijs/paginas/Trainen"));
+const SpijsBeslissen = lazy(() => import("./vakken/spijs/paginas/Beslissen"));
+const SpijsMatrix = lazy(() => import("./vakken/spijs/paginas/Matrix"));
+const SpijsProefexamen = lazy(() => import("./vakken/spijs/paginas/Proefexamen"));
+const SpijsRapport = lazy(() => import("./vakken/spijs/paginas/Rapport"));
 import OudExamenAnalysePage from "./pages/OudExamenAnalysePage";
 import LoginPage from "./pages/LoginPage";
 
@@ -229,6 +243,19 @@ export default function App() {
           <Route path="/zorg/examen" element={epi(<ZorgExamen />)} />
           <Route path="/zorg/rapport" element={epi(<ZorgRapport />)} />
           <Route path="/zorg/videos" element={<VideosPage vak="zorgtraject" />} />
+          <Route path="/spijs" element={epi(<SpijsStart />)} />
+          <Route path="/spijs/sessie" element={epi(<SpijsSessie />)} />
+          <Route path="/spijs/lezen" element={epi(<SpijsInhoud />)} />
+          <Route path="/spijs/lezen/:sectie" element={epi(<SpijsLeesSectie />)} />
+          <Route path="/spijs/grote-lijn" element={epi(<SpijsGroteLijn />)} />
+          <Route path="/spijs/oefenen" element={epi(<SpijsOefenen />)} />
+          <Route path="/spijs/oud" element={epi(<SpijsOud />)} />
+          <Route path="/spijs/fiches" element={epi(<SpijsFiches />)} />
+          <Route path="/spijs/trainen" element={epi(<SpijsTrainen />)} />
+          <Route path="/spijs/beslissen" element={epi(<SpijsBeslissen />)} />
+          <Route path="/spijs/matrix" element={epi(<SpijsMatrix />)} />
+          <Route path="/spijs/proefexamen" element={epi(<SpijsProefexamen />)} />
+          <Route path="/spijs/rapport" element={epi(<SpijsRapport />)} />
           <Route path="/onco" element={<OncoStart />} />
           <Route path="/onco/sessie" element={<OncoSessie />} />
           <Route path="/onco/lezen" element={<OncoInhoud />} />

@@ -224,6 +224,23 @@ export const VAKKEN: VakInfo[] = [
       rapport("/zorg/rapport"),
     ],
   },
+  {
+    id: "spijs", naam: "ZL spijsvertering", kort: "Spijs", icon: "Soup", basis: "/spijs", sessie: "/spijs/sessie", jaar: "3e bachelor",
+    uitleg: "Ziektebeelden herkennen: casussen, beelden en oude examens",
+    paginas: [
+      start("/spijs"),
+      lezen("/spijs"), groteLijn("/spijs"),
+      { to: "/spijs/fiches", label: "Ziektefiches", icon: "BookOpen", groep: "leren" },
+      { to: "/spijs/matrix", label: "Tabellen", icon: "Table2", groep: "leren" },
+      oefenen("/spijs/oefenen"),
+      { to: "/spijs/trainen", label: "Trainers", icon: "Target", groep: "oefenen" },
+      { to: "/spijs/beslissen", label: "Beslissen", icon: "GitFork", groep: "oefenen" },
+      { to: "/spijs/oefenen?klassieker=1", label: "Klassiekers", icon: "Star", groep: "oefenen", alleenStart: true },
+      examen("/spijs/proefexamen"),
+      { to: "/spijs/oud", label: "Oude examens", icon: "Archive", groep: "examen" },
+      rapport("/spijs/rapport"),
+    ],
+  },
 ];
 
 export const JAREN = ["1e bachelor", "2e bachelor", "3e bachelor"];
