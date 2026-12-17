@@ -2,6 +2,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { spawnSync } from "node:child_process";
 import { HoofdstukSchema, valideerRelaties } from "../src/content/schema";
+import { valideerMorf } from "./validate_morf";
 const dir = path.resolve("src/content");
 const files = fs.readdirSync(dir).filter((f) => /^H.*\.json$/.test(f));
 const all = files.map((f) => ({ f, r: HoofdstukSchema.safeParse(JSON.parse(fs.readFileSync(path.join(dir, f), "utf8"))) }));
@@ -23,3 +24,5 @@ for (const vak of ["cel", "histo", "psy", "nefro", "adem", "biostat", "onco", "e
   const status = spawnSync(process.execPath, [`scripts/${vak}/rapporten.mjs`, "--valideer"], { stdio: "inherit" }).status ?? 1;
   if (status) process.exitCode = status;
 }
+// Morfologie der tanden: rechtstreeks in TypeScript (scripts/validate_morf.ts)
+if (valideerMorf()) process.exitCode = 1;

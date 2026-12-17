@@ -1,0 +1,239 @@
+[
+  {
+    "id": "r-mesiaal-recht",
+    "regel": "Mesiaal vlak rechter, distaal meer convex",
+    "uitzonderingen": [
+      {
+        "tanden": [
+          "t41"
+        ],
+        "tekst": "centrale ondersnijtand (symmetrisch)"
+      }
+    ],
+    "bron": "Z1 › de algemene regels en hun uitzonderingen; H2 › 2.2",
+    "kolom": "proximaleVlakkenV"
+  },
+  {
+    "id": "r-incisale-hoeken",
+    "regel": "M-I hoek recht, D-I hoek afgerond",
+    "uitzonderingen": [
+      {
+        "tanden": [
+          "t41"
+        ],
+        "tekst": "centrale ondersnijtand (beide recht)"
+      },
+      {
+        "tanden": [
+          "t81"
+        ],
+        "tekst": "centrale ondermelksnijtand: snijrand met rechte hoeken M en D (H6 › 6.5, niet in Z1)"
+      }
+    ],
+    "bron": "Z1 › de algemene regels en hun uitzonderingen; H2 › 2.2",
+    "kolom": "incisaleHoeken"
+  },
+  {
+    "id": "r-contact-mesiaal-hoger",
+    "regel": "Mesiaal contactpunt hoger (meer incisaal/occlusaal) dan distaal",
+    "uitzonderingen": [
+      {
+        "tanden": [
+          "t41"
+        ],
+        "tekst": "centrale ondersnijtand (gelijk)"
+      },
+      {
+        "tanden": [
+          "t44"
+        ],
+        "tekst": "eerste onderpremolaar (mesiaal lager)"
+      },
+      {
+        "tanden": [
+          "t53"
+        ],
+        "tekst": "bovenmelkhoektand (mesiaal lager)"
+      }
+    ],
+    "bron": "Z1 › de algemene regels en hun uitzonderingen; H1 › 1.5 contactpunten",
+    "kolom": "contactMvsD"
+  },
+  {
+    "id": "r-mesiale-arm",
+    "regel": "Mesiale cuspidearm korter (top iets mesiaal)",
+    "uitzonderingen": [
+      {
+        "tanden": [
+          "t14"
+        ],
+        "tekst": "eerste bovenpremolaar (mesiale arm langer)"
+      },
+      {
+        "tanden": [
+          "t53"
+        ],
+        "tekst": "bovenmelkhoektand (mesiale arm langer)"
+      }
+    ],
+    "bron": "Z1 › de algemene regels en hun uitzonderingen; H3 › 3.2; H4 › 4.2",
+    "kolom": "mesialeArm"
+  },
+  {
+    "id": "r-marginale-kam-hoger",
+    "regel": "Mesiale marginale kam hoger dan distale",
+    "uitzonderingen": [
+      {
+        "tanden": [
+          "t44"
+        ],
+        "tekst": "eerste onderpremolaar"
+      }
+    ],
+    "bron": "Z1 › de algemene regels en hun uitzonderingen; H4 › 4.2",
+    "kolom": "marginaleKamM"
+  },
+  {
+    "id": "r-marginale-kammen-horizontaal",
+    "regel": "Marginale kammen bij posterieure tanden horizontaal",
+    "uitzonderingen": [
+      {
+        "tanden": [
+          "t44"
+        ],
+        "tekst": "eerste onderpremolaar (schuin, 45°)"
+      }
+    ],
+    "bron": "Z1 › de algemene regels en hun uitzonderingen; H4 › 4.2",
+    "kolom": "marginaleKammenStand"
+  },
+  {
+    "id": "r-wortel-vl",
+    "regel": "Wortel breder V-L dan M-D (fronttanden)",
+    "uitzonderingen": [
+      {
+        "tanden": [
+          "t11"
+        ],
+        "tekst": "centrale bovensnijtand (rond)"
+      }
+    ],
+    "bron": "Z1 › de algemene regels en hun uitzonderingen; H2 › 2.2 de wortel",
+    "kolom": "wortelDoorsnede"
+  },
+  {
+    "id": "r-wortelpunt-distaal",
+    "regel": "Wortelpunt buigt naar distaal",
+    "uitzonderingen": [
+      {
+        "tanden": [
+          "t11",
+          "t43"
+        ],
+        "tekst": "centrale bovensnijtand en onderhoektand vaak recht"
+      },
+      {
+        "tanden": [
+          "t51",
+          "t52",
+          "t53",
+          "t81",
+          "t82",
+          "t83"
+        ],
+        "tekst": "melkfronttanden buigen naar vestibulair"
+      }
+    ],
+    "bron": "Z1 › de algemene regels en hun uitzonderingen; H2 › 2.2; H3 › 3.2; H6 › 6.4",
+    "kolom": "wortelbuiging"
+  },
+  {
+    "id": "r-premolaar-2-cuspides",
+    "regel": "Premolaren hebben 2 cuspides",
+    "uitzonderingen": [
+      {
+        "tanden": [
+          "t45"
+        ],
+        "tekst": "tweede onderpremolaar (vaak 3)"
+      }
+    ],
+    "bron": "Z1 › de algemene regels en hun uitzonderingen; H4 › 4.2",
+    "kolom": "aantalCuspides"
+  },
+  {
+    "id": "r-kroon-smaller-linguaal",
+    "regel": "Kroon smaller naar linguaal",
+    "uitzonderingen": [
+      {
+        "tanden": [
+          "t16"
+        ],
+        "tekst": "eerste bovenmolaar met grote DP-cuspide"
+      }
+    ],
+    "bron": "Z1 › de algemene regels en hun uitzonderingen; H5 › 5.2",
+    "kolom": "versmallingLinguaal"
+  },
+  {
+    "id": "r-melk-kleiner",
+    "regel": "Melktanden kleiner dan de definitieve tand met dezelfde naam",
+    "uitzonderingen": [
+      {
+        "tanden": [
+          "t54",
+          "t55",
+          "t84",
+          "t85"
+        ],
+        "tekst": "melkmolaren zijn wel breder M-D dan de premolaren die hen vervangen (geen tand met dezelfde naam)"
+      }
+    ],
+    "bron": "Z1 › de algemene regels en hun uitzonderingen; H6 › 6.4"
+  },
+  {
+    "id": "r-maximale-contour",
+    "regel": "Maximale contour: vestibulair aanzicht (M-D) in het incisaal/occlusaal derde; proximaal aanzicht (V-L) in het cervicaal derde (posterieur: linguaal in het middenderde)",
+    "uitzonderingen": [],
+    "bron": "Z1 › vaste regels voor alle tanden; H1 › 1.5"
+  },
+  {
+    "id": "r-cervixlijn",
+    "regel": "Cervixlijn: vestibulair convex naar apicaal, proximaal concaaf naar apicaal, mesiaal dieper dan distaal; de curvatuur neemt af van snijtanden naar molaren",
+    "uitzonderingen": [],
+    "bron": "Z1 › vaste regels voor alle tanden; H1 › 1.7"
+  },
+  {
+    "id": "r-convergentie",
+    "regel": "Kroon en wortel convergeren naar de cervixlijn en naar de apex",
+    "uitzonderingen": [],
+    "bron": "Z1 › vaste regels voor alle tanden; H2 › 2.2"
+  },
+  {
+    "id": "r-contactpunten-posterieur",
+    "regel": "Contactpunten posterieur: op de overgang midden-vestibulair derde",
+    "uitzonderingen": [],
+    "bron": "Z1 › vaste regels voor alle tanden; H1 › 1.5; H4 › 4.2"
+  },
+  {
+    "id": "r-slijtfacet",
+    "regel": "Slijtfacetten: boventanden linguaal, ondertanden vestibulair",
+    "uitzonderingen": [],
+    "bron": "Z1 › vaste regels voor alle tanden; H2 › 2.1; H3 › 3.2",
+    "kolom": "slijtfacet"
+  },
+  {
+    "id": "r-cuspidetop-as",
+    "regel": "Cuspidetop/snijrand t.o.v. de wortelas (proximaal): boven vestibulair, onder linguaal",
+    "uitzonderingen": [],
+    "bron": "Z1 › vaste regels voor alle tanden; H2 › 2.5; H3 › 3.3",
+    "kolom": "cuspidetopTovAs"
+  },
+  {
+    "id": "r-ondertanden-gekipt",
+    "regel": "Ondertanden (premolaren, molaren) zijn naar linguaal gekipt; boventanden staan recht",
+    "uitzonderingen": [],
+    "bron": "Z1 › vaste regels voor alle tanden; H4 › 4.3; H5 › 5.3",
+    "kolom": "kantelingLinguaal"
+  }
+]

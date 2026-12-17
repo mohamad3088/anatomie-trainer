@@ -1,0 +1,653 @@
+[
+ {
+  "id": "lf-h6-model",
+  "leeftijdVan": 8,
+  "leeftijdTot": 9,
+  "aanwezig": [
+   11,
+   12,
+   16,
+   21,
+   22,
+   26,
+   31,
+   32,
+   36,
+   41,
+   42,
+   46,
+   53,
+   54,
+   55,
+   63,
+   64,
+   65,
+   73,
+   74,
+   75,
+   83,
+   84,
+   85
+  ],
+  "beeld": "leeftijd/h6_d23.jpg",
+  "vraag": "Schat de leeftijd van dit kind (model van boven- en onderkaak).",
+  "opties": [
+   {
+    "tekst": "6–7 jaar",
+    "juist": false,
+    "waarom": "Op 6–7 jaar zijn alleen de eerste molaren en de centrale ondersnijtanden gewisseld; hier staan ook al definitieve laterale snijtanden boven."
+   },
+   {
+    "tekst": "7–8 jaar",
+    "juist": false,
+    "waarom": "De laterale bovensnijtand (8–9 jaar) is al doorgebroken, dus minstens 8 jaar."
+   },
+   {
+    "tekst": "8–9 jaar",
+    "juist": true
+   },
+   {
+    "tekst": "9–10 jaar",
+    "juist": false,
+    "waarom": "Dan zou de definitieve onderhoektand (9–10 jaar) er al staan; hier staan nog melkhoektanden."
+   },
+   {
+    "tekst": "10–11 jaar",
+    "juist": false,
+    "waarom": "Dan zouden ook de onderhoektanden en de eerste premolaren gewisseld zijn; hier staan nog alle melkmolaren."
+   }
+  ],
+  "redenering": "Boven- en onderkaak: definitieve centrale en laterale snijtanden, melkhoektand, eerste en tweede melkmolaar, eerste definitieve molaar. Laatst doorgebroken: de laterale bovensnijtand (8–9 jaar) → ondergrens. Eerste die ontbreekt: de definitieve onderhoektand (9–10 jaar) → bovengrens. Dus ±8–9 jaar.",
+  "bron": "H6 › 6.3 voorbeeld uit de les (model, dia 23)"
+ },
+ {
+  "id": "lf-melk-20",
+  "leeftijdVan": 2,
+  "leeftijdTot": 6,
+  "aanwezig": [
+   51,
+   52,
+   53,
+   54,
+   55,
+   61,
+   62,
+   63,
+   64,
+   65,
+   71,
+   72,
+   73,
+   74,
+   75,
+   81,
+   82,
+   83,
+   84,
+   85
+  ],
+  "redenering": "Alle 20 melktanden aanwezig, nog geen enkele definitieve tand. Laatst doorgebroken: de tweede bovenmelkmolaar (24–30 maanden) → ondergrens ±2 jaar. Eerste die ontbreekt: de eerste definitieve molaar en de centrale ondersnijtand (6–7 jaar) → bovengrens 6 jaar. Antwoord in de les: ±4–5 jaar (2–6 jaar).",
+  "bron": "H6 › 6.3 (les); H6 › 6.2 het grote schema"
+ },
+ {
+  "id": "lf-6m",
+  "leeftijdVan": 0.5,
+  "leeftijdTot": 0.58,
+  "aanwezig": [
+   71,
+   81
+  ],
+  "redenering": "Enkel de centrale ondersnijtanden (6 maanden). Eerste die ontbreekt: de laterale ondersnijtand (7 maanden). Dus ±6 maanden.",
+  "bron": "H6 › 6.2 doorbraaktijden melkgebit; H6 › 6.3 stadia"
+ },
+ {
+  "id": "lf-9m",
+  "leeftijdVan": 0.75,
+  "leeftijdTot": 1.0,
+  "aanwezig": [
+   51,
+   52,
+   61,
+   62,
+   71,
+   72,
+   81,
+   82
+  ],
+  "redenering": "Alle melksnijtanden, ook de laterale bovensnijtand (9 maanden, de laatste snijtand). Eerste die ontbreekt: de eerste ondermelkmolaar (12 maanden). Dus ±9–12 maanden.",
+  "bron": "H6 › 6.2 doorbraaktijden melkgebit; H6 › 6.3 stadia"
+ },
+ {
+  "id": "lf-12m",
+  "leeftijdVan": 1.0,
+  "leeftijdTot": 1.17,
+  "aanwezig": [
+   51,
+   52,
+   61,
+   62,
+   71,
+   72,
+   74,
+   81,
+   82,
+   84
+  ],
+  "redenering": "Alle melksnijtanden + de eerste ondermelkmolaren (12 maanden). Eerste die ontbreekt: de eerste bovenmelkmolaar (14 maanden). Dus ±12–14 maanden.",
+  "bron": "H6 › 6.2 doorbraaktijden melkgebit; H6 › 6.3 stadia"
+ },
+ {
+  "id": "lf-18m",
+  "leeftijdVan": 1.5,
+  "leeftijdTot": 1.67,
+  "aanwezig": [
+   51,
+   52,
+   53,
+   54,
+   61,
+   62,
+   63,
+   64,
+   71,
+   72,
+   73,
+   74,
+   81,
+   82,
+   83,
+   84
+  ],
+  "redenering": "Snijtanden, eerste melkmolaren (12–14 maanden) en hoektanden; de bovenhoektand (18 maanden) is de laatste. Eerste die ontbreekt: de tweede ondermelkmolaar (20 maanden). Dus ±18–20 maanden.",
+  "bron": "H6 › 6.2 doorbraaktijden melkgebit; H6 › 6.3 stadia"
+ },
+ {
+  "id": "lf-24m",
+  "leeftijdVan": 2.0,
+  "leeftijdTot": 2.5,
+  "aanwezig": [
+   51,
+   52,
+   53,
+   54,
+   55,
+   61,
+   62,
+   63,
+   64,
+   65,
+   71,
+   72,
+   73,
+   74,
+   75,
+   81,
+   82,
+   83,
+   84,
+   85
+  ],
+  "redenering": "Ook de tweede melkmolaren zijn doorgebroken (onder 20 maanden, boven 24–30 maanden): alle 20 melktanden. Dus minstens ±2 jaar; volledig in occlusie rond 2½–3 jaar.",
+  "bron": "H6 › 6.2 doorbraaktijden melkgebit; H6 › 6.3 stadia"
+ },
+ {
+  "id": "lf-3j",
+  "leeftijdVan": 2.5,
+  "leeftijdTot": 6,
+  "aanwezig": [
+   51,
+   52,
+   53,
+   54,
+   55,
+   61,
+   62,
+   63,
+   64,
+   65,
+   71,
+   72,
+   73,
+   74,
+   75,
+   81,
+   82,
+   83,
+   84,
+   85
+  ],
+  "redenering": "Alle 20 melktanden in occlusie (rond 3 jaar). Geen enkele definitieve tand: de eerste molaar (6–7 jaar) ontbreekt nog → bovengrens 6 jaar. Op tanden alleen niet te onderscheiden van 4–5 jaar; vanaf 5 jaar begint de wortelresorptie van de melksnijtanden (alleen op een radiografie of schema te zien).",
+  "bron": "H6 › 6.2 het grote schema; H6 › 6.3 stadia"
+ },
+ {
+  "id": "lf-6-7j",
+  "leeftijdVan": 6,
+  "leeftijdTot": 7,
+  "aanwezig": [
+   16,
+   26,
+   31,
+   36,
+   41,
+   46,
+   51,
+   52,
+   53,
+   54,
+   55,
+   61,
+   62,
+   63,
+   64,
+   65,
+   72,
+   73,
+   74,
+   75,
+   82,
+   83,
+   84,
+   85
+  ],
+  "redenering": "Eerste definitieve molaren (6–7 jaar) distaal van de tweede melkmolaren en de definitieve centrale ondersnijtanden (6–7 jaar); de rest zijn melktanden. Eerste die ontbreekt: de laterale ondersnijtand en de centrale bovensnijtand (7–8 jaar). Dus ±6–7 jaar.",
+  "bron": "H6 › 6.2 doorbraaktijden definitief gebit; H6 › 6.3 stadia"
+ },
+ {
+  "id": "lf-8-9j",
+  "leeftijdVan": 8,
+  "leeftijdTot": 9,
+  "aanwezig": [
+   11,
+   12,
+   16,
+   21,
+   22,
+   26,
+   31,
+   32,
+   36,
+   41,
+   42,
+   46,
+   53,
+   54,
+   55,
+   63,
+   64,
+   65,
+   73,
+   74,
+   75,
+   83,
+   84,
+   85
+  ],
+  "redenering": "Alle definitieve snijtanden (de laterale bovensnijtand, 8–9 jaar, als laatste) en eerste molaren; hoektanden en melkmolaren zijn nog melktanden. Eerste die ontbreekt: de onderhoektand (9–10 jaar). Dus ±8–9 jaar.",
+  "bron": "H6 › 6.2 doorbraaktijden definitief gebit; H6 › 6.3 stadia"
+ },
+ {
+  "id": "lf-9-10j",
+  "leeftijdVan": 9,
+  "leeftijdTot": 10,
+  "aanwezig": [
+   11,
+   12,
+   16,
+   21,
+   22,
+   26,
+   31,
+   32,
+   33,
+   36,
+   41,
+   42,
+   43,
+   46,
+   53,
+   54,
+   55,
+   63,
+   64,
+   65,
+   74,
+   75,
+   84,
+   85
+  ],
+  "redenering": "Definitieve snijtanden, eerste molaren en onderhoektanden (9–10 jaar); boven staat nog de melkhoektand, alle melkmolaren staan er nog. Eerste die ontbreekt: de eerste premolaren (boven 10–11, onder 10–12 jaar). Dus ±9–10 jaar.",
+  "bron": "H6 › 6.2 doorbraaktijden definitief gebit; H6 › 6.3 stadia",
+  "teControleren": true
+ },
+ {
+  "id": "lf-11-12j",
+  "leeftijdVan": 11,
+  "leeftijdTot": 12,
+  "aanwezig": [
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   41,
+   42,
+   43,
+   44,
+   45,
+   46
+  ],
+  "redenering": "Alle premolaren (de tweede onderpremolaar, 11–12 jaar, als laatste) en de bovenhoektanden (11–12 jaar) zijn doorgebroken: geen melktanden meer. Eerste die ontbreekt: de tweede molaar (12–13 jaar). Dus ±11–12 jaar.",
+  "bron": "H6 › 6.2 doorbraaktijden definitief gebit; H6 › 6.3 stadia"
+ },
+ {
+  "id": "lf-12-13j",
+  "leeftijdVan": 12,
+  "leeftijdTot": 13,
+  "aanwezig": [
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   41,
+   42,
+   43,
+   44,
+   45,
+   46,
+   47
+  ],
+  "redenering": "Ook de tweede molaren (12–13 jaar) zijn doorgebroken: 28 definitieve tanden. Eerste die ontbreekt: de derde molaar (17–22 jaar). Dus minstens ±12–13 jaar.",
+  "bron": "H6 › 6.2 doorbraaktijden definitief gebit; H6 › 6.3 stadia"
+ },
+ {
+  "id": "lf-15j",
+  "leeftijdVan": 13,
+  "leeftijdTot": 17,
+  "aanwezig": [
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   41,
+   42,
+   43,
+   44,
+   45,
+   46,
+   47
+  ],
+  "redenering": "Alle 28 definitieve tanden, volledig in occlusie rond 15 jaar; nog geen wijsheidstanden (17–22 jaar). Op de tanden alleen: ouder dan ±12–13 en jonger dan ±17 jaar.",
+  "bron": "H6 › 6.2 doorbraaktijden definitief gebit; H6 › 6.2 het grote schema; H6 › 6.3 stadia"
+ },
+ {
+  "id": "lf-h6-d83",
+  "leeftijdVan": 12,
+  "leeftijdTot": 13,
+  "aanwezig": [
+   11,
+   13,
+   14,
+   16,
+   17,
+   21,
+   23,
+   24,
+   26,
+   27,
+   55,
+   65
+  ],
+  "beeld": "leeftijd/h6_d83.jpg",
+  "vraag": "Schat de leeftijd op basis van deze bovenkaak (wisselgebit).",
+  "opties": [
+   {
+    "tekst": "6–7 jaar",
+    "juist": false,
+    "waarom": "Op 6–7 jaar zijn alleen de eerste molaren doorgebroken; hier staan ook al hoektanden, premolaren en tweede molaren."
+   },
+   {
+    "tekst": "8–9 jaar",
+    "juist": false,
+    "waarom": "Op 8–9 jaar staan nog melkhoektanden en beide melkmolaren; hier zijn de hoektanden al definitief."
+   },
+   {
+    "tekst": "10–11 jaar",
+    "juist": false,
+    "waarom": "De tweede molaren (12–13 jaar) staan al in de boog, dus ouder dan 10–11."
+   },
+   {
+    "tekst": "12–13 jaar",
+    "juist": true
+   },
+   {
+    "tekst": "> 17 jaar",
+    "juist": false,
+    "waarom": "Dan zouden alle melktanden gewisseld zijn; hier staat nog een tweede melkmolaar."
+   }
+  ],
+  "redenering": "Bovenkaak (Z2: definitieve centrale snijtand, geen laterale snijtand, definitieve hoektand, eerste premolaar, tweede melkmolaar, eerste en tweede molaar). De tweede molaren (12–13 jaar) staan al in de boog, net als de bovenhoektanden (11–12) en de eerste premolaren; de tweede bovenmelkmolaren staan er nog (de tweede premolaar, 10–12 jaar, is nog niet door). Laatst doorgebroken: de tweede molaar → ±12 jaar; de achterblijvende melkmolaar wijst op een late tweede premolaar.",
+  "bron": "Z2 A14; H6 › 6.6; H6 › 6.2 doorbraaktijden definitief gebit; H6 › 6.3",
+  "teControleren": true
+ },
+ {
+  "id": "lf-pe-04",
+  "leeftijdVan": 9,
+  "leeftijdTot": 10,
+  "aanwezig": [
+   11,
+   12,
+   16,
+   21,
+   22,
+   26,
+   31,
+   32,
+   33,
+   36,
+   41,
+   42,
+   43,
+   46,
+   53,
+   54,
+   55,
+   63,
+   64,
+   65,
+   74,
+   75,
+   84,
+   85
+  ],
+  "beeld": "proef/d04.png",
+  "vraag": "Wat is de vermoedelijke leeftijd van deze patiënt?",
+  "opties": [
+   {
+    "tekst": "6-7j",
+    "juist": false,
+    "waarom": "Op 6–7 jaar is de onderhoektand (9–10 jaar) nog niet gewisseld; op het schema staat de definitieve onderhoektand al in de boog."
+   },
+   {
+    "tekst": "7-8j",
+    "juist": false,
+    "waarom": "Ook op 7–8 jaar is de onderhoektand nog een melktand."
+   },
+   {
+    "tekst": "8-9j",
+    "juist": false,
+    "waarom": "Op 8–9 jaar staat de melkonderhoektand er nog (de definitieve breekt door op 9–10 jaar)."
+   },
+   {
+    "tekst": "9-10j",
+    "juist": true
+   },
+   {
+    "tekst": "10-11j",
+    "juist": false,
+    "waarom": "Dan zouden de eerste premolaren (10–11 / 10–12 jaar) al doorgebroken zijn; op het schema staan nog beide melkmolaren boven en onder."
+   }
+  ],
+  "redenering": "Laatst doorgebroken: de definitieve onderhoektand (9–10 jaar) → ondergrens. Eerste die ontbreekt: de eerste premolaren (10–11 jaar); ook de bovenhoektand (11–12) zit nog boven de melkhoektand → bovengrens. Dus ±9–10 jaar.",
+  "bron": "Z2 A23; H6 › 6.2 doorbraaktijden definitief gebit; H6 › 6.3",
+  "teControleren": true
+ },
+ {
+  "id": "lf-pe-09",
+  "leeftijdVan": 6,
+  "leeftijdTot": 7,
+  "aanwezig": [
+   16,
+   26,
+   51,
+   52,
+   53,
+   54,
+   55,
+   61,
+   62,
+   63,
+   64,
+   65
+  ],
+  "beeld": "proef/d09.png",
+  "vraag": "Wat is de vermoedelijke leeftijd van deze patiënt?",
+  "opties": [
+   {
+    "tekst": "3-5 jaar",
+    "juist": false,
+    "waarom": "Op 3–5 jaar staan er enkel melktanden; hier staat achter de twee melkmolaren al een (gelere, grotere) eerste definitieve molaar."
+   },
+   {
+    "tekst": "5-7 jaar",
+    "juist": true
+   },
+   {
+    "tekst": "8-9 jaar",
+    "juist": false,
+    "waarom": "Op 8–9 jaar zijn de bovensnijtanden definitief: veel groter dan de laterale en geler; hier zijn alle snijtanden nog klein en melkwit."
+   },
+   {
+    "tekst": "10-11 jaar",
+    "juist": false,
+    "waarom": "Dan zouden de onderhoektanden (9–10) en eerste premolaren (10–12) al doorgebroken zijn; hier staan nog melkhoektanden en melkmolaren."
+   },
+   {
+    "tekst": "> 11 jaar",
+    "juist": false,
+    "waarom": "Na 11 jaar zijn bijna alle melktanden gewisseld; hier staan nog melksnijtanden en melkmolaren."
+   }
+  ],
+  "redenering": "Laatst doorgebroken: de eerste definitieve molaar achter de tweede melkmolaar (6–7 jaar) → ondergrens ±6. Eerste die ontbreekt: de definitieve centrale bovensnijtand (7–8 jaar); de bovensnijtanden zijn nog melktanden → bovengrens ±7.",
+  "bron": "Z2 A23; H6 › 6.3",
+  "teControleren": true
+ },
+ {
+  "id": "lf-pe-18",
+  "leeftijdVan": 11,
+  "leeftijdTot": 12,
+  "aanwezig": [
+   11,
+   12,
+   14,
+   15,
+   16,
+   21,
+   22,
+   24,
+   25,
+   26,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   41,
+   42,
+   43,
+   44,
+   45,
+   46,
+   53,
+   63
+  ],
+  "beeld": "proef/d18.png",
+  "vraag": "Wat is de vermoedelijke leeftijd van deze patiënt?",
+  "opties": [
+   {
+    "tekst": "8-9 jaar",
+    "juist": false,
+    "waarom": "Op 8–9 jaar zijn er nog geen premolaren; hier zijn ze doorgebroken."
+   },
+   {
+    "tekst": "10-11 jaar",
+    "juist": false,
+    "waarom": "Op het schema zijn ook de tweede premolaren (onder 11–12 jaar) al doorgebroken, dus minstens ±11 jaar."
+   },
+   {
+    "tekst": "11-12 jaar",
+    "juist": true
+   },
+   {
+    "tekst": "12-13 jaar",
+    "juist": false,
+    "waarom": "Op 12–13 jaar zijn de tweede molaren doorgebroken en is de bovenhoektand gewisseld; hier staat nog de melkhoektand boven."
+   },
+   {
+    "tekst": "> 14 jaar",
+    "juist": false,
+    "waarom": "Dan staan alle definitieve tanden (behalve de wijsheidstanden) in de mond; hier zit de bovenhoektand nog in het bot."
+   }
+  ],
+  "redenering": "Laatst doorgebroken: de tweede premolaren (11–12 jaar) → ondergrens. Eerste die ontbreekt: de bovenhoektand (11–12 jaar; de melkhoektand staat er nog) en de tweede molaren (12–13) → bovengrens. Dus ±11–12 jaar.",
+  "bron": "Z2 A23; H6 › 6.2; H6 › 6.3",
+  "teControleren": true
+ }
+]

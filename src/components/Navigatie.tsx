@@ -3,7 +3,7 @@
 import { useEffect, useState, type ReactNode } from "react";
 import { Link, NavLink, useLocation } from "react-router-dom";
 import type { Vak } from "../lib/vakken";
-import { GROEPEN, JAREN, VAKKEN, jaarVan, kernPaginas, zichtbaar, type Pagina, type VakInfo } from "../vakken/register";
+import { GROEPEN, VAKKEN, groepeerVakken, jaarLabel, kernPaginas, zichtbaar, type Pagina, type VakInfo } from "../vakken/register";
 import { useApp } from "../state";
 import { AccountKnop } from "./Account";
 import Icoon, { type IcoonNaam } from "./Icoon";
@@ -51,13 +51,19 @@ function VakkenLijst({ vak, klik }: { vak: Vak | null; klik?: () => void }) {
   const toon = (v: VakInfo) => !inst.gevolgd || inst.gevolgd.includes(v.id) || v.id === vak;
   return (
     <>
-      {JAREN.filter((jaar) => VAKKEN.some((v) => jaarVan(v) === jaar && toon(v))).map((jaar) => (
-        <div key={jaar}>
-          <p className="zijbalk-kop">{jaar}</p>
-          {VAKKEN.filter((v) => jaarVan(v) === jaar && toon(v)).map((v) => (
-            <Link key={v.id} to={v.basis} onClick={klik} aria-current={vak === v.id ? "true" : undefined} className={`zijbalk-regel ${vak === v.id ? "actief" : ""}`}>
-              <VakBadge vak={v} /><span className="min-w-0 truncate">{v.naam}</span>
-            </Link>
+      {/* per jaar; zijn er vakken van twee opleidingen, dan eerst per opleiding (kop "Geneeskunde" / "Tandheelkunde") */}
+      {groepeerVakken(VAKKEN.filter(toon)).map((g) => (
+        <div key={g.opleiding ?? "alle"}>
+          {g.opleiding && <p className="zb-sterk mt-4 px-2.5 text-[13px] font-bold">{g.opleiding}</p>}
+          {g.jaren.map(({ jaar, vakken }) => (
+            <div key={jaar}>
+              <p className="zijbalk-kop">{jaar}</p>
+              {vakken.map((v) => (
+                <Link key={v.id} to={v.basis} onClick={klik} aria-current={vak === v.id ? "true" : undefined} className={`zijbalk-regel ${vak === v.id ? "actief" : ""}`}>
+                  <VakBadge vak={v} /><span className="min-w-0 truncate">{v.naam}</span>
+                </Link>
+              ))}
+            </div>
           ))}
         </div>
       ))}
@@ -109,7 +115,7 @@ export function Zijbalk({ vak }: { vak: Vak | null }) {
             <button type="button" onClick={() => setKies((k) => !k)} aria-expanded={kies} aria-label="Wissel van vak"
               className="zb-vak flex w-full cursor-pointer items-center gap-3 rounded-xl px-2.5 py-2 text-left text-sm font-semibold transition">
               <VakBadge vak={huidig} maat="h-8 w-8 rounded-lg" size={18} />
-              <span className="min-w-0 flex-1"><span className="block truncate">{huidig.naam}</span><span className="zb-zacht block text-[11px] font-normal">{jaarVan(huidig)}</span></span>
+              <span className="min-w-0 flex-1"><span className="block truncate">{huidig.naam}</span><span className="zb-zacht block text-[11px] font-normal">{jaarLabel(huidig)}</span></span>
               <Icoon naam="ChevronsUpDown" size={15} className="zb-zacht" />
             </button>
             {kies ? <VakkenLijst vak={vak} /> : <div className="pt-2"><VakPaginas v={huidig} /></div>}

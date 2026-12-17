@@ -214,3 +214,28 @@ Fase 1–3 gebouwd (fase 4, widgets, bewust niet). Niet gecommit of gepubliceerd
 - Bank (17/12): 3650 vragen, 646 misvattingen, 344 oefeningen, 41 algoritmes, 145 beelden, 629 oude vragen; alle oudConcept-verwijzingen (1130) gekoppeld.
 - Herstel na de eindcontrole (`voorstellen/controle_spijs_site_2026-12-17.md`): beeldfiguren met meerdere panelen (geen afleider die zelf op de figuur staat), gegenereerde vragen erven `teControleren` (56 nu uit het proefexamen), `beeldVerklapt` uit het proefexamen, casusmotor verklapt het antwoord niet meer (sleutelwoordfilter) en heeft geen botsende of 0-jarige leeftijden, afleiders bij behandeling uit familie of orgaan (174 behandelcasussen), situatie als leesbare bijzin, uitleg bij "Juist."-vragen, dubbel label weg, tegelnamen lopen door in plaats van afgekapt (gedeelde `VakTegels`).
 - Nog te doen: `/analyse` koppelen (lesstofkoppeling zlspijs ontbreekt nog); de 38 beeldLet-notities "niet verklappend" in `scripts/spijs/BEELDLET_RAPPORT.md` nalezen; examendatum invullen; verdeling, minima, straf en duur van het proefexamen zijn schattingen; publiceren na ja van de gebruiker.
+
+## Morfologie der tanden (1e bachelor tandheelkunde, vanaf 17 december 2026)
+Opdracht: `../tandheelkunde/Morfologie der tanden/PROMPT_SITE_MORFOLOGIE.md`. Formaat van de inhoud: `src/vakken/morfologie/FORMAAT.md`.
+
+### Plan (fases)
+0. Bronnen + code lezen, `EXAMENANALYSE_MORFOLOGIE.md` (agent examenanalist).
+1. Registratie, opleidingsindeling, Lezen (H0–H6 + Z1), tandrecords + kenmerkentabel (26 records), Tandfiches, FDI-drill, tests.
+2. Beeldbank (≥ 150 beelden, alle 24 types) + herkenningstrainer in 6 stappen.
+3. Uitzonderingen- en stellinggeneratoren uit de kenmerkentabel; doorbraak- en leeftijdstrainer met SVG-tandenboog.
+4. Tekentrainer (kaders op schaal ×3, overlay prof, checklist, klikvragen, open vragen).
+5. Sessie, Oefenen, Examen (18 MC giscorrectie + 2 open), Rapport, preset proefexamen 10-12-2026.
+6. Controle (agent controleur), documentatie, publicatie.
+
+### Beslissingen
+- **Eigen werkkopie**: in `anatomie-trainer/` werkte een andere chat (tak `thk-ontleedkunde`, niet-bewaarde wijzigingen) en in `anatomie-trainer-pmz/` een derde (mondzorg). Morfologie is gebouwd in de git-worktree `anatomie-trainer-morf/` (tak `morfologie`, vanaf origin/main b373fd2) en wordt van daaruit naar `main` gepusht. Zelfde repo, dus "binnen anatomie-trainer".
+- **Opleidingsindeling**: nieuw optioneel veld `opleiding` in `VakInfo` (standaard Geneeskunde). Alleen als er vakken van twee opleidingen zichtbaar zijn, groepeert "Mijn vakken" eerst per opleiding. De andere tandheelkundevakken in aanbouw (ontleedkunde, mondzorg) gebruiken nog een eigen `jaar`-etiket; bij hun samenvoeging `opleiding: "Tandheelkunde"` zetten.
+- **Lezen** toont H0–H6 + Z1 (grote lijn). Z2 (oefenvragen) zit in de vragenbank, Z3 (verantwoording) niet op de site.
+- **Geen video's**: de goedgekeurde kanalen (Ninja Nerd, Kenhub, Professor Dave) hebben geen lessen over tandmorfologie per tand.
+- **Werkverdeling**: examenanalist; vragenmaker A (tanden, kenmerken, regels); vragenmaker B (vragen, open, tekenen, leeftijd + proefexamenbeelden); beeldbank-agent (beelden, tekeningen); bouwer (code). Elk schrijft alleen zijn eigen bestanden.
+- Examendatum: leeg tot de gebruiker ze invult (januari, exacte datum niet in de bronnen tenzij de examenanalist ze vindt).
+
+### Stand fase 1 (bouwer, 18/12)
+- Klaar: registratie (`Vak`, `mo:`, `isMorfKaart`, `maakVraagVoor` → null voor `morf`, register, routes lui, `useMorf`, tint #2f6f8f, eigen tandicoon, zoeken), opleidingsindeling (`opleiding`, `groepeerVakken`, `jaarLabel`; Mijn vakken, Vakken kiezen, zijbalk, beheer), `scripts/morf/extract_samenvatting.py` (77 + 5 secties, 81 figuren, woordcontrole), Lezen met klikbaar FDI-gebit en leeftijdsschuif, `schema.ts` + `inhoud.ts`, `fdi.ts`, `doorbraak.ts`, `kader.ts`, `score.ts`, `ui/Tandenboog.tsx`, Start, `scripts/validate_morf.ts` in `npm run validate`.
+- Controles: lint, build, validate geslaagd; alle morfologietests slagen (ook tegen de echte tanden.json). Volledige `npm test`: alleen timeouts (5 s) in andere vakken door een overbelaste machine (andere agents), slagen met `--testTimeout=60000`.
+- Fase 2 nodig: kaarten (`mo:*`) en `stand.ts` met echte totalen, Sessie, Oefenen (met `?hoofdstuk=`), Tandfiches, FDI-drill, herkenningstrainer (beelden.json), generatoren uit kenmerken/regels, doorbraak- en leeftijdstrainer, tekentrainer (tekeningen.json + `kader.ts`), proefexamen met `score.ts`, rapport. Op "Mijn vakken" toont de kaart nu "0 van 0 gestart · Vandaag klaar" tot er kaarten zijn.

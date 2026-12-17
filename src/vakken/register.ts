@@ -9,6 +9,8 @@ import type { IcoonNaam } from "../components/Icoon";
 
 export type Groep = "leren" | "oefenen" | "examen" | "voortgang";
 
+export type Opleiding = "Geneeskunde" | "Tandheelkunde";
+
 export const GROEPEN: { id: Groep; naam: string; uitleg: string }[] = [
   { id: "leren", naam: "Leren", uitleg: "De leerstof lezen en bekijken" },
   { id: "oefenen", naam: "Oefenen", uitleg: "Vragen en trainers" },
@@ -39,6 +41,8 @@ export type VakInfo = {
   uitleg: string;
   /** alleen vermeld voor vakken buiten de eerste bachelor */
   jaar?: string;
+  /** alleen vermeld voor vakken buiten Geneeskunde (standaard "Geneeskunde") */
+  opleiding?: Opleiding;
   sessie: string;
   paginas: Pagina[];
 };
@@ -241,10 +245,35 @@ export const VAKKEN: VakInfo[] = [
       rapport("/spijs/rapport"),
     ],
   },
+  {
+    id: "morfologie", naam: "Morfologie der tanden", kort: "Morfologie", icon: "Tand", basis: "/morf", sessie: "/morf", opleiding: "Tandheelkunde", jaar: "1e bachelor",
+    uitleg: "Tanden herkennen, kenmerken, doorbraak en tekenen in kaders",
+    paginas: [
+      start("/morf"),
+      lezen("/morf"),
+    ],
+  },
 ];
 
 export const JAREN = ["1e bachelor", "2e bachelor", "3e bachelor"];
 export const jaarVan = (v: VakInfo) => v.jaar ?? "1e bachelor";
+export const OPLEIDINGEN: Opleiding[] = ["Geneeskunde", "Tandheelkunde"];
+export const opleidingVan = (v: VakInfo): Opleiding => v.opleiding ?? "Geneeskunde";
+/** Jaar zoals getoond bij een vak (kicker, vakkiezer): "Tandheelkunde · 1e bachelor" buiten Geneeskunde, anders alleen het jaar. */
+export const jaarLabel = (v: VakInfo) => (opleidingVan(v) === "Geneeskunde" ? jaarVan(v) : `${opleidingVan(v)} · ${jaarVan(v)}`);
+
+export type VakGroep = { opleiding: Opleiding | null; jaren: { jaar: string; vakken: VakInfo[] }[] };
+/**
+ * Een lijst vakken gegroepeerd voor "Mijn vakken", vakken kiezen en de zijbalk: per jaar, en als er vakken van
+ * meer dan één opleiding in de lijst zitten eerst per opleiding (dan is `opleiding` ingevuld). Lege groepen vallen weg.
+ * Met één opleiding is er één groep met `opleiding: null`: precies de indeling per jaar van vroeger.
+ */
+export function groepeerVakken(lijst: VakInfo[]): VakGroep[] {
+  const per = (vakken: VakInfo[]) => JAREN.map((jaar) => ({ jaar, vakken: vakken.filter((v) => jaarVan(v) === jaar) })).filter((g) => g.vakken.length);
+  const opl = OPLEIDINGEN.filter((o) => lijst.some((v) => opleidingVan(v) === o));
+  if (opl.length <= 1) return [{ opleiding: null, jaren: per(lijst) }];
+  return opl.map((o) => ({ opleiding: o, jaren: per(lijst.filter((v) => opleidingVan(v) === o)) }));
+}
 export const vakInfo = (id: Vak) => VAKKEN.find((v) => v.id === id)!;
 
 /** De pagina's die je mag zien (de labeleditors bestaan alleen in `npm run dev`). */

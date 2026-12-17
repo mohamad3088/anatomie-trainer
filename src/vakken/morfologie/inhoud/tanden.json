@@ -1,0 +1,3995 @@
+[
+  {
+    "id": "t11",
+    "fdi": 11,
+    "gebit": "definitief",
+    "groep": "snijtand",
+    "kaak": "boven",
+    "naam": "centrale bovensnijtand",
+    "afk": "CBST",
+    "kern": "breedste snijtand, vierkant, rechte wortel, cingulum distaal, vestibulair vlak draait distaal naar linguaal",
+    "wortels": 1,
+    "cuspides": null,
+    "kenmerken": [
+      {
+        "aanzicht": "algemeen",
+        "tekst": "breedste snijtand, grotere kroon, breder cervicaal",
+        "bron": "H2 › 2.3 tabel 11 vs 12"
+      },
+      {
+        "aanzicht": "V",
+        "tekst": "kroon C-I > M-D maar meer vierkant",
+        "bron": "H2 › 2.3 tabel 11 vs 12"
+      },
+      {
+        "aanzicht": "V",
+        "tekst": "mesiaal vlak recht, distaal vlak afgerond (meer convex)",
+        "bron": "H2 › 2.2 algemene kenmerken snijtanden"
+      },
+      {
+        "aanzicht": "V",
+        "tekst": "M-I hoek bijna 90°, D-I hoek afgerond",
+        "bron": "H2 › 2.3 tabel 11 vs 12"
+      },
+      {
+        "aanzicht": "V",
+        "tekst": "snijrand loopt lichtjes schuin op naar distaal",
+        "bron": "H2 › 2.3 tabel 11 vs 12"
+      },
+      {
+        "aanzicht": "V",
+        "tekst": "mesiaal contactpunt in het incisaal derde, distaal contactpunt dichter bij de incisale rand dan bij 12",
+        "bron": "H2 › 2.3 tabel 11 vs 12"
+      },
+      {
+        "aanzicht": "L",
+        "tekst": "cingulum iets naar distaal gelegen",
+        "bron": "H2 › 2.3 tabel 11 vs 12"
+      },
+      {
+        "aanzicht": "L",
+        "tekst": "mesiale marginale kam langer dan de distale (door het distale cingulum)",
+        "bron": "H2 › 2.3 tabel 11 vs 12"
+      },
+      {
+        "aanzicht": "L",
+        "tekst": "linguale fossa breder, minder diep; zelden een put",
+        "bron": "H2 › 2.3 tabel 11 vs 12"
+      },
+      {
+        "aanzicht": "M",
+        "tekst": "wigvormig; maximale contour V en L in het cervicaal derde; S-vormige linguale outline",
+        "bron": "H2 › 2.2 algemene kenmerken snijtanden"
+      },
+      {
+        "aanzicht": "M",
+        "tekst": "snijrand iets vestibulair van de wortelas",
+        "bron": "H2 › 2.5 tabel boven- vs ondersnijtanden"
+      },
+      {
+        "aanzicht": "M",
+        "tekst": "iets meer uitgesproken concaviteit midden-incisaal",
+        "bron": "H2 › 2.3 tabel 11 vs 12"
+      },
+      {
+        "aanzicht": "O",
+        "tekst": "incisaal rechthoekig (M-D duidelijk > V-L); vestibulair vlak draait distaal om naar linguaal",
+        "bron": "H2 › 2.3 tabel 11 vs 12"
+      },
+      {
+        "aanzicht": "wortel",
+        "tekst": "wortel vrij recht (buiging naar distaal minder uitgesproken)",
+        "uitzondering": true,
+        "regel": "r-wortelpunt-distaal",
+        "bron": "H2 › 2.2 de wortel; Z1 › regels"
+      },
+      {
+        "aanzicht": "wortel",
+        "tekst": "wortel meer rond in doorsnede (niet breder V-L dan M-D)",
+        "uitzondering": true,
+        "regel": "r-wortel-vl",
+        "bron": "H2 › 2.2 de wortel; Z1 › regels"
+      },
+      {
+        "aanzicht": "wortel",
+        "tekst": "kleinste verhouding wortel/kroon (relatief korte wortel)",
+        "bron": "H2 › 2.3 tabel 11 vs 12"
+      },
+      {
+        "aanzicht": "algemeen",
+        "tekst": "slijtfacet linguaal",
+        "bron": "H2 › 2.5 tabel boven- vs ondersnijtanden"
+      }
+    ],
+    "argumenten": [
+      "breedste snijtand, kroon meer vierkant",
+      "wortel vrij recht en ronder in doorsnede",
+      "M-I hoek bijna 90°, D-I hoek afgerond; snijrand loopt slechts lichtjes schuin op naar distaal",
+      "cingulum iets naar distaal gelegen",
+      "incisaal: vestibulair vlak draait distaal om naar linguaal"
+    ],
+    "verwar": [
+      "t12"
+    ],
+    "vergelijk": [
+      {
+        "met": "t12",
+        "verschillen": [
+          {
+            "kenmerk": "grootte",
+            "deze": "breedste snijtand, grotere kroon, breder cervicaal",
+            "ander": "smaller en kleiner",
+            "bron": "H2 › 2.3 tabel 11 vs 12"
+          },
+          {
+            "kenmerk": "vorm (vestibulair)",
+            "deze": "kroon C-I > M-D maar meer vierkant",
+            "ander": "meer uitgerokken, rechthoekig",
+            "bron": "H2 › 2.3 tabel 11 vs 12"
+          },
+          {
+            "kenmerk": "incisale hoeken",
+            "deze": "M-I hoek bijna 90°, D-I hoek afgerond",
+            "ander": "beide hoeken meer afgerond",
+            "bron": "H2 › 2.3 tabel 11 vs 12"
+          },
+          {
+            "kenmerk": "snijrand",
+            "deze": "loopt lichtjes schuin op naar distaal",
+            "ander": "loopt schuiner op naar distaal",
+            "bron": "H2 › 2.3 tabel 11 vs 12"
+          },
+          {
+            "kenmerk": "distaal contactpunt",
+            "deze": "dichter bij de incisale rand",
+            "ander": "meer naar het middenderde",
+            "bron": "H2 › 2.3 tabel 11 vs 12"
+          },
+          {
+            "kenmerk": "wortel/kroon",
+            "deze": "kleinste verhouding wortel/kroon (relatief korte wortel)",
+            "ander": "relatief langere wortel",
+            "bron": "H2 › 2.3 tabel 11 vs 12"
+          },
+          {
+            "kenmerk": "wortel",
+            "deze": "vrij recht, ronder in doorsnede",
+            "ander": "wortelpunt buigt naar distaal",
+            "bron": "H2 › 2.3 tabel 11 vs 12"
+          },
+          {
+            "kenmerk": "cingulum",
+            "deze": "iets naar distaal gelegen",
+            "ander": "centraal",
+            "bron": "H2 › 2.3 tabel 11 vs 12"
+          },
+          {
+            "kenmerk": "marginale kammen",
+            "deze": "mesiale langer dan distale (door het distale cingulum)",
+            "ander": "mesiale langer dan distale (door de schuine snijrand)",
+            "bron": "H2 › 2.3 tabel 11 vs 12"
+          },
+          {
+            "kenmerk": "linguale fossa/put",
+            "deze": "breder, minder diep; zelden een put",
+            "ander": "dieper; vaak een linguale put",
+            "bron": "H2 › 2.3 tabel 11 vs 12"
+          },
+          {
+            "kenmerk": "incisaal aanzicht",
+            "deze": "rechthoekig (M-D duidelijk > V-L); vestibulair vlak draait distaal om naar linguaal",
+            "ander": "meer vierkant/rond; vestibulaire contour symmetrisch",
+            "bron": "H2 › 2.3 tabel 11 vs 12"
+          },
+          {
+            "kenmerk": "proximaal",
+            "deze": "iets meer uitgesproken concaviteit midden-incisaal",
+            "ander": "minder concaaf",
+            "bron": "H2 › 2.3 tabel 11 vs 12"
+          }
+        ]
+      }
+    ],
+    "tekening": "TOL_11.jpg",
+    "figuren": [
+      "TOL_kader11.jpg",
+      "TOL_snij_app2.jpg",
+      "H2_s006.jpg",
+      "H2_s008.jpg"
+    ],
+    "doorbraak": {
+      "van": 7,
+      "tot": 8,
+      "eenheid": "jaar",
+      "bron": "H6 › 6.2 doorbraaktijden definitief gebit"
+    },
+    "voorganger": "t51",
+    "afmetingen": {
+      "kroon": 11.2,
+      "wortel": 13,
+      "mdMax": 8.6,
+      "mdCerv": 6.4,
+      "vlMax": 7.1,
+      "vlCerv": 6.3,
+      "curvM": 2.8,
+      "curvD": 2.3
+    }
+  },
+  {
+    "id": "t12",
+    "fdi": 12,
+    "gebit": "definitief",
+    "groep": "snijtand",
+    "kaak": "boven",
+    "naam": "laterale bovensnijtand",
+    "afk": "LBST",
+    "kern": "smaller, alle hoeken afgerond, schuine snijrand, centraal cingulum met diepe put, wortel naar distaal",
+    "wortels": 1,
+    "cuspides": null,
+    "kenmerken": [
+      {
+        "aanzicht": "algemeen",
+        "tekst": "smaller en kleiner dan de centrale bovensnijtand",
+        "bron": "H2 › 2.3 tabel 11 vs 12"
+      },
+      {
+        "aanzicht": "V",
+        "tekst": "meer uitgerokken, rechthoekig",
+        "bron": "H2 › 2.3 tabel 11 vs 12"
+      },
+      {
+        "aanzicht": "V",
+        "tekst": "beide incisale hoeken meer afgerond",
+        "bron": "H2 › 2.3 tabel 11 vs 12"
+      },
+      {
+        "aanzicht": "V",
+        "tekst": "snijrand loopt schuiner op naar distaal",
+        "bron": "H2 › 2.3 tabel 11 vs 12"
+      },
+      {
+        "aanzicht": "V",
+        "tekst": "distaal contactpunt meer naar het middenderde",
+        "bron": "H2 › 2.3 tabel 11 vs 12"
+      },
+      {
+        "aanzicht": "L",
+        "tekst": "cingulum centraal",
+        "bron": "H2 › 2.3 tabel 11 vs 12"
+      },
+      {
+        "aanzicht": "L",
+        "tekst": "mesiale marginale kam langer dan de distale (door de schuine snijrand)",
+        "bron": "H2 › 2.3 tabel 11 vs 12"
+      },
+      {
+        "aanzicht": "L",
+        "tekst": "linguale fossa dieper; vaak een linguale put",
+        "bron": "H2 › 2.3 tabel 11 vs 12"
+      },
+      {
+        "aanzicht": "M",
+        "tekst": "minder concaaf",
+        "bron": "H2 › 2.3 tabel 11 vs 12"
+      },
+      {
+        "aanzicht": "M",
+        "tekst": "snijrand iets vestibulair van de wortelas",
+        "bron": "H2 › 2.5 tabel boven- vs ondersnijtanden"
+      },
+      {
+        "aanzicht": "O",
+        "tekst": "incisaal meer vierkant/rond; vestibulaire contour symmetrisch",
+        "bron": "H2 › 2.3 tabel 11 vs 12"
+      },
+      {
+        "aanzicht": "wortel",
+        "tekst": "wortelpunt buigt naar distaal",
+        "bron": "H2 › 2.3 tabel 11 vs 12"
+      },
+      {
+        "aanzicht": "wortel",
+        "tekst": "relatief langere wortel",
+        "bron": "H2 › 2.3 tabel 11 vs 12"
+      },
+      {
+        "aanzicht": "algemeen",
+        "tekst": "slijtfacet linguaal",
+        "bron": "H2 › 2.5 tabel boven- vs ondersnijtanden"
+      }
+    ],
+    "argumenten": [
+      "smaller en kleiner, kroon meer uitgerokken",
+      "beide incisale hoeken afgerond",
+      "snijrand loopt schuiner op naar distaal",
+      "wortelpunt buigt naar distaal",
+      "cingulum centraal met vaak een diepe linguale put"
+    ],
+    "verwar": [
+      "t11"
+    ],
+    "vergelijk": [
+      {
+        "met": "t11",
+        "verschillen": [
+          {
+            "kenmerk": "grootte",
+            "deze": "smaller en kleiner",
+            "ander": "breedste snijtand, grotere kroon, breder cervicaal",
+            "bron": "H2 › 2.3 tabel 11 vs 12"
+          },
+          {
+            "kenmerk": "vorm (vestibulair)",
+            "deze": "meer uitgerokken, rechthoekig",
+            "ander": "kroon C-I > M-D maar meer vierkant",
+            "bron": "H2 › 2.3 tabel 11 vs 12"
+          },
+          {
+            "kenmerk": "incisale hoeken",
+            "deze": "beide hoeken meer afgerond",
+            "ander": "M-I hoek bijna 90°, D-I hoek afgerond",
+            "bron": "H2 › 2.3 tabel 11 vs 12"
+          },
+          {
+            "kenmerk": "snijrand",
+            "deze": "loopt schuiner op naar distaal",
+            "ander": "loopt lichtjes schuin op naar distaal",
+            "bron": "H2 › 2.3 tabel 11 vs 12"
+          },
+          {
+            "kenmerk": "distaal contactpunt",
+            "deze": "meer naar het middenderde",
+            "ander": "dichter bij de incisale rand",
+            "bron": "H2 › 2.3 tabel 11 vs 12"
+          },
+          {
+            "kenmerk": "wortel/kroon",
+            "deze": "relatief langere wortel",
+            "ander": "kleinste verhouding wortel/kroon (relatief korte wortel)",
+            "bron": "H2 › 2.3 tabel 11 vs 12"
+          },
+          {
+            "kenmerk": "wortel",
+            "deze": "wortelpunt buigt naar distaal",
+            "ander": "vrij recht, ronder in doorsnede",
+            "bron": "H2 › 2.3 tabel 11 vs 12"
+          },
+          {
+            "kenmerk": "cingulum",
+            "deze": "centraal",
+            "ander": "iets naar distaal gelegen",
+            "bron": "H2 › 2.3 tabel 11 vs 12"
+          },
+          {
+            "kenmerk": "marginale kammen",
+            "deze": "mesiale langer dan distale (door de schuine snijrand)",
+            "ander": "mesiale langer dan distale (door het distale cingulum)",
+            "bron": "H2 › 2.3 tabel 11 vs 12"
+          },
+          {
+            "kenmerk": "linguale fossa/put",
+            "deze": "dieper; vaak een linguale put",
+            "ander": "breder, minder diep; zelden een put",
+            "bron": "H2 › 2.3 tabel 11 vs 12"
+          },
+          {
+            "kenmerk": "incisaal aanzicht",
+            "deze": "meer vierkant/rond; vestibulaire contour symmetrisch",
+            "ander": "rechthoekig (M-D duidelijk > V-L); vestibulair vlak draait distaal om naar linguaal",
+            "bron": "H2 › 2.3 tabel 11 vs 12"
+          },
+          {
+            "kenmerk": "proximaal",
+            "deze": "minder concaaf",
+            "ander": "iets meer uitgesproken concaviteit midden-incisaal",
+            "bron": "H2 › 2.3 tabel 11 vs 12"
+          }
+        ]
+      }
+    ],
+    "tekening": "TOL_12.jpg",
+    "figuren": [
+      "TOL_snij_app2.jpg"
+    ],
+    "doorbraak": {
+      "van": 8,
+      "tot": 9,
+      "eenheid": "jaar",
+      "bron": "H6 › 6.2 doorbraaktijden definitief gebit"
+    },
+    "voorganger": "t52",
+    "afmetingen": {
+      "kroon": 9.8,
+      "wortel": 13.4,
+      "mdMax": 6.6,
+      "mdCerv": 4.7,
+      "vlMax": 6.2,
+      "vlCerv": 5.8,
+      "curvM": 2.5,
+      "curvD": 1.9
+    }
+  },
+  {
+    "id": "t13",
+    "fdi": 13,
+    "gebit": "definitief",
+    "groep": "hoektand",
+    "kaak": "boven",
+    "naam": "bovenhoektand",
+    "afk": "BHT",
+    "kern": "langste tand, 105°, prominente V-kam, rijk palataal reliëf, deuk distovestibulair",
+    "wortels": 1,
+    "cuspides": 1,
+    "kenmerken": [
+      {
+        "aanzicht": "algemeen",
+        "tekst": "langste tand van de mond (kroon + wortel)",
+        "bron": "H3 › 3.1; H1 › 1.5 relatieve groottes"
+      },
+      {
+        "aanzicht": "V",
+        "tekst": "kroon is een vijfhoek met één cuspide",
+        "bron": "H3 › 3.2 algemene kenmerken hoektanden"
+      },
+      {
+        "aanzicht": "V",
+        "tekst": "mesiale cuspidearm korter dan de distale: top iets mesiaal van de middellijn",
+        "bron": "H3 › 3.2 algemene kenmerken hoektanden"
+      },
+      {
+        "aanzicht": "V",
+        "tekst": "cuspidehoek scherper, ±105°",
+        "bron": "H3 › 3.3 tabel 13 vs 43"
+      },
+      {
+        "aanzicht": "V",
+        "tekst": "mesiale krooncontour iets convex; duidelijke hoek tussen kroon en wortel",
+        "bron": "H3 › 3.3 tabel 13 vs 43"
+      },
+      {
+        "aanzicht": "V",
+        "tekst": "vestibulaire (labiale) kam duidelijk, prominenter dan bij de onderhoektand",
+        "bron": "H3 › 3.3 tabel 13 vs 43"
+      },
+      {
+        "aanzicht": "V",
+        "tekst": "kroonoutline meer convex distaal dan mesiaal; distaal contactpunt meer naar cervicaal",
+        "bron": "H3 › 3.2 algemene kenmerken hoektanden"
+      },
+      {
+        "aanzicht": "L",
+        "tekst": "uitgesproken cingulum, marginale kammen en driehoekige kam",
+        "bron": "H3 › 3.3 tabel 13 vs 43"
+      },
+      {
+        "aanzicht": "L",
+        "tekst": "cingulum breed en centraal",
+        "bron": "H3 › 3.3 tabel 13 vs 43"
+      },
+      {
+        "aanzicht": "M",
+        "tekst": "cuspidetop iets vestibulair van de wortellengteas",
+        "bron": "H3 › 3.3 tabel 13 vs 43"
+      },
+      {
+        "aanzicht": "M",
+        "tekst": "maximale vestibulaire contour in het cervicaal derde, iets meer naar incisaal; meer gebogen",
+        "bron": "H3 › 3.3 tabel 13 vs 43"
+      },
+      {
+        "aanzicht": "O",
+        "tekst": "incisale rand recht verloop M-D",
+        "bron": "H3 › 3.3 tabel 13 vs 43"
+      },
+      {
+        "aanzicht": "O",
+        "tekst": "vestibulaire contour asymmetrisch: een deuk distovestibulair (midden-cervicaal derde)",
+        "bron": "H3 › 3.3 tabel 13 vs 43"
+      },
+      {
+        "aanzicht": "wortel",
+        "tekst": "wortelpunt scherper, buigt naar distaal (meer uitgesproken dan bij de onderhoektand)",
+        "bron": "H3 › 3.2; H3 › 3.3"
+      },
+      {
+        "aanzicht": "wortel",
+        "tekst": "langste wortel (16,5 mm)",
+        "bron": "H1 › 1.10 tabel afmetingen"
+      },
+      {
+        "aanzicht": "algemeen",
+        "tekst": "slijtfacet linguaal, op de cuspidetop vaak diamantvormig",
+        "bron": "H3 › 3.2 algemene kenmerken hoektanden"
+      }
+    ],
+    "argumenten": [
+      "cuspidehoek scherp, ±105°",
+      "mesiaal duidelijke hoek (knik) tussen kroon en wortel",
+      "duidelijke, prominente vestibulaire kam",
+      "uitgesproken palataal reliëf: breed, centraal cingulum, marginale kammen en driehoekige kam",
+      "incisaal: rechte snijrand en een deuk distovestibulair"
+    ],
+    "verwar": [
+      "t43"
+    ],
+    "vergelijk": [
+      {
+        "met": "t43",
+        "verschillen": [
+          {
+            "kenmerk": "breedte",
+            "deze": "breder M-D",
+            "ander": "smaller M-D, slanker",
+            "bron": "H3 › 3.3 tabel 13 vs 43"
+          },
+          {
+            "kenmerk": "mesiale krooncontour (vestibulair)",
+            "deze": "iets convex, steekt mesiaal uit; duidelijke hoek tussen kroon en wortel",
+            "ander": "recht: de kroon loopt bijna in het verlengde van de wortel",
+            "bron": "H3 › 3.3 tabel 13 vs 43"
+          },
+          {
+            "kenmerk": "cuspidehoek",
+            "deze": "scherper, ±105°",
+            "ander": "stomper, ±120°",
+            "bron": "H3 › 3.3 tabel 13 vs 43"
+          },
+          {
+            "kenmerk": "mesiale cuspidearm",
+            "deze": "schuiner",
+            "ander": "meer horizontaal",
+            "bron": "H3 › 3.3 tabel 13 vs 43"
+          },
+          {
+            "kenmerk": "vestibulaire kam",
+            "deze": "duidelijk",
+            "ander": "minder uitgesproken",
+            "bron": "H3 › 3.3 tabel 13 vs 43"
+          },
+          {
+            "kenmerk": "contactpunten",
+            "deze": "meer naar cervicaal",
+            "ander": "meer naar incisaal",
+            "bron": "H3 › 3.3 tabel 13 vs 43"
+          },
+          {
+            "kenmerk": "wortelpunt",
+            "deze": "scherper, buigt naar distaal",
+            "ander": "stomper, vaker recht",
+            "bron": "H3 › 3.3 tabel 13 vs 43"
+          },
+          {
+            "kenmerk": "palataal vlak",
+            "deze": "uitgesproken cingulum, marginale kammen en driehoekige kam",
+            "ander": "vlakker, zachter reliëf; driehoekige kam weinig zichtbaar",
+            "bron": "H3 › 3.3 tabel 13 vs 43"
+          },
+          {
+            "kenmerk": "cingulum",
+            "deze": "breed en centraal",
+            "ander": "vaak iets naar distaal",
+            "bron": "H3 › 3.3 tabel 13 vs 43"
+          },
+          {
+            "kenmerk": "cuspidetop (proximaal)",
+            "deze": "iets vestibulair van de wortellengteas",
+            "ander": "iets linguaal van de wortellengteas",
+            "bron": "H3 › 3.3 tabel 13 vs 43"
+          },
+          {
+            "kenmerk": "maximale vestibulaire contour (proximaal)",
+            "deze": "in het cervicaal derde, iets meer naar incisaal; meer gebogen",
+            "ander": "meer naar cervicaal, minder gebogen",
+            "bron": "H3 › 3.3 tabel 13 vs 43"
+          },
+          {
+            "kenmerk": "incisale rand (incisaal)",
+            "deze": "recht verloop M-D",
+            "ander": "buigt aan de distale zijde iets naar linguaal",
+            "bron": "H3 › 3.3 tabel 13 vs 43"
+          },
+          {
+            "kenmerk": "vestibulaire contour (incisaal)",
+            "deze": "asymmetrisch: een deuk distovestibulair (midden-cervicaal derde)",
+            "ander": "symmetrisch afgerond",
+            "bron": "H3 › 3.3 tabel 13 vs 43"
+          },
+          {
+            "kenmerk": "slijtfacet",
+            "deze": "linguaal",
+            "ander": "vestibulair",
+            "bron": "H3 › 3.3 tabel 13 vs 43"
+          }
+        ]
+      },
+      {
+        "met": "t53",
+        "verschillen": [
+          {
+            "kenmerk": "breedte vs hoogte",
+            "deze": "rechthoekig (M-D < C-I)",
+            "ander": "ongeveer even breed als hoog",
+            "bron": "H6 › 6.5 melkhoektanden; H3 › 3.3"
+          },
+          {
+            "kenmerk": "mesiaal contactpunt",
+            "deze": "hoger dan het distale (algemene regel)",
+            "ander": "meer cervicaal dan het distale (uitzondering)",
+            "bron": "H6 › 6.5 melkhoektanden; H3 › 3.2"
+          },
+          {
+            "kenmerk": "mesiale cuspidearm",
+            "deze": "korter dan de distale: cuspidetop iets mesiaal",
+            "ander": "langer dan de distale: cuspidetop distaal van de middellijn (uitzondering)",
+            "bron": "H6 › 6.5 melkhoektanden; H3 › 3.2"
+          },
+          {
+            "kenmerk": "wortelpunt",
+            "deze": "scherper, buigt naar distaal",
+            "ander": "naar vestibulair gebogen, stomp",
+            "bron": "H6 › 6.5 melkhoektanden; H3 › 3.3"
+          }
+        ]
+      }
+    ],
+    "tekening": "TOL_13.jpg",
+    "figuren": [
+      "H3_s026.jpg",
+      "H3_s030.jpg",
+      "H3_s044.jpg",
+      "TOL_hoek_app4.jpg"
+    ],
+    "doorbraak": {
+      "van": 11,
+      "tot": 12,
+      "eenheid": "jaar",
+      "bron": "H6 › 6.2 doorbraaktijden definitief gebit"
+    },
+    "voorganger": "t53",
+    "afmetingen": {
+      "kroon": 10.6,
+      "wortel": 16.5,
+      "mdMax": 7.6,
+      "mdCerv": 5.6,
+      "vlMax": 8.1,
+      "vlCerv": 7.6,
+      "curvM": 2.1,
+      "curvD": 1.4
+    }
+  },
+  {
+    "id": "t14",
+    "fdi": 14,
+    "gebit": "definitief",
+    "groep": "premolaar",
+    "kaak": "boven",
+    "naam": "eerste bovenpremolaar",
+    "afk": "1ste BPM",
+    "kern": "2 wortels, mesiale arm langer, 105°, mesiale concaviteit en marginale groeve, lange centrale groeve, asymmetrisch",
+    "wortels": 2,
+    "cuspides": 2,
+    "kenmerken": [
+      {
+        "aanzicht": "V",
+        "tekst": "top V-cuspide distaal van de middellijn → mesiale arm langer (enige PM)",
+        "uitzondering": true,
+        "regel": "r-mesiale-arm",
+        "bron": "H4 › 4.4 tabel 14 vs 15; Z1 › regels"
+      },
+      {
+        "aanzicht": "V",
+        "tekst": "cuspidehoek V scherp, ±105°",
+        "bron": "H4 › 4.4 tabel 14 vs 15"
+      },
+      {
+        "aanzicht": "V",
+        "tekst": "vestibulaire kam prominent",
+        "bron": "H4 › 4.4 tabel 14 vs 15"
+      },
+      {
+        "aanzicht": "V",
+        "tekst": "indeuking vestibulair vlak mesiaal van de vestibulaire kam",
+        "bron": "H4 › 4.4 tabel 14 vs 15"
+      },
+      {
+        "aanzicht": "M",
+        "tekst": "kroon staat recht boven de wortel: trapezium",
+        "bron": "H4 › 4.3 tabel boven- vs onderpremolaren"
+      },
+      {
+        "aanzicht": "M",
+        "tekst": "V-cuspide duidelijk hoger dan de P-cuspide",
+        "bron": "H4 › 4.4 tabel 14 vs 15"
+      },
+      {
+        "aanzicht": "M",
+        "tekst": "mesiale concaviteit in de kroon cervicaal + indeuking wortel (mesiaal dieper)",
+        "bron": "H4 › 4.4 tabel 14 vs 15"
+      },
+      {
+        "aanzicht": "M",
+        "tekst": "mesiale marginale groeve bijna altijd aanwezig",
+        "bron": "H4 › 4.4 tabel 14 vs 15"
+      },
+      {
+        "aanzicht": "M",
+        "tekst": "mesiale marginale kam hoger dan de distale; marginale kammen horizontaal",
+        "bron": "H4 › 4.2 algemene kenmerken premolaren"
+      },
+      {
+        "aanzicht": "O",
+        "tekst": "rechthoekig, uitgerokken (V-L > M-D)",
+        "bron": "H4 › 4.3 tabel boven- vs onderpremolaren"
+      },
+      {
+        "aanzicht": "O",
+        "tekst": "centrale groeve lang",
+        "bron": "H4 › 4.4 tabel 14 vs 15"
+      },
+      {
+        "aanzicht": "O",
+        "tekst": "occlusale outline asymmetrisch: V-top naar distaal, P-top naar mesiaal; meer taper naar linguaal",
+        "bron": "H4 › 4.4 tabel 14 vs 15"
+      },
+      {
+        "aanzicht": "O",
+        "tekst": "transversale kam",
+        "bron": "H1 › 1.6 kammen; H4 › 4.4 tekening"
+      },
+      {
+        "aanzicht": "wortel",
+        "tekst": "gewoonlijk 2 wortels (V en P; linguale wortel korter), met furcatie",
+        "bron": "H4 › 4.4 tabel 14 vs 15"
+      },
+      {
+        "aanzicht": "wortel",
+        "tekst": "apicaal derde buigt iets naar distaal",
+        "bron": "H4 › 4.2 algemene kenmerken premolaren"
+      }
+    ],
+    "argumenten": [
+      "2 wortels (vestibulair en palataal)",
+      "top van de V-cuspide distaal: mesiale cuspidearm langer",
+      "cuspidehoek scherp, ±105°",
+      "lange centrale groeve",
+      "occlusaal rechthoekig uitgerokken en asymmetrisch"
+    ],
+    "verwar": [
+      "t15",
+      "t44"
+    ],
+    "vergelijk": [
+      {
+        "met": "t15",
+        "verschillen": [
+          {
+            "kenmerk": "top V-cuspide",
+            "deze": "distaal van de middellijn → mesiale arm langer (enige PM)",
+            "ander": "mesiaal → mesiale arm korter",
+            "bron": "H4 › 4.4 tabel 14 vs 15"
+          },
+          {
+            "kenmerk": "cuspidehoek V",
+            "deze": "scherp, ±105°",
+            "ander": "stomp, ±120°",
+            "bron": "H4 › 4.4 tabel 14 vs 15"
+          },
+          {
+            "kenmerk": "vestibulaire kam",
+            "deze": "prominent",
+            "ander": "minder uitgesproken",
+            "bron": "H4 › 4.4 tabel 14 vs 15"
+          },
+          {
+            "kenmerk": "aantal wortels",
+            "deze": "gewoonlijk 2 (V en P; linguale wortel korter), met furcatie",
+            "ander": "gewoonlijk 1",
+            "bron": "H4 › 4.4 tabel 14 vs 15"
+          },
+          {
+            "kenmerk": "hoogte V- t.o.v. P-cuspide",
+            "deze": "V duidelijk hoger",
+            "ander": "bijna even hoog",
+            "bron": "H4 › 4.4 tabel 14 vs 15"
+          },
+          {
+            "kenmerk": "top P-cuspide",
+            "deze": "iets mesiaal",
+            "ander": "iets mesiaal (bij beide)",
+            "bron": "H4 › 4.4 tabel 14 vs 15"
+          },
+          {
+            "kenmerk": "mesiale concaviteit",
+            "deze": "concaviteit in de kroon cervicaal (mesiaal) + indeuking wortel",
+            "ander": "geen concaviteit in de kroon",
+            "bron": "H4 › 4.4 tabel 14 vs 15"
+          },
+          {
+            "kenmerk": "indeuking in de wortel",
+            "deze": "mesiaal dieper",
+            "ander": "distaal duidelijker",
+            "bron": "H4 › 4.4 tabel 14 vs 15"
+          },
+          {
+            "kenmerk": "mesiale marginale groeve",
+            "deze": "bijna altijd aanwezig",
+            "ander": "weinig of niet",
+            "bron": "H4 › 4.4 tabel 14 vs 15"
+          },
+          {
+            "kenmerk": "centrale groeve",
+            "deze": "lang",
+            "ander": "kort: ±1/3 van de M-D breedte",
+            "bron": "H4 › 4.4 tabel 14 vs 15"
+          },
+          {
+            "kenmerk": "occlusale outline",
+            "deze": "asymmetrisch: V-top naar distaal, P-top naar mesiaal; meer taper naar linguaal",
+            "ander": "symmetrisch",
+            "bron": "H4 › 4.4 tabel 14 vs 15"
+          },
+          {
+            "kenmerk": "indeuking vestibulair vlak",
+            "deze": "mesiaal van de vestibulaire kam",
+            "ander": "distaal van de vestibulaire kam",
+            "bron": "H4 › 4.4 tabel 14 vs 15"
+          }
+        ]
+      },
+      {
+        "met": "t54",
+        "verschillen": [
+          {
+            "kenmerk": "wortels",
+            "deze": "gewoonlijk 2 (V en P; linguale wortel korter)",
+            "ander": "3 (P langste, DV kortste), lang, dun, afgeplat, sterk divergerend, furcatie juist boven de kroon",
+            "bron": "H6 › 6.5 eerste bovenmelkmolaar; H4 › 4.4"
+          },
+          {
+            "kenmerk": "groeven",
+            "deze": "lange centrale groeve, mesiale marginale groeve",
+            "ander": "de groeven vormen een H",
+            "bron": "H6 › 6.5 eerste bovenmelkmolaar; H4 › 4.4"
+          }
+        ]
+      }
+    ],
+    "tekening": "TOL_14.jpg",
+    "figuren": [
+      "H4_p020.jpg",
+      "H4_p022.jpg",
+      "H4_p024.jpg",
+      "H4_p026.jpg",
+      "H4_p028.jpg",
+      "H4_p029.jpg",
+      "H4_p032.jpg",
+      "H4_p049.jpg"
+    ],
+    "doorbraak": {
+      "van": 10,
+      "tot": 11,
+      "eenheid": "jaar",
+      "bron": "H6 › 6.2 doorbraaktijden definitief gebit"
+    },
+    "voorganger": "t54",
+    "afmetingen": {
+      "kroon": 8.6,
+      "wortel": 13.4,
+      "mdMax": 7.1,
+      "mdCerv": 4.8,
+      "vlMax": 9.2,
+      "vlCerv": 8.2,
+      "curvM": 1.1,
+      "curvD": 0.7
+    }
+  },
+  {
+    "id": "t15",
+    "fdi": 15,
+    "gebit": "definitief",
+    "groep": "premolaar",
+    "kaak": "boven",
+    "naam": "tweede bovenpremolaar",
+    "afk": "2de BPM",
+    "kern": "1 wortel, 120°, V en P bijna even hoog, korte centrale groeve, symmetrisch",
+    "wortels": 1,
+    "cuspides": 2,
+    "kenmerken": [
+      {
+        "aanzicht": "V",
+        "tekst": "top V-cuspide mesiaal → mesiale arm korter",
+        "bron": "H4 › 4.4 tabel 14 vs 15"
+      },
+      {
+        "aanzicht": "V",
+        "tekst": "cuspidehoek V stomp, ±120°",
+        "bron": "H4 › 4.4 tabel 14 vs 15"
+      },
+      {
+        "aanzicht": "V",
+        "tekst": "vestibulaire kam minder uitgesproken",
+        "bron": "H4 › 4.4 tabel 14 vs 15"
+      },
+      {
+        "aanzicht": "V",
+        "tekst": "indeuking vestibulair vlak distaal van de vestibulaire kam",
+        "bron": "H4 › 4.4 tabel 14 vs 15"
+      },
+      {
+        "aanzicht": "M",
+        "tekst": "kroon staat recht boven de wortel: trapezium",
+        "bron": "H4 › 4.3 tabel boven- vs onderpremolaren"
+      },
+      {
+        "aanzicht": "M",
+        "tekst": "V- en P-cuspide bijna even hoog",
+        "bron": "H4 › 4.4 tabel 14 vs 15"
+      },
+      {
+        "aanzicht": "M",
+        "tekst": "geen concaviteit in de kroon; mesiale marginale groeve weinig of niet",
+        "bron": "H4 › 4.4 tabel 14 vs 15"
+      },
+      {
+        "aanzicht": "O",
+        "tekst": "rechthoekig, uitgerokken (V-L > M-D)",
+        "bron": "H4 › 4.3 tabel boven- vs onderpremolaren"
+      },
+      {
+        "aanzicht": "O",
+        "tekst": "centrale groeve kort: ±1/3 van de M-D breedte",
+        "bron": "H4 › 4.4 tabel 14 vs 15"
+      },
+      {
+        "aanzicht": "O",
+        "tekst": "occlusale outline symmetrisch",
+        "bron": "H4 › 4.4 tabel 14 vs 15"
+      },
+      {
+        "aanzicht": "O",
+        "tekst": "transversale kam",
+        "bron": "H4 › 4.4 tekening"
+      },
+      {
+        "aanzicht": "wortel",
+        "tekst": "gewoonlijk 1 wortel; indeuking in de wortel distaal duidelijker",
+        "bron": "H4 › 4.4 tabel 14 vs 15"
+      }
+    ],
+    "argumenten": [
+      "1 wortel",
+      "cuspidehoek stomp, ±120°",
+      "V- en P-cuspide bijna even hoog",
+      "korte centrale groeve (±1/3 van de M-D breedte)",
+      "symmetrische occlusale outline"
+    ],
+    "verwar": [
+      "t14"
+    ],
+    "vergelijk": [
+      {
+        "met": "t14",
+        "verschillen": [
+          {
+            "kenmerk": "top V-cuspide",
+            "deze": "mesiaal → mesiale arm korter",
+            "ander": "distaal van de middellijn → mesiale arm langer (enige PM)",
+            "bron": "H4 › 4.4 tabel 14 vs 15"
+          },
+          {
+            "kenmerk": "cuspidehoek V",
+            "deze": "stomp, ±120°",
+            "ander": "scherp, ±105°",
+            "bron": "H4 › 4.4 tabel 14 vs 15"
+          },
+          {
+            "kenmerk": "vestibulaire kam",
+            "deze": "minder uitgesproken",
+            "ander": "prominent",
+            "bron": "H4 › 4.4 tabel 14 vs 15"
+          },
+          {
+            "kenmerk": "aantal wortels",
+            "deze": "gewoonlijk 1",
+            "ander": "gewoonlijk 2 (V en P; linguale wortel korter), met furcatie",
+            "bron": "H4 › 4.4 tabel 14 vs 15"
+          },
+          {
+            "kenmerk": "hoogte V- t.o.v. P-cuspide",
+            "deze": "bijna even hoog",
+            "ander": "V duidelijk hoger",
+            "bron": "H4 › 4.4 tabel 14 vs 15"
+          },
+          {
+            "kenmerk": "top P-cuspide",
+            "deze": "iets mesiaal (bij beide)",
+            "ander": "iets mesiaal",
+            "bron": "H4 › 4.4 tabel 14 vs 15"
+          },
+          {
+            "kenmerk": "mesiale concaviteit",
+            "deze": "geen concaviteit in de kroon",
+            "ander": "concaviteit in de kroon cervicaal (mesiaal) + indeuking wortel",
+            "bron": "H4 › 4.4 tabel 14 vs 15"
+          },
+          {
+            "kenmerk": "indeuking in de wortel",
+            "deze": "distaal duidelijker",
+            "ander": "mesiaal dieper",
+            "bron": "H4 › 4.4 tabel 14 vs 15"
+          },
+          {
+            "kenmerk": "mesiale marginale groeve",
+            "deze": "weinig of niet",
+            "ander": "bijna altijd aanwezig",
+            "bron": "H4 › 4.4 tabel 14 vs 15"
+          },
+          {
+            "kenmerk": "centrale groeve",
+            "deze": "kort: ±1/3 van de M-D breedte",
+            "ander": "lang",
+            "bron": "H4 › 4.4 tabel 14 vs 15"
+          },
+          {
+            "kenmerk": "occlusale outline",
+            "deze": "symmetrisch",
+            "ander": "asymmetrisch: V-top naar distaal, P-top naar mesiaal; meer taper naar linguaal",
+            "bron": "H4 › 4.4 tabel 14 vs 15"
+          },
+          {
+            "kenmerk": "indeuking vestibulair vlak",
+            "deze": "distaal van de vestibulaire kam",
+            "ander": "mesiaal van de vestibulaire kam",
+            "bron": "H4 › 4.4 tabel 14 vs 15"
+          }
+        ]
+      }
+    ],
+    "tekening": "TOL_15.jpg",
+    "figuren": [
+      "H4_p024.jpg",
+      "H4_p026.jpg",
+      "H4_p032.jpg",
+      "H4_p049.jpg"
+    ],
+    "doorbraak": {
+      "van": 10,
+      "tot": 12,
+      "eenheid": "jaar",
+      "bron": "H6 › 6.2 doorbraaktijden definitief gebit"
+    },
+    "voorganger": "t55",
+    "afmetingen": {
+      "kroon": 7.7,
+      "wortel": 14,
+      "mdMax": 6.6,
+      "mdCerv": 4.7,
+      "vlMax": 9,
+      "vlCerv": 8.1,
+      "curvM": 0.9,
+      "curvD": 0.6
+    }
+  },
+  {
+    "id": "t16",
+    "fdi": 16,
+    "gebit": "definitief",
+    "groep": "molaar",
+    "kaak": "boven",
+    "naam": "eerste bovenmolaar",
+    "afk": "1ste BM",
+    "kern": "3 wortels (divergent), MP > MV > DV > DP, knobbel van Carabelli (70%), schuine kam, parallellogram",
+    "wortels": 3,
+    "cuspides": 4,
+    "cuspidesVariant": "4 + vaak een knobbel van Carabelli (±70%)",
+    "kenmerken": [
+      {
+        "aanzicht": "algemeen",
+        "tekst": "breedste tand V-L",
+        "bron": "H5 › 5.5 tabel 16 vs 17; H1 › 1.5"
+      },
+      {
+        "aanzicht": "algemeen",
+        "tekst": "4 cuspides: MP > MV > DV > DP (grootte)",
+        "bron": "H5 › 5.5 tabel 16 vs 17"
+      },
+      {
+        "aanzicht": "V",
+        "tekst": "MV en DV bijna even groot; MV breder en hoger dan DV",
+        "bron": "H5 › 5.5 tabel 16 vs 17; H5 › 5.5 per aanzicht"
+      },
+      {
+        "aanzicht": "V",
+        "tekst": "top van de MP-cuspide (de hoogste) steekt tussen MV en DV door",
+        "bron": "H5 › 5.5 per aanzicht"
+      },
+      {
+        "aanzicht": "V",
+        "tekst": "vestibulaire groeve niet diep en niet cariësgevoelig",
+        "bron": "H5 › 5.5 per aanzicht"
+      },
+      {
+        "aanzicht": "V",
+        "tekst": "distaal vlak meer convex; mesiaal hoger dan distaal",
+        "bron": "H5 › 5.7 (les, voorbeeld 16)"
+      },
+      {
+        "aanzicht": "L",
+        "tekst": "MP de hoogste en grootste cuspide, vaak met de knobbel van Carabelli (±70%)",
+        "bron": "H5 › 5.5 per aanzicht; H5 › 5.5 tabel 16 vs 17"
+      },
+      {
+        "aanzicht": "L",
+        "tekst": "MP en DP bijna even hoog; DP groot",
+        "bron": "H5 › 5.5 tabel 16 vs 17"
+      },
+      {
+        "aanzicht": "L",
+        "tekst": "palatale groeve dieper, eindigt vaak in een put, cariësgevoelig",
+        "bron": "H5 › 5.5 per aanzicht"
+      },
+      {
+        "aanzicht": "M",
+        "tekst": "kroon staat recht (niet gekipt)",
+        "bron": "H5 › 5.5 per aanzicht"
+      },
+      {
+        "aanzicht": "M",
+        "tekst": "van mesiaal zie je maar 2 wortels: de MV-wortel verbergt de DV-wortel",
+        "bron": "H5 › 5.5 per aanzicht"
+      },
+      {
+        "aanzicht": "M",
+        "tekst": "mesiale marginale kam hoger dan de distale",
+        "bron": "H5 › 5.5 per aanzicht"
+      },
+      {
+        "aanzicht": "O",
+        "tekst": "occlusale outline parallellogram",
+        "bron": "H5 › 5.5 tabel 16 vs 17"
+      },
+      {
+        "aanzicht": "O",
+        "tekst": "schuine kam van MP naar DV (iets meer uitgesproken)",
+        "bron": "H5 › 5.5 tabel 16 vs 17; H5 › 5.5 per aanzicht"
+      },
+      {
+        "aanzicht": "O",
+        "tekst": "4 fossae: centrale (grootste), distaal schuine (sigaarvormig), mesiale driehoekige en distale driehoekige",
+        "bron": "H5 › 5.5 per aanzicht"
+      },
+      {
+        "aanzicht": "O",
+        "tekst": "versmalling van V naar L gering (door de grote DP)",
+        "uitzondering": true,
+        "regel": "r-kroon-smaller-linguaal",
+        "bron": "H5 › 5.5 tabel 16 vs 17; Z1 › regels"
+      },
+      {
+        "aanzicht": "wortel",
+        "tekst": "3 wortels: palataal (langste, banaanvormig), MV (breder en langer dan DV), DV (kortste)",
+        "bron": "H5 › 5.3 tabel boven- vs ondermolaren"
+      },
+      {
+        "aanzicht": "wortel",
+        "tekst": "wortels meer divergerend, gescheiden; furcatie dichter bij de cervixlijn",
+        "bron": "H5 › 5.5 tabel 16 vs 17"
+      }
+    ],
+    "argumenten": [
+      "knobbel van Carabelli op de MP-cuspide",
+      "grote DP-cuspide: MP en DP bijna even hoog",
+      "MV en DV bijna even groot",
+      "divergerende wortels met furcatie dicht bij de cervixlijn",
+      "occlusale outline parallellogram met geringe versmalling naar palataal"
+    ],
+    "verwar": [
+      "t17"
+    ],
+    "vergelijk": [
+      {
+        "met": "t17",
+        "verschillen": [
+          {
+            "kenmerk": "grootte",
+            "deze": "groter (breedste tand V-L)",
+            "ander": "kleiner",
+            "bron": "H5 › 5.5 tabel 16 vs 17"
+          },
+          {
+            "kenmerk": "cuspides",
+            "deze": "4: MP > MV > DV > DP (grootte) + vaak de knobbel van Carabelli",
+            "ander": "4, maar DP (DL) cuspide duidelijk kleiner, variabel, soms afwezig (dan 3 cuspides)",
+            "bron": "H5 › 5.5 tabel 16 vs 17"
+          },
+          {
+            "kenmerk": "knobbel van Carabelli",
+            "deze": "op de MP (ML) cuspide, in ±70%, sterk wisselend in grootte",
+            "ander": "nooit",
+            "bron": "H5 › 5.5 tabel 16 vs 17"
+          },
+          {
+            "kenmerk": "vestibulaire cuspides",
+            "deze": "MV en DV bijna even groot",
+            "ander": "DV duidelijk kleiner dan MV",
+            "bron": "H5 › 5.5 tabel 16 vs 17"
+          },
+          {
+            "kenmerk": "palatale cuspides",
+            "deze": "MP en DP bijna even hoog; DP groot",
+            "ander": "DP veel kleiner",
+            "bron": "H5 › 5.5 tabel 16 vs 17"
+          },
+          {
+            "kenmerk": "versmalling V → L",
+            "deze": "gering (door de grote DP)",
+            "ander": "duidelijk",
+            "bron": "H5 › 5.5 tabel 16 vs 17"
+          },
+          {
+            "kenmerk": "occlusale outline",
+            "deze": "parallellogram",
+            "ander": "meer getwist parallellogram met scherpere MV- en DL-hoeken; zonder DP-cuspide hartvormig",
+            "bron": "H5 › 5.5 tabel 16 vs 17"
+          },
+          {
+            "kenmerk": "schuine kam",
+            "deze": "aanwezig (iets meer uitgesproken)",
+            "ander": "aanwezig",
+            "bron": "H5 › 5.5 tabel 16 vs 17"
+          },
+          {
+            "kenmerk": "wortels",
+            "deze": "meer divergerend, gescheiden; furcatie dichter bij de cervixlijn",
+            "ander": "meer parallel, vaak versmolten; furcatie lager",
+            "bron": "H5 › 5.5 tabel 16 vs 17"
+          }
+        ]
+      },
+      {
+        "met": "t55",
+        "verschillen": [
+          {
+            "kenmerk": "grootte",
+            "deze": "groter (breedste tand V-L)",
+            "ander": "kleiner (\"kleine eerste definitieve molaar\")",
+            "bron": "H6 › 6.5 tweede melkmolaren; H1 › 1.5 relatieve groottes"
+          },
+          {
+            "kenmerk": "MV- t.o.v. MP-cuspide",
+            "deze": "MP is de grootste cuspide (MP > MV > DV > DP)",
+            "ander": "MV-cuspide bijna even groot als de MP-cuspide",
+            "bron": "H6 › 6.5 tweede bovenmelkmolaar; H5 › 5.5 tabel 16 vs 17"
+          },
+          {
+            "kenmerk": "palatale groeve",
+            "deze": "palatale groeve dieper, eindigt vaak in een put",
+            "ander": "P-groeve zonder fossa",
+            "bron": "H6 › 6.5 tweede bovenmelkmolaar; H5 › 5.5 per aanzicht"
+          }
+        ]
+      }
+    ],
+    "tekening": "TOL_16.jpg",
+    "figuren": [
+      "H5_s015.jpg",
+      "H5_s016.jpg",
+      "H5_s038.jpg",
+      "H5_s039.jpg",
+      "H5_s050.jpg",
+      "H5_s051.jpg",
+      "H5_s055.jpg",
+      "TOL_mol_app8.jpg"
+    ],
+    "doorbraak": {
+      "van": 6,
+      "tot": 7,
+      "eenheid": "jaar",
+      "bron": "H6 › 6.2 doorbraaktijden definitief gebit"
+    },
+    "afmetingen": {
+      "kroon": 7.5,
+      "wortel": 13.7,
+      "mdMax": 10.4,
+      "mdCerv": 7.9,
+      "vlMax": 11.5,
+      "vlCerv": 10.7,
+      "curvM": 0.7,
+      "curvD": 0.3
+    }
+  },
+  {
+    "id": "t17",
+    "fdi": 17,
+    "gebit": "definitief",
+    "groep": "molaar",
+    "kaak": "boven",
+    "naam": "tweede bovenmolaar",
+    "afk": "2de BM",
+    "kern": "kleine of afwezige DP, nooit Carabelli, meer getwist parallellogram (of hartvorm), wortels parallel/versmolten",
+    "wortels": 3,
+    "wortelsVariant": "vaak versmolten",
+    "cuspides": 4,
+    "cuspidesVariant": "DP soms afwezig (dan 3 cuspides, hartvorm)",
+    "kenmerken": [
+      {
+        "aanzicht": "algemeen",
+        "tekst": "kleiner dan de eerste bovenmolaar",
+        "bron": "H5 › 5.5 tabel 16 vs 17"
+      },
+      {
+        "aanzicht": "algemeen",
+        "tekst": "4 cuspides, maar DP (DL) cuspide duidelijk kleiner, variabel, soms afwezig (dan 3 cuspides)",
+        "bron": "H5 › 5.5 tabel 16 vs 17"
+      },
+      {
+        "aanzicht": "V",
+        "tekst": "DV duidelijk kleiner dan MV",
+        "bron": "H5 › 5.5 tabel 16 vs 17"
+      },
+      {
+        "aanzicht": "L",
+        "tekst": "MP de grootste cuspide; DP veel kleiner",
+        "bron": "H5 › 5.5 per aanzicht; Z2 A8"
+      },
+      {
+        "aanzicht": "L",
+        "tekst": "nooit een knobbel van Carabelli",
+        "bron": "H5 › 5.5 tabel 16 vs 17"
+      },
+      {
+        "aanzicht": "M",
+        "tekst": "kroon staat recht (niet gekipt); mesiale marginale kam hoger dan de distale",
+        "bron": "H5 › 5.5 per aanzicht"
+      },
+      {
+        "aanzicht": "O",
+        "tekst": "meer getwist parallellogram met scherpere MV- en DL-hoeken; zonder DP-cuspide hartvormig",
+        "bron": "H5 › 5.5 tabel 16 vs 17"
+      },
+      {
+        "aanzicht": "O",
+        "tekst": "versmalling V → L duidelijk",
+        "bron": "H5 › 5.5 tabel 16 vs 17"
+      },
+      {
+        "aanzicht": "O",
+        "tekst": "schuine kam aanwezig",
+        "bron": "H5 › 5.5 tabel 16 vs 17"
+      },
+      {
+        "aanzicht": "O",
+        "tekst": "4 fossae bij 4 cuspides; zonder DP-cuspide slechts drie",
+        "bron": "H5 › 5.5 per aanzicht"
+      },
+      {
+        "aanzicht": "wortel",
+        "tekst": "wortels meer parallel, vaak versmolten; furcatie lager",
+        "bron": "H5 › 5.5 tabel 16 vs 17"
+      }
+    ],
+    "argumenten": [
+      "DP-cuspide klein of afwezig",
+      "nooit een knobbel van Carabelli",
+      "meer getwist parallellogram of hartvorm",
+      "wortels parallel, vaak versmolten",
+      "DV duidelijk kleiner dan MV"
+    ],
+    "verwar": [
+      "t16"
+    ],
+    "vergelijk": [
+      {
+        "met": "t16",
+        "verschillen": [
+          {
+            "kenmerk": "grootte",
+            "deze": "kleiner",
+            "ander": "groter (breedste tand V-L)",
+            "bron": "H5 › 5.5 tabel 16 vs 17"
+          },
+          {
+            "kenmerk": "cuspides",
+            "deze": "4, maar DP (DL) cuspide duidelijk kleiner, variabel, soms afwezig (dan 3 cuspides)",
+            "ander": "4: MP > MV > DV > DP (grootte) + vaak de knobbel van Carabelli",
+            "bron": "H5 › 5.5 tabel 16 vs 17"
+          },
+          {
+            "kenmerk": "knobbel van Carabelli",
+            "deze": "nooit",
+            "ander": "op de MP (ML) cuspide, in ±70%, sterk wisselend in grootte",
+            "bron": "H5 › 5.5 tabel 16 vs 17"
+          },
+          {
+            "kenmerk": "vestibulaire cuspides",
+            "deze": "DV duidelijk kleiner dan MV",
+            "ander": "MV en DV bijna even groot",
+            "bron": "H5 › 5.5 tabel 16 vs 17"
+          },
+          {
+            "kenmerk": "palatale cuspides",
+            "deze": "DP veel kleiner",
+            "ander": "MP en DP bijna even hoog; DP groot",
+            "bron": "H5 › 5.5 tabel 16 vs 17"
+          },
+          {
+            "kenmerk": "versmalling V → L",
+            "deze": "duidelijk",
+            "ander": "gering (door de grote DP)",
+            "bron": "H5 › 5.5 tabel 16 vs 17"
+          },
+          {
+            "kenmerk": "occlusale outline",
+            "deze": "meer getwist parallellogram met scherpere MV- en DL-hoeken; zonder DP-cuspide hartvormig",
+            "ander": "parallellogram",
+            "bron": "H5 › 5.5 tabel 16 vs 17"
+          },
+          {
+            "kenmerk": "schuine kam",
+            "deze": "aanwezig",
+            "ander": "aanwezig (iets meer uitgesproken)",
+            "bron": "H5 › 5.5 tabel 16 vs 17"
+          },
+          {
+            "kenmerk": "wortels",
+            "deze": "meer parallel, vaak versmolten; furcatie lager",
+            "ander": "meer divergerend, gescheiden; furcatie dichter bij de cervixlijn",
+            "bron": "H5 › 5.5 tabel 16 vs 17"
+          }
+        ]
+      }
+    ],
+    "tekening": "TOL_17.jpg",
+    "figuren": [
+      "H5_s015.jpg",
+      "H5_s040.jpg",
+      "H5_s055.jpg",
+      "TOL_mol_app8.jpg"
+    ],
+    "doorbraak": {
+      "van": 12,
+      "tot": 13,
+      "eenheid": "jaar",
+      "bron": "H6 › 6.2 doorbraaktijden definitief gebit"
+    },
+    "afmetingen": {
+      "kroon": 7.6,
+      "wortel": 13.5,
+      "mdMax": 9.8,
+      "mdCerv": 7.6,
+      "vlMax": 11.4,
+      "vlCerv": 10.7,
+      "curvM": 0.6,
+      "curvD": 0.2
+    }
+  },
+  {
+    "id": "t18",
+    "fdi": 18,
+    "gebit": "definitief",
+    "groep": "molaar",
+    "kaak": "boven",
+    "naam": "derde bovenmolaar (wijsheidstand)",
+    "afk": "3de BM",
+    "kort": true,
+    "kern": "kleiner, meer bijkomende fissuren en groeven, morfologie zoals de eerste of tweede molaar, wortels vaak vergroeid met lage furcatie",
+    "wortels": 3,
+    "wortelsVariant": "vaak vergroeid, furcatie vaak laag (soms geen furcatie)",
+    "cuspides": null,
+    "cuspidesVariant": "kan op de eerste of tweede molaar lijken",
+    "kenmerken": [
+      {
+        "aanzicht": "algemeen",
+        "tekst": "kleiner (kroon en wortel), met een kleiner occlusaal vlak",
+        "bron": "H5 › 5.6 derde molaar"
+      },
+      {
+        "aanzicht": "O",
+        "tekst": "meer bijkomende fissuren en groeven",
+        "bron": "H5 › 5.6 derde molaar"
+      },
+      {
+        "aanzicht": "O",
+        "tekst": "de morfologie kan op die van de eerste of tweede molaar lijken",
+        "bron": "H5 › 5.6 derde molaar"
+      },
+      {
+        "aanzicht": "O",
+        "tekst": "een derde bovenmolaar kan zelfs een knobbel van Carabelli hebben",
+        "bron": "H5 › 5.6 derde molaar"
+      },
+      {
+        "aanzicht": "wortel",
+        "tekst": "wortels vaak vergroeid, furcatie vaak laag (soms geen furcatie)",
+        "bron": "H5 › 5.6 derde molaar"
+      },
+      {
+        "aanzicht": "wortel",
+        "tekst": "wortels dunner en puntiger; gebogen wortels buigen naar distaal",
+        "bron": "H5 › 5.6 derde molaar"
+      }
+    ],
+    "argumenten": [],
+    "verwar": [],
+    "doorbraak": {
+      "van": 17,
+      "tot": 22,
+      "eenheid": "jaar",
+      "bron": "H6 › 6.2 doorbraaktijden definitief gebit"
+    },
+    "teControleren": true,
+    "twijfel": "aantal wortels (3) afgeleid uit H5 › 5.3 (bovenmolaren 3); § 5.6 zegt alleen 'vaak vergroeid'. Aantal cuspides niet gegeven."
+  },
+  {
+    "id": "t41",
+    "fdi": 41,
+    "gebit": "definitief",
+    "groep": "snijtand",
+    "kaak": "onder",
+    "naam": "centrale ondersnijtand",
+    "afk": "COST",
+    "kern": "smalste tand, perfect symmetrisch, geen twist",
+    "wortels": 1,
+    "cuspides": null,
+    "kenmerken": [
+      {
+        "aanzicht": "algemeen",
+        "tekst": "smalste tand van de hele tandenboog",
+        "bron": "H2 › 2.4 tabel 41 vs 42"
+      },
+      {
+        "aanzicht": "V",
+        "tekst": "volledig symmetrisch: mesiaal even recht als distaal",
+        "uitzondering": true,
+        "regel": "r-mesiaal-recht",
+        "bron": "H2 › 2.4 tabel 41 vs 42; Z1 › regels"
+      },
+      {
+        "aanzicht": "V",
+        "tekst": "M-I en D-I hoek gelijk (beide recht)",
+        "uitzondering": true,
+        "regel": "r-incisale-hoeken",
+        "bron": "H2 › 2.4 tabel 41 vs 42; Z1 › regels"
+      },
+      {
+        "aanzicht": "V",
+        "tekst": "contactpunten M en D op dezelfde hoogte, vrij incisaal",
+        "uitzondering": true,
+        "regel": "r-contact-mesiaal-hoger",
+        "bron": "H2 › 2.4 tabel 41 vs 42; Z1 › regels"
+      },
+      {
+        "aanzicht": "L",
+        "tekst": "cingulum centraal → beide marginale kammen even lang",
+        "bron": "H2 › 2.4 tabel 41 vs 42"
+      },
+      {
+        "aanzicht": "L",
+        "tekst": "linguaal glad, zonder groeven of putten; zachte kammen en cingulum",
+        "bron": "H2 › 2.5 tabel boven- vs ondersnijtanden"
+      },
+      {
+        "aanzicht": "M",
+        "tekst": "snijrand iets linguaal van de wortelas",
+        "bron": "H2 › 2.5 tabel boven- vs ondersnijtanden"
+      },
+      {
+        "aanzicht": "O",
+        "tekst": "snijrand recht, symmetrisch: geen distolinguale twist",
+        "bron": "H2 › 2.4 tabel 41 vs 42"
+      },
+      {
+        "aanzicht": "wortel",
+        "tekst": "mesiaal/distaal enkel te herkennen via de lichte distale buiging van de wortelpunt",
+        "bron": "H2 › 2.4 tabel 41 vs 42"
+      },
+      {
+        "aanzicht": "wortel",
+        "tekst": "wortel M-D smal, V-L breed (afgeplat)",
+        "bron": "H2 › 2.5 tabel boven- vs ondersnijtanden"
+      },
+      {
+        "aanzicht": "algemeen",
+        "tekst": "slijtfacet vestibulair",
+        "bron": "H2 › 2.5 tabel boven- vs ondersnijtanden"
+      }
+    ],
+    "argumenten": [
+      "smalste tand van de tandenboog",
+      "volledig symmetrisch: mesiaal even recht als distaal",
+      "M-I en D-I hoek gelijk (beide recht)",
+      "contactpunten mesiaal en distaal op dezelfde hoogte",
+      "cingulum centraal en geen distolinguale twist"
+    ],
+    "verwar": [
+      "t42"
+    ],
+    "vergelijk": [
+      {
+        "met": "t42",
+        "verschillen": [
+          {
+            "kenmerk": "grootte",
+            "deze": "smalste tand van de hele tandenboog",
+            "ander": "iets breder en met langere wortel",
+            "bron": "H2 › 2.4 tabel 41 vs 42"
+          },
+          {
+            "kenmerk": "symmetrie",
+            "deze": "volledig symmetrisch: mesiaal even recht als distaal",
+            "ander": "distaal vlak meer gebogen; kroon lijkt naar distaal gekanteld",
+            "bron": "H2 › 2.4 tabel 41 vs 42"
+          },
+          {
+            "kenmerk": "incisale hoeken",
+            "deze": "M-I en D-I hoek gelijk (beide recht)",
+            "ander": "D-I hoek meer afgerond dan M-I hoek",
+            "bron": "H2 › 2.4 tabel 41 vs 42"
+          },
+          {
+            "kenmerk": "contactpunten",
+            "deze": "M en D op dezelfde hoogte, vrij incisaal",
+            "ander": "distaal contact meer naar apicaal",
+            "bron": "H2 › 2.4 tabel 41 vs 42"
+          },
+          {
+            "kenmerk": "cingulum",
+            "deze": "centraal → beide marginale kammen even lang",
+            "ander": "iets naar distaal → mesiale marginale kam langer",
+            "bron": "H2 › 2.4 tabel 41 vs 42"
+          },
+          {
+            "kenmerk": "snijrand (incisaal)",
+            "deze": "recht, symmetrisch",
+            "ander": "buigt aan de distale zijde om naar linguaal: de distolinguale twist",
+            "bron": "H2 › 2.4 tabel 41 vs 42"
+          },
+          {
+            "kenmerk": "mesiaal/distaal herkennen",
+            "deze": "erg moeilijk; enkel via de lichte distale buiging van de wortelpunt",
+            "ander": "makkelijk: gebogen distaal vlak, afgeronde D-I hoek, twist",
+            "bron": "H2 › 2.4 tabel 41 vs 42"
+          }
+        ]
+      }
+    ],
+    "tekening": "TOL_41.jpg",
+    "figuren": [
+      "TOL_snij_app2.jpg"
+    ],
+    "doorbraak": {
+      "van": 6,
+      "tot": 7,
+      "eenheid": "jaar",
+      "bron": "H6 › 6.2 doorbraaktijden definitief gebit"
+    },
+    "voorganger": "t81",
+    "afmetingen": {
+      "kroon": 8.8,
+      "wortel": 12.6,
+      "mdMax": 5.3,
+      "mdCerv": 3.5,
+      "vlMax": 5.7,
+      "vlCerv": 5.4,
+      "curvM": 2,
+      "curvD": 1.6
+    }
+  },
+  {
+    "id": "t42",
+    "fdi": 42,
+    "gebit": "definitief",
+    "groep": "snijtand",
+    "kaak": "onder",
+    "naam": "laterale ondersnijtand",
+    "afk": "LOST",
+    "kern": "distaal gebogen, D-I hoek afgerond, cingulum distaal, distolinguale twist",
+    "wortels": 1,
+    "cuspides": null,
+    "kenmerken": [
+      {
+        "aanzicht": "algemeen",
+        "tekst": "iets breder dan de centrale ondersnijtand en met langere wortel",
+        "bron": "H2 › 2.4 tabel 41 vs 42"
+      },
+      {
+        "aanzicht": "V",
+        "tekst": "distaal vlak meer gebogen; kroon lijkt naar distaal gekanteld",
+        "bron": "H2 › 2.4 tabel 41 vs 42"
+      },
+      {
+        "aanzicht": "V",
+        "tekst": "D-I hoek meer afgerond dan M-I hoek",
+        "bron": "H2 › 2.4 tabel 41 vs 42"
+      },
+      {
+        "aanzicht": "V",
+        "tekst": "distaal contact meer naar apicaal",
+        "bron": "H2 › 2.4 tabel 41 vs 42"
+      },
+      {
+        "aanzicht": "L",
+        "tekst": "cingulum iets naar distaal → mesiale marginale kam langer",
+        "bron": "H2 › 2.4 tabel 41 vs 42"
+      },
+      {
+        "aanzicht": "L",
+        "tekst": "linguaal glad, zonder groeven of putten; zachte kammen en cingulum",
+        "bron": "H2 › 2.5 tabel boven- vs ondersnijtanden"
+      },
+      {
+        "aanzicht": "M",
+        "tekst": "de distolinguale hoek van de snijrand steekt iets aan de linguale kant uit",
+        "bron": "H2 › 2.4 (les)"
+      },
+      {
+        "aanzicht": "M",
+        "tekst": "snijrand iets linguaal van de wortelas",
+        "bron": "H2 › 2.5 tabel boven- vs ondersnijtanden"
+      },
+      {
+        "aanzicht": "O",
+        "tekst": "snijrand buigt aan de distale zijde om naar linguaal: de distolinguale twist",
+        "bron": "H2 › 2.4 tabel 41 vs 42"
+      },
+      {
+        "aanzicht": "wortel",
+        "tekst": "wortelpunt buigt naar distaal",
+        "bron": "H2 › 2.4 (les, voorbeeld 32)"
+      },
+      {
+        "aanzicht": "algemeen",
+        "tekst": "slijtfacet vestibulair",
+        "bron": "H2 › 2.5 tabel boven- vs ondersnijtanden"
+      }
+    ],
+    "argumenten": [
+      "distaal vlak meer gebogen, kroon lijkt naar distaal gekanteld",
+      "D-I hoek meer afgerond dan M-I hoek",
+      "distaal contactpunt meer naar apicaal",
+      "cingulum iets naar distaal, mesiale marginale kam langer",
+      "distolinguale twist van de snijrand"
+    ],
+    "verwar": [
+      "t41"
+    ],
+    "vergelijk": [
+      {
+        "met": "t41",
+        "verschillen": [
+          {
+            "kenmerk": "grootte",
+            "deze": "iets breder en met langere wortel",
+            "ander": "smalste tand van de hele tandenboog",
+            "bron": "H2 › 2.4 tabel 41 vs 42"
+          },
+          {
+            "kenmerk": "symmetrie",
+            "deze": "distaal vlak meer gebogen; kroon lijkt naar distaal gekanteld",
+            "ander": "volledig symmetrisch: mesiaal even recht als distaal",
+            "bron": "H2 › 2.4 tabel 41 vs 42"
+          },
+          {
+            "kenmerk": "incisale hoeken",
+            "deze": "D-I hoek meer afgerond dan M-I hoek",
+            "ander": "M-I en D-I hoek gelijk (beide recht)",
+            "bron": "H2 › 2.4 tabel 41 vs 42"
+          },
+          {
+            "kenmerk": "contactpunten",
+            "deze": "distaal contact meer naar apicaal",
+            "ander": "M en D op dezelfde hoogte, vrij incisaal",
+            "bron": "H2 › 2.4 tabel 41 vs 42"
+          },
+          {
+            "kenmerk": "cingulum",
+            "deze": "iets naar distaal → mesiale marginale kam langer",
+            "ander": "centraal → beide marginale kammen even lang",
+            "bron": "H2 › 2.4 tabel 41 vs 42"
+          },
+          {
+            "kenmerk": "snijrand (incisaal)",
+            "deze": "buigt aan de distale zijde om naar linguaal: de distolinguale twist",
+            "ander": "recht, symmetrisch",
+            "bron": "H2 › 2.4 tabel 41 vs 42"
+          },
+          {
+            "kenmerk": "mesiaal/distaal herkennen",
+            "deze": "makkelijk: gebogen distaal vlak, afgeronde D-I hoek, twist",
+            "ander": "erg moeilijk; enkel via de lichte distale buiging van de wortelpunt",
+            "bron": "H2 › 2.4 tabel 41 vs 42"
+          }
+        ]
+      }
+    ],
+    "tekening": "TOL_42.jpg",
+    "figuren": [
+      "H2_s039.jpg",
+      "TOL_snij_app2.jpg"
+    ],
+    "doorbraak": {
+      "van": 7,
+      "tot": 8,
+      "eenheid": "jaar",
+      "bron": "H6 › 6.2 doorbraaktijden definitief gebit"
+    },
+    "voorganger": "t82",
+    "afmetingen": {
+      "kroon": 9.4,
+      "wortel": 13.5,
+      "mdMax": 5.7,
+      "mdCerv": 3.8,
+      "vlMax": 6.1,
+      "vlCerv": 5.8,
+      "curvM": 2.1,
+      "curvD": 1.5
+    }
+  },
+  {
+    "id": "t43",
+    "fdi": 43,
+    "gebit": "definitief",
+    "groep": "hoektand",
+    "kaak": "onder",
+    "naam": "onderhoektand",
+    "afk": "OHT",
+    "kern": "langste kroon, 120°, mesiaal loopt de kroon recht over in de wortel, snijrand distaal naar linguaal",
+    "wortels": 1,
+    "cuspides": 1,
+    "kenmerken": [
+      {
+        "aanzicht": "algemeen",
+        "tekst": "langste kroon (11 mm)",
+        "bron": "H1 › 1.5 relatieve groottes; H1 › 1.10"
+      },
+      {
+        "aanzicht": "V",
+        "tekst": "smaller M-D, slanker dan de bovenhoektand",
+        "bron": "H3 › 3.3 tabel 13 vs 43"
+      },
+      {
+        "aanzicht": "V",
+        "tekst": "mesiale krooncontour recht: de kroon loopt bijna in het verlengde van de wortel",
+        "bron": "H3 › 3.3 tabel 13 vs 43"
+      },
+      {
+        "aanzicht": "V",
+        "tekst": "cuspidehoek stomper, ±120°",
+        "bron": "H3 › 3.3 tabel 13 vs 43"
+      },
+      {
+        "aanzicht": "V",
+        "tekst": "mesiale cuspidearm meer horizontaal; mesiale arm korter dan de distale",
+        "bron": "H3 › 3.3; H3 › 3.2"
+      },
+      {
+        "aanzicht": "V",
+        "tekst": "vestibulaire kam minder uitgesproken",
+        "bron": "H3 › 3.3 tabel 13 vs 43"
+      },
+      {
+        "aanzicht": "V",
+        "tekst": "contactpunten meer naar incisaal",
+        "bron": "H3 › 3.3 tabel 13 vs 43"
+      },
+      {
+        "aanzicht": "L",
+        "tekst": "vlakker, zachter reliëf; driehoekige kam weinig zichtbaar",
+        "bron": "H3 › 3.3 tabel 13 vs 43"
+      },
+      {
+        "aanzicht": "L",
+        "tekst": "cingulum vaak iets naar distaal",
+        "bron": "H3 › 3.3 tabel 13 vs 43"
+      },
+      {
+        "aanzicht": "M",
+        "tekst": "cuspidetop iets linguaal van de wortellengteas",
+        "bron": "H3 › 3.3 tabel 13 vs 43"
+      },
+      {
+        "aanzicht": "M",
+        "tekst": "maximale vestibulaire contour meer naar cervicaal, minder gebogen",
+        "bron": "H3 › 3.3 tabel 13 vs 43"
+      },
+      {
+        "aanzicht": "O",
+        "tekst": "incisale rand buigt aan de distale zijde iets naar linguaal",
+        "bron": "H3 › 3.3 tabel 13 vs 43"
+      },
+      {
+        "aanzicht": "O",
+        "tekst": "vestibulaire contour symmetrisch afgerond",
+        "bron": "H3 › 3.3 tabel 13 vs 43"
+      },
+      {
+        "aanzicht": "wortel",
+        "tekst": "wortelpunt stomper, vaker recht",
+        "uitzondering": true,
+        "regel": "r-wortelpunt-distaal",
+        "bron": "H3 › 3.3; Z1 › regels"
+      },
+      {
+        "aanzicht": "algemeen",
+        "tekst": "slijtfacet vestibulair",
+        "bron": "H3 › 3.3 tabel 13 vs 43"
+      }
+    ],
+    "argumenten": [
+      "mesiaal loopt de kroon bijna recht over in de wortel",
+      "cuspidehoek stomp, ±120°",
+      "smaller M-D en slanker, met de langste kroon",
+      "vlakker palataal reliëf met cingulum iets naar distaal",
+      "snijrand buigt aan de distale zijde iets naar linguaal; cuspidetop linguaal van de wortelas"
+    ],
+    "verwar": [
+      "t13"
+    ],
+    "vergelijk": [
+      {
+        "met": "t13",
+        "verschillen": [
+          {
+            "kenmerk": "breedte",
+            "deze": "smaller M-D, slanker",
+            "ander": "breder M-D",
+            "bron": "H3 › 3.3 tabel 13 vs 43"
+          },
+          {
+            "kenmerk": "mesiale krooncontour (vestibulair)",
+            "deze": "recht: de kroon loopt bijna in het verlengde van de wortel",
+            "ander": "iets convex, steekt mesiaal uit; duidelijke hoek tussen kroon en wortel",
+            "bron": "H3 › 3.3 tabel 13 vs 43"
+          },
+          {
+            "kenmerk": "cuspidehoek",
+            "deze": "stomper, ±120°",
+            "ander": "scherper, ±105°",
+            "bron": "H3 › 3.3 tabel 13 vs 43"
+          },
+          {
+            "kenmerk": "mesiale cuspidearm",
+            "deze": "meer horizontaal",
+            "ander": "schuiner",
+            "bron": "H3 › 3.3 tabel 13 vs 43"
+          },
+          {
+            "kenmerk": "vestibulaire kam",
+            "deze": "minder uitgesproken",
+            "ander": "duidelijk",
+            "bron": "H3 › 3.3 tabel 13 vs 43"
+          },
+          {
+            "kenmerk": "contactpunten",
+            "deze": "meer naar incisaal",
+            "ander": "meer naar cervicaal",
+            "bron": "H3 › 3.3 tabel 13 vs 43"
+          },
+          {
+            "kenmerk": "wortelpunt",
+            "deze": "stomper, vaker recht",
+            "ander": "scherper, buigt naar distaal",
+            "bron": "H3 › 3.3 tabel 13 vs 43"
+          },
+          {
+            "kenmerk": "palataal vlak",
+            "deze": "vlakker, zachter reliëf; driehoekige kam weinig zichtbaar",
+            "ander": "uitgesproken cingulum, marginale kammen en driehoekige kam",
+            "bron": "H3 › 3.3 tabel 13 vs 43"
+          },
+          {
+            "kenmerk": "cingulum",
+            "deze": "vaak iets naar distaal",
+            "ander": "breed en centraal",
+            "bron": "H3 › 3.3 tabel 13 vs 43"
+          },
+          {
+            "kenmerk": "cuspidetop (proximaal)",
+            "deze": "iets linguaal van de wortellengteas",
+            "ander": "iets vestibulair van de wortellengteas",
+            "bron": "H3 › 3.3 tabel 13 vs 43"
+          },
+          {
+            "kenmerk": "maximale vestibulaire contour (proximaal)",
+            "deze": "meer naar cervicaal, minder gebogen",
+            "ander": "in het cervicaal derde, iets meer naar incisaal; meer gebogen",
+            "bron": "H3 › 3.3 tabel 13 vs 43"
+          },
+          {
+            "kenmerk": "incisale rand (incisaal)",
+            "deze": "buigt aan de distale zijde iets naar linguaal",
+            "ander": "recht verloop M-D",
+            "bron": "H3 › 3.3 tabel 13 vs 43"
+          },
+          {
+            "kenmerk": "vestibulaire contour (incisaal)",
+            "deze": "symmetrisch afgerond",
+            "ander": "asymmetrisch: een deuk distovestibulair (midden-cervicaal derde)",
+            "bron": "H3 › 3.3 tabel 13 vs 43"
+          },
+          {
+            "kenmerk": "slijtfacet",
+            "deze": "vestibulair",
+            "ander": "linguaal",
+            "bron": "H3 › 3.3 tabel 13 vs 43"
+          }
+        ]
+      }
+    ],
+    "tekening": "TOL_43.jpg",
+    "figuren": [
+      "H3_s030.jpg",
+      "H3_s044.jpg",
+      "TOL_hoek_app4.jpg"
+    ],
+    "doorbraak": {
+      "van": 9,
+      "tot": 10,
+      "eenheid": "jaar",
+      "bron": "H6 › 6.2 doorbraaktijden definitief gebit"
+    },
+    "voorganger": "t83",
+    "afmetingen": {
+      "kroon": 11,
+      "wortel": 15.9,
+      "mdMax": 6.8,
+      "mdCerv": 5.2,
+      "vlMax": 7.7,
+      "vlCerv": 7.5,
+      "curvM": 2.4,
+      "curvD": 1.6
+    }
+  },
+  {
+    "id": "t44",
+    "fdi": 44,
+    "gebit": "definitief",
+    "groep": "premolaar",
+    "kaak": "onder",
+    "naam": "eerste onderpremolaar",
+    "afk": "1ste OPM",
+    "kern": "schuin occlusaal vlak, niet-functionele L-cuspide, 110°, mesiaal contact lager, 45°-kam, diamant, slangenogen",
+    "wortels": 1,
+    "cuspides": 2,
+    "kenmerken": [
+      {
+        "aanzicht": "V",
+        "tekst": "cuspidehoek V scherp, ±110°",
+        "bron": "H4 › 4.5 tabel 44 vs 45"
+      },
+      {
+        "aanzicht": "V",
+        "tekst": "kroon langer, meer taper naar cervicaal; vestibulaire kam prominent",
+        "bron": "H4 › 4.5 tabel 44 vs 45"
+      },
+      {
+        "aanzicht": "V",
+        "tekst": "mesiaal contactpunt lager (meer cervicaal) dan distaal",
+        "uitzondering": true,
+        "regel": "r-contact-mesiaal-hoger",
+        "bron": "H4 › 4.5 tabel 44 vs 45; Z1 › regels"
+      },
+      {
+        "aanzicht": "M",
+        "tekst": "mesiale marginale kam lager dan de distale",
+        "uitzondering": true,
+        "regel": "r-marginale-kam-hoger",
+        "bron": "H4 › 4.5 tabel 44 vs 45; Z1 › regels"
+      },
+      {
+        "aanzicht": "M",
+        "tekst": "mesiale marginale kam schuin, ±45°, parallel aan de vestibulaire driehoekige kam",
+        "uitzondering": true,
+        "regel": "r-marginale-kammen-horizontaal",
+        "bron": "H4 › 4.5 tabel 44 vs 45; Z1 › regels"
+      },
+      {
+        "aanzicht": "M",
+        "tekst": "linguale cuspide zeer klein, niet functioneel",
+        "bron": "H4 › 4.5 tabel 44 vs 45"
+      },
+      {
+        "aanzicht": "M",
+        "tekst": "zeer groot hoogteverschil V-L: schuin occlusaal vlak",
+        "bron": "H4 › 4.5 tabel 44 vs 45"
+      },
+      {
+        "aanzicht": "M",
+        "tekst": "kroon sterk naar linguaal gekipt: parallellogram",
+        "bron": "H4 › 4.5 tabel 44 vs 45; H4 › 4.3"
+      },
+      {
+        "aanzicht": "L",
+        "tekst": "mesiolinguale groeve: scheidt mesiale marginale kam van linguale cuspide",
+        "bron": "H4 › 4.5 tabel 44 vs 45"
+      },
+      {
+        "aanzicht": "O",
+        "tekst": "occlusale outline diamant (ruit): mesiolinguaal \"ingedeukt\", M-L vlak maakt 45° met het L-vlak",
+        "bron": "H4 › 4.5 tabel 44 vs 45"
+      },
+      {
+        "aanzicht": "O",
+        "tekst": "prominente transversale kam",
+        "bron": "H4 › 4.5 tabel 44 vs 45"
+      },
+      {
+        "aanzicht": "O",
+        "tekst": "geen echte centrale groeve; mesiale en distale put = \"slangenogen\"",
+        "bron": "H4 › 4.5 tabel 44 vs 45"
+      },
+      {
+        "aanzicht": "wortel",
+        "tekst": "wortelpunt buigt naar distaal",
+        "bron": "H4 › 4.5 (les, voorbeeld 44)"
+      }
+    ],
+    "argumenten": [
+      "mesiaal contactpunt en marginale kam lager dan distaal",
+      "mesiale marginale kam schuin, ±45°",
+      "zeer kleine, niet-functionele linguale cuspide met schuin occlusaal vlak",
+      "diamantvormige occlusale outline met twee slangenogen",
+      "cuspidehoek ±110°"
+    ],
+    "verwar": [
+      "t45",
+      "t14"
+    ],
+    "vergelijk": [
+      {
+        "met": "t45",
+        "verschillen": [
+          {
+            "kenmerk": "cuspidehoek V",
+            "deze": "scherp, ±110°",
+            "ander": "stomp, ±130°",
+            "bron": "H4 › 4.5 tabel 44 vs 45"
+          },
+          {
+            "kenmerk": "kroon (vestibulair)",
+            "deze": "langer, meer taper naar cervicaal; vestibulaire kam prominent",
+            "ander": "korter, minder taper",
+            "bron": "H4 › 4.5 tabel 44 vs 45"
+          },
+          {
+            "kenmerk": "contactpunt en marginale kam mesiaal",
+            "deze": "lager (meer cervicaal) dan distaal: uitzondering",
+            "ander": "hoger dan distaal (algemene regel)",
+            "bron": "H4 › 4.5 tabel 44 vs 45"
+          },
+          {
+            "kenmerk": "linguale cuspide",
+            "deze": "zeer klein, niet functioneel",
+            "ander": "relatief groter en functioneel; vaak 2 linguale cuspides (ML > DL)",
+            "bron": "H4 › 4.5 tabel 44 vs 45"
+          },
+          {
+            "kenmerk": "hoogteverschil V-L",
+            "deze": "zeer groot: schuin occlusaal vlak",
+            "ander": "kleiner, meer horizontaal occlusaal vlak",
+            "bron": "H4 › 4.5 tabel 44 vs 45"
+          },
+          {
+            "kenmerk": "mesiale marginale kam",
+            "deze": "schuin, ±45°, parallel aan de vestibulaire driehoekige kam",
+            "ander": "meer horizontaal",
+            "bron": "H4 › 4.5 tabel 44 vs 45"
+          },
+          {
+            "kenmerk": "mesiolinguale groeve",
+            "deze": "ja: scheidt mesiale marginale kam van linguale cuspide",
+            "ander": "nee (bij 3 cuspides wel een groeve tussen de 2 linguale cuspides)",
+            "bron": "H4 › 4.5 tabel 44 vs 45"
+          },
+          {
+            "kenmerk": "kanteling naar linguaal",
+            "deze": "sterk",
+            "ander": "minder",
+            "bron": "H4 › 4.5 tabel 44 vs 45"
+          },
+          {
+            "kenmerk": "occlusale outline",
+            "deze": "diamant (ruit): mesiolinguaal \"ingedeukt\", M-L vlak maakt 45° met het L-vlak",
+            "ander": "vierkant; bij 3 cuspides L-helft soms breder dan V-helft",
+            "bron": "H4 › 4.5 tabel 44 vs 45"
+          },
+          {
+            "kenmerk": "kammen",
+            "deze": "prominente transversale kam",
+            "ander": "3 cuspides: 3 driehoekige kammen, niet verbonden; 2 cuspides: transversale kam",
+            "bron": "H4 › 4.5 tabel 44 vs 45"
+          },
+          {
+            "kenmerk": "fossae en groeven",
+            "deze": "geen echte centrale groeve; mesiale en distale put = \"slangenogen\"",
+            "ander": "3 cuspides: Y-vormige groeve met centrale fossa/put (enige PM met centrale fossa); 2 cuspides: U- of H-vorm",
+            "bron": "H4 › 4.5 tabel 44 vs 45"
+          }
+        ]
+      }
+    ],
+    "tekening": "TOL_44.jpg",
+    "figuren": [
+      "H4_p020.jpg",
+      "H4_p022.jpg",
+      "H4_p033.jpg",
+      "H4_p039.jpg",
+      "H4_p040.jpg",
+      "H4_p042.jpg",
+      "H4_p044.jpg",
+      "H4_p045.jpg",
+      "H4_p047.jpg",
+      "H4_p049.jpg"
+    ],
+    "doorbraak": {
+      "van": 10,
+      "tot": 12,
+      "eenheid": "jaar",
+      "bron": "H6 › 6.2 doorbraaktijden definitief gebit"
+    },
+    "voorganger": "t84",
+    "afmetingen": {
+      "kroon": 8.8,
+      "wortel": 14.4,
+      "mdMax": 7,
+      "mdCerv": 4.8,
+      "vlMax": 7.7,
+      "vlCerv": 7,
+      "curvM": 0.9,
+      "curvD": 0.6
+    }
+  },
+  {
+    "id": "t45",
+    "fdi": 45,
+    "gebit": "definitief",
+    "groep": "premolaar",
+    "kaak": "onder",
+    "naam": "tweede onderpremolaar",
+    "afk": "2de OPM",
+    "kern": "vaak 3 cuspides (ML > DL), Y-groeve met centrale fossa (of U/H), 130°, vierkant",
+    "wortels": 1,
+    "cuspides": 3,
+    "cuspidesVariant": "soms 2 (dan U- of H-groeve en transversale kam)",
+    "kenmerken": [
+      {
+        "aanzicht": "V",
+        "tekst": "cuspidehoek V stomp, ±130°",
+        "bron": "H4 › 4.5 tabel 44 vs 45"
+      },
+      {
+        "aanzicht": "V",
+        "tekst": "kroon korter, minder taper",
+        "bron": "H4 › 4.5 tabel 44 vs 45"
+      },
+      {
+        "aanzicht": "V",
+        "tekst": "mesiaal contactpunt hoger dan distaal (algemene regel)",
+        "bron": "H4 › 4.5 tabel 44 vs 45"
+      },
+      {
+        "aanzicht": "M",
+        "tekst": "vaak 3 cuspides: 1 vestibulaire + 2 linguale (ML > DL)",
+        "uitzondering": true,
+        "regel": "r-premolaar-2-cuspides",
+        "bron": "H4 › 4.2 proximaal; H4 › 4.5; Z1 › regels"
+      },
+      {
+        "aanzicht": "M",
+        "tekst": "linguale cuspide relatief groter en functioneel",
+        "bron": "H4 › 4.5 tabel 44 vs 45"
+      },
+      {
+        "aanzicht": "M",
+        "tekst": "kleiner hoogteverschil V-L, meer horizontaal occlusaal vlak",
+        "bron": "H4 › 4.5 tabel 44 vs 45"
+      },
+      {
+        "aanzicht": "M",
+        "tekst": "mesiale marginale kam meer horizontaal en hoger dan de distale",
+        "bron": "H4 › 4.5 tabel 44 vs 45"
+      },
+      {
+        "aanzicht": "M",
+        "tekst": "minder kanteling naar linguaal: parallellogram",
+        "bron": "H4 › 4.5 tabel 44 vs 45; H4 › 4.3"
+      },
+      {
+        "aanzicht": "O",
+        "tekst": "occlusale outline vierkant; bij 3 cuspides L-helft soms breder dan V-helft",
+        "bron": "H4 › 4.5 tabel 44 vs 45"
+      },
+      {
+        "aanzicht": "O",
+        "tekst": "3 cuspides: Y-vormige groeve met centrale fossa/put (enige PM met centrale fossa); 2 cuspides: U- of H-vorm",
+        "bron": "H4 › 4.5 tabel 44 vs 45"
+      },
+      {
+        "aanzicht": "O",
+        "tekst": "3 cuspides: 3 driehoekige kammen, niet verbonden; 2 cuspides: transversale kam",
+        "bron": "H4 › 4.5 tabel 44 vs 45"
+      },
+      {
+        "aanzicht": "O",
+        "tekst": "de grootste linguale cuspide is de mesiolinguale: die kant is mesiaal",
+        "bron": "H4 › 4.5 (les, voorbeeld 45)"
+      },
+      {
+        "aanzicht": "wortel",
+        "tekst": "apicaal derde buigt iets naar distaal",
+        "bron": "H4 › 4.2 algemene kenmerken premolaren"
+      }
+    ],
+    "argumenten": [
+      "vaak 3 cuspides: 1 vestibulaire en 2 linguale (ML > DL)",
+      "Y-vormige groeve met centrale fossa",
+      "cuspidehoek stomp, ±130°",
+      "vierkante occlusale outline",
+      "functionele linguale cuspide(s) met minder schuin occlusaal vlak"
+    ],
+    "verwar": [
+      "t44"
+    ],
+    "vergelijk": [
+      {
+        "met": "t44",
+        "verschillen": [
+          {
+            "kenmerk": "cuspidehoek V",
+            "deze": "stomp, ±130°",
+            "ander": "scherp, ±110°",
+            "bron": "H4 › 4.5 tabel 44 vs 45"
+          },
+          {
+            "kenmerk": "kroon (vestibulair)",
+            "deze": "korter, minder taper",
+            "ander": "langer, meer taper naar cervicaal; vestibulaire kam prominent",
+            "bron": "H4 › 4.5 tabel 44 vs 45"
+          },
+          {
+            "kenmerk": "contactpunt en marginale kam mesiaal",
+            "deze": "hoger dan distaal (algemene regel)",
+            "ander": "lager (meer cervicaal) dan distaal: uitzondering",
+            "bron": "H4 › 4.5 tabel 44 vs 45"
+          },
+          {
+            "kenmerk": "linguale cuspide",
+            "deze": "relatief groter en functioneel; vaak 2 linguale cuspides (ML > DL)",
+            "ander": "zeer klein, niet functioneel",
+            "bron": "H4 › 4.5 tabel 44 vs 45"
+          },
+          {
+            "kenmerk": "hoogteverschil V-L",
+            "deze": "kleiner, meer horizontaal occlusaal vlak",
+            "ander": "zeer groot: schuin occlusaal vlak",
+            "bron": "H4 › 4.5 tabel 44 vs 45"
+          },
+          {
+            "kenmerk": "mesiale marginale kam",
+            "deze": "meer horizontaal",
+            "ander": "schuin, ±45°, parallel aan de vestibulaire driehoekige kam",
+            "bron": "H4 › 4.5 tabel 44 vs 45"
+          },
+          {
+            "kenmerk": "mesiolinguale groeve",
+            "deze": "nee (bij 3 cuspides wel een groeve tussen de 2 linguale cuspides)",
+            "ander": "ja: scheidt mesiale marginale kam van linguale cuspide",
+            "bron": "H4 › 4.5 tabel 44 vs 45"
+          },
+          {
+            "kenmerk": "kanteling naar linguaal",
+            "deze": "minder",
+            "ander": "sterk",
+            "bron": "H4 › 4.5 tabel 44 vs 45"
+          },
+          {
+            "kenmerk": "occlusale outline",
+            "deze": "vierkant; bij 3 cuspides L-helft soms breder dan V-helft",
+            "ander": "diamant (ruit): mesiolinguaal \"ingedeukt\", M-L vlak maakt 45° met het L-vlak",
+            "bron": "H4 › 4.5 tabel 44 vs 45"
+          },
+          {
+            "kenmerk": "kammen",
+            "deze": "3 cuspides: 3 driehoekige kammen, niet verbonden; 2 cuspides: transversale kam",
+            "ander": "prominente transversale kam",
+            "bron": "H4 › 4.5 tabel 44 vs 45"
+          },
+          {
+            "kenmerk": "fossae en groeven",
+            "deze": "3 cuspides: Y-vormige groeve met centrale fossa/put (enige PM met centrale fossa); 2 cuspides: U- of H-vorm",
+            "ander": "geen echte centrale groeve; mesiale en distale put = \"slangenogen\"",
+            "bron": "H4 › 4.5 tabel 44 vs 45"
+          }
+        ]
+      }
+    ],
+    "tekening": "TOL_45.jpg",
+    "figuren": [
+      "H4_p033.jpg",
+      "H4_p039.jpg",
+      "H4_p046.jpg",
+      "H4_p047.jpg",
+      "H4_p049.jpg"
+    ],
+    "doorbraak": {
+      "van": 11,
+      "tot": 12,
+      "eenheid": "jaar",
+      "bron": "H6 › 6.2 doorbraaktijden definitief gebit"
+    },
+    "voorganger": "t85",
+    "afmetingen": {
+      "kroon": 8.2,
+      "wortel": 14.7,
+      "mdMax": 7.1,
+      "mdCerv": 5,
+      "vlMax": 8.2,
+      "vlCerv": 7.3,
+      "curvM": 0.8,
+      "curvD": 0.5
+    }
+  },
+  {
+    "id": "t46",
+    "fdi": 46,
+    "gebit": "definitief",
+    "groep": "molaar",
+    "kaak": "onder",
+    "naam": "eerste ondermolaar",
+    "afk": "1ste OM",
+    "kern": "5 cuspides, W-groeve, vijfhoek, 2 V-groeven met V-put, divergente wortels",
+    "wortels": 2,
+    "cuspides": 5,
+    "kenmerken": [
+      {
+        "aanzicht": "algemeen",
+        "tekst": "groter: breedste tand M-D van het gebit",
+        "bron": "H5 › 5.4 tabel 46 vs 47"
+      },
+      {
+        "aanzicht": "algemeen",
+        "tekst": "5 cuspides: 3 V (MV, mid-V/DV, D) + 2 L (ML, DL)",
+        "bron": "H5 › 5.4 tabel 46 vs 47"
+      },
+      {
+        "aanzicht": "V",
+        "tekst": "grootte V-cuspides MV > DV > D (kleinst, kortst)",
+        "bron": "H5 › 5.4 tabel 46 vs 47"
+      },
+      {
+        "aanzicht": "V",
+        "tekst": "2 vestibulaire groeven: mesiovestibulair (eindigt in een vestibulaire put, cariësgevoelig) en distovestibulair",
+        "bron": "H5 › 5.4 tabel 46 vs 47"
+      },
+      {
+        "aanzicht": "V",
+        "tekst": "distaal vlak meer convex door de distale (5de) cuspide; mesiaal vrij recht",
+        "bron": "H5 › 5.4 tabel 46 vs 47"
+      },
+      {
+        "aanzicht": "V",
+        "tekst": "vestibulaire cervicale kam meest uitgesproken in het midden",
+        "bron": "H5 › 5.4 tabel 46 vs 47"
+      },
+      {
+        "aanzicht": "L",
+        "tekst": "hoogte cuspides ML > DL > MV > mid-V > D: linguale cuspides hoger dan de vestibulaire",
+        "bron": "H5 › 5.4 tabel 46 vs 47"
+      },
+      {
+        "aanzicht": "L",
+        "tekst": "ML breder dan DL; linguale groeve ondiep en weinig cariësgevoelig",
+        "bron": "H5 › 5.4 linguaal en proximaal aanzicht"
+      },
+      {
+        "aanzicht": "M",
+        "tekst": "kroon naar linguaal gekipt, hangt over de wortel",
+        "bron": "H5 › 5.3 tabel boven- vs ondermolaren"
+      },
+      {
+        "aanzicht": "M",
+        "tekst": "distale marginale kam ligt lager dan de mesiale (idem voor de contactpunten)",
+        "bron": "H5 › 5.4 linguaal en proximaal aanzicht"
+      },
+      {
+        "aanzicht": "O",
+        "tekst": "occlusale groeve W-vormig",
+        "bron": "H5 › 5.4 tabel 46 vs 47"
+      },
+      {
+        "aanzicht": "O",
+        "tekst": "occlusale outline vijfhoek (de middelste V-cuspide bolt uit)",
+        "bron": "H5 › 5.4 tabel 46 vs 47"
+      },
+      {
+        "aanzicht": "O",
+        "tekst": "3 fossae: centrale (grootste en diepste), mesiale en distale driehoekige fossa",
+        "bron": "H5 › 5.4 fossae, groeven en contacten"
+      },
+      {
+        "aanzicht": "O",
+        "tekst": "meer taper naar linguaal (door 3 V-cuspides); minder bijgroeven",
+        "bron": "H5 › 5.4 tabel 46 vs 47"
+      },
+      {
+        "aanzicht": "wortel",
+        "tekst": "2 wortels: mesiaal (langer en breder) en distaal (korter en smaller)",
+        "bron": "H5 › 5.3 tabel boven- vs ondermolaren"
+      },
+      {
+        "aanzicht": "wortel",
+        "tekst": "wortels meer divergerend, duidelijk gescheiden, iets meer gebogen; furcatie dicht bij de cervixlijn",
+        "bron": "H5 › 5.4 tabel 46 vs 47"
+      },
+      {
+        "aanzicht": "wortel",
+        "tekst": "3 kanalen: MV en ML in de mesiale wortel, D in de distale",
+        "bron": "H5 › 5.4 linguaal en proximaal aanzicht"
+      }
+    ],
+    "argumenten": [
+      "5 cuspides: 3 vestibulaire en 2 linguale",
+      "W-vormige occlusale groeve",
+      "vijfhoekige occlusale outline",
+      "2 vestibulaire groeven met een vestibulaire put",
+      "divergerende wortels met furcatie dicht bij de cervixlijn"
+    ],
+    "verwar": [
+      "t47"
+    ],
+    "vergelijk": [
+      {
+        "met": "t47",
+        "verschillen": [
+          {
+            "kenmerk": "grootte",
+            "deze": "groter (breedste tand M-D van het gebit)",
+            "ander": "kleiner",
+            "bron": "H5 › 5.4 tabel 46 vs 47"
+          },
+          {
+            "kenmerk": "cuspides",
+            "deze": "5: 3 V (MV, mid-V/DV, D) + 2 L (ML, DL)",
+            "ander": "4: MV, DV, ML, DL",
+            "bron": "H5 › 5.4 tabel 46 vs 47"
+          },
+          {
+            "kenmerk": "grootte V-cuspides",
+            "deze": "MV > DV > D (kleinst, kortst)",
+            "ander": "MV > DV",
+            "bron": "H5 › 5.4 tabel 46 vs 47"
+          },
+          {
+            "kenmerk": "hoogte cuspides",
+            "deze": "ML > DL > MV > mid-V > D",
+            "ander": "ML > DL > MV > DV",
+            "bron": "H5 › 5.4 tabel 46 vs 47"
+          },
+          {
+            "kenmerk": "vestibulaire groeven",
+            "deze": "2: mesiovestibulair (eindigt in een vestibulaire put, cariësgevoelig) en distovestibulair",
+            "ander": "1: de vestibulaire groeve",
+            "bron": "H5 › 5.4 tabel 46 vs 47"
+          },
+          {
+            "kenmerk": "occlusale groeve",
+            "deze": "W-vormig",
+            "ander": "kruisvormig: V- en L-groeve in elkaars verlengde, rechte centrale groeve",
+            "bron": "H5 › 5.4 tabel 46 vs 47"
+          },
+          {
+            "kenmerk": "occlusale outline",
+            "deze": "vijfhoek (de middelste V-cuspide bolt uit)",
+            "ander": "rechthoek",
+            "bron": "H5 › 5.4 tabel 46 vs 47"
+          },
+          {
+            "kenmerk": "distaal vlak (vestibulair)",
+            "deze": "meer convex door de distale (5de) cuspide",
+            "ander": "minder convex; mesiaal bij beide vrij recht",
+            "bron": "H5 › 5.4 tabel 46 vs 47"
+          },
+          {
+            "kenmerk": "vestibulaire cervicale kam",
+            "deze": "meest uitgesproken in het midden",
+            "ander": "meest uitgesproken mesiaal",
+            "bron": "H5 › 5.4 tabel 46 vs 47"
+          },
+          {
+            "kenmerk": "wortels",
+            "deze": "meer divergerend, duidelijk gescheiden, iets meer gebogen; furcatie dicht bij de cervixlijn",
+            "ander": "meer parallel, vaak versmolten; furcatie verder van de cervixlijn",
+            "bron": "H5 › 5.4 tabel 46 vs 47"
+          },
+          {
+            "kenmerk": "taper naar linguaal",
+            "deze": "meer (door 3 V-cuspides)",
+            "ander": "minder",
+            "bron": "H5 › 5.4 tabel 46 vs 47"
+          },
+          {
+            "kenmerk": "bijgroeven",
+            "deze": "minder",
+            "ander": "meer",
+            "bron": "H5 › 5.4 tabel 46 vs 47"
+          }
+        ]
+      },
+      {
+        "met": "t85",
+        "verschillen": [
+          {
+            "kenmerk": "grootte",
+            "deze": "groter (breedste tand M-D van het gebit)",
+            "ander": "kleiner",
+            "bron": "H6 › 6.5 tweede melkmolaren; H5 › 5.4 tabel 46 vs 47"
+          },
+          {
+            "kenmerk": "vestibulaire cuspides",
+            "deze": "MV > DV > D, met de distale de kleinste",
+            "ander": "middelste V-cuspide de breedste; MV- en D-cuspide ongeveer even groot",
+            "bron": "H6 › 6.5 tweede ondermelkmolaar"
+          },
+          {
+            "kenmerk": "linguale cuspides",
+            "deze": "ML breder dan DL",
+            "ander": "2 gelijke cuspides (ML, DL)",
+            "bron": "H6 › 6.5 tweede ondermelkmolaar; H5 › 5.4 linguaal aanzicht"
+          }
+        ]
+      }
+    ],
+    "tekening": "TOL_46.jpg",
+    "figuren": [
+      "H5_s015.jpg",
+      "H5_s017.jpg",
+      "H5_s028.jpg",
+      "H5_s030.jpg",
+      "H5_s055.jpg",
+      "TOL_mol_app8.jpg"
+    ],
+    "doorbraak": {
+      "van": 6,
+      "tot": 7,
+      "eenheid": "jaar",
+      "bron": "H6 › 6.2 doorbraaktijden definitief gebit"
+    },
+    "afmetingen": {
+      "kroon": 7.7,
+      "wortel": 14,
+      "mdMax": 11.4,
+      "mdCerv": 9.2,
+      "vlMax": 10.2,
+      "vlCerv": 9,
+      "curvM": 0.5,
+      "curvD": 0.2
+    }
+  },
+  {
+    "id": "t47",
+    "fdi": 47,
+    "gebit": "definitief",
+    "groep": "molaar",
+    "kaak": "onder",
+    "naam": "tweede ondermolaar",
+    "afk": "2de OM",
+    "kern": "4 cuspides, kruis, rechthoek, parallelle wortels",
+    "wortels": 2,
+    "wortelsVariant": "vaak versmolten",
+    "cuspides": 4,
+    "kenmerken": [
+      {
+        "aanzicht": "algemeen",
+        "tekst": "kleiner dan de eerste ondermolaar",
+        "bron": "H5 › 5.4 tabel 46 vs 47"
+      },
+      {
+        "aanzicht": "algemeen",
+        "tekst": "4 cuspides: MV, DV, ML, DL",
+        "bron": "H5 › 5.4 tabel 46 vs 47"
+      },
+      {
+        "aanzicht": "V",
+        "tekst": "MV > DV; 1 vestibulaire groeve",
+        "bron": "H5 › 5.4 tabel 46 vs 47"
+      },
+      {
+        "aanzicht": "V",
+        "tekst": "distaal vlak minder convex; mesiaal vrij recht",
+        "bron": "H5 › 5.4 tabel 46 vs 47"
+      },
+      {
+        "aanzicht": "V",
+        "tekst": "vestibulaire cervicale kam meest uitgesproken mesiaal",
+        "bron": "H5 › 5.4 tabel 46 vs 47"
+      },
+      {
+        "aanzicht": "L",
+        "tekst": "hoogte cuspides ML > DL > MV > DV; de ML is de hoogste en grootste",
+        "bron": "H5 › 5.4 tabel 46 vs 47; Z2 A6"
+      },
+      {
+        "aanzicht": "M",
+        "tekst": "kroon naar linguaal gekipt, hangt over de wortel",
+        "bron": "H5 › 5.3 tabel boven- vs ondermolaren"
+      },
+      {
+        "aanzicht": "O",
+        "tekst": "kruisvormige groeve: V- en L-groeve in elkaars verlengde, rechte centrale groeve",
+        "bron": "H5 › 5.4 tabel 46 vs 47"
+      },
+      {
+        "aanzicht": "O",
+        "tekst": "occlusale outline rechthoek",
+        "bron": "H5 › 5.4 tabel 46 vs 47"
+      },
+      {
+        "aanzicht": "O",
+        "tekst": "3 fossae: centrale, mesiale en distale driehoekige fossa",
+        "bron": "H5 › 5.4 fossae, groeven en contacten"
+      },
+      {
+        "aanzicht": "O",
+        "tekst": "minder taper naar linguaal; meer bijgroeven",
+        "bron": "H5 › 5.4 tabel 46 vs 47"
+      },
+      {
+        "aanzicht": "wortel",
+        "tekst": "2 wortels (mesiaal langer en breder)",
+        "bron": "H5 › 5.3 tabel boven- vs ondermolaren"
+      },
+      {
+        "aanzicht": "wortel",
+        "tekst": "wortels meer parallel, vaak versmolten; furcatie verder van de cervixlijn",
+        "bron": "H5 › 5.4 tabel 46 vs 47"
+      }
+    ],
+    "argumenten": [
+      "4 cuspides",
+      "kruisvormige groeve met rechte centrale groeve",
+      "rechthoekige occlusale outline",
+      "1 vestibulaire groeve",
+      "wortels parallel, vaak versmolten"
+    ],
+    "verwar": [
+      "t46"
+    ],
+    "vergelijk": [
+      {
+        "met": "t46",
+        "verschillen": [
+          {
+            "kenmerk": "grootte",
+            "deze": "kleiner",
+            "ander": "groter (breedste tand M-D van het gebit)",
+            "bron": "H5 › 5.4 tabel 46 vs 47"
+          },
+          {
+            "kenmerk": "cuspides",
+            "deze": "4: MV, DV, ML, DL",
+            "ander": "5: 3 V (MV, mid-V/DV, D) + 2 L (ML, DL)",
+            "bron": "H5 › 5.4 tabel 46 vs 47"
+          },
+          {
+            "kenmerk": "grootte V-cuspides",
+            "deze": "MV > DV",
+            "ander": "MV > DV > D (kleinst, kortst)",
+            "bron": "H5 › 5.4 tabel 46 vs 47"
+          },
+          {
+            "kenmerk": "hoogte cuspides",
+            "deze": "ML > DL > MV > DV",
+            "ander": "ML > DL > MV > mid-V > D",
+            "bron": "H5 › 5.4 tabel 46 vs 47"
+          },
+          {
+            "kenmerk": "vestibulaire groeven",
+            "deze": "1: de vestibulaire groeve",
+            "ander": "2: mesiovestibulair (eindigt in een vestibulaire put, cariësgevoelig) en distovestibulair",
+            "bron": "H5 › 5.4 tabel 46 vs 47"
+          },
+          {
+            "kenmerk": "occlusale groeve",
+            "deze": "kruisvormig: V- en L-groeve in elkaars verlengde, rechte centrale groeve",
+            "ander": "W-vormig",
+            "bron": "H5 › 5.4 tabel 46 vs 47"
+          },
+          {
+            "kenmerk": "occlusale outline",
+            "deze": "rechthoek",
+            "ander": "vijfhoek (de middelste V-cuspide bolt uit)",
+            "bron": "H5 › 5.4 tabel 46 vs 47"
+          },
+          {
+            "kenmerk": "distaal vlak (vestibulair)",
+            "deze": "minder convex; mesiaal bij beide vrij recht",
+            "ander": "meer convex door de distale (5de) cuspide",
+            "bron": "H5 › 5.4 tabel 46 vs 47"
+          },
+          {
+            "kenmerk": "vestibulaire cervicale kam",
+            "deze": "meest uitgesproken mesiaal",
+            "ander": "meest uitgesproken in het midden",
+            "bron": "H5 › 5.4 tabel 46 vs 47"
+          },
+          {
+            "kenmerk": "wortels",
+            "deze": "meer parallel, vaak versmolten; furcatie verder van de cervixlijn",
+            "ander": "meer divergerend, duidelijk gescheiden, iets meer gebogen; furcatie dicht bij de cervixlijn",
+            "bron": "H5 › 5.4 tabel 46 vs 47"
+          },
+          {
+            "kenmerk": "taper naar linguaal",
+            "deze": "minder",
+            "ander": "meer (door 3 V-cuspides)",
+            "bron": "H5 › 5.4 tabel 46 vs 47"
+          },
+          {
+            "kenmerk": "bijgroeven",
+            "deze": "meer",
+            "ander": "minder",
+            "bron": "H5 › 5.4 tabel 46 vs 47"
+          }
+        ]
+      }
+    ],
+    "tekening": "TOL_47.jpg",
+    "figuren": [
+      "H5_s015.jpg",
+      "H5_s017.jpg",
+      "H5_s029.jpg",
+      "H5_s030.jpg",
+      "H5_s055.jpg",
+      "TOL_mol_app8.jpg"
+    ],
+    "doorbraak": {
+      "van": 12,
+      "tot": 13,
+      "eenheid": "jaar",
+      "bron": "H6 › 6.2 doorbraaktijden definitief gebit"
+    },
+    "afmetingen": {
+      "kroon": 7.5,
+      "wortel": 13.8,
+      "mdMax": 10.8,
+      "mdCerv": 9.1,
+      "vlMax": 9.9,
+      "vlCerv": 8.8,
+      "curvM": 0.5,
+      "curvD": 0.2
+    }
+  },
+  {
+    "id": "t48",
+    "fdi": 48,
+    "gebit": "definitief",
+    "groep": "molaar",
+    "kaak": "onder",
+    "naam": "derde ondermolaar (wijsheidstand)",
+    "afk": "3de OM",
+    "kort": true,
+    "kern": "kleiner, meer bijkomende fissuren en groeven, morfologie zoals de eerste of tweede molaar, wortels vaak vergroeid met lage furcatie",
+    "wortels": 2,
+    "wortelsVariant": "vaak vergroeid, furcatie vaak laag (soms geen furcatie)",
+    "cuspides": null,
+    "cuspidesVariant": "kan op de eerste of tweede molaar lijken",
+    "kenmerken": [
+      {
+        "aanzicht": "algemeen",
+        "tekst": "kleiner (kroon en wortel), met een kleiner occlusaal vlak",
+        "bron": "H5 › 5.6 derde molaar"
+      },
+      {
+        "aanzicht": "O",
+        "tekst": "meer bijkomende fissuren en groeven",
+        "bron": "H5 › 5.6 derde molaar"
+      },
+      {
+        "aanzicht": "O",
+        "tekst": "de morfologie kan op die van de eerste of tweede molaar lijken",
+        "bron": "H5 › 5.6 derde molaar"
+      },
+      {
+        "aanzicht": "wortel",
+        "tekst": "wortels vaak vergroeid, furcatie vaak laag (soms geen furcatie)",
+        "bron": "H5 › 5.6 derde molaar"
+      },
+      {
+        "aanzicht": "wortel",
+        "tekst": "wortels dunner en puntiger; gebogen wortels buigen naar distaal",
+        "bron": "H5 › 5.6 derde molaar"
+      }
+    ],
+    "argumenten": [],
+    "verwar": [],
+    "doorbraak": {
+      "van": 17,
+      "tot": 22,
+      "eenheid": "jaar",
+      "bron": "H6 › 6.2 doorbraaktijden definitief gebit"
+    },
+    "teControleren": true,
+    "twijfel": "aantal wortels (2) afgeleid uit H5 › 5.3 (ondermolaren 2); § 5.6 zegt alleen 'vaak vergroeid'. Aantal cuspides niet gegeven."
+  },
+  {
+    "id": "t51",
+    "fdi": 51,
+    "gebit": "melk",
+    "groep": "snijtand",
+    "kaak": "boven",
+    "naam": "centrale bovenmelksnijtand",
+    "afk": "melk-CBST",
+    "kern": "breder dan hoog (enige melksnijtand), uitgesproken cingulum en cervicale kam",
+    "wortels": 1,
+    "cuspides": null,
+    "kenmerken": [
+      {
+        "aanzicht": "V",
+        "tekst": "breder M-D dan hoog (ongeveer even breed als hoog): enige melksnijtand die niet langer C-I dan breed is",
+        "bron": "H6 › 6.5 melksnijtanden; Z1"
+      },
+      {
+        "aanzicht": "V",
+        "tekst": "lange snijrand met scherpe M-I hoek en stompe D-I hoek (zoals definitief)",
+        "bron": "H6 › 6.5 melksnijtanden"
+      },
+      {
+        "aanzicht": "V",
+        "tekst": "vestibulair convex M-D; geen labiale depressies, mamelons of perikymata (glad oppervlak)",
+        "bron": "H6 › 6.5 melksnijtanden; H6 › 6.4 melkfronttanden"
+      },
+      {
+        "aanzicht": "L",
+        "tekst": "uitgesproken cingulum, marginale kammen en linguale fossa",
+        "bron": "H6 › 6.5 melksnijtanden"
+      },
+      {
+        "aanzicht": "M",
+        "tekst": "proximaal sterk convex; uitgesproken cervicale kam vestibulair en linguaal",
+        "bron": "H6 › 6.5 melksnijtanden; H6 › 6.4 melkfronttanden"
+      },
+      {
+        "aanzicht": "O",
+        "tekst": "incisaal veel breder M-D dan V-L (in tegenstelling tot 52)",
+        "bron": "H6 › 6.5 melksnijtanden"
+      },
+      {
+        "aanzicht": "wortel",
+        "tekst": "wortel dun M-D, buigt in het apicaal derde naar vestibulair (labiaal)",
+        "uitzondering": true,
+        "regel": "r-wortelpunt-distaal",
+        "bron": "H6 › 6.4 melkfronttanden; Z1 › regels"
+      }
+    ],
+    "argumenten": [
+      "breder M-D dan hoog (ongeveer even breed als hoog)",
+      "uitgesproken cingulum (meer dan bij 52)",
+      "incisaal veel breder M-D dan V-L",
+      "vestibulair convex M-D"
+    ],
+    "verwar": [
+      "t52"
+    ],
+    "vergelijk": [
+      {
+        "met": "t52",
+        "verschillen": [
+          {
+            "kenmerk": "breedte",
+            "deze": "breder M-D (ongeveer even breed als hoog)",
+            "ander": "minder breed M-D, even hoog (langer C-I dan breed)",
+            "bron": "H6 › 6.5 melksnijtanden"
+          },
+          {
+            "kenmerk": "vestibulair vlak",
+            "deze": "convex M-D",
+            "ander": "vlakker",
+            "bron": "H6 › 6.5 melksnijtanden"
+          },
+          {
+            "kenmerk": "cingulum",
+            "deze": "uitgesproken",
+            "ander": "minder uitgesproken",
+            "bron": "H6 › 6.5 melksnijtanden"
+          },
+          {
+            "kenmerk": "incisaal",
+            "deze": "veel breder M-D dan V-L",
+            "ander": "niet zo (in tegenstelling tot 51)",
+            "bron": "H6 › 6.5 melksnijtanden"
+          }
+        ]
+      }
+    ],
+    "figuren": [
+      "H6_p038.jpg",
+      "H6_p080.jpg"
+    ],
+    "doorbraak": {
+      "van": 7.5,
+      "tot": 7.5,
+      "eenheid": "maand",
+      "bron": "H6 › 6.2 doorbraaktijden melkgebit"
+    },
+    "opvolger": "t11",
+    "teControleren": true,
+    "twijfel": "Z1 zegt 'breder dan hoog', H6 › 6.5 zegt 'breder M-D (ongeveer even breed als hoog)'."
+  },
+  {
+    "id": "t52",
+    "fdi": 52,
+    "gebit": "melk",
+    "groep": "snijtand",
+    "kaak": "boven",
+    "naam": "laterale bovenmelksnijtand",
+    "afk": "melk-LBST",
+    "kern": "zoals 51, maar minder breed M-D, even hoog, vestibulair vlakker, cingulum minder uitgesproken",
+    "wortels": 1,
+    "cuspides": null,
+    "kenmerken": [
+      {
+        "aanzicht": "V",
+        "tekst": "zoals 51, maar minder breed M-D, even hoog: langer C-I dan breed M-D",
+        "bron": "H6 › 6.5 melksnijtanden"
+      },
+      {
+        "aanzicht": "V",
+        "tekst": "vestibulair vlakker",
+        "bron": "H6 › 6.5 melksnijtanden"
+      },
+      {
+        "aanzicht": "L",
+        "tekst": "cingulum minder uitgesproken",
+        "bron": "H6 › 6.5 melksnijtanden"
+      },
+      {
+        "aanzicht": "M",
+        "tekst": "uitgesproken cervicale kam vestibulair en linguaal",
+        "bron": "H6 › 6.4 melkfronttanden"
+      },
+      {
+        "aanzicht": "O",
+        "tekst": "incisaal niet veel breder M-D dan V-L (in tegenstelling tot 51)",
+        "bron": "H6 › 6.5 melksnijtanden"
+      },
+      {
+        "aanzicht": "wortel",
+        "tekst": "wortel dun M-D, buigt in het apicaal derde naar vestibulair (labiaal)",
+        "uitzondering": true,
+        "regel": "r-wortelpunt-distaal",
+        "bron": "H6 › 6.4 melkfronttanden; Z1 › regels"
+      }
+    ],
+    "argumenten": [
+      "langer C-I dan breed M-D",
+      "vestibulair vlakker",
+      "cingulum minder uitgesproken",
+      "incisaal niet veel breder M-D dan V-L"
+    ],
+    "verwar": [
+      "t51"
+    ],
+    "vergelijk": [
+      {
+        "met": "t51",
+        "verschillen": [
+          {
+            "kenmerk": "breedte",
+            "deze": "minder breed M-D, even hoog (langer C-I dan breed)",
+            "ander": "breder M-D (ongeveer even breed als hoog)",
+            "bron": "H6 › 6.5 melksnijtanden"
+          },
+          {
+            "kenmerk": "vestibulair vlak",
+            "deze": "vlakker",
+            "ander": "convex M-D",
+            "bron": "H6 › 6.5 melksnijtanden"
+          },
+          {
+            "kenmerk": "cingulum",
+            "deze": "minder uitgesproken",
+            "ander": "uitgesproken",
+            "bron": "H6 › 6.5 melksnijtanden"
+          },
+          {
+            "kenmerk": "incisaal",
+            "deze": "niet zo (in tegenstelling tot 51)",
+            "ander": "veel breder M-D dan V-L",
+            "bron": "H6 › 6.5 melksnijtanden"
+          }
+        ]
+      }
+    ],
+    "figuren": [
+      "H6_p080.jpg"
+    ],
+    "doorbraak": {
+      "van": 9,
+      "tot": 9,
+      "eenheid": "maand",
+      "bron": "H6 › 6.2 doorbraaktijden melkgebit"
+    },
+    "opvolger": "t12"
+  },
+  {
+    "id": "t53",
+    "fdi": 53,
+    "gebit": "melk",
+    "groep": "hoektand",
+    "kaak": "boven",
+    "naam": "bovenmelkhoektand",
+    "afk": "melk-BHT",
+    "kern": "even breed als hoog, mesiaal contact lager, mesiale arm langer",
+    "wortels": 1,
+    "cuspides": 1,
+    "kenmerken": [
+      {
+        "aanzicht": "V",
+        "tekst": "groter dan de melksnijtanden, ongeveer even breed als hoog",
+        "bron": "H6 › 6.5 melkhoektanden"
+      },
+      {
+        "aanzicht": "V",
+        "tekst": "mesiaal contactpunt ligt meer cervicaal dan het distale (enige andere tand zo: eerste definitieve onderpremolaar)",
+        "uitzondering": true,
+        "regel": "r-contact-mesiaal-hoger",
+        "bron": "H6 › 6.5 melkhoektanden; Z1 › regels"
+      },
+      {
+        "aanzicht": "V",
+        "tekst": "cuspidetop distaal van de middellijn: mesiale cuspidearm langer dan de distale (enige andere tand zo: eerste definitieve bovenpremolaar)",
+        "uitzondering": true,
+        "regel": "r-mesiale-arm",
+        "bron": "H6 › 6.5 melkhoektanden; Z1 › regels"
+      },
+      {
+        "aanzicht": "L",
+        "tekst": "uitgesproken linguale kam (driehoekige kam), 2 uitgesproken marginale kammen, kleiner cingulum",
+        "bron": "H6 › 6.5 melkhoektanden"
+      },
+      {
+        "aanzicht": "M",
+        "tekst": "dikke cervicale bollingen en een uitgesproken S-vorm palataal",
+        "bron": "H6 › 6.5 melkhoektanden"
+      },
+      {
+        "aanzicht": "M",
+        "tekst": "cuspidetop vestibulair van de wortelas",
+        "bron": "H6 › 6.5 melkhoektanden"
+      },
+      {
+        "aanzicht": "O",
+        "tekst": "incisaal breder M-D dan V-L",
+        "bron": "H6 › 6.5 melkhoektanden"
+      },
+      {
+        "aanzicht": "wortel",
+        "tekst": "wortelpunt naar vestibulair gebogen; stompe wortelpunt",
+        "uitzondering": true,
+        "regel": "r-wortelpunt-distaal",
+        "bron": "H6 › 6.5 melkhoektanden; Z1 › regels"
+      },
+      {
+        "aanzicht": "algemeen",
+        "tekst": "cervixlijn zoals definitief (mesiaal meer gebogen)",
+        "bron": "H6 › 6.5 melkhoektanden"
+      }
+    ],
+    "argumenten": [
+      "mesiaal contactpunt lager (meer cervicaal) dan distaal",
+      "mesiale cuspidearm langer: cuspidetop distaal van de middellijn",
+      "ongeveer even breed als hoog",
+      "wortelpunt naar vestibulair gebogen en stomp",
+      "dikke cervicale bollingen"
+    ],
+    "verwar": [
+      "t13"
+    ],
+    "vergelijk": [
+      {
+        "met": "t13",
+        "verschillen": [
+          {
+            "kenmerk": "breedte vs hoogte",
+            "deze": "ongeveer even breed als hoog",
+            "ander": "rechthoekig (M-D < C-I)",
+            "bron": "H6 › 6.5 melkhoektanden; H3 › 3.3"
+          },
+          {
+            "kenmerk": "mesiaal contactpunt",
+            "deze": "meer cervicaal dan het distale (uitzondering)",
+            "ander": "hoger dan het distale (algemene regel)",
+            "bron": "H6 › 6.5 melkhoektanden; H3 › 3.2"
+          },
+          {
+            "kenmerk": "mesiale cuspidearm",
+            "deze": "langer dan de distale: cuspidetop distaal van de middellijn (uitzondering)",
+            "ander": "korter dan de distale: cuspidetop iets mesiaal",
+            "bron": "H6 › 6.5 melkhoektanden; H3 › 3.2"
+          },
+          {
+            "kenmerk": "wortelpunt",
+            "deze": "naar vestibulair gebogen, stomp",
+            "ander": "scherper, buigt naar distaal",
+            "bron": "H6 › 6.5 melkhoektanden; H3 › 3.3"
+          }
+        ]
+      },
+      {
+        "met": "t83",
+        "verschillen": [
+          {
+            "kenmerk": "bolling",
+            "deze": "boller",
+            "ander": "minder bol",
+            "bron": "H6 › 6.5 melkhoektanden"
+          },
+          {
+            "kenmerk": "breedte vs hoogte",
+            "deze": "ongeveer even breed als hoog",
+            "ander": "langer dan breed (zoals de definitieve onderhoektand), puntig",
+            "bron": "H6 › 6.5 melkhoektanden"
+          },
+          {
+            "kenmerk": "cuspidearmen",
+            "deze": "mesiale cuspidearm langer (uitzondering)",
+            "ander": "kortere mesiale en langere distale cuspidearm",
+            "bron": "H6 › 6.5 melkhoektanden"
+          },
+          {
+            "kenmerk": "linguaal",
+            "deze": "uitgesproken linguale kam, 2 uitgesproken marginale kammen, kleiner cingulum",
+            "ander": "minder uitgesproken marginale kammen en klein cingulum",
+            "bron": "H6 › 6.5 melkhoektanden"
+          },
+          {
+            "kenmerk": "incisaal",
+            "deze": "breder M-D dan V-L",
+            "ander": "diamantvormig",
+            "bron": "H6 › 6.5 melkhoektanden"
+          }
+        ]
+      }
+    ],
+    "figuren": [
+      "H6_p043.jpg",
+      "H6_p050.jpg",
+      "H6_p080.jpg"
+    ],
+    "doorbraak": {
+      "van": 18,
+      "tot": 18,
+      "eenheid": "maand",
+      "bron": "H6 › 6.2 doorbraaktijden melkgebit"
+    },
+    "opvolger": "t13"
+  },
+  {
+    "id": "t54",
+    "fdi": 54,
+    "gebit": "melk",
+    "groep": "melkmolaar",
+    "kaak": "boven",
+    "naam": "eerste bovenmelkmolaar",
+    "afk": "1ste BMM",
+    "kern": "lijkt op een bovenpremolaar, H-groeve, 3 dunne divergente wortels",
+    "wortels": 3,
+    "cuspides": 4,
+    "cuspidesVariant": "Engelse dia's: grote MV en MP, zeer kleine DV en DP (4); cursusdia: 2 V- en 1 P-knobbel, soms een kleine DP-knobbel",
+    "kenmerken": [
+      {
+        "aanzicht": "algemeen",
+        "tekst": "lijkt een beetje op een eerste bovenpremolaar (vorm en afmeting)",
+        "bron": "H6 › 6.5 eerste melkmolaren"
+      },
+      {
+        "aanzicht": "algemeen",
+        "tekst": "breder M-D dan de premolaar die hem vervangt",
+        "uitzondering": true,
+        "regel": "r-melk-kleiner",
+        "bron": "H6 › 6.4 melkmolaren; Z1 › regels"
+      },
+      {
+        "aanzicht": "O",
+        "tekst": "twee prominente cuspides (MV en MP) plus zeer kleine DV- en DP-cuspides; volgens de cursusdia 2 V-knobbels en 1 P-knobbel, soms een kleine DP-knobbel",
+        "bron": "H6 › 6.5 eerste melkmolaren"
+      },
+      {
+        "aanzicht": "O",
+        "tekst": "de groeven vormen een H",
+        "bron": "H6 › 6.5 eerste melkmolaren"
+      },
+      {
+        "aanzicht": "O",
+        "tekst": "breder V-L dan M-D",
+        "bron": "H6 › 6.5 eerste melkmolaren"
+      },
+      {
+        "aanzicht": "V",
+        "tekst": "vestibulair gezien breder dan hoog (zoals een molaar)",
+        "bron": "H6 › 6.5 eerste melkmolaren"
+      },
+      {
+        "aanzicht": "V",
+        "tekst": "cervicale kam; een lichte sleuf distaal van het midden die twee knobbels scheidt",
+        "bron": "H6 › 6.5 eerste melkmolaren"
+      },
+      {
+        "aanzicht": "L",
+        "tekst": "P-vlak kleiner dan het V-vlak, met een goed ontwikkelde, afgeronde MP-knobbel",
+        "bron": "H6 › 6.5 eerste melkmolaren"
+      },
+      {
+        "aanzicht": "M",
+        "tekst": "M > D (mesiaal vlak hoger)",
+        "bron": "H6 › 6.5 eerste melkmolaren"
+      },
+      {
+        "aanzicht": "O",
+        "tekst": "3 fossae (centraal, mesiaal = diepste, distaal) en 3 groeven (V, M, D)",
+        "bron": "H6 › 6.5 eerste melkmolaren"
+      },
+      {
+        "aanzicht": "wortel",
+        "tekst": "3 wortels (P langste, DV kortste), lang, dun, afgeplat, met verticale groeven aan de binnenkant",
+        "bron": "H6 › 6.5 eerste melkmolaren"
+      },
+      {
+        "aanzicht": "wortel",
+        "tekst": "furcatie juist boven de kroon, sterk divergerend",
+        "bron": "H6 › 6.5 eerste melkmolaren"
+      },
+      {
+        "aanzicht": "wortel",
+        "tekst": "pulpakamer met 2–4 hoorns, 3 kanalen",
+        "bron": "H6 › 6.5 eerste melkmolaren"
+      }
+    ],
+    "argumenten": [
+      "3 dunne, lange, sterk divergerende wortels",
+      "H-vormige groeve",
+      "furcatie juist boven de kroon",
+      "vestibulair gezien breder dan hoog, met cervicale kam"
+    ],
+    "verwar": [
+      "t14"
+    ],
+    "vergelijk": [
+      {
+        "met": "t14",
+        "verschillen": [
+          {
+            "kenmerk": "wortels",
+            "deze": "3 (P langste, DV kortste), lang, dun, afgeplat, sterk divergerend, furcatie juist boven de kroon",
+            "ander": "gewoonlijk 2 (V en P; linguale wortel korter)",
+            "bron": "H6 › 6.5 eerste bovenmelkmolaar; H4 › 4.4"
+          },
+          {
+            "kenmerk": "groeven",
+            "deze": "de groeven vormen een H",
+            "ander": "lange centrale groeve, mesiale marginale groeve",
+            "bron": "H6 › 6.5 eerste bovenmelkmolaar; H4 › 4.4"
+          }
+        ]
+      }
+    ],
+    "figuren": [
+      "H6_p070.jpg",
+      "H6_p079.jpg",
+      "H6_p080.jpg"
+    ],
+    "doorbraak": {
+      "van": 14,
+      "tot": 14,
+      "eenheid": "maand",
+      "bron": "H6 › 6.2 doorbraaktijden melkgebit"
+    },
+    "opvolger": "t14",
+    "teControleren": true,
+    "twijfel": "Tegenstrijdigheid in de bron (Z3): Engelse dia's 4 cuspides en H-groeve; Nederlandse cursusdia '2 V en 1 P knobbel, soms een kleine DP-knobbel'. Hier 4 gekozen."
+  },
+  {
+    "id": "t55",
+    "fdi": 55,
+    "gebit": "melk",
+    "groep": "melkmolaar",
+    "kaak": "boven",
+    "naam": "tweede bovenmelkmolaar",
+    "afk": "2de BMM",
+    "kern": "kleine 16: schuine kam, Carabelli, MV ≈ MP",
+    "wortels": 3,
+    "cuspides": 4,
+    "cuspidesVariant": "4 + vaak een knobbel van Carabelli",
+    "kenmerken": [
+      {
+        "aanzicht": "algemeen",
+        "tekst": "lijkt sterk op de eerste definitieve bovenmolaar (16), maar is kleiner",
+        "bron": "H6 › 6.5 tweede melkmolaren"
+      },
+      {
+        "aanzicht": "algemeen",
+        "tekst": "tweede melkmolaar altijd groter dan de eerste; breder M-D dan de premolaar die hem vervangt",
+        "uitzondering": true,
+        "regel": "r-melk-kleiner",
+        "bron": "H6 › 6.4 melkmolaren; Z1 › regels"
+      },
+      {
+        "aanzicht": "O",
+        "tekst": "4 cuspides + vaak een knobbel van Carabelli (op de MP-cuspide)",
+        "bron": "H6 › 6.5 tweede melkmolaren"
+      },
+      {
+        "aanzicht": "O",
+        "tekst": "schuine kam van DV naar MP",
+        "bron": "H6 › 6.5 tweede melkmolaren"
+      },
+      {
+        "aanzicht": "O",
+        "tekst": "MV-cuspide bijna even groot als de MP-cuspide (bij 16 is de MP de grootste)",
+        "bron": "H6 › 6.5 tweede melkmolaren"
+      },
+      {
+        "aanzicht": "V",
+        "tekst": "cervicale kam, grote MV- en kleinere DV-cuspide gescheiden door een V-groeve, V-fossa",
+        "bron": "H6 › 6.5 tweede melkmolaren"
+      },
+      {
+        "aanzicht": "L",
+        "tekst": "MP (hoogste, grootste) en DP, soms Carabelli; P-groeve zonder fossa",
+        "bron": "H6 › 6.5 tweede melkmolaren"
+      },
+      {
+        "aanzicht": "M",
+        "tekst": "hoge marginale kam, mesiaal hoger dan distaal",
+        "bron": "H6 › 6.5 tweede melkmolaren"
+      },
+      {
+        "aanzicht": "O",
+        "tekst": "3 fossae (centraal, mesiaal, distaal)",
+        "bron": "H6 › 6.5 tweede melkmolaren"
+      },
+      {
+        "aanzicht": "wortel",
+        "tekst": "3 wortels (P langste, MV, DV kortste)",
+        "bron": "H6 › 6.5 tweede melkmolaren"
+      },
+      {
+        "aanzicht": "wortel",
+        "tekst": "pulpakamer met 4 hoorns, 3 kanalen",
+        "bron": "H6 › 6.5 tweede melkmolaren"
+      }
+    ],
+    "argumenten": [
+      "MV-cuspide bijna even groot als de MP-cuspide",
+      "kleiner, met een uitgesproken cervicale kam",
+      "palatale groeve zonder fossa"
+    ],
+    "verwar": [
+      "t16"
+    ],
+    "vergelijk": [
+      {
+        "met": "t16",
+        "verschillen": [
+          {
+            "kenmerk": "grootte",
+            "deze": "kleiner (\"kleine eerste definitieve molaar\")",
+            "ander": "groter (breedste tand V-L)",
+            "bron": "H6 › 6.5 tweede melkmolaren; H1 › 1.5 relatieve groottes"
+          },
+          {
+            "kenmerk": "MV- t.o.v. MP-cuspide",
+            "deze": "MV-cuspide bijna even groot als de MP-cuspide",
+            "ander": "MP is de grootste cuspide (MP > MV > DV > DP)",
+            "bron": "H6 › 6.5 tweede bovenmelkmolaar; H5 › 5.5 tabel 16 vs 17"
+          },
+          {
+            "kenmerk": "palatale groeve",
+            "deze": "P-groeve zonder fossa",
+            "ander": "palatale groeve dieper, eindigt vaak in een put",
+            "bron": "H6 › 6.5 tweede bovenmelkmolaar; H5 › 5.5 per aanzicht"
+          }
+        ]
+      }
+    ],
+    "figuren": [
+      "H6_p060.jpg",
+      "H6_p056.jpg",
+      "H6_p079.jpg",
+      "H6_p080.jpg"
+    ],
+    "doorbraak": {
+      "van": 24,
+      "tot": 30,
+      "eenheid": "maand",
+      "bron": "H6 › 6.2 doorbraaktijden melkgebit"
+    },
+    "opvolger": "t15"
+  },
+  {
+    "id": "t81",
+    "fdi": 81,
+    "gebit": "melk",
+    "groep": "snijtand",
+    "kaak": "onder",
+    "naam": "centrale ondermelksnijtand",
+    "afk": "melk-COST",
+    "kern": "kleinste en smalste melktand, snijrand met rechte hoeken M en D",
+    "wortels": 1,
+    "cuspides": null,
+    "kenmerken": [
+      {
+        "aanzicht": "algemeen",
+        "tekst": "ondersnijtanden zijn de kleinste en smalste tanden van het melkgebit; de laterale is breder dan de centrale",
+        "bron": "H6 › 6.5 ondersnijtanden (71, 72, 81, 82)"
+      },
+      {
+        "aanzicht": "V",
+        "tekst": "langer C-I dan breed M-D",
+        "bron": "H6 › 6.5 melksnijtanden"
+      },
+      {
+        "aanzicht": "V",
+        "tekst": "snijrand met rechte hoeken M en D",
+        "uitzondering": true,
+        "regel": "r-incisale-hoeken",
+        "bron": "H6 › 6.5 ondersnijtanden (71, 72, 81, 82)"
+      },
+      {
+        "aanzicht": "L",
+        "tekst": "weinig uitgesproken marginale kammen, convex cingulum",
+        "bron": "H6 › 6.5 ondersnijtanden (71, 72, 81, 82)"
+      },
+      {
+        "aanzicht": "M",
+        "tekst": "uitgesproken cervicale kam vestibulair en linguaal",
+        "bron": "H6 › 6.4 melkfronttanden"
+      },
+      {
+        "aanzicht": "O",
+        "tekst": "incisaal ongeveer even breed M-D als V-L",
+        "bron": "H6 › 6.5 ondersnijtanden (71, 72, 81, 82)"
+      },
+      {
+        "aanzicht": "wortel",
+        "tekst": "wortel dun M-D, buigt in het apicaal derde naar vestibulair (labiaal)",
+        "uitzondering": true,
+        "regel": "r-wortelpunt-distaal",
+        "bron": "H6 › 6.4 melkfronttanden; Z1 › regels"
+      }
+    ],
+    "argumenten": [
+      "uitgesproken cervicale kam (insnoering bij de glazuur-cementgrens)",
+      "wortel dun, apicaal derde buigt naar vestibulair",
+      "kleiner en witter dan de definitieve centrale ondersnijtand"
+    ],
+    "verwar": [
+      "t41"
+    ],
+    "vergelijk": [
+      {
+        "met": "t82",
+        "verschillen": [
+          {
+            "kenmerk": "breedte",
+            "deze": "smaller (de laterale is breder dan de centrale)",
+            "ander": "breder dan de centrale",
+            "bron": "H6 › 6.5 melksnijtanden"
+          },
+          {
+            "kenmerk": "incisale hoeken",
+            "deze": "rechte hoeken M en D",
+            "ander": "rechte M-I hoek en stompe D-I hoek",
+            "bron": "H6 › 6.5 melksnijtanden"
+          }
+        ]
+      }
+    ],
+    "figuren": [
+      "H6_p080.jpg"
+    ],
+    "doorbraak": {
+      "van": 6,
+      "tot": 6,
+      "eenheid": "maand",
+      "bron": "H6 › 6.2 doorbraaktijden melkgebit"
+    },
+    "opvolger": "t41"
+  },
+  {
+    "id": "t82",
+    "fdi": 82,
+    "gebit": "melk",
+    "groep": "snijtand",
+    "kaak": "onder",
+    "naam": "laterale ondermelksnijtand",
+    "afk": "melk-LOST",
+    "kern": "breder dan de centrale ondermelksnijtand, rechte M-I hoek en stompe D-I hoek",
+    "wortels": 1,
+    "cuspides": null,
+    "kenmerken": [
+      {
+        "aanzicht": "algemeen",
+        "tekst": "de laterale ondermelksnijtand is breder dan de centrale (zoals definitief)",
+        "bron": "H6 › 6.5 ondersnijtanden (71, 72, 81, 82)"
+      },
+      {
+        "aanzicht": "V",
+        "tekst": "langer C-I dan breed M-D",
+        "bron": "H6 › 6.5 melksnijtanden"
+      },
+      {
+        "aanzicht": "V",
+        "tekst": "rechte M-I hoek en stompe D-I hoek",
+        "bron": "H6 › 6.5 ondersnijtanden (71, 72, 81, 82)"
+      },
+      {
+        "aanzicht": "L",
+        "tekst": "weinig uitgesproken marginale kammen, convex cingulum",
+        "bron": "H6 › 6.5 ondersnijtanden (71, 72, 81, 82)"
+      },
+      {
+        "aanzicht": "M",
+        "tekst": "uitgesproken cervicale kam vestibulair en linguaal",
+        "bron": "H6 › 6.4 melkfronttanden"
+      },
+      {
+        "aanzicht": "O",
+        "tekst": "incisaal ongeveer even breed M-D als V-L",
+        "bron": "H6 › 6.5 ondersnijtanden (71, 72, 81, 82)"
+      },
+      {
+        "aanzicht": "wortel",
+        "tekst": "wortel dun M-D, buigt in het apicaal derde naar vestibulair (labiaal)",
+        "uitzondering": true,
+        "regel": "r-wortelpunt-distaal",
+        "bron": "H6 › 6.4 melkfronttanden; Z1 › regels"
+      }
+    ],
+    "argumenten": [
+      "uitgesproken cervicale kam (insnoering bij de glazuur-cementgrens)",
+      "wortel dun, apicaal derde buigt naar vestibulair",
+      "kleiner en witter dan de definitieve laterale ondersnijtand"
+    ],
+    "verwar": [
+      "t42"
+    ],
+    "vergelijk": [
+      {
+        "met": "t81",
+        "verschillen": [
+          {
+            "kenmerk": "breedte",
+            "deze": "breder dan de centrale",
+            "ander": "smaller (de laterale is breder dan de centrale)",
+            "bron": "H6 › 6.5 melksnijtanden"
+          },
+          {
+            "kenmerk": "incisale hoeken",
+            "deze": "rechte M-I hoek en stompe D-I hoek",
+            "ander": "rechte hoeken M en D",
+            "bron": "H6 › 6.5 melksnijtanden"
+          }
+        ]
+      }
+    ],
+    "figuren": [
+      "H6_p080.jpg"
+    ],
+    "doorbraak": {
+      "van": 7,
+      "tot": 7,
+      "eenheid": "maand",
+      "bron": "H6 › 6.2 doorbraaktijden melkgebit"
+    },
+    "opvolger": "t42"
+  },
+  {
+    "id": "t83",
+    "fdi": 83,
+    "gebit": "melk",
+    "groep": "hoektand",
+    "kaak": "onder",
+    "naam": "ondermelkhoektand",
+    "afk": "melk-OHT",
+    "kern": "lijkt op de bovenmelkhoektand maar minder bol, langer dan breed, kortere mesiale arm, incisaal diamantvormig",
+    "wortels": 1,
+    "cuspides": 1,
+    "kenmerken": [
+      {
+        "aanzicht": "algemeen",
+        "tekst": "lijkt op de bovenmelkhoektand maar minder bol",
+        "bron": "H6 › 6.5 melkhoektanden"
+      },
+      {
+        "aanzicht": "V",
+        "tekst": "zoals de definitieve onderhoektand langer dan breed, puntig",
+        "bron": "H6 › 6.5 melkhoektanden"
+      },
+      {
+        "aanzicht": "V",
+        "tekst": "kortere mesiale en langere distale cuspidearm",
+        "bron": "H6 › 6.5 melkhoektanden"
+      },
+      {
+        "aanzicht": "L",
+        "tekst": "minder uitgesproken marginale kammen en klein cingulum",
+        "bron": "H6 › 6.5 melkhoektanden"
+      },
+      {
+        "aanzicht": "M",
+        "tekst": "cuspidetop linguaal van de wortelas",
+        "bron": "H6 › 6.5 melkhoektanden"
+      },
+      {
+        "aanzicht": "O",
+        "tekst": "incisaal diamantvormig",
+        "bron": "H6 › 6.5 melkhoektanden"
+      },
+      {
+        "aanzicht": "wortel",
+        "tekst": "wortelpunt naar vestibulair gebogen; stompe wortelpunt",
+        "uitzondering": true,
+        "regel": "r-wortelpunt-distaal",
+        "bron": "H6 › 6.5 melkhoektanden; Z1 › regels"
+      },
+      {
+        "aanzicht": "algemeen",
+        "tekst": "cervixlijn zoals definitief (mesiaal meer gebogen)",
+        "bron": "H6 › 6.5 melkhoektanden"
+      }
+    ],
+    "argumenten": [
+      "langer dan breed, puntig",
+      "kortere mesiale en langere distale cuspidearm",
+      "incisaal diamantvormig",
+      "minder bol dan de bovenmelkhoektand, linguaal minder uitgesproken marginale kammen"
+    ],
+    "verwar": [
+      "t53"
+    ],
+    "vergelijk": [
+      {
+        "met": "t53",
+        "verschillen": [
+          {
+            "kenmerk": "bolling",
+            "deze": "minder bol",
+            "ander": "boller",
+            "bron": "H6 › 6.5 melkhoektanden"
+          },
+          {
+            "kenmerk": "breedte vs hoogte",
+            "deze": "langer dan breed (zoals de definitieve onderhoektand), puntig",
+            "ander": "ongeveer even breed als hoog",
+            "bron": "H6 › 6.5 melkhoektanden"
+          },
+          {
+            "kenmerk": "cuspidearmen",
+            "deze": "kortere mesiale en langere distale cuspidearm",
+            "ander": "mesiale cuspidearm langer (uitzondering)",
+            "bron": "H6 › 6.5 melkhoektanden"
+          },
+          {
+            "kenmerk": "linguaal",
+            "deze": "minder uitgesproken marginale kammen en klein cingulum",
+            "ander": "uitgesproken linguale kam, 2 uitgesproken marginale kammen, kleiner cingulum",
+            "bron": "H6 › 6.5 melkhoektanden"
+          },
+          {
+            "kenmerk": "incisaal",
+            "deze": "diamantvormig",
+            "ander": "breder M-D dan V-L",
+            "bron": "H6 › 6.5 melkhoektanden"
+          }
+        ]
+      }
+    ],
+    "figuren": [
+      "H6_p051.jpg",
+      "H6_p080.jpg"
+    ],
+    "doorbraak": {
+      "van": 16,
+      "tot": 16,
+      "eenheid": "maand",
+      "bron": "H6 › 6.2 doorbraaktijden melkgebit"
+    },
+    "opvolger": "t43"
+  },
+  {
+    "id": "t84",
+    "fdi": 84,
+    "gebit": "melk",
+    "groep": "melkmolaar",
+    "kaak": "onder",
+    "naam": "eerste ondermelkmolaar",
+    "afk": "1ste OMM",
+    "kern": "lijkt op niets: liggende 8, prominente mesiale marginale kam en MV-bolling",
+    "wortels": 2,
+    "cuspides": 4,
+    "kenmerken": [
+      {
+        "aanzicht": "algemeen",
+        "tekst": "lijkt op geen enkele andere tand",
+        "bron": "H6 › 6.5 eerste melkmolaren"
+      },
+      {
+        "aanzicht": "algemeen",
+        "tekst": "breder M-D dan de premolaar die hem vervangt",
+        "uitzondering": true,
+        "regel": "r-melk-kleiner",
+        "bron": "H6 › 6.4 melkmolaren; Z1 › regels"
+      },
+      {
+        "aanzicht": "O",
+        "tekst": "4 cuspides (MV, DV, ML, DL); brede MV- en smallere DV-cuspide, brede ML- en smallere DL-cuspide",
+        "bron": "H6 › 6.5 eerste melkmolaren"
+      },
+      {
+        "aanzicht": "V",
+        "tekst": "zeer prominente mesiovestibulaire cervicale kam, met de cervixlijn die in de mesiale helft van het V-vlak naar apicaal duikt",
+        "bron": "H6 › 6.5 eerste melkmolaren"
+      },
+      {
+        "aanzicht": "M",
+        "tekst": "sterk ontwikkelde mesiale marginale kam, die soms op een 5de knobbel lijkt",
+        "bron": "H6 › 6.5 eerste melkmolaren"
+      },
+      {
+        "aanzicht": "O",
+        "tekst": "prominente mesiale transversale kam; prominente ML-cuspide",
+        "bron": "H6 › 6.5 eerste melkmolaren"
+      },
+      {
+        "aanzicht": "O",
+        "tekst": "outline een liggende 8; M-D > V-L",
+        "bron": "H6 › 6.5 eerste melkmolaren"
+      },
+      {
+        "aanzicht": "O",
+        "tekst": "occlusaal vlak breder V-L in de distale helft (de cuspidetoppen liggen mesiaal dichter bij elkaar)",
+        "bron": "H6 › 6.5 eerste melkmolaren"
+      },
+      {
+        "aanzicht": "O",
+        "tekst": "3 fossae (centraal = diepste, M en D ondiep); centrale groeve en marginale groeven, andere groeven weinig uitgesproken",
+        "bron": "H6 › 6.5 eerste melkmolaren"
+      },
+      {
+        "aanzicht": "wortel",
+        "tekst": "2 wortels (M en D), afgeplat, divergerend",
+        "bron": "H6 › 6.5 eerste melkmolaren"
+      },
+      {
+        "aanzicht": "wortel",
+        "tekst": "pulpakamer met 4 hoorns, 3 kanalen (MV, ML, D)",
+        "bron": "H6 › 6.5 eerste melkmolaren"
+      }
+    ],
+    "argumenten": [
+      "occlusale outline een liggende 8",
+      "4 cuspides",
+      "sterk ontwikkelde mesiale marginale kam die soms op een 5de knobbel lijkt, met een prominente mesiale transversale kam"
+    ],
+    "verwar": [
+      "t85"
+    ],
+    "figuren": [
+      "H6_p077.jpg",
+      "H6_p079.jpg",
+      "H6_p080.jpg"
+    ],
+    "doorbraak": {
+      "van": 12,
+      "tot": 12,
+      "eenheid": "maand",
+      "bron": "H6 › 6.2 doorbraaktijden melkgebit"
+    },
+    "opvolger": "t44",
+    "teControleren": true,
+    "twijfel": "Tegenstrijdigheid (Z3): de dia zegt 'M > D' én 'occlusaal vlak breder V-L in de distale helft'; de prof zegt in de les 'het mesiaal vlak is breder dan het distaal vlak'. Genoteerd zoals de Engelse dia."
+  },
+  {
+    "id": "t85",
+    "fdi": 85,
+    "gebit": "melk",
+    "groep": "melkmolaar",
+    "kaak": "onder",
+    "naam": "tweede ondermelkmolaar",
+    "afk": "2de OMM",
+    "kern": "kleine 46: 5 cuspides, W, middelste V-cuspide de breedste",
+    "wortels": 2,
+    "cuspides": 5,
+    "kenmerken": [
+      {
+        "aanzicht": "algemeen",
+        "tekst": "lijkt sterk op de eerste definitieve ondermolaar (46), maar is kleiner",
+        "bron": "H6 › 6.5 tweede melkmolaren"
+      },
+      {
+        "aanzicht": "algemeen",
+        "tekst": "tweede melkmolaar altijd groter dan de eerste; breder M-D dan de premolaar die hem vervangt",
+        "uitzondering": true,
+        "regel": "r-melk-kleiner",
+        "bron": "H6 › 6.4 melkmolaren; Z1 › regels"
+      },
+      {
+        "aanzicht": "O",
+        "tekst": "5 cuspides: 3 V (MV, DV/mid-V, D) + 2 L (ML, DL); W-vormige groeve",
+        "bron": "H6 › 6.5 tweede melkmolaren"
+      },
+      {
+        "aanzicht": "V",
+        "tekst": "middelste V-cuspide de breedste; MV- en D-cuspide ongeveer even groot (bij 46: MV > DV > D)",
+        "bron": "H6 › 6.5 tweede melkmolaren"
+      },
+      {
+        "aanzicht": "V",
+        "tekst": "MV-groeve met fossa, DV-groeve, sterk ontwikkelde cervicale kam",
+        "bron": "H6 › 6.5 tweede melkmolaren"
+      },
+      {
+        "aanzicht": "L",
+        "tekst": "2 gelijke cuspides (ML, DL) met een linguale groeve",
+        "bron": "H6 › 6.5 tweede melkmolaren"
+      },
+      {
+        "aanzicht": "O",
+        "tekst": "occlusaal V > L, 3 fossae (centrale = diepste, M, D)",
+        "bron": "H6 › 6.5 tweede melkmolaren"
+      },
+      {
+        "aanzicht": "wortel",
+        "tekst": "2 wortels; pulpakamer met 5 hoorns; 3 kanalen (MV, ML, D), zoals de definitieve molaren",
+        "bron": "H6 › 6.5 tweede melkmolaren"
+      }
+    ],
+    "argumenten": [
+      "middelste V-cuspide de breedste; MV- en D-cuspide ongeveer even groot",
+      "kleiner, met een sterk ontwikkelde cervicale kam",
+      "2 gelijke linguale cuspides (ML en DL)"
+    ],
+    "verwar": [
+      "t46"
+    ],
+    "vergelijk": [
+      {
+        "met": "t46",
+        "verschillen": [
+          {
+            "kenmerk": "grootte",
+            "deze": "kleiner",
+            "ander": "groter (breedste tand M-D van het gebit)",
+            "bron": "H6 › 6.5 tweede melkmolaren; H5 › 5.4 tabel 46 vs 47"
+          },
+          {
+            "kenmerk": "vestibulaire cuspides",
+            "deze": "middelste V-cuspide de breedste; MV- en D-cuspide ongeveer even groot",
+            "ander": "MV > DV > D, met de distale de kleinste",
+            "bron": "H6 › 6.5 tweede ondermelkmolaar"
+          },
+          {
+            "kenmerk": "linguale cuspides",
+            "deze": "2 gelijke cuspides (ML, DL)",
+            "ander": "ML breder dan DL",
+            "bron": "H6 › 6.5 tweede ondermelkmolaar; H5 › 5.4 linguaal aanzicht"
+          }
+        ]
+      }
+    ],
+    "figuren": [
+      "H6_p065.jpg",
+      "H6_p056.jpg",
+      "H6_p079.jpg",
+      "H6_p080.jpg"
+    ],
+    "doorbraak": {
+      "van": 20,
+      "tot": 20,
+      "eenheid": "maand",
+      "bron": "H6 › 6.2 doorbraaktijden melkgebit"
+    },
+    "opvolger": "t45"
+  }
+]

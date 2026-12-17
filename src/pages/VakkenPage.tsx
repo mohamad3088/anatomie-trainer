@@ -1,5 +1,5 @@
 // "Mijn vakken": het startscherm. Per vak wat er vandaag te doen is en hoever je staat.
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useState, type ReactNode } from "react";
 import { Link, useSearchParams } from "react-router-dom";
 import { useApp } from "../state";
 import { useKaarten, vandaagStart } from "../lib/hooks";
@@ -7,7 +7,7 @@ import { planSessie } from "../lib/sessie";
 import { berekenPlanning } from "../lib/planning";
 import type { Vak } from "../lib/vakken";
 import { BUITEN_EXAMEN, kaartId, laadAnki, useBoek } from "../vakken/anatomie/anki";
-import { JAREN, VAKKEN, jaarVan, type VakInfo } from "../vakken/register";
+import { VAKKEN, groepeerVakken, type VakInfo } from "../vakken/register";
 import Icoon, { type IcoonNaam } from "../components/Icoon";
 import { BIO_SPECS } from "../vakken/biochemie/kaarten";
 import { planBio, useBioInstellingen, useLeesStatus } from "../vakken/biochemie/opslag";
@@ -190,6 +190,15 @@ function useSpijs(): Stand {
   }, [klaar, instKlaar, kaarten, inst, data]);
 }
 
+/** Morfologie der tanden: de stand wordt lui geladen (inhoud en kaarten blijven uit de hoofdbundel). */
+function useMorf(): Stand {
+  const [data, setData] = useState<Stand>(null);
+  useEffect(() => {
+    void import("../vakken/morfologie/stand").then((m) => m.laadStand()).then(setData);
+  }, []);
+  return data;
+}
+
 function useNefro(): Stand {
   const { kaarten, map, klaar } = useKaarten(0, "nefro");
   const [inst, , instKlaar] = useNefroInstellingen();
@@ -209,7 +218,7 @@ function useAnatomie2(): Stand {
 }
 
 /** Een nieuw vak moet hier zijn stand aanleveren; TypeScript dwingt dat af. */
-const STAND: Record<Vak, () => Stand> = { anatomie: useAnatomie, anatomie2: useAnatomie2, biochemie: useBio, celbiologie: useCel, histologie: useHisto, psychologie: usePsy, nefro: useNefro, adem: useAdem, biostatistiek: useBiostat, oncologie: useOnco, epidemiologie: useEpi, zorgtraject: useZorg, spijs: useSpijs };
+const STAND: Record<Vak, () => Stand> = { anatomie: useAnatomie, anatomie2: useAnatomie2, biochemie: useBio, celbiologie: useCel, histologie: useHisto, psychologie: usePsy, nefro: useNefro, adem: useAdem, biostatistiek: useBiostat, oncologie: useOnco, epidemiologie: useEpi, zorgtraject: useZorg, spijs: useSpijs, morfologie: useMorf };
 
 function VakKaart({ vak }: { vak: VakInfo }) {
   const useStand = STAND[vak.id];
@@ -285,8 +294,7 @@ function KiesVakken({ gevolgd, zet, klaar }: { gevolgd: string[]; zet: (ids: str
         </div>
         <button className="btn btn-primary" onClick={klaar}><Icoon naam="Check" size={16} />Klaar · {gevolgd.length} {gevolgd.length === 1 ? "vak" : "vakken"}</button>
       </header>
-      {JAREN.map((jaar) => {
-        const lijst = VAKKEN.filter((v) => jaarVan(v) === jaar);
+      {groepeerVakken(VAKKEN).map((g) => <OpleidingKop key={g.opleiding ?? "alle"} opleiding={g.opleiding}>{g.jaren.map(({ jaar, vakken: lijst }) => {
         const ids = lijst.map((v) => v.id as string);
         const alles = ids.every((id) => gevolgd.includes(id));
         return (
@@ -313,7 +321,18 @@ function KiesVakken({ gevolgd, zet, klaar }: { gevolgd: string[]; zet: (ids: str
             </ul>
           </section>
         );
-      })}
+      })}</OpleidingKop>)}
+    </div>
+  );
+}
+
+/** Kop per opleiding: alleen als er vakken van meer dan één opleiding getoond worden (anders precies zoals vroeger). */
+function OpleidingKop({ opleiding, children }: { opleiding: string | null; children: ReactNode }) {
+  if (!opleiding) return <>{children}</>;
+  return (
+    <div className="space-y-4" aria-label={opleiding} role="group">
+      <h2 className="font-display text-2xl font-bold tracking-tight">{opleiding}</h2>
+      {children}
     </div>
   );
 }
@@ -369,9 +388,7 @@ export default function VakkenPage() {
         </section>
       )}
 
-      {JAREN.map((jaar) => {
-        const lijst = mijn.filter((v) => jaarVan(v) === jaar);
-        if (!lijst.length) return null;
+      {groepeerVakken(mijn).map((g) => <OpleidingKop key={g.opleiding ?? "alle"} opleiding={g.opleiding}>{g.jaren.map(({ jaar, vakken: lijst }) => {
         return (
           <section key={jaar} className="space-y-3" aria-label={jaar}>
             <div className="flex items-baseline gap-3">
@@ -382,7 +399,7 @@ export default function VakkenPage() {
             <ul className="grid gap-4 sm:grid-cols-2 xl:grid-cols-3">{lijst.map((v) => <VakKaart key={v.id} vak={v} />)}</ul>
           </section>
         );
-      })}
+      })}</OpleidingKop>)}
 
       <section className="space-y-3" aria-label="Meer">
         <div className="flex items-baseline gap-3"><h2 className="text-lg font-bold">Meer</h2><span className="h-px flex-1 self-center bg-slate-200 dark:bg-slate-800" aria-hidden /></div>

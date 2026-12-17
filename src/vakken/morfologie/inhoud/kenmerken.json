@@ -1,0 +1,2374 @@
+{
+  "kolommen": [
+    {
+      "id": "cuspidehoek",
+      "naam": "cuspidehoek (V-cuspide)",
+      "zin": "De vestibulaire cuspidehoek is ±{w}.",
+      "vraag": "Bij welke tand is de vestibulaire cuspidehoek ±{w}?",
+      "groepen": [
+        "hoektand",
+        "premolaar"
+      ]
+    },
+    {
+      "id": "aantalCuspides",
+      "naam": "aantal cuspides",
+      "zin": "Het aantal cuspides is gewoonlijk {w}.",
+      "vraag": "Bij welke tand is het aantal cuspides gewoonlijk {w}?"
+    },
+    {
+      "id": "aantalWortels",
+      "naam": "aantal wortels",
+      "zin": "Het aantal wortels is gewoonlijk {w}.",
+      "vraag": "Bij welke tand is het aantal wortels gewoonlijk {w}?"
+    },
+    {
+      "id": "topVCuspide",
+      "naam": "top van de V-cuspide t.o.v. de middellijn",
+      "zin": "De top van de (vestibulaire) cuspide ligt {w} van de middellijn.",
+      "vraag": "Bij welke tand ligt de top van de (vestibulaire) cuspide {w} van de middellijn?",
+      "groepen": [
+        "hoektand",
+        "premolaar"
+      ]
+    },
+    {
+      "id": "mesialeArm",
+      "naam": "mesiale cuspidearm t.o.v. distale",
+      "zin": "De mesiale cuspidearm is {w}.",
+      "vraag": "Bij welke tand is de mesiale cuspidearm {w}?",
+      "groepen": [
+        "hoektand",
+        "premolaar"
+      ]
+    },
+    {
+      "id": "contactMvsD",
+      "naam": "mesiaal contactpunt t.o.v. distaal",
+      "zin": "Het mesiale contactpunt ligt {w}.",
+      "vraag": "Bij welke tand ligt het mesiale contactpunt {w}?"
+    },
+    {
+      "id": "marginaleKamM",
+      "naam": "mesiale marginale kam t.o.v. distale",
+      "zin": "De mesiale marginale kam ligt {w}.",
+      "vraag": "Bij welke tand ligt de mesiale marginale kam {w}?",
+      "groepen": [
+        "premolaar",
+        "molaar",
+        "melkmolaar"
+      ]
+    },
+    {
+      "id": "marginaleKammenStand",
+      "naam": "verloop van de marginale kammen",
+      "zin": "De marginale kammen lopen {w}.",
+      "vraag": "Bij welke tand lopen de marginale kammen {w}?"
+    },
+    {
+      "id": "proximaleVlakkenV",
+      "naam": "mesiaal en distaal vlak (vestibulair aanzicht)",
+      "zin": "Bij vestibulair aanzicht is de kroon {w}.",
+      "vraag": "Bij welke tand is de kroon bij vestibulair aanzicht {w}?"
+    },
+    {
+      "id": "incisaleHoeken",
+      "naam": "incisale hoeken",
+      "zin": "De incisale hoeken: {w}.",
+      "vraag": "Bij welke snijtand gelden deze incisale hoeken: {w}?",
+      "groepen": [
+        "snijtand"
+      ]
+    },
+    {
+      "id": "twist",
+      "naam": "twist van de snijrand",
+      "zin": "De snijrand vertoont {w}.",
+      "vraag": "Bij welke tand vertoont de snijrand {w}?",
+      "groepen": [
+        "snijtand"
+      ]
+    },
+    {
+      "id": "cingulum",
+      "naam": "ligging van het cingulum",
+      "zin": "Het cingulum ligt {w}.",
+      "vraag": "Bij welke tand ligt het cingulum {w}?",
+      "groepen": [
+        "snijtand",
+        "hoektand"
+      ]
+    },
+    {
+      "id": "linguaalRelief",
+      "naam": "linguaal (palataal) reliëf",
+      "zin": "Het linguale (palatale) reliëf is {w}.",
+      "vraag": "Bij welke tand is het linguale (palatale) reliëf {w}?",
+      "groepen": [
+        "snijtand",
+        "hoektand"
+      ]
+    },
+    {
+      "id": "lingualePut",
+      "naam": "linguale put",
+      "zin": "Een linguale put is {w} aanwezig.",
+      "vraag": "Bij welke tand is een linguale put {w} aanwezig?",
+      "groepen": [
+        "snijtand"
+      ]
+    },
+    {
+      "id": "cuspidetopTovAs",
+      "naam": "cuspidetop/snijrand t.o.v. de wortelas (proximaal)",
+      "zin": "Bij proximaal aanzicht ligt de cuspidetop of snijrand iets {w} van de wortelas.",
+      "vraag": "Bij welke tand ligt de cuspidetop of snijrand bij proximaal aanzicht iets {w} van de wortelas?",
+      "groepen": [
+        "snijtand",
+        "hoektand"
+      ]
+    },
+    {
+      "id": "slijtfacet",
+      "naam": "ligging van het slijtfacet",
+      "zin": "Het slijtfacet ligt {w}.",
+      "vraag": "Bij welke tand ligt het slijtfacet {w}?",
+      "groepen": [
+        "snijtand",
+        "hoektand"
+      ]
+    },
+    {
+      "id": "wortelDoorsnede",
+      "naam": "wortel in doorsnede",
+      "zin": "De wortel is in doorsnede {w}.",
+      "vraag": "Bij welke tand is de wortel in doorsnede {w}?",
+      "groepen": [
+        "snijtand",
+        "hoektand"
+      ]
+    },
+    {
+      "id": "wortelbuiging",
+      "naam": "wortelbuiging",
+      "zin": "De wortelpunt is {w}.",
+      "vraag": "Bij welke tand is de wortelpunt {w}?"
+    },
+    {
+      "id": "mesialeOvergang",
+      "naam": "mesiale overgang kroon-wortel (vestibulair)",
+      "zin": "Mesiaal gaat de kroon {w} over in de wortel.",
+      "vraag": "Bij welke tand gaat de kroon mesiaal {w} over in de wortel?",
+      "groepen": [
+        "hoektand"
+      ]
+    },
+    {
+      "id": "vestibulaireKam",
+      "naam": "vestibulaire kam",
+      "zin": "De vestibulaire kam is {w}.",
+      "vraag": "Bij welke tand is de vestibulaire kam {w}?",
+      "groepen": [
+        "hoektand",
+        "premolaar"
+      ]
+    },
+    {
+      "id": "proximaleVorm",
+      "naam": "vorm bij proximaal aanzicht",
+      "zin": "Bij proximaal aanzicht heeft de kroon de vorm van een {w}.",
+      "vraag": "Bij welke tand heeft de kroon bij proximaal aanzicht de vorm van een {w}?"
+    },
+    {
+      "id": "kantelingLinguaal",
+      "naam": "stand van de kroon (proximaal)",
+      "zin": "Bij proximaal aanzicht staat de kroon {w}.",
+      "vraag": "Bij welke tand staat de kroon bij proximaal aanzicht {w}?",
+      "groepen": [
+        "premolaar",
+        "molaar"
+      ]
+    },
+    {
+      "id": "hoogteVL",
+      "naam": "hoogteverschil V- en L-cuspide",
+      "zin": "Het hoogteverschil tussen de vestibulaire en de linguale cuspide is {w}.",
+      "vraag": "Bij welke tand is het hoogteverschil tussen de vestibulaire en de linguale cuspide {w}?",
+      "groepen": [
+        "premolaar"
+      ]
+    },
+    {
+      "id": "lingualeCuspide",
+      "naam": "functie van de linguale cuspide",
+      "zin": "De linguale cuspide is {w}.",
+      "vraag": "Bij welke tand is de linguale cuspide {w}?",
+      "groepen": [
+        "premolaar"
+      ]
+    },
+    {
+      "id": "mesialeConcaviteit",
+      "naam": "mesiale concaviteit in de kroon",
+      "zin": "Er is {w} mesiale concaviteit in de kroon (cervicaal).",
+      "vraag": "Bij welke tand is er {w} mesiale concaviteit in de kroon (cervicaal)?",
+      "groepen": [
+        "premolaar"
+      ]
+    },
+    {
+      "id": "mesialeMarginaleGroeve",
+      "naam": "mesiale marginale groeve",
+      "zin": "Een mesiale marginale groeve is {w} aanwezig.",
+      "vraag": "Bij welke tand is een mesiale marginale groeve {w} aanwezig?",
+      "groepen": [
+        "premolaar"
+      ]
+    },
+    {
+      "id": "mesiolingualeGroeve",
+      "naam": "mesiolinguale groeve",
+      "zin": "Er is {w} mesiolinguale groeve die de mesiale marginale kam van de linguale cuspide scheidt.",
+      "vraag": "Bij welke tand is er {w} mesiolinguale groeve die de mesiale marginale kam van de linguale cuspide scheidt?",
+      "groepen": [
+        "premolaar"
+      ]
+    },
+    {
+      "id": "centraleGroeve",
+      "naam": "centrale groeve",
+      "zin": "De centrale groeve is {w}.",
+      "vraag": "Bij welke tand is de centrale groeve {w}?",
+      "groepen": [
+        "premolaar"
+      ]
+    },
+    {
+      "id": "symmetrieOcclusaal",
+      "naam": "symmetrie van de occlusale outline",
+      "zin": "De occlusale outline is {w}.",
+      "vraag": "Bij welke tand is de occlusale outline {w}?",
+      "groepen": [
+        "premolaar"
+      ]
+    },
+    {
+      "id": "outlineOcclusaal",
+      "naam": "vorm van de occlusale outline",
+      "zin": "De occlusale outline heeft de vorm van een {w}.",
+      "vraag": "Bij welke tand heeft de occlusale outline de vorm van een {w}?",
+      "groepen": [
+        "premolaar",
+        "molaar",
+        "melkmolaar"
+      ]
+    },
+    {
+      "id": "groevevorm",
+      "naam": "vorm van het occlusale groevepatroon",
+      "zin": "Het occlusale groevepatroon heeft de vorm van een {w}.",
+      "vraag": "Bij welke tand heeft het occlusale groevepatroon de vorm van een {w}?",
+      "groepen": [
+        "premolaar",
+        "molaar",
+        "melkmolaar"
+      ]
+    },
+    {
+      "id": "fossae",
+      "naam": "aantal occlusale fossae",
+      "zin": "Het aantal occlusale fossae is {w}.",
+      "vraag": "Bij welke tand is het aantal occlusale fossae {w}?",
+      "groepen": [
+        "premolaar",
+        "molaar",
+        "melkmolaar"
+      ]
+    },
+    {
+      "id": "centraleFossa",
+      "naam": "centrale fossa",
+      "zin": "Er is {w} centrale fossa.",
+      "vraag": "Bij welke premolaar is er {w} centrale fossa?",
+      "groepen": [
+        "premolaar"
+      ]
+    },
+    {
+      "id": "transversaleKam",
+      "naam": "transversale kam",
+      "zin": "Er is {w} transversale kam.",
+      "vraag": "Bij welke tand is er {w} transversale kam?",
+      "groepen": [
+        "premolaar",
+        "melkmolaar"
+      ]
+    },
+    {
+      "id": "schuineKam",
+      "naam": "schuine kam",
+      "zin": "Er is {w} schuine kam.",
+      "vraag": "Bij welke tand is er {w} schuine kam?",
+      "groepen": [
+        "molaar",
+        "melkmolaar"
+      ]
+    },
+    {
+      "id": "carabelli",
+      "naam": "knobbel van Carabelli",
+      "zin": "Een knobbel van Carabelli is {w} aanwezig.",
+      "vraag": "Bij welke tand is een knobbel van Carabelli {w} aanwezig?",
+      "groepen": [
+        "molaar",
+        "melkmolaar"
+      ]
+    },
+    {
+      "id": "hoogsteCuspide",
+      "naam": "hoogste cuspide",
+      "zin": "De hoogste cuspide is de {w}-cuspide.",
+      "vraag": "Bij welke tand is de {w}-cuspide de hoogste?",
+      "groepen": [
+        "premolaar",
+        "molaar",
+        "melkmolaar"
+      ]
+    },
+    {
+      "id": "grootsteCuspide",
+      "naam": "grootste cuspide",
+      "zin": "De grootste cuspide is de {w}-cuspide.",
+      "vraag": "Bij welke tand is de {w}-cuspide de grootste?",
+      "groepen": [
+        "molaar",
+        "melkmolaar"
+      ]
+    },
+    {
+      "id": "vestibulaireGroeven",
+      "naam": "aantal vestibulaire groeven",
+      "zin": "Het aantal vestibulaire groeven is {w}.",
+      "vraag": "Bij welke tand is het aantal vestibulaire groeven {w}?",
+      "groepen": [
+        "molaar"
+      ]
+    },
+    {
+      "id": "cervicaleKam",
+      "naam": "vestibulaire cervicale kam het meest uitgesproken",
+      "zin": "De vestibulaire cervicale kam is het meest uitgesproken {w}.",
+      "vraag": "Bij welke tand is de vestibulaire cervicale kam het meest uitgesproken {w}?",
+      "groepen": [
+        "molaar",
+        "melkmolaar"
+      ]
+    },
+    {
+      "id": "versmallingLinguaal",
+      "naam": "versmalling van V naar L",
+      "zin": "De versmalling van de kroon van vestibulair naar linguaal is {w}.",
+      "vraag": "Bij welke tand is de versmalling van de kroon van vestibulair naar linguaal {w}?",
+      "groepen": [
+        "molaar"
+      ]
+    },
+    {
+      "id": "wortelsStand",
+      "naam": "stand van de wortels",
+      "zin": "De wortels zijn {w}.",
+      "vraag": "Bij welke tand zijn de wortels {w}?",
+      "groepen": [
+        "molaar",
+        "melkmolaar"
+      ]
+    },
+    {
+      "id": "furcatie",
+      "naam": "ligging van de furcatie",
+      "zin": "De furcatie ligt {w}.",
+      "vraag": "Bij welke tand ligt de furcatie {w}?",
+      "groepen": [
+        "molaar"
+      ]
+    },
+    {
+      "id": "aantalKanalen",
+      "naam": "aantal wortelkanalen",
+      "zin": "Het aantal wortelkanalen is {w}.",
+      "vraag": "Bij welke tand is het aantal wortelkanalen {w}?",
+      "groepen": [
+        "premolaar",
+        "molaar",
+        "melkmolaar"
+      ]
+    },
+    {
+      "id": "pulpahoorns",
+      "naam": "aantal pulpahoorns",
+      "zin": "De pulpakamer heeft {w} pulpahoorns.",
+      "vraag": "Bij welke tand heeft de pulpakamer {w} pulpahoorns?",
+      "groepen": [
+        "melkmolaar"
+      ]
+    },
+    {
+      "id": "breedteVsHoogte",
+      "naam": "breedte t.o.v. hoogte (vestibulair aanzicht)",
+      "zin": "Bij vestibulair aanzicht is de kroon {w}.",
+      "vraag": "Bij welke tand is de kroon bij vestibulair aanzicht {w}?"
+    },
+    {
+      "id": "superlatief",
+      "naam": "uiterste in het gebit",
+      "zin": "Het is {w}.",
+      "vraag": "Welke tand is {w}?"
+    }
+  ],
+  "cellen": [
+    {
+      "tand": "t13",
+      "kolom": "cuspidehoek",
+      "waarde": "105°",
+      "bron": "H3 › 3.3 tabel 13 vs 43"
+    },
+    {
+      "tand": "t43",
+      "kolom": "cuspidehoek",
+      "waarde": "120°",
+      "bron": "H3 › 3.3 tabel 13 vs 43"
+    },
+    {
+      "tand": "t14",
+      "kolom": "cuspidehoek",
+      "waarde": "105°",
+      "bron": "H4 › 4.4 tabel 14 vs 15"
+    },
+    {
+      "tand": "t15",
+      "kolom": "cuspidehoek",
+      "waarde": "120°",
+      "bron": "H4 › 4.4 tabel 14 vs 15"
+    },
+    {
+      "tand": "t44",
+      "kolom": "cuspidehoek",
+      "waarde": "110°",
+      "bron": "H4 › 4.5 tabel 44 vs 45"
+    },
+    {
+      "tand": "t45",
+      "kolom": "cuspidehoek",
+      "waarde": "130°",
+      "bron": "H4 › 4.5 tabel 44 vs 45"
+    },
+    {
+      "tand": "t13",
+      "kolom": "aantalCuspides",
+      "waarde": "1",
+      "bron": "H1 › 1.6 cuspides; H3 › 3.2"
+    },
+    {
+      "tand": "t43",
+      "kolom": "aantalCuspides",
+      "waarde": "1",
+      "bron": "H1 › 1.6 cuspides; H3 › 3.2"
+    },
+    {
+      "tand": "t14",
+      "kolom": "aantalCuspides",
+      "waarde": "2",
+      "bron": "H4 › 4.2 algemene kenmerken premolaren"
+    },
+    {
+      "tand": "t15",
+      "kolom": "aantalCuspides",
+      "waarde": "2",
+      "bron": "H4 › 4.2 algemene kenmerken premolaren"
+    },
+    {
+      "tand": "t44",
+      "kolom": "aantalCuspides",
+      "waarde": "2",
+      "bron": "H4 › 4.2 algemene kenmerken premolaren"
+    },
+    {
+      "tand": "t16",
+      "kolom": "aantalCuspides",
+      "waarde": "4",
+      "bron": "H5 › 5.5 tabel 16 vs 17"
+    },
+    {
+      "tand": "t17",
+      "kolom": "aantalCuspides",
+      "waarde": "4",
+      "bron": "H5 › 5.5 tabel 16 vs 17"
+    },
+    {
+      "tand": "t46",
+      "kolom": "aantalCuspides",
+      "waarde": "5",
+      "bron": "H5 › 5.4 tabel 46 vs 47"
+    },
+    {
+      "tand": "t47",
+      "kolom": "aantalCuspides",
+      "waarde": "4",
+      "bron": "H5 › 5.4 tabel 46 vs 47"
+    },
+    {
+      "tand": "t53",
+      "kolom": "aantalCuspides",
+      "waarde": "1",
+      "bron": "H1 › 1.6 cuspides; H6 › 6.5 melkhoektanden"
+    },
+    {
+      "tand": "t83",
+      "kolom": "aantalCuspides",
+      "waarde": "1",
+      "bron": "H1 › 1.6 cuspides; H6 › 6.5 melkhoektanden"
+    },
+    {
+      "tand": "t54",
+      "kolom": "aantalCuspides",
+      "waarde": "4",
+      "bron": "H6 › 6.5 eerste melkmolaren",
+      "teControleren": true
+    },
+    {
+      "tand": "t55",
+      "kolom": "aantalCuspides",
+      "waarde": "4",
+      "bron": "H6 › 6.5 tweede melkmolaren"
+    },
+    {
+      "tand": "t84",
+      "kolom": "aantalCuspides",
+      "waarde": "4",
+      "bron": "H6 › 6.5 eerste melkmolaren"
+    },
+    {
+      "tand": "t85",
+      "kolom": "aantalCuspides",
+      "waarde": "5",
+      "bron": "H6 › 6.5 tweede melkmolaren"
+    },
+    {
+      "tand": "t45",
+      "kolom": "aantalCuspides",
+      "waarde": "3",
+      "uitzondering": true,
+      "bron": "H4 › 4.2 proximaal; Z1 › regels"
+    },
+    {
+      "tand": "t11",
+      "kolom": "aantalWortels",
+      "waarde": "1",
+      "bron": "H2 › 2.2 de wortel"
+    },
+    {
+      "tand": "t12",
+      "kolom": "aantalWortels",
+      "waarde": "1",
+      "bron": "H2 › 2.2 de wortel"
+    },
+    {
+      "tand": "t41",
+      "kolom": "aantalWortels",
+      "waarde": "1",
+      "bron": "H2 › 2.2 de wortel"
+    },
+    {
+      "tand": "t42",
+      "kolom": "aantalWortels",
+      "waarde": "1",
+      "bron": "H2 › 2.2 de wortel"
+    },
+    {
+      "tand": "t13",
+      "kolom": "aantalWortels",
+      "waarde": "1",
+      "bron": "H3 › 3.2 algemene kenmerken hoektanden"
+    },
+    {
+      "tand": "t43",
+      "kolom": "aantalWortels",
+      "waarde": "1",
+      "bron": "H3 › 3.2 algemene kenmerken hoektanden"
+    },
+    {
+      "tand": "t14",
+      "kolom": "aantalWortels",
+      "waarde": "2",
+      "bron": "H4 › 4.4 tabel 14 vs 15"
+    },
+    {
+      "tand": "t15",
+      "kolom": "aantalWortels",
+      "waarde": "1",
+      "bron": "H4 › 4.4 tabel 14 vs 15"
+    },
+    {
+      "tand": "t44",
+      "kolom": "aantalWortels",
+      "waarde": "1",
+      "bron": "H4 › 4.5; Z2 open vraag 2"
+    },
+    {
+      "tand": "t45",
+      "kolom": "aantalWortels",
+      "waarde": "1",
+      "bron": "H4 › 4.5; Z2 A18"
+    },
+    {
+      "tand": "t16",
+      "kolom": "aantalWortels",
+      "waarde": "3",
+      "bron": "H5 › 5.3 tabel boven- vs ondermolaren"
+    },
+    {
+      "tand": "t17",
+      "kolom": "aantalWortels",
+      "waarde": "3",
+      "bron": "H5 › 5.3 tabel boven- vs ondermolaren"
+    },
+    {
+      "tand": "t46",
+      "kolom": "aantalWortels",
+      "waarde": "2",
+      "bron": "H5 › 5.3 tabel boven- vs ondermolaren"
+    },
+    {
+      "tand": "t47",
+      "kolom": "aantalWortels",
+      "waarde": "2",
+      "bron": "H5 › 5.3 tabel boven- vs ondermolaren"
+    },
+    {
+      "tand": "t54",
+      "kolom": "aantalWortels",
+      "waarde": "3",
+      "bron": "H6 › 6.5 eerste melkmolaren"
+    },
+    {
+      "tand": "t55",
+      "kolom": "aantalWortels",
+      "waarde": "3",
+      "bron": "H6 › 6.5 tweede melkmolaren"
+    },
+    {
+      "tand": "t84",
+      "kolom": "aantalWortels",
+      "waarde": "2",
+      "bron": "H6 › 6.5 eerste melkmolaren"
+    },
+    {
+      "tand": "t85",
+      "kolom": "aantalWortels",
+      "waarde": "2",
+      "bron": "H6 › 6.5 tweede melkmolaren"
+    },
+    {
+      "tand": "t13",
+      "kolom": "topVCuspide",
+      "waarde": "mesiaal",
+      "bron": "H3 › 3.2 algemene kenmerken hoektanden"
+    },
+    {
+      "tand": "t13",
+      "kolom": "mesialeArm",
+      "waarde": "korter dan de distale",
+      "bron": "H3 › 3.2 algemene kenmerken hoektanden"
+    },
+    {
+      "tand": "t43",
+      "kolom": "topVCuspide",
+      "waarde": "mesiaal",
+      "bron": "H3 › 3.2 algemene kenmerken hoektanden"
+    },
+    {
+      "tand": "t43",
+      "kolom": "mesialeArm",
+      "waarde": "korter dan de distale",
+      "bron": "H3 › 3.2 algemene kenmerken hoektanden"
+    },
+    {
+      "tand": "t14",
+      "kolom": "topVCuspide",
+      "waarde": "distaal",
+      "uitzondering": true,
+      "bron": "H4 › 4.4 tabel 14 vs 15; Z1 › regels"
+    },
+    {
+      "tand": "t14",
+      "kolom": "mesialeArm",
+      "waarde": "langer dan de distale",
+      "uitzondering": true,
+      "bron": "H4 › 4.4 tabel 14 vs 15; Z1 › regels"
+    },
+    {
+      "tand": "t15",
+      "kolom": "topVCuspide",
+      "waarde": "mesiaal",
+      "bron": "H4 › 4.4 tabel 14 vs 15"
+    },
+    {
+      "tand": "t15",
+      "kolom": "mesialeArm",
+      "waarde": "korter dan de distale",
+      "bron": "H4 › 4.4 tabel 14 vs 15"
+    },
+    {
+      "tand": "t44",
+      "kolom": "topVCuspide",
+      "waarde": "mesiaal",
+      "bron": "H4 › 4.2; Z2 open vraag 2"
+    },
+    {
+      "tand": "t44",
+      "kolom": "mesialeArm",
+      "waarde": "korter dan de distale",
+      "bron": "H4 › 4.2; Z2 open vraag 2"
+    },
+    {
+      "tand": "t45",
+      "kolom": "topVCuspide",
+      "waarde": "mesiaal",
+      "bron": "H4 › 4.2 algemene kenmerken premolaren"
+    },
+    {
+      "tand": "t45",
+      "kolom": "mesialeArm",
+      "waarde": "korter dan de distale",
+      "bron": "H4 › 4.2 algemene kenmerken premolaren"
+    },
+    {
+      "tand": "t53",
+      "kolom": "topVCuspide",
+      "waarde": "distaal",
+      "uitzondering": true,
+      "bron": "H6 › 6.5 melkhoektanden; Z1 › regels"
+    },
+    {
+      "tand": "t53",
+      "kolom": "mesialeArm",
+      "waarde": "langer dan de distale",
+      "uitzondering": true,
+      "bron": "H6 › 6.5 melkhoektanden; Z1 › regels"
+    },
+    {
+      "tand": "t83",
+      "kolom": "topVCuspide",
+      "waarde": "mesiaal",
+      "bron": "H6 › 6.5 melkhoektanden"
+    },
+    {
+      "tand": "t83",
+      "kolom": "mesialeArm",
+      "waarde": "korter dan de distale",
+      "bron": "H6 › 6.5 melkhoektanden"
+    },
+    {
+      "tand": "t11",
+      "kolom": "contactMvsD",
+      "waarde": "hoger dan het distale",
+      "bron": "H2 › 2.2 algemene kenmerken snijtanden"
+    },
+    {
+      "tand": "t12",
+      "kolom": "contactMvsD",
+      "waarde": "hoger dan het distale",
+      "bron": "H2 › 2.2 algemene kenmerken snijtanden"
+    },
+    {
+      "tand": "t41",
+      "kolom": "contactMvsD",
+      "waarde": "even hoog als het distale",
+      "uitzondering": true,
+      "bron": "H2 › 2.4 tabel 41 vs 42; Z1 › regels"
+    },
+    {
+      "tand": "t42",
+      "kolom": "contactMvsD",
+      "waarde": "hoger dan het distale",
+      "bron": "H2 › 2.4 tabel 41 vs 42"
+    },
+    {
+      "tand": "t13",
+      "kolom": "contactMvsD",
+      "waarde": "hoger dan het distale",
+      "bron": "H3 › 3.2 algemene kenmerken hoektanden"
+    },
+    {
+      "tand": "t43",
+      "kolom": "contactMvsD",
+      "waarde": "hoger dan het distale",
+      "bron": "H3 › 3.2 algemene kenmerken hoektanden"
+    },
+    {
+      "tand": "t14",
+      "kolom": "contactMvsD",
+      "waarde": "hoger dan het distale",
+      "bron": "H4 › 4.2 algemene kenmerken premolaren"
+    },
+    {
+      "tand": "t15",
+      "kolom": "contactMvsD",
+      "waarde": "hoger dan het distale",
+      "bron": "H4 › 4.2 algemene kenmerken premolaren"
+    },
+    {
+      "tand": "t44",
+      "kolom": "contactMvsD",
+      "waarde": "lager dan het distale",
+      "uitzondering": true,
+      "bron": "H4 › 4.5 tabel 44 vs 45; Z1 › regels"
+    },
+    {
+      "tand": "t45",
+      "kolom": "contactMvsD",
+      "waarde": "hoger dan het distale",
+      "bron": "H4 › 4.5 tabel 44 vs 45"
+    },
+    {
+      "tand": "t16",
+      "kolom": "contactMvsD",
+      "waarde": "hoger dan het distale",
+      "bron": "H5 › 5.2 algemene kenmerken molaren"
+    },
+    {
+      "tand": "t17",
+      "kolom": "contactMvsD",
+      "waarde": "hoger dan het distale",
+      "bron": "H5 › 5.2 algemene kenmerken molaren"
+    },
+    {
+      "tand": "t46",
+      "kolom": "contactMvsD",
+      "waarde": "hoger dan het distale",
+      "bron": "H5 › 5.2; H5 › 5.4 linguaal en proximaal aanzicht"
+    },
+    {
+      "tand": "t47",
+      "kolom": "contactMvsD",
+      "waarde": "hoger dan het distale",
+      "bron": "H5 › 5.2; H5 › 5.4 linguaal en proximaal aanzicht"
+    },
+    {
+      "tand": "t53",
+      "kolom": "contactMvsD",
+      "waarde": "lager dan het distale",
+      "uitzondering": true,
+      "bron": "H6 › 6.5 melkhoektanden; Z1 › regels"
+    },
+    {
+      "tand": "t14",
+      "kolom": "marginaleKamM",
+      "waarde": "hoger dan de distale",
+      "bron": "H4 › 4.2 algemene kenmerken premolaren"
+    },
+    {
+      "tand": "t15",
+      "kolom": "marginaleKamM",
+      "waarde": "hoger dan de distale",
+      "bron": "H4 › 4.2 algemene kenmerken premolaren"
+    },
+    {
+      "tand": "t44",
+      "kolom": "marginaleKamM",
+      "waarde": "lager dan de distale",
+      "uitzondering": true,
+      "bron": "H4 › 4.5 tabel 44 vs 45; Z1 › regels"
+    },
+    {
+      "tand": "t45",
+      "kolom": "marginaleKamM",
+      "waarde": "hoger dan de distale",
+      "bron": "H4 › 4.5 tabel 44 vs 45"
+    },
+    {
+      "tand": "t16",
+      "kolom": "marginaleKamM",
+      "waarde": "hoger dan de distale",
+      "bron": "H5 › 5.5 per aanzicht"
+    },
+    {
+      "tand": "t17",
+      "kolom": "marginaleKamM",
+      "waarde": "hoger dan de distale",
+      "bron": "H5 › 5.5 per aanzicht"
+    },
+    {
+      "tand": "t46",
+      "kolom": "marginaleKamM",
+      "waarde": "hoger dan de distale",
+      "bron": "H5 › 5.4 linguaal en proximaal aanzicht"
+    },
+    {
+      "tand": "t47",
+      "kolom": "marginaleKamM",
+      "waarde": "hoger dan de distale",
+      "bron": "H5 › 5.4 linguaal en proximaal aanzicht"
+    },
+    {
+      "tand": "t55",
+      "kolom": "marginaleKamM",
+      "waarde": "hoger dan de distale",
+      "bron": "H6 › 6.5 tweede melkmolaren"
+    },
+    {
+      "tand": "t11",
+      "kolom": "marginaleKammenStand",
+      "waarde": "verticaal",
+      "bron": "H2 › 2.2 algemene kenmerken snijtanden"
+    },
+    {
+      "tand": "t12",
+      "kolom": "marginaleKammenStand",
+      "waarde": "verticaal",
+      "bron": "H2 › 2.2 algemene kenmerken snijtanden"
+    },
+    {
+      "tand": "t41",
+      "kolom": "marginaleKammenStand",
+      "waarde": "verticaal",
+      "bron": "H2 › 2.2 algemene kenmerken snijtanden"
+    },
+    {
+      "tand": "t42",
+      "kolom": "marginaleKammenStand",
+      "waarde": "verticaal",
+      "bron": "H2 › 2.2 algemene kenmerken snijtanden"
+    },
+    {
+      "tand": "t13",
+      "kolom": "marginaleKammenStand",
+      "waarde": "verticaal",
+      "bron": "H3 › 3.2 algemene kenmerken hoektanden"
+    },
+    {
+      "tand": "t43",
+      "kolom": "marginaleKammenStand",
+      "waarde": "verticaal",
+      "bron": "H3 › 3.2 algemene kenmerken hoektanden"
+    },
+    {
+      "tand": "t14",
+      "kolom": "marginaleKammenStand",
+      "waarde": "horizontaal",
+      "bron": "H4 › 4.2 algemene kenmerken premolaren"
+    },
+    {
+      "tand": "t15",
+      "kolom": "marginaleKammenStand",
+      "waarde": "horizontaal",
+      "bron": "H4 › 4.2 algemene kenmerken premolaren"
+    },
+    {
+      "tand": "t45",
+      "kolom": "marginaleKammenStand",
+      "waarde": "horizontaal",
+      "bron": "H4 › 4.2 algemene kenmerken premolaren"
+    },
+    {
+      "tand": "t44",
+      "kolom": "marginaleKammenStand",
+      "waarde": "mesiaal schuin (±45°)",
+      "uitzondering": true,
+      "bron": "H4 › 4.2 algemene kenmerken premolaren; Z1 › regels"
+    },
+    {
+      "tand": "t16",
+      "kolom": "marginaleKammenStand",
+      "waarde": "horizontaal",
+      "bron": "H2 › 2.2 proximaal aanzicht; Z1 › regels"
+    },
+    {
+      "tand": "t17",
+      "kolom": "marginaleKammenStand",
+      "waarde": "horizontaal",
+      "bron": "H2 › 2.2 proximaal aanzicht; Z1 › regels"
+    },
+    {
+      "tand": "t46",
+      "kolom": "marginaleKammenStand",
+      "waarde": "horizontaal",
+      "bron": "H2 › 2.2 proximaal aanzicht; Z1 › regels"
+    },
+    {
+      "tand": "t47",
+      "kolom": "marginaleKammenStand",
+      "waarde": "horizontaal",
+      "bron": "H2 › 2.2 proximaal aanzicht; Z1 › regels"
+    },
+    {
+      "tand": "t11",
+      "kolom": "proximaleVlakkenV",
+      "waarde": "mesiaal rechter, distaal meer convex",
+      "bron": "H2 › 2.2 algemene kenmerken snijtanden"
+    },
+    {
+      "tand": "t12",
+      "kolom": "proximaleVlakkenV",
+      "waarde": "mesiaal rechter, distaal meer convex",
+      "bron": "H2 › 2.2 algemene kenmerken snijtanden"
+    },
+    {
+      "tand": "t42",
+      "kolom": "proximaleVlakkenV",
+      "waarde": "mesiaal rechter, distaal meer convex",
+      "bron": "H2 › 2.4 tabel 41 vs 42"
+    },
+    {
+      "tand": "t13",
+      "kolom": "proximaleVlakkenV",
+      "waarde": "mesiaal rechter, distaal meer convex",
+      "bron": "H3 › 3.2 algemene kenmerken hoektanden"
+    },
+    {
+      "tand": "t43",
+      "kolom": "proximaleVlakkenV",
+      "waarde": "mesiaal rechter, distaal meer convex",
+      "bron": "H3 › 3.2; H3 › 3.4"
+    },
+    {
+      "tand": "t16",
+      "kolom": "proximaleVlakkenV",
+      "waarde": "mesiaal rechter, distaal meer convex",
+      "bron": "H5 › 5.7 (les, voorbeeld 16)"
+    },
+    {
+      "tand": "t46",
+      "kolom": "proximaleVlakkenV",
+      "waarde": "mesiaal rechter, distaal meer convex",
+      "bron": "H5 › 5.4 tabel 46 vs 47; H5 › 5.7 (les, voorbeeld 46)"
+    },
+    {
+      "tand": "t47",
+      "kolom": "proximaleVlakkenV",
+      "waarde": "mesiaal rechter, distaal meer convex",
+      "bron": "H5 › 5.4 tabel 46 vs 47"
+    },
+    {
+      "tand": "t41",
+      "kolom": "proximaleVlakkenV",
+      "waarde": "symmetrisch (mesiaal even recht als distaal)",
+      "uitzondering": true,
+      "bron": "H2 › 2.4 tabel 41 vs 42; Z1 › regels"
+    },
+    {
+      "tand": "t11",
+      "kolom": "incisaleHoeken",
+      "waarde": "M-I hoek recht, D-I hoek afgerond",
+      "bron": "H2 › 2.3 tabel 11 vs 12"
+    },
+    {
+      "tand": "t42",
+      "kolom": "incisaleHoeken",
+      "waarde": "M-I hoek recht, D-I hoek afgerond",
+      "bron": "H2 › 2.4 tabel 41 vs 42"
+    },
+    {
+      "tand": "t12",
+      "kolom": "incisaleHoeken",
+      "waarde": "beide hoeken afgerond",
+      "bron": "H2 › 2.3 tabel 11 vs 12"
+    },
+    {
+      "tand": "t41",
+      "kolom": "incisaleHoeken",
+      "waarde": "beide hoeken recht",
+      "uitzondering": true,
+      "bron": "H2 › 2.4 tabel 41 vs 42; Z1 › regels"
+    },
+    {
+      "tand": "t51",
+      "kolom": "incisaleHoeken",
+      "waarde": "M-I hoek recht, D-I hoek afgerond",
+      "bron": "H6 › 6.5 melksnijtanden"
+    },
+    {
+      "tand": "t81",
+      "kolom": "incisaleHoeken",
+      "waarde": "beide hoeken recht",
+      "uitzondering": true,
+      "bron": "H6 › 6.5 ondersnijtanden (71, 72, 81, 82)"
+    },
+    {
+      "tand": "t82",
+      "kolom": "incisaleHoeken",
+      "waarde": "M-I hoek recht, D-I hoek afgerond",
+      "bron": "H6 › 6.5 ondersnijtanden (71, 72, 81, 82)"
+    },
+    {
+      "tand": "t42",
+      "kolom": "twist",
+      "waarde": "een distolinguale twist",
+      "bron": "H2 › 2.4 tabel 41 vs 42; Z2 A5"
+    },
+    {
+      "tand": "t41",
+      "kolom": "twist",
+      "waarde": "geen twist",
+      "bron": "H2 › 2.4 tabel 41 vs 42"
+    },
+    {
+      "tand": "t11",
+      "kolom": "cingulum",
+      "waarde": "iets naar distaal",
+      "bron": "H2 › 2.3 tabel 11 vs 12"
+    },
+    {
+      "tand": "t12",
+      "kolom": "cingulum",
+      "waarde": "centraal",
+      "bron": "H2 › 2.3 tabel 11 vs 12"
+    },
+    {
+      "tand": "t41",
+      "kolom": "cingulum",
+      "waarde": "centraal",
+      "bron": "H2 › 2.4 tabel 41 vs 42"
+    },
+    {
+      "tand": "t42",
+      "kolom": "cingulum",
+      "waarde": "iets naar distaal",
+      "bron": "H2 › 2.4 tabel 41 vs 42"
+    },
+    {
+      "tand": "t13",
+      "kolom": "cingulum",
+      "waarde": "centraal",
+      "bron": "H3 › 3.3 tabel 13 vs 43"
+    },
+    {
+      "tand": "t43",
+      "kolom": "cingulum",
+      "waarde": "iets naar distaal",
+      "bron": "H3 › 3.3 tabel 13 vs 43"
+    },
+    {
+      "tand": "t11",
+      "kolom": "linguaalRelief",
+      "waarde": "uitgesproken",
+      "bron": "H2 › 2.5 tabel boven- vs ondersnijtanden"
+    },
+    {
+      "tand": "t12",
+      "kolom": "linguaalRelief",
+      "waarde": "uitgesproken",
+      "bron": "H2 › 2.5 tabel boven- vs ondersnijtanden"
+    },
+    {
+      "tand": "t13",
+      "kolom": "linguaalRelief",
+      "waarde": "uitgesproken",
+      "bron": "H3 › 3.3 tabel 13 vs 43"
+    },
+    {
+      "tand": "t41",
+      "kolom": "linguaalRelief",
+      "waarde": "zacht (vlakker)",
+      "bron": "H2 › 2.5 tabel boven- vs ondersnijtanden"
+    },
+    {
+      "tand": "t42",
+      "kolom": "linguaalRelief",
+      "waarde": "zacht (vlakker)",
+      "bron": "H2 › 2.5 tabel boven- vs ondersnijtanden"
+    },
+    {
+      "tand": "t43",
+      "kolom": "linguaalRelief",
+      "waarde": "zacht (vlakker)",
+      "bron": "H3 › 3.3 tabel 13 vs 43"
+    },
+    {
+      "tand": "t11",
+      "kolom": "lingualePut",
+      "waarde": "zelden",
+      "bron": "H2 › 2.3 tabel 11 vs 12"
+    },
+    {
+      "tand": "t12",
+      "kolom": "lingualePut",
+      "waarde": "vaak",
+      "bron": "H2 › 2.3 tabel 11 vs 12"
+    },
+    {
+      "tand": "t11",
+      "kolom": "cuspidetopTovAs",
+      "waarde": "vestibulair",
+      "bron": "H2 › 2.5 tabel boven- vs ondersnijtanden"
+    },
+    {
+      "tand": "t12",
+      "kolom": "cuspidetopTovAs",
+      "waarde": "vestibulair",
+      "bron": "H2 › 2.5 tabel boven- vs ondersnijtanden"
+    },
+    {
+      "tand": "t41",
+      "kolom": "cuspidetopTovAs",
+      "waarde": "linguaal",
+      "bron": "H2 › 2.5 tabel boven- vs ondersnijtanden"
+    },
+    {
+      "tand": "t42",
+      "kolom": "cuspidetopTovAs",
+      "waarde": "linguaal",
+      "bron": "H2 › 2.5 tabel boven- vs ondersnijtanden"
+    },
+    {
+      "tand": "t13",
+      "kolom": "cuspidetopTovAs",
+      "waarde": "vestibulair",
+      "bron": "H3 › 3.3 tabel 13 vs 43"
+    },
+    {
+      "tand": "t43",
+      "kolom": "cuspidetopTovAs",
+      "waarde": "linguaal",
+      "bron": "H3 › 3.3 tabel 13 vs 43"
+    },
+    {
+      "tand": "t53",
+      "kolom": "cuspidetopTovAs",
+      "waarde": "vestibulair",
+      "bron": "H6 › 6.5 melkhoektanden"
+    },
+    {
+      "tand": "t83",
+      "kolom": "cuspidetopTovAs",
+      "waarde": "linguaal",
+      "bron": "H6 › 6.5 melkhoektanden"
+    },
+    {
+      "tand": "t11",
+      "kolom": "slijtfacet",
+      "waarde": "linguaal",
+      "bron": "H2 › 2.5 tabel boven- vs ondersnijtanden"
+    },
+    {
+      "tand": "t12",
+      "kolom": "slijtfacet",
+      "waarde": "linguaal",
+      "bron": "H2 › 2.5 tabel boven- vs ondersnijtanden"
+    },
+    {
+      "tand": "t41",
+      "kolom": "slijtfacet",
+      "waarde": "vestibulair",
+      "bron": "H2 › 2.5 tabel boven- vs ondersnijtanden"
+    },
+    {
+      "tand": "t42",
+      "kolom": "slijtfacet",
+      "waarde": "vestibulair",
+      "bron": "H2 › 2.5 tabel boven- vs ondersnijtanden"
+    },
+    {
+      "tand": "t13",
+      "kolom": "slijtfacet",
+      "waarde": "linguaal",
+      "bron": "H3 › 3.3 tabel 13 vs 43"
+    },
+    {
+      "tand": "t43",
+      "kolom": "slijtfacet",
+      "waarde": "vestibulair",
+      "bron": "H3 › 3.3 tabel 13 vs 43"
+    },
+    {
+      "tand": "t11",
+      "kolom": "wortelDoorsnede",
+      "waarde": "rond",
+      "uitzondering": true,
+      "bron": "H2 › 2.2 de wortel; Z1 › regels"
+    },
+    {
+      "tand": "t12",
+      "kolom": "wortelDoorsnede",
+      "waarde": "breder V-L dan M-D",
+      "bron": "H2 › 2.2 de wortel; H2 › 2.5"
+    },
+    {
+      "tand": "t41",
+      "kolom": "wortelDoorsnede",
+      "waarde": "breder V-L dan M-D",
+      "bron": "H2 › 2.2 de wortel; H2 › 2.5"
+    },
+    {
+      "tand": "t42",
+      "kolom": "wortelDoorsnede",
+      "waarde": "breder V-L dan M-D",
+      "bron": "H2 › 2.2 de wortel; H2 › 2.5"
+    },
+    {
+      "tand": "t13",
+      "kolom": "wortelDoorsnede",
+      "waarde": "breder V-L dan M-D",
+      "bron": "H3 › 3.2 algemene kenmerken hoektanden"
+    },
+    {
+      "tand": "t43",
+      "kolom": "wortelDoorsnede",
+      "waarde": "breder V-L dan M-D",
+      "bron": "H3 › 3.2 algemene kenmerken hoektanden"
+    },
+    {
+      "tand": "t11",
+      "kolom": "wortelbuiging",
+      "waarde": "meestal recht",
+      "uitzondering": true,
+      "bron": "H2 › 2.3 tabel 11 vs 12; Z1 › regels"
+    },
+    {
+      "tand": "t12",
+      "kolom": "wortelbuiging",
+      "waarde": "naar distaal gebogen",
+      "bron": "H2 › 2.3 tabel 11 vs 12"
+    },
+    {
+      "tand": "t41",
+      "kolom": "wortelbuiging",
+      "waarde": "naar distaal gebogen",
+      "bron": "H2 › 2.4 tabel 41 vs 42 (lichte distale buiging)"
+    },
+    {
+      "tand": "t42",
+      "kolom": "wortelbuiging",
+      "waarde": "naar distaal gebogen",
+      "bron": "H2 › 2.4 (les, voorbeeld 32)"
+    },
+    {
+      "tand": "t13",
+      "kolom": "wortelbuiging",
+      "waarde": "naar distaal gebogen",
+      "bron": "H3 › 3.3 tabel 13 vs 43"
+    },
+    {
+      "tand": "t43",
+      "kolom": "wortelbuiging",
+      "waarde": "meestal recht",
+      "uitzondering": true,
+      "bron": "H3 › 3.3 tabel 13 vs 43; Z1 › regels"
+    },
+    {
+      "tand": "t14",
+      "kolom": "wortelbuiging",
+      "waarde": "naar distaal gebogen",
+      "bron": "H4 › 4.2 algemene kenmerken premolaren"
+    },
+    {
+      "tand": "t15",
+      "kolom": "wortelbuiging",
+      "waarde": "naar distaal gebogen",
+      "bron": "H4 › 4.2 algemene kenmerken premolaren"
+    },
+    {
+      "tand": "t44",
+      "kolom": "wortelbuiging",
+      "waarde": "naar distaal gebogen",
+      "bron": "H4 › 4.2 algemene kenmerken premolaren"
+    },
+    {
+      "tand": "t45",
+      "kolom": "wortelbuiging",
+      "waarde": "naar distaal gebogen",
+      "bron": "H4 › 4.2 algemene kenmerken premolaren"
+    },
+    {
+      "tand": "t51",
+      "kolom": "wortelbuiging",
+      "waarde": "naar vestibulair gebogen",
+      "uitzondering": true,
+      "bron": "H6 › 6.4 melkfronttanden; Z1 › regels"
+    },
+    {
+      "tand": "t52",
+      "kolom": "wortelbuiging",
+      "waarde": "naar vestibulair gebogen",
+      "uitzondering": true,
+      "bron": "H6 › 6.4 melkfronttanden; Z1 › regels"
+    },
+    {
+      "tand": "t81",
+      "kolom": "wortelbuiging",
+      "waarde": "naar vestibulair gebogen",
+      "uitzondering": true,
+      "bron": "H6 › 6.4 melkfronttanden; Z1 › regels"
+    },
+    {
+      "tand": "t82",
+      "kolom": "wortelbuiging",
+      "waarde": "naar vestibulair gebogen",
+      "uitzondering": true,
+      "bron": "H6 › 6.4 melkfronttanden; Z1 › regels"
+    },
+    {
+      "tand": "t53",
+      "kolom": "wortelbuiging",
+      "waarde": "naar vestibulair gebogen",
+      "uitzondering": true,
+      "bron": "H6 › 6.5 melkhoektanden; Z1 › regels"
+    },
+    {
+      "tand": "t83",
+      "kolom": "wortelbuiging",
+      "waarde": "naar vestibulair gebogen",
+      "uitzondering": true,
+      "bron": "H6 › 6.5 melkhoektanden; Z1 › regels"
+    },
+    {
+      "tand": "t13",
+      "kolom": "mesialeOvergang",
+      "waarde": "met een duidelijke knik",
+      "bron": "H3 › 3.3 tabel 13 vs 43"
+    },
+    {
+      "tand": "t43",
+      "kolom": "mesialeOvergang",
+      "waarde": "bijna recht",
+      "bron": "H3 › 3.3 tabel 13 vs 43"
+    },
+    {
+      "tand": "t13",
+      "kolom": "vestibulaireKam",
+      "waarde": "prominent",
+      "bron": "H3 › 3.3 tabel 13 vs 43; Z1"
+    },
+    {
+      "tand": "t43",
+      "kolom": "vestibulaireKam",
+      "waarde": "minder uitgesproken",
+      "bron": "H3 › 3.3 tabel 13 vs 43"
+    },
+    {
+      "tand": "t14",
+      "kolom": "vestibulaireKam",
+      "waarde": "prominent",
+      "bron": "H4 › 4.4 tabel 14 vs 15"
+    },
+    {
+      "tand": "t15",
+      "kolom": "vestibulaireKam",
+      "waarde": "minder uitgesproken",
+      "bron": "H4 › 4.4 tabel 14 vs 15"
+    },
+    {
+      "tand": "t44",
+      "kolom": "vestibulaireKam",
+      "waarde": "prominent",
+      "bron": "H4 › 4.5 tabel 44 vs 45"
+    },
+    {
+      "tand": "t11",
+      "kolom": "proximaleVorm",
+      "waarde": "wig",
+      "bron": "H2 › 2.2 algemene kenmerken snijtanden"
+    },
+    {
+      "tand": "t12",
+      "kolom": "proximaleVorm",
+      "waarde": "wig",
+      "bron": "H2 › 2.2 algemene kenmerken snijtanden"
+    },
+    {
+      "tand": "t41",
+      "kolom": "proximaleVorm",
+      "waarde": "wig",
+      "bron": "H2 › 2.2 algemene kenmerken snijtanden"
+    },
+    {
+      "tand": "t42",
+      "kolom": "proximaleVorm",
+      "waarde": "wig",
+      "bron": "H2 › 2.2 algemene kenmerken snijtanden"
+    },
+    {
+      "tand": "t13",
+      "kolom": "proximaleVorm",
+      "waarde": "wig",
+      "bron": "H3 › 3.2 algemene kenmerken hoektanden"
+    },
+    {
+      "tand": "t43",
+      "kolom": "proximaleVorm",
+      "waarde": "wig",
+      "bron": "H3 › 3.2 algemene kenmerken hoektanden"
+    },
+    {
+      "tand": "t14",
+      "kolom": "proximaleVorm",
+      "waarde": "trapezium",
+      "bron": "H4 › 4.3 tabel boven- vs onderpremolaren"
+    },
+    {
+      "tand": "t15",
+      "kolom": "proximaleVorm",
+      "waarde": "trapezium",
+      "bron": "H4 › 4.3 tabel boven- vs onderpremolaren"
+    },
+    {
+      "tand": "t44",
+      "kolom": "proximaleVorm",
+      "waarde": "parallellogram",
+      "bron": "H4 › 4.3 tabel boven- vs onderpremolaren"
+    },
+    {
+      "tand": "t45",
+      "kolom": "proximaleVorm",
+      "waarde": "parallellogram",
+      "bron": "H4 › 4.3 tabel boven- vs onderpremolaren"
+    },
+    {
+      "tand": "t14",
+      "kolom": "kantelingLinguaal",
+      "waarde": "recht",
+      "bron": "H4 › 4.3 tabel boven- vs onderpremolaren"
+    },
+    {
+      "tand": "t15",
+      "kolom": "kantelingLinguaal",
+      "waarde": "recht",
+      "bron": "H4 › 4.3 tabel boven- vs onderpremolaren"
+    },
+    {
+      "tand": "t44",
+      "kolom": "kantelingLinguaal",
+      "waarde": "naar linguaal gekipt",
+      "bron": "H4 › 4.3 tabel boven- vs onderpremolaren"
+    },
+    {
+      "tand": "t45",
+      "kolom": "kantelingLinguaal",
+      "waarde": "naar linguaal gekipt",
+      "bron": "H4 › 4.3 tabel boven- vs onderpremolaren"
+    },
+    {
+      "tand": "t16",
+      "kolom": "kantelingLinguaal",
+      "waarde": "recht",
+      "bron": "H5 › 5.3 tabel boven- vs ondermolaren"
+    },
+    {
+      "tand": "t17",
+      "kolom": "kantelingLinguaal",
+      "waarde": "recht",
+      "bron": "H5 › 5.3 tabel boven- vs ondermolaren"
+    },
+    {
+      "tand": "t46",
+      "kolom": "kantelingLinguaal",
+      "waarde": "naar linguaal gekipt",
+      "bron": "H5 › 5.3 tabel boven- vs ondermolaren"
+    },
+    {
+      "tand": "t47",
+      "kolom": "kantelingLinguaal",
+      "waarde": "naar linguaal gekipt",
+      "bron": "H5 › 5.3 tabel boven- vs ondermolaren"
+    },
+    {
+      "tand": "t14",
+      "kolom": "hoogteVL",
+      "waarde": "duidelijk (V hoger)",
+      "bron": "H4 › 4.4 tabel 14 vs 15"
+    },
+    {
+      "tand": "t15",
+      "kolom": "hoogteVL",
+      "waarde": "bijna nul (V en P bijna even hoog)",
+      "bron": "H4 › 4.4 tabel 14 vs 15"
+    },
+    {
+      "tand": "t44",
+      "kolom": "hoogteVL",
+      "waarde": "zeer groot",
+      "bron": "H4 › 4.5 tabel 44 vs 45"
+    },
+    {
+      "tand": "t45",
+      "kolom": "hoogteVL",
+      "waarde": "kleiner dan bij de eerste onderpremolaar",
+      "bron": "H4 › 4.5 tabel 44 vs 45"
+    },
+    {
+      "tand": "t44",
+      "kolom": "lingualeCuspide",
+      "waarde": "zeer klein en niet functioneel",
+      "bron": "H4 › 4.5 tabel 44 vs 45; Z2 A7"
+    },
+    {
+      "tand": "t45",
+      "kolom": "lingualeCuspide",
+      "waarde": "relatief groter en functioneel",
+      "bron": "H4 › 4.5 tabel 44 vs 45"
+    },
+    {
+      "tand": "t14",
+      "kolom": "mesialeConcaviteit",
+      "waarde": "een",
+      "bron": "H4 › 4.4 tabel 14 vs 15"
+    },
+    {
+      "tand": "t15",
+      "kolom": "mesialeConcaviteit",
+      "waarde": "geen",
+      "bron": "H4 › 4.4 tabel 14 vs 15"
+    },
+    {
+      "tand": "t14",
+      "kolom": "mesialeMarginaleGroeve",
+      "waarde": "bijna altijd",
+      "bron": "H4 › 4.4 tabel 14 vs 15"
+    },
+    {
+      "tand": "t15",
+      "kolom": "mesialeMarginaleGroeve",
+      "waarde": "weinig of niet",
+      "bron": "H4 › 4.4 tabel 14 vs 15"
+    },
+    {
+      "tand": "t44",
+      "kolom": "mesiolingualeGroeve",
+      "waarde": "een",
+      "bron": "H4 › 4.5 tabel 44 vs 45"
+    },
+    {
+      "tand": "t45",
+      "kolom": "mesiolingualeGroeve",
+      "waarde": "geen",
+      "bron": "H4 › 4.5 tabel 44 vs 45"
+    },
+    {
+      "tand": "t14",
+      "kolom": "centraleGroeve",
+      "waarde": "lang",
+      "bron": "H4 › 4.4 tabel 14 vs 15"
+    },
+    {
+      "tand": "t15",
+      "kolom": "centraleGroeve",
+      "waarde": "kort (±1/3 van de M-D breedte)",
+      "bron": "H4 › 4.4 tabel 14 vs 15; Z2 A10"
+    },
+    {
+      "tand": "t44",
+      "kolom": "centraleGroeve",
+      "waarde": "afwezig (geen echte centrale groeve)",
+      "bron": "H4 › 4.5 tabel 44 vs 45"
+    },
+    {
+      "tand": "t14",
+      "kolom": "symmetrieOcclusaal",
+      "waarde": "asymmetrisch",
+      "bron": "H4 › 4.4 tabel 14 vs 15"
+    },
+    {
+      "tand": "t15",
+      "kolom": "symmetrieOcclusaal",
+      "waarde": "symmetrisch",
+      "bron": "H4 › 4.4 tabel 14 vs 15"
+    },
+    {
+      "tand": "t14",
+      "kolom": "outlineOcclusaal",
+      "waarde": "uitgerokken rechthoek",
+      "bron": "H4 › 4.3 tabel boven- vs onderpremolaren"
+    },
+    {
+      "tand": "t15",
+      "kolom": "outlineOcclusaal",
+      "waarde": "uitgerokken rechthoek",
+      "bron": "H4 › 4.3 tabel boven- vs onderpremolaren"
+    },
+    {
+      "tand": "t44",
+      "kolom": "outlineOcclusaal",
+      "waarde": "diamant (ruit)",
+      "bron": "H4 › 4.5 tabel 44 vs 45"
+    },
+    {
+      "tand": "t45",
+      "kolom": "outlineOcclusaal",
+      "waarde": "vierkant",
+      "bron": "H4 › 4.5 tabel 44 vs 45"
+    },
+    {
+      "tand": "t16",
+      "kolom": "outlineOcclusaal",
+      "waarde": "parallellogram",
+      "bron": "H5 › 5.5 tabel 16 vs 17; H5 › 5.7"
+    },
+    {
+      "tand": "t17",
+      "kolom": "outlineOcclusaal",
+      "waarde": "parallellogram",
+      "bron": "H5 › 5.7 (meer getwist; zonder DP hartvormig)"
+    },
+    {
+      "tand": "t46",
+      "kolom": "outlineOcclusaal",
+      "waarde": "vijfhoek",
+      "bron": "H5 › 5.4 tabel 46 vs 47"
+    },
+    {
+      "tand": "t47",
+      "kolom": "outlineOcclusaal",
+      "waarde": "rechthoek",
+      "bron": "H5 › 5.4 tabel 46 vs 47"
+    },
+    {
+      "tand": "t84",
+      "kolom": "outlineOcclusaal",
+      "waarde": "liggende 8",
+      "bron": "H6 › 6.5 eerste melkmolaren"
+    },
+    {
+      "tand": "t45",
+      "kolom": "groevevorm",
+      "waarde": "Y",
+      "bron": "H4 › 4.5 tabel 44 vs 45 (bij 3 cuspides)"
+    },
+    {
+      "tand": "t46",
+      "kolom": "groevevorm",
+      "waarde": "W",
+      "bron": "H5 › 5.4 tabel 46 vs 47"
+    },
+    {
+      "tand": "t47",
+      "kolom": "groevevorm",
+      "waarde": "kruis",
+      "bron": "H5 › 5.4 tabel 46 vs 47"
+    },
+    {
+      "tand": "t54",
+      "kolom": "groevevorm",
+      "waarde": "H",
+      "bron": "H6 › 6.5 eerste melkmolaren"
+    },
+    {
+      "tand": "t85",
+      "kolom": "groevevorm",
+      "waarde": "W",
+      "bron": "H6 › 6.5 tweede melkmolaren"
+    },
+    {
+      "tand": "t14",
+      "kolom": "fossae",
+      "waarde": "2",
+      "bron": "H1 › 1.6 groeven, fossae en putten"
+    },
+    {
+      "tand": "t15",
+      "kolom": "fossae",
+      "waarde": "2",
+      "bron": "H1 › 1.6 groeven, fossae en putten"
+    },
+    {
+      "tand": "t44",
+      "kolom": "fossae",
+      "waarde": "2",
+      "bron": "H4 › 4.5 figuur dia 44"
+    },
+    {
+      "tand": "t45",
+      "kolom": "fossae",
+      "waarde": "3",
+      "bron": "H1 › 1.6 groeven, fossae en putten; H4 › 4.5 (bij 3 cuspides)"
+    },
+    {
+      "tand": "t16",
+      "kolom": "fossae",
+      "waarde": "4",
+      "bron": "H5 › 5.5 per aanzicht"
+    },
+    {
+      "tand": "t17",
+      "kolom": "fossae",
+      "waarde": "4",
+      "bron": "H5 › 5.5 per aanzicht (bij 4 cuspides)"
+    },
+    {
+      "tand": "t46",
+      "kolom": "fossae",
+      "waarde": "3",
+      "bron": "H5 › 5.4 fossae, groeven en contacten"
+    },
+    {
+      "tand": "t47",
+      "kolom": "fossae",
+      "waarde": "3",
+      "bron": "H5 › 5.4 fossae, groeven en contacten"
+    },
+    {
+      "tand": "t54",
+      "kolom": "fossae",
+      "waarde": "3",
+      "bron": "H6 › 6.5 eerste melkmolaren"
+    },
+    {
+      "tand": "t55",
+      "kolom": "fossae",
+      "waarde": "3",
+      "bron": "H6 › 6.5 tweede melkmolaren"
+    },
+    {
+      "tand": "t84",
+      "kolom": "fossae",
+      "waarde": "3",
+      "bron": "H6 › 6.5 eerste melkmolaren"
+    },
+    {
+      "tand": "t85",
+      "kolom": "fossae",
+      "waarde": "3",
+      "bron": "H6 › 6.5 tweede melkmolaren"
+    },
+    {
+      "tand": "t45",
+      "kolom": "centraleFossa",
+      "waarde": "een",
+      "bron": "H4 › 4.5 tabel 44 vs 45"
+    },
+    {
+      "tand": "t14",
+      "kolom": "centraleFossa",
+      "waarde": "geen",
+      "bron": "H4 › 4.5 tabel 44 vs 45 (enige PM met centrale fossa is de 2de OPM)"
+    },
+    {
+      "tand": "t15",
+      "kolom": "centraleFossa",
+      "waarde": "geen",
+      "bron": "H4 › 4.5 tabel 44 vs 45 (enige PM met centrale fossa is de 2de OPM)"
+    },
+    {
+      "tand": "t44",
+      "kolom": "centraleFossa",
+      "waarde": "geen",
+      "bron": "H4 › 4.5 tabel 44 vs 45 (enige PM met centrale fossa is de 2de OPM)"
+    },
+    {
+      "tand": "t14",
+      "kolom": "transversaleKam",
+      "waarde": "een",
+      "bron": "H1 › 1.6 kammen; H4 › 4.4 tekening"
+    },
+    {
+      "tand": "t15",
+      "kolom": "transversaleKam",
+      "waarde": "een",
+      "bron": "H4 › 4.4 tekening"
+    },
+    {
+      "tand": "t44",
+      "kolom": "transversaleKam",
+      "waarde": "een",
+      "bron": "H4 › 4.5 tabel 44 vs 45"
+    },
+    {
+      "tand": "t45",
+      "kolom": "transversaleKam",
+      "waarde": "geen",
+      "bron": "H4 › 4.5 (les, voorbeeld 45: 3 cuspides)"
+    },
+    {
+      "tand": "t84",
+      "kolom": "transversaleKam",
+      "waarde": "een",
+      "bron": "H6 › 6.5 eerste melkmolaren (mesiale transversale kam)"
+    },
+    {
+      "tand": "t16",
+      "kolom": "schuineKam",
+      "waarde": "een",
+      "bron": "H5 › 5.5 tabel 16 vs 17"
+    },
+    {
+      "tand": "t17",
+      "kolom": "schuineKam",
+      "waarde": "een",
+      "bron": "H5 › 5.5 tabel 16 vs 17"
+    },
+    {
+      "tand": "t55",
+      "kolom": "schuineKam",
+      "waarde": "een",
+      "bron": "H6 › 6.5 tweede melkmolaren"
+    },
+    {
+      "tand": "t46",
+      "kolom": "schuineKam",
+      "waarde": "geen",
+      "bron": "H1 › 1.6 kammen (typisch voor bovenmolaren); Z2 C10"
+    },
+    {
+      "tand": "t47",
+      "kolom": "schuineKam",
+      "waarde": "geen",
+      "bron": "H1 › 1.6 kammen (typisch voor bovenmolaren); Z2 C10"
+    },
+    {
+      "tand": "t16",
+      "kolom": "carabelli",
+      "waarde": "vaak",
+      "bron": "H5 › 5.5 tabel 16 vs 17 (±70%)"
+    },
+    {
+      "tand": "t55",
+      "kolom": "carabelli",
+      "waarde": "vaak",
+      "bron": "H6 › 6.5 tweede melkmolaren"
+    },
+    {
+      "tand": "t17",
+      "kolom": "carabelli",
+      "waarde": "nooit",
+      "bron": "H5 › 5.5 tabel 16 vs 17"
+    },
+    {
+      "tand": "t46",
+      "kolom": "carabelli",
+      "waarde": "nooit",
+      "bron": "Z2 A12 (ondermolaren hebben nooit een knobbel van Carabelli)"
+    },
+    {
+      "tand": "t47",
+      "kolom": "carabelli",
+      "waarde": "nooit",
+      "bron": "Z2 A12 (ondermolaren hebben nooit een knobbel van Carabelli)"
+    },
+    {
+      "tand": "t84",
+      "kolom": "carabelli",
+      "waarde": "nooit",
+      "bron": "Z2 A12 (ondermolaren hebben nooit een knobbel van Carabelli)"
+    },
+    {
+      "tand": "t85",
+      "kolom": "carabelli",
+      "waarde": "nooit",
+      "bron": "Z2 A12 (ondermolaren hebben nooit een knobbel van Carabelli)"
+    },
+    {
+      "tand": "t14",
+      "kolom": "hoogsteCuspide",
+      "waarde": "V",
+      "bron": "H4 › 4.4 tabel 14 vs 15"
+    },
+    {
+      "tand": "t44",
+      "kolom": "hoogsteCuspide",
+      "waarde": "V",
+      "bron": "H4 › 4.5 tabel 44 vs 45"
+    },
+    {
+      "tand": "t16",
+      "kolom": "hoogsteCuspide",
+      "waarde": "MP",
+      "bron": "H5 › 5.5 per aanzicht"
+    },
+    {
+      "tand": "t17",
+      "kolom": "hoogsteCuspide",
+      "waarde": "MP",
+      "bron": "H5 › 5.5 per aanzicht"
+    },
+    {
+      "tand": "t46",
+      "kolom": "hoogsteCuspide",
+      "waarde": "ML",
+      "bron": "H5 › 5.4 tabel 46 vs 47"
+    },
+    {
+      "tand": "t47",
+      "kolom": "hoogsteCuspide",
+      "waarde": "ML",
+      "bron": "H5 › 5.4 tabel 46 vs 47; Z2 A6"
+    },
+    {
+      "tand": "t55",
+      "kolom": "hoogsteCuspide",
+      "waarde": "MP",
+      "bron": "H6 › 6.5 tweede melkmolaren"
+    },
+    {
+      "tand": "t16",
+      "kolom": "grootsteCuspide",
+      "waarde": "MP",
+      "bron": "H5 › 5.5 tabel 16 vs 17"
+    },
+    {
+      "tand": "t17",
+      "kolom": "grootsteCuspide",
+      "waarde": "MP",
+      "bron": "H5 › 5.5 per aanzicht; Z2 A8"
+    },
+    {
+      "tand": "t47",
+      "kolom": "grootsteCuspide",
+      "waarde": "ML",
+      "bron": "Z2 A6"
+    },
+    {
+      "tand": "t55",
+      "kolom": "grootsteCuspide",
+      "waarde": "MP",
+      "bron": "H6 › 6.5 tweede melkmolaren"
+    },
+    {
+      "tand": "t46",
+      "kolom": "vestibulaireGroeven",
+      "waarde": "2",
+      "bron": "H5 › 5.4 tabel 46 vs 47"
+    },
+    {
+      "tand": "t47",
+      "kolom": "vestibulaireGroeven",
+      "waarde": "1",
+      "bron": "H5 › 5.4 tabel 46 vs 47"
+    },
+    {
+      "tand": "t46",
+      "kolom": "cervicaleKam",
+      "waarde": "in het midden",
+      "bron": "H5 › 5.4 tabel 46 vs 47"
+    },
+    {
+      "tand": "t47",
+      "kolom": "cervicaleKam",
+      "waarde": "mesiaal",
+      "bron": "H5 › 5.4 tabel 46 vs 47"
+    },
+    {
+      "tand": "t84",
+      "kolom": "cervicaleKam",
+      "waarde": "mesiaal",
+      "bron": "H6 › 6.5 eerste melkmolaren (zeer prominente mesiovestibulaire cervicale kam)"
+    },
+    {
+      "tand": "t54",
+      "kolom": "cervicaleKam",
+      "waarde": "mesiaal",
+      "bron": "H6 › 6.4 melkmolaren (cervicale bolling het sterkst mesiovestibulair)"
+    },
+    {
+      "tand": "t55",
+      "kolom": "cervicaleKam",
+      "waarde": "mesiaal",
+      "bron": "H6 › 6.4 melkmolaren (cervicale bolling het sterkst mesiovestibulair)"
+    },
+    {
+      "tand": "t85",
+      "kolom": "cervicaleKam",
+      "waarde": "mesiaal",
+      "bron": "H6 › 6.4 melkmolaren (cervicale bolling het sterkst mesiovestibulair)"
+    },
+    {
+      "tand": "t16",
+      "kolom": "versmallingLinguaal",
+      "waarde": "gering",
+      "uitzondering": true,
+      "bron": "H5 › 5.5 tabel 16 vs 17; Z1 › regels"
+    },
+    {
+      "tand": "t17",
+      "kolom": "versmallingLinguaal",
+      "waarde": "duidelijk",
+      "bron": "H5 › 5.5 tabel 16 vs 17"
+    },
+    {
+      "tand": "t16",
+      "kolom": "wortelsStand",
+      "waarde": "divergerend",
+      "bron": "H5 › 5.5 tabel 16 vs 17"
+    },
+    {
+      "tand": "t46",
+      "kolom": "wortelsStand",
+      "waarde": "divergerend",
+      "bron": "H5 › 5.4 tabel 46 vs 47"
+    },
+    {
+      "tand": "t54",
+      "kolom": "wortelsStand",
+      "waarde": "divergerend",
+      "bron": "H6 › 6.5 eerste melkmolaren"
+    },
+    {
+      "tand": "t84",
+      "kolom": "wortelsStand",
+      "waarde": "divergerend",
+      "bron": "H6 › 6.5 eerste melkmolaren"
+    },
+    {
+      "tand": "t55",
+      "kolom": "wortelsStand",
+      "waarde": "divergerend",
+      "bron": "H6 › 6.4 melkmolaren"
+    },
+    {
+      "tand": "t85",
+      "kolom": "wortelsStand",
+      "waarde": "divergerend",
+      "bron": "H6 › 6.4 melkmolaren"
+    },
+    {
+      "tand": "t17",
+      "kolom": "wortelsStand",
+      "waarde": "parallel, vaak versmolten",
+      "bron": "H5 › 5.5 tabel 16 vs 17"
+    },
+    {
+      "tand": "t47",
+      "kolom": "wortelsStand",
+      "waarde": "parallel, vaak versmolten",
+      "bron": "H5 › 5.4 tabel 46 vs 47"
+    },
+    {
+      "tand": "t16",
+      "kolom": "furcatie",
+      "waarde": "dicht bij de cervixlijn",
+      "bron": "H5 › 5.5 tabel 16 vs 17"
+    },
+    {
+      "tand": "t46",
+      "kolom": "furcatie",
+      "waarde": "dicht bij de cervixlijn",
+      "bron": "H5 › 5.4 tabel 46 vs 47"
+    },
+    {
+      "tand": "t17",
+      "kolom": "furcatie",
+      "waarde": "verder van de cervixlijn",
+      "bron": "H5 › 5.5 tabel 16 vs 17"
+    },
+    {
+      "tand": "t47",
+      "kolom": "furcatie",
+      "waarde": "verder van de cervixlijn",
+      "bron": "H5 › 5.4 tabel 46 vs 47"
+    },
+    {
+      "tand": "t14",
+      "kolom": "aantalKanalen",
+      "waarde": "2",
+      "bron": "H4 › 4.4 tekening (twee wortels met pulpakanalen)"
+    },
+    {
+      "tand": "t46",
+      "kolom": "aantalKanalen",
+      "waarde": "3",
+      "bron": "H5 › 5.4 linguaal en proximaal aanzicht"
+    },
+    {
+      "tand": "t47",
+      "kolom": "aantalKanalen",
+      "waarde": "3",
+      "bron": "Z2 open vraag 3 (gelijkenissen 46 en 47)"
+    },
+    {
+      "tand": "t54",
+      "kolom": "aantalKanalen",
+      "waarde": "3",
+      "bron": "H6 › 6.5 eerste melkmolaren"
+    },
+    {
+      "tand": "t55",
+      "kolom": "aantalKanalen",
+      "waarde": "3",
+      "bron": "H6 › 6.5 tweede melkmolaren"
+    },
+    {
+      "tand": "t84",
+      "kolom": "aantalKanalen",
+      "waarde": "3",
+      "bron": "H6 › 6.5 eerste melkmolaren"
+    },
+    {
+      "tand": "t85",
+      "kolom": "aantalKanalen",
+      "waarde": "3",
+      "bron": "H6 › 6.5 tweede melkmolaren"
+    },
+    {
+      "tand": "t54",
+      "kolom": "pulpahoorns",
+      "waarde": "2–4",
+      "bron": "H6 › 6.5 eerste melkmolaren"
+    },
+    {
+      "tand": "t55",
+      "kolom": "pulpahoorns",
+      "waarde": "4",
+      "bron": "H6 › 6.5 tweede melkmolaren"
+    },
+    {
+      "tand": "t84",
+      "kolom": "pulpahoorns",
+      "waarde": "4",
+      "bron": "H6 › 6.5 eerste melkmolaren"
+    },
+    {
+      "tand": "t85",
+      "kolom": "pulpahoorns",
+      "waarde": "5",
+      "bron": "H6 › 6.5 tweede melkmolaren"
+    },
+    {
+      "tand": "t11",
+      "kolom": "breedteVsHoogte",
+      "waarde": "hoger dan breed",
+      "bron": "H1 › 1.10 (snijtanden en hoektanden zijn hoger dan breed)"
+    },
+    {
+      "tand": "t12",
+      "kolom": "breedteVsHoogte",
+      "waarde": "hoger dan breed",
+      "bron": "H1 › 1.10 (snijtanden en hoektanden zijn hoger dan breed)"
+    },
+    {
+      "tand": "t41",
+      "kolom": "breedteVsHoogte",
+      "waarde": "hoger dan breed",
+      "bron": "H1 › 1.10 (snijtanden en hoektanden zijn hoger dan breed)"
+    },
+    {
+      "tand": "t42",
+      "kolom": "breedteVsHoogte",
+      "waarde": "hoger dan breed",
+      "bron": "H1 › 1.10 (snijtanden en hoektanden zijn hoger dan breed)"
+    },
+    {
+      "tand": "t13",
+      "kolom": "breedteVsHoogte",
+      "waarde": "hoger dan breed",
+      "bron": "H1 › 1.10 (snijtanden en hoektanden zijn hoger dan breed)"
+    },
+    {
+      "tand": "t43",
+      "kolom": "breedteVsHoogte",
+      "waarde": "hoger dan breed",
+      "bron": "H1 › 1.10 (snijtanden en hoektanden zijn hoger dan breed)"
+    },
+    {
+      "tand": "t16",
+      "kolom": "breedteVsHoogte",
+      "waarde": "breder dan hoog",
+      "bron": "H5 › 5.2; H1 › 1.10"
+    },
+    {
+      "tand": "t17",
+      "kolom": "breedteVsHoogte",
+      "waarde": "breder dan hoog",
+      "bron": "H5 › 5.2; H1 › 1.10"
+    },
+    {
+      "tand": "t46",
+      "kolom": "breedteVsHoogte",
+      "waarde": "breder dan hoog",
+      "bron": "H5 › 5.2; H1 › 1.10"
+    },
+    {
+      "tand": "t47",
+      "kolom": "breedteVsHoogte",
+      "waarde": "breder dan hoog",
+      "bron": "H5 › 5.2; H1 › 1.10"
+    },
+    {
+      "tand": "t52",
+      "kolom": "breedteVsHoogte",
+      "waarde": "hoger dan breed",
+      "bron": "H6 › 6.5 melksnijtanden (alle melksnijtanden langer C-I dan breed M-D, behalve 51)"
+    },
+    {
+      "tand": "t81",
+      "kolom": "breedteVsHoogte",
+      "waarde": "hoger dan breed",
+      "bron": "H6 › 6.5 melksnijtanden (alle melksnijtanden langer C-I dan breed M-D, behalve 51)"
+    },
+    {
+      "tand": "t82",
+      "kolom": "breedteVsHoogte",
+      "waarde": "hoger dan breed",
+      "bron": "H6 › 6.5 melksnijtanden (alle melksnijtanden langer C-I dan breed M-D, behalve 51)"
+    },
+    {
+      "tand": "t53",
+      "kolom": "breedteVsHoogte",
+      "waarde": "ongeveer even breed als hoog",
+      "bron": "H6 › 6.5 melkhoektanden"
+    },
+    {
+      "tand": "t83",
+      "kolom": "breedteVsHoogte",
+      "waarde": "hoger dan breed",
+      "bron": "H6 › 6.5 melkhoektanden (langer dan breed)"
+    },
+    {
+      "tand": "t54",
+      "kolom": "breedteVsHoogte",
+      "waarde": "breder dan hoog",
+      "bron": "H6 › 6.5 eerste melkmolaren"
+    },
+    {
+      "tand": "t55",
+      "kolom": "breedteVsHoogte",
+      "waarde": "breder dan hoog",
+      "bron": "H6 › 6.4 melkmolaren (melkmolaren breder M-D dan hoog)"
+    },
+    {
+      "tand": "t84",
+      "kolom": "breedteVsHoogte",
+      "waarde": "breder dan hoog",
+      "bron": "H6 › 6.4 melkmolaren (melkmolaren breder M-D dan hoog)"
+    },
+    {
+      "tand": "t85",
+      "kolom": "breedteVsHoogte",
+      "waarde": "breder dan hoog",
+      "bron": "H6 › 6.4 melkmolaren (melkmolaren breder M-D dan hoog)"
+    },
+    {
+      "tand": "t13",
+      "kolom": "superlatief",
+      "waarde": "de langste tand van de mond (kroon + wortel)",
+      "bron": "H1 › 1.5 relatieve groottes"
+    },
+    {
+      "tand": "t43",
+      "kolom": "superlatief",
+      "waarde": "de tand met de langste kroon",
+      "bron": "H1 › 1.5 relatieve groottes"
+    },
+    {
+      "tand": "t46",
+      "kolom": "superlatief",
+      "waarde": "de breedste tand M-D",
+      "bron": "H1 › 1.5 relatieve groottes"
+    },
+    {
+      "tand": "t16",
+      "kolom": "superlatief",
+      "waarde": "de breedste tand V-L",
+      "bron": "H1 › 1.5 relatieve groottes"
+    },
+    {
+      "tand": "t41",
+      "kolom": "superlatief",
+      "waarde": "de smalste tand M-D",
+      "bron": "H1 › 1.5 relatieve groottes"
+    },
+    {
+      "tand": "t11",
+      "kolom": "superlatief",
+      "waarde": "de breedste snijtand",
+      "bron": "H2 › 2.3 tabel 11 vs 12"
+    }
+  ]
+}
