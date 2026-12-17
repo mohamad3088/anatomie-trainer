@@ -1,0 +1,89 @@
+// Chemie voor tandartsen: het datamodel van een vraag. Op het examen kies je een antwoord EN verantwoord je het
+// schriftelijk; daarom heeft elke opgave twee stappen: (1) antwoord kiezen, (2) verantwoording (drie vormen).
+// De waarheid zit in data en code (generatoren, handgeschreven bank, oude examens), nooit in een taalmodel.
+
+/** CH0 = inleiding (alleen lezen), CH1–CH8 = de leerstof (H1–H8 van de samenvatting) */
+export type ChemHoofdstuk = 'CH1' | 'CH2' | 'CH3' | 'CH4' | 'CH5' | 'CH6' | 'CH7' | 'CH8'
+export const CHEM_HOOFDSTUKKEN: ChemHoofdstuk[] = ['CH1', 'CH2', 'CH3', 'CH4', 'CH5', 'CH6', 'CH7', 'CH8']
+
+/** Vaardigheden (filters in Oefenen en het rapport per vaardigheid). */
+export type Vaardigheid = 'diagram' | 'lechatelier' | 'rekenen' | 'structuur' | 'trends' | 'stellingen' | 'zuurbase' | 'oplossingen'
+export const VAARDIGHEID_LABEL: Record<Vaardigheid, string> = {
+  diagram: 'Diagram lezen',
+  lechatelier: 'Le Châtelier',
+  rekenen: 'Rekenen',
+  structuur: 'Structuur en binding',
+  trends: 'Trends',
+  stellingen: 'Stellingen',
+  zuurbase: 'Zuur-base',
+  oplossingen: 'Oplossingen',
+}
+
+export type Moeilijkheid = 1 | 2 | 3
+
+/** Herkomst, af te lezen aan het kaart-id: ch:gen:* (generator), ch:hand:* (handgeschreven), ch:ex:* (oud examen), ch:stel:* (stelling/misvatting). */
+export type Herkomst = 'gen' | 'hand' | 'ex' | 'stel'
+export const KAART_PREFIX: Record<Herkomst, string> = { gen: 'ch:gen:', hand: 'ch:hand:', ex: 'ch:ex:', stel: 'ch:stel:' }
+
+export type Optie = {
+  tekst: string
+  juist: boolean
+  /** waarom deze optie fout is (verplicht bij een foute optie) of waarom ze juist is */
+  waarom?: string
+  /** id van een benoemde misvatting (rapport: terugkerende misvattingen) */
+  misvatting?: string
+}
+
+/** Een mogelijke redenering bij "kies de juiste redenering". */
+export type Redenering = {
+  tekst: string
+  juist: boolean
+  /** soort afleider: juiste antwoord om de foute reden, fout in de laatste stap, verwisseld principe */
+  soort?: 'fouteReden' | 'laatsteStap' | 'verwisseld'
+  waarom?: string
+}
+
+/** Eén punt van de rubriek (typ-je-verantwoording): de student vinkt zelf aan wat hij had. */
+export type RubriekPunt = { tekst: string; gewicht?: number }
+
+export type VerantwoordingsVorm = 'kies' | 'volgorde' | 'typ'
+export const VORM_LABEL: Record<VerantwoordingsVorm, string> = {
+  kies: 'Kies de juiste redenering',
+  volgorde: 'Zet de redeneerstappen in volgorde',
+  typ: 'Typ je verantwoording',
+}
+
+export type Opgave = {
+  /** variant-sleutel binnen de kaart (voor `chem:gezien`); bij een generator afgeleid van de getallen en de context */
+  variant: string
+  hoofdstuk: ChemHoofdstuk
+  /** sectie-id uit de samenvatting (ch<H>-…) */
+  sectie: string
+  vaardigheid: Vaardigheid
+  moeilijkheid: Moeilijkheid
+  /** onderwerp dat op examens terugkomt (Ag–Hg + hefboomregel, Le Châtelier, zouten in de mond, hybridisatie, pI) */
+  klassieker?: boolean
+  stam: string
+  /** "meerdere juist": de stam zegt het, en alle juiste opties moeten aangeduid worden */
+  meerdereJuist?: boolean
+  opties: Optie[]
+  /** de redeneerketen die de prof wil zien, in volgorde (ook de bron voor de volgorde-oefening) */
+  stappen: string[]
+  /** 3–4 redeneringen voor "kies de juiste redenering" (precies één juist) */
+  redeneringen: Redenering[]
+  /** rubriek voor de getypte verantwoording */
+  rubriek: RubriekPunt[]
+  modelantwoord: string
+  /** "Samenvatting H7, 7.2 …; dia 42" */
+  bron: string
+  teControleren?: boolean
+}
+
+/** Uitkomst van één opgave: antwoord en verantwoording apart. */
+export type Uitkomst = {
+  /** 0–1: fractie juist van het antwoord (meerdere juist: alles-of-niets) */
+  antwoord: number
+  /** 0–1: fractie juist van de verantwoording */
+  verantwoording: number
+  vorm: VerantwoordingsVorm
+}

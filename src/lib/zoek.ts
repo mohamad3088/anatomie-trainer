@@ -13,6 +13,7 @@ import zorgtraject from "../vakken/zorgtraject/inhoud/samenvatting.json";
 import spijs from "../vakken/spijs/inhoud/samenvatting.json";
 import thkBiostat from "../vakken/thk-biostatistiek/inhoud/samenvatting.json";
 import thk from "../vakken/ontleedkunde-thk/inhoud/samenvatting.json";
+import chemie from "../vakken/chemie/inhoud/samenvatting.json";
 
 type Blok = { t: string; tekst?: string; items?: string[]; rijen?: string[][]; bijschrift?: string };
 type Ruw = { hoofdstukken: { id: string; titel: string; secties: { id: string; titel: string; blokken: Blok[] }[] }[] };
@@ -33,6 +34,7 @@ export const BRONNEN: { vak: string; naam: string; basis: string; data: Ruw }[] 
   // tandheelkunde
   { vak: "thk-biostatistiek", naam: "Biostatistiek (tandheelkunde)", basis: "/thk/biostat", data: thkBiostat as unknown as Ruw },
   { vak: "ontleedkunde-thk", naam: "Ontleedkunde (THK)", basis: "/thk-ontleed", data: thk as unknown as Ruw },
+  { vak: "chemie", naam: "Chemie (tandheelkunde)", basis: "/chem", data: chemie as unknown as Ruw },
 ];
 
 export type ZoekItem = { vak: string; naam: string; basis: string; hoofdstuk: string; sectie: string; titel: string; tekst: string; norm: string; normTitel: string };

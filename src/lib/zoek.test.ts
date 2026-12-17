@@ -4,7 +4,7 @@ import { normaliseer, zoek, zoekIndex } from "./zoek";
 describe("zoeken in de samenvattingen", () => {
   it("indexeert alle vakken met een samenvatting", () => {
     const vakken = new Set(zoekIndex().map((i) => i.vak));
-    expect([...vakken].sort()).toEqual(["adem", "anatomie", "biochemie", "biostatistiek", "celbiologie", "epidemiologie", "histologie", "nefro", "oncologie", "ontleedkunde-thk", "psychologie", "spijs", "thk-biostatistiek", "zorgtraject"]);
+    expect([...vakken].sort()).toEqual(["adem", "anatomie", "biochemie", "biostatistiek", "celbiologie", "chemie", "epidemiologie", "histologie", "nefro", "oncologie", "ontleedkunde-thk", "psychologie", "spijs", "thk-biostatistiek", "zorgtraject"]);
   });
   it("vindt de samenvatting biostatistiek van tandheelkunde onder /thk/biostat", () => {
     const r = zoek("PIRT", "thk-biostatistiek");
@@ -15,6 +15,11 @@ describe("zoeken in de samenvattingen", () => {
     const r = zoek("glycolyse");
     expect(r.length).toBeGreaterThan(0);
     expect(r[0].score).toBeGreaterThanOrEqual(r[r.length - 1].score);
+  });
+  it("vindt chemie (tandheelkunde) met een link naar /chem/lezen", () => {
+    const r = zoek("hydroxyapatiet", "chemie");
+    expect(r.length).toBeGreaterThan(0);
+    expect(r.every((x) => x.basis === "/chem" && /^ch\d+-|^chz\d-/.test(x.sectie))).toBe(true);
   });
   it("negeert accenten en hoofdletters", () => {
     expect(normaliseer("Ca²⁺-Signaal é")).toBe(normaliseer("ca²⁺-signaal E"));

@@ -164,6 +164,15 @@ const ThkRapport = lazy(() => import("./vakken/ontleedkunde-thk/paginas/Rapport"
 const ThkInhoudstafel = lazy(() => import("./vakken/ontleedkunde-thk/paginas/Lezen").then((m) => ({ default: m.Inhoudstafel })));
 const ThkLeesSectie = lazy(() => import("./vakken/ontleedkunde-thk/paginas/Lezen").then((m) => ({ default: m.LeesSectie })));
 const ThkGroteLijn = lazy(() => import("./vakken/ontleedkunde-thk/paginas/Lezen").then((m) => ({ default: m.GroteLijn })));
+// Chemie voor tandartsen (tandheelkunde) wordt pas geladen als je het vak opent
+const ChemStart = lazy(() => import("./vakken/chemie/paginas/Start"));
+const ChemInhoud = lazy(() => import("./vakken/chemie/paginas/Lezen").then((m) => ({ default: m.Inhoudstafel })));
+const ChemLeesSectie = lazy(() => import("./vakken/chemie/paginas/Lezen").then((m) => ({ default: m.LeesSectie })));
+const ChemGroteLijn = lazy(() => import("./vakken/chemie/paginas/Lezen").then((m) => ({ default: m.GroteLijn })));
+const ChemOefenen = lazy(() => import("./vakken/chemie/paginas/Oefenen"));
+const ChemSessie = lazy(() => import("./vakken/chemie/paginas/Placeholders").then((m) => ({ default: m.ChemSessie })));
+const ChemExamen = lazy(() => import("./vakken/chemie/paginas/Placeholders").then((m) => ({ default: m.ChemExamen })));
+const ChemRapport = lazy(() => import("./vakken/chemie/paginas/Placeholders").then((m) => ({ default: m.ChemRapportPagina })));
 import OudExamenAnalysePage from "./pages/OudExamenAnalysePage";
 import LoginPage from "./pages/LoginPage";
 
@@ -304,6 +313,14 @@ export default function App() {
           <Route path="/thk-ontleed/examen" element={epi(<ThkProefexamen />)} />
           <Route path="/thk-ontleed/oud" element={epi(<ThkOud />)} />
           <Route path="/thk-ontleed/rapport" element={epi(<ThkRapport />)} />
+          <Route path="/chem" element={epi(<ChemStart />)} />
+          <Route path="/chem/sessie" element={epi(<ChemSessie />)} />
+          <Route path="/chem/lezen" element={epi(<ChemInhoud />)} />
+          <Route path="/chem/lezen/:sectie" element={epi(<ChemLeesSectie />)} />
+          <Route path="/chem/grote-lijn" element={epi(<ChemGroteLijn />)} />
+          <Route path="/chem/oefenen" element={epi(<ChemOefenen />)} />
+          <Route path="/chem/examen" element={epi(<ChemExamen />)} />
+          <Route path="/chem/rapport" element={epi(<ChemRapport />)} />
           <Route path="/onco" element={<OncoStart />} />
           <Route path="/onco/sessie" element={<OncoSessie />} />
           <Route path="/onco/lezen" element={<OncoInhoud />} />

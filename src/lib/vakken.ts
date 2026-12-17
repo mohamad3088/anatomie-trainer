@@ -10,7 +10,7 @@ import { maakAdemVraag } from "../vakken/adem/kaarten";
 import { maakBiostatVraag } from "../vakken/biostatistiek/kaarten";
 import { maakOncoVraag } from "../vakken/oncologie/kaarten";
 
-export type Vak = "anatomie" | "anatomie2" | "biochemie" | "celbiologie" | "histologie" | "psychologie" | "nefro" | "adem" | "biostatistiek" | "oncologie" | "epidemiologie" | "zorgtraject" | "spijs" | "thk-biostatistiek" | "ontleedkunde-thk";
+export type Vak = "anatomie" | "anatomie2" | "biochemie" | "celbiologie" | "histologie" | "psychologie" | "nefro" | "adem" | "biostatistiek" | "oncologie" | "epidemiologie" | "zorgtraject" | "spijs" | "thk-biostatistiek" | "ontleedkunde-thk" | "chemie";
 
 export const BIO_PREFIX = "bc:";
 export const isBioKaart = (id: string) => id.startsWith(BIO_PREFIX);
@@ -40,7 +40,9 @@ export const isThkKaart = (id: string) => id.startsWith(THK_PREFIX);
 /** Tandheelkunde – Biostatistiek (staat los van het geneeskundevak biostatistiek met "bs:") */
 export const THK_BIOSTAT_PREFIX = "tbs:";
 export const isThkBiostatKaart = (id: string) => id.startsWith(THK_BIOSTAT_PREFIX);
-export const vakVan = (id: string): Vak => (isThkBiostatKaart(id) ? "thk-biostatistiek" : isThkKaart(id) ? "ontleedkunde-thk" : isSpijsKaart(id) ? "spijs" : isZorgKaart(id) ? "zorgtraject" : isEpiKaart(id) ? "epidemiologie" : isOncoKaart(id) ? "oncologie" : isBiostatKaart(id) ? "biostatistiek" : isAdemKaart(id) ? "adem" : isNefroKaart(id) ? "nefro" : isBioKaart(id) ? "biochemie" : isCelKaart(id) ? "celbiologie" : isHistoKaart(id) ? "histologie" : isPsyKaart(id) ? "psychologie" : "anatomie");
+export const CHEM_PREFIX = "ch:";
+export const isChemKaart = (id: string) => id.startsWith(CHEM_PREFIX);
+export const vakVan = (id: string): Vak => (isChemKaart(id) ? "chemie" : isThkBiostatKaart(id) ? "thk-biostatistiek" : isThkKaart(id) ? "ontleedkunde-thk" : isSpijsKaart(id) ? "spijs" : isZorgKaart(id) ? "zorgtraject" : isEpiKaart(id) ? "epidemiologie" : isOncoKaart(id) ? "oncologie" : isBiostatKaart(id) ? "biostatistiek" : isAdemKaart(id) ? "adem" : isNefroKaart(id) ? "nefro" : isBioKaart(id) ? "biochemie" : isCelKaart(id) ? "celbiologie" : isHistoKaart(id) ? "histologie" : isPsyKaart(id) ? "psychologie" : "anatomie");
 
 export const isThkBiostatExamen = (e: { config: unknown }) => (e.config as { vak?: string } | null)?.vak === "thk-biostatistiek";
 
@@ -49,6 +51,8 @@ export const isNefroExamen = (e: { config: unknown }) => (e.config as { vak?: st
 export const isAdemExamen = (e: { config: unknown }) => (e.config as { vak?: string } | null)?.vak === "adem";
 
 export const isZorgExamen = (e: { config: unknown }) => (e.config as { vak?: string } | null)?.vak === "zorgtraject";
+
+export const isChemExamen = (e: { config: unknown }) => (e.config as { vak?: string } | null)?.vak === "chemie";
 
 export const isThkExamen = (e: { config: unknown }) => (e.config as { vak?: string } | null)?.vak === "ontleedkunde-thk";
 
@@ -79,6 +83,8 @@ export function maakVraagVoor(spec: KaartSpec, ctx: Ctx, opt: MaakOpties = {}): 
   if (spec.type === "thkbs") return null;
   // Ontleedkunde THK heeft een eigen runner (vakken/ontleedkunde-thk/ui/Reeks.tsx)
   if (spec.type === "thk") return null;
+  // Chemie heeft een eigen weergave met verantwoording (vakken/chemie/ui/OpgaveKaart.tsx)
+  if (spec.type === "chem") return null;
   if (spec.type === "onco") return maakOncoVraag(spec, opt);
   if (spec.type === "biostat") return maakBiostatVraag(spec, opt);
   if (spec.type === "adem") return maakAdemVraag(spec, opt);
