@@ -3,6 +3,7 @@ import { useEffect, useState } from "react";
 import { Link, useLocation } from "react-router-dom";
 import { afmelden, nuSynchroniseren, syncBeschikbaar } from "../sync";
 import { meld, useSyncStatus, type Gebruiker } from "../sync/status";
+import { useToegang } from "../toegang/toegang";
 
 const tijd = (ms?: number) => (ms ? new Date(ms).toLocaleTimeString("nl-BE", { hour: "2-digit", minute: "2-digit" }) : "");
 
@@ -18,6 +19,8 @@ export function AccountKnop({ compact = false }: { compact?: boolean }) {
   const s = useSyncStatus();
   const [open, setOpen] = useState(false);
   const { pathname } = useLocation();
+  const toegang = useToegang();
+  const beheerder = toegang.fase === "bekend" && toegang.toegang.beheerder;
   useEffect(() => setOpen(false), [pathname]);
   if (!syncBeschikbaar()) return null;
   if (!s.gebruiker) {
@@ -49,6 +52,7 @@ export function AccountKnop({ compact = false }: { compact?: boolean }) {
               <p className="mt-1 flex items-center gap-1.5 text-xs text-slate-500"><span className={`h-2 w-2 rounded-full ${stip}`} />{uitleg}</p>
             </div>
             <div className="my-1 h-px bg-slate-200 dark:bg-slate-700" />
+            {beheerder && <Link role="menuitem" to="/beheer" className="block rounded-xl px-3 py-2 text-sm font-semibold hover:bg-slate-100 dark:hover:bg-slate-700">Gebruikers beheren</Link>}
             <Link role="menuitem" to="/instellingen" className="block rounded-xl px-3 py-2 text-sm hover:bg-slate-100 dark:hover:bg-slate-700">Account en instellingen</Link>
             <button role="menuitem" className="block w-full rounded-xl px-3 py-2 text-left text-sm hover:bg-slate-100 dark:hover:bg-slate-700" onClick={() => { setOpen(false); void nuSynchroniseren(); }}>Nu synchroniseren</button>
             <button role="menuitem" className="block w-full rounded-xl px-3 py-2 text-left text-sm text-rose-600 hover:bg-slate-100 dark:hover:bg-slate-700" onClick={async () => { setOpen(false); if (confirm("Afmelden? Je voortgang blijft op dit toestel staan, maar wordt niet meer gesynchroniseerd tot je opnieuw inlogt.")) await afmelden(); }}>Afmelden</button>

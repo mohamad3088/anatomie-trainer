@@ -30,5 +30,6 @@ export const aanmelden = () => laad().then((m) => m.aanmelden());
 export const aanmeldenMetEmail = (email: string, wachtwoord: string) => laad().then((m) => m.aanmeldenMetEmail(email, wachtwoord));
 export const registreren = (naam: string, email: string, wachtwoord: string) => laad().then((m) => m.registreren(naam, email, wachtwoord));
 export const wachtwoordVergeten = (email: string) => laad().then((m) => m.wachtwoordVergeten(email));
-export const afmelden = () => laad().then((m) => m.afmelden());
+/** Na het afmelden toont de toegangspoort (src/toegang) opnieuw het inlogscherm. */
+export const afmelden = () => laad().then((m) => m.afmelden()).then(() => { window.dispatchEvent(new Event("toegang:afgemeld")); });
 export const nuSynchroniseren = () => laad().then((m) => m.nuSynchroniseren());

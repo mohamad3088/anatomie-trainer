@@ -36,7 +36,8 @@ function GoogleLogo() {
   );
 }
 
-export default function LoginPage() {
+/** `poort` = getoond door de toegangspoort (src/toegang): inloggen is dan verplicht. */
+export default function LoginPage({ poort = false }: { poort?: boolean }) {
   const s = useSyncStatus();
   const [modus, setModus] = useState<Modus>("inloggen");
   const [naam, setNaam] = useState("");
@@ -77,8 +78,15 @@ export default function LoginPage() {
       <div className="text-center">
         <span className="mx-auto mb-3 flex h-14 w-14 items-center justify-center rounded-2xl bg-teal-600 text-white shadow-lg shadow-teal-600/30"><Icoon naam="GraduationCap" size={30} /></span>
         <PaginaTitel>{titel}</PaginaTitel>
+        {/* Emoji op uitdrukkelijke vraag van de gebruiker (17/12/2026), uitzondering op de regel "geen emoji". */}
+        {poort && (
+          <p className="mt-3 rounded-2xl border-2 border-teal-600 bg-teal-50 px-4 py-3 font-display text-lg font-extrabold leading-snug text-slate-900 dark:bg-teal-600/15 dark:text-white">
+            <span aria-hidden="true">✋ </span>Je moet goedgekeurd worden door mij voor deze site, anders pech.
+          </p>
+        )}
         <p className="mt-1 text-sm text-slate-500">
           {modus === "vergeten" ? "Vul je e-mailadres in, dan sturen we je een link om een nieuw wachtwoord te kiezen."
+            : poort ? (modus === "registreren" ? "Maak een account. Daarna wacht je op goedkeuring." : "Log in of maak een account om goedkeuring te vragen.")
             : "Bewaar je voortgang veilig en gebruik ze op je gsm, laptop en tablet."}
         </p>
       </div>
@@ -122,7 +130,7 @@ export default function LoginPage() {
         {modus === "registreren" && <>Heb je al een account? <button className="font-semibold text-teal-700 hover:underline dark:text-teal-300" onClick={() => wissel("inloggen")}>Inloggen</button></>}
         {modus === "vergeten" && <button className="font-semibold text-teal-700 hover:underline dark:text-teal-300" onClick={() => wissel("inloggen")}>Terug naar inloggen</button>}
       </p>
-      <p className="text-center text-xs text-slate-400">Wat je al in deze browser geoefend hebt, gaat mee naar je account. Zonder in te loggen blijft alles alleen op dit toestel.</p>
+      <p className="text-center text-xs text-slate-400">Wat je al in deze browser geoefend hebt, gaat mee naar je account.{!poort && " Zonder in te loggen blijft alles alleen op dit toestel."}</p>
     </div>
   );
 }

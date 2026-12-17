@@ -17,6 +17,30 @@ service cloud.firestore {
           && request.resource.data.t == request.time;
       }
     }
+    // Toegangspoort (src/toegang). Een beheerder = er bestaat een document beheerders/{uid};
+    // dat kan alleen in de Firebase-console aangemaakt worden.
+    function isBeheerder() {
+      return request.auth != null && exists(/databases/$(database)/documents/beheerders/$(request.auth.uid));
+    }
+    match /beheerders/{uid} {
+      allow get: if request.auth != null && request.auth.uid == uid;
+      allow list, write: if false;
+    }
+    match /toegang/{uid} {
+      allow get: if request.auth != null && request.auth.uid == uid;
+      allow read: if isBeheerder();
+      // Zelf aanvragen: altijd "wacht" en zonder vakken, met het e-mailadres uit het inlogbewijs.
+      allow create: if request.auth != null && request.auth.uid == uid
+        && request.resource.data.keys().hasOnly(['naam', 'email', 'bevestigd', 'status', 'alles', 'vakken', 'aangevraagd'])
+        && request.resource.data.status == 'wacht'
+        && request.resource.data.alles == false
+        && request.resource.data.vakken == []
+        && request.resource.data.naam is string && request.resource.data.naam.size() <= 100
+        && request.resource.data.email == request.auth.token.get('email', '')
+        && request.resource.data.bevestigd == request.auth.token.get('email_verified', false)
+        && request.resource.data.aangevraagd == request.time;
+      allow update, delete: if isBeheerder();
+    }
     // Al de rest: dicht.
     match /{document=**} {
       allow read, write: if false;
