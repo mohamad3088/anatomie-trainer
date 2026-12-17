@@ -77,7 +77,18 @@ export type Opgave = {
   /** "Samenvatting H7, 7.2 …; dia 42" */
   bron: string
   teControleren?: boolean
+  /** eigen SVG-figuur (diagram, structuur, grafiek); getekend via de registers in ui/ (zie Figuur) */
+  figuur?: Figuur
+  /** id van de generator/kaart-pool waaruit de opgave komt (rapport per vaardigheid) */
+  bronId?: string
 }
+
+/**
+ * Eigen SVG-figuur bij een opgave. `soort` kiest de tekenaar uit een register
+ * (`TEKENAARS_REKEN` in ui/figuren/reken.tsx, `TEKENAARS_STRUCT` in ui/struct/index.tsx), `data` is wat die tekenaar nodig heeft.
+ * Nooit een dia-afbeelding in een vraag.
+ */
+export type Figuur = { soort: string; data: unknown; alt?: string }
 
 /** Uitkomst van één opgave: antwoord en verantwoording apart. */
 export type Uitkomst = {
