@@ -4,7 +4,8 @@ import {
   ChartSpline, Check, ChevronRight, ChevronsUpDown, CirclePlay, ClipboardCheck, Dna, Ellipsis, Eye, Flag, FlaskConical, GitFork, Globe,
   GraduationCap, Grid3x3, HeartPulse, Highlighter, History, Hospital, House, Info, Layers, Lightbulb, ListTree, Lock, Map as Kaart, MessageSquareText, Microscope, Moon, Network,
   Newspaper, Pencil, PenLine, Ribbon, Route, Scale, ScanSearch, Search, Settings, Shuffle, SlidersHorizontal, Soup, Star, Stethoscope, Sun, Table2, Target,
-  TestTubes, Timer, TriangleAlert, Wind, Workflow, X, ChevronUp, ChevronDown, GripVertical, Pill, Atom, FileText,
+  TestTubes, Timer, TriangleAlert, Wind, Workflow, X, ChevronUp, ChevronDown, GripVertical, Pill,
+  Skull, Crosshair, ListOrdered, Puzzle, Image, Spline, Waypoints, Shapes, Split, ArrowLeftRight, Repeat, Sparkles, Sigma, Atom, FileText,
 } from "lucide-react";
 
 const ICONEN = {
@@ -12,7 +13,8 @@ const ICONEN = {
   ChartSpline, Check, ChevronRight, ChevronsUpDown, CirclePlay, ClipboardCheck, Dna, Ellipsis, Eye, Flag, FlaskConical, GitFork, Globe,
   GraduationCap, Grid3x3, HeartPulse, Highlighter, History, Hospital, House, Info, Layers, Lightbulb, ListTree, Lock, Kaart, MessageSquareText, Microscope, Moon, Network,
   Newspaper, Pencil, PenLine, Ribbon, Route, Scale, ScanSearch, Search, Settings, Shuffle, SlidersHorizontal, Soup, Star, Stethoscope, Sun, Table2, Target,
-  TestTubes, Timer, TriangleAlert, Wind, Workflow, X, ChevronUp, ChevronDown, GripVertical, Pill, Atom, FileText,
+  TestTubes, Timer, TriangleAlert, Wind, Workflow, X, ChevronUp, ChevronDown, GripVertical, Pill,
+  Skull, Crosshair, ListOrdered, Puzzle, Image, Spline, Waypoints, Shapes, Split, ArrowLeftRight, Repeat, Sparkles, Sigma, Atom, FileText,
 } as const;
 
 export type IcoonNaam = keyof typeof ICONEN;

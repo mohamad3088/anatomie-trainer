@@ -2,7 +2,7 @@
 import { useEffect, useMemo, useState } from "react";
 import { Link } from "react-router-dom";
 import Icoon from "../components/Icoon";
-import { vakGroepen } from "../vakken/register";
+import { groepeer } from "../vakken/register";
 import { ALLE_VAKKEN, type Status } from "./toegang";
 import { alleAanvragen, verwijder, wijzig, type Aanvraag } from "./cloud";
 
@@ -58,7 +58,7 @@ function Rij({ a, ik, pas, wis }: { a: Aanvraag; ik: boolean; pas: (deel: Partia
             <input type="checkbox" checked={a.alles} onChange={(e) => pas({ alles: e.target.checked })} />
             Alle vakken, ook vakken die later bijkomen
           </label>
-          {!a.alles && vakGroepen(ALLE_VAKKEN).map(({ naam: jaar, vakken: lijst }) => {
+          {!a.alles && groepeer(ALLE_VAKKEN).map(({ label: jaar, vakken: lijst }) => {
             const ids = lijst.map((v) => v.id as string);
             const alles = ids.every((id) => a.vakken.includes(id));
             return (

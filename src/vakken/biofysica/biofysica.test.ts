@@ -4,6 +4,7 @@ import path from 'node:path'
 import katex from 'katex'
 import { describe, expect, it } from 'vitest'
 import { vakVan } from '../../lib/vakken'
+import { VAKKEN, groepeer, jaarLabel, kernPaginas, opleidingVan, vakVanRoute } from '../register'
 import { ALLE_DELEN, FORMULES, HOOFDSTUKKEN, LETOPS, OEFENVRAGEN, SECTIES, fragmenten, sectieBijKop, splitsOefenvraag } from './inhoud'
 import { STANDAARD_EXAMENDATUM, dagenTot } from './opslag'
 import { ontleed } from './ui/Tekst'
@@ -71,5 +72,19 @@ describe('instellingen en kaarten', () => {
   it('kaarten met bf: horen bij biofysica', () => {
     expect(vakVan('bf:gen:katrol')).toBe('biofysica')
     expect(vakVan('bs:gen:x')).toBe('biostatistiek')
+  })
+})
+
+describe('registratie', () => {
+  const bf = VAKKEN.find((v) => v.id === 'biofysica')!
+  it('is een tandheelkundevak in de groep "Tandheelkunde · 1e bachelor"', () => {
+    expect(opleidingVan(bf)).toBe('tandheelkunde')
+    expect(jaarLabel(bf)).toBe('Tandheelkunde · 1e bachelor')
+    expect(groepeer(VAKKEN, 'tandheelkunde').find((g) => g.vakken.includes(bf))?.label).toBe('Tandheelkunde · 1e bachelor')
+  })
+  it('routes onder /biofys; onderbalk zonder Oefenen tot er een oefenpagina is', () => {
+    expect(vakVanRoute('/biofys')).toBe('biofysica')
+    expect(vakVanRoute('/biofys/lezen/bf2-de-hefboom')).toBe('biofysica')
+    expect(kernPaginas(bf).map((p) => p.label)).toEqual(['Start', 'Lezen', 'Oefenvragen (uitgewerkt)'])
   })
 })
