@@ -326,7 +326,9 @@ export const VAKKEN: VakInfo[] = [
       start("/pmz"),
       lezen("/pmz"), groteLijn("/pmz"),
       { to: "/pmz/patienten", label: "Patiënten", icon: "Stethoscope", groep: "leren" },
+      { to: "/pmz/stephan", label: "Stephan-curve", icon: "ChartSpline", groep: "leren" },
       { to: "/pmz/zorgplan", label: "Zorgplan", icon: "Route", groep: "oefenen" },
+      { to: "/pmz/rekenen", label: "Rekenen", icon: "Calculator", groep: "oefenen" },
     ],
   },
 ];

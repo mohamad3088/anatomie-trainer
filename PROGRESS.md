@@ -25,6 +25,9 @@ Nieuwe vraagtypes `serie`, `bespreek`, `stelling`, `beschrijving` (kaarten met `
 
 ### Preventieve mondzorg (tandheelkunde, fase 2: skelet, 17/12/2026, tak `mondzorg`)
 - Geregistreerd als vak `mondzorg` (`/pmz`, jaargroep "Tandheelkunde – 1e bachelor", mint, icoon tandenborstel). Samenvatting via `scripts/pmz/extract_samenvatting.py` (392 secties, 33 figuren, woordcontrole). Pagina's: Start met aftelling, Lezen, Grote lijn, lege Sessie. Nog geen vragen (fase 3–10 van de prompt volgen).
+- Fase 3 (18/12/2026): beslisregels `data/regels.ts` (59 regels, elk met bron en sectie), patiëntgenerator en `stelPlanOp` (`gen/zorgplan.ts`), zorgplan-bouwer `/pmz/zorgplan` (keuzelijsten, per onderdeel nakijken met reden en link) met drie meerkeuzevormen (`pm:zp:advies|fout|wijzig`), zes dossiers (Lucas, Sam, Noor, Maria, Jan, Yasmine; 35 vragen `pm:dos:*`) op `/pmz/patienten`. Getest in `zorgplan.test.ts` (verwachte plannen per dossier, randgevallen per regel, 300 seeds).
+- Fase 4 (18/12/2026): rekengeneratoren `gen/reken.ts` (`pm:gen:fluor-tox|ppm|tandpasta-hoeveelheid|epi|stephan`) op `/pmz/rekenen`, leerpagina `/pmz/stephan` (schuifjes, model in `stephan.ts`). Getest in `reken.test.ts` (herberekening, 300 seeds, monotonie).
+- Te controleren: Maria 5000 ppm (H6/H7) of gel 12.500 (H10); Lucas 1450 ppm verdedigbaar (H7) naast 1000 (H10); drempel "≥ 6 suikermomenten = veranderbare factor" (geen getal in de bron); Stephan-factoren kleverig ×1,5, nacht ×2, hyposialie ×1,5 (schematisch); Lucas' dag zonder 16:30 (de les telt 7 momenten).
 
 ## Beslissingen
 - Dubbele structuren tussen hoofdstukken worden bij het seeden overgeslagen (alias in `common.py`); verwijzingen tussen hoofdstukken zijn toegelaten.
