@@ -68,6 +68,10 @@ export default function Poort({ children }: { children: ReactNode }) {
       <Scherm icoon="Timer" titel="Wacht op goedkeuring" wie={wie}>
         <p>Je aanvraag is verstuurd. De beheerder moet je account nog goedkeuren.</p>
         <p>Deze pagina gaat vanzelf verder zodra dat gebeurd is.</p>
+        <p className="rounded-xl bg-teal-50 px-3 py-2 font-semibold text-slate-900 dark:bg-teal-600/15 dark:text-white">
+          Ken je mij persoonlijk en wil je toegang? App mij dan via WhatsApp op{" "}
+          <a className="whitespace-nowrap underline" href="https://wa.me/31644796219" target="_blank" rel="noreferrer">+31 6 44796219</a>.
+        </p>
       </Scherm>
     );
   }
