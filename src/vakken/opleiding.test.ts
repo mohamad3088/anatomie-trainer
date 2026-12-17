@@ -12,7 +12,7 @@ describe('opleidingen (geneeskunde / tandheelkunde)', () => {
       expect(opleidingVan(v), id).toBe('geneeskunde')
       expect(jaarLabel(v), id).toBe(v.jaar ?? '1e bachelor')
     }
-    for (const id of ['thk-biostatistiek', 'ontleedkunde-thk']) {
+    for (const id of ['thk-biostatistiek', 'ontleedkunde-thk', 'chemie']) {
       const v = VAKKEN.find((x) => x.id === id)!
       expect(opleidingVan(v), id).toBe('tandheelkunde')
       expect(jaarLabel(v), id).toBe('Tandheelkunde · 1e bachelor')

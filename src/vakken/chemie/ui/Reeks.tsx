@@ -23,7 +23,7 @@ export default function Reeks({ kaarten, bron = 'oefenen', onStop, titel = 'Reek
     const keer = keerGezien(kaart.id)
     const opgave = volgendeOpgave(kaart, Math.random)
     return { opgave, vorm: kiesVorm(opgave, kaart.id, keer) }
-  }, [kaart, i]) // eslint-disable-line react-hooks/exhaustive-deps
+  }, [kaart, i])
 
   const res: Uitslag = { totaal: stand.juist + stand.bijna + stand.fout, juist: stand.juist, fout: stand.fout + stand.bijna, gegokt: stand.gegokt, ms: ms.current }
   if (!kaart || !huidig)

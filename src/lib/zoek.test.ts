@@ -21,6 +21,11 @@ describe("zoeken in de samenvattingen", () => {
     expect(r.length).toBeGreaterThan(0);
     expect(r.every((x) => x.basis === "/chem" && /^ch\d+-|^chz\d-/.test(x.sectie))).toBe(true);
   });
+  it("vindt chemie (tandheelkunde) met een link naar /chem/lezen", () => {
+    const r = zoek("hydroxyapatiet", "chemie");
+    expect(r.length).toBeGreaterThan(0);
+    expect(r.every((x) => x.basis === "/chem" && /^ch\d+-|^chz\d-/.test(x.sectie))).toBe(true);
+  });
   it("negeert accenten en hoofdletters", () => {
     expect(normaliseer("Ca²⁺-Signaal é")).toBe(normaliseer("ca²⁺-signaal E"));
     expect(zoek("LIESKANAAL").length).toBe(zoek("lieskanaal").length);

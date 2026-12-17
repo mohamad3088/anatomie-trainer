@@ -245,8 +245,22 @@ function useThkBiostat(): Stand {
   return { vandaag: 0, gestart: data.gelezen, totaal: data.totaal, dagen, eenheid: "secties gelezen", zonderSessie: true };
 }
 
+/** Chemie (tandheelkunde, fase 1): nog geen sessie; de stand telt de begrepen secties van H1–H8 (samenvatting lui geladen). */
+function useChem(): Stand {
+  const [s, setS] = useState<Stand>(null);
+  useEffect(() => {
+    void Promise.all([import("../vakken/chemie/inhoud"), import("../vakken/chemie/opslag"), db.kv.get("chem:gelezen"), db.kv.get("chem:instellingen")]).then(([i, o, lees, kv]) => {
+      const gelezen = (lees?.value ?? {}) as Record<string, { begrepen?: number }>;
+      const inst = { ...o.CHEM_STANDAARD, ...(kv?.value as object | undefined) };
+      const secties = i.LEERSTOF.flatMap((h) => h.secties);
+      setS({ vandaag: 0, gestart: secties.filter((x) => gelezen[x.id]?.begrepen).length, totaal: secties.length, dagen: o.dagenTot(inst.examendatum), eenheid: "secties begrepen", zonderSessie: true });
+    });
+  }, []);
+  return s;
+}
+
 /** Een nieuw vak moet hier zijn stand aanleveren; TypeScript dwingt dat af. */
-const STAND: Record<Vak, () => Stand> = { anatomie: useAnatomie, anatomie2: useAnatomie2, biochemie: useBio, celbiologie: useCel, histologie: useHisto, psychologie: usePsy, nefro: useNefro, adem: useAdem, biostatistiek: useBiostat, oncologie: useOnco, epidemiologie: useEpi, zorgtraject: useZorg, spijs: useSpijs, "thk-biostatistiek": useThkBiostat, "ontleedkunde-thk": useThk };
+const STAND: Record<Vak, () => Stand> = { anatomie: useAnatomie, anatomie2: useAnatomie2, biochemie: useBio, celbiologie: useCel, histologie: useHisto, psychologie: usePsy, nefro: useNefro, adem: useAdem, biostatistiek: useBiostat, oncologie: useOnco, epidemiologie: useEpi, zorgtraject: useZorg, spijs: useSpijs, "thk-biostatistiek": useThkBiostat, "ontleedkunde-thk": useThk, chemie: useChem };
 
 function VakKaart({ vak }: { vak: VakInfo }) {
   const useStand = STAND[vak.id];

@@ -285,6 +285,17 @@ export const VAKKEN: VakInfo[] = [
       rapport("/thk-ontleed/rapport"),
     ],
   },
+  {
+    id: "chemie", naam: "Chemie", kort: "Chemie", icon: "Atom", basis: "/chem", sessie: "/chem/sessie", opleiding: "tandheelkunde", jaar: "1e bachelor",
+    uitleg: "Wetenschappelijke fundamenten: kiezen en verantwoorden",
+    paginas: [
+      start("/chem"),
+      lezen("/chem"), groteLijn("/chem"),
+      oefenen("/chem/oefenen"),
+      examen("/chem/examen"),
+      rapport("/chem/rapport"),
+    ],
+  },
 ];
 
 export const JAREN = ["1e bachelor", "2e bachelor", "3e bachelor"];
