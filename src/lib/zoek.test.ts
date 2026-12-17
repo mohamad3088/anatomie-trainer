@@ -4,7 +4,12 @@ import { normaliseer, zoek, zoekIndex } from "./zoek";
 describe("zoeken in de samenvattingen", () => {
   it("indexeert alle vakken met een samenvatting", () => {
     const vakken = new Set(zoekIndex().map((i) => i.vak));
-    expect([...vakken].sort()).toEqual(["adem", "anatomie", "biochemie", "biostatistiek", "celbiologie", "epidemiologie", "histologie", "nefro", "oncologie", "psychologie", "spijs", "zorgtraject"]);
+    expect([...vakken].sort()).toEqual(["adem", "anatomie", "biochemie", "biostatistiek", "celbiologie", "epidemiologie", "histologie", "nefro", "oncologie", "psychologie", "spijs", "thk-biostatistiek", "zorgtraject"]);
+  });
+  it("vindt de samenvatting biostatistiek van tandheelkunde onder /thk/biostat", () => {
+    const r = zoek("PIRT", "thk-biostatistiek");
+    expect(r.length).toBeGreaterThan(0);
+    expect(r.every((x) => x.basis === "/thk/biostat" && x.sectie.startsWith("tbs"))).toBe(true);
   });
   it("vindt een begrip en sorteert titeltreffers eerst", () => {
     const r = zoek("glycolyse");

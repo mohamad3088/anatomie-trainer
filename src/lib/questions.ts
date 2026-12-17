@@ -15,7 +15,7 @@ import type { BsVisual } from "../vakken/biostatistiek/types";
 import type { Tag as EpiTag } from "../vakken/epidemiologie/concepten";
 import type { ZorgVaardigheid } from "../vakken/zorgtraject/types";
 export type Vorm = "mc" | "typ" | "klik" | "kaart" | "multi" | "volgorde" | "open" | "serie" | "bespreek" | "matrix";
-export type VraagType = "fig-benoem" | "fig-klik" | "eigenschap" | "omgekeerd" | "functioneel" | "casus" | "volgorde" | "etymologie" | "letop" | "verwar" | "open" | "inhoud" | "serie" | "bespreek" | "stelling" | "beschrijving" | "gov" | "tweestellingen" | "bio" | "cel" | "histo" | "psy" | "nefro" | "adem" | "biostat" | "onco" | "epi" | "zorg" | "spijs";
+export type VraagType = "fig-benoem" | "fig-klik" | "eigenschap" | "omgekeerd" | "functioneel" | "casus" | "volgorde" | "etymologie" | "letop" | "verwar" | "open" | "inhoud" | "serie" | "bespreek" | "stelling" | "beschrijving" | "gov" | "tweestellingen" | "bio" | "cel" | "histo" | "psy" | "nefro" | "adem" | "biostat" | "onco" | "epi" | "zorg" | "spijs" | "thkbs";
 export type Soort = "figuren" | "origo" | "insertie" | "innervatie" | "functie" | "klinisch" | "letop" | "overig" | Vaardigheid | CelVaardigheid | HistoVaardigheid | PsyType | NefroSoort | AdemSoort | Concept | OncoSoort | EpiTag | ZorgVaardigheid;
 export const SOORTEN: Soort[] = ["origo", "insertie", "innervatie", "functie", "klinisch", "figuren", "letop", "overig"];
 export const VRAAGTYPE_LABEL: Record<VraagType, string> = {
@@ -23,7 +23,7 @@ export const VRAAGTYPE_LABEL: Record<VraagType, string> = {
   functioneel: "Functioneel", casus: "Casus", volgorde: "Volgorde/lagen", etymologie: "Etymologie", letop: "Let op", verwar: "Verwarringspaar",
   open: "Open: benoem + functie", inhoud: "Kennis (kaart)",
   serie: "Examenstijl: benoem genummerde structuren", bespreek: "Examenstijl: bespreek (origo, bezenuwing, symptomen)",
-  bio: "Biochemie", cel: "Celbiologie", histo: "Histologie", psy: "Psychologie", nefro: "Nier en urinewegen", adem: "Ademhalingsstelsel", biostat: "Biostatistiek", onco: "Oncologie", epi: "Epidemiologie", zorg: "Heelkundig zorgtraject", spijs: "Ziekteleer spijsvertering", tweestellingen: "Examenstijl: twee stellingen (juist/fout)", gov: "Examenstijl: grote open vraag (bespreek de anatomie van…)", stelling: "Examenstijl: welke stelling klopt niet?", beschrijving: "Examenstijl: herken uit beschrijving",
+  bio: "Biochemie", cel: "Celbiologie", histo: "Histologie", psy: "Psychologie", nefro: "Nier en urinewegen", adem: "Ademhalingsstelsel", biostat: "Biostatistiek", onco: "Oncologie", epi: "Epidemiologie", zorg: "Heelkundig zorgtraject", spijs: "Ziekteleer spijsvertering", thkbs: "Biostatistiek (tandheelkunde)", tweestellingen: "Examenstijl: twee stellingen (juist/fout)", gov: "Examenstijl: grote open vraag (bespreek de anatomie van…)", stelling: "Examenstijl: welke stelling klopt niet?", beschrijving: "Examenstijl: herken uit beschrijving",
 };
 
 export type Ctx = {

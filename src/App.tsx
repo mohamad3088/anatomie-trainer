@@ -139,6 +139,12 @@ const SpijsBeslissen = lazy(() => import("./vakken/spijs/paginas/Beslissen"));
 const SpijsMatrix = lazy(() => import("./vakken/spijs/paginas/Matrix"));
 const SpijsProefexamen = lazy(() => import("./vakken/spijs/paginas/Proefexamen"));
 const SpijsRapport = lazy(() => import("./vakken/spijs/paginas/Rapport"));
+// Tandheelkunde – Biostatistiek (staat los van de geneeskundevakken), ook lui geladen
+const ThkBiostatStart = lazy(() => import("./vakken/thk-biostatistiek/paginas/Start"));
+const ThkBiostatInhoud = lazy(() => import("./vakken/thk-biostatistiek/paginas/Lezen").then((m) => ({ default: m.Inhoudstafel })));
+const ThkBiostatLeesSectie = lazy(() => import("./vakken/thk-biostatistiek/paginas/Lezen").then((m) => ({ default: m.LeesSectie })));
+const ThkBiostatGroteLijn = lazy(() => import("./vakken/thk-biostatistiek/paginas/Lezen").then((m) => ({ default: m.GroteLijn })));
+const ThkBiostatExamenkaart = lazy(() => import("./vakken/thk-biostatistiek/paginas/Lezen").then((m) => ({ default: m.Examenkaart })));
 import OudExamenAnalysePage from "./pages/OudExamenAnalysePage";
 import LoginPage from "./pages/LoginPage";
 
@@ -256,6 +262,11 @@ export default function App() {
           <Route path="/spijs/matrix" element={epi(<SpijsMatrix />)} />
           <Route path="/spijs/proefexamen" element={epi(<SpijsProefexamen />)} />
           <Route path="/spijs/rapport" element={epi(<SpijsRapport />)} />
+          <Route path="/thk/biostat" element={epi(<ThkBiostatStart />)} />
+          <Route path="/thk/biostat/lezen" element={epi(<ThkBiostatInhoud />)} />
+          <Route path="/thk/biostat/lezen/:sectie" element={epi(<ThkBiostatLeesSectie />)} />
+          <Route path="/thk/biostat/grote-lijn" element={epi(<ThkBiostatGroteLijn />)} />
+          <Route path="/thk/biostat/examenkaart" element={epi(<ThkBiostatExamenkaart />)} />
           <Route path="/onco" element={<OncoStart />} />
           <Route path="/onco/sessie" element={<OncoSessie />} />
           <Route path="/onco/lezen" element={<OncoInhoud />} />

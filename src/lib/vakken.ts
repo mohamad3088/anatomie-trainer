@@ -10,7 +10,7 @@ import { maakAdemVraag } from "../vakken/adem/kaarten";
 import { maakBiostatVraag } from "../vakken/biostatistiek/kaarten";
 import { maakOncoVraag } from "../vakken/oncologie/kaarten";
 
-export type Vak = "anatomie" | "anatomie2" | "biochemie" | "celbiologie" | "histologie" | "psychologie" | "nefro" | "adem" | "biostatistiek" | "oncologie" | "epidemiologie" | "zorgtraject" | "spijs";
+export type Vak = "anatomie" | "anatomie2" | "biochemie" | "celbiologie" | "histologie" | "psychologie" | "nefro" | "adem" | "biostatistiek" | "oncologie" | "epidemiologie" | "zorgtraject" | "spijs" | "thk-biostatistiek";
 
 export const BIO_PREFIX = "bc:";
 export const isBioKaart = (id: string) => id.startsWith(BIO_PREFIX);
@@ -34,7 +34,12 @@ export const ZORG_PREFIX = "zt:";
 export const isZorgKaart = (id: string) => id.startsWith(ZORG_PREFIX);
 export const SPIJS_PREFIX = "sp:";
 export const isSpijsKaart = (id: string) => id.startsWith(SPIJS_PREFIX);
-export const vakVan = (id: string): Vak => (isSpijsKaart(id) ? "spijs" : isZorgKaart(id) ? "zorgtraject" : isEpiKaart(id) ? "epidemiologie" : isOncoKaart(id) ? "oncologie" : isBiostatKaart(id) ? "biostatistiek" : isAdemKaart(id) ? "adem" : isNefroKaart(id) ? "nefro" : isBioKaart(id) ? "biochemie" : isCelKaart(id) ? "celbiologie" : isHistoKaart(id) ? "histologie" : isPsyKaart(id) ? "psychologie" : "anatomie");
+/** Tandheelkunde – Biostatistiek (staat los van het geneeskundevak biostatistiek met "bs:") */
+export const THK_BIOSTAT_PREFIX = "tbs:";
+export const isThkBiostatKaart = (id: string) => id.startsWith(THK_BIOSTAT_PREFIX);
+export const vakVan = (id: string): Vak => (isThkBiostatKaart(id) ? "thk-biostatistiek" : isSpijsKaart(id) ? "spijs" : isZorgKaart(id) ? "zorgtraject" : isEpiKaart(id) ? "epidemiologie" : isOncoKaart(id) ? "oncologie" : isBiostatKaart(id) ? "biostatistiek" : isAdemKaart(id) ? "adem" : isNefroKaart(id) ? "nefro" : isBioKaart(id) ? "biochemie" : isCelKaart(id) ? "celbiologie" : isHistoKaart(id) ? "histologie" : isPsyKaart(id) ? "psychologie" : "anatomie");
+
+export const isThkBiostatExamen = (e: { config: unknown }) => (e.config as { vak?: string } | null)?.vak === "thk-biostatistiek";
 
 export const isNefroExamen = (e: { config: unknown }) => (e.config as { vak?: string } | null)?.vak === "nefro";
 
@@ -65,6 +70,8 @@ export function maakVraagVoor(spec: KaartSpec, ctx: Ctx, opt: MaakOpties = {}): 
   if (spec.type === "zorg") return null;
   // Ziekteleer spijsvertering heeft een eigen runner (vakken/spijs/ui/Reeks.tsx)
   if (spec.type === "spijs") return null;
+  // Tandheelkunde – Biostatistiek krijgt een eigen weergave (vakken/thk-biostatistiek)
+  if (spec.type === "thkbs") return null;
   if (spec.type === "onco") return maakOncoVraag(spec, opt);
   if (spec.type === "biostat") return maakBiostatVraag(spec, opt);
   if (spec.type === "adem") return maakAdemVraag(spec, opt);
