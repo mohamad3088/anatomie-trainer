@@ -23,6 +23,9 @@ Nieuwe vraagtypes `serie`, `bespreek`, `stelling`, `beschrijving` (kaarten met `
 - Open antwoorden beoordelen met Claude vereist `ANTHROPIC_API_KEY` in `.env.local` (alleen dev).
 - Zie `TE_CONTROLEREN.md` voor feiten die je tegen de bron moet nakijken.
 
+### Preventieve mondzorg (tandheelkunde, fase 2: skelet, 17/12/2026, tak `mondzorg`)
+- Geregistreerd als vak `mondzorg` (`/pmz`, jaargroep "Tandheelkunde – 1e bachelor", mint, icoon tandenborstel). Samenvatting via `scripts/pmz/extract_samenvatting.py` (392 secties, 33 figuren, woordcontrole). Pagina's: Start met aftelling, Lezen, Grote lijn, lege Sessie. Nog geen vragen (fase 3–10 van de prompt volgen).
+
 ## Beslissingen
 - Dubbele structuren tussen hoofdstukken worden bij het seeden overgeslagen (alias in `common.py`); verwijzingen tussen hoofdstukken zijn toegelaten.
 - Histologie-hoofdstukken heten `Hist1, Hist3…Hist9` (`vak: "histologie"`).

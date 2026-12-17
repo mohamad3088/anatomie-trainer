@@ -4,7 +4,7 @@ import {
   ChartSpline, Check, ChevronRight, ChevronsUpDown, CirclePlay, ClipboardCheck, Dna, Ellipsis, Eraser, Eye, Flag, FlaskConical, GitFork, Globe,
   GraduationCap, Grid3x3, HeartPulse, Highlighter, History, Hospital, House, Info, Layers, Lightbulb, ListTree, Lock, Map as Kaart, MessageSquareText, Microscope, Moon, Network,
   Newspaper, Pencil, PenLine, Ribbon, Route, Scale, ScanSearch, Search, Settings, Shuffle, SlidersHorizontal, Soup, Star, Stethoscope, Sun, Table2, Target,
-  TestTubes, Timer, TriangleAlert, Wind, Workflow, X, ChevronUp, ChevronDown, GripVertical, Pill,
+  TestTubes, Timer, TriangleAlert, Wind, Workflow, X, ChevronUp, ChevronDown, GripVertical, Pill, Toothbrush,
   Skull, Crosshair, ListOrdered, Puzzle, Image, Spline, Waypoints, Shapes, Split, ArrowLeftRight, Repeat, Sparkles, Sigma, Leaf,
   createLucideIcon,
 } from "lucide-react";
@@ -19,7 +19,7 @@ const ICONEN = {
   ChartSpline, Check, ChevronRight, ChevronsUpDown, CirclePlay, ClipboardCheck, Dna, Ellipsis, Eraser, Eye, Flag, FlaskConical, GitFork, Globe,
   GraduationCap, Grid3x3, HeartPulse, Highlighter, History, Hospital, House, Info, Layers, Lightbulb, ListTree, Lock, Kaart, MessageSquareText, Microscope, Moon, Network,
   Newspaper, Pencil, PenLine, Ribbon, Route, Scale, ScanSearch, Search, Settings, Shuffle, SlidersHorizontal, Soup, Star, Stethoscope, Sun, Table2, Target,
-  TestTubes, Timer, TriangleAlert, Wind, Workflow, X, ChevronUp, ChevronDown, GripVertical, Pill,
+  TestTubes, Timer, TriangleAlert, Wind, Workflow, X, ChevronUp, ChevronDown, GripVertical, Pill, Toothbrush,
   Skull, Crosshair, ListOrdered, Puzzle, Image, Spline, Waypoints, Shapes, Split, ArrowLeftRight, Repeat, Sparkles, Sigma, Leaf,
   Tand,
 } as const;

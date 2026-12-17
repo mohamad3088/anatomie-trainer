@@ -319,6 +319,14 @@ export const VAKKEN: VakInfo[] = [
       rapport("/thk-bio/rapport"),
     ],
   },
+  {
+    id: "mondzorg", naam: "Preventieve mondzorg", kort: "PMZ", icon: "Toothbrush", basis: "/pmz", sessie: "/pmz/sessie", opleiding: "tandheelkunde", jaar: "1e bachelor",
+    uitleg: "Biofilm, fluoride, voeding en het individuele zorgplan",
+    paginas: [
+      start("/pmz"),
+      lezen("/pmz"), groteLijn("/pmz"),
+    ],
+  },
 ];
 
 export const JAREN = ["1e bachelor", "2e bachelor", "3e bachelor"];

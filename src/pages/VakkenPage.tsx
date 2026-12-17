@@ -237,6 +237,25 @@ function useNefro(): Stand {
   }, [klaar, instKlaar, kaarten, inst]);
 }
 
+/** Preventieve mondzorg (fase 2, skelet): nog geen vragen; gestart = gelezen secties, met aftelling naar het examen. */
+function useMondzorg(): Stand {
+  const [data, setData] = useState<{ gelezen: number; totaal: number; examendatum: string } | null>(null);
+  useEffect(() => {
+    // dynamisch: de samenvatting van dit vak blijft zo uit de hoofdbundel van deze pagina
+    void Promise.all([import("../vakken/mondzorg/inhoud"), db.kv.get("pmz:gelezen"), db.kv.get("pmz:instellingen")]).then(([i, g, inst]) => {
+      const secties = i.LEERSTOF.flatMap((h) => h.secties.map((s) => s.id));
+      const gelezen = (g?.value ?? {}) as Record<string, { gelezen?: number }>;
+      setData({ gelezen: secties.filter((id) => gelezen[id]?.gelezen).length, totaal: secties.length, examendatum: (inst?.value as { examendatum?: string } | undefined)?.examendatum || i.EXAMEN.datum });
+    });
+  }, []);
+  return useMemo(() => {
+    if (!data) return null;
+    const [y, m, d] = data.examendatum.split("-").map(Number);
+    const dagen = Math.max(0, Math.ceil((new Date(y, m - 1, d).getTime() - Date.now()) / 86_400_000));
+    return { vandaag: 0, gestart: data.gelezen, totaal: data.totaal, dagen };
+  }, [data]);
+}
+
 /** Anatomie II heeft alleen flashcards: geen dagelijkse sessie en geen examendatum. */
 function useAnatomie2(): Stand {
   const [ids, setIds] = useState<string[] | null>(null);
@@ -272,7 +291,7 @@ function useThkBiostat(): Stand {
 }
 
 /** Een nieuw vak moet hier zijn stand aanleveren; TypeScript dwingt dat af. */
-const STAND: Record<Vak, () => Stand> = { anatomie: useAnatomie, anatomie2: useAnatomie2, biochemie: useBio, celbiologie: useCel, histologie: useHisto, psychologie: usePsy, nefro: useNefro, adem: useAdem, biostatistiek: useBiostat, oncologie: useOnco, epidemiologie: useEpi, zorgtraject: useZorg, spijs: useSpijs, "thk-biostatistiek": useThkBiostat, "ontleedkunde-thk": useThk, "biologie-thk": useThkBio, morfologie: useMorf };
+const STAND: Record<Vak, () => Stand> = { anatomie: useAnatomie, anatomie2: useAnatomie2, biochemie: useBio, celbiologie: useCel, histologie: useHisto, psychologie: usePsy, nefro: useNefro, adem: useAdem, biostatistiek: useBiostat, oncologie: useOnco, epidemiologie: useEpi, zorgtraject: useZorg, spijs: useSpijs, "thk-biostatistiek": useThkBiostat, "ontleedkunde-thk": useThk, "biologie-thk": useThkBio, morfologie: useMorf, mondzorg: useMondzorg };
 
 function VakKaart({ vak }: { vak: VakInfo }) {
   const useStand = STAND[vak.id];

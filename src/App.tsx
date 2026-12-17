@@ -192,6 +192,12 @@ const ThkBioOefenen = lazy(() => import("./vakken/biologie-thk/paginas/Oefenen")
 const ThkBioOud = lazy(() => import("./vakken/biologie-thk/paginas/Oud"));
 const ThkBioBegrippen = lazy(() => import("./vakken/biologie-thk/paginas/Begrippen"));
 const ThkBioWatAls = lazy(() => import("./vakken/biologie-thk/paginas/WatAls"));
+// Preventieve mondzorg (tandheelkunde) wordt pas geladen als je het vak opent
+const PmzStart = lazy(() => import("./vakken/mondzorg/paginas/Start"));
+const PmzSessie = lazy(() => import("./vakken/mondzorg/paginas/Sessie"));
+const PmzInhoud = lazy(() => import("./vakken/mondzorg/paginas/Lezen").then((m) => ({ default: m.Inhoudstafel })));
+const PmzLeesSectie = lazy(() => import("./vakken/mondzorg/paginas/Lezen").then((m) => ({ default: m.LeesSectie })));
+const PmzGroteLijn = lazy(() => import("./vakken/mondzorg/paginas/Lezen").then((m) => ({ default: m.GroteLijn })));
 import OudExamenAnalysePage from "./pages/OudExamenAnalysePage";
 import LoginPage from "./pages/LoginPage";
 
@@ -359,6 +365,11 @@ export default function App() {
           <Route path="/thk-bio/examen" element={epi(<ThkBioBinnenkort titel="Proefexamen" wat="20 meerkeuzevragen in 45 minuten met giscorrectie, samengesteld volgens de oude examens (verdeling en vorm zijn een schatting)." />)} />
           <Route path="/thk-bio/oud" element={epi(<ThkBioOud />)} />
           <Route path="/thk-bio/rapport" element={epi(<ThkBioBinnenkort titel="Rapport" wat="Je sterke en zwakke punten per hoofdstuk en per soort vraag, zodra je vragen beantwoordt." />)} />
+          <Route path="/pmz" element={epi(<PmzStart />)} />
+          <Route path="/pmz/sessie" element={epi(<PmzSessie />)} />
+          <Route path="/pmz/lezen" element={epi(<PmzInhoud />)} />
+          <Route path="/pmz/lezen/:sectie" element={epi(<PmzLeesSectie />)} />
+          <Route path="/pmz/grote-lijn" element={epi(<PmzGroteLijn />)} />
           <Route path="/onco" element={<OncoStart />} />
           <Route path="/onco/sessie" element={<OncoSessie />} />
           <Route path="/onco/lezen" element={<OncoInhoud />} />
