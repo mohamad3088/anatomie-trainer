@@ -134,6 +134,7 @@ main > * { animation: opkomen .32s cubic-bezier(.2, .7, .2, 1) both; }
 [data-vak="spijs"] { --vak: #b45309; --vak-licht: #f2a65a; }
 /* tandheelkunde */
 [data-vak="thk-biostatistiek"] { --vak: #1d6fb8; --vak-licht: #7cc0f5; }
+[data-vak="ontleedkunde-thk"] { --vak: #0f766e; --vak-licht: #5eead4; }
 
 /* ---------- Blikvanger (dagelijkse sessie): lichtblauw in de lichte modus, zwart met blauwe gloed in de donkere ---------- */
 .hero {

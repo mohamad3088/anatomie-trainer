@@ -46,6 +46,11 @@ function Regel({ to, icon, end, children }: { to: string; icon: IcoonNaam; end?:
   return <NavLink to={to} end={end} className="zijbalk-regel"><Icoon naam={icon} size={17} />{children}</NavLink>;
 }
 
+/** "Oud examen analyse" bestaat alleen voor geneeskundevakken: niet tonen als tandheelkunde gekozen is. */
+function AnalyseRegel() {
+  return useOpleiding() === "geneeskunde" ? <Regel to="/analyse" icon="History">Oud examen analyse</Regel> : null;
+}
+
 /** De vakken die je volgt binnen je opleiding (en het vak dat open staat, ook van de andere opleiding), gegroepeerd per jaar. */
 function VakkenLijst({ vak, klik }: { vak: Vak | null; klik?: () => void }) {
   const { inst } = useApp();
@@ -104,7 +109,7 @@ export function Zijbalk({ vak }: { vak: Vak | null }) {
       </Link>
       <nav className="flex-1 space-y-0.5 overflow-y-auto px-3 pb-4">
         <Regel to="/" icon="House" end>Mijn vakken</Regel>
-        <Regel to="/analyse" icon="History">Oud examen analyse</Regel>
+        <AnalyseRegel />
         <Regel to="/zoek" icon="Search">Zoeken</Regel>
 
         {huidig ? (
@@ -224,7 +229,7 @@ export function Gsmbalken({ vak }: { vak: Vak | null }) {
           <VakkenLijst vak={vak} klik={sluit} />
           <p className="zijbalk-kop">Meer</p>
           <div onClick={sluit}>
-            <Regel to="/analyse" icon="History">Oud examen analyse</Regel>
+            <AnalyseRegel />
             <Regel to="/zoek" icon="Search">Zoeken</Regel>
             <Regel to="/instellingen" icon="Settings">Instellingen en back-up</Regel>
           </div>
@@ -236,7 +241,7 @@ export function Gsmbalken({ vak }: { vak: Vak | null }) {
           <p className="zijbalk-kop">Algemeen</p>
           <div onClick={sluit}>
             <Regel to="/zoek" icon="Search">Zoeken</Regel>
-            <Regel to="/analyse" icon="History">Oud examen analyse</Regel>
+            <AnalyseRegel />
             <Regel to="/instellingen" icon="Settings">Instellingen en back-up</Regel>
           </div>
         </Blad>

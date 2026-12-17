@@ -40,7 +40,7 @@ export type VakInfo = {
   /** startpagina van het vak */
   basis: string;
   uitleg: string;
-  /** alleen vermeld voor vakken buiten de eerste bachelor */
+  /** alleen vermeld voor vakken buiten de eerste bachelor geneeskunde; een waarde uit JAREN */
   jaar?: string;
   /** weglaten = geneeskunde */
   opleiding?: Opleiding;
@@ -262,6 +262,27 @@ export const VAKKEN: VakInfo[] = [
       // rapport("/thk/biostat/rapport"),
       // { to: "/thk/biostat/info", label: "Bronnen", icon: "Info", groep: "voortgang" },
       { to: "/thk/biostat/examenkaart", label: "Examenkaart", icon: "ClipboardCheck", groep: "examen" },
+    ],
+  },
+  {
+    id: "ontleedkunde-thk", naam: "Ontleedkunde", kort: "Ontleedkunde", icon: "Skull", basis: "/thk-ontleed", sessie: "/thk-ontleed/sessie", opleiding: "tandheelkunde", jaar: "1e bachelor",
+    uitleg: "Osteologie, spieren, vaten en zenuwen: relaties en benoemen",
+    paginas: [
+      start("/thk-ontleed"),
+      lezen("/thk-ontleed"), groteLijn("/thk-ontleed"),
+      { to: "/thk-ontleed/structuren", label: "Structuren", icon: "ListTree", groep: "leren" },
+      oefenen("/thk-ontleed/oefenen"),
+      { to: "/thk-ontleed/flashcards", label: "Flashcards", icon: "Layers", groep: "oefenen" },
+      { to: "/thk-ontleed/benoemen", label: "Benoem op beeld", icon: "Image", groep: "oefenen" },
+      { to: "/thk-ontleed/foramina", label: "Foramenkaart", icon: "Crosshair", groep: "oefenen" },
+      { to: "/thk-ontleed/routes", label: "Routepuzzels", icon: "Waypoints", groep: "oefenen" },
+      { to: "/thk-ontleed/innervatie", label: "Innervatie sorteren", icon: "Split", groep: "oefenen" },
+      { to: "/thk-ontleed/spierlogica", label: "Spierlogica", icon: "BicepsFlexed", groep: "oefenen" },
+      { to: "/thk-ontleed/detective", label: "Wervel- en botdetective", icon: "Bone", groep: "oefenen" },
+      { to: "/thk-ontleed/strikvragen", label: "Strikvragen", icon: "TriangleAlert", groep: "oefenen" },
+      examen("/thk-ontleed/examen"),
+      { to: "/thk-ontleed/oud", label: "Oude examenvragen", icon: "Archive", groep: "examen" },
+      rapport("/thk-ontleed/rapport"),
     ],
   },
 ];

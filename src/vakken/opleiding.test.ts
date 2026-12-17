@@ -12,7 +12,11 @@ describe('opleidingen (geneeskunde / tandheelkunde)', () => {
       expect(opleidingVan(v), id).toBe('geneeskunde')
       expect(jaarLabel(v), id).toBe(v.jaar ?? '1e bachelor')
     }
-    expect(VAKKEN.find((v) => v.id === 'thk-biostatistiek') && opleidingVan(VAKKEN.find((v) => v.id === 'thk-biostatistiek')!)).toBe('tandheelkunde')
+    for (const id of ['thk-biostatistiek', 'ontleedkunde-thk']) {
+      const v = VAKKEN.find((x) => x.id === id)!
+      expect(opleidingVan(v), id).toBe('tandheelkunde')
+      expect(jaarLabel(v), id).toBe('Tandheelkunde · 1e bachelor')
+    }
   })
   it('herkent de twee compat-jaarteksten van andere chats', () => {
     for (const jaar of ['1e bachelor THK', 'Tandheelkunde – 1e bachelor']) {

@@ -1,0 +1,4226 @@
+{
+  "hoofdstuk": "H4",
+  "entiteiten": [
+    {
+      "id": "n-facialis",
+      "naam": "n. facialis",
+      "synoniemen": [
+        "nervus facialis",
+        "VII"
+      ],
+      "soort": "zenuw",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H4",
+      "bron": "H4 › Het principe",
+      "buitenExamen": false
+    },
+    {
+      "id": "n-trigeminus",
+      "naam": "n. trigeminus",
+      "synoniemen": [
+        "nervus trigeminus",
+        "V"
+      ],
+      "soort": "zenuw",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H4",
+      "bron": "H4 › Het principe",
+      "buitenExamen": false
+    },
+    {
+      "id": "n-mandibularis",
+      "naam": "n. mandibularis",
+      "synoniemen": [
+        "nervus mandibularis",
+        "V3"
+      ],
+      "soort": "zenuw",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H4",
+      "bron": "H4 › Het principe",
+      "buitenExamen": false
+    },
+    {
+      "id": "n-buccalis",
+      "naam": "n. buccalis",
+      "synoniemen": [
+        "nervus buccalis"
+      ],
+      "soort": "zenuw",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H4",
+      "bron": "H4 › Het principe",
+      "buitenExamen": false
+    },
+    {
+      "id": "n-oculomotorius",
+      "naam": "n. oculomotorius",
+      "synoniemen": [
+        "nervus oculomotorius",
+        "III"
+      ],
+      "soort": "zenuw",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H4",
+      "bron": "H4 › Spieren rond het oog",
+      "buitenExamen": false
+    },
+    {
+      "id": "n-ramus-colli",
+      "naam": "r. colli",
+      "synoniemen": [
+        "ramus colli (n. facialis)"
+      ],
+      "soort": "zenuw",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H4",
+      "bron": "H4 › M. platysma",
+      "buitenExamen": false
+    },
+    {
+      "id": "n-plexus-cervicalis",
+      "naam": "plexus cervicalis",
+      "synoniemen": [],
+      "soort": "zenuw",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H4",
+      "bron": "H4 › De infrahyoïdale spieren",
+      "buitenExamen": false
+    },
+    {
+      "id": "n-ansa-cervicalis",
+      "naam": "ansa cervicalis",
+      "synoniemen": [],
+      "soort": "zenuw",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H4",
+      "bron": "H4 › De infrahyoïdale spieren",
+      "buitenExamen": false
+    },
+    {
+      "id": "n-c1",
+      "naam": "C1",
+      "synoniemen": [],
+      "soort": "zenuw",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H4",
+      "bron": "H4 › De infrahyoïdale spieren",
+      "buitenExamen": false
+    },
+    {
+      "id": "n-accessorius",
+      "naam": "n. accessorius",
+      "synoniemen": [
+        "nervus accessorius",
+        "XI"
+      ],
+      "soort": "zenuw",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H4",
+      "bron": "H4 › M. sternocleidomastoideus",
+      "buitenExamen": false
+    },
+    {
+      "id": "n-suboccipitalis",
+      "naam": "n. suboccipitalis",
+      "synoniemen": [
+        "nervus suboccipitalis"
+      ],
+      "soort": "zenuw",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H4",
+      "bron": "H4 › De suboccipitale spieren",
+      "buitenExamen": false
+    },
+    {
+      "id": "n-dorsale-takken-cervicale-zenuwen",
+      "naam": "dorsale takken van de cervicale zenuwen",
+      "synoniemen": [],
+      "soort": "zenuw",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H4",
+      "bron": "H4 › M. semispinalis capitis",
+      "buitenExamen": false
+    },
+    {
+      "id": "bot-os-occipitale",
+      "naam": "os occipitale",
+      "synoniemen": [],
+      "soort": "bot",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H4",
+      "bron": "H4 › Spieren van het schedeldak en de wenkbrauwen",
+      "buitenExamen": false
+    },
+    {
+      "id": "bot-os-frontale",
+      "naam": "os frontale",
+      "synoniemen": [],
+      "soort": "bot",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H4",
+      "bron": "H4 › Spieren van het schedeldak en de wenkbrauwen",
+      "buitenExamen": false
+    },
+    {
+      "id": "bot-os-nasale",
+      "naam": "os nasale",
+      "synoniemen": [],
+      "soort": "bot",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H4",
+      "bron": "H4 › Spieren van het schedeldak en de wenkbrauwen",
+      "buitenExamen": false
+    },
+    {
+      "id": "bot-maxilla",
+      "naam": "maxilla",
+      "synoniemen": [
+        "bovenkaak"
+      ],
+      "soort": "bot",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H4",
+      "bron": "H4 › Spieren rond het oog",
+      "buitenExamen": false
+    },
+    {
+      "id": "bot-mandibula",
+      "naam": "mandibula",
+      "synoniemen": [
+        "onderkaak"
+      ],
+      "soort": "bot",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H4",
+      "bron": "H4 › Spieren van de mond",
+      "buitenExamen": false
+    },
+    {
+      "id": "bot-os-zygomaticum",
+      "naam": "os zygomaticum",
+      "synoniemen": [],
+      "soort": "bot",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H4",
+      "bron": "H4 › Spieren van de mond",
+      "buitenExamen": false
+    },
+    {
+      "id": "bot-os-hyoideum",
+      "naam": "os hyoideum",
+      "synoniemen": [
+        "hyoïd",
+        "tongbeen"
+      ],
+      "soort": "bot",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H4",
+      "bron": "H4 › De infrahyoïdale spieren",
+      "buitenExamen": false
+    },
+    {
+      "id": "bot-clavicula",
+      "naam": "clavicula",
+      "synoniemen": [
+        "sleutelbeen"
+      ],
+      "soort": "bot",
+      "regio": "lichaam",
+      "hoofdstuk": "H4",
+      "bron": "H4 › De infrahyoïdale spieren",
+      "buitenExamen": false
+    },
+    {
+      "id": "bot-sternum",
+      "naam": "sternum",
+      "synoniemen": [
+        "borstbeen"
+      ],
+      "soort": "bot",
+      "regio": "lichaam",
+      "hoofdstuk": "H4",
+      "bron": "H4 › De infrahyoïdale spieren",
+      "buitenExamen": false
+    },
+    {
+      "id": "bot-scapula",
+      "naam": "scapula",
+      "synoniemen": [
+        "schouderblad"
+      ],
+      "soort": "bot",
+      "regio": "lichaam",
+      "hoofdstuk": "H4",
+      "bron": "H4 › De infrahyoïdale spieren",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-linea-nuchalis-suprema",
+      "naam": "linea nuchalis suprema",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H4",
+      "bron": "H4 › Spieren van het schedeldak en de wenkbrauwen",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-processus-mastoideus",
+      "naam": "processus mastoideus",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H4",
+      "bron": "H4 › Spieren van het schedeldak en de wenkbrauwen",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-pars-nasalis-ossis-frontalis",
+      "naam": "pars nasalis ossis frontalis",
+      "synoniemen": [
+        "pars nasalis van het os frontale"
+      ],
+      "soort": "botonderdeel",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H4",
+      "bron": "H4 › Spieren van het schedeldak en de wenkbrauwen",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-processus-frontalis-maxillae",
+      "naam": "processus frontalis maxillae",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H4",
+      "bron": "H4 › Spieren rond het oog",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-processus-alveolaris-maxillae",
+      "naam": "processus alveolaris (maxilla)",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H4",
+      "bron": "H4 › Spieren van de mond",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-processus-alveolaris-mandibulae",
+      "naam": "processus alveolaris (mandibula)",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H4",
+      "bron": "H4 › Spieren van de mond",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-tuber-maxillae",
+      "naam": "tuber maxillae",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H4",
+      "bron": "H4 › Spieren van de mond",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-linea-mylohyoidea",
+      "naam": "linea mylohyoidea",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H4",
+      "bron": "H4 › Spieren van de mond",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-fossa-canina",
+      "naam": "fossa canina",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H4",
+      "bron": "H4 › Spieren van de mond",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-linea-obliqua-mandibulae",
+      "naam": "linea obliqua (mandibula)",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H4",
+      "bron": "H4 › Spieren van de mond",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-manubrium-sterni",
+      "naam": "manubrium sterni",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H4",
+      "bron": "H4 › De infrahyoïdale spieren",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-corpus-ossis-hyoidei",
+      "naam": "corpus ossis hyoidei",
+      "synoniemen": [
+        "corpus van het hyoïd",
+        "corpus hyoidei"
+      ],
+      "soort": "botonderdeel",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H4",
+      "bron": "H4 › De infrahyoïdale spieren",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-cornu-majus-ossis-hyoidei",
+      "naam": "cornu majus (os hyoideum)",
+      "synoniemen": [
+        "cornu majus"
+      ],
+      "soort": "botonderdeel",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H4",
+      "bron": "H4 › De infrahyoïdale spieren",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-incisura-scapulae",
+      "naam": "incisura scapulae",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H4",
+      "bron": "H4 › De infrahyoïdale spieren",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-pars-basilaris-ossis-occipitalis",
+      "naam": "pars basilaris ossis occipitalis",
+      "synoniemen": [
+        "pars basilaris van het os occipitale"
+      ],
+      "soort": "botonderdeel",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H4",
+      "bron": "H4 › M. longus colli en m. longus capitis",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-linea-nuchae-superior",
+      "naam": "linea nuchae superior",
+      "synoniemen": [
+        "linea nuchalis superior"
+      ],
+      "soort": "botonderdeel",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H4",
+      "bron": "H4 › M. sternocleidomastoideus",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-linea-nuchae-inferior",
+      "naam": "linea nuchae inferior",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H4",
+      "bron": "H4 › De suboccipitale spieren",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-protuberantia-occipitalis-externa",
+      "naam": "protuberantia occipitalis externa",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H4",
+      "bron": "H4 › De nekspieren",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-acromion",
+      "naam": "acromion",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H4",
+      "bron": "H4 › M. trapezius",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-spina-scapulae",
+      "naam": "spina scapulae",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H4",
+      "bron": "H4 › M. trapezius",
+      "buitenExamen": false
+    },
+    {
+      "id": "r-galea-aponeurotica",
+      "naam": "galea aponeurotica",
+      "synoniemen": [
+        "peesplaat"
+      ],
+      "soort": "regio",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H4",
+      "bron": "H4 › Spieren van het schedeldak en de wenkbrauwen",
+      "buitenExamen": false
+    },
+    {
+      "id": "r-modiolus",
+      "naam": "modiolus",
+      "synoniemen": [
+        "peesknoop naast de mondhoek"
+      ],
+      "soort": "regio",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H4",
+      "bron": "H4 › Spieren van de mond",
+      "buitenExamen": false
+    },
+    {
+      "id": "r-raphe-pterygomandibularis",
+      "naam": "raphe pterygomandibularis",
+      "synoniemen": [],
+      "soort": "regio",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H4",
+      "bron": "H4 › Spieren van de mond",
+      "buitenExamen": false
+    },
+    {
+      "id": "r-cartilago-thyroidea",
+      "naam": "cartilago thyroidea",
+      "synoniemen": [
+        "schildkraakbeen"
+      ],
+      "soort": "regio",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H4",
+      "bron": "H4 › De infrahyoïdale spieren",
+      "buitenExamen": false
+    },
+    {
+      "id": "r-linea-obliqua-cartilaginis-thyroideae",
+      "naam": "linea obliqua (cartilago thyroidea)",
+      "synoniemen": [
+        "linea obliqua van het schildkraakbeen"
+      ],
+      "soort": "regio",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H4",
+      "bron": "H4 › De infrahyoïdale spieren",
+      "buitenExamen": false
+    },
+    {
+      "id": "r-ligamentum-nuchae",
+      "naam": "ligamentum nuchae",
+      "synoniemen": [],
+      "soort": "regio",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H4",
+      "bron": "H4 › De nekspieren",
+      "buitenExamen": false
+    },
+    {
+      "id": "m-epicranius",
+      "naam": "m. epicranius",
+      "synoniemen": [
+        "musculus epicranius"
+      ],
+      "soort": "spier",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H4",
+      "bron": "H4 › Spieren van het schedeldak en de wenkbrauwen",
+      "buitenExamen": false
+    },
+    {
+      "id": "m-occipitofrontalis",
+      "naam": "m. occipitofrontalis",
+      "synoniemen": [
+        "musculus occipitofrontalis"
+      ],
+      "soort": "spier",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H4",
+      "bron": "H4 › Spieren van het schedeldak en de wenkbrauwen",
+      "buitenExamen": false
+    },
+    {
+      "id": "m-temporoparietalis",
+      "naam": "m. temporoparietalis",
+      "synoniemen": [
+        "musculus temporoparietalis"
+      ],
+      "soort": "spier",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H4",
+      "bron": "H4 › Spieren van het oor",
+      "buitenExamen": false
+    },
+    {
+      "id": "m-occipitofrontalis-venter-occipitalis",
+      "naam": "m. occipitofrontalis venter occipitalis",
+      "synoniemen": [],
+      "soort": "spier",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H4",
+      "bron": "H4 › Spieren van het schedeldak en de wenkbrauwen",
+      "buitenExamen": false
+    },
+    {
+      "id": "m-occipitofrontalis-venter-frontalis",
+      "naam": "m. occipitofrontalis venter frontalis",
+      "synoniemen": [],
+      "soort": "spier",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H4",
+      "bron": "H4 › Spieren van het schedeldak en de wenkbrauwen",
+      "buitenExamen": false
+    },
+    {
+      "id": "m-corrugator-supercilii",
+      "naam": "m. corrugator supercilii",
+      "synoniemen": [
+        "musculus corrugator supercilii"
+      ],
+      "soort": "spier",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H4",
+      "bron": "H4 › Spieren van het schedeldak en de wenkbrauwen",
+      "buitenExamen": false
+    },
+    {
+      "id": "m-depressor-supercilii",
+      "naam": "m. depressor supercilii",
+      "synoniemen": [
+        "musculus depressor supercilii"
+      ],
+      "soort": "spier",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H4",
+      "bron": "H4 › Spieren van het schedeldak en de wenkbrauwen",
+      "buitenExamen": false
+    },
+    {
+      "id": "m-procerus",
+      "naam": "m. procerus",
+      "synoniemen": [
+        "musculus procerus"
+      ],
+      "soort": "spier",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H4",
+      "bron": "H4 › Spieren van het schedeldak en de wenkbrauwen",
+      "buitenExamen": false
+    },
+    {
+      "id": "m-orbicularis-oculi",
+      "naam": "m. orbicularis oculi",
+      "synoniemen": [
+        "musculus orbicularis oculi"
+      ],
+      "soort": "spier",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H4",
+      "bron": "H4 › Spieren rond het oog",
+      "buitenExamen": false
+    },
+    {
+      "id": "m-orbicularis-oculi-pars-orbitalis",
+      "naam": "m. orbicularis oculi pars orbitalis",
+      "synoniemen": [],
+      "soort": "spier",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H4",
+      "bron": "H4 › Spieren rond het oog",
+      "buitenExamen": false
+    },
+    {
+      "id": "m-orbicularis-oculi-pars-palpebralis",
+      "naam": "m. orbicularis oculi pars palpebralis",
+      "synoniemen": [],
+      "soort": "spier",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H4",
+      "bron": "H4 › Spieren rond het oog",
+      "buitenExamen": false
+    },
+    {
+      "id": "m-orbicularis-oculi-pars-lacrimalis",
+      "naam": "m. orbicularis oculi pars lacrimalis",
+      "synoniemen": [
+        "spier van Horner"
+      ],
+      "soort": "spier",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H4",
+      "bron": "H4 › Spieren rond het oog",
+      "buitenExamen": false
+    },
+    {
+      "id": "m-levator-palpebrae-superioris",
+      "naam": "m. levator palpebrae superioris",
+      "synoniemen": [
+        "musculus levator palpebrae superioris"
+      ],
+      "soort": "spier",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H4",
+      "bron": "H4 › Spieren rond het oog",
+      "buitenExamen": false
+    },
+    {
+      "id": "m-nasalis",
+      "naam": "m. nasalis",
+      "synoniemen": [
+        "musculus nasalis"
+      ],
+      "soort": "spier",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H4",
+      "bron": "H4 › Spieren van de neus",
+      "buitenExamen": false
+    },
+    {
+      "id": "m-levator-labii-superioris-alaeque-nasi",
+      "naam": "m. levator labii superioris alaeque nasi",
+      "synoniemen": [
+        "musculus levator labii superioris alaeque nasi"
+      ],
+      "soort": "spier",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H4",
+      "bron": "H4 › Spieren van de neus",
+      "buitenExamen": false
+    },
+    {
+      "id": "m-orbicularis-oris",
+      "naam": "m. orbicularis oris",
+      "synoniemen": [
+        "musculus orbicularis oris",
+        "kringspier van de lippen"
+      ],
+      "soort": "spier",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H4",
+      "bron": "H4 › Spieren van de mond",
+      "buitenExamen": false
+    },
+    {
+      "id": "m-buccinator",
+      "naam": "m. buccinator",
+      "synoniemen": [
+        "musculus buccinator",
+        "trompetterspier"
+      ],
+      "soort": "spier",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H4",
+      "bron": "H4 › Spieren van de mond",
+      "buitenExamen": false
+    },
+    {
+      "id": "m-constrictor-pharyngis-superior",
+      "naam": "m. constrictor pharyngis superior",
+      "synoniemen": [
+        "musculus constrictor pharyngis superior"
+      ],
+      "soort": "spier",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H4",
+      "bron": "H4 › Spieren van de mond",
+      "buitenExamen": false
+    },
+    {
+      "id": "m-zygomaticus-major",
+      "naam": "m. zygomaticus major",
+      "synoniemen": [
+        "musculus zygomaticus major",
+        "grote jukbeenspier"
+      ],
+      "soort": "spier",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H4",
+      "bron": "H4 › Spieren van de mond",
+      "buitenExamen": false
+    },
+    {
+      "id": "m-zygomaticus-minor",
+      "naam": "m. zygomaticus minor",
+      "synoniemen": [
+        "musculus zygomaticus minor",
+        "kleine jukbeenspier"
+      ],
+      "soort": "spier",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H4",
+      "bron": "H4 › Spieren van de mond",
+      "buitenExamen": false
+    },
+    {
+      "id": "m-levator-labii-superioris",
+      "naam": "m. levator labii superioris",
+      "synoniemen": [
+        "musculus levator labii superioris"
+      ],
+      "soort": "spier",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H4",
+      "bron": "H4 › Spieren van de mond",
+      "buitenExamen": false
+    },
+    {
+      "id": "m-levator-anguli-oris",
+      "naam": "m. levator anguli oris",
+      "synoniemen": [
+        "musculus levator anguli oris"
+      ],
+      "soort": "spier",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H4",
+      "bron": "H4 › Spieren van de mond",
+      "buitenExamen": false
+    },
+    {
+      "id": "m-risorius",
+      "naam": "m. risorius",
+      "synoniemen": [
+        "musculus risorius",
+        "lachspier"
+      ],
+      "soort": "spier",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H4",
+      "bron": "H4 › Spieren van de mond",
+      "buitenExamen": false
+    },
+    {
+      "id": "m-depressor-anguli-oris",
+      "naam": "m. depressor anguli oris",
+      "synoniemen": [
+        "musculus depressor anguli oris"
+      ],
+      "soort": "spier",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H4",
+      "bron": "H4 › Spieren van de mond",
+      "buitenExamen": false
+    },
+    {
+      "id": "m-depressor-labii-inferioris",
+      "naam": "m. depressor labii inferioris",
+      "synoniemen": [
+        "musculus depressor labii inferioris"
+      ],
+      "soort": "spier",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H4",
+      "bron": "H4 › Spieren van de mond",
+      "buitenExamen": false
+    },
+    {
+      "id": "m-mentalis",
+      "naam": "m. mentalis",
+      "synoniemen": [
+        "musculus mentalis",
+        "kinspier"
+      ],
+      "soort": "spier",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H4",
+      "bron": "H4 › Spieren van de mond",
+      "buitenExamen": false
+    },
+    {
+      "id": "m-auricularis-superior",
+      "naam": "m. auricularis superior",
+      "synoniemen": [
+        "musculus auricularis superior"
+      ],
+      "soort": "spier",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H4",
+      "bron": "H4 › Spieren van het oor",
+      "buitenExamen": false
+    },
+    {
+      "id": "m-auricularis-anterior",
+      "naam": "m. auricularis anterior",
+      "synoniemen": [
+        "musculus auricularis anterior"
+      ],
+      "soort": "spier",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H4",
+      "bron": "H4 › Spieren van het oor",
+      "buitenExamen": false
+    },
+    {
+      "id": "m-auricularis-posterior",
+      "naam": "m. auricularis posterior",
+      "synoniemen": [
+        "musculus auricularis posterior"
+      ],
+      "soort": "spier",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H4",
+      "bron": "H4 › Spieren van het oor",
+      "buitenExamen": false
+    },
+    {
+      "id": "m-platysma",
+      "naam": "m. platysma",
+      "synoniemen": [
+        "musculus platysma",
+        "platysma"
+      ],
+      "soort": "spier",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H4",
+      "bron": "H4 › M. platysma",
+      "buitenExamen": false
+    },
+    {
+      "id": "m-sternohyoideus",
+      "naam": "m. sternohyoideus",
+      "synoniemen": [
+        "musculus sternohyoideus",
+        "sternocleidohyoideus"
+      ],
+      "soort": "spier",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H4",
+      "bron": "H4 › De infrahyoïdale spieren",
+      "buitenExamen": false
+    },
+    {
+      "id": "m-sternothyroideus",
+      "naam": "m. sternothyroideus",
+      "synoniemen": [
+        "musculus sternothyroideus"
+      ],
+      "soort": "spier",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H4",
+      "bron": "H4 › De infrahyoïdale spieren",
+      "buitenExamen": false
+    },
+    {
+      "id": "m-thyrohyoideus",
+      "naam": "m. thyrohyoideus",
+      "synoniemen": [
+        "musculus thyrohyoideus"
+      ],
+      "soort": "spier",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H4",
+      "bron": "H4 › De infrahyoïdale spieren",
+      "buitenExamen": false
+    },
+    {
+      "id": "m-omohyoideus",
+      "naam": "m. omohyoideus",
+      "synoniemen": [
+        "musculus omohyoideus"
+      ],
+      "soort": "spier",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H4",
+      "bron": "H4 › De infrahyoïdale spieren",
+      "buitenExamen": false
+    },
+    {
+      "id": "m-omohyoideus-venter-inferior",
+      "naam": "m. omohyoideus venter inferior",
+      "synoniemen": [],
+      "soort": "spier",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H4",
+      "bron": "H4 › De infrahyoïdale spieren",
+      "buitenExamen": false
+    },
+    {
+      "id": "m-omohyoideus-venter-superior",
+      "naam": "m. omohyoideus venter superior",
+      "synoniemen": [],
+      "soort": "spier",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H4",
+      "bron": "H4 › De infrahyoïdale spieren",
+      "buitenExamen": false
+    },
+    {
+      "id": "m-longus-colli",
+      "naam": "m. longus colli",
+      "synoniemen": [
+        "musculus longus colli",
+        "m. longus cervicis"
+      ],
+      "soort": "spier",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H4",
+      "bron": "H4 › M. longus colli en m. longus capitis",
+      "buitenExamen": false
+    },
+    {
+      "id": "m-longus-capitis",
+      "naam": "m. longus capitis",
+      "synoniemen": [
+        "musculus longus capitis"
+      ],
+      "soort": "spier",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H4",
+      "bron": "H4 › M. longus colli en m. longus capitis",
+      "buitenExamen": false
+    },
+    {
+      "id": "m-scaleni",
+      "naam": "mm. scaleni",
+      "synoniemen": [
+        "musculi scaleni",
+        "scaleni"
+      ],
+      "soort": "spier",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H4",
+      "bron": "H4 › Mm. scaleni",
+      "buitenExamen": false
+    },
+    {
+      "id": "m-scalenus-anterior",
+      "naam": "m. scalenus anterior",
+      "synoniemen": [
+        "musculus scalenus anterior"
+      ],
+      "soort": "spier",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H4",
+      "bron": "H4 › Mm. scaleni",
+      "buitenExamen": false
+    },
+    {
+      "id": "m-scalenus-medius",
+      "naam": "m. scalenus medius",
+      "synoniemen": [
+        "musculus scalenus medius"
+      ],
+      "soort": "spier",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H4",
+      "bron": "H4 › Mm. scaleni",
+      "buitenExamen": false
+    },
+    {
+      "id": "m-scalenus-posterior",
+      "naam": "m. scalenus posterior",
+      "synoniemen": [
+        "musculus scalenus posterior"
+      ],
+      "soort": "spier",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H4",
+      "bron": "H4 › Mm. scaleni",
+      "buitenExamen": false
+    },
+    {
+      "id": "m-sternocleidomastoideus",
+      "naam": "m. sternocleidomastoideus",
+      "synoniemen": [
+        "musculus sternocleidomastoideus"
+      ],
+      "soort": "spier",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H4",
+      "bron": "H4 › M. sternocleidomastoideus",
+      "buitenExamen": false
+    },
+    {
+      "id": "m-masseter",
+      "naam": "m. masseter",
+      "synoniemen": [
+        "musculus masseter"
+      ],
+      "soort": "spier",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H4",
+      "bron": "H4 › M. platysma",
+      "buitenExamen": false
+    },
+    {
+      "id": "m-rectus-capitis-posterior-minor",
+      "naam": "m. rectus capitis posterior minor",
+      "synoniemen": [
+        "musculus rectus capitis posterior minor"
+      ],
+      "soort": "spier",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H4",
+      "bron": "H4 › De suboccipitale spieren",
+      "buitenExamen": false
+    },
+    {
+      "id": "m-rectus-capitis-posterior-major",
+      "naam": "m. rectus capitis posterior major",
+      "synoniemen": [
+        "musculus rectus capitis posterior major"
+      ],
+      "soort": "spier",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H4",
+      "bron": "H4 › De suboccipitale spieren",
+      "buitenExamen": false
+    },
+    {
+      "id": "m-obliquus-capitis-inferior",
+      "naam": "m. obliquus capitis inferior",
+      "synoniemen": [
+        "musculus obliquus capitis inferior"
+      ],
+      "soort": "spier",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H4",
+      "bron": "H4 › De suboccipitale spieren",
+      "buitenExamen": false
+    },
+    {
+      "id": "m-obliquus-capitis-superior",
+      "naam": "m. obliquus capitis superior",
+      "synoniemen": [
+        "musculus obliquus capitis superior"
+      ],
+      "soort": "spier",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H4",
+      "bron": "H4 › De suboccipitale spieren",
+      "buitenExamen": false
+    },
+    {
+      "id": "m-semispinalis-capitis",
+      "naam": "m. semispinalis capitis",
+      "synoniemen": [
+        "musculus semispinalis capitis"
+      ],
+      "soort": "spier",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H4",
+      "bron": "H4 › M. semispinalis capitis",
+      "buitenExamen": false
+    },
+    {
+      "id": "m-longissimus-capitis",
+      "naam": "m. longissimus capitis",
+      "synoniemen": [
+        "musculus longissimus capitis"
+      ],
+      "soort": "spier",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H4",
+      "bron": "H4 › M. longissimus capitis",
+      "buitenExamen": false
+    },
+    {
+      "id": "m-splenius-capitis",
+      "naam": "m. splenius capitis",
+      "synoniemen": [
+        "musculus splenius capitis"
+      ],
+      "soort": "spier",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H4",
+      "bron": "H4 › M. splenius capitis",
+      "buitenExamen": false
+    },
+    {
+      "id": "m-trapezius",
+      "naam": "m. trapezius",
+      "synoniemen": [
+        "musculus trapezius"
+      ],
+      "soort": "spier",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H4",
+      "bron": "H4 › M. trapezius",
+      "buitenExamen": false
+    }
+  ],
+  "feiten": [
+    {
+      "id": "H4-f001",
+      "subject": "n-mandibularis",
+      "relatie": "tak_van",
+      "object": "n-trigeminus",
+      "bron": "H4 › Het principe",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f002",
+      "subject": "n-buccalis",
+      "relatie": "tak_van",
+      "object": "n-mandibularis",
+      "bron": "H4 › Het principe",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f003",
+      "subject": "n-buccalis",
+      "relatie": "soort_zenuw",
+      "object": "sensorisch",
+      "bron": "H4 › Het principe",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f004",
+      "subject": "n-buccalis",
+      "relatie": "gevoel_van",
+      "object": "wangslijmvlies en -huid",
+      "bron": "H4 › Het principe",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f005",
+      "subject": "n-ramus-colli",
+      "relatie": "tak_van",
+      "object": "n-facialis",
+      "bron": "H4 › M. platysma",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f006",
+      "subject": "n-ansa-cervicalis",
+      "relatie": "tak_van",
+      "object": "n-plexus-cervicalis",
+      "bron": "H4 › De infrahyoïdale spieren",
+      "letOp": "ventrale takken C1–C3",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f007",
+      "subject": "n-suboccipitalis",
+      "relatie": "tak_van",
+      "object": "n-c1",
+      "bron": "H4 › De suboccipitale spieren",
+      "letOp": "dorsale tak van C1",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f008",
+      "subject": "bd-linea-nuchalis-suprema",
+      "relatie": "deel_van",
+      "object": "bot-os-occipitale",
+      "bron": "H4 › Spieren van het schedeldak en de wenkbrauwen",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f009",
+      "subject": "bd-pars-nasalis-ossis-frontalis",
+      "relatie": "deel_van",
+      "object": "bot-os-frontale",
+      "bron": "H4 › Spieren van het schedeldak en de wenkbrauwen",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f010",
+      "subject": "bd-processus-frontalis-maxillae",
+      "relatie": "deel_van",
+      "object": "bot-maxilla",
+      "bron": "H4 › Spieren rond het oog",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f011",
+      "subject": "bd-processus-alveolaris-maxillae",
+      "relatie": "deel_van",
+      "object": "bot-maxilla",
+      "bron": "H4 › Spieren van de mond",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f012",
+      "subject": "bd-processus-alveolaris-mandibulae",
+      "relatie": "deel_van",
+      "object": "bot-mandibula",
+      "bron": "H4 › Spieren van de mond",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f013",
+      "subject": "bd-tuber-maxillae",
+      "relatie": "deel_van",
+      "object": "bot-maxilla",
+      "bron": "H4 › Spieren van de mond",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f014",
+      "subject": "bd-linea-mylohyoidea",
+      "relatie": "deel_van",
+      "object": "bot-mandibula",
+      "bron": "H4 › Spieren van de mond",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f015",
+      "subject": "bd-fossa-canina",
+      "relatie": "deel_van",
+      "object": "bot-maxilla",
+      "bron": "H4 › Spieren van de mond",
+      "letOp": "",
+      "teControleren": true,
+      "twijfel": "de samenvatting zegt niet uitdrukkelijk dat de fossa canina op de maxilla ligt (wel: onder het foramen infraorbitale)"
+    },
+    {
+      "id": "H4-f016",
+      "subject": "bd-linea-obliqua-mandibulae",
+      "relatie": "deel_van",
+      "object": "bot-mandibula",
+      "bron": "H4 › Spieren van de mond",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f017",
+      "subject": "bd-manubrium-sterni",
+      "relatie": "deel_van",
+      "object": "bot-sternum",
+      "bron": "H4 › De infrahyoïdale spieren",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f018",
+      "subject": "bd-corpus-ossis-hyoidei",
+      "relatie": "deel_van",
+      "object": "bot-os-hyoideum",
+      "bron": "H4 › De infrahyoïdale spieren",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f019",
+      "subject": "bd-cornu-majus-ossis-hyoidei",
+      "relatie": "deel_van",
+      "object": "bot-os-hyoideum",
+      "bron": "H4 › De infrahyoïdale spieren",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f020",
+      "subject": "bd-incisura-scapulae",
+      "relatie": "deel_van",
+      "object": "bot-scapula",
+      "bron": "H4 › De infrahyoïdale spieren",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f021",
+      "subject": "bd-pars-basilaris-ossis-occipitalis",
+      "relatie": "deel_van",
+      "object": "bot-os-occipitale",
+      "bron": "H4 › M. longus colli en m. longus capitis",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f022",
+      "subject": "bd-linea-nuchae-superior",
+      "relatie": "deel_van",
+      "object": "bot-os-occipitale",
+      "bron": "H4 › De suboccipitale spieren",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f023",
+      "subject": "bd-linea-nuchae-inferior",
+      "relatie": "deel_van",
+      "object": "bot-os-occipitale",
+      "bron": "H4 › De suboccipitale spieren",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f024",
+      "subject": "bd-acromion",
+      "relatie": "deel_van",
+      "object": "bot-scapula",
+      "bron": "H4 › M. trapezius",
+      "letOp": "",
+      "teControleren": true,
+      "twijfel": "dat het acromion bij de scapula hoort staat niet letterlijk in H4"
+    },
+    {
+      "id": "H4-f025",
+      "subject": "bd-spina-scapulae",
+      "relatie": "deel_van",
+      "object": "bot-scapula",
+      "bron": "H4 › M. trapezius",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f026",
+      "subject": "r-linea-obliqua-cartilaginis-thyroideae",
+      "relatie": "deel_van",
+      "object": "r-cartilago-thyroidea",
+      "bron": "H4 › De infrahyoïdale spieren",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f027",
+      "subject": "m-occipitofrontalis",
+      "relatie": "deel_van",
+      "object": "m-epicranius",
+      "bron": "H4 › Spieren van het schedeldak en de wenkbrauwen",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f028",
+      "subject": "m-temporoparietalis",
+      "relatie": "deel_van",
+      "object": "m-epicranius",
+      "bron": "H4 › Spieren van het schedeldak en de wenkbrauwen",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f029",
+      "subject": "m-occipitofrontalis-venter-occipitalis",
+      "relatie": "deel_van",
+      "object": "m-occipitofrontalis",
+      "bron": "H4 › Spieren van het schedeldak en de wenkbrauwen",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f030",
+      "subject": "m-occipitofrontalis-venter-frontalis",
+      "relatie": "deel_van",
+      "object": "m-occipitofrontalis",
+      "bron": "H4 › Spieren van het schedeldak en de wenkbrauwen",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f031",
+      "subject": "m-occipitofrontalis-venter-occipitalis",
+      "relatie": "origo",
+      "object": "bd-linea-nuchalis-suprema",
+      "bron": "H4 › Spieren van het schedeldak en de wenkbrauwen",
+      "letOp": "boven de linea nuchalis suprema",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f032",
+      "subject": "m-occipitofrontalis-venter-occipitalis",
+      "relatie": "origo",
+      "object": "bd-processus-mastoideus",
+      "bron": "H4 › Spieren van het schedeldak en de wenkbrauwen",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f033",
+      "subject": "m-occipitofrontalis-venter-occipitalis",
+      "relatie": "insertie",
+      "object": "r-galea-aponeurotica",
+      "bron": "H4 › Spieren van het schedeldak en de wenkbrauwen",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f034",
+      "subject": "m-occipitofrontalis-venter-frontalis",
+      "relatie": "origo",
+      "object": "r-galea-aponeurotica",
+      "bron": "H4 › Spieren van het schedeldak en de wenkbrauwen",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f035",
+      "subject": "m-occipitofrontalis-venter-frontalis",
+      "relatie": "insertie",
+      "object": "huid van het onderste deel van het voorhoofd (wenkbrauwen)",
+      "bron": "H4 › Spieren van het schedeldak en de wenkbrauwen",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f036",
+      "subject": "m-occipitofrontalis",
+      "relatie": "functie",
+      "object": "wenkbrauwen omhoog (beide buiken samen)",
+      "bron": "H4 › Spieren van het schedeldak en de wenkbrauwen",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f037",
+      "subject": "m-occipitofrontalis-venter-frontalis",
+      "relatie": "functie",
+      "object": "horizontale rimpels op het voorhoofd (fronsen, verbaasd kijken)",
+      "bron": "H4 › Spieren van het schedeldak en de wenkbrauwen",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f038",
+      "subject": "m-corrugator-supercilii",
+      "relatie": "origo",
+      "object": "bd-pars-nasalis-ossis-frontalis",
+      "bron": "H4 › Spieren van het schedeldak en de wenkbrauwen",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f039",
+      "subject": "m-corrugator-supercilii",
+      "relatie": "insertie",
+      "object": "huid van het middelste derde van de wenkbrauw",
+      "bron": "H4 › Spieren van het schedeldak en de wenkbrauwen",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f040",
+      "subject": "m-corrugator-supercilii",
+      "relatie": "functie",
+      "object": "wenkbrauw naar mediaal en beneden (verticale rimpels, boos kijken)",
+      "bron": "H4 › Spieren van het schedeldak en de wenkbrauwen",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f041",
+      "subject": "m-corrugator-supercilii",
+      "relatie": "functie",
+      "object": "ogen spitsen in fel licht (denkersvoorhoofd)",
+      "bron": "H4 › Spieren van het schedeldak en de wenkbrauwen",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f042",
+      "subject": "m-depressor-supercilii",
+      "relatie": "origo",
+      "object": "bd-pars-nasalis-ossis-frontalis",
+      "bron": "H4 › Spieren van het schedeldak en de wenkbrauwen",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f043",
+      "subject": "m-depressor-supercilii",
+      "relatie": "insertie",
+      "object": "mediale derde van de wenkbrauw",
+      "bron": "H4 › Spieren van het schedeldak en de wenkbrauwen",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f044",
+      "subject": "m-depressor-supercilii",
+      "relatie": "functie",
+      "object": "wenkbrauw omlaag",
+      "bron": "H4 › Spieren van het schedeldak en de wenkbrauwen",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f045",
+      "subject": "m-procerus",
+      "relatie": "origo",
+      "object": "bot-os-nasale",
+      "bron": "H4 › Spieren van het schedeldak en de wenkbrauwen",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f046",
+      "subject": "m-procerus",
+      "relatie": "origo",
+      "object": "laterale neuskraakbeen",
+      "bron": "H4 › Spieren van het schedeldak en de wenkbrauwen",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f047",
+      "subject": "m-procerus",
+      "relatie": "insertie",
+      "object": "huid over de glabella",
+      "bron": "H4 › Spieren van het schedeldak en de wenkbrauwen",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f048",
+      "subject": "m-procerus",
+      "relatie": "functie",
+      "object": "huid tussen de wenkbrauwen naar beneden (dwarse rimpels op de neuswortel)",
+      "bron": "H4 › Spieren van het schedeldak en de wenkbrauwen",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f049",
+      "subject": "m-procerus",
+      "relatie": "functie",
+      "object": "uitdrukking van woede",
+      "bron": "H4 › Spieren van het schedeldak en de wenkbrauwen",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f050",
+      "subject": "m-orbicularis-oculi-pars-orbitalis",
+      "relatie": "deel_van",
+      "object": "m-orbicularis-oculi",
+      "bron": "H4 › Spieren rond het oog",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f051",
+      "subject": "m-orbicularis-oculi-pars-palpebralis",
+      "relatie": "deel_van",
+      "object": "m-orbicularis-oculi",
+      "bron": "H4 › Spieren rond het oog",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f052",
+      "subject": "m-orbicularis-oculi-pars-lacrimalis",
+      "relatie": "deel_van",
+      "object": "m-orbicularis-oculi",
+      "bron": "H4 › Spieren rond het oog",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f053",
+      "subject": "m-orbicularis-oculi-pars-orbitalis",
+      "relatie": "origo",
+      "object": "bd-pars-nasalis-ossis-frontalis",
+      "bron": "H4 › Spieren rond het oog",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f054",
+      "subject": "m-orbicularis-oculi-pars-orbitalis",
+      "relatie": "origo",
+      "object": "bd-processus-frontalis-maxillae",
+      "bron": "H4 › Spieren rond het oog",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f055",
+      "subject": "m-orbicularis-oculi-pars-orbitalis",
+      "relatie": "functie",
+      "object": "oogkas krachtig sluiten (bewust dichtknijpen, fotofobie)",
+      "bron": "H4 › Spieren rond het oog",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f056",
+      "subject": "m-orbicularis-oculi-pars-palpebralis",
+      "relatie": "origo",
+      "object": "ligamentum palpebrale mediale",
+      "bron": "H4 › Spieren rond het oog",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f057",
+      "subject": "m-orbicularis-oculi-pars-palpebralis",
+      "relatie": "insertie",
+      "object": "laterale palpebrale raphe",
+      "bron": "H4 › Spieren rond het oog",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f058",
+      "subject": "m-orbicularis-oculi-pars-palpebralis",
+      "relatie": "functie",
+      "object": "oogleden zacht sluiten: spontaan knipperen",
+      "bron": "H4 › Spieren rond het oog",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f059",
+      "subject": "m-orbicularis-oculi-pars-lacrimalis",
+      "relatie": "functie",
+      "object": "invloed op de traanzak",
+      "bron": "H4 › Spieren rond het oog",
+      "letOp": "exacte functie is omstreden",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f060",
+      "subject": "m-orbicularis-oculi",
+      "relatie": "functie",
+      "object": "enige spier die het oog sluit",
+      "bron": "H4 › Spieren rond het oog",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f061",
+      "subject": "m-levator-palpebrae-superioris",
+      "relatie": "functie",
+      "object": "bovenste ooglid optillen",
+      "bron": "H4 › Spieren rond het oog",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f062",
+      "subject": "n-oculomotorius",
+      "relatie": "innerveert",
+      "object": "m-levator-palpebrae-superioris",
+      "bron": "H4 › Spieren rond het oog",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f063",
+      "subject": "m-nasalis",
+      "relatie": "origo",
+      "object": "maxilla boven de wortel van de hoektand",
+      "bron": "H4 › Spieren van de neus",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f064",
+      "subject": "m-nasalis",
+      "relatie": "insertie",
+      "object": "over de neusrug naar de spier van de andere kant",
+      "bron": "H4 › Spieren van de neus",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f065",
+      "subject": "m-nasalis",
+      "relatie": "insertie",
+      "object": "neusvleugel",
+      "bron": "H4 › Spieren van de neus",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f066",
+      "subject": "m-nasalis",
+      "relatie": "functie",
+      "object": "neus rimpelen",
+      "bron": "H4 › Spieren van de neus",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f067",
+      "subject": "m-nasalis",
+      "relatie": "functie",
+      "object": "neusgaten vernauwen of bewegen",
+      "bron": "H4 › Spieren van de neus",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f068",
+      "subject": "m-levator-labii-superioris-alaeque-nasi",
+      "relatie": "origo",
+      "object": "bd-processus-frontalis-maxillae",
+      "bron": "H4 › Spieren van de neus",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f069",
+      "subject": "m-levator-labii-superioris-alaeque-nasi",
+      "relatie": "insertie",
+      "object": "neusvleugel",
+      "bron": "H4 › Spieren van de neus",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f070",
+      "subject": "m-levator-labii-superioris-alaeque-nasi",
+      "relatie": "insertie",
+      "object": "bovenlip",
+      "bron": "H4 › Spieren van de neus",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f071",
+      "subject": "m-levator-labii-superioris-alaeque-nasi",
+      "relatie": "functie",
+      "object": "bovenlip én neusvleugel opheffen (verwijdt de neusingang)",
+      "bron": "H4 › Spieren van de neus",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f072",
+      "subject": "m-levator-labii-superioris-alaeque-nasi",
+      "relatie": "functie",
+      "object": "uitdrukking van ontevredenheid",
+      "bron": "H4 › Spieren van de neus",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f073",
+      "subject": "m-orbicularis-oris",
+      "relatie": "origo",
+      "object": "processus alveolaris ter hoogte van de laterale snijtanden",
+      "bron": "H4 › Spieren van de mond",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f074",
+      "subject": "m-orbicularis-oris",
+      "relatie": "origo",
+      "object": "r-modiolus",
+      "bron": "H4 › Spieren van de mond",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f075",
+      "subject": "m-orbicularis-oris",
+      "relatie": "insertie",
+      "object": "lippen",
+      "bron": "H4 › Spieren van de mond",
+      "letOp": "moeilijk af te bakenen",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f076",
+      "subject": "m-orbicularis-oris",
+      "relatie": "functie",
+      "object": "lippen sluiten en samendrukken (kussen, tuiten)",
+      "bron": "H4 › Spieren van de mond",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f077",
+      "subject": "m-orbicularis-oris",
+      "relatie": "functie",
+      "object": "lippen tegen de tanden drukken",
+      "bron": "H4 › Spieren van de mond",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f078",
+      "subject": "m-buccinator",
+      "relatie": "origo",
+      "object": "bd-processus-alveolaris-maxillae",
+      "bron": "H4 › Spieren van de mond",
+      "letOp": "laterale zijde, rond de tuber maxillae",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f079",
+      "subject": "m-buccinator",
+      "relatie": "origo",
+      "object": "bd-processus-alveolaris-mandibulae",
+      "bron": "H4 › Spieren van de mond",
+      "letOp": "laterale zijde, ter hoogte van de (pre)molaren",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f080",
+      "subject": "m-buccinator",
+      "relatie": "origo",
+      "object": "r-raphe-pterygomandibularis",
+      "bron": "H4 › Spieren van de mond",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f081",
+      "subject": "m-constrictor-pharyngis-superior",
+      "relatie": "origo",
+      "object": "r-raphe-pterygomandibularis",
+      "bron": "H4 › Spieren van de mond",
+      "letOp": "ontspringt achter de raphe: in het verlengde van de buccinator",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f082",
+      "subject": "m-buccinator",
+      "relatie": "insertie",
+      "object": "r-modiolus",
+      "bron": "H4 › Spieren van de mond",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f083",
+      "subject": "m-buccinator",
+      "relatie": "insertie",
+      "object": "m-orbicularis-oris",
+      "bron": "H4 › Spieren van de mond",
+      "letOp": "vezels kruisen in de modiolus en lopen door",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f084",
+      "subject": "m-buccinator",
+      "relatie": "functie",
+      "object": "wang tegen de tanden drukken (wangslijmvlies aanspannen)",
+      "bron": "H4 › Spieren van de mond",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f085",
+      "subject": "m-buccinator",
+      "relatie": "functie",
+      "object": "voedsel uit het vestibulum terug tussen de tanden brengen",
+      "bron": "H4 › Spieren van de mond",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f086",
+      "subject": "m-buccinator",
+      "relatie": "functie",
+      "object": "blazen en fluiten",
+      "bron": "H4 › Spieren van de mond",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f087",
+      "subject": "m-buccinator",
+      "relatie": "functie",
+      "object": "mondhoek naar achter trekken",
+      "bron": "H4 › Spieren van de mond",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f088",
+      "subject": "m-buccinator",
+      "relatie": "functie",
+      "object": "verhinderen dat de wangen uitzetten bij intra-orale druk",
+      "bron": "H4 › Spieren van de mond",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f089",
+      "subject": "m-zygomaticus-major",
+      "relatie": "origo",
+      "object": "bot-os-zygomaticum",
+      "bron": "H4 › Spieren van de mond",
+      "letOp": "lateraal, bij de sutura zygomaticotemporalis",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f090",
+      "subject": "m-zygomaticus-major",
+      "relatie": "insertie",
+      "object": "r-modiolus",
+      "bron": "H4 › Spieren van de mond",
+      "letOp": "mondhoek, vermengd met de orbicularis oris",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f091",
+      "subject": "m-zygomaticus-major",
+      "relatie": "functie",
+      "object": "mondhoek naar achter en boven: de glimlach",
+      "bron": "H4 › Spieren van de mond",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f092",
+      "subject": "m-zygomaticus-minor",
+      "relatie": "origo",
+      "object": "bot-os-zygomaticum",
+      "bron": "H4 › Spieren van de mond",
+      "letOp": "mediaal van de major",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f093",
+      "subject": "m-zygomaticus-minor",
+      "relatie": "insertie",
+      "object": "bovenlip (sulcus nasolabialis)",
+      "bron": "H4 › Spieren van de mond",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f094",
+      "subject": "m-zygomaticus-minor",
+      "relatie": "functie",
+      "object": "bovenlip naar boven en achter",
+      "bron": "H4 › Spieren van de mond",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f095",
+      "subject": "m-levator-labii-superioris",
+      "relatie": "origo",
+      "object": "voorkant maxilla, net onder de margo infraorbitalis",
+      "bron": "H4 › Spieren van de mond",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f096",
+      "subject": "m-levator-labii-superioris",
+      "relatie": "insertie",
+      "object": "bovenlip",
+      "bron": "H4 › Spieren van de mond",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f097",
+      "subject": "m-levator-labii-superioris",
+      "relatie": "functie",
+      "object": "bovenlip opheffen",
+      "bron": "H4 › Spieren van de mond",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f098",
+      "subject": "m-levator-anguli-oris",
+      "relatie": "origo",
+      "object": "bd-fossa-canina",
+      "bron": "H4 › Spieren van de mond",
+      "letOp": "onder het foramen infraorbitale",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f099",
+      "subject": "m-levator-anguli-oris",
+      "relatie": "insertie",
+      "object": "mondhoek",
+      "bron": "H4 › Spieren van de mond",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f100",
+      "subject": "m-levator-anguli-oris",
+      "relatie": "functie",
+      "object": "mondhoek omhoog",
+      "bron": "H4 › Spieren van de mond",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f101",
+      "subject": "m-risorius",
+      "relatie": "origo",
+      "object": "fascia masseterica (voorrand van de masseter)",
+      "bron": "H4 › Spieren van de mond",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f102",
+      "subject": "m-risorius",
+      "relatie": "insertie",
+      "object": "mondhoek",
+      "bron": "H4 › Spieren van de mond",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f103",
+      "subject": "m-risorius",
+      "relatie": "functie",
+      "object": "mondhoeken opzij trekken",
+      "bron": "H4 › Spieren van de mond",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f104",
+      "subject": "m-risorius",
+      "relatie": "functie",
+      "object": "kunstmatige (sarcastische) glimlach",
+      "bron": "H4 › Spieren van de mond",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f105",
+      "subject": "m-depressor-anguli-oris",
+      "relatie": "origo",
+      "object": "onderrand van de mandibula",
+      "bron": "H4 › Spieren van de mond",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f106",
+      "subject": "m-depressor-anguli-oris",
+      "relatie": "origo",
+      "object": "bd-linea-obliqua-mandibulae",
+      "bron": "H4 › Spieren van de mond",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f107",
+      "subject": "m-depressor-anguli-oris",
+      "relatie": "insertie",
+      "object": "mondhoek",
+      "bron": "H4 › Spieren van de mond",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f108",
+      "subject": "m-depressor-anguli-oris",
+      "relatie": "functie",
+      "object": "mondhoek omlaag (droefheid)",
+      "bron": "H4 › Spieren van de mond",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f109",
+      "subject": "m-depressor-labii-inferioris",
+      "relatie": "origo",
+      "object": "mandibula, onder en mesiaal van het foramen mentale",
+      "bron": "H4 › Spieren van de mond",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f110",
+      "subject": "m-depressor-labii-inferioris",
+      "relatie": "insertie",
+      "object": "onderlip",
+      "bron": "H4 › Spieren van de mond",
+      "letOp": "de cursus schrijft verkeerdelijk 'bovenlip'",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f111",
+      "subject": "m-depressor-labii-inferioris",
+      "relatie": "functie",
+      "object": "onderlip naar beneden en lateraal",
+      "bron": "H4 › Spieren van de mond",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f112",
+      "subject": "m-mentalis",
+      "relatie": "origo",
+      "object": "bd-processus-alveolaris-mandibulae",
+      "bron": "H4 › Spieren van de mond",
+      "letOp": "paramediaan, ter hoogte van de onderste snijtanden",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f113",
+      "subject": "m-mentalis",
+      "relatie": "insertie",
+      "object": "huid van de kin",
+      "bron": "H4 › Spieren van de mond",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f114",
+      "subject": "m-mentalis",
+      "relatie": "functie",
+      "object": "kinhuid opheffen en onderlip naar voor (rimpelen van de kin, pruillip)",
+      "bron": "H4 › Spieren van de mond",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f115",
+      "subject": "m-auricularis-superior",
+      "relatie": "origo",
+      "object": "r-galea-aponeurotica",
+      "bron": "H4 › Spieren van het oor",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f116",
+      "subject": "m-auricularis-superior",
+      "relatie": "insertie",
+      "object": "wortel van de oorschelp",
+      "bron": "H4 › Spieren van het oor",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f117",
+      "subject": "m-auricularis-superior",
+      "relatie": "functie",
+      "object": "oor omhoog trekken",
+      "bron": "H4 › Spieren van het oor",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f118",
+      "subject": "m-auricularis-anterior",
+      "relatie": "origo",
+      "object": "fascia temporalis",
+      "bron": "H4 › Spieren van het oor",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f119",
+      "subject": "m-auricularis-anterior",
+      "relatie": "functie",
+      "object": "oor naar voor trekken",
+      "bron": "H4 › Spieren van het oor",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f120",
+      "subject": "m-auricularis-posterior",
+      "relatie": "origo",
+      "object": "bd-processus-mastoideus",
+      "bron": "H4 › Spieren van het oor",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f121",
+      "subject": "m-auricularis-posterior",
+      "relatie": "origo",
+      "object": "pees van de m. sternocleidomastoideus",
+      "bron": "H4 › Spieren van het oor",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f122",
+      "subject": "m-auricularis-posterior",
+      "relatie": "functie",
+      "object": "oor naar achter trekken",
+      "bron": "H4 › Spieren van het oor",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f123",
+      "subject": "m-temporoparietalis",
+      "relatie": "origo",
+      "object": "fascia temporalis",
+      "bron": "H4 › Spieren van het oor",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f124",
+      "subject": "n-facialis",
+      "relatie": "innerveert",
+      "object": "m-occipitofrontalis",
+      "bron": "H4 › Spieren van het schedeldak en de wenkbrauwen",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f125",
+      "subject": "n-facialis",
+      "relatie": "innerveert",
+      "object": "m-temporoparietalis",
+      "bron": "H4 › Spieren van het oor",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f126",
+      "subject": "n-facialis",
+      "relatie": "innerveert",
+      "object": "m-corrugator-supercilii",
+      "bron": "H4 › Spieren van het schedeldak en de wenkbrauwen",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f127",
+      "subject": "n-facialis",
+      "relatie": "innerveert",
+      "object": "m-depressor-supercilii",
+      "bron": "H4 › Spieren van het schedeldak en de wenkbrauwen",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f128",
+      "subject": "n-facialis",
+      "relatie": "innerveert",
+      "object": "m-procerus",
+      "bron": "H4 › Spieren van het schedeldak en de wenkbrauwen",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f129",
+      "subject": "n-facialis",
+      "relatie": "innerveert",
+      "object": "m-orbicularis-oculi",
+      "bron": "H4 › Spieren rond het oog",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f130",
+      "subject": "n-facialis",
+      "relatie": "innerveert",
+      "object": "m-nasalis",
+      "bron": "H4 › Spieren van de neus",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f131",
+      "subject": "n-facialis",
+      "relatie": "innerveert",
+      "object": "m-levator-labii-superioris-alaeque-nasi",
+      "bron": "H4 › Spieren van de neus",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f132",
+      "subject": "n-facialis",
+      "relatie": "innerveert",
+      "object": "m-orbicularis-oris",
+      "bron": "H4 › Spieren van de mond",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f133",
+      "subject": "n-facialis",
+      "relatie": "innerveert",
+      "object": "m-buccinator",
+      "bron": "H4 › Spieren van de mond",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f134",
+      "subject": "n-facialis",
+      "relatie": "innerveert",
+      "object": "m-zygomaticus-major",
+      "bron": "H4 › Spieren van de mond",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f135",
+      "subject": "n-facialis",
+      "relatie": "innerveert",
+      "object": "m-zygomaticus-minor",
+      "bron": "H4 › Spieren van de mond",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f136",
+      "subject": "n-facialis",
+      "relatie": "innerveert",
+      "object": "m-levator-labii-superioris",
+      "bron": "H4 › Spieren van de mond",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f137",
+      "subject": "n-facialis",
+      "relatie": "innerveert",
+      "object": "m-levator-anguli-oris",
+      "bron": "H4 › Spieren van de mond",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f138",
+      "subject": "n-facialis",
+      "relatie": "innerveert",
+      "object": "m-risorius",
+      "bron": "H4 › Spieren van de mond",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f139",
+      "subject": "n-facialis",
+      "relatie": "innerveert",
+      "object": "m-depressor-anguli-oris",
+      "bron": "H4 › Spieren van de mond",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f140",
+      "subject": "n-facialis",
+      "relatie": "innerveert",
+      "object": "m-depressor-labii-inferioris",
+      "bron": "H4 › Spieren van de mond",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f141",
+      "subject": "n-facialis",
+      "relatie": "innerveert",
+      "object": "m-mentalis",
+      "bron": "H4 › Spieren van de mond",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f142",
+      "subject": "n-facialis",
+      "relatie": "innerveert",
+      "object": "m-auricularis-superior",
+      "bron": "H4 › Spieren van het oor",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f143",
+      "subject": "n-facialis",
+      "relatie": "innerveert",
+      "object": "m-auricularis-anterior",
+      "bron": "H4 › Spieren van het oor",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f144",
+      "subject": "n-facialis",
+      "relatie": "innerveert",
+      "object": "m-auricularis-posterior",
+      "bron": "H4 › Spieren van het oor",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f145",
+      "subject": "m-corrugator-supercilii",
+      "relatie": "functie",
+      "object": "wenkbrauwen omlaag, ogen dichtknijpen",
+      "bron": "H4 › Overzicht: mimische spieren per beweging",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f146",
+      "subject": "m-procerus",
+      "relatie": "functie",
+      "object": "wenkbrauwen omlaag, ogen dichtknijpen",
+      "bron": "H4 › Overzicht: mimische spieren per beweging",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f147",
+      "subject": "m-depressor-supercilii",
+      "relatie": "functie",
+      "object": "wenkbrauwen omlaag, ogen dichtknijpen",
+      "bron": "H4 › Overzicht: mimische spieren per beweging",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f148",
+      "subject": "m-orbicularis-oculi-pars-orbitalis",
+      "relatie": "functie",
+      "object": "wenkbrauwen omlaag, ogen dichtknijpen",
+      "bron": "H4 › Overzicht: mimische spieren per beweging",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f149",
+      "subject": "m-zygomaticus-minor",
+      "relatie": "functie",
+      "object": "lippen openen, bovenlip op",
+      "bron": "H4 › Overzicht: mimische spieren per beweging",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f150",
+      "subject": "m-levator-labii-superioris",
+      "relatie": "functie",
+      "object": "lippen openen, bovenlip op",
+      "bron": "H4 › Overzicht: mimische spieren per beweging",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f151",
+      "subject": "m-levator-labii-superioris-alaeque-nasi",
+      "relatie": "functie",
+      "object": "lippen openen, bovenlip op",
+      "bron": "H4 › Overzicht: mimische spieren per beweging",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f152",
+      "subject": "m-depressor-labii-inferioris",
+      "relatie": "functie",
+      "object": "onderlip omlaag",
+      "bron": "H4 › Overzicht: mimische spieren per beweging",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f153",
+      "subject": "m-zygomaticus-major",
+      "relatie": "functie",
+      "object": "mondhoeken omhoog",
+      "bron": "H4 › Overzicht: mimische spieren per beweging",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f154",
+      "subject": "m-platysma",
+      "relatie": "functie",
+      "object": "mondhoeken omlaag",
+      "bron": "H4 › Overzicht: mimische spieren per beweging",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f155",
+      "subject": "m-orbicularis-oris",
+      "relatie": "functie",
+      "object": "lippen naar voor (protrusie)",
+      "bron": "H4 › Overzicht: mimische spieren per beweging",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f156",
+      "subject": "m-mentalis",
+      "relatie": "functie",
+      "object": "lippen naar voor (protrusie)",
+      "bron": "H4 › Overzicht: mimische spieren per beweging",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f157",
+      "subject": "m-risorius",
+      "relatie": "functie",
+      "object": "glimlachen",
+      "bron": "H4 › Overzicht: mimische spieren per beweging",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f158",
+      "subject": "m-omohyoideus-venter-inferior",
+      "relatie": "deel_van",
+      "object": "m-omohyoideus",
+      "bron": "H4 › De infrahyoïdale spieren",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f159",
+      "subject": "m-omohyoideus-venter-superior",
+      "relatie": "deel_van",
+      "object": "m-omohyoideus",
+      "bron": "H4 › De infrahyoïdale spieren",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f160",
+      "subject": "m-sternohyoideus",
+      "relatie": "origo",
+      "object": "bd-manubrium-sterni",
+      "bron": "H4 › De infrahyoïdale spieren",
+      "letOp": "achterrand",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f161",
+      "subject": "m-sternohyoideus",
+      "relatie": "origo",
+      "object": "bot-clavicula",
+      "bron": "H4 › De infrahyoïdale spieren",
+      "letOp": "vaak, mediale uiteinde",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f162",
+      "subject": "m-sternohyoideus",
+      "relatie": "insertie",
+      "object": "bd-corpus-ossis-hyoidei",
+      "bron": "H4 › De infrahyoïdale spieren",
+      "letOp": "onderrand",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f163",
+      "subject": "m-sternothyroideus",
+      "relatie": "origo",
+      "object": "bd-manubrium-sterni",
+      "bron": "H4 › De infrahyoïdale spieren",
+      "letOp": "achterrand, lager dan de sternohyoideus",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f164",
+      "subject": "m-sternothyroideus",
+      "relatie": "insertie",
+      "object": "r-linea-obliqua-cartilaginis-thyroideae",
+      "bron": "H4 › De infrahyoïdale spieren",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f165",
+      "subject": "m-thyrohyoideus",
+      "relatie": "origo",
+      "object": "r-linea-obliqua-cartilaginis-thyroideae",
+      "bron": "H4 › De infrahyoïdale spieren",
+      "letOp": "= insertie van de sternothyroideus",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f166",
+      "subject": "m-thyrohyoideus",
+      "relatie": "insertie",
+      "object": "bd-corpus-ossis-hyoidei",
+      "bron": "H4 › De infrahyoïdale spieren",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f167",
+      "subject": "m-thyrohyoideus",
+      "relatie": "insertie",
+      "object": "bd-cornu-majus-ossis-hyoidei",
+      "bron": "H4 › De infrahyoïdale spieren",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f168",
+      "subject": "m-omohyoideus-venter-inferior",
+      "relatie": "origo",
+      "object": "bovenrand van de scapula, mediaal van de incisura scapulae",
+      "bron": "H4 › De infrahyoïdale spieren",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f169",
+      "subject": "m-omohyoideus-venter-superior",
+      "relatie": "insertie",
+      "object": "bd-corpus-ossis-hyoidei",
+      "bron": "H4 › De infrahyoïdale spieren",
+      "letOp": "onderrand, lateraal van de sternohyoideus",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f170",
+      "subject": "m-sternohyoideus",
+      "relatie": "functie",
+      "object": "os hyoideum fixeren (zodat de suprahyoïdale spieren de mond kunnen openen)",
+      "bron": "H4 › De infrahyoïdale spieren",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f171",
+      "subject": "m-sternohyoideus",
+      "relatie": "functie",
+      "object": "hyoïd na het slikken naar caudaal trekken",
+      "bron": "H4 › De infrahyoïdale spieren",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f172",
+      "subject": "n-ansa-cervicalis",
+      "relatie": "innerveert",
+      "object": "m-sternohyoideus",
+      "bron": "H4 › De infrahyoïdale spieren",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f173",
+      "subject": "m-sternothyroideus",
+      "relatie": "functie",
+      "object": "os hyoideum fixeren (zodat de suprahyoïdale spieren de mond kunnen openen)",
+      "bron": "H4 › De infrahyoïdale spieren",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f174",
+      "subject": "m-sternothyroideus",
+      "relatie": "functie",
+      "object": "hyoïd na het slikken naar caudaal trekken",
+      "bron": "H4 › De infrahyoïdale spieren",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f175",
+      "subject": "n-ansa-cervicalis",
+      "relatie": "innerveert",
+      "object": "m-sternothyroideus",
+      "bron": "H4 › De infrahyoïdale spieren",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f176",
+      "subject": "m-thyrohyoideus",
+      "relatie": "functie",
+      "object": "os hyoideum fixeren (zodat de suprahyoïdale spieren de mond kunnen openen)",
+      "bron": "H4 › De infrahyoïdale spieren",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f177",
+      "subject": "m-thyrohyoideus",
+      "relatie": "functie",
+      "object": "hyoïd na het slikken naar caudaal trekken",
+      "bron": "H4 › De infrahyoïdale spieren",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f178",
+      "subject": "n-ansa-cervicalis",
+      "relatie": "innerveert",
+      "object": "m-thyrohyoideus",
+      "bron": "H4 › De infrahyoïdale spieren",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f179",
+      "subject": "m-omohyoideus",
+      "relatie": "functie",
+      "object": "os hyoideum fixeren (zodat de suprahyoïdale spieren de mond kunnen openen)",
+      "bron": "H4 › De infrahyoïdale spieren",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f180",
+      "subject": "m-omohyoideus",
+      "relatie": "functie",
+      "object": "hyoïd na het slikken naar caudaal trekken",
+      "bron": "H4 › De infrahyoïdale spieren",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f181",
+      "subject": "n-ansa-cervicalis",
+      "relatie": "innerveert",
+      "object": "m-omohyoideus",
+      "bron": "H4 › De infrahyoïdale spieren",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f182",
+      "subject": "n-c1",
+      "relatie": "innerveert",
+      "object": "m-omohyoideus-venter-superior",
+      "bron": "H4 › De infrahyoïdale spieren",
+      "letOp": "de venter superior alleen door C1",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f183",
+      "subject": "m-longus-colli",
+      "relatie": "origo",
+      "object": "ventrale zijde van C3–T3",
+      "bron": "H4 › M. longus colli en m. longus capitis",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f184",
+      "subject": "m-longus-colli",
+      "relatie": "insertie",
+      "object": "ventrale zijde van C1–C6",
+      "bron": "H4 › M. longus colli en m. longus capitis",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f185",
+      "subject": "m-longus-capitis",
+      "relatie": "origo",
+      "object": "ventrale zijde processi transversi C3–C6",
+      "bron": "H4 › M. longus colli en m. longus capitis",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f186",
+      "subject": "m-longus-capitis",
+      "relatie": "insertie",
+      "object": "bd-pars-basilaris-ossis-occipitalis",
+      "bron": "H4 › M. longus colli en m. longus capitis",
+      "letOp": "vóór het foramen magnum",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f187",
+      "subject": "m-longus-colli",
+      "relatie": "functie",
+      "object": "zwakke flexie van de halswervelzuil naar voor",
+      "bron": "H4 › M. longus colli en m. longus capitis",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f188",
+      "subject": "m-longus-capitis",
+      "relatie": "functie",
+      "object": "zwakke flexie van het hoofd naar voor",
+      "bron": "H4 › M. longus colli en m. longus capitis",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f189",
+      "subject": "n-plexus-cervicalis",
+      "relatie": "innerveert",
+      "object": "m-longus-colli",
+      "bron": "H4 › M. longus colli en m. longus capitis",
+      "letOp": "ventrale takken",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f190",
+      "subject": "n-plexus-cervicalis",
+      "relatie": "innerveert",
+      "object": "m-longus-capitis",
+      "bron": "H4 › M. longus colli en m. longus capitis",
+      "letOp": "ventrale takken",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f191",
+      "subject": "m-scalenus-anterior",
+      "relatie": "deel_van",
+      "object": "m-scaleni",
+      "bron": "H4 › Mm. scaleni",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f192",
+      "subject": "m-scalenus-medius",
+      "relatie": "deel_van",
+      "object": "m-scaleni",
+      "bron": "H4 › Mm. scaleni",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f193",
+      "subject": "m-scalenus-posterior",
+      "relatie": "deel_van",
+      "object": "m-scaleni",
+      "bron": "H4 › Mm. scaleni",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f194",
+      "subject": "m-scalenus-anterior",
+      "relatie": "origo",
+      "object": "processus transversi C3–C6",
+      "bron": "H4 › Mm. scaleni",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f195",
+      "subject": "m-scalenus-anterior",
+      "relatie": "insertie",
+      "object": "1e rib (tuberculum, mediaal)",
+      "bron": "H4 › Mm. scaleni",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f196",
+      "subject": "m-scalenus-medius",
+      "relatie": "origo",
+      "object": "processus transversi C2–C6",
+      "bron": "H4 › Mm. scaleni",
+      "letOp": "grootste en langste scalenus",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f197",
+      "subject": "m-scalenus-medius",
+      "relatie": "insertie",
+      "object": "1e rib, lateraal van de anterior",
+      "bron": "H4 › Mm. scaleni",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f198",
+      "subject": "m-scalenus-posterior",
+      "relatie": "origo",
+      "object": "processus transversi C5–C7",
+      "bron": "H4 › Mm. scaleni",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f199",
+      "subject": "m-scalenus-posterior",
+      "relatie": "insertie",
+      "object": "2e rib",
+      "bron": "H4 › Mm. scaleni",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f200",
+      "subject": "m-scalenus-posterior",
+      "relatie": "insertie",
+      "object": "1e rib",
+      "bron": "H4 › Mm. scaleni",
+      "letOp": "",
+      "teControleren": true,
+      "twijfel": "samenvatting: '1e en 2e rib', de cursus noemt alleen de 2e rib"
+    },
+    {
+      "id": "H4-f201",
+      "subject": "m-scaleni",
+      "relatie": "functie",
+      "object": "bovenste ribben optillen bij het inademen (hulpademhalingsspieren)",
+      "bron": "H4 › Mm. scaleni",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f202",
+      "subject": "m-scaleni",
+      "relatie": "functie",
+      "object": "laterale flexie van hoofd en hals (unilateraal)",
+      "bron": "H4 › Mm. scaleni",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f203",
+      "subject": "m-scaleni",
+      "relatie": "functie",
+      "object": "ventrale flexie van hoofd en hals (bilateraal)",
+      "bron": "H4 › Mm. scaleni",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f204",
+      "subject": "m-scaleni",
+      "relatie": "functie",
+      "object": "ribbenrooster omhoog bij gefixeerde nek (ademnood, longemfyseem)",
+      "bron": "H4 › Mm. scaleni",
+      "letOp": "origo en insertie wisselen om",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f205",
+      "subject": "n-plexus-cervicalis",
+      "relatie": "innerveert",
+      "object": "m-scaleni",
+      "bron": "H4 › Mm. scaleni",
+      "letOp": "ventrale takken",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f206",
+      "subject": "m-sternocleidomastoideus",
+      "relatie": "origo",
+      "object": "bd-manubrium-sterni",
+      "bron": "H4 › M. sternocleidomastoideus",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f207",
+      "subject": "m-sternocleidomastoideus",
+      "relatie": "origo",
+      "object": "bot-clavicula",
+      "bron": "H4 › M. sternocleidomastoideus",
+      "letOp": "mediaal; twee gescheiden hoofden",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f208",
+      "subject": "m-sternocleidomastoideus",
+      "relatie": "insertie",
+      "object": "bd-processus-mastoideus",
+      "bron": "H4 › M. sternocleidomastoideus",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f209",
+      "subject": "m-sternocleidomastoideus",
+      "relatie": "insertie",
+      "object": "bd-linea-nuchae-superior",
+      "bron": "H4 › M. sternocleidomastoideus",
+      "letOp": "aangrenzend deel",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f210",
+      "subject": "m-sternocleidomastoideus",
+      "relatie": "functie",
+      "object": "rotatie van het hoofd naar de andere kant en licht omhoog (unilateraal)",
+      "bron": "H4 › M. sternocleidomastoideus",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f211",
+      "subject": "m-sternocleidomastoideus",
+      "relatie": "functie",
+      "object": "flexie van het hoofd (bilateraal)",
+      "bron": "H4 › M. sternocleidomastoideus",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f212",
+      "subject": "m-sternocleidomastoideus",
+      "relatie": "functie",
+      "object": "hoofd optillen in lig (weerstand tegen de zwaartekracht)",
+      "bron": "H4 › M. sternocleidomastoideus",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f213",
+      "subject": "n-accessorius",
+      "relatie": "innerveert",
+      "object": "m-sternocleidomastoideus",
+      "bron": "H4 › M. sternocleidomastoideus",
+      "letOp": "met cervicale vezels",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f214",
+      "subject": "m-platysma",
+      "relatie": "origo",
+      "object": "subcutane fascia van de hals en het bovenste deel van de thorax",
+      "bron": "H4 › M. platysma",
+      "letOp": "boven de m. pectoralis major en m. deltoideus",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f215",
+      "subject": "m-platysma",
+      "relatie": "insertie",
+      "object": "onderrand van de mandibula",
+      "bron": "H4 › M. platysma",
+      "letOp": "vooral",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f216",
+      "subject": "m-platysma",
+      "relatie": "insertie",
+      "object": "onderlip",
+      "bron": "H4 › M. platysma",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f217",
+      "subject": "m-platysma",
+      "relatie": "insertie",
+      "object": "m-orbicularis-oris",
+      "bron": "H4 › M. platysma",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f218",
+      "subject": "m-platysma",
+      "relatie": "insertie",
+      "object": "m-masseter",
+      "bron": "H4 › M. platysma",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f219",
+      "subject": "m-platysma",
+      "relatie": "insertie",
+      "object": "m-depressor-anguli-oris",
+      "bron": "H4 › M. platysma",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f220",
+      "subject": "m-platysma",
+      "relatie": "functie",
+      "object": "mondhoeken naar caudaal en dorsaal trekken",
+      "bron": "H4 › M. platysma",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f221",
+      "subject": "m-platysma",
+      "relatie": "functie",
+      "object": "halshuid spannen",
+      "bron": "H4 › M. platysma",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f222",
+      "subject": "n-facialis",
+      "relatie": "innerveert",
+      "object": "m-platysma",
+      "bron": "H4 › M. platysma",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f223",
+      "subject": "n-ramus-colli",
+      "relatie": "innerveert",
+      "object": "m-platysma",
+      "bron": "H4 › M. platysma",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f224",
+      "subject": "m-rectus-capitis-posterior-minor",
+      "relatie": "origo",
+      "object": "processus spinosus (tuberculum posterius) C1",
+      "bron": "H4 › De suboccipitale spieren",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f225",
+      "subject": "m-rectus-capitis-posterior-minor",
+      "relatie": "insertie",
+      "object": "os occipitale, onder de linea nuchae inferior, mediaal",
+      "bron": "H4 › De suboccipitale spieren",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f226",
+      "subject": "m-rectus-capitis-posterior-major",
+      "relatie": "origo",
+      "object": "processus spinosus C2",
+      "bron": "H4 › De suboccipitale spieren",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f227",
+      "subject": "m-rectus-capitis-posterior-major",
+      "relatie": "insertie",
+      "object": "os occipitale, onder de linea nuchae inferior",
+      "bron": "H4 › De suboccipitale spieren",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f228",
+      "subject": "m-obliquus-capitis-inferior",
+      "relatie": "origo",
+      "object": "processus spinosus C2",
+      "bron": "H4 › De suboccipitale spieren",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f229",
+      "subject": "m-obliquus-capitis-inferior",
+      "relatie": "insertie",
+      "object": "achterzijde processus transversus C1",
+      "bron": "H4 › De suboccipitale spieren",
+      "letOp": "enige suboccipitale spier die niet aan het os occipitale hecht",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f230",
+      "subject": "m-obliquus-capitis-superior",
+      "relatie": "origo",
+      "object": "processus transversus C1",
+      "bron": "H4 › De suboccipitale spieren",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f231",
+      "subject": "m-obliquus-capitis-superior",
+      "relatie": "insertie",
+      "object": "os occipitale tussen linea nuchae superior en inferior",
+      "bron": "H4 › De suboccipitale spieren",
+      "letOp": "lateraal van de rectus major",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f232",
+      "subject": "m-rectus-capitis-posterior-minor",
+      "relatie": "functie",
+      "object": "extensie van het hoofd",
+      "bron": "H4 › De suboccipitale spieren",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f233",
+      "subject": "m-rectus-capitis-posterior-minor",
+      "relatie": "functie",
+      "object": "rotatie van het hoofd naar dezelfde zijde",
+      "bron": "H4 › De suboccipitale spieren",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f234",
+      "subject": "n-suboccipitalis",
+      "relatie": "innerveert",
+      "object": "m-rectus-capitis-posterior-minor",
+      "bron": "H4 › De suboccipitale spieren",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f235",
+      "subject": "m-rectus-capitis-posterior-major",
+      "relatie": "functie",
+      "object": "extensie van het hoofd",
+      "bron": "H4 › De suboccipitale spieren",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f236",
+      "subject": "m-rectus-capitis-posterior-major",
+      "relatie": "functie",
+      "object": "rotatie van het hoofd naar dezelfde zijde",
+      "bron": "H4 › De suboccipitale spieren",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f237",
+      "subject": "n-suboccipitalis",
+      "relatie": "innerveert",
+      "object": "m-rectus-capitis-posterior-major",
+      "bron": "H4 › De suboccipitale spieren",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f238",
+      "subject": "m-obliquus-capitis-inferior",
+      "relatie": "functie",
+      "object": "extensie van het hoofd",
+      "bron": "H4 › De suboccipitale spieren",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f239",
+      "subject": "m-obliquus-capitis-inferior",
+      "relatie": "functie",
+      "object": "rotatie van het hoofd naar dezelfde zijde",
+      "bron": "H4 › De suboccipitale spieren",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f240",
+      "subject": "n-suboccipitalis",
+      "relatie": "innerveert",
+      "object": "m-obliquus-capitis-inferior",
+      "bron": "H4 › De suboccipitale spieren",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f241",
+      "subject": "m-obliquus-capitis-superior",
+      "relatie": "functie",
+      "object": "extensie van het hoofd",
+      "bron": "H4 › De suboccipitale spieren",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f242",
+      "subject": "m-obliquus-capitis-superior",
+      "relatie": "functie",
+      "object": "rotatie van het hoofd naar dezelfde zijde",
+      "bron": "H4 › De suboccipitale spieren",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f243",
+      "subject": "n-suboccipitalis",
+      "relatie": "innerveert",
+      "object": "m-obliquus-capitis-superior",
+      "bron": "H4 › De suboccipitale spieren",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f244",
+      "subject": "m-semispinalis-capitis",
+      "relatie": "origo",
+      "object": "dorsale tuberkels processi transversi C4–C7",
+      "bron": "H4 › M. semispinalis capitis",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f245",
+      "subject": "m-semispinalis-capitis",
+      "relatie": "origo",
+      "object": "processi van T1–T6",
+      "bron": "H4 › M. semispinalis capitis",
+      "letOp": "",
+      "teControleren": true,
+      "twijfel": "samenvatting T1–T6, cursus C4–T7"
+    },
+    {
+      "id": "H4-f246",
+      "subject": "m-semispinalis-capitis",
+      "relatie": "insertie",
+      "object": "bd-linea-nuchae-superior",
+      "bron": "H4 › M. semispinalis capitis",
+      "letOp": "net onder de insertie van de trapezius (mediaal)",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f247",
+      "subject": "m-semispinalis-capitis",
+      "relatie": "functie",
+      "object": "extensie van het hoofd",
+      "bron": "H4 › M. semispinalis capitis",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f248",
+      "subject": "m-semispinalis-capitis",
+      "relatie": "functie",
+      "object": "voorkomt dat het hoofd onder de zwaartekracht voorover valt",
+      "bron": "H4 › M. semispinalis capitis",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f249",
+      "subject": "n-dorsale-takken-cervicale-zenuwen",
+      "relatie": "innerveert",
+      "object": "m-semispinalis-capitis",
+      "bron": "H4 › M. semispinalis capitis",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f250",
+      "subject": "m-longissimus-capitis",
+      "relatie": "origo",
+      "object": "processi transversi C4–C7 en T1–T5 (achterzijde)",
+      "bron": "H4 › M. longissimus capitis",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f251",
+      "subject": "m-longissimus-capitis",
+      "relatie": "insertie",
+      "object": "bd-processus-mastoideus",
+      "bron": "H4 › M. longissimus capitis",
+      "letOp": "achterrand",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f252",
+      "subject": "m-longissimus-capitis",
+      "relatie": "functie",
+      "object": "extensie van het hoofd",
+      "bron": "H4 › M. longissimus capitis",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f253",
+      "subject": "m-longissimus-capitis",
+      "relatie": "functie",
+      "object": "rotatie naar dezelfde zijde",
+      "bron": "H4 › M. longissimus capitis",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f254",
+      "subject": "m-longissimus-capitis",
+      "relatie": "functie",
+      "object": "laterale flexie",
+      "bron": "H4 › M. longissimus capitis",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f255",
+      "subject": "m-splenius-capitis",
+      "relatie": "origo",
+      "object": "processi spinosi C7–T3",
+      "bron": "H4 › M. splenius capitis",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f256",
+      "subject": "m-splenius-capitis",
+      "relatie": "origo",
+      "object": "r-ligamentum-nuchae",
+      "bron": "H4 › M. splenius capitis",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f257",
+      "subject": "m-splenius-capitis",
+      "relatie": "insertie",
+      "object": "bd-linea-nuchae-superior",
+      "bron": "H4 › M. splenius capitis",
+      "letOp": "lateraal van de semispinalis capitis",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f258",
+      "subject": "m-splenius-capitis",
+      "relatie": "insertie",
+      "object": "bd-processus-mastoideus",
+      "bron": "H4 › M. splenius capitis",
+      "letOp": "achterkant",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f259",
+      "subject": "m-splenius-capitis",
+      "relatie": "functie",
+      "object": "extensie van het hoofd",
+      "bron": "H4 › M. splenius capitis",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f260",
+      "subject": "m-splenius-capitis",
+      "relatie": "functie",
+      "object": "rotatie naar de homolaterale zijde",
+      "bron": "H4 › M. splenius capitis",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f261",
+      "subject": "m-trapezius",
+      "relatie": "origo",
+      "object": "bd-linea-nuchae-superior",
+      "bron": "H4 › M. trapezius",
+      "letOp": "mediale deel",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f262",
+      "subject": "m-trapezius",
+      "relatie": "origo",
+      "object": "bd-protuberantia-occipitalis-externa",
+      "bron": "H4 › M. trapezius",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f263",
+      "subject": "m-trapezius",
+      "relatie": "origo",
+      "object": "r-ligamentum-nuchae",
+      "bron": "H4 › M. trapezius",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f264",
+      "subject": "m-trapezius",
+      "relatie": "origo",
+      "object": "processi spinosi C7–T12",
+      "bron": "H4 › M. trapezius",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f265",
+      "subject": "m-trapezius",
+      "relatie": "insertie",
+      "object": "bot-clavicula",
+      "bron": "H4 › M. trapezius",
+      "letOp": "laterale derde",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f266",
+      "subject": "m-trapezius",
+      "relatie": "insertie",
+      "object": "bd-acromion",
+      "bron": "H4 › M. trapezius",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f267",
+      "subject": "m-trapezius",
+      "relatie": "insertie",
+      "object": "bd-spina-scapulae",
+      "bron": "H4 › M. trapezius",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f268",
+      "subject": "m-trapezius",
+      "relatie": "functie",
+      "object": "extensie van het hoofd (scapula gefixeerd)",
+      "bron": "H4 › M. trapezius",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f269",
+      "subject": "m-trapezius",
+      "relatie": "functie",
+      "object": "rotatie van het hoofd (scapula gefixeerd)",
+      "bron": "H4 › M. trapezius",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f270",
+      "subject": "m-trapezius",
+      "relatie": "functie",
+      "object": "scapula naar craniaal en mediaal: schouders ophalen (hoofd gefixeerd)",
+      "bron": "H4 › M. trapezius",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f271",
+      "subject": "n-accessorius",
+      "relatie": "innerveert",
+      "object": "m-trapezius",
+      "bron": "H4 › M. trapezius",
+      "letOp": "met cervicale vezels",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f272",
+      "subject": "m-semispinalis-capitis",
+      "relatie": "functie",
+      "object": "rotatie naar de andere zijde (contralateraal)",
+      "bron": "H4 › Hoofdbewegingen: welke spieren?",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f273",
+      "subject": "m-scalenus-anterior",
+      "relatie": "functie",
+      "object": "rotatie naar de andere zijde (contralateraal)",
+      "bron": "H4 › Hoofdbewegingen: welke spieren?",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f274",
+      "subject": "m-longus-colli",
+      "relatie": "functie",
+      "object": "rotatie naar de andere zijde (contralateraal)",
+      "bron": "H4 › Hoofdbewegingen: welke spieren?",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f275",
+      "subject": "m-scalenus-anterior",
+      "relatie": "functie",
+      "object": "flexie van het hoofd",
+      "bron": "H4 › Hoofdbewegingen: welke spieren?",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f276",
+      "subject": "m-scalenus-medius",
+      "relatie": "functie",
+      "object": "flexie van het hoofd",
+      "bron": "H4 › Hoofdbewegingen: welke spieren?",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f277",
+      "subject": "m-sternocleidomastoideus",
+      "relatie": "functie",
+      "object": "extensie (achterste vezels)",
+      "bron": "H4 › Hoofdbewegingen: welke spieren?",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f278",
+      "subject": "m-sternocleidomastoideus",
+      "relatie": "functie",
+      "object": "laterale flexie",
+      "bron": "H4 › Hoofdbewegingen: welke spieren?",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H4-f279",
+      "subject": "m-splenius-capitis",
+      "relatie": "functie",
+      "object": "laterale flexie",
+      "bron": "H4 › Hoofdbewegingen: welke spieren?",
+      "letOp": "",
+      "teControleren": true,
+      "twijfel": "tabel zegt 'm. splenius' zonder 'capitis'"
+    }
+  ],
+  "verwarringen": [
+    {
+      "a": "n-buccalis",
+      "b": "m-buccinator",
+      "uitleg": "De n. buccalis (tak van V3) is sensibel voor wangslijmvlies en -huid; de m. buccinator is een mimische spier en krijgt de n. facialis.",
+      "bron": "H4 › Het principe"
+    },
+    {
+      "a": "m-orbicularis-oculi",
+      "b": "m-levator-palpebrae-superioris",
+      "uitleg": "De orbicularis oculi (n. facialis) sluit het oog; het bovenste ooglid wordt opgetild door de levator palpebrae superioris (n. oculomotorius).",
+      "bron": "H4 › Spieren rond het oog"
+    },
+    {
+      "a": "m-orbicularis-oculi-pars-orbitalis",
+      "b": "m-orbicularis-oculi-pars-palpebralis",
+      "uitleg": "Pars orbitalis: krachtig dichtknijpen; pars palpebralis: zacht sluiten, spontaan knipperen.",
+      "bron": "H4 › Spieren rond het oog"
+    },
+    {
+      "a": "m-levator-anguli-oris",
+      "b": "m-depressor-anguli-oris",
+      "uitleg": "Spiegelbeelden: de levator (maxilla, fossa canina) trekt de mondhoek omhoog, de depressor (mandibula) omlaag.",
+      "bron": "H4 › Spieren van de mond"
+    },
+    {
+      "a": "m-levator-labii-superioris",
+      "b": "m-depressor-labii-inferioris",
+      "uitleg": "Spiegelbeelden: levator labii superioris (maxilla) heft de bovenlip op, depressor labii inferioris (mandibula) trekt de onderlip omlaag.",
+      "bron": "H4 › Spieren van de mond"
+    },
+    {
+      "a": "m-zygomaticus-major",
+      "b": "m-risorius",
+      "uitleg": "Een echte glimlach gebruikt de zygomaticus major (mondhoek naar achter en boven); met alleen de risorius (mondhoek opzij) is hij gemaakt.",
+      "bron": "H4 › Spieren van de mond"
+    },
+    {
+      "a": "m-sternohyoideus",
+      "b": "m-sternothyroideus",
+      "uitleg": "Sternohyoideus: oppervlakkig, manubrium naar corpus hyoidei in één keer. Sternothyroideus: dieper, lager op het manubrium, naar de linea obliqua van het schildkraakbeen.",
+      "bron": "H4 › De infrahyoïdale spieren"
+    },
+    {
+      "a": "m-sternothyroideus",
+      "b": "m-thyrohyoideus",
+      "uitleg": "Het 'trapje': sternothyroideus (manubrium → schildkraakbeen), dan thyrohyoideus (schildkraakbeen → hyoïd).",
+      "bron": "H4 › De infrahyoïdale spieren"
+    },
+    {
+      "a": "m-longus-colli",
+      "b": "m-longus-capitis",
+      "uitleg": "Colli blijft op de halswervels (C3–T3 → C1–C6); capitis gaat tot aan de schedel (pars basilaris ossis occipitalis).",
+      "bron": "H4 › M. longus colli en m. longus capitis"
+    },
+    {
+      "a": "m-obliquus-capitis-inferior",
+      "b": "m-obliquus-capitis-superior",
+      "uitleg": "Obliquus capitis inferior loopt van C2 naar C1 en hecht niet aan het os occipitale; de superior loopt van C1 naar het os occipitale.",
+      "bron": "H4 › De suboccipitale spieren"
+    },
+    {
+      "a": "m-splenius-capitis",
+      "b": "m-sternocleidomastoideus",
+      "uitleg": "Splenius capitis roteert het hoofd naar dezelfde zijde; de sternocleidomastoideus naar de andere zijde.",
+      "bron": "H4 › Hoofdbewegingen: welke spieren?"
+    }
+  ],
+  "routes": [
+    {
+      "id": "route-nekspieren-diep-oppervlakkig",
+      "titel": "Nekspieren van diep naar oppervlakkig",
+      "stappen": [
+        "m. rectus capitis posterior minor",
+        "m. rectus capitis posterior major",
+        "m. obliquus capitis superior",
+        "m. obliquus capitis inferior",
+        "m. semispinalis capitis",
+        "m. longissimus capitis",
+        "m. splenius capitis",
+        "m. trapezius"
+      ],
+      "bron": "H4 › De nekspieren"
+    },
+    {
+      "id": "route-halsspieren-binnen-buiten",
+      "titel": "Halsspieren van binnen naar buiten",
+      "stappen": [
+        "longusspieren (longus colli en capitis)",
+        "scaleni (anterior, medius, posterior)",
+        "m. sternocleidomastoideus",
+        "m. platysma"
+      ],
+      "bron": "H4 › De halsspieren"
+    },
+    {
+      "id": "route-m-omohyoideus",
+      "titel": "Verloop van de m. omohyoideus",
+      "stappen": [
+        "venter inferior vanaf bovenrand scapula",
+        "bijna horizontaal naar mediaal en ventraal",
+        "tussenpees kruist v. jugularis interna",
+        "venter superior naar craniaal, ventraal, mediaal",
+        "insertie onderrand corpus hyoidei"
+      ],
+      "bron": "H4 › De infrahyoïdale spieren"
+    },
+    {
+      "id": "route-infrahyoidaal-trapje",
+      "titel": "Infrahyoïdaal pad van onder naar boven (trapje)",
+      "stappen": [
+        "manubrium sterni",
+        "m. sternothyroideus",
+        "linea obliqua schildkraakbeen",
+        "m. thyrohyoideus",
+        "os hyoideum"
+      ],
+      "bron": "H4 › De infrahyoïdale spieren"
+    }
+  ],
+  "stellingen": [
+    {
+      "id": "H4-s01",
+      "stelling": "De n. buccalis bezenuwt de m. buccinator.",
+      "waar": false,
+      "uitleg": "De buccinator is mimisch en krijgt de n. facialis; de n. buccalis (V3) loopt erdoorheen maar is sensibel.",
+      "bron": "H4 › Het principe",
+      "callout": "letop"
+    },
+    {
+      "id": "H4-s02",
+      "stelling": "De m. buccinator wordt motorisch door de n. facialis geïnnerveerd.",
+      "waar": true,
+      "uitleg": "Mimische spier, dus n. facialis.",
+      "bron": "H4 › Het principe",
+      "callout": "letop"
+    },
+    {
+      "id": "H4-s03",
+      "stelling": "Het oog openen gebeurt door een mimische spier.",
+      "waar": false,
+      "uitleg": "Het bovenste ooglid wordt opgetild door de m. levator palpebrae superioris (oogspier, n. oculomotorius); verder elastische krachten.",
+      "bron": "H4 › Spieren rond het oog",
+      "callout": "letop"
+    },
+    {
+      "id": "H4-s04",
+      "stelling": "De m. levator palpebrae superioris wordt door de n. oculomotorius geïnnerveerd.",
+      "waar": true,
+      "uitleg": "Het is een oogspier (III), geen mimische spier.",
+      "bron": "H4 › Spieren rond het oog",
+      "callout": "letop"
+    },
+    {
+      "id": "H4-s05",
+      "stelling": "De m. buccinator houdt de wang strak, zoals bij een trompettist die blaast zonder bolle wangen.",
+      "waar": true,
+      "uitleg": "'Buccina' = trompet.",
+      "bron": "H4 › Spieren van de mond",
+      "callout": "ezelsbruggetje"
+    },
+    {
+      "id": "H4-s06",
+      "stelling": "De m. depressor labii inferioris eindigt in de bovenlip.",
+      "waar": false,
+      "uitleg": "Fout in de cursus: het is de onderlip.",
+      "bron": "H4 › Spieren van de mond",
+      "callout": "letop"
+    },
+    {
+      "id": "H4-s07",
+      "stelling": "De m. depressor labii inferioris trekt de onderlip naar beneden en lateraal.",
+      "waar": true,
+      "uitleg": "Insertie in de onderlip.",
+      "bron": "H4 › Spieren van de mond",
+      "callout": "letop"
+    },
+    {
+      "id": "H4-s08",
+      "stelling": "De levator anguli oris en de depressor anguli oris zijn elkaars spiegelbeeld voor de mondhoek.",
+      "waar": true,
+      "uitleg": "Levators op de maxilla, depressors op de mandibula.",
+      "bron": "H4 › Spieren van de mond",
+      "callout": "ezelsbruggetje"
+    },
+    {
+      "id": "H4-s09",
+      "stelling": "De 'depressors' van de mond ontspringen op de maxilla.",
+      "waar": false,
+      "uitleg": "De levators liggen op de maxilla, de depressors op de mandibula.",
+      "bron": "H4 › Spieren van de mond",
+      "callout": "ezelsbruggetje"
+    },
+    {
+      "id": "H4-s10",
+      "stelling": "De m. sternohyoideus loopt in één keer van het borstbeen naar het hyoïd.",
+      "waar": true,
+      "uitleg": "De sternohyoideus 'neemt de lift' en ligt erbovenop; sterno → thyro → hyo is het trapje.",
+      "bron": "H4 › De infrahyoïdale spieren",
+      "callout": "ezelsbruggetje"
+    },
+    {
+      "id": "H4-s11",
+      "stelling": "De m. omohyoideus komt van het borstbeen.",
+      "waar": false,
+      "uitleg": "Omo = schouder: de omohyoideus komt van opzij, van de scapula.",
+      "bron": "H4 › De infrahyoïdale spieren",
+      "callout": "ezelsbruggetje"
+    },
+    {
+      "id": "H4-s12",
+      "stelling": "De m. longus colli hecht aan de schedel.",
+      "waar": false,
+      "uitleg": "Colli = van de hals: blijft op de halswervels. Capitis gaat tot aan de schedel.",
+      "bron": "H4 › M. longus colli en m. longus capitis",
+      "callout": "ezelsbruggetje"
+    },
+    {
+      "id": "H4-s13",
+      "stelling": "De m. longus capitis hecht aan de pars basilaris van het os occipitale.",
+      "waar": true,
+      "uitleg": "Capitis = van het hoofd: gaat tot aan de schedel.",
+      "bron": "H4 › M. longus colli en m. longus capitis",
+      "callout": "ezelsbruggetje"
+    },
+    {
+      "id": "H4-s14",
+      "stelling": "De m. obliquus capitis inferior hecht aan het os occipitale.",
+      "waar": false,
+      "uitleg": "Hij loopt van C2 naar C1; het is de enige suboccipitale spier die niet aan het os occipitale hecht.",
+      "bron": "H4 › De suboccipitale spieren",
+      "callout": "letop"
+    },
+    {
+      "id": "H4-s15",
+      "stelling": "De m. splenius capitis draait het hoofd naar de eigen kant.",
+      "waar": true,
+      "uitleg": "Hij wikkelt zich als een sjaal van de middellijn naar opzij en omhoog.",
+      "bron": "H4 › M. splenius capitis",
+      "callout": "ezelsbruggetje"
+    },
+    {
+      "id": "H4-s16",
+      "stelling": "De m. splenius capitis draait het hoofd naar de andere kant.",
+      "waar": false,
+      "uitleg": "Rotatie naar de homolaterale zijde.",
+      "bron": "H4 › M. splenius capitis",
+      "callout": "ezelsbruggetje"
+    },
+    {
+      "id": "H4-s17",
+      "stelling": "De sternocleidomastoideus en de trapezius zijn de enige twee spieren die door de n. accessorius geïnnerveerd worden.",
+      "waar": true,
+      "uitleg": "Zie Let op bij de m. trapezius.",
+      "bron": "H4 › M. trapezius",
+      "callout": "letop"
+    },
+    {
+      "id": "H4-s18",
+      "stelling": "De m. platysma wordt door de n. accessorius geïnnerveerd.",
+      "waar": false,
+      "uitleg": "Alleen sternocleidomastoideus en trapezius krijgen de n. accessorius; de platysma krijgt de n. facialis (ramus colli).",
+      "bron": "H4 › M. trapezius",
+      "callout": "letop"
+    },
+    {
+      "id": "H4-s19",
+      "stelling": "De m. depressor labii inferioris eindigt in de bovenlip, zoals de cursus schrijft.",
+      "waar": false,
+      "uitleg": "Cursusfout: de insertie is de onderlip.",
+      "bron": "H4 › Spieren van de mond",
+      "callout": "cursusfout"
+    }
+  ]
+}

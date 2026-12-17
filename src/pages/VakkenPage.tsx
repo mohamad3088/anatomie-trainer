@@ -25,6 +25,7 @@ import { useBiostatInstellingen } from "../vakken/biostatistiek/opslag";
 import { db } from "../lib/db";
 import { useEpiInstellingen } from "../vakken/epidemiologie/opslag";
 import { useSpijsInstellingen } from "../vakken/spijs/opslag";
+import { useThkInstellingen } from "../vakken/ontleedkunde-thk/opslag";
 import { binnenSelectie as ademSelectie, planAdem, useAdemInstellingen } from "../vakken/adem/opslag";
 import { ONCO_SPECS } from "../vakken/oncologie/kaarten";
 import { binnenSelectie as oncoSelectie, planOnco, useOncoInstellingen, leesOudVak } from "../vakken/oncologie/opslag";
@@ -192,6 +193,25 @@ function useSpijs(): Stand {
   }, [klaar, instKlaar, kaarten, inst, data]);
 }
 
+/** Ontleedkunde THK: FSRS per kaart; de kaarten (databank + generator) worden lui geladen. */
+function useThk(): Stand {
+  const { kaarten, klaar } = useKaarten(0, "ontleedkunde-thk");
+  const [inst, , instKlaar] = useThkInstellingen();
+  const [data, setData] = useState<{ vandaag: number; ids: { id: string; hoofdstuk: string }[] } | null>(null);
+  useEffect(() => {
+    if (!instKlaar) return;
+    void Promise.all([import("../vakken/ontleedkunde-thk/laad"), import("../vakken/ontleedkunde-thk/kaarten")]).then(([l, k]) =>
+      l.laadPlan(inst).then((p) => setData({ vandaag: p.volgorde.length, ids: k.SPECS.filter((s) => s.fsrs && s.herkomst !== "fc").map((s) => ({ id: s.id, hoofdstuk: s.hoofdstuk })) })),
+    );
+  }, [instKlaar, inst]);
+  return useMemo(() => {
+    if (!klaar || !instKlaar || data === null) return null;
+    const ids = data.ids.filter((s) => !inst.hoofdstukken || inst.hoofdstukken.includes(s.hoofdstuk)).map((s) => s.id);
+    const uit = stand(data.vandaag, ids, kaarten.map((k) => k.id), inst.examendatum, new Date().toISOString().slice(0, 10))!;
+    return inst.examendatum ? uit : { ...uit, dagen: null };
+  }, [klaar, instKlaar, kaarten, inst, data]);
+}
+
 function useNefro(): Stand {
   const { kaarten, map, klaar } = useKaarten(0, "nefro");
   const [inst, , instKlaar] = useNefroInstellingen();
@@ -226,7 +246,7 @@ function useThkBiostat(): Stand {
 }
 
 /** Een nieuw vak moet hier zijn stand aanleveren; TypeScript dwingt dat af. */
-const STAND: Record<Vak, () => Stand> = { anatomie: useAnatomie, anatomie2: useAnatomie2, biochemie: useBio, celbiologie: useCel, histologie: useHisto, psychologie: usePsy, nefro: useNefro, adem: useAdem, biostatistiek: useBiostat, oncologie: useOnco, epidemiologie: useEpi, zorgtraject: useZorg, spijs: useSpijs, "thk-biostatistiek": useThkBiostat };
+const STAND: Record<Vak, () => Stand> = { anatomie: useAnatomie, anatomie2: useAnatomie2, biochemie: useBio, celbiologie: useCel, histologie: useHisto, psychologie: usePsy, nefro: useNefro, adem: useAdem, biostatistiek: useBiostat, oncologie: useOnco, epidemiologie: useEpi, zorgtraject: useZorg, spijs: useSpijs, "thk-biostatistiek": useThkBiostat, "ontleedkunde-thk": useThk };
 
 function VakKaart({ vak }: { vak: VakInfo }) {
   const useStand = STAND[vak.id];
@@ -416,7 +436,7 @@ export default function VakkenPage() {
       <section className="space-y-3" aria-label="Meer">
         <div className="flex items-baseline gap-3"><h2 className="text-lg font-bold">Meer</h2><span className="h-px flex-1 self-center bg-slate-200 dark:bg-slate-800" aria-hidden /></div>
         <div className="grid grid-cols-2 gap-3 lg:grid-cols-4">
-          {MEER.filter((m) => opleiding === "geneeskunde" || !m.to.startsWith("/examen")).map((m) => (
+          {MEER.filter((m) => opleiding === "geneeskunde" || !(m.to.startsWith("/examen") || m.to === "/analyse")).map((m) => (
             <Link key={m.to} to={m.to} className="card flex items-center gap-3 !p-3.5">
               <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-slate-100 text-slate-700 dark:bg-slate-800 dark:text-slate-200"><Icoon naam={m.icon} size={18} /></span>
               <span className="min-w-0"><span className="block truncate text-sm font-semibold">{m.titel}</span><span className="block truncate text-xs text-slate-500 dark:text-slate-400">{m.uitleg}</span></span>

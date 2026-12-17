@@ -1,0 +1,604 @@
+{
+ "vragen": [
+  {
+   "id": "z2-01",
+   "nr": 1,
+   "deel": "A",
+   "jaar": "2025–2026",
+   "echt": true,
+   "onderwerp": "Myologie, angiologie, neurologie (2025–2026)",
+   "vraag": "Welke klep zit tussen linker atrium en linker ventrikel?",
+   "antwoord": "De **mitralisklep** (valva mitralis/bicuspidalis, twee slippen). Niet verwarren: de cursustekst verwisselt mitralis en tricuspidalis. Zie H6."
+  },
+  {
+   "id": "z2-02",
+   "nr": 2,
+   "deel": "A",
+   "jaar": "2025–2026",
+   "echt": true,
+   "onderwerp": "Myologie, angiologie, neurologie (2025–2026)",
+   "vraag": "Welke klep zit tussen rechter atrium en rechter ventrikel?",
+   "antwoord": "De **tricuspidalisklep** (drie slippen). \"Tri\" en \"rechts\" hebben allebei een r."
+  },
+  {
+   "id": "z2-03",
+   "nr": 3,
+   "deel": "A",
+   "jaar": "2025–2026",
+   "echt": true,
+   "onderwerp": "Myologie, angiologie, neurologie (2025–2026)",
+   "vraag": "Welke arteries zijn vertakkingen van de a. maxillaris?",
+   "antwoord": "a. auricularis profunda, a. tympanica anterior, **a. meningea media**, **a. alveolaris inferior** (→ a. mentalis), a. masseterica, a. buccalis, aa. temporales profundae, **a. alveolaris superior posterior**, **a. infraorbitalis** (→ aa. alveolares superiores anteriores), **a. palatina descendens** (→ a. palatina major en minores), **a. sphenopalatina**. **Niet**: a. facialis, a. lingualis, a. temporalis superficialis (komen van de carotis externa), a. palatina ascendens (van de facialis)."
+  },
+  {
+   "id": "z2-04",
+   "nr": 4,
+   "deel": "A",
+   "jaar": "2025–2026",
+   "echt": true,
+   "onderwerp": "Myologie, angiologie, neurologie (2025–2026)",
+   "vraag": "Welke arterie bevloeit de schildklier?",
+   "antwoord": "De **a. thyroidea superior** (eerste tak van de a. carotis externa, naar de bovenpool) en de **a. thyroidea inferior** (uit de truncus thyrocervicalis van de a. subclavia, naar de onderpool). Ze anastomoseren."
+  },
+  {
+   "id": "z2-05",
+   "nr": 5,
+   "deel": "A",
+   "jaar": "2025–2026",
+   "echt": true,
+   "onderwerp": "Myologie, angiologie, neurologie (2025–2026)",
+   "vraag": "Welke soort zenuw is de n. opticus?",
+   "antwoord": "**Sensorisch** (zuiver sensorisch: zicht). Net als I en VIII."
+  },
+  {
+   "id": "z2-06",
+   "nr": 6,
+   "deel": "A",
+   "jaar": "2025–2026",
+   "echt": true,
+   "onderwerp": "Myologie, angiologie, neurologie (2025–2026)",
+   "vraag": "Welke zenuw is de negende craniale zenuw?",
+   "antwoord": "De **n. glossopharyngeus**."
+  },
+  {
+   "id": "z2-07",
+   "nr": 7,
+   "deel": "A",
+   "jaar": "2025–2026",
+   "echt": true,
+   "onderwerp": "Myologie, angiologie, neurologie (2025–2026)",
+   "vraag": "Welke zenuw loopt door het foramen rotundum?",
+   "antwoord": "De **n. maxillaris (V2)**, naar de fossa pterygopalatina."
+  },
+  {
+   "id": "z2-08",
+   "nr": 8,
+   "deel": "A",
+   "jaar": "2025–2026",
+   "echt": true,
+   "onderwerp": "Myologie, angiologie, neurologie (2025–2026)",
+   "vraag": "Insertio van de m. splenius capitis?",
+   "antwoord": "De **linea nuchae superior, lateraal van de semispinalis capitis**, en de **achterkant van de processus mastoideus**. (Origo: processus spinosi C7–T3 en ligamentum nuchae.)"
+  },
+  {
+   "id": "z2-09",
+   "nr": 9,
+   "deel": "A",
+   "jaar": "2025–2026",
+   "echt": true,
+   "onderwerp": "Myologie, angiologie, neurologie (2025–2026)",
+   "vraag": "Welke zenuw innerveert de submandibulaire en sublinguale speekselklieren?",
+   "antwoord": "Parasympathisch de **n. facialis (VII)**: via de **chorda tympani**, die meeloopt met de **n. lingualis**, naar het **ganglion submandibulare**. (De parotis krijgt de IX.)"
+  },
+  {
+   "id": "z2-10",
+   "nr": 10,
+   "deel": "A",
+   "jaar": "2025–2026",
+   "echt": true,
+   "onderwerp": "Myologie, angiologie, neurologie (2025–2026)",
+   "vraag": "Welke zenuw voor de somatisch afferente innervatie van de voorste ⅔ van de tong?",
+   "antwoord": "De **n. lingualis** (V3). \"Somatisch afferent\" = gewoon gevoel (tast, pijn, temperatuur). De smaak van de voorste ⅔ is de chorda tympani (VII)."
+  },
+  {
+   "id": "z2-11",
+   "nr": 11,
+   "deel": "A",
+   "jaar": "2025–2026",
+   "echt": true,
+   "onderwerp": "Myologie, angiologie, neurologie (2025–2026)",
+   "vraag": "Wat zijn de functies van de m. hyoglossus?",
+   "antwoord": "De tong **naar beneden (depressie) en naar achter (retractie)** trekken. Hij loopt van het hyoïd (corpus en cornu majus) naar de zijkant van de tong; innervatie n. hypoglossus. (Behandeld in de topografie; in deze samenvatting H7.)"
+  },
+  {
+   "id": "z2-12",
+   "nr": 12,
+   "deel": "A",
+   "jaar": "2025–2026",
+   "echt": true,
+   "onderwerp": "Myologie, angiologie, neurologie (2025–2026)",
+   "vraag": "Welke spieren innerveert de n. hypoglossus?",
+   "antwoord": "Alle **intrinsieke** tongspieren en de extrinsieke **m. genioglossus, m. hyoglossus en m. styloglossus**. Niet de m. palatoglossus (X). Via meelopende C1-vezels ook de m. geniohyoideus en m. thyrohyoideus (en de ansa cervicalis)."
+  },
+  {
+   "id": "z2-13",
+   "nr": 13,
+   "deel": "A",
+   "jaar": "2025–2026",
+   "echt": true,
+   "onderwerp": "Myologie, angiologie, neurologie (2025–2026)",
+   "vraag": "Onder welke structuur bevindt de vagina carotica zich?",
+   "antwoord": "Onder (diep van) de **m. sternocleidomastoideus**. In de schede: a. carotis communis/interna, v. jugularis interna (lateraal) en n. vagus (dorsaal, ertussen)."
+  },
+  {
+   "id": "z2-14",
+   "nr": 14,
+   "deel": "A",
+   "jaar": "2025–2026",
+   "echt": true,
+   "onderwerp": "Myologie, angiologie, neurologie (2025–2026)",
+   "vraag": "Welke zenuwen lopen door de sinus cavernosus?",
+   "antwoord": "In de laterale wand: **III (oculomotorius), IV (trochlearis), V1 (ophthalmicus) en V2 (maxillaris)**. Vrij in de sinus: **VI (abducens)**, naast de **a. carotis interna**."
+  },
+  {
+   "id": "z2-15",
+   "nr": 15,
+   "deel": "A",
+   "jaar": "2025–2026",
+   "echt": true,
+   "onderwerp": "Myologie, angiologie, neurologie (2025–2026)",
+   "vraag": "Welke zenuw innerveert de spieren die aan de mandibula aanhechten?",
+   "antwoord": "De **n. mandibularis (V3)** voor de kauwspieren (masseter, temporalis, pterygoideus medialis en lateralis), de m. mylohyoideus en de venter anterior van de digastricus. Maar: de **mimische spieren** die op de mandibula ontspringen (depressor anguli oris, depressor labii inferioris, mentalis, buccinator, platysma) krijgen de **n. facialis**, de geniohyoideus krijgt **C1**. Lees de opties dus goed."
+  },
+  {
+   "id": "z2-16",
+   "nr": 16,
+   "deel": "A",
+   "jaar": "2025–2026",
+   "echt": true,
+   "onderwerp": "Myologie, angiologie, neurologie (2025–2026)",
+   "vraag": "Welke zenuwen voor de motorische innervatie van de tong?",
+   "antwoord": "De **n. hypoglossus (XII)**, plus de **n. vagus** voor de m. palatoglossus."
+  },
+  {
+   "id": "z2-17",
+   "nr": 17,
+   "deel": "A",
+   "jaar": "2025–2026",
+   "echt": true,
+   "onderwerp": "Myologie, angiologie, neurologie (2025–2026)",
+   "vraag": "Welke zenuw innerveert de m. platysma?",
+   "antwoord": "De **n. facialis** (ramus colli). Hoewel het een halsspier is, is het een mimische (huid)spier."
+  },
+  {
+   "id": "z2-18",
+   "nr": 18,
+   "deel": "A",
+   "jaar": "2025–2026",
+   "echt": true,
+   "onderwerp": "Myologie, angiologie, neurologie (2025–2026)",
+   "vraag": "Welke extraoculaire spier ontstaat aan de voorkant van de oogbol?",
+   "antwoord": "De **m. obliquus inferior**: hij ontspringt vooraan op de orbitabodem, net achter de margo orbitalis inferior. Alle andere ontspringen achteraan (ring van Zinn)."
+  },
+  {
+   "id": "z2-19",
+   "nr": 19,
+   "deel": "A",
+   "jaar": "2025–2026",
+   "echt": true,
+   "onderwerp": "Myologie, angiologie, neurologie (2025–2026)",
+   "vraag": "Welke slagader geeft takken af aan het voorste deel van de circulus van Willis?",
+   "antwoord": "De **a. carotis interna** (via de a. cerebri anterior en de a. communicans anterior). Het achterste deel komt van de **a. basilaris** (aa. vertebrales)."
+  },
+  {
+   "id": "z2-20",
+   "nr": 20,
+   "deel": "A",
+   "jaar": "2025–2026",
+   "echt": true,
+   "onderwerp": "Myologie, angiologie, neurologie (2025–2026)",
+   "vraag": "Door welke opening gaat de a. meningea media?",
+   "antwoord": "Het **foramen spinosum** (in de ala major van het sphenoid)."
+  },
+  {
+   "id": "z2-21",
+   "nr": 21,
+   "deel": "A",
+   "jaar": "2025–2026",
+   "echt": true,
+   "onderwerp": "Myologie, angiologie, neurologie (2025–2026)",
+   "vraag": "Welke zenuw innerveert de buitenzijde van het oor (oorschelp)?",
+   "antwoord": "De **n. auricularis magnus** (plexus cervicalis, C2–C3) voor het grootste, onderste/achterste deel; de **n. auriculotemporalis** (V3) voor het voorste/bovenste deel; de **ramus auricularis n. vagi** voor de gehoorgang en concha. Kies op een meerkeuzevraag de optie die in de lijst staat (meestal de n. auricularis magnus)."
+  },
+  {
+   "id": "z2-22",
+   "nr": 22,
+   "deel": "A",
+   "jaar": "2025–2026",
+   "echt": true,
+   "onderwerp": "Myologie, angiologie, neurologie (2025–2026)",
+   "vraag": "Ter hoogte van welke wervel splitst de a. carotis communis?",
+   "antwoord": "Ter hoogte van **C4**, de bovenrand van het schildkraakbeen."
+  },
+  {
+   "id": "z2-23",
+   "nr": 23,
+   "deel": "A",
+   "jaar": "2025–2026",
+   "echt": true,
+   "onderwerp": "Myologie, angiologie, neurologie (2025–2026)",
+   "vraag": "Ter hoogte van welke structuur takt de a. temporalis superficialis af van de a. carotis externa?",
+   "antwoord": "In de **parotis**, achter het **collum mandibulae**: daar splitst de carotis externa in haar twee eindtakken (temporalis superficialis en maxillaris)."
+  },
+  {
+   "id": "z2-24",
+   "nr": 24,
+   "deel": "A",
+   "jaar": "2025–2026",
+   "echt": true,
+   "onderwerp": "Myologie, angiologie, neurologie (2025–2026)",
+   "vraag": "Wat zijn de functies van de m. longus colli?",
+   "antwoord": "**(Zwakke) flexie van de halswervelzuil** naar voor (en bij eenzijdige contractie wat lateroflexie/rotatie). Origo ventraal C3–T3, insertio ventraal C1–C6."
+  },
+  {
+   "id": "z2-25",
+   "nr": 25,
+   "deel": "A",
+   "jaar": "2025–2026",
+   "echt": true,
+   "onderwerp": "Myologie, angiologie, neurologie (2025–2026)",
+   "vraag": "Welke vaten/zenuwen gaan door het foramen magnum?",
+   "antwoord": "De **medulla oblongata**, de **spinale wortels van de n. accessorius**, de **aa. vertebrales** en de **aa. spinales** (anterior en posterior). **Niet** de n. vagus en de n. glossopharyngeus (die gaan door het foramen jugulare)."
+  },
+  {
+   "id": "z2-26",
+   "nr": 26,
+   "deel": "A",
+   "jaar": "2025–2026",
+   "echt": true,
+   "onderwerp": "Myologie, angiologie, neurologie (2025–2026)",
+   "vraag": "Welke vaten/zenuwen gaan door de fissura orbitalis inferior?",
+   "antwoord": "De **n. infraorbitalis** en de **n. zygomaticus** (V2), de **a. infraorbitalis** (en v. infraorbitalis) en de **v. ophthalmica inferior** (naar de plexus pterygoideus)."
+  },
+  {
+   "id": "z2-27",
+   "nr": 27,
+   "deel": "A",
+   "jaar": "2025–2026",
+   "echt": true,
+   "onderwerp": "Myologie, angiologie, neurologie (2025–2026)",
+   "vraag": "De n. laryngeus recurrens innerveert alle larynxspieren behalve de …?",
+   "antwoord": "De **m. cricothyroideus** (die krijgt de n. laryngeus externus, tak van de n. laryngeus superior)."
+  },
+  {
+   "id": "z2-28",
+   "nr": 28,
+   "deel": "A",
+   "jaar": "2025–2026",
+   "echt": true,
+   "onderwerp": "Myologie, angiologie, neurologie (2025–2026)",
+   "vraag": "Welke suboccipitale spier hecht niet aan het os occipitale?",
+   "antwoord": "De **m. obliquus capitis inferior** (van de processus spinosus C2 naar de processus transversus C1)."
+  },
+  {
+   "id": "z2-29",
+   "nr": 29,
+   "deel": "A",
+   "jaar": "2025–2026",
+   "echt": true,
+   "onderwerp": "Myologie, angiologie, neurologie (2025–2026)",
+   "vraag": "Juist/fout: de a. iliaca communis is een vertakking van de aorta.",
+   "antwoord": "**Juist.** De aorta abdominalis splitst onder L4 in de twee aa. iliacae communes."
+  },
+  {
+   "id": "z2-30",
+   "nr": 30,
+   "deel": "A",
+   "jaar": "2025–2026",
+   "echt": true,
+   "onderwerp": "Myologie, angiologie, neurologie (2025–2026)",
+   "vraag": "Benoemen (lijst van gevraagde structuren)",
+   "antwoord": "onderdelen van het ruggenmerg (radix dorsalis en ventralis, ganglion spinale, n. spinalis, ramus dorsalis en ventralis, rami communicantes, H7); **ductus thoracicus** (H6); **ramus marginalis mandibulae** (H7); **n. femoralis** en a. femoralis (profunda) (H6–H7); **plexus brachialis**; **n. axillaris** (H7)."
+  },
+  {
+   "id": "z2-31",
+   "nr": 31,
+   "deel": "B",
+   "jaar": "2024–2025",
+   "echt": true,
+   "onderwerp": "Myologie, angiologie, neurologie (2025–2026)",
+   "vraag": "Welke tak van de n. maxillaris daalt af door het foramen palatinum minus?",
+   "antwoord": "De **n. palatinus minor** (niet de n. alveolaris superior posterior, die over de tuber maxillae het bot in gaat)."
+  },
+  {
+   "id": "z2-32",
+   "nr": 32,
+   "deel": "B",
+   "jaar": "2024–2025",
+   "echt": true,
+   "onderwerp": "Myologie, angiologie, neurologie (2025–2026)",
+   "vraag": "Welke zenuw(en) gaan door de fissura orbitalis superior?",
+   "antwoord": "III, IV, VI en de drie takken van V1 (n. frontalis, lacrimalis, nasociliaris), plus de v. ophthalmica superior. (De vraag sprak van \"de zenuw van het wiggenbeen naar de fissura\": de fissura ligt tussen ala minor en ala major van het sphenoid.)"
+  },
+  {
+   "id": "z2-33",
+   "nr": 33,
+   "deel": "B",
+   "jaar": "2024–2025",
+   "echt": true,
+   "onderwerp": "Myologie, angiologie, neurologie (2025–2026)",
+   "vraag": "Origo van de m. splenius capitis?",
+   "antwoord": "De **processus spinosi van C7–T3** en het **ligamentum nuchae**."
+  },
+  {
+   "id": "z2-34",
+   "nr": 34,
+   "deel": "B",
+   "jaar": "2024–2025",
+   "echt": true,
+   "onderwerp": "Myologie, angiologie, neurologie (2025–2026)",
+   "vraag": "Welke is de langste craniale zenuw?",
+   "antwoord": "De **n. vagus**."
+  },
+  {
+   "id": "z2-35",
+   "nr": 35,
+   "deel": "B",
+   "jaar": "2024–2025",
+   "echt": true,
+   "onderwerp": "Myologie, angiologie, neurologie (2025–2026)",
+   "vraag": "J/F: de a. laryngea superior is een tak van de a. thyroidea superior.",
+   "antwoord": "**Juist.**"
+  },
+  {
+   "id": "z2-36",
+   "nr": 36,
+   "deel": "B",
+   "jaar": "2024–2025",
+   "echt": true,
+   "onderwerp": "Myologie, angiologie, neurologie (2025–2026)",
+   "vraag": "Welke zenuw bezenuwt de m. nasalis?",
+   "antwoord": "De **n. facialis** (alle mimische spieren)."
+  },
+  {
+   "id": "z2-37",
+   "nr": 37,
+   "deel": "B",
+   "jaar": "2024–2025",
+   "echt": true,
+   "onderwerp": "Myologie, angiologie, neurologie (2025–2026)",
+   "vraag": "Hoe heet het vlies dat het hart bedekt?",
+   "antwoord": "Het **pericard** (pericardium), met een visceraal en een pariëtaal blad en de pericardholte ertussen."
+  },
+  {
+   "id": "z2-38",
+   "nr": 38,
+   "deel": "B",
+   "jaar": "2024–2025",
+   "echt": true,
+   "onderwerp": "Myologie, angiologie, neurologie (2025–2026)",
+   "vraag": "J/F: de n. buccalis bezenuwt de m. buccinator.",
+   "antwoord": "**Fout.** De n. buccalis (V3) is **sensibel** voor huid en slijmvlies van de wang. De m. buccinator wordt **motorisch** door de **n. facialis** (rami buccales) geïnnerveerd."
+  },
+  {
+   "id": "z2-39",
+   "nr": 39,
+   "deel": "B",
+   "jaar": "2024–2025",
+   "echt": true,
+   "onderwerp": "Myologie, angiologie, neurologie (2025–2026)",
+   "vraag": "J/F: de m. biceps brachii heeft als enige functie flexie van de elleboog.",
+   "antwoord": "**Fout.** Hij is ook een krachtige **supinator** van de voorarm en helpt (lange kop) bij flexie van de schouder."
+  },
+  {
+   "id": "z2-40",
+   "nr": 40,
+   "deel": "B",
+   "jaar": "2024–2025",
+   "echt": true,
+   "onderwerp": "Myologie, angiologie, neurologie (2025–2026)",
+   "vraag": "J/F (per optie): structuren die door het foramen magnum lopen: a) n. vagus, b) n. accessorius, c) a. vertebralis, d) n. glossopharyngeus.",
+   "antwoord": "a) **fout** (foramen jugulare); b) **juist** (de spinale wortels komen via het foramen magnum binnen); c) **juist**; d) **fout** (foramen jugulare)."
+  },
+  {
+   "id": "z2-41",
+   "nr": 41,
+   "deel": "B",
+   "jaar": "2024–2025",
+   "echt": true,
+   "onderwerp": "Myologie, angiologie, neurologie (2025–2026)",
+   "vraag": "Osteologie (benoemen) (lijst van gevraagde structuren)",
+   "antwoord": "calcaneus, phalanx proximalis (voet); scapula (margo medialis, margo lateralis, angulus inferior, processus coracoideus); femur (caput, trochanter major); orbita (canalis opticus, fissura orbitalis superior, margo supraorbitalis, foramen infraorbitale, lamina orbitalis ossis ethmoidalis, os nasale); os sphenoidale (fossa hypophysialis/sella turcica, foramen ovale); lamina cribrosa; arcus zygomaticus met tuberculum articulare; foramen mentale; processus coronoideus; spina nasalis anterior; processus styloideus; clavicula (extremitas sternalis en acromialis). Alles staat in H1–H2."
+  },
+  {
+   "id": "z2-42",
+   "nr": 42,
+   "deel": "C",
+   "jaar": "2023–2024",
+   "echt": true,
+   "onderwerp": "Myologie, angiologie, neurologie (2025–2026)",
+   "vraag": "Osteologie (benoemen) (lijst van gevraagde structuren)",
+   "antwoord": "hoofd-hals: os zygomaticum, os temporale, incisura mandibulae, os parietale, maxilla, processus coronoideus, fossa hypophysialis, partes orbitales ossis frontalis, foramen magnum, os nasale, lamina cribrosa. Rest: de delen van de hand (carpalia, metacarpalia, phalanges), scapula, clavicula, wervels (processus transversus, processus spinosus)."
+  },
+  {
+   "id": "z2-43",
+   "nr": 43,
+   "deel": "D",
+   "jaar": "extra",
+   "echt": false,
+   "onderwerp": "Myologie, angiologie, neurologie (2025–2026)",
+   "vraag": "Welke spier opent de mond, maar is geen suprahyoïdale spier?",
+   "antwoord": "De **m. pterygoideus lateralis**: hij trekt de condylus naar voor en onder (translatie) en beweegt de discus."
+  },
+  {
+   "id": "z2-44",
+   "nr": 44,
+   "deel": "D",
+   "jaar": "extra",
+   "echt": false,
+   "onderwerp": "Myologie, angiologie, neurologie (2025–2026)",
+   "vraag": "J/F: de m. stylohyoideus helpt bij het openen van de mond als het hyoïd gefixeerd is.",
+   "antwoord": "**Fout.** Hij trekt het hyoïd naar boven en achter (slikken), maar draagt nooit bij tot de mondopening."
+  },
+  {
+   "id": "z2-45",
+   "nr": 45,
+   "deel": "D",
+   "jaar": "extra",
+   "echt": false,
+   "onderwerp": "Myologie, angiologie, neurologie (2025–2026)",
+   "vraag": "Geef de volgorde van de sluitspieren bij het sluiten van de mond.",
+   "antwoord": "1) m. temporalis (voorste deel, eerste fase), 2) m. pterygoideus medialis, 3) m. masseter (finale sluiting)."
+  },
+  {
+   "id": "z2-46",
+   "nr": 46,
+   "deel": "D",
+   "jaar": "extra",
+   "echt": false,
+   "onderwerp": "Myologie, angiologie, neurologie (2025–2026)",
+   "vraag": "Welke twee zenuwen innerveren de m. digastricus?",
+   "antwoord": "Venter anterior: **n. mylohyoideus (V3)**; venter posterior: **n. facialis (VII)**."
+  },
+  {
+   "id": "z2-47",
+   "nr": 47,
+   "deel": "D",
+   "jaar": "extra",
+   "echt": false,
+   "onderwerp": "Myologie, angiologie, neurologie (2025–2026)",
+   "vraag": "Een patiënt heeft na de extractie van een onderste wijsheidstand een gevoelloze tong aan één kant. Welke zenuw is beschadigd?",
+   "antwoord": "De **n. lingualis**, die vlak linguaal van de M3 loopt."
+  },
+  {
+   "id": "z2-48",
+   "nr": 48,
+   "deel": "D",
+   "jaar": "extra",
+   "echt": false,
+   "onderwerp": "Myologie, angiologie, neurologie (2025–2026)",
+   "vraag": "Waarom geef je in de onderkaak (molaarstreek) een geleidingsanesthesie in plaats van een infiltratie?",
+   "antwoord": "De **dikke cortex** van de mandibula laat het anestheticum niet door. Je verdooft de n. alveolaris inferior bij het **foramen mandibulae** (Spix), waarbij de n. lingualis meestal mee verdoofd wordt."
+  },
+  {
+   "id": "z2-49",
+   "nr": 49,
+   "deel": "D",
+   "jaar": "extra",
+   "echt": false,
+   "onderwerp": "Myologie, angiologie, neurologie (2025–2026)",
+   "vraag": "J/F: de a. carotis interna geeft in de hals de a. thyroidea superior af.",
+   "antwoord": "**Fout.** De carotis interna geeft in de hals **geen** takken af. De a. thyroidea superior komt van de **externa**."
+  },
+  {
+   "id": "z2-50",
+   "nr": 50,
+   "deel": "D",
+   "jaar": "extra",
+   "echt": false,
+   "onderwerp": "Myologie, angiologie, neurologie (2025–2026)",
+   "vraag": "Waarom moet je bij een tuberanesthesie (bovenmolaren) goed aspireren?",
+   "antwoord": "Omdat je in de **plexus pterygoideus** kan spuiten, die met de **sinus cavernosus** in verbinding staat."
+  },
+  {
+   "id": "z2-51",
+   "nr": 51,
+   "deel": "D",
+   "jaar": "extra",
+   "echt": false,
+   "onderwerp": "Myologie, angiologie, neurologie (2025–2026)",
+   "vraag": "Welke opening geeft de n. mandibularis door, en welke de n. facialis bij het verlaten van de schedel?",
+   "antwoord": "V3: het **foramen ovale**. VII: het **foramen stylomastoideum** (na de meatus acusticus internus)."
+  },
+  {
+   "id": "z2-52",
+   "nr": 52,
+   "deel": "D",
+   "jaar": "extra",
+   "echt": false,
+   "onderwerp": "Myologie, angiologie, neurologie (2025–2026)",
+   "vraag": "Welke zenuw innerveert de m. trapezius en de m. sternocleidomastoideus?",
+   "antwoord": "De **n. accessorius (XI)**."
+  },
+  {
+   "id": "z2-53",
+   "nr": 53,
+   "deel": "D",
+   "jaar": "extra",
+   "echt": false,
+   "onderwerp": "Myologie, angiologie, neurologie (2025–2026)",
+   "vraag": "J/F: de m. teres major geeft abductie van de humerus.",
+   "antwoord": "**Fout** (fout in de cursus). Hij geeft **adductie** en **mediale rotatie**."
+  },
+  {
+   "id": "z2-54",
+   "nr": 54,
+   "deel": "D",
+   "jaar": "extra",
+   "echt": false,
+   "onderwerp": "Myologie, angiologie, neurologie (2025–2026)",
+   "vraag": "Welke spieren vormen de rotatorenmanchet?",
+   "antwoord": "m. supraspinatus, m. infraspinatus, m. teres minor, m. subscapularis."
+  },
+  {
+   "id": "z2-55",
+   "nr": 55,
+   "deel": "D",
+   "jaar": "extra",
+   "echt": false,
+   "onderwerp": "Myologie, angiologie, neurologie (2025–2026)",
+   "vraag": "Een patiënt kan na een val de pols en vingers niet meer strekken (\"dropping hand\"). Welke zenuw?",
+   "antwoord": "De **n. radialis** (spiraal rond de humerus, bv. bij een humerusschachtfractuur)."
+  },
+  {
+   "id": "z2-56",
+   "nr": 56,
+   "deel": "D",
+   "jaar": "extra",
+   "echt": false,
+   "onderwerp": "Myologie, angiologie, neurologie (2025–2026)",
+   "vraag": "Waar mondt de ductus thoracicus uit, en wat draineert hij niet?",
+   "antwoord": "In de **linker v. subclavia** (linker veneuze hoek). Hij draineert alles behalve de **rechterhelft van hoofd en hals, de rechter arm en de rechter thorax** (die gaan naar de ductus lymphaticus dexter)."
+  },
+  {
+   "id": "z2-57",
+   "nr": 57,
+   "deel": "D",
+   "jaar": "extra",
+   "echt": false,
+   "onderwerp": "Myologie, angiologie, neurologie (2025–2026)",
+   "vraag": "Welke drie openingen in de ala major, van voor naar achter, en hun inhoud?",
+   "antwoord": "Foramen **rotundum** (V2), **ovale** (V3, n. petrosus minor, v. emissaria), **spinosum** (a. meningea media)."
+  },
+  {
+   "id": "z2-58",
+   "nr": 58,
+   "deel": "D",
+   "jaar": "extra",
+   "echt": false,
+   "onderwerp": "Myologie, angiologie, neurologie (2025–2026)",
+   "vraag": "Welke parasympathische ganglia van het hoofd hangen aan welke tak van de trigeminus?",
+   "antwoord": "Ganglion **ciliare** aan V1 (n. nasociliaris), ganglion **pterygopalatinum** aan V2, ganglia **oticum** en **submandibulare** aan V3."
+  },
+  {
+   "id": "z2-59",
+   "nr": 59,
+   "deel": "D",
+   "jaar": "extra",
+   "echt": false,
+   "onderwerp": "Myologie, angiologie, neurologie (2025–2026)",
+   "vraag": "Welke beenderen vormen de mediale wand van de orbita?",
+   "antwoord": "Lamina orbitalis ossis ethmoidalis, os lacrimale, (corpus) os sphenoidale, en kleine stukjes os frontale en processus frontalis maxillae."
+  },
+  {
+   "id": "z2-60",
+   "nr": 60,
+   "deel": "D",
+   "jaar": "extra",
+   "echt": false,
+   "onderwerp": "Myologie, angiologie, neurologie (2025–2026)",
+   "vraag": "Een bokser gaat knock-out door een slag op de zijkant van de hals. Welke structuur speelt een rol?",
+   "antwoord": "De **sinus caroticus** (baroreceptoren): de reflexmatige daling van bloeddruk en hartslag geeft bewustzijnsverlies."
+  }
+ ]
+}
