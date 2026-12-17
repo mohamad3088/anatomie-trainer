@@ -143,6 +143,31 @@ const SpijsRapport = lazy(() => import("./vakken/spijs/paginas/Rapport"));
 const MorfStart = lazy(() => import("./vakken/morfologie/paginas/Start"));
 const MorfInhoud = lazy(() => import("./vakken/morfologie/paginas/Lezen").then((m) => ({ default: m.Inhoudstafel })));
 const MorfLeesSectie = lazy(() => import("./vakken/morfologie/paginas/Lezen").then((m) => ({ default: m.LeesSectie })));
+// Tandheelkunde – Biostatistiek (staat los van de geneeskundevakken), ook lui geladen
+const ThkBiostatStart = lazy(() => import("./vakken/thk-biostatistiek/paginas/Start"));
+const ThkBiostatInhoud = lazy(() => import("./vakken/thk-biostatistiek/paginas/Lezen").then((m) => ({ default: m.Inhoudstafel })));
+const ThkBiostatLeesSectie = lazy(() => import("./vakken/thk-biostatistiek/paginas/Lezen").then((m) => ({ default: m.LeesSectie })));
+const ThkBiostatGroteLijn = lazy(() => import("./vakken/thk-biostatistiek/paginas/Lezen").then((m) => ({ default: m.GroteLijn })));
+const ThkBiostatExamenkaart = lazy(() => import("./vakken/thk-biostatistiek/paginas/Lezen").then((m) => ({ default: m.Examenkaart })));
+// Ontleedkunde THK (1e bachelor tandheelkunde) wordt pas geladen als je het vak opent
+const ThkStart = lazy(() => import("./vakken/ontleedkunde-thk/paginas/Start"));
+const ThkSessie = lazy(() => import("./vakken/ontleedkunde-thk/paginas/Sessie"));
+const ThkStructuren = lazy(() => import("./vakken/ontleedkunde-thk/paginas/Structuren"));
+const ThkOefenen = lazy(() => import("./vakken/ontleedkunde-thk/paginas/Oefenen"));
+const ThkFlashcards = lazy(() => import("./vakken/ontleedkunde-thk/paginas/Flashcards"));
+const ThkBenoemen = lazy(() => import("./vakken/ontleedkunde-thk/paginas/Benoemen"));
+const ThkForamina = lazy(() => import("./vakken/ontleedkunde-thk/paginas/Foramina"));
+const ThkRoutes = lazy(() => import("./vakken/ontleedkunde-thk/paginas/Routes"));
+const ThkInnervatie = lazy(() => import("./vakken/ontleedkunde-thk/paginas/Innervatie"));
+const ThkSpierlogica = lazy(() => import("./vakken/ontleedkunde-thk/paginas/Spierlogica"));
+const ThkDetective = lazy(() => import("./vakken/ontleedkunde-thk/paginas/Detective"));
+const ThkStrikvragen = lazy(() => import("./vakken/ontleedkunde-thk/paginas/Strikvragen"));
+const ThkProefexamen = lazy(() => import("./vakken/ontleedkunde-thk/paginas/Proefexamen"));
+const ThkOud = lazy(() => import("./vakken/ontleedkunde-thk/paginas/Oud"));
+const ThkRapport = lazy(() => import("./vakken/ontleedkunde-thk/paginas/Rapport"));
+const ThkInhoudstafel = lazy(() => import("./vakken/ontleedkunde-thk/paginas/Lezen").then((m) => ({ default: m.Inhoudstafel })));
+const ThkLeesSectie = lazy(() => import("./vakken/ontleedkunde-thk/paginas/Lezen").then((m) => ({ default: m.LeesSectie })));
+const ThkGroteLijn = lazy(() => import("./vakken/ontleedkunde-thk/paginas/Lezen").then((m) => ({ default: m.GroteLijn })));
 import OudExamenAnalysePage from "./pages/OudExamenAnalysePage";
 import LoginPage from "./pages/LoginPage";
 
@@ -263,6 +288,29 @@ export default function App() {
           <Route path="/morf" element={epi(<MorfStart />)} />
           <Route path="/morf/lezen" element={epi(<MorfInhoud />)} />
           <Route path="/morf/lezen/:sectie" element={epi(<MorfLeesSectie />)} />
+          <Route path="/thk/biostat" element={epi(<ThkBiostatStart />)} />
+          <Route path="/thk/biostat/lezen" element={epi(<ThkBiostatInhoud />)} />
+          <Route path="/thk/biostat/lezen/:sectie" element={epi(<ThkBiostatLeesSectie />)} />
+          <Route path="/thk/biostat/grote-lijn" element={epi(<ThkBiostatGroteLijn />)} />
+          <Route path="/thk/biostat/examenkaart" element={epi(<ThkBiostatExamenkaart />)} />
+          <Route path="/thk-ontleed" element={epi(<ThkStart />)} />
+          <Route path="/thk-ontleed/sessie" element={epi(<ThkSessie />)} />
+          <Route path="/thk-ontleed/lezen" element={epi(<ThkInhoudstafel />)} />
+          <Route path="/thk-ontleed/lezen/:sectie" element={epi(<ThkLeesSectie />)} />
+          <Route path="/thk-ontleed/grote-lijn" element={epi(<ThkGroteLijn />)} />
+          <Route path="/thk-ontleed/structuren" element={epi(<ThkStructuren />)} />
+          <Route path="/thk-ontleed/oefenen" element={epi(<ThkOefenen />)} />
+          <Route path="/thk-ontleed/flashcards" element={epi(<ThkFlashcards />)} />
+          <Route path="/thk-ontleed/benoemen" element={epi(<ThkBenoemen />)} />
+          <Route path="/thk-ontleed/foramina" element={epi(<ThkForamina />)} />
+          <Route path="/thk-ontleed/routes" element={epi(<ThkRoutes />)} />
+          <Route path="/thk-ontleed/innervatie" element={epi(<ThkInnervatie />)} />
+          <Route path="/thk-ontleed/spierlogica" element={epi(<ThkSpierlogica />)} />
+          <Route path="/thk-ontleed/detective" element={epi(<ThkDetective />)} />
+          <Route path="/thk-ontleed/strikvragen" element={epi(<ThkStrikvragen />)} />
+          <Route path="/thk-ontleed/examen" element={epi(<ThkProefexamen />)} />
+          <Route path="/thk-ontleed/oud" element={epi(<ThkOud />)} />
+          <Route path="/thk-ontleed/rapport" element={epi(<ThkRapport />)} />
           <Route path="/onco" element={<OncoStart />} />
           <Route path="/onco/sessie" element={<OncoSessie />} />
           <Route path="/onco/lezen" element={<OncoInhoud />} />

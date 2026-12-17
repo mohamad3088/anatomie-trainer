@@ -1,0 +1,6528 @@
+{
+  "hoofdstuk": "H2",
+  "entiteiten": [
+    {
+      "id": "w-cervicale-wervel",
+      "naam": "vertebrae cervicales",
+      "synoniemen": [
+        "halswervel",
+        "halswervels",
+        "C3–C7",
+        "cervicale wervel"
+      ],
+      "soort": "wervel",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Halswervels (vertebrae cervicales)",
+      "buitenExamen": false
+    },
+    {
+      "id": "w-atlas",
+      "naam": "atlas",
+      "synoniemen": [
+        "C1",
+        "eerste halswervel"
+      ],
+      "soort": "wervel",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Halswervels (vertebrae cervicales)",
+      "buitenExamen": false
+    },
+    {
+      "id": "w-axis",
+      "naam": "axis",
+      "synoniemen": [
+        "C2",
+        "tweede halswervel"
+      ],
+      "soort": "wervel",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Halswervels (vertebrae cervicales)",
+      "buitenExamen": false
+    },
+    {
+      "id": "w-c7",
+      "naam": "C7",
+      "synoniemen": [
+        "vertebra prominens"
+      ],
+      "soort": "wervel",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Halswervels (vertebrae cervicales)",
+      "buitenExamen": false
+    },
+    {
+      "id": "w-thoracale-wervel",
+      "naam": "vertebrae thoracicae",
+      "synoniemen": [
+        "borstwervel",
+        "borstwervels",
+        "thoracale wervel",
+        "T",
+        "Th"
+      ],
+      "soort": "wervel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Borstwervels (vertebrae thoracicae)",
+      "buitenExamen": false
+    },
+    {
+      "id": "w-lumbale-wervel",
+      "naam": "vertebrae lumbales",
+      "synoniemen": [
+        "lendenwervel",
+        "lendenwervels",
+        "lumbale wervel"
+      ],
+      "soort": "wervel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Lendenwervels (vertebrae lumbales)",
+      "buitenExamen": false
+    },
+    {
+      "id": "w-l1",
+      "naam": "L1",
+      "synoniemen": [
+        "eerste lendenwervel"
+      ],
+      "soort": "wervel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Lendenwervels (vertebrae lumbales)",
+      "buitenExamen": false
+    },
+    {
+      "id": "w-s1",
+      "naam": "S1",
+      "synoniemen": [
+        "eerste sacrale wervel"
+      ],
+      "soort": "wervel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Os sacrum en os coccygis",
+      "buitenExamen": false
+    },
+    {
+      "id": "w-sacrum",
+      "naam": "os sacrum",
+      "synoniemen": [
+        "sacrum",
+        "heiligbeen"
+      ],
+      "soort": "wervel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Os sacrum en os coccygis",
+      "buitenExamen": false
+    },
+    {
+      "id": "w-coccyx",
+      "naam": "os coccygis",
+      "synoniemen": [
+        "coccyx",
+        "stuitbeen"
+      ],
+      "soort": "wervel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Os sacrum en os coccygis",
+      "buitenExamen": false
+    },
+    {
+      "id": "r-ruggenmerg",
+      "naam": "ruggenmerg",
+      "synoniemen": [],
+      "soort": "regio",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › De typische wervel",
+      "buitenExamen": false
+    },
+    {
+      "id": "n-spinalis",
+      "naam": "nervus spinalis",
+      "synoniemen": [
+        "spinale zenuw"
+      ],
+      "soort": "zenuw",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › De typische wervel",
+      "buitenExamen": false
+    },
+    {
+      "id": "a-vertebralis",
+      "naam": "a. vertebralis",
+      "synoniemen": [
+        "arteria vertebralis"
+      ],
+      "soort": "arterie",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Halswervels (vertebrae cervicales)",
+      "buitenExamen": false
+    },
+    {
+      "id": "r-wervelzuil",
+      "naam": "columna vertebralis",
+      "synoniemen": [
+        "wervelzuil",
+        "rachis"
+      ],
+      "soort": "regio",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Opbouw en krommingen",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-corpus-vertebrae",
+      "naam": "corpus vertebrae",
+      "synoniemen": [
+        "wervellichaam"
+      ],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › De typische wervel",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-arcus-vertebrae",
+      "naam": "arcus vertebrae",
+      "synoniemen": [
+        "wervelboog"
+      ],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › De typische wervel",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-pediculus-arcus-vertebrae",
+      "naam": "pediculus",
+      "synoniemen": [
+        "pediculi",
+        "pedikel"
+      ],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › De typische wervel",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-lamina-arcus-vertebrae",
+      "naam": "lamina",
+      "synoniemen": [
+        "laminae"
+      ],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › De typische wervel",
+      "buitenExamen": false
+    },
+    {
+      "id": "op-foramen-vertebrale",
+      "naam": "foramen vertebrale",
+      "synoniemen": [],
+      "soort": "opening",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › De typische wervel",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-processus-spinosus",
+      "naam": "processus spinosus",
+      "synoniemen": [
+        "doornuitsteeksel"
+      ],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › De typische wervel",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-processus-spinosus-bifidus",
+      "naam": "processus spinosus bifidus",
+      "synoniemen": [
+        "gevorkte processus spinosus",
+        "processus spinosus met twee knobbels"
+      ],
+      "soort": "botonderdeel",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Halswervels (vertebrae cervicales)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-processus-transversus",
+      "naam": "processus transversus",
+      "synoniemen": [
+        "processus transversi",
+        "dwarsuitsteeksel"
+      ],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › De typische wervel",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-processus-articularis-superior",
+      "naam": "processus articularis superior",
+      "synoniemen": [
+        "processus articulares superiores"
+      ],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › De typische wervel",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-processus-articularis-inferior",
+      "naam": "processus articularis inferior",
+      "synoniemen": [
+        "processus articulares inferiores"
+      ],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › De typische wervel",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-incisura-vertebralis-superior",
+      "naam": "incisura vertebralis superior",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › De typische wervel",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-incisura-vertebralis-inferior",
+      "naam": "incisura vertebralis inferior",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › De typische wervel",
+      "buitenExamen": false
+    },
+    {
+      "id": "op-foramen-intervertebrale",
+      "naam": "foramen intervertebrale",
+      "synoniemen": [],
+      "soort": "opening",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › De typische wervel",
+      "buitenExamen": false
+    },
+    {
+      "id": "r-discus-intervertebralis",
+      "naam": "discus intervertebralis",
+      "synoniemen": [
+        "tussenwervelschijf",
+        "disci intervertebrales"
+      ],
+      "soort": "regio",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › De typische wervel",
+      "buitenExamen": false
+    },
+    {
+      "id": "r-anulus-fibrosus",
+      "naam": "anulus fibrosus",
+      "synoniemen": [
+        "vezelige ring"
+      ],
+      "soort": "regio",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › De typische wervel",
+      "buitenExamen": false
+    },
+    {
+      "id": "r-nucleus-pulposus",
+      "naam": "nucleus pulposus",
+      "synoniemen": [
+        "geleiachtige kern"
+      ],
+      "soort": "regio",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › De typische wervel",
+      "buitenExamen": false
+    },
+    {
+      "id": "op-foramen-transversarium",
+      "naam": "foramen transversarium",
+      "synoniemen": [],
+      "soort": "opening",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Halswervels (vertebrae cervicales)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-tuberculum-anterius-vertebrae-cervicalis",
+      "naam": "tuberculum anterius",
+      "synoniemen": [
+        "tuberculum anterius processus transversi"
+      ],
+      "soort": "botonderdeel",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Halswervels (vertebrae cervicales)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-tuberculum-posterius-vertebrae-cervicalis",
+      "naam": "tuberculum posterius",
+      "synoniemen": [
+        "tuberculum posterius processus transversi"
+      ],
+      "soort": "botonderdeel",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Halswervels (vertebrae cervicales)",
+      "buitenExamen": false
+    },
+    {
+      "id": "op-sulcus-nervi-spinalis",
+      "naam": "sulcus nervi spinalis",
+      "synoniemen": [],
+      "soort": "opening",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Halswervels (vertebrae cervicales)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-massa-lateralis-atlantis",
+      "naam": "massa lateralis",
+      "synoniemen": [
+        "massae laterales"
+      ],
+      "soort": "botonderdeel",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Halswervels (vertebrae cervicales)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-arcus-anterior-atlantis",
+      "naam": "arcus anterior",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Halswervels (vertebrae cervicales)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-arcus-posterior-atlantis",
+      "naam": "arcus posterior",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Halswervels (vertebrae cervicales)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-tuberculum-anterius-atlantis",
+      "naam": "tuberculum anterius",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Halswervels (vertebrae cervicales)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-fovea-dentis",
+      "naam": "fovea dentis",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Halswervels (vertebrae cervicales)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-tuberculum-posterius-atlantis",
+      "naam": "tuberculum posterius",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Halswervels (vertebrae cervicales)",
+      "buitenExamen": false
+    },
+    {
+      "id": "op-sulcus-arteriae-vertebralis",
+      "naam": "sulcus arteriae vertebralis",
+      "synoniemen": [],
+      "soort": "opening",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Halswervels (vertebrae cervicales)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-facies-articularis-superior-atlantis",
+      "naam": "facies articularis superior",
+      "synoniemen": [
+        "fovea articularis superior"
+      ],
+      "soort": "botonderdeel",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Halswervels (vertebrae cervicales)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-facies-articularis-inferior-atlantis",
+      "naam": "facies articularis inferior",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Halswervels (vertebrae cervicales)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-condylus-occipitalis",
+      "naam": "condylus occipitalis",
+      "synoniemen": [
+        "condyli occipitales"
+      ],
+      "soort": "botonderdeel",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Halswervels (vertebrae cervicales)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-dens-axis",
+      "naam": "dens axis",
+      "synoniemen": [
+        "dens"
+      ],
+      "soort": "botonderdeel",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Halswervels (vertebrae cervicales)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-facies-articularis-anterior-dentis",
+      "naam": "facies articularis anterior",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Halswervels (vertebrae cervicales)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-facies-articularis-posterior-dentis",
+      "naam": "facies articularis posterior",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Halswervels (vertebrae cervicales)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-fovea-costalis-superior",
+      "naam": "fovea costalis superior",
+      "synoniemen": [
+        "foveae costales"
+      ],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Borstwervels (vertebrae thoracicae)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-fovea-costalis-inferior",
+      "naam": "fovea costalis inferior",
+      "synoniemen": [
+        "foveae costales"
+      ],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Borstwervels (vertebrae thoracicae)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-fovea-costalis-processus-transversi",
+      "naam": "fovea costalis processus transversi",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Borstwervels (vertebrae thoracicae)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-processus-costalis",
+      "naam": "processus costalis",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Lendenwervels (vertebrae lumbales)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-processus-mamillaris",
+      "naam": "processus mamillaris",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Lendenwervels (vertebrae lumbales)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-processus-accessorius",
+      "naam": "processus accessorius",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Lendenwervels (vertebrae lumbales)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-facies-pelvina-ossis-sacri",
+      "naam": "facies pelvina",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Os sacrum en os coccygis",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-lineae-transversae-ossis-sacri",
+      "naam": "lineae transversae",
+      "synoniemen": [
+        "versmeltingslijnen"
+      ],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Os sacrum en os coccygis",
+      "buitenExamen": false
+    },
+    {
+      "id": "op-foramina-sacralia-anteriora",
+      "naam": "foramina sacralia anteriora",
+      "synoniemen": [],
+      "soort": "opening",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Os sacrum en os coccygis",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-promontorium",
+      "naam": "promontorium",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Os sacrum en os coccygis",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-facies-dorsalis-ossis-sacri",
+      "naam": "facies dorsalis",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Os sacrum en os coccygis",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-crista-sacralis-mediana",
+      "naam": "crista sacralis mediana",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Os sacrum en os coccygis",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-crista-sacralis-intermedia",
+      "naam": "crista sacralis intermedia",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Os sacrum en os coccygis",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-crista-sacralis-lateralis",
+      "naam": "crista sacralis lateralis",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Os sacrum en os coccygis",
+      "buitenExamen": false
+    },
+    {
+      "id": "op-foramina-sacralia-posteriora",
+      "naam": "foramina sacralia posteriora",
+      "synoniemen": [],
+      "soort": "opening",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Os sacrum en os coccygis",
+      "buitenExamen": false
+    },
+    {
+      "id": "op-hiatus-sacralis",
+      "naam": "hiatus sacralis",
+      "synoniemen": [],
+      "soort": "opening",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Os sacrum en os coccygis",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-cornua-sacralia",
+      "naam": "cornua sacralia",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Os sacrum en os coccygis",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-facies-auricularis-ossis-sacri",
+      "naam": "facies auricularis",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Os sacrum en os coccygis",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-tuberositas-sacralis",
+      "naam": "tuberositas sacralis",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Os sacrum en os coccygis",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-ala-ossis-sacri",
+      "naam": "ala ossis sacri",
+      "synoniemen": [
+        "alae ossis sacri"
+      ],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Os sacrum en os coccygis",
+      "buitenExamen": false
+    },
+    {
+      "id": "op-canalis-sacralis",
+      "naam": "canalis sacralis",
+      "synoniemen": [],
+      "soort": "opening",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Os sacrum en os coccygis",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-apex-ossis-sacri",
+      "naam": "apex ossis sacri",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Os sacrum en os coccygis",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-cornua-coccygea",
+      "naam": "cornua coccygea",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Os sacrum en os coccygis",
+      "buitenExamen": false
+    },
+    {
+      "id": "r-thorax",
+      "naam": "thorax",
+      "synoniemen": [
+        "borstkas"
+      ],
+      "soort": "regio",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › De thorax",
+      "buitenExamen": false
+    },
+    {
+      "id": "bot-sternum",
+      "naam": "sternum",
+      "synoniemen": [
+        "borstbeen"
+      ],
+      "soort": "bot",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Sternum (borstbeen)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bot-costa",
+      "naam": "costa",
+      "synoniemen": [
+        "costae",
+        "rib",
+        "ribben"
+      ],
+      "soort": "bot",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Ribben (costae)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bot-costae-verae",
+      "naam": "costae verae",
+      "synoniemen": [
+        "echte ribben",
+        "ribben 1–7"
+      ],
+      "soort": "bot",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Ribben (costae)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bot-costae-spuriae",
+      "naam": "costae spuriae",
+      "synoniemen": [
+        "valse ribben",
+        "ribben 8–10"
+      ],
+      "soort": "bot",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Ribben (costae)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bot-costae-fluctuantes",
+      "naam": "costae fluctuantes",
+      "synoniemen": [
+        "zwevende ribben",
+        "ribben 11–12"
+      ],
+      "soort": "bot",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Ribben (costae)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-caput-costae",
+      "naam": "caput costae",
+      "synoniemen": [
+        "ribkop"
+      ],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Ribben (costae)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-collum-costae",
+      "naam": "collum costae",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Ribben (costae)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-tuberculum-costae",
+      "naam": "tuberculum costae",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Ribben (costae)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-corpus-costae",
+      "naam": "corpus costae",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Ribben (costae)",
+      "buitenExamen": false
+    },
+    {
+      "id": "op-sulcus-costae",
+      "naam": "sulcus costae",
+      "synoniemen": [],
+      "soort": "opening",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Ribben (costae)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-manubrium-sterni",
+      "naam": "manubrium sterni",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Sternum (borstbeen)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-corpus-sterni",
+      "naam": "corpus sterni",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Sternum (borstbeen)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-processus-xiphoideus",
+      "naam": "processus xiphoideus",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Sternum (borstbeen)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-incisura-jugularis-sterni",
+      "naam": "incisura jugularis",
+      "synoniemen": [
+        "incisura suprasternalis"
+      ],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Sternum (borstbeen)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-incisura-clavicularis-sterni",
+      "naam": "incisura clavicularis",
+      "synoniemen": [
+        "incisurae claviculares"
+      ],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Sternum (borstbeen)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-incisurae-costales-sterni",
+      "naam": "incisurae costales I–VII",
+      "synoniemen": [
+        "incisura costalis"
+      ],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Sternum (borstbeen)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-angulus-sterni",
+      "naam": "angulus sterni",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Sternum (borstbeen)",
+      "buitenExamen": false
+    },
+    {
+      "id": "r-schoudergordel",
+      "naam": "schoudergordel",
+      "synoniemen": [],
+      "soort": "regio",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › De schoudergordel",
+      "buitenExamen": false
+    },
+    {
+      "id": "bot-clavicula",
+      "naam": "clavicula",
+      "synoniemen": [
+        "sleutelbeen"
+      ],
+      "soort": "bot",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Clavicula (sleutelbeen)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bot-scapula",
+      "naam": "scapula",
+      "synoniemen": [
+        "schouderblad"
+      ],
+      "soort": "bot",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Scapula (schouderblad)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-extremitas-sternalis-claviculae",
+      "naam": "extremitas sternalis",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Clavicula (sleutelbeen)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-extremitas-acromialis-claviculae",
+      "naam": "extremitas acromialis",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Clavicula (sleutelbeen)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-tuberculum-conoideum",
+      "naam": "tuberculum conoideum",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Clavicula (sleutelbeen)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-linea-trapezoidea",
+      "naam": "linea trapezoidea",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Clavicula (sleutelbeen)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-impressio-ligamenti-costoclavicularis",
+      "naam": "impressio ligamenti costoclavicularis",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Clavicula (sleutelbeen)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-sulcus-musculi-subclavii",
+      "naam": "sulcus musculi subclavii",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Clavicula (sleutelbeen)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-margo-superior-scapulae",
+      "naam": "margo superior",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Scapula (schouderblad)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-incisura-scapulae",
+      "naam": "incisura scapulae",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Scapula (schouderblad)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-margo-medialis-scapulae",
+      "naam": "margo medialis",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Scapula (schouderblad)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-margo-lateralis-scapulae",
+      "naam": "margo lateralis",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Scapula (schouderblad)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-angulus-superior-scapulae",
+      "naam": "angulus superior",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Scapula (schouderblad)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-angulus-inferior-scapulae",
+      "naam": "angulus inferior",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Scapula (schouderblad)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-facies-costalis-scapulae",
+      "naam": "facies costalis",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Scapula (schouderblad)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-fossa-subscapularis",
+      "naam": "fossa subscapularis",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Scapula (schouderblad)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-spina-scapulae",
+      "naam": "spina scapulae",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Scapula (schouderblad)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-fossa-supraspinata",
+      "naam": "fossa supraspinata",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Scapula (schouderblad)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-fossa-infraspinata",
+      "naam": "fossa infraspinata",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Scapula (schouderblad)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-acromion",
+      "naam": "acromion",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Scapula (schouderblad)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-angulus-acromii",
+      "naam": "angulus acromii",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Scapula (schouderblad)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-cavitas-glenoidalis",
+      "naam": "cavitas glenoidalis",
+      "synoniemen": [
+        "gewrichtskom"
+      ],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Scapula (schouderblad)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-tuberculum-supraglenoidale",
+      "naam": "tuberculum supraglenoidale",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Scapula (schouderblad)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-tuberculum-infraglenoidale",
+      "naam": "tuberculum infraglenoidale",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Scapula (schouderblad)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-collum-scapulae",
+      "naam": "collum scapulae",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Scapula (schouderblad)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-processus-coracoideus",
+      "naam": "processus coracoideus",
+      "synoniemen": [
+        "ravenbek"
+      ],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Scapula (schouderblad)",
+      "buitenExamen": false
+    },
+    {
+      "id": "m-biceps-brachii",
+      "naam": "m. biceps brachii",
+      "synoniemen": [
+        "musculus biceps brachii",
+        "m. biceps",
+        "biceps"
+      ],
+      "soort": "spier",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Scapula (schouderblad)",
+      "buitenExamen": false
+    },
+    {
+      "id": "m-triceps-brachii",
+      "naam": "m. triceps brachii",
+      "synoniemen": [
+        "musculus triceps brachii",
+        "m. triceps",
+        "triceps"
+      ],
+      "soort": "spier",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Scapula (schouderblad)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bot-humerus",
+      "naam": "humerus",
+      "synoniemen": [
+        "opperarmbeen",
+        "bovenarm"
+      ],
+      "soort": "bot",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Humerus (opperarmbeen)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bot-ulna",
+      "naam": "ulna",
+      "synoniemen": [
+        "ellepijp"
+      ],
+      "soort": "bot",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Ulna (ellepijp)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bot-radius",
+      "naam": "radius",
+      "synoniemen": [
+        "spaakbeen"
+      ],
+      "soort": "bot",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Radius (spaakbeen)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-caput-humeri",
+      "naam": "caput humeri",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Humerus (opperarmbeen)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-collum-anatomicum-humeri",
+      "naam": "collum anatomicum",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Humerus (opperarmbeen)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-tuberculum-majus-humeri",
+      "naam": "tuberculum majus",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Humerus (opperarmbeen)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-tuberculum-minus-humeri",
+      "naam": "tuberculum minus",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Humerus (opperarmbeen)",
+      "buitenExamen": false
+    },
+    {
+      "id": "op-sulcus-intertubercularis",
+      "naam": "sulcus intertubercularis",
+      "synoniemen": [],
+      "soort": "opening",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Humerus (opperarmbeen)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-crista-tuberculi-majoris",
+      "naam": "crista tuberculi majoris",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Humerus (opperarmbeen)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-crista-tuberculi-minoris",
+      "naam": "crista tuberculi minoris",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Humerus (opperarmbeen)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-collum-chirurgicum-humeri",
+      "naam": "collum chirurgicum",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Humerus (opperarmbeen)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-corpus-humeri",
+      "naam": "corpus humeri",
+      "synoniemen": [
+        "schacht"
+      ],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Humerus (opperarmbeen)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-tuberositas-deltoidea",
+      "naam": "tuberositas deltoidea",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Humerus (opperarmbeen)",
+      "buitenExamen": false
+    },
+    {
+      "id": "m-deltoideus",
+      "naam": "m. deltoideus",
+      "synoniemen": [
+        "musculus deltoideus"
+      ],
+      "soort": "spier",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Humerus (opperarmbeen)",
+      "buitenExamen": false
+    },
+    {
+      "id": "op-sulcus-nervi-radialis",
+      "naam": "sulcus nervi radialis",
+      "synoniemen": [],
+      "soort": "opening",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Humerus (opperarmbeen)",
+      "buitenExamen": false
+    },
+    {
+      "id": "n-radialis",
+      "naam": "n. radialis",
+      "synoniemen": [
+        "nervus radialis"
+      ],
+      "soort": "zenuw",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Humerus (opperarmbeen)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-trochlea-humeri",
+      "naam": "trochlea humeri",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Humerus (opperarmbeen)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-capitulum-humeri",
+      "naam": "capitulum humeri",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Humerus (opperarmbeen)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-fossa-coronoidea",
+      "naam": "fossa coronoidea",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Humerus (opperarmbeen)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-fossa-radialis",
+      "naam": "fossa radialis",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Humerus (opperarmbeen)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-fossa-olecrani",
+      "naam": "fossa olecrani",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Humerus (opperarmbeen)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-epicondylus-medialis-humeri",
+      "naam": "epicondylus medialis",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Humerus (opperarmbeen)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-epicondylus-lateralis-humeri",
+      "naam": "epicondylus lateralis",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Humerus (opperarmbeen)",
+      "buitenExamen": false
+    },
+    {
+      "id": "op-sulcus-nervi-ulnaris",
+      "naam": "sulcus nervi ulnaris",
+      "synoniemen": [
+        "weduwnaarsbotje"
+      ],
+      "soort": "opening",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Humerus (opperarmbeen)",
+      "buitenExamen": false
+    },
+    {
+      "id": "n-ulnaris",
+      "naam": "n. ulnaris",
+      "synoniemen": [
+        "nervus ulnaris"
+      ],
+      "soort": "zenuw",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Humerus (opperarmbeen)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-incisura-trochlearis",
+      "naam": "incisura trochlearis",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Ulna (ellepijp)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-olecranon",
+      "naam": "olecranon",
+      "synoniemen": [
+        "elleboogpunt"
+      ],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Ulna (ellepijp)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-processus-coronoideus-ulnae",
+      "naam": "processus coronoideus",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Ulna (ellepijp)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-tuberositas-ulnae",
+      "naam": "tuberositas ulnae",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Ulna (ellepijp)",
+      "buitenExamen": false
+    },
+    {
+      "id": "m-brachialis",
+      "naam": "m. brachialis",
+      "synoniemen": [
+        "musculus brachialis"
+      ],
+      "soort": "spier",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Ulna (ellepijp)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-incisura-radialis-ulnae",
+      "naam": "incisura radialis",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Ulna (ellepijp)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-margo-interosseus-ulnae",
+      "naam": "margo interosseus",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Ulna (ellepijp)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-caput-ulnae",
+      "naam": "caput ulnae",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Ulna (ellepijp)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-circumferentia-articularis-ulnae",
+      "naam": "circumferentia articularis",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Ulna (ellepijp)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-processus-styloideus-ulnae",
+      "naam": "processus styloideus ulnae",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Ulna (ellepijp)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-caput-radii",
+      "naam": "caput radii",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Radius (spaakbeen)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-circumferentia-articularis-radii",
+      "naam": "circumferentia articularis",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Radius (spaakbeen)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-collum-radii",
+      "naam": "collum radii",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Radius (spaakbeen)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-tuberositas-radii",
+      "naam": "tuberositas radii",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Radius (spaakbeen)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-incisura-ulnaris-radii",
+      "naam": "incisura ulnaris",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Radius (spaakbeen)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-tuberculum-dorsale-radii",
+      "naam": "tuberculum dorsale",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Radius (spaakbeen)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-processus-styloideus-radii",
+      "naam": "processus styloideus radii",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Radius (spaakbeen)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bot-ossa-carpi",
+      "naam": "ossa carpi",
+      "synoniemen": [
+        "handwortel",
+        "carpalia"
+      ],
+      "soort": "bot",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Hand",
+      "buitenExamen": false
+    },
+    {
+      "id": "bot-ossa-metacarpi",
+      "naam": "ossa metacarpi",
+      "synoniemen": [
+        "metacarpalia",
+        "middenhandsbeentjes"
+      ],
+      "soort": "bot",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Hand",
+      "buitenExamen": false
+    },
+    {
+      "id": "bot-phalanges-manus",
+      "naam": "phalanges",
+      "synoniemen": [
+        "vingerkootjes"
+      ],
+      "soort": "bot",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Hand",
+      "buitenExamen": false
+    },
+    {
+      "id": "bot-os-scaphoideum",
+      "naam": "os scaphoideum",
+      "synoniemen": [],
+      "soort": "bot",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Hand",
+      "buitenExamen": false
+    },
+    {
+      "id": "bot-os-lunatum",
+      "naam": "os lunatum",
+      "synoniemen": [],
+      "soort": "bot",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Hand",
+      "buitenExamen": false
+    },
+    {
+      "id": "bot-os-triquetrum",
+      "naam": "os triquetrum",
+      "synoniemen": [],
+      "soort": "bot",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Hand",
+      "buitenExamen": false
+    },
+    {
+      "id": "bot-os-pisiforme",
+      "naam": "os pisiforme",
+      "synoniemen": [],
+      "soort": "bot",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Hand",
+      "buitenExamen": false
+    },
+    {
+      "id": "bot-os-trapezium",
+      "naam": "os trapezium",
+      "synoniemen": [],
+      "soort": "bot",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Hand",
+      "buitenExamen": false
+    },
+    {
+      "id": "bot-os-trapezoideum",
+      "naam": "os trapezoideum",
+      "synoniemen": [],
+      "soort": "bot",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Hand",
+      "buitenExamen": false
+    },
+    {
+      "id": "bot-os-capitatum",
+      "naam": "os capitatum",
+      "synoniemen": [],
+      "soort": "bot",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Hand",
+      "buitenExamen": false
+    },
+    {
+      "id": "bot-os-hamatum",
+      "naam": "os hamatum",
+      "synoniemen": [],
+      "soort": "bot",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Hand",
+      "buitenExamen": false
+    },
+    {
+      "id": "r-pelvis",
+      "naam": "pelvis",
+      "synoniemen": [
+        "bekken"
+      ],
+      "soort": "regio",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Het bekken (pelvis)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bot-os-coxae",
+      "naam": "os coxae",
+      "synoniemen": [
+        "heupbeen",
+        "ossa coxae"
+      ],
+      "soort": "bot",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Het bekken (pelvis)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bot-os-ilium",
+      "naam": "os ilium",
+      "synoniemen": [
+        "darmbeen"
+      ],
+      "soort": "bot",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Het bekken (pelvis)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bot-os-ischii",
+      "naam": "os ischii",
+      "synoniemen": [
+        "zitbeen"
+      ],
+      "soort": "bot",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Het bekken (pelvis)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bot-os-pubis",
+      "naam": "os pubis",
+      "synoniemen": [
+        "schaambeen"
+      ],
+      "soort": "bot",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Het bekken (pelvis)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-acetabulum",
+      "naam": "acetabulum",
+      "synoniemen": [
+        "gewrichtskom"
+      ],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Het bekken (pelvis)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-fossa-iliaca",
+      "naam": "fossa iliaca",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Het bekken (pelvis)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-crista-iliaca",
+      "naam": "crista iliaca",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Het bekken (pelvis)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-spina-iliaca-anterior-superior",
+      "naam": "spina iliaca anterior superior",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Het bekken (pelvis)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-spina-iliaca-anterior-inferior",
+      "naam": "spina iliaca anterior inferior",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Het bekken (pelvis)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-spina-iliaca-posterior-superior",
+      "naam": "spina iliaca posterior superior",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Het bekken (pelvis)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-spina-iliaca-posterior-inferior",
+      "naam": "spina iliaca posterior inferior",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Het bekken (pelvis)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-incisura-ischiadica-major",
+      "naam": "incisura ischiadica major",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Het bekken (pelvis)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-linea-arcuata",
+      "naam": "linea arcuata",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Het bekken (pelvis)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-facies-auricularis-ossis-ilii",
+      "naam": "facies auricularis",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Het bekken (pelvis)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-tuber-ischiadicum",
+      "naam": "tuber ischiadicum",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Het bekken (pelvis)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-spina-ischiadica",
+      "naam": "spina ischiadica",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Het bekken (pelvis)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-incisura-ischiadica-minor",
+      "naam": "incisura ischiadica minor",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Het bekken (pelvis)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-ramus-ossis-ischii",
+      "naam": "ramus ossis ischii",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Het bekken (pelvis)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-corpus-ossis-pubis",
+      "naam": "corpus ossis pubis",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Het bekken (pelvis)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-ramus-superior-ossis-pubis",
+      "naam": "ramus superior ossis pubis",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Het bekken (pelvis)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-ramus-inferior-ossis-pubis",
+      "naam": "ramus inferior ossis pubis",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Het bekken (pelvis)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-crista-pubica",
+      "naam": "crista pubica",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Het bekken (pelvis)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-tuberculum-pubicum",
+      "naam": "tuberculum pubicum",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Het bekken (pelvis)",
+      "buitenExamen": false
+    },
+    {
+      "id": "r-symphysis-pubica",
+      "naam": "symphysis pubica",
+      "synoniemen": [],
+      "soort": "regio",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Het bekken (pelvis)",
+      "buitenExamen": false
+    },
+    {
+      "id": "r-discus-interpubicus",
+      "naam": "discus interpubicus",
+      "synoniemen": [],
+      "soort": "regio",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Het bekken (pelvis)",
+      "buitenExamen": false
+    },
+    {
+      "id": "op-foramen-obturatum",
+      "naam": "foramen obturatum",
+      "synoniemen": [],
+      "soort": "opening",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Het bekken (pelvis)",
+      "buitenExamen": false
+    },
+    {
+      "id": "op-canalis-obturatorius",
+      "naam": "canalis obturatorius",
+      "synoniemen": [],
+      "soort": "opening",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Het bekken (pelvis)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bot-femur",
+      "naam": "femur",
+      "synoniemen": [
+        "dijbeen"
+      ],
+      "soort": "bot",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Femur (dijbeen)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bot-patella",
+      "naam": "patella",
+      "synoniemen": [
+        "knieschijf"
+      ],
+      "soort": "bot",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Patella (knieschijf)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bot-tibia",
+      "naam": "tibia",
+      "synoniemen": [
+        "scheenbeen"
+      ],
+      "soort": "bot",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Tibia (scheenbeen)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bot-fibula",
+      "naam": "fibula",
+      "synoniemen": [
+        "kuitbeen"
+      ],
+      "soort": "bot",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Fibula (kuitbeen)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-caput-femoris",
+      "naam": "caput femoris",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Femur (dijbeen)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-fovea-capitis-femoris",
+      "naam": "fovea capitis femoris",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Femur (dijbeen)",
+      "buitenExamen": true
+    },
+    {
+      "id": "bd-collum-femoris",
+      "naam": "collum femoris",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Femur (dijbeen)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-trochanter-major",
+      "naam": "trochanter major",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Femur (dijbeen)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-fossa-trochanterica",
+      "naam": "fossa trochanterica",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Femur (dijbeen)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-trochanter-minor",
+      "naam": "trochanter minor",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Femur (dijbeen)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-linea-intertrochanterica",
+      "naam": "linea intertrochanterica",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Femur (dijbeen)",
+      "buitenExamen": true
+    },
+    {
+      "id": "bd-crista-intertrochanterica",
+      "naam": "crista intertrochanterica",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Femur (dijbeen)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-tuberculum-quadratum",
+      "naam": "tuberculum quadratum",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Femur (dijbeen)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-corpus-femoris",
+      "naam": "corpus femoris",
+      "synoniemen": [
+        "schacht"
+      ],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Femur (dijbeen)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-linea-aspera",
+      "naam": "linea aspera",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Femur (dijbeen)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-labium-mediale-lineae-asperae",
+      "naam": "labium mediale",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Femur (dijbeen)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-labium-laterale-lineae-asperae",
+      "naam": "labium laterale",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Femur (dijbeen)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-tuberositas-glutea",
+      "naam": "tuberositas glutea",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Femur (dijbeen)",
+      "buitenExamen": false
+    },
+    {
+      "id": "m-gluteus-maximus",
+      "naam": "m. gluteus maximus",
+      "synoniemen": [
+        "musculus gluteus maximus"
+      ],
+      "soort": "spier",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Femur (dijbeen)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-linea-pectinea",
+      "naam": "linea pectinea",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Femur (dijbeen)",
+      "buitenExamen": true
+    },
+    {
+      "id": "bd-linea-supracondylaris-medialis",
+      "naam": "linea supracondylaris medialis",
+      "synoniemen": [
+        "lineae supracondylares"
+      ],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Femur (dijbeen)",
+      "buitenExamen": true
+    },
+    {
+      "id": "bd-linea-supracondylaris-lateralis",
+      "naam": "linea supracondylaris lateralis",
+      "synoniemen": [
+        "lineae supracondylares"
+      ],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Femur (dijbeen)",
+      "buitenExamen": true
+    },
+    {
+      "id": "bd-facies-poplitea",
+      "naam": "facies poplitea",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Femur (dijbeen)",
+      "buitenExamen": true
+    },
+    {
+      "id": "bd-condylus-medialis-femoris",
+      "naam": "condylus medialis",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Femur (dijbeen)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-condylus-lateralis-femoris",
+      "naam": "condylus lateralis",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Femur (dijbeen)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-fossa-intercondylaris",
+      "naam": "fossa intercondylaris",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Femur (dijbeen)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-linea-intercondylaris",
+      "naam": "linea intercondylaris",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Voet",
+      "buitenExamen": true
+    },
+    {
+      "id": "bd-facies-patellaris-femoris",
+      "naam": "facies patellaris",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Femur (dijbeen)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-epicondylus-medialis-femoris",
+      "naam": "epicondylus medialis",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Femur (dijbeen)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-tuberculum-adductorium",
+      "naam": "tuberculum adductorium",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Femur (dijbeen)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-epicondylus-lateralis-femoris",
+      "naam": "epicondylus lateralis",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Femur (dijbeen)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-basis-patellae",
+      "naam": "basis patellae",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Patella (knieschijf)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-apex-patellae",
+      "naam": "apex patellae",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Patella (knieschijf)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-facies-articularis-patellae",
+      "naam": "facies articularis",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Patella (knieschijf)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-condylus-medialis-tibiae",
+      "naam": "condylus medialis",
+      "synoniemen": [
+        "tibiaplateau"
+      ],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Tibia (scheenbeen)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-condylus-lateralis-tibiae",
+      "naam": "condylus lateralis",
+      "synoniemen": [
+        "tibiaplateau"
+      ],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Tibia (scheenbeen)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-eminentia-intercondylaris",
+      "naam": "eminentia intercondylaris",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Tibia (scheenbeen)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-area-intercondylaris-anterior",
+      "naam": "area intercondylaris anterior",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Tibia (scheenbeen)",
+      "buitenExamen": true
+    },
+    {
+      "id": "bd-area-intercondylaris-posterior",
+      "naam": "area intercondylaris posterior",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Tibia (scheenbeen)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-tubercula-intercondylaria",
+      "naam": "tubercula intercondylaria",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Voet",
+      "buitenExamen": true
+    },
+    {
+      "id": "bd-facies-articularis-fibularis-tibiae",
+      "naam": "facies articularis fibularis",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Tibia (scheenbeen)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-tuberositas-tibiae",
+      "naam": "tuberositas tibiae",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Tibia (scheenbeen)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-margo-anterior-tibiae",
+      "naam": "margo anterior",
+      "synoniemen": [
+        "scheen"
+      ],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Tibia (scheenbeen)",
+      "buitenExamen": true
+    },
+    {
+      "id": "bd-margo-medialis-tibiae",
+      "naam": "margo medialis",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Tibia (scheenbeen)",
+      "buitenExamen": true
+    },
+    {
+      "id": "bd-margo-interosseus-tibiae",
+      "naam": "margo interosseus",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Tibia (scheenbeen)",
+      "buitenExamen": true
+    },
+    {
+      "id": "bd-linea-musculi-solei",
+      "naam": "linea musculi solei",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Tibia (scheenbeen)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-malleolus-medialis",
+      "naam": "malleolus medialis",
+      "synoniemen": [
+        "binnenenkel"
+      ],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Tibia (scheenbeen)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-incisura-fibularis-tibiae",
+      "naam": "incisura fibularis",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Tibia (scheenbeen)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-facies-articularis-malleoli-medialis",
+      "naam": "facies articularis malleoli medialis",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Voet",
+      "buitenExamen": true
+    },
+    {
+      "id": "bd-facies-articularis-inferior-tibiae",
+      "naam": "facies articularis inferior",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Voet",
+      "buitenExamen": true
+    },
+    {
+      "id": "bd-caput-fibulae",
+      "naam": "caput fibulae",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Fibula (kuitbeen)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-apex-capitis-fibulae",
+      "naam": "apex capitis fibulae",
+      "synoniemen": [
+        "apex"
+      ],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Fibula (kuitbeen)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-malleolus-lateralis",
+      "naam": "malleolus lateralis",
+      "synoniemen": [
+        "buitenenkel"
+      ],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Fibula (kuitbeen)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-fossa-malleoli-lateralis",
+      "naam": "fossa malleoli lateralis",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Fibula (kuitbeen)",
+      "buitenExamen": false
+    },
+    {
+      "id": "bot-ossa-tarsi",
+      "naam": "ossa tarsi",
+      "synoniemen": [
+        "voetwortel",
+        "tarsalia"
+      ],
+      "soort": "bot",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Voet",
+      "buitenExamen": false
+    },
+    {
+      "id": "bot-talus",
+      "naam": "talus",
+      "synoniemen": [
+        "sprongbeen"
+      ],
+      "soort": "bot",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Voet",
+      "buitenExamen": false
+    },
+    {
+      "id": "bot-calcaneus",
+      "naam": "calcaneus",
+      "synoniemen": [
+        "hielbeen"
+      ],
+      "soort": "bot",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Voet",
+      "buitenExamen": false
+    },
+    {
+      "id": "bot-os-naviculare",
+      "naam": "os naviculare",
+      "synoniemen": [],
+      "soort": "bot",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Voet",
+      "buitenExamen": true
+    },
+    {
+      "id": "bot-os-cuboideum",
+      "naam": "os cuboideum",
+      "synoniemen": [],
+      "soort": "bot",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Voet",
+      "buitenExamen": true
+    },
+    {
+      "id": "bot-ossa-cuneiformia",
+      "naam": "ossa cuneiformia",
+      "synoniemen": [
+        "os cuneiforme mediale",
+        "os cuneiforme intermedium",
+        "os cuneiforme laterale"
+      ],
+      "soort": "bot",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Voet",
+      "buitenExamen": true
+    },
+    {
+      "id": "bd-caput-tali",
+      "naam": "caput tali",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Voet",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-collum-tali",
+      "naam": "collum tali",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Voet",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-corpus-tali",
+      "naam": "corpus tali",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Voet",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-sulcus-tali",
+      "naam": "sulcus tali",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Voet",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-tuberculum-mediale-tali",
+      "naam": "tuberculum mediale",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Voet",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-tuberculum-laterale-tali",
+      "naam": "tuberculum laterale",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Voet",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-processus-lateralis-tali",
+      "naam": "processus lateralis tali",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Voet",
+      "buitenExamen": true
+    },
+    {
+      "id": "bd-tuber-calcanei",
+      "naam": "tuber calcanei",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Voet",
+      "buitenExamen": false
+    },
+    {
+      "id": "bot-ossa-metatarsi",
+      "naam": "ossa metatarsi",
+      "synoniemen": [
+        "metatarsalia",
+        "middenvoetsbeentjes"
+      ],
+      "soort": "bot",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Voet",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-tuberositas-ossis-metatarsi-quinti",
+      "naam": "tuberositas ossis metatarsi V",
+      "synoniemen": [
+        "tuberositas"
+      ],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Voet",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-basis-ossis-metatarsalis",
+      "naam": "basis ossis metatarsalis",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Voet",
+      "buitenExamen": true
+    },
+    {
+      "id": "bot-phalanges-pedis",
+      "naam": "phalanges",
+      "synoniemen": [
+        "teenkootjes"
+      ],
+      "soort": "bot",
+      "regio": "lichaam",
+      "hoofdstuk": "H2",
+      "bron": "H2 › Voet",
+      "buitenExamen": false
+    }
+  ],
+  "feiten": [
+    {
+      "id": "H2-f001",
+      "subject": "w-cervicale-wervel",
+      "relatie": "deel_van",
+      "object": "r-wervelzuil",
+      "bron": "H2 › Opbouw en krommingen",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f002",
+      "subject": "w-thoracale-wervel",
+      "relatie": "deel_van",
+      "object": "r-wervelzuil",
+      "bron": "H2 › Opbouw en krommingen",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f003",
+      "subject": "w-lumbale-wervel",
+      "relatie": "deel_van",
+      "object": "r-wervelzuil",
+      "bron": "H2 › Opbouw en krommingen",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f004",
+      "subject": "w-sacrum",
+      "relatie": "deel_van",
+      "object": "r-wervelzuil",
+      "bron": "H2 › Opbouw en krommingen",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f005",
+      "subject": "w-coccyx",
+      "relatie": "deel_van",
+      "object": "r-wervelzuil",
+      "bron": "H2 › Opbouw en krommingen",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f006",
+      "subject": "bd-corpus-vertebrae",
+      "relatie": "deel_van",
+      "object": "w-cervicale-wervel",
+      "bron": "H2 › Halswervels (vertebrae cervicales)",
+      "letOp": "klein, ovaal, vooraan iets hoger dan achteraan",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f007",
+      "subject": "bd-corpus-vertebrae",
+      "relatie": "deel_van",
+      "object": "w-thoracale-wervel",
+      "bron": "H2 › Borstwervels (vertebrae thoracicae)",
+      "letOp": "vooraan iets lager dan achteraan",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f008",
+      "subject": "bd-corpus-vertebrae",
+      "relatie": "deel_van",
+      "object": "w-lumbale-wervel",
+      "bron": "H2 › Lendenwervels (vertebrae lumbales)",
+      "letOp": "groot en massief",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f009",
+      "subject": "bd-corpus-vertebrae",
+      "relatie": "deel_van",
+      "object": "w-axis",
+      "bron": "H2 › Halswervels (vertebrae cervicales)",
+      "letOp": "op het corpus staat de dens axis",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f010",
+      "subject": "bd-arcus-vertebrae",
+      "relatie": "deel_van",
+      "object": "w-cervicale-wervel",
+      "bron": "H2 › De typische wervel",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f011",
+      "subject": "bd-arcus-vertebrae",
+      "relatie": "deel_van",
+      "object": "w-thoracale-wervel",
+      "bron": "H2 › De typische wervel",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f012",
+      "subject": "bd-arcus-vertebrae",
+      "relatie": "deel_van",
+      "object": "w-lumbale-wervel",
+      "bron": "H2 › De typische wervel",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f013",
+      "subject": "bd-pediculus-arcus-vertebrae",
+      "relatie": "deel_van",
+      "object": "bd-arcus-vertebrae",
+      "bron": "H2 › De typische wervel",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f014",
+      "subject": "bd-lamina-arcus-vertebrae",
+      "relatie": "deel_van",
+      "object": "bd-arcus-vertebrae",
+      "bron": "H2 › De typische wervel",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f015",
+      "subject": "op-foramen-vertebrale",
+      "relatie": "deel_van",
+      "object": "w-cervicale-wervel",
+      "bron": "H2 › Halswervels (vertebrae cervicales)",
+      "letOp": "driehoekig",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f016",
+      "subject": "op-foramen-vertebrale",
+      "relatie": "deel_van",
+      "object": "w-thoracale-wervel",
+      "bron": "H2 › Borstwervels (vertebrae thoracicae)",
+      "letOp": "rond",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f017",
+      "subject": "op-foramen-vertebrale",
+      "relatie": "deel_van",
+      "object": "w-lumbale-wervel",
+      "bron": "H2 › Lendenwervels (vertebrae lumbales)",
+      "letOp": "driehoekig",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f018",
+      "subject": "r-ruggenmerg",
+      "relatie": "loopt_door",
+      "object": "op-foramen-vertebrale",
+      "bron": "H2 › De typische wervel",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f019",
+      "subject": "bd-processus-spinosus",
+      "relatie": "deel_van",
+      "object": "w-cervicale-wervel",
+      "bron": "H2 › Halswervels (vertebrae cervicales)",
+      "letOp": "eindigt op twee knobbels (gevorkt)",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f020",
+      "subject": "bd-processus-spinosus",
+      "relatie": "deel_van",
+      "object": "w-c7",
+      "bron": "H2 › Halswervels (vertebrae cervicales)",
+      "letOp": "steekt duidelijk uit: vertebra prominens",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f021",
+      "subject": "bd-processus-spinosus",
+      "relatie": "deel_van",
+      "object": "w-axis",
+      "bron": "H2 › Halswervels (vertebrae cervicales)",
+      "letOp": "groot, naar caudaal gebogen en gevorkt",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f022",
+      "subject": "bd-processus-spinosus",
+      "relatie": "deel_van",
+      "object": "w-thoracale-wervel",
+      "bron": "H2 › Borstwervels (vertebrae thoracicae)",
+      "letOp": "loopt steil naar caudaal (als dakpannen)",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f023",
+      "subject": "bd-processus-spinosus",
+      "relatie": "deel_van",
+      "object": "w-lumbale-wervel",
+      "bron": "H2 › Lendenwervels (vertebrae lumbales)",
+      "letOp": "hoog, plomp en eerder horizontaal",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f024",
+      "subject": "bd-processus-spinosus-bifidus",
+      "relatie": "deel_van",
+      "object": "w-cervicale-wervel",
+      "bron": "H2 › Halswervels (vertebrae cervicales)",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f025",
+      "subject": "bd-processus-spinosus-bifidus",
+      "relatie": "deel_van",
+      "object": "w-axis",
+      "bron": "H2 › Halswervels (vertebrae cervicales)",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f026",
+      "subject": "bd-processus-transversus",
+      "relatie": "deel_van",
+      "object": "w-cervicale-wervel",
+      "bron": "H2 › Halswervels (vertebrae cervicales)",
+      "letOp": "met foramen transversarium",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f027",
+      "subject": "bd-processus-transversus",
+      "relatie": "deel_van",
+      "object": "w-atlas",
+      "bron": "H2 › Halswervels (vertebrae cervicales)",
+      "letOp": "met foramen transversarium",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f028",
+      "subject": "bd-processus-transversus",
+      "relatie": "deel_van",
+      "object": "w-thoracale-wervel",
+      "bron": "H2 › Borstwervels (vertebrae thoracicae)",
+      "letOp": "geen foramen, wel een fovea costalis processus transversi",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f029",
+      "subject": "bd-processus-transversus",
+      "relatie": "deel_van",
+      "object": "w-lumbale-wervel",
+      "bron": "H2 › Lendenwervels (vertebrae lumbales)",
+      "letOp": "draagt processus costalis, mamillaris en accessorius",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f030",
+      "subject": "bd-processus-articularis-superior",
+      "relatie": "deel_van",
+      "object": "w-cervicale-wervel",
+      "bron": "H2 › De typische wervel",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f031",
+      "subject": "bd-processus-articularis-inferior",
+      "relatie": "deel_van",
+      "object": "w-cervicale-wervel",
+      "bron": "H2 › De typische wervel",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f032",
+      "subject": "bd-processus-articularis-superior",
+      "relatie": "deel_van",
+      "object": "w-thoracale-wervel",
+      "bron": "H2 › De typische wervel",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f033",
+      "subject": "bd-processus-articularis-inferior",
+      "relatie": "deel_van",
+      "object": "w-thoracale-wervel",
+      "bron": "H2 › De typische wervel",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f034",
+      "subject": "bd-processus-articularis-superior",
+      "relatie": "deel_van",
+      "object": "w-lumbale-wervel",
+      "bron": "H2 › Lendenwervels (vertebrae lumbales)",
+      "letOp": "sagittaal gericht: laat buigen toe, weinig draaien",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f035",
+      "subject": "bd-processus-articularis-inferior",
+      "relatie": "deel_van",
+      "object": "w-lumbale-wervel",
+      "bron": "H2 › Lendenwervels (vertebrae lumbales)",
+      "letOp": "sagittaal gericht: laat buigen toe, weinig draaien",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f036",
+      "subject": "bd-incisura-vertebralis-superior",
+      "relatie": "deel_van",
+      "object": "bd-pediculus-arcus-vertebrae",
+      "bron": "H2 › De typische wervel",
+      "letOp": "ondiep",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f037",
+      "subject": "bd-incisura-vertebralis-inferior",
+      "relatie": "deel_van",
+      "object": "bd-pediculus-arcus-vertebrae",
+      "bron": "H2 › De typische wervel",
+      "letOp": "dieper",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f038",
+      "subject": "n-spinalis",
+      "relatie": "loopt_door",
+      "object": "op-foramen-intervertebrale",
+      "bron": "H2 › De typische wervel",
+      "letOp": "gevormd door twee buurwervels (incisurae)",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f039",
+      "subject": "r-anulus-fibrosus",
+      "relatie": "deel_van",
+      "object": "r-discus-intervertebralis",
+      "bron": "H2 › De typische wervel",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f040",
+      "subject": "r-nucleus-pulposus",
+      "relatie": "deel_van",
+      "object": "r-discus-intervertebralis",
+      "bron": "H2 › De typische wervel",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f041",
+      "subject": "op-foramen-transversarium",
+      "relatie": "deel_van",
+      "object": "w-cervicale-wervel",
+      "bron": "H2 › Halswervels (vertebrae cervicales)",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f042",
+      "subject": "op-foramen-transversarium",
+      "relatie": "deel_van",
+      "object": "w-atlas",
+      "bron": "H2 › Halswervels (vertebrae cervicales)",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f043",
+      "subject": "op-foramen-transversarium",
+      "relatie": "deel_van",
+      "object": "w-c7",
+      "bron": "H2 › Halswervels (vertebrae cervicales)",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f044",
+      "subject": "op-foramen-transversarium",
+      "relatie": "deel_van",
+      "object": "bd-processus-transversus",
+      "bron": "H2 › Halswervels (vertebrae cervicales)",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f045",
+      "subject": "a-vertebralis",
+      "relatie": "loopt_door",
+      "object": "op-foramen-transversarium",
+      "bron": "H2 › Halswervels (vertebrae cervicales)",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f046",
+      "subject": "bd-tuberculum-anterius-vertebrae-cervicalis",
+      "relatie": "deel_van",
+      "object": "w-cervicale-wervel",
+      "bron": "H2 › Halswervels (vertebrae cervicales)",
+      "letOp": "op de processus transversus",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f047",
+      "subject": "bd-tuberculum-posterius-vertebrae-cervicalis",
+      "relatie": "deel_van",
+      "object": "w-cervicale-wervel",
+      "bron": "H2 › Halswervels (vertebrae cervicales)",
+      "letOp": "op de processus transversus",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f048",
+      "subject": "op-sulcus-nervi-spinalis",
+      "relatie": "deel_van",
+      "object": "w-cervicale-wervel",
+      "bron": "H2 › Halswervels (vertebrae cervicales)",
+      "letOp": "bovenaan de processus transversus",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f049",
+      "subject": "bd-massa-lateralis-atlantis",
+      "relatie": "deel_van",
+      "object": "w-atlas",
+      "bron": "H2 › Halswervels (vertebrae cervicales)",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f050",
+      "subject": "bd-arcus-anterior-atlantis",
+      "relatie": "deel_van",
+      "object": "w-atlas",
+      "bron": "H2 › Halswervels (vertebrae cervicales)",
+      "letOp": "kort",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f051",
+      "subject": "bd-arcus-posterior-atlantis",
+      "relatie": "deel_van",
+      "object": "w-atlas",
+      "bron": "H2 › Halswervels (vertebrae cervicales)",
+      "letOp": "langer",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f052",
+      "subject": "bd-tuberculum-anterius-atlantis",
+      "relatie": "deel_van",
+      "object": "w-atlas",
+      "bron": "H2 › Halswervels (vertebrae cervicales)",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f053",
+      "subject": "bd-tuberculum-anterius-atlantis",
+      "relatie": "deel_van",
+      "object": "bd-arcus-anterior-atlantis",
+      "bron": "H2 › Halswervels (vertebrae cervicales)",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f054",
+      "subject": "bd-fovea-dentis",
+      "relatie": "deel_van",
+      "object": "w-atlas",
+      "bron": "H2 › Halswervels (vertebrae cervicales)",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f055",
+      "subject": "bd-fovea-dentis",
+      "relatie": "deel_van",
+      "object": "bd-arcus-anterior-atlantis",
+      "bron": "H2 › Halswervels (vertebrae cervicales)",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f056",
+      "subject": "bd-tuberculum-posterius-atlantis",
+      "relatie": "deel_van",
+      "object": "w-atlas",
+      "bron": "H2 › Halswervels (vertebrae cervicales)",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f057",
+      "subject": "bd-tuberculum-posterius-atlantis",
+      "relatie": "deel_van",
+      "object": "bd-arcus-posterior-atlantis",
+      "bron": "H2 › Halswervels (vertebrae cervicales)",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f058",
+      "subject": "op-sulcus-arteriae-vertebralis",
+      "relatie": "deel_van",
+      "object": "w-atlas",
+      "bron": "H2 › Halswervels (vertebrae cervicales)",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f059",
+      "subject": "op-sulcus-arteriae-vertebralis",
+      "relatie": "deel_van",
+      "object": "bd-arcus-posterior-atlantis",
+      "bron": "H2 › Halswervels (vertebrae cervicales)",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f060",
+      "subject": "a-vertebralis",
+      "relatie": "loopt_door",
+      "object": "op-sulcus-arteriae-vertebralis",
+      "bron": "H2 › Halswervels (vertebrae cervicales)",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f061",
+      "subject": "bd-facies-articularis-superior-atlantis",
+      "relatie": "deel_van",
+      "object": "w-atlas",
+      "bron": "H2 › Halswervels (vertebrae cervicales)",
+      "letOp": "sterk uitgehold",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f062",
+      "subject": "bd-facies-articularis-inferior-atlantis",
+      "relatie": "deel_van",
+      "object": "w-atlas",
+      "bron": "H2 › Halswervels (vertebrae cervicales)",
+      "letOp": "rond",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f063",
+      "subject": "bd-facies-articularis-superior-atlantis",
+      "relatie": "articuleert_met",
+      "object": "bd-condylus-occipitalis",
+      "bron": "H2 › Halswervels (vertebrae cervicales)",
+      "letOp": "het ja-knik-gewricht",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f064",
+      "subject": "bd-facies-articularis-inferior-atlantis",
+      "relatie": "articuleert_met",
+      "object": "w-axis",
+      "bron": "H2 › Halswervels (vertebrae cervicales)",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f065",
+      "subject": "bd-dens-axis",
+      "relatie": "deel_van",
+      "object": "w-axis",
+      "bron": "H2 › Halswervels (vertebrae cervicales)",
+      "letOp": "verticaal uitsteeksel op het corpus",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f066",
+      "subject": "bd-facies-articularis-anterior-dentis",
+      "relatie": "deel_van",
+      "object": "bd-dens-axis",
+      "bron": "H2 › Halswervels (vertebrae cervicales)",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f067",
+      "subject": "bd-facies-articularis-posterior-dentis",
+      "relatie": "deel_van",
+      "object": "bd-dens-axis",
+      "bron": "H2 › Halswervels (vertebrae cervicales)",
+      "letOp": "voor het ligamentum transversum atlantis",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f068",
+      "subject": "bd-facies-articularis-anterior-dentis",
+      "relatie": "articuleert_met",
+      "object": "bd-arcus-anterior-atlantis",
+      "bron": "H2 › Halswervels (vertebrae cervicales)",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f069",
+      "subject": "bd-fovea-dentis",
+      "relatie": "articuleert_met",
+      "object": "bd-dens-axis",
+      "bron": "H2 › Halswervels (vertebrae cervicales)",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f070",
+      "subject": "bd-fovea-costalis-superior",
+      "relatie": "deel_van",
+      "object": "w-thoracale-wervel",
+      "bron": "H2 › Borstwervels (vertebrae thoracicae)",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f071",
+      "subject": "bd-fovea-costalis-inferior",
+      "relatie": "deel_van",
+      "object": "w-thoracale-wervel",
+      "bron": "H2 › Borstwervels (vertebrae thoracicae)",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f072",
+      "subject": "bd-fovea-costalis-processus-transversi",
+      "relatie": "deel_van",
+      "object": "w-thoracale-wervel",
+      "bron": "H2 › Borstwervels (vertebrae thoracicae)",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f073",
+      "subject": "bd-fovea-costalis-processus-transversi",
+      "relatie": "deel_van",
+      "object": "bd-processus-transversus",
+      "bron": "H2 › Borstwervels (vertebrae thoracicae)",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f074",
+      "subject": "bd-processus-costalis",
+      "relatie": "deel_van",
+      "object": "w-lumbale-wervel",
+      "bron": "H2 › Lendenwervels (vertebrae lumbales)",
+      "letOp": "overblijfsel van lumbale ribben, op de processus transversus",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f075",
+      "subject": "bd-processus-mamillaris",
+      "relatie": "deel_van",
+      "object": "w-lumbale-wervel",
+      "bron": "H2 › Lendenwervels (vertebrae lumbales)",
+      "letOp": "op de processus transversus",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f076",
+      "subject": "bd-processus-accessorius",
+      "relatie": "deel_van",
+      "object": "w-lumbale-wervel",
+      "bron": "H2 › Lendenwervels (vertebrae lumbales)",
+      "letOp": "op de processus transversus",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f077",
+      "subject": "r-ruggenmerg",
+      "relatie": "ligt_op_niveau",
+      "object": "w-l1",
+      "bron": "H2 › Lendenwervels (vertebrae lumbales)",
+      "letOp": "het ruggenmerg stopt ter hoogte van L1",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f078",
+      "subject": "bd-facies-pelvina-ossis-sacri",
+      "relatie": "deel_van",
+      "object": "w-sacrum",
+      "bron": "H2 › Os sacrum en os coccygis",
+      "letOp": "vooraan",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f079",
+      "subject": "bd-lineae-transversae-ossis-sacri",
+      "relatie": "deel_van",
+      "object": "w-sacrum",
+      "bron": "H2 › Os sacrum en os coccygis",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f080",
+      "subject": "bd-lineae-transversae-ossis-sacri",
+      "relatie": "deel_van",
+      "object": "bd-facies-pelvina-ossis-sacri",
+      "bron": "H2 › Os sacrum en os coccygis",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f081",
+      "subject": "op-foramina-sacralia-anteriora",
+      "relatie": "deel_van",
+      "object": "w-sacrum",
+      "bron": "H2 › Os sacrum en os coccygis",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f082",
+      "subject": "op-foramina-sacralia-anteriora",
+      "relatie": "deel_van",
+      "object": "bd-facies-pelvina-ossis-sacri",
+      "bron": "H2 › Os sacrum en os coccygis",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f083",
+      "subject": "bd-promontorium",
+      "relatie": "deel_van",
+      "object": "w-sacrum",
+      "bron": "H2 › Os sacrum en os coccygis",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f084",
+      "subject": "bd-promontorium",
+      "relatie": "ligt_op_niveau",
+      "object": "w-s1",
+      "bron": "H2 › Os sacrum en os coccygis",
+      "letOp": "voorrand van S1",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f085",
+      "subject": "bd-facies-dorsalis-ossis-sacri",
+      "relatie": "deel_van",
+      "object": "w-sacrum",
+      "bron": "H2 › Os sacrum en os coccygis",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f086",
+      "subject": "bd-crista-sacralis-mediana",
+      "relatie": "deel_van",
+      "object": "w-sacrum",
+      "bron": "H2 › Os sacrum en os coccygis",
+      "letOp": "vergroeide doornuitsteeksels",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f087",
+      "subject": "bd-crista-sacralis-mediana",
+      "relatie": "deel_van",
+      "object": "bd-facies-dorsalis-ossis-sacri",
+      "bron": "H2 › Os sacrum en os coccygis",
+      "letOp": "vergroeide doornuitsteeksels",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f088",
+      "subject": "bd-crista-sacralis-intermedia",
+      "relatie": "deel_van",
+      "object": "w-sacrum",
+      "bron": "H2 › Os sacrum en os coccygis",
+      "letOp": "vergroeide gewrichtsuitsteeksels",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f089",
+      "subject": "bd-crista-sacralis-intermedia",
+      "relatie": "deel_van",
+      "object": "bd-facies-dorsalis-ossis-sacri",
+      "bron": "H2 › Os sacrum en os coccygis",
+      "letOp": "vergroeide gewrichtsuitsteeksels",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f090",
+      "subject": "bd-crista-sacralis-lateralis",
+      "relatie": "deel_van",
+      "object": "w-sacrum",
+      "bron": "H2 › Os sacrum en os coccygis",
+      "letOp": "vergroeide dwarsuitsteeksels",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f091",
+      "subject": "bd-crista-sacralis-lateralis",
+      "relatie": "deel_van",
+      "object": "bd-facies-dorsalis-ossis-sacri",
+      "bron": "H2 › Os sacrum en os coccygis",
+      "letOp": "vergroeide dwarsuitsteeksels",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f092",
+      "subject": "op-foramina-sacralia-posteriora",
+      "relatie": "deel_van",
+      "object": "w-sacrum",
+      "bron": "H2 › Os sacrum en os coccygis",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f093",
+      "subject": "op-foramina-sacralia-posteriora",
+      "relatie": "deel_van",
+      "object": "bd-facies-dorsalis-ossis-sacri",
+      "bron": "H2 › Os sacrum en os coccygis",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f094",
+      "subject": "op-hiatus-sacralis",
+      "relatie": "deel_van",
+      "object": "w-sacrum",
+      "bron": "H2 › Os sacrum en os coccygis",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f095",
+      "subject": "bd-cornua-sacralia",
+      "relatie": "deel_van",
+      "object": "w-sacrum",
+      "bron": "H2 › Os sacrum en os coccygis",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f096",
+      "subject": "bd-facies-auricularis-ossis-sacri",
+      "relatie": "deel_van",
+      "object": "w-sacrum",
+      "bron": "H2 › Os sacrum en os coccygis",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f097",
+      "subject": "bd-tuberositas-sacralis",
+      "relatie": "deel_van",
+      "object": "w-sacrum",
+      "bron": "H2 › Os sacrum en os coccygis",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f098",
+      "subject": "bd-ala-ossis-sacri",
+      "relatie": "deel_van",
+      "object": "w-sacrum",
+      "bron": "H2 › Os sacrum en os coccygis",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f099",
+      "subject": "op-canalis-sacralis",
+      "relatie": "deel_van",
+      "object": "w-sacrum",
+      "bron": "H2 › Os sacrum en os coccygis",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f100",
+      "subject": "bd-apex-ossis-sacri",
+      "relatie": "deel_van",
+      "object": "w-sacrum",
+      "bron": "H2 › Os sacrum en os coccygis",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f101",
+      "subject": "bd-cornua-coccygea",
+      "relatie": "deel_van",
+      "object": "w-coccyx",
+      "bron": "H2 › Os sacrum en os coccygis",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f102",
+      "subject": "bot-sternum",
+      "relatie": "deel_van",
+      "object": "r-thorax",
+      "bron": "H2 › De thorax",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f103",
+      "subject": "bot-costa",
+      "relatie": "deel_van",
+      "object": "r-thorax",
+      "bron": "H2 › De thorax",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f104",
+      "subject": "w-thoracale-wervel",
+      "relatie": "deel_van",
+      "object": "r-thorax",
+      "bron": "H2 › De thorax",
+      "letOp": "de wervelzuil vormt de dorsale wand",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f105",
+      "subject": "bot-costae-verae",
+      "relatie": "deel_van",
+      "object": "bot-costa",
+      "bron": "H2 › Ribben (costae)",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f106",
+      "subject": "bot-costae-spuriae",
+      "relatie": "deel_van",
+      "object": "bot-costa",
+      "bron": "H2 › Ribben (costae)",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f107",
+      "subject": "bot-costae-fluctuantes",
+      "relatie": "deel_van",
+      "object": "bot-costa",
+      "bron": "H2 › Ribben (costae)",
+      "letOp": "kort, eindigen vrij lateraal",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f108",
+      "subject": "bot-costae-verae",
+      "relatie": "articuleert_met",
+      "object": "bot-sternum",
+      "bron": "H2 › Ribben (costae)",
+      "letOp": "elk met een eigen kraakbeen rechtstreeks aan het sternum",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f109",
+      "subject": "bot-costae-spuriae",
+      "relatie": "articuleert_met",
+      "object": "bot-sternum",
+      "bron": "H2 › Ribben (costae)",
+      "letOp": "via een gemeenschappelijke kraakbenige brug (de ribboog)",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f110",
+      "subject": "bot-costa",
+      "relatie": "articuleert_met",
+      "object": "w-thoracale-wervel",
+      "bron": "H2 › Borstwervels (vertebrae thoracicae)",
+      "letOp": "een rib articuleert met twee wervels",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f111",
+      "subject": "bd-caput-costae",
+      "relatie": "deel_van",
+      "object": "bot-costa",
+      "bron": "H2 › Ribben (costae)",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f112",
+      "subject": "bd-collum-costae",
+      "relatie": "deel_van",
+      "object": "bot-costa",
+      "bron": "H2 › Ribben (costae)",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f113",
+      "subject": "bd-tuberculum-costae",
+      "relatie": "deel_van",
+      "object": "bot-costa",
+      "bron": "H2 › Ribben (costae)",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f114",
+      "subject": "bd-corpus-costae",
+      "relatie": "deel_van",
+      "object": "bot-costa",
+      "bron": "H2 › Ribben (costae)",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f115",
+      "subject": "op-sulcus-costae",
+      "relatie": "deel_van",
+      "object": "bot-costa",
+      "bron": "H2 › Ribben (costae)",
+      "letOp": "binnenkant van de onderrand; voor de intercostale vaten en zenuw",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f116",
+      "subject": "op-sulcus-costae",
+      "relatie": "deel_van",
+      "object": "bd-corpus-costae",
+      "bron": "H2 › Ribben (costae)",
+      "letOp": "binnenkant van de onderrand; voor de intercostale vaten en zenuw",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f117",
+      "subject": "bd-caput-costae",
+      "relatie": "articuleert_met",
+      "object": "bd-fovea-costalis-superior",
+      "bron": "H2 › Borstwervels (vertebrae thoracicae)",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f118",
+      "subject": "bd-caput-costae",
+      "relatie": "articuleert_met",
+      "object": "bd-fovea-costalis-inferior",
+      "bron": "H2 › Borstwervels (vertebrae thoracicae)",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f119",
+      "subject": "bd-caput-costae",
+      "relatie": "articuleert_met",
+      "object": "bd-corpus-vertebrae",
+      "bron": "H2 › Ribben (costae)",
+      "letOp": "met twee wervelcorpora",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f120",
+      "subject": "bd-tuberculum-costae",
+      "relatie": "articuleert_met",
+      "object": "bd-fovea-costalis-processus-transversi",
+      "bron": "H2 › Borstwervels (vertebrae thoracicae)",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f121",
+      "subject": "bd-tuberculum-costae",
+      "relatie": "articuleert_met",
+      "object": "bd-processus-transversus",
+      "bron": "H2 › Ribben (costae)",
+      "letOp": "van de eigen wervel",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f122",
+      "subject": "bd-manubrium-sterni",
+      "relatie": "deel_van",
+      "object": "bot-sternum",
+      "bron": "H2 › Sternum (borstbeen)",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f123",
+      "subject": "bd-corpus-sterni",
+      "relatie": "deel_van",
+      "object": "bot-sternum",
+      "bron": "H2 › Sternum (borstbeen)",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f124",
+      "subject": "bd-processus-xiphoideus",
+      "relatie": "deel_van",
+      "object": "bot-sternum",
+      "bron": "H2 › Sternum (borstbeen)",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f125",
+      "subject": "bd-incisura-jugularis-sterni",
+      "relatie": "deel_van",
+      "object": "bot-sternum",
+      "bron": "H2 › Sternum (borstbeen)",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f126",
+      "subject": "bd-incisura-jugularis-sterni",
+      "relatie": "deel_van",
+      "object": "bd-manubrium-sterni",
+      "bron": "H2 › Sternum (borstbeen)",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f127",
+      "subject": "bd-incisura-clavicularis-sterni",
+      "relatie": "deel_van",
+      "object": "bot-sternum",
+      "bron": "H2 › Sternum (borstbeen)",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f128",
+      "subject": "bd-incisura-clavicularis-sterni",
+      "relatie": "deel_van",
+      "object": "bd-manubrium-sterni",
+      "bron": "H2 › Sternum (borstbeen)",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f129",
+      "subject": "bd-incisurae-costales-sterni",
+      "relatie": "deel_van",
+      "object": "bot-sternum",
+      "bron": "H2 › Sternum (borstbeen)",
+      "letOp": "voor de ribkraakbeenderen",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f130",
+      "subject": "bd-angulus-sterni",
+      "relatie": "deel_van",
+      "object": "bot-sternum",
+      "bron": "H2 › Sternum (borstbeen)",
+      "letOp": "hoek tussen manubrium en corpus",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f131",
+      "subject": "bd-angulus-sterni",
+      "relatie": "ligt_op_niveau",
+      "object": "ter hoogte van de 2e rib",
+      "bron": "H2 › Sternum (borstbeen)",
+      "letOp": "",
+      "teControleren": true,
+      "twijfel": "niveau gemarkeerd als (aanvulling), niet uit de cursus"
+    },
+    {
+      "id": "H2-f132",
+      "subject": "bot-clavicula",
+      "relatie": "deel_van",
+      "object": "r-schoudergordel",
+      "bron": "H2 › De schoudergordel",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f133",
+      "subject": "bot-scapula",
+      "relatie": "deel_van",
+      "object": "r-schoudergordel",
+      "bron": "H2 › De schoudergordel",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f134",
+      "subject": "bd-extremitas-sternalis-claviculae",
+      "relatie": "deel_van",
+      "object": "bot-clavicula",
+      "bron": "H2 › Clavicula (sleutelbeen)",
+      "letOp": "mediaal",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f135",
+      "subject": "bd-extremitas-acromialis-claviculae",
+      "relatie": "deel_van",
+      "object": "bot-clavicula",
+      "bron": "H2 › Clavicula (sleutelbeen)",
+      "letOp": "lateraal",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f136",
+      "subject": "bd-tuberculum-conoideum",
+      "relatie": "deel_van",
+      "object": "bot-clavicula",
+      "bron": "H2 › Clavicula (sleutelbeen)",
+      "letOp": "onderzijde; ligament naar de processus coracoideus",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f137",
+      "subject": "bd-linea-trapezoidea",
+      "relatie": "deel_van",
+      "object": "bot-clavicula",
+      "bron": "H2 › Clavicula (sleutelbeen)",
+      "letOp": "onderzijde; ligament naar de processus coracoideus",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f138",
+      "subject": "bd-impressio-ligamenti-costoclavicularis",
+      "relatie": "deel_van",
+      "object": "bot-clavicula",
+      "bron": "H2 › Clavicula (sleutelbeen)",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f139",
+      "subject": "bd-sulcus-musculi-subclavii",
+      "relatie": "deel_van",
+      "object": "bot-clavicula",
+      "bron": "H2 › Clavicula (sleutelbeen)",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f140",
+      "subject": "bd-margo-superior-scapulae",
+      "relatie": "deel_van",
+      "object": "bot-scapula",
+      "bron": "H2 › Scapula (schouderblad)",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f141",
+      "subject": "bd-incisura-scapulae",
+      "relatie": "deel_van",
+      "object": "bot-scapula",
+      "bron": "H2 › Scapula (schouderblad)",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f142",
+      "subject": "bd-incisura-scapulae",
+      "relatie": "deel_van",
+      "object": "bd-margo-superior-scapulae",
+      "bron": "H2 › Scapula (schouderblad)",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f143",
+      "subject": "bd-margo-medialis-scapulae",
+      "relatie": "deel_van",
+      "object": "bot-scapula",
+      "bron": "H2 › Scapula (schouderblad)",
+      "letOp": "naar de wervelzuil",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f144",
+      "subject": "bd-margo-lateralis-scapulae",
+      "relatie": "deel_van",
+      "object": "bot-scapula",
+      "bron": "H2 › Scapula (schouderblad)",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f145",
+      "subject": "bd-angulus-superior-scapulae",
+      "relatie": "deel_van",
+      "object": "bot-scapula",
+      "bron": "H2 › Scapula (schouderblad)",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f146",
+      "subject": "bd-angulus-inferior-scapulae",
+      "relatie": "deel_van",
+      "object": "bot-scapula",
+      "bron": "H2 › Scapula (schouderblad)",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f147",
+      "subject": "bd-facies-costalis-scapulae",
+      "relatie": "deel_van",
+      "object": "bot-scapula",
+      "bron": "H2 › Scapula (schouderblad)",
+      "letOp": "vooraan",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f148",
+      "subject": "bd-fossa-subscapularis",
+      "relatie": "deel_van",
+      "object": "bot-scapula",
+      "bron": "H2 › Scapula (schouderblad)",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f149",
+      "subject": "bd-fossa-subscapularis",
+      "relatie": "deel_van",
+      "object": "bd-facies-costalis-scapulae",
+      "bron": "H2 › Scapula (schouderblad)",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f150",
+      "subject": "bd-spina-scapulae",
+      "relatie": "deel_van",
+      "object": "bot-scapula",
+      "bron": "H2 › Scapula (schouderblad)",
+      "letOp": "achteraan, loopt schuin naar lateraal en boven",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f151",
+      "subject": "bd-fossa-supraspinata",
+      "relatie": "deel_van",
+      "object": "bot-scapula",
+      "bron": "H2 › Scapula (schouderblad)",
+      "letOp": "boven de spina, ¼ van het vlak",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f152",
+      "subject": "bd-fossa-infraspinata",
+      "relatie": "deel_van",
+      "object": "bot-scapula",
+      "bron": "H2 › Scapula (schouderblad)",
+      "letOp": "onder de spina, ¾ van het vlak",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f153",
+      "subject": "bd-acromion",
+      "relatie": "deel_van",
+      "object": "bot-scapula",
+      "bron": "H2 › Scapula (schouderblad)",
+      "letOp": "laterale einde van de spina",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f154",
+      "subject": "bd-acromion",
+      "relatie": "deel_van",
+      "object": "bd-spina-scapulae",
+      "bron": "H2 › Scapula (schouderblad)",
+      "letOp": "laterale einde van de spina",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f155",
+      "subject": "bd-angulus-acromii",
+      "relatie": "deel_van",
+      "object": "bd-acromion",
+      "bron": "H2 › Scapula (schouderblad)",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f156",
+      "subject": "bd-cavitas-glenoidalis",
+      "relatie": "deel_van",
+      "object": "bot-scapula",
+      "bron": "H2 › Scapula (schouderblad)",
+      "letOp": "ondiepe gewrichtskom voor de humerus",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f157",
+      "subject": "bd-tuberculum-supraglenoidale",
+      "relatie": "deel_van",
+      "object": "bot-scapula",
+      "bron": "H2 › Scapula (schouderblad)",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f158",
+      "subject": "bd-tuberculum-infraglenoidale",
+      "relatie": "deel_van",
+      "object": "bot-scapula",
+      "bron": "H2 › Scapula (schouderblad)",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f159",
+      "subject": "bd-collum-scapulae",
+      "relatie": "deel_van",
+      "object": "bot-scapula",
+      "bron": "H2 › Scapula (schouderblad)",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f160",
+      "subject": "bd-processus-coracoideus",
+      "relatie": "deel_van",
+      "object": "bot-scapula",
+      "bron": "H2 › Scapula (schouderblad)",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f161",
+      "subject": "bd-extremitas-sternalis-claviculae",
+      "relatie": "articuleert_met",
+      "object": "bd-manubrium-sterni",
+      "bron": "H2 › Clavicula (sleutelbeen)",
+      "letOp": "synoviaal gewricht met een discus",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f162",
+      "subject": "bd-incisura-clavicularis-sterni",
+      "relatie": "articuleert_met",
+      "object": "bot-clavicula",
+      "bron": "H2 › Sternum (borstbeen)",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f163",
+      "subject": "bd-extremitas-acromialis-claviculae",
+      "relatie": "articuleert_met",
+      "object": "bd-acromion",
+      "bron": "H2 › Clavicula (sleutelbeen)",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f164",
+      "subject": "bot-clavicula",
+      "relatie": "articuleert_met",
+      "object": "bot-sternum",
+      "bron": "H2 › Clavicula (sleutelbeen)",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f165",
+      "subject": "bot-clavicula",
+      "relatie": "articuleert_met",
+      "object": "bot-scapula",
+      "bron": "H2 › Scapula (schouderblad)",
+      "letOp": "via het acromion",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f166",
+      "subject": "m-biceps-brachii",
+      "relatie": "origo",
+      "object": "bd-tuberculum-supraglenoidale",
+      "bron": "H2 › Scapula (schouderblad)",
+      "letOp": "lange kop",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f167",
+      "subject": "m-triceps-brachii",
+      "relatie": "origo",
+      "object": "bd-tuberculum-infraglenoidale",
+      "bron": "H2 › Scapula (schouderblad)",
+      "letOp": "lange kop",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f168",
+      "subject": "bd-caput-humeri",
+      "relatie": "deel_van",
+      "object": "bot-humerus",
+      "bron": "H2 › Humerus (opperarmbeen)",
+      "letOp": "de cursus noemt de kop soms 'condylus humeri'",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f169",
+      "subject": "bd-collum-anatomicum-humeri",
+      "relatie": "deel_van",
+      "object": "bot-humerus",
+      "bron": "H2 › Humerus (opperarmbeen)",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f170",
+      "subject": "bd-tuberculum-majus-humeri",
+      "relatie": "deel_van",
+      "object": "bot-humerus",
+      "bron": "H2 › Humerus (opperarmbeen)",
+      "letOp": "lateraal",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f171",
+      "subject": "bd-tuberculum-minus-humeri",
+      "relatie": "deel_van",
+      "object": "bot-humerus",
+      "bron": "H2 › Humerus (opperarmbeen)",
+      "letOp": "vooraan",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f172",
+      "subject": "op-sulcus-intertubercularis",
+      "relatie": "deel_van",
+      "object": "bot-humerus",
+      "bron": "H2 › Humerus (opperarmbeen)",
+      "letOp": "tussen tuberculum majus en minus",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f173",
+      "subject": "m-biceps-brachii",
+      "relatie": "loopt_door",
+      "object": "op-sulcus-intertubercularis",
+      "bron": "H2 › Humerus (opperarmbeen)",
+      "letOp": "de pees van de lange kop",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f174",
+      "subject": "bd-crista-tuberculi-majoris",
+      "relatie": "deel_van",
+      "object": "bot-humerus",
+      "bron": "H2 › Humerus (opperarmbeen)",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f175",
+      "subject": "bd-crista-tuberculi-minoris",
+      "relatie": "deel_van",
+      "object": "bot-humerus",
+      "bron": "H2 › Humerus (opperarmbeen)",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f176",
+      "subject": "bd-collum-chirurgicum-humeri",
+      "relatie": "deel_van",
+      "object": "bot-humerus",
+      "bron": "H2 › Humerus (opperarmbeen)",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f177",
+      "subject": "bd-corpus-humeri",
+      "relatie": "deel_van",
+      "object": "bot-humerus",
+      "bron": "H2 › Humerus (opperarmbeen)",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f178",
+      "subject": "bd-tuberositas-deltoidea",
+      "relatie": "deel_van",
+      "object": "bot-humerus",
+      "bron": "H2 › Humerus (opperarmbeen)",
+      "letOp": "lateraal op de schacht",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f179",
+      "subject": "bd-tuberositas-deltoidea",
+      "relatie": "deel_van",
+      "object": "bd-corpus-humeri",
+      "bron": "H2 › Humerus (opperarmbeen)",
+      "letOp": "lateraal op de schacht",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f180",
+      "subject": "m-deltoideus",
+      "relatie": "insertie",
+      "object": "bd-tuberositas-deltoidea",
+      "bron": "H2 › Humerus (opperarmbeen)",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f181",
+      "subject": "op-sulcus-nervi-radialis",
+      "relatie": "deel_van",
+      "object": "bot-humerus",
+      "bron": "H2 › Humerus (opperarmbeen)",
+      "letOp": "achteraan op de schacht",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f182",
+      "subject": "op-sulcus-nervi-radialis",
+      "relatie": "deel_van",
+      "object": "bd-corpus-humeri",
+      "bron": "H2 › Humerus (opperarmbeen)",
+      "letOp": "achteraan op de schacht",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f183",
+      "subject": "n-radialis",
+      "relatie": "loopt_door",
+      "object": "op-sulcus-nervi-radialis",
+      "bron": "H2 › Humerus (opperarmbeen)",
+      "letOp": "",
+      "teControleren": true,
+      "twijfel": "alleen afgeleid uit de naam van de sulcus; de samenvatting zegt niet expliciet wat erdoor loopt"
+    },
+    {
+      "id": "H2-f184",
+      "subject": "bd-trochlea-humeri",
+      "relatie": "deel_van",
+      "object": "bot-humerus",
+      "bron": "H2 › Humerus (opperarmbeen)",
+      "letOp": "mediaal; katrol voor de ulna",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f185",
+      "subject": "bd-capitulum-humeri",
+      "relatie": "deel_van",
+      "object": "bot-humerus",
+      "bron": "H2 › Humerus (opperarmbeen)",
+      "letOp": "lateraal; voor de radius",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f186",
+      "subject": "bd-fossa-coronoidea",
+      "relatie": "deel_van",
+      "object": "bot-humerus",
+      "bron": "H2 › Humerus (opperarmbeen)",
+      "letOp": "vooraan, mediaal",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f187",
+      "subject": "bd-fossa-radialis",
+      "relatie": "deel_van",
+      "object": "bot-humerus",
+      "bron": "H2 › Humerus (opperarmbeen)",
+      "letOp": "vooraan, lateraal",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f188",
+      "subject": "bd-fossa-olecrani",
+      "relatie": "deel_van",
+      "object": "bot-humerus",
+      "bron": "H2 › Humerus (opperarmbeen)",
+      "letOp": "achteraan, diep",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f189",
+      "subject": "bd-epicondylus-medialis-humeri",
+      "relatie": "deel_van",
+      "object": "bot-humerus",
+      "bron": "H2 › Humerus (opperarmbeen)",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f190",
+      "subject": "bd-epicondylus-lateralis-humeri",
+      "relatie": "deel_van",
+      "object": "bot-humerus",
+      "bron": "H2 › Humerus (opperarmbeen)",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f191",
+      "subject": "op-sulcus-nervi-ulnaris",
+      "relatie": "deel_van",
+      "object": "bot-humerus",
+      "bron": "H2 › Humerus (opperarmbeen)",
+      "letOp": "achter de epicondylus medialis",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f192",
+      "subject": "n-ulnaris",
+      "relatie": "loopt_door",
+      "object": "op-sulcus-nervi-ulnaris",
+      "bron": "H2 › Humerus (opperarmbeen)",
+      "letOp": "",
+      "teControleren": true,
+      "twijfel": "alleen afgeleid uit de naam van de sulcus; de samenvatting zegt niet expliciet wat erdoor loopt"
+    },
+    {
+      "id": "H2-f193",
+      "subject": "bd-cavitas-glenoidalis",
+      "relatie": "articuleert_met",
+      "object": "bd-caput-humeri",
+      "bron": "H2 › Scapula (schouderblad)",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f194",
+      "subject": "bot-humerus",
+      "relatie": "articuleert_met",
+      "object": "bot-scapula",
+      "bron": "H2 › Scapula (schouderblad)",
+      "letOp": "via de cavitas glenoidalis",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f195",
+      "subject": "bd-capitulum-humeri",
+      "relatie": "articuleert_met",
+      "object": "bd-caput-radii",
+      "bron": "H2 › Radius (spaakbeen)",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f196",
+      "subject": "bd-trochlea-humeri",
+      "relatie": "articuleert_met",
+      "object": "bot-ulna",
+      "bron": "H2 › Humerus (opperarmbeen)",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f197",
+      "subject": "bd-incisura-trochlearis",
+      "relatie": "deel_van",
+      "object": "bot-ulna",
+      "bron": "H2 › Ulna (ellepijp)",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f198",
+      "subject": "bd-incisura-trochlearis",
+      "relatie": "articuleert_met",
+      "object": "bd-trochlea-humeri",
+      "bron": "H2 › Ulna (ellepijp)",
+      "letOp": "omklemt de trochlea",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f199",
+      "subject": "bd-olecranon",
+      "relatie": "deel_van",
+      "object": "bot-ulna",
+      "bron": "H2 › Ulna (ellepijp)",
+      "letOp": "achteraan",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f200",
+      "subject": "bd-processus-coronoideus-ulnae",
+      "relatie": "deel_van",
+      "object": "bot-ulna",
+      "bron": "H2 › Ulna (ellepijp)",
+      "letOp": "vooraan",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f201",
+      "subject": "bd-tuberositas-ulnae",
+      "relatie": "deel_van",
+      "object": "bot-ulna",
+      "bron": "H2 › Ulna (ellepijp)",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f202",
+      "subject": "m-brachialis",
+      "relatie": "insertie",
+      "object": "bd-tuberositas-ulnae",
+      "bron": "H2 › Ulna (ellepijp)",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f203",
+      "subject": "bd-incisura-radialis-ulnae",
+      "relatie": "deel_van",
+      "object": "bot-ulna",
+      "bron": "H2 › Ulna (ellepijp)",
+      "letOp": "lateraal, voor de radiuskop",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f204",
+      "subject": "bd-margo-interosseus-ulnae",
+      "relatie": "deel_van",
+      "object": "bot-ulna",
+      "bron": "H2 › Ulna (ellepijp)",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f205",
+      "subject": "bd-caput-ulnae",
+      "relatie": "deel_van",
+      "object": "bot-ulna",
+      "bron": "H2 › Ulna (ellepijp)",
+      "letOp": "distaal, klein",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f206",
+      "subject": "bd-circumferentia-articularis-ulnae",
+      "relatie": "deel_van",
+      "object": "bot-ulna",
+      "bron": "H2 › Ulna (ellepijp)",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f207",
+      "subject": "bd-circumferentia-articularis-ulnae",
+      "relatie": "deel_van",
+      "object": "bd-caput-ulnae",
+      "bron": "H2 › Ulna (ellepijp)",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f208",
+      "subject": "bd-processus-styloideus-ulnae",
+      "relatie": "deel_van",
+      "object": "bot-ulna",
+      "bron": "H2 › Ulna (ellepijp)",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f209",
+      "subject": "bd-caput-radii",
+      "relatie": "deel_van",
+      "object": "bot-radius",
+      "bron": "H2 › Radius (spaakbeen)",
+      "letOp": "schijfvormig met holle bovenkant",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f210",
+      "subject": "bd-circumferentia-articularis-radii",
+      "relatie": "deel_van",
+      "object": "bot-radius",
+      "bron": "H2 › Radius (spaakbeen)",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f211",
+      "subject": "bd-circumferentia-articularis-radii",
+      "relatie": "deel_van",
+      "object": "bd-caput-radii",
+      "bron": "H2 › Radius (spaakbeen)",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f212",
+      "subject": "bd-circumferentia-articularis-radii",
+      "relatie": "articuleert_met",
+      "object": "bd-incisura-radialis-ulnae",
+      "bron": "H2 › Radius (spaakbeen)",
+      "letOp": "draait in de incisura radialis ulnae",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f213",
+      "subject": "bd-collum-radii",
+      "relatie": "deel_van",
+      "object": "bot-radius",
+      "bron": "H2 › Radius (spaakbeen)",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f214",
+      "subject": "bd-tuberositas-radii",
+      "relatie": "deel_van",
+      "object": "bot-radius",
+      "bron": "H2 › Radius (spaakbeen)",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f215",
+      "subject": "m-biceps-brachii",
+      "relatie": "insertie",
+      "object": "bd-tuberositas-radii",
+      "bron": "H2 › Radius (spaakbeen)",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f216",
+      "subject": "bd-incisura-ulnaris-radii",
+      "relatie": "deel_van",
+      "object": "bot-radius",
+      "bron": "H2 › Radius (spaakbeen)",
+      "letOp": "distaal",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f217",
+      "subject": "bd-tuberculum-dorsale-radii",
+      "relatie": "deel_van",
+      "object": "bot-radius",
+      "bron": "H2 › Radius (spaakbeen)",
+      "letOp": "distaal",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f218",
+      "subject": "bd-processus-styloideus-radii",
+      "relatie": "deel_van",
+      "object": "bot-radius",
+      "bron": "H2 › Radius (spaakbeen)",
+      "letOp": "distaal, lateraal",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f219",
+      "subject": "bot-radius",
+      "relatie": "articuleert_met",
+      "object": "bot-ulna",
+      "bron": "H2 › Radius (spaakbeen)",
+      "letOp": "zowel proximaal als distaal",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f220",
+      "subject": "bot-os-scaphoideum",
+      "relatie": "deel_van",
+      "object": "bot-ossa-carpi",
+      "bron": "H2 › Hand",
+      "letOp": "proximale rij, duimzijde",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f221",
+      "subject": "bot-os-lunatum",
+      "relatie": "deel_van",
+      "object": "bot-ossa-carpi",
+      "bron": "H2 › Hand",
+      "letOp": "proximale rij",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f222",
+      "subject": "bot-os-triquetrum",
+      "relatie": "deel_van",
+      "object": "bot-ossa-carpi",
+      "bron": "H2 › Hand",
+      "letOp": "proximale rij",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f223",
+      "subject": "bot-os-pisiforme",
+      "relatie": "deel_van",
+      "object": "bot-ossa-carpi",
+      "bron": "H2 › Hand",
+      "letOp": "proximale rij, pinkzijde; sesambeen in de pees van de m. flexor carpi ulnaris",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f224",
+      "subject": "bot-os-trapezium",
+      "relatie": "deel_van",
+      "object": "bot-ossa-carpi",
+      "bron": "H2 › Hand",
+      "letOp": "distale rij, duimzijde",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f225",
+      "subject": "bot-os-trapezoideum",
+      "relatie": "deel_van",
+      "object": "bot-ossa-carpi",
+      "bron": "H2 › Hand",
+      "letOp": "distale rij",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f226",
+      "subject": "bot-os-capitatum",
+      "relatie": "deel_van",
+      "object": "bot-ossa-carpi",
+      "bron": "H2 › Hand",
+      "letOp": "distale rij",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f227",
+      "subject": "bot-os-hamatum",
+      "relatie": "deel_van",
+      "object": "bot-ossa-carpi",
+      "bron": "H2 › Hand",
+      "letOp": "distale rij, pinkzijde",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f228",
+      "subject": "bot-os-coxae",
+      "relatie": "deel_van",
+      "object": "r-pelvis",
+      "bron": "H2 › Het bekken (pelvis)",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f229",
+      "subject": "w-sacrum",
+      "relatie": "deel_van",
+      "object": "r-pelvis",
+      "bron": "H2 › Het bekken (pelvis)",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f230",
+      "subject": "w-coccyx",
+      "relatie": "deel_van",
+      "object": "r-pelvis",
+      "bron": "H2 › Het bekken (pelvis)",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f231",
+      "subject": "bot-os-ilium",
+      "relatie": "deel_van",
+      "object": "bot-os-coxae",
+      "bron": "H2 › Het bekken (pelvis)",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f232",
+      "subject": "bot-os-ischii",
+      "relatie": "deel_van",
+      "object": "bot-os-coxae",
+      "bron": "H2 › Het bekken (pelvis)",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f233",
+      "subject": "bot-os-pubis",
+      "relatie": "deel_van",
+      "object": "bot-os-coxae",
+      "bron": "H2 › Het bekken (pelvis)",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f234",
+      "subject": "bd-acetabulum",
+      "relatie": "deel_van",
+      "object": "bot-os-coxae",
+      "bron": "H2 › Het bekken (pelvis)",
+      "letOp": "hier vergroeien de drie beenkernen",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f235",
+      "subject": "bd-fossa-iliaca",
+      "relatie": "deel_van",
+      "object": "bot-os-ilium",
+      "bron": "H2 › Het bekken (pelvis)",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f236",
+      "subject": "bd-crista-iliaca",
+      "relatie": "deel_van",
+      "object": "bot-os-ilium",
+      "bron": "H2 › Het bekken (pelvis)",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f237",
+      "subject": "bd-spina-iliaca-anterior-superior",
+      "relatie": "deel_van",
+      "object": "bot-os-ilium",
+      "bron": "H2 › Het bekken (pelvis)",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f238",
+      "subject": "bd-spina-iliaca-anterior-inferior",
+      "relatie": "deel_van",
+      "object": "bot-os-ilium",
+      "bron": "H2 › Het bekken (pelvis)",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f239",
+      "subject": "bd-spina-iliaca-posterior-superior",
+      "relatie": "deel_van",
+      "object": "bot-os-ilium",
+      "bron": "H2 › Het bekken (pelvis)",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f240",
+      "subject": "bd-spina-iliaca-posterior-inferior",
+      "relatie": "deel_van",
+      "object": "bot-os-ilium",
+      "bron": "H2 › Het bekken (pelvis)",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f241",
+      "subject": "bd-incisura-ischiadica-major",
+      "relatie": "deel_van",
+      "object": "bot-os-ilium",
+      "bron": "H2 › Het bekken (pelvis)",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f242",
+      "subject": "bd-linea-arcuata",
+      "relatie": "deel_van",
+      "object": "bot-os-ilium",
+      "bron": "H2 › Het bekken (pelvis)",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f243",
+      "subject": "bd-facies-auricularis-ossis-ilii",
+      "relatie": "deel_van",
+      "object": "bot-os-ilium",
+      "bron": "H2 › Het bekken (pelvis)",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f244",
+      "subject": "bd-facies-auricularis-ossis-sacri",
+      "relatie": "articuleert_met",
+      "object": "bot-os-ilium",
+      "bron": "H2 › Os sacrum en os coccygis",
+      "letOp": "articulatio sacroiliaca",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f245",
+      "subject": "bd-facies-auricularis-ossis-ilii",
+      "relatie": "articuleert_met",
+      "object": "bd-facies-auricularis-ossis-sacri",
+      "bron": "H2 › Het bekken (pelvis)",
+      "letOp": "articulatio sacroiliaca",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f246",
+      "subject": "bd-tuber-ischiadicum",
+      "relatie": "deel_van",
+      "object": "bot-os-ischii",
+      "bron": "H2 › Het bekken (pelvis)",
+      "letOp": "het bot waarop je zit",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f247",
+      "subject": "bd-spina-ischiadica",
+      "relatie": "deel_van",
+      "object": "bot-os-ischii",
+      "bron": "H2 › Het bekken (pelvis)",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f248",
+      "subject": "bd-incisura-ischiadica-minor",
+      "relatie": "deel_van",
+      "object": "bot-os-ischii",
+      "bron": "H2 › Het bekken (pelvis)",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f249",
+      "subject": "bd-ramus-ossis-ischii",
+      "relatie": "deel_van",
+      "object": "bot-os-ischii",
+      "bron": "H2 › Het bekken (pelvis)",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f250",
+      "subject": "bd-corpus-ossis-pubis",
+      "relatie": "deel_van",
+      "object": "bot-os-pubis",
+      "bron": "H2 › Het bekken (pelvis)",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f251",
+      "subject": "bd-ramus-superior-ossis-pubis",
+      "relatie": "deel_van",
+      "object": "bot-os-pubis",
+      "bron": "H2 › Het bekken (pelvis)",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f252",
+      "subject": "bd-ramus-inferior-ossis-pubis",
+      "relatie": "deel_van",
+      "object": "bot-os-pubis",
+      "bron": "H2 › Het bekken (pelvis)",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f253",
+      "subject": "bd-crista-pubica",
+      "relatie": "deel_van",
+      "object": "bot-os-pubis",
+      "bron": "H2 › Het bekken (pelvis)",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f254",
+      "subject": "bd-tuberculum-pubicum",
+      "relatie": "deel_van",
+      "object": "bot-os-pubis",
+      "bron": "H2 › Het bekken (pelvis)",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f255",
+      "subject": "r-discus-interpubicus",
+      "relatie": "deel_van",
+      "object": "r-symphysis-pubica",
+      "bron": "H2 › Het bekken (pelvis)",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f256",
+      "subject": "op-foramen-obturatum",
+      "relatie": "deel_van",
+      "object": "bot-os-coxae",
+      "bron": "H2 › Het bekken (pelvis)",
+      "letOp": "omsloten door ischium en pubis",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f257",
+      "subject": "bd-caput-femoris",
+      "relatie": "deel_van",
+      "object": "bot-femur",
+      "bron": "H2 › Femur (dijbeen)",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f258",
+      "subject": "bd-fovea-capitis-femoris",
+      "relatie": "deel_van",
+      "object": "bot-femur",
+      "bron": "H2 › Femur (dijbeen)",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f259",
+      "subject": "bd-fovea-capitis-femoris",
+      "relatie": "deel_van",
+      "object": "bd-caput-femoris",
+      "bron": "H2 › Femur (dijbeen)",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f260",
+      "subject": "bd-collum-femoris",
+      "relatie": "deel_van",
+      "object": "bot-femur",
+      "bron": "H2 › Femur (dijbeen)",
+      "letOp": "hoek van ongeveer 130° met de schacht",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f261",
+      "subject": "bd-trochanter-major",
+      "relatie": "deel_van",
+      "object": "bot-femur",
+      "bron": "H2 › Femur (dijbeen)",
+      "letOp": "lateraal",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f262",
+      "subject": "bd-fossa-trochanterica",
+      "relatie": "deel_van",
+      "object": "bot-femur",
+      "bron": "H2 › Femur (dijbeen)",
+      "letOp": "mediaal van de trochanter major",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f263",
+      "subject": "bd-trochanter-minor",
+      "relatie": "deel_van",
+      "object": "bot-femur",
+      "bron": "H2 › Femur (dijbeen)",
+      "letOp": "mediaal-achter",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f264",
+      "subject": "bd-linea-intertrochanterica",
+      "relatie": "deel_van",
+      "object": "bot-femur",
+      "bron": "H2 › Femur (dijbeen)",
+      "letOp": "vooraan",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f265",
+      "subject": "bd-crista-intertrochanterica",
+      "relatie": "deel_van",
+      "object": "bot-femur",
+      "bron": "H2 › Femur (dijbeen)",
+      "letOp": "achteraan",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f266",
+      "subject": "bd-tuberculum-quadratum",
+      "relatie": "deel_van",
+      "object": "bot-femur",
+      "bron": "H2 › Femur (dijbeen)",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f267",
+      "subject": "bd-tuberculum-quadratum",
+      "relatie": "deel_van",
+      "object": "bd-crista-intertrochanterica",
+      "bron": "H2 › Femur (dijbeen)",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f268",
+      "subject": "bd-corpus-femoris",
+      "relatie": "deel_van",
+      "object": "bot-femur",
+      "bron": "H2 › Femur (dijbeen)",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f269",
+      "subject": "bd-linea-aspera",
+      "relatie": "deel_van",
+      "object": "bot-femur",
+      "bron": "H2 › Femur (dijbeen)",
+      "letOp": "achteraan",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f270",
+      "subject": "bd-linea-aspera",
+      "relatie": "deel_van",
+      "object": "bd-corpus-femoris",
+      "bron": "H2 › Femur (dijbeen)",
+      "letOp": "achteraan",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f271",
+      "subject": "bd-labium-mediale-lineae-asperae",
+      "relatie": "deel_van",
+      "object": "bd-linea-aspera",
+      "bron": "H2 › Femur (dijbeen)",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f272",
+      "subject": "bd-labium-laterale-lineae-asperae",
+      "relatie": "deel_van",
+      "object": "bd-linea-aspera",
+      "bron": "H2 › Femur (dijbeen)",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f273",
+      "subject": "bd-tuberositas-glutea",
+      "relatie": "deel_van",
+      "object": "bot-femur",
+      "bron": "H2 › Femur (dijbeen)",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f274",
+      "subject": "m-gluteus-maximus",
+      "relatie": "insertie",
+      "object": "bd-tuberositas-glutea",
+      "bron": "H2 › Femur (dijbeen)",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f275",
+      "subject": "bd-linea-pectinea",
+      "relatie": "deel_van",
+      "object": "bot-femur",
+      "bron": "H2 › Femur (dijbeen)",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f276",
+      "subject": "bd-linea-supracondylaris-medialis",
+      "relatie": "deel_van",
+      "object": "bot-femur",
+      "bron": "H2 › Femur (dijbeen)",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f277",
+      "subject": "bd-linea-supracondylaris-lateralis",
+      "relatie": "deel_van",
+      "object": "bot-femur",
+      "bron": "H2 › Femur (dijbeen)",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f278",
+      "subject": "bd-facies-poplitea",
+      "relatie": "deel_van",
+      "object": "bot-femur",
+      "bron": "H2 › Femur (dijbeen)",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f279",
+      "subject": "bd-condylus-medialis-femoris",
+      "relatie": "deel_van",
+      "object": "bot-femur",
+      "bron": "H2 › Femur (dijbeen)",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f280",
+      "subject": "bd-condylus-lateralis-femoris",
+      "relatie": "deel_van",
+      "object": "bot-femur",
+      "bron": "H2 › Femur (dijbeen)",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f281",
+      "subject": "bd-fossa-intercondylaris",
+      "relatie": "deel_van",
+      "object": "bot-femur",
+      "bron": "H2 › Femur (dijbeen)",
+      "letOp": "achteraan tussen de condyli",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f282",
+      "subject": "bd-linea-intercondylaris",
+      "relatie": "deel_van",
+      "object": "bot-femur",
+      "bron": "H2 › Voet",
+      "letOp": "",
+      "teControleren": true,
+      "twijfel": "alleen genoemd in de rood-lijst; bot niet vermeld, femur aangenomen"
+    },
+    {
+      "id": "H2-f283",
+      "subject": "bd-facies-patellaris-femoris",
+      "relatie": "deel_van",
+      "object": "bot-femur",
+      "bron": "H2 › Femur (dijbeen)",
+      "letOp": "vooraan, voor de knieschijf",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f284",
+      "subject": "bd-epicondylus-medialis-femoris",
+      "relatie": "deel_van",
+      "object": "bot-femur",
+      "bron": "H2 › Femur (dijbeen)",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f285",
+      "subject": "bd-tuberculum-adductorium",
+      "relatie": "deel_van",
+      "object": "bot-femur",
+      "bron": "H2 › Femur (dijbeen)",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f286",
+      "subject": "bd-tuberculum-adductorium",
+      "relatie": "deel_van",
+      "object": "bd-epicondylus-medialis-femoris",
+      "bron": "H2 › Femur (dijbeen)",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f287",
+      "subject": "bd-epicondylus-lateralis-femoris",
+      "relatie": "deel_van",
+      "object": "bot-femur",
+      "bron": "H2 › Femur (dijbeen)",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f288",
+      "subject": "bd-basis-patellae",
+      "relatie": "deel_van",
+      "object": "bot-patella",
+      "bron": "H2 › Patella (knieschijf)",
+      "letOp": "bovenaan",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f289",
+      "subject": "bd-apex-patellae",
+      "relatie": "deel_van",
+      "object": "bot-patella",
+      "bron": "H2 › Patella (knieschijf)",
+      "letOp": "onderaan",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f290",
+      "subject": "bd-facies-articularis-patellae",
+      "relatie": "deel_van",
+      "object": "bot-patella",
+      "bron": "H2 › Patella (knieschijf)",
+      "letOp": "achteraan, een mediaal en een lateraal vlak",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f291",
+      "subject": "bd-facies-articularis-patellae",
+      "relatie": "articuleert_met",
+      "object": "bd-facies-patellaris-femoris",
+      "bron": "H2 › Patella (knieschijf)",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f292",
+      "subject": "bot-patella",
+      "relatie": "articuleert_met",
+      "object": "bot-femur",
+      "bron": "H2 › Patella (knieschijf)",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f293",
+      "subject": "bd-condylus-medialis-tibiae",
+      "relatie": "deel_van",
+      "object": "bot-tibia",
+      "bron": "H2 › Tibia (scheenbeen)",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f294",
+      "subject": "bd-condylus-lateralis-tibiae",
+      "relatie": "deel_van",
+      "object": "bot-tibia",
+      "bron": "H2 › Tibia (scheenbeen)",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f295",
+      "subject": "bd-eminentia-intercondylaris",
+      "relatie": "deel_van",
+      "object": "bot-tibia",
+      "bron": "H2 › Tibia (scheenbeen)",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f296",
+      "subject": "bd-area-intercondylaris-anterior",
+      "relatie": "deel_van",
+      "object": "bot-tibia",
+      "bron": "H2 › Tibia (scheenbeen)",
+      "letOp": "aanhechting van de kruisbanden",
+      "teControleren": true,
+      "twijfel": "staat in de rood-lijst (niet kennen) maar de tekst bij de tibia noemt ze wel"
+    },
+    {
+      "id": "H2-f297",
+      "subject": "bd-area-intercondylaris-posterior",
+      "relatie": "deel_van",
+      "object": "bot-tibia",
+      "bron": "H2 › Tibia (scheenbeen)",
+      "letOp": "aanhechting van de kruisbanden",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f298",
+      "subject": "bd-tubercula-intercondylaria",
+      "relatie": "deel_van",
+      "object": "bot-tibia",
+      "bron": "H2 › Voet",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f299",
+      "subject": "bd-facies-articularis-fibularis-tibiae",
+      "relatie": "deel_van",
+      "object": "bot-tibia",
+      "bron": "H2 › Tibia (scheenbeen)",
+      "letOp": "lateraal-achter",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f300",
+      "subject": "bd-tuberositas-tibiae",
+      "relatie": "deel_van",
+      "object": "bot-tibia",
+      "bron": "H2 › Tibia (scheenbeen)",
+      "letOp": "insertie van het ligamentum patellae",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f301",
+      "subject": "bd-margo-anterior-tibiae",
+      "relatie": "deel_van",
+      "object": "bot-tibia",
+      "bron": "H2 › Tibia (scheenbeen)",
+      "letOp": "scherp, net onderhuids",
+      "teControleren": true,
+      "twijfel": "de margines van de tibia staan in de rood-lijst (niet kennen), maar de tekst beschrijft de margo anterior"
+    },
+    {
+      "id": "H2-f302",
+      "subject": "bd-margo-medialis-tibiae",
+      "relatie": "deel_van",
+      "object": "bot-tibia",
+      "bron": "H2 › Tibia (scheenbeen)",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f303",
+      "subject": "bd-margo-interosseus-tibiae",
+      "relatie": "deel_van",
+      "object": "bot-tibia",
+      "bron": "H2 › Tibia (scheenbeen)",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f304",
+      "subject": "bd-linea-musculi-solei",
+      "relatie": "deel_van",
+      "object": "bot-tibia",
+      "bron": "H2 › Tibia (scheenbeen)",
+      "letOp": "achteraan",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f305",
+      "subject": "bd-malleolus-medialis",
+      "relatie": "deel_van",
+      "object": "bot-tibia",
+      "bron": "H2 › Tibia (scheenbeen)",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f306",
+      "subject": "bd-incisura-fibularis-tibiae",
+      "relatie": "deel_van",
+      "object": "bot-tibia",
+      "bron": "H2 › Tibia (scheenbeen)",
+      "letOp": "distaal, lateraal",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f307",
+      "subject": "bd-facies-articularis-malleoli-medialis",
+      "relatie": "deel_van",
+      "object": "bot-tibia",
+      "bron": "H2 › Voet",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f308",
+      "subject": "bd-facies-articularis-inferior-tibiae",
+      "relatie": "deel_van",
+      "object": "bot-tibia",
+      "bron": "H2 › Voet",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f309",
+      "subject": "bot-femur",
+      "relatie": "articuleert_met",
+      "object": "bot-tibia",
+      "bron": "H2 › Tibia (scheenbeen)",
+      "letOp": "beperkte congruentie",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f310",
+      "subject": "bd-caput-fibulae",
+      "relatie": "deel_van",
+      "object": "bot-fibula",
+      "bron": "H2 › Fibula (kuitbeen)",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f311",
+      "subject": "bd-apex-capitis-fibulae",
+      "relatie": "deel_van",
+      "object": "bd-caput-fibulae",
+      "bron": "H2 › Fibula (kuitbeen)",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f312",
+      "subject": "bd-caput-fibulae",
+      "relatie": "articuleert_met",
+      "object": "bot-tibia",
+      "bron": "H2 › Fibula (kuitbeen)",
+      "letOp": "niet met het femur",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f313",
+      "subject": "bd-caput-fibulae",
+      "relatie": "articuleert_met",
+      "object": "bd-facies-articularis-fibularis-tibiae",
+      "bron": "H2 › Tibia (scheenbeen)",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f314",
+      "subject": "bd-malleolus-lateralis",
+      "relatie": "deel_van",
+      "object": "bot-fibula",
+      "bron": "H2 › Fibula (kuitbeen)",
+      "letOp": "reikt iets lager dan de malleolus medialis",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f315",
+      "subject": "bd-fossa-malleoli-lateralis",
+      "relatie": "deel_van",
+      "object": "bot-fibula",
+      "bron": "H2 › Fibula (kuitbeen)",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f316",
+      "subject": "bd-fossa-malleoli-lateralis",
+      "relatie": "deel_van",
+      "object": "bd-malleolus-lateralis",
+      "bron": "H2 › Fibula (kuitbeen)",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f317",
+      "subject": "bot-talus",
+      "relatie": "deel_van",
+      "object": "bot-ossa-tarsi",
+      "bron": "H2 › Voet",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f318",
+      "subject": "bot-calcaneus",
+      "relatie": "deel_van",
+      "object": "bot-ossa-tarsi",
+      "bron": "H2 › Voet",
+      "letOp": "het grootste voetwortelbeen",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f319",
+      "subject": "bot-os-naviculare",
+      "relatie": "deel_van",
+      "object": "bot-ossa-tarsi",
+      "bron": "H2 › Voet",
+      "letOp": "tarsaal, niet metatarsaal (fout in de cursus)",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f320",
+      "subject": "bot-os-cuboideum",
+      "relatie": "deel_van",
+      "object": "bot-ossa-tarsi",
+      "bron": "H2 › Voet",
+      "letOp": "tarsaal, niet metatarsaal (fout in de cursus)",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f321",
+      "subject": "bot-ossa-cuneiformia",
+      "relatie": "deel_van",
+      "object": "bot-ossa-tarsi",
+      "bron": "H2 › Voet",
+      "letOp": "drie (mediale, intermedium, laterale); tarsaal, niet metatarsaal (fout in de cursus)",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f322",
+      "subject": "bd-caput-tali",
+      "relatie": "deel_van",
+      "object": "bot-talus",
+      "bron": "H2 › Voet",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f323",
+      "subject": "bd-collum-tali",
+      "relatie": "deel_van",
+      "object": "bot-talus",
+      "bron": "H2 › Voet",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f324",
+      "subject": "bd-corpus-tali",
+      "relatie": "deel_van",
+      "object": "bot-talus",
+      "bron": "H2 › Voet",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f325",
+      "subject": "bd-sulcus-tali",
+      "relatie": "deel_van",
+      "object": "bot-talus",
+      "bron": "H2 › Voet",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f326",
+      "subject": "bd-tuberculum-mediale-tali",
+      "relatie": "deel_van",
+      "object": "bot-talus",
+      "bron": "H2 › Voet",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f327",
+      "subject": "bd-tuberculum-laterale-tali",
+      "relatie": "deel_van",
+      "object": "bot-talus",
+      "bron": "H2 › Voet",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f328",
+      "subject": "bd-processus-lateralis-tali",
+      "relatie": "deel_van",
+      "object": "bot-talus",
+      "bron": "H2 › Voet",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f329",
+      "subject": "bot-talus",
+      "relatie": "articuleert_met",
+      "object": "bot-calcaneus",
+      "bron": "H2 › Voet",
+      "letOp": "onderaan",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f330",
+      "subject": "bot-talus",
+      "relatie": "articuleert_met",
+      "object": "bd-malleolus-medialis",
+      "bron": "H2 › Voet",
+      "letOp": "past in de vork van beide malleoli (bimalleolair gewricht, de enkel)",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f331",
+      "subject": "bot-talus",
+      "relatie": "articuleert_met",
+      "object": "bd-malleolus-lateralis",
+      "bron": "H2 › Voet",
+      "letOp": "past in de vork van beide malleoli (bimalleolair gewricht, de enkel)",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f332",
+      "subject": "bd-tuber-calcanei",
+      "relatie": "deel_van",
+      "object": "bot-calcaneus",
+      "bron": "H2 › Voet",
+      "letOp": "achteraan; aanhechting van de achillespees",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f333",
+      "subject": "bd-tuberositas-ossis-metatarsi-quinti",
+      "relatie": "deel_van",
+      "object": "bot-ossa-metatarsi",
+      "bron": "H2 › Voet",
+      "letOp": "aan de basis van het vijfde metatarsale",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H2-f334",
+      "subject": "bd-basis-ossis-metatarsalis",
+      "relatie": "deel_van",
+      "object": "bot-ossa-metatarsi",
+      "bron": "H2 › Voet",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    }
+  ],
+  "verwarringen": [
+    {
+      "a": "bd-processus-styloideus-radii",
+      "b": "bd-processus-styloideus-ulnae",
+      "uitleg": "De processus styloideus radii ligt distaal-lateraal (duimzijde) aan de brede radius; de processus styloideus ulnae ligt naast het kleine caput ulnae (pinkzijde).",
+      "bron": "H2 › Ulna (ellepijp)"
+    },
+    {
+      "a": "bd-tuberculum-majus-humeri",
+      "b": "bd-tuberculum-minus-humeri",
+      "uitleg": "Het tuberculum majus ligt lateraal, het tuberculum minus vooraan; de sulcus intertubercularis ligt ertussen.",
+      "bron": "H2 › Humerus (opperarmbeen)"
+    },
+    {
+      "a": "bd-epicondylus-medialis-humeri",
+      "b": "bd-epicondylus-lateralis-humeri",
+      "uitleg": "Achter de epicondylus medialis (niet lateralis) ligt de sulcus nervi ulnaris.",
+      "bron": "H2 › Humerus (opperarmbeen)"
+    },
+    {
+      "a": "bd-condylus-medialis-femoris",
+      "b": "bd-epicondylus-medialis-femoris",
+      "uitleg": "De condyli zijn de grote gewrichtsknobbels distaal; de epicondyli liggen aan de zijkanten erop (epicondylus medialis met het tuberculum adductorium).",
+      "bron": "H2 › Femur (dijbeen)"
+    },
+    {
+      "a": "bd-trochlea-humeri",
+      "b": "bd-capitulum-humeri",
+      "uitleg": "Trochlea humeri: mediaal, katrol voor de ulna. Capitulum humeri: lateraal, bol, voor de radius.",
+      "bron": "H2 › Humerus (opperarmbeen)"
+    },
+    {
+      "a": "bd-fossa-coronoidea",
+      "b": "bd-fossa-radialis",
+      "uitleg": "Vooraan boven de trochlea/het capitulum: fossa coronoidea mediaal, fossa radialis lateraal.",
+      "bron": "H2 › Humerus (opperarmbeen)"
+    },
+    {
+      "a": "bd-incisura-radialis-ulnae",
+      "b": "bd-incisura-ulnaris-radii",
+      "uitleg": "De incisura radialis ligt aan de ulna (proximaal, voor de radiuskop); de incisura ulnaris ligt aan de radius (distaal).",
+      "bron": "H2 › Radius (spaakbeen)"
+    },
+    {
+      "a": "bot-os-trapezium",
+      "b": "bot-os-trapezoideum",
+      "uitleg": "Het os trapezium zit aan de duim; het os trapezoideum ligt ernaast in de distale rij.",
+      "bron": "H2 › Hand"
+    },
+    {
+      "a": "bd-tuberculum-supraglenoidale",
+      "b": "bd-tuberculum-infraglenoidale",
+      "uitleg": "Supraglenoidale: boven de kom, lange kop m. biceps. Infraglenoidale: eronder, lange kop m. triceps.",
+      "bron": "H2 › Scapula (schouderblad)"
+    },
+    {
+      "a": "bd-fossa-supraspinata",
+      "b": "bd-fossa-infraspinata",
+      "uitleg": "Fossa supraspinata boven de spina (¼), fossa infraspinata eronder (¾).",
+      "bron": "H2 › Scapula (schouderblad)"
+    },
+    {
+      "a": "bd-malleolus-medialis",
+      "b": "bd-malleolus-lateralis",
+      "uitleg": "Malleolus medialis = tibia (binnenenkel); malleolus lateralis = fibula (buitenenkel), reikt iets lager.",
+      "bron": "H2 › Fibula (kuitbeen)"
+    },
+    {
+      "a": "bd-trochanter-major",
+      "b": "bd-trochanter-minor",
+      "uitleg": "Trochanter major lateraal, trochanter minor mediaal-achter.",
+      "bron": "H2 › Femur (dijbeen)"
+    },
+    {
+      "a": "bd-incisura-ischiadica-major",
+      "b": "bd-incisura-ischiadica-minor",
+      "uitleg": "Incisura ischiadica major hoort bij het os ilium; minor ligt onder de spina ischiadica (os ischii).",
+      "bron": "H2 › Het bekken (pelvis)"
+    },
+    {
+      "a": "bd-fovea-costalis-superior",
+      "b": "bd-fovea-costalis-processus-transversi",
+      "uitleg": "Foveae costales superior/inferior op het corpus: voor de ribkop. Fovea costalis processus transversi: voor het tuberculum costae.",
+      "bron": "H2 › Borstwervels (vertebrae thoracicae)"
+    },
+    {
+      "a": "bd-facies-articularis-superior-atlantis",
+      "b": "bd-facies-articularis-inferior-atlantis",
+      "uitleg": "Superior: sterk uitgehold, met de condyli occipitales (ja-knikken). Inferior: rond, met C2.",
+      "bron": "H2 › Halswervels (vertebrae cervicales)"
+    },
+    {
+      "a": "w-atlas",
+      "b": "w-axis",
+      "uitleg": "Atlas (C1) draagt het hoofd en heeft geen corpus; axis (C2) is de draaier met de dens.",
+      "bron": "H2 › Halswervels (vertebrae cervicales)"
+    },
+    {
+      "a": "bot-os-naviculare",
+      "b": "bot-ossa-metatarsi",
+      "uitleg": "Naviculare, cuneiformia en cuboideum zijn tarsale beenderen; de cursus noemt ze per vergissing metatarsaal.",
+      "bron": "H2 › Voet"
+    },
+    {
+      "a": "bd-processus-coronoideus-ulnae",
+      "b": "bd-olecranon",
+      "uitleg": "Processus coronoideus vooraan, olecranon achteraan (elleboogpunt); samen omklemmen ze de trochlea.",
+      "bron": "H2 › Ulna (ellepijp)"
+    }
+  ],
+  "routes": [
+    {
+      "id": "route-ossa-carpi-proximale-rij",
+      "titel": "Proximale rij van de handwortel (van duim naar pink)",
+      "stappen": [
+        "os scaphoideum",
+        "os lunatum",
+        "os triquetrum",
+        "os pisiforme"
+      ],
+      "bron": "H2 › Hand"
+    },
+    {
+      "id": "route-ossa-carpi-distale-rij",
+      "titel": "Distale rij van de handwortel (van duim naar pink)",
+      "stappen": [
+        "os trapezium",
+        "os trapezoideum",
+        "os capitatum",
+        "os hamatum"
+      ],
+      "bron": "H2 › Hand"
+    },
+    {
+      "id": "route-wervelzuil-regios",
+      "titel": "Regio's van de wervelzuil van boven naar onder",
+      "stappen": [
+        "cervicaal: 7 wervels",
+        "thoracaal: 12 wervels",
+        "lumbaal: 5 wervels",
+        "sacraal: 5, vergroeid tot os sacrum",
+        "coccygeaal: 3 tot 5, os coccygis"
+      ],
+      "bron": "H2 › Opbouw en krommingen"
+    },
+    {
+      "id": "route-ribben",
+      "titel": "Ribgroepen van boven naar onder",
+      "stappen": [
+        "costae verae (1–7)",
+        "costae spuriae (8–10)",
+        "costae fluctuantes (11–12)"
+      ],
+      "bron": "H2 › Ribben (costae)"
+    },
+    {
+      "id": "route-krommingen-wervelzuil",
+      "titel": "Krommingen van de wervelzuil (rugzijde, van boven naar onder)",
+      "stappen": [
+        "cervicaal concaaf",
+        "thoracaal convex",
+        "lumbaal concaaf"
+      ],
+      "bron": "H2 › Opbouw en krommingen"
+    }
+  ],
+  "stellingen": [
+    {
+      "id": "H2-s01",
+      "stelling": "Tussen schedel en atlas maak je de ja-knikbeweging; tussen atlas en axis schud je nee.",
+      "waar": true,
+      "uitleg": "De atlas draagt het hoofd (ja knikken op de condyli occipitales); op de axis draait het hoofd rond de dens (nee schudden).",
+      "bron": "H2 › Halswervels (vertebrae cervicales)",
+      "callout": "ezelsbruggetje"
+    },
+    {
+      "id": "H2-s02",
+      "stelling": "Tussen atlas en axis knik je 'ja'.",
+      "waar": false,
+      "uitleg": "Tussen atlas en axis schud je 'nee': het hoofd draait rond de dens axis als spil.",
+      "bron": "H2 › Halswervels (vertebrae cervicales)",
+      "callout": "ezelsbruggetje"
+    },
+    {
+      "id": "H2-s03",
+      "stelling": "Op de dia's en flashcards heet de kop van de humerus 'caput humeri'.",
+      "waar": true,
+      "uitleg": "De cursus noemt de kop soms 'condylus humeri', maar op flashcards en dia's heet hij caput humeri.",
+      "bron": "H2 › Humerus (opperarmbeen)",
+      "callout": "letop"
+    },
+    {
+      "id": "H2-s04",
+      "stelling": "'Condylus humeri' is de naam die op de dia's voor de humeruskop gebruikt wordt.",
+      "waar": false,
+      "uitleg": "Alleen de cursus noemt de kop soms 'condylus humeri'; dia's en flashcards zeggen caput humeri.",
+      "bron": "H2 › Humerus (opperarmbeen)",
+      "callout": "letop"
+    },
+    {
+      "id": "H2-s05",
+      "stelling": "De handwortel telt acht ossa carpi, het os pisiforme meegerekend.",
+      "waar": true,
+      "uitleg": "Standaardanatomie en flashcards tellen acht carpale beenderen; de cursus spreekt van zeven plus het pisiforme als sesambeen.",
+      "bron": "H2 › Hand",
+      "callout": "letop"
+    },
+    {
+      "id": "H2-s06",
+      "stelling": "De handwortel telt zeven ossa carpi.",
+      "waar": false,
+      "uitleg": "Dat zegt de cursus (zeven + pisiforme als sesambeen), maar standaard tel je er acht.",
+      "bron": "H2 › Hand",
+      "callout": "letop"
+    },
+    {
+      "id": "H2-s07",
+      "stelling": "Het os trapezium ligt aan de duimzijde van de distale rij.",
+      "waar": true,
+      "uitleg": "Trapezium zit aan de duim ('trapeze' = duim omhoog); de distale rij is trapezium, trapezoideum, capitatum, hamatum.",
+      "bron": "H2 › Hand",
+      "callout": "ezelsbruggetje"
+    },
+    {
+      "id": "H2-s08",
+      "stelling": "De proximale rij van de handwortel is, van duim naar pink: os lunatum, os scaphoideum, os triquetrum, os pisiforme.",
+      "waar": false,
+      "uitleg": "Juist is scaphoideum, lunatum, triquetrum, pisiforme ('Some Lovers Try Positions …').",
+      "bron": "H2 › Hand",
+      "callout": "ezelsbruggetje"
+    },
+    {
+      "id": "H2-s09",
+      "stelling": "Het os naviculare, het os cuboideum en de ossa cuneiformia zijn metatarsale beenderen.",
+      "waar": false,
+      "uitleg": "De cursus noemt ze per vergissing metatarsaal: het zijn tarsale beenderen.",
+      "bron": "H2 › Voet",
+      "callout": "letop"
+    },
+    {
+      "id": "H2-s10",
+      "stelling": "Het os naviculare is een tarsaal bot.",
+      "waar": true,
+      "uitleg": "Naviculare, cuneiformia en cuboideum zijn tarsale beenderen.",
+      "bron": "H2 › Voet",
+      "callout": "letop"
+    },
+    {
+      "id": "H2-s11",
+      "stelling": "De fovea capitis femoris staat in het rood op de dia's en moet je niet kennen.",
+      "waar": true,
+      "uitleg": "In het rood op de dia's van het onderste lidmaat staat wat je niet moet kennen, o.a. fovea capitis femoris en linea intertrochanterica.",
+      "bron": "H2 › Voet",
+      "callout": "letop"
+    },
+    {
+      "id": "H2-s12",
+      "stelling": "De afzonderlijke ossa naviculare, cuboideum en cuneiformia moet je actief kunnen benoemen.",
+      "waar": false,
+      "uitleg": "Ze staan in het rood op de dia's (niet kennen); een deel staat wel op de flashcards, dus ken ze bij voorkeur passief.",
+      "bron": "H2 › Voet",
+      "callout": "letop"
+    }
+  ]
+}

@@ -4,6 +4,7 @@ import { useApp } from "../state";
 import { exportVoortgang, importVoortgang, db } from "../lib/db";
 import { claudeBeschikbaar } from "../lib/claude";
 import { AccountKaart } from "../components/Account";
+import { OpleidingSchakelaar } from "../components/Opleiding";
 
 export default function InstellingenPage() {
   const { inst, setInst, ctx } = useApp();
@@ -19,6 +20,11 @@ export default function InstellingenPage() {
     <div className="space-y-5">
       <PaginaTitel>Instellingen</PaginaTitel>
       <AccountKaart />
+      <section className="card space-y-2" aria-label="Opleiding">
+        <h2 className="font-semibold">Opleiding</h2>
+        <p className="text-sm text-slate-600 dark:text-slate-400">Bepaalt welke vakken je ziet op Mijn vakken, in de zijbalk en bij zoeken. Je voortgang in de andere opleiding blijft bewaard.</p>
+        <OpleidingSchakelaar />
+      </section>
       <div className="grid gap-4 sm:grid-cols-2">
         {veld("Nieuwe kaarten per dag", <input type="number" min={0} max={200} className="input" value={inst.nieuwPerDag} onChange={(e) => setInst({ nieuwPerDag: Number(e.target.value) || 0 })} />)}
         {veld("Maximum kaarten per sessie", <input type="number" min={10} max={500} className="input" value={inst.maxPerSessie} onChange={(e) => setInst({ maxPerSessie: Number(e.target.value) || 100 })} />)}

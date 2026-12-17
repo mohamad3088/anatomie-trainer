@@ -3,10 +3,11 @@
 import { useEffect, useState, type ReactNode } from "react";
 import { Link, NavLink, useLocation } from "react-router-dom";
 import type { Vak } from "../lib/vakken";
-import { GROEPEN, VAKKEN, groepeerVakken, jaarLabel, kernPaginas, zichtbaar, type Pagina, type VakInfo } from "../vakken/register";
+import { GROEPEN, OPLEIDINGEN, VAKKEN, gevolgdeVakken, groepeer, jaarLabel, kernPaginas, zichtbaar, type Pagina, type VakInfo } from "../vakken/register";
 import { useApp } from "../state";
 import { AccountKnop } from "./Account";
 import Icoon, { type IcoonNaam } from "./Icoon";
+import { useOpleiding } from "./Opleiding";
 
 /** De pagina's van een vak voor de navigatie (zonder de tegels die alleen op de startpagina staan). */
 const navPaginas = (v: VakInfo) => zichtbaar(v.paginas).filter((p) => !p.alleenStart);
@@ -45,25 +46,26 @@ function Regel({ to, icon, end, children }: { to: string; icon: IcoonNaam; end?:
   return <NavLink to={to} end={end} className="zijbalk-regel"><Icoon naam={icon} size={17} />{children}</NavLink>;
 }
 
-/** De vakken die je volgt (en het vak dat open staat), gegroepeerd per jaar. */
+/** "Oud examen analyse" bestaat alleen voor geneeskundevakken: niet tonen als tandheelkunde gekozen is. */
+function AnalyseRegel() {
+  return useOpleiding() === "geneeskunde" ? <Regel to="/analyse" icon="History">Oud examen analyse</Regel> : null;
+}
+
+/** De vakken die je volgt binnen je opleiding (en het vak dat open staat, ook van de andere opleiding), gegroepeerd per jaar. */
 function VakkenLijst({ vak, klik }: { vak: Vak | null; klik?: () => void }) {
   const { inst } = useApp();
-  const toon = (v: VakInfo) => !inst.gevolgd || inst.gevolgd.includes(v.id) || v.id === vak;
+  const opleiding = useOpleiding();
+  const mijn = new Set(gevolgdeVakken(VAKKEN, opleiding, inst).map((v) => v.id));
+  const toon = (v: VakInfo) => mijn.has(v.id) || v.id === vak;
   return (
     <>
-      {/* per jaar; zijn er vakken van twee opleidingen, dan eerst per opleiding (kop "Geneeskunde" / "Tandheelkunde") */}
-      {groepeerVakken(VAKKEN.filter(toon)).map((g) => (
-        <div key={g.opleiding ?? "alle"}>
-          {g.opleiding && <p className="zb-sterk mt-4 px-2.5 text-[13px] font-bold">{g.opleiding}</p>}
-          {g.jaren.map(({ jaar, vakken }) => (
-            <div key={jaar}>
-              <p className="zijbalk-kop">{jaar}</p>
-              {vakken.map((v) => (
-                <Link key={v.id} to={v.basis} onClick={klik} aria-current={vak === v.id ? "true" : undefined} className={`zijbalk-regel ${vak === v.id ? "actief" : ""}`}>
-                  <VakBadge vak={v} /><span className="min-w-0 truncate">{v.naam}</span>
-                </Link>
-              ))}
-            </div>
+      {groepeer(VAKKEN.filter(toon)).map((g) => (
+        <div key={g.label}>
+          <p className="zijbalk-kop">{g.label}</p>
+          {g.vakken.map((v) => (
+            <Link key={v.id} to={v.basis} onClick={klik} aria-current={vak === v.id ? "true" : undefined} className={`zijbalk-regel ${vak === v.id ? "actief" : ""}`}>
+              <VakBadge vak={v} /><span className="min-w-0 truncate">{v.naam}</span>
+            </Link>
           ))}
         </div>
       ))}
@@ -94,6 +96,7 @@ function VakPaginas({ v, klik }: { v: VakInfo; klik?: () => void }) {
 
 /** Computer. Buiten een vak: alle vakken per jaar. In een vak: een vakkiezer en de pagina's van dat vak. */
 export function Zijbalk({ vak }: { vak: Vak | null }) {
+  const opleiding = useOpleiding();
   const huidig = VAKKEN.find((v) => v.id === vak);
   const [kies, setKies] = useState(false);
   const { pathname } = useLocation();
@@ -102,11 +105,11 @@ export function Zijbalk({ vak }: { vak: Vak | null }) {
     <aside className="zijbalk sticky top-0 hidden h-screen w-64 shrink-0 flex-col border-r md:flex">
       <Link to="/" className="zb-sterk flex h-16 shrink-0 items-center gap-3 px-5">
         <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-teal-600 text-white shadow-lg shadow-teal-600/30"><Icoon naam="GraduationCap" size={20} /></span>
-        <span className="font-display text-[15px] font-bold leading-tight">Geneeskunde<br /><span className="zb-zacht font-medium">Trainer</span></span>
+        <span className="font-display text-[15px] font-bold leading-tight">{OPLEIDINGEN.find((o) => o.id === opleiding)!.naam}<br /><span className="zb-zacht font-medium">Trainer</span></span>
       </Link>
       <nav className="flex-1 space-y-0.5 overflow-y-auto px-3 pb-4">
         <Regel to="/" icon="House" end>Mijn vakken</Regel>
-        <Regel to="/analyse" icon="History">Oud examen analyse</Regel>
+        <AnalyseRegel />
         <Regel to="/zoek" icon="Search">Zoeken</Regel>
 
         {huidig ? (
@@ -226,7 +229,7 @@ export function Gsmbalken({ vak }: { vak: Vak | null }) {
           <VakkenLijst vak={vak} klik={sluit} />
           <p className="zijbalk-kop">Meer</p>
           <div onClick={sluit}>
-            <Regel to="/analyse" icon="History">Oud examen analyse</Regel>
+            <AnalyseRegel />
             <Regel to="/zoek" icon="Search">Zoeken</Regel>
             <Regel to="/instellingen" icon="Settings">Instellingen en back-up</Regel>
           </div>
@@ -238,7 +241,7 @@ export function Gsmbalken({ vak }: { vak: Vak | null }) {
           <p className="zijbalk-kop">Algemeen</p>
           <div onClick={sluit}>
             <Regel to="/zoek" icon="Search">Zoeken</Regel>
-            <Regel to="/analyse" icon="History">Oud examen analyse</Regel>
+            <AnalyseRegel />
             <Regel to="/instellingen" icon="Settings">Instellingen en back-up</Regel>
           </div>
         </Blad>
