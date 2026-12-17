@@ -23,6 +23,7 @@ import { laadPlan as laadBiostatPlan } from "../vakken/biostatistiek/laad";
 import { useBiostatInstellingen } from "../vakken/biostatistiek/opslag";
 import { db } from "../lib/db";
 import { useEpiInstellingen } from "../vakken/epidemiologie/opslag";
+import { useSpijsInstellingen } from "../vakken/spijs/opslag";
 import { binnenSelectie as ademSelectie, planAdem, useAdemInstellingen } from "../vakken/adem/opslag";
 import { ONCO_SPECS } from "../vakken/oncologie/kaarten";
 import { binnenSelectie as oncoSelectie, planOnco, useOncoInstellingen, leesOudVak } from "../vakken/oncologie/opslag";
@@ -170,6 +171,25 @@ function useZorg(): Stand {
   }, [data]);
 }
 
+/** Ziekteleer spijsvertering plant per concept, zoals epidemiologie; de vragenbank wordt lui geladen. */
+function useSpijs(): Stand {
+  const { kaarten, klaar } = useKaarten(0, "spijs");
+  const [inst, , instKlaar] = useSpijsInstellingen();
+  const [data, setData] = useState<{ vandaag: number; concepten: { id: string; hoofdstuk: string }[] } | null>(null);
+  useEffect(() => {
+    if (!instKlaar) return;
+    void Promise.all([import("../vakken/spijs/laad"), import("../vakken/spijs/kaarten")]).then(([l, k]) =>
+      l.laadPlan(inst).then((p) => setData({ vandaag: p.volgorde.length, concepten: k.K.concepten.map((s) => ({ id: s.id, hoofdstuk: s.hoofdstuk })) })),
+    );
+  }, [instKlaar, inst]);
+  return useMemo(() => {
+    if (!klaar || !instKlaar || data === null) return null;
+    const ids = data.concepten.filter((s) => !inst.hoofdstukken || inst.hoofdstukken.includes(s.hoofdstuk)).map((s) => s.id);
+    const uit = stand(data.vandaag, ids, kaarten.map((k) => k.id), inst.examendatum, inst.startdatum)!;
+    return inst.examendatum ? uit : { ...uit, dagen: null };
+  }, [klaar, instKlaar, kaarten, inst, data]);
+}
+
 function useNefro(): Stand {
   const { kaarten, map, klaar } = useKaarten(0, "nefro");
   const [inst, , instKlaar] = useNefroInstellingen();
@@ -189,7 +209,7 @@ function useAnatomie2(): Stand {
 }
 
 /** Een nieuw vak moet hier zijn stand aanleveren; TypeScript dwingt dat af. */
-const STAND: Record<Vak, () => Stand> = { anatomie: useAnatomie, anatomie2: useAnatomie2, biochemie: useBio, celbiologie: useCel, histologie: useHisto, psychologie: usePsy, nefro: useNefro, adem: useAdem, biostatistiek: useBiostat, oncologie: useOnco, epidemiologie: useEpi, zorgtraject: useZorg };
+const STAND: Record<Vak, () => Stand> = { anatomie: useAnatomie, anatomie2: useAnatomie2, biochemie: useBio, celbiologie: useCel, histologie: useHisto, psychologie: usePsy, nefro: useNefro, adem: useAdem, biostatistiek: useBiostat, oncologie: useOnco, epidemiologie: useEpi, zorgtraject: useZorg, spijs: useSpijs };
 
 function VakKaart({ vak }: { vak: VakInfo }) {
   const useStand = STAND[vak.id];

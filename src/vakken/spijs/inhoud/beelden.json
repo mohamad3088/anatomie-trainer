@@ -1,0 +1,3718 @@
+[
+ {
+  "id": "img-dh1-p018",
+  "bestand": "DH1_p018.jpg",
+  "modaliteit": "macroscopie",
+  "fiche": "meckel",
+  "kenmerk": "divertikel van Meckel met eigen mesoblaadje",
+  "watZieJe": "Resectiepreparaat van dunne darm met een vingervormige uitstulping aan de antimesenteriale zijde, met een eigen mesoblaadje (rest van de ductus omphaloentericus).",
+  "afleiders": [
+   "mucocele-appendix",
+   "invaginatie-volwassene",
+   "diverticulitis"
+  ],
+  "maskers": [],
+  "bron": "H7 › Divertikel van Meckel",
+  "teControleren": false
+ },
+ {
+  "id": "img-dh1-p025",
+  "bestand": "DH1_p025.jpg",
+  "modaliteit": "nucleair",
+  "fiche": "meckel",
+  "kenmerk": "Meckel-scan: ectopische maagmucosa",
+  "watZieJe": "Technetiumscintigrafie in opeenvolgende frames: de maag kleurt aan en daarnaast een apart spotje in de onderbuik = ectopische maagmucosa in een divertikel van Meckel.",
+  "afleiders": [
+   "angiodysplasie",
+   "juveniele-poliep",
+   "diverticulaire-bloeding"
+  ],
+  "maskers": [],
+  "bron": "H7 › Divertikel van Meckel",
+  "teControleren": false
+ },
+ {
+  "id": "img-dh1-p061",
+  "bestand": "DH1_p061.jpg",
+  "modaliteit": "schema",
+  "fiche": "acute-appendicitis",
+  "kenmerk": "appendix verschuift craniaal tijdens de zwangerschap",
+  "watZieJe": "Tekening van een zwangere buik: de appendix schuift met de maanden van de zwangerschap van McBurney omhoog naar de rechterflank, zodat de pijn bij appendicitis hoger zit.",
+  "afleiders": [
+   "mesenteriale-adenitis",
+   "acute-cholecystitis",
+   "appendiculair-plastron"
+  ],
+  "maskers": [
+   {
+    "x": 0.02,
+    "y": 0.33,
+    "b": 0.165,
+    "h": 0.055,
+    "reden": "label 'Position of appendix at'"
+   }
+  ],
+  "bron": "H7 › Anamnese en klinisch onderzoek",
+  "teControleren": false
+ },
+ {
+  "id": "img-dh1-p090",
+  "bestand": "DH1_p090.jpg",
+  "modaliteit": "macroscopie",
+  "fiche": "pseudomyxoma-peritonei",
+  "kenmerk": "omentum omgevormd tot een gelmassa",
+  "watZieJe": "Peroperatief beeld: het omentum en het peritoneum zijn vervangen door gelei-achtige, gele slijmmassa's (jelly belly).",
+  "afleiders": [
+   "mucocele-appendix",
+   "ascites-peritoneale-carcinomatose",
+   "appendix-net"
+  ],
+  "maskers": [],
+  "bron": "H7 › Tumoren van het peritoneum",
+  "teControleren": false
+ },
+ {
+  "id": "img-dh2-p031",
+  "bestand": "DH2_p031.jpg",
+  "modaliteit": "schema",
+  "fiche": "morbide-obesitas",
+  "kenmerk": "sleeve gastrectomie",
+  "watZieJe": "Schema van een sleeve gastrectomie: de grote curvatuur van de maag wordt verwijderd (pijl), er blijft een smalle buismaag over.",
+  "afleiders": [
+   "marginaal-ulcus",
+   "te-korte-common-limb",
+   "dumping"
+  ],
+  "maskers": [],
+  "bron": "H12 › Sleeve gastrectomie",
+  "teControleren": false
+ },
+ {
+  "id": "img-dh3-p014",
+  "bestand": "DH3_p014.jpg",
+  "modaliteit": "schema",
+  "fiche": "congenitale-liesbreuk",
+  "kenmerk": "open processus vaginalis: hydrocèle communicans en congenitale liesbreuk",
+  "watZieJe": "Schema's van de processus vaginalis: A normaal gesloten, B open processus met vocht (hydrocèle communicans), C–E darm in de open processus lateraal van de a. epigastrica inferior (congenitale indirecte liesbreuk).",
+  "afleiders": [
+   "navelbreuk",
+   "directe-liesbreuk",
+   "dijbreuk"
+  ],
+  "maskers": [],
+  "bron": "H11 › Congenitale buikwanddefecten",
+  "teControleren": false
+ },
+ {
+  "id": "img-dh3-p023",
+  "bestand": "DH3_p023.jpg",
+  "modaliteit": "macroscopie",
+  "fiche": "directe-liesbreuk",
+  "kenmerk": "directe breuk door de fascia transversalis, mediaal van de vasa epigastrica",
+  "watZieJe": "Links peroperatief: een breukzak die rechtstreeks door een verzwakte fascia transversalis puilt, mediaal van het ligament van Hesselbach. Rechts het zicht vanuit de buik op de drie breukpoorten: indirect (lateraal), direct (mediaal) en femoraal (onder het ligament).",
+  "afleiders": [
+   "indirecte-liesbreuk",
+   "dijbreuk",
+   "hernia-spiegel"
+  ],
+  "maskers": [
+   {
+    "x": 0.2,
+    "y": 0.455,
+    "b": 0.15,
+    "h": 0.075,
+    "reden": "label 'DIRECTE HERNIA'"
+   },
+   {
+    "x": 0.3,
+    "y": 0.22,
+    "b": 0.16,
+    "h": 0.08,
+    "reden": "label 'fascia transversalis'"
+   },
+   {
+    "x": 0.27,
+    "y": 0.83,
+    "b": 0.19,
+    "h": 0.15,
+    "reden": "label 'ligamentum interfoveolare (Hesselbach)'"
+   },
+   {
+    "x": 0.555,
+    "y": 0.49,
+    "b": 0.13,
+    "h": 0.11,
+    "reden": "label 'indirecte'"
+   },
+   {
+    "x": 0.72,
+    "y": 0.45,
+    "b": 0.095,
+    "h": 0.11,
+    "reden": "label 'directe'"
+   },
+   {
+    "x": 0.77,
+    "y": 0.67,
+    "b": 0.115,
+    "h": 0.11,
+    "reden": "label 'femoraal'"
+   }
+  ],
+  "bron": "H11 › Anatomie",
+  "teControleren": false
+ },
+ {
+  "id": "img-dh4-p002-a",
+  "bestand": "DH4_p002.jpg",
+  "modaliteit": "endoscopie",
+  "fiche": "crohn",
+  "kenmerk": "Crohn-ileïtis: diepe zweren in het ileum",
+  "watZieJe": "Rechtsboven: terminaal ileum met diepe, grillige zweren tussen opgezwollen slijmvlies; links ter vergelijking normale dunne darm en normaal colon.",
+  "afleiders": [
+   "colitis-ulcerosa",
+   "cmv-colitis",
+   "acute-gastro-enteritis"
+  ],
+  "maskers": [],
+  "bron": "H6 › ",
+  "teControleren": false
+ },
+ {
+  "id": "img-dh4-p002-b",
+  "bestand": "DH4_p002.jpg",
+  "modaliteit": "endoscopie",
+  "fiche": "colitis-ulcerosa",
+  "kenmerk": "colitis ulcerosa: continue, scherp afgegrensde ontsteking",
+  "watZieJe": "Rechtsonder: colon met diffuus aangetast slijmvlies (verlies van vaattekening, granulair), continu en scherp afgegrensd; links ter vergelijking normaal colon.",
+  "afleiders": [
+   "crohn",
+   "collagene-colitis",
+   "ischemische-colitis"
+  ],
+  "maskers": [],
+  "bron": "H6 › ",
+  "teControleren": true
+ },
+ {
+  "id": "img-dh4-p015",
+  "bestand": "DH4_p015.jpg",
+  "modaliteit": "endoscopie",
+  "fiche": "crohn",
+  "kenmerk": "diepe, grillige ulcera met cobblestones",
+  "watZieJe": "Ileum en colon met diepe, lineaire en grillige zweren tussen eilandjes van opgezwollen slijmvlies (cobblestones), deels bloedend.",
+  "afleiders": [
+   "colitis-ulcerosa",
+   "cmv-colitis",
+   "ischemische-colitis"
+  ],
+  "maskers": [],
+  "bron": "H6 › Montreal-classificatie",
+  "teControleren": false
+ },
+ {
+  "id": "img-dh4-p017",
+  "bestand": "DH4_p017.jpg",
+  "modaliteit": "ct",
+  "fiche": "crohn",
+  "kenmerk": "strictuur met prestenotische dilatatie, fistel en abces (stricturerend/penetrerend gedrag)",
+  "watZieJe": "Links schema van een dunnedarmstenose met prestenotische dilatatie en een fistel naar een andere lus; rechts CT met een abces/inflammatoire massa in de rechter fossa iliaca.",
+  "afleiders": [
+   "appendiculair-plastron",
+   "dunnedarm-maligniteit",
+   "colitis-ulcerosa"
+  ],
+  "maskers": [
+   {
+    "x": 0.22,
+    "y": 0.31,
+    "b": 0.11,
+    "h": 0.05,
+    "reden": "label 'Stenosis'"
+   },
+   {
+    "x": 0.36,
+    "y": 0.35,
+    "b": 0.135,
+    "h": 0.075,
+    "reden": "label 'Prestenotic dilatation'"
+   },
+   {
+    "x": 0.13,
+    "y": 0.525,
+    "b": 0.08,
+    "h": 0.045,
+    "reden": "label 'Fistula'"
+   }
+  ],
+  "bron": "H6 › Montreal-classificatie",
+  "teControleren": false
+ },
+ {
+  "id": "img-dh4-p021",
+  "bestand": "DH4_p021.jpg",
+  "modaliteit": "klinisch",
+  "fiche": "crohn",
+  "kenmerk": "erythema nodosum (extra-intestinale manifestatie)",
+  "watZieJe": "Pijnlijke, rood-paarse onderhuidse nodi op de strekzijde van de onderbenen: erythema nodosum, een extra-intestinale manifestatie van IBD (Crohn én CU).",
+  "afleiders": [
+   "coeliakie",
+   "whipple"
+  ],
+  "maskers": [],
+  "bron": "H6 › Extra-intestinale manifestaties (Crohn én CU)",
+  "teControleren": true
+ },
+ {
+  "id": "img-dh4-p049",
+  "bestand": "DH4_p049.jpg",
+  "modaliteit": "macroscopie",
+  "fiche": "crohn",
+  "kenmerk": "creeping fat",
+  "watZieJe": "Peroperatief: mesenteriaal vet dat over de darmwand 'kruipt' en het darmsegment omgeeft (creeping fat), met verdikte wand.",
+  "afleiders": [
+   "colitis-ulcerosa",
+   "diverticulitis",
+   "dunnedarm-maligniteit"
+  ],
+  "maskers": [],
+  "bron": "H6 › Chirurgie bij de ziekte van Crohn",
+  "teControleren": false
+ },
+ {
+  "id": "img-dh4-p087",
+  "bestand": "DH4_p087.jpg",
+  "modaliteit": "rx",
+  "fiche": "toxisch-megacolon",
+  "kenmerk": "colon transversum > 6 cm",
+  "watZieJe": "Buikoverzicht met sterk gedilateerd colon transversum (> 6 cm) zonder haustratie; CT met gedilateerd, luchtgevuld colon.",
+  "afleiders": [
+   "ogilvie",
+   "sigmoidvolvulus",
+   "obstructief-coloncarcinoom"
+  ],
+  "maskers": [
+   {
+    "x": 0.095,
+    "y": 0.17,
+    "b": 0.29,
+    "h": 0.135,
+    "reden": "label 'Colon transversum > 6cm'"
+   }
+  ],
+  "bron": "H6 › Acute ernstige colitis ulcerosa (ASUC)",
+  "teControleren": false
+ },
+ {
+  "id": "img-dh4-p096",
+  "bestand": "DH4_p096.jpg",
+  "modaliteit": "schema",
+  "fiche": "colitis-ulcerosa",
+  "kenmerk": "ileo-anale J-pouch in stappen",
+  "watZieJe": "Drie schema's: colectomie met eindileostoma en rectumstomp, dan proctectomie met ileo-anale J-pouch onder een beschermend stoma, dan sluiten van het stoma.",
+  "afleiders": [
+   "crohn",
+   "diverticulitis"
+  ],
+  "maskers": [],
+  "bron": "H6 › Chirurgie bij colitis ulcerosa",
+  "teControleren": false
+ },
+ {
+  "id": "img-dh5-p002",
+  "bestand": "DH5_p002.jpg",
+  "modaliteit": "schema",
+  "fiche": "",
+  "kenmerk": "intersfincterische groeve tussen interne en externe sfincter",
+  "watZieJe": "Sagittaal schema van het anaal kanaal: de interne sfincter (verdikte circulaire spierlaag) en daarbuiten de externe sfincter met de m. puborectalis bovenaan; een pijl wijst naar de palpeerbare groeve tussen beide sfincters. Ook de interne en externe hemorroïdale plexus zijn getekend.",
+  "afleiders": [],
+  "maskers": [
+   {
+    "x": 0.245,
+    "y": 0.325,
+    "b": 0.13,
+    "h": 0.075,
+    "reden": "label 'PR'"
+   },
+   {
+    "x": 0.8,
+    "y": 0.495,
+    "b": 0.11,
+    "h": 0.08,
+    "reden": "label 'IH'"
+   },
+   {
+    "x": 0.8,
+    "y": 0.815,
+    "b": 0.14,
+    "h": 0.08,
+    "reden": "label 'EH'"
+   },
+   {
+    "x": 0.545,
+    "y": 0.715,
+    "b": 0.085,
+    "h": 0.045,
+    "reden": "label 'I.S.'"
+   },
+   {
+    "x": 0.465,
+    "y": 0.82,
+    "b": 0.08,
+    "h": 0.045,
+    "reden": "label 'E.S.'"
+   }
+  ],
+  "bron": "H10 › Anatomie van het anaal kanaal en de continentie",
+  "teControleren": false
+ },
+ {
+  "id": "img-dh5-p028-a",
+  "bestand": "DH5_p028.jpg",
+  "modaliteit": "klinisch",
+  "fiche": "mucosale-prolaps",
+  "kenmerk": "mucosale prolaps: enkel het slijmvlies prolabeert",
+  "watZieJe": "Links: een rode slijmvlieszwelling die uit de anus komt (enkel mucosa, anterieur, 'framboos').",
+  "afleiders": [
+   "rectumprolaps",
+   "intern-hemorroidaal-lijden",
+   "fluxio-hemorroidalis"
+  ],
+  "maskers": [],
+  "bron": "H10 › Intern hemorroïdaal lijden",
+  "teControleren": false
+ },
+ {
+  "id": "img-dh5-p028-b",
+  "bestand": "DH5_p028.jpg",
+  "modaliteit": "klinisch",
+  "fiche": "rectumprolaps",
+  "kenmerk": "totale rectumprolaps met circulaire plooien",
+  "watZieJe": "Rechts: een grote, dikke uitstulping van de volledige rectumwand uit de anus met concentrische, circulaire plooien.",
+  "afleiders": [
+   "mucosale-prolaps",
+   "intern-hemorroidaal-lijden",
+   "fluxio-hemorroidalis"
+  ],
+  "maskers": [],
+  "bron": "H10 › Intern hemorroïdaal lijden",
+  "teControleren": false
+ },
+ {
+  "id": "img-dh5-p040",
+  "bestand": "DH5_p040.jpg",
+  "modaliteit": "klinisch",
+  "fiche": "fissura-ani",
+  "kenmerk": "posterieure chronische fissuur met sentinel pile",
+  "watZieJe": "Langwerpige scheur in het anoderm in de posterieure middellijn, met een huidplooi (sentinel pile/skin tag) aan de buitenrand: chronische anale fissuur.",
+  "afleiders": [
+   "externe-hemorroidale-trombose",
+   "perianaal-abces",
+   "anuscarcinoom"
+  ],
+  "maskers": [],
+  "bron": "H10 › Fissura ani",
+  "teControleren": false
+ },
+ {
+  "id": "img-dh5-p071",
+  "bestand": "DH5_p071.jpg",
+  "modaliteit": "schema",
+  "fiche": "anale-fistel",
+  "kenmerk": "regel van Goodsall",
+  "watZieJe": "Schema van de anus met de transversale (equatoriale) lijn: een anterieure externe opening loopt radiair naar de anus, een posterieure loopt gebogen naar de dorsale middellijn.",
+  "afleiders": [
+   "pilonidaal-sinus",
+   "hidradenitis",
+   "perianaal-abces"
+  ],
+  "maskers": [
+   {
+    "x": 0.58,
+    "y": 0,
+    "b": 0.21,
+    "h": 0.05,
+    "reden": "label 'ANTERIOR FISTULA'"
+   },
+   {
+    "x": 0.315,
+    "y": 0.945,
+    "b": 0.22,
+    "h": 0.055,
+    "reden": "label 'POSTERIOR FISTULA'"
+   }
+  ],
+  "bron": "H10 › Anaal abces en fistel",
+  "teControleren": false
+ },
+ {
+  "id": "img-dh7-p003",
+  "bestand": "DH7_p003.jpg",
+  "modaliteit": "endoscopie",
+  "fiche": "diverticulaire-bloeding",
+  "kenmerk": "divertikels op de plaats waar de vasa recta de wand doorboren",
+  "watZieJe": "Schema: mucosa puilt door de spierwand waar de vasa recta binnenkomen (vat over de divertikelkoepel); endoscopisch ronde openingen (divertikelostia) in het colon.",
+  "afleiders": [
+   "angiodysplasie",
+   "colonadenoom",
+   "diverticulitis"
+  ],
+  "maskers": [],
+  "bron": "H8 › Diverticulose",
+  "teControleren": false
+ },
+ {
+  "id": "img-dh7-p019",
+  "bestand": "DH7_p019.jpg",
+  "modaliteit": "schema",
+  "fiche": "diverticulitis",
+  "kenmerk": "Hinchey-stadia 1–4",
+  "watZieJe": "Vier tekeningen: 1 klein pericolisch/mesenteriaal abces, 2 groot abces tot in het bekken, 3 purulente peritonitis, 4 fecale peritonitis.",
+  "afleiders": [
+   "diverticulaire-fistel",
+   "douglasabces",
+   "ulcusperforatie"
+  ],
+  "maskers": [
+   {
+    "x": 0,
+    "y": 0.585,
+    "b": 1,
+    "h": 0.075,
+    "reden": "gele balk 'purulente/faecale peritonitis'"
+   },
+   {
+    "x": 0.265,
+    "y": 0.025,
+    "b": 0.1,
+    "h": 0.045,
+    "reden": "titel 'Stage 1'"
+   },
+   {
+    "x": 0.62,
+    "y": 0.025,
+    "b": 0.1,
+    "h": 0.045,
+    "reden": "titel 'Stage 2'"
+   },
+   {
+    "x": 0.265,
+    "y": 0.555,
+    "b": 0.1,
+    "h": 0.035,
+    "reden": "titel 'Stage 3'"
+   },
+   {
+    "x": 0.62,
+    "y": 0.555,
+    "b": 0.1,
+    "h": 0.035,
+    "reden": "titel 'Stage 4'"
+   }
+  ],
+  "bron": "H8 › Onverwikkeld versus verwikkeld",
+  "teControleren": false
+ },
+ {
+  "id": "img-dh7-p027",
+  "bestand": "DH7_p027.jpg",
+  "modaliteit": "schema",
+  "fiche": "diverticulitis",
+  "kenmerk": "Hartmann-procedure",
+  "watZieJe": "Stap 1: resectie van het zieke sigmoïd, gesloten rectumstomp en eindcolostomie; stap 2: herstel van de continuïteit (reanastomose).",
+  "afleiders": [
+   "sigmoidvolvulus",
+   "obstructief-coloncarcinoom"
+  ],
+  "maskers": [
+   {
+    "x": 0.255,
+    "y": 0.045,
+    "b": 0.1,
+    "h": 0.045,
+    "reden": "label 'Stage 1'"
+   },
+   {
+    "x": 0.735,
+    "y": 0.045,
+    "b": 0.1,
+    "h": 0.045,
+    "reden": "label 'Stage 2'"
+   },
+   {
+    "x": 0.16,
+    "y": 0.74,
+    "b": 0.115,
+    "h": 0.07,
+    "reden": "label 'Closed rectal stump'"
+   },
+   {
+    "x": 0.33,
+    "y": 0.865,
+    "b": 0.125,
+    "h": 0.04,
+    "reden": "label 'End colostomy'"
+   },
+   {
+    "x": 0.625,
+    "y": 0.38,
+    "b": 0.125,
+    "h": 0.045,
+    "reden": "label 'Reanastomosis'"
+   }
+  ],
+  "bron": "H8 › Perforatie (Hinchey 3–4)",
+  "teControleren": false
+ },
+ {
+  "id": "img-dh7-p044",
+  "bestand": "DH7_p044.jpg",
+  "modaliteit": "rx",
+  "fiche": "sigmoidvolvulus",
+  "kenmerk": "koffieboonteken",
+  "watZieJe": "Buikoverzicht met een enorm uitgezette, omgekeerde U-vormige sigmoïdlus vanuit het bekken tot onder het diafragma: koffieboonteken.",
+  "afleiders": [
+   "caecumvolvulus",
+   "ogilvie",
+   "toxisch-megacolon"
+  ],
+  "maskers": [],
+  "bron": "H8 › Sigmoïdvolvulus",
+  "teControleren": false
+ },
+ {
+  "id": "img-dhk1-p010",
+  "bestand": "DHK1_p010.jpg",
+  "modaliteit": "rx",
+  "fiche": "ulcusperforatie",
+  "kenmerk": "pneumoperitoneum: vrije lucht onder de rechter diafragmakoepel",
+  "watZieJe": "Staande thoraxfoto met een sikkelvormige luchtband tussen het rechter diafragma en de lever (pijl): vrije lucht in de buikholte door een perforatie van een hol orgaan.",
+  "afleiders": [
+   "acute-pancreatitis",
+   "acute-cholecystitis",
+   "mesenteriale-ischemie-arterieel"
+  ],
+  "maskers": [],
+  "bron": "H8 › Peritonitis",
+  "teControleren": false
+ },
+ {
+  "id": "img-dhk2-p017",
+  "bestand": "DHK2_p017.jpg",
+  "modaliteit": "schema",
+  "fiche": "",
+  "kenmerk": "anorectale hoek: spitser in rust, stomper bij defecatie",
+  "watZieJe": "Twee zijaanzichten van het anorectum met de m. puborectalis als lus rond de anorectale overgang. Links trekt de puborectalis het anorectum naar voren en is de anorectale hoek spits (rust); rechts is de puborectalis ontspannen en de hoek stomper (defecatie).",
+  "afleiders": [],
+  "maskers": [
+   {
+    "x": 0.025,
+    "y": 0.08,
+    "b": 0.1,
+    "h": 0.08,
+    "reden": "titel 'In Rust'"
+   },
+   {
+    "x": 0.56,
+    "y": 0.06,
+    "b": 0.115,
+    "h": 0.08,
+    "reden": "titel 'Defecatie'"
+   },
+   {
+    "x": 0.365,
+    "y": 0.62,
+    "b": 0.05,
+    "h": 0.085,
+    "reden": "hoekwaarde 90°"
+   },
+   {
+    "x": 0.915,
+    "y": 0.62,
+    "b": 0.07,
+    "h": 0.085,
+    "reden": "hoekwaarde 110°"
+   }
+  ],
+  "bron": "H10 › Anatomie van het anaal kanaal en de continentie",
+  "teControleren": false
+ },
+ {
+  "id": "img-dhk3-p005",
+  "bestand": "DHK3_p005.jpg",
+  "modaliteit": "schema",
+  "fiche": "",
+  "kenmerk": "twee routes naar colorectaal carcinoom: adenoom-carcinoomsequentie en inflammatie-dysplasie-carcinoomsequentie",
+  "watZieJe": "Bovenaan (A) de klassieke route: normale mucosa, poliepvormige adenomen die groeien tot een carcinoom, met de opeenvolgende mutaties (eerst APC, later KRAS, DCC/DPC4 en p53). Onderaan (B) de colitis-route: chronische inflammatie, vlakke dysplasie zonder poliepfase (indefinite, low-grade, high-grade) en carcinoom, met vroege p53-mutaties en laat verlies van APC.",
+  "afleiders": [],
+  "maskers": [
+   {
+    "x": 0.008,
+    "y": 0.23,
+    "b": 0.18,
+    "h": 0.036,
+    "reden": "label 'Normal'"
+   },
+   {
+    "x": 0.205,
+    "y": 0.23,
+    "b": 0.18,
+    "h": 0.036,
+    "reden": "label 'Early adenoma'"
+   },
+   {
+    "x": 0.008,
+    "y": 0.695,
+    "b": 0.17,
+    "h": 0.055,
+    "reden": "label 'Chronic inflammation'"
+   },
+   {
+    "x": 0.075,
+    "y": 0.28,
+    "b": 0.12,
+    "h": 0.06,
+    "reden": "kader 'Loss of APC function'"
+   },
+   {
+    "x": 0.08,
+    "y": 0.355,
+    "b": 0.215,
+    "h": 0.085,
+    "reden": "kader aneuploidie/CpG/miRNA"
+   },
+   {
+    "x": 0.315,
+    "y": 0.285,
+    "b": 0.165,
+    "h": 0.095,
+    "reden": "kader MSI/KRAS/COX-2"
+   },
+   {
+    "x": 0.5,
+    "y": 0.355,
+    "b": 0.115,
+    "h": 0.055,
+    "reden": "kader 'SRC mutations'"
+   },
+   {
+    "x": 0.61,
+    "y": 0.28,
+    "b": 0.12,
+    "h": 0.06,
+    "reden": "kader 'DCC & DPC4 mutations'"
+   },
+   {
+    "x": 0.79,
+    "y": 0.28,
+    "b": 0.115,
+    "h": 0.06,
+    "reden": "kader 'P53 mutations'"
+   },
+   {
+    "x": 0.055,
+    "y": 0.765,
+    "b": 0.12,
+    "h": 0.06,
+    "reden": "kader 'P53 mutations'"
+   },
+   {
+    "x": 0.19,
+    "y": 0.765,
+    "b": 0.065,
+    "h": 0.06,
+    "reden": "kader 'P53 LOH'"
+   },
+   {
+    "x": 0.285,
+    "y": 0.765,
+    "b": 0.1,
+    "h": 0.06,
+    "reden": "kader 'DCC mutations'"
+   },
+   {
+    "x": 0.475,
+    "y": 0.765,
+    "b": 0.11,
+    "h": 0.06,
+    "reden": "kader 'SRC mutations'"
+   },
+   {
+    "x": 0.585,
+    "y": 0.765,
+    "b": 0.105,
+    "h": 0.06,
+    "reden": "kader 'KRAS mutations'"
+   },
+   {
+    "x": 0.79,
+    "y": 0.765,
+    "b": 0.115,
+    "h": 0.06,
+    "reden": "kader 'Loss of APC function'"
+   },
+   {
+    "x": 0.055,
+    "y": 0.83,
+    "b": 0.255,
+    "h": 0.1,
+    "reden": "kader aneuploidie/COX-2/CpG/MSI/miRNA"
+   }
+  ],
+  "bron": "H9 › Carcinogenese",
+  "teControleren": false
+ },
+ {
+  "id": "img-dhk3-p061",
+  "bestand": "DHK3_p061.jpg",
+  "modaliteit": "schema",
+  "fiche": "rectumcarcinoom",
+  "kenmerk": "type ingreep volgens de hoogte van de rectumtumor",
+  "watZieJe": "Schema van het rectum met hoogtelijnen op 15, 10 en 5 cm van de anus: hoog anterieure resectie boven 10 cm, laag anterieure resectie tussen 5 en 10 cm, daaronder colo-anale anastomose of abdominoperineale resectie (APRA).",
+  "afleiders": [
+   "anuscarcinoom",
+   "coloncarcinoom"
+  ],
+  "maskers": [
+   {
+    "x": 0.58,
+    "y": 0.235,
+    "b": 0.22,
+    "h": 0.065,
+    "reden": "label 'Hoge anterior'"
+   },
+   {
+    "x": 0.58,
+    "y": 0.5,
+    "b": 0.21,
+    "h": 0.065,
+    "reden": "label 'Lage anterior'"
+   },
+   {
+    "x": 0.58,
+    "y": 0.69,
+    "b": 0.37,
+    "h": 0.065,
+    "reden": "label 'Colo-anale anastomose'"
+   },
+   {
+    "x": 0.58,
+    "y": 0.805,
+    "b": 0.12,
+    "h": 0.06,
+    "reden": "label 'APRA'"
+   }
+  ],
+  "bron": "H9 › Totale mesorectale excisie (TME)",
+  "teControleren": false
+ },
+ {
+  "id": "img-dm-p010",
+  "bestand": "DM_p010.jpg",
+  "modaliteit": "endoscopie",
+  "fiche": "slokdarm-pcc",
+  "kenmerk": "plaveiselceldysplasie/-carcinoom: Lugol-onkleurende zones",
+  "watZieJe": "Slokdarm in wit licht (bleke vlekjes, eerst aan candida gedacht), in NBI, en na Lugol: normaal glycogeenrijk plaveiselepitheel kleurt donkerbruin, de dysplastische/kwaadaardige zones blijven lichtgeel.",
+  "afleiders": [
+   "candida-oesofagitis",
+   "barrett",
+   "eoe"
+  ],
+  "maskers": [],
+  "bron": "H14 › Slokdarm: Barrett en vroeg carcinoom",
+  "teControleren": false
+ },
+ {
+  "id": "img-dm-p023",
+  "bestand": "DM_p023.jpg",
+  "modaliteit": "endoscopie",
+  "fiche": "ulcusbloeding",
+  "kenmerk": "bulbair ulcus met visible vessel (Forrest IIa)",
+  "watZieJe": "Bulbus duodeni met een ulcus en een zichtbaar vaatstompje in de bodem (visible vessel, Forrest IIa): hoog herbloedingsrisico, dus endoscopische therapie (clips).",
+  "afleiders": [
+   "varicesbloeding",
+   "acute-hemorragische-gastritis",
+   "duodenumtumor"
+  ],
+  "maskers": [],
+  "bron": "H14 › Bovenste GI-bloeding: het peptisch ulcus",
+  "teControleren": false
+ },
+ {
+  "id": "img-dm-p029",
+  "bestand": "DM_p029.jpg",
+  "modaliteit": "endoscopie",
+  "fiche": "coeliakie",
+  "kenmerk": "scalloping van de duodenale plooien en vlokatrofie",
+  "watZieJe": "Duodenum met gekartelde plooien (scalloping, als een Sint-Jakobsschelp) en onder water geen zichtbare vlokken.",
+  "afleiders": [
+   "giardiasis",
+   "whipple",
+   "lactose-intolerantie"
+  ],
+  "maskers": [],
+  "bron": "H14 › Duodenum: coeliakie",
+  "teControleren": false
+ },
+ {
+  "id": "img-dm-p037",
+  "bestand": "DM_p037.jpg",
+  "modaliteit": "endoscopie",
+  "fiche": "colitis-ulcerosa",
+  "kenmerk": "endoscopische Mayo 3: spontane bloeding en ulceraties",
+  "watZieJe": "Colon met diffuus rood, bloedend, broos slijmvlies met ulceraties en verlies van vaattekening, continu aangetast: colitis ulcerosa, Mayo 3.",
+  "afleiders": [
+   "crohn",
+   "cmv-colitis",
+   "c-difficile"
+  ],
+  "maskers": [],
+  "bron": "H14 › Colitis ulcerosa en parasieten",
+  "teControleren": false
+ },
+ {
+  "id": "img-gdh1-p021",
+  "bestand": "GDH1_p021.jpg",
+  "modaliteit": "histologie",
+  "fiche": "barrett",
+  "kenmerk": "cilindrisch epitheel mét slijmbekercellen (intestinale metaplasie)",
+  "watZieJe": "Slokdarmbiopt met cilindrisch klierepitheel in plaats van plaveiselepitheel, met slijmbekercellen (omcirkeld): columnar-lined esophagus met intestinale metaplasie = Barrett. Zonder slijmbekercellen (cardia-type CLE) is het geen Barrett.",
+  "afleiders": [
+   "gerd",
+   "auto-immuun-gastritis",
+   "slokdarm-adenocarcinoom"
+  ],
+  "maskers": [],
+  "bron": "H13 › Barrett-slokdarm",
+  "teControleren": false
+ },
+ {
+  "id": "img-gdh1-p041",
+  "bestand": "GDH1_p041.jpg",
+  "modaliteit": "histologie",
+  "fiche": "h-pylori-gastritis",
+  "kenmerk": "H. pylori: bruine, schroefvormige bacteriën op het epitheel",
+  "watZieJe": "Immunohistochemie van een maagbiopt: bruin aangekleurde, korte schroefvormige staafjes in het slijm op het foveolaire epitheel, nooit dieper dan het epitheel.",
+  "afleiders": [
+   "auto-immuun-gastritis",
+   "chemische-gastritis",
+   "acute-hemorragische-gastritis"
+  ],
+  "maskers": [],
+  "bron": "H13 › Gastritis",
+  "teControleren": false
+ },
+ {
+  "id": "img-gdh1-p043",
+  "bestand": "GDH1_p043.jpg",
+  "modaliteit": "histologie",
+  "fiche": "auto-immuun-gastritis",
+  "kenmerk": "corpus met verlies van pariëtale cellen en dens mononucleair infiltraat",
+  "watZieJe": "Corpusbiopt met een dens mononucleair (lymfoplasmocytair) infiltraat zonder neutrofielen en verlies van de pariëtale cellen (atrofie); rechts ter vergelijking normale oxyntische klieren.",
+  "afleiders": [
+   "h-pylori-gastritis",
+   "chemische-gastritis",
+   "malt-lymfoom"
+  ],
+  "maskers": [],
+  "bron": "H13 › Gastritis",
+  "teControleren": false
+ },
+ {
+  "id": "img-gdh1-p046",
+  "bestand": "GDH1_p046.jpg",
+  "modaliteit": "histologie",
+  "fiche": "crohn",
+  "kenmerk": "granulomateuze gastritis: epithelioïde granulomen",
+  "watZieJe": "Maagbiopt met kleine collecties epithelioïde macrofagen (granulomen, omcirkeld) zonder H. pylori: denk aan de ziekte van Crohn, zeker bij een kind.",
+  "afleiders": [
+   "h-pylori-gastritis",
+   "auto-immuun-gastritis",
+   "coeliakie"
+  ],
+  "maskers": [],
+  "bron": "H13 › Gastritis",
+  "teControleren": false
+ },
+ {
+  "id": "img-gdh1-p056",
+  "bestand": "GDH1_p056.jpg",
+  "modaliteit": "histologie",
+  "fiche": "linitis-plastica",
+  "kenmerk": "zegelringcellen: slijmbel duwt de kern opzij",
+  "watZieJe": "Losse tumorcellen met een grote intracytoplasmatische slijmvacuole die de kern naar de rand duwt (zegelringcellen): diffuus-type maagcarcinoom, laat stadium linitis plastica.",
+  "afleiders": [
+   "maagcarcinoom",
+   "malt-lymfoom",
+   "gist"
+  ],
+  "maskers": [],
+  "bron": "H13 › Maagulcus en maagcarcinoom",
+  "teControleren": true
+ },
+ {
+  "id": "img-gdh2-p007",
+  "bestand": "GDH2_p007.jpg",
+  "modaliteit": "histologie",
+  "fiche": "coeliakie",
+  "kenmerk": "Marsh 3a (korte vlokken) en Marsh 3c (geen vlokken) met intra-epitheliale CD8-lymfocyten",
+  "watZieJe": "Duodenumbiopten: boven partiële vlokatrofie met cryptehyperplasie (Marsh 3a), onder totale vlokatrofie (Marsh 3c); de CD8-kleuring toont veel intra-epitheliale lymfocyten (pijlen).",
+  "afleiders": [
+   "giardiasis",
+   "whipple",
+   "crohn"
+  ],
+  "maskers": [],
+  "bron": "H13 › Dunne darm: coeliakie",
+  "teControleren": false
+ },
+ {
+  "id": "img-gdh2-p014-a",
+  "bestand": "GDH2_p014.jpg",
+  "modaliteit": "histologie",
+  "fiche": "c-difficile",
+  "kenmerk": "pseudomembraneuze colitis: pseudomembraan van necrose en etter",
+  "watZieJe": "Bovenste panelen: de bovenste helft van de colonmucosa is necrotisch met daarop een pseudomembraan van fibrine, etter en necrose (pijlen).",
+  "afleiders": [
+   "ischemische-colitis",
+   "acute-gastro-enteritis",
+   "colitis-ulcerosa"
+  ],
+  "maskers": [],
+  "bron": "H13 › Acuut of chronisch?",
+  "teControleren": false
+ },
+ {
+  "id": "img-gdh2-p014-b",
+  "bestand": "GDH2_p014.jpg",
+  "modaliteit": "histologie",
+  "fiche": "ischemische-colitis",
+  "kenmerk": "ischemisch-type colitis: hyaliene, egaal rode lamina propria",
+  "watZieJe": "Onderste panelen: ingestorte klierbuizen in een egaal rode (hyaliene) lamina propria door uitgelekt eiwitrijk plasma.",
+  "afleiders": [
+   "c-difficile",
+   "radiatie-colitis",
+   "colitis-ulcerosa"
+  ],
+  "maskers": [],
+  "bron": "H13 › Acuut of chronisch?",
+  "teControleren": false
+ },
+ {
+  "id": "img-gdh2-p028",
+  "bestand": "GDH2_p028.jpg",
+  "modaliteit": "histologie",
+  "fiche": "crohn",
+  "kenmerk": "epithelioïd granuloom in een endoscopisch biopt",
+  "watZieJe": "Colonbiopt met een lymfoïd aggregaat (pijl) en een epithelioïd granuloom (omcirkeld: collectie epithelioïde macrofagen): typisch voor Crohn.",
+  "afleiders": [
+   "colitis-ulcerosa",
+   "amoebencolitis",
+   "lymfocytaire-colitis"
+  ],
+  "maskers": [],
+  "bron": "H13 › Chronische colitis (IBD)",
+  "teControleren": false
+ },
+ {
+  "id": "img-gdh2-p033",
+  "bestand": "GDH2_p033.jpg",
+  "modaliteit": "histologie",
+  "fiche": "collagene-colitis",
+  "kenmerk": "verdikte subepitheliale collageenband, blauw op trichroom",
+  "watZieJe": "Colonbiopt met normale architectuur, een verdikte subepitheliale collageenband (pijl, blauw op de speciale kleuring) en loskomend oppervlakte-epitheel (ster), zonder neutrofielen.",
+  "afleiders": [
+   "lymfocytaire-colitis",
+   "colitis-ulcerosa",
+   "ischemische-colitis"
+  ],
+  "maskers": [],
+  "bron": "H13 › Microscopische colitis",
+  "teControleren": false
+ },
+ {
+  "id": "img-gdh3-p016",
+  "bestand": "GDH3_p016.jpg",
+  "modaliteit": "histologie",
+  "fiche": "hyperplastische-poliep-colon",
+  "kenmerk": "gezaagd (serrated) epitheel aan het oppervlak, geen dysplasie",
+  "watZieJe": "Klierbuizen met gezaagd, sterachtig lumen aan het oppervlak, rijp epitheel met slijmbekers, zonder dysplasie: hyperplastische poliep.",
+  "afleiders": [
+   "ssa-p",
+   "colonadenoom",
+   "juveniele-poliep"
+  ],
+  "maskers": [],
+  "bron": "H13 › Niet-neoplastische poliepen",
+  "teControleren": false
+ },
+ {
+  "id": "img-gdh3-p019",
+  "bestand": "GDH3_p019.jpg",
+  "modaliteit": "histologie",
+  "fiche": "ssa-p",
+  "kenmerk": "chaotische klierbuizen met L- en T-vormen aan de basis",
+  "watZieJe": "Getande (serrated) klierbuizen die tot aan de basis verwijd zijn en zijwaarts uitbuigen (L- en T-vormige crypten): sessiel serrated adenoom/poliep.",
+  "afleiders": [
+   "hyperplastische-poliep-colon",
+   "colonadenoom",
+   "inflammatoire-pseudopoliep"
+  ],
+  "maskers": [],
+  "bron": "H13 › Tussenvorm: sessiel serrated adenoom/poliep (SSA/P)",
+  "teControleren": false
+ },
+ {
+  "id": "img-ko1-p014",
+  "bestand": "KO1_p014.jpg",
+  "modaliteit": "rx",
+  "fiche": "zenker",
+  "kenmerk": "contrast blijft hangen in een posterieure zak op C5–C6",
+  "watZieJe": "Slikfoto frontaal en lateraal: een ronde, met contrast gevulde zak achter de overgang farynx-slokdarm ter hoogte van C5–C6 (pulsiedivertikel boven de m. cricopharyngeus).",
+  "afleiders": [
+   "achalasie",
+   "extrinsieke-compressie-slokdarm",
+   "slokdarm-pcc"
+  ],
+  "maskers": [],
+  "bron": "H15 › Slokdarm",
+  "teControleren": false
+ },
+ {
+  "id": "img-ko1-p018",
+  "bestand": "KO1_p018.jpg",
+  "modaliteit": "rx",
+  "fiche": "achalasie",
+  "kenmerk": "gedilateerde slokdarm boven een smalle, gladde onderste slokdarmsfincter (vogelbek)",
+  "watZieJe": "Slikfoto: sterk verwijde, contrastgevulde slokdarm die distaal glad en symmetrisch versmalt tot een smalle, vogelbekvormige overgang naar de maag.",
+  "afleiders": [
+   "slokdarm-adenocarcinoom",
+   "distale-slokdarmspasmen",
+   "peptische-strictuur"
+  ],
+  "maskers": [],
+  "bron": "H15 › Slokdarm",
+  "teControleren": false
+ },
+ {
+  "id": "img-ko1-p039",
+  "bestand": "KO1_p039.jpg",
+  "modaliteit": "rx",
+  "fiche": "duodenumatresie",
+  "kenmerk": "double bubble: stopbeeld na maag en bulbus duodeni",
+  "watZieJe": "Pasgeborene: contrast of lucht in een verwijde maag en een verwijde bulbus duodeni (twee bellen), met daarachter een stop en geen lucht distaal.",
+  "afleiders": [
+   "hypertrofische-pylorusstenose",
+   "malrotatie-midgutvolvulus",
+   "pancreas-annulare"
+  ],
+  "maskers": [
+   {
+    "x": 0.01,
+    "y": 0.915,
+    "b": 0.31,
+    "h": 0.075,
+    "reden": "label 'RX SMD: Stopbeeld duodenaal'"
+   }
+  ],
+  "bron": "H15 › Maag en duodenum",
+  "teControleren": false
+ },
+ {
+  "id": "img-ko1-p090",
+  "bestand": "KO1_p090.jpg",
+  "modaliteit": "mri",
+  "fiche": "crohn",
+  "kenmerk": "wandverdikt, aankleurend terminaal ileum met comb sign",
+  "watZieJe": "Coronale MR-enterografie: verdikt, aankleurend terminaal ileum in de rechter fossa met kamvormig gestuwde vasa recta in het mesenterium (comb sign, pijl).",
+  "afleiders": [
+   "colitis-ulcerosa",
+   "dunnedarm-maligniteit",
+   "mesenteriale-adenitis"
+  ],
+  "maskers": [
+   {
+    "x": 0.295,
+    "y": 0.895,
+    "b": 0.18,
+    "h": 0.075,
+    "reden": "label 'Comb teken'"
+   }
+  ],
+  "bron": "H15 › Dunne darm",
+  "teControleren": false
+ },
+ {
+  "id": "img-ko1-p102",
+  "bestand": "KO1_p102.jpg",
+  "modaliteit": "ct",
+  "fiche": "mesenteriale-ischemie-arterieel",
+  "kenmerk": "dunnedarmsegment dat niet aankleurt na iv contrast",
+  "watZieJe": "CT: opgezwollen dunnedarmlissen en vrij vocht; na iv contrast een darmsegment dat niet aankleurt (pijl) = infarct → operatiezaal.",
+  "afleiders": [
+   "mesenteriale-veneuze-trombose",
+   "strangulatie-closed-loop",
+   "paralytische-ileus"
+  ],
+  "maskers": [],
+  "bron": "H15 › Dunne darm",
+  "teControleren": true
+ },
+ {
+  "id": "img-ko2-p007",
+  "bestand": "KO2_p007.jpg",
+  "modaliteit": "echo",
+  "fiche": "acute-appendicitis",
+  "kenmerk": "verdikte, niet-comprimeerbare appendix met hypervascularisatie",
+  "watZieJe": "Echo van de rechter fossa: een verdikte, blind eindigende tubulaire structuur die niet indrukbaar is, met verhoogde doppler-doorbloeding in de wand en het omliggende vet (pijl).",
+  "afleiders": [
+   "mesenteriale-adenitis",
+   "crohn",
+   "meckel"
+  ],
+  "maskers": [],
+  "bron": "H15 › Appendix",
+  "teControleren": false
+ },
+ {
+  "id": "img-ko2-p023",
+  "bestand": "KO2_p023.jpg",
+  "modaliteit": "ct",
+  "fiche": "colitis-ulcerosa",
+  "kenmerk": "wandverdikt colon zonder haustratie (lead pipe), vanaf het rectum",
+  "watZieJe": "CT: continue wandverdikking van rectum en colon descendens met verlies van haustratie (rechte 'loden pijp'), pijlen op de aangetaste wand.",
+  "afleiders": [
+   "crohn",
+   "ischemische-colitis",
+   "c-difficile"
+  ],
+  "maskers": [],
+  "bron": "H15 › Colon",
+  "teControleren": false
+ },
+ {
+  "id": "img-ko2-p027",
+  "bestand": "KO2_p027.jpg",
+  "modaliteit": "echo",
+  "fiche": "invaginatie-kind",
+  "kenmerk": "cocarde/target op echo en polycyclisch stopbeeld op de colon-inloop",
+  "watZieJe": "Links echo met concentrische ringen (darm in darm: cocarde/target); rechts colon-inloop met een kom- of polycyclisch stopbeeld van het contrast tegen het invaginaat (pijl).",
+  "afleiders": [
+   "hypertrofische-pylorusstenose",
+   "malrotatie-midgutvolvulus",
+   "meckel"
+  ],
+  "maskers": [],
+  "bron": "H15 › Colon",
+  "teControleren": false
+ },
+ {
+  "id": "img-ko2-p032",
+  "bestand": "KO2_p032.jpg",
+  "modaliteit": "rx",
+  "fiche": "sigmoidvolvulus",
+  "kenmerk": "koffieboonteken",
+  "watZieJe": "Buikoverzicht: sterk uitgezette, omgekeerde U-vormige sigmoïdlus met een centrale wandlijn (pijlen) die naar het bekken wijst: koffieboon.",
+  "afleiders": [
+   "caecumvolvulus",
+   "ogilvie",
+   "obstructief-coloncarcinoom"
+  ],
+  "maskers": [],
+  "bron": "H15 › Colon",
+  "teControleren": false
+ },
+ {
+  "id": "img-ko2-p075",
+  "bestand": "KO2_p075.jpg",
+  "modaliteit": "mri",
+  "fiche": "anale-fistel",
+  "kenmerk": "intersfincterische fistel onder de levatorplaat",
+  "watZieJe": "Schema van een fistel tussen interne en externe sfincter; coronale T2-MRI met een fistelgang tussen de sfincters, onder de levatorplaat.",
+  "afleiders": [
+   "perianaal-abces",
+   "pilonidaal-sinus",
+   "hidradenitis"
+  ],
+  "maskers": [
+   {
+    "x": 0.745,
+    "y": 0.815,
+    "b": 0.215,
+    "h": 0.135,
+    "reden": "label 'Intersfincterische fistel'"
+   }
+  ],
+  "bron": "H15 › Rectum en anus",
+  "teControleren": false
+ },
+ {
+  "id": "img-ko2-p081",
+  "bestand": "KO2_p081.jpg",
+  "modaliteit": "mri",
+  "fiche": "rectumcarcinoom",
+  "kenmerk": "afstand van de tumor tot de mesorectale fascia en suspecte mesorectale klier",
+  "watZieJe": "Coronale T2-MRI van het bekken: rectumtumor met de afstand tot de mesorectale fascia (oranje pijlen) en een suspecte klier (witte pijl); die afstand bepaalt neoadjuvante chemoradiotherapie.",
+  "afleiders": [
+   "anuscarcinoom",
+   "coloncarcinoom",
+   "endometriose"
+  ],
+  "maskers": [],
+  "bron": "H15 › Rectum en anus",
+  "teControleren": false
+ },
+ {
+  "id": "img-ko2-p123",
+  "bestand": "KO2_p123.jpg",
+  "modaliteit": "ct",
+  "fiche": "directe-liesbreuk",
+  "kenmerk": "liesbreuk mediaal én lateraal van de a. epigastrica inferior (gecombineerd)",
+  "watZieJe": "Coronale CT: aan beide kanten breukzakken in de lies (pijlen); relateer een liesbreuk aan de a. epigastrica inferior: lateraal = indirect, mediaal = direct.",
+  "afleiders": [
+   "dijbreuk",
+   "hernia-spiegel",
+   "littekenbreuk"
+  ],
+  "maskers": [],
+  "bron": "H15 › Buikwand",
+  "teControleren": true
+ },
+ {
+  "id": "img-ko3-p013",
+  "bestand": "KO3_p013.jpg",
+  "modaliteit": "echo",
+  "fiche": "masld",
+  "kenmerk": "steatose: lever hyperreflectief t.o.v. de nier",
+  "watZieJe": "Echo: links een normale lever met dezelfde echogeniciteit als de nierschors; rechts een lever die veel witter (hyperreflectief) is dan de nier = steatose.",
+  "afleiders": [
+   "hemochromatose",
+   "cirrose",
+   "congestieve-hepatopathie"
+  ],
+  "maskers": [],
+  "bron": "H24 › Diffuse leverziekten",
+  "teControleren": false
+ },
+ {
+  "id": "img-ko3-p021",
+  "bestand": "KO3_p021.jpg",
+  "modaliteit": "ct",
+  "fiche": "budd-chiari",
+  "kenmerk": "heterogeen gestuwde lever met ascites en gespaarde, hypertrofe lobus caudatus",
+  "watZieJe": "CT: vergrote, heterogeen (vlekkerig) aankleurende lever, ascites rond de lever en in het bekken, en een hypertrofe lobus caudatus met bewaarde perfusie (pijlen), omdat segment 1 rechtstreeks in de v. cava inferior draineert.",
+  "afleiders": [
+   "congestieve-hepatopathie",
+   "sos",
+   "poortadertrombose"
+  ],
+  "maskers": [],
+  "bron": "H24 › Vasculaire leverziekten",
+  "teControleren": false
+ },
+ {
+  "id": "img-ko3-p030",
+  "bestand": "KO3_p030.jpg",
+  "modaliteit": "ct",
+  "fiche": "cirrose",
+  "kenmerk": "hypertrofe lobus caudatus, hypotroof segment 4, hobbelige contouren",
+  "watZieJe": "CT: kleine lever met onregelmatige, hobbelige contouren (pijlen), hypertrofie van de lobus caudatus en hypotrofie van segment 4, met splenomegalie.",
+  "afleiders": [
+   "budd-chiari",
+   "congestieve-hepatopathie",
+   "polycystische-leverziekte"
+  ],
+  "maskers": [],
+  "bron": "H24 › Cirrose",
+  "teControleren": false
+ },
+ {
+  "id": "img-ko3-p041",
+  "bestand": "KO3_p041.jpg",
+  "modaliteit": "ct",
+  "fiche": "fnh",
+  "kenmerk": "snelle arteriële aankleuring met trage wash-out (isodens in de veneuze fase)",
+  "watZieJe": "Trifasische CT: blanco nauwelijks zichtbaar, in de arteriële fase een fel en homogeen aankleurend letsel in de rechterkwab, in de veneuze fase opnieuw isodens met de lever (trage wash-out).",
+  "afleiders": [
+   "hepatocellulair-adenoom",
+   "hcc",
+   "hemangioom"
+  ],
+  "maskers": [],
+  "bron": "H24 › Focale leverletsels",
+  "teControleren": false
+ },
+ {
+  "id": "img-ko3-p042",
+  "bestand": "KO3_p042.jpg",
+  "modaliteit": "ct",
+  "fiche": "hcc",
+  "kenmerk": "arteriële hypervasculariteit met snelle wash-out",
+  "watZieJe": "Trifasische CT: groot letsel in de rechterkwab, heterogeen arterieel aankleurend en in de veneuze fase donkerder dan de lever (snelle wash-out).",
+  "afleiders": [
+   "fnh",
+   "hepatocellulair-adenoom",
+   "levermetastasen"
+  ],
+  "maskers": [],
+  "bron": "H24 › Focale leverletsels",
+  "teControleren": false
+ },
+ {
+  "id": "img-ko3-p043",
+  "bestand": "KO3_p043.jpg",
+  "modaliteit": "ct",
+  "fiche": "levermetastasen",
+  "kenmerk": "hypovasculair letsel dat in alle fasen achterblijft",
+  "watZieJe": "Trifasische CT: een letsel in de rechterkwab dat in geen enkele fase aankleurt en in elke fase donkerder blijft dan het leverparenchym (hypovasculair).",
+  "afleiders": [
+   "biliaire-cyste",
+   "hemangioom",
+   "hcc"
+  ],
+  "maskers": [],
+  "bron": "H24 › Focale leverletsels",
+  "teControleren": false
+ },
+ {
+  "id": "img-ko3-p055",
+  "bestand": "KO3_p055.jpg",
+  "modaliteit": "mri",
+  "fiche": "caroli",
+  "kenmerk": "sacculair gedilateerde galwegen in verbinding met de galboom (central dot)",
+  "watZieJe": "MRI/MRCP: in de rechterkwab sacculair verwijde, vochthoudende structuren die met de galwegen in verbinding staan (pijlen), rond een portale tak (central dot).",
+  "afleiders": [
+   "polycystische-leverziekte",
+   "von-meyenburg",
+   "echinococcus"
+  ],
+  "maskers": [],
+  "bron": "H24 › Cystische letsels",
+  "teControleren": false
+ },
+ {
+  "id": "img-ko3-p068",
+  "bestand": "KO3_p068.jpg",
+  "modaliteit": "ct",
+  "fiche": "hemangioom",
+  "kenmerk": "randnodulaire, centripetale invulling tot volledig in de late fase",
+  "watZieJe": "Meerfasige CT: arterieel nodulaire aankleuring aan de rand van het letsel, die in de veneuze en late fase centripetaal verder invult.",
+  "afleiders": [
+   "fnh",
+   "hcc",
+   "levermetastasen"
+  ],
+  "maskers": [],
+  "bron": "H24 › Vaste goedaardige letsels",
+  "teControleren": false
+ },
+ {
+  "id": "img-ko3-p092",
+  "bestand": "KO3_p092.jpg",
+  "modaliteit": "echo",
+  "fiche": "levermetastasen",
+  "kenmerk": "target-teken: hyporeflectieve rand met echorijker centrum",
+  "watZieJe": "Links een lever bezaaid met talrijke ronde, witte tumorhaarden van verschillende grootte; rechts echo met meerdere letsels met een donkere (hyporeflectieve) rand en een echorijker centrum (target).",
+  "afleiders": [
+   "hcc",
+   "echinococcus",
+   "pyogeen-leverabces"
+  ],
+  "maskers": [
+   {
+    "x": 0.11,
+    "y": 0.885,
+    "b": 0.21,
+    "h": 0.08,
+    "reden": "label '\"TARGET\" teken'"
+   }
+  ],
+  "bron": "H24 › Kwaadaardige letsels",
+  "teControleren": false
+ },
+ {
+  "id": "img-ko4-p008",
+  "bestand": "KO4_p008.jpg",
+  "modaliteit": "echo",
+  "fiche": "cholecystolithiase",
+  "kenmerk": "reflectie met akoestische slagschaduw; niet-verkalkte steen onzichtbaar op CT",
+  "watZieJe": "Echo: een sterk reflecterende structuur in de galblaas met een zwarte slagschaduw erachter; op CT is de galblaas homogeen en de (niet-verkalkte) steen onzichtbaar.",
+  "afleiders": [
+   "galblaaspoliep",
+   "adenomyomatose",
+   "galblaascarcinoom"
+  ],
+  "maskers": [],
+  "bron": "H24 › Galwegen en galblaas",
+  "teControleren": false
+ },
+ {
+  "id": "img-ko4-p014",
+  "bestand": "KO4_p014.jpg",
+  "modaliteit": "echo",
+  "fiche": "acute-cholecystitis",
+  "kenmerk": "verdikte, gelaagde galblaaswand met pericholecystisch vocht",
+  "watZieJe": "Echo van dezelfde galblaas op dag 1, 3 en 10: de wand wordt dikker en gelaagd met vocht rond de galblaas (pijlen).",
+  "afleiders": [
+   "chronische-cholecystitis",
+   "galblaascarcinoom",
+   "adenomyomatose"
+  ],
+  "maskers": [],
+  "bron": "H24 › Galwegen en galblaas",
+  "teControleren": false
+ },
+ {
+  "id": "img-ko4-p032",
+  "bestand": "KO4_p032.jpg",
+  "modaliteit": "mri",
+  "fiche": "perihilair-cholangiocarcinoom",
+  "kenmerk": "dilatatie van beide galwegbomen tot aan de hilus (Klatskin)",
+  "watZieJe": "MRCP: verwijde intrahepatische galwegen links en rechts die stoppen ter hoogte van de hilus, met een niet-verwijde distale ductus choledochus.",
+  "afleiders": [
+   "psc",
+   "distaal-cholangiocarcinoom",
+   "choledocholithiase"
+  ],
+  "maskers": [],
+  "bron": "H24 › Galwegen en galblaas",
+  "teControleren": false
+ },
+ {
+  "id": "img-ko4-p044",
+  "bestand": "KO4_p044.jpg",
+  "modaliteit": "ct",
+  "fiche": "acute-pancreatitis",
+  "kenmerk": "opgezwollen pancreas met peripancreatisch vocht (exsudatief)",
+  "watZieJe": "CT: links een normale pancreas; rechts een opgezwollen, onscherp begrensde pancreas waarbij het omliggende vet opgevuld is met vocht.",
+  "afleiders": [
+   "chronische-pancreatitis",
+   "pancreascarcinoom",
+   "auto-immune-pancreatitis"
+  ],
+  "maskers": [],
+  "bron": "H24 › Pancreas",
+  "teControleren": false
+ },
+ {
+  "id": "img-ko4-p054",
+  "bestand": "KO4_p054.jpg",
+  "modaliteit": "ct",
+  "fiche": "chronische-pancreatitis",
+  "kenmerk": "calcificaties in de pancreas, al zichtbaar zonder contrast",
+  "watZieJe": "CT blanco en na contrast: talrijke kleine kalkspatjes verspreid over het pancreasparenchym.",
+  "afleiders": [
+   "acute-pancreatitis",
+   "pancreascarcinoom",
+   "sereuze-cystische-neoplasie"
+  ],
+  "maskers": [],
+  "bron": "H24 › Pancreas",
+  "teControleren": false
+ },
+ {
+  "id": "img-ko4-p065",
+  "bestand": "KO4_p065.jpg",
+  "modaliteit": "mri",
+  "fiche": "pancreascarcinoom",
+  "kenmerk": "double duct sign: verwijde ductus choledochus én ductus pancreaticus",
+  "watZieJe": "MRI met een massa in de pancreaskop (pijlen) en MRCP met een verwijde ductus choledochus en verwijde ductus van Wirsung die allebei stoppen ter hoogte van de kop, met een grote galblaas.",
+  "afleiders": [
+   "chronische-pancreatitis",
+   "distaal-cholangiocarcinoom",
+   "choledocholithiase"
+  ],
+  "maskers": [],
+  "bron": "H24 › Pancreas",
+  "teControleren": false
+ },
+ {
+  "id": "img-la1-p020-a",
+  "bestand": "LA1_p020.jpg",
+  "modaliteit": "schema",
+  "fiche": "hepatitis-b-acuut",
+  "kenmerk": "acute hepatitis B die geneest: HBsAg verdwijnt, anti-HBs verschijnt",
+  "watZieJe": "Linkse grafiek: HBsAg en HBeAg verschijnen en verdwijnen binnen enkele maanden, anti-HBc IgM piekt, daarna anti-HBe en anti-HBs: genezing met immuniteit.",
+  "afleiders": [
+   "hepatitis-b-chronisch",
+   "hepatitis-d",
+   "hepatitis-a"
+  ],
+  "maskers": [
+   {
+    "x": 0.04,
+    "y": 0,
+    "b": 0.46,
+    "h": 0.08,
+    "reden": "titel links 'Acute infectie met ontwikkeling van immuniteit'"
+   },
+   {
+    "x": 0.56,
+    "y": 0,
+    "b": 0.39,
+    "h": 0.08,
+    "reden": "titel rechts 'Acute infectie met evolutie naar chroniciteit'"
+   },
+   {
+    "x": 0.59,
+    "y": 0.19,
+    "b": 0.1,
+    "h": 0.095,
+    "reden": "label 'Acute (6 maanden)'"
+   },
+   {
+    "x": 0.785,
+    "y": 0.19,
+    "b": 0.105,
+    "h": 0.095,
+    "reden": "label 'Chronisch (jaren)'"
+   },
+   {
+    "x": 0.86,
+    "y": 0.53,
+    "b": 0.135,
+    "h": 0.23,
+    "reden": "kader 'HBsAg persisterend > 6 maand'"
+   }
+  ],
+  "bron": "H16 › Hepatitis B",
+  "teControleren": false
+ },
+ {
+  "id": "img-la1-p020-b",
+  "bestand": "LA1_p020.jpg",
+  "modaliteit": "schema",
+  "fiche": "hepatitis-b-chronisch",
+  "kenmerk": "evolutie naar chroniciteit: HBsAg blijft > 6 maanden aanwezig",
+  "watZieJe": "Rechtse grafiek: HBsAg blijft jaren aanwezig, er komt geen anti-HBs, anti-HBc IgM dooft uit en HBeAg wordt pas laat anti-HBe: chronische hepatitis B.",
+  "afleiders": [
+   "hepatitis-b-acuut",
+   "hepatitis-d",
+   "hepatitis-c"
+  ],
+  "maskers": [
+   {
+    "x": 0.04,
+    "y": 0,
+    "b": 0.46,
+    "h": 0.08,
+    "reden": "titel links 'Acute infectie met ontwikkeling van immuniteit'"
+   },
+   {
+    "x": 0.56,
+    "y": 0,
+    "b": 0.39,
+    "h": 0.08,
+    "reden": "titel rechts 'Acute infectie met evolutie naar chroniciteit'"
+   },
+   {
+    "x": 0.59,
+    "y": 0.19,
+    "b": 0.1,
+    "h": 0.095,
+    "reden": "label 'Acute (6 maanden)'"
+   },
+   {
+    "x": 0.785,
+    "y": 0.19,
+    "b": 0.105,
+    "h": 0.095,
+    "reden": "label 'Chronisch (jaren)'"
+   },
+   {
+    "x": 0.86,
+    "y": 0.53,
+    "b": 0.135,
+    "h": 0.23,
+    "reden": "kader 'HBsAg persisterend > 6 maand'"
+   }
+  ],
+  "bron": "H16 › Hepatitis B",
+  "teControleren": false
+ },
+ {
+  "id": "img-la1-p084",
+  "bestand": "LA1_p084.jpg",
+  "modaliteit": "schema",
+  "fiche": "acuut-leverfalen",
+  "kenmerk": "verloop van de leverfunctie na een acute insult: herstel boven, onomkeerbaar leverfalen onder de drempel voor regeneratie",
+  "watZieJe": "Grafiek van de leverfunctie (% van normaal) in de tijd na een acute insult. De functie zakt snel; twee stippellijnen: bovenaan de kritische functionele levermassa die nodig is om te overleven, onderaan de drempel voor regeneratie. Blijft de functie boven de drempel, dan volgt spontaan herstel (groene curve); zakt ze eronder, dan volgt onomkeerbaar leverfalen (rode curve).",
+  "afleiders": [
+   "aclf",
+   "ischemische-hepatitis"
+  ],
+  "maskers": [
+   {
+    "x": 0.575,
+    "y": 0.265,
+    "b": 0.18,
+    "h": 0.11,
+    "reden": "label 'RECOVERY (spontaneous)'"
+   },
+   {
+    "x": 0.455,
+    "y": 0.455,
+    "b": 0.29,
+    "h": 0.09,
+    "reden": "label 'Critical functional liver mass'"
+   },
+   {
+    "x": 0.455,
+    "y": 0.575,
+    "b": 0.27,
+    "h": 0.06,
+    "reden": "label 'Threshold for regeneration'"
+   },
+   {
+    "x": 0.535,
+    "y": 0.67,
+    "b": 0.2,
+    "h": 0.115,
+    "reden": "label 'IRREVERSIBLE LIVER FAILURE'"
+   }
+  ],
+  "bron": "H16 › Acuut leverfalen",
+  "teControleren": false
+ },
+ {
+  "id": "img-la2-p048",
+  "bestand": "LA2_p048.jpg",
+  "modaliteit": "schema",
+  "fiche": "psc",
+  "kenmerk": "beaded galwegen en onion-skin-fibrose",
+  "watZieJe": "Schema: intra- en extrahepatische galwegen met afwisselend vernauwingen en verwijdingen (beaded), histologisch concentrische ajuinschilfibrose rond een vernauwde galweg, en een cholangiogram met beaded galwegen.",
+  "afleiders": [
+   "pbc",
+   "igg4-cholangitis",
+   "perihilair-cholangiocarcinoom"
+  ],
+  "maskers": [
+   {
+    "x": 0.14,
+    "y": 0,
+    "b": 0.6,
+    "h": 0.29,
+    "reden": "titel 'PRIMARY SCLEROSING CHOLANGITIS (PSC)' met uitleg per woord"
+   }
+  ],
+  "bron": "H17 › Primaire scleroserende cholangitis (PSC)",
+  "teControleren": false
+ },
+ {
+  "id": "img-la3-p023",
+  "bestand": "LA3_p023.jpg",
+  "modaliteit": "schema",
+  "fiche": "cirrose",
+  "kenmerk": "klinische stigmata van (gedecompenseerde) cirrose",
+  "watZieJe": "Figuur met spider naevi, palmair erytheem, gynaecomastie, ascites, caput medusae, spontane hematomen, sarcopenie, testisatrofie, splenomegalie en asterixis.",
+  "afleiders": [
+   "budd-chiari",
+   "congestieve-hepatopathie",
+   "ascites-nefrotisch"
+  ],
+  "maskers": [
+   {
+    "x": 0.5,
+    "y": 0,
+    "b": 0.497,
+    "h": 0.24,
+    "reden": "kader 'Wanneer aan cirrose denken?'"
+   },
+   {
+    "x": 0.5,
+    "y": 0.745,
+    "b": 0.497,
+    "h": 0.225,
+    "reden": "kader met 'gedecompenseerde cirrose'"
+   }
+  ],
+  "bron": "H18 › Cirrose herkennen",
+  "teControleren": false
+ },
+ {
+  "id": "img-la3-p052",
+  "bestand": "LA3_p052.jpg",
+  "modaliteit": "endoscopie",
+  "fiche": "varicesbloeding",
+  "kenmerk": "slokdarmvarices met red spot, white nipple en spuiter; bandligatie",
+  "watZieJe": "Gastroscopie: grote kronkelige slokdarmvarices, een white nipple (fibrinestolsel op een varix: recente bloeding), rode vlekjes op de varix (red spot), een actieve spuiter, en bandligatie met een multibandligator.",
+  "afleiders": [
+   "maagvarices",
+   "pht-gastropathie",
+   "ulcusbloeding"
+  ],
+  "maskers": [
+   {
+    "x": 0.078,
+    "y": 0.21,
+    "b": 0.13,
+    "h": 0.08,
+    "reden": "label 'medium-large varices'"
+   },
+   {
+    "x": 0.056,
+    "y": 0.54,
+    "b": 0.12,
+    "h": 0.05,
+    "reden": "label 'White nipple'"
+   },
+   {
+    "x": 0.598,
+    "y": 0.49,
+    "b": 0.1,
+    "h": 0.05,
+    "reden": "label 'Red spot'"
+   },
+   {
+    "x": 0.423,
+    "y": 0.9,
+    "b": 0.085,
+    "h": 0.055,
+    "reden": "label 'Spurter'"
+   },
+   {
+    "x": 0.583,
+    "y": 0.928,
+    "b": 0.167,
+    "h": 0.055,
+    "reden": "label 'EBL six shooter'"
+   },
+   {
+    "x": 0.838,
+    "y": 0.79,
+    "b": 0.115,
+    "h": 0.04,
+    "reden": "label 'EBL six shooter'"
+   }
+  ],
+  "bron": "H18 › Varicesbloeding",
+  "teControleren": false
+ },
+ {
+  "id": "img-la4p-p025",
+  "bestand": "LA4P_p025.jpg",
+  "modaliteit": "ct",
+  "fiche": "anc",
+  "kenmerk": "necrose zonder aankleuring (dag 3) en geïnfecteerde necrose met luchtbellen (dag 17)",
+  "watZieJe": "CT van dezelfde patiënt: dag 1 een oedemateus, nog aankleurend pancreas (necrose wordt op dag 1 gemist), dag 3 gebieden zonder contrastcaptatie (necrose), dag 17 een collectie met luchtbellen (pijlen) = geïnfecteerde necrose.",
+  "afleiders": [
+   "apfc",
+   "pancreaspseudocyste",
+   "walled-off-necrosis"
+  ],
+  "maskers": [
+   {
+    "x": 0.435,
+    "y": 0,
+    "b": 0.565,
+    "h": 1,
+    "reden": "rechterhelft met tekening en uitleg ('Pancreasnecrose', 'Geïnfecteerde pancreasnecrose')"
+   }
+  ],
+  "bron": "H22 › Acute pancreatitis",
+  "teControleren": false
+ },
+ {
+  "id": "img-la4p-p047-a",
+  "bestand": "LA4P_p047.jpg",
+  "modaliteit": "ct",
+  "fiche": "apfc",
+  "kenmerk": "linksboven: homogeen vocht tegen de pancreas zonder wand (< 4 weken)",
+  "watZieJe": "Linksboven: CT met homogene vloeistof grenzend aan de pancreas zonder herkenbare wand, binnen 4 weken na een interstitiële pancreatitis.",
+  "afleiders": [
+   "pancreaspseudocyste",
+   "anc",
+   "walled-off-necrosis"
+  ],
+  "maskers": [
+   {
+    "x": 0.008,
+    "y": 0.012,
+    "b": 0.25,
+    "h": 0.115,
+    "reden": "titel 'Acute peripancreatische vochtcollectie'"
+   },
+   {
+    "x": 0.008,
+    "y": 0.895,
+    "b": 0.25,
+    "h": 0.085,
+    "reden": "titel 'Acute pseudocyste'"
+   },
+   {
+    "x": 0.262,
+    "y": 0,
+    "b": 0.486,
+    "h": 1,
+    "reden": "teksttabel met de indeling"
+   },
+   {
+    "x": 0.75,
+    "y": 0.012,
+    "b": 0.248,
+    "h": 0.115,
+    "reden": "titel 'Acute necrotische collectie'"
+   },
+   {
+    "x": 0.75,
+    "y": 0.895,
+    "b": 0.248,
+    "h": 0.085,
+    "reden": "titel 'Walled off necrosis'"
+   }
+  ],
+  "bron": "H22 › Lokale complicaties",
+  "teControleren": false
+ },
+ {
+  "id": "img-la4p-p047-b",
+  "bestand": "LA4P_p047.jpg",
+  "modaliteit": "ct",
+  "fiche": "pancreaspseudocyste",
+  "kenmerk": "linksonder: ingekapselde, goed afgelijnde vochtcollectie (> 4 weken)",
+  "watZieJe": "Linksonder: CT met een ronde, goed afgelijnde, ingekapselde vochtcollectie naast de maag (pijl), zonder vaste inhoud, meer dan 4 weken na onset.",
+  "afleiders": [
+   "apfc",
+   "anc",
+   "walled-off-necrosis"
+  ],
+  "maskers": [
+   {
+    "x": 0.008,
+    "y": 0.012,
+    "b": 0.25,
+    "h": 0.115,
+    "reden": "titel 'Acute peripancreatische vochtcollectie'"
+   },
+   {
+    "x": 0.008,
+    "y": 0.895,
+    "b": 0.25,
+    "h": 0.085,
+    "reden": "titel 'Acute pseudocyste'"
+   },
+   {
+    "x": 0.262,
+    "y": 0,
+    "b": 0.486,
+    "h": 1,
+    "reden": "teksttabel met de indeling"
+   },
+   {
+    "x": 0.75,
+    "y": 0.012,
+    "b": 0.248,
+    "h": 0.115,
+    "reden": "titel 'Acute necrotische collectie'"
+   },
+   {
+    "x": 0.75,
+    "y": 0.895,
+    "b": 0.248,
+    "h": 0.085,
+    "reden": "titel 'Walled off necrosis'"
+   }
+  ],
+  "bron": "H22 › Lokale complicaties",
+  "teControleren": false
+ },
+ {
+  "id": "img-la4p-p047-c",
+  "bestand": "LA4P_p047.jpg",
+  "modaliteit": "ct",
+  "fiche": "anc",
+  "kenmerk": "rechtsboven: heterogene necrotische collectie zonder wand (< 4 weken)",
+  "watZieJe": "Rechtsboven: CT met een heterogene collectie met vaste necrotische delen (sterren) zonder goed gedefinieerde wand, binnen 4 weken na een necrotiserende pancreatitis.",
+  "afleiders": [
+   "apfc",
+   "pancreaspseudocyste",
+   "walled-off-necrosis"
+  ],
+  "maskers": [
+   {
+    "x": 0.008,
+    "y": 0.012,
+    "b": 0.25,
+    "h": 0.115,
+    "reden": "titel 'Acute peripancreatische vochtcollectie'"
+   },
+   {
+    "x": 0.008,
+    "y": 0.895,
+    "b": 0.25,
+    "h": 0.085,
+    "reden": "titel 'Acute pseudocyste'"
+   },
+   {
+    "x": 0.262,
+    "y": 0,
+    "b": 0.486,
+    "h": 1,
+    "reden": "teksttabel met de indeling"
+   },
+   {
+    "x": 0.75,
+    "y": 0.012,
+    "b": 0.248,
+    "h": 0.115,
+    "reden": "titel 'Acute necrotische collectie'"
+   },
+   {
+    "x": 0.75,
+    "y": 0.895,
+    "b": 0.248,
+    "h": 0.085,
+    "reden": "titel 'Walled off necrosis'"
+   }
+  ],
+  "bron": "H22 › Lokale complicaties",
+  "teControleren": false
+ },
+ {
+  "id": "img-la4p-p047-d",
+  "bestand": "LA4P_p047.jpg",
+  "modaliteit": "ct",
+  "fiche": "walled-off-necrosis",
+  "kenmerk": "rechtsonder: necrotische collectie met goed gedefinieerde wand (> 4 weken)",
+  "watZieJe": "Rechtsonder: CT met een grote, ingekapselde collectie met heterogene necrotische inhoud en een goed gedefinieerde wand, meer dan 4 weken na onset.",
+  "afleiders": [
+   "apfc",
+   "pancreaspseudocyste",
+   "anc"
+  ],
+  "maskers": [
+   {
+    "x": 0.008,
+    "y": 0.012,
+    "b": 0.25,
+    "h": 0.115,
+    "reden": "titel 'Acute peripancreatische vochtcollectie'"
+   },
+   {
+    "x": 0.008,
+    "y": 0.895,
+    "b": 0.25,
+    "h": 0.085,
+    "reden": "titel 'Acute pseudocyste'"
+   },
+   {
+    "x": 0.262,
+    "y": 0,
+    "b": 0.486,
+    "h": 1,
+    "reden": "teksttabel met de indeling"
+   },
+   {
+    "x": 0.75,
+    "y": 0.012,
+    "b": 0.248,
+    "h": 0.115,
+    "reden": "titel 'Acute necrotische collectie'"
+   },
+   {
+    "x": 0.75,
+    "y": 0.895,
+    "b": 0.248,
+    "h": 0.085,
+    "reden": "titel 'Walled off necrosis'"
+   }
+  ],
+  "bron": "H22 › Lokale complicaties",
+  "teControleren": false
+ },
+ {
+  "id": "img-la4p-p064",
+  "bestand": "LA4P_p064.jpg",
+  "modaliteit": "ercp",
+  "fiche": "chronische-pancreatitis",
+  "kenmerk": "calcificaties en pseudocyste op CT; strictuur, stenen en clubbing van zijtakken op ERCP",
+  "watZieJe": "CT met kalkjes in de pancreas en een pseudocyste; ERCP met een verwijde, kronkelige ductus van Wirsung, een steen en gedilateerde, knotsvormige zijtakken; resectiepreparaat van een verschrompelde, fibrotische pancreas met stenen.",
+  "afleiders": [
+   "pancreascarcinoom",
+   "ipmn",
+   "acute-pancreatitis"
+  ],
+  "maskers": [
+   {
+    "x": 0.026,
+    "y": 0.19,
+    "b": 0.09,
+    "h": 0.065,
+    "reden": "label 'Pseudocyst'"
+   },
+   {
+    "x": 0.148,
+    "y": 0.19,
+    "b": 0.11,
+    "h": 0.115,
+    "reden": "label 'Calcification in pancreas'"
+   },
+   {
+    "x": 0.484,
+    "y": 0.295,
+    "b": 0.075,
+    "h": 0.07,
+    "reden": "label 'Stone'"
+   },
+   {
+    "x": 0.503,
+    "y": 0.415,
+    "b": 0.15,
+    "h": 0.145,
+    "reden": "label 'Main pancreatic duct greater than 1.5x normal width'"
+   },
+   {
+    "x": 0.323,
+    "y": 0.585,
+    "b": 0.105,
+    "h": 0.15,
+    "reden": "label 'Clubbing and dilatation of side branches'"
+   },
+   {
+    "x": 0.546,
+    "y": 0.775,
+    "b": 0.082,
+    "h": 0.16,
+    "reden": "label 'Increased tortuosity of main duct'"
+   }
+  ],
+  "bron": "H22 › Chronische pancreatitis",
+  "teControleren": false
+ },
+ {
+  "id": "img-la5-p017",
+  "bestand": "LA5_p017.jpg",
+  "modaliteit": "schema",
+  "fiche": "poortadertrombose",
+  "kenmerk": "recente trombus in de v. porta en caverneuze transformatie (porto-portale collateralen)",
+  "watZieJe": "Links een verse trombus in de hoofdstam van de v. porta; rechts een chronisch afgesloten poortader omgeven door een netwerk van kleine porto-portale collateralen (caverneuze transformatie).",
+  "afleiders": [
+   "budd-chiari",
+   "lienalistrombose",
+   "sos"
+  ],
+  "maskers": [
+   {
+    "x": 0.812,
+    "y": 0.26,
+    "b": 0.13,
+    "h": 0.17,
+    "reden": "label 'Thrombose van vena porta hoofdstam'"
+   },
+   {
+    "x": 0.798,
+    "y": 0.47,
+    "b": 0.19,
+    "h": 0.235,
+    "reden": "label 'Caverneuze transformatie door vorming van porto-portale collateralen'"
+   },
+   {
+    "x": 0.508,
+    "y": 0.765,
+    "b": 0.48,
+    "h": 0.17,
+    "reden": "kader 'Caverneuze porta-thrombose: chronische PVT'"
+   }
+  ],
+  "bron": "H19 › Poortadertrombose zonder cirrose",
+  "teControleren": false
+ },
+ {
+  "id": "img-la5-p029",
+  "bestand": "LA5_p029.jpg",
+  "modaliteit": "schema",
+  "fiche": "hht",
+  "kenmerk": "drie shunttypes bij HHT in de lever en hun gevolgen",
+  "watZieJe": "Schema van de lever met drie shunts bij HHT: (1) arterio-veneus (a. hepatica naar v. hepatica), (2) porto-veneus (v. porta naar v. hepatica) en (3) arterioportaal (a. hepatica naar v. porta). Groene kaders tonen de gevolgen: biliaire ischemie, high-output hartfalen en FNH, portosystemische shunting met encefalopathie, en portale hypertensie.",
+  "afleiders": [
+   "budd-chiari",
+   "poortadertrombose"
+  ],
+  "maskers": [
+   {
+    "x": 0.02,
+    "y": 0.555,
+    "b": 0.185,
+    "h": 0.24,
+    "reden": "groen kader 'Biliaire ischemie'"
+   },
+   {
+    "x": 0.21,
+    "y": 0.555,
+    "b": 0.15,
+    "h": 0.24,
+    "reden": "groen kader 'High-output hartfalen / FNH'"
+   },
+   {
+    "x": 0.055,
+    "y": 0.875,
+    "b": 0.28,
+    "h": 0.12,
+    "reden": "groen kader 'Portosystemische shunting'"
+   },
+   {
+    "x": 0.74,
+    "y": 0.445,
+    "b": 0.215,
+    "h": 0.085,
+    "reden": "groen kader 'Portale hypertensie'"
+   }
+  ],
+  "bron": "H19 › Ziekte van Rendu-Osler-Weber (HHT)",
+  "teControleren": false
+ },
+ {
+  "id": "img-lai-p010",
+  "bestand": "LAI_p010.jpg",
+  "modaliteit": "schema",
+  "fiche": "",
+  "kenmerk": "bilirubinemetabolisme: pre- en postmicrosomale icterus, gescheiden door de conjugatie (UGT)",
+  "watZieJe": "Schema van de weg van bilirubine: hemoglobine uit rode bloedcellen, niet-geconjugeerd bilirubine in bloed en hepatocyt, conjugatie door glucuronyltransferase, geconjugeerd bilirubine naar galcanaliculus, galweg en darm. Een horizontale lijn ter hoogte van het enzym scheidt pre- en postmicrosomaal; rechts de klinische gevolgen (geelzucht met normale urine boven de lijn, donkere urine en stopverfkleurige stoelgang eronder).",
+  "afleiders": [],
+  "maskers": [
+   {
+    "x": 0,
+    "y": 0.19,
+    "b": 0.18,
+    "h": 0.1,
+    "reden": "label 'Pre-microsomaal'"
+   },
+   {
+    "x": 0.01,
+    "y": 0.62,
+    "b": 0.155,
+    "h": 0.155,
+    "reden": "label 'Post-microsomaal'"
+   },
+   {
+    "x": 0.44,
+    "y": 0.43,
+    "b": 0.19,
+    "h": 0.05,
+    "reden": "label 'Glucuronyltransferase'"
+   },
+   {
+    "x": 0.778,
+    "y": 0.143,
+    "b": 0.14,
+    "h": 0.205,
+    "reden": "box 'Geelzucht, normale urine'"
+   },
+   {
+    "x": 0.778,
+    "y": 0.587,
+    "b": 0.142,
+    "h": 0.197,
+    "reden": "box 'Geelzucht, donkere urine'"
+   },
+   {
+    "x": 0.808,
+    "y": 0.797,
+    "b": 0.093,
+    "h": 0.13,
+    "reden": "box 'Witte stopverf faeces'"
+   }
+  ],
+  "bron": "H16 › Indeling: microsomaal en hepatisch",
+  "teControleren": false
+ },
+ {
+  "id": "img-ro1-p011",
+  "bestand": "RO1_p011.jpg",
+  "modaliteit": "histologie",
+  "fiche": "auto-immune-hepatitis",
+  "kenmerk": "interfasehepatitis: lymfocyten die de grens van het portaveld overschrijden",
+  "watZieJe": "Leverbiopt: een dicht lymfocytair infiltraat dat vanuit het portaveld (onderaan) in het aangrenzende leverparenchym binnendringt, zodat de rand van het portaveld onscherp wordt; het basisletsel van chronische hepatitis.",
+  "afleiders": [
+   "pbc",
+   "psc",
+   "alcoholische-steatohepatitis"
+  ],
+  "maskers": [],
+  "bron": "H20 › Hepatitis",
+  "teControleren": true
+ },
+ {
+  "id": "img-ro1-p016",
+  "bestand": "RO1_p016.jpg",
+  "modaliteit": "histologie",
+  "fiche": "hepatitis-b-chronisch",
+  "kenmerk": "matglashepatocyten",
+  "watZieJe": "Hepatocyten met een homogeen, bleek-eosinofiel, 'matglas'-cytoplasma (pijlen) door HBsAg in een hyperplastisch ER.",
+  "afleiders": [
+   "hepatitis-c",
+   "a1at-deficientie",
+   "auto-immune-hepatitis"
+  ],
+  "maskers": [],
+  "bron": "H20 › Hepatitis",
+  "teControleren": false
+ },
+ {
+  "id": "img-ro1-p020",
+  "bestand": "RO1_p020.jpg",
+  "modaliteit": "histologie",
+  "fiche": "paracetamol-intoxicatie",
+  "kenmerk": "scherp afgegrensde centrolobulaire necrose",
+  "watZieJe": "Leverbiopt met een scherp afgegrensde zone van necrotische hepatocyten rond de centrale vene (sterretje), naast bewaard periportaal parenchym (pijlpunt): toxische (dosisafhankelijke) hepatitis.",
+  "afleiders": [
+   "hepatitis-a",
+   "auto-immune-hepatitis",
+   "hepatitis-e"
+  ],
+  "maskers": [],
+  "bron": "H20 › Hepatitis",
+  "teControleren": true
+ },
+ {
+  "id": "img-ro1-p029",
+  "bestand": "RO1_p029.jpg",
+  "modaliteit": "histologie",
+  "fiche": "alcoholische-steatohepatitis",
+  "kenmerk": "grofkorrelig Mallory-Denk-lichaampje met satellitose",
+  "watZieJe": "Een gezwollen hepatocyt met een grof, eosinofiel klonterig Mallory-Denk-lichaampje (pijl), omringd door polynucleairen (satellitose: teken van actief drinken), tussen vetvacuolen.",
+  "afleiders": [
+   "masld",
+   "a1at-deficientie",
+   "auto-immune-hepatitis"
+  ],
+  "maskers": [],
+  "bron": "H20 › Steatohepatitis en metabole ziekten",
+  "teControleren": false
+ },
+ {
+  "id": "img-ro1-p038",
+  "bestand": "RO1_p038.jpg",
+  "modaliteit": "histologie",
+  "fiche": "cirrose",
+  "kenmerk": "micronodulaire cirrose (reticulinekleuring)",
+  "watZieJe": "Reticulinekleuring: het parenchym is volledig opgedeeld door fibreuze septa in kleine regeneratienoduli, met steatose: micronodulaire (alcoholische) cirrose.",
+  "afleiders": [
+   "pbc",
+   "auto-immune-hepatitis",
+   "hemochromatose"
+  ],
+  "maskers": [],
+  "bron": "H20 › Van fibrose naar cirrose",
+  "teControleren": false
+ },
+ {
+  "id": "img-ro1-p043",
+  "bestand": "RO1_p043.jpg",
+  "modaliteit": "histologie",
+  "fiche": "hemochromatose",
+  "kenmerk": "Perls-kleuring: blauw ijzer in periportale hepatocyten",
+  "watZieJe": "Perls-kleuring: blauwe ijzerkorrels in de hepatocyten, het sterkst periportaal (bovenaan bij het portaveld), met daarnaast steatose.",
+  "afleiders": [
+   "a1at-deficientie",
+   "wilson",
+   "masld"
+  ],
+  "maskers": [],
+  "bron": "H20 › Steatohepatitis en metabole ziekten",
+  "teControleren": false
+ },
+ {
+  "id": "img-ro1-p045",
+  "bestand": "RO1_p045.jpg",
+  "modaliteit": "histologie",
+  "fiche": "a1at-deficientie",
+  "kenmerk": "PAS-positieve, diastaseresistente globulen in periportale hepatocyten",
+  "watZieJe": "PAS-diastasekleuring: rode/magenta globulen in het cytoplasma van periportale hepatocyten, naast het portaveld met galgang.",
+  "afleiders": [
+   "hemochromatose",
+   "hepatitis-b-chronisch",
+   "wilson"
+  ],
+  "maskers": [],
+  "bron": "H20 › Steatohepatitis en metabole ziekten",
+  "teControleren": false
+ },
+ {
+  "id": "img-ro1-p064",
+  "bestand": "RO1_p064.jpg",
+  "modaliteit": "histologie",
+  "fiche": "pbc",
+  "kenmerk": "granulomateuze (florid duct) cholangitis rond een interlobulaire galgang",
+  "watZieJe": "Portaveld met een beschadigde interlobulaire galgang omringd door een dicht lymfoplasmocytair infiltraat en epithelioïde histiocyten (granulomateuze cholangitis).",
+  "afleiders": [
+   "psc",
+   "auto-immune-hepatitis",
+   "igg4-cholangitis"
+  ],
+  "maskers": [
+   {
+    "x": 0.165,
+    "y": 0.915,
+    "b": 0.63,
+    "h": 0.085,
+    "reden": "label 'Primary Biliary Cholangitis Stage 1'"
+   }
+  ],
+  "bron": "H20 › Cholestase",
+  "teControleren": false
+ },
+ {
+  "id": "img-ro1-p065",
+  "bestand": "RO1_p065.jpg",
+  "modaliteit": "histologie",
+  "fiche": "psc",
+  "kenmerk": "verdikte basaalmembraan, concentrische onion-skin-fibrose en ductaal litteken",
+  "watZieJe": "Drie kleuringen: PAS-diastase met verdikte basaalmembraan van de galgang, Masson met concentrische ajuinschilfibrose rond een galgang, HE met een fibreus litteken waar de galgang verdwenen is (pijl).",
+  "afleiders": [
+   "pbc",
+   "igg4-cholangitis",
+   "auto-immune-hepatitis"
+  ],
+  "maskers": [
+   {
+    "x": 0,
+    "y": 0.962,
+    "b": 1,
+    "h": 0.038,
+    "reden": "afgesneden onderschrift onderaan"
+   }
+  ],
+  "bron": "H20 › Cholestase",
+  "teControleren": false
+ },
+ {
+  "id": "img-ro1-p080",
+  "bestand": "RO1_p080.jpg",
+  "modaliteit": "histologie",
+  "fiche": "pbc",
+  "kenmerk": "biliair-type fibrose: porto-portale septa, centrale venen op hun plaats",
+  "watZieJe": "Fibreuze septa die portavelden onderling verbinden (porto-portaal) terwijl de centrale venen midden in het parenchym blijven: biliair-type fibrose met bewaarde vasculaire architectuur.",
+  "afleiders": [
+   "cirrose",
+   "auto-immune-hepatitis",
+   "hepatitis-c"
+  ],
+  "maskers": [],
+  "bron": "H20 › Cholestase",
+  "teControleren": true
+ },
+ {
+  "id": "img-tk1-p041",
+  "bestand": "TK1_p041.jpg",
+  "modaliteit": "schema",
+  "fiche": "hiatushernia",
+  "kenmerk": "glijdende hiatushernia: LOS boven het diafragma",
+  "watZieJe": "Schema: de overgang slokdarm-maag en een deel van de maag zijn door de hiatus omhoog geschoven, zodat de onderste slokdarmsfincter de steun van het crurale diafragma verliest; rechts endoscopisch rode erosies in de distale slokdarm (refluxoesofagitis).",
+  "afleiders": [
+   "schatzki-ring",
+   "achalasie",
+   "barrett"
+  ],
+  "maskers": [
+   {
+    "x": 0.302,
+    "y": 0.575,
+    "b": 0.13,
+    "h": 0.145,
+    "reden": "label 'Sliding hiatal hernia'"
+   }
+  ],
+  "bron": "H1 › Pathogenese: een drukgradiënt die altijd naar boven wijst",
+  "teControleren": false
+ },
+ {
+  "id": "img-tk1-p047",
+  "bestand": "TK1_p047.jpg",
+  "modaliteit": "endoscopie",
+  "fiche": "barrett",
+  "kenmerk": "rood columnair slijmvlies dat boven de sfincter is opgeschoven",
+  "watZieJe": "Distale slokdarm: zalmrood cilindrisch slijmvlies dat als tongen boven de overgang uitsteekt, scherp afgelijnd tegen het bleke plaveiselepitheel.",
+  "afleiders": [
+   "hiatushernia",
+   "gerd",
+   "eoe"
+  ],
+  "maskers": [
+   {
+    "x": 0.4,
+    "y": 0.28,
+    "b": 0.32,
+    "h": 0.105,
+    "reden": "label 'BARRETT COLUMNAR MUCOSA'"
+   },
+   {
+    "x": 0.735,
+    "y": 0.72,
+    "b": 0.17,
+    "h": 0.095,
+    "reden": "label 'SQUAMOUS MUCOSA'"
+   }
+  ],
+  "bron": "H1 › Barrett-slokdarm",
+  "teControleren": false
+ },
+ {
+  "id": "img-tk1-p061",
+  "bestand": "TK1_p061.jpg",
+  "modaliteit": "schema",
+  "fiche": "gerd",
+  "kenmerk": "Nissen-fundoplicatie: fundus rond de distale slokdarm",
+  "watZieJe": "Schema: de fundus wordt achter de distale slokdarm doorgehaald en er 360° rond gewikkeld en vastgehecht (Nissen-fundoplicatie) als chirurgische antirefluxbehandeling.",
+  "afleiders": [
+   "achalasie",
+   "morbide-obesitas"
+  ],
+  "maskers": [],
+  "bron": "H1 › Behandeling",
+  "teControleren": false
+ },
+ {
+  "id": "img-tk1-p063",
+  "bestand": "TK1_p063.jpg",
+  "modaliteit": "histologie",
+  "fiche": "barrett",
+  "kenmerk": "intestinale metaplasie met slijmbekercellen",
+  "watZieJe": "Biopt van de distale slokdarm met villeus oppervlak en klierbuizen met slijmbekercellen, met lymfocyten en plasmacellen in het stroma: intestinale metaplasie.",
+  "afleiders": [
+   "gerd",
+   "auto-immuun-gastritis",
+   "slokdarm-adenocarcinoom"
+  ],
+  "maskers": [
+   {
+    "x": 0,
+    "y": 0.81,
+    "b": 1,
+    "h": 0.19,
+    "reden": "onderschrift 'Intestinaal epitheel (villi, slijmbekercellen ...)'"
+   }
+  ],
+  "bron": "H1 › Barrett-slokdarm",
+  "teControleren": false
+ },
+ {
+  "id": "img-tk1-p069",
+  "bestand": "TK1_p069.jpg",
+  "modaliteit": "rx",
+  "fiche": "achalasie",
+  "kenmerk": "vogelbekbeeld met gedilateerde slokdarm; verlies van de remmende (NO-)neuronen",
+  "watZieJe": "Slikfoto: sterk verwijde slokdarm met een glad, vogelbekvormig versmalde overgang naar de maag (naast een normale slokdarm); rechts het mechanisme: verlies van de inhiberende NO-neuronen zodat de LES niet ontspant en de peristaltiek verdwijnt.",
+  "afleiders": [
+   "slokdarm-adenocarcinoom",
+   "distale-slokdarmspasmen",
+   "peptische-strictuur"
+  ],
+  "maskers": [
+   {
+    "x": 0.058,
+    "y": 0.9,
+    "b": 0.12,
+    "h": 0.08,
+    "reden": "label 'Achalasia'"
+   },
+   {
+    "x": 0.69,
+    "y": 0.08,
+    "b": 0.185,
+    "h": 0.055,
+    "reden": "titel 'Pathophysiology of achalasia'"
+   },
+   {
+    "x": 0.722,
+    "y": 0.16,
+    "b": 0.106,
+    "h": 0.09,
+    "reden": "label 'Achalasia with loss of inhibitory neurons'"
+   },
+   {
+    "x": 0.832,
+    "y": 0.16,
+    "b": 0.135,
+    "h": 0.09,
+    "reden": "label 'Achalasia with loss of all neurons'"
+   }
+  ],
+  "bron": "H1 › Achalasie",
+  "teControleren": false
+ },
+ {
+  "id": "img-tk1-p070",
+  "bestand": "TK1_p070.jpg",
+  "modaliteit": "rx",
+  "fiche": "achalasie",
+  "kenmerk": "verbrede slokdarm op de thoraxfoto en gedilateerde, kronkelige slokdarm met contrast",
+  "watZieJe": "Thoraxfoto met een verbreed mediastinum rechts (pijlen: de verwijde slokdarm); slikfoto's met een sterk verwijde, met contrast en voedsel gevulde slokdarm die distaal spits toeloopt, en in een laat stadium kronkelig (sigmoïd) wordt.",
+  "afleiders": [
+   "slokdarm-adenocarcinoom",
+   "extrinsieke-compressie-slokdarm",
+   "distale-slokdarmspasmen"
+  ],
+  "maskers": [],
+  "bron": "H1 › Achalasie",
+  "teControleren": false
+ },
+ {
+  "id": "img-tk1-p076",
+  "bestand": "TK1_p076.jpg",
+  "modaliteit": "rx",
+  "fiche": "distale-slokdarmspasmen",
+  "kenmerk": "kurkentrekkerslokdarm",
+  "watZieJe": "Slikfoto van de distale slokdarm met meerdere gelijktijdige, niet-voortgeleide contracties die insnoeringen geven (pijlen): kurkentrekker- of rozenkransbeeld.",
+  "afleiders": [
+   "achalasie",
+   "eoe",
+   "zenker"
+  ],
+  "maskers": [],
+  "bron": "H1 › Distale slokdarmspasmen en jackhammer-slokdarm",
+  "teControleren": false
+ },
+ {
+  "id": "img-tk1-p080",
+  "bestand": "TK1_p080.jpg",
+  "modaliteit": "endoscopie",
+  "fiche": "eoe",
+  "kenmerk": "eosinofiel infiltraat; ringen (pseudo-trachealisatie) en tramsporen",
+  "watZieJe": "Links plaveiselepitheel met een dens infiltraat van eosinofielen en micro-abcesjes aan het oppervlak; rechts endoscopisch concentrische ringen (de slokdarm lijkt een trachea) en longitudinale groeven (tramsporen) met witte exsudaten.",
+  "afleiders": [
+   "gerd",
+   "candida-oesofagitis",
+   "virale-oesofagitis"
+  ],
+  "maskers": [
+   {
+    "x": 0.03,
+    "y": 0.6,
+    "b": 0.25,
+    "h": 0.245,
+    "reden": "tekst 'Pseudo-trachealisatie eosinofiel infiltraat / Lineaire erosies treinsporen'"
+   }
+  ],
+  "bron": "H1 › Eosinofiele oesofagitis (EoE)",
+  "teControleren": false
+ },
+ {
+  "id": "img-tk1-p085",
+  "bestand": "TK1_p085.jpg",
+  "modaliteit": "endoscopie",
+  "fiche": "schatzki-ring",
+  "kenmerk": "dunne mucosale ring (B-ring) boven een kleine hiatushernia",
+  "watZieJe": "Schema van de A-ring (spierring) en de B-ring (mucosale Schatzki-ring) op de squamocilindrische overgang boven een kleine hiatushernia; endoscopisch een dunne, scherpe, concentrische ring in de distale slokdarm.",
+  "afleiders": [
+   "peptische-strictuur",
+   "eoe",
+   "plummer-vinson"
+  ],
+  "maskers": [
+   {
+    "x": 0.13,
+    "y": 0.33,
+    "b": 0.13,
+    "h": 0.13,
+    "reden": "label 'A ring'"
+   },
+   {
+    "x": 0.015,
+    "y": 0.52,
+    "b": 0.095,
+    "h": 0.2,
+    "reden": "label 'B ring'"
+   },
+   {
+    "x": 0.313,
+    "y": 0.19,
+    "b": 0.095,
+    "h": 0.07,
+    "reden": "label 'Hiatus hernia'"
+   }
+  ],
+  "bron": "H1 › Ringen en andere stenosen",
+  "teControleren": false
+ },
+ {
+  "id": "img-tk2-p005",
+  "bestand": "TK2_p005.jpg",
+  "modaliteit": "endoscopie",
+  "fiche": "maagulcus",
+  "kenmerk": "peptisch ulcus: defect tot in de submucosa met fibrinebeslag",
+  "watZieJe": "Schema van ulcera in maag en bulbus die door de mucosa tot in de submucosa reiken; endoscopisch een rond-ovaal defect met wit fibrinebeslag en een rode rand.",
+  "afleiders": [
+   "maagcarcinoom",
+   "h-pylori-gastritis",
+   "acute-hemorragische-gastritis"
+  ],
+  "maskers": [
+   {
+    "x": 0.02,
+    "y": 0.86,
+    "b": 0.36,
+    "h": 0.12,
+    "reden": "titel 'Peptic Ulcer Disease'"
+   },
+   {
+    "x": 0.37,
+    "y": 0.155,
+    "b": 0.055,
+    "h": 0.055,
+    "reden": "label 'ulcer'"
+   },
+   {
+    "x": 0.398,
+    "y": 0.445,
+    "b": 0.055,
+    "h": 0.055,
+    "reden": "label 'ulcer'"
+   },
+   {
+    "x": 0.003,
+    "y": 0.508,
+    "b": 0.05,
+    "h": 0.055,
+    "reden": "label 'ulcer'"
+   }
+  ],
+  "bron": "H2 › Definitie en lokalisatie",
+  "teControleren": false
+ },
+ {
+  "id": "img-tk2-p006-a",
+  "bestand": "TK2_p006.jpg",
+  "modaliteit": "schema",
+  "fiche": "maagcarcinoom",
+  "kenmerk": "maligne ulcus: onregelmatige, opgeworpen rand, plooien die afbreken",
+  "watZieJe": "Figuur A: een ulcus met een onregelmatige, opgeworpen, verdikte rand waar de plooien knotsvormig ophouden.",
+  "afleiders": [
+   "maagulcus",
+   "linitis-plastica",
+   "gist"
+  ],
+  "maskers": [
+   {
+    "x": 0.315,
+    "y": 0.22,
+    "b": 0.115,
+    "h": 0.235,
+    "reden": "label 'Malignant gastric ulcer'"
+   },
+   {
+    "x": 0.698,
+    "y": 0.58,
+    "b": 0.09,
+    "h": 0.19,
+    "reden": "label 'Benign gastric ulcer'"
+   }
+  ],
+  "bron": "H2 › Benigne of maligne?",
+  "teControleren": false
+ },
+ {
+  "id": "img-tk2-p006-b",
+  "bestand": "TK2_p006.jpg",
+  "modaliteit": "schema",
+  "fiche": "maagulcus",
+  "kenmerk": "benigne ulcus: glad, rond, scherp afgelijnd, plooien convergeren tot aan de rand",
+  "watZieJe": "Figuur B: een rond, scherp afgelijnd, uitgeponst ulcus met een vlakke, gladde rand en regelmatig convergerende plooien.",
+  "afleiders": [
+   "maagcarcinoom",
+   "linitis-plastica",
+   "gist"
+  ],
+  "maskers": [
+   {
+    "x": 0.315,
+    "y": 0.22,
+    "b": 0.115,
+    "h": 0.235,
+    "reden": "label 'Malignant gastric ulcer'"
+   },
+   {
+    "x": 0.698,
+    "y": 0.58,
+    "b": 0.09,
+    "h": 0.19,
+    "reden": "label 'Benign gastric ulcer'"
+   }
+  ],
+  "bron": "H2 › Benigne of maligne?",
+  "teControleren": false
+ },
+ {
+  "id": "img-tk2-p034",
+  "bestand": "TK2_p034.jpg",
+  "modaliteit": "schema",
+  "fiche": "ulcusperforatie",
+  "kenmerk": "gedekte perforatie / penetratie van een ulcus in lever of pancreas",
+  "watZieJe": "Tekeningen van een juxta-oesofageaal maagulcus dat in de linker leverkwab penetreert, en een ulcus in de achterwand van het duodenum dat in de pancreaskop penetreert (gedekte perforatie).",
+  "afleiders": [
+   "acute-pancreatitis",
+   "maagcarcinoom",
+   "ulcusstenose"
+  ],
+  "maskers": [
+   {
+    "x": 0.27,
+    "y": 0.495,
+    "b": 0.13,
+    "h": 0.07,
+    "reden": "label 'Juxta-esophageal ulcer penetrating into left lobe of liver'"
+   },
+   {
+    "x": 0.245,
+    "y": 0.94,
+    "b": 0.07,
+    "h": 0.05,
+    "reden": "label 'Same ulcer viewed from mucosal surface'"
+   },
+   {
+    "x": 0.488,
+    "y": 0.133,
+    "b": 0.265,
+    "h": 0.042,
+    "reden": "label 'Penetration of posterior wall ulcer of duodenum to pancreatic head'"
+   }
+  ],
+  "bron": "H2 › Perforatie",
+  "teControleren": false
+ },
+ {
+  "id": "img-tk2-p035",
+  "bestand": "TK2_p035.jpg",
+  "modaliteit": "rx",
+  "fiche": "ulcusperforatie",
+  "kenmerk": "vrije lucht onder het diafragma (RX) en vóór de lever (CT)",
+  "watZieJe": "Thoraxfoto met lucht onder de diafragmakoepels; CT met vrije lucht ventraal in de buik vóór de lever.",
+  "afleiders": [
+   "acute-pancreatitis",
+   "acute-cholecystitis",
+   "mesenteriale-ischemie-arterieel"
+  ],
+  "maskers": [],
+  "bron": "H2 › Perforatie",
+  "teControleren": false
+ },
+ {
+  "id": "img-tk2-p042",
+  "bestand": "TK2_p042.jpg",
+  "modaliteit": "endoscopie",
+  "fiche": "ulcusbloeding",
+  "kenmerk": "spuitende ulcusbloeding (Forrest Ia) en hemostase met clips",
+  "watZieJe": "Schema van een ulcus dat een submucosale arterie aanvreet; endoscopisch een spuitende arteriële bloeding in een ulcus en het plaatsen van een hemoclip op het vat.",
+  "afleiders": [
+   "varicesbloeding",
+   "acute-hemorragische-gastritis",
+   "gave"
+  ],
+  "maskers": [
+   {
+    "x": 0.138,
+    "y": 0.125,
+    "b": 0.05,
+    "h": 0.07,
+    "reden": "label 'Peptic ulcer'"
+   }
+  ],
+  "bron": "H2 › Bloeding",
+  "teControleren": false
+ },
+ {
+  "id": "img-tk2-p043",
+  "bestand": "TK2_p043.jpg",
+  "modaliteit": "rx",
+  "fiche": "ulcusbloeding",
+  "kenmerk": "arteriografie met coiling van de a. gastroduodenalis",
+  "watZieJe": "Angiografie van de a. hepatica communis met coils in de a. gastroduodenalis (omcirkeld): radiologische embolisatie bij een niet endoscopisch te stelpen ulcusbloeding in de bulbus.",
+  "afleiders": [
+   "varicesbloeding",
+   "diverticulaire-bloeding",
+   "angiodysplasie"
+  ],
+  "maskers": [
+   {
+    "x": 0.15,
+    "y": 0.505,
+    "b": 0.165,
+    "h": 0.075,
+    "reden": "label 'Coils'"
+   }
+  ],
+  "bron": "H2 › Bloeding",
+  "teControleren": false
+ },
+ {
+  "id": "img-tk2-p050",
+  "bestand": "TK2_p050.jpg",
+  "modaliteit": "schema",
+  "fiche": "acute-hemorragische-gastritis",
+  "kenmerk": "erosief-hemorragische gastritis",
+  "watZieJe": "Tekening van drie vormen van gastritis: acuut (rood, oedemateus), hypertrofisch (verdikte, kronkelige plooien) en onderaan erosief-hemorragisch (talrijke kleine erosies met bloedinkjes).",
+  "afleiders": [
+   "h-pylori-gastritis",
+   "auto-immuun-gastritis",
+   "chemische-gastritis"
+  ],
+  "maskers": [
+   {
+    "x": 0.085,
+    "y": 0.09,
+    "b": 0.165,
+    "h": 0.04,
+    "reden": "label 'Acute gastritis (gastroscopic view)'"
+   },
+   {
+    "x": 0.5,
+    "y": 0.34,
+    "b": 0.12,
+    "h": 0.045,
+    "reden": "label 'Hypertrophic gastritis'"
+   },
+   {
+    "x": 0.74,
+    "y": 0.58,
+    "b": 0.15,
+    "h": 0.07,
+    "reden": "label 'Erosive (hemorrhagic) gastritis'"
+   }
+  ],
+  "bron": "H2 › Gastritis: een overgebruikte term",
+  "teControleren": false
+ },
+ {
+  "id": "img-tk2-p056",
+  "bestand": "TK2_p056.jpg",
+  "modaliteit": "histologie",
+  "fiche": "auto-immuun-gastritis",
+  "kenmerk": "chronische atrofische gastritis met intestinale metaplasie",
+  "watZieJe": "Maagbiopt met minder klieren en meer ontstekingsinfiltraat (A) en intestinale metaplasie met villeus oppervlak en slijmbekercellen (B); endoscopisch een bleek slijmvlies zonder plooien met zichtbare vaten.",
+  "afleiders": [
+   "chemische-gastritis",
+   "acute-hemorragische-gastritis",
+   "malt-lymfoom"
+  ],
+  "maskers": [
+   {
+    "x": 0.305,
+    "y": 0.08,
+    "b": 0.365,
+    "h": 0.165,
+    "reden": "tekst 'Chronic atrophic gastritis characterized by ...'"
+   },
+   {
+    "x": 0.365,
+    "y": 0.705,
+    "b": 0.335,
+    "h": 0.16,
+    "reden": "tekst 'Atrophy is accompanied by intestinal metaplasia ...'"
+   }
+  ],
+  "bron": "H2 › Chronische gastritis",
+  "teControleren": true
+ },
+ {
+  "id": "img-tk2-p059",
+  "bestand": "TK2_p059.jpg",
+  "modaliteit": "histologie",
+  "fiche": "h-pylori-gastritis",
+  "kenmerk": "chronisch actieve gastritis die na eradicatie regresseert",
+  "watZieJe": "Antrumbiopt: links een dens ontstekingsinfiltraat in de lamina propria (H. pylori-gastritis), rechts na eradicatie een geregresseerd infiltraat met herstelde architectuur.",
+  "afleiders": [
+   "auto-immuun-gastritis",
+   "chemische-gastritis",
+   "malt-lymfoom"
+  ],
+  "maskers": [],
+  "bron": "H2 › Chronische gastritis",
+  "teControleren": false
+ },
+ {
+  "id": "img-tk2-p060",
+  "bestand": "TK2_p060.jpg",
+  "modaliteit": "endoscopie",
+  "fiche": "chemische-gastritis",
+  "kenmerk": "galreflux in de maagrest na Billroth II",
+  "watZieJe": "Schema van een Billroth II-gastrectomie (maagrest op een jejunumlus, met de duodenumstomp blind gesloten) en endoscopisch geel-groene gal in de rode, geïrriteerde maagrest.",
+  "afleiders": [
+   "h-pylori-gastritis",
+   "auto-immuun-gastritis",
+   "acute-hemorragische-gastritis"
+  ],
+  "maskers": [
+   {
+    "x": 0.405,
+    "y": 0.1,
+    "b": 0.135,
+    "h": 0.14,
+    "reden": "label 'Billroth II Gastro-jejunostomy'"
+   }
+  ],
+  "bron": "H2 › Chronische gastritis",
+  "teControleren": false
+ },
+ {
+  "id": "img-tk3-p017",
+  "bestand": "TK3_p017.jpg",
+  "modaliteit": "klinisch",
+  "fiche": "coeliakie",
+  "kenmerk": "dermatitis herpetiformis",
+  "watZieJe": "Huid met gegroepeerde, jeukende papulovesikels en korstjes op een rode basis, symmetrisch op de strekzijde: dermatitis herpetiformis, de huidvorm van glutengevoeligheid.",
+  "afleiders": [
+   "whipple",
+   "crohn",
+   "ncgs"
+  ],
+  "maskers": [],
+  "bron": "H4 › Klinisch beeld",
+  "teControleren": false
+ },
+ {
+  "id": "img-tk3-p019",
+  "bestand": "TK3_p019.jpg",
+  "modaliteit": "histologie",
+  "fiche": "coeliakie",
+  "kenmerk": "villusatrofie met crypthyperplasie",
+  "watZieJe": "Dunnedarmbiopt: links normale, lange villi; rechts afgeplatte villi met verlengde crypten en meer lymfocyten in het epitheel en de lamina propria.",
+  "afleiders": [
+   "whipple",
+   "giardiasis",
+   "lactose-intolerantie"
+  ],
+  "maskers": [],
+  "bron": "H4 › Diagnose",
+  "teControleren": false
+ },
+ {
+  "id": "img-tk3-p031",
+  "bestand": "TK3_p031.jpg",
+  "modaliteit": "histologie",
+  "fiche": "whipple",
+  "kenmerk": "lamina propria vol PAS-positieve schuimige macrofagen",
+  "watZieJe": "Dunnedarmbiopt (PAS-kleuring) met verbrede, afgeplatte villi waarvan de lamina propria opgevuld is met fel roze, PAS-positieve macrofagen.",
+  "afleiders": [
+   "coeliakie",
+   "giardiasis",
+   "crohn"
+  ],
+  "maskers": [
+   {
+    "x": 0.67,
+    "y": 0.36,
+    "b": 0.26,
+    "h": 0.07,
+    "reden": "label 'PAS positive macrophage'"
+   }
+  ],
+  "bron": "H4 › Ziekte van Whipple",
+  "teControleren": false
+ },
+ {
+  "id": "img-tk3-p047",
+  "bestand": "TK3_p047.jpg",
+  "modaliteit": "ct",
+  "fiche": "dunnedarmobstructie-adhesies",
+  "kenmerk": "uitgezette, met vocht gevulde dunnedarmlissen bij mechanische obstructie",
+  "watZieJe": "RX met verwijde dunnedarmlissen met plooien over de hele breedte (pijlen), CT met uitgezette, met vocht gevulde dunnedarmlissen; schema's van de oorzaken: hernia, adhesie (streng), invaginatie en volvulus.",
+  "afleiders": [
+   "paralytische-ileus",
+   "sigmoidvolvulus",
+   "ogilvie"
+  ],
+  "maskers": [
+   {
+    "x": 0.58,
+    "y": 0.345,
+    "b": 0.17,
+    "h": 0.05,
+    "reden": "tekst 'Dilated fluid filled small bowel loops'"
+   },
+   {
+    "x": 0.405,
+    "y": 0.505,
+    "b": 0.595,
+    "h": 0.07,
+    "reden": "labels 'Herniation / Adhesions / Intussusception / Volvulus'"
+   },
+   {
+    "x": 0.255,
+    "y": 0.425,
+    "b": 0.075,
+    "h": 0.07,
+    "reden": "label 'Umbilical'"
+   },
+   {
+    "x": 0.235,
+    "y": 0.665,
+    "b": 0.07,
+    "h": 0.065,
+    "reden": "label 'Inguinal'"
+   }
+  ],
+  "bron": "H4 › Obstructie en ileus",
+  "teControleren": true
+ },
+ {
+  "id": "img-tk3-p060",
+  "bestand": "TK3_p060.jpg",
+  "modaliteit": "echo",
+  "fiche": "invaginatie-kind",
+  "kenmerk": "target sign (donut) op echo",
+  "watZieJe": "Schema van een darmsegment dat in het distale segment schuift; echo met concentrische ringen (target sign); een huilend kind met koliekpijn.",
+  "afleiders": [
+   "meckel",
+   "malrotatie-midgutvolvulus",
+   "acute-appendicitis"
+  ],
+  "maskers": [
+   {
+    "x": 0.095,
+    "y": 0,
+    "b": 0.225,
+    "h": 0.065,
+    "reden": "titel 'Intussusception'"
+   },
+   {
+    "x": 0.755,
+    "y": 0.81,
+    "b": 0.245,
+    "h": 0.09,
+    "reden": "tekst 'Intussusception' op de foto"
+   }
+  ],
+  "bron": "H4 › Invaginatie",
+  "teControleren": false
+ },
+ {
+  "id": "img-tk3-p064",
+  "bestand": "TK3_p064.jpg",
+  "modaliteit": "rx",
+  "fiche": "sigmoidvolvulus",
+  "kenmerk": "vogelbek bij contrastlavement en sterk uitgezette lus",
+  "watZieJe": "Contrastlavement waarbij het contrast spits stopt op de draaiing (vogelbek, pijl); buikoverzicht met een enorm uitgezette, omgekeerd U-vormige colonlus die het hele abdomen vult.",
+  "afleiders": [
+   "caecumvolvulus",
+   "ogilvie",
+   "toxisch-megacolon"
+  ],
+  "maskers": [],
+  "bron": "H4 › Volvulus",
+  "teControleren": false
+ },
+ {
+  "id": "img-tk3-p070-a",
+  "bestand": "TK3_p070.jpg",
+  "modaliteit": "histologie",
+  "fiche": "collagene-colitis",
+  "kenmerk": "verdikte subepitheliale collageenband",
+  "watZieJe": "Linker beeld: colonbiopt met normale cryptarchitectuur en onder het oppervlakte-epitheel een verdikte roze band van collageen.",
+  "afleiders": [
+   "lymfocytaire-colitis",
+   "colitis-ulcerosa",
+   "ischemische-colitis"
+  ],
+  "maskers": [],
+  "bron": "H4 › Microscopische colitis",
+  "teControleren": false
+ },
+ {
+  "id": "img-tk3-p070-b",
+  "bestand": "TK3_p070.jpg",
+  "modaliteit": "histologie",
+  "fiche": "lymfocytaire-colitis",
+  "kenmerk": "meer intra-epitheliale lymfocyten zonder collageenband",
+  "watZieJe": "Rechter beeld: colonbiopt met behouden crypten en een oppervlakte-epitheel dat vol lymfocyten zit, met een ontstoken lamina propria maar zonder verdikte collageenband.",
+  "afleiders": [
+   "collagene-colitis",
+   "colitis-ulcerosa",
+   "cmv-colitis"
+  ],
+  "maskers": [],
+  "bron": "H4 › Microscopische colitis",
+  "teControleren": false
+ },
+ {
+  "id": "img-tk3-p074",
+  "bestand": "TK3_p074.jpg",
+  "modaliteit": "schema",
+  "fiche": "diverticulitis",
+  "kenmerk": "Hinchey: pericolisch/bekkenabces, purulente en fecale peritonitis",
+  "watZieJe": "Schema van gecompliceerde diverticulitis van het sigmoïd: een abces naast de darm of in het bekken, en bij IV een perforatie met lekkage van feces in de vrije buikholte.",
+  "afleiders": [
+   "coloncarcinoom",
+   "diverticulaire-fistel",
+   "scad"
+  ],
+  "maskers": [
+   {
+    "x": 0.6,
+    "y": 0.62,
+    "b": 0.11,
+    "h": 0.05,
+    "reden": "label 'Feces'"
+   }
+  ],
+  "bron": "H4 › Diverticulitis: een \"linkszijdige appendicitis\"",
+  "teControleren": false
+ },
+ {
+  "id": "img-tk4-p028",
+  "bestand": "TK4_p028.jpg",
+  "modaliteit": "nucleair",
+  "fiche": "functionele-dyspepsie",
+  "kenmerk": "drie mechanismen: gestoorde accommodatie, vertraagde lediging, viscerale overgevoeligheid",
+  "watZieJe": "Barostatbeelden van een fundus die niet ontspant (gestoorde accommodatie: vroege verzadiging, gewichtsverlies), scintigrafie met vertraagde maaglediging (postprandiale volheid, misselijkheid) en een schema van een overgevoelige maag (epigastrische pijn).",
+  "afleiders": [
+   "h-pylori-gastritis",
+   "maagulcus",
+   "ibs"
+  ],
+  "maskers": [],
+  "bron": "H5 › Functionele dyspepsie: de pathofysiologie",
+  "teControleren": true
+ },
+ {
+  "id": "img-tk4-p063",
+  "bestand": "TK4_p063.jpg",
+  "modaliteit": "schema",
+  "fiche": "ibs",
+  "kenmerk": "Bristol Stool Scale gekoppeld aan colontransit",
+  "watZieJe": "De zeven types van de Bristol Stool Scale, van harde losse keutels (type 1) tot waterige stoelgang (type 7), met links een pijl voor de colontransit: trage transit bij type 1–2, snelle transit bij type 6–7.",
+  "afleiders": [
+   "functionele-constipatie",
+   "functionele-diarree"
+  ],
+  "maskers": [
+   {
+    "x": 0.04,
+    "y": 0.025,
+    "b": 0.24,
+    "h": 0.1,
+    "reden": "label 'Slower'"
+   },
+   {
+    "x": 0,
+    "y": 0.445,
+    "b": 0.225,
+    "h": 0.1,
+    "reden": "label 'Transit'"
+   },
+   {
+    "x": 0.055,
+    "y": 0.855,
+    "b": 0.215,
+    "h": 0.1,
+    "reden": "label 'Faster'"
+   }
+  ],
+  "bron": "H5 › Definitie en subtypes",
+  "teControleren": false
+ },
+ {
+  "id": "img-tkk1-p007",
+  "bestand": "TKK1_p007.jpg",
+  "modaliteit": "schema",
+  "fiche": "acnes",
+  "kenmerk": "beknelde cutane tak van een intercostaalzenuw door de rectusschede",
+  "watZieJe": "Schema van de voorste cutane takken van T8 tot T12 die door de m. rectus abdominis en zijn schede naar de huid lopen; rechts een zenuw-vaatbundel die door een fibreuze ring in de rectusschede wordt afgekneld.",
+  "afleiders": [
+   "rectushematoom",
+   "hernia-spiegel",
+   "psoascontractuur"
+  ],
+  "maskers": [
+   {
+    "x": 0.275,
+    "y": 0.775,
+    "b": 0.13,
+    "h": 0.125,
+    "reden": "label 'Anterior Cutaneous Abdominal Branches of Intercostal Nerves'"
+   }
+  ],
+  "bron": "H5 › ACNES (abdominal cutaneous nerve entrapment syndrome)",
+  "teControleren": false
+ },
+ {
+  "id": "img-tkk1-p012",
+  "bestand": "TKK1_p012.jpg",
+  "modaliteit": "schema",
+  "fiche": "psoascontractuur",
+  "kenmerk": "Thomas-test: verkorte psoas tilt het gestrekte been op",
+  "watZieJe": "Schema van een verkorte psoas met lumbale hyperlordose; Thomas-test: de knie wordt naar de borst getrokken en het andere been komt van de tafel als de psoas verkort is.",
+  "afleiders": [
+   "acnes",
+   "rectushematoom",
+   "acute-appendicitis"
+  ],
+  "maskers": [
+   {
+    "x": 0.005,
+    "y": 0.51,
+    "b": 0.095,
+    "h": 0.21,
+    "reden": "label 'Normal Psoas Muscle'"
+   },
+   {
+    "x": 0.195,
+    "y": 0.53,
+    "b": 0.13,
+    "h": 0.21,
+    "reden": "label 'Shortened Psoas Muscle'"
+   }
+  ],
+  "bron": "H5 › Psoascontractuur",
+  "teControleren": false
+ },
+ {
+  "id": "img-tkk2-p036",
+  "bestand": "TKK2_p036.jpg",
+  "modaliteit": "endoscopie",
+  "fiche": "maagcarcinoom",
+  "kenmerk": "bourgeonnerende (exofytische) antrumtumor",
+  "watZieJe": "Endoscopie van het antrum met een onregelmatige, knobbelige, exofytisch groeiende massa vóór de pylorus.",
+  "afleiders": [
+   "maagadenoom",
+   "gist",
+   "hyperplastische-maagpoliep"
+  ],
+  "maskers": [],
+  "bron": "H2 › De casussen",
+  "teControleren": false
+ },
+ {
+  "id": "img-tkk3-p007",
+  "bestand": "TKK3_p007.jpg",
+  "modaliteit": "rx",
+  "fiche": "zenker",
+  "kenmerk": "contrastgevulde uitstulping achteraan in de hals",
+  "watZieJe": "Slikfoto met een met contrast gevulde zak hoog in de slokdarm; schema van een pulsiedivertikel dat achteraan, boven de m. cricopharyngeus, door een zwakke plek in de spierlaag uitstulpt.",
+  "afleiders": [
+   "achalasie",
+   "extrinsieke-compressie-slokdarm",
+   "slokdarm-pcc"
+  ],
+  "maskers": [
+   {
+    "x": 0.66,
+    "y": 0.555,
+    "b": 0.16,
+    "h": 0.06,
+    "reden": "label 'zenker divertikel'"
+   }
+  ],
+  "bron": "H1 › Divertikel van Zenker",
+  "teControleren": false
+ },
+ {
+  "id": "img-tkk3-p031",
+  "bestand": "TKK3_p031.jpg",
+  "modaliteit": "endoscopie",
+  "fiche": "candida-oesofagitis",
+  "kenmerk": "witte plaques op het slijmvlies; ruw, 'vlokkig' contrastbeeld",
+  "watZieJe": "Slikfoto met een onregelmatige, gerafelde slokdarmwand door talrijke plaques; endoscopisch talrijke witte tot gele, aanklevende plaques op een rood slijmvlies.",
+  "afleiders": [
+   "eoe",
+   "virale-oesofagitis",
+   "slokdarm-pcc"
+  ],
+  "maskers": [],
+  "bron": "H1 › Infecties en ontstekingen",
+  "teControleren": false
+ },
+ {
+  "id": "img-tkk3-p057",
+  "bestand": "TKK3_p057.jpg",
+  "modaliteit": "rx",
+  "fiche": "schatzki-ring",
+  "kenmerk": "dunne, scherpe insnoering distaal met een kleine hiatushernia eronder",
+  "watZieJe": "Slikfoto: een dunne, symmetrische, scherpe insnoering in de distale slokdarm boven een kleine hiatushernia.",
+  "afleiders": [
+   "peptische-strictuur",
+   "achalasie",
+   "eoe"
+  ],
+  "maskers": [],
+  "bron": "H1 › Het dysfagie-algoritme: zo denk je in de praktijk",
+  "teControleren": false
+ },
+ {
+  "id": "img-tkkc-p023",
+  "bestand": "TKKC_p023.jpg",
+  "modaliteit": "schema",
+  "fiche": "dyssynergie",
+  "kenmerk": "bij persen stijgt de anale druk in plaats van te dalen",
+  "watZieJe": "Rectoanale drukcurves bij persen: normaal stijgt de rectale druk en daalt de anale druk; bij de afwijkende profielen ontspant de sfincter niet (de anale druk stijgt of blijft gelijk) of is de rectale persdruk te laag.",
+  "afleiders": [
+   "slow-transit-constipatie",
+   "rectocele",
+   "hirschsprung"
+  ],
+  "maskers": [
+   {
+    "x": 0.31,
+    "y": 0.43,
+    "b": 0.165,
+    "h": 0.08,
+    "reden": "label 'Dyssynergic Type I'"
+   },
+   {
+    "x": 0.555,
+    "y": 0.43,
+    "b": 0.165,
+    "h": 0.08,
+    "reden": "label 'Dyssynergic Type II'"
+   },
+   {
+    "x": 0.8,
+    "y": 0.43,
+    "b": 0.15,
+    "h": 0.08,
+    "reden": "label 'Inadequate expulsion'"
+   }
+  ],
+  "bron": "H5 › Dyssynergie: wanneer de poort niet opengaat",
+  "teControleren": false
+ },
+ {
+  "id": "img-tkkc-p063",
+  "bestand": "TKKC_p063.jpg",
+  "modaliteit": "rx",
+  "fiche": "rectocele",
+  "kenmerk": "uitstulping van de rectumvoorwand bij persen (defecografie)",
+  "watZieJe": "Defecografie in rust, bij knijpen, persen en defecatie: bij persen puilt de voorwand van het rectum naar voor uit (pijl) en blijft er contrast in de uitstulping achter.",
+  "afleiders": [
+   "interne-rectumprolaps",
+   "descending-perineum",
+   "dyssynergie"
+  ],
+  "maskers": [],
+  "bron": "H5 › Dyssynergie: wanneer de poort niet opengaat",
+  "teControleren": true
+ },
+ {
+  "id": "img-tkkd-p026",
+  "bestand": "TKKD_p026.jpg",
+  "modaliteit": "endoscopie",
+  "fiche": "c-difficile",
+  "kenmerk": "pseudomembranen: gele-witte plaques op het colonslijmvlies",
+  "watZieJe": "Colonoscopie met verspreide, licht verheven gele-witte plaques (links) die tot confluerende, gele pseudomembranen samenvloeien (rechts).",
+  "afleiders": [
+   "colitis-ulcerosa",
+   "cmv-colitis",
+   "ischemische-colitis"
+  ],
+  "maskers": [],
+  "bron": "H4 › Clostridioides difficile",
+  "teControleren": false
+ },
+ {
+  "id": "img-to1-p002",
+  "bestand": "TO1_p002.jpg",
+  "modaliteit": "schema",
+  "fiche": "cholecystolithiase",
+  "kenmerk": "stenen in galblaas, ductus cysticus en choledochus",
+  "watZieJe": "Schema van de galblaas en galwegen met stenen in de galblaas, in de ductus cysticus, in de ductus choledochus en ingeklemd ter hoogte van de papil.",
+  "afleiders": [
+   "galblaaspoliep",
+   "adenomyomatose",
+   "galblaascarcinoom"
+  ],
+  "maskers": [
+   {
+    "x": 0.095,
+    "y": 0.38,
+    "b": 0.2,
+    "h": 0.055,
+    "reden": "label 'Gallstones'"
+   }
+  ],
+  "bron": "H21 › Anatomie",
+  "teControleren": true
+ },
+ {
+  "id": "img-to1-p006",
+  "bestand": "TO1_p006.jpg",
+  "modaliteit": "echo",
+  "fiche": "cholecystolithiase",
+  "kenmerk": "echogene reflectie met akoestische schaduw in de galblaas",
+  "watZieJe": "Echo van een met gal gevulde (zwarte) galblaas met onderaan echogene structuren met een slagschaduw erachter.",
+  "afleiders": [
+   "galblaaspoliep",
+   "adenomyomatose",
+   "acute-cholecystitis"
+  ],
+  "maskers": [],
+  "bron": "H21 › Galstenen (cholecystolithiase)",
+  "teControleren": true
+ },
+ {
+  "id": "img-to1-p027",
+  "bestand": "TO1_p027.jpg",
+  "modaliteit": "mri",
+  "fiche": "mirizzi",
+  "kenmerk": "steen in de hals van de galblaas drukt de choledochus dicht",
+  "watZieJe": "MRCP met een steen in de galblaashals of ductus cysticus die de ductus hepaticus communis van buitenaf vernauwt met verwijde intrahepatische galwegen, en schema's van de types I tot V (van uitwendige druk tot fistel naar de galweg of darm).",
+  "afleiders": [
+   "choledocholithiase",
+   "perihilair-cholangiocarcinoom",
+   "galblaascarcinoom"
+  ],
+  "maskers": [
+   {
+    "x": 0,
+    "y": 0.7,
+    "b": 0.335,
+    "h": 0.3,
+    "reden": "onderschrift 'Type I No fistula / Type II With fistula'"
+   },
+   {
+    "x": 0.37,
+    "y": 0.75,
+    "b": 0.22,
+    "h": 0.1,
+    "reden": "titel 'Csendes Classification'"
+   }
+  ],
+  "bron": "H21 › Zeldzame verwikkelingen",
+  "teControleren": false
+ },
+ {
+  "id": "img-to1-p028",
+  "bestand": "TO1_p028.jpg",
+  "modaliteit": "ct",
+  "fiche": "galsteenileus",
+  "kenmerk": "pneumobilie, dunnedarmobstructie en ectopische steen (triade van Rigler)",
+  "watZieJe": "RX met uitgezette dunnedarmlissen; echo van de galblaas; CT met lucht in de galwegen (pneumobilie) en in het bekken een steen in een uitgezette dunnedarmlis.",
+  "afleiders": [
+   "dunnedarmobstructie-adhesies",
+   "acute-cholecystitis",
+   "invaginatie-volwassene"
+  ],
+  "maskers": [],
+  "bron": "H21 › Zeldzame verwikkelingen",
+  "teControleren": false
+ },
+ {
+  "id": "img-to2-p007",
+  "bestand": "TO2_p007.jpg",
+  "modaliteit": "schema",
+  "fiche": "slokdarm-pcc",
+  "kenmerk": "reconstructies na oesofagectomie: buismaag, jejunuminterpositie en coloninterpositie",
+  "watZieJe": "Bovenaan drie endoscopische beelden. Onderaan schema's van de reconstructie na oesofagectomie: (A) de maag wordt een buismaag door de kleine curvatuur te reseceren, zodat de grote curvatuur de buis vormt; (C) een vrije jejunumlis; (B, D) een colonsegment als conduit.",
+  "afleiders": [],
+  "maskers": [
+   {
+    "x": 0.33,
+    "y": 0.475,
+    "b": 0.125,
+    "h": 0.08,
+    "reden": "label 'Gastric tube (shaped)'"
+   },
+   {
+    "x": 0.685,
+    "y": 0.495,
+    "b": 0.17,
+    "h": 0.05,
+    "reden": "label 'Jejunal flap'"
+   },
+   {
+    "x": 0.165,
+    "y": 0.785,
+    "b": 0.12,
+    "h": 0.07,
+    "reden": "label 'Colon conduit'"
+   }
+  ],
+  "bron": "H3 › Slokdarmkanker › Behandeling",
+  "teControleren": false
+ },
+ {
+  "id": "img-to2-p013",
+  "bestand": "TO2_p013.jpg",
+  "modaliteit": "schema",
+  "fiche": "goj-tumor",
+  "kenmerk": "Siewert I–III naargelang de ligging t.o.v. de cardia",
+  "watZieJe": "Schema van de gastro-oesofageale overgang met drie zones: 1–5 cm boven, 1 cm boven tot 2 cm onder, en 2–5 cm onder de overgang (Siewert I, II, III), met rechts de uitgebreidheid van de resectie per type.",
+  "afleiders": [
+   "barrett",
+   "hiatushernia",
+   "gist"
+  ],
+  "maskers": [
+   {
+    "x": 0.44,
+    "y": 0,
+    "b": 0.56,
+    "h": 0.065,
+    "reden": "titel 'Definition and extent of resection for type I, II, and III adenocarcinoma of esophagogastric junction'"
+   },
+   {
+    "x": 0.05,
+    "y": 0.32,
+    "b": 0.095,
+    "h": 0.27,
+    "reden": "labels 'Type 1', 'Type 2', 'Type 3'"
+   },
+   {
+    "x": 0.635,
+    "y": 0.125,
+    "b": 0.07,
+    "h": 0.04,
+    "reden": "label 'Type I'"
+   },
+   {
+    "x": 0.475,
+    "y": 0.615,
+    "b": 0.07,
+    "h": 0.045,
+    "reden": "label 'Type II'"
+   },
+   {
+    "x": 0.885,
+    "y": 0.615,
+    "b": 0.08,
+    "h": 0.045,
+    "reden": "label 'Type III'"
+   }
+  ],
+  "bron": "H3 › Tumoren van de gastro-oesofageale junctie (GOJ)",
+  "teControleren": true
+ },
+ {
+  "id": "img-to2-p021",
+  "bestand": "TO2_p021.jpg",
+  "modaliteit": "schema",
+  "fiche": "maagcarcinoom",
+  "kenmerk": "Borrmann: polypoïd, fungerend, ulcererend, infiltrerend",
+  "watZieJe": "Schema van vier groeiwijzen van een tumor in de maagwand: polypoïd, schotelvormig met opgeworpen rand, ulcererend met infiltratie, en vlak diffuus infiltrerend.",
+  "afleiders": [
+   "gist",
+   "maagadenoom",
+   "malt-lymfoom"
+  ],
+  "maskers": [
+   {
+    "x": 0.03,
+    "y": 0,
+    "b": 0.97,
+    "h": 0.25,
+    "reden": "namen 'POLYPOID', 'FUNGATING', 'ULCERATED', 'FLAT / INFILTRATING'"
+   }
+  ],
+  "bron": "H3 › Diagnose, classificatie en staging",
+  "teControleren": false
+ },
+ {
+  "id": "img-to2-p026",
+  "bestand": "TO2_p026.jpg",
+  "modaliteit": "histologie",
+  "fiche": "gist",
+  "kenmerk": "submucosale tumor met centrale ulceratie; spoelcellen, c-kit positief",
+  "watZieJe": "Endoscopisch een ronde, door intact slijmvlies bedekte submucosale zwelling met een centraal putje (nidus); histologisch spoelvormige cellen in bundels en een sterk bruine c-kit-(CD117)kleuring.",
+  "afleiders": [
+   "leiomyoom-slokdarm",
+   "maagcarcinoom",
+   "malt-lymfoom"
+  ],
+  "maskers": [
+   {
+    "x": 0.56,
+    "y": 0.95,
+    "b": 0.44,
+    "h": 0.05,
+    "reden": "onderschrift 'C-kit IHC staining'"
+   }
+  ],
+  "bron": "H3 › GIST (gastro-intestinale stromale tumor)",
+  "teControleren": false
+ },
+ {
+  "id": "img-to3-p003",
+  "bestand": "TO3_p003.jpg",
+  "modaliteit": "schema",
+  "fiche": "",
+  "kenmerk": "segmentindeling van de lever volgens Couinaud",
+  "watZieJe": "Vooraanzicht van de lever met de acht segmenten van Couinaud. De drie vv. hepaticae (rechts, midden, links) lopen naar de v. cava inferior en verdelen de lever in vier sectoren (rechts posterieur, rechts anterieur, links mediaal, links lateraal); de portale pedikel (v. porta, a. hepatica, galweg) loopt horizontaal en verdeelt in boven- en ondersegmenten.",
+  "afleiders": [],
+  "maskers": [
+   {
+    "x": 0.07,
+    "y": 0.105,
+    "b": 0.25,
+    "h": 0.05,
+    "reden": "label 'Right Hepatic Vein'"
+   },
+   {
+    "x": 0.515,
+    "y": 0.065,
+    "b": 0.24,
+    "h": 0.05,
+    "reden": "label 'Middle Hepatic Vein'"
+   },
+   {
+    "x": 0.615,
+    "y": 0.13,
+    "b": 0.19,
+    "h": 0.045,
+    "reden": "label 'Left Hepatic Vein'"
+   },
+   {
+    "x": 0.695,
+    "y": 0.7,
+    "b": 0.15,
+    "h": 0.045,
+    "reden": "label 'Portal Vein'"
+   },
+   {
+    "x": 0.815,
+    "y": 0.225,
+    "b": 0.045,
+    "h": 0.055,
+    "reden": "segment 2"
+   },
+   {
+    "x": 0.855,
+    "y": 0.45,
+    "b": 0.045,
+    "h": 0.05,
+    "reden": "segment 3"
+   },
+   {
+    "x": 0.655,
+    "y": 0.555,
+    "b": 0.05,
+    "h": 0.055,
+    "reden": "segment 4"
+   },
+   {
+    "x": 0.355,
+    "y": 0.655,
+    "b": 0.05,
+    "h": 0.055,
+    "reden": "segment 5"
+   },
+   {
+    "x": 0.12,
+    "y": 0.73,
+    "b": 0.05,
+    "h": 0.055,
+    "reden": "segment 6"
+   },
+   {
+    "x": 0.055,
+    "y": 0.395,
+    "b": 0.05,
+    "h": 0.055,
+    "reden": "segment 7"
+   },
+   {
+    "x": 0.32,
+    "y": 0.29,
+    "b": 0.05,
+    "h": 0.055,
+    "reden": "segment 8"
+   },
+   {
+    "x": 0.495,
+    "y": 0.37,
+    "b": 0.045,
+    "h": 0.05,
+    "reden": "segment 1"
+   }
+  ],
+  "bron": "H23 › Algemene principes",
+  "teControleren": false
+ }
+]
