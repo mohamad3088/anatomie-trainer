@@ -2,6 +2,7 @@ import type { VideoVerwijzing } from '../components/VideoUitleg'
 import NEFRO from './nefro/inhoud/videos.json'
 import ADEM from './adem/inhoud/videos.json'
 import EPI from './epidemiologie/inhoud/videos.json'
+import ZORG from './zorgtraject/inhoud/videos.json'
 
 /**
  * YouTube-uitleg per sectie van de samenvattingen (sleutel = sectie-id, uniek over alle vakken) en per begrip.
@@ -482,6 +483,8 @@ Object.assign(VIDEOS, NEFRO)
 Object.assign(VIDEOS, ADEM)
 // Epidemiologie: uit scripts/epi/import.mjs (sectie-id's beginnen met "ep")
 Object.assign(VIDEOS, EPI)
+// Heelkundig zorgtraject: uit scripts/zorg/import.mjs (sectie-id's beginnen met "zt"; nu nog leeg)
+Object.assign(VIDEOS, ZORG)
 
 /** Begrippen waarbij een video past; de eerste regel die past wint (max. 2 video's per begrip). */
 const BEGRIP_REGELS: [RegExp, VideoVerwijzing[]][] = [

@@ -2,17 +2,17 @@
 import {
   Activity, Archive, ArrowRight, Bean, BicepsFlexed, Bone, BookOpen, Brain, Calculator, CalendarDays, ChartColumn, ChartLine, ChartPie,
   ChartSpline, Check, ChevronRight, ChevronsUpDown, CirclePlay, ClipboardCheck, Dna, Ellipsis, Eye, Flag, FlaskConical, GitFork, Globe,
-  GraduationCap, Grid3x3, Highlighter, History, House, Info, Layers, Lightbulb, ListTree, Lock, Map as Kaart, MessageSquareText, Microscope, Moon, Network,
-  Newspaper, Pencil, PenLine, Ribbon, Route, Scale, ScanSearch, Search, Settings, Shuffle, SlidersHorizontal, Star, Sun, Table2, Target,
-  TestTubes, Timer, TriangleAlert, Wind, Workflow, X,
+  GraduationCap, Grid3x3, HeartPulse, Highlighter, History, Hospital, House, Info, Layers, Lightbulb, ListTree, Lock, Map as Kaart, MessageSquareText, Microscope, Moon, Network,
+  Newspaper, Pencil, PenLine, Ribbon, Route, Scale, ScanSearch, Search, Settings, Shuffle, SlidersHorizontal, Soup, Star, Stethoscope, Sun, Table2, Target,
+  TestTubes, Timer, TriangleAlert, Wind, Workflow, X, ChevronUp, ChevronDown, GripVertical, Pill,
 } from "lucide-react";
 
 const ICONEN = {
   Activity, Archive, ArrowRight, Bean, BicepsFlexed, Bone, BookOpen, Brain, Calculator, CalendarDays, ChartColumn, ChartLine, ChartPie,
   ChartSpline, Check, ChevronRight, ChevronsUpDown, CirclePlay, ClipboardCheck, Dna, Ellipsis, Eye, Flag, FlaskConical, GitFork, Globe,
-  GraduationCap, Grid3x3, Highlighter, History, House, Info, Layers, Lightbulb, ListTree, Lock, Kaart, MessageSquareText, Microscope, Moon, Network,
-  Newspaper, Pencil, PenLine, Ribbon, Route, Scale, ScanSearch, Search, Settings, Shuffle, SlidersHorizontal, Star, Sun, Table2, Target,
-  TestTubes, Timer, TriangleAlert, Wind, Workflow, X,
+  GraduationCap, Grid3x3, HeartPulse, Highlighter, History, Hospital, House, Info, Layers, Lightbulb, ListTree, Lock, Kaart, MessageSquareText, Microscope, Moon, Network,
+  Newspaper, Pencil, PenLine, Ribbon, Route, Scale, ScanSearch, Search, Settings, Shuffle, SlidersHorizontal, Soup, Star, Stethoscope, Sun, Table2, Target,
+  TestTubes, Timer, TriangleAlert, Wind, Workflow, X, ChevronUp, ChevronDown, GripVertical, Pill,
 } as const;
 
 export type IcoonNaam = keyof typeof ICONEN;

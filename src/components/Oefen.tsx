@@ -43,7 +43,7 @@ export function OnderwerpKiezer({ onderwerpen, gekozen, kies, alles, eenheid = "
         {ids ? (
           <span className="mt-auto block w-full pt-2">
             <span className="balk block"><span className="block h-full rounded-full bg-teal-600 dark:bg-teal-500" style={{ width: `${pct}%` }} /></span>
-            <span className="mt-1 flex justify-between text-[11px] text-slate-500 dark:text-slate-400"><span>{n} {eenheid}</span><span>{pct}% gedaan</span></span>
+            <span className="mt-1 flex justify-between text-[11px] text-slate-500 dark:text-slate-400"><span>{n} {n === 1 && eenheid === "vragen" ? "vraag" : eenheid}</span><span>{pct}% gedaan</span></span>
           </span>
         ) : (
           <span className="mt-auto pt-2 text-[11px] text-slate-500 dark:text-slate-400">Alle hoofdstukken door elkaar</span>
