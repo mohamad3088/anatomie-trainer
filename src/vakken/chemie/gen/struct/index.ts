@@ -3,7 +3,8 @@
 // id `ch:gen:<naam>` (nooit hernoemen), hoofdstuk, vaardigheid, sectie, klassieker, maak(rng, moeilijkheid).
 import type { StructGenerator } from './basis'
 import { FASE_GENERATOREN } from './fasen'
+import { AGGREGATIE_GENERATOREN } from './aggregatie'
 
 export type { StructGenerator }
 
-export const GEN_STRUCTUUR: StructGenerator[] = [...FASE_GENERATOREN]
+export const GEN_STRUCTUUR: StructGenerator[] = [...FASE_GENERATOREN, ...AGGREGATIE_GENERATOREN]
