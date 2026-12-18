@@ -5,7 +5,8 @@ import { LECHATELIER_GENERATOREN } from './lechatelier'
 import { THERMO_GENERATOREN } from './thermo'
 import { ZUURBASE_GENERATOREN } from './zuurbase'
 import { OPLOSSINGEN_GENERATOREN } from './oplossingen'
+import { FORMULE_GENERATOREN } from './formules'
 
 export type { Generator } from './basis'
 
-export const GENERATOREN: Generator[] = [...LECHATELIER_GENERATOREN, ...THERMO_GENERATOREN, ...ZUURBASE_GENERATOREN, ...OPLOSSINGEN_GENERATOREN]
+export const GENERATOREN: Generator[] = [...LECHATELIER_GENERATOREN, ...THERMO_GENERATOREN, ...ZUURBASE_GENERATOREN, ...OPLOSSINGEN_GENERATOREN, ...FORMULE_GENERATOREN]
