@@ -46,7 +46,7 @@ const EETGEDRAG = H11('11.8 De neuro-endocriene controle van het eetgedrag')
 const ONTSTEKING = H10('De ontstekingsreactie')
 const ALLERGIE = H10('Allergie (overgevoeligheid)')
 
-export const NETWERKEN: Netwerk[] = [
+const NETWERKEN_RUW: Netwerk[] = [
   {
     id: 'zenuw', titel: 'Zenuwimpuls en synaps', hoofdstuk: 'BT4',
     uitleg: 'Spanningsafhankelijke kanalen maken de actiepotentiaal; aan de synaps beslissen Ca²⁺, neurotransmitter, afbraak en heropname hoe sterk het signaal doorkomt.',
@@ -608,6 +608,8 @@ export const NETWERKEN: Netwerk[] = [
   },
 ]
 
+/** in hoofdstukvolgorde (H4, H6, H7, H8, H9, H10, H11) voor de keuzelijst; id's veranderen niet */
+export const NETWERKEN: Netwerk[] = [...NETWERKEN_RUW].sort((a, b) => Number(a.hoofdstuk.slice(2)) - Number(b.hoofdstuk.slice(2)))
 export const INGREPEN = NETWERKEN.flatMap((n) => n.ingrepen.map((i) => ({ netwerk: n, ingreep: i })))
 export const bronSectie = (b: Bron) => sectieVan(b[0], b[1]) ?? ''
 export const gevolgTekst = (n: Netwerk, g: { k: string; r: Richting }) => `${hoofdletter(n.knopen[g.k].naam)} ${WERKWOORD[g.r]}`
@@ -618,6 +620,8 @@ export type Waarde = { naam: string; r: Richting }
 export type Patroon = {
   id: string; familie: 'schildklier' | 'bijnier' | 'glucose' | 'adem' | 'nier'
   oorzaak: string; bron: Bron; waarden: Waarde[]; waarom: string
+  /** waarden die de oorzaak ook geeft maar die niet gevraagd worden (alleen om geen afleider te kiezen die ook past) */
+  ook?: Waarde[]
   /** alleen als afleider: te weinig waarden om zelf gevraagd te worden */
   alleenAfleider?: boolean
 }
@@ -625,34 +629,40 @@ const v = (naam: string, r: Richting): Waarde => ({ naam, r })
 
 export const PATRONEN: Patroon[] = [
   // schildklier (H6 6.5, negatieve feedback)
-  { id: 'hashimoto', familie: 'schildklier', oorzaak: 'Hypothyreoïdie door de schildklier (bv. Hashimoto)', bron: FEEDBACK, waarden: [v('T4', -1), v('TSH', 1), v('TRH', 1)], waarom: 'De schildklier maakt te weinig T4; de remming valt weg, dus TSH en TRH stijgen.' },
-  { id: 'tsh-tumor', familie: 'schildklier', oorzaak: 'Hyperthyreoïdie door de hypofyse (te veel TSH, bv. een tumor)', bron: FEEDBACK, waarden: [v('T4', 1), v('TSH', 1)], waarom: 'De hypofyse maakt te veel TSH; de schildklier volgt met veel T4.' },
-  { id: 'graves', familie: 'schildklier', oorzaak: 'Ziekte van Graves (antistoffen stimuleren de TSH-receptor)', bron: FEEDBACK, waarden: [v('T4', 1), v('TSH', -1), v('TRH', -1)], waarom: 'Hyperthyreoïdie met laag TSH en TRH door de negatieve feedback.' },
+  { id: 'hashimoto', familie: 'schildklier', oorzaak: 'Ziekte van Hashimoto', bron: FEEDBACK, waarden: [v('T4', -1), v('TSH', 1), v('TRH', 1)], waarom: 'De schildklier maakt te weinig T4; de remming valt weg, dus TSH en TRH stijgen.' },
+  { id: 'tsh-tumor', familie: 'schildklier', oorzaak: 'Hyperthyreoïdie door een hypofysetumor', bron: FEEDBACK, waarden: [v('T4', 1), v('TSH', 1)], waarom: 'De hypofyse maakt te veel TSH; de schildklier volgt met veel T4.' },
+  { id: 'graves', familie: 'schildklier', oorzaak: 'Ziekte van Graves', bron: FEEDBACK, waarden: [v('T4', 1), v('TSH', -1), v('TRH', -1)], waarom: 'Hyperthyreoïdie met laag TSH en TRH door de negatieve feedback.' },
   // bijnier
   { id: 'acth-receptor', familie: 'bijnier', oorzaak: 'Tekort aan ACTH-receptoren in de bijnierschors', bron: FEEDBACK, waarden: [v('cortisol', -1), v('ACTH', 1), v('CRH', 1)], waarom: 'De bijnierschors reageert niet op ACTH: weinig cortisol, de feedback valt weg, CRH en ACTH stijgen.' },
   { id: 'acth-tumor', familie: 'bijnier', oorzaak: 'ACTH-producerende tumor van de adenohypofyse', bron: FEEDBACK, waarden: [v('cortisol', 1), v('ACTH', 1), v('CRH', -1)], waarom: 'De tumor maakt autonoom ACTH (reageert nauwelijks op een CRH-injectie); het hoge cortisol remt CRH.' },
   { id: 'bijniertumor', familie: 'bijnier', oorzaak: 'Cortisolproducerende bijniertumor', bron: FEEDBACK, waarden: [v('cortisol', 1), v('ACTH', -1)], waarom: 'Een cortisolproducerende bijniertumor geeft een laag ACTH.' },
   // bloedglucose
-  { id: 'type1', familie: 'glucose', oorzaak: 'Diabetes type 1 (β-cellen vernietigd)', bron: PANCREAS, waarden: [v('insuline', -1), v('bloedglucose', 1), v('glucose in de urine', 1)], waarom: 'Geen insuline: de glucose blijft hoog en komt in de urine.' },
+  { id: 'type1', familie: 'glucose', oorzaak: 'Diabetes type 1', bron: PANCREAS, waarden: [v('insuline', -1), v('bloedglucose', 1), v('glucose in de urine', 1)], ook: [v('urinevolume', 1)] /* H6: "je plast veel" */, waarom: 'Geen insuline: de glucose blijft hoog en komt in de urine.' },
   { id: 'insuline-overdosis', familie: 'glucose', oorzaak: 'Te veel insuline', bron: PANCREAS, waarden: [v('insuline', 1), v('bloedglucose', -1)], waarom: 'Te veel insuline geeft een sterke daling van de bloedsuiker (hypo).' },
   { id: 'maaltijd', familie: 'glucose', oorzaak: 'Kort na een koolhydraatrijke maaltijd', bron: REGULATIE, waarden: [v('bloedglucose', 1), v('insuline', 1), v('glucagon', -1)], waarom: 'Na de maaltijd stijgt de glucose: insuline ↑ en glucagon ↓.' },
   { id: 'vasten', familie: 'glucose', oorzaak: 'Vasten of inspanning', bron: REGULATIE, waarden: [v('bloedglucose', -1), v('glucagon', 1), v('insuline', -1)], waarom: 'De bloedglucose daalt: glucagon ↑ en insuline ↓.' },
   // ademhaling en bloedgassen
-  { id: 'hypoventilatie', familie: 'adem', oorzaak: 'Hypoventilatie (respiratoire acidose)', bron: PH, waarden: [v('ademfrequentie', -1), v('pCO₂', 1), v('pH', -1)], waarom: 'Te weinig ademen: CO₂ stapelt op, de pH daalt.' },
-  { id: 'hyperventilatie', familie: 'adem', oorzaak: 'Hyperventilatie (respiratoire alkalose)', bron: PH, waarden: [v('ademfrequentie', 1), v('pCO₂', -1), v('pH', 1)], waarom: 'Te veel CO₂ uitgeademd: de PCO₂ daalt en de pH stijgt.' },
-  { id: 'braken', familie: 'adem', oorzaak: 'Langdurig braken (metabole alkalose, gedeeltelijk gecompenseerd)', bron: CO2, waarden: [v('pH', 1), v('HCO₃⁻', 1), v('pCO₂', 1)], waarom: 'Verlies van maagzuur: te veel bicarbonaat. De patiënt ventileert minder om te compenseren, zodat de pCO₂ stijgt.' },
+  { id: 'hypoventilatie', familie: 'adem', oorzaak: 'Hypoventilatie', bron: PH, waarden: [v('ademfrequentie', -1), v('pCO₂', 1), v('pH', -1)], waarom: 'Te weinig ademen: CO₂ stapelt op, de pH daalt.' },
+  { id: 'hyperventilatie', familie: 'adem', oorzaak: 'Hyperventilatie', bron: PH, waarden: [v('ademfrequentie', 1), v('pCO₂', -1), v('pH', 1)], waarom: 'Te veel CO₂ uitgeademd: de PCO₂ daalt en de pH stijgt.' },
+  { id: 'braken', familie: 'adem', oorzaak: 'Langdurig braken', bron: CO2, waarden: [v('pH', 1), v('HCO₃⁻', 1), v('pCO₂', 1)], waarom: 'Verlies van maagzuur: te veel bicarbonaat. De patiënt ventileert minder om te compenseren, zodat de pCO₂ stijgt.' },
   { id: 'co2-lucht', familie: 'adem', oorzaak: 'Enkele minuten lucht met meer CO₂ ingeademd', bron: REGELING, waarden: [v('ademfrequentie', 1), v('HCO₃⁻', 1), v('pH', -1)], waarom: 'Meer CO₂: de chemoreceptoren doen sneller ademen, HCO₃⁻ stijgt en de pH daalt.' },
   { id: 'hoogte', familie: 'adem', oorzaak: 'Sinds enkele uren op grote hoogte', bron: BDR, waarden: [v('arteriële pO₂', -1), v('pCO₂', -1), v('ademfrequentie', 1), v('hartfrequentie', 1), v('hemoglobine', 0)], waarom: 'De lage PO₂ prikkelt de ademhaling (pCO₂ ↓), het hart compenseert, en er was nog geen tijd voor extra rode bloedcellen.' },
   { id: 'bloedverlies', familie: 'adem', oorzaak: 'Acuut bloedverlies', bron: BDR, waarden: [v('hemoglobine', -1)], waarom: 'Bij acuut bloedverlies daalt het hemoglobine.', alleenAfleider: true },
   { id: 'inspanning', familie: 'adem', oorzaak: 'Inspanning', bron: BDR, waarden: [v('arteriële pO₂', 0)], waarom: 'Bij inspanning blijft de arteriële pO₂ normaal.', alleenAfleider: true },
   { id: 'obstructie', familie: 'adem', oorzaak: 'Luchtwegobstructie', bron: BDR, waarden: [v('pCO₂', 1)], waarom: 'Bij een luchtwegobstructie stijgt de pCO₂.', alleenAfleider: true },
   // nier
-  { id: 'adh-tekort', familie: 'nier', oorzaak: 'Tekort aan ADH (diabetes insipidus)', bron: ADH, waarden: [v('urinevolume', 1), v('urineconcentratie', -1), v('bloeddruk', -1)], waarom: 'Zonder ADH: veel verdunde urine, dehydratatie en een zeer lage bloeddruk.' },
-  { id: 'aldo-tekort', familie: 'nier', oorzaak: 'Schade aan de bijnierschors (minder aldosteron)', bron: ANH, waarden: [v('urinevolume', 1), v('K⁺ in het bloed', 1), v('bloeddruk', -1)], waarom: 'Minder Na⁺- en waterreabsorptie (meer urine, lagere bloeddruk) en minder K⁺-uitscheiding.' },
-  { id: 'dehydratie', familie: 'nier', oorzaak: 'Zweten en te weinig drinken (ADH stijgt)', bron: H6('6.4 Functie: homeostase en negatieve feedback'), waarden: [v('ADH', 1), v('urinevolume', -1), v('urineconcentratie', 1)], waarom: 'De hoge osmolariteit doet ADH stijgen: minder, meer geconcentreerde urine.' },
+  { id: 'adh-tekort', familie: 'nier', oorzaak: 'Diabetes insipidus', bron: ADH, waarden: [v('urinevolume', 1), v('urineconcentratie', -1), v('bloeddruk', -1)], waarom: 'Zonder ADH: veel verdunde urine, dehydratatie en een zeer lage bloeddruk.' },
+  { id: 'aldo-tekort', familie: 'nier', oorzaak: 'Schade aan de bijnierschors', bron: ANH, waarden: [v('urinevolume', 1), v('K⁺ in het bloed', 1), v('bloeddruk', -1)], waarom: 'Minder Na⁺- en waterreabsorptie (meer urine, lagere bloeddruk) en minder K⁺-uitscheiding.' },
+  { id: 'dehydratie', familie: 'nier', oorzaak: 'Zweten en te weinig drinken', bron: H6('6.4 Functie: homeostase en negatieve feedback'), waarden: [v('ADH', 1), v('urinevolume', -1), v('urineconcentratie', 1)], waarom: 'De hoge osmolariteit doet ADH stijgen: minder, meer geconcentreerde urine.' },
 ]
 
 /** Twee patronen zijn te onderscheiden als ze op een gedeelde waarde verschillen. */
+/** Past `q` als afleider ook bij de waarden van `p`? Ja als het een getoonde waarde in dezelfde richting geeft (ook via `ook`) en op geen enkele verschilt. */
+export function pastOok(p: Patroon, q: Patroon): boolean {
+  const alles = [...q.waarden, ...(q.ook ?? [])]
+  return alles.some((y) => p.waarden.some((x) => x.naam === y.naam && x.r === y.r)) && !p.waarden.some((x) => alles.some((y) => y.naam === x.naam && y.r !== x.r))
+}
+
 export function verschillen(a: Patroon, b: Patroon): boolean {
   return a.waarden.some((x) => b.waarden.some((y) => y.naam === x.naam && y.r !== x.r))
 }

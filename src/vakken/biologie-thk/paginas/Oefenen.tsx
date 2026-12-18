@@ -24,7 +24,13 @@ export function useThkBioLogs(versie: number) {
   return logs
 }
 
+/** Een andere ?soort=/?tand= (tegel of link) begint opnieuw: filters en lopende reeks volgen de nieuwe adresregel. */
 export default function ThkBioOefenen() {
+  const [params] = useSearchParams()
+  return <OefenenBinnen key={params.toString()} />
+}
+
+function OefenenBinnen() {
   const [params] = useSearchParams()
   const [versie, setVersie] = useState(0)
   const logs = useThkBioLogs(versie)

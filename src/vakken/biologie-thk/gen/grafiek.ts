@@ -13,7 +13,7 @@ export const AP_INFO: Record<ApVariant, { oorzaak: string; beeld: string; waarom
   normaal: { oorzaak: 'Geen ingreep: de kanalen werken normaal', beeld: 'een normale actiepotentiaal met undershoot', waarom: 'Normaal: Na⁺-kanalen openen bij de drempel (stijgende fase) en sluiten; de trage K⁺-kanalen geven de dalende fase en de undershoot.' },
   nablok: { oorzaak: 'Spanningsafhankelijke Na⁺-kanalen geblokkeerd (zoals lidocaïne)', beeld: 'alleen een kleine graduele depolarisatie die terugzakt: geen actiepotentiaal', waarom: 'Zonder Na⁺-instroom is er geen stijgende fase: de potentiaal komt niet verder dan de graduele depolarisatie. Zo werkt lidocaïne.' },
   naopen: { oorzaak: 'Een gif houdt de Na⁺-kanalen open (zoals het toxine van de pitohui)', beeld: 'een blijvende depolarisatie zonder terugkeer naar de rustpotentiaal', waarom: 'De membraan blijft gedepolariseerd en kan niet repolariseren; zonder terugkeer naar rust ontstaan er geen nieuwe actiepotentialen (verlamming).' },
-  natraag: { oorzaak: 'Het sluiten van de Na⁺-kanalen is vertraagd', beeld: 'een bredere actiepotentiaal: de piek duurt langer, de repolarisatie start later', waarom: 'De piek duurt langer en de repolarisatie start later: een bredere actiepotentiaal. De K⁺-kanalen werken nog, dus de daling zelf en de undershoot blijven.' },
+  natraag: { oorzaak: 'Het sluiten van de Na⁺-kanalen is vertraagd', beeld: 'een bredere actiepotentiaal: de piek duurt langer, de repolarisatie start later', waarom: 'De piek duurt langer en de repolarisatie start later: een bredere actiepotentiaal.' },
   kblok: { oorzaak: 'K⁺-kanalen geblokkeerd', beeld: 'een normale piek, daarna een zeer trage daling zonder undershoot', waarom: 'Zonder K⁺-uitstroom vertraagt de repolarisatie sterk: een bredere actiepotentiaal zonder undershoot.' },
 }
 const VARIANTEN = Object.keys(AP_INFO) as ApVariant[]
@@ -47,7 +47,7 @@ function apCurve(v: ApVariant): Gen {
         id, herkomst: 'grafiek', hoofdstuk: 'BT4', kop: AP_KOP, soort: 'beeld', label: 'Grafiek · actiepotentiaal', tand: v === 'nablok',
         stam: `${AP_INFO[v].oorzaak}. Welke grafiek toont de membraanpotentiaal na een prikkel?`,
         visueel: { soort: 'grafiek', panelen: rij.map((x, i) => apPaneel([apLijn(x)], `Grafiek ${letters[i]}`)) }, uitleg: AP_INFO[v].waarom,
-      }, rij.map((x, i) => ({ tekst: `Grafiek ${letters[i]}`, juist: x === v, waarom: x === v ? AP_INFO[v].waarom : `Grafiek ${letters[i]} toont ${AP_INFO[x].beeld}: dat past bij "${AP_INFO[x].oorzaak.toLowerCase()}".` })), rng, false)
+      }, rij.map((x, i) => ({ tekst: `Grafiek ${letters[i]}`, betekenis: AP_INFO[x].beeld, juist: x === v, waarom: x === v ? AP_INFO[v].waarom : `Grafiek ${letters[i]} toont ${AP_INFO[x].beeld}: dat past bij "${AP_INFO[x].oorzaak.toLowerCase()}".` })), rng, false)
     },
   }
 }
@@ -94,7 +94,7 @@ const drieCurves: Gen = {
     }, [
       ...['A', 'B', 'C'].map((n) => {
         const i = namen.indexOf(n)
-        return { tekst: `Curve ${n}`, juist: i === doel, waarom: `Curve ${n} ligt ${pos[i]}: ${i === 0 ? 'hoogste affiniteit, neemt het makkelijkst op' : i === 2 ? 'laagste affiniteit, geeft het makkelijkst af' : 'tussenin'}.` }
+        return { tekst: `Curve ${n}`, betekenis: `curve ${pos[i]}`, juist: i === doel, waarom: `Curve ${n} ligt ${pos[i]}: ${i === 0 ? 'hoogste affiniteit, neemt het makkelijkst op' : i === 2 ? 'laagste affiniteit, geeft het makkelijkst af' : 'tussenin'}.` }
       }),
       { tekst: 'Bij alle drie even makkelijk', juist: false, waarom: 'De curves liggen verschoven: de affiniteit voor O₂ verschilt.' },
     ], rng, false)
@@ -111,10 +111,10 @@ const gans: Gen = {
       visueel: { soort: 'grafiek', panelen: [{ x: O2_X, y: O2_Y, lijnen: [o2Lijn(18, { label: l, kleur: 0 }), o2Lijn(32, { label: r, kleur: 1 })] }] },
       uitleg: 'De curve van de Indische gans ligt links: hogere affiniteit (lagere P50). Bij hypoxie neemt ze in de longen nog gemakkelijk O₂ op en geeft het in de weefsels ook nog af.',
     }, [
-      { tekst: `Curve ${l} is van de gans: haar hemoglobine heeft een hogere affiniteit (lagere P50)`, juist: true, waarom: 'Links = hogere affiniteit: zo kan ze in ijle lucht nog O₂ opnemen.' },
-      { tekst: `Curve ${r} is van de gans: een lagere affiniteit geeft bij hypoxie meer O₂ af`, juist: false, waarom: 'Bij hypoxie is het probleem het opnemen in de longen: daarvoor is een hogere affiniteit nodig (curve links).' },
-      { tekst: `Curve ${l} is van de gans: haar hemoglobine heeft een lagere affiniteit`, juist: false, waarom: 'Links ligt de curve met de hogere affiniteit: bij dezelfde lage PO₂ is ze sterker verzadigd.' },
-      { tekst: `Curve ${r} is van de gans: een hogere P50 betekent een hogere affiniteit`, juist: false, waarom: 'Omgekeerd: een hogere P50 (curve rechts) betekent een lagere affiniteit.' },
+      { tekst: `Curve ${l} is van de gans: haar hemoglobine heeft een hogere affiniteit (lagere P50)`, betekenis: 'linkse curve, hogere affiniteit', juist: true, waarom: 'Links = hogere affiniteit: zo kan ze in ijle lucht nog O₂ opnemen.' },
+      { tekst: `Curve ${r} is van de gans: een lagere affiniteit geeft bij hypoxie meer O₂ af`, betekenis: 'rechtse curve, lagere affiniteit geeft meer af', juist: false, waarom: 'Bij hypoxie is het probleem het opnemen in de longen: daarvoor is een hogere affiniteit nodig (curve links).' },
+      { tekst: `Curve ${l} is van de gans: haar hemoglobine heeft een lagere affiniteit`, betekenis: 'linkse curve, lagere affiniteit', juist: false, waarom: 'Links ligt de curve met de hogere affiniteit: bij dezelfde lage PO₂ is ze sterker verzadigd.' },
+      { tekst: `Curve ${r} is van de gans: een hogere P50 betekent een hogere affiniteit`, betekenis: 'rechtse curve, hogere P50 = hogere affiniteit', juist: false, waarom: 'Omgekeerd: een hogere P50 (curve rechts) betekent een lagere affiniteit.' },
     ], rng)
   },
 }
@@ -136,7 +136,7 @@ const maaltijd: Gen = {
       visueel: { soort: 'grafiek', panelen: rij.map((s, i) => { const p = maaltijdPaneel(s, `Grafiek ${i + 1}`); return { ...p, y: { ...p.y, label: STOF[s].eenheid } } }) },
       uitleg: 'Na een maaltijd stijgt de glucose; insuline stijgt mee en verlaagt ze; glucagon daalt en stijgt pas weer als de glucose zakt.',
     }, [
-      ...rij.map((s, i) => ({ tekst: `Grafiek ${i + 1}`, juist: s === doel, waarom: `Grafiek ${i + 1} is ${STOF[s].beschrijving}.` })),
+      ...rij.map((s, i) => ({ tekst: `Grafiek ${i + 1}`, betekenis: s, juist: s === doel, waarom: `Grafiek ${i + 1} is ${STOF[s].beschrijving}.` })),
       { tekst: 'Geen van deze grafieken', juist: false, waarom: 'De drie grafieken zijn glucose, insuline en glucagon.' },
     ], rng, false)
   },
@@ -148,12 +148,12 @@ const ig: Gen = {
   maak: (rng) => {
     const [m, g] = shuffle(['P', 'Q'], rng)
     const juist: Keuze[] = [
-      { tekst: `Lijn ${g} is IgG: die stijgt vooral bij het tweede contact`, juist: true, waarom: 'De secundaire respons geeft grote hoeveelheden IgG.' },
+      { tekst: `Lijn ${g} is IgG: die stijgt vooral bij het tweede contact`, betekenis: 'IgG-lijn is IgG', juist: true, waarom: 'De secundaire respons geeft grote hoeveelheden IgG.' },
       { tekst: 'Bij het tweede contact komen er sneller en meer antilichamen', juist: true, waarom: 'De talrijke geheugencellen reageren sneller en sterker.' },
       { tekst: 'In de primaire respons komt eerst IgM, later meer IgG', juist: true, waarom: 'De primaire respons start traag, eerst met IgM.' },
     ]
     const fout: Keuze[] = [
-      { tekst: `Lijn ${m} is IgG`, juist: false, waarom: `Lijn ${m} is IgM: die komt eerst in de primaire respons; IgG domineert de secundaire.` },
+      { tekst: `Lijn ${m} is IgG`, betekenis: 'IgM-lijn is IgG', juist: false, waarom: `Lijn ${m} is IgM: die komt eerst in de primaire respons; IgG domineert de secundaire.` },
       { tekst: 'De secundaire respons komt trager op gang dan de primaire', juist: false, waarom: 'Omgekeerd: de geheugencellen reageren sneller.' },
       { tekst: 'In de primaire respons komt eerst IgG, pas later IgM', juist: false, waarom: 'Eerst IgM, later meer IgG.' },
       { tekst: 'Na de primaire respons blijven de antilichamen op hun maximum', juist: false, waarom: 'De antilichamen dalen weer (eiwitten worden afgebroken); de geheugencellen blijven.' },
@@ -195,7 +195,7 @@ const OSMO_VRAGEN: { vraag: string; opties: Keuze[] }[] = [
   {
     vraag: 'In welk deel verlaat water het filtraat, zodat het steeds geconcentreerder wordt?',
     opties: [
-      { tekst: 'Dalende tak', juist: true, waarom: 'De dalende tak is alleen doorlaatbaar voor water ("dalend = drinkt").' },
+      { tekst: 'Dalende tak', juist: true, waarom: 'De dalende tak is alleen doorlaatbaar voor water.' },
       { tekst: 'Stijgende tak', juist: false, waarom: 'De stijgende tak is niet doorlaatbaar voor water: hier gaat NaCl eruit.' },
       { tekst: 'Proximale tubulus', juist: false, waarom: 'Hier blijft het filtraat isotoon.' },
       { tekst: 'Distale tubulus', juist: false, waarom: 'Hier is het filtraat hypotoon.' },
@@ -225,8 +225,8 @@ const osmoRat: Gen = {
       visueel: { soort: 'grafiek', panelen: [osmoPaneel(shuffle(lijnen, rng))] },
       uitleg: 'Hoe langer de lus, hoe hoger de gradiënt, hoe meer water teruggewonnen kan worden en hoe geconcentreerder de urine.',
     }, [
-      { tekst: `Lijn ${rat}`, juist: true, waarom: 'Het hoogste maximum onderaan de lus en de meest geconcentreerde urine: een lange lus bouwt een hogere gradiënt op.' },
-      { tekst: `Lijn ${mens}`, juist: false, waarom: 'Deze lijn heeft het lagere maximum: een kortere lus, minder gradiënt.' },
+      { tekst: `Lijn ${rat}`, betekenis: 'lange lus (woestijnrat)', juist: true, waarom: 'Het hoogste maximum onderaan de lus en de meest geconcentreerde urine: een lange lus bouwt een hogere gradiënt op.' },
+      { tekst: `Lijn ${mens}`, betekenis: 'kortere lus (mens)', juist: false, waarom: 'Deze lijn heeft het lagere maximum: een kortere lus, minder gradiënt.' },
       { tekst: 'Beide: de lengte van de lus verandert de osmolariteit niet', juist: false, waarom: 'Hoe langer de lus, hoe hoger de gradiënt.' },
       { tekst: 'Geen van beide: met een lange lus wordt de urine hypotoon', juist: false, waarom: 'Een lange lus geeft juist zeer hypertone urine.' },
     ], rng)
@@ -249,8 +249,8 @@ const frequentie: Gen = {
       stam: 'Bovenaan de actiepotentialen in een sensorisch neuron bij een zwakke prikkel. Je komt dichter bij de bloemen: de prikkel wordt sterker. Welk spoor past?',
       visueel: { soort: 'grafiek', panelen }, uitleg: 'Een actiepotentiaal is alles-of-niets en heeft altijd dezelfde amplitude: de sterkte van een prikkel wordt gecodeerd door de frequentie.',
     }, rij.map((s, i) => s === 'zwak'
-      ? { tekst: `Spoor ${letters[i]}`, juist: false, waarom: `Spoor ${letters[i]} is hetzelfde als bij de zwakke prikkel: een sterkere prikkel verandert de frequentie.` }
-      : { tekst: `Spoor ${letters[i]}`, juist: SPOOR[s].juist, waarom: `Spoor ${letters[i]} toont ${SPOOR[s].beeld}. ${SPOOR[s].reden}` }), rng, false)
+      ? { tekst: `Spoor ${letters[i]}`, betekenis: 'zelfde spoor als bij de zwakke prikkel', juist: false, waarom: `Spoor ${letters[i]} is hetzelfde als bij de zwakke prikkel: een sterkere prikkel verandert de frequentie.` }
+      : { tekst: `Spoor ${letters[i]}`, betekenis: SPOOR[s].beeld, juist: SPOOR[s].juist, waarom: `Spoor ${letters[i]} toont ${SPOOR[s].beeld}. ${SPOOR[s].reden}` }), rng, false)
   },
 }
 

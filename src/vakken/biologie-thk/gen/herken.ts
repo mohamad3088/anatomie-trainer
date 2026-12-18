@@ -9,11 +9,13 @@ type Naam = 'Zygote' | 'Klievingsstadium (blastomeren)' | 'Morula' | 'Blastocyst
 const STADIUM_NAAM: Record<Stadium, Naam> = { zygote: 'Zygote', twee: 'Klievingsstadium (blastomeren)', vier: 'Klievingsstadium (blastomeren)', acht: 'Klievingsstadium (blastomeren)', morula: 'Morula', blastocyst: 'Blastocyst' }
 const HERKEN: Record<Naam, string> = {
   Zygote: 'Eén cel in de zona pellucida.',
-  'Klievingsstadium (blastomeren)': 'Twee, vier of acht duidelijke cellen in de zona: blastomeren (het embryo groeit niet, de cellen worden kleiner).',
+  'Klievingsstadium (blastomeren)': 'Twee tot vier duidelijke cellen in de zona: blastomeren (het embryo groeit niet, de cellen worden kleiner).',
   Morula: 'Een massieve, framboosvormige bol van ±16 blastomeren.',
   Blastocyst: 'Een bol met een vochtholte (blastocoel), een buitenste laag (trofoblast) en een celhoop aan één pool (ICM).',
 }
-const STADIA = Object.keys(STADIUM_NAAM) as Stadium[]
+// 8 cellen (compactie) niet in de herkenningsvraag: H2 noemt "twee tot vier duidelijke cellen = blastomeren" en een compacterend
+// 8-cellig embryo lijkt op een morula. Voor de potentievraag blijft het 8-cellig stadium.
+const STADIA = (Object.keys(STADIUM_NAAM) as Stadium[]).filter((s) => s !== 'acht')
 const stadium: Gen = {
   id: 'bt:hk:stadium', herkomst: 'herken', hoofdstuk: 'BT2', klassieker: true,
   maak: (rng) => {

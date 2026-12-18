@@ -53,6 +53,7 @@ describe('rekenregels', () => {
     for (let s = 1; s <= 300; s++) {
       const x = summatie(mulberry32(s))
       expect(x.v).toBe(-70 + x.e.reduce((a, b) => a + b, 0) - x.i.reduce((a, b) => a + b, 0))
+      expect([x.v, x.zonderI, x.iPlus]).not.toContain(-55) // H4: de som moet de drempel overschrijden
     }
   })
   it('summatie-opgave: de juiste optie noemt de berekende waarde', () => {
@@ -80,7 +81,7 @@ describe('rekenregels', () => {
 describe('volgordes en figuren', () => {
   it('elke volgorde heeft een bestaande kop en unieke items', () => {
     for (const r of VOLGORDES) {
-      expect(r.items.length).toBeGreaterThanOrEqual(5)
+      expect(r.items.length).toBeGreaterThanOrEqual(4) // B-cel: antigen én cytokines zijn samen één stap
       expect(new Set(r.items).size).toBe(r.items.length)
     }
   })

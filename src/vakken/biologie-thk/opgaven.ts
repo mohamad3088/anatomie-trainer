@@ -5,9 +5,9 @@ import { mulberry32, shuffle, type Rng } from '../../lib/questions'
 import { BEGRIPPEN, OUD, STELLINGEN, isJuistFout, sectieId, type Begrip, type OudSoort, type OudVraag, type Stelling } from './bank'
 import { GENERATOREN, OUD_VISUEEL } from './gen'
 import type { Visueel } from './gen/visueel'
-import { INGREPEN, NETWERKEN, PATRONEN, PIJL, WERKWOORD, bronSectie, gevolgTekst, hoofdletter, verschillen, type Gevolg, type Ingreep, type Netwerk, type Patroon, type Richting } from './netwerk'
+import { INGREPEN, NETWERKEN, PATRONEN, PIJL, WERKWOORD, bronSectie, gevolgTekst, hoofdletter, pastOok, verschillen, type Gevolg, type Ingreep, type Netwerk, type Patroon, type Richting } from './netwerk'
 
-export type Optie = { id: string; tekst: string; juist: boolean; waarom: string }
+export type Optie = { id: string; tekst: string; juist: boolean; waarom: string; betekenis?: string }
 export type Herkomst = 'oud' | 'stelling' | 'welkefout' | 'begrip' | 'watals' | 'labo' | 'grafiek' | 'reken' | 'herken' | 'experiment' | 'volgorde'
 export type Opgave = {
   /** log-id (= kaart-id als er een schema is); nooit hernoemen */
@@ -138,7 +138,9 @@ export function laboOpgave(p: Patroon, rng: Rng): Opgave | null {
   const gekozen: Patroon[] = []
   for (const q of zelfde) if (gekozen.length < 3 && gekozen.every((x) => x.oorzaak !== q.oorzaak)) gekozen.push(q)
   // tekort in de familie: een oorzaak uit een andere familie (een stoornis van een andere as of een ander orgaan)
-  for (const q of shuffle(PATRONEN.filter((q) => q.familie !== p.familie && !q.alleenAfleider), rng)) if (gekozen.length < 3 && gekozen.every((x) => x.familie !== q.familie)) gekozen.push(q)
+  // Eerst oorzaken die op een getoonde waarde aantoonbaar verschillen (zelfde naam, andere pijl), dan pas de rest.
+  const ander = shuffle(PATRONEN.filter((q) => q.familie !== p.familie && !q.alleenAfleider && !pastOok(p, q)), rng).sort((a, b) => Number(verschillen(p, b)) - Number(verschillen(p, a)))
+  for (const q of ander) if (gekozen.length < 3 && gekozen.every((x) => x.familie !== q.familie)) gekozen.push(q)
   if (gekozen.length < 3) return null
   const opties = shuffle([p, ...gekozen], rng).map((q, i) => ({
     id: letters[i], tekst: q.oorzaak, juist: q === p,
