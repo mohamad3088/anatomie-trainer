@@ -202,6 +202,13 @@ const PmzZorgplan = lazy(() => import("./vakken/mondzorg/paginas/Zorgplan"));
 const PmzPatienten = lazy(() => import("./vakken/mondzorg/paginas/Patienten"));
 const PmzStephan = lazy(() => import("./vakken/mondzorg/paginas/Stephan"));
 const PmzRekenen = lazy(() => import("./vakken/mondzorg/paginas/Rekenen"));
+const PmzOefenen = lazy(() => import("./vakken/mondzorg/paginas/Oefenen"));
+const PmzBegrippen = lazy(() => import("./vakken/mondzorg/paginas/Begrippen"));
+const PmzOud = lazy(() => import("./vakken/mondzorg/paginas/Oud"));
+const PmzLeerpad = lazy(() => import("./vakken/mondzorg/paginas/Leerpad"));
+const PmzExamen = lazy(() => import("./vakken/mondzorg/paginas/Examen"));
+const PmzRapport = lazy(() => import("./vakken/mondzorg/paginas/Rapport"));
+const PmzPlanning = lazy(() => import("./vakken/mondzorg/paginas/Planning"));
 import OudExamenAnalysePage from "./pages/OudExamenAnalysePage";
 import LoginPage from "./pages/LoginPage";
 
@@ -378,6 +385,13 @@ export default function App() {
           <Route path="/pmz/patienten" element={epi(<PmzPatienten />)} />
           <Route path="/pmz/stephan" element={epi(<PmzStephan />)} />
           <Route path="/pmz/rekenen" element={epi(<PmzRekenen />)} />
+          <Route path="/pmz/leerpad" element={epi(<PmzLeerpad />)} />
+          <Route path="/pmz/oefenen" element={epi(<PmzOefenen />)} />
+          <Route path="/pmz/begrippen" element={epi(<PmzBegrippen />)} />
+          <Route path="/pmz/oud" element={epi(<PmzOud />)} />
+          <Route path="/pmz/examen" element={epi(<PmzExamen />)} />
+          <Route path="/pmz/rapport" element={epi(<PmzRapport />)} />
+          <Route path="/pmz/planning" element={epi(<PmzPlanning />)} />
           <Route path="/onco" element={<OncoStart />} />
           <Route path="/onco/sessie" element={<OncoSessie />} />
           <Route path="/onco/lezen" element={<OncoInhoud />} />

@@ -389,10 +389,10 @@ const bronVan = (regels: string[]) => [...new Set(regels.map((r) => regel(r).bro
 const sectieVan = (regels: string[]) => regel(regels[0]).sectie
 
 const EXTRA_CONCEPT: Record<ExtraId, string> = {
-  lak: 'hoge-concentratie-fluoride', gel: 'hoge-concentratie-fluoride', mallen: 'radiotherapie', spoeling: 'hoge-concentratie-fluoride', cppacp: 'cpp-acp-caseine',
+  lak: 'fluoride-hoog', gel: 'fluoride-hoog', mallen: 'radiotherapie', spoeling: 'fluoride-hoog', cppacp: 'cpp-acp-caseine',
   sealing: 'sealing-infiltratie', infiltratie: 'sealing-infiltratie', ptc: 'ptc', speeksel: 'speciale-monden', 'chx-kort': 'chloorhexidine', 'chx-lang': 'chloorhexidine',
   afsluiten: 'cariesmanagement', sanering: 'radiotherapie', rookstop: 'tabak', mondbeschermer: 'mondbeschermer', dagboek: 'voedingsadvies', elektrisch: 'tandenborstel',
-  huisarts: 'speciale-monden', orthodontist: 'orthodontie', 'water-nacht': 'jong-kind', 'ouder-poetst': 'jong-kind', 'wacht-zuur': 'erosie', 'suiker-maaltijd': 'voedingsadvies', naspoelen: 'fluoride-tandpasta',
+  huisarts: 'speciale-monden', orthodontist: 'orthodontie-preventie', 'water-nacht': 'jong-kind', 'ouder-poetst': 'jong-kind', 'wacht-zuur': 'erosie', 'suiker-maaltijd': 'voedingsadvies', naspoelen: 'fluoride-tandpasta',
 }
 const SOORT_CONCEPT: Record<PastaSoort, string> = { gewoon: 'fluoride-tandpasta', 'sls-vrij': 'speciale-monden', tinfluoride: 'tandpasta-additieven', 'zonder-melkeiwit': 'cpp-acp-caseine', whitening: 'tandpasta-additieven' }
 
@@ -594,7 +594,7 @@ export function foutVraag(p: Patient, rng: Rng): Opgave {
 // ----- wat verandert er als …? -----
 export type Wijziging = { id: string; tekst: (p: Patient) => string; kan: (p: Patient) => boolean; pas: (p: Patient) => Patient; concept: string }
 export const WIJZIGINGEN: Wijziging[] = [
-  { id: 'beugel', concept: 'orthodontie', tekst: (p) => `${p.naam} krijgt een vaste beugel.`, kan: (p) => p.leeftijd >= 13 && p.leeftijd <= 17 && !p.beugel && !p.erosie && !p.melkeiwitallergie, pas: (p) => ({ ...p, beugel: true, doorbrekendeMolaren: false }) },
+  { id: 'beugel', concept: 'orthodontie-preventie', tekst: (p) => `${p.naam} krijgt een vaste beugel.`, kan: (p) => p.leeftijd >= 13 && p.leeftijd <= 17 && !p.beugel && !p.erosie && !p.melkeiwitallergie, pas: (p) => ({ ...p, beugel: true, doorbrekendeMolaren: false }) },
   { id: 'medicijn', concept: 'speciale-monden', tekst: (p) => `${p.naam} start met een geneesmiddel dat de mond blijvend droog maakt en dat ${hij(p)} moet blijven nemen.`, kan: (p) => p.leeftijd >= 18 && p.actieveLaesies > 0 && p.drogeMond === 'nee' && p.therapietrouw === 'goed' && !p.melkeiwitallergie && !p.erosie, pas: (p) => ({ ...p, drogeMond: 'medicatie' }) },
   { id: 'eetmomenten', concept: 'voedingsadvies', tekst: (p) => `${p.naam} gaat de hele dag door snoepen: 6 suikermomenten per dag in plaats van ${p.suikermomenten}.`, kan: (p) => p.suikermomenten <= 4 && !p.nachtfles, pas: (p) => ({ ...p, suikermomenten: 6 }) },
   { id: 'inactief', concept: 'recall', tekst: () => 'Bij de herevaluatie zijn alle laesies inactief geworden: hard en glanzend, zonder plaque.', kan: (p) => p.actieveLaesies > 0 && p.drogeMond === 'nee' && !p.nietBehoudbaar, pas: (p) => ({ ...p, actieveLaesies: 0, caviteitOpen: false, approximaal: false, occlusaal: 'geen', wortelcaries: false, witteVlekkenBeugel: false, therapietrouw: 'goed' }) },

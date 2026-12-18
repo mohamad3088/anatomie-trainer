@@ -65,6 +65,8 @@ export const isThkBioExamen = (e: { config: unknown }) => (e.config as { vak?: s
 
 export const isSpijsExamen = (e: { config: unknown }) => (e.config as { vak?: string } | null)?.vak === "spijs";
 
+export const isMondzorgExamen = (e: { config: unknown }) => (e.config as { vak?: string } | null)?.vak === "mondzorg";
+
 export const isEpiExamen = (e: { config: unknown }) => (e.config as { vak?: string } | null)?.vak === "epidemiologie";
 
 export const isOncoExamen = (e: { config: unknown }) => (e.config as { vak?: string } | null)?.vak === "oncologie";

@@ -6,7 +6,8 @@ import { SessieKaart, VakKop, VakTegels } from '../../../components/VakStart'
 import type { Vak } from '../../../lib/vakken'
 import { aftelling, examenMoment } from '../aftelling'
 import { EXAMEN, LEERSTOF, kort } from '../inhoud'
-import { PMZ_SPECS } from '../kaarten'
+import { laadPlan } from '../laad'
+import type { Plan } from '../plan'
 import { useLeesStatus, usePmzInstellingen } from '../opslag'
 
 export const MONDZORG: Vak = 'mondzorg'
@@ -32,6 +33,8 @@ function Aftelling({ datum }: { datum: string }) {
 export default function PmzStart() {
   const [inst, setInst, instKlaar] = usePmzInstellingen()
   const [gelezen, , leesKlaar] = useLeesStatus()
+  const [plan, setPlan] = useState<Plan | null>(null)
+  useEffect(() => { if (instKlaar) void laadPlan(inst).then(setPlan) }, [instKlaar])
   if (!instKlaar || !leesKlaar) return <p>Laden…</p>
   const secties = LEERSTOF.flatMap((h) => h.secties)
   const nGelezen = secties.filter((s) => gelezen[s.id]?.gelezen).length
@@ -42,7 +45,7 @@ export default function PmzStart() {
     <div className="space-y-5">
       <VakKop vak={MONDZORG} titel="Preventieve mondzorg">E0910A. Schriftelijk examen, meerkeuze met giscorrectie (+1 / 0 / −⅓). Concepten, verschillen en beslissingen: geen lijstjes of jaartallen.</VakKop>
       <Aftelling datum={inst.examendatum || EXAMEN.datum} />
-      <SessieKaart totaal={0} minuten={0} herhalen={0} nieuw={0} zwak={0} naar="/pmz/sessie" leeg={PMZ_SPECS.length ? undefined : <>De oefenvragen komen nog. Begin met <Link to="/pmz/lezen">lezen</Link> of <Link to="/pmz/grote-lijn">de grote lijn</Link>.</>} />
+      <SessieKaart totaal={plan?.volgorde.length ?? 0} eenheid="vragen" minuten={Math.round((plan?.volgorde.length ?? 0) * 0.75)} herhalen={plan?.due.length ?? 0} herhaalLabel="concepten te herhalen" nieuw={plan?.nieuw.length ?? 0} zwak={plan?.zwak.length ?? 0} naar="/pmz/sessie" leeg={<>Vandaag niets meer te doen. Doe een <Link to="/pmz/examen">proefexamen</Link> of bekijk de <Link to="/pmz/planning">planning</Link>.</>} />
       <VakTegels vak={MONDZORG} />
       <section className="kerncijfers">
         <div className="card"><p className="text-2xl font-bold">{pct(nGelezen)} %</p><p className="text-xs text-slate-500">van de secties gelezen</p></div>
@@ -59,6 +62,8 @@ export default function PmzStart() {
       <Inklapbaar titel="Examendatum en instellingen">
         <div className="grid gap-3 sm:grid-cols-3">
           <label className="text-sm">Examendatum<input type="date" className="input mt-1" value={inst.examendatum} onChange={(e) => setInst({ examendatum: e.target.value })} /></label>
+          <label className="text-sm">Nieuwe concepten per dag<input type="number" min={1} max={60} className="input mt-1" value={inst.nieuwPerDag} onChange={(e) => setInst({ nieuwPerDag: Math.max(1, Number(e.target.value) || 1) })} /></label>
+          <label className="text-sm">Max. vragen per sessie<input type="number" min={5} max={300} className="input mt-1" value={inst.maxPerSessie} onChange={(e) => setInst({ maxPerSessie: Math.max(5, Number(e.target.value) || 5) })} /></label>
         </div>
         <p className="text-xs text-slate-500">Volgens de examenregeling: 22 januari 2027 om 8u30. Het aantal vragen en de duur zijn niet gekend.</p>
       </Inklapbaar>

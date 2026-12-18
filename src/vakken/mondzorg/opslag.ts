@@ -10,6 +10,11 @@ export type PmzInstellingen = {
   maxPerSessie: number
   hoofdstukken: string[] | null
   lettergrootte: number
+  /** "Durf ik?" in de sessie: zekerheid aanduiden */
+  durfIk?: boolean
+  /** proefexamen: aantal vragen en duur in minuten (0 = geen tijdslimiet); beide niet gekend */
+  examenAantal?: number
+  examenMinuten?: number
 }
 export const PMZ_STANDAARD: PmzInstellingen = {
   examendatum: EXAMEN.datum,

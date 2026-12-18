@@ -51,7 +51,7 @@ function Bouwer({ patient, dossierNaam, opnieuw }: { patient: Patient; dossierNa
     const o = kijkNa(plan, k)
     setOordeel(o)
     const punten = o.filter((x) => x.goed).length / o.length
-    await db.logs.add(logVan(logSpec(BOUWER_ID, 10, ['traffic-light']), punten === 1 ? 3 : punten >= 0.5 ? 2 : 1, punten, Date.now() - start, 'oefenen', new Date(), dossierNaam ? `dossier:${dossierNaam}` : undefined))
+    await db.logs.add(logVan(logSpec(BOUWER_ID, 10, ['traffic-light']), punten === 1 ? 3 : punten >= 0.5 ? 2 : 1, punten, Date.now() - start, 'oefenen', new Date(), [dossierNaam && `dossier:${dossierNaam}`, `fout:${o.filter((x) => !x.goed).map((x) => x.onderdeel).join(',')}`].filter(Boolean).join(' ')))
   }
   const uit = !!oordeel
   const extra = (id: ExtraId) => zet({ extras: k.extras.includes(id) ? k.extras.filter((e) => e !== id) : [...k.extras, id] })

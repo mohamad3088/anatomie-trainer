@@ -1,0 +1,682 @@
+[
+ {
+  "slug": "cariesgraden",
+  "naam": "Klinische graden van cariës",
+  "hoofdstuk": "PM1"
+ },
+ {
+  "slug": "de-remineralisatie",
+  "naam": "Demineralisatie en remineralisatie",
+  "hoofdstuk": "PM1"
+ },
+ {
+  "slug": "erosie",
+  "naam": "Erosie en soort zuur",
+  "hoofdstuk": "PM1"
+ },
+ {
+  "slug": "gingivitis-parodontitis",
+  "naam": "Gingivitis en parodontitis",
+  "hoofdstuk": "PM1"
+ },
+ {
+  "slug": "mond-lichaam",
+  "naam": "Mondgezondheid en algemene gezondheid",
+  "hoofdstuk": "PM1"
+ },
+ {
+  "slug": "multifactorieel",
+  "naam": "Cariës is multifactorieel (cariësbalans)",
+  "hoofdstuk": "PM1"
+ },
+ {
+  "slug": "preventieniveaus",
+  "naam": "Niveaus van preventie",
+  "hoofdstuk": "PM1"
+ },
+ {
+  "slug": "causaliteit",
+  "naam": "Causaliteit (Bradford Hill)",
+  "hoofdstuk": "PM2"
+ },
+ {
+  "slug": "epi-maten",
+  "naam": "Prevalentie en incidentie",
+  "hoofdstuk": "PM2"
+ },
+ {
+  "slug": "grand-rapids",
+  "naam": "Grand Rapids-studie en het fluorideverhaal",
+  "hoofdstuk": "PM2"
+ },
+ {
+  "slug": "lalonde",
+  "naam": "Determinanten van gezondheid (Lalonde)",
+  "hoofdstuk": "PM2"
+ },
+ {
+  "slug": "risicofactoren",
+  "naam": "Risicofactor, risico-indicator, risicomarker",
+  "hoofdstuk": "PM2"
+ },
+ {
+  "slug": "studieopzet",
+  "naam": "Studieopzetten",
+  "hoofdstuk": "PM2"
+ },
+ {
+  "slug": "texas-teeth",
+  "naam": "Texas teeth (fluorose)",
+  "hoofdstuk": "PM2"
+ },
+ {
+  "slug": "bewe",
+  "naam": "BEWE-index voor erosie",
+  "hoofdstuk": "PM3"
+ },
+ {
+  "slug": "cariesmeting",
+  "naam": "Cariës meten: fluoridebom, registratie, betrouwbaarheid",
+  "hoofdstuk": "PM3"
+ },
+ {
+  "slug": "cariestrends",
+  "naam": "Cariëstrends in België en wereldwijd",
+  "hoofdstuk": "PM3"
+ },
+ {
+  "slug": "dmf-index",
+  "naam": "DMF-index en cariëservaring",
+  "hoofdstuk": "PM3"
+ },
+ {
+  "slug": "ijsberg",
+  "naam": "IJsbergfenomeen (Pitts-berg) en diagnostische drempels",
+  "hoofdstuk": "PM3"
+ },
+ {
+  "slug": "kansengroepen",
+  "naam": "Kansengroepen, personen met een beperking, kwetsbare ouderen",
+  "hoofdstuk": "PM3"
+ },
+ {
+  "slug": "paro-indexen",
+  "naam": "Indexen voor tandvlees en parodontium (GI, CPITN, DPSI)",
+  "hoofdstuk": "PM3"
+ },
+ {
+  "slug": "polarisatie",
+  "naam": "Polarisatiefenomeen en hoogrisicostrategie",
+  "hoofdstuk": "PM3"
+ },
+ {
+  "slug": "tandtrauma-epi",
+  "naam": "Epidemiologie van tandtrauma",
+  "hoofdstuk": "PM3"
+ },
+ {
+  "slug": "biofilm-eigenschappen",
+  "naam": "Plaque als biofilm: eigenschappen en gevolgen",
+  "hoofdstuk": "PM4"
+ },
+ {
+  "slug": "biofilmvorming",
+  "naam": "Biofilmvorming en pellikel",
+  "hoofdstuk": "PM4"
+ },
+ {
+  "slug": "climax-community",
+  "naam": "Climax community",
+  "hoofdstuk": "PM4"
+ },
+ {
+  "slug": "dualistische-biofilm",
+  "naam": "Dualistische biofilm en kolonisatieresistentie",
+  "hoofdstuk": "PM4"
+ },
+ {
+  "slug": "ecologische-cariesbestrijding",
+  "naam": "Ecologische plaquehypothese en ecologische cariësbestrijding",
+  "hoofdstuk": "PM4"
+ },
+ {
+  "slug": "speeksel",
+  "naam": "Speeksel: samenstelling, functies, buffer",
+  "hoofdstuk": "PM4"
+ },
+ {
+  "slug": "speekseltests",
+  "naam": "Speeksel meten in de praktijk",
+  "hoofdstuk": "PM4"
+ },
+ {
+  "slug": "stephan-curve",
+  "naam": "Stephan-curve en kritische pH",
+  "hoofdstuk": "PM4"
+ },
+ {
+  "slug": "transmissie",
+  "naam": "Verticale en horizontale transmissie",
+  "hoofdstuk": "PM4"
+ },
+ {
+  "slug": "window-of-infectivity",
+  "naam": "Window of infectivity",
+  "hoofdstuk": "PM4"
+ },
+ {
+  "slug": "xerostomie",
+  "naam": "Hyposialie, xerostomie en gevolgen",
+  "hoofdstuk": "PM4"
+ },
+ {
+  "slug": "alcohol-mondkanker",
+  "naam": "Alcohol, tabak en mondkanker",
+  "hoofdstuk": "PM5"
+ },
+ {
+  "slug": "borstvoeding",
+  "naam": "Borstvoeding en moedermelk",
+  "hoofdstuk": "PM5"
+ },
+ {
+  "slug": "cariogeniteit",
+  "naam": "Acidogeen tegenover cariogeen",
+  "hoofdstuk": "PM5"
+ },
+ {
+  "slug": "jong-kind",
+  "naam": "Jong kind: nachtfles en zuigflescariës",
+  "hoofdstuk": "PM5"
+ },
+ {
+  "slug": "poetsen-voor-na-eten",
+  "naam": "Poetsen vóór of na het eten (zuur, fluoride)",
+  "hoofdstuk": "PM5"
+ },
+ {
+  "slug": "sojamelk",
+  "naam": "Sojamelk en plantaardige drinks",
+  "hoofdstuk": "PM5"
+ },
+ {
+  "slug": "sucrose-vrije-suikers",
+  "naam": "Sucrose en vrije suikers",
+  "hoofdstuk": "PM5"
+ },
+ {
+  "slug": "suikerfrequentie",
+  "naam": "Frequentie wint van hoeveelheid",
+  "hoofdstuk": "PM5"
+ },
+ {
+  "slug": "voeding-mondaandoeningen",
+  "naam": "Voeding, gedrag en mondaandoeningen (risicogroepen)",
+  "hoofdstuk": "PM5"
+ },
+ {
+  "slug": "voeding-pre-eruptief",
+  "naam": "Voeding vóór de doorbraak",
+  "hoofdstuk": "PM5"
+ },
+ {
+  "slug": "zuivel",
+  "naam": "Zuivel beschermt (caseïne, calcium, fosfaat)",
+  "hoofdstuk": "PM5"
+ },
+ {
+  "slug": "aften-sls",
+  "naam": "Tandpasta (NLS/SLS) en aften",
+  "hoofdstuk": "PM6"
+ },
+ {
+  "slug": "alcohol-mondspoeling",
+  "naam": "Alcohol in mondspoelmiddel",
+  "hoofdstuk": "PM6"
+ },
+ {
+  "slug": "biofilm-dagelijks",
+  "naam": "Biofilm elke dag verstoren (Löe, von der Fehr)",
+  "hoofdstuk": "PM6"
+ },
+ {
+  "slug": "calciumfosfaatsystemen",
+  "naam": "Remineralisatiesystemen naast fluoride (bioactief glas, nHAP, SAP P11-4)",
+  "hoofdstuk": "PM6"
+ },
+ {
+  "slug": "chloorhexidine",
+  "naam": "Chloorhexidine (werking, vormen, indicaties, interacties)",
+  "hoofdstuk": "PM6"
+ },
+ {
+  "slug": "chx-lak-fluoridelak",
+  "naam": "CHX-lak tegenover fluoridelak",
+  "hoofdstuk": "PM6"
+ },
+ {
+  "slug": "cpp-acp-caseine",
+  "naam": "Caseïne en CPP-ACP",
+  "hoofdstuk": "PM6"
+ },
+ {
+  "slug": "dentinegevoeligheid",
+  "naam": "Gevoelige tanden: hydrodynamische theorie en twee strategieën",
+  "hoofdstuk": "PM6"
+ },
+ {
+  "slug": "efficacy-effectiveness",
+  "naam": "Efficacy en effectiveness",
+  "hoofdstuk": "PM6"
+ },
+ {
+  "slug": "homeopathie",
+  "naam": "Tandpasta en homeopathie",
+  "hoofdstuk": "PM6"
+ },
+ {
+  "slug": "interdentaal",
+  "naam": "Interdentale reiniging",
+  "hoofdstuk": "PM6"
+ },
+ {
+  "slug": "miswak",
+  "naam": "Miswak",
+  "hoofdstuk": "PM6"
+ },
+ {
+  "slug": "mondspoelingen",
+  "naam": "Mondspoelingen: CPC, essentiële oliën, PVP-I",
+  "hoofdstuk": "PM6"
+ },
+ {
+  "slug": "plaqueverklikker",
+  "naam": "Plaqueverklikker",
+  "hoofdstuk": "PM6"
+ },
+ {
+  "slug": "poetstechniek",
+  "naam": "Poetstechnieken en speciale borstels",
+  "hoofdstuk": "PM6"
+ },
+ {
+  "slug": "professionele-reiniging",
+  "naam": "Professionele reiniging (Karlstad, Axelsson, PMPR)",
+  "hoofdstuk": "PM6"
+ },
+ {
+  "slug": "rda",
+  "naam": "RDA-waarde (abrasiviteit)",
+  "hoofdstuk": "PM6"
+ },
+ {
+  "slug": "speciale-monden",
+  "naam": "Speciale monden: droge mond, orthodontie, erosie",
+  "hoofdstuk": "PM6"
+ },
+ {
+  "slug": "tandenborstel",
+  "naam": "Manuele tegenover elektrische tandenborstel",
+  "hoofdstuk": "PM6"
+ },
+ {
+  "slug": "tandpasta-additieven",
+  "naam": "Werkzame stoffen in tandpasta (tandsteen, plaque, gingivitis)",
+  "hoofdstuk": "PM6"
+ },
+ {
+  "slug": "tandpasta-nut",
+  "naam": "Waarom tandpasta; samenstelling en drie gouden regels",
+  "hoofdstuk": "PM6"
+ },
+ {
+  "slug": "triclosan-gantrez",
+  "naam": "Triclosan en Gantrez (copolymeer)",
+  "hoofdstuk": "PM6"
+ },
+ {
+  "slug": "whitening",
+  "naam": "Whitening-tandpasta: extrinsiek tegenover intrinsiek",
+  "hoofdstuk": "PM6"
+ },
+ {
+  "slug": "armour-mythe",
+  "naam": "Armour is een mythe: ingebouwd fluoride beschermt weinig",
+  "hoofdstuk": "PM7"
+ },
+ {
+  "slug": "caf2-reservoir",
+  "naam": "CaF₂-reservoir na hoge fluoridetoepassing",
+  "hoofdstuk": "PM7"
+ },
+ {
+  "slug": "fluoride-advies",
+  "naam": "Fluorideadvies volgens EAPD 2019",
+  "hoofdstuk": "PM7"
+ },
+ {
+  "slug": "fluoride-antibacterieel",
+  "naam": "Antibacterieel effect van fluoride (enolase)",
+  "hoofdstuk": "PM7"
+ },
+ {
+  "slug": "fluoride-bronnen",
+  "naam": "Bronnen van fluoride (water, thee, poedermelk)",
+  "hoofdstuk": "PM7"
+ },
+ {
+  "slug": "fluoride-debat",
+  "naam": "Fluoride en IQ; de bezorgde ouder",
+  "hoofdstuk": "PM7"
+ },
+ {
+  "slug": "fluoride-erosie",
+  "naam": "Waarom fluoride weinig helpt tegen erosie",
+  "hoofdstuk": "PM7"
+ },
+ {
+  "slug": "fluoride-evidentie",
+  "naam": "Evidentie voor fluoride (preventieve fractie)",
+  "hoofdstuk": "PM7"
+ },
+ {
+  "slug": "fluoride-hoog",
+  "naam": "Fluoridetoepassingen met hoge concentratie (lak, gel, 5000 ppm, spoeling)",
+  "hoofdstuk": "PM7"
+ },
+ {
+  "slug": "fluoride-lokaal",
+  "naam": "Fluoride werkt lokaal (systemisch tegenover topisch)",
+  "hoofdstuk": "PM7"
+ },
+ {
+  "slug": "fluoride-metabolisme",
+  "naam": "Weg van fluoride door het lichaam",
+  "hoofdstuk": "PM7"
+ },
+ {
+  "slug": "fluoride-tandpasta",
+  "naam": "Fluoridezouten in tandpasta en compatibiliteit",
+  "hoofdstuk": "PM7"
+ },
+ {
+  "slug": "fluoride-toxiciteit",
+  "naam": "Acute en chronische fluoridetoxiciteit",
+  "hoofdstuk": "PM7"
+ },
+ {
+  "slug": "fluoride-werking",
+  "naam": "Hoe fluoride werkt: de- en remineralisatie, kritische pH",
+  "hoofdstuk": "PM7"
+ },
+ {
+  "slug": "fluorose",
+  "naam": "Tandfluorose (ontstaan, histologie, TF-index)",
+  "hoofdstuk": "PM7"
+ },
+ {
+  "slug": "oplosbaarheidsdiagram",
+  "naam": "Oplosbaarheidsdiagram: cariëszone en erosiezone",
+  "hoofdstuk": "PM7"
+ },
+ {
+  "slug": "sdf",
+  "naam": "Zilverdiaminefluoride (SDF)",
+  "hoofdstuk": "PM7"
+ },
+ {
+  "slug": "waterfluoridering",
+  "naam": "Waterfluoridering",
+  "hoofdstuk": "PM7"
+ },
+ {
+  "slug": "wit-differentiaal",
+  "naam": "Fluorose, MIH of witte vlek?",
+  "hoofdstuk": "PM7"
+ },
+ {
+  "slug": "wortelcaries",
+  "naam": "Wortelcariës en de hogere kritische pH van dentine",
+  "hoofdstuk": "PM7"
+ },
+ {
+  "slug": "beschermende-voeding",
+  "naam": "Beschermende voeding: kaas, caseïne, plantaardige factoren",
+  "hoofdstuk": "PM8"
+ },
+ {
+  "slug": "kauwgom",
+  "naam": "Kauwgom: chew effect tegenover polyol effect",
+  "hoofdstuk": "PM8"
+ },
+ {
+  "slug": "maltodextrine",
+  "naam": "Glucosepolymeren (maltodextrine) en andere suikervervangers",
+  "hoofdstuk": "PM8"
+ },
+ {
+  "slug": "polyolen",
+  "naam": "Polyolen (sorbitol en andere suikeralcoholen)",
+  "hoofdstuk": "PM8"
+ },
+ {
+  "slug": "prebiotica-probiotica",
+  "naam": "Prebiotica en probiotica",
+  "hoofdstuk": "PM8"
+ },
+ {
+  "slug": "voedingsadvies",
+  "naam": "Mondgezond voedingsadvies op maat",
+  "hoofdstuk": "PM8"
+ },
+ {
+  "slug": "voedingsanamnese",
+  "naam": "Voedingsanamnese en voedingsdagboek",
+  "hoofdstuk": "PM8"
+ },
+ {
+  "slug": "xylitol",
+  "naam": "Xylitol: mechanisme, evidentie en dosis",
+  "hoofdstuk": "PM8"
+ },
+ {
+  "slug": "zoetstoffen",
+  "naam": "Indeling van koolhydraten en zoetstoffen naar cariogeniciteit",
+  "hoofdstuk": "PM8"
+ },
+ {
+  "slug": "infiltratie",
+  "naam": "Kunstharsinfiltratie (cariësinfiltratie)",
+  "hoofdstuk": "PM9"
+ },
+ {
+  "slug": "mondbeschermer",
+  "naam": "Mondbeschermers",
+  "hoofdstuk": "PM9"
+ },
+ {
+  "slug": "sap-p11-4",
+  "naam": "Biomimetische remineralisatie met SAP P11-4",
+  "hoofdstuk": "PM9"
+ },
+ {
+  "slug": "sealant",
+  "naam": "Fissuursealant (indicatie, werking, succes)",
+  "hoofdstuk": "PM9"
+ },
+ {
+  "slug": "sealant-vs-fluoride",
+  "naam": "Sealant tegenover fluoridevernis en niet-operatieve aanpak",
+  "hoofdstuk": "PM9"
+ },
+ {
+  "slug": "sealing-infiltratie",
+  "naam": "Sealing tegenover infiltratie (plaats, techniek, indicatie)",
+  "hoofdstuk": "PM9"
+ },
+ {
+  "slug": "tabak",
+  "naam": "Tabak, mond en second-/third-hand smoking",
+  "hoofdstuk": "PM9"
+ },
+ {
+  "slug": "vijf-as",
+  "naam": "Rookstopinterventie volgens de 5 A's",
+  "hoofdstuk": "PM9"
+ },
+ {
+  "slug": "cariesactiviteit",
+  "naam": "Cariësactiviteit inschatten (actief tegenover inactief)",
+  "hoofdstuk": "PM10"
+ },
+ {
+  "slug": "cariesmanagement",
+  "naam": "Cariës managen in plaats van drill and fill",
+  "hoofdstuk": "PM10"
+ },
+ {
+  "slug": "ecc",
+  "naam": "Early childhood caries (ECC, S-ECC)",
+  "hoofdstuk": "PM10"
+ },
+ {
+  "slug": "kwetsbare-ouderen",
+  "naam": "Kwetsbare ouderen",
+  "hoofdstuk": "PM10"
+ },
+ {
+  "slug": "motiverende-gespreksvoering",
+  "naam": "Motiverende gespreksvoering (MI) en gedragsverandering",
+  "hoofdstuk": "PM10"
+ },
+ {
+  "slug": "orthodontie-preventie",
+  "naam": "Preventie bij orthodontie",
+  "hoofdstuk": "PM10"
+ },
+ {
+  "slug": "ptc",
+  "naam": "Professionele tandreiniging (PTC)",
+  "hoofdstuk": "PM10"
+ },
+ {
+  "slug": "radiotherapie",
+  "naam": "Droge mond en radiotherapie van hoofd en hals",
+  "hoofdstuk": "PM10"
+ },
+ {
+  "slug": "recall",
+  "naam": "Recall-interval volgens activiteit",
+  "hoofdstuk": "PM10"
+ },
+ {
+  "slug": "risico-anamnese",
+  "naam": "Risicofactoren als detective; medische anamnese en droge mond",
+  "hoofdstuk": "PM10"
+ },
+ {
+  "slug": "risicosystemen",
+  "naam": "Cariësrisicosystemen en beeldvorming",
+  "hoofdstuk": "PM10"
+ },
+ {
+  "slug": "traffic-light",
+  "naam": "Dental traffic light (groen, geel, rood)",
+  "hoofdstuk": "PM10"
+ },
+ {
+  "slug": "zorgplan",
+  "naam": "Individueel zorgplan en preventieve gereedschapskist",
+  "hoofdstuk": "PM10"
+ },
+ {
+  "slug": "his-hes",
+  "naam": "HIS tegenover HES en andere databronnen",
+  "hoofdstuk": "PM11"
+ },
+ {
+  "slug": "mondgezondheid-cijfers",
+  "naam": "Wat de Belgische cijfers leren (ongelijkheid, zorgnood)",
+  "hoofdstuk": "PM11"
+ },
+ {
+  "slug": "ohdres",
+  "naam": "OHDRES en de Belgische Gezondheidsenquête",
+  "hoofdstuk": "PM11"
+ },
+ {
+  "slug": "volksgezondheid",
+  "naam": "Maatschappelijke gezondheidszorg en definities van gezondheid",
+  "hoofdstuk": "PM11"
+ },
+ {
+  "slug": "adviesorganen",
+  "naam": "Adviesorganen: HGR, KCE, Raad voor Tandheelkunde, TTR, Sciensano",
+  "hoofdstuk": "PM12"
+ },
+ {
+  "slug": "beleid",
+  "naam": "Beleid: wie maakt het (WHO, FDI, overheden)",
+  "hoofdstuk": "PM12"
+ },
+ {
+  "slug": "bevoegdheden",
+  "naam": "Federaal tegenover Vlaams: wie is bevoegd voor wat",
+  "hoofdstuk": "PM12"
+ },
+ {
+  "slug": "common-risk-factor",
+  "naam": "Common risk factor approach",
+  "hoofdstuk": "PM12"
+ },
+ {
+  "slug": "gezonde-mond",
+  "naam": "Gezonde Mond en settinggericht beleid",
+  "hoofdstuk": "PM12"
+ },
+ {
+  "slug": "gezondheidsbevordering",
+  "naam": "Gezondheidsbevordering en determinanten van gezondheidsgedrag",
+  "hoofdstuk": "PM12"
+ },
+ {
+  "slug": "regelgeving",
+  "naam": "Van beleid naar regelgeving: decreet en koninklijk besluit",
+  "hoofdstuk": "PM12"
+ },
+ {
+  "slug": "accreditering",
+  "naam": "Accreditering en beroepsverenigingen",
+  "hoofdstuk": "PM13"
+ },
+ {
+  "slug": "beroep-erkenning",
+  "naam": "Diploma, visum, erkenning en RIZIV-nummer",
+  "hoofdstuk": "PM13"
+ },
+ {
+  "slug": "conventionering",
+  "naam": "Conventionering, supplementen en toegankelijkheid",
+  "hoofdstuk": "PM13"
+ },
+ {
+  "slug": "mondhygienist",
+  "naam": "Mondhygiënist: autonoom, op voorschrift, toevertrouwd",
+  "hoofdstuk": "PM13"
+ },
+ {
+  "slug": "mondzorgprofessionals",
+  "naam": "Mondzorgprofessionals: erkend tegenover beschermd",
+  "hoofdstuk": "PM13"
+ },
+ {
+  "slug": "riziv-verzekering",
+  "naam": "RIZIV, ziekenfondsen, terugbetaling en remgeld",
+  "hoofdstuk": "PM13"
+ },
+ {
+  "slug": "zorgaanbod-planning",
+  "naam": "Planning van het zorgaanbod: contingentering en quota",
+  "hoofdstuk": "PM13"
+ }
+]

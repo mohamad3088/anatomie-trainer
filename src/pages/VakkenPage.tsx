@@ -237,22 +237,22 @@ function useNefro(): Stand {
   }, [klaar, instKlaar, kaarten, inst]);
 }
 
-/** Preventieve mondzorg (fase 2, skelet): nog geen vragen; gestart = gelezen secties, met aftelling naar het examen. */
+/** Preventieve mondzorg plant per concept, zoals biostatistiek; plan en vragen worden lui geladen. */
 function useMondzorg(): Stand {
-  const [data, setData] = useState<{ gelezen: number; totaal: number; examendatum: string } | null>(null);
+  const [data, setData] = useState<{ vandaag: number; gestart: number; totaal: number; examendatum: string } | null>(null);
   useEffect(() => {
-    // dynamisch: de samenvatting van dit vak blijft zo uit de hoofdbundel van deze pagina
-    void Promise.all([import("../vakken/mondzorg/inhoud"), db.kv.get("pmz:gelezen"), db.kv.get("pmz:instellingen")]).then(([i, g, inst]) => {
-      const secties = i.LEERSTOF.flatMap((h) => h.secties.map((s) => s.id));
-      const gelezen = (g?.value ?? {}) as Record<string, { gelezen?: number }>;
-      setData({ gelezen: secties.filter((id) => gelezen[id]?.gelezen).length, totaal: secties.length, examendatum: (inst?.value as { examendatum?: string } | undefined)?.examendatum || i.EXAMEN.datum });
+    // dynamisch: de vragen van dit vak blijven zo uit de hoofdbundel van deze pagina
+    void Promise.all([import("../vakken/mondzorg/laad"), import("../vakken/mondzorg/alle"), import("../vakken/mondzorg/opslag"), import("../vakken/mondzorg/inhoud"), db.kv.get("pmz:instellingen")]).then(async ([l, a, o, i, inst]) => {
+      const instellingen = { ...o.PMZ_STANDAARD, ...((inst?.value as object | undefined) ?? {}) };
+      const [plan, d] = await Promise.all([l.laadPlan(instellingen), l.laadData()]);
+      setData({ vandaag: plan.volgorde.length, gestart: d.kaarten.size, totaal: a.ACTIEVE_CONCEPTEN.length, examendatum: instellingen.examendatum || i.EXAMEN.datum });
     });
   }, []);
   return useMemo(() => {
     if (!data) return null;
     const [y, m, d] = data.examendatum.split("-").map(Number);
     const dagen = Math.max(0, Math.ceil((new Date(y, m - 1, d).getTime() - Date.now()) / 86_400_000));
-    return { vandaag: 0, gestart: data.gelezen, totaal: data.totaal, dagen };
+    return { vandaag: data.vandaag, gestart: data.gestart, totaal: data.totaal, dagen };
   }, [data]);
 }
 

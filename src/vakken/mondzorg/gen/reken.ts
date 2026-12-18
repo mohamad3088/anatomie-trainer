@@ -125,7 +125,7 @@ function ppmVraag(rng: Rng): Opgave {
     vraag: `Welk product heeft de ${hoog ? 'hoogste' : 'laagste'} fluorideconcentratie?`,
     uitleg: `De ladder (×10 per stap): ${LADDER.map((l) => `${l.naam} ${ppmT(l.ppm)}`).join(' < ')} ppm.`,
     opties: vijf({ tekst: juist.naam }, vijfP.filter((l) => l !== juist).map((l) => ({ tekst: l.naam, waarom: `${l.naam}: ${ppmT(l.ppm)} ppm; ${juist.naam}: ${ppmT(juist.ppm)} ppm.` })), rng),
-    concepten: ['hoge-concentratie-fluoride'], sectie: 'pm7-concentratieladder', bron: 'H7 · De concentratieladder', meta: { vorm, hoog, juist: juist.ppm, getoond: vijfP.map((l) => l.ppm) },
+    concepten: ['fluoride-hoog'], sectie: 'pm7-concentratieladder', bron: 'H7 · De concentratieladder', meta: { vorm, hoog, juist: juist.ppm, getoond: vijfP.map((l) => l.ppm) },
   }
 }
 
@@ -363,7 +363,7 @@ function stephanVraag(rng: Rng): Opgave {
 
 export const REKEN_GENERATOREN: Generator[] = [
   { id: 'pm:gen:fluor-tox', titel: 'Fluoride-intoxicatie: mg per kg en wat doe je', hoofdstuk: 7, sectie: TOX_SECTIE, concepten: ['fluoride-toxiciteit'], maak: fluorTox },
-  { id: 'pm:gen:ppm', titel: 'ppm, mg en procent', hoofdstuk: 7, sectie: 'pm7-wat-is-fluoride-hoeveel', concepten: ['fluoride-toxiciteit', 'hoge-concentratie-fluoride'], maak: ppmVraag },
+  { id: 'pm:gen:ppm', titel: 'ppm, mg en procent', hoofdstuk: 7, sectie: 'pm7-wat-is-fluoride-hoeveel', concepten: ['fluoride-toxiciteit', 'fluoride-hoog'], maak: ppmVraag },
   { id: 'pm:gen:tandpasta-hoeveelheid', titel: 'Tandpasta volgens leeftijd', hoofdstuk: 7, sectie: 'pm7-tandpasta-volgens-leeftijd', concepten: ['fluoride-tandpasta'], maak: tandpastaVraag },
   { id: 'pm:gen:epi', titel: 'Prevalentie, incidentie, DMFT, RR en OR', hoofdstuk: 2, sectie: 'pm2-prevalentie', concepten: ['epi-maten', 'dmf-index', 'studieopzet'], maak: epiVraag },
   { id: 'pm:gen:stephan', titel: 'Stephan-curve: tijd onder pH 5,5', hoofdstuk: 5, sectie: 'pm5-d-hoeveel-of-hoe', concepten: ['stephan-curve', 'voedingsadvies'], maak: stephanVraag },
