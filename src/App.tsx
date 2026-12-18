@@ -170,9 +170,15 @@ const ChemInhoud = lazy(() => import("./vakken/chemie/paginas/Lezen").then((m) =
 const ChemLeesSectie = lazy(() => import("./vakken/chemie/paginas/Lezen").then((m) => ({ default: m.LeesSectie })));
 const ChemGroteLijn = lazy(() => import("./vakken/chemie/paginas/Lezen").then((m) => ({ default: m.GroteLijn })));
 const ChemOefenen = lazy(() => import("./vakken/chemie/paginas/Oefenen"));
-const ChemSessie = lazy(() => import("./vakken/chemie/paginas/Placeholders").then((m) => ({ default: m.ChemSessie })));
-const ChemExamen = lazy(() => import("./vakken/chemie/paginas/Placeholders").then((m) => ({ default: m.ChemExamen })));
-const ChemRapport = lazy(() => import("./vakken/chemie/paginas/Placeholders").then((m) => ({ default: m.ChemRapportPagina })));
+const ChemSessie = lazy(() => import("./vakken/chemie/paginas/Sessie"));
+const ChemExamen = lazy(() => import("./vakken/chemie/paginas/Examen"));
+const ChemRapport = lazy(() => import("./vakken/chemie/paginas/Rapport"));
+const ChemFormules = lazy(() => import("./vakken/chemie/paginas/Formulekaarten"));
+const ChemReken = lazy(() => import("./vakken/chemie/paginas/Werkplaats"));
+const ChemFlashcards = lazy(() => import("./vakken/chemie/paginas/Flashcards"));
+const ChemFasediagram = lazy(() => import("./vakken/chemie/paginas/struct/Fasediagramtrainer"));
+const ChemMoleculen = lazy(() => import("./vakken/chemie/paginas/struct/Moleculentrainer"));
+const ChemMO = lazy(() => import("./vakken/chemie/paginas/struct/MOTrainer"));
 import OudExamenAnalysePage from "./pages/OudExamenAnalysePage";
 import LoginPage from "./pages/LoginPage";
 
@@ -321,6 +327,12 @@ export default function App() {
           <Route path="/chem/oefenen" element={epi(<ChemOefenen />)} />
           <Route path="/chem/examen" element={epi(<ChemExamen />)} />
           <Route path="/chem/rapport" element={epi(<ChemRapport />)} />
+          <Route path="/chem/formules" element={epi(<ChemFormules />)} />
+          <Route path="/chem/reken" element={epi(<ChemReken />)} />
+          <Route path="/chem/flashcards" element={epi(<ChemFlashcards />)} />
+          <Route path="/chem/fasediagram" element={epi(<ChemFasediagram />)} />
+          <Route path="/chem/moleculen" element={epi(<ChemMoleculen />)} />
+          <Route path="/chem/mo" element={epi(<ChemMO />)} />
           <Route path="/onco" element={<OncoStart />} />
           <Route path="/onco/sessie" element={<OncoSessie />} />
           <Route path="/onco/lezen" element={<OncoInhoud />} />

@@ -18,7 +18,7 @@ export default function ChemOefenen() {
   const [params, setParams] = useSearchParams()
   const sectie = params.get('sectie')
   const [reeks, setReeks] = useState<ChemKaart[] | null>(null)
-  const [f, setF] = useState<Filter>({ hoofdstukken: [], soort: '', vaardigheid: '', klassieker: params.get('klassiekers') === '1', oud: params.get('oud') === '1', moeilijkheid: '', aantal: 20 })
+  const [f, setF] = useState<Filter>({ hoofdstukken: [], soort: '', vaardigheid: params.get('vaardigheid') ?? '', klassieker: params.get('klassiekers') === '1', oud: params.get('oud') === '1', moeilijkheid: '', aantal: 20 })
 
   const pool = useMemo(
     () => KAARTEN.filter((k) => (sectie ? k.sectie === sectie : !f.hoofdstukken.length || f.hoofdstukken.includes(k.hoofdstuk)) && (!f.soort || k.herkomst === f.soort) && (!f.vaardigheid || k.vaardigheid === f.vaardigheid) && (!f.klassieker || k.klassieker) && (!f.oud || k.oudExamen)

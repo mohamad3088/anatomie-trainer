@@ -198,3 +198,27 @@ describe('rapport', () => {
     expect(Object.keys(r.perHoofdstuk)).toEqual(['CH7'])
   })
 })
+
+describe('rapport: vaardigheden, misvattingen en de bank', () => {
+  it('per vaardigheid en top misvattingen', async () => {
+    const { maakRapport } = await import('./rapport')
+    const r = maakRapport([
+      { kaartId: 'ch:gen:a', hoofdstuk: 'CH6', soort: 'lechatelier', gegeven: gegevenVan({ antwoord: 0, verantwoording: 0, vorm: 'kies', mis: ['katalysator', 'druk-k'] }) },
+      { kaartId: 'ch:gen:b', hoofdstuk: 'CH6', soort: 'lechatelier', gegeven: gegevenVan({ antwoord: 0, verantwoording: 1, vorm: 'typ', mis: ['katalysator'] }) },
+      { kaartId: 'ch:hand:c', hoofdstuk: 'CH1', soort: 'trends', gegeven: gegevenVan({ antwoord: 1, verantwoording: 1, vorm: 'volgorde' }) },
+    ])
+    expect(r.perVaardigheid.lechatelier.aantal).toBe(2)
+    expect(r.perVaardigheid.trends.antwoord).toBe(1)
+    expect(r.misvattingen).toEqual([{ id: 'katalysator', aantal: 2 }, { id: 'druk-k', aantal: 1 }])
+  })
+  it('bank gezien', async () => {
+    const { bankGezien } = await import('./rapport')
+    const b = bankGezien([{ id: 'h1', herkomst: 'hand', varianten: ['x'] }, { id: 'h2', herkomst: 'hand', varianten: ['y'] }, { id: 'g', herkomst: 'gen' }], new Map([['h1', ['x']], ['g', ['a', 'b']]]))
+    expect(b.hand).toEqual({ gezien: 1, totaal: 2 })
+    expect(b.gen).toEqual({ gezien: 2, totaal: null })
+  })
+  it('gegeven met misvattingen terug te lezen', () => {
+    const u = { antwoord: 0, verantwoording: 0.5, vorm: 'kies' as const, mis: ['a-b', 'c'] }
+    expect(leesGegeven(gegevenVan(u))).toEqual(u)
+  })
+})
