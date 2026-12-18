@@ -10,6 +10,7 @@ import { AppProvider } from "./state";
 import { startSync } from "./sync";
 import { NieuweGegevensBalk } from "./components/Account";
 import Poort from "./toegang/Poort";
+import BekijkBalk from "./toegang/BekijkBalk";
 import { startToegang } from "./toegang/toegang";
 
 registerSW({ immediate: true });
@@ -24,6 +25,7 @@ createRoot(document.getElementById("root")!).render(
         <Poort>
           <App />
           <NieuweGegevensBalk />
+          <BekijkBalk />
         </Poort>
       </AppProvider>
     </HashRouter>
