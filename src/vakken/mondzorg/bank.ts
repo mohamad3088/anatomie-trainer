@@ -14,6 +14,8 @@
 // Een kaart is een pool van varianten (`sleutels`); `gezien.ts` zorgt dat nieuwe varianten voorgaan.
 import { mulberry32, shuffle, type Rng, type Vraag } from '../../lib/questions'
 import { pick } from './gen/basis'
+import { generatorVraag } from './bouw'
+import { ETIKET_GENERATOREN } from './gen/etiket'
 import { kiesOngezien, onthoud } from './gezien'
 import { HOOFDSTUK_VAN_SECTIE, kort } from './inhoud'
 import ruwBegrippen from './inhoud/begrippen.json'
@@ -388,6 +390,12 @@ for (const v of OUD) {
   const label = ['Oud examen', v.zittingen.join(', '), klassiekerTekst(v.onderwerp), v.nietMeerGedoceerd ? 'niet meer gedoceerd' : ''].filter(Boolean).join(' · ')
   openKaart(v, label, { ...extra, vorm: 'oud' })
   for (const m of v.mc) bronMC(m, `${label} · meerkeuze`, { ...extra, ouder: v.id })
+}
+
+// ---------- etiketlezer ----------
+for (const g of ETIKET_GENERATOREN) {
+  const sectie = g.sectie
+  kaart({ id: g.id, sectie, hoofdstuk: `PM${g.hoofdstuk}`, bron: 'H6 · Tandpasta en mondspoeling; H7 · Tandpasta: chemische compatibiliteit; H10 · Zorgplan', concepten: g.concepten.slice(0, 2) }, 'generator', ['gen'], (_s, rng) => generatorVraag(g, rng, `${VORM_LABEL.generator} · ${g.titel}`))
 }
 
 export const BANK: readonly BankSpec[] = SPECS

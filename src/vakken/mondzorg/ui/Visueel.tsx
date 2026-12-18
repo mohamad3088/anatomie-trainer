@@ -43,7 +43,22 @@ export function Tabel({ v }: { v: Extract<PmzVisual, { soort: 'tabel' }> }) {
   )
 }
 
+/** Etiket van een fictieve tandpasta: naam, ppm en de ingrediëntenlijst zoals op een tube. */
+export function Etiket({ v }: { v: Extract<PmzVisual, { soort: 'etiket' }> }) {
+  return (
+    <figure className="mx-auto max-w-md overflow-hidden rounded-xl border-2 border-blue-600 bg-white text-slate-900 shadow-sm dark:bg-slate-900 dark:text-slate-100" aria-label={`Etiket van ${v.naam}`}>
+      <div className="flex items-baseline justify-between gap-2 bg-blue-600 px-4 py-2 text-white">
+        <span className="font-display text-lg font-extrabold">{v.naam}</span>
+        <span className="shrink-0 rounded-full bg-white px-2 py-0.5 text-xs font-bold text-blue-700">{v.ppm}</span>
+      </div>
+      <figcaption className="px-4 pt-2 text-xs uppercase tracking-wide text-slate-500">{v.type}</figcaption>
+      <p className="px-4 pb-3 pt-1 text-sm"><span className="font-semibold">Ingrediënten: </span>{v.ingredienten.join(', ')}.</p>
+    </figure>
+  )
+}
+
 export default function PmzVisueel({ visual }: { visual: PmzVisual }) {
   if (visual.soort === 'tabel') return <Tabel v={visual} />
+  if (visual.soort === 'etiket') return <Etiket v={visual} />
   return <StephanSvg reeksen={visual.reeksen.map((r) => ({ naam: r.naam, innames: r.innames, model: { minutenPerInname: 30, hyposialie: r.hyposialie } }))} />
 }

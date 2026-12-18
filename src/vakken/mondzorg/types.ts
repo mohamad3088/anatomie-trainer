@@ -94,6 +94,8 @@ export type Plan = {
 export type PmzVisual =
   | { soort: 'stephan'; reeksen: { naam: string; innames: Inname[]; hyposialie?: boolean }[]; titel?: string }
   | { soort: 'tabel'; titel?: string; kolommen: string[]; rijen: string[][] }
+  /** etiketlezer (gen/etiket.ts): fictief product */
+  | { soort: 'etiket'; naam: string; type: string; ppm: string; ingredienten: string[] }
 
 export type InnameSoort = 'suiker' | 'kleverig' | 'drank' | 'maaltijd' | 'water' | 'kaas'
 /** tijd in minuten sinds middernacht; nacht = in slaap gevallen zonder poetsen (bijna geen speeksel) */
