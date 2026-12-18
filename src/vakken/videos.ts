@@ -4,6 +4,7 @@ import ADEM from './adem/inhoud/videos.json'
 import EPI from './epidemiologie/inhoud/videos.json'
 import ZORG from './zorgtraject/inhoud/videos.json'
 import THKBIO from './biologie-thk/inhoud/videos.json'
+import MPV from './mpv/inhoud/videos.json'
 import BIOFYS from './biofysica/inhoud/videos.json'
 
 /**
@@ -489,6 +490,8 @@ Object.assign(VIDEOS, EPI)
 Object.assign(VIDEOS, ZORG)
 // Biologie THK: uit scripts/thkbio/videos.mjs (sectie-id's beginnen met "bt")
 Object.assign(VIDEOS, THKBIO)
+// Medische praktijkvoering: uit scripts/mpv/import.mjs (sectie-id's beginnen met "mp")
+Object.assign(VIDEOS, MPV)
 // Biofysica (tandheelkunde): uit scripts/biofys/import.mjs (sectie-id's beginnen met "bf")
 Object.assign(VIDEOS, BIOFYS)
 

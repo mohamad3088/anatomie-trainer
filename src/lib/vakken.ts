@@ -10,7 +10,7 @@ import { maakAdemVraag } from "../vakken/adem/kaarten";
 import { maakBiostatVraag } from "../vakken/biostatistiek/kaarten";
 import { maakOncoVraag } from "../vakken/oncologie/kaarten";
 
-export type Vak = "anatomie" | "anatomie2" | "biochemie" | "celbiologie" | "histologie" | "psychologie" | "nefro" | "adem" | "biostatistiek" | "oncologie" | "epidemiologie" | "zorgtraject" | "spijs" | "thk-biostatistiek" | "ontleedkunde-thk" | "biologie-thk" | "morfologie" | "mondzorg" | "chemie" | "biofysica";
+export type Vak = "anatomie" | "anatomie2" | "biochemie" | "celbiologie" | "histologie" | "psychologie" | "nefro" | "adem" | "biostatistiek" | "oncologie" | "epidemiologie" | "zorgtraject" | "spijs" | "thk-biostatistiek" | "ontleedkunde-thk" | "biologie-thk" | "morfologie" | "mondzorg" | "chemie" | "biofysica" | "mpv";
 
 export const BIO_PREFIX = "bc:";
 export const isBioKaart = (id: string) => id.startsWith(BIO_PREFIX);
@@ -34,6 +34,9 @@ export const ZORG_PREFIX = "zt:";
 export const isZorgKaart = (id: string) => id.startsWith(ZORG_PREFIX);
 export const SPIJS_PREFIX = "sp:";
 export const isSpijsKaart = (id: string) => id.startsWith(SPIJS_PREFIX);
+/** Medische praktijkvoering (2e bachelor): alle kaarten beginnen met "mp:". */
+export const MPV_PREFIX = "mp:";
+export const isMpvKaart = (id: string) => id.startsWith(MPV_PREFIX);
 export const MONDZORG_PREFIX = "pm:";
 export const isMondzorgKaart = (id: string) => id.startsWith(MONDZORG_PREFIX);
 /** Biologie (1e bachelor tandheelkunde): alle kaarten beginnen met "bt:". */
@@ -52,7 +55,7 @@ export const isChemKaart = (id: string) => id.startsWith(CHEM_PREFIX);
 /** Morfologie der tanden (1e bachelor tandheelkunde): kaarten beginnen met "mo:". */
 export const MORF_PREFIX = "mo:";
 export const isMorfKaart = (id: string) => id.startsWith(MORF_PREFIX);
-export const vakVan = (id: string): Vak => (isBiofysKaart(id) ? "biofysica" : isChemKaart(id) ? "chemie" : isMondzorgKaart(id) ? "mondzorg" : isMorfKaart(id) ? "morfologie" : isThkBioKaart(id) ? "biologie-thk" : isThkBiostatKaart(id) ? "thk-biostatistiek" : isThkKaart(id) ? "ontleedkunde-thk" : isSpijsKaart(id) ? "spijs" : isZorgKaart(id) ? "zorgtraject" : isEpiKaart(id) ? "epidemiologie" : isOncoKaart(id) ? "oncologie" : isBiostatKaart(id) ? "biostatistiek" : isAdemKaart(id) ? "adem" : isNefroKaart(id) ? "nefro" : isBioKaart(id) ? "biochemie" : isCelKaart(id) ? "celbiologie" : isHistoKaart(id) ? "histologie" : isPsyKaart(id) ? "psychologie" : "anatomie");
+export const vakVan = (id: string): Vak => (isMpvKaart(id) ? "mpv" : isBiofysKaart(id) ? "biofysica" : isChemKaart(id) ? "chemie" : isMondzorgKaart(id) ? "mondzorg" : isMorfKaart(id) ? "morfologie" : isThkBioKaart(id) ? "biologie-thk" : isThkBiostatKaart(id) ? "thk-biostatistiek" : isThkKaart(id) ? "ontleedkunde-thk" : isSpijsKaart(id) ? "spijs" : isZorgKaart(id) ? "zorgtraject" : isEpiKaart(id) ? "epidemiologie" : isOncoKaart(id) ? "oncologie" : isBiostatKaart(id) ? "biostatistiek" : isAdemKaart(id) ? "adem" : isNefroKaart(id) ? "nefro" : isBioKaart(id) ? "biochemie" : isCelKaart(id) ? "celbiologie" : isHistoKaart(id) ? "histologie" : isPsyKaart(id) ? "psychologie" : "anatomie");
 
 export const isThkBiostatExamen = (e: { config: unknown }) => (e.config as { vak?: string } | null)?.vak === "thk-biostatistiek";
 
@@ -70,6 +73,8 @@ export const isThkBioExamen = (e: { config: unknown }) => (e.config as { vak?: s
 export const isBiofysExamen = (e: { config: unknown }) => (e.config as { vak?: string } | null)?.vak === "biofysica";
 
 export const isSpijsExamen = (e: { config: unknown }) => (e.config as { vak?: string } | null)?.vak === "spijs";
+
+export const isMpvExamen = (e: { config: unknown }) => (e.config as { vak?: string } | null)?.vak === "mpv";
 
 export const isMondzorgExamen = (e: { config: unknown }) => (e.config as { vak?: string } | null)?.vak === "mondzorg";
 
@@ -104,6 +109,8 @@ export function maakVraagVoor(spec: KaartSpec, ctx: Ctx, opt: MaakOpties = {}): 
   if (spec.type === "morf") return null;
   // Preventieve mondzorg heeft een eigen reeks (vakken/mondzorg/ui/Reeks.tsx)
   if (spec.type === "pmz") return null;
+  // Medische praktijkvoering heeft een eigen weergave (vakken/mpv/ui)
+  if (spec.type === "mpv") return null;
   // Biofysica heeft een eigen weergave (vakken/biofysica/ui/Vraag.tsx)
   if (spec.type === "biofys") return null;
   if (spec.type === "onco") return maakOncoVraag(spec, opt);

@@ -179,6 +179,23 @@ export const VAKKEN: VakInfo[] = [
     ],
   },
   {
+    id: "mpv", naam: "Medische praktijkvoering", kort: "MPV", icon: "Stethoscope", basis: "/mpv", sessie: "/mpv/sessie", jaar: "2e bachelor",
+    uitleg: "Modellen toepassen: consult, redeneren, EMD, veiligheid, palliatieve zorg",
+    paginas: [
+      start("/mpv"),
+      lezen("/mpv"), videos("/mpv"), groteLijn("/mpv"),
+      { to: "/mpv/modellen", label: "Modelkaarten", icon: "Lightbulb", groep: "leren" },
+      { to: "/mpv/diagram", label: "Diagnostisch diagram", icon: "SlidersHorizontal", groep: "leren" },
+      oefenen("/mpv/oefenen"),
+      { to: "/mpv/open", label: "Open vragen", icon: "MessageSquareText", groep: "oefenen" },
+      { to: "/mpv/trainers", label: "Trainers", icon: "Calculator", groep: "oefenen" },
+      { to: "/mpv/flashcards", label: "Flashcards", icon: "Layers", groep: "oefenen" },
+      examen("/mpv/examen"),
+      { to: "/mpv/oud", label: "Oude examens", icon: "Archive", groep: "examen" },
+      rapport("/mpv/rapport"),
+    ],
+  },
+  {
     id: "oncologie", naam: "Oncologie", kort: "Onco", icon: "Ribbon", basis: "/onco", sessie: "/onco/sessie", jaar: "3e bachelor",
     uitleg: "Begrippen, mechanismen en open vragen",
     paginas: [
