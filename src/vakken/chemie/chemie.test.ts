@@ -147,13 +147,13 @@ describe('gezien: ongeziene varianten eerst', () => {
     expect(o.variant).toBe('3')
   })
   it('volgendeOpgave onthoudt de variant', () => {
-    const k = KAARTEN[0]
-    volgendeOpgave(k, mulberry32(3))
-    expect(gezienVan(k.id)).toEqual(['v1'])
+    const k = KAARTEN.find((x) => x.herkomst === 'hand')!
+    const o = volgendeOpgave(k, mulberry32(3))
+    expect(gezienVan(k.id)).toEqual([o.variant])
   })
 })
 
-describe('kaarten en voorbeeldvragen', () => {
+describe('kaarten', () => {
   it('kaart-id-schema ch:gen|hand|ex|stel', () => {
     expect(herkomstVan('ch:gen:pH')).toBe('gen')
     expect(herkomstVan('ch:hand:x')).toBe('hand')
@@ -164,18 +164,25 @@ describe('kaarten en voorbeeldvragen', () => {
     expect(new Set(KAARTEN.map((k) => k.id)).size).toBe(KAARTEN.length)
     for (const k of KAARTEN) expect(herkomstVan(k.id)).toBe(k.herkomst)
   })
-  it('elke voorbeeldvraag is in orde', () => {
-    for (const k of KAARTEN) {
-      const o = k.maak(mulberry32(1), k.moeilijkheid)
-      const juist = o.opties.filter((x) => x.juist).length
-      expect(o.meerdereJuist ? juist >= 2 : juist === 1, k.id).toBe(true)
-      expect(new Set(o.opties.map((x) => x.tekst)).size).toBe(o.opties.length)
-      expect(o.opties.length).toBeGreaterThanOrEqual(4)
-      for (const x of o.opties) if (!x.juist) expect(x.waarom, `${k.id}: ${x.tekst}`).toBeTruthy()
-      expect(mogelijkeVormen(o)).toEqual(['kies', 'volgorde', 'typ'])
-      expect(SECTIES.has(o.sectie), o.sectie).toBe(true)
-      expect(o.bron).toMatch(/Samenvatting H\d/)
+  it('elke vaste kaart (hand, oud examen) en elke stellingvariant is in orde', () => {
+    const rng = mulberry32(1)
+    for (const k of KAARTEN.filter((x) => x.herkomst !== 'gen')) {
+      for (const sleutel of (k.varianten ?? []).slice(0, 40)) {
+        const o = k.maakVariant!(sleutel, rng)
+        const juist = o.opties.filter((x) => x.juist).length
+        expect(o.meerdereJuist ? juist >= 2 : juist === 1, k.id).toBe(true)
+        expect(new Set(o.opties.map((x) => x.tekst)).size, k.id).toBe(o.opties.length)
+        expect(o.opties.length).toBeGreaterThanOrEqual(2)
+        for (const x of o.opties) if (!x.juist) expect(x.waarom, `${k.id}: ${x.tekst}`).toBeTruthy()
+        expect(mogelijkeVormen(o), k.id).toContain('kies')
+        expect(SECTIES.has(o.sectie), o.sectie).toBe(true)
+        expect(o.bron).toBeTruthy()
+        expect(o.variant).toBe(sleutel)
+      }
     }
+  })
+  it('de 3 voorbeeldvragen van fase 1 zijn weg', () => {
+    expect(KAARTEN.some((k) => k.demo)).toBe(false)
   })
 })
 

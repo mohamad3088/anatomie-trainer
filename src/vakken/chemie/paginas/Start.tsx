@@ -73,7 +73,7 @@ export default function ChemStart() {
 
       <section className="kerncijfers">
         <div className="card"><p className="text-2xl font-bold">{begrepen}/{secties.length}</p><p className="text-xs text-slate-500">secties begrepen (H1–H8)</p></div>
-        <div className="card"><p className="text-2xl font-bold">{KAARTEN.length}</p><p className="text-xs text-slate-500">voorbeeldvragen (bank volgt)</p></div>
+        <div className="card"><p className="text-2xl font-bold">{KAARTEN.length}</p><p className="text-xs text-slate-500">oefenkaarten ({KAARTEN.filter((k) => k.herkomst === 'gen').length} generatoren, {KAARTEN.filter((k) => k.herkomst === 'ex').length} oude examenvragen)</p></div>
         <div className="card"><p className="text-2xl font-bold">{dagen ?? '?'}</p><p className="text-xs text-slate-500">dagen tot examen</p></div>
         <div className="card"><p className="text-2xl font-bold">{inst.examenMinuten}</p><p className="text-xs text-slate-500">minuten voor chemie (examen 3 u voor 3 delen)</p></div>
       </section>

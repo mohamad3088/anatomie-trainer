@@ -9,6 +9,7 @@ import { shuffle } from '../../../lib/questions'
 import { Volgorde } from '../../zorgtraject/ui/Volgorde'
 import { beoordeelVerantwoording } from '../claude'
 import { goedGegokt, scoreAntwoord, scoreKies, scoreRubriek, scoreVolgorde } from '../score'
+import { Figuur } from './figuren/Figuur'
 import { VAARDIGHEID_LABEL, VORM_LABEL, type Opgave, type Uitkomst, type VerantwoordingsVorm } from '../types'
 
 const LETTERS = 'ABCDEFGH'
@@ -75,10 +76,17 @@ export default function OpgaveKaart({ opgave, vorm, onKlaar }: { opgave: Opgave;
         <span className="chip">{opgave.hoofdstuk.replace('CH', 'H')}</span>
         <span className="chip">{VAARDIGHEID_LABEL[opgave.vaardigheid]}</span>
         {opgave.klassieker && <span className="chip !bg-amber-100 !text-amber-900 dark:!bg-amber-900/40 dark:!text-amber-100">Klassieker</span>}
+        {opgave.zitting && <span className="chip">Oud examen · {opgave.zitting}</span>}
+        {opgave.aangevuld && <span className="chip !bg-sky-100 !text-sky-900 dark:!bg-sky-900/40 dark:!text-sky-100" title={opgave.aangevuld}>Aangevuld</span>}
         {opgave.teControleren && <span className="chip !bg-yellow-200 !text-yellow-900">Te controleren</span>}
       </div>
 
-      <p className="text-[1.05rem] font-medium leading-relaxed">{opgave.stam}</p>
+      <p className="whitespace-pre-line text-[1.05rem] font-medium leading-relaxed">{opgave.stam}</p>
+      {opgave.aangevuld && <p className="text-xs text-slate-500 dark:text-slate-400">Onvolledig overgeleverd, aangevuld: {opgave.aangevuld}</p>}
+      {opgave.figuur && <Figuur figuur={opgave.figuur} />}
+      {opgave.figuurTekst && (
+        <p className="rounded-xl border border-dashed border-slate-300 bg-slate-50 px-3 py-2 text-sm text-slate-700 dark:border-slate-600 dark:bg-slate-800/60 dark:text-slate-300"><b>Figuur:</b> {opgave.figuurTekst}</p>
+      )}
       {opgave.meerdereJuist && <p className="text-sm font-semibold text-teal-700 dark:text-teal-300">Meerdere antwoorden kunnen juist zijn: duid ze allemaal aan.</p>}
 
       {/* stap 1: antwoord */}

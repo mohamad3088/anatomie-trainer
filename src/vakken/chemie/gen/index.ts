@@ -1,0 +1,8 @@
+// Alle chemiegeneratoren. Een nieuw bestand hier toevoegen; id's (`ch:gen:<naam>`) nooit hernoemen (voortgang).
+// De generatoren van H1–H5 (gen/struct/) worden later samengevoegd.
+import type { Generator } from './basis'
+import { LECHATELIER_GENERATOREN } from './lechatelier'
+
+export type { Generator } from './basis'
+
+export const GENERATOREN: Generator[] = [...LECHATELIER_GENERATOREN]

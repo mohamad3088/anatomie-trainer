@@ -89,6 +89,8 @@ export type Opgave = {
   zitting?: string
   /** oude examenvraag die onvolledig overgeleverd is: wat er aangevuld werd en waarom */
   aangevuld?: string
+  /** de opties niet schudden (twee stellingen, oplopende getallen) */
+  vasteVolgorde?: boolean
   /** vorm uit de vragenbank (mc, welkeFout, tweeStellingen …): alleen ter informatie, het blijft meerkeuze */
   vorm?: string
 }
