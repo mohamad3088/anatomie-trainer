@@ -2,7 +2,7 @@
 // (dat doet ./cloud, dynamisch), zodat het inlogscherm snel verschijnt.
 //
 // Firestore (firestore.rules):
-//   toegang/{uid}     { naam, email, bevestigd, status: "wacht"|"goed"|"geblokkeerd", alles, vakken[], aangevraagd }
+//   toegang/{uid}     { naam, email, telefoon, bevestigd, status: "wacht"|"goed"|"geblokkeerd", alles, vakken[], aangevraagd }
 //                     de gebruiker maakt zijn eigen aanvraag (altijd "wacht", zonder vakken); alleen een beheerder wijzigt ze
 //   beheerders/{uid}  bestaat = beheerder (alleen aan te maken in de Firebase-console)
 //
@@ -13,7 +13,14 @@ import { VAKKEN, type VakInfo } from "../vakken/register";
 import { BRONNEN } from "../lib/zoek";
 
 export type Status = "wacht" | "goed" | "geblokkeerd";
-export type Toegang = { status: Status; alles: boolean; vakken: string[]; beheerder: boolean };
+export type Toegang = { status: Status; alles: boolean; vakken: string[]; beheerder: boolean; /** door de gebruiker zelf opgegeven; "" of ontbreekt = nog niet */ telefoon?: string };
+
+/** Een telefoonnummer zoals de regels het aanvaarden: cijfers met eventueel +, spaties, haakjes, punten, streepjes; minstens 8 cijfers. */
+export function nettelefoon(v: string): string | null {
+  const s = v.trim().replace(/\s+/g, " ");
+  if (!/^[+0-9 ()./-]{8,25}$/.test(s)) return null;
+  return s.replace(/\D/g, "").length >= 8 ? s : null;
+}
 export type Wie = { uid: string; naam: string; email: string };
 export type Stand =
   | { fase: "uit" }                      // geen poort (lokaal ontwikkelen of site zonder Firebase)

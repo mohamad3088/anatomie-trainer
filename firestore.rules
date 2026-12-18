@@ -27,12 +27,17 @@ service cloud.firestore {
       allow get: if request.auth != null && request.auth.uid == uid;
       allow list, write: if false;
     }
+    // Telefoonnummer bij de aanvraag: cijfers met eventueel +, spaties, haakjes, punten, streepjes.
+    function telefoonOk(d) {
+      return !('telefoon' in d) || (d.telefoon is string && d.telefoon.matches('^[+0-9 ()./-]{8,25}$'));
+    }
     match /toegang/{uid} {
       allow get: if request.auth != null && request.auth.uid == uid;
       allow read: if isBeheerder();
       // Zelf aanvragen: altijd "wacht" en zonder vakken, met het e-mailadres uit het inlogbewijs.
       allow create: if request.auth != null && request.auth.uid == uid
-        && request.resource.data.keys().hasOnly(['naam', 'email', 'bevestigd', 'status', 'alles', 'vakken', 'aangevraagd'])
+        && request.resource.data.keys().hasOnly(['naam', 'email', 'telefoon', 'bevestigd', 'status', 'alles', 'vakken', 'aangevraagd'])
+        && telefoonOk(request.resource.data)
         && request.resource.data.status == 'wacht'
         && request.resource.data.alles == false
         && request.resource.data.vakken == []
@@ -40,6 +45,10 @@ service cloud.firestore {
         && request.resource.data.email == request.auth.token.get('email', '')
         && request.resource.data.bevestigd == request.auth.token.get('email_verified', false)
         && request.resource.data.aangevraagd == request.time;
+      // Zelf alleen het telefoonnummer invullen of verbeteren, niets anders.
+      allow update: if request.auth != null && request.auth.uid == uid
+        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['telefoon'])
+        && 'telefoon' in request.resource.data && telefoonOk(request.resource.data);
       allow update, delete: if isBeheerder();
     }
     // Al de rest: dicht.

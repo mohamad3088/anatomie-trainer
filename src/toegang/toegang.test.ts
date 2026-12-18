@@ -54,3 +54,14 @@ describe("toegangspoort", () => {
     }
   });
 });
+
+import { nettelefoon } from "./toegang";
+describe("telefoonnummer bij de aanvraag", () => {
+  it("aanvaardt gewone schrijfwijzen en weigert de rest", () => {
+    expect(nettelefoon(" +32 470 12 34 56 ")).toBe("+32 470 12 34 56");
+    expect(nettelefoon("0470/12.34.56")).toBe("0470/12.34.56");
+    expect(nettelefoon("12345")).toBeNull();
+    expect(nettelefoon("bel mij maar")).toBeNull();
+    expect(nettelefoon("+++ --- ///")).toBeNull();
+  });
+});

@@ -43,6 +43,9 @@ function IndelingKeuze({ a, zelf, pas }: { a: Aanvraag; zelf?: Opleiding; pas: (
   );
 }
 
+/** Nummer voor een WhatsApp-link: alleen cijfers, internationaal (een nummer dat met 0 begint, telt als Belgisch). */
+const waNummer = (t: string) => { const c = t.replace(/\D/g, ""); return c.startsWith("00") ? c.slice(2) : c.startsWith("0") ? "32" + c.slice(1) : c; };
+
 function Rij({ a, ik, zelf, pas, wis }: { a: Aanvraag; ik: boolean; zelf?: Opleiding; pas: (deel: Wijziging) => void; wis: () => void }) {
   const [open, setOpen] = useState(a.status === "wacht");
   const gekozen = a.vakken.filter((v) => BEKEND.has(v));
@@ -65,6 +68,9 @@ function Rij({ a, ik, zelf, pas, wis }: { a: Aanvraag; ik: boolean; zelf?: Oplei
         <div className="min-w-0 flex-1">
           <p className="truncate font-semibold">{a.naam || "Zonder naam"}</p>
           <p className="truncate text-sm text-slate-500">{a.email || "geen e-mailadres"}</p>
+          <p className="truncate text-sm text-slate-500">{a.telefoon
+            ? <>Tel. <a className="font-medium text-teal-700 underline dark:text-teal-300" href={`https://wa.me/${waNummer(a.telefoon)}`} target="_blank" rel="noreferrer" title="Open in WhatsApp">{a.telefoon}</a></>
+            : "Geen telefoonnummer opgegeven"}</p>
           <p className="mt-1 flex flex-wrap items-center gap-2 text-xs text-slate-500">
             <span className={`rounded-full px-2 py-0.5 font-medium ${KLEUR[a.status]}`}>{NAAM[a.status]}</span>
             {!a.bevestigd && <span className="rounded-full bg-slate-100 px-2 py-0.5 dark:bg-slate-800" title="Account met e-mail en wachtwoord: het e-mailadres is niet gecontroleerd. Iemand kan dus een adres van een ander invullen.">E-mailadres niet bevestigd</span>}

@@ -12,7 +12,7 @@ const lijst = (v: unknown): string[] => (Array.isArray(v) ? v.filter((x): x is s
 
 /**
  * De toegang van wie nu ingelogd is; null = niemand ingelogd.
- * Wie nog geen aanvraag heeft, krijgt er hier een (status "wacht", geen vakken).
+ * Wie nog geen aanvraag heeft, staat op "wacht" zonder telefoonnummer: de poort vraagt dat nummer en roept dan `vraagAan` aan.
  */
 export async function haal(): Promise<{ wie: Wie; toegang: Toegang } | null> {
   const { fs, gebruiker: u } = await verbinding();
@@ -20,19 +20,24 @@ export async function haal(): Promise<{ wie: Wie; toegang: Toegang } | null> {
   const ref = doc(fs, "toegang", u.uid);
   const [b, t] = await Promise.all([getDoc(doc(fs, "beheerders", u.uid)), getDoc(ref)]);
   const wie: Wie = { uid: u.uid, naam: u.displayName ?? u.email ?? "Gebruiker", email: u.email ?? "" };
-  let d: Ruw | undefined = t.data();
-  if (!t.exists()) {
-    // E-mail en "bevestigd" moeten gelijk zijn aan wat in het inlogbewijs staat (firestore.rules controleert dat).
-    const claims = (await u.getIdTokenResult()).claims;
-    d = { naam: wie.naam.slice(0, 100), email: String(claims.email ?? ""), bevestigd: claims.email_verified === true, status: "wacht", alles: false, vakken: [] };
-    await setDoc(ref, { ...d, aangevraagd: serverTimestamp() });
-  }
-  return { wie, toegang: { status: status(d?.status), alles: d?.alles === true, vakken: lijst(d?.vakken), beheerder: b.exists() } };
+  const d: Ruw | undefined = t.data();
+  return { wie, toegang: { status: status(d?.status), alles: d?.alles === true, vakken: lijst(d?.vakken), beheerder: b.exists(), telefoon: typeof d?.telefoon === "string" ? d.telefoon : "" } };
+}
+
+/** Verstuurt de aanvraag met het telefoonnummer (of vult het nummer aan bij een aanvraag die al bestond). */
+export async function vraagAan(telefoon: string): Promise<void> {
+  const { fs, gebruiker: u } = await verbinding();
+  if (!u) throw new Error("Niet ingelogd");
+  const ref = doc(fs, "toegang", u.uid);
+  if ((await getDoc(ref)).exists()) { await updateDoc(ref, { telefoon }); return; }
+  // E-mail en "bevestigd" moeten gelijk zijn aan wat in het inlogbewijs staat (firestore.rules controleert dat).
+  const claims = (await u.getIdTokenResult()).claims;
+  await setDoc(ref, { naam: (u.displayName ?? u.email ?? "Gebruiker").slice(0, 100), email: String(claims.email ?? ""), telefoon, bevestigd: claims.email_verified === true, status: "wacht", alles: false, vakken: [], aangevraagd: serverTimestamp() });
 }
 
 // ---------- beheer ----------
 export type Aanvraag = {
-  uid: string; naam: string; email: string; bevestigd: boolean; status: Status; alles: boolean; vakken: string[]; aangevraagd: number;
+  uid: string; naam: string; email: string; telefoon: string; bevestigd: boolean; status: Status; alles: boolean; vakken: string[]; aangevraagd: number;
   /** indeling door de beheerder ("" = nog niet ingedeeld) */
   opleiding: Opleiding | ""; jaar: string;
 };
@@ -45,7 +50,7 @@ export async function alleAanvragen(): Promise<Aanvraag[]> {
   const snap = await getDocs(collection(fs, "toegang"));
   return snap.docs.map((s) => {
     const d = s.data() as Ruw;
-    return { uid: s.id, naam: String(d.naam ?? ""), email: String(d.email ?? ""), bevestigd: d.bevestigd === true, status: status(d.status), alles: d.alles === true, vakken: lijst(d.vakken), aangevraagd: ms(d.aangevraagd),
+    return { uid: s.id, naam: String(d.naam ?? ""), email: String(d.email ?? ""), telefoon: typeof d.telefoon === "string" ? d.telefoon : "", bevestigd: d.bevestigd === true, status: status(d.status), alles: d.alles === true, vakken: lijst(d.vakken), aangevraagd: ms(d.aangevraagd),
       opleiding: isOpleiding(d.opleiding) ? d.opleiding : ("" as const), jaar: typeof d.jaar === "string" ? d.jaar : "" };
   }).sort((a, b) => b.aangevraagd - a.aangevraagd);
 }
