@@ -134,7 +134,7 @@
    "mist": "De momentarm als loodrechte afstand tot de drager, de afhankelijkheid van de gekozen as en de orthodontie (geroteerde tand, twee krachten)."
   }
  ],
- "bf2-statisch-evenwicht-hefbomen": [
+ "bf2-hefboom": [
   {
    "id": "uZ5Sm2NFuGM",
    "start": 840,
@@ -142,8 +142,7 @@
    "titel": "Musculoskeletal System | Muscle Mechanics | Types of Contractions & Levers",
    "kanaal": "Ninja Nerd",
    "dekt": "Principe van de hefboom: steunpunt, inspanningskracht en last, de krachtmomenten links en rechts, kracht- en lastarm en het mechanisch voordeel (eersteklashefboom).",
-   "mist": "De twee evenwichtsvoorwaarden ΣF = 0 en Στ = 0, de vrije keuze van de rotatieas, scharnierkrachten en de examenvragen (staaf met bol, mobiel).",
-   "bij": "De hefboom"
+   "mist": "De twee evenwichtsvoorwaarden ΣF = 0 en Στ = 0, de vrije keuze van de rotatieas, scharnierkrachten en de examenvragen (staaf met bol, mobiel)."
   }
  ],
  "bf2-biomechanica-statica-lichaam": [
@@ -210,7 +209,9 @@
    "kanaal": "Professor Dave Explains",
    "dekt": "Viscositeit als weerstand tegen stroming, gemeten met een vallende bol, en de invloed van intermoleculaire krachten, molecuulgrootte en temperatuur.",
    "mist": "F = ηAv/l, de eenheid Pa·s, newtoniaans tegenover niet-newtoniaans (tandpasta, bloed) en het parabolisch snelheidsprofiel."
-  },
+  }
+ ],
+ "bf4-stroming-door-buis": [
   {
    "id": "2g7pFPXG2eE",
    "start": 967,
@@ -218,8 +219,7 @@
    "titel": "Cardiovascular | Fundamentals of Blood Pressure",
    "kanaal": "Ninja Nerd",
    "dekt": "Stromingsweerstand in een bloedvat volgens Poiseuille: evenredig met viscositeit en lengte, omgekeerd evenredig met de straal tot de vierde macht, en vasodilatatie en vasoconstrictie.",
-   "mist": "De volledige formule ΔV/Δt = π(P₁−P₂)a⁴/(8ηL) en het parabolisch profiel.",
-   "bij": "Stroming door een buis"
+   "mist": "De volledige formule ΔV/Δt = π(P₁−P₂)a⁴/(8ηL) en het parabolisch profiel."
   }
  ],
  "bf4-oppervlaktespanning-capillariteit": [
@@ -244,7 +244,7 @@
    "mist": "Wrijving op een bol (Stokes 6πηrv en de v²-wet), het Reynoldsgetal met de grens 2300 en de berekening van de kritische snelheid in de aorta."
   }
  ],
- "bf4-hart-als-pomp": [
+ "bf4-continuiteit-bloedsomloop": [
   {
    "id": "2g7pFPXG2eE",
    "start": 624,
@@ -252,9 +252,10 @@
    "titel": "Cardiovascular | Fundamentals of Blood Pressure",
    "kanaal": "Ninja Nerd",
    "dekt": "Totale doorsnede van aorta, arteriën, arteriolen, capillairen en venen, en waarom het bloed in de capillairen het traagst stroomt.",
-   "mist": "De berekening van het aantal capillairen met A₁v₁ = N·A₂v₂.",
-   "bij": "Continuïteit in de bloedsomloop"
-  },
+   "mist": "De berekening van het aantal capillairen met A₁v₁ = N·A₂v₂."
+  }
+ ],
+ "bf4-bloeddrukmeting-met-sfygmomanometer": [
   {
    "id": "2g7pFPXG2eE",
    "start": 2249,
@@ -262,11 +263,10 @@
    "titel": "Cardiovascular | Fundamentals of Blood Pressure",
    "kanaal": "Ninja Nerd",
    "dekt": "Bloeddrukmeting met manchet en stethoscoop: Korotkofftonen bij turbulente stroming geven de systolische druk, het verdwijnen ervan de diastolische.",
-   "mist": "Poiseuille als wet van Ohm (ΔP = R_s·Q), serie- en parallelschakeling van bloedvaten en de rekenvoorbeelden.",
-   "bij": "Bloeddrukmeting met de sfygmomanometer"
+   "mist": "Poiseuille als wet van Ohm (ΔP = R_s·Q), serie- en parallelschakeling van bloedvaten en de rekenvoorbeelden."
   }
  ],
- "bf4-opbouw": [
+ "bf4-inspiratie-expiratie": [
   {
    "id": "LewPdsjzEic",
    "start": 631,
@@ -274,9 +274,10 @@
    "titel": "Respiratory | Mechanics of Breathing: Inspiration | Part 2",
    "kanaal": "Ninja Nerd",
    "dekt": "Inspiratie: het volume van de borstkas stijgt, de intrapleurale en intrapulmonale druk dalen onder de atmosferische druk, en lucht stroomt naar binnen tot de drukken weer gelijk zijn.",
-   "mist": "Compliantie (140 mL/mmHg) en elastantie, luchtwegweerstand en diffusie.",
-   "bij": "Inspiratie en expiratie"
-  },
+   "mist": "Compliantie (140 mL/mmHg) en elastantie, luchtwegweerstand en diffusie."
+  }
+ ],
+ "bf4-oppervlaktespanning-surfactant": [
   {
    "id": "gjLCu8qe2nI",
    "start": 2190,
@@ -284,8 +285,7 @@
    "titel": "Respiratory | Surface Tension & Surfactant in Alveoli",
    "kanaal": "Ninja Nerd",
    "dekt": "Hoe surfactant de oppervlaktespanning verlaagt en hoe de verdeling ervan meeschaalt met de straal, zodat kleine alveolen niet dichtklappen.",
-   "mist": "Het verband met de compliantie en de getallen uit de les (alveolen 0,1 mm, enkele mmHg).",
-   "bij": "Oppervlaktespanning en surfactant"
+   "mist": "Het verband met de compliantie en de getallen uit de les (alveolen 0,1 mm, enkele mmHg)."
   }
  ],
  "bf5-wat-is-golf": [

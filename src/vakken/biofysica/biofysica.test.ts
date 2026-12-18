@@ -82,9 +82,9 @@ describe('registratie', () => {
     expect(jaarLabel(bf)).toBe('Tandheelkunde · 1e bachelor')
     expect(groepeer(VAKKEN, 'tandheelkunde').find((g) => g.vakken.includes(bf))?.label).toBe('Tandheelkunde · 1e bachelor')
   })
-  it('routes onder /biofys; onderbalk zonder Oefenen tot er een oefenpagina is', () => {
+  it('routes onder /biofys; onderbalk Start, Lezen, Oefenen, Proefexamen', () => {
     expect(vakVanRoute('/biofys')).toBe('biofysica')
     expect(vakVanRoute('/biofys/lezen/bf2-de-hefboom')).toBe('biofysica')
-    expect(kernPaginas(bf).map((p) => p.label)).toEqual(['Start', 'Lezen', 'Oefenvragen (uitgewerkt)'])
+    expect(kernPaginas(bf).map((p) => p.label)).toEqual(['Start', 'Lezen', 'Oefenen', 'Proefexamen'])
   })
 })

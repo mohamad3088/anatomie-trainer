@@ -192,7 +192,19 @@ if (fs.existsSync(videoBron)) {
       const s = I.sectieBijKop(Number(String(v.hoofdstuk).replace(/\D/g, '')), v.kop)
       if (!s) fout('videos_biofysica.json', v.id, `kop "${v.kop}" niet gevonden`)
       else if (!KANALEN.includes(v.kanaal)) console.log(`let op: video ${v.id}: kanaal ${v.kanaal} niet goedgekeurd (overgeslagen)`)
-      else (videos[s] ??= []).push(Object.fromEntries(Object.entries({ id: v.id, start: v.start, einde: v.einde, titel: v.titel, kanaal: v.kanaal, dekt: v.dekt, mist: v.mist, bij: v.bij }).filter(([, w]) => w !== undefined && w !== '')))
+      else {
+        // `bij` moet letterlijk in de sectie staan (vakken/videoPlaats.ts). Is het de titel van een andere sectie van
+        // hetzelfde hoofdstuk (een subkop), dan hoort de video daar; anders valt `bij` weg (video onderaan).
+        let sectie = s
+        let bij = v.bij
+        if (bij && !JSON.stringify(I.SECTIES.get(s)?.blokken ?? []).includes(bij)) {
+          const sub = [...I.SECTIES.values()].find((x) => x.titel === bij && x.id.split('-')[0] === s.split('-')[0])
+          if (sub) sectie = sub.id
+          else console.log(`let op: video ${v.id}: "${bij}" staat niet in ${s} (video onderaan)`)
+          bij = undefined
+        }
+        ;(videos[sectie] ??= []).push(Object.fromEntries(Object.entries({ id: v.id, start: v.start, einde: v.einde, titel: v.titel, kanaal: v.kanaal, dekt: v.dekt, mist: v.mist, bij }).filter(([, w]) => w !== undefined && w !== '')))
+      }
     }
 } else console.log("Video's: ../voorstellen/videos_biofysica.json bestaat nog niet")
 
