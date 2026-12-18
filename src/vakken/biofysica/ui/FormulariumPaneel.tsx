@@ -1,5 +1,5 @@
 // Het formularium (PDF zoals op het examen) naast de vragen: een paneel rechts op een breed scherm, schermvullend op
-// gsm, met een knop om het in een nieuw tabblad te openen en een link naar de overgetypte versie (KaTeX).
+// gsm (de vraag blijft ernaast bruikbaar), met een knop om het in een nieuw tabblad te openen en een link naar de overgetypte versie (KaTeX).
 import { useState } from 'react'
 import { Link } from 'react-router-dom'
 import Icoon from '../../../components/Icoon'
@@ -14,8 +14,9 @@ export default function FormulariumKnop() {
         <Icoon naam="FileText" size={16} /> Formularium
       </button>
       {open && (
-        <div className="fixed inset-0 z-50 flex justify-end bg-slate-950/30" role="dialog" aria-label="Formularium" onClick={() => setOpen(false)}>
-          <div className="flex h-full w-full flex-col bg-white shadow-2xl sm:w-[min(46rem,55vw)] dark:bg-slate-950" onClick={(e) => e.stopPropagation()}>
+        // geen achtergrond die klikken opvangt: op een breed scherm blijft de vraag links bruikbaar
+        <div className="pointer-events-none fixed inset-0 z-50 flex justify-end" role="dialog" aria-label="Formularium">
+          <div className="pointer-events-auto flex h-full w-full flex-col border-l border-slate-200 bg-white shadow-2xl sm:w-[min(46rem,50vw)] dark:border-slate-800 dark:bg-slate-950">
             <div className="flex flex-wrap items-center gap-2 border-b border-slate-200 p-3 dark:border-slate-800">
               <h2 className="mr-auto font-bold">Formularium</h2>
               <Link className="btn" to="/biofys/formularium" onClick={() => setOpen(false)}>Overgetypt</Link>

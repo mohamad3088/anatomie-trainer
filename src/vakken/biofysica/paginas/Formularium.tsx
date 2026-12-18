@@ -8,6 +8,9 @@ import { getal } from '../getal'
 import Formule from '../ui/Formule'
 import { FORMULARIUM_PDF } from '../ui/FormulariumPaneel'
 
+/** Een "formule" die alleen tekst is (\\text{…}) wordt gewone tekst: KaTeX breekt geen lange zinnen af. */
+const alleenTekst = (latex: string) => /^\\text\{([^{}]*)\}\.?$/.exec(latex.trim())?.[1]
+
 export default function BiofysFormularium() {
   return (
     <div className="space-y-5">
@@ -20,12 +23,12 @@ export default function BiofysFormularium() {
       <div className="grid gap-4 lg:grid-cols-2">
         {FORMULARIUM.rubrieken.map((r) => (
           <section key={r.titel} className="card space-y-2">
-            <h2 className="font-bold">{r.titel.replace(/\uFFFD/g, '–')}</h2>
+            <h2 className="font-bold">{r.titel}</h2>
             <dl className="space-y-2 text-sm">
               {r.formules.map((f, i) => (
-                <div key={i} className="overflow-x-auto">
+                <div key={i} className="overflow-x-auto overflow-y-hidden">
                   <dt className="text-xs text-slate-500 dark:text-slate-400">{f.naam}</dt>
-                  <dd>{f.latex ? <Formule tex={f.latex} /> : <em>(niet overgetypt: zie PDF)</em>}</dd>
+                  <dd>{!f.latex ? <em>(niet overgetypt: zie PDF)</em> : alleenTekst(f.latex) ?? <Formule tex={f.latex} />}</dd>
                 </div>
               ))}
             </dl>
