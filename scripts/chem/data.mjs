@@ -47,7 +47,7 @@ for (const [bestand, groepen] of Object.entries(GROEPEN)) {
   const typen = new Set()
   const regels = [
     `// GEGENEREERD door scripts/chem/data.mjs uit bronnen/chemie/vragen/DATA_${bestand}.json: niet met de hand aanpassen.`,
-    '// Elk record heeft een `bron`; `teControleren: true` = twijfel (staat in TE_CONTROLEREN.md).',
+    '// Elk record heeft een `bron`; een gemarkeerd `teControleren` = twijfel (staat in TE_CONTROLEREN.md).',
   ]
   const blokken = []
   for (const [soort, [naam, type]] of Object.entries(groepen)) {

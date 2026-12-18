@@ -25,7 +25,14 @@ if (arg === '--te-controleren') {
     for (const [i, r] of tekst.split('\n').entries())
       if (/teControleren:\s*true/.test(r)) { regels.push(`- \`src/vakken/chemie/data/${String(f).replace(/\\/g, '/')}\` regel ${i + 1}`); n++ }
   }
-  if (!n) regels.push('Nog niets te controleren (fase 1: alleen drie tijdelijke voorbeeldvragen).')
+  // de geïmporteerde vragenbank (twijfel van de vragenmakers)
+  const inhoud = path.join(root, 'src/vakken/chemie/inhoud')
+  for (const f of ['hand.json', 'oud.json', 'stellingen.json']) {
+    if (!fs.existsSync(path.join(inhoud, f))) continue
+    for (const x of JSON.parse(fs.readFileSync(path.join(inhoud, f), 'utf8')))
+      if (x.teControleren || x.opgave?.teControleren) { regels.push(`- \`inhoud/${f}\` ${x.id}`); n++ }
+  }
+  if (!n) regels.push('Nog niets te controleren.')
   console.log(regels.join('\n'))
   process.exit(0)
 }

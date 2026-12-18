@@ -1,5 +1,5 @@
 // GEGENEREERD door scripts/chem/data.mjs uit bronnen/chemie/vragen/DATA_zuurbase.json: niet met de hand aanpassen.
-// Elk record heeft een `bron`; `teControleren: true` = twijfel (staat in TE_CONTROLEREN.md).
+// Elk record heeft een `bron`; een gemarkeerd `teControleren` = twijfel (staat in TE_CONTROLEREN.md).
 import type { DataRecord, Aminozuur, Base, Buffer, Drank, Indicator, Ionengedrag, Kw, Titratie, Zuur } from './typen'
 
 export const ZUREN: Zuur[] = [
