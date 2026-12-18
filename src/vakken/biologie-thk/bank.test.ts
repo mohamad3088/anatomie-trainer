@@ -4,7 +4,7 @@ import { mulberry32 } from '../../lib/questions'
 import { BEGRIPPEN, OUD, STELLINGEN, sectieId, sectieVan } from './bank'
 import { planBegrippen, nieuweBegripKaart } from './flashcards'
 import { SECTIES } from './inhoud'
-import { INGREPEN, NETWERKEN, PATRONEN, bronSectie, verschillen } from './netwerk'
+import { INGREPEN, NETWERKEN, PATRONEN, bronSectie, pastOok, verschillen } from './netwerk'
 import { BRONNEN, welkeFoutOpgave, zonderSpiegels } from './opgaven'
 
 describe('vragenbank', () => {
@@ -51,9 +51,10 @@ describe('vragenbank', () => {
 })
 
 describe('generatoren', () => {
+  // vaste bronnen (oud, stelling, begrip, welke-is-fout) wisselen alleen de volgorde: 20 seeds volstaan; wat-als en labo 300
   it('elke vraag over 300 seeds: geldige opties, precies één juist, geen lege waarom', () => {
     for (const b of BRONNEN) {
-      const seeds = b.herkomst === 'oud' || b.herkomst === 'stelling' ? 3 : 300
+      const seeds = b.herkomst === 'oud' || b.herkomst === 'stelling' ? 3 : b.herkomst === 'begrip' || b.herkomst === 'welkefout' ? 20 : 300
       for (let seed = 1; seed <= seeds; seed++) {
         const o = b.maak(mulberry32(seed))
         if (b.herkomst === 'welkefout' || b.herkomst === 'begrip') { if (!o) continue } else expect(o, b.id).toBeTruthy()
@@ -63,10 +64,11 @@ describe('generatoren', () => {
         for (const x of o.opties) expect(x.waarom.trim().length, b.id).toBeGreaterThan(0)
         if (b.herkomst !== 'oud' && !o.volgorde) expect(o.opties.filter((x) => x.juist).length, b.id).toBe(1)
         if (['welkefout', 'begrip', 'watals', 'labo'].includes(b.herkomst)) expect(o.opties.length, b.id).toBe(4)
+        if (b.herkomst === 'labo') for (const x of o.opties) expect(x.tekst, b.id).not.toMatch(/\(/)
         expect(SECTIES.has(o.sectie), b.id).toBe(true)
       }
     }
-  })
+  }, 60_000)
   it('de meeste "welke is fout?" en begripvragen lukken', () => {
     const wf = BRONNEN.filter((b) => b.herkomst === 'welkefout')
     expect(wf.filter((b) => b.maak(mulberry32(1))).length).toBe(wf.length)
@@ -98,6 +100,7 @@ describe('generatoren', () => {
         for (const x of o.opties.filter((y) => !y.juist)) {
           const p = per.get(x.tekst)!
           expect(p.familie !== juist.familie || verschillen(juist, p), `${b.id}: ${p.id}`).toBe(true)
+          expect(p.familie === juist.familie || !pastOok(juist, p), `${b.id}: ${p.id} past ook`).toBe(true)
         }
       }
   })

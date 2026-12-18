@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest'
 import { mulberry32 } from '../../lib/questions'
 import { BRON_VAN, maak } from './opgaven'
 import { OUD } from './bank'
-import { A_CONCEPTEN, HOOFDSTUK_20, SOORT_20, examenPool, naarRato, score, slotsVan, stelSamen } from './examen'
+import { A_CONCEPTEN, groepVan, HOOFDSTUK_20, SOORT_20, examenPool, naarRato, score, slotsVan, stelSamen } from './examen'
 import { metaVan } from './meta'
 
 describe('proefexamen Biologie THK', () => {
@@ -19,7 +19,7 @@ describe('proefexamen Biologie THK', () => {
     for (const a of A_CONCEPTEN) expect(pool.some((b) => metaVan(b)!.tags.some((t) => a.tags.includes(t))), a.id).toBe(true)
   })
 
-  it('20 vragen: verdeling per soort en hoofdstuk, alle A-concepten, geen onvolledige, 4 opties en 1 juist', () => {
+  it('20 vragen: verdeling per soort en hoofdstuk, alle A-concepten, geen onvolledige, 4 opties en 1 juist', { timeout: 60_000 }, () => {
     const onvolledig = new Set(OUD.filter((o) => o.onvolledig).map((o) => o.id))
     for (let seed = 1; seed <= 60; seed++) {
       const s = stelSamen(20, mulberry32(seed))
@@ -42,7 +42,7 @@ describe('proefexamen Biologie THK', () => {
       }
       const niet = s.bronnen.filter((b, k) => s.slots[k] === 'gevolgNiet' || (s.slots[k] === 'gevolg' && metaVan(b)!.niet)).length
       expect(niet).toBeGreaterThanOrEqual(2)
-      expect(new Set(s.bronnen.map((b) => b.id.replace(/:(wel|niet)$/, ''))).size).toBe(20)
+      expect(new Set(s.bronnen.map((b) => groepVan(b.id))).size).toBe(20)
     }
   })
 

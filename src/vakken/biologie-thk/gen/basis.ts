@@ -7,7 +7,8 @@ import type { Herkomst, Opgave } from '../opgaven'
 import type { Visueel } from './visueel'
 
 export type Gen = { id: string; herkomst: Herkomst; hoofdstuk: string; tand?: boolean; klassieker?: boolean; maak: (rng: Rng) => Opgave }
-export type Keuze = { tekst: string; juist: boolean; waarom: string }
+/** `betekenis`: wat een label-optie ("Lijn 2", "Spoor B") voorstelt; wordt gelogd voor de verwarringsparen */
+export type Keuze = { tekst: string; juist: boolean; waarom: string; betekenis?: string }
 
 export const kies = <T,>(a: readonly T[], rng: Rng): T => a[Math.floor(rng() * a.length)]
 export const letters = 'ABCDEFGH'

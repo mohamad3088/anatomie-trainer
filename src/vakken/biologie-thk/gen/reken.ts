@@ -11,12 +11,16 @@ const besluit = (mv: number) => (geeftAP(mv) ? 'actiepotentiaal' : 'geen actiepo
 const tussen = (rng: Rng, a: number, b: number) => a + Math.floor(rng() * (b - a + 1))
 
 // ---------- EPSP/IPSP-summatie (H4 › Synaptische integratie) ----------
+// H4 zegt "overschrijdt", H5 "bereikt": een som van precies −55 mV zou dubbelzinnig zijn, dus die komt hier niet voor.
 export function summatie(rng: Rng) {
-  const e = Array.from({ length: tussen(rng, 2, 3) }, () => tussen(rng, 3, 10))
-  const i = Array.from({ length: tussen(rng, 1, 2) }, () => tussen(rng, 2, 8))
-  const se = e.reduce((a, b) => a + b, 0)
-  const si = i.reduce((a, b) => a + b, 0)
-  return { e, i, v: RUST + se - si, zonderI: RUST + se, iPlus: RUST + se + si }
+  for (;;) {
+    const e = Array.from({ length: tussen(rng, 2, 3) }, () => tussen(rng, 3, 10))
+    const i = Array.from({ length: tussen(rng, 1, 2) }, () => tussen(rng, 2, 8))
+    const se = e.reduce((a, b) => a + b, 0)
+    const si = i.reduce((a, b) => a + b, 0)
+    const uit = { e, i, v: RUST + se - si, zonderI: RUST + se, iPlus: RUST + se + si }
+    if (![uit.v, uit.zonderI, uit.iPlus].includes(DREMPEL)) return uit
+  }
 }
 const summ: Gen = {
   id: 'bt:rk:summatie', herkomst: 'reken', hoofdstuk: 'BT4', klassieker: true,
@@ -26,10 +30,10 @@ const summ: Gen = {
     return opgave({
       id: 'bt:rk:summatie', herkomst: 'reken', hoofdstuk: 'BT4', kop: 'Synaptische integratie (summatie)', soort: 'rekenen', label: 'Rekenen · summatie',
       stam: `Rustpotentiaal −70 mV, drempel −55 mV. Tegelijk komen binnen: ${s.e.map((x) => `EPSP +${x} mV`).join(', ')} en ${s.i.map((x) => `IPSP −${x} mV`).join(', ')}. Wat is de potentiaal aan de axonheuvel, en volgt er een actiepotentiaal?`,
-      uitleg: `${som}. ${geeftAP(s.v) ? 'De drempel (−55 mV) wordt bereikt: actiepotentiaal.' : 'Onder de drempel (−55 mV): geen actiepotentiaal.'} Reken het altijd uit.`,
+      uitleg: `${som}. ${geeftAP(s.v) ? 'De som overschrijdt de drempel (−55 mV): actiepotentiaal.' : 'Onder de drempel (−55 mV): geen actiepotentiaal.'} Reken het altijd uit.`,
     }, [
       { tekst: `${nl(s.v)} mV: ${besluit(s.v)}`, juist: true, waarom: som },
-      { tekst: `${nl(s.v)} mV: ${geeftAP(s.v) ? 'geen actiepotentiaal' : 'actiepotentiaal'}`, juist: false, waarom: `Juiste som, verkeerd besluit: een actiepotentiaal volgt alleen vanaf −55 mV.` },
+      { tekst: `${nl(s.v)} mV: ${geeftAP(s.v) ? 'geen actiepotentiaal' : 'actiepotentiaal'}`, juist: false, waarom: `Juiste som, verkeerd besluit: een actiepotentiaal volgt alleen als de som de drempel (−55 mV) overschrijdt.` },
       { tekst: `${nl(s.zonderI)} mV: ${besluit(s.zonderI)}`, juist: false, waarom: 'De IPSP is vergeten: IPSP’s worden van de som afgetrokken.' },
       { tekst: `${nl(s.iPlus)} mV: ${besluit(s.iPlus)}`, juist: false, waarom: 'De IPSP is opgeteld in plaats van afgetrokken.' },
     ], rng)
