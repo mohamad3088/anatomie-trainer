@@ -1,6 +1,7 @@
 // Eén chemievraag in twee stappen, zoals op het examen: (1) antwoord kiezen, (2) verantwoorden. De verantwoording
 // wisselt af: kies de juiste redenering, zet de redeneerstappen in volgorde (slepen, ook touch) of typ ze en vink
 // daarna zelf de rubriek af (in dev kan Claude tegen dezelfde rubriek voorvinken). Pas daarna volgt de feedback.
+import { Sub } from './Sub'
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { Link } from 'react-router-dom'
 import Icoon from '../../../components/Icoon'
@@ -81,7 +82,7 @@ export default function OpgaveKaart({ opgave, vorm, onKlaar }: { opgave: Opgave;
         {opgave.teControleren && <span className="chip !bg-yellow-200 !text-yellow-900">Te controleren</span>}
       </div>
 
-      <p className="whitespace-pre-line text-[1.05rem] font-medium leading-relaxed">{opgave.stam}</p>
+      <p className="whitespace-pre-line text-[1.05rem] font-medium leading-relaxed"><Sub t={opgave.stam} /></p>
       {opgave.aangevuld && <p className="text-xs text-slate-500 dark:text-slate-400">Onvolledig overgeleverd, aangevuld: {opgave.aangevuld}</p>}
       {opgave.figuur && <Figuur figuur={opgave.figuur} />}
       {opgave.figuurTekst && (
@@ -101,8 +102,8 @@ export default function OpgaveKaart({ opgave, vorm, onKlaar }: { opgave: Opgave;
                 className={`flex w-full items-start gap-3 rounded-xl border px-3 py-2.5 text-left transition ${kleur} ${stap === 'antwoord' ? 'cursor-pointer hover:border-teal-400' : ''}`}>
                 <span className={`flex h-6 w-6 shrink-0 items-center justify-center ${opgave.meerdereJuist ? 'rounded-md' : 'rounded-full'} border text-xs font-bold ${aan ? 'border-teal-600 bg-teal-600 text-white' : 'border-slate-300 dark:border-slate-600'}`}>{LETTERS[i]}</span>
                 <span className="min-w-0 flex-1">
-                  {o.tekst}
-                  {klaar && o.waarom && <span className={`mt-1 block text-sm ${o.juist ? 'text-emerald-800 dark:text-emerald-200' : 'text-slate-600 dark:text-slate-400'}`}>{o.juist ? 'Juist: ' : 'Fout: '}{o.waarom}</span>}
+                  <Sub t={o.tekst} />
+                  {klaar && o.waarom && <span className={`mt-1 block text-sm ${o.juist ? 'text-emerald-800 dark:text-emerald-200' : 'text-slate-600 dark:text-slate-400'}`}>{o.juist ? 'Juist: ' : 'Fout: '}<Sub t={o.waarom} /></span>}
                 </span>
               </button>
             </li>
@@ -126,8 +127,8 @@ export default function OpgaveKaart({ opgave, vorm, onKlaar }: { opgave: Opgave;
                 return (
                   <li key={i}>
                     <button type="button" role="radio" aria-checked={aan} disabled={klaar} onClick={() => setRedenering(i)} className={`w-full rounded-xl border px-3 py-2 text-left text-sm transition ${kleur} ${klaar ? '' : 'cursor-pointer hover:border-teal-400'}`}>
-                      {r.tekst}
-                      {klaar && !r.juist && r.waarom && <span className="mt-1 block text-slate-600 dark:text-slate-400">Fout: {r.waarom}</span>}
+                      <Sub t={r.tekst} />
+                      {klaar && !r.juist && r.waarom && <span className="mt-1 block text-slate-600 dark:text-slate-400">Fout: <Sub t={r.waarom} /></span>}
                     </button>
                   </li>
                 )
@@ -153,7 +154,7 @@ export default function OpgaveKaart({ opgave, vorm, onKlaar }: { opgave: Opgave;
                       <li key={i}>
                         <label className="flex cursor-pointer items-start gap-2 text-sm">
                           <input type="checkbox" className="mt-0.5" disabled={klaar} checked={vinkjes[i]} onChange={(e) => setVinkjes((v) => v.map((x, j) => (j === i ? e.target.checked : x)))} />
-                          <span>{p.tekst}{p.gewicht && p.gewicht !== 1 ? <span className="text-slate-500"> ({p.gewicht} p)</span> : null}</span>
+                          <span><Sub t={p.tekst} />{p.gewicht && p.gewicht !== 1 ? <span className="text-slate-500"> ({p.gewicht} p)</span> : null}</span>
                         </label>
                       </li>
                     ))}
@@ -163,7 +164,7 @@ export default function OpgaveKaart({ opgave, vorm, onKlaar }: { opgave: Opgave;
                   )}
                   {claude.feedback && <p className="text-sm text-slate-600 dark:text-slate-400">Claude: {claude.feedback}</p>}
                   {claude.fout && <p className="text-sm text-rose-600">Claude kon niet nakijken: {claude.fout}</p>}
-                  <details className="text-sm"><summary className="cursor-pointer font-semibold">Modelantwoord</summary><p className="mt-1">{opgave.modelantwoord}</p></details>
+                  <details className="text-sm"><summary className="cursor-pointer font-semibold">Modelantwoord</summary><p className="mt-1"><Sub t={opgave.modelantwoord} /></p></details>
                 </div>
               )}
             </>
@@ -188,8 +189,8 @@ export default function OpgaveKaart({ opgave, vorm, onKlaar }: { opgave: Opgave;
           )}
           <div className="rounded-xl bg-slate-50 p-3 text-sm dark:bg-slate-800/60">
             <p className="font-semibold">De redenering die de prof wil zien</p>
-            <ol className="mt-1 list-decimal space-y-1 pl-5">{opgave.stappen.map((s, i) => <li key={i}>{s}</li>)}</ol>
-            {vorm !== 'typ' && <p className="mt-2"><b>Modelantwoord:</b> {opgave.modelantwoord}</p>}
+            <ol className="mt-1 list-decimal space-y-1 pl-5">{opgave.stappen.map((s, i) => <li key={i}><Sub t={s} /></li>)}</ol>
+            {vorm !== 'typ' && <p className="mt-2"><b>Modelantwoord:</b> <Sub t={opgave.modelantwoord} /></p>}
             <p className="mt-2 text-xs text-slate-500 dark:text-slate-400">Bron: <Link className="underline" to={`/chem/lezen/${opgave.sectie}`}>{opgave.bron}</Link></p>
           </div>
           <button className="btn btn-primary" onClick={() => onKlaar(uitkomst, Date.now() - start.current)}>Volgende<Icoon naam="ArrowRight" size={16} /></button>
