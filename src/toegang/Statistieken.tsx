@@ -5,6 +5,7 @@ import Icoon from "../components/Icoon";
 import { startBekijken } from "../sync/wachtrij";
 import { alleGebruiksgegevens } from "./cloud";
 import { bereken, type Dag, type GebruikerData } from "./statistiek";
+import { GEEN, GROEPEN_GEBRUIKERS, groepNaam, groepVan, groepVolgorde } from "./indeling";
 
 const PERIODES = [7, 30, 90] as const;
 const dagNaam = (d: string, lang = false) => new Date(`${d}T12:00:00`).toLocaleDateString("nl-BE", lang ? { weekday: "short", day: "numeric", month: "short" } : { day: "numeric", month: "short" });
@@ -69,9 +70,13 @@ export default function Statistieken() {
   const [data, setData] = useState<GebruikerData[] | null>(null);
   const [fout, setFout] = useState("");
   const [periode, setPeriode] = useState<(typeof PERIODES)[number]>(30);
+  const [groep, setGroep] = useState("alle");
+  const groepVanData = (g: GebruikerData) => groepVan({ opleiding: g.opleiding ?? "", jaar: g.jaar ?? "" });
   const laad = () => { setFout(""); alleGebruiksgegevens().then(setData).catch((e) => setFout(e instanceof Error ? e.message : String(e))); };
   useEffect(laad, []);
-  const s = useMemo(() => (data ? bereken(data, periode) : null), [data, periode]);
+  const s = useMemo(() => (data ? bereken(data.filter((g) => groep === "alle" || groepVanData(g) === groep), periode) : null), [data, periode, groep]);
+  const groepOpties = [...new Set([...GROEPEN_GEBRUIKERS.map((g) => g.id), ...(data ?? []).map(groepVanData), GEEN])].sort((a, b) => groepVolgorde(a) - groepVolgorde(b));
+  const tel = (id: string) => (data ?? []).filter((g) => groepVanData(g) === id).length;
 
   return (
     <main className="mx-auto min-h-screen w-full max-w-4xl space-y-5 p-4 pb-16 md:py-8">
@@ -87,7 +92,11 @@ export default function Statistieken() {
         </div>
       </div>
 
-      <div className="flex gap-2">
+      <div className="flex flex-wrap items-center gap-2">
+        <select className="input !w-auto" value={groep} onChange={(e) => setGroep(e.target.value)} aria-label="Groep">
+          <option value="alle">Alle gebruikers{data ? ` (${data.length})` : ""}</option>
+          {groepOpties.map((id) => <option key={id} value={id}>{groepNaam(id)}{data ? ` (${tel(id)})` : ""}</option>)}
+        </select>
         {PERIODES.map((p) => (
           <button key={p} onClick={() => setPeriode(p)} aria-pressed={periode === p}
             className={`rounded-full px-3.5 py-1.5 text-sm font-medium transition ${periode === p ? "bg-teal-600 text-white" : "bg-white text-slate-600 ring-1 ring-slate-200 hover:bg-slate-50 dark:bg-slate-900 dark:text-slate-300 dark:ring-slate-800 dark:hover:bg-slate-800"}`}>
@@ -107,14 +116,14 @@ export default function Statistieken() {
             <Tegel titel="Gemiddelde tijd" waarde={duur(s.minutenPerBezoek)} uitleg={`per gebruiker per dag · samen ${duur(s.totaalMinuten)}`} />
           </div>
           <Staven titel="Actieve gebruikers per dag" dagen={s.dagen} waarde={(d) => d.gebruikers} label={(d) => `${d.gebruikers} ${d.gebruikers === 1 ? "gebruiker" : "gebruikers"}`} />
-          <Staven titel="Tijd op de site per dag (alle gebruikers samen, in minuten)" dagen={s.dagen} waarde={(d) => Math.round(d.minuten)} label={(d) => `${duur(d.minuten)} · ${d.antwoorden} antwoorden`} />
+          <Staven titel="Tijd op de site per dag (samen, in minuten)" dagen={s.dagen} waarde={(d) => Math.round(d.minuten)} label={(d) => `${duur(d.minuten)} · ${d.antwoorden} antwoorden`} />
 
           <section className="card overflow-x-auto !p-0">
             <h2 className="p-4 pb-2 font-semibold">Per gebruiker <span className="text-sm font-normal text-slate-500">(laatste {periode} dagen)</span></h2>
             <table className="w-full text-sm">
               <thead className="text-left text-xs text-slate-500">
                 <tr className="border-b border-slate-200 dark:border-slate-800">
-                  <th className="px-4 py-2 font-medium">Naam</th><th className="px-2 py-2 font-medium">Laatst actief</th>
+                  <th className="px-4 py-2 font-medium">Naam</th>{groep === "alle" && <th className="px-2 py-2 font-medium">Groep</th>}<th className="px-2 py-2 font-medium">Laatst actief</th>
                   <th className="px-2 py-2 !text-right font-medium">Dagen</th><th className="px-2 py-2 !text-right font-medium">Tijd</th>
                   <th className="px-2 py-2 !text-right font-medium">Antwoorden</th><th className="px-4 py-2" />
                 </tr>
@@ -123,6 +132,7 @@ export default function Statistieken() {
                 {s.gebruikers.map((g) => (
                   <tr key={g.uid} className="border-b border-slate-100 last:border-0 dark:border-slate-800/60">
                     <td className="max-w-[14rem] px-4 py-2"><p className="truncate font-medium">{g.naam || "Zonder naam"}</p><p className="truncate text-xs text-slate-500">{g.email}</p></td>
+                    {groep === "alle" && <td className="whitespace-nowrap px-2 py-2 text-xs text-slate-500">{groepNaam(g.groep)}</td>}
                     <td className="whitespace-nowrap px-2 py-2 text-slate-600 dark:text-slate-300">{g.laatst ? dagNaam(g.laatst, true) : "nooit"}</td>
                     <td className="px-2 py-2 text-right tabular-nums">{g.dagen}</td>
                     <td className="whitespace-nowrap px-2 py-2 text-right tabular-nums">{duur(g.minuten)}</td>

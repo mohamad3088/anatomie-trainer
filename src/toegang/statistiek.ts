@@ -1,10 +1,11 @@
 // Berekeningen voor de statistiekenpagina van de beheerder (Statistieken.tsx). Geen Firebase hier.
 import { dagVan } from "./gebruik";
+import { groepVan, type Indeling } from "./indeling";
 
 export type Antwoord = { ts: number; ms: number };
-export type GebruikerData = { uid: string; naam: string; email: string; antwoorden: Antwoord[]; minuten: Record<string, number> };
+export type GebruikerData = { uid: string; naam: string; email: string; antwoorden: Antwoord[]; minuten: Record<string, number> } & Partial<Indeling>;
 export type Dag = { dag: string; gebruikers: number; minuten: number; antwoorden: number };
-export type PerGebruiker = { uid: string; naam: string; email: string; laatst: string | null; dagen: number; minuten: number; antwoorden: number };
+export type PerGebruiker = { uid: string; naam: string; email: string; groep: string; laatst: string | null; dagen: number; minuten: number; antwoorden: number };
 
 const PAUZE_MS = 10 * 60_000;
 
@@ -50,7 +51,7 @@ export function bereken(data: GebruikerData[], aantal: number, nu = Date.now()) 
   for (const g of data) {
     const pd = perDag(g);
     const alle = [...pd.keys()].sort();
-    const r: PerGebruiker = { uid: g.uid, naam: g.naam, email: g.email, laatst: alle.at(-1) ?? null, dagen: 0, minuten: 0, antwoorden: 0 };
+    const r: PerGebruiker = { uid: g.uid, naam: g.naam, email: g.email, groep: groepVan({ opleiding: g.opleiding ?? "", jaar: g.jaar ?? "" }), laatst: alle.at(-1) ?? null, dagen: 0, minuten: 0, antwoorden: 0 };
     for (const [d, v] of pd) {
       if (!inPeriode.has(d)) continue;
       const rij = perDagLijst[index.get(d)!];

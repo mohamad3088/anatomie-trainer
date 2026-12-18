@@ -2,9 +2,10 @@
 import { useEffect, useMemo, useState } from "react";
 import { Link } from "react-router-dom";
 import Icoon from "../components/Icoon";
-import { groepeer } from "../vakken/register";
+import { OPLEIDINGEN, groepeer, type Opleiding } from "../vakken/register";
 import { ALLE_VAKKEN, type Status } from "./toegang";
-import { alleAanvragen, verwijder, wijzig, type Aanvraag } from "./cloud";
+import { alleAanvragen, verwijder, wijzig, zelfGekozen, type Aanvraag, type Wijziging } from "./cloud";
+import { GEEN, GROEPEN_GEBRUIKERS, groepNaam, groepVan, groepVolgorde } from "./indeling";
 import { startBekijken } from "../sync/wachtrij";
 
 type Filter = Status | "alle";
@@ -17,7 +18,32 @@ const KLEUR: Record<Status, string> = {
 const datum = (ms: number) => (ms ? new Date(ms).toLocaleDateString("nl-BE", { day: "numeric", month: "short", year: "numeric" }) : "");
 const BEKEND = new Set(ALLE_VAKKEN.map((v) => v.id as string));
 
-function Rij({ a, ik, pas, wis }: { a: Aanvraag; ik: boolean; pas: (deel: Partial<Pick<Aanvraag, "status" | "alles" | "vakken">>) => void; wis: () => void }) {
+/** Opleiding en bachelorjaar kiezen. */
+function IndelingKeuze({ a, zelf, pas }: { a: Aanvraag; zelf?: Opleiding; pas: (deel: Wijziging) => void }) {
+  const jaren = OPLEIDINGEN.find((o) => o.id === a.opleiding)?.jaren ?? [];
+  const kies = "rounded-lg border border-slate-200 bg-white px-2 py-1 text-xs font-medium dark:border-slate-700 dark:bg-slate-800";
+  return (
+    <div className="flex flex-wrap items-center gap-2 text-xs text-slate-500">
+      <select className={kies} aria-label="Opleiding" value={a.opleiding}
+        onChange={(e) => { const o = e.target.value as Opleiding | ""; pas({ opleiding: o, jaar: o && OPLEIDINGEN.find((x) => x.id === o)?.jaren.includes(a.jaar) ? a.jaar : "" }); }}>
+        <option value="">Opleiding…</option>
+        {OPLEIDINGEN.map((o) => <option key={o.id} value={o.id}>{o.naam}</option>)}
+      </select>
+      <select className={kies} aria-label="Bachelorjaar" value={a.jaar} disabled={!a.opleiding} onChange={(e) => pas({ jaar: e.target.value })}>
+        <option value="">Jaar…</option>
+        {jaren.map((j) => <option key={j} value={j}>{j}</option>)}
+      </select>
+      {zelf && zelf !== a.opleiding && (
+        <button type="button" className="text-teal-700 hover:underline dark:text-teal-300" title="Deze opleiding koos de gebruiker zelf op de site"
+          onClick={() => pas({ opleiding: zelf, jaar: "" })}>
+          kiest zelf {OPLEIDINGEN.find((o) => o.id === zelf)?.naam}: overnemen
+        </button>
+      )}
+    </div>
+  );
+}
+
+function Rij({ a, ik, zelf, pas, wis }: { a: Aanvraag; ik: boolean; zelf?: Opleiding; pas: (deel: Wijziging) => void; wis: () => void }) {
   const [open, setOpen] = useState(a.status === "wacht");
   const gekozen = a.vakken.filter((v) => BEKEND.has(v));
   const heeftVakken = a.alles || gekozen.length > 0;
@@ -45,6 +71,7 @@ function Rij({ a, ik, pas, wis }: { a: Aanvraag; ik: boolean; pas: (deel: Partia
             {a.aangevraagd > 0 && <span>Aangevraagd op {datum(a.aangevraagd)}</span>}
             {a.status === "goed" && <span>{samenvatting}</span>}
           </p>
+          <div className="mt-2"><IndelingKeuze a={a} zelf={zelf} pas={pas} /></div>
         </div>
         <div className="flex flex-wrap gap-2">
           {a.status !== "goed" && <button className="btn btn-primary" disabled={!heeftVakken} title={heeftVakken ? "" : "Kies eerst de vakken"} onClick={() => pas({ status: "goed" })}><Icoon naam="Check" size={16} />Goedkeuren</button>}
@@ -90,12 +117,18 @@ export default function Beheer({ ik }: { ik: string }) {
   const [fout, setFout] = useState("");
   const [filter, setFilter] = useState<Filter>("wacht");
   const [zoek, setZoek] = useState("");
+  const [groep, setGroep] = useState("alle");
+  const [zelf, setZelf] = useState<Record<string, Opleiding>>({});
 
   // De beheerder zelf telt als goedgekeurd (hij staat dus niet bij "Wachten").
-  const laad = () => alleAanvragen().then((l) => { setLijst(l.map((a) => (a.uid === ik ? { ...a, status: "goed" as const } : a))); setFout(""); }).catch((e) => setFout(e instanceof Error ? e.message : String(e)));
+  const laad = () => alleAanvragen().then((l) => {
+    setLijst(l.map((a) => (a.uid === ik ? { ...a, status: "goed" as const } : a))); setFout("");
+    // Wat iedereen zelf als opleiding koos (hint bij het indelen); mag mislukken.
+    zelfGekozen(l.map((a) => a.uid)).then(setZelf).catch(() => {});
+  }).catch((e) => setFout(e instanceof Error ? e.message : String(e)));
   useEffect(() => { void laad(); }, []);
 
-  const pas = (uid: string, deel: Partial<Pick<Aanvraag, "status" | "alles" | "vakken">>) => {
+  const pas = (uid: string, deel: Wijziging) => {
     setLijst((l) => l?.map((a) => (a.uid === uid ? { ...a, ...deel } : a)) ?? l);
     wijzig(uid, deel).then(() => setFout("")).catch((e) => { setFout(`Opslaan mislukt: ${e instanceof Error ? e.message : String(e)}`); void laad(); });
   };
@@ -110,7 +143,15 @@ export default function Beheer({ ik }: { ik: string }) {
     return n;
   }, [lijst]);
   const q = zoek.trim().toLowerCase();
-  const getoond = (lijst ?? []).filter((a) => (filter === "alle" || a.status === filter) && (!q || a.naam.toLowerCase().includes(q) || a.email.toLowerCase().includes(q)));
+  const naStatus = (lijst ?? []).filter((a) => a.uid !== ik && (filter === "alle" || a.status === filter) && (!q || a.naam.toLowerCase().includes(q) || a.email.toLowerCase().includes(q)));
+  const perGroep = new Map<string, number>();
+  naStatus.forEach((a) => perGroep.set(groepVan(a), (perGroep.get(groepVan(a)) ?? 0) + 1));
+  const groepOpties = [...new Set([...GROEPEN_GEBRUIKERS.map((g) => g.id), ...perGroep.keys(), GEEN])].sort((a, b) => groepVolgorde(a) - groepVolgorde(b));
+  const getoond = naStatus.filter((a) => groep === "alle" || groepVan(a) === groep);
+  const secties = [...new Set(getoond.map(groepVan))].sort((a, b) => groepVolgorde(a) - groepVolgorde(b))
+    .map((id) => ({ id, leden: getoond.filter((a) => groepVan(a) === id) }));
+  const mij = (lijst ?? []).find((a) => a.uid === ik);
+  const toonMij = !!mij && filter !== "wacht" && filter !== "geblokkeerd" && groep === "alle" && !q;
   const tabs: [Filter, string][] = [["wacht", "Wachten"], ["goed", "Goedgekeurd"], ["geblokkeerd", "Geblokkeerd"], ["alle", "Iedereen"]];
 
   return (
@@ -135,17 +176,27 @@ export default function Beheer({ ik }: { ik: string }) {
             {naam} <span className="opacity-70">{aantal[id]}</span>
           </button>
         ))}
+        <select className="input !w-auto" value={groep} onChange={(e) => setGroep(e.target.value)} aria-label="Groep">
+          <option value="alle">Alle groepen ({naStatus.length})</option>
+          {groepOpties.map((id) => <option key={id} value={id}>{groepNaam(id)} ({perGroep.get(id) ?? 0})</option>)}
+        </select>
         <input className="input !w-auto min-w-0 flex-1" type="search" placeholder="Zoek op naam of e-mailadres" value={zoek} onChange={(e) => setZoek(e.target.value)} aria-label="Zoek een gebruiker" />
       </div>
 
       {fout && <p className="rounded-lg bg-rose-50 p-3 text-sm text-rose-700 dark:bg-rose-900/30 dark:text-rose-200" role="alert">{fout}</p>}
       {lijst === null && !fout && <p className="text-slate-500">Laden…</p>}
-      {lijst !== null && getoond.length === 0 && (
+      {lijst !== null && getoond.length === 0 && !toonMij && (
         <p className="card text-center text-sm text-slate-500">{q ? "Niemand gevonden." : filter === "wacht" ? "Er wacht niemand op goedkeuring." : "Niemand in deze lijst."}</p>
       )}
-      <ul className="space-y-3">
-        {getoond.map((a) => <Rij key={a.uid} a={a} ik={a.uid === ik} pas={(deel) => pas(a.uid, deel)} wis={() => wis(a.uid)} />)}
-      </ul>
+      {toonMij && <ul><Rij a={mij} ik pas={(deel) => pas(mij.uid, deel)} wis={() => wis(mij.uid)} /></ul>}
+      {secties.map(({ id, leden }) => (
+        <section key={id} className="space-y-3">
+          <h2 className="flex items-baseline gap-2 pt-2 text-sm font-semibold uppercase tracking-wide text-slate-500">{groepNaam(id)}<span className="font-normal normal-case tracking-normal">{leden.length}</span></h2>
+          <ul className="space-y-3">
+            {leden.map((a) => <Rij key={a.uid} a={a} ik={false} zelf={zelf[a.uid]} pas={(deel) => pas(a.uid, deel)} wis={() => wis(a.uid)} />)}
+          </ul>
+        </section>
+      ))}
     </main>
   );
 }
