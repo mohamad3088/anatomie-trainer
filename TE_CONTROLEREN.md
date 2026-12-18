@@ -1456,4 +1456,24 @@ Feiten met `teControleren`: na te kijken in de dia's of bij de prof. Ze worden g
 
 ## Chemie voor tandartsen
 
-Nog niets te controleren (fase 1: alleen drie tijdelijke voorbeeldvragen).
+- `src/vakken/chemie/data/oplosbaarheid.ts` regel 31
+- `src/vakken/chemie/data/oplosbaarheid.ts` regel 32
+- `src/vakken/chemie/data/oplosbaarheid.ts` regel 33
+- `src/vakken/chemie/data/oplosbaarheid.ts` regel 34
+- `src/vakken/chemie/data/zuurbase.ts` regel 9
+- `src/vakken/chemie/data/zuurbase.ts` regel 25
+- `src/vakken/chemie/data/zuurbase.ts` regel 26
+- `inhoud/hand.json` CH4-hyb-15
+- `inhoud/hand.json` CH4-mo-06
+- `inhoud/hand.json` CH4-kleur-04
+- `inhoud/hand.json` CH6-dh-02
+- `inhoud/hand.json` CH6-dh-09
+- `inhoud/hand.json` CH6-dg-07
+- `inhoud/hand.json` CH6-dg-08
+- `inhoud/hand.json` CH6-lc-16
+- `inhoud/hand.json` CH8-gi-05
+- `inhoud/oud.json` ex-2025-01-3
+- `inhoud/oud.json` ex-2025-her-3
+- `inhoud/oud.json` ex-2025-her-7
+- `inhoud/oud.json` ex-2024-6
+- [ ] Proefexamen: of er giscorrectie is bij chemie is onbekend (standaard uit); de puntentelling ½ antwoord + ½ verantwoording is een schatting.

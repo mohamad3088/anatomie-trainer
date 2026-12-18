@@ -14,16 +14,16 @@ import PSE from '../ui/struct/PSE'
 
 function Kaart({ f }: { f: FormuleT }) {
   return (
-    <article className={`card space-y-2 ${f.opExamen ? 'ring-2 ring-teal-500/60' : ''}`}>
+    <article className={`card min-w-0 space-y-2 ${f.opExamen ? 'ring-2 ring-teal-500/60' : ''}`}>
       <div className="flex flex-wrap items-center gap-2">
         <h3 className="font-semibold">{f.naam}</h3>
         {f.opExamen && <span className="chip !bg-teal-600 !text-white">Krijg je op het examen</span>}
       </div>
-      <div className="rounded-lg bg-slate-50 px-3 py-2 dark:bg-slate-800/60"><Formule tex={f.latex} blok /></div>
+      <div className="overflow-x-auto rounded-lg bg-slate-50 px-3 py-2 dark:bg-slate-800/60"><Formule tex={f.latex} blok /></div>
       <p className="text-sm"><b>Wanneer:</b> <Sub t={f.wanneer} /></p>
       {f.grootheden.length > 0 && (
         <div className="overflow-x-auto">
-          <table className="w-full text-sm">
+          <table className="w-full text-sm [overflow-wrap:anywhere]">
             <thead><tr className="text-left text-slate-500"><th className="pr-2">Symbool</th><th className="pr-2">Betekenis</th><th>Eenheid</th></tr></thead>
             <tbody>{f.grootheden.map((g, i) => (
               <tr key={i} className="border-t border-slate-200 align-top dark:border-slate-700"><td className="py-1 pr-2"><Formule tex={g.symbool} /></td><td className="py-1 pr-2"><Sub t={g.betekenis} /></td><td className="py-1">{g.eenheid}</td></tr>
@@ -54,7 +54,7 @@ export default function Formulekaarten() {
         <details><summary className="cursor-pointer text-sm font-semibold">1. Het periodiek systeem</summary><div className="mt-2"><PSE data={{ perioden: 6 }} /></div></details>
         <div className="grid gap-2 sm:grid-cols-2">
           {FORMULES.filter((f) => f.opExamen).map((f) => (
-            <div key={f.id} className="rounded-lg bg-slate-50 px-3 py-2 dark:bg-slate-800/60"><p className="text-sm font-semibold">{f.naam}</p><Formule tex={f.latex} blok /></div>
+            <div key={f.id} className="overflow-x-auto rounded-lg bg-slate-50 px-3 py-2 dark:bg-slate-800/60"><p className="text-sm font-semibold">{f.naam}</p><Formule tex={f.latex} blok /></div>
           ))}
         </div>
         <Link className="btn" to="/chem/oefenen?vaardigheid=concept"><Icoon naam="Target" size={16} />Oefen: welke formule of aanname heb je nodig?</Link>

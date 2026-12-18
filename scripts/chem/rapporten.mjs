@@ -39,6 +39,7 @@ if (arg === '--te-controleren') {
       if (x.teControleren || x.opgave?.teControleren) { regels.push(`- \`inhoud/${f}\` ${x.id}`); n++ }
   }
   if (!n) regels.push('Nog niets te controleren.')
+  regels.push('- [ ] Proefexamen: of er giscorrectie is bij chemie is onbekend (standaard uit); de puntentelling ½ antwoord + ½ verantwoording is een schatting.')
   console.log(regels.join('\n'))
   process.exit(0)
 }

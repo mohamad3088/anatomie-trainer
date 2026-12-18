@@ -14,7 +14,7 @@ export default function Formuleblad() {
       <p className="text-xs text-slate-500 dark:text-slate-400">Op het echte blad staan ook de relatieve atoommassa’s.</p>
       <div className="grid gap-2 sm:grid-cols-2">
         {EXAMENFORMULES.map((f) => (
-          <div key={f.id} className="rounded-lg bg-slate-50 px-3 py-2 dark:bg-slate-800/60">
+          <div key={f.id} className="overflow-x-auto rounded-lg bg-slate-50 px-3 py-2 dark:bg-slate-800/60">
             <p className="text-sm font-semibold">{f.naam}</p>
             <Formule tex={f.latex} blok />
           </div>
