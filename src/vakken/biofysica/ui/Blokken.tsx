@@ -1,7 +1,7 @@
 import Icoon from '../../../components/Icoon'
 // Biofysica (kopie van spijs/ui/Blokken.tsx, met public/figs-biofys/). De blokken van de samenvatting: tekst, formules, tabellen, "Let op"- en ezelsbruggetjeskaders en figuren.
 import { useState, type ReactNode } from 'react'
-import Formule from '../../celbiologie/ui/Formule'
+import Formule from './Formule'
 import type { Blok } from '../inhoud'
 import type { Notities } from '../opslag'
 import Tekst from './Tekst'

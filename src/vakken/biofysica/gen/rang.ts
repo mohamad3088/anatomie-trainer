@@ -153,7 +153,7 @@ export const RANGSCHIK: Rangschik[] = [
     id: 'rollen',
     naam: 'Rollende voorwerpen op een helling',
     hoofdstuk: 'H2',
-    sectieKop: 'Rollen zonder slippen',
+    sectieKop: 'Wie is het eerst beneden?',
     maak: (rng) => {
       const pool: Roller[] = ['ring', 'holleCilinder', 'holleBol', 'volleCilinder', 'schijf', 'volleBol', 'blok']
       const gekozen = shuffle(pool, rng).slice(0, geheel(rng, 4, 6))
