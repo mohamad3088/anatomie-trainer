@@ -1,6 +1,6 @@
 import Dexie, { type Table } from "dexie";
 import type { Card } from "ts-fsrs";
-import { syncMiddleware } from "../sync/wachtrij";
+import { BEKIJK_DB, bekeken, syncMiddleware } from "../sync/wachtrij";
 
 export type KaartRec = Card & {
   id: string; hoofdstuk: string; prof: string; type: string; soort: string; structuurId?: string;
@@ -48,7 +48,8 @@ class AnatomieDB extends Dexie {
     });
   }
 }
-export const db = new AnatomieDB();
+// In de bekijkmodus (beheerder bekijkt een gebruiker) een aparte database, zodat de eigen voortgang onaangeroerd blijft.
+export const db = new AnatomieDB(bekeken() ? BEKIJK_DB : "anatomie-trainer");
 // Elke wijziging aan de voortgang wordt bijgehouden voor de cloudsynchronisatie (src/sync).
 db.use(syncMiddleware);
 

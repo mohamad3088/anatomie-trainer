@@ -5,6 +5,7 @@ import Icoon from "../components/Icoon";
 import { groepeer } from "../vakken/register";
 import { ALLE_VAKKEN, type Status } from "./toegang";
 import { alleAanvragen, verwijder, wijzig, type Aanvraag } from "./cloud";
+import { startBekijken } from "../sync/wachtrij";
 
 type Filter = Status | "alle";
 const NAAM: Record<Status, string> = { wacht: "Wacht op goedkeuring", goed: "Goedgekeurd", geblokkeerd: "Geblokkeerd" };
@@ -48,6 +49,7 @@ function Rij({ a, ik, pas, wis }: { a: Aanvraag; ik: boolean; pas: (deel: Partia
         <div className="flex flex-wrap gap-2">
           {a.status !== "goed" && <button className="btn btn-primary" disabled={!heeftVakken} title={heeftVakken ? "" : "Kies eerst de vakken"} onClick={() => pas({ status: "goed" })}><Icoon naam="Check" size={16} />Goedkeuren</button>}
           {a.status !== "geblokkeerd" && <button className="btn" onClick={() => pas({ status: "geblokkeerd" })}><Icoon naam="Lock" size={16} />Blokkeren</button>}
+          <button className="btn" title="Open de site zoals deze gebruiker ze ziet, met zijn of haar voortgang" onClick={() => startBekijken(a.uid, a.naam || a.email)}><Icoon naam="Eye" size={16} />Voortgang</button>
           <button className="btn" aria-expanded={open} onClick={() => setOpen((o) => !o)}>{open ? "Sluiten" : "Vakken"}</button>
         </div>
       </div>
@@ -117,7 +119,7 @@ export default function Beheer({ ik }: { ik: string }) {
         <div>
           <p className="kicker">Beheer</p>
           <h1 className="mt-0.5 text-2xl font-bold sm:text-[1.7rem]">Gebruikers</h1>
-          <p className="mt-1 text-sm text-slate-500">Wie zich aanmeldt, komt hier te staan. Pas na jouw goedkeuring kan iemand de site gebruiken, en alleen de vakken die je aanvinkt. Een wijziging is meteen opgeslagen.</p>
+          <p className="mt-1 text-sm text-slate-500">Wie zich aanmeldt, komt hier te staan. Pas na jouw goedkeuring kan iemand de site gebruiken, en alleen de vakken die je aanvinkt. Een wijziging is meteen opgeslagen. Met Voortgang zie je de site zoals die gebruiker ze ziet.</p>
         </div>
         <div className="flex gap-2">
           <button className="btn" onClick={() => void laad()}>Vernieuwen</button>

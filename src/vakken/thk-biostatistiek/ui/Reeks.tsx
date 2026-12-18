@@ -50,6 +50,8 @@ export default function Reeks({ items, bron = 'oefenen', moeilijk = false, onSto
 
   const opAntwoord = async (u: Uitslag) => {
     ms.current += u.ms
+    // onzekere oude vragen (antwoord onzeker of zonder opties): antwoord tonen, niet tellen en niet loggen
+    if (opgave?.onzeker) return
     setStand((s) => (u.juist ? { ...s, juist: s.juist + 1 } : { ...s, fout: s.fout + 1 }))
     let concept: { tag: string; rating: 1 | 3 } | undefined
     if (bron === 'sessie' && item.concept) {

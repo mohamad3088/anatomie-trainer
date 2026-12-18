@@ -1,9 +1,13 @@
 // Ingang voor de rest van de site. Firebase zelf wordt pas geladen als iemand inlogt of al ingelogd is.
 import { EMULATOR, FIREBASE_CONFIG } from "./config";
 import { meld } from "./status";
+import { bekeken } from "./wachtrij";
 
 export const syncBeschikbaar = () => EMULATOR || !!FIREBASE_CONFIG.apiKey;
 const laad = () => import("./cloud");
+
+/** Foutmelding als de voortgang in de bekijkmodus niet opgehaald kon worden (getoond in de bekijkbalk). */
+export let bekijkFout = "";
 
 /** Vraagt de browser de gegevens van deze site niet op te ruimen (vooral Safari en bij weinig schijfruimte). */
 async function vraagBlijvendeOpslag() {
@@ -16,6 +20,13 @@ async function vraagBlijvendeOpslag() {
 export async function startSync(maxMs = 4000): Promise<void> {
   void vraagBlijvendeOpslag();
   if (!syncBeschikbaar()) return;
+  const b = bekeken();
+  if (b) {
+    // Bekijkmodus: de voortgang van die gebruiker volledig ophalen; de eigen synchronisatie blijft uit.
+    try { await laad().then((m) => m.laadBekeken(b.uid)); bekijkFout = ""; }
+    catch (e) { console.error("Voortgang van de gebruiker ophalen mislukt", e); bekijkFout = e instanceof Error ? e.message : String(e); }
+    return;
+  }
   const terugVanAanmelden = localStorage.getItem("sync:aanmelden") === "1";
   if (!terugVanAanmelden && !localStorage.getItem("sync:uid")) return;
   meld({ toestand: "bezig" });
