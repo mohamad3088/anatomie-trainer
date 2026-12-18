@@ -38,6 +38,10 @@ export type TbsSpec = KaartSpec & {
   teControleren: boolean
   /** oude vraag met onzeker antwoord of zonder opties: wel oefenen, niet in de sessie */
   onzeker: boolean
+  /** oude vraag die geen leerstof meer is (Z3): nooit in het proefexamen */
+  buitenScope: boolean
+  /** klassiekergroep (oude vraag, of bankvraag die er via `oudId` een nabootst) */
+  klassiekerGroep?: string
   /** aantal varianten (bij stellingen, scenario's: het aantal mogelijke combinaties, afgerond) */
   varianten: number
 }
@@ -363,13 +367,14 @@ export function bouwKaarten(data: Data, generatoren: Generator[] = []) {
     concepten: x.concepten,
     teControleren: !!x.teControleren,
     onzeker: false,
+    buitenScope: false,
     klassieker: false,
   })
 
   for (const v of data.bank) {
     const id = `tbs:v:${v.id}`
     const klassieker = v.oudId ? oudPerId.get(v.oudId)?.klassieker : undefined
-    voeg({ ...gemeen(v), herkomst: 'v', vaardigheid: v.vaardigheid, taal: v.taal, klassieker: !!klassieker, varianten: 1 + v.varianten.length }, id, (o) => bankOpgave(v, id, o.rng, klassieker), v.stam)
+    voeg({ ...gemeen(v), herkomst: 'v', vaardigheid: v.vaardigheid, taal: v.taal, klassieker: !!klassieker, klassiekerGroep: klassieker, varianten: 1 + v.varianten.length }, id, (o) => bankOpgave(v, id, o.rng, klassieker), v.stam)
   }
   for (const p of data.stellingen) {
     const id = `tbs:st:${p.id}`
@@ -385,21 +390,21 @@ export function bouwKaarten(data: Data, generatoren: Generator[] = []) {
   }
   for (const x of data.oud) {
     const id = `tbs:ex:${x.id}`
-    voeg({ ...gemeen(x), herkomst: 'ex', vaardigheid: x.vaardigheid, taal: x.taal, klassieker: !!x.klassieker, onzeker: x.antwoordOnzeker || !x.opties.length, varianten: 1 }, id, () => oudOpgave(x, id), x.stam)
+    voeg({ ...gemeen(x), herkomst: 'ex', vaardigheid: x.vaardigheid, taal: x.taal, klassieker: !!x.klassieker, klassiekerGroep: x.klassieker, onzeker: x.antwoordOnzeker || !x.opties.length, buitenScope: !!x.buitenScope, varianten: 1 }, id, () => oudOpgave(x, id), x.stam)
   }
   for (const g of generatoren) {
     const id = `tbs:gen:${g.id}`
-    voeg({ nr: g.hoofdstuk, blok: g.blok, sectie: g.sectie, concepten: g.concepten, teControleren: false, onzeker: false, klassieker: false, herkomst: 'gen', vaardigheid: g.vaardigheid, taal: 'nl', varianten: 1000 }, id, (o) => ({ ...g.maak(o.rng), id }), g.naam)
+    voeg({ nr: g.hoofdstuk, blok: g.blok, sectie: g.sectie, concepten: g.concepten, teControleren: false, onzeker: false, buitenScope: false, klassieker: false, herkomst: 'gen', vaardigheid: g.vaardigheid, taal: 'nl', varianten: 1000 }, id, (o) => ({ ...g.maak(o.rng), id }), g.naam)
   }
 
   // ---------- concepten: het enige met een FSRS-schema ----------
   const vragen = [...specs]
   const pool = new Map<string, TbsSpec[]>()
-  for (const s of vragen) if (!s.onzeker) for (const c of s.concepten) pool.set(c, [...(pool.get(c) ?? []), s])
+  for (const s of vragen) if (!s.onzeker && !s.buitenScope) for (const c of s.concepten) pool.set(c, [...(pool.get(c) ?? []), s])
   for (const c of data.concepten) {
     const lijst = pool.get(c.tag)
     if (!lijst?.length) continue
-    voeg({ nr: c.hoofdstuk, blok: c.blok === 'algemeen' ? blokVan(c.hoofdstuk) : c.blok, sectie: c.sectie, concepten: [c.tag], teControleren: false, onzeker: false, klassieker: lijst.some((s) => s.klassieker), herkomst: 'concept', vaardigheid: lijst[0].vaardigheid, taal: 'nl', varianten: lijst.length }, conceptKaartId(c.tag), () => null, c.naam)
+    voeg({ nr: c.hoofdstuk, blok: c.blok === 'algemeen' ? blokVan(c.hoofdstuk) : c.blok, sectie: c.sectie, concepten: [c.tag], teControleren: false, onzeker: false, buitenScope: false, klassieker: lijst.some((s) => s.klassieker), herkomst: 'concept', vaardigheid: lijst[0].vaardigheid, taal: 'nl', varianten: lijst.length }, conceptKaartId(c.tag), () => null, c.naam)
   }
   const byId = new Map(specs.map((s) => [s.id, s]))
 

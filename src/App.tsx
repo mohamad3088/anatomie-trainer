@@ -148,6 +148,16 @@ const ThkBiostatOefenen = lazy(() => import("./vakken/thk-biostatistiek/paginas/
 const ThkBiostatSessie = lazy(() => import("./vakken/thk-biostatistiek/paginas/Sessie"));
 const ThkBiostatTrainers = lazy(() => import("./vakken/thk-biostatistiek/paginas/Trainers"));
 const ThkBiostatExamenkaart = lazy(() => import("./vakken/thk-biostatistiek/paginas/Lezen").then((m) => ({ default: m.Examenkaart })));
+const ThkBiostatPico = lazy(() => import("./vakken/thk-biostatistiek/paginas/Pico"));
+const ThkBiostatDesigns = lazy(() => import("./vakken/thk-biostatistiek/paginas/Designs"));
+const ThkBiostatDiagnostiek = lazy(() => import("./vakken/thk-biostatistiek/paginas/Diagnostiek"));
+const ThkBiostatHomeopathie = lazy(() => import("./vakken/thk-biostatistiek/paginas/Homeopathie"));
+const ThkBiostatIntuitie = lazy(() => import("./vakken/thk-biostatistiek/paginas/Intuitie"));
+const ThkBiostatMisvattingen = lazy(() => import("./vakken/thk-biostatistiek/paginas/Misvattingen"));
+const ThkBiostatExamen = lazy(() => import("./vakken/thk-biostatistiek/paginas/Examen"));
+const ThkBiostatOud = lazy(() => import("./vakken/thk-biostatistiek/paginas/Oud"));
+const ThkBiostatRapport = lazy(() => import("./vakken/thk-biostatistiek/paginas/Rapport"));
+const ThkBiostatBronnen = lazy(() => import("./vakken/thk-biostatistiek/paginas/Bronnen"));
 // Ontleedkunde THK (1e bachelor tandheelkunde) wordt pas geladen als je het vak opent
 const ThkStart = lazy(() => import("./vakken/ontleedkunde-thk/paginas/Start"));
 const ThkSessie = lazy(() => import("./vakken/ontleedkunde-thk/paginas/Sessie"));
@@ -304,6 +314,16 @@ export default function App() {
           <Route path="/thk/biostat/oefenen" element={epi(<ThkBiostatOefenen />)} />
           <Route path="/thk/biostat/sessie" element={epi(<ThkBiostatSessie />)} />
           <Route path="/thk/biostat/trainers" element={epi(<ThkBiostatTrainers />)} />
+          <Route path="/thk/biostat/pico" element={epi(<ThkBiostatPico />)} />
+          <Route path="/thk/biostat/designs" element={epi(<ThkBiostatDesigns />)} />
+          <Route path="/thk/biostat/diagnostiek" element={epi(<ThkBiostatDiagnostiek />)} />
+          <Route path="/thk/biostat/homeopathie" element={epi(<ThkBiostatHomeopathie />)} />
+          <Route path="/thk/biostat/intuitie" element={epi(<ThkBiostatIntuitie />)} />
+          <Route path="/thk/biostat/misvattingen" element={epi(<ThkBiostatMisvattingen />)} />
+          <Route path="/thk/biostat/examen" element={epi(<ThkBiostatExamen />)} />
+          <Route path="/thk/biostat/oud" element={epi(<ThkBiostatOud />)} />
+          <Route path="/thk/biostat/rapport" element={epi(<ThkBiostatRapport />)} />
+          <Route path="/thk/biostat/bronnen" element={epi(<ThkBiostatBronnen />)} />
           <Route path="/thk-ontleed" element={epi(<ThkStart />)} />
           <Route path="/thk-ontleed/sessie" element={epi(<ThkSessie />)} />
           <Route path="/thk-ontleed/lezen" element={epi(<ThkInhoudstafel />)} />

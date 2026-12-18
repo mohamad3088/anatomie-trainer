@@ -7,9 +7,12 @@ import { useKaarten } from '../../../lib/hooks'
 import { schatMinuten } from '../../../lib/sessie'
 import { K } from '../bank'
 import { LEES_SECTIES } from '../inhoud'
-import { laadPlan } from '../laad'
+import { db, type ExamRec } from '../../../lib/db'
+import { isThkBiostatExamen } from '../../../lib/vakken'
+import { kaartInfo, laadPlan, thkBiostatLogs } from '../laad'
 import { dagenTot, useLeesStatus, useThkBiostatInstellingen } from '../opslag'
 import type { Plan } from '../plan'
+import { voorspel, type Voorspelling } from '../rapport'
 import { BLOKKEN, BLOK_KORT } from '../types'
 
 export default function ThkBiostatStart() {
@@ -17,9 +20,16 @@ export default function ThkBiostatStart() {
   const [gelezen, , leesKlaar] = useLeesStatus()
   const { kaarten, klaar } = useKaarten(0, 'thk-biostatistiek')
   const [plan, setPlan] = useState<Plan | null>(null)
+  const [score, setScore] = useState<{ v: Voorspelling; laatste: ExamRec | null } | null>(null)
   useEffect(() => {
     if (instKlaar) void laadPlan(inst).then(setPlan)
   }, [instKlaar, inst])
+  useEffect(() => {
+    void Promise.all([thkBiostatLogs(), db.examens.toArray()]).then(([logs, ex]) => {
+      const eigen = ex.filter(isThkBiostatExamen).sort((a, b) => b.ts - a.ts)
+      setScore({ v: voorspel(logs, kaartInfo), laatste: eigen[0] ?? null })
+    })
+  }, [])
   if (!instKlaar || !leesKlaar || !klaar || !plan) return <p>Laden…</p>
   const n = LEES_SECTIES.length
   const nGelezen = LEES_SECTIES.filter((s) => gelezen[s.id]?.gelezen || gelezen[s.id]?.begrepen).length
@@ -42,6 +52,12 @@ export default function ThkBiostatStart() {
         <div className="card"><p className="text-2xl font-bold">{varianten}</p><p className="text-xs text-slate-500">varianten in de vragenbank</p></div>
         <div className="card"><p className="text-2xl font-bold">{nGelezen}</p><p className="text-xs text-slate-500">van {n} secties gelezen</p></div>
         <div className="card"><p className="text-2xl font-bold">{dagen ?? '?'}</p><p className="text-xs text-slate-500">{dagen === null ? 'examen in januari 2027' : 'dagen tot examen'}</p></div>
+        {score && score.v.n > 0 && (
+          <Link to="/thk/biostat/rapport" className="card"><p className="text-2xl font-bold">{score.v.op20.toLocaleString('nl-BE')}/20</p><p className="text-xs text-slate-500">voorspelde score{score.v.weinig ? ' (ruwe schatting)' : ''}, {score.v.laag.toLocaleString('nl-BE')}–{score.v.hoog.toLocaleString('nl-BE')}</p></Link>
+        )}
+        {score?.laatste && (
+          <Link to="/thk/biostat/rapport" className="card"><p className="text-2xl font-bold">{score.laatste.score.toLocaleString('nl-BE')}/20</p><p className="text-xs text-slate-500">laatste proefexamen ({new Date(score.laatste.ts).toLocaleDateString('nl-BE')})</p></Link>
+        )}
       </section>
 
       <Inklapbaar titel="Planning en instellingen">
@@ -52,7 +68,7 @@ export default function ThkBiostatStart() {
           </label>
           <label className="text-sm">Nieuwe concepten per dag
             <input type="number" min={0} max={50} className="input mt-1" value={inst.nieuwPerDag} onChange={(e) => setInst({ nieuwPerDag: Math.max(0, Number(e.target.value) || 0) })} />
-            {plan.nieuwVandaag > inst.nieuwPerDag && <span className="mt-1 block text-xs text-slate-500">Vandaag {plan.nieuwVandaag}, om een week voor het examen alles gestart te hebben.</span>}
+            {plan.nieuwVandaag > inst.nieuwPerDag && <span className="mt-1 block text-xs text-slate-500">Vandaag {plan.nieuwVandaag}, om een week voor het examen{inst.examendatum ? '' : ' (zonder datum: begin januari 2027)'} alles gestart te hebben.</span>}
           </label>
           <label className="text-sm">Max. vragen per sessie
             <input type="number" min={5} max={200} className="input mt-1" value={inst.maxPerSessie} onChange={(e) => setInst({ maxPerSessie: Math.max(5, Number(e.target.value) || 40) })} />

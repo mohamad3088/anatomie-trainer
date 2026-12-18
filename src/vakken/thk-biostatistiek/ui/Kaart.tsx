@@ -91,6 +91,7 @@ export default function Kaart({ opgave: o, onAntwoord, onVolgende }: { opgave: O
         <div className="space-y-3">
           <p className={`font-semibold ${goed ? 'text-emerald-600 dark:text-emerald-400' : 'text-red-600 dark:text-red-400'}`}>{goed ? 'Juist!' : 'Fout.'}</p>
           {o.opties.length > 0 && <Md tekst={o.uitleg} className="text-sm" />}
+          {o.onzeker && <p className="text-xs text-amber-700 dark:text-amber-300">{o.opties.length ? 'Het antwoord van deze oude vraag is niet zeker' : 'Van deze oude vraag zijn geen opties bewaard'}: ze telt niet mee in je score en je rapport.</p>}
           {o.teControleren && o.twijfel && <p className="text-xs text-amber-700 dark:text-amber-300">Nog na te kijken: {o.twijfel}</p>}
           <p className="text-xs text-slate-500 dark:text-slate-400">
             Bron: H{o.hoofdstuk}, “{o.kop}” · <Link className="underline" to={`/thk/biostat/lezen/${o.sectie}`}>Lees dit na</Link>
