@@ -14,18 +14,15 @@ import { execFileSync } from 'node:child_process'
 const root = path.resolve(import.meta.dirname, '../..')
 const server = await createServer({ root, configFile: false, logLevel: 'error', appType: 'custom', server: { middlewareMode: true, hmr: false, watch: null }, optimizeDeps: { noDiscovery: true } })
 const laad = (p) => server.ssrLoadModule(`/src/${p}`)
-const [I, F, A, B, Q] = await Promise.all([laad('vakken/biofysica/inhoud.ts'), laad('vakken/fundamenten/regel.ts'), laad('vakken/biofysica/alle.ts'), laad('vakken/biofysica/bank.ts'), laad('lib/questions.ts')])
+const [I, F, A, B, Q, T] = await Promise.all([laad('vakken/biofysica/inhoud.ts'), laad('vakken/fundamenten/regel.ts'), laad('vakken/biofysica/alle.ts'), laad('vakken/biofysica/bank.ts'), laad('lib/questions.ts'), laad('vakken/biofysica/tex.ts')])
 
 /** Alle LaTeX in een vraag: $…$ in tekst en `tex`-opties. */
 function texVan(v) {
   const uit = []
   const tekst = (t) => { for (const m of String(t ?? '').matchAll(/\$([^$]+)\$/g)) uit.push(m[1]) }
   if (!v) return uit
-  for (const k of ['vraag', 'titel', 'modelantwoord', 'valkuil', 'voor', 'achter', 'uitleg']) tekst(v[k])
-  for (const o of v.opties ?? []) o.tex ? uit.push(o.tekst) : (tekst(o.tekst), tekst(o.waarom))
-  for (const r of v.redeneringen ?? []) tekst(r.tekst)
-  for (const s of v.stellingen ?? []) (tekst(s.tekst), tekst(s.waarom))
-  for (const s of v.stappen ?? []) tekst(s)
+  for (const t of T.getoondeTeksten(v)) tekst(t)
+  for (const o of v.opties ?? []) if (o.tex) uit.push(o.tekst)
   return uit
 }
 
@@ -50,6 +47,8 @@ function valideerBank() {
       const v = it.maak(Q.mulberry32(s))
       if (!v) { fouten.push(`${it.id}: maakt geen vraag`); continue }
       for (const t of texVan(v)) { kt(t, it.id); n++ }
+      // geen ruwe index (x_y, _{…}) of LaTeX-opdracht (\omega) buiten $…$ in wat de vraag toont
+      for (const t of T.getoondeTeksten(v)) { const r = T.ruwBuitenMath(t); if (r) fouten.push(`${it.id}: ruwe LaTeX of index buiten wiskunde: …${r}…`) }
       if (it.soort === 'grafiek' && !v.figuur) fouten.push(`${it.id}: grafiekvraag zonder tekening`)
     }
   }
