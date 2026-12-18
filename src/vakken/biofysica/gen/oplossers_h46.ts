@@ -408,7 +408,7 @@ export const OPLOSSERS_H46: Record<string, Oplosser> = {
   // werkzitting H6 oef 1: E = 2kQ/(l/2)², Q = El²/(8k)
   'H6-ws-01': {
     juist: (g) => (g.E * g.l ** 2) / (8 * g.k),
-    fouten: { 'veld-scalair-opgeteld': (g) => (g.E * g.l ** 2) / (4 * g.k) },
+    fouten: { 'veld-scalair-opgeteld#2': (g) => (g.E * g.l ** 2) / (4 * g.k) },
     vast: ['k'],
   },
   // werkzitting H6 oef 2a: x = v₀t − eE_x t²/(2m)
@@ -595,8 +595,9 @@ export const OPLOSSERS_H46: Record<string, Oplosser> = {
   'H6-z2-A10': {
     juist: () => uLadingen([[1, 0], [2, 1 / 3], [-1, 1]]),
     fouten: {
-      // de bron gebruikt deze fout-id twee keer (6 en −1); één functie kan maar één waarde geven
+      // de bron gebruikt deze fout-id twee keer (6 en −1): de tweede keer heet de sleutel '<id>#2'
       'ladingpaar-vergeten': () => uLadingen([[1, 0], [2, 1 / 3]]),
+      'ladingpaar-vergeten#2': () => uLadingen([[1, 0], [-1, 1]]),
       'tekenfout-potentiaal': () => uLadingen([[1, 0], [2, 1 / 3], [-1, 1]], true),
     },
     nietVarieren: 'geen getallen gegeven',
@@ -604,7 +605,7 @@ export const OPLOSSERS_H46: Record<string, Oplosser> = {
   // Z2 C11: V = 4kq/r in eenheden kq/r
   'H6-z2-C11': {
     juist: () => 4,
-    fouten: { 'veld-scalair-opgeteld': () => 0 },
+    fouten: { 'veld-scalair-opgeteld#2': () => 0 },
     nietVarieren: 'geen getallen gegeven',
   },
   // Z2 C12: Q vast, U ∝ d

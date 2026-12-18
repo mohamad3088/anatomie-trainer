@@ -24,9 +24,13 @@ describe('fysica.ts tegen de uitgewerkte oefeningen', () => {
       const g = gegevenVan(o)
       const uit = op.juist(g)
       expect(ongeveer(uit, o.oplossing.waarde as number, op.tol ?? 0.03), `${o.id}: berekend ${uit}, bron ${o.oplossing.waarde}`).toBe(true)
+      const keer = new Map<string, number>()
       for (const k of o.klassiekeFouten) {
+        const n = (keer.get(k.fout) ?? 0) + 1
+        keer.set(k.fout, n)
         if (typeof k.foutWaarde !== 'number') continue
-        const f = op.fouten?.[k.fout]
+        // dezelfde fout twee keer in één oefening: de tweede heet '<id>#2'
+        const f = op.fouten?.[n > 1 ? `${k.fout}#${n}` : k.fout]
         expect(f, `${o.id}: geen functie voor fout ${k.fout}`).toBeTypeOf('function')
         const w = f!(g)
         expect(ongeveer(w, k.foutWaarde, op.tol ?? 0.03), `${o.id} fout ${k.fout}: berekend ${w}, bron ${k.foutWaarde}`).toBe(true)

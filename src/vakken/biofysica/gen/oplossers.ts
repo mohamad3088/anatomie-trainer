@@ -10,7 +10,8 @@ export type G = Record<string, number>
 export type Oplosser = {
   /** de gevraagde grootheid, in de eenheid van `oplossing.eenheid` */
   juist: (g: G) => number
-  /** per klassieke fout (id uit FOUTEN.json, zoals in klassiekeFouten van de oefening): wat je dan uitkomt */
+  /** per klassieke fout (id uit FOUTEN.json, zoals in klassiekeFouten van de oefening): wat je dan uitkomt.
+   *  Komt dezelfde fout twee keer voor in één oefening, dan heet de tweede '<id>#2'. */
   fouten?: Record<string, (g: G) => number>
   /** gegevens die de generator niet mag variëren (naast hoeken, aantallen en constanten, die nooit variëren) */
   vast?: string[]
