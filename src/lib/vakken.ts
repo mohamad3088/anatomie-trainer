@@ -82,6 +82,8 @@ export function maakVraagVoor(spec: KaartSpec, ctx: Ctx, opt: MaakOpties = {}): 
   if (spec.type === "thkbs") return null;
   // Ontleedkunde THK heeft een eigen runner (vakken/ontleedkunde-thk/ui/Reeks.tsx)
   if (spec.type === "thk") return null;
+  // Biofysica heeft een eigen weergave (vakken/biofysica/ui/Vraag.tsx)
+  if (spec.type === "biofys") return null;
   if (spec.type === "onco") return maakOncoVraag(spec, opt);
   if (spec.type === "biostat") return maakBiostatVraag(spec, opt);
   if (spec.type === "adem") return maakAdemVraag(spec, opt);
