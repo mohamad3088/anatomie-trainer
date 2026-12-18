@@ -7,7 +7,7 @@ export type ChemHoofdstuk = 'CH1' | 'CH2' | 'CH3' | 'CH4' | 'CH5' | 'CH6' | 'CH7
 export const CHEM_HOOFDSTUKKEN: ChemHoofdstuk[] = ['CH1', 'CH2', 'CH3', 'CH4', 'CH5', 'CH6', 'CH7', 'CH8']
 
 /** Vaardigheden (filters in Oefenen en het rapport per vaardigheid). */
-export type Vaardigheid = 'diagram' | 'lechatelier' | 'rekenen' | 'structuur' | 'trends' | 'stellingen' | 'zuurbase' | 'oplossingen'
+export type Vaardigheid = 'diagram' | 'lechatelier' | 'rekenen' | 'structuur' | 'trends' | 'stellingen' | 'zuurbase' | 'oplossingen' | 'concept'
 export const VAARDIGHEID_LABEL: Record<Vaardigheid, string> = {
   diagram: 'Diagram lezen',
   lechatelier: 'Le Châtelier',
@@ -17,7 +17,9 @@ export const VAARDIGHEID_LABEL: Record<Vaardigheid, string> = {
   stellingen: 'Stellingen',
   zuurbase: 'Zuur-base',
   oplossingen: 'Oplossingen',
+  concept: 'Begrip toepassen',
 }
+export const VAARDIGHEDEN = Object.keys(VAARDIGHEID_LABEL) as Vaardigheid[]
 
 export type Moeilijkheid = 1 | 2 | 3
 
@@ -81,6 +83,14 @@ export type Opgave = {
   figuur?: Figuur
   /** id van de generator/kaart-pool waaruit de opgave komt (rapport per vaardigheid) */
   bronId?: string
+  /** handgeschreven vraag: beschrijving van een schets die (nog) niet als eigen SVG getekend is */
+  figuurTekst?: string
+  /** oude examenvraag: de zitting ("2024-2025 januari") */
+  zitting?: string
+  /** oude examenvraag die onvolledig overgeleverd is: wat er aangevuld werd en waarom */
+  aangevuld?: string
+  /** vorm uit de vragenbank (mc, welkeFout, tweeStellingen …): alleen ter informatie, het blijft meerkeuze */
+  vorm?: string
 }
 
 /**

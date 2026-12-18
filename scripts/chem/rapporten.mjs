@@ -5,10 +5,12 @@
 //         2. sectie-id's zijn uniek en hebben de vorm ch<H>-<slug> / chz<n>-<slug>;
 //         3. de 130 figuren staan in public/figs-chem/;
 //         4. geen ruwe Markdown-resten ($, ![, !!) en elke formule is KaTeX-tekst;
+//         6. de vragenbank (scripts/chem/import.mjs --droog);
 //         5. elke `teControleren` in src/vakken/chemie/data staat in TE_CONTROLEREN.md (via --te-controleren).
 /* global process */
 import fs from 'node:fs'
 import path from 'node:path'
+import { spawnSync } from 'node:child_process'
 
 const root = path.resolve(import.meta.dirname, '../..')
 const pad = path.join(root, 'src/vakken/chemie/inhoud/samenvatting.json')
@@ -56,6 +58,10 @@ for (const f of figs) if (!fs.existsSync(path.join(root, 'public/figs-chem', f))
 for (const rest of ['$', '![', '!!']) if (ruw.includes(rest)) fouten.push(`ruwe Markdown-rest ${rest} in de samenvatting`)
 const formules = delen.filter(Boolean).flatMap((h) => h.secties.flatMap((s) => s.blokken.filter((b) => b.t === 'formule')))
 console.log(`chem: ${delen.length} delen, ${gezien.size} secties, ${figs.size} figuren, ${formules.length} formules`)
+// 6. de vragenbank: dezelfde controles als de import, zonder te schrijven
+const imp = spawnSync(process.execPath, [path.join(root, 'scripts/chem/import.mjs'), '--droog'], { encoding: 'utf8' })
+process.stdout.write(imp.stdout)
+if (imp.status !== 0) fouten.push('vragenbank:\n' + imp.stderr)
 if (fouten.length) {
   console.error('chem: ' + fouten.join('\nchem: '))
   process.exitCode = 1
