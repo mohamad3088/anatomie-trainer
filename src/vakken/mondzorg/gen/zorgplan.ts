@@ -399,17 +399,18 @@ const SOORT_CONCEPT: Record<PastaSoort, string> = { gewoon: 'fluoride-tandpasta'
 type Uitspraak = { tekst: string; waar: boolean; kleur: Kleur; waarom: string }
 function kleurUitspraken(p: Patient, plan: Plan): Uitspraak[] {
   const kr = kleurRegel(p)
-  const juist = plan.redenen.kleur.tekst
+  // de reden van de juiste kleur staat al in de uitleg: hier alleen waarom deze uitspraak niet past
+  const ander = (k: Kleur) => `Dat beschrijft een ${k === 'groen' ? 'groene' : k === 'geel' ? 'gele' : 'rode'} patiënt; deze patiënt is ${plan.kleur}.`
   return [
-    { kleur: 'groen', tekst: 'Groen: er zijn geen actieve cariëslaesies', waar: kr === 'kleur-groen', waarom: `Er zijn wel actieve laesies. ${juist}` },
-    { kleur: 'groen', tekst: 'Groen: de laesies zijn nog niet gecaviteerd', waar: false, waarom: `Niet de caviteit maar de activiteit beslist: ook niet-gecaviteerde actieve laesies maken een patiënt geel of rood. ${juist}` },
-    { kleur: 'geel', tekst: 'Geel: actieve laesies, en de oorzaken zijn aan te pakken', waar: kr === 'kleur-geel', waarom: juist },
-    { kleur: 'geel', tekst: 'Geel: actieve laesies, al is de oorzaak niet duidelijk', waar: false, waarom: `Actieve laesies zonder aanwijsbare oorzaak zijn rood, niet geel. ${juist}` },
-    { kleur: 'geel', tekst: 'Geel: de erosie telt mee als actieve ziekte', waar: false, waarom: `Het verkeerslicht is een cariësmodel: erosie bepaalt de kleur niet. ${juist}` },
-    { kleur: 'rood', tekst: 'Rood: actieve laesies, en een hoofdoorzaak is niet te veranderen', waar: kr === 'kleur-rood-blijvend', waarom: juist },
-    { kleur: 'rood', tekst: 'Rood: actieve laesies zonder aanwijsbare oorzaak', waar: kr === 'kleur-rood-onbekend', waarom: juist },
-    { kleur: 'rood', tekst: 'Rood: actieve laesies en onvoldoende therapietrouw', waar: kr === 'kleur-rood-trouw', waarom: juist },
-    { kleur: 'rood', tekst: 'Rood: er zijn meerdere actieve laesies tegelijk', waar: false, waarom: `Het aantal laesies beslist niet tussen geel en rood; wel of de risicofactoren te veranderen zijn. ${juist}` },
+    { kleur: 'groen', tekst: 'Groen: er zijn geen actieve cariëslaesies', waar: kr === 'kleur-groen', waarom: `Er zijn wel actieve laesies.` },
+    { kleur: 'groen', tekst: 'Groen: de laesies zijn nog niet gecaviteerd', waar: false, waarom: `Niet de caviteit maar de activiteit beslist: ook niet-gecaviteerde actieve laesies maken een patiënt geel of rood.` },
+    { kleur: 'geel', tekst: 'Geel: actieve laesies, en de oorzaken zijn aan te pakken', waar: kr === 'kleur-geel', waarom: ander('geel') },
+    { kleur: 'geel', tekst: 'Geel: actieve laesies, al is de oorzaak niet duidelijk', waar: false, waarom: `Actieve laesies zonder aanwijsbare oorzaak zijn rood, niet geel.` },
+    { kleur: 'geel', tekst: 'Geel: de erosie telt mee als actieve ziekte', waar: false, waarom: `Het verkeerslicht is een cariësmodel: erosie bepaalt de kleur niet.` },
+    { kleur: 'rood', tekst: 'Rood: actieve laesies, en een hoofdoorzaak is niet te veranderen', waar: kr === 'kleur-rood-blijvend', waarom: ander('rood') },
+    { kleur: 'rood', tekst: 'Rood: actieve laesies zonder aanwijsbare oorzaak', waar: kr === 'kleur-rood-onbekend', waarom: ander('rood') },
+    { kleur: 'rood', tekst: 'Rood: actieve laesies en onvoldoende therapietrouw', waar: kr === 'kleur-rood-trouw', waarom: ander('rood') },
+    { kleur: 'rood', tekst: 'Rood: er zijn meerdere actieve laesies tegelijk', waar: false, waarom: `Het aantal laesies beslist niet tussen geel en rood; wel of de risicofactoren te veranderen zijn.` },
   ]
 }
 

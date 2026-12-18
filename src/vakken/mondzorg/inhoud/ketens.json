@@ -1583,7 +1583,7 @@
    "fluoride-toxiciteit"
   ],
   "titel": "Accidentele inname: van gram naar actie",
-  "intro": "",
+  "intro": "Los van de dosis geldt altijd: het Antigifcentrum bellen (070 245 245) en product, hoeveelheid, tijdstip en gewicht noteren.",
   "stappen": [
    {
     "tekst": "Hoeveelheid product (g) × ppm / 1000 = mg F"
@@ -1592,13 +1592,12 @@
     "tekst": "Delen door het lichaamsgewicht (kg) = mg F/kg"
    },
    {
-    "tekst": "< 5 mg/kg: melk of calcium geven en enkele uren observeren; geen braken opwekken"
+    "tekst": "De dosis vergelijken met de drempels 5 en 15 mg F/kg",
+    "waarom": "Precies één rij van de tabel geldt: < 5, ≥ 5 of ≥ 15 mg/kg zijn alternatieven, geen opeenvolgende stappen."
    },
    {
-    "tekst": "≥ 5 mg/kg: melk en naar het ziekenhuis; ≥ 15 mg/kg: spoed (intraveneus calcium)"
-   },
-   {
-    "tekst": "Altijd het Antigifcentrum bellen en product, hoeveelheid, tijdstip en gewicht noteren"
+    "tekst": "De actie van die rij uitvoeren: < 5 melk en observeren, ≥ 5 melk en ziekenhuis, ≥ 15 spoed met intraveneus calcium",
+    "waarom": "Geen braken opwekken; calcium bindt het fluoride."
    }
   ],
   "oorzaakGevolg": [

@@ -61,3 +61,24 @@ describe('sessie en planning', () => {
     for (const d of dagen) if (d.nieuw.length) expect(d.datum.getTime()).toBeLessThanOrEqual(deadline.getTime())
   })
 })
+
+describe('verbeteringen na controle', () => {
+  it('misvatting "welke uitspraak is juist": juiste optie in < 40 % de langste', async () => {
+    const { BANK, maakBankVraag } = await import('./bank')
+    let n = 0, langst = 0
+    for (const s of BANK.filter((x) => x.vorm === 'misvatting')) {
+      const v = maakBankVraag(s.id, { sleutel: 'juist' })
+      const l = v.opties!.map((o) => o.tekst.length)
+      const j = l[v.opties!.findIndex((o) => v.juisteIds!.includes(o.id))]
+      n++
+      if (l.filter((x) => x >= j).length === 1) langst++
+    }
+    expect(langst / n).toBeLessThan(0.4)
+  })
+  it('weetjes, te controleren en Maria/5000 ppm niet in sessie of proefexamen; geen merknamen', async () => {
+    const { BANK, maakBankVraag } = await import('./bank')
+    for (const id of ['pm:ex:ex105', 'pm:ex:ex105.mc2']) expect(ITEMS.find((x) => x.id === id)?.examen ?? false).toBe(false)
+    for (const id of ['pm:oef:voorschrift-vier.mc1', 'pm:oef:vier-fluoride']) expect(ITEMS.find((x) => x.id === id)?.examen ?? false, id).toBe(false)
+    for (const s of BANK.filter((x) => x.vorm === 'begrip')) expect(maakBankVraag(s.id).antwoordTekst ?? '').not.toMatch(/merknaam/i)
+  })
+})

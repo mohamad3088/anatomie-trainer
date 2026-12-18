@@ -398,6 +398,128 @@ Uit de modelantwoorden in [Z2] en de *Let op*-callouts in de samenvatting; goede
 
 ---
 
+<!-- PMZ-RAPPORT:BEGIN (gegenereerd door scripts/pmz/rapporten.mjs; niet met de hand aanpassen) -->
+
+## 7. Stand van de vragenbank
+
+Gegenereerd uit de code van de site. 1741 kaarten (een kaart is een pool van varianten; een generator telt één keer), waarvan 1260 in aanmerking voor het proefexamen.
+
+### 7a. Verdeling per hoofdstuk en vraagvorm
+
+| Hoofdstuk | Verwarbare begrippen | Meerkeuze | Misvatting | Combinatiestelling | Mechanisme-keten | Sorteren en koppelen | Begrip (flashcard) | Open vraag (Z2) | Oud examen (open) | Etiketlezer | Zorgplan | Rekenen | Patiënt | Totaal | Proefexamen |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| H1 Inleiding: mondgezondheid en preventie | 3 | 37 | 9 | 10 | 4 |  | 19 | 2 | 5 |  |  |  |  | 89 | 61 |
+| H2 Epidemiologie: basisprincipes | 4 | 51 | 8 | 8 | 1 |  | 28 | 5 | 7 |  |  | 1 |  | 113 | 72 |
+| H3 Epidemiologie van mondaandoeningen | 2 | 41 | 9 | 11 | 1 | 1 | 17 | 7 | 8 |  |  |  |  | 97 | 64 |
+| H4 Dentale biofilm en speeksel | 5 | 74 | 12 | 19 | 6 |  | 36 | 9 | 12 |  |  |  | 3 | 176 | 118 |
+| H5 Voeding en mondgezondheid | 4 | 49 | 18 | 22 | 3 |  | 25 | 6 | 9 |  |  | 1 | 3 | 140 | 100 |
+| H6 Biofilmcontrole | 8 | 109 | 24 | 30 | 3 | 3 | 41 | 15 | 26 | 1 |  |  | 7 | 267 | 182 |
+| H7 Fluoride | 5 | 80 | 29 | 45 | 5 | 3 | 31 | 11 | 14 |  |  | 3 | 3 | 229 | 172 |
+| H8 Preventieve maatregelen: voeding | 4 | 47 | 20 | 23 | 2 | 1 | 19 | 2 | 8 |  |  |  |  | 126 | 97 |
+| H9 Overige preventieve maatregelen | 5 | 38 | 19 | 22 | 3 |  | 16 | 3 | 4 |  |  |  | 2 | 112 | 89 |
+| H10 Individueel aangepaste preventieve strategie | 3 | 37 | 20 | 26 | 3 | 1 | 11 | 2 | 4 | 2 | 3 |  | 17 | 129 | 110 |
+| H11 Maatschappelijke mondzorg en mondgezondheidsdata | 3 | 18 | 7 | 14 |  |  | 10 | 1 | 2 |  |  |  |  | 55 | 42 |
+| H12 Mondgezondheidsbeleid, preventie en gezondheidsbevordering | 5 | 31 | 13 | 17 | 3 | 3 | 20 |  | 1 |  |  |  |  | 93 | 70 |
+| H13 Organisatie van de mondzorg: de mondzorgprofessionals en de zorgverzekering | 4 | 44 | 12 | 20 | 3 | 2 | 23 | 1 | 6 |  |  |  |  | 115 | 83 |
+
+### 7b. Dekking per sectie
+
+Een sectie is gedekt als minstens één kaart ernaar verwijst. Secties zonder vraag zijn vaak inleidingen, leerdoelen of samenvattingen.
+
+| Hoofdstuk | Secties | Gedekt | Zonder vraag |
+|---|---:|---:|---|
+| H1 | 17 | 9 | Inleiding; Waarom hebben we een mond?; De mond staat niet los van het lichaam; Van lichaam naar mond; De belangrijkste mondaandoeningen; Preventie: een historisch perspectief; Een maatschappelijk perspectief; Mogelijke examenvragen volgens de prof |
+| H2 | 20 | 18 | Inleiding; Wat is epidemiologie? |
+| H3 | 20 | 16 | Inleiding; Mondziekten wereldwijd; Hoe vaak?; Kwetsbare ouderen |
+| H4 | 36 | 30 | Inleiding; Demineralisatie en remineralisatie; Speeksel: de onderhoudsdienst van de mond; Samenstelling; Speeksel meten in de praktijk; Take-home messages |
+| H5 | 39 | 32 | Inleiding; Ondervoeding en infecties; C. Hoe wordt suiker zuur?; Welke suikers zijn cariogeen?; Welke dranken zijn veilig?; Overgewicht en obesitas; Wat neem je mee? |
+| H6 | 55 | 51 | Inleiding; Elektrisch poetsen aanleren; Wie, hoe vaak, wat levert het op?; Doel en plaats |
+| H7 | 55 | 47 | Inleiding; Deel 1: de herstelploeg (fluoride in de mond); Waterfluoridering: meer fluoride in de mond, niet "systemisch"; Systematische reviews, efficacy en effectiveness; Samenvatting deel 1; Deel 2: de dosis maakt het gif (fluoride in het lichaam); Gif of medicijn? Het debat; Wat neem je mee uit deel 2? |
+| H8 | 18 | 17 | Mogelijke examenvragen |
+| H9 | 26 | 23 | Inleiding; Waarom?; Mogelijke examenvragen |
+| H10 | 29 | 24 | Inleiding; Wat doe je bij een recall?; Drie pijlers; Take-home; Mogelijke examenvragen |
+| H11 | 12 | 11 | Mogelijke examenvragen |
+| H12 | 16 | 13 | Inleiding; Organisatie van de mondzorg; Mogelijke examenvragen |
+| H13 | 21 | 17 | Inleiding; De opleiding; Take-home; Mogelijke examenvragen |
+
+### 7c. Te controleren
+
+46 kaarten en 2 zorgplanregels staan op "te controleren" (geoefend met label, niet in het proefexamen). De lijst staat in TE_CONTROLEREN.md (`python scripts/te_controleren.py`).
+
+### 7d. Oude examenonderwerpen: frequentie en dekking
+
+Gedekt = aantal kaarten met dit onderwerp of concept (oude examenvragen zelf meegeteld).
+
+| Onderwerp | Zittingen | Jaren | Laatst | Kaarten | Gedekt |
+|---|---:|---:|---|---:|---|
+| Fluoride in tandpasta: verbindingen en concentraties (`fluoride-tandpasta`) | 15 | 10 | 2024-2025 | 36 | ja |
+| Niveaus van preventie (primordiaal, primair, secundair, tertiair) (`preventieniveaus`) | 14 | 7 | 2025-2026 | 35 | ja |
+| Chloorhexidine (werking, vormen, indicaties, interacties) (`chloorhexidine`) | 12 | 10 | 2024-2025 | 32 | ja |
+| Triclosan en Gantrez (`triclosan-gantrez`) | 10 | 6 | 2023-2024 | 12 | ja |
+| IJsbergfenomeen (Pitts-berg) (`ijsberg`) | 9 | 8 | 2024-2025 | 13 | ja |
+| Suikervervangers en zoetstoffen (polyolen, xylitol, stevia, maltodextrine) (`zoetstoffen`) | 9 | 6 | 2024-2025 | 41 | ja |
+| Prebiotica en probiotica (`prebiotica-probiotica`) | 8 | 8 | 2024-2025 | 14 | ja |
+| Window of infectivity (`window-of-infectivity`) | 8 | 7 | 2024-2025 | 10 | ja |
+| Tabak: passief, second- en third-hand smoking, 5 A's (`tabak`) | 8 | 6 | 2021-2022 | 23 | ja |
+| Arginine (`arginine`) | 7 | 5 | 2024-2025 | 3 | ja |
+| Grand Rapids-studie (`grand-rapids`) | 7 | 5 | 2020-2021 | 11 | ja |
+| Texas teeth (`texas-teeth`) | 7 | 6 | 2020-2021 | 8 | ja |
+| Cariës meten: fluoridebom, registratie, betrouwbaarheid (`cariesmeting`) | 7 | 5 | 2019-2020 | 35 | ja |
+| Fluoride in het lichaam en systemische toediening (`fluoride-metabolisme`) | 7 | 6 | 2019-2020 | 14 | ja |
+| RDA-waarde (abrasiviteit) (`rda`) | 7 | 5 | 2019-2020 | 11 | ja |
+| Werkingsmechanisme van fluoride (`fluoride-werking`) | 6 | 5 | 2025-2026 | 23 | ja |
+| Beroep en erkenning (NARIC, Planningscommissie, Apollonia) (`beroep-erkenning`) | 6 | 5 | 2024-2025 | 30 | ja |
+| Caseïne en CPP-ACP (`cpp-acp-caseine`) | 6 | 6 | 2021-2022 | 26 | ja |
+| Verticale en horizontale transmissie (`transmissie`) | 6 | 5 | 2021-2022 | 15 | ja |
+| Tandpasta (NLS/SLS) en aften (`aften-sls`) | 6 | 4 | 2019-2020 | 10 | ja |
+| Common risk factor approach (`common-risk-factor`) | 6 | 5 | 2019-2020 | 9 | ja |
+| Studieopzetten: observationeel, cohorte, case-control, bias (`studieopzet`) | 5 | 4 | 2024-2025 | 62 | ja |
+| Poetsen voor of na het eten (`poetsen-voor-na-eten`) | 5 | 5 | 2023-2024 | 6 | ja |
+| Sojamelk (`sojamelk`) | 5 | 5 | 2022-2023 | 10 | ja |
+| Alcohol in mondspoelmiddel (`alcohol-mondspoeling`) | 5 | 5 | 2019-2020 | 5 | ja |
+| Bronnen van fluoride (`fluoride-bronnen`) | 5 | 3 | 2019-2020 | 19 | ja |
+| Motivational interviewing (`motivational-interviewing`) | 5 | 5 | 2019-2020 | 3 | ja |
+| Polarisatiefenomeen (`polarisatie`) | 5 | 4 | 2019-2020 | 14 | ja |
+| Manuele tegenover elektrische tandenborstel (`tandenborstel`) | 5 | 4 | 2019-2020 | 14 | ja |
+| Voeding, gedrag en mondaandoeningen (eetstoornissen, reflux, sporters) (`voeding-mondaandoeningen`) | 5 | 4 | 2019-2020 | 22 | ja |
+| Hoge-concentratie-fluoride (lak, gel, 5000 ppm) (`hoge-concentratie-fluoride`) | 4 | 4 | 2023-2024 | 3 | ja |
+| Climax community (`climax-community`) | 4 | 4 | 2020-2021 | 6 | ja |
+| Miswak (`miswak`) | 4 | 4 | 2020-2021 | 6 | ja |
+| RIZIV en betaalsystemen (`riziv-verzekering`) | 4 | 4 | 2020-2021 | 43 | ja |
+| Borstvoeding en moedermelk (`borstvoeding`) | 4 | 4 | 2019-2020 | 11 | ja |
+| Dualistische biofilm en kolonisatieresistentie (`dualistische-biofilm`) | 4 | 3 | 2019-2020 | 16 | ja |
+| Ecologische cariësbestrijding (`ecologische-cariesbestrijding`) | 4 | 4 | 2019-2020 | 20 | ja |
+| Fluoridetoxiciteit (chronisch en acuut) (`fluoride-toxiciteit`) | 4 | 4 | 2019-2020 | 27 | ja |
+| Cariës is multifactorieel (plaque is niet genoeg) (`multifactorieel`) | 4 | 2 | 2013-2014 | 21 | ja |
+| HIS en HES (`his-hes`) | 3 | 3 | 2023-2024 | 23 | ja |
+| Erosie en soort zuur (`erosie`) | 3 | 3 | 2019-2020 | 57 | ja |
+| Waarom tandpasta (`tandpasta-nut`) | 3 | 3 | 2019-2020 | 9 | ja |
+| Speeksel (buffer, amylase) (`speeksel`) | 3 | 2 | 2016-2017 | 43 | ja |
+| Biofilmvorming en pellikel (`biofilmvorming`) | 2 | 2 | 2025-2026 | 22 | ja |
+| CHX-lak en fluoridelak: werking en volgorde (`chx-lak-fluoridelak`) | 2 | 2 | 2024-2025 | 5 | ja |
+| Drie domeinen van de volksgezondheid (`volksgezondheid-domeinen`) | 2 | 2 | 2023-2024 | 3 | ja |
+| Plaque als biofilm: eigenschappen en gevolgen (`biofilm-eigenschappen`) | 2 | 2 | 2019-2020 | 16 | ja |
+| Cariësrisicosystemen (CAMBRA) (`cariesrisico-systemen`) | 2 | 2 | 2016-2017 | 3 | ja |
+| Speciale monden (xerostomie, orthodontie) (`speciale-monden`) | 2 | 2 | 2016-2017 | 21 | ja |
+| Andere tandpasta-ingrediënten (tandsteen, gevoeligheid) (`tandpasta-additieven`) | 2 | 2 | 2015-2016 | 17 | ja |
+| Jong kind: peuteradvies en zuigflescariës (`jong-kind`) | 2 | 2 | 2013-2014 | 12 | ja |
+| Cariëstrends en -verdeling (grafiek, kaart) (`cariestrends`) | 2 | 1 | 2008-2009 | 7 | ja |
+| DMF-index (`dmf-index`) | 1 | 1 | 2025-2026 | 15 | ja |
+| Plaqueverklikker (`plaqueverklikker`) | 1 | 1 | 2025-2026 | 6 | ja |
+| Sealing en kunstharsinfiltratie (`sealing-infiltratie`) | 1 | 1 | 2025-2026 | 8 | ja |
+| Stephan-curve (`stephan-curve`) | 1 | 1 | 2025-2026 | 15 | ja |
+| Cariogeniteit testen (acidogeen tegenover cariogeen) (`cariogeniteit`) | 1 | 1 | 2015-2016 | 17 | ja |
+| Causaliteit (Bradford Hill) (`causaliteit`) | 1 | 1 | 2015-2016 | 11 | ja |
+| Prevalentie en incidentie (`epi-maten`) | 1 | 1 | 2015-2016 | 14 | ja |
+| Interdentale reiniging (`interdentaal`) | 1 | 1 | 2015-2016 | 20 | ja |
+| Plaqueremmende mondspoelingen (`mondspoelingen`) | 1 | 1 | 2015-2016 | 22 | ja |
+| Tandpasta en homeopathie (`homeopathie`) | 1 | 1 | 2013-2014 | 5 | ja |
+| Ozon (`ozon`) | 1 | 1 | 2013-2014 | 1 | beperkt |
+| Sanguinaria (`sanguinaria`) | 1 | 1 | 2013-2014 | 1 | beperkt |
+| Drinkwaterfluoridering (`waterfluoridering`) | 1 | 1 | 2008-2009 | 9 | ja |
+
+<!-- PMZ-RAPPORT:EINDE -->
+
 ## Te controleren
 
 - **Aantal vragen en duur** van het examen van 22/01/2027: onbekend. Standaard 20 vragen aangenomen (rekenvoorbeeld H0).

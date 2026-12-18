@@ -1540,3 +1540,55 @@ Items met `teControleren` in `src/vakken/biologie-thk/bank/` (bron: `voorstellen
 - `b-h6-064-tek85` fdi 85 (dia): Type uit de dia (2de ondermelkmolaar); kant zelf bepaald: van de drie V-knobbels is de linkse de kleinste (D-knobbel), dus mesiaal rechts = rechterkant (85).
 - `b-h6-070-tek54` fdi 54 (dia): Type uit de dia (1ste bovenmelkmolaar); kant zelf bepaald: de lichte V-sleuf ligt distaal van het midden en de kleinere knobbel ligt links, dus mesiaal rechts =
 - `b-h6-076-tek84` fdi 84 (dia): Type uit de dia (1ste ondermelkmolaar); kant zelf bepaald: de kroon is rechts hoger met de sterke cervicale kam (mesiaal kenmerk), dus mesiaal rechts = rechterk
+
+## Preventieve mondzorg
+
+- regel `kleur-suikerfrequentie` (H5 · Hoeveel of hoe vaak? Frequentie wint): De samenvatting geeft geen grens in aantal momenten; 6 per dag is gekozen omdat de cursus 3 tegenover 8 momenten vergelijkt.
+- regel `tp-5000` (H10 · De zes casussen (Maria)): H6 en H7 raden Maria 5000 ppm op voorschrift aan; H10 zegt dat die tandpasta in België niet op de markt is. 5000 ppm wordt daarom ook goed gerekend.
+- `pm:fam:adviesorganen.mc1` (pm12-adviesorganen-voor-mondgezondheidsbeleid): Het KCE onderzoekt ook financiering; de TTR is volgens de bron het orgaan voor nomenclatuur en terugbetaling. Afleider KCE nakijken op dubbelzinnigheid.
+- `pm:mis:primordiaal-is-primair-primair` (pm1-niveaus-preventie): H1 maakt een onderscheid, Z2 (begrippen) stelt primaire primaire preventie gelijk aan primordiale preventie.
+- `pm:mis:oost-west-water` (pm3-tandbederf-belgie): De verklaring van de gradiënt staat alleen in Z2, niet in H3 zelf.
+- `pm:mis:5000-belgie` (pm10-zes-casussen): H7 en H6 spreken over 5000 ppm 'op voorschrift'; H10 zegt dat het in België niet op de markt is. Beide staan in de bron; deze misvatting volgt H10.
+- `pm:oef:voorschrift-vier.mc1` (pm6-droge-mond-welke-tandpasta): H6/H7 noemen 5000 ppm op voorschrift voor Maria; H10 zegt dat 5000 ppm niet op de Belgische markt is (gel 12.500 ppm of 1450 ppm + lak). Nakijken welke de prof verwacht; tot dan niet in het proefexamen.
+- `pm:oef:vier-fluoride` (pm7-vier-fluoridevoorschriften): H6/H7 noemen 5000 ppm op voorschrift voor Maria; H10 zegt dat 5000 ppm niet op de Belgische markt is (gel 12.500 ppm of 1450 ppm + lak). Nakijken welke de prof verwacht; tot dan niet in het proefexamen.
+- `pm:oef:preventieniveau-caries` (pm12-preventieniveaus-toegepast-caries): H12 definieert secundaire preventie als 'herhaling voorkomen'; in H1 kan de definitie anders geformuleerd zijn (vroege opsporing). Sectie en bron volgen H12.
+- `pm:el:primaire-primaire-preventie` (pm1-niveaus-preventie): H1 onderscheidt het van primordiale preventie (tijdstip tegenover beleid); Z2 stelt het gelijk.
+- `pm:el:primaire-primaire-preventie.mc1` (pm1-niveaus-preventie): H1 onderscheidt het van primordiale preventie (tijdstip tegenover beleid); Z2 stelt het gelijk.
+- `pm:el:sanguinis` (pm4-fasen-biofilmvorming): De H₂O₂-productie tegen S. mutans en endocarditis staan alleen in Z2; H4 noemt S. sanguinis als pionier.
+- `pm:el:sanguinis.mc1` (pm4-fasen-biofilmvorming): De H₂O₂-productie tegen S. mutans en endocarditis staan alleen in Z2; H4 noemt S. sanguinis als pionier.
+- `pm:el:ozon` (pm6-we-sturen-we-steriliseren): Staat niet in H1–H13 (alleen Z2/Z3); niet meer gedoceerd. Sectie gekozen als dichtstbijzijnde.
+- `pm:el:ozon.mc1` (pm6-we-sturen-we-steriliseren): Staat niet in H1–H13 (alleen Z2/Z3); niet meer gedoceerd. Sectie gekozen als dichtstbijzijnde.
+- `pm:el:sanguinaria` (pm6-tegen-plaque-gingivitis): Staat niet in H1–H13 (alleen Z2/Z3); niet meer gedoceerd. Sectie gekozen als dichtstbijzijnde.
+- `pm:el:sanguinaria.mc1` (pm6-tegen-plaque-gingivitis): Staat niet in H1–H13 (alleen Z2/Z3); niet meer gedoceerd. Sectie gekozen als dichtstbijzijnde.
+- `pm:open:volksgezondheid-2` (pm11-inleiding): De samenvatting noemt drie thema's van maatschappelijke mondzorg (H11); dat dit de 'drie domeinen' uit de examenvraag zijn, is een interpretatie.
+- `pm:open:volksgezondheid-9` (pm2-prevalentie): Z2 stelt dat het increment negatief kan lijken door 'reversals'; H2-H3 zeggen dat beide maten ≥ 0 zijn en de DMF cumulatief is. Antwoord volgt H.
+- `pm:open:volksgezondheid-10` (pm2-causaliteit-criteria-bradford-hill): Z2 noemt 9 criteria; de samenvatting (H2) noemt er 6. Model volgt H2.
+- `pm:open:volksgezondheid-11` (pm2-grand-rapids-studie): Z2 noemt Muskegon als controlestad en een daling van 50-60%; H2 noemt Aurora (1,2 ppm) als referentie. Model volgt H2.
+- `pm:open:volksgezondheid-12` (pm3-tandbederf-belgie): De uitleg van de grafiek is een aanvulling in de samenvatting (H3).
+- `pm:open:biofilm-6` (pm4-window-of-infectivity): Z2 noemt een mediaan van 26 maanden en een tweede venster op 6-12 jaar; dat staat niet in H4, die vooral benadrukt dat er geen vast venster is.
+- `pm:open:biofilmcontrole-7` (pm6-tegen-plaque-gingivitis): Z2 noemt ±30-40% minder tandsteen; dat cijfer staat niet in H6.
+- `pm:open:biofilmcontrole-13` (pm6-chloorhexidine): De volgorde (eerst CHX, dan fluoride) is een aanvulling uit Z2; ze staat niet expliciet in H6-H7.
+- `pm:open:fluoride-3` (pm7-waar-komt-alle-fluoride): Z2 noemt 0,05-0,07 mg/kg/dag als advies; H7 zegt dat die waarde in de praktijk niet bruikbaar is. Etiketregel is een aanvulling.
+- `pm:open:fluoride-9` (pm3-uitdagingen-meten-caries): De uitleg van de fluoridebom is een aanvulling in de samenvatting (H3).
+- `pm:ex:ex03` (pm1-niveaus-preventie): De examenvraag stelt 'primaire primaire' gelijk aan 'primordiaal'; H1 beschrijft ze als twee verwante maar verschillende invullingen (tijdstip tegenover beleid). Het model geeft beide.
+- `pm:ex:ex05` (pm11-overleven-naar-welzijn): H11 beschrijft drie thema's; dat de examenvraag die 'deelopdrachten' noemt, is een interpretatie.
+- `pm:ex:ex09` (pm3-uitdagingen-meten-caries): De uitleg van de fluoridebom is een aanvulling in de samenvatting (H3).
+- `pm:ex:ex13` (pm2-prevalentie): Z2 stelt dat het increment negatief kan lijken door 'reversals'; H2-H3 zeggen dat beide maten ≥ 0 zijn en de DMF cumulatief is. Antwoord volgt H.
+- `pm:ex:ex14` (pm2-causaliteit-criteria-bradford-hill): Z2 noemt 9 criteria; de samenvatting (H2) noemt er 6. Model volgt H2.
+- `pm:ex:ex15` (pm2-grand-rapids-studie): Z2 noemt Muskegon als controlestad en een daling van 50-60%; H2 noemt Aurora (1,2 ppm) als referentie. Model volgt H2.
+- `pm:ex:ex15.mc2` (pm2-grand-rapids-studie): Z2 noemt Muskegon als controlestad; H2 noemt Aurora. Antwoord volgt H2.
+- `pm:ex:ex16` (pm3-tandbederf-belgie): De uitleg van de grafiek is een aanvulling in de samenvatting (H3).
+- `pm:ex:ex24` (pm4-window-of-infectivity): Z2 noemt een mediaan van 26 maanden en een tweede venster op 6-12 jaar; dat staat niet in H4, die vooral benadrukt dat er geen vast venster is.
+- `pm:ex:ex31` (pm10-risicofactoren-denk-als-detective): De term 'cariësbalans' staat niet letterlijk als begrip in de samenvatting; het model bundelt H1 (balans) en H10 (risicofactoren).
+- `pm:ex:ex47` (pm8-niet-cariogene-zoetstoffen-intens): De oorspronkelijke vraag is onbekend (de student wist niet meer welke zoetstof); het model geeft een algemene aanpak.
+- `pm:ex:ex61` (pm6-tube-detail-tandpastas-volgens): Z2 noemt ±30-40% minder tandsteen; dat cijfer staat niet in H6.
+- `pm:ex:ex72` (pm6-chloorhexidine): De volgorde (eerst CHX-lak, dan fluoridelak) staat niet expliciet in H6/H7; het model volgt Z2.
+- `pm:ex:ex79` (pm7-waar-komt-alle-fluoride): Z2 noemt 0,05-0,07 mg/kg/dag als advies; H7 zegt dat die waarde in de praktijk niet bruikbaar is. Etiketregel is een aanvulling.
+- `pm:ex:ex96` (pm5-wat-maakt-drank-erosief): Niet meer gedoceerd; het model steunt alleen op de aanvulling in Z2 deel B.
+- `pm:ex:ex97` (pm6-waarom-raakt-spoeling-stad): Niet meer gedoceerd; het model steunt alleen op de aanvulling in Z2 deel B.
+- `pm:ex:ex98` (pm6-indeling-volgens-werking): Niet meer gedoceerd; het model steunt alleen op de aanvulling in Z2 deel B.
+- `pm:ex:ex99` (pm12-common-risk-factor-approach): De common risk factor approach is in H12 een aanvulling (niet uit les of dia).
+- `pm:ex:ex100` (pm11-hes-his): Het punt over voor- en nadelen (goedkoper, sociale wenselijkheid) is een redenering, niet letterlijk in H11.
+- `pm:ex:ex104` (pm13-fee-for-service-directe): De koppeling met de nomenclatuur volgt uit de sectie over nomenclatuurnummers en remgeld (H13).
+- `pm:dos:maria.6` (pm10-zes-casussen): te controleren
+- proefexamen: aantal vragen (standaard 20) en duur zijn niet gekend; gewichten H10 ×1,5 en klassiekers ×2 zijn een keuze

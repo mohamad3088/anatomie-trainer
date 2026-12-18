@@ -419,11 +419,11 @@ ket("fluorose-ontstaan", "Hoe fluorose ontstaat", "pm7-wat-doet-fluoride-met", "
 ket("acute-inname", "Accidentele inname: van gram naar actie", S_ACU, B_ACU, ["fluoride-toxiciteit"], [
     stap("Hoeveelheid product (g) × ppm / 1000 = mg F"),
     stap("Delen door het lichaamsgewicht (kg) = mg F/kg"),
-    stap("< 5 mg/kg: melk of calcium geven en enkele uren observeren; geen braken opwekken"),
-    stap("≥ 5 mg/kg: melk en naar het ziekenhuis; ≥ 15 mg/kg: spoed (intraveneus calcium)"),
-    stap("Altijd het Antigifcentrum bellen en product, hoeveelheid, tijdstip en gewicht noteren"),
+    stap("De dosis vergelijken met de drempels 5 en 15 mg F/kg", "Precies één rij van de tabel geldt: < 5, ≥ 5 of ≥ 15 mg/kg zijn alternatieven, geen opeenvolgende stappen."),
+    stap("De actie van die rij uitvoeren: < 5 melk en observeren, ≥ 5 melk en ziekenhuis, ≥ 15 spoed met intraveneus calcium", "Geen braken opwekken; calcium bindt het fluoride."),
 ], [og("Lucas (15 kg) eet 25 g tandpasta van 1000 ppm", "krijgt hij ± 1,7 mg/kg: melk en observeren", "25 mg / 15 kg."),
     og("Een kind van 10 kg drinkt 10 ml van een 0,2%-spoeling (900 ppm)", "krijgt het ± 0,9 mg/kg", "10 × 0,9 mg / 10 kg.")],
+ intro="Los van de dosis geldt altijd: het Antigifcentrum bellen (070 245 245) en product, hoeveelheid, tijdstip en gewicht noteren.",
  mc_=[
     mc("ket:acute-inname.mc1",
        "Een kind van 20 kg eet 50 g tandpasta van 1450 ppm op. Wat doe je?",
@@ -483,7 +483,7 @@ oef("vier-fluoride", "tabel", "De vier fluoridevoorschriften", "Welk voorschrift
         item("1450 ppm plus eventueel dagelijkse NaF-spoeling 0,05%; lak 2–4× per jaar", "Sam (15)", "Beugel, witte vlekken.", "pm7-vier-fluoridevoorschriften", "H7 · Voorschriften"),
         item("Zure dranken verminderen; extra fluoride in de praktijk heeft weinig effect", "Noor (19)", "Erosie.", "pm7-vier-fluoridevoorschriften", "H7 · Voorschriften"),
         item("5000 ppm dagelijks of wekelijks een gel, lak om de 2–3 maanden", "Maria (72)", "Droge mond, wortelcariës.", "pm7-vier-fluoridevoorschriften", "H7 · Voorschriften"),
-    ])
+    ], tc=True, twijfel="H6/H7 noemen 5000 ppm op voorschrift voor Maria; H10 zegt dat 5000 ppm niet op de Belgische markt is (gel 12.500 ppm of 1450 ppm + lak). Nakijken welke de prof verwacht; tot dan niet in het proefexamen.")
 
 # ---------------- begrippen ----------------
 el("ppm", "ppm (parts per million)", "Concentratie-eenheid: 1 ppm = 1 mg fluoride per liter of per kg. Een tandpasta van 1450 ppm bevat 1,45 mg F per gram.",

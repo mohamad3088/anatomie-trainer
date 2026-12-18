@@ -1,7 +1,7 @@
 // De concepttags van Preventieve mondzorg (FSRS plant per concept, zoals biostatistiek: alleen `pm:concept:<slug>`
-// heeft een schema). Bron: `../tandheelkunde/Preventieve mondzorg/vragen/concepten.json`, gekopieerd naar
-// `data/concepten.json` (vragenmaker 1). Een slug nooit hernoemen: de voortgang hangt eraan.
-import lijst from './data/concepten.json'
+// heeft een schema). Bron: `../tandheelkunde/Preventieve mondzorg/vragen/concepten.json`, door `scripts/pmz/import.mjs`
+// geschreven naar `inhoud/concepten.json`. Een slug nooit hernoemen: de voortgang hangt eraan.
+import lijst from './inhoud/concepten.json'
 import { HOOFDSTUKKEN, nummer } from './inhoud'
 
 export type Concept = { slug: string; naam: string; hoofdstuk: string }

@@ -102,7 +102,7 @@ export const DOSSIERS: Dossier[] = [
       { nr: 1, hoofdstuk: 6, sectie: 'pm6-tegen-plaque-gingivitis', bron: 'H6 · Tegen plaque en gingivitis (Sam)', concepten: ['tandpasta-additieven'], vraag: 'Sam (15 jaar) heeft een vaste beugel en bloedend tandvlees. Welke tandpasta past het best?', juist: 'Gestabiliseerd tinfluoride (SnF₂), 1450 ppm', uitleg: 'Gestabiliseerd SnF₂ heeft een antibacteriële, anti-biofilmwerking en verbetert de gingivale parameters; 1450 ppm voor cariës.', fout: [
         { tekst: 'Een whiteningtandpasta tegen de vlekken', waarom: 'Whitening werkt alleen op extrinsieke verkleuring en maskeert witte vlekken niet.' },
         { tekst: 'Een kindertandpasta van 1000 ppm', waarom: 'Vanaf 6 jaar is 1450 ppm de norm.' },
-        { tekst: 'Een tandpasta met chloorhexidine', waarom: 'CHX zit niet in tandpasta en is alleen voor kort gebruik.' },
+        { tekst: 'Een tandpasta met chloorhexidine', waarom: 'CHX-tandpasta bestaat, maar het bewijs is beperkt, ze verkleurt en het SLS in tandpasta inactiveert CHX; gestabiliseerd SnF₂ is hier de betere keuze.' },
         { tekst: 'Een fluoridevrije kruidentandpasta', waarom: 'Zonder fluoride beschermt een tandpasta niet even goed.' },
       ] },
       { nr: 2, hoofdstuk: 6, sectie: 'pm6-speciale-borstels', bron: 'H6 · Speciale borstels', concepten: ['tandenborstel', 'orthodontie-preventie'], vraag: 'Sam (15 jaar) heeft een vaste beugel. Welke borstel en welk hulpmiddel raad je aan?', juist: 'Orthoborstel (V-profiel) plus een interdentaal borsteltje', uitleg: 'De V-vorm past rond brackets en boogdraad; rond de blokjes poets je eerder horizontaal, en altijd met een interdentaal borsteltje.', fout: [
@@ -195,7 +195,7 @@ export const DOSSIERS: Dossier[] = [
       { hoofdstuk: 10, sectie: 'pm10-zes-casussen', titel: 'Zorgplan', tekst: 'Rood: droge mond door medicatie die ze moet blijven nemen. SLS-vrij 1450 ppm, fluoridegel 12.500 ppm 1× per week, fluoridelak om de 3 maanden, PTC, suikervrije pastilles, overleg met de huisarts, blijvend korte intervallen.' },
     ],
     vragen: [
-      { nr: 1, hoofdstuk: 4, sectie: 'pm4-twee-voorbeelden-uit-les', bron: 'H4 · Twee voorbeelden uit de les', concepten: ['speeksel'], vraag: 'Bij Maria (72 jaar) meet je een speekselvloed van 0,05 ml/min in rust en 0,4 ml/min gestimuleerd; de bufferstrip blijft geel. Wat besluit je?', juist: 'Hyposialie met een slecht buffervermogen', uitleg: 'Beide waarden liggen onder de grens (< 0,1 in rust, < 0,5–0,7 gestimuleerd) en de strip blijft geel (zuur): een sterk cariogeen milieu door het speekseltekort.', fout: [
+      { nr: 1, hoofdstuk: 4, sectie: 'pm4-twee-voorbeelden-uit-les', bron: 'H4 · Twee voorbeelden uit de les', concepten: ['speeksel'], vraag: 'In de speekseloefening van H4 meet je bij Maria (72 jaar) 0,05 ml/min in rust en 0,4 ml/min gestimuleerd; de bufferstrip blijft geel. Wat besluit je?', juist: 'Hyposialie met een slecht buffervermogen', uitleg: 'Beide waarden liggen onder de grens (< 0,1 in rust, < 0,5–0,7 gestimuleerd) en de strip blijft geel (zuur): een sterk cariogeen milieu door het speekseltekort. (De zorgplancasus in H10 noemt voor Maria 0,08 ml/min: een andere meting, met hetzelfde besluit: hyposialie.)', fout: [
         { tekst: 'Normaal speeksel; de oorzaak ligt in de voeding', waarom: 'Normaal is 0,25–0,50 ml/min in rust en meer dan 1 ml/min gestimuleerd.' },
         { tekst: 'Alleen de rustwaarde is te laag', waarom: 'Ook de gestimuleerde waarde ligt onder de grens.' },
         { tekst: 'Een goed buffervermogen, want de strip is geel', waarom: 'Geel betekent zuur: het speeksel neutraliseerde het zuur op de strip niet.' },
@@ -251,10 +251,10 @@ export const DOSSIERS: Dossier[] = [
     ],
     vragen: [
       { nr: 1, hoofdstuk: 10, sectie: 'pm10-zes-casussen', bron: 'H10 · De zes casussen (Jan)', concepten: ['traffic-light', 'radiotherapie'], vraag: 'Jan (58 jaar) start over 3 weken met radiotherapie van hoofd en hals; zijn speekselvloed is nu nog normaal. Welke kleur krijgt hij?', juist: 'Rood: zijn speeksel zal blijvend verminderd zijn', uitleg: 'Na de bestraling is de speekselvloed blijvend verminderd: levenslang hoog risico, een niet-veranderbare factor.', fout: [
-        { tekst: 'Groen, zolang het speeksel normaal is', waarom: 'Hij heeft actieve laesies, en de bestraling maakt de droge mond blijvend.' },
+        { tekst: 'Groen, zolang het speeksel normaal is', waarom: 'Het speeksel is nu nog normaal, maar de bestraling maakt de droge mond blijvend: het plan kijkt vooruit.' },
         { tekst: 'Geel: roken en plaque zijn veranderbaar', waarom: 'De blijvende speekselvermindering maakt hem rood.' },
         { tekst: 'Geel zolang de bestraling niet gestart is, daarna rood', waarom: 'Het plan start vóór de bestraling en loopt levenslang.' },
-        { tekst: 'Rood: hij rookt 20 sigaretten per dag', waarom: 'Roken is veranderbaar; de bestraling maakt hem rood.' },
+        { tekst: 'Geel: het speeksel herstelt enkele maanden na de bestraling', waarom: 'De speekselvermindering na bestraling van hoofd en hals is blijvend, niet tijdelijk.' },
       ] },
       { nr: 2, hoofdstuk: 10, sectie: 'pm10-zes-casussen', bron: 'H10 · De zes casussen (Jan)', concepten: ['radiotherapie'], vraag: 'Jan (58 jaar) heeft een niet-behoudbare tand (36) en krijgt binnen 3 weken radiotherapie van hoofd en hals. Wat doe je met die tand?', juist: 'Nu extraheren, vóór de bestraling', uitleg: 'Sanering vóór de bestraling: na de bestraling geeft een extractie een risico op osteoradionecrose.', fout: [
         { tekst: 'Laten zitten tot na de bestraling', waarom: 'Een extractie na de bestraling geeft een risico op osteoradionecrose.' },

@@ -151,6 +151,11 @@ function bronMC(m: BronMC, label: string, extra: Partial<BankSpec> = {}) {
   }, extra)
 }
 
+/** Kleine letter vooraan, behalve bij een afkorting (CHX, ECC, pH blijft). */
+export const klein = (t: string) => (/^[A-ZÀ-Þ][a-zà-ÿ\s]/.test(t) ? t.charAt(0).toLowerCase() + t.slice(1) : t)
+/** Titel als zin: eindigt op een leesteken, zodat titel en vraag gescheiden zijn. */
+export const zin = (t: string) => (/[.?!:]$/.test(t.trim()) ? t.trim() : `${t.trim()}.`)
+
 // ---------- families ----------
 const VELD_LABEL = { definitie: 'definitie', kenmerk: 'wat het onderscheidt', mechanisme: 'mechanisme', indicatie: 'indicatie' } as const
 type Veld = keyof typeof VELD_LABEL
@@ -208,9 +213,12 @@ function misAnderen(m: Misvatting, rng: Rng): Misvatting[] {
   return voorkeur(rng, ok.filter((o) => o.groep && o.groep === m.groep), ok.filter((o) => o.groep !== m.groep && o.hoofdstuk === m.hoofdstuk), ok.filter((o) => o.groep !== m.groep && o.hoofdstuk !== m.hoofdstuk))
 }
 /** Kies 3 extra misvattingen die onderling geen spiegelpaar vormen. */
-function drieZonderSpiegel(m: Misvatting, rng: Rng, tekst: (o: Misvatting) => string, bezet: string[]): Misvatting[] {
+function drieZonderSpiegel(m: Misvatting, rng: Rng, tekst: (o: Misvatting) => string, bezet: string[], minLengte = 0): Misvatting[] {
   const uit: Misvatting[] = []
-  for (const o of neemUniek(misAnderen(m, rng), tekst, bezet, 40)) {
+  // raadbaarheid: eerst afleiders die minstens even lang zijn als het juiste antwoord (stabiel: de voorkeursvolgorde blijft)
+  const kand = neemUniek(misAnderen(m, rng), tekst, bezet, minLengte ? 400 : 40)
+  const lang = (o: Misvatting) => (tekst(o).length >= minLengte ? 0 : 1)
+  for (const o of [...kand].sort((a, b) => lang(a) - lang(b))) {
     if (uit.some((u) => zijnSpiegel(u.id, o.id))) continue
     uit.push(o)
     if (uit.length === 3) break
@@ -222,7 +230,7 @@ for (const m of MISVATTINGEN) {
     const rng = sleutelRng(m.id, sleutel)
     const basis = basisVan(m, VORM_LABEL.misvatting)
     if (sleutel === 'juist') {
-      const extra = drieZonderSpiegel(m, rng, (o) => o.fout, [m.fout, m.juist])
+      const extra = drieZonderSpiegel(m, rng, (o) => o.fout, [m.fout, m.juist], m.juist.length)
       const rij: Rij[] = [{ tekst: m.juist, juist: true }, { tekst: m.fout, juist: false, waarom: m.waarom }, ...extra.map((o) => ({ tekst: o.fout, juist: false, waarom: `Fout. Juist is: ${o.juist}` }))]
       return { ...basis, prompt: 'Welke uitspraak is juist?', uitleg: m.waarom, ...mc(rij, rng0) }
     }
@@ -282,6 +290,7 @@ for (const k of KETENS) {
     ...k.oorzaakGevolg.map((_, i) => `og:${i}`),
   ]
   const label = `${VORM_LABEL.keten} · ${k.titel}`
+  const kop = zin(k.titel)
   kaart(k, 'keten', sleutels, (sleutel, rng0) => {
     const rng = sleutelRng(k.id, sleutel)
     const basis = basisVan(k, label)
@@ -289,7 +298,7 @@ for (const k of KETENS) {
       const juist = k.stappen.map((s) => s.tekst)
       let items = shuffle(juist, rng0)
       if (items.join('|') === juist.join('|')) items = [...items.slice(1), items[0]]
-      return { ...basis, vorm: 'volgorde', prompt: `${k.titel}: zet de stappen in de juiste volgorde.`, items, juisteVolgorde: juist, antwoordTekst: juist.map((x, i) => `${i + 1}. ${x}`).join('\n'), uitleg: k.stappen.filter((s) => s.waarom).map((s) => `${s.tekst}: ${s.waarom}`).join('\n') || undefined }
+      return { ...basis, vorm: 'volgorde', prompt: `${kop}\nZet de stappen in de juiste volgorde.`, items, juisteVolgorde: juist, antwoordTekst: juist.map((x, i) => `${i + 1}. ${x}`).join('\n'), uitleg: [...k.stappen.filter((s) => s.waarom).map((s) => `${s.tekst}: ${s.waarom}`), k.intro].filter(Boolean).join('\n') || undefined }
     }
     const [soort, n] = sleutel.split(':')
     const i = Number(n)
@@ -300,13 +309,13 @@ for (const k of KETENS) {
       const fout = neemUniek([...shuffle(eigen, rng), ...voorkeur(rng, elders.filter((x) => x.k.hoofdstuk === k.hoofdstuk).map((x) => x.s), elders.filter((x) => x.k.hoofdstuk !== k.hoofdstuk).map((x) => x.s))], (s) => s.tekst, [hier.tekst, volgende.tekst], 4)
       const plaats = (s: { tekst: string }) => k.stappen.findIndex((x) => x.tekst === s.tekst)
       const rij: Rij[] = [{ tekst: volgende.tekst, juist: true }, ...fout.map((s) => ({ tekst: s.tekst, juist: false, waarom: plaats(s) < 0 ? 'Deze stap hoort niet bij dit proces.' : plaats(s) < i ? 'Deze stap komt eerder in het proces.' : 'Deze stap komt later, niet direct hierna.' }))]
-      return { ...basis, prompt: `${k.titel}\nWelke stap volgt direct op: “${hier.tekst}”?`, uitleg: [volgende.waarom, `Volgorde: ${k.stappen.map((s) => s.tekst).join(' → ')}`].filter(Boolean).join('\n'), ...mc(rij, rng0) }
+      return { ...basis, prompt: `${kop}\nWelke stap volgt direct op: “${hier.tekst}”?`, uitleg: [volgende.waarom, `Volgorde: ${k.stappen.map((s) => s.tekst).join(' → ')}`, k.intro].filter(Boolean).join('\n'), ...mc(rij, rng0) }
     }
     const og = k.oorzaakGevolg[i]
     const elders = alleGevolgen.filter((x) => x.k !== k)
     const fout = neemUniek(voorkeur(rng, k.oorzaakGevolg.filter((o) => o !== og), elders.filter((x) => x.k.hoofdstuk === k.hoofdstuk).map((x) => x.o), elders.filter((x) => x.k.hoofdstuk !== k.hoofdstuk).map((x) => x.o)), (o) => o.dan, [og.dan], 4)
-    const rij: Rij[] = [{ tekst: og.dan, juist: true }, ...fout.map((o) => ({ tekst: o.dan, juist: false, waarom: `Dat volgt als: ${o.als.charAt(0).toLowerCase()}${o.als.slice(1)}.` }))]
-    return { ...basis, prompt: `${k.titel}\nAls ${og.als.charAt(0).toLowerCase()}${og.als.slice(1)}, wat gebeurt er dan?`, uitleg: og.waarom, ...mc(rij, rng0) }
+    const rij: Rij[] = [{ tekst: og.dan, juist: true }, ...fout.map((o) => ({ tekst: o.dan, juist: false, waarom: `Dat volgt als: ${klein(o.als)}.` }))]
+    return { ...basis, prompt: `${kop}\nAls ${klein(og.als)}, wat gebeurt er dan?`, uitleg: og.waarom, ...mc(rij, rng0) }
   })
   for (const m of k.mc) bronMC(m, label, { ouder: k.id })
 }
@@ -331,11 +340,11 @@ for (const o of SORTEER) {
     if (soort === 'cat') {
       const fout = shuffle(o.categorieen.filter((c) => c !== it.categorie), rng).slice(0, 4)
       const rij: Rij[] = [{ tekst: it.categorie, juist: true }, ...fout.map((c) => ({ tekst: c, juist: false, waarom: `Bij “${c}” hoort: ${o.items.filter((x) => x.categorie === c).map((x) => x.tekst).join('; ') || 'niets uit deze oefening'}.` }))]
-      return { ...basis, prompt: `${o.titel}\nWaar hoort dit bij: “${it.tekst}”?`, uitleg: it.waarom || basis.uitleg, ...mc(rij, rng0) }
+      return { ...basis, prompt: `${zin(o.titel)}\nWaar hoort dit bij: “${it.tekst}”?`, uitleg: it.waarom || basis.uitleg, ...mc(rij, rng0) }
     }
     const fout = shuffle(o.items.filter((x) => x.categorie !== it.categorie), rng).slice(0, 4)
     const rij: Rij[] = [{ tekst: it.tekst, juist: true }, ...fout.map((x) => ({ tekst: x.tekst, juist: false, waarom: `Dit hoort bij “${x.categorie}”.${x.waarom ? ` ${x.waarom}` : ''}` }))]
-    return { ...basis, prompt: `${o.titel}\nWelke hoort bij “${it.categorie}”?`, uitleg: it.waarom || basis.uitleg, ...mc(rij, rng0) }
+    return { ...basis, prompt: `${zin(o.titel)}\nWelke hoort bij “${it.categorie}”?`, uitleg: it.waarom || basis.uitleg, ...mc(rij, rng0) }
   })
   for (const m of o.mc) bronMC(m, label, { ouder: o.id })
 }
@@ -356,7 +365,8 @@ for (const b of BEGRIPPEN) {
     vorm: 'kaart',
     prompt: `Wat is: ${b.term}?`,
     sub: 'Zeg of schrijf het antwoord (max. 3 zinnen), toon het en beoordeel jezelf.',
-    antwoordTekst: b.definitie + (b.merkInBron ? `\n\nOok bekend als (merknaam in de bron): ${b.merkInBron}` : ''),
+    // merkInBron (echte merknaam) wordt bewust nooit getoond
+    antwoordTekst: b.definitie,
   }), { ...extra, fsrs: false, meerkeuze: false })
   kaart({ ...b, id: `${b.id}.mc1` }, 'mc', ['mc'], (_s, rng0) => {
     const anderen = begripAfleiders(b, sleutelRng(b.id, 'mc'))
@@ -385,8 +395,10 @@ export const klassiekerTekst = (onderwerp: string) => {
   const k = KLASSIEKER.get(onderwerp)
   return k && k.aantal > 1 ? `klassieker ${k.aantal}×` : ''
 }
+/** Weetjes zonder examenwaarde (geen lijstjes of weetjes): oefenbaar, maar niet in sessie of proefexamen. Id's niet hernoemen. */
+export const WEETJES = new Set(['pm:ex:ex105'])
 for (const v of OUD) {
-  const extra: Partial<BankSpec> = { onderwerp: v.onderwerp, zittingen: v.zittingen, nietMeerGedoceerd: v.nietMeerGedoceerd, inSessie: !v.nietMeerGedoceerd }
+  const extra: Partial<BankSpec> = { onderwerp: v.onderwerp, zittingen: v.zittingen, nietMeerGedoceerd: v.nietMeerGedoceerd, inSessie: !v.nietMeerGedoceerd && !WEETJES.has(v.id) }
   const label = ['Oud examen', v.zittingen.join(', '), klassiekerTekst(v.onderwerp), v.nietMeerGedoceerd ? 'niet meer gedoceerd' : ''].filter(Boolean).join(' · ')
   openKaart(v, label, { ...extra, vorm: 'oud' })
   for (const m of v.mc) bronMC(m, `${label} · meerkeuze`, { ...extra, ouder: v.id })

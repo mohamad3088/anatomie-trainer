@@ -2410,7 +2410,7 @@
    {
     "naam": "Cetylpyridiniumchloride (CPC)",
     "definitie": "Kationische tenside.",
-    "kenmerk": "Matig remmend; geschikt voor dagelijks onderhoud en langere periodes.",
+    "kenmerk": "Kationische tenside die membranen verstoort; goed verdragen, maar er is discussie over resistentie of tolerantie.",
     "mechanisme": "Membraanverstoring en anti-adhesie.",
     "indicatie": null,
     "voordeel": "Goed verdragen.",
@@ -2421,7 +2421,7 @@
    {
     "naam": "Essentiële oliën (EO)",
     "definitie": "Mengsel van fenolen en terpenen.",
-    "kenmerk": "Matig remmend; dagelijks onderhoud; alcoholvrij kan ook, want het actieve is het EO-mengsel.",
+    "kenmerk": "Fenolen en terpenen, bactericide bij hogere blootstelling; alcoholvrij kan ook, want het actieve is het oliemengsel.",
     "mechanisme": "Anti-adhesie, bactericide bij hogere blootstelling.",
     "indicatie": null,
     "voordeel": null,
@@ -2446,6 +2446,11 @@
     "a": "Chloorhexidine (CHX)",
     "b": "Cetylpyridiniumchloride (CPC)",
     "verschil": "CHX remt sterk maar is voor kort gebruik (verkleuring, smaak); CPC remt matig en is geschikt voor dagelijks onderhoud over langere periodes."
+   },
+   {
+    "a": "Essentiële oliën (EO)",
+    "b": "Cetylpyridiniumchloride (CPC)",
+    "verschil": "Beide remmen matig en dienen voor dagelijks onderhoud; ze verschillen in stof en werking: EO is een mengsel van fenolen en terpenen, CPC een kationische tenside (met een discussie over resistentie)."
    }
   ],
   "mc": [
