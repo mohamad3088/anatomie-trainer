@@ -193,6 +193,23 @@ const ThkBioOefenen = lazy(() => import("./vakken/biologie-thk/paginas/Oefenen")
 const ThkBioOud = lazy(() => import("./vakken/biologie-thk/paginas/Oud"));
 const ThkBioBegrippen = lazy(() => import("./vakken/biologie-thk/paginas/Begrippen"));
 const ThkBioWatAls = lazy(() => import("./vakken/biologie-thk/paginas/WatAls"));
+// Preventieve mondzorg (tandheelkunde) wordt pas geladen als je het vak opent
+const PmzStart = lazy(() => import("./vakken/mondzorg/paginas/Start"));
+const PmzSessie = lazy(() => import("./vakken/mondzorg/paginas/Sessie"));
+const PmzInhoud = lazy(() => import("./vakken/mondzorg/paginas/Lezen").then((m) => ({ default: m.Inhoudstafel })));
+const PmzLeesSectie = lazy(() => import("./vakken/mondzorg/paginas/Lezen").then((m) => ({ default: m.LeesSectie })));
+const PmzGroteLijn = lazy(() => import("./vakken/mondzorg/paginas/Lezen").then((m) => ({ default: m.GroteLijn })));
+const PmzZorgplan = lazy(() => import("./vakken/mondzorg/paginas/Zorgplan"));
+const PmzPatienten = lazy(() => import("./vakken/mondzorg/paginas/Patienten"));
+const PmzStephan = lazy(() => import("./vakken/mondzorg/paginas/Stephan"));
+const PmzRekenen = lazy(() => import("./vakken/mondzorg/paginas/Rekenen"));
+const PmzOefenen = lazy(() => import("./vakken/mondzorg/paginas/Oefenen"));
+const PmzBegrippen = lazy(() => import("./vakken/mondzorg/paginas/Begrippen"));
+const PmzOud = lazy(() => import("./vakken/mondzorg/paginas/Oud"));
+const PmzLeerpad = lazy(() => import("./vakken/mondzorg/paginas/Leerpad"));
+const PmzExamen = lazy(() => import("./vakken/mondzorg/paginas/Examen"));
+const PmzRapport = lazy(() => import("./vakken/mondzorg/paginas/Rapport"));
+const PmzPlanning = lazy(() => import("./vakken/mondzorg/paginas/Planning"));
 import OudExamenAnalysePage from "./pages/OudExamenAnalysePage";
 import LoginPage from "./pages/LoginPage";
 
@@ -361,6 +378,22 @@ export default function App() {
           <Route path="/thk-bio/examen" element={epi(<ThkBioExamen />)} />
           <Route path="/thk-bio/oud" element={epi(<ThkBioOud />)} />
           <Route path="/thk-bio/rapport" element={epi(<ThkBioRapport />)} />
+          <Route path="/pmz" element={epi(<PmzStart />)} />
+          <Route path="/pmz/sessie" element={epi(<PmzSessie />)} />
+          <Route path="/pmz/lezen" element={epi(<PmzInhoud />)} />
+          <Route path="/pmz/lezen/:sectie" element={epi(<PmzLeesSectie />)} />
+          <Route path="/pmz/grote-lijn" element={epi(<PmzGroteLijn />)} />
+          <Route path="/pmz/zorgplan" element={epi(<PmzZorgplan />)} />
+          <Route path="/pmz/patienten" element={epi(<PmzPatienten />)} />
+          <Route path="/pmz/stephan" element={epi(<PmzStephan />)} />
+          <Route path="/pmz/rekenen" element={epi(<PmzRekenen />)} />
+          <Route path="/pmz/leerpad" element={epi(<PmzLeerpad />)} />
+          <Route path="/pmz/oefenen" element={epi(<PmzOefenen />)} />
+          <Route path="/pmz/begrippen" element={epi(<PmzBegrippen />)} />
+          <Route path="/pmz/oud" element={epi(<PmzOud />)} />
+          <Route path="/pmz/examen" element={epi(<PmzExamen />)} />
+          <Route path="/pmz/rapport" element={epi(<PmzRapport />)} />
+          <Route path="/pmz/planning" element={epi(<PmzPlanning />)} />
           <Route path="/onco" element={<OncoStart />} />
           <Route path="/onco/sessie" element={<OncoSessie />} />
           <Route path="/onco/lezen" element={<OncoInhoud />} />

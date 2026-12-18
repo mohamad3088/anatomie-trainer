@@ -319,6 +319,25 @@ export const VAKKEN: VakInfo[] = [
       rapport("/thk-bio/rapport"),
     ],
   },
+  {
+    id: "mondzorg", naam: "Preventieve mondzorg", kort: "PMZ", icon: "Toothbrush", basis: "/pmz", sessie: "/pmz/sessie", opleiding: "tandheelkunde", jaar: "1e bachelor",
+    uitleg: "Biofilm, fluoride, voeding en het individuele zorgplan",
+    paginas: [
+      start("/pmz"),
+      lezen("/pmz"), groteLijn("/pmz"),
+      { to: "/pmz/patienten", label: "Patiënten", icon: "Stethoscope", groep: "leren" },
+      { to: "/pmz/stephan", label: "Stephan-curve", icon: "ChartSpline", groep: "leren" },
+      { to: "/pmz/leerpad", label: "Leerpad", icon: "ListTree", groep: "leren" },
+      { to: "/pmz/begrippen", label: "Begrippen", icon: "Layers", groep: "leren" },
+      oefenen("/pmz/oefenen"),
+      { to: "/pmz/zorgplan", label: "Zorgplan", icon: "Route", groep: "oefenen" },
+      { to: "/pmz/rekenen", label: "Rekenen", icon: "Calculator", groep: "oefenen" },
+      examen("/pmz/examen"),
+      { to: "/pmz/oud", label: "Oude examens", icon: "Archive", groep: "examen" },
+      rapport("/pmz/rapport"),
+      { to: "/pmz/planning", label: "Planning", icon: "CalendarDays", groep: "voortgang" },
+    ],
+  },
 ];
 
 export const JAREN = ["1e bachelor", "2e bachelor", "3e bachelor"];
