@@ -274,7 +274,7 @@ function misK(v: Verstoring): string {
 const tegen = (x: Richting): Richting => (x === 'rechts' ? 'links' : x === 'links' ? 'rechts' : 'rechts')
 
 /** Richting én K in één vraag. */
-export function richtingVraag(r: Reactie, v: Verstoring, rng: Rng): Opgave {
+export function richtingVraag(r: Reactie, v: Verstoring, _rng: Rng): Opgave {
   const kFout: KEffect = v.k === 'nee' ? (v.richting === 'links' ? 'daalt' : 'stijgt') : 'nee'
   const combis: { richting: Richting; k: KEffect; mis?: string; waarom: string }[] = [
     { richting: v.richting, k: v.k, waarom: v.waarom },

@@ -9,6 +9,10 @@ import type { ChemHoofdstuk, Opgave, Optie, Redenering } from './types'
 
 export type StellingGroep = { id: string; hoofdstuk: ChemHoofdstuk; onderwerp: string; stellingen: Stelling[] }
 
+/** Leesbare naam van een onderwerp in de stam (de bank gebruikt soms korte sleutels). */
+const NAMEN: Record<string, string> = { haber: 'het Haber-Bosch-proces', lechatelier: 'Le Châtelier', gibbs: 'de Gibbs-energie', 'temperatuur-k': 'temperatuur en K', 'sigma-pi': 'σ- en π-bindingen', 'mo-theorie': 'de MO-theorie', enthalpie: 'enthalpie', entropie: 'entropie', evenwicht: 'het chemisch evenwicht', NiTi: 'NiTi-legeringen' }
+export const onderwerpNaam = (o: string) => NAMEN[o] ?? o
+
 export const slug = (t: string) => t.normalize('NFKD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')
 
 export const STELLING_GROEPEN: StellingGroep[] = (() => {
@@ -96,7 +100,7 @@ export function maakStellingOpgave(g: StellingGroep, sleutel: string, rng: Rng):
     if (mis) redeneringen.push({ tekst: `${mis.naam}; daarom ${fout1 === een ? 'is stelling 1' : 'is stelling 2'} juist.`, juist: false, soort: 'verwisseld', waarom: mis.uitleg })
     return {
       ...basis(een, [een, twee]),
-      stam: `Over ${g.onderwerp}. Stelling 1: ${een.tekst} Stelling 2: ${twee.tekst}`,
+      stam: `Over ${onderwerpNaam(g.onderwerp)}. Stelling 1: ${een.tekst} Stelling 2: ${twee.tekst}`,
       opties,
       vasteVolgorde: true,
       stappen: [`Toets stelling 1 aan de leerstof: ${een.juist ? 'juist' : 'fout'}.`, `Toets stelling 2 aan de leerstof: ${twee.juist ? 'juist' : 'fout'}.`, besluit],
@@ -130,7 +134,7 @@ export function maakStellingOpgave(g: StellingGroep, sleutel: string, rng: Rng):
   }
   return {
     ...basis(hoofd, alle),
-    stam: klopt ? `Over ${g.onderwerp}: welke stelling klopt?` : `Over ${g.onderwerp}: welke stelling klopt NIET?`,
+    stam: klopt ? `Over ${onderwerpNaam(g.onderwerp)}: welke stelling klopt?` : `Over ${onderwerpNaam(g.onderwerp)}: welke stelling klopt NIET?`,
     opties,
     stappen: [
       'Toets elke stelling apart aan de leerstof: welk principe hoort erbij?',

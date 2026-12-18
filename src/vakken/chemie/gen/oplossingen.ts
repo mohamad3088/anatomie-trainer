@@ -442,8 +442,8 @@ function henryOpgave(rng: Rng): Opgave {
 }
 
 // ---------- Raoult ----------
-const RB = OVERIG['op-raoult-benzeen-tolueen'] as { p0_benzeen_torr: number; p0_tolueen_torr: number; bron: string }
-const RS = OVERIG['op-raoult-sucrose'] as { p0_water_torr: number; bron: string }
+const RB = OVERIG['op-raoult-benzeen-tolueen'] as unknown as { p0_benzeen_torr: number; p0_tolueen_torr: number; bron: string }
+const RS = OVERIG['op-raoult-sucrose'] as unknown as { p0_water_torr: number; bron: string }
 function raoultOpgave(rng: Rng): Opgave {
   const basis = { hoofdstuk: 'CH8' as const, sectie: 'ch8-8-7-dampspanning-oplossingen', vaardigheid: 'oplossingen' as const }
   if (kans(0.55, rng)) {

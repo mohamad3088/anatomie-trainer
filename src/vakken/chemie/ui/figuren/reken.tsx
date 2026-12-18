@@ -81,7 +81,7 @@ function Cyclus({ d }: { d: CyclusData }) {
   // A op de glazuurlijn bij pH 7; B bij pH 4,5 op de lijn
   const glazuur = (ph: number) => 4.4 + ((ph - 3) / 5) * 3.2
   const A = { ph: 7, v: glazuur(7) }
-  const B = { ph: 4.5, v: glazuur(4.5) }
+  const PB = { ph: 4.5, v: glazuur(4.5) }
   return (
     <svg viewBox={`0 0 ${W} ${H}`} className="w-full max-w-md" role="img" aria-label="Schematische cyclus van demineralisatie en remineralisatie: −log(ionenproduct) tegen pH">
       <line x1={L} y1={T} x2={L} y2={H - B} className="stroke-slate-500" />
@@ -98,23 +98,23 @@ function Cyclus({ d }: { d: CyclusData }) {
       <text x={x(3.2)} y={y(9.6)} className="fill-slate-500 text-[9px]">onderverzadigd (boven de lijn)</text>
       <text x={x(5.6)} y={y(4.5)} className="fill-slate-500 text-[9px]">oververzadigd (eronder)</text>
       {/* de cyclus */}
-      <path d={`M${x(A.ph)} ${y(A.v)} H${x(B.ph)}`} className="stroke-slate-700 dark:stroke-slate-200" strokeWidth={1.3} fill="none" markerEnd="url(#pijl)" />
-      <path d={`M${x(B.ph)} ${y(A.v)} V${y(B.v)}`} className="stroke-slate-700 dark:stroke-slate-200" strokeWidth={1.3} fill="none" markerEnd="url(#pijl)" />
-      <path d={`M${x(B.ph)} ${y(B.v)} H${x(A.ph)}`} className="stroke-slate-700 dark:stroke-slate-200" strokeWidth={1.3} fill="none" markerEnd="url(#pijl)" />
-      <path d={`M${x(A.ph)} ${y(B.v)} V${y(A.v)}`} className="stroke-slate-700 dark:stroke-slate-200" strokeWidth={1.3} fill="none" markerEnd="url(#pijl)" />
+      <path d={`M${x(A.ph)} ${y(A.v)} H${x(PB.ph)}`} className="stroke-slate-700 dark:stroke-slate-200" strokeWidth={1.3} fill="none" markerEnd="url(#pijl)" />
+      <path d={`M${x(PB.ph)} ${y(A.v)} V${y(PB.v)}`} className="stroke-slate-700 dark:stroke-slate-200" strokeWidth={1.3} fill="none" markerEnd="url(#pijl)" />
+      <path d={`M${x(PB.ph)} ${y(PB.v)} H${x(A.ph)}`} className="stroke-slate-700 dark:stroke-slate-200" strokeWidth={1.3} fill="none" markerEnd="url(#pijl)" />
+      <path d={`M${x(A.ph)} ${y(PB.v)} V${y(A.v)}`} className="stroke-slate-700 dark:stroke-slate-200" strokeWidth={1.3} fill="none" markerEnd="url(#pijl)" />
       <defs>
         <marker id="pijl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" className="fill-slate-700 dark:fill-slate-200" /></marker>
       </defs>
       <circle cx={x(A.ph)} cy={y(A.v)} r={4} className="fill-slate-900 dark:fill-white" />
       <text x={x(A.ph) + 6} y={y(A.v) - 5} className="fill-slate-900 text-[11px] font-bold dark:fill-white">A</text>
-      <circle cx={x(B.ph)} cy={y(B.v)} r={4} className="fill-slate-900 dark:fill-white" />
-      <text x={x(B.ph) - 14} y={y(B.v) + 4} className="fill-slate-900 text-[11px] font-bold dark:fill-white">B</text>
+      <circle cx={x(PB.ph)} cy={y(PB.v)} r={4} className="fill-slate-900 dark:fill-white" />
+      <text x={x(PB.ph) - 14} y={y(PB.v) + 4} className="fill-slate-900 text-[11px] font-bold dark:fill-white">B</text>
       {d.nummers && (
         <>
-          <text x={(x(A.ph) + x(B.ph)) / 2} y={y(A.v) - 5} textAnchor="middle" className="fill-sky-700 text-[11px] font-bold dark:fill-sky-300">1</text>
-          <text x={x(B.ph) - 10} y={(y(A.v) + y(B.v)) / 2} textAnchor="middle" className="fill-sky-700 text-[11px] font-bold dark:fill-sky-300">2</text>
-          <text x={(x(A.ph) + x(B.ph)) / 2} y={y(B.v) + 13} textAnchor="middle" className="fill-sky-700 text-[11px] font-bold dark:fill-sky-300">3</text>
-          <text x={x(A.ph) + 10} y={(y(A.v) + y(B.v)) / 2} textAnchor="middle" className="fill-sky-700 text-[11px] font-bold dark:fill-sky-300">4</text>
+          <text x={(x(A.ph) + x(PB.ph)) / 2} y={y(A.v) - 5} textAnchor="middle" className="fill-sky-700 text-[11px] font-bold dark:fill-sky-300">1</text>
+          <text x={x(PB.ph) - 10} y={(y(A.v) + y(PB.v)) / 2} textAnchor="middle" className="fill-sky-700 text-[11px] font-bold dark:fill-sky-300">2</text>
+          <text x={(x(A.ph) + x(PB.ph)) / 2} y={y(PB.v) + 13} textAnchor="middle" className="fill-sky-700 text-[11px] font-bold dark:fill-sky-300">3</text>
+          <text x={x(A.ph) + 10} y={(y(A.v) + y(PB.v)) / 2} textAnchor="middle" className="fill-sky-700 text-[11px] font-bold dark:fill-sky-300">4</text>
         </>
       )}
     </svg>
