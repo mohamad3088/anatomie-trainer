@@ -225,15 +225,15 @@ Plan (fase 0, zelf beslist; details in `../voorstellen/voortgang_thk-biostat.md`
 - Daarna controleur, CLAUDE.md, samenvoegen met main en deployen (toestemming gegeven in de opdracht).
 - **Fase 2 klaar (18/12)**: opleidingsscheiding (schakelaar op Mijn vakken, vakken kiezen en Instellingen; zijbalk, vakkiezer, zoeken en beheerpagina volgen), vakskelet `/thk/biostat` (Start met leesvoortgang, Lezen H0–H13 + Z1–Z3 met 22 figuren, KaTeX en tabellen, Grote lijn met kaart van het examen, Examenkaart), validatie en tests. Lint, test, build en validate slagen. Niet gecommit.
 
-## Biofysica voor tandartsen (1e bachelor tandheelkunde, vanaf 17 december 2026, tak `thk-biofysica`, lokaal, niet gepusht)
+## Biofysica voor tandartsen (1e bachelor tandheelkunde, vanaf 17 december 2026, tak `thk-biofysica`, fase 1–5 lokaal, niet gepusht)
 Vak-id `biofysica`, naam "Biofysica", routes `/biofys`, `kv` `biofys:*`, kaart-id's `bf:…`, hoofdstukken `BF0`–`BF6` (`BFZ1`–`BFZ3` grote lijn, oefenvragen, niet verwerkt: alleen lezen), sectie-id `bf<H>-<slug>`, figuren en formularium in `public/figs-biofys/`. Analyse: `EXAMENANALYSE_BIOFYSICA.md` (andere agent).
 
 ### Plan in 6 fasen
 1. **Registratie + opleiding + Lezen/Grote lijn** (klaar, 18/12): register met `opleiding: "tandheelkunde", jaar: "1e bachelor"` (opleidingsscheiding van main); Start, Lezen, Grote lijn, Oefenvragen (uitgewerkt, Z2); zoeken; validate; `fundamenten/regel.ts`.
-2. **`fysica.ts` + rekengeneratoren + argumentatietrainer + flashcards/sessie met FSRS**: alle formules in één getest bestand (gecontroleerd tegen de uitwerkingen van Z2 en de werkzittingen); generatoren met wisselende getallen en symboolversie (KaTeX-opties), afleiders = benoemde klassieke fouten (½ vergeten bij mgh, diameter i.p.v. straal, rotatie-energie vergeten, dB optellen, E i.p.v. G, centripetaalkracht als extra kracht, drukverhouding i.p.v. Laplace, sin/cos, tekenfout potentiaal …); argumentatietrainer (antwoord + redenering, scoren zoals het examen; "bouw je redenering"); dagelijkse sessie (FSRS), Oefenen, flashcards.
-3. **Rangschiktrainer** (SVG-configuraties slepen), **juist/fout-reeksen van 5** per wet (stellingenbank met waarom), **grafiek-lezer** (assen als valkuil), **formulariumtrainer** (welke formule / welk traagheidsmoment / welke modulus).
-4. **Intuïtie-sliders** (Poiseuille r⁴, rollende voorwerpen, schaatsster, Bernoulli/continuïteit, Laplace, Doppler, dB en 1/R², staande golven, dipool, V_m).
-5. **Proefexamen + rapport**: ± 8 vragen met de verdeling uit de analyse, formularium open, geen giscorrectie, argumentatiestap; oude vragen (Z2 deel A) als vaste vragen; rapport per hoofdstuk × vaardigheid, "jouw klassieke fouten", voorspelde score; deelscore op 20 naar `fundamenten/regel.ts`.
+2. (klaar, 18/12) **`fysica.ts` + rekengeneratoren + argumentatietrainer + flashcards/sessie met FSRS**: alle formules in één getest bestand (gecontroleerd tegen de uitwerkingen van Z2 en de werkzittingen); generatoren met wisselende getallen en symboolversie (KaTeX-opties), afleiders = benoemde klassieke fouten (½ vergeten bij mgh, diameter i.p.v. straal, rotatie-energie vergeten, dB optellen, E i.p.v. G, centripetaalkracht als extra kracht, drukverhouding i.p.v. Laplace, sin/cos, tekenfout potentiaal …); argumentatietrainer (antwoord + redenering, scoren zoals het examen; "bouw je redenering"); dagelijkse sessie (FSRS), Oefenen, flashcards.
+3. (klaar) **Rangschiktrainer** (SVG-configuraties slepen), **juist/fout-reeksen van 5** per wet (stellingenbank met waarom), **grafiek-lezer** (assen als valkuil), **formulariumtrainer** (welke formule / welk traagheidsmoment / welke modulus).
+4. (klaar) **Intuïtie-sliders** (Poiseuille r⁴, rollende voorwerpen, schaatsster, Bernoulli/continuïteit, Laplace, Doppler, dB en 1/R², staande golven, dipool, V_m).
+5. (klaar) **Proefexamen + rapport**: ± 8 vragen met de verdeling uit de analyse, formularium open, geen giscorrectie, argumentatiestap; oude vragen (Z2 deel A) als vaste vragen; rapport per hoofdstuk × vaardigheid, "jouw klassieke fouten", voorspelde score; deelscore op 20 naar `fundamenten/regel.ts`.
 6. **Controle en publicatie** (lint, test, build, validate, schermen; publiceren pas na ja).
 
 ### Beslissingen (fase 1)
@@ -249,7 +249,39 @@ Vak-id `biofysica`, naam "Biofysica", routes `/biofys`, `kv` `biofys:*`, kaart-i
 ### Cijfers fase 1
 7 hoofdstukken + 3 slotdelen, 187 secties (129 in H1–H6), 77 formules (alle 77 renderen met KaTeX, `throwOnError`), 33 figuren, 40 kaders (35 Let op, waarvan 30 genummerd in H0–H6), 20 oude examenvragen + 8 prof-vragen + 15 bijkomende uitgewerkt.
 
+### Fase 2–5 (18 december 2026, in één doorloop; WIP-commits op `thk-biofysica`, niet gepusht)
+- **Import**: `node scripts/biofys/import.mjs [--droog]` leest (alleen lezen) `tandheelkunde/Biofysica voor tandartsen/vragen/` (FOUTEN, WETTEN, STELLINGEN, ARGUMENTATIE, FLASHCARDS, GRAFIEKEN, OEFENINGEN, OUD, FORMULARIUM; ook `NAAM_*.json`) met Zod en schrijft `src/vakken/biofysica/data/*.json`. Faalt hard bij: niet precies 1 juiste optie of 1 sluitende redenering, onbekende fout-/wet-id, wet met < 5 stellingen of < 2 juiste/foute, sectie "Hn › kop" die niet bestaat. Video's uit `voorstellen/videos_biofysica.json` (alleen goedgekeurde kanalen) → `inhoud/videos.json`; een `bij` die de titel van een subsectie is, verhuist de video naar die subsectie.
+- **`fysica.ts`**: alle formules (met bron per groep) + `TRAAGHEID`, `ROLFACTOR`. **`gen/oplossers*.ts`** (door twee hulpagents, nagekeken): per numerieke oefening `juist(g)` en `fouten[foutId](g)`; tweede keer dezelfde fout in één oefening = sleutel `<id>#2` (`foutNaam` haalt `#n` weg). `fysica.test.ts` herrekent **alle 198 numerieke oefeningen** en elke numerieke klassieke-foutwaarde (tolerantie per oefening, standaard 3 %).
+- **Generatoren** (`gen/reken.ts`, `rang.ts`, `grafiek.ts`, `formularium.ts`; samengebracht in `alle.ts`): 165 varianten (`bf:gen:<oefening>`, andere getallen, factor 0,7–1,4) en 191 symboolversies (`bf:sym:<oefening>`, opties in KaTeX); afleiders = benoemde klassieke fouten (de naam staat in "waarom" en als chip "Klassieke fout: …"), aangevuld met ×2/÷2/×10/÷10 als een fout niet genoeg verschilt. 6 rangschiksjablonen (`bf:rang:*`, waarheid uit `fysica.ts`, "=" voor gelijke waarden), 50 juist/fout-reeksen (`bf:jf:<wet>`, altijd 5 stellingen uit 554, min. 1 juist en 1 fout, daarna de geldigheidsvoorwaarden), 4 grafiekgeneratoren met as-valkuilen, 3 formulariumgeneratoren (traagheidsmoment, modulus E/G/K/C, formule). `gen/gen.test.ts`: elke generator over 300 seeds.
+- **Vraagweergave** (`ui/Vraag.tsx`): meerkeuze in twee stappen (antwoord, dan redenering: kiezen of "Bouw je redenering" met slepen, `ui/Sleep.tsx`, pointer events dus ook touch); juist/fout-reeks; rangschikken (slepen + pijltjes + "="); flashcard. Chips: oud examen, onvolledig overgeleverd, **Te controleren** (geel), tandheelkunde. **Score** (`score.ts`, getest): de helft voor het antwoord, de helft voor de redenering (sluitend 1, onvolledig ½, denkfout 0), geen giscorrectie; een fout antwoord met goede redenering krijgt deelpunten.
+- **Sessie** (`plan.ts`, `laad.ts`, getest): FSRS per concept `bf:concept:<sectie>` (102 concepten; H0 niet), tot 3 vragen per concept van verschillende vaardigheid, minst geziene eerst; nieuwe concepten vroegste hoofdstuk eerst; "Te controleren" pas als er niets anders is. Twee logs per meerkeuzevraag: de vraag (soort = vaardigheid, `gegeven` = `fout:<id>,…`) en `<id>#red` (soort `argumentatie`). Flashcards (`bf:fc:*`) hebben een eigen FSRS-schema op hun pagina.
+- **Oefenen** + trainers (Argumentatie, Rekentrainer, Rangschikken, Juist/fout, Grafieken, Formulariumtrainer = dezelfde pagina met een vaste selectie): hoofdstuk, vraagsoort 1–6, vaardigheid, oud examen, te controleren aan/uit. Het **formularium-PDF** opent in een paneel rechts (gsm: schermvullend), naast de vraag bruikbaar; ook in het proefexamen. `/biofys/formularium`: het formularium overgetypt (KaTeX).
+- **Intuïtie** (`/biofys/intuitie`, `intuitie.ts` getest): 10 schuifjes (Poiseuille r⁴, rollen, schaatser, Bernoulli/continuïteit, Laplace, Doppler, dB en 1/R², staande golven, dipool, Nernst/V_m).
+- **Proefexamen** (`examen.ts`, getest over 40 seeds): 8 of 10 vragen, profiel overgenomen uit de tabel "Aanbevolen proefexamen" van `EXAMENANALYSE_BIOFYSICA.md` (8: H2 3, H3 1, H4 2, H5 1, H6 1; 10: H2 3, H3 2, H4 2, H5 1, H6 2), per hoofdstuk de vraagsoorten uit die tabel, minstens één letterlijke oude vraag, geen twee vragen over hetzelfde concept. **Het gevraagde JSON-blok `examenprofiel` stond niet in de analyse**: het profiel is met de hand overgenomen. Geen "Te controleren", geen flashcards. Score op 20 (elke vraag even zwaar: schatting), tekst "Telt als deel Biofysica: ≥8/20 nodig" via `fundamenten/regel.ts`; daarna per vraag het modelantwoord met redenering, stappen, bron en "Lees dit na". Opgeslagen in `db.examens` met `config.vak = 'biofysica'` (uit het anatomierapport).
+- **Rapport** (`rapport.ts`, getest): hoofdstuk × vaardigheid (concept, symbolisch, numeriek, rangschikken, grafiek, argumentatie; laatste 40 per cel), "jouw klassieke fouten" (uit `fout:` in de logs), voorspelde score (gewogen zoals het proefexamen van 10, samen met de laatste 3 proefexamens; pas vanaf 20 antwoorden).
+- **Video's**: `/biofys/videos` en in Lezen (onder het juiste blok via `videoPlaats`). 44 video's bij 37 secties.
+- **Controle**: `scripts/biofys/rapporten.mjs --valideer` draait nu ook `import.mjs --droog`, rendert alle LaTeX van wetten, formularium en vragen (ook gegenereerde, 3 seeds) en eist een tekening bij elke grafiekvraag. `--te-controleren` → `TE_CONTROLEREN.md` (via `scripts/te_controleren.py`).
+
+### Bronproblemen (gevonden bij het herrekenen, niet aangepast in de bron)
+- H2-les-29: de `foutFormule` met ¼ en ¾ geeft 1 kg, niet 2 kg; de oplosser gebruikt de versie met helften.
+- H2-ws-08: "katrol vergeten" en "verkeerd traagheidsmoment" liggen binnen ± 1 % van het juiste antwoord (lichte katrol); in varianten vallen ze weg (×2/÷2 in de plaats).
+- Afrondingen in de bron, tolerantie verhoogd: H2-les-05 (7 %), H3-les-03 (4 %), H2-ws-14c (5 %), H4-ws-09 (5 %), H6-les-01 (4 %), H6-les-11 (4 %).
+- Niet gevarieerd (vaste getallen nodig, bv. gehele aantallen of afgeleide grootheden): H1-les-13/14/17, H2-les-24, H2-ws-09c, H2-z2-A9, H2-z2-A2, H2-ws-11a/b, H2-ws-14b/c, H3-z2-C4, H4-z2-A12, H4-z2-A20, H5-les-09, H6-les-04, H6-z2-A10, H6-z2-C11, H4-les-08, H4-z2-C6, H6-ws-10, H6-z2-C12, H6-z2-C15, H6-z2-A8a/b.
+- Dubbele fout-id binnen één oefening (H6-z2-A10, H6-ws-01, H6-z2-C11, H2-les-02, H2-ws-09c, H3-les-04): opgelost met `#2`.
+
+### Twijfels bij de grafiektekeningen (`data/grafiekTekening.ts`, eigen tekeningen)
+- H3-gr-11 en H5-graf-foon-krommen: log₁₀-waarden op een lineaire as.
+- H6-graf-v-puntlading: y-as heet "?" (de vraag is net welke grootheid).
+- H3-gr-02/03/04: rek van dentine 0,014 gekozen.
+- H4-graf-long-elastantie: hysteresis schematisch.
+- Verschillende grafieken in willekeurige eenheden.
+- H6-graf-vx/vy-uniform: vier lijnen in één grafiek.
+
+### Cijfers fase 2–5
+942 items: 253 oefeningen (bron), 165 varianten, 191 symboolversies, 149 argumentatievragen, 41 grafiekvragen + 4 grafiekgeneratoren, 58 formulariumvragen + 3 generatoren, 50 juist/fout-reeksen (554 stellingen), 6 rangschiksjablonen, 22 oude examenvragen (13 onvolledig overgeleverd); 255 flashcards; 101 klassieke fouten; 10 schuifjes; 68 bronitems "te controleren" (78 items met afgeleiden).
+
 ### Nog te doen / op te volgen
-- Fase 2–6.
-- Echte examendatum invullen als de examenanalyse of Toledo ze geeft.
-- In de lopende tekst staan grootheden in gewone tekens met `_` voor indices (bv. "v_min", "E_Na"): zo staat het in de bron; KaTeX alleen in de formuleblokken.
+- Fase 6: publiceren pas na ja (de hoofdsessie pusht).
+- Echte examendatum invullen als Toledo ze geeft; duur en puntenverdeling per vraag zijn niet gekend (schatting: gelijk, 15 min per vraag).
+- In de lopende tekst en sommige vraagteksten staan grootheden met `_` voor indices (bv. "v_min", "c_m"): zo staat het in de bron; KaTeX alleen tussen `$…$`.
+- `src/vakken/biostatistiek/biostat.test.ts` › spiegelparen zit dicht bij de 5 s-limiet en faalde één keer onder volle belasting (`npm test`); alleen gedraaid slaagt hij (niet van dit vak, niet aangepast).
