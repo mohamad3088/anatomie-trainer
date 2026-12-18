@@ -4,6 +4,8 @@ import { useEffect, useRef, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { diaPad } from '../bank'
 import type { Opgave } from '../opgaven'
+import { Volgorde as Sleeplijst } from './Sleeplijst'
+import Visueel, { O2Verkenner } from './Visueel'
 
 export type Antwoord = { juist: boolean; gekozen: string | null; ms: number }
 
@@ -18,7 +20,53 @@ export function Figuur({ figuur }: { figuur: NonNullable<Opgave['figuur']> }) {
   return <div className="rounded-xl border border-dashed border-slate-300 p-3 text-sm text-slate-600 dark:border-slate-600 dark:text-slate-300"><span className="font-medium">Figuur bij deze vraag (nog niet nagetekend): </span>{figuur.beschrijving}</div>
 }
 
+function Kop({ opgave }: { opgave: Opgave }) {
+  return (
+    <div className="flex flex-wrap items-center gap-1.5 text-xs">
+      <span className="chip">{opgave.label}</span>
+      {opgave.chips.map((c) => <span key={c} className="chip">{c}</span>)}
+      {opgave.tand && <span className="chip">tand</span>}
+      {opgave.teControleren && <span className="chip !bg-amber-100 !text-amber-900 dark:!bg-amber-900/40 dark:!text-amber-100" title={opgave.teControleren}>te controleren</span>}
+    </div>
+  )
+}
+
+/** Sleeplijst: juist als elk item op zijn plaats staat. */
+function VolgordeKaart({ opgave, onKlaar }: { opgave: Opgave; onKlaar: (a: Antwoord) => void }) {
+  const [items, setItems] = useState(opgave.items ?? [])
+  const [klaar, setKlaar] = useState(false)
+  const start = useRef(Date.now())
+  useEffect(() => { setItems(opgave.items ?? []); setKlaar(false); start.current = Date.now() }, [opgave])
+  const juist = opgave.volgorde ?? []
+  const aantal = items.filter((t, i) => t === juist[i]).length
+  const goed = aantal === juist.length
+  return (
+    <div className="space-y-4">
+      <Kop opgave={opgave} />
+      <h2 className="text-lg font-bold leading-snug">{opgave.stam}</h2>
+      <p className="text-xs text-slate-500">Sleep aan het handvat of gebruik de pijltjes. Bovenaan = eerst.</p>
+      <Sleeplijst items={items} zet={setItems} toon={klaar} juist={juist} />
+      {!klaar ? (
+        <button className="btn btn-primary" onClick={() => setKlaar(true)}>Controleer</button>
+      ) : (
+        <div className={`space-y-2 rounded-2xl border p-4 text-sm ${goed ? 'border-emerald-200 bg-emerald-50/60 dark:border-emerald-500/30 dark:bg-emerald-500/5' : 'border-rose-200 bg-rose-50/60 dark:border-rose-500/30 dark:bg-rose-500/5'}`}>
+          <p className={`font-semibold ${goed ? 'text-emerald-600' : 'text-rose-600'}`}>{goed ? 'Juist!' : `${aantal} van ${juist.length} op de juiste plaats`}</p>
+          {!goed && <ol className="list-decimal space-y-0.5 pl-5">{juist.map((t) => <li key={t}>{t}</li>)}</ol>}
+          <p className="whitespace-pre-line">{opgave.uitleg}</p>
+          {opgave.sectie && <p><Link className="font-medium text-teal-700 underline dark:text-teal-400" to={`/thk-bio/lezen/${opgave.sectie}`}>Lees dit na</Link></p>}
+          <button className="btn btn-primary" onClick={() => onKlaar({ juist: goed, gekozen: null, ms: Date.now() - start.current })}>Volgende</button>
+        </div>
+      )}
+    </div>
+  )
+}
+
 export default function OpgaveKaart({ opgave, onKlaar }: { opgave: Opgave; onKlaar: (a: Antwoord) => void }) {
+  if (opgave.volgorde) return <VolgordeKaart opgave={opgave} onKlaar={onKlaar} />
+  return <KeuzeKaart opgave={opgave} onKlaar={onKlaar} />
+}
+
+function KeuzeKaart({ opgave, onKlaar }: { opgave: Opgave; onKlaar: (a: Antwoord) => void }) {
   const [keuze, setKeuze] = useState<string | null>(null)
   const [klaar, setKlaar] = useState(false)
   const start = useRef(Date.now())
@@ -41,13 +89,8 @@ export default function OpgaveKaart({ opgave, onKlaar }: { opgave: Opgave; onKla
 
   return (
     <div className="space-y-4">
-      <div className="flex flex-wrap items-center gap-1.5 text-xs">
-        <span className="chip">{opgave.label}</span>
-        {opgave.chips.map((c) => <span key={c} className="chip">{c}</span>)}
-        {opgave.tand && <span className="chip">tand</span>}
-        {opgave.teControleren && <span className="chip !bg-amber-100 !text-amber-900 dark:!bg-amber-900/40 dark:!text-amber-100" title={opgave.teControleren}>te controleren</span>}
-      </div>
-      {opgave.figuur && <Figuur figuur={opgave.figuur} />}
+      <Kop opgave={opgave} />
+      {opgave.visueel ? <Visueel v={opgave.visueel} /> : opgave.figuur && <Figuur figuur={opgave.figuur} />}
       {opgave.waarden && (
         <div className="flex flex-wrap gap-2">
           {opgave.waarden.map((w) => <span key={w.naam} className="rounded-lg border border-slate-200 px-3 py-1.5 text-sm font-medium dark:border-slate-700">{w.naam} <span className="font-bold">{w.pijl}</span></span>)}
@@ -81,6 +124,7 @@ export default function OpgaveKaart({ opgave, onKlaar }: { opgave: Opgave; onKla
           <button className="btn btn-primary" onClick={verder}>Volgende</button>
         </div>
       )}
+      {klaar && opgave.verkenner === 'o2' && <O2Verkenner />}
     </div>
   )
 }

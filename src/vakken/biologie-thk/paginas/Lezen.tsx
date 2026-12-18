@@ -1,5 +1,5 @@
 // Biologie THK — Lezen: de samenvatting H0–H11 + grote lijn, oefenvragen (Z2) en "niet verwerkt", woordelijk
-// (zelfde opbouw als spijs/paginas/Lezen.tsx). Controlevragen per sectie komen er pas met de vragenbank.
+// (zelfde opbouw als spijs/paginas/Lezen.tsx). Video's onderaan elke sectie (inhoud/videos.json).
 import { useEffect, useMemo, useState } from 'react'
 import { Link, useParams, useSearchParams } from 'react-router-dom'
 import { HoofdstukBlok } from '../../../components/Hoofdstuk'
@@ -8,6 +8,8 @@ import { PaginaTitel } from '../../../components/Pagina'
 import { GROTE_LIJN, HOOFDSTUKKEN, LEERSTOF, NIET_VERWERKT, OEFENVRAGEN, SECTIES, kort, zoek, type Sectie } from '../inhoud'
 import { useLeesStatus, useNotities, useThkBioInstellingen } from '../opslag'
 import Blokken from '../ui/Blokken'
+import VideoUitleg from '../../../components/VideoUitleg'
+import { videosVoorSectie } from '../../videos'
 
 const B = '/thk-bio'
 const VOLGORDE = [...HOOFDSTUKKEN, OEFENVRAGEN, NIET_VERWERKT].flatMap((h) => h.secties.map((s) => s.id))
@@ -120,9 +122,11 @@ export function LeesSectie() {
         <Blokken sectie={sectie} blokken={s.blokken} zin={zin} notities={notities} setNotitie={(k, n) => setNotities({ [k]: n })} />
       </div>
 
+      <VideoUitleg videos={videosVoorSectie(sectie)} />
+
       <section className="card space-y-3">
         <h2 className="text-lg font-semibold">Klaar met dit stuk?</h2>
-        <p className="text-sm text-slate-600 dark:text-slate-400">Controlevragen bij elke sectie komen binnenkort, samen met de vragenbank.</p>
+        {hoofdstuk && kort(hoofdstuk.id) && <p className="text-sm text-slate-600 dark:text-slate-400">Toets jezelf: <Link className="underline" to={`${B}/oefenen?hoofdstuk=${hoofdstuk.id}`}>oefenvragen van {kort(hoofdstuk.id)}</Link>.</p>}
         <div className="flex flex-wrap gap-2">
           {!status.gelezen && <button className="btn" onClick={() => markeer({ gelezen: Date.now() })}>Markeer als gelezen</button>}
           {!status.begrepen && <button className="btn btn-primary" onClick={() => markeer({ gelezen: status.gelezen ?? Date.now(), begrepen: Date.now() })}>Markeer als begrepen</button>}

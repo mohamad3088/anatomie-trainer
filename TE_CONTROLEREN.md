@@ -1480,3 +1480,115 @@ Items met `teControleren` in `src/vakken/biologie-thk/bank/` (bron: `voorstellen
 ### begrippen (1)
 
 - `bt:bg:H5:chiasma-opticum` (BT5 › Visuele verwerking (ter info)): Komt uit de sectie 'Visuele verwerking (ter info)': vermoedelijk geen examenstof.
+
+## Morfologie der tanden
+
+### Tandrecords (5)
+
+- **18** derde bovenmolaar (wijsheidstand): aantal wortels (3) afgeleid uit H5 › 5.3 (bovenmolaren 3); § 5.6 zegt alleen 'vaak vergroeid'. Aantal cuspides niet gegeven.
+- **48** derde ondermolaar (wijsheidstand): aantal wortels (2) afgeleid uit H5 › 5.3 (ondermolaren 2); § 5.6 zegt alleen 'vaak vergroeid'. Aantal cuspides niet gegeven.
+- **51** centrale bovenmelksnijtand: Z1 zegt 'breder dan hoog', H6 › 6.5 zegt 'breder M-D (ongeveer even breed als hoog)'.
+- **54** eerste bovenmelkmolaar: Tegenstrijdigheid in de bron (Z3): Engelse dia's 4 cuspides en H-groeve; Nederlandse cursusdia '2 V en 1 P knobbel, soms een kleine DP-knobbel'. Hier 4 gekozen.
+- **84** eerste ondermelkmolaar: Tegenstrijdigheid (Z3): de dia zegt 'M > D' én 'occlusaal vlak breder V-L in de distale helft'; de prof zegt in de les 'het mesiaal vlak is breder dan het distaal vlak'. Genoteerd zoals de Engelse dia.
+
+### Kenmerkentabel (1)
+
+- t54 · aantalCuspides = 4 (H6 › 6.5 eerste melkmolaren)
+
+### Meerkeuzevragen (13)
+
+- `pe-04` Wat is de vermoedelijke leeftijd van deze patiënt? — Z2 kiest geen letter. Op het (kleine) schema zijn de melkmolaren en de bovenmelkhoektand grijs (melk); de onderhoektand rechts lijkt definitief en doorgebroken, de bovenhoektand nog niet. Daaruit 9–10 jaar. De examenanalist kwam onafhankelijk ook op 9–10 jaar.
+- `pe-07` Welke tand herkent u op dit beeld? — Z2 geeft geen antwoord; mijn keuze op een kleine kopie. Argumenten: (1) wortel geresorbeerd, kroon wit met cervicale bolling → melktand, dus niet 14/24; (2) occlusaal uitgerokken, premolaarachtig, zijdelings twee cuspides → eerste bovenmelkmolaar, niet 84 (liggende 8) of 85 (5 cuspides, W); (3) 64 is de enige eerste bovenmelkmolaar bij de opties (54 staat er niet bij), dus het kwadrant hoeft niet bepaald te worden. De examenanalist kwam onafhankelijk op hetzelfde antwoord (64).
+- `pe-09` Wat is de vermoedelijke leeftijd van deze patiënt? — Z2 kiest geen letter. Mijn eerste keuze was 8–9 jaar; de examenanalist koos 5–7 jaar. Na herbekijken kies ik 5–7: (1) per kant staan achter de melkhoektand drie posterieure tanden, de laatste groter en geler → 2 melkmolaren + eerste molaar (≥6 j); (2) de snijtanden boven zijn klein en melkwit, de centrale nauwelijks groter dan de laterale (zoals 51 t.o.v. 52), dus nog geen definitieve bovensnijtanden (<7–8 j); (3) onder geen duidelijk grotere definitieve snijtanden. Op de kleine foto onzeker.
+- `pe-10` Welke tanden herkent u op dit beeld van links naar rechts? — Z2 geeft alleen het type. Mijn eerste keuze was 26, 44; de examenanalist koos 26, 34. Na herbekijken (contrast verhoogd): (1) molaar: hoger dan breed (V-L > M-D), grootste cuspide (MP) rechtsboven met palataal boven → mesiaal rechts → 26; (2) premolaar: grote V-cuspide boven, de rechtsonderkant van de outline is recht afgesneden (mesiolinguale indeuking) → mesiaal rechts; (3) bij een ondertand met V boven is mesiaal rechts het derde kwadrant → 34. Kwadranten op de kleine kopie onzeker.
+- `pe-12` Welke tanden herkent u op dit beeld van links naar rechts? — Z2 geeft alleen het type. Op de kleine kopie zijn de kwadranten niet betrouwbaar af te lezen. Argumenten: (1) linkse tand 5 cuspides en vijfhoek → eerste ondermolaar (36/46), niet 47; (2) rechtse tand ruit met kleine DP → tweede bovenmolaar (17/27); (3) de combinatie 46 + 17 deelt de meeste elementen met de andere opties (46 in c, 17 in b en d). Kwadranten onzeker. De examenanalist kwam onafhankelijk op hetzelfde antwoord (46, 17).
+- `pe-14` Welke tanden herkent u op dit beeld van links naar rechts? — Z2 geeft alleen het type. (1) Molaar met kruis en 4 cuspides → 37/47; (2) premolaar met 3 cuspides en Y-groeve → 35/45; (3) opties b en c verschillen alleen in kwadrant; 47 komt in drie opties voor, daarom koos ik b. Kwadrant op de kleine kopie niet zeker. De examenanalist kwam onafhankelijk op hetzelfde antwoord (47, 45).
+- `pe-15` Welke tand herkent u op dit beeld? — Z2 laat het kwadrant open (54 of 64). Mijn redenering: (1) de tekening linksboven staat in de les naast 'V:' (dia 70) en is dus het vestibulair aanzicht; (2) daarin ligt de lichte sleuf links van het midden ('distaal van het midden' → distaal links) en duikt de cervixlijn rechts dieper naar apicaal (mesiovestibulaire bolling); (3) de rechtse vestibulaire wortel is langer (MV > DV). Mesiaal rechts in een V-aanzicht = eerste kwadrant → 54. De examenanalist kwam onafhankelijk op hetzelfde antwoord (54).
+- `pe-17` Welke tand herkent u op dit beeld? — Z2 laat het kwadrant open (75 of 85). Mijn redenering: (1) linksboven staat het vestibulair aanzicht (drie V-cuspides; occlusaal liggen de 3 V-cuspides onderaan); (2) daarin is de rechtse wortel langer: de mesiale wortel is langer en breder → mesiaal rechts; (3) in het linguaal aanzicht (rechtsboven) is de linkse wortel de langste, wat klopt. Mesiaal rechts in een V-aanzicht van een ondertand = vierde kwadrant → 85. De examenanalist kwam onafhankelijk op hetzelfde antwoord (85).
+- `pe-18` Wat is de vermoedelijke leeftijd van deze patiënt? — Z2 kiest geen letter. Op het schema is alleen de bovenmelkhoektand grijs (melk), met de definitieve hoektand erboven in het bot; premolaren en eerste molaren staan in de boog, de tweede molaren nog niet. Of de tweede premolaren al volledig doorgebroken zijn, is op de kopie niet helemaal zeker (dan zou 10–11 ook kunnen). De examenanalist kwam onafhankelijk ook op 11–12 jaar.
+- `pe-20` Welke tand herkent u op dit beeld? — Z2 kon het nummer niet bepalen. Mijn redenering: (1) M- en D-aanzicht zijn breed, het V-aanzicht smal en occlusaal is de tand uitgerokken → eerste bovenmelkmolaar (niet 55/65, die zijn ruitvormig met schuine kam); (2) in het V-aanzicht is de linkse wortel de langste (MV > DV) en ligt de sterkste cervicale bolling links (mesiovestibulair); (3) mesiaal links in een V-aanzicht van een boventand = tweede kwadrant → 64. De examenanalist kwam onafhankelijk op hetzelfde antwoord (64).
+- `pe-22` Welke tand herkent u op dit beeld? — Z2 laat het nummer open. Mijn redenering: (1) occlusaal 3 cuspides (2 linguaal) → tweede onderpremolaar (35/45); (2) met de grote V-cuspide boven ligt de grootste linguale cuspide (ML) links en de linguale groeve rechts van het midden → mesiaal links; (3) bij een ondertand met V boven is mesiaal links het vierde kwadrant → 45. Op de kleine kopie onzeker. De examenanalist kwam onafhankelijk op hetzelfde antwoord (45).
+- `pe-24` Welke tand herkent u op dit beeld? — Z2 geeft 37 of 47. Mijn redenering: (1) de kroon is breder dan hoog op de foto, dus M-D horizontaal met de lange centrale groeve; (2) het linkse vlak is rechter, het rechtse boller (distaal meer convex) → mesiaal links; (3) de bovenste helft is iets breder (kroon versmalt naar linguaal) → V boven. Bij een ondertand met V boven en mesiaal links = vierde kwadrant → 47. De examenanalist kwam onafhankelijk op hetzelfde antwoord (47).
+- `z2-c1` Welke tand heeft de langste kroon? — De afmetingentabel in H1 geeft voor de centrale bovensnijtand een kroonhoogte van 11,2 mm en voor de onderhoektand 11 mm, terwijl H1 (relatieve groottes, dia) en de tekst onder de tabel de onderhoektand de langste kroon noemen. Antwoord volgt de dia/Z2.
+
+### Open vragen (1)
+
+- `pe-43` Welke tand herkent u op dit beeld? Argumenteer je antwoord a.h.v. 3 redenen.
+
+### Leeftijdsgevallen (5)
+
+- `lf-9-10j` 9–10
+- `lf-h6-d83` 12–13
+- `lf-pe-04` 9–10
+- `lf-pe-09` 6–7
+- `lf-pe-18` 11–12
+
+### Herkenningsbeelden (15)
+
+- `b-h2-077-set` fdi 11 (zelf): Bovensnijtand: (1) de kroon staat onderaan, de wortel bovenaan zoals bij boventanden en de wortel is kegelvormig en rond; (2) de kroon is breed tegenover haar l
+- `b-h2-079-set` fdi 12 (zelf): Laterale bovensnijtand: (1) kroon onderaan, smalle kroon met afgeronde hoeken aan de snijrand; (2) palatinaal een diepe linguale put/groeve aan het cingulum (do
+- `b-h4-070-set` fdi 15 (dia): Tweede bovenpremolaar volgens de verborgen dia-tekst "15": (1) kroon onderaan (boventand) met twee knobbels (V en P) die ongeveer even hoog zijn in het proximal
+- `b-h4-071-set` fdi 15 (zelf): Tweede bovenpremolaar: (1) kroon onderaan (boventand) met één enkele, lange wortel; (2) proximaal twee knobbels (V en P) van bijna gelijke hoogte, bij 14 is de 
+- `b-h4-072-set` fdi 14 (zelf): Eerste bovenpremolaar: (1) kroon onderaan (boventand) en in het mesiale en distale aanzicht twee gescheiden wortels (V en P); (2) de V-knobbel is duidelijk hoge
+- `b-h4-072-o` fdi 14 (zelf): Eerste bovenpremolaar: (1) kroon onderaan (boventand) en in het mesiale en distale aanzicht twee gescheiden wortels (V en P); (2) de V-knobbel is duidelijk hoge
+- `b-h4-075-set` fdi 45 (zelf): Tweede onderpremolaar: (1) kroon bovenaan (ondertand) met één wortel; (2) occlusaal drie knobbels (één V en twee L) met een Y-vormig groevenpatroon, typisch voo
+- `b-h4-075-o` fdi 45 (zelf): Tweede onderpremolaar: (1) kroon bovenaan (ondertand) met één wortel; (2) occlusaal drie knobbels (één V en twee L) met een Y-vormig groevenpatroon, typisch voo
+- `b-h5-079-set` fdi 47 (zelf): Tweede ondermolaar: (1) kroon bovenaan (ondertand) met twee wortels (M en D) die dicht bij elkaar staan; (2) occlusaal vier knobbels met een kruisvormig (+) gro
+- `b-h5-079-o` fdi 47 (zelf): Tweede ondermolaar: (1) kroon bovenaan (ondertand) met twee wortels (M en D) die dicht bij elkaar staan; (2) occlusaal vier knobbels met een kruisvormig (+) gro
+- `b-h6-051-tek73` fdi 73 (dia): Type uit de dia (onderhoektand); kant zelf bepaald: de cuspidetop ligt in het V-aanzicht iets links van het midden, en bij de onderhoektand is de mesiale arm de
+- `b-h6-059-tek65` fdi 65 (dia): Type uit de dia (2de bovenmelkmolaar); kant zelf bepaald: in het V-aanzicht is de linkse V-knobbel de grootste (MV), dus mesiaal links = linkerkant (65).
+- `b-h6-064-tek85` fdi 85 (dia): Type uit de dia (2de ondermelkmolaar); kant zelf bepaald: van de drie V-knobbels is de linkse de kleinste (D-knobbel), dus mesiaal rechts = rechterkant (85).
+- `b-h6-070-tek54` fdi 54 (dia): Type uit de dia (1ste bovenmelkmolaar); kant zelf bepaald: de lichte V-sleuf ligt distaal van het midden en de kleinere knobbel ligt links, dus mesiaal rechts =
+- `b-h6-076-tek84` fdi 84 (dia): Type uit de dia (1ste ondermelkmolaar); kant zelf bepaald: de kroon is rechts hoger met de sterke cervicale kam (mesiaal kenmerk), dus mesiaal rechts = rechterk
+
+## Preventieve mondzorg
+
+- regel `kleur-suikerfrequentie` (H5 · Hoeveel of hoe vaak? Frequentie wint): De samenvatting geeft geen grens in aantal momenten; 6 per dag is gekozen omdat de cursus 3 tegenover 8 momenten vergelijkt.
+- regel `tp-5000` (H10 · De zes casussen (Maria)): H6 en H7 raden Maria 5000 ppm op voorschrift aan; H10 zegt dat die tandpasta in België niet op de markt is. 5000 ppm wordt daarom ook goed gerekend.
+- `pm:fam:adviesorganen.mc1` (pm12-adviesorganen-voor-mondgezondheidsbeleid): Het KCE onderzoekt ook financiering; de TTR is volgens de bron het orgaan voor nomenclatuur en terugbetaling. Afleider KCE nakijken op dubbelzinnigheid.
+- `pm:mis:primordiaal-is-primair-primair` (pm1-niveaus-preventie): H1 maakt een onderscheid, Z2 (begrippen) stelt primaire primaire preventie gelijk aan primordiale preventie.
+- `pm:mis:oost-west-water` (pm3-tandbederf-belgie): De verklaring van de gradiënt staat alleen in Z2, niet in H3 zelf.
+- `pm:mis:5000-belgie` (pm10-zes-casussen): H7 en H6 spreken over 5000 ppm 'op voorschrift'; H10 zegt dat het in België niet op de markt is. Beide staan in de bron; deze misvatting volgt H10.
+- `pm:oef:voorschrift-vier.mc1` (pm6-droge-mond-welke-tandpasta): H6/H7 noemen 5000 ppm op voorschrift voor Maria; H10 zegt dat 5000 ppm niet op de Belgische markt is (gel 12.500 ppm of 1450 ppm + lak). Nakijken welke de prof verwacht; tot dan niet in het proefexamen.
+- `pm:oef:vier-fluoride` (pm7-vier-fluoridevoorschriften): H6/H7 noemen 5000 ppm op voorschrift voor Maria; H10 zegt dat 5000 ppm niet op de Belgische markt is (gel 12.500 ppm of 1450 ppm + lak). Nakijken welke de prof verwacht; tot dan niet in het proefexamen.
+- `pm:oef:preventieniveau-caries` (pm12-preventieniveaus-toegepast-caries): H12 definieert secundaire preventie als 'herhaling voorkomen'; in H1 kan de definitie anders geformuleerd zijn (vroege opsporing). Sectie en bron volgen H12.
+- `pm:el:primaire-primaire-preventie` (pm1-niveaus-preventie): H1 onderscheidt het van primordiale preventie (tijdstip tegenover beleid); Z2 stelt het gelijk.
+- `pm:el:primaire-primaire-preventie.mc1` (pm1-niveaus-preventie): H1 onderscheidt het van primordiale preventie (tijdstip tegenover beleid); Z2 stelt het gelijk.
+- `pm:el:sanguinis` (pm4-fasen-biofilmvorming): De H₂O₂-productie tegen S. mutans en endocarditis staan alleen in Z2; H4 noemt S. sanguinis als pionier.
+- `pm:el:sanguinis.mc1` (pm4-fasen-biofilmvorming): De H₂O₂-productie tegen S. mutans en endocarditis staan alleen in Z2; H4 noemt S. sanguinis als pionier.
+- `pm:el:ozon` (pm6-we-sturen-we-steriliseren): Staat niet in H1–H13 (alleen Z2/Z3); niet meer gedoceerd. Sectie gekozen als dichtstbijzijnde.
+- `pm:el:ozon.mc1` (pm6-we-sturen-we-steriliseren): Staat niet in H1–H13 (alleen Z2/Z3); niet meer gedoceerd. Sectie gekozen als dichtstbijzijnde.
+- `pm:el:sanguinaria` (pm6-tegen-plaque-gingivitis): Staat niet in H1–H13 (alleen Z2/Z3); niet meer gedoceerd. Sectie gekozen als dichtstbijzijnde.
+- `pm:el:sanguinaria.mc1` (pm6-tegen-plaque-gingivitis): Staat niet in H1–H13 (alleen Z2/Z3); niet meer gedoceerd. Sectie gekozen als dichtstbijzijnde.
+- `pm:open:volksgezondheid-2` (pm11-inleiding): De samenvatting noemt drie thema's van maatschappelijke mondzorg (H11); dat dit de 'drie domeinen' uit de examenvraag zijn, is een interpretatie.
+- `pm:open:volksgezondheid-9` (pm2-prevalentie): Z2 stelt dat het increment negatief kan lijken door 'reversals'; H2-H3 zeggen dat beide maten ≥ 0 zijn en de DMF cumulatief is. Antwoord volgt H.
+- `pm:open:volksgezondheid-10` (pm2-causaliteit-criteria-bradford-hill): Z2 noemt 9 criteria; de samenvatting (H2) noemt er 6. Model volgt H2.
+- `pm:open:volksgezondheid-11` (pm2-grand-rapids-studie): Z2 noemt Muskegon als controlestad en een daling van 50-60%; H2 noemt Aurora (1,2 ppm) als referentie. Model volgt H2.
+- `pm:open:volksgezondheid-12` (pm3-tandbederf-belgie): De uitleg van de grafiek is een aanvulling in de samenvatting (H3).
+- `pm:open:biofilm-6` (pm4-window-of-infectivity): Z2 noemt een mediaan van 26 maanden en een tweede venster op 6-12 jaar; dat staat niet in H4, die vooral benadrukt dat er geen vast venster is.
+- `pm:open:biofilmcontrole-7` (pm6-tegen-plaque-gingivitis): Z2 noemt ±30-40% minder tandsteen; dat cijfer staat niet in H6.
+- `pm:open:biofilmcontrole-13` (pm6-chloorhexidine): De volgorde (eerst CHX, dan fluoride) is een aanvulling uit Z2; ze staat niet expliciet in H6-H7.
+- `pm:open:fluoride-3` (pm7-waar-komt-alle-fluoride): Z2 noemt 0,05-0,07 mg/kg/dag als advies; H7 zegt dat die waarde in de praktijk niet bruikbaar is. Etiketregel is een aanvulling.
+- `pm:open:fluoride-9` (pm3-uitdagingen-meten-caries): De uitleg van de fluoridebom is een aanvulling in de samenvatting (H3).
+- `pm:ex:ex03` (pm1-niveaus-preventie): De examenvraag stelt 'primaire primaire' gelijk aan 'primordiaal'; H1 beschrijft ze als twee verwante maar verschillende invullingen (tijdstip tegenover beleid). Het model geeft beide.
+- `pm:ex:ex05` (pm11-overleven-naar-welzijn): H11 beschrijft drie thema's; dat de examenvraag die 'deelopdrachten' noemt, is een interpretatie.
+- `pm:ex:ex09` (pm3-uitdagingen-meten-caries): De uitleg van de fluoridebom is een aanvulling in de samenvatting (H3).
+- `pm:ex:ex13` (pm2-prevalentie): Z2 stelt dat het increment negatief kan lijken door 'reversals'; H2-H3 zeggen dat beide maten ≥ 0 zijn en de DMF cumulatief is. Antwoord volgt H.
+- `pm:ex:ex14` (pm2-causaliteit-criteria-bradford-hill): Z2 noemt 9 criteria; de samenvatting (H2) noemt er 6. Model volgt H2.
+- `pm:ex:ex15` (pm2-grand-rapids-studie): Z2 noemt Muskegon als controlestad en een daling van 50-60%; H2 noemt Aurora (1,2 ppm) als referentie. Model volgt H2.
+- `pm:ex:ex15.mc2` (pm2-grand-rapids-studie): Z2 noemt Muskegon als controlestad; H2 noemt Aurora. Antwoord volgt H2.
+- `pm:ex:ex16` (pm3-tandbederf-belgie): De uitleg van de grafiek is een aanvulling in de samenvatting (H3).
+- `pm:ex:ex24` (pm4-window-of-infectivity): Z2 noemt een mediaan van 26 maanden en een tweede venster op 6-12 jaar; dat staat niet in H4, die vooral benadrukt dat er geen vast venster is.
+- `pm:ex:ex31` (pm10-risicofactoren-denk-als-detective): De term 'cariësbalans' staat niet letterlijk als begrip in de samenvatting; het model bundelt H1 (balans) en H10 (risicofactoren).
+- `pm:ex:ex47` (pm8-niet-cariogene-zoetstoffen-intens): De oorspronkelijke vraag is onbekend (de student wist niet meer welke zoetstof); het model geeft een algemene aanpak.
+- `pm:ex:ex61` (pm6-tube-detail-tandpastas-volgens): Z2 noemt ±30-40% minder tandsteen; dat cijfer staat niet in H6.
+- `pm:ex:ex72` (pm6-chloorhexidine): De volgorde (eerst CHX-lak, dan fluoridelak) staat niet expliciet in H6/H7; het model volgt Z2.
+- `pm:ex:ex79` (pm7-waar-komt-alle-fluoride): Z2 noemt 0,05-0,07 mg/kg/dag als advies; H7 zegt dat die waarde in de praktijk niet bruikbaar is. Etiketregel is een aanvulling.
+- `pm:ex:ex96` (pm5-wat-maakt-drank-erosief): Niet meer gedoceerd; het model steunt alleen op de aanvulling in Z2 deel B.
+- `pm:ex:ex97` (pm6-waarom-raakt-spoeling-stad): Niet meer gedoceerd; het model steunt alleen op de aanvulling in Z2 deel B.
+- `pm:ex:ex98` (pm6-indeling-volgens-werking): Niet meer gedoceerd; het model steunt alleen op de aanvulling in Z2 deel B.
+- `pm:ex:ex99` (pm12-common-risk-factor-approach): De common risk factor approach is in H12 een aanvulling (niet uit les of dia).
+- `pm:ex:ex100` (pm11-hes-his): Het punt over voor- en nadelen (goedkoper, sociale wenselijkheid) is een redenering, niet letterlijk in H11.
+- `pm:ex:ex104` (pm13-fee-for-service-directe): De koppeling met de nomenclatuur volgt uit de sectie over nomenclatuurnummers en remgeld (H13).
+- `pm:dos:maria.6` (pm10-zes-casussen): te controleren
+- proefexamen: aantal vragen (standaard 20) en duur zijn niet gekend; gewichten H10 ×1,5 en klassiekers ×2 zijn een keuze

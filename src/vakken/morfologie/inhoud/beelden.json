@@ -1,0 +1,5580 @@
+[
+ {
+  "id": "b-h2-061-set",
+  "bestand": "beeld/h2_d61_set.jpg",
+  "breedte": 1200,
+  "hoogte": 604,
+  "tand": "t11",
+  "fdi": 11,
+  "aanzichten": [
+   "V",
+   "L",
+   "M",
+   "D",
+   "O"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "V",
+    "x": 0.0156,
+    "y": 0.0364,
+    "w": 0.18,
+    "h": 0.9272,
+    "mesiaal": "rechts"
+   },
+   {
+    "aanzicht": "L",
+    "x": 0.2112,
+    "y": 0.0323,
+    "w": 0.18,
+    "h": 0.9354,
+    "mesiaal": "links"
+   },
+   {
+    "aanzicht": "M",
+    "x": 0.4068,
+    "y": 0.0306,
+    "w": 0.1525,
+    "h": 0.9387
+   },
+   {
+    "aanzicht": "D",
+    "x": 0.5749,
+    "y": 0.0364,
+    "w": 0.1525,
+    "h": 0.9272
+   },
+   {
+    "aanzicht": "O",
+    "x": 0.743,
+    "y": 0.2964,
+    "w": 0.2408,
+    "h": 0.4073,
+    "mesiaal": "rechts"
+   }
+  ],
+  "soort": "foto",
+  "spiegelbaar": true,
+  "antwoordBron": "les",
+  "bron": "dia H2 61 (p31, DEFINITIEVE SNIJTANDEN); Woelfel-foto, label in de ingebedde afbeelding: Tooth 8 (universeel) = 11; les 2 transcript (prof: \"Dit is tand nummer 11\" / \"tand nummer 12\" / \"31\" / \"32\")",
+  "moeilijkheid": 2
+ },
+ {
+  "id": "b-h2-061-v",
+  "bestand": "beeld/h2_d61_v.jpg",
+  "breedte": 380,
+  "hoogte": 894,
+  "tand": "t11",
+  "fdi": 11,
+  "aanzichten": [
+   "V"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "V",
+    "x": 0.0737,
+    "y": 0.0313,
+    "w": 0.8526,
+    "h": 0.9374,
+    "mesiaal": "rechts"
+   }
+  ],
+  "soort": "foto",
+  "spiegelbaar": true,
+  "antwoordBron": "les",
+  "bron": "dia H2 61 (p31, DEFINITIEVE SNIJTANDEN); Woelfel-foto, label in de ingebedde afbeelding: Tooth 8 (universeel) = 11; les 2 transcript (prof: \"Dit is tand nummer 11\" / \"tand nummer 12\" / \"31\" / \"32\")",
+  "moeilijkheid": 3
+ },
+ {
+  "id": "b-h2-061-l",
+  "bestand": "beeld/h2_d61_l.jpg",
+  "breedte": 379,
+  "hoogte": 900,
+  "tand": "t11",
+  "fdi": 11,
+  "aanzichten": [
+   "L"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "L",
+    "x": 0.0737,
+    "y": 0.0311,
+    "w": 0.8522,
+    "h": 0.9378,
+    "mesiaal": "links"
+   }
+  ],
+  "soort": "foto",
+  "spiegelbaar": true,
+  "antwoordBron": "les",
+  "bron": "dia H2 61 (p31, DEFINITIEVE SNIJTANDEN); Woelfel-foto, label in de ingebedde afbeelding: Tooth 8 (universeel) = 11; les 2 transcript (prof: \"Dit is tand nummer 11\" / \"tand nummer 12\" / \"31\" / \"32\")",
+  "moeilijkheid": 3
+ },
+ {
+  "id": "b-h2-061-o",
+  "bestand": "beeld/h2_d61_o.jpg",
+  "breedte": 488,
+  "hoogte": 424,
+  "tand": "t11",
+  "fdi": 11,
+  "aanzichten": [
+   "O"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "O",
+    "x": 0.0574,
+    "y": 0.066,
+    "w": 0.8852,
+    "h": 0.8679,
+    "mesiaal": "rechts"
+   }
+  ],
+  "soort": "foto",
+  "spiegelbaar": true,
+  "antwoordBron": "les",
+  "bron": "dia H2 61 (p31, DEFINITIEVE SNIJTANDEN); Woelfel-foto, label in de ingebedde afbeelding: Tooth 8 (universeel) = 11; les 2 transcript (prof: \"Dit is tand nummer 11\" / \"tand nummer 12\" / \"31\" / \"32\")",
+  "moeilijkheid": 3
+ },
+ {
+  "id": "b-h2-062-set",
+  "bestand": "beeld/h2_d62_set.jpg",
+  "breedte": 1200,
+  "hoogte": 686,
+  "tand": "t12",
+  "fdi": 12,
+  "aanzichten": [
+   "V",
+   "L",
+   "M",
+   "D",
+   "O"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "V",
+    "x": 0.0174,
+    "y": 0.035,
+    "w": 0.1783,
+    "h": 0.93,
+    "mesiaal": "rechts"
+   },
+   {
+    "aanzicht": "L",
+    "x": 0.2132,
+    "y": 0.0357,
+    "w": 0.1758,
+    "h": 0.9286,
+    "mesiaal": "links"
+   },
+   {
+    "aanzicht": "M",
+    "x": 0.4065,
+    "y": 0.0328,
+    "w": 0.1658,
+    "h": 0.9344
+   },
+   {
+    "aanzicht": "D",
+    "x": 0.5897,
+    "y": 0.0306,
+    "w": 0.1758,
+    "h": 0.9388
+   },
+   {
+    "aanzicht": "O",
+    "x": 0.783,
+    "y": 0.3353,
+    "w": 0.2008,
+    "h": 0.3294,
+    "mesiaal": "rechts"
+   }
+  ],
+  "soort": "foto",
+  "spiegelbaar": true,
+  "antwoordBron": "les",
+  "bron": "dia H2 62 (p31, DEFINITIEVE SNIJTANDEN); Woelfel-foto, label in de ingebedde afbeelding: Tooth 7 (universeel) = 12; les 2 transcript (prof: \"Dit is tand nummer 11\" / \"tand nummer 12\" / \"31\" / \"32\")",
+  "moeilijkheid": 2
+ },
+ {
+  "id": "b-h2-062-v",
+  "bestand": "beeld/h2_d62_v.jpg",
+  "breedte": 338,
+  "hoogte": 900,
+  "tand": "t12",
+  "fdi": 12,
+  "aanzichten": [
+   "V"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "V",
+    "x": 0.0819,
+    "y": 0.0306,
+    "w": 0.8373,
+    "h": 0.9389,
+    "mesiaal": "rechts"
+   }
+  ],
+  "soort": "foto",
+  "spiegelbaar": true,
+  "antwoordBron": "les",
+  "bron": "dia H2 62 (p31, DEFINITIEVE SNIJTANDEN); Woelfel-foto, label in de ingebedde afbeelding: Tooth 7 (universeel) = 12; les 2 transcript (prof: \"Dit is tand nummer 11\" / \"tand nummer 12\" / \"31\" / \"32\")",
+  "moeilijkheid": 3
+ },
+ {
+  "id": "b-h2-062-l",
+  "bestand": "beeld/h2_d62_l.jpg",
+  "breedte": 335,
+  "hoogte": 900,
+  "tand": "t12",
+  "fdi": 12,
+  "aanzichten": [
+   "L"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "L",
+    "x": 0.0828,
+    "y": 0.0311,
+    "w": 0.8358,
+    "h": 0.9378,
+    "mesiaal": "links"
+   }
+  ],
+  "soort": "foto",
+  "spiegelbaar": true,
+  "antwoordBron": "les",
+  "bron": "dia H2 62 (p31, DEFINITIEVE SNIJTANDEN); Woelfel-foto, label in de ingebedde afbeelding: Tooth 7 (universeel) = 12; les 2 transcript (prof: \"Dit is tand nummer 11\" / \"tand nummer 12\" / \"31\" / \"32\")",
+  "moeilijkheid": 3
+ },
+ {
+  "id": "b-h2-062-o",
+  "bestand": "beeld/h2_d62_o.jpg",
+  "breedte": 378,
+  "hoogte": 358,
+  "tand": "t12",
+  "fdi": 12,
+  "aanzichten": [
+   "O"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "O",
+    "x": 0.0741,
+    "y": 0.0782,
+    "w": 0.8519,
+    "h": 0.8436,
+    "mesiaal": "rechts"
+   }
+  ],
+  "soort": "foto",
+  "spiegelbaar": true,
+  "antwoordBron": "les",
+  "bron": "dia H2 62 (p31, DEFINITIEVE SNIJTANDEN); Woelfel-foto, label in de ingebedde afbeelding: Tooth 7 (universeel) = 12; les 2 transcript (prof: \"Dit is tand nummer 11\" / \"tand nummer 12\" / \"31\" / \"32\")",
+  "moeilijkheid": 3
+ },
+ {
+  "id": "b-h2-065-set",
+  "bestand": "beeld/h2_d65_set.jpg",
+  "breedte": 1200,
+  "hoogte": 612,
+  "tand": "t11",
+  "fdi": 21,
+  "aanzichten": [
+   "V",
+   "L",
+   "M",
+   "D",
+   "O"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "V",
+    "x": 0.0157,
+    "y": 0.0319,
+    "w": 0.1833,
+    "h": 0.9363,
+    "mesiaal": "links"
+   },
+   {
+    "aanzicht": "L",
+    "x": 0.2148,
+    "y": 0.0327,
+    "w": 0.1817,
+    "h": 0.9346,
+    "mesiaal": "rechts"
+   },
+   {
+    "aanzicht": "M",
+    "x": 0.4122,
+    "y": 0.031,
+    "w": 0.1542,
+    "h": 0.9379
+   },
+   {
+    "aanzicht": "D",
+    "x": 0.5821,
+    "y": 0.0678,
+    "w": 0.1442,
+    "h": 0.8644
+   },
+   {
+    "aanzicht": "O",
+    "x": 0.742,
+    "y": 0.2974,
+    "w": 0.2425,
+    "h": 0.4052,
+    "mesiaal": "links"
+   }
+  ],
+  "soort": "foto",
+  "spiegelbaar": true,
+  "antwoordBron": "dia",
+  "bron": "dia H2 65 (p33, DEFINITIEVE SNIJTANDEN); Woelfel-foto, label in de ingebedde afbeelding: Tooth 9 (universeel) = 21",
+  "moeilijkheid": 2
+ },
+ {
+  "id": "b-h2-065-v",
+  "bestand": "beeld/h2_d65_v.jpg",
+  "breedte": 379,
+  "hoogte": 900,
+  "tand": "t11",
+  "fdi": 21,
+  "aanzichten": [
+   "V"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "V",
+    "x": 0.0734,
+    "y": 0.0311,
+    "w": 0.8549,
+    "h": 0.9378,
+    "mesiaal": "links"
+   }
+  ],
+  "soort": "foto",
+  "spiegelbaar": true,
+  "antwoordBron": "dia",
+  "bron": "dia H2 65 (p33, DEFINITIEVE SNIJTANDEN); Woelfel-foto, label in de ingebedde afbeelding: Tooth 9 (universeel) = 21",
+  "moeilijkheid": 3
+ },
+ {
+  "id": "b-h2-065-m",
+  "bestand": "beeld/h2_d65_m.jpg",
+  "breedte": 327,
+  "hoogte": 900,
+  "tand": "t11",
+  "fdi": 21,
+  "aanzichten": [
+   "M"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "M",
+    "x": 0.0849,
+    "y": 0.0311,
+    "w": 0.8318,
+    "h": 0.9378
+   }
+  ],
+  "soort": "foto",
+  "spiegelbaar": true,
+  "antwoordBron": "dia",
+  "bron": "dia H2 65 (p33, DEFINITIEVE SNIJTANDEN); Woelfel-foto, label in de ingebedde afbeelding: Tooth 9 (universeel) = 21",
+  "moeilijkheid": 3
+ },
+ {
+  "id": "b-h2-066-set",
+  "bestand": "beeld/h2_d66_set.jpg",
+  "breedte": 1200,
+  "hoogte": 883,
+  "tand": "t12",
+  "fdi": 22,
+  "aanzichten": [
+   "V",
+   "L",
+   "M",
+   "D"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "V",
+    "x": 0.0223,
+    "y": 0.0328,
+    "w": 0.2275,
+    "h": 0.9343,
+    "mesiaal": "links"
+   },
+   {
+    "aanzicht": "L",
+    "x": 0.2721,
+    "y": 0.0334,
+    "w": 0.2242,
+    "h": 0.9332,
+    "mesiaal": "rechts"
+   },
+   {
+    "aanzicht": "M",
+    "x": 0.5185,
+    "y": 0.0306,
+    "w": 0.2117,
+    "h": 0.9388
+   },
+   {
+    "aanzicht": "D",
+    "x": 0.7525,
+    "y": 0.0334,
+    "w": 0.2242,
+    "h": 0.9332
+   }
+  ],
+  "soort": "foto",
+  "spiegelbaar": true,
+  "antwoordBron": "dia",
+  "bron": "dia H2 66 (p33, DEFINITIEVE SNIJTANDEN); Woelfel-foto, label in de ingebedde afbeelding: Tooth 10 (universeel) = 22",
+  "moeilijkheid": 2
+ },
+ {
+  "id": "b-h2-066-v",
+  "bestand": "beeld/h2_d66_v.jpg",
+  "breedte": 335,
+  "hoogte": 900,
+  "tand": "t12",
+  "fdi": 22,
+  "aanzichten": [
+   "V"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "V",
+    "x": 0.0818,
+    "y": 0.0306,
+    "w": 0.8358,
+    "h": 0.9389,
+    "mesiaal": "links"
+   }
+  ],
+  "soort": "foto",
+  "spiegelbaar": true,
+  "antwoordBron": "dia",
+  "bron": "dia H2 66 (p33, DEFINITIEVE SNIJTANDEN); Woelfel-foto, label in de ingebedde afbeelding: Tooth 10 (universeel) = 22",
+  "moeilijkheid": 3
+ },
+ {
+  "id": "b-h2-066-l",
+  "bestand": "beeld/h2_d66_l.jpg",
+  "breedte": 331,
+  "hoogte": 900,
+  "tand": "t12",
+  "fdi": 22,
+  "aanzichten": [
+   "L"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "L",
+    "x": 0.0829,
+    "y": 0.0306,
+    "w": 0.8338,
+    "h": 0.9389,
+    "mesiaal": "rechts"
+   }
+  ],
+  "soort": "foto",
+  "spiegelbaar": true,
+  "antwoordBron": "dia",
+  "bron": "dia H2 66 (p33, DEFINITIEVE SNIJTANDEN); Woelfel-foto, label in de ingebedde afbeelding: Tooth 10 (universeel) = 22",
+  "moeilijkheid": 3
+ },
+ {
+  "id": "b-h2-069-set",
+  "bestand": "beeld/h2_d69_set.jpg",
+  "breedte": 1200,
+  "hoogte": 737,
+  "tand": "t41",
+  "fdi": 31,
+  "aanzichten": [
+   "V",
+   "L",
+   "M",
+   "D",
+   "O"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "V",
+    "x": 0.0184,
+    "y": 0.0373,
+    "w": 0.1592,
+    "h": 0.9254,
+    "mesiaal": "links"
+   },
+   {
+    "aanzicht": "L",
+    "x": 0.1959,
+    "y": 0.0339,
+    "w": 0.1592,
+    "h": 0.9322,
+    "mesiaal": "rechts"
+   },
+   {
+    "aanzicht": "M",
+    "x": 0.3735,
+    "y": 0.0299,
+    "w": 0.1692,
+    "h": 0.9403
+   },
+   {
+    "aanzicht": "D",
+    "x": 0.561,
+    "y": 0.0312,
+    "w": 0.1683,
+    "h": 0.9376
+   },
+   {
+    "aanzicht": "O",
+    "x": 0.7477,
+    "y": 0.3033,
+    "w": 0.235,
+    "h": 0.3935,
+    "mesiaal": "rechts"
+   }
+  ],
+  "soort": "foto",
+  "spiegelbaar": true,
+  "antwoordBron": "les",
+  "bron": "dia H2 69 (p35, DEFINITIEVE SNIJTANDEN); Woelfel-foto, label in de ingebedde afbeelding: Tooth 24 (universeel) = 31; les 2 transcript (prof: \"Dit is tand nummer 11\" / \"tand nummer 12\" / \"31\" / \"32\")",
+  "moeilijkheid": 2
+ },
+ {
+  "id": "b-h2-069-v",
+  "bestand": "beeld/h2_d69_v.jpg",
+  "breedte": 291,
+  "hoogte": 900,
+  "tand": "t41",
+  "fdi": 31,
+  "aanzichten": [
+   "V"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "V",
+    "x": 0.0939,
+    "y": 0.0306,
+    "w": 0.811,
+    "h": 0.9389,
+    "mesiaal": "links"
+   }
+  ],
+  "soort": "foto",
+  "spiegelbaar": true,
+  "antwoordBron": "les",
+  "bron": "dia H2 69 (p35, DEFINITIEVE SNIJTANDEN); Woelfel-foto, label in de ingebedde afbeelding: Tooth 24 (universeel) = 31; les 2 transcript (prof: \"Dit is tand nummer 11\" / \"tand nummer 12\" / \"31\" / \"32\")",
+  "moeilijkheid": 3
+ },
+ {
+  "id": "b-h2-069-l",
+  "bestand": "beeld/h2_d69_l.jpg",
+  "breedte": 289,
+  "hoogte": 900,
+  "tand": "t41",
+  "fdi": 31,
+  "aanzichten": [
+   "L"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "L",
+    "x": 0.094,
+    "y": 0.03,
+    "w": 0.8131,
+    "h": 0.94,
+    "mesiaal": "rechts"
+   }
+  ],
+  "soort": "foto",
+  "spiegelbaar": true,
+  "antwoordBron": "les",
+  "bron": "dia H2 69 (p35, DEFINITIEVE SNIJTANDEN); Woelfel-foto, label in de ingebedde afbeelding: Tooth 24 (universeel) = 31; les 2 transcript (prof: \"Dit is tand nummer 11\" / \"tand nummer 12\" / \"31\" / \"32\")",
+  "moeilijkheid": 3
+ },
+ {
+  "id": "b-h2-069-o",
+  "bestand": "beeld/h2_d69_o.jpg",
+  "breedte": 414,
+  "hoogte": 424,
+  "tand": "t41",
+  "fdi": 31,
+  "aanzichten": [
+   "O"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "O",
+    "x": 0.0676,
+    "y": 0.066,
+    "w": 0.8647,
+    "h": 0.8679,
+    "mesiaal": "rechts"
+   }
+  ],
+  "soort": "foto",
+  "spiegelbaar": true,
+  "antwoordBron": "les",
+  "bron": "dia H2 69 (p35, DEFINITIEVE SNIJTANDEN); Woelfel-foto, label in de ingebedde afbeelding: Tooth 24 (universeel) = 31; les 2 transcript (prof: \"Dit is tand nummer 11\" / \"tand nummer 12\" / \"31\" / \"32\")",
+  "moeilijkheid": 3
+ },
+ {
+  "id": "b-h2-070-set",
+  "bestand": "beeld/h2_d70_set.jpg",
+  "breedte": 1200,
+  "hoogte": 718,
+  "tand": "t42",
+  "fdi": 32,
+  "aanzichten": [
+   "V",
+   "L",
+   "M",
+   "D",
+   "O"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "V",
+    "x": 0.0179,
+    "y": 0.0299,
+    "w": 0.1625,
+    "h": 0.9401,
+    "mesiaal": "links"
+   },
+   {
+    "aanzicht": "L",
+    "x": 0.1984,
+    "y": 0.0306,
+    "w": 0.1592,
+    "h": 0.9387,
+    "mesiaal": "rechts"
+   },
+   {
+    "aanzicht": "M",
+    "x": 0.3755,
+    "y": 0.0341,
+    "w": 0.1708,
+    "h": 0.9318
+   },
+   {
+    "aanzicht": "D",
+    "x": 0.5643,
+    "y": 0.039,
+    "w": 0.1692,
+    "h": 0.922
+   },
+   {
+    "aanzicht": "O",
+    "x": 0.7514,
+    "y": 0.2897,
+    "w": 0.2308,
+    "h": 0.4206,
+    "mesiaal": "rechts"
+   }
+  ],
+  "soort": "foto",
+  "spiegelbaar": true,
+  "antwoordBron": "les",
+  "bron": "dia H2 70 (p35, DEFINITIEVE SNIJTANDEN); Woelfel-foto, label in de ingebedde afbeelding: Tooth 23 (universeel) = 32; les 2 transcript (prof: \"Dit is tand nummer 11\" / \"tand nummer 12\" / \"31\" / \"32\")",
+  "moeilijkheid": 2
+ },
+ {
+  "id": "b-h2-070-v",
+  "bestand": "beeld/h2_d70_v.jpg",
+  "breedte": 299,
+  "hoogte": 900,
+  "tand": "t42",
+  "fdi": 32,
+  "aanzichten": [
+   "V"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "V",
+    "x": 0.0902,
+    "y": 0.03,
+    "w": 0.8194,
+    "h": 0.94,
+    "mesiaal": "links"
+   }
+  ],
+  "soort": "foto",
+  "spiegelbaar": true,
+  "antwoordBron": "les",
+  "bron": "dia H2 70 (p35, DEFINITIEVE SNIJTANDEN); Woelfel-foto, label in de ingebedde afbeelding: Tooth 23 (universeel) = 32; les 2 transcript (prof: \"Dit is tand nummer 11\" / \"tand nummer 12\" / \"31\" / \"32\")",
+  "moeilijkheid": 3
+ },
+ {
+  "id": "b-h2-070-l",
+  "bestand": "beeld/h2_d70_l.jpg",
+  "breedte": 294,
+  "hoogte": 900,
+  "tand": "t42",
+  "fdi": 32,
+  "aanzichten": [
+   "L"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "L",
+    "x": 0.092,
+    "y": 0.03,
+    "w": 0.8129,
+    "h": 0.94,
+    "mesiaal": "rechts"
+   }
+  ],
+  "soort": "foto",
+  "spiegelbaar": true,
+  "antwoordBron": "les",
+  "bron": "dia H2 70 (p35, DEFINITIEVE SNIJTANDEN); Woelfel-foto, label in de ingebedde afbeelding: Tooth 23 (universeel) = 32; les 2 transcript (prof: \"Dit is tand nummer 11\" / \"tand nummer 12\" / \"31\" / \"32\")",
+  "moeilijkheid": 3
+ },
+ {
+  "id": "b-h2-070-o",
+  "bestand": "beeld/h2_d70_o.jpg",
+  "breedte": 416,
+  "hoogte": 448,
+  "tand": "t42",
+  "fdi": 32,
+  "aanzichten": [
+   "O"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "O",
+    "x": 0.0673,
+    "y": 0.0625,
+    "w": 0.8654,
+    "h": 0.875,
+    "mesiaal": "rechts"
+   }
+  ],
+  "soort": "foto",
+  "spiegelbaar": true,
+  "antwoordBron": "les",
+  "bron": "dia H2 70 (p35, DEFINITIEVE SNIJTANDEN); Woelfel-foto, label in de ingebedde afbeelding: Tooth 23 (universeel) = 32; les 2 transcript (prof: \"Dit is tand nummer 11\" / \"tand nummer 12\" / \"31\" / \"32\")",
+  "moeilijkheid": 3
+ },
+ {
+  "id": "b-h2-073-set",
+  "bestand": "beeld/h2_d73_set.jpg",
+  "breedte": 1200,
+  "hoogte": 740,
+  "tand": "t41",
+  "fdi": 41,
+  "aanzichten": [
+   "V",
+   "L",
+   "M",
+   "D",
+   "O"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "V",
+    "x": 0.0184,
+    "y": 0.0392,
+    "w": 0.1592,
+    "h": 0.9216,
+    "mesiaal": "rechts"
+   },
+   {
+    "aanzicht": "L",
+    "x": 0.1959,
+    "y": 0.0358,
+    "w": 0.1592,
+    "h": 0.9284,
+    "mesiaal": "links"
+   },
+   {
+    "aanzicht": "M",
+    "x": 0.3735,
+    "y": 0.0297,
+    "w": 0.1692,
+    "h": 0.9405
+   },
+   {
+    "aanzicht": "D",
+    "x": 0.561,
+    "y": 0.0331,
+    "w": 0.1683,
+    "h": 0.9338
+   },
+   {
+    "aanzicht": "O",
+    "x": 0.7477,
+    "y": 0.3041,
+    "w": 0.235,
+    "h": 0.3919,
+    "mesiaal": "links"
+   }
+  ],
+  "soort": "foto",
+  "spiegelbaar": true,
+  "antwoordBron": "dia",
+  "bron": "dia H2 73 (p37, DEFINITIEVE SNIJTANDEN); Woelfel-foto, label in de ingebedde afbeelding: Tooth 25 (universeel) = 41",
+  "moeilijkheid": 2
+ },
+ {
+  "id": "b-h2-073-v",
+  "bestand": "beeld/h2_d73_v.jpg",
+  "breedte": 291,
+  "hoogte": 900,
+  "tand": "t41",
+  "fdi": 41,
+  "aanzichten": [
+   "V"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "V",
+    "x": 0.0939,
+    "y": 0.0306,
+    "w": 0.811,
+    "h": 0.9389,
+    "mesiaal": "rechts"
+   }
+  ],
+  "soort": "foto",
+  "spiegelbaar": true,
+  "antwoordBron": "dia",
+  "bron": "dia H2 73 (p37, DEFINITIEVE SNIJTANDEN); Woelfel-foto, label in de ingebedde afbeelding: Tooth 25 (universeel) = 41",
+  "moeilijkheid": 3
+ },
+ {
+  "id": "b-h2-073-m",
+  "bestand": "beeld/h2_d73_m.jpg",
+  "breedte": 301,
+  "hoogte": 900,
+  "tand": "t41",
+  "fdi": 41,
+  "aanzichten": [
+   "M"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "M",
+    "x": 0.0891,
+    "y": 0.03,
+    "w": 0.8206,
+    "h": 0.94
+   }
+  ],
+  "soort": "foto",
+  "spiegelbaar": true,
+  "antwoordBron": "dia",
+  "bron": "dia H2 73 (p37, DEFINITIEVE SNIJTANDEN); Woelfel-foto, label in de ingebedde afbeelding: Tooth 25 (universeel) = 41",
+  "moeilijkheid": 3
+ },
+ {
+  "id": "b-h2-074-set",
+  "bestand": "beeld/h2_d74_set.jpg",
+  "breedte": 1200,
+  "hoogte": 721,
+  "tand": "t42",
+  "fdi": 42,
+  "aanzichten": [
+   "V",
+   "L",
+   "M",
+   "D",
+   "O"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "V",
+    "x": 0.018,
+    "y": 0.0312,
+    "w": 0.1617,
+    "h": 0.9376,
+    "mesiaal": "rechts"
+   },
+   {
+    "aanzicht": "L",
+    "x": 0.1976,
+    "y": 0.0298,
+    "w": 0.1592,
+    "h": 0.9404,
+    "mesiaal": "links"
+   },
+   {
+    "aanzicht": "M",
+    "x": 0.3747,
+    "y": 0.0354,
+    "w": 0.1708,
+    "h": 0.9293
+   },
+   {
+    "aanzicht": "D",
+    "x": 0.5636,
+    "y": 0.0395,
+    "w": 0.1692,
+    "h": 0.9209
+   },
+   {
+    "aanzicht": "O",
+    "x": 0.7507,
+    "y": 0.2906,
+    "w": 0.2308,
+    "h": 0.4189,
+    "mesiaal": "links"
+   }
+  ],
+  "soort": "foto",
+  "spiegelbaar": true,
+  "antwoordBron": "dia",
+  "bron": "dia H2 74 (p37, DEFINITIEVE SNIJTANDEN); Woelfel-foto, label in de ingebedde afbeelding: Tooth 26 (universeel) = 42",
+  "moeilijkheid": 2
+ },
+ {
+  "id": "b-h2-074-v",
+  "bestand": "beeld/h2_d74_v.jpg",
+  "breedte": 297,
+  "hoogte": 900,
+  "tand": "t42",
+  "fdi": 42,
+  "aanzichten": [
+   "V"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "V",
+    "x": 0.0908,
+    "y": 0.03,
+    "w": 0.8182,
+    "h": 0.94,
+    "mesiaal": "rechts"
+   }
+  ],
+  "soort": "foto",
+  "spiegelbaar": true,
+  "antwoordBron": "dia",
+  "bron": "dia H2 74 (p37, DEFINITIEVE SNIJTANDEN); Woelfel-foto, label in de ingebedde afbeelding: Tooth 26 (universeel) = 42",
+  "moeilijkheid": 3
+ },
+ {
+  "id": "b-h2-074-o",
+  "bestand": "beeld/h2_d74_o.jpg",
+  "breedte": 416,
+  "hoogte": 448,
+  "tand": "t42",
+  "fdi": 42,
+  "aanzichten": [
+   "O"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "O",
+    "x": 0.0673,
+    "y": 0.0625,
+    "w": 0.8654,
+    "h": 0.875,
+    "mesiaal": "links"
+   }
+  ],
+  "soort": "foto",
+  "spiegelbaar": true,
+  "antwoordBron": "dia",
+  "bron": "dia H2 74 (p37, DEFINITIEVE SNIJTANDEN); Woelfel-foto, label in de ingebedde afbeelding: Tooth 26 (universeel) = 42",
+  "moeilijkheid": 3
+ },
+ {
+  "id": "b-h3-040-set",
+  "bestand": "beeld/h3_d40_set.jpg",
+  "breedte": 1200,
+  "hoogte": 707,
+  "tand": "t13",
+  "fdi": 13,
+  "aanzichten": [
+   "V",
+   "L",
+   "M",
+   "D",
+   "O"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "V",
+    "x": 0.0179,
+    "y": 0.0304,
+    "w": 0.1725,
+    "h": 0.9392,
+    "mesiaal": "rechts"
+   },
+   {
+    "aanzicht": "L",
+    "x": 0.2084,
+    "y": 0.0559,
+    "w": 0.1617,
+    "h": 0.8883,
+    "mesiaal": "links"
+   },
+   {
+    "aanzicht": "M",
+    "x": 0.3879,
+    "y": 0.0417,
+    "w": 0.1842,
+    "h": 0.9165
+   },
+   {
+    "aanzicht": "D",
+    "x": 0.59,
+    "y": 0.0318,
+    "w": 0.1858,
+    "h": 0.9364
+   },
+   {
+    "aanzicht": "O",
+    "x": 0.7938,
+    "y": 0.3317,
+    "w": 0.1883,
+    "h": 0.3366,
+    "mesiaal": "rechts"
+   }
+  ],
+  "soort": "foto",
+  "spiegelbaar": true,
+  "antwoordBron": "les",
+  "bron": "dia H3 40 (p20, DEFINITIEVE HOEKTANDEN); Woelfel-foto, label in de ingebedde afbeelding: Tooth 6 (universeel) = 13; les 3 transcript (prof benoemt 13, 43, 23, 33)",
+  "moeilijkheid": 2
+ },
+ {
+  "id": "b-h3-040-v",
+  "bestand": "beeld/h3_d40_v.jpg",
+  "breedte": 319,
+  "hoogte": 900,
+  "tand": "t13",
+  "fdi": 13,
+  "aanzichten": [
+   "V"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "V",
+    "x": 0.0859,
+    "y": 0.0306,
+    "w": 0.8276,
+    "h": 0.9389,
+    "mesiaal": "rechts"
+   }
+  ],
+  "soort": "foto",
+  "spiegelbaar": true,
+  "antwoordBron": "les",
+  "bron": "dia H3 40 (p20, DEFINITIEVE HOEKTANDEN); Woelfel-foto, label in de ingebedde afbeelding: Tooth 6 (universeel) = 13; les 3 transcript (prof benoemt 13, 43, 23, 33)",
+  "moeilijkheid": 3
+ },
+ {
+  "id": "b-h3-040-l",
+  "bestand": "beeld/h3_d40_l.jpg",
+  "breedte": 308,
+  "hoogte": 874,
+  "tand": "t13",
+  "fdi": 13,
+  "aanzichten": [
+   "L"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "L",
+    "x": 0.0909,
+    "y": 0.032,
+    "w": 0.8182,
+    "h": 0.9359,
+    "mesiaal": "links"
+   }
+  ],
+  "soort": "foto",
+  "spiegelbaar": true,
+  "antwoordBron": "les",
+  "bron": "dia H3 40 (p20, DEFINITIEVE HOEKTANDEN); Woelfel-foto, label in de ingebedde afbeelding: Tooth 6 (universeel) = 13; les 3 transcript (prof benoemt 13, 43, 23, 33)",
+  "moeilijkheid": 3
+ },
+ {
+  "id": "b-h3-040-o",
+  "bestand": "beeld/h3_d40_o.jpg",
+  "breedte": 350,
+  "hoogte": 366,
+  "tand": "t13",
+  "fdi": 13,
+  "aanzichten": [
+   "O"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "O",
+    "x": 0.08,
+    "y": 0.0765,
+    "w": 0.84,
+    "h": 0.847,
+    "mesiaal": "rechts"
+   }
+  ],
+  "soort": "foto",
+  "spiegelbaar": true,
+  "antwoordBron": "les",
+  "bron": "dia H3 40 (p20, DEFINITIEVE HOEKTANDEN); Woelfel-foto, label in de ingebedde afbeelding: Tooth 6 (universeel) = 13; les 3 transcript (prof benoemt 13, 43, 23, 33)",
+  "moeilijkheid": 3
+ },
+ {
+  "id": "b-h3-041-set",
+  "bestand": "beeld/h3_d41_set.jpg",
+  "breedte": 1200,
+  "hoogte": 660,
+  "tand": "t43",
+  "fdi": 43,
+  "aanzichten": [
+   "V",
+   "L",
+   "M",
+   "D",
+   "O"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "V",
+    "x": 0.0165,
+    "y": 0.0303,
+    "w": 0.1525,
+    "h": 0.9394,
+    "mesiaal": "rechts"
+   },
+   {
+    "aanzicht": "L",
+    "x": 0.1854,
+    "y": 0.0424,
+    "w": 0.1692,
+    "h": 0.9152,
+    "mesiaal": "links"
+   },
+   {
+    "aanzicht": "M",
+    "x": 0.371,
+    "y": 0.0311,
+    "w": 0.1683,
+    "h": 0.9379
+   },
+   {
+    "aanzicht": "D",
+    "x": 0.5558,
+    "y": 0.0318,
+    "w": 0.1667,
+    "h": 0.9364
+   },
+   {
+    "aanzicht": "O",
+    "x": 0.7389,
+    "y": 0.2629,
+    "w": 0.2442,
+    "h": 0.4742,
+    "mesiaal": "links"
+   }
+  ],
+  "soort": "foto",
+  "spiegelbaar": true,
+  "antwoordBron": "les",
+  "bron": "dia H3 41 (p21, DEFINITIEVE HOEKTANDEN); Woelfel-foto, label in de ingebedde afbeelding: Tooth 27 (universeel) = 43; les 3 transcript (prof benoemt 13, 43, 23, 33)",
+  "moeilijkheid": 2
+ },
+ {
+  "id": "b-h3-041-v",
+  "bestand": "beeld/h3_d41_v.jpg",
+  "breedte": 304,
+  "hoogte": 900,
+  "tand": "t43",
+  "fdi": 43,
+  "aanzichten": [
+   "V"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "V",
+    "x": 0.0886,
+    "y": 0.03,
+    "w": 0.8224,
+    "h": 0.94,
+    "mesiaal": "rechts"
+   }
+  ],
+  "soort": "foto",
+  "spiegelbaar": true,
+  "antwoordBron": "les",
+  "bron": "dia H3 41 (p21, DEFINITIEVE HOEKTANDEN); Woelfel-foto, label in de ingebedde afbeelding: Tooth 27 (universeel) = 43; les 3 transcript (prof benoemt 13, 43, 23, 33)",
+  "moeilijkheid": 3
+ },
+ {
+  "id": "b-h3-041-l",
+  "bestand": "beeld/h3_d41_l.jpg",
+  "breedte": 339,
+  "hoogte": 900,
+  "tand": "t43",
+  "fdi": 43,
+  "aanzichten": [
+   "L"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "L",
+    "x": 0.0815,
+    "y": 0.0306,
+    "w": 0.8378,
+    "h": 0.9389,
+    "mesiaal": "links"
+   }
+  ],
+  "soort": "foto",
+  "spiegelbaar": true,
+  "antwoordBron": "les",
+  "bron": "dia H3 41 (p21, DEFINITIEVE HOEKTANDEN); Woelfel-foto, label in de ingebedde afbeelding: Tooth 27 (universeel) = 43; les 3 transcript (prof benoemt 13, 43, 23, 33)",
+  "moeilijkheid": 3
+ },
+ {
+  "id": "b-h3-041-o",
+  "bestand": "beeld/h3_d41_o.jpg",
+  "breedte": 472,
+  "hoogte": 500,
+  "tand": "t43",
+  "fdi": 43,
+  "aanzichten": [
+   "O"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "O",
+    "x": 0.0593,
+    "y": 0.056,
+    "w": 0.8814,
+    "h": 0.888,
+    "mesiaal": "links"
+   }
+  ],
+  "soort": "foto",
+  "spiegelbaar": true,
+  "antwoordBron": "les",
+  "bron": "dia H3 41 (p21, DEFINITIEVE HOEKTANDEN); Woelfel-foto, label in de ingebedde afbeelding: Tooth 27 (universeel) = 43; les 3 transcript (prof benoemt 13, 43, 23, 33)",
+  "moeilijkheid": 3
+ },
+ {
+  "id": "b-h3-042-set",
+  "bestand": "beeld/h3_d42_set.jpg",
+  "breedte": 1200,
+  "hoogte": 707,
+  "tand": "t13",
+  "fdi": 23,
+  "aanzichten": [
+   "V",
+   "L",
+   "M",
+   "D",
+   "O"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "V",
+    "x": 0.0179,
+    "y": 0.0304,
+    "w": 0.1742,
+    "h": 0.9392,
+    "mesiaal": "links"
+   },
+   {
+    "aanzicht": "L",
+    "x": 0.21,
+    "y": 0.0559,
+    "w": 0.16,
+    "h": 0.8883,
+    "mesiaal": "rechts"
+   },
+   {
+    "aanzicht": "M",
+    "x": 0.3879,
+    "y": 0.0318,
+    "w": 0.1842,
+    "h": 0.9364
+   },
+   {
+    "aanzicht": "D",
+    "x": 0.59,
+    "y": 0.0318,
+    "w": 0.1858,
+    "h": 0.9364
+   },
+   {
+    "aanzicht": "O",
+    "x": 0.7938,
+    "y": 0.3317,
+    "w": 0.1883,
+    "h": 0.3366,
+    "mesiaal": "links"
+   }
+  ],
+  "soort": "foto",
+  "spiegelbaar": true,
+  "antwoordBron": "les",
+  "bron": "dia H3 42 (p21, DEFINITIEVE HOEKTANDEN); Woelfel-foto, label in de ingebedde afbeelding: Tooth 11 (universeel) = 23; les 3 transcript (prof benoemt 13, 43, 23, 33)",
+  "moeilijkheid": 2
+ },
+ {
+  "id": "b-h3-042-v",
+  "bestand": "beeld/h3_d42_v.jpg",
+  "breedte": 321,
+  "hoogte": 900,
+  "tand": "t13",
+  "fdi": 23,
+  "aanzichten": [
+   "V"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "V",
+    "x": 0.0853,
+    "y": 0.0306,
+    "w": 0.8287,
+    "h": 0.9389,
+    "mesiaal": "links"
+   }
+  ],
+  "soort": "foto",
+  "spiegelbaar": true,
+  "antwoordBron": "les",
+  "bron": "dia H3 42 (p21, DEFINITIEVE HOEKTANDEN); Woelfel-foto, label in de ingebedde afbeelding: Tooth 11 (universeel) = 23; les 3 transcript (prof benoemt 13, 43, 23, 33)",
+  "moeilijkheid": 3
+ },
+ {
+  "id": "b-h3-042-m",
+  "bestand": "beeld/h3_d42_m.jpg",
+  "breedte": 337,
+  "hoogte": 900,
+  "tand": "t13",
+  "fdi": 23,
+  "aanzichten": [
+   "M"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "M",
+    "x": 0.0815,
+    "y": 0.0306,
+    "w": 0.8368,
+    "h": 0.9389
+   }
+  ],
+  "soort": "foto",
+  "spiegelbaar": true,
+  "antwoordBron": "les",
+  "bron": "dia H3 42 (p21, DEFINITIEVE HOEKTANDEN); Woelfel-foto, label in de ingebedde afbeelding: Tooth 11 (universeel) = 23; les 3 transcript (prof benoemt 13, 43, 23, 33)",
+  "moeilijkheid": 3
+ },
+ {
+  "id": "b-h3-043-set",
+  "bestand": "beeld/h3_d43_set.jpg",
+  "breedte": 1200,
+  "hoogte": 661,
+  "tand": "t43",
+  "fdi": 33,
+  "aanzichten": [
+   "V",
+   "L",
+   "M",
+   "D",
+   "O"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "V",
+    "x": 0.0164,
+    "y": 0.0303,
+    "w": 0.1525,
+    "h": 0.9395,
+    "mesiaal": "links"
+   },
+   {
+    "aanzicht": "L",
+    "x": 0.1854,
+    "y": 0.0378,
+    "w": 0.17,
+    "h": 0.9244,
+    "mesiaal": "rechts"
+   },
+   {
+    "aanzicht": "M",
+    "x": 0.3718,
+    "y": 0.0348,
+    "w": 0.1675,
+    "h": 0.9304
+   },
+   {
+    "aanzicht": "D",
+    "x": 0.5557,
+    "y": 0.0325,
+    "w": 0.1667,
+    "h": 0.9349
+   },
+   {
+    "aanzicht": "O",
+    "x": 0.7388,
+    "y": 0.2632,
+    "w": 0.2442,
+    "h": 0.4735,
+    "mesiaal": "rechts"
+   }
+  ],
+  "soort": "foto",
+  "spiegelbaar": true,
+  "antwoordBron": "les",
+  "bron": "dia H3 43 (p22, DEFINITIEVE HOEKTANDEN); Woelfel-foto, label in de ingebedde afbeelding: Tooth 22 (universeel) = 33; les 3 transcript (prof benoemt 13, 43, 23, 33)",
+  "moeilijkheid": 2
+ },
+ {
+  "id": "b-h3-043-v",
+  "bestand": "beeld/h3_d43_v.jpg",
+  "breedte": 303,
+  "hoogte": 900,
+  "tand": "t43",
+  "fdi": 33,
+  "aanzichten": [
+   "V"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "V",
+    "x": 0.0887,
+    "y": 0.03,
+    "w": 0.8218,
+    "h": 0.94,
+    "mesiaal": "links"
+   }
+  ],
+  "soort": "foto",
+  "spiegelbaar": true,
+  "antwoordBron": "les",
+  "bron": "dia H3 43 (p22, DEFINITIEVE HOEKTANDEN); Woelfel-foto, label in de ingebedde afbeelding: Tooth 22 (universeel) = 33; les 3 transcript (prof benoemt 13, 43, 23, 33)",
+  "moeilijkheid": 3
+ },
+ {
+  "id": "b-h3-043-m",
+  "bestand": "beeld/h3_d43_m.jpg",
+  "breedte": 331,
+  "hoogte": 900,
+  "tand": "t43",
+  "fdi": 33,
+  "aanzichten": [
+   "M"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "M",
+    "x": 0.0819,
+    "y": 0.03,
+    "w": 0.8369,
+    "h": 0.94
+   }
+  ],
+  "soort": "foto",
+  "spiegelbaar": true,
+  "antwoordBron": "les",
+  "bron": "dia H3 43 (p22, DEFINITIEVE HOEKTANDEN); Woelfel-foto, label in de ingebedde afbeelding: Tooth 22 (universeel) = 33; les 3 transcript (prof benoemt 13, 43, 23, 33)",
+  "moeilijkheid": 3
+ },
+ {
+  "id": "b-h4-058-set",
+  "bestand": "beeld/h4_d58_set.jpg",
+  "breedte": 1200,
+  "hoogte": 586,
+  "tand": "t14",
+  "fdi": 14,
+  "aanzichten": [
+   "V",
+   "L",
+   "M",
+   "D",
+   "O"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "V",
+    "x": 0.0151,
+    "y": 0.0333,
+    "w": 0.1542,
+    "h": 0.9334,
+    "mesiaal": "rechts"
+   },
+   {
+    "aanzicht": "L",
+    "x": 0.1843,
+    "y": 0.0307,
+    "w": 0.1583,
+    "h": 0.9386,
+    "mesiaal": "links"
+   },
+   {
+    "aanzicht": "M",
+    "x": 0.3577,
+    "y": 0.0324,
+    "w": 0.2033,
+    "h": 0.9352
+   },
+   {
+    "aanzicht": "D",
+    "x": 0.576,
+    "y": 0.0324,
+    "w": 0.2042,
+    "h": 0.9352
+   },
+   {
+    "aanzicht": "O",
+    "x": 0.7953,
+    "y": 0.2602,
+    "w": 0.19,
+    "h": 0.4795,
+    "mesiaal": "rechts"
+   }
+  ],
+  "soort": "foto",
+  "spiegelbaar": true,
+  "antwoordBron": "les",
+  "bron": "dia H4 58 (p58, DEFINITIEVE PREMOLAREN); Woelfel-foto, label in de ingebedde afbeelding: Tooth 5 (universeel) = 14; les 4 transcript (prof benoemt 14, 15, 44, 45)",
+  "moeilijkheid": 2
+ },
+ {
+  "id": "b-h4-058-v",
+  "bestand": "beeld/h4_d58_v.jpg",
+  "breedte": 340,
+  "hoogte": 900,
+  "tand": "t14",
+  "fdi": 14,
+  "aanzichten": [
+   "V"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "V",
+    "x": 0.082,
+    "y": 0.0311,
+    "w": 0.8382,
+    "h": 0.9378,
+    "mesiaal": "rechts"
+   }
+  ],
+  "soort": "foto",
+  "spiegelbaar": true,
+  "antwoordBron": "les",
+  "bron": "dia H4 58 (p58, DEFINITIEVE PREMOLAREN); Woelfel-foto, label in de ingebedde afbeelding: Tooth 5 (universeel) = 14; les 4 transcript (prof benoemt 14, 15, 44, 45)",
+  "moeilijkheid": 3
+ },
+ {
+  "id": "b-h4-058-m",
+  "bestand": "beeld/h4_d58_m.jpg",
+  "breedte": 431,
+  "hoogte": 900,
+  "tand": "t14",
+  "fdi": 14,
+  "aanzichten": [
+   "M"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "M",
+    "x": 0.0645,
+    "y": 0.0311,
+    "w": 0.8701,
+    "h": 0.9378
+   }
+  ],
+  "soort": "foto",
+  "spiegelbaar": true,
+  "antwoordBron": "les",
+  "bron": "dia H4 58 (p58, DEFINITIEVE PREMOLAREN); Woelfel-foto, label in de ingebedde afbeelding: Tooth 5 (universeel) = 14; les 4 transcript (prof benoemt 14, 15, 44, 45)",
+  "moeilijkheid": 3
+ },
+ {
+  "id": "b-h4-058-o",
+  "bestand": "beeld/h4_d58_o.jpg",
+  "breedte": 410,
+  "hoogte": 492,
+  "tand": "t14",
+  "fdi": 14,
+  "aanzichten": [
+   "O"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "O",
+    "x": 0.0683,
+    "y": 0.0569,
+    "w": 0.8634,
+    "h": 0.8862,
+    "mesiaal": "rechts"
+   }
+  ],
+  "soort": "foto",
+  "spiegelbaar": true,
+  "antwoordBron": "les",
+  "bron": "dia H4 58 (p58, DEFINITIEVE PREMOLAREN); Woelfel-foto, label in de ingebedde afbeelding: Tooth 5 (universeel) = 14; les 4 transcript (prof benoemt 14, 15, 44, 45)",
+  "moeilijkheid": 3
+ },
+ {
+  "id": "b-h4-059-set",
+  "bestand": "beeld/h4_d59_set.jpg",
+  "breedte": 1200,
+  "hoogte": 592,
+  "tand": "t15",
+  "fdi": 15,
+  "aanzichten": [
+   "V",
+   "L",
+   "M",
+   "D",
+   "O"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "V",
+    "x": 0.0151,
+    "y": 0.0304,
+    "w": 0.155,
+    "h": 0.9392,
+    "mesiaal": "rechts"
+   },
+   {
+    "aanzicht": "L",
+    "x": 0.1852,
+    "y": 0.0304,
+    "w": 0.1517,
+    "h": 0.9392,
+    "mesiaal": "links"
+   },
+   {
+    "aanzicht": "M",
+    "x": 0.3519,
+    "y": 0.0414,
+    "w": 0.1958,
+    "h": 0.9172
+   },
+   {
+    "aanzicht": "D",
+    "x": 0.5628,
+    "y": 0.0312,
+    "w": 0.2008,
+    "h": 0.9375
+   },
+   {
+    "aanzicht": "O",
+    "x": 0.7788,
+    "y": 0.2238,
+    "w": 0.2058,
+    "h": 0.5524,
+    "mesiaal": "rechts"
+   }
+  ],
+  "soort": "foto",
+  "spiegelbaar": true,
+  "antwoordBron": "les",
+  "bron": "dia H4 59 (p59, DEFINITIEVE PREMOLAREN); Woelfel-foto, label in de ingebedde afbeelding: Tooth 4 (universeel) = 15; les 4 transcript (prof benoemt 14, 15, 44, 45)",
+  "moeilijkheid": 2
+ },
+ {
+  "id": "b-h4-059-v",
+  "bestand": "beeld/h4_d59_v.jpg",
+  "breedte": 338,
+  "hoogte": 900,
+  "tand": "t15",
+  "fdi": 15,
+  "aanzichten": [
+   "V"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "V",
+    "x": 0.0814,
+    "y": 0.0306,
+    "w": 0.8373,
+    "h": 0.9389,
+    "mesiaal": "rechts"
+   }
+  ],
+  "soort": "foto",
+  "spiegelbaar": true,
+  "antwoordBron": "les",
+  "bron": "dia H4 59 (p59, DEFINITIEVE PREMOLAREN); Woelfel-foto, label in de ingebedde afbeelding: Tooth 4 (universeel) = 15; les 4 transcript (prof benoemt 14, 15, 44, 45)",
+  "moeilijkheid": 3
+ },
+ {
+  "id": "b-h4-059-m",
+  "bestand": "beeld/h4_d59_m.jpg",
+  "breedte": 420,
+  "hoogte": 896,
+  "tand": "t15",
+  "fdi": 15,
+  "aanzichten": [
+   "M"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "M",
+    "x": 0.0667,
+    "y": 0.0312,
+    "w": 0.8667,
+    "h": 0.9375
+   }
+  ],
+  "soort": "foto",
+  "spiegelbaar": true,
+  "antwoordBron": "les",
+  "bron": "dia H4 59 (p59, DEFINITIEVE PREMOLAREN); Woelfel-foto, label in de ingebedde afbeelding: Tooth 4 (universeel) = 15; les 4 transcript (prof benoemt 14, 15, 44, 45)",
+  "moeilijkheid": 3
+ },
+ {
+  "id": "b-h4-059-o",
+  "bestand": "beeld/h4_d59_o.jpg",
+  "breedte": 438,
+  "hoogte": 562,
+  "tand": "t15",
+  "fdi": 15,
+  "aanzichten": [
+   "O"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "O",
+    "x": 0.0639,
+    "y": 0.0498,
+    "w": 0.8721,
+    "h": 0.9004,
+    "mesiaal": "rechts"
+   }
+  ],
+  "soort": "foto",
+  "spiegelbaar": true,
+  "antwoordBron": "les",
+  "bron": "dia H4 59 (p59, DEFINITIEVE PREMOLAREN); Woelfel-foto, label in de ingebedde afbeelding: Tooth 4 (universeel) = 15; les 4 transcript (prof benoemt 14, 15, 44, 45)",
+  "moeilijkheid": 3
+ },
+ {
+  "id": "b-h4-060-set",
+  "bestand": "beeld/h4_d60_set.jpg",
+  "breedte": 1200,
+  "hoogte": 601,
+  "tand": "t44",
+  "fdi": 44,
+  "aanzichten": [
+   "V",
+   "L",
+   "M",
+   "D",
+   "O"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "V",
+    "x": 0.015,
+    "y": 0.0366,
+    "w": 0.1642,
+    "h": 0.9268,
+    "mesiaal": "rechts"
+   },
+   {
+    "aanzicht": "L",
+    "x": 0.1942,
+    "y": 0.0358,
+    "w": 0.1625,
+    "h": 0.9285,
+    "mesiaal": "links"
+   },
+   {
+    "aanzicht": "M",
+    "x": 0.3717,
+    "y": 0.03,
+    "w": 0.18,
+    "h": 0.9401
+   },
+   {
+    "aanzicht": "D",
+    "x": 0.5667,
+    "y": 0.0358,
+    "w": 0.1783,
+    "h": 0.9285
+   },
+   {
+    "aanzicht": "O",
+    "x": 0.76,
+    "y": 0.2496,
+    "w": 0.225,
+    "h": 0.5008,
+    "mesiaal": "links"
+   }
+  ],
+  "soort": "foto",
+  "spiegelbaar": true,
+  "antwoordBron": "les",
+  "bron": "dia H4 60 (p60, DEFINITIEVE PREMOLAREN); Woelfel-foto, label in de ingebedde afbeelding: Tooth 28 (universeel) = 44; les 4 transcript (prof benoemt 14, 15, 44, 45)",
+  "moeilijkheid": 2
+ },
+ {
+  "id": "b-h4-060-v",
+  "bestand": "beeld/h4_d60_v.jpg",
+  "breedte": 353,
+  "hoogte": 900,
+  "tand": "t44",
+  "fdi": 44,
+  "aanzichten": [
+   "V"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "V",
+    "x": 0.0774,
+    "y": 0.0306,
+    "w": 0.847,
+    "h": 0.9389,
+    "mesiaal": "rechts"
+   }
+  ],
+  "soort": "foto",
+  "spiegelbaar": true,
+  "antwoordBron": "les",
+  "bron": "dia H4 60 (p60, DEFINITIEVE PREMOLAREN); Woelfel-foto, label in de ingebedde afbeelding: Tooth 28 (universeel) = 44; les 4 transcript (prof benoemt 14, 15, 44, 45)",
+  "moeilijkheid": 3
+ },
+ {
+  "id": "b-h4-060-m",
+  "bestand": "beeld/h4_d60_m.jpg",
+  "breedte": 378,
+  "hoogte": 900,
+  "tand": "t44",
+  "fdi": 44,
+  "aanzichten": [
+   "M"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "M",
+    "x": 0.0714,
+    "y": 0.03,
+    "w": 0.8571,
+    "h": 0.94
+   }
+  ],
+  "soort": "foto",
+  "spiegelbaar": true,
+  "antwoordBron": "les",
+  "bron": "dia H4 60 (p60, DEFINITIEVE PREMOLAREN); Woelfel-foto, label in de ingebedde afbeelding: Tooth 28 (universeel) = 44; les 4 transcript (prof benoemt 14, 15, 44, 45)",
+  "moeilijkheid": 3
+ },
+ {
+  "id": "b-h4-060-o",
+  "bestand": "beeld/h4_d60_o.jpg",
+  "breedte": 476,
+  "hoogte": 524,
+  "tand": "t44",
+  "fdi": 44,
+  "aanzichten": [
+   "O"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "O",
+    "x": 0.0588,
+    "y": 0.0534,
+    "w": 0.8824,
+    "h": 0.8931,
+    "mesiaal": "links"
+   }
+  ],
+  "soort": "foto",
+  "spiegelbaar": true,
+  "antwoordBron": "les",
+  "bron": "dia H4 60 (p60, DEFINITIEVE PREMOLAREN); Woelfel-foto, label in de ingebedde afbeelding: Tooth 28 (universeel) = 44; les 4 transcript (prof benoemt 14, 15, 44, 45)",
+  "moeilijkheid": 3
+ },
+ {
+  "id": "b-h4-061-set",
+  "bestand": "beeld/h4_d61_set.jpg",
+  "breedte": 1200,
+  "hoogte": 614,
+  "tand": "t45",
+  "fdi": 45,
+  "aanzichten": [
+   "V",
+   "L",
+   "M",
+   "D",
+   "O"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "V",
+    "x": 0.0153,
+    "y": 0.0415,
+    "w": 0.1642,
+    "h": 0.9169,
+    "mesiaal": "rechts"
+   },
+   {
+    "aanzicht": "L",
+    "x": 0.1948,
+    "y": 0.0309,
+    "w": 0.165,
+    "h": 0.9381,
+    "mesiaal": "links"
+   },
+   {
+    "aanzicht": "M",
+    "x": 0.3751,
+    "y": 0.0301,
+    "w": 0.19,
+    "h": 0.9397
+   },
+   {
+    "aanzicht": "D",
+    "x": 0.5804,
+    "y": 0.0301,
+    "w": 0.1892,
+    "h": 0.9397
+   },
+   {
+    "aanzicht": "O",
+    "x": 0.7848,
+    "y": 0.285,
+    "w": 0.2,
+    "h": 0.43,
+    "mesiaal": "links"
+   }
+  ],
+  "soort": "foto",
+  "spiegelbaar": true,
+  "antwoordBron": "les",
+  "bron": "dia H4 61 (p61, DEFINITIEVE PREMOLAREN); Woelfel-foto, label in de ingebedde afbeelding: Tooth 29 (universeel) = 45; les 4 transcript (prof benoemt 14, 15, 44, 45)",
+  "moeilijkheid": 2
+ },
+ {
+  "id": "b-h4-061-v",
+  "bestand": "beeld/h4_d61_v.jpg",
+  "breedte": 351,
+  "hoogte": 900,
+  "tand": "t45",
+  "fdi": 45,
+  "aanzichten": [
+   "V"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "V",
+    "x": 0.0786,
+    "y": 0.0306,
+    "w": 0.8405,
+    "h": 0.9389,
+    "mesiaal": "rechts"
+   }
+  ],
+  "soort": "foto",
+  "spiegelbaar": true,
+  "antwoordBron": "les",
+  "bron": "dia H4 61 (p61, DEFINITIEVE PREMOLAREN); Woelfel-foto, label in de ingebedde afbeelding: Tooth 29 (universeel) = 45; les 4 transcript (prof benoemt 14, 15, 44, 45)",
+  "moeilijkheid": 3
+ },
+ {
+  "id": "b-h4-061-l",
+  "bestand": "beeld/h4_d61_l.jpg",
+  "breedte": 345,
+  "hoogte": 900,
+  "tand": "t45",
+  "fdi": 45,
+  "aanzichten": [
+   "L"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "L",
+    "x": 0.0782,
+    "y": 0.03,
+    "w": 0.8435,
+    "h": 0.94,
+    "mesiaal": "links"
+   }
+  ],
+  "soort": "foto",
+  "spiegelbaar": true,
+  "antwoordBron": "les",
+  "bron": "dia H4 61 (p61, DEFINITIEVE PREMOLAREN); Woelfel-foto, label in de ingebedde afbeelding: Tooth 29 (universeel) = 45; les 4 transcript (prof benoemt 14, 15, 44, 45)",
+  "moeilijkheid": 3
+ },
+ {
+  "id": "b-h4-061-o",
+  "bestand": "beeld/h4_d61_o.jpg",
+  "breedte": 422,
+  "hoogte": 458,
+  "tand": "t45",
+  "fdi": 45,
+  "aanzichten": [
+   "O"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "O",
+    "x": 0.0664,
+    "y": 0.0611,
+    "w": 0.8673,
+    "h": 0.8777,
+    "mesiaal": "links"
+   }
+  ],
+  "soort": "foto",
+  "spiegelbaar": true,
+  "antwoordBron": "les",
+  "bron": "dia H4 61 (p61, DEFINITIEVE PREMOLAREN); Woelfel-foto, label in de ingebedde afbeelding: Tooth 29 (universeel) = 45; les 4 transcript (prof benoemt 14, 15, 44, 45)",
+  "moeilijkheid": 3
+ },
+ {
+  "id": "b-h4-062-set",
+  "bestand": "beeld/h4_d62_set.jpg",
+  "breedte": 1200,
+  "hoogte": 603,
+  "tand": "t14",
+  "fdi": 24,
+  "aanzichten": [
+   "V",
+   "L",
+   "M",
+   "D",
+   "O"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "V",
+    "x": 0.0151,
+    "y": 0.0406,
+    "w": 0.1542,
+    "h": 0.9187,
+    "mesiaal": "links"
+   },
+   {
+    "aanzicht": "L",
+    "x": 0.1843,
+    "y": 0.0365,
+    "w": 0.1583,
+    "h": 0.927,
+    "mesiaal": "rechts"
+   },
+   {
+    "aanzicht": "M",
+    "x": 0.3577,
+    "y": 0.0357,
+    "w": 0.2033,
+    "h": 0.9287
+   },
+   {
+    "aanzicht": "D",
+    "x": 0.576,
+    "y": 0.0307,
+    "w": 0.2042,
+    "h": 0.9386
+   },
+   {
+    "aanzicht": "O",
+    "x": 0.7953,
+    "y": 0.267,
+    "w": 0.19,
+    "h": 0.466,
+    "mesiaal": "links"
+   }
+  ],
+  "soort": "foto",
+  "spiegelbaar": true,
+  "antwoordBron": "dia",
+  "bron": "dia H4 62 (p62, DEFINITIEVE PREMOLAREN); Woelfel-foto, label in de ingebedde afbeelding: Tooth 12 (universeel) = 24",
+  "moeilijkheid": 2
+ },
+ {
+  "id": "b-h4-062-v",
+  "bestand": "beeld/h4_d62_v.jpg",
+  "breedte": 337,
+  "hoogte": 900,
+  "tand": "t14",
+  "fdi": 24,
+  "aanzichten": [
+   "V"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "V",
+    "x": 0.0818,
+    "y": 0.0306,
+    "w": 0.8368,
+    "h": 0.9389,
+    "mesiaal": "links"
+   }
+  ],
+  "soort": "foto",
+  "spiegelbaar": true,
+  "antwoordBron": "dia",
+  "bron": "dia H4 62 (p62, DEFINITIEVE PREMOLAREN); Woelfel-foto, label in de ingebedde afbeelding: Tooth 12 (universeel) = 24",
+  "moeilijkheid": 3
+ },
+ {
+  "id": "b-h4-062-o",
+  "bestand": "beeld/h4_d62_o.jpg",
+  "breedte": 410,
+  "hoogte": 492,
+  "tand": "t14",
+  "fdi": 24,
+  "aanzichten": [
+   "O"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "O",
+    "x": 0.0683,
+    "y": 0.0569,
+    "w": 0.8634,
+    "h": 0.8862,
+    "mesiaal": "links"
+   }
+  ],
+  "soort": "foto",
+  "spiegelbaar": true,
+  "antwoordBron": "dia",
+  "bron": "dia H4 62 (p62, DEFINITIEVE PREMOLAREN); Woelfel-foto, label in de ingebedde afbeelding: Tooth 12 (universeel) = 24",
+  "moeilijkheid": 3
+ },
+ {
+  "id": "b-h4-063-set",
+  "bestand": "beeld/h4_d63_set.jpg",
+  "breedte": 1200,
+  "hoogte": 605,
+  "tand": "t15",
+  "fdi": 25,
+  "aanzichten": [
+   "V",
+   "L",
+   "M",
+   "D",
+   "O"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "V",
+    "x": 0.0151,
+    "y": 0.0372,
+    "w": 0.155,
+    "h": 0.9256,
+    "mesiaal": "links"
+   },
+   {
+    "aanzicht": "L",
+    "x": 0.1852,
+    "y": 0.038,
+    "w": 0.1517,
+    "h": 0.924,
+    "mesiaal": "rechts"
+   },
+   {
+    "aanzicht": "M",
+    "x": 0.3519,
+    "y": 0.0413,
+    "w": 0.1958,
+    "h": 0.9174
+   },
+   {
+    "aanzicht": "D",
+    "x": 0.5628,
+    "y": 0.0298,
+    "w": 0.2008,
+    "h": 0.9405
+   },
+   {
+    "aanzicht": "O",
+    "x": 0.7788,
+    "y": 0.2298,
+    "w": 0.2058,
+    "h": 0.5405,
+    "mesiaal": "links"
+   }
+  ],
+  "soort": "foto",
+  "spiegelbaar": true,
+  "antwoordBron": "dia",
+  "bron": "dia H4 63 (p63, DEFINITIEVE PREMOLAREN); Woelfel-foto, label in de ingebedde afbeelding: Tooth 13 (universeel) = 25",
+  "moeilijkheid": 2
+ },
+ {
+  "id": "b-h4-063-v",
+  "bestand": "beeld/h4_d63_v.jpg",
+  "breedte": 336,
+  "hoogte": 900,
+  "tand": "t15",
+  "fdi": 25,
+  "aanzichten": [
+   "V"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "V",
+    "x": 0.0813,
+    "y": 0.0306,
+    "w": 0.8363,
+    "h": 0.9389,
+    "mesiaal": "links"
+   }
+  ],
+  "soort": "foto",
+  "spiegelbaar": true,
+  "antwoordBron": "dia",
+  "bron": "dia H4 63 (p63, DEFINITIEVE PREMOLAREN); Woelfel-foto, label in de ingebedde afbeelding: Tooth 13 (universeel) = 25",
+  "moeilijkheid": 3
+ },
+ {
+  "id": "b-h4-063-o",
+  "bestand": "beeld/h4_d63_o.jpg",
+  "breedte": 438,
+  "hoogte": 562,
+  "tand": "t15",
+  "fdi": 25,
+  "aanzichten": [
+   "O"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "O",
+    "x": 0.0639,
+    "y": 0.0498,
+    "w": 0.8721,
+    "h": 0.9004,
+    "mesiaal": "links"
+   }
+  ],
+  "soort": "foto",
+  "spiegelbaar": true,
+  "antwoordBron": "dia",
+  "bron": "dia H4 63 (p63, DEFINITIEVE PREMOLAREN); Woelfel-foto, label in de ingebedde afbeelding: Tooth 13 (universeel) = 25",
+  "moeilijkheid": 3
+ },
+ {
+  "id": "b-h4-064-set",
+  "bestand": "beeld/h4_d64_set.jpg",
+  "breedte": 1200,
+  "hoogte": 601,
+  "tand": "t44",
+  "fdi": 34,
+  "aanzichten": [
+   "V",
+   "L",
+   "M",
+   "D",
+   "O"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "V",
+    "x": 0.015,
+    "y": 0.0366,
+    "w": 0.1642,
+    "h": 0.9268,
+    "mesiaal": "links"
+   },
+   {
+    "aanzicht": "L",
+    "x": 0.1942,
+    "y": 0.0358,
+    "w": 0.1625,
+    "h": 0.9285,
+    "mesiaal": "rechts"
+   },
+   {
+    "aanzicht": "M",
+    "x": 0.3717,
+    "y": 0.03,
+    "w": 0.18,
+    "h": 0.9401
+   },
+   {
+    "aanzicht": "D",
+    "x": 0.5667,
+    "y": 0.0358,
+    "w": 0.1783,
+    "h": 0.9285
+   },
+   {
+    "aanzicht": "O",
+    "x": 0.76,
+    "y": 0.2496,
+    "w": 0.225,
+    "h": 0.5008,
+    "mesiaal": "rechts"
+   }
+  ],
+  "soort": "foto",
+  "spiegelbaar": true,
+  "antwoordBron": "dia",
+  "bron": "dia H4 64 (p64, DEFINITIEVE PREMOLAREN); Woelfel-foto, label in de ingebedde afbeelding: Tooth 21 (universeel) = 34",
+  "moeilijkheid": 2
+ },
+ {
+  "id": "b-h4-064-v",
+  "bestand": "beeld/h4_d64_v.jpg",
+  "breedte": 353,
+  "hoogte": 900,
+  "tand": "t44",
+  "fdi": 34,
+  "aanzichten": [
+   "V"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "V",
+    "x": 0.0774,
+    "y": 0.0306,
+    "w": 0.847,
+    "h": 0.9389,
+    "mesiaal": "links"
+   }
+  ],
+  "soort": "foto",
+  "spiegelbaar": true,
+  "antwoordBron": "dia",
+  "bron": "dia H4 64 (p64, DEFINITIEVE PREMOLAREN); Woelfel-foto, label in de ingebedde afbeelding: Tooth 21 (universeel) = 34",
+  "moeilijkheid": 3
+ },
+ {
+  "id": "b-h4-064-o",
+  "bestand": "beeld/h4_d64_o.jpg",
+  "breedte": 476,
+  "hoogte": 524,
+  "tand": "t44",
+  "fdi": 34,
+  "aanzichten": [
+   "O"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "O",
+    "x": 0.0588,
+    "y": 0.0534,
+    "w": 0.8824,
+    "h": 0.8931,
+    "mesiaal": "rechts"
+   }
+  ],
+  "soort": "foto",
+  "spiegelbaar": true,
+  "antwoordBron": "dia",
+  "bron": "dia H4 64 (p64, DEFINITIEVE PREMOLAREN); Woelfel-foto, label in de ingebedde afbeelding: Tooth 21 (universeel) = 34",
+  "moeilijkheid": 3
+ },
+ {
+  "id": "b-h4-065-set",
+  "bestand": "beeld/h4_d65_set.jpg",
+  "breedte": 1200,
+  "hoogte": 615,
+  "tand": "t45",
+  "fdi": 35,
+  "aanzichten": [
+   "V",
+   "L",
+   "M",
+   "D",
+   "O"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "V",
+    "x": 0.0153,
+    "y": 0.0423,
+    "w": 0.1642,
+    "h": 0.9154,
+    "mesiaal": "links"
+   },
+   {
+    "aanzicht": "L",
+    "x": 0.1948,
+    "y": 0.0317,
+    "w": 0.165,
+    "h": 0.9366,
+    "mesiaal": "rechts"
+   },
+   {
+    "aanzicht": "M",
+    "x": 0.3751,
+    "y": 0.0301,
+    "w": 0.19,
+    "h": 0.9398
+   },
+   {
+    "aanzicht": "D",
+    "x": 0.5804,
+    "y": 0.0309,
+    "w": 0.1892,
+    "h": 0.9382
+   },
+   {
+    "aanzicht": "O",
+    "x": 0.7848,
+    "y": 0.2846,
+    "w": 0.2,
+    "h": 0.4309,
+    "mesiaal": "rechts"
+   }
+  ],
+  "soort": "foto",
+  "spiegelbaar": true,
+  "antwoordBron": "dia",
+  "bron": "dia H4 65 (p65, DEFINITIEVE PREMOLAREN); Woelfel-foto, label in de ingebedde afbeelding: Tooth 20 (universeel) = 35",
+  "moeilijkheid": 2
+ },
+ {
+  "id": "b-h4-065-v",
+  "bestand": "beeld/h4_d65_v.jpg",
+  "breedte": 351,
+  "hoogte": 900,
+  "tand": "t45",
+  "fdi": 35,
+  "aanzichten": [
+   "V"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "V",
+    "x": 0.0786,
+    "y": 0.0306,
+    "w": 0.8405,
+    "h": 0.9389,
+    "mesiaal": "links"
+   }
+  ],
+  "soort": "foto",
+  "spiegelbaar": true,
+  "antwoordBron": "dia",
+  "bron": "dia H4 65 (p65, DEFINITIEVE PREMOLAREN); Woelfel-foto, label in de ingebedde afbeelding: Tooth 20 (universeel) = 35",
+  "moeilijkheid": 3
+ },
+ {
+  "id": "b-h4-065-o",
+  "bestand": "beeld/h4_d65_o.jpg",
+  "breedte": 422,
+  "hoogte": 460,
+  "tand": "t45",
+  "fdi": 35,
+  "aanzichten": [
+   "O"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "O",
+    "x": 0.0664,
+    "y": 0.0609,
+    "w": 0.8673,
+    "h": 0.8783,
+    "mesiaal": "rechts"
+   }
+  ],
+  "soort": "foto",
+  "spiegelbaar": true,
+  "antwoordBron": "dia",
+  "bron": "dia H4 65 (p65, DEFINITIEVE PREMOLAREN); Woelfel-foto, label in de ingebedde afbeelding: Tooth 20 (universeel) = 35",
+  "moeilijkheid": 3
+ },
+ {
+  "id": "b-h5-065-set",
+  "bestand": "beeld/h5_d65_set.jpg",
+  "breedte": 1200,
+  "hoogte": 424,
+  "tand": "t16",
+  "fdi": 16,
+  "aanzichten": [
+   "V",
+   "L",
+   "M",
+   "D",
+   "O"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "V",
+    "x": 0.011,
+    "y": 0.033,
+    "w": 0.165,
+    "h": 0.934,
+    "mesiaal": "rechts"
+   },
+   {
+    "aanzicht": "L",
+    "x": 0.187,
+    "y": 0.0318,
+    "w": 0.1658,
+    "h": 0.9363,
+    "mesiaal": "links"
+   },
+   {
+    "aanzicht": "M",
+    "x": 0.3638,
+    "y": 0.0354,
+    "w": 0.1942,
+    "h": 0.9292
+   },
+   {
+    "aanzicht": "D",
+    "x": 0.5689,
+    "y": 0.033,
+    "w": 0.2,
+    "h": 0.934
+   },
+   {
+    "aanzicht": "O",
+    "x": 0.7799,
+    "y": 0.1946,
+    "w": 0.2092,
+    "h": 0.6108,
+    "mesiaal": "rechts"
+   }
+  ],
+  "soort": "foto",
+  "spiegelbaar": true,
+  "antwoordBron": "les",
+  "bron": "dia H5 65 (p33, DEFINITIEVE MOLAREN); Woelfel-foto, label in de ingebedde afbeelding: Tooth 3 (universeel) = 16; les 5 transcript (prof benoemt 16, 17, 46, 47)",
+  "moeilijkheid": 2
+ },
+ {
+  "id": "b-h5-065-v",
+  "bestand": "beeld/h5_d65_v.jpg",
+  "breedte": 476,
+  "hoogte": 898,
+  "tand": "t16",
+  "fdi": 16,
+  "aanzichten": [
+   "V"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "V",
+    "x": 0.0588,
+    "y": 0.0312,
+    "w": 0.8824,
+    "h": 0.9376,
+    "mesiaal": "rechts"
+   }
+  ],
+  "soort": "foto",
+  "spiegelbaar": true,
+  "antwoordBron": "les",
+  "bron": "dia H5 65 (p33, DEFINITIEVE MOLAREN); Woelfel-foto, label in de ingebedde afbeelding: Tooth 3 (universeel) = 16; les 5 transcript (prof benoemt 16, 17, 46, 47)",
+  "moeilijkheid": 3
+ },
+ {
+  "id": "b-h5-065-l",
+  "bestand": "beeld/h5_d65_l.jpg",
+  "breedte": 478,
+  "hoogte": 900,
+  "tand": "t16",
+  "fdi": 16,
+  "aanzichten": [
+   "L"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "L",
+    "x": 0.0586,
+    "y": 0.0311,
+    "w": 0.8828,
+    "h": 0.9378,
+    "mesiaal": "links"
+   }
+  ],
+  "soort": "foto",
+  "spiegelbaar": true,
+  "antwoordBron": "les",
+  "bron": "dia H5 65 (p33, DEFINITIEVE MOLAREN); Woelfel-foto, label in de ingebedde afbeelding: Tooth 3 (universeel) = 16; les 5 transcript (prof benoemt 16, 17, 46, 47)",
+  "moeilijkheid": 3
+ },
+ {
+  "id": "b-h5-065-o",
+  "bestand": "beeld/h5_d65_o.jpg",
+  "breedte": 590,
+  "hoogte": 606,
+  "tand": "t16",
+  "fdi": 16,
+  "aanzichten": [
+   "O"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "O",
+    "x": 0.0475,
+    "y": 0.0462,
+    "w": 0.9051,
+    "h": 0.9076,
+    "mesiaal": "rechts"
+   }
+  ],
+  "soort": "foto",
+  "spiegelbaar": true,
+  "antwoordBron": "les",
+  "bron": "dia H5 65 (p33, DEFINITIEVE MOLAREN); Woelfel-foto, label in de ingebedde afbeelding: Tooth 3 (universeel) = 16; les 5 transcript (prof benoemt 16, 17, 46, 47)",
+  "moeilijkheid": 3
+ },
+ {
+  "id": "b-h5-066-set",
+  "bestand": "beeld/h5_d66_set.jpg",
+  "breedte": 1200,
+  "hoogte": 432,
+  "tand": "t17",
+  "fdi": 17,
+  "aanzichten": [
+   "V",
+   "L",
+   "M",
+   "D",
+   "O"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "V",
+    "x": 0.0109,
+    "y": 0.0405,
+    "w": 0.1758,
+    "h": 0.919,
+    "mesiaal": "rechts"
+   },
+   {
+    "aanzicht": "L",
+    "x": 0.1977,
+    "y": 0.0428,
+    "w": 0.185,
+    "h": 0.9144,
+    "mesiaal": "links"
+   },
+   {
+    "aanzicht": "M",
+    "x": 0.3936,
+    "y": 0.0394,
+    "w": 0.1917,
+    "h": 0.9213
+   },
+   {
+    "aanzicht": "D",
+    "x": 0.5962,
+    "y": 0.0312,
+    "w": 0.1967,
+    "h": 0.9375
+   },
+   {
+    "aanzicht": "O",
+    "x": 0.8038,
+    "y": 0.2025,
+    "w": 0.1858,
+    "h": 0.5949,
+    "mesiaal": "rechts"
+   }
+  ],
+  "soort": "foto",
+  "spiegelbaar": true,
+  "antwoordBron": "les",
+  "bron": "dia H5 66 (p33, DEFINITIEVE MOLAREN); Woelfel-foto, label in de ingebedde afbeelding: Tooth 2 (universeel) = 17; les 5 transcript (prof benoemt 16, 17, 46, 47)",
+  "moeilijkheid": 2
+ },
+ {
+  "id": "b-h5-066-v",
+  "bestand": "beeld/h5_d66_v.jpg",
+  "breedte": 504,
+  "hoogte": 900,
+  "tand": "t17",
+  "fdi": 17,
+  "aanzichten": [
+   "V"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "V",
+    "x": 0.0553,
+    "y": 0.0311,
+    "w": 0.8889,
+    "h": 0.9378,
+    "mesiaal": "rechts"
+   }
+  ],
+  "soort": "foto",
+  "spiegelbaar": true,
+  "antwoordBron": "les",
+  "bron": "dia H5 66 (p33, DEFINITIEVE MOLAREN); Woelfel-foto, label in de ingebedde afbeelding: Tooth 2 (universeel) = 17; les 5 transcript (prof benoemt 16, 17, 46, 47)",
+  "moeilijkheid": 3
+ },
+ {
+  "id": "b-h5-066-l",
+  "bestand": "beeld/h5_d66_l.jpg",
+  "breedte": 530,
+  "hoogte": 900,
+  "tand": "t17",
+  "fdi": 17,
+  "aanzichten": [
+   "L"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "L",
+    "x": 0.0528,
+    "y": 0.0311,
+    "w": 0.8943,
+    "h": 0.9378,
+    "mesiaal": "links"
+   }
+  ],
+  "soort": "foto",
+  "spiegelbaar": true,
+  "antwoordBron": "les",
+  "bron": "dia H5 66 (p33, DEFINITIEVE MOLAREN); Woelfel-foto, label in de ingebedde afbeelding: Tooth 2 (universeel) = 17; les 5 transcript (prof benoemt 16, 17, 46, 47)",
+  "moeilijkheid": 3
+ },
+ {
+  "id": "b-h5-066-o",
+  "bestand": "beeld/h5_d66_o.jpg",
+  "breedte": 532,
+  "hoogte": 606,
+  "tand": "t17",
+  "fdi": 17,
+  "aanzichten": [
+   "O"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "O",
+    "x": 0.0526,
+    "y": 0.0462,
+    "w": 0.8947,
+    "h": 0.9076,
+    "mesiaal": "rechts"
+   }
+  ],
+  "soort": "foto",
+  "spiegelbaar": true,
+  "antwoordBron": "les",
+  "bron": "dia H5 66 (p33, DEFINITIEVE MOLAREN); Woelfel-foto, label in de ingebedde afbeelding: Tooth 2 (universeel) = 17; les 5 transcript (prof benoemt 16, 17, 46, 47)",
+  "moeilijkheid": 3
+ },
+ {
+  "id": "b-h5-068-set",
+  "bestand": "beeld/h5_d68_set.jpg",
+  "breedte": 1200,
+  "hoogte": 441,
+  "tand": "t46",
+  "fdi": 46,
+  "aanzichten": [
+   "V",
+   "L",
+   "M",
+   "D",
+   "O"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "V",
+    "x": 0.011,
+    "y": 0.0306,
+    "w": 0.1925,
+    "h": 0.9388,
+    "mesiaal": "rechts"
+   },
+   {
+    "aanzicht": "L",
+    "x": 0.2145,
+    "y": 0.0385,
+    "w": 0.1875,
+    "h": 0.9229,
+    "mesiaal": "links"
+   },
+   {
+    "aanzicht": "M",
+    "x": 0.413,
+    "y": 0.0408,
+    "w": 0.1825,
+    "h": 0.9184
+   },
+   {
+    "aanzicht": "D",
+    "x": 0.6065,
+    "y": 0.0374,
+    "w": 0.1775,
+    "h": 0.9252
+   },
+   {
+    "aanzicht": "O",
+    "x": 0.7949,
+    "y": 0.2551,
+    "w": 0.1942,
+    "h": 0.4898,
+    "mesiaal": "links"
+   }
+  ],
+  "soort": "foto",
+  "spiegelbaar": true,
+  "antwoordBron": "les",
+  "bron": "dia H5 68 (p34, DEFINITIEVE MOLAREN); Woelfel-foto, label in de ingebedde afbeelding: Tooth 30 (universeel) = 46; les 5 transcript (prof benoemt 16, 17, 46, 47)",
+  "moeilijkheid": 2
+ },
+ {
+  "id": "b-h5-068-v",
+  "bestand": "beeld/h5_d68_v.jpg",
+  "breedte": 525,
+  "hoogte": 900,
+  "tand": "t46",
+  "fdi": 46,
+  "aanzichten": [
+   "V"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "V",
+    "x": 0.0513,
+    "y": 0.03,
+    "w": 0.8971,
+    "h": 0.94,
+    "mesiaal": "rechts"
+   }
+  ],
+  "soort": "foto",
+  "spiegelbaar": true,
+  "antwoordBron": "les",
+  "bron": "dia H5 68 (p34, DEFINITIEVE MOLAREN); Woelfel-foto, label in de ingebedde afbeelding: Tooth 30 (universeel) = 46; les 5 transcript (prof benoemt 16, 17, 46, 47)",
+  "moeilijkheid": 3
+ },
+ {
+  "id": "b-h5-068-l",
+  "bestand": "beeld/h5_d68_l.jpg",
+  "breedte": 522,
+  "hoogte": 900,
+  "tand": "t46",
+  "fdi": 46,
+  "aanzichten": [
+   "L"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "L",
+    "x": 0.0525,
+    "y": 0.0306,
+    "w": 0.8966,
+    "h": 0.9389,
+    "mesiaal": "links"
+   }
+  ],
+  "soort": "foto",
+  "spiegelbaar": true,
+  "antwoordBron": "les",
+  "bron": "dia H5 68 (p34, DEFINITIEVE MOLAREN); Woelfel-foto, label in de ingebedde afbeelding: Tooth 30 (universeel) = 46; les 5 transcript (prof benoemt 16, 17, 46, 47)",
+  "moeilijkheid": 3
+ },
+ {
+  "id": "b-h5-068-o",
+  "bestand": "beeld/h5_d68_o.jpg",
+  "breedte": 550,
+  "hoogte": 514,
+  "tand": "t46",
+  "fdi": 46,
+  "aanzichten": [
+   "O"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "O",
+    "x": 0.0509,
+    "y": 0.0545,
+    "w": 0.8982,
+    "h": 0.8911,
+    "mesiaal": "links"
+   }
+  ],
+  "soort": "foto",
+  "spiegelbaar": true,
+  "antwoordBron": "les",
+  "bron": "dia H5 68 (p34, DEFINITIEVE MOLAREN); Woelfel-foto, label in de ingebedde afbeelding: Tooth 30 (universeel) = 46; les 5 transcript (prof benoemt 16, 17, 46, 47)",
+  "moeilijkheid": 3
+ },
+ {
+  "id": "b-h5-069-set",
+  "bestand": "beeld/h5_d69_set.jpg",
+  "breedte": 1200,
+  "hoogte": 440,
+  "tand": "t47",
+  "fdi": 47,
+  "aanzichten": [
+   "V",
+   "L",
+   "M",
+   "D",
+   "O"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "V",
+    "x": 0.0111,
+    "y": 0.0341,
+    "w": 0.1908,
+    "h": 0.9318,
+    "mesiaal": "rechts"
+   },
+   {
+    "aanzicht": "L",
+    "x": 0.213,
+    "y": 0.0364,
+    "w": 0.1917,
+    "h": 0.9273,
+    "mesiaal": "links"
+   },
+   {
+    "aanzicht": "M",
+    "x": 0.4157,
+    "y": 0.0341,
+    "w": 0.1783,
+    "h": 0.9318
+   },
+   {
+    "aanzicht": "D",
+    "x": 0.6051,
+    "y": 0.0307,
+    "w": 0.1733,
+    "h": 0.9386
+   },
+   {
+    "aanzicht": "O",
+    "x": 0.7895,
+    "y": 0.2534,
+    "w": 0.1992,
+    "h": 0.4932,
+    "mesiaal": "links"
+   }
+  ],
+  "soort": "foto",
+  "spiegelbaar": true,
+  "antwoordBron": "les",
+  "bron": "dia H5 69 (p35, DEFINITIEVE MOLAREN); Woelfel-foto, label in de ingebedde afbeelding: Tooth 31 (universeel) = 47; les 5 transcript (prof benoemt 16, 17, 46, 47)",
+  "moeilijkheid": 2
+ },
+ {
+  "id": "b-h5-069-v",
+  "bestand": "beeld/h5_d69_v.jpg",
+  "breedte": 527,
+  "hoogte": 900,
+  "tand": "t47",
+  "fdi": 47,
+  "aanzichten": [
+   "V"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "V",
+    "x": 0.0519,
+    "y": 0.0306,
+    "w": 0.8956,
+    "h": 0.9389,
+    "mesiaal": "rechts"
+   }
+  ],
+  "soort": "foto",
+  "spiegelbaar": true,
+  "antwoordBron": "les",
+  "bron": "dia H5 69 (p35, DEFINITIEVE MOLAREN); Woelfel-foto, label in de ingebedde afbeelding: Tooth 31 (universeel) = 47; les 5 transcript (prof benoemt 16, 17, 46, 47)",
+  "moeilijkheid": 3
+ },
+ {
+  "id": "b-h5-069-l",
+  "bestand": "beeld/h5_d69_l.jpg",
+  "breedte": 533,
+  "hoogte": 900,
+  "tand": "t47",
+  "fdi": 47,
+  "aanzichten": [
+   "L"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "L",
+    "x": 0.0516,
+    "y": 0.0306,
+    "w": 0.8968,
+    "h": 0.9389,
+    "mesiaal": "links"
+   }
+  ],
+  "soort": "foto",
+  "spiegelbaar": true,
+  "antwoordBron": "les",
+  "bron": "dia H5 69 (p35, DEFINITIEVE MOLAREN); Woelfel-foto, label in de ingebedde afbeelding: Tooth 31 (universeel) = 47; les 5 transcript (prof benoemt 16, 17, 46, 47)",
+  "moeilijkheid": 3
+ },
+ {
+  "id": "b-h5-069-o",
+  "bestand": "beeld/h5_d69_o.jpg",
+  "breedte": 560,
+  "hoogte": 514,
+  "tand": "t47",
+  "fdi": 47,
+  "aanzichten": [
+   "O"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "O",
+    "x": 0.05,
+    "y": 0.0545,
+    "w": 0.9,
+    "h": 0.8911,
+    "mesiaal": "links"
+   }
+  ],
+  "soort": "foto",
+  "spiegelbaar": true,
+  "antwoordBron": "les",
+  "bron": "dia H5 69 (p35, DEFINITIEVE MOLAREN); Woelfel-foto, label in de ingebedde afbeelding: Tooth 31 (universeel) = 47; les 5 transcript (prof benoemt 16, 17, 46, 47)",
+  "moeilijkheid": 3
+ },
+ {
+  "id": "b-h5-071-set",
+  "bestand": "beeld/h5_d71_set.jpg",
+  "breedte": 1200,
+  "hoogte": 429,
+  "tand": "t16",
+  "fdi": 26,
+  "aanzichten": [
+   "V",
+   "L",
+   "M",
+   "D",
+   "O"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "V",
+    "x": 0.011,
+    "y": 0.0326,
+    "w": 0.1642,
+    "h": 0.9347,
+    "mesiaal": "links"
+   },
+   {
+    "aanzicht": "L",
+    "x": 0.1861,
+    "y": 0.0315,
+    "w": 0.1658,
+    "h": 0.9371,
+    "mesiaal": "rechts"
+   },
+   {
+    "aanzicht": "M",
+    "x": 0.363,
+    "y": 0.0326,
+    "w": 0.195,
+    "h": 0.9347
+   },
+   {
+    "aanzicht": "D",
+    "x": 0.569,
+    "y": 0.0315,
+    "w": 0.2,
+    "h": 0.9371
+   },
+   {
+    "aanzicht": "O",
+    "x": 0.7799,
+    "y": 0.1981,
+    "w": 0.2092,
+    "h": 0.6037,
+    "mesiaal": "links"
+   }
+  ],
+  "soort": "foto",
+  "spiegelbaar": true,
+  "antwoordBron": "dia",
+  "bron": "dia H5 71 (p36, DEFINITIEVE MOLAREN); Woelfel-foto, label in de ingebedde afbeelding: Tooth 14 (universeel) = 26",
+  "moeilijkheid": 2
+ },
+ {
+  "id": "b-h5-071-v",
+  "bestand": "beeld/h5_d71_v.jpg",
+  "breedte": 470,
+  "hoogte": 900,
+  "tand": "t16",
+  "fdi": 26,
+  "aanzichten": [
+   "V"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "V",
+    "x": 0.059,
+    "y": 0.0311,
+    "w": 0.8809,
+    "h": 0.9378,
+    "mesiaal": "links"
+   }
+  ],
+  "soort": "foto",
+  "spiegelbaar": true,
+  "antwoordBron": "dia",
+  "bron": "dia H5 71 (p36, DEFINITIEVE MOLAREN); Woelfel-foto, label in de ingebedde afbeelding: Tooth 14 (universeel) = 26",
+  "moeilijkheid": 3
+ },
+ {
+  "id": "b-h5-071-o",
+  "bestand": "beeld/h5_d71_o.jpg",
+  "breedte": 590,
+  "hoogte": 606,
+  "tand": "t16",
+  "fdi": 26,
+  "aanzichten": [
+   "O"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "O",
+    "x": 0.0475,
+    "y": 0.0462,
+    "w": 0.9051,
+    "h": 0.9076,
+    "mesiaal": "links"
+   }
+  ],
+  "soort": "foto",
+  "spiegelbaar": true,
+  "antwoordBron": "dia",
+  "bron": "dia H5 71 (p36, DEFINITIEVE MOLAREN); Woelfel-foto, label in de ingebedde afbeelding: Tooth 14 (universeel) = 26",
+  "moeilijkheid": 3
+ },
+ {
+  "id": "b-h5-072-set",
+  "bestand": "beeld/h5_d72_set.jpg",
+  "breedte": 1200,
+  "hoogte": 434,
+  "tand": "t17",
+  "fdi": 27,
+  "aanzichten": [
+   "V",
+   "L",
+   "M",
+   "D",
+   "O"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "V",
+    "x": 0.0109,
+    "y": 0.0415,
+    "w": 0.1758,
+    "h": 0.9171,
+    "mesiaal": "links"
+   },
+   {
+    "aanzicht": "L",
+    "x": 0.1977,
+    "y": 0.038,
+    "w": 0.185,
+    "h": 0.924,
+    "mesiaal": "rechts"
+   },
+   {
+    "aanzicht": "M",
+    "x": 0.3936,
+    "y": 0.0369,
+    "w": 0.1917,
+    "h": 0.9263
+   },
+   {
+    "aanzicht": "D",
+    "x": 0.5962,
+    "y": 0.03,
+    "w": 0.1967,
+    "h": 0.9401
+   },
+   {
+    "aanzicht": "O",
+    "x": 0.8038,
+    "y": 0.2039,
+    "w": 0.1858,
+    "h": 0.5922,
+    "mesiaal": "links"
+   }
+  ],
+  "soort": "foto",
+  "spiegelbaar": true,
+  "antwoordBron": "dia",
+  "bron": "dia H5 72 (p36, DEFINITIEVE MOLAREN); Woelfel-foto, label in de ingebedde afbeelding: Tooth 15 (universeel) = 27",
+  "moeilijkheid": 2
+ },
+ {
+  "id": "b-h5-072-v",
+  "bestand": "beeld/h5_d72_v.jpg",
+  "breedte": 503,
+  "hoogte": 900,
+  "tand": "t17",
+  "fdi": 27,
+  "aanzichten": [
+   "V"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "V",
+    "x": 0.0553,
+    "y": 0.0311,
+    "w": 0.8887,
+    "h": 0.9378,
+    "mesiaal": "links"
+   }
+  ],
+  "soort": "foto",
+  "spiegelbaar": true,
+  "antwoordBron": "dia",
+  "bron": "dia H5 72 (p36, DEFINITIEVE MOLAREN); Woelfel-foto, label in de ingebedde afbeelding: Tooth 15 (universeel) = 27",
+  "moeilijkheid": 3
+ },
+ {
+  "id": "b-h5-072-o",
+  "bestand": "beeld/h5_d72_o.jpg",
+  "breedte": 532,
+  "hoogte": 606,
+  "tand": "t17",
+  "fdi": 27,
+  "aanzichten": [
+   "O"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "O",
+    "x": 0.0526,
+    "y": 0.0462,
+    "w": 0.8947,
+    "h": 0.9076,
+    "mesiaal": "links"
+   }
+  ],
+  "soort": "foto",
+  "spiegelbaar": true,
+  "antwoordBron": "dia",
+  "bron": "dia H5 72 (p36, DEFINITIEVE MOLAREN); Woelfel-foto, label in de ingebedde afbeelding: Tooth 15 (universeel) = 27",
+  "moeilijkheid": 3
+ },
+ {
+  "id": "b-h5-074-set",
+  "bestand": "beeld/h5_d74_set.jpg",
+  "breedte": 1200,
+  "hoogte": 440,
+  "tand": "t46",
+  "fdi": 36,
+  "aanzichten": [
+   "V",
+   "L",
+   "M",
+   "D",
+   "O"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "V",
+    "x": 0.011,
+    "y": 0.0295,
+    "w": 0.1933,
+    "h": 0.9409,
+    "mesiaal": "links"
+   },
+   {
+    "aanzicht": "L",
+    "x": 0.2153,
+    "y": 0.0341,
+    "w": 0.1875,
+    "h": 0.9318,
+    "mesiaal": "rechts"
+   },
+   {
+    "aanzicht": "M",
+    "x": 0.4138,
+    "y": 0.0375,
+    "w": 0.1825,
+    "h": 0.925
+   },
+   {
+    "aanzicht": "D",
+    "x": 0.6073,
+    "y": 0.0364,
+    "w": 0.1775,
+    "h": 0.9273
+   },
+   {
+    "aanzicht": "O",
+    "x": 0.7957,
+    "y": 0.2545,
+    "w": 0.1933,
+    "h": 0.4909,
+    "mesiaal": "rechts"
+   }
+  ],
+  "soort": "foto",
+  "spiegelbaar": true,
+  "antwoordBron": "dia",
+  "bron": "dia H5 74 (p37, DEFINITIEVE MOLAREN); Woelfel-foto, label in de ingebedde afbeelding: Tooth 19 (universeel) = 36",
+  "moeilijkheid": 2
+ },
+ {
+  "id": "b-h5-074-v",
+  "bestand": "beeld/h5_d74_v.jpg",
+  "breedte": 527,
+  "hoogte": 900,
+  "tand": "t46",
+  "fdi": 36,
+  "aanzichten": [
+   "V"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "V",
+    "x": 0.0511,
+    "y": 0.03,
+    "w": 0.8975,
+    "h": 0.94,
+    "mesiaal": "links"
+   }
+  ],
+  "soort": "foto",
+  "spiegelbaar": true,
+  "antwoordBron": "dia",
+  "bron": "dia H5 74 (p37, DEFINITIEVE MOLAREN); Woelfel-foto, label in de ingebedde afbeelding: Tooth 19 (universeel) = 36",
+  "moeilijkheid": 3
+ },
+ {
+  "id": "b-h5-074-o",
+  "bestand": "beeld/h5_d74_o.jpg",
+  "breedte": 550,
+  "hoogte": 514,
+  "tand": "t46",
+  "fdi": 36,
+  "aanzichten": [
+   "O"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "O",
+    "x": 0.0509,
+    "y": 0.0545,
+    "w": 0.8982,
+    "h": 0.8911,
+    "mesiaal": "rechts"
+   }
+  ],
+  "soort": "foto",
+  "spiegelbaar": true,
+  "antwoordBron": "dia",
+  "bron": "dia H5 74 (p37, DEFINITIEVE MOLAREN); Woelfel-foto, label in de ingebedde afbeelding: Tooth 19 (universeel) = 36",
+  "moeilijkheid": 3
+ },
+ {
+  "id": "b-h5-075-set",
+  "bestand": "beeld/h5_d75_set.jpg",
+  "breedte": 1200,
+  "hoogte": 440,
+  "tand": "t47",
+  "fdi": 37,
+  "aanzichten": [
+   "V",
+   "L",
+   "M",
+   "D",
+   "O"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "V",
+    "x": 0.0111,
+    "y": 0.0341,
+    "w": 0.1908,
+    "h": 0.9318,
+    "mesiaal": "links"
+   },
+   {
+    "aanzicht": "L",
+    "x": 0.213,
+    "y": 0.0364,
+    "w": 0.1917,
+    "h": 0.9273,
+    "mesiaal": "rechts"
+   },
+   {
+    "aanzicht": "M",
+    "x": 0.4157,
+    "y": 0.0307,
+    "w": 0.1783,
+    "h": 0.9386
+   },
+   {
+    "aanzicht": "D",
+    "x": 0.6051,
+    "y": 0.0307,
+    "w": 0.1733,
+    "h": 0.9386
+   },
+   {
+    "aanzicht": "O",
+    "x": 0.7895,
+    "y": 0.2523,
+    "w": 0.1992,
+    "h": 0.4955,
+    "mesiaal": "rechts"
+   }
+  ],
+  "soort": "foto",
+  "spiegelbaar": true,
+  "antwoordBron": "dia",
+  "bron": "dia H5 75 (p38, DEFINITIEVE MOLAREN); Woelfel-foto, label in de ingebedde afbeelding: Tooth 18 (universeel) = 37",
+  "moeilijkheid": 2
+ },
+ {
+  "id": "b-h5-075-v",
+  "bestand": "beeld/h5_d75_v.jpg",
+  "breedte": 527,
+  "hoogte": 900,
+  "tand": "t47",
+  "fdi": 37,
+  "aanzichten": [
+   "V"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "V",
+    "x": 0.0519,
+    "y": 0.0306,
+    "w": 0.8956,
+    "h": 0.9389,
+    "mesiaal": "links"
+   }
+  ],
+  "soort": "foto",
+  "spiegelbaar": true,
+  "antwoordBron": "dia",
+  "bron": "dia H5 75 (p38, DEFINITIEVE MOLAREN); Woelfel-foto, label in de ingebedde afbeelding: Tooth 18 (universeel) = 37",
+  "moeilijkheid": 3
+ },
+ {
+  "id": "b-h5-075-o",
+  "bestand": "beeld/h5_d75_o.jpg",
+  "breedte": 560,
+  "hoogte": 516,
+  "tand": "t47",
+  "fdi": 37,
+  "aanzichten": [
+   "O"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "O",
+    "x": 0.05,
+    "y": 0.0543,
+    "w": 0.9,
+    "h": 0.8915,
+    "mesiaal": "rechts"
+   }
+  ],
+  "soort": "foto",
+  "spiegelbaar": true,
+  "antwoordBron": "dia",
+  "bron": "dia H5 75 (p38, DEFINITIEVE MOLAREN); Woelfel-foto, label in de ingebedde afbeelding: Tooth 18 (universeel) = 37",
+  "moeilijkheid": 3
+ },
+ {
+  "id": "b-h2-077-set",
+  "bestand": "beeld/h2_d77_set.jpg",
+  "breedte": 1200,
+  "hoogte": 565,
+  "tand": "t11",
+  "fdi": 11,
+  "aanzichten": [
+   "V",
+   "L",
+   "M",
+   "D",
+   "O"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "V",
+    "x": 0.0137,
+    "y": 0.0292,
+    "w": 0.17,
+    "h": 0.9416
+   },
+   {
+    "aanzicht": "L",
+    "x": 0.1973,
+    "y": 0.0301,
+    "w": 0.1758,
+    "h": 0.9398
+   },
+   {
+    "aanzicht": "M",
+    "x": 0.3868,
+    "y": 0.0292,
+    "w": 0.1442,
+    "h": 0.9416
+   },
+   {
+    "aanzicht": "D",
+    "x": 0.5447,
+    "y": 0.0292,
+    "w": 0.1575,
+    "h": 0.9416
+   },
+   {
+    "aanzicht": "O",
+    "x": 0.7159,
+    "y": 0.2761,
+    "w": 0.2708,
+    "h": 0.4478
+   }
+  ],
+  "soort": "foto",
+  "spiegelbaar": true,
+  "antwoordBron": "zelf",
+  "uitleg": "Bovensnijtand: (1) de kroon staat onderaan, de wortel bovenaan zoals bij boventanden en de wortel is kegelvormig en rond; (2) de kroon is breed tegenover haar lengte (ongeveer 8/10) met bijna rechte hoeken aan de snijrand, typisch voor de centrale en niet voor de smallere, afgeronde laterale; (3) palatinaal duidelijk cingulum en marginale kammen, proximaal de driehoekige snijtandvorm. Kant (11 of 21) niet zeker.",
+  "bron": "dia H2 77 (p39, DEFINITIEVE SNIJTANDEN); eigen foto's van een getrokken tand, P = L-aanzicht",
+  "moeilijkheid": 2,
+  "teControleren": true
+ },
+ {
+  "id": "b-h2-079-set",
+  "bestand": "beeld/h2_d79_set.jpg",
+  "breedte": 1200,
+  "hoogte": 468,
+  "tand": "t12",
+  "fdi": 12,
+  "aanzichten": [
+   "V",
+   "L",
+   "M",
+   "D",
+   "O"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "V",
+    "x": 0.0123,
+    "y": 0.031,
+    "w": 0.1742,
+    "h": 0.938
+   },
+   {
+    "aanzicht": "L",
+    "x": 0.1988,
+    "y": 0.031,
+    "w": 0.1567,
+    "h": 0.938
+   },
+   {
+    "aanzicht": "M",
+    "x": 0.3677,
+    "y": 0.0321,
+    "w": 0.1475,
+    "h": 0.9359
+   },
+   {
+    "aanzicht": "D",
+    "x": 0.5275,
+    "y": 0.0321,
+    "w": 0.1817,
+    "h": 0.9359
+   },
+   {
+    "aanzicht": "O",
+    "x": 0.7215,
+    "y": 0.2147,
+    "w": 0.2667,
+    "h": 0.5705
+   }
+  ],
+  "soort": "foto",
+  "spiegelbaar": true,
+  "antwoordBron": "zelf",
+  "uitleg": "Laterale bovensnijtand: (1) kroon onderaan, smalle kroon met afgeronde hoeken aan de snijrand; (2) palatinaal een diepe linguale put/groeve aan het cingulum (donkere lijn), typisch voor 12/22; (3) incisaal een eerder ronde, kleine omtrek. Kant (12 of 22) niet zeker.",
+  "bron": "dia H2 79 (p40, DEFINITIEVE SNIJTANDEN); eigen foto's van een getrokken tand, P = L-aanzicht",
+  "moeilijkheid": 2,
+  "teControleren": true
+ },
+ {
+  "id": "b-h4-070-set",
+  "bestand": "beeld/h4_d70_set.jpg",
+  "breedte": 1200,
+  "hoogte": 566,
+  "tand": "t15",
+  "fdi": 15,
+  "aanzichten": [
+   "V",
+   "L",
+   "M",
+   "D",
+   "O"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "V",
+    "x": 0.0127,
+    "y": 0.0265,
+    "w": 0.1575,
+    "h": 0.947
+   },
+   {
+    "aanzicht": "L",
+    "x": 0.183,
+    "y": 0.0265,
+    "w": 0.15,
+    "h": 0.947
+   },
+   {
+    "aanzicht": "M",
+    "x": 0.3457,
+    "y": 0.0265,
+    "w": 0.21,
+    "h": 0.947
+   },
+   {
+    "aanzicht": "D",
+    "x": 0.5684,
+    "y": 0.0265,
+    "w": 0.2167,
+    "h": 0.947
+   },
+   {
+    "aanzicht": "O",
+    "x": 0.7978,
+    "y": 0.2606,
+    "w": 0.19,
+    "h": 0.4788
+   }
+  ],
+  "soort": "foto",
+  "spiegelbaar": true,
+  "antwoordBron": "dia",
+  "uitleg": "Tweede bovenpremolaar volgens de verborgen dia-tekst \"15\": (1) kroon onderaan (boventand) met twee knobbels (V en P) die ongeveer even hoog zijn in het proximale aanzicht; (2) occlusaal een ovale omtrek met korte centrale groeve; (3) let op: deze tand heeft twee wortelpunten, wat eerder bij 14 hoort, daarom te controleren.",
+  "bron": "dia H4 70 (p70, DEFINITIEVE PREMOLAREN); eigen foto's van een getrokken tand, P = L-aanzicht; in de dia staat de tekst \"15\" (niet zichtbaar op de foto)",
+  "moeilijkheid": 2,
+  "teControleren": true
+ },
+ {
+  "id": "b-h4-071-set",
+  "bestand": "beeld/h4_d71_set.jpg",
+  "breedte": 1200,
+  "hoogte": 482,
+  "tand": "t15",
+  "fdi": 15,
+  "aanzichten": [
+   "V",
+   "L",
+   "M",
+   "D",
+   "O"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "V",
+    "x": 0.0031,
+    "y": 0.0757,
+    "w": 0.1692,
+    "h": 0.8485
+   },
+   {
+    "aanzicht": "L",
+    "x": 0.1753,
+    "y": 0.0633,
+    "w": 0.1917,
+    "h": 0.8734
+   },
+   {
+    "aanzicht": "M",
+    "x": 0.37,
+    "y": 0.0726,
+    "w": 0.2142,
+    "h": 0.8548
+   },
+   {
+    "aanzicht": "D",
+    "x": 0.5873,
+    "y": 0.0073,
+    "w": 0.2383,
+    "h": 0.9855
+   },
+   {
+    "aanzicht": "O",
+    "x": 0.8286,
+    "y": 0.2272,
+    "w": 0.1683,
+    "h": 0.5456
+   }
+  ],
+  "soort": "foto",
+  "spiegelbaar": true,
+  "antwoordBron": "zelf",
+  "uitleg": "Tweede bovenpremolaar: (1) kroon onderaan (boventand) met één enkele, lange wortel; (2) proximaal twee knobbels (V en P) van bijna gelijke hoogte, bij 14 is de V-knobbel duidelijk hoger; (3) occlusaal een ovale, symmetrische omtrek met korte centrale groeve. Kant (15 of 25) niet zeker.",
+  "bron": "dia H4 71 (p71, DEFINITIEVE PREMOLAREN); eigen foto's van een getrokken tand, P = L-aanzicht",
+  "moeilijkheid": 2,
+  "teControleren": true
+ },
+ {
+  "id": "b-h4-072-set",
+  "bestand": "beeld/h4_d72_set.jpg",
+  "breedte": 1200,
+  "hoogte": 464,
+  "tand": "t14",
+  "fdi": 14,
+  "aanzichten": [
+   "V",
+   "L",
+   "M",
+   "D",
+   "O"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "V",
+    "x": 0.0133,
+    "y": 0.0345,
+    "w": 0.1458,
+    "h": 0.931
+   },
+   {
+    "aanzicht": "L",
+    "x": 0.1725,
+    "y": 0.0345,
+    "w": 0.1767,
+    "h": 0.931
+   },
+   {
+    "aanzicht": "M",
+    "x": 0.3625,
+    "y": 0.0345,
+    "w": 0.1792,
+    "h": 0.931
+   },
+   {
+    "aanzicht": "D",
+    "x": 0.5549,
+    "y": 0.0345,
+    "w": 0.2142,
+    "h": 0.931
+   },
+   {
+    "aanzicht": "O",
+    "x": 0.7824,
+    "y": 0.1358,
+    "w": 0.2042,
+    "h": 0.7284
+   }
+  ],
+  "soort": "foto",
+  "spiegelbaar": true,
+  "antwoordBron": "zelf",
+  "uitleg": "Eerste bovenpremolaar: (1) kroon onderaan (boventand) en in het mesiale en distale aanzicht twee gescheiden wortels (V en P); (2) de V-knobbel is duidelijk hoger dan de P-knobbel; (3) occlusaal een hoekige, zeshoekige omtrek met lange centrale groeve. Kant (14 of 24) niet zeker.",
+  "bron": "dia H4 72 (p72, DEFINITIEVE PREMOLAREN); eigen foto's van een getrokken tand, P = L-aanzicht",
+  "moeilijkheid": 2,
+  "teControleren": true
+ },
+ {
+  "id": "b-h4-072-o",
+  "bestand": "beeld/h4_d72_o.jpg",
+  "breedte": 486,
+  "hoogte": 648,
+  "tand": "t14",
+  "fdi": 14,
+  "aanzichten": [
+   "O"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "O",
+    "x": 0.0576,
+    "y": 0.0432,
+    "w": 0.8848,
+    "h": 0.9136
+   }
+  ],
+  "soort": "foto",
+  "spiegelbaar": true,
+  "antwoordBron": "zelf",
+  "uitleg": "Eerste bovenpremolaar: (1) kroon onderaan (boventand) en in het mesiale en distale aanzicht twee gescheiden wortels (V en P); (2) de V-knobbel is duidelijk hoger dan de P-knobbel; (3) occlusaal een hoekige, zeshoekige omtrek met lange centrale groeve. Kant (14 of 24) niet zeker.",
+  "bron": "dia H4 72 (p72, DEFINITIEVE PREMOLAREN); eigen foto's van een getrokken tand, P = L-aanzicht",
+  "moeilijkheid": 3,
+  "teControleren": true
+ },
+ {
+  "id": "b-h4-075-set",
+  "bestand": "beeld/h4_d75_set.jpg",
+  "breedte": 1200,
+  "hoogte": 452,
+  "tand": "t45",
+  "fdi": 45,
+  "aanzichten": [
+   "V",
+   "L",
+   "M",
+   "D",
+   "O"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "V",
+    "x": 0.013,
+    "y": 0.0354,
+    "w": 0.1492,
+    "h": 0.9292
+   },
+   {
+    "aanzicht": "L",
+    "x": 0.1751,
+    "y": 0.0354,
+    "w": 0.1833,
+    "h": 0.9292
+   },
+   {
+    "aanzicht": "M",
+    "x": 0.3714,
+    "y": 0.0354,
+    "w": 0.1783,
+    "h": 0.9292
+   },
+   {
+    "aanzicht": "D",
+    "x": 0.5627,
+    "y": 0.0354,
+    "w": 0.1883,
+    "h": 0.9292
+   },
+   {
+    "aanzicht": "O",
+    "x": 0.764,
+    "y": 0.1637,
+    "w": 0.2233,
+    "h": 0.6726
+   }
+  ],
+  "soort": "foto",
+  "spiegelbaar": true,
+  "antwoordBron": "zelf",
+  "uitleg": "Tweede onderpremolaar: (1) kroon bovenaan (ondertand) met één wortel; (2) occlusaal drie knobbels (één V en twee L) met een Y-vormig groevenpatroon, typisch voor 45/35 (driecuspidaal type); (3) de linguale knobbels zijn goed ontwikkeld en bijna even hoog als de V-knobbel, anders dan bij 44. Kant (45 of 35) niet zeker.",
+  "bron": "dia H4 75 (p75, DEFINITIEVE PREMOLAREN); eigen foto's van een getrokken tand, P = L-aanzicht",
+  "moeilijkheid": 2,
+  "teControleren": true
+ },
+ {
+  "id": "b-h4-075-o",
+  "bestand": "beeld/h4_d75_o.jpg",
+  "breedte": 538,
+  "hoogte": 602,
+  "tand": "t45",
+  "fdi": 45,
+  "aanzichten": [
+   "O"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "O",
+    "x": 0.052,
+    "y": 0.0465,
+    "w": 0.8959,
+    "h": 0.907
+   }
+  ],
+  "soort": "foto",
+  "spiegelbaar": true,
+  "antwoordBron": "zelf",
+  "uitleg": "Tweede onderpremolaar: (1) kroon bovenaan (ondertand) met één wortel; (2) occlusaal drie knobbels (één V en twee L) met een Y-vormig groevenpatroon, typisch voor 45/35 (driecuspidaal type); (3) de linguale knobbels zijn goed ontwikkeld en bijna even hoog als de V-knobbel, anders dan bij 44. Kant (45 of 35) niet zeker.",
+  "bron": "dia H4 75 (p75, DEFINITIEVE PREMOLAREN); eigen foto's van een getrokken tand, P = L-aanzicht",
+  "moeilijkheid": 3,
+  "teControleren": true
+ },
+ {
+  "id": "b-h5-079-set",
+  "bestand": "beeld/h5_d79_set.jpg",
+  "breedte": 1200,
+  "hoogte": 369,
+  "tand": "t47",
+  "fdi": 47,
+  "aanzichten": [
+   "V",
+   "L",
+   "M",
+   "D",
+   "O"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "V",
+    "x": 0.0106,
+    "y": 0.0339,
+    "w": 0.1708,
+    "h": 0.9322
+   },
+   {
+    "aanzicht": "L",
+    "x": 0.192,
+    "y": 0.0339,
+    "w": 0.1625,
+    "h": 0.9322
+   },
+   {
+    "aanzicht": "M",
+    "x": 0.3652,
+    "y": 0.0339,
+    "w": 0.1625,
+    "h": 0.9322
+   },
+   {
+    "aanzicht": "D",
+    "x": 0.5383,
+    "y": 0.0339,
+    "w": 0.1825,
+    "h": 0.9322
+   },
+   {
+    "aanzicht": "O",
+    "x": 0.7314,
+    "y": 0.1748,
+    "w": 0.2592,
+    "h": 0.6504
+   }
+  ],
+  "soort": "foto",
+  "spiegelbaar": true,
+  "antwoordBron": "zelf",
+  "uitleg": "Tweede ondermolaar: (1) kroon bovenaan (ondertand) met twee wortels (M en D) die dicht bij elkaar staan; (2) occlusaal vier knobbels met een kruisvormig (+) groevenpatroon en rechthoekige omtrek, zonder distale knobbel; (3) vestibulair maar één V-groeve (twee V-knobbels), de 46 heeft er drie. Kant (47 of 37) niet zeker.",
+  "bron": "dia H5 79 (p40, DEFINITIEVE MOLAREN); eigen foto's van een getrokken tand, P = L-aanzicht",
+  "moeilijkheid": 2,
+  "teControleren": true
+ },
+ {
+  "id": "b-h5-079-o",
+  "bestand": "beeld/h5_d79_o.jpg",
+  "breedte": 740,
+  "hoogte": 584,
+  "tand": "t47",
+  "fdi": 47,
+  "aanzichten": [
+   "O"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "O",
+    "x": 0.0378,
+    "y": 0.0479,
+    "w": 0.9243,
+    "h": 0.9041
+   }
+  ],
+  "soort": "foto",
+  "spiegelbaar": true,
+  "antwoordBron": "zelf",
+  "uitleg": "Tweede ondermolaar: (1) kroon bovenaan (ondertand) met twee wortels (M en D) die dicht bij elkaar staan; (2) occlusaal vier knobbels met een kruisvormig (+) groevenpatroon en rechthoekige omtrek, zonder distale knobbel; (3) vestibulair maar één V-groeve (twee V-knobbels), de 46 heeft er drie. Kant (47 of 37) niet zeker.",
+  "bron": "dia H5 79 (p40, DEFINITIEVE MOLAREN); eigen foto's van een getrokken tand, P = L-aanzicht",
+  "moeilijkheid": 3,
+  "teControleren": true
+ },
+ {
+  "id": "b-h6-025-55",
+  "bestand": "beeld/h6_p25_fac_55.jpg",
+  "breedte": 394,
+  "hoogte": 648,
+  "tand": "t55",
+  "fdi": 55,
+  "aanzichten": [
+   "V"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "V",
+    "x": 0.0711,
+    "y": 0.0432,
+    "w": 0.8579,
+    "h": 0.9136,
+    "mesiaal": "rechts"
+   }
+  ],
+  "soort": "foto",
+  "spiegelbaar": true,
+  "antwoordBron": "dia",
+  "bron": "dia H6 p25 (MELK-EN WISSELGEBIT), figuur 'PRIMARY DENTITION (facial)' uit Woelfel (Lippincott): rij en volgorde in de helft 'RIGHTS' geven 55; losgesneden uit de reeks",
+  "moeilijkheid": 3
+ },
+ {
+  "id": "b-h6-025-54",
+  "bestand": "beeld/h6_p25_fac_54.jpg",
+  "breedte": 412,
+  "hoogte": 664,
+  "tand": "t54",
+  "fdi": 54,
+  "aanzichten": [
+   "V"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "V",
+    "x": 0.068,
+    "y": 0.0422,
+    "w": 0.8641,
+    "h": 0.9157,
+    "mesiaal": "rechts"
+   }
+  ],
+  "soort": "foto",
+  "spiegelbaar": true,
+  "antwoordBron": "dia",
+  "bron": "dia H6 p25 (MELK-EN WISSELGEBIT), figuur 'PRIMARY DENTITION (facial)' uit Woelfel (Lippincott): rij en volgorde in de helft 'RIGHTS' geven 54; losgesneden uit de reeks",
+  "moeilijkheid": 3
+ },
+ {
+  "id": "b-h6-025-53",
+  "bestand": "beeld/h6_p25_fac_53.jpg",
+  "breedte": 260,
+  "hoogte": 754,
+  "tand": "t53",
+  "fdi": 53,
+  "aanzichten": [
+   "V"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "V",
+    "x": 0.1077,
+    "y": 0.0371,
+    "w": 0.7846,
+    "h": 0.9257,
+    "mesiaal": "rechts"
+   }
+  ],
+  "soort": "foto",
+  "spiegelbaar": true,
+  "antwoordBron": "dia",
+  "bron": "dia H6 p25 (MELK-EN WISSELGEBIT), figuur 'PRIMARY DENTITION (facial)' uit Woelfel (Lippincott): rij en volgorde in de helft 'RIGHTS' geven 53; losgesneden uit de reeks",
+  "moeilijkheid": 3
+ },
+ {
+  "id": "b-h6-025-52",
+  "bestand": "beeld/h6_p25_fac_52.jpg",
+  "breedte": 244,
+  "hoogte": 622,
+  "tand": "t52",
+  "fdi": 52,
+  "aanzichten": [
+   "V"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "V",
+    "x": 0.1148,
+    "y": 0.045,
+    "w": 0.7705,
+    "h": 0.91,
+    "mesiaal": "rechts"
+   }
+  ],
+  "soort": "foto",
+  "spiegelbaar": true,
+  "antwoordBron": "dia",
+  "bron": "dia H6 p25 (MELK-EN WISSELGEBIT), figuur 'PRIMARY DENTITION (facial)' uit Woelfel (Lippincott): rij en volgorde in de helft 'RIGHTS' geven 52; losgesneden uit de reeks",
+  "moeilijkheid": 3
+ },
+ {
+  "id": "b-h6-025-51",
+  "bestand": "beeld/h6_p25_fac_51.jpg",
+  "breedte": 268,
+  "hoogte": 656,
+  "tand": "t51",
+  "fdi": 51,
+  "aanzichten": [
+   "V"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "V",
+    "x": 0.1045,
+    "y": 0.0427,
+    "w": 0.791,
+    "h": 0.9146,
+    "mesiaal": "rechts"
+   }
+  ],
+  "soort": "foto",
+  "spiegelbaar": true,
+  "antwoordBron": "dia",
+  "bron": "dia H6 p25 (MELK-EN WISSELGEBIT), figuur 'PRIMARY DENTITION (facial)' uit Woelfel (Lippincott): rij en volgorde in de helft 'RIGHTS' geven 51; losgesneden uit de reeks",
+  "moeilijkheid": 3
+ },
+ {
+  "id": "b-h6-025-85",
+  "bestand": "beeld/h6_p25_fac_85.jpg",
+  "breedte": 410,
+  "hoogte": 648,
+  "tand": "t85",
+  "fdi": 85,
+  "aanzichten": [
+   "V"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "V",
+    "x": 0.0683,
+    "y": 0.0432,
+    "w": 0.8634,
+    "h": 0.9136,
+    "mesiaal": "rechts"
+   }
+  ],
+  "soort": "foto",
+  "spiegelbaar": true,
+  "antwoordBron": "dia",
+  "bron": "dia H6 p25 (MELK-EN WISSELGEBIT), figuur 'PRIMARY DENTITION (facial)' uit Woelfel (Lippincott): rij en volgorde in de helft 'RIGHTS' geven 85; losgesneden uit de reeks",
+  "moeilijkheid": 3
+ },
+ {
+  "id": "b-h6-025-84",
+  "bestand": "beeld/h6_p25_fac_84.jpg",
+  "breedte": 410,
+  "hoogte": 648,
+  "tand": "t84",
+  "fdi": 84,
+  "aanzichten": [
+   "V"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "V",
+    "x": 0.0683,
+    "y": 0.0432,
+    "w": 0.8634,
+    "h": 0.9136,
+    "mesiaal": "rechts"
+   }
+  ],
+  "soort": "foto",
+  "spiegelbaar": true,
+  "antwoordBron": "dia",
+  "bron": "dia H6 p25 (MELK-EN WISSELGEBIT), figuur 'PRIMARY DENTITION (facial)' uit Woelfel (Lippincott): rij en volgorde in de helft 'RIGHTS' geven 84; losgesneden uit de reeks",
+  "moeilijkheid": 3
+ },
+ {
+  "id": "b-h6-025-83",
+  "bestand": "beeld/h6_p25_fac_83.jpg",
+  "breedte": 246,
+  "hoogte": 698,
+  "tand": "t83",
+  "fdi": 83,
+  "aanzichten": [
+   "V"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "V",
+    "x": 0.1138,
+    "y": 0.0401,
+    "w": 0.7724,
+    "h": 0.9198,
+    "mesiaal": "rechts"
+   }
+  ],
+  "soort": "foto",
+  "spiegelbaar": true,
+  "antwoordBron": "dia",
+  "bron": "dia H6 p25 (MELK-EN WISSELGEBIT), figuur 'PRIMARY DENTITION (facial)' uit Woelfel (Lippincott): rij en volgorde in de helft 'RIGHTS' geven 83; losgesneden uit de reeks",
+  "moeilijkheid": 3
+ },
+ {
+  "id": "b-h6-025-82",
+  "bestand": "beeld/h6_p25_fac_82.jpg",
+  "breedte": 208,
+  "hoogte": 630,
+  "tand": "t82",
+  "fdi": 82,
+  "aanzichten": [
+   "V"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "V",
+    "x": 0.1346,
+    "y": 0.0444,
+    "w": 0.7308,
+    "h": 0.9111,
+    "mesiaal": "rechts"
+   }
+  ],
+  "soort": "foto",
+  "spiegelbaar": true,
+  "antwoordBron": "dia",
+  "bron": "dia H6 p25 (MELK-EN WISSELGEBIT), figuur 'PRIMARY DENTITION (facial)' uit Woelfel (Lippincott): rij en volgorde in de helft 'RIGHTS' geven 82; losgesneden uit de reeks",
+  "moeilijkheid": 3
+ },
+ {
+  "id": "b-h6-025-81",
+  "bestand": "beeld/h6_p25_fac_81.jpg",
+  "breedte": 188,
+  "hoogte": 630,
+  "tand": "t81",
+  "fdi": 81,
+  "aanzichten": [
+   "V"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "V",
+    "x": 0.1489,
+    "y": 0.0444,
+    "w": 0.7021,
+    "h": 0.9111,
+    "mesiaal": "rechts"
+   }
+  ],
+  "soort": "foto",
+  "spiegelbaar": true,
+  "antwoordBron": "dia",
+  "bron": "dia H6 p25 (MELK-EN WISSELGEBIT), figuur 'PRIMARY DENTITION (facial)' uit Woelfel (Lippincott): rij en volgorde in de helft 'RIGHTS' geven 81; losgesneden uit de reeks",
+  "moeilijkheid": 3
+ },
+ {
+  "id": "b-h6-035-65",
+  "bestand": "beeld/h6_p35_lin_65.jpg",
+  "breedte": 410,
+  "hoogte": 740,
+  "tand": "t55",
+  "fdi": 65,
+  "aanzichten": [
+   "L"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "L",
+    "x": 0.0683,
+    "y": 0.0378,
+    "w": 0.8634,
+    "h": 0.9243,
+    "mesiaal": "rechts"
+   }
+  ],
+  "soort": "foto",
+  "spiegelbaar": true,
+  "antwoordBron": "dia",
+  "bron": "dia H6 p35 (MELK-EN WISSELGEBIT), figuur 'PRIMARY DENTITION (lingual)' uit Woelfel (Lippincott): rij en volgorde in de helft 'LEFTS' geven 65; losgesneden uit de reeks",
+  "moeilijkheid": 3
+ },
+ {
+  "id": "b-h6-035-64",
+  "bestand": "beeld/h6_p35_lin_64.jpg",
+  "breedte": 360,
+  "hoogte": 704,
+  "tand": "t54",
+  "fdi": 64,
+  "aanzichten": [
+   "L"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "L",
+    "x": 0.0778,
+    "y": 0.0398,
+    "w": 0.8444,
+    "h": 0.9205,
+    "mesiaal": "rechts"
+   }
+  ],
+  "soort": "foto",
+  "spiegelbaar": true,
+  "antwoordBron": "dia",
+  "bron": "dia H6 p35 (MELK-EN WISSELGEBIT), figuur 'PRIMARY DENTITION (lingual)' uit Woelfel (Lippincott): rij en volgorde in de helft 'LEFTS' geven 64; losgesneden uit de reeks",
+  "moeilijkheid": 3
+ },
+ {
+  "id": "b-h6-035-63",
+  "bestand": "beeld/h6_p35_lin_63.jpg",
+  "breedte": 302,
+  "hoogte": 704,
+  "tand": "t53",
+  "fdi": 63,
+  "aanzichten": [
+   "L"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "L",
+    "x": 0.0927,
+    "y": 0.0398,
+    "w": 0.8146,
+    "h": 0.9205,
+    "mesiaal": "rechts"
+   }
+  ],
+  "soort": "foto",
+  "spiegelbaar": true,
+  "antwoordBron": "dia",
+  "bron": "dia H6 p35 (MELK-EN WISSELGEBIT), figuur 'PRIMARY DENTITION (lingual)' uit Woelfel (Lippincott): rij en volgorde in de helft 'LEFTS' geven 63; losgesneden uit de reeks",
+  "moeilijkheid": 3
+ },
+ {
+  "id": "b-h6-035-62",
+  "bestand": "beeld/h6_p35_lin_62.jpg",
+  "breedte": 246,
+  "hoogte": 704,
+  "tand": "t52",
+  "fdi": 62,
+  "aanzichten": [
+   "L"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "L",
+    "x": 0.1138,
+    "y": 0.0398,
+    "w": 0.7724,
+    "h": 0.9205,
+    "mesiaal": "rechts"
+   }
+  ],
+  "soort": "foto",
+  "spiegelbaar": true,
+  "antwoordBron": "dia",
+  "bron": "dia H6 p35 (MELK-EN WISSELGEBIT), figuur 'PRIMARY DENTITION (lingual)' uit Woelfel (Lippincott): rij en volgorde in de helft 'LEFTS' geven 62; losgesneden uit de reeks",
+  "moeilijkheid": 3
+ },
+ {
+  "id": "b-h6-035-61",
+  "bestand": "beeld/h6_p35_lin_61.jpg",
+  "breedte": 288,
+  "hoogte": 704,
+  "tand": "t51",
+  "fdi": 61,
+  "aanzichten": [
+   "L"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "L",
+    "x": 0.0972,
+    "y": 0.0398,
+    "w": 0.8056,
+    "h": 0.9205,
+    "mesiaal": "rechts"
+   }
+  ],
+  "soort": "foto",
+  "spiegelbaar": true,
+  "antwoordBron": "dia",
+  "bron": "dia H6 p35 (MELK-EN WISSELGEBIT), figuur 'PRIMARY DENTITION (lingual)' uit Woelfel (Lippincott): rij en volgorde in de helft 'LEFTS' geven 61; losgesneden uit de reeks",
+  "moeilijkheid": 3
+ },
+ {
+  "id": "b-h6-035-51",
+  "bestand": "beeld/h6_p35_lin_51.jpg",
+  "breedte": 300,
+  "hoogte": 704,
+  "tand": "t51",
+  "fdi": 51,
+  "aanzichten": [
+   "L"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "L",
+    "x": 0.0933,
+    "y": 0.0398,
+    "w": 0.8133,
+    "h": 0.9205,
+    "mesiaal": "links"
+   }
+  ],
+  "soort": "foto",
+  "spiegelbaar": true,
+  "antwoordBron": "dia",
+  "bron": "dia H6 p35 (MELK-EN WISSELGEBIT), figuur 'PRIMARY DENTITION (lingual)' uit Woelfel (Lippincott): rij en volgorde in de helft 'RIGHTS' geven 51; losgesneden uit de reeks",
+  "moeilijkheid": 3
+ },
+ {
+  "id": "b-h6-035-52",
+  "bestand": "beeld/h6_p35_lin_52.jpg",
+  "breedte": 240,
+  "hoogte": 740,
+  "tand": "t52",
+  "fdi": 52,
+  "aanzichten": [
+   "L"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "L",
+    "x": 0.1167,
+    "y": 0.0378,
+    "w": 0.7667,
+    "h": 0.9243,
+    "mesiaal": "links"
+   }
+  ],
+  "soort": "foto",
+  "spiegelbaar": true,
+  "antwoordBron": "dia",
+  "bron": "dia H6 p35 (MELK-EN WISSELGEBIT), figuur 'PRIMARY DENTITION (lingual)' uit Woelfel (Lippincott): rij en volgorde in de helft 'RIGHTS' geven 52; losgesneden uit de reeks",
+  "moeilijkheid": 3
+ },
+ {
+  "id": "b-h6-035-53",
+  "bestand": "beeld/h6_p35_lin_53.jpg",
+  "breedte": 284,
+  "hoogte": 790,
+  "tand": "t53",
+  "fdi": 53,
+  "aanzichten": [
+   "L"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "L",
+    "x": 0.0986,
+    "y": 0.0354,
+    "w": 0.8028,
+    "h": 0.9291,
+    "mesiaal": "links"
+   }
+  ],
+  "soort": "foto",
+  "spiegelbaar": true,
+  "antwoordBron": "dia",
+  "bron": "dia H6 p35 (MELK-EN WISSELGEBIT), figuur 'PRIMARY DENTITION (lingual)' uit Woelfel (Lippincott): rij en volgorde in de helft 'RIGHTS' geven 53; losgesneden uit de reeks",
+  "moeilijkheid": 3
+ },
+ {
+  "id": "b-h6-035-54",
+  "bestand": "beeld/h6_p35_lin_54.jpg",
+  "breedte": 392,
+  "hoogte": 704,
+  "tand": "t54",
+  "fdi": 54,
+  "aanzichten": [
+   "L"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "L",
+    "x": 0.0714,
+    "y": 0.0398,
+    "w": 0.8571,
+    "h": 0.9205,
+    "mesiaal": "links"
+   }
+  ],
+  "soort": "foto",
+  "spiegelbaar": true,
+  "antwoordBron": "dia",
+  "bron": "dia H6 p35 (MELK-EN WISSELGEBIT), figuur 'PRIMARY DENTITION (lingual)' uit Woelfel (Lippincott): rij en volgorde in de helft 'RIGHTS' geven 54; losgesneden uit de reeks",
+  "moeilijkheid": 3
+ },
+ {
+  "id": "b-h6-035-55",
+  "bestand": "beeld/h6_p35_lin_55.jpg",
+  "breedte": 374,
+  "hoogte": 704,
+  "tand": "t55",
+  "fdi": 55,
+  "aanzichten": [
+   "L"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "L",
+    "x": 0.0749,
+    "y": 0.0398,
+    "w": 0.8503,
+    "h": 0.9205,
+    "mesiaal": "links"
+   }
+  ],
+  "soort": "foto",
+  "spiegelbaar": true,
+  "antwoordBron": "dia",
+  "bron": "dia H6 p35 (MELK-EN WISSELGEBIT), figuur 'PRIMARY DENTITION (lingual)' uit Woelfel (Lippincott): rij en volgorde in de helft 'RIGHTS' geven 55; losgesneden uit de reeks",
+  "moeilijkheid": 3
+ },
+ {
+  "id": "b-h6-035-75",
+  "bestand": "beeld/h6_p35_lin_75.jpg",
+  "breedte": 428,
+  "hoogte": 696,
+  "tand": "t85",
+  "fdi": 75,
+  "aanzichten": [
+   "L"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "L",
+    "x": 0.0654,
+    "y": 0.0402,
+    "w": 0.8692,
+    "h": 0.9195,
+    "mesiaal": "rechts"
+   }
+  ],
+  "soort": "foto",
+  "spiegelbaar": true,
+  "antwoordBron": "dia",
+  "bron": "dia H6 p35 (MELK-EN WISSELGEBIT), figuur 'PRIMARY DENTITION (lingual)' uit Woelfel (Lippincott): rij en volgorde in de helft 'LEFTS' geven 75; losgesneden uit de reeks",
+  "moeilijkheid": 3
+ },
+ {
+  "id": "b-h6-035-74",
+  "bestand": "beeld/h6_p35_lin_74.jpg",
+  "breedte": 396,
+  "hoogte": 696,
+  "tand": "t84",
+  "fdi": 74,
+  "aanzichten": [
+   "L"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "L",
+    "x": 0.0707,
+    "y": 0.0402,
+    "w": 0.8586,
+    "h": 0.9195,
+    "mesiaal": "rechts"
+   }
+  ],
+  "soort": "foto",
+  "spiegelbaar": true,
+  "antwoordBron": "dia",
+  "bron": "dia H6 p35 (MELK-EN WISSELGEBIT), figuur 'PRIMARY DENTITION (lingual)' uit Woelfel (Lippincott): rij en volgorde in de helft 'LEFTS' geven 74; losgesneden uit de reeks",
+  "moeilijkheid": 3
+ },
+ {
+  "id": "b-h6-035-73",
+  "bestand": "beeld/h6_p35_lin_73.jpg",
+  "breedte": 256,
+  "hoogte": 696,
+  "tand": "t83",
+  "fdi": 73,
+  "aanzichten": [
+   "L"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "L",
+    "x": 0.1094,
+    "y": 0.0402,
+    "w": 0.7812,
+    "h": 0.9195,
+    "mesiaal": "rechts"
+   }
+  ],
+  "soort": "foto",
+  "spiegelbaar": true,
+  "antwoordBron": "dia",
+  "bron": "dia H6 p35 (MELK-EN WISSELGEBIT), figuur 'PRIMARY DENTITION (lingual)' uit Woelfel (Lippincott): rij en volgorde in de helft 'LEFTS' geven 73; losgesneden uit de reeks",
+  "moeilijkheid": 3
+ },
+ {
+  "id": "b-h6-035-72",
+  "bestand": "beeld/h6_p35_lin_72.jpg",
+  "breedte": 214,
+  "hoogte": 696,
+  "tand": "t82",
+  "fdi": 72,
+  "aanzichten": [
+   "L"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "L",
+    "x": 0.1308,
+    "y": 0.0402,
+    "w": 0.7383,
+    "h": 0.9195,
+    "mesiaal": "rechts"
+   }
+  ],
+  "soort": "foto",
+  "spiegelbaar": true,
+  "antwoordBron": "dia",
+  "bron": "dia H6 p35 (MELK-EN WISSELGEBIT), figuur 'PRIMARY DENTITION (lingual)' uit Woelfel (Lippincott): rij en volgorde in de helft 'LEFTS' geven 72; losgesneden uit de reeks",
+  "moeilijkheid": 3
+ },
+ {
+  "id": "b-h6-035-71",
+  "bestand": "beeld/h6_p35_lin_71.jpg",
+  "breedte": 188,
+  "hoogte": 696,
+  "tand": "t81",
+  "fdi": 71,
+  "aanzichten": [
+   "L"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "L",
+    "x": 0.1489,
+    "y": 0.0402,
+    "w": 0.7021,
+    "h": 0.9195,
+    "mesiaal": "rechts"
+   }
+  ],
+  "soort": "foto",
+  "spiegelbaar": true,
+  "antwoordBron": "dia",
+  "bron": "dia H6 p35 (MELK-EN WISSELGEBIT), figuur 'PRIMARY DENTITION (lingual)' uit Woelfel (Lippincott): rij en volgorde in de helft 'LEFTS' geven 71; losgesneden uit de reeks",
+  "moeilijkheid": 3
+ },
+ {
+  "id": "b-h6-035-81",
+  "bestand": "beeld/h6_p35_lin_81.jpg",
+  "breedte": 190,
+  "hoogte": 696,
+  "tand": "t81",
+  "fdi": 81,
+  "aanzichten": [
+   "L"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "L",
+    "x": 0.1474,
+    "y": 0.0402,
+    "w": 0.7053,
+    "h": 0.9195,
+    "mesiaal": "links"
+   }
+  ],
+  "soort": "foto",
+  "spiegelbaar": true,
+  "antwoordBron": "dia",
+  "bron": "dia H6 p35 (MELK-EN WISSELGEBIT), figuur 'PRIMARY DENTITION (lingual)' uit Woelfel (Lippincott): rij en volgorde in de helft 'RIGHTS' geven 81; losgesneden uit de reeks",
+  "moeilijkheid": 3
+ },
+ {
+  "id": "b-h6-035-82",
+  "bestand": "beeld/h6_p35_lin_82.jpg",
+  "breedte": 214,
+  "hoogte": 696,
+  "tand": "t82",
+  "fdi": 82,
+  "aanzichten": [
+   "L"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "L",
+    "x": 0.1308,
+    "y": 0.0402,
+    "w": 0.7383,
+    "h": 0.9195,
+    "mesiaal": "links"
+   }
+  ],
+  "soort": "foto",
+  "spiegelbaar": true,
+  "antwoordBron": "dia",
+  "bron": "dia H6 p35 (MELK-EN WISSELGEBIT), figuur 'PRIMARY DENTITION (lingual)' uit Woelfel (Lippincott): rij en volgorde in de helft 'RIGHTS' geven 82; losgesneden uit de reeks",
+  "moeilijkheid": 3
+ },
+ {
+  "id": "b-h6-035-83",
+  "bestand": "beeld/h6_p35_lin_83.jpg",
+  "breedte": 264,
+  "hoogte": 696,
+  "tand": "t83",
+  "fdi": 83,
+  "aanzichten": [
+   "L"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "L",
+    "x": 0.1061,
+    "y": 0.0402,
+    "w": 0.7879,
+    "h": 0.9195,
+    "mesiaal": "links"
+   }
+  ],
+  "soort": "foto",
+  "spiegelbaar": true,
+  "antwoordBron": "dia",
+  "bron": "dia H6 p35 (MELK-EN WISSELGEBIT), figuur 'PRIMARY DENTITION (lingual)' uit Woelfel (Lippincott): rij en volgorde in de helft 'RIGHTS' geven 83; losgesneden uit de reeks",
+  "moeilijkheid": 3
+ },
+ {
+  "id": "b-h6-035-84",
+  "bestand": "beeld/h6_p35_lin_84.jpg",
+  "breedte": 398,
+  "hoogte": 696,
+  "tand": "t84",
+  "fdi": 84,
+  "aanzichten": [
+   "L"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "L",
+    "x": 0.0704,
+    "y": 0.0402,
+    "w": 0.8593,
+    "h": 0.9195,
+    "mesiaal": "links"
+   }
+  ],
+  "soort": "foto",
+  "spiegelbaar": true,
+  "antwoordBron": "dia",
+  "bron": "dia H6 p35 (MELK-EN WISSELGEBIT), figuur 'PRIMARY DENTITION (lingual)' uit Woelfel (Lippincott): rij en volgorde in de helft 'RIGHTS' geven 84; losgesneden uit de reeks",
+  "moeilijkheid": 3
+ },
+ {
+  "id": "b-h6-035-85",
+  "bestand": "beeld/h6_p35_lin_85.jpg",
+  "breedte": 414,
+  "hoogte": 696,
+  "tand": "t85",
+  "fdi": 85,
+  "aanzichten": [
+   "L"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "L",
+    "x": 0.0676,
+    "y": 0.0402,
+    "w": 0.8647,
+    "h": 0.9195,
+    "mesiaal": "links"
+   }
+  ],
+  "soort": "foto",
+  "spiegelbaar": true,
+  "antwoordBron": "dia",
+  "bron": "dia H6 p35 (MELK-EN WISSELGEBIT), figuur 'PRIMARY DENTITION (lingual)' uit Woelfel (Lippincott): rij en volgorde in de helft 'RIGHTS' geven 85; losgesneden uit de reeks",
+  "moeilijkheid": 3
+ },
+ {
+  "id": "b-h6-033-52",
+  "bestand": "beeld/h6_p33_52.jpg",
+  "breedte": 346,
+  "hoogte": 900,
+  "tand": "t52",
+  "fdi": 52,
+  "aanzichten": [
+   "V"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "V",
+    "x": 0.0474,
+    "y": 0.0183,
+    "w": 0.9046,
+    "h": 0.9633,
+    "mesiaal": "rechts"
+   }
+  ],
+  "soort": "foto",
+  "spiegelbaar": true,
+  "antwoordBron": "dia",
+  "bron": "dia H6 p33, Woelfel (Lippincott) fig. A 'Primary maxillary lateral incisor (right)' (D links, M rechts)",
+  "moeilijkheid": 3
+ },
+ {
+  "id": "b-h6-033-51",
+  "bestand": "beeld/h6_p33_51.jpg",
+  "breedte": 495,
+  "hoogte": 900,
+  "tand": "t51",
+  "fdi": 51,
+  "aanzichten": [
+   "V"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "V",
+    "x": 0.0331,
+    "y": 0.0183,
+    "w": 0.9333,
+    "h": 0.9633,
+    "mesiaal": "rechts"
+   }
+  ],
+  "soort": "foto",
+  "spiegelbaar": true,
+  "antwoordBron": "dia",
+  "bron": "dia H6 p33, Woelfel (Lippincott) fig. B 'Primary maxillary central incisor (right)' (D links, M rechts)",
+  "moeilijkheid": 3
+ },
+ {
+  "id": "b-h6-042-83",
+  "bestand": "beeld/h6_p42_83.jpg",
+  "breedte": 397,
+  "hoogte": 900,
+  "tand": "t83",
+  "fdi": 83,
+  "aanzichten": [
+   "V"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "V",
+    "x": 0.0386,
+    "y": 0.0172,
+    "w": 0.9244,
+    "h": 0.9656,
+    "mesiaal": "rechts"
+   }
+  ],
+  "soort": "foto",
+  "spiegelbaar": true,
+  "antwoordBron": "dia",
+  "bron": "dia H6 p42, Woelfel (Lippincott) fig. A 'Primary mandibular canine (right)' (D links, M rechts)",
+  "moeilijkheid": 3
+ },
+ {
+  "id": "b-h6-042-53",
+  "bestand": "beeld/h6_p42_53.jpg",
+  "breedte": 447,
+  "hoogte": 900,
+  "tand": "t53",
+  "fdi": 53,
+  "aanzichten": [
+   "V"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "V",
+    "x": 0.0343,
+    "y": 0.0172,
+    "w": 0.9306,
+    "h": 0.9656,
+    "mesiaal": "rechts"
+   }
+  ],
+  "soort": "foto",
+  "spiegelbaar": true,
+  "antwoordBron": "dia",
+  "bron": "dia H6 p42, Woelfel (Lippincott) fig. B 'Primary maxillary canine (right)' (D links, M rechts)",
+  "moeilijkheid": 3
+ },
+ {
+  "id": "b-h6-058-set",
+  "bestand": "beeld/h6_p58_set.jpg",
+  "breedte": 1200,
+  "hoogte": 477,
+  "tand": "t55",
+  "fdi": 55,
+  "aanzichten": [
+   "V",
+   "M",
+   "O"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "V",
+    "x": 0.0103,
+    "y": 0.0252,
+    "w": 0.2817,
+    "h": 0.9497,
+    "mesiaal": "rechts"
+   },
+   {
+    "aanzicht": "M",
+    "x": 0.3022,
+    "y": 0.0252,
+    "w": 0.2975,
+    "h": 0.9497
+   },
+   {
+    "aanzicht": "O",
+    "x": 0.6099,
+    "y": 0.0252,
+    "w": 0.3792,
+    "h": 0.9497,
+    "mesiaal": "rechts"
+   }
+  ],
+  "soort": "foto",
+  "spiegelbaar": true,
+  "antwoordBron": "dia",
+  "bron": "dia H6 p58 (MELK-EN WISSELGEBIT), Woelfel (Lippincott) 'Primary Maxillary Second Molar' (Buccal/proximaal/Occlusal); letters weggesneden",
+  "moeilijkheid": 2
+ },
+ {
+  "id": "b-h6-058-o",
+  "bestand": "beeld/h6_p58_o.jpg",
+  "breedte": 900,
+  "hoogte": 895,
+  "tand": "t55",
+  "fdi": 55,
+  "aanzichten": [
+   "O"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "O",
+    "x": 0.0256,
+    "y": 0.0257,
+    "w": 0.9489,
+    "h": 0.9486,
+    "mesiaal": "rechts"
+   }
+  ],
+  "soort": "foto",
+  "spiegelbaar": true,
+  "antwoordBron": "dia",
+  "bron": "dia H6 p58 (MELK-EN WISSELGEBIT), Woelfel (Lippincott) 'Primary Maxillary Second Molar' (Buccal/proximaal/Occlusal); letters weggesneden",
+  "moeilijkheid": 3
+ },
+ {
+  "id": "b-h6-062-set",
+  "bestand": "beeld/h6_p62_set.jpg",
+  "breedte": 1200,
+  "hoogte": 562,
+  "tand": "t85",
+  "fdi": 85,
+  "aanzichten": [
+   "V",
+   "D",
+   "O"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "V",
+    "x": 0.01,
+    "y": 0.0214,
+    "w": 0.32,
+    "h": 0.9573,
+    "mesiaal": "rechts"
+   },
+   {
+    "aanzicht": "D",
+    "x": 0.34,
+    "y": 0.0214,
+    "w": 0.2833,
+    "h": 0.9573
+   },
+   {
+    "aanzicht": "O",
+    "x": 0.6333,
+    "y": 0.0214,
+    "w": 0.3575,
+    "h": 0.9573,
+    "mesiaal": "links"
+   }
+  ],
+  "soort": "foto",
+  "spiegelbaar": true,
+  "antwoordBron": "dia",
+  "bron": "dia H6 p62 (MELK-EN WISSELGEBIT), Woelfel (Lippincott) 'Primary Mandibular Second Molar' (Buccal/proximaal/Occlusal); letters weggesneden",
+  "moeilijkheid": 2
+ },
+ {
+  "id": "b-h6-062-o",
+  "bestand": "beeld/h6_p62_o.jpg",
+  "breedte": 725,
+  "hoogte": 900,
+  "tand": "t85",
+  "fdi": 85,
+  "aanzichten": [
+   "O"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "O",
+    "x": 0.0265,
+    "y": 0.0211,
+    "w": 0.9462,
+    "h": 0.9578,
+    "mesiaal": "links"
+   }
+  ],
+  "soort": "foto",
+  "spiegelbaar": true,
+  "antwoordBron": "dia",
+  "bron": "dia H6 p62 (MELK-EN WISSELGEBIT), Woelfel (Lippincott) 'Primary Mandibular Second Molar' (Buccal/proximaal/Occlusal); letters weggesneden",
+  "moeilijkheid": 3
+ },
+ {
+  "id": "b-h6-068-set",
+  "bestand": "beeld/h6_p68_set.jpg",
+  "breedte": 1200,
+  "hoogte": 536,
+  "tand": "t54",
+  "fdi": 54,
+  "aanzichten": [
+   "V",
+   "D",
+   "O"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "V",
+    "x": 0.009,
+    "y": 0.0494,
+    "w": 0.2958,
+    "h": 0.9011,
+    "mesiaal": "rechts"
+   },
+   {
+    "aanzicht": "D",
+    "x": 0.3138,
+    "y": 0.0494,
+    "w": 0.2842,
+    "h": 0.9011
+   },
+   {
+    "aanzicht": "O",
+    "x": 0.607,
+    "y": 0.0205,
+    "w": 0.385,
+    "h": 0.959,
+    "mesiaal": "rechts"
+   }
+  ],
+  "soort": "foto",
+  "spiegelbaar": true,
+  "antwoordBron": "dia",
+  "bron": "dia H6 p68 (MELK-EN WISSELGEBIT), Woelfel (Lippincott) 'Primary Maxillary First Molar' (Buccal/proximaal/Occlusal); letters weggesneden",
+  "moeilijkheid": 2
+ },
+ {
+  "id": "b-h6-068-o",
+  "bestand": "beeld/h6_p68_o.jpg",
+  "breedte": 812,
+  "hoogte": 900,
+  "tand": "t54",
+  "fdi": 54,
+  "aanzichten": [
+   "O"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "O",
+    "x": 0.0223,
+    "y": 0.02,
+    "w": 0.9557,
+    "h": 0.96,
+    "mesiaal": "rechts"
+   }
+  ],
+  "soort": "foto",
+  "spiegelbaar": true,
+  "antwoordBron": "dia",
+  "bron": "dia H6 p68 (MELK-EN WISSELGEBIT), Woelfel (Lippincott) 'Primary Maxillary First Molar' (Buccal/proximaal/Occlusal); letters weggesneden",
+  "moeilijkheid": 3
+ },
+ {
+  "id": "b-h6-074-set",
+  "bestand": "beeld/h6_p74_set.jpg",
+  "breedte": 1200,
+  "hoogte": 551,
+  "tand": "t84",
+  "fdi": 84,
+  "aanzichten": [
+   "V",
+   "M",
+   "O"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "V",
+    "x": 0.0093,
+    "y": 0.02,
+    "w": 0.315,
+    "h": 0.9601,
+    "mesiaal": "rechts"
+   },
+   {
+    "aanzicht": "M",
+    "x": 0.3336,
+    "y": 0.02,
+    "w": 0.2408,
+    "h": 0.9601
+   },
+   {
+    "aanzicht": "O",
+    "x": 0.5837,
+    "y": 0.1316,
+    "w": 0.4075,
+    "h": 0.7368,
+    "mesiaal": "links"
+   }
+  ],
+  "soort": "foto",
+  "spiegelbaar": true,
+  "antwoordBron": "dia",
+  "bron": "dia H6 p74 (MELK-EN WISSELGEBIT), Woelfel (Lippincott) 'Primary Mandibular First Molar' (Buccal/proximaal/Occlusal); letters weggesneden",
+  "moeilijkheid": 2
+ },
+ {
+  "id": "b-h6-074-o",
+  "bestand": "beeld/h6_p74_o.jpg",
+  "breedte": 900,
+  "hoogte": 753,
+  "tand": "t84",
+  "fdi": 84,
+  "aanzichten": [
+   "O"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "O",
+    "x": 0.0218,
+    "y": 0.0259,
+    "w": 0.9567,
+    "h": 0.9482,
+    "mesiaal": "links"
+   }
+  ],
+  "soort": "foto",
+  "spiegelbaar": true,
+  "antwoordBron": "dia",
+  "bron": "dia H6 p74 (MELK-EN WISSELGEBIT), Woelfel (Lippincott) 'Primary Mandibular First Molar' (Buccal/proximaal/Occlusal); letters weggesneden",
+  "moeilijkheid": 3
+ },
+ {
+  "id": "b-h6-038-tek51",
+  "bestand": "beeld/h6_p38_tek_51.jpg",
+  "breedte": 1056,
+  "hoogte": 808,
+  "tand": "t51",
+  "fdi": 51,
+  "aanzichten": [
+   "V",
+   "L",
+   "O"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "V",
+    "x": 0.0265,
+    "y": 0.0347,
+    "w": 0.2936,
+    "h": 0.9307,
+    "mesiaal": "rechts"
+   },
+   {
+    "aanzicht": "L",
+    "x": 0.3466,
+    "y": 0.0446,
+    "w": 0.2936,
+    "h": 0.9109,
+    "mesiaal": "links"
+   },
+   {
+    "aanzicht": "O",
+    "x": 0.6667,
+    "y": 0.3416,
+    "w": 0.3068,
+    "h": 0.3168
+   }
+  ],
+  "soort": "tekening",
+  "spiegelbaar": true,
+  "antwoordBron": "dia",
+  "bron": "dia H6 p38 (MELK-EN WISSELGEBIT), dia-titel 'Centrale bovensnijtand'; tekeningenvel met V, L en occlusaal aanzicht",
+  "moeilijkheid": 1
+ },
+ {
+  "id": "b-h6-039-tek52",
+  "bestand": "beeld/h6_p39_tek_52.jpg",
+  "breedte": 908,
+  "hoogte": 774,
+  "tand": "t52",
+  "fdi": 52,
+  "aanzichten": [
+   "V",
+   "L",
+   "O"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "V",
+    "x": 0.0308,
+    "y": 0.0465,
+    "w": 0.3018,
+    "h": 0.907,
+    "mesiaal": "rechts"
+   },
+   {
+    "aanzicht": "L",
+    "x": 0.3634,
+    "y": 0.0362,
+    "w": 0.2885,
+    "h": 0.9276,
+    "mesiaal": "links"
+   },
+   {
+    "aanzicht": "O",
+    "x": 0.6828,
+    "y": 0.3346,
+    "w": 0.2863,
+    "h": 0.3307
+   }
+  ],
+  "soort": "tekening",
+  "spiegelbaar": true,
+  "antwoordBron": "dia",
+  "bron": "dia H6 p39 (MELK-EN WISSELGEBIT), dia-titel 'Laterale bovensnijtand (52)'; tekeningenvel met V, L en occlusaal aanzicht",
+  "moeilijkheid": 1
+ },
+ {
+  "id": "b-h6-040-tek81",
+  "bestand": "beeld/h6_p40_tek_81.jpg",
+  "breedte": 708,
+  "hoogte": 742,
+  "tand": "t81",
+  "fdi": 81,
+  "aanzichten": [
+   "V",
+   "L",
+   "O"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "V",
+    "x": 0.0395,
+    "y": 0.0377,
+    "w": 0.2853,
+    "h": 0.9245,
+    "mesiaal": "rechts"
+   },
+   {
+    "aanzicht": "L",
+    "x": 0.3644,
+    "y": 0.0377,
+    "w": 0.3051,
+    "h": 0.9245,
+    "mesiaal": "links"
+   },
+   {
+    "aanzicht": "O",
+    "x": 0.709,
+    "y": 0.3531,
+    "w": 0.2514,
+    "h": 0.2938
+   }
+  ],
+  "soort": "tekening",
+  "spiegelbaar": true,
+  "antwoordBron": "dia",
+  "bron": "dia H6 p40 (MELK-EN WISSELGEBIT), dia-titel 'Ondersnijtanden (centrale, 81)'; tekeningenvel met V, L en occlusaal aanzicht",
+  "moeilijkheid": 1
+ },
+ {
+  "id": "b-h6-040-tek82",
+  "bestand": "beeld/h6_p40_tek_82.jpg",
+  "breedte": 734,
+  "hoogte": 758,
+  "tand": "t82",
+  "fdi": 82,
+  "aanzichten": [
+   "V",
+   "L",
+   "O"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "V",
+    "x": 0.0381,
+    "y": 0.0369,
+    "w": 0.2589,
+    "h": 0.9261,
+    "mesiaal": "rechts"
+   },
+   {
+    "aanzicht": "L",
+    "x": 0.3351,
+    "y": 0.0369,
+    "w": 0.3297,
+    "h": 0.9261,
+    "mesiaal": "links"
+   },
+   {
+    "aanzicht": "O",
+    "x": 0.703,
+    "y": 0.3562,
+    "w": 0.2589,
+    "h": 0.2876
+   }
+  ],
+  "soort": "tekening",
+  "spiegelbaar": true,
+  "antwoordBron": "dia",
+  "bron": "dia H6 p40 (MELK-EN WISSELGEBIT), dia-titel 'Ondersnijtanden (laterale, 82)'; tekeningenvel met V, L en occlusaal aanzicht",
+  "moeilijkheid": 1
+ },
+ {
+  "id": "b-h6-050-tek53",
+  "bestand": "beeld/h6_p50_tek_53.jpg",
+  "breedte": 916,
+  "hoogte": 774,
+  "tand": "t53",
+  "fdi": 53,
+  "aanzichten": [
+   "V",
+   "L",
+   "O"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "V",
+    "x": 0.0306,
+    "y": 0.0362,
+    "w": 0.2576,
+    "h": 0.9276,
+    "mesiaal": "rechts"
+   },
+   {
+    "aanzicht": "L",
+    "x": 0.3188,
+    "y": 0.0362,
+    "w": 0.286,
+    "h": 0.9276,
+    "mesiaal": "links"
+   },
+   {
+    "aanzicht": "O",
+    "x": 0.6354,
+    "y": 0.2571,
+    "w": 0.3341,
+    "h": 0.4858
+   }
+  ],
+  "soort": "tekening",
+  "spiegelbaar": true,
+  "antwoordBron": "dia",
+  "bron": "dia H6 p50 (MELK-EN WISSELGEBIT), dia-titel 'Bovenhoektand (53)'; tekeningenvel met V, L en occlusaal aanzicht",
+  "moeilijkheid": 1
+ },
+ {
+  "id": "b-h6-051-tek73",
+  "bestand": "beeld/h6_p51_tek_73.jpg",
+  "breedte": 848,
+  "hoogte": 842,
+  "tand": "t83",
+  "fdi": 73,
+  "aanzichten": [
+   "V",
+   "L",
+   "O"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "V",
+    "x": 0.033,
+    "y": 0.0333,
+    "w": 0.2854,
+    "h": 0.9335,
+    "mesiaal": "links"
+   },
+   {
+    "aanzicht": "L",
+    "x": 0.3514,
+    "y": 0.0333,
+    "w": 0.3137,
+    "h": 0.9335,
+    "mesiaal": "rechts"
+   },
+   {
+    "aanzicht": "O",
+    "x": 0.6981,
+    "y": 0.3705,
+    "w": 0.2689,
+    "h": 0.2589
+   }
+  ],
+  "soort": "tekening",
+  "spiegelbaar": true,
+  "antwoordBron": "dia",
+  "uitleg": "Type uit de dia (onderhoektand); kant zelf bepaald: de cuspidetop ligt in het V-aanzicht iets links van het midden, en bij de onderhoektand is de mesiale arm de kortste, dus mesiaal links = linkerkant (73).",
+  "bron": "dia H6 p51 (MELK-EN WISSELGEBIT), dia-titel 'Onderhoektand'; tekeningenvel met V, L en occlusaal aanzicht",
+  "moeilijkheid": 1,
+  "teControleren": true
+ },
+ {
+  "id": "b-h6-059-tek65",
+  "bestand": "beeld/h6_p59_tek_65.jpg",
+  "breedte": 1200,
+  "hoogte": 704,
+  "tand": "t55",
+  "fdi": 65,
+  "aanzichten": [
+   "V",
+   "L",
+   "O"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "V",
+    "x": 0.0226,
+    "y": 0.0391,
+    "w": 0.3358,
+    "h": 0.9219,
+    "mesiaal": "links"
+   },
+   {
+    "aanzicht": "L",
+    "x": 0.3811,
+    "y": 0.0391,
+    "w": 0.3283,
+    "h": 0.9219,
+    "mesiaal": "rechts"
+   },
+   {
+    "aanzicht": "O",
+    "x": 0.732,
+    "y": 0.223,
+    "w": 0.2458,
+    "h": 0.554
+   }
+  ],
+  "soort": "tekening",
+  "spiegelbaar": true,
+  "antwoordBron": "dia",
+  "uitleg": "Type uit de dia (2de bovenmelkmolaar); kant zelf bepaald: in het V-aanzicht is de linkse V-knobbel de grootste (MV), dus mesiaal links = linkerkant (65).",
+  "bron": "dia H6 p59 (MELK-EN WISSELGEBIT), dia-titel '2de bovenmelkmolaar'; tekeningenvel met V, L en occlusaal aanzicht",
+  "moeilijkheid": 1,
+  "teControleren": true
+ },
+ {
+  "id": "b-h6-064-tek85",
+  "bestand": "beeld/h6_p64_tek_85.jpg",
+  "breedte": 1200,
+  "hoogte": 680,
+  "tand": "t85",
+  "fdi": 85,
+  "aanzichten": [
+   "V",
+   "L",
+   "O"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "V",
+    "x": 0.0217,
+    "y": 0.0382,
+    "w": 0.305,
+    "h": 0.9235,
+    "mesiaal": "rechts"
+   },
+   {
+    "aanzicht": "L",
+    "x": 0.3483,
+    "y": 0.0382,
+    "w": 0.3142,
+    "h": 0.9235,
+    "mesiaal": "links"
+   },
+   {
+    "aanzicht": "O",
+    "x": 0.6842,
+    "y": 0.2529,
+    "w": 0.2942,
+    "h": 0.4941
+   }
+  ],
+  "soort": "tekening",
+  "spiegelbaar": true,
+  "antwoordBron": "dia",
+  "uitleg": "Type uit de dia (2de ondermelkmolaar); kant zelf bepaald: van de drie V-knobbels is de linkse de kleinste (D-knobbel), dus mesiaal rechts = rechterkant (85).",
+  "bron": "dia H6 p64 (MELK-EN WISSELGEBIT), dia-titel '2de ondermelkmolaar'; tekeningenvel met V, L en occlusaal aanzicht",
+  "moeilijkheid": 1,
+  "teControleren": true
+ },
+ {
+  "id": "b-h6-070-tek54",
+  "bestand": "beeld/h6_p70_tek_54.jpg",
+  "breedte": 1098,
+  "hoogte": 706,
+  "tand": "t54",
+  "fdi": 54,
+  "aanzichten": [
+   "V",
+   "L",
+   "O"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "V",
+    "x": 0.0255,
+    "y": 0.0397,
+    "w": 0.306,
+    "h": 0.9207,
+    "mesiaal": "rechts"
+   },
+   {
+    "aanzicht": "L",
+    "x": 0.357,
+    "y": 0.0397,
+    "w": 0.3188,
+    "h": 0.9207,
+    "mesiaal": "links"
+   },
+   {
+    "aanzicht": "O",
+    "x": 0.7013,
+    "y": 0.245,
+    "w": 0.2732,
+    "h": 0.5099
+   }
+  ],
+  "soort": "tekening",
+  "spiegelbaar": true,
+  "antwoordBron": "dia",
+  "uitleg": "Type uit de dia (1ste bovenmelkmolaar); kant zelf bepaald: de lichte V-sleuf ligt distaal van het midden en de kleinere knobbel ligt links, dus mesiaal rechts = rechterkant (54).",
+  "bron": "dia H6 p70 (MELK-EN WISSELGEBIT), dia-titel '1ste bovenmelkmolaar'; tekeningenvel met V, L en occlusaal aanzicht",
+  "moeilijkheid": 1,
+  "teControleren": true
+ },
+ {
+  "id": "b-h6-076-tek84",
+  "bestand": "beeld/h6_p76_tek_84.jpg",
+  "breedte": 1200,
+  "hoogte": 729,
+  "tand": "t84",
+  "fdi": 84,
+  "aanzichten": [
+   "V",
+   "L",
+   "O"
+  ],
+  "panelen": [
+   {
+    "aanzicht": "V",
+    "x": 0.0222,
+    "y": 0.0364,
+    "w": 0.3008,
+    "h": 0.9273,
+    "mesiaal": "rechts"
+   },
+   {
+    "aanzicht": "L",
+    "x": 0.3451,
+    "y": 0.0364,
+    "w": 0.3208,
+    "h": 0.9273,
+    "mesiaal": "links"
+   },
+   {
+    "aanzicht": "O",
+    "x": 0.6881,
+    "y": 0.251,
+    "w": 0.2892,
+    "h": 0.4979
+   }
+  ],
+  "soort": "tekening",
+  "spiegelbaar": true,
+  "antwoordBron": "dia",
+  "uitleg": "Type uit de dia (1ste ondermelkmolaar); kant zelf bepaald: de kroon is rechts hoger met de sterke cervicale kam (mesiaal kenmerk), dus mesiaal rechts = rechterkant (84).",
+  "bron": "dia H6 p76 (MELK-EN WISSELGEBIT), dia-titel '1ste ondermelkmolaar'; tekeningenvel met V, L en occlusaal aanzicht",
+  "moeilijkheid": 1,
+  "teControleren": true
+ }
+]

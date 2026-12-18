@@ -1,0 +1,2668 @@
+[
+ {
+  "id": "pm:open:volksgezondheid-1",
+  "sectie": "pm1-niveaus-preventie",
+  "hoofdstuk": "PM1",
+  "bron": "H1 · De niveaus van preventie",
+  "concepten": [
+   "preventieniveaus"
+  ],
+  "vraag": "Bespreek de niveaus van preventie. Geef bij elk niveau het doel en een voorbeeld uit de algemene gezondheidszorg en uit de mondzorg.",
+  "model": "Je deelt preventie in volgens het stadium waarin je ingrijpt, en dus volgens de doelgroep, niet volgens het middel. Primordiale preventie voorkomt dat de risicofactoren zelf ontstaan, via beleid en omgeving (algemeen: suikertaks, gezonde leefomgeving; mond: water als standaarddrank op school, minder gesuikerde producten). Primaire preventie richt zich op gezonde personen en houdt hen gezond; ze kan zich tot het individu (poetsinstructie), een groep (drinkwaterfluoridering) of de gemeenschap (suikervervangers promoten) richten (algemeen: massavaccinatie). Secundaire preventie richt zich op wie al een verstoring heeft: vroeg opsporen en de evolutie stoppen of herval voorkomen, altijd individueel (algemeen: screening zoals een uitstrijkje; mond: RX-diagnose van interdentale cariës, fluoridelak op een actieve witte vlek). Tertiaire preventie beperkt de aangerichte schade en zorgt voor rehabilitatie, ook individueel (algemeen: revalidatie na een beroerte; mond: vulling, endodontie, gebitsprothese, parodontale chirurgie). Hetzelfde middel kan op verschillende niveaus vallen: fluoride bij een gezond kind is primair, fluoridelak op een witte vlek secundair.",
+  "checklist": [
+   {
+    "punt": "Indeling volgens stadium/doelgroep, niet volgens het middel",
+    "gewicht": 2
+   },
+   {
+    "punt": "Primordiaal: ontstaan van risicofactoren voorkomen via beleid en omgeving, met voorbeeld",
+    "gewicht": 2
+   },
+   {
+    "punt": "Primair: gezonde personen (individu, groep, gemeenschap), met voorbeeld",
+    "gewicht": 2
+   },
+   {
+    "punt": "Secundair: vroeg opsporen en stoppen of herval voorkomen, individueel, met voorbeeld",
+    "gewicht": 2
+   },
+   {
+    "punt": "Tertiair: schade beperken en rehabilitatie, met voorbeeld",
+    "gewicht": 2
+   },
+   {
+    "punt": "Per niveau een algemeen voorbeeld én een voorbeeld uit de mondzorg",
+    "gewicht": 1
+   }
+  ]
+ },
+ {
+  "id": "pm:open:volksgezondheid-2",
+  "sectie": "pm11-inleiding",
+  "hoofdstuk": "PM11",
+  "bron": "H11 · Inleiding",
+  "concepten": [
+   "volksgezondheid"
+  ],
+  "teControleren": true,
+  "twijfel": "De samenvatting noemt drie thema's van maatschappelijke mondzorg (H11); dat dit de 'drie domeinen' uit de examenvraag zijn, is een interpretatie.",
+  "vraag": "Welke drie domeinen (thema's) onderscheidt men in de maatschappelijke (mond)gezondheidszorg? Geef bij elk een voorbeeld uit de mondzorg.",
+  "model": "Maatschappelijke (mond)gezondheid omvat drie thema's of domeinen. (1) Epidemiologie van (orale) aandoeningen, 'meten is weten': gegevens verzamelen over hoe gezond de bevolking is (mond: HIS en OHDRES met DMFT, DPSI, BEWE). (2) Gezondheidsbeleid en organisatie van de zorg: wie beslist wat, en hoe wordt dat zorg op het terrein (mond: terugbetaling via het RIZIV, mondzorgbeleid in woonzorgcentra). (3) Preventie en gezondheidsbevordering: mensen helpen gezonder gedrag te stellen (mond: programma's van Gezonde Mond, het jaarlijks preventief mondonderzoek als motiverende interactie). Mondgezondheid is daarbij geen apart eiland maar een deel van de algemene volksgezondheid.",
+  "checklist": [
+   {
+    "punt": "Epidemiologie / meten is weten, met mondvoorbeeld",
+    "gewicht": 2
+   },
+   {
+    "punt": "Gezondheidsbeleid en organisatie van zorg, met mondvoorbeeld",
+    "gewicht": 2
+   },
+   {
+    "punt": "Preventie en gezondheidsbevordering, met mondvoorbeeld",
+    "gewicht": 2
+   },
+   {
+    "punt": "Mondgezondheid is deel van de algemene volksgezondheid",
+    "gewicht": 1
+   }
+  ]
+ },
+ {
+  "id": "pm:open:volksgezondheid-3",
+  "sectie": "pm3-polarisatiefenomeen",
+  "hoofdstuk": "PM3",
+  "bron": "H3 · Het polarisatiefenomeen",
+  "concepten": [
+   "polarisatie"
+  ],
+  "vraag": "Wat is het polarisatiefenomeen bij cariës, hoe is het ontstaan en welke gevolgen heeft het voor de preventiestrategie?",
+  "model": "Polarisatie is de verschuiving van de verdeling van cariës in de bevolking: vroeger hadden de meeste kinderen veel cariës (min of meer normale verdeling), nu heeft een grote groep weinig of geen cariës en een kleine groep nog heel veel (scheve verdeling). Vuistregel: 80% van de cariëslaesies zit bij 20% van de kinderen. Ontstaan: de preventieve maatregelen (fluoridetandpasta, voorlichting, tandartsbezoek) werden vooral opgepikt door wie al gezond leefde en meer kennis en middelen had; bij hen daalde cariës het sterkst, de kansengroepen bleven achter. Gevolg: bij een sterk scheve verdeling past geen globale populatieaanpak alleen, maar een gerichte hoogrisicostrategie die de kleine groep met de grote ziektelast bereikt.",
+  "checklist": [
+   {
+    "punt": "Van symmetrische naar scheve verdeling van cariës",
+    "gewicht": 2
+   },
+   {
+    "punt": "80% van de laesies bij 20% van de kinderen",
+    "gewicht": 1
+   },
+   {
+    "punt": "Ontstaan: preventie bereikte vooral de al gezonde, kansrijke groepen",
+    "gewicht": 2
+   },
+   {
+    "punt": "Hoogrisicogroep valt grotendeels samen met sociaal kwetsbaren",
+    "gewicht": 1
+   },
+   {
+    "punt": "Consequentie: gerichte hoogrisicostrategie",
+    "gewicht": 2
+   }
+  ]
+ },
+ {
+  "id": "pm:open:volksgezondheid-4",
+  "sectie": "pm3-ijsbergfenomeen",
+  "hoofdstuk": "PM3",
+  "bron": "H3 · Het ijsbergfenomeen (de Pitts-berg)",
+  "concepten": [
+   "ijsberg"
+  ],
+  "vraag": "Leg het ijsbergfenomeen (de Pitts-berg) bij cariës uit en bespreek de gevolgen voor de epidemiologie en de praktijk.",
+  "model": "Het ijsbergfenomeen (de 'Pitts-berg', naar Nigel Pitts) zegt dat de gekende gevallen maar een fractie zijn: zoals bij een ijsberg steekt maar ongeveer 1/10 boven water. Boven water liggen de letsels die je met een gewone visuele inspectie ziet (D3, D4); eronder de letsels die je pas met fijne diagnostiek vindt (D2), de beginnende glazuurletsels (D1, met RX, FOTI of laserfluorescentie) en subklinische letsels. Een DMF van 0 betekent dus 'vrij van visuele tekenen', niet 'cariësvrij': cariësvrij is niet caviteitsvrij. Gevolgen voor de epidemiologie: de prevalentie hangt af van de drempel en techniek; met de klassieke D3-drempel onderschat je de ziektelast en studies zijn alleen vergelijkbaar met dezelfde, beschreven criteria. Voor de praktijk: een patiënt 'zonder gaatjes' kan actieve beginnende letsels hebben, en net die zijn nog omkeerbaar; zoek ze zorgvuldig (droge, gereinigde tanden, licht, bitewing waar nodig) en behandel ze niet-operatief (fluoride, mondhygiëne, voeding). Voor het beleid: wie alleen het topje telt, schat de nood aan preventie te laag in.",
+  "checklist": [
+   {
+    "punt": "Metafoor: slechts ±1/10 van de letsels is zichtbaar",
+    "gewicht": 2
+   },
+   {
+    "punt": "Lagen D3-D4 boven, D2/D1 en subklinisch onder water",
+    "gewicht": 1
+   },
+   {
+    "punt": "DMF 0 = geen visuele tekenen, niet cariësvrij",
+    "gewicht": 1
+   },
+   {
+    "punt": "Epidemiologie: drempel bepaalt prevalentie, onderschatting, vergelijkbaarheid",
+    "gewicht": 2
+   },
+   {
+    "punt": "Praktijk: vroege omkeerbare letsels opsporen en niet-operatief behandelen",
+    "gewicht": 2
+   },
+   {
+    "punt": "Beleid: preventienood onderschat",
+    "gewicht": 1
+   }
+  ]
+ },
+ {
+  "id": "pm:open:volksgezondheid-5",
+  "sectie": "pm3-uitdagingen-meten-caries",
+  "hoofdstuk": "PM3",
+  "bron": "H3 · Uitdagingen bij het meten van cariës",
+  "concepten": [
+   "cariesmeting"
+  ],
+  "vraag": "Hoe beïnvloeden het algemene fluoridegebruik en de veranderde behandelaanpak de registratie van cariës en de gemeten prevalentie?",
+  "model": "Fluoride en een veranderde behandelaanpak maken cariëscijfers minder betrouwbaar en vergelijkingen in de tijd lastig. Fluoride versterkt vooral het glazuuroppervlak: een letsel kan onder een intact, hard oppervlak doorgroeien in het dentine (verborgen cariës, de 'fluoridebom'). Bij visueel onderzoek mis je het, zodat visuele scores cariës onderschatten. De behandeling veranderde ook: tandkleurige composietvullingen zijn soms 'onzichtbaar' en worden niet als F gescoord; sealants maken het moeilijk te zien of er een sealing, een restauratie of beide is, en wat eronder zit; restauraties om andere redenen dan cariës (trauma, verkleuring, ontwikkelingsdefecten) worden ten onrechte als F geteld. Gevolg: de betrouwbaarheid en validiteit van de DMF dalen, dus voorzichtig zijn met vergelijkingen op lange termijn.",
+  "checklist": [
+   {
+    "punt": "Verborgen dentinecariës onder hard oppervlak door fluoride (fluoridebom) → onderschatting",
+    "gewicht": 2
+   },
+   {
+    "punt": "Onzichtbare composiet niet als F gescoord",
+    "gewicht": 1
+   },
+   {
+    "punt": "Sealants bemoeilijken detectie",
+    "gewicht": 1
+   },
+   {
+    "punt": "Restauraties om andere redenen ten onrechte als F",
+    "gewicht": 1
+   },
+   {
+    "punt": "Gevolg: lagere betrouwbaarheid/validiteit, voorzichtig met vergelijking in de tijd",
+    "gewicht": 2
+   }
+  ]
+ },
+ {
+  "id": "pm:open:volksgezondheid-6",
+  "sectie": "pm3-uitdagingen-meten-caries",
+  "hoofdstuk": "PM3",
+  "bron": "H3 · Uitdagingen bij het meten van cariës",
+  "concepten": [
+   "cariesmeting"
+  ],
+  "vraag": "Waarom is het moeilijk om betrouwbare epidemiologische gegevens over cariës te verzamelen?",
+  "model": "Betrouwbare cariëscijfers zijn moeilijk omdat cariës zelf een onzichtbaar fysicochemisch proces is: je meet alleen gevolgen (vlekken, caviteiten, vullingen, extracties). De uitkomst hangt sterk af van de gekozen diagnostische drempel (D1-D4) en de hulpmiddelen (RX, FOTI, laserfluorescentie), en er is geen universeel aanvaard systeem. Daarom moet je standaardiseren: steekproeftrekking, setting en materialen (licht, reinigen, sonde), criteria, training en calibratie van de onderzoekers. Verder verstoren verborgen letsels onder een door fluoride hard oppervlak, onzichtbare composieten, sealants en restauraties om andere redenen de scores. Cariësactiviteit meten vraagt twee metingen (incidentie), en de steekproef moet representatief zijn: resultaten van een selecte groep mag je niet extrapoleren.",
+  "checklist": [
+   {
+    "punt": "Cariës onzichtbaar: je meet alleen gevolgen",
+    "gewicht": 1
+   },
+   {
+    "punt": "Drempel en hulpmiddelen bepalen de uitkomst; geen universeel systeem",
+    "gewicht": 2
+   },
+   {
+    "punt": "Standaardisatie, training en calibratie van onderzoekers nodig",
+    "gewicht": 2
+   },
+   {
+    "punt": "Verstoring door fluoride, composiet, sealants, andere restauraties",
+    "gewicht": 1
+   },
+   {
+    "punt": "Activiteit vraagt twee metingen; representativiteit van de steekproef",
+    "gewicht": 2
+   }
+  ]
+ },
+ {
+  "id": "pm:open:volksgezondheid-7",
+  "sectie": "pm2-observationeel-onderzoek",
+  "hoofdstuk": "PM2",
+  "bron": "H2 · Observationeel (niet-experimenteel) onderzoek",
+  "concepten": [
+   "studieopzet"
+  ],
+  "vraag": "Wat kenmerkt observationeel onderzoek? Vergelijk cohortonderzoek met case-control-onderzoek.",
+  "model": "Bij observationeel (niet-experimenteel) onderzoek grijpt de onderzoeker niet in: hij observeert blootstelling en uitkomst zoals ze in de bevolking voorkomen. Het is analytisch onderzoek dat verbanden zoekt, maar zonder interventie. Cohortonderzoek vertrekt van de blootstelling: je volgt een blootgestelde en een niet-blootgestelde groep en kijkt wie de ziekte krijgt; meestal prospectief; je berekent een incidentie en een relatief risico (RR); het kan een risicofactor aantonen, maar is duur en traag. Case-control-onderzoek vertrekt van de uitkomst: je vergelijkt personen met de ziekte (cases) met personen zonder (controles) en kijkt terug naar de blootstelling; altijd retrospectief; je berekent een odds ratio (OR); het is snel en goedkoop, maar gevoelig voor recall bias en levert risico-indicatoren, geen bewezen risicofactoren.",
+  "checklist": [
+   {
+    "punt": "Observationeel: geen interventie door de onderzoeker",
+    "gewicht": 2
+   },
+   {
+    "punt": "Cohort: van blootstelling naar uitkomst, meestal prospectief, RR",
+    "gewicht": 2
+   },
+   {
+    "punt": "Case-control: van uitkomst terug naar blootstelling, retrospectief, OR",
+    "gewicht": 2
+   },
+   {
+    "punt": "Case-control gevoelig voor recall bias, levert risico-indicatoren",
+    "gewicht": 1
+   },
+   {
+    "punt": "Cohort trager en duurder, kan risicofactor aantonen",
+    "gewicht": 1
+   }
+  ]
+ },
+ {
+  "id": "pm:open:volksgezondheid-8",
+  "sectie": "pm2-soorten-epidemiologisch-onderzoek",
+  "hoofdstuk": "PM2",
+  "bron": "H2 · Soorten epidemiologisch onderzoek",
+  "concepten": [
+   "studieopzet"
+  ],
+  "vraag": "Leg het verschil uit tussen cross-sectioneel en longitudinaal, prospectief en retrospectief, en descriptief en analytisch onderzoek.",
+  "model": "Drie assen. Cross-sectioneel tegenover longitudinaal: een cross-sectionele studie meet één keer (momentopname) en geeft een prevalentie; een longitudinale studie volgt dezelfde personen over de tijd en geeft een incidentie. Opeenvolgende cross-sectionele studies bij andere personen zijn geen longitudinale studie. Prospectief tegenover retrospectief: prospectief volgt personen vooruit in de tijd vanaf nu; retrospectief kijkt terug naar gegevens of blootstelling uit het verleden. Descriptief tegenover analytisch: descriptief onderzoek beschrijft hoe vaak een aandoening voorkomt, bij wie, waar en wanneer (gevalsbeschrijving, bevolkingsonderzoek); analytisch onderzoek zoekt verbanden en oorzaken (observationeel: cohort, case-control; of experimenteel: interventie).",
+  "checklist": [
+   {
+    "punt": "Cross-sectioneel = momentopname, prevalentie",
+    "gewicht": 2
+   },
+   {
+    "punt": "Longitudinaal = dezelfde personen volgen, incidentie",
+    "gewicht": 2
+   },
+   {
+    "punt": "Prospectief vooruit, retrospectief terugkijken",
+    "gewicht": 2
+   },
+   {
+    "punt": "Descriptief beschrijft, analytisch zoekt verbanden (observationeel of experimenteel)",
+    "gewicht": 2
+   }
+  ]
+ },
+ {
+  "id": "pm:open:volksgezondheid-9",
+  "sectie": "pm2-prevalentie",
+  "hoofdstuk": "PM2",
+  "bron": "H2 · Prevalentie",
+  "concepten": [
+   "epi-maten"
+  ],
+  "teControleren": true,
+  "twijfel": "Z2 stelt dat het increment negatief kan lijken door 'reversals'; H2-H3 zeggen dat beide maten ≥ 0 zijn en de DMF cumulatief is. Antwoord volgt H.",
+  "vraag": "Kunnen de prevalentie en de incidentie van cariës negatief zijn? Verklaar.",
+  "model": "Nee. Prevalentie is het aandeel personen met de aandoening op een moment, incidentie het aandeel (of aantal) nieuwe gevallen in een periode: beide zijn tellingen of proporties en dus minimaal 0. Bij cariës wordt de cariëservaring met de DMF-index gemeten, en die is cumulatief: een gevulde of getrokken tand blijft meetellen. De DMF kan bij een persoon dus alleen stijgen of gelijk blijven. Een negatief increment tussen twee metingen kan alleen ontstaan door meetfouten (bv. een letsel dat bij de tweede meting anders gescoord wordt) of door tanden die om andere redenen verdwijnen, niet doordat de ziekte 'negatief' wordt.",
+  "checklist": [
+   {
+    "punt": "Prevalentie en incidentie zijn proporties/tellingen ≥ 0",
+    "gewicht": 2
+   },
+   {
+    "punt": "Definitie prevalentie (bestaande gevallen) en incidentie (nieuwe gevallen)",
+    "gewicht": 2
+   },
+   {
+    "punt": "DMF is cumulatief en kan per persoon niet dalen",
+    "gewicht": 2
+   },
+   {
+    "punt": "Negatief increment alleen door meetfout of andere reden",
+    "gewicht": 1
+   }
+  ]
+ },
+ {
+  "id": "pm:open:volksgezondheid-10",
+  "sectie": "pm2-causaliteit-criteria-bradford-hill",
+  "hoofdstuk": "PM2",
+  "bron": "H2 · Causaliteit en de criteria van Bradford Hill",
+  "concepten": [
+   "causaliteit"
+  ],
+  "teControleren": true,
+  "twijfel": "Z2 noemt 9 criteria; de samenvatting (H2) noemt er 6. Model volgt H2.",
+  "vraag": "Een studie vindt een verband tussen een blootstelling en een mondaandoening. Met welke criteria (Bradford Hill) beoordeel je of het verband oorzakelijk is?",
+  "model": "Een statistisch verband is nog geen oorzakelijk verband. De criteria van Bradford Hill helpen beoordelen of een verband causaal is. De samenvatting noemt: volgorde in de tijd (de oorzaak gaat aan het gevolg vooraf; het enige criterium dat zeker vervuld moet zijn), consistentie (het verband wordt in verschillende studies en populaties teruggevonden), sterkte van het verband (hoe groter het RR of de OR, hoe waarschijnlijker causaal), specificiteit (een oorzaak leidt tot een specifiek gevolg), dosis-responsrelatie (meer blootstelling geeft meer ziekte) en biologische plausibiliteit (er is een aannemelijk mechanisme). Behalve de tijdsvolgorde is geen enkel criterium op zich bewijzend; hoe meer er vervuld zijn, hoe sterker het argument voor causaliteit.",
+  "checklist": [
+   {
+    "punt": "Verband is niet hetzelfde als oorzakelijkheid",
+    "gewicht": 1
+   },
+   {
+    "punt": "Volgorde in de tijd als enige noodzakelijke voorwaarde",
+    "gewicht": 2
+   },
+   {
+    "punt": "Consistentie en sterkte van het verband",
+    "gewicht": 2
+   },
+   {
+    "punt": "Specificiteit en dosis-respons",
+    "gewicht": 2
+   },
+   {
+    "punt": "Biologische plausibiliteit",
+    "gewicht": 1
+   }
+  ]
+ },
+ {
+  "id": "pm:open:volksgezondheid-11",
+  "sectie": "pm2-grand-rapids-studie",
+  "hoofdstuk": "PM2",
+  "bron": "H2 · De Grand Rapids-studie (1945)",
+  "concepten": [
+   "grand-rapids"
+  ],
+  "teControleren": true,
+  "twijfel": "Z2 noemt Muskegon als controlestad en een daling van 50-60%; H2 noemt Aurora (1,2 ppm) als referentie. Model volgt H2.",
+  "vraag": "Wat werd onderzocht in de Grand Rapids-studie, wat was de conclusie en welke maatregel volgde eruit?",
+  "model": "De Grand Rapids-studie (Michigan, vanaf 1945) was een interventiestudie, een 'epidemiologisch experiment': men voegde fluoride toe aan het drinkwater en volgde het tandbederf bij kinderen. Vergelijking: Grand Rapids vóór de fluoridering, na 10 en na 15 jaar fluoridering, en de natuurlijk gefluorideerde stad Aurora (1,2 ppm) als referentie. Conclusie: na fluoridering daalde het cariësniveau in Grand Rapids sterk en benaderde het dat van Aurora. Maatregel: de studie vormt de basis voor de kunstmatige drinkwaterfluoridering. Ze bouwde voort op het werk van McKay en Dean, die het verband legden tussen fluoride in het water, gevlekt glazuur ('Texas teeth', fluorose) en minder cariës.",
+  "checklist": [
+   {
+    "punt": "Interventiestudie: fluoride toegevoegd aan drinkwater, cariës bij kinderen gevolgd",
+    "gewicht": 2
+   },
+   {
+    "punt": "Vergelijking vóór/na 10 en 15 jaar en met natuurlijk gefluorideerd Aurora",
+    "gewicht": 2
+   },
+   {
+    "punt": "Conclusie: sterke daling, benadert Aurora",
+    "gewicht": 2
+   },
+   {
+    "punt": "Basis voor kunstmatige drinkwaterfluoridering",
+    "gewicht": 2
+   }
+  ]
+ },
+ {
+  "id": "pm:open:volksgezondheid-12",
+  "sectie": "pm3-tandbederf-belgie",
+  "hoofdstuk": "PM3",
+  "bron": "H3 · Tandbederf in België",
+  "concepten": [
+   "cariesmeting"
+  ],
+  "teControleren": true,
+  "twijfel": "De uitleg van de grafiek is een aanvulling in de samenvatting (H3).",
+  "vraag": "Bespreek de klassieke grafiek van de DMFT bij 12-jarigen in geïndustrialiseerde landen tegenover ontwikkelingslanden.",
+  "model": "De klassieke grafiek toont dat de DMFT bij 12-jarigen in geïndustrialiseerde landen sinds de jaren '70 sterk daalde, dankzij fluoridetandpasta en preventie, terwijl hij in ontwikkelingslanden steeg met de toenemende beschikbaarheid van suiker zonder parallelle toegang tot fluoride en zorg. België zit bij de 12-jarigen in de groep landen met de laagste aantasting. Bij de interpretatie: een gemiddelde DMFT verbergt de polarisatie (een kleine groep draagt het meeste), en de gekozen drempel en meetmethode beïnvloeden de vergelijking tussen landen.",
+  "checklist": [
+   {
+    "punt": "Daling in geïndustrialiseerde landen (fluoridetandpasta, preventie)",
+    "gewicht": 2
+   },
+   {
+    "punt": "Stijging in ontwikkelingslanden (meer suiker, geen fluoride/zorg)",
+    "gewicht": 2
+   },
+   {
+    "punt": "Kritische lezing: gemiddelde verbergt polarisatie, drempel en methode",
+    "gewicht": 1
+   }
+  ]
+ },
+ {
+  "id": "pm:open:volksgezondheid-13",
+  "sectie": "pm3-tandbederf-belgie",
+  "hoofdstuk": "PM3",
+  "bron": "H3 · Tandbederf in België",
+  "concepten": [
+   "cariesmeting"
+  ],
+  "vraag": "Een kaart van Vlaanderen toont de cariëservaring bij 7-jarigen per regio. Wat zie je en wat betekent dat?",
+  "model": "Het kaartje komt uit Signal Tandmobiel (1996-2001), een longitudinale studie bij een representatieve steekproef van 4468 Vlaamse kinderen (gestratificeerde clustersteekproef van scholen), die elk jaar door getrainde en gekalibreerde onderzoekers werden onderzocht. Het toont de cariëservaring bij 7-jarigen per regio: een oost-west-gradiënt, met de hoogste aantasting in het oosten (Limburg, oostelijk Antwerpen) en de laagste in het westen (West-Vlaanderen). Betekenis: mondgezondheid is niet gelijk verdeeld; zulke data tonen waar gerichte preventie nodig is. Representativiteit en calibratie zijn voorwaarden om zo'n kaart te mogen interpreteren.",
+  "checklist": [
+   {
+    "punt": "Bron: Signal Tandmobiel, representatief en gekalibreerd",
+    "gewicht": 1
+   },
+   {
+    "punt": "Oost-west-gradiënt: oosten (Limburg) hoger, westen lager",
+    "gewicht": 2
+   },
+   {
+    "punt": "Implicatie: regionale ongelijkheid, gerichte preventie",
+    "gewicht": 2
+   }
+  ]
+ },
+ {
+  "id": "pm:open:volksgezondheid-14",
+  "sectie": "pm13-hoeveel-tandartsen-hebben-we",
+  "hoofdstuk": "PM13",
+  "bron": "H13 · Hoeveel tandartsen hebben we nodig?",
+  "concepten": [
+   "beroep-erkenning"
+  ],
+  "vraag": "Wat doet de Planningscommissie en welk effect heeft haar werk op de mondgezondheid van de bevolking?",
+  "model": "De Planningscommissie (Medisch Aanbod) van de FOD Volksgezondheid bestaat uit vertegenwoordigers van de zorgberoepen, met werkgroepen per beroep (ook tandartsen). Ze bepaalt de behoefte aan zorgverleners met toekomstprojecties op basis van mathematische modellen (demografie en leeftijd van de tandartsen, gender en werktijd, epidemiologie, socioculturele verwachtingen, beleid en technologie) en adviseert de minister over de contingentering: een quotum, een maximum aantal nieuwe zorgverleners dat een RIZIV-nummer kan krijgen. Sinds 2021 bepalen de deelregeringen subquota; het toelatingsexamen is het selectie-instrument. Effect op de mondgezondheid: genoeg tandartsen maken zorg bereikbaar, een overaanbod (zoals in Brazilië) is slecht voor beroep en volksgezondheid en duur voor de ziekteverzekering. Een te krappe planning geeft tekorten, regionale verschillen en wachttijden, en via deconventionering een slechtere toegankelijkheid voor kwetsbare groepen.",
+  "checklist": [
+   {
+    "punt": "Samenstelling: FOD Volksgezondheid, vertegenwoordigers zorgberoepen",
+    "gewicht": 1
+   },
+   {
+    "punt": "Bepaalt behoeften via toekomstprojecties (demografie, epidemiologie, ...)",
+    "gewicht": 2
+   },
+   {
+    "punt": "Adviseert de minister over contingentering/quota (RIZIV-nummers)",
+    "gewicht": 2
+   },
+   {
+    "punt": "Effect: toegankelijkheid; overaanbod vermijden en tekorten voorkomen",
+    "gewicht": 2
+   }
+  ]
+ },
+ {
+  "id": "pm:open:biofilm-1",
+  "sectie": "pm4-fasen-biofilmvorming",
+  "hoofdstuk": "PM4",
+  "bron": "H4 · De fasen van biofilmvorming",
+  "concepten": [
+   "biofilmvorming"
+  ],
+  "vraag": "Beschrijf hoe de dentale biofilm ontstaat vanaf een schoon tandoppervlak. Welke rol speelt de verworven pellikel?",
+  "model": "(1) Na het poetsen adsorberen binnen minuten speekseleiwitten op het glazuur: de verworven pellikel. Dat celvrije eiwitfilmpje heeft een dubbele rol: het beschermt het glazuur (ook tegen zuren) en het is de hechtingsbasis voor bacteriën. (2) Pioniers, vooral streptococcen, hechten zich aan receptoren in de pellikel (eerst zwakke, omkeerbare krachten, dan specifieke, sterkere binding). (3) Co-aggregatie en groei: latere kolonisten hechten zich aan de pioniers, de bacteriën maken een extracellulaire matrix (EPS) en de biofilm rijpt. (4) Uiteindelijk ontstaat een stabiele, diverse climax community; bacteriën kunnen ook loskomen en zich elders verspreiden. Kort: pellikel → pioniers → co-aggregatie → climax community. Omdat de opbouw na elke reiniging opnieuw begint, moet je dagelijks mechanisch verstoren.",
+  "checklist": [
+   {
+    "punt": "Verworven pellikel: speekseleiwitten binnen minuten, beschermt én hechtingsbasis",
+    "gewicht": 3
+   },
+   {
+    "punt": "Pioniers (streptococcen) hechten aan de pellikel",
+    "gewicht": 2
+   },
+   {
+    "punt": "Co-aggregatie, groei en matrix (EPS)",
+    "gewicht": 2
+   },
+   {
+    "punt": "Climax community als eindtoestand",
+    "gewicht": 1
+   }
+  ]
+ },
+ {
+  "id": "pm:open:biofilm-2",
+  "sectie": "pm4-waarom-is-biofilm-zo",
+  "hoofdstuk": "PM4",
+  "bron": "H4 · Waarom is biofilm zo moeilijk te verwijderen?",
+  "concepten": [
+   "biofilm-eigenschappen"
+  ],
+  "vraag": "Tandplaque is een biofilm. Wat betekent dat, en welke implicaties heeft het voor de preventie?",
+  "model": "Tandplaque is geen hoopje losse bacteriën maar een biofilm: een georganiseerde gemeenschap op de pellikel, ingebed in een matrix, met communicatie tussen de bacteriën. Gevolgen van die organisatie: een ruimere habitat met micro-omgevingen, meer metabole diversiteit en efficiëntie, een veel hogere resistentie tegen antimicrobiële middelen (factor 2 tot 1000), omgevingsstress en het immuunsysteem, en een hoger pathogeen vermogen (synergie). Implicaties voor preventie: (1) de structuur moet dagelijks mechanisch verstoord worden (poetsen, interdentaal, scalen), want de opbouw begint telkens opnieuw; (2) chemische middelen zijn aanvullend en werken slecht op een rijpe biofilm; (3) omdat het om een ecologisch evenwicht gaat, stuur je het milieu bij (suiker, speeksel, fluoride) in plaats van één bacterie uit te roeien.",
+  "checklist": [
+   {
+    "punt": "Biofilm = georganiseerde gemeenschap op pellikel in matrix",
+    "gewicht": 2
+   },
+   {
+    "punt": "Veel resistenter (2-1000×) tegen antimicrobiële middelen en afweer",
+    "gewicht": 2
+   },
+   {
+    "punt": "Implicatie: dagelijks mechanisch verstoren",
+    "gewicht": 2
+   },
+   {
+    "punt": "Chemische middelen enkel aanvullend",
+    "gewicht": 1
+   },
+   {
+    "punt": "Ecologisch sturen in plaats van uitroeien",
+    "gewicht": 1
+   }
+  ]
+ },
+ {
+  "id": "pm:open:biofilm-3",
+  "sectie": "pm4-dualistische-karakter-biofilm",
+  "hoofdstuk": "PM4",
+  "bron": "H4 · Het dualistische karakter van de biofilm",
+  "concepten": [
+   "dualistische-biofilm"
+  ],
+  "vraag": "Leg het dualistische karakter van de dentale biofilm uit.",
+  "model": "De dentale biofilm heeft twee gezichten. Beschermend: hij hoort bij de afweer via kolonisatieresistentie (hij bezet hechtingsplaatsen, concurreert om voedsel, maakt het milieu vijandig en produceert remmende stoffen), en biofilm en pellikel beschermen de tand tegen erosie. Schadelijk: als het evenwicht verstoord raakt (bv. door frequent suiker), veroorzaakt hij cariës (zuurproductie) en gingivitis/parodontitis (ontsteking). Of hij helpt of schaadt, hangt af van de samenstelling en het milieu, niet van zijn aanwezigheid alleen: biofilm is normaal en nuttig, ziekte ontstaat door een verstoord evenwicht. Preventie stuurt dus bij in plaats van te steriliseren.",
+  "checklist": [
+   {
+    "punt": "Beschermend: kolonisatieresistentie",
+    "gewicht": 2
+   },
+   {
+    "punt": "Beschermend tegen erosie (pellikel/biofilm)",
+    "gewicht": 1
+   },
+   {
+    "punt": "Schadelijk: cariës en gingivitis/parodontitis bij verstoord evenwicht",
+    "gewicht": 2
+   },
+   {
+    "punt": "Samenstelling en milieu bepalen, niet aanwezigheid",
+    "gewicht": 2
+   }
+  ]
+ },
+ {
+  "id": "pm:open:biofilm-4",
+  "sectie": "pm4-is-normale-mondflora-nuttig",
+  "hoofdstuk": "PM4",
+  "bron": "H4 · Is de normale mondflora nuttig? Kolonisatieresistentie",
+  "concepten": [
+   "dualistische-biofilm"
+  ],
+  "vraag": "Wat is kolonisatieresistentie en wat is de impact ervan op de mondgezondheid?",
+  "model": "Kolonisatieresistentie betekent dat de residente (normale) mondflora deel uitmaakt van de afweer: ze vormt een barrière tegen transiënte, mogelijk pathogene micro-organismen. Dat gebeurt op vier manieren: ze bezet de aanhechtingsplaatsen, ze concurreert voor essentiële voedingsstoffen, ze maakt de omgeving vijandig voor indringers, en ze produceert remmende stoffen zoals bacteriocines en waterstofperoxide. Impact op de mondgezondheid: wie de normale flora uitroeit (langdurige breedspectrumantibiotica, agressieve antiseptica), neemt die bescherming weg en maakt plaats voor opportunisten zoals candida. Preventie wil de biofilm daarom in evenwicht houden, niet steriliseren.",
+  "checklist": [
+   {
+    "punt": "Normale flora als afweerbarrière tegen transiënte pathogenen",
+    "gewicht": 2
+   },
+   {
+    "punt": "Vier mechanismen (plaatsen bezetten, voedselconcurrentie, vijandig milieu, remmende stoffen)",
+    "gewicht": 2
+   },
+   {
+    "punt": "Uitroeien flora → opportunisten (candida)",
+    "gewicht": 2
+   },
+   {
+    "punt": "Preventie: evenwicht bewaren, niet steriliseren",
+    "gewicht": 1
+   }
+  ]
+ },
+ {
+  "id": "pm:open:biofilm-5",
+  "sectie": "pm4-overdracht-verticaal-horizontaal",
+  "hoofdstuk": "PM4",
+  "bron": "H4 · Overdracht: verticaal en horizontaal",
+  "concepten": [
+   "transmissie"
+  ],
+  "vraag": "Leg verticale en horizontale transmissie van cariogene bacteriën uit. Wat is het verband met preventie?",
+  "model": "De eerste cariogene bacteriën (S. mutans) krijgt een kind via het speeksel van een ander. Verticale transmissie: van ouder (meestal de moeder) naar kind, bv. de speen aflikken, de lepel delen, een kusje op de mond. Horizontale transmissie: tussen broers en zussen of in de kinderopvang. Hoe hoger de bacteriële lading bij de moeder (door haar eigen onbehandelde cariës), hoe groter de kans op vroege kolonisatie, en vroege vestiging geeft veel meer cariës. Link met preventie: ingrijpen bij de ouders (eigen cariës laten behandelen, bacteriële lading verlagen met fluoride, xylitol of eventueel chloorhexidine), speekselcontact vermijden en weinig suiker geven zodat S. mutans geen voordeel krijgt. Dat is 'primaire primaire preventie': ingrijpen vóór de aandoening kan optreden.",
+  "checklist": [
+   {
+    "punt": "Verticaal: ouder → kind via speeksel, met voorbeelden",
+    "gewicht": 2
+   },
+   {
+    "punt": "Horizontaal: broers/zussen, kinderopvang",
+    "gewicht": 2
+   },
+   {
+    "punt": "Lading bij de moeder bepaalt vroege kolonisatie, vroeg = meer cariës",
+    "gewicht": 1
+   },
+   {
+    "punt": "Preventie via de ouders (behandelen, lading verlagen, speekselcontact vermijden)",
+    "gewicht": 2
+   },
+   {
+    "punt": "Primaire primaire preventie",
+    "gewicht": 1
+   }
+  ]
+ },
+ {
+  "id": "pm:open:biofilm-6",
+  "sectie": "pm4-window-of-infectivity",
+  "hoofdstuk": "PM4",
+  "bron": "H4 · Window of infectivity",
+  "concepten": [
+   "window-of-infectivity"
+  ],
+  "teControleren": true,
+  "twijfel": "Z2 noemt een mediaan van 26 maanden en een tweede venster op 6-12 jaar; dat staat niet in H4, die vooral benadrukt dat er geen vast venster is.",
+  "vraag": "Wat is de 'window of infectivity'? Wat is het effect op de cariësgevoeligheid en de link met preventie?",
+  "model": "Caufield (1993) beschreef een 'window of infectivity': een periode tussen 19 en 31 maanden waarin het kind het gevoeligst is voor kolonisatie met S. mutans, omdat de tanden doorbreken en nieuwe oppervlakken bieden. Nu weten we dat er geen vast venster is: S. mutans wordt soms al vóór de tanddoorbraak gevonden, en de overdracht is zowel verticaal als horizontaal. Effect op cariësgevoeligheid: de pioniers bepalen sterk wat volgt; hoe vroeger S. mutans zich vestigt, hoe meer cariës op jonge leeftijd (vestiging vóór 2 jaar gaf op 4 jaar een dfs van 10,6, vestiging na 4 jaar 0,3). Link met preventie: de kolonisatie uitstellen of de lading verlagen via de ouders, hygiëne rond fopspeen en lepel, en weinig suiker in die periode.",
+  "checklist": [
+   {
+    "punt": "Klassiek: periode 19-31 maanden van verhoogde gevoeligheid (Caufield)",
+    "gewicht": 2
+   },
+   {
+    "punt": "Nuance: geen vast venster, S. mutans soms al vóór doorbraak",
+    "gewicht": 2
+   },
+   {
+    "punt": "Vroege vestiging → veel meer cariës",
+    "gewicht": 2
+   },
+   {
+    "punt": "Preventie: kolonisatie uitstellen/lading verlagen via ouders, weinig suiker",
+    "gewicht": 2
+   }
+  ]
+ },
+ {
+  "id": "pm:open:biofilm-7",
+  "sectie": "pm4-jobs-onderhoudsdienst",
+  "hoofdstuk": "PM4",
+  "bron": "H4 · De jobs van de onderhoudsdienst",
+  "concepten": [
+   "speeksel"
+  ],
+  "vraag": "Hoe neutraliseert speeksel zuren in de mond?",
+  "model": "Speeksel brengt de pH na een zuurstoot terug op drie manieren. (1) Buffering: bicarbonaat is de belangrijkste buffer (actief bij pH 5-7, ± 50% van de capaciteit in rust en ± 90% bij stimulatie), fosfaat werkt vooral in rustspeeksel (pH 6-8), eiwitten bij lage pH (< 5), vooral in pellikel en biofilm. (2) Klaring: zuren en suikers worden verdund en weggeslikt. (3) Alkaliproductie: bacteriën zetten ureum (en arginine) om in ammoniak. Meer speekselvloed betekent meer bicarbonaat en dus een hogere pH: daarom helpt kauwen na de maaltijd. Daarnaast houden statherinen en PRP's het speeksel oververzadigd aan calcium en fosfaat, wat remineralisatie mogelijk maakt. Dit geldt voor bacteriële zuren (cariës) en voor zuren uit voeding en maag (erosie).",
+  "checklist": [
+   {
+    "punt": "Bicarbonaat als belangrijkste buffer, stijgt bij stimulatie",
+    "gewicht": 2
+   },
+   {
+    "punt": "Fosfaat- en eiwitbuffer met hun pH-bereik",
+    "gewicht": 1
+   },
+   {
+    "punt": "Klaring: verdunnen en wegslikken",
+    "gewicht": 2
+   },
+   {
+    "punt": "Alkaliproductie uit ureum/arginine",
+    "gewicht": 1
+   },
+   {
+    "punt": "Oververzadiging Ca/P → remineralisatie",
+    "gewicht": 1
+   }
+  ]
+ },
+ {
+  "id": "pm:open:biofilm-8",
+  "sectie": "pm1-tandbederf",
+  "hoofdstuk": "PM1",
+  "bron": "H1 · Tandbederf (cariës)",
+  "concepten": [
+   "multifactorieel"
+  ],
+  "vraag": "Hoe kan iemand met veel plaque cariësvrij blijven, terwijl iemand met amper plaque na bestraling van hoofd en hals toch veel cariës krijgt?",
+  "model": "Cariës is multifactorieel: plaque is een noodzakelijke maar geen voldoende oorzaak. Of er cariës ontstaat, hangt af van de balans tussen de- en remineralisatie. Iemand met veel plaque kan cariësvrij blijven als de biofilm weinig cariogeen is en het milieu gunstig: weinig en zelden suiker, veel fluoride, goed speeksel (hoge vloed en buffer). Iemand met amper plaque kan toch veel cariës krijgen als het speeksel wegvalt, bv. na bestraling van hoofd en hals: geen buffer, geen klaring, geen Ca/P-oververzadiging, zodat zelfs een kleine hoeveelheid biofilm bij suikerinname het glazuur snel aantast. Niet de hoeveelheid plaque maar het milieu (suikerfrequentie, speeksel, fluoride) bepaalt de schade.",
+  "checklist": [
+   {
+    "punt": "Cariës multifactorieel: plaque noodzakelijk maar niet voldoende",
+    "gewicht": 2
+   },
+   {
+    "punt": "Veel plaque zonder cariës: weinig suiker, fluoride, goed speeksel",
+    "gewicht": 2
+   },
+   {
+    "punt": "Weinig plaque met cariës: speeksel weggevallen (bestraling)",
+    "gewicht": 2
+   },
+   {
+    "punt": "Milieu/balans bepaalt, niet hoeveelheid",
+    "gewicht": 1
+   }
+  ]
+ },
+ {
+  "id": "pm:open:voeding-1",
+  "sectie": "pm5-b-wat-doet-voeding",
+  "hoofdstuk": "PM5",
+  "bron": "H5 · B. Wat doet voeding vóór de doorbraak?",
+  "concepten": [
+   "voeding-mondaandoeningen"
+  ],
+  "vraag": "Welke mondaandoeningen zijn een gevolg van voeding en voedingsgewoonten? Bespreek ook de risicogroepen.",
+  "model": "Volg de tijdslijn. Vóór de doorbraak: voeding beïnvloedt de vorming (foliumzuurtekort en schisis; tekort aan bouwstenen geeft ontwikkelingsdefecten van het glazuur). Na de doorbraak, lokaal: cariës door de frequentie van suikers (frequentie wint van hoeveelheid), erosie door zuren in voeding en drank, mondkanker door alcohol (zeker samen met tabak). Via de voedingstoestand: ondervoeding (infecties, gingivitis, xerostomie; scheurbuik bij vitamine C-tekort; vicieuze cirkel met minder eigen tanden), overgewicht en diabetes (systemische ontsteking, ernstiger parodontitis, wortelcariës). Risicogroepen: eetstoornissen (anorexia, boulimia: braken geeft erosie palatinaal in de bovenkaak), reflux (palatinale erosie), gezondheidsfreaks (veel zure en zoete momenten: rauwkost met dressing, citrus, sapjes, gedroogd fruit) en sporters (sportdranken, gels, dehydratatie, mondademhaling).",
+  "checklist": [
+   {
+    "punt": "Pre-eruptief: ontwikkelingsdefecten, schisis/foliumzuur",
+    "gewicht": 1
+   },
+   {
+    "punt": "Lokaal: cariës (suikerfrequentie), erosie (zuren), mondkanker (alcohol)",
+    "gewicht": 2
+   },
+   {
+    "punt": "Via voedingstoestand: ondervoeding, scheurbuik, obesitas/diabetes en parodontitis",
+    "gewicht": 2
+   },
+   {
+    "punt": "Eetstoornissen/reflux: palatinale erosie",
+    "gewicht": 2
+   },
+   {
+    "punt": "Gezondheidsfreaks en sporters: zure en suikerrijke momenten",
+    "gewicht": 1
+   }
+  ]
+ },
+ {
+  "id": "pm:open:voeding-2",
+  "sectie": "pm5-acidogeen-of-cariogeen",
+  "hoofdstuk": "PM5",
+  "bron": "H5 · Acidogeen of cariogeen?",
+  "concepten": [
+   "cariogeniteit"
+  ],
+  "vraag": "Hoe kan je testen of een voedingsmiddel cariogeen is?",
+  "model": "Onderscheid acidogeen en cariogeen. Acidogeen = hoe zuur wordt de plaque: je meet de plaque-pH na het testvoedsel (micro-elektrode of telemetrie via een elektrode in een prothese) en vergelijkt met 10% sucrose (positieve controle) en 10% sorbitol (negatieve controle). Dat geeft een Stephan-curve, maar nog geen letsel. Cariogeen = ontstaat er echt een letsel: in-situmodellen (glazuurblokje in een apparaatje in de mond, daarna het mineraalverlies meten), dierproeven (ratten, vergeleken met sucrose) en klinische studies. Die zijn relevanter maar duurder en trager. Het tandvriendelijk-logo is een acidogene uitspraak: de plaque-pH mag niet onder 5,7 zakken tijdens en tot 30 minuten na het eten.",
+  "checklist": [
+   {
+    "punt": "Acidogeen ≠ cariogeen",
+    "gewicht": 2
+   },
+   {
+    "punt": "Plaque-pH-meting (telemetrie), referentie 10% sucrose/sorbitol",
+    "gewicht": 2
+   },
+   {
+    "punt": "In-situmodellen, dierproeven, klinische studies voor cariogeniteit",
+    "gewicht": 2
+   },
+   {
+    "punt": "Tandvriendelijk-logo: pH niet < 5,7 tot 30 min",
+    "gewicht": 1
+   }
+  ]
+ },
+ {
+  "id": "pm:open:voeding-3",
+  "sectie": "pm5-wat-maakt-drank-erosief",
+  "hoofdstuk": "PM5",
+  "bron": "H5 · Wat maakt een drank erosief?",
+  "concepten": [
+   "erosie"
+  ],
+  "vraag": "Waarom hangt de erosieve schade van een drank af van het soort zuur, en niet alleen van de pH?",
+  "model": "Niet alleen de pH bepaalt hoe erosief een drank is. De titreerbare aciditeit (de zuurlading die geneutraliseerd moet worden) telt mee, net als chelatie: citraat bindt calcium en trekt het actief uit het glazuur. Daarom is citroenzuur erosiever dan veel andere zuren, en zijn vruchtensappen ondanks een minder lage pH erosiever dan frisdranken (appelsiensap pH 3,7 demineraliseert bij langer contact meer dan cola pH 2,6). Verder: een drank met toegevoegd calcium/fosfaat is minder erosief, warme zure dranken zijn erosiever, en de consumptiewijze (nippen, laten rondgaan) verlengt de contacttijd.",
+  "checklist": [
+   {
+    "punt": "pH én titreerbare aciditeit",
+    "gewicht": 2
+   },
+   {
+    "punt": "Citraat als chelator van calcium → citroenzuur extra erosief",
+    "gewicht": 3
+   },
+   {
+    "punt": "Ca/P-gehalte en temperatuur van de drank",
+    "gewicht": 1
+   },
+   {
+    "punt": "Voorbeeld: vruchtensap erosiever dan frisdrank ondanks hogere pH",
+    "gewicht": 1
+   }
+  ]
+ },
+ {
+  "id": "pm:open:voeding-4",
+  "sectie": "pm8-niet-cariogene-zoetstoffen-intens",
+  "hoofdstuk": "PM8",
+  "bron": "H8 · Niet-cariogene zoetstoffen: intens of bulk",
+  "concepten": [
+   "zoetstoffen"
+  ],
+  "vraag": "Bespreek suikervervangers en zoetstoffen. Tot welke groep behoort sorbitol, hoe cariogeen is het en wat zijn de nadelen?",
+  "model": "Suikervervangers (sucrosevervangers) zijn nieuwe koolhydraten die als goedkope vervanger dienen; een deel is cariogeen (glucosepolymeren zoals maltodextrine, IMO's, sucromalt, FOS), een deel laag of niet-cariogeen (tagatose, trehalose, sucrose-isomeren zoals palatinose). Niet-cariogene zoetstoffen zijn ofwel intens (niet-calorisch, 30-3000× zoeter dan sucrose, geen bulk: aspartaam, acesulfaam-K, cyclamaat, saccharine, stevia), ofwel bulkzoetstoffen (calorisch, ± 2 kcal/g, zoetheid én bulk): vooral de suikeralcoholen of polyolen (sorbitol, xylitol, mannitol, maltitol, lactitol, isomalt, erytritol). Sorbitol: suikeralcohol met 6 C, door de meeste plaquebacteriën niet of traag gefermenteerd (induceerbare enzymen, meer ethanol en formiaat, minder melkzuur); de pH zakt zelden onder 5,7, dus laag cariogeen. Xylitol (5 C) wordt niet gefermenteerd en werkt bacteriostatisch op S. mutans. Tegenindicaties en nadelen: polyolen worden slechts gedeeltelijk opgenomen en geven bij hoge dosis osmotische diarree (sorbitol vanaf 50 g/dag, mannitol boven 20 g/dag), dus niet onder 3 jaar. Bij aspartaam (bron van fenylalanine) opletten bij fenylketonurie. Bij een droge mond of chronische hoge inname kan de plaque zich deels aanpassen aan sorbitol.",
+  "checklist": [
+   {
+    "punt": "Suikervervangers: deel cariogeen (maltodextrine, FOS), deel laag/niet-cariogeen",
+    "gewicht": 2
+   },
+   {
+    "punt": "Intense (niet-calorisch, geen bulk) tegenover bulkzoetstoffen (polyolen)",
+    "gewicht": 2
+   },
+   {
+    "punt": "Sorbitol: polyol, traag gefermenteerd, pH zelden < 5,7, laag cariogeen",
+    "gewicht": 2
+   },
+   {
+    "punt": "Voorbeelden van polyolen en intense zoetstoffen",
+    "gewicht": 1
+   },
+   {
+    "punt": "Nadeel: osmotische diarree, niet < 3 jaar; aspartaam en PKU",
+    "gewicht": 2
+   }
+  ]
+ },
+ {
+  "id": "pm:open:voeding-5",
+  "sectie": "pm5-moedermelk-tegenover-koemelk",
+  "hoofdstuk": "PM5",
+  "bron": "H5 · Moedermelk tegenover koemelk",
+  "concepten": [
+   "borstvoeding"
+  ],
+  "vraag": "Welke rol speelt borstvoeding bij cariës, en welke aanbevelingen geef je?",
+  "model": "Moedermelk bevat meer lactose dan koemelk (± 7% tegenover 4-5%) en minder calcium en fosfaat: in theorie iets cariogener. Epidemiologisch gaat borstvoeding toch samen met minder cariës, waarschijnlijk mee door sociaal-economische factoren en minder suikergebruik in die gezinnen. Borstvoeding tot ± 12 maanden geeft geen verhoogd risico. Het risico stijgt bij langdurige on-demand en nachtelijke borstvoeding na 12 maanden (en zeker na 2 jaar), samen met extra suikerrijke voeding en frequent snacken, omdat de speekselstroom 's nachts laag is. Aanbeveling: borstvoeding blijft de beste voeding voor een zuigeling en moet aangemoedigd worden; vanaf de eerste tand poetsen met fluoridetandpasta; na het poetsen 's nachts alleen water; nachtelijke voedingen na 12 maanden afbouwen.",
+  "checklist": [
+   {
+    "punt": "Meer lactose, minder Ca/P dan koemelk",
+    "gewicht": 2
+   },
+   {
+    "punt": "Epidemiologisch toch minder cariës (SES, minder suiker)",
+    "gewicht": 1
+   },
+   {
+    "punt": "Risico bij nachtelijke/on-demand voeding na 12 maanden",
+    "gewicht": 2
+   },
+   {
+    "punt": "Aanbeveling: aanmoedigen, poetsen vanaf eerste tand, 's nachts alleen water",
+    "gewicht": 2
+   }
+  ]
+ },
+ {
+  "id": "pm:open:voeding-6",
+  "sectie": "pm7-tandpasta-volgens-leeftijd",
+  "hoofdstuk": "PM7",
+  "bron": "H7 · Tandpasta volgens leeftijd (EAPD 2019)",
+  "concepten": [
+   "jong-kind"
+  ],
+  "vraag": "Welke adviezen geef je aan de ouders van een peuter van 2 jaar?",
+  "model": "Tandpasta: een kindertandpasta van 1000 ppm, hoeveelheid ter grootte van een rijstkorrel tot 2 jaar en vanaf 2 jaar ter grootte van een erwt, 2× per dag, de laatste keer vlak voor het slapen; uitspuwen, niet naspoelen. Een volwassene poetst (na) tot ongeveer 7-8 jaar, want het kind heeft de motoriek nog niet. Voeding: 's nachts en na het poetsen alleen water, geen sap of melk met suiker in de fles; suiker en zoete dranken beperken tot de maaltijden (frequentie wint van hoeveelheid), water als dorstlesser; nachtelijke voedingen afbouwen. Verder: speekselcontact vermijden (speen of lepel niet aflikken), eigen cariës van de ouders laten behandelen, en regelmatig naar de tandarts. Bewaar tandpasta buiten bereik (accidentele inname).",
+  "checklist": [
+   {
+    "punt": "1000 ppm, rijstkorrel < 2 jaar / erwt vanaf 2 jaar, 2×/dag",
+    "gewicht": 3
+   },
+   {
+    "punt": "Uitspuwen, niet naspoelen; laatste keer voor het slapen",
+    "gewicht": 1
+   },
+   {
+    "punt": "Ouder poetst na tot ± 7-8 jaar",
+    "gewicht": 2
+   },
+   {
+    "punt": "'s Nachts alleen water; suiker bij de maaltijden",
+    "gewicht": 2
+   },
+   {
+    "punt": "Transmissie vermijden en ouders laten behandelen",
+    "gewicht": 1
+   }
+  ]
+ },
+ {
+  "id": "pm:open:voeding-7",
+  "sectie": "pm5-welke-melk-is-minst",
+  "hoofdstuk": "PM5",
+  "bron": "H5 · Welke melk is het minst riskant?",
+  "concepten": [
+   "sojamelk"
+  ],
+  "vraag": "Is sojadrink een tandvriendelijk alternatief voor koemelk? Verklaar.",
+  "model": "Sojadrink (en andere plantaardige 'melk') is anders samengesteld dan koemelk: hij mist de anticariogene melkcomponenten (caseïne, voldoende calcium en fosfaat) en bevat vaak toegevoegde suikers, zoals glucose of maltodextrines. Daardoor is hij meer acidogeen dan koemelk en niet automatisch tandvriendelijk, zeker in de fles of 's nachts. Koemelk is daarentegen niet-cariogeen: lactose is de minst acidogene suiker en melk bevat calcium, fosfaat, eiwitten en lipiden. Advies: lees het etiket, kies een ongezoete variant, en geef 's nachts alleen water.",
+  "checklist": [
+   {
+    "punt": "Mist caseïne en anticariogene melkcomponenten",
+    "gewicht": 2
+   },
+   {
+    "punt": "Bevat vaak toegevoegde suikers (glucose, maltodextrine)",
+    "gewicht": 2
+   },
+   {
+    "punt": "Meer acidogeen dan koemelk, niet automatisch tandvriendelijk",
+    "gewicht": 2
+   },
+   {
+    "punt": "Advies: etiket lezen, ongezoet, 's nachts water",
+    "gewicht": 1
+   }
+  ]
+ },
+ {
+  "id": "pm:open:voeding-8",
+  "sectie": "pm8-sucrosevervangers-prebiotica",
+  "hoofdstuk": "PM8",
+  "bron": "H8 · Sucrosevervangers en \"prebiotica\"",
+  "concepten": [
+   "prebiotica-probiotica"
+  ],
+  "vraag": "Wat zijn prebiotica en probiotica, en wat is hun link met de mondgezondheid?",
+  "model": "Prebiotica zijn stoffen (vaak oligosachariden zoals FOS, inuline) die goede darmbacteriën, zoals lactobacillen en bifidobacteriën, voeden. Probiotica zijn die levende goede bacteriën zelf. Link met de mond: wat goed is voor de darm, is niet automatisch goed voor de tanden. Dezelfde lactobacillen en bifidobacteriën leven ook in de plaque en kunnen daar acidogeen zijn; prebiotische oligosachariden zoals FOS zijn experimenteel even cariogeen als sucrose. Een 'suikervrij' product kan dus fermenteerbare oligosachariden bevatten. Probiotica zouden de plaque minder virulent moeten maken door S. mutans te verdringen, maar ze zijn vaak zelf acidogeen en acidurisch, koloniseren de mond niet blijvend (ze verdwijnen zodra je stopt) en de studies zijn klein en zwak. Conclusie: onvoldoende bewijs om probiotica aan te bevelen als cariëspreventie; voor parodontitis is het mogelijk anders.",
+  "checklist": [
+   {
+    "punt": "Prebiotica = stoffen die goede bacteriën voeden; probiotica = levende bacteriën",
+    "gewicht": 2
+   },
+   {
+    "punt": "Prebiotica (FOS) kunnen in de plaque cariogeen zijn; 'suikervrij' misleidend",
+    "gewicht": 2
+   },
+   {
+    "punt": "Probiotica: lactobacillen/bifido zelf acidogeen, koloniseren niet blijvend",
+    "gewicht": 2
+   },
+   {
+    "punt": "Conclusie: onvoldoende bewijs voor cariëspreventie",
+    "gewicht": 2
+   }
+  ]
+ },
+ {
+  "id": "pm:open:voeding-9",
+  "sectie": "pm7-reservoirs-retentie",
+  "hoofdstuk": "PM7",
+  "bron": "H7 · Reservoirs en retentie",
+  "concepten": [
+   "fluoride-advies"
+  ],
+  "vraag": "Poets je beter vóór of na het eten? Bespreek voor- en nadelen en geef een advies.",
+  "model": "Vóór het eten poetsen: dan zit er fluoride in de mond (mucosa en plaque houden het tot uren vast) op het moment van de zuuraanval tijdens het eten; theoretisch daarom het best. Nadeel: voedselresten en suikers blijven na de maaltijd achter. Na het eten poetsen: de voedselresten en de nieuwe biofilm worden weggehaald. Maar na iets zuurs is het glazuur verweekt: wie dan meteen poetst, schuurt het weg (erosie + abrasie). Advies: 2× per dag met fluoridetandpasta, de laatste keer vlak voor het slapen (lage speekselstroom), uitspuwen en niet naspoelen. Na een zure maaltijd of drank eerst met water spoelen en een halfuur tot een uur wachten; na melk of natuuryoghurt mag je gewoon poetsen.",
+  "checklist": [
+   {
+    "punt": "Vóór: fluoridereservoir aanwezig tijdens de zuuraanval",
+    "gewicht": 2
+   },
+   {
+    "punt": "Na: voedselresten weg, maar na zuur → abrasie van verweekt glazuur",
+    "gewicht": 2
+   },
+   {
+    "punt": "Na zuur ½-1 uur wachten, eerst spoelen met water",
+    "gewicht": 2
+   },
+   {
+    "punt": "Laatste poetsbeurt voor het slapen, niet naspoelen",
+    "gewicht": 1
+   }
+  ]
+ },
+ {
+  "id": "pm:open:voeding-10",
+  "sectie": "pm5-eetstoornissen",
+  "hoofdstuk": "PM5",
+  "bron": "H5 · Eetstoornissen",
+  "concepten": [
+   "voeding-mondaandoeningen"
+  ],
+  "vraag": "Welke afwijkende (eet)gedragingen hebben gevolgen voor de mondgezondheid?",
+  "model": "Afwijkende gedragingen met gevolgen voor de mond: eetstoornissen, vooral boulimia en anorexia met zelfopgewekt braken (maagzuur geeft erosie, typisch palatinaal in de bovenkaak) en orthorexia (eenzijdige, deficiënte voeding); reflux (intrinsiek zuur, palatinale erosie); frequent nippen of laten rondgaan van zure of suikerrijke dranken ('sipping'); gezondheidsfreaks met veel zure en zoete momenten; sporters met sportdranken en gels; nachtelijk drinken uit de fles; alcoholmisbruik (mondkanker, vooral met tabak); en onmiddellijk en hard poetsen na iets zuurs. De tandarts herkent het patroon (erosiepatroon, cariëspatroon), bespreekt het respectvol en verwijst door waar nodig (huisarts, diëtist, psycholoog).",
+  "checklist": [
+   {
+    "punt": "Eetstoornissen met braken → palatinale erosie",
+    "gewicht": 2
+   },
+   {
+    "punt": "Reflux",
+    "gewicht": 1
+   },
+   {
+    "punt": "Nippen/sipping van zure of suikerrijke dranken",
+    "gewicht": 2
+   },
+   {
+    "punt": "Sporters, gezondheidsfreaks, nachtelijke fles, alcohol",
+    "gewicht": 1
+   },
+   {
+    "punt": "Herkennen, respectvol bespreken, doorverwijzen",
+    "gewicht": 1
+   }
+  ]
+ },
+ {
+  "id": "pm:open:biofilmcontrole-1",
+  "sectie": "pm6-elektrisch-of-manueel",
+  "hoofdstuk": "PM6",
+  "bron": "H6 · Elektrisch of manueel?",
+  "concepten": [
+   "tandenborstel"
+  ],
+  "vraag": "Vergelijk de manuele en de elektrische tandenborstel. Welke raad je aan, en aan wie?",
+  "model": "Een elektrische borstel is minstens even effectief als een manuele, met een kleine maar consistente extra reductie van plaque en gingivitis (Cochrane 2014: significant voordeel voor plaque, bewijs van matige kwaliteit; Thomassen 2022: hoge zekerheid voor een klein effect). Oscillerend-roterende borstels doen het iets beter dan side-to-side of sonische, maar de klinische relevantie is onduidelijk. Voordelen elektrisch: minder techniekafhankelijk, timer, kwadrant-pacer en druksensor (minder poetstrauma), motiverend, veilig bij correct gebruik. Nadelen: duurder (toestel, opzetkopjes), en een goed uitgevoerde manuele techniek blijft valide. Advies: elektrisch vooral bij beperkte motoriek (artritis, neurologische aandoeningen), orthodontie, parodontale nazorg, lage therapietrouw of wie te hard poetst; anders een goede manuele techniek (zachte borstel, gemodificeerde Bass). Speciale borstels (eenbundelborstel, beugelborstel) voor moeilijke plaatsen. De kern blijft 2×/dag met fluoridetandpasta, systematisch alle vlakken, en de borstel om de 3 maanden vervangen.",
+  "checklist": [
+   {
+    "punt": "Elektrisch minstens even effectief, klein extra voordeel",
+    "gewicht": 2
+   },
+   {
+    "punt": "Oscillerend-roterend iets beter dan sonisch/side-to-side",
+    "gewicht": 1
+   },
+   {
+    "punt": "Voordelen (timer, druksensor, minder techniekafhankelijk) en nadelen (kost)",
+    "gewicht": 2
+   },
+   {
+    "punt": "Aanraden bij risicogroepen (motoriek, beugel, lage therapietrouw)",
+    "gewicht": 2
+   },
+   {
+    "punt": "Basis blijft 2×/dag fluoridetandpasta, goede techniek",
+    "gewicht": 1
+   }
+  ]
+ },
+ {
+  "id": "pm:open:biofilmcontrole-2",
+  "sectie": "pm6-welk-hulpmiddel-voor-welke",
+  "hoofdstuk": "PM6",
+  "bron": "H6 · Welk hulpmiddel voor welke ruimte?",
+  "concepten": [
+   "interdentaal"
+  ],
+  "vraag": "Welke methoden van interdentale reiniging bestaan er, en welke is de beste?",
+  "model": "De tandenborstel bereikt de interdentale ruimten niet. Het hulpmiddel kies je volgens de ruimte: type I (de papil vult de ruimte, gezond tandvlees) → tandzijde of tape; type II (papil deels verdwenen) → klein interdentaal borsteltje; type III (grote open ruimte, wortel bloot) → groot interdentaal borsteltje. Er is dus geen absoluut 'beste' middel; waar een rager past, is hij meestal efficiënter dan floss. Kies de grootste rager die zonder forceren past (snug fit): te klein reinigt niet, te groot geeft trauma. Noteer type en maat in het dossier. Reinig eerst interdentaal en poets daarna, zodat de fluoride uit de tandpasta ook tussen de tanden komt. Bij een beugel: beugelborstel plus soft-pick, rager of waterflosser.",
+  "checklist": [
+   {
+    "punt": "Keuze volgens type ruimte (I floss, II kleine rager, III grote rager)",
+    "gewicht": 3
+   },
+   {
+    "punt": "Grootste rager die zonder forceren past",
+    "gewicht": 2
+   },
+   {
+    "punt": "Eerst interdentaal, dan poetsen (fluoride bereikt de ruimte)",
+    "gewicht": 2
+   },
+   {
+    "punt": "Geen universeel beste middel; afstemmen en opvolgen",
+    "gewicht": 1
+   }
+  ]
+ },
+ {
+  "id": "pm:open:biofilmcontrole-3",
+  "sectie": "pm6-is-tandpasta-nodig",
+  "hoofdstuk": "PM6",
+  "bron": "H6 · Is tandpasta nodig?",
+  "concepten": [
+   "tandpasta-nut"
+  ],
+  "vraag": "Is tandpasta noodzakelijk om te poetsen? Waarom poets je best met tandpasta?",
+  "model": "Plaque verwijder je mechanisch, met de borstel en interdentale hulpmiddelen, ook zonder tandpasta. Tandpasta is dus niet strikt noodzakelijk voor de mechanica. Toch poets je best met tandpasta: ze levert fluoride, de belangrijkste cariëspreventie (minder demineralisatie, sneller remineralisatie, een reservoir in de mond), en eventueel andere werkzame stoffen (tinfluoride tegen gingivitis, desensibiliserende stoffen). Ze maakt poetsen ook aangenamer, zodat men langer en liever poetst. Gebruik: 2×/dag, de laatste keer voor het slapen, de juiste ppm en hoeveelheid voor de leeftijd, uitspuwen en niet naspoelen.",
+  "checklist": [
+   {
+    "punt": "Niet nodig voor de mechanische plaqueverwijdering",
+    "gewicht": 2
+   },
+   {
+    "punt": "Wel aangewezen: levert fluoride (cariëspreventie)",
+    "gewicht": 3
+   },
+   {
+    "punt": "Andere werkzame stoffen en comfort/consistentie",
+    "gewicht": 1
+   },
+   {
+    "punt": "Gouden regels: 2×/dag, uitspuwen niet naspoelen, juiste ppm",
+    "gewicht": 1
+   }
+  ]
+ },
+ {
+  "id": "pm:open:biofilmcontrole-4",
+  "sectie": "pm6-welk-fluoridezout",
+  "hoofdstuk": "PM6",
+  "bron": "H6 · Welk fluoridezout?",
+  "concepten": [
+   "fluoride-tandpasta"
+  ],
+  "vraag": "Bespreek de fluorideverbindingen in tandpasta (NaF, MFP, AmF, SnF₂) met hun eigenschappen, voor- en nadelen.",
+  "model": "In tandpasta zit fluoride gebonden aan een zout. Bij gelijke ppm zijn ze allemaal effectief tegen cariës; de verschillen komen van formulering en compatibiliteit. NaF (natriumfluoride): het meest gebruikt, ionisch vrij fluoride, vraagt een compatibel abrasief (silica); niet combineren met calciumcarbonaat (vormt onoplosbaar CaF₂ in de tube). NaMFP (monofluorfosfaat): fluoride covalent gebonden, compatibel met calciumcarbonaat; moet in de mond eerst door fosfatasen gehydrolyseerd worden. AmF (aminefluoride): oppervlakteactief, vormt een film en hecht goed aan het glazuur, licht antibacterieel, vaak met tin; duurder, specifieke smaak. SnF₂ (tinfluoride): extra voordelen: anti-plaque en anti-gingivitis (tin is antibacterieel), desensibiliserend (sluit tubuli) en anti-erosie (tinlaag); nadelen: instabiel zonder goede stabilisatie, verkleuring, metaalsmaak. Daarnaast verschillen tandpasta's in ppm (kinder- tegenover volwassenenpasta), abrasiviteit (RDA), surfactans (SLS of mild) en toegevoegde stoffen. Kies op samenstelling, niet op de claim.",
+  "checklist": [
+   {
+    "punt": "Bij gelijke ppm allemaal effectief; formulering en compatibiliteit bepalen",
+    "gewicht": 2
+   },
+   {
+    "punt": "NaF: ionisch, compatibel met silica, niet met calciumcarbonaat",
+    "gewicht": 2
+   },
+   {
+    "punt": "MFP: compatibel met calciumcarbonaat, hydrolyse door fosfatasen",
+    "gewicht": 2
+   },
+   {
+    "punt": "AmF: oppervlakteactief, hecht, licht antibacterieel",
+    "gewicht": 1
+   },
+   {
+    "punt": "SnF₂: anti-gingivitis, gevoeligheid, erosie; instabiel, verkleuring, smaak",
+    "gewicht": 2
+   }
+  ]
+ },
+ {
+  "id": "pm:open:biofilmcontrole-5",
+  "sectie": "pm7-tandpasta-volgens-leeftijd",
+  "hoofdstuk": "PM7",
+  "bron": "H7 · Tandpasta volgens leeftijd (EAPD 2019)",
+  "concepten": [
+   "fluoride-tandpasta"
+  ],
+  "vraag": "Wat is het verschil tussen een kindertandpasta en een klassieke tandpasta, en welke gebruik je op welke leeftijd?",
+  "model": "Kindertandpasta's verschillen vooral in fluorideconcentratie en hoeveelheid, omdat jonge kinderen tandpasta inslikken en het risico op fluorose in de bouwfase (0-8 jaar) bestaat. Volgens de EAPD (2019): onder 2 jaar 1000 ppm in een rijstkorrel; van 2 tot 6 jaar 1000 ppm in een erwt (meer dan 1000 ppm kan bij hoog risico); vanaf 6 jaar 1450 ppm (volwassenenpasta), 1-2 cm. Kindertandpasta's hebben vaak een mildere smaak, en sommige bevatten te weinig fluoride (bv. 500 ppm): die halen de norm van 1000 ppm niet en beschermen onvoldoende. Een ouder poetst na tot 7-8 jaar.",
+  "checklist": [
+   {
+    "punt": "Verschil in ppm en hoeveelheid volgens leeftijd",
+    "gewicht": 2
+   },
+   {
+    "punt": "< 2 jaar rijstkorrel 1000; 2-6 jaar erwt 1000; ≥ 6 jaar 1450",
+    "gewicht": 3
+   },
+   {
+    "punt": "Reden: inslikken en fluoroserisico in bouwfase",
+    "gewicht": 2
+   },
+   {
+    "punt": "Pasta's onder 1000 ppm halen de norm niet",
+    "gewicht": 1
+   }
+  ]
+ },
+ {
+  "id": "pm:open:biofilmcontrole-6",
+  "sectie": "pm6-droge-mond-welke-tandpasta",
+  "hoofdstuk": "PM6",
+  "bron": "H6 · Droge mond: welke tandpasta? (Maria)",
+  "concepten": [
+   "speciale-monden"
+  ],
+  "vraag": "Welke tandpasta raad je aan bij een patiënt met xerostomie, en waarom?",
+  "model": "Bij een droge mond is er minder buffer en minder speekselspoeling, dus een hoog cariësrisico, en een gevoelige mucosa. Kies daarom: altijd fluoride (≥ 1000-1450 ppm, hoger bij hoog risico); zonder SLS, met een milde surfactans zoals cocamidopropylbetaïne (SLS irriteert de mucosa); mucosabescherming en hydratatie met betaïne en humectantia (glycerol, sorbitol, eventueel xylitol); lage abrasiviteit (RDA < 70) en neutrale pH, geen whitening. Combineer met een gel of spray 's avonds, speekselvervangers of suikervrije kauwgom, en extra fluoride (gel, lak). Let op: sommige speekselvervangers bevatten geen fluoride. Formule gaat boven merk.",
+  "checklist": [
+   {
+    "punt": "Altijd fluoride, hoger bij hoog risico",
+    "gewicht": 2
+   },
+   {
+    "punt": "SLS-vrij, milde surfactans (betaïne)",
+    "gewicht": 2
+   },
+   {
+    "punt": "Lage RDA (< 70), neutrale pH, geen whitening",
+    "gewicht": 2
+   },
+   {
+    "punt": "Humectantia/hydratatie, aanvullend speekselvervanger of kauwgom",
+    "gewicht": 1
+   }
+  ]
+ },
+ {
+  "id": "pm:open:biofilmcontrole-7",
+  "sectie": "pm6-tegen-plaque-gingivitis",
+  "hoofdstuk": "PM6",
+  "bron": "H6 · Tegen plaque en gingivitis (Sam)",
+  "concepten": [
+   "tandpasta-additieven"
+  ],
+  "teControleren": true,
+  "twijfel": "Z2 noemt ±30-40% minder tandsteen; dat cijfer staat niet in H6.",
+  "vraag": "Welke ingrediënten in tandpasta helpen tegen tandsteen, en hoe sterk is het bewijs?",
+  "model": "Anti-tandsteentandpasta's willen de (her)vorming van tandsteen afremmen. Typische stoffen: pyrofosfaten (bv. 5%), pyrofosfaat met een copolymeer (grootste effect), en zinkzouten (zinkchloride, zinkcitraat). De inhibitie van tandsteenvorming is aangetoond, maar er is grote variatie tussen studies, en het is een open vraag of minder tandsteen ook een beter klinisch gezondheidsvoordeel geeft. Bestaand tandsteen moet professioneel verwijderd worden.",
+  "checklist": [
+   {
+    "punt": "Pyrofosfaten (± copolymeer, grootste effect)",
+    "gewicht": 2
+   },
+   {
+    "punt": "Zinkzouten (zinkchloride, zinkcitraat)",
+    "gewicht": 2
+   },
+   {
+    "punt": "Remmen nieuwvorming, verwijderen bestaand tandsteen niet",
+    "gewicht": 1
+   },
+   {
+    "punt": "Klinisch voordeel blijft een open vraag",
+    "gewicht": 1
+   }
+  ]
+ },
+ {
+  "id": "pm:open:biofilmcontrole-8",
+  "sectie": "pm6-tandpasta-aften",
+  "hoofdstuk": "PM6",
+  "bron": "H6 · Tandpasta en aften",
+  "concepten": [
+   "aften-sls"
+  ],
+  "vraag": "Is er een verband tussen tandpasta en aften? Welk advies geef je?",
+  "model": "Er is geen oorzakelijk verband tussen tandpasta in het algemeen en aften (recidiverende aften, RAU). Wel kan SLS (natriumlaurylsulfaat, een schuimmiddel) bij gevoelige personen de frequentie en ernst verhogen, door irritatie en afschilfering van het epitheel. Fluoride zelf is geen probleem. Denk ook aan confounders: lokaal trauma, een zuur dieet, een droge mond, stress. Advies: vraag of de patiënt aften of een branderig gevoel krijgt na het poetsen; laat 4 weken een SLS-vrije tandpasta met 1450 ppm fluoride gebruiken en evalueer; zacht poetsen, geen schurende whiteningpasta.",
+  "checklist": [
+   {
+    "punt": "Geen oorzakelijk verband met tandpasta in het algemeen",
+    "gewicht": 2
+   },
+   {
+    "punt": "SLS kan frequentie/ernst verhogen bij gevoeligen",
+    "gewicht": 2
+   },
+   {
+    "punt": "Fluoride is geen probleem",
+    "gewicht": 1
+   },
+   {
+    "punt": "Advies: 4 weken SLS-vrij met 1450 ppm, evalueren",
+    "gewicht": 2
+   }
+  ]
+ },
+ {
+  "id": "pm:open:biofilmcontrole-9",
+  "sectie": "pm6-homeopathie-tandpasta",
+  "hoofdstuk": "PM6",
+  "bron": "H6 · Homeopathie en tandpasta",
+  "concepten": [
+   "homeopathie"
+  ],
+  "vraag": "Een patiënt volgt een homeopathische behandeling en vraagt welke tandpasta hij mag gebruiken. Wat zeg je?",
+  "model": "Patiënten vragen soms een 'homeopathievriendelijke' tandpasta. Fluoride behouden is compatibel met homeopathie: er is geen hard bewijs dat fluoride of oliën homeopathische middelen 'neutraliseren'. Je kan eventueel sterke essentiële oliën (menthol, eucalyptol) en SLS vermijden, en een milde smaak met weinig schuim kiezen. Evidence-based blijft leidend: fluoridetandpasta is de standaard. Respecteer de voorkeur, leg uit en zoek samen een pasta mét fluoride.",
+  "checklist": [
+   {
+    "punt": "Fluoride behouden is compatibel",
+    "gewicht": 3
+   },
+   {
+    "punt": "Eventueel sterke essentiële oliën en SLS vermijden",
+    "gewicht": 1
+   },
+   {
+    "punt": "Geen bewijs dat fluoride homeopathie neutraliseert",
+    "gewicht": 1
+   },
+   {
+    "punt": "Respecteer voorkeur, kies samen een fluoridepasta",
+    "gewicht": 1
+   }
+  ]
+ },
+ {
+  "id": "pm:open:biofilmcontrole-10",
+  "sectie": "pm6-alcohol-mondspoelingen",
+  "hoofdstuk": "PM6",
+  "bron": "H6 · Alcohol in mondspoelingen",
+  "concepten": [
+   "alcohol-mondspoeling"
+  ],
+  "vraag": "Bespreek de voor- en nadelen van alcohol in een mondspoelmiddel.",
+  "model": "Alcohol dient in een mondspoeling technologisch als oplosmiddel voor de actieve stoffen (bv. essentiële oliën), als smaakdrager en als bewaarmiddel. Nadelen: branderig gevoel en irritatie van de mucosa, uitdroging (slecht bij een droge mond), een vermoedelijk verhoogd risico op mondkanker (alcohol is een carcinogeen, via acetaldehyde), en ongewenst bij kinderen, (ex-)alcoholverslaafden en om religieuze redenen. Alcoholvrije spoelingen zijn in vergelijkende studies minstens even effectief voor plaque en gingivitis: alcohol voegt geen klinische winst toe. Advies: alcoholvrij.",
+  "checklist": [
+   {
+    "punt": "Voordelen: oplosmiddel, smaakdrager, bewaarmiddel",
+    "gewicht": 2
+   },
+   {
+    "punt": "Nadelen: mucosa-irritatie, uitdroging",
+    "gewicht": 2
+   },
+   {
+    "punt": "Carcinogeen / mondkankerrisico; ongewenst bij kinderen, verslaving, religie",
+    "gewicht": 2
+   },
+   {
+    "punt": "Geen klinische winst: alcoholvrij aanraden",
+    "gewicht": 2
+   }
+  ]
+ },
+ {
+  "id": "pm:open:biofilmcontrole-11",
+  "sectie": "pm6-indeling-volgens-werking",
+  "hoofdstuk": "PM6",
+  "bron": "H6 · Indeling volgens werking",
+  "concepten": [
+   "mondspoelingen"
+  ],
+  "vraag": "Wat is een plaque-inhiberende mondspoeling? Deel de spoelingen in volgens hun werking.",
+  "model": "Mondspoelingen deel je in volgens hun werking tegen de biofilm: sterk remmend (chloorhexidine, dankzij zijn substantiviteit), matig remmend (cetylpyridiniumchloride, CPC; essentiële oliën) en cosmetisch (alleen frisse adem). Povidonjodium heeft een breed spectrum, ook tegen schimmels, voor specifieke situaties. Een plaque-inhiberende spoeling remt de opbouw of de vitaliteit van de biofilm, maar een spoeling alleen verwijdert geen plaque: ze raakt vooral de buitenkant van de biofilm. Ze is dus een aanvulling op mechanische reiniging (eerst poetsen, dan spoelen, niet naspoelen). Keuze: CPC of essentiële oliën voor dagelijks onderhoud en langere periodes; CHX kort (bv. na chirurgie, bij uitgesproken gingivitis); bij voorkeur alcoholvrij.",
+  "checklist": [
+   {
+    "punt": "Indeling: sterk (CHX), matig (CPC, EO), cosmetisch",
+    "gewicht": 3
+   },
+   {
+    "punt": "Spoeling verwijdert geen biofilm, enkel aanvulling op mechanische reiniging",
+    "gewicht": 2
+   },
+   {
+    "punt": "CPC/EO voor langdurig onderhoud, CHX kortdurend",
+    "gewicht": 2
+   },
+   {
+    "punt": "Timing: na het poetsen, niet naspoelen",
+    "gewicht": 1
+   }
+  ]
+ },
+ {
+  "id": "pm:open:biofilmcontrole-12",
+  "sectie": "pm6-chloorhexidine",
+  "hoofdstuk": "PM6",
+  "bron": "H6 · Chloorhexidine (CHX)",
+  "concepten": [
+   "chloorhexidine"
+  ],
+  "vraag": "Bespreek chloorhexidine: werkingsmechanisme, vormen en concentraties, techniek, indicaties en nevenwerkingen.",
+  "model": "Werkingsmechanisme: chloorhexidine (CHX) is een kationisch (positief geladen) bisbiguanide dat bindt aan de negatief geladen bacteriële celwand en het celmembraan verstoort: in lage concentratie bacteriostatisch, in hoge concentratie bactericide. Door zijn lading hecht het aan pellikel, tanden en mucosa en komt het traag vrij: de substantiviteit (8-12 uur). Het werkt vooral tegen grampositieven zoals S. mutans. Vormen en concentraties: spoeling 0,2% (hoog, kort), 0,12% (standaard na chirurgie), 0,05% (langdurig gebruik: laagste concentratie); gel of spray waar spoelen moeilijk is; lak of vernis door de tandarts (bv. een CHX-vernis met thymol) als nichetoepassing. Techniek: eerst poetsen, dan spoelen, niet naspoelen; na een SLS-tandpasta ± 30 minuten wachten, want SLS (anionisch) inactiveert CHX. Indicaties: kortdurend bij uitgesproken gingivitis, na chirurgische ingrepen, bij een tijdelijke beperking van de zelfzorg; bij een hoog cariësrisico om S. mutans terug te dringen. Contra-indicaties en nevenwerkingen: niet als chronische dagelijkse spoeling bij gezonden; bruine verkleuring (wegpolijstbaar, vooraf melden), smaakstoornissen, slijmvliesirritatie, meer tandsteen, zelden zwelling van de parotis. Niet langer dan 10 dagen à 2 weken in hoge concentratie.",
+  "checklist": [
+   {
+    "punt": "Kationisch, bindt celwand; laag bacteriostatisch, hoog bactericide",
+    "gewicht": 2
+   },
+   {
+    "punt": "Substantiviteit 8-12 u",
+    "gewicht": 2
+   },
+   {
+    "punt": "Concentraties 0,2 / 0,12 / 0,05% en vormen (spoeling, gel, spray, lak)",
+    "gewicht": 2
+   },
+   {
+    "punt": "Techniek: na poetsen, ± 30 min na SLS-tandpasta",
+    "gewicht": 2
+   },
+   {
+    "punt": "Indicaties kortdurend (gingivitis, chirurgie, hoog cariësrisico)",
+    "gewicht": 1
+   },
+   {
+    "punt": "Nevenwerkingen: verkleuring, smaak, tandsteen, parotis; max 10 d-2 wk",
+    "gewicht": 2
+   }
+  ]
+ },
+ {
+  "id": "pm:open:biofilmcontrole-13",
+  "sectie": "pm6-chloorhexidine",
+  "hoofdstuk": "PM6",
+  "bron": "H6 · Chloorhexidine (CHX)",
+  "concepten": [
+   "chloorhexidine"
+  ],
+  "teControleren": true,
+  "twijfel": "De volgorde (eerst CHX, dan fluoride) is een aanvulling uit Z2; ze staat niet expliciet in H6-H7.",
+  "vraag": "Hoe werken een chloorhexidinelak en een fluoridelak, en welke breng je eerst aan?",
+  "model": "Een CHX-lak (vernis) wordt door de tandarts lokaal aangebracht om de bacteriële lading (S. mutans) plaatselijk te onderdrukken; het effect is tijdgebonden en aanvullend. Een fluoridelak (22.600 ppm) zet een hoge dosis fluoride af op het glazuur; bij die hoge concentratie vormt zich een calciumfluoridereservoir dat bij een zuuraanval fluoride vrijgeeft en zo demineralisatie remt en remineralisatie bevordert. Volgorde: eerst de CHX-lak om de biofilm te onderdrukken, daarna de fluoridelak. Beide op een gereinigde, droge tand, en daarna een tijd niet eten, drinken of spoelen.",
+  "checklist": [
+   {
+    "punt": "CHX-lak: lokaal antibacterieel, onderdrukt S. mutans, tijdelijk",
+    "gewicht": 2
+   },
+   {
+    "punt": "Fluoridelak: hoge concentratie, CaF₂-reservoir, de-/remineralisatie",
+    "gewicht": 2
+   },
+   {
+    "punt": "Volgorde: eerst CHX-lak, dan fluoridelak",
+    "gewicht": 2
+   },
+   {
+    "punt": "Gereinigde droge tand, daarna niet eten/spoelen",
+    "gewicht": 1
+   }
+  ]
+ },
+ {
+  "id": "pm:open:biofilmcontrole-14",
+  "sectie": "pm6-tegen-plaque-gingivitis",
+  "hoofdstuk": "PM6",
+  "bron": "H6 · Tegen plaque en gingivitis (Sam)",
+  "concepten": [
+   "chloorhexidine"
+  ],
+  "vraag": "Een patiënt poetst met een klassieke tandpasta en spoelt meteen daarna met chloorhexidine. Welke interferentie treedt op en wat is de impact?",
+  "model": "Klassieke tandpasta bevat SLS (natriumlaurylsulfaat), een anionisch detergens. CHX is kationisch: SLS bindt het CHX en inactiveert het, zodat de spoeling veel minder werkt. Advies: na het poetsen grondig uitspuwen en ongeveer 30 minuten wachten voor je met CHX spoelt, of een SLS-vrije tandpasta gebruiken. Om dezelfde reden zit CHX zelden in tandpasta (formuleringsproblemen, verkleuring, beperkt bewijs).",
+  "checklist": [
+   {
+    "punt": "SLS anionisch, CHX kationisch → inactivatie",
+    "gewicht": 3
+   },
+   {
+    "punt": "Impact: spoeling minder werkzaam",
+    "gewicht": 1
+   },
+   {
+    "punt": "Advies: ± 30 min wachten of SLS-vrije pasta",
+    "gewicht": 2
+   }
+  ]
+ },
+ {
+  "id": "pm:open:biofilmcontrole-15",
+  "sectie": "pm4-wanneer-kantelt-evenwicht-ecologische",
+  "hoofdstuk": "PM4",
+  "bron": "H4 · Wanneer kantelt het evenwicht? De ecologische plaquehypothese",
+  "concepten": [
+   "ecologische-cariesbestrijding"
+  ],
+  "vraag": "Wat bedoelt men met ecologische cariësbestrijding?",
+  "model": "Volgens de ecologische plaquehypothese (Marsh) ontstaat cariës niet door de aanwezigheid van één bacterie, maar door een verandering in het milieu (bv. frequent suiker) die zuurproducerende en zuurbestendige bacteriën een concurrentievoordeel geeft: een dysbiose. Ecologische cariësbestrijding stuurt daarom het milieu bij in plaats van de biofilm uit te roeien: minder vaak suiker, fluoride (de-/remineralisatie), speekselstimulatie (kauwgom), xylitol (bacteriostatisch op S. mutans), en de alkaliproductie ondersteunen (arginine, ureum → ammoniak). Volledige uitroeiing is onrealistisch en langdurig breed antiseptisch gebruik kan resistentie en aanpassing stimuleren; antiseptica zoals CHX dus selectief en kortdurend, eventueel gevolgd door maatregelen die een gezonde flora bevorderen.",
+  "checklist": [
+   {
+    "punt": "Ecologische plaquehypothese: milieu → dysbiose",
+    "gewicht": 2
+   },
+   {
+    "punt": "Doel: milieu bijsturen, niet uitroeien",
+    "gewicht": 2
+   },
+   {
+    "punt": "Middelen: suikerfrequentie, fluoride, speeksel, xylitol, arginine",
+    "gewicht": 2
+   },
+   {
+    "punt": "Antiseptica selectief en kortdurend",
+    "gewicht": 1
+   }
+  ]
+ },
+ {
+  "id": "pm:open:biofilmcontrole-16",
+  "sectie": "pm10-bijzondere-groepen",
+  "hoofdstuk": "PM10",
+  "bron": "H10 · Bijzondere groepen",
+  "concepten": [
+   "speciale-monden"
+  ],
+  "vraag": "Welk preventief advies geef je aan een tiener met een vaste beugel?",
+  "model": "Brackets en draden geven meer plaqueretentie; samen met suikerrijke of zure dranken stijgt het risico sterk, met witte vlekken rond de brackets en gingivitis. Basis: 2×/dag poetsen met 1450 ppm fluoridetandpasta (bij voorkeur gestabiliseerd tinfluoride, ook tegen gingivitis), uitspuwen, niet naspoelen; beugelborstel en eenbundelborstel, ragers of superfloss; zure en suikerrijke dranken vervangen door water. Extra bij verhoogd risico: een dagelijkse NaF-spoeling 0,05% (226 ppm) op een ander moment dan het poetsen, fluoridelak tijdens de behandeling (hangt niet af van therapietrouw), professionele reiniging, overleg met de orthodontist. Principe: orthodontie is onverstandig bij patiënten met persisterend actieve cariës ondanks intensieve risicocontrole.",
+  "checklist": [
+   {
+    "punt": "Meer plaqueretentie → witte vlekken, gingivitis",
+    "gewicht": 1
+   },
+   {
+    "punt": "1450 ppm 2×/dag, aangepaste borstels en interdentale middelen",
+    "gewicht": 2
+   },
+   {
+    "punt": "Dieet: zure/suikerrijke dranken → water",
+    "gewicht": 1
+   },
+   {
+    "punt": "Extra fluoride: spoeling 226 ppm ander moment, fluoridelak",
+    "gewicht": 2
+   },
+   {
+    "punt": "Geen orthodontie bij persisterend actieve cariës",
+    "gewicht": 2
+   }
+  ]
+ },
+ {
+  "id": "pm:open:biofilmcontrole-17",
+  "sectie": "pm6-whitening-tandpasta",
+  "hoofdstuk": "PM6",
+  "bron": "H6 · Whitening-tandpasta",
+  "concepten": [
+   "tandpasta-additieven"
+  ],
+  "vraag": "Helpt een whiteningtandpasta tegen witte vlekken na een beugelbehandeling? Wat raad je wel aan?",
+  "model": "Nee. Een whiteningtandpasta werkt alleen tegen extrinsieke verkleuring (koffie, thee, voeding) door abrasie of oppervlakteactieve stoffen; een witte vlek is een intrinsieke verandering in het glazuur (demineralisatie onder het oppervlak) en verdwijnt daar niet door. Whiteningpasta's hebben bovendien vaak een hoge RDA (abrasief). Bij witte vlekken: eerst de oorzaak aanpakken (plaque, dieet) en fluoride; daarna eventueel remineraliserende middelen zoals CPP-ACP-pasta of zelfassemblerende peptiden (SAP P11-4) bij niet-gecaviteerde letsels, of kunstharsinfiltratie voor een esthetisch resultaat.",
+  "checklist": [
+   {
+    "punt": "Whitening werkt enkel op extrinsieke verkleuring",
+    "gewicht": 2
+   },
+   {
+    "punt": "Witte vlek = intrinsieke demineralisatie, verdwijnt niet",
+    "gewicht": 2
+   },
+   {
+    "punt": "Whitening vaak hoge RDA",
+    "gewicht": 1
+   },
+   {
+    "punt": "Alternatief: fluoride, CPP-ACP, SAP, infiltratie",
+    "gewicht": 2
+   }
+  ]
+ },
+ {
+  "id": "pm:open:fluoride-1",
+  "sectie": "pm7-kernprincipe-wat-doet-fluoride",
+  "hoofdstuk": "PM7",
+  "bron": "H7 · Kernprincipe: wat doet fluoride?",
+  "concepten": [
+   "fluoride-werking"
+  ],
+  "vraag": "Leg het werkingsmechanisme van fluoride op de de- en remineralisatie uit, met de kritische pH en het CaF₂-reservoir. Wat betekent dat voor je advies?",
+  "model": "Fluoride werkt vooral lokaal en post-eruptief, op drie manieren. (1) Demineralisatie remmen: fluoride in de vloeistof rond de kristallen maakt dat er bij een zuuraanval tussen pH 5,5 en 4,5 nog fluorapatiet (FAp) kan neerslaan terwijl hydroxyapatiet oplost: de effectieve kritische pH zakt (oplosbaarheidsdiagram: boven 5,5 veilig, 5,5-4,5 cariëszone, onder 4,5 lossen ook FAp en dus het glazuur op: erosie). (2) Remineralisatie versnellen: als de pH weer stijgt, trekt fluoride calcium en fosfaat aan en worden zuurbestendigere, gefluorideerde kristallen opgebouwd. (3) Een antibacterieel effect (remming van het enzym enolase) bestaat in het lab, maar is in de mond klinisch niet relevant. Het CaF₂-reservoir: bij hoge concentraties, een lage pH en een langere contacttijd slaat calciumfluoride neer op het oppervlak; dat lost op bij een zuuraanval en geeft dan fluoride vrij. Gevolg voor het advies: fluoride moet laag en vaak aanwezig zijn in de mond (2×/dag poetsen, niet naspoelen); 'harder glazuur' door ingebouwd fluoride (armour) is een mythe; fluoride neutraliseert het zuur niet en helpt nauwelijks tegen erosie onder pH 4,5.",
+  "checklist": [
+   {
+    "punt": "Werkt lokaal/post-eruptief, niet via inbouw (armour-mythe)",
+    "gewicht": 2
+   },
+   {
+    "punt": "Demineralisatie remmen: FAp slaat neer tussen pH 5,5 en 4,5",
+    "gewicht": 2
+   },
+   {
+    "punt": "Remineralisatie versnellen",
+    "gewicht": 2
+   },
+   {
+    "punt": "CaF₂-reservoir: hoge concentratie, lage pH, contacttijd; lost op bij zuur",
+    "gewicht": 2
+   },
+   {
+    "punt": "Antibacterieel (enolase) enkel in het lab",
+    "gewicht": 1
+   },
+   {
+    "punt": "Advies: laag en frequent, niet naspoelen; < pH 4,5 geen bescherming",
+    "gewicht": 1
+   }
+  ]
+ },
+ {
+  "id": "pm:open:fluoride-2",
+  "sectie": "pm7-geconcentreerde-topische-toepassingen-caf2",
+  "hoofdstuk": "PM7",
+  "bron": "H7 · Geconcentreerde topische toepassingen: het CaF₂-reservoir",
+  "concepten": [
+   "fluoride-hoog"
+  ],
+  "vraag": "Bespreek de hoge-concentratie-fluoridetoepassingen: werking, vormen en wanneer je ze adviseert.",
+  "model": "Bij een hoge fluorideconcentratie, een lage pH en een langere contacttijd vormt zich calciumfluoride (CaF₂) op het tandoppervlak en in de plaque. Dat reservoir lost op bij een zuuraanval en geeft dan fluoride vrij, net wanneer het nodig is. Vormen (concentratieladder): spoeling 0,05% NaF (225 ppm, dagelijks) of 0,2% (900 ppm, wekelijks); tandpasta 5000 ppm (op voorschrift, in België niet op de markt); gel 12.300-12.500 ppm (wekelijks, thuis of in de praktijk, in mallen); lak 22.600 ppm (2-4×/jaar in de praktijk, ook bij kleuters); zilverdiaminefluoride 44.800 ppm (noodoplossing, zwarte verkleuring). Spoeling en gel vanaf 6 jaar (slikrisico). Wanneer adviseren: bij een verhoogd risico of actieve cariës bovenop de tandpasta: een droge mond (medicatie, radiotherapie: dagelijks 1% NaF-gel in mallen), orthodontie, actieve wortelcariës, falende plaquecontrole. Voor de meeste mensen volstaat 1000-1500 ppm tandpasta, en één hoge dosis per jaar volstaat niet: regelmaat telt.",
+  "checklist": [
+   {
+    "punt": "CaF₂-reservoir bij hoge concentratie, lage pH, contacttijd",
+    "gewicht": 3
+   },
+   {
+    "punt": "Vormen met concentraties (spoeling, gel, lak, 5000 ppm, SDF)",
+    "gewicht": 2
+   },
+   {
+    "punt": "Frequenties en leeftijd (spoeling/gel vanaf 6 jaar, lak 2-4×/jaar)",
+    "gewicht": 1
+   },
+   {
+    "punt": "Indicaties: hoog risico (droge mond, radiotherapie, ortho, wortelcariës)",
+    "gewicht": 2
+   },
+   {
+    "punt": "Standaard volstaat vaak; regelmaat belangrijker dan één hoge dosis",
+    "gewicht": 1
+   }
+  ]
+ },
+ {
+  "id": "pm:open:fluoride-3",
+  "sectie": "pm7-waar-komt-alle-fluoride",
+  "hoofdstuk": "PM7",
+  "bron": "H7 · Waar komt alle fluoride vandaan?",
+  "concepten": [
+   "fluoride-bronnen"
+  ],
+  "teControleren": true,
+  "twijfel": "Z2 noemt 0,05-0,07 mg/kg/dag als advies; H7 zegt dat die waarde in de praktijk niet bruikbaar is. Etiketregel is een aanvulling.",
+  "vraag": "Wat zijn de bronnen van fluoride-inname, en welk advies volgt daaruit?",
+  "model": "Fluoride komt binnen via drinkwater en mineraalwater, voeding en dranken (thee bevat veel fluoride), ingeslikte tandpasta (vooral bij jonge kinderen), mondspoelingen, gels, supplementen (tabletten, zout) en programma's zoals zout- of melkfluoridering. Water is de belangrijkste natuurlijke bron. Jonge kinderen slikken relatief veel tandpasta in (± de helft op 2 jaar, ± een kwart op 6 jaar). Mineraalwater kan veel fluoride bevatten (fluoriderijk mineraalwater tot 5-7 mg/L): boven 1,5 mg/L moet het etiket vermelden dat het niet geschikt is voor regelmatig gebruik door zuigelingen en kinderen onder 7 jaar (WHO-grens voor drinkwater 1,5 mg/L). Een 'optimale' dagdosis (0,05-0,07 mg/kg/dag) is in de praktijk niet bruikbaar; esthetisch storende fluorose wordt waarschijnlijk vanaf meer dan 0,1 mg/kg/dag. Advies: tel alle bronnen samen; juiste ppm en hoeveelheid tandpasta voor de leeftijd, uitspuwen; geen fluoriderijk mineraalwater voor flessenvoeding van zuigelingen; supplementen zijn zelden nodig.",
+  "checklist": [
+   {
+    "punt": "Bronnen: water/mineraalwater, voeding (thee), ingeslikte tandpasta, producten, supplementen",
+    "gewicht": 2
+   },
+   {
+    "punt": "Jonge kinderen slikken veel tandpasta in; cumulatieprincipe",
+    "gewicht": 2
+   },
+   {
+    "punt": "Mineraalwater > 1,5 mg/L: niet voor zuigelingen en kinderen < 7 j",
+    "gewicht": 2
+   },
+   {
+    "punt": "Optimale dosis niet bruikbaar; fluorose > 0,1 mg/kg/dag",
+    "gewicht": 1
+   },
+   {
+    "punt": "Advies: alle bronnen optellen, juiste dosering",
+    "gewicht": 1
+   }
+  ]
+ },
+ {
+  "id": "pm:open:fluoride-4",
+  "sectie": "pm7-wat-doet-ingeslikt-fluoride",
+  "hoofdstuk": "PM7",
+  "bron": "H7 · Wat doet ingeslikt fluoride? Van maag tot nier",
+  "concepten": [
+   "fluoride-metabolisme"
+  ],
+  "vraag": "Beschrijf de weg van ingeslikt fluoride door het lichaam en de implicaties voor je advies.",
+  "model": "Ingeslikt fluoride wordt snel opgenomen, vooral in de maag (als HF) en de dunne darm; op een lege maag is de opname het hoogst, en calcium, bv. uit melk, vermindert de opname met 60-90% door binding. Via het bloed gaat het naar alle weefsels en wordt het vooral in bot en in tanden in ontwikkeling opgeslagen; bot geeft het langzaam terug vrij. Zuigelingen houden tot ± 90% vast, volwassenen ± 50%. De uitscheiding gebeurt via de nieren; in zure urine wordt meer teruggeresorbeerd. Er is geen 'thermostaat' die de inname regelt. Gevaren: chronisch te veel tijdens de tandvorming (0-8 jaar) geeft fluorose, extreem langdurig veel geeft skeletfluorose; acuut te veel ineens geeft een intoxicatie. Implicaties: het voordeel is lokaal, het risico is systemisch. Bij jonge kinderen dus beperken wat ingeslikt wordt (juiste hoeveelheid tandpasta, toezicht), en bij accidentele inname melk geven (calcium bindt fluoride).",
+  "checklist": [
+   {
+    "punt": "Snelle opname maag/darm; calcium (melk) vermindert opname",
+    "gewicht": 2
+   },
+   {
+    "punt": "Opslag in bot en tanden in ontwikkeling; zuigelingen tot ± 90%, volwassenen ± 50%",
+    "gewicht": 2
+   },
+   {
+    "punt": "Uitscheiding via nieren; geen thermostaat",
+    "gewicht": 1
+   },
+   {
+    "punt": "Gevaren: fluorose, skeletfluorose, acute intoxicatie",
+    "gewicht": 2
+   },
+   {
+    "punt": "Implicatie: voordeel lokaal, risico systemisch; inslikken beperken bij kinderen",
+    "gewicht": 2
+   }
+  ]
+ },
+ {
+  "id": "pm:open:fluoride-5",
+  "sectie": "pm7-effect-is-lokaal",
+  "hoofdstuk": "PM7",
+  "bron": "H7 · Het effect is lokaal (post-eruptief)",
+  "concepten": [
+   "fluoride-metabolisme"
+  ],
+  "vraag": "Wat is het effect van systemische toediening van fluoride, zoals tabletten? Verklaar.",
+  "model": "Vroeger dacht men dat fluoride vooral werkte door inbouw in het glazuur tijdens de tandvorming (pre-eruptief, systemisch), en daarom gaf men tabletten of fluorideerde men het water. Nu weten we dat het effect vooral lokaal en post-eruptief is: fluoride moet in de mond aanwezig zijn op het moment van de zuuraanval (in Piracicaba daalde het fluoride in de plaque sterk toen de waterfluoridering onderbroken werd en steeg het weer na herstart: wat telt is een constante, lage aanwezigheid). Een systemisch supplement zoals een fluoridetablet werkt dus vooral lokaal als het in de mond oplost: laten zuigen, niet doorslikken. Waterfluoridering werkt ook vooral door meer fluoride in speeksel en biofilm. Systemisch toedienen houdt wel het risico op fluorose in. Fluoridetabletten zijn sinds 2002 niet meer vrij verkrijgbaar, en voor tabletten tijdens de zwangerschap is er geen bewijs.",
+  "checklist": [
+   {
+    "punt": "Effect vooral lokaal en post-eruptief, niet via inbouw",
+    "gewicht": 3
+   },
+   {
+    "punt": "Tablet werkt lokaal tijdens oplossen: laten zuigen",
+    "gewicht": 2
+   },
+   {
+    "punt": "Waterfluoridering = meer fluoride in de mond",
+    "gewicht": 1
+   },
+   {
+    "punt": "Risico fluorose; tabletten sinds 2002 niet vrij, zwangerschap geen bewijs",
+    "gewicht": 1
+   }
+  ]
+ },
+ {
+  "id": "pm:open:fluoride-6",
+  "sectie": "pm7-wat-is-tandfluorose",
+  "hoofdstuk": "PM7",
+  "bron": "H7 · Wat is tandfluorose?",
+  "concepten": [
+   "fluoride-toxiciteit"
+  ],
+  "vraag": "Wat zijn de gevolgen van chronisch te veel fluoride, en welk advies geef je?",
+  "model": "Chronisch te veel fluoride tijdens de tandvorming geeft tandfluorose: een hypomineralisatie (geen hypoplasie) van het glazuur, door een verstoorde maturatie. Kritisch zijn de jaren 0-8, voor de bovenste centrale incisieven vooral 15-30 maanden. Er is geen veilige drempel: hoe hoger de dosis, hoe ernstiger. Beeld: symmetrische, opake witte lijntjes of vlekken op homologe tanden (mild, TF 1-3), tot bruine verkleuring en putjes (matig 4-6, ernstig 7-9). Ernstige fluorose beschermt niet tegen cariës. Bij zeer langdurig hoge inname (10-20 mg/dag gedurende 10-20 jaar) ontstaat skeletfluorose. Advies: de juiste hoeveelheid en ppm tandpasta voor de leeftijd, toezicht en uitspuwen, alle bronnen samentellen (geen fluoriderijk mineraalwater voor zuigelingen, geen onnodige supplementen). Esthetisch storende vlekken kan je later behandelen, bv. met infiltratie.",
+  "checklist": [
+   {
+    "punt": "Tandfluorose = hypomineralisatie tijdens vorming (0-8 jaar)",
+    "gewicht": 2
+   },
+   {
+    "punt": "Geen veilige drempel; dosis bepaalt ernst (TF-index)",
+    "gewicht": 2
+   },
+   {
+    "punt": "Klinisch: symmetrische opake lijntjes tot bruine putjes",
+    "gewicht": 1
+   },
+   {
+    "punt": "Skeletfluorose bij zeer langdurig hoge inname",
+    "gewicht": 1
+   },
+   {
+    "punt": "Advies: juiste dosering tandpasta, bronnen optellen",
+    "gewicht": 2
+   }
+  ]
+ },
+ {
+  "id": "pm:open:fluoride-7",
+  "sectie": "pm7-acute-toxiciteit",
+  "hoofdstuk": "PM7",
+  "bron": "H7 · Acute toxiciteit",
+  "concepten": [
+   "fluoride-toxiciteit"
+  ],
+  "vraag": "Wat zijn de gevolgen van een acute fluoride-intoxicatie en welke maatregelen neem je?",
+  "model": "Acute intoxicatie ontstaat bij het ineens inslikken van een grote hoeveelheid fluoride, bv. een kind dat tandpasta opeet. Fluoride vormt in de maag waterstoffluoride: misselijkheid, braken, buikpijn; bij hoge dosis ook stoornissen in het calciummetabolisme (hypocalciëmie) met mogelijk levensbedreigende gevolgen. Reken eerst uit: mg F = gram product × ppm / 1000; deel door het lichaamsgewicht. Voorbeeld: 25 g kindertandpasta van 1000 ppm bij 15 kg = 25 mg F = ± 1,7 mg/kg. Maatregelen: onder 5 mg/kg melk (of calcium) geven om fluoride te binden en het kind observeren; geen braken opwekken. Vanaf 5 mg/kg: naar het ziekenhuis. Vanaf 15 mg/kg: spoed (intraveneus calcium, bewaking). Bel bij twijfel het Antigifcentrum. Preventie: tandpasta buiten bereik van kinderen.",
+  "checklist": [
+   {
+    "punt": "Oorzaak en symptomen (maagdarm, calcium)",
+    "gewicht": 1
+   },
+   {
+    "punt": "Berekening mg F/kg (gram × ppm / 1000 / kg)",
+    "gewicht": 2
+   },
+   {
+    "punt": "< 5 mg/kg: melk, observeren, geen braken opwekken",
+    "gewicht": 2
+   },
+   {
+    "punt": "≥ 5 mg/kg ziekenhuis; ≥ 15 mg/kg spoed, IV calcium",
+    "gewicht": 2
+   },
+   {
+    "punt": "Antigifcentrum; tandpasta buiten bereik",
+    "gewicht": 1
+   }
+  ]
+ },
+ {
+  "id": "pm:open:fluoride-8",
+  "sectie": "pm7-waterfluoridering",
+  "hoofdstuk": "PM7",
+  "bron": "H7 · Waterfluoridering",
+  "concepten": [
+   "waterfluoridering"
+  ],
+  "vraag": "Bespreek de voor- en nadelen van drinkwaterfluoridering.",
+  "model": "Voordelen: bereikt de hele bevolking zonder inspanning of gedragsverandering, ook de kansengroepen; goedkoop; verhoogt het fluoride in speeksel en biofilm. Historisch gaf het een grote cariësdaling (Cochrane: 35% minder dmft en 26% minder DMFT), al is dat bewijs oud en sterk vertekend, en in het tijdperk van fluoridetandpasta is het extra effect kleiner (York: ± 15%). Nadelen: meer fluorose (bij 1 ppm ± 48% alle graden, ± 12,5% esthetisch storend); geen individuele keuze (ethisch debat, 'massamedicatie'); de dosis per persoon is niet te controleren; publieke ongerustheid (bv. over IQ, met een verband alleen bij hogere concentraties in observationele studies). België fluorideert het drinkwater niet; de preventie steunt hier op fluoridetandpasta.",
+  "checklist": [
+   {
+    "punt": "Voordeel: hele bevolking, ook kansengroepen, goedkoop",
+    "gewicht": 2
+   },
+   {
+    "punt": "Effect: historisch groot, nu kleiner door tandpasta; bewijs oud",
+    "gewicht": 2
+   },
+   {
+    "punt": "Nadeel: fluorose",
+    "gewicht": 2
+   },
+   {
+    "punt": "Nadeel: geen individuele keuze, dosis niet te controleren",
+    "gewicht": 1
+   },
+   {
+    "punt": "België fluorideert niet",
+    "gewicht": 1
+   }
+  ]
+ },
+ {
+  "id": "pm:open:fluoride-9",
+  "sectie": "pm3-uitdagingen-meten-caries",
+  "hoofdstuk": "PM3",
+  "bron": "H3 · Uitdagingen bij het meten van cariës",
+  "concepten": [
+   "cariesmeting"
+  ],
+  "teControleren": true,
+  "twijfel": "De uitleg van de fluoridebom is een aanvulling in de samenvatting (H3).",
+  "vraag": "Wat is een 'fluoridebom' en waarom is ze belangrijk voor de epidemiologie?",
+  "model": "Een fluoridebom is verborgen dentinecariës onder een ogenschijnlijk gaaf, hard glazuuroppervlak. Fluoride versterkt vooral het oppervlak, zodat een letsel eronder kan doorgroeien in het dentine zonder zichtbare caviteit; het 'ontploft' pas als het oppervlak inzakt. Gevolg: bij visueel onderzoek mis je het, zodat cariëscijfers onderschat worden en vergelijkingen met de periode vóór het algemene fluoridegebruik lastig zijn. In de praktijk helpt een bitewing om het op te sporen.",
+  "checklist": [
+   {
+    "punt": "Verborgen dentinecariës onder hard oppervlak",
+    "gewicht": 2
+   },
+   {
+    "punt": "Fluoride versterkt vooral het oppervlak",
+    "gewicht": 2
+   },
+   {
+    "punt": "Gevolg: onderschatting bij visueel onderzoek",
+    "gewicht": 2
+   }
+  ]
+ },
+ {
+  "id": "pm:open:interventies-1",
+  "sectie": "pm9-wat-is-sealant",
+  "hoofdstuk": "PM9",
+  "bron": "H9 · Wat is een sealant?",
+  "concepten": [
+   "infiltratie"
+  ],
+  "vraag": "Wat is het verschil tussen een fissuursealant en kunstharsinfiltratie?",
+  "model": "Een fissuursealant is een dun laagje composiethars of glasionomeer dat occlusaal op pits en fissuren wordt aangebracht, zonder te boren. Het sluit plaqueretentieve zones af met een zuurresistent oppervlak, maakt het reliëf makkelijker te reinigen en sluit achterblijvende bacteriën op. Indicatie: vooral actieve, niet- of micro-gecaviteerde fissuurlaesies in doorbrekende molaren bij onvoldoende plaquecontrole; preventief op gave fissuren slechts selectief. Kunstharsinfiltratie is bedoeld voor approximale, niet-gecaviteerde laesies: na etsen met 15% HCl (om de oppervlaktelaag te verwijderen) en drogen met ethanol trekken capillaire krachten een vloeibare, ongevulde hars in de poriën van het laesielichaam, die daarna uitgehard wordt. Het verschil is dus vooral de plaats: de sealant ligt op de fissuren (occlusaal), de infiltrant zit in de laesie (approximaal). Beide zijn een deel van een plan en vervangen de niet-operatieve basis niet.",
+  "checklist": [
+   {
+    "punt": "Sealant: laagje op occlusale fissuren, afsluiten, geen boren",
+    "gewicht": 2
+   },
+   {
+    "punt": "Infiltratie: approximale niet-gecaviteerde laesie, hars in de poriën",
+    "gewicht": 2
+   },
+   {
+    "punt": "Techniek infiltratie: HCl-ets, ethanol, capillaire krachten, uitharden",
+    "gewicht": 1
+   },
+   {
+    "punt": "Kernverschil: occlusaal óp tegenover approximaal ín",
+    "gewicht": 2
+   },
+   {
+    "punt": "Beide aanvullend op niet-operatieve basis",
+    "gewicht": 1
+   }
+  ]
+ },
+ {
+  "id": "pm:open:interventies-2",
+  "sectie": "pm6-instructie-motivatie-maak-haalbaar",
+  "hoofdstuk": "PM6",
+  "bron": "H6 · Instructie en motivatie: maak het haalbaar",
+  "concepten": [
+   "plaqueverklikker"
+  ],
+  "vraag": "Wat is een plaqueverklikker en waarvoor gebruik je hem?",
+  "model": "Een plaqueverklikker is een tablet of vloeistof die de plaque kleurt (bv. paars). Zo zie je in de stoel én thuis precies waar niet goed gepoetst wordt. Hij dient om de patiënt te motiveren en te instrueren (hands-on, met een spiegel, voor en na het poetsen), om het verband tussen biofilm en laesie te tonen en om de plaquecontrole te objectiveren en op te volgen. Bij een professionele reiniging kleur je eerst aan en na het polijsten opnieuw, om te controleren of alle plaque weg is.",
+  "checklist": [
+   {
+    "punt": "Kleurt de plaque zichtbaar",
+    "gewicht": 2
+   },
+   {
+    "punt": "Instructie en motivatie (tonen waar niet gepoetst)",
+    "gewicht": 2
+   },
+   {
+    "punt": "Objectiveren en opvolgen; controle bij PTC",
+    "gewicht": 1
+   }
+  ]
+ },
+ {
+  "id": "pm:open:interventies-3",
+  "sectie": "pm4-stephan-curve",
+  "hoofdstuk": "PM4",
+  "bron": "H4 · De Stephan-curve",
+  "concepten": [
+   "stephan-curve"
+  ],
+  "vraag": "Leg de Stephan-curve uit en verklaar wat de DMFT-score meet.",
+  "model": "De Stephan-curve beschrijft het verloop van de plaque-pH na suikerinname. Bacteriën vormen via glycolyse zuren (vooral melkzuur); de pH zakt binnen enkele minuten tot rond 5 (de zuurstoot). Zolang de pH onder de kritische pH zit (glazuur ± 5,5, worteldentine ± 6,2-6,7), verlaten mineralen het glazuur: demineralisatie. Daarna buffert en spoelt het speeksel en stijgt de pH traag terug: remineralisatie. Het hele verloop duurt ± 30-60 minuten. Belang: elke suikerinname geeft een zuurstoot, dus frequentie weegt zwaarder dan hoeveelheid. De DMF-index (Klein en Palmer) meet de cariëservaring: de som van de tanden die aangetast zijn door cariës (D, decayed), ontbreken omwille van cariës (M, missing) en gevuld zijn omwille van cariës (F, filled). DMFT telt per tand, DMFS per tandvlak (fijner); kleine letters (dmf) voor het melkgebit. Voorbeeld: 1 aangetaste, 2 ontbrekende en 6 gevulde tanden geven DMFT = 9. De score is cumulatief en kan bij een persoon niet dalen. De gekozen drempel voor D (meestal D3, de dentinecaviteit) bepaalt de uitkomst.",
+  "checklist": [
+   {
+    "punt": "Verloop plaque-pH na suiker: snelle daling, trage stijging",
+    "gewicht": 2
+   },
+   {
+    "punt": "Kritische pH glazuur ± 5,5 (dentine hoger)",
+    "gewicht": 2
+   },
+   {
+    "punt": "Onder kritische pH demineralisatie, daarna remineralisatie door speeksel",
+    "gewicht": 2
+   },
+   {
+    "punt": "Duur 30-60 min; frequentie wint van hoeveelheid",
+    "gewicht": 1
+   },
+   {
+    "punt": "D + M + F omwille van cariës",
+    "gewicht": 3
+   },
+   {
+    "punt": "T per tand, S per vlak; dmf voor melkgebit",
+    "gewicht": 1
+   },
+   {
+    "punt": "Cumulatieve maat van cariëservaring",
+    "gewicht": 2
+   },
+   {
+    "punt": "Drempel (D3) beïnvloedt de score",
+    "gewicht": 1
+   }
+  ]
+ },
+ {
+  "id": "pm:open:gedrag-1",
+  "sectie": "pm10-gedragsverandering-motivational-interviewing",
+  "hoofdstuk": "PM10",
+  "bron": "H10 · Gedragsverandering en motivational interviewing",
+  "concepten": [
+   "motiverende-gespreksvoering"
+  ],
+  "vraag": "Wat is motivational interviewing en hoe pas je het toe in de mondzorg?",
+  "model": "Motivational interviewing (MI) is een gespreksstijl die de patiënt helpt zelf te kiezen voor gedragsverandering, in plaats van te preken of te confronteren. Gedragsverandering is een proces (onverschillig, overwegen, beslissen en voorbereiden, doen en volhouden), en mensen veranderen sneller als ze zichzelf horen zeggen dat ze moeten veranderen. Technieken: open vragen, luisteren en samenvatten, geen vingerwijzen; sleutelwoorden rapport, empathie en vertrouwen. De zorgverlener is een gids, geen politieagent. Daarna een duidelijke, concrete boodschap in kleine, haalbare stappen; de patiënt krijgt autonomie en eigenaarschap. Effect: bij hoog-risico-immigranten gaf MI tegenover klassieke voorlichting na een jaar 68% minder nieuwe laesies (0,7 tegenover 1,9).",
+  "checklist": [
+   {
+    "punt": "Gespreksstijl die eigen motivatie aanspreekt, geen preek/confrontatie",
+    "gewicht": 2
+   },
+   {
+    "punt": "Open vragen, luisteren, samenvatten",
+    "gewicht": 2
+   },
+   {
+    "punt": "Rapport, empathie, vertrouwen; gids, geen politieagent",
+    "gewicht": 2
+   },
+   {
+    "punt": "Kleine haalbare stappen, autonomie",
+    "gewicht": 1
+   },
+   {
+    "punt": "Effect aangetoond (68% minder laesies)",
+    "gewicht": 1
+   }
+  ]
+ },
+ {
+  "id": "pm:open:gedrag-2",
+  "sectie": "pm9-rol-tandarts-5-as",
+  "hoofdstuk": "PM9",
+  "bron": "H9 · De rol van de tandarts: de 5 A's",
+  "concepten": [
+   "tabak"
+  ],
+  "vraag": "Beschrijf de korte rookstopinterventie volgens de 5 A's.",
+  "model": "De korte rookstopinterventie volgens de 5 A's duurt maximaal 3 minuten. Ask: vraag iedere patiënt naar zijn rookstatus en noteer die. Advise: geef een duidelijk, persoonlijk advies om te stoppen, met kortetermijnvoordelen (adem, wondheling, esthetiek). Assess: wil de patiënt nu stoppen? Assist: bij ja een stopdatum, een folder en doorverwijzing (rookstopbegeleiding, huisarts); bij nee respecteren en later terugkomen. Arrange: een follow-up plannen (na 1-2 weken en 1-2 maanden). De tandarts ziet patiënten regelmatig en vaak nog gezond; 10-15% stopt minstens een jaar na zo'n kort advies. Een bloedonderzoek hoort er niet bij.",
+  "checklist": [
+   {
+    "punt": "Ask en Advise",
+    "gewicht": 2
+   },
+   {
+    "punt": "Assess (wil de patiënt nu stoppen?)",
+    "gewicht": 1
+   },
+   {
+    "punt": "Assist (stopdatum, doorverwijzen) en Arrange (follow-up)",
+    "gewicht": 2
+   },
+   {
+    "punt": "Max 3 minuten; effect 10-15%",
+    "gewicht": 1
+   }
+  ]
+ },
+ {
+  "id": "pm:open:gedrag-3",
+  "sectie": "pm9-second-third-hand-smoking",
+  "hoofdstuk": "PM9",
+  "bron": "H9 · Second- en third-hand smoking",
+  "concepten": [
+   "tabak"
+  ],
+  "vraag": "Wat is passief roken, en wat is het verband met cariës bij kinderen?",
+  "model": "Passief roken (second-hand smoking) is het inademen van de rook die een roker uitademt of die van zijn sigaret komt. Third-hand smoking is het contact met rookresten die achterblijven op oppervlakken, kleding en meubels, via de handen en voorwerpen in de mond, ook als de roker niet meer in de kamer is. Kinderen zijn extra kwetsbaar (meer luchtweg- en oorinfecties, astma). Voor de mond: in Tandje de Voorste (Vlaanderen) werd een groot deel van de cariës bij 3- en 5-jarigen (25% en 44%) verklaard door blootstelling aan rook, ook na correctie voor confounders. Mogelijke mechanismen (niet bewezen): glazuurontwikkelingsstoornissen, meer luchtweginfecties (ander eet- en poetsgedrag, suikerhoudende siropen), snellere groei van S. mutans en minder bescherming door speeksel (mondademen). De tandarts bespreekt dit met rokende ouders (5 A's).",
+  "checklist": [
+   {
+    "punt": "Definitie second-hand (en verschil met third-hand)",
+    "gewicht": 2
+   },
+   {
+    "punt": "Kinderen extra kwetsbaar",
+    "gewicht": 1
+   },
+   {
+    "punt": "Tandje de Voorste: deel van de cariës verklaard door rookblootstelling",
+    "gewicht": 2
+   },
+   {
+    "punt": "Mogelijke mechanismen",
+    "gewicht": 1
+   },
+   {
+    "punt": "Rol tandarts: ouders aanspreken",
+    "gewicht": 1
+   }
+  ]
+ },
+ {
+  "id": "pm:v:1",
+  "sectie": "pm8-sucrosevervangers-prebiotica",
+  "hoofdstuk": "PM8",
+  "bron": "H8 · Sucrosevervangers en \"prebiotica\"",
+  "concepten": [
+   "zoetstoffen"
+  ],
+  "vraag": "Welke van deze stoffen, vaak gebruikt in sportdranken en energiesupplementen, behandel je in je voedingsadvies best als een vrije suiker?",
+  "opties": [
+   {
+    "tekst": "Maltodextrine",
+    "juist": true
+   },
+   {
+    "tekst": "Stevia",
+    "juist": false,
+    "waarom": "Stevia is een intense zoetstof die niet tot zuren gemetaboliseerd wordt: niet-cariogeen."
+   },
+   {
+    "tekst": "Xylitol",
+    "juist": false,
+    "waarom": "Xylitol wordt door de meeste orale bacteriën niet gefermenteerd en werkt bacteriostatisch op S. mutans."
+   },
+   {
+    "tekst": "Tagatose",
+    "juist": false,
+    "waarom": "Tagatose geldt als laag of niet-cariogeen en geeft weinig of geen glycemische respons."
+   },
+   {
+    "tekst": "Isomalt",
+    "juist": false,
+    "waarom": "Isomalt is een polyol (bulkzoetstof) en laag tot niet-cariogeen."
+   }
+  ],
+  "uitleg": "Maltodextrine is een glucosepolymeer: de korte ketens zijn direct fermenteerbaar, de lange worden door speekselamylase afgebroken en dan alsnog tot zuur omgezet."
+ },
+ {
+  "id": "pm:v:2",
+  "sectie": "pm9-oude-nieuwe-inzichten-vorm",
+  "hoofdstuk": "PM9",
+  "bron": "H9 · Oude en nieuwe inzichten: vorm of plaque?",
+  "concepten": [
+   "infiltratie"
+  ],
+  "vraag": "Een kind met een laag cariësrisico en goede plaquecontrole heeft diepe, smalle maar gave fissuren op de eerste blijvende molaren. Wat doe je?",
+  "opties": [
+   {
+    "tekst": "De fissuren licht uitboren en dan sealen",
+    "juist": false,
+    "waarom": "Uitboren is niet nodig: bacteriën diep in de fissuur zijn vaak weinig actief, en gezond weefsel opofferen is hier niet aangewezen."
+   },
+   {
+    "tekst": "Kunstharsinfiltratie van de fissuren",
+    "juist": false,
+    "waarom": "Infiltratie is bedoeld voor approximale niet-gecaviteerde laesies, niet voor gave occlusale fissuren."
+   },
+   {
+    "tekst": "Niet sealen en de niet-operatieve zorg voortzetten",
+    "juist": true
+   },
+   {
+    "tekst": "Preventief sealen omdat diepe fissuren hoog-risico zijn",
+    "juist": false,
+    "waarom": "Dat was het oude inzicht; nu weet men dat plaqueaccumulatie en bereikbaarheid belangrijker zijn dan de vorm van de fissuur."
+   },
+   {
+    "tekst": "Een therapeutische sealant plaatsen",
+    "juist": false,
+    "waarom": "Een therapeutische sealant is bedoeld voor een actieve, niet- of micro-gecaviteerde laesie, niet voor een gave fissuur."
+   }
+  ],
+  "uitleg": "Preventieve sealants zijn alleen selectief aangewezen in hoog-risicosituaties; bij laag risico en goede plaquecontrole volstaat de niet-operatieve basis."
+ },
+ {
+  "id": "pm:v:3",
+  "sectie": "pm10-drie-rijstroken",
+  "hoofdstuk": "PM10",
+  "bron": "H10 · De drie rijstroken",
+  "concepten": [
+   "traffic-light"
+  ],
+  "vraag": "Een patiënt heeft dit jaar drie nieuwe actieve laesies, maar je vindt geen duidelijke risicofactor. In welke kleur van het dental traffic light valt hij?",
+  "opties": [
+   {
+    "tekst": "Groen, omdat er geen risicofactoren zijn",
+    "juist": false,
+    "waarom": "Groen betekent geen actieve laesies; deze patiënt heeft er wel."
+   },
+   {
+    "tekst": "Geen kleur: eerst een speekseltest afwachten",
+    "juist": false,
+    "waarom": "De indeling steunt op het klinisch onderzoek en de anamnese; speekseltests voorspellen onvoldoende."
+   },
+   {
+    "tekst": "Geel tot de oorzaak gevonden is",
+    "juist": false,
+    "waarom": "Actieve laesies zonder aanwijsbare oorzaak worden net als rood beschouwd, niet als voorlopig geel."
+   },
+   {
+    "tekst": "Geel, omdat er geen onveranderbare factor is",
+    "juist": false,
+    "waarom": "Geel vraagt aanwijsbare en aanpasbare risicofactoren; die zijn hier niet gevonden."
+   },
+   {
+    "tekst": "Rood",
+    "juist": true
+   }
+  ],
+  "uitleg": "Rood = cariës actief met niet-veranderbare risicofactoren, of risicofactoren die niet identificeerbaar zijn, of onvoldoende therapietrouw."
+ },
+ {
+  "id": "pm:v:4",
+  "sectie": "pm10-drie-rijstroken",
+  "hoofdstuk": "PM10",
+  "bron": "H10 · De drie rijstroken",
+  "concepten": [
+   "traffic-light"
+  ],
+  "vraag": "Welk element is bepalend om een patiënt in het dental traffic light in te delen?",
+  "opties": [
+   {
+    "tekst": "De DMFT-score",
+    "juist": false,
+    "waarom": "De DMFT is cumulatief en toont vroegere cariëservaring, niet de huidige activiteit."
+   },
+   {
+    "tekst": "De aanwezigheid van actieve cariëslaesies",
+    "juist": true
+   },
+   {
+    "tekst": "De uitslag van een speekseltest",
+    "juist": false,
+    "waarom": "Speekseltests zijn niet nauwkeurig genoeg voor een individuele voorspelling."
+   },
+   {
+    "tekst": "De score van een cariësrisicoprogramma",
+    "juist": false,
+    "waarom": "Programma's zoals Cariogram geven een schijn van objectiviteit; het verkeerslicht vertrekt van de klinische activiteit."
+   },
+   {
+    "tekst": "Het aantal vullingen in het gebit",
+    "juist": false,
+    "waarom": "Vullingen zijn ervaring uit het verleden; ze zeggen niet of de ziekte nu actief is."
+   }
+  ],
+  "uitleg": "De eerste vraag is: zijn er actieve laesies? Nee → groen; ja → geel of rood, afhankelijk van de risicofactoren."
+ },
+ {
+  "id": "pm:v:5",
+  "sectie": "pm10-zes-casussen",
+  "hoofdstuk": "PM10",
+  "bron": "H10 · De zes casussen",
+  "concepten": [
+   "fluoride-tandpasta"
+  ],
+  "vraag": "Een moeder wil voor haar kind met actieve cariës een fluoridevrije tandpasta. Wat zegt het advies van de Hoge Gezondheidsraad?",
+  "opties": [
+   {
+    "tekst": "Een tandpasta met 500 ppm is een goed compromis",
+    "juist": false,
+    "waarom": "500 ppm haalt de norm van 1000 ppm niet en beschermt onvoldoende."
+   },
+   {
+    "tekst": "Fluoridevrije tandpasta's beschermen niet even goed",
+    "juist": true
+   },
+   {
+    "tekst": "Fluoridevrij volstaat als er xylitol in zit",
+    "juist": false,
+    "waarom": "De xylitoldosis in tandpasta is te laag en vervangt fluoride niet."
+   },
+   {
+    "tekst": "Fluoridevrij is gelijkwaardig als het kind goed poetst",
+    "juist": false,
+    "waarom": "De mechanische reiniging alleen geeft niet de bescherming die fluoride biedt."
+   },
+   {
+    "tekst": "Fluoridevrij is aangewezen tot de leeftijd van 6 jaar",
+    "juist": false,
+    "waarom": "Ook jonge kinderen krijgen een fluoridetandpasta (1000 ppm), in een aangepaste hoeveelheid."
+   }
+  ],
+  "uitleg": "Voer het gesprek: luisteren, de dosis uitleggen en samen kiezen, maar met een fluoridetandpasta."
+ },
+ {
+  "id": "pm:v:6",
+  "sectie": "pm10-interdentale-reiniging-professionele-tandreiniging",
+  "hoofdstuk": "PM10",
+  "bron": "H10 · Interdentale reiniging en professionele tandreiniging",
+  "concepten": [
+   "ptc"
+  ],
+  "vraag": "Wat is de juiste volgorde bij een professionele tandreiniging (PTC) bij een cariësactieve patiënt?",
+  "opties": [
+   {
+    "tekst": "Polijsten, aankleuren, fluoride aanbrengen, opnieuw polijsten",
+    "juist": false,
+    "waarom": "Zonder eerst aan te kleuren weet je niet waar de plaque zit, en na het fluoride polijst je het weer weg."
+   },
+   {
+    "tekst": "Polijsten, fluoride aanbrengen, aankleuren als controle",
+    "juist": false,
+    "waarom": "Je kleurt eerst aan om gericht te reinigen en controleert daarna opnieuw, vóór het fluoride."
+   },
+   {
+    "tekst": "Aankleuren, polijsten met fluoridepasta, opnieuw aankleuren, fluoride aanbrengen",
+    "juist": true
+   },
+   {
+    "tekst": "Aankleuren, fluoride aanbrengen, polijsten, opnieuw aankleuren",
+    "juist": false,
+    "waarom": "Fluoride moet op het gereinigde oppervlak komen, dus na het polijsten."
+   },
+   {
+    "tekst": "Fluoride aanbrengen, aankleuren, polijsten, opnieuw aankleuren",
+    "juist": false,
+    "waarom": "Fluoride vóór de reiniging bereikt het glazuur onder de plaque niet goed."
+   }
+  ],
+  "uitleg": "Eerst zichtbaar maken, dan reinigen met een weinig abrasieve fluoridepasta, controleren met een tweede aankleuring en pas dan fluoride op de droge tand."
+ },
+ {
+  "id": "pm:v:7",
+  "sectie": "pm8-niet-cariogene-zoetstoffen-intens",
+  "hoofdstuk": "PM8",
+  "bron": "H8 · Niet-cariogene zoetstoffen: intens of bulk",
+  "concepten": [
+   "zoetstoffen"
+  ],
+  "vraag": "Waarom is sorbitol laag cariogeen?",
+  "opties": [
+   {
+    "tekst": "Het buffert de zuren in de plaque",
+    "juist": false,
+    "waarom": "Sorbitol buffert niet; het levert gewoon weinig zuur omdat het traag gefermenteerd wordt."
+   },
+   {
+    "tekst": "Het wordt in de mond volledig opgenomen voor bacteriën het bereiken",
+    "juist": false,
+    "waarom": "Polyolen worden net slecht opgenomen; dat is waarom ze diarree kunnen geven."
+   },
+   {
+    "tekst": "Het is een intense zoetstof die in zeer kleine hoeveelheden volstaat",
+    "juist": false,
+    "waarom": "Sorbitol is een bulkzoetstof (polyol) met ongeveer de zoetheid van suiker."
+   },
+   {
+    "tekst": "Plaquebacteriën vergisten het traag, waardoor de pH zelden onder 5,7 zakt",
+    "juist": true
+   },
+   {
+    "tekst": "Het remt de groei van S. mutans door ophoping van een fosfaat",
+    "juist": false,
+    "waarom": "Dat mechanisme (xylitol-5-fosfaat) hoort bij xylitol, niet bij sorbitol."
+   }
+  ],
+  "uitleg": "De afbraak loopt via induceerbare enzymen en geeft meer ethanol en formiaat, minder melkzuur."
+ },
+ {
+  "id": "pm:v:8",
+  "sectie": "pm8-kauwgom",
+  "hoofdstuk": "PM8",
+  "bron": "H8 · Kauwgom",
+  "concepten": [
+   "zoetstoffen"
+  ],
+  "vraag": "Waarop berust het cariësremmende effect van xylitolkauwgom volgens de huidige inzichten?",
+  "opties": [
+   {
+    "tekst": "Op het kauwen en de speekselstimulatie, met xylitol als extra factor",
+    "juist": true
+   },
+   {
+    "tekst": "Uitsluitend op het xylitol, het kauwen speelt geen rol",
+    "juist": false,
+    "waarom": "Ook placebokauwgom zonder polyol gaf in trials vaak een vergelijkbare reductie: het kauwen telt mee."
+   },
+   {
+    "tekst": "Op het fluoride dat in de kauwgom verwerkt zit",
+    "juist": false,
+    "waarom": "Het effect wordt toegeschreven aan kauwen, speeksel en xylitol, niet aan fluoride."
+   },
+   {
+    "tekst": "Op het afschuren van de plaque door de kauwgom",
+    "juist": false,
+    "waarom": "Kauwgom verwijdert de biofilm niet mechanisch; het werkt via speeksel."
+   },
+   {
+    "tekst": "Op een duidelijk dosis-effect: hoe meer xylitol, hoe beter",
+    "juist": false,
+    "waarom": "Er is geen duidelijk dosis-effect; sommige studies zien al effect onder 1 g/dag."
+   }
+  ],
+  "uitleg": "Chew effect tegenover polyol effect: beide zijn moeilijk te scheiden."
+ },
+ {
+  "id": "pm:v:9",
+  "sectie": "pm5-melk-tegenover-suiker-plaque",
+  "hoofdstuk": "PM5",
+  "bron": "H5 · Melk tegenover suiker in de plaque-pH",
+  "concepten": [
+   "sojamelk"
+  ],
+  "vraag": "Waarom is koemelk niet-cariogeen, hoewel ze suiker bevat?",
+  "opties": [
+   {
+    "tekst": "Melk spoelt de bacteriën weg",
+    "juist": false,
+    "waarom": "Het gaat om de samenstelling (lactose, Ca, P, eiwitten, vetten), niet om wegspoelen."
+   },
+   {
+    "tekst": "Lactose is weinig acidogeen en melk bevat calcium, fosfaat en eiwitten",
+    "juist": true
+   },
+   {
+    "tekst": "Melk bevat geen fermenteerbare suikers",
+    "juist": false,
+    "waarom": "Melk bevat lactose, een fermenteerbare suiker, alleen weinig acidogeen."
+   },
+   {
+    "tekst": "Melk bevat veel fluoride",
+    "juist": false,
+    "waarom": "Het beschermende effect komt van lactose en de melkcomponenten, niet van fluoride."
+   },
+   {
+    "tekst": "De lactose wordt al in de mond volledig afgebroken door amylase",
+    "juist": false,
+    "waarom": "Amylase breekt zetmeel af, geen lactose."
+   }
+  ],
+  "uitleg": "Na gewone koemelk zakt de plaque-pH nauwelijks onder 6,5."
+ },
+ {
+  "id": "pm:v:10",
+  "sectie": "pm9-second-third-hand-smoking",
+  "hoofdstuk": "PM9",
+  "bron": "H9 · Second- en third-hand smoking",
+  "concepten": [
+   "tabak"
+  ],
+  "vraag": "Wat is 'third-hand smoking'?",
+  "opties": [
+   {
+    "tekst": "Het inademen van de rook die een roker uitademt",
+    "juist": false,
+    "waarom": "Dat is second-hand (passief) roken."
+   },
+   {
+    "tekst": "Contact met rookresten op oppervlakken, kleding en meubels",
+    "juist": true
+   },
+   {
+    "tekst": "Het gebruik van een elektronische sigaret",
+    "juist": false,
+    "waarom": "Third-hand gaat over achtergebleven rookresten, niet over het type product."
+   },
+   {
+    "tekst": "Zelf actief roken",
+    "juist": false,
+    "waarom": "Dat is first-hand: de roker zelf."
+   },
+   {
+    "tekst": "Roken tijdens de zwangerschap",
+    "juist": false,
+    "waarom": "Dat is blootstelling via de moeder, niet de definitie van third-hand smoking."
+   }
+  ],
+  "uitleg": "Kinderen komen ermee in contact via hun handen, door te kruipen en voorwerpen in de mond te steken."
+ },
+ {
+  "id": "pm:v:11",
+  "sectie": "pm9-rol-tandarts-5-as",
+  "hoofdstuk": "PM9",
+  "bron": "H9 · De rol van de tandarts: de 5 A's",
+  "concepten": [
+   "tabak"
+  ],
+  "vraag": "Welke stap hoort NIET bij de korte rookstopinterventie volgens de 5 A's?",
+  "opties": [
+   {
+    "tekst": "Nagaan of de patiënt nu wil stoppen",
+    "juist": false,
+    "waarom": "Dat is Assess."
+   },
+   {
+    "tekst": "Een follow-up na enkele weken plannen",
+    "juist": false,
+    "waarom": "Dat is Arrange."
+   },
+   {
+    "tekst": "Een bloedonderzoek naar nicotine aanvragen",
+    "juist": true
+   },
+   {
+    "tekst": "Een stopdatum vastleggen en doorverwijzen",
+    "juist": false,
+    "waarom": "Dat is Assist."
+   },
+   {
+    "tekst": "Iedere patiënt naar zijn rookstatus vragen",
+    "juist": false,
+    "waarom": "Dat is Ask, de eerste stap."
+   }
+  ],
+  "uitleg": "Ask, Advise, Assess, Assist, Arrange: in maximaal 3 minuten."
+ },
+ {
+  "id": "pm:v:12",
+  "sectie": "pm9-concept",
+  "hoofdstuk": "PM9",
+  "bron": "H9 · Het concept",
+  "concepten": [
+   "infiltratie"
+  ],
+  "vraag": "Wat is het belangrijkste verschil tussen een fissuursealant en kunstharsinfiltratie?",
+  "opties": [
+   {
+    "tekst": "Sealant gebruikt een ets met 15% HCl, infiltratie niet",
+    "juist": false,
+    "waarom": "Het is net omgekeerd: de sterke HCl-ets hoort bij infiltratie."
+   },
+   {
+    "tekst": "Infiltratie is bedoeld voor gecaviteerde laesies",
+    "juist": false,
+    "waarom": "Infiltratie is voor niet-gecaviteerde approximale laesies."
+   },
+   {
+    "tekst": "Infiltratie vraagt boren en verdoving",
+    "juist": false,
+    "waarom": "Infiltratie gebeurt zonder boor en zonder verdoving."
+   },
+   {
+    "tekst": "Sealant ligt occlusaal op de fissuren, de infiltrant loopt approximaal in de laesie",
+    "juist": true
+   },
+   {
+    "tekst": "Sealant is alleen voor het melkgebit",
+    "juist": false,
+    "waarom": "Sealants worden vooral op blijvende molaren tijdens de eruptie gebruikt."
+   }
+  ],
+  "uitleg": "De plaats is het kernverschil: op (occlusaal) tegenover in (approximaal, via capillaire krachten)."
+ },
+ {
+  "id": "pm:v:13",
+  "sectie": "pm7-oplosbaarheidsdiagram-twee-drempels",
+  "hoofdstuk": "PM7",
+  "bron": "H7 · Het oplosbaarheidsdiagram: twee drempels",
+  "concepten": [
+   "fluoride-werking"
+  ],
+  "vraag": "Waarom beschermt fluoride weinig tegen erosie?",
+  "opties": [
+   {
+    "tekst": "Bij een pH onder 4,5 lost ook fluorapatiet op",
+    "juist": true
+   },
+   {
+    "tekst": "Fluoride werkt alleen pre-eruptief",
+    "juist": false,
+    "waarom": "Fluoride werkt vooral lokaal en post-eruptief."
+   },
+   {
+    "tekst": "Erosie wordt door bacteriën veroorzaakt en fluoride is niet antibacterieel",
+    "juist": false,
+    "waarom": "Erosie is net zuur zonder bacteriën; het punt is de pH."
+   },
+   {
+    "tekst": "Fluoride neutraliseert het zuur te traag",
+    "juist": false,
+    "waarom": "Fluoride neutraliseert het zuur helemaal niet."
+   },
+   {
+    "tekst": "Bij erosie is de pH te hoog voor fluoride",
+    "juist": false,
+    "waarom": "Bij erosie is de pH juist zeer laag."
+   }
+  ],
+  "uitleg": "Tussen 5,5 en 4,5 kan fluorapatiet neerslaan (cariëszone); daaronder lost alles op."
+ },
+ {
+  "id": "pm:v:14",
+  "sectie": "pm7-accidentele-inname-reken-mg",
+  "hoofdstuk": "PM7",
+  "bron": "H7 · Accidentele inname: reken in mg per kg",
+  "concepten": [
+   "fluoride-toxiciteit"
+  ],
+  "vraag": "Een kind van 15 kg slikt tandpasta in met in totaal 25 mg fluoride. Wat doe je?",
+  "opties": [
+   {
+    "tekst": "Melk geven en het kind enkele uren observeren",
+    "juist": true
+   },
+   {
+    "tekst": "Niets doen, tandpasta is onschadelijk",
+    "juist": false,
+    "waarom": "Ook onder 5 mg/kg geef je calcium (melk) en observeer je."
+   },
+   {
+    "tekst": "Braken opwekken",
+    "juist": false,
+    "waarom": "Braken opwekken wordt afgeraden."
+   },
+   {
+    "tekst": "Naar het ziekenhuis voor observatie",
+    "juist": false,
+    "waarom": "Dat is vanaf 5 mg/kg; ± 1,7 mg/kg ligt daaronder."
+   },
+   {
+    "tekst": "Meteen naar de spoed voor intraveneus calcium",
+    "juist": false,
+    "waarom": "Dat is pas bij 15 mg/kg of meer; hier gaat het om ± 1,7 mg/kg."
+   }
+  ],
+  "uitleg": "25 mg / 15 kg ≈ 1,7 mg/kg, onder de waarschijnlijk toxische dosis van 5 mg/kg."
+ },
+ {
+  "id": "pm:v:15",
+  "sectie": "pm13-mondhygienist",
+  "hoofdstuk": "PM13",
+  "bron": "H13 · De mondhygiënist",
+  "concepten": [
+   "beroep-erkenning"
+  ],
+  "vraag": "Welke handeling mag een mondhygiënist autonoom uitvoeren, zonder voorschrift?",
+  "opties": [
+   {
+    "tekst": "Afdrukken of een intra-orale scan nemen",
+    "juist": false,
+    "waarom": "Dat gebeurt op voorschrift."
+   },
+   {
+    "tekst": "Een professionele reiniging en fluoride aanbrengen",
+    "juist": true
+   },
+   {
+    "tekst": "Vitale tanden extern bleken",
+    "juist": false,
+    "waarom": "Dat is een toevertrouwde handeling."
+   },
+   {
+    "tekst": "Subgingivaal scalen bij DPSI 3+",
+    "juist": false,
+    "waarom": "Dat is een toevertrouwde handeling: de tandarts blijft verantwoordelijk."
+   },
+   {
+    "tekst": "Fissuren verzegelen",
+    "juist": false,
+    "waarom": "Een adhesief materiaal aanbrengen gebeurt op voorschrift van een tandarts."
+   }
+  ],
+  "uitleg": "Autonoom: preventie en gezondheidsbevordering, professionele reiniging, profylactische producten zoals fluoride, topische anesthesie bij ASA 1, een mondbeschermer maken."
+ },
+ {
+  "id": "pm:v:16",
+  "sectie": "pm12-gezonde-mond-vlaams-instituut",
+  "hoofdstuk": "PM12",
+  "bron": "H12 · Gezonde Mond: het Vlaams Instituut Mondgezondheid",
+  "concepten": [
+   "beleid"
+  ],
+  "vraag": "Wie organiseert de preventieve mondzorgprogramma's in Vlaanderen?",
+  "opties": [
+   {
+    "tekst": "De Vlaamse overheid, via haar partnerorganisatie Gezonde Mond",
+    "juist": true
+   },
+   {
+    "tekst": "Het RIZIV",
+    "juist": false,
+    "waarom": "Het RIZIV regelt de terugbetaling van individuele zorg (federaal), niet de preventieprogramma's."
+   },
+   {
+    "tekst": "De Hoge Gezondheidsraad",
+    "juist": false,
+    "waarom": "De HGR is een adviesorgaan zonder beslissingsmacht en voert geen programma's uit."
+   },
+   {
+    "tekst": "De Planningscommissie",
+    "juist": false,
+    "waarom": "Die adviseert over het aantal zorgverleners (quota)."
+   },
+   {
+    "tekst": "De federale minister van Volksgezondheid",
+    "juist": false,
+    "waarom": "Preventie is een bevoegdheid van de gemeenschappen."
+   }
+  ],
+  "uitleg": "Federaal = individuele zorg en het geld daarvoor; Vlaanderen = wat rond de mensen georganiseerd wordt."
+ },
+ {
+  "id": "pm:v:17",
+  "sectie": "pm13-voorbeeld-nomenclatuurnummer-remgeld",
+  "hoofdstuk": "PM13",
+  "bron": "H13 · Voorbeeld: een nomenclatuurnummer en het remgeld",
+  "concepten": [
+   "riziv-verzekering"
+  ],
+  "vraag": "Wat is het remgeld?",
+  "opties": [
+   {
+    "tekst": "Het supplement dat een niet-geconventioneerde tandarts aanrekent",
+    "juist": false,
+    "waarom": "Een supplement komt bovenop het remgeld."
+   },
+   {
+    "tekst": "Het bedrag dat het ziekenfonds aan de patiënt terugbetaalt",
+    "juist": false,
+    "waarom": "Dat is de terugbetaling, het remgeld is wat overblijft."
+   },
+   {
+    "tekst": "Het verschil tussen het honorarium en het terugbetaalde bedrag",
+    "juist": true
+   },
+   {
+    "tekst": "De jaarlijkse bijdrage aan het ziekenfonds",
+    "juist": false,
+    "waarom": "Dat is een premie, geen remgeld."
+   },
+   {
+    "tekst": "Het honorarium van een raadpleging",
+    "juist": false,
+    "waarom": "Het honorarium is het volledige tarief."
+   }
+  ],
+  "uitleg": "Bij voorkeurregeling is het remgeld voor een raadpleging € 0, zonder voorkeurregeling € 6."
+ },
+ {
+  "id": "pm:v:18",
+  "sectie": "pm2-observationeel-onderzoek",
+  "hoofdstuk": "PM2",
+  "bron": "H2 · Observationeel (niet-experimenteel) onderzoek",
+  "concepten": [
+   "studieopzet"
+  ],
+  "vraag": "Een onderzoek rapporteert een odds ratio en vermeldt recall bias als beperking. Welk studietype is het waarschijnlijk?",
+  "opties": [
+   {
+    "tekst": "Gevalsbeschrijving",
+    "juist": false,
+    "waarom": "Een gevalsbeschrijving is descriptief en berekent geen OR."
+   },
+   {
+    "tekst": "Cross-sectioneel onderzoek",
+    "juist": false,
+    "waarom": "Dat geeft vooral een prevalentie op één moment."
+   },
+   {
+    "tekst": "Case-control-onderzoek",
+    "juist": true
+   },
+   {
+    "tekst": "Prospectief cohortonderzoek",
+    "juist": false,
+    "waarom": "Een cohortstudie volgt vooruit en berekent een relatief risico; recall bias speelt weinig."
+   },
+   {
+    "tekst": "Gerandomiseerde gecontroleerde studie",
+    "juist": false,
+    "waarom": "Een RCT is experimenteel en berekent meestal geen OR met recall bias."
+   }
+  ],
+  "uitleg": "Case-control vertrekt van de uitkomst en kijkt terug: OR, gevoelig voor recall bias."
+ }
+]
