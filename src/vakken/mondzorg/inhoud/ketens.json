@@ -1,0 +1,2551 @@
+[
+ {
+  "id": "pm:ket:ecologische-shift",
+  "sectie": "pm1-tandbederf",
+  "hoofdstuk": "PM1",
+  "bron": "H1 · Tandbederf (cariës)",
+  "concepten": [
+   "multifactorieel",
+   "de-remineralisatie"
+  ],
+  "titel": "Van suiker naar mineraalverlies: de ecologische shift",
+  "intro": "",
+  "stappen": [
+   {
+    "tekst": "Koolhydraten zijn beschikbaar"
+   },
+   {
+    "tekst": "Bacteriën vormen zuur"
+   },
+   {
+    "tekst": "De pH in de biofilm daalt"
+   },
+   {
+    "tekst": "De zuurminnende flora krijgt een voordeel",
+    "waarom": "Dit maakt er een vicieuze cirkel van: de volgende keer daalt de pH sneller."
+   },
+   {
+    "tekst": "Netto mineraalverlies uit de tand"
+   }
+  ],
+  "oorzaakGevolg": [
+   {
+    "als": "De pH daalt vaak",
+    "dan": "zuurvormende en zuurbestendige bacteriën halen het",
+    "waarom": "Selectie door de lage pH (vicieuze cirkel)."
+   },
+   {
+    "als": "De suikerinname stopt",
+    "dan": "de pH stijgt langzaam terug, mee door de speekselbuffer",
+    "waarom": "Zonder substraat stopt de zuurproductie."
+   },
+   {
+    "als": "Zuurstoten volgen elkaar snel op",
+    "dan": "er is te weinig tijd voor remineralisatie en op termijn ontstaat cavitatie",
+    "waarom": "Remineraliseren duurt 0,5 tot 2 à 3 uur."
+   }
+  ],
+  "mc": [
+   {
+    "id": "pm:ket:ecologische-shift.mc1",
+    "sectie": "pm1-tandbederf",
+    "hoofdstuk": "PM1",
+    "bron": "H1 · Tandbederf (cariës)",
+    "concepten": [
+     "multifactorieel"
+    ],
+    "vraag": "In de ecologische shift bij cariës volgt na 'de pH in de biofilm daalt' welke stap?",
+    "opties": [
+     {
+      "tekst": "Er komen koolhydraten beschikbaar.",
+      "juist": false,
+      "waarom": "Dat is de eerste stap, die aan de pH-daling voorafgaat."
+     },
+     {
+      "tekst": "De speekselbuffer herstelt meteen de neutrale pH.",
+      "juist": false,
+      "waarom": "Het herstel volgt pas als de suikerinname stopt; het is geen stap van de shift."
+     },
+     {
+      "tekst": "De zuurminnende flora verdwijnt.",
+      "juist": false,
+      "waarom": "Omgekeerd: een lage pH selecteert net de zuurminnende bacteriën."
+     },
+     {
+      "tekst": "De zuurminnende flora krijgt een voordeel.",
+      "juist": true
+     },
+     {
+      "tekst": "Er treedt meteen cavitatie op.",
+      "juist": false,
+      "waarom": "Eerst is er netto mineraalverlies; cavitatie volgt pas na herhaalde aanvallen."
+     }
+    ],
+    "uitleg": ""
+   }
+  ]
+ },
+ {
+  "id": "pm:ket:ziekteverloop",
+  "sectie": "pm1-gezond-evenwicht-naar-klachten",
+  "hoofdstuk": "PM1",
+  "bron": "H1 · Van gezond evenwicht naar klachten",
+  "concepten": [
+   "mond-lichaam"
+  ],
+  "titel": "Van gezond evenwicht naar complicaties",
+  "intro": "",
+  "stappen": [
+   {
+    "tekst": "Gezond evenwicht"
+   },
+   {
+    "tekst": "Biologische verandering",
+    "waarom": "Speelt zich bij mondaandoeningen af in de tandplaque, buiten de weefsels."
+   },
+   {
+    "tekst": "Klinisch detecteerbaar"
+   },
+   {
+    "tekst": "Klachten"
+   },
+   {
+    "tekst": "Complicaties"
+   }
+  ],
+  "oorzaakGevolg": [
+   {
+    "als": "De eerste veranderingen spelen zich in de plaque af",
+    "dan": "is er klinisch nog niets te zien",
+    "waarom": "Ze gebeuren buiten de lichaamsweefsels."
+   },
+   {
+    "als": "De tandarts gebruikt alleen visuele inspectie",
+    "dan": "ontdekt hij de ziekte in een later stadium dan met radiografie of laserfluorescentie",
+    "waarom": "Het stadium van vaststelling hangt af van de technieken (cariës-ijsberg)."
+   }
+  ],
+  "mc": []
+ },
+ {
+  "id": "pm:ket:caries-graden",
+  "sectie": "pm1-tandbederf",
+  "hoofdstuk": "PM1",
+  "bron": "H1 · Klinisch beeld: vier graden",
+  "concepten": [
+   "cariesgraden"
+  ],
+  "titel": "Het verloop van een cariësletsel",
+  "intro": "",
+  "stappen": [
+   {
+    "tekst": "Graad 1: glazuur, krijtwitte vlek, geen klachten",
+    "waarom": "Reversibel: remineraliseren."
+   },
+   {
+    "tekst": "Graad 2: dentine, gevoelig voor warm, koud, zuur en zoet",
+    "waarom": "Meestal restauratie."
+   },
+   {
+    "tekst": "Graad 3: nabij de pulpa, hevige pijn",
+    "waarom": "Wortelkanaalbehandeling."
+   },
+   {
+    "tekst": "Graad 4: pulpa necrotisch, eerst pijnloos, dan abces",
+    "waarom": "Drainage en oorzaak aanpakken."
+   }
+  ],
+  "oorzaakGevolg": [
+   {
+    "als": "De ontsteking zit in de bijna gesloten pulpaholte (graad 3)",
+    "dan": "stijgt de druk door oedeem en is pijnstilling moeilijk",
+    "waarom": "Pijnstillers dringen slecht door."
+   },
+   {
+    "als": "De pulpa sterft af (graad 4)",
+    "dan": "verdwijnt de pijn tijdelijk",
+    "waarom": "Het zenuwweefsel is dood, maar de bacteriën verspreiden zich voorbij de wortelpunt."
+   }
+  ],
+  "mc": [
+   {
+    "id": "pm:ket:caries-graden.mc1",
+    "sectie": "pm1-tandbederf",
+    "hoofdstuk": "PM1",
+    "bron": "H1 · Klinisch beeld: vier graden",
+    "concepten": [
+     "cariesgraden"
+    ],
+    "vraag": "Waarom is pijnstilling bij een cariësletsel van graad 3 zo moeilijk?",
+    "opties": [
+     {
+      "tekst": "De pulpa is al afgestorven, dus pijnstillers hebben geen aangrijpingspunt.",
+      "juist": false,
+      "waarom": "Dat is graad 4; daar verdwijnt de pijn tijdelijk."
+     },
+     {
+      "tekst": "Het letsel zit nog in het glazuur, waar geen zenuwen zitten.",
+      "juist": false,
+      "waarom": "Dat is graad 1, zonder klachten."
+     },
+     {
+      "tekst": "Het zuur van de bacteriën breekt de pijnstiller in de mond af.",
+      "juist": false,
+      "waarom": "Het probleem is de druk en de slechte doordringing in de pulpaholte."
+     },
+     {
+      "tekst": "De ontsteking zit in een bijna gesloten pulpaholte: het oedeem doet de druk stijgen en pijnstillers dringen slecht door.",
+      "juist": true
+     },
+     {
+      "tekst": "De dentinekanaaltjes zijn volledig afgesloten door tertiair dentine.",
+      "juist": false,
+      "waarom": "Dat staat niet in de cursus als verklaring."
+     }
+    ],
+    "uitleg": ""
+   }
+  ]
+ },
+ {
+  "id": "pm:ket:fluorideverhaal",
+  "sectie": "pm2-voorbeeld-fluorideverhaal",
+  "hoofdstuk": "PM2",
+  "bron": "H2 · Een voorbeeld: het fluorideverhaal",
+  "concepten": [
+   "grand-rapids",
+   "texas-teeth"
+  ],
+  "titel": "Het fluorideverhaal: van observatie tot interventie",
+  "intro": "",
+  "stappen": [
+   {
+    "tekst": "Observatie: gevlekte tanden (Colorado stain, Texas teeth)"
+   },
+   {
+    "tekst": "Hypothese: iets in het drinkwater tijdens de tandmineralisatie"
+   },
+   {
+    "tekst": "Verband in de bevolking: gevlekte tanden hebben minder tandbederf"
+   },
+   {
+    "tekst": "Oorzakelijke stof gevonden (fluoride in het water) en biologisch bewijs in een ratexperiment"
+   },
+   {
+    "tekst": "Dean: disease mapping, optimum rond 1 ppm"
+   },
+   {
+    "tekst": "Interventie: drinkwaterfluoridering in Grand Rapids"
+   }
+  ],
+  "oorzaakGevolg": [
+   {
+    "als": "Het dorp Pozzuoli veranderde van drinkwaterbron",
+    "dan": "hadden de kinderen geen gevlekte tanden meer",
+    "waarom": "Het bevestigde dat het drinkwater de oorzaak was."
+   },
+   {
+    "als": "De fluorideconcentratie in het water stijgt",
+    "dan": "daalt de DMFT en stijgt de fluorose-index",
+    "waarom": "De curves kruisen rond 1 ppm."
+   }
+  ],
+  "mc": []
+ },
+ {
+  "id": "pm:ket:cariesbalans",
+  "sectie": "pm1-tandbederf",
+  "hoofdstuk": "PM1",
+  "bron": "H1 · Tandbederf (cariës); H4 · De- en remineralisatie",
+  "concepten": [
+   "multifactorieel",
+   "de-remineralisatie"
+  ],
+  "titel": "De cariësbalans: welke kant weegt zwaarder?",
+  "intro": "",
+  "stappen": [
+   {
+    "tekst": "Pathologische factoren wegen op de ene schaal: cariogene bacteriën, frequente suiker, weinig speeksel"
+   },
+   {
+    "tekst": "Beschermende factoren wegen op de andere: speeksel, fluoride, goede mondhygiëne"
+   },
+   {
+    "tekst": "Weegt de pathologische kant zwaarder, dan is er netto demineralisatie"
+   },
+   {
+    "tekst": "Gebeurt dat herhaaldelijk, dan ontstaat uiteindelijk cavitatie"
+   },
+   {
+    "tekst": "Weegt de beschermende kant zwaarder, dan wint de tand mineraal terug (remineralisatie)"
+   }
+  ],
+  "oorzaakGevolg": [
+   {
+    "als": "De suikerfrequentie stijgt",
+    "dan": "slaat de balans door naar demineralisatie",
+    "waarom": "Meer zuuraanvallen per dag."
+   },
+   {
+    "als": "De speekselvloed daalt (bv. door medicatie)",
+    "dan": "verliest de beschermende kant gewicht",
+    "waarom": "Minder buffer en minder mineralen."
+   },
+   {
+    "als": "Er wordt dagelijks fluoride gebruikt",
+    "dan": "weegt de beschermende kant zwaarder",
+    "waarom": "Fluoride remt demineralisatie en bevordert remineralisatie."
+   }
+  ],
+  "mc": [
+   {
+    "id": "pm:ket:cariesbalans.mc1",
+    "sectie": "pm1-tandbederf",
+    "hoofdstuk": "PM1",
+    "bron": "H1 · Tandbederf (cariës)",
+    "concepten": [
+     "multifactorieel",
+     "de-remineralisatie"
+    ],
+    "vraag": "Een patiënt eet niet meer suiker dan vroeger, maar krijgt sinds kort actieve cariës. Hij neemt nieuwe medicatie. Wat is de meest waarschijnlijke verklaring volgens de cariësbalans?",
+    "opties": [
+     {
+      "tekst": "De pathologische kant werd zwaarder door meer suiker",
+      "juist": false,
+      "waarom": "Zijn suikerinname is niet veranderd."
+     },
+     {
+      "tekst": "Cariës hangt alleen af van de hoeveelheid suiker, dus het moet toeval zijn",
+      "juist": false,
+      "waarom": "Cariës is multifactorieel: ook speeksel telt."
+     },
+     {
+      "tekst": "Medicatie maakt het glazuur rechtstreeks zachter",
+      "juist": false,
+      "waarom": "De bron beschrijft het effect via verminderde speekselvloed."
+     },
+     {
+      "tekst": "De fluoride in zijn tandpasta werkt niet meer na een tijd",
+      "juist": false,
+      "waarom": "Fluoride verliest zijn werking niet door gewenning."
+     },
+     {
+      "tekst": "De beschermende kant verloor gewicht door minder speeksel",
+      "juist": true
+     }
+    ],
+    "uitleg": ""
+   }
+  ]
+ },
+ {
+  "id": "pm:ket:polarisatie-ontstaan",
+  "sectie": "pm3-polarisatiefenomeen",
+  "hoofdstuk": "PM3",
+  "bron": "H3 · Het polarisatiefenomeen",
+  "concepten": [
+   "polarisatie"
+  ],
+  "titel": "Hoe ontstaat polarisatie?",
+  "intro": "",
+  "stappen": [
+   {
+    "tekst": "Vroeger: de meeste kinderen hadden veel cariës (symmetrische verdeling)"
+   },
+   {
+    "tekst": "Preventieve maatregelen komen op gang (fluoridetandpasta, voorlichting, tandartsbezoek)"
+   },
+   {
+    "tekst": "Wie al gezond leeft, met meer kennis en middelen, pikt ze vooral op"
+   },
+   {
+    "tekst": "Bij hen daalt de cariës het sterkst; kansengroepen blijven achter"
+   },
+   {
+    "tekst": "Scheve verdeling: een kleine groep met een grote ziektelast"
+   }
+  ],
+  "oorzaakGevolg": [
+   {
+    "als": "De verdeling is sterk scheef",
+    "dan": "is een hoogrisicostrategie nodig",
+    "waarom": "Een gemiddelde verbergt de kleine groep met veel cariës."
+   }
+  ],
+  "mc": [
+   {
+    "id": "pm:ket:polarisatie-ontstaan.mc1",
+    "sectie": "pm3-polarisatiefenomeen",
+    "hoofdstuk": "PM3",
+    "bron": "H3 · Het polarisatiefenomeen",
+    "concepten": [
+     "polarisatie"
+    ],
+    "vraag": "Waarom leidde de invoering van preventieve maatregelen tot polarisatie van cariës?",
+    "opties": [
+     {
+      "tekst": "Fluoridetandpasta werkt biologisch minder goed bij kinderen uit kansengroepen.",
+      "juist": false,
+      "waarom": "Het verschil zit in wie de maatregelen bereiken, niet in de werking."
+     },
+     {
+      "tekst": "De cariës steeg in de hele bevolking, maar het sterkst in de kansengroepen.",
+      "juist": false,
+      "waarom": "De cariës daalde gemiddeld; de verdeling werd scheef."
+     },
+     {
+      "tekst": "De preventie richtte zich uitsluitend op hoogrisicogroepen.",
+      "juist": false,
+      "waarom": "Het was net een brede aanpak die de risicogroepen minder bereikte."
+     },
+     {
+      "tekst": "Door betere registratie werden meer kleine letsels geteld.",
+      "juist": false,
+      "waarom": "Dat is een meetprobleem, geen verklaring voor polarisatie."
+     },
+     {
+      "tekst": "Ze werden vooral opgepikt door wie al gezond leefde, zodat de cariës daar sterker daalde dan bij kansengroepen.",
+      "juist": true
+     }
+    ],
+    "uitleg": ""
+   }
+  ]
+ },
+ {
+  "id": "pm:ket:biofilm-fasen",
+  "sectie": "pm4-fasen-biofilmvorming",
+  "hoofdstuk": "PM4",
+  "bron": "H4 · De fasen van biofilmvorming",
+  "concepten": [
+   "biofilmvorming"
+  ],
+  "titel": "De fasen van biofilmvorming",
+  "intro": "",
+  "stappen": [
+   {
+    "tekst": "Verworven pellikel: speekseleiwitten adsorberen binnen minuten op het schone glazuur"
+   },
+   {
+    "tekst": "Motiliteit: bacteriën naderen het oppervlak (zwakke fysische krachten, omkeerbaar)"
+   },
+   {
+    "tekst": "Adhesie: eerst zwak en omkeerbaar, daarna sterk en specifiek via adhesines op de pellikel"
+   },
+   {
+    "tekst": "Maturatie: vermenigvuldiging, matrixvorming en co-aggregatie (irreversibel)"
+   },
+   {
+    "tekst": "Dispersie: evenwicht (climax community), een deel van de bacteriën laat los"
+   },
+   {
+    "tekst": "Verspreiding: losgelaten bacteriën koloniseren nieuwe plaatsen, begin van een nieuwe cyclus"
+   }
+  ],
+  "oorzaakGevolg": [
+   {
+    "als": "De biofilm rijpt en wordt dikker",
+    "dan": "ontstaan zuurstofgradiënten waardoor dieper anaeroben kunnen leven",
+    "waarom": "Aeroob aan de oppervlakte, anaeroob in de diepte."
+   },
+   {
+    "als": "Je poetst de tanden",
+    "dan": "begint de opbouw binnen minuten opnieuw met de pellikel",
+    "waarom": "Daarom moet je de biofilm elke dag mechanisch verstoren."
+   },
+   {
+    "als": "Latere kolonisatoren komen erbij",
+    "dan": "hechten ze aan de pioniers in plaats van aan het glazuur",
+    "waarom": "Co-aggregatie."
+   }
+  ],
+  "mc": [
+   {
+    "id": "pm:ket:biofilm-fasen.mc1",
+    "sectie": "pm4-verworven-pellikel-fundament",
+    "hoofdstuk": "PM4",
+    "bron": "H4 · De verworven pellikel: het fundament",
+    "concepten": [
+     "biofilmvorming"
+    ],
+    "vraag": "Waaraan hechten de pioniersbacteriën zich bij de vorming van de biofilm?",
+    "opties": [
+     {
+      "tekst": "Rechtstreeks aan de hydroxyapatietkristallen van het glazuur",
+      "juist": false,
+      "waarom": "Ze hechten niet rechtstreeks aan het glazuur maar aan de pellikel."
+     },
+     {
+      "tekst": "Aan gramnegatieve anaeroben die al op de tand zitten",
+      "juist": false,
+      "waarom": "Anaeroben zijn latere kolonisatoren; pioniers komen eerst."
+     },
+     {
+      "tekst": "Aan tandsteen dat zich eerst vormt",
+      "juist": false,
+      "waarom": "De pellikel is het fundament, niet tandsteen."
+     },
+     {
+      "tekst": "Aan de extracellulaire matrix van een vorige biofilm",
+      "juist": false,
+      "waarom": "Na het poetsen start de opbouw opnieuw vanaf de pellikel."
+     },
+     {
+      "tekst": "Aan receptoren in de verworven pellikel, met hun adhesines",
+      "juist": true
+     }
+    ],
+    "uitleg": ""
+   },
+   {
+    "id": "pm:ket:biofilm-fasen.mc2",
+    "sectie": "pm4-fasen-biofilmvorming",
+    "hoofdstuk": "PM4",
+    "bron": "H4 · De fasen van biofilmvorming",
+    "concepten": [
+     "biofilmvorming"
+    ],
+    "vraag": "Welke fase van de biofilmvorming is als eerste irreversibel?",
+    "opties": [
+     {
+      "tekst": "De motiliteit",
+      "juist": false,
+      "waarom": "Het naderen van het oppervlak gebeurt met zwakke krachten en is omkeerbaar."
+     },
+     {
+      "tekst": "De eerste zwakke adhesie",
+      "juist": false,
+      "waarom": "De eerste adhesie is nog omkeerbaar; pas de sterke specifieke binding is dat niet."
+     },
+     {
+      "tekst": "De vorming van de pellikel",
+      "juist": false,
+      "waarom": "De pellikel is een eiwitlaagje, geen bacteriële fase."
+     },
+     {
+      "tekst": "De maturatie, met matrixvorming en co-aggregatie",
+      "juist": true
+     },
+     {
+      "tekst": "De dispersie",
+      "juist": false,
+      "waarom": "Dispersie komt na de maturatie: bacteriën laten net los."
+     }
+    ],
+    "uitleg": ""
+   }
+  ]
+ },
+ {
+  "id": "pm:ket:ecologische-plaquehypothese",
+  "sectie": "pm4-wanneer-kantelt-evenwicht-ecologische",
+  "hoofdstuk": "PM4",
+  "bron": "H4 · De ecologische plaquehypothese",
+  "concepten": [
+   "ecologische-cariesbestrijding"
+  ],
+  "titel": "De ecologische plaquehypothese (Marsh)",
+  "intro": "",
+  "stappen": [
+   {
+    "tekst": "Gastheerfactor: bv. frequent suiker eten"
+   },
+   {
+    "tekst": "De biofilmomgeving wordt zuurder"
+   },
+   {
+    "tekst": "Microbiële shift: zuurproducerende en zuurbestendige bacteriën worden geselecteerd"
+   },
+   {
+    "tekst": "Netto mineraalverlies en cariës"
+   }
+  ],
+  "oorzaakGevolg": [
+   {
+    "als": "De suikerfrequentie daalt",
+    "dan": "krijgen zuurproducerende bacteriën geen concurrentievoordeel meer",
+    "waarom": "Ecologische cariësbestrijding stuurt het milieu bij."
+   },
+   {
+    "als": "Bacteriën breken arginine en ureum af",
+    "dan": "stijgt de pH door ammoniak",
+    "waarom": "Alkaliproductie hoort bij gezondheid."
+   }
+  ],
+  "mc": [
+   {
+    "id": "pm:ket:ecologische-plaquehypothese.mc1",
+    "sectie": "pm4-wanneer-kantelt-evenwicht-ecologische",
+    "hoofdstuk": "PM4",
+    "bron": "H4 · De ecologische plaquehypothese",
+    "concepten": [
+     "ecologische-cariesbestrijding"
+    ],
+    "vraag": "Wat is volgens de ecologische plaquehypothese de oorzaak van de microbiële shift bij cariës?",
+    "opties": [
+     {
+      "tekst": "De besmetting met een nieuwe ziekteverwekker die eerder afwezig was",
+      "juist": false,
+      "waarom": "De cariogene bacteriën waren al in kleine aantallen aanwezig."
+     },
+     {
+      "tekst": "Een tekort aan S. mutans in de biofilm",
+      "juist": false,
+      "waarom": "Net een toename van zuurproducerende bacteriën is het probleem."
+     },
+     {
+      "tekst": "Een verandering in het milieu (frequente suiker, lage pH) die zuurproducerende en zuurtolerante bacteriën een voordeel geeft",
+      "juist": true
+     },
+     {
+      "tekst": "Te veel alkaliproductie door arginine-afbraak",
+      "juist": false,
+      "waarom": "Alkaliproductie houdt de pH hoog en hoort bij gezondheid."
+     },
+     {
+      "tekst": "Het verdwijnen van de pellikel",
+      "juist": false,
+      "waarom": "De pellikel is de basis van elke biofilm, ook een gezonde."
+     }
+    ],
+    "uitleg": ""
+   }
+  ]
+ },
+ {
+  "id": "pm:ket:stephan",
+  "sectie": "pm4-stephan-curve",
+  "hoofdstuk": "PM4",
+  "bron": "H4 · De Stephan-curve",
+  "concepten": [
+   "stephan-curve"
+  ],
+  "titel": "Het verloop van de Stephan-curve",
+  "intro": "",
+  "stappen": [
+   {
+    "tekst": "Suikerinname: bacteriën vormen zuur (vooral melkzuur) via glycolyse"
+   },
+   {
+    "tekst": "Binnen enkele minuten zakt de pH tot het laagste punt (rond pH 5)"
+   },
+   {
+    "tekst": "Zolang de pH onder de kritische pH zit: demineralisatie"
+   },
+   {
+    "tekst": "Speeksel spoelt en buffert"
+   },
+   {
+    "tekst": "De pH stijgt traag terug: remineralisatie"
+   }
+  ],
+  "oorzaakGevolg": [
+   {
+    "als": "De speekselvloed is laag",
+    "dan": "duurt de zuurstoot langer",
+    "waarom": "Minder speeksel = langere zuurstoot = meer kans op dysbiose."
+   },
+   {
+    "als": "Er komt een nieuwe suikerinname voor de pH hersteld is",
+    "dan": "zakt de pH opnieuw voor er remineralisatie kon gebeuren",
+    "waarom": "De frequentie bepaalt hoe lang de tand onder de kritische pH zit."
+   }
+  ],
+  "mc": [
+   {
+    "id": "pm:ket:stephan.mc1",
+    "sectie": "pm4-speeksel-biofilm-duo",
+    "hoofdstuk": "PM4",
+    "bron": "H4 · Speeksel en biofilm: een duo",
+    "concepten": [
+     "stephan-curve",
+     "speeksel"
+    ],
+    "vraag": "Welke wijziging verlengt bij dezelfde suikerinname de tijd onder de kritische pH het meest?",
+    "opties": [
+     {
+      "tekst": "Kauwen op suikervrije kauwgom na de maaltijd",
+      "juist": false,
+      "waarom": "Dat stimuleert bicarbonaatrijk speeksel en verkort de zuurstoot."
+     },
+     {
+      "tekst": "De suiker bij de maaltijd nemen in plaats van tussendoor",
+      "juist": false,
+      "waarom": "Dat beperkt het aantal zuurstoten."
+     },
+     {
+      "tekst": "Een goede bicarbonaatbuffer in het speeksel",
+      "juist": false,
+      "waarom": "Een goede buffer brengt de pH sneller terug."
+     },
+     {
+      "tekst": "Een sterk verminderde speekselvloed",
+      "juist": true
+     },
+     {
+      "tekst": "Na de suiker een stuk kaas eten",
+      "juist": false,
+      "waarom": "Kaas stimuleert speeksel en heeft een beschermend effect."
+     }
+    ],
+    "uitleg": ""
+   }
+  ]
+ },
+ {
+  "id": "pm:ket:speeksel-xerostomie",
+  "sectie": "pm4-gevolgen",
+  "hoofdstuk": "PM4",
+  "bron": "H4 · Gevolgen",
+  "concepten": [
+   "xerostomie",
+   "speeksel"
+  ],
+  "titel": "Wat gebeurt er als het speeksel wegvalt?",
+  "intro": "",
+  "stappen": [
+   {
+    "tekst": "Oorzaak: medicatie, bestraling of ziekte"
+   },
+   {
+    "tekst": "Minder spoelen en klaring van suiker en zuren"
+   },
+   {
+    "tekst": "Minder buffer (bicarbonaat) en minder antimicrobiële stoffen"
+   },
+   {
+    "tekst": "Dieet verschuift naar zachte, gesuikerde voeding"
+   },
+   {
+    "tekst": "De biofilm verschuift naar een cariogenere flora"
+   },
+   {
+    "tekst": "Cariës langs de tandvleesrand en op de wortels, meer gingivitis en erosie"
+   }
+  ],
+  "oorzaakGevolg": [
+   {
+    "als": "De klaring daalt",
+    "dan": "blijven suikers en zuren langer in de mond",
+    "waarom": "Speeksel verdunt en spoelt weg naar de keel."
+   },
+   {
+    "als": "Het buffervermogen daalt",
+    "dan": "blijven ook externe zuren en maagzuur langer etsen",
+    "waarom": "Daarom stijgt ook de erosieve schade."
+   },
+   {
+    "als": "Er liggen wortels bloot",
+    "dan": "volstaat een kleine pH-daling al voor demineralisatie",
+    "waarom": "Kritische pH van worteldentine ± 6,2–6,7."
+   }
+  ],
+  "mc": [
+   {
+    "id": "pm:ket:speeksel-xerostomie.mc1",
+    "sectie": "pm4-terug-naar-maria",
+    "hoofdstuk": "PM4",
+    "bron": "H4 · Terug naar Maria",
+    "concepten": [
+     "xerostomie"
+    ],
+    "vraag": "Waarom krijgt een patiënt na bestraling in het hoofd-halsgebied, met amper plaque, toch zeer snel cariës?",
+    "opties": [
+     {
+      "tekst": "Bestraling maakt het glazuur zelf zachter, zodat het ook bij een neutrale pH oplost en er geen zuur meer nodig is.",
+      "juist": false,
+      "waarom": "De cursus verklaart de stralencariës via het speekseltekort, niet via een neutrale pH."
+     },
+     {
+      "tekst": "Bestraling doodt alle bacteriën behalve S. mutans.",
+      "juist": false,
+      "waarom": "Het milieu verschuift naar een cariogenere flora, maar niet door selectieve doding."
+     },
+     {
+      "tekst": "Patiënten na bestraling poetsen niet meer.",
+      "juist": false,
+      "waarom": "Ook met weinig plaque blijft het risico hoog: het probleem is het speeksel."
+     },
+     {
+      "tekst": "Zonder speeksel vallen klaring, buffer, remineralisatie en afweer weg, zodat elke zuurstoot veel langer duurt.",
+      "juist": true
+     },
+     {
+      "tekst": "Door de bestraling daalt de kritische pH van glazuur naar 4,5.",
+      "juist": false,
+      "waarom": "De kritische pH verandert niet door bestraling."
+     }
+    ],
+    "uitleg": ""
+   }
+  ]
+ },
+ {
+  "id": "pm:ket:window-transmissie",
+  "sectie": "pm4-window-of-infectivity",
+  "hoofdstuk": "PM4",
+  "bron": "H4 · Window of infectivity; Overdracht",
+  "concepten": [
+   "window-of-infectivity",
+   "transmissie"
+  ],
+  "titel": "Van moeder naar kind: overdracht en preventie",
+  "intro": "",
+  "stappen": [
+   {
+    "tekst": "De moeder heeft veel S. mutans (eigen onbehandelde cariës)"
+   },
+   {
+    "tekst": "Speekselcontact: speen aflikken, lepel delen, kusje op de mond"
+   },
+   {
+    "tekst": "Het kind wordt gekoloniseerd, vooral als harde oppervlakken (tanden) beschikbaar komen"
+   },
+   {
+    "tekst": "Vroege kolonisatie met S. mutans"
+   },
+   {
+    "tekst": "Hoger cariësrisico op jonge leeftijd"
+   }
+  ],
+  "oorzaakGevolg": [
+   {
+    "als": "De moeder laat haar eigen cariës behandelen en verlaagt haar bacteriële lading",
+    "dan": "krijgt het kind later en minder S. mutans",
+    "waarom": "Primaire primaire preventie via de ouders."
+   },
+   {
+    "als": "Het kind krijgt weinig suiker in de periode van kolonisatie",
+    "dan": "krijgt S. mutans geen voordeel",
+    "waarom": "Het milieu bepaalt of de cariogene flora het haalt."
+   }
+  ],
+  "mc": [
+   {
+    "id": "pm:ket:window-transmissie.mc1",
+    "sectie": "pm4-window-of-infectivity",
+    "hoofdstuk": "PM4",
+    "bron": "H4 · Window of infectivity",
+    "concepten": [
+     "window-of-infectivity"
+    ],
+    "vraag": "Wat is de belangrijkste link tussen het window of infectivity en preventie?",
+    "opties": [
+     {
+      "tekst": "Het kind in die periode met chloorhexidine laten spoelen om de mond steriel te houden.",
+      "juist": false,
+      "waarom": "Preventie stuurt het milieu; een steriele mond is geen doel."
+     },
+     {
+      "tekst": "De kolonisatie met S. mutans uitstellen of de lading verlagen, via de ouders en met weinig suiker, omdat vroege kolonisatie meer cariës geeft.",
+      "juist": true
+     },
+     {
+      "tekst": "Wachten met poetsen tot na het venster, omdat de tanden dan sterker zijn.",
+      "juist": false,
+      "waarom": "Poetsen met fluoridetandpasta start vanaf de eerste tand."
+     },
+     {
+      "tekst": "Pas na 31 maanden met preventie beginnen, want vroeger kan S. mutans zich niet vestigen.",
+      "juist": false,
+      "waarom": "S. mutans wordt soms al vóór de tanddoorbraak gevonden; er is geen vast venster."
+     },
+     {
+      "tekst": "Alleen horizontale transmissie in de crèche vermijden.",
+      "juist": false,
+      "waarom": "De belangrijkste bron is de ouder (verticaal); beide bestaan."
+     }
+    ],
+    "uitleg": ""
+   }
+  ]
+ },
+ {
+  "id": "pm:ket:peroxidase",
+  "sectie": "pm4-jobs-onderhoudsdienst",
+  "hoofdstuk": "PM4",
+  "bron": "H4 · Verdediging (antimicrobieel)",
+  "concepten": [
+   "speeksel"
+  ],
+  "titel": "Het peroxidasesysteem",
+  "intro": "",
+  "stappen": [
+   {
+    "tekst": "Aerobe mondbacteriën maken waterstofperoxide (H₂O₂)"
+   },
+   {
+    "tekst": "Thiocyanaat (SCN⁻) komt uit het serum in het speeksel"
+   },
+   {
+    "tekst": "Speekselperoxidase en myeloperoxidase zetten beide om"
+   },
+   {
+    "tekst": "Hypothiocyaniet (OSCN⁻) ontstaat: antibacterieel; toxisch H₂O₂ is weggewerkt"
+   },
+   {
+    "tekst": "De biofilm maakt minder zuur"
+   }
+  ],
+  "oorzaakGevolg": [
+   {
+    "als": "Een enzymtandpasta stimuleert dit systeem",
+    "dan": "is het effect kortstondig",
+    "waarom": "De speekselvloed spoelt de gevormde stoffen snel weg."
+   }
+  ],
+  "mc": []
+ },
+ {
+  "id": "pm:ket:suiker-frequentie",
+  "sectie": "pm5-d-hoeveel-of-hoe",
+  "hoofdstuk": "PM5",
+  "bron": "H5 · D. Hoeveel of hoe vaak? Frequentie wint",
+  "concepten": [
+   "suikerfrequentie",
+   "stephan-curve"
+  ],
+  "titel": "Waarom frequentie wint",
+  "intro": "",
+  "stappen": [
+   {
+    "tekst": "Suikerinname"
+   },
+   {
+    "tekst": "Zuuraanval: 20 à 30 minuten onder pH 5,5"
+   },
+   {
+    "tekst": "Het speeksel buffert en herstelt traag (30 minuten tot 2 uur)"
+   },
+   {
+    "tekst": "Een nieuwe inname vóór het herstel: nieuwe zuuraanval"
+   },
+   {
+    "tekst": "Meer eetmomenten = meer tijd onder de kritische pH = netto mineraalverlies"
+   }
+  ],
+  "oorzaakGevolg": [
+   {
+    "als": "Dezelfde suiker wordt over 8 in plaats van 3 momenten verdeeld",
+    "dan": "verdubbelt de tijd onder pH 5,5 ruim (van ±1 uur naar ±2 uur 40)",
+    "waarom": "Elke inname is een nieuwe zuuraanval."
+   },
+   {
+    "als": "De suikerinname gebeurt vlak voor het slapen",
+    "dan": "blijft de pH veel langer laag",
+    "waarom": "'s Nachts is er nauwelijks speeksel."
+   }
+  ],
+  "mc": [
+   {
+    "id": "pm:ket:suiker-frequentie.mc1",
+    "sectie": "pm5-d-hoeveel-of-hoe",
+    "hoofdstuk": "PM5",
+    "bron": "H5 · D. Hoeveel of hoe vaak? Frequentie wint",
+    "concepten": [
+     "suikerfrequentie"
+    ],
+    "vraag": "Twee kinderen eten per dag precies dezelfde hoeveelheid suiker. Het ene in 3 momenten bij de maaltijden, het andere verspreid over 8 momenten. Wat verwacht je?",
+    "opties": [
+     {
+      "tekst": "Het tweede kind zit ruim twee keer zo lang onder de kritische pH en heeft een hoger cariësrisico.",
+      "juist": true
+     },
+     {
+      "tekst": "Geen verschil, want de hoeveelheid suiker is gelijk.",
+      "juist": false,
+      "waarom": "Frequentie weegt zwaarder dan hoeveelheid."
+     },
+     {
+      "tekst": "Het eerste kind heeft meer risico, omdat elke maaltijd meer suiker bevat.",
+      "juist": false,
+      "waarom": "Een grotere portie per moment geeft geen extra zuuraanvallen."
+     },
+     {
+      "tekst": "Het tweede kind heeft minder risico, want kleine porties geven kleinere pH-dalingen dan één grote maaltijd.",
+      "juist": false,
+      "waarom": "Elke inname geeft een zuuraanval van 20–30 minuten; meer momenten = langer onder de kritische pH."
+     },
+     {
+      "tekst": "Alleen het eerste kind loopt risico op erosie.",
+      "juist": false,
+      "waarom": "Erosie hangt af van zuur, niet van suikerfrequentie."
+     }
+    ],
+    "uitleg": ""
+   }
+  ]
+ },
+ {
+  "id": "pm:ket:alcohol-mechanisme",
+  "sectie": "pm5-alcohol-mondkanker",
+  "hoofdstuk": "PM5",
+  "bron": "H5 · Alcohol en mondkanker",
+  "concepten": [
+   "alcohol-mondkanker"
+  ],
+  "titel": "Hoe alcohol mondkanker bevordert",
+  "intro": "",
+  "stappen": [
+   {
+    "tekst": "Ethanol komt in de mond"
+   },
+   {
+    "tekst": "Mondbacteriën en slijmvliescellen vormen acetaldehyde in speeksel en biofilm"
+   },
+   {
+    "tekst": "Acetaldehyde geeft DNA-adducten en oxidatieve stress"
+   },
+   {
+    "tekst": "Mutaties"
+   }
+  ],
+  "oorzaakGevolg": [
+   {
+    "als": "De patiënt rookt ook",
+    "dan": "dringen tabakscarcinogenen dieper door in het slijmvlies",
+    "waarom": "Alcohol heeft een 'solvent'-effect."
+   },
+   {
+    "als": "De patiënt stopt met alcohol en roken",
+    "dan": "daalt het risico over de jaren",
+    "waarom": "Staat op de dia."
+   }
+  ],
+  "mc": []
+ },
+ {
+  "id": "pm:ket:zuurmanagement",
+  "sectie": "pm5-zuurmanagement-vier-stappen",
+  "hoofdstuk": "PM5",
+  "bron": "H5 · Zuurmanagement in vier stappen",
+  "concepten": [
+   "erosie"
+  ],
+  "titel": "Zuurmanagement in vier stappen",
+  "intro": "",
+  "stappen": [
+   {
+    "tekst": "Minder vaak, liefst bij de maaltijd"
+   },
+   {
+    "tekst": "Koel, met een rietje, vlot doorslikken"
+   },
+   {
+    "tekst": "Daarna water of een stukje kaas"
+   },
+   {
+    "tekst": "Reflux of droge mond: doorverwijzen naar de arts"
+   }
+  ],
+  "oorzaakGevolg": [
+   {
+    "als": "De patiënt laat de zure drank rondgaan in de mond",
+    "dan": "stijgt de contacttijd en de erosie",
+    "waarom": "Nippen en swirlen zijn erger dan in één keer doorslikken."
+   },
+   {
+    "als": "Na de zure drank eet de patiënt een stukje kaas",
+    "dan": "wordt het zuur geneutraliseerd en de remineralisatie geholpen",
+    "waarom": "Kaas stimuleert speeksel en levert calcium en fosfaat."
+   }
+  ],
+  "mc": [
+   {
+    "id": "pm:ket:zuurmanagement.mc1",
+    "sectie": "pm5-terug-naar-lucas-noor",
+    "hoofdstuk": "PM5",
+    "bron": "H5 · Terug naar Lucas en Noor",
+    "concepten": [
+     "erosie"
+    ],
+    "vraag": "Noor (19) drinkt de hele dag citroenwater en sportdrank en heeft gevoelige, glazige voortanden. Welk advies past het best?",
+    "opties": [
+     {
+      "tekst": "Na elke zure drank meteen grondig poetsen om het zuur te verwijderen.",
+      "juist": false,
+      "waarom": "Meteen poetsen schuurt het verweekte glazuur weg."
+     },
+     {
+      "tekst": "Overschakelen op light-sportdrank, want die bevat geen suiker.",
+      "juist": false,
+      "waarom": "Light-dranken zijn even zuur en dus even erosief."
+     },
+     {
+      "tekst": "Het citroenwater vervangen door vers appelsiensap.",
+      "juist": false,
+      "waarom": "Ook vruchtensap is sterk erosief (citroenzuur, hoge titreerbare aciditeit)."
+     },
+     {
+      "tekst": "Zure dranken minder vaak en bij de maaltijd, koel met een rietje, daarna water of kaas, en reflux of een eetstoornis uitsluiten.",
+      "juist": true
+     },
+     {
+      "tekst": "De dranken over meer kleine slokjes verdelen.",
+      "juist": false,
+      "waarom": "Nippen verlengt de contacttijd en verhoogt de erosie."
+     }
+    ],
+    "uitleg": ""
+   }
+  ]
+ },
+ {
+  "id": "pm:ket:hydrodynamisch",
+  "sectie": "pm6-hydrodynamische-theorie",
+  "hoofdstuk": "PM6",
+  "bron": "H6 · De hydrodynamische theorie",
+  "concepten": [
+   "dentinegevoeligheid"
+  ],
+  "titel": "De hydrodynamische theorie (Brännström)",
+  "intro": "",
+  "stappen": [
+   {
+    "tekst": "De dentine ligt bloot (recessie, slijtage, erosie)"
+   },
+   {
+    "tekst": "De dentinetubuli zijn open aan het oppervlak"
+   },
+   {
+    "tekst": "Een prikkel (koud, lucht, zoet, zuur, aanraking) doet de vloeistof in de tubuli bewegen"
+   },
+   {
+    "tekst": "De beweging activeert de zenuwvezels aan de pulpazijde: pijn"
+   }
+  ],
+  "oorzaakGevolg": [
+   {
+    "als": "De tubuli worden afgesloten (SnF₂, arginine, bioactief glas)",
+    "dan": "kan de vloeistof niet meer bewegen en verdwijnt de pijn",
+    "waarom": "Geen open tubuli, geen pijn."
+   },
+   {
+    "als": "Kaliumnitraat geeft extracellulair K⁺",
+    "dan": "worden de zenuwuiteinden minder prikkelbaar",
+    "waarom": "Depolarisatie van de zenuw."
+   },
+   {
+    "als": "De patiënt blijft zure dranken drinken",
+    "dan": "blijft de dentine blootgesteld en komt de gevoeligheid terug",
+    "waarom": "Eerst de oorzaak aanpakken."
+   }
+  ],
+  "mc": [
+   {
+    "id": "pm:ket:hydrodynamisch.mc1",
+    "sectie": "pm6-hydrodynamische-theorie",
+    "hoofdstuk": "PM6",
+    "bron": "H6 · De hydrodynamische theorie",
+    "concepten": [
+     "dentinegevoeligheid"
+    ],
+    "vraag": "Volgens de hydrodynamische theorie: wat gebeurt er net vóór de zenuwvezels geactiveerd worden?",
+    "opties": [
+     {
+      "tekst": "De pulpa raakt telkens kort ontstoken door bacteriën in de open tubuli.",
+      "juist": false,
+      "waarom": "De theorie verklaart gevoeligheid via vloeistofbeweging, niet via infectie."
+     },
+     {
+      "tekst": "De odontoblasten sterven af.",
+      "juist": false,
+      "waarom": "De odontoblast 'voelt' de beweging en geeft ze door; hij sterft niet af."
+     },
+     {
+      "tekst": "Het glazuur lost op door de prikkel.",
+      "juist": false,
+      "waarom": "Het glazuur is al weg: de dentine ligt bloot."
+     },
+     {
+      "tekst": "De vloeistof in de open dentinetubuli beweegt door de prikkel.",
+      "juist": true
+     },
+     {
+      "tekst": "De tubuli sluiten zich af.",
+      "juist": false,
+      "waarom": "Afgesloten tubuli geven net geen pijn."
+     }
+    ],
+    "uitleg": ""
+   }
+  ]
+ },
+ {
+  "id": "pm:ket:chx-werking",
+  "sectie": "pm6-chloorhexidine",
+  "hoofdstuk": "PM6",
+  "bron": "H6 · Chloorhexidine (CHX)",
+  "concepten": [
+   "chloorhexidine"
+  ],
+  "titel": "Hoe chloorhexidine werkt",
+  "intro": "",
+  "stappen": [
+   {
+    "tekst": "Kationisch (positief geladen) CHX"
+   },
+   {
+    "tekst": "Bindt aan de negatief geladen bacteriële celwand"
+   },
+   {
+    "tekst": "Verstoort het celmembraan: lage concentratie bacteriostatisch (lekken), hoge bactericide (neerslag cytoplasma)"
+   },
+   {
+    "tekst": "Bindt ook aan pellikel en mucosa en komt langzaam vrij (substantiviteit, 8–12 uur)"
+   }
+  ],
+  "oorzaakGevolg": [
+   {
+    "als": "De patiënt spoelt meteen na het poetsen met een SLS-tandpasta",
+    "dan": "wordt het CHX geïnactiveerd",
+    "waarom": "Anionisch SLS bindt kationisch CHX."
+   },
+   {
+    "als": "CHX wordt langer dan 2 weken in hoge concentratie gebruikt",
+    "dan": "nemen verkleuring, smaakstoornis en tandsteen toe",
+    "waarom": "Daarom kort voorschrijven."
+   }
+  ],
+  "mc": [
+   {
+    "id": "pm:ket:chx-werking.mc1",
+    "sectie": "pm6-chloorhexidine",
+    "hoofdstuk": "PM6",
+    "bron": "H6 · Chloorhexidine (CHX)",
+    "concepten": [
+     "chloorhexidine"
+    ],
+    "vraag": "Waarom bindt chloorhexidine zo goed aan tanden en slijmvliezen?",
+    "opties": [
+     {
+      "tekst": "Het is positief geladen en bindt aan negatief geladen oppervlakken zoals pellikel, mucosa en bacteriële celwanden.",
+      "juist": true
+     },
+     {
+      "tekst": "Het is negatief geladen en bindt aan het positieve calcium van het glazuur.",
+      "juist": false,
+      "waarom": "CHX is kationisch, niet anionisch."
+     },
+     {
+      "tekst": "Het vormt een CaF₂-reservoir op het glazuur.",
+      "juist": false,
+      "waarom": "Dat is de werking van geconcentreerd fluoride."
+     },
+     {
+      "tekst": "Het wordt in de pellikel ingebouwd als statherine.",
+      "juist": false,
+      "waarom": "Statherine is een speekseleiwit."
+     },
+     {
+      "tekst": "De alcohol in de spoeling laat het hechten.",
+      "juist": false,
+      "waarom": "De substantiviteit komt van de lading, niet van alcohol."
+     }
+    ],
+    "uitleg": ""
+   }
+  ]
+ },
+ {
+  "id": "pm:ket:gevoeligheid-stappenplan",
+  "sectie": "pm6-praktisch-stappenplan-gevoelige-tanden",
+  "hoofdstuk": "PM6",
+  "bron": "H6 · Praktisch stappenplan bij gevoelige tanden",
+  "concepten": [
+   "dentinegevoeligheid"
+  ],
+  "titel": "Stappenplan bij gevoelige tanden",
+  "intro": "",
+  "stappen": [
+   {
+    "tekst": "Anamnese en triggers: zuur, erosie of slijtage, poetsgewoonten; eerst de oorzaak aanpakken"
+   },
+   {
+    "tekst": "Eerstelijn: zachte borstel, techniekcoaching, kalium- of occlusiepasta"
+   },
+   {
+    "tekst": "Spot-applicatie op acute zones, naast dagelijks gebruik"
+   },
+   {
+    "tekst": "Herbeoordeling na 4–6 weken; zo nodig vernis, occlusie, laser, vulling of tandvleestransplantaat"
+   }
+  ],
+  "oorzaakGevolg": [
+   {
+    "als": "Na 4–6 weken is er geen verbetering",
+    "dan": "kies je een andere klasse of een professionele optie",
+    "waarom": "Herbeoordeling is stap 4."
+   }
+  ],
+  "mc": []
+ },
+ {
+  "id": "pm:ket:fluoridewerking",
+  "sectie": "pm7-kernprincipe-wat-doet-fluoride",
+  "hoofdstuk": "PM7",
+  "bron": "H7 · Kernprincipe: wat doet fluoride?",
+  "concepten": [
+   "fluoride-werking",
+   "caf2-reservoir"
+  ],
+  "titel": "Hoe fluoride werkt tijdens en na de zuuraanval",
+  "intro": "",
+  "stappen": [
+   {
+    "tekst": "Suiker → bacteriën maken zuur → de plaque-pH zakt onder ± 5,5"
+   },
+   {
+    "tekst": "Fosfaat en OH⁻ worden geprotoneerd: de vloeistof wordt onderverzadigd voor hydroxyapatiet, het kristal lost op"
+   },
+   {
+    "tekst": "Is er fluoride in het vocht rond de kristallen, dan blijft de vloeistof tot pH ± 4,5 verzadigd voor fluorapatiet: FAp slaat neer, minder netto verlies"
+   },
+   {
+    "tekst": "Tussen de aanvallen versnelt fluoride de remineralisatie als fluorhydroxyapatiet; carbonaat wordt uitgefaseerd"
+   },
+   {
+    "tekst": "Na een hoge fluoridetoepassing ligt CaF₂ op het glazuur, dat bij de volgende zuurprikkel oplost en fluoride levert"
+   }
+  ],
+  "oorzaakGevolg": [
+   {
+    "als": "Er is op het moment van de aanval geen fluoride in speeksel en plaque",
+    "dan": "helpt het ingebouwde fluoride in het glazuur nauwelijks",
+    "waarom": "Armour is een mythe; lokaal, laag, vaak."
+   },
+   {
+    "als": "De pH zakt onder ± 4,5 (citroenwater, frisdrank)",
+    "dan": "lost ook fluorapatiet op en helpt fluoride weinig",
+    "waarom": "Erosiezone."
+   },
+   {
+    "als": "De patiënt spoelt na het poetsen krachtig na met water",
+    "dan": "daalt de restconcentratie fluoride in de mond",
+    "waarom": "Uitspuwen, niet naspoelen."
+   },
+   {
+    "als": "Er wordt een APF-gel met lage pH aangebracht",
+    "dan": "vormt zich snel veel CaF₂",
+    "waarom": "Hoge concentratie, lage pH, langere contacttijd."
+   }
+  ],
+  "mc": [
+   {
+    "id": "pm:ket:fluoridewerking.mc1",
+    "sectie": "pm7-oplosbaarheidsdiagram-twee-drempels",
+    "hoofdstuk": "PM7",
+    "bron": "H7 · Het oplosbaarheidsdiagram: twee drempels",
+    "concepten": [
+     "oplosbaarheidsdiagram",
+     "fluoride-werking"
+    ],
+    "vraag": "Wat gebeurt er in de cariëszone (pH ± 5,5 tot ± 4,5) als er fluoride in het plaquevocht aanwezig is?",
+    "opties": [
+     {
+      "tekst": "Er is geen demineralisatie, want fluoride brengt de pH terug boven 5,5.",
+      "juist": false,
+      "waarom": "Fluoride neutraliseert het zuur niet."
+     },
+     {
+      "tekst": "Hydroxyapatiet lost op, maar fluorapatiet slaat tegelijk neer, zodat er netto minder verlies is.",
+      "juist": true
+     },
+     {
+      "tekst": "Zowel hydroxyapatiet als fluorapatiet lossen volledig op.",
+      "juist": false,
+      "waarom": "Dat gebeurt pas onder ± 4,5, in de erosiezone."
+     },
+     {
+      "tekst": "De bacteriën sterven af, zodat er geen zuur meer gemaakt wordt.",
+      "juist": false,
+      "waarom": "Het antibacteriële effect van fluoride is in de mond klein."
+     },
+     {
+      "tekst": "Het glazuur krijgt een volledig fluorapatietharnas dat bij geen enkele pH nog oplost, zelfs niet bij erosie.",
+      "juist": false,
+      "waarom": "Er wordt veel te weinig fluorapatiet gevormd voor een harnas."
+     }
+    ],
+    "uitleg": ""
+   },
+   {
+    "id": "pm:ket:fluoridewerking.mc2",
+    "sectie": "pm7-geconcentreerde-topische-toepassingen-caf2",
+    "hoofdstuk": "PM7",
+    "bron": "H7 · Geconcentreerde topische toepassingen: het CaF₂-reservoir",
+    "concepten": [
+     "caf2-reservoir"
+    ],
+    "vraag": "Waarom werkt het CaF₂-achtige neerslag na een fluoridelak als reservoir?",
+    "opties": [
+     {
+      "tekst": "Het vormt een harde, onoplosbare laag die zuur tegenhoudt.",
+      "juist": false,
+      "waarom": "Het werkt net omdat het oplost; het is geen harnas."
+     },
+     {
+      "tekst": "Het lost geleidelijk op, en sneller bij een daling van de pH, zodat het fluoride levert op het risicomoment.",
+      "juist": true
+     },
+     {
+      "tekst": "Het wordt in het glazuurkristal ingebouwd tot fluorapatiet in de diepte.",
+      "juist": false,
+      "waarom": "Fluoride dringt niet diep in; het reservoir zit op en in het oppervlak."
+     },
+     {
+      "tekst": "Het doodt de bacteriën in de biofilm gedurende enkele maanden.",
+      "juist": false,
+      "waarom": "Het reservoir werkt fysisch-chemisch."
+     },
+     {
+      "tekst": "Het verhoogt de pH van de plaque blijvend boven 7.",
+      "juist": false,
+      "waarom": "CaF₂ is geen buffer."
+     }
+    ],
+    "uitleg": ""
+   },
+   {
+    "id": "pm:ket:fluoridewerking.mc3",
+    "sectie": "pm7-geconcentreerde-topische-toepassingen-caf2",
+    "hoofdstuk": "PM7",
+    "bron": "H7 · Geconcentreerde topische toepassingen: het CaF₂-reservoir",
+    "concepten": [
+     "caf2-reservoir"
+    ],
+    "vraag": "Wanneer vormt zich het meeste CaF₂-achtig mineraal op het glazuur?",
+    "opties": [
+     {
+      "tekst": "Bij een lage fluorideconcentratie die vaak per dag herhaald wordt, zoals in tandpasta",
+      "juist": false,
+      "waarom": "Dat is het principe van tandpasta; CaF₂ vraagt hoge concentraties."
+     },
+     {
+      "tekst": "Bij een neutrale pH en een korte contacttijd",
+      "juist": false,
+      "waarom": "Een lagere pH en langere contacttijd geven net meer CaF₂."
+     },
+     {
+      "tekst": "Als de patiënt na de toepassing meteen naspoelt",
+      "juist": false,
+      "waarom": "Naspoelen verkort de contacttijd."
+     },
+     {
+      "tekst": "Als er geen speeksel aanwezig is",
+      "juist": false,
+      "waarom": "De speekselcomponenten stabiliseren het CaF₂ net."
+     },
+     {
+      "tekst": "Bij een hoge fluorideconcentratie, een lage pH en een lange contacttijd",
+      "juist": true
+     }
+    ],
+    "uitleg": ""
+   }
+  ]
+ },
+ {
+  "id": "pm:ket:fluoride-lichaam",
+  "sectie": "pm7-wat-doet-ingeslikt-fluoride",
+  "hoofdstuk": "PM7",
+  "bron": "H7 · Wat doet ingeslikt fluoride? Van maag tot nier",
+  "concepten": [
+   "fluoride-metabolisme"
+  ],
+  "titel": "De weg van ingeslikt fluoride",
+  "intro": "",
+  "stappen": [
+   {
+    "tekst": "Opname: snel, vooral in de maag als HF (ook in de dunne darm)"
+   },
+   {
+    "tekst": "Verdeling via het bloed; opslag in bot en tanden in ontwikkeling (zuigelingen tot ± 90%, volwassenen ± 50%)"
+   },
+   {
+    "tekst": "Uitscheiding vooral via de nieren"
+   }
+  ],
+  "oorzaakGevolg": [
+   {
+    "als": "Fluoride wordt met melk of calcium ingenomen",
+    "dan": "daalt de opname met 60–90%",
+    "waarom": "Calcium bindt fluoride."
+   },
+   {
+    "als": "De maag is leeg",
+    "dan": "stijgt de biobeschikbaarheid tot bijna 100%",
+    "waarom": "Snellere opname."
+   },
+   {
+    "als": "De urine is zuur",
+    "dan": "wordt meer fluoride teruggeresorbeerd",
+    "waarom": "HF passeert makkelijker."
+   },
+   {
+    "als": "De nierfunctie is gestoord",
+    "dan": "daalt de uitscheiding en stijgt het risico",
+    "waarom": "Opgelet bij acute inname."
+   },
+   {
+    "als": "De inname stijgt",
+    "dan": "stijgt de bloedspiegel mee",
+    "waarom": "Geen thermostaat."
+   }
+  ],
+  "mc": [
+   {
+    "id": "pm:ket:fluoride-lichaam.mc1",
+    "sectie": "pm7-wat-doet-ingeslikt-fluoride",
+    "hoofdstuk": "PM7",
+    "bron": "H7 · Wat doet ingeslikt fluoride? Van maag tot nier",
+    "concepten": [
+     "fluoride-metabolisme"
+    ],
+    "vraag": "Welke implicatie voor je advies volgt uit de weg van fluoride door het lichaam?",
+    "opties": [
+     {
+      "tekst": "Inslikken levert geen extra bescherming maar wel fluoroserisico; beperk dus het inslikken bij jonge kinderen.",
+      "juist": true
+     },
+     {
+      "tekst": "Fluoride moet ingeslikt worden om via het bloed de tanden te beschermen.",
+      "juist": false,
+      "waarom": "Fluoride werkt lokaal; het systemische deel geeft alleen risico."
+     },
+     {
+      "tekst": "Neem fluoridetabletten bij voorkeur samen met melk voor een betere opname.",
+      "juist": false,
+      "waarom": "Melk verlaagt de opname; tabletten worden niet meer aangeraden."
+     },
+     {
+      "tekst": "Volwassenen houden meer fluoride vast dan zuigelingen, dus zij lopen meer risico op fluorose dan jonge kinderen.",
+      "juist": false,
+      "waarom": "Zuigelingen houden tot ± 90% vast, volwassenen ± 50%."
+     },
+     {
+      "tekst": "Het lichaam regelt de spiegel zelf, dus de bronnen tellen niet mee.",
+      "juist": false,
+      "waarom": "Er is geen thermostaat; tel alle bronnen samen."
+     }
+    ],
+    "uitleg": ""
+   }
+  ]
+ },
+ {
+  "id": "pm:ket:fluorose-ontstaan",
+  "sectie": "pm7-wat-doet-fluoride-met",
+  "hoofdstuk": "PM7",
+  "bron": "H7 · Wat doet fluoride met de ameloblasten?",
+  "concepten": [
+   "fluorose"
+  ],
+  "titel": "Hoe fluorose ontstaat",
+  "intro": "",
+  "stappen": [
+   {
+    "tekst": "Secretie: ameloblasten maken een eiwitmatrix (amelogenine)"
+   },
+   {
+    "tekst": "Maturatie: eiwitten worden afgebroken en vervangen door mineraal"
+   },
+   {
+    "tekst": "Te veel fluoride verstoort de maturatie: eiwitten blijven achter, minder mineraal"
+   },
+   {
+    "tekst": "Poreus glazuur onder een goed gemineraliseerd oppervlak: hypomineralisatie"
+   },
+   {
+    "tekst": "Na de doorbraak: milde vormen slijten bij, ernstige vormen brokkelen af (pitting) en verkleuren"
+   }
+  ],
+  "oorzaakGevolg": [
+   {
+    "als": "De tand is al doorgebroken",
+    "dan": "ontstaat er geen fluorose meer",
+    "waarom": "Alleen de bouwwerf loopt risico."
+   },
+   {
+    "als": "De blootstelling wisselt tijdens de ontwikkeling",
+    "dan": "is het patroon heterogeen",
+    "waarom": "Alleen de tanden in vorming worden geraakt."
+   }
+  ],
+  "mc": []
+ },
+ {
+  "id": "pm:ket:acute-inname",
+  "sectie": "pm7-accidentele-inname-reken-mg",
+  "hoofdstuk": "PM7",
+  "bron": "H7 · Accidentele inname: reken in mg per kg",
+  "concepten": [
+   "fluoride-toxiciteit"
+  ],
+  "titel": "Accidentele inname: van gram naar actie",
+  "intro": "",
+  "stappen": [
+   {
+    "tekst": "Hoeveelheid product (g) × ppm / 1000 = mg F"
+   },
+   {
+    "tekst": "Delen door het lichaamsgewicht (kg) = mg F/kg"
+   },
+   {
+    "tekst": "< 5 mg/kg: melk of calcium geven en enkele uren observeren; geen braken opwekken"
+   },
+   {
+    "tekst": "≥ 5 mg/kg: melk en naar het ziekenhuis; ≥ 15 mg/kg: spoed (intraveneus calcium)"
+   },
+   {
+    "tekst": "Altijd het Antigifcentrum bellen en product, hoeveelheid, tijdstip en gewicht noteren"
+   }
+  ],
+  "oorzaakGevolg": [
+   {
+    "als": "Lucas (15 kg) eet 25 g tandpasta van 1000 ppm",
+    "dan": "krijgt hij ± 1,7 mg/kg: melk en observeren",
+    "waarom": "25 mg / 15 kg."
+   },
+   {
+    "als": "Een kind van 10 kg drinkt 10 ml van een 0,2%-spoeling (900 ppm)",
+    "dan": "krijgt het ± 0,9 mg/kg",
+    "waarom": "10 × 0,9 mg / 10 kg."
+   }
+  ],
+  "mc": [
+   {
+    "id": "pm:ket:acute-inname.mc1",
+    "sectie": "pm7-accidentele-inname-reken-mg",
+    "hoofdstuk": "PM7",
+    "bron": "H7 · Accidentele inname: reken in mg per kg",
+    "concepten": [
+     "fluoride-toxiciteit"
+    ],
+    "vraag": "Een kind van 20 kg eet 50 g tandpasta van 1450 ppm op. Wat doe je?",
+    "opties": [
+     {
+      "tekst": "Onmiddellijk naar de spoed voor intraveneus calcium",
+      "juist": false,
+      "waarom": "50 × 1,45 = 72,5 mg; / 20 kg ≈ 3,6 mg/kg: onder 5 mg/kg."
+     },
+     {
+      "tekst": "Melk geven, het Antigifcentrum bellen en enkele uren observeren",
+      "juist": true
+     },
+     {
+      "tekst": "Braken opwekken en daarna water laten drinken",
+      "juist": false,
+      "waarom": "Geen braken opwekken; calcium bindt het fluoride."
+     },
+     {
+      "tekst": "Naar het ziekenhuis voor observatie omdat de dosis boven 5 mg/kg ligt",
+      "juist": false,
+      "waarom": "De dosis is ± 3,6 mg/kg, onder de waarschijnlijk toxische dosis."
+     },
+     {
+      "tekst": "Niets doen, want tandpasta bevat te weinig fluoride om schade te geven",
+      "juist": false,
+      "waarom": "Altijd melk geven en observeren, en het Antigifcentrum bellen."
+     }
+    ],
+    "uitleg": ""
+   },
+   {
+    "id": "pm:ket:acute-inname.mc2",
+    "sectie": "pm7-accidentele-inname-reken-mg",
+    "hoofdstuk": "PM7",
+    "bron": "H7 · Accidentele inname: reken in mg per kg",
+    "concepten": [
+     "fluoride-toxiciteit"
+    ],
+    "vraag": "Een kind van 10 kg drinkt een flesje van 60 ml fluoridespoeling 0,2% (900 ppm) leeg. Wat is de juiste actie?",
+    "opties": [
+     {
+      "tekst": "Melk geven en thuis observeren, want de dosis is lager dan 5 mg/kg",
+      "juist": false,
+      "waarom": "60 × 0,9 mg = 54 mg; / 10 kg = 5,4 mg/kg: boven 5 mg/kg."
+     },
+     {
+      "tekst": "Onmiddellijk naar de spoed voor intraveneus calcium, want de dosis is boven 15 mg/kg",
+      "juist": false,
+      "waarom": "De dosis is 5,4 mg/kg, onder 15 mg/kg."
+     },
+     {
+      "tekst": "Melk geven en naar het ziekenhuis voor observatie",
+      "juist": true
+     },
+     {
+      "tekst": "Braken opwekken en daarna observeren",
+      "juist": false,
+      "waarom": "Geen braken opwekken."
+     },
+     {
+      "tekst": "Water laten drinken om het fluoride te verdunnen",
+      "juist": false,
+      "waarom": "Calcium (melk) bindt het fluoride; water niet."
+     }
+    ],
+    "uitleg": ""
+   }
+  ]
+ },
+ {
+  "id": "pm:ket:bezorgde-ouder",
+  "sectie": "pm7-bezorgde-ouder-drie-stappen",
+  "hoofdstuk": "PM7",
+  "bron": "H7 · Een bezorgde ouder: drie stappen",
+  "concepten": [
+   "fluoride-debat",
+   "motiverende-gespreksvoering"
+  ],
+  "titel": "Een bezorgde ouder in drie stappen",
+  "intro": "",
+  "stappen": [
+   {
+    "tekst": "Luister: vraag wat de ouder gelezen heeft en erken de bezorgdheid"
+   },
+   {
+    "tekst": "Leg uit met de dosis: fluoride werkt in de mond, rijstkorrel of erwt, inslikken beperken; de studies gaan over veel hogere doses in drinkwater"
+   },
+   {
+    "tekst": "Kies samen: juiste hoeveelheid, ouder poetst na, tube buiten bereik; respecteer de keuze, noteer ze en blijf in gesprek"
+   }
+  ],
+  "oorzaakGevolg": [
+   {
+    "als": "Je gaat meteen in discussie",
+    "dan": "sluit de ouder zich af",
+    "waarom": "Eerst luisteren en erkennen."
+   }
+  ],
+  "mc": []
+ },
+ {
+  "id": "pm:ket:voedingsplan",
+  "sectie": "pm8-anamnese-naar-individueel-plan",
+  "hoofdstuk": "PM8",
+  "bron": "H8 · Van anamnese naar een individueel plan",
+  "concepten": [
+   "voedingsadvies",
+   "voedingsanamnese"
+  ],
+  "titel": "Van voedingsanamnese naar een plan",
+  "intro": "",
+  "stappen": [
+   {
+    "tekst": "Open vraag naar een gewone dag, niet-veroordelend"
+   },
+   {
+    "tekst": "Tel suiker- en zuurmomenten; let op avond, nacht en sipping"
+   },
+   {
+    "tekst": "Begrijp waarom de patiënt iets eet (honger, verveling, stress, gemak)"
+   },
+   {
+    "tekst": "Stel haalbare, individuele alternatieven voor in kleine stappen"
+   },
+   {
+    "tekst": "Bespreek ook fluoridetandpasta en de andere preventie; verwijs zo nodig naar een diëtist"
+   }
+  ],
+  "oorzaakGevolg": [
+   {
+    "als": "Je gebruikt veroordelende taal",
+    "dan": "maakt de patiënt zijn verhaal mooier",
+    "waarom": "Niet-veroordelend vragen."
+   },
+   {
+    "als": "Je vraagt alles in één keer te veranderen",
+    "dan": "is de verandering zelden haalbaar",
+    "waarom": "Kleine stappen."
+   }
+  ],
+  "mc": []
+ },
+ {
+  "id": "pm:ket:xylitol-mechanisme",
+  "sectie": "pm8-niet-cariogene-zoetstoffen-intens",
+  "hoofdstuk": "PM8",
+  "bron": "H8 · Xylitol: de ster",
+  "concepten": [
+   "xylitol"
+  ],
+  "titel": "Hoe xylitol S. mutans remt",
+  "intro": "",
+  "stappen": [
+   {
+    "tekst": "S. mutans neemt xylitol op"
+   },
+   {
+    "tekst": "Het wordt gefosforyleerd tot xylitol-5-fosfaat, dat de bacterie niet verder kan gebruiken"
+   },
+   {
+    "tekst": "Xylitol-5-fosfaat stapelt zich intracellulair op en de bacterie verspilt energie"
+   },
+   {
+    "tekst": "Bacteriostatisch effect: minder S. mutans, minder zuur"
+   }
+  ],
+  "oorzaakGevolg": [
+   {
+    "als": "Een moeder kauwt dagelijks xylitolkauwgom",
+    "dan": "draagt ze minder mutans-streptokokken over aan haar kind",
+    "waarom": "Verticale transmissie daalt."
+   }
+  ],
+  "mc": []
+ },
+ {
+  "id": "pm:ket:infiltratie-stappen",
+  "sectie": "pm9-techniek-stap-voor-stap",
+  "hoofdstuk": "PM9",
+  "bron": "H9 · De techniek stap voor stap",
+  "concepten": [
+   "infiltratie"
+  ],
+  "titel": "Cariësinfiltratie stap voor stap",
+  "intro": "",
+  "stappen": [
+   {
+    "tekst": "Isolatie (cofferdam) en toegang tot het approximale vlak"
+   },
+   {
+    "tekst": "Etsen met 15% HCl (± 2 minuten) om de oppervlaktelaag te verwijderen"
+   },
+   {
+    "tekst": "Spoelen en drogen"
+   },
+   {
+    "tekst": "Drogen met ethanol"
+   },
+   {
+    "tekst": "Vloeibare ongevulde hars aanbrengen; capillaire krachten trekken ze in de poriën"
+   },
+   {
+    "tekst": "Overtollig materiaal verwijderen (lucht, floss)"
+   },
+   {
+    "tekst": "Lichtuitharding, eventueel een tweede applicatie"
+   }
+  ],
+  "oorzaakGevolg": [
+   {
+    "als": "De oppervlaktelaag wordt niet weggeëtst",
+    "dan": "kan de hars de poriën niet bereiken",
+    "waarom": "De sterk gemineraliseerde laag sluit de poriën af."
+   },
+   {
+    "als": "De isolatie is onvoldoende en de laesie gaat toch verder",
+    "dan": "is het oppervlak opgeofferd en volgt vaak een restauratie",
+    "waarom": "Biologische paradox."
+   }
+  ],
+  "mc": [
+   {
+    "id": "pm:ket:infiltratie-stappen.mc1",
+    "sectie": "pm9-techniek-stap-voor-stap",
+    "hoofdstuk": "PM9",
+    "bron": "H9 · De techniek stap voor stap",
+    "concepten": [
+     "infiltratie"
+    ],
+    "vraag": "Waarom wordt bij cariësinfiltratie eerst met 15% HCl geëtst?",
+    "opties": [
+     {
+      "tekst": "Om de bacteriën in de laesie te doden",
+      "juist": false,
+      "waarom": "Het doel is toegang tot de poriën, niet desinfectie."
+     },
+     {
+      "tekst": "Om de laesie hydrofoob te maken",
+      "juist": false,
+      "waarom": "Dat doet het drogen met ethanol."
+     },
+     {
+      "tekst": "Om de goed gemineraliseerde oppervlaktelaag te verwijderen die de poriën afsluit",
+      "juist": true
+     },
+     {
+      "tekst": "Om een CaF₂-reservoir te vormen",
+      "juist": false,
+      "waarom": "Dat doet een fluoridetoepassing."
+     },
+     {
+      "tekst": "Om de hars te laten uitharden",
+      "juist": false,
+      "waarom": "Uitharden gebeurt met licht."
+     }
+    ],
+    "uitleg": ""
+   }
+  ]
+ },
+ {
+  "id": "pm:ket:vijf-as",
+  "sectie": "pm9-rol-tandarts-5-as",
+  "hoofdstuk": "PM9",
+  "bron": "H9 · De rol van de tandarts: de 5 A's",
+  "concepten": [
+   "vijf-as"
+  ],
+  "titel": "De 5 A's van een korte rookstopinterventie",
+  "intro": "",
+  "stappen": [
+   {
+    "tekst": "Ask: vraag iedere patiënt naar de rookstatus en noteer"
+   },
+   {
+    "tekst": "Advise: geef een duidelijk, persoonlijk stopadvies"
+   },
+   {
+    "tekst": "Assess: wil de patiënt nu stoppen?"
+   },
+   {
+    "tekst": "Assist: bij ja stopdatum, folder, doorverwijzen; bij nee respecteren en noteren"
+   },
+   {
+    "tekst": "Arrange: follow-up na 1–2 weken en 1–2 maanden"
+   }
+  ],
+  "oorzaakGevolg": [
+   {
+    "als": "De patiënt wil nu niet stoppen",
+    "dan": "respecteer je dat, noteer je het en kom je er later op terug",
+    "waarom": "Assist bij nee."
+   }
+  ],
+  "mc": [
+   {
+    "id": "pm:ket:vijf-as.mc1",
+    "sectie": "pm9-rol-tandarts-5-as",
+    "hoofdstuk": "PM9",
+    "bron": "H9 · De rol van de tandarts: de 5 A's",
+    "concepten": [
+     "vijf-as"
+    ],
+    "vraag": "Een roker zegt dat hij wil stoppen. Wat doe je in de stap 'Assist'?",
+    "opties": [
+     {
+      "tekst": "Vragen of hij rookt en het noteren in het dossier",
+      "juist": false,
+      "waarom": "Dat is Ask."
+     },
+     {
+      "tekst": "Een stopdatum vastleggen, een folder meegeven en doorverwijzen naar rookstopbegeleiding",
+      "juist": true
+     },
+     {
+      "tekst": "Een follow-up plannen na 1–2 weken",
+      "juist": false,
+      "waarom": "Dat is Arrange."
+     },
+     {
+      "tekst": "Nagaan of hij nu wil stoppen",
+      "juist": false,
+      "waarom": "Dat is Assess."
+     },
+     {
+      "tekst": "Een bloedonderzoek aanvragen naar cotinine",
+      "juist": false,
+      "waarom": "Een bloedonderzoek hoort niet bij de interventie van de tandarts."
+     }
+    ],
+    "uitleg": ""
+   },
+   {
+    "id": "pm:ket:vijf-as.mc2",
+    "sectie": "pm9-rol-tandarts-5-as",
+    "hoofdstuk": "PM9",
+    "bron": "H9 · De rol van de tandarts: de 5 A's",
+    "concepten": [
+     "vijf-as"
+    ],
+    "vraag": "Wat is de juiste volgorde van de 5 A's?",
+    "opties": [
+     {
+      "tekst": "Advise, Ask, Assist, Assess, Arrange",
+      "juist": false,
+      "waarom": "Je vraagt eerst naar de rookstatus."
+     },
+     {
+      "tekst": "Ask, Advise, Assess, Assist, Arrange",
+      "juist": true
+     },
+     {
+      "tekst": "Ask, Assess, Advise, Arrange, Assist",
+      "juist": false,
+      "waarom": "Advies komt vóór het peilen van de bereidheid; Arrange is de laatste stap."
+     },
+     {
+      "tekst": "Assess, Ask, Advise, Assist, Arrange",
+      "juist": false,
+      "waarom": "Ask is de eerste stap."
+     },
+     {
+      "tekst": "Ask, Advise, Assist, Assess, Arrange",
+      "juist": false,
+      "waarom": "Je peilt eerst de bereidheid (Assess) vóór je helpt (Assist)."
+     }
+    ],
+    "uitleg": ""
+   }
+  ]
+ },
+ {
+  "id": "pm:ket:sap-toepassing",
+  "sectie": "pm9-zelfassemblerende-peptiden",
+  "hoofdstuk": "PM9",
+  "bron": "H9 · Zelfassemblerende peptiden (SAP P11-4)",
+  "concepten": [
+   "sap-p11-4"
+  ],
+  "titel": "SAP P11-4 aanbrengen",
+  "intro": "",
+  "stappen": [
+   {
+    "tekst": "Reinigen (bv. 3% NaOCl)"
+   },
+   {
+    "tekst": "Etsen met 35% fosforzuur"
+   },
+   {
+    "tekst": "P11-4 aanbrengen en 3–5 minuten laten diffunderen"
+   },
+   {
+    "tekst": "Fluoridevernis"
+   },
+   {
+    "tekst": "Herbeoordelen na 3–6 maanden"
+   }
+  ],
+  "oorzaakGevolg": [
+   {
+    "als": "De laesie is gecaviteerd",
+    "dan": "is SAP niet geïndiceerd",
+    "waarom": "Alleen vroege, niet-gecaviteerde laesies."
+   }
+  ],
+  "mc": []
+ },
+ {
+  "id": "pm:ket:ptc-procedure",
+  "sectie": "pm10-interdentale-reiniging-professionele-tandreiniging",
+  "hoofdstuk": "PM10",
+  "bron": "H10 · Interdentale reiniging en professionele tandreiniging",
+  "concepten": [
+   "ptc"
+  ],
+  "titel": "Professionele tandreiniging stap voor stap",
+  "intro": "",
+  "stappen": [
+   {
+    "tekst": "Plaque aankleuren met een plaqueverklikker"
+   },
+   {
+    "tekst": "Plaque verwijderen met een weinig abrasieve fluoridehoudende polijstpasta (borsteltje voor fissuren, cupje voor gladde vlakken, approximaal met tandenstoker of rager)"
+   },
+   {
+    "tekst": "Opnieuw aankleuren en controleren of alle plaque weg is"
+   },
+   {
+    "tekst": "Topisch fluoride (2% NaF) of fluoridelak aanbrengen op een droge tand, vooral op de actieve laesies"
+   },
+   {
+    "tekst": "Controlebezoeken: eerst om de 2–3 weken, langer zodra de plaquecontrole volstaat"
+   }
+  ],
+  "oorzaakGevolg": [
+   {
+    "als": "De plaque wordt niet eerst aangekleurd",
+    "dan": "mis je zones en kan de patiënt het verband met zijn laesies niet zien",
+    "waarom": "Aankleuren is ook motivatie."
+   },
+   {
+    "als": "De patiënt bereikt een voldoende plaquecontrole",
+    "dan": "verleng je het interval",
+    "waarom": "Het interval volgt de activiteit."
+   }
+  ],
+  "mc": [
+   {
+    "id": "pm:ket:ptc-procedure.mc1",
+    "sectie": "pm10-interdentale-reiniging-professionele-tandreiniging",
+    "hoofdstuk": "PM10",
+    "bron": "H10 · Interdentale reiniging en professionele tandreiniging",
+    "concepten": [
+     "ptc"
+    ],
+    "vraag": "Welke stap komt in een professionele tandreiniging direct na het verwijderen van de plaque met polijstpasta?",
+    "opties": [
+     {
+      "tekst": "Meteen topisch fluoride of fluoridelak aanbrengen op de actieve laesies",
+      "juist": false,
+      "waarom": "Dat komt pas na de controle met de verklikker."
+     },
+     {
+      "tekst": "Opnieuw aankleuren om te controleren of alle plaque weg is",
+      "juist": true
+     },
+     {
+      "tekst": "De patiënt meteen laten spoelen met CHX",
+      "juist": false,
+      "waarom": "Dat is geen stap van de procedure."
+     },
+     {
+      "tekst": "Een bitewing nemen",
+      "juist": false,
+      "waarom": "Radiografie is geen deel van de PTC en is restrictief."
+     },
+     {
+      "tekst": "Het recall-interval op 12 maanden zetten",
+      "juist": false,
+      "waarom": "In het begin is het interval 2–3 weken."
+     }
+    ],
+    "uitleg": ""
+   }
+  ]
+ },
+ {
+  "id": "pm:ket:verkeerslicht-beslissing",
+  "sectie": "pm10-drie-rijstroken",
+  "hoofdstuk": "PM10",
+  "bron": "H10 · De drie rijstroken",
+  "concepten": [
+   "traffic-light",
+   "recall"
+  ],
+  "titel": "Van onderzoek naar kleur en recall",
+  "intro": "",
+  "stappen": [
+   {
+    "tekst": "Visueel-tactiel onderzoek: zijn er actieve laesies?"
+   },
+   {
+    "tekst": "Nee → groen: onderhoud, controle om de 12–24 maanden"
+   },
+   {
+    "tekst": "Ja → risicofactoren nagaan in de medische en tandheelkundige anamnese"
+   },
+   {
+    "tekst": "Factoren veranderbaar → geel; niet veranderbaar, niet gevonden of geen therapietrouw → rood"
+   },
+   {
+    "tekst": "Correctieve fase 2–6 weken; herevaluatie na 6–9 maanden (geel) of 3–6 maanden (rood)"
+   }
+  ],
+  "oorzaakGevolg": [
+   {
+    "als": "Een gele patiënt wordt groen",
+    "dan": "gaat de controle naar 12–24 maanden",
+    "waarom": "Interval volgt de activiteit."
+   },
+   {
+    "als": "Een patiënt krijgt radiotherapie van hoofd en hals",
+    "dan": "wordt hij rood met levenslang hoog risico",
+    "waarom": "Blijvend verminderde speekselvloed."
+   }
+  ],
+  "mc": [
+   {
+    "id": "pm:ket:verkeerslicht-beslissing.mc1",
+    "sectie": "pm10-wanneer-zie-je-patient",
+    "hoofdstuk": "PM10",
+    "bron": "H10 · Wanneer zie je de patiënt terug?",
+    "concepten": [
+     "recall"
+    ],
+    "vraag": "Na welke termijn herevalueer je een gele patiënt na de correctieve fase?",
+    "opties": [
+     {
+      "tekst": "Na 12–24 maanden",
+      "juist": false,
+      "waarom": "Dat is het interval voor een groene patiënt."
+     },
+     {
+      "tekst": "Na 3–6 maanden",
+      "juist": false,
+      "waarom": "Dat is de herevaluatie voor een rode patiënt."
+     },
+     {
+      "tekst": "Na 6–9 maanden",
+      "juist": true
+     },
+     {
+      "tekst": "Na 2–3 weken",
+      "juist": false,
+      "waarom": "Dat is de eerste controle na de start, of PTC bij rood."
+     },
+     {
+      "tekst": "Niet: een gele patiënt heeft geen herevaluatie nodig",
+      "juist": false,
+      "waarom": "Geel heeft net een correctieve fase en een herevaluatie."
+     }
+    ],
+    "uitleg": ""
+   }
+  ]
+ },
+ {
+  "id": "pm:ket:gedragsverandering",
+  "sectie": "pm10-gedragsverandering-motivational-interviewing",
+  "hoofdstuk": "PM10",
+  "bron": "H10 · Gedragsverandering en motivational interviewing",
+  "concepten": [
+   "motiverende-gespreksvoering"
+  ],
+  "titel": "Gedragsverandering als proces",
+  "intro": "",
+  "stappen": [
+   {
+    "tekst": "Onverschillig"
+   },
+   {
+    "tekst": "Overwegen"
+   },
+   {
+    "tekst": "Beslissen en voorbereiden"
+   },
+   {
+    "tekst": "Doen en volhouden"
+   }
+  ],
+  "oorzaakGevolg": [
+   {
+    "als": "De tandarts preekt",
+    "dan": "verandert de patiënt minder",
+    "waarom": "We veranderen sneller als we onszelf horen zeggen dat we moeten veranderen."
+   },
+   {
+    "als": "Je zegt tegen ouders dat het hun schuld is",
+    "dan": "gaan ze in de verdediging",
+    "waarom": "Luister, vat samen, geef dan een concrete boodschap."
+   }
+  ],
+  "mc": [
+   {
+    "id": "pm:ket:gedragsverandering.mc1",
+    "sectie": "pm10-gedragsverandering-motivational-interviewing",
+    "hoofdstuk": "PM10",
+    "bron": "H10 · Gedragsverandering en motivational interviewing",
+    "concepten": [
+     "motiverende-gespreksvoering"
+    ],
+    "vraag": "Welke houding past bij motivational interviewing?",
+    "opties": [
+     {
+      "tekst": "De patiënt duidelijk zeggen dat zijn gedrag fout is en wat hij moet doen, zodat er geen misverstand is",
+      "juist": false,
+      "waarom": "MI werkt net zonder confrontatie of vingerwijzen."
+     },
+     {
+      "tekst": "Een uitgebreide folder meegeven en niet verder ingaan op zijn twijfels",
+      "juist": false,
+      "waarom": "MI is een samenwerking, geen eenrichtingsvoorlichting."
+     },
+     {
+      "tekst": "Alles in één keer laten veranderen om snel resultaat te zien",
+      "juist": false,
+      "waarom": "Kleine stappen, kleine winsten."
+     },
+     {
+      "tekst": "De ouders zeggen dat het hun schuld is, zodat ze verantwoordelijkheid nemen",
+      "juist": false,
+      "waarom": "Dan gaan ze in de verdediging."
+     },
+     {
+      "tekst": "Open vragen stellen, luisteren en samenvatten, en dan een concrete stap afspreken",
+      "juist": true
+     }
+    ],
+    "uitleg": ""
+   }
+  ]
+ },
+ {
+  "id": "pm:ket:beleid-terrein",
+  "sectie": "pm12-beleid-naar-zorg-terrein",
+  "hoofdstuk": "PM12",
+  "bron": "H12 · Van beleid naar zorg op het terrein",
+  "concepten": [
+   "regelgeving"
+  ],
+  "titel": "Van beleid naar zorg op het terrein",
+  "intro": "",
+  "stappen": [
+   {
+    "tekst": "Beleidsvoorbereiding: een maatschappelijke behoefte identificeren en onderbouwen"
+   },
+   {
+    "tekst": "Beleidsbeslissing door de bevoegde minister"
+   },
+   {
+    "tekst": "Omzetting in regelgeving (decreet of koninklijk besluit)"
+   },
+   {
+    "tekst": "Financiering"
+   },
+   {
+    "tekst": "Uitvoering (campagnes, partnerorganisaties, zorgverleners)"
+   },
+   {
+    "tekst": "Toezicht en evaluatie"
+   }
+  ],
+  "oorzaakGevolg": [
+   {
+    "als": "De evaluatie toont een pervers effect",
+    "dan": "wordt het beleid bijgestuurd",
+    "waarom": "Het proces is iteratief."
+   }
+  ],
+  "mc": []
+ },
+ {
+  "id": "pm:ket:decreet-stappen",
+  "sectie": "pm12-beleid-naar-zorg-terrein",
+  "hoofdstuk": "PM12",
+  "bron": "H12 · Van beleid naar zorg op het terrein",
+  "concepten": [
+   "regelgeving"
+  ],
+  "titel": "Hoe een decreet tot stand komt",
+  "intro": "",
+  "stappen": [
+   {
+    "tekst": "Ontwerp door de Vlaamse Regering"
+   },
+   {
+    "tekst": "Advies van de Raad van State"
+   },
+   {
+    "tekst": "Bespreking en stemming in het Vlaams Parlement"
+   },
+   {
+    "tekst": "Publicatie in het Belgisch Staatsblad"
+   }
+  ],
+  "oorzaakGevolg": [],
+  "mc": []
+ },
+ {
+  "id": "pm:ket:wzc-voorbeeld",
+  "sectie": "pm12-beleid-naar-zorg-terrein",
+  "hoofdstuk": "PM12",
+  "bron": "H12 · Voorbeeld: mondzorg in woonzorgcentra",
+  "concepten": [
+   "regelgeving",
+   "kwetsbare-ouderen"
+  ],
+  "titel": "Mondzorg in woonzorgcentra: van onderzoek tot inspectie",
+  "intro": "",
+  "stappen": [
+   {
+    "tekst": "Onderzoek toont slechte mondgezondheid in woonzorgcentra"
+   },
+   {
+    "tekst": "Beleidsaandacht binnen de ouderenzorg"
+   },
+   {
+    "tekst": "Opname van mondzorg in de kwaliteitsrichtlijnen (decreet: mondzorgbeleid verplicht)"
+   },
+   {
+    "tekst": "Integratie in de zorgplanning via BelRAI"
+   },
+   {
+    "tekst": "Inspectie en kwaliteitsopvolging"
+   }
+  ],
+  "oorzaakGevolg": [
+   {
+    "als": "Er is geen onderzoek dat het probleem zichtbaar maakt",
+    "dan": "komt er geen beleidsaandacht",
+    "waarom": "De academische wereld speelt een sleutelrol."
+   }
+  ],
+  "mc": []
+ },
+ {
+  "id": "pm:ket:weg-naar-riziv",
+  "sectie": "pm13-wetgeving-erkenning",
+  "hoofdstuk": "PM13",
+  "bron": "H13 · Wetgeving en erkenning",
+  "concepten": [
+   "beroep-erkenning"
+  ],
+  "titel": "Van student tot tandarts met RIZIV-nummer",
+  "intro": "",
+  "stappen": [
+   {
+    "tekst": "Diploma van de universiteit"
+   },
+   {
+    "tekst": "Visum van de FOD Volksgezondheid (license to practice)"
+   },
+   {
+    "tekst": "Erkenning van de bijzondere beroepstitel door de gemeenschap (Departement Zorg)"
+   },
+   {
+    "tekst": "De erkenningscommissie meldt de erkenning aan het RIZIV"
+   },
+   {
+    "tekst": "Het RIZIV kent het RIZIV-nummer toe; pas dan mag je prestaties attesteren"
+   }
+  ],
+  "oorzaakGevolg": [
+   {
+    "als": "Je diploma komt van buiten de EU",
+    "dan": "doorloop je eerst de NARIC-procedure",
+    "waarom": "Volledige of gedeeltelijke gelijkwaardigheid."
+   }
+  ],
+  "mc": [
+   {
+    "id": "pm:ket:weg-naar-riziv.mc1",
+    "sectie": "pm13-riziv-nummer",
+    "hoofdstuk": "PM13",
+    "bron": "H13 · Het RIZIV-nummer",
+    "concepten": [
+     "beroep-erkenning"
+    ],
+    "vraag": "Welke voorwaarden moeten vervuld zijn om een RIZIV-nummer als tandarts te krijgen?",
+    "opties": [
+     {
+      "tekst": "Alleen een universitair diploma",
+      "juist": false,
+      "waarom": "Een diploma volstaat niet: visum en erkenning zijn nodig."
+     },
+     {
+      "tekst": "Accreditering en lidmaatschap van een beroepsvereniging",
+      "juist": false,
+      "waarom": "Accreditering is vrijwillig en komt later."
+     },
+     {
+      "tekst": "Een conventie met het RIZIV",
+      "juist": false,
+      "waarom": "Conventie gaat over tarieven, niet over het nummer."
+     },
+     {
+      "tekst": "Een geslaagd toelatingsexamen en een visum",
+      "juist": false,
+      "waarom": "Het toelatingsexamen gaat de opleiding vooraf; erkenning is ook nodig."
+     },
+     {
+      "tekst": "Een visum en een erkenning als tandarts",
+      "juist": true
+     }
+    ],
+    "uitleg": ""
+   }
+  ]
+ },
+ {
+  "id": "pm:ket:tekort-tandartsen",
+  "sectie": "pm13-zijn-er-genoeg-tandartsen",
+  "hoofdstuk": "PM13",
+  "bron": "H13 · Zijn er genoeg tandartsen?",
+  "concepten": [
+   "zorgaanbod-planning"
+  ],
+  "titel": "Hoe het huidige tandartsentekort ontstond",
+  "intro": "",
+  "stappen": [
+   {
+    "tekst": "Historisch overaanbod, gevolgd door jarenlange lage instroom"
+   },
+   {
+    "tekst": "Ongunstige leeftijdspiramide met nu een hoge uitstroom"
+   },
+   {
+    "tekst": "Gewijzigde work-life balance: aantal tandartsen ≠ aantal VTE"
+   },
+   {
+    "tekst": "Veeleisend beroep en strengere regelgeving → vervroegde uitstroom"
+   },
+   {
+    "tekst": "Grotere zorgvraag door beter besef van mondgezondheid en een COVID-achterstand"
+   }
+  ],
+  "oorzaakGevolg": [
+   {
+    "als": "Er is geen overaanbod",
+    "dan": "kunnen tandartsen zich deconventioneren zonder patiënten te verliezen",
+    "waarom": "Gevolg voor de toegankelijkheid."
+   }
+  ],
+  "mc": []
+ },
+ {
+  "id": "pm:ket:remgeld-berekening",
+  "sectie": "pm13-voorbeeld-nomenclatuurnummer-remgeld",
+  "hoofdstuk": "PM13",
+  "bron": "H13 · Voorbeeld: een nomenclatuurnummer en het remgeld",
+  "concepten": [
+   "riziv-verzekering",
+   "conventionering"
+  ],
+  "titel": "Wat betaalt de patiënt?",
+  "intro": "",
+  "stappen": [
+   {
+    "tekst": "De tandarts rekent het honorarium aan volgens de nomenclatuur"
+   },
+   {
+    "tekst": "Het ziekenfonds betaalt het verzekerde deel terug"
+   },
+   {
+    "tekst": "Het verschil tussen honorarium en terugbetaling is het remgeld"
+   },
+   {
+    "tekst": "Bij een niet-geconventioneerde tandarts komt er een supplement bovenop"
+   }
+  ],
+  "oorzaakGevolg": [
+   {
+    "als": "De patiënt heeft een voorkeurregeling",
+    "dan": "is het remgeld voor een raadpleging nul",
+    "waarom": "Verhoogde tegemoetkoming."
+   }
+  ],
+  "mc": [
+   {
+    "id": "pm:ket:remgeld-berekening.mc1",
+    "sectie": "pm13-voorbeeld-nomenclatuurnummer-remgeld",
+    "hoofdstuk": "PM13",
+    "bron": "H13 · Voorbeeld: een nomenclatuurnummer en het remgeld",
+    "concepten": [
+     "riziv-verzekering"
+    ],
+    "vraag": "Een raadpleging kost € 31,84 en de patiënt zonder voorkeurregeling krijgt € 25,84 terug. Hoeveel bedraagt het remgeld?",
+    "opties": [
+     {
+      "tekst": "€ 6",
+      "juist": true
+     },
+     {
+      "tekst": "€ 31,84",
+      "juist": false,
+      "waarom": "Dat is het volledige honorarium."
+     },
+     {
+      "tekst": "€ 25,84",
+      "juist": false,
+      "waarom": "Dat is het terugbetaalde bedrag."
+     },
+     {
+      "tekst": "€ 0",
+      "juist": false,
+      "waarom": "Dat geldt met voorkeurregeling."
+     },
+     {
+      "tekst": "€ 6 plus een supplement, altijd",
+      "juist": false,
+      "waarom": "Een supplement komt er alleen bij een niet-geconventioneerde tandarts bij."
+     }
+    ],
+    "uitleg": ""
+   }
+  ]
+ }
+]

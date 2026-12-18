@@ -2,7 +2,9 @@
 //   node scripts/pmz/rapporten.mjs --valideer   -> controle (ook onderdeel van `npm run validate`)
 // Fase 2 (skelet): samenvatting (hoofdstukken, unieke sectie-id's, figuren, formules, geen ruwe markdown) en de
 // (nog lege) vragenbank. Later komen hier EXAMENANALYSE_MONDZORG.md en het deel voor TE_CONTROLEREN.md bij.
-import fs from 'node:fs'
+import fs, { existsSync } from 'node:fs'
+import { spawnSync } from 'node:child_process'
+import { fileURLToPath } from 'node:url'
 import path from 'node:path'
 import katex from 'katex'
 import { createServer } from 'vite'
@@ -42,7 +44,7 @@ function valideer() {
     }
     if (/!\[|^\s*#{2,} |```|^\*!!/.test(t)) fouten.push(`ruwe markdown in de tekst: ${t.slice(0, 80)}`)
   }
-  // vragenbank (nog leeg in fase 2): elke sectie bestaat, elke bron is niet leeg, id's uniek en met `pm:`
+  // vragenbank: elke sectie bestaat, elke bron is niet leeg, id's uniek en met `pm:`
   const kaartIds = K.PMZ_SPECS.map((s) => s.id)
   kaartIds.forEach((id, i) => kaartIds.indexOf(id) !== i && fouten.push(`dubbele kaart-id: ${id}`))
   for (const s of K.PMZ_SPECS) {
@@ -58,8 +60,16 @@ function valideer() {
   }
 }
 
+/** De vragenbron moet nog altijd zonder fouten in te lezen zijn (alleen als de bronmap er is). */
+function bronControle() {
+  const bron = new URL('../../../tandheelkunde/Preventieve mondzorg/vragen', import.meta.url)
+  if (!existsSync(bron)) return console.log('Vragenbron niet gevonden: import --droog overgeslagen')
+  const r = spawnSync(process.execPath, [fileURLToPath(new URL('./import.mjs', import.meta.url)), '--droog'], { encoding: 'utf8' })
+  if (r.status !== 0) { console.error(r.stdout + r.stderr); process.exitCode = 1 }
+}
+
 try {
-  if (process.argv.includes('--valideer')) valideer()
+  if (process.argv.includes('--valideer')) { valideer(); bronControle() }
   else console.log('Gebruik: node scripts/pmz/rapporten.mjs --valideer')
 } finally {
   await server.close()
