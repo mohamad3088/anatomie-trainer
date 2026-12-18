@@ -1368,6 +1368,92 @@ Items met `teControleren: true`. Per regel: id, wat, waarom.
 | HERKENNEN zt-hk-beeld-diagnose, item HK3_p034 → Cutane sinus | Op de dia staat "methyleenblauw in fistel opspuiten", maar H7 toont de figuur als cutane sinus | De samenvatting gevolgd; de waarom legt het verschil sinus/fistel uit. (Herstelronde 17/12) |
 | HERKENNEN zt-hk-dermatomen, item ligamentum inguinale → T12 | Dia 47 bevat de tabel "Inguinal ligament T12" en een kadertje "L1 Lies" | H3 en de tabel geven T12; het kadertje is geïnterpreteerd als de liesstreek net onder het ligament (T12/L1-grens). (Herstelronde 17/12) |
 
+## Ontleedkunde THK (`src/vakken/ontleedkunde-thk/databank/`)
+
+Feiten met `teControleren`: na te kijken in de dia's of bij de prof. Ze worden geoefend (gele label), maar niet in het proefexamen gezet.
+
+### H1
+
+- [ ] H1-f141: foramen mastoideum — deel_van — sulcus sinus sigmoidei. Alleen de binnenopening van het foramen mastoideum ligt in de sulcus sinus sigmoidei; deel_van is een benadering. (H1 › Os temporale (slaapbeen))
+- [ ] H1-f417: n. petrosus major — loopt_door — foramen lacerum. De tabel zet de n. petrosus major bij het foramen lacerum, terwijl het lacerum afgesloten is; de zenuw ligt erboven/loopt verder door de canalis pterygoideus. (H1 › Foramina en hun inhoud: overzicht)
+- [ ] H1-f418: n. petrosus profundus — loopt_door — foramen lacerum. Idem als n. petrosus major: ter hoogte van het foramen lacerum, niet echt erdoor. (H1 › Foramina en hun inhoud: overzicht)
+- [ ] H1-f421: plexus venosus (canalis caroticus) — loopt_door — canalis caroticus. De samenvatting noemt alleen 'plexus venosus' zonder verdere naam. (H1 › Foramina en hun inhoud: overzicht)
+- [ ] H1-f431: a. meningea posterior — loopt_door — canalis hypoglossi. Staat tussen haakjes '(+ a. meningea posterior)' in de tabel; niet elders bevestigd. (H1 › Foramina en hun inhoud: overzicht)
+- [ ] H1-f526: m. pterygoideus medialis — insertie — tuberositas pterygoidea. De samenvatting zegt alleen dat de spier daar hecht, niet expliciet origo of insertie. (H1 › Mandibula (onderkaak))
+- [ ] H1-f527: m. masseter — insertie — tuberositas masseterica. De samenvatting zegt alleen dat de spier daar hecht, niet expliciet origo of insertie. (H1 › Mandibula (onderkaak))
+- [ ] H1-f528: m. masseter — origo — arcus zygomaticus. De samenvatting zegt alleen dat de spier daar hecht, niet expliciet origo of insertie. (H1 › Os zygomaticum (jukbeen))
+- [ ] H1-f529: m. mylohyoideus — origo — linea mylohyoidea. De samenvatting zegt alleen dat de spier daar hecht, niet expliciet origo of insertie. (H1 › Mandibula (onderkaak))
+- [ ] H1-f530: m. genioglossus — origo — spinae mentales. De samenvatting zegt alleen dat de spier daar hecht, niet expliciet origo of insertie. (H1 › Mandibula (onderkaak))
+- [ ] H1-f531: m. geniohyoideus — origo — spinae mentales. De samenvatting zegt alleen dat de spier daar hecht, niet expliciet origo of insertie. (H1 › Mandibula (onderkaak))
+- [ ] H1-f532: m. sternocleidomastoideus — insertie — processus mastoideus. De samenvatting zegt alleen dat de spier daar hecht, niet expliciet origo of insertie. (H1 › Os temporale (slaapbeen))
+- [ ] H1-f533: m. splenius capitis — insertie — processus mastoideus. De samenvatting zegt alleen dat de spier daar hecht, niet expliciet origo of insertie. (H1 › Os temporale (slaapbeen))
+- [ ] H1-f534: m. longissimus capitis — insertie — processus mastoideus. De samenvatting zegt alleen dat de spier daar hecht, niet expliciet origo of insertie. (H1 › Os temporale (slaapbeen))
+
+### H2
+
+- [ ] H2-f131: angulus sterni — ligt_op_niveau — ter hoogte van de 2e rib. niveau gemarkeerd als (aanvulling), niet uit de cursus (H2 › Sternum (borstbeen))
+- [ ] H2-f183: n. radialis — loopt_door — sulcus nervi radialis. alleen afgeleid uit de naam van de sulcus; de samenvatting zegt niet expliciet wat erdoor loopt (H2 › Humerus (opperarmbeen))
+- [ ] H2-f192: n. ulnaris — loopt_door — sulcus nervi ulnaris. alleen afgeleid uit de naam van de sulcus; de samenvatting zegt niet expliciet wat erdoor loopt (H2 › Humerus (opperarmbeen))
+- [ ] H2-f282: linea intercondylaris — deel_van — femur. alleen genoemd in de rood-lijst; bot niet vermeld, femur aangenomen (H2 › Voet)
+- [ ] H2-f296: area intercondylaris anterior — deel_van — tibia. staat in de rood-lijst (niet kennen) maar de tekst bij de tibia noemt ze wel (H2 › Tibia (scheenbeen))
+- [ ] H2-f301: margo anterior — deel_van — tibia. de margines van de tibia staan in de rood-lijst (niet kennen), maar de tekst beschrijft de margo anterior (H2 › Tibia (scheenbeen))
+
+### H4
+
+- [ ] H4-f015: fossa canina — deel_van — maxilla. de samenvatting zegt niet uitdrukkelijk dat de fossa canina op de maxilla ligt (wel: onder het foramen infraorbitale) (H4 › Spieren van de mond)
+- [ ] H4-f024: acromion — deel_van — scapula. dat het acromion bij de scapula hoort staat niet letterlijk in H4 (H4 › M. trapezius)
+- [ ] H4-f200: m. scalenus posterior — insertie — 1e rib. samenvatting: '1e en 2e rib', de cursus noemt alleen de 2e rib (H4 › Mm. scaleni)
+- [ ] H4-f245: m. semispinalis capitis — origo — processi van T1–T6. samenvatting T1–T6, cursus C4–T7 (H4 › M. semispinalis capitis)
+- [ ] H4-f279: m. splenius capitis — functie — laterale flexie. tabel zegt 'm. splenius' zonder 'capitis' (H4 › Hoofdbewegingen: welke spieren?)
+
+### H5
+
+- [ ] H5-f005: n. obturatorius — tak_van — plexus lumbosacralis. afgeleid: heupspieren worden door de plexus lumbosacralis geïnnerveerd; niet expliciet als tak vermeld (H5 › Adductoren)
+- [ ] H5-f012: diafragma — insertie — centrum tendineum (centrale pees). samenvatting zegt dat de vezels convergeren naar het centrum tendineum; niet expliciet 'insertio' genoemd (H5 › Diafragma)
+- [ ] H5-f016: n. phrenicus — innerveert — diafragma. staat als (aanvulling) in de samenvatting, niet uit cursus of dia's (H5 › Diafragma)
+- [ ] H5-f017: v. cava inferior — loopt_door — foramen venae cavae. naam van de opening niet letterlijk in de samenvatting (enkel 'foramen' resp. 'hiatus') (H5 › Diafragma)
+- [ ] H5-f018: oesophagus — loopt_door — hiatus oesophageus. naam van de opening niet letterlijk in de samenvatting (enkel 'foramen' resp. 'hiatus') (H5 › Diafragma)
+- [ ] H5-f019: aorta descendens — loopt_door — hiatus aorticus. naam van de opening niet letterlijk in de samenvatting (enkel 'foramen' resp. 'hiatus') (H5 › Diafragma)
+- [ ] H5-f020: foramen venae cavae — deel_van — diafragma. naam van de opening niet letterlijk in de samenvatting (enkel 'foramen' resp. 'hiatus') (H5 › Diafragma)
+- [ ] H5-f021: hiatus oesophageus — deel_van — diafragma. naam van de opening niet letterlijk in de samenvatting (enkel 'foramen' resp. 'hiatus') (H5 › Diafragma)
+- [ ] H5-f022: hiatus aorticus — deel_van — diafragma. naam van de opening niet letterlijk in de samenvatting (enkel 'foramen' resp. 'hiatus') (H5 › Diafragma)
+- [ ] H5-f347: m. extensor hallucis longus — insertie — metatarsale I. cursus/dia: metatarsale I; standaard (atlas): distale falanx van de grote teen (H5 › Spieren van het onderbeen)
+- [ ] H5-f363: m. gastrocnemius — deel_van — m. triceps surae. m. triceps surae staat als (aanvulling) in de samenvatting (H5 › Spieren van het onderbeen)
+- [ ] H5-f364: m. soleus — deel_van — m. triceps surae. m. triceps surae staat als (aanvulling) in de samenvatting (H5 › Spieren van het onderbeen)
+- [ ] H5-f377: n. fibularis profundus — innerveert — m. tibialis anterior. innervatie van het onderbeen staat als (aanvulling) in de samenvatting (H5 › Spieren van het onderbeen)
+- [ ] H5-f378: n. fibularis profundus — innerveert — m. extensor hallucis longus. innervatie van het onderbeen staat als (aanvulling) in de samenvatting (H5 › Spieren van het onderbeen)
+- [ ] H5-f379: n. fibularis profundus — innerveert — m. extensor digitorum longus. innervatie van het onderbeen staat als (aanvulling) in de samenvatting (H5 › Spieren van het onderbeen)
+- [ ] H5-f380: n. tibialis — innerveert — m. gastrocnemius. innervatie van het onderbeen staat als (aanvulling) in de samenvatting (H5 › Spieren van het onderbeen)
+- [ ] H5-f381: n. tibialis — innerveert — m. soleus. innervatie van het onderbeen staat als (aanvulling) in de samenvatting (H5 › Spieren van het onderbeen)
+- [ ] H5-f382: n. tibialis — innerveert — m. tibialis posterior. innervatie van het onderbeen staat als (aanvulling) in de samenvatting (H5 › Spieren van het onderbeen)
+- [ ] H5-f383: n. tibialis — innerveert — m. flexor hallucis longus. innervatie van het onderbeen staat als (aanvulling) in de samenvatting (H5 › Spieren van het onderbeen)
+- [ ] H5-f384: n. tibialis — innerveert — m. flexor digitorum longus. innervatie van het onderbeen staat als (aanvulling) in de samenvatting (H5 › Spieren van het onderbeen)
+
+### H6
+
+- [ ] H6-f149: a. carotis interna — deel_van — circulus arteriosus van Willis. samenvatting zegt 'voedt het voorste deel' en dat de aa. communicantes posteriores ermee verbonden zijn (H6 › A. carotis interna)
+- [ ] H6-f188: a. arcuata — tak_van — a. dorsalis pedis. 'Ze geeft de a. arcuata af' kan op de a. tibialis anterior of de a. dorsalis pedis slaan (H6 › Been)
+- [ ] H6-f231: vv. mesentericae — mondt_uit_in — v. porta. samenvatting: v. porta 'brengt het bloed van de buikorganen (vv. mesentericae, v. lienalis, v. gastrica)' — uitmonding niet letterlijk (H6 › Been)
+- [ ] H6-f232: v. lienalis — mondt_uit_in — v. porta. samenvatting: v. porta 'brengt het bloed van de buikorganen (vv. mesentericae, v. lienalis, v. gastrica)' — uitmonding niet letterlijk (H6 › Been)
+- [ ] H6-f233: v. gastrica — mondt_uit_in — v. porta. samenvatting: v. porta 'brengt het bloed van de buikorganen (vv. mesentericae, v. lienalis, v. gastrica)' — uitmonding niet letterlijk (H6 › Been)
+
+### H7
+
+- [ ] H7-f172: n. pterygoideus medialis — innerveert — m. tensor veli palatini. staat als (aanvulling) in de samenvatting (H7 › V3: n. mandibularis)
+- [ ] H7-f339: nn. intercostales — deel_van — r. ventralis (n. spinalis). de samenvatting zegt dat de rami ventrales in de thorax de nn. intercostales ZIJN; deel_van is een benadering (H7 › Bouw van een spinale zenuw)
+- [ ] H7-f340: rr. communicantes — deel_van — nervus spinalis. relatie deel_van is een benadering van 'staat in verbinding via' (H7 › Bouw van een spinale zenuw)
+- [ ] H7-f428: n. pectoralis lateralis — innerveert — m. pectoralis major. de samenvatting zegt 'nn. pectorales lateralis en medialis (pectoralis major en minor)' zonder verdeling per zenuw (H7 › Plexus brachialis (C5–T1))
+- [ ] H7-f429: n. pectoralis lateralis — innerveert — m. pectoralis minor. de samenvatting zegt 'nn. pectorales lateralis en medialis (pectoralis major en minor)' zonder verdeling per zenuw (H7 › Plexus brachialis (C5–T1))
+- [ ] H7-f430: n. pectoralis medialis — innerveert — m. pectoralis major. de samenvatting zegt 'nn. pectorales lateralis en medialis (pectoralis major en minor)' zonder verdeling per zenuw (H7 › Plexus brachialis (C5–T1))
+- [ ] H7-f431: n. pectoralis medialis — innerveert — m. pectoralis minor. de samenvatting zegt 'nn. pectorales lateralis en medialis (pectoralis major en minor)' zonder verdeling per zenuw (H7 › Plexus brachialis (C5–T1))
+- [ ] H7-f492: n. pudendus — innerveert — perineum. de tabel zegt alleen 'perineum', niet of het motorisch of sensibel is (H7 › Plexus lumbosacralis (L1–S3/S5))
+
+### Site
+
+- [ ] Foramenkaart (`paginas/Foramina.tsx`): de plaatsen van de openingen op de schematische schedelbasis zijn bij benadering getekend.
+- [ ] Benoem op beeld: nummers waarvan de legende een zin is ("… (3) …") zijn aan een naam uit de databank gekoppeld; dia's waar dat niet lukte, missen dat nummer.
+- [ ] Proefexamen: duur en puntenverdeling zijn schattingen uit de oude examens (Apollonia).
+
 ## Biologie THK: vragenbank
 
 Items met `teControleren` in `src/vakken/biologie-thk/bank/` (bron: `voorstellen/biologie-thk/bank/`; daar verbeteren en opnieuw kopiëren).

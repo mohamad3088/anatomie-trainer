@@ -2,10 +2,13 @@ import { PaginaTitel } from "../components/Pagina";
 import Icoon from "../components/Icoon";
 import { useMemo, useState } from "react";
 import { Link } from "react-router-dom";
-import { zoek, normaliseer } from "../lib/zoek";
+import { BRONNEN, zoek, normaliseer } from "../lib/zoek";
 import { videosVoorSectie } from "../vakken/videos";
+import { VAKKEN, opleidingVan, type Opleiding } from "../vakken/register";
+import { useApp } from "../state";
 
-const VAKKEN = [["", "Alle vakken"], ["anatomie", "Anatomie"], ["histologie", "Histologie"], ["biochemie", "Biochemie"], ["celbiologie", "Celbiologie"], ["psychologie", "Psychologie"], ["nefro", "Nier en urinewegen"], ["adem", "Ademhalingsstelsel"], ["biostatistiek", "Biostatistiek"], ["oncologie", "Oncologie"]] as const;
+/** De zoekbronnen van één opleiding (vakken die niet in het register staan tellen als geneeskunde). */
+const bronnenVan = (o: Opleiding) => BRONNEN.filter((b) => { const v = VAKKEN.find((x) => x.id === b.vak); return (v ? opleidingVan(v) : "geneeskunde") === o; });
 
 /** Markeer de zoekwoorden in een fragment (accent-onafhankelijk). */
 function Gemarkeerd({ tekst, woorden }: { tekst: string; woorden: string[] }) {
@@ -31,15 +34,22 @@ function Gemarkeerd({ tekst, woorden }: { tekst: string; woorden: string[] }) {
 export default function ZoekPage() {
   const [q, setQ] = useState("");
   const [vak, setVak] = useState("");
+  const { inst } = useApp();
+  // alleen de samenvattingen van je eigen opleiding (geneeskunde of tandheelkunde)
+  const bronnen = useMemo(() => bronnenVan(inst.opleiding ?? "geneeskunde"), [inst.opleiding]);
   const woorden = useMemo(() => normaliseer(q).split(/\s+/).filter((w) => w.length > 1), [q]);
-  const resultaten = useMemo(() => zoek(q, vak || undefined), [q, vak]);
+  const resultaten = useMemo(() => {
+    const mag = new Set(bronnen.map((b) => b.vak));
+    return zoek(q, vak || undefined, 400).filter((r) => mag.has(r.vak)).slice(0, 40);
+  }, [q, vak, bronnen]);
   return (
     <div className="space-y-4">
       <PaginaTitel>Zoeken in de samenvattingen</PaginaTitel>
       <div className="flex flex-wrap gap-2">
         <input autoFocus type="search" value={q} onChange={(e) => setQ(e.target.value)} placeholder="Zoek een begrip, bv. glycolyse of lieskanaal" className="min-w-0 flex-1 rounded-lg border border-slate-300 bg-white px-3 py-2 dark:border-slate-600 dark:bg-slate-800" />
         <select value={vak} onChange={(e) => setVak(e.target.value)} className="rounded-lg border border-slate-300 bg-white px-2 py-2 dark:border-slate-600 dark:bg-slate-800" aria-label="Vak">
-          {VAKKEN.map(([id, naam]) => <option key={id} value={id}>{naam}</option>)}
+          <option value="">Alle vakken</option>
+          {bronnen.map((b) => <option key={b.vak} value={b.vak}>{b.naam}</option>)}
         </select>
       </div>
       {woorden.length === 0 ? (

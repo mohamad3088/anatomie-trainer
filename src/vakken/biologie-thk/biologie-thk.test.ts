@@ -8,9 +8,10 @@ import { VERGELIJKINGEN, cellen } from './vergelijk'
 const vlak = (t: string) => plat(t).replace(/\s+/g, ' ').trim()
 
 describe('biologie THK: register en id\'s', () => {
-  it('staat in het register in de groep 1e bachelor THK met de vaste indeling', () => {
+  it('staat in het register bij tandheelkunde, 1e bachelor, met de vaste indeling', () => {
     const v = VAKKEN.find((x) => x.id === 'biologie-thk')!
-    expect(v.jaar).toBe('1e bachelor THK')
+    expect(v.jaar).toBe('1e bachelor')
+    expect(v.opleiding).toBe('tandheelkunde')
     expect(kernPaginas(v).map((p) => p.label)).toEqual(['Start', 'Lezen', 'Oefenen', 'Proefexamen'])
     expect(vakVanRoute('/thk-bio/lezen')).toBe('biologie-thk')
     expect(vakVan('bt:gen:x')).toBe('biologie-thk')
