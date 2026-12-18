@@ -8,7 +8,9 @@ import { FOUTEN, OEFENINGEN } from '../bank'
 import type { BVraag, MkVraag } from '../types'
 import { gegevenVan, OPLOSSERS } from './oplossers'
 import { beoordeelRang, juisteVolgorde, RANGSCHIK } from './rang'
-import { GENERATOREN, kanVarieren, variant } from './reken'
+import { getal } from '../getal'
+import { getoondeTeksten, ruwBuitenMath } from '../tex'
+import { GENERATOREN, isUitspraak, kanVarieren, links, norm, rechts, redeneringenVan, variant } from './reken'
 
 const SEEDS = 300
 const tex = (t: string) => katex.renderToString(t, { throwOnError: true })
@@ -87,7 +89,8 @@ describe('varianten rekenen opnieuw', () => {
       const v = variant(o, mulberry32(7))
       if (!v) continue
       const bron = gegevenVan(o)
-      if (v.gegeven!.some((x) => x.waarde.replace(',', '.') !== String(bron[x.symbool]))) anders++
+      const basis = Object.entries(o.gegeven).filter(([, x]) => typeof x.waarde === 'number').map(([sym]) => getal(bron[sym], 3))
+      if (v.gegeven!.some((x, i) => i < basis.length && x.waarde !== basis[i])) anders++
       expect(Number.isFinite(OPLOSSERS[o.id].juist(bron))).toBe(true)
     }
     expect(anders).toBeGreaterThan(100)
@@ -103,5 +106,50 @@ describe('varianten rekenen opnieuw', () => {
     expect(GENERATOREN.filter((g) => g.soort === 'variant').length).toBeGreaterThan(150)
     expect(GENERATOREN.filter((g) => g.soort === 'symbool').length).toBeGreaterThan(150)
     expect(RANGSCHIK.length).toBe(6)
+  })
+})
+
+describe('ronde 1: niets verraadt het antwoord, alles in wiskunde', () => {
+  const symbool = ITEMS.filter((i) => i.soort === 'symbool')
+  it('symboolversies: nooit zowel 2× als ½× van het juiste antwoord tussen de opties', () => {
+    for (const it of symbool) {
+      const v = it.maak(mulberry32(1)) as MkVraag
+      const j = v.opties.find((o) => o.juist)!.tekst
+      const l = links(j)
+      const r = rechts(j)
+      const n = new Set(v.opties.map((o) => norm(o.tekst)))
+      const dubbel = [`${l}2(${r})`, `${l}2${r}`].some((x) => n.has(norm(x)))
+      const half = [`${l}\\tfrac12(${r})`, `${l}\\frac{1}{2}(${r})`, `${l}\\frac12(${r})`, `${l}\\frac{${r}}{2}`, `${l}${r}/2`].some((x) => n.has(norm(x)))
+      expect(dubbel && half, `${it.id}: 2× en ½× van het juiste antwoord`).toBe(false)
+    }
+  })
+  it('symboolversies van uitspraken krijgen geen schaalfactor', () => {
+    for (const it of symbool) {
+      const v = it.maak(mulberry32(1)) as MkVraag
+      if (!isUitspraak(v.opties.find((o) => o.juist)!.tekst)) continue
+      for (const o of v.opties) if (!o.juist) expect(o.tekst, it.id).not.toMatch(/2\\left\(|\\tfrac12\\left\(/)
+    }
+  })
+  it('de sluitende redenering is in hoogstens de helft van de vragen de langste', () => {
+    let langst = 0
+    let n = 0
+    const tel = (v: MkVraag | null) => {
+      if (!v?.redeneringen) return
+      const sl = v.redeneringen.find((r) => r.soort === 'sluitend')!.tekst.length
+      n++
+      if (v.redeneringen.every((r) => r.soort === 'sluitend' || r.tekst.length < sl)) langst++
+    }
+    for (const it of ITEMS.filter((i) => i.soort === 'variant' || i.soort === 'symbool')) for (let s = 1; s <= 3; s++) tel(it.maak(mulberry32(s)) as MkVraag | null)
+    for (const o of OEFENINGEN) { const r = redeneringenVan(o); if (r) tel({ redeneringen: r } as MkVraag) }
+    expect(n).toBeGreaterThan(300)
+    expect(langst / n).toBeLessThanOrEqual(0.5)
+  })
+  it('geen ruwe index of LaTeX-opdracht buiten $…$ in reken-, symbool- en oefenvragen', () => {
+    for (const it of ITEMS.filter((i) => ['variant', 'symbool', 'oefening', 'oud', 'formgen', 'grafiekgen', 'rangschik'].includes(i.soort)))
+      for (let s = 1; s <= 2; s++) {
+        const v = it.maak(mulberry32(s))
+        if (!v) continue
+        for (const t of getoondeTeksten(v)) expect(ruwBuitenMath(t), `${it.id}: ${t.slice(0, 80)}`).toBeNull()
+      }
   })
 })

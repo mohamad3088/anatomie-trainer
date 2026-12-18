@@ -157,6 +157,7 @@ export const OPLOSSERS_H46: Record<string, Oplosser> = {
       'diameter-ipv-straal': (g) => poiseuille(g.rho * 10 * g.h, g.d, 1, g.L) / ((g.Q * 1e-6) / 60),
       'eenheden-niet-omgezet': (g) => poiseuille(g.rho * 10 * g.h, g.d / 2, 1, g.L) / (g.Q * 1e-6),
     },
+    toon: [{ symbool: '$g$', waarde: '10', eenheid: 'm/s²', betekenis: 'valversnelling (zo afgerond in de bron)' }],
     vast: ['rho'],
   },
   // werkzitting H4 oef 9: R_s = ΔP/Q, ΔP in mmHg × 133

@@ -23,6 +23,7 @@ export function Chips({ v }: { v: BVraag }) {
     <div className="flex flex-wrap items-center gap-1.5 text-xs">
       <span className="chip">{v.hoofdstuk}</span>
       {v.oudExamen && <span className="chip border-amber-300 bg-amber-50 text-amber-900 dark:border-amber-500/40 dark:bg-amber-500/10 dark:text-amber-200">Oud examen</span>}
+      {v.naarOudExamen && <span className="chip" title={v.naarOudExamen}>Gebaseerd op oud examen</span>}
       {v.onvolledig && <span className="chip" title="De vraag is niet volledig overgeleverd; Z2 vulde aan">Onvolledig overgeleverd</span>}
       {v.teControleren && <span className="chip border-yellow-300 bg-yellow-50 text-yellow-900 dark:border-yellow-500/40 dark:bg-yellow-500/10 dark:text-yellow-200" title={v.twijfel}>Te controleren</span>}
       {v.tandContext && <span className="chip">Tandheelkunde: {v.tandContext}</span>}
@@ -91,14 +92,14 @@ function Bouw({ v, klaar, zet }: { v: MkVraag; klaar: boolean; zet: (gekozen: st
           ) : (
             <span>
               {i < sep && <span className="mr-2 text-xs font-semibold text-slate-500">{['Wet', 'Toepassing', 'Conclusie'][i] ?? 'Extra'}</span>}
-              {id}
+              <Rijk tekst={id} />
             </span>
           )
         }
       />
       {klaar && (
         <p className="text-xs text-slate-600 dark:text-slate-400">
-          Juist: <b>wet</b> {b.wet} → <b>toepassing</b> {b.toepassing} → <b>conclusie</b> {b.conclusie}
+          Juist: <b>wet</b> <Rijk tekst={b.wet} /> → <b>toepassing</b> <Rijk tekst={b.toepassing} /> → <b>conclusie</b> <Rijk tekst={b.conclusie} />
         </p>
       )}
     </div>
@@ -137,15 +138,15 @@ export function MkKaart({ v, feedback, onKlaar }: { v: MkVraag; feedback: boolea
   return (
     <div className="space-y-4">
       <Chips v={v} />
-      {v.titel && <p className="text-sm font-medium text-slate-600 dark:text-slate-300">{v.titel}</p>}
+      {v.titel && <p className="text-sm font-medium text-slate-600 dark:text-slate-300"><Rijk tekst={v.titel} /></p>}
       {v.figuur && <div className="flex justify-center"><Figuur figuur={v.figuur} /></div>}
       <h2 className="text-lg font-bold leading-snug"><Rijk tekst={v.vraag} /></h2>
       {v.gegeven && (
         <ul className="grid gap-1 rounded-xl border border-slate-200 p-3 text-sm sm:grid-cols-2 dark:border-slate-700">
-          {v.gegeven.map((g) => <li key={g.symbool}><b>{g.symbool}</b> = {g.waarde} {g.eenheid} <span className="text-slate-500">({g.betekenis})</span></li>)}
+          {v.gegeven.map((g) => <li key={g.symbool}><Rijk tekst={g.symbool} /> = {g.waarde}{g.eenheid ? ` ${g.eenheid}` : ''} <span className="text-slate-500">(<Rijk tekst={g.betekenis} />)</span></li>)}
         </ul>
       )}
-      {v.gevraagd && <p className="text-sm text-slate-600 dark:text-slate-400">Gevraagd: {v.gevraagd}</p>}
+      {v.gevraagd && <p className="text-sm text-slate-600 dark:text-slate-400">Gevraagd: <Rijk tekst={v.gevraagd} /></p>}
 
       <Keuzes
         lijst={v.opties}
@@ -290,7 +291,7 @@ export function RangKaart({ v, feedback, onKlaar }: { v: RangVraag; feedback: bo
             <span className="flex items-center gap-3">
               <b className="w-5 shrink-0">{it.id}</b>
               {it.figuur && <span className="w-28 shrink-0 sm:w-40"><Figuur figuur={it.figuur} klein /></span>}
-              <span className="min-w-0">{it.label}{klaar && <span className="block text-xs text-slate-500">{v.grootheid}: {getal(it.waarde)}</span>}</span>
+              <span className="min-w-0"><Rijk tekst={it.label} />{klaar && <span className="block text-xs text-slate-500"><Rijk tekst={v.grootheid} />: {getal(it.waarde)}</span>}</span>
             </span>
           )
         }}
@@ -299,7 +300,7 @@ export function RangKaart({ v, feedback, onKlaar }: { v: RangVraag; feedback: bo
       {klaar && (
         <Kader goed={u.juist}>
           <p className={`font-semibold ${u.juist ? 'text-emerald-600' : 'text-rose-600'}`}>{u.juist ? 'Juiste volgorde' : 'Niet helemaal'}</p>
-          <p>Juist: {juist.volgorde.map((id, i) => `${i && juist.gelijkNa.has(id) ? ' = ' : i ? (v.aflopend ? ' > ' : ' < ') : ''}${item.get(id)!.label}`).join('')}</p>
+          <p>Juist: <Rijk tekst={juist.volgorde.map((id, i) => `${i && juist.gelijkNa.has(id) ? ' = ' : i ? (v.aflopend ? ' > ' : ' < ') : ''}${item.get(id)!.label}`).join('')} /></p>
           <p>{v.uitleg}</p>
           <Nalezen v={v} />
           <button className="btn btn-primary" onClick={() => onKlaar(af())}>Volgende</button>

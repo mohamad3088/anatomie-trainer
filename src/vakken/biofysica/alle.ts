@@ -7,6 +7,7 @@ import { GRAFIEK_GENERATOREN } from './gen/grafiek'
 import { RANGSCHIK } from './gen/rang'
 import { bronVraag, GENERATOREN } from './gen/reken'
 import { sectieBijKop } from './inhoud'
+import { wiskundeVraag } from './tex'
 import type { BVraag, Hfd, Vaardigheid } from './types'
 
 /** Eén oefenbaar item: een vaste vraag of een generator. */
@@ -46,7 +47,7 @@ function gen<T extends Omit<BVraag, 'sectie' | 'concept'>>(g: { id: string; hoof
   return { id: `${prefix}${g.id}`, hoofdstuk: g.hoofdstuk, sectie, concept: c, vaardigheid, vraagsoort, soort, oud: false, teControleren: false, onvolledig: false, maak: (rng) => ({ ...g.maak(rng), sectie, concept: c }) as unknown as BVraag }
 }
 
-export const ITEMS: Item[] = [
+const RUW: Item[] = [
   ...ARGUMENTATIE.map((v) => vast(v, 'argumentatie')),
   ...GRAFIEKVRAGEN.map((v) => vast(v, 'grafiek')),
   ...FORMULARIUMVRAGEN.map((v) => vast(v, 'formularium')),
@@ -64,6 +65,15 @@ export const ITEMS: Item[] = [
   ...GRAFIEK_GENERATOREN.map((g) => gen(g, 'bf:gen:gr-', 'grafiekgen', 'grafiek', 6)),
   ...FORMULARIUM_GENERATOREN.map((g) => gen(g, 'bf:gen:form-', 'formgen', 'formularium', 1)),
 ]
+
+/** Alle getoonde tekst in wiskunde: ruwe indices en LaTeX-opdrachten buiten $…$ komen in KaTeX (tex.ts). Vaste vragen één keer. */
+export const ITEMS: Item[] = RUW.map((it) => {
+  if (it.soort === 'argumentatie' || it.soort === 'grafiek' || it.soort === 'formularium' || it.soort === 'oud' || it.soort === 'oefening') {
+    let v: BVraag | null | undefined
+    return { ...it, maak: (rng) => (v === undefined ? (v = (() => { const x = it.maak(rng); return x && wiskundeVraag(x) })()) : v) }
+  }
+  return { ...it, maak: (rng) => { const x = it.maak(rng); return x && wiskundeVraag(x) } }
+})
 
 export const ITEM = new Map(ITEMS.map((i) => [i.id, i]))
 

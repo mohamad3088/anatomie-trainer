@@ -30,6 +30,7 @@ export const MINUTEN_PER_VRAAG = 15
 /** Mag in het proefexamen: geen twijfel, en elke meerkeuzevraag heeft een argumentatiestap. */
 export function examenwaardig(it: Item, v: BVraag | null): v is BVraag {
   if (!v || it.teControleren || v.teControleren) return false
+  if (v.vorm === 'mk' && v.zonderSituatie) return false
   if (it.hoofdstuk === 'H0' || it.hoofdstuk === 'H1') return false
   if (v.vorm === 'kaart') return false
   if (v.vorm === 'mk') return !!v.redeneringen?.length && v.opties.length >= 3

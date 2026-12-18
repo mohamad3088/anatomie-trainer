@@ -3,6 +3,7 @@
 // `gegeven`, in de eenheden van de bron), en `fouten[foutId](g)` rekent wat je uitkomt met die benoemde klassieke fout
 // (id uit FOUTEN.json). fysica.test.ts controleert alles tegen de uitgewerkte oplossing en de foutWaarde van de bron.
 // De generatoren (gen/reken.ts) variëren de niet-vaste gegevens en rekenen alles opnieuw met deze functies.
+import type { Gegeven } from '../types'
 import { OPLOSSERS_H13 } from './oplossers_h13'
 import { OPLOSSERS_H46 } from './oplossers_h46'
 
@@ -15,6 +16,8 @@ export type Oplosser = {
   fouten?: Record<string, (g: G) => number>
   /** gegevens die de generator niet mag variëren (naast hoeken, aantallen en constanten, die nooit variëren) */
   vast?: string[]
+  /** extra gegevens die de oplosser gebruikt maar die niet in de gegevenslijst van de bron staan (bv. g = 10) */
+  toon?: Gegeven[]
   /** extra voorwaarde op gevarieerde gegevens (bv. h₂ < h₁) zodat de situatie fysisch blijft */
   geldig?: (g: G) => boolean
   /** relatieve tolerantie bij het herrekenen van de bronwaarde (standaard 0,03: de bron rondt af) */

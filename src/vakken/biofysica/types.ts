@@ -82,6 +82,10 @@ type Meta = {
   teControleren?: boolean
   twijfel?: string
   oudExamen?: string
+  /** gebaseerd op een oude examenvraag (variant of symboolversie): chip "Gebaseerd op oud examen" */
+  naarOudExamen?: string
+  /** variant zonder opgavetekst (alleen gegevenslijst): niet in het proefexamen */
+  zonderSituatie?: boolean
   tandContext?: string
   eigenContext?: boolean
   /** concept-id voor FSRS (bf:concept:<sectie>) */
