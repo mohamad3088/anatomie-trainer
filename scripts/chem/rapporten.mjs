@@ -1,6 +1,7 @@
 // Controle van Chemie voor tandartsen (tandheelkunde) voor `npm run validate`, en het chemiedeel van TE_CONTROLEREN.md.
 //   node scripts/chem/rapporten.mjs --valideer
 //   node scripts/chem/rapporten.mjs --te-controleren
+//   node scripts/chem/rapporten.mjs --vragenbank      (schrijft bronnen/chemie/vragenbank.md via scripts/chem/vragenbank.ts)
 // Fase 1: 1. de samenvatting heeft CH0–CH8 plus CHZ1–CHZ3 (grote lijn, oefenvragen, niet verwerkt), elk met secties;
 //         2. sectie-id's zijn uniek en hebben de vorm ch<H>-<slug> / chz<n>-<slug>;
 //         3. de 130 figuren staan in public/figs-chem/;
@@ -15,6 +16,11 @@ import { spawnSync } from 'node:child_process'
 const root = path.resolve(import.meta.dirname, '../..')
 const pad = path.join(root, 'src/vakken/chemie/inhoud/samenvatting.json')
 const arg = process.argv[2]
+
+if (arg === '--vragenbank') {
+  const r = spawnSync('npx', ['tsx', 'scripts/chem/vragenbank.ts'], { cwd: root, stdio: 'inherit', shell: true })
+  process.exit(r.status ?? 1)
+}
 
 if (arg === '--te-controleren') {
   const map = path.join(root, 'src/vakken/chemie/data')
