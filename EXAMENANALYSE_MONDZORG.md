@@ -406,7 +406,7 @@ Gegenereerd uit de code van de site. 1741 kaarten (een kaart is een pool van var
 
 ### 7a. Verdeling per hoofdstuk en vraagvorm
 
-| Hoofdstuk | Verwarbare begrippen | Meerkeuze | Misvatting | Combinatiestelling | Mechanisme-keten | Sorteren en koppelen | Begrip (flashcard) | Open vraag (Z2) | Oud examen (open) | Etiketlezer | Zorgplan | Rekenen | Patiënt | Totaal | Proefexamen |
+| Hoofdstuk | Verwarbare begrippen | Meerkeuze | Misvatting | Combinatiestelling | Mechanisme-keten | Sorteren en koppelen | Begrip (flashcard) | Open vraag (Z2) | Oud examen | Etiketlezer | Zorgplan | Rekenen | Patiënt | Totaal | Proefexamen |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | H1 Inleiding: mondgezondheid en preventie | 3 | 37 | 9 | 10 | 4 |  | 19 | 2 | 5 |  |  |  |  | 89 | 61 |
 | H2 Epidemiologie: basisprincipes | 4 | 51 | 8 | 8 | 1 |  | 28 | 5 | 7 |  |  | 1 |  | 113 | 72 |

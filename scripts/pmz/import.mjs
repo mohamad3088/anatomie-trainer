@@ -166,7 +166,7 @@ if (!fouten.length) {
 let klassiekers = null
 {
   const t = existsSync(ANALYSE) ? readFileSync(ANALYSE, 'utf8') : ''
-  const m = t.match(/## Machineleesbaar blok[\s\S]*?```json\n([\s\S]*?)\n```/)
+  const m = t.replace(/\r\n/g, "\n").match(/## Machineleesbaar blok[\s\S]*?```json\n([\s\S]*?)\n```/)
   if (!m) fout('EXAMENANALYSE_MONDZORG.md: machineleesbaar blok niet gevonden')
   else {
     try {

@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest'
 import ruw from './inhoud/samenvatting.json'
 import { isMondzorgKaart, vakVan } from '../../lib/vakken'
-import { JAREN, jaarVan, vakInfo, vakVanRoute } from '../register'
+import { jaarVan, opleidingVan, vakInfo, vakVanRoute } from '../register'
 import { aftelling, examenMoment } from './aftelling'
 import { ALLE_DELEN, GROTE_LIJN, HOOFDSTUKKEN, LEERSTOF, NIET_VERWERKT, OEFENVRAGEN, SECTIES, hoofdstukVanSectie, kort, type Blok } from './inhoud'
 import { PMZ_SPECS } from './kaarten'
@@ -84,13 +84,13 @@ describe('samenvatting.json', () => {
 })
 
 describe('registratie', () => {
-  it('vak mondzorg: /pmz, eigen jaargroep, kaart-prefix pm:', () => {
+  it('vak mondzorg: /pmz, tandheelkunde 1e bachelor, kaart-prefix pm:', () => {
     const v = vakInfo('mondzorg')
     expect(v.basis).toBe('/pmz')
     expect(v.sessie).toBe('/pmz/sessie')
     expect(v.kort).toBe('PMZ')
-    expect(jaarVan(v)).toBe('Tandheelkunde – 1e bachelor')
-    expect(JAREN).toContain(jaarVan(v))
+    expect(opleidingVan(v)).toBe('tandheelkunde')
+    expect(jaarVan(v)).toBe('1e bachelor')
     expect(vakVanRoute('/pmz/lezen/pm7-acute-toxiciteit')).toBe('mondzorg')
     expect(vakVan('pm:zp:kleur')).toBe('mondzorg')
     expect(isMondzorgKaart('pm:zp:kleur')).toBe(true)
