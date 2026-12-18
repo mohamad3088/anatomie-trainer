@@ -62,7 +62,7 @@ export type Samenstelling = { bronnen: Bron[]; slots: Slot[]; aGedekt: string[];
 
 /**
  * Stel een proefexamen samen. Eerst de A-concepten, dan de vakjes van de schaarste soort eerst, telkens binnen het
- * hoofdstukquotum en met hooguit 2 vragen uit dezelfde sectie en nooit wel- en niet-vorm van dezelfde ingreep.
+ * hoofdstukquotum en met hooguit 2 vragen uit dezelfde sectie en nooit twee vragen uit dezelfde groep (`groepVan`).
  * Lukt het niet, dan opnieuw met een andere volgorde; na 60 pogingen mag het hoofdstukquotum wijken (`tekort`).
  */
 export function stelSamen(aantal: number, rng: Rng, pool: Bron[] = examenPool()): Samenstelling {
@@ -78,7 +78,9 @@ export function stelSamen(aantal: number, rng: Rng, pool: Bron[] = examenPool())
   return beste!
 }
 
-const basisId = (id: string) => id.replace(/:(wel|niet)$/, '')
+/** Bijna dezelfde vraag: wel/niet van één ingreep, alle AP-grafiekvragen, alle O₂-grafiekvragen, wat/wie van één experiment. Hooguit één per examen. */
+export const groepVan = (id: string) =>
+  /^bt:gr:ap-/.test(id) ? 'bt:gr:ap' : /^bt:gr:o2-/.test(id) ? 'bt:gr:o2' : id.replace(/^bt:ex:(wat|wie):/, 'bt:ex:').replace(/:(wel|niet)$/, '')
 
 function probeer(pool: Bron[], sq: Record<Slot, number>, hq: Record<string, number>, aantal: number, rng: Rng, soepel: boolean): Samenstelling {
   const bronnen: Bron[] = []
@@ -87,13 +89,13 @@ function probeer(pool: Bron[], sq: Record<Slot, number>, hq: Record<string, numb
   const basis = new Set<string>()
   let tekort = 0
   const past = (b: Bron, m: Meta, zonderHoofdstuk = false) =>
-    !basis.has(basisId(b.id)) && (perSectie.get(m.sectie) ?? 0) < 2 && (zonderHoofdstuk || (hq[b.hoofdstuk] ?? 0) > 0)
+    !basis.has(groepVan(b.id)) && (perSectie.get(m.sectie) ?? 0) < 2 && (zonderHoofdstuk || (hq[b.hoofdstuk] ?? 0) > 0)
   const neem = (b: Bron, m: Meta, slot: Slot) => {
     bronnen.push(b); slots.push(slot); sq[slot]--
     if ((hq[b.hoofdstuk] ?? 0) > 0) hq[b.hoofdstuk]--
     else tekort++
     perSectie.set(m.sectie, (perSectie.get(m.sectie) ?? 0) + 1)
-    basis.add(basisId(b.id))
+    basis.add(groepVan(b.id))
   }
   const gemeten = shuffle(pool, rng).map((b) => ({ b, m: metaVan(b)! }))
   // 1. A-concepten

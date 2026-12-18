@@ -1,7 +1,7 @@
 // Eigen SVG-tekeningen (fase 3): grafieken uit gen/visueel.ts, structuurformules, embryostadia, het hart en de
 // O₂-verkenner met schuifjes. Kleuren volgen het thema (currentColor, accent = teal-klassen = blauw).
 import { useId, useState, type ReactNode } from 'react'
-import { O2_X, O2_Y, P50_NORMAAL, o2Lijn, p50Van, verzadiging, type MoleculeId, type Paneel, type Punt, type Stadium, type Visueel as V } from '../gen/visueel'
+import { O2_X, O2_Y, P50_NORMAAL, o2Lijn, p50Van, type MoleculeId, type Paneel, type Punt, type Stadium, type Visueel as V } from '../gen/visueel'
 
 const KLEUR = ['stroke-teal-600 dark:stroke-teal-400', 'stroke-rose-500', 'stroke-slate-500 dark:stroke-slate-400', 'stroke-amber-500']
 const TEKST = 'fill-slate-600 dark:fill-slate-300'
@@ -91,7 +91,7 @@ function Molecule({ id }: { id: MoleculeId }) {
         <Ring pts={hex(70, 110)} /><Ring pts={hex(104.6, 110)} /><Ring pts={hex(121.9, 80)} /><Ring pts={D} />
         <line x1={52.7} y1={120} x2={38} y2={128} /><At x={26} y={129} t="HO" />
         <polyline points="170,80 186,72 200,80 216,72" fill="none" />
-        <line x1={121.9} y1={100} x2={121.9} y2={114} /><line x1={139.2} y1={70} x2={139.2} y2={56} />
+        <line x1={87.3} y1={100} x2={87.3} y2={86} /><line x1={139.2} y1={70} x2={139.2} y2={56} />
       </g>
     )
   } else if (id === 'schildklier') {
@@ -133,12 +133,12 @@ function Molecule({ id }: { id: MoleculeId }) {
         <line x1={62} y1={95} x2={74} y2={95} /><At x={80} y={95} t="O" /><line x1={86} y1={95} x2={98} y2={95} />
         <At x={114} y={95} t="CH₂" /><line x1={128} y1={92} x2={145} y2={82} />
         <polygon points={poly(ring)} fill="none" />
-        <circle cx={175} cy={60} r={7} className={wit} /><At x={175} y={60} t="O" />
+        <circle cx={175} cy={60} r={7} className={wit} stroke="none" /><At x={175} y={60} t="O" />
         <line x1={157} y1={118} x2={157} y2={138} /><At x={157} y={147} t="OH" />
         <line x1={193} y1={118} x2={193} y2={138} /><At x={193} y={147} t="OH" />
         <line x1={205} y1={82} x2={230} y2={82} />
         <polygon points={poly(base)} fill="none" />
-        {[base[0], base[2]].map((q, i) => <g key={i}><circle cx={q[0]} cy={q[1]} r={7} className={wit} /><At x={q[0]} y={q[1]} t="N" /></g>)}
+        {[base[0], base[2]].map((q, i) => <g key={i}><circle cx={q[0]} cy={q[1]} r={7} className={wit} stroke="none" /><At x={q[0]} y={q[1]} t="N" /></g>)}
       </g>
     )
   } else if (id === 'monosacharide') {
@@ -147,7 +147,7 @@ function Molecule({ id }: { id: MoleculeId }) {
     inhoud = (
       <g>
         <polygon points={poly(S)} fill="none" />
-        <circle cx={160} cy={55} r={7} className={wit} /><At x={160} y={55} t="O" />
+        <circle cx={160} cy={55} r={7} className={wit} stroke="none" /><At x={160} y={55} t="O" />
         <line x1={200} y1={75} x2={224} y2={75} /><At x={236} y={75} t="OH" />
         <line x1={200} y1={115} x2={200} y2={138} /><At x={200} y={148} t="OH" />
         <line x1={160} y1={135} x2={160} y2={158} /><At x={160} y={168} t="OH" />
@@ -247,7 +247,7 @@ export default function Visueel({ v }: { v: V }) {
   if (v.soort === 'grafiek')
     return (
       <div className="rounded-xl border border-slate-200 bg-white p-2 dark:border-slate-700 dark:bg-slate-950">
-        <div className={`grid gap-3 ${v.panelen.length === 1 ? '' : v.panelen.length === 3 ? 'sm:grid-cols-3' : 'sm:grid-cols-2'}`}>{v.panelen.map((p, i) => <GrafiekPaneel key={i} p={p} />)}</div>
+        <div className={`grid gap-3 ${v.panelen.length === 1 ? '' : v.panelen.length === 3 ? 'sm:grid-cols-3' : v.panelen.length >= 4 ? 'grid-cols-2 gap-2' : 'sm:grid-cols-2'}`}>{v.panelen.map((p, i) => <GrafiekPaneel key={i} p={p} />)}</div>
         {v.onderschrift && <p className="mt-1 text-xs text-slate-500">{v.onderschrift}</p>}
       </div>
     )
@@ -266,7 +266,6 @@ export function O2Verkenner() {
   const id = useId()
   const p50 = Math.max(10, Math.min(50, p50Van({ ph, co2, temp })))
   const richting = Math.abs(p50 - P50_NORMAAL) < 0.5 ? 'niet verschoven' : p50 > P50_NORMAAL ? 'naar rechts: meer O₂-afgifte bij dezelfde PO₂' : 'naar links: hogere affiniteit, minder afgifte'
-  const afgifte = (q: number) => Math.round(verzadiging(100, q) - verzadiging(40, q))
   const schuif = (label: string, waarde: number, zet: (n: number) => void, min: number, max: number, stap: number, eenheid: string) => (
     <label className="block text-sm" htmlFor={`${id}${label}`}>
       <span className="flex justify-between"><span>{label}</span><span className="tabular-nums font-medium">{waarde.toFixed(stap < 1 ? 2 : 0).replace('.', ',')} {eenheid}</span></span>
@@ -282,7 +281,7 @@ export function O2Verkenner() {
         {schuif('CO₂', co2, setCo2, 20, 80, 5, 'mmHg')}
         {schuif('Temperatuur', temp, setTemp, 34, 42, 1, '°C')}
       </div>
-      <p className="text-sm">Curve {richting}. Afgifte tussen long (100) en weefsel in rust (40 mmHg): ±{afgifte(p50)} % (normaal ±{afgifte(P50_NORMAAL)} %).</p>
+      <p className="text-sm">Curve {richting}. Alleen de richting komt uit H8; de grootte van de verschuiving is getekend, niet gemeten.</p>
       <p className="text-xs text-slate-500">Schematisch: de richting (zuur, warm, veel CO₂ = rechts) komt uit de samenvatting, de exacte verschuiving niet.</p>
     </div>
   )

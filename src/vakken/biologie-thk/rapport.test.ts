@@ -21,7 +21,7 @@ describe('rapport Biologie THK', () => {
     expect(h('BT2', 'beeld')).toBeUndefined()
   })
   it('verwarringen uit lab:-logs, zonder oude letterlogs', () => {
-    const v = verwarringen([log('a', 0, { gegeven: 'lab:Insuline@Glucagon' }), log('b', 0, { gegeven: 'lab:Insuline@Glucagon' }), log('c', 0, { gegeven: 'lab:b@a' }), log('d', 1, { gegeven: 'lab:X@X' })])
+    const v = verwarringen([log('a', 0, { gegeven: 'lab:Insuline@Glucagon' }), log('b', 0, { gegeven: 'lab:Insuline@Glucagon' }), log('c', 0, { gegeven: 'lab:b@a' }), log('e', 0, { gegeven: 'lab:Lijn 2@Lijn 1' }), log('d', 1, { gegeven: 'lab:X@X' })])
     expect(v).toEqual([{ gekozen: 'Insuline', juist: 'Glucagon', n: 2 }])
   })
   it('vergeetlijst: alleen vervallen conceptkaarten, oudste eerst', () => {
