@@ -91,6 +91,8 @@ export type Opgave = {
   aangevuld?: string
   /** de opties niet schudden (twee stellingen, oplopende getallen) */
   vasteVolgorde?: boolean
+  /** alleen voor de tests: de invoer en de soort berekening, zodat de test het antwoord onafhankelijk herrekent */
+  controle?: Record<string, number | string | boolean>
   /** vorm uit de vragenbank (mc, welkeFout, tweeStellingen …): alleen ter informatie, het blijft meerkeuze */
   vorm?: string
 }

@@ -208,7 +208,7 @@ const hap = maakReactie(
   {
     sleutel: 'hap', hoofdstuk: 'CH8', sectie: 'ch8-8-6-dentale-erosie', bron: 'H8 › 8.6 Dentale erosie › De erosie van hydroxyapatiet; De complexatie van Ca²⁺ · dia H8_s21, H8_s27',
     context: 'Tandglazuur bestaat vooral uit hydroxyapatiet (HAP, K_S = 10⁻⁵⁸·⁴).',
-    vergelijking: 'Ca₅(PO₄)₃OH(s) ⇌ 5 Ca²⁺ + 3 PO₄³⁻ + OH⁻', rechtsBetekent: 'demineralisatie (erosie)', linksBetekent: 'remineralisatie',
+    vergelijking: 'Ca₅(PO₄)₃OH(s) ⇌ 5 Ca²⁺ + 3 PO₄³⁻ + OH⁻', rechtsBetekent: 'demineralisatie, erosie', linksBetekent: 'remineralisatie',
   },
   [
     conc('cola', 'Je drinkt cola (pH ≈ 2,7).', 'rechts', 'H₃O⁺ neemt OH⁻ weg (tot water) en protoneert PO₄³⁻: de ionen verdwijnen, er lost meer HAP op.'),
@@ -240,7 +240,7 @@ function abstract(rng: Rng): Reactie {
     {
       sleutel: `abs-${a}${b}${c}${vastLinks ? 'sL' : vastRechts ? 'sR' : ''}${exo ? 'x' : 'n'}${dHgetal}`,
       hoofdstuk: 'CH6', sectie: H6_66, bron: BRON_66,
-      context: `In een gesloten vat stelt zich het evenwicht hieronder in (ΔH° = ${exo ? '−' : '+'}${dHgetal} kJ/mol).`,
+      context: `In een gesloten vat stelt zich een evenwicht in (ΔH° = ${exo ? '−' : '+'}${dHgetal} kJ/mol).`,
       vergelijking: `${links} ⇌ ${rechts}`, rechtsBetekent: 'meer C', linksBetekent: 'minder C', gasL, gasR, dH: exo ? 'exo' : 'endo', dHtekst: `ΔH° = ${exo ? '−' : '+'}${dHgetal} kJ/mol`, opbrengst: 'C',
     },
     [
@@ -282,7 +282,7 @@ export function richtingVraag(r: Reactie, v: Verstoring, rng: Rng): Opgave {
     { richting: v.richting, k: kFout, mis: misK(v), waarom: v.k === 'nee' ? 'K verandert niet: alleen de temperatuur verandert K; de verstoring verandert alleen de ligging.' : 'De temperatuur verandert K wel: dat is de enige verstoring die K zelf verandert.' },
     v.richting === 'geen'
       ? { richting: 'links', k: 'nee', mis: misRichting(v), waarom: v.waarom }
-      : { richting: 'geen', k: 'nee', mis: v.soort === 't' ? 't-verandert-k-niet' : 'verdunning-geen-effect', waarom: `Er is wel een verschuiving: ${v.waarom}` },
+      : { richting: 'geen', k: 'nee', mis: v.soort === 't' ? 't-verandert-k-niet' : v.sleutel === 'verdun' ? 'verdunning-geen-effect' : 'verstoring-zonder-effect', waarom: `Er is wel een verschuiving: ${v.waarom}` },
   ]
   const opties: Optie[] = combis.map((c, i) => ({ tekst: combinatie(r, c.richting, c.k), juist: i === 0, waarom: c.waarom, misvatting: i === 0 ? undefined : c.mis }))
   const principe = v.soort === 't' ? 'Opwarmen bevordert de endotherme richting, afkoelen de exotherme; alleen T verandert K.'
@@ -298,7 +298,7 @@ export function richtingVraag(r: Reactie, v: Verstoring, rng: Rng): Opgave {
     vaardigheid: 'lechatelier',
     moeilijkheid: v.soort === 'vast' || v.soort === 'kat' ? 1 : 2,
     klassieker: true,
-    stam: `${r.context} ${v.tekst} Wat gebeurt er met de ligging van het evenwicht en met K?`,
+    stam: `${r.context} Evenwicht: ${r.vergelijking}. ${v.tekst} Wat gebeurt er met de ligging van het evenwicht en met K?`,
     opties,
     stappen: [
       `Evenwicht: ${r.vergelijking}${r.dHtekst ? ` (${r.dHtekst})` : ''}${r.gasL !== undefined ? `; mol gas links ${r.gasL}, rechts ${r.gasR}` : ''}.`,
@@ -310,7 +310,11 @@ export function richtingVraag(r: Reactie, v: Verstoring, rng: Rng): Opgave {
       `${principe} Hier: ${v.waarom}`,
       v.richting === 'geen'
         ? { tekst: `${besluit.replace(/\.$/, '')}, want de verstoring is te klein om iets te merken.`, waarom: 'Juist besluit, verkeerde reden: het gaat om het principe, niet om de grootte van de verstoring.' }
-        : { tekst: `${besluit.replace(/\.$/, '')}, want het evenwicht verschuift altijd naar de kant van de producten als je iets verandert.`, waarom: 'Juist besluit om de verkeerde reden: Le Châtelier werkt de verstoring tegen, dat kan ook naar de reagentia zijn.' },
+        : v.soort === 'p'
+          ? { tekst: `${besluit.replace(/\.$/, '')}, want bij een hogere druk botsen de deeltjes vaker en verloopt de reactie sneller.`, waarom: 'Juist besluit, foute reden: snelheid zegt niets over de ligging; het gaat om het aantal mol gas links en rechts.' }
+          : v.richting === 'rechts'
+            ? { tekst: `${besluit.replace(/\.$/, '')}, want het evenwicht verschuift altijd naar de kant van de producten als je iets verandert.`, waarom: 'Juist besluit om de verkeerde reden: Le Châtelier werkt de verstoring tegen, dat kan ook naar de reagentia zijn.' }
+            : { tekst: `${besluit.replace(/\.$/, '')}, want een verstoring maakt het systeem altijd minder stabiel en dan valt het terug naar de reagentia.`, waarom: 'Juist besluit om de verkeerde reden: Le Châtelier werkt de verstoring tegen; bij een andere verstoring kan het net naar de producten zijn.' },
       { tekst: `${principe} Dus: ${combinatie(r, tegen(v.richting), v.k)}.`, waarom: 'Het principe klopt, maar de richting is omgedraaid in de laatste stap.' },
       v.k === 'nee'
         ? { tekst: `Elke verstoring verandert K; het nieuwe evenwicht heeft dus een ${v.richting === 'links' ? 'kleinere' : 'grotere'} K.`, waarom: 'Verwisseld principe: alleen de temperatuur verandert K, concentratie, druk of een katalysator niet.' }
@@ -352,7 +356,7 @@ export function kVraag(r: Reactie, v: Verstoring): Opgave {
     redeneringen: redeneringen(
       v.soort === 't' ? `Alleen T verandert K; de heenreactie is ${r.dH === 'endo' ? 'endotherm' : 'exotherm'}, dus ${teksten[juist]}.` : `Alleen de temperatuur verandert K; deze verstoring verschuift hoogstens de ligging, dus K blijft gelijk.`,
       v.soort === 't'
-        ? { tekst: `${teksten[juist]}, want bij een hogere temperatuur gaan reacties sneller.`, waarom: 'Snelheid zegt niets over K: het teken van ΔH beslist.' }
+        ? { tekst: `${teksten[juist]}, want bij een ${v.sleutel === 'T+' ? 'hogere' : 'lagere'} temperatuur gaan reacties ${v.sleutel === 'T+' ? 'sneller' : 'trager'}.`, waarom: 'Snelheid zegt niets over K: het teken van ΔH beslist.' }
         : { tekst: 'K blijft gelijk, want de verstoring is maar klein.', waarom: 'Ook een grote verstoring van druk of concentratie laat K ongemoeid: het gaat om het principe.' },
       v.soort === 't'
         ? { tekst: `De heenreactie is ${r.dH === 'endo' ? 'endotherm' : 'exotherm'} en ${v.sleutel === 'T+' ? 'opwarmen' : 'afkoelen'} bevordert de ${v.sleutel === 'T+' ? 'endotherme' : 'exotherme'} richting, dus ${teksten[juist === 'stijgt' ? 'daalt' : 'stijgt']}.`, waarom: 'De redenering klopt tot het besluit: de bevoordeelde richting is de heenreactie, dus K verandert in de andere zin.' }

@@ -49,6 +49,13 @@ export function fmt(x: number, cijfers = 3): string {
   if (s.includes('.')) s = s.replace(/0+$/, '').replace(/\.$/, '')
   return (x < 0 ? '−' : '') + s.replace('.', ',')
 }
+/** Een evenwichtsconstante of andere grootheid over veel ordes: gewoon getal tussen 0,01 en 10⁴, anders wetenschappelijk. */
+export const kGetal = (x: number, cijfers = 2) => (Math.abs(x) >= 0.01 && Math.abs(x) < 1e4 ? fmt(x, cijfers) : wet(x, cijfers))
+/** Een geheel getal met echt minteken (−482). */
+export const heel = (x: number) => (x < 0 ? '−' : '') + String(Math.abs(Math.round(x)))
+const SUB: Record<string, string> = { '0': '₀', '1': '₁', '2': '₂', '3': '₃', '4': '₄', '5': '₅', '6': '₆', '7': '₇', '8': '₈', '9': '₉' }
+/** Formule uit de data (H2O(l), CO2) met subscripts: H₂O(l), CO₂. */
+export const formule = (t: string) => t.replace(/([A-Za-z)])(\d+)/g, (_, a: string, n: string) => a + n.split('').map((c) => SUB[c]).join(''))
 /** Vast aantal decimalen, met komma: dec(7.4, 2) = "7,40" */
 export const dec = (x: number, n: number) => (x < 0 ? '−' : '') + Math.abs(x).toFixed(n).replace('.', ',')
 export const metTeken = (x: number, cijfers = 3) => (x > 0 ? '+' : '') + fmt(x, cijfers)
@@ -84,14 +91,14 @@ export function getalOpties(
   return uit.sort((a, b) => a.w - b.w).map(({ w: _w, ...o }) => o)
 }
 
-/** Opties van een pH (of pOH, pI …): minstens `min` pH-eenheden uit elkaar, twee decimalen. */
-export const pHOpties = (juist: number, fouten: Fout[], rng: Rng, min = 0.3, waaromJuist?: string, decimalen = 2) =>
-  getalOpties(juist, fouten.map((f) => ({ ...f })), (x) => dec(x, decimalen), rng, (a, b) => Math.abs(a - b) < min, waaromJuist).map((o) => o)
-
-/** Afleiders voor een pH-vraag als de factorfouten geen zin hebben: verschuif met vaste stappen. */
+/** Afleiders voor een pH-vraag als de eigen afleiders opraken: verschuif met vaste stappen. */
 export function vulPH(fouten: Fout[], juist: number): Fout[] {
-  return [...fouten, ...[1, -1, 2, -2, 0.5, -0.5].map((d) => ({ waarde: juist + d, misvatting: 'rekenfout-factor', waarom: `Dat is ${Math.abs(d)} pH-eenheid ${d > 0 ? 'te hoog' : 'te laag'}: één pH-eenheid is een factor 10 in [H₃O⁺]; kijk de macht van tien na.` }))]
+  return [...fouten, ...[1, -1, 2, -2, 0.5, -0.5, 3, -3].map((d) => ({ waarde: juist + d, misvatting: 'rekenfout-factor', waarom: `Dat is ${dec(Math.abs(d), 1)} pH-eenheid ${d > 0 ? 'te hoog' : 'te laag'}: één pH-eenheid is een factor 10 in [H₃O⁺]; kijk de macht van tien na.` }))]
 }
+
+/** Opties van een pH (of pOH, pI …): minstens `min` uit elkaar, `decimalen` decimalen, tussen −1 en 15. */
+export const pHOpties = (juist: number, fouten: Fout[], rng: Rng, min = 0.3, decimalen = 2) =>
+  getalOpties(juist, vulPH(fouten, juist).filter((f) => f.waarde > -1 && f.waarde < 15), (x) => dec(x, decimalen), rng, (a, b) => Math.abs(a - b) < min)
 
 /** Tekstopties: de juiste plus afleiders (elk met misvatting en waarom). */
 export function tekstOpties(juist: { tekst: string; waarom?: string }, fouten: { tekst: string; misvatting: string; waarom: string }[], n = 4): Optie[] {

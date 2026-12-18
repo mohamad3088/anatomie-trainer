@@ -2,7 +2,9 @@
 // De generatoren van H1–H5 (gen/struct/) worden later samengevoegd.
 import type { Generator } from './basis'
 import { LECHATELIER_GENERATOREN } from './lechatelier'
+import { THERMO_GENERATOREN } from './thermo'
+import { ZUURBASE_GENERATOREN } from './zuurbase'
 
 export type { Generator } from './basis'
 
-export const GENERATOREN: Generator[] = [...LECHATELIER_GENERATOREN]
+export const GENERATOREN: Generator[] = [...LECHATELIER_GENERATOREN, ...THERMO_GENERATOREN, ...ZUURBASE_GENERATOREN]
