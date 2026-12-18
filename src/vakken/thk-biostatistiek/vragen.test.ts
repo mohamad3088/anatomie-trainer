@@ -239,3 +239,31 @@ it('bouwKaarten met lege data', () => {
   const leeg: Data = { bank: [], stellingen: [], scenarios: [], pico: [], oud: [], concepten: [] }
   expect(bouwKaarten(leeg).specs.length).toBe(0)
 })
+
+// ---------------------------------------------------------------- herstel na de controle (18/12)
+describe('hoofdstukfilter in Oefenen', () => {
+  it('een generator hoort ook bij de hoofdstukken van zijn varianten (formule-df → H7 en H8)', () => {
+    const df = K.byId.get('tbs:gen:formule-df')!
+    expect(df.nrs).toContain(7)
+    expect(df.nrs).toContain(8)
+  })
+  it('elke kaart hoort bij het hoofdstuk van haar sectie', () => {
+    for (const s of K.vragen) {
+      const h = /^tbs(\d+)-/.exec(s.sectie)
+      if (h) expect(s.nrs, s.id).toContain(Number(h[1]))
+      expect(s.nrs, s.id).toContain(s.nr)
+    }
+  })
+  it('met een hoofdstukfilter kiest een generator een variant uit dat hoofdstuk', () => {
+    const rng = mulberry32(5)
+    for (let i = 0; i < 30; i++) {
+      const o = K.opgave('tbs:gen:formule-df', { rng, hoofdstukken: [8], gezien: maakGezien(null) })!
+      expect(o.sectie.startsWith('tbs8-'), o.sectie).toBe(true)
+    }
+  })
+})
+
+it('geen bankvraag bootst een onzekere oude vraag na zonder teControleren', () => {
+  const onzeker = new Set(DATA.oud.filter((o) => o.antwoordOnzeker).map((o) => o.id))
+  for (const v of DATA.bank) if (v.oudId && onzeker.has(v.oudId)) expect(v.teControleren, v.id).toBe(true)
+})

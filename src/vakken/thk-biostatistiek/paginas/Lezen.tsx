@@ -5,7 +5,7 @@ import { Link, useParams, useSearchParams } from 'react-router-dom'
 import { HoofdstukBlok } from '../../../components/Hoofdstuk'
 import Icoon from '../../../components/Icoon'
 import { PaginaTitel } from '../../../components/Pagina'
-import { GROTE_LIJN, HOOFDSTUKKEN, LEES_SECTIES, NIET_VERWERKT, OEFENVRAGEN, SECTIES, kort, zoek } from '../inhoud'
+import { GROTE_LIJN, HOOFDSTUKKEN, LEES_SECTIES, NIET_VERWERKT, OEFENVRAGEN, SECTIES, kort, nummer, zoek } from '../inhoud'
 import { useLeesStatus, useNotities, useThkBiostatInstellingen } from '../opslag'
 import Blokken from '../ui/Blokken'
 import { ExamenRegels, ExamenVerdeling } from '../ui/ExamenKaart'
@@ -114,7 +114,11 @@ export function LeesSectie() {
 
       <section className="card space-y-3">
         <h2 className="text-lg font-semibold">Klaar met dit stuk?</h2>
-        <p className="text-sm text-slate-500 dark:text-slate-400">Controlevragen per sectie komen er zodra de vragenbank klaar is.</p>
+        {hoofdstuk && nummer(hoofdstuk.id) >= 1 && (
+          <p className="text-sm text-slate-500 dark:text-slate-400">
+            Toets jezelf: <Link className="underline" to={`${B}/oefenen?h=${nummer(hoofdstuk.id)}`}>oefen {kort(hoofdstuk.id)}</Link> met vragen uit de vragenbank.
+          </p>
+        )}
         <div className="flex flex-wrap gap-2">
           {!status.gelezen && <button className="btn" onClick={() => markeer({ gelezen: Date.now() })}>Markeer als gelezen</button>}
           {!status.begrepen && <button className="btn" onClick={() => markeer({ gelezen: status.gelezen ?? Date.now(), begrepen: Date.now() })}>Markeer als begrepen</button>}

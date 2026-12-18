@@ -3,7 +3,30 @@ import type { ForestData } from '../../gen/forest'
 
 const fmt = (x: number) => (Math.abs(x) >= 10 ? x.toFixed(1) : x.toFixed(2)).replace('.', ',').replace('-', '−')
 
+/** Op een breed scherm de volledige plot met de kolommen rechts; op gsm een smalle plot (zonder afsnijden) met de getallen eronder. */
 export default function Forest({ d }: { d: ForestData }) {
+  return (
+    <>
+      <div className="hidden sm:block"><Plot d={d} breed /></div>
+      <div className="space-y-2 sm:hidden">
+        <Plot d={d} breed={false} />
+        <table className="w-full text-xs tabular-nums">
+          <thead>
+            <tr className="text-left"><th className="pr-2 font-semibold">Studie</th><th className="pr-2 font-semibold">{d.maat} [95%-BI]</th><th className="text-right font-semibold">gewicht</th></tr>
+          </thead>
+          <tbody>
+            {d.studies.map((s) => (
+              <tr key={s.naam}><td className="pr-2">{s.naam}</td><td className="pr-2">{fmt(s.est)} [{fmt(s.lo)}; {fmt(s.hi)}]</td><td className="text-right">{s.w.toFixed(1).replace('.', ',')} %</td></tr>
+            ))}
+            <tr className="font-semibold"><td className="pr-2">Gepoold</td><td className="pr-2">{fmt(d.pooled.est)} [{fmt(d.pooled.lo)}; {fmt(d.pooled.hi)}]</td><td /></tr>
+          </tbody>
+        </table>
+      </div>
+    </>
+  )
+}
+
+function Plot({ d, breed }: { d: ForestData; breed: boolean }) {
   const log = d.schaal === 'log'
   const t = (x: number) => (log ? Math.log(x) : x)
   const alle = [...d.studies.flatMap((s) => [s.lo, s.hi]), d.pooled.lo, d.pooled.hi, d.nul].map(t)
@@ -26,10 +49,10 @@ export default function Forest({ d }: { d: ForestData }) {
   })()
   const yP = top + n * rij + rij / 2 + 4
   return (
-    <svg viewBox={`0 0 ${L + W + 170} ${H}`} className="h-auto w-full min-w-[520px] text-slate-800 dark:text-slate-100" role="img" aria-label="Forest plot">
+    <svg viewBox={`0 0 ${breed ? L + W + 170 : L + W + 14} ${H}`} className={`h-auto w-full text-slate-800 dark:text-slate-100 ${breed ? 'min-w-[520px]' : ''}`} role="img" aria-label="Forest plot">
       <text x={4} y={14} className="fill-current text-[10px] font-semibold">Studie</text>
-      <text x={L + W + 8} y={14} className="fill-current text-[10px] font-semibold">{d.maat} [95%-BI]</text>
-      <text x={L + W + 122} y={14} className="fill-current text-[10px] font-semibold">gewicht</text>
+      {breed && <text x={L + W + 8} y={14} className="fill-current text-[10px] font-semibold">{d.maat} [95%-BI]</text>}
+      {breed && <text x={L + W + 122} y={14} className="fill-current text-[10px] font-semibold">gewicht</text>}
       <line x1={X(d.nul)} x2={X(d.nul)} y1={top - 6} y2={yP + 12} className="stroke-current" strokeWidth={1} />
       {d.studies.map((s, i) => {
         const y = top + i * rij + rij / 2
@@ -39,14 +62,14 @@ export default function Forest({ d }: { d: ForestData }) {
             <text x={4} y={y + 3.5} className="fill-current text-[10px]">{s.naam}</text>
             <line x1={X(s.lo)} x2={X(s.hi)} y1={y} y2={y} className="stroke-current" strokeWidth={1.2} />
             <rect x={X(s.est) - z / 2} y={y - z / 2} width={z} height={z} className="fill-blue-700 dark:fill-sky-300" />
-            <text x={L + W + 8} y={y + 3.5} className="fill-current text-[9.5px] tabular-nums">{fmt(s.est)} [{fmt(s.lo)}; {fmt(s.hi)}]</text>
-            <text x={L + W + 122} y={y + 3.5} className="fill-current text-[9.5px] tabular-nums">{s.w.toFixed(1).replace('.', ',')} %</text>
+            {breed && <text x={L + W + 8} y={y + 3.5} className="fill-current text-[9.5px] tabular-nums">{fmt(s.est)} [{fmt(s.lo)}; {fmt(s.hi)}]</text>}
+            {breed && <text x={L + W + 122} y={y + 3.5} className="fill-current text-[9.5px] tabular-nums">{s.w.toFixed(1).replace('.', ',')} %</text>}
           </g>
         )
       })}
       <text x={4} y={yP + 3.5} className="fill-current text-[10px] font-semibold">Gepoold</text>
       <polygon points={`${X(d.pooled.lo)},${yP} ${X(d.pooled.est)},${yP - 6} ${X(d.pooled.hi)},${yP} ${X(d.pooled.est)},${yP + 6}`} className="fill-slate-800 dark:fill-slate-100" />
-      <text x={L + W + 8} y={yP + 3.5} className="fill-current text-[9.5px] font-semibold tabular-nums">{fmt(d.pooled.est)} [{fmt(d.pooled.lo)}; {fmt(d.pooled.hi)}]</text>
+      {breed && <text x={L + W + 8} y={yP + 3.5} className="fill-current text-[9.5px] font-semibold tabular-nums">{fmt(d.pooled.est)} [{fmt(d.pooled.lo)}; {fmt(d.pooled.hi)}]</text>}
       <line x1={L} x2={L + W} y1={yP + 14} y2={yP + 14} className="stroke-current" strokeWidth={0.8} />
       {ticks.map((v) => (
         <g key={v}>
@@ -54,8 +77,18 @@ export default function Forest({ d }: { d: ForestData }) {
           <text x={X(v)} y={yP + 27} textAnchor="middle" className="fill-current text-[9px] tabular-nums">{String(v).replace('.', ',').replace('-', '−')}</text>
         </g>
       ))}
-      <text x={X(d.nul) - 4} y={H - 3} textAnchor="end" className="fill-current text-[9px] italic">← {d.links}</text>
-      <text x={X(d.nul) + 4} y={H - 3} className="fill-current text-[9px] italic">{d.rechts} →</text>
+      {breed ? (
+        <>
+          <text x={X(d.nul) - 4} y={H - 3} textAnchor="end" className="fill-current text-[9px] italic">← {d.links}</text>
+          <text x={X(d.nul) + 4} y={H - 3} className="fill-current text-[9px] italic">{d.rechts} →</text>
+        </>
+      ) : (
+        <>
+          {/* smal: de labels aan de uiteinden van de as, zodat niets buiten het beeld valt */}
+          <text x={L} y={H - 3} className="fill-current text-[9px] italic">← {d.links}</text>
+          <text x={L + W} y={H - 3} textAnchor="end" className="fill-current text-[9px] italic">{d.rechts} →</text>
+        </>
+      )}
     </svg>
   )
 }

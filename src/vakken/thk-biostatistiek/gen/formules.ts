@@ -1,6 +1,6 @@
 // Formules (H5–H7, H10): de juiste formule herkennen tussen benoemde vergissingen (KaTeX), en stellingen over SE,
 // vrijheidsgraden, kritische punten en gemiddelde tegenover mediaan. Alle getallen worden hier berekend.
-import { dec, generator, kies, nl, schud, vier, type Kandidaat } from './basis'
+import { dec, generator, kies, naDubbelpunt, nl, schud, vier, type Kandidaat } from './basis'
 import type { Generator } from '../types'
 
 const meta = { blok: 'molenberghs' as const, vaardigheid: 'rekenen' as const }
@@ -228,7 +228,7 @@ export const formuleStelling: Generator = generator(
     const [juist, ...rest] = per
     const opties = vier(
       { tekst: juist.tekst, sleutel: juist.groep },
-      rest.map((s) => ({ tekst: s.tekst, sleutel: s.groep, waarom: zoekFout ? `Deze stelling klopt: ${s.waarom}` : s.waarom })),
+      rest.map((s) => ({ tekst: s.tekst, sleutel: s.groep, waarom: zoekFout ? `Deze stelling klopt: ${naDubbelpunt(s.waarom)}` : s.waarom })),
     )
     return {
       variant: `${zoekFout ? 'fout' : 'juist'}:${juist.groep}/${rest.map((s) => s.groep).sort().join(',')}`,
