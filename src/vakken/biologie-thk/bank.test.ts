@@ -61,7 +61,7 @@ describe('generatoren', () => {
         expect(o.id).toBe(b.id)
         expect(new Set(o.opties.map((x) => x.tekst)).size, b.id).toBe(o.opties.length)
         for (const x of o.opties) expect(x.waarom.trim().length, b.id).toBeGreaterThan(0)
-        if (b.herkomst !== 'oud') expect(o.opties.filter((x) => x.juist).length, b.id).toBe(1)
+        if (b.herkomst !== 'oud' && !o.volgorde) expect(o.opties.filter((x) => x.juist).length, b.id).toBe(1)
         if (['welkefout', 'begrip', 'watals', 'labo'].includes(b.herkomst)) expect(o.opties.length, b.id).toBe(4)
         expect(SECTIES.has(o.sectie), b.id).toBe(true)
       }

@@ -3,10 +3,12 @@
 // (bank/*.json) en uit netwerk.ts. Generatoren zijn `(rng, moeilijkheid) => Opgave | null` zonder eigen toeval.
 import { mulberry32, shuffle, type Rng } from '../../lib/questions'
 import { BEGRIPPEN, OUD, STELLINGEN, isJuistFout, sectieId, type Begrip, type OudSoort, type OudVraag, type Stelling } from './bank'
+import { GENERATOREN, OUD_VISUEEL } from './gen'
+import type { Visueel } from './gen/visueel'
 import { INGREPEN, NETWERKEN, PATRONEN, PIJL, WERKWOORD, bronSectie, gevolgTekst, hoofdletter, verschillen, type Gevolg, type Ingreep, type Netwerk, type Patroon, type Richting } from './netwerk'
 
 export type Optie = { id: string; tekst: string; juist: boolean; waarom: string }
-export type Herkomst = 'oud' | 'stelling' | 'welkefout' | 'begrip' | 'watals' | 'labo'
+export type Herkomst = 'oud' | 'stelling' | 'welkefout' | 'begrip' | 'watals' | 'labo' | 'grafiek' | 'reken' | 'herken' | 'experiment' | 'volgorde'
 export type Opgave = {
   /** log-id (= kaart-id als er een schema is); nooit hernoemen */
   id: string
@@ -20,6 +22,13 @@ export type Opgave = {
   /** waarden (labo) of andere vaste lijst boven de vraag */
   waarden?: { naam: string; pijl: string }[]
   figuur?: { dia: string | null; beschrijving: string }
+  /** eigen SVG (gen/visueel.ts, getekend door ui/Visueel.tsx); gaat voor `figuur` */
+  visueel?: Visueel
+  /** na het antwoord: schuifjes om zelf te verkennen */
+  verkenner?: 'o2'
+  /** sleeplijst: de juiste volgorde en de geschudde begintoestand (dan zijn `opties` leeg) */
+  volgorde?: string[]
+  items?: string[]
   opties: Optie[]
   uitleg: string
   tand: boolean
@@ -29,6 +38,7 @@ export type Opgave = {
 
 export const HERKOMST_NAAM: Record<Herkomst, string> = {
   oud: 'Oude examenvragen', stelling: 'Stellingen: juist of fout', welkefout: 'Welke stelling is fout?', begrip: 'Begrippen', watals: 'Wat als?', labo: 'Labowaarden → oorzaak',
+  grafiek: 'Grafieken', reken: 'Rekenen', herken: 'Herkennen (embryo, structuur)', experiment: 'Experimenten', volgorde: 'Volgorde (sleeplijst)',
 }
 
 const letters = 'abcdefgh'
@@ -42,7 +52,7 @@ export function oudOpgave(o: OudVraag, rng: Rng): Opgave {
   if (o.onvolledig) chips.push('onvolledig overgeleverd')
   return {
     id: o.id, herkomst: 'oud', hoofdstuk: o.hoofdstuk, sectie: sectieId(o), soort: o.soort, label: `Oude vraag ${o.nr}`, stam: o.stam,
-    figuur: o.figuur ? { dia: o.figuur.diaSuggestie, beschrijving: o.figuur.beschrijving } : undefined,
+    figuur: o.figuur ? { dia: o.figuur.diaSuggestie, beschrijving: o.figuur.beschrijving } : undefined, visueel: OUD_VISUEEL[o.nr],
     opties: isJuistFout(o) ? opties : shuffle(opties, rng), uitleg: o.uitleg, tand: o.tand, teControleren: o.teControleren ? o.reden ?? 'te controleren' : undefined, chips,
   }
 }
@@ -155,6 +165,7 @@ export const BRONNEN: Bron[] = [
   ...BEGRIPPEN.map((b) => ({ id: `bt:bgm:${b.id.slice(6)}`, herkomst: 'begrip' as const, hoofdstuk: b.hoofdstuk, tand: b.tand, klassieker: false, teControleren: b.teControleren, telMee: true, maak: (rng: Rng) => begripOpgave(b, rng) })),
   ...watals,
   ...PATRONEN.filter((p) => !p.alleenAfleider).map((p) => ({ id: `bt:lab:${p.id}`, herkomst: 'labo' as const, hoofdstuk: p.bron[0], tand: false, klassieker: false, teControleren: false, telMee: true, maak: (rng: Rng) => laboOpgave(p, rng) })),
+  ...GENERATOREN.map((g) => ({ id: g.id, herkomst: g.herkomst, hoofdstuk: g.hoofdstuk, tand: !!g.tand, klassieker: !!g.klassieker, teControleren: false, telMee: true, maak: g.maak })),
 ]
 export const BRON_VAN = new Map(BRONNEN.map((b) => [b.id, b]))
 
