@@ -497,3 +497,16 @@ export const MOLECUUL_GENERATOREN: StructGenerator[] = metBronId([
 ])
 
 export { mo as moVan }
+
+/** Voor de MO-tekening: de valentieniveaus (stijgende energie) met hun bezetting, en de atoomorbitalen per kant. */
+export function moTekening(el: string, q: number) {
+  const a = ATOOM[el]
+  let rest = 2 * a.ve - q
+  const mos = niveaus(a.soort, el).map((nv) => {
+    const k = Math.max(0, Math.min(rest, 2 * nv.n))
+    rest -= k
+    return { ...nv, e: k }
+  })
+  const ao = a.soort === 's' ? [mos[0].naam.replace('σ', '')] : ['2s', '2p']
+  return { naam: mo(el, q).naam, soort: a.soort, mos, ao }
+}
