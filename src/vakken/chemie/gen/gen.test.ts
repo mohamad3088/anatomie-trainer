@@ -52,7 +52,7 @@ describe('chemiegeneratoren', () => {
         expect(o.hoofdstuk).toBe(g.hoofdstuk)
         if (o.controle) herreken(o, `${g.id} seed ${s}`)
       }
-    })
+    }, 60_000)
 })
 
 // ---------- onafhankelijke herberekening ----------

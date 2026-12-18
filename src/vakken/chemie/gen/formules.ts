@@ -34,13 +34,15 @@ export function sectieVan(f: Formule): string | undefined {
 const echteAannames = (f: Formule) => f.aannames.filter((a) => !/formularium|examen|van buiten|inzicht telt/i.test(a))
 const isPSE = 'Het periodiek systeem (met de relatieve atoommassa\'s)'
 
-function situatieOpgave(lijst: Formule[], rng: Rng, hfd: Hoofdstuk): Opgave {
+function situatieOpgave(lijst: Formule[], rng: Rng, hfd: Hoofdstuk, reserve: Formule[] = []): Opgave {
   const f = kies(lijst, rng)
   const woorden = norm(f.naam).split(' ').filter((w) => w.length >= 6)
   if (woorden.some((w) => norm(f.wanneer).includes(w))) throw new Error('situatie verklapt de naam')
   // eerst formules uit dezelfde sectie (geval 1 tegen 2 tegen 3 …), dan de rest van het hoofdstuk
   const zelfde = neem(lijst.filter((x) => x.id !== f.id && sectieVan(x) === sectieVan(f)), 3, rng)
-  const andere = [...zelfde, ...neem(lijst.filter((x) => x.id !== f.id && sectieVan(x) !== sectieVan(f)), 3 - zelfde.length, rng)]
+  const rest = [...zelfde, ...neem(lijst.filter((x) => x.id !== f.id && sectieVan(x) !== sectieVan(f)), 3 - zelfde.length, rng)]
+  // te weinig formules in het hoofdstuk (H1–H5): afleiders uit de andere structuurhoofdstukken
+  const andere = [...rest, ...neem(reserve, 3 - rest.length, rng)]
   return {
     hoofdstuk: hfd, sectie: sectieVan(f)!, vaardigheid: 'concept', moeilijkheid: 1,
     variant: `form|sit|${f.id}|${andere.map((x) => x.id).sort().join(',')}`,
@@ -60,10 +62,10 @@ function situatieOpgave(lijst: Formule[], rng: Rng, hfd: Hoofdstuk): Opgave {
   }
 }
 
-function aannameOpgave(lijst: Formule[], rng: Rng, hfd: Hoofdstuk): Opgave {
+function aannameOpgave(lijst: Formule[], rng: Rng, hfd: Hoofdstuk, reserve: Formule[] = []): Opgave {
   const f = kies(lijst.filter((x) => echteAannames(x).length > 0), rng)
   const juist = kies(echteAannames(f), rng)
-  const pool = lijst.filter((x) => x.id !== f.id).flatMap((x) => echteAannames(x).map((a) => ({ a, x })))
+  const pool = [...lijst, ...reserve].filter((x) => x.id !== f.id).flatMap((x) => echteAannames(x).map((a) => ({ a, x })))
   const uniek = [...new Map(pool.map((p) => [norm(p.a), p])).values()]
   const gekozen = neem(uniek.filter((p) => norm(p.a) !== norm(juist) && !echteAannames(f).some((e) => norm(e) === norm(p.a))), 3, rng)
   if (gekozen.length < 3) throw new Error('te weinig aannames')
@@ -113,8 +115,12 @@ function examenOpgave(lijst: Formule[], alle: Formule[], rng: Rng, hfd: Hoofdstu
   }
 }
 
-export function formuleGenerator(hfd: Hoofdstuk, sectie: string): Generator {
+/**
+ * `reserve`: formules van andere hoofdstukken die alleen als afleider dienen (H1–H5 hebben elk maar 2–5 formules).
+ */
+export function formuleGenerator(hfd: Hoofdstuk, sectie: string, reserve: Formule[] = []): Generator {
   const lijst = FORMULES.filter((f) => f.hoofdstuk === hfd && sectieVan(f))
+  const res = reserve.filter((f) => f.hoofdstuk !== hfd && sectieVan(f))
   const opExamen = lijst.some((f) => f.opExamen)
   return {
     id: `ch:gen:formule-${hfd.toLowerCase()}`,
@@ -122,12 +128,19 @@ export function formuleGenerator(hfd: Hoofdstuk, sectie: string): Generator {
     hoofdstuk: hfd, vaardigheid: 'concept', sectie,
     maak: (rng) => metHerkansing(() => {
       if (opExamen && kans(0.15, rng)) return examenOpgave(lijst, FORMULES, rng, hfd)
-      return kans(0.55, rng) ? situatieOpgave(lijst, rng, hfd) : aannameOpgave(lijst, rng, hfd)
+      return kans(0.55, rng) || !lijst.some((x) => echteAannames(x).length) ? situatieOpgave(lijst, rng, hfd, res) : aannameOpgave(lijst, rng, hfd, res)
     }),
   }
 }
 
+const STRUCTUURFORMULES = FORMULES.filter((f) => ['CH1', 'CH2', 'CH3', 'CH4', 'CH5'].includes(f.hoofdstuk))
+
 export const FORMULE_GENERATOREN: Generator[] = [
+  formuleGenerator('CH1', 'ch1-licht-golf-deeltje', STRUCTUURFORMULES),
+  formuleGenerator('CH2', 'ch2-ionpaar-naar-rooster-roosterenergie', STRUCTUURFORMULES),
+  formuleGenerator('CH3', 'ch3-3-5-legeringen-fasediagrammen', STRUCTUURFORMULES),
+  formuleGenerator('CH4', 'ch4-4-5-moleculaire-orbitaaltheorie', STRUCTUURFORMULES),
+  formuleGenerator('CH5', 'ch5-5-2-gassen', STRUCTUURFORMULES),
   formuleGenerator('CH6', 'ch6-6-6-chemische-evenwichten'),
   formuleGenerator('CH7', 'ch7-7-5-enkelvoudige-zuren'),
   formuleGenerator('CH8', 'ch8-8-4-neerslagvorming'),

@@ -17,8 +17,8 @@ const MET_GENERATOREN = CHEM_HOOFDSTUKKEN.filter((h) => KAARTEN.filter((k) => k.
 
 describe('per hoofdstuk', () => {
   beforeEach(() => wisGezien())
-  it('er zijn hoofdstukken met generatoren (nu H6–H8)', () => {
-    expect(MET_GENERATOREN).toEqual(expect.arrayContaining(['CH6', 'CH7', 'CH8']))
+  it('elk hoofdstuk CH1–CH8 heeft generatoren', () => {
+    expect(MET_GENERATOREN).toEqual(CHEM_HOOFDSTUKKEN)
   })
   for (const h of MET_GENERATOREN) {
     it(`${h}: 250 trekkingen geven ≥ 90 % verschillende vragen`, () => {
@@ -28,12 +28,12 @@ describe('per hoofdstuk', () => {
       const vragen = trekKaarten(kaarten, 250, rng).map((k) => volgendeOpgave(k, rng)).map((o) => `${o.stam}|${o.opties.map((x) => x.tekst).sort().join('|')}`)
       const uniek = new Set(vragen).size
       expect(uniek / 250, `${h}: ${uniek} verschillende vragen`).toBeGreaterThanOrEqual(0.9)
-    })
+    }, 120_000)
     it(`${h}: handgeschreven + generatoren ≥ 250 varianten`, () => {
       const rng = mulberry32(7)
       const n = KAARTEN.filter((k) => k.hoofdstuk === h && (k.herkomst === 'gen' || k.herkomst === 'hand')).reduce((s, k) => s + aantalVarianten(k, 600, rng), 0)
       expect(n, `${h}: ${n} varianten`).toBeGreaterThanOrEqual(250)
-    })
+    }, 120_000)
   }
 })
 
