@@ -264,7 +264,7 @@ const samenvatting = `chem-import: ${HAND.length} handgeschreven, ${OUD.length} 
 if (droog) {
   // de geïmporteerde bestanden moeten bij de bank horen
   const nu = { 'hand.json': HAND, 'oud.json': OUD, 'stellingen.json': STELLINGEN, 'misvattingen.json': MISVATTINGEN, 'formules.json': FORMULES }
-  const verschil = Object.entries(nu).filter(([f, d]) => !fs.existsSync(path.join(UIT, f)) || fs.readFileSync(path.join(UIT, f), 'utf8') !== JSON.stringify(d, null, 1) + '\n').map(([f]) => f)
+  const verschil = Object.entries(nu).filter(([f, d]) => !fs.existsSync(path.join(UIT, f)) || fs.readFileSync(path.join(UIT, f), 'utf8').replace(/\r\n/g, '\n') !== JSON.stringify(d, null, 1) + '\n').map(([f]) => f)
   if (verschil.length) console.warn(`chem-import: let op, de bank is gewijzigd sinds de laatste import (${verschil.join(', ')}): draai node scripts/chem/import.mjs`)
   console.log(samenvatting + ' (droog)')
   process.exit(0)
