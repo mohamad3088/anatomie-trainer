@@ -1,0 +1,9 @@
+// Alle structuurgeneratoren (H1–H5): fasediagrammen, zuivere stoffen, moleculen, kleur en fluorescentie, MO-diagrammen,
+// atomen en het periodiek systeem, metalen en secundaire interacties. Zelfde vorm als de generatorlijsten van celbiologie:
+// id `ch:gen:<naam>` (nooit hernoemen), hoofdstuk, vaardigheid, sectie, klassieker, maak(rng, moeilijkheid).
+import type { StructGenerator } from './basis'
+import { FASE_GENERATOREN } from './fasen'
+
+export type { StructGenerator }
+
+export const GEN_STRUCTUUR: StructGenerator[] = [...FASE_GENERATOREN]

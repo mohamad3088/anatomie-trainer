@@ -440,7 +440,7 @@ export function lijnT(l: Lijn, x: number): number | null {
 }
 
 /** De reeks gebieden die je doorloopt als je bij samenstelling x traag afkoelt van TMax tot TMin. */
-export function afkoelpad(d: Diagram, x: number, stap = 1): { gebied: Gebied; Tvan: number }[] {
+export function afkoelpad(d: Diagram, x: number, stap = (d.TMax - d.TMin) / 600): { gebied: Gebied; Tvan: number }[] {
   const uit: { gebied: Gebied; Tvan: number }[] = []
   for (let T = d.TMax - 0.5; T > d.TMin + 0.5; T -= stap) {
     const g = gebiedBij(d, x, T)
@@ -455,4 +455,17 @@ export function duidelijkIn(d: Diagram, x: number, T: number, dx = 2.5, dT?: num
   if (!g) return false
   const t = dT ?? (d.TMax - d.TMin) * 0.03
   return [[dx, 0], [-dx, 0], [0, t], [0, -t], [dx, t], [-dx, -t], [dx, -t], [-dx, t]].every(([a, b]) => gebiedBij(d, x + a, T + b)?.id === g.id)
+}
+
+/** Linker- en rechterrand van gebied g op de horizontale door (x, T). */
+export function randen(g: Gebied, x: number, T: number): [number, number] {
+  const xs = snijX(g.poly, T)
+  return [Math.max(...xs.filter((v) => v <= x)), Math.min(...xs.filter((v) => v >= x))]
+}
+
+/** Het label van een fase zoals in de tekst: "L" → "de vloeistof (L)". */
+export function faseTekst(d: Diagram, f: string): string {
+  if (f === 'L') return 'de vloeistof (L)'
+  if (f === 'Sn') return 'zuiver tin (Sn)'
+  return `de ${f}-fase`
 }

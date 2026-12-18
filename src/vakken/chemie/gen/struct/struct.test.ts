@@ -89,3 +89,94 @@ describe('moleculen: afgeleide waarden kloppen met de bron', () => {
     })
   }
 })
+
+// ---------------- generatoren ----------------
+import { mulberry32 } from '../../../../lib/questions'
+import samenvatting from '../../inhoud/samenvatting.json'
+import type { Moeilijkheid, Opgave } from '../../types'
+import { GEN_STRUCTUUR } from './index'
+
+function sectieIds(x: unknown, uit = new Set<string>()): Set<string> {
+  if (Array.isArray(x)) x.forEach((y) => sectieIds(y, uit))
+  else if (x && typeof x === 'object') {
+    const o = x as Record<string, unknown>
+    if (typeof o.id === 'string' && /^ch/.test(o.id)) uit.add(o.id)
+    Object.values(o).forEach((y) => sectieIds(y, uit))
+  }
+  return uit
+}
+const SECTIES = sectieIds(samenvatting)
+
+/** Misvatting-id's uit bronnen/chemie/vragen/MISVATTINGEN*.json (CH1–CH5). */
+const MISVATTINGEN = new Set(
+  `3d-voor-4s anion-kleiner chi-is-energie debroglie-groter-zwaarder dipjes-vergeten edelgas-hoge-ea edelgas-lage-ie golflengte-frequentie-recht hoge-ie-makkelijk-kation hund-eerst-paren intensiteit-is-fotonenergie interferentie-deeltje knoopvlakken-gelijk-n kwantumgetallen-verwisseld n-bepaalt-vorm negatieve-energie-instabiel ontaarding-overal para-dia-verwisseld pauli-geschonden psi-is-kans puntje-is-elektron straal-chi-verward straal-stijgt-met-z trend-omgekeerd zeff-is-z
+  bindingstype-verwisseld chloride-tandpasta fluoride-vervangt-verkeerd-ion groter-ion-hogere-u halogeen-zelfde-effect hoge-u-beter-oplosbaar ionisch-kristal-geleidt lading-factor-twee madelung-massa meer-lading-groter-kation metaalbinding-twee-atomen rooster-dichter-dan-paar
+  aghg-eutecticum amalgaam-smelten assen-atoom-massa c-in-elk-metaal defecten-zwakker fasen-vs-microstructuur gamma-verwisseld globale-samenstelling-is-fractie hefboom-verwisseld intermetallisch-molecule karaat-hoger-beter-kroon korrel-snel-groot legering-tussenin min-ag-verwisseld minimum-zilver staal-geheugen sterk-en-vervormbaar tweefasengebied-een-fase uitgloeien-is-afschrikken uitgloeien-sterker
+  absorptie-fluorescentie-verward alleen-c-atomen be2plus-bestaat-niet bindingsorde-nul-bestaat bleaching-verwijdert conjugatie-lambda-omgekeerd fluorescentie-kortere-golflengte gebonden-atomen-bepalen-hybridisatie glowstick-fosforescentie h-hybridiseert h2o-lineair hybride-vormt-pi hybridisatie-vanzelf kleur-is-geabsorbeerd lewis-o2-diamagnetisch meervoudige-binding-meerdere-domeinen pi-sterker-dan-sigma pi-vrij-draaien propadieen-vlak resonantie-evenwicht ring-nodig-voor-kleur soepel-molecule-fluoresceert sp-is-p sp3-keten-vlak tekening-is-vlak vrije-paren-vergeten zwart-is-kleur
+  dampspanning-hoeveelheid dampspanning-oppervlak ethanol-h-brug groter-altijd-hoger-kookpunt h-brug-vanaf-ch harder-koken-heter inert-gas-partieel koken-breekt-covalent polaire-binding-polair-molecule secundair-bij-ionen snelkookpan-kookt surfactant-verhoogt-sigma temperatuur-celsius vertakking-hoger-kookpunt water-druk-stollen`.split(/\s+/),
+)
+
+export function opgaveFouten(o: Opgave, hoofdstuk: string): string[] {
+  const f: string[] = []
+  const teksten = o.opties.map((x) => x.tekst)
+  if (o.opties.length < 4 || o.opties.length > 5) f.push(`${o.opties.length} opties`)
+  if (new Set(teksten).size !== teksten.length) f.push(`dubbele optie: ${teksten.join(' | ')}`)
+  const nJuist = o.opties.filter((x) => x.juist).length
+  if (o.meerdereJuist ? nJuist < 1 : nJuist !== 1) f.push(`${nJuist} juist: ${o.stam}`)
+  for (const x of o.opties) {
+    if (!x.juist && !x.waarom) f.push(`foute optie zonder waarom: ${x.tekst}`)
+    if (x.misvatting && !MISVATTINGEN.has(x.misvatting)) f.push(`onbekende misvatting ${x.misvatting}`)
+  }
+  if (o.redeneringen.length < 3 || o.redeneringen.length > 4) f.push(`${o.redeneringen.length} redeneringen`)
+  if (o.redeneringen.filter((r) => r.juist).length !== 1) f.push('niet precies één juiste redenering')
+  if (o.redeneringen.some((r) => !r.juist && !r.waarom)) f.push('foute redenering zonder waarom')
+  if (o.stappen.length < 2) f.push('te weinig stappen')
+  if (!o.rubriek.length || !o.modelantwoord || !o.bron || !o.variant) f.push('rubriek/modelantwoord/bron/variant ontbreekt')
+  if (!SECTIES.has(o.sectie)) f.push(`sectie bestaat niet: ${o.sectie}`)
+  if (o.hoofdstuk !== hoofdstuk) f.push(`hoofdstuk ${o.hoofdstuk} ≠ ${hoofdstuk}`)
+  const alles = JSON.stringify(o)
+  if (/NaN|undefined|Infinity|\[object/.test(alles)) f.push(`onzin in tekst: ${alles.slice(0, 300)}`)
+  return f
+}
+
+describe('structuurgeneratoren: 500 seeds', () => {
+  it('id\'s uniek en in het schema', () => {
+    const ids = GEN_STRUCTUUR.map((g) => g.id)
+    expect(new Set(ids).size).toBe(ids.length)
+    for (const id of ids) expect(id).toMatch(/^ch:gen:[a-z0-9-]+$/)
+    for (const g of GEN_STRUCTUUR) expect(SECTIES.has(g.sectie), g.sectie).toBe(true)
+  })
+  for (const g of GEN_STRUCTUUR) {
+    it(g.id, () => {
+      const fouten = new Set<string>()
+      for (let seed = 1; seed <= 500; seed++) {
+        try {
+          const o = g.maak(mulberry32(seed), ((seed % 3) + 1) as Moeilijkheid)
+          for (const f of opgaveFouten(o, g.hoofdstuk)) fouten.add(`seed ${seed}: ${f}`)
+        } catch (e) {
+          fouten.add(`seed ${seed}: ${(e as Error).message}`)
+        }
+      }
+      expect([...fouten].slice(0, 8)).toEqual([])
+    }, 120000)
+  }
+})
+
+describe('unieke varianten per hoofdstuk (2000 trekkingen)', () => {
+  const tel: Record<string, number> = {}
+  for (const h of ['CH1', 'CH2', 'CH3', 'CH4', 'CH5']) {
+    const gens = GEN_STRUCTUUR.filter((g) => g.hoofdstuk === h)
+    if (!gens.length) continue
+    it(h, () => {
+      const set = new Set<string>()
+      for (let i = 0; i < 2000; i++) {
+        const g = gens[i % gens.length]
+        const o = g.maak(mulberry32(7919 * i + 13), ((i % 3) + 1) as Moeilijkheid)
+        set.add(o.stam + '§' + o.opties.map((x) => x.tekst).sort().join('|'))
+      }
+      tel[h] = set.size
+      console.log(`${h}: ${set.size} unieke varianten uit ${gens.length} generatoren`)
+      expect(set.size).toBeGreaterThanOrEqual(200)
+    }, 300000)
+  }
+})
