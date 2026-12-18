@@ -5,6 +5,7 @@ import { describe, expect, it } from 'vitest'
 import { mulberry32 } from '../../../lib/questions'
 import { dec, lees, pct, sig } from './basis'
 import { UITVOER, uitvoerOpgave, type SpssTabel, type Uit, type Uitvoer } from './spss'
+import { ksD20, ksP, swP } from './verdeling'
 
 type T = SpssTabel[]
 type Controle = (t: T, u: Uit) => boolean
@@ -412,4 +413,38 @@ describe('SPSS-uitvoer: tabellen onderling consistent', () => {
         expect(sig(0.0001)).toBe('<0,001')
       }
   })
+})
+
+// ---------------------------------------------------------------- normaliteit: statistiek past bij Sig. en n (controle 18/12)
+/** De afgedrukte Sig. moet liggen tussen de p-waarden die bij de afgeronde statistiek (± 0,0005) horen. */
+function pastBij(pw: (x: number) => number, stat: number, sigTekst: string) {
+  const a = pw(stat - 0.0005)
+  const b = pw(stat + 0.0005)
+  const lo = Math.min(a, b) - 0.0006
+  const hi = Math.max(a, b) + 0.0006
+  if (sigTekst.startsWith('<')) return lo < 0.001
+  const v = num(sigTekst)
+  return v >= lo && v <= hi
+}
+describe('Tests of Normality: statistiek past bij de p-waarde en n', () => {
+  for (const naam of ['aannames', 'tGepaard'] as const)
+    it(naam, () => {
+      const def = UITVOER[naam] as Uitvoer<unknown>
+      let rijen = 0
+      for (let s = 0; s < 500; s++) {
+        const x = tab(def.tabellen(def.data(mulberry32(s))), 'Tests of Normality')
+        if (!x) continue
+        for (const r of x.rijen) {
+          rijen++
+          const k = x.kop.length === 7
+          const [W, n, sg] = k ? [num(r[4]), num(r[5]), r[6]] : [num(r[1]), num(r[2]), r[3]]
+          expect(pastBij((w) => swP(w, n), W, sg), `${naam} seed ${s}: W ${r[k ? 4 : 1]}, n ${n}, Sig. ${sg}`).toBe(true)
+          if (!k) continue
+          const D = num(r[1])
+          if (r[3].includes('*')) expect(D, `${naam} seed ${s}: KS ${r[1]} bij 0,200*`).toBeLessThan(ksD20(n))
+          else if (num(r[3]) < 0.1 || r[3].startsWith('<')) expect(pastBij((d) => ksP(d, n), D, r[3]), `${naam} seed ${s}: KS ${r[1]}, n ${n}, Sig. ${r[3]}`).toBe(true)
+        }
+      }
+      expect(rijen).toBeGreaterThan(100)
+    })
 })

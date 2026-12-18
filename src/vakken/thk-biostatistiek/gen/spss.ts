@@ -2,8 +2,8 @@
 // wordt hier zelf uitgerekend (χ², Fisher via de hypergeometrische verdeling, OR met log-BI, t-toets pooled en Welch,
 // regressie, ANOVA met Bonferroni, McNemar binomiaal). Elke uitspraak heeft een regel (`regel`); spss.test.ts leidt
 // de waarheid van elke regel opnieuw af uit de AFGEDRUKTE tabellen.
-import { dec, generator, geheel, helder, kans, kies, pct, rond, schud, sig, tot, tussen, type Rng } from './basis'
-import { binomTwee, fisher, pChi, pF, pT, tKritiek } from './verdeling'
+import { dec, generator, naDubbelpunt, geheel, helder, kans, kies, pct, rond, schud, sig, tot, tussen, type Rng } from './basis'
+import { binomTwee, fisher, ksD, pChi, pF, pT, swW, tKritiek } from './verdeling'
 import type { Blok, Generator, OpgaveOptie } from '../types'
 
 export type Kop = { tekst: string; span: number }
@@ -363,7 +363,7 @@ export const tGepaard: Uitvoer<Paar> = {
       },
     ]
     if (d.sw !== null)
-      uit.unshift({ titel: 'Tests of Normality', boven: [spanRij(['', 1], ['Shapiro-Wilk', 3])], kop: ['', 'Statistic', 'df', 'Sig.'], rijen: [[`verschil (${paar})`, dec(d.sw >= 0.05 ? 0.95 + d.sw * 0.04 : 0.83 + d.sw * 3, 3), String(d.n), sig(d.sw)]] })
+      uit.unshift({ titel: 'Tests of Normality', boven: [spanRij(['', 1], ['Shapiro-Wilk', 3])], kop: ['', 'Statistic', 'df', 'Sig.'], rijen: [[`verschil (${paar})`, dec(swW(d.sw, d.n), 3), String(d.n), sig(d.sw)]] })
     return uit
   },
   groepen: {
@@ -408,7 +408,6 @@ export const tGepaard: Uitvoer<Paar> = {
 // ======================================================================= assumpties: Shapiro-Wilk en Levene
 
 export type Aannames = { c: TContext; gepaard: boolean; n: [number, number]; sw: number[]; ks: number[]; levF: number }
-const stat = (p: number) => (p >= 0.05 ? 0.95 + Math.min(p, 0.99) * 0.04 : 0.82 + p * 2.5)
 
 export const aannames: Uitvoer<Aannames> = {
   data: (rng) =>
@@ -435,7 +434,7 @@ export const aannames: Uitvoer<Aannames> = {
       kop: ['', 'Statistic', 'df', 'Sig.', 'Statistic', 'df', 'Sig.'],
       rijen: rijen.map(([naam, i]) => {
         const j = i as number
-        return [naam as string, dec(0.05 + (1 - stat(d.ks[j])) * 1.3, 3), String(d.n[j]), d.ks[j] >= 0.2 ? '0,200*' : sig(d.ks[j]), dec(stat(d.sw[j]), 3), String(d.n[j]), sig(d.sw[j])]
+        return [naam as string, dec(ksD(d.ks[j], d.n[j], 0.7 + 0.25 * (1 - Math.min(d.sw[j], 1))), 3), String(d.n[j]), d.ks[j] >= 0.2 ? '0,200*' : sig(d.ks[j]), dec(swW(d.sw[j], d.n[j]), 3), String(d.n[j]), sig(d.sw[j])]
       }),
       voet: ['*. This is a lower bound of the true significance.', 'a. Lilliefors Significance Correction'],
     }
@@ -537,7 +536,7 @@ export const regressie: Uitvoer<Reg> = {
         return helder(k.p1) && d.b1 !== 0 && dec(k.r2, 3) !== '0,000' && Math.abs(k.b0) > 0.01
       },
     ),
-  context: (d) => `${d.c.tekst} (n = ${d.n})`,
+  context: (d) => `${d.c.tekst} (n\u00a0=\u00a0${d.n})`,
   sleutel: (d) => `${d.c.id}:${d.n}:${d.b1}:${d.se}:${d.sx}:${d.ci ? 'ci' : ''}`,
   tabellen: (d) => {
     const k = regCijfers(d)
@@ -846,11 +845,11 @@ export function uitvoerOpgave<D>(def: Uitvoer<D>, rng: Rng, d: D = def.data(rng)
   if (waar.length >= 1 && vals.length >= 3) vormen.push(() => ({ stam: 'Welke uitspraak is juist?', juist: kies(waar, rng), rest: schud(vals, rng).slice(0, 3), sleutel: 'klopt' }))
   if (waar.length >= 3 && vals.length >= 1) vormen.push(() => ({ stam: 'Welke uitspraak is NIET juist?', juist: kies(vals, rng), rest: schud(waar, rng).slice(0, 3), sleutel: 'niet' }))
   const v = kies(vormen, rng)()
-  const opties: OpgaveOptie[] = [v.juist, ...v.rest].map((x) => ({ tekst: x.t.charAt(0).toUpperCase() + x.t.slice(1), juist: x === v.juist, waarom: x === v.juist ? undefined : v.sleutel === 'niet' ? `Deze uitspraak klopt: ${x.waarom}` : x.waarom, sleutel: x.regel }))
+  const opties: OpgaveOptie[] = [v.juist, ...v.rest].map((x) => ({ tekst: x.t.charAt(0).toUpperCase() + x.t.slice(1), juist: x === v.juist, waarom: x === v.juist ? undefined : v.sleutel === 'niet' ? `Deze uitspraak klopt: ${naDubbelpunt(x.waarom)}` : x.waarom, sleutel: x.regel }))
   return {
     stam: `${def.context(d)}\n\n**${v.stam}**`,
     opties,
-    uitleg: v.sleutel === 'niet' ? `Deze uitspraak klopt niet: ${v.juist.waarom}` : v.juist.waarom,
+    uitleg: v.sleutel === 'niet' ? `Deze uitspraak klopt niet: ${naDubbelpunt(v.juist.waarom)}` : v.juist.waarom,
     visual: { soort: 'spss', data: def.tabellen(d) },
     variant: `${v.sleutel}:${v.juist.regel}/${v.rest.map((x) => x.regel).sort().join(',')}/${def.sleutel(d)}`,
     regels: [v.juist, ...v.rest],

@@ -172,7 +172,7 @@ export const roos: Generator = generator(
       return {
         variant: `opl:${k}/${sleutel(b)}`,
         stam: 'De pijlen tonen de resultaten van herhaalde studies; de roos is de echte waarde.\n\n**Wat zou dit resultaat verbeteren?**',
-        opties: vier({ tekst: OPLOSSING[k], sleutel: k }, andere.map((x) => ({ tekst: OPLOSSING[x], sleutel: x, waarom: `${waarom(x, k)} ${UITLEG[k]}` }))),
+        opties: vier({ tekst: OPLOSSING[k], sleutel: k }, andere.map((x) => ({ tekst: OPLOSSING[x], sleutel: x, waarom: waarom(x, k) }))),
         uitleg: `${UITLEG[k]} Bias → betere opzet; imprecisie → grotere steekproef.`,
         visual: { soort: 'roos', data: { borden: [b] } satisfies RoosData },
         label: 'Roos: oplossing',

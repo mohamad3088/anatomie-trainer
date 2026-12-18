@@ -292,3 +292,26 @@ it('getalopmaak', () => {
   expect(pct(0.123, 1)).toBe('12,3\u00a0%')
   expect(lees('−1,25')).toBe(-1.25)
 })
+
+// ---------------------------------------------------------------- herstel na de controle (18/12)
+it('afronden gaat half naar boven, ook bij rekenruis (0,1075 → 0,108)', () => {
+  expect(dec(18 / 100 - 29 / 400, 3)).toBe('0,108')
+  expect(dec(0.1725, 3)).toBe('0,173')
+  expect(dec(0.0575, 3)).toBe('0,058')
+  expect(nl(29 / 400, 3)).toBe('0,073')
+  expect(dec(-0.0575, 3)).toBe('−0,058')
+  expect(dec(1.005, 2)).toBe('1,01')
+})
+
+it('reken-diagnose: alleen geloofwaardige tests (sens en spec > 50 %, LR+ > 1, LR− < 1) over 2000 seeds', () => {
+  for (let s = 0; s < 2000; s++) {
+    const { invoer } = MAKERS['reken-diagnose'](mulberry32(s))
+    const [tp, fp, fn, tn] = ['tp', 'fp', 'fn', 'tn'].map((k) => invoer[k] as number)
+    const sens = tp / (tp + fn)
+    const spec = tn / (tn + fp)
+    expect(sens, `seed ${s}`).toBeGreaterThan(0.5)
+    expect(spec, `seed ${s}`).toBeGreaterThan(0.5)
+    expect(sens / (1 - spec), `seed ${s}`).toBeGreaterThan(1)
+    expect((1 - sens) / spec, `seed ${s}`).toBeLessThan(1)
+  }
+})

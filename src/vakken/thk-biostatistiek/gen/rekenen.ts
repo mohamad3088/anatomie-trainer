@@ -270,7 +270,8 @@ const diagnose: Maker = (rng) =>
     (x) => {
       if (new Set(x.deel.opties.map((o) => o.tekst)).size !== 4) return false
       const m = diagMaten(x.invoer.tp as number, x.invoer.fp as number, x.invoer.fn as number, x.invoer.tn as number)
-      return m.spec < 1 && m.sens < 1 && m.lrp < 50
+      // Alleen geloofwaardige tests (H12: LR+ > 1, LR− < 1): sensitiviteit en specificiteit elk boven 50 %.
+      return m.sens > 0.5 && m.spec > 0.5 && m.sens + m.spec > 1 && m.spec < 1 && m.sens < 1 && m.lrp < 50
     },
   )
 

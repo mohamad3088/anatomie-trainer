@@ -104,12 +104,29 @@ const conceptenOk = (x) => {
 
 // ---------- inhoudelijke controles ----------
 const oudIds = new Set(data.oud.map((o) => o.id))
+const oudOnzeker = new Set(data.oud.filter((o) => o.antwoordOnzeker).map((o) => o.id))
 for (const v of data.bank) {
+  // Een nabootsing van een oude vraag met onzeker antwoord mag niet als zeker in proefexamen of rapport komen.
+  if (v.oudId && oudOnzeker.has(v.oudId) && !v.teControleren) fout(v._bestand, v.id, `oudId "${v.oudId}" heeft een onzeker antwoord: zet teControleren + twijfel`)
   conceptenOk(v)
   for (const [i, variant] of [{ opties: v.opties }, ...v.varianten].entries()) for (const t of S.optieFouten(variant.opties)) fout(v._bestand, v.id, `${i ? `variant ${i}: ` : ''}${t}`)
   const stammen = [v.stam, ...v.varianten.map((x) => x.stam)]
   if (new Set(stammen).size !== stammen.length) meld(v._bestand, v.id, 'twee varianten met dezelfde stam (andere opties)')
   if (v.oudId && !oudIds.has(v.oudId)) meld(v._bestand, v.id, `oudId "${v.oudId}" staat niet in OUD.json`)
+}
+// Raadbaarheid: de juiste optie mag niet te vaak de langste zijn (gelijke lengte telt mee). Melding boven 40 % per hoofdstuk.
+{
+  const per = new Map()
+  for (const v of data.bank)
+    for (const x of [{ opties: v.opties }, ...v.varianten]) {
+      const L = x.opties.map((o) => o.tekst.length)
+      const j = x.opties.findIndex((o) => o.juist)
+      const t = per.get(v.hoofdstuk) ?? [0, 0]
+      t[0]++
+      if (j >= 0 && L[j] === Math.max(...L)) t[1]++
+      per.set(v.hoofdstuk, t)
+    }
+  for (const [h, [n, l]] of per) if (l / n > 0.4) meld(`BANK_H${h}.json`, '', `juiste optie is in ${Math.round((100 * l) / n)} % van de varianten de langste (max. 40 %)`)
 }
 for (const p of data.stellingen) {
   conceptenOk(p)

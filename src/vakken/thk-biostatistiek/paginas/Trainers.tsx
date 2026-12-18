@@ -59,6 +59,11 @@ export default function ThkBiostatTrainers() {
     const k = kiesUitParam(g)
     return k ? { sleutel: g, titel: k.titel, items: reeksVoor(k.generatoren, 10) } : null
   })
+  // `?g=` kan ook veranderen terwijl de pagina al open staat (adresbalk, vooruit/terug, een link): dan de reeks opnieuw maken.
+  if (g && rij?.sleutel !== g) {
+    const k = kiesUitParam(g)
+    if (k) setRij({ sleutel: g, titel: k.titel, items: reeksVoor(k.generatoren, aantal) })
+  }
   const start = (sleutel: string) => {
     const k = kiesUitParam(sleutel)
     if (!k) return

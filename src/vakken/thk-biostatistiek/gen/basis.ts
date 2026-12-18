@@ -39,15 +39,23 @@ export function tot<D>(maak: () => D, ok: (d: D) => boolean, max = 2000): D {
 
 // ---------------------------------------------------------------- getallen
 /** Vast aantal decimalen, decimale komma, echt minteken. */
+/** Half naar boven afronden zoals met de hand (0,1075 → 0,108): eerst de rekenruis wegwerken, dan via de exponentnotatie afronden. */
+export const halfOp = (x: number, d: number) => {
+  const zonderRuis = Number(Math.abs(x).toPrecision(12))
+  return Math.sign(x) * Number(`${Math.round(Number(`${zonderRuis}e${d}`))}e-${d}`)
+}
 export const dec = (x: number, d = 3) => {
-  const s = Math.abs(x).toFixed(d)
+  const s = Math.abs(halfOp(x, d)).toFixed(d)
   return (x < 0 && Number(s) !== 0 ? '−' : '') + s.replace('.', ',')
 }
 /** Zonder overbodige nullen (12,50 → 12,5). */
 export const nl = (x: number, d = 2) => {
-  const s = String(Number(Math.abs(x).toFixed(d)))
+  const s = String(Math.abs(halfOp(x, d)))
   return (x < 0 && Number(s) !== 0 ? '−' : '') + s.replace('.', ',')
 }
+/** Na een dubbelpunt geen hoofdletter, behalve bij een eigennaam of afkorting (Levene, Shapiro-Wilk, SPSS, H₀). */
+const EIGENNAAM = /^(Levene|Welch|Bonferroni|Pearson|Fisher|McNemar|Shapiro|Kolmogorov|Student|Spearman|Wilcoxon|Mann|Kruskal|Gauss|Fagan|Cochrane)\b/
+export const naDubbelpunt = (t: string) => (/^[A-Z][a-zà-ÿ]/.test(t) && !EIGENNAAM.test(t) ? t.charAt(0).toLowerCase() + t.slice(1) : t)
 /** Groot getal met spatie als duizendtalscheiding (10 712). */
 export const duizend = (n: number) => String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ' ')
 /** Een getal in KaTeX: komma als {,}, minteken als -. */

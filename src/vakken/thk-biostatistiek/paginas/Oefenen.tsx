@@ -6,7 +6,7 @@ import { AantalVeld, OefenStart, OnderwerpKiezer } from '../../../components/Oef
 import { PaginaTitel, Stap, StapKop } from '../../../components/Pagina'
 import { K } from '../bank'
 import { HOOFDSTUKKEN, kort, nummer, sectieTitel } from '../inhoud'
-import { GEZIEN, HERKOMST_LABEL } from '../kaarten'
+import { GEZIEN, HERKOMST_LABEL, inHoofdstukken } from '../kaarten'
 import { trekLijst } from '../plan'
 import { BLOKKEN, BLOK_KORT, VAARDIGHEDEN, VAARDIGHEID_LABEL } from '../types'
 import Reeks, { type ReeksItem } from '../ui/Reeks'
@@ -35,7 +35,7 @@ export default function ThkBiostatOefenen() {
         if (!f.teControleren && s.teControleren) return false
         if (sectie) return s.sectie === sectie
         return (
-          (!f.hoofdstukken.length || f.hoofdstukken.includes(s.nr)) &&
+          inHoofdstukken(s, f.hoofdstukken) &&
           (!f.blok || s.blok === f.blok) &&
           (!f.vaardigheid || s.vaardigheid === f.vaardigheid) &&
           (!f.herkomst || s.herkomst === f.herkomst) &&
@@ -75,7 +75,7 @@ export default function ThkBiostatOefenen() {
         <>
           <Stap nr={1} titel="Kies een onderwerp" onder="één of meer hoofdstukken">
             <OnderwerpKiezer
-              onderwerpen={leerstof.map((h) => ({ id: String(nummer(h.id)), kort: kort(h.id), titel: h.titel, ids: K.vragen.filter((s) => s.herkomst !== 'concept' && s.nr === nummer(h.id)).map((s) => s.id) }))}
+              onderwerpen={leerstof.map((h) => ({ id: String(nummer(h.id)), kort: kort(h.id), titel: h.titel, ids: K.vragen.filter((s) => s.herkomst !== 'concept' && s.nrs.includes(nummer(h.id))).map((s) => s.id) }))}
               gekozen={(id) => f.hoofdstukken.includes(Number(id))}
               kies={(id) => setF({ ...f, hoofdstukken: f.hoofdstukken.includes(Number(id)) ? f.hoofdstukken.filter((x) => x !== Number(id)) : [...f.hoofdstukken, Number(id)] })}
               alles={{ aan: !f.hoofdstukken.length, kies: () => setF({ ...f, hoofdstukken: [] }) }}
@@ -99,7 +99,7 @@ export default function ThkBiostatOefenen() {
         aantal={pool.length}
         tekst="kaarten in de selectie"
         onStart={() => {
-          setRij(trekLijst(pool, f.aantal, GEZIEN.keren).map((s) => ({ kaartId: s.id })))
+          setRij(trekLijst(pool, f.aantal, GEZIEN.keren).map((s) => ({ kaartId: s.id, hoofdstukken: f.hoofdstukken })))
           window.scrollTo(0, 0)
         }}
         links={<AantalVeld waarde={f.aantal} zet={(n) => setF({ ...f, aantal: n })} />}

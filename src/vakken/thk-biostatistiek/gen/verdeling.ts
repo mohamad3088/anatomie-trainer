@@ -131,3 +131,56 @@ export function binomTwee(k: number, n: number): number {
   for (let x = 0; x <= m; x++) som += Math.exp(lnGamma(n + 1) - lnGamma(x + 1) - lnGamma(n - x + 1) - n * Math.LN2)
   return Math.min(1, 2 * som)
 }
+
+// ---------------------------------------------------------------- normaliteitstoetsen (benaderingen)
+/** Standaardnormale verdelingsfunctie Φ(z) (Abramowitz-Stegun 7.1.26, fout < 2·10⁻⁷). */
+export function phi(z: number): number {
+  const x = Math.abs(z) / Math.SQRT2
+  const t = 1 / (1 + 0.3275911 * x)
+  const erf = 1 - ((((1.061405429 * t - 1.453152027) * t + 1.421413741) * t - 0.284496736) * t + 0.254829592) * t * Math.exp(-x * x)
+  return z >= 0 ? 0.5 * (1 + erf) : 0.5 * (1 - erf)
+}
+/** Inverse van een monotone functie f op [lo, hi] (bisectie). */
+function omgekeerd(f: (x: number) => number, doel: number, lo: number, hi: number): number {
+  const stijgend = f(hi) > f(lo)
+  for (let i = 0; i < 100; i++) {
+    const m = (lo + hi) / 2
+    if (f(m) < doel === stijgend) lo = m
+    else hi = m
+  }
+  return (lo + hi) / 2
+}
+/** Royston (1992/1995): parameters van ln(1 − W) (n ≥ 12) of van −ln(γ − ln(1 − W)) (4 ≤ n ≤ 11). */
+function royston(n: number) {
+  if (n >= 12) {
+    const u = Math.log(n)
+    return { klein: false, g: 0, mu: 0.0038915 * u ** 3 - 0.083751 * u ** 2 - 0.31082 * u - 1.5861, s: Math.exp(0.0030302 * u ** 2 - 0.082676 * u - 0.4803) }
+  }
+  return { klein: true, g: 0.459 * n - 2.273, mu: 0.544 - 0.39978 * n + 0.025054 * n ** 2 - 0.0006714 * n ** 3, s: Math.exp(1.3822 - 0.77857 * n + 0.062767 * n ** 2 - 0.0020322 * n ** 3) }
+}
+/** p-waarde van Shapiro-Wilk bij statistiek W en n waarnemingen (benadering van Royston). */
+export function swP(W: number, n: number): number {
+  const r = royston(n)
+  const y = Math.log(1 - W)
+  const z = r.klein ? (-Math.log(r.g - y) - r.mu) / r.s : (y - r.mu) / r.s
+  return 1 - phi(z)
+}
+/** Shapiro-Wilk-statistiek W die bij n waarnemingen de p-waarde p geeft (omgekeerde van swP). */
+export function swW(p: number, n: number): number {
+  return omgekeerd((W) => swP(W, n), p, 0.5, 0.99999)
+}
+/** Lilliefors-gecorrigeerde Kolmogorov-Smirnov: p-waarde bij statistiek D (Dallal-Wilkinson, goed voor p < 0,1). */
+export function ksP(D: number, n: number): number {
+  const m = n + 2.78019
+  return Math.min(1, Math.exp(-7.01256 * D * D * m + 2.99587 * D * Math.sqrt(m) - 0.122119 + 0.974598 / Math.sqrt(n) + 1.67997 / n))
+}
+/** Kritieke D voor Lilliefors bij α = 0,20 (Stephens). */
+export const ksD20 = (n: number) => 0.736 / (Math.sqrt(n) - 0.01 + 0.85 / Math.sqrt(n))
+/** KS-statistiek D bij p (p < 0,1: Dallal-Wilkinson omgekeerd; 0,1–0,2: tussen de kritieke waarden; p ≥ 0,2: onder de kritieke waarde van 0,20). */
+export function ksD(p: number, n: number, onder = 0.85): number {
+  const d10 = omgekeerd((D) => ksP(D, n), 0.1, 0.01, 1)
+  if (p < 0.1) return omgekeerd((D) => ksP(D, n), p, 0.01, 1)
+  const d20 = ksD20(n)
+  if (p < 0.2) return d10 + ((p - 0.1) / 0.1) * (d20 - d10)
+  return d20 * onder
+}

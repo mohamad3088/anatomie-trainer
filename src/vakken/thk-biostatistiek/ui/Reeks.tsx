@@ -10,7 +10,7 @@ import { conceptKaartId } from '../kaarten'
 import type { Opgave } from '../types'
 import Kaart, { type Uitslag } from './Kaart'
 
-export type ReeksItem = { kaartId: string; /** in de sessie: het concept dat FSRS bijwerkt */ concept?: string }
+export type ReeksItem = { kaartId: string; /** in de sessie: het concept dat FSRS bijwerkt */ concept?: string; /** Oefenen: gekozen hoofdstukken (generatoren kiezen dan een variant daaruit) */ hoofdstukken?: number[] }
 
 /** Een antwoord loggen; met `concept` ook dat concept herplannen (FSRS per concept). */
 export async function bewaar(u: Uitslag, bron: LogRec['bron'], retentie: number, concept?: { tag: string; rating: 1 | 3 }) {
@@ -33,7 +33,7 @@ export default function Reeks({ items, bron = 'oefenen', moeilijk = false, onSto
   /** concepten die in deze sessie al herpland zijn; true = daarna ook al eens als fout teruggezet */
   const gepland = useRef(new Map<string, boolean>())
   const item = items[i]
-  const opgave: Opgave | null = useMemo(() => (item ? K.opgave(item.kaartId, { moeilijk }) : null), [item, moeilijk])
+  const opgave: Opgave | null = useMemo(() => (item ? K.opgave(item.kaartId, { moeilijk, hoofdstukken: item.hoofdstukken }) : null), [item, moeilijk])
   useEffect(() => {
     if (item && !opgave) setI((x) => x + 1)
   }, [item, opgave])

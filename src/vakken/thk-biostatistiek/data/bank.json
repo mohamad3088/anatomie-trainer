@@ -92,7 +92,7 @@
     "waarom": "Dit is wel een poot: wat zegt goed onderzoek?"
    },
    {
-    "tekst": "De aanbeveling van de fabrikant van het materiaal",
+    "tekst": "Het advies van de fabrikant",
     "juist": true
    },
    {
@@ -329,7 +329,7 @@
     "stam": "Welk kenmerk hoort bij de **traditionele** praktijk?",
     "opties": [
      {
-      "tekst": "Subjectief, weinig transparant, gevoelig voor bias",
+      "tekst": "Subjectief en gevoelig voor bias",
       "juist": true
      },
      {
@@ -625,7 +625,7 @@
       "juist": true
      },
      {
-      "tekst": "De evidentie vertalen in een behandeling",
+      "tekst": "De evidentie vertalen in een behandeling voor de patiënt",
       "waarom": "Dat is stap 5, na het beoordelen."
      }
     ],
@@ -635,7 +635,7 @@
     "stam": "Welke stap van EBD komt **net na** het identificeren van het klinische probleem?",
     "opties": [
      {
-      "tekst": "De evidentie zoeken",
+      "tekst": "Efficiënt zoeken naar de beste evidentie",
       "waarom": "Zonder scherpe vraag kan je niet efficiënt zoeken."
      },
      {
@@ -643,7 +643,7 @@
       "waarom": "Dat is stap 4."
      },
      {
-      "tekst": "Een goede, beantwoordbare vraag formuleren (PICO)",
+      "tekst": "Een PICO-vraag formuleren",
       "juist": true
      },
      {
@@ -669,7 +669,7 @@
       "waarom": "Dat is stap 1."
      },
      {
-      "tekst": "De evidentie vertalen in een behandeling en een beslissing nemen",
+      "tekst": "De evidentie toepassen",
       "juist": true
      }
     ],
@@ -853,7 +853,7 @@
       "waarom": "Deze stelling klopt: Asking = PICO."
      },
      {
-      "tekst": "Assessing betekent het kritisch beoordelen van de gevonden artikels",
+      "tekst": "Assessing is de artikels kritisch beoordelen",
       "juist": true
      },
      {
@@ -976,7 +976,7 @@
     "waarom": "Het beoordelen is al gebeurd; nu wordt de evidentie toegepast."
    },
    {
-    "tekst": "Applying: de evidentie vertalen in een behandeling",
+    "tekst": "Applying: de evidentie toepassen",
     "juist": true
    },
    {
@@ -1045,7 +1045,7 @@
       "waarom": "De studie is al gevonden."
      },
      {
-      "tekst": "Applying: de evidentie toepassen",
+      "tekst": "Applying: de evidentie toepassen in de praktijk",
       "waarom": "Ze heeft nog niets beslist."
      },
      {
@@ -1174,7 +1174,7 @@
   "stam": "Waarom spreek je bij vragen over oorzaak of prognose vaak van een **E** (exposure) in plaats van een I?",
   "opties": [
    {
-    "tekst": "Je dient niets toe, je kijkt naar een blootstelling die er al is",
+    "tekst": "Je dient niets toe: de blootstelling is er al",
     "juist": true
    },
    {
@@ -1576,7 +1576,7 @@
     "stam": "Je onderzoekt of een spoelmiddel helpt bij volwassenen met parodontitis en diepe pockets. Welke O is het best?",
     "opties": [
      {
-      "tekst": "Verandering van de pocketdiepte in millimeter na 3 maanden",
+      "tekst": "Verandering in pocketdiepte (mm) na 3 maanden",
       "juist": true
      },
      {
@@ -1663,7 +1663,7 @@
       "waarom": "Dat is de C."
      },
      {
-      "tekst": "Bij een vergelijking mag zo veel mogelijk enkel de interventie verschillen tussen I en C",
+      "tekst": "Tussen I en C verschilt best enkel de interventie",
       "juist": true
      },
      {
@@ -2373,7 +2373,7 @@
     "waarom": "Het probleem komt eerst; de PICO maakt er daarna een vraag van."
    },
    {
-    "tekst": "Stap 2: een goede, beantwoordbare vraag formuleren",
+    "tekst": "Stap 2: een beantwoordbare vraag formuleren",
     "juist": true
    },
    {
@@ -2412,7 +2412,7 @@
     "waarom": "De wens van de patiënt telt altijd mee."
    },
    {
-    "tekst": "Het domein bepaalt hoe je de PICO invult en welk onderzoeksontwerp het beste antwoord geeft",
+    "tekst": "Het bepaalt de PICO en het beste onderzoeksontwerp",
     "juist": true
    },
    {
@@ -2536,7 +2536,7 @@
     "waarom": "Het domein hangt af van de vraag, niet van de patiënt (zie de apexcasus)."
    },
    {
-    "tekst": "Dezelfde patiënt kan met een kleine wijziging in de vraag in een ander domein belanden",
+    "tekst": "Een kleine wijziging in de vraag kan het domein veranderen",
     "juist": true
    },
    {
@@ -2818,7 +2818,7 @@
       "juist": true
      },
      {
-      "tekst": "Professionele reiniging bij de tandarts",
+      "tekst": "Een professionele reiniging bij de tandarts",
       "waarom": "Dat is een heel andere interventie."
      }
     ],
@@ -3127,7 +3127,7 @@
     "stam": "Een patiënt krijgt een implantaat. Hij vraagt: 'Hoeveel kans is er dat het na tien jaar nog vastzit?' Hoe ziet de C van deze vraag eruit?",
     "opties": [
      {
-      "tekst": "Er is geen vergelijking nodig: je wil het verloop kennen",
+      "tekst": "Geen vergelijking: je wil het verloop kennen",
       "juist": true
      },
      {
@@ -3135,7 +3135,7 @@
       "waarom": "Dan vergelijk je twee behandelingen: een therapievraag."
      },
      {
-      "tekst": "Patiënten zonder implantaat",
+      "tekst": "Patiënten die geen implantaat kregen, als controlegroep",
       "waarom": "Die kunnen geen implantaatoverleving hebben; dit is geen etiologische vraag."
      },
      {
@@ -3330,6 +3330,8 @@
     "uitleg": "Onderaan staan meningen zonder systematisch onderzoek: expertopinie."
    }
   ],
+  "teControleren": true,
+  "twijfel": "Bootst oude examenvraag 2526-vb03 na. Het antwoord 'meta-analyse' boven 'systematic review' (of 'beide') is de keuze van de studenten, niet officieel (Z2 A8, H2; ook 2425-vb03 is onzeker). Zie ook h11-003.",
   "sectie": "tbs2-piramide-evidentie",
   "kop": "De piramide van evidentie"
  },
@@ -3355,7 +3357,7 @@
     "waarom": "Eén geval zegt niets over wat bij patiënten in het algemeen werkt; er is geen vergelijking."
    },
    {
-    "tekst": "Een cross-sectioneel onderzoek bij honinggebruikers",
+    "tekst": "Een cross-sectioneel onderzoek bij mensen die honing gebruiken",
     "waarom": "Een momentopname kan niet tonen of honing de genezing veroorzaakt; ze staat laag in de piramide."
    }
   ],
@@ -3410,6 +3412,8 @@
     "uitleg": "Onder de systematische reviews staat de RCT als hoogste primaire design, en ze past bij een therapievraag."
    }
   ],
+  "teControleren": true,
+  "twijfel": "Bootst oude examenvraag 2526-th02 na, waarvan het antwoord niet bevestigd is: Echte opties: systematic review / meta-analyse / expert opinion (+ 1 onbekend). 'Systematic review' is hier vervangen door 'case report' en 'cross-sectioneel' om de twijfel SR/MA te vermijden; zie klassieker hoogste-evidentie.",
   "sectie": "tbs2-piramide-evidentie",
   "kop": "De piramide van evidentie"
  },
@@ -3676,7 +3680,7 @@
       "juist": true
      },
      {
-      "tekst": "Publicatie in een tijdschrift met peer review",
+      "tekst": "Publicatie in een wetenschappelijk tijdschrift met peer review",
       "waarom": "Ook verhalende reviews worden gepubliceerd na peer review."
      }
     ],
@@ -3700,7 +3704,7 @@
     "juist": true
    },
    {
-    "tekst": "Om de resultaten statistisch te kunnen poolen",
+    "tekst": "Om de resultaten van de studies statistisch te kunnen poolen",
     "waarom": "Poolen is de stap van de meta-analyse; die hangt niet af van het aantal beoordelaars."
    },
    {
@@ -3791,7 +3795,7 @@
       "waarom": "De kwaliteitsbeoordeling blijft een vast onderdeel van de systematische review."
      },
      {
-      "tekst": "Je kan het effect van een interventie met grotere betrouwbaarheid schatten",
+      "tekst": "Een betrouwbaardere schatting van het effect",
       "juist": true
      }
     ],
@@ -6511,7 +6515,7 @@
     "waarom": "Dit is wel een kernkenmerk: de bewering kan door geen enkele waarneming weerlegd worden."
    },
    {
-    "tekst": "Publicatie na peer review in een tijdschrift",
+    "tekst": "Publicatie na peer review",
     "juist": true
    },
    {
@@ -6730,7 +6734,7 @@
       "waarom": "Meer meldingen zonder vergelijking blijven een meldingssysteem zoals VAERS: geen bewijs van oorzaak."
      },
      {
-      "tekst": "Publicatie in een tijdschrift met hoge impactfactor",
+      "tekst": "Publicatie in een wetenschappelijk tijdschrift met hoge impactfactor",
       "waarom": "De plaats van publicatie verandert niets aan het ontbreken van een vergelijking."
      },
      {
@@ -6848,7 +6852,7 @@
       "waarom": "Juist: experimenten moeten herhaald kunnen worden."
      },
      {
-      "tekst": "Wetenschap overtuigt vooral met getuigenissen van tevreden patiënten.",
+      "tekst": "Wetenschap overtuigt vooral met getuigenissen.",
       "juist": true
      },
      {
@@ -6870,7 +6874,7 @@
       "waarom": "Fout: cruciale experimenten worden wereldwijd herhaald; vermijden van toetsing is pseudowetenschap."
      },
      {
-      "tekst": "Wetenschap corrigeert zichzelf door nieuwe studies te blijven publiceren.",
+      "tekst": "Wetenschap corrigeert zichzelf met nieuwe studies.",
       "juist": true
      },
      {
@@ -7095,7 +7099,7 @@
     "waarom": "Juist: dat stond letterlijk in de feedback van de bibliotheek."
    },
    {
-    "tekst": "Je zet best een wildcard (*) achter een MeSH-term om alle varianten mee te nemen.",
+    "tekst": "Achter een MeSH-term zet je best een wildcard (*).",
     "juist": true
    },
    {
@@ -7203,7 +7207,7 @@
       "waarom": "Een zoekopdracht over een onderwerp bevat niet de auteur, tijdschrift of letterlijke titel."
      },
      {
-      "tekst": "Per sleutelbegrip alle synoniemen samen met OR, en daarna de sleutelbegrippen met AND combineren",
+      "tekst": "Synoniemen per begrip met OR, de begrippen onderling met AND",
       "juist": true
      }
     ],
@@ -7248,7 +7252,7 @@
     "stam": "Wat doen aanhalingstekens rond \"dental anxiety\" in PubMed?",
     "opties": [
      {
-      "tekst": "Ze zoeken de woorden als woordgroep (phrase searching).",
+      "tekst": "Ze zoeken de woorden als woordgroep.",
       "juist": true
      },
      {
@@ -7366,7 +7370,7 @@
       "waarom": "De afgekorte tijdschriftnaam is net de juiste vorm."
      },
      {
-      "tekst": "Een Epub-datum op de plaats van de publicatiedatum",
+      "tekst": "Een Epub-datum als publicatiedatum",
       "juist": true
      },
      {
@@ -9043,6 +9047,8 @@
     "uitleg": "Response bias: personen zijn akkoord ongeacht de inhoud, of geven sociaal wenselijke antwoorden."
    }
   ],
+  "teControleren": true,
+  "twijfel": "Bootst oude examenvraag 2324-vb04 na, waarvan het antwoord niet bevestigd is: Echte opties: informatiebias / responsbias / … / …. Omdat beide verdedigbaar zijn, is responsbias hier weggelaten; het antwoord is beredeneerd, niet bevestigd.",
   "sectie": "tbs3-soorten-bias",
   "kop": "Soorten bias"
  },
@@ -13893,6 +13899,8 @@
     "uitleg": "x̄ = 10/40 = 0,25 = 25% met sealant."
    }
   ],
+  "teControleren": true,
+  "twijfel": "Bootst oude examenvraag 2425-t12 na, waarvan het antwoord niet bevestigd is: Opties en antwoord niet gereconstrueerd; beredeneerd in Z2 E11.",
   "sectie": "tbs5-percentages-binaire-gegevens",
   "kop": "Percentages: binaire gegevens"
  },
@@ -16227,7 +16235,7 @@
       "waarom": "Het probleem is de kans op toevalstreffers bij veel toetsen."
      },
      {
-      "tekst": "Subgroepen mag je nooit analyseren.",
+      "tekst": "Subgroepen mag je in een studie nooit analyseren.",
       "waarom": "Het probleem is het selectief rapporteren zonder het aantal toetsen te vermelden."
      },
      {
@@ -16255,7 +16263,7 @@
   "stam": "Wat is volgens de les het **echte** probleem bij meervoudig toetsen?",
   "opties": [
    {
-    "tekst": "Dat er meer dan één toets wordt uitgevoerd.",
+    "tekst": "Dat er in één studie meer dan één toets wordt uitgevoerd.",
     "waarom": "Meerdere toetsen zijn niet verboden; als het aantal vermeld wordt, kan de lezer voorzichtig zijn."
    },
    {
@@ -16263,7 +16271,7 @@
     "waarom": "Het aantal toetsen verandert de steekproefgrootte niet."
    },
    {
-    "tekst": "Dat enkel de significante resultaten gerapporteerd worden.",
+    "tekst": "Dat enkel het significante gerapporteerd wordt.",
     "juist": true
    },
    {
@@ -16327,7 +16335,7 @@
     "waarom": "Dat is een type II-fout."
    },
    {
-    "tekst": "H₀ onterecht verwerpen: een effect 'vinden' dat er niet is",
+    "tekst": "H₀ onterecht verwerpen: een vals alarm",
     "juist": true
    },
    {
@@ -16388,7 +16396,7 @@
     "waarom": "Dat is een type I-fout."
    },
    {
-    "tekst": "Een te strenge correctie voor meervoudig toetsen",
+    "tekst": "Een te strenge correctie voor het meervoudig toetsen",
     "waarom": "Dat kan de kans op een type II-fout verhogen, maar is zelf geen definitie."
    },
    {
@@ -16437,7 +16445,7 @@
   "stam": "Wat is de **power** van een toets?",
   "opties": [
    {
-    "tekst": "De kans op een type II-fout: β",
+    "tekst": "De kans op een type II-fout bij deze toets: β",
     "waarom": "Power is net het complement daarvan."
    },
    {
@@ -16644,7 +16652,7 @@
   "stam": "Duid de **foute** stelling aan.",
   "opties": [
    {
-    "tekst": "De kans op een type I-fout kies je zelf, typisch 5%.",
+    "tekst": "De kans op een type I-fout kies je vooraf zelf, typisch 5%.",
     "waarom": "Juist: dat is α."
    },
    {
@@ -16713,7 +16721,7 @@
     "waarom": "Ook zonder effect krijg je zo'n steekproef één keer op 1000."
    },
    {
-    "tekst": "Er is sterke evidentie voor een effect, maar geen formeel bewijs.",
+    "tekst": "Sterke evidentie voor een effect, geen bewijs.",
     "juist": true
    }
   ],
@@ -16830,7 +16838,7 @@
       "juist": true
      },
      {
-      "tekst": "Beide behandelingen zijn equivalent.",
+      "tekst": "Beide behandelingen zijn dus equivalent aan elkaar.",
       "waarom": "Niet-significant is niet equivalent."
      }
     ],
@@ -19296,6 +19304,8 @@
     "uitleg": "Minder vrijheidsgraden → kleiner kritisch punt."
    }
   ],
+  "teControleren": true,
+  "twijfel": "Bootst oude examenvraag 2324-m05 na, waarvan het antwoord niet bevestigd is: Gereconstrueerd als 'bij toenemende xᵢ ook toenemende q'; de interpretatie q = vrijheidsgraden komt uit Z2 F8b.",
   "sectie": "tbs7-kritisch-punt-p-waarde",
   "kop": "Het kritisch punt en de p-waarde"
  },
@@ -20185,6 +20195,8 @@
   "verwar": "chi2-onafhankelijkheid",
   "oudId": "2526-t09",
   "varianten": [],
+  "teControleren": true,
+  "twijfel": "Bootst oude examenvraag 2526-t09 na, waarvan het antwoord niet bevestigd is: De reconstructie geeft geen antwoord; het antwoord komt uit Z2 F7 (beredeneerd).",
   "sectie": "tbs7-toets-of-fisher",
   "kop": "χ²-toets of Fisher?"
  },
@@ -21566,7 +21578,7 @@
     "waarom": "Het zijn 15 patiënten met elk twee metingen."
    },
    {
-    "tekst": "Hetzelfde signaal (−9,27), maar de gepaarde toets heeft ongeveer de helft van de ruis.",
+    "tekst": "Zelfde signaal, maar gepaard ongeveer de helft van de ruis.",
     "juist": true
    }
   ],
@@ -21817,7 +21829,7 @@
     "waarom": "Ook bij normale gegevens volgt t een t-verdeling."
    },
    {
-    "tekst": "Omdat s niet gekend is en ook geschat wordt: dat geeft extra onzekerheid in de noemer.",
+    "tekst": "Omdat ook de standaarddeviatie geschat wordt.",
     "juist": true
    }
   ],
@@ -21842,7 +21854,7 @@
       "waarom": "Juist."
      },
      {
-      "tekst": "Bij grote n komt ze dicht bij de standaardnormale.",
+      "tekst": "Bij grote n komt ze heel dicht bij de standaardnormale verdeling.",
       "waarom": "Juist."
      }
     ],
@@ -21913,7 +21925,7 @@
       "waarom": "Net niet: het verschil is daar groot."
      },
      {
-      "tekst": "Bij zeer kleine steekproeven duurt het veel langer voor je significantie hebt.",
+      "tekst": "Kleine steekproeven halen veel moeilijker significantie.",
       "juist": true
      },
      {
@@ -22343,7 +22355,7 @@
   "stam": "Wat betekent 'efficiënter' wanneer de gepaarde toets efficiënter is dan de ongepaarde?",
   "opties": [
    {
-    "tekst": "Een groter geschat verschil",
+    "tekst": "Een groter geschat verschil tussen de behandelingen",
     "waarom": "Het signaal blijft gelijk (18,93 in beide)."
    },
    {
@@ -22622,11 +22634,11 @@
       "waarom": "Ze bepaalt de variantie van som en verschil."
      },
      {
-      "tekst": "Altijd slecht",
+      "tekst": "Altijd slecht, voor een gemiddelde én voor een verschil",
       "waarom": "Voor een verschil (gepaarde toets) wint je precisie."
      },
      {
-      "tekst": "Slecht voor een gemiddelde of som, goed voor een verschil",
+      "tekst": "Slecht voor gemiddelde of som, goed voor verschil",
       "juist": true
      },
      {
@@ -22676,7 +22688,7 @@
     "stam": "Je gegevens zijn **niet** gepaard (twee verschillende groepen). Welke t-toets kan?",
     "opties": [
      {
-      "tekst": "Beide",
+      "tekst": "Beide: zowel de gepaarde als de ongepaarde",
       "waarom": "Een gepaarde toets vraagt paren."
      },
      {
@@ -22708,7 +22720,7 @@
   "stam": "Wat zijn de aannames van de **ongepaarde** t-toets?",
   "opties": [
    {
-    "tekst": "Verwachte aantallen van minstens 5",
+    "tekst": "Verwachte aantallen van minstens 5 in elke cel van de tabel",
     "waarom": "Dat is een voorwaarde van de χ²-toets."
    },
    {
@@ -22759,7 +22771,7 @@
       "waarom": "Hij veronderstelt normaliteit van de verschillen."
      },
      {
-      "tekst": "Omdat de gepaarde toets meer patiënten vraagt.",
+      "tekst": "Omdat de gepaarde toets meer patiënten vraagt dan de ongepaarde.",
       "waarom": "Hij vraagt er net minder."
      },
      {
@@ -22904,7 +22916,7 @@
       "waarom": "Dat is H₀ van de t-toets."
      },
      {
-      "tekst": "De gegevens zijn normaal verdeeld.",
+      "tekst": "De gegevens zijn in beide groepen normaal verdeeld.",
       "waarom": "Dat is Shapiro-Wilk."
      }
     ],
@@ -22958,7 +22970,7 @@
       "waarom": "Shapiro-Wilk zegt niets over het effect."
      },
      {
-      "tekst": "De verschillen zijn normaal verdeeld.",
+      "tekst": "De verschillen zijn normaal verdeeld, want de p-waarde is klein.",
       "waarom": "Een significante Shapiro-Wilk wijst op afwijking van normaliteit."
      },
      {
@@ -22982,7 +22994,7 @@
   "stam": "Captopril systolisch: gepaard SE = 2,33, ongepaard SE = 7,41, geschat verschil telkens 18,93. Welke uitspraak is juist?",
   "opties": [
    {
-    "tekst": "De gepaarde toets schat een groter verschil.",
+    "tekst": "De gepaarde toets schat hier een groter verschil.",
     "waarom": "Beide schatten 18,93."
    },
    {
@@ -23098,7 +23110,7 @@
   "stam": "Een gepaarde t-toets is eigenlijk…",
   "opties": [
    {
-    "tekst": "een ongepaarde toets met twee keer zoveel patiënten.",
+    "tekst": "een ongepaarde toets, maar dan met twee keer zoveel patiënten.",
     "waarom": "Hij werkt met één reeks verschillen."
    },
    {
@@ -23169,7 +23181,7 @@
       "waarom": "Dat is een ander type paren."
      },
      {
-      "tekst": "Of beide kanten evenveel tanden hebben",
+      "tekst": "Of beide kanten van de mond evenveel tanden hebben",
       "waarom": "Dat is niet het klinische punt dat de les maakt."
      }
     ],
@@ -23201,7 +23213,7 @@
     "waarom": "Hij gebruikt alle 30 metingen."
    },
    {
-    "tekst": "Hij schat een kleiner verschil.",
+    "tekst": "Hij schat een kleiner verschil tussen beide behandelingen.",
     "waarom": "Het geschatte verschil is hetzelfde."
    }
   ],
@@ -23258,7 +23270,7 @@
   "stam": "Duid de **foute** stelling aan over de gepaarde t-toets.",
   "opties": [
    {
-    "tekst": "Hij kan gebruikt worden om de BMI van mannen en vrouwen te vergelijken.",
+    "tekst": "Hij kan de BMI van mannen en vrouwen vergelijken.",
     "juist": true
    },
    {
@@ -23320,7 +23332,7 @@
     "juist": true
    },
    {
-    "tekst": "Het blijft 1,96.",
+    "tekst": "Het blijft altijd gelijk aan 1,96.",
     "waarom": "Bij kleine n is het duidelijk groter."
    },
    {
@@ -23378,11 +23390,11 @@
     "waarom": "Voor- en nameting: gepaard."
    },
    {
-    "tekst": "Verschilt de kans op cariës tussen twee onafhankelijke groepen?",
+    "tekst": "Verschilt de kans op cariës tussen twee onafhankelijke groepen patiënten?",
     "waarom": "Een kans (binair) toets je met een kruistabel."
    },
    {
-    "tekst": "Verschilt de gemiddelde speekselflow tussen patiënten met en zonder diabetes?",
+    "tekst": "Verschilt de gemiddelde speekselflow tussen diabetici en niet-diabetici?",
     "juist": true
    },
    {
@@ -23475,7 +23487,7 @@
     "waarom": "Dat hoort bij χ²."
    },
    {
-    "tekst": "Eén vrijheidsgraad wordt gebruikt om het gemiddelde te schatten.",
+    "tekst": "Het gemiddelde schatten kost één vrijheidsgraad.",
     "juist": true
    },
    {
@@ -23562,7 +23574,7 @@
     "waarom": "4,303 hoort bij 2 df."
    },
    {
-    "tekst": "Geen besluit zonder exact kritisch punt",
+    "tekst": "Geen besluit mogelijk zonder het exacte kritisch punt bij 28 df",
     "waarom": "Het kritisch punt ligt zeker onder 2,06."
    },
    {
@@ -23637,7 +23649,7 @@
   "stam": "Gepaarde output systolisch: gemiddeld verschil 18,93, 95%-BI [13,93; 23,93]. Ongepaarde output: 95%-BI [3,76; 34,11]. Welke uitspraak is juist?",
   "opties": [
    {
-    "tekst": "De BI's hebben een ander centrum.",
+    "tekst": "De twee BI's hebben elk een ander centrum.",
     "waarom": "Beide rond 18,93."
    },
    {
@@ -23684,7 +23696,7 @@
     "juist": true
    },
    {
-    "tekst": "Door te kijken of de p-waarde van de t-toets klein is",
+    "tekst": "Door na te gaan of de p-waarde van de t-toets zelf klein is",
     "waarom": "De uitkomst van de toets zegt niets over zijn aannames."
    }
   ],
@@ -23738,7 +23750,7 @@
     "juist": true
    },
    {
-    "tekst": "De hoogste waarden verwijderen",
+    "tekst": "De hoogste waarden verwijderen uit de gegevens",
     "waarom": "Dat is geen aanbevolen aanpak."
    },
    {
@@ -23772,7 +23784,7 @@
     "waarom": "Enkel als de gegevens gepaard zijn, en ook dan niet verplicht."
    },
    {
-    "tekst": "Het hangt af van het design: zijn de metingen afkomstig van dezelfde of gekoppelde eenheden?",
+    "tekst": "Het hangt af van het design: dezelfde of gekoppelde eenheden?",
     "juist": true
    },
    {
@@ -23833,7 +23845,7 @@
     "juist": true
    },
    {
-    "tekst": "Er waren minder patiënten bij de nameting",
+    "tekst": "Er waren minder patiënten aanwezig bij de nameting",
     "waarom": "Er zijn telkens 15 patiënten."
    }
   ],
@@ -23946,11 +23958,11 @@
   "stam": "Een t-toets is een **parametrische** toets. Wat betekent dat hier?",
   "opties": [
    {
-    "tekst": "Hij veronderstelt een normale verdeling met onbekende parameters (μ, σ²).",
+    "tekst": "Hij veronderstelt een normale verdeling.",
     "juist": true
    },
    {
-    "tekst": "Hij is geldig wat de verdeling ook is.",
+    "tekst": "Hij is geldig, wat de verdeling van de gegevens ook is.",
     "waarom": "Dat geldt voor niet-parametrische toetsen."
    },
    {
@@ -24066,7 +24078,7 @@
     "waarom": "Gelijke groepsgroottes zijn geen vereiste."
    },
    {
-    "tekst": "Ja: er bestaan uitbreidingen voor verschillende groepsgroottes.",
+    "tekst": "Ja, er bestaan uitbreidingen daarvoor.",
     "juist": true
    },
    {
@@ -24236,7 +24248,7 @@
     "stam": "Duid de **foute** stelling aan over Levene en Shapiro-Wilk.",
     "opties": [
      {
-      "tekst": "Een significante Shapiro-Wilk wijst op afwijking van normaliteit.",
+      "tekst": "Een significante Shapiro-Wilk wijst op een afwijking van de normaliteit.",
       "waarom": "Juist."
      },
      {
@@ -28094,6 +28106,8 @@
     "uitleg": "Post hoc: paarsgewijze vergelijkingen mét correctie voor meervoudig toetsen."
    }
   ],
+  "teControleren": true,
+  "twijfel": "Bootst oude examenvraag 2324-x07 na, waarvan het antwoord niet bevestigd is: Antwoord niet gereconstrueerd; beredeneerd in Z2 G12 in de veronderstelling dat enkel een F-toets gegeven was. Kan ook een werkzittingsvraag geweest zijn.",
   "sectie": "tbs10-f-toets",
   "kop": "De F-toets"
  },
@@ -31238,6 +31252,8 @@
   ],
   "oudId": "2324-x06",
   "varianten": [],
+  "teControleren": true,
+  "twijfel": "Bootst oude examenvraag 2324-x06 na, waarvan het antwoord niet bevestigd is: De tweede helft van de opties is afgekapt ('hoge …'); aangenomen dat het om bias gaat. Het kan ook om nauwkeurigheid gaan.",
   "sectie": "tbs11-bias-tegenover-imprecisie-roos",
   "kop": "Bias tegenover imprecisie: de roos"
  },
@@ -34071,6 +34087,8 @@
   "verwar": "selectiebias",
   "oudId": "2324-vb04",
   "varianten": [],
+  "teControleren": true,
+  "twijfel": "Bootst oude examenvraag 2324-vb04 na, waarvan het antwoord niet bevestigd is: Echte opties: informatiebias / responsbias / … / …. Omdat beide verdedigbaar zijn, is responsbias hier weggelaten; het antwoord is beredeneerd, niet bevestigd.",
   "sectie": "tbs11-4-blindering",
   "kop": "4. Blindering"
  },
@@ -34369,6 +34387,8 @@
     "uitleg": "De vragenlijst is de indextest; het volledige onderzoek is de referentiestandaard."
    }
   ],
+  "teControleren": true,
+  "twijfel": "Bootst oude examenvraag 2425-vb02 na, waarvan het antwoord niet bevestigd is: Het echte abstract is niet gereconstrueerd; uitgewerkt met het voorbeeld uit de les (verkeersdrempels).",
   "sectie": "tbs12-academisch-voorbeeld-pijn-over",
   "kop": "Het academisch voorbeeld: pijn over verkeersdrempels"
  },
@@ -34484,7 +34504,7 @@
     "juist": true
    },
    {
-    "tekst": "Iedereen krijgt de referentiestandaard",
+    "tekst": "Iedereen krijgt ook de referentiestandaard",
     "waarom": "Klopt."
    },
    {
@@ -34760,7 +34780,7 @@
     "juist": true
    },
    {
-    "tekst": "Partiële verificatie; de PCR enkel bij positieve sneltesten doen",
+    "tekst": "Partiële verificatie; de PCR enkel bij de positieve sneltesten doen",
     "waarom": "Dat zou een extra bias toevoegen."
    },
    {
@@ -34895,7 +34915,7 @@
     "waarom": "Klopt: zware cases tegenover gezonde vrijwilligers."
    },
    {
-    "tekst": "De grijze zone van patiënten met milde of twijfelachtige parodontitis ontbreekt.",
+    "tekst": "De grijze zone van patiënten met milde of twijfelachtige parodontitis ontbreekt hier.",
     "waarom": "Klopt: net het moeilijkste deel van het spectrum."
    },
    {
@@ -34933,7 +34953,7 @@
     "waarom": "Klopt: bij de testnegatieven is nooit nagegaan of ze ziek waren."
    },
    {
-    "tekst": "Dit is een vorm van partial reference standard bias (verificatiebias).",
+    "tekst": "Dit is een vorm van partial reference standard bias, ook verificatiebias genoemd.",
     "waarom": "Klopt."
    },
    {
@@ -39381,22 +39401,22 @@
   "vaardigheid": "aflezen",
   "vorm": "mc",
   "taal": "nl",
-  "stam": "Glazuurhardheid (VHN) na 2 weken bij 15 tanden behandeld met fluoridegel en 15 met placebogel. Verschilt de gemiddelde hardheid?\n\n**Group Statistics (Hardheid)**\n\n| Gel | N | Mean | Std. Deviation | Std. Error Mean |\n|---|---|---|---|---|\n| Fluoride | 15 | 312,0 | 18,0 | 4,648 |\n| Placebo | 15 | 295,0 | 20,0 | 5,164 |\n\n**Independent Samples Test (Hardheid)**\n\n|  | Levene F | Levene Sig. | t | df | Sig. (2-tailed) | Mean Difference | Std. Error Difference | 95% CI Lower | 95% CI Upper |\n|---|---|---|---|---|---|---|---|---|---|\n| Equal variances assumed | 0,350 | 0,559 | 2,447 | 28 | 0,021 | 17,0 | 6,947 | 2,8 | 31,2 |\n| Equal variances not assumed |  |  | 2,447 | 27,695 | 0,021 | 17,0 | 6,947 | 2,8 | 31,2 |\n\nHoeveel personen zitten in de analyse, en hoeveel vrijheidsgraden heeft de t-toets met gelijke varianties?",
+  "stam": "Glazuurhardheid (VHN) na 2 weken bij 15 tanden behandeld met fluoridegel en 15 met placebogel. Verschilt de gemiddelde hardheid?\n\n**Group Statistics (Hardheid)**\n\n| Gel | N | Mean | Std. Deviation | Std. Error Mean |\n|---|---|---|---|---|\n| Fluoride | 15 | 312,0 | 18,0 | 4,648 |\n| Placebo | 15 | 295,0 | 20,0 | 5,164 |\n\n**Independent Samples Test (Hardheid)**\n\n|  | Levene F | Levene Sig. | t | df | Sig. (2-tailed) | Mean Difference | Std. Error Difference | 95% CI Lower | 95% CI Upper |\n|---|---|---|---|---|---|---|---|---|---|\n| Equal variances assumed | 0,350 | 0,559 | 2,447 | 28 | 0,021 | 17,0 | 6,947 | 2,8 | 31,2 |\n| Equal variances not assumed |  |  | 2,447 | 27,695 | 0,021 | 17,0 | 6,947 | 2,8 | 31,2 |\n\nHoeveel tanden zitten in de analyse, en hoeveel vrijheidsgraden heeft de t-toets met gelijke varianties?",
   "opties": [
    {
-    "tekst": "30 personen; 29 vrijheidsgraden",
+    "tekst": "30 tanden; 29 vrijheidsgraden",
     "waarom": "Bij de ongepaarde t-toets schat je twee gemiddelden: N − 2."
    },
    {
-    "tekst": "28 personen; 28 vrijheidsgraden",
-    "waarom": "Het aantal personen is n₁ + n₂ = 30."
+    "tekst": "28 tanden; 28 vrijheidsgraden",
+    "waarom": "Het aantal tanden is n₁ + n₂ = 30."
    },
    {
-    "tekst": "30 personen; 28 vrijheidsgraden",
+    "tekst": "30 tanden; 28 vrijheidsgraden",
     "juist": true
    },
    {
-    "tekst": "30 personen; 27,7 vrijheidsgraden",
+    "tekst": "30 tanden; 27,7 vrijheidsgraden",
     "waarom": "Die aangepaste df hoort bij de rij zonder gelijke varianties (Welch)."
    }
   ],
@@ -41167,6 +41187,8 @@
     "uitleg": "Lees per paar de Sig. (Bonferroni-gecorrigeerd) en kijk of het 95%-BI 0 bevat: A–B p = 1,000; A–C p = 0,033; A–D p = 1,000; B–C p = 0,146; B–D p = 1,000; C–D p = 0,056."
    }
   ],
+  "teControleren": true,
+  "twijfel": "Bootst oude examenvraag 2324-x07 na, waarvan het antwoord niet bevestigd is: Antwoord niet gereconstrueerd; beredeneerd in Z2 G12 in de veronderstelling dat enkel een F-toets gegeven was. Kan ook een werkzittingsvraag geweest zijn.",
   "sectie": "tbs13-1-weg-anova",
   "kop": "1-weg-ANOVA"
  },
