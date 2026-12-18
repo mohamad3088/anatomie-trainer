@@ -8,7 +8,9 @@ import { useApp } from '../../../state'
 import { conceptNaam } from '../bank'
 import { SPEC_BY_ID, conceptKaart, type Item } from '../kaarten'
 import { maakOpgave } from '../opgaven'
+import { maakVorm } from '../vormen'
 import { InvulKaart, OmgekeerdKaart, StellingKaart, type FiUitslag } from './Kaarten'
+import { VormKaart } from './Vormen'
 
 /** Een antwoord bewaren: altijd een log (soort = de vorm); met `plan` (sessie) ook het concept herplannen. */
 export async function bewaar(u: FiUitslag, bron: 'sessie' | 'oefenen' | 'leren', retentie: number, plan?: { concept: string }) {
@@ -30,7 +32,7 @@ export function FiloReeks({ items, onKlaar }: { items: Item[]; onKlaar?: (r: { j
   const [i, setI] = useState(0)
   const [stand, setStand] = useState({ juist: 0, bijna: 0, fout: 0 })
   const [laatste, setLaatste] = useState<FiUitslag | null>(null)
-  const opgave = useMemo(() => (items[i] ? maakOpgave(items[i], mulberry32(seed + i * 7919)) : null), [items, i, seed])
+  const opgave = useMemo(() => (items[i] ? (maakVorm(items[i], mulberry32(seed + i * 7919)) ?? maakOpgave(items[i], mulberry32(seed + i * 7919))) : null), [items, i, seed])
 
   if (i >= items.length || !opgave) {
     return (
@@ -56,6 +58,7 @@ export function FiloReeks({ items, onKlaar }: { items: Item[]; onKlaar?: (r: { j
       {laatste && <p className="text-xs text-slate-500 dark:text-slate-400">Concepten: {laatste.tags.map(conceptNaam).join(', ')}</p>}
       {opgave.soort === 'invul' && <InvulKaart key={sleutel} opgave={opgave} onAntwoord={antwoord} onVolgende={volgende} />}
       {opgave.soort === 'omgekeerd' && <OmgekeerdKaart key={sleutel} opgave={opgave} onAntwoord={antwoord} onVolgende={volgende} />}
+      {(opgave.soort === 'keuze' || opgave.soort === 'koppel' || opgave.soort === 'volgorde') && <VormKaart key={sleutel} opgave={opgave} onAntwoord={antwoord} onVolgende={volgende} />}
       {opgave.soort === 'stelling' && <StellingKaart key={sleutel} opgave={opgave.stelling} kaartId={opgave.kaartId} label={opgave.label} onAntwoord={antwoord} onVolgende={volgende} />}
     </SessieKader>
   )

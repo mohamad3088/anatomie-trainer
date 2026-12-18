@@ -1,7 +1,7 @@
 // Vrij oefenen: kies hoofdstukken (FI0–FI11), dan vorm, concept, alleen fouten of het voorbeeldexamen.
 // Query: ?familie=<id> (vanuit Verwarbare families), ?concept=<tag> (vanuit Wie zegt wat), ?examen=1.
 import { useEffect, useMemo, useState } from 'react'
-import { useSearchParams } from 'react-router-dom'
+import { Link, useNavigate, useSearchParams } from 'react-router-dom'
 import Icoon from '../../../components/Icoon'
 import { AantalVeld, OefenStart, OnderwerpKiezer, StopKnop } from '../../../components/Oefen'
 import { PaginaTitel, Stap, StapKop } from '../../../components/Pagina'
@@ -9,9 +9,11 @@ import { db } from '../../../lib/db'
 import { shuffle } from '../../../lib/questions'
 import { CONCEPTEN, FAMILIE_BY_ID, conceptNaam, tagsVanFamilie, zittingNaam } from '../bank'
 import { HOOFDSTUKKEN, kort } from '../inhoud'
-import { ITEMS, VORMEN, VORM_LABEL, type Item, type Vorm } from '../kaarten'
+import { HERHAALBAAR, ITEMS, VORMEN, VORM_LABEL, type Item, type Vorm } from '../kaarten'
 import { FiloReeks } from '../ui/Reeks'
 
+/** de vormen van fase 3b loggen hun vorm als `soort` */
+const FASE3B = new Set(['trainer', 'argument', 'experiment', 'toepassing'])
 const n = (t: string) => t.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase()
 
 /** Items waarvan het laatste antwoord niet (volledig) juist was, per `kaartId|vorm`. */
@@ -21,7 +23,7 @@ function useFouten(): Set<string> {
     let weg = false
     void db.logs.where('kaartId').startsWith('fi:').toArray().then((logs) => {
       const laatste = new Map<string, number>()
-      for (const l of logs.sort((a, b) => a.ts - b.ts)) laatste.set(`${l.kaartId}|${l.soort === 'invul' || l.soort === 'omgekeerd' ? l.soort : l.kaartId.startsWith('fi:gen:') ? 'gen' : 'stelling'}`, l.punten)
+      for (const l of logs.sort((a, b) => a.ts - b.ts)) laatste.set(`${l.kaartId}|${l.soort === 'invul' || l.soort === 'omgekeerd' || FASE3B.has(l.soort) ? l.soort : l.kaartId.startsWith('fi:gen:') ? 'gen' : l.kaartId.startsWith('fi:ess:') ? 'essay' : 'stelling'}`, l.punten)
       if (!weg) setSet(new Set([...laatste].filter(([, p]) => p < 1).map(([k]) => k)))
     })
     return () => {
@@ -51,6 +53,7 @@ export default function FiloOefenen() {
   const [aantal, setAantal] = useState(15)
   const [reeks, setReeks] = useState<{ items: Item[]; nr: number } | null>(null)
   const fouten = useFouten()
+  const navigate = useNavigate()
 
   const famTags = useMemo(() => (familie ? tagsVanFamilie(familie) : null), [familie])
   const basis = useMemo(
@@ -74,14 +77,22 @@ export default function FiloOefenen() {
     return [...CONCEPTEN.values()].filter((c) => n(c.naam).includes(q) && ITEMS.some((it) => it.tags.includes(c.tag))).slice(0, 8)
   }, [zoek])
 
+  // essays lopen niet in een reeks: die opent de essaytrainer
+  const essays = pool.filter((s) => s.vorm === 'essay')
+  const reeksPool = pool.filter((s) => s.vorm !== 'essay')
+  const openEssay = () => navigate(`/filo/essays/${essays[Math.floor(Math.random() * essays.length)].kaartId.slice('fi:ess:'.length)}`)
   const start = () => {
-    const vast = shuffle(pool.filter((s) => s.vorm !== 'gen'))
-    const gen = pool.filter((s) => s.vorm === 'gen')
+    if (!reeksPool.length) {
+      if (essays.length) openEssay()
+      return
+    }
+    const vast = shuffle(reeksPool.filter((s) => !HERHAALBAAR.has(s.vorm)))
+    const gen = reeksPool.filter((s) => HERHAALBAAR.has(s.vorm))
     const lijst: Item[] = []
     let a = 0
     while (lijst.length < aantal && (vast.length || gen.length)) {
-      // de generator mag vaker terugkomen (telkens een andere stelling)
-      if (gen.length && (!vast.length || a >= vast.length || Math.random() < gen.length / pool.length + 0.1)) lijst.push(gen[Math.floor(Math.random() * gen.length)])
+      // generatoren en trainers mogen vaker terugkomen (telkens een andere opgave)
+      if (gen.length && (!vast.length || a >= vast.length || Math.random() < gen.length / reeksPool.length + 0.1)) lijst.push(gen[Math.floor(Math.random() * gen.length)])
       else lijst.push(vast[a++])
       if (a >= vast.length && !gen.length) break
     }
@@ -162,9 +173,17 @@ export default function FiloOefenen() {
           )}
         </div>
         <label className="flex items-center gap-2 text-sm"><input type="checkbox" checked={alleenFouten} onChange={(e) => setAlleenFouten(e.target.checked)} />Alleen vragen die ik de laatste keer fout had</label>
-        <label className="flex items-center gap-2 text-sm"><input type="checkbox" checked={examen} onChange={(e) => setExamen(e.target.checked)} />Alleen het voorbeeldexamen ({zittingNaam('vb2026')}: invulvragen en stellingen)</label>
+        <label className="flex items-center gap-2 text-sm"><input type="checkbox" checked={examen} onChange={(e) => setExamen(e.target.checked)} />Alleen het voorbeeldexamen ({zittingNaam('vb2026')}: invulvragen, stellingen en essays)</label>
       </div>
-      <OefenStart aantal={pool.length} tekst="vragen in deze keuze" onStart={start} links={<AantalVeld waarde={aantal} zet={setAantal} max={100} />}>
+      {essays.length > 0 && (
+        <div className="card flex flex-wrap items-center gap-3 !p-4 text-sm">
+          <Icoon naam="PenLine" size={18} className="text-teal-600" />
+          <span className="min-w-0 flex-1"><b>{essays.length} essayvragen</b> in deze keuze. Die oefen je in de essaytrainer (blurten, skelet, opbouw, schrijven){reeksPool.length ? ', niet in de reeks hieronder' : ''}.</span>
+          <button className="btn" onClick={openEssay}>Open een essay</button>
+          <Link className="text-sm underline" to="/filo/essays">Alle essays</Link>
+        </div>
+      )}
+      <OefenStart aantal={reeksPool.length || essays.length} tekst="vragen in deze keuze" onStart={start} links={<AantalVeld waarde={aantal} zet={setAantal} max={100} />}>
         <Icoon naam="Info" size={14} className="mr-1 inline-block align-[-0.15em]" />
         Invulvragen: een spelfout heet hier "bijna" (half punt), maar is op het examen 0. Stellingen: alleen een punt als het oordeel én de reden kloppen. Oefenen telt mee in het rapport, niet in je herhaalschema.
       </OefenStart>

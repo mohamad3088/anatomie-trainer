@@ -6,6 +6,9 @@
 // Fase 2: 4. de vragenbank (src/vakken/filosofie/bank): elke bron is een kop in de samenvatting, elk lijstbegrip heeft
 //            een invulkaart, concepttags en families bestaan, invulzinnen hebben één gat, stellingen en essays kloppen,
 //            minima per hoofdstuk. (De volledige Zod-validatie en de generatortests staan in filosofie.test.ts.)
+// Fase 3b: 5. elke bron "H<n> › kop" in de logische trainers (src/vakken/filosofie/gen/trainers/*.ts) bestaat;
+//         6. argumenten: valtWeg binnen de premissen, volgorde zonder dubbele stappen; experimenten: 3 afleiders,
+//            verschillend van wilAantonen; toepassing: precies één juiste optie, opties verschillend.
 /* global process */
 import fs from 'node:fs'
 import path from 'node:path'
@@ -97,6 +100,30 @@ const beg = new Set(begrippen.map((b) => b.id))
 if (beg.size !== begrippen.length) bfout.push('dubbele begrip-id')
 const nStel = FI.reduce((a, f) => a + f.stellingen.length, 0)
 console.log(`filo: bank ${begrippen.length} begrippen, ${nStel} stellingen, ${FI.reduce((a, f) => a + f.essays.length, 0)} essays, ${FI.reduce((a, f) => a + f.uitspraken.length, 0)} uitspraken, ${denkers.length} denkers, ${families.length} families`)
+// ---------------------------------------------------------------- 5–6. fase 3b
+const trDir = path.join(root, 'src/vakken/filosofie/gen/trainers')
+let nTr = 0
+for (const f of fs.readdirSync(trDir).filter((x) => x.endsWith('.ts') && !x.endsWith('.test.ts'))) {
+  const src = fs.readFileSync(path.join(trDir, f), 'utf8')
+  for (const m of src.matchAll(/'(H\d+ › [^']+)'/g)) {
+    nTr++
+    if (!bronOk(m[1])) bfout.push(`trainer ${f}: bron bestaat niet «${m[1]}»`)
+  }
+}
+const argumenten = leesJson('argumenten.json')
+for (const a of argumenten) {
+  for (const t of a.tegen) if (t.valtWeg !== null && t.valtWeg >= a.premissen.length) bfout.push(`${a.id}: valtWeg ${t.valtWeg} buiten de premissen`)
+  if (new Set(a.volgorde).size !== a.volgorde.length) bfout.push(`${a.id}: dubbele stap in volgorde`)
+}
+for (const e of leesJson('experimenten.json')) {
+  const n = (t) => t.toLowerCase().replace(/\s+/g, ' ').trim()
+  if (e.afleidersAantonen.length < 3 || e.afleidersAantonen.some((x) => n(x.tekst) === n(e.wilAantonen))) bfout.push(`${e.id}: afleidersAantonen`)
+}
+for (const t of leesJson('toepassing.json')) {
+  if (t.opties.filter((o) => o.juist).length !== 1) bfout.push(`${t.id}: niet precies één juiste optie`)
+  if (new Set(t.opties.map((o) => o.tekst.toLowerCase())).size !== t.opties.length) bfout.push(`${t.id}: dubbele optie`)
+}
+console.log(`filo: fase 3b ${nTr} trainerbronnen, ${argumenten.length} argumenten (koppelen/volgorde), experimenten en toepassingen nagekeken`)
 fouten.push(...bfout)
 if (fouten.length) {
   console.error('filo: ' + fouten.join('\nfilo: '))

@@ -185,7 +185,7 @@ describe('filosofie: kaarten en opgaven', () => {
   it('kaart-id’s hebben de vaste vorm en zijn uniek; FSRS alleen op fi:concept', () => {
     expect(SPEC_BY_ID.size).toBe(ALLE_SPECS.length)
     for (const s of ALLE_SPECS) {
-      expect(s.id).toMatch(/^fi:(beg|stel|ess|gen|ex|arg|exp|concept):[a-z0-9-]+$/)
+      expect(s.id).toMatch(/^fi:(beg|stel|ess|gen|ex|arg|exp|tp|concept):[a-z0-9-]+$/)
       expect(s.fsrs).toBe(s.kaart === 'concept')
     }
     expect(SPEC_BY_ID.has('fi:beg:falsifieerbaarheid')).toBe(true)
@@ -196,6 +196,8 @@ describe('filosofie: kaarten en opgaven', () => {
 
   it('elk item geeft een opgave; invul heeft één gat', () => {
     for (const it of ITEMS) {
+      if (it.vorm === 'essay') continue // essays: eigen trainer (essay.test.ts)
+      if (['trainer', 'argument', 'experiment', 'toepassing'].includes(it.vorm)) continue // fase 3b: vormen.ts (gen/trainers/trainers.test.ts)
       const o = maakOpgave(it, mulberry32(7))
       expect(o, it.sleutel).not.toBeNull()
       if (o?.soort === 'invul') expect(o.tekst.split('___').length, it.sleutel).toBe(2)

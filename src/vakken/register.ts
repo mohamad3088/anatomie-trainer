@@ -386,6 +386,10 @@ export const VAKKEN: VakInfo[] = [
       { to: "/filo/denkers", label: "Wie zegt wat", icon: "Users", groep: "leren" },
       { to: "/filo/families", label: "Families", icon: "Network", groep: "leren" },
       oefenen("/filo/oefenen"),
+      { to: "/filo/trainers", label: "Trainers", icon: "Calculator", groep: "oefenen" },
+      { to: "/filo/argumenten", label: "Argumenten", icon: "Puzzle", groep: "oefenen" },
+      { to: "/filo/experimenten", label: "Gedachte-experimenten", icon: "FlaskConical", groep: "oefenen" },
+      { to: "/filo/essays", label: "Essays", icon: "PenLine", groep: "oefenen" },
     ],
   },
   {
