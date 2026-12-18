@@ -248,13 +248,14 @@ export const VAKKEN: VakInfo[] = [
   },
   {
     // Tandheelkunde, 1e bachelor: staat volledig los van de geneeskundevakken (eigen map, eigen kaart-id's "tbs:", kv "thkbs:*")
-    id: "thk-biostatistiek", naam: "Biostatistiek", kort: "Biostat", icon: "Sigma", basis: "/thk/biostat", sessie: "/thk/biostat", opleiding: "tandheelkunde", jaar: "1e bachelor",
+    id: "thk-biostatistiek", naam: "Biostatistiek", kort: "Biostat", icon: "Sigma", basis: "/thk/biostat", sessie: "/thk/biostat/sessie", opleiding: "tandheelkunde", jaar: "1e bachelor",
     uitleg: "Evidence-based tandheelkunde, statistiek en SPSS-uitvoer",
     paginas: [
       start("/thk/biostat"),
       lezen("/thk/biostat"), groteLijn("/thk/biostat"),
-      // later (fase 3–4), pas registreren als de pagina bestaat:
-      // oefenen("/thk/biostat/oefenen"),
+      oefenen("/thk/biostat/oefenen"),
+      { to: "/thk/biostat/oefenen?klassieker=1", label: "Klassiekers", icon: "Star", groep: "oefenen", alleenStart: true },
+      // later (fase 3b–4), pas registreren als de pagina bestaat:
       // { to: "/thk/biostat/keuzeboom", label: "Keuzeboom", icon: "GitFork", groep: "oefenen" },
       // { to: "/thk/biostat/uitvoer", label: "SPSS-uitvoer", icon: "Table2", groep: "oefenen" },
       // examen("/thk/biostat/examen"),
