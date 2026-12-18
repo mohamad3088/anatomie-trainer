@@ -1,0 +1,3306 @@
+[
+ {
+  "id": "2526-vb01",
+  "jaar": "2025-2026",
+  "zitting": "jan",
+  "blok": "verbakel",
+  "nr": 1,
+  "hoofdstuk": 11,
+  "vaardigheid": "herkennen",
+  "vorm": "mc",
+  "type": "design-abstract",
+  "stam": "Je leest een (Engelstalige) tekst waarin de auteurs Medline, Embase en de Cochrane Library systematisch doorzochten, studies selecteerden met vooraf vastgelegde in- en exclusiecriteria, het risico op bias van elke studie beoordeelden en de resultaten samenvoegden tot één gepoolde schatting. Welk soort onderzoek is dit?",
+  "opties": [
+   {
+    "tekst": "Systematic review en meta-analyse",
+    "juist": true
+   },
+   {
+    "tekst": "Gerandomiseerde gecontroleerde studie (RCT)",
+    "waarom": "Bij een RCT worden deelnemers zelf gerandomiseerd naar interventie of controle; hier worden bestaande studies verzameld."
+   },
+   {
+    "tekst": "Cohortonderzoek",
+    "waarom": "Een cohort volgt blootgestelde en niet-blootgestelde personen in de tijd; er worden geen studies gepoold."
+   },
+   {
+    "tekst": "Patiënt-controleonderzoek (case-control)",
+    "waarom": "Een case-control vertrekt van zieken en gezonden en kijkt terug naar de blootstelling; geen systematische zoektocht in databanken."
+   }
+  ],
+  "uitleg": "Herkenningspunten van een systematic review: systematische zoektocht in databanken, in- en exclusiecriteria voor studies, beoordeling van risico op bias. Wordt het resultaat ook statistisch gepoold (forest plot, pooled odds ratio), dan is het ook een meta-analyse.",
+  "concepten": [
+   "sr",
+   "ma"
+  ],
+  "antwoordOnzeker": false,
+  "optiesAangevuld": false,
+  "reconstructieOnvolledig": false,
+  "klassieker": "abstract-design",
+  "z2": "A9",
+  "verwar": "design-rct",
+  "opmerking": "De echte examentekst is niet gereconstrueerd; de stam beschrijft de herkenningspunten in eigen woorden.",
+  "taal": "nl",
+  "sectie": "tbs11-systematische-review",
+  "kop": "De systematische review"
+ },
+ {
+  "id": "2526-vb02",
+  "jaar": "2025-2026",
+  "zitting": "jan",
+  "blok": "verbakel",
+  "nr": 2,
+  "hoofdstuk": 11,
+  "vaardigheid": "begrijpen",
+  "vorm": "foute-stelling",
+  "type": "foute-stelling",
+  "stam": "Een tekst beschrijft een RCT bij patiënten met pijn op de borst: de ene groep krijgt een angiografie, de andere niet, en men vergelijkt de sterfte na een vaste opvolgperiode. Duid de foute stelling aan.",
+  "opties": [
+   {
+    "tekst": "De studie onderzoekt de diagnostische accuraatheid van angiografie.",
+    "juist": true
+   },
+   {
+    "tekst": "De studie onderzoekt het effect van angiografie op de uitkomst.",
+    "waarom": "Dit klopt: een RCT meet het effect van een interventie (hier de angiografie) op een uitkomst."
+   },
+   {
+    "tekst": "De deelnemers zijn personen met pijn op de borst.",
+    "waarom": "Dit klopt: dat is de P van de studie."
+   },
+   {
+    "tekst": "De uitkomst is de sterfte na een bepaalde opvolgtijd.",
+    "waarom": "Dit klopt: sterfte na een vaste periode is de O van deze RCT."
+   }
+  ],
+  "uitleg": "Een RCT bestudeert het effect van een interventie op een uitkomst (bv. sterfte). Accuraatheid van een test (sensitiviteit, specificiteit, PIRT) is de vraag van een diagnostische studie, niet van een RCT.",
+  "concepten": [
+   "rct-opzet",
+   "design-diagnostisch"
+  ],
+  "antwoordOnzeker": false,
+  "optiesAangevuld": true,
+  "reconstructieOnvolledig": true,
+  "klassieker": "abstract-foute-stelling",
+  "z2": "C4",
+  "opmerking": "Oorspronkelijk een Engelse tekst; enkel de opties zijn gereconstrueerd. De vierde optie ('iets over de sterfte') is in eigen woorden ingevuld.",
+  "taal": "nl",
+  "sectie": "tbs11-wat-is-rct",
+  "kop": "Wat is een RCT?"
+ },
+ {
+  "id": "2526-vb03",
+  "jaar": "2025-2026",
+  "zitting": "jan",
+  "blok": "verbakel",
+  "nr": 3,
+  "hoofdstuk": 2,
+  "vaardigheid": "herkennen",
+  "vorm": "mc",
+  "type": "kennis",
+  "stam": "Welk soort onderzoek levert de hoogste graad van evidentie?",
+  "opties": [
+   {
+    "tekst": "Meta-analyse",
+    "juist": true
+   },
+   {
+    "tekst": "Cohortonderzoek",
+    "waarom": "Een cohort is observationeel en staat onder de RCT in de piramide."
+   },
+   {
+    "tekst": "Patiënt-controleonderzoek",
+    "waarom": "Case-control staat nog lager dan cohort: retrospectief en gevoelig voor selectie- en recall bias."
+   },
+   {
+    "tekst": "Systematic review zonder meta-analyse",
+    "waarom": "Staat ook bovenaan, maar de studenten kozen de meta-analyse omdat die de studies bovendien statistisch poolt (preciezere schatting)."
+   }
+  ],
+  "uitleg": "Bovenaan de piramide: systematic reviews en meta-analyses. Tussen beide kozen de studenten de meta-analyse, omdat die de resultaten ook kwantitatief samenvoegt. Staat 'systematic review en meta-analyse' samen als optie, kies dan die.",
+  "concepten": [
+   "evidentiepiramide",
+   "ma"
+  ],
+  "antwoordOnzeker": true,
+  "optiesAangevuld": false,
+  "reconstructieOnvolledig": false,
+  "klassieker": "hoogste-evidentie",
+  "z2": "A8",
+  "verwar": "sr",
+  "opmerking": "De optie heette op het examen gewoon 'systematic review'; hier verduidelijkt. Het antwoord is de keuze van de studenten (meta-analyse boven SR), niet officieel.",
+  "taal": "nl",
+  "sectie": "tbs2-piramide-evidentie",
+  "kop": "De piramide van evidentie"
+ },
+ {
+  "id": "2526-vb04",
+  "jaar": "2025-2026",
+  "zitting": "jan",
+  "blok": "verbakel",
+  "nr": 4,
+  "hoofdstuk": 3,
+  "vaardigheid": "herkennen",
+  "vorm": "mc",
+  "type": "kennis",
+  "stam": "Welke soort bias is typisch voor een patiënt-controleonderzoek (case-control)?",
+  "opties": [
+   {
+    "tekst": "Selectiebias",
+    "juist": true
+   },
+   {
+    "tekst": "Incorporation bias",
+    "waarom": "Hoort bij diagnostische studies: de indextest maakt deel uit van de referentiestandaard."
+   },
+   {
+    "tekst": "Verificatiebias",
+    "waarom": "Hoort bij diagnostische studies: niet iedereen krijgt de referentiestandaard."
+   },
+   {
+    "tekst": "Publicatiebias",
+    "waarom": "Speelt bij meta-analyses en systematische reviews: welke studies gepubliceerd raken."
+   }
+  ],
+  "uitleg": "In een case-control kies je zelf cases en controles; komen ze niet uit dezelfde bronpopulatie, dan ontstaat selectiebias. Daarnaast is recall bias typisch.",
+  "concepten": [
+   "selectiebias",
+   "design-case-control"
+  ],
+  "antwoordOnzeker": false,
+  "optiesAangevuld": false,
+  "reconstructieOnvolledig": false,
+  "klassieker": "bias-case-control",
+  "z2": "B4",
+  "verwar": "verificatiebias",
+  "taal": "nl",
+  "sectie": "tbs3-soorten-bias",
+  "kop": "Soorten bias"
+ },
+ {
+  "id": "2526-vb05",
+  "jaar": "2025-2026",
+  "zitting": "jan",
+  "blok": "verbakel",
+  "nr": 5,
+  "hoofdstuk": 11,
+  "vaardigheid": "aflezen",
+  "vorm": "mc",
+  "type": "roos",
+  "stam": "Op een schietschijf (roos) liggen de schoten ver uit elkaar, maar allemaal in de bovenste helft, boven het midden. Wat stelt dit voor?",
+  "opties": [
+   {
+    "tekst": "Bias én imprecisie",
+    "juist": true
+   },
+   {
+    "tekst": "Bias, maar geen imprecisie",
+    "waarom": "Dan zouden de schoten dicht bij elkaar liggen (naast het midden); hier liggen ze verspreid."
+   },
+   {
+    "tekst": "Imprecisie, maar geen bias",
+    "waarom": "Dan zou het midden van de wolk in de roos liggen; hier ligt de hele wolk boven het midden."
+   },
+   {
+    "tekst": "Geen bias en geen imprecisie",
+    "waarom": "Dan zouden alle schoten dicht bij elkaar midden in de roos zitten."
+   }
+  ],
+  "uitleg": "Kijk eerst naar het midden van de wolk: naast de roos = bias (telkens dezelfde fout). Kijk dan naar de breedte: breed = imprecisie (telkens een andere fout).",
+  "concepten": [
+   "imprecisie",
+   "bias"
+  ],
+  "antwoordOnzeker": false,
+  "optiesAangevuld": false,
+  "reconstructieOnvolledig": false,
+  "klassieker": "roos",
+  "z2": "C1",
+  "taal": "nl",
+  "sectie": "tbs11-bias-tegenover-imprecisie-roos",
+  "kop": "Bias tegenover imprecisie: de roos"
+ },
+ {
+  "id": "2526-vb06",
+  "jaar": "2025-2026",
+  "zitting": "jan",
+  "blok": "verbakel",
+  "nr": 6,
+  "hoofdstuk": 12,
+  "vaardigheid": "begrijpen",
+  "vorm": "mc",
+  "type": "kennis",
+  "stam": "Wat is het meest wenselijk voor een diagnostische test?",
+  "opties": [
+   {
+    "tekst": "Hoge sensitiviteit en hoge specificiteit",
+    "juist": true
+   },
+   {
+    "tekst": "Hoge sensitiviteit en lage specificiteit",
+    "waarom": "Dan mis je weinig zieken, maar geef je veel vals alarm (veel vals-positieven)."
+   },
+   {
+    "tekst": "Lage sensitiviteit en hoge specificiteit",
+    "waarom": "Dan geef je weinig vals alarm, maar mis je veel zieken (veel vals-negatieven)."
+   },
+   {
+    "tekst": "Lage sensitiviteit en lage specificiteit",
+    "waarom": "Dan mis je zieken én geef je vals alarm: de slechtste combinatie."
+   }
+  ],
+  "uitleg": "Hoge sensitiviteit = weinig vals-negatieven; hoge specificiteit = weinig vals-positieven. Beide hoog is ideaal.",
+  "concepten": [
+   "sensitiviteit",
+   "specificiteit"
+  ],
+  "antwoordOnzeker": false,
+  "optiesAangevuld": false,
+  "reconstructieOnvolledig": false,
+  "klassieker": "beste-sens-spec",
+  "z2": "D4",
+  "taal": "nl",
+  "sectie": "tbs12-maten",
+  "kop": "De maten"
+ },
+ {
+  "id": "2526-vb07",
+  "jaar": "2025-2026",
+  "zitting": "jan",
+  "blok": "verbakel",
+  "nr": 7,
+  "hoofdstuk": 12,
+  "vaardigheid": "herkennen",
+  "vorm": "mc",
+  "type": "kennis",
+  "stam": "Waarvoor staat de R in PIRT?",
+  "opties": [
+   {
+    "tekst": "Reference standard (referentiestandaard)",
+    "juist": true
+   },
+   {
+    "tekst": "Risk",
+    "waarom": "PIRT gaat over de accuraatheid van een test, niet over een risico."
+   },
+   {
+    "tekst": "Random",
+    "waarom": "Randomisatie hoort bij een RCT (PICO), niet bij PIRT."
+   },
+   {
+    "tekst": "Result",
+    "waarom": "Het resultaat van de test is geen letter van PIRT; de I is de indextest."
+   }
+  ],
+  "uitleg": "P = patient, I = index test, R = reference standard, T = target condition.",
+  "concepten": [
+   "pirt"
+  ],
+  "antwoordOnzeker": false,
+  "optiesAangevuld": true,
+  "reconstructieOnvolledig": false,
+  "klassieker": "pirt-letter",
+  "z2": "D1",
+  "verwar": "pico",
+  "opmerking": "De reconstructie gaf drie opties; 'Result' is aangevuld.",
+  "taal": "nl",
+  "sectie": "tbs12-pirt-pico-diagnostische-studie",
+  "kop": "PIRT: de PICO van een diagnostische studie"
+ },
+ {
+  "id": "2526-th01",
+  "jaar": "2025-2026",
+  "zitting": "jan",
+  "blok": "vandamme",
+  "nr": 1,
+  "hoofdstuk": 2,
+  "vaardigheid": "herkennen",
+  "vorm": "mc",
+  "type": "design-abstract",
+  "stam": "Een tekst beschrijft hoe onderzoekers alle studies over een tandheelkundige behandeling opzochten in verschillende databanken, de studies selecteerden met vaste criteria en hun resultaten statistisch samenvoegden. Welk soort onderzoek is dit?",
+  "opties": [
+   {
+    "tekst": "Systematic review en meta-analyse",
+    "juist": true
+   },
+   {
+    "tekst": "RCT",
+    "waarom": "Een RCT randomiseert zelf patiënten; hier worden bestaande studies samengevat."
+   },
+   {
+    "tekst": "Patiënt-controleonderzoek",
+    "waarom": "Een case-control vergelijkt zieken met gezonden en kijkt terug naar de blootstelling."
+   },
+   {
+    "tekst": "Cohortonderzoek",
+    "waarom": "Een cohort volgt een groep personen in de tijd; hier worden studies, geen personen, verzameld."
+   }
+  ],
+  "uitleg": "Systematische zoektocht + selectiecriteria + statistisch poolen = systematic review met meta-analyse.",
+  "concepten": [
+   "sr",
+   "ma"
+  ],
+  "antwoordOnzeker": false,
+  "optiesAangevuld": false,
+  "reconstructieOnvolledig": false,
+  "klassieker": "abstract-design",
+  "z2": "A9",
+  "opmerking": "Docent volgens de reconstructie 'Böckenhauer'; de tekst zelf is niet gereconstrueerd.",
+  "taal": "nl",
+  "sectie": "tbs2-systematische-review-meta-analyse",
+  "kop": "Systematische review en meta-analyse"
+ },
+ {
+  "id": "2526-th02",
+  "jaar": "2025-2026",
+  "zitting": "jan",
+  "blok": "vandamme",
+  "nr": 2,
+  "hoofdstuk": 2,
+  "vaardigheid": "herkennen",
+  "vorm": "mc",
+  "type": "kennis",
+  "stam": "Een patiënt vraagt of honing helpt bij de genezing na een tandheelkundige ingreep. Op welk soort onderzoek baseer je je advies het best?",
+  "opties": [
+   {
+    "tekst": "Een meta-analyse",
+    "juist": true
+   },
+   {
+    "tekst": "Een expertopinie",
+    "waarom": "Staat onderaan de piramide van evidentie: een mening zonder systematisch onderzoek."
+   },
+   {
+    "tekst": "Een case report",
+    "waarom": "Eén geval zegt weinig: laag in de piramide."
+   },
+   {
+    "tekst": "Een cross-sectioneel onderzoek",
+    "waarom": "Een momentopname; zegt niets over het effect van een behandeling."
+   }
+  ],
+  "uitleg": "Een meta-analyse poolt de resultaten van meerdere studies statistisch en geeft de preciezere schatting; ze staat bovenaan de piramide. Op het examen stond ook 'systematic review' als optie; de studenten kozen meta-analyse.",
+  "concepten": [
+   "evidentiepiramide",
+   "ma"
+  ],
+  "antwoordOnzeker": true,
+  "optiesAangevuld": true,
+  "reconstructieOnvolledig": false,
+  "klassieker": "hoogste-evidentie",
+  "z2": "A7",
+  "opmerking": "Echte opties: systematic review / meta-analyse / expert opinion (+ 1 onbekend). 'Systematic review' is hier vervangen door 'case report' en 'cross-sectioneel' om de twijfel SR/MA te vermijden; zie klassieker hoogste-evidentie.",
+  "taal": "nl",
+  "sectie": "tbs2-piramide-evidentie",
+  "kop": "De piramide van evidentie"
+ },
+ {
+  "id": "2526-th03",
+  "jaar": "2025-2026",
+  "zitting": "jan",
+  "blok": "vandamme",
+  "nr": 3,
+  "hoofdstuk": 3,
+  "vaardigheid": "begrijpen",
+  "vorm": "mc",
+  "type": "kennis",
+  "stam": "In welke stap van een onderzoek kan bias optreden?",
+  "opties": [
+   {
+    "tekst": "In alle stappen: steekproef samenstellen, test uitvoeren en data analyseren",
+    "juist": true
+   },
+   {
+    "tekst": "Enkel bij het samenstellen van de steekproef",
+    "waarom": "Selectiebias is maar één soort; ook meting en analyse kunnen vertekenen."
+   },
+   {
+    "tekst": "Enkel bij het uitvoeren van de test",
+    "waarom": "Informatiebias is maar één soort; ook selectie en analyse kunnen vertekenen."
+   },
+   {
+    "tekst": "Enkel bij het analyseren van de data",
+    "waarom": "Ook opzet, dataverzameling, interpretatie en publicatie kunnen vertekenen."
+   }
+  ],
+  "uitleg": "Bias kan in elke fase optreden: opzet, verzamelen, analyseren, interpreteren en publiceren. Het woordje 'enkel' maakt de andere opties fout.",
+  "concepten": [
+   "bias"
+  ],
+  "antwoordOnzeker": false,
+  "optiesAangevuld": false,
+  "reconstructieOnvolledig": false,
+  "z2": "B3",
+  "taal": "nl",
+  "sectie": "tbs3-bias",
+  "kop": "Bias"
+ },
+ {
+  "id": "2526-th04",
+  "jaar": "2025-2026",
+  "zitting": "jan",
+  "blok": "vandamme",
+  "nr": 4,
+  "hoofdstuk": 3,
+  "vaardigheid": "begrijpen",
+  "vorm": "foute-stelling",
+  "type": "foute-stelling",
+  "stam": "Duid de foute stelling over pseudowetenschap aan.",
+  "opties": [
+   {
+    "tekst": "Pseudowetenschap steunt uitsluitend op betrouwbaar en reproduceerbaar wetenschappelijk onderzoek.",
+    "juist": true
+   },
+   {
+    "tekst": "Pseudowetenschap doet geen beroep op wetenschap of vervalst ze.",
+    "waarom": "Dit klopt: pseudowetenschap mist echte wetenschappelijke onderbouwing."
+   },
+   {
+    "tekst": "Pseudowetenschap steunt vaak op anekdotes en verhalen van horen zeggen.",
+    "waarom": "Dit klopt: anekdotisch bewijs is typisch."
+   },
+   {
+    "tekst": "Pseudowetenschap staat weinig open voor kritiek en peer review.",
+    "waarom": "Dit klopt: weerstand tegen kritiek en geen zelfcorrectie zijn kenmerken."
+   }
+  ],
+  "uitleg": "Kenmerken van pseudowetenschap: niet falsifieerbaar, onvoldoende empirisch bewijs, anekdotes, weerstand tegen kritiek en peer review, geen zelfcorrectie. Betrouwbaar, reproduceerbaar onderzoek is net het kenmerk van wetenschap.",
+  "concepten": [
+   "pseudowetenschap"
+  ],
+  "antwoordOnzeker": false,
+  "optiesAangevuld": true,
+  "reconstructieOnvolledig": false,
+  "z2": "B1",
+  "opmerking": "De reconstructie gaf drie opties; de vierde (kritiek en peer review) is aangevuld uit H3.",
+  "taal": "nl",
+  "sectie": "tbs3-kenmerken-pseudowetenschap",
+  "kop": "Kenmerken van pseudowetenschap"
+ },
+ {
+  "id": "2526-th05",
+  "jaar": "2025-2026",
+  "zitting": "jan",
+  "blok": "vandamme",
+  "nr": 5,
+  "hoofdstuk": 3,
+  "vaardigheid": "herkennen",
+  "vorm": "mc",
+  "type": "kennis",
+  "stam": "Welke van deze is géén bron van systematic reviews?",
+  "opties": [
+   {
+    "tekst": "Een website over homeopathie",
+    "juist": true
+   },
+   {
+    "tekst": "De Cochrane Library",
+    "waarom": "Dé bron van systematic reviews."
+   },
+   {
+    "tekst": "CEBAM",
+    "waarom": "Het Belgisch Centrum voor Evidence-Based Medicine: een echte EBM-bron."
+   },
+   {
+    "tekst": "DARE",
+    "waarom": "Een databank met samenvattingen van systematische reviews."
+   }
+  ],
+  "uitleg": "Echte bronnen: Cochrane Library, CEBAM, DARE, Health Technology Assessments, Medline, Embase, TRIP. Een homeopathiesite is geen systematische bron.",
+  "concepten": [
+   "bronnen-literatuur",
+   "sr-bronnen"
+  ],
+  "antwoordOnzeker": false,
+  "optiesAangevuld": true,
+  "reconstructieOnvolledig": false,
+  "z2": "B2",
+  "opmerking": "De naam van de homeopathiebron is in de reconstructie afgekapt; DARE is aangevuld.",
+  "taal": "nl",
+  "sectie": "tbs3-bronnen",
+  "kop": "Bronnen"
+ },
+ {
+  "id": "2526-w01",
+  "jaar": "2025-2026",
+  "zitting": "jan",
+  "blok": "werkzitting",
+  "nr": 1,
+  "hoofdstuk": 13,
+  "vaardigheid": "aflezen",
+  "vorm": "mc",
+  "type": "spss-aflezen",
+  "stam": "Werkzittingsvraag (onderwerp): Is het resultaat significant? Je krijgt SPSS-output en moet de juiste p-waarde (of het BI) aflezen en beslissen of H₀ verworpen wordt.",
+  "opties": [],
+  "uitleg": "Vergelijk de p-waarde (Sig.) met α = 0,05: p < 0,05 → H₀ verwerpen (significant). Bij een BI voor een verschil: 0 niet in het BI → significant; bij een odds ratio: 1 niet in het BI.",
+  "concepten": [
+   "stappenplan-toets",
+   "p-waarde"
+  ],
+  "antwoordOnzeker": false,
+  "optiesAangevuld": false,
+  "reconstructieOnvolledig": true,
+  "klassieker": "spss-uitvoer",
+  "opmerking": "Reconstructie: 9 vragen zoals het Toledo-document 'examenvragen oefeningen werkzitting'; enkel de onderwerpen zijn gekend. Toon-antwoordkaart / onderwerp voor de SPSS-trainer.",
+  "taal": "nl",
+  "sectie": "tbs13-stappenplan-elke-toets",
+  "kop": "Het stappenplan van elke toets"
+ },
+ {
+  "id": "2526-w02",
+  "jaar": "2025-2026",
+  "zitting": "jan",
+  "blok": "werkzitting",
+  "nr": 2,
+  "hoofdstuk": 13,
+  "vaardigheid": "aflezen",
+  "vorm": "mc",
+  "type": "spss-aflezen",
+  "stam": "Werkzittingsvraag (onderwerp): Welke toets lees je af bij een kruistabel: de Pearson chi-kwadraattoets, de Fisher-exacte toets of beide?",
+  "opties": [],
+  "uitleg": "Kijk naar de voetnoot onder de tabel ('x cells have expected count less than 5'). Alle verwachte aantallen ≥ 5 → Pearson chi-kwadraat mag. Kleine verwachte aantallen → lees Fisher's Exact Test (Exact Sig.).",
+  "concepten": [
+   "spss-chi2",
+   "fisher-exact"
+  ],
+  "antwoordOnzeker": false,
+  "optiesAangevuld": false,
+  "reconstructieOnvolledig": true,
+  "klassieker": "spss-uitvoer",
+  "opmerking": "Reconstructie: 9 vragen zoals het Toledo-document 'examenvragen oefeningen werkzitting'; enkel de onderwerpen zijn gekend. Toon-antwoordkaart / onderwerp voor de SPSS-trainer.",
+  "taal": "nl",
+  "sectie": "tbs13-spss-output-chi-kwadraattoets",
+  "kop": "SPSS-output van een chi-kwadraattoets lezen"
+ },
+ {
+  "id": "2526-w03",
+  "jaar": "2025-2026",
+  "zitting": "jan",
+  "blok": "werkzitting",
+  "nr": 3,
+  "hoofdstuk": 13,
+  "vaardigheid": "aflezen",
+  "vorm": "mc",
+  "type": "spss-aflezen",
+  "stam": "Werkzittingsvraag (onderwerp): Aan welke assumpties is voldaan? Je krijgt een scherm met de Shapiro-Wilk-toets (normaliteit) en de Levene-toets (gelijke varianties).",
+  "opties": [],
+  "uitleg": "Bij een toets op een aanname is H₀ 'de aanname klopt'. p ≥ 0,05 → geen evidentie tegen de aanname (normaliteit of gelijke varianties aanvaard); p < 0,05 → aanname geschonden. Bij Levene significant lees je de rij 'Equal variances not assumed'.",
+  "concepten": [
+   "shapiro-wilk",
+   "levene"
+  ],
+  "antwoordOnzeker": false,
+  "optiesAangevuld": false,
+  "reconstructieOnvolledig": true,
+  "klassieker": "spss-uitvoer",
+  "opmerking": "Reconstructie: 9 vragen zoals het Toledo-document 'examenvragen oefeningen werkzitting'; enkel de onderwerpen zijn gekend. Toon-antwoordkaart / onderwerp voor de SPSS-trainer.",
+  "taal": "nl",
+  "sectie": "tbs13-assumpties-nagaan",
+  "kop": "Assumpties nagaan"
+ },
+ {
+  "id": "2526-w04",
+  "jaar": "2025-2026",
+  "zitting": "jan",
+  "blok": "werkzitting",
+  "nr": 4,
+  "hoofdstuk": 13,
+  "vaardigheid": "aflezen",
+  "vorm": "mc",
+  "type": "spss-aflezen",
+  "stam": "Werkzittingsvraag (onderwerp): ANOVA en lineaire regressie in SPSS: lees de F-toets, de coëfficiënten (B, Sig.) en beoordeel of de gebruikte toets wel geschikt is voor de vraag.",
+  "opties": [],
+  "uitleg": "Kies de techniek met de types van uitkomst en predictor: continue uitkomst + continue predictor → regressie; continue uitkomst + meer dan twee groepen → 1-weg-ANOVA. De globale F-toets zegt enkel dat minstens twee groepen verschillen, niet welke.",
+  "concepten": [
+   "spss-anova",
+   "spss-regressie"
+  ],
+  "antwoordOnzeker": false,
+  "optiesAangevuld": false,
+  "reconstructieOnvolledig": true,
+  "klassieker": "spss-uitvoer",
+  "opmerking": "Reconstructie: 9 vragen zoals het Toledo-document 'examenvragen oefeningen werkzitting'; enkel de onderwerpen zijn gekend. Toon-antwoordkaart / onderwerp voor de SPSS-trainer.",
+  "taal": "nl",
+  "sectie": "tbs13-1-weg-anova",
+  "kop": "1-weg-ANOVA"
+ },
+ {
+  "id": "2526-w05",
+  "jaar": "2025-2026",
+  "zitting": "jan",
+  "blok": "werkzitting",
+  "nr": 5,
+  "hoofdstuk": 13,
+  "vaardigheid": "aflezen",
+  "vorm": "mc",
+  "type": "spss-aflezen",
+  "stam": "Werkzittingsvraag (onderwerp): Een uitspraak doen over de odds ratio uit de SPSS-output (Risk Estimate).",
+  "opties": [],
+  "uitleg": "Lees 'Odds Ratio for …' met het 95%-BI. OR = 1 betekent geen verband; bevat het BI 1 niet, dan is het verband significant. OR 0,62 = odds ongeveer 38% lager in de eerste groep.",
+  "concepten": [
+   "odds-ratio",
+   "spss-chi2"
+  ],
+  "antwoordOnzeker": false,
+  "optiesAangevuld": false,
+  "reconstructieOnvolledig": true,
+  "klassieker": "spss-uitvoer",
+  "opmerking": "Reconstructie: 9 vragen zoals het Toledo-document 'examenvragen oefeningen werkzitting'; enkel de onderwerpen zijn gekend. Toon-antwoordkaart / onderwerp voor de SPSS-trainer.",
+  "taal": "nl",
+  "sectie": "tbs7-associatiemaat-odds-ratio",
+  "kop": "Een associatiemaat: de odds ratio"
+ },
+ {
+  "id": "2526-w06",
+  "jaar": "2025-2026",
+  "zitting": "jan",
+  "blok": "werkzitting",
+  "nr": 6,
+  "hoofdstuk": 13,
+  "vaardigheid": "aflezen",
+  "vorm": "mc",
+  "type": "spss-aflezen",
+  "stam": "Werkzittingsvraag (onderwerp): Goed weten welke p-waarde je uit een tabel moet halen (bv. Levene of t-toets, Pearson of Fisher, één- of tweezijdig).",
+  "opties": [],
+  "uitleg": "Verwar de Sig. van Levene (varianties) niet met de Sig. (2-tailed) van de t-toets (gemiddelden). Lees bij een kruistabel Pearson of Fisher volgens de voetnoot over de verwachte aantallen.",
+  "concepten": [
+   "spss-ongepaarde-t",
+   "levene"
+  ],
+  "antwoordOnzeker": false,
+  "optiesAangevuld": false,
+  "reconstructieOnvolledig": true,
+  "klassieker": "spss-uitvoer",
+  "opmerking": "Reconstructie: 9 vragen zoals het Toledo-document 'examenvragen oefeningen werkzitting'; enkel de onderwerpen zijn gekend. Toon-antwoordkaart / onderwerp voor de SPSS-trainer.",
+  "taal": "nl",
+  "sectie": "tbs13-output-ongepaarde-t-toets",
+  "kop": "Output van de ongepaarde t-toets lezen"
+ },
+ {
+  "id": "2526-w07",
+  "jaar": "2025-2026",
+  "zitting": "jan",
+  "blok": "werkzitting",
+  "nr": 7,
+  "hoofdstuk": 13,
+  "vaardigheid": "aflezen",
+  "vorm": "mc",
+  "type": "spss-aflezen",
+  "stam": "Werkzittingsvraag (onderwerp): Het betrouwbaarheidsinterval aflezen, of besluiten dat het uit de gegeven output niet te berekenen is.",
+  "opties": [],
+  "uitleg": "Het 95%-BI staat in SPSS in de kolommen '95% Confidence Interval of the Difference' (t-toets) of bij de Risk Estimate (odds ratio). Ontbreekt de nodige informatie (bv. geen SE of geen BI-kolom), dan is 'niet te berekenen' het antwoord.",
+  "concepten": [
+   "bi",
+   "spss-ongepaarde-t"
+  ],
+  "antwoordOnzeker": false,
+  "optiesAangevuld": false,
+  "reconstructieOnvolledig": true,
+  "klassieker": "spss-uitvoer",
+  "opmerking": "Reconstructie: 9 vragen zoals het Toledo-document 'examenvragen oefeningen werkzitting'; enkel de onderwerpen zijn gekend. Toon-antwoordkaart / onderwerp voor de SPSS-trainer.",
+  "taal": "nl",
+  "sectie": "tbs5-betrouwbaarheidsinterval",
+  "kop": "Het betrouwbaarheidsinterval"
+ },
+ {
+  "id": "2526-t01",
+  "jaar": "2025-2026",
+  "zitting": "jan",
+  "blok": "molenberghs",
+  "nr": 1,
+  "hoofdstuk": 5,
+  "vaardigheid": "begrijpen",
+  "vorm": "mc",
+  "type": "kennis",
+  "stam": "Welke uitspraak over het effect van een grotere steekproef (n stijgt) is juist?",
+  "opties": [
+   {
+    "tekst": "De standaardfout daalt.",
+    "juist": true
+   },
+   {
+    "tekst": "Het gemiddelde stijgt.",
+    "waarom": "Het gemiddelde verandert niet systematisch met n."
+   },
+   {
+    "tekst": "Het gemiddelde daalt.",
+    "waarom": "Het gemiddelde verandert niet systematisch met n."
+   },
+   {
+    "tekst": "De standaardfout stijgt.",
+    "waarom": "Omgekeerd: SE = s/√n, dus een grotere n geeft een kleinere SE."
+   }
+  ],
+  "uitleg": "SE = s/√n: hoe groter n, hoe kleiner de standaardfout en hoe smaller het BI. Een kleinere n geeft een grotere SE.",
+  "concepten": [
+   "standaardfout"
+  ],
+  "antwoordOnzeker": false,
+  "optiesAangevuld": false,
+  "reconstructieOnvolledig": false,
+  "klassieker": "n-se",
+  "z2": "E1",
+  "verwar": "standaardafwijking",
+  "taal": "nl",
+  "sectie": "tbs5-standaardafwijking-standaardfout-1-96",
+  "kop": "Standaardafwijking, standaardfout en de 1,96"
+ },
+ {
+  "id": "2526-t02",
+  "jaar": "2025-2026",
+  "zitting": "jan",
+  "blok": "molenberghs",
+  "nr": 2,
+  "hoofdstuk": 5,
+  "vaardigheid": "rekenen",
+  "vorm": "mc",
+  "type": "formule-kiezen",
+  "stam": "Bij een steekproef van n personen noemen we de steekproefvariantie d. Wat is het 95%-betrouwbaarheidsinterval voor het populatiegemiddelde?",
+  "opties": [
+   {
+    "tekst": "$[\\bar{x} - 1{,}96\\cdot\\sqrt{d}/\\sqrt{n} \\,;\\, \\bar{x} + 1{,}96\\cdot\\sqrt{d}/\\sqrt{n}]$",
+    "juist": true
+   },
+   {
+    "tekst": "$[\\bar{x} - 1{,}96\\cdot d/\\sqrt{n} \\,;\\, \\bar{x} + 1{,}96\\cdot d/\\sqrt{n}]$",
+    "waarom": "d is de variantie; in de formule hoort de standaardafwijking √d."
+   },
+   {
+    "tekst": "$[\\bar{x} - 1{,}96\\cdot d/n \\,;\\, \\bar{x} + 1{,}96\\cdot d/n]$",
+    "waarom": "Variantie gedeeld door n is het kwadraat van de standaardfout, niet de standaardfout zelf."
+   },
+   {
+    "tekst": "$[\\bar{x} + 1{,}96\\cdot\\sqrt{d}/\\sqrt{n} \\,;\\, \\bar{x} - 1{,}96\\cdot\\sqrt{d}/\\sqrt{n}]$",
+    "waarom": "De grenzen staan in de verkeerde volgorde: de ondergrens staat eerst."
+   }
+  ],
+  "uitleg": "Standaardafwijking = √d, standaardfout = √d/√n. 95%-BI = x̄ ± 1,96 · √d/√n.",
+  "concepten": [
+   "bi",
+   "standaardfout"
+  ],
+  "antwoordOnzeker": false,
+  "optiesAangevuld": false,
+  "reconstructieOnvolledig": false,
+  "klassieker": "bi-formule",
+  "z2": "E2",
+  "verwar": "standaardafwijking",
+  "taal": "nl",
+  "sectie": "tbs5-standaardafwijking-standaardfout-1-96",
+  "kop": "Standaardafwijking, standaardfout en de 1,96"
+ },
+ {
+  "id": "2526-t03",
+  "jaar": "2025-2026",
+  "zitting": "jan",
+  "blok": "molenberghs",
+  "nr": 3,
+  "hoofdstuk": 5,
+  "vaardigheid": "begrijpen",
+  "vorm": "mc",
+  "type": "kennis",
+  "stam": "X is normaal verdeeld, N(μ, σ²). We toetsen H₀: μ = 0 op het 5%-significantieniveau en berekenen ook het 95%-BI voor μ. Welke uitspraak is juist?",
+  "opties": [
+   {
+    "tekst": "0 ligt in het BI als p ≥ 0,05.",
+    "juist": true
+   },
+   {
+    "tekst": "0 ligt in het BI enkel als p = 0,05.",
+    "waarom": "Elke p ≥ 0,05 hoort bij een BI dat 0 bevat, niet enkel p = 0,05."
+   },
+   {
+    "tekst": "0 ligt in het BI als p < 0,05.",
+    "waarom": "Omgekeerd: p < 0,05 betekent significant, dus 0 ligt buiten het BI."
+   },
+   {
+    "tekst": "0 ligt in het BI als p ≥ 0,025.",
+    "waarom": "Bij een tweezijdige toets is de grens α = 0,05, niet α/2."
+   }
+  ],
+  "uitleg": "Dualiteit van BI en toets: de nulwaarde ligt binnen het 95%-BI ⇔ de tweezijdige toets is niet significant (p ≥ 0,05).",
+  "concepten": [
+   "bi-toets-dualiteit"
+  ],
+  "antwoordOnzeker": false,
+  "optiesAangevuld": false,
+  "reconstructieOnvolledig": false,
+  "klassieker": "bi-p-dualiteit",
+  "z2": "E5",
+  "taal": "nl",
+  "sectie": "tbs5-hypothesetoets-betrouwbaarheidsinterval-twee-kanten",
+  "kop": "Hypothesetoets en betrouwbaarheidsinterval: twee kanten van dezelfde munt"
+ },
+ {
+  "id": "2526-t04",
+  "jaar": "2025-2026",
+  "zitting": "jan",
+  "blok": "molenberghs",
+  "nr": 4,
+  "hoofdstuk": 7,
+  "vaardigheid": "herkennen",
+  "vorm": "mc",
+  "type": "toetskeuze",
+  "stam": "Bij elke deelnemer wordt een allergietest uitgevoerd op de linker- én op de rechterarm (reactie ja/nee). H₀: de kans op een reactie is aan beide armen gelijk. Welke toets gebruik je?",
+  "opties": [
+   {
+    "tekst": "McNemar-toets",
+    "juist": true
+   },
+   {
+    "tekst": "Chi-kwadraattoets of Fisher-exacte toets",
+    "waarom": "Die toetsen of twee variabelen onafhankelijk zijn, niet of de kans op een reactie aan beide armen gelijk is."
+   },
+   {
+    "tekst": "Cochran-Mantel-Haenszel-toets",
+    "waarom": "CMH is voor meerdere 2 × 2-tabellen (strata), niet voor gepaarde metingen."
+   },
+   {
+    "tekst": "1-weg-ANOVA",
+    "waarom": "ANOVA vergelijkt gemiddelden van een continue uitkomst in meer dan twee groepen; hier is de uitkomst binair."
+   }
+  ],
+  "uitleg": "Twee metingen bij dezelfde persoon = gepaarde binaire gegevens. Vraag naar gelijke kansen → McNemar (enkel de discordante paren tellen). Ezelsbrug: McNemar = mezelf twee keer gemeten.",
+  "concepten": [
+   "mcnemar"
+  ],
+  "antwoordOnzeker": false,
+  "optiesAangevuld": false,
+  "reconstructieOnvolledig": false,
+  "klassieker": "allergie-mcnemar",
+  "z2": "F1",
+  "verwar": "chi2-onafhankelijkheid",
+  "taal": "nl",
+  "sectie": "tbs7-twee-verschillende-vragen-dezelfde",
+  "kop": "Twee verschillende vragen bij dezelfde gepaarde tabel"
+ },
+ {
+  "id": "2526-t05",
+  "jaar": "2025-2026",
+  "zitting": "jan",
+  "blok": "molenberghs",
+  "nr": 5,
+  "hoofdstuk": 7,
+  "vaardigheid": "herkennen",
+  "vorm": "mc",
+  "type": "toetskeuze",
+  "stam": "Zelfde opzet: een allergietest op de linker- en de rechterarm (ja/nee) bij elke deelnemer. Nu is H₀: de reactie aan de linkerarm is onafhankelijk van de reactie aan de rechterarm. Welke toets?",
+  "opties": [
+   {
+    "tekst": "Chi-kwadraattoets of Fisher-exacte toets",
+    "juist": true
+   },
+   {
+    "tekst": "McNemar-toets",
+    "waarom": "McNemar toetst gelijke kansen (marginale proporties), niet onafhankelijkheid."
+   },
+   {
+    "tekst": "Cochran-Mantel-Haenszel-toets",
+    "waarom": "CMH is voor gestratificeerde tabellen."
+   },
+   {
+    "tekst": "1-weg-ANOVA",
+    "waarom": "ANOVA is voor een continue uitkomst in meerdere groepen."
+   }
+  ],
+  "uitleg": "Dezelfde gepaarde tabel kan twee vragen beantwoorden. Het verschil zit in H₀: gelijke kansen → McNemar; onafhankelijkheid (verband) → χ² of Fisher.",
+  "concepten": [
+   "chi2-onafhankelijkheid"
+  ],
+  "antwoordOnzeker": false,
+  "optiesAangevuld": false,
+  "reconstructieOnvolledig": false,
+  "klassieker": "allergie-chi2",
+  "z2": "F2",
+  "verwar": "mcnemar",
+  "taal": "nl",
+  "sectie": "tbs7-twee-verschillende-vragen-dezelfde",
+  "kop": "Twee verschillende vragen bij dezelfde gepaarde tabel"
+ },
+ {
+  "id": "2526-t06",
+  "jaar": "2025-2026",
+  "zitting": "jan",
+  "blok": "molenberghs",
+  "nr": 6,
+  "hoofdstuk": 7,
+  "vaardigheid": "rekenen",
+  "vorm": "mc",
+  "type": "rekenen",
+  "stam": "Een kruistabel heeft 3 groepen (rijen) en een uitkomst met 7 categorieën (kolommen). Hoeveel vrijheidsgraden heeft de chi-kwadraattoets?",
+  "opties": [
+   {
+    "tekst": "12",
+    "juist": true
+   },
+   {
+    "tekst": "21",
+    "waarom": "Dat is 3 × 7, het aantal cellen; je moet (r − 1)(k − 1) nemen."
+   },
+   {
+    "tekst": "10",
+    "waarom": "Dat is 3 + 7; de formule is een product, geen som."
+   },
+   {
+    "tekst": "1",
+    "waarom": "1 vrijheidsgraad geldt enkel voor een 2 × 2-tabel."
+   }
+  ],
+  "uitleg": "df = (r − 1)(k − 1) = (3 − 1)(7 − 1) = 2 × 6 = 12.",
+  "concepten": [
+   "vrijheidsgraden-chi2"
+  ],
+  "antwoordOnzeker": false,
+  "optiesAangevuld": false,
+  "reconstructieOnvolledig": false,
+  "klassieker": "vrijheidsgraden",
+  "z2": "F3",
+  "taal": "nl",
+  "sectie": "tbs7-vrijheidsgraden",
+  "kop": "Vrijheidsgraden"
+ },
+ {
+  "id": "2526-t07",
+  "jaar": "2025-2026",
+  "zitting": "jan",
+  "blok": "molenberghs",
+  "nr": 7,
+  "hoofdstuk": 9,
+  "vaardigheid": "begrijpen",
+  "vorm": "mc",
+  "type": "kennis",
+  "stam": "Welke voorwaarde hoort niet bij enkelvoudige lineaire regressie?",
+  "opties": [
+   {
+    "tekst": "Alle waarden zijn nul of positief.",
+    "juist": true
+   },
+   {
+    "tekst": "Lineariteit van het verband",
+    "waarom": "Wel een aanname: het gemiddelde van Y verandert lineair met X."
+   },
+   {
+    "tekst": "Normaal verdeelde residuen",
+    "waarom": "Wel een aanname (normaliteit/symmetrie van de residuen)."
+   },
+   {
+    "tekst": "Constante variantie (homoscedasticiteit)",
+    "waarom": "Wel een aanname: de spreiding rond de rechte is overal gelijk."
+   }
+  ],
+  "uitleg": "De drie aannames: lineariteit, normaliteit van de residuen en constante variantie. Positieve waarden zijn geen voorwaarde.",
+  "concepten": [
+   "regressie-aannames"
+  ],
+  "antwoordOnzeker": false,
+  "optiesAangevuld": false,
+  "reconstructieOnvolledig": false,
+  "klassieker": "regressie-assumptie",
+  "z2": "G6",
+  "taal": "nl",
+  "sectie": "tbs9-drie-aannames",
+  "kop": "De drie aannames"
+ },
+ {
+  "id": "2526-t08",
+  "jaar": "2025-2026",
+  "zitting": "jan",
+  "blok": "molenberghs",
+  "nr": 8,
+  "hoofdstuk": 10,
+  "vaardigheid": "herkennen",
+  "vorm": "mc",
+  "type": "toetskeuze",
+  "stam": "Je wil de BMI van mannen en vrouwen vergelijken. Welke techniek is hiervoor niet geschikt?",
+  "opties": [
+   {
+    "tekst": "Chi-kwadraattoets",
+    "juist": true
+   },
+   {
+    "tekst": "Ongepaarde t-toets",
+    "waarom": "Wel geschikt: continue uitkomst, twee onafhankelijke groepen."
+   },
+   {
+    "tekst": "1-weg-ANOVA",
+    "waarom": "Wel geschikt: een ANOVA met twee groepen is een t-toets."
+   },
+   {
+    "tekst": "Lineaire regressie met geslacht als predictor",
+    "waarom": "Wel geschikt: geeft hetzelfde resultaat als de ongepaarde t-toets."
+   }
+  ],
+  "uitleg": "BMI is continu; de chi-kwadraattoets is voor categorische gegevens. Ongepaarde t-toets, ANOVA met twee groepen en regressie op geslacht zijn één familie en geven hetzelfde antwoord.",
+  "concepten": [
+   "toetskeuze",
+   "chi2-onafhankelijkheid"
+  ],
+  "antwoordOnzeker": false,
+  "optiesAangevuld": false,
+  "reconstructieOnvolledig": false,
+  "klassieker": "mannen-vrouwen-toets",
+  "z2": "G2",
+  "taal": "nl",
+  "sectie": "tbs10-welke-toets-welke-vraag",
+  "kop": "Welke toets bij welke vraag?"
+ },
+ {
+  "id": "2526-t09",
+  "jaar": "2025-2026",
+  "zitting": "jan",
+  "blok": "molenberghs",
+  "nr": 9,
+  "hoofdstuk": 7,
+  "vaardigheid": "herkennen",
+  "vorm": "mc",
+  "type": "toetskeuze",
+  "stam": "Een 2 × 3-kruistabel bevat overal kleine aantallen (kleine verwachte aantallen). Welke toets gebruik je?",
+  "opties": [
+   {
+    "tekst": "Fisher-exacte toets",
+    "juist": true
+   },
+   {
+    "tekst": "Chi-kwadraattoets",
+    "waarom": "Bij kleine verwachte aantallen (< 5) is de χ²-benadering onbetrouwbaar."
+   },
+   {
+    "tekst": "Chi-kwadraattoets met continuïteitscorrectie",
+    "waarom": "De continuïteitscorrectie bestaat enkel voor 2 × 2-tabellen en lost het probleem niet op."
+   },
+   {
+    "tekst": "Cochran-Mantel-Haenszel-toets",
+    "waarom": "CMH is voor meerdere 2 × 2-tabellen (strata)."
+   }
+  ],
+  "uitleg": "Kleine verwachte aantallen → exacte toets (Fisher), ook voor R × C-tabellen.",
+  "concepten": [
+   "fisher-exact"
+  ],
+  "antwoordOnzeker": true,
+  "optiesAangevuld": false,
+  "reconstructieOnvolledig": false,
+  "z2": "F7",
+  "verwar": "continuiteitscorrectie",
+  "opmerking": "De reconstructie geeft geen antwoord; het antwoord komt uit Z2 F7 (beredeneerd).",
+  "taal": "nl",
+  "sectie": "tbs7-toets-of-fisher",
+  "kop": "χ²-toets of Fisher?"
+ },
+ {
+  "id": "2526-t10",
+  "jaar": "2025-2026",
+  "zitting": "jan",
+  "blok": "molenberghs",
+  "nr": 10,
+  "hoofdstuk": 7,
+  "vaardigheid": "begrijpen",
+  "vorm": "mc",
+  "type": "kennis",
+  "stam": "Wat doe je met invloedrijke (afwijkende) observaties in een 2 × 2-kruistabel?",
+  "opties": [
+   {
+    "tekst": "Het probleem stelt zich niet.",
+    "juist": true
+   },
+   {
+    "tekst": "Ze worden soms verwijderd, afhankelijk van de context.",
+    "waarom": "Dat is het antwoord bij lineaire regressie, waar één punt de rechte kan verschuiven."
+   },
+   {
+    "tekst": "Ze worden altijd verwijderd.",
+    "waarom": "Gegevens verwijder je nooit zomaar; en in een kruistabel bestaan geen extreme waarden."
+   },
+   {
+    "tekst": "Ze worden nooit verwijderd.",
+    "waarom": "In een kruistabel is er niets om te verwijderen: elke persoon valt gewoon in een categorie."
+   }
+  ],
+  "uitleg": "In een kruistabel valt elke persoon in een cel met een categorie: er bestaan geen extreme waarden zoals bij continue gegevens. Bij regressie is het antwoord wel 'soms, afhankelijk van de context'.",
+  "concepten": [
+   "invloedrijk-kruistabel"
+  ],
+  "antwoordOnzeker": true,
+  "optiesAangevuld": false,
+  "reconstructieOnvolledig": false,
+  "klassieker": "invloedrijk-2x2",
+  "z2": "F8",
+  "verwar": "invloedrijk-regressie",
+  "opmerking": "Niet bevestigd: de reconstructie geeft geen antwoord. Keuze van Z2/Z3.",
+  "taal": "nl",
+  "sectie": "tbs7-invloedrijke-observaties-kruistabel",
+  "kop": "Invloedrijke observaties in een kruistabel"
+ },
+ {
+  "id": "2526-t11",
+  "jaar": "2025-2026",
+  "zitting": "jan",
+  "blok": "molenberghs",
+  "nr": 11,
+  "hoofdstuk": 8,
+  "vaardigheid": "begrijpen",
+  "vorm": "foute-stelling",
+  "type": "foute-stelling",
+  "stam": "Je wil de gemiddelden van twee groepen vergelijken. Welke uitspraak is niet juist?",
+  "opties": [
+   {
+    "tekst": "Je moet een gepaarde t-toets gebruiken, want die is altijd preciezer.",
+    "juist": true
+   },
+   {
+    "tekst": "Je kan altijd een ongepaarde t-toets uitvoeren.",
+    "waarom": "Juist: ook bij gepaarde gegevens blijft de ongepaarde toets geldig, alleen minder efficiënt."
+   },
+   {
+    "tekst": "De gepaarde t-toets is preciezer als de metingen positief gecorreleerd zijn.",
+    "waarom": "Juist: bij positieve correlatie daalt de variantie van het verschil."
+   },
+   {
+    "tekst": "Zowel de gepaarde als de ongepaarde t-toets vergelijken gemiddelden.",
+    "waarom": "Juist: beide toetsen gaan over gemiddelden."
+   }
+  ],
+  "uitleg": "Een gepaarde t-toets kan enkel bij gepaarde gegevens (zelfde persoon twee keer) en is dan preciezer bij positieve correlatie. Ze is nooit verplicht.",
+  "concepten": [
+   "gepaarde-t",
+   "correlatie-gepaard"
+  ],
+  "antwoordOnzeker": false,
+  "optiesAangevuld": false,
+  "reconstructieOnvolledig": false,
+  "klassieker": "gepaard-ongepaard",
+  "z2": "G1",
+  "verwar": "ongepaarde-t",
+  "opmerking": "Antwoord niet in de reconstructie; beredeneerd in Z2 G1.",
+  "taal": "nl",
+  "sectie": "tbs8-ongepaard-of-gepaard",
+  "kop": "Ongepaard of gepaard?"
+ },
+ {
+  "id": "2526-t12",
+  "jaar": "2025-2026",
+  "zitting": "jan",
+  "blok": "molenberghs",
+  "nr": 12,
+  "hoofdstuk": 6,
+  "vaardigheid": "begrijpen",
+  "vorm": "mc",
+  "type": "formule-kiezen",
+  "stam": "Bij k toetsen gebruik je per toets het niveau α* = 1 − 0,95^(1/k). Wat gebeurt er met α* als k groter wordt?",
+  "opties": [
+   {
+    "tekst": "α* gaat naar 0.",
+    "juist": true
+   },
+   {
+    "tekst": "α* gaat naar 1.",
+    "waarom": "Dat geldt voor de kans op minstens één type I-fout zonder correctie, niet voor α*."
+   },
+   {
+    "tekst": "α* gaat naar 0,05.",
+    "waarom": "Bij k = 1 is α* = 0,05; bij meer toetsen wordt het kleiner."
+   },
+   {
+    "tekst": "α* verandert niet.",
+    "waarom": "α* hangt via de exponent 1/k wel af van k."
+   }
+  ],
+  "uitleg": "0,95^(1/k) nadert 1 als k groot wordt, dus α* nadert 0: hoe meer toetsen, hoe strenger elke afzonderlijke toets.",
+  "concepten": [
+   "alfa-correctie"
+  ],
+  "antwoordOnzeker": false,
+  "optiesAangevuld": false,
+  "reconstructieOnvolledig": false,
+  "klassieker": "alfa-correctie",
+  "z2": "E14",
+  "verwar": "meervoudig-toetsen",
+  "taal": "nl",
+  "sectie": "tbs6-correctie",
+  "kop": "De correctie"
+ },
+ {
+  "id": "2425-vb01",
+  "jaar": "2024-2025",
+  "zitting": "jan",
+  "blok": "verbakel",
+  "nr": 1,
+  "hoofdstuk": 11,
+  "vaardigheid": "herkennen",
+  "vorm": "mc",
+  "type": "design-abstract",
+  "stam": "Een Engelse tekst beschrijft een systematische zoektocht in meerdere databanken naar alle studies over één vraag, met vooraf vastgelegde selectiecriteria en een beoordeling van de kwaliteit van elke studie. Welk soort onderzoek is dit?",
+  "opties": [
+   {
+    "tekst": "Systematic review",
+    "juist": true
+   },
+   {
+    "tekst": "RCT",
+    "waarom": "Een RCT randomiseert zelf deelnemers; hier worden studies verzameld."
+   },
+   {
+    "tekst": "Cohortonderzoek",
+    "waarom": "Een cohort volgt personen in de tijd."
+   },
+   {
+    "tekst": "Cross-sectioneel onderzoek",
+    "waarom": "Een momentopname bij personen, geen overzicht van studies."
+   }
+  ],
+  "uitleg": "Systematische zoektocht + in- en exclusiecriteria + kwaliteitsbeoordeling = systematic review.",
+  "concepten": [
+   "sr"
+  ],
+  "antwoordOnzeker": false,
+  "optiesAangevuld": true,
+  "reconstructieOnvolledig": true,
+  "klassieker": "abstract-design",
+  "z2": "A9",
+  "opmerking": "Enkel het antwoord (SR) is gekend; tekst en opties zijn in eigen woorden aangevuld.",
+  "taal": "nl",
+  "sectie": "tbs11-systematische-review",
+  "kop": "De systematische review"
+ },
+ {
+  "id": "2425-vb02",
+  "jaar": "2024-2025",
+  "zitting": "jan",
+  "blok": "verbakel",
+  "nr": 2,
+  "hoofdstuk": 12,
+  "vaardigheid": "begrijpen",
+  "vorm": "foute-stelling",
+  "type": "foute-stelling",
+  "stam": "Een abstract beschrijft een diagnostische studie bij 101 patiënten (17–76 jaar) die met vermoedelijke appendicitis naar de chirurg werden verwezen. Men vroeg of ze pijn hadden gehad bij het rijden over verkeersdrempels; de diagnose werd bevestigd met histologie van de weggenomen appendix. Duid de foute stelling over PIRT aan.",
+  "opties": [
+   {
+    "tekst": "De referentiestandaard is de pijn bij het rijden over verkeersdrempels.",
+    "juist": true
+   },
+   {
+    "tekst": "De populatie zijn patiënten die met vermoedelijke appendicitis verwezen werden.",
+    "waarom": "Dit klopt: dat is de P."
+   },
+   {
+    "tekst": "De indextest is de vraag naar pijn over verkeersdrempels.",
+    "waarom": "Dit klopt: dat is de test waarvan men de accuraatheid onderzoekt (I)."
+   },
+   {
+    "tekst": "De target condition is appendicitis.",
+    "waarom": "Dit klopt: dat is de aandoening die men wil aantonen of uitsluiten (T)."
+   }
+  ],
+  "uitleg": "P = verwezen patiënten met mogelijke appendicitis; I = pijn over verkeersdrempels; R = histologische diagnose; T = appendicitis. Een foute stelling verwisselt typisch I en R.",
+  "concepten": [
+   "pirt"
+  ],
+  "antwoordOnzeker": true,
+  "optiesAangevuld": true,
+  "reconstructieOnvolledig": true,
+  "klassieker": "abstract-foute-stelling",
+  "z2": "D3",
+  "opmerking": "Het echte abstract is niet gereconstrueerd; uitgewerkt met het voorbeeld uit de les (verkeersdrempels).",
+  "taal": "nl",
+  "sectie": "tbs12-academisch-voorbeeld-pijn-over",
+  "kop": "Het academisch voorbeeld: pijn over verkeersdrempels"
+ },
+ {
+  "id": "2425-vb03",
+  "jaar": "2024-2025",
+  "zitting": "jan",
+  "blok": "verbakel",
+  "nr": 3,
+  "hoofdstuk": 2,
+  "vaardigheid": "herkennen",
+  "vorm": "mc",
+  "type": "kennis",
+  "stam": "Wat levert de meeste evidentie: een meta-analyse, een systematic review, of beide evenveel?",
+  "opties": [
+   {
+    "tekst": "Een meta-analyse",
+    "juist": true
+   },
+   {
+    "tekst": "Een systematic review",
+    "waarom": "Ook bovenaan, maar zonder statistische pooling is de schatting minder precies."
+   },
+   {
+    "tekst": "Beide evenveel",
+    "waarom": "De studenten noteerden de meta-analyse als hoogste, omdat die de resultaten ook kwantitatief combineert."
+   },
+   {
+    "tekst": "Een grote RCT",
+    "waarom": "Een RCT staat onder de systematic reviews en meta-analyses."
+   }
+  ],
+  "uitleg": "Volgens de reconstructies werd 'meta-analyse' als antwoord genomen: een SR waarin de resultaten ook gepoold worden.",
+  "concepten": [
+   "evidentiepiramide",
+   "ma"
+  ],
+  "antwoordOnzeker": true,
+  "optiesAangevuld": true,
+  "reconstructieOnvolledig": false,
+  "klassieker": "hoogste-evidentie",
+  "z2": "A8",
+  "verwar": "sr",
+  "opmerking": "Antwoord in 2024-2025 niet genoteerd; 'beide' is verdedigbaar. Gevolgd: de keuze van 2025-2026 (meta-analyse).",
+  "taal": "nl",
+  "sectie": "tbs2-piramide-evidentie",
+  "kop": "De piramide van evidentie"
+ },
+ {
+  "id": "2425-vb04",
+  "jaar": "2024-2025",
+  "zitting": "jan",
+  "blok": "verbakel",
+  "nr": 4,
+  "hoofdstuk": 3,
+  "vaardigheid": "herkennen",
+  "vorm": "mc",
+  "type": "kennis",
+  "stam": "Welke bias komt vaak voor bij een patiënt-controleonderzoek?",
+  "opties": [
+   {
+    "tekst": "Selectiebias",
+    "juist": true
+   },
+   {
+    "tekst": "Verificatiebias",
+    "waarom": "Typisch voor diagnostische studies (niet iedereen krijgt de referentietest)."
+   },
+   {
+    "tekst": "Lead-time bias",
+    "waarom": "Typisch voor screening: een vroegere diagnose lijkt de overleving te verlengen."
+   },
+   {
+    "tekst": "Publicatiebias",
+    "waarom": "Typisch voor systematische reviews en meta-analyses."
+   }
+  ],
+  "uitleg": "Cases en controles worden apart gekozen; uit verschillende bronpopulaties geeft dat selectiebias. Ook recall bias is typisch.",
+  "concepten": [
+   "selectiebias",
+   "design-case-control"
+  ],
+  "antwoordOnzeker": false,
+  "optiesAangevuld": true,
+  "reconstructieOnvolledig": false,
+  "klassieker": "bias-case-control",
+  "z2": "B4",
+  "opmerking": "Opties niet gereconstrueerd; aangevuld (zie 2025-2026 voor de echte reeks).",
+  "taal": "nl",
+  "sectie": "tbs3-soorten-bias",
+  "kop": "Soorten bias"
+ },
+ {
+  "id": "2425-vb05",
+  "jaar": "2024-2025",
+  "zitting": "jan",
+  "blok": "verbakel",
+  "nr": 5,
+  "hoofdstuk": 11,
+  "vaardigheid": "aflezen",
+  "vorm": "mc",
+  "type": "roos",
+  "stam": "Op een roos liggen de schoten verspreid én samen naast het midden. Wat is aanwezig?",
+  "opties": [
+   {
+    "tekst": "Bias en imprecisie",
+    "juist": true
+   },
+   {
+    "tekst": "Enkel bias",
+    "waarom": "Dan zouden de schoten dicht bij elkaar liggen."
+   },
+   {
+    "tekst": "Enkel imprecisie",
+    "waarom": "Dan zou het midden van de wolk in de roos liggen."
+   },
+   {
+    "tekst": "Geen van beide",
+    "waarom": "Dan zouden alle schoten dicht bij elkaar in de roos zitten."
+   }
+  ],
+  "uitleg": "Wolk naast het midden = bias; brede wolk = imprecisie.",
+  "concepten": [
+   "imprecisie",
+   "bias"
+  ],
+  "antwoordOnzeker": false,
+  "optiesAangevuld": true,
+  "reconstructieOnvolledig": true,
+  "klassieker": "roos",
+  "z2": "C1",
+  "opmerking": "De figuur is niet gereconstrueerd; enkel het antwoord (bias en imprecisie).",
+  "taal": "nl",
+  "sectie": "tbs11-bias-tegenover-imprecisie-roos",
+  "kop": "Bias tegenover imprecisie: de roos"
+ },
+ {
+  "id": "2425-vb06",
+  "jaar": "2024-2025",
+  "zitting": "jan",
+  "blok": "verbakel",
+  "nr": 6,
+  "hoofdstuk": 12,
+  "vaardigheid": "begrijpen",
+  "vorm": "mc",
+  "type": "kennis",
+  "stam": "Welke combinatie is het best voor een test?",
+  "opties": [
+   {
+    "tekst": "Hoge sensitiviteit en hoge specificiteit",
+    "juist": true
+   },
+   {
+    "tekst": "Hoge sensitiviteit en lage specificiteit",
+    "waarom": "Veel vals-positieven."
+   },
+   {
+    "tekst": "Lage sensitiviteit en hoge specificiteit",
+    "waarom": "Veel vals-negatieven."
+   },
+   {
+    "tekst": "Lage sensitiviteit en lage specificiteit",
+    "waarom": "Veel vals-negatieven én vals-positieven."
+   }
+  ],
+  "uitleg": "Beide hoog: weinig gemiste zieken en weinig vals alarm.",
+  "concepten": [
+   "sensitiviteit",
+   "specificiteit"
+  ],
+  "antwoordOnzeker": false,
+  "optiesAangevuld": false,
+  "reconstructieOnvolledig": false,
+  "klassieker": "beste-sens-spec",
+  "z2": "D4",
+  "taal": "nl",
+  "sectie": "tbs12-maten",
+  "kop": "De maten"
+ },
+ {
+  "id": "2425-vb07",
+  "jaar": "2024-2025",
+  "zitting": "jan",
+  "blok": "verbakel",
+  "nr": 7,
+  "hoofdstuk": 12,
+  "vaardigheid": "herkennen",
+  "vorm": "mc",
+  "type": "kennis",
+  "stam": "Wat betekent de R in PIRT?",
+  "opties": [
+   {
+    "tekst": "Reference standard",
+    "juist": true
+   },
+   {
+    "tekst": "Randomisation",
+    "waarom": "Randomisatie hoort bij een RCT, niet bij een diagnostische studie."
+   },
+   {
+    "tekst": "Risk factor",
+    "waarom": "Risicofactoren horen bij etiologische vragen, niet bij PIRT."
+   },
+   {
+    "tekst": "Relative risk",
+    "waarom": "Een associatiemaat, geen onderdeel van PIRT."
+   }
+  ],
+  "uitleg": "PIRT = Patient, Index test, Reference standard, Target condition.",
+  "concepten": [
+   "pirt"
+  ],
+  "antwoordOnzeker": false,
+  "optiesAangevuld": true,
+  "reconstructieOnvolledig": false,
+  "klassieker": "pirt-letter",
+  "z2": "D1",
+  "opmerking": "Opties niet gereconstrueerd in 2024-2025; aangevuld.",
+  "taal": "nl",
+  "sectie": "tbs12-pirt-pico-diagnostische-studie",
+  "kop": "PIRT: de PICO van een diagnostische studie"
+ },
+ {
+  "id": "2425-v01",
+  "jaar": "2024-2025",
+  "zitting": "jan",
+  "blok": "vandamme",
+  "nr": 1,
+  "hoofdstuk": 1,
+  "vaardigheid": "herkennen",
+  "vorm": "mc",
+  "type": "pico",
+  "stam": "Een tekst beschrijft volwassenen die hun tanden willen laten bleken; men wil weten of een nieuw thuisbleekmiddel even goed werkt als het klassieke bleekmiddel in de praktijk, gemeten met de tandkleur na enkele weken. Welke PICO is juist?",
+  "opties": [
+   {
+    "tekst": "P: volwassenen die hun tanden willen bleken; I: nieuw thuisbleekmiddel; C: klassiek bleekmiddel in de praktijk; O: tandkleur na enkele weken",
+    "juist": true
+   },
+   {
+    "tekst": "P: volwassenen die hun tanden willen bleken; I: klassiek bleekmiddel in de praktijk; C: nieuw thuisbleekmiddel; O: tandkleur na enkele weken",
+    "waarom": "I en C zijn omgewisseld: de nieuwe behandeling is de interventie."
+   },
+   {
+    "tekst": "P: tandartsen; I: nieuw thuisbleekmiddel; C: klassiek bleekmiddel; O: tandkleur",
+    "waarom": "De P zijn de patiënten, niet de behandelaars."
+   },
+   {
+    "tekst": "P: volwassenen die hun tanden willen bleken; I: nieuw thuisbleekmiddel; C: klassiek bleekmiddel; O: tevredenheid met de tandarts",
+    "waarom": "De O moet de klinisch relevante uitkomst van de vraag zijn (tandkleur), niet iets vaags of anders."
+   }
+  ],
+  "uitleg": "Een goede PICO: P = de patiënten, I = de nieuwe interventie, C = het alternatief dat enkel in de interventie verschilt, O = een meetbare, klinisch relevante uitkomst. Afleiders wisselen I en C of zetten een vage O.",
+  "concepten": [
+   "pico"
+  ],
+  "antwoordOnzeker": false,
+  "optiesAangevuld": true,
+  "reconstructieOnvolledig": true,
+  "klassieker": "pico-casus",
+  "z2": "A2",
+  "opmerking": "De tekst over het bleekmiddel is niet gereconstrueerd; casus en opties in eigen woorden.",
+  "taal": "nl",
+  "sectie": "tbs1-klinisch-probleem-vertalen-pico",
+  "kop": "Een klinisch probleem vertalen in een PICO-vraag"
+ },
+ {
+  "id": "2425-v02",
+  "jaar": "2024-2025",
+  "zitting": "jan",
+  "blok": "vandamme",
+  "nr": 2,
+  "hoofdstuk": 2,
+  "vaardigheid": "herkennen",
+  "vorm": "mc",
+  "type": "design-kiezen",
+  "stam": "Welk onderzoeksdesign past het best bij een gegeven onderzoeksvraag (keuze uit patiënt-controle, cohort, RCT, cross-sectioneel)?",
+  "opties": [],
+  "uitleg": "Koppel het domein aan het design: therapie/preventie (is A beter dan B?) → RCT; prognose (hoe loopt dit af?) → cohort; oorzaak/risico, zeker bij zeldzame of traag ontwikkelende ziekten → patiënt-controle; diagnose (is de test accuraat?) → cross-sectioneel.",
+  "concepten": [
+   "design-keuze",
+   "domeinen"
+  ],
+  "antwoordOnzeker": false,
+  "optiesAangevuld": false,
+  "reconstructieOnvolledig": true,
+  "klassieker": "design-bij-vraag",
+  "z2": "A4",
+  "opmerking": "De onderzoeksvraag zelf is niet gereconstrueerd: toon-antwoordkaart.",
+  "taal": "nl",
+  "sectie": "tbs2-juiste-design-juiste-vraag",
+  "kop": "Het juiste design bij de juiste vraag"
+ },
+ {
+  "id": "2425-v03",
+  "jaar": "2024-2025",
+  "zitting": "jan",
+  "blok": "vandamme",
+  "nr": 3,
+  "hoofdstuk": 1,
+  "vaardigheid": "begrijpen",
+  "vorm": "mc",
+  "type": "volgorde",
+  "stam": "Welke stap van evidence-based tandheelkunde komt net vóór het vertalen van de evidentie in een behandeling?",
+  "opties": [
+   {
+    "tekst": "De evidentie beoordelen",
+    "juist": true
+   },
+   {
+    "tekst": "Het klinische probleem identificeren",
+    "waarom": "Dat is de eerste stap."
+   },
+   {
+    "tekst": "Een goede PICO-vraag formuleren",
+    "waarom": "Dat is stap 2, na het probleem."
+   },
+   {
+    "tekst": "De evidentie zoeken",
+    "waarom": "Zoeken komt vóór beoordelen."
+   }
+  ],
+  "uitleg": "Volgorde: probleem → PICO → zoeken → beoordelen → vertalen in behandeling en evalueren (ask, acquire, appraise, apply, assess).",
+  "concepten": [
+   "ebd-stappen"
+  ],
+  "antwoordOnzeker": false,
+  "optiesAangevuld": false,
+  "reconstructieOnvolledig": false,
+  "z2": "A1",
+  "taal": "nl",
+  "sectie": "tbs1-vijf-stappen-ebd",
+  "kop": "De vijf stappen van EBD"
+ },
+ {
+  "id": "2425-v04",
+  "jaar": "2024-2025",
+  "zitting": "jan",
+  "blok": "vandamme",
+  "nr": 4,
+  "hoofdstuk": 3,
+  "vaardigheid": "begrijpen",
+  "vorm": "mc",
+  "type": "foute-stelling",
+  "stam": "Wat hoort niet bij het beoordelen van wetenschappelijke literatuur?",
+  "opties": [
+   {
+    "tekst": "De PICO-vraag van het onderzoek",
+    "juist": true
+   },
+   {
+    "tekst": "De validiteit van het onderzoek",
+    "waarom": "Hoort erbij: interne validiteit (ontwerp en uitvoering)."
+   },
+   {
+    "tekst": "Het belang van de resultaten",
+    "waarom": "Hoort erbij: effectgrootte en precisie."
+   },
+   {
+    "tekst": "De toepasbaarheid van het onderzoek",
+    "waarom": "Hoort erbij: externe validiteit, geldt het voor jouw patiënt?"
+   }
+  ],
+  "uitleg": "Een artikel beoordeel je op validiteit, belang en toepasbaarheid. De PICO formuleer je zelf in stap 2 van EBD.",
+  "concepten": [
+   "literatuur-beoordelen"
+  ],
+  "antwoordOnzeker": false,
+  "optiesAangevuld": false,
+  "reconstructieOnvolledig": false,
+  "klassieker": "literatuur-beoordelen",
+  "z2": "B6",
+  "verwar": "pico",
+  "taal": "nl",
+  "sectie": "tbs3-literatuur-beoordelen",
+  "kop": "Literatuur beoordelen"
+ },
+ {
+  "id": "2425-v05",
+  "jaar": "2024-2025",
+  "zitting": "jan",
+  "blok": "vandamme",
+  "nr": 5,
+  "hoofdstuk": 3,
+  "vaardigheid": "rekenen",
+  "vorm": "mc",
+  "type": "rekenen",
+  "stam": "Een tijdschrift kreeg in 2023 10 712 citaties naar zijn artikels uit 2021 en 2022; in die twee jaren publiceerde het 787 artikels. Wat is de impactfactor voor 2023 (hoofdrekenen, 1 cijfer na de komma)?",
+  "opties": [
+   {
+    "tekst": "Geen van onderstaande",
+    "juist": true
+   },
+   {
+    "tekst": "13,3",
+    "waarom": "787 × 13,3 ≈ 10 467: te klein."
+   },
+   {
+    "tekst": "12,9",
+    "waarom": "787 × 13 = 10 231 ligt al onder 10 712, dus het resultaat is groter dan 13."
+   },
+   {
+    "tekst": "8,7",
+    "waarom": "Een grootteorde te klein; 787 × 10 is al 7 870."
+   }
+  ],
+  "uitleg": "787 × 13 = 10 231; rest 481; 481/787 ≈ 0,61. De impactfactor is dus ≈ 13,6: geen van de gegeven opties.",
+  "concepten": [
+   "impactfactor"
+  ],
+  "antwoordOnzeker": false,
+  "optiesAangevuld": false,
+  "reconstructieOnvolledig": false,
+  "klassieker": "impactfactor",
+  "z2": "B7",
+  "taal": "nl",
+  "sectie": "tbs3-impactfactor",
+  "kop": "De impactfactor"
+ },
+ {
+  "id": "2425-v06",
+  "jaar": "2024-2025",
+  "zitting": "jan",
+  "blok": "vandamme",
+  "nr": 6,
+  "hoofdstuk": 2,
+  "vaardigheid": "herkennen",
+  "vorm": "mc",
+  "type": "design-kiezen",
+  "stam": "Welke rij (soort probleem – vraag – onderzoeksdesign) is juist?",
+  "opties": [
+   {
+    "tekst": "Prognose – Hoe loopt dit af? – cohortonderzoek",
+    "juist": true
+   },
+   {
+    "tekst": "Therapie – Is A beter dan B? – patiënt-controleonderzoek",
+    "waarom": "Bij therapie hoort een RCT."
+   },
+   {
+    "tekst": "Diagnose – Is er schade, wat is de oorzaak? – RCT",
+    "waarom": "Die vraag hoort bij het domein oorzaak, en daar past geen RCT."
+   },
+   {
+    "tekst": "Oorzaak – Is de test accuraat? – cross-sectioneel onderzoek",
+    "waarom": "'Is de test accuraat?' is de vraag van het domein diagnose."
+   }
+  ],
+  "uitleg": "Therapie → RCT; prognose → cohort; oorzaak → patiënt-controle (of cohort); diagnose → cross-sectioneel.",
+  "concepten": [
+   "design-keuze",
+   "domeinen"
+  ],
+  "antwoordOnzeker": false,
+  "optiesAangevuld": false,
+  "reconstructieOnvolledig": false,
+  "klassieker": "design-bij-vraag",
+  "z2": "A5",
+  "taal": "nl",
+  "sectie": "tbs2-juiste-design-juiste-vraag",
+  "kop": "Het juiste design bij de juiste vraag"
+ },
+ {
+  "id": "2425-w01",
+  "jaar": "2024-2025",
+  "zitting": "jan",
+  "blok": "werkzitting",
+  "nr": 1,
+  "hoofdstuk": 13,
+  "vaardigheid": "aflezen",
+  "vorm": "mc",
+  "type": "spss-aflezen",
+  "stam": "Werkzittingsvragen 16–22: een reeks screenshots van SPSS-tabellen met vragen erover (volgens studenten moeilijker dan in de werkzittingen).",
+  "opties": [],
+  "uitleg": "Oefen alle soorten output uit de werkzittingen: kruistabel (voetnoot verwachte aantallen, Pearson of Fisher, Risk Estimate/odds ratio, McNemar), t-toetsen (Levene → juiste rij, Sig. (2-tailed), BI van het verschil, Shapiro-Wilk), regressie (B, Sig., R²) en ANOVA (F-toets, Levene).",
+  "concepten": [
+   "stappenplan-toets",
+   "spss-chi2"
+  ],
+  "antwoordOnzeker": false,
+  "optiesAangevuld": false,
+  "reconstructieOnvolledig": true,
+  "klassieker": "spss-uitvoer",
+  "opmerking": "Geen enkele vraag gereconstrueerd. Toon-antwoordkaart / onderwerp voor de SPSS-trainer.",
+  "taal": "nl",
+  "sectie": "tbs13-stappenplan-elke-toets",
+  "kop": "Het stappenplan van elke toets"
+ },
+ {
+  "id": "2425-t01",
+  "jaar": "2024-2025",
+  "zitting": "jan",
+  "blok": "molenberghs",
+  "nr": 1,
+  "hoofdstuk": 5,
+  "vaardigheid": "begrijpen",
+  "vorm": "mc",
+  "type": "kennis",
+  "stam": "Wat gebeurt er met de standaardfout van het gemiddelde als de steekproef kleiner wordt?",
+  "opties": [
+   {
+    "tekst": "Ze stijgt.",
+    "juist": true
+   },
+   {
+    "tekst": "Ze daalt.",
+    "waarom": "Omgekeerd: SE = s/√n, een kleinere n geeft een grotere SE."
+   },
+   {
+    "tekst": "Ze blijft gelijk.",
+    "waarom": "De SE hangt via √n af van de steekproefgrootte."
+   },
+   {
+    "tekst": "Ze wordt gelijk aan de standaardafwijking.",
+    "waarom": "Enkel bij n = 1; in het algemeen is SE = s/√n."
+   }
+  ],
+  "uitleg": "SE = s/√n: kleinere n → grotere SE → breder BI.",
+  "concepten": [
+   "standaardfout"
+  ],
+  "antwoordOnzeker": false,
+  "optiesAangevuld": true,
+  "reconstructieOnvolledig": false,
+  "klassieker": "n-se",
+  "z2": "E1",
+  "verwar": "standaardafwijking",
+  "opmerking": "Gereconstrueerd als stelling ('bij een kleinere n stijgt de standaardfout'); opties aangevuld.",
+  "taal": "nl",
+  "sectie": "tbs5-standaardafwijking-standaardfout-1-96",
+  "kop": "Standaardafwijking, standaardfout en de 1,96"
+ },
+ {
+  "id": "2425-t02",
+  "jaar": "2024-2025",
+  "zitting": "jan",
+  "blok": "molenberghs",
+  "nr": 2,
+  "hoofdstuk": 6,
+  "vaardigheid": "begrijpen",
+  "vorm": "mc",
+  "type": "formule-kiezen",
+  "stam": "Bij meervoudig toetsen gebruik je per toets α* = 1 − 0,95^(1/k) (k = aantal toetsen). Als k stijgt, dan…",
+  "opties": [
+   {
+    "tekst": "nadert α* tot 0.",
+    "juist": true
+   },
+   {
+    "tekst": "nadert α* tot 1.",
+    "waarom": "Dat is de kans op minstens één vals-positief resultaat zonder correctie."
+   },
+   {
+    "tekst": "blijft α* 0,05.",
+    "waarom": "Enkel bij k = 1."
+   },
+   {
+    "tekst": "stijgt α* boven 0,05.",
+    "waarom": "α* wordt net kleiner: strenger per toets."
+   }
+  ],
+  "uitleg": "Hoe meer toetsen, hoe strenger het niveau per toets: α* → 0.",
+  "concepten": [
+   "alfa-correctie"
+  ],
+  "antwoordOnzeker": false,
+  "optiesAangevuld": true,
+  "reconstructieOnvolledig": false,
+  "klassieker": "alfa-correctie",
+  "z2": "E14",
+  "verwar": "meervoudig-toetsen",
+  "taal": "nl",
+  "sectie": "tbs6-correctie",
+  "kop": "De correctie"
+ },
+ {
+  "id": "2425-t03",
+  "jaar": "2024-2025",
+  "zitting": "jan",
+  "blok": "molenberghs",
+  "nr": 3,
+  "hoofdstuk": 5,
+  "vaardigheid": "begrijpen",
+  "vorm": "mc",
+  "type": "kennis",
+  "stam": "Van 1000 metingen gooi je de 400 middelste weg (je houdt de 300 laagste en de 300 hoogste). Wat is met zekerheid juist (index 1 = voor, 2 = na)?",
+  "opties": [
+   {
+    "tekst": "IQR₂ ≥ IQR₁",
+    "juist": true
+   },
+   {
+    "tekst": "μ₂ = μ₁",
+    "waarom": "Het gemiddelde blijft enkel gelijk als de verdeling symmetrisch is."
+   },
+   {
+    "tekst": "med₂ = med₁",
+    "waarom": "Ook de mediaan blijft enkel gelijk bij een symmetrische verdeling."
+   },
+   {
+    "tekst": "s₂ = s₁",
+    "waarom": "De standaardafwijking wordt groter: de overblijvende waarden liggen verder van het centrum."
+   }
+  ],
+  "uitleg": "De nieuwe middelste helft bestaat uit waarden die verder van het centrum liggen: de interkwartielafstand wordt groter (of minstens gelijk).",
+  "concepten": [
+   "spreidingsmaten"
+  ],
+  "antwoordOnzeker": false,
+  "optiesAangevuld": false,
+  "reconstructieOnvolledig": false,
+  "z2": "E9",
+  "opmerking": "Vraag uit de slides (voorbeeldvraag) die op het examen terugkwam.",
+  "taal": "nl",
+  "sectie": "tbs5-spreidingsmaten",
+  "kop": "Spreidingsmaten"
+ },
+ {
+  "id": "2425-t04",
+  "jaar": "2024-2025",
+  "zitting": "jan",
+  "blok": "molenberghs",
+  "nr": 4,
+  "hoofdstuk": 9,
+  "vaardigheid": "begrijpen",
+  "vorm": "mc",
+  "type": "kennis",
+  "stam": "Model yᵢ = β₀ + β₁xᵢ + εᵢ, alle aannames voldaan. Welke uitspraak is juist?",
+  "opties": [
+   {
+    "tekst": "Als twee personen 1 eenheid verschillen in x, is hun verwacht verschil in y gelijk aan β₁ eenheden.",
+    "juist": true
+   },
+   {
+    "tekst": "Als iemands x met 1 eenheid toeneemt, neemt zijn y toe met 1 eenheid.",
+    "waarom": "Het verschil is β₁, niet 1, en het gaat over verschillen tussen personen, niet over een verandering binnen één persoon."
+   },
+   {
+    "tekst": "Als iemands x met 1 eenheid toeneemt, neemt zijn y toe met β₁ eenheden.",
+    "waarom": "Een cross-sectionele regressie zegt niets over veranderingen binnen één persoon (geen longitudinale conclusie)."
+   },
+   {
+    "tekst": "Als twee personen 1 eenheid verschillen in x, is hun verwacht verschil in y gelijk aan 1 eenheid.",
+    "waarom": "Het verwachte verschil is β₁, niet 1."
+   }
+  ],
+  "uitleg": "β₁ = het verwachte verschil in y tussen twee (groepen) personen die 1 eenheid in x verschillen. Variant op het examen: twee mensen die 10 jaar in leeftijd verschillen, verschillen gemiddeld 10 · β₁ in bloeddruk (als leeftijd in jaren in het model staat).",
+  "concepten": [
+   "helling-interpretatie"
+  ],
+  "antwoordOnzeker": false,
+  "optiesAangevuld": false,
+  "reconstructieOnvolledig": false,
+  "z2": "G7",
+  "opmerking": "De variant 'een decennium verschil in leeftijd → β₁ verschil in bloeddruk' is onvolledig gereconstrueerd; die stelling klopt enkel als leeftijd in decennia gecodeerd is.",
+  "taal": "nl",
+  "sectie": "tbs9-interpretatie-mmse-adl",
+  "kop": "Interpretatie: MMSE en ADL"
+ },
+ {
+  "id": "2425-t05",
+  "jaar": "2024-2025",
+  "zitting": "jan",
+  "blok": "molenberghs",
+  "nr": 5,
+  "hoofdstuk": 8,
+  "vaardigheid": "herkennen",
+  "vorm": "mc",
+  "type": "toetskeuze",
+  "stam": "Je wil de gemiddelde bloeddruk van mannen en vrouwen vergelijken. Wat kan je niet gebruiken?",
+  "opties": [
+   {
+    "tekst": "Een gepaarde t-toets",
+    "juist": true
+   },
+   {
+    "tekst": "Een ongepaarde t-toets",
+    "waarom": "Wel bruikbaar: twee onafhankelijke groepen, continue uitkomst."
+   },
+   {
+    "tekst": "Een 1-weg-ANOVA",
+    "waarom": "Wel bruikbaar: ANOVA met twee groepen = t-toets."
+   },
+   {
+    "tekst": "Lineaire regressie met geslacht als predictor",
+    "waarom": "Wel bruikbaar: dezelfde familie, hetzelfde resultaat."
+   }
+  ],
+  "uitleg": "Mannen en vrouwen zijn verschillende personen: er zijn geen paren. Een gepaarde t-toets kan dus niet.",
+  "concepten": [
+   "ongepaarde-t",
+   "gepaarde-t"
+  ],
+  "antwoordOnzeker": false,
+  "optiesAangevuld": false,
+  "reconstructieOnvolledig": false,
+  "klassieker": "mannen-vrouwen-toets",
+  "z2": "G3",
+  "verwar": "gepaarde-t",
+  "taal": "nl",
+  "sectie": "tbs8-ongepaard-of-gepaard",
+  "kop": "Ongepaard of gepaard?"
+ },
+ {
+  "id": "2425-t06",
+  "jaar": "2024-2025",
+  "zitting": "jan",
+  "blok": "molenberghs",
+  "nr": 6,
+  "hoofdstuk": 7,
+  "vaardigheid": "rekenen",
+  "vorm": "mc",
+  "type": "rekenen",
+  "stam": "Een 2 × 2-tabel bevat in één cel het getal 1 en in de drie andere cellen 0. Wat is de p-waarde van de toets op onafhankelijkheid?",
+  "opties": [
+   {
+    "tekst": "p = 1",
+    "juist": true
+   },
+   {
+    "tekst": "p = 0",
+    "waarom": "Een p-waarde van 0 zou sterke evidentie tegen H₀ betekenen; hier is er geen enkele."
+   },
+   {
+    "tekst": "p = 0,5",
+    "waarom": "Er is maar één tabel mogelijk met deze randtotalen; die heeft kans 1."
+   },
+   {
+    "tekst": "p = 0,25",
+    "waarom": "Je deelt niet door het aantal cellen; de enige mogelijke tabel is de geobserveerde."
+   }
+  ],
+  "uitleg": "Met deze randtotalen is er maar één mogelijke tabel: de verwachte tabel is gelijk aan de geobserveerde (O = E), dus X² = 0 en p = 1. Geen enkele evidentie tegen H₀.",
+  "concepten": [
+   "p-gelijk-1",
+   "fisher-exact"
+  ],
+  "antwoordOnzeker": false,
+  "optiesAangevuld": false,
+  "reconstructieOnvolledig": false,
+  "z2": "F6",
+  "taal": "nl",
+  "sectie": "tbs7-tabel-waar-o-e",
+  "kop": "Een tabel waar O = E: p = 1"
+ },
+ {
+  "id": "2425-t07",
+  "jaar": "2024-2025",
+  "zitting": "jan",
+  "blok": "molenberghs",
+  "nr": 7,
+  "hoofdstuk": 7,
+  "vaardigheid": "rekenen",
+  "vorm": "mc",
+  "type": "rekenen",
+  "stam": "Hoeveel vrijheidsgraden heeft de chi-kwadraattoets voor een kruistabel met 5 rijen en 4 kolommen?",
+  "opties": [
+   {
+    "tekst": "12",
+    "juist": true
+   },
+   {
+    "tekst": "20",
+    "waarom": "Dat is het aantal cellen (5 × 4)."
+   },
+   {
+    "tekst": "9",
+    "waarom": "Dat is 5 + 4; de formule is (r − 1)(k − 1)."
+   },
+   {
+    "tekst": "7",
+    "waarom": "Dat is (5 − 1) + (4 − 1); je moet vermenigvuldigen, niet optellen."
+   }
+  ],
+  "uitleg": "df = (5 − 1)(4 − 1) = 4 × 3 = 12.",
+  "concepten": [
+   "vrijheidsgraden-chi2"
+  ],
+  "antwoordOnzeker": false,
+  "optiesAangevuld": true,
+  "reconstructieOnvolledig": false,
+  "klassieker": "vrijheidsgraden",
+  "z2": "F4",
+  "opmerking": "Enkel het antwoord (12) gereconstrueerd; afleiders aangevuld.",
+  "taal": "nl",
+  "sectie": "tbs7-vrijheidsgraden",
+  "kop": "Vrijheidsgraden"
+ },
+ {
+  "id": "2425-t08",
+  "jaar": "2024-2025",
+  "zitting": "jan",
+  "blok": "molenberghs",
+  "nr": 8,
+  "hoofdstuk": 7,
+  "vaardigheid": "begrijpen",
+  "vorm": "mc",
+  "type": "kennis",
+  "stam": "Welke stelling over het kritisch punt van de chi-kwadraatverdeling (α = 0,05) is juist?",
+  "opties": [
+   {
+    "tekst": "Als het aantal vrijheidsgraden afneemt, neemt het kritisch punt ook af.",
+    "juist": true
+   },
+   {
+    "tekst": "Als het aantal vrijheidsgraden afneemt, neemt het kritisch punt toe.",
+    "waarom": "Omgekeerd: 3,84 bij 1 vrijheidsgraad, 5,99 bij 2."
+   },
+   {
+    "tekst": "Het kritisch punt is altijd 3,84, ongeacht de vrijheidsgraden.",
+    "waarom": "3,84 geldt enkel bij 1 vrijheidsgraad."
+   },
+   {
+    "tekst": "Het kritisch punt is altijd 1,96.",
+    "waarom": "1,96 is het kritisch punt van de standaardnormale verdeling; 1,96² = 3,84 bij χ² met 1 vrijheidsgraad."
+   }
+  ],
+  "uitleg": "Hoe meer vrijheidsgraden, hoe groter het kritisch punt (3,84 bij 1; 5,99 bij 2). Dus minder vrijheidsgraden → kleiner kritisch punt.",
+  "concepten": [
+   "kritisch-punt"
+  ],
+  "antwoordOnzeker": false,
+  "optiesAangevuld": true,
+  "reconstructieOnvolledig": false,
+  "klassieker": "kritisch-punt-df",
+  "z2": "F5",
+  "opmerking": "Gereconstrueerd als losse stelling; opties aangevuld.",
+  "taal": "nl",
+  "sectie": "tbs7-kritisch-punt-p-waarde",
+  "kop": "Het kritisch punt en de p-waarde"
+ },
+ {
+  "id": "2425-t09",
+  "jaar": "2024-2025",
+  "zitting": "jan",
+  "blok": "molenberghs",
+  "nr": 9,
+  "hoofdstuk": 5,
+  "vaardigheid": "rekenen",
+  "vorm": "mc",
+  "type": "formule-kiezen",
+  "stam": "Welke formule geeft het 95%-betrouwbaarheidsinterval voor een gemiddelde (s = standaardafwijking, n = steekproefgrootte)?",
+  "opties": [
+   {
+    "tekst": "$\\bar{x} \\pm 1{,}96\\cdot s/\\sqrt{n}$",
+    "juist": true
+   },
+   {
+    "tekst": "$\\bar{x} \\pm 1{,}96\\cdot s/n$",
+    "waarom": "Je deelt door de wortel van n, niet door n."
+   },
+   {
+    "tekst": "$\\bar{x} \\pm 1{,}96\\cdot s^2/n$",
+    "waarom": "s²/n is het kwadraat van de standaardfout, niet de standaardfout."
+   },
+   {
+    "tekst": "$\\bar{x} \\pm 1{,}96\\cdot s^2/\\sqrt{n}$",
+    "waarom": "Gebruik de standaardafwijking s, niet de variantie s²."
+   }
+  ],
+  "uitleg": "Standaardfout = s/√n; 95%-BI = x̄ ± 1,96 · s/√n.",
+  "concepten": [
+   "bi",
+   "standaardfout"
+  ],
+  "antwoordOnzeker": false,
+  "optiesAangevuld": false,
+  "reconstructieOnvolledig": false,
+  "klassieker": "bi-formule",
+  "z2": "E3",
+  "verwar": "standaardafwijking",
+  "taal": "nl",
+  "sectie": "tbs5-standaardafwijking-standaardfout-1-96",
+  "kop": "Standaardafwijking, standaardfout en de 1,96"
+ },
+ {
+  "id": "2425-t10",
+  "jaar": "2024-2025",
+  "zitting": "jan",
+  "blok": "molenberghs",
+  "nr": 10,
+  "hoofdstuk": 7,
+  "vaardigheid": "begrijpen",
+  "vorm": "mc",
+  "type": "kennis",
+  "stam": "Wat gebeurt er met afwijkende (invloedrijke) observaties in een 2 × 2-tabel?",
+  "opties": [
+   {
+    "tekst": "Het probleem komt niet voor.",
+    "juist": true
+   },
+   {
+    "tekst": "Ze worden soms weggehaald.",
+    "waarom": "Dat geldt bij lineaire regressie, niet bij een kruistabel."
+   },
+   {
+    "tekst": "Ze worden altijd weggehaald.",
+    "waarom": "Gegevens verwijder je nooit automatisch."
+   },
+   {
+    "tekst": "Ze worden nooit weggehaald.",
+    "waarom": "In een kruistabel valt er niets weg te halen: er bestaan geen extreme waarden."
+   }
+  ],
+  "uitleg": "In een kruistabel heeft elke persoon een categorie; extreme waarden zoals bij continue gegevens bestaan niet.",
+  "concepten": [
+   "invloedrijk-kruistabel"
+  ],
+  "antwoordOnzeker": true,
+  "optiesAangevuld": false,
+  "reconstructieOnvolledig": false,
+  "klassieker": "invloedrijk-2x2",
+  "z2": "F8",
+  "verwar": "invloedrijk-regressie",
+  "opmerking": "Niet bevestigd: de reconstructie geeft geen antwoord.",
+  "taal": "nl",
+  "sectie": "tbs7-invloedrijke-observaties-kruistabel",
+  "kop": "Invloedrijke observaties in een kruistabel"
+ },
+ {
+  "id": "2425-t11",
+  "jaar": "2024-2025",
+  "zitting": "jan",
+  "blok": "molenberghs",
+  "nr": 11,
+  "hoofdstuk": 9,
+  "vaardigheid": "begrijpen",
+  "vorm": "mc",
+  "type": "kennis",
+  "stam": "Bij lineaire regressie kijk je drie aannames na. Welke hoort er niet bij?",
+  "opties": [
+   {
+    "tekst": "Enkel positieve waarden",
+    "juist": true
+   },
+   {
+    "tekst": "Lineariteit",
+    "waarom": "Wel een aanname."
+   },
+   {
+    "tekst": "Normaliteit van de residuen",
+    "waarom": "Wel een aanname."
+   },
+   {
+    "tekst": "Homoscedasticiteit (constante variantie)",
+    "waarom": "Wel een aanname."
+   }
+  ],
+  "uitleg": "Aannames: lineariteit, normaliteit, constante variantie.",
+  "concepten": [
+   "regressie-aannames"
+  ],
+  "antwoordOnzeker": false,
+  "optiesAangevuld": false,
+  "reconstructieOnvolledig": false,
+  "klassieker": "regressie-assumptie",
+  "z2": "G6",
+  "taal": "nl",
+  "sectie": "tbs9-drie-aannames",
+  "kop": "De drie aannames"
+ },
+ {
+  "id": "2425-t12",
+  "jaar": "2024-2025",
+  "zitting": "jan",
+  "blok": "molenberghs",
+  "nr": 12,
+  "hoofdstuk": 5,
+  "vaardigheid": "begrijpen",
+  "vorm": "mc",
+  "type": "kennis",
+  "stam": "X is een binaire variabele (ja = 1, nee = 0). Welke uitspraak is juist?",
+  "opties": [
+   {
+    "tekst": "Het gemiddelde van X is de proportie 'ja'.",
+    "juist": true
+   },
+   {
+    "tekst": "Het gemiddelde van X is altijd 0,5.",
+    "waarom": "Het gemiddelde hangt af van hoeveel personen 'ja' antwoorden."
+   },
+   {
+    "tekst": "De variantie van X moet je apart berekenen, ze volgt niet uit het gemiddelde.",
+    "waarom": "Bij binaire gegevens volgt de variantie rechtstreeks uit het gemiddelde: s² = n/(n − 1) · x̄(1 − x̄)."
+   },
+   {
+    "tekst": "X is een aantal (count).",
+    "waarom": "Een aantal neemt de waarden 0, 1, 2, 3, … aan; X heeft er maar twee."
+   }
+  ],
+  "uitleg": "Bij 0/1-codering is x̄ = de proportie 'ja', en de variantie volgt uit x̄. Daarom rapporteer je bij binaire gegevens enkel percentages.",
+  "concepten": [
+   "binaire-variabele"
+  ],
+  "antwoordOnzeker": true,
+  "optiesAangevuld": true,
+  "reconstructieOnvolledig": true,
+  "klassieker": "binaire-variabele",
+  "z2": "E11",
+  "opmerking": "Opties en antwoord niet gereconstrueerd; beredeneerd in Z2 E11.",
+  "taal": "nl",
+  "sectie": "tbs5-percentages-binaire-gegevens",
+  "kop": "Percentages: binaire gegevens"
+ },
+ {
+  "id": "2425-t13",
+  "jaar": "2024-2025",
+  "zitting": "jan",
+  "blok": "molenberghs",
+  "nr": 13,
+  "hoofdstuk": 7,
+  "vaardigheid": "herkennen",
+  "vorm": "mc",
+  "type": "toetskeuze",
+  "stam": "Een allergietest wordt bij elke persoon op de linker- en de rechterarm gedaan (reactie ja/nee). H₀: de kans op een reactie is aan beide armen gelijk. Welke toets?",
+  "opties": [
+   {
+    "tekst": "McNemar-toets",
+    "juist": true
+   },
+   {
+    "tekst": "Fisher-exacte toets of chi-kwadraattoets",
+    "waarom": "Toetsen onafhankelijkheid, niet gelijke kansen in gepaarde metingen."
+   },
+   {
+    "tekst": "Cochran-Mantel-Haenszel-toets",
+    "waarom": "Voor meerdere strata, niet voor gepaarde metingen."
+   },
+   {
+    "tekst": "Gepaarde t-toets",
+    "waarom": "Voor een continue uitkomst; hier is de uitkomst binair."
+   }
+  ],
+  "uitleg": "Gepaard + binair + gelijke kansen → McNemar.",
+  "concepten": [
+   "mcnemar"
+  ],
+  "antwoordOnzeker": false,
+  "optiesAangevuld": false,
+  "reconstructieOnvolledig": false,
+  "klassieker": "allergie-mcnemar",
+  "z2": "F1",
+  "verwar": "chi2-onafhankelijkheid",
+  "taal": "nl",
+  "sectie": "tbs7-twee-verschillende-vragen-dezelfde",
+  "kop": "Twee verschillende vragen bij dezelfde gepaarde tabel"
+ },
+ {
+  "id": "2425-t14",
+  "jaar": "2024-2025",
+  "zitting": "jan",
+  "blok": "molenberghs",
+  "nr": 14,
+  "hoofdstuk": 7,
+  "vaardigheid": "herkennen",
+  "vorm": "mc",
+  "type": "toetskeuze",
+  "stam": "Zelfde allergietest op beide armen, maar nu H₀: de reacties aan beide armen zijn onafhankelijk. Welke toets?",
+  "opties": [
+   {
+    "tekst": "Fisher-exacte toets of chi-kwadraattoets",
+    "juist": true
+   },
+   {
+    "tekst": "McNemar-toets",
+    "waarom": "McNemar toetst gelijke kansen, niet onafhankelijkheid."
+   },
+   {
+    "tekst": "Cochran-Mantel-Haenszel-toets",
+    "waarom": "Voor gestratificeerde tabellen."
+   },
+   {
+    "tekst": "Gepaarde t-toets",
+    "waarom": "Voor een continue uitkomst."
+   }
+  ],
+  "uitleg": "Onafhankelijkheid (verband) → χ² of Fisher, ook als de gegevens gepaard zijn.",
+  "concepten": [
+   "chi2-onafhankelijkheid"
+  ],
+  "antwoordOnzeker": false,
+  "optiesAangevuld": false,
+  "reconstructieOnvolledig": false,
+  "klassieker": "allergie-chi2",
+  "z2": "F2",
+  "verwar": "mcnemar",
+  "taal": "nl",
+  "sectie": "tbs7-twee-verschillende-vragen-dezelfde",
+  "kop": "Twee verschillende vragen bij dezelfde gepaarde tabel"
+ },
+ {
+  "id": "2425-t15",
+  "jaar": "2024-2025",
+  "zitting": "jan",
+  "blok": "molenberghs",
+  "nr": 15,
+  "hoofdstuk": 5,
+  "vaardigheid": "begrijpen",
+  "vorm": "mc",
+  "type": "kennis",
+  "stam": "Welke uitspraak over het gemiddelde en de mediaan is juist?",
+  "opties": [
+   {
+    "tekst": "De mediaan is soms groter, soms kleiner en soms gelijk aan het gemiddelde.",
+    "juist": true
+   },
+   {
+    "tekst": "De mediaan is altijd gelijk aan het gemiddelde.",
+    "waarom": "Enkel bij symmetrische gegevens."
+   },
+   {
+    "tekst": "De mediaan is altijd groter dan het gemiddelde.",
+    "waarom": "Bij rechtsscheve gegevens is het gemiddelde groter."
+   },
+   {
+    "tekst": "De mediaan is altijd kleiner dan het gemiddelde.",
+    "waarom": "Bij linksscheve gegevens is het gemiddelde kleiner."
+   }
+  ],
+  "uitleg": "Symmetrisch: gelijk. Rechtsscheef: gemiddelde schuift naar de lange staart rechts (groter dan de mediaan). Linksscheef: omgekeerd.",
+  "concepten": [
+   "locatiematen"
+  ],
+  "antwoordOnzeker": false,
+  "optiesAangevuld": false,
+  "reconstructieOnvolledig": false,
+  "z2": "E8",
+  "taal": "nl",
+  "sectie": "tbs5-locatiematen",
+  "kop": "Locatiematen"
+ },
+ {
+  "id": "2425-t16",
+  "jaar": "2024-2025",
+  "zitting": "jan",
+  "blok": "molenberghs",
+  "nr": 16,
+  "hoofdstuk": 5,
+  "vaardigheid": "begrijpen",
+  "vorm": "mc",
+  "type": "kennis",
+  "stam": "We toetsen H₀: μ = 0 op het 5%-niveau. Wanneer ligt 0 in het 95%-BI?",
+  "opties": [
+   {
+    "tekst": "Als p ≥ 0,05",
+    "juist": true
+   },
+   {
+    "tekst": "Als p < 0,05",
+    "waarom": "Dan is de toets significant en ligt 0 buiten het BI."
+   },
+   {
+    "tekst": "Als p < 0,025",
+    "waarom": "Ook dan is de toets significant."
+   },
+   {
+    "tekst": "Enkel als p = 0,05",
+    "waarom": "Elke p ≥ 0,05 hoort bij een BI dat 0 bevat."
+   }
+  ],
+  "uitleg": "Nulwaarde in het 95%-BI ⇔ niet significant op 5% (p ≥ 0,05).",
+  "concepten": [
+   "bi-toets-dualiteit"
+  ],
+  "antwoordOnzeker": false,
+  "optiesAangevuld": true,
+  "reconstructieOnvolledig": false,
+  "klassieker": "bi-p-dualiteit",
+  "z2": "E5",
+  "opmerking": "Eén optie was in de reconstructie weggelaten ('…'); aangevuld.",
+  "taal": "nl",
+  "sectie": "tbs5-hypothesetoets-betrouwbaarheidsinterval-twee-kanten",
+  "kop": "Hypothesetoets en betrouwbaarheidsinterval: twee kanten van dezelfde munt"
+ },
+ {
+  "id": "2425-t17",
+  "jaar": "2024-2025",
+  "zitting": "jan",
+  "blok": "molenberghs",
+  "nr": 17,
+  "hoofdstuk": 9,
+  "vaardigheid": "herkennen",
+  "vorm": "mc",
+  "type": "toetskeuze",
+  "stam": "Onderzoeksvraag: is er vóór het dieet een verband tussen lengte en gewicht? Welke techniek (aannames voldaan)?",
+  "opties": [
+   {
+    "tekst": "Lineaire regressie",
+    "juist": true
+   },
+   {
+    "tekst": "Chi-kwadraattoets",
+    "waarom": "Voor categorische gegevens; lengte en gewicht zijn continu."
+   },
+   {
+    "tekst": "1-weg-ANOVA",
+    "waarom": "Voor een continue uitkomst in meerdere groepen; hier zijn er geen groepen."
+   },
+   {
+    "tekst": "Gepaarde t-toets",
+    "waarom": "Voor dezelfde grootheid twee keer gemeten bij dezelfde persoon."
+   }
+  ],
+  "uitleg": "Twee continue variabelen en een vraag naar een verband → lineaire regressie.",
+  "concepten": [
+   "toetskeuze",
+   "regressie"
+  ],
+  "antwoordOnzeker": false,
+  "optiesAangevuld": false,
+  "reconstructieOnvolledig": false,
+  "z2": "G5",
+  "opmerking": "Voorbeeldvraag uit de slides die op het examen terugkwam.",
+  "taal": "nl",
+  "sectie": "tbs10-welke-toets-welke-vraag",
+  "kop": "Welke toets bij welke vraag?"
+ },
+ {
+  "id": "2425-t18",
+  "jaar": "2024-2025",
+  "zitting": "jan",
+  "blok": "molenberghs",
+  "nr": 18,
+  "hoofdstuk": 8,
+  "vaardigheid": "begrijpen",
+  "vorm": "foute-stelling",
+  "type": "foute-stelling",
+  "stam": "Je vergelijkt de gemiddelden van twee groepen; normaliteit is voldaan. Welke uitspraak over de t-toets is fout?",
+  "opties": [
+   {
+    "tekst": "Je moet een gepaarde t-toets gebruiken, want die is altijd preciezer.",
+    "juist": true
+   },
+   {
+    "tekst": "Je kan altijd een ongepaarde t-toets gebruiken.",
+    "waarom": "Juist: ook bij gepaarde gegevens blijft ze geldig, alleen minder efficiënt."
+   },
+   {
+    "tekst": "De gepaarde t-toets is nauwkeuriger bij positieve correlatie tussen de metingen.",
+    "waarom": "Juist: positieve correlatie verkleint de variantie van het verschil."
+   },
+   {
+    "tekst": "Beide t-toetsen vergelijken gemiddelden.",
+    "waarom": "Juist."
+   }
+  ],
+  "uitleg": "Gepaard kan enkel bij gepaarde gegevens en is dan preciezer bij positieve correlatie; het is nooit verplicht.",
+  "concepten": [
+   "gepaarde-t",
+   "correlatie-gepaard"
+  ],
+  "antwoordOnzeker": true,
+  "optiesAangevuld": true,
+  "reconstructieOnvolledig": false,
+  "klassieker": "gepaard-ongepaard",
+  "z2": "G1",
+  "verwar": "ongepaarde-t",
+  "opmerking": "Opties in 2024-2025 onvolledig; aangevuld met de reeks van 2025-2026. Welke optie fout was, is niet genoteerd.",
+  "taal": "nl",
+  "sectie": "tbs8-ongepaard-of-gepaard",
+  "kop": "Ongepaard of gepaard?"
+ },
+ {
+  "id": "2324-x01",
+  "jaar": "2023-2024",
+  "zitting": "jan",
+  "blok": "vandamme",
+  "nr": 1,
+  "hoofdstuk": 2,
+  "vaardigheid": "herkennen",
+  "vorm": "mc",
+  "type": "design-abstract",
+  "stam": "Een Engels abstract beschrijft een studie die vertrekt van patiënten mét een aandoening en vergelijkbare personen zonder die aandoening, en terugkijkt naar hun vroegere blootstelling; het resultaat is een odds ratio. Welk soort onderzoek is dit?",
+  "opties": [
+   {
+    "tekst": "Patiënt-controleonderzoek (case-control)",
+    "juist": true
+   },
+   {
+    "tekst": "Cohortonderzoek",
+    "waarom": "Een cohort vertrekt van de blootstelling en volgt mensen vooruit in de tijd."
+   },
+   {
+    "tekst": "RCT",
+    "waarom": "Er wordt niets toegewezen of gerandomiseerd."
+   },
+   {
+    "tekst": "Systematic review",
+    "waarom": "Er worden geen studies verzameld, maar personen onderzocht."
+   }
+  ],
+  "uitleg": "Vertrekken van zieken (cases) en gezonden (controles), terugkijken naar de blootstelling, odds ratio → case-control.",
+  "concepten": [
+   "design-case-control"
+  ],
+  "antwoordOnzeker": false,
+  "optiesAangevuld": true,
+  "reconstructieOnvolledig": true,
+  "klassieker": "abstract-design",
+  "z2": "A10",
+  "verwar": "design-cohort",
+  "opmerking": "Docent niet vermeld in de reconstructie; enkel het antwoord (case-control) gekend. Tekst en opties in eigen woorden.",
+  "taal": "nl",
+  "sectie": "tbs2-patient-controleonderzoek",
+  "kop": "Patiënt-controleonderzoek (case-control)"
+ },
+ {
+  "id": "2324-x02",
+  "jaar": "2023-2024",
+  "zitting": "jan",
+  "blok": "werkzitting",
+  "nr": 1,
+  "hoofdstuk": 13,
+  "vaardigheid": "aflezen",
+  "vorm": "mc",
+  "type": "spss-aflezen",
+  "stam": "Je krijgt een foto van computeroutput met resultaten en vragen over de p-waarde.",
+  "opties": [],
+  "uitleg": "Zoek eerst welke toets het is en welke p-waarde bij de vraag hoort (Sig. van de toets, niet van Levene of Shapiro-Wilk). Vergelijk met α = 0,05 en formuleer het besluit in woorden.",
+  "concepten": [
+   "stappenplan-toets",
+   "p-waarde"
+  ],
+  "antwoordOnzeker": false,
+  "optiesAangevuld": false,
+  "reconstructieOnvolledig": true,
+  "klassieker": "spss-uitvoer",
+  "opmerking": "Geen opties of output gereconstrueerd. Toon-antwoordkaart.",
+  "taal": "nl",
+  "sectie": "tbs13-stappenplan-elke-toets",
+  "kop": "Het stappenplan van elke toets"
+ },
+ {
+  "id": "2324-x03",
+  "jaar": "2023-2024",
+  "zitting": "jan",
+  "blok": "verbakel",
+  "nr": 1,
+  "hoofdstuk": 11,
+  "vaardigheid": "aflezen",
+  "vorm": "mc",
+  "type": "roos",
+  "stam": "Een dartbord met punten: is er bias en/of imprecisie? De punten liggen verspreid en het midden van de wolk ligt naast de roos.",
+  "opties": [
+   {
+    "tekst": "Bias en imprecisie",
+    "juist": true
+   },
+   {
+    "tekst": "Enkel bias",
+    "waarom": "Dan zouden de punten dicht bij elkaar liggen."
+   },
+   {
+    "tekst": "Enkel imprecisie",
+    "waarom": "Dan zou het midden van de wolk in de roos liggen."
+   },
+   {
+    "tekst": "Geen bias en geen imprecisie",
+    "waarom": "Dan zouden de punten dicht bij elkaar in de roos liggen."
+   }
+  ],
+  "uitleg": "Midden van de wolk naast de roos = bias; brede wolk = imprecisie.",
+  "concepten": [
+   "imprecisie",
+   "bias"
+  ],
+  "antwoordOnzeker": true,
+  "optiesAangevuld": true,
+  "reconstructieOnvolledig": true,
+  "klassieker": "roos",
+  "z2": "C2",
+  "opmerking": "De figuur is niet beschreven; aangenomen dat het dezelfde roos is als bij Verbakel vraag 1 (2023-2024).",
+  "taal": "nl",
+  "sectie": "tbs11-bias-tegenover-imprecisie-roos",
+  "kop": "Bias tegenover imprecisie: de roos"
+ },
+ {
+  "id": "2324-x04",
+  "jaar": "2023-2024",
+  "zitting": "jan",
+  "blok": "verbakel",
+  "nr": 2,
+  "hoofdstuk": 12,
+  "vaardigheid": "herkennen",
+  "vorm": "mc",
+  "type": "kennis",
+  "stam": "Waarvoor staat de T in PIRT?",
+  "opties": [
+   {
+    "tekst": "Target condition",
+    "juist": true
+   },
+   {
+    "tekst": "Treatment",
+    "waarom": "PIRT gaat over een test, niet over een behandeling: de valkuil."
+   },
+   {
+    "tekst": "Trial",
+    "waarom": "Een trial is een studie, geen onderdeel van PIRT."
+   },
+   {
+    "tekst": "Total",
+    "waarom": "Geen onderdeel van PIRT."
+   }
+  ],
+  "uitleg": "P = patient, I = index test, R = reference standard, T = target condition (de aandoening die je wil aantonen of uitsluiten).",
+  "concepten": [
+   "pirt"
+  ],
+  "antwoordOnzeker": false,
+  "optiesAangevuld": true,
+  "reconstructieOnvolledig": false,
+  "klassieker": "pirt-letter",
+  "z2": "D2",
+  "opmerking": "De derde optie ('T…') is afgekapt; 'Target condition' aangevuld.",
+  "taal": "nl",
+  "sectie": "tbs12-pirt-pico-diagnostische-studie",
+  "kop": "PIRT: de PICO van een diagnostische studie"
+ },
+ {
+  "id": "2324-x05",
+  "jaar": "2023-2024",
+  "zitting": "jan",
+  "blok": "vandamme",
+  "nr": 2,
+  "hoofdstuk": 3,
+  "vaardigheid": "begrijpen",
+  "vorm": "mc",
+  "type": "foute-stelling",
+  "stam": "Als tandarts wil je nagaan of een onderzoek bruikbaar is voor je praktijk. Waar hoef je bij het beoordelen niet op te letten?",
+  "opties": [
+   {
+    "tekst": "De PICO-vraag die het onderzoek zelf formuleerde",
+    "juist": true
+   },
+   {
+    "tekst": "De validiteit van het onderzoek",
+    "waarom": "Een beoordelingscriterium (interne validiteit)."
+   },
+   {
+    "tekst": "Het belang (de meerwaarde) van de resultaten",
+    "waarom": "Een beoordelingscriterium (effectgrootte, precisie)."
+   },
+   {
+    "tekst": "De toepasbaarheid van de behandeling in je praktijk",
+    "waarom": "Een beoordelingscriterium (externe validiteit)."
+   }
+  ],
+  "uitleg": "Beoordelen = validiteit, belang en toepasbaarheid. De PICO stel je zelf op in stap 2 van EBD.",
+  "concepten": [
+   "literatuur-beoordelen"
+  ],
+  "antwoordOnzeker": true,
+  "optiesAangevuld": true,
+  "reconstructieOnvolledig": true,
+  "klassieker": "literatuur-beoordelen",
+  "z2": "B6",
+  "opmerking": "Twee opties ontbreken in de reconstructie; aangevuld zoals in 2024-2025. Welke optie het juiste antwoord was, is niet gekend.",
+  "taal": "nl",
+  "sectie": "tbs3-literatuur-beoordelen",
+  "kop": "Literatuur beoordelen"
+ },
+ {
+  "id": "2324-x06",
+  "jaar": "2023-2024",
+  "zitting": "jan",
+  "blok": "verbakel",
+  "nr": 3,
+  "hoofdstuk": 11,
+  "vaardigheid": "begrijpen",
+  "vorm": "mc",
+  "type": "kennis",
+  "stam": "Wat is het best voor een meting of studie?",
+  "opties": [
+   {
+    "tekst": "Hoge precisie en lage bias",
+    "juist": true
+   },
+   {
+    "tekst": "Lage precisie en lage bias",
+    "waarom": "Geen bias, maar telkens een andere fout: de schatting is onzeker."
+   },
+   {
+    "tekst": "Hoge precisie en hoge bias",
+    "waarom": "Precies, maar systematisch naast de waarheid."
+   },
+   {
+    "tekst": "Lage precisie en hoge bias",
+    "waarom": "Verspreid én naast de waarheid: de slechtste combinatie."
+   }
+  ],
+  "uitleg": "Het best: alle schoten dicht bij elkaar (hoge precisie) én in het midden (geen bias).",
+  "concepten": [
+   "imprecisie",
+   "bias"
+  ],
+  "antwoordOnzeker": true,
+  "optiesAangevuld": true,
+  "reconstructieOnvolledig": true,
+  "klassieker": "roos",
+  "z2": "C3",
+  "opmerking": "De tweede helft van de opties is afgekapt ('hoge …'); aangenomen dat het om bias gaat. Het kan ook om nauwkeurigheid gaan.",
+  "taal": "nl",
+  "sectie": "tbs11-bias-tegenover-imprecisie-roos",
+  "kop": "Bias tegenover imprecisie: de roos"
+ },
+ {
+  "id": "2324-x07",
+  "jaar": "2023-2024",
+  "zitting": "jan",
+  "blok": "molenberghs",
+  "nr": 1,
+  "hoofdstuk": 10,
+  "vaardigheid": "aflezen",
+  "vorm": "mc",
+  "type": "figuur",
+  "stam": "Je krijgt een grafiek over de hardheid van een materiaal in vier groepen en een ANOVA-tabel met één F-waarde en p-waarde. Welke stelling is juist?",
+  "opties": [
+   {
+    "tekst": "Geen van de andere stellingen",
+    "juist": true
+   },
+   {
+    "tekst": "Groep 3 en 4 verschillen significant.",
+    "waarom": "Een globale F-toets zegt niet welke groepen verschillen."
+   },
+   {
+    "tekst": "Groep 2 en 4 verschillen significant.",
+    "waarom": "Ook dat kan je niet afleiden uit één F-toets."
+   },
+   {
+    "tekst": "Er zijn drie p-waarden.",
+    "waarom": "Een 1-weg-ANOVA-tabel geeft één p-waarde voor de globale F-toets."
+   }
+  ],
+  "uitleg": "De globale F-toets geeft één p-waarde en zegt enkel dat minstens twee groepen verschillen, niet welke. Zonder paarsgewijze vergelijkingen kan je niets zeggen over groep 3 tegenover 4.",
+  "concepten": [
+   "f-toets",
+   "anova"
+  ],
+  "antwoordOnzeker": true,
+  "optiesAangevuld": false,
+  "reconstructieOnvolledig": true,
+  "z2": "G12",
+  "opmerking": "Antwoord niet gereconstrueerd; beredeneerd in Z2 G12 in de veronderstelling dat enkel een F-toets gegeven was. Kan ook een werkzittingsvraag geweest zijn.",
+  "taal": "nl",
+  "sectie": "tbs10-f-toets",
+  "kop": "De F-toets"
+ },
+ {
+  "id": "2324-v01",
+  "jaar": "2023-2024",
+  "zitting": "jan",
+  "blok": "vandamme",
+  "nr": 3,
+  "hoofdstuk": 1,
+  "vaardigheid": "herkennen",
+  "vorm": "mc",
+  "type": "pico",
+  "stam": "Zowel een aardbeiensmoothie als een appelsmoothie veroorzaken glazuurerosie. Je wil weten welke smoothie meer erosie geeft (je drinkt zelf liever appel). Welke PICO is juist?",
+  "opties": [
+   {
+    "tekst": "P: gezonde personen; I: appelsmoothie; C: aardbeiensmoothie; O: mate van glazuurerosie",
+    "juist": true
+   },
+   {
+    "tekst": "P: gezonde personen; I: appelsmoothie; C: geen smoothie; O: mate van glazuurerosie",
+    "waarom": "De vraag vergelijkt twee smoothies; 'geen smoothie' is de verkeerde C."
+   },
+   {
+    "tekst": "P: personen met erosie; I: tandpasta tegen erosie; C: aardbeiensmoothie; O: erosie",
+    "waarom": "De interventie is de smoothie die je wil drinken, niet een behandeling."
+   },
+   {
+    "tekst": "P: gezonde personen; I: appelsmoothie; C: aardbeiensmoothie; O: smaakvoorkeur",
+    "waarom": "De uitkomst moet de erosie zijn, niet de voorkeur."
+   }
+  ],
+  "uitleg": "P = gezonde personen (of hun tanden); I = appelsmoothie; C = aardbeiensmoothie; O = glazuurerosie.",
+  "concepten": [
+   "pico"
+  ],
+  "antwoordOnzeker": false,
+  "optiesAangevuld": true,
+  "reconstructieOnvolledig": true,
+  "klassieker": "pico-casus",
+  "z2": "A3",
+  "opmerking": "Oorspronkelijk één open vraag (PICO én design); hier gesplitst in 2324-v01 en 2324-v02.",
+  "taal": "nl",
+  "sectie": "tbs1-klinisch-probleem-vertalen-pico",
+  "kop": "Een klinisch probleem vertalen in een PICO-vraag"
+ },
+ {
+  "id": "2324-v02",
+  "jaar": "2023-2024",
+  "zitting": "jan",
+  "blok": "vandamme",
+  "nr": 4,
+  "hoofdstuk": 2,
+  "vaardigheid": "herkennen",
+  "vorm": "mc",
+  "type": "design-kiezen",
+  "stam": "Zelfde vraag: is een appelsmoothie minder schadelijk voor het glazuur dan een aardbeiensmoothie? Welk design is het meest geschikt?",
+  "opties": [
+   {
+    "tekst": "RCT",
+    "juist": true
+   },
+   {
+    "tekst": "Patiënt-controleonderzoek",
+    "waarom": "Past bij oorzaakvragen over zeldzame aandoeningen, niet bij 'is A beter dan B'."
+   },
+   {
+    "tekst": "Cross-sectioneel onderzoek",
+    "waarom": "Een momentopname; geschikt voor diagnose of prevalentie."
+   },
+   {
+    "tekst": "Expertopinie",
+    "waarom": "Laagste niveau van evidentie, geen onderzoeksdesign om dit te beantwoorden."
+   }
+  ],
+  "uitleg": "'Is A beter (minder schadelijk) dan B?' is een therapie/preventievraag → RCT.",
+  "concepten": [
+   "design-keuze",
+   "design-rct"
+  ],
+  "antwoordOnzeker": false,
+  "optiesAangevuld": true,
+  "reconstructieOnvolledig": true,
+  "klassieker": "design-bij-vraag",
+  "z2": "A3",
+  "taal": "nl",
+  "sectie": "tbs2-juiste-design-juiste-vraag",
+  "kop": "Het juiste design bij de juiste vraag"
+ },
+ {
+  "id": "2324-vb01",
+  "jaar": "2023-2024",
+  "zitting": "jan",
+  "blok": "verbakel",
+  "nr": 4,
+  "hoofdstuk": 11,
+  "vaardigheid": "aflezen",
+  "vorm": "mc",
+  "type": "roos",
+  "stam": "Op een roos liggen de punten verspreid rond een punt dat niet in de roos ligt. Wat is er aanwezig?",
+  "opties": [
+   {
+    "tekst": "Wel imprecisie en wel bias",
+    "juist": true
+   },
+   {
+    "tekst": "Wel imprecisie en geen bias",
+    "waarom": "Het centrum van de wolk ligt niet in de roos: er is wel bias."
+   },
+   {
+    "tekst": "Geen imprecisie en wel bias",
+    "waarom": "De punten liggen verspreid: er is wel imprecisie."
+   },
+   {
+    "tekst": "Geen imprecisie en geen bias",
+    "waarom": "Beide fouten zijn aanwezig."
+   }
+  ],
+  "uitleg": "Centrum naast de roos = bias; verspreid = imprecisie.",
+  "concepten": [
+   "imprecisie",
+   "bias"
+  ],
+  "antwoordOnzeker": false,
+  "optiesAangevuld": true,
+  "reconstructieOnvolledig": false,
+  "klassieker": "roos",
+  "z2": "C2",
+  "opmerking": "Vierde optie afgekapt; aangevuld.",
+  "taal": "nl",
+  "sectie": "tbs11-bias-tegenover-imprecisie-roos",
+  "kop": "Bias tegenover imprecisie: de roos"
+ },
+ {
+  "id": "2324-vb02",
+  "jaar": "2023-2024",
+  "zitting": "jan",
+  "blok": "verbakel",
+  "nr": 5,
+  "hoofdstuk": 11,
+  "vaardigheid": "herkennen",
+  "vorm": "mc",
+  "type": "design-abstract",
+  "stam": "Lange tekst: welk soort onderzoek wordt hier beschreven?",
+  "opties": [],
+  "uitleg": "Zoek de herkenningspunten: randomisatie naar interventie en controle → RCT; opvolgen van blootgestelden en niet-blootgestelden → cohort; vertrekken van zieken en gezonden → case-control; systematische zoektocht en pooling → systematic review/meta-analyse; indextest tegenover referentiestandaard → diagnostische studie.",
+  "concepten": [
+   "design-keuze"
+  ],
+  "antwoordOnzeker": false,
+  "optiesAangevuld": false,
+  "reconstructieOnvolledig": true,
+  "klassieker": "abstract-design",
+  "opmerking": "Tekst en antwoord niet gereconstrueerd. Toon-antwoordkaart.",
+  "taal": "nl",
+  "sectie": "tbs2-juiste-design-juiste-vraag",
+  "kop": "Het juiste design bij de juiste vraag"
+ },
+ {
+  "id": "2324-vb03",
+  "jaar": "2023-2024",
+  "zitting": "jan",
+  "blok": "verbakel",
+  "nr": 6,
+  "hoofdstuk": 2,
+  "vaardigheid": "herkennen",
+  "vorm": "mc",
+  "type": "design-kiezen",
+  "stam": "Obesitas bij meisjes: welk onderzoek past daar het best bij?",
+  "opties": [],
+  "uitleg": "Kijk naar het domein van de vraag. Oorzaken of risicofactoren → cohort (of patiënt-controle); prevalentie op één moment → cross-sectioneel; effect van een behandeling (dieet, sport) → RCT.",
+  "concepten": [
+   "design-keuze",
+   "domeinen"
+  ],
+  "antwoordOnzeker": true,
+  "optiesAangevuld": false,
+  "reconstructieOnvolledig": true,
+  "klassieker": "design-bij-vraag",
+  "z2": "A6",
+  "opmerking": "Vraag en opties onvolledig; antwoord hangt af van de precieze onderzoeksvraag.",
+  "taal": "nl",
+  "sectie": "tbs2-juiste-design-juiste-vraag",
+  "kop": "Het juiste design bij de juiste vraag"
+ },
+ {
+  "id": "2324-vb04",
+  "jaar": "2023-2024",
+  "zitting": "jan",
+  "blok": "verbakel",
+  "nr": 7,
+  "hoofdstuk": 3,
+  "vaardigheid": "herkennen",
+  "vorm": "mc",
+  "type": "kennis",
+  "stam": "In een studie weten de patiënten of ze een placebo of het echte middel nemen. Welke bias ontstaat daardoor vooral?",
+  "opties": [
+   {
+    "tekst": "Informatiebias",
+    "juist": true
+   },
+   {
+    "tekst": "Selectiebias",
+    "waarom": "Gaat over de samenstelling van de groepen, niet over de meting van de uitkomst."
+   },
+   {
+    "tekst": "Publicatiebias",
+    "waarom": "Gaat over welke studies gepubliceerd worden."
+   },
+   {
+    "tekst": "Verificatiebias",
+    "waarom": "Hoort bij diagnostische studies (niet iedereen krijgt de referentiestandaard)."
+   }
+  ],
+  "uitleg": "Weten welke behandeling je krijgt, beïnvloedt hoe je je klachten rapporteert: een fout in de meting van de uitkomst = informatiebias (als vorm responsbias bij sociaal wenselijk antwoorden). Remedie: blindering van de patiënt.",
+  "concepten": [
+   "informatiebias",
+   "blindering"
+  ],
+  "antwoordOnzeker": true,
+  "optiesAangevuld": true,
+  "reconstructieOnvolledig": true,
+  "z2": "B5",
+  "verwar": "selectiebias",
+  "opmerking": "Echte opties: informatiebias / responsbias / … / …. Omdat beide verdedigbaar zijn, is responsbias hier weggelaten; het antwoord is beredeneerd, niet bevestigd.",
+  "taal": "nl",
+  "sectie": "tbs3-soorten-bias",
+  "kop": "Soorten bias"
+ },
+ {
+  "id": "2324-w01",
+  "jaar": "2023-2024",
+  "zitting": "jan",
+  "blok": "werkzitting",
+  "nr": 2,
+  "hoofdstuk": 13,
+  "vaardigheid": "aflezen",
+  "vorm": "mc",
+  "type": "spss-aflezen",
+  "stam": "Grote werkzittingsvraag: het effect van een test op het niet voorschrijven van antibiotica, met SPSS-output.",
+  "opties": [],
+  "uitleg": "Stappenplan: uitkomst = antibiotica ja/nee (categorisch), groepen = met of zonder test (onafhankelijk) → kruistabel. Kijk naar de verwachte aantallen (χ² of Fisher), lees de juiste p-waarde en de odds ratio met haar 95%-BI (bevat het BI 1?). Formuleer het besluit in woorden.",
+  "concepten": [
+   "spss-chi2",
+   "odds-ratio"
+  ],
+  "antwoordOnzeker": false,
+  "optiesAangevuld": false,
+  "reconstructieOnvolledig": true,
+  "klassieker": "spss-uitvoer",
+  "z2": "H8",
+  "opmerking": "Enkel het onderwerp is gereconstrueerd. Toon-antwoordkaart / casus voor de SPSS-trainer.",
+  "taal": "nl",
+  "sectie": "tbs13-kruistabellen-spss",
+  "kop": "Kruistabellen in SPSS"
+ },
+ {
+  "id": "2324-m01",
+  "jaar": "2023-2024",
+  "zitting": "jan",
+  "blok": "molenberghs",
+  "nr": 2,
+  "hoofdstuk": 5,
+  "vaardigheid": "begrijpen",
+  "vorm": "foute-stelling",
+  "type": "foute-stelling",
+  "stam": "X geeft aan of een patiënt hypertensie heeft (ja/nee). Welke stelling is fout?",
+  "opties": [
+   {
+    "tekst": "X is een aantal.",
+    "juist": true
+   },
+   {
+    "tekst": "X is categorisch.",
+    "waarom": "Juist: twee categorieën."
+   },
+   {
+    "tekst": "X is dichotoom.",
+    "waarom": "Juist: dichotoom = twee waarden."
+   },
+   {
+    "tekst": "X is binair.",
+    "waarom": "Juist: binair = dichotoom."
+   }
+  ],
+  "uitleg": "Een binaire variabele is categorisch, dichotoom en binair. Een aantal (count) neemt waarden 0, 1, 2, 3, … aan.",
+  "concepten": [
+   "binaire-variabele",
+   "soorten-variabelen"
+  ],
+  "antwoordOnzeker": false,
+  "optiesAangevuld": false,
+  "reconstructieOnvolledig": false,
+  "klassieker": "binaire-variabele",
+  "z2": "E10",
+  "taal": "nl",
+  "sectie": "tbs5-percentages-binaire-gegevens",
+  "kop": "Percentages: binaire gegevens"
+ },
+ {
+  "id": "2324-m02",
+  "jaar": "2023-2024",
+  "zitting": "jan",
+  "blok": "vandamme",
+  "nr": 5,
+  "hoofdstuk": 3,
+  "vaardigheid": "rekenen",
+  "vorm": "mc",
+  "type": "rekenen",
+  "stam": "Een tijdschrift kreeg 10 002 citaties naar 729 artikels uit de twee voorgaande jaren. Wat is de impactfactor (hoofdrekenen)?",
+  "opties": [
+   {
+    "tekst": "≈ 13,7",
+    "juist": true
+   },
+   {
+    "tekst": "≈ 12,7",
+    "waarom": "729 × 13 = 9 477 ligt al onder 10 002, dus het resultaat is groter dan 13."
+   },
+   {
+    "tekst": "≈ 14,7",
+    "waarom": "729 × 14 = 10 206 ligt al boven 10 002, dus het resultaat is kleiner dan 14."
+   },
+   {
+    "tekst": "≈ 7,3",
+    "waarom": "Een grootteorde te klein (dat is ongeveer 729/100)."
+   }
+  ],
+  "uitleg": "729 × 13 = 9 477; rest 525; 525/729 ≈ 0,72. IF ≈ 13,7.",
+  "concepten": [
+   "impactfactor"
+  ],
+  "antwoordOnzeker": false,
+  "optiesAangevuld": true,
+  "reconstructieOnvolledig": false,
+  "klassieker": "impactfactor",
+  "z2": "B8",
+  "opmerking": "In de reconstructie onder 'Molenberghs' geplaatst; inhoudelijk H3 (Vandamme). Opties aangevuld.",
+  "taal": "nl",
+  "sectie": "tbs3-impactfactor",
+  "kop": "De impactfactor"
+ },
+ {
+  "id": "2324-m03",
+  "jaar": "2023-2024",
+  "zitting": "jan",
+  "blok": "molenberghs",
+  "nr": 3,
+  "hoofdstuk": 5,
+  "vaardigheid": "rekenen",
+  "vorm": "mc",
+  "type": "formule-kiezen",
+  "stam": "Je krijgt een tabel met waarden en moet de juiste formule (voor het gemiddelde of een andere grootheid) bepalen.",
+  "opties": [],
+  "uitleg": "Ken de basisformules: x̄ = (1/n)·Σxᵢ; s² = (1/(n − 1))·Σ(xᵢ − x̄)²; SE = s/√n; verwacht aantal in een kruistabel E = rijtotaal × kolomtotaal / N.",
+  "concepten": [
+   "locatiematen",
+   "spreidingsmaten"
+  ],
+  "antwoordOnzeker": true,
+  "optiesAangevuld": false,
+  "reconstructieOnvolledig": true,
+  "z2": "F8d",
+  "opmerking": "Reconstructie te onvolledig voor opties. Toon-antwoordkaart.",
+  "taal": "nl",
+  "sectie": "tbs5-locatiematen",
+  "kop": "Locatiematen"
+ },
+ {
+  "id": "2324-m04",
+  "jaar": "2023-2024",
+  "zitting": "jan",
+  "blok": "molenberghs",
+  "nr": 4,
+  "hoofdstuk": 7,
+  "vaardigheid": "begrijpen",
+  "vorm": "mc",
+  "type": "kennis",
+  "stam": "Stelling: logistische regressie kan zowel bij prospectieve als bij retrospectieve studies gebruikt worden.",
+  "opties": [
+   {
+    "tekst": "Juist, omdat ze steunt op de odds ratio, die in beide richtingen geldig is.",
+    "juist": true
+   },
+   {
+    "tekst": "Fout: enkel bij prospectieve studies.",
+    "waarom": "De odds ratio blijft ook in een case-control (retrospectief) geldig."
+   },
+   {
+    "tekst": "Fout: enkel bij retrospectieve studies.",
+    "waarom": "Ook prospectief kan je een odds ratio schatten."
+   },
+   {
+    "tekst": "Fout: enkel bij RCT's.",
+    "waarom": "Geen beperking tot RCT's."
+   }
+  ],
+  "uitleg": "De odds ratio is symmetrisch: ze kan prospectief en retrospectief (case-control) geschat worden. Daarom werkt logistische regressie in beide designs.",
+  "concepten": [
+   "odds-ratio"
+  ],
+  "antwoordOnzeker": false,
+  "optiesAangevuld": true,
+  "reconstructieOnvolledig": false,
+  "z2": "F8c",
+  "opmerking": "geen leerstof THK1 2026–2027 (logistische regressie komt pas in de master; enkel de eigenschap van de odds ratio uit H7).",
+  "taal": "nl",
+  "buitenScope": true,
+  "sectie": "tbs7-associatiemaat-odds-ratio",
+  "kop": "Een associatiemaat: de odds ratio"
+ },
+ {
+  "id": "2324-m05",
+  "jaar": "2023-2024",
+  "zitting": "jan",
+  "blok": "molenberghs",
+  "nr": 5,
+  "hoofdstuk": 7,
+  "vaardigheid": "begrijpen",
+  "vorm": "mc",
+  "type": "kennis",
+  "stam": "Wat gebeurt er met het kritisch punt van de chi-kwadraatverdeling als het aantal vrijheidsgraden toeneemt?",
+  "opties": [
+   {
+    "tekst": "Het neemt toe.",
+    "juist": true
+   },
+   {
+    "tekst": "Het neemt af.",
+    "waarom": "Omgekeerd: 3,84 bij 1 vrijheidsgraad, 5,99 bij 2."
+   },
+   {
+    "tekst": "Het blijft 3,84.",
+    "waarom": "3,84 geldt enkel bij 1 vrijheidsgraad."
+   },
+   {
+    "tekst": "Het nadert 1,96.",
+    "waarom": "Dat geldt voor de t-verdeling bij grote n, niet voor χ²."
+   }
+  ],
+  "uitleg": "Hoe meer vrijheidsgraden, hoe groter het kritisch punt van χ².",
+  "concepten": [
+   "kritisch-punt"
+  ],
+  "antwoordOnzeker": true,
+  "optiesAangevuld": true,
+  "reconstructieOnvolledig": true,
+  "klassieker": "kritisch-punt-df",
+  "z2": "F8b",
+  "verwar": "t-verdeling",
+  "opmerking": "Gereconstrueerd als 'bij toenemende xᵢ ook toenemende q'; de interpretatie q = vrijheidsgraden komt uit Z2 F8b.",
+  "taal": "nl",
+  "sectie": "tbs7-kritisch-punt-p-waarde",
+  "kop": "Het kritisch punt en de p-waarde"
+ }
+]

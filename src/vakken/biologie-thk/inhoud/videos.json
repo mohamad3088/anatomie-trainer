@@ -1,0 +1,1662 @@
+{
+ "bt4-4-1-organisatie-zenuwstelsel": [
+  {
+   "id": "pDr6DDRHvUY",
+   "einde": 144,
+   "titel": "The Peripheral Nervous System: Nerves and Sensory Organs",
+   "kanaal": "Professor Dave Explains",
+   "dekt": "Indeling CZS/PZS, sensorische (afferente) en motorische (efferente) tak, somatisch versus autonoom.",
+   "mist": "Cefalisatie en het zenuwweb van neteldieren; schakelneuronen worden niet apart uitgewerkt."
+  }
+ ],
+ "bt4-neuronen": [
+  {
+   "id": "qOmmqu6_g3s",
+   "start": 32,
+   "einde": 583,
+   "titel": "Neurology | Neuron Anatomy & Function",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Cellichaam, dendrieten, axon, myelineschede en knopen van Ranvier.",
+   "mist": "Projectieneuronen versus interneuronen en de link met epilepsie."
+  }
+ ],
+ "bt4-gliale-cellen": [
+  {
+   "id": "w2gI-IAokJg",
+   "start": 95,
+   "einde": 3396,
+   "titel": "Neurology | Glial Cells: Astrocytes, Oligodendrocytes, Schwann Cells, Ependymal Cells, Microglia",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Astrocyten (bloed-hersenbarrière, opruimen van neurotransmitter), satellietcellen, oligodendrocyten en Schwanncellen (myeline), ependymcellen en microglia.",
+   "mist": "Oorsprong van microglia uit de dooierzak, radiale glia als voorlopers en witte/grijze stof. Lang (± 55 min) en gedetailleerder dan de cursus."
+  }
+ ],
+ "bt4-4-3-rustpotentiaal": [
+  {
+   "id": "Jk_9IhHVOTk",
+   "start": 36,
+   "einde": 743,
+   "titel": "Neurology | Resting Membrane, Graded, Action Potentials",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Ionengradiënten, K⁺-lekkanalen, Na⁺/K⁺-pomp (3 Na⁺ uit, 2 K⁺ in) en negatieve eiwitten: waarom de binnenkant negatief is.",
+   "mist": "De conformatiewissel van de pomp (fosforylatie/defosforylatie) staat niet als apart hoofdstuk."
+  },
+  {
+   "id": "zHJ3h675nNk",
+   "start": 63,
+   "einde": 281,
+   "titel": "Neural Conduction, Action Potential, and Synaptic Transmission",
+   "kanaal": "Professor Dave Explains",
+   "dekt": "Kort overzicht van de rustmembraanpotentiaal (± 4 min).",
+   "mist": "Weinig detail over de pomp en de negatieve eiwitten."
+  }
+ ],
+ "bt4-graduele-potentialen": [
+  {
+   "id": "Jk_9IhHVOTk",
+   "start": 1024,
+   "einde": 1521,
+   "titel": "Neurology | Resting Membrane, Graded, Action Potentials",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Ligand-afhankelijke kanalen, depolarisatie (EPSP) en hyperpolarisatie (IPSP), variabele grootte.",
+   "mist": "De examenvraag over ligand- versus spanningsafhankelijke kanalen moet je zelf koppelen."
+  }
+ ],
+ "bt4-synaptische-integratie": [
+  {
+   "id": "Jk_9IhHVOTk",
+   "start": 1521,
+   "einde": 1885,
+   "titel": "Neurology | Resting Membrane, Graded, Action Potentials",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Spatiale en temporele summatie tot aan de drempel.",
+   "mist": "Het rekenvoorbeeld uit de werkzitting (−70 + 8 + 6 − 5 mV) zit er niet in."
+  }
+ ],
+ "bt4-hoe-ontstaat-hij": [
+  {
+   "id": "zHJ3h675nNk",
+   "start": 477,
+   "einde": 725,
+   "titel": "Neural Conduction, Action Potential, and Synaptic Transmission",
+   "kanaal": "Professor Dave Explains",
+   "dekt": "Korte samenvatting van de fasen van de actiepotentiaal.",
+   "mist": "Weinig detail over de kanalen."
+  },
+  {
+   "id": "Jk_9IhHVOTk",
+   "start": 1885,
+   "einde": 2856,
+   "titel": "Neurology | Resting Membrane, Graded, Action Potentials",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Spanningsafhankelijke Na⁺- en K⁺-kanalen, stijgende fase, repolarisatie, undershoot en de grafiek van de actiepotentiaal.",
+   "mist": "Niets wezenlijks; de video is wel gedetailleerder (activatie- en inactivatiepoort)."
+  }
+ ],
+ "bt4-kenmerken": [
+  {
+   "id": "Jk_9IhHVOTk",
+   "start": 2856,
+   "einde": 3359,
+   "titel": "Neurology | Resting Membrane, Graded, Action Potentials",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Absolute en relatieve refractaire periode (waarom geen summatie van actiepotentialen).",
+   "mist": "Alles-of-niets en frequentiecodering van de prikkelsterkte worden niet als aparte stap behandeld; de vergelijkingstabel graduele potentiaal/actiepotentiaal staat alleen in de samenvatting."
+  }
+ ],
+ "bt4-sneller-geleiden": [
+  {
+   "id": "w2gI-IAokJg",
+   "start": 2133,
+   "einde": 2716,
+   "titel": "Neurology | Glial Cells: Astrocytes, Oligodendrocytes, Schwann Cells, Ependymal Cells, Microglia",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Functie van myeline, saltatorische geleiding en factoren die de geleidingssnelheid bepalen (o.a. diameter).",
+   "mist": "Reuzenaxonen van invertebraten en de vergelijking invertebraat/vertebraat."
+  }
+ ],
+ "bt4-4-6-impulsgeleiding": [
+  {
+   "id": "zHJ3h675nNk",
+   "start": 725,
+   "einde": 885,
+   "titel": "Neural Conduction, Action Potential, and Synaptic Transmission",
+   "kanaal": "Professor Dave Explains",
+   "dekt": "Voortgeleiding langs het axon, gemyeliniseerd versus niet-gemyeliniseerd.",
+   "mist": "De refractaire periode als reden dat de impuls niet terugloopt, wordt maar kort aangeraakt."
+  }
+ ],
+ "bt4-hoe-werkt-chemische-synaps": [
+  {
+   "id": "OGTMvG7fN-M",
+   "start": 435,
+   "einde": 1438,
+   "titel": "Neuromuscular Junction | Neuromuscular Transmission: Part 1",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Uitgewerkt voorbeeld van de neuromusculaire junctie: spanningsafhankelijke Ca²⁺-kanalen, aanmaak en opslag van ACh, SNARE-eiwitten, vrijstelling.",
+   "mist": "Gaat alleen over de neuromusculaire junctie; IPSP en elektrische synaps ontbreken."
+  },
+  {
+   "id": "zHJ3h675nNk",
+   "start": 885,
+   "einde": 1048,
+   "titel": "Neural Conduction, Action Potential, and Synaptic Transmission",
+   "kanaal": "Professor Dave Explains",
+   "dekt": "Ca²⁺-instroom, exocytose van neurotransmitter, binding op postsynaptische receptoren, EPSP/IPSP.",
+   "mist": "Vergelijking met de elektrische synaps (gap junctions) en de manieren om het signaal te stoppen (afbraak, heropname, diffusie) komen weinig aan bod."
+  }
+ ],
+ "bt4-neurotransmitters": [
+  {
+   "id": "LOHKVp8hn7o",
+   "einde": 472,
+   "titel": "Neurotransmitters: Type, Structure, and Function",
+   "kanaal": "Professor Dave Explains",
+   "dekt": "Acetylcholine, aminozuren (glutamaat, GABA, glycine), biogene amines (dopamine, serotonine, noradrenaline), neuropeptiden en NO; directe en indirecte werking.",
+   "mist": "Acetylcholinesterase en AChE-remmers (slangengif), Parkinson, SSRI (Prozac) en presynaptische remming door GABA."
+  }
+ ],
+ "bt4-4-8-verdoving-hoe": [
+  {
+   "id": "Jk_9IhHVOTk",
+   "start": 2856,
+   "einde": 3290,
+   "titel": "Neurology | Resting Membrane, Graded, Action Potentials",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Werking en inactivatie van het spanningsafhankelijke Na⁺-kanaal: precies het kanaal dat lidocaïne blokkeert.",
+   "mist": "Lidocaïne en lokale verdoving zelf worden niet besproken; het verband leg je zelf."
+  }
+ ],
+ "bt4-basisindeling-hersenen": [
+  {
+   "id": "Eo3Dp0h5490",
+   "start": 61,
+   "einde": 615,
+   "titel": "The Central Nervous System: The Brain and Spinal Cord",
+   "kanaal": "Professor Dave Explains",
+   "dekt": "Embryonale hersenblaasjes, grote hersenen, hersenstam en kleine hersenen.",
+   "mist": "De evolutie (voorhersenen worden dominant bij vertebraten) staat er niet in."
+  }
+ ],
+ "bt4-hersenschors": [
+  {
+   "id": "Eo3Dp0h5490",
+   "start": 179,
+   "einde": 499,
+   "titel": "The Central Nervous System: The Brain and Spinal Cord",
+   "kanaal": "Professor Dave Explains",
+   "dekt": "Kwabben en functies van de hersenschors.",
+   "mist": "Details van de cursus over de evolutie van de schors."
+  }
+ ],
+ "bt4-ruggenmerg": [
+  {
+   "id": "Eo3Dp0h5490",
+   "start": 615,
+   "einde": 736,
+   "titel": "The Central Nervous System: The Brain and Spinal Cord",
+   "kanaal": "Professor Dave Explains",
+   "dekt": "Bouw van het ruggenmerg (grijze en witte stof).",
+   "mist": "Kort (± 2 min); dorsale en ventrale wortels weinig uitgewerkt."
+  }
+ ],
+ "bt4-reflexen": [
+  {
+   "id": "IXV4fRC6nPc",
+   "start": 1098,
+   "einde": 1464,
+   "titel": "Neurology | Spinal Cord: Stretch Reflex | Muscle Spindle",
+   "kanaal": "Ninja Nerd",
+   "dekt": "De rekreflex (kniepeesreflex): spierspoel, sensorisch neuron, motorneuron, monosynaptische boog.",
+   "mist": "De terugtrekreflex en polysynaptische reflexen met schakelneuron."
+  }
+ ],
+ "bt4-somatisch-zenuwstelsel": [
+  {
+   "id": "7dZHmKMLdC0",
+   "start": 133,
+   "einde": 315,
+   "titel": "Neurology | Autonomic Nervous System",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Verschil tussen het somatisch en het autonoom zenuwstelsel.",
+   "mist": "Kort; geen verdere details."
+  }
+ ],
+ "bt4-autonoom-zenuwstelsel": [
+  {
+   "id": "DPWEhl7gbu4",
+   "einde": 398,
+   "titel": "The Autonomic Nervous System: Sympathetic and Parasympathetic Divisions",
+   "kanaal": "Professor Dave Explains",
+   "dekt": "Sympathicus en parasympathicus, twee-neuronenketen, effecten op de organen (± 7 min).",
+   "mist": "Neurotransmitters per synaps zijn summier."
+  },
+  {
+   "id": "7dZHmKMLdC0",
+   "start": 315,
+   "einde": 1014,
+   "titel": "Neurology | Autonomic Nervous System",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Sympathicus versus parasympathicus, ganglia en neurotransmitters (ACh, noradrenaline).",
+   "mist": "Uitgebreider dan de cursus (grensstrengganglia)."
+  }
+ ],
+ "bt4-craniale-zenuwen": [
+  {
+   "id": "pDr6DDRHvUY",
+   "start": 706,
+   "einde": 786,
+   "titel": "The Peripheral Nervous System: Nerves and Sensory Organs",
+   "kanaal": "Professor Dave Explains",
+   "dekt": "Korte vermelding van craniale en spinale zenuwen.",
+   "mist": "De lijst van de 12 hersenzenuwen en hun functies."
+  }
+ ],
+ "bt5-5-1-soorten-sensorische": [
+  {
+   "id": "pDr6DDRHvUY",
+   "start": 144,
+   "einde": 233,
+   "titel": "The Peripheral Nervous System: Nerves and Sensory Organs",
+   "kanaal": "Professor Dave Explains",
+   "dekt": "Indeling van sensorische receptoren (mechano-, chemo-, thermo-, foto-, nociceptoren).",
+   "mist": "Indeling naar structuur (vrij zenuwuiteinde versus zintuigcel) en extero/interoreceptoren."
+  }
+ ],
+ "bt5-5-2-stimulus-naar": [
+  {
+   "id": "3Ov6tuhZ2ro",
+   "einde": 153,
+   "titel": "Processing Auditory, Somatosensory, Olfactory, and Gustatory Information",
+   "kanaal": "Professor Dave Explains",
+   "dekt": "Algemene principes van sensorische systemen: transductie van stimulus naar neuraal signaal.",
+   "mist": "Receptorpotentiaal als graduele potentiaal en het rekenvoorbeeld met de drempel."
+  }
+ ],
+ "bt5-andere-mechanoreceptoren": [
+  {
+   "id": "MRl9akfrGQ4",
+   "start": 314,
+   "einde": 776,
+   "titel": "Ascending Tracts | Dorsal Column: Medial Lemniscus Pathway",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Perifere sensorische receptoren van de huid en proprioceptoren (spierspoel).",
+   "mist": "PIEZO-kanalen, baroreceptoren, mechanoreceptoren van het oor en het parodontaal ligament."
+  }
+ ],
+ "bt5-smaak": [
+  {
+   "id": "XCPzPFLn3so",
+   "start": 332,
+   "einde": 1245,
+   "titel": "Neurology | Gustation (Taste Pathway)",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Smaakknoppen, de vijf basissmaken, transductie via GPCR (zoet, bitter, umami) en via ionkanalen (zout, zuur).",
+   "mist": "Niets wezenlijks; de zenuwbanen (vanaf 20:45) zijn extra."
+  }
+ ],
+ "bt5-geur": [
+  {
+   "id": "VoZ4oyikyUs",
+   "start": 637,
+   "einde": 1335,
+   "titel": "Neurology | Olfactory Nerve: Cranial Nerve I",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Geurreceptoren in het neusepitheel en de signaaltransductie (G-eiwit, cAMP).",
+   "mist": "Oplossen in het neusslijm wordt kort genoemd."
+  }
+ ],
+ "bt5-ph-homeostase": [
+  {
+   "id": "fWBhmrrSPUk",
+   "einde": 756,
+   "titel": "Respiratory | Regulation of Breathing: Central & Peripheral Chemoreceptors",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Centrale chemoreceptoren: CO₂ diffundeert in het hersenvocht, H⁺ prikkelt de receptoren, ademhaling stijgt.",
+   "mist": "Lang en gedetailleerd; hypoventilatie als oorzaak wordt minder benadrukt."
+  }
+ ],
+ "bt5-bouw-oog": [
+  {
+   "id": "Hclc7lL_Oyw",
+   "start": 71,
+   "einde": 1153,
+   "titel": "Special Senses | Eye Anatomy",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Sclera, cornea, iris en pupil, corpus ciliare en lens, accommodatie, kamerwater.",
+   "mist": "De evolutie van het oog (oogvlek, cameraoog) en het verschil breking cornea/lens bij waterdieren."
+  },
+  {
+   "id": "pDr6DDRHvUY",
+   "start": 233,
+   "einde": 415,
+   "titel": "The Peripheral Nervous System: Nerves and Sensory Organs",
+   "kanaal": "Professor Dave Explains",
+   "dekt": "Kort overzicht van het oog en de retina (± 3 min).",
+   "mist": "Weinig detail over accommodatie."
+  }
+ ],
+ "bt5-retina-staafjes-kegeltjes": [
+  {
+   "id": "GKaFjw8N8zQ",
+   "start": 291,
+   "einde": 855,
+   "titel": "Special Senses | The Phototransduction Cascade",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Bouw en types fotoreceptoren: staafjes en kegeltjes, buitenste segment met schijfjes, pigmenten.",
+   "mist": "Absorptiemaxima (420/530/560 nm) en verschillen tussen diersoorten. Fototransductie (vanaf 17:32) is extra."
+  }
+ ],
+ "bt5-opbouw-retina-licht-komt": [
+  {
+   "id": "GKaFjw8N8zQ",
+   "start": 855,
+   "einde": 1052,
+   "titel": "Special Senses | The Phototransduction Cascade",
+   "kanaal": "Ninja Nerd",
+   "dekt": "De neurale lagen van de retina: fotoreceptor, bipolaire cel, ganglioncel.",
+   "mist": "Waarom het licht van de \"verkeerde\" kant komt en de blinde vlek; kopvoeters."
+  }
+ ],
+ "bt5-visuele-verwerking": [
+  {
+   "id": "MgMNUne9j9c",
+   "start": 680,
+   "einde": 964,
+   "titel": "Visual Processing and the Visual Cortex",
+   "kanaal": "Professor Dave Explains",
+   "dekt": "Visuele banen naar de hersenen (chiasma, thalamus) en de visuele schors.",
+   "mist": "Niets wezenlijks voor dit ter-info-deel."
+  }
+ ],
+ "bt6-6-1-chemische-boodschappers": [
+  {
+   "id": "RacgEU7f53g",
+   "start": 40,
+   "einde": 268,
+   "titel": "Cell Communication: Hormones and Neurotransmitters",
+   "kanaal": "Professor Dave Explains",
+   "dekt": "Lokale en verre signalen: autocrien, paracrien, synaptisch en endocrien.",
+   "mist": "Juxtacrien, feromonen, neurohormonen, endo- versus exocriene klieren."
+  }
+ ],
+ "bt6-6-2-soorten-hormonen": [
+  {
+   "id": "8TveCTps_Xw",
+   "start": 195,
+   "einde": 279,
+   "titel": "The Endocrine System",
+   "kanaal": "Professor Dave Explains",
+   "dekt": "Types hormonen en stimuli voor hun vrijzetting.",
+   "mist": "Afleiding uit tyrosine/tryptofaan/cholesterol en de structuur van T4."
+  }
+ ],
+ "bt6-lipofiele-hormonen-steroiden-schildklierhormonen": [
+  {
+   "id": "RacgEU7f53g",
+   "start": 324,
+   "einde": 395,
+   "titel": "Cell Communication: Hormones and Neurotransmitters",
+   "kanaal": "Professor Dave Explains",
+   "dekt": "Lipofiel hormoon door de membraan, intracellulaire receptor, genexpressie.",
+   "mist": "Transporteiwitten in het bloed en het hormoonresponselement."
+  },
+  {
+   "id": "RMV130vU8gA",
+   "start": 1348,
+   "einde": 1544,
+   "titel": "Endocrinology | Receptor Pathways",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Steroïdhormoonroute: intracellulaire receptor, binding op DNA, transcriptie.",
+   "mist": "Schildklierhormoon als lipofiel hormoon."
+  }
+ ],
+ "bt6-hydrofiele-hormonen-peptiden-eiwitten": [
+  {
+   "id": "RMV130vU8gA",
+   "start": 47,
+   "einde": 1281,
+   "titel": "Endocrinology | Receptor Pathways",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Peptidehormonen, tweede boodschappers, Gs-route (cAMP, PKA) en Gq-route (IP₃, Ca²⁺).",
+   "mist": "Receptoren met kinaseactiviteit (insulinereceptor). Gedetailleerder dan de cursus."
+  },
+  {
+   "id": "RacgEU7f53g",
+   "start": 268,
+   "einde": 324,
+   "titel": "Cell Communication: Hormones and Neurotransmitters",
+   "kanaal": "Professor Dave Explains",
+   "dekt": "Wateroplosbaar hormoon op een membraanreceptor met tweede boodschapper.",
+   "mist": "De insulinereceptor als kinase."
+  }
+ ],
+ "bt6-6-4-functie-homeostase": [
+  {
+   "id": "0aGMiYVRg_E",
+   "start": 39,
+   "einde": 802,
+   "titel": "Homeostasis",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Homeostase en negatieve feedback: sensor, integratiecentrum, effector.",
+   "mist": "Het ADH-voorbeeld uit de les (zweten, osmoreceptoren) staat er niet in."
+  }
+ ],
+ "bt6-6-5-hypothalamus-hypofyse": [
+  {
+   "id": "8TveCTps_Xw",
+   "start": 279,
+   "einde": 405,
+   "titel": "The Endocrine System",
+   "kanaal": "Professor Dave Explains",
+   "dekt": "De hypofyse, haar twee delen en de trope hormonen.",
+   "mist": "Embryonale oorsprong van neuro- en adenohypofyse en het portaalsysteem."
+  }
+ ],
+ "bt6-hypothalamus-stuurt-adenohypofyse": [
+  {
+   "id": "iLmwWF3aYgA",
+   "einde": 1021,
+   "titel": "Endocrinology | Hypothalamus: Anterior Pituitary Connection",
+   "kanaal": "Ninja Nerd",
+   "dekt": "TRH-TSH, CRH-ACTH, GnRH-LH/FSH, prolactine (dopamine remt), GHRH en somatostatine.",
+   "mist": "De drie families van trope hormonen (peptide, eiwit, glycoproteïne) en MSH."
+  }
+ ],
+ "bt6-neurohypofyse-adh-oxytocine": [
+  {
+   "id": "13yGwDAvbQI",
+   "einde": 912,
+   "titel": "Endocrinology | Hypothalamus: Posterior Pituitary Connection",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Oorsprong van de neurohypofyse, ADH en oxytocine gemaakt in de hypothalamus en vrijgezet via axonen.",
+   "mist": "Niets wezenlijks."
+  }
+ ],
+ "bt6-negatieve-feedback-getrapte-systeem": [
+  {
+   "id": "BeI0-xw_cSQ",
+   "einde": 201,
+   "titel": "Endocrinology | Synthesis of Thyroid Hormone",
+   "kanaal": "Ninja Nerd",
+   "dekt": "De hypothalamus-hypofyse-schildklieras (TRH, TSH, T3/T4) met terugkoppeling.",
+   "mist": "De klinische redeneringen (Hashimoto, Graves, Cushing, ACTH-receptortekort) moet je zelf doen."
+  }
+ ],
+ "bt6-schildklier-bijschildklieren": [
+  {
+   "id": "BeI0-xw_cSQ",
+   "start": 201,
+   "einde": 1461,
+   "titel": "Endocrinology | Synthesis of Thyroid Hormone",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Aanmaak van schildklierhormoon: thyreoglobuline, jodiumopname, koppeling tot T3/T4, vrijzetting.",
+   "mist": "Functies (groei, metamorfose, basaal metabolisme, temperatuur), struma en calcitonine/PTH."
+  },
+  {
+   "id": "8TveCTps_Xw",
+   "start": 405,
+   "einde": 448,
+   "titel": "The Endocrine System",
+   "kanaal": "Professor Dave Explains",
+   "dekt": "Kort overzicht schildklier en bijschildklieren.",
+   "mist": "Weinig detail."
+  }
+ ],
+ "bt6-bijnieren": [
+  {
+   "id": "rk2b3X6CU4w",
+   "start": 62,
+   "einde": 1655,
+   "titel": "Endocrinology | Adrenal Gland: Cortisol",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Cortisol: aanmaak onder ACTH, effecten op spier, vet, lever (gluconeogenese), immuunsysteem, feedback.",
+   "mist": "Aldosteron (zie H7) en het bijniermerg."
+  },
+  {
+   "id": "8TveCTps_Xw",
+   "start": 448,
+   "einde": 529,
+   "titel": "The Endocrine System",
+   "kanaal": "Professor Dave Explains",
+   "dekt": "Bijniermerg (catecholamines) en bijnierschors (corticosteroïden).",
+   "mist": "Oorsprong van merg en schors."
+  }
+ ],
+ "bt6-stressrespons-twee-fasen": [
+  {
+   "id": "afzWLmd72Rk",
+   "start": 87,
+   "einde": 1557,
+   "titel": "Endocrinology | Adrenal Medulla | Catecholamines",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Bijniermerg onder sympathische controle, adrenaline/noradrenaline en hun effecten bij stress.",
+   "mist": "De tragere fase via CRH-ACTH-cortisol (zie de cortisolvideo vanaf 25:43)."
+  },
+  {
+   "id": "rk2b3X6CU4w",
+   "start": 1343,
+   "einde": 1762,
+   "titel": "Endocrinology | Adrenal Gland: Cortisol",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Prikkels voor cortisolvrijzetting, chronische stress en feedback.",
+   "mist": "De acute fase via het bijniermerg."
+  }
+ ],
+ "bt6-pancreas-direct-endocrien-systeem": [
+  {
+   "id": "EZmWx6LHxWs",
+   "einde": 543,
+   "titel": "Endocrinology | Pancreas: Overview",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Eilandjes van Langerhans, insuline en glucagon, regeling van de bloedglucose.",
+   "mist": "Diabetes type 1 versus type 2."
+  }
+ ],
+ "bt6-pijnappelklier-circadiaan-ritme": [
+  {
+   "id": "58WaZYZCV_4",
+   "einde": 718,
+   "titel": "Endocrinology | Pineal Gland",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Bouw van de epifyse, lichtbaan, aanmaak van melatonine, dag-nachtritme.",
+   "mist": "Niets wezenlijks."
+  }
+ ],
+ "bt7-begrippen": [
+  {
+   "id": "AcrqIxt8am8",
+   "start": 189,
+   "einde": 285,
+   "titel": "Structure Of The Cell Membrane: Active and Passive Transport",
+   "kanaal": "Professor Dave Explains",
+   "dekt": "Diffusie en passief transport (kort, ± 1,5 min).",
+   "mist": "Osmose, osmotische druk, osmolariteit en toniciteit (hypo-, iso-, hypertoon) worden niet apart uitgelegd."
+  }
+ ],
+ "bt7-bouw": [
+  {
+   "id": "7Z7aeBCQwTQ",
+   "einde": 1271,
+   "titel": "Renal | Kidney Anatomy Model",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Model van de nier: cortex, medulla, bloedvaten, nefron en tubuli.",
+   "mist": "Lang (21 min) en anatomischer dan nodig."
+  },
+  {
+   "id": "fEUndCU6uLk",
+   "start": 35,
+   "einde": 279,
+   "titel": "The Urinary System",
+   "kanaal": "Professor Dave Explains",
+   "dekt": "Bouw van de nier en het nefron (± 4 min).",
+   "mist": "Vasa recta en peritubulaire capillairen weinig uitgewerkt."
+  }
+ ],
+ "bt7-vier-processen": [
+  {
+   "id": "rwZIT_N75Bs",
+   "einde": 2198,
+   "titel": "Renal | Filtration, Reabsorption, and Secretion: Overview",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Filtratie, reabsorptie en secretie per segment van het nefron.",
+   "mist": "Lang (± 37 min); de getallen uit de cursus staan er niet in."
+  },
+  {
+   "id": "fEUndCU6uLk",
+   "start": 279,
+   "einde": 365,
+   "titel": "The Urinary System",
+   "kanaal": "Professor Dave Explains",
+   "dekt": "Filtratie, reabsorptie en secretie (kort).",
+   "mist": "Getallen (2000 L bloed, 180 L filtraat) en de toniciteit van filtraat en urine."
+  }
+ ],
+ "bt7-proximale-tubulus-massale-terugname": [
+  {
+   "id": "ISpVjQSlml4",
+   "start": 145,
+   "einde": 1230,
+   "titel": "Renal | Proximal Convoluted Tubule",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Transport over het tubulusepitheel, terugname van glucose, aminozuren, bicarbonaat, NaCl en water.",
+   "mist": "Gedetailleerder dan de cursus."
+  }
+ ],
+ "bt7-lus-henle-concentratiegradient-opbouwen": [
+  {
+   "id": "uYu-zvCXiV4",
+   "start": 162,
+   "einde": 1132,
+   "titel": "Renal | Loop of Henle",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Dalende tak (alleen water), tegenstroomvermenigvuldiger, stijgende tak (NaCl, geen water), gradiënt tot ± 1200 mOsm.",
+   "mist": "Lengte van de lus bij woestijndieren en de examenredeneringen."
+  }
+ ],
+ "bt7-distale-tubulus-verzamelbuis-fijnregeling": [
+  {
+   "id": "rwZIT_N75Bs",
+   "start": 960,
+   "einde": 1352,
+   "titel": "Renal | Filtration, Reabsorption, and Secretion: Overview",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Fijnregeling in de distale tubulus en de verzamelbuis.",
+   "mist": "Ureum dat uit de verzamelbuis lekt en bijdraagt aan de gradiënt."
+  }
+ ],
+ "bt7-adh-water-vasthouden": [
+  {
+   "id": "HL89x3BTnmY",
+   "einde": 901,
+   "titel": "Endocrinology | Antidiuretic Hormone (ADH)",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Aanmaak en opslag, stimuli (osmolariteit), osmoreceptoren, aquaporines in de verzamelbuis, waterreabsorptie.",
+   "mist": "Remming door alcohol en cafeïne; diabetes insipidus komt pas na 15:01."
+  }
+ ],
+ "bt7-aldosteron-raas-zout-water": [
+  {
+   "id": "HZhz-7Grux0",
+   "start": 146,
+   "einde": 1500,
+   "titel": "Endocrinology | Adrenal Gland: Aldosterone",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Prikkels voor aldosteron (angiotensine II, K⁺), aanmaak en werking op de nier.",
+   "mist": "Gedetailleerder dan de cursus."
+  },
+  {
+   "id": "2HMPe3799QI",
+   "start": 2100,
+   "einde": 2922,
+   "titel": "Renal | Autoregulation (Updated)",
+   "kanaal": "Ninja Nerd",
+   "dekt": "RAAS: renine uit het juxtaglomerulair apparaat, angiotensine II, aldosteron en ADH.",
+   "mist": "Waarom Na⁺ de osmolariteit bepaalt (zelf koppelen)."
+  }
+ ],
+ "bt7-anh-zout-water-lozen": [
+  {
+   "id": "CnWFcOJBqRk",
+   "start": 1363,
+   "einde": 2057,
+   "titel": "Cardiovascular | Blood Pressure Regulation | Hypertension",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Atriaal natriuretisch peptide: prikkel (uitgerekt atrium) en effect op het vochtvolume.",
+   "mist": "De vergelijkingstabel ADH/aldosteron/ANH staat alleen in de samenvatting."
+  }
+ ],
+ "bt8-8-1-principes-gasuitwisseling": [
+  {
+   "id": "Wn_f23qus1k",
+   "einde": 1272,
+   "titel": "Respiratory | External Respiration: Thickness & Surface Area of Respiratory Membrane",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Diffusie over de respiratoire membraan: dikte en oppervlakte (de grootheden uit de wet van Fick), emfyseem.",
+   "mist": "De formule van Fick zelf en de toepassing op waterdieren en tegenstroom."
+  }
+ ],
+ "bt8-partiele-druk": [
+  {
+   "id": "jbmOcH1fFKs",
+   "einde": 334,
+   "titel": "Dalton's Law and Partial Pressures",
+   "kanaal": "Professor Dave Explains",
+   "dekt": "Wet van Dalton en het berekenen van partiële drukken (zoals PO₂ = 760 × 0,21).",
+   "mist": "De toepassing op de hoogte."
+  }
+ ],
+ "bt8-longen-zoogdieren": [
+  {
+   "id": "ZB7uA5o0mS4",
+   "start": 85,
+   "einde": 447,
+   "titel": "The Respiratory System",
+   "kanaal": "Professor Dave Explains",
+   "dekt": "Luchtwegen, alveolen en gasuitwisseling (± 6 min).",
+   "mist": "Vergelijking met amfibieën, reptielen en vogels."
+  }
+ ],
+ "bt8-gasuitwisseling-long-weefsel": [
+  {
+   "id": "Lo6kRuC0ruU",
+   "start": 566,
+   "einde": 901,
+   "titel": "Respiratory | Internal Respiration",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Partiële drukken van O₂ en CO₂ in long, bloed en weefsel; interne respiratie.",
+   "mist": "De getallentabel uit de cursus moet je zelf leren."
+  }
+ ],
+ "bt8-ventilatie-hoe-ademen-we": [
+  {
+   "id": "LewPdsjzEic",
+   "einde": 1438,
+   "titel": "Respiratory | Mechanics of Breathing: Inspiration | Part 2",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Inademingsspieren (diafragma, externe intercostalen), volumetoename, drukgradiënt en luchtstroom.",
+   "mist": "Passieve uitademing, longvolumes (dood volume, vitale capaciteit)."
+  },
+  {
+   "id": "ZB7uA5o0mS4",
+   "start": 357,
+   "einde": 530,
+   "titel": "The Respiratory System",
+   "kanaal": "Professor Dave Explains",
+   "dekt": "Kort: longdrukken en ventilatie.",
+   "mist": "Weinig detail."
+  }
+ ],
+ "bt8-regeling-co2-stuurt-ademhaling": [
+  {
+   "id": "fWBhmrrSPUk",
+   "einde": 1732,
+   "titel": "Respiratory | Regulation of Breathing: Central & Peripheral Chemoreceptors",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Centrale chemoreceptoren (pH van het hersenvocht) en perifere chemoreceptoren (aorta- en carotislichaampjes).",
+   "mist": "Het respiratorisch centrum in de medulla wordt hier verondersteld bekend."
+  }
+ ],
+ "bt8-hypo-hyperventilatie-ph": [
+  {
+   "id": "fWBhmrrSPUk",
+   "start": 1732,
+   "einde": 1910,
+   "titel": "Respiratory | Regulation of Breathing: Central & Peripheral Chemoreceptors",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Alkalose en compensatie door de ademhaling (kort).",
+   "mist": "De koolzuurvergelijking en respiratoire acidose bij hypoventilatie."
+  }
+ ],
+ "bt8-hemoglobine": [
+  {
+   "id": "Lo6kRuC0ruU",
+   "start": 188,
+   "einde": 566,
+   "titel": "Respiratory | Internal Respiration",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Hemoglobine, binding en transport van O₂.",
+   "mist": "De getallen (3 mL opgelost tegenover 200 mL O₂ per liter)."
+  }
+ ],
+ "bt8-dissociatiecurve": [
+  {
+   "id": "bhJarMGNFw4",
+   "einde": 966,
+   "titel": "Respiratory | Oxygen-Hemoglobin Dissociation Curve",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Sigmoïde curve, verzadiging in long en weefsel, afgifte in rust en bij inspanning.",
+   "mist": "Niets wezenlijks."
+  }
+ ],
+ "bt8-bohr-verschuiving": [
+  {
+   "id": "bhJarMGNFw4",
+   "start": 966,
+   "einde": 1244,
+   "titel": "Respiratory | Oxygen-Hemoglobin Dissociation Curve",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Het Bohr-effect: lagere pH en hogere temperatuur schuiven de curve naar rechts.",
+   "mist": "Voorbeelden uit het examen (Indische gans, curves A/B/C)."
+  }
+ ],
+ "bt8-co-intoxicatie": [
+  {
+   "id": "RlpBOOb8KkU",
+   "start": 1912,
+   "einde": 2242,
+   "titel": "Respiratory | Types of Hypoxia: Hypoxemic, Anemic, Stagnant, Histotoxic",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Anemische hypoxie, waaronder hemoglobine die O₂ niet kan binden (o.a. koolstofmonoxide).",
+   "mist": "Niet nagekeken in het transcript hoeveel tijd CO precies krijgt; bronnen van CO en behandeling met zuivere O₂ staan in de samenvatting."
+  }
+ ],
+ "bt8-8-6-transport-co2": [
+  {
+   "id": "Lo6kRuC0ruU",
+   "start": 901,
+   "einde": 1132,
+   "titel": "Respiratory | Internal Respiration",
+   "kanaal": "Ninja Nerd",
+   "dekt": "CO₂-transport in het bloed: opgelost, aan hemoglobine en als bicarbonaat (koolzuuranhydrase).",
+   "mist": "De verhouding tussen de drie vormen (percentages)."
+  },
+  {
+   "id": "bhJarMGNFw4",
+   "start": 1244,
+   "einde": 1451,
+   "titel": "Respiratory | Oxygen-Hemoglobin Dissociation Curve",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Het Haldane-effect.",
+   "mist": "Zit niet in de cursus; extra."
+  }
+ ],
+ "bt9-9-2-evolutie-hart": [
+  {
+   "id": "R1kfeURl9Rk",
+   "start": 63,
+   "einde": 132,
+   "titel": "The Circulatory System Part 1: The Heart",
+   "kanaal": "Professor Dave Explains",
+   "dekt": "Kleine (pulmonale) en grote (systemische) bloedsomloop.",
+   "mist": "De evolutie van tweekamerhart (vis) naar vierkamerhart: niet in de video."
+  }
+ ],
+ "bt9-kleppen-hartcyclus": [
+  {
+   "id": "xamYVlNF5Zo",
+   "einde": 1438,
+   "titel": "Cardiovascular | Cardiac Cycle",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Vulling, isovolumetrische contractie, ejectie en relaxatie; openen en sluiten van AV- en semilunaire kleppen.",
+   "mist": "Niets wezenlijks; gedetailleerder dan de cursus."
+  },
+  {
+   "id": "R1kfeURl9Rk",
+   "start": 195,
+   "einde": 287,
+   "titel": "The Circulatory System Part 1: The Heart",
+   "kanaal": "Professor Dave Explains",
+   "dekt": "Hartkamers en kleppen (kort).",
+   "mist": "De hartcyclus zelf."
+  }
+ ],
+ "bt9-pacemaker-hart-klopt-vanzelf": [
+  {
+   "id": "1kX6Tp8CWFw",
+   "start": 15,
+   "einde": 1351,
+   "titel": "Cardiovascular | Electrophysiology | Intrinsic Cardiac Conduction System",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Intrinsiek geleidingssysteem: SA-knoop, AV-knoop (vertraging), bundel van His, Purkinjevezels, en de pacemakerpotentiaal van de knoopcellen (funny current).",
+   "mist": "De invloed van sympathicus en parasympathicus (zie de video over het extrinsieke systeem). Geen hoofdstukindeling: tijden uit het transcript."
+  },
+  {
+   "id": "2L4FbEEsy1s",
+   "start": 64,
+   "einde": 654,
+   "titel": "Cardiovascular | Electrophysiology | Extrinsic Cardiac Conduction System",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Sympathicus versnelt en parasympathicus (nervus vagus) vertraagt het hartritme.",
+   "mist": "Het ECG."
+  }
+ ],
+ "bt9-9-4-bloedvaten": [
+  {
+   "id": "ar2_UPiGzmU",
+   "einde": 760,
+   "titel": "Cardiovascular | Blood Vessel Characteristics",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Elastische en musculaire arteries, arteriolen, capillairen, venulen en venen met kleppen.",
+   "mist": "Varianten van capillairen (gefenestreerd, sinusoïdaal): zie de video over tunica-lagen."
+  },
+  {
+   "id": "uCNHpK1Xtd8",
+   "start": 29,
+   "einde": 406,
+   "titel": "The Circulatory System Part 2: Blood Vessels",
+   "kanaal": "Professor Dave Explains",
+   "dekt": "Bouw van arteries, capillairen en venen (± 6 min).",
+   "mist": "Weinig over de regeling van de doorbloeding."
+  }
+ ],
+ "bt9-vasoconstrictie-vasodilatatie-precapillaire-sfincters": [
+  {
+   "id": "Z1mw3hVJBWc",
+   "start": 60,
+   "einde": 341,
+   "titel": "Cardiovascular | Microcirculation",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Bouw van een capillair bed met precapillaire sfincters en doorstroomkanaal.",
+   "mist": "Lokale regeling (CO₂, temperatuur) zit pas vanaf 23:45; warmte-uitwisseling in de huid ontbreekt."
+  }
+ ],
+ "bt9-veneuze-pomp": [
+  {
+   "id": "ar2_UPiGzmU",
+   "start": 555,
+   "einde": 968,
+   "titel": "Cardiovascular | Blood Vessel Characteristics",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Kenmerken van venen, kleppen en mechanismen van veneuze terugkeer (spierpomp, ademhalingspomp).",
+   "mist": "Niets wezenlijks."
+  }
+ ],
+ "bt9-9-5-vochtuitwisseling-capillairen": [
+  {
+   "id": "Z1mw3hVJBWc",
+   "start": 341,
+   "einde": 902,
+   "titel": "Cardiovascular | Microcirculation",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Hydrostatische en colloïd-osmotische druk: filtratie aan het arteriële en reabsorptie aan het veneuze uiteinde.",
+   "mist": "Gedetailleerder (Starlingkrachten met getallen)."
+  }
+ ],
+ "bt9-lymfatisch-systeem": [
+  {
+   "id": "d6vf4GQM_xE",
+   "start": 27,
+   "einde": 196,
+   "titel": "The Circulatory System Part 3: The Lymphatic System",
+   "kanaal": "Professor Dave Explains",
+   "dekt": "Lymfecapillairen, transport van lymfe en lymfeklieren.",
+   "mist": "Niets wezenlijks."
+  }
+ ],
+ "bt9-oedeem": [
+  {
+   "id": "Z1mw3hVJBWc",
+   "start": 902,
+   "einde": 1021,
+   "titel": "Cardiovascular | Microcirculation",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Klinische gevolgen: oedeem door verstoorde Starlingkrachten.",
+   "mist": "Kwashiorkor, elefantiasis en ontsteking als voorbeelden."
+  }
+ ],
+ "bt9-cardiale-output": [
+  {
+   "id": "0O3FfHPE9PU",
+   "einde": 924,
+   "titel": "Cardiovascular | Cardiac Output",
+   "kanaal": "Ninja Nerd",
+   "dekt": "CO = slagvolume × hartfrequentie, factoren die de hartfrequentie bepalen.",
+   "mist": "De rest van de video (preload, contractiliteit, afterload) is extra."
+  }
+ ],
+ "bt9-bloeddrukformule": [
+  {
+   "id": "2g7pFPXG2eE",
+   "start": 7,
+   "einde": 1523,
+   "titel": "Cardiovascular | Fundamentals of Blood Pressure",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Bloeddruk, cardiale output, weerstand en de factoren die de weerstand bepalen (diameter).",
+   "mist": "Gedetailleerder (Poiseuille); de examenredeneringen moet je zelf doen."
+  }
+ ],
+ "bt9-bloeddruk-meten": [
+  {
+   "id": "2g7pFPXG2eE",
+   "start": 2249,
+   "einde": 2420,
+   "titel": "Cardiovascular | Fundamentals of Blood Pressure",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Bloeddruk meten met manchet.",
+   "mist": "Korotkoff-geluiden worden kort behandeld."
+  }
+ ],
+ "bt9-regeling-bloeddruk": [
+  {
+   "id": "CnWFcOJBqRk",
+   "start": 95,
+   "einde": 1363,
+   "titel": "Cardiovascular | Blood Pressure Regulation | Hypertension",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Bij hoge bloeddruk: baroreceptoren, medulla, parasympathicus (nervus vagus), vasodilatatie.",
+   "mist": "Hormonale controle staat verderop (ANP vanaf 22:43)."
+  },
+  {
+   "id": "Yyz0E5CpCNQ",
+   "start": 104,
+   "einde": 2489,
+   "titel": "Cardiovascular | Blood Pressure Regulation | Hypotension",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Bij lage bloeddruk: baroreceptoren, cardiovasculair centrum, sympathicus, vaatweerstand, RAAS, ADH.",
+   "mist": "NO en de rol van cafeïne/alcohol."
+  }
+ ],
+ "bt10-bloedcellen": [
+  {
+   "id": "yj7bfZKlIp8",
+   "start": 62,
+   "einde": 487,
+   "titel": "The Composition and Function of Blood",
+   "kanaal": "Professor Dave Explains",
+   "dekt": "Functies van bloed, plasma, rode bloedcellen, witte bloedcellen en bloedplaatjes.",
+   "mist": "Hematocriet en de details per witte bloedcel."
+  }
+ ],
+ "bt10-bloedstolling": [
+  {
+   "id": "SGzp9wqeu84",
+   "start": 382,
+   "einde": 2173,
+   "titel": "Hematology | Hemostasis: Coagulation Cascade",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Vaatspasme, plaatjesprop, stollingscascade (trombine, fibrine), retractie en fibrinolyse.",
+   "mist": "Gedetailleerder dan de cursus (alle factoren)."
+  }
+ ],
+ "bt10-eerste-afweer-natuurlijke-barrieres": [
+  {
+   "id": "9_uTdCHp7vI",
+   "start": 35,
+   "einde": 156,
+   "titel": "The Immune System: Innate Defenses and Adaptive Defenses",
+   "kanaal": "Professor Dave Explains",
+   "dekt": "Oppervlakteverdediging: huid en slijmvliezen.",
+   "mist": "Weinig detail."
+  },
+  {
+   "id": "sNIcR1PAGIk",
+   "start": 81,
+   "einde": 124,
+   "titel": "Introduction to Innate Immunity",
+   "kanaal": "Professor Dave Explains",
+   "dekt": "Barrières van het aangeboren immuunsysteem (kort).",
+   "mist": "Lysozym, maagzuur en de normale flora in detail."
+  }
+ ],
+ "bt10-herkenning-pathogenen": [
+  {
+   "id": "qkIfYwnaYqc",
+   "start": 303,
+   "einde": 453,
+   "titel": "Immunology | Immune System: Overview",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Interferonen en Toll-like receptoren.",
+   "mist": "PAMP's als begrip worden kort aangeraakt."
+  }
+ ],
+ "bt10-cellen-aangeboren-systeem": [
+  {
+   "id": "9_uTdCHp7vI",
+   "start": 156,
+   "einde": 345,
+   "titel": "The Immune System: Innate Defenses and Adaptive Defenses",
+   "kanaal": "Professor Dave Explains",
+   "dekt": "Interne aangeboren verdediging: fagocyten, NK-cellen, ontsteking, koorts.",
+   "mist": "Mestcellen en dendritische cellen in detail."
+  }
+ ],
+ "bt10-ontstekingsreactie": [
+  {
+   "id": "LArxUakFsFs",
+   "einde": 1748,
+   "titel": "Immunology | Inflammation: Vascular Events: Part 1",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Mediatoren (histamine, kininen), vaatveranderingen, de vier tekenen van ontsteking, diapedese en chemotaxis.",
+   "mist": "Uitgebreid (± 29 min); koorts zit erna."
+  }
+ ],
+ "bt10-complementsysteem": [
+  {
+   "id": "80Q-OPDjoE8",
+   "einde": 1435,
+   "titel": "Immunology | Inflammation: Complement Proteins: Part 3",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Klassieke, alternatieve en lectineroute; effecten (opsonisatie, MAC, ontsteking).",
+   "mist": "Gedetailleerder dan de cursus."
+  },
+  {
+   "id": "sNIcR1PAGIk",
+   "start": 124,
+   "einde": 185,
+   "titel": "Introduction to Innate Immunity",
+   "kanaal": "Professor Dave Explains",
+   "dekt": "Het complementsysteem in één minuut.",
+   "mist": "Weinig detail."
+  }
+ ],
+ "bt10-10-4-verworven-immuunsysteem": [
+  {
+   "id": "9_uTdCHp7vI",
+   "start": 345,
+   "einde": 823,
+   "titel": "The Immune System: Innate Defenses and Adaptive Defenses",
+   "kanaal": "Professor Dave Explains",
+   "dekt": "Overzicht verworven afweer: humorale en cellulaire respons.",
+   "mist": "De ontdekkingsgeschiedenis (Jenner) uit de cursus."
+  }
+ ],
+ "bt10-lymfocyten-b-cellen-t": [
+  {
+   "id": "7_hiaCq2rew",
+   "einde": 1019,
+   "titel": "Immunology | Adaptive Immunity",
+   "kanaal": "Ninja Nerd",
+   "dekt": "B-celactivatie en activatie van T-helpercellen.",
+   "mist": "Oorsprong (beenmerg/thymus) zie T-celontwikkeling."
+  }
+ ],
+ "bt10-selectie-geen-reactie-tegen": [
+  {
+   "id": "JeV-HuPq7CI",
+   "start": 63,
+   "einde": 883,
+   "titel": "Immunology | T- Cell Development",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Thymus, positieve en negatieve selectie van T-cellen.",
+   "mist": "Selectie van B-cellen in het beenmerg."
+  }
+ ],
+ "bt10-mhc-vingerafdruk-zelf": [
+  {
+   "id": "QX3lIiyJo54",
+   "einde": 364,
+   "titel": "Antigen Processing and Presentation by Major Histocompatibility Complexes",
+   "kanaal": "Professor Dave Explains",
+   "dekt": "Antigenverwerking en -presentatie via MHC I en II (± 6 min).",
+   "mist": "Geen hoofdstukindeling: alleen de beschrijving gelezen."
+  },
+  {
+   "id": "yTIZpzoaIT0",
+   "start": 413,
+   "einde": 1090,
+   "titel": "Immunology | Inflammation: Cellular Events: Part 2",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Antigenpresentatie en MHC-moleculen (klasse I en II).",
+   "mist": "Weefseltypering bij transplantatie."
+  }
+ ],
+ "bt10-klonale-selectie-geheugen": [
+  {
+   "id": "qkIfYwnaYqc",
+   "start": 526,
+   "einde": 726,
+   "titel": "Immunology | Immune System: Overview",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Humorale respons, functies van antilichamen en vorming van geheugen-B-cellen.",
+   "mist": "Klonale selectie als principe wordt niet bij naam uitgewerkt."
+  }
+ ],
+ "bt10-celgemedieerde-immuniteit-t-cellen": [
+  {
+   "id": "7_hiaCq2rew",
+   "start": 1763,
+   "einde": 2508,
+   "titel": "Immunology | Adaptive Immunity",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Cellulaire immuniteit: cytotoxische T-cellen, NK-cellen en samenvatting.",
+   "mist": "Niets wezenlijks."
+  }
+ ],
+ "bt10-humorale-immuniteit-b-cellen": [
+  {
+   "id": "zg61a3BoR8Y",
+   "einde": 1364,
+   "titel": "Immunology | Antibody Structure & Function",
+   "kanaal": "Ninja Nerd",
+   "dekt": "IgG, IgA, IgM, IgE en IgD: bouw en functie.",
+   "mist": "Gedetailleerder dan de cursus."
+  },
+  {
+   "id": "wXzPqXP2WVE",
+   "einde": 518,
+   "titel": "B Cells and Antibodies (Humoral Immunity)",
+   "kanaal": "Professor Dave Explains",
+   "dekt": "B-cellen en antilichamen (± 9 min).",
+   "mist": "Geen hoofdstukindeling: alleen de beschrijving gelezen."
+  },
+  {
+   "id": "7_hiaCq2rew",
+   "start": 1019,
+   "einde": 1763,
+   "titel": "Immunology | Adaptive Immunity",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Humorale immuniteit: plasmacellen en antilichamen.",
+   "mist": "Antilichaamklassen: zie de video over antilichamen."
+  }
+ ],
+ "bt10-actieve-passieve-immuniteit": [
+  {
+   "id": "zg61a3BoR8Y",
+   "start": 1765,
+   "einde": 2071,
+   "titel": "Immunology | Antibody Structure & Function",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Actieve en passieve immuniteit (natuurlijk en kunstmatig).",
+   "mist": "Niets wezenlijks."
+  }
+ ],
+ "bt10-allergie": [
+  {
+   "id": "5Xym-YW6zXk",
+   "start": 110,
+   "einde": 497,
+   "titel": "Anaphylactic Shock",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Pathofysiologie van anafylaxie: IgE, mestcellen, histamine.",
+   "mist": "Sensibilisatie bij het eerste contact en de andere types overgevoeligheid."
+  }
+ ],
+ "bt10-bloedgroepen-rhesusfactor": [
+  {
+   "id": "9DnlP6AgQdQ",
+   "start": 43,
+   "einde": 1237,
+   "titel": "Hematology | Blood Typing",
+   "kanaal": "Ninja Nerd",
+   "dekt": "ABO-antigenen en -antilichamen, rhesusfactor, alle combinaties en erythroblastosis fetalis.",
+   "mist": "Niets wezenlijks."
+  }
+ ],
+ "bt11-11-1-algemene-principes": [
+  {
+   "id": "WWpRX7g_qvo",
+   "start": 90,
+   "einde": 216,
+   "titel": "The Digestive System",
+   "kanaal": "Professor Dave Explains",
+   "dekt": "Processen van de spijsvertering: inname, mechanische en chemische vertering, absorptie, egestie.",
+   "mist": "Vergelijking tussen diersoorten (gastrovasculaire holte, ééndarmig)."
+  }
+ ],
+ "bt11-11-2-bouw-spijsverteringsstelsel": [
+  {
+   "id": "WWpRX7g_qvo",
+   "start": 35,
+   "einde": 363,
+   "titel": "The Digestive System",
+   "kanaal": "Professor Dave Explains",
+   "dekt": "Spijsverteringskanaal, accessorische organen en de wandlagen (histologie).",
+   "mist": "Herkauwers en tanden van herbivoren/carnivoren."
+  }
+ ],
+ "bt11-11-3-mond-keelholte": [
+  {
+   "id": "AeL8HA_TjKo",
+   "start": 52,
+   "einde": 957,
+   "titel": "Gastrointestinal | Deglutition (Swallowing)",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Mondholte, kauwen, speeksel (amylase) en de orale fase van het slikken.",
+   "mist": "Gedetailleerder dan de cursus; de faryngeale fase (epiglottis) komt na 15:57."
+  },
+  {
+   "id": "WWpRX7g_qvo",
+   "start": 363,
+   "einde": 448,
+   "titel": "The Digestive System",
+   "kanaal": "Professor Dave Explains",
+   "dekt": "Mond tot slokdarm (kort).",
+   "mist": "Weinig detail."
+  }
+ ],
+ "bt11-11-4-slokdarm-maag": [
+  {
+   "id": "WWpRX7g_qvo",
+   "start": 448,
+   "einde": 544,
+   "titel": "The Digestive System",
+   "kanaal": "Professor Dave Explains",
+   "dekt": "Bouw en functie van de maag (kort).",
+   "mist": "Peristaltiek in de slokdarm."
+  },
+  {
+   "id": "NIbclTo3duU",
+   "start": 1014,
+   "einde": 1752,
+   "titel": "Gastrointestinal | Gastric Secretion: The Cephalic & Gastric Phase",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Activatie van pepsinogeen, zuurproductie door de pariëtale cellen en de protonpomp.",
+   "mist": "Slokdarm en maaglediging; gastrine wordt eerder in de video behandeld."
+  }
+ ],
+ "bt11-pancreas": [
+  {
+   "id": "9UFiapkutFI",
+   "start": 1011,
+   "einde": 2065,
+   "titel": "Gastrointestinal | Gastric Secretion: The Intestinal Phase",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Secretine (bicarbonaat uit de pancreas) en CCK (enzymen, galblaas).",
+   "mist": "De enzymen zelf (trypsine, lipase, amylase) staan in de lipiden- en eiwitvideo's."
+  }
+ ],
+ "bt11-lever-galblaas": [
+  {
+   "id": "ja-MWkFNvDg",
+   "start": 846,
+   "einde": 1398,
+   "titel": "Gastrointestinal | Digestion & Absorption of Lipids",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Emulgering van vetten door gal.",
+   "mist": "Andere functies van de lever."
+  }
+ ],
+ "bt11-jejunum-ileum-laatste-vertering": [
+  {
+   "id": "WWpRX7g_qvo",
+   "start": 544,
+   "einde": 628,
+   "titel": "The Digestive System",
+   "kanaal": "Professor Dave Explains",
+   "dekt": "Functie van de dunne darm (kort).",
+   "mist": "Weinig detail."
+  },
+  {
+   "id": "ja-MWkFNvDg",
+   "start": 1398,
+   "einde": 2761,
+   "titel": "Gastrointestinal | Digestion & Absorption of Lipids",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Pancreaslipase, micellen, absorptie en transport van vetten (chylomicronen).",
+   "mist": "Vertering van koolhydraten en eiwitten (aparte Ninja Nerd-video's, niet nagekeken)."
+  }
+ ],
+ "bt11-11-6-dikke-darm": [
+  {
+   "id": "lJx-pzLeHXQ",
+   "einde": 1823,
+   "titel": "Gastrointestinal | GI Motility of the Large Intestine",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Haustrale contracties, massabewegingen en de defecatiereflex.",
+   "mist": "Wateropname en darmflora."
+  }
+ ],
+ "bt11-11-7-regulatie-spijsvertering": [
+  {
+   "id": "9UFiapkutFI",
+   "start": 114,
+   "einde": 2352,
+   "titel": "Gastrointestinal | Gastric Secretion: The Intestinal Phase",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Intestinale fase: secretine, CCK, GIP en remmende peptiden.",
+   "mist": "De neurale regeling staat aan het einde (39:12)."
+  }
+ ],
+ "bt1-1-1-koolstof-skelet": [
+  {
+   "id": "ULiLt2rtpAg",
+   "einde": 177,
+   "titel": "Carbon: The Element of Life",
+   "kanaal": "Professor Dave Explains",
+   "dekt": "Waarom koolstof: vier bindingen, ketens en ringen.",
+   "mist": "Functionele groepen."
+  }
+ ],
+ "bt1-1-3-koolhydraten": [
+  {
+   "id": "wFYsufJ9XMM",
+   "einde": 539,
+   "titel": "Carbohydrates Part 1: Simple Sugars and Fischer Projections",
+   "kanaal": "Professor Dave Explains",
+   "dekt": "Monosachariden, Fischerprojectie, D/L, ringvorming en anomeren.",
+   "mist": "Disachariden en polysachariden: zie deel 2."
+  },
+  {
+   "id": "FILqt0nSiRo",
+   "einde": 256,
+   "titel": "Carbohydrates Part 2: Polysaccharides",
+   "kanaal": "Professor Dave Explains",
+   "dekt": "Disachariden, cellulose, zetmeel en glycogeen.",
+   "mist": "Niets wezenlijks."
+  }
+ ],
+ "bt1-bouw-nucleotiden-dna": [
+  {
+   "id": "S6LXyzZn5Ls",
+   "start": 1232,
+   "einde": 2325,
+   "titel": "Cell Biology | DNA Structure & Organization",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Nucleotiden, fosfodiësterbinding, basenparing, antiparallelle dubbele helix.",
+   "mist": "RNA versus DNA."
+  }
+ ],
+ "bt1-opvouwing-dna-epigenetica": [
+  {
+   "id": "S6LXyzZn5Ls",
+   "start": 341,
+   "einde": 1232,
+   "titel": "Cell Biology | DNA Structure & Organization",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Chromatine, histonen en nucleosomen, epigenetica.",
+   "mist": "Niets wezenlijks."
+  }
+ ],
+ "bt1-mutaties": [
+  {
+   "id": "sX6LncNjTFU",
+   "start": 36,
+   "einde": 689,
+   "titel": "Mechanisms of DNA Damage and Repair",
+   "kanaal": "Professor Dave Explains",
+   "dekt": "Puntmutaties (substitutie), inserties en deleties, spontane en geïnduceerde mutaties, herstel.",
+   "mist": "Niets wezenlijks."
+  }
+ ],
+ "bt1-aminozuren-peptidebinding": [
+  {
+   "id": "J6R8zDAl_vw",
+   "start": 57,
+   "einde": 304,
+   "titel": "Amino Acids",
+   "kanaal": "Professor Dave Explains",
+   "dekt": "Bouw van een aminozuur, essentiële aminozuren, polymerisatie.",
+   "mist": "Niets wezenlijks."
+  }
+ ],
+ "bt1-vier-niveaus-structuur": [
+  {
+   "id": "EweuU2fEgjw",
+   "start": 162,
+   "einde": 650,
+   "titel": "Protein Structure",
+   "kanaal": "Professor Dave Explains",
+   "dekt": "Primaire, secundaire, tertiaire en quaternaire structuur.",
+   "mist": "Denaturatie: kort."
+  }
+ ],
+ "bt1-triglyceriden-vetzuren": [
+  {
+   "id": "kNDh1Ba0U9k",
+   "start": 37,
+   "einde": 239,
+   "titel": "Lipids Part 1: TAGs, Fatty Acids, and Terpenes",
+   "kanaal": "Professor Dave Explains",
+   "dekt": "Triglyceriden, verzadigde en onverzadigde vetzuren.",
+   "mist": "Niets wezenlijks."
+  }
+ ],
+ "bt1-cholesterol-steroiden": [
+  {
+   "id": "3z4XNWCnY-I",
+   "start": 29,
+   "einde": 285,
+   "titel": "Lipids Part 2: Steroids",
+   "kanaal": "Professor Dave Explains",
+   "dekt": "Steroïdskelet, cholesterol en geslachtshormonen.",
+   "mist": "Niets wezenlijks."
+  }
+ ],
+ "bt1-fosfolipiden": [
+  {
+   "id": "iYG_GH1EdEc",
+   "start": 34,
+   "einde": 500,
+   "titel": "Cell Membrane Structure & Function",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Fosfolipiden, dubbellaag, membraaneiwitten.",
+   "mist": "Spontane vorming van micellen en liposomen."
+  }
+ ],
+ "bt1-experiment-miller-urey": [
+  {
+   "id": "TK1E3heBSiI",
+   "start": 81,
+   "einde": 165,
+   "titel": "The Origin of Life on Earth",
+   "kanaal": "Professor Dave Explains",
+   "dekt": "Het Miller-Urey-experiment.",
+   "mist": "Kort."
+  }
+ ],
+ "bt1-welk-molecule-was-er": [
+  {
+   "id": "TK1E3heBSiI",
+   "start": 165,
+   "einde": 357,
+   "titel": "The Origin of Life on Earth",
+   "kanaal": "Professor Dave Explains",
+   "dekt": "Theorieën over het ontstaan van de cel, protocellen.",
+   "mist": "De RNA-wereld en ribozymen worden kort genoemd."
+  }
+ ],
+ "bt1-transport-over-membraan": [
+  {
+   "id": "AcrqIxt8am8",
+   "start": 189,
+   "einde": 356,
+   "titel": "Structure Of The Cell Membrane: Active and Passive Transport",
+   "kanaal": "Professor Dave Explains",
+   "dekt": "Diffusie, gefaciliteerd transport, actief transport en pompen.",
+   "mist": "Endo- en exocytose."
+  }
+ ],
+ "bt1-prokaryoot-naar-eukaryoot": [
+  {
+   "id": "6Ld5npeEzKo",
+   "start": 44,
+   "einde": 117,
+   "titel": "Eukaryotic Cells Part 1: Animal Cells and Endosymbiotic Theory",
+   "kanaal": "Professor Dave Explains",
+   "dekt": "De endosymbiosetheorie.",
+   "mist": "Bewijzen (eigen DNA, dubbele membraan) staan beperkt in de video."
+  }
+ ],
+ "bt1-prokaryoten-bacterien-archaea": [
+  {
+   "id": "EC-U6tv6Wf4",
+   "einde": 499,
+   "titel": "Unicellular Life Part 1: Bacteria",
+   "kanaal": "Professor Dave Explains",
+   "dekt": "Bacteriën: celwand, Gram-kleuring, vormen, DNA, deling.",
+   "mist": "Archaea: zie deel 2."
+  }
+ ],
+ "bt1-protisten": [
+  {
+   "id": "viJhnEJhj54",
+   "start": 207,
+   "einde": 433,
+   "titel": "Unicellular Life Part 2: Archaea and Protists",
+   "kanaal": "Professor Dave Explains",
+   "dekt": "Diversiteit van protisten.",
+   "mist": "Niets wezenlijks."
+  }
+ ],
+ "bt2-celdeling-celcyclus": [
+  {
+   "id": "LUDws4JrIiI",
+   "start": 165,
+   "einde": 2540,
+   "titel": "Cell Biology | Cell Cycle: Interphase & Mitosis",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Interfase (G1, S, G2) en mitose.",
+   "mist": "Lang (± 40 min); meiose ontbreekt."
+  }
+ ],
+ "bt2-adhesie": [
+  {
+   "id": "gmlA8V2zMv4",
+   "start": 141,
+   "einde": 2724,
+   "titel": "Cell Junctions",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Tight junctions, adherens junctions, desmosomen, hemidesmosomen en gap junctions.",
+   "mist": "Cadherines en integrines als moleculen komen aan bod, de rol in evolutie niet."
+  }
+ ],
+ "bt2-communicatie": [
+  {
+   "id": "RacgEU7f53g",
+   "start": 40,
+   "einde": 268,
+   "titel": "Cell Communication: Hormones and Neurotransmitters",
+   "kanaal": "Professor Dave Explains",
+   "dekt": "Autocriene, paracriene, synaptische en endocriene signalen.",
+   "mist": "Juxtacriene signalen."
+  }
+ ],
+ "bt2-bevruchting": [
+  {
+   "id": "8-KF0rnhKTU",
+   "start": 193,
+   "einde": 480,
+   "titel": "Embryology | Fertilization, Cleavage, Blastulation",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Ovulatie, bevruchting en vorming van de zygote.",
+   "mist": "Niets wezenlijks."
+  }
+ ],
+ "bt2-klieving": [
+  {
+   "id": "8-KF0rnhKTU",
+   "start": 480,
+   "einde": 680,
+   "titel": "Embryology | Fertilization, Cleavage, Blastulation",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Klieving en morula.",
+   "mist": "Klievingstypes bij andere dieren."
+  }
+ ],
+ "bt2-blastocyst-eerste-differentiatie": [
+  {
+   "id": "8-KF0rnhKTU",
+   "start": 680,
+   "einde": 1057,
+   "titel": "Embryology | Fertilization, Cleavage, Blastulation",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Vorming van de blastocyst (trofoblast en binnenste celmassa).",
+   "mist": "Niets wezenlijks."
+  }
+ ],
+ "bt2-gastrulatie-bouwplan": [
+  {
+   "id": "7SK-WPnF1Dc",
+   "start": 943,
+   "einde": 1904,
+   "titel": "Embryology | Gastrulation",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Gastrulatie, de drie kiembladen, mesoderm en chorda.",
+   "mist": "Gastrulatie bij andere diersoorten."
+  }
+ ],
+ "bt2-organogenese-neurulatie": [
+  {
+   "id": "BtLyik7oAxc",
+   "start": 27,
+   "einde": 755,
+   "titel": "Embryology | Neurulation, Vesiculation, Neural Crest Cell Migration",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Neurulatie: neurale plaat, neurale groeve, neurale buis.",
+   "mist": "Organogenese buiten het zenuwstelsel."
+  }
+ ],
+ "bt2-2-4-neurale-lijst": [
+  {
+   "id": "BtLyik7oAxc",
+   "start": 1650,
+   "einde": 1981,
+   "titel": "Embryology | Neurulation, Vesiculation, Neural Crest Cell Migration",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Migratie van neuralelijstcellen en hun derivaten.",
+   "mist": "EMT als mechanisme."
+  }
+ ],
+ "bt3-gurdon-klonen-kikkers": [
+  {
+   "id": "OVf_ASEGuns",
+   "start": 322,
+   "einde": 361,
+   "titel": "Biotechnology: Genetic Modification, Cloning, Stem Cells, and Beyond",
+   "kanaal": "Professor Dave Explains",
+   "dekt": "Klonen van organismen (kerntransplantatie).",
+   "mist": "Kort; Gurdon zelf wordt niet genoemd."
+  }
+ ],
+ "bt3-3-5-genome-editing": [
+  {
+   "id": "IiPL5HgPehs",
+   "einde": 866,
+   "titel": "CRISPR-Cas9 Genome Editing Technology",
+   "kanaal": "Professor Dave Explains",
+   "dekt": "Het CRISPR-Cas9-systeem en genoombewerking.",
+   "mist": "Geen hoofdstukindeling: alleen de beschrijving gelezen."
+  }
+ ]
+}

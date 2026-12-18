@@ -1,0 +1,4177 @@
+{
+ "hoofdstukken": [
+  {
+   "id": "MO0",
+   "titel": "Inleiding",
+   "secties": [
+    {
+     "id": "mo0-waarover-gaat-dit-vak",
+     "titel": "Waarover gaat dit vak?",
+     "blokken": [
+      {
+       "t": "p",
+       "tekst": "**Morfologie der tanden** (E03B8A, 3 studiepunten, 15 uur) is het eerste vak in de opleiding dat rechtstreeks over tanden gaat. *(les)* Prof. Marleen Peumans geeft het theoretische deel. **Morfologie** of anatomie betekent hier: hoe een tand er **van buiten** uitziet. Je leert per tand de typische vorm, de benamingen van alle onderdelen en de verschillen met de buurtanden, zowel in het **definitief gebit** als in het **melkgebit**.",
+       "m": [
+        "les"
+       ]
+      },
+      {
+       "t": "p",
+       "tekst": "Waarom is dat zo belangrijk? *(les)* Vanaf volgend jaar ga je tanden herstellen. Een tand met een defect (een gebroken snijrand na een val, een oude amalgaamvulling die vervangen wordt, afgesleten fronttanden) moet je terugbrengen naar zijn **natuurlijke vorm**. Dat lukt alleen als je weet hoe die tand eruit hoort te zien: waar de cuspides staan, hoe de groeven lopen, waar de tand het breedst is. Ook als een tandtechnicus een porseleinen restauratie maakt, moet jij als tandarts kunnen zien of de vorm klopt en zo nodig bijsturen. Morfologie is dus de **basis van de restauratieve tandheelkunde**.",
+       "m": [
+        "les"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "mo0-wat-moet-je-kunnen",
+     "titel": "Wat moet je kunnen? (doelstellingen)",
+     "blokken": [
+      {
+       "t": "p",
+       "tekst": "*(dia)* De prof onderscheidt een actieve en een passieve kant:",
+       "m": [
+        "dia"
+       ]
+      },
+      {
+       "t": "ul",
+       "items": [
+        "**Actief: tekenen.** Je moet de definitieve tanden kunnen tekenen vanuit verschillende aanzichten (vestibulair, linguaal, mesiaal en incisaal/occlusaal), met de typische kenmerken erin en in de juiste verhoudingen.",
+        "**Passief: herkennen.** Op een foto of tekening van een melktand of definitieve tand moet je het **tandnummer** geven en **uitleggen waarom** (minstens drie redenen).",
+        "De **functies** van de verschillende tanden kennen.",
+        "De **terminologie** van alle anatomische kenmerken kennen.",
+        "De **gemiddelde doorbraaktijden** kennen, zodat je uit een gebit de leeftijd van een kind kan schatten."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "mo0-hoe-is-examen",
+     "titel": "Hoe is het examen?",
+     "blokken": [
+      {
+       "t": "p",
+       "tekst": "*(dia, les)* Schriftelijk examen in januari:",
+       "m": [
+        "dia",
+        "les"
+       ]
+      },
+      {
+       "t": "tabel",
+       "rijen": [
+        [
+         "Onderdeel",
+         "Vorm",
+         "Punten"
+        ],
+        [
+         "Hoofdvraag 1",
+         "**18 meerkeuzevragen met giscorrectie** (herkennen, kenmerken, doorbraaktijden, leeftijdsbepaling)",
+         "12/20"
+        ],
+        [
+         "Open vraag 1",
+         "beantwoorden **met tekeningen**",
+         "4/20"
+        ],
+        [
+         "Open vraag 2",
+         "beantwoorden **met tekeningen**",
+         "4/20"
+        ]
+       ]
+      },
+      {
+       "t": "callout",
+       "soort": "letop",
+       "tekst": "*(les)* 8 van de 20 punten gaan naar tekeningen. Tekenen kan je alleen leren door het te doen. Oefen elke tand in zijn kader (zie H1, \"Tekenen in kaders\") tot je hem uit het hoofd kan.",
+       "m": [
+        "les",
+        "letop"
+       ],
+       "lo": "MO0-LO1"
+      },
+      {
+       "t": "p",
+       "tekst": "Typische vraagvormen (zie het proefexamen in Z2):"
+      },
+      {
+       "t": "ul",
+       "items": [
+        "\"Welke tand herkent u op dit beeld?\" (foto of tekening, soms meerdere aanzichten): geef het nummer, vaak met **3 argumenten**.",
+        "\"Welke kenmerken zijn van toepassing op…\", \"Bij welke tand…\" (de uitzonderingen zijn favoriet).",
+        "\"Wat is de vermoedelijke leeftijd van deze patiënt?\" of \"Welke definitieve tand zit klaar onder 74?\"",
+        "Open vraag: \"Beschrijf a.h.v. tekeningen de kenmerken van tand X en de verschillen met tand Y. Teken de pulpaholte.\""
+       ]
+      },
+      {
+       "t": "p",
+       "tekst": "*(les)* Vragen over de universele nummering of over wijsheidstanden-foto's komen **niet** op het examen. Vragen uit de vragenlijsten achteraan elk hoofdstuk van het boek komen er soms wel op.",
+       "m": [
+        "les"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "mo0-studiemateriaal",
+     "titel": "Studiemateriaal",
+     "blokken": [
+      {
+       "t": "p",
+       "tekst": "*(dia, les)*",
+       "m": [
+        "dia",
+        "les"
+       ]
+      },
+      {
+       "t": "ul",
+       "items": [
+        "**PowerPoints** op Toledo (dit is de leerstof) en de **opgenomen lessen**. De lessen waarin getekend wordt, zijn niet opgenomen.",
+        "**Tekeningen** op Toledo: de schetsen van de prof per tand in hun kader. Die staan in deze samenvatting bij elke tand.",
+        "Boek (niet verplicht): *Woelfel's Dental Anatomy* (Scheid & Weiss). Daar komen de meeste figuren uit. Elk hoofdstuk eindigt met een overzicht van de kenmerken en vragen.",
+        "**Modeltanden** (10 gipsen tanden, iets groter dan ware grootte) en **Frasaco-kaken** (plastic boven- en onderkaak). *(les)* Gebruik ze tijdens het studeren: als je een kenmerk op een echte (model)tand ziet, onthoud je het veel beter."
+       ],
+       "im": [
+        [],
+        [],
+        [],
+        [
+         "les"
+        ]
+       ],
+       "m": [
+        "les"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "mo0-praktische-luik",
+     "titel": "Het praktische luik",
+     "blokken": [
+      {
+       "t": "p",
+       "tekst": "*(les, dia)* Parallel loopt het OPO **Preklinische vaardigheidstraining Morfologie** (E04B4A, prof. L. Etiennot, 60 uur in het vaardigheidscentrum in Gasthuisberg). Daar sculpteer je **vier tanden op ware grootte uit een gipsblok**: de centrale bovensnijtand, de eerste bovenpremolaar, de eerste bovenmolaar en de eerste ondermolaar. Het doel is inzicht in de driedimensionale vorm, wat het onthouden op lange termijn sterk bevordert. Dat is een apart vak met een apart examen en valt buiten deze samenvatting.",
+       "m": [
+        "dia",
+        "les"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "mo0-opbouw-deze-samenvatting",
+     "titel": "Opbouw van deze samenvatting",
+     "blokken": [
+      {
+       "t": "tabel",
+       "rijen": [
+        [
+         "Hoofdstuk",
+         "Inhoud"
+        ],
+        [
+         "H1",
+         "Nomenclatuur: nummering, tandweefsels, vlakken, kammen, groeven, contactpunten, occlusie, lobben, tekenen in kaders"
+        ],
+        [
+         "H2",
+         "Definitieve snijtanden (11, 12, 41, 42)"
+        ],
+        [
+         "H3",
+         "Definitieve hoektanden (13, 43)"
+        ],
+        [
+         "H4",
+         "Definitieve premolaren (14, 15, 44, 45)"
+        ],
+        [
+         "H5",
+         "Definitieve molaren (16, 17, 46, 47 en de wijsheidstanden)"
+        ],
+        [
+         "H6",
+         "Melkgebit, wisselgebit, doorbraaktijden en leeftijdsbepaling"
+        ],
+        [
+         "Z1",
+         "De grote lijn: de algemene regels en hun uitzonderingen"
+        ],
+        [
+         "Z2",
+         "Oefenvragen: het proefexamen, de oude examenvragen en extra vragen, met uitgewerkte antwoorden"
+        ],
+        [
+         "Z3",
+         "Wat niet (volledig) verwerkt is en welke beslissingen ik nam"
+        ]
+       ]
+      },
+      {
+       "t": "callout",
+       "soort": "ezelsbruggetje",
+       "tekst": "Het hele vak draait om **algemene regels met een paar uitzonderingen**. Leer bij elke regel meteen de uitzondering. Op het examen wordt bijna altijd naar de uitzondering gevraagd. Z1 zet ze allemaal op een rij.",
+       "m": [
+        "ezelsbruggetje"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "MO1",
+   "titel": "Inleiding en nomenclatuur",
+   "secties": [
+    {
+     "id": "mo1-inleiding",
+     "titel": "Inleiding",
+     "blokken": [
+      {
+       "t": "p",
+       "tekst": "Voor je een tand kan beschrijven of tekenen, heb je een gemeenschappelijke taal nodig: hoe heet elke tand, hoe heet elk vlak, en hoe noem je een bult, een lijn of een putje op een tand. *(les)* \"Dat gaat in het begin een beetje raar zijn, maar het is routine en je gaat het je hele leven gebruiken.\" Dit hoofdstuk legt die taal vast. Alles wat in H2–H6 volgt, steunt erop.",
+       "m": [
+        "les"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "mo1-waar-staan-tanden-kaken",
+     "titel": "1.1 Waar staan de tanden? Kaken en gebitten",
+     "blokken": [
+      {
+       "t": "p",
+       "tekst": "De tanden staan in twee **tandenbogen**: de boventandenboog in de **bovenkaak (maxilla)** en de ondertandenboog in de **onderkaak (mandibula)**."
+      },
+      {
+       "t": "p",
+       "tekst": "*(dia, les)* Er zijn twee gebitten. Het **melkgebit** telt **20 tanden** en heeft **geen premolaren**. Het **definitief gebit** telt **32 tanden**.",
+       "m": [
+        "dia",
+        "les"
+       ]
+      },
+      {
+       "t": "tabel",
+       "rijen": [
+        [
+         "Groep (Latijn)",
+         "Nederlands",
+         "Melkgebit",
+         "Definitief gebit"
+        ],
+        [
+         "Dentes incisivi",
+         "snijtanden",
+         "8 (2 centrale + 2 laterale per kaak)",
+         "8"
+        ],
+        [
+         "Dentes canini",
+         "hoektanden",
+         "4",
+         "4"
+        ],
+        [
+         "Dentes premolares",
+         "kleine maaltanden, voorkiezen",
+         "**0**",
+         "8 (eerste en tweede per kwadrant)"
+        ],
+        [
+         "Dentes molares",
+         "grote maaltanden, kiezen",
+         "8 (eerste en tweede **melkmolaar**)",
+         "12 (eerste, tweede en derde = wijsheidstand)"
+        ],
+        [
+         "**Totaal**",
+         "",
+         "**20**",
+         "**32**"
+        ]
+       ]
+      },
+      {
+       "t": "callout",
+       "soort": "letop",
+       "tekst": "Premolaren bestaan alleen in het definitief gebit. Ze komen op de plaats van de melkmolaren (zie H6).",
+       "m": [
+        "letop"
+       ],
+       "lo": "MO1-LO1"
+      }
+     ]
+    },
+    {
+     "id": "mo1-tandnummering-fdi",
+     "titel": "1.2 Tandnummering: FDI",
+     "blokken": [
+      {
+       "t": "p",
+       "tekst": "Er bestaan drie nummeringssystemen."
+      },
+      {
+       "t": "ul",
+       "items": [
+        "De **universele nummering** (VS): definitieve tanden 1 tot 32, beginnend bij de rechter derde bovenmolaar, rond de boog naar links (16), dan onder van links (17) naar rechts (32). Melktanden krijgen letters **A tot T**. *(les)* Wordt in Europa niet gebruikt en wordt **nooit gevraagd**. Het is alleen handig om te herkennen in Amerikaanse artikels en in de figuren uit het boek (daar staat bv. #8 voor de rechter centrale bovensnijtand).",
+        "De **Palmer-nummering**: de mond wordt in vier kwadranten verdeeld door een kruis; elke tand krijgt een cijfer 1–8 vanaf de middellijn, en de stand van het kruisje geeft het kwadrant aan. Vroeger meer gebruikt.",
+        "De **FDI-nummering**: dit is het systeem dat wij gebruiken, in heel Europa."
+       ],
+       "im": [
+        [
+         "les"
+        ],
+        [],
+        []
+       ],
+       "m": [
+        "les"
+       ]
+      },
+      {
+       "t": "p",
+       "tekst": "**Hoe werkt FDI?** Je deelt de mond in vier **kwadranten** door een lijn tussen de twee centrale bovensnijtanden (de **middellijn**) en een lijn tussen boven- en onderkaak. *(les)* Je kijkt naar de patiënt, dus de rechterkant van de patiënt staat links op je schema. Het eerste cijfer is het kwadrant, het tweede de plaats vanaf de middellijn.",
+       "m": [
+        "les"
+       ]
+      },
+      {
+       "t": "tabel",
+       "rijen": [
+        [
+         "Kwadrant",
+         "Plaats (van de patiënt)",
+         "Definitief",
+         "Melkgebit (+40)"
+        ],
+        [
+         "1",
+         "rechtsboven",
+         "11 – 18",
+         "51 – 55"
+        ],
+        [
+         "2",
+         "linksboven",
+         "21 – 28",
+         "61 – 65"
+        ],
+        [
+         "3",
+         "linksonder",
+         "31 – 38",
+         "71 – 75"
+        ],
+        [
+         "4",
+         "rechtsonder",
+         "41 – 48",
+         "81 – 85"
+        ]
+       ]
+      },
+      {
+       "t": "p",
+       "tekst": "Het tweede cijfer: **1** centrale snijtand, **2** laterale snijtand, **3** hoektand, **4** eerste premolaar, **5** tweede premolaar, **6** eerste molaar, **7** tweede molaar, **8** derde molaar (wijsheidstand). In het melkgebit gaat het maar tot **5**: 1 centrale melksnijtand, 2 laterale melksnijtand, 3 melkhoektand, 4 eerste melkmolaar, 5 tweede melkmolaar."
+      },
+      {
+       "t": "tabel",
+       "rijen": [
+        [
+         "18",
+         "17",
+         "16",
+         "15",
+         "14",
+         "13",
+         "12",
+         "11 ‖ 21",
+         "22",
+         "23",
+         "24",
+         "25",
+         "26",
+         "27",
+         "28"
+        ],
+        [
+         "**48**",
+         "**47**",
+         "**46**",
+         "**45**",
+         "**44**",
+         "**43**",
+         "**42**",
+         "**41 ‖ 31**",
+         "**32**",
+         "**33**",
+         "**34**",
+         "**35**",
+         "**36**",
+         "**37**",
+         "**38**"
+        ]
+       ]
+      },
+      {
+       "t": "callout",
+       "soort": "ezelsbruggetje",
+       "tekst": "Melktanden = definitief kwadrantcijfer **+ 4** (dus +40). Rechtsboven 1 → 5, linksboven 2 → 6, linksonder 3 → 7, rechtsonder 4 → 8.",
+       "m": [
+        "ezelsbruggetje"
+       ]
+      },
+      {
+       "t": "callout",
+       "soort": "letop",
+       "tekst": "Een melktand en zijn opvolger hebben hetzelfde tweede cijfer: onder 53 zit 13, onder 74 zit 34. Een eerste melkmolaar (x4) wordt dus opgevolgd door de **eerste premolaar** (x4), en de tweede melkmolaar (x5) door de **tweede premolaar** (x5). Dat wordt gevraagd (zie Z2).",
+       "m": [
+        "letop"
+       ],
+       "lo": "MO1-LO2"
+      }
+     ]
+    },
+    {
+     "id": "mo1-tand-zelf-vier-weefsels",
+     "titel": "1.3 De tand zelf: vier weefsels en hun grenzen",
+     "blokken": [
+      {
+       "t": "p",
+       "tekst": "*(dia, les)* Een tand bestaat uit een **kroon** en een **wortel** en uit vier weefsels:",
+       "m": [
+        "dia",
+        "les"
+       ]
+      },
+      {
+       "t": "ul",
+       "items": [
+        "**Glazuur**: bedekt de kroon, is het hardste weefsel en op een radiografie het meest radiopaak (lichtst).",
+        "**Dentine** (tandbeen): vormt de hoofdmassa van kroon en wortel, onder het glazuur en onder het cement.",
+        "**Cement (cementum)**: bedekt de wortel.",
+        "**Pulpa**: het weke weefsel binnenin met bloedvaten en zenuwvezels. In de kroon heet de holte **pulpakamer**, in de wortel het **wortelkanaal** (pulpakanaal). Aan de wortelpunt (**apex**) verlaten vaten en zenuwen de tand via het **foramen apicale**."
+       ]
+      },
+      {
+       "t": "p",
+       "tekst": "De grenzen tussen die weefsels hebben elk een naam: de **glazuur-dentinegrens**, de **cement-dentinegrens** en de **glazuur-cementgrens**. Die laatste is de overgang tussen kroon en wortel en heet ook **cervixlijn** of **cervicale lijn** (Engels: *cementoenamel junction*, CEJ). *(les)* Die term gebruiken we heel vaak.",
+       "m": [
+        "les"
+       ]
+      },
+      {
+       "t": "figuur",
+       "bestand": "H1_p028.jpg",
+       "bijschrift": "Tandweefsels en hun grenzen in doorsnede",
+       "bron": "Bron: Peumans, Inleiding en nomenclatuur dia 28"
+      },
+      {
+       "t": "p",
+       "tekst": "De tand zit in de **tandkas** van het **alveolair bot**, vastgehouden door de vezels van het **parodontaal ligament**, en is omgeven door het tandvlees (**gingiva**). Het tandvlees tussen twee tanden heet de **interdentale papil**. *(les)* Het parodontium wordt verder behandeld in de lessen anatomie.",
+       "m": [
+        "les"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "mo1-anatomische-versus-klinische-kroon",
+     "titel": "Anatomische versus klinische kroon",
+     "groep": "1.3 De tand zelf: vier weefsels en hun grenzen",
+     "blokken": [
+      {
+       "t": "p",
+       "tekst": "*(dia, les)* De **anatomische kroon** is het deel bedekt met glazuur: van de snijrand of het occlusaal vlak tot aan de glazuur-cementgrens. De **anatomische wortel** is het deel bedekt met cement, van de apex tot aan de glazuur-cementgrens. Die definities hangen alleen van de tand af.",
+       "m": [
+        "dia",
+        "les"
+       ]
+      },
+      {
+       "t": "p",
+       "tekst": "De **klinische kroon** is het deel dat **zichtbaar is in de mond**, tot aan de tandvleesrand. De **klinische wortel** is het deel dat niet zichtbaar is (die term wordt weinig gebruikt). Deze termen hebben alleen zin als de tand in de mond staat en minstens gedeeltelijk doorgebroken is."
+      },
+      {
+       "t": "ul",
+       "items": [
+        "Bij een **jonge patiënt** bedekt het tandvlees nog een stuk glazuur, dus **klinische kroon < anatomische kroon**.",
+        "Bij een **oudere patiënt of bij tandvleesterugtrekking** ligt een stuk wortel bloot (geler, zichtbare cervixlijn), dus **klinische kroon > anatomische kroon**."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "mo1-vlakken-tand-benoemen",
+     "titel": "1.4 De vlakken van een tand benoemen",
+     "blokken": [
+      {
+       "t": "p",
+       "tekst": "*(dia, les)* Om een tand te beschrijven, plaats je hem in gedachten in een **kubus met zes vlakken**. Eén vlak is de wortel; de vijf andere krijgen elk een naam.",
+       "m": [
+        "dia",
+        "les"
+       ]
+      },
+      {
+       "t": "figuur",
+       "bestand": "H1_p038.jpg",
+       "bijschrift": "De tandkroon als kubus",
+       "bron": "Bron: Peumans, Inleiding en nomenclatuur dia 38"
+      },
+      {
+       "t": "ul",
+       "items": [
+        "**Werkend vlak**: het vlak dat contact maakt met de **antagonist** (de tand in de andere kaak). Bij fronttanden (snij- en hoektanden) is dat de **incisale rand**, bij premolaren en molaren het **occlusaal vlak** (kauwvlak).",
+        "**Vestibulair vlak**: naar de wangen of lippen toe (het vestibulum). Bij fronttanden ook **labiaal**, bij posterieure tanden ook **buccaal**. *(les)* Meestal gebruiken we gewoon \"vestibulair\".",
+        "**Linguaal of palataal vlak**: naar de tong of het verhemelte toe. Strikt is **palataal** voor de bovenkaak en **linguaal** voor de onderkaak, maar *(les)* de prof gebruikt ze door elkaar.",
+        "**Proximale vlakken**: de vlakken die contact maken met de buurtand. Het **mesiaal** vlak ligt het dichtst bij de middellijn van de boog, het **distaal** vlak het verst ervan."
+       ],
+       "im": [
+        [],
+        [
+         "les"
+        ],
+        [
+         "les"
+        ],
+        []
+       ],
+       "m": [
+        "les"
+       ]
+      },
+      {
+       "t": "callout",
+       "soort": "letop",
+       "tekst": "Mesiaal en distaal volgen de **boog**, niet \"voor\" en \"achter\". Bij de centrale snijtanden raken de twee mesiale vlakken elkaar op de middellijn. Bij een molaar wijst mesiaal naar voren, maar het principe is hetzelfde: naar de middellijn toe langs de boog.",
+       "m": [
+        "letop"
+       ],
+       "lo": "MO1-LO3"
+      },
+      {
+       "t": "p",
+       "tekst": "**Overgangen en afmetingen.** De hoek tussen twee vlakken noem je met beide namen: **distovestibulair** (distolabiaal), **mesiovestibulair** (mesiobuccaal). Een **afmeting** is de afstand tussen twee wanden: de **mesiodistale afmeting** (M-D) is de afstand tussen het meest uitstekende punt mesiaal en het meest uitstekende punt distaal; zo ook vestibulolinguaal (V-L) en cervico-incisaal (C-I) of cervico-occlusaal."
+      }
+     ]
+    },
+    {
+     "id": "mo1-derden",
+     "titel": "Derden",
+     "groep": "1.4 De vlakken van een tand benoemen",
+     "blokken": [
+      {
+       "t": "p",
+       "tekst": "*(dia, les)* Elk vlak wordt in **derden** opgedeeld om aan te geven waar een kenmerk zit.",
+       "m": [
+        "dia",
+        "les"
+       ]
+      },
+      {
+       "t": "ul",
+       "items": [
+        "In **verticale** stroken: op het vestibulair vlak het **mesiaal, midden- en distaal derde**; op het proximaal vlak het **vestibulair, midden- en linguaal derde**.",
+        "In **horizontale** stroken: het **incisaal/occlusaal derde** (tegen de snijrand of het kauwvlak), het **middenderde** en het **cervicaal derde** (tegen de cervixlijn)."
+       ]
+      },
+      {
+       "t": "figuur",
+       "bestand": "H1_p039.jpg",
+       "bijschrift": "Indeling van een vlak in derden",
+       "bron": "Bron: Peumans, Inleiding en nomenclatuur dia 39"
+      }
+     ]
+    },
+    {
+     "id": "mo1-waar-is-tand-breedst",
+     "titel": "Waar is een tand het breedst?",
+     "groep": "1.5 Maximale contour, contactpunten en embrasures",
+     "blokken": [
+      {
+       "t": "p",
+       "tekst": "De **maximale contour** (*crest of curvature*, maximale omtrekslijn) is de plaats waar een tand het breedst is. *(dia, les)* Daar geldt voor **alle tanden** een vaste regel:",
+       "m": [
+        "dia",
+        "les"
+       ]
+      },
+      {
+       "t": "tabel",
+       "rijen": [
+        [
+         "Aanzicht",
+         "Afmeting",
+         "Maximale contour"
+        ],
+        [
+         "vestibulair (of linguaal)",
+         "M-D",
+         "**incisaal/occlusaal derde**"
+        ],
+        [
+         "proximaal (mesiaal/distaal)",
+         "V-L",
+         "**cervicaal derde**"
+        ]
+       ]
+      },
+      {
+       "t": "figuur",
+       "bestand": "H1_p048.jpg",
+       "bijschrift": "Maximale contour bij vestibulair en proximaal aanzicht",
+       "bron": "Bron: Peumans, Inleiding en nomenclatuur dia 48"
+      },
+      {
+       "t": "p",
+       "tekst": "**Waarom die cervicale bolling?** *(les)* Bij een proximaal aanzicht bolt de tand uit in het cervicaal derde. Die bolling beschermt het tandvlees: voedsel dat langs de tand naar beneden glijdt, wordt over de tandvleesrand heen afgebogen. Was de tand daar plat, dan zou het voedsel tussen tand en tandvlees schuiven en krijg je een **ontstoken tandvlees**. Ook een te dikke bolling is slecht (voedsel blijft eronder hangen). *(les)* Herstel je een tand, dan moet je die maximale contour dus terug op de juiste plaats aanbrengen.",
+       "m": [
+        "les"
+       ]
+      },
+      {
+       "t": "figuur",
+       "bestand": "H1_p049.jpg",
+       "bijschrift": "Belang van de maximale contour voor het tandvlees",
+       "bron": "Bron: Peumans, Inleiding en nomenclatuur dia 49"
+      }
+     ]
+    },
+    {
+     "id": "mo1-contactpunten",
+     "titel": "Contactpunten",
+     "groep": "1.5 Maximale contour, contactpunten en embrasures",
+     "blokken": [
+      {
+       "t": "p",
+       "tekst": "Op de plaats waar een tand bij vestibulair aanzicht het breedst is, raakt hij zijn buurtand: het **proximaal contactpunt** of de contactzone. *(dia)* Het contact **beschermt de gingiva** (de papil) en voorkomt **voedselimpactie** tussen de tanden. Bij occlusaal aanzicht ligt het contactpunt van posterieure tanden op de **overgang tussen midden- en vestibulair derde**. Een spleet zonder contact tussen twee tanden heet een **diasteem** (vaak tussen de centrale bovensnijtanden).",
+       "m": [
+        "dia"
+       ]
+      },
+      {
+       "t": "callout",
+       "soort": "letop",
+       "tekst": "De algemene regel (in H2–H5 telkens herhaald): het **mesiale contactpunt ligt meer naar incisaal/occlusaal dan het distale**. Uitzonderingen: de **centrale ondersnijtand** (beide even hoog), de **eerste onderpremolaar** en de **melkbovenhoektand** (mesiaal lager dan distaal).",
+       "m": [
+        "letop"
+       ],
+       "lo": "MO1-LO4"
+      }
+     ]
+    },
+    {
+     "id": "mo1-embrasures",
+     "titel": "Embrasures",
+     "groep": "1.5 Maximale contour, contactpunten en embrasures",
+     "blokken": [
+      {
+       "t": "p",
+       "tekst": "Omdat tanden afgerond zijn en elkaar maar in één punt raken, ontstaan rond elk contactpunt V-vormige ruimtes: de **embrasures**. *(dia, les)* Er zijn er vier:",
+       "m": [
+        "dia",
+        "les"
+       ]
+      },
+      {
+       "t": "ul",
+       "items": [
+        "**vestibulaire embrasure**;",
+        "**linguale embrasure** (groter dan de vestibulaire, omdat de tanden naar linguaal versmallen);",
+        "**incisale of occlusale embrasure** (vaak vrij smal);",
+        "**cervicale embrasure** of **interproximale ruimte**, cervicaal van het contactpunt, normaal **gevuld met gingiva** (de papil)."
+       ]
+      },
+      {
+       "t": "figuur",
+       "bestand": "H1_p052.jpg",
+       "bijschrift": "De vier embrasures",
+       "bron": "Bron: Peumans, Inleiding en nomenclatuur dia 52"
+      }
+     ]
+    },
+    {
+     "id": "mo1-relatieve-groottes",
+     "titel": "Relatieve groottes",
+     "groep": "1.5 Maximale contour, contactpunten en embrasures",
+     "blokken": [
+      {
+       "t": "p",
+       "tekst": "*(dia, les)* Goed om te weten:",
+       "m": [
+        "dia",
+        "les"
+       ]
+      },
+      {
+       "t": "tabel",
+       "rijen": [
+        [
+         "Kenmerk",
+         "Tand"
+        ],
+        [
+         "langste kroon",
+         "**onderhoektand**"
+        ],
+        [
+         "langste tand (kroon + wortel)",
+         "**bovenhoektand**"
+        ],
+        [
+         "breedste tand M-D",
+         "**eerste ondermolaar**"
+        ],
+        [
+         "breedste tand V-L (buccolinguaal)",
+         "**eerste bovenmolaar**"
+        ],
+        [
+         "smalste tand M-D",
+         "**centrale ondersnijtand**"
+        ]
+       ]
+      },
+      {
+       "t": "p",
+       "tekst": "De **kroon-wortelverhouding** is de kroonlengte gedeeld door de wortellengte. *(dia)* Die is bij de bovenhoektand **kleiner** dan bij de centrale bovensnijtand, omdat de hoektand een veel langere wortel heeft.",
+       "m": [
+        "dia"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "mo1-relief-kroon-knobbels-kammen",
+     "titel": "1.6 Het reliëf van de kroon: knobbels, kammen, groeven en fossae",
+     "blokken": [
+      {
+       "t": "p",
+       "tekst": "*(les)* Het meeste reliëf vind je op het occlusaal vlak van premolaren en molaren.",
+       "m": [
+        "les"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "mo1-cuspides",
+     "titel": "Cuspides (knobbels)",
+     "groep": "1.6 Het reliëf van de kroon: knobbels, kammen, groeven en fossae",
+     "blokken": [
+      {
+       "t": "p",
+       "tekst": "Een **cuspide** is een **afgeronde piramide** met **vier kammen** die in de **cuspidetop** samenkomen:"
+      },
+      {
+       "t": "ul",
+       "items": [
+        "de **mesiale cuspidekam** (cuspidearm, cuspidehelling) loopt van de top naar mesiaal;",
+        "de **distale cuspidekam** loopt naar distaal;",
+        "de **vestibulaire (buccale) kam** loopt over het vestibulair vlak naar cervicaal (bij hoektanden **labiale kam**);",
+        "de **driehoekige kam** loopt van de top naar het **midden van het occlusaal vlak**."
+       ]
+      },
+      {
+       "t": "figuur",
+       "bestand": "H1_p056.jpg",
+       "bijschrift": "De cuspide als piramide met vier kammen",
+       "bron": "Bron: Peumans, Inleiding en nomenclatuur dia 56"
+      },
+      {
+       "t": "p",
+       "tekst": "*(dia, les)* Hoektanden hebben **1** cuspide, premolaren **2 of 3**, molaren **4 of 5**. Een cuspide krijgt de naam van het **dichtstbijgelegen vlak of de dichtstbijgelegen hoeklijn**: bv. op een eerste ondermolaar de mesiovestibulaire, mid-vestibulaire (distovestibulaire) en distale cuspide, en de mesiolinguale en distolinguale cuspide. *(les)* Een kam vind je op een (gips)tand door met je potlood over het meest uitstekende deel te gaan: dan zie je de lijn.",
+       "m": [
+        "dia",
+        "les"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "mo1-kammen",
+     "titel": "Kammen (lijnvormige verhevenheden)",
+     "groep": "1.6 Het reliëf van de kroon: knobbels, kammen, groeven en fossae",
+     "blokken": [
+      {
+       "t": "ul",
+       "items": [
+        "**Cuspidekammen**: zie hierboven.",
+        "**Marginale kammen**: de mesiale en distale randen die het occlusaal vlak (of het palataal vlak van een fronttand) begrenzen. Ze scheiden het occlusaal vlak van de proximale vlakken.",
+        "**Driehoekige kammen**: van de cuspidetop naar het midden van de tand.",
+        "**Transversale kam**: twee driehoekige kammen (een vestibulaire en een linguale) die **in een rechte lijn** in elkaar overlopen, bv. op de eerste onderpremolaar en de eerste bovenpremolaar.",
+        "**Schuine kam**: twee driehoekige kammen die **schuin** in elkaar overlopen. Typisch voor **bovenmolaren**: van de **distovestibulaire** naar de **mesiopalatale** cuspide."
+       ]
+      },
+      {
+       "t": "figuur",
+       "bestand": "H1_p063.jpg",
+       "bijschrift": "Marginale kammen",
+       "bron": "Bron: Peumans, Inleiding en nomenclatuur dia 63"
+      },
+      {
+       "t": "figuur",
+       "bestand": "H1_p065.jpg",
+       "bijschrift": "Transversale en schuine kam",
+       "bron": "Bron: Peumans, Inleiding en nomenclatuur dia 65"
+      },
+      {
+       "t": "p",
+       "tekst": "**Occlusale outline.** Verbind je de cuspidetoppen met alle cuspidekammen en marginale kammen, dan krijg je de **occlusale outline**: de grens tussen het occlusaal vlak en de vier mantelvlakken. *(les)* Die lijn teken je bij elke premolaar en molaar.",
+       "m": [
+        "les"
+       ]
+      },
+      {
+       "t": "figuur",
+       "bestand": "H1_p067.jpg",
+       "bijschrift": "Occlusale outline",
+       "bron": "Bron: Peumans, Inleiding en nomenclatuur dia 67"
+      }
+     ]
+    },
+    {
+     "id": "mo1-cingulum-palataal-vlak-fronttanden",
+     "titel": "Cingulum en het palataal vlak van fronttanden",
+     "groep": "1.6 Het reliëf van de kroon: knobbels, kammen, groeven en fossae",
+     "blokken": [
+      {
+       "t": "p",
+       "tekst": "Fronttanden hebben geen occlusaal vlak, maar hun palataal (linguaal) vlak heeft een eigen reliëf. *(dia, les)* Cervicaal ligt een bolle verhevenheid, het **cingulum** (in de les ook \"singulum\" uitgesproken). Van het cingulum lopen de **mesiale en distale marginale kammen** naar de incisale rand. Daartussen ligt een lepelvormige holte in het midden- en incisaal derde: de **linguale fossa**, soms met een extra diep putje, de **linguale put** (vaak bij de **laterale bovensnijtand**). Een hoektand heeft daarbovenop een **driehoekige (linguale) kam** in het midden van het palataal vlak; snijtanden hebben die niet.",
+       "m": [
+        "dia",
+        "les"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "mo1-groeven-fossae-putten",
+     "titel": "Groeven, fossae en putten",
+     "groep": "1.6 Het reliëf van de kroon: knobbels, kammen, groeven en fossae",
+     "blokken": [
+      {
+       "t": "p",
+       "tekst": "*(dia, les)* **Groeven** zijn lineaire dieptes.",
+       "m": [
+        "dia",
+        "les"
+       ]
+      },
+      {
+       "t": "ul",
+       "items": [
+        "**Hoofdgroeven (ontwikkelingsgroeven)**: de **centrale groeve**, die **mesiodistaal** over het midden van het occlusaal vlak loopt, en de groeven die naar een vlak lopen en daarnaar genoemd worden (**vestibulaire groeve**, **linguale groeve**). Ook de **marginale groeven** (fossagroeven), die vanuit de marginale fossae naar vestibulair en linguaal lopen, horen erbij.",
+        "**Bijgroeven (supplementaire groeven)**: kleine extra groefjes, bv. een groeve over de marginale kam. *(les)* Die tekenen we niet, behalve als ze typisch zijn (zoals de **mesiale marginale groeve** van de eerste bovenpremolaar)."
+       ],
+       "im": [
+        [],
+        [
+         "les"
+        ]
+       ],
+       "m": [
+        "les"
+       ]
+      },
+      {
+       "t": "p",
+       "tekst": "Een **fossa** is een ondiepe, komvormige diepte, vaak met een groeve of put. Een **put** (*pit*) is het diepste punt waar groeven samenkomen."
+      },
+      {
+       "t": "tabel",
+       "rijen": [
+        [
+         "Tand",
+         "Fossae"
+        ],
+        [
+         "premolaar met 2 cuspides",
+         "2: **mesiale** en **distale marginale fossa**"
+        ],
+        [
+         "premolaar met 3 cuspides en molaren",
+         "3: mesiale marginale, **centrale** en distale marginale fossa"
+        ],
+        [
+         "bovenmolaar met 4 grote cuspides",
+         "4 (zie H5)"
+        ]
+       ]
+      },
+      {
+       "t": "figuur",
+       "bestand": "H1_p073.jpg",
+       "bijschrift": "Groeven op het occlusaal vlak",
+       "bron": "Bron: Peumans, Inleiding en nomenclatuur dia 73"
+      },
+      {
+       "t": "p",
+       "tekst": "**Waarom zijn groeven klinisch belangrijk?** *(dia, les)* In putten en groeven blijft voedsel makkelijk zitten. Daar start de **put- en fissuurcariës**, die zich in het **dentine sneller uitbreidt dan in het glazuur**. Daardoor ziet een kleine opening aan de oppervlakte er onschuldig uit, terwijl eronder een grote holte zit.",
+       "m": [
+        "dia",
+        "les"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "mo1-wortel",
+     "titel": "1.7 De wortel",
+     "blokken": [
+      {
+       "t": "p",
+       "tekst": "*(dia, les)* De wortel is bedekt met cement en eindigt in de **apex**. Splitst een wortel in twee of drie wortels (bv. de eerste bovenpremolaar, de molaren), dan heet de plaats van splitsing de **furcatie**. Het ongesplitste stuk tussen cervixlijn en furcatie heet de **worteltrunk**.",
+       "m": [
+        "dia",
+        "les"
+       ]
+      },
+      {
+       "t": "p",
+       "tekst": "**Het verloop van de cervixlijn** is voor alle tanden hetzelfde en moet in elke tekening kloppen:"
+      },
+      {
+       "t": "ul",
+       "items": [
+        "bij **vestibulair (en linguaal) aanzicht** is de cervixlijn **convex naar apicaal** (een boog met de bolle kant naar de wortelpunt);",
+        "bij **proximaal aanzicht** is ze **concaaf naar apicaal** (bol naar incisaal/occlusaal);",
+        "die proximale curvatuur is **mesiaal meer uitgesproken dan distaal**."
+       ]
+      },
+      {
+       "t": "figuur",
+       "bestand": "H1_p084.jpg",
+       "bijschrift": "Verloop van de cervixlijn",
+       "bron": "Bron: Peumans, Inleiding en nomenclatuur dia 84"
+      },
+      {
+       "t": "callout",
+       "soort": "ezelsbruggetje",
+       "tekst": "De cervixlijn \"zakt\" in het midden van het vestibulair vlak naar de wortel toe, en \"kruipt\" op de proximale vlakken omhoog naar de kroon. Hoe meer naar voren in de mond en hoe meer mesiaal, hoe dieper die boog: groot bij snijtanden, bijna vlak bij molaren.",
+       "m": [
+        "ezelsbruggetje"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "mo1-occlusie-hoe-boven-ondertanden",
+     "titel": "1.8 Occlusie: hoe boven- en ondertanden op elkaar passen",
+     "blokken": [
+      {
+       "t": "p",
+       "tekst": "*(dia, les)* De ideale relatie is een **klasse I-occlusie** (Angle). Kenmerken:",
+       "m": [
+        "dia",
+        "les"
+       ]
+      },
+      {
+       "t": "ul",
+       "items": [
+        "**Molaarrelatie**: de **mesiovestibulaire cuspide van de eerste bovenmolaar** past in de **mesiovestibulaire groeve van de eerste ondermolaar**.",
+        "De **middellijn** van boven- en onderboog valt samen.",
+        "De **boventanden staan meer naar vestibulair** dan de ondertanden.",
+        "De **bovensnijtanden overlappen de ondersnijtanden in verticale zin**: een stuk van de ondersnijtand zit achter de bovensnijtand."
+       ]
+      },
+      {
+       "t": "figuur",
+       "bestand": "H1_p087.jpg",
+       "bijschrift": "Klasse I-occlusie",
+       "bron": "Bron: Peumans, Inleiding en nomenclatuur dia 87"
+      },
+      {
+       "t": "p",
+       "tekst": "Voor de posterieure tanden (zij-aanzicht in doorsnede):"
+      },
+      {
+       "t": "ul",
+       "items": [
+        "de **vestibulaire cuspides van de boventanden** staan vestibulair van die van de ondertanden;",
+        "de **vestibulaire cuspides van de ondertanden** steunen in de **fossae van de boventanden**;",
+        "de **linguale (palatale) cuspides van de boventanden** steunen in de **centrale fossa van de ondertanden**;",
+        "de **linguale cuspides van de ondertanden** staan meer naar linguaal dan die van de bovenkaak."
+       ]
+      },
+      {
+       "t": "p",
+       "tekst": "*(les)* Zo krijgt de beet een stabiele positie: elke **steuncuspide** (palatale cuspide boven, vestibulaire cuspide onder) rust in een fossa van de antagonist. *(les)* Zet je Frasaco-kaken op elkaar: die staan in klasse I.",
+       "m": [
+        "les"
+       ]
+      },
+      {
+       "t": "figuur",
+       "bestand": "H1_p089.jpg",
+       "bijschrift": "Verhouding tussen boven- en ondermolaar (doorsnede)",
+       "bron": "Bron: Peumans, Inleiding en nomenclatuur dia 89"
+      }
+     ]
+    },
+    {
+     "id": "mo1-ontwikkelingslobben",
+     "titel": "1.9 Ontwikkelingslobben",
+     "blokken": [
+      {
+       "t": "p",
+       "tekst": "Tanden worden gevormd uit **lobben** (groeicentra). *(dia, les)*",
+       "m": [
+        "dia",
+        "les"
+       ]
+      },
+      {
+       "t": "tabel",
+       "rijen": [
+        [
+         "Tand",
+         "Lobben"
+        ],
+        [
+         "fronttanden (snij- en hoektanden)",
+         "**4**: 3 vestibulaire + 1 linguale (het cingulum)"
+        ],
+        [
+         "premolaren",
+         "**3 vestibulaire + 1 linguale** per linguale cuspide (2de OPM met 3 cuspides: 3 + 2)"
+        ],
+        [
+         "molaren",
+         "**1 lob per cuspide** (eerste ondermolaar: 3 vestibulaire + 2 linguale = 5)"
+        ]
+       ]
+      },
+      {
+       "t": "p",
+       "tekst": "Bij pas doorgebroken snijtanden zie je de drie vestibulaire lobben als drie bobbeltjes op de snijrand: de **mamelons**. Ze **slijten met de tijd weg**. *(les)* Kijk bij kinderen van 7–9 jaar: daar zie je ze duidelijk.",
+       "m": [
+        "les"
+       ]
+      },
+      {
+       "t": "figuur",
+       "bestand": "H1_p091.jpg",
+       "bijschrift": "Ontwikkelingslobben",
+       "bron": "Bron: Peumans, Inleiding en nomenclatuur dia 91"
+      }
+     ]
+    },
+    {
+     "id": "mo1-tekenen-kaders",
+     "titel": "1.10 Tekenen in kaders",
+     "blokken": [
+      {
+       "t": "p",
+       "tekst": "*(les, tekening Toledo)* Op het examen teken je tanden in **kaders**: rechthoeken die de juiste verhoudingen van de tand vastleggen. Elke tand krijgt vier kaders: **vestibulair (V)**, **linguaal (L)**, **mesiaal (M)** en **incisaal/occlusaal**. De kaders zijn gebouwd op de **gemiddelde afmetingen** van de tand, **maal 3** vergroot.",
+       "m": [
+        "les"
+       ]
+      },
+      {
+       "t": "p",
+       "tekst": "Hoe zit een kader in elkaar? Neem de centrale bovensnijtand als voorbeeld (afmetingen ×3):"
+      },
+      {
+       "t": "ul",
+       "items": [
+        "**Hoogte** van het V-, L- en M-kader = **kroonhoogte + wortellengte** (33,6 mm + 39 mm). Een horizontale stippellijn markeert de **overgang kroon-wortel**.",
+        "**Breedte** van het V- en L-kader = **maximale M-D-diameter** (25,8 mm). **Breedte** van het M-kader = **maximale V-L-diameter** (21,3 mm).",
+        "Het **incisale/occlusale kader** is een rechthoek van max. M-D × max. V-L (25,8 × 21,3 mm).",
+        "Een verticale stippellijn is de **middellijn** (lengteas) van het kader.",
+        "De rode punten in het V-kader liggen op de **cervicale M-D-diameter** (19,2 mm) en geven de **mesiale en distale curvatuur** van de cervixlijn aan (8,4 en 6,9 mm boven de kroon-wortelgrens: mesiaal hoger dan distaal). In het M-kader liggen ze op de **cervicale V-L-diameter** (18,9 mm), met de **mesiale curvatuur** (8,4 mm) in het midden."
+       ]
+      },
+      {
+       "t": "figuur",
+       "bestand": "TOL_kader11.jpg",
+       "bijschrift": "Constructie van een kader: centrale bovensnijtand (11)",
+       "bron": "Bron: Peumans, tekening \"Sketches 14\" (Toledo)"
+      },
+      {
+       "t": "callout",
+       "soort": "letop",
+       "tekst": "De kaders zijn getekend zoals de tand in de mond staat: bij **boventanden staat de kroon onderaan** en de wortel bovenaan, bij **ondertanden de kroon bovenaan**. De prof tekent tanden uit het **eerste en vierde kwadrant** (11, 12, 13, 14, 15, 16, 17, 41, 42, 43, 44, 45, 46, 47). In het V-kader staat **distaal links en mesiaal rechts**; in het L-kader is dat omgekeerd (mesiaal links).",
+       "m": [
+        "letop"
+       ],
+       "lo": "MO1-LO5"
+      },
+      {
+       "t": "p",
+       "tekst": "De volledige tabel met afmetingen waarop de kaders steunen (gemiddelden in mm, ware grootte):"
+      },
+      {
+       "t": "tabel",
+       "rijen": [
+        [
+         "Bovenkaak",
+         "Kroonhoogte",
+         "Wortellengte",
+         "Max. M-D",
+         "Cerv. M-D",
+         "Max. V-L",
+         "Cerv. V-L",
+         "Mesiale curvatuur",
+         "Distale curvatuur"
+        ],
+        [
+         "centrale snijtand",
+         "11,2",
+         "13",
+         "8,6",
+         "6,4",
+         "7,1",
+         "6,3",
+         "2,8",
+         "2,3"
+        ],
+        [
+         "laterale snijtand",
+         "9,8",
+         "13,4",
+         "6,6",
+         "4,7",
+         "6,2",
+         "5,8",
+         "2,5",
+         "1,9"
+        ],
+        [
+         "hoektand",
+         "10,6",
+         "16,5",
+         "7,6",
+         "5,6",
+         "8,1",
+         "7,6",
+         "2,1",
+         "1,4"
+        ],
+        [
+         "1ste premolaar",
+         "8,6",
+         "13,4",
+         "7,1",
+         "4,8",
+         "9,2",
+         "8,2",
+         "1,1",
+         "0,7"
+        ],
+        [
+         "2de premolaar",
+         "7,7",
+         "14",
+         "6,6",
+         "4,7",
+         "9",
+         "8,1",
+         "0,9",
+         "0,6"
+        ],
+        [
+         "1ste molaar",
+         "7,5",
+         "13,7",
+         "10,4",
+         "7,9",
+         "11,5",
+         "10,7",
+         "0,7",
+         "0,3"
+        ],
+        [
+         "2de molaar",
+         "7,6",
+         "13,5",
+         "9,8",
+         "7,6",
+         "11,4",
+         "10,7",
+         "0,6",
+         "0,2"
+        ]
+       ]
+      },
+      {
+       "t": "tabel",
+       "rijen": [
+        [
+         "Onderkaak",
+         "Kroonhoogte",
+         "Wortellengte",
+         "Max. M-D",
+         "Cerv. M-D",
+         "Max. V-L",
+         "Cerv. V-L",
+         "Mesiale curvatuur",
+         "Distale curvatuur"
+        ],
+        [
+         "centrale snijtand",
+         "8,8",
+         "12,6",
+         "5,3",
+         "3,5",
+         "5,7",
+         "5,4",
+         "2",
+         "1,6"
+        ],
+        [
+         "laterale snijtand",
+         "9,4",
+         "13,5",
+         "5,7",
+         "3,8",
+         "6,1",
+         "5,8",
+         "2,1",
+         "1,5"
+        ],
+        [
+         "hoektand",
+         "11",
+         "15,9",
+         "6,8",
+         "5,2",
+         "7,7",
+         "7,5",
+         "2,4",
+         "1,6"
+        ],
+        [
+         "1ste premolaar",
+         "8,8",
+         "14,4",
+         "7",
+         "4,8",
+         "7,7",
+         "7",
+         "0,9",
+         "0,6"
+        ],
+        [
+         "2de premolaar",
+         "8,2",
+         "14,7",
+         "7,1",
+         "5",
+         "8,2",
+         "7,3",
+         "0,8",
+         "0,5"
+        ],
+        [
+         "1ste molaar",
+         "7,7",
+         "14",
+         "11,4",
+         "9,2",
+         "10,2",
+         "9",
+         "0,5",
+         "0,2"
+        ],
+        [
+         "2de molaar",
+         "7,5",
+         "13,8",
+         "10,8",
+         "9,1",
+         "9,9",
+         "8,8",
+         "0,5",
+         "0,2"
+        ]
+       ]
+      },
+      {
+       "t": "p",
+       "tekst": "*Bron: Toledo, Tabel afmetingen tanden definitief gebit (in het origineel staat naast elke waarde ook de waarde ×3).*"
+      },
+      {
+       "t": "p",
+       "tekst": "Wat leer je uit die getallen, zonder ze van buiten te kennen?"
+      },
+      {
+       "t": "ul",
+       "items": [
+        "De **bovenhoektand** heeft de langste wortel (16,5 mm), de **onderhoektand** de langste kroon (11 mm).",
+        "Snijtanden en hoektanden zijn **hoger dan breed**; molaren zijn **breder dan hoog**.",
+        "**Bovenpremolaren en bovenmolaren** zijn breder V-L dan M-D; **ondermolaren** zijn breder M-D dan V-L.",
+        "De **curvatuur van de cervixlijn** neemt af van voor naar achter (2,8 mm bij de centrale bovensnijtand, 0,2–0,7 mm bij de molaren) en is overal **mesiaal groter dan distaal**.",
+        "De **centrale ondersnijtand** is de smalste tand (5,3 mm M-D)."
+       ]
+      },
+      {
+       "t": "callout",
+       "soort": "ezelsbruggetje",
+       "tekst": "*(les)* Bij elke tekening loop je dezelfde checklist af: (1) waar ligt de **maximale contour** (V: incisaal/occlusaal derde, M: cervicaal derde)? (2) waar liggen de **contactpunten** (mesiaal hoger dan distaal, behalve de uitzonderingen)? (3) hoe loopt de **cervixlijn** (V convex naar apicaal, M concaaf, mesiaal dieper)? (4) waar buigt de **wortelpunt** (meestal naar distaal)? (5) waar ligt de **cuspidetop of snijrand** ten opzichte van de lengteas?",
+       "m": [
+        "ezelsbruggetje",
+        "les"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "MO2",
+   "titel": "De definitieve snijtanden",
+   "secties": [
+    {
+     "id": "mo2-welke-tanden-waarvoor-dienen",
+     "titel": "2.1 Welke tanden en waarvoor dienen ze?",
+     "blokken": [
+      {
+       "t": "p",
+       "tekst": "*(dia, les)* Per kwadrant staan naast de middellijn twee snijtanden: de **centrale** en de **laterale snijtand**. In totaal dus 8: **11, 12, 21, 22** in de bovenkaak en **31, 32, 41, 42** in de onderkaak. De mesiale vlakken van de twee centrale snijtanden raken elkaar op de middellijn, tenzij er een **diasteem** is.",
+       "m": [
+        "dia",
+        "les"
+       ]
+      },
+      {
+       "t": "p",
+       "tekst": "Hun functies volgen uit hun plaats vooraan in de mond:"
+      },
+      {
+       "t": "ul",
+       "items": [
+        "**Voedsel afsnijden**: de dunne snijrand werkt als een schaar (het woord zegt het).",
+        "**Articulatie en spraak**: *(les)* mist er een snijtand, dan ontsnapt er lucht en ga je lispelen.",
+        "**Lipondersteuning (esthetiek)**: zonder fronttanden valt de lip in.",
+        "**Geleiding van de onderkaak naar voor**: schuif je de onderkaak naar voren, dan glijden de ondersnijtanden langs de palatale vlakken van de bovenfronttanden."
+       ],
+       "im": [
+        [],
+        [
+         "les"
+        ],
+        [],
+        []
+       ],
+       "m": [
+        "les"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "mo2-mamelons-slijtage",
+     "titel": "Mamelons en slijtage",
+     "groep": "2.1 Welke tanden en waarvoor dienen ze?",
+     "blokken": [
+      {
+       "t": "p",
+       "tekst": "*(dia, les)* Een pas doorgebroken snijtand (kinderen van 7–9 jaar) toont op de snijrand **drie bobbeltjes**: de **mamelons**, de drie **vestibulaire ontwikkelingslobben** (zie 1.9). Palataal zie je het cingulum (de vierde lob). Met de jaren **slijten de mamelons weg**.",
+       "m": [
+        "dia",
+        "les"
+       ]
+      },
+      {
+       "t": "figuur",
+       "bestand": "H2_s006.jpg",
+       "bijschrift": "Mamelons: drie vestibulaire ontwikkelingslobben",
+       "bron": "Bron: Peumans, Definitieve snijtanden dia 6"
+      },
+      {
+       "t": "p",
+       "tekst": "De snijranden slijten op een vaste plaats, en dat volgt uit hoe de tanden op elkaar staan: de bovensnijtanden staan vóór de ondersnijtanden. Schuift de onderkaak naar voren, dan glijdt de **vestibulaire** kant van de ondersnijtand langs de **linguale** kant van de bovensnijtand. Daarom ontstaan de **slijtfacetten** bij **bovensnijtanden aan de linguale zijde** en bij **ondersnijtanden aan de vestibulaire zijde**."
+      },
+      {
+       "t": "figuur",
+       "bestand": "H2_s008.jpg",
+       "bijschrift": "Incisale slijtage: waar ontstaan de slijtfacetten?",
+       "bron": "Bron: Peumans, Definitieve snijtanden dia 8"
+      }
+     ]
+    },
+    {
+     "id": "mo2-algemene-kenmerken-alle-snijtanden",
+     "titel": "2.2 Algemene kenmerken van alle snijtanden",
+     "blokken": [
+      {
+       "t": "p",
+       "tekst": "*(dia, les)* Deze kenmerken gelden voor alle vier de snijtanden, met de **centrale ondersnijtand** als vaste uitzondering op de asymmetrie-regels. Per aanzicht:",
+       "m": [
+        "dia",
+        "les"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "mo2-vestibulair-aanzicht",
+     "titel": "Vestibulair aanzicht",
+     "groep": "2.2 Algemene kenmerken van alle snijtanden",
+     "blokken": [
+      {
+       "t": "ul",
+       "items": [
+        "De raaklijnen aan het mesiaal en distaal vlak **convergeren** van het contactpunt **naar de cervicale lijn**: de kroon wordt smaller naar de wortel toe.",
+        "Het **distaal vlak is meer convex** dan het mesiaal vlak (uitzondering: centrale ondersnijtand, die is symmetrisch).",
+        "Daardoor is de **mesio-incisale hoek recht** (bijna 90°) en de **disto-incisale hoek stomp**, meer afgerond (uitzondering: centrale ondersnijtand, twee gelijke hoeken).",
+        "Ook daardoor ligt het **mesiaal contactpunt in het incisaal derde** en het **distaal contactpunt iets meer naar cervicaal** (uitzondering: centrale ondersnijtand, beide op dezelfde hoogte).",
+        "De **cervixlijn** is convex naar de apex toe."
+       ]
+      },
+      {
+       "t": "callout",
+       "soort": "ezelsbruggetje",
+       "tekst": "Alles volgt uit één feit: **mesiaal is recht, distaal is bol**. Een recht vlak geeft een scherpe hoek en een hoog contactpunt; een bol vlak geeft een afgeronde hoek en een lager contactpunt. Zo herken je op elke foto meteen wat mesiaal is, en dus het kwadrant.",
+       "m": [
+        "ezelsbruggetje"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "mo2-wortel",
+     "titel": "De wortel",
+     "groep": "2.2 Algemene kenmerken van alle snijtanden",
+     "blokken": [
+      {
+       "t": "ul",
+       "items": [
+        "Ook de wortel **convergeert naar de apex**, zowel vestibulair als proximaal: hij wordt spitser naar de punt toe.",
+        "De wortel is **breder V-L dan M-D** (uitzondering: de **centrale bovensnijtand**, met een meer ronde wortel).",
+        "De wortelpunt **buigt vaak naar distaal** in het apicaal derde. *(les)* Zie je op een uitgetrokken tand de punt ombuigen, dan weet je zeker: die kant is distaal. Dat is minder uitgesproken bij de centrale bovensnijtand.",
+        "De wortel is **lichtjes tot duidelijk langer dan de kroon** (het verschil is het kleinst bij de centrale bovensnijtand)."
+       ],
+       "im": [
+        [],
+        [],
+        [
+         "les"
+        ],
+        []
+       ],
+       "m": [
+        "les"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "mo2-proximaal-aanzicht",
+     "titel": "Proximaal aanzicht",
+     "groep": "2.2 Algemene kenmerken van alle snijtanden",
+     "blokken": [
+      {
+       "t": "ul",
+       "items": [
+        "De **proximale outline is wigvormig, driehoekig**: breed cervicaal, dun aan de snijrand. Zo kan de tand snijden.",
+        "De **maximale contour** vestibulair en linguaal ligt in het **cervicaal derde** (algemene regel, zie 1.5).",
+        "De **linguale outline is S-vormig**: een convex cingulum cervicaal en een concave linguale fossa in het midden- en incisaal derde.",
+        "De **marginale kammen** lopen eerder **verticaal dan horizontaal** (bij premolaren en molaren lopen ze horizontaal).",
+        "De **cervixlijn** is concaaf naar de apex, **mesiaal dieper** dan distaal."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "mo2-incisaal-aanzicht",
+     "titel": "Incisaal aanzicht",
+     "groep": "2.2 Algemene kenmerken van alle snijtanden",
+     "blokken": [
+      {
+       "t": "ul",
+       "items": [
+        "De **proximale vlakken convergeren naar linguaal**; daardoor is de vestibulaire contour **breder afgerond** dan de linguale.",
+        "De **mesiale en distale marginale kammen convergeren naar het cingulum**.",
+        "De incisale rand loopt van mesiaal naar distaal en eindigt aan beide kanten **ter hoogte van het breedste deel** van de kroon."
+       ]
+      },
+      {
+       "t": "figuur",
+       "bestand": "TOL_snij_app2.jpg",
+       "bijschrift": "Algemene kenmerken van een snijtand (Woelfel, appendix)",
+       "bron": "Bron: Toledo, tekening \"DEF.SNIJTANDEN-2\" (Woelfel's Dental Anatomy, appendix p. 2). De nummers zijn de universele nummering: #8 = 11, #7 = 12, #25 = 41, #26 = 42."
+      }
+     ]
+    },
+    {
+     "id": "mo2-centrale-versus-laterale-bovensnijtand",
+     "titel": "2.3 Centrale versus laterale bovensnijtand (11 versus 12)",
+     "blokken": [
+      {
+       "t": "p",
+       "tekst": "*(dia, les)* Twee tanden met hetzelfde bouwplan, maar de laterale is een \"kleinere, rondere, schuinere\" versie van de centrale.",
+       "m": [
+        "dia",
+        "les"
+       ]
+      },
+      {
+       "t": "tabel",
+       "rijen": [
+        [
+         "Kenmerk",
+         "Centrale bovensnijtand (11)",
+         "Laterale bovensnijtand (12)"
+        ],
+        [
+         "grootte",
+         "**breedste snijtand**, grotere kroon, breder cervicaal",
+         "smaller en kleiner"
+        ],
+        [
+         "vorm (vestibulair)",
+         "kroon C-I > M-D maar **meer vierkant**",
+         "**meer uitgerokken**, rechthoekig"
+        ],
+        [
+         "incisale hoeken",
+         "M-I hoek bijna 90°, D-I hoek afgerond",
+         "**beide hoeken meer afgerond**"
+        ],
+        [
+         "snijrand",
+         "loopt **lichtjes** schuin op naar distaal",
+         "loopt **schuiner** op naar distaal"
+        ],
+        [
+         "distaal contactpunt",
+         "dichter bij de incisale rand",
+         "meer naar het **midden­derde**"
+        ],
+        [
+         "wortel/kroon",
+         "**kleinste** verhouding wortel/kroon (relatief korte wortel)",
+         "relatief langere wortel"
+        ],
+        [
+         "wortel",
+         "vrij **recht**, ronder in doorsnede",
+         "wortelpunt **buigt naar distaal**"
+        ],
+        [
+         "cingulum",
+         "iets **naar distaal** gelegen",
+         "**centraal**"
+        ],
+        [
+         "marginale kammen",
+         "mesiale langer dan distale (door het distale cingulum)",
+         "mesiale langer dan distale (door de schuine snijrand)"
+        ],
+        [
+         "linguale fossa/put",
+         "breder, minder diep; zelden een put",
+         "dieper; **vaak een linguale put**"
+        ],
+        [
+         "incisaal aanzicht",
+         "**rechthoekig** (M-D duidelijk > V-L); vestibulair vlak **draait distaal om naar linguaal**",
+         "**meer vierkant/rond**; vestibulaire contour **symmetrisch**"
+        ],
+        [
+         "proximaal",
+         "iets meer uitgesproken concaviteit midden-incisaal",
+         "minder concaaf"
+        ]
+       ]
+      },
+      {
+       "t": "callout",
+       "soort": "letop",
+       "tekst": "*(dia)* De **mesiale marginale kam is bij beide langer** dan de distale, maar om een **verschillende reden**: bij 11 omdat het cingulum naar distaal ligt, bij 12 omdat de snijrand naar distaal oploopt. Zo'n \"waarom\" vraagt de prof graag.",
+       "m": [
+        "dia",
+        "letop"
+       ],
+       "lo": "MO2-LO1"
+      },
+      {
+       "t": "figuur",
+       "bestand": "TOL_11.jpg",
+       "bijschrift": "Tekening van de prof: centrale bovensnijtand (11)",
+       "bron": "Bron: Peumans, tekening \"Sketches 13\" (Toledo). V = vestibulair, L = linguaal, M = mesiaal, rechts het incisale kader. cm/cd = mesiaal/distaal contactpunt, cv/cl = maximale contour vestibulair/linguaal. In rood de pulpaholte."
+      },
+      {
+       "t": "figuur",
+       "bestand": "TOL_12.jpg",
+       "bijschrift": "Tekening van de prof: laterale bovensnijtand (12)",
+       "bron": "Bron: Peumans, tekening \"Sketches 11\" (Toledo)"
+      }
+     ]
+    },
+    {
+     "id": "mo2-hoe-redeneer-je-foto",
+     "titel": "Hoe redeneer je op een foto? (voorbeeld uit de les)",
+     "groep": "2.3 Centrale versus laterale bovensnijtand (11 versus 12)",
+     "blokken": [
+      {
+       "t": "p",
+       "tekst": "*(les)* \"Dit is tand **11**. Waarom? (1) Het is de **breedste** snijtand, meer vierkant. (2) De wortel verloopt vrij **recht**. (3) Het mesiaal vlak is **recht**, het distaal vlak afgerond, dus mesiaal is rechts: tand uit het eerste kwadrant. (4) De snijrand loopt lichtjes schuin op naar distaal; M-I hoek recht, D-I hoek afgerond. (5) Incisaal: het vestibulair vlak buigt distaal om naar linguaal en het cingulum ligt iets naar distaal.\" En voor **12**: smaller, beide hoeken afgerond, snijrand schuiner, wortelpunt naar distaal, cingulum centraal met een duidelijke put, symmetrische vestibulaire contour.",
+       "m": [
+        "les"
+       ]
+      },
+      {
+       "t": "callout",
+       "soort": "letop",
+       "tekst": "*(les)* Op het examen moet je bij een herkenningsvraag **minstens drie redenen** geven. Leer dus per tand drie sterke kenmerken.",
+       "m": [
+        "les",
+        "letop"
+       ],
+       "lo": "MO2-LO2"
+      }
+     ]
+    },
+    {
+     "id": "mo2-centrale-versus-laterale-ondersnijtand",
+     "titel": "2.4 Centrale versus laterale ondersnijtand (41 versus 42)",
+     "blokken": [
+      {
+       "t": "p",
+       "tekst": "*(dia, les)* De ondersnijtanden lijken sterk op elkaar. Het grote verschil: de **centrale ondersnijtand is perfect symmetrisch**, de laterale niet.",
+       "m": [
+        "dia",
+        "les"
+       ]
+      },
+      {
+       "t": "tabel",
+       "rijen": [
+        [
+         "Kenmerk",
+         "Centrale ondersnijtand (41)",
+         "Laterale ondersnijtand (42)"
+        ],
+        [
+         "grootte",
+         "**smalste tand van de hele tandenboog**",
+         "iets **breder** en met langere wortel"
+        ],
+        [
+         "symmetrie",
+         "**volledig symmetrisch**: mesiaal even recht als distaal",
+         "**distaal vlak meer gebogen**; kroon lijkt **naar distaal gekanteld**"
+        ],
+        [
+         "incisale hoeken",
+         "M-I en D-I hoek **gelijk** (beide recht)",
+         "D-I hoek **meer afgerond** dan M-I hoek"
+        ],
+        [
+         "contactpunten",
+         "M en D **op dezelfde hoogte**, vrij incisaal",
+         "distaal contact **meer naar apicaal**"
+        ],
+        [
+         "cingulum",
+         "**centraal** → beide marginale kammen even lang",
+         "iets **naar distaal** → mesiale marginale kam langer"
+        ],
+        [
+         "snijrand (incisaal)",
+         "**recht**, symmetrisch",
+         "buigt aan de **distale zijde om naar linguaal**: de **distolinguale twist**"
+        ],
+        [
+         "mesiaal/distaal herkennen",
+         "erg moeilijk; enkel via de lichte distale buiging van de wortelpunt",
+         "makkelijk: gebogen distaal vlak, afgeronde D-I hoek, twist"
+        ]
+       ]
+      },
+      {
+       "t": "figuur",
+       "bestand": "H2_s039.jpg",
+       "bijschrift": "Distolinguale twist van de laterale ondersnijtand (mesiaal aanzicht)",
+       "bron": "Bron: Peumans, Definitieve snijtanden dia 39–40"
+      },
+      {
+       "t": "p",
+       "tekst": "*(les)* Kijk je een laterale ondersnijtand recht van mesiaal aan, dan zie je de **distolinguale hoek van de snijrand** iets aan de linguale kant uitsteken. De centrale ondersnijtand heeft **geen** distolinguale twist. *(proefexamen)* \"Bij welke fronttand vertoont de incisale rand een disto-linguale twist?\" → de **laterale ondersnijtand**.",
+       "m": [
+        "les",
+        "proefexamen"
+       ]
+      },
+      {
+       "t": "figuur",
+       "bestand": "TOL_41.jpg",
+       "bijschrift": "Tekening van de prof: centrale ondersnijtand (41)",
+       "bron": "Bron: Peumans, tekening \"Sketches 12\" (Toledo)"
+      },
+      {
+       "t": "figuur",
+       "bestand": "TOL_42.jpg",
+       "bijschrift": "Tekening van de prof: laterale ondersnijtand (42)",
+       "bron": "Bron: Peumans, tekening \"Sketches 10\" (Toledo). Notities van de prof: disto-incisale hoek afgerond; cingulum iets meer naar distaal; het vestibulair vlak draait aan de distale zijde om naar linguaal."
+      },
+      {
+       "t": "p",
+       "tekst": "*(les)* Voorbeeld uit de les: \"Dit is **31**: de kroon is zo symmetrisch dat je niet ziet wat mesiaal is, maar de wortelpunt buigt een heel klein beetje om, dus dit is distaal. Linguaal zijn cingulum en marginale kammen minder uitgesproken dan bij bovensnijtanden.\" En \"dit is **32**: de wortelpunt buigt naar distaal, de D-I hoek is afgerond, het distaal vlak bolt meer, de snijrand buigt distaal om naar linguaal en het cingulum ligt iets naar distaal.\"",
+       "m": [
+        "les"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "mo2-bovensnijtanden-versus-ondersnijtanden",
+     "titel": "2.5 Bovensnijtanden versus ondersnijtanden",
+     "blokken": [
+      {
+       "t": "p",
+       "tekst": "*(dia, les)*",
+       "m": [
+        "dia",
+        "les"
+       ]
+      },
+      {
+       "t": "tabel",
+       "rijen": [
+        [
+         "Kenmerk",
+         "Bovensnijtanden",
+         "Ondersnijtanden"
+        ],
+        [
+         "linguale anatomie",
+         "**uitgesproken** cingulum, linguale fossa, marginale kammen, soms een put",
+         "**glad**, zonder groeven of putten; zachte kammen en cingulum"
+        ],
+        [
+         "wortel in doorsnede",
+         "**meer rond** (vooral 11)",
+         "**M-D smal, V-L breed** (afgeplat)"
+        ],
+        [
+         "snijrand t.o.v. de wortelas (proximaal)",
+         "iets **vestibulair** van de as",
+         "iets **linguaal** van de as"
+        ],
+        [
+         "verhouding M-D / kroonlengte",
+         "verschil kleiner (breder)",
+         "**smal** t.o.v. de kroonlengte (uitgerokken)"
+        ],
+        [
+         "outline M en D (vestibulair)",
+         "distaal meer gebogen",
+         "**rechter** verloop"
+        ],
+        [
+         "proximale contactpunten",
+         "iets meer cervicaal",
+         "**meer naar incisaal**"
+        ],
+        [
+         "slijtfacet",
+         "**linguaal**",
+         "**vestibulair**"
+        ]
+       ]
+      },
+      {
+       "t": "callout",
+       "soort": "letop",
+       "tekst": "*(les)* Teken je een snijtand in zijn kader, dan ligt de snijrand bij **bovensnijtanden iets vestibulair** van de middellijn en bij **ondersnijtanden iets linguaal** ervan. Dat zie je in het M-kader van de tekeningen hierboven.",
+       "m": [
+        "les",
+        "letop"
+       ],
+       "lo": "MO2-LO3"
+      },
+      {
+       "t": "p",
+       "tekst": "**Waarom die verschillen?** *(aanvulling)* Ondersnijtanden staan achter de bovensnijtanden en dragen het meeste werk via hun snijrand, niet via een palataal geleidingsvlak. Ze hebben dus geen uitgesproken linguale reliëf nodig. Hun smalle, afgeplatte wortel past in de smalle onderkaak vooraan, waar weinig bot M-D beschikbaar is maar wel diepte V-L.",
+       "m": [
+        "aanvulling"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "mo2-samenvatting-snijtanden-oogopslag",
+     "titel": "2.6 Samenvatting: de snijtanden in één oogopslag",
+     "blokken": [
+      {
+       "t": "ul",
+       "items": [
+        "**11**: de breedste, vierkant, rechte wortel, cingulum naar distaal, vestibulair vlak draait distaal naar linguaal.",
+        "**12**: smaller, rond, alle hoeken afgerond, schuine snijrand, wortel buigt naar distaal, centraal cingulum met diepe linguale put.",
+        "**41**: de smalste tand van de mond, perfect symmetrisch, gelijke hoeken en contactpunten, centraal cingulum, geen twist.",
+        "**42**: iets breder dan 41, distaal gebogen, afgeronde D-I hoek, cingulum naar distaal, **distolinguale twist**."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "MO3",
+   "titel": "De definitieve hoektanden",
+   "secties": [
+    {
+     "id": "mo3-welke-tanden-waarvoor-dienen",
+     "titel": "3.1 Welke tanden en waarvoor dienen ze?",
+     "blokken": [
+      {
+       "t": "p",
+       "tekst": "*(dia, les)* Er is één hoektand per kwadrant: **13, 23, 33, 43**. Ze staan op de \"hoek\" van de tandenboog, op de overgang van de snijtanden naar de premolaren. Dat verklaart hun functies.",
+       "m": [
+        "dia",
+        "les"
+       ]
+      },
+      {
+       "t": "ul",
+       "items": [
+        "**Ondersteuning van lippen en wangen**: *(les)* neem je hoektanden weg, dan vallen lippen en wangen een beetje in.",
+        "**Snijden, doorboren en afscheuren van voedsel**: samen met de snijtanden; doorboren vooral bij sterk ontwikkelde hoektanden.",
+        "**Bescherming van de posterieure tanden via de hoektandgeleiding.** *(les)* Zet je tanden op elkaar en schuif de onderkaak helemaal naar rechts: idealiter is op het einde de **hoektand de enige tand die nog contact maakt**. De premolaren en molaren komen vrij en worden zo gespaard van schuifkrachten."
+       ],
+       "im": [
+        [
+         "les"
+        ],
+        [],
+        [
+         "les"
+        ]
+       ],
+       "m": [
+        "les"
+       ]
+      },
+      {
+       "t": "p",
+       "tekst": "**Waarom kan net de hoektand die geleiding dragen?** *(les)* Het is de **sterkste tand** met de **langste wortel**. De hoektanden zijn de langste tand in elke boog, en de **bovenhoektand is de langste tand van de mond** (kroon + wortel). Een lange wortel is een lange hefboomarm in het bot: zijdelingse krachten worden over een groot worteloppervlak verdeeld.",
+       "m": [
+        "les"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "mo3-wat-is-typisch-hoektand",
+     "titel": "Wat is typisch \"hoektand\"?",
+     "groep": "3.2 Algemene kenmerken van de hoektanden",
+     "blokken": [
+      {
+       "t": "ul",
+       "items": [
+        "*(dia)* De kroon heeft bij vestibulair aanzicht de vorm van een **vijfhoek**: twee proximale zijden, twee cuspidearmen en de cervixlijn.",
+        "Er is **één cuspide** met een cuspidetop. De **mesiale cuspidearm is korter dan de distale**: de top ligt iets **mesiaal** van de middellijn. *(les)* Dat geldt voor alle hoektanden en premolaren, met één uitzondering (de eerste bovenpremolaar, zie H4).",
+        "Van de cuspidetop loopt een verticale verhevenheid over het midden van het vestibulair vlak: de **vestibulaire (labiale) kam**, **prominenter bij de bovenhoektand**.",
+        "De kroon is **breder V-L dan M-D** (zoals bij de ondersnijtanden).",
+        "Palataal heeft de hoektand, anders dan de snijtanden, een **driehoekige (linguale) kam** in het midden van het palataal vlak, tussen de marginale kammen."
+       ],
+       "im": [
+        [
+         "dia"
+        ],
+        [
+         "les"
+        ],
+        [],
+        [],
+        []
+       ],
+       "m": [
+        "dia",
+        "les"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "mo3-wat-delen-ze-met",
+     "titel": "Wat delen ze met de snijtanden?",
+     "groep": "3.2 Algemene kenmerken van de hoektanden",
+     "blokken": [
+      {
+       "t": "p",
+       "tekst": "*(dia)* Vestibulair aanzicht:",
+       "m": [
+        "dia"
+       ]
+      },
+      {
+       "t": "ul",
+       "items": [
+        "De kroonranden **convergeren van de contactpunten naar de cervicale lijn**.",
+        "De kroonoutline is **meer convex distaal dan mesiaal**.",
+        "Het **distaal contactpunt ligt meer naar cervicaal** dan het mesiale; het distale ligt op de **overgang midden-incisaal derde**.",
+        "De wortel **convergeert** van cervix naar apex, V-L en M-D, is **breder V-L dan M-D** en **aanzienlijk langer dan de kroon**.",
+        "Buigt de wortel, dan **naar distaal in het apicaal derde**: meer uitgesproken bij de **bovenhoektand**; de onderhoektand heeft vaak een rechtere wortel."
+       ]
+      },
+      {
+       "t": "p",
+       "tekst": "Proximaal aanzicht: **wigvorm** (nog meer uitgesproken dan bij de snijtanden), **maximale contour in het cervicaal derde**, **S-vormig linguaal vlak** met concave fossa en convex cingulum, **verticaal** georiënteerde marginale kammen, en een cervixlijn die concaaf is naar de apex, mesiaal dieper dan distaal."
+      },
+      {
+       "t": "p",
+       "tekst": "Incisaal aanzicht: de kroonranden **convergeren naar linguaal**, de **marginale kammen convergeren naar het cingulum**, de incisale rand loopt van de mesiale naar de distale contactzone, en de vestibulaire outline is **breder afgerond** dan de linguale."
+      },
+      {
+       "t": "p",
+       "tekst": "**Slijtage:** zoals bij de snijtanden ligt het **slijtfacet** bij de **bovenhoektand linguaal** en bij de **onderhoektand vestibulair**. Bij de bovenhoektand is het facet op de cuspidetop vaak **diamantvormig**."
+      },
+      {
+       "t": "figuur",
+       "bestand": "H3_s026.jpg",
+       "bijschrift": "Incisaal slijtfacet op een bovenhoektand (diamantvormig)",
+       "bron": "Bron: Peumans, Definitieve hoektanden dia 26"
+      }
+     ]
+    },
+    {
+     "id": "mo3-bovenhoektand-versus-onderhoektand",
+     "titel": "3.3 Bovenhoektand versus onderhoektand (13 versus 43)",
+     "blokken": [
+      {
+       "t": "p",
+       "tekst": "*(dia, les)* Het belangrijkste in dit hoofdstuk. Beide zijn **rechthoekig** (M-D < C-I), maar de onderhoektand is **smaller** en nog meer uitgerokken.",
+       "m": [
+        "dia",
+        "les"
+       ]
+      },
+      {
+       "t": "tabel",
+       "rijen": [
+        [
+         "Kenmerk",
+         "Bovenhoektand (13)",
+         "Onderhoektand (43)"
+        ],
+        [
+         "breedte",
+         "breder M-D",
+         "**smaller** M-D, slanker"
+        ],
+        [
+         "mesiale krooncontour (vestibulair)",
+         "iets **convex**, steekt mesiaal uit; duidelijke **hoek** tussen kroon en wortel",
+         "**recht**: de kroon loopt **bijna in het verlengde van de wortel**"
+        ],
+        [
+         "cuspidehoek",
+         "**scherper, ±105°**",
+         "**stomper, ±120°**"
+        ],
+        [
+         "mesiale cuspidearm",
+         "schuiner",
+         "**meer horizontaal**"
+        ],
+        [
+         "vestibulaire kam",
+         "**duidelijk**",
+         "minder uitgesproken"
+        ],
+        [
+         "contactpunten",
+         "meer naar cervicaal",
+         "meer naar incisaal"
+        ],
+        [
+         "wortelpunt",
+         "scherper, buigt naar distaal",
+         "stomper, vaker recht"
+        ],
+        [
+         "palataal vlak",
+         "**uitgesproken** cingulum, marginale kammen en driehoekige kam",
+         "vlakker, zachter reliëf; driehoekige kam weinig zichtbaar"
+        ],
+        [
+         "cingulum",
+         "**breed en centraal**",
+         "vaak iets **naar distaal**"
+        ],
+        [
+         "cuspidetop (proximaal)",
+         "iets **vestibulair** van de wortellengteas",
+         "iets **linguaal** van de wortellengteas"
+        ],
+        [
+         "maximale vestibulaire contour (proximaal)",
+         "in het cervicaal derde, iets meer naar incisaal; meer gebogen",
+         "**meer naar cervicaal**, minder gebogen"
+        ],
+        [
+         "incisale rand (incisaal)",
+         "**recht** verloop M-D",
+         "buigt aan de **distale zijde iets naar linguaal**"
+        ],
+        [
+         "vestibulaire contour (incisaal)",
+         "**asymmetrisch**: een **deuk distovestibulair** (midden-cervicaal derde)",
+         "**symmetrisch** afgerond"
+        ],
+        [
+         "slijtfacet",
+         "linguaal",
+         "vestibulair"
+        ]
+       ]
+      },
+      {
+       "t": "figuur",
+       "bestand": "H3_s030.jpg",
+       "bijschrift": "Bovenhoektand (105°) versus onderhoektand (120°), vestibulair aanzicht",
+       "bron": "Bron: Peumans, Definitieve hoektanden dia 30 (Woelfel #6 = 13, #27 = 43)"
+      },
+      {
+       "t": "callout",
+       "soort": "ezelsbruggetje",
+       "tekst": "**Boven = 105° = scherp, onder = 120° = stomp.** Dezelfde getallen komen terug bij de bovenpremolaren (1ste BPM 105°, 2de BPM 120°). Bij de onderpremolaren is het 110° en 130°.",
+       "m": [
+        "ezelsbruggetje"
+       ]
+      },
+      {
+       "t": "callout",
+       "soort": "letop",
+       "tekst": "*(les)* Het sterkste herkenningsteken van een **onderhoektand**: aan de **mesiale zijde loopt de kroon bijna recht over in de wortel**. Bij de bovenhoektand zit daar een duidelijke knik. *(les)* \"Dat is echt typisch voor een onderhoektand, en dat brengen we ook aan op onze tekeningen.\"",
+       "m": [
+        "les",
+        "letop"
+       ],
+       "lo": "MO3-LO1"
+      },
+      {
+       "t": "p",
+       "tekst": "*(les)* De prof vermeldt ook dat er een **groeve (indeuking) in de wortel** zit, iets duidelijker distaal dan mesiaal, maar \"daar focussen we eigenlijk nooit op als we tanden gaan herkennen\".",
+       "m": [
+        "les"
+       ]
+      },
+      {
+       "t": "figuur",
+       "bestand": "H3_s044.jpg",
+       "bijschrift": "Klinisch: boven- en onderhoektanden vestibulair en incisaal",
+       "bron": "Bron: Peumans, Definitieve hoektanden dia 44"
+      },
+      {
+       "t": "figuur",
+       "bestand": "TOL_13.jpg",
+       "bijschrift": "Tekening van de prof: bovenhoektand (13)",
+       "bron": "Bron: Peumans, tekening \"Sketches bovenhoektand\" (Toledo). Notities: V-kam; 105°; driehoekige kam en marginale kammen palataal; cuspidetop vestibulair van de middellijn; incisaal cingulum centraal."
+      },
+      {
+       "t": "figuur",
+       "bestand": "TOL_43.jpg",
+       "bijschrift": "Tekening van de prof: onderhoektand (43)",
+       "bron": "Bron: Peumans, tekening \"Sketches onderhoektand\" (Toledo). Notities: 120°; de snijrand loopt aan de distale zijde iets meer naar linguaal."
+      },
+      {
+       "t": "figuur",
+       "bestand": "TOL_hoek_app4.jpg",
+       "bijschrift": "Overzicht boven- en onderhoektand in vier aanzichten (Woelfel)",
+       "bron": "Bron: Toledo, tekening \"DEF.HOEKTANDEN-2\" (Woelfel, appendix p. 4; #6 = 13, #27 = 43)"
+      }
+     ]
+    },
+    {
+     "id": "mo3-kwadrant-bepalen-zo-redeneer",
+     "titel": "3.4 Het kwadrant bepalen: zo redeneer je",
+     "blokken": [
+      {
+       "t": "p",
+       "tekst": "*(les)* Bij hoektanden (en alle andere tanden) ga je in drie stappen:",
+       "m": [
+        "les"
+       ]
+      },
+      {
+       "t": "ol",
+       "items": [
+        "**Boven of onder?** Met de kenmerken uit de tabel: breedte, cuspidehoek, mesiale overgang kroon-wortel, palataal reliëf.",
+        "**Wat is mesiaal?** Het **rechtere** vlak (bij de onderhoektand het vlak dat recht in de wortel overloopt); het **bollere** vlak is distaal. De wortelpunt buigt naar distaal. Bij een linguaal aanzicht: de **kortere** cuspidearm is mesiaal.",
+        "**Plaats de tand in het kruis.** *(les)* Teken een kruis met de vier kwadranten en zet de tand zo dat zijn mesiale kant naar de middellijn wijst. Bv. een onderhoektand met mesiaal rechts op een vestibulaire foto: mesiaal rechts kan alleen in het vierde kwadrant (rechtsonder, je kijkt naar de patiënt) → **43**. Met mesiaal links → **33**."
+       ],
+       "im": [
+        [],
+        [],
+        [
+         "les"
+        ]
+       ],
+       "m": [
+        "les"
+       ]
+      },
+      {
+       "t": "p",
+       "tekst": "*(les)* Voorbeeld 13: \"Het mesiaal vlak is rechter dan het distaal vlak. De mesiale arm van de snijrand loopt minder horizontaal dan bij een onderhoektand. Uitgesproken vestibulaire kam. Cuspidetop iets mesiaal van de middellijn, dus kortere mesiale arm. Cervixlijn convex naar apicaal. Palataal: duidelijk cingulum, driehoekige kam en marginale kammen, S-vormig verloop. Incisaal: rechte snijrand, deuk distovestibulair, cingulum in het midden.\"",
+       "m": [
+        "les"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "MO4",
+   "titel": "De definitieve premolaren",
+   "secties": [
+    {
+     "id": "mo4-welke-tanden-waarvoor-dienen",
+     "titel": "4.1 Welke tanden en waarvoor dienen ze?",
+     "blokken": [
+      {
+       "t": "p",
+       "tekst": "*(dia, les)* Per kwadrant zijn er twee premolaren, een eerste en een tweede: **14, 15, 24, 25** boven en **34, 35, 44, 45** onder. Ze vormen de **overgang** tussen de fronttanden en de molaren, en hun functies weerspiegelen dat:",
+       "m": [
+        "dia",
+        "les"
+       ]
+      },
+      {
+       "t": "ul",
+       "items": [
+        "**Kauwen**: ze helpen al mee, al minder dan de molaren.",
+        "**Behoud van de verticale dimensie**: *(les)* zonder tanden achteraan zakt de bovenkaak dichter naar de onderkaak. Premolaren (en molaren) houden de **hoogte tussen de kaken** vast.",
+        "**De hoektanden helpen** bij afscheuren en snijden.",
+        "**Ondersteuning van wangen en mondhoeken**: zonder premolaren vallen die in."
+       ],
+       "im": [
+        [],
+        [
+         "les"
+        ],
+        [],
+        []
+       ],
+       "m": [
+        "les"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "mo4-algemene-kenmerken-alle-premolaren",
+     "titel": "4.2 Algemene kenmerken van alle premolaren",
+     "blokken": [
+      {
+       "t": "p",
+       "tekst": "*(dia, les)* Bekijk een premolaar als een \"hoektand met een extra linguale cuspide\": vestibulair lijkt hij op een hoektand, occlusaal is hij al een kleine kies.",
+       "m": [
+        "dia",
+        "les"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "mo4-vestibulair-aanzicht",
+     "titel": "Vestibulair aanzicht",
+     "groep": "4.2 Algemene kenmerken van alle premolaren",
+     "blokken": [
+      {
+       "t": "ul",
+       "items": [
+        "De kroon is een **vijfhoek**, zoals bij de hoektand.",
+        "Er is een **vestibulaire kam**, zoals bij de hoektand; **meer uitgesproken bij de eerste** premolaar dan bij de tweede.",
+        "De top van de vestibulaire cuspide ligt iets **mesiaal** van de tandas, dus de **mesiale cuspidearm is korter** dan de distale. **Uitzondering: de eerste bovenpremolaar**, waar de top iets **distaal** ligt en de mesiale arm dus **langer** is.",
+        "De proximale wanden **convergeren naar cervicaal**; de kroon is het breedst op de overgang midden-occlusaal derde.",
+        "Het **mesiaal contactpunt** ligt op de **overgang occlusaal-middenderde**, het **distale iets meer naar cervicaal** (naar het middenderde). **Uitzondering: de eerste onderpremolaar**, waar het **mesiale contactpunt lager** (meer cervicaal) ligt dan het distale.",
+        "De wortel wordt smaller naar de apex en het **apicaal derde buigt iets naar distaal**.",
+        "**Cervixlijn**: convex naar apicaal (vestibulair), concaaf naar apicaal (proximaal), mesiaal iets dieper."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "mo4-proximaal-aanzicht",
+     "titel": "Proximaal aanzicht",
+     "groep": "4.2 Algemene kenmerken van alle premolaren",
+     "blokken": [
+      {
+       "t": "ul",
+       "items": [
+        "**Twee cuspides**: één vestibulaire en één linguale. **Uitzondering: de tweede onderpremolaar heeft vaak 3 cuspides** (1 vestibulaire + 2 linguale). *(les)* Zie je een premolaar met drie cuspides, dan is het zeker een **tweede onderpremolaar**.",
+        "De **marginale kammen** lopen vrij **horizontaal** (anders dan bij fronttanden, waar ze verticaal lopen). **Uitzondering: de eerste onderpremolaar**, met een **schuin verlopende mesiale marginale kam van ±45°**.",
+        "De **mesiale marginale kam ligt meer naar occlusaal** dan de distale. **Uitzondering: de eerste onderpremolaar** (omgekeerd).",
+        "De **maximale contour** ligt meer naar occlusaal dan bij de fronttanden: **vestibulair in het cervicaal derde**, **linguaal in het middenderde**."
+       ],
+       "im": [
+        [
+         "les"
+        ],
+        [],
+        [],
+        []
+       ],
+       "m": [
+        "les"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "mo4-occlusaal-aanzicht",
+     "titel": "Occlusaal aanzicht",
+     "groep": "4.2 Algemene kenmerken van alle premolaren",
+     "blokken": [
+      {
+       "t": "ul",
+       "items": [
+        "De kroon is **breder V-L dan M-D**, meer uitgesproken dan bij de bovenfronttanden.",
+        "**Bovenpremolaren** zijn **rechthoekig, uitgerokken** (V-L); **onderpremolaren** meer **vierkant en afgerond**.",
+        "De kroon **versmalt van de contactzones naar linguaal**.",
+        "De **proximale contacten** liggen **buccaal van het V-L midden**: *(les)* \"onthoud: op de overgang tussen het midden- en het vestibulair derde\".",
+        "De cuspidehellingen en marginale kammen vormen samen de **occlusale outline**."
+       ],
+       "im": [
+        [],
+        [],
+        [],
+        [
+         "les"
+        ],
+        []
+       ],
+       "m": [
+        "les"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "mo4-bovenpremolaren-versus-onderpremolaren",
+     "titel": "4.3 Bovenpremolaren versus onderpremolaren",
+     "blokken": [
+      {
+       "t": "p",
+       "tekst": "*(dia, les)*",
+       "m": [
+        "dia",
+        "les"
+       ]
+      },
+      {
+       "t": "tabel",
+       "rijen": [
+        [
+         "Kenmerk",
+         "Bovenpremolaren",
+         "Onderpremolaren"
+        ],
+        [
+         "stand van de kroon (proximaal)",
+         "**recht** boven de wortel",
+         "**naar linguaal gekipt** (hangt over de wortel)"
+        ],
+        [
+         "vorm proximaal vlak",
+         "**trapezium**",
+         "**parallellogram**"
+        ],
+        [
+         "vorm occlusaal vlak",
+         "**rechthoekig, uitgerokken**",
+         "**vierkant, afgerond** (1ste OPM: diamant)"
+        ],
+        [
+         "hoogteverschil V- en L-cuspide",
+         "1ste BPM: V > L; 2de BPM: **bijna gelijk**",
+         "1ste OPM: **zeer groot** (V >> L); 2de OPM: duidelijk kleiner"
+        ]
+       ]
+      },
+      {
+       "t": "figuur",
+       "bestand": "H4_p020.jpg",
+       "bijschrift": "Proximale vorm: parallellogram (onder) en trapezium (boven)",
+       "bron": "Bron: Peumans, Definitieve premolaren dia 20 (boven: onderpremolaar, onder: bovenpremolaar)"
+      },
+      {
+       "t": "p",
+       "tekst": "**Waarom die verschillende vormen?** *(aanvulling)* Dat volgt uit de occlusie (zie 1.8). Bij de bovenpremolaar is de **palatale cuspide een steuncuspide** die in de fossa van de ondertand rust: hij moet stevig en hoog genoeg zijn, de kroon staat recht. Bij de onderpremolaar is de **vestibulaire cuspide de steuncuspide**: die rust in de fossae van de boventanden, en de kroon kantelt naar linguaal zodat die vestibulaire cuspide midden boven de wortel staat. De linguale cuspide van de eerste onderpremolaar heeft geen steunfunctie en is daarom klein.",
+       "m": [
+        "aanvulling"
+       ]
+      },
+      {
+       "t": "figuur",
+       "bestand": "H4_p022.jpg",
+       "bijschrift": "Hoogteverschil tussen vestibulaire en linguale cuspide",
+       "bron": "Bron: Peumans, Definitieve premolaren dia 22 (boven: onderpremolaren, onder: bovenpremolaren)"
+      }
+     ]
+    },
+    {
+     "id": "mo4-eerste-versus-tweede-bovenpremolaar",
+     "titel": "4.4 Eerste versus tweede bovenpremolaar (14 versus 15)",
+     "blokken": [
+      {
+       "t": "p",
+       "tekst": "*(dia, les)* De **eerste bovenpremolaar** heeft een reeks unieke kenmerken; de tweede is een \"rustige, symmetrische\" tand.",
+       "m": [
+        "dia",
+        "les"
+       ]
+      },
+      {
+       "t": "tabel",
+       "rijen": [
+        [
+         "Kenmerk",
+         "Eerste bovenpremolaar (14)",
+         "Tweede bovenpremolaar (15)"
+        ],
+        [
+         "top V-cuspide",
+         "**distaal** van de middellijn → **mesiale arm langer** (enige PM!)",
+         "mesiaal → mesiale arm korter"
+        ],
+        [
+         "cuspidehoek V",
+         "**scherp, ±105°**",
+         "**stomp, ±120°**"
+        ],
+        [
+         "vestibulaire kam",
+         "**prominent**",
+         "minder uitgesproken"
+        ],
+        [
+         "aantal wortels",
+         "gewoonlijk **2** (V en P; **linguale wortel korter**), met furcatie",
+         "gewoonlijk **1**"
+        ],
+        [
+         "hoogte V- t.o.v. P-cuspide",
+         "V **duidelijk hoger**",
+         "**bijna even hoog**"
+        ],
+        [
+         "top P-cuspide",
+         "iets **mesiaal**",
+         "iets **mesiaal** (bij beide)"
+        ],
+        [
+         "mesiale concaviteit",
+         "**concaviteit in de kroon cervicaal** (mesiaal) + indeuking wortel",
+         "geen concaviteit in de kroon"
+        ],
+        [
+         "indeuking in de wortel",
+         "mesiaal dieper",
+         "distaal duidelijker"
+        ],
+        [
+         "mesiale marginale groeve",
+         "**bijna altijd** aanwezig",
+         "weinig of niet"
+        ],
+        [
+         "centrale groeve",
+         "**lang**",
+         "**kort: ±1/3 van de M-D breedte**"
+        ],
+        [
+         "occlusale outline",
+         "**asymmetrisch**: V-top naar distaal, P-top naar mesiaal; meer taper naar linguaal",
+         "**symmetrisch**"
+        ],
+        [
+         "indeuking vestibulair vlak",
+         "mesiaal van de vestibulaire kam",
+         "distaal van de vestibulaire kam"
+        ]
+       ]
+      },
+      {
+       "t": "figuur",
+       "bestand": "H4_p024.jpg",
+       "bijschrift": "Cuspidehoek: 1ste BPM 105° (groen), 2de BPM 120° (rood)",
+       "bron": "Bron: Peumans, Definitieve premolaren dia 24 (#5 = 14, #4 = 15)"
+      },
+      {
+       "t": "figuur",
+       "bestand": "H4_p026.jpg",
+       "bijschrift": "Twee wortels bij de 1ste BPM, één bij de 2de BPM",
+       "bron": "Bron: Peumans, Definitieve premolaren dia 26"
+      },
+      {
+       "t": "figuur",
+       "bestand": "H4_p028.jpg",
+       "bijschrift": "Mesiale concaviteit in kroon en wortel van de 1ste BPM",
+       "bron": "Bron: Peumans, Definitieve premolaren dia 28"
+      },
+      {
+       "t": "figuur",
+       "bestand": "H4_p029.jpg",
+       "bijschrift": "Mesiale marginale groeve van de 1ste BPM",
+       "bron": "Bron: Peumans, Definitieve premolaren dia 29"
+      },
+      {
+       "t": "figuur",
+       "bestand": "H4_p032.jpg",
+       "bijschrift": "Occlusaal: asymmetrische 1ste BPM (B) en symmetrische 2de BPM (A)",
+       "bron": "Bron: Peumans, Definitieve premolaren dia 32"
+      },
+      {
+       "t": "callout",
+       "soort": "letop",
+       "tekst": "*(les)* In de opname zegt de prof per vergissing \"een bovenpremolaar met één wortel is sowieso een eerste bovenpremolaar\". Volgens de dia's en de rest van de les is het omgekeerd: **twee wortels → eerste bovenpremolaar**, **één wortel → (meestal) tweede bovenpremolaar**. Ook zegt ze één keer dat de vestibulaire kam bij de tweede meer ontwikkeld is; de dia zegt duidelijk: **prominenter bij de eerste**.",
+       "m": [
+        "les",
+        "letop"
+       ],
+       "lo": "MO4-LO1"
+      },
+      {
+       "t": "p",
+       "tekst": "*(proefexamen)* \"Welke PM heeft een korte centrale groeve?\" → de **tweede bovenpremolaar** (±1/3 van de M-D breedte).",
+       "m": [
+        "proefexamen"
+       ]
+      },
+      {
+       "t": "p",
+       "tekst": "**Hoe bepaal je mesiaal bij een 14?** *(les)* (1) De mesiale marginale groeve. (2) De concaviteit cervicaal op het mesiaal vlak. (3) De vestibulaire top ligt distaal: de **langere arm is mesiaal**. (4) Het mesiaal deel van de kroon is vlakker. (5) De palatale top ligt mesiaal.",
+       "m": [
+        "les"
+       ]
+      },
+      {
+       "t": "figuur",
+       "bestand": "TOL_14.jpg",
+       "bijschrift": "Tekening van de prof: eerste bovenpremolaar (14)",
+       "bron": "Bron: Peumans, tekening \"IMG_2017\" (Toledo). Notities: 105°; twee wortels met pulpakanalen; mesiale concaviteit; occlusaal de transversale kam (groen) en de mesiale marginale groeve."
+      },
+      {
+       "t": "figuur",
+       "bestand": "TOL_15.jpg",
+       "bijschrift": "Tekening van de prof: tweede bovenpremolaar (15)",
+       "bron": "Bron: Peumans, tekening \"IMG_2018\" (Toledo). Notities: één wortel; korte centrale groeve; transversale kam."
+      }
+     ]
+    },
+    {
+     "id": "mo4-eerste-versus-tweede-onderpremolaar",
+     "titel": "4.5 Eerste versus tweede onderpremolaar (44 versus 45)",
+     "blokken": [
+      {
+       "t": "p",
+       "tekst": "*(dia, les)* De **eerste onderpremolaar** is de tand met de meeste uitzonderingen in het hele gebit. Hij lijkt nog sterk op een hoektand.",
+       "m": [
+        "dia",
+        "les"
+       ]
+      },
+      {
+       "t": "tabel",
+       "rijen": [
+        [
+         "Kenmerk",
+         "Eerste onderpremolaar (44)",
+         "Tweede onderpremolaar (45)"
+        ],
+        [
+         "cuspidehoek V",
+         "**scherp, ±110°**",
+         "**stomp, ±130°**"
+        ],
+        [
+         "kroon (vestibulair)",
+         "langer, meer taper naar cervicaal; vestibulaire kam **prominent**",
+         "korter, minder taper"
+        ],
+        [
+         "contactpunt en marginale kam mesiaal",
+         "**lager** (meer cervicaal) dan distaal: **uitzondering**",
+         "hoger dan distaal (algemene regel)"
+        ],
+        [
+         "linguale cuspide",
+         "**zeer klein, niet functioneel**",
+         "relatief groter en **functioneel**; vaak **2 linguale cuspides** (ML > DL)"
+        ],
+        [
+         "hoogteverschil V-L",
+         "**zeer groot**: schuin occlusaal vlak",
+         "kleiner, meer horizontaal occlusaal vlak"
+        ],
+        [
+         "mesiale marginale kam",
+         "**schuin, ±45°**, parallel aan de vestibulaire driehoekige kam",
+         "meer horizontaal"
+        ],
+        [
+         "mesiolinguale groeve",
+         "**ja**: scheidt mesiale marginale kam van linguale cuspide",
+         "nee (bij 3 cuspides wel een groeve tussen de 2 linguale cuspides)"
+        ],
+        [
+         "kanteling naar linguaal",
+         "**sterk**",
+         "minder"
+        ],
+        [
+         "occlusale outline",
+         "**diamant (ruit)**: mesiolinguaal \"ingedeukt\", M-L vlak maakt 45° met het L-vlak",
+         "**vierkant**; bij 3 cuspides L-helft soms breder dan V-helft"
+        ],
+        [
+         "kammen",
+         "**prominente transversale kam**",
+         "3 cuspides: **3 driehoekige kammen, niet verbonden**; 2 cuspides: transversale kam"
+        ],
+        [
+         "fossae en groeven",
+         "**geen echte centrale groeve**; **mesiale en distale put = \"slangenogen\"**",
+         "3 cuspides: **Y-vormige** groeve met **centrale fossa/put** (enige PM met centrale fossa); 2 cuspides: **U- of H-vorm**"
+        ]
+       ]
+      },
+      {
+       "t": "figuur",
+       "bestand": "H4_p033.jpg",
+       "bijschrift": "Cuspidehoek: 1ste OPM 110° (rood), 2de OPM 130° (groen)",
+       "bron": "Bron: Peumans, Definitieve premolaren dia 33 (#28 = 44, #29 = 45)"
+      },
+      {
+       "t": "figuur",
+       "bestand": "H4_p040.jpg",
+       "bijschrift": "Linguaal gekipte kroon van de onderpremolaren",
+       "bron": "Bron: Peumans, Definitieve premolaren dia 40"
+      },
+      {
+       "t": "figuur",
+       "bestand": "H4_p042.jpg",
+       "bijschrift": "De mesiolinguale indeuking (\"pushed in\") en de diamantvorm van de 1ste OPM",
+       "bron": "Bron: Peumans, Definitieve premolaren dia 42"
+      },
+      {
+       "t": "figuur",
+       "bestand": "H4_p039.jpg",
+       "bijschrift": "Occlusale outline: diamant (1ste OPM) en vierkant (2de OPM, 3 of 2 cuspides)",
+       "bron": "Bron: Peumans, Definitieve premolaren dia 39"
+      },
+      {
+       "t": "figuur",
+       "bestand": "H4_p044.jpg",
+       "bijschrift": "Kammen, fossae en groeven van de 1ste OPM: transversale kam en twee fossae",
+       "bron": "Bron: Peumans, Definitieve premolaren dia 44"
+      },
+      {
+       "t": "figuur",
+       "bestand": "H4_p045.jpg",
+       "bijschrift": "\"Slangenogen\": twee occlusale amalgaamvullingen op een 1ste OPM",
+       "bron": "Bron: Peumans, Definitieve premolaren dia 45"
+      },
+      {
+       "t": "p",
+       "tekst": "*(les)* \"Vroeger werden er amalgaamvullingen geplaatst. Was er cariës in die twee putjes, dan kreeg je twee vullingen en dat lijkt nog meer op slangenogen.\"",
+       "m": [
+        "les"
+       ]
+      },
+      {
+       "t": "figuur",
+       "bestand": "H4_p046.jpg",
+       "bijschrift": "2de OPM met 3 cuspides: Y-vormige groeve en centrale fossa",
+       "bron": "Bron: Peumans, Definitieve premolaren dia 46"
+      },
+      {
+       "t": "figuur",
+       "bestand": "H4_p047.jpg",
+       "bijschrift": "Groeveverloop van de onderpremolaren: 1ste OPM, 2de OPM 3 cuspides (Y), 2de OPM 2 cuspides (U en H)",
+       "bron": "Bron: Peumans, Definitieve premolaren dia 47"
+      },
+      {
+       "t": "p",
+       "tekst": "*(proefexamen)* \"Welke PM heeft een niet-functionele linguale cuspide?\" → de **eerste onderpremolaar**. \"Bij welke definitieve tand ligt het mesiaal contactpunt meer naar cervicaal dan het distale?\" → de **eerste onderpremolaar**.",
+       "m": [
+        "proefexamen"
+       ]
+      },
+      {
+       "t": "figuur",
+       "bestand": "TOL_44.jpg",
+       "bijschrift": "Tekening van de prof: eerste onderpremolaar (44)",
+       "bron": "Bron: Peumans, tekening \"IMG_2020\" (Toledo). Notities: 110°; niet-functionele cuspide; transversale kam."
+      },
+      {
+       "t": "figuur",
+       "bestand": "TOL_45.jpg",
+       "bijschrift": "Tekening van de prof: tweede onderpremolaar (45)",
+       "bron": "Bron: Peumans, tekening \"IMG_2029\" (Toledo). Notities: 130°; 3 cuspides met Y-vormige groeve."
+      }
+     ]
+    },
+    {
+     "id": "mo4-hoe-redeneer-je",
+     "titel": "Hoe redeneer je? (voorbeelden uit de les)",
+     "groep": "4.5 Eerste versus tweede onderpremolaar (44 versus 45)",
+     "blokken": [
+      {
+       "t": "p",
+       "tekst": "*(les)* **44**: \"Zeer groot hoogteverschil tussen vestibulaire en linguale cuspide, kleine niet-functionele linguale cuspide: eerste onderpremolaar. Wat is mesiaal? Het mesiaal vlak is **lager** dan het distaal vlak (de enige tand met die uitzondering), de wortelpunt buigt naar distaal. Linguaal: transversale kam en de groeve over de mesiale marginale kam. Occlusaal: de indeuking mesiolinguaal, twee slangenogen. Dus tand uit het vierde kwadrant: 44.\"",
+       "m": [
+        "les"
+       ]
+      },
+      {
+       "t": "p",
+       "tekst": "*(les)* **45**: \"Drie cuspides: twee linguaal, één vestibulair. De grootste linguale cuspide is de mesiolinguale, dus die kant is mesiaal. Y-vormige groeve met centrale fossa, mesiale en distale marginale fossa, geen transversale kam. Minder schuin occlusaal vlak. Tand 45.\"",
+       "m": [
+        "les"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "mo4-samenvatting-premolaren-oogopslag",
+     "titel": "4.6 Samenvatting: de premolaren in één oogopslag",
+     "blokken": [
+      {
+       "t": "figuur",
+       "bestand": "H4_p049.jpg",
+       "bijschrift": "Samenvatting van de omtreksvormen van de premolaren",
+       "bron": "Bron: Peumans, Definitieve premolaren dia 49"
+      },
+      {
+       "t": "ul",
+       "items": [
+        "**14**: 2 wortels, top V-cuspide naar **distaal** (mesiale arm langer), 105°, mesiale concaviteit, mesiale marginale groeve, lange centrale groeve, asymmetrisch.",
+        "**15**: 1 wortel, V en P bijna even hoog, 120°, korte centrale groeve, symmetrisch.",
+        "**44**: schuin occlusaal vlak, kleine niet-functionele L-cuspide, 110°, mesiaal contact en marginale kam **lager**, 45°-marginale kam, mesiolinguale groeve, diamant, transversale kam, slangenogen.",
+        "**45**: vaak 3 cuspides (ML > DL), Y-groeve met centrale fossa (of U/H bij 2 cuspides), 130°, vierkant."
+       ]
+      },
+      {
+       "t": "callout",
+       "soort": "ezelsbruggetje",
+       "tekst": "Elke premolaar heeft \"zijn\" uitzondering: **14** heeft de lange mesiale arm, **44** heeft het lage mesiale contactpunt en de 45°-kam, **45** heeft de derde cuspide en de centrale fossa. **15** is de brave tand zonder uitzonderingen.",
+       "m": [
+        "ezelsbruggetje"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "MO5",
+   "titel": "De definitieve molaren",
+   "secties": [
+    {
+     "id": "mo5-welke-tanden-waarvoor-dienen",
+     "titel": "5.1 Welke tanden en waarvoor dienen ze?",
+     "blokken": [
+      {
+       "t": "p",
+       "tekst": "*(dia, les)* Per kwadrant zijn er drie molaren: de eerste, de tweede en de derde (wijsheidstand). In totaal 12: **16, 17, 18, 26, 27, 28** boven en **36, 37, 38, 46, 47, 48** onder.",
+       "m": [
+        "dia",
+        "les"
+       ]
+      },
+      {
+       "t": "ul",
+       "items": [
+        "**Kauwen, malen**: het brede occlusaal vlak met vier of vijf cuspides vermaalt het voedsel.",
+        "**Behoud van de verticale dimensie**: *(les)* zonder tanden achteraan zakken de kaken naar elkaar toe en krijg je een ingevallen mond.",
+        "**Ondersteuning van de wangen** (esthetiek)."
+       ],
+       "im": [
+        [],
+        [
+         "les"
+        ],
+        []
+       ],
+       "m": [
+        "les"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "mo5-algemene-kenmerken-alle-molaren",
+     "titel": "5.2 Algemene kenmerken van alle molaren",
+     "blokken": [
+      {
+       "t": "p",
+       "tekst": "*(dia, les)*",
+       "m": [
+        "dia",
+        "les"
+       ]
+      },
+      {
+       "t": "ul",
+       "items": [
+        "Molaren zijn **breder M-D dan hoog** (cervico-occlusaal): anders dan alle tanden ervoor.",
+        "De kroon wordt **smaller van vestibulair naar linguaal** (uitzondering: sommige **eerste bovenmolaren met een grote distolinguale cuspide**).",
+        "De kroon wordt **smaller van mesiaal naar distaal**.",
+        "De kroon wordt **korter van mesiaal naar distaal**: de distale helft is lager dan de mesiale. *(les)* Daarom zie je bij een **mesiaal aanzicht de distale marginale kam niet**, maar bij een **distaal aanzicht wel de mesiale** (en meer van het occlusaal vlak).",
+        "**Maximale contour**: vestibulair in het **cervicaal derde**, linguaal in het **middenderde** (zoals bij de premolaren).",
+        "**Contactpunten** (vestibulair aanzicht): mesiaal op de **overgang occlusaal-middenderde**, distaal **meer naar cervicaal**, naar het midden van de tand.",
+        "De **linguale cuspides van de ondermolaren** (en de mesiolinguale cuspide van de bovenmolaren) zijn **langer dan de vestibulaire** als je de tand verticaal zet. *(les)* In de mond kantelt de ondermolaar naar linguaal, dus daar valt het minder op; op een losse tand zie je bij vestibulair aanzicht de linguale cuspides achter de vestibulaire uitsteken.",
+        "De **cervixlijn** is bij proximaal aanzicht **vrij vlak**: slechts heel licht concaaf naar apicaal, mesiaal iets meer dan distaal (veel minder dan bij front- en premolaren)."
+       ],
+       "im": [
+        [],
+        [],
+        [],
+        [
+         "les"
+        ],
+        [],
+        [],
+        [
+         "les"
+        ],
+        []
+       ],
+       "m": [
+        "les"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "mo5-bovenmolaren-versus-ondermolaren",
+     "titel": "5.3 Bovenmolaren versus ondermolaren",
+     "blokken": [
+      {
+       "t": "p",
+       "tekst": "*(dia, les)*",
+       "m": [
+        "dia",
+        "les"
+       ]
+      },
+      {
+       "t": "tabel",
+       "rijen": [
+        [
+         "Kenmerk",
+         "Bovenmolaren (16, 17)",
+         "Ondermolaren (46, 47)"
+        ],
+        [
+         "afmeting (occlusaal)",
+         "**breder V-L dan M-D**",
+         "**breder M-D dan V-L**"
+        ],
+        [
+         "occlusale outline",
+         "**vierkant / parallellogram**",
+         "**rechthoek** (2de) of **vijfhoek** (1ste)"
+        ],
+        [
+         "stand van de kroon (proximaal)",
+         "**recht**",
+         "**naar linguaal gekipt**, hangt over de wortel"
+        ],
+        [
+         "wortels",
+         "**3**: **palataal** (langste, banaanvormig), **mesiovestibulair** (breder en langer dan DV), **distovestibulair** (kortste)",
+         "**2**: **mesiaal** (langer en breder) en **distaal** (korter en smaller)"
+        ],
+        [
+         "typische kam",
+         "**schuine kam**: van de **DV** naar de **MP** cuspide",
+         "volgens het boek twee transversale kammen (**\"niet helemaal correct\"**, zie 5.4)"
+        ]
+       ]
+      },
+      {
+       "t": "figuur",
+       "bestand": "H5_s015.jpg",
+       "bijschrift": "Wortels: 3 bij bovenmolaren, 2 bij ondermolaren",
+       "bron": "Bron: Peumans, Definitieve molaren dia 15 (Woelfel #3 = 16, #2 = 17, #30 = 46, #31 = 47)"
+      },
+      {
+       "t": "figuur",
+       "bestand": "H5_s016.jpg",
+       "bijschrift": "Schuine kam (boven) en \"transversale kammen\" (onder)",
+       "bron": "Bron: Peumans, Definitieve molaren dia 16"
+      },
+      {
+       "t": "p",
+       "tekst": "**Waarom drie wortels boven en twee onder?** *(aanvulling)* De bovenmolaar staat in de maxilla en de kauwdruk wordt vooral via de grote **palatale cuspide** (de steuncuspide) opgevangen, rechtstreeks door de lange palatale wortel. De twee vestibulaire wortels stabiliseren de tand tegen kanteling naar buiten. De ondermolaar staat in de smalle onderkaak; twee brede, plaatvormige wortels (mesiaal en distaal) passen daar beter en vangen de kracht van de vestibulaire steuncuspides op.",
+       "m": [
+        "aanvulling"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "mo5-eerste-versus-tweede-ondermolaar",
+     "titel": "5.4 Eerste versus tweede ondermolaar (46 versus 47)",
+     "blokken": [
+      {
+       "t": "p",
+       "tekst": "*(dia, les)* Het grootste verschil zie je meteen occlusaal: **vijf cuspides met een W** tegenover **vier cuspides met een kruis**.",
+       "m": [
+        "dia",
+        "les"
+       ]
+      },
+      {
+       "t": "tabel",
+       "rijen": [
+        [
+         "Kenmerk",
+         "Eerste ondermolaar (46)",
+         "Tweede ondermolaar (47)"
+        ],
+        [
+         "grootte",
+         "**groter** (breedste tand M-D van het gebit)",
+         "kleiner"
+        ],
+        [
+         "cuspides",
+         "**5**: 3 V (**MV, mid-V/DV, D**) + 2 L (**ML, DL**)",
+         "**4**: MV, DV, ML, DL"
+        ],
+        [
+         "grootte V-cuspides",
+         "MV > DV > **D (kleinst, kortst)**",
+         "MV > DV"
+        ],
+        [
+         "hoogte cuspides",
+         "**ML > DL > MV > mid-V > D**",
+         "**ML > DL > MV > DV**"
+        ],
+        [
+         "vestibulaire groeven",
+         "**2**: mesiovestibulair (eindigt in een **vestibulaire put**, cariësgevoelig) en distovestibulair",
+         "**1**: de vestibulaire groeve"
+        ],
+        [
+         "occlusale groeve",
+         "**W-vormig**",
+         "**kruisvormig**: V- en L-groeve in elkaars verlengde, rechte centrale groeve"
+        ],
+        [
+         "occlusale outline",
+         "**vijfhoek** (de middelste V-cuspide bolt uit)",
+         "**rechthoek**"
+        ],
+        [
+         "distaal vlak (vestibulair)",
+         "**meer convex** door de distale (5de) cuspide",
+         "minder convex; mesiaal bij beide vrij recht"
+        ],
+        [
+         "vestibulaire cervicale kam",
+         "meest uitgesproken **in het midden**",
+         "meest uitgesproken **mesiaal**"
+        ],
+        [
+         "wortels",
+         "**meer divergerend**, duidelijk gescheiden, iets meer gebogen; **furcatie dicht bij de cervixlijn**",
+         "meer **parallel**, vaak **versmolten**; furcatie verder van de cervixlijn"
+        ],
+        [
+         "taper naar linguaal",
+         "meer (door 3 V-cuspides)",
+         "minder"
+        ],
+        [
+         "bijgroeven",
+         "minder",
+         "meer"
+        ]
+       ]
+      },
+      {
+       "t": "figuur",
+       "bestand": "H5_s017.jpg",
+       "bijschrift": "Eerste en tweede ondermolaar: 5 cuspides en W-groeve tegenover 4 cuspides en kruis",
+       "bron": "Bron: Peumans, Definitieve molaren dia 17 (#30 = 46, #31 = 47)"
+      }
+     ]
+    },
+    {
+     "id": "mo5-linguaal-proximaal-aanzicht",
+     "titel": "Linguaal en proximaal aanzicht",
+     "groep": "5.4 Eerste versus tweede ondermolaar (46 versus 47)",
+     "blokken": [
+      {
+       "t": "p",
+       "tekst": "*(dia)* Linguaal zie je de **ML en DL cuspide** (langer dan de vestibulaire); de **ML is breder** dan de DL. Tussen beide loopt de **linguale groeve**: ondiep en **weinig cariësgevoelig**. De cervixlijn loopt vrij recht en ligt soms dicht bij de furcatie. Proximaal: de **distale marginale kam ligt lager** dan de mesiale (idem voor de contactpunten), dus bij een distaal aanzicht zie je meer van het occlusaal vlak.",
+       "m": [
+        "dia"
+       ]
+      },
+      {
+       "t": "p",
+       "tekst": "*(dia)* De **mesiale wortel** heeft een indeuking mesiaal én distaal (distaal dieper) en bevat **twee kanalen** (mesiovestibulair en mesiolinguaal); de **distale wortel** heeft een indeuking mesiaal en **één kanaal**. *(les)* \"Focus daar niet te veel op\", maar de **drie kanalen** (MV, ML, D) moet je kennen; je tekent ze in de pulpaholte.",
+       "m": [
+        "dia",
+        "les"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "mo5-fossae-groeven-contacten",
+     "titel": "Fossae, groeven en contacten",
+     "groep": "5.4 Eerste versus tweede ondermolaar (46 versus 47)",
+     "blokken": [
+      {
+       "t": "p",
+       "tekst": "*(dia, les)* Beide ondermolaren hebben **3 fossae**: de **centrale fossa** (grootste en diepste, waar alle groeven samenkomen), de **mesiale driehoekige (marginale) fossa** en de **distale driehoekige fossa** (kleiner). De vestibulaire groeve eindigt in een **vestibulaire put** die **cariësgevoelig** is; de linguale groeve is minder diep. De **contactzones** liggen mesiaal én distaal iets **vestibulair van de V-L middellijn** (op de overgang midden-vestibulair derde).",
+       "m": [
+        "dia",
+        "les"
+       ]
+      },
+      {
+       "t": "figuur",
+       "bestand": "H5_s030.jpg",
+       "bijschrift": "Fossae en groeven van de ondermolaren",
+       "bron": "Bron: Peumans, Definitieve molaren dia 30"
+      }
+     ]
+    },
+    {
+     "id": "mo5-niet-helemaal-correct-hoe",
+     "titel": "\"Niet helemaal correct\": hoe lopen de kammen echt?",
+     "groep": "5.4 Eerste versus tweede ondermolaar (46 versus 47)",
+     "blokken": [
+      {
+       "t": "p",
+       "tekst": "*(dia, les)* Het boek zegt dat de ondermolaar **twee transversale kammen** heeft (MV + ML mesiaal, DV + DL distaal) en dat de kam van de distale cuspide apart staat. De prof zet daar uitdrukkelijk \"**NIET HELEMAAL CORRECT!**\" bij. Op echte tanden zie je dat de driehoekige kammen van de **D, DV, DL en ML cuspide** allemaal naar de **centrale fossa** wijzen (die van de ML met een boogje), terwijl de kam van de **MV cuspide** vrij **recht** naar het centrale deel loopt. De kammen liggen dus **niet** recht tegenover elkaar.",
+       "m": [
+        "dia",
+        "les"
+       ]
+      },
+      {
+       "t": "figuur",
+       "bestand": "H5_s028.jpg",
+       "bijschrift": "Werkelijk verloop van de kammen: eerste ondermolaar",
+       "bron": "Bron: Peumans, Definitieve molaren dia 28 (rode stippen = cuspidetoppen, witte stip = centrale fossa)"
+      },
+      {
+       "t": "figuur",
+       "bestand": "H5_s029.jpg",
+       "bijschrift": "Werkelijk verloop van de kammen: tweede ondermolaar",
+       "bron": "Bron: Peumans, Definitieve molaren dia 29"
+      },
+      {
+       "t": "callout",
+       "soort": "letop",
+       "tekst": "*(proefexamen)* \"Welke cuspide is de hoogste en de grootste bij een tweede ondermolaar?\" → de **mesiolinguale (ML)**. Herinner je: bij ondermolaren zijn de **linguale** cuspides de hoogste.",
+       "m": [
+        "letop",
+        "proefexamen"
+       ],
+       "lo": "MO5-LO1"
+      },
+      {
+       "t": "figuur",
+       "bestand": "TOL_46.jpg",
+       "bijschrift": "Tekening van de prof: eerste ondermolaar (46)",
+       "bron": "Bron: Peumans, tekening \"Sketches 62\" (Toledo). Notities: hoogte ML > DL > MV > midV > D; V: 3 vestibulaire cuspides, V-put of fossa, MV- en DV-occlusale groeve, divergerende wortels, afgeronde cuspides; L: 2 cuspides, hoger dan de V-cuspides, scherpe cuspides; M: 2 kanalen (MV, ML); O: vijfhoek, W-vormige occlusale groeve."
+      },
+      {
+       "t": "figuur",
+       "bestand": "TOL_47.jpg",
+       "bijschrift": "Tekening van de prof: tweede ondermolaar (47)",
+       "bron": "Bron: Peumans, tekening \"Sketches 63\" (Toledo). Notitie: hoogte ML > DL > MV > DV."
+      },
+      {
+       "t": "p",
+       "tekst": "**Waarom zijn de vestibulaire cuspides van een ondermolaar afgerond en de linguale scherp?** *(aanvulling, gebaseerd op de notities van de prof en 1.8)* De **vestibulaire cuspides** van de ondermolaar zijn **steuncuspides**: ze rusten in de fossae van de bovenmolaar en slijten mee af. De linguale cuspides glijden langs de palatale cuspides van de bovenkaak zonder te steunen en blijven scherp. Bij de bovenmolaar is het spiegelbeeld: **palatale cuspides afgerond** (steun), **vestibulaire scherp**.",
+       "m": [
+        "aanvulling"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "mo5-eerste-versus-tweede-bovenmolaar",
+     "titel": "5.5 Eerste versus tweede bovenmolaar (16 versus 17)",
+     "blokken": [
+      {
+       "t": "p",
+       "tekst": "*(dia, les)*",
+       "m": [
+        "dia",
+        "les"
+       ]
+      },
+      {
+       "t": "tabel",
+       "rijen": [
+        [
+         "Kenmerk",
+         "Eerste bovenmolaar (16)",
+         "Tweede bovenmolaar (17)"
+        ],
+        [
+         "grootte",
+         "groter (**breedste tand V-L**)",
+         "kleiner"
+        ],
+        [
+         "cuspides",
+         "4: **MP > MV > DV > DP** (grootte) + vaak de **knobbel van Carabelli**",
+         "4, maar **DP (DL) cuspide duidelijk kleiner**, variabel, **soms afwezig** (dan 3 cuspides)"
+        ],
+        [
+         "knobbel van Carabelli",
+         "op de **MP (ML) cuspide**, in **±70%**, sterk wisselend in grootte",
+         "**nooit**"
+        ],
+        [
+         "vestibulaire cuspides",
+         "MV en DV **bijna even groot**",
+         "DV duidelijk kleiner dan MV"
+        ],
+        [
+         "palatale cuspides",
+         "MP en DP bijna even hoog; DP groot",
+         "DP veel kleiner"
+        ],
+        [
+         "versmalling V → L",
+         "gering (door de grote DP)",
+         "**duidelijk**"
+        ],
+        [
+         "occlusale outline",
+         "**parallellogram**",
+         "**meer getwist parallellogram** met **scherpere MV- en DL-hoeken**; zonder DP-cuspide **hartvormig**"
+        ],
+        [
+         "schuine kam",
+         "aanwezig (iets meer uitgesproken)",
+         "aanwezig"
+        ],
+        [
+         "wortels",
+         "**meer divergerend**, gescheiden; **furcatie dichter bij de cervixlijn**",
+         "meer **parallel**, vaak **versmolten**; furcatie lager"
+        ]
+       ]
+      },
+      {
+       "t": "figuur",
+       "bestand": "H5_s038.jpg",
+       "bijschrift": "Knobbel van Carabelli: aanwezig in ±70% van de eerste bovenmolaren",
+       "bron": "Bron: Peumans, Definitieve molaren dia 38 (grote knobbel van Carabelli, met maximale contour in het occlusaal derde aan de linguale zijde)"
+      },
+      {
+       "t": "figuur",
+       "bestand": "H5_s039.jpg",
+       "bijschrift": "Variatie in grootte van de knobbel van Carabelli",
+       "bron": "Bron: Peumans, Definitieve molaren dia 39"
+      },
+      {
+       "t": "figuur",
+       "bestand": "H5_s040.jpg",
+       "bijschrift": "Variatie in grootte van de DL-cuspide bij de tweede bovenmolaar",
+       "bron": "Bron: Peumans, Definitieve molaren dia 40"
+      }
+     ]
+    },
+    {
+     "id": "mo5-per-aanzicht",
+     "titel": "Per aanzicht",
+     "groep": "5.5 Eerste versus tweede bovenmolaar (16 versus 17)",
+     "blokken": [
+      {
+       "t": "ul",
+       "items": [
+        "**Vestibulair**: twee cuspides, **MV breder en hoger dan DV**. Tussen beide cuspides zie je de top van de **MP cuspide** (de hoogste) doorsteken. De **vestibulaire groeve** tussen MV en DV is **niet diep en niet cariësgevoelig**. Drie wortels: de **palatale** (langste) zit tussen MV en DV in; de **DV** is de kortste; de **MV** is langer en breder dan de DV.",
+        "**Palataal**: **MP** is de hoogste en grootste cuspide, vaak met de knobbel van Carabelli; **DP** kleiner (bij 17 veel kleiner). De **palatale groeve** tussen beide is **dieper**, eindigt vaak in een **put** en is **cariësgevoelig**.",
+        "**Proximaal**: de **mesiale marginale kam** ligt hoger dan de distale, dus bij distaal aanzicht zie je meer van het occlusaal vlak. Van mesiaal zie je **maar 2 wortels**: de MV-wortel verbergt de kortere, smallere DV-wortel. De palatale wortel is lang en **banaanvormig**. De kroon staat recht (niet gekipt zoals bij ondermolaren). Cervixlijn vrij vlak, mesiaal iets meer gebogen.",
+        "**Occlusaal**:",
+        "↳ **kammen**: de **schuine kam** van MP naar DV; tussen MP en MV ligt volgens het boek een **transversale kam**, maar *(les)* ook die lopen niet echt recht tegenover elkaar. \"Belangrijk is vooral dat je onthoudt dat er een **schuine kam** aanwezig is.\"",
+        "↳ **fossae**: bij 4 cuspides **vier**: **centrale** (grootste), **distaal schuine** (tweede grootste, sigaarvormig), **mesiale driehoekige** en **distale driehoekige** (klein). Zonder DP-cuspide slechts drie: mesiaal, centraal en distaal.",
+        "↳ **groeven**: de **centrale groeve** van de mesiale naar de centrale fossa (bij bovenmolaren een kort stukje), de **vestibulaire groeve** van de centrale fossa over het vestibulair vlak, de **distopalatale groeve** van de distale fossa naar palataal (eindigt in een put), en een **transversale groeve** over de schuine kam (niet diep).",
+        "↳ **contacten**: mesiaal en distaal **vestibulair van de V-L middellijn**; **mesiaal meer vestibulair dan distaal**; het distale contact van de eerste molaar ligt bijna in het midden."
+       ],
+       "im": [
+        [],
+        [],
+        [],
+        [],
+        [
+         "les"
+        ],
+        [],
+        [],
+        []
+       ],
+       "m": [
+        "les"
+       ]
+      },
+      {
+       "t": "figuur",
+       "bestand": "H5_s050.jpg",
+       "bijschrift": "Fossae van de eerste bovenmolaar",
+       "bron": "Bron: Peumans, Definitieve molaren dia 50"
+      },
+      {
+       "t": "figuur",
+       "bestand": "H5_s051.jpg",
+       "bijschrift": "Kammen en groeven van de bovenmolaar (schuine kam in rood)",
+       "bron": "Bron: Peumans, Definitieve molaren dia 51"
+      },
+      {
+       "t": "callout",
+       "soort": "letop",
+       "tekst": "*(proefexamen)* \"Welke knobbel is de grootste bij een tweede bovenmolaar?\" → de **mesiopalatale (MP)** cuspide. De knobbel van Carabelli is fout: die komt bij de tweede bovenmolaar **nooit** voor.",
+       "m": [
+        "letop",
+        "proefexamen"
+       ],
+       "lo": "MO5-LO2"
+      },
+      {
+       "t": "figuur",
+       "bestand": "TOL_16.jpg",
+       "bijschrift": "Tekening van de prof: eerste bovenmolaar (16)",
+       "bron": "Bron: Peumans, tekening \"Sketches 66\" (Toledo). Notities: grootte 1. MP 2. MV 3. DV 4. DP; V: V-put of fossa, scherpe V-cuspides; L: afgeronde P-cuspides, knobbel van Carabelli; O: schuine kam, parallellogram."
+      },
+      {
+       "t": "figuur",
+       "bestand": "TOL_17.jpg",
+       "bijschrift": "Tekening van de prof: tweede bovenmolaar (17)",
+       "bron": "Bron: Peumans, tekening \"Sketches 64\" (Toledo)"
+      }
+     ]
+    },
+    {
+     "id": "mo5-derde-molaar",
+     "titel": "5.6 De derde molaar (wijsheidstand)",
+     "blokken": [
+      {
+       "t": "p",
+       "tekst": "*(dia, les)* De wijsheidstand verschilt van de eerste en tweede molaar:",
+       "m": [
+        "dia",
+        "les"
+       ]
+      },
+      {
+       "t": "ul",
+       "items": [
+        "**kleiner** (kroon en wortel), met een **kleiner occlusaal vlak**;",
+        "**meer bijkomende fissuren en groeven**;",
+        "de morfologie kan op die van de eerste of tweede molaar lijken (een derde **bovenmolaar** kan zelfs een **knobbel van Carabelli** hebben);",
+        "**wortels vaak vergroeid**, **furcatie vaak laag** (soms geen furcatie);",
+        "wortels **dunner en puntiger**; gebogen wortels buigen **naar distaal**."
+       ]
+      },
+      {
+       "t": "p",
+       "tekst": "*(les)* \"Dit soort beelden ga ik nooit op het examen vragen\", maar je moet het verschil met een eerste of tweede molaar kunnen zien.",
+       "m": [
+        "les"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "mo5-overzicht-occlusale-outlines",
+     "titel": "5.7 Overzicht van de occlusale outlines",
+     "blokken": [
+      {
+       "t": "p",
+       "tekst": "*(dia)* **Vijfhoek** = eerste ondermolaar; **rechthoek** = tweede ondermolaar; **parallellogram** = eerste en tweede bovenmolaar; **hartvormig** = tweede bovenmolaar met 3 cuspides.",
+       "m": [
+        "dia"
+       ]
+      },
+      {
+       "t": "figuur",
+       "bestand": "H5_s055.jpg",
+       "bijschrift": "Occlusale outlines van de molaren",
+       "bron": "Bron: Peumans, Definitieve molaren dia 55"
+      },
+      {
+       "t": "figuur",
+       "bestand": "TOL_mol_app8.jpg",
+       "bijschrift": "Overzicht van de molaren in vier aanzichten (Woelfel)",
+       "bron": "Bron: Toledo, tekening \"Scan 2\" (Woelfel, appendix p. 8; #3 = 16, #2 = 17, #30 = 46, #31 = 47)"
+      }
+     ]
+    },
+    {
+     "id": "mo5-hoe-redeneer-je",
+     "titel": "Hoe redeneer je? (voorbeelden uit de les)",
+     "groep": "5.7 Overzicht van de occlusale outlines",
+     "blokken": [
+      {
+       "t": "p",
+       "tekst": "*(les)* **16**: \"Een bovenmolaar (3 wortels, kroon recht). Mesiaal is hoger dan distaal, het distaal vlak is meer convex, de MV cuspide is groter dan de DV. Dus mesiaal ligt aan deze kant: eerste kwadrant. Eerste bovenmolaar: divergerende wortels, knobbel van Carabelli op de MP cuspide, grote DP cuspide. Van mesiaal zie je de DV-wortel niet. Occlusaal: schuine kam, centrale fossa, distopalatale groeve.\"",
+       "m": [
+        "les"
+       ]
+      },
+      {
+       "t": "p",
+       "tekst": "*(les)* **46**: \"Mesiaal vlak rechter, distaal meer convex. Drie V-cuspides (MV, DV, D), een groeve tussen MV en DV en een minder diepe tussen DV en D. Linguale cuspides hoger dan de vestibulaire. Divergerende wortels, langere mesiale wortel. W-vormige centrale groeve, niet recht zoals bij de tweede ondermolaar.\"",
+       "m": [
+        "les"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "MO6",
+   "titel": "Melkgebit, wisselgebit en leeftijdsbepaling",
+   "secties": [
+    {
+     "id": "mo6-melkgebit-wisselgebit",
+     "titel": "6.1 Het melkgebit en het wisselgebit",
+     "blokken": [
+      {
+       "t": "p",
+       "tekst": "*(dia, les)* Het melkgebit telt **20 tanden**, genummerd met FDI **+40**: **51–55, 61–65, 71–75, 81–85**. Per kwadrant: centrale melksnijtand (x1), laterale melksnijtand (x2), melkhoektand (x3), **eerste melkmolaar** (x4) en **tweede melkmolaar** (x5). Er zijn **geen premolaren**.",
+       "m": [
+        "dia",
+        "les"
+       ]
+      },
+      {
+       "t": "tabel",
+       "rijen": [
+        [
+         "Groep",
+         "Melkgebit (per kwadrant)",
+         "Definitief gebit (per kwadrant)"
+        ],
+        [
+         "snijtanden",
+         "2",
+         "2 (zelfde aantal)"
+        ],
+        [
+         "hoektanden",
+         "1",
+         "1 (zelfde aantal)"
+        ],
+        [
+         "melkmolaren / premolaren",
+         "2 melkmolaren",
+         "2 **premolaren**: zij **vervangen de melkmolaren**"
+        ],
+        [
+         "molaren",
+         "0",
+         "3 molaren: breken door **distaal van de tweede melkmolaar** en hebben **geen voorganger**"
+        ]
+       ]
+      },
+      {
+       "t": "p",
+       "tekst": "**Wat verandert er met de leeftijd?** *(dia, les)* De **kroon van een melktand blijft onveranderd**, maar de **wortelvorm verandert** met de leeftijd van het kind. Naarmate de definitieve opvolger eronder klaarzit en omhoog komt, **resorbeert de wortel** van de melktand. Is de wortel kort genoeg, dan valt de melktand uit en neemt de definitieve tand zijn plaats in. Melktanden die \"vanzelf\" uitvallen, hebben dus nauwelijks nog een wortel.",
+       "m": [
+        "dia",
+        "les"
+       ]
+      },
+      {
+       "t": "p",
+       "tekst": "Vanaf **6 jaar** breekt de **eerste definitieve molaar** door **achter de tweede melkmolaar**. Vanaf dan staan melktanden en definitieve tanden samen in de mond: het **wisselgebit** (6–12 jaar)."
+      }
+     ]
+    },
+    {
+     "id": "mo6-functies-melkgebit",
+     "titel": "Functies van het melkgebit",
+     "groep": "6.1 Het melkgebit en het wisselgebit",
+     "blokken": [
+      {
+       "t": "p",
+       "tekst": "*(dia)* Kauwen, ondersteuning van lippen en wangen, spraak, en vooral: **ruimte behouden in de tandenboog voor de definitieve opvolgers**. *(les)* Worden melktanden (vooral **melkmolaren**) te vroeg getrokken, dan schuiven de buurtanden in de lege ruimte en is er **te weinig plaats** voor de opvolger: de tweede premolaar kan niet doorbreken of de hoektanden breken **buiten de boog** door.",
+       "m": [
+        "dia",
+        "les"
+       ]
+      },
+      {
+       "t": "figuur",
+       "bestand": "H6_p013.jpg",
+       "bijschrift": "Crowding door vroegtijdig verlies van melktanden",
+       "bron": "Bron: Peumans, Melk- en wisselgebit dia 13"
+      }
+     ]
+    },
+    {
+     "id": "mo6-ontwikkeling-doorbraak-grote-schema",
+     "titel": "6.2 Ontwikkeling en doorbraak: het grote schema",
+     "blokken": [
+      {
+       "t": "p",
+       "tekst": "*(dia, les)*",
+       "m": [
+        "dia",
+        "les"
+       ]
+      },
+      {
+       "t": "tabel",
+       "rijen": [
+        [
+         "Periode",
+         "Wat zie je in de mond?"
+        ],
+        [
+         "geboorte – 6 maanden",
+         "geen tanden"
+        ],
+        [
+         "6 maanden – 2 jaar",
+         "de melktanden breken door"
+        ],
+        [
+         "2 – 6 jaar",
+         "alle **20 melktanden** aanwezig (volledig in occlusie rond 2½–3 jaar)"
+        ],
+        [
+         "6 – 12 jaar",
+         "**wisselgebit**"
+        ],
+        [
+         "vanaf ±12 jaar",
+         "enkel definitieve tanden (volledig in occlusie rond 15 jaar)"
+        ],
+        [
+         "late tienerjaren / begin 20",
+         "derde molaren (wijsheidstanden)"
+        ]
+       ]
+      },
+      {
+       "t": "p",
+       "tekst": "**Kroon- en wortelvorming.** *(dia, les)*",
+       "m": [
+        "dia",
+        "les"
+       ]
+      },
+      {
+       "t": "ul",
+       "items": [
+        "**Melktanden**: de kronen beginnen te vormen rond de **6de maand in utero**; ze zijn klaar ±**10 maanden** later. De wortel vormt tijdens de doorbraak en is **1½ tot 3 jaar na de doorbraak** volledig. Uitval (exfoliatie) en vervanging gebeuren tussen **6 en 12 jaar**.",
+        "**Definitieve tanden**: de kronen beginnen te verkalken vanaf de **geboorte** (eerste molaren) tot **8–10 jaar** (derde molaren). De kroon is klaar ±**3 (tot 4) jaar vóór de doorbraak**; de wortel is klaar ±**3 jaar na de doorbraak**."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "mo6-doorbraaktijden-melkgebit",
+     "titel": "Doorbraaktijden melkgebit",
+     "groep": "6.2 Ontwikkeling en doorbraak: het grote schema",
+     "blokken": [
+      {
+       "t": "p",
+       "tekst": "*(dia, les)* \"Jullie moeten die doorbraaktijden **van buiten** kennen; er is geen andere manier.\" De volgorde in groepen: eerst de **centrale ondersnijtand (6 maanden)**, dan de andere snijtanden (laterale bovensnijtand als laatste), dan de **eerste melkmolaren**, dan de **hoektanden**, dan de **tweede melkmolaren** (rond 2 jaar). Binnen elke groep komt de **onderkaak eerst**.",
+       "m": [
+        "dia",
+        "les"
+       ]
+      },
+      {
+       "t": "tabel",
+       "rijen": [
+        [
+         "Melktand",
+         "Doorbraak (maanden)"
+        ],
+        [
+         "centrale ondersnijtand",
+         "**6**"
+        ],
+        [
+         "laterale ondersnijtand",
+         "**7**"
+        ],
+        [
+         "centrale bovensnijtand",
+         "**7½**"
+        ],
+        [
+         "laterale bovensnijtand",
+         "**9**"
+        ],
+        [
+         "eerste ondermelkmolaar",
+         "**12**"
+        ],
+        [
+         "eerste bovenmelkmolaar",
+         "**14**"
+        ],
+        [
+         "onderhoektand",
+         "**16**"
+        ],
+        [
+         "bovenhoektand",
+         "**18**"
+        ],
+        [
+         "tweede ondermelkmolaar",
+         "**20**"
+        ],
+        [
+         "tweede bovenmelkmolaar",
+         "**24–30**"
+        ]
+       ]
+      },
+      {
+       "t": "callout",
+       "soort": "ezelsbruggetje",
+       "tekst": "Groepsvolgorde **S – M – H – M**: Snijtanden, eerste Melkmolaren, Hoektanden, tweede Melkmolaren. De **hoektand slaat een beurt over**: hij komt pas na de eerste melkmolaar. Onder vóór boven, altijd.",
+       "m": [
+        "ezelsbruggetje"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "mo6-doorbraaktijden-definitief-gebit",
+     "titel": "Doorbraaktijden definitief gebit",
+     "groep": "6.2 Ontwikkeling en doorbraak: het grote schema",
+     "blokken": [
+      {
+       "t": "p",
+       "tekst": "*(dia, les)* Volgorde in groepen: **eerste molaren** (6 jaar), vrijwel samen met de **centrale ondersnijtanden**; dan de andere snijtanden (7–9 jaar); dan de **onderhoektanden** (9 jaar); dan de **premolaren** (10–12 jaar); dan de **bovenhoektanden** en **tweede molaren** (12 jaar); de **derde molaren** in de late tienerjaren.",
+       "m": [
+        "dia",
+        "les"
+       ]
+      },
+      {
+       "t": "tabel",
+       "rijen": [
+        [
+         "Definitieve tand",
+         "Bovenkaak (jaar)",
+         "Onderkaak (jaar)"
+        ],
+        [
+         "centrale snijtand",
+         "7–8",
+         "**6–7**"
+        ],
+        [
+         "laterale snijtand",
+         "8–9",
+         "7–8"
+        ],
+        [
+         "hoektand",
+         "**11–12**",
+         "**9–10**"
+        ],
+        [
+         "eerste premolaar",
+         "10–11",
+         "10–12"
+        ],
+        [
+         "tweede premolaar",
+         "10–12",
+         "11–12"
+        ],
+        [
+         "eerste molaar",
+         "**6–7**",
+         "**6–7**"
+        ],
+        [
+         "tweede molaar",
+         "12–13",
+         "12–13"
+        ],
+        [
+         "derde molaar",
+         "17–22",
+         "17–22"
+        ]
+       ]
+      },
+      {
+       "t": "callout",
+       "soort": "letop",
+       "tekst": "De twee hoektanden zijn het grootste verschil tussen boven en onder: de **onderhoektand** komt vóór de premolaren (9–10), de **bovenhoektand** pas erna (11–12). In de bovenkaak breekt de eerste tand na de molaar (de centrale snijtand) een jaar later door dan onder.",
+       "m": [
+        "letop"
+       ],
+       "lo": "MO6-LO1"
+      },
+      {
+       "t": "callout",
+       "soort": "ezelsbruggetje",
+       "tekst": "\"**6-jaarsmolaar** en **12-jaarsmolaar**\": de eerste molaar breekt door rond 6 jaar, de tweede rond 12 jaar. Alles wat wisselt, wisselt ertussen.",
+       "m": [
+        "ezelsbruggetje"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "mo6-leeftijdsbepaling-zo-redeneer-je",
+     "titel": "6.3 Leeftijdsbepaling: zo redeneer je",
+     "blokken": [
+      {
+       "t": "p",
+       "tekst": "*(les)* Op het examen krijg je een foto, een model of een schema en moet je de leeftijd schatten. \"Het kan zijn dat daar een jaar op verschilt, maar wat voor mij vooral belangrijk is, is dat de **redenering** klopt.\"",
+       "m": [
+        "les"
+       ]
+      },
+      {
+       "t": "p",
+       "tekst": "De methode:"
+      },
+      {
+       "t": "ol",
+       "items": [
+        "Benoem elke tand: **melktand of definitief?** Melktanden zijn **kleiner en witter** (melkwit), hebben een duidelijke **cervicale bolling**; een definitieve molaar staat **distaal van de tweede melkmolaar**.",
+        "Zoek de **laatst doorgebroken** definitieve tand: dat geeft de **ondergrens** van de leeftijd.",
+        "Zoek de **eerstvolgende tand die nog níet doorgebroken** is: dat geeft de **bovengrens**."
+       ]
+      },
+      {
+       "t": "p",
+       "tekst": "**Voorbeeld uit de les (model).** *(les)* Bovenkaak: definitieve centrale en laterale snijtand, melkhoektand, eerste en tweede melkmolaar, eerste definitieve molaar. Onderkaak: definitieve centrale en laterale snijtand, melkhoektand, melkmolaren, eerste molaar. De laterale bovensnijtand (8–9 jaar) is er al; de onderhoektand (9–10 jaar) nog niet. → **8–9 jaar**.",
+       "m": [
+        "les"
+       ]
+      },
+      {
+       "t": "figuur",
+       "bestand": "H6_p023.jpg",
+       "bijschrift": "Model van een kind van ±9 jaar: definitieve snijtanden en eerste molaren zijn doorgebroken",
+       "bron": "Bron: Peumans, Melk- en wisselgebit dia 23"
+      },
+      {
+       "t": "p",
+       "tekst": "*(les)* Een ander voorbeeld: alle 20 melktanden aanwezig, nog geen definitieve tand → **±4–5 jaar** (2–6 jaar). Zodra de eerste definitieve molaar er is → **minstens 6–7 jaar**.",
+       "m": [
+        "les"
+       ]
+      },
+      {
+       "t": "p",
+       "tekst": "*(les)* Over de tekeningen met de **ontwikkelingsstadia** (van 5 maanden in utero tot volwassene, dia's 84–88): de prof doorloopt de stappen met de doorbraaktijden: 6 maanden (centrale ondersnijtand), 9 maanden (laterale bovensnijtand), 12 maanden (eerste ondermelkmolaar), 18 maanden (bovenhoektand), 24 maanden (tweede melkmolaren), **3 jaar** (alles in occlusie), **5 jaar** (begin wortelresorptie van de melksnijtanden), 6–7 jaar (eerste molaren, centrale ondersnijtanden), 8–9 jaar (laterale bovensnijtand), 9–10 jaar (onderhoektand, eerste premolaren), 11–12 jaar (tweede premolaren, bovenhoektand), 12–13 jaar (tweede molaren), **15 jaar** (alle definitieve tanden in occlusie), **±21 jaar** (wijsheidstanden). \"Ik zal nooit zo'n heel onduidelijke tekening vragen.\"",
+       "m": [
+        "les"
+       ]
+      },
+      {
+       "t": "figuur",
+       "bestand": "H6_p086.jpg",
+       "bijschrift": "Leeftijdsbepaling op een ontwikkelingsschema (oefening, leeftijden afgedekt)",
+       "bron": "Bron: Peumans, Melk- en wisselgebit dia 86"
+      },
+      {
+       "t": "callout",
+       "soort": "letop",
+       "tekst": "*(les)* Op een radiografie zie je dat de wortels van de **ondermelkmolaren divergeren**: de kroon van de **premolaar** zit er juist tussenin klaar.",
+       "m": [
+        "les",
+        "letop"
+       ],
+       "lo": "MO6-LO2"
+      }
+     ]
+    },
+    {
+     "id": "mo6-melktanden-versus-definitieve-tanden",
+     "titel": "6.4 Melktanden versus definitieve tanden",
+     "blokken": [
+      {
+       "t": "p",
+       "tekst": "*(dia, les)* Algemene kenmerken van alle melktanden:",
+       "m": [
+        "dia",
+        "les"
+       ]
+      },
+      {
+       "t": "tabel",
+       "rijen": [
+        [
+         "Kenmerk",
+         "Melktanden",
+         "Waarom?"
+        ],
+        [
+         "grootte",
+         "**kleiner** dan de definitieve tand met dezelfde naam",
+         "kleine kaak van een kind"
+        ],
+        [
+         "glazuur-cementgrens",
+         "**uitgesproken insnoering** en **cervicale kroonbolling** (cervicale kam)",
+         "typisch herkenningsteken"
+        ],
+        [
+         "wortel/kroon",
+         "wortels **relatief lang** t.o.v. de kroon (vóór resorptie) en **dun**",
+         ""
+        ],
+        [
+         "mineralisatie",
+         "**minder gemineraliseerd** → **meer slijtage**",
+         ""
+        ],
+        [
+         "glazuur en dentine",
+         "**dunner**",
+         ""
+        ],
+        [
+         "pulpakamer",
+         "**relatief groter**, pulpahoorns hoog onder de cuspides",
+         "cariës bereikt de pulpa **veel sneller**; bij preparatie snel een pulpa-expositie"
+        ],
+        [
+         "kleur",
+         "**witter** (\"melkwit\")",
+         ""
+        ]
+       ]
+      },
+      {
+       "t": "p",
+       "tekst": "*(proefexamen)* \"Welk kenmerk om melktanden van definitieve te onderscheiden klopt **niet**?\" → \"Melkfronttanden zijn **groter** dan hun definitieve opvolgers.\" Melktanden zijn altijd **kleiner** dan de definitieve tand met dezelfde naam. (Let op: de **melkmolaren** zijn wel **breder M-D dan de premolaren** die hen vervangen, maar dat zijn geen tanden \"met dezelfde naam\".)",
+       "m": [
+        "proefexamen"
+       ]
+      },
+      {
+       "t": "p",
+       "tekst": "**Melkfronttanden** *(dia, les)*: een **uitgesproken cervicale kam** vestibulair en linguaal (proximaal goed zichtbaar), een **groot cingulum**, **geen** labiale depressies, mamelons of perikymata (glad oppervlak), wortels **dun M-D** die in het **apicaal derde naar vestibulair (labiaal) buigen**. *(les)* Waarom die buiging? Omdat de **kroon van de definitieve opvolger palatinaal/linguaal achter de wortelpunt** klaarzit.",
+       "m": [
+        "dia",
+        "les"
+       ]
+      },
+      {
+       "t": "p",
+       "tekst": "**Melkmolaren** *(dia, les)*:",
+       "m": [
+        "dia",
+        "les"
+       ]
+      },
+      {
+       "t": "ul",
+       "items": [
+        "uitgesproken **cervicale bolling**, het sterkst **mesiovestibulair**; de cervixlijn duikt daar naar apicaal;",
+        "de kroon **versmalt naar occlusaal** (smal occlusaal vlak);",
+        "**breder M-D dan hoog**; alle melkmolaren zijn **breder M-D dan de premolaren** die hen vervangen;",
+        "**ondiepe occlusale anatomie**, weinig groeven;",
+        "de **tweede melkmolaar is altijd groter** dan de eerste;",
+        "**wortels**: boven **3** (MV, DV, palataal), onder **2** (M en D), net als bij de definitieve molaren; maar **dun, plat** en **sterk divergerend**, met een **furcatie vlak tegen de kroon** (korte worteltrunk). *(les)* Waarom divergerend? De **kroon van de premolaar** zit tussen de wortels; die moet erdoor kunnen doorbreken."
+       ],
+       "im": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        [
+         "les"
+        ]
+       ],
+       "m": [
+        "les"
+       ]
+      },
+      {
+       "t": "figuur",
+       "bestand": "H6_p080.jpg",
+       "bijschrift": "Pulpaholte van melktanden: grote pulpakamer met hoge pulpahoorns",
+       "bron": "Bron: Peumans, Melk- en wisselgebit dia 80"
+      }
+     ]
+    },
+    {
+     "id": "mo6-melksnijtanden",
+     "titel": "Melksnijtanden",
+     "groep": "6.5 Specifieke kenmerken per melktand",
+     "blokken": [
+      {
+       "t": "p",
+       "tekst": "*(dia, les)*",
+       "m": [
+        "dia",
+        "les"
+       ]
+      },
+      {
+       "t": "ul",
+       "items": [
+        "Alle melksnijtanden zijn **langer C-I dan breed M-D**, **behalve de centrale bovenmelksnijtand (51)**, die **breder M-D** is (ongeveer even breed als hoog).",
+        "**51**: lange snijrand met **scherpe M-I hoek** en **stompe D-I hoek** (zoals definitief), proximaal sterk convex, vestibulair convex M-D, linguaal **uitgesproken cingulum**, marginale kammen en linguale fossa. Incisaal veel **breder M-D dan V-L** (in tegenstelling tot 52).",
+        "**52**: zoals 51, maar **minder breed** M-D, **even hoog**, vestibulair **vlakker**, cingulum minder uitgesproken.",
+        "**Ondersnijtanden (71, 72, 81, 82)**: de **kleinste en smalste tanden** van het melkgebit; de **laterale is breder dan de centrale** (zoals definitief). Centrale: snijrand met **rechte hoeken M en D**. Laterale: **rechte M-I hoek en stompe D-I hoek**. Linguaal weinig uitgesproken marginale kammen, convex cingulum. Incisaal ongeveer **even breed M-D als V-L**."
+       ]
+      },
+      {
+       "t": "figuur",
+       "bestand": "H6_p038.jpg",
+       "bijschrift": "Centrale bovenmelksnijtand (51)",
+       "bron": "Bron: Peumans, Melk- en wisselgebit dia 38"
+      }
+     ]
+    },
+    {
+     "id": "mo6-melkhoektanden",
+     "titel": "Melkhoektanden",
+     "groep": "6.5 Specifieke kenmerken per melktand",
+     "blokken": [
+      {
+       "t": "p",
+       "tekst": "*(dia, les)*",
+       "m": [
+        "dia",
+        "les"
+       ]
+      },
+      {
+       "t": "ul",
+       "items": [
+        "**Bovenmelkhoektand (53)**: groter dan de melksnijtanden, **ongeveer even breed als hoog**. Twee **unieke uitzonderingen**:",
+        "↳ het **mesiaal contactpunt ligt meer cervicaal dan het distale** (de enige andere tand zo is de **eerste definitieve onderpremolaar**);",
+        "↳ de cuspidetop ligt **distaal** van de middellijn, dus de **mesiale cuspidearm is langer** dan de distale (de enige andere tand zo is de **eerste definitieve bovenpremolaar**).",
+        "Linguaal: uitgesproken **linguale kam** (driehoekige kam), **2 uitgesproken marginale kammen**, kleiner cingulum. Proximaal: dikke cervicale bollingen en een **uitgesproken S-vorm** palataal. Incisaal **breder M-D dan V-L**.",
+        "**Ondermelkhoektand (73)**: lijkt op de bovenmelkhoektand maar **minder bol**; zoals de definitieve onderhoektand **langer dan breed**, puntig, met een **kortere mesiale** en langere distale cuspidearm. Linguaal minder uitgesproken marginale kammen en klein cingulum. Incisaal **diamantvormig**.",
+        "Bij beide: cuspidetop boven **vestibulair**, onder **linguaal** van de wortelas (zoals definitief); wortelpunt naar **vestibulair** gebogen; **stompe** wortelpunt; cervixlijn zoals definitief (mesiaal meer gebogen)."
+       ]
+      },
+      {
+       "t": "figuur",
+       "bestand": "H6_p043.jpg",
+       "bijschrift": "Bovenmelkhoektand (53): mesiaal contact lager en mesiale cuspidearm langer",
+       "bron": "Bron: Peumans, Melk- en wisselgebit dia 43"
+      },
+      {
+       "t": "figuur",
+       "bestand": "H6_p050.jpg",
+       "bijschrift": "Bovenmelkhoektand (53)",
+       "bron": "Bron: Peumans, Melk- en wisselgebit dia 50"
+      },
+      {
+       "t": "figuur",
+       "bestand": "H6_p051.jpg",
+       "bijschrift": "Ondermelkhoektand (73)",
+       "bron": "Bron: Peumans, Melk- en wisselgebit dia 51"
+      }
+     ]
+    },
+    {
+     "id": "mo6-tweede-melkmolaren-kleine-eerste",
+     "titel": "Tweede melkmolaren: \"kleine eerste definitieve molaren\"",
+     "groep": "6.5 Specifieke kenmerken per melktand",
+     "blokken": [
+      {
+       "t": "p",
+       "tekst": "*(dia, les)* De **tweede melkmolaar lijkt sterk op de eerste definitieve molaar** in dezelfde kaak, die er vanaf 6 jaar **vlak achter** staat, maar is **kleiner**.",
+       "m": [
+        "dia",
+        "les"
+       ]
+      },
+      {
+       "t": "p",
+       "tekst": "**Tweede bovenmelkmolaar (55, 65)**, lijkt op 16:"
+      },
+      {
+       "t": "ul",
+       "items": [
+        "**4 cuspides + vaak een knobbel van Carabelli** (op de MP-cuspide);",
+        "**schuine kam** van DV naar MP;",
+        "verschil met 16: de **MV-cuspide is bijna even groot als de MP-cuspide** (bij 16 is de MP de grootste);",
+        "V: cervicale kam, grote MV- en kleinere DV-cuspide gescheiden door een V-groeve, **V-fossa**; P: MP (hoogste, grootste) en DP, soms Carabelli, **P-groeve zonder fossa**;",
+        "proximaal: **hoge marginale kam**, mesiaal hoger dan distaal; occlusaal **3 fossae** (centraal, mesiaal, distaal);",
+        "**3 wortels** (P langste, MV, DV kortste); pulpakamer met **4 hoorns**, **3 kanalen**."
+       ]
+      },
+      {
+       "t": "p",
+       "tekst": "*(proefexamen)* \"Welke melkmolaar heeft een knobbel van Carabelli?\" → de **tweede bovenmelkmolaar**.",
+       "m": [
+        "proefexamen"
+       ]
+      },
+      {
+       "t": "figuur",
+       "bestand": "H6_p060.jpg",
+       "bijschrift": "Tweede bovenmelkmolaar",
+       "bron": "Bron: Peumans, Melk- en wisselgebit dia 60"
+      },
+      {
+       "t": "p",
+       "tekst": "**Tweede ondermelkmolaar (75, 85)**, lijkt op 46:"
+      },
+      {
+       "t": "ul",
+       "items": [
+        "**5 cuspides**: 3 V (MV, DV/mid-V, D) + 2 L (ML, DL); **W-vormige** groeve;",
+        "verschil met 46: de **middelste V-cuspide is de breedste** en de **MV- en D-cuspide zijn ongeveer even groot** (bij 46: MV > DV > D, met de distale de kleinste);",
+        "V: MV-groeve met fossa, DV-groeve, **sterk ontwikkelde cervicale kam**; L: **2 gelijke cuspides** (ML, DL) met een linguale groeve;",
+        "occlusaal V > L, **3 fossae** (centrale = diepste, M, D);",
+        "**2 wortels**; pulpakamer met **5 hoorns**; **3 kanalen** (MV, ML, D), zoals de definitieve molaren."
+       ]
+      },
+      {
+       "t": "figuur",
+       "bestand": "H6_p065.jpg",
+       "bijschrift": "Tweede ondermelkmolaar",
+       "bron": "Bron: Peumans, Melk- en wisselgebit dia 65"
+      },
+      {
+       "t": "figuur",
+       "bestand": "H6_p056.jpg",
+       "bijschrift": "Tweede melkmolaar naast eerste definitieve molaar: dezelfde occlusale morfologie",
+       "bron": "Bron: Peumans, Melk- en wisselgebit dia 56"
+      }
+     ]
+    },
+    {
+     "id": "mo6-eerste-melkmolaren-afwijkende-vormen",
+     "titel": "Eerste melkmolaren: afwijkende vormen",
+     "groep": "6.5 Specifieke kenmerken per melktand",
+     "blokken": [
+      {
+       "t": "p",
+       "tekst": "*(dia, les)*",
+       "m": [
+        "dia",
+        "les"
+       ]
+      },
+      {
+       "t": "p",
+       "tekst": "**Eerste bovenmelkmolaar (54, 64)**: lijkt een beetje op een **eerste bovenpremolaar** (vorm en afmeting)."
+      },
+      {
+       "t": "ul",
+       "items": [
+        "Occlusaal: twee prominente cuspides (**MV en MP**) plus zeer kleine DV- en DP-cuspides; volgens de cursusdia **2 V-knobbels en 1 P-knobbel**, soms een kleine DP-knobbel van variabele vorm. De groeven vormen een **H**.",
+        "**Breder V-L dan M-D**, maar vestibulair gezien **breder dan hoog** (zoals een molaar).",
+        "V: **cervicale kam**, een lichte sleuf distaal van het midden die twee knobbels scheidt; P: kleiner dan het V-vlak, met een goed ontwikkelde, afgeronde MP-knobbel.",
+        "M > D (mesiaal vlak hoger). Occlusaal afgelijnd door een lange V-rand, korte P-rand en M- en D-rand; **3 fossae** (centraal, **mesiaal = diepste**, distaal) en **3 groeven** (V naar het V-vlak, M naar de M-fossa, D naar de D-fossa).",
+        "**3 wortels** (P langste, DV kortste), **lang, dun, afgeplat**, met verticale groeven aan de binnenkant, **furcatie juist boven de kroon**, **sterk divergerend**; pulpakamer met **2–4 hoorns**, **3 kanalen**."
+       ]
+      },
+      {
+       "t": "figuur",
+       "bestand": "H6_p070.jpg",
+       "bijschrift": "Eerste bovenmelkmolaar",
+       "bron": "Bron: Peumans, Melk- en wisselgebit dia 70"
+      },
+      {
+       "t": "p",
+       "tekst": "**Eerste ondermelkmolaar (74, 84)**: **lijkt op geen enkele andere tand**."
+      },
+      {
+       "t": "ul",
+       "items": [
+        "**4 cuspides** (MV, DV, ML, DL); brede MV- en smallere DV-cuspide, brede ML- en smallere DL-cuspide.",
+        "**Zeer prominente mesiovestibulaire cervicale kam**, met de cervixlijn die in de mesiale helft van het V-vlak naar apicaal duikt.",
+        "**Sterk ontwikkelde mesiale marginale kam**, die soms op een 5de knobbel lijkt, en een **prominente mesiale transversale kam**; **prominente ML-cuspide**.",
+        "Occlusaal: de outline is een **liggende 8**; M-D > V-L; het occlusaal vlak is **breder V-L in de distale helft** (de cuspidetoppen liggen mesiaal dichter bij elkaar); **3 fossae** (centraal = diepste, M en D ondiep); centrale groeve en marginale groeven, andere groeven weinig uitgesproken.",
+        "**2 wortels** (M en D), afgeplat, divergerend; pulpakamer met **4 hoorns**, **3 kanalen** (MV, ML, D)."
+       ]
+      },
+      {
+       "t": "figuur",
+       "bestand": "H6_p077.jpg",
+       "bijschrift": "Eerste ondermelkmolaar",
+       "bron": "Bron: Peumans, Melk- en wisselgebit dia 77"
+      },
+      {
+       "t": "figuur",
+       "bestand": "H6_p079.jpg",
+       "bijschrift": "Groeveverloop van alle melkmolaren (occlusaal)",
+       "bron": "Bron: Peumans, Melk- en wisselgebit dia 79 (universele letters: A/J = 2de bovenmelkmolaar, B/I = 1ste, S/L = 1ste ondermelkmolaar, T/K = 2de)"
+      },
+      {
+       "t": "callout",
+       "soort": "ezelsbruggetje",
+       "tekst": "Occlusale vorm van de melkmolaren: **tweede melkmolaren = de definitieve eerste molaar in het klein** (boven: schuine kam en Carabelli; onder: 5 cuspides en W). **Eerste bovenmelkmolaar = H** (lijkt op een bovenpremolaar). **Eerste ondermelkmolaar = liggende 8** (lijkt op niets).",
+       "m": [
+        "ezelsbruggetje"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "mo6-melktand-of-definitieve-tand",
+     "titel": "6.6 Melktand of definitieve tand? (wisselgebit herkennen)",
+     "blokken": [
+      {
+       "t": "p",
+       "tekst": "*(les)* Voorbeeld van een wisselgebit uit de les (bovenkaak, per zijde): definitieve centrale bovensnijtand, (definitieve laterale ontbreekt), definitieve hoektand, eerste definitieve bovenpremolaar, **tweede melkmolaar**, eerste en tweede definitieve molaar. De tweede melkmolaar herken je aan zijn kleinere maat en bolle cervicale kam, terwijl hij qua occlusale vorm sterk op de eerste molaar ernaast lijkt.",
+       "m": [
+        "les"
+       ]
+      },
+      {
+       "t": "callout",
+       "soort": "letop",
+       "tekst": "*(proefexamen)* \"Welke tand breekt door distaal van de tweede bovenmelkmolaar op 7-jarige leeftijd?\" → de **definitieve eerste bovenmolaar** (6–7 jaar). Hij heeft geen melkvoorganger.",
+       "m": [
+        "letop",
+        "proefexamen"
+       ],
+       "lo": "MO6-LO3"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "grotelijn": {
+  "id": "MOZ1",
+  "titel": "Z1: De grote lijn",
+  "secties": [
+   {
+    "id": "moz1-verhaal-vak-bladzijde",
+    "titel": "Het verhaal van het vak in één bladzijde",
+    "blokken": [
+     {
+      "t": "p",
+      "tekst": "Morfologie der tanden leert je **hoe elke tand eruitziet en waarom**, zodat je hem later kan **herstellen** in zijn natuurlijke vorm. De logica loopt van voor naar achter in de mond: **snijtanden** (snijden, spraak, lippen) → **hoektanden** (scheuren, hoektandgeleiding, langste wortel) → **premolaren** (overgang, verticale dimensie) → **molaren** (malen). Hoe verder naar achter, hoe **breder** de kroon, hoe **meer cuspides en wortels**, hoe **vlakker** de cervixlijn en hoe **horizontaler** de marginale kammen. Het **melkgebit** is een kleiner, witter, bol-cervicaal voorbeeld van hetzelfde plan, met wortels die oplossen voor de opvolgers. De **doorbraaktijden** laten je de leeftijd van een kind schatten."
+     },
+     {
+      "t": "p",
+      "tekst": "Op het examen moet je (1) een tand **herkennen** en met drie redenen verdedigen, (2) tanden **tekenen** in kaders, en (3) **uitzonderingen** en **doorbraaktijden** kennen."
+     }
+    ]
+   },
+   {
+    "id": "moz1-algemene-regels-hun-uitzonderingen",
+    "titel": "De algemene regels en hun uitzonderingen",
+    "blokken": [
+     {
+      "t": "tabel",
+      "rijen": [
+       [
+        "Algemene regel",
+        "Uitzondering(en)"
+       ],
+       [
+        "Mesiaal vlak **rechter**, distaal **meer convex**",
+        "centrale ondersnijtand (symmetrisch)"
+       ],
+       [
+        "M-I hoek recht, D-I hoek afgerond",
+        "centrale ondersnijtand (beide recht)"
+       ],
+       [
+        "**Mesiaal contactpunt hoger** (meer incisaal/occlusaal) dan distaal",
+        "centrale ondersnijtand (gelijk), **eerste onderpremolaar**, **bovenmelkhoektand** (mesiaal lager)"
+       ],
+       [
+        "**Mesiale cuspidearm korter** (top iets mesiaal)",
+        "**eerste bovenpremolaar**, **bovenmelkhoektand** (mesiale arm langer)"
+       ],
+       [
+        "Mesiale marginale kam hoger dan distale",
+        "**eerste onderpremolaar**"
+       ],
+       [
+        "Marginale kammen bij posterieure tanden **horizontaal**",
+        "**eerste onderpremolaar** (schuin, 45°)"
+       ],
+       [
+        "Wortel **breder V-L dan M-D** (fronttanden)",
+        "**centrale bovensnijtand** (rond)"
+       ],
+       [
+        "Wortelpunt buigt **naar distaal**",
+        "centrale bovensnijtand en onderhoektand vaak recht; melkfronttanden buigen **naar vestibulair**"
+       ],
+       [
+        "Premolaren hebben **2 cuspides**",
+        "**tweede onderpremolaar** (vaak 3)"
+       ],
+       [
+        "Kroon smaller naar linguaal",
+        "eerste bovenmolaar met grote DP-cuspide"
+       ],
+       [
+        "Melktanden kleiner dan de definitieve tand met dezelfde naam",
+        "(melkmolaren zijn wel breder M-D dan de **premolaren** die hen vervangen)"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "id": "moz1-vaste-regels-voor-alle",
+    "titel": "Vaste regels voor alle tanden (en dus voor elke tekening)",
+    "blokken": [
+     {
+      "t": "ul",
+      "items": [
+       "**Maximale contour**: vestibulair aanzicht (M-D) in het **incisaal/occlusaal derde**; proximaal aanzicht (V-L) in het **cervicaal derde** (posterieur: linguaal in het middenderde).",
+       "**Cervixlijn**: vestibulair **convex naar apicaal**, proximaal **concaaf naar apicaal**, **mesiaal dieper** dan distaal; de curvatuur neemt af van snijtanden naar molaren.",
+       "**Kroon en wortel convergeren** naar de cervixlijn en naar de apex.",
+       "**Contactpunten** posterieur: op de overgang **midden-vestibulair derde**.",
+       "**Slijtfacetten**: boventanden **linguaal**, ondertanden **vestibulair**.",
+       "**Cuspidetop/snijrand** t.o.v. de wortelas (proximaal): boven **vestibulair**, onder **linguaal**.",
+       "**Ondertanden** (premolaren, molaren) zijn **naar linguaal gekipt**; boventanden staan recht."
+      ]
+     }
+    ]
+   },
+   {
+    "id": "moz1-elke-tand-zin",
+    "titel": "Elke tand in één zin",
+    "blokken": [
+     {
+      "t": "tabel",
+      "rijen": [
+       [
+        "Tand",
+        "De kern"
+       ],
+       [
+        "**11**",
+        "breedste snijtand, vierkant, rechte wortel, cingulum distaal, vestibulair vlak draait distaal naar linguaal"
+       ],
+       [
+        "**12**",
+        "smaller, alle hoeken afgerond, schuine snijrand, centraal cingulum met diepe put, wortel naar distaal"
+       ],
+       [
+        "**41**",
+        "smalste tand, perfect symmetrisch, geen twist"
+       ],
+       [
+        "**42**",
+        "distaal gebogen, D-I hoek afgerond, cingulum distaal, **distolinguale twist**"
+       ],
+       [
+        "**13**",
+        "langste tand, 105°, prominente V-kam, rijk palataal reliëf, deuk distovestibulair"
+       ],
+       [
+        "**43**",
+        "langste kroon, 120°, mesiaal loopt de kroon **recht over in de wortel**, snijrand distaal naar linguaal"
+       ],
+       [
+        "**14**",
+        "2 wortels, **mesiale arm langer**, 105°, mesiale concaviteit en marginale groeve, lange centrale groeve, asymmetrisch"
+       ],
+       [
+        "**15**",
+        "1 wortel, 120°, V en P bijna even hoog, korte centrale groeve, symmetrisch"
+       ],
+       [
+        "**44**",
+        "schuin occlusaal vlak, niet-functionele L-cuspide, 110°, mesiaal contact **lager**, 45°-kam, diamant, slangenogen"
+       ],
+       [
+        "**45**",
+        "vaak 3 cuspides (ML > DL), Y-groeve met centrale fossa (of U/H), 130°, vierkant"
+       ],
+       [
+        "**16**",
+        "3 wortels (divergent), MP > MV > DV > DP, **knobbel van Carabelli** (70%), schuine kam, parallellogram"
+       ],
+       [
+        "**17**",
+        "kleine of afwezige DP, nooit Carabelli, meer getwist parallellogram (of hartvorm), wortels parallel/versmolten"
+       ],
+       [
+        "**46**",
+        "5 cuspides, **W-groeve**, vijfhoek, 2 V-groeven met V-put, divergente wortels"
+       ],
+       [
+        "**47**",
+        "4 cuspides, **kruis**, rechthoek, parallelle wortels"
+       ],
+       [
+        "**51**",
+        "breder dan hoog (enige melksnijtand), uitgesproken cingulum en cervicale kam"
+       ],
+       [
+        "**53**",
+        "even breed als hoog, mesiaal contact **lager**, mesiale arm **langer**"
+       ],
+       [
+        "**54**",
+        "lijkt op een bovenpremolaar, **H-groeve**, 3 dunne divergente wortels"
+       ],
+       [
+        "**55**",
+        "kleine 16: schuine kam, Carabelli, MV ≈ MP"
+       ],
+       [
+        "**74**",
+        "lijkt op niets: **liggende 8**, prominente mesiale marginale kam en MV-bolling"
+       ],
+       [
+        "**75**",
+        "kleine 46: 5 cuspides, W, middelste V-cuspide de breedste"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "id": "moz1-doorbraaktijden-oogopslag",
+    "titel": "Doorbraaktijden in één oogopslag",
+    "blokken": [
+     {
+      "t": "ul",
+      "items": [
+       "**Melkgebit** (maanden): 6 (COS) – 7 (LOS) – 7½ (CBS) – 9 (LBS) – 12 (1ste OMM) – 14 (1ste BMM) – 16 (OHT) – 18 (BHT) – 20 (2de OMM) – 24–30 (2de BMM).",
+       "**Definitief** (jaar), boven/onder: centrale 7–8/6–7, laterale 8–9/7–8, hoektand **11–12/9–10**, 1ste PM 10–11/10–12, 2de PM 10–12/11–12, 1ste M **6–7**, 2de M **12–13**, 3de M 17–22.",
+       "**Fasen**: 0–6 maanden geen tanden; 6 m–2 j melktanden breken door; 2–6 j volledig melkgebit; **6–12 j wisselgebit**; vanaf 12 j definitief."
+      ]
+     },
+     {
+      "t": "callout",
+      "soort": "ezelsbruggetje",
+      "tekst": "Bij elke herkenningsvraag drie stappen: **welke groep** (aantal wortels, cuspides, vorm) → **boven of onder** (vorm proximaal/occlusaal, kanteling, wortels) → **mesiaal of distaal** (recht vs. bol, hoogte, wortelbuiging) → nummer via het **kwadrantenkruis**. Noteer onderweg je drie argumenten.",
+      "m": [
+       "ezelsbruggetje"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

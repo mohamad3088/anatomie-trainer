@@ -1,4 +1,4 @@
-// Elke generator over 300 seeds: precies één juist antwoord, afleiders verschillen van het juiste en van elkaar,
+// Elke generator over 150 seeds: precies één juist antwoord, afleiders verschillen van het juiste en van elkaar,
 // waarden fysisch mogelijk (eindig, zelfde teken als de bron), elke kop bestaat. Plus de vaste bankvragen.
 import katex from 'katex'
 import { describe, expect, it } from 'vitest'
@@ -12,7 +12,8 @@ import { getal } from '../getal'
 import { getoondeTeksten, ruwBuitenMath } from '../tex'
 import { GENERATOREN, isUitspraak, kanVarieren, links, norm, rechts, redeneringenVan, variant } from './reken'
 
-const SEEDS = 300
+// 150 i.p.v. 300 seeds: met ± 400 generatoren woog deze test zo zwaar dat tests van andere vakken onder volle belasting hun 5 s-limiet niet meer haalden
+const SEEDS = 150
 const tex = (t: string) => katex.renderToString(t, { throwOnError: true })
 /** alle $…$-stukken van een tekst */
 const stukjes = (t: string) => [...t.matchAll(/\$([^$]+)\$/g)].map((m) => m[1])

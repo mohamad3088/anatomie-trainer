@@ -11,19 +11,21 @@ import type { AdemBeeld, AdemSoort, AdemVisual } from "../vakken/adem/types";
 import type { AdemModel } from "../vakken/adem/ui/Model";
 import type { Concept } from "../vakken/biostatistiek/concepten";
 import type { OncoSoort, OncoVisual } from "../vakken/oncologie/types";
+import type { PmzVisual } from "../vakken/mondzorg/types";
 import type { BsVisual } from "../vakken/biostatistiek/types";
 import type { Tag as EpiTag } from "../vakken/epidemiologie/concepten";
 import type { ZorgVaardigheid } from "../vakken/zorgtraject/types";
+import type { Vaardigheid as ChemVaardigheid } from "../vakken/chemie/types";
 export type Vorm = "mc" | "typ" | "klik" | "kaart" | "multi" | "volgorde" | "open" | "serie" | "bespreek" | "matrix";
-export type VraagType = "fig-benoem" | "fig-klik" | "eigenschap" | "omgekeerd" | "functioneel" | "casus" | "volgorde" | "etymologie" | "letop" | "verwar" | "open" | "inhoud" | "serie" | "bespreek" | "stelling" | "beschrijving" | "gov" | "tweestellingen" | "bio" | "cel" | "histo" | "psy" | "nefro" | "adem" | "biostat" | "onco" | "epi" | "zorg" | "spijs" | "thkbs" | "thk" | "biofys";
-export type Soort = "figuren" | "origo" | "insertie" | "innervatie" | "functie" | "klinisch" | "letop" | "overig" | Vaardigheid | CelVaardigheid | HistoVaardigheid | PsyType | NefroSoort | AdemSoort | Concept | OncoSoort | EpiTag | ZorgVaardigheid;
+export type VraagType = "fig-benoem" | "fig-klik" | "eigenschap" | "omgekeerd" | "functioneel" | "casus" | "volgorde" | "etymologie" | "letop" | "verwar" | "open" | "inhoud" | "serie" | "bespreek" | "stelling" | "beschrijving" | "gov" | "tweestellingen" | "bio" | "cel" | "histo" | "psy" | "nefro" | "adem" | "biostat" | "onco" | "epi" | "zorg" | "spijs" | "thkbs" | "thk" | "morf" | "pmz" | "chem" | "biofys";
+export type Soort = "figuren" | "origo" | "insertie" | "innervatie" | "functie" | "klinisch" | "letop" | "overig" | Vaardigheid | CelVaardigheid | HistoVaardigheid | PsyType | NefroSoort | AdemSoort | Concept | OncoSoort | EpiTag | ZorgVaardigheid | ChemVaardigheid;
 export const SOORTEN: Soort[] = ["origo", "insertie", "innervatie", "functie", "klinisch", "figuren", "letop", "overig"];
 export const VRAAGTYPE_LABEL: Record<VraagType, string> = {
   "fig-benoem": "Figuur benoemen", "fig-klik": "Klik op de figuur", eigenschap: "Eigenschap", omgekeerd: "Omgekeerde eigenschap",
   functioneel: "Functioneel", casus: "Casus", volgorde: "Volgorde/lagen", etymologie: "Etymologie", letop: "Let op", verwar: "Verwarringspaar",
   open: "Open: benoem + functie", inhoud: "Kennis (kaart)",
   serie: "Examenstijl: benoem genummerde structuren", bespreek: "Examenstijl: bespreek (origo, bezenuwing, symptomen)",
-  bio: "Biochemie", cel: "Celbiologie", histo: "Histologie", psy: "Psychologie", nefro: "Nier en urinewegen", adem: "Ademhalingsstelsel", biostat: "Biostatistiek", onco: "Oncologie", epi: "Epidemiologie", zorg: "Heelkundig zorgtraject", spijs: "Ziekteleer spijsvertering", thkbs: "Biostatistiek (tandheelkunde)", thk: "Ontleedkunde (tandheelkunde)", biofys: "Biofysica (tandheelkunde)", tweestellingen: "Examenstijl: twee stellingen (juist/fout)", gov: "Examenstijl: grote open vraag (bespreek de anatomie van…)", stelling: "Examenstijl: welke stelling klopt niet?", beschrijving: "Examenstijl: herken uit beschrijving",
+  bio: "Biochemie", cel: "Celbiologie", histo: "Histologie", psy: "Psychologie", nefro: "Nier en urinewegen", adem: "Ademhalingsstelsel", biostat: "Biostatistiek", onco: "Oncologie", epi: "Epidemiologie", zorg: "Heelkundig zorgtraject", spijs: "Ziekteleer spijsvertering", chem: "Chemie (tandheelkunde)", thkbs: "Biostatistiek (tandheelkunde)", thk: "Ontleedkunde (tandheelkunde)", morf: "Morfologie der tanden", pmz: "Preventieve mondzorg", biofys: "Biofysica (tandheelkunde)", tweestellingen: "Examenstijl: twee stellingen (juist/fout)", gov: "Examenstijl: grote open vraag (bespreek de anatomie van…)", stelling: "Examenstijl: welke stelling klopt niet?", beschrijving: "Examenstijl: herken uit beschrijving",
 };
 
 export type Ctx = {
@@ -261,6 +263,8 @@ export type Vraag = {
   bsFormule?: string;
   /** Oncologie: eigen SVG-figuur */
   oncoVisual?: OncoVisual;
+  /** Preventieve mondzorg: Stephan-curve of tabel (eigen SVG) */
+  pmzVisual?: PmzVisual;
   // onderstaande velden worden door andere vakken dan anatomie gebruikt
   typeLabel?: string;
   hoofdstukLabel?: string;

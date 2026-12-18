@@ -1,0 +1,1583 @@
+[
+ {
+  "id": "pico-01",
+  "hoofdstuk": 1,
+  "blok": "vandamme",
+  "vaardigheid": "begrijpen",
+  "casus": "Een 45-jarige patiënte vraagt of thuisbleken met een nieuw bleekmiddel even goed werkt als bleken in de praktijk. Je wil het nagaan bij volwassenen met verkleurde tanden, met de tandkleur na vier weken als uitkomst.",
+  "vraagtype": "therapie",
+  "design": "rct",
+  "concepten": [
+   "pico"
+  ],
+  "oudId": "2425-v01",
+  "soort": "pico",
+  "P": "volwassenen met verkleurde tanden",
+  "I": "nieuw thuisbleekmiddel",
+  "C": "bleken in de tandartspraktijk",
+  "O": "tandkleur na 4 weken",
+  "fout": [
+   {
+    "P": "volwassenen met verkleurde tanden",
+    "I": "bleken in de tandartspraktijk",
+    "C": "nieuw thuisbleekmiddel",
+    "O": "tandkleur na 4 weken",
+    "waarom": "I en C zijn omgewisseld: de nieuwe behandeling die je onderzoekt is de I."
+   },
+   {
+    "P": "tandartsen die bleken aanbieden",
+    "I": "nieuw thuisbleekmiddel",
+    "C": "bleken in de tandartspraktijk",
+    "O": "tandkleur na 4 weken",
+    "waarom": "De P zijn de patiënten, niet de tandartsen."
+   },
+   {
+    "P": "volwassenen met verkleurde tanden",
+    "I": "nieuw thuisbleekmiddel",
+    "C": "bleken in de tandartspraktijk",
+    "O": "een mooiere glimlach",
+    "waarom": "Vage uitkomst; de O moet meetbaar zijn."
+   }
+  ],
+  "sectie": "tbs1-klinisch-probleem-vertalen-pico",
+  "kop": "Een klinisch probleem vertalen in een PICO-vraag"
+ },
+ {
+  "id": "pico-02",
+  "hoofdstuk": 1,
+  "blok": "vandamme",
+  "vaardigheid": "begrijpen",
+  "casus": "Een aardbeiensmoothie en een appelsmoothie geven allebei glazuurerosie. Je drinkt liever appel en wil weten of die minder erosie geeft bij gezonde volwassenen.",
+  "vraagtype": "therapie",
+  "design": "rct",
+  "concepten": [
+   "pico"
+  ],
+  "oudId": "2324-v01",
+  "soort": "pico",
+  "P": "gezonde volwassenen",
+  "I": "appelsmoothie",
+  "C": "aardbeiensmoothie",
+  "O": "mate van glazuurerosie",
+  "fout": [
+   {
+    "P": "gezonde volwassenen",
+    "I": "appelsmoothie",
+    "C": "geen smoothie",
+    "O": "mate van glazuurerosie",
+    "waarom": "Je wil appel met aardbei vergelijken, niet met niets."
+   },
+   {
+    "P": "volwassenen met erosie",
+    "I": "tandpasta tegen erosie",
+    "C": "aardbeiensmoothie",
+    "O": "mate van glazuurerosie",
+    "waarom": "Dit is een andere vraag; de interventie is de appelsmoothie."
+   },
+   {
+    "P": "gezonde volwassenen",
+    "I": "appelsmoothie",
+    "C": "aardbeiensmoothie",
+    "O": "smaakvoorkeur",
+    "waarom": "Smaak is geen klinisch relevante uitkomst; erosie wel."
+   }
+  ],
+  "sectie": "tbs1-klinisch-probleem-vertalen-pico",
+  "kop": "Een klinisch probleem vertalen in een PICO-vraag"
+ },
+ {
+  "id": "pico-03",
+  "hoofdstuk": 1,
+  "blok": "vandamme",
+  "vaardigheid": "begrijpen",
+  "casus": "Een elektrische tandenborstel die via een app je poetsbewegingen analyseert, zou de mondhygiëne verbeteren. Je wil weten of de slimme functie echt helpt bij volwassenen van 16 tot 60 jaar die de technologie begrijpen.",
+  "vraagtype": "therapie",
+  "design": "rct",
+  "concepten": [
+   "pico"
+  ],
+  "soort": "pico",
+  "P": "volwassenen van 16 tot 60 jaar die de technologie kunnen begrijpen",
+  "I": "elektrische tandenborstel met smarttechnologie",
+  "C": "elektrische tandenborstel zonder smarttechnologie",
+  "O": "niveau van mondhygiëne",
+  "fout": [
+   {
+    "P": "volwassenen van 16 tot 60 jaar die de technologie kunnen begrijpen",
+    "I": "elektrische tandenborstel met smarttechnologie",
+    "C": "manuele tandenborstel",
+    "O": "niveau van mondhygiëne",
+    "waarom": "Dan verschillen zowel de elektrische borstel als de app."
+   },
+   {
+    "P": "volwassenen van 16 tot 60 jaar die de technologie kunnen begrijpen",
+    "I": "elektrische tandenborstel zonder smarttechnologie",
+    "C": "elektrische tandenborstel met smarttechnologie",
+    "O": "niveau van mondhygiëne",
+    "waarom": "I en C zijn omgewisseld: de nieuwe behandeling die je onderzoekt is de I."
+   },
+   {
+    "P": "volwassenen van 16 tot 60 jaar die de technologie kunnen begrijpen",
+    "I": "elektrische tandenborstel met smarttechnologie",
+    "C": "elektrische tandenborstel zonder smarttechnologie",
+    "O": "aantal keer dat de app geopend wordt",
+    "waarom": "Gebruik van de app is geen klinische uitkomst; mondhygiëne wel."
+   }
+  ],
+  "sectie": "tbs1-klinisch-probleem-vertalen-pico",
+  "kop": "Een klinisch probleem vertalen in een PICO-vraag"
+ },
+ {
+  "id": "pico-04",
+  "hoofdstuk": 1,
+  "blok": "vandamme",
+  "vaardigheid": "begrijpen",
+  "casus": "Voetballers en tennissers dragen een mondstuk dat hun prestaties zou verbeteren. Kan een mondstuk de sportprestatie van topsporters verbeteren?",
+  "vraagtype": "therapie",
+  "design": "rct",
+  "concepten": [
+   "pico"
+  ],
+  "soort": "pico",
+  "P": "topsporters",
+  "I": "mondstuk",
+  "C": "geen mondstuk",
+  "O": "niveau van sportprestatie",
+  "fout": [
+   {
+    "P": "topsporters",
+    "I": "geen mondstuk",
+    "C": "mondstuk",
+    "O": "niveau van sportprestatie",
+    "waarom": "I en C zijn omgewisseld: de nieuwe behandeling die je onderzoekt is de I."
+   },
+   {
+    "P": "recreatieve wandelaars",
+    "I": "mondstuk",
+    "C": "geen mondstuk",
+    "O": "niveau van sportprestatie",
+    "waarom": "De vraag gaat over topsporters."
+   },
+   {
+    "P": "topsporters",
+    "I": "mondstuk",
+    "C": "geen mondstuk",
+    "O": "zich zekerder voelen",
+    "waarom": "Vage uitkomst; de vraag gaat over sportprestatie."
+   }
+  ],
+  "sectie": "tbs1-klinisch-probleem-vertalen-pico",
+  "kop": "Een klinisch probleem vertalen in een PICO-vraag"
+ },
+ {
+  "id": "pico-05",
+  "hoofdstuk": 1,
+  "blok": "vandamme",
+  "vaardigheid": "begrijpen",
+  "casus": "Patiënten met het brandendemondsyndroom (constant branderig gevoel op tong, lip en gehemelte) vragen of plaatselijke capsaïcine helpt.",
+  "vraagtype": "therapie",
+  "design": "rct",
+  "concepten": [
+   "pico"
+  ],
+  "soort": "pico",
+  "P": "patiënten met het brandendemondsyndroom",
+  "I": "plaatselijke applicatie van capsaïcine",
+  "C": "placebo",
+  "O": "vermindering van de branderige pijn",
+  "fout": [
+   {
+    "P": "patiënten met het brandendemondsyndroom",
+    "I": "placebo",
+    "C": "plaatselijke applicatie van capsaïcine",
+    "O": "vermindering van de branderige pijn",
+    "waarom": "I en C zijn omgewisseld: de nieuwe behandeling die je onderzoekt is de I."
+   },
+   {
+    "P": "patiënten met het brandendemondsyndroom",
+    "I": "plaatselijke applicatie van capsaïcine",
+    "C": "placebo",
+    "O": "oorzaak van het syndroom",
+    "waarom": "De oorzaak is niet de uitkomst van een behandelvraag."
+   },
+   {
+    "P": "alle vrouwen ouder dan 50",
+    "I": "plaatselijke applicatie van capsaïcine",
+    "C": "placebo",
+    "O": "vermindering van de branderige pijn",
+    "waarom": "De P moet de patiënten met BMS zijn."
+   }
+  ],
+  "sectie": "tbs1-klinisch-probleem-vertalen-pico",
+  "kop": "Een klinisch probleem vertalen in een PICO-vraag"
+ },
+ {
+  "id": "pico-06",
+  "hoofdstuk": 1,
+  "blok": "vandamme",
+  "vaardigheid": "begrijpen",
+  "casus": "Je twijfelt bij een tand met een opklaring rond de apex tussen een apexbehandeling en een nieuwe wortelkanaalbehandeling. Welke geeft de beste overlevingskans van het element?",
+  "vraagtype": "therapie",
+  "design": "rct",
+  "concepten": [
+   "pico"
+  ],
+  "soort": "pico",
+  "P": "patiënt met een endodontisch goed behandeld element met ontstekingssymptomen",
+  "I": "apexbehandeling",
+  "C": "nieuwe wortelkanaalbehandeling",
+  "O": "overleving van het element",
+  "fout": [
+   {
+    "P": "patiënt met een endodontisch goed behandeld element met ontstekingssymptomen",
+    "I": "apexbehandeling",
+    "C": "geen behandeling",
+    "O": "overleving van het element",
+    "waarom": "De vraag vergelijkt twee behandelingen, niet een behandeling met niets."
+   },
+   {
+    "P": "patiënt met een endodontisch goed behandeld element met ontstekingssymptomen",
+    "I": "apexbehandeling",
+    "C": "nieuwe wortelkanaalbehandeling",
+    "O": "tevredenheid van de verwijzende tandarts",
+    "waarom": "Geen uitkomst bij de patiënt."
+   },
+   {
+    "P": "kaakchirurgen",
+    "I": "apexbehandeling",
+    "C": "nieuwe wortelkanaalbehandeling",
+    "O": "overleving van het element",
+    "waarom": "De P is de patiënt, niet de behandelaar."
+   }
+  ],
+  "sectie": "tbs1-klinisch-probleem-vertalen-pico",
+  "kop": "Een klinisch probleem vertalen in een PICO-vraag"
+ },
+ {
+  "id": "pico-07",
+  "hoofdstuk": 1,
+  "blok": "vandamme",
+  "vaardigheid": "begrijpen",
+  "casus": "Ouders vragen of een fluoridevernis om de zes maanden bij hun kinderen van 6 tot 12 jaar meer cariës voorkomt dan geen vernis.",
+  "vraagtype": "therapie",
+  "design": "rct",
+  "concepten": [
+   "pico"
+  ],
+  "soort": "pico",
+  "P": "kinderen van 6 tot 12 jaar",
+  "I": "fluoridevernis om de 6 maanden",
+  "C": "geen fluoridevernis",
+  "O": "aantal nieuwe cariëslaesies na 2 jaar",
+  "fout": [
+   {
+    "P": "kinderen van 6 tot 12 jaar",
+    "I": "geen fluoridevernis",
+    "C": "fluoridevernis om de 6 maanden",
+    "O": "aantal nieuwe cariëslaesies na 2 jaar",
+    "waarom": "I en C zijn omgewisseld: de nieuwe behandeling die je onderzoekt is de I."
+   },
+   {
+    "P": "kinderen van 6 tot 12 jaar",
+    "I": "fluoridevernis om de 6 maanden",
+    "C": "fluoridevernis en fissuurverzegeling",
+    "O": "aantal nieuwe cariëslaesies na 2 jaar",
+    "waarom": "De C mag geen extra behandeling toevoegen; vergelijk met geen vernis."
+   },
+   {
+    "P": "kinderen van 6 tot 12 jaar",
+    "I": "fluoridevernis om de 6 maanden",
+    "C": "geen fluoridevernis",
+    "O": "gezondere tanden",
+    "waarom": "Vage uitkomst; tel nieuwe laesies."
+   }
+  ],
+  "sectie": "tbs1-klinisch-probleem-vertalen-pico",
+  "kop": "Een klinisch probleem vertalen in een PICO-vraag"
+ },
+ {
+  "id": "pico-08",
+  "hoofdstuk": 1,
+  "blok": "vandamme",
+  "vaardigheid": "begrijpen",
+  "casus": "Een angstige patiënt vraagt of muziek via een koptelefoon tijdens de behandeling haar angst vermindert.",
+  "vraagtype": "therapie",
+  "design": "rct",
+  "concepten": [
+   "pico"
+  ],
+  "soort": "pico",
+  "P": "volwassenen met tandartsangst",
+  "I": "muziek via koptelefoon tijdens de behandeling",
+  "C": "dezelfde behandeling zonder muziek",
+  "O": "angstscore op een gevalideerde vragenlijst",
+  "fout": [
+   {
+    "P": "volwassenen met tandartsangst",
+    "I": "muziek via koptelefoon tijdens de behandeling",
+    "C": "behandeling onder lachgas",
+    "O": "angstscore op een gevalideerde vragenlijst",
+    "waarom": "Dan vergelijk je met een andere behandeling, niet enkel 'zonder muziek'."
+   },
+   {
+    "P": "volwassenen met tandartsangst",
+    "I": "dezelfde behandeling zonder muziek",
+    "C": "muziek via koptelefoon tijdens de behandeling",
+    "O": "angstscore op een gevalideerde vragenlijst",
+    "waarom": "I en C zijn omgewisseld: de nieuwe behandeling die je onderzoekt is de I."
+   },
+   {
+    "P": "volwassenen met tandartsangst",
+    "I": "muziek via koptelefoon tijdens de behandeling",
+    "C": "dezelfde behandeling zonder muziek",
+    "O": "een aangenamer bezoek",
+    "waarom": "Vage uitkomst; gebruik een meetbare angstscore."
+   }
+  ],
+  "sectie": "tbs1-klinisch-probleem-vertalen-pico",
+  "kop": "Een klinisch probleem vertalen in een PICO-vraag"
+ },
+ {
+  "id": "pico-09",
+  "hoofdstuk": 1,
+  "blok": "vandamme",
+  "vaardigheid": "begrijpen",
+  "casus": "Bij patiënten met weinig bot in de onderkaak wil je weten of een kort implantaat (6 mm) even lang meegaat als een standaardimplantaat (10 mm) met botopbouw.",
+  "vraagtype": "therapie",
+  "design": "rct",
+  "concepten": [
+   "pico"
+  ],
+  "soort": "pico",
+  "P": "patiënten met weinig bot in de onderkaak",
+  "I": "kort implantaat van 6 mm",
+  "C": "standaardimplantaat van 10 mm met botopbouw",
+  "O": "overleving van het implantaat na 5 jaar",
+  "fout": [
+   {
+    "P": "patiënten met weinig bot in de onderkaak",
+    "I": "standaardimplantaat van 10 mm met botopbouw",
+    "C": "kort implantaat van 6 mm",
+    "O": "overleving van het implantaat na 5 jaar",
+    "waarom": "I en C zijn omgewisseld: de nieuwe behandeling die je onderzoekt is de I."
+   },
+   {
+    "P": "patiënten met voldoende bot",
+    "I": "kort implantaat van 6 mm",
+    "C": "standaardimplantaat van 10 mm met botopbouw",
+    "O": "overleving van het implantaat na 5 jaar",
+    "waarom": "De vraag gaat over patiënten met weinig bot."
+   },
+   {
+    "P": "patiënten met weinig bot in de onderkaak",
+    "I": "kort implantaat van 6 mm",
+    "C": "standaardimplantaat van 10 mm met botopbouw",
+    "O": "kostprijs van het implantaat",
+    "waarom": "Geen klinisch relevante uitkomst."
+   }
+  ],
+  "sectie": "tbs1-klinisch-probleem-vertalen-pico",
+  "kop": "Een klinisch probleem vertalen in een PICO-vraag"
+ },
+ {
+  "id": "pico-10",
+  "hoofdstuk": 1,
+  "blok": "vandamme",
+  "vaardigheid": "begrijpen",
+  "casus": "Een tiener met lichte scheefstand wil weten of doorzichtige aligners haar tanden even goed rechtzetten als een vaste beugel.",
+  "vraagtype": "therapie",
+  "design": "rct",
+  "concepten": [
+   "pico"
+  ],
+  "soort": "pico",
+  "P": "tieners met lichte scheefstand",
+  "I": "doorzichtige aligners",
+  "C": "vaste beugel",
+  "O": "mate van correctie van de tandstand na de behandeling",
+  "fout": [
+   {
+    "P": "tieners met lichte scheefstand",
+    "I": "vaste beugel",
+    "C": "doorzichtige aligners",
+    "O": "mate van correctie van de tandstand na de behandeling",
+    "waarom": "I en C zijn omgewisseld: de nieuwe behandeling die je onderzoekt is de I."
+   },
+   {
+    "P": "tieners met lichte scheefstand",
+    "I": "doorzichtige aligners",
+    "C": "geen behandeling",
+    "O": "mate van correctie van de tandstand na de behandeling",
+    "waarom": "De vraag vergelijkt met een vaste beugel."
+   },
+   {
+    "P": "orthodontisten",
+    "I": "doorzichtige aligners",
+    "C": "vaste beugel",
+    "O": "mate van correctie van de tandstand na de behandeling",
+    "waarom": "De P zijn de patiënten."
+   }
+  ],
+  "sectie": "tbs1-klinisch-probleem-vertalen-pico",
+  "kop": "Een klinisch probleem vertalen in een PICO-vraag"
+ },
+ {
+  "id": "pico-11",
+  "hoofdstuk": 1,
+  "blok": "vandamme",
+  "vaardigheid": "begrijpen",
+  "casus": "Een patiënt vraagt of honing op een extractiewonde de genezing versnelt.",
+  "vraagtype": "therapie",
+  "design": "rct",
+  "concepten": [
+   "pico"
+  ],
+  "soort": "pico",
+  "P": "volwassenen na een tandextractie",
+  "I": "honing op de wonde",
+  "C": "gewone wondzorg zonder honing",
+  "O": "tijd tot volledige wondgenezing",
+  "fout": [
+   {
+    "P": "volwassenen na een tandextractie",
+    "I": "gewone wondzorg zonder honing",
+    "C": "honing op de wonde",
+    "O": "tijd tot volledige wondgenezing",
+    "waarom": "I en C zijn omgewisseld: de nieuwe behandeling die je onderzoekt is de I."
+   },
+   {
+    "P": "volwassenen na een tandextractie",
+    "I": "honing op de wonde",
+    "C": "antibiotica en chloorhexidinespoeling",
+    "O": "tijd tot volledige wondgenezing",
+    "waarom": "De C verschilt in meer dan alleen de honing."
+   },
+   {
+    "P": "volwassenen na een tandextractie",
+    "I": "honing op de wonde",
+    "C": "gewone wondzorg zonder honing",
+    "O": "zich beter voelen",
+    "waarom": "Vage uitkomst."
+   }
+  ],
+  "sectie": "tbs1-klinisch-probleem-vertalen-pico",
+  "kop": "Een klinisch probleem vertalen in een PICO-vraag"
+ },
+ {
+  "id": "pico-12",
+  "hoofdstuk": 1,
+  "blok": "vandamme",
+  "vaardigheid": "begrijpen",
+  "casus": "Bij volwassenen met gingivitis wil je weten of tweemaal daags spoelen met chloorhexidine minder bloeding bij sonderen geeft dan een placebospoeling.",
+  "vraagtype": "therapie",
+  "design": "rct",
+  "concepten": [
+   "pico"
+  ],
+  "soort": "pico",
+  "P": "volwassenen met gingivitis",
+  "I": "chloorhexidinespoeling tweemaal daags",
+  "C": "placebospoeling",
+  "O": "bloeding bij sonderen na 4 weken",
+  "fout": [
+   {
+    "P": "volwassenen met gingivitis",
+    "I": "placebospoeling",
+    "C": "chloorhexidinespoeling tweemaal daags",
+    "O": "bloeding bij sonderen na 4 weken",
+    "waarom": "I en C zijn omgewisseld: de nieuwe behandeling die je onderzoekt is de I."
+   },
+   {
+    "P": "volwassenen met gingivitis",
+    "I": "chloorhexidinespoeling tweemaal daags",
+    "C": "geen tandenpoetsen",
+    "O": "bloeding bij sonderen na 4 weken",
+    "waarom": "Dan verschilt ook het poetsen; vergelijk enkel de spoeling."
+   },
+   {
+    "P": "volwassenen met gingivitis",
+    "I": "chloorhexidinespoeling tweemaal daags",
+    "C": "placebospoeling",
+    "O": "verkleuring van de tong",
+    "waarom": "Een bijwerking is niet de uitkomst van de vraag (bloeding)."
+   }
+  ],
+  "sectie": "tbs1-klinisch-probleem-vertalen-pico",
+  "kop": "Een klinisch probleem vertalen in een PICO-vraag"
+ },
+ {
+  "id": "pico-13",
+  "hoofdstuk": 1,
+  "blok": "vandamme",
+  "vaardigheid": "begrijpen",
+  "casus": "Patiënten met een vaste beugel krijgen vaak witte vlekken. Helpt een dagelijkse fluoridemondspoeling?",
+  "vraagtype": "therapie",
+  "design": "rct",
+  "concepten": [
+   "pico"
+  ],
+  "soort": "pico",
+  "P": "patiënten met een vaste beugel",
+  "I": "dagelijkse fluoridemondspoeling",
+  "C": "placebospoeling",
+  "O": "aantal nieuwe witte vlekken bij het verwijderen van de beugel",
+  "fout": [
+   {
+    "P": "patiënten met een vaste beugel",
+    "I": "dagelijkse fluoridemondspoeling",
+    "C": "patiënten zonder beugel",
+    "O": "aantal nieuwe witte vlekken bij het verwijderen van de beugel",
+    "waarom": "De C moet een vergelijkingsbehandeling bij dezelfde populatie zijn."
+   },
+   {
+    "P": "patiënten met een vaste beugel",
+    "I": "placebospoeling",
+    "C": "dagelijkse fluoridemondspoeling",
+    "O": "aantal nieuwe witte vlekken bij het verwijderen van de beugel",
+    "waarom": "I en C zijn omgewisseld: de nieuwe behandeling die je onderzoekt is de I."
+   },
+   {
+    "P": "patiënten met een vaste beugel",
+    "I": "dagelijkse fluoridemondspoeling",
+    "C": "placebospoeling",
+    "O": "mooiere tanden",
+    "waarom": "Vage uitkomst."
+   }
+  ],
+  "sectie": "tbs1-klinisch-probleem-vertalen-pico",
+  "kop": "Een klinisch probleem vertalen in een PICO-vraag"
+ },
+ {
+  "id": "pico-14",
+  "hoofdstuk": 1,
+  "blok": "vandamme",
+  "vaardigheid": "begrijpen",
+  "casus": "Zorgverleners in een woonzorgcentrum vragen of een elektrische tandenborstel bij bewoners minder plaque geeft dan een manuele.",
+  "vraagtype": "therapie",
+  "design": "rct",
+  "concepten": [
+   "pico"
+  ],
+  "soort": "pico",
+  "P": "bewoners van een woonzorgcentrum",
+  "I": "elektrische tandenborstel",
+  "C": "manuele tandenborstel",
+  "O": "plaque-index na 3 maanden",
+  "fout": [
+   {
+    "P": "zorgverleners in het woonzorgcentrum",
+    "I": "elektrische tandenborstel",
+    "C": "manuele tandenborstel",
+    "O": "plaque-index na 3 maanden",
+    "waarom": "De P zijn de bewoners wiens tanden gepoetst worden."
+   },
+   {
+    "P": "bewoners van een woonzorgcentrum",
+    "I": "manuele tandenborstel",
+    "C": "elektrische tandenborstel",
+    "O": "plaque-index na 3 maanden",
+    "waarom": "I en C zijn omgewisseld: de nieuwe behandeling die je onderzoekt is de I."
+   },
+   {
+    "P": "bewoners van een woonzorgcentrum",
+    "I": "elektrische tandenborstel",
+    "C": "manuele tandenborstel en mondspoeling",
+    "O": "plaque-index na 3 maanden",
+    "waarom": "De C voegt een tweede verschil toe (mondspoeling)."
+   }
+  ],
+  "sectie": "tbs1-klinisch-probleem-vertalen-pico",
+  "kop": "Een klinisch probleem vertalen in een PICO-vraag"
+ },
+ {
+  "id": "pico-15",
+  "hoofdstuk": 1,
+  "blok": "vandamme",
+  "vaardigheid": "begrijpen",
+  "casus": "Een patiënt met een tand met perfecte wortelkanaalvulling, maar een opklaring rond de apex, wordt verwezen voor een apexbehandeling. Hij vraagt hoeveel kans er is dat de tand op lange termijn behouden blijft.",
+  "vraagtype": "prognose",
+  "design": "cohort",
+  "concepten": [
+   "pico",
+   "domeinen"
+  ],
+  "soort": "pico",
+  "P": "patiënt met een endodontisch goed behandeld element met ontstekingssymptomen",
+  "I": "apexbehandeling",
+  "C": "geen vergelijking",
+  "O": "overleving van het element",
+  "fout": [
+   {
+    "P": "patiënt met een endodontisch goed behandeld element met ontstekingssymptomen",
+    "I": "apexbehandeling",
+    "C": "nieuwe wortelkanaalbehandeling",
+    "O": "overleving van het element",
+    "waarom": "Een tweede behandeling als C maakt er een therapievraag van."
+   },
+   {
+    "P": "patiënt met een endodontisch goed behandeld element met ontstekingssymptomen",
+    "I": "apexbehandeling",
+    "C": "geen vergelijking",
+    "O": "pijn tijdens de ingreep",
+    "waarom": "De patiënt vraagt naar het behoud van de tand."
+   },
+   {
+    "P": "kaakchirurgen die apexbehandelingen doen",
+    "I": "apexbehandeling",
+    "C": "geen vergelijking",
+    "O": "overleving van het element",
+    "waarom": "De P is de patiënt."
+   }
+  ],
+  "sectie": "tbs1-vier-domeinen-problemen",
+  "kop": "Vier domeinen van problemen"
+ },
+ {
+  "id": "pico-16",
+  "hoofdstuk": 1,
+  "blok": "vandamme",
+  "vaardigheid": "begrijpen",
+  "casus": "Een zware roker krijgt een implantaat en vraagt hoeveel kans er is dat het na tien jaar nog in functie is.",
+  "vraagtype": "prognose",
+  "design": "cohort",
+  "concepten": [
+   "pico",
+   "domeinen"
+  ],
+  "soort": "pico",
+  "P": "zware rokers die een implantaat krijgen",
+  "I": "implantaatplaatsing",
+  "C": "geen vergelijking",
+  "O": "implantaat na 10 jaar nog in functie",
+  "fout": [
+   {
+    "P": "zware rokers die een implantaat krijgen",
+    "I": "implantaatplaatsing",
+    "C": "geen vergelijking",
+    "O": "aantal sigaretten per dag",
+    "waarom": "Het rookgedrag hoort bij de P; de uitkomst is of het implantaat overleeft."
+   },
+   {
+    "P": "zware rokers die een implantaat krijgen",
+    "I": "implantaat met botopbouw",
+    "C": "implantaat zonder botopbouw",
+    "O": "implantaat na 10 jaar nog in functie",
+    "waarom": "Twee behandelingen vergelijken maakt er een therapievraag van."
+   },
+   {
+    "P": "alle volwassenen",
+    "I": "implantaatplaatsing",
+    "C": "geen vergelijking",
+    "O": "implantaat na 10 jaar nog in functie",
+    "waarom": "Te brede P: de vraag gaat over zware rokers."
+   }
+  ],
+  "sectie": "tbs1-vier-domeinen-problemen",
+  "kop": "Vier domeinen van problemen"
+ },
+ {
+  "id": "pico-17",
+  "hoofdstuk": 1,
+  "blok": "vandamme",
+  "vaardigheid": "begrijpen",
+  "casus": "Een tiener heeft net haar vaste beugel laten verwijderen. Haar moeder vraagt hoe groot de kans is dat de tanden binnen vijf jaar opnieuw scheef gaan staan.",
+  "vraagtype": "prognose",
+  "design": "cohort",
+  "concepten": [
+   "pico",
+   "domeinen"
+  ],
+  "soort": "pico",
+  "P": "adolescenten na een orthodontische behandeling met vaste beugel",
+  "I": "afgeronde behandeling met vaste beugel",
+  "C": "geen vergelijking",
+  "O": "recidief van de scheefstand na 5 jaar",
+  "fout": [
+   {
+    "P": "adolescenten na een orthodontische behandeling met vaste beugel",
+    "I": "vaste retentiedraad",
+    "C": "uitneembare retentieplaat",
+    "O": "recidief van de scheefstand na 5 jaar",
+    "waarom": "Twee retentiemethodes vergelijken is een therapievraag."
+   },
+   {
+    "P": "adolescenten na een orthodontische behandeling met vaste beugel",
+    "I": "afgeronde behandeling met vaste beugel",
+    "C": "geen vergelijking",
+    "O": "tevredenheid met de beugel",
+    "waarom": "De vraag gaat over recidief."
+   },
+   {
+    "P": "orthodontisten",
+    "I": "afgeronde behandeling met vaste beugel",
+    "C": "geen vergelijking",
+    "O": "recidief van de scheefstand na 5 jaar",
+    "waarom": "De P zijn de patiënten."
+   }
+  ],
+  "sectie": "tbs1-vier-domeinen-problemen",
+  "kop": "Vier domeinen van problemen"
+ },
+ {
+  "id": "pico-18",
+  "hoofdstuk": 1,
+  "blok": "vandamme",
+  "vaardigheid": "begrijpen",
+  "casus": "Bij een kind ziet de tandarts een beginnende glazuurlaesie (witte vlek) op een melkmolaar. De ouders vragen hoe vaak zo'n laesie binnen twee jaar tot een gaatje evolueert.",
+  "vraagtype": "prognose",
+  "design": "cohort",
+  "concepten": [
+   "pico",
+   "domeinen"
+  ],
+  "soort": "pico",
+  "P": "kinderen met een beginnende glazuurlaesie op een melkmolaar",
+  "I": "beginnende glazuurlaesie",
+  "C": "geen vergelijking",
+  "O": "evolutie naar een caviteit binnen 2 jaar",
+  "fout": [
+   {
+    "P": "kinderen met een beginnende glazuurlaesie op een melkmolaar",
+    "I": "fluoridevernis",
+    "C": "geen fluoridevernis",
+    "O": "evolutie naar een caviteit binnen 2 jaar",
+    "waarom": "Een behandeling vergelijken maakt er een therapievraag van."
+   },
+   {
+    "P": "kinderen met een beginnende glazuurlaesie op een melkmolaar",
+    "I": "beginnende glazuurlaesie",
+    "C": "geen vergelijking",
+    "O": "kleur van de vlek",
+    "waarom": "De vraag gaat over evolutie naar een gaatje."
+   },
+   {
+    "P": "alle kinderen",
+    "I": "beginnende glazuurlaesie",
+    "C": "geen vergelijking",
+    "O": "evolutie naar een caviteit binnen 2 jaar",
+    "waarom": "Te brede P."
+   }
+  ],
+  "sectie": "tbs1-vier-domeinen-problemen",
+  "kop": "Vier domeinen van problemen"
+ },
+ {
+  "id": "pico-19",
+  "hoofdstuk": 1,
+  "blok": "vandamme",
+  "vaardigheid": "begrijpen",
+  "casus": "Een patiënt met behandelde parodontitis vraagt hoeveel tanden hij de komende tien jaar nog zal verliezen als hij trouw op onderhoudsbehandeling komt.",
+  "vraagtype": "prognose",
+  "design": "cohort",
+  "concepten": [
+   "pico",
+   "domeinen"
+  ],
+  "soort": "pico",
+  "P": "patiënten met behandelde parodontitis in onderhoudsbehandeling",
+  "I": "parodontale onderhoudsbehandeling",
+  "C": "geen vergelijking",
+  "O": "aantal verloren tanden na 10 jaar",
+  "fout": [
+   {
+    "P": "patiënten met behandelde parodontitis in onderhoudsbehandeling",
+    "I": "parodontale onderhoudsbehandeling",
+    "C": "geen vergelijking",
+    "O": "bloeding bij het poetsen vandaag",
+    "waarom": "De vraag gaat over tandverlies op lange termijn."
+   },
+   {
+    "P": "patiënten met behandelde parodontitis in onderhoudsbehandeling",
+    "I": "onderhoud om de 3 maanden",
+    "C": "onderhoud om de 6 maanden",
+    "O": "aantal verloren tanden na 10 jaar",
+    "waarom": "Twee schema's vergelijken is een therapievraag."
+   },
+   {
+    "P": "mondhygiënisten",
+    "I": "parodontale onderhoudsbehandeling",
+    "C": "geen vergelijking",
+    "O": "aantal verloren tanden na 10 jaar",
+    "waarom": "De P zijn de patiënten."
+   }
+  ],
+  "sectie": "tbs1-vier-domeinen-problemen",
+  "kop": "Vier domeinen van problemen"
+ },
+ {
+  "id": "pico-20",
+  "hoofdstuk": 1,
+  "blok": "vandamme",
+  "vaardigheid": "begrijpen",
+  "casus": "Af en toe breekt een knobbel af van een molaar met een oude amalgaamvulling. Collega's denken dat het typisch is voor tandenknarsers.",
+  "vraagtype": "etiologie",
+  "design": "case-control",
+  "concepten": [
+   "pico",
+   "domeinen"
+  ],
+  "soort": "pico",
+  "P": "patiënt met een amalgaamrestauratie in een molaar",
+  "I": "knarsen",
+  "C": "niet knarsen",
+  "O": "tandknobbelbreuk",
+  "fout": [
+   {
+    "P": "patiënt met een amalgaamrestauratie in een molaar",
+    "I": "tandknobbelbreuk",
+    "C": "geen knobbelbreuk",
+    "O": "knarsen",
+    "waarom": "Oorzaak en gevolg zijn omgewisseld."
+   },
+   {
+    "P": "patiënt met een amalgaamrestauratie in een molaar",
+    "I": "niet knarsen",
+    "C": "knarsen",
+    "O": "tandknobbelbreuk",
+    "waarom": "I en C omgewisseld: de I/E is de aanwezigheid van de risicofactor."
+   },
+   {
+    "P": "tandenknarsers",
+    "I": "amalgaamvulling",
+    "C": "composietvulling",
+    "O": "tandknobbelbreuk",
+    "waarom": "Dat is een vraag over vulmateriaal, niet over knarsen."
+   }
+  ],
+  "sectie": "tbs1-vier-domeinen-problemen",
+  "kop": "Vier domeinen van problemen"
+ },
+ {
+  "id": "pico-21",
+  "hoofdstuk": 1,
+  "blok": "vandamme",
+  "vaardigheid": "begrijpen",
+  "casus": "Je vraagt je af of roken parodontitis veroorzaakt bij volwassenen.",
+  "vraagtype": "etiologie",
+  "design": "case-control",
+  "concepten": [
+   "pico",
+   "domeinen"
+  ],
+  "soort": "pico",
+  "P": "volwassenen",
+  "I": "roken",
+  "C": "niet roken",
+  "O": "optreden van parodontitis",
+  "fout": [
+   {
+    "P": "volwassenen",
+    "I": "parodontitis",
+    "C": "geen parodontitis",
+    "O": "roken",
+    "waarom": "Oorzaak en gevolg zijn omgewisseld."
+   },
+   {
+    "P": "volwassenen",
+    "I": "rookstopbegeleiding",
+    "C": "geen begeleiding",
+    "O": "optreden van parodontitis",
+    "waarom": "Dat is een behandelvraag, geen oorzaakvraag."
+   },
+   {
+    "P": "volwassenen",
+    "I": "roken",
+    "C": "niet roken",
+    "O": "slechte adem",
+    "waarom": "De aandoening in de vraag is parodontitis."
+   }
+  ],
+  "sectie": "tbs1-vier-domeinen-problemen",
+  "kop": "Vier domeinen van problemen"
+ },
+ {
+  "id": "pico-22",
+  "hoofdstuk": 1,
+  "blok": "vandamme",
+  "vaardigheid": "begrijpen",
+  "casus": "Een sportarts vraagt of het dagelijks drinken van sportdranken tandheelkundige erosie veroorzaakt bij jonge atleten.",
+  "vraagtype": "etiologie",
+  "design": "case-control",
+  "concepten": [
+   "pico",
+   "domeinen"
+  ],
+  "soort": "pico",
+  "P": "jonge atleten",
+  "I": "dagelijks sportdranken drinken",
+  "C": "geen sportdranken drinken",
+  "O": "optreden van tandheelkundige erosie",
+  "fout": [
+   {
+    "P": "jonge atleten",
+    "I": "dagelijks sportdranken drinken",
+    "C": "dagelijks water en sportdranken drinken",
+    "O": "optreden van tandheelkundige erosie",
+    "waarom": "De C moet de afwezigheid van de blootstelling zijn."
+   },
+   {
+    "P": "jonge atleten",
+    "I": "tandheelkundige erosie",
+    "C": "geen erosie",
+    "O": "dagelijks sportdranken drinken",
+    "waarom": "Oorzaak en gevolg zijn omgewisseld."
+   },
+   {
+    "P": "jonge atleten",
+    "I": "dagelijks sportdranken drinken",
+    "C": "geen sportdranken drinken",
+    "O": "betere sportprestatie",
+    "waarom": "De vraag gaat over erosie."
+   }
+  ],
+  "sectie": "tbs1-vier-domeinen-problemen",
+  "kop": "Vier domeinen van problemen"
+ },
+ {
+  "id": "pico-23",
+  "hoofdstuk": 1,
+  "blok": "vandamme",
+  "vaardigheid": "begrijpen",
+  "casus": "Een kinderarts vraagt of kinderen die 's nachts met een zuigfles met suikerhoudende drank slapen vaker vroege kindercariës krijgen.",
+  "vraagtype": "etiologie",
+  "design": "case-control",
+  "concepten": [
+   "pico",
+   "domeinen"
+  ],
+  "soort": "pico",
+  "P": "peuters",
+  "I": "'s nachts zuigfles met suikerhoudende drank",
+  "C": "geen nachtelijke zuigfles met suikerhoudende drank",
+  "O": "optreden van vroege kindercariës",
+  "fout": [
+   {
+    "P": "peuters",
+    "I": "geen nachtelijke zuigfles met suikerhoudende drank",
+    "C": "'s nachts zuigfles met suikerhoudende drank",
+    "O": "optreden van vroege kindercariës",
+    "waarom": "I en C omgewisseld: de I/E is de aanwezigheid van het risico."
+   },
+   {
+    "P": "peuters",
+    "I": "'s nachts zuigfles met suikerhoudende drank",
+    "C": "geen nachtelijke zuigfles met suikerhoudende drank",
+    "O": "slaapkwaliteit",
+    "waarom": "De vraag gaat over cariës."
+   },
+   {
+    "P": "tandartsen",
+    "I": "'s nachts zuigfles met suikerhoudende drank",
+    "C": "geen nachtelijke zuigfles met suikerhoudende drank",
+    "O": "optreden van vroege kindercariës",
+    "waarom": "De P zijn de kinderen."
+   }
+  ],
+  "sectie": "tbs1-vier-domeinen-problemen",
+  "kop": "Vier domeinen van problemen"
+ },
+ {
+  "id": "pico-24",
+  "hoofdstuk": 1,
+  "blok": "vandamme",
+  "vaardigheid": "begrijpen",
+  "casus": "Je vraagt je af of mensen met een droge mond (xerostomie) vaker wortelcariës krijgen.",
+  "vraagtype": "etiologie",
+  "design": "case-control",
+  "concepten": [
+   "pico",
+   "domeinen"
+  ],
+  "teControleren": true,
+  "twijfel": "De P 'ouderen' is zelf gekozen; de casus noemt geen leeftijd.",
+  "soort": "pico",
+  "P": "ouderen",
+  "I": "xerostomie",
+  "C": "geen xerostomie",
+  "O": "optreden van wortelcariës",
+  "fout": [
+   {
+    "P": "ouderen",
+    "I": "speekselvervanger",
+    "C": "geen speekselvervanger",
+    "O": "optreden van wortelcariës",
+    "waarom": "Dat is een behandelvraag."
+   },
+   {
+    "P": "ouderen",
+    "I": "xerostomie",
+    "C": "geen xerostomie",
+    "O": "droog gevoel in de mond",
+    "waarom": "Het droge gevoel is de blootstelling, niet de uitkomst."
+   },
+   {
+    "P": "ouderen",
+    "I": "wortelcariës",
+    "C": "geen wortelcariës",
+    "O": "xerostomie",
+    "waarom": "Oorzaak en gevolg zijn omgewisseld."
+   }
+  ],
+  "sectie": "tbs1-vier-domeinen-problemen",
+  "kop": "Vier domeinen van problemen"
+ },
+ {
+  "id": "pico-25",
+  "hoofdstuk": 1,
+  "blok": "vandamme",
+  "vaardigheid": "begrijpen",
+  "casus": "Je ziet reclame voor DIAGNOdent om interdentale cariës op te sporen en overweegt het toestel te kopen.",
+  "vraagtype": "diagnose",
+  "design": "cross-sectioneel",
+  "concepten": [
+   "pico",
+   "domeinen"
+  ],
+  "soort": "pico",
+  "P": "correct diagnosticeren van interdentale (approximale) cariës",
+  "I": "DIAGNOdent",
+  "C": "röntgenfoto",
+  "O": "sensitiviteit en specificiteit van de beoordeling",
+  "fout": [
+   {
+    "P": "correct diagnosticeren van interdentale (approximale) cariës",
+    "I": "röntgenfoto",
+    "C": "DIAGNOdent",
+    "O": "sensitiviteit en specificiteit van de beoordeling",
+    "waarom": "I en C omgewisseld: DIAGNOdent is het nieuwe diagnosticum."
+   },
+   {
+    "P": "correct diagnosticeren van interdentale (approximale) cariës",
+    "I": "DIAGNOdent",
+    "C": "geen onderzoek",
+    "O": "sensitiviteit en specificiteit van de beoordeling",
+    "waarom": "Bij diagnose vergelijk je met het oude diagnosticum of de gouden standaard."
+   },
+   {
+    "P": "correct diagnosticeren van interdentale (approximale) cariës",
+    "I": "DIAGNOdent",
+    "C": "röntgenfoto",
+    "O": "aantal vullingen na een jaar",
+    "waarom": "De O moet over het herkennen van ziekte gaan."
+   }
+  ],
+  "sectie": "tbs1-vier-domeinen-problemen",
+  "kop": "Vier domeinen van problemen"
+ },
+ {
+  "id": "pico-26",
+  "hoofdstuk": 1,
+  "blok": "vandamme",
+  "vaardigheid": "begrijpen",
+  "casus": "Een collega gebruikt een intra-orale camera met transilluminatie in plaats van bitewings om approximale cariës op te sporen. Is dat even accuraat?",
+  "vraagtype": "diagnose",
+  "design": "cross-sectioneel",
+  "concepten": [
+   "pico",
+   "domeinen"
+  ],
+  "soort": "pico",
+  "P": "patiënten bij wie approximale cariës opgespoord moet worden",
+  "I": "transilluminatiecamera",
+  "C": "bitewing-röntgenfoto",
+  "O": "sensitiviteit en specificiteit voor approximale cariës",
+  "fout": [
+   {
+    "P": "patiënten bij wie approximale cariës opgespoord moet worden",
+    "I": "bitewing-röntgenfoto",
+    "C": "transilluminatiecamera",
+    "O": "sensitiviteit en specificiteit voor approximale cariës",
+    "waarom": "I en C omgewisseld."
+   },
+   {
+    "P": "patiënten bij wie approximale cariës opgespoord moet worden",
+    "I": "transilluminatiecamera",
+    "C": "bitewing-röntgenfoto",
+    "O": "stralingsdosis",
+    "waarom": "De vraag gaat over accuraatheid."
+   },
+   {
+    "P": "patiënten bij wie approximale cariës opgespoord moet worden",
+    "I": "transilluminatiecamera",
+    "C": "fluoridevernis",
+    "O": "sensitiviteit en specificiteit voor approximale cariës",
+    "waarom": "Een behandeling is geen vergelijkingstest."
+   }
+  ],
+  "sectie": "tbs1-vier-domeinen-problemen",
+  "kop": "Vier domeinen van problemen"
+ },
+ {
+  "id": "pirt-01",
+  "hoofdstuk": 12,
+  "blok": "verbakel",
+  "vaardigheid": "begrijpen",
+  "casus": "Rob (33), sportief, heeft pijn op de borst die erger wordt bij inspanning. Geeft een inspannings-ecg nuttige informatie?",
+  "vraagtype": "diagnose",
+  "design": "diagnostisch",
+  "concepten": [
+   "pirt"
+  ],
+  "soort": "pirt",
+  "P": "(jonge) man met pijn op de borst bij inspanning",
+  "I": "inspannings-ecg",
+  "R": "coronarografie",
+  "T": "coronair lijden (ischemie)",
+  "fout": [
+   {
+    "P": "(jonge) man met pijn op de borst bij inspanning",
+    "I": "coronarografie",
+    "R": "inspannings-ecg",
+    "T": "coronair lijden (ischemie)",
+    "waarom": "I en R omgewisseld: de indextest is de test waarvan je de accuraatheid wil kennen."
+   },
+   {
+    "P": "(jonge) man met pijn op de borst bij inspanning",
+    "I": "inspannings-ecg",
+    "R": "coronair lijden (ischemie)",
+    "T": "coronarografie",
+    "waarom": "R en T omgewisseld: T is de aandoening, R de ideale test."
+   },
+   {
+    "P": "gezonde studenten zonder klachten",
+    "I": "inspannings-ecg",
+    "R": "coronarografie",
+    "T": "coronair lijden (ischemie)",
+    "waarom": "De P moet lijken op Rob: mensen met pijn op de borst bij inspanning."
+   }
+  ],
+  "sectie": "tbs12-pirt-pico-diagnostische-studie",
+  "kop": "PIRT: de PICO van een diagnostische studie"
+ },
+ {
+  "id": "pirt-02",
+  "hoofdstuk": 12,
+  "blok": "verbakel",
+  "vaardigheid": "begrijpen",
+  "casus": "Een studie onderzocht of pijn bij het rijden over een verkeersdrempel helpt om appendicitis vast te stellen bij 101 patiënten (17–76 jaar) die met mogelijke appendicitis naar de chirurg verwezen werden. De diagnose werd histologisch bevestigd.",
+  "vraagtype": "diagnose",
+  "design": "diagnostisch",
+  "concepten": [
+   "pirt"
+  ],
+  "oudId": "2425-vb02",
+  "soort": "pirt",
+  "P": "patiënten van 17 tot 76 jaar verwezen met mogelijke appendicitis",
+  "I": "pijn bij het rijden over een verkeersdrempel",
+  "R": "histologische diagnose",
+  "T": "appendicitis",
+  "fout": [
+   {
+    "P": "patiënten van 17 tot 76 jaar verwezen met mogelijke appendicitis",
+    "I": "histologische diagnose",
+    "R": "pijn bij het rijden over een verkeersdrempel",
+    "T": "appendicitis",
+    "waarom": "I en R omgewisseld."
+   },
+   {
+    "P": "chauffeurs die over verkeersdrempels rijden",
+    "I": "pijn bij het rijden over een verkeersdrempel",
+    "R": "histologische diagnose",
+    "T": "appendicitis",
+    "waarom": "De P zijn de verwezen patiënten met mogelijke appendicitis."
+   },
+   {
+    "P": "patiënten van 17 tot 76 jaar verwezen met mogelijke appendicitis",
+    "I": "pijn bij het rijden over een verkeersdrempel",
+    "R": "appendicitis",
+    "T": "histologische diagnose",
+    "waarom": "R en T omgewisseld."
+   }
+  ],
+  "sectie": "tbs12-pirt-pico-diagnostische-studie",
+  "kop": "PIRT: de PICO van een diagnostische studie"
+ },
+ {
+  "id": "pirt-03",
+  "hoofdstuk": 12,
+  "blok": "verbakel",
+  "vaardigheid": "begrijpen",
+  "casus": "Je wil weten hoe goed DIAGNOdent (laserfluorescentie) approximale cariës opspoort bij volwassenen, vergeleken met de beste beschikbare referentie: het histologisch onderzoek is niet mogelijk, dus je gebruikt de visuele inspectie na het openen van de laesie.",
+  "vraagtype": "diagnose",
+  "design": "diagnostisch",
+  "concepten": [
+   "pirt"
+  ],
+  "teControleren": true,
+  "twijfel": "De keuze van de referentiestandaard (openen van de laesie) is zelf bedacht en niet uit de samenvatting.",
+  "soort": "pirt",
+  "P": "volwassenen met verdenking van approximale cariës",
+  "I": "DIAGNOdent",
+  "R": "visuele inspectie na het openen van de laesie",
+  "T": "approximale cariës",
+  "fout": [
+   {
+    "P": "volwassenen met verdenking van approximale cariës",
+    "I": "visuele inspectie na het openen van de laesie",
+    "R": "DIAGNOdent",
+    "T": "approximale cariës",
+    "waarom": "I en R omgewisseld."
+   },
+   {
+    "P": "volwassenen met verdenking van approximale cariës",
+    "I": "DIAGNOdent",
+    "R": "approximale cariës",
+    "T": "visuele inspectie na het openen van de laesie",
+    "waarom": "R en T omgewisseld."
+   },
+   {
+    "P": "volwassenen met verdenking van approximale cariës",
+    "I": "DIAGNOdent",
+    "R": "visuele inspectie na het openen van de laesie",
+    "T": "sensitiviteit van DIAGNOdent",
+    "waarom": "Sensitiviteit is een maat van de test, geen aandoening (T)."
+   }
+  ],
+  "sectie": "tbs12-pirt-pico-diagnostische-studie",
+  "kop": "PIRT: de PICO van een diagnostische studie"
+ },
+ {
+  "id": "pirt-04",
+  "hoofdstuk": 12,
+  "blok": "verbakel",
+  "vaardigheid": "begrijpen",
+  "casus": "Een tandarts wil weten hoe accuraat bitewing-röntgenfoto's approximale cariës opsporen bij tieners, vergeleken met micro-CT van geëxtraheerde premolaren (orthodontische extracties).",
+  "vraagtype": "diagnose",
+  "design": "diagnostisch",
+  "concepten": [
+   "pirt"
+  ],
+  "soort": "pirt",
+  "P": "tieners met premolaren die om orthodontische redenen geëxtraheerd worden",
+  "I": "bitewing-röntgenfoto",
+  "R": "micro-CT van de geëxtraheerde premolaar",
+  "T": "approximale cariës",
+  "fout": [
+   {
+    "P": "tieners met premolaren die om orthodontische redenen geëxtraheerd worden",
+    "I": "micro-CT van de geëxtraheerde premolaar",
+    "R": "bitewing-röntgenfoto",
+    "T": "approximale cariës",
+    "waarom": "I en R omgewisseld."
+   },
+   {
+    "P": "tieners met premolaren die om orthodontische redenen geëxtraheerd worden",
+    "I": "bitewing-röntgenfoto",
+    "R": "micro-CT van de geëxtraheerde premolaar",
+    "T": "orthodontische extractie",
+    "waarom": "De extractie is geen aandoening; T is approximale cariës."
+   },
+   {
+    "P": "orthodontisten",
+    "I": "bitewing-röntgenfoto",
+    "R": "micro-CT van de geëxtraheerde premolaar",
+    "T": "approximale cariës",
+    "waarom": "De P zijn de patiënten."
+   }
+  ],
+  "sectie": "tbs12-pirt-pico-diagnostische-studie",
+  "kop": "PIRT: de PICO van een diagnostische studie"
+ },
+ {
+  "id": "pirt-05",
+  "hoofdstuk": 12,
+  "blok": "verbakel",
+  "vaardigheid": "begrijpen",
+  "casus": "Bij patiënten met verdenking van een verticale wortelfractuur wil je weten hoe goed een CBCT-scan de fractuur aantoont, vergeleken met directe inspectie tijdens chirurgie.",
+  "vraagtype": "diagnose",
+  "design": "diagnostisch",
+  "concepten": [
+   "pirt"
+  ],
+  "soort": "pirt",
+  "P": "patiënten met verdenking van een verticale wortelfractuur",
+  "I": "CBCT-scan",
+  "R": "directe inspectie tijdens chirurgie",
+  "T": "verticale wortelfractuur",
+  "fout": [
+   {
+    "P": "patiënten met verdenking van een verticale wortelfractuur",
+    "I": "directe inspectie tijdens chirurgie",
+    "R": "CBCT-scan",
+    "T": "verticale wortelfractuur",
+    "waarom": "I en R omgewisseld."
+   },
+   {
+    "P": "patiënten met verdenking van een verticale wortelfractuur",
+    "I": "CBCT-scan",
+    "R": "verticale wortelfractuur",
+    "T": "directe inspectie tijdens chirurgie",
+    "waarom": "R en T omgewisseld."
+   },
+   {
+    "P": "patiënten zonder klachten",
+    "I": "CBCT-scan",
+    "R": "directe inspectie tijdens chirurgie",
+    "T": "verticale wortelfractuur",
+    "waarom": "De P moet de verdachte patiënten (grijze zone) bevatten."
+   }
+  ],
+  "sectie": "tbs12-pirt-pico-diagnostische-studie",
+  "kop": "PIRT: de PICO van een diagnostische studie"
+ },
+ {
+  "id": "pirt-06",
+  "hoofdstuk": 12,
+  "blok": "verbakel",
+  "vaardigheid": "begrijpen",
+  "casus": "Je wil weten hoe goed parodontale sondering (pocketdiepte ≥ 4 mm) parodontitis opspoort bij volwassenen in de algemene praktijk, vergeleken met een volledig parodontaal onderzoek met röntgenfoto's door een parodontoloog.",
+  "vraagtype": "diagnose",
+  "design": "diagnostisch",
+  "concepten": [
+   "pirt"
+  ],
+  "teControleren": true,
+  "twijfel": "De referentiestandaard voor parodontitis is zelf gekozen; de samenvatting geeft geen tandheelkundige referentiestandaard voor parodontitis.",
+  "soort": "pirt",
+  "P": "volwassenen in de algemene tandartspraktijk",
+  "I": "parodontale sondering (pocketdiepte ≥ 4 mm)",
+  "R": "volledig parodontaal onderzoek met röntgenfoto's door een parodontoloog",
+  "T": "parodontitis",
+  "fout": [
+   {
+    "P": "volwassenen in de algemene tandartspraktijk",
+    "I": "volledig parodontaal onderzoek met röntgenfoto's door een parodontoloog",
+    "R": "parodontale sondering (pocketdiepte ≥ 4 mm)",
+    "T": "parodontitis",
+    "waarom": "I en R omgewisseld."
+   },
+   {
+    "P": "volwassenen in de algemene tandartspraktijk",
+    "I": "parodontale sondering (pocketdiepte ≥ 4 mm)",
+    "R": "volledig parodontaal onderzoek met röntgenfoto's door een parodontoloog",
+    "T": "pocketdiepte",
+    "waarom": "De pocketdiepte is de testuitslag, niet de aandoening."
+   },
+   {
+    "P": "parodontologen",
+    "I": "parodontale sondering (pocketdiepte ≥ 4 mm)",
+    "R": "volledig parodontaal onderzoek met röntgenfoto's door een parodontoloog",
+    "T": "parodontitis",
+    "waarom": "De P zijn de patiënten."
+   }
+  ],
+  "sectie": "tbs12-pirt-pico-diagnostische-studie",
+  "kop": "PIRT: de PICO van een diagnostische studie"
+ },
+ {
+  "id": "pirt-07",
+  "hoofdstuk": 12,
+  "blok": "verbakel",
+  "vaardigheid": "begrijpen",
+  "casus": "Een nieuwe speekseltest zou een verhoogd cariësrisico aantonen bij kinderen. Je vergelijkt met een klinisch-radiografisch onderzoek van alle tanden na twee jaar (wie nieuwe cariës ontwikkelde).",
+  "vraagtype": "diagnose",
+  "design": "diagnostisch",
+  "concepten": [
+   "pirt"
+  ],
+  "teControleren": true,
+  "twijfel": "Opvolging als referentiestandaard bij een risicotest is een randgeval; de samenvatting noemt opvolging wel als mogelijke referentie (appendicitis).",
+  "soort": "pirt",
+  "P": "kinderen die op controle komen bij de tandarts",
+  "I": "speekseltest",
+  "R": "klinisch-radiografisch onderzoek na 2 jaar",
+  "T": "verhoogd cariësrisico",
+  "fout": [
+   {
+    "P": "kinderen die op controle komen bij de tandarts",
+    "I": "klinisch-radiografisch onderzoek na 2 jaar",
+    "R": "speekseltest",
+    "T": "verhoogd cariësrisico",
+    "waarom": "I en R omgewisseld."
+   },
+   {
+    "P": "kinderen met veel cariës",
+    "I": "speekseltest",
+    "R": "klinisch-radiografisch onderzoek na 2 jaar",
+    "T": "verhoogd cariësrisico",
+    "waarom": "Alleen zieke kinderen opnemen geeft spectrumbias; neem het volledige spectrum."
+   },
+   {
+    "P": "kinderen die op controle komen bij de tandarts",
+    "I": "speekseltest",
+    "R": "verhoogd cariësrisico",
+    "T": "klinisch-radiografisch onderzoek na 2 jaar",
+    "waarom": "R en T omgewisseld."
+   }
+  ],
+  "sectie": "tbs12-pirt-pico-diagnostische-studie",
+  "kop": "PIRT: de PICO van een diagnostische studie"
+ },
+ {
+  "id": "pirt-08",
+  "hoofdstuk": 12,
+  "blok": "verbakel",
+  "vaardigheid": "begrijpen",
+  "casus": "Bij patiënten met een implantaat en ontstoken tandvlees wil je weten hoe goed bloeding bij sonderen rond het implantaat peri-implantitis aantoont, vergeleken met röntgenologisch botverlies rond het implantaat.",
+  "vraagtype": "diagnose",
+  "design": "diagnostisch",
+  "concepten": [
+   "pirt"
+  ],
+  "teControleren": true,
+  "twijfel": "Röntgenologisch botverlies als referentiestandaard voor peri-implantitis is niet uit de samenvatting; in werkelijkheid hoort het bij de definitie (risico op incorporation bias).",
+  "soort": "pirt",
+  "P": "patiënten met een implantaat en ontstoken tandvlees",
+  "I": "bloeding bij sonderen rond het implantaat",
+  "R": "röntgenologisch botverlies rond het implantaat",
+  "T": "peri-implantitis",
+  "fout": [
+   {
+    "P": "patiënten met een implantaat en ontstoken tandvlees",
+    "I": "röntgenologisch botverlies rond het implantaat",
+    "R": "bloeding bij sonderen rond het implantaat",
+    "T": "peri-implantitis",
+    "waarom": "I en R omgewisseld."
+   },
+   {
+    "P": "patiënten met een implantaat en ontstoken tandvlees",
+    "I": "bloeding bij sonderen rond het implantaat",
+    "R": "peri-implantitis",
+    "T": "röntgenologisch botverlies rond het implantaat",
+    "waarom": "R en T omgewisseld."
+   },
+   {
+    "P": "patiënten met een implantaat en ontstoken tandvlees",
+    "I": "bloeding bij sonderen rond het implantaat",
+    "R": "röntgenologisch botverlies rond het implantaat",
+    "T": "aantal implantaten",
+    "waarom": "T moet een aandoening zijn."
+   }
+  ],
+  "sectie": "tbs12-pirt-pico-diagnostische-studie",
+  "kop": "PIRT: de PICO van een diagnostische studie"
+ },
+ {
+  "id": "pirt-09",
+  "hoofdstuk": 12,
+  "blok": "verbakel",
+  "vaardigheid": "begrijpen",
+  "casus": "Een tandarts vraagt of een elektrische pulpatest betrouwbaar aantoont dat de pulpa van een tand necrotisch is, vergeleken met directe inspectie van de pulpa bij het openen van de tand.",
+  "vraagtype": "diagnose",
+  "design": "diagnostisch",
+  "concepten": [
+   "pirt"
+  ],
+  "teControleren": true,
+  "twijfel": "De referentie (inspectie bij openen) krijgt in de praktijk niet iedereen; partiële verificatie is mogelijk.",
+  "soort": "pirt",
+  "P": "patiënten met een tand met verdenking van pulpanecrose",
+  "I": "elektrische pulpatest",
+  "R": "directe inspectie van de pulpa bij het openen",
+  "T": "pulpanecrose",
+  "fout": [
+   {
+    "P": "patiënten met een tand met verdenking van pulpanecrose",
+    "I": "directe inspectie van de pulpa bij het openen",
+    "R": "elektrische pulpatest",
+    "T": "pulpanecrose",
+    "waarom": "I en R omgewisseld."
+   },
+   {
+    "P": "patiënten met een tand met verdenking van pulpanecrose",
+    "I": "elektrische pulpatest",
+    "R": "pulpanecrose",
+    "T": "directe inspectie van de pulpa bij het openen",
+    "waarom": "R en T omgewisseld."
+   },
+   {
+    "P": "patiënten met een tand met verdenking van pulpanecrose",
+    "I": "elektrische pulpatest",
+    "R": "koudetest",
+    "T": "pulpanecrose",
+    "waarom": "De R moet de beste (ideale) test zijn, niet een andere gewone test."
+   }
+  ],
+  "sectie": "tbs12-pirt-pico-diagnostische-studie",
+  "kop": "PIRT: de PICO van een diagnostische studie"
+ },
+ {
+  "id": "pirt-10",
+  "hoofdstuk": 12,
+  "blok": "verbakel",
+  "vaardigheid": "begrijpen",
+  "casus": "Bij kinderen met trauma aan de bovenkaak wil je weten of een gewone periapicale röntgenfoto een wortelfractuur even goed opspoort als een CBCT-scan, die als referentie gebruikt wordt.",
+  "vraagtype": "diagnose",
+  "design": "diagnostisch",
+  "concepten": [
+   "pirt"
+  ],
+  "soort": "pirt",
+  "P": "kinderen met trauma aan de bovenfrontanden",
+  "I": "periapicale röntgenfoto",
+  "R": "CBCT-scan",
+  "T": "wortelfractuur",
+  "fout": [
+   {
+    "P": "kinderen met trauma aan de bovenfrontanden",
+    "I": "CBCT-scan",
+    "R": "periapicale röntgenfoto",
+    "T": "wortelfractuur",
+    "waarom": "I en R omgewisseld."
+   },
+   {
+    "P": "kinderen met trauma aan de bovenfrontanden",
+    "I": "periapicale röntgenfoto",
+    "R": "wortelfractuur",
+    "T": "CBCT-scan",
+    "waarom": "R en T omgewisseld."
+   },
+   {
+    "P": "kinderen met trauma aan de bovenfrontanden",
+    "I": "periapicale röntgenfoto",
+    "R": "CBCT-scan",
+    "T": "stralingsdosis",
+    "waarom": "T is de aandoening, niet een eigenschap van de test."
+   }
+  ],
+  "sectie": "tbs12-pirt-pico-diagnostische-studie",
+  "kop": "PIRT: de PICO van een diagnostische studie"
+ },
+ {
+  "id": "pirt-11",
+  "hoofdstuk": 12,
+  "blok": "verbakel",
+  "vaardigheid": "begrijpen",
+  "casus": "Een nieuwe sneltest op tandvleesvocht zou actieve parodontitis aantonen bij volwassenen in de praktijk. Iedereen krijgt daarna een volledig parodontaal onderzoek als referentie.",
+  "vraagtype": "diagnose",
+  "design": "diagnostisch",
+  "concepten": [
+   "pirt"
+  ],
+  "soort": "pirt",
+  "P": "volwassenen die op controle komen",
+  "I": "sneltest op tandvleesvocht",
+  "R": "volledig parodontaal onderzoek",
+  "T": "actieve parodontitis",
+  "fout": [
+   {
+    "P": "volwassenen die op controle komen",
+    "I": "volledig parodontaal onderzoek",
+    "R": "sneltest op tandvleesvocht",
+    "T": "actieve parodontitis",
+    "waarom": "I en R omgewisseld."
+   },
+   {
+    "P": "volwassenen die op controle komen",
+    "I": "sneltest op tandvleesvocht",
+    "R": "actieve parodontitis",
+    "T": "volledig parodontaal onderzoek",
+    "waarom": "R en T omgewisseld."
+   },
+   {
+    "P": "volwassenen die op controle komen",
+    "I": "sneltest op tandvleesvocht",
+    "R": "volledig parodontaal onderzoek",
+    "T": "risk of bias",
+    "waarom": "De T is de aandoening (target condition), niet 'risk'."
+   }
+  ],
+  "sectie": "tbs12-pirt-pico-diagnostische-studie",
+  "kop": "PIRT: de PICO van een diagnostische studie"
+ }
+]

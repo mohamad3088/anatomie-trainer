@@ -13,6 +13,10 @@ import zorgtraject from "../vakken/zorgtraject/inhoud/samenvatting.json";
 import spijs from "../vakken/spijs/inhoud/samenvatting.json";
 import thkBiostat from "../vakken/thk-biostatistiek/inhoud/samenvatting.json";
 import thk from "../vakken/ontleedkunde-thk/inhoud/samenvatting.json";
+import chemie from "../vakken/chemie/inhoud/samenvatting.json";
+import biologieThk from "../vakken/biologie-thk/inhoud/samenvatting.json";
+import morfologie from "../vakken/morfologie/inhoud/samenvatting.json";
+import mondzorg from "../vakken/mondzorg/inhoud/samenvatting.json";
 import biofysica from "../vakken/biofysica/inhoud/samenvatting.json";
 
 type Blok = { t: string; tekst?: string; items?: string[]; rijen?: string[][]; bijschrift?: string };
@@ -34,6 +38,10 @@ export const BRONNEN: { vak: string; naam: string; basis: string; data: Ruw }[] 
   // tandheelkunde
   { vak: "thk-biostatistiek", naam: "Biostatistiek (tandheelkunde)", basis: "/thk/biostat", data: thkBiostat as unknown as Ruw },
   { vak: "ontleedkunde-thk", naam: "Ontleedkunde (THK)", basis: "/thk-ontleed", data: thk as unknown as Ruw },
+  { vak: "chemie", naam: "Chemie (tandheelkunde)", basis: "/chem", data: chemie as unknown as Ruw },
+  { vak: "biologie-thk", naam: "Biologie (THK)", basis: "/thk-bio", data: biologieThk as unknown as Ruw },
+  { vak: "morfologie", naam: "Morfologie der tanden", basis: "/morf", data: morfologie as unknown as Ruw },
+  { vak: "mondzorg", naam: "Preventieve mondzorg", basis: "/pmz", data: mondzorg as unknown as Ruw },
   { vak: "biofysica", naam: "Biofysica", basis: "/biofys", data: biofysica as unknown as Ruw },
 ];
 

@@ -48,6 +48,14 @@ for f in sorted((root.parent / "3e bachelor" / "inleiding tot de anesthesiologie
     regels += ["", f"### Vragenmaker zorgtraject: {f.stem.replace('TE_CONTROLEREN_', '')}", "", *f.read_text(encoding="utf-8").splitlines()]
 thk = subprocess.run(["node", "scripts/thk/rapporten.mjs", "--te-controleren"], cwd=root, capture_output=True, encoding="utf-8", check=True)
 regels += ["", *thk.stdout.rstrip().splitlines()]
+thkbio = subprocess.run(["node", "scripts/thkbio/rapporten.mjs", "--te-controleren"], cwd=root, capture_output=True, encoding="utf-8", check=True)
+regels += ["", *thkbio.stdout.rstrip().splitlines()]
+morf = subprocess.run(["python", "scripts/morf/te_controleren.py"], cwd=root, capture_output=True, encoding="utf-8", check=True)
+regels += ["", *morf.stdout.rstrip().splitlines()]
+pmz = subprocess.run(["node", "scripts/pmz/rapporten.mjs", "--te-controleren"], cwd=root, capture_output=True, encoding="utf-8", check=True)
+regels += ["", *pmz.stdout.rstrip().splitlines()]
+chem = subprocess.run(["node", "scripts/chem/rapporten.mjs", "--te-controleren"], cwd=root, capture_output=True, encoding="utf-8", check=True)
+regels += ["", *chem.stdout.rstrip().splitlines()]
 biofys = subprocess.run(["node", "scripts/biofys/rapporten.mjs", "--te-controleren"], cwd=root, capture_output=True, encoding="utf-8", check=True)
 regels += ["", *biofys.stdout.rstrip().splitlines()]
 (root / "TE_CONTROLEREN.md").write_text("\n".join(regels), encoding="utf-8")

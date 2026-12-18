@@ -1,0 +1,3365 @@
+[
+ {
+  "id": "bt:oud:001",
+  "nr": 1,
+  "zitting": "jan 2024-2025",
+  "hoofdstuk": "BT3",
+  "sectie": "Potentie: wat kan een stamcel nog maken?",
+  "soort": "beeld",
+  "stam": "Op een foto zie je een groepje embryonale cellen. Zijn deze cellen totipotent, multipotent, pluripotent, of zijn het blastomeren?",
+  "opties": [
+   {
+    "tekst": "Totipotent",
+    "juist": false,
+    "waarom": "Juist als de foto een zygote of blastomeren tot ±het 8-cellig stadium toont: die cellen kunnen ook de placenta maken."
+   },
+   {
+    "tekst": "Multipotent",
+    "juist": false,
+    "waarom": "Multipotent zijn adulte stamcellen (bv. hematopoëtische stamcellen), geen cellen van een vroeg embryo."
+   },
+   {
+    "tekst": "Pluripotent",
+    "juist": false,
+    "waarom": "Juist als de foto de binnenste celmassa van een blastocyste toont (holte met trofoblast en een klompje cellen aan één kant)."
+   },
+   {
+    "tekst": "Blastomeren",
+    "juist": false,
+    "waarom": "Juist als de foto losse cellen van het 2-, 4- of 8-cellig stadium toont: dan benoem je het stadium in plaats van de potentie."
+   }
+  ],
+  "uitleg": "De foto is niet overgeleverd: herken het stadium. Zygote en blastomeren tot ±het 8-cellig stadium zijn totipotent; de binnenste celmassa van een blastocyste is pluripotent; adulte stamcellen zijn multipotent.",
+  "klassieker": true,
+  "eigenUitwerking": false,
+  "onvolledig": true,
+  "figuur": {
+   "beschrijving": "Foto van een vroeg embryostadium (zygote, klievingsstadium, morula of blastocyste).",
+   "diaSuggestie": "figuren/H2_p031.jpg"
+  },
+  "tand": false,
+  "concepten": [
+   "stamcelpotentie",
+   "embryostadia"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:oud:002",
+  "nr": 2,
+  "zitting": "jan 2024-2025",
+  "hoofdstuk": "BT11",
+  "sectie": "De lever en de galblaas",
+  "soort": "beeld",
+  "stam": "Je ziet deze structuurformule. Waar wordt deze molecule verteerd?",
+  "opties": [
+   {
+    "tekst": "Maag",
+    "juist": false,
+    "waarom": "In de maag gebeurt geen belangrijke vetvertering."
+   },
+   {
+    "tekst": "Dunne darm",
+    "juist": true,
+    "waarom": "Vetten worden pas in de dunne darm verteerd door pancreaslipase, geholpen door galzouten (emulsie)."
+   },
+   {
+    "tekst": "Maag en dunne darm",
+    "juist": false,
+    "waarom": "De maag draagt niet wezenlijk bij aan de vetvertering."
+   },
+   {
+    "tekst": "Duodenum",
+    "juist": false,
+    "waarom": "Te beperkt: de vetvertering begint in het duodenum maar gaat verder in het jejunum."
+   }
+  ],
+  "uitleg": "Triglyceriden worden in de dunne darm afgebroken door lipase uit de pancreas; galzouten emulgeren de vetten zodat lipase meer aangrijpingsoppervlak heeft.",
+  "klassieker": true,
+  "eigenUitwerking": false,
+  "onvolledig": false,
+  "figuur": {
+   "beschrijving": "Structuurformule van een triglyceride (glycerol met drie vetzuurstaarten), zonder naam of opschrift; best als SVG nabouwen.",
+   "diaSuggestie": null
+  },
+  "tand": false,
+  "concepten": [
+   "vetvertering",
+   "triglyceride",
+   "gal"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:oud:003",
+  "nr": 3,
+  "zitting": "jan 2024-2025",
+  "hoofdstuk": "BT4",
+  "sectie": "Neurotransmitters",
+  "soort": "gevolg",
+  "stam": "Hoe kan je de werking van acetylcholine versterken?",
+  "opties": [
+   {
+    "tekst": "Minder acetylcholinesterase in de synaptische spleet",
+    "juist": true,
+    "waarom": "Acetylcholinesterase breekt ACh af; met minder enzym blijft ACh langer in de spleet en stimuleert het de receptoren langer."
+   },
+   {
+    "tekst": "Meer ligandafhankelijke K⁺-kanalen postsynaptisch",
+    "juist": false,
+    "waarom": "K⁺ stroomt naar buiten: dat hyperpolariseert eerder, het effect wordt zwakker."
+   },
+   {
+    "tekst": "Meer gap junctions",
+    "juist": false,
+    "waarom": "Gap junctions zijn elektrische synapsen en hebben niets te maken met de chemische ACh-synaps."
+   }
+  ],
+  "uitleg": "Remming van de afbraak (acetylcholinesterase) verlengt en versterkt het effect van ACh.",
+  "klassieker": true,
+  "eigenUitwerking": false,
+  "onvolledig": false,
+  "figuur": null,
+  "tand": false,
+  "concepten": [
+   "acetylcholine",
+   "synaps"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:oud:004",
+  "nr": 4,
+  "zitting": "jan 2024-2025",
+  "hoofdstuk": "BT8",
+  "sectie": "Hypo- en hyperventilatie en de pH",
+  "soort": "gevolg",
+  "stam": "Wat gebeurt er met de pH en de pCO₂ van het bloed bij hypoventilatie?",
+  "opties": [
+   {
+    "tekst": "pCO₂ stijgt, pH daalt",
+    "juist": true,
+    "waarom": "Te weinig ventilatie blaast te weinig CO₂ uit; CO₂ + H₂O ⇌ H₂CO₃ ⇌ H⁺ + HCO₃⁻ schuift naar rechts: meer H⁺, respiratoire acidose."
+   },
+   {
+    "tekst": "pCO₂ stijgt, pH stijgt",
+    "juist": false,
+    "waarom": "Meer CO₂ geeft meer H⁺, dus de pH daalt."
+   },
+   {
+    "tekst": "pCO₂ daalt, pH stijgt",
+    "juist": false,
+    "waarom": "Dat is hyperventilatie (respiratoire alkalose)."
+   },
+   {
+    "tekst": "pCO₂ daalt, pH daalt",
+    "juist": false,
+    "waarom": "Bij hypoventilatie stapelt CO₂ zich juist op."
+   }
+  ],
+  "uitleg": "Hypoventilatie → CO₂ stapelt op → meer H⁺ → respiratoire acidose.",
+  "klassieker": true,
+  "eigenUitwerking": false,
+  "onvolledig": false,
+  "figuur": null,
+  "tand": false,
+  "concepten": [
+   "ventilatie-ph",
+   "co2-transport"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:oud:005",
+  "nr": 5,
+  "zitting": "jan 2024-2025",
+  "hoofdstuk": "BT2",
+  "sectie": "Differentiatie: taakverdeling",
+  "soort": "experiment",
+  "stam": "Gastrulacellen die later het oog zouden vormen, worden naar de romp van een neurula getransplanteerd en worden daar gewoon rompweefsel. De cellen waren:",
+  "opties": [
+   {
+    "tekst": "Niet gedetermineerd",
+    "juist": true,
+    "waarom": "Ze volgen de signalen van hun nieuwe omgeving: hun lot lag nog niet vast."
+   },
+   {
+    "tekst": "Blastomeren",
+    "juist": false,
+    "waarom": "Blastomeren zijn cellen van de eerste klievingsdelingen, niet van een gastrula."
+   },
+   {
+    "tekst": "Gedifferentieerd",
+    "juist": false,
+    "waarom": "Dan hadden ze al een oogcelfenotype gehad."
+   },
+   {
+    "tekst": "Gedetermineerd",
+    "juist": false,
+    "waarom": "Een gedetermineerde cel zou op de nieuwe plaats toch oogweefsel worden."
+   }
+  ],
+  "uitleg": "Een cel die op een nieuwe plaats het lot van die nieuwe omgeving volgt, was nog niet gedetermineerd.",
+  "klassieker": true,
+  "eigenUitwerking": false,
+  "onvolledig": false,
+  "figuur": null,
+  "tand": false,
+  "concepten": [
+   "determinatie",
+   "transplantatie-experiment"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:oud:006",
+  "nr": 6,
+  "zitting": "jan 2024-2025",
+  "hoofdstuk": "BT4",
+  "sectie": "Wat als je kanalen blokkeert of openhoudt?",
+  "soort": "beeld",
+  "stam": "De spanningsafhankelijke Na⁺-kanalen van een neuron zijn geblokkeerd. Welke grafiek toont het verloop van de membraanpotentiaal na een prikkel?",
+  "opties": [
+   {
+    "tekst": "Geen actiepotentiaal: alleen een kleine, graduele depolarisatie die terugzakt naar de rustpotentiaal",
+    "juist": true,
+    "waarom": "Zonder spanningsafhankelijke Na⁺-kanalen is er geen snelle Na⁺-instroom en dus geen stijgende fase. Zo werkt lidocaïne."
+   },
+   {
+    "tekst": "Een bredere actiepotentiaal met een tragere repolarisatie",
+    "juist": false,
+    "waarom": "Dat past bij een vertraagd sluiten van Na⁺-kanalen of geblokkeerde K⁺-kanalen.",
+    "aangevuld": true
+   },
+   {
+    "tekst": "Een blijvende depolarisatie zonder terugkeer naar de rustpotentiaal",
+    "juist": false,
+    "waarom": "Dat past bij Na⁺-kanalen die openblijven (pitohui-toxine).",
+    "aangevuld": true
+   }
+  ],
+  "uitleg": "Blokkade van de spanningsafhankelijke Na⁺-kanalen schakelt de actiepotentiaal uit: dit is het werkingsmechanisme van lokale verdoving (lidocaïne).",
+  "klassieker": true,
+  "eigenUitwerking": false,
+  "onvolledig": true,
+  "figuur": {
+   "beschrijving": "Grafieken van de membraanpotentiaal in de tijd: normale AP, geen AP (alleen graduele depolarisatie), verbrede AP, blijvende depolarisatie.",
+   "diaSuggestie": "figuren/H4_p019.jpg"
+  },
+  "tand": true,
+  "concepten": [
+   "actiepotentiaal",
+   "na-kanalen",
+   "verdoving"
+  ],
+  "teControleren": true,
+  "reden": "De grafieken zijn niet overgeleverd; de opties zijn beschrijvingen uit de uitwerking in Z2."
+ },
+ {
+  "id": "bt:oud:007",
+  "nr": 7,
+  "zitting": "jan 2024-2025",
+  "hoofdstuk": "BT10",
+  "sectie": "Antigen en epitoop",
+  "soort": "stelling",
+  "stam": "Welke stelling is fout?",
+  "opties": [
+   {
+    "tekst": "Epitopen zijn groter of even groot als een antigen.",
+    "juist": true,
+    "waarom": "Dit is de foute stelling: een epitoop is een klein stukje van een antigen, en een antigen heeft er meestal meerdere."
+   },
+   {
+    "tekst": "T-lymfocyten die (sterk) aan lichaamseigen cellen binden, worden vernietigd in de thymus.",
+    "juist": false,
+    "waarom": "Deze stelling is juist: T-cellen die sterk binden op lichaamseigen MHC-peptide worden verwijderd, anders zouden ze het eigen lichaam aanvallen."
+   }
+  ],
+  "uitleg": "Een epitoop (antigene determinant) is het kleine deel van een antigen dat door een antilichaam of receptor herkend wordt. Let op: T-cellen die helemaal niet binden, sterven ook; alleen de zwak bindende overleven.",
+  "klassieker": false,
+  "eigenUitwerking": false,
+  "onvolledig": true,
+  "figuur": null,
+  "tand": false,
+  "concepten": [
+   "epitoop",
+   "thymusselectie"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:oud:008",
+  "nr": 8,
+  "zitting": "jan 2024-2025",
+  "hoofdstuk": "BT1",
+  "sectie": "Het centrale dogma: van gen tot eiwit",
+  "soort": "feit",
+  "stam": "Welke definitie past het best bij alternatieve splicing?",
+  "opties": [
+   {
+    "tekst": "Uit één pre-mRNA worden verschillende mRNA's gemaakt doordat telkens een andere combinatie van exonen behouden blijft (introns worden altijd verwijderd).",
+    "juist": true,
+    "waarom": "Zo levert één gen verschillende eiwitten."
+   },
+   {
+    "tekst": "Introns worden op verschillende manieren aan elkaar gezet.",
+    "juist": false,
+    "waarom": "Introns worden altijd verwijderd; het zijn de exonen die in wisselende combinaties behouden blijven.",
+    "aangevuld": true
+   },
+   {
+    "tekst": "Het leesraam wordt verschoven zodat er een ander eiwit ontstaat.",
+    "juist": false,
+    "waarom": "Een verschoven leesraam is een frameshift (mutatie), geen splicing.",
+    "aangevuld": true
+   },
+   {
+    "tekst": "Zowel exonen als introns blijven in wisselende combinaties behouden.",
+    "juist": false,
+    "waarom": "Introns worden bij splicing altijd verwijderd.",
+    "aangevuld": true
+   }
+  ],
+  "uitleg": "Alternatieve splicing: verschillende combinaties van exonen uit één pre-mRNA → verschillende mRNA's → verschillende eiwitten uit één gen.",
+  "klassieker": true,
+  "eigenUitwerking": false,
+  "onvolledig": false,
+  "figuur": null,
+  "tand": false,
+  "concepten": [
+   "alternatieve-splicing"
+  ],
+  "teControleren": true,
+  "reden": "De oorspronkelijke opties zijn niet overgeleverd; de foute opties zijn de fouten die Z2 noemt."
+ },
+ {
+  "id": "bt:oud:009",
+  "nr": 9,
+  "zitting": "jan 2024-2025",
+  "hoofdstuk": "BT7",
+  "sectie": "De lus van Henle: een concentratiegradiënt opbouwen",
+  "soort": "gevolg",
+  "stam": "Wat kan een dier zonder lus van Henle niet?",
+  "opties": [
+   {
+    "tekst": "Hyperosmotische (hypertone) urine maken",
+    "juist": true,
+    "waarom": "De lus van Henle bouwt via het tegenstroomprincipe de osmotische gradiënt in de medulla op; zonder die gradiënt kan de verzamelbuis geen water onttrekken boven de plasmaosmolariteit uit."
+   },
+   {
+    "tekst": "Glucose terugnemen uit het filtraat",
+    "juist": false,
+    "waarom": "Glucose wordt in de proximale tubulus teruggenomen, niet in de lus.",
+    "aangevuld": true
+   },
+   {
+    "tekst": "Bloedplasma filtreren",
+    "juist": false,
+    "waarom": "Filtratie gebeurt in de glomerulus naar het kapsel van Bowman, niet in de lus.",
+    "aangevuld": true
+   },
+   {
+    "tekst": "Verdunde (hypotone) urine maken",
+    "juist": false,
+    "waarom": "Verdunde urine kan wel: de stijgende tak verdunt het filtraat, en zonder ADH blijft de urine verdund.",
+    "aangevuld": true
+   }
+  ],
+  "uitleg": "De lus van Henle is de motor van de medullaire concentratiegradiënt (tegenstroomprincipe); die is nodig om hypertone urine te maken.",
+  "klassieker": true,
+  "eigenUitwerking": false,
+  "onvolledig": true,
+  "figuur": null,
+  "tand": false,
+  "concepten": [
+   "lus-van-henle",
+   "tegenstroom"
+  ],
+  "teControleren": true,
+  "reden": "Alleen het juiste antwoord is overgeleverd; de foute opties zijn aangevuld uit de samenvatting."
+ },
+ {
+  "id": "bt:oud:010",
+  "nr": 10,
+  "zitting": "jan 2024-2025",
+  "hoofdstuk": "BT5",
+  "sectie": "Andere mechanoreceptoren",
+  "soort": "feit",
+  "stam": "Baroreceptoren zijn:",
+  "opties": [
+   {
+    "tekst": "Chemoreceptoren",
+    "juist": false,
+    "waarom": "Chemoreceptoren reageren op chemische stoffen (bv. pH, CO₂), niet op uitrekking."
+   },
+   {
+    "tekst": "Proprioreceptoren",
+    "juist": false,
+    "waarom": "Proprioreceptoren informeren over de stand en beweging van het lichaam."
+   },
+   {
+    "tekst": "Mechanoreceptoren",
+    "juist": true,
+    "waarom": "Ze reageren op de uitrekking van de vaatwand (aortaboog, sinus caroticus) door de bloeddruk."
+   }
+  ],
+  "uitleg": "Baroreceptoren zijn mechanoreceptoren in de aortaboog en de sinus caroticus.",
+  "klassieker": true,
+  "eigenUitwerking": false,
+  "onvolledig": false,
+  "figuur": null,
+  "tand": false,
+  "concepten": [
+   "baroreceptor",
+   "mechanoreceptor"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:oud:011",
+  "nr": 11,
+  "zitting": "jan 2024-2025",
+  "hoofdstuk": "BT9",
+  "sectie": "De bloeddrukformule",
+  "soort": "gevolg",
+  "stam": "Wat zorgt NIET voor een verhoging van de bloeddruk?",
+  "opties": [
+   {
+    "tekst": "Vasoconstrictie",
+    "juist": false,
+    "waarom": "Vasoconstrictie verhoogt de weerstand R en dus de bloeddruk."
+   },
+   {
+    "tekst": "Een verhoogd slagvolume",
+    "juist": false,
+    "waarom": "Een groter slagvolume verhoogt de cardiale output en dus de bloeddruk."
+   },
+   {
+    "tekst": "Vasodilatatie",
+    "juist": true,
+    "waarom": "Vasodilatatie verlaagt de weerstand R: BD = CO × R daalt.",
+    "aangevuld": true
+   }
+  ],
+  "uitleg": "Gebruik BD = CO × R met CO = slagvolume × hartfrequentie. Alles wat CO of R verhoogt, verhoogt de bloeddruk; het juiste antwoord is de optie die CO of R verlaagt (bv. vasodilatatie of een tragere hartslag).",
+  "klassieker": true,
+  "eigenUitwerking": false,
+  "onvolledig": true,
+  "figuur": null,
+  "tand": false,
+  "concepten": [
+   "bloeddruk",
+   "bloeddrukformule"
+  ],
+  "teControleren": true,
+  "reden": "Niet alle opties zijn overgeleverd; 'vasodilatatie' is aangevuld als voorbeeld van het juiste type antwoord."
+ },
+ {
+  "id": "bt:oud:012",
+  "nr": 12,
+  "zitting": "jan 2024-2025",
+  "hoofdstuk": "BT6",
+  "sectie": "Negatieve feedback in het getrapte systeem",
+  "soort": "beeld",
+  "stam": "Een grafiek toont drie groepen; één groep heeft een veel hoger TSH. Die groep heeft:",
+  "opties": [
+   {
+    "tekst": "Hyper door hypofyse of hyper door schildklier",
+    "juist": false,
+    "waarom": "Een hyperthyreoïdie door de schildklier zelf geeft een laag TSH (sterke negatieve feedback)."
+   },
+   {
+    "tekst": "Hyper door hypofyse of hypo door schildklier",
+    "juist": true,
+    "waarom": "Een hypofyse die te veel TSH maakt (bv. tumor) geeft hyperthyreoïdie met hoog TSH; een schildklier die te weinig T4/T3 maakt laat de feedback wegvallen, zodat TSH stijgt."
+   },
+   {
+    "tekst": "Hyper door schildklier",
+    "juist": false,
+    "waarom": "Geeft juist een laag TSH door de negatieve feedback."
+   },
+   {
+    "tekst": "Hypo door hypofyse",
+    "juist": false,
+    "waarom": "Een hypofyse die te weinig maakt, geeft een laag TSH."
+   }
+  ],
+  "uitleg": "Hoog TSH: ofwel maakt de hypofyse zelf te veel (hyper), ofwel valt de negatieve feedback weg omdat de schildklier te weinig maakt (hypo).",
+  "klassieker": true,
+  "eigenUitwerking": false,
+  "onvolledig": false,
+  "figuur": {
+   "beschrijving": "Staafdiagram of grafiek met de TSH-concentratie van drie groepen, waarvan één veel hoger.",
+   "diaSuggestie": "figuren/H6_p021.jpg"
+  },
+  "tand": false,
+  "concepten": [
+   "schildklier-feedback",
+   "tsh"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:oud:013",
+  "nr": 13,
+  "zitting": "jan 2024-2025",
+  "hoofdstuk": "BT8",
+  "sectie": "De Bohr-verschuiving",
+  "soort": "beeld",
+  "stam": "Een figuur toont drie O₂-dissociatiecurves A, B en C (Bohr-verschuiving). Bij welke curve wordt O₂ bij normale druk het makkelijkst opgenomen?",
+  "opties": [
+   {
+    "tekst": "De curve die het meest naar links ligt",
+    "juist": true,
+    "waarom": "Daar is de affiniteit van hemoglobine voor O₂ het hoogst (hogere pH, lagere pCO₂, lagere temperatuur): Hb raakt bij een gegeven pO₂ het sterkst verzadigd."
+   },
+   {
+    "tekst": "De middelste curve",
+    "juist": false,
+    "waarom": "Die heeft een lagere affiniteit dan de linkse curve."
+   },
+   {
+    "tekst": "De curve die het meest naar rechts ligt",
+    "juist": false,
+    "waarom": "Die geeft O₂ het makkelijkst af (zoals in een werkende spier), maar neemt het het minst makkelijk op."
+   }
+  ],
+  "uitleg": "Links = hogere affiniteit = makkelijker opnemen; rechts = lagere affiniteit = makkelijker afgeven.",
+  "klassieker": true,
+  "eigenUitwerking": false,
+  "onvolledig": true,
+  "figuur": {
+   "beschrijving": "Drie O₂-dissociatiecurves (verzadiging tegen pO₂), naar links en rechts verschoven.",
+   "diaSuggestie": "figuren/H8_p020.jpg"
+  },
+  "tand": false,
+  "concepten": [
+   "bohr-effect",
+   "dissociatiecurve"
+  ],
+  "teControleren": true,
+  "reden": "De figuur is niet bewaard: welke letter (A, B of C) links ligt, is onbekend; de opties beschrijven de ligging."
+ },
+ {
+  "id": "bt:oud:014",
+  "nr": 14,
+  "zitting": "herexamen 2024-2025",
+  "hoofdstuk": "BT5",
+  "sectie": "Pijn en temperatuur: TRP-kanalen",
+  "soort": "feit",
+  "stam": "Vicks met menthol op je borst voelt:",
+  "opties": [
+   {
+    "tekst": "Koud, door thermoreceptoren",
+    "juist": true,
+    "waarom": "Menthol activeert het koude-TRP-kanaal van de koudereceptoren, zonder dat de temperatuur echt daalt."
+   },
+   {
+    "tekst": "Warm, door thermoreceptoren",
+    "juist": false,
+    "waarom": "Een warmtegevoel past bij capsaïcine (hitte-TRP-kanaal), niet bij menthol."
+   },
+   {
+    "tekst": "Koud, door chemoreceptoren",
+    "juist": false,
+    "waarom": "Het koudegevoel komt van de thermoreceptoren (koude-TRP-kanaal)."
+   },
+   {
+    "tekst": "Warm, door baroreceptoren",
+    "juist": false,
+    "waarom": "Baroreceptoren meten uitrekking van de vaatwand, geen temperatuur."
+   }
+  ],
+  "uitleg": "Menthol activeert het koude-TRP-kanaal; capsaïcine het hitte-TRP-kanaal.",
+  "klassieker": true,
+  "eigenUitwerking": false,
+  "onvolledig": false,
+  "figuur": null,
+  "tand": false,
+  "concepten": [
+   "trp-kanalen",
+   "thermoreceptor"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:oud:015",
+  "nr": 15,
+  "zitting": "herexamen 2024-2025",
+  "hoofdstuk": "BT9",
+  "sectie": "Regeling van de bloeddruk",
+  "soort": "gevolg",
+  "stam": "Welke reactie zie je NIET bij een hoge bloeddruk?",
+  "opties": [
+   {
+    "tekst": "Vasodilatatie",
+    "juist": false,
+    "waarom": "Hoort bij de baroreceptorreflex: de weerstand daalt."
+   },
+   {
+    "tekst": "Vrijzetting van aldosteron",
+    "juist": true,
+    "waarom": "Aldosteron houdt Na⁺ en water vast en zou de bloeddruk nog verhogen; bij een hoge bloeddruk wordt het RAAS net geremd."
+   },
+   {
+    "tekst": "Meer parasympathicus op het hart",
+    "juist": false,
+    "waarom": "Hoort bij de baroreceptorreflex: het hart vertraagt."
+   },
+   {
+    "tekst": "Een trager hartritme",
+    "juist": false,
+    "waarom": "Hoort bij de baroreceptorreflex."
+   }
+  ],
+  "uitleg": "De baroreflex verlaagt de bloeddruk: minder sympathicus, meer parasympathicus, trager hart, vasodilatatie. Aldosteron past daar niet bij.",
+  "klassieker": true,
+  "eigenUitwerking": false,
+  "onvolledig": false,
+  "figuur": null,
+  "tand": false,
+  "concepten": [
+   "baroreflex",
+   "aldosteron-raas"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:oud:016",
+  "nr": 16,
+  "zitting": "herexamen 2024-2025",
+  "hoofdstuk": "BT7",
+  "sectie": "De lus van Henle: een concentratiegradiënt opbouwen",
+  "soort": "gevolg",
+  "stam": "Een woestijnrat heeft een lange lus van Henle. Welk verloop van de osmolariteit van het filtraat langs het nefron past?",
+  "opties": [
+   {
+    "tekst": "Proximaal isotoon; in de dalende tak steeds geconcentreerder met een (zeer hoog) maximum onderaan de lus; in de stijgende tak verdund tot hypotoon; in de verzamelbuis met ADH opnieuw sterk geconcentreerd (zeer hypertone urine)",
+    "juist": true,
+    "waarom": "Water verlaat de dalende tak, zout verlaat de stijgende tak (zonder water), en de verzamelbuis onttrekt water dankzij de gradiënt; de lange lus maakt het maximum veel hoger dan bij de mens.",
+    "aangevuld": true
+   },
+   {
+    "tekst": "Proximaal al sterk hypertoon, daarna overal gelijk",
+    "juist": false,
+    "waarom": "De proximale tubulus neemt zout en water in gelijke verhouding terug: het filtraat blijft isotoon.",
+    "aangevuld": true
+   },
+   {
+    "tekst": "Het hoogste punt ligt in de distale tubulus",
+    "juist": false,
+    "waarom": "In de stijgende tak wordt het filtraat verdund: in de distale tubulus is het hypotoon. Het maximum ligt onderaan de lus.",
+    "aangevuld": true
+   },
+   {
+    "tekst": "Het filtraat wordt in de stijgende tak verder geconcentreerd door wateruittreding",
+    "juist": false,
+    "waarom": "De stijgende tak is ondoorlaatbaar voor water: er gaat alleen zout uit, dus het filtraat verdunt.",
+    "aangevuld": true
+   }
+  ],
+  "uitleg": "Isotoon (±300 mOsm/L) → geconcentreerd in de dalende tak → maximum onderaan → verdund in de stijgende tak (hypotoon distaal) → geconcentreerd in de verzamelbuis met ADH.",
+  "klassieker": true,
+  "eigenUitwerking": false,
+  "onvolledig": true,
+  "figuur": {
+   "beschrijving": "Nefron met de osmolariteit op verschillende plaatsen, met een lange lus van Henle.",
+   "diaSuggestie": "figuren/H7_p022.jpg"
+  },
+  "tand": false,
+  "concepten": [
+   "lus-van-henle",
+   "osmolariteit-nefron"
+  ],
+  "teControleren": true,
+  "reden": "Open vraag; de opties zijn aangevuld uit de uitwerking in Z2."
+ },
+ {
+  "id": "bt:oud:017",
+  "nr": 17,
+  "zitting": "herexamen 2024-2025",
+  "hoofdstuk": "BT11",
+  "sectie": "De lever en de galblaas",
+  "soort": "gevolg",
+  "stam": "Iemand zonder galblaas verteert moeilijk vetten. Waarom?",
+  "opties": [
+   {
+    "tekst": "Een tekort aan lipase",
+    "juist": false,
+    "waarom": "Lipase komt uit de pancreas en is gewoon aanwezig."
+   },
+   {
+    "tekst": "Een gebrek aan galzouten",
+    "juist": true,
+    "waarom": "De galblaas slaat gal op en concentreert ze; zonder galblaas is er bij een vetrijke maaltijd geen voorraad geconcentreerde gal om de vetten te emulgeren."
+   },
+   {
+    "tekst": "Minder vet eten door een tekort aan pancreassap",
+    "juist": false,
+    "waarom": "Het pancreassap heeft niets met de galblaas te maken."
+   }
+  ],
+  "uitleg": "De galblaas maakt zelf geen gal maar slaat ze op en concentreert ze; zonder galblaas ontbreekt de voorraad galzouten om vetten te emulgeren.",
+  "klassieker": true,
+  "eigenUitwerking": false,
+  "onvolledig": false,
+  "figuur": null,
+  "tand": false,
+  "concepten": [
+   "vetvertering",
+   "gal"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:oud:018",
+  "nr": 18,
+  "zitting": "herexamen 2024-2025",
+  "hoofdstuk": "BT4",
+  "sectie": "Synaptische integratie (summatie)",
+  "soort": "beeld",
+  "stam": "Een neuron ontvangt EPSP's en IPSP's (figuur). Ontstaat er een actiepotentiaal? Waarom (niet)?",
+  "opties": [
+   {
+    "tekst": "Nee: de som van de EPSP's en IPSP's ter hoogte van de axonheuvel blijft onder de drempel",
+    "juist": true,
+    "waarom": "De IPSP's (hyperpolarisatie) doen de depolarisatie door de EPSP's gedeeltelijk teniet."
+   },
+   {
+    "tekst": "Ja: elke EPSP veroorzaakt op zich een actiepotentiaal",
+    "juist": false,
+    "waarom": "Een EPSP is een graduele potentiaal; alleen als de som aan de axonheuvel de drempel bereikt, ontstaat een AP.",
+    "aangevuld": true
+   },
+   {
+    "tekst": "Ja: IPSP's en EPSP's tellen allebei op tot een depolarisatie",
+    "juist": false,
+    "waarom": "Een IPSP hyperpolariseert en trekt dus af van de som.",
+    "aangevuld": true
+   },
+   {
+    "tekst": "Nee: IPSP's blokkeren de spanningsafhankelijke Na⁺-kanalen",
+    "juist": false,
+    "waarom": "IPSP's werken door hyperpolarisatie, niet door Na⁺-kanalen te blokkeren.",
+    "aangevuld": true
+   }
+  ],
+  "uitleg": "Tel de potentialen op (summatie) aan de axonheuvel en vergelijk met de drempel (bv. −55 mV). De vraag ('waarom niet?') verwacht dat de som onder de drempel blijft. Zie ook vraag 51.",
+  "klassieker": true,
+  "eigenUitwerking": false,
+  "onvolledig": true,
+  "figuur": {
+   "beschrijving": "Membraanpotentiaal aan de axonheuvel met enkele EPSP's en IPSP's en een drempellijn.",
+   "diaSuggestie": "figuren/H4_p015.jpg"
+  },
+  "tand": false,
+  "concepten": [
+   "summatie",
+   "epsp-ipsp"
+  ],
+  "teControleren": true,
+  "reden": "De figuur is niet bewaard; het antwoord 'nee' volgt uit de formulering 'waarom niet?'."
+ },
+ {
+  "id": "bt:oud:019",
+  "nr": 19,
+  "zitting": "herexamen 2024-2025",
+  "hoofdstuk": "BT6",
+  "sectie": "Negatieve feedback in het getrapte systeem",
+  "soort": "gevolg",
+  "stam": "Wat is een zinvolle behandeling van de ziekte van Graves?",
+  "opties": [
+   {
+    "tekst": "T4-pillen",
+    "juist": false,
+    "waarom": "Er is al te veel schildklierhormoon: extra T4 maakt het erger."
+   },
+   {
+    "tekst": "TSH-injectie",
+    "juist": false,
+    "waarom": "TSH stimuleert de schildklier nog meer."
+   },
+   {
+    "tekst": "Remming van TRH",
+    "juist": false,
+    "waarom": "TRH en TSH zijn al laag; de schildklier wordt niet via TSH maar door auto-antistoffen aangestuurd."
+   },
+   {
+    "tekst": "De schildklier zelf afremmen (haar hormoonaanmaak remmen)",
+    "juist": true,
+    "waarom": "Bij Graves stimuleren auto-antistoffen de TSH-receptor; de behandeling moet de schildklier zelf afremmen.",
+    "aangevuld": true
+   }
+  ],
+  "uitleg": "Bij Graves stimuleren auto-antistoffen de TSH-receptor: te veel T4/T3, met laag TSH en TRH door de negatieve feedback. Alleen het afremmen van de schildklier zelf helpt.",
+  "klassieker": true,
+  "eigenUitwerking": false,
+  "onvolledig": true,
+  "figuur": null,
+  "tand": false,
+  "concepten": [
+   "schildklier-feedback",
+   "graves"
+  ],
+  "teControleren": true,
+  "reden": "Niet alle opties zijn overgeleverd; de juiste optie is aangevuld volgens Z2."
+ },
+ {
+  "id": "bt:oud:020",
+  "nr": 20,
+  "zitting": "herexamen 2024-2025",
+  "hoofdstuk": "BT8",
+  "sectie": "De Bohr-verschuiving",
+  "soort": "gevolg",
+  "stam": "(Vraag niet volledig overgeleverd: over de Bohr-verschuiving.) Wat gebeurt er met de O₂-dissociatiecurve in een werkende spier (meer CO₂, lagere pH, hogere temperatuur)?",
+  "opties": [
+   {
+    "tekst": "Ze schuift naar rechts: lagere affiniteit, hemoglobine geeft meer O₂ af bij dezelfde pO₂",
+    "juist": true,
+    "waarom": "Dat is de Bohr-verschuiving.",
+    "aangevuld": true
+   },
+   {
+    "tekst": "Ze schuift naar links: hogere affiniteit, hemoglobine geeft meer O₂ af",
+    "juist": false,
+    "waarom": "Een verschuiving naar links betekent een hogere affiniteit: Hb houdt O₂ dan juist beter vast.",
+    "aangevuld": true
+   },
+   {
+    "tekst": "Ze schuift naar rechts: hogere affiniteit, hemoglobine neemt meer O₂ op",
+    "juist": false,
+    "waarom": "Rechts betekent een lagere affiniteit; opnemen gaat beter bij een verschuiving naar links (in de longen).",
+    "aangevuld": true
+   },
+   {
+    "tekst": "Ze verandert niet: alleen de pO₂ bepaalt de verzadiging",
+    "juist": false,
+    "waarom": "CO₂, pH en temperatuur verschuiven de curve.",
+    "aangevuld": true
+   }
+  ],
+  "uitleg": "Meer CO₂, lagere pH, hogere temperatuur → curve naar rechts → lagere affiniteit → meer O₂-afgifte. In de longen schuift de curve naar links. Zie ook vraag 35.",
+  "klassieker": true,
+  "eigenUitwerking": false,
+  "onvolledig": true,
+  "figuur": {
+   "beschrijving": "O₂-dissociatiecurve met een verschuiving naar rechts.",
+   "diaSuggestie": "figuren/H8_p020.jpg"
+  },
+  "tand": false,
+  "concepten": [
+   "bohr-effect",
+   "dissociatiecurve"
+  ],
+  "teControleren": true,
+  "reden": "De oorspronkelijke vraag is niet overgeleverd; stam en opties zijn opgesteld vanuit de regel in Z2."
+ },
+ {
+  "id": "bt:oud:021",
+  "nr": 21,
+  "zitting": "herexamen 2024-2025",
+  "hoofdstuk": "BT2",
+  "sectie": "Klieving",
+  "soort": "beeld",
+  "stam": "Op een foto zie je een vroeg embryo. Is dit een morula, blastomeer, zygote, …?",
+  "opties": [
+   {
+    "tekst": "Zygote",
+    "juist": false,
+    "waarom": "Juist als de foto één cel met twee voorkernen binnen de zona pellucida toont."
+   },
+   {
+    "tekst": "Blastomeer",
+    "juist": false,
+    "waarom": "Juist voor een cel van de eerste klievingsdelingen (2-, 4-, 8-cellig stadium)."
+   },
+   {
+    "tekst": "Morula",
+    "juist": false,
+    "waarom": "Juist voor een compact bolletje van ±16 cellen zonder holte."
+   },
+   {
+    "tekst": "Blastocyste",
+    "juist": false,
+    "waarom": "Juist voor een embryo met een holte (blastocoel), trofoblast en binnenste celmassa.",
+    "aangevuld": true
+   }
+  ],
+  "uitleg": "De foto is niet overgeleverd: herken het stadium aan het aantal cellen en de aanwezigheid van een holte.",
+  "klassieker": true,
+  "eigenUitwerking": false,
+  "onvolledig": true,
+  "figuur": {
+   "beschrijving": "Foto van een vroeg embryostadium.",
+   "diaSuggestie": "figuren/H2_p031.jpg"
+  },
+  "tand": false,
+  "concepten": [
+   "embryostadia",
+   "klieving"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:oud:022",
+  "nr": 22,
+  "zitting": "herexamen 2024-2025",
+  "hoofdstuk": "BT2",
+  "sectie": "Differentiatie: taakverdeling",
+  "soort": "experiment",
+  "stam": "Een vroege cel uit het (toekomstige) centrale zenuwstelsel wordt naar de huid getransplanteerd en wordt toch een zenuwcel. De cel was:",
+  "opties": [
+   {
+    "tekst": "Gedetermineerd",
+    "juist": true,
+    "waarom": "Haar lot ligt vast en blijft hetzelfde, zelfs in een andere omgeving."
+   },
+   {
+    "tekst": "Gespecificeerd",
+    "juist": false,
+    "waarom": "Een gespecificeerde cel volgt haar lot in een neutrale omgeving, maar kan in een andere omgeving nog omschakelen (dus in de huid huidcel worden)."
+   },
+   {
+    "tekst": "In maturatie",
+    "juist": false,
+    "waarom": "Maturatie is het rijpen van een al gedifferentieerde cel; het experiment test of het lot vastligt."
+   }
+  ],
+  "uitleg": "Blijft een getransplanteerde cel haar oorspronkelijke lot volgen in een andere omgeving, dan was ze gedetermineerd. Vergelijk met vraag 5.",
+  "klassieker": true,
+  "eigenUitwerking": false,
+  "onvolledig": false,
+  "figuur": null,
+  "tand": false,
+  "concepten": [
+   "determinatie",
+   "transplantatie-experiment"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:oud:023",
+  "nr": 23,
+  "zitting": "herexamen 2024-2025",
+  "hoofdstuk": "BT6",
+  "sectie": "De neurohypofyse: ADH en oxytocine",
+  "soort": "feit",
+  "stam": "(Vraag niet volledig overgeleverd: ADH en de hypofyse.) Welke uitspraak over ADH is juist?",
+  "opties": [
+   {
+    "tekst": "ADH wordt in de hypothalamus gemaakt en door de neurohypofyse opgeslagen en vrijgezet",
+    "juist": true,
+    "waarom": "Neurosecretoire cellen van de hypothalamus brengen ADH via hun axonen naar de neurohypofyse.",
+    "aangevuld": true
+   },
+   {
+    "tekst": "ADH wordt door de neurohypofyse zelf aangemaakt",
+    "juist": false,
+    "waarom": "De neurohypofyse maakt zelf geen hormonen: ze slaat op en zet vrij.",
+    "aangevuld": true
+   },
+   {
+    "tekst": "ADH wordt door de adenohypofyse gemaakt onder invloed van een releasing hormone",
+    "juist": false,
+    "waarom": "De adenohypofyse maakt de trope hormonen; ADH komt uit de hypothalamus via de neurohypofyse.",
+    "aangevuld": true
+   },
+   {
+    "tekst": "ADH verlaagt de waterreabsorptie in de verzamelbuis",
+    "juist": false,
+    "waarom": "ADH verhoogt de waterreabsorptie: minder, meer geconcentreerde urine.",
+    "aangevuld": true
+   }
+  ],
+  "uitleg": "ADH (vasopressine): gemaakt in de hypothalamus, opgeslagen en vrijgezet door de neurohypofyse; verhoogt de waterreabsorptie in de verzamelbuis en geeft vasoconstrictie.",
+  "klassieker": true,
+  "eigenUitwerking": false,
+  "onvolledig": true,
+  "figuur": null,
+  "tand": false,
+  "concepten": [
+   "adh",
+   "hypofyse"
+  ],
+  "teControleren": true,
+  "reden": "De oorspronkelijke vraag is niet overgeleverd; stam en opties zijn opgesteld vanuit Z2."
+ },
+ {
+  "id": "bt:oud:024",
+  "nr": 24,
+  "zitting": "2023-2024",
+  "hoofdstuk": "BT8",
+  "sectie": "Van kikker tot vogel",
+  "soort": "feit",
+  "stam": "Wat is anders aan de ademhaling van amfibieën?",
+  "opties": [
+   {
+    "tekst": "Ze persen lucht in hun longen",
+    "juist": true,
+    "waarom": "Positieve-drukademhaling: ze vullen de mondholte en duwen die lucht met de mondbodem de longen in."
+   },
+   {
+    "tekst": "Ze hebben een groter (long)oppervlak",
+    "juist": false,
+    "waarom": "Dat is niet het onderscheidende kenmerk; het verschil zit in het mechanisme (persen i.p.v. zuigen)."
+   },
+   {
+    "tekst": "Ze zuigen lucht in hun mond",
+    "juist": false,
+    "waarom": "Lucht in de mondholte halen doen ze ook (via de neusgaten), maar dat is niet het typische: ze persen die lucht daarna met de mondbodem in de longen (positieve druk)."
+   }
+  ],
+  "uitleg": "Amfibieën: positieve-drukademhaling. Zoogdieren: negatieve-drukademhaling.",
+  "klassieker": false,
+  "eigenUitwerking": false,
+  "onvolledig": false,
+  "figuur": null,
+  "tand": false,
+  "concepten": [
+   "ademhaling-vergelijkend"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:oud:025",
+  "nr": 25,
+  "zitting": "2023-2024",
+  "hoofdstuk": "BT1",
+  "sectie": "Protisten",
+  "soort": "feit",
+  "stam": "Een algenbloei die het strand rood kleurt, wordt veroorzaakt door een:",
+  "opties": [
+   {
+    "tekst": "Plant",
+    "juist": false,
+    "waarom": "Dinoflagellaten zijn eencellige eukaryoten, geen planten."
+   },
+   {
+    "tekst": "Bacterie",
+    "juist": false,
+    "waarom": "Dinoflagellaten zijn eukaryoten, geen prokaryoten."
+   },
+   {
+    "tekst": "Protist",
+    "juist": true,
+    "waarom": "Dinoflagellaten zijn protisten: eencellige eukaryoten."
+   },
+   {
+    "tekst": "Virus",
+    "juist": false,
+    "waarom": "Een virus kan geen algenbloei vormen; het is geen cel."
+   }
+  ],
+  "uitleg": "Rode algenbloei = dinoflagellaten = protisten.",
+  "klassieker": false,
+  "eigenUitwerking": false,
+  "onvolledig": false,
+  "figuur": null,
+  "tand": false,
+  "concepten": [
+   "protisten"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:oud:026",
+  "nr": 26,
+  "zitting": "2023-2024",
+  "hoofdstuk": "BT2",
+  "sectie": "Klieving",
+  "soort": "stelling",
+  "stam": "Welke stelling is fout?",
+  "opties": [
+   {
+    "tekst": "Na de klievingsdelingen is er een blastulaholte.",
+    "juist": false,
+    "waarom": "Juist: na de klieving ontstaat een holte (blastocoel)."
+   },
+   {
+    "tekst": "Tijdens de klievingsdelingen groeien de cellen.",
+    "juist": true,
+    "waarom": "Dit is de foute stelling: klievingsdelingen zijn snelle delingen zonder groei; het embryo blijft even groot en de cellen worden telkens kleiner."
+   },
+   {
+    "tekst": "Tijdens de klieving delen de cellen sneller.",
+    "juist": false,
+    "waarom": "Juist: G1 en G2 zijn bijna afwezig, de delingen zijn snel."
+   }
+  ],
+  "uitleg": "Klieving = snelle delingen zonder groei (G1 en G2 bijna afwezig); daarna ontstaat een holte.",
+  "klassieker": true,
+  "eigenUitwerking": false,
+  "onvolledig": false,
+  "figuur": null,
+  "tand": false,
+  "concepten": [
+   "klieving"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:oud:027",
+  "nr": 27,
+  "zitting": "2023-2024",
+  "hoofdstuk": "BT3",
+  "sectie": "Yamanaka: geïnduceerde pluripotente stamcellen (2006)",
+  "soort": "feit",
+  "stam": "iPS-cellen zijn:",
+  "opties": [
+   {
+    "tekst": "Gereprogrammeerde lichaamscellen",
+    "juist": true,
+    "waarom": "Gedifferentieerde cellen (bv. huidfibroblasten) worden met vier transcriptiefactoren (Yamanaka-factoren) teruggezet tot een pluripotente toestand."
+   },
+   {
+    "tekst": "Pluripotente cellen uit een vroeg embryo",
+    "juist": false,
+    "waarom": "Dat zijn embryonale stamcellen."
+   },
+   {
+    "tekst": "Adulte stamcellen uit het beenmerg",
+    "juist": false,
+    "waarom": "Dat zijn (multipotente) adulte stamcellen, geen gereprogrammeerde cellen."
+   },
+   {
+    "tekst": "Unipotent",
+    "juist": false,
+    "waarom": "iPS-cellen zijn pluripotent."
+   }
+  ],
+  "uitleg": "iPS = induced pluripotent stem cells: lichaamscellen die met de Yamanaka-factoren pluripotent gemaakt zijn.",
+  "klassieker": false,
+  "eigenUitwerking": false,
+  "onvolledig": false,
+  "figuur": null,
+  "tand": false,
+  "concepten": [
+   "ips",
+   "reprogrammering"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:oud:028",
+  "nr": 28,
+  "zitting": "2023-2024",
+  "hoofdstuk": "BT11",
+  "sectie": "De pancreas",
+  "soort": "feit",
+  "stam": "Welk orgaan maakt de enzymen voor de vetvertering?",
+  "opties": [
+   {
+    "tekst": "Galblaas",
+    "juist": false,
+    "waarom": "De galblaas slaat gal op en concentreert ze; ze maakt geen enzymen."
+   },
+   {
+    "tekst": "Pancreas",
+    "juist": true,
+    "waarom": "De pancreas maakt lipase."
+   },
+   {
+    "tekst": "Duodenum",
+    "juist": false,
+    "waarom": "Het duodenum is de plaats waar de vertering gebeurt, niet de bron van lipase."
+   },
+   {
+    "tekst": "Lever",
+    "juist": false,
+    "waarom": "De lever maakt gal (galzouten), geen verteringsenzymen."
+   }
+  ],
+  "uitleg": "Lipase komt uit de pancreas; gal (lever, opgeslagen in de galblaas) emulgeert alleen.",
+  "klassieker": true,
+  "eigenUitwerking": false,
+  "onvolledig": false,
+  "figuur": null,
+  "tand": false,
+  "concepten": [
+   "vetvertering",
+   "pancreas-exocrien"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:oud:029",
+  "nr": 29,
+  "zitting": "2023-2024",
+  "hoofdstuk": "BT7",
+  "sectie": "ANH: zout en water lozen",
+  "soort": "gevolg",
+  "stam": "Een diureticum verlaagt de bloeddruk door:",
+  "opties": [
+   {
+    "tekst": "Remming van de NaCl-reabsorptie",
+    "juist": true,
+    "waarom": "Meer zout in de urine trekt water mee: meer urine, minder bloedvolume, lagere bloeddruk."
+   },
+   {
+    "tekst": "Meer ADH",
+    "juist": false,
+    "waarom": "ADH houdt water vast: dat verhoogt het bloedvolume."
+   },
+   {
+    "tekst": "Meer NaCl-reabsorptie",
+    "juist": false,
+    "waarom": "Meer zout vasthouden houdt ook meer water vast."
+   },
+   {
+    "tekst": "Een meer doorlaatbare verzamelbuis",
+    "juist": false,
+    "waarom": "Dan wordt meer water teruggenomen: het bloedvolume stijgt."
+   }
+  ],
+  "uitleg": "Diuretica remmen de NaCl-reabsorptie: meer zout en water in de urine, lager bloedvolume, lagere bloeddruk.",
+  "klassieker": false,
+  "eigenUitwerking": false,
+  "onvolledig": false,
+  "figuur": null,
+  "tand": false,
+  "concepten": [
+   "diureticum",
+   "bloeddruk"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:oud:030",
+  "nr": 30,
+  "zitting": "2023-2024",
+  "hoofdstuk": "BT9",
+  "sectie": "Regeling van de bloeddruk",
+  "soort": "gevolg",
+  "stam": "De reactie op een lage bloeddruk is:",
+  "opties": [
+   {
+    "tekst": "Een hoger hartritme",
+    "juist": true,
+    "waarom": "De baroreceptoren vuren minder; het cardiovasculaire centrum verhoogt de sympathicus: hogere hartfrequentie en contractiekracht, vasoconstrictie."
+   },
+   {
+    "tekst": "Een lager hartritme",
+    "juist": false,
+    "waarom": "Dat verlaagt de cardiale output en de bloeddruk nog verder."
+   },
+   {
+    "tekst": "Vasodilatatie",
+    "juist": false,
+    "waarom": "Bij een lage bloeddruk treedt juist vasoconstrictie op."
+   },
+   {
+    "tekst": "Oedeem",
+    "juist": false,
+    "waarom": "Oedeem is geen regelreactie van de bloeddruk."
+   }
+  ],
+  "uitleg": "Lage bloeddruk → baroreflex → meer sympathicus: sneller en krachtiger hart, vasoconstrictie.",
+  "klassieker": true,
+  "eigenUitwerking": false,
+  "onvolledig": false,
+  "figuur": null,
+  "tand": false,
+  "concepten": [
+   "baroreflex",
+   "bloeddruk"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:oud:031",
+  "nr": 31,
+  "zitting": "2023-2024",
+  "hoofdstuk": "BT1",
+  "sectie": "Cholesterol en steroïden",
+  "soort": "beeld",
+  "stam": "Je ziet een structuurformule. Welke structuur is dit: steroïdhormoon, schildklierhormoon, aminozuur of RNA?",
+  "opties": [
+   {
+    "tekst": "Steroïdhormoon",
+    "juist": false,
+    "waarom": "Juist als je vier aaneengesloten koolstofringen ziet (drie zesringen en één vijfring)."
+   },
+   {
+    "tekst": "Schildklierhormoon",
+    "juist": false,
+    "waarom": "Juist bij twee aromatische ringen verbonden door een zuurstof, met jodiumatomen (T3, T4)."
+   },
+   {
+    "tekst": "Aminozuur",
+    "juist": false,
+    "waarom": "Juist bij een centrale koolstof met een aminogroep, een carboxylgroep en een zijketen."
+   },
+   {
+    "tekst": "RNA",
+    "juist": false,
+    "waarom": "Juist bij een keten van nucleotiden (ribose + fosfaat + base)."
+   }
+  ],
+  "uitleg": "De figuur is niet bewaard: herken de molecule aan haar kenmerken. De prof zei uitdrukkelijk dat ze zo'n structuur laat herkennen.",
+  "klassieker": false,
+  "eigenUitwerking": false,
+  "onvolledig": true,
+  "figuur": {
+   "beschrijving": "Structuurformule van een biomolecule (steroïd, schildklierhormoon, aminozuur of RNA).",
+   "diaSuggestie": "figuren/H1_p044.jpg"
+  },
+  "tand": false,
+  "concepten": [
+   "structuurformules",
+   "steroiden"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:oud:032",
+  "nr": 32,
+  "zitting": "2023-2024",
+  "hoofdstuk": "BT1",
+  "sectie": "Het centrale dogma: van gen tot eiwit",
+  "soort": "feit",
+  "stam": "Een eukaryote cel maakt verschillende eiwitten uit één gen door:",
+  "opties": [
+   {
+    "tekst": "Exonen op verschillende manieren aan elkaar te zetten via alternatieve splicing",
+    "juist": true,
+    "waarom": "Zo ontstaan uit één pre-mRNA verschillende mRNA's."
+   },
+   {
+    "tekst": "Introns (aan elkaar te zetten)",
+    "juist": false,
+    "waarom": "Introns worden altijd verwijderd."
+   },
+   {
+    "tekst": "Het leesraam te verschuiven",
+    "juist": false,
+    "waarom": "Een verschoven leesraam is een frameshift, geen manier om bewust varianten te maken."
+   },
+   {
+    "tekst": "Exonen en introns (in wisselende combinaties te behouden)",
+    "juist": false,
+    "waarom": "Introns blijven niet behouden."
+   }
+  ],
+  "uitleg": "Alternatieve splicing. Zie vraag 8.",
+  "klassieker": true,
+  "eigenUitwerking": false,
+  "onvolledig": false,
+  "figuur": null,
+  "tand": false,
+  "concepten": [
+   "alternatieve-splicing"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:oud:033",
+  "nr": 33,
+  "zitting": "2023-2024",
+  "hoofdstuk": "BT4",
+  "sectie": "Kenmerken",
+  "soort": "feit",
+  "stam": "Waar start een actiepotentiaal?",
+  "opties": [
+   {
+    "tekst": "Dendrieten",
+    "juist": false,
+    "waarom": "Dendrieten maken alleen graduele potentialen."
+   },
+   {
+    "tekst": "Axonsynaps (axonuiteinde)",
+    "juist": false,
+    "waarom": "Daar komt de actiepotentiaal aan; hij start er niet."
+   },
+   {
+    "tekst": "Overgang cellichaam–begin axon (axonheuvel)",
+    "juist": true,
+    "waarom": "Daar zitten de meeste spanningsafhankelijke Na⁺-kanalen en worden alle graduele potentialen opgeteld."
+   },
+   {
+    "tekst": "Dendritische boom",
+    "juist": false,
+    "waarom": "Ook de dendritische boom maakt alleen graduele potentialen."
+   }
+  ],
+  "uitleg": "De actiepotentiaal start aan de axonheuvel (initieel segment).",
+  "klassieker": true,
+  "eigenUitwerking": false,
+  "onvolledig": false,
+  "figuur": null,
+  "tand": false,
+  "concepten": [
+   "actiepotentiaal",
+   "axonheuvel"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:oud:034",
+  "nr": 34,
+  "zitting": "2023-2024",
+  "hoofdstuk": "BT5",
+  "sectie": "Andere mechanoreceptoren",
+  "soort": "feit",
+  "stam": "Iemand tikt op je rug. Wat gebeurt er?",
+  "opties": [
+   {
+    "tekst": "Drukreceptoren (mechanoreceptoren) zetten het drukverschil om en geven het door aan sensorische neuronen",
+    "juist": true,
+    "waarom": "Een tik is een onschuldige mechanische prikkel."
+   },
+   {
+    "tekst": "De druk beschadigt zenuwuiteinden",
+    "juist": false,
+    "waarom": "Er is geen beschadiging; dat zou pijn via nociceptoren zijn."
+   }
+  ],
+  "uitleg": "Een tik prikkelt mechanoreceptoren; er is geen weefselschade.",
+  "klassieker": true,
+  "eigenUitwerking": false,
+  "onvolledig": false,
+  "figuur": null,
+  "tand": false,
+  "concepten": [
+   "mechanoreceptor"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:oud:035",
+  "nr": 35,
+  "zitting": "2023-2024",
+  "hoofdstuk": "BT8",
+  "sectie": "De Bohr-verschuiving",
+  "soort": "gevolg",
+  "stam": "Bij gelijke pO₂ daalt de pH. Dan is er:",
+  "opties": [
+   {
+    "tekst": "Meer dissociatie van O₂ uit oxyhemoglobine",
+    "juist": true,
+    "waarom": "H⁺ verlaagt de affiniteit van hemoglobine voor O₂ (Bohr-effect): de curve schuift naar rechts en Hb geeft meer O₂ af."
+   },
+   {
+    "tekst": "Minder dissociatie van O₂ uit oxyhemoglobine",
+    "juist": false,
+    "waarom": "Dat zou gebeuren bij een stijgende pH (curve naar links)."
+   },
+   {
+    "tekst": "Geen dissociatie van O₂ uit oxyhemoglobine",
+    "juist": false,
+    "waarom": "Hb blijft O₂ afgeven; de pH-daling versterkt dat."
+   },
+   {
+    "tekst": "Geen invloed",
+    "juist": false,
+    "waarom": "De pH beïnvloedt de affiniteit wel: dat is het Bohr-effect."
+   }
+  ],
+  "uitleg": "Lagere pH → curve naar rechts → meer O₂-afgifte: precies wat een zure, werkende spier nodig heeft.",
+  "klassieker": true,
+  "eigenUitwerking": false,
+  "onvolledig": false,
+  "figuur": null,
+  "tand": false,
+  "concepten": [
+   "bohr-effect",
+   "dissociatiecurve"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:oud:036",
+  "nr": 36,
+  "zitting": "2023-2024",
+  "hoofdstuk": "BT6",
+  "sectie": "De pancreas: een direct endocrien systeem",
+  "soort": "feit",
+  "stam": "Om de bloedsuiker te verhogen:",
+  "opties": [
+   {
+    "tekst": "Insuline verhogen",
+    "juist": false,
+    "waarom": "Insuline verlaagt de bloedsuiker."
+   },
+   {
+    "tekst": "Insuline verlagen",
+    "juist": false,
+    "waarom": "Minder insuline vermindert de opname in de cellen, maar is niet het actieve mechanisme om de glucose te verhogen."
+   },
+   {
+    "tekst": "Glucagon verhogen",
+    "juist": true,
+    "waarom": "Glucagon (α-cellen) stimuleert in de lever de glycogenolyse en de gluconeogenese."
+   }
+  ],
+  "uitleg": "Glucagon verhoogt actief de bloedsuiker; het verwachte antwoord is glucagon.",
+  "klassieker": true,
+  "eigenUitwerking": false,
+  "onvolledig": false,
+  "figuur": null,
+  "tand": false,
+  "concepten": [
+   "insuline-glucagon"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:oud:037",
+  "nr": 37,
+  "zitting": "2023-2024",
+  "hoofdstuk": "BT2",
+  "sectie": "Tandontwikkeling: een voorbeeld van opeenvolgende, wederzijdse inductie",
+  "soort": "feit",
+  "stam": "Uit welk kiemblad ontstaan de tanden?",
+  "opties": [
+   {
+    "tekst": "Ectoderm",
+    "juist": true,
+    "waarom": "Glazuur komt van het mondepitheel (ectoderm); dentine, pulpa en cement komen van het ectomesenchym uit de neurale lijst, die zelf ectodermaal is."
+   },
+   {
+    "tekst": "Mesoderm",
+    "juist": false,
+    "waarom": "Het 'mesenchym' van de tand is ectomesenchym uit de neurale lijst, geen mesoderm."
+   },
+   {
+    "tekst": "Endoderm",
+    "juist": false,
+    "waarom": "Endoderm vormt de bekleding van darm en luchtwegen, niet de tand."
+   },
+   {
+    "tekst": "Ecto- en mesoderm",
+    "juist": false,
+    "waarom": "De valkuil: het tandmesenchym lijkt mesoderm, maar komt van de (ectodermale) neurale lijst."
+   }
+  ],
+  "uitleg": "Tanden zijn volledig ectodermaal: mondepitheel + ectomesenchym van de neurale lijst.",
+  "klassieker": false,
+  "eigenUitwerking": false,
+  "onvolledig": false,
+  "figuur": null,
+  "tand": true,
+  "concepten": [
+   "kiembladen",
+   "tandontwikkeling",
+   "neurale-lijst"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:oud:038",
+  "nr": 38,
+  "zitting": "2023-2024",
+  "hoofdstuk": "BT10",
+  "sectie": "De ontstekingsreactie",
+  "soort": "volgorde",
+  "stam": "Een snijwonde door papier. Zet in de juiste volgorde: (A) histamine, (B) macrofagen, (C) bacteriën dringen binnen, (D) T-helpercellen.",
+  "opties": [
+   {
+    "tekst": "C → A → B → D",
+    "juist": true,
+    "waarom": "Bacteriën dringen binnen; mestcellen zetten histamine vrij (ontsteking); fagocyten komen ter plaatse (eerst neutrofielen, dan macrofagen); later volgt antigeenpresentatie aan T-helpercellen."
+   },
+   {
+    "tekst": "C → B → A → D",
+    "juist": false,
+    "waarom": "Histamine komt eerst vrij en lokt de ontsteking uit die de fagocyten aantrekt.",
+    "aangevuld": true
+   },
+   {
+    "tekst": "A → C → B → D",
+    "juist": false,
+    "waarom": "Histamine wordt pas vrijgezet als reactie op de verwonding en binnendringende bacteriën.",
+    "aangevuld": true
+   },
+   {
+    "tekst": "C → A → D → B",
+    "juist": false,
+    "waarom": "Het verworven immuunsysteem (T-helpercellen) komt pas later, na antigeenpresentatie door o.a. macrofagen.",
+    "aangevuld": true
+   }
+  ],
+  "uitleg": "Eerst het binnendringen, dan de aangeboren respons (histamine, fagocyten), pas daarna de verworven respons (T-helpercellen).",
+  "klassieker": false,
+  "eigenUitwerking": false,
+  "onvolledig": false,
+  "figuur": {
+   "beschrijving": "Schema van de ontstekingsreactie bij een wonde.",
+   "diaSuggestie": "figuren/H10_p025.jpg"
+  },
+  "tand": false,
+  "concepten": [
+   "ontsteking",
+   "aangeboren-verworven"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:oud:039",
+  "nr": 39,
+  "zitting": "2023-2024",
+  "hoofdstuk": "BT4",
+  "sectie": "Graduele potentialen",
+  "soort": "feit",
+  "stam": "Graduele potentialen ontstaan door:",
+  "opties": [
+   {
+    "tekst": "Opening van ligand-gemedieerde Na⁺-kanalen",
+    "juist": true,
+    "waarom": "Bv. een neurotransmitter die bindt op het postsynaptische membraan."
+   },
+   {
+    "tekst": "Sluiting van ligand-gemedieerde Na⁺-kanalen",
+    "juist": false,
+    "waarom": "Sluiten laat geen Na⁺ instromen en geeft geen depolarisatie."
+   },
+   {
+    "tekst": "Opening van spanningsafhankelijke kanalen",
+    "juist": false,
+    "waarom": "Spanningsafhankelijke kanalen zijn verantwoordelijk voor de actiepotentiaal."
+   },
+   {
+    "tekst": "Sluiting van spanningsafhankelijke kanalen",
+    "juist": false,
+    "waarom": "Dat is geen mechanisme voor graduele potentialen."
+   }
+  ],
+  "uitleg": "Graduele potentialen: ligandafhankelijke kanalen. Actiepotentiaal: spanningsafhankelijke kanalen.",
+  "klassieker": true,
+  "eigenUitwerking": false,
+  "onvolledig": false,
+  "figuur": null,
+  "tand": false,
+  "concepten": [
+   "graduele-potentiaal"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:oud:040",
+  "nr": 40,
+  "zitting": "2023-2024",
+  "hoofdstuk": "BT5",
+  "sectie": "De opbouw van de retina: het licht komt van de \"verkeerde\" kant",
+  "soort": "feit",
+  "stam": "Licht valt in de retina eerst op:",
+  "opties": [
+   {
+    "tekst": "Ganglioncellen",
+    "juist": true,
+    "waarom": "De retina is omgekeerd gebouwd: het licht gaat eerst door de ganglioncellen en de tussenliggende cellen."
+   },
+   {
+    "tekst": "Amacriene cellen",
+    "juist": false,
+    "waarom": "Die liggen in de tussenlaag, niet als eerste in de lichtweg."
+   },
+   {
+    "tekst": "Fotoreceptoren",
+    "juist": false,
+    "waarom": "De fotoreceptoren liggen achteraan; het licht bereikt ze als laatste."
+   },
+   {
+    "tekst": "Radiale glia",
+    "juist": false,
+    "waarom": "Dat is geen laag die het licht als eerste treft."
+   }
+  ],
+  "uitleg": "Omgekeerde retina: ganglioncellen eerst, fotoreceptoren achteraan.",
+  "klassieker": true,
+  "eigenUitwerking": false,
+  "onvolledig": false,
+  "figuur": {
+   "beschrijving": "Doorsnede van de retina met de lagen en de richting van het licht.",
+   "diaSuggestie": "figuren/H5_p019.jpg"
+  },
+  "tand": false,
+  "concepten": [
+   "retina"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:oud:041",
+  "nr": 41,
+  "zitting": "2023-2024",
+  "hoofdstuk": "BT10",
+  "sectie": "Sepsis",
+  "soort": "feit",
+  "stam": "Wat is de oorzaak van sepsis?",
+  "opties": [
+   {
+    "tekst": "Een ontspoorde reactie op een virus",
+    "juist": false,
+    "waarom": "Sepsis zoals de cursus ze beschrijft, ontstaat door bacteriën in de bloedbaan."
+   },
+   {
+    "tekst": "Bacteriën in de bloedbaan",
+    "juist": true,
+    "waarom": "Die verspreiden zich over het hele lichaam en lokken overal tegelijk een ontspoorde ontstekingsreactie uit: lekkende vaten, oedeem, bloeddrukval, orgaanfalen."
+   }
+  ],
+  "uitleg": "Sepsis: bacteriën in de bloedbaan → systemische ontstekingsreactie.",
+  "klassieker": false,
+  "eigenUitwerking": false,
+  "onvolledig": false,
+  "figuur": null,
+  "tand": false,
+  "concepten": [
+   "sepsis",
+   "ontsteking"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:oud:042",
+  "nr": 42,
+  "zitting": "2023-2024",
+  "hoofdstuk": "BT2",
+  "sectie": "De blastocyst: eerste differentiatie",
+  "soort": "experiment",
+  "stam": "(Vraag niet overgeleverd: over embryoscreening.) Waarom kan men bij embryoscreening na IVF één blastomeer van een 8-cellig embryo wegnemen zonder het embryo te schaden?",
+  "opties": [
+   {
+    "tekst": "Omdat de blastomeren nog totipotent en gelijkwaardig zijn: de overige cellen vormen gewoon een volledig embryo",
+    "juist": true,
+    "waarom": "'Het embryo kan niet tellen.'",
+    "aangevuld": true
+   },
+   {
+    "tekst": "Omdat die blastomeer al gedetermineerd was tot placenta",
+    "juist": false,
+    "waarom": "Op dag 3 zijn de blastomeren nog totipotent en gelijkwaardig.",
+    "aangevuld": true
+   },
+   {
+    "tekst": "Omdat het embryo de weggenomen cel later uit de trofoblast herstelt",
+    "juist": false,
+    "waarom": "Er wordt niets hersteld: de overige cellen volstaan omdat ze totipotent zijn.",
+    "aangevuld": true
+   },
+   {
+    "tekst": "Omdat men de cel na de test terugplaatst",
+    "juist": false,
+    "waarom": "De weggenomen cel wordt getest en niet teruggeplaatst; alleen een niet-aangetast embryo wordt teruggeplaatst.",
+    "aangevuld": true
+   }
+  ],
+  "uitleg": "Na IVF neemt men op dag 3 bij een 8-cellig embryo één blastomeer weg en test die op een erfelijke afwijking. Dat kan omdat de blastomeren nog totipotent/gelijkwaardig zijn.",
+  "klassieker": false,
+  "eigenUitwerking": false,
+  "onvolledig": true,
+  "figuur": null,
+  "tand": false,
+  "concepten": [
+   "embryoscreening",
+   "stamcelpotentie"
+  ],
+  "teControleren": true,
+  "reden": "De oorspronkelijke vraag is niet overgeleverd; stam en opties zijn opgesteld vanuit Z2."
+ },
+ {
+  "id": "bt:oud:043",
+  "nr": 43,
+  "zitting": "2023-2024",
+  "hoofdstuk": "BT3",
+  "sectie": "Yamanaka: geïnduceerde pluripotente stamcellen (2006)",
+  "soort": "feit",
+  "stam": "Welke cellen kunnen in het labo NIET gebruikt worden om rode bloedcellen te maken?",
+  "opties": [
+   {
+    "tekst": "Rode bloedcellen",
+    "juist": true,
+    "waarom": "Ze hebben (bij zoogdieren) geen kern: er is geen DNA om te reprogrammeren of te laten delen."
+   },
+   {
+    "tekst": "Embryonale stamcellen",
+    "juist": false,
+    "waarom": "Die zijn pluripotent en kunnen bloedcellen maken."
+   },
+   {
+    "tekst": "Beenmergcellen",
+    "juist": false,
+    "waarom": "Het beenmerg bevat hematopoëtische stamcellen."
+   },
+   {
+    "tekst": "iPS-cellen",
+    "juist": false,
+    "waarom": "iPS-cellen zijn pluripotent."
+   }
+  ],
+  "uitleg": "Rode bloedcellen zijn kernloos, volledig gedifferentieerd en delen niet.",
+  "klassieker": false,
+  "eigenUitwerking": false,
+  "onvolledig": false,
+  "figuur": null,
+  "tand": false,
+  "concepten": [
+   "ips",
+   "stamcelpotentie"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:oud:044",
+  "nr": 44,
+  "zitting": "werkzitting 2",
+  "hoofdstuk": "BT4",
+  "sectie": "Neurotransmitters",
+  "soort": "gevolg",
+  "stam": "Juist of fout? Een inhibitor van acetylcholinesterase zal skeletspiercontracties verhogen.",
+  "opties": [
+   {
+    "tekst": "Juist",
+    "juist": true,
+    "waarom": "Zonder afbraak blijft ACh langer in de neuromusculaire spleet en stimuleert het de nicotinerge receptoren van de spiervezel langer en sterker."
+   },
+   {
+    "tekst": "Fout",
+    "juist": false,
+    "waarom": "Acetylcholinesterase breekt ACh af; remmen ervan verlengt het ACh-effect en versterkt dus de contractie."
+   }
+  ],
+  "uitleg": "Juist. Vergelijk vraag 3.",
+  "klassieker": true,
+  "eigenUitwerking": true,
+  "onvolledig": false,
+  "figuur": null,
+  "tand": false,
+  "concepten": [
+   "acetylcholine",
+   "synaps"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:oud:045",
+  "nr": 45,
+  "zitting": "werkzitting 2",
+  "hoofdstuk": "BT4",
+  "sectie": "Neurotransmitters",
+  "soort": "gevolg",
+  "stam": "GABA bindt op GABA_B-receptoren in het axonuiteinde van een neuron dat glutamaat vrijzet, en remt daar de spanningsafhankelijke Ca²⁺-kanalen. Wat is het meest waarschijnlijke gevolg?",
+  "opties": [
+   {
+    "tekst": "Er wordt meer glutamaat vrijgezet, waardoor de kans op een actiepotentiaal in het postsynaptische neuron toeneemt.",
+    "juist": false,
+    "waarom": "Minder Ca²⁺-instroom geeft minder, niet meer exocytose."
+   },
+   {
+    "tekst": "Er wordt minder glutamaat vrijgezet, waardoor de membraanpotentiaal van het postsynaptische neuron hyperpolariseert.",
+    "juist": false,
+    "waarom": "Minder glutamaat betekent minder depolarisatie, geen hyperpolarisatie: het wegvallen van een excitatie is geen inhibitie van het postsynaptische membraan."
+   },
+   {
+    "tekst": "De kans op een excitatorische postsynaptische potentiaal neemt af.",
+    "juist": true,
+    "waarom": "Minder Ca²⁺-instroom → minder exocytose van glutamaat → minder (en kleinere) EPSP's."
+   },
+   {
+    "tekst": "De vrijzetting van glutamaat door het neuron blijft ongewijzigd.",
+    "juist": false,
+    "waarom": "Ca²⁺-instroom is nodig voor exocytose; remming vermindert de vrijzetting."
+   }
+  ],
+  "uitleg": "Presynaptische remming: minder Ca²⁺ → minder glutamaat → minder EPSP's.",
+  "klassieker": false,
+  "eigenUitwerking": true,
+  "onvolledig": false,
+  "figuur": null,
+  "tand": false,
+  "concepten": [
+   "synaps",
+   "presynaptische-remming"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:oud:046",
+  "nr": 46,
+  "zitting": "werkzitting 2",
+  "hoofdstuk": "BT4",
+  "sectie": "Wat als je kanalen blokkeert of openhoudt?",
+  "soort": "gevolg",
+  "stam": "De veren van de pitohui bevatten een toxine dat spanningsafhankelijke Na⁺-kanalen openhoudt. Juist of fout? Een roofdier dat de vogel opeet, raakt verlamd omdat het geen actiepotentialen meer kan genereren.",
+  "opties": [
+   {
+    "tekst": "Juist",
+    "juist": true,
+    "waarom": "De membraan blijft gedepolariseerd en kan niet repolariseren; zonder terugkeer naar de rustpotentiaal ontstaan geen nieuwe actiepotentialen: zenuwen en spieren vallen stil."
+   },
+   {
+    "tekst": "Fout",
+    "juist": false,
+    "waarom": "Openblijvende Na⁺-kanalen geven geen extra actiepotentialen maar een blijvende depolarisatie, waardoor geen nieuwe AP's meer kunnen ontstaan."
+   }
+  ],
+  "uitleg": "Juist.",
+  "klassieker": true,
+  "eigenUitwerking": true,
+  "onvolledig": false,
+  "figuur": null,
+  "tand": false,
+  "concepten": [
+   "actiepotentiaal",
+   "na-kanalen"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:oud:047",
+  "nr": 47,
+  "zitting": "werkzitting 2",
+  "hoofdstuk": "BT4",
+  "sectie": "Wat als je kanalen blokkeert of openhoudt?",
+  "soort": "beeld",
+  "stam": "Na toediening van een stof is de actiepotentiaal even hoog, maar daalt hij veel trager en zonder undershoot (rode stippellijn). Juist of fout? De stof vertraagt het sluiten van de spanningsafhankelijke Na⁺-kanalen.",
+  "opties": [
+   {
+    "tekst": "Juist",
+    "juist": false,
+    "waarom": "Een trage repolarisatie zonder undershoot past bij verminderde K⁺-uitstroom, niet bij Na⁺-kanalen."
+   },
+   {
+    "tekst": "Fout",
+    "juist": true,
+    "waarom": "Stijgende fase en piek zijn normaal; het probleem zit in de repolarisatie en de undershoot ontbreekt. Dat wijst op geblokkeerde of vertraagde K⁺-kanalen. Een vertraagd sluiten van Na⁺-kanalen zou eerder de piek verlengen (plateau)."
+   }
+  ],
+  "uitleg": "Fout: dit patroon past bij geblokkeerde of vertraagde K⁺-kanalen.",
+  "klassieker": true,
+  "eigenUitwerking": true,
+  "onvolledig": false,
+  "figuur": {
+   "beschrijving": "Normale actiepotentiaal (volle lijn) en een actiepotentiaal met normale piek maar trage repolarisatie zonder undershoot (rode stippellijn).",
+   "diaSuggestie": "figuren/H4_p019.jpg"
+  },
+  "tand": false,
+  "concepten": [
+   "actiepotentiaal",
+   "k-kanalen"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:oud:048",
+  "nr": 48,
+  "zitting": "werkzitting 2",
+  "hoofdstuk": "BT4",
+  "sectie": "Autonoom (vegetatief) zenuwstelsel",
+  "soort": "gevolg",
+  "stam": "Juist of fout? Het blokkeren van acetylcholinereceptoren in het hart vertraagt de hartslag.",
+  "opties": [
+   {
+    "tekst": "Juist",
+    "juist": false,
+    "waarom": "ACh vertraagt het hart; de receptoren blokkeren haalt de rem weg."
+   },
+   {
+    "tekst": "Fout",
+    "juist": true,
+    "waarom": "In het hart werkt ACh via de parasympathicus (n. vagus, muscarinereceptoren) en vertraagt het de hartslag. Blokkeer je die receptoren (bv. atropine), dan valt die rem weg: de hartslag versnelt."
+   }
+  ],
+  "uitleg": "Fout: de hartslag versnelt.",
+  "klassieker": true,
+  "eigenUitwerking": true,
+  "onvolledig": false,
+  "figuur": null,
+  "tand": false,
+  "concepten": [
+   "autonoom-zenuwstelsel",
+   "acetylcholine"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:oud:049",
+  "nr": 49,
+  "zitting": "werkzitting 2",
+  "hoofdstuk": "BT4",
+  "sectie": "Autonoom (vegetatief) zenuwstelsel",
+  "soort": "beeld",
+  "stam": "Een figuur toont banen vanuit het CZS: neuron A gaat rechtstreeks naar het bijniermerg (dat in het bloed afgeeft); neuron B gaat van een ganglion naar de hartspiercellen. Welk type neuron zijn A en B?",
+  "opties": [
+   {
+    "tekst": "A en B zijn sympathische postganglionaire neuronen.",
+    "juist": false,
+    "waarom": "A vertrekt uit het CZS en bezenuwt het bijniermerg rechtstreeks: dat is preganglionair."
+   },
+   {
+    "tekst": "A is een sympathisch preganglionair neuron en B een sympathisch postganglionair neuron.",
+    "juist": true,
+    "waarom": "Het bijniermerg is een gemodificeerd sympathisch ganglion, rechtstreeks bezenuwd door een preganglionaire vezel; B vertrekt vanuit een ganglion naar het hart."
+   },
+   {
+    "tekst": "A is een parasympathisch preganglionair neuron en B een sympathisch postganglionair neuron.",
+    "juist": false,
+    "waarom": "Het bijniermerg wordt sympathisch bezenuwd."
+   },
+   {
+    "tekst": "A en B zijn somatische motorneuronen.",
+    "juist": false,
+    "waarom": "Somatische motorneuronen bezenuwen skeletspieren, geen bijniermerg of hartspier."
+   }
+  ],
+  "uitleg": "Bijniermerg = gemodificeerd sympathisch ganglion → preganglionair; ganglion → hart = sympathisch postganglionair.",
+  "klassieker": false,
+  "eigenUitwerking": true,
+  "onvolledig": false,
+  "figuur": {
+   "beschrijving": "Schema van drie efferente banen vanuit het CZS: A rechtstreeks naar het bijniermerg, B vanuit een ganglion naar de hartspier.",
+   "diaSuggestie": "figuren/H4_p046.jpg"
+  },
+  "tand": false,
+  "concepten": [
+   "autonoom-zenuwstelsel"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:oud:050",
+  "nr": 50,
+  "zitting": "werkzitting 2",
+  "hoofdstuk": "BT4",
+  "sectie": "Autonoom (vegetatief) zenuwstelsel",
+  "soort": "beeld",
+  "stam": "Bij dezelfde figuur: welke neurotransmitter geeft neuron B (sympathisch postganglionair, naar het hart) vooral vrij aan zijn doelwit?",
+  "opties": [
+   {
+    "tekst": "Acetylcholine",
+    "juist": false,
+    "waarom": "ACh geven preganglionaire neuronen en parasympathische postganglionaire neuronen af (uitzondering sympathisch: zweetklieren)."
+   },
+   {
+    "tekst": "Noradrenaline",
+    "juist": true,
+    "waarom": "Sympathische postganglionaire neuronen geven noradrenaline af."
+   },
+   {
+    "tekst": "Adrenaline",
+    "juist": false,
+    "waarom": "Adrenaline komt uit het bijniermerg, niet uit een neuron."
+   },
+   {
+    "tekst": "Dopamine",
+    "juist": false,
+    "waarom": "Dopamine is niet de transmitter van sympathische postganglionaire neuronen."
+   }
+  ],
+  "uitleg": "Sympathisch postganglionair → noradrenaline.",
+  "klassieker": false,
+  "eigenUitwerking": true,
+  "onvolledig": false,
+  "figuur": {
+   "beschrijving": "Zelfde schema als vraag 49.",
+   "diaSuggestie": "figuren/H4_p046.jpg"
+  },
+  "tand": false,
+  "concepten": [
+   "autonoom-zenuwstelsel",
+   "noradrenaline"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:oud:051",
+  "nr": 51,
+  "zitting": "werkzitting 2",
+  "hoofdstuk": "BT4",
+  "sectie": "Synaptische integratie (summatie)",
+  "soort": "rekenen",
+  "stam": "Rustpotentiaal −70 mV, drempel −55 mV. Ter hoogte van het initieel segment treden tegelijk op: EPSP₁ +8 mV, EPSP₂ +6 mV en IPSP −5 mV. Juist of fout? Als de inhiberende input wegvalt, bereikt het neuron de drempel en ontstaat een actiepotentiaal.",
+  "opties": [
+   {
+    "tekst": "Juist",
+    "juist": false,
+    "waarom": "Reken het uit: −70 + 8 + 6 = −56 mV, dat haalt −55 mV niet."
+   },
+   {
+    "tekst": "Fout",
+    "juist": true,
+    "waarom": "Zonder IPSP: −70 + 8 + 6 = −56 mV, nog 1 mV onder de drempel: geen actiepotentiaal. (Met alle inputs: −61 mV.)"
+   }
+  ],
+  "uitleg": "Fout. Reken het altijd uit.",
+  "klassieker": true,
+  "eigenUitwerking": true,
+  "onvolledig": false,
+  "figuur": null,
+  "tand": false,
+  "concepten": [
+   "summatie",
+   "epsp-ipsp"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:oud:052",
+  "nr": 52,
+  "zitting": "werkzitting 2",
+  "hoofdstuk": "BT4",
+  "sectie": "Reflexen",
+  "soort": "gevolg",
+  "stam": "Bij een tik met de reflexhamer op de knie beweegt het onderbeen nauwelijks. Welke verklaring past?",
+  "opties": [
+   {
+    "tekst": "Een afferent neuron, gelegen in het spinale ganglion, is beschadigd.",
+    "juist": true,
+    "waarom": "De kniepeesreflex is een monosynaptische spinale reflex: sensorisch neuron (cellichaam in het spinale ganglion) → motorneuron → quadriceps. Zonder afferent signaal geen reflex."
+   },
+   {
+    "tekst": "De astrocyten zijn beschadigd.",
+    "juist": false,
+    "waarom": "Astrocyten maken geen deel uit van de reflexboog."
+   },
+   {
+    "tekst": "Een zenuw van het parasympathische zenuwstelsel is beschadigd.",
+    "juist": false,
+    "waarom": "De parasympathicus stuurt geen skeletspieren."
+   },
+   {
+    "tekst": "De hersenen kunnen de sensorische input vanuit de knie niet meer verwerken.",
+    "juist": false,
+    "waarom": "Voor een spinale reflex zijn de hersenen niet nodig."
+   }
+  ],
+  "uitleg": "Kniepeesreflex: monosynaptisch, via het ruggenmerg; de hersenen zijn niet nodig.",
+  "klassieker": false,
+  "eigenUitwerking": true,
+  "onvolledig": false,
+  "figuur": null,
+  "tand": false,
+  "concepten": [
+   "reflex"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:oud:053",
+  "nr": 53,
+  "zitting": "werkzitting 2",
+  "hoofdstuk": "BT5",
+  "sectie": "Andere mechanoreceptoren",
+  "soort": "stelling",
+  "stam": "Juist of fout? Baroreceptoren in de aortaboog depolariseren altijd als ze vervormen door uitrekking van de vaatwand.",
+  "opties": [
+   {
+    "tekst": "Juist",
+    "juist": true,
+    "waarom": "Baroreceptoren zijn mechanoreceptoren: uitrekking opent rekgevoelige kationkanalen en het receptoruiteinde depolariseert, meer naarmate de rek groter is. Of er ook een actiepotentiaal ontstaat, hangt af van de drempel."
+   },
+   {
+    "tekst": "Fout",
+    "juist": false,
+    "waarom": "Uitrekking opent rekgevoelige kationkanalen; depolarisatie is de normale reactie."
+   }
+  ],
+  "uitleg": "Juist (in de logica van de cursus). Let op het woord 'altijd': de depolarisatie is altijd, een actiepotentiaal niet noodzakelijk.",
+  "klassieker": true,
+  "eigenUitwerking": true,
+  "onvolledig": false,
+  "figuur": null,
+  "tand": false,
+  "concepten": [
+   "baroreceptor",
+   "mechanoreceptor"
+  ],
+  "teControleren": true,
+  "reden": "Werkzitting zonder officieel antwoord; 'altijd' maakt de stelling dubbelzinnig."
+ },
+ {
+  "id": "bt:oud:054",
+  "nr": 54,
+  "zitting": "werkzitting 2",
+  "hoofdstuk": "BT5",
+  "sectie": "5.2 Van stimulus naar actiepotentiaal",
+  "soort": "rekenen",
+  "stam": "Een mechanoreceptor in het parodontaal ligament reageert op druk op een tand. Rustpotentiaal −70 mV, drempel −55 mV. Stimulus I geeft 10 mV depolarisatie, II 15 mV, III 25 mV. Welke uitspraak is correct?",
+  "opties": [
+   {
+    "tekst": "Bij geen enkele stimulus ontstaat een actiepotentiaal, omdat de receptorpotentiaal kleiner is dan de absolute waarde van de rustpotentiaal.",
+    "juist": false,
+    "waarom": "Vergelijkt met de verkeerde grootheid: het gaat om het bereiken van de drempel (−55 mV)."
+   },
+   {
+    "tekst": "Alleen bij stimulus III ontstaat een actiepotentiaal, omdat de membraanpotentiaal dan voldoende positief geworden is.",
+    "juist": false,
+    "waarom": "Stimulus II brengt de membraan ook op −55 mV: de drempel wordt bereikt."
+   },
+   {
+    "tekst": "Bij stimulus I ontstaat geen actiepotentiaal; bij stimulus II wordt de drempel bereikt en kan een actiepotentiaal ontstaan; bij stimulus III ook.",
+    "juist": true,
+    "waarom": "I: −60 mV (onder de drempel); II: −55 mV (drempel); III: −45 mV (AP, zelfs hogere frequentie)."
+   },
+   {
+    "tekst": "Bij alle drie de stimuli ontstaan actiepotentialen, omdat elke depolarisatie voldoende is.",
+    "juist": false,
+    "waarom": "Stimulus I komt maar tot −60 mV en haalt de drempel niet."
+   }
+  ],
+  "uitleg": "Tel de depolarisatie op bij −70 mV en vergelijk met −55 mV.",
+  "klassieker": true,
+  "eigenUitwerking": true,
+  "onvolledig": false,
+  "figuur": null,
+  "tand": true,
+  "concepten": [
+   "receptorpotentiaal",
+   "mechanoreceptor"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:oud:055",
+  "nr": 55,
+  "zitting": "werkzitting 2",
+  "hoofdstuk": "BT5",
+  "sectie": "5.2 Van stimulus naar actiepotentiaal",
+  "soort": "beeld",
+  "stam": "Je komt dichter bij een bos welriekende bloemen; de reukreceptoren worden sterker geprikkeld. Welk patroon van actiepotentialen in het sensorische neuron past?",
+  "opties": [
+   {
+    "tekst": "Meer actiepotentialen per tijdseenheid (hogere frequentie), met dezelfde amplitude",
+    "juist": true,
+    "waarom": "Alles-of-niets-wet: een sterkere prikkel geeft geen hogere, maar frequentere actiepotentialen."
+   },
+   {
+    "tekst": "Actiepotentialen met een hogere amplitude",
+    "juist": false,
+    "waarom": "De amplitude van een AP ligt vast (alles-of-niets).",
+    "aangevuld": true
+   },
+   {
+    "tekst": "Actiepotentialen met een lagere amplitude",
+    "juist": false,
+    "waarom": "De amplitude verandert niet met de prikkelsterkte.",
+    "aangevuld": true
+   },
+   {
+    "tekst": "Een aanhoudende depolarisatie zonder repolarisatie",
+    "juist": false,
+    "waarom": "Zonder repolarisatie kunnen er geen nieuwe actiepotentialen ontstaan.",
+    "aangevuld": true
+   }
+  ],
+  "uitleg": "Prikkelsterkte wordt gecodeerd in de frequentie van actiepotentialen, niet in hun amplitude.",
+  "klassieker": false,
+  "eigenUitwerking": true,
+  "onvolledig": true,
+  "figuur": {
+   "beschrijving": "Vier sporen van actiepotentialen in de tijd (A–D): verschillende frequenties en amplitudes.",
+   "diaSuggestie": "figuren/H5_p006.jpg"
+  },
+  "tand": false,
+  "concepten": [
+   "frequentiecodering",
+   "alles-of-niets"
+  ],
+  "teControleren": true,
+  "reden": "De patronen A–D zijn alleen als figuur gegeven; de opties zijn beschrijvingen op basis van Z2 (de 'hogere amplitude'-optie is aangevuld)."
+ },
+ {
+  "id": "bt:oud:056",
+  "nr": 56,
+  "zitting": "werkzitting 2",
+  "hoofdstuk": "BT5",
+  "sectie": "Pijn en temperatuur: TRP-kanalen",
+  "soort": "gevolg",
+  "stam": "Iemand eet een chilipeper. De temperatuur van het mondslijmvlies stijgt niet meetbaar, maar het brandt. Welke verklaring is het meest correct?",
+  "opties": [
+   {
+    "tekst": "Capsaïcine beschadigt het mondslijmvlies, waardoor nociceptoren geactiveerd worden.",
+    "juist": false,
+    "waarom": "Er is geen weefselschade nodig."
+   },
+   {
+    "tekst": "Capsaïcine stimuleert TRP-kanalen die normaal op hitte reageren, waardoor sensorische neuronen depolariseren.",
+    "juist": true,
+    "waarom": "De hersenen interpreteren dat als 'hitte'."
+   },
+   {
+    "tekst": "Capsaïcine activeert uitsluitend chemoreceptoren voor de umamismaak, die een hittegevoel veroorzaken.",
+    "juist": false,
+    "waarom": "Umami heeft er niets mee te maken."
+   },
+   {
+    "tekst": "Capsaïcine blokkeert TRP-kanalen die ook op koude reageren.",
+    "juist": false,
+    "waarom": "Capsaïcine activeert het hitte-TRP-kanaal; het blokkeert niets."
+   }
+  ],
+  "uitleg": "Capsaïcine activeert het hitte-TRP-kanaal (vergelijk menthol en het koude-TRP-kanaal, vraag 14).",
+  "klassieker": true,
+  "eigenUitwerking": true,
+  "onvolledig": false,
+  "figuur": null,
+  "tand": true,
+  "concepten": [
+   "trp-kanalen",
+   "thermoreceptor"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:oud:057",
+  "nr": 57,
+  "zitting": "werkzitting 2",
+  "hoofdstuk": "BT5",
+  "sectie": "Smaak",
+  "soort": "gevolg",
+  "stam": "Juist of fout? Een stof die de bitterreceptoren van een smaakreceptorcel blokkeert, verhindert dat die cel een actiepotentiaal genereert als reactie op de bittere stof.",
+  "opties": [
+   {
+    "tekst": "Juist",
+    "juist": false,
+    "waarom": "De smaakreceptorcel maakt zelf geen actiepotentialen."
+   },
+   {
+    "tekst": "Fout",
+    "juist": true,
+    "waarom": "De smaakreceptorcel is een gespecialiseerde epitheelcel die zelf geen actiepotentialen maakt: ze zet neurotransmitter vrij op een sensorisch neuron, en dat neuron maakt de actiepotentialen. De blokker verhindert wel de prikkeling van dat neuron."
+   }
+  ],
+  "uitleg": "Fout.",
+  "klassieker": false,
+  "eigenUitwerking": true,
+  "onvolledig": false,
+  "figuur": null,
+  "tand": true,
+  "concepten": [
+   "smaak",
+   "receptorcel"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:oud:058",
+  "nr": 58,
+  "zitting": "werkzitting 2",
+  "hoofdstuk": "BT5",
+  "sectie": "De opbouw van de retina: het licht komt van de \"verkeerde\" kant",
+  "soort": "stelling",
+  "stam": "Juist of fout? In de retina bereikt licht eerst de fotoreceptorcellen, die met hun axon de optische zenuw vormen.",
+  "opties": [
+   {
+    "tekst": "Juist",
+    "juist": false,
+    "waarom": "Het licht bereikt eerst de ganglioncellen, en hun axonen vormen de oogzenuw."
+   },
+   {
+    "tekst": "Fout",
+    "juist": true,
+    "waarom": "Fout op twee punten: het licht bereikt eerst de ganglioncellen (omgekeerde retina), en de axonen van de ganglioncellen vormen de oogzenuw. Fotoreceptoren maken geen actiepotentialen en hebben geen lang axon."
+   }
+  ],
+  "uitleg": "Fout.",
+  "klassieker": true,
+  "eigenUitwerking": true,
+  "onvolledig": false,
+  "figuur": {
+   "beschrijving": "Doorsnede van de retina met de lichtweg.",
+   "diaSuggestie": "figuren/H5_p019.jpg"
+  },
+  "tand": false,
+  "concepten": [
+   "retina"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:oud:059",
+  "nr": 59,
+  "zitting": "werkzitting 2",
+  "hoofdstuk": "BT6",
+  "sectie": "De neurohypofyse: ADH en oxytocine",
+  "soort": "stelling",
+  "stam": "Juist of fout? De vrijzetting van hormonen uit de neuro- en adenohypofyse wordt gestimuleerd door hypothalamische hormonen die binden op receptoren in de celmembraan van de hypofysecellen.",
+  "opties": [
+   {
+    "tekst": "Juist",
+    "juist": false,
+    "waarom": "Voor de neurohypofyse klopt het niet: daar is de vrijzetting neuronaal (actiepotentialen)."
+   },
+   {
+    "tekst": "Fout",
+    "juist": true,
+    "waarom": "Dat geldt alleen voor de adenohypofyse (releasing hormones via het portale systeem). De neurohypofyse bestaat uit axonuiteinden van hypothalamische neuronen: ADH en oxytocine komen vrij door actiepotentialen in die neuronen."
+   }
+  ],
+  "uitleg": "Fout.",
+  "klassieker": true,
+  "eigenUitwerking": true,
+  "onvolledig": false,
+  "figuur": null,
+  "tand": false,
+  "concepten": [
+   "hypofyse",
+   "adh"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:oud:060",
+  "nr": 60,
+  "zitting": "werkzitting 2",
+  "hoofdstuk": "BT6",
+  "sectie": "Negatieve feedback in het getrapte systeem",
+  "soort": "stelling",
+  "stam": "Juist of fout? De grootte van het effect van schildklierhormonen op hun doelwitcellen kan je afleiden uit de hoeveelheid T4 in het bloed.",
+  "opties": [
+   {
+    "tekst": "Juist",
+    "juist": false,
+    "waarom": "T3 is de actieve vorm; het effect hangt ook af van receptoren en vrije fractie."
+   },
+   {
+    "tekst": "Fout",
+    "juist": true,
+    "waarom": "T4 is vooral een voorloper: in de doelwitcellen wordt het omgezet tot het actieve T3. Het effect hangt ook af van de receptoren in de doelwitcel en van het deel dat vrij is (niet aan dragereiwitten gebonden)."
+   }
+  ],
+  "uitleg": "Fout.",
+  "klassieker": true,
+  "eigenUitwerking": true,
+  "onvolledig": false,
+  "figuur": null,
+  "tand": false,
+  "concepten": [
+   "schildklier-feedback",
+   "t3-t4"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:oud:061",
+  "nr": 61,
+  "zitting": "werkzitting 2",
+  "hoofdstuk": "BT6",
+  "sectie": "Negatieve feedback in het getrapte systeem",
+  "soort": "gevolg",
+  "stam": "Juist of fout? Bij de ziekte van Hashimoto (auto-immuun, weinig T4) verwacht je verhoogde TSH- en TRH-concentraties en mogelijk een gewichtstoename.",
+  "opties": [
+   {
+    "tekst": "Juist",
+    "juist": true,
+    "waarom": "Minder T4/T3 → de negatieve feedback op hypothalamus en hypofyse valt weg → TRH en TSH stijgen. Het metabolisme vertraagt → gewichtstoename, vermoeidheid, kouwelijkheid."
+   },
+   {
+    "tekst": "Fout",
+    "juist": false,
+    "waarom": "Zonder remming door T4/T3 stijgen TRH en TSH; een trager metabolisme geeft gewichtstoename."
+   }
+  ],
+  "uitleg": "Juist.",
+  "klassieker": true,
+  "eigenUitwerking": true,
+  "onvolledig": false,
+  "figuur": null,
+  "tand": false,
+  "concepten": [
+   "schildklier-feedback",
+   "hashimoto"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:oud:062",
+  "nr": 62,
+  "zitting": "werkzitting 2",
+  "hoofdstuk": "BT6",
+  "sectie": "Lipofiele hormonen: steroïden en schildklierhormonen",
+  "soort": "gevolg",
+  "stam": "Cortisol dringt doelwitcellen binnen; in celtype A verandert de expressie van bepaalde genen, in celtype B niet. Welke verklaring past het best?",
+  "opties": [
+   {
+    "tekst": "Cortisol bindt aan een receptor op het celoppervlak; celtype B brengt die receptor niet tot expressie.",
+    "juist": false,
+    "waarom": "Cortisol is een lipofiel steroïd en bindt op een intracellulaire receptor, niet op een membraanreceptor."
+   },
+   {
+    "tekst": "Cortisol bindt rechtstreeks aan het DNA als transcriptiefactor; celtype B laat geen cortisol door zijn membraan.",
+    "juist": false,
+    "waarom": "Cortisol gaat door elk membraan; het bindt eerst op een receptor, het complex werkt als transcriptiefactor."
+   },
+   {
+    "tekst": "Cortisol bindt aan een intracellulaire receptor die een enzymcascade start die ontstekingsbevorderende eiwitten afbreekt; celtype B maakt die eiwitten niet.",
+    "juist": false,
+    "waarom": "Een enzymcascade en eiwitafbraak passen niet bij het werkingsmechanisme van een steroïd."
+   },
+   {
+    "tekst": "Cortisol bindt aan een intracellulaire receptor uit de familie van de nucleaire receptoren; celtype B brengt die receptor mogelijk niet tot expressie.",
+    "juist": true,
+    "waarom": "Het hormoon-receptorcomplex werkt als transcriptiefactor; zonder receptor geen effect."
+   }
+  ],
+  "uitleg": "Steroïden: door het membraan → intracellulaire (nucleaire) receptor → transcriptiefactor.",
+  "klassieker": false,
+  "eigenUitwerking": true,
+  "onvolledig": false,
+  "figuur": null,
+  "tand": false,
+  "concepten": [
+   "lipofiele-hormonen",
+   "cortisol"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:oud:063",
+  "nr": 63,
+  "zitting": "werkzitting 2",
+  "hoofdstuk": "BT6",
+  "sectie": "Negatieve feedback in het getrapte systeem",
+  "soort": "gevolg",
+  "stam": "Een 45-jarige patiënt heeft gewichtstoename op de romp, spierzwakte en hoge bloeddruk; hoog cortisol, laag CRH. Bij een CRH-stimulatietest is ACTH al hoog vóór de injectie en stijgt het er nauwelijks op. Welke verklaring past het best?",
+  "opties": [
+   {
+    "tekst": "Een auto-immuunvernietiging van de bijnierschors",
+    "juist": false,
+    "waarom": "Dan zou er te weinig cortisol zijn."
+   },
+   {
+    "tekst": "Een ACTH-producerende tumor van de adenohypofyse",
+    "juist": true,
+    "waarom": "Het hoge cortisol remt de hypothalamus (laag CRH), maar de tumor maakt autonoom ACTH, dat niet meer op CRH reageert."
+   },
+   {
+    "tekst": "Een verhoogde secretie van CRH door de thalamus",
+    "juist": false,
+    "waarom": "CRH komt uit de hypothalamus, niet de thalamus, en zou dan hoog zijn."
+   },
+   {
+    "tekst": "Een cortisolproducerende tumor van de bijnierschors",
+    "juist": false,
+    "waarom": "Die zou een laag ACTH geven (sterke negatieve feedback)."
+   }
+  ],
+  "uitleg": "Symptomen van te veel cortisol; hoog ACTH dat niet op CRH reageert → autonome ACTH-productie in de hypofyse.",
+  "klassieker": false,
+  "eigenUitwerking": true,
+  "onvolledig": false,
+  "figuur": null,
+  "tand": false,
+  "concepten": [
+   "cortisol-as",
+   "negatieve-feedback"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:oud:064",
+  "nr": 64,
+  "zitting": "werkzitting 2",
+  "hoofdstuk": "BT6",
+  "sectie": "Lipofiele hormonen: steroïden en schildklierhormonen",
+  "soort": "feit",
+  "stam": "Juist of fout? Cortisol kan zowel als tablet als via injectie gegeven worden, terwijl groeihormoon doorgaans via injectie gegeven wordt.",
+  "opties": [
+   {
+    "tekst": "Juist",
+    "juist": true,
+    "waarom": "Cortisol is een klein, lipofiel steroïd dat het spijsverteringskanaal intact passeert. Groeihormoon is een eiwit dat in maag en darm door proteasen verteerd zou worden (net als insuline)."
+   },
+   {
+    "tekst": "Fout",
+    "juist": false,
+    "waarom": "Eiwithormonen zoals groeihormoon worden verteerd en moeten ingespoten worden; steroïden niet."
+   }
+  ],
+  "uitleg": "Juist.",
+  "klassieker": false,
+  "eigenUitwerking": true,
+  "onvolledig": false,
+  "figuur": null,
+  "tand": false,
+  "concepten": [
+   "lipofiele-hormonen",
+   "hydrofiele-hormonen"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:oud:065",
+  "nr": 65,
+  "zitting": "werkzitting 2",
+  "hoofdstuk": "BT6",
+  "sectie": "De pancreas: een direct endocrien systeem",
+  "soort": "beeld",
+  "stam": "Drie grafieken tonen plasmaconcentraties rond een maaltijd. Grafiek 2 stijgt sterk na de maaltijd (eenheid µU/ml). Juist of fout? Grafiek 2 stelt de plasmaconcentratie van glucagon voor.",
+  "opties": [
+   {
+    "tekst": "Juist",
+    "juist": false,
+    "waarom": "Een hormoon dat sterk stijgt na de maaltijd is insuline, niet glucagon."
+   },
+   {
+    "tekst": "Fout",
+    "juist": true,
+    "waarom": "Na een maaltijd stijgt de glucose (grafiek 1) en daarop de insuline (grafiek 2). Glucagon daalt na een koolhydraatrijke maaltijd: dat is grafiek 3 (pg/ml)."
+   }
+  ],
+  "uitleg": "Fout: grafiek 2 is insuline.",
+  "klassieker": true,
+  "eigenUitwerking": true,
+  "onvolledig": false,
+  "figuur": {
+   "beschrijving": "Drie grafieken rond een maaltijd: (1) glucose stijgt, (2) insuline stijgt sterk (µU/ml), (3) glucagon daalt (pg/ml).",
+   "diaSuggestie": "figuren/H6_p026.jpg"
+  },
+  "tand": false,
+  "concepten": [
+   "insuline-glucagon"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:oud:066",
+  "nr": 66,
+  "zitting": "werkzitting 2",
+  "hoofdstuk": "BT4",
+  "sectie": "Autonoom (vegetatief) zenuwstelsel",
+  "soort": "gevolg",
+  "stam": "Na een pasta met zelfgeplukte paddenstoelen krijg je overvloedig speeksel, tranende ogen, buikkrampen en een trage hartslag. Welke stof kan de oorzaak zijn?",
+  "opties": [
+   {
+    "tekst": "Een stof die receptoren voor adrenaline activeert",
+    "juist": false,
+    "waarom": "Adrenaline geeft het omgekeerde (sympathisch: sneller hart, minder speeksel)."
+   },
+   {
+    "tekst": "Een stof die de werking van cortisol nabootst",
+    "juist": false,
+    "waarom": "Past niet bij deze acute autonome symptomen."
+   },
+   {
+    "tekst": "Een stof die receptoren voor acetylcholine activeert",
+    "juist": true,
+    "waarom": "Alle symptomen zijn parasympathisch ('rest and digest'): speeksel, tranen, darmbeweging, trager hart (muscarine)."
+   },
+   {
+    "tekst": "Een stof die de werking van vasopressine nabootst",
+    "juist": false,
+    "waarom": "Vasopressine (ADH) houdt water vast en geeft vasoconstrictie; het verklaart deze symptomen niet."
+   }
+  ],
+  "uitleg": "Parasympathische symptomen → ACh-receptoren (muscarinereceptoren) geactiveerd.",
+  "klassieker": true,
+  "eigenUitwerking": true,
+  "onvolledig": false,
+  "figuur": null,
+  "tand": true,
+  "concepten": [
+   "autonoom-zenuwstelsel",
+   "acetylcholine"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:oud:067",
+  "nr": 67,
+  "zitting": "werkzitting 3",
+  "hoofdstuk": "BT7",
+  "sectie": "Begrippen",
+  "soort": "gevolg",
+  "stam": "Wanneer je veel door je mond ademt, verdampt er water uit het speekselfilmpje op het mondslijmvlies. Wat gebeurt er met de epitheelcellen van het mondslijmvlies?",
+  "opties": [
+   {
+    "tekst": "De concentratie aan H₂O-moleculen in het speekselfilmpje daalt; H₂O-moleculen diffunderen daarom vanuit de epitheelcellen naar het speekselfilmpje.",
+    "juist": false,
+    "waarom": "Beschrijft osmose verkeerd als diffusie van water volgens zijn eigen concentratie, zonder het gevolg voor de cellen."
+   },
+   {
+    "tekst": "De concentratie opgeloste stoffen in het speekselfilmpje stijgt; daardoor verlaten H₂O-moleculen de epitheelcellen door osmose en krimpen ze.",
+    "juist": true,
+    "waarom": "Het speekselfilmpje wordt hypertoon."
+   },
+   {
+    "tekst": "De omgeving van de epitheelcellen wordt hypotoon; daardoor nemen ze water op en zwellen ze.",
+    "juist": false,
+    "waarom": "Door verdamping wordt het filmpje juist hypertoon."
+   },
+   {
+    "tekst": "De osmolariteit van het speekselfilmpje verandert niet; de cellen behouden hun volume.",
+    "juist": false,
+    "waarom": "Verdamping van water verhoogt de osmolariteit."
+   }
+  ],
+  "uitleg": "Verdamping → hypertoon speekselfilmpje → water verlaat de cellen door osmose → de cellen krimpen.",
+  "klassieker": false,
+  "eigenUitwerking": true,
+  "onvolledig": false,
+  "figuur": null,
+  "tand": true,
+  "concepten": [
+   "osmose",
+   "toniciteit"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:oud:068",
+  "nr": 68,
+  "zitting": "werkzitting 3",
+  "hoofdstuk": "BT7",
+  "sectie": "De lus van Henle: een concentratiegradiënt opbouwen",
+  "soort": "gevolg",
+  "stam": "Alle transport over het epitheel van de stijgende lus van Henle wordt geblokkeerd. Welk gevolg heeft dat?",
+  "opties": [
+   {
+    "tekst": "Er wordt meer H₂O onttrokken uit de verzamelbuis en meer geconcentreerde urine geproduceerd.",
+    "juist": false,
+    "waarom": "Zonder gradiënt kan de verzamelbuis juist minder water onttrekken."
+   },
+   {
+    "tekst": "Er kan geen H₂O meer door het epitheel van de stijgende lus, waardoor de osmolariteit van het filtraat niet verandert.",
+    "juist": false,
+    "waarom": "De stijgende tak is sowieso ondoorlaatbaar voor water."
+   },
+   {
+    "tekst": "Het filtraat wordt hypotoon t.o.v. het filtraat in de proximale tubulus.",
+    "juist": false,
+    "waarom": "Het filtraat wordt in de stijgende tak dan juist niet meer verdund."
+   },
+   {
+    "tekst": "De concentratiegradiënt in de medulla vermindert sterk, waardoor het filtraat onderaan de lus minder geconcentreerd is dan normaal.",
+    "juist": true,
+    "waarom": "De stijgende tak pompt NaCl naar het interstitium: de motor van de gradiënt."
+   }
+  ],
+  "uitleg": "De stijgende tak is de motor van de medullaire gradiënt; zonder die motor zakt de gradiënt in.",
+  "klassieker": true,
+  "eigenUitwerking": true,
+  "onvolledig": false,
+  "figuur": null,
+  "tand": false,
+  "concepten": [
+   "lus-van-henle",
+   "tegenstroom"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:oud:069",
+  "nr": 69,
+  "zitting": "werkzitting 3",
+  "hoofdstuk": "BT7",
+  "sectie": "Aldosteron en het RAAS: zout én water vasthouden",
+  "soort": "gevolg",
+  "stam": "Een patiënt heeft schade aan de bijnierschors en maakt minder mineralocorticoïden. Welke verandering verwacht je NIET?",
+  "opties": [
+   {
+    "tekst": "Verhoogd dorstgevoel",
+    "juist": false,
+    "waarom": "Verwacht: minder Na⁺- en waterreabsorptie → lager bloedvolume → dorst."
+   },
+   {
+    "tekst": "Verhoogde urineproductie",
+    "juist": false,
+    "waarom": "Verwacht: minder aldosteron → minder Na⁺- en waterreabsorptie."
+   },
+   {
+    "tekst": "Verhoogde bloeddruk",
+    "juist": true,
+    "waarom": "Minder aldosteron geeft een lager bloedvolume en dus een lagere bloeddruk."
+   },
+   {
+    "tekst": "Verhoogde K⁺-concentratie in het bloed",
+    "juist": false,
+    "waarom": "Verwacht: aldosteron stimuleert de K⁺-secretie; zonder aldosteron stijgt K⁺ in het bloed."
+   }
+  ],
+  "uitleg": "Minder aldosteron → minder Na⁺/water vasthouden, minder K⁺ uitscheiden → meer urine, dorst, lagere bloeddruk, hoger K⁺.",
+  "klassieker": true,
+  "eigenUitwerking": true,
+  "onvolledig": false,
+  "figuur": null,
+  "tand": false,
+  "concepten": [
+   "aldosteron-raas"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:oud:070",
+  "nr": 70,
+  "zitting": "werkzitting 3",
+  "hoofdstuk": "BT7",
+  "sectie": "ANH: zout en water lozen",
+  "soort": "gevolg",
+  "stam": "Je drinkt 500 ml van een isotone drank. Juist of fout? Omdat de plasmaosmolariteit nauwelijks verandert, blijft de ADH-secretie onveranderd en neemt de urineproductie niet toe.",
+  "opties": [
+   {
+    "tekst": "Juist",
+    "juist": false,
+    "waarom": "Ook het bloedvolume stuurt ADH en ANH; een isotone drank vergroot het volume en dus de urineproductie."
+   },
+   {
+    "tekst": "Fout",
+    "juist": true,
+    "waarom": "De osmoreceptoren merken weinig, maar het bloedvolume stijgt: volumereceptoren in de voorkamers en baroreceptoren reageren, de ADH-secretie daalt wat en er komt ANH vrij. De urineproductie neemt dus wel toe, maar minder dan na zuiver water."
+   }
+  ],
+  "uitleg": "Fout.",
+  "klassieker": true,
+  "eigenUitwerking": true,
+  "onvolledig": false,
+  "figuur": null,
+  "tand": false,
+  "concepten": [
+   "adh",
+   "anh"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:oud:071",
+  "nr": 71,
+  "zitting": "werkzitting 3",
+  "hoofdstuk": "BT7",
+  "sectie": "De lus van Henle: een concentratiegradiënt opbouwen",
+  "soort": "beeld",
+  "stam": "Een figuur van een nefron toont A (proximale kronkelbuis), B (onderaan de lus van Henle), C (stijgende tak) en D (distale kronkelbuis). Waar is de concentratie opgeloste stoffen het hoogst?",
+  "opties": [
+   {
+    "tekst": "A (proximale kronkelbuis)",
+    "juist": false,
+    "waarom": "Het filtraat is daar isotoon."
+   },
+   {
+    "tekst": "B (onderaan de lus van Henle)",
+    "juist": true,
+    "waarom": "In de dalende tak gaat water naar het hypertone interstitium; onderaan, diep in de medulla, is het filtraat het meest geconcentreerd."
+   },
+   {
+    "tekst": "C (stijgende tak)",
+    "juist": false,
+    "waarom": "Daar wordt zout verwijderd zonder water: het filtraat verdunt."
+   },
+   {
+    "tekst": "D (distale kronkelbuis)",
+    "juist": false,
+    "waarom": "Het filtraat is daar hypotoon."
+   }
+  ],
+  "uitleg": "Het filtraat is het meest geconcentreerd in de knik onderaan de lus van Henle.",
+  "klassieker": true,
+  "eigenUitwerking": true,
+  "onvolledig": false,
+  "figuur": {
+   "beschrijving": "Nefron met de punten A (proximale kronkelbuis), B (onderaan de lus), C (stijgende tak), D (distale kronkelbuis).",
+   "diaSuggestie": "figuren/H7_p022.jpg"
+  },
+  "tand": false,
+  "concepten": [
+   "lus-van-henle",
+   "osmolariteit-nefron"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:oud:072",
+  "nr": 72,
+  "zitting": "werkzitting 3",
+  "hoofdstuk": "BT7",
+  "sectie": "Proximale tubulus: de massale terugname",
+  "soort": "rekenen",
+  "stam": "Plasma: 140 mM Na⁺, 3,5 mM K⁺, 95 mg/dL glucose, 35 g/L albumine. Welke concentraties verwacht je ongeveer in het kapsel van Bowman en net voor de lus van Henle?",
+  "opties": [
+   {
+    "tekst": "Bowman: 140 mM Na⁺, 3,5 mM K⁺, 95 mg/dL glucose, 0 g/L albumine; voor de lus: 140 mM Na⁺, 3,5 mM K⁺, 0 mg/dL glucose, 0 g/L albumine",
+    "juist": true,
+    "waarom": "Het filtraat heeft dezelfde concentraties aan kleine stoffen als plasma maar geen albumine; de proximale tubulus neemt zout en water in gelijke verhouding terug (concentraties blijven), glucose volledig."
+   },
+   {
+    "tekst": "Bowman: 140 mM Na⁺, 3,5 mM K⁺, 0 mg/dL glucose, 35 g/L albumine; voor de lus: 140 mM Na⁺, 3,5 mM K⁺, 0 mg/dL glucose, 0 g/L albumine",
+    "juist": false,
+    "waarom": "Albumine is te groot voor de filter, en glucose wordt wel gefiltreerd."
+   },
+   {
+    "tekst": "Bowman: 50 mM Na⁺, 0,5 mM K⁺, 10 mg/dL glucose, 0 g/L albumine; voor de lus: 140 mM Na⁺, 3,5 mM K⁺, 0 mg/dL glucose, 0 g/L albumine",
+    "juist": false,
+    "waarom": "Kleine stoffen worden vrij gefiltreerd: in Bowman zijn hun concentraties gelijk aan die van het plasma."
+   },
+   {
+    "tekst": "Bowman: 140 mM Na⁺, 3,5 mM K⁺, 95 mg/dL glucose, 35 g/L albumine; voor de lus: 50 mM Na⁺, 0,5 mM K⁺, 10 mg/dL glucose, 5 g/L albumine",
+    "juist": false,
+    "waarom": "Geen albumine in het filtraat; en de proximale terugname is isotoon, dus de Na⁺- en K⁺-concentraties dalen niet."
+   }
+  ],
+  "uitleg": "Filtraat = plasma zonder eiwitten; proximaal isotone terugname van ±2/3 van zout en water, glucose volledig teruggenomen.",
+  "klassieker": false,
+  "eigenUitwerking": true,
+  "onvolledig": false,
+  "figuur": {
+   "beschrijving": "Schema van het nefron met kapsel van Bowman en proximale tubulus.",
+   "diaSuggestie": "figuren/H7_p020.jpg"
+  },
+  "tand": false,
+  "concepten": [
+   "filtratie",
+   "proximale-tubulus"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:oud:073",
+  "nr": 73,
+  "zitting": "werkzitting 3",
+  "hoofdstuk": "BT8",
+  "sectie": "Kieuwen van beenvissen",
+  "soort": "beeld",
+  "stam": "Vier systemen voor gasuitwisseling: A vissenkieuwen, B vogellong, C zoogdierlong (alveolen), D huidademhaling van een kikker. Welk systeem maakt de meest efficiënte O₂-opname mogelijk?",
+  "opties": [
+   {
+    "tekst": "A (vissenkieuwen)",
+    "juist": true,
+    "waarom": "Tegenstroomprincipe: water en bloed stromen in tegengestelde richting, zodat er over de hele lengte een pO₂-verschil blijft en het bloed bijna de pO₂ van het water bereikt."
+   },
+   {
+    "tekst": "B (vogellong)",
+    "juist": false,
+    "waarom": "Met parabronchi en dwarsstroom het efficiëntste systeem voor lucht, maar het haalt het tegenstroomrendement niet."
+   },
+   {
+    "tekst": "C (zoogdierlong)",
+    "juist": false,
+    "waarom": "Alveolen zijn minder efficiënt dan de vogellong en de kieuwen."
+   },
+   {
+    "tekst": "D (huidademhaling van een kikker)",
+    "juist": false,
+    "waarom": "Huidademhaling heeft geen tegenstroomopstelling en een beperkt oppervlak."
+   }
+  ],
+  "uitleg": "Tegenstroom (kieuwen) is het efficiëntst.",
+  "klassieker": false,
+  "eigenUitwerking": true,
+  "onvolledig": false,
+  "figuur": {
+   "beschrijving": "Vier schema's van gasuitwisseling: tegenstroom (kieuw), dwarsstroom (vogellong), alveolair (zoogdier), huid (kikker).",
+   "diaSuggestie": "figuren/H8_p006.jpg"
+  },
+  "tand": false,
+  "concepten": [
+   "tegenstroom",
+   "ademhaling-vergelijkend"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:oud:074",
+  "nr": 74,
+  "zitting": "werkzitting 3",
+  "hoofdstuk": "BT8",
+  "sectie": "De Bohr-verschuiving",
+  "soort": "beeld",
+  "stam": "Indische ganzen vliegen in hypoxische omstandigheden. Hun O₂-dissociatiecurve (A) ligt links van die van de tamme eend (B). Welke uitspraak is juist?",
+  "opties": [
+   {
+    "tekst": "Het hemoglobine van de Indische gans heeft een hogere affiniteit voor O₂; daardoor kan de gans bij hypoxie gemakkelijk O₂ opnemen in de longen en afgeven in de weefsels.",
+    "juist": true,
+    "waarom": "Links = hogere affiniteit; in de weefsels daalt de pO₂ verder en ligt de curve op haar steile deel, zodat er voldoende O₂ vrijkomt."
+   },
+   {
+    "tekst": "Het hemoglobine van de Indische gans heeft een lagere affiniteit voor O₂, wat nodig is bij hypoxie om de weefsels van O₂ te voorzien.",
+    "juist": false,
+    "waarom": "Een curve die links ligt, betekent een hogere affiniteit."
+   },
+   {
+    "tekst": "Het hemoglobine van de gans heeft een lagere P50; de gans neemt O₂ gemakkelijker op maar geeft het niet gemakkelijk af.",
+    "juist": false,
+    "waarom": "Juist over de lagere P50, maar de conclusie klopt niet: in de weefsels komt nog voldoende O₂ vrij."
+   },
+   {
+    "tekst": "Bij dezelfde lage pO₂ is het hemoglobine van de gans sterker verzadigd, wat wijst op een lagere affiniteit.",
+    "juist": false,
+    "waarom": "Sterker verzadigd bij dezelfde pO₂ betekent een hogere affiniteit; de stelling is intern tegenstrijdig."
+   }
+  ],
+  "uitleg": "Curve links → lagere P50 → hogere affiniteit → betere O₂-opname bij een lage pO₂.",
+  "klassieker": true,
+  "eigenUitwerking": true,
+  "onvolledig": false,
+  "figuur": {
+   "beschrijving": "Twee O₂-dissociatiecurves: Indische gans (links) en tamme eend (rechts).",
+   "diaSuggestie": "figuren/H8_p019.jpg"
+  },
+  "tand": false,
+  "concepten": [
+   "dissociatiecurve",
+   "bohr-effect"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:oud:075",
+  "nr": 75,
+  "zitting": "werkzitting 3",
+  "hoofdstuk": "BT8",
+  "sectie": "Regeling: CO₂ (de pH) stuurt de ademhaling",
+  "soort": "gevolg",
+  "stam": "Een proefpersoon ademt enkele minuten een gasmengsel in met meer CO₂, terwijl O₂ 21% blijft. Welke verandering verwacht je NIET?",
+  "opties": [
+   {
+    "tekst": "De centrale chemoreceptoren worden sterker geprikkeld.",
+    "juist": false,
+    "waarom": "Verwacht: meer CO₂ → meer H⁺ in het hersenvocht."
+   },
+   {
+    "tekst": "Het ademvolume en de ademfrequentie nemen toe.",
+    "juist": false,
+    "waarom": "Verwacht: de chemoreceptoren sturen de ademhaling op."
+   },
+   {
+    "tekst": "De bicarbonaatconcentratie in het bloed neemt toe.",
+    "juist": false,
+    "waarom": "Verwacht: CO₂ + H₂O ⇌ H⁺ + HCO₃⁻ schuift naar rechts."
+   },
+   {
+    "tekst": "De pH van het bloed neemt toe.",
+    "juist": true,
+    "waarom": "Meer CO₂ geeft meer H⁺: de pH daalt."
+   }
+  ],
+  "uitleg": "Meer CO₂ → meer H⁺ en HCO₃⁻ → pH daalt → chemoreceptoren → meer ventilatie. (In de werkzittingsbundel staat 'CO': dat is een verloren subscript, bedoeld is CO₂.)",
+  "klassieker": true,
+  "eigenUitwerking": true,
+  "onvolledig": false,
+  "figuur": null,
+  "tand": false,
+  "concepten": [
+   "ventilatie-ph",
+   "chemoreceptoren"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:oud:076",
+  "nr": 76,
+  "zitting": "werkzitting 3",
+  "hoofdstuk": "BT8",
+  "sectie": "8.7 Ademhalingsaandoeningen",
+  "soort": "gevolg",
+  "stam": "Bij longfibrose wordt het longweefsel dikker en stijver. Welke uitspraak is NIET correct?",
+  "opties": [
+   {
+    "tekst": "De arteriële pO₂ is lager dan normaal door verminderde diffusie.",
+    "juist": false,
+    "waarom": "Correct: de dikkere wand vergroot de diffusieafstand (Fick)."
+   },
+   {
+    "tekst": "Bij longfibrose wordt vooral de uitademing bemoeilijkt.",
+    "juist": true,
+    "waarom": "Een stijve long is moeilijk uit te zetten: vooral de inademing kost meer kracht. Moeilijke uitademing past bij obstructie (astma, COPD)."
+   },
+   {
+    "tekst": "Het anatomisch dode volume wijzigt niet.",
+    "juist": false,
+    "waarom": "Correct: de luchtwegen veranderen niet."
+   },
+   {
+    "tekst": "Er is meer kracht nodig om de longen bij het inademen uit te zetten.",
+    "juist": false,
+    "waarom": "Correct: de long is stijver."
+   }
+  ],
+  "uitleg": "Longfibrose is restrictief: moeilijke inademing en grotere diffusieafstand.",
+  "klassieker": false,
+  "eigenUitwerking": true,
+  "onvolledig": false,
+  "figuur": null,
+  "tand": false,
+  "concepten": [
+   "longaandoeningen",
+   "wet-van-fick"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:oud:077",
+  "nr": 77,
+  "zitting": "werkzitting 3",
+  "hoofdstuk": "BT9",
+  "sectie": "Vasoconstrictie, vasodilatatie en precapillaire sfincters",
+  "soort": "gevolg",
+  "stam": "Bij inspanning stijgt de O₂-behoefte van de actieve skeletspieren. Welke verandering draagt NIET bij aan een verhoogde O₂-levering aan die spieren?",
+  "opties": [
+   {
+    "tekst": "Contractie van gladde spiercellen in de arteriolen van de actieve spieren",
+    "juist": true,
+    "waarom": "Dat is vasoconstrictie: minder bloed. Er gebeurt net het omgekeerde (vasodilatatie)."
+   },
+   {
+    "tekst": "Toegenomen lokale CO₂-productie in de actieve spieren",
+    "juist": false,
+    "waarom": "Draagt bij: CO₂ schuift de dissociatiecurve naar rechts (Bohr) en werkt vaatverwijdend."
+   },
+   {
+    "tekst": "Openen van precapillaire sfincters in de actieve spieren",
+    "juist": false,
+    "waarom": "Draagt bij: meer capillairen worden doorstroomd."
+   },
+   {
+    "tekst": "Warmteproductie door het verhoogde metabolisme",
+    "juist": false,
+    "waarom": "Draagt bij: warmte schuift de curve naar rechts en werkt vaatverwijdend."
+   }
+  ],
+  "uitleg": "Werkende spier: vasodilatatie, open precapillaire sfincters, Bohr-verschuiving door CO₂ en warmte.",
+  "klassieker": true,
+  "eigenUitwerking": true,
+  "onvolledig": false,
+  "figuur": null,
+  "tand": false,
+  "concepten": [
+   "vasodilatatie",
+   "bohr-effect"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:oud:078",
+  "nr": 78,
+  "zitting": "werkzitting 3",
+  "hoofdstuk": "BT8",
+  "sectie": "8.6 Transport van CO₂",
+  "soort": "rekenen",
+  "stam": "Arterieel bloed: pH 7,50 (normaal 7,35–7,45), HCO₃⁻ 32 mmol/L (22–26), pCO₂ 47 mmHg (35–45). Welke situatie verklaart dit patroon het best?",
+  "opties": [
+   {
+    "tekst": "Ernstige diarree met een acidose, gecompenseerd door een verhoogde ventilatie",
+    "juist": false,
+    "waarom": "De pH is hoog: het is een alkalose, geen acidose."
+   },
+   {
+    "tekst": "Langdurige hyperventilatie met een respiratoire alkalose",
+    "juist": false,
+    "waarom": "Hyperventilatie zou een lage pCO₂ geven."
+   },
+   {
+    "tekst": "Langdurig braken: verlies van H⁺ en een alkalose, gedeeltelijk gecompenseerd door minder te ventileren",
+    "juist": true,
+    "waarom": "Hoge pH en hoog HCO₃⁻ = metabole alkalose; de licht verhoogde pCO₂ is de respiratoire compensatie."
+   },
+   {
+    "tekst": "Onvoldoende ventilatie waardoor CO₂ zich opstapelt en een alkalose ontstaat",
+    "juist": false,
+    "waarom": "Hypoventilatie geeft een acidose, geen alkalose."
+   }
+  ],
+  "uitleg": "pH ↑ + HCO₃⁻ ↑ → metabole alkalose (braken); pCO₂ licht ↑ = compensatie door hypoventilatie.",
+  "klassieker": true,
+  "eigenUitwerking": true,
+  "onvolledig": false,
+  "figuur": null,
+  "tand": false,
+  "concepten": [
+   "ventilatie-ph",
+   "zuur-base"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:oud:079",
+  "nr": 79,
+  "zitting": "werkzitting 3",
+  "hoofdstuk": "BT9",
+  "sectie": "De veneuze pomp",
+  "soort": "gevolg",
+  "stam": "Door slecht werkende kleppen in de venen stapelt bloed zich op in de benen. Welke uitspraak over de gevolgen is FOUT?",
+  "opties": [
+   {
+    "tekst": "Het rechterventrikel wordt minder gevuld, waardoor slagvolume en minutenvolume aanvankelijk dalen.",
+    "juist": false,
+    "waarom": "Juist: minder veneuze terugkeer, minder vulling, kleiner slagvolume."
+   },
+   {
+    "tekst": "De baroreceptorreflex wordt geactiveerd, waardoor de sympathische activiteit toeneemt.",
+    "juist": false,
+    "waarom": "Juist: dat is het snelste compensatiemechanisme."
+   },
+   {
+    "tekst": "De vrijzetting van ADH is het belangrijkste snelle compensatiemechanisme om de arteriële bloeddruk te herstellen.",
+    "juist": true,
+    "waarom": "Fout: het snelste mechanisme is de baroreceptorreflex (seconden); hormonale mechanismen (ADH, RAAS) werken trager."
+   },
+   {
+    "tekst": "In de benen kan oedeem ontstaan door filtratie van vocht uit de capillairen.",
+    "juist": false,
+    "waarom": "Juist: hogere veneuze en capillaire druk → oedeem."
+   }
+  ],
+  "uitleg": "Snel = baroreflex; traag = hormonen (ADH, RAAS).",
+  "klassieker": true,
+  "eigenUitwerking": true,
+  "onvolledig": false,
+  "figuur": null,
+  "tand": false,
+  "concepten": [
+   "baroreflex",
+   "veneuze-terugkeer"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:oud:080",
+  "nr": 80,
+  "zitting": "werkzitting 3",
+  "hoofdstuk": "BT9",
+  "sectie": "Kleppen en hartcyclus",
+  "soort": "gevolg",
+  "stam": "Tijdens een tandheelkundige behandeling komen mondbacteriën in de bloedbaan; een infectie beschadigt de mitralisklep, die niet meer volledig sluit. Welke combinatie van gevolgen verwacht je?",
+  "opties": [
+   {
+    "tekst": "Tijdens de ventriculaire systole stroomt bloed terug naar het linkeratrium, waardoor de druk in de pulmonale circulatie afneemt.",
+    "juist": false,
+    "waarom": "Het terugstromende bloed verhoogt de druk in de pulmonale circulatie juist (stuwing)."
+   },
+   {
+    "tekst": "Tijdens de ventriculaire systole stroomt bloed terug naar het rechteratrium, waardoor minder bloed naar de longen gaat.",
+    "juist": false,
+    "waarom": "De mitralisklep ligt links, tussen linkeratrium en linkerventrikel."
+   },
+   {
+    "tekst": "Tijdens de ventriculaire systole stroomt bloed terug naar het linkeratrium, waardoor het effectieve slagvolume naar de aorta afneemt.",
+    "juist": true,
+    "waarom": "De mitralisklep ligt tussen linkeratrium en linkerventrikel; lekt ze, dan gaat een deel van het slagvolume terug."
+   },
+   {
+    "tekst": "Tijdens de ventriculaire systole stroomt bloed terug naar het linkerventrikel, waardoor minder bloed naar het lichaam gaat.",
+    "juist": false,
+    "waarom": "Onlogisch: het bloed komt al uit het linkerventrikel."
+   }
+  ],
+  "uitleg": "Mitralisinsufficiëntie: terugstroom naar het linkeratrium tijdens de systole. Daarom geven tandartsen bij risicopatiënten antibioticaprofylaxe (endocarditis).",
+  "klassieker": false,
+  "eigenUitwerking": true,
+  "onvolledig": false,
+  "figuur": {
+   "beschrijving": "Hart met de mitralisklep tussen linkeratrium en linkerventrikel. Als SVG maken (de dia H9_p008 is de druk-volumegrafiek van de hartcyclus, niet bruikbaar).",
+   "diaSuggestie": null
+  },
+  "tand": true,
+  "concepten": [
+   "hartkleppen",
+   "endocarditis"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:oud:081",
+  "nr": 81,
+  "zitting": "werkzitting 3",
+  "hoofdstuk": "BT9",
+  "sectie": "Regeling van de bloeddruk",
+  "soort": "gevolg",
+  "stam": "Vervolgvraag (mitralisklep die niet sluit, lager effectief slagvolume): welke compensatiereactie verwacht je?",
+  "opties": [
+   {
+    "tekst": "Verhoogde sympathische activiteit, minder reninevrijzetting en verhoogde Na⁺-retentie",
+    "juist": false,
+    "waarom": "Bij een lage bloeddruk stijgt de reninevrijzetting juist."
+   },
+   {
+    "tekst": "Minder sympathische activiteit, meer ADH en vasoconstrictie",
+    "juist": false,
+    "waarom": "De sympathicus stijgt bij een lage bloeddruk."
+   },
+   {
+    "tekst": "Een hogere hartfrequentie, meer noradrenaline en meer renine",
+    "juist": true,
+    "waarom": "De baroreflex verhoogt de sympathicus (noradrenaline, sneller hart); de nier geeft renine af (RAAS)."
+   },
+   {
+    "tekst": "Meer aldosteron, vasodilatatie en meer Na⁺-uitscheiding",
+    "juist": false,
+    "waarom": "Vasodilatatie en meer Na⁺-uitscheiding verlagen de bloeddruk nog verder."
+   }
+  ],
+  "uitleg": "Lagere bloeddruk → baroreflex (sympathicus) + RAAS (renine, angiotensine II, aldosteron).",
+  "klassieker": true,
+  "eigenUitwerking": true,
+  "onvolledig": false,
+  "figuur": null,
+  "tand": true,
+  "concepten": [
+   "baroreflex",
+   "aldosteron-raas"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:oud:082",
+  "nr": 82,
+  "zitting": "werkzitting 3",
+  "hoofdstuk": "BT9",
+  "sectie": "Oedeem",
+  "soort": "gevolg",
+  "stam": "Juist of fout? Kinderen met kwashiorkor hebben lage concentraties aan plasma-eiwitten. Dat kan leiden tot het opzwellen van buik, handen en voeten, een verminderd bloedvolume, een lagere bloeddruk en een snellere hartslag.",
+  "opties": [
+   {
+    "tekst": "Juist",
+    "juist": true,
+    "waarom": "Minder plasma-eiwitten → lagere osmotische druk van het plasma (colloïd-osmotische druk) → meer vocht naar het interstitium en minder terug → oedeem; dat vocht ontbreekt in het bloed: kleiner bloedvolume, lagere bloeddruk, via de baroreflex een snellere hartslag."
+   },
+   {
+    "tekst": "Fout",
+    "juist": false,
+    "waarom": "Alle gevolgen volgen logisch uit de lagere osmotische druk van het plasma (colloïd-osmotische druk)."
+   }
+  ],
+  "uitleg": "Juist.",
+  "klassieker": false,
+  "eigenUitwerking": true,
+  "onvolledig": false,
+  "figuur": null,
+  "tand": false,
+  "concepten": [
+   "oedeem",
+   "osmotische-druk-plasma"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:oud:083",
+  "nr": 83,
+  "zitting": "werkzitting 3",
+  "hoofdstuk": "BT9",
+  "sectie": "Regeling van de bloeddruk",
+  "soort": "gevolg",
+  "stam": "Gemeten ten opzichte van rust: arteriële pO₂ ↓, arteriële pCO₂ ↓, ademfrequentie ↑, hartfrequentie ↑, hemoglobineconcentratie ≈. Welke toestand past het best?",
+  "opties": [
+   {
+    "tekst": "Een persoon met een obstructie van de luchtwegen",
+    "juist": false,
+    "waarom": "Bij een obstructie stijgt de pCO₂."
+   },
+   {
+    "tekst": "Een gezonde persoon tijdens fysieke inspanning",
+    "juist": false,
+    "waarom": "Bij inspanning blijft de arteriële pO₂ normaal."
+   },
+   {
+    "tekst": "Een persoon die acuut veel bloed verloren heeft",
+    "juist": false,
+    "waarom": "Na bloedverlies daalt het hemoglobine (op termijn) en is de pO₂ niet verlaagd."
+   },
+   {
+    "tekst": "Een persoon die sinds enkele uren op grote hoogte verblijft",
+    "juist": true,
+    "waarom": "Lage pO₂ prikkelt de perifere chemoreceptoren → hyperventilatie → pCO₂ daalt; het hart versnelt. Het hemoglobine stijgt pas na dagen tot weken (EPO)."
+   }
+  ],
+  "uitleg": "Grote hoogte (acuut): hypoxie → hyperventilatie → lage pCO₂; Hb nog niet gestegen.",
+  "klassieker": false,
+  "eigenUitwerking": true,
+  "onvolledig": false,
+  "figuur": null,
+  "tand": false,
+  "concepten": [
+   "grote-hoogte",
+   "ventilatie-ph"
+  ],
+  "teControleren": false
+ }
+]

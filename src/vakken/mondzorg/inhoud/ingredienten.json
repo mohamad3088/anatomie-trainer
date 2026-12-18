@@ -1,0 +1,309 @@
+[
+ {
+  "id": "pm:ing:naf",
+  "sectie": "pm7-tandpasta-chemische-compatibiliteit-bepaalt",
+  "hoofdstuk": "PM7",
+  "bron": "H7 · Tandpasta: chemische compatibiliteit",
+  "concepten": [
+   "fluoride-tandpasta"
+  ],
+  "naam": "Natriumfluoride (NaF)",
+  "soort": "fluoridezout",
+  "functie": "Ionisch fluoride: remt demineralisatie en bevordert remineralisatie.",
+  "nuttigVoor": [
+   "iedereen (anticariës)"
+  ],
+  "vermijdenVoor": [
+   "combinatie met calciumhoudend schuurmiddel"
+  ],
+  "opmerking": "Alleen met silica; geen extra antibacteriële werking.",
+  "ppm": "1000–1450 in tandpasta; 225/900 in spoeling; 22.600 in lak"
+ },
+ {
+  "id": "pm:ing:mfp",
+  "sectie": "pm7-tandpasta-chemische-compatibiliteit-bepaalt",
+  "hoofdstuk": "PM7",
+  "bron": "H7 · Tandpasta: chemische compatibiliteit",
+  "concepten": [
+   "fluoride-tandpasta"
+  ],
+  "naam": "Natriummonofluorfosfaat (MFP)",
+  "soort": "fluoridezout",
+  "functie": "Covalent gebonden fluoride, vrijgezet door fosfatasen in de biofilm.",
+  "nuttigVoor": [
+   "formules met calciumcarbonaat"
+  ],
+  "vermijdenVoor": [],
+  "opmerking": "Iets minder snel beschikbaar."
+ },
+ {
+  "id": "pm:ing:amf",
+  "sectie": "pm7-tandpasta-chemische-compatibiliteit-bepaalt",
+  "hoofdstuk": "PM7",
+  "bron": "H7 · Tandpasta: chemische compatibiliteit",
+  "concepten": [
+   "fluoride-tandpasta"
+  ],
+  "naam": "Aminefluoride (AmF)",
+  "soort": "fluoridezout",
+  "functie": "Oppervlakteactief fluoride met film en licht antibacteriële werking.",
+  "nuttigVoor": [
+   "ontstoken tandvlees (met tin)",
+   "erosie (met tin)"
+  ],
+  "vermijdenVoor": [
+   "combinatie met calciumhoudend schuurmiddel"
+  ],
+  "opmerking": ""
+ },
+ {
+  "id": "pm:ing:snf2",
+  "sectie": "pm7-tandpasta-chemische-compatibiliteit-bepaalt",
+  "hoofdstuk": "PM7",
+  "bron": "H7 · Tandpasta: chemische compatibiliteit",
+  "concepten": [
+   "fluoride-tandpasta",
+   "tandpasta-additieven"
+  ],
+  "naam": "Tinfluoride (SnF₂)",
+  "soort": "fluoridezout",
+  "functie": "Fluoride plus antibacterieel tin: anti-plaque/gingivitis, tubuli-afsluiting, anti-erosielaag.",
+  "nuttigVoor": [
+   "gingivitis (Sam)",
+   "gevoelige tanden",
+   "erosie (Noor)"
+  ],
+  "vermijdenVoor": [
+   "combinatie met calciumhoudend schuurmiddel"
+  ],
+  "opmerking": "Instabiel zonder goede formulering; verkleuring en metaalsmaak."
+ },
+ {
+  "id": "pm:ing:sdf",
+  "sectie": "pm7-zilverdiaminefluoride",
+  "hoofdstuk": "PM7",
+  "bron": "H7 · Zilverdiaminefluoride (SDF)",
+  "concepten": [
+   "sdf"
+  ],
+  "naam": "Zilverdiaminefluoride 38%",
+  "soort": "fluoridezout",
+  "functie": "Arresteert dentine- en wortelcariës (zilver, fluoride, hoge pH).",
+  "nuttigVoor": [
+   "niet-behandelbare patiënt met caviteiten",
+   "wortelcariës bij droge mond"
+  ],
+  "vermijdenVoor": [
+   "wie zwarte verkleuring niet aanvaardt"
+  ],
+  "opmerking": "",
+  "ppm": "± 44.800"
+ },
+ {
+  "id": "pm:ing:apf",
+  "sectie": "pm7-geconcentreerde-topische-toepassingen-caf2",
+  "hoofdstuk": "PM7",
+  "bron": "H7 · Geconcentreerde topische toepassingen: het CaF₂-reservoir",
+  "concepten": [
+   "caf2-reservoir"
+  ],
+  "naam": "Geaciduleerde fosfaatfluoride (APF-gel)",
+  "soort": "fluoridezout",
+  "functie": "Snelle CaF₂-vorming door hoge concentratie en lage pH.",
+  "nuttigVoor": [
+   "verhoogd risico vanaf 6 jaar"
+  ],
+  "vermijdenVoor": [
+   "kleuters (inslikken)"
+  ],
+  "opmerking": "",
+  "ppm": "± 12.300"
+ },
+ {
+  "id": "pm:ing:xylitol",
+  "sectie": "pm8-niet-cariogene-zoetstoffen-intens",
+  "hoofdstuk": "PM8",
+  "bron": "H8 · Xylitol: de ster",
+  "concepten": [
+   "xylitol"
+  ],
+  "naam": "Xylitol",
+  "soort": "zoetstof",
+  "functie": "Niet-fermenteerbare polyol die S. mutans remt.",
+  "nuttigVoor": [
+   "hoog cariësrisico",
+   "moeder met hoog risico (transmissie)"
+  ],
+  "vermijdenVoor": [
+   "kinderen onder 3 jaar",
+   "hoge dosis (> ± 40 g: laxerend)"
+  ],
+  "opmerking": "In tandpasta te lage dosis; kauwgom 4–10 g/dag."
+ },
+ {
+  "id": "pm:ing:sorbitol",
+  "sectie": "pm8-niet-cariogene-zoetstoffen-intens",
+  "hoofdstuk": "PM8",
+  "bron": "H8 · Sorbitol: traag fermenteerbaar, meestal veilig",
+  "concepten": [
+   "polyolen"
+  ],
+  "naam": "Sorbitol",
+  "soort": "zoetstof",
+  "functie": "Traag fermenteerbare polyol; ook humectans in tandpasta.",
+  "nuttigVoor": [
+   "suikervervanger in kauwgom en medicatie"
+  ],
+  "vermijdenVoor": [
+   "kinderen onder 3 jaar",
+   "hoge dosis (± 50 g: diarree)"
+  ],
+  "opmerking": ""
+ },
+ {
+  "id": "pm:ing:maltodextrine",
+  "sectie": "pm8-sucrosevervangers-prebiotica",
+  "hoofdstuk": "PM8",
+  "bron": "H8 · Glucosepolymeren (maltodextrine)",
+  "concepten": [
+   "maltodextrine"
+  ],
+  "naam": "Maltodextrine",
+  "soort": "suikervervanger",
+  "functie": "Glucosepolymeer dat energie levert; potentieel cariogeen.",
+  "nuttigVoor": [],
+  "vermijdenVoor": [
+   "hoog cariësrisico (behandel als vrije suiker)"
+  ],
+  "opmerking": ""
+ },
+ {
+  "id": "pm:ing:stevia",
+  "sectie": "pm8-niet-cariogene-zoetstoffen-intens",
+  "hoofdstuk": "PM8",
+  "bron": "H8 · Intense zoetstoffen en stevia",
+  "concepten": [
+   "zoetstoffen"
+  ],
+  "naam": "Stevia (steviolglycosiden)",
+  "soort": "zoetstof",
+  "functie": "Niet-calorische intense zoetstof, niet-cariogeen.",
+  "nuttigVoor": [
+   "suikervervanging, diabetes"
+  ],
+  "vermijdenVoor": [],
+  "opmerking": ""
+ },
+ {
+  "id": "pm:ing:aspartaam",
+  "sectie": "pm8-niet-cariogene-zoetstoffen-intens",
+  "hoofdstuk": "PM8",
+  "bron": "H8 · Intense zoetstoffen en stevia",
+  "concepten": [
+   "zoetstoffen"
+  ],
+  "naam": "Aspartaam",
+  "soort": "zoetstof",
+  "functie": "Niet-calorische intense zoetstof, niet-cariogeen.",
+  "nuttigVoor": [
+   "suikervervanging"
+  ],
+  "vermijdenVoor": [
+   "fenylketonurie"
+  ],
+  "opmerking": ""
+ },
+ {
+  "id": "pm:ing:infiltrant",
+  "sectie": "pm9-concept",
+  "hoofdstuk": "PM9",
+  "bron": "H9 · Kunstharsinfiltratie: het concept",
+  "concepten": [
+   "infiltratie"
+  ],
+  "naam": "Infiltrant (ongevulde hars)",
+  "soort": "micro-invasief materiaal",
+  "functie": "Vult de poriën van een approximale laesie via capillaire krachten.",
+  "nuttigVoor": [
+   "actieve niet-gecaviteerde approximale laesie",
+   "witte vlekken bij fluorose"
+  ],
+  "vermijdenVoor": [
+   "gecaviteerde laesie"
+  ],
+  "opmerking": ""
+ },
+ {
+  "id": "pm:ing:p11-4",
+  "sectie": "pm9-zelfassemblerende-peptiden",
+  "hoofdstuk": "PM9",
+  "bron": "H9 · Zelfassemblerende peptiden (SAP P11-4)",
+  "concepten": [
+   "sap-p11-4"
+  ],
+  "naam": "Zelfassemblerend peptide P11-4",
+  "soort": "remineraliserend",
+  "functie": "Vormt een 3D-matrix in de laesie waarop hydroxyapatiet groeit.",
+  "nuttigVoor": [
+   "esthetische white spots na orthodontie"
+  ],
+  "vermijdenVoor": [
+   "gecaviteerde laesies"
+  ],
+  "opmerking": ""
+ },
+ {
+  "id": "pm:ing:glasionomeer",
+  "sectie": "pm9-materiaal-techniek-kosten",
+  "hoofdstuk": "PM9",
+  "bron": "H9 · Materiaal, techniek en kosten",
+  "concepten": [
+   "sealant"
+  ],
+  "naam": "Glasionomeercement (sealant)",
+  "soort": "sealantmateriaal",
+  "functie": "Chemisch hechtend sealantmateriaal, minder vochtgevoelig.",
+  "nuttigVoor": [
+   "sealen als je niet volledig droog kan werken"
+  ],
+  "vermijdenVoor": [],
+  "opmerking": ""
+ },
+ {
+  "id": "pm:ing:naf-gel-1",
+  "sectie": "pm10-bijzondere-groepen",
+  "hoofdstuk": "PM10",
+  "bron": "H10 · Droge mond en radiotherapie",
+  "concepten": [
+   "radiotherapie"
+  ],
+  "teControleren": true,
+  "twijfel": "De bron geeft alleen '1% NaF'; de ppm-waarde is afgeleid (1% NaF ≈ 4500 ppm F) en staat niet letterlijk in de bron.",
+  "naam": "1% neutrale NaF-gel",
+  "soort": "fluoridezout",
+  "functie": "Dagelijkse fluoridegel in individuele mallen.",
+  "nuttigVoor": [
+   "radiotherapie van hoofd en hals (levenslang)"
+  ],
+  "vermijdenVoor": [],
+  "opmerking": "",
+  "ppm": "± 4500 (1% NaF)"
+ },
+ {
+  "id": "pm:ing:polijstpasta",
+  "sectie": "pm10-interdentale-reiniging-professionele-tandreiniging",
+  "hoofdstuk": "PM10",
+  "bron": "H10 · Interdentale reiniging en professionele tandreiniging",
+  "concepten": [
+   "ptc"
+  ],
+  "naam": "Fluoridehoudende polijstpasta",
+  "soort": "professioneel",
+  "functie": "Weinig abrasieve pasta (bv. 0,1% NaF in siliciumdioxide) voor PTC.",
+  "nuttigVoor": [
+   "professionele tandreiniging"
+  ],
+  "vermijdenVoor": [],
+  "opmerking": ""
+ }
+]
