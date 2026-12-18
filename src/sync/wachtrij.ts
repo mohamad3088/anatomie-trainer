@@ -56,8 +56,34 @@ export function blokVan(sid: string): string {
 }
 export const nieuweExamenSid = () => `e.${toestelId()}.${Date.now().toString(36)}${Math.random().toString(36).slice(2, 6)}`;
 
-/** Is dit toestel aan een account gekoppeld? Alleen dan worden wijzigingen bijgehouden. */
-export const gekoppeld = () => !!opslag().getItem("sync:uid");
+// ---------- bekijkmodus (beheerder bekijkt de voortgang van een gebruiker) ----------
+// Alleen in dit tabblad (sessionStorage). De voortgang van die gebruiker komt dan in een aparte, tijdelijke
+// database (zie lib/db.ts) en er wordt niets gesynchroniseerd: de eigen voortgang van de beheerder blijft onaangeroerd.
+const sessie = () => { try { return globalThis.sessionStorage ?? reserve; } catch { return reserve; } };
+export type Bekeken = { uid: string; naam: string };
+export function bekeken(): Bekeken | null {
+  const uid = sessie().getItem("bekijk:uid");
+  return uid ? { uid, naam: sessie().getItem("bekijk:naam") ?? "" } : null;
+}
+export const BEKIJK_DB = "geneeskunde-bekijk";
+/** Opent de site zoals die gebruiker ze ziet (in dit tabblad). */
+export function startBekijken(uid: string, naam: string) {
+  sessie().setItem("bekijk:uid", uid);
+  sessie().setItem("bekijk:naam", naam);
+  location.hash = "#/";
+  location.reload();
+}
+/** Terug naar de eigen site en naar de beheerpagina. */
+export async function stopBekijken() {
+  sessie().removeItem("bekijk:uid");
+  sessie().removeItem("bekijk:naam");
+  try { await Dexie.delete(BEKIJK_DB); } catch { /* wordt bij het volgende bekijken toch leeggemaakt */ }
+  location.hash = "#/beheer";
+  location.reload();
+}
+
+/** Is dit toestel aan een account gekoppeld? Alleen dan worden wijzigingen bijgehouden (nooit in de bekijkmodus). */
+export const gekoppeld = () => !bekeken() && !!opslag().getItem("sync:uid");
 
 type Luisteraar = () => void;
 const luisteraars = new Set<Luisteraar>();

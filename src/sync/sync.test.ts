@@ -1,7 +1,7 @@
 import { beforeEach, describe, expect, it } from "vitest";
 import { db } from "../lib/db";
 import { naarJson, uitJson } from "./cloud";
-import { blokVan, emmerVan, syncDb, uitCloud, AANTAL_EMMERS } from "./wachtrij";
+import { bekeken, blokVan, emmerVan, gekoppeld, syncDb, uitCloud, AANTAL_EMMERS } from "./wachtrij";
 
 // Eenvoudige localStorage voor Node.
 if (typeof globalThis.localStorage === "undefined" || typeof globalThis.localStorage?.setItem !== "function") {
@@ -75,5 +75,24 @@ describe("cloudsynchronisatie", () => {
       await db.kv.put({ key: "x", value: 1 });
     });
     expect(await wacht()).toHaveLength(0);
+  });
+
+  it("bekijkmodus (beheerder): nooit iets in de wachtrij, ook als het toestel gekoppeld is", async () => {
+    const ss = new Map<string, string>();
+    const vorige = Object.getOwnPropertyDescriptor(globalThis, "sessionStorage");
+    Object.defineProperty(globalThis, "sessionStorage", { configurable: true, value: { getItem: (k: string) => ss.get(k) ?? null, setItem: (k: string, v: string) => { ss.set(k, String(v)); }, removeItem: (k: string) => { ss.delete(k); } } });
+    try {
+      localStorage.setItem("sync:uid", "beheerder");
+      ss.set("bekijk:uid", "student"); ss.set("bekijk:naam", "Student");
+      expect(bekeken()).toEqual({ uid: "student", naam: "Student" });
+      expect(gekoppeld()).toBe(false);
+      await db.kv.put({ key: "y", value: 2 });
+      await db.logs.add(log("k1"));
+      expect(await wacht()).toHaveLength(0);
+      ss.clear();
+      expect(gekoppeld()).toBe(true);
+    } finally {
+      if (vorige) Object.defineProperty(globalThis, "sessionStorage", vorige); else delete (globalThis as { sessionStorage?: unknown }).sessionStorage;
+    }
   });
 });
