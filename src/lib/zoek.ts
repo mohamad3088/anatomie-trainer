@@ -17,6 +17,7 @@ import chemie from "../vakken/chemie/inhoud/samenvatting.json";
 import biologieThk from "../vakken/biologie-thk/inhoud/samenvatting.json";
 import morfologie from "../vakken/morfologie/inhoud/samenvatting.json";
 import mondzorg from "../vakken/mondzorg/inhoud/samenvatting.json";
+import biofysica from "../vakken/biofysica/inhoud/samenvatting.json";
 
 type Blok = { t: string; tekst?: string; items?: string[]; rijen?: string[][]; bijschrift?: string };
 type Ruw = { hoofdstukken: { id: string; titel: string; secties: { id: string; titel: string; blokken: Blok[] }[] }[] };
@@ -41,6 +42,7 @@ export const BRONNEN: { vak: string; naam: string; basis: string; data: Ruw }[] 
   { vak: "biologie-thk", naam: "Biologie (THK)", basis: "/thk-bio", data: biologieThk as unknown as Ruw },
   { vak: "morfologie", naam: "Morfologie der tanden", basis: "/morf", data: morfologie as unknown as Ruw },
   { vak: "mondzorg", naam: "Preventieve mondzorg", basis: "/pmz", data: mondzorg as unknown as Ruw },
+  { vak: "biofysica", naam: "Biofysica", basis: "/biofys", data: biofysica as unknown as Ruw },
 ];
 
 export type ZoekItem = { vak: string; naam: string; basis: string; hoofdstuk: string; sectie: string; titel: string; tekst: string; norm: string; normTitel: string };

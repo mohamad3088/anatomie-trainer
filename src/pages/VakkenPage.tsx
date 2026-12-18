@@ -267,6 +267,13 @@ function useAnatomie2(): Stand {
   return ids && klaar ? { vandaag: 0, gestart: ids.filter((id) => boek[id]).length, totaal: ids.length, dagen: null } : null;
 }
 
+/** Biofysica (tandheelkunde): de stand wordt lui geladen (samenvatting buiten de hoofdbundel); fase 1 telt gelezen secties. */
+function useBiofys(): Stand {
+  const [s, setS] = useState<Stand>(null);
+  useEffect(() => { void import("../vakken/biofysica/stand").then((m) => m.laadStand()).then(setS); }, []);
+  return s;
+}
+
 /** Morfologie der tanden: de stand wordt lui geladen (inhoud en kaarten blijven uit de hoofdbundel). */
 function useMorf(): Stand {
   const [data, setData] = useState<Stand>(null);
@@ -309,7 +316,7 @@ function useChem(): Stand {
 }
 
 /** Een nieuw vak moet hier zijn stand aanleveren; TypeScript dwingt dat af. */
-const STAND: Record<Vak, () => Stand> = { anatomie: useAnatomie, anatomie2: useAnatomie2, biochemie: useBio, celbiologie: useCel, histologie: useHisto, psychologie: usePsy, nefro: useNefro, adem: useAdem, biostatistiek: useBiostat, oncologie: useOnco, epidemiologie: useEpi, zorgtraject: useZorg, spijs: useSpijs, "thk-biostatistiek": useThkBiostat, "ontleedkunde-thk": useThk, "biologie-thk": useThkBio, morfologie: useMorf, mondzorg: useMondzorg, chemie: useChem };
+const STAND: Record<Vak, () => Stand> = { anatomie: useAnatomie, anatomie2: useAnatomie2, biochemie: useBio, celbiologie: useCel, histologie: useHisto, psychologie: usePsy, nefro: useNefro, adem: useAdem, biostatistiek: useBiostat, oncologie: useOnco, epidemiologie: useEpi, zorgtraject: useZorg, spijs: useSpijs, "thk-biostatistiek": useThkBiostat, "ontleedkunde-thk": useThk, "biologie-thk": useThkBio, morfologie: useMorf, mondzorg: useMondzorg, chemie: useChem, biofysica: useBiofys };
 
 function VakKaart({ vak }: { vak: VakInfo }) {
   const useStand = STAND[vak.id];

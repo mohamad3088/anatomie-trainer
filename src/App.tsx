@@ -236,6 +236,19 @@ const PmzLeerpad = lazy(() => import("./vakken/mondzorg/paginas/Leerpad"));
 const PmzExamen = lazy(() => import("./vakken/mondzorg/paginas/Examen"));
 const PmzRapport = lazy(() => import("./vakken/mondzorg/paginas/Rapport"));
 const PmzPlanning = lazy(() => import("./vakken/mondzorg/paginas/Planning"));
+// Biofysica voor tandartsen (1e bachelor tandheelkunde) wordt pas geladen als je het vak opent
+const BiofysStart = lazy(() => import("./vakken/biofysica/paginas/Start"));
+const BiofysInhoud = lazy(() => import("./vakken/biofysica/paginas/Lezen").then((m) => ({ default: m.Inhoudstafel })));
+const BiofysLeesSectie = lazy(() => import("./vakken/biofysica/paginas/Lezen").then((m) => ({ default: m.LeesSectie })));
+const BiofysGroteLijn = lazy(() => import("./vakken/biofysica/paginas/Lezen").then((m) => ({ default: m.GroteLijn })));
+const BiofysOefenvragen = lazy(() => import("./vakken/biofysica/paginas/Oefenvragen"));
+const BiofysSessie = lazy(() => import("./vakken/biofysica/paginas/Sessie"));
+const BiofysOefenen = lazy(() => import("./vakken/biofysica/paginas/Oefenen"));
+const BiofysFlashcards = lazy(() => import("./vakken/biofysica/paginas/Flashcards"));
+const BiofysIntuitie = lazy(() => import("./vakken/biofysica/paginas/Intuitie"));
+const BiofysFormularium = lazy(() => import("./vakken/biofysica/paginas/Formularium"));
+const BiofysProefexamen = lazy(() => import("./vakken/biofysica/paginas/Proefexamen"));
+const BiofysRapport = lazy(() => import("./vakken/biofysica/paginas/Rapport"));
 import OudExamenAnalysePage from "./pages/OudExamenAnalysePage";
 import LoginPage from "./pages/LoginPage";
 
@@ -445,6 +458,25 @@ export default function App() {
           <Route path="/pmz/examen" element={epi(<PmzExamen />)} />
           <Route path="/pmz/rapport" element={epi(<PmzRapport />)} />
           <Route path="/pmz/planning" element={epi(<PmzPlanning />)} />
+          <Route path="/biofys" element={epi(<BiofysStart />)} />
+          <Route path="/biofys/lezen" element={epi(<BiofysInhoud />)} />
+          <Route path="/biofys/lezen/:sectie" element={epi(<BiofysLeesSectie />)} />
+          <Route path="/biofys/grote-lijn" element={epi(<BiofysGroteLijn />)} />
+          <Route path="/biofys/oefenvragen" element={epi(<BiofysOefenvragen />)} />
+          <Route path="/biofys/sessie" element={epi(<BiofysSessie />)} />
+          <Route path="/biofys/oefenen" element={epi(<BiofysOefenen key="alles" />)} />
+          <Route path="/biofys/argumentatie" element={epi(<BiofysOefenen key="argumentatie" trainer="argumentatie" />)} />
+          <Route path="/biofys/rekenen" element={epi(<BiofysOefenen key="rekenen" trainer="rekenen" />)} />
+          <Route path="/biofys/rangschikken" element={epi(<BiofysOefenen key="rangschikken" trainer="rangschikken" />)} />
+          <Route path="/biofys/juist-fout" element={epi(<BiofysOefenen key="juistfout" trainer="juistfout" />)} />
+          <Route path="/biofys/grafieken" element={epi(<BiofysOefenen key="grafieken" trainer="grafieken" />)} />
+          <Route path="/biofys/formularium-trainer" element={epi(<BiofysOefenen key="formularium" trainer="formularium" />)} />
+          <Route path="/biofys/flashcards" element={epi(<BiofysFlashcards />)} />
+          <Route path="/biofys/intuitie" element={epi(<BiofysIntuitie />)} />
+          <Route path="/biofys/formularium" element={epi(<BiofysFormularium />)} />
+          <Route path="/biofys/proefexamen" element={epi(<BiofysProefexamen />)} />
+          <Route path="/biofys/rapport" element={epi(<BiofysRapport />)} />
+          <Route path="/biofys/videos" element={<VideosPage vak="biofysica" />} />
           <Route path="/onco" element={<OncoStart />} />
           <Route path="/onco/sessie" element={<OncoSessie />} />
           <Route path="/onco/lezen" element={<OncoInhoud />} />

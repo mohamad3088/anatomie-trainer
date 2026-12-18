@@ -1,0 +1,2286 @@
+{
+ "versie": "formularium Biofysica, versie 1/12/2020",
+ "bron": "Formularium/Toledo/formularium_biofysica 2020-2021.pdf",
+ "rubrieken": [
+  {
+   "titel": "Voorkennis › Wetten van Newton",
+   "formules": [
+    {
+     "naam": "Eerste wet",
+     "latex": "\\text{In afwezigheid van een nettokracht verandert de snelheid (vector) van een voorwerp niet.}"
+    },
+    {
+     "naam": "Tweede wet",
+     "latex": "\\sum \\vec F = m\\vec a"
+    },
+    {
+     "naam": "Derde wet (actie en reactie)",
+     "latex": "\\text{Als vw 1 een kracht uitoefent op vw 2, oefent vw 2 een even grote maar tegengestelde kracht uit op vw 1.}"
+    }
+   ]
+  },
+  {
+   "titel": "Voorkennis › Kracht",
+   "formules": [
+    {
+     "naam": "Gewicht",
+     "latex": "\\vec G = m\\vec g \\quad\\text{met } g = 9{,}81\\ \\mathrm{m/s^2}"
+    },
+    {
+     "naam": "Dynamische wrijvingskracht (in grootte)",
+     "latex": "f_d = \\mu_d N"
+    },
+    {
+     "naam": "Statische wrijvingskracht (in grootte)",
+     "latex": "0 \\le f_s \\le f_{s,\\max} \\quad\\text{en}\\quad f_{s,\\max} = \\mu_s N"
+    },
+    {
+     "naam": "Veerkracht (in elastisch regime)",
+     "latex": "\\vec F = -k\\vec x"
+    }
+   ]
+  },
+  {
+   "titel": "Voorkennis › Arbeid",
+   "formules": [
+    {
+     "naam": "Arbeid W geleverd door constante kracht F bij verplaatsing d",
+     "latex": "W = \\vec F\\cdot\\vec d = Fd\\cos\\theta"
+    },
+    {
+     "naam": "Arbeid-energie theorema",
+     "latex": "W_{tot} = \\Delta K = \\frac{mv_f^2}{2} - \\frac{mv_i^2}{2}"
+    },
+    {
+     "naam": "Vermogen",
+     "latex": "P = \\frac{W}{t}"
+    }
+   ]
+  },
+  {
+   "titel": "Voorkennis › Mechanische energie",
+   "formules": [
+    {
+     "naam": "Behoud van mechanische energie (enkel conservatieve krachten)",
+     "latex": "E_i = E_f \\quad\\text{met } E = K + U"
+    },
+    {
+     "naam": "Potentiële energie t.g.v. zwaartekracht",
+     "latex": "U_{zk} = mgh + C^{te}"
+    },
+    {
+     "naam": "Potentiële energie t.g.v. veerkracht",
+     "latex": "U_{vk} = \\frac{kx^2}{2} + C^{te}"
+    }
+   ]
+  },
+  {
+   "titel": "Voorkennis › Harmonische oscillatie",
+   "formules": [
+    {
+     "naam": "Verband pulsatie ω, frequentie f, periode T",
+     "latex": "\\omega = 2\\pi f = \\frac{2\\pi}{T}"
+    },
+    {
+     "naam": "Positie, snelheid, versnelling",
+     "latex": "x = A\\cos(\\omega t + \\varphi) \\quad v = -A\\omega\\sin(\\omega t + \\varphi) \\quad a = -A\\omega^2\\cos(\\omega t + \\varphi)"
+    },
+    {
+     "naam": "Potentiële, kinetische en totale energie",
+     "latex": "U = \\tfrac12 kA^2\\cos^2(\\omega t) \\quad K = \\tfrac12 kA^2\\sin^2(\\omega t) \\quad E = \\tfrac12 kA^2"
+    }
+   ]
+  },
+  {
+   "titel": "Voorkennis › Electrostatica",
+   "formules": [
+    {
+     "naam": "Elektrische kracht: wet van Coulomb",
+     "latex": "F = k\\frac{|q_1||q_2|}{r^2}"
+    },
+    {
+     "naam": "Elektrisch veld",
+     "latex": "\\vec E = \\vec F/q_0 \\qquad E = k\\frac{|q|}{r^2}\\ \\text{(puntlading)}"
+    },
+    {
+     "naam": "Elektrische potentiële energie",
+     "latex": "\\Delta U = -W = q_0Ed \\qquad U = \\frac{kq_0q}{r}\\ \\text{(puntlading)}"
+    }
+   ]
+  },
+  {
+   "titel": "Rotationele mechanica",
+   "formules": [
+    {
+     "naam": "Centripetaalversnelling",
+     "latex": "a_{cp} = v^2/R"
+    },
+    {
+     "naam": "Beweging op cirkel: poolhoek",
+     "latex": "\\theta = l/R \\quad\\text{met } l \\text{ de booglengte}"
+    },
+    {
+     "naam": "Beweging op cirkel: hoeksnelheid",
+     "latex": "\\omega = v/R"
+    },
+    {
+     "naam": "Hoeksnelheid",
+     "latex": "\\omega = \\lim_{\\Delta t\\to 0}\\frac{\\Delta\\theta}{\\Delta t} = \\frac{d\\theta}{dt}"
+    },
+    {
+     "naam": "Hoekversnelling",
+     "latex": "\\alpha = \\lim_{\\Delta t\\to 0}\\frac{\\Delta\\omega}{\\Delta t} = \\frac{d\\omega}{dt}"
+    },
+    {
+     "naam": "Frequentie en periode van een rotatie",
+     "latex": "f = \\frac{\\omega}{2\\pi},\\quad T = \\frac{1}{f}"
+    },
+    {
+     "naam": "Constante versnelling (1)",
+     "latex": "v = v_0 + at"
+    },
+    {
+     "naam": "Constante versnelling (2)",
+     "latex": "x = v_0t + \\frac{at^2}{2}"
+    },
+    {
+     "naam": "Constante versnelling (3)",
+     "latex": "v^2 = v_0^2 + 2ax"
+    },
+    {
+     "naam": "Constante versnelling (4)",
+     "latex": "\\bar v = \\frac{v_0 + v}{2}"
+    },
+    {
+     "naam": "Constante hoekversnelling (1)",
+     "latex": "\\omega = \\omega_0 + \\alpha t"
+    },
+    {
+     "naam": "Constante hoekversnelling (2)",
+     "latex": "\\theta = \\omega_0 t + \\frac{\\alpha t^2}{2}"
+    },
+    {
+     "naam": "Constante hoekversnelling (3)",
+     "latex": "\\omega^2 = \\omega_0^2 + 2\\alpha\\theta"
+    },
+    {
+     "naam": "Constante hoekversnelling (4)",
+     "latex": "\\bar\\omega = \\frac{\\omega_0 + \\omega}{2}"
+    },
+    {
+     "naam": "Krachtmoment (kracht F op positie R van het rotatiepunt, hoek θ met R)",
+     "latex": "\\tau = RF\\sin\\theta"
+    },
+    {
+     "naam": "Tweede wet van Newton voor rotaties",
+     "latex": "\\sum\\tau = I\\alpha"
+    },
+    {
+     "naam": "Traagheidsmoment algemeen",
+     "latex": "I = \\int_{voorwerp} R^2\\,dm"
+    },
+    {
+     "naam": "Rotationele kinetische energie",
+     "latex": "K_{rot} = \\frac12 I\\omega^2"
+    },
+    {
+     "naam": "Rollen zonder slippen",
+     "latex": "v = r\\omega"
+    },
+    {
+     "naam": "Impulsmoment",
+     "latex": "L = I\\omega"
+    },
+    {
+     "naam": "Tweede wet voor rotationele beweging rond vaste as (ook indien I ≠ Cte)",
+     "latex": "\\sum\\tau = \\frac{dL}{dt}"
+    },
+    {
+     "naam": "Statisch evenwicht",
+     "latex": "\\sum F_x = 0;\\ \\sum F_y = 0;\\ \\sum\\tau = 0"
+    },
+    {
+     "naam": "Hefboom in evenwicht",
+     "latex": "\\frac{r}{R} = \\frac{F_p}{mg}"
+    }
+   ]
+  },
+  {
+   "titel": "Elasticiteit",
+   "formules": [
+    {
+     "naam": "Thermische expansie: lineaire uitzetting",
+     "latex": "\\Delta L = \\alpha L_0\\Delta T"
+    },
+    {
+     "naam": "Thermische expansie: oppervlakte-uitzetting",
+     "latex": "\\Delta A \\approx 2\\alpha A_0\\Delta T"
+    },
+    {
+     "naam": "Thermische expansie: volumieke uitzetting",
+     "latex": "\\Delta V \\approx \\beta V_0\\Delta T"
+    },
+    {
+     "naam": "Wet van Hooke",
+     "latex": "F = k\\Delta l"
+    },
+    {
+     "naam": "Vervorming: trek met elasticiteitsmodulus E",
+     "latex": "\\Delta L = \\frac1E\\frac{F}{A}L_0"
+    },
+    {
+     "naam": "Vervorming: afschuiving met glijdingsmodulus G",
+     "latex": "\\Delta L = \\frac1G\\frac{F}{A}L_0"
+    },
+    {
+     "naam": "Vervorming: uniforme druk met compressiemodulus K",
+     "latex": "\\frac{\\Delta V}{V_0} = -\\frac1K\\Delta P"
+    },
+    {
+     "naam": "Compliantie C en elastantie E_l",
+     "latex": "C = \\frac{\\Delta V}{\\Delta P} \\quad\\text{en}\\quad C = \\frac{1}{E_l}"
+    },
+    {
+     "naam": "Wringspanning met torsieconstante J",
+     "latex": "\\theta = \\frac{\\tau L}{GJ}"
+    },
+    {
+     "naam": "Wet van Laplace voor een cilinder (lengte b, T de spankracht in de wand)",
+     "latex": "\\frac{T}{b} = R\\Delta p"
+    },
+    {
+     "naam": "Wet van Laplace voor een bol (straal R, γ de oppervlaktespanning)",
+     "latex": "\\gamma = \\frac{R\\Delta p}{2}"
+    }
+   ]
+  },
+  {
+   "titel": "Mechanica van de fluïda › Dichtheid en druk",
+   "formules": [
+    {
+     "naam": "Dichtheid",
+     "latex": "\\rho = m/V"
+    },
+    {
+     "naam": "Druk",
+     "latex": "P = F/A"
+    }
+   ]
+  },
+  {
+   "titel": "Mechanica van de fluïda › Hydrostatica",
+   "formules": [
+    {
+     "naam": "Druk als functie van diepte in fluïdum",
+     "latex": "P_2 = P_1 + \\rho gh"
+    },
+    {
+     "naam": "Wet van Dalton voor partiële drukken",
+     "latex": "P_{tot} = \\sum p_i"
+    },
+    {
+     "naam": "Opwaartse stuwkracht",
+     "latex": "F_B = \\rho_{vl}\\,g\\,V_{sub}"
+    },
+    {
+     "naam": "Oppervlaktespanning",
+     "latex": "\\gamma = F/l = W/\\Delta A"
+    }
+   ]
+  },
+  {
+   "titel": "Mechanica van de fluïda › Hydrodynamica",
+   "formules": [
+    {
+     "naam": "Continuïteitsvergelijking",
+     "latex": "\\rho_1A_1v_1 = \\rho_2A_2v_2"
+    },
+    {
+     "naam": "Vergelijking van Bernoulli",
+     "latex": "P_1 + \\rho gy_1 + \\tfrac12\\rho v_1^2 = P_2 + \\rho gy_2 + \\tfrac12\\rho v_2^2"
+    },
+    {
+     "naam": "Kracht nodig om viskeuze stroming te onderhouden (viscositeitscoëfficiënt η)",
+     "latex": "F = \\eta A\\frac{v}{L}"
+    },
+    {
+     "naam": "Snelheid viskeuze vloeistof in een cilindrische buis",
+     "latex": "v(r) = \\frac{1}{4\\eta}(a^2 - r^2)\\frac{P_1 - P_2}{L}"
+    },
+    {
+     "naam": "Wet van Hagen-Poiseuille",
+     "latex": "\\frac{\\Delta V}{\\Delta t} = \\frac{(P_1 - P_2)\\pi a^4}{8\\eta L}"
+    },
+    {
+     "naam": "Poiseuille als wet van Ohm (R_s stromingsweerstand, Q volumedebiet)",
+     "latex": "\\Delta P = R_SQ \\quad\\text{met } Q = \\Delta V/\\Delta t"
+    },
+    {
+     "naam": "Reynoldsgetal",
+     "latex": "\\mathrm{Re} = \\frac{F_w^{turbulent}}{F_w^{laminair}}"
+    },
+    {
+     "naam": "Wrijvingskracht op bolvormig deeltje: laminaire stroming",
+     "latex": "F_w^{laminair} = 6\\pi\\eta r_{bol}v"
+    },
+    {
+     "naam": "Wrijvingskracht op bolvormig deeltje: turbulente stroming",
+     "latex": "F_w^{turbulent} = \\tfrac12 c_wA\\rho v^2"
+    },
+    {
+     "naam": "Bol (c_w = 0,45): laminair indien",
+     "latex": "\\mathrm{Re} < 1"
+    },
+    {
+     "naam": "Stroming door buis met diameter d zonder obstakel (turbulent indien Re > 2300)",
+     "latex": "\\mathrm{Re} = \\frac{d\\rho v}{\\eta}"
+    }
+   ]
+  },
+  {
+   "titel": "Golven: geluid en licht › Golven algemeen",
+   "formules": [
+    {
+     "naam": "Verband golfsnelheid, golflengte en frequentie",
+     "latex": "v = \\lambda f"
+    },
+    {
+     "naam": "Snelheid transversale golf op een snaar met spankracht F_T",
+     "latex": "v = \\sqrt{\\frac{F_T}{\\mu}} \\quad\\text{met } \\mu = \\frac{m}{L}"
+    },
+    {
+     "naam": "Staande golven op een snaar met twee vaste uiteinden en lengte l",
+     "latex": "f_n = n\\frac{v}{2l} \\quad\\text{en}\\quad \\lambda_n = \\frac{2l}{n} \\quad\\text{met } n = 1, 2, 3, \\dots"
+    }
+   ]
+  },
+  {
+   "titel": "Golven: geluid en licht › Geluidsgolven",
+   "formules": [
+    {
+     "naam": "Snelheid geluid in materiaal met compressiemodulus K en dichtheid ρ₀",
+     "latex": "v = \\sqrt{\\frac{K}{\\rho_0}}"
+    },
+    {
+     "naam": "Geluidssnelheid in lucht bij p = 1 atm en T = 20 °C",
+     "latex": "v = 343\\ \\mathrm{m/s}"
+    },
+    {
+     "naam": "Intensiteit van geluid (sferische harmonische golf, vermogen P, afstand R)",
+     "latex": "I = \\frac{P}{4\\pi R^2}"
+    },
+    {
+     "naam": "Geluidsniveau β in decibel",
+     "latex": "\\beta = 10\\log(I/I_0) \\quad\\text{met } I_0 = 10^{-12}\\ \\mathrm{W/m^2}"
+    },
+    {
+     "naam": "Dopplereffect bij bewegende bron (snelheid v_b)",
+     "latex": "f' = \\frac{f}{1 \\mp v_b/v}"
+    },
+    {
+     "naam": "Dopplereffect bij bewegende waarnemer (snelheid v_w)",
+     "latex": "f' = f(1 \\pm v_w/v)"
+    }
+   ]
+  },
+  {
+   "titel": "Golven: geluid en licht › Geometrische optica",
+   "formules": [
+    {
+     "naam": "Wet van de reflectie",
+     "latex": "\\theta_i = \\theta_r"
+    },
+    {
+     "naam": "Brekingsindex n van een medium met lichtsnelheid v",
+     "latex": "n = \\frac{c}{v}"
+    },
+    {
+     "naam": "Wet van Snellius",
+     "latex": "n_1\\sin\\theta_1 = n_2\\sin\\theta_2"
+    }
+   ]
+  },
+  {
+   "titel": "Golven: geluid en licht › Elektromagnetische (EM) golven",
+   "formules": [
+    {
+     "naam": "E- en B-veld in een EM-golf",
+     "latex": "\\vec v \\propto \\vec E \\times \\vec B \\quad\\text{waarbij } \\vec E \\perp \\vec B"
+    },
+    {
+     "naam": "Snelheid EM-golven = lichtsnelheid",
+     "latex": "v = c = \\frac{1}{\\sqrt{\\varepsilon_0\\mu_0}} = 3{,}00\\times10^8\\ \\mathrm{m/s}"
+    }
+   ]
+  },
+  {
+   "titel": "Elektriciteit › Electrostatica",
+   "formules": [
+    {
+     "naam": "Elektrisch veld",
+     "latex": "\\vec E = \\vec F/q_0 \\qquad E = k\\frac{|q|}{r^2} = \\frac{1}{4\\pi\\varepsilon_0}\\frac{|q|}{r^2}\\ \\text{(puntlading)}"
+    },
+    {
+     "naam": "Elektrische dipool: dipoolmoment",
+     "latex": "\\vec p = Q\\vec l"
+    },
+    {
+     "naam": "Dipool: krachtmoment in homogeen elektrisch veld",
+     "latex": "|\\tau| = Ep\\sin\\theta"
+    },
+    {
+     "naam": "Dipool: potentiële energie in elektrisch veld",
+     "latex": "U = -pE\\cos\\theta"
+    },
+    {
+     "naam": "Elektrisch veld van een dipool op de middelloodlijn",
+     "latex": "E = \\frac{kp}{(r^2 + l^2/4)^{3/2}} \\quad\\text{met } p = Ql"
+    },
+    {
+     "naam": "Potentiële energie in uniform elektrisch veld",
+     "latex": "\\Delta U = -qEd"
+    },
+    {
+     "naam": "Potentiaal",
+     "latex": "\\Delta V = \\frac{\\Delta U}{q_0} = -\\frac{W}{q_0}"
+    },
+    {
+     "naam": "Potentiaal ↔ elektrisch veld",
+     "latex": "\\Delta V = V_b - V_a = -\\int_a^b \\vec E\\cdot d\\vec l;\\quad\\text{voor uniform veld: } V = -Ed"
+    },
+    {
+     "naam": "Puntlading: potentiaal",
+     "latex": "V = \\frac{kQ}{r}"
+    },
+    {
+     "naam": "Puntlading: potentiële energie",
+     "latex": "U = qV = \\frac{kqQ}{r}"
+    },
+    {
+     "naam": "Condensator: capaciteit",
+     "latex": "C = \\frac{Q}{V}"
+    },
+    {
+     "naam": "Plaatcondensator",
+     "latex": "C = \\frac{\\varepsilon_0A}{d}"
+    },
+    {
+     "naam": "Condensator: potentiële energie",
+     "latex": "U = \\frac{Q^2}{2C} = \\frac{CV^2}{2}"
+    }
+   ]
+  },
+  {
+   "titel": "Elektriciteit › Elektrische stroom en ladingstransport in elektrolyten",
+   "formules": [
+    {
+     "naam": "Stroom",
+     "latex": "I = dQ/dt"
+    },
+    {
+     "naam": "Driftsnelheid elektronen in geleider",
+     "latex": "v_D = \\frac{I}{neA}"
+    },
+    {
+     "naam": "Wet van Ohm",
+     "latex": "V = RI"
+    },
+    {
+     "naam": "Elektrisch vermogen",
+     "latex": "P = IV = I^2R = V^2/R"
+    },
+    {
+     "naam": "Weerstand",
+     "latex": "R = \\rho\\frac{L}{A}"
+    },
+    {
+     "naam": "Conductiviteit",
+     "latex": "\\sigma = \\frac{1}{\\rho}"
+    },
+    {
+     "naam": "Stroomdichtheid in elektrolyten",
+     "latex": "j = qn(v_{D,kation} + v_{D,anion})"
+    },
+    {
+     "naam": "Mobiliteit ionen in elektrolyt",
+     "latex": "v_D = \\mu E \\quad\\text{met } \\mu = \\frac{q}{6\\pi\\eta r_{hydr}}"
+    },
+    {
+     "naam": "Conductiviteit van elektrolyten",
+     "latex": "\\sigma = qn(\\mu_{kation} + \\mu_{anion})"
+    }
+   ]
+  },
+  {
+   "titel": "Elektriciteit › Membraanpotentiaal",
+   "formules": [
+    {
+     "naam": "Membraanpotentiaal",
+     "latex": "V_m = V_{in} - V_{uit}"
+    },
+    {
+     "naam": "Vergelijking van Nernst",
+     "latex": "E_{X^+} = \\frac{2{,}303k_BT}{e}\\log\\frac{[X^+]_0}{[X^+]_i} \\quad\\text{en}\\quad E_{X^-} = \\frac{2{,}303k_BT}{e}\\log\\frac{[X^-]_i}{[X^-]_0}"
+    }
+   ]
+  },
+  {
+   "titel": "Atomaire fysica › Atoommodel van Bohr",
+   "formules": [
+    {
+     "naam": "Uitgezonden foton bij overgang tussen twee energieniveaus",
+     "latex": "hf = E_U - E_L"
+    },
+    {
+     "naam": "Impulsmoment van elektronen in een atoom",
+     "latex": "L = mvr_n = n\\frac{h}{2\\pi}"
+    },
+    {
+     "naam": "Stralen en energieën van elektronen",
+     "latex": "r_n = \\frac{n^2}{Z}r_1 \\quad\\text{en}\\quad E_n = -13{,}6\\ \\mathrm{eV}\\,\\frac{Z^2}{n^2} \\quad\\text{met } r_1 = 0{,}529\\times10^{-10}\\ \\mathrm{m},\\ n = 1, 2, 3, \\dots"
+    }
+   ]
+  },
+  {
+   "titel": "Atomaire fysica › Kwantumgetallen",
+   "formules": [
+    {
+     "naam": "Selectieregel fotonemissie of fotonabsorptie",
+     "latex": "\\Delta l = \\pm 1"
+    }
+   ]
+  },
+  {
+   "titel": "Wiskunde › Goniometrische functies",
+   "formules": [
+    {
+     "naam": "Definities",
+     "latex": "\\sin\\theta = \\frac{y}{r} \\quad \\cos\\theta = \\frac{x}{r} \\quad \\mathrm{tg}\\,\\theta = \\frac{\\sin\\theta}{\\cos\\theta} = \\frac{y}{x} \\quad x^2 + y^2 = r^2"
+    },
+    {
+     "naam": "Grondformule",
+     "latex": "\\sin^2\\theta + \\cos^2\\theta = 1"
+    },
+    {
+     "naam": "Verschuiving over π/2",
+     "latex": "\\sin(\\theta + \\pi/2) = \\cos\\theta \\quad \\sin(\\theta - \\pi/2) = -\\cos\\theta \\quad \\cos(\\theta + \\pi/2) = -\\sin\\theta \\quad \\cos(\\theta - \\pi/2) = \\sin\\theta"
+    },
+    {
+     "naam": "Verschuiving over π en tegengestelde hoek",
+     "latex": "\\sin(\\theta \\pm \\pi) = -\\sin\\theta \\quad \\cos(\\theta \\pm \\pi) = -\\cos\\theta \\quad \\sin(-\\theta) = -\\sin\\theta \\quad \\cos(-\\theta) = \\cos\\theta"
+    },
+    {
+     "naam": "Complementaire hoek",
+     "latex": "\\sin(\\pi/2 - \\theta) = \\cos\\theta \\quad \\cos(\\pi/2 - \\theta) = \\sin\\theta"
+    },
+    {
+     "naam": "Dubbele hoek",
+     "latex": "\\sin 2\\theta = 2\\sin\\theta\\cos\\theta \\quad \\cos 2\\theta = \\cos^2\\theta - \\sin^2\\theta"
+    }
+   ]
+  },
+  {
+   "titel": "Wiskunde › Logaritmische en exponentiële functies",
+   "formules": [
+    {
+     "naam": "Definitie",
+     "latex": "x = a^y \\Leftrightarrow y = \\log_a x"
+    },
+    {
+     "naam": "Briggse en natuurlijke logaritme",
+     "latex": "y = \\log_{10}x = \\log x \\qquad y = \\log_e x = \\ln x \\qquad x = e^y = \\exp(y)"
+    },
+    {
+     "naam": "Rekenregels",
+     "latex": "\\log_p(ab) = \\log_p a + \\log_p b \\quad \\log_p(a/b) = \\log_p a - \\log_p b \\quad \\log_p(a^n) = n\\log_p a"
+    },
+    {
+     "naam": "Natuurlijke logaritme",
+     "latex": "\\ln e = 1 \\quad \\ln e^a = a \\quad \\ln(1/a) = -\\ln a"
+    }
+   ]
+  },
+  {
+   "titel": "Wiskunde › Vectoren",
+   "formules": [
+    {
+     "naam": "Componenten",
+     "latex": "a_x = a\\cos\\theta \\quad a_y = a\\sin\\theta \\quad a = \\sqrt{a_x^2 + a_y^2}"
+    },
+    {
+     "naam": "Som",
+     "latex": "\\vec A + \\vec B = (A_x + B_x)\\hat x + (A_y + B_y)\\hat y"
+    },
+    {
+     "naam": "Scalair product",
+     "latex": "\\vec a\\cdot\\vec b = a_xb_x + a_yb_y = \\|\\vec a\\|\\|\\vec b\\|\\cos\\theta"
+    },
+    {
+     "naam": "Vectorieel product",
+     "latex": "\\vec a\\times\\vec b = (a_xb_y - a_yb_x)\\hat z \\qquad \\|\\vec a\\times\\vec b\\| = \\|\\vec a\\|\\|\\vec b\\|\\sin\\theta"
+    }
+   ]
+  },
+  {
+   "titel": "Omtrek - Oppervlakte - Volume",
+   "formules": [
+    {
+     "naam": "Omtrek cirkel",
+     "latex": "2\\pi r"
+    },
+    {
+     "naam": "Oppervlakte cirkel",
+     "latex": "\\pi r^2"
+    },
+    {
+     "naam": "Oppervlakte bol",
+     "latex": "4\\pi r^2"
+    },
+    {
+     "naam": "Volume bol",
+     "latex": "\\frac43\\pi r^3"
+    }
+   ]
+  },
+  {
+   "titel": "Eenheden",
+   "formules": [
+    {
+     "naam": "Basiseenheden",
+     "latex": "\\text{massa: kg; lengte: m; hoeveelheid materie: mol; tijd: s; temperatuur: K}"
+    },
+    {
+     "naam": "Kracht",
+     "latex": "1\\ \\mathrm{N} = 1\\ \\mathrm{kg\\,m/s^2}"
+    },
+    {
+     "naam": "Arbeid, energie",
+     "latex": "1\\ \\mathrm{J} = 1\\ \\mathrm{N\\,m} \\quad 1\\ \\mathrm{eV} = 1{,}60\\cdot10^{-19}\\ \\mathrm{J}"
+    },
+    {
+     "naam": "Vermogen",
+     "latex": "1\\ \\mathrm{W} = 1\\ \\mathrm{J/s}"
+    },
+    {
+     "naam": "Druk",
+     "latex": "1\\ \\mathrm{Pa} = 1\\ \\mathrm{N/m^2} \\quad 1\\ \\mathrm{atm} = 1{,}013\\cdot10^5\\ \\mathrm{Pa}"
+    },
+    {
+     "naam": "Elektrische eenheden",
+     "latex": "\\text{stroom: A; lading: } 1\\ \\mathrm{C} = 1\\ \\mathrm{A\\,s};\\ \\text{potentiaal: } 1\\ \\mathrm{V} = 1\\ \\mathrm{J/C};\\ \\text{capaciteit: } 1\\ \\mathrm{F} = 1\\ \\mathrm{C/V};\\ \\text{weerstand: } 1\\ \\Omega = 1\\ \\mathrm{V/A}"
+    }
+   ]
+  }
+ ],
+ "traagheidsmomenten": [
+  {
+   "voorwerp": "platte schijf (massa m, straal R)",
+   "as": "centraal en loodrecht op de schijf",
+   "latex": "I = \\frac{mR^2}{2}"
+  },
+  {
+   "voorwerp": "platte schijf (massa m, straal R)",
+   "as": "in het vlak van de schijf en door het centrum",
+   "latex": "I = \\frac{mR^2}{4}"
+  },
+  {
+   "voorwerp": "platte ring (massa m, straal R)",
+   "as": "centraal en loodrecht op de ring",
+   "latex": "I = mR^2"
+  },
+  {
+   "voorwerp": "platte ring (massa m, straal R)",
+   "as": "in het vlak van de ring door het centrum",
+   "latex": "I = \\frac{mR^2}{2}"
+  },
+  {
+   "voorwerp": "volle cilinder (massa m, straal R)",
+   "as": "volgens de symmetrie-as",
+   "latex": "I = \\frac{mR^2}{2}"
+  },
+  {
+   "voorwerp": "holle cilinder (massa m, straal R)",
+   "as": "volgens de symmetrie-as",
+   "latex": "I = mR^2"
+  },
+  {
+   "voorwerp": "volle bol (massa m, straal R)",
+   "as": "door het centrum",
+   "latex": "I = \\frac{2mR^2}{5}"
+  },
+  {
+   "voorwerp": "holle bol (massa m, straal R)",
+   "as": "door het centrum",
+   "latex": "I = \\frac{2mR^2}{3}"
+  },
+  {
+   "voorwerp": "dunne staaf (massa m, lengte L)",
+   "as": "loodrecht op het midden",
+   "latex": "I = \\frac{mL^2}{12}"
+  },
+  {
+   "voorwerp": "dunne staaf (massa m, lengte L)",
+   "as": "loodrecht op het uiteinde",
+   "latex": "I = \\frac{mL^2}{3}"
+  },
+  {
+   "voorwerp": "rechthoekige plaat (massa m, lengte L, breedte b)",
+   "as": "loodrecht op het midden",
+   "latex": "I = \\frac{m(L^2 + b^2)}{12}"
+  }
+ ],
+ "constanten": [
+  {
+   "naam": "lichtsnelheid",
+   "symbool": "c",
+   "waarde": 300000000,
+   "eenheid": "m/s"
+  },
+  {
+   "naam": "elementaire lading",
+   "symbool": "e",
+   "waarde": 1.6e-19,
+   "eenheid": "C"
+  },
+  {
+   "naam": "constante van Coulomb",
+   "symbool": "k",
+   "waarde": 8990000000,
+   "eenheid": "N m^2/C^2"
+  },
+  {
+   "naam": "permittiviteit vacuüm",
+   "symbool": "\\varepsilon_0",
+   "waarde": 8.85e-12,
+   "eenheid": "C^2/(N m^2)"
+  },
+  {
+   "naam": "getal van Avogadro",
+   "symbool": "N_A",
+   "waarde": 6.022e+23,
+   "eenheid": "/mol"
+  },
+  {
+   "naam": "Boltzmannconstante",
+   "symbool": "k_B",
+   "waarde": 1.38e-23,
+   "eenheid": "J/K"
+  },
+  {
+   "naam": "constante van Faraday",
+   "symbool": "F",
+   "waarde": 96487,
+   "eenheid": "C/mol"
+  },
+  {
+   "naam": "massadichtheid water",
+   "symbool": "\\rho_{water}",
+   "waarde": 1000,
+   "eenheid": "kg/m^3"
+  },
+  {
+   "naam": "massadichtheid lucht (20 °C, 1 atm)",
+   "symbool": "\\rho_{lucht}",
+   "waarde": 1.21,
+   "eenheid": "kg/m^3"
+  },
+  {
+   "naam": "gemiddelde valversnelling",
+   "symbool": "g",
+   "waarde": 9.81,
+   "eenheid": "m/s^2"
+  },
+  {
+   "naam": "geluidssnelheid in lucht (1 atm, 20 °C)",
+   "symbool": "v",
+   "waarde": 343,
+   "eenheid": "m/s"
+  },
+  {
+   "naam": "referentie-intensiteit (gehoorgrens)",
+   "symbool": "I_0",
+   "waarde": 1e-12,
+   "eenheid": "W/m^2"
+  },
+  {
+   "naam": "atmosfeer",
+   "symbool": "1\\ \\mathrm{atm}",
+   "waarde": 101300,
+   "eenheid": "Pa"
+  },
+  {
+   "naam": "elektronvolt",
+   "symbool": "1\\ \\mathrm{eV}",
+   "waarde": 1.6e-19,
+   "eenheid": "J"
+  },
+  {
+   "naam": "bohrstraal",
+   "symbool": "r_1",
+   "waarde": 5.29e-11,
+   "eenheid": "m"
+  }
+ ],
+ "trainer": [
+  {
+   "id": "FT-H2-01",
+   "hoofdstuk": "H2",
+   "soort": "traagheidsmoment",
+   "situatie": "Een volle cilindervormige katrol (massa M, straal R) draait rond haar eigen as.",
+   "vraag": "Welk traagheidsmoment gebruik je?",
+   "opties": [
+    {
+     "tekst": "$I = \\frac{MR^2}{2}$",
+     "juist": true,
+     "waarom": "Volle cilinder met as volgens de symmetrie-as (formularium)."
+    },
+    {
+     "tekst": "$I = MR^2$",
+     "juist": false,
+     "waarom": "Dat is een holle cilinder: alle massa op afstand R."
+    },
+    {
+     "tekst": "$I = \\frac{2MR^2}{5}$",
+     "juist": false,
+     "waarom": "Dat is een volle bol."
+    },
+    {
+     "tekst": "$I = \\frac{MR^2}{4}$",
+     "juist": false,
+     "waarom": "Dat is een platte schijf met de as in haar vlak."
+    }
+   ],
+   "bron": "formularium; Z2 A1"
+  },
+  {
+   "id": "FT-H2-02",
+   "hoofdstuk": "H2",
+   "soort": "traagheidsmoment",
+   "situatie": "Je ligt op je rug en laat een gestrekt been (lengte L, massa m) rond de heup vallen.",
+   "vraag": "Welk traagheidsmoment hoort bij het been?",
+   "opties": [
+    {
+     "tekst": "$I = \\frac{mL^2}{3}$",
+     "juist": true,
+     "waarom": "Dunne staaf met as loodrecht op het uiteinde (de heup)."
+    },
+    {
+     "tekst": "$I = \\frac{mL^2}{12}$",
+     "juist": false,
+     "waarom": "Dat is de as door het midden van de staaf, niet door het uiteinde."
+    },
+    {
+     "tekst": "$I = mL^2$",
+     "juist": false,
+     "waarom": "Dat zou gelden als alle massa in de voet zat (puntmassa)."
+    },
+    {
+     "tekst": "$I = \\frac{mL^2}{2}$",
+     "juist": false,
+     "waarom": "Staat niet op het formularium voor een staaf; verwarring met de volle cilinder."
+    }
+   ],
+   "bron": "formularium; Z2 B3"
+  },
+  {
+   "id": "FT-H2-03",
+   "hoofdstuk": "H2",
+   "soort": "traagheidsmoment",
+   "situatie": "Een hoepel rolt een helling af.",
+   "vraag": "Welk traagheidsmoment gebruik je voor de hoepel?",
+   "opties": [
+    {
+     "tekst": "$I = mR^2$",
+     "juist": true,
+     "waarom": "Een hoepel is een platte ring (of holle cilinder) met de as loodrecht door het centrum."
+    },
+    {
+     "tekst": "$I = \\frac{mR^2}{2}$",
+     "juist": false,
+     "waarom": "Dat is een ring met de as in het vlak van de ring, of een volle cilinder."
+    },
+    {
+     "tekst": "$I = \\frac{2mR^2}{3}$",
+     "juist": false,
+     "waarom": "Dat is een holle bol."
+    }
+   ],
+   "bron": "formularium; Z2 C3"
+  },
+  {
+   "id": "FT-H2-04",
+   "hoofdstuk": "H2",
+   "soort": "traagheidsmoment",
+   "situatie": "Een holle bal (dunne wand) rolt zonder slippen.",
+   "vraag": "Welk traagheidsmoment hoort erbij?",
+   "opties": [
+    {
+     "tekst": "$I = \\frac{2mR^2}{3}$",
+     "juist": true,
+     "waarom": "Holle bol met as door het centrum."
+    },
+    {
+     "tekst": "$I = \\frac{2mR^2}{5}$",
+     "juist": false,
+     "waarom": "Dat is een volle bol."
+    },
+    {
+     "tekst": "$I = mR^2$",
+     "juist": false,
+     "waarom": "Dat is een ring of holle cilinder, niet een holle bol."
+    }
+   ],
+   "bron": "formularium; Z2 A9"
+  },
+  {
+   "id": "FT-H2-05",
+   "hoofdstuk": "H2",
+   "soort": "traagheidsmoment",
+   "situatie": "Een meetlat (massa m, lengte L) draait rond een as loodrecht door haar midden.",
+   "vraag": "Welk traagheidsmoment?",
+   "opties": [
+    {
+     "tekst": "$I = \\frac{mL^2}{12}$",
+     "juist": true,
+     "waarom": "Dunne staaf, as loodrecht op het midden."
+    },
+    {
+     "tekst": "$I = \\frac{mL^2}{3}$",
+     "juist": false,
+     "waarom": "Dat is de as door het uiteinde."
+    },
+    {
+     "tekst": "$I = \\frac{m(L^2+b^2)}{12}$",
+     "juist": false,
+     "waarom": "Dat is een rechthoekige plaat; voor een dunne staaf is b verwaarloosbaar."
+    }
+   ],
+   "bron": "formularium"
+  },
+  {
+   "id": "FT-H2-06",
+   "hoofdstuk": "H2",
+   "soort": "traagheidsmoment",
+   "situatie": "Een munt (platte schijf) tolt rond een as die in het vlak van de munt ligt en door het centrum gaat.",
+   "vraag": "Welk traagheidsmoment?",
+   "opties": [
+    {
+     "tekst": "$I = \\frac{mR^2}{4}$",
+     "juist": true,
+     "waarom": "Platte schijf met as in het vlak van de schijf en door het centrum."
+    },
+    {
+     "tekst": "$I = \\frac{mR^2}{2}$",
+     "juist": false,
+     "waarom": "Dat is de as loodrecht op de schijf."
+    },
+    {
+     "tekst": "$I = mR^2$",
+     "juist": false,
+     "waarom": "Dat is een ring met as loodrecht."
+    }
+   ],
+   "bron": "formularium"
+  },
+  {
+   "id": "FT-H2-07",
+   "hoofdstuk": "H2",
+   "soort": "traagheidsmoment",
+   "situatie": "Een rechthoekige deur-achtige plaat (massa m, lengte L, breedte b) draait rond een as loodrecht door haar midden.",
+   "vraag": "Welk traagheidsmoment?",
+   "opties": [
+    {
+     "tekst": "$I = \\frac{m(L^2 + b^2)}{12}$",
+     "juist": true,
+     "waarom": "Rechthoekige plaat, as loodrecht op het midden (formularium)."
+    },
+    {
+     "tekst": "$I = \\frac{mL^2}{12}$",
+     "juist": false,
+     "waarom": "Dat is een dunne staaf: de breedte telt hier mee."
+    },
+    {
+     "tekst": "$I = \\frac{m(L^2 + b^2)}{3}$",
+     "juist": false,
+     "waarom": "Deze vorm staat niet op het formularium."
+    }
+   ],
+   "bron": "formularium"
+  },
+  {
+   "id": "FT-H2-08",
+   "hoofdstuk": "H2",
+   "soort": "traagheidsmoment",
+   "situatie": "Een volle knikker rolt van een helling.",
+   "vraag": "Welk traagheidsmoment?",
+   "opties": [
+    {
+     "tekst": "$I = \\frac{2mR^2}{5}$",
+     "juist": true,
+     "waarom": "Volle bol met as door het centrum."
+    },
+    {
+     "tekst": "$I = \\frac{2mR^2}{3}$",
+     "juist": false,
+     "waarom": "Dat is een holle bol."
+    },
+    {
+     "tekst": "$I = \\frac{mR^2}{2}$",
+     "juist": false,
+     "waarom": "Dat is een volle cilinder."
+    }
+   ],
+   "bron": "formularium; Z2 C3"
+  },
+  {
+   "id": "FT-H2-09",
+   "hoofdstuk": "H2",
+   "soort": "formule",
+   "situatie": "Een reuzenrad draait aan een constant toerental. Je zoekt de versnelling van een passagier.",
+   "vraag": "Welke formule van het formularium heb je nodig?",
+   "opties": [
+    {
+     "tekst": "$a_{cp} = v^2/R$ (met $v = \\omega R$)",
+     "juist": true,
+     "waarom": "Bij constante hoeksnelheid is er enkel centripetale versnelling."
+    },
+    {
+     "tekst": "$a = R\\alpha$",
+     "juist": false,
+     "waarom": "De tangentiële versnelling is nul als ω constant is."
+    },
+    {
+     "tekst": "$\\sum\\tau = I\\alpha$",
+     "juist": false,
+     "waarom": "Geeft de hoekversnelling, die hier nul is."
+    }
+   ],
+   "bron": "formularium; Z2 A17"
+  },
+  {
+   "id": "FT-H2-10",
+   "hoofdstuk": "H2",
+   "soort": "formule",
+   "situatie": "Een schaatsster trekt haar armen in; er werkt geen uitwendig krachtmoment.",
+   "vraag": "Welke grootheid blijft behouden?",
+   "opties": [
+    {
+     "tekst": "$L = I\\omega$",
+     "juist": true,
+     "waarom": "Zonder netto uitwendig krachtmoment is dL/dt = 0."
+    },
+    {
+     "tekst": "$K_{rot} = \\frac12 I\\omega^2$",
+     "juist": false,
+     "waarom": "K stijgt: ze levert arbeid om haar armen in te trekken."
+    },
+    {
+     "tekst": "$\\omega$",
+     "juist": false,
+     "waarom": "ω stijgt omdat I daalt."
+    }
+   ],
+   "bron": "formularium; H2 › Impulsmoment en behoud van impulsmoment"
+  },
+  {
+   "id": "FT-H2-11",
+   "hoofdstuk": "H2",
+   "soort": "formule",
+   "situatie": "Een tandarts trekt met een tang aan een tand; je wil weten of de tand gaat draaien rond een punt in de wortel.",
+   "vraag": "Welke grootheid bereken je?",
+   "opties": [
+    {
+     "tekst": "$\\tau = RF\\sin\\theta$",
+     "juist": true,
+     "waarom": "Het krachtmoment bepaalt of iets gaat draaien; θ is de hoek tussen R en F."
+    },
+    {
+     "tekst": "$W = Fd\\cos\\theta$",
+     "juist": false,
+     "waarom": "Dat is arbeid, een scalair product, niet het draaieffect."
+    },
+    {
+     "tekst": "$F = ma$",
+     "juist": false,
+     "waarom": "Dat geeft de translatie, niet de rotatie."
+    }
+   ],
+   "bron": "formularium; H2 › Torsie in de orthodontie"
+  },
+  {
+   "id": "FT-H2-12",
+   "hoofdstuk": "H2",
+   "soort": "formule",
+   "situatie": "Een cilinder rolt zonder slippen van een helling met hoogte h.",
+   "vraag": "Welke combinatie van formularium-formules heb je nodig?",
+   "opties": [
+    {
+     "tekst": "$mgh = \\frac12 mv^2 + \\frac12 I\\omega^2$ en $v = r\\omega$",
+     "juist": true,
+     "waarom": "Energiebehoud met translatie- én rotatie-energie, plus de rolvoorwaarde."
+    },
+    {
+     "tekst": "$mgh = \\frac12 mv^2$",
+     "juist": false,
+     "waarom": "Vergeet de rotatie-energie: dat geldt voor een wrijvingsloos glijdend blok."
+    },
+    {
+     "tekst": "$v^2 = v_0^2 + 2ax$ met $a = g$",
+     "juist": false,
+     "waarom": "Vrije val; de helling en de rotatie zitten er niet in."
+    }
+   ],
+   "bron": "formularium; Z2 A19"
+  },
+  {
+   "id": "FT-H2-13",
+   "hoofdstuk": "H2",
+   "soort": "formule",
+   "situatie": "Een balk hangt aan een scharnier en een kabel en is in rust.",
+   "vraag": "Welke voorwaarden schrijf je op?",
+   "opties": [
+    {
+     "tekst": "$\\sum F_x = 0;\\ \\sum F_y = 0;\\ \\sum\\tau = 0$",
+     "juist": true,
+     "waarom": "Statisch evenwicht: geen translatie en geen rotatie."
+    },
+    {
+     "tekst": "Alleen $\\sum\\tau = 0$",
+     "juist": false,
+     "waarom": "Dan ken je de scharnierkracht niet; je hebt ook de krachtenbalans nodig."
+    },
+    {
+     "tekst": "Evenveel massa links als rechts van het scharnier",
+     "juist": false,
+     "waarom": "Geen wet: het zijn de momenten die in evenwicht moeten zijn."
+    }
+   ],
+   "bron": "formularium; H2 › Statisch evenwicht en hefbomen"
+  },
+  {
+   "id": "FT-H2-14",
+   "hoofdstuk": "H2",
+   "soort": "formule",
+   "situatie": "Een vliegwiel versnelt van ω₀ tot ω over een hoek θ met constante hoekversnelling; de tijd is niet gegeven.",
+   "vraag": "Welke kinematische formule gebruik je?",
+   "opties": [
+    {
+     "tekst": "$\\omega^2 = \\omega_0^2 + 2\\alpha\\theta$",
+     "juist": true,
+     "waarom": "De enige formule zonder t."
+    },
+    {
+     "tekst": "$\\omega = \\omega_0 + \\alpha t$",
+     "juist": false,
+     "waarom": "Vraagt de tijd."
+    },
+    {
+     "tekst": "$\\theta = \\omega_0 t + \\alpha t^2/2$",
+     "juist": false,
+     "waarom": "Vraagt de tijd."
+    }
+   ],
+   "bron": "formularium"
+  },
+  {
+   "id": "FT-H2-15",
+   "hoofdstuk": "H2",
+   "soort": "formule",
+   "situatie": "Een centrifuge draait aan 6000 toeren per minuut.",
+   "vraag": "Hoe reken je dat om naar een hoeksnelheid?",
+   "opties": [
+    {
+     "tekst": "$\\omega = 2\\pi f$ met $f = 6000/60\\ \\mathrm{Hz}$",
+     "juist": true,
+     "waarom": "f = ω/2π staat op het formularium; toeren per minuut eerst naar per seconde."
+    },
+    {
+     "tekst": "$\\omega = 6000/60$ rad/s",
+     "juist": false,
+     "waarom": "Vergeet de factor 2π: dat is f, niet ω."
+    },
+    {
+     "tekst": "$\\omega = 6000 \\times 2\\pi$ rad/s",
+     "juist": false,
+     "waarom": "Vergeet de omrekening van minuten naar seconden."
+    }
+   ],
+   "bron": "formularium; Z2 C1"
+  },
+  {
+   "id": "FT-H1-01",
+   "hoofdstuk": "H1",
+   "soort": "formule",
+   "situatie": "Een auto versnelt van 50 naar 100 km/h.",
+   "vraag": "Met welke formule bereken je de nodige arbeid?",
+   "opties": [
+    {
+     "tekst": "$W_{tot} = \\Delta K = \\frac{mv_f^2}{2} - \\frac{mv_i^2}{2}$",
+     "juist": true,
+     "waarom": "Arbeid-energie theorema."
+    },
+    {
+     "tekst": "$W = Fd\\cos\\theta$ met $F = mv$",
+     "juist": false,
+     "waarom": "mv is impuls, geen kracht."
+    },
+    {
+     "tekst": "$P = W/t$",
+     "juist": false,
+     "waarom": "Dat is vermogen; de tijd is niet gegeven en niet nodig."
+    }
+   ],
+   "bron": "formularium; oefeningen les H1 meerkeuzevraag 3"
+  },
+  {
+   "id": "FT-H1-02",
+   "hoofdstuk": "H1",
+   "soort": "formule",
+   "situatie": "Van een blok aan een veer ken je a(t) = −(0,302 m/s²) cos(2,41 t).",
+   "vraag": "Welke formule geeft de maximale snelheid?",
+   "opties": [
+    {
+     "tekst": "$v_{max} = A\\omega$, met $A\\omega^2 = 0{,}302$",
+     "juist": true,
+     "waarom": "Uit v = −Aω sin(ωt) en a = −Aω² cos(ωt)."
+    },
+    {
+     "tekst": "$v_{max} = A\\omega^2$",
+     "juist": false,
+     "waarom": "Dat is de maximale versnelling."
+    },
+    {
+     "tekst": "$v_{max} = 2\\pi f A^2$",
+     "juist": false,
+     "waarom": "Geen formule van het formularium; de dimensie klopt niet."
+    }
+   ],
+   "bron": "formularium; oefeningen les H1 oef blok aan veer"
+  },
+  {
+   "id": "FT-H3-01",
+   "hoofdstuk": "H3",
+   "soort": "modulus",
+   "situatie": "Op het uiteinde van een hangende staaf werkt een horizontale kracht.",
+   "vraag": "Welke modulus gebruik je?",
+   "opties": [
+    {
+     "tekst": "De glijdingsmodulus $G$",
+     "juist": true,
+     "waarom": "De kracht ligt evenwijdig aan de doorsnede waarop ze werkt: afschuiving."
+    },
+    {
+     "tekst": "De elasticiteitsmodulus $E$",
+     "juist": false,
+     "waarom": "E hoort bij trek of druk loodrecht op het vlak."
+    },
+    {
+     "tekst": "De compressiemodulus $K$",
+     "juist": false,
+     "waarom": "K hoort bij een uniforme druk van alle kanten."
+    }
+   ],
+   "bron": "formularium; Z2 A13"
+  },
+  {
+   "id": "FT-H3-02",
+   "hoofdstuk": "H3",
+   "soort": "modulus",
+   "situatie": "Een orthodontische draad wordt in de lengte uitgerekt.",
+   "vraag": "Welke formule beschrijft de verlenging?",
+   "opties": [
+    {
+     "tekst": "$\\Delta L = \\frac1E\\frac{F}{A}L_0$",
+     "juist": true,
+     "waarom": "Trek: elasticiteitsmodulus E, A is de doorsnede."
+    },
+    {
+     "tekst": "$\\Delta L = \\frac1G\\frac{F}{A}L_0$",
+     "juist": false,
+     "waarom": "G hoort bij afschuiving."
+    },
+    {
+     "tekst": "$\\Delta L = \\alpha L_0\\Delta T$",
+     "juist": false,
+     "waarom": "Thermische uitzetting, geen kracht."
+    }
+   ],
+   "bron": "formularium; H3 › Vier soorten belasting"
+  },
+  {
+   "id": "FT-H3-03",
+   "hoofdstuk": "H3",
+   "soort": "modulus",
+   "situatie": "Een tandheelkundig materiaal wordt van alle kanten even hard samengedrukt (uniforme druk).",
+   "vraag": "Welke formule gebruik je?",
+   "opties": [
+    {
+     "tekst": "$\\frac{\\Delta V}{V_0} = -\\frac1K\\Delta P$",
+     "juist": true,
+     "waarom": "Uniforme druk: compressiemodulus K; het volume daalt."
+    },
+    {
+     "tekst": "$\\Delta L = \\frac1E\\frac{F}{A}L_0$",
+     "juist": false,
+     "waarom": "Trek of druk in één richting."
+    },
+    {
+     "tekst": "$C = \\frac{\\Delta V}{\\Delta P}$",
+     "juist": false,
+     "waarom": "Compliantie beschrijft een hol orgaan of vat, niet een massief materiaal."
+    }
+   ],
+   "bron": "formularium; H3 › Vier soorten belasting"
+  },
+  {
+   "id": "FT-H3-04",
+   "hoofdstuk": "H3",
+   "soort": "formule",
+   "situatie": "Je vergelijkt de spankracht per lengte in de wand van de aorta en van een capillair.",
+   "vraag": "Welke formule?",
+   "opties": [
+    {
+     "tekst": "$\\frac{T}{b} = R\\Delta p$",
+     "juist": true,
+     "waarom": "Wet van Laplace voor een cilinder."
+    },
+    {
+     "tekst": "$\\gamma = \\frac{R\\Delta p}{2}$",
+     "juist": false,
+     "waarom": "Laplace voor een bol (alveole), niet voor een cilindrisch vat."
+    },
+    {
+     "tekst": "$P_2 = P_1 + \\rho gh$",
+     "juist": false,
+     "waarom": "Hydrostatische druk, geen wandspanning."
+    }
+   ],
+   "bron": "formularium; Z2 B4"
+  },
+  {
+   "id": "FT-H3-05",
+   "hoofdstuk": "H3",
+   "soort": "formule",
+   "situatie": "Een alveole (bolvormig) met oppervlaktespanning γ.",
+   "vraag": "Welke formule verbindt de transmurale druk met de straal?",
+   "opties": [
+    {
+     "tekst": "$\\gamma = \\frac{R\\Delta p}{2}$",
+     "juist": true,
+     "waarom": "Wet van Laplace voor een bol."
+    },
+    {
+     "tekst": "$\\frac{T}{b} = R\\Delta p$",
+     "juist": false,
+     "waarom": "Dat is de cilindervorm."
+    },
+    {
+     "tekst": "$\\gamma = F/l$",
+     "juist": false,
+     "waarom": "Definitie van oppervlaktespanning, zonder druk."
+    }
+   ],
+   "bron": "formularium; H3 › Toepassingen"
+  },
+  {
+   "id": "FT-H3-06",
+   "hoofdstuk": "H3",
+   "soort": "formule",
+   "situatie": "Een composietvulling warmt op van 5 °C (ijs) tot 55 °C (koffie).",
+   "vraag": "Welke formule geeft de volumeverandering?",
+   "opties": [
+    {
+     "tekst": "$\\Delta V \\approx \\beta V_0\\Delta T$",
+     "juist": true,
+     "waarom": "Volumieke uitzetting (β ≈ 3α)."
+    },
+    {
+     "tekst": "$\\Delta L = \\alpha L_0\\Delta T$",
+     "juist": false,
+     "waarom": "Lineaire uitzetting: geeft een lengte, geen volume."
+    },
+    {
+     "tekst": "$\\frac{\\Delta V}{V_0} = -\\frac1K\\Delta P$",
+     "juist": false,
+     "waarom": "Volumeverandering door druk, niet door temperatuur."
+    }
+   ],
+   "bron": "formularium; Z2 C4"
+  },
+  {
+   "id": "FT-H3-07",
+   "hoofdstuk": "H3",
+   "soort": "formule",
+   "situatie": "Een vijl in een wortelkanaal wordt getordeerd (gewrongen) met een krachtmoment τ.",
+   "vraag": "Welke formule geeft de wringhoek?",
+   "opties": [
+    {
+     "tekst": "$\\theta = \\frac{\\tau L}{GJ}$",
+     "juist": true,
+     "waarom": "Wringspanning met torsieconstante J en glijdingsmodulus G."
+    },
+    {
+     "tekst": "$\\tau = RF\\sin\\theta$",
+     "juist": false,
+     "waarom": "Dat is de definitie van een krachtmoment, geen vervorming."
+    },
+    {
+     "tekst": "$\\Delta L = \\frac1G\\frac FA L_0$",
+     "juist": false,
+     "waarom": "Afschuiving van een blok, geen torsie."
+    }
+   ],
+   "bron": "formularium; H3 › Wringspanning (torsie)"
+  },
+  {
+   "id": "FT-H3-08",
+   "hoofdstuk": "H3",
+   "soort": "formule",
+   "situatie": "Een bloedvat zwelt op bij een drukstijging.",
+   "vraag": "Hoe heet ΔV/ΔP en wat is het omgekeerde?",
+   "opties": [
+    {
+     "tekst": "Compliantie $C$; het omgekeerde is de elastantie $E_l$",
+     "juist": true,
+     "waarom": "C = ΔV/ΔP en C = 1/E_l."
+    },
+    {
+     "tekst": "Elastantie; het omgekeerde is de compliantie",
+     "juist": false,
+     "waarom": "Omgekeerd: ΔV/ΔP is de compliantie."
+    },
+    {
+     "tekst": "De compressiemodulus $K$",
+     "juist": false,
+     "waarom": "K = −ΔP/(ΔV/V₀) beschrijft een massief materiaal."
+    }
+   ],
+   "bron": "formularium; Z2 A7"
+  },
+  {
+   "id": "FT-H3-09",
+   "hoofdstuk": "H3",
+   "soort": "niet-op-formularium",
+   "situatie": "Een schroef moet een afschuifkracht van 8000 N weerstaan zonder te breken.",
+   "vraag": "Wat heb je nodig dat NIET als formule op het formularium staat?",
+   "opties": [
+    {
+     "tekst": "Breukvoorwaarde $F/A = $ afschuifsterkte",
+     "juist": true,
+     "waarom": "Het formularium geeft enkel vervormingsformules; voor breuk gebruik je de sterkte van het materiaal."
+    },
+    {
+     "tekst": "$\\Delta L = \\frac1G\\frac FA L_0$",
+     "juist": false,
+     "waarom": "Staat er wel op, maar beschrijft vervorming in het lineaire gebied, geen breuk."
+    },
+    {
+     "tekst": "$F = k\\Delta l$",
+     "juist": false,
+     "waarom": "Wet van Hooke, staat op het formularium, maar zegt niets over breuk."
+    }
+   ],
+   "bron": "Z2 B5"
+  },
+  {
+   "id": "FT-H3-10",
+   "hoofdstuk": "H3",
+   "soort": "niet-op-formularium",
+   "situatie": "Je moet de spanning (in Pa) in de wand van een ader berekenen.",
+   "vraag": "Welk verband staat niet op het formularium maar heb je nodig?",
+   "opties": [
+    {
+     "tekst": "Wandspanning $= \\frac{T}{bd} = \\frac{R\\Delta p}{d}$, met d de wanddikte",
+     "juist": true,
+     "waarom": "Laplace geeft een kracht per lengte; delen door de wanddikte geeft een spanning."
+    },
+    {
+     "tekst": "$\\frac{T}{b} = R\\Delta p$",
+     "juist": false,
+     "waarom": "Staat er wel op, maar geeft N/m, geen spanning in Pa."
+    },
+    {
+     "tekst": "$P = F/A$ met A de doorsnede van het vat",
+     "juist": false,
+     "waarom": "Dat is de druk in het bloed, niet de spanning in de wand."
+    }
+   ],
+   "bron": "H3 › Toepassingen (werkzitting)"
+  },
+  {
+   "id": "FT-H4-01",
+   "hoofdstuk": "H4",
+   "soort": "formule",
+   "situatie": "Bloed stroomt door een bloedvat met straal a en lengte L onder een drukverschil ΔP.",
+   "vraag": "Welke formule geeft het volumedebiet?",
+   "opties": [
+    {
+     "tekst": "$\\frac{\\Delta V}{\\Delta t} = \\frac{(P_1 - P_2)\\pi a^4}{8\\eta L}$",
+     "juist": true,
+     "waarom": "Wet van Hagen-Poiseuille, a is de straal."
+    },
+    {
+     "tekst": "$\\rho_1A_1v_1 = \\rho_2A_2v_2$",
+     "juist": false,
+     "waarom": "Continuïteit: verbindt twee plaatsen, geeft het debiet niet uit ΔP."
+    },
+    {
+     "tekst": "$P_1 + \\tfrac12\\rho v_1^2 = P_2 + \\tfrac12\\rho v_2^2$",
+     "juist": false,
+     "waarom": "Bernoulli: niet-viskeus, de viscositeit zit er niet in."
+    }
+   ],
+   "bron": "formularium; Z2 A6"
+  },
+  {
+   "id": "FT-H4-02",
+   "hoofdstuk": "H4",
+   "soort": "formule",
+   "situatie": "Een bloedvat vernauwt tot de helft van zijn diameter. Je zoekt de snelheid in de vernauwing.",
+   "vraag": "Welke formule?",
+   "opties": [
+    {
+     "tekst": "$\\rho_1A_1v_1 = \\rho_2A_2v_2$",
+     "juist": true,
+     "waarom": "Continuïteit; met A = πr² wordt v vier keer groter."
+    },
+    {
+     "tekst": "$P_2 = P_1 + \\rho gh$",
+     "juist": false,
+     "waarom": "Hydrostatica, geen stroming."
+    },
+    {
+     "tekst": "$v(r) = \\frac{1}{4\\eta}(a^2 - r^2)\\frac{P_1 - P_2}{L}$",
+     "juist": false,
+     "waarom": "Snelheidsprofiel in een buis, niet de verandering bij een vernauwing."
+    }
+   ],
+   "bron": "formularium; Z2 C6"
+  },
+  {
+   "id": "FT-H4-03",
+   "hoofdstuk": "H4",
+   "soort": "formule",
+   "situatie": "Water stroomt uit een opening op diepte h onder het wateroppervlak van een open vat.",
+   "vraag": "Welke formule gebruik je om de uitstroomsnelheid te vinden?",
+   "opties": [
+    {
+     "tekst": "Bernoulli: $P_1 + \\rho gy_1 + \\tfrac12\\rho v_1^2 = P_2 + \\rho gy_2 + \\tfrac12\\rho v_2^2$",
+     "juist": true,
+     "waarom": "Met P₁ = P₂ = P_atm en v₁ ≈ 0 vind je v = √(2gh) (Torricelli)."
+    },
+    {
+     "tekst": "Poiseuille",
+     "juist": false,
+     "waarom": "Gaat over viskeuze stroming door een lange buis."
+    },
+    {
+     "tekst": "$F_B = \\rho_{vl}gV_{sub}$",
+     "juist": false,
+     "waarom": "Stuwkracht, geen stroming."
+    }
+   ],
+   "bron": "formularium; Z2 A3"
+  },
+  {
+   "id": "FT-H4-04",
+   "hoofdstuk": "H4",
+   "soort": "formule",
+   "situatie": "Twee identieke bakstenen liggen volledig onder water op verschillende diepte.",
+   "vraag": "Welke formule beslist of de kracht om ze vast te houden verschilt?",
+   "opties": [
+    {
+     "tekst": "$F_B = \\rho_{vl}gV_{sub}$",
+     "juist": true,
+     "waarom": "De stuwkracht hangt enkel af van het ondergedompelde volume, niet van de diepte."
+    },
+    {
+     "tekst": "$P_2 = P_1 + \\rho gh$",
+     "juist": false,
+     "waarom": "De druk hangt wel van de diepte af, maar boven en onder met hetzelfde bedrag."
+    },
+    {
+     "tekst": "$P = F/A$",
+     "juist": false,
+     "waarom": "Geeft de druk, niet de nettokracht op de steen."
+    }
+   ],
+   "bron": "formularium; Z2 A20"
+  },
+  {
+   "id": "FT-H4-05",
+   "hoofdstuk": "H4",
+   "soort": "formule",
+   "situatie": "Je wil weten of de stroming van bloed in de aorta (diameter d) turbulent is.",
+   "vraag": "Welke formule?",
+   "opties": [
+    {
+     "tekst": "$\\mathrm{Re} = \\frac{d\\rho v}{\\eta}$, turbulent indien Re > 2300",
+     "juist": true,
+     "waarom": "Reynoldsgetal voor een buis zonder obstakel."
+    },
+    {
+     "tekst": "$\\mathrm{Re} < 1$",
+     "juist": false,
+     "waarom": "Dat is de grens voor een bol in een stroming."
+    },
+    {
+     "tekst": "$F_w = 6\\pi\\eta r v$",
+     "juist": false,
+     "waarom": "Wrijving op een bol, geen criterium voor turbulentie in een buis."
+    }
+   ],
+   "bron": "formularium; Z2 C7"
+  },
+  {
+   "id": "FT-H4-06",
+   "hoofdstuk": "H4",
+   "soort": "formule",
+   "situatie": "Een klein bolvormig deeltje (rode bloedcel in benadering) zakt traag in plasma.",
+   "vraag": "Welke wrijvingskracht gebruik je?",
+   "opties": [
+    {
+     "tekst": "$F_w^{laminair} = 6\\pi\\eta r_{bol}v$",
+     "juist": true,
+     "waarom": "Bij lage snelheid en klein deeltje is de stroming laminair (wet van Stokes)."
+    },
+    {
+     "tekst": "$F_w^{turbulent} = \\tfrac12 c_wA\\rho v^2$",
+     "juist": false,
+     "waarom": "Geldt bij turbulente stroming (grote Re)."
+    },
+    {
+     "tekst": "$F = \\eta A\\frac{v}{L}$",
+     "juist": false,
+     "waarom": "Kracht om een laag vloeistof te verschuiven, niet op een bol."
+    }
+   ],
+   "bron": "formularium; H4 › Wrijving op een bol"
+  },
+  {
+   "id": "FT-H4-07",
+   "hoofdstuk": "H4",
+   "soort": "formule",
+   "situatie": "Een aorta splitst in vier gelijke slagaders. Je vergelijkt de stromingsweerstanden.",
+   "vraag": "Welke vorm van Poiseuille is het handigst?",
+   "opties": [
+    {
+     "tekst": "$\\Delta P = R_SQ$ met $R_S = \\frac{8\\eta L}{\\pi a^4}$",
+     "juist": true,
+     "waarom": "Poiseuille als wet van Ohm; parallelle vaten: R/n."
+    },
+    {
+     "tekst": "$R = \\rho\\frac{L}{A}$",
+     "juist": false,
+     "waarom": "Elektrische weerstand: de straal staat er in het kwadraat, niet tot de vierde macht."
+    },
+    {
+     "tekst": "$\\rho_1A_1v_1 = \\rho_2A_2v_2$",
+     "juist": false,
+     "waarom": "Continuïteit geeft geen weerstand."
+    }
+   ],
+   "bron": "formularium; Z2 A18"
+  },
+  {
+   "id": "FT-H4-08",
+   "hoofdstuk": "H4",
+   "soort": "formule",
+   "situatie": "In een viskeuze buis vergelijk je de snelheid tegen de wand, halfweg en in het midden.",
+   "vraag": "Welke formule?",
+   "opties": [
+    {
+     "tekst": "$v(r) = \\frac{1}{4\\eta}(a^2 - r^2)\\frac{P_1 - P_2}{L}$",
+     "juist": true,
+     "waarom": "Parabolisch profiel: nul aan de wand, maximaal in het midden."
+    },
+    {
+     "tekst": "$\\rho_1A_1v_1 = \\rho_2A_2v_2$",
+     "juist": false,
+     "waarom": "Geeft een gemiddelde snelheid over de doorsnede, geen profiel."
+    },
+    {
+     "tekst": "Bernoulli",
+     "juist": false,
+     "waarom": "Niet-viskeus: daar is de snelheid overal gelijk."
+    }
+   ],
+   "bron": "formularium; Z2 A12"
+  },
+  {
+   "id": "FT-H4-09",
+   "hoofdstuk": "H4",
+   "soort": "niet-op-formularium",
+   "situatie": "Bij een vraag over Torricelli moet je de uitstroomsnelheid uit een vat geven.",
+   "vraag": "Welke formule staat NIET letterlijk op het formularium maar volgt uit Bernoulli?",
+   "opties": [
+    {
+     "tekst": "$v = \\sqrt{2gh}$",
+     "juist": true,
+     "waarom": "Wet van Torricelli: afleiden uit Bernoulli."
+    },
+    {
+     "tekst": "$P_2 = P_1 + \\rho gh$",
+     "juist": false,
+     "waarom": "Staat wel op het formularium."
+    },
+    {
+     "tekst": "$\\gamma = F/l$",
+     "juist": false,
+     "waarom": "Staat wel op het formularium en gaat over oppervlaktespanning."
+    }
+   ],
+   "bron": "Z2 A3; H4 › Toepassingen"
+  },
+  {
+   "id": "FT-H5-01",
+   "hoofdstuk": "H5",
+   "soort": "formule",
+   "situatie": "Twee identieke boren van elk 80 dB draaien tegelijk.",
+   "vraag": "Welke formule gebruik je?",
+   "opties": [
+    {
+     "tekst": "$\\beta = 10\\log(I/I_0)$ met de opgetelde intensiteiten",
+     "juist": true,
+     "waarom": "Intensiteiten tel je op; dubbele intensiteit is +3 dB."
+    },
+    {
+     "tekst": "$\\beta_{tot} = \\beta_1 + \\beta_2$",
+     "juist": false,
+     "waarom": "Decibels optellen geeft 160 dB: fout."
+    },
+    {
+     "tekst": "$I = \\frac{P}{4\\pi R^2}$",
+     "juist": false,
+     "waarom": "Geeft de intensiteit op afstand R, niet de som van twee bronnen in dB."
+    }
+   ],
+   "bron": "formularium; Z2 C8"
+  },
+  {
+   "id": "FT-H5-02",
+   "hoofdstuk": "H5",
+   "soort": "formule",
+   "situatie": "Snaren met dezelfde spankracht en massa per lengte maar een andere lengte en een ander aantal buiken.",
+   "vraag": "Welke formule rangschikt de frequenties?",
+   "opties": [
+    {
+     "tekst": "$f_n = n\\frac{v}{2l}$",
+     "juist": true,
+     "waarom": "Met v gelijk voor alle snaren rangschik je volgens n/l."
+    },
+    {
+     "tekst": "$v = \\lambda f$ met λ = amplitude",
+     "juist": false,
+     "waarom": "De amplitude is geen golflengte en bepaalt de frequentie niet."
+    },
+    {
+     "tekst": "$v = \\sqrt{K/\\rho_0}$",
+     "juist": false,
+     "waarom": "Geluidssnelheid in een materiaal, geen snaar."
+    }
+   ],
+   "bron": "formularium; Z2 A5"
+  },
+  {
+   "id": "FT-H5-03",
+   "hoofdstuk": "H5",
+   "soort": "formule",
+   "situatie": "Een ziekenwagen rijdt naar je toe; jij staat stil.",
+   "vraag": "Welke Dopplerformule en welk teken?",
+   "opties": [
+    {
+     "tekst": "$f' = \\frac{f}{1 - v_b/v}$",
+     "juist": true,
+     "waarom": "Bewegende bron die nadert: min in de noemer, f′ > f."
+    },
+    {
+     "tekst": "$f' = \\frac{f}{1 + v_b/v}$",
+     "juist": false,
+     "waarom": "Dat is een bron die zich verwijdert."
+    },
+    {
+     "tekst": "$f' = f(1 + v_w/v)$",
+     "juist": false,
+     "waarom": "Dat is een bewegende waarnemer, terwijl hier de bron beweegt."
+    }
+   ],
+   "bron": "formularium; Z2 B8"
+  },
+  {
+   "id": "FT-H5-04",
+   "hoofdstuk": "H5",
+   "soort": "formule",
+   "situatie": "Je fietst naar een stilstaande sirene toe.",
+   "vraag": "Welke Dopplerformule?",
+   "opties": [
+    {
+     "tekst": "$f' = f(1 + v_w/v)$",
+     "juist": true,
+     "waarom": "Bewegende waarnemer die nadert: plus."
+    },
+    {
+     "tekst": "$f' = \\frac{f}{1 - v_b/v}$",
+     "juist": false,
+     "waarom": "Formule voor een bewegende bron."
+    },
+    {
+     "tekst": "$f' = f(1 - v_w/v)$",
+     "juist": false,
+     "waarom": "Een waarnemer die zich verwijdert."
+    }
+   ],
+   "bron": "formularium; H5 › Bewegende waarnemer"
+  },
+  {
+   "id": "FT-H5-05",
+   "hoofdstuk": "H5",
+   "soort": "formule",
+   "situatie": "Een echografiegolf gaat van weefsel naar bot. Je zoekt de geluidssnelheid in bot.",
+   "vraag": "Welke formule?",
+   "opties": [
+    {
+     "tekst": "$v = \\sqrt{\\frac{K}{\\rho_0}}$",
+     "juist": true,
+     "waarom": "Geluidssnelheid in een materiaal met compressiemodulus K."
+    },
+    {
+     "tekst": "$v = \\sqrt{\\frac{F_T}{\\mu}}$",
+     "juist": false,
+     "waarom": "Transversale golf op een snaar."
+    },
+    {
+     "tekst": "$v = 343$ m/s",
+     "juist": false,
+     "waarom": "Enkel voor lucht bij 20 °C en 1 atm."
+    }
+   ],
+   "bron": "formularium; H5 › Snelheid van geluid"
+  },
+  {
+   "id": "FT-H5-06",
+   "hoofdstuk": "H5",
+   "soort": "formule",
+   "situatie": "Een tandartsboor op 1 m geeft een intensiteit I. Je gaat op 2 m staan.",
+   "vraag": "Welke formule geeft de nieuwe intensiteit?",
+   "opties": [
+    {
+     "tekst": "$I = \\frac{P}{4\\pi R^2}$",
+     "juist": true,
+     "waarom": "Bij dubbele afstand wordt I vier keer kleiner (−6 dB)."
+    },
+    {
+     "tekst": "$\\beta = 10\\log(I/I_0)$ met I gehalveerd",
+     "juist": false,
+     "waarom": "De intensiteit daalt met 1/R², niet met 1/R."
+    },
+    {
+     "tekst": "$v = \\lambda f$",
+     "juist": false,
+     "waarom": "Gaat niet over intensiteit."
+    }
+   ],
+   "bron": "formularium; H5 › Geluidsintensiteit en geluidsperceptie"
+  },
+  {
+   "id": "FT-H5-07",
+   "hoofdstuk": "H5",
+   "soort": "formule",
+   "situatie": "Licht gaat van lucht in glazuur onder een hoek.",
+   "vraag": "Welke formule geeft de brekingshoek?",
+   "opties": [
+    {
+     "tekst": "$n_1\\sin\\theta_1 = n_2\\sin\\theta_2$",
+     "juist": true,
+     "waarom": "Wet van Snellius."
+    },
+    {
+     "tekst": "$\\theta_i = \\theta_r$",
+     "juist": false,
+     "waarom": "Wet van de reflectie, niet van de breking."
+    },
+    {
+     "tekst": "$n_1\\cos\\theta_1 = n_2\\cos\\theta_2$",
+     "juist": false,
+     "waarom": "Sinus en cosinus verwisseld: de hoeken staan ten opzichte van de normaal."
+    }
+   ],
+   "bron": "formularium; H5 › Licht: reflectie, breking en dispersie"
+  },
+  {
+   "id": "FT-H5-08",
+   "hoofdstuk": "H5",
+   "soort": "formule",
+   "situatie": "Een grafiek toont de uitwijking van een luchtdeeltje in functie van de tijd; je leest T = 2,5 ms af.",
+   "vraag": "Hoe vind je de golflengte?",
+   "opties": [
+    {
+     "tekst": "$v = \\lambda f$ met $f = 1/T$ en $v = 343$ m/s",
+     "juist": true,
+     "waarom": "Op de x-as staat tijd: je leest de periode af, niet λ."
+    },
+    {
+     "tekst": "λ = 2,5 ms rechtstreeks aflezen",
+     "juist": false,
+     "waarom": "Een tijd is geen lengte: de as is de valkuil."
+    },
+    {
+     "tekst": "$\\lambda_n = 2l/n$",
+     "juist": false,
+     "waarom": "Staande golven op een snaar, niet van toepassing."
+    }
+   ],
+   "bron": "formularium; Z2 A11"
+  },
+  {
+   "id": "FT-H6-01",
+   "hoofdstuk": "H6",
+   "soort": "formule",
+   "situatie": "Drie puntladingen op een rechte; je zoekt de elektrische potentiële energie van het systeem.",
+   "vraag": "Welke formule pas je toe en hoe vaak?",
+   "opties": [
+    {
+     "tekst": "$U = \\frac{kqQ}{r}$ voor elk van de drie paren, met teken",
+     "juist": true,
+     "waarom": "Potentiële energie is een scalar: som over alle paren."
+    },
+    {
+     "tekst": "$F = k\\frac{|q_1||q_2|}{r^2}$",
+     "juist": false,
+     "waarom": "Dat is een kracht, geen energie."
+    },
+    {
+     "tekst": "$V = \\frac{kQ}{r}$ één keer",
+     "juist": false,
+     "waarom": "Potentiaal van één lading, geen energie van het systeem."
+    }
+   ],
+   "bron": "formularium; Z2 A10"
+  },
+  {
+   "id": "FT-H6-02",
+   "hoofdstuk": "H6",
+   "soort": "formule",
+   "situatie": "In een uniform veld E langs x verplaats je een proeflading over Δx.",
+   "vraag": "Welke formule geeft het potentiaalverschil?",
+   "opties": [
+    {
+     "tekst": "$\\Delta V = -E\\Delta x$",
+     "juist": true,
+     "waarom": "V daalt in de richting van het veld."
+    },
+    {
+     "tekst": "$\\Delta V = +E\\Delta x$",
+     "juist": false,
+     "waarom": "Tekenfout: V stijgt niet langs het veld."
+    },
+    {
+     "tekst": "$V = \\frac{kQ}{r}$",
+     "juist": false,
+     "waarom": "Geldt voor een puntlading, niet voor een uniform veld."
+    }
+   ],
+   "bron": "formularium; Z2 A16"
+  },
+  {
+   "id": "FT-H6-03",
+   "hoofdstuk": "H6",
+   "soort": "formule",
+   "situatie": "Een watermolecule (dipool) staat onder een hoek θ met een uniform veld.",
+   "vraag": "Welke formule geeft het krachtmoment?",
+   "opties": [
+    {
+     "tekst": "$|\\tau| = Ep\\sin\\theta$",
+     "juist": true,
+     "waarom": "Dipool in homogeen veld."
+    },
+    {
+     "tekst": "$U = -pE\\cos\\theta$",
+     "juist": false,
+     "waarom": "Dat is de potentiële energie."
+    },
+    {
+     "tekst": "$|\\tau| = Ep\\cos\\theta$",
+     "juist": false,
+     "waarom": "Sinus en cosinus verwisseld: bij θ = 0 is er geen moment."
+    }
+   ],
+   "bron": "formularium; H6 › Dipool in een uniform veld"
+  },
+  {
+   "id": "FT-H6-04",
+   "hoofdstuk": "H6",
+   "soort": "formule",
+   "situatie": "Je bepaalt hoe snel een Na⁺-ion in een elektrolyt beweegt onder een veld E.",
+   "vraag": "Welke formule?",
+   "opties": [
+    {
+     "tekst": "$v_D = \\mu E$ met $\\mu = \\frac{q}{6\\pi\\eta r_{hydr}}$",
+     "juist": true,
+     "waarom": "Mobiliteit uit het evenwicht tussen qE en Stokes-wrijving."
+    },
+    {
+     "tekst": "$v_D = \\frac{I}{neA}$",
+     "juist": false,
+     "waarom": "Driftsnelheid van elektronen in een metalen geleider."
+    },
+    {
+     "tekst": "$F = qE$ en $a = F/m$",
+     "juist": false,
+     "waarom": "Het ion versnelt niet: wrijving remt het af tot een constante driftsnelheid."
+    }
+   ],
+   "bron": "formularium; Z2 A4"
+  },
+  {
+   "id": "FT-H6-05",
+   "hoofdstuk": "H6",
+   "soort": "formule",
+   "situatie": "Bij 25 °C is [K⁺] binnen 140 mM en buiten 5 mM.",
+   "vraag": "Welke formule geeft E_K?",
+   "opties": [
+    {
+     "tekst": "$E_{X^+} = \\frac{2{,}303k_BT}{e}\\log\\frac{[X^+]_0}{[X^+]_i}$",
+     "juist": true,
+     "waarom": "Nernst voor een kation: buiten over binnen."
+    },
+    {
+     "tekst": "$E_{X^+} = \\frac{2{,}303k_BT}{e}\\log\\frac{[X^+]_i}{[X^+]_0}$",
+     "juist": false,
+     "waarom": "Die volgorde hoort bij een anion; voor K⁺ geeft ze het verkeerde teken."
+    },
+    {
+     "tekst": "$V_m = V_{in} - V_{uit}$",
+     "juist": false,
+     "waarom": "Definitie van de membraanpotentiaal, niet de evenwichtspotentiaal van één ion."
+    }
+   ],
+   "bron": "formularium; Z2 C14"
+  },
+  {
+   "id": "FT-H6-06",
+   "hoofdstuk": "H6",
+   "soort": "formule",
+   "situatie": "Een vlakke condensator wordt losgekoppeld en de plaatafstand verdubbelt.",
+   "vraag": "Welke formules gebruik je?",
+   "opties": [
+    {
+     "tekst": "$C = \\frac{\\varepsilon_0A}{d}$, $C = Q/V$ en $U = \\frac{Q^2}{2C}$",
+     "juist": true,
+     "waarom": "Q blijft (losgekoppeld), C halveert, V en U verdubbelen."
+    },
+    {
+     "tekst": "$U = \\frac{CV^2}{2}$ met V constant",
+     "juist": false,
+     "waarom": "V is niet constant: de condensator is losgekoppeld, Q is constant."
+    },
+    {
+     "tekst": "$V = RI$",
+     "juist": false,
+     "waarom": "Wet van Ohm, geen condensator."
+    }
+   ],
+   "bron": "formularium; Z2 C12"
+  },
+  {
+   "id": "FT-H6-07",
+   "hoofdstuk": "H6",
+   "soort": "formule",
+   "situatie": "Een vijl gaat dieper in het wortelkanaal; de meetkring ziet een kortere weg door het hoog-resistieve kanaal.",
+   "vraag": "Welke formule verklaart dat de weerstand daalt?",
+   "opties": [
+    {
+     "tekst": "$R = \\rho\\frac{L}{A}$",
+     "juist": true,
+     "waarom": "Hoe korter het stuk met hoge resistiviteit, hoe kleiner R."
+    },
+    {
+     "tekst": "$P = I^2R$",
+     "juist": false,
+     "waarom": "Vermogen, verklaart de weerstandsdaling niet."
+    },
+    {
+     "tekst": "$C = \\frac{\\varepsilon_0A}{d}$",
+     "juist": false,
+     "waarom": "Capaciteit, niet de weerstand."
+    }
+   ],
+   "bron": "formularium; Z2 C13"
+  },
+  {
+   "id": "FT-H6-08",
+   "hoofdstuk": "H6",
+   "soort": "formule",
+   "situatie": "Je vergelijkt de geleidbaarheid van een MgCl₂- en een NaCl-oplossing.",
+   "vraag": "Welke formule?",
+   "opties": [
+    {
+     "tekst": "$\\sigma = qn(\\mu_{kation} + \\mu_{anion})$",
+     "juist": true,
+     "waarom": "Lading, concentratie en mobiliteit van beide ionsoorten tellen."
+    },
+    {
+     "tekst": "$\\sigma = 1/\\rho$ alleen",
+     "juist": false,
+     "waarom": "Definitie, zegt niets over de ionen."
+    },
+    {
+     "tekst": "$v_D = \\frac{I}{neA}$",
+     "juist": false,
+     "waarom": "Elektronen in een geleider, geen elektrolyt."
+    }
+   ],
+   "bron": "formularium; Z2 C15"
+  },
+  {
+   "id": "FT-H6-09",
+   "hoofdstuk": "H6",
+   "soort": "niet-op-formularium",
+   "situatie": "V_m in rust ligt tussen E_K en E_Na.",
+   "vraag": "Welk verband heb je nodig dat NIET op het formularium staat?",
+   "opties": [
+    {
+     "tekst": "$V_m = \\frac{E_KG_K + E_{Na}G_{Na}}{G_K + G_{Na}}$ (gewogen gemiddelde met de conductanties)",
+     "juist": true,
+     "waarom": "Komt uit het elektrisch equivalent schema van het membraan in de les."
+    },
+    {
+     "tekst": "Nernst",
+     "juist": false,
+     "waarom": "Staat wel op het formularium, maar geeft enkel E per ion."
+    },
+    {
+     "tekst": "$V = RI$",
+     "juist": false,
+     "waarom": "Staat op het formularium maar geeft V_m niet rechtstreeks."
+    }
+   ],
+   "bron": "H6 › Elektrisch equivalent schema van het membraan; Z2 C14"
+  },
+  {
+   "id": "FT-H6-10",
+   "hoofdstuk": "H6",
+   "soort": "niet-op-formularium",
+   "situatie": "Vier gelijke ladingen +q op de hoeken van een vierkant.",
+   "vraag": "Wat moet je weten dat niet als formule op het formularium staat?",
+   "opties": [
+    {
+     "tekst": "Velden tel je vectorieel op, potentialen als scalars",
+     "juist": true,
+     "waarom": "In het midden is E = 0 maar V = 4kq/r."
+    },
+    {
+     "tekst": "$E = k\\frac{|q|}{r^2}$",
+     "juist": false,
+     "waarom": "Staat er wel op; het probleem is hoe je de bijdragen optelt."
+    },
+    {
+     "tekst": "$U = qV$",
+     "juist": false,
+     "waarom": "Staat er wel op en is hier niet de kern."
+    }
+   ],
+   "bron": "Z2 C11"
+  },
+  {
+   "id": "FT-C-01",
+   "hoofdstuk": "H6",
+   "soort": "constante",
+   "situatie": "Je rekent een Coulombkracht uit.",
+   "vraag": "Welke waarde heeft k op het formularium?",
+   "opties": [
+    {
+     "tekst": "$8{,}99\\times10^9\\ \\mathrm{N\\,m^2/C^2}$",
+     "juist": true,
+     "waarom": "Constante van Coulomb."
+    },
+    {
+     "tekst": "$8{,}85\\times10^{-12}\\ \\mathrm{C^2/(N\\,m^2)}$",
+     "juist": false,
+     "waarom": "Dat is ε₀."
+    },
+    {
+     "tekst": "$1{,}38\\times10^{-23}\\ \\mathrm{J/K}$",
+     "juist": false,
+     "waarom": "Dat is de Boltzmannconstante."
+    }
+   ],
+   "bron": "formularium"
+  },
+  {
+   "id": "FT-C-02",
+   "hoofdstuk": "H5",
+   "soort": "constante",
+   "situatie": "Je berekent een geluidsniveau in dB.",
+   "vraag": "Welke referentie-intensiteit I₀?",
+   "opties": [
+    {
+     "tekst": "$10^{-12}\\ \\mathrm{W/m^2}$",
+     "juist": true,
+     "waarom": "Gehoorgrens, 0 dB."
+    },
+    {
+     "tekst": "$1\\ \\mathrm{W/m^2}$",
+     "juist": false,
+     "waarom": "Dat is ongeveer de pijngrens (120 dB)."
+    },
+    {
+     "tekst": "$10^{-10}\\ \\mathrm{W/m^2}$",
+     "juist": false,
+     "waarom": "Dat is 20 dB."
+    }
+   ],
+   "bron": "formularium; H5 › De decibelschaal"
+  },
+  {
+   "id": "FT-C-03",
+   "hoofdstuk": "H4",
+   "soort": "constante",
+   "situatie": "Je rekent een druk om van atmosfeer naar pascal.",
+   "vraag": "Hoeveel is 1 atm?",
+   "opties": [
+    {
+     "tekst": "$1{,}013\\times10^5$ Pa",
+     "juist": true,
+     "waarom": "Formularium, eenheden."
+    },
+    {
+     "tekst": "$1{,}013\\times10^3$ Pa",
+     "juist": false,
+     "waarom": "Factor 100 te klein."
+    },
+    {
+     "tekst": "133 Pa",
+     "juist": false,
+     "waarom": "Dat is ongeveer 1 mmHg."
+    }
+   ],
+   "bron": "formularium"
+  },
+  {
+   "id": "FT-C-04",
+   "hoofdstuk": "H6",
+   "soort": "constante",
+   "situatie": "In de vergelijking van Nernst staat 2,303 k_BT/e.",
+   "vraag": "Welke constanten haal je van het formularium?",
+   "opties": [
+    {
+     "tekst": "$k_B = 1{,}38\\times10^{-23}$ J/K en $e = 1{,}60\\times10^{-19}$ C",
+     "juist": true,
+     "waarom": "Boltzmannconstante en elementaire lading."
+    },
+    {
+     "tekst": "$k = 8{,}99\\times10^9$ en $e = 1{,}60\\times10^{-19}$",
+     "juist": false,
+     "waarom": "k is de constante van Coulomb, niet van Boltzmann."
+    },
+    {
+     "tekst": "$N_A = 6{,}022\\times10^{23}$ en $F = 96487$",
+     "juist": false,
+     "waarom": "Avogadro en Faraday komen niet in deze vorm voor."
+    }
+   ],
+   "bron": "formularium"
+  }
+ ]
+}
