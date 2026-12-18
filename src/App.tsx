@@ -146,6 +146,7 @@ const ThkBiostatLeesSectie = lazy(() => import("./vakken/thk-biostatistiek/pagin
 const ThkBiostatGroteLijn = lazy(() => import("./vakken/thk-biostatistiek/paginas/Lezen").then((m) => ({ default: m.GroteLijn })));
 const ThkBiostatOefenen = lazy(() => import("./vakken/thk-biostatistiek/paginas/Oefenen"));
 const ThkBiostatSessie = lazy(() => import("./vakken/thk-biostatistiek/paginas/Sessie"));
+const ThkBiostatTrainers = lazy(() => import("./vakken/thk-biostatistiek/paginas/Trainers"));
 const ThkBiostatExamenkaart = lazy(() => import("./vakken/thk-biostatistiek/paginas/Lezen").then((m) => ({ default: m.Examenkaart })));
 // Ontleedkunde THK (1e bachelor tandheelkunde) wordt pas geladen als je het vak opent
 const ThkStart = lazy(() => import("./vakken/ontleedkunde-thk/paginas/Start"));
@@ -302,6 +303,7 @@ export default function App() {
           <Route path="/thk/biostat/examenkaart" element={epi(<ThkBiostatExamenkaart />)} />
           <Route path="/thk/biostat/oefenen" element={epi(<ThkBiostatOefenen />)} />
           <Route path="/thk/biostat/sessie" element={epi(<ThkBiostatSessie />)} />
+          <Route path="/thk/biostat/trainers" element={epi(<ThkBiostatTrainers />)} />
           <Route path="/thk-ontleed" element={epi(<ThkStart />)} />
           <Route path="/thk-ontleed/sessie" element={epi(<ThkSessie />)} />
           <Route path="/thk-ontleed/lezen" element={epi(<ThkInhoudstafel />)} />

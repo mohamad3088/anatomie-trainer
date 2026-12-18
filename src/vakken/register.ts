@@ -255,6 +255,7 @@ export const VAKKEN: VakInfo[] = [
       lezen("/thk/biostat"), groteLijn("/thk/biostat"),
       oefenen("/thk/biostat/oefenen"),
       { to: "/thk/biostat/oefenen?klassieker=1", label: "Klassiekers", icon: "Star", groep: "oefenen", alleenStart: true },
+      { to: "/thk/biostat/trainers", label: "Trainers", icon: "Target", groep: "oefenen" },
       // later (fase 3b–4), pas registreren als de pagina bestaat:
       // { to: "/thk/biostat/keuzeboom", label: "Keuzeboom", icon: "GitFork", groep: "oefenen" },
       // { to: "/thk/biostat/uitvoer", label: "SPSS-uitvoer", icon: "Table2", groep: "oefenen" },
