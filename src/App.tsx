@@ -234,6 +234,11 @@ const FiloArgumenten = lazy(() => import("./vakken/filosofie/paginas/Argumenten"
 const FiloExperimenten = lazy(() => import("./vakken/filosofie/paginas/Experimenten"));
 const FiloEssays = lazy(() => import("./vakken/filosofie/paginas/Essays").then((m) => ({ default: m.EssaysLijst })));
 const FiloEssay = lazy(() => import("./vakken/filosofie/paginas/Essays").then((m) => ({ default: m.EssayDetail })));
+const FiloSessie = lazy(() => import("./vakken/filosofie/paginas/Sessie"));
+const FiloExamen = lazy(() => import("./vakken/filosofie/paginas/Examen"));
+const FiloOud = lazy(() => import("./vakken/filosofie/paginas/Oud"));
+const FiloRapport = lazy(() => import("./vakken/filosofie/paginas/Rapport"));
+const FiloPlanning = lazy(() => import("./vakken/filosofie/paginas/Planning"));
 const MpvStart = lazy(() => import("./vakken/mpv/paginas/Start"));
 const MpvSessie = lazy(() => import("./vakken/mpv/paginas/Sessie"));
 const MpvInhoud = lazy(() => import("./vakken/mpv/paginas/Lezen").then((m) => ({ default: m.Inhoudstafel })));
@@ -412,6 +417,11 @@ export default function App() {
           <Route path="/filo/experimenten" element={epi(<FiloExperimenten />)} />
           <Route path="/filo/essays" element={epi(<FiloEssays />)} />
           <Route path="/filo/essays/:id" element={epi(<FiloEssay />)} />
+          <Route path="/filo/sessie" element={epi(<FiloSessie />)} />
+          <Route path="/filo/examen" element={epi(<FiloExamen />)} />
+          <Route path="/filo/oud" element={epi(<FiloOud />)} />
+          <Route path="/filo/rapport" element={epi(<FiloRapport />)} />
+          <Route path="/filo/planning" element={epi(<FiloPlanning />)} />
           <Route path="/spijs" element={epi(<SpijsStart />)} />
           <Route path="/spijs/sessie" element={epi(<SpijsSessie />)} />
           <Route path="/spijs/lezen" element={epi(<SpijsInhoud />)} />

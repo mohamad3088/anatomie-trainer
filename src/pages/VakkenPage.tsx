@@ -333,15 +333,13 @@ function useChem(): Stand {
   return s;
 }
 
-/** Filosofie (tandheelkunde): nog geen sessie; de stand telt de begrepen secties (samenvatting lui geladen). */
+/** Filosofie (tandheelkunde): sessie per concept (fi:concept:*); plan en bank worden lui geladen. */
 function useFilo(): Stand {
   const [s, setS] = useState<Stand>(null);
   useEffect(() => {
-    void Promise.all([import("../vakken/filosofie/inhoud"), import("../vakken/filosofie/opslag"), db.kv.get("filo:gelezen"), db.kv.get("filo:instellingen")]).then(([i, o, lees, kv]) => {
-      const gelezen = (lees?.value ?? {}) as Record<string, { begrepen?: number }>;
+    void Promise.all([import("../vakken/filosofie/laad"), import("../vakken/filosofie/opslag"), db.kv.get("filo:instellingen")]).then(([l, o, kv]) => {
       const inst = { ...o.FILO_STANDAARD, ...(kv?.value as object | undefined) };
-      const secties = i.LEERSTOF.flatMap((h) => h.secties);
-      setS({ vandaag: 0, gestart: secties.filter((x) => gelezen[x.id]?.begrepen).length, totaal: secties.length, dagen: o.dagenTot(inst.examendatum), eenheid: "secties begrepen", zonderSessie: true });
+      return l.laadStand(inst).then((x) => setS({ ...x, dagen: o.dagenTot(inst.examendatum) }));
     });
   }, []);
   return s;

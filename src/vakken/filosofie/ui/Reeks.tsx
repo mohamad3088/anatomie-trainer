@@ -1,5 +1,5 @@
 // Een reeks oefenvragen van Filosofie in SessieKader, met logging (en in de sessie FSRS per concept).
-import { useMemo, useState } from 'react'
+import { useMemo, useState, type ReactNode } from 'react'
 import { SessieKader, SessieKlaar } from '../../../components/Pagina'
 import { db } from '../../../lib/db'
 import { mulberry32 } from '../../../lib/questions'
@@ -26,7 +26,16 @@ export async function bewaar(u: FiUitslag, bron: 'sessie' | 'oefenen' | 'leren',
   await db.kaarten.put(pasToe(rec, u.uitslag === 'juist' ? 3 : 1, nu, retentie).rec)
 }
 
-export function FiloReeks({ items, onKlaar }: { items: Item[]; onKlaar?: (r: { juist: number; bijna: number; totaal: number }) => void }) {
+export function FiloReeks({ items, onKlaar, bron = 'oefenen', naAntwoord, einde, titel = 'Reeks klaar' }: {
+  items: Item[]
+  onKlaar?: (r: { juist: number; bijna: number; totaal: number }) => void
+  /** 'sessie': de pagina plant zelf het concept via `naAntwoord` */
+  bron?: 'sessie' | 'oefenen'
+  naAntwoord?: (u: FiUitslag, i: number) => void | Promise<void>
+  /** extra stap onder het slotscherm (bv. het essay van de sessie) */
+  einde?: ReactNode
+  titel?: string
+}) {
   const { inst } = useApp()
   const [seed] = useState(() => Math.floor(Math.random() * 2 ** 31))
   const [i, setI] = useState(0)
@@ -37,7 +46,8 @@ export function FiloReeks({ items, onKlaar }: { items: Item[]; onKlaar?: (r: { j
   if (i >= items.length || !opgave) {
     return (
       <div className="card text-center">
-        <SessieKlaar res={{ totaal: items.length, ...stand }} titel="Reeks klaar" />
+        <SessieKlaar res={{ totaal: items.length, ...stand }} titel={titel} />
+        {einde}
       </div>
     )
   }
@@ -46,7 +56,8 @@ export function FiloReeks({ items, onKlaar }: { items: Item[]; onKlaar?: (r: { j
     const n = { ...stand, [u.uitslag]: stand[u.uitslag] + 1 }
     setStand(n)
     if (i + 1 >= items.length) onKlaar?.({ juist: n.juist, bijna: n.bijna, totaal: items.length })
-    await bewaar(u, 'oefenen', inst.retentie)
+    await bewaar(u, bron, inst.retentie)
+    await naAntwoord?.(u, i)
   }
   const volgende = () => {
     setLaatste(null)

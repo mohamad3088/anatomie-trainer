@@ -8,9 +8,13 @@ export type FiloInstellingen = {
   /** leeg = niet gekend (in minuten) */
   examenMinuten: number | null
   lettergrootte: number
+  /** nieuwe concepten per dag in de sessie */
+  nieuwPerDag: number
+  /** hoogstens zoveel opgaven per sessie (het essay niet meegeteld) */
+  maxPerSessie: number
 }
 
-export const FILO_STANDAARD: FiloInstellingen = { examendatum: '', examenMinuten: null, lettergrootte: 16 }
+export const FILO_STANDAARD: FiloInstellingen = { examendatum: '', examenMinuten: null, lettergrootte: 16, nieuwPerDag: 8, maxPerSessie: 40 }
 
 export type LeesStatus = Record<string, { gelezen?: number; begrepen?: number }>
 export type Notities = Record<string, { tekst?: string; gemarkeerd?: boolean }>

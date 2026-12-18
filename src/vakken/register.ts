@@ -377,9 +377,8 @@ export const VAKKEN: VakInfo[] = [
     ],
   },
   {
-    id: "filosofie", naam: "Antropologische thema's uit de hedendaagse filosofie", kort: "Filosofie", icon: "Lightbulb", basis: "/filo", sessie: "/filo", opleiding: "tandheelkunde", jaar: "1e bachelor",
+    id: "filosofie", naam: "Antropologische thema's uit de hedendaagse filosofie", kort: "Filosofie", icon: "Lightbulb", basis: "/filo", sessie: "/filo/sessie", opleiding: "tandheelkunde", jaar: "1e bachelor",
     uitleg: "Wetenschap en zorg: begrippen, stellingen en essays",
-    // fase 3a: Start, Lezen, Grote lijn, Wie zegt wat, Families en Oefenen; de andere pagina's volgen in latere fases
     paginas: [
       start("/filo"),
       lezen("/filo"), groteLijn("/filo"),
@@ -390,6 +389,10 @@ export const VAKKEN: VakInfo[] = [
       { to: "/filo/argumenten", label: "Argumenten", icon: "Puzzle", groep: "oefenen" },
       { to: "/filo/experimenten", label: "Gedachte-experimenten", icon: "FlaskConical", groep: "oefenen" },
       { to: "/filo/essays", label: "Essays", icon: "PenLine", groep: "oefenen" },
+      examen("/filo/examen"),
+      { to: "/filo/oud", label: "Oude examens", icon: "Archive", groep: "examen" },
+      rapport("/filo/rapport"),
+      { to: "/filo/planning", label: "Planning", icon: "CalendarDays", groep: "voortgang" },
     ],
   },
   {
