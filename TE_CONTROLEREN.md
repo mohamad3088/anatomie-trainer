@@ -1453,3 +1453,30 @@ Feiten met `teControleren`: na te kijken in de dia's of bij de prof. Ze worden g
 - [ ] Foramenkaart (`paginas/Foramina.tsx`): de plaatsen van de openingen op de schematische schedelbasis zijn bij benadering getekend.
 - [ ] Benoem op beeld: nummers waarvan de legende een zin is ("… (3) …") zijn aan een naam uit de databank gekoppeld; dia's waar dat niet lukte, missen dat nummer.
 - [ ] Proefexamen: duur en puntenverdeling zijn schattingen uit de oude examens (Apollonia).
+
+## Biologie THK: vragenbank
+
+Items met `teControleren` in `src/vakken/biologie-thk/bank/` (bron: `voorstellen/biologie-thk/bank/`; daar verbeteren en opnieuw kopiëren).
+
+### oud (13)
+
+- `bt:oud:006` (BT4 › Wat als je kanalen blokkeert of openhoudt?): De grafieken zijn niet overgeleverd; de opties zijn beschrijvingen uit de uitwerking in Z2.
+- `bt:oud:008` (BT1 › Het centrale dogma: van gen tot eiwit): De oorspronkelijke opties zijn niet overgeleverd; de foute opties zijn de fouten die Z2 noemt.
+- `bt:oud:009` (BT7 › De lus van Henle: een concentratiegradiënt opbouwen): Alleen het juiste antwoord is overgeleverd; de foute opties zijn aangevuld uit de samenvatting.
+- `bt:oud:011` (BT9 › De bloeddrukformule): Niet alle opties zijn overgeleverd; 'vasodilatatie' is aangevuld als voorbeeld van het juiste type antwoord.
+- `bt:oud:013` (BT8 › De Bohr-verschuiving): De figuur is niet bewaard: welke letter (A, B of C) links ligt, is onbekend; de opties beschrijven de ligging.
+- `bt:oud:016` (BT7 › De lus van Henle: een concentratiegradiënt opbouwen): Open vraag; de opties zijn aangevuld uit de uitwerking in Z2.
+- `bt:oud:018` (BT4 › Synaptische integratie (summatie)): De figuur is niet bewaard; het antwoord 'nee' volgt uit de formulering 'waarom niet?'.
+- `bt:oud:019` (BT6 › Negatieve feedback in het getrapte systeem): Niet alle opties zijn overgeleverd; de juiste optie is aangevuld volgens Z2.
+- `bt:oud:020` (BT8 › De Bohr-verschuiving): De oorspronkelijke vraag is niet overgeleverd; stam en opties zijn opgesteld vanuit de regel in Z2.
+- `bt:oud:023` (BT6 › De neurohypofyse: ADH en oxytocine): De oorspronkelijke vraag is niet overgeleverd; stam en opties zijn opgesteld vanuit Z2.
+- `bt:oud:042` (BT2 › De blastocyst: eerste differentiatie): De oorspronkelijke vraag is niet overgeleverd; stam en opties zijn opgesteld vanuit Z2.
+- `bt:oud:053` (BT5 › Andere mechanoreceptoren): Werkzitting zonder officieel antwoord; 'altijd' maakt de stelling dubbelzinnig.
+- `bt:oud:055` (BT5 › 5.2 Van stimulus naar actiepotentiaal): De patronen A–D zijn alleen als figuur gegeven; de opties zijn beschrijvingen op basis van Z2 (de 'hogere amplitude'-optie is aangevuld).
+
+### stellingen (0)
+
+
+### begrippen (1)
+
+- `bt:bg:H5:chiasma-opticum` (BT5 › Visuele verwerking (ter info)): Komt uit de sectie 'Visuele verwerking (ter info)': vermoedelijk geen examenstof.
