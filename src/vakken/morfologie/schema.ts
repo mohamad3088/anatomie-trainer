@@ -112,6 +112,10 @@ export const VraagSchema = z
   .strict()
 export type Vraag = z.infer<typeof VraagSchema>
 export const VragenSchema = z.array(VraagSchema)
+/** Later: examenvragen.json (oude examens van Apollonia): hetzelfde formaat met de zitting erbij. Optioneel bestand. */
+export const ExamenvraagSchema = VraagSchema.extend({ zitting: z.string().min(1) }).strict()
+export type Examenvraag = z.infer<typeof ExamenvraagSchema>
+export const ExamenvragenSchema = z.array(ExamenvraagSchema)
 
 // 5. open.json
 export const OpenVraagSchema = z

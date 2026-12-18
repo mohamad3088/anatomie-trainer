@@ -246,11 +246,20 @@ export const VAKKEN: VakInfo[] = [
     ],
   },
   {
-    id: "morfologie", naam: "Morfologie der tanden", kort: "Morfologie", icon: "Tand", basis: "/morf", sessie: "/morf", opleiding: "Tandheelkunde", jaar: "1e bachelor",
+    id: "morfologie", naam: "Morfologie der tanden", kort: "Morfologie", icon: "Tand", basis: "/morf", sessie: "/morf/sessie", opleiding: "Tandheelkunde", jaar: "1e bachelor",
     uitleg: "Tanden herkennen, kenmerken, doorbraak en tekenen in kaders",
     paginas: [
       start("/morf"),
       lezen("/morf"),
+      { to: "/morf/fiches", label: "Tandfiches", icon: "Tand", groep: "leren" },
+      oefenen("/morf/oefenen"),
+      { to: "/morf/herkennen", label: "Welke tand?", icon: "ScanSearch", groep: "oefenen" },
+      { to: "/morf/stellingen", label: "Uitzonderingen", icon: "Scale", groep: "oefenen" },
+      { to: "/morf/doorbraak", label: "Doorbraak en leeftijd", icon: "CalendarDays", groep: "oefenen" },
+      { to: "/morf/tekenen", label: "Tekenen", icon: "PenLine", groep: "oefenen" },
+      { to: "/morf/fdi", label: "FDI-nummering", icon: "Grid3x3", groep: "oefenen" },
+      examen("/morf/examen"),
+      rapport("/morf/rapport"),
     ],
   },
 ];

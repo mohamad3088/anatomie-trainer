@@ -1,7 +1,7 @@
 // Eén set lijniconen voor de hele site (in plaats van emoji): overal dezelfde stijl en dikte.
 import {
   Activity, Archive, ArrowRight, Bean, BicepsFlexed, Bone, BookOpen, Brain, Calculator, CalendarDays, ChartColumn, ChartLine, ChartPie,
-  ChartSpline, Check, ChevronRight, ChevronsUpDown, CirclePlay, ClipboardCheck, Dna, Ellipsis, Eye, Flag, FlaskConical, GitFork, Globe,
+  ChartSpline, Check, ChevronRight, ChevronsUpDown, CirclePlay, ClipboardCheck, Dna, Ellipsis, Eraser, Eye, Flag, FlaskConical, GitFork, Globe,
   GraduationCap, Grid3x3, HeartPulse, Highlighter, History, Hospital, House, Info, Layers, Lightbulb, ListTree, Lock, Map as Kaart, MessageSquareText, Microscope, Moon, Network,
   Newspaper, Pencil, PenLine, Ribbon, Route, Scale, ScanSearch, Search, Settings, Shuffle, SlidersHorizontal, Soup, Star, Stethoscope, Sun, Table2, Target,
   TestTubes, Timer, TriangleAlert, Wind, Workflow, X, ChevronUp, ChevronDown, GripVertical, Pill,
@@ -15,7 +15,7 @@ const Tand = createLucideIcon("tand", [
 
 const ICONEN = {
   Activity, Archive, ArrowRight, Bean, BicepsFlexed, Bone, BookOpen, Brain, Calculator, CalendarDays, ChartColumn, ChartLine, ChartPie,
-  ChartSpline, Check, ChevronRight, ChevronsUpDown, CirclePlay, ClipboardCheck, Dna, Ellipsis, Eye, Flag, FlaskConical, GitFork, Globe,
+  ChartSpline, Check, ChevronRight, ChevronsUpDown, CirclePlay, ClipboardCheck, Dna, Ellipsis, Eraser, Eye, Flag, FlaskConical, GitFork, Globe,
   GraduationCap, Grid3x3, HeartPulse, Highlighter, History, Hospital, House, Info, Layers, Lightbulb, ListTree, Lock, Kaart, MessageSquareText, Microscope, Moon, Network,
   Newspaper, Pencil, PenLine, Ribbon, Route, Scale, ScanSearch, Search, Settings, Shuffle, SlidersHorizontal, Soup, Star, Stethoscope, Sun, Table2, Target,
   TestTubes, Timer, TriangleAlert, Wind, Workflow, X, ChevronUp, ChevronDown, GripVertical, Pill, Tand,

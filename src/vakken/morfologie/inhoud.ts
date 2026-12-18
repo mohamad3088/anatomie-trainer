@@ -5,7 +5,7 @@
 // een lege lijst (`LEEG`), in plaats van een bouwfout. Zodra alle negen bestanden bestaan, mag dit een gewone
 // statische import worden (en kan `ontbreekt` weg). Een bestand dat er WEL is maar niet aan het schema voldoet,
 // geeft een fout (in de app: een waarschuwing in de console en een lege lijst; `npm run validate` faalt dan).
-import { INHOUD_NAMEN, LEEG, SCHEMAS, controleerVerwijzingen, type Inhoud, type InhoudNaam } from './schema'
+import { ExamenvragenSchema, INHOUD_NAMEN, LEEG, SCHEMAS, controleerVerwijzingen, type Examenvraag, type Inhoud, type InhoudNaam } from './schema'
 
 const RUW = import.meta.glob<{ default: unknown }>('./inhoud/{tanden,kenmerken,regels,vragen,open,tekenen,leeftijd,beelden,tekeningen}.json', { eager: true })
 
@@ -38,3 +38,18 @@ export const INHOUD: Inhoud = geladen.inhoud
 export const ONTBREEKT: InhoudNaam[] = geladen.ontbreekt
 export const TANDEN = INHOUD.tanden
 export const TAND = new Map(TANDEN.map((t) => [t.id, t]))
+
+// Oude examens (Apollonia): optioneel. Bestaat `inhoud/examenvragen.json`, dan verschijnt de preset "Oude examens"
+// in het proefexamen en komen de vragen in Oefenen (kaart-id mo:ex:<id>); zonder bestand verandert er niets.
+const EXAMEN_RUW = import.meta.glob<{ default: unknown }>('./inhoud/examenvragen.json', { eager: true })
+function laadExamenvragen(): Examenvraag[] {
+  const m = Object.values(EXAMEN_RUW)[0]
+  if (!m) return []
+  const r = ExamenvragenSchema.safeParse(m.default)
+  if (!r.success) {
+    console.warn('Morfologie: examenvragen.json voldoet niet aan het schema', r.error.issues.slice(0, 10))
+    return []
+  }
+  return r.data
+}
+export const EXAMENVRAGEN: Examenvraag[] = laadExamenvragen()

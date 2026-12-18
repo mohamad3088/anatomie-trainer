@@ -143,6 +143,16 @@ const SpijsRapport = lazy(() => import("./vakken/spijs/paginas/Rapport"));
 const MorfStart = lazy(() => import("./vakken/morfologie/paginas/Start"));
 const MorfInhoud = lazy(() => import("./vakken/morfologie/paginas/Lezen").then((m) => ({ default: m.Inhoudstafel })));
 const MorfLeesSectie = lazy(() => import("./vakken/morfologie/paginas/Lezen").then((m) => ({ default: m.LeesSectie })));
+const MorfSessie = lazy(() => import("./vakken/morfologie/paginas/Sessie"));
+const MorfFiches = lazy(() => import("./vakken/morfologie/paginas/Fiches"));
+const MorfOefenen = lazy(() => import("./vakken/morfologie/paginas/Oefenen"));
+const MorfHerkennen = lazy(() => import("./vakken/morfologie/paginas/Herkennen"));
+const MorfStellingen = lazy(() => import("./vakken/morfologie/paginas/Stellingen"));
+const MorfDoorbraak = lazy(() => import("./vakken/morfologie/paginas/Doorbraak"));
+const MorfFdi = lazy(() => import("./vakken/morfologie/paginas/Fdi"));
+const MorfTekenen = lazy(() => import("./vakken/morfologie/paginas/Tekenen"));
+const MorfExamen = lazy(() => import("./vakken/morfologie/paginas/Examen"));
+const MorfRapport = lazy(() => import("./vakken/morfologie/paginas/Rapport"));
 import OudExamenAnalysePage from "./pages/OudExamenAnalysePage";
 import LoginPage from "./pages/LoginPage";
 
@@ -263,6 +273,16 @@ export default function App() {
           <Route path="/morf" element={epi(<MorfStart />)} />
           <Route path="/morf/lezen" element={epi(<MorfInhoud />)} />
           <Route path="/morf/lezen/:sectie" element={epi(<MorfLeesSectie />)} />
+          <Route path="/morf/sessie" element={epi(<MorfSessie />)} />
+          <Route path="/morf/fiches" element={epi(<MorfFiches />)} />
+          <Route path="/morf/oefenen" element={epi(<MorfOefenen />)} />
+          <Route path="/morf/herkennen" element={epi(<MorfHerkennen />)} />
+          <Route path="/morf/stellingen" element={epi(<MorfStellingen />)} />
+          <Route path="/morf/doorbraak" element={epi(<MorfDoorbraak />)} />
+          <Route path="/morf/fdi" element={epi(<MorfFdi />)} />
+          <Route path="/morf/tekenen" element={epi(<MorfTekenen />)} />
+          <Route path="/morf/examen" element={epi(<MorfExamen />)} />
+          <Route path="/morf/rapport" element={epi(<MorfRapport />)} />
           <Route path="/onco" element={<OncoStart />} />
           <Route path="/onco/sessie" element={<OncoSessie />} />
           <Route path="/onco/lezen" element={<OncoInhoud />} />
