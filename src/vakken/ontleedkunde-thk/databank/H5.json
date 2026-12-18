@@ -1,0 +1,5828 @@
+{
+  "hoofdstuk": "H5",
+  "entiteiten": [
+    {
+      "id": "n-plexus-brachialis",
+      "naam": "plexus brachialis",
+      "synoniemen": [],
+      "soort": "zenuw",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › Spieren van de schoudergordel",
+      "buitenExamen": false
+    },
+    {
+      "id": "n-plexus-lumbosacralis",
+      "naam": "plexus lumbosacralis",
+      "synoniemen": [],
+      "soort": "zenuw",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › Spieren van de heup",
+      "buitenExamen": false
+    },
+    {
+      "id": "n-subscapularis",
+      "naam": "n. subscapularis",
+      "synoniemen": [
+        "nervus subscapularis"
+      ],
+      "soort": "zenuw",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › Spieren van de schoudergordel",
+      "buitenExamen": false
+    },
+    {
+      "id": "n-suprascapularis",
+      "naam": "n. suprascapularis",
+      "synoniemen": [
+        "nervus suprascapularis"
+      ],
+      "soort": "zenuw",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › Spieren van de schoudergordel",
+      "buitenExamen": false
+    },
+    {
+      "id": "n-thoracodorsalis",
+      "naam": "n. thoracodorsalis",
+      "synoniemen": [
+        "nervus thoracodorsalis"
+      ],
+      "soort": "zenuw",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › Spieren van de schoudergordel",
+      "buitenExamen": false
+    },
+    {
+      "id": "n-axillaris",
+      "naam": "n. axillaris",
+      "synoniemen": [
+        "nervus axillaris"
+      ],
+      "soort": "zenuw",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › Spieren van de schoudergordel",
+      "buitenExamen": false
+    },
+    {
+      "id": "n-musculocutaneus",
+      "naam": "n. musculocutaneus",
+      "synoniemen": [
+        "nervus musculocutaneus"
+      ],
+      "soort": "zenuw",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › Spieren van de bovenarm",
+      "buitenExamen": false
+    },
+    {
+      "id": "n-radialis",
+      "naam": "n. radialis",
+      "synoniemen": [
+        "nervus radialis"
+      ],
+      "soort": "zenuw",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › Spieren van de bovenarm",
+      "buitenExamen": false
+    },
+    {
+      "id": "n-medianus",
+      "naam": "n. medianus",
+      "synoniemen": [
+        "nervus medianus"
+      ],
+      "soort": "zenuw",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › Spieren van de voorarm",
+      "buitenExamen": false
+    },
+    {
+      "id": "n-ulnaris",
+      "naam": "n. ulnaris",
+      "synoniemen": [
+        "nervus ulnaris"
+      ],
+      "soort": "zenuw",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › Spieren van de voorarm",
+      "buitenExamen": false
+    },
+    {
+      "id": "n-obturatorius",
+      "naam": "n. obturatorius",
+      "synoniemen": [
+        "nervus obturatorius"
+      ],
+      "soort": "zenuw",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › Adductoren",
+      "buitenExamen": false
+    },
+    {
+      "id": "n-femoralis",
+      "naam": "n. femoralis",
+      "synoniemen": [
+        "nervus femoralis"
+      ],
+      "soort": "zenuw",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › M. quadriceps femoris",
+      "buitenExamen": false
+    },
+    {
+      "id": "n-ischiadicus",
+      "naam": "n. ischiadicus",
+      "synoniemen": [
+        "nervus ischiadicus"
+      ],
+      "soort": "zenuw",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › Hamstrings",
+      "buitenExamen": false
+    },
+    {
+      "id": "n-tibialis",
+      "naam": "n. tibialis",
+      "synoniemen": [
+        "nervus tibialis"
+      ],
+      "soort": "zenuw",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › Hamstrings",
+      "buitenExamen": false
+    },
+    {
+      "id": "n-fibularis-profundus",
+      "naam": "n. fibularis profundus",
+      "synoniemen": [
+        "n. peroneus profundus",
+        "nervus fibularis profundus"
+      ],
+      "soort": "zenuw",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › Spieren van het onderbeen",
+      "buitenExamen": false
+    },
+    {
+      "id": "n-phrenicus",
+      "naam": "n. phrenicus",
+      "synoniemen": [
+        "nervus phrenicus"
+      ],
+      "soort": "zenuw",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › Diafragma",
+      "buitenExamen": false
+    },
+    {
+      "id": "n-t7",
+      "naam": "T7",
+      "synoniemen": [],
+      "soort": "zenuw",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › Spieren van de abdominale wand",
+      "buitenExamen": false
+    },
+    {
+      "id": "n-t8",
+      "naam": "T8",
+      "synoniemen": [],
+      "soort": "zenuw",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › Spieren van de abdominale wand",
+      "buitenExamen": false
+    },
+    {
+      "id": "n-t9",
+      "naam": "T9",
+      "synoniemen": [],
+      "soort": "zenuw",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › Spieren van de abdominale wand",
+      "buitenExamen": false
+    },
+    {
+      "id": "n-t10",
+      "naam": "T10",
+      "synoniemen": [],
+      "soort": "zenuw",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › Spieren van de abdominale wand",
+      "buitenExamen": false
+    },
+    {
+      "id": "n-t11",
+      "naam": "T11",
+      "synoniemen": [],
+      "soort": "zenuw",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › Spieren van de abdominale wand",
+      "buitenExamen": false
+    },
+    {
+      "id": "n-t12",
+      "naam": "T12",
+      "synoniemen": [],
+      "soort": "zenuw",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › Spieren van de abdominale wand",
+      "buitenExamen": false
+    },
+    {
+      "id": "n-l1",
+      "naam": "L1",
+      "synoniemen": [],
+      "soort": "zenuw",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › Spieren van de abdominale wand",
+      "buitenExamen": false
+    },
+    {
+      "id": "m-diafragma",
+      "naam": "diafragma",
+      "synoniemen": [
+        "diaphragma",
+        "middenrif"
+      ],
+      "soort": "spier",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › Diafragma",
+      "buitenExamen": false
+    },
+    {
+      "id": "m-intercostales-externi",
+      "naam": "mm. intercostales externi",
+      "synoniemen": [
+        "musculi intercostales externi"
+      ],
+      "soort": "spier",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › Mm. intercostales",
+      "buitenExamen": false
+    },
+    {
+      "id": "m-intercostales-interni",
+      "naam": "mm. intercostales interni",
+      "synoniemen": [
+        "musculi intercostales interni"
+      ],
+      "soort": "spier",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › Mm. intercostales",
+      "buitenExamen": false
+    },
+    {
+      "id": "m-intercostales-intimi",
+      "naam": "mm. intercostales intimi",
+      "synoniemen": [
+        "musculi intercostales intimi"
+      ],
+      "soort": "spier",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › Mm. intercostales",
+      "buitenExamen": false
+    },
+    {
+      "id": "m-scaleni",
+      "naam": "mm. scaleni",
+      "synoniemen": [
+        "scaleni"
+      ],
+      "soort": "spier",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H5",
+      "bron": "H5 › Spieren van de romp",
+      "buitenExamen": false
+    },
+    {
+      "id": "m-rectus-abdominis",
+      "naam": "m. rectus abdominis",
+      "synoniemen": [
+        "musculus rectus abdominis",
+        "sixpack"
+      ],
+      "soort": "spier",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › Spieren van de abdominale wand",
+      "buitenExamen": false
+    },
+    {
+      "id": "m-obliquus-externus-abdominis",
+      "naam": "m. obliquus externus abdominis",
+      "synoniemen": [
+        "musculus obliquus externus abdominis",
+        "m. obliquus externus"
+      ],
+      "soort": "spier",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › Spieren van de abdominale wand",
+      "buitenExamen": false
+    },
+    {
+      "id": "m-obliquus-internus-abdominis",
+      "naam": "m. obliquus internus abdominis",
+      "synoniemen": [
+        "musculus obliquus internus abdominis",
+        "m. obliquus internus"
+      ],
+      "soort": "spier",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › Spieren van de abdominale wand",
+      "buitenExamen": false
+    },
+    {
+      "id": "m-transversus-abdominis",
+      "naam": "m. transversus abdominis",
+      "synoniemen": [
+        "musculus transversus abdominis"
+      ],
+      "soort": "spier",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › Spieren van de abdominale wand",
+      "buitenExamen": false
+    },
+    {
+      "id": "m-cremaster",
+      "naam": "m. cremaster",
+      "synoniemen": [
+        "musculus cremaster"
+      ],
+      "soort": "spier",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › Spieren van de abdominale wand",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-processus-xiphoideus",
+      "naam": "processus xiphoideus",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › Diafragma",
+      "buitenExamen": false
+    },
+    {
+      "id": "w-l1",
+      "naam": "L1",
+      "synoniemen": [],
+      "soort": "wervel",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › Diafragma",
+      "buitenExamen": false
+    },
+    {
+      "id": "w-l2",
+      "naam": "L2",
+      "synoniemen": [],
+      "soort": "wervel",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › Diafragma",
+      "buitenExamen": false
+    },
+    {
+      "id": "w-l3",
+      "naam": "L3",
+      "synoniemen": [],
+      "soort": "wervel",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › Diafragma",
+      "buitenExamen": false
+    },
+    {
+      "id": "v-cava-inferior",
+      "naam": "v. cava inferior",
+      "synoniemen": [
+        "vena cava inferior"
+      ],
+      "soort": "vene",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › Diafragma",
+      "buitenExamen": false
+    },
+    {
+      "id": "r-oesophagus",
+      "naam": "oesophagus",
+      "synoniemen": [
+        "slokdarm"
+      ],
+      "soort": "regio",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › Diafragma",
+      "buitenExamen": false
+    },
+    {
+      "id": "a-aorta-descendens",
+      "naam": "aorta descendens",
+      "synoniemen": [],
+      "soort": "arterie",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › Diafragma",
+      "buitenExamen": false
+    },
+    {
+      "id": "op-foramen-venae-cavae",
+      "naam": "foramen venae cavae",
+      "synoniemen": [],
+      "soort": "opening",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › Diafragma",
+      "buitenExamen": false
+    },
+    {
+      "id": "op-hiatus-oesophageus",
+      "naam": "hiatus oesophageus",
+      "synoniemen": [],
+      "soort": "opening",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › Diafragma",
+      "buitenExamen": false
+    },
+    {
+      "id": "op-hiatus-aorticus",
+      "naam": "hiatus aorticus",
+      "synoniemen": [],
+      "soort": "opening",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › Diafragma",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-crista-iliaca",
+      "naam": "crista iliaca",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › Spieren van de abdominale wand",
+      "buitenExamen": false
+    },
+    {
+      "id": "r-ligamentum-inguinale",
+      "naam": "ligamentum inguinale",
+      "synoniemen": [
+        "liesband"
+      ],
+      "soort": "regio",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › Spieren van de abdominale wand",
+      "buitenExamen": false
+    },
+    {
+      "id": "r-fascia-lumbalis",
+      "naam": "fascia lumbalis",
+      "synoniemen": [],
+      "soort": "regio",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › Spieren van de abdominale wand",
+      "buitenExamen": false
+    },
+    {
+      "id": "r-linea-alba",
+      "naam": "linea alba",
+      "synoniemen": [],
+      "soort": "regio",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › Spieren van de abdominale wand",
+      "buitenExamen": false
+    },
+    {
+      "id": "op-canalis-inguinalis",
+      "naam": "canalis inguinalis",
+      "synoniemen": [
+        "lieskanaal"
+      ],
+      "soort": "opening",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › Spieren van de abdominale wand",
+      "buitenExamen": false
+    },
+    {
+      "id": "bot-scapula",
+      "naam": "scapula",
+      "synoniemen": [
+        "schouderblad"
+      ],
+      "soort": "bot",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › Spieren van de schoudergordel",
+      "buitenExamen": false
+    },
+    {
+      "id": "bot-humerus",
+      "naam": "humerus",
+      "synoniemen": [
+        "opperarmbeen"
+      ],
+      "soort": "bot",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › Spieren van de schoudergordel",
+      "buitenExamen": false
+    },
+    {
+      "id": "bot-clavicula",
+      "naam": "clavicula",
+      "synoniemen": [
+        "sleutelbeen"
+      ],
+      "soort": "bot",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › Spieren van de schoudergordel",
+      "buitenExamen": false
+    },
+    {
+      "id": "bot-sternum",
+      "naam": "sternum",
+      "synoniemen": [
+        "borstbeen"
+      ],
+      "soort": "bot",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › Spieren van de schoudergordel",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-fossa-subscapularis",
+      "naam": "fossa subscapularis",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › Spieren van de schoudergordel",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-fossa-supraspinata",
+      "naam": "fossa supraspinata",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › Spieren van de schoudergordel",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-fossa-infraspinata",
+      "naam": "fossa infraspinata",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › Spieren van de schoudergordel",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-tuberculum-minus-humeri",
+      "naam": "tuberculum minus",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › Spieren van de schoudergordel",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-tuberculum-majus-humeri",
+      "naam": "tuberculum majus",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › Spieren van de schoudergordel",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-angulus-inferior-scapulae",
+      "naam": "angulus inferior scapulae",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › Spieren van de schoudergordel",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-crista-tuberculi-minoris",
+      "naam": "crista tuberculi minoris",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › Spieren van de schoudergordel",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-crista-tuberculi-majoris",
+      "naam": "crista tuberculi majoris",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › Spieren van de schoudergordel",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-acromion",
+      "naam": "acromion",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › Spieren van de schoudergordel",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-spina-scapulae",
+      "naam": "spina scapulae",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › Spieren van de schoudergordel",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-tuberositas-deltoidea",
+      "naam": "tuberositas deltoidea",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › Spieren van de schoudergordel",
+      "buitenExamen": false
+    },
+    {
+      "id": "r-rotatorenmanchet",
+      "naam": "rotatorenmanchet",
+      "synoniemen": [
+        "SITS"
+      ],
+      "soort": "regio",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › Spieren van de schoudergordel",
+      "buitenExamen": false
+    },
+    {
+      "id": "m-subscapularis",
+      "naam": "m. subscapularis",
+      "synoniemen": [
+        "musculus subscapularis"
+      ],
+      "soort": "spier",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › Spieren van de schoudergordel",
+      "buitenExamen": false
+    },
+    {
+      "id": "m-supraspinatus",
+      "naam": "m. supraspinatus",
+      "synoniemen": [
+        "musculus supraspinatus"
+      ],
+      "soort": "spier",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › Spieren van de schoudergordel",
+      "buitenExamen": false
+    },
+    {
+      "id": "m-infraspinatus",
+      "naam": "m. infraspinatus",
+      "synoniemen": [
+        "musculus infraspinatus"
+      ],
+      "soort": "spier",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › Spieren van de schoudergordel",
+      "buitenExamen": false
+    },
+    {
+      "id": "m-teres-minor",
+      "naam": "m. teres minor",
+      "synoniemen": [
+        "musculus teres minor"
+      ],
+      "soort": "spier",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › Spieren van de schoudergordel",
+      "buitenExamen": false
+    },
+    {
+      "id": "m-teres-major",
+      "naam": "m. teres major",
+      "synoniemen": [
+        "musculus teres major"
+      ],
+      "soort": "spier",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › Spieren van de schoudergordel",
+      "buitenExamen": false
+    },
+    {
+      "id": "m-deltoideus",
+      "naam": "m. deltoideus",
+      "synoniemen": [
+        "musculus deltoideus"
+      ],
+      "soort": "spier",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › Spieren van de schoudergordel",
+      "buitenExamen": false
+    },
+    {
+      "id": "m-pectoralis-major",
+      "naam": "m. pectoralis major",
+      "synoniemen": [
+        "musculus pectoralis major"
+      ],
+      "soort": "spier",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › Spieren van de schoudergordel",
+      "buitenExamen": false
+    },
+    {
+      "id": "m-latissimus-dorsi",
+      "naam": "m. latissimus dorsi",
+      "synoniemen": [
+        "musculus latissimus dorsi"
+      ],
+      "soort": "spier",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › Spieren van de schoudergordel",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-tuberositas-ulnae",
+      "naam": "tuberositas ulnae",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › Spieren van de bovenarm",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-processus-coracoideus-scapulae",
+      "naam": "processus coracoideus",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › Spieren van de bovenarm",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-tuberculum-supraglenoidale",
+      "naam": "tuberculum supraglenoidale",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › Spieren van de bovenarm",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-tuberculum-infraglenoidale",
+      "naam": "tuberculum infraglenoidale",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › Spieren van de bovenarm",
+      "buitenExamen": false
+    },
+    {
+      "id": "op-sulcus-intertubercularis",
+      "naam": "sulcus intertubercularis",
+      "synoniemen": [],
+      "soort": "opening",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › Spieren van de bovenarm",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-tuberositas-radii",
+      "naam": "tuberositas radii",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › Spieren van de bovenarm",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-processus-styloideus-radii",
+      "naam": "processus styloideus radii",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › Spieren van de bovenarm",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-olecranon",
+      "naam": "olecranon",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › Spieren van de bovenarm",
+      "buitenExamen": false
+    },
+    {
+      "id": "m-brachialis",
+      "naam": "m. brachialis",
+      "synoniemen": [
+        "musculus brachialis"
+      ],
+      "soort": "spier",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › Spieren van de bovenarm",
+      "buitenExamen": false
+    },
+    {
+      "id": "m-biceps-brachii",
+      "naam": "m. biceps brachii",
+      "synoniemen": [
+        "musculus biceps brachii"
+      ],
+      "soort": "spier",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › Spieren van de bovenarm",
+      "buitenExamen": false
+    },
+    {
+      "id": "m-brachioradialis",
+      "naam": "m. brachioradialis",
+      "synoniemen": [
+        "musculus brachioradialis"
+      ],
+      "soort": "spier",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › Spieren van de bovenarm",
+      "buitenExamen": false
+    },
+    {
+      "id": "m-triceps-brachii",
+      "naam": "m. triceps brachii",
+      "synoniemen": [
+        "musculus triceps brachii"
+      ],
+      "soort": "spier",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › Spieren van de bovenarm",
+      "buitenExamen": false
+    },
+    {
+      "id": "m-biceps-brachii-caput-breve",
+      "naam": "caput breve m. biceps brachii",
+      "synoniemen": [
+        "korte kop van de biceps"
+      ],
+      "soort": "spier",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › Spieren van de bovenarm",
+      "buitenExamen": false
+    },
+    {
+      "id": "m-biceps-brachii-caput-longum",
+      "naam": "caput longum m. biceps brachii",
+      "synoniemen": [
+        "lange kop van de biceps"
+      ],
+      "soort": "spier",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › Spieren van de bovenarm",
+      "buitenExamen": false
+    },
+    {
+      "id": "m-triceps-brachii-caput-longum",
+      "naam": "caput longum m. triceps brachii",
+      "synoniemen": [
+        "lange kop van de triceps"
+      ],
+      "soort": "spier",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › Spieren van de bovenarm",
+      "buitenExamen": false
+    },
+    {
+      "id": "m-triceps-brachii-caput-laterale",
+      "naam": "caput laterale m. triceps brachii",
+      "synoniemen": [],
+      "soort": "spier",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › Spieren van de bovenarm",
+      "buitenExamen": false
+    },
+    {
+      "id": "m-triceps-brachii-caput-mediale",
+      "naam": "caput mediale m. triceps brachii",
+      "synoniemen": [],
+      "soort": "spier",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › Spieren van de bovenarm",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-epicondylus-medialis-humeri",
+      "naam": "epicondylus medialis",
+      "synoniemen": [
+        "epicondylus medialis humeri"
+      ],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › Spieren van de voorarm",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-epicondylus-lateralis-humeri",
+      "naam": "epicondylus lateralis",
+      "synoniemen": [
+        "epicondylus lateralis humeri"
+      ],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › Spieren van de voorarm",
+      "buitenExamen": false
+    },
+    {
+      "id": "bot-metacarpale-ii",
+      "naam": "metacarpale II",
+      "synoniemen": [
+        "os metacarpale II"
+      ],
+      "soort": "bot",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › Spieren van de voorarm",
+      "buitenExamen": false
+    },
+    {
+      "id": "bot-metacarpale-iii",
+      "naam": "metacarpale III",
+      "synoniemen": [
+        "os metacarpale III"
+      ],
+      "soort": "bot",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › Spieren van de voorarm",
+      "buitenExamen": false
+    },
+    {
+      "id": "bot-metacarpale-v",
+      "naam": "metacarpale V",
+      "synoniemen": [
+        "os metacarpale V"
+      ],
+      "soort": "bot",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › Spieren van de voorarm",
+      "buitenExamen": false
+    },
+    {
+      "id": "bot-os-pisiforme",
+      "naam": "os pisiforme",
+      "synoniemen": [],
+      "soort": "bot",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › Spieren van de voorarm",
+      "buitenExamen": false
+    },
+    {
+      "id": "bot-ulna",
+      "naam": "ulna",
+      "synoniemen": [
+        "ellepijp"
+      ],
+      "soort": "bot",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › Spieren van de voorarm",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-linea-obliqua-radii",
+      "naam": "linea obliqua van de radius",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › Spieren van de voorarm",
+      "buitenExamen": false
+    },
+    {
+      "id": "op-carpale-tunnel",
+      "naam": "carpale tunnel",
+      "synoniemen": [
+        "canalis carpi"
+      ],
+      "soort": "opening",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › Spieren van de voorarm",
+      "buitenExamen": false
+    },
+    {
+      "id": "m-flexor-carpi-radialis",
+      "naam": "m. flexor carpi radialis",
+      "synoniemen": [
+        "musculus flexor carpi radialis"
+      ],
+      "soort": "spier",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › Spieren van de voorarm",
+      "buitenExamen": false
+    },
+    {
+      "id": "m-flexor-carpi-ulnaris",
+      "naam": "m. flexor carpi ulnaris",
+      "synoniemen": [
+        "musculus flexor carpi ulnaris"
+      ],
+      "soort": "spier",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › Spieren van de voorarm",
+      "buitenExamen": false
+    },
+    {
+      "id": "m-flexor-digitorum-superficialis",
+      "naam": "m. flexor digitorum superficialis",
+      "synoniemen": [
+        "musculus flexor digitorum superficialis"
+      ],
+      "soort": "spier",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › Spieren van de voorarm",
+      "buitenExamen": false
+    },
+    {
+      "id": "m-flexor-digitorum-profundus",
+      "naam": "m. flexor digitorum profundus",
+      "synoniemen": [
+        "musculus flexor digitorum profundus"
+      ],
+      "soort": "spier",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › Spieren van de voorarm",
+      "buitenExamen": false
+    },
+    {
+      "id": "m-extensor-carpi-radialis-longus",
+      "naam": "m. extensor carpi radialis longus",
+      "synoniemen": [
+        "musculus extensor carpi radialis longus"
+      ],
+      "soort": "spier",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › Spieren van de voorarm",
+      "buitenExamen": false
+    },
+    {
+      "id": "m-extensor-carpi-radialis-brevis",
+      "naam": "m. extensor carpi radialis brevis",
+      "synoniemen": [
+        "musculus extensor carpi radialis brevis"
+      ],
+      "soort": "spier",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › Spieren van de voorarm",
+      "buitenExamen": false
+    },
+    {
+      "id": "m-extensor-carpi-ulnaris",
+      "naam": "m. extensor carpi ulnaris",
+      "synoniemen": [
+        "musculus extensor carpi ulnaris"
+      ],
+      "soort": "spier",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › Spieren van de voorarm",
+      "buitenExamen": false
+    },
+    {
+      "id": "m-extensor-digitorum",
+      "naam": "m. extensor digitorum",
+      "synoniemen": [
+        "musculus extensor digitorum"
+      ],
+      "soort": "spier",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › Spieren van de voorarm",
+      "buitenExamen": false
+    },
+    {
+      "id": "bot-femur",
+      "naam": "femur",
+      "synoniemen": [
+        "dijbeen"
+      ],
+      "soort": "bot",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › Spieren van de heup",
+      "buitenExamen": false
+    },
+    {
+      "id": "w-sacrum",
+      "naam": "os sacrum",
+      "synoniemen": [],
+      "soort": "wervel",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › Laterale rotatoren: m. piriformis en m. quadratus femoris",
+      "buitenExamen": false
+    },
+    {
+      "id": "op-foramen-ischiadicum-majus",
+      "naam": "foramen ischiadicum majus",
+      "synoniemen": [],
+      "soort": "opening",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › Laterale rotatoren: m. piriformis en m. quadratus femoris",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-trochanter-major-femoris",
+      "naam": "trochanter major",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › Laterale rotatoren: m. piriformis en m. quadratus femoris",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-trochanter-minor-femoris",
+      "naam": "trochanter minor",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › M. iliopsoas",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-tuber-ischiadicum",
+      "naam": "tuber ischiadicum",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › Laterale rotatoren: m. piriformis en m. quadratus femoris",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-crista-intertrochanterica",
+      "naam": "crista intertrochanterica",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › Laterale rotatoren: m. piriformis en m. quadratus femoris",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-ala-ossis-ilium",
+      "naam": "ala ossis ilium",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › Mm. glutei",
+      "buitenExamen": false
+    },
+    {
+      "id": "r-ligamentum-sacrotuberale",
+      "naam": "ligamentum sacrotuberale",
+      "synoniemen": [],
+      "soort": "regio",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › Mm. glutei",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-tuberositas-glutea",
+      "naam": "tuberositas glutea",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › Mm. glutei",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-fossa-iliaca",
+      "naam": "fossa iliaca",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › M. iliopsoas",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-ramus-ossis-ischii",
+      "naam": "ramus ossis ischii",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › Adductoren",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-ramus-ossis-pubis",
+      "naam": "ramus ossis pubis",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › Adductoren",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-linea-aspera",
+      "naam": "linea aspera",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › Adductoren",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-tuberculum-adductorium",
+      "naam": "tuberculum adductorium",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › Adductoren",
+      "buitenExamen": false
+    },
+    {
+      "id": "op-hiatus-adductorius",
+      "naam": "hiatus adductorius",
+      "synoniemen": [],
+      "soort": "opening",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › Adductoren",
+      "buitenExamen": false
+    },
+    {
+      "id": "a-femoralis",
+      "naam": "a. femoralis",
+      "synoniemen": [
+        "arteria femoralis"
+      ],
+      "soort": "arterie",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › Adductoren",
+      "buitenExamen": false
+    },
+    {
+      "id": "v-femoralis",
+      "naam": "v. femoralis",
+      "synoniemen": [
+        "vena femoralis"
+      ],
+      "soort": "vene",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › Adductoren",
+      "buitenExamen": false
+    },
+    {
+      "id": "m-piriformis",
+      "naam": "m. piriformis",
+      "synoniemen": [
+        "musculus piriformis"
+      ],
+      "soort": "spier",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › Laterale rotatoren: m. piriformis en m. quadratus femoris",
+      "buitenExamen": false
+    },
+    {
+      "id": "m-quadratus-femoris",
+      "naam": "m. quadratus femoris",
+      "synoniemen": [
+        "musculus quadratus femoris"
+      ],
+      "soort": "spier",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › Laterale rotatoren: m. piriformis en m. quadratus femoris",
+      "buitenExamen": false
+    },
+    {
+      "id": "m-gluteus-minimus",
+      "naam": "m. gluteus minimus",
+      "synoniemen": [
+        "musculus gluteus minimus"
+      ],
+      "soort": "spier",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › Mm. glutei",
+      "buitenExamen": false
+    },
+    {
+      "id": "m-gluteus-medius",
+      "naam": "m. gluteus medius",
+      "synoniemen": [
+        "musculus gluteus medius"
+      ],
+      "soort": "spier",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › Mm. glutei",
+      "buitenExamen": false
+    },
+    {
+      "id": "m-gluteus-maximus",
+      "naam": "m. gluteus maximus",
+      "synoniemen": [
+        "musculus gluteus maximus",
+        "grote bilspier"
+      ],
+      "soort": "spier",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › Mm. glutei",
+      "buitenExamen": false
+    },
+    {
+      "id": "m-iliopsoas",
+      "naam": "m. iliopsoas",
+      "synoniemen": [
+        "musculus iliopsoas"
+      ],
+      "soort": "spier",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › M. iliopsoas",
+      "buitenExamen": false
+    },
+    {
+      "id": "m-psoas-major",
+      "naam": "m. psoas major",
+      "synoniemen": [
+        "musculus psoas major",
+        "ossenhaas (bij dieren)"
+      ],
+      "soort": "spier",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › M. iliopsoas",
+      "buitenExamen": false
+    },
+    {
+      "id": "m-iliacus",
+      "naam": "m. iliacus",
+      "synoniemen": [
+        "musculus iliacus"
+      ],
+      "soort": "spier",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › M. iliopsoas",
+      "buitenExamen": false
+    },
+    {
+      "id": "m-adductor-magnus",
+      "naam": "m. adductor magnus",
+      "synoniemen": [
+        "musculus adductor magnus"
+      ],
+      "soort": "spier",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › Adductoren",
+      "buitenExamen": false
+    },
+    {
+      "id": "m-adductor-longus",
+      "naam": "m. adductor longus",
+      "synoniemen": [
+        "musculus adductor longus"
+      ],
+      "soort": "spier",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › Adductoren",
+      "buitenExamen": false
+    },
+    {
+      "id": "m-adductor-brevis",
+      "naam": "m. adductor brevis",
+      "synoniemen": [
+        "musculus adductor brevis"
+      ],
+      "soort": "spier",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › Adductoren",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-spina-iliaca-anterior-inferior",
+      "naam": "spina iliaca anterior inferior",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › M. quadriceps femoris",
+      "buitenExamen": false
+    },
+    {
+      "id": "bot-patella",
+      "naam": "patella",
+      "synoniemen": [
+        "knieschijf"
+      ],
+      "soort": "bot",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › M. quadriceps femoris",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-tuberositas-tibiae",
+      "naam": "tuberositas tibiae",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › M. quadriceps femoris",
+      "buitenExamen": false
+    },
+    {
+      "id": "r-ligamentum-patellae",
+      "naam": "ligamentum patellae",
+      "synoniemen": [],
+      "soort": "regio",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › M. quadriceps femoris",
+      "buitenExamen": false
+    },
+    {
+      "id": "m-quadriceps-femoris",
+      "naam": "m. quadriceps femoris",
+      "synoniemen": [
+        "musculus quadriceps femoris",
+        "quadriceps"
+      ],
+      "soort": "spier",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › M. quadriceps femoris",
+      "buitenExamen": false
+    },
+    {
+      "id": "m-rectus-femoris",
+      "naam": "m. rectus femoris",
+      "synoniemen": [
+        "musculus rectus femoris"
+      ],
+      "soort": "spier",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › M. quadriceps femoris",
+      "buitenExamen": false
+    },
+    {
+      "id": "m-vastus-lateralis",
+      "naam": "m. vastus lateralis",
+      "synoniemen": [
+        "musculus vastus lateralis"
+      ],
+      "soort": "spier",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › M. quadriceps femoris",
+      "buitenExamen": false
+    },
+    {
+      "id": "m-vastus-medialis",
+      "naam": "m. vastus medialis",
+      "synoniemen": [
+        "musculus vastus medialis"
+      ],
+      "soort": "spier",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › M. quadriceps femoris",
+      "buitenExamen": false
+    },
+    {
+      "id": "m-vastus-intermedius",
+      "naam": "m. vastus intermedius",
+      "synoniemen": [
+        "musculus vastus intermedius"
+      ],
+      "soort": "spier",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › M. quadriceps femoris",
+      "buitenExamen": false
+    },
+    {
+      "id": "r-hamstrings",
+      "naam": "hamstrings",
+      "synoniemen": [],
+      "soort": "regio",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › Hamstrings",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-condylus-medialis-tibiae",
+      "naam": "condylus medialis tibiae",
+      "synoniemen": [
+        "mediale condylus van de tibia"
+      ],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › Hamstrings",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-caput-fibulae",
+      "naam": "caput fibulae",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › Hamstrings",
+      "buitenExamen": false
+    },
+    {
+      "id": "m-semimembranosus",
+      "naam": "m. semimembranosus",
+      "synoniemen": [
+        "musculus semimembranosus"
+      ],
+      "soort": "spier",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › Hamstrings",
+      "buitenExamen": false
+    },
+    {
+      "id": "m-semitendinosus",
+      "naam": "m. semitendinosus",
+      "synoniemen": [
+        "musculus semitendinosus"
+      ],
+      "soort": "spier",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › Hamstrings",
+      "buitenExamen": false
+    },
+    {
+      "id": "m-biceps-femoris",
+      "naam": "m. biceps femoris",
+      "synoniemen": [
+        "musculus biceps femoris"
+      ],
+      "soort": "spier",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › Hamstrings",
+      "buitenExamen": false
+    },
+    {
+      "id": "m-biceps-femoris-caput-longum",
+      "naam": "caput longum m. biceps femoris",
+      "synoniemen": [],
+      "soort": "spier",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › Hamstrings",
+      "buitenExamen": false
+    },
+    {
+      "id": "m-biceps-femoris-caput-breve",
+      "naam": "caput breve m. biceps femoris",
+      "synoniemen": [],
+      "soort": "spier",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › Hamstrings",
+      "buitenExamen": false
+    },
+    {
+      "id": "bot-tibia",
+      "naam": "tibia",
+      "synoniemen": [
+        "scheenbeen"
+      ],
+      "soort": "bot",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › Spieren van het onderbeen",
+      "buitenExamen": false
+    },
+    {
+      "id": "bot-fibula",
+      "naam": "fibula",
+      "synoniemen": [
+        "kuitbeen"
+      ],
+      "soort": "bot",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › Spieren van het onderbeen",
+      "buitenExamen": false
+    },
+    {
+      "id": "bot-os-cuneiforme-mediale",
+      "naam": "os cuneiforme mediale",
+      "synoniemen": [],
+      "soort": "bot",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › Spieren van het onderbeen",
+      "buitenExamen": false
+    },
+    {
+      "id": "bot-metatarsale-i",
+      "naam": "metatarsale I",
+      "synoniemen": [
+        "os metatarsale I"
+      ],
+      "soort": "bot",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › Spieren van het onderbeen",
+      "buitenExamen": false
+    },
+    {
+      "id": "bot-calcaneus",
+      "naam": "calcaneus",
+      "synoniemen": [
+        "hielbeen"
+      ],
+      "soort": "bot",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › Spieren van het onderbeen",
+      "buitenExamen": false
+    },
+    {
+      "id": "bot-os-naviculare",
+      "naam": "os naviculare",
+      "synoniemen": [],
+      "soort": "bot",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › Spieren van het onderbeen",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-condylus-medialis-femoris",
+      "naam": "condylus medialis femoris",
+      "synoniemen": [
+        "mediale condylus van het femur"
+      ],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › Spieren van het onderbeen",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-condylus-lateralis-femoris",
+      "naam": "condylus lateralis femoris",
+      "synoniemen": [
+        "laterale condylus van het femur"
+      ],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › Spieren van het onderbeen",
+      "buitenExamen": false
+    },
+    {
+      "id": "bd-malleolus-medialis",
+      "naam": "malleolus medialis",
+      "synoniemen": [],
+      "soort": "botonderdeel",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › Spieren van het onderbeen",
+      "buitenExamen": false
+    },
+    {
+      "id": "a-tibialis-posterior",
+      "naam": "a. tibialis posterior",
+      "synoniemen": [
+        "arteria tibialis posterior"
+      ],
+      "soort": "arterie",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › Spieren van het onderbeen",
+      "buitenExamen": false
+    },
+    {
+      "id": "m-tibialis-anterior",
+      "naam": "m. tibialis anterior",
+      "synoniemen": [
+        "musculus tibialis anterior"
+      ],
+      "soort": "spier",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › Spieren van het onderbeen",
+      "buitenExamen": false
+    },
+    {
+      "id": "m-extensor-hallucis-longus",
+      "naam": "m. extensor hallucis longus",
+      "synoniemen": [
+        "musculus extensor hallucis longus"
+      ],
+      "soort": "spier",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › Spieren van het onderbeen",
+      "buitenExamen": false
+    },
+    {
+      "id": "m-extensor-digitorum-longus",
+      "naam": "m. extensor digitorum longus",
+      "synoniemen": [
+        "musculus extensor digitorum longus"
+      ],
+      "soort": "spier",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › Spieren van het onderbeen",
+      "buitenExamen": false
+    },
+    {
+      "id": "m-gastrocnemius",
+      "naam": "m. gastrocnemius",
+      "synoniemen": [
+        "musculus gastrocnemius"
+      ],
+      "soort": "spier",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › Spieren van het onderbeen",
+      "buitenExamen": false
+    },
+    {
+      "id": "m-soleus",
+      "naam": "m. soleus",
+      "synoniemen": [
+        "musculus soleus"
+      ],
+      "soort": "spier",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › Spieren van het onderbeen",
+      "buitenExamen": false
+    },
+    {
+      "id": "m-tibialis-posterior",
+      "naam": "m. tibialis posterior",
+      "synoniemen": [
+        "musculus tibialis posterior"
+      ],
+      "soort": "spier",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › Spieren van het onderbeen",
+      "buitenExamen": false
+    },
+    {
+      "id": "m-flexor-hallucis-longus",
+      "naam": "m. flexor hallucis longus",
+      "synoniemen": [
+        "musculus flexor hallucis longus"
+      ],
+      "soort": "spier",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › Spieren van het onderbeen",
+      "buitenExamen": false
+    },
+    {
+      "id": "m-flexor-digitorum-longus",
+      "naam": "m. flexor digitorum longus",
+      "synoniemen": [
+        "musculus flexor digitorum longus"
+      ],
+      "soort": "spier",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › Spieren van het onderbeen",
+      "buitenExamen": false
+    },
+    {
+      "id": "m-triceps-surae",
+      "naam": "m. triceps surae",
+      "synoniemen": [
+        "musculus triceps surae"
+      ],
+      "soort": "spier",
+      "regio": "lichaam",
+      "hoofdstuk": "H5",
+      "bron": "H5 › Spieren van het onderbeen",
+      "buitenExamen": false
+    }
+  ],
+  "feiten": [
+    {
+      "id": "H5-f001",
+      "subject": "n-subscapularis",
+      "relatie": "tak_van",
+      "object": "n-plexus-brachialis",
+      "bron": "H5 › Spieren van de schoudergordel",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f002",
+      "subject": "n-suprascapularis",
+      "relatie": "tak_van",
+      "object": "n-plexus-brachialis",
+      "bron": "H5 › Spieren van de schoudergordel",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f003",
+      "subject": "n-thoracodorsalis",
+      "relatie": "tak_van",
+      "object": "n-plexus-brachialis",
+      "bron": "H5 › Spieren van de schoudergordel",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f004",
+      "subject": "n-tibialis",
+      "relatie": "tak_van",
+      "object": "n-ischiadicus",
+      "bron": "H5 › Hamstrings",
+      "letOp": "de hamstrings krijgen het n. tibialis-deel van de n. ischiadicus",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f005",
+      "subject": "n-obturatorius",
+      "relatie": "tak_van",
+      "object": "n-plexus-lumbosacralis",
+      "bron": "H5 › Adductoren",
+      "teControleren": true,
+      "twijfel": "afgeleid: heupspieren worden door de plexus lumbosacralis geïnnerveerd; niet expliciet als tak vermeld"
+    },
+    {
+      "id": "H5-f006",
+      "subject": "m-diafragma",
+      "relatie": "origo",
+      "object": "bd-processus-xiphoideus",
+      "bron": "H5 › Diafragma",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f007",
+      "subject": "m-diafragma",
+      "relatie": "origo",
+      "object": "binnenzijde van de ribboog tot de tip van rib 12 (ribben 6–12)",
+      "bron": "H5 › Diafragma",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f008",
+      "subject": "m-diafragma",
+      "relatie": "origo",
+      "object": "w-l1",
+      "bron": "H5 › Diafragma",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f009",
+      "subject": "m-diafragma",
+      "relatie": "origo",
+      "object": "w-l2",
+      "bron": "H5 › Diafragma",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f010",
+      "subject": "m-diafragma",
+      "relatie": "origo",
+      "object": "w-l3",
+      "bron": "H5 › Diafragma",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f011",
+      "subject": "m-diafragma",
+      "relatie": "origo",
+      "object": "fascia van de achterste buikwand",
+      "bron": "H5 › Diafragma",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f012",
+      "subject": "m-diafragma",
+      "relatie": "insertie",
+      "object": "centrum tendineum (centrale pees)",
+      "bron": "H5 › Diafragma",
+      "teControleren": true,
+      "twijfel": "samenvatting zegt dat de vezels convergeren naar het centrum tendineum; niet expliciet 'insertio' genoemd"
+    },
+    {
+      "id": "H5-f013",
+      "subject": "m-diafragma",
+      "relatie": "functie",
+      "object": "inspiratie: de koepel zakt naar caudaal, de thorax wordt groter",
+      "bron": "H5 › Diafragma",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f014",
+      "subject": "m-diafragma",
+      "relatie": "functie",
+      "object": "ingewanden naar beneden duwen",
+      "bron": "H5 › Diafragma",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f015",
+      "subject": "m-diafragma",
+      "relatie": "functie",
+      "object": "belangrijkste inademingsspier (veel meer dan de intercostale spieren)",
+      "bron": "H5 › Diafragma",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f016",
+      "subject": "n-phrenicus",
+      "relatie": "innerveert",
+      "object": "m-diafragma",
+      "bron": "H5 › Diafragma",
+      "letOp": "C3, 4 en 5 houden het diafragma in leven",
+      "teControleren": true,
+      "twijfel": "staat als (aanvulling) in de samenvatting, niet uit cursus of dia's"
+    },
+    {
+      "id": "H5-f017",
+      "subject": "v-cava-inferior",
+      "relatie": "loopt_door",
+      "object": "op-foramen-venae-cavae",
+      "bron": "H5 › Diafragma",
+      "letOp": "foramen in het centrum tendineum",
+      "teControleren": true,
+      "twijfel": "naam van de opening niet letterlijk in de samenvatting (enkel 'foramen' resp. 'hiatus')"
+    },
+    {
+      "id": "H5-f018",
+      "subject": "r-oesophagus",
+      "relatie": "loopt_door",
+      "object": "op-hiatus-oesophageus",
+      "bron": "H5 › Diafragma",
+      "teControleren": true,
+      "twijfel": "naam van de opening niet letterlijk in de samenvatting (enkel 'foramen' resp. 'hiatus')"
+    },
+    {
+      "id": "H5-f019",
+      "subject": "a-aorta-descendens",
+      "relatie": "loopt_door",
+      "object": "op-hiatus-aorticus",
+      "bron": "H5 › Diafragma",
+      "teControleren": true,
+      "twijfel": "naam van de opening niet letterlijk in de samenvatting (enkel 'foramen' resp. 'hiatus')"
+    },
+    {
+      "id": "H5-f020",
+      "subject": "op-foramen-venae-cavae",
+      "relatie": "deel_van",
+      "object": "m-diafragma",
+      "bron": "H5 › Diafragma",
+      "teControleren": true,
+      "twijfel": "naam van de opening niet letterlijk in de samenvatting (enkel 'foramen' resp. 'hiatus')"
+    },
+    {
+      "id": "H5-f021",
+      "subject": "op-hiatus-oesophageus",
+      "relatie": "deel_van",
+      "object": "m-diafragma",
+      "bron": "H5 › Diafragma",
+      "teControleren": true,
+      "twijfel": "naam van de opening niet letterlijk in de samenvatting (enkel 'foramen' resp. 'hiatus')"
+    },
+    {
+      "id": "H5-f022",
+      "subject": "op-hiatus-aorticus",
+      "relatie": "deel_van",
+      "object": "m-diafragma",
+      "bron": "H5 › Diafragma",
+      "teControleren": true,
+      "twijfel": "naam van de opening niet letterlijk in de samenvatting (enkel 'foramen' resp. 'hiatus')"
+    },
+    {
+      "id": "H5-f023",
+      "subject": "m-scaleni",
+      "relatie": "functie",
+      "object": "inspiratie bij diepe inademing",
+      "bron": "H5 › Spieren van de romp",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f024",
+      "subject": "m-intercostales-externi",
+      "relatie": "origo",
+      "object": "craniale rib",
+      "bron": "H5 › Mm. intercostales",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f025",
+      "subject": "m-intercostales-externi",
+      "relatie": "insertie",
+      "object": "caudale rib",
+      "bron": "H5 › Mm. intercostales",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f026",
+      "subject": "m-intercostales-interni",
+      "relatie": "origo",
+      "object": "craniale rib",
+      "bron": "H5 › Mm. intercostales",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f027",
+      "subject": "m-intercostales-interni",
+      "relatie": "insertie",
+      "object": "caudale rib",
+      "bron": "H5 › Mm. intercostales",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f028",
+      "subject": "m-intercostales-externi",
+      "relatie": "functie",
+      "object": "ribben naar craniaal en ventraal",
+      "bron": "H5 › Mm. intercostales",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f029",
+      "subject": "m-intercostales-externi",
+      "relatie": "functie",
+      "object": "inspiratie",
+      "bron": "H5 › Mm. intercostales",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f030",
+      "subject": "m-intercostales-interni",
+      "relatie": "functie",
+      "object": "ribben naar caudaal en dorsaal",
+      "bron": "H5 › Mm. intercostales",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f031",
+      "subject": "m-intercostales-interni",
+      "relatie": "functie",
+      "object": "(geforceerde) expiratie",
+      "bron": "H5 › Mm. intercostales",
+      "letOp": "cursus: interni 'enigszins' ook inspiratie; volg de dia's: interni = expiratie",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f032",
+      "subject": "m-rectus-abdominis",
+      "relatie": "origo",
+      "object": "ribkraakbeen 5–7",
+      "bron": "H5 › Spieren van de abdominale wand",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f033",
+      "subject": "m-rectus-abdominis",
+      "relatie": "origo",
+      "object": "bd-processus-xiphoideus",
+      "bron": "H5 › Spieren van de abdominale wand",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f034",
+      "subject": "m-rectus-abdominis",
+      "relatie": "insertie",
+      "object": "ventrale rand van de pubis",
+      "bron": "H5 › Spieren van de abdominale wand",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f035",
+      "subject": "m-rectus-abdominis",
+      "relatie": "functie",
+      "object": "geforceerde uitademing",
+      "bron": "H5 › Spieren van de abdominale wand",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f036",
+      "subject": "m-rectus-abdominis",
+      "relatie": "functie",
+      "object": "hoesten en niezen",
+      "bron": "H5 › Spieren van de abdominale wand",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f037",
+      "subject": "m-rectus-abdominis",
+      "relatie": "functie",
+      "object": "flexie van de wervelzuil",
+      "bron": "H5 › Spieren van de abdominale wand",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f038",
+      "subject": "n-t7",
+      "relatie": "innerveert",
+      "object": "m-rectus-abdominis",
+      "bron": "H5 › Spieren van de abdominale wand",
+      "letOp": "innervatie T7–T12 (cursus)",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f039",
+      "subject": "n-t8",
+      "relatie": "innerveert",
+      "object": "m-rectus-abdominis",
+      "bron": "H5 › Spieren van de abdominale wand",
+      "letOp": "innervatie T7–T12 (cursus)",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f040",
+      "subject": "n-t9",
+      "relatie": "innerveert",
+      "object": "m-rectus-abdominis",
+      "bron": "H5 › Spieren van de abdominale wand",
+      "letOp": "innervatie T7–T12 (cursus)",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f041",
+      "subject": "n-t10",
+      "relatie": "innerveert",
+      "object": "m-rectus-abdominis",
+      "bron": "H5 › Spieren van de abdominale wand",
+      "letOp": "innervatie T7–T12 (cursus)",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f042",
+      "subject": "n-t11",
+      "relatie": "innerveert",
+      "object": "m-rectus-abdominis",
+      "bron": "H5 › Spieren van de abdominale wand",
+      "letOp": "innervatie T7–T12 (cursus)",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f043",
+      "subject": "n-t12",
+      "relatie": "innerveert",
+      "object": "m-rectus-abdominis",
+      "bron": "H5 › Spieren van de abdominale wand",
+      "letOp": "innervatie T7–T12 (cursus)",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f044",
+      "subject": "m-obliquus-externus-abdominis",
+      "relatie": "origo",
+      "object": "laterale vlak en onderrand van de laatste 8 ribben",
+      "bron": "H5 › Spieren van de abdominale wand",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f045",
+      "subject": "m-obliquus-externus-abdominis",
+      "relatie": "insertie",
+      "object": "bd-crista-iliaca",
+      "bron": "H5 › Spieren van de abdominale wand",
+      "letOp": "achterste vezels (rib 12–10)",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f046",
+      "subject": "m-obliquus-externus-abdominis",
+      "relatie": "insertie",
+      "object": "aponeurose rond de rectus naar de linea alba",
+      "bron": "H5 › Spieren van de abdominale wand",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f047",
+      "subject": "r-ligamentum-inguinale",
+      "relatie": "deel_van",
+      "object": "m-obliquus-externus-abdominis",
+      "bron": "H5 › Spieren van de abdominale wand",
+      "letOp": "de onderrand van de externus vormt het ligamentum inguinale (SIAS → pubis)",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f048",
+      "subject": "m-obliquus-internus-abdominis",
+      "relatie": "origo",
+      "object": "r-ligamentum-inguinale",
+      "bron": "H5 › Spieren van de abdominale wand",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f049",
+      "subject": "m-obliquus-internus-abdominis",
+      "relatie": "origo",
+      "object": "bd-crista-iliaca",
+      "bron": "H5 › Spieren van de abdominale wand",
+      "letOp": "voorste deel van de crista iliaca",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f050",
+      "subject": "m-obliquus-internus-abdominis",
+      "relatie": "origo",
+      "object": "r-fascia-lumbalis",
+      "bron": "H5 › Spieren van de abdominale wand",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f051",
+      "subject": "m-obliquus-internus-abdominis",
+      "relatie": "insertie",
+      "object": "onderste 3 ribben",
+      "bron": "H5 › Spieren van de abdominale wand",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f052",
+      "subject": "m-obliquus-internus-abdominis",
+      "relatie": "insertie",
+      "object": "aponeurose rond de m. rectus abdominis",
+      "bron": "H5 › Spieren van de abdominale wand",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f053",
+      "subject": "m-cremaster",
+      "relatie": "deel_van",
+      "object": "m-obliquus-internus-abdominis",
+      "bron": "H5 › Spieren van de abdominale wand",
+      "letOp": "uitloper van de internus in de scrotumwand",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f054",
+      "subject": "m-transversus-abdominis",
+      "relatie": "origo",
+      "object": "ribkraakbeen van de laatste 6 ribben",
+      "bron": "H5 › Spieren van de abdominale wand",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f055",
+      "subject": "m-transversus-abdominis",
+      "relatie": "origo",
+      "object": "r-fascia-lumbalis",
+      "bron": "H5 › Spieren van de abdominale wand",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f056",
+      "subject": "m-transversus-abdominis",
+      "relatie": "origo",
+      "object": "bd-crista-iliaca",
+      "bron": "H5 › Spieren van de abdominale wand",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f057",
+      "subject": "m-transversus-abdominis",
+      "relatie": "origo",
+      "object": "r-ligamentum-inguinale",
+      "bron": "H5 › Spieren van de abdominale wand",
+      "letOp": "lateraal deel van het ligamentum inguinale",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f058",
+      "subject": "m-transversus-abdominis",
+      "relatie": "insertie",
+      "object": "aponeurose rond de m. rectus abdominis",
+      "bron": "H5 › Spieren van de abdominale wand",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f059",
+      "subject": "m-obliquus-externus-abdominis",
+      "relatie": "functie",
+      "object": "verhoging van de intra-abdominale druk (gelijktijdige contractie)",
+      "bron": "H5 › Spieren van de abdominale wand",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f060",
+      "subject": "m-obliquus-externus-abdominis",
+      "relatie": "functie",
+      "object": "expiratie (bij open larynx)",
+      "bron": "H5 › Spieren van de abdominale wand",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f061",
+      "subject": "m-obliquus-externus-abdominis",
+      "relatie": "functie",
+      "object": "persen: ledigen van rectum, blaas of uterus (gesloten larynx)",
+      "bron": "H5 › Spieren van de abdominale wand",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f062",
+      "subject": "m-obliquus-externus-abdominis",
+      "relatie": "functie",
+      "object": "romp stabiliseren bij heffen van zware gewichten",
+      "bron": "H5 › Spieren van de abdominale wand",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f063",
+      "subject": "m-obliquus-externus-abdominis",
+      "relatie": "functie",
+      "object": "laterale flexie van de romp (unilateraal)",
+      "bron": "H5 › Spieren van de abdominale wand",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f064",
+      "subject": "m-obliquus-externus-abdominis",
+      "relatie": "functie",
+      "object": "rotatie van de romp (unilateraal)",
+      "bron": "H5 › Spieren van de abdominale wand",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f065",
+      "subject": "n-t7",
+      "relatie": "innerveert",
+      "object": "m-obliquus-externus-abdominis",
+      "bron": "H5 › Spieren van de abdominale wand",
+      "letOp": "innervatie van de platte buikspieren: T7–L1",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f066",
+      "subject": "n-t8",
+      "relatie": "innerveert",
+      "object": "m-obliquus-externus-abdominis",
+      "bron": "H5 › Spieren van de abdominale wand",
+      "letOp": "innervatie van de platte buikspieren: T7–L1",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f067",
+      "subject": "n-t9",
+      "relatie": "innerveert",
+      "object": "m-obliquus-externus-abdominis",
+      "bron": "H5 › Spieren van de abdominale wand",
+      "letOp": "innervatie van de platte buikspieren: T7–L1",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f068",
+      "subject": "n-t10",
+      "relatie": "innerveert",
+      "object": "m-obliquus-externus-abdominis",
+      "bron": "H5 › Spieren van de abdominale wand",
+      "letOp": "innervatie van de platte buikspieren: T7–L1",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f069",
+      "subject": "n-t11",
+      "relatie": "innerveert",
+      "object": "m-obliquus-externus-abdominis",
+      "bron": "H5 › Spieren van de abdominale wand",
+      "letOp": "innervatie van de platte buikspieren: T7–L1",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f070",
+      "subject": "n-t12",
+      "relatie": "innerveert",
+      "object": "m-obliquus-externus-abdominis",
+      "bron": "H5 › Spieren van de abdominale wand",
+      "letOp": "innervatie van de platte buikspieren: T7–L1",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f071",
+      "subject": "n-l1",
+      "relatie": "innerveert",
+      "object": "m-obliquus-externus-abdominis",
+      "bron": "H5 › Spieren van de abdominale wand",
+      "letOp": "innervatie van de platte buikspieren: T7–L1",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f072",
+      "subject": "m-obliquus-internus-abdominis",
+      "relatie": "functie",
+      "object": "verhoging van de intra-abdominale druk (gelijktijdige contractie)",
+      "bron": "H5 › Spieren van de abdominale wand",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f073",
+      "subject": "m-obliquus-internus-abdominis",
+      "relatie": "functie",
+      "object": "expiratie (bij open larynx)",
+      "bron": "H5 › Spieren van de abdominale wand",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f074",
+      "subject": "m-obliquus-internus-abdominis",
+      "relatie": "functie",
+      "object": "persen: ledigen van rectum, blaas of uterus (gesloten larynx)",
+      "bron": "H5 › Spieren van de abdominale wand",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f075",
+      "subject": "m-obliquus-internus-abdominis",
+      "relatie": "functie",
+      "object": "romp stabiliseren bij heffen van zware gewichten",
+      "bron": "H5 › Spieren van de abdominale wand",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f076",
+      "subject": "m-obliquus-internus-abdominis",
+      "relatie": "functie",
+      "object": "laterale flexie van de romp (unilateraal)",
+      "bron": "H5 › Spieren van de abdominale wand",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f077",
+      "subject": "m-obliquus-internus-abdominis",
+      "relatie": "functie",
+      "object": "rotatie van de romp (unilateraal)",
+      "bron": "H5 › Spieren van de abdominale wand",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f078",
+      "subject": "n-t7",
+      "relatie": "innerveert",
+      "object": "m-obliquus-internus-abdominis",
+      "bron": "H5 › Spieren van de abdominale wand",
+      "letOp": "innervatie van de platte buikspieren: T7–L1",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f079",
+      "subject": "n-t8",
+      "relatie": "innerveert",
+      "object": "m-obliquus-internus-abdominis",
+      "bron": "H5 › Spieren van de abdominale wand",
+      "letOp": "innervatie van de platte buikspieren: T7–L1",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f080",
+      "subject": "n-t9",
+      "relatie": "innerveert",
+      "object": "m-obliquus-internus-abdominis",
+      "bron": "H5 › Spieren van de abdominale wand",
+      "letOp": "innervatie van de platte buikspieren: T7–L1",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f081",
+      "subject": "n-t10",
+      "relatie": "innerveert",
+      "object": "m-obliquus-internus-abdominis",
+      "bron": "H5 › Spieren van de abdominale wand",
+      "letOp": "innervatie van de platte buikspieren: T7–L1",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f082",
+      "subject": "n-t11",
+      "relatie": "innerveert",
+      "object": "m-obliquus-internus-abdominis",
+      "bron": "H5 › Spieren van de abdominale wand",
+      "letOp": "innervatie van de platte buikspieren: T7–L1",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f083",
+      "subject": "n-t12",
+      "relatie": "innerveert",
+      "object": "m-obliquus-internus-abdominis",
+      "bron": "H5 › Spieren van de abdominale wand",
+      "letOp": "innervatie van de platte buikspieren: T7–L1",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f084",
+      "subject": "n-l1",
+      "relatie": "innerveert",
+      "object": "m-obliquus-internus-abdominis",
+      "bron": "H5 › Spieren van de abdominale wand",
+      "letOp": "innervatie van de platte buikspieren: T7–L1",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f085",
+      "subject": "m-transversus-abdominis",
+      "relatie": "functie",
+      "object": "verhoging van de intra-abdominale druk (gelijktijdige contractie)",
+      "bron": "H5 › Spieren van de abdominale wand",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f086",
+      "subject": "m-transversus-abdominis",
+      "relatie": "functie",
+      "object": "expiratie (bij open larynx)",
+      "bron": "H5 › Spieren van de abdominale wand",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f087",
+      "subject": "m-transversus-abdominis",
+      "relatie": "functie",
+      "object": "persen: ledigen van rectum, blaas of uterus (gesloten larynx)",
+      "bron": "H5 › Spieren van de abdominale wand",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f088",
+      "subject": "m-transversus-abdominis",
+      "relatie": "functie",
+      "object": "romp stabiliseren bij heffen van zware gewichten",
+      "bron": "H5 › Spieren van de abdominale wand",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f089",
+      "subject": "m-transversus-abdominis",
+      "relatie": "functie",
+      "object": "laterale flexie van de romp (unilateraal)",
+      "bron": "H5 › Spieren van de abdominale wand",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f090",
+      "subject": "m-transversus-abdominis",
+      "relatie": "functie",
+      "object": "rotatie van de romp (unilateraal)",
+      "bron": "H5 › Spieren van de abdominale wand",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f091",
+      "subject": "n-t7",
+      "relatie": "innerveert",
+      "object": "m-transversus-abdominis",
+      "bron": "H5 › Spieren van de abdominale wand",
+      "letOp": "innervatie van de platte buikspieren: T7–L1",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f092",
+      "subject": "n-t8",
+      "relatie": "innerveert",
+      "object": "m-transversus-abdominis",
+      "bron": "H5 › Spieren van de abdominale wand",
+      "letOp": "innervatie van de platte buikspieren: T7–L1",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f093",
+      "subject": "n-t9",
+      "relatie": "innerveert",
+      "object": "m-transversus-abdominis",
+      "bron": "H5 › Spieren van de abdominale wand",
+      "letOp": "innervatie van de platte buikspieren: T7–L1",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f094",
+      "subject": "n-t10",
+      "relatie": "innerveert",
+      "object": "m-transversus-abdominis",
+      "bron": "H5 › Spieren van de abdominale wand",
+      "letOp": "innervatie van de platte buikspieren: T7–L1",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f095",
+      "subject": "n-t11",
+      "relatie": "innerveert",
+      "object": "m-transversus-abdominis",
+      "bron": "H5 › Spieren van de abdominale wand",
+      "letOp": "innervatie van de platte buikspieren: T7–L1",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f096",
+      "subject": "n-t12",
+      "relatie": "innerveert",
+      "object": "m-transversus-abdominis",
+      "bron": "H5 › Spieren van de abdominale wand",
+      "letOp": "innervatie van de platte buikspieren: T7–L1",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f097",
+      "subject": "n-l1",
+      "relatie": "innerveert",
+      "object": "m-transversus-abdominis",
+      "bron": "H5 › Spieren van de abdominale wand",
+      "letOp": "innervatie van de platte buikspieren: T7–L1",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f098",
+      "subject": "m-subscapularis",
+      "relatie": "deel_van",
+      "object": "r-rotatorenmanchet",
+      "bron": "H5 › Spieren van de schoudergordel",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f099",
+      "subject": "m-supraspinatus",
+      "relatie": "deel_van",
+      "object": "r-rotatorenmanchet",
+      "bron": "H5 › Spieren van de schoudergordel",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f100",
+      "subject": "m-infraspinatus",
+      "relatie": "deel_van",
+      "object": "r-rotatorenmanchet",
+      "bron": "H5 › Spieren van de schoudergordel",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f101",
+      "subject": "m-teres-minor",
+      "relatie": "deel_van",
+      "object": "r-rotatorenmanchet",
+      "bron": "H5 › Spieren van de schoudergordel",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f102",
+      "subject": "m-subscapularis",
+      "relatie": "origo",
+      "object": "bd-fossa-subscapularis",
+      "bron": "H5 › Spieren van de schoudergordel",
+      "letOp": "hele ventrale vlak van de scapula",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f103",
+      "subject": "m-subscapularis",
+      "relatie": "insertie",
+      "object": "bd-tuberculum-minus-humeri",
+      "bron": "H5 › Spieren van de schoudergordel",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f104",
+      "subject": "m-subscapularis",
+      "relatie": "functie",
+      "object": "mediale (interne) rotatie",
+      "bron": "H5 › Spieren van de schoudergordel",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f105",
+      "subject": "n-subscapularis",
+      "relatie": "innerveert",
+      "object": "m-subscapularis",
+      "bron": "H5 › Spieren van de schoudergordel",
+      "letOp": "C5–C6",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f106",
+      "subject": "m-supraspinatus",
+      "relatie": "origo",
+      "object": "bd-fossa-supraspinata",
+      "bron": "H5 › Spieren van de schoudergordel",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f107",
+      "subject": "m-supraspinatus",
+      "relatie": "insertie",
+      "object": "bd-tuberculum-majus-humeri",
+      "bron": "H5 › Spieren van de schoudergordel",
+      "letOp": "bovenkant; loopt onder het acromion",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f108",
+      "subject": "m-supraspinatus",
+      "relatie": "functie",
+      "object": "initiatie van de abductie (eerste ±15°)",
+      "bron": "H5 › Spieren van de schoudergordel",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f109",
+      "subject": "n-suprascapularis",
+      "relatie": "innerveert",
+      "object": "m-supraspinatus",
+      "bron": "H5 › Spieren van de schoudergordel",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f110",
+      "subject": "m-infraspinatus",
+      "relatie": "origo",
+      "object": "bd-fossa-infraspinata",
+      "bron": "H5 › Spieren van de schoudergordel",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f111",
+      "subject": "m-infraspinatus",
+      "relatie": "insertie",
+      "object": "bd-tuberculum-majus-humeri",
+      "bron": "H5 › Spieren van de schoudergordel",
+      "letOp": "achterkant",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f112",
+      "subject": "m-infraspinatus",
+      "relatie": "functie",
+      "object": "laterale (externe) rotatie",
+      "bron": "H5 › Spieren van de schoudergordel",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f113",
+      "subject": "n-suprascapularis",
+      "relatie": "innerveert",
+      "object": "m-infraspinatus",
+      "bron": "H5 › Spieren van de schoudergordel",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f114",
+      "subject": "m-teres-minor",
+      "relatie": "origo",
+      "object": "laterale rand van de scapula (onder de spina)",
+      "bron": "H5 › Spieren van de schoudergordel",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f115",
+      "subject": "m-teres-minor",
+      "relatie": "insertie",
+      "object": "bd-tuberculum-majus-humeri",
+      "bron": "H5 › Spieren van de schoudergordel",
+      "letOp": "achterkant",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f116",
+      "subject": "m-teres-minor",
+      "relatie": "functie",
+      "object": "laterale rotatie",
+      "bron": "H5 › Spieren van de schoudergordel",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f117",
+      "subject": "n-axillaris",
+      "relatie": "innerveert",
+      "object": "m-teres-minor",
+      "bron": "H5 › Spieren van de schoudergordel",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f118",
+      "subject": "m-teres-major",
+      "relatie": "origo",
+      "object": "bd-angulus-inferior-scapulae",
+      "bron": "H5 › Spieren van de schoudergordel",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f119",
+      "subject": "m-teres-major",
+      "relatie": "insertie",
+      "object": "bd-crista-tuberculi-minoris",
+      "bron": "H5 › Spieren van de schoudergordel",
+      "letOp": "voorkant bovenste humerusschacht",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f120",
+      "subject": "m-teres-major",
+      "relatie": "functie",
+      "object": "adductie",
+      "bron": "H5 › Spieren van de schoudergordel",
+      "letOp": "cursus schrijft 'abductie': fout volgens de dia's",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f121",
+      "subject": "m-teres-major",
+      "relatie": "functie",
+      "object": "mediale rotatie",
+      "bron": "H5 › Spieren van de schoudergordel",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f122",
+      "subject": "n-subscapularis",
+      "relatie": "innerveert",
+      "object": "m-teres-major",
+      "bron": "H5 › Spieren van de schoudergordel",
+      "letOp": "n. subscapularis inferior",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f123",
+      "subject": "m-deltoideus",
+      "relatie": "origo",
+      "object": "laterale ⅓ van de clavicula",
+      "bron": "H5 › Spieren van de schoudergordel",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f124",
+      "subject": "m-deltoideus",
+      "relatie": "origo",
+      "object": "bd-acromion",
+      "bron": "H5 › Spieren van de schoudergordel",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f125",
+      "subject": "m-deltoideus",
+      "relatie": "origo",
+      "object": "bd-spina-scapulae",
+      "bron": "H5 › Spieren van de schoudergordel",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f126",
+      "subject": "m-deltoideus",
+      "relatie": "insertie",
+      "object": "bd-tuberositas-deltoidea",
+      "bron": "H5 › Spieren van de schoudergordel",
+      "letOp": "halverwege lateraal op de humerus",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f127",
+      "subject": "m-deltoideus",
+      "relatie": "functie",
+      "object": "flexie (voorste deel)",
+      "bron": "H5 › Spieren van de schoudergordel",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f128",
+      "subject": "m-deltoideus",
+      "relatie": "functie",
+      "object": "abductie (middelste deel)",
+      "bron": "H5 › Spieren van de schoudergordel",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f129",
+      "subject": "m-deltoideus",
+      "relatie": "functie",
+      "object": "extensie (achterste deel)",
+      "bron": "H5 › Spieren van de schoudergordel",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f130",
+      "subject": "m-deltoideus",
+      "relatie": "functie",
+      "object": "exorotatie (achterste deel)",
+      "bron": "H5 › Spieren van de schoudergordel",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f131",
+      "subject": "n-axillaris",
+      "relatie": "innerveert",
+      "object": "m-deltoideus",
+      "bron": "H5 › Spieren van de schoudergordel",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f132",
+      "subject": "m-pectoralis-major",
+      "relatie": "origo",
+      "object": "mediale ⅓ van de clavicula",
+      "bron": "H5 › Spieren van de schoudergordel",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f133",
+      "subject": "m-pectoralis-major",
+      "relatie": "origo",
+      "object": "bot-sternum",
+      "bron": "H5 › Spieren van de schoudergordel",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f134",
+      "subject": "m-pectoralis-major",
+      "relatie": "origo",
+      "object": "ribkraakbeen 1–6",
+      "bron": "H5 › Spieren van de schoudergordel",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f135",
+      "subject": "m-pectoralis-major",
+      "relatie": "insertie",
+      "object": "bd-crista-tuberculi-majoris",
+      "bron": "H5 › Spieren van de schoudergordel",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f136",
+      "subject": "m-pectoralis-major",
+      "relatie": "functie",
+      "object": "adductie",
+      "bron": "H5 › Spieren van de schoudergordel",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f137",
+      "subject": "m-pectoralis-major",
+      "relatie": "functie",
+      "object": "interne rotatie",
+      "bron": "H5 › Spieren van de schoudergordel",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f138",
+      "subject": "m-pectoralis-major",
+      "relatie": "functie",
+      "object": "flexie",
+      "bron": "H5 › Spieren van de schoudergordel",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f139",
+      "subject": "n-plexus-brachialis",
+      "relatie": "innerveert",
+      "object": "m-pectoralis-major",
+      "bron": "H5 › Spieren van de schoudergordel",
+      "letOp": "C5–T1",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f140",
+      "subject": "m-latissimus-dorsi",
+      "relatie": "origo",
+      "object": "T7–sacrum (via fascia)",
+      "bron": "H5 › Spieren van de schoudergordel",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f141",
+      "subject": "m-latissimus-dorsi",
+      "relatie": "origo",
+      "object": "bd-crista-iliaca",
+      "bron": "H5 › Spieren van de schoudergordel",
+      "letOp": "crista iliaca posterior",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f142",
+      "subject": "m-latissimus-dorsi",
+      "relatie": "origo",
+      "object": "laatste 4 ribben",
+      "bron": "H5 › Spieren van de schoudergordel",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f143",
+      "subject": "m-latissimus-dorsi",
+      "relatie": "origo",
+      "object": "soms scapula",
+      "bron": "H5 › Spieren van de schoudergordel",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f144",
+      "subject": "m-latissimus-dorsi",
+      "relatie": "insertie",
+      "object": "voorkant bovenste humerus (spiraalt rond de teres major)",
+      "bron": "H5 › Spieren van de schoudergordel",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f145",
+      "subject": "m-latissimus-dorsi",
+      "relatie": "functie",
+      "object": "adductie",
+      "bron": "H5 › Spieren van de schoudergordel",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f146",
+      "subject": "m-latissimus-dorsi",
+      "relatie": "functie",
+      "object": "extensie",
+      "bron": "H5 › Spieren van de schoudergordel",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f147",
+      "subject": "m-latissimus-dorsi",
+      "relatie": "functie",
+      "object": "mediale rotatie",
+      "bron": "H5 › Spieren van de schoudergordel",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f148",
+      "subject": "m-latissimus-dorsi",
+      "relatie": "functie",
+      "object": "krachtige depressor van de schouder",
+      "bron": "H5 › Spieren van de schoudergordel",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f149",
+      "subject": "n-thoracodorsalis",
+      "relatie": "innerveert",
+      "object": "m-latissimus-dorsi",
+      "bron": "H5 › Spieren van de schoudergordel",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f150",
+      "subject": "m-brachialis",
+      "relatie": "origo",
+      "object": "groot deel van de ventrale humerusschacht",
+      "bron": "H5 › Spieren van de bovenarm",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f151",
+      "subject": "m-brachialis",
+      "relatie": "insertie",
+      "object": "bd-tuberositas-ulnae",
+      "bron": "H5 › Spieren van de bovenarm",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f152",
+      "subject": "m-brachialis",
+      "relatie": "functie",
+      "object": "flexie van de elleboog, ongeacht pro- of supinatie",
+      "bron": "H5 › Spieren van de bovenarm",
+      "letOp": "minder zichtbaar dan de biceps, maar krachtiger",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f153",
+      "subject": "n-musculocutaneus",
+      "relatie": "innerveert",
+      "object": "m-brachialis",
+      "bron": "H5 › Spieren van de bovenarm",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f154",
+      "subject": "m-biceps-brachii",
+      "relatie": "origo",
+      "object": "bd-processus-coracoideus-scapulae",
+      "bron": "H5 › Spieren van de bovenarm",
+      "letOp": "caput breve",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f155",
+      "subject": "m-biceps-brachii",
+      "relatie": "origo",
+      "object": "bd-tuberculum-supraglenoidale",
+      "bron": "H5 › Spieren van de bovenarm",
+      "letOp": "caput longum",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f156",
+      "subject": "m-biceps-brachii-caput-breve",
+      "relatie": "deel_van",
+      "object": "m-biceps-brachii",
+      "bron": "H5 › Spieren van de bovenarm",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f157",
+      "subject": "m-biceps-brachii-caput-longum",
+      "relatie": "deel_van",
+      "object": "m-biceps-brachii",
+      "bron": "H5 › Spieren van de bovenarm",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f158",
+      "subject": "m-biceps-brachii-caput-breve",
+      "relatie": "origo",
+      "object": "bd-processus-coracoideus-scapulae",
+      "bron": "H5 › Spieren van de bovenarm",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f159",
+      "subject": "m-biceps-brachii-caput-longum",
+      "relatie": "origo",
+      "object": "bd-tuberculum-supraglenoidale",
+      "bron": "H5 › Spieren van de bovenarm",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f160",
+      "subject": "m-biceps-brachii-caput-longum",
+      "relatie": "loopt_door",
+      "object": "op-sulcus-intertubercularis",
+      "bron": "H5 › Spieren van de bovenarm",
+      "letOp": "de pees loopt over het schoudergewricht",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f161",
+      "subject": "m-biceps-brachii",
+      "relatie": "insertie",
+      "object": "bd-tuberositas-radii",
+      "bron": "H5 › Spieren van de bovenarm",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f162",
+      "subject": "m-biceps-brachii",
+      "relatie": "functie",
+      "object": "flexie van de elleboog",
+      "bron": "H5 › Spieren van de bovenarm",
+      "letOp": "niet de enige functie: ook krachtige supinator en flexor van de schouder",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f163",
+      "subject": "m-biceps-brachii",
+      "relatie": "functie",
+      "object": "krachtige supinatie",
+      "bron": "H5 › Spieren van de bovenarm",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f164",
+      "subject": "m-biceps-brachii",
+      "relatie": "functie",
+      "object": "flexie van de schouder (caput longum)",
+      "bron": "H5 › Spieren van de bovenarm",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f165",
+      "subject": "m-biceps-brachii-caput-longum",
+      "relatie": "functie",
+      "object": "helpt bij flexie van de schouder",
+      "bron": "H5 › Spieren van de bovenarm",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f166",
+      "subject": "n-musculocutaneus",
+      "relatie": "innerveert",
+      "object": "m-biceps-brachii",
+      "bron": "H5 › Spieren van de bovenarm",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f167",
+      "subject": "m-brachioradialis",
+      "relatie": "origo",
+      "object": "laterale zijde distale humerus (net onder de deltoideusinsertie)",
+      "bron": "H5 › Spieren van de bovenarm",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f168",
+      "subject": "m-brachioradialis",
+      "relatie": "insertie",
+      "object": "bd-processus-styloideus-radii",
+      "bron": "H5 › Spieren van de bovenarm",
+      "letOp": "lateraal, distaal op de radius",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f169",
+      "subject": "m-brachioradialis",
+      "relatie": "functie",
+      "object": "flexie van de elleboog ongeacht pro-/supinatie",
+      "bron": "H5 › Spieren van de bovenarm",
+      "letOp": "grootste hefboom over de elleboog",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f170",
+      "subject": "n-radialis",
+      "relatie": "innerveert",
+      "object": "m-brachioradialis",
+      "bron": "H5 › Spieren van de bovenarm",
+      "letOp": "strikvraag: een flexor aan de voorkant, toch de n. radialis (zenuw van de extensoren)",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f171",
+      "subject": "m-triceps-brachii-caput-longum",
+      "relatie": "deel_van",
+      "object": "m-triceps-brachii",
+      "bron": "H5 › Spieren van de bovenarm",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f172",
+      "subject": "m-triceps-brachii-caput-laterale",
+      "relatie": "deel_van",
+      "object": "m-triceps-brachii",
+      "bron": "H5 › Spieren van de bovenarm",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f173",
+      "subject": "m-triceps-brachii-caput-mediale",
+      "relatie": "deel_van",
+      "object": "m-triceps-brachii",
+      "bron": "H5 › Spieren van de bovenarm",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f174",
+      "subject": "m-triceps-brachii",
+      "relatie": "origo",
+      "object": "bd-tuberculum-infraglenoidale",
+      "bron": "H5 › Spieren van de bovenarm",
+      "letOp": "caput longum",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f175",
+      "subject": "m-triceps-brachii",
+      "relatie": "origo",
+      "object": "achterkant humerus (caput laterale en mediale)",
+      "bron": "H5 › Spieren van de bovenarm",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f176",
+      "subject": "m-triceps-brachii-caput-longum",
+      "relatie": "origo",
+      "object": "bd-tuberculum-infraglenoidale",
+      "bron": "H5 › Spieren van de bovenarm",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f177",
+      "subject": "m-triceps-brachii-caput-laterale",
+      "relatie": "origo",
+      "object": "achterkant humerus",
+      "bron": "H5 › Spieren van de bovenarm",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f178",
+      "subject": "m-triceps-brachii-caput-mediale",
+      "relatie": "origo",
+      "object": "achterkant humerus (lager en meer mediaal)",
+      "bron": "H5 › Spieren van de bovenarm",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f179",
+      "subject": "m-triceps-brachii",
+      "relatie": "insertie",
+      "object": "bd-olecranon",
+      "bron": "H5 › Spieren van de bovenarm",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f180",
+      "subject": "m-triceps-brachii",
+      "relatie": "functie",
+      "object": "extensie van de elleboog",
+      "bron": "H5 › Spieren van de bovenarm",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f181",
+      "subject": "n-radialis",
+      "relatie": "innerveert",
+      "object": "m-triceps-brachii",
+      "bron": "H5 › Spieren van de bovenarm",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f182",
+      "subject": "m-flexor-carpi-radialis",
+      "relatie": "origo",
+      "object": "bd-epicondylus-medialis-humeri",
+      "bron": "H5 › Spieren van de voorarm",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f183",
+      "subject": "m-flexor-carpi-radialis",
+      "relatie": "insertie",
+      "object": "bot-metacarpale-ii",
+      "bron": "H5 › Spieren van de voorarm",
+      "letOp": "basis van metacarpale II",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f184",
+      "subject": "m-flexor-carpi-radialis",
+      "relatie": "functie",
+      "object": "flexie van de pols",
+      "bron": "H5 › Spieren van de voorarm",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f185",
+      "subject": "m-flexor-carpi-radialis",
+      "relatie": "functie",
+      "object": "radiale abductie",
+      "bron": "H5 › Spieren van de voorarm",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f186",
+      "subject": "n-medianus",
+      "relatie": "innerveert",
+      "object": "m-flexor-carpi-radialis",
+      "bron": "H5 › Spieren van de voorarm",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f187",
+      "subject": "m-flexor-carpi-ulnaris",
+      "relatie": "origo",
+      "object": "bd-epicondylus-medialis-humeri",
+      "bron": "H5 › Spieren van de voorarm",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f188",
+      "subject": "m-flexor-carpi-ulnaris",
+      "relatie": "origo",
+      "object": "dorsale rand van de ulna",
+      "bron": "H5 › Spieren van de voorarm",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f189",
+      "subject": "m-flexor-carpi-ulnaris",
+      "relatie": "insertie",
+      "object": "bot-os-pisiforme",
+      "bron": "H5 › Spieren van de voorarm",
+      "letOp": "sesambeen in zijn pees",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f190",
+      "subject": "m-flexor-carpi-ulnaris",
+      "relatie": "functie",
+      "object": "flexie van de pols",
+      "bron": "H5 › Spieren van de voorarm",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f191",
+      "subject": "m-flexor-carpi-ulnaris",
+      "relatie": "functie",
+      "object": "ulnaire abductie",
+      "bron": "H5 › Spieren van de voorarm",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f192",
+      "subject": "n-ulnaris",
+      "relatie": "innerveert",
+      "object": "m-flexor-carpi-ulnaris",
+      "bron": "H5 › Spieren van de voorarm",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f193",
+      "subject": "m-flexor-digitorum-superficialis",
+      "relatie": "origo",
+      "object": "bd-epicondylus-medialis-humeri",
+      "bron": "H5 › Spieren van de voorarm",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f194",
+      "subject": "m-flexor-digitorum-superficialis",
+      "relatie": "origo",
+      "object": "bot-ulna",
+      "bron": "H5 › Spieren van de voorarm",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f195",
+      "subject": "m-flexor-digitorum-superficialis",
+      "relatie": "origo",
+      "object": "bd-linea-obliqua-radii",
+      "bron": "H5 › Spieren van de voorarm",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f196",
+      "subject": "m-flexor-digitorum-superficialis",
+      "relatie": "insertie",
+      "object": "middelste falanx van vinger 2–5",
+      "bron": "H5 › Spieren van de voorarm",
+      "letOp": "pees splitst in twee",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f197",
+      "subject": "m-flexor-digitorum-superficialis",
+      "relatie": "functie",
+      "object": "flexie van de vingers",
+      "bron": "H5 › Spieren van de voorarm",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f198",
+      "subject": "n-medianus",
+      "relatie": "innerveert",
+      "object": "m-flexor-digitorum-superficialis",
+      "bron": "H5 › Spieren van de voorarm",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f199",
+      "subject": "m-flexor-digitorum-profundus",
+      "relatie": "origo",
+      "object": "voor- en mediale vlak van de ulna",
+      "bron": "H5 › Spieren van de voorarm",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f200",
+      "subject": "m-flexor-digitorum-profundus",
+      "relatie": "origo",
+      "object": "membrana interossea",
+      "bron": "H5 › Spieren van de voorarm",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f201",
+      "subject": "m-flexor-digitorum-profundus",
+      "relatie": "insertie",
+      "object": "distale falanx van vinger 2–5",
+      "bron": "H5 › Spieren van de voorarm",
+      "letOp": "loopt door de gespleten superficialispees",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f202",
+      "subject": "m-flexor-digitorum-profundus",
+      "relatie": "functie",
+      "object": "flexie van de vingers (eindkootje)",
+      "bron": "H5 › Spieren van de voorarm",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f203",
+      "subject": "n-medianus",
+      "relatie": "innerveert",
+      "object": "m-flexor-digitorum-profundus",
+      "bron": "H5 › Spieren van de voorarm",
+      "letOp": "dubbele innervatie: n. medianus en n. ulnaris",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f204",
+      "subject": "n-ulnaris",
+      "relatie": "innerveert",
+      "object": "m-flexor-digitorum-profundus",
+      "bron": "H5 › Spieren van de voorarm",
+      "letOp": "dubbele innervatie: n. medianus en n. ulnaris",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f205",
+      "subject": "m-extensor-carpi-radialis-longus",
+      "relatie": "origo",
+      "object": "laterale condylus van de humerus (supracondylaire kam)",
+      "bron": "H5 › Spieren van de voorarm",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f206",
+      "subject": "m-extensor-carpi-radialis-longus",
+      "relatie": "insertie",
+      "object": "bot-metacarpale-ii",
+      "bron": "H5 › Spieren van de voorarm",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f207",
+      "subject": "m-extensor-carpi-radialis-longus",
+      "relatie": "functie",
+      "object": "extensie van de pols",
+      "bron": "H5 › Spieren van de voorarm",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f208",
+      "subject": "m-extensor-carpi-radialis-longus",
+      "relatie": "functie",
+      "object": "radiale abductie",
+      "bron": "H5 › Spieren van de voorarm",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f209",
+      "subject": "n-radialis",
+      "relatie": "innerveert",
+      "object": "m-extensor-carpi-radialis-longus",
+      "bron": "H5 › Spieren van de voorarm",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f210",
+      "subject": "m-extensor-carpi-radialis-brevis",
+      "relatie": "origo",
+      "object": "bd-epicondylus-lateralis-humeri",
+      "bron": "H5 › Spieren van de voorarm",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f211",
+      "subject": "m-extensor-carpi-radialis-brevis",
+      "relatie": "insertie",
+      "object": "bot-metacarpale-iii",
+      "bron": "H5 › Spieren van de voorarm",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f212",
+      "subject": "m-extensor-carpi-radialis-brevis",
+      "relatie": "functie",
+      "object": "extensie van de pols",
+      "bron": "H5 › Spieren van de voorarm",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f213",
+      "subject": "n-radialis",
+      "relatie": "innerveert",
+      "object": "m-extensor-carpi-radialis-brevis",
+      "bron": "H5 › Spieren van de voorarm",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f214",
+      "subject": "m-extensor-carpi-ulnaris",
+      "relatie": "origo",
+      "object": "bd-epicondylus-lateralis-humeri",
+      "bron": "H5 › Spieren van de voorarm",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f215",
+      "subject": "m-extensor-carpi-ulnaris",
+      "relatie": "origo",
+      "object": "bot-ulna",
+      "bron": "H5 › Spieren van de voorarm",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f216",
+      "subject": "m-extensor-carpi-ulnaris",
+      "relatie": "insertie",
+      "object": "bot-metacarpale-v",
+      "bron": "H5 › Spieren van de voorarm",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f217",
+      "subject": "m-extensor-carpi-ulnaris",
+      "relatie": "functie",
+      "object": "extensie van de pols",
+      "bron": "H5 › Spieren van de voorarm",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f218",
+      "subject": "m-extensor-carpi-ulnaris",
+      "relatie": "functie",
+      "object": "ulnaire abductie",
+      "bron": "H5 › Spieren van de voorarm",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f219",
+      "subject": "n-radialis",
+      "relatie": "innerveert",
+      "object": "m-extensor-carpi-ulnaris",
+      "bron": "H5 › Spieren van de voorarm",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f220",
+      "subject": "m-extensor-digitorum",
+      "relatie": "origo",
+      "object": "bd-epicondylus-lateralis-humeri",
+      "bron": "H5 › Spieren van de voorarm",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f221",
+      "subject": "m-extensor-digitorum",
+      "relatie": "insertie",
+      "object": "dorsale zijde van de falangen van vinger 2–5",
+      "bron": "H5 › Spieren van de voorarm",
+      "letOp": "4 pezen onder het retinaculum extensorum",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f222",
+      "subject": "m-extensor-digitorum",
+      "relatie": "functie",
+      "object": "extensie van de vingers",
+      "bron": "H5 › Spieren van de voorarm",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f223",
+      "subject": "n-radialis",
+      "relatie": "innerveert",
+      "object": "m-extensor-digitorum",
+      "bron": "H5 › Spieren van de voorarm",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f224",
+      "subject": "n-medianus",
+      "relatie": "loopt_door",
+      "object": "op-carpale-tunnel",
+      "bron": "H5 › Spieren van de voorarm",
+      "letOp": "onder het retinaculum flexorum; compressie = carpaletunnelsyndroom",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f225",
+      "subject": "m-flexor-digitorum-superficialis",
+      "relatie": "loopt_door",
+      "object": "op-carpale-tunnel",
+      "bron": "H5 › Spieren van de voorarm",
+      "letOp": "de pezen van de vingerflexoren",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f226",
+      "subject": "m-flexor-digitorum-profundus",
+      "relatie": "loopt_door",
+      "object": "op-carpale-tunnel",
+      "bron": "H5 › Spieren van de voorarm",
+      "letOp": "de pezen van de vingerflexoren",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f227",
+      "subject": "n-plexus-lumbosacralis",
+      "relatie": "innerveert",
+      "object": "m-piriformis",
+      "bron": "H5 › Spieren van de heup",
+      "letOp": "algemeen: de heupspieren worden door de plexus lumbosacralis geïnnerveerd",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f228",
+      "subject": "n-plexus-lumbosacralis",
+      "relatie": "innerveert",
+      "object": "m-quadratus-femoris",
+      "bron": "H5 › Spieren van de heup",
+      "letOp": "algemeen: de heupspieren worden door de plexus lumbosacralis geïnnerveerd",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f229",
+      "subject": "n-plexus-lumbosacralis",
+      "relatie": "innerveert",
+      "object": "m-gluteus-minimus",
+      "bron": "H5 › Spieren van de heup",
+      "letOp": "algemeen: de heupspieren worden door de plexus lumbosacralis geïnnerveerd",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f230",
+      "subject": "n-plexus-lumbosacralis",
+      "relatie": "innerveert",
+      "object": "m-gluteus-medius",
+      "bron": "H5 › Spieren van de heup",
+      "letOp": "algemeen: de heupspieren worden door de plexus lumbosacralis geïnnerveerd",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f231",
+      "subject": "n-plexus-lumbosacralis",
+      "relatie": "innerveert",
+      "object": "m-gluteus-maximus",
+      "bron": "H5 › Spieren van de heup",
+      "letOp": "algemeen: de heupspieren worden door de plexus lumbosacralis geïnnerveerd",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f232",
+      "subject": "n-plexus-lumbosacralis",
+      "relatie": "innerveert",
+      "object": "m-iliopsoas",
+      "bron": "H5 › Spieren van de heup",
+      "letOp": "algemeen: de heupspieren worden door de plexus lumbosacralis geïnnerveerd",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f233",
+      "subject": "n-plexus-lumbosacralis",
+      "relatie": "innerveert",
+      "object": "m-adductor-magnus",
+      "bron": "H5 › Spieren van de heup",
+      "letOp": "algemeen: de heupspieren worden door de plexus lumbosacralis geïnnerveerd",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f234",
+      "subject": "n-plexus-lumbosacralis",
+      "relatie": "innerveert",
+      "object": "m-adductor-longus",
+      "bron": "H5 › Spieren van de heup",
+      "letOp": "algemeen: de heupspieren worden door de plexus lumbosacralis geïnnerveerd",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f235",
+      "subject": "n-plexus-lumbosacralis",
+      "relatie": "innerveert",
+      "object": "m-adductor-brevis",
+      "bron": "H5 › Spieren van de heup",
+      "letOp": "algemeen: de heupspieren worden door de plexus lumbosacralis geïnnerveerd",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f236",
+      "subject": "m-piriformis",
+      "relatie": "origo",
+      "object": "w-sacrum",
+      "bron": "H5 › Laterale rotatoren: m. piriformis en m. quadratus femoris",
+      "letOp": "ventrale zijde van het os sacrum",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f237",
+      "subject": "m-piriformis",
+      "relatie": "loopt_door",
+      "object": "op-foramen-ischiadicum-majus",
+      "bron": "H5 › Laterale rotatoren: m. piriformis en m. quadratus femoris",
+      "letOp": "samen met grote zenuwen en vaten",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f238",
+      "subject": "m-piriformis",
+      "relatie": "insertie",
+      "object": "bd-trochanter-major-femoris",
+      "bron": "H5 › Laterale rotatoren: m. piriformis en m. quadratus femoris",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f239",
+      "subject": "m-quadratus-femoris",
+      "relatie": "origo",
+      "object": "bd-tuber-ischiadicum",
+      "bron": "H5 › Laterale rotatoren: m. piriformis en m. quadratus femoris",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f240",
+      "subject": "m-quadratus-femoris",
+      "relatie": "insertie",
+      "object": "bd-trochanter-major-femoris",
+      "bron": "H5 › Laterale rotatoren: m. piriformis en m. quadratus femoris",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f241",
+      "subject": "m-quadratus-femoris",
+      "relatie": "insertie",
+      "object": "bd-crista-intertrochanterica",
+      "bron": "H5 › Laterale rotatoren: m. piriformis en m. quadratus femoris",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f242",
+      "subject": "m-piriformis",
+      "relatie": "functie",
+      "object": "laterale rotatie van de heup (been los)",
+      "bron": "H5 › Laterale rotatoren: m. piriformis en m. quadratus femoris",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f243",
+      "subject": "m-piriformis",
+      "relatie": "functie",
+      "object": "contralaterale rotatie van de romp (been op de grond)",
+      "bron": "H5 › Laterale rotatoren: m. piriformis en m. quadratus femoris",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f244",
+      "subject": "m-quadratus-femoris",
+      "relatie": "functie",
+      "object": "laterale rotatie van de heup (been los)",
+      "bron": "H5 › Laterale rotatoren: m. piriformis en m. quadratus femoris",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f245",
+      "subject": "m-quadratus-femoris",
+      "relatie": "functie",
+      "object": "contralaterale rotatie van de romp (been op de grond)",
+      "bron": "H5 › Laterale rotatoren: m. piriformis en m. quadratus femoris",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f246",
+      "subject": "m-gluteus-minimus",
+      "relatie": "origo",
+      "object": "bd-ala-ossis-ilium",
+      "bron": "H5 › Mm. glutei",
+      "letOp": "buitenkant",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f247",
+      "subject": "m-gluteus-minimus",
+      "relatie": "insertie",
+      "object": "bd-trochanter-major-femoris",
+      "bron": "H5 › Mm. glutei",
+      "letOp": "ventrale zijde",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f248",
+      "subject": "m-gluteus-medius",
+      "relatie": "origo",
+      "object": "bd-ala-ossis-ilium",
+      "bron": "H5 › Mm. glutei",
+      "letOp": "craniaal van de minimus",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f249",
+      "subject": "m-gluteus-medius",
+      "relatie": "insertie",
+      "object": "bd-trochanter-major-femoris",
+      "bron": "H5 › Mm. glutei",
+      "letOp": "laterale zijde",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f250",
+      "subject": "m-gluteus-minimus",
+      "relatie": "functie",
+      "object": "abductie van de heup",
+      "bron": "H5 › Mm. glutei",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f251",
+      "subject": "m-gluteus-minimus",
+      "relatie": "functie",
+      "object": "bekken kantelen naar homolateraal zodat het bij stappen niet doorzakt (voet op de grond)",
+      "bron": "H5 › Mm. glutei",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f252",
+      "subject": "m-gluteus-medius",
+      "relatie": "functie",
+      "object": "abductie van de heup",
+      "bron": "H5 › Mm. glutei",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f253",
+      "subject": "m-gluteus-medius",
+      "relatie": "functie",
+      "object": "bekken kantelen naar homolateraal zodat het bij stappen niet doorzakt (voet op de grond)",
+      "bron": "H5 › Mm. glutei",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f254",
+      "subject": "m-gluteus-medius",
+      "relatie": "functie",
+      "object": "mediale rotatie (voorste deel)",
+      "bron": "H5 › Mm. glutei",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f255",
+      "subject": "m-gluteus-maximus",
+      "relatie": "origo",
+      "object": "bd-crista-iliaca",
+      "bron": "H5 › Mm. glutei",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f256",
+      "subject": "m-gluteus-maximus",
+      "relatie": "origo",
+      "object": "w-sacrum",
+      "bron": "H5 › Mm. glutei",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f257",
+      "subject": "m-gluteus-maximus",
+      "relatie": "origo",
+      "object": "r-ligamentum-sacrotuberale",
+      "bron": "H5 › Mm. glutei",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f258",
+      "subject": "m-gluteus-maximus",
+      "relatie": "insertie",
+      "object": "bd-tuberositas-glutea",
+      "bron": "H5 › Mm. glutei",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f259",
+      "subject": "m-gluteus-maximus",
+      "relatie": "functie",
+      "object": "krachtige extensie van de heup (trappen klimmen, opstaan uit een stoel)",
+      "bron": "H5 › Mm. glutei",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f260",
+      "subject": "m-gluteus-maximus",
+      "relatie": "functie",
+      "object": "gecontroleerd gaan zitten",
+      "bron": "H5 › Mm. glutei",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f261",
+      "subject": "m-gluteus-maximus",
+      "relatie": "functie",
+      "object": "gecontroleerd vooroverbuigen en weer rechtkomen (gefixeerd been)",
+      "bron": "H5 › Mm. glutei",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f262",
+      "subject": "m-psoas-major",
+      "relatie": "deel_van",
+      "object": "m-iliopsoas",
+      "bron": "H5 › M. iliopsoas",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f263",
+      "subject": "m-iliacus",
+      "relatie": "deel_van",
+      "object": "m-iliopsoas",
+      "bron": "H5 › M. iliopsoas",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f264",
+      "subject": "m-psoas-major",
+      "relatie": "origo",
+      "object": "ventrale zijde van T12–L5 (vooral de disci intervertebrales)",
+      "bron": "H5 › M. iliopsoas",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f265",
+      "subject": "m-iliacus",
+      "relatie": "origo",
+      "object": "bd-fossa-iliaca",
+      "bron": "H5 › M. iliopsoas",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f266",
+      "subject": "m-iliopsoas",
+      "relatie": "origo",
+      "object": "ventrale zijde van T12–L5 (m. psoas major)",
+      "bron": "H5 › M. iliopsoas",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f267",
+      "subject": "m-iliopsoas",
+      "relatie": "origo",
+      "object": "bd-fossa-iliaca",
+      "bron": "H5 › M. iliopsoas",
+      "letOp": "m. iliacus",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f268",
+      "subject": "m-iliopsoas",
+      "relatie": "insertie",
+      "object": "bd-trochanter-minor-femoris",
+      "bron": "H5 › M. iliopsoas",
+      "letOp": "loopt onder het ligamentum inguinale door",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f269",
+      "subject": "m-psoas-major",
+      "relatie": "insertie",
+      "object": "bd-trochanter-minor-femoris",
+      "bron": "H5 › M. iliopsoas",
+      "letOp": "loopt onder het ligamentum inguinale door",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f270",
+      "subject": "m-iliacus",
+      "relatie": "insertie",
+      "object": "bd-trochanter-minor-femoris",
+      "bron": "H5 › M. iliopsoas",
+      "letOp": "loopt onder het ligamentum inguinale door",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f271",
+      "subject": "m-iliopsoas",
+      "relatie": "functie",
+      "object": "belangrijkste flexor van de heup",
+      "bron": "H5 › M. iliopsoas",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f272",
+      "subject": "m-iliopsoas",
+      "relatie": "functie",
+      "object": "rechtop komen uit lig (lidmaat gefixeerd)",
+      "bron": "H5 › M. iliopsoas",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f273",
+      "subject": "m-adductor-magnus",
+      "relatie": "origo",
+      "object": "bd-ramus-ossis-ischii",
+      "bron": "H5 › Adductoren",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f274",
+      "subject": "m-adductor-magnus",
+      "relatie": "origo",
+      "object": "bd-tuber-ischiadicum",
+      "bron": "H5 › Adductoren",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f275",
+      "subject": "m-adductor-magnus",
+      "relatie": "insertie",
+      "object": "bd-linea-aspera",
+      "bron": "H5 › Adductoren",
+      "letOp": "bovenste deel",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f276",
+      "subject": "m-adductor-magnus",
+      "relatie": "insertie",
+      "object": "bd-tuberculum-adductorium",
+      "bron": "H5 › Adductoren",
+      "letOp": "onderste deel, boven de epicondylus medialis",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f277",
+      "subject": "op-hiatus-adductorius",
+      "relatie": "deel_van",
+      "object": "m-adductor-magnus",
+      "bron": "H5 › Adductoren",
+      "letOp": "tussen de twee insertiedelen",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f278",
+      "subject": "a-femoralis",
+      "relatie": "loopt_door",
+      "object": "op-hiatus-adductorius",
+      "bron": "H5 › Adductoren",
+      "letOp": "naar de knieholte",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f279",
+      "subject": "v-femoralis",
+      "relatie": "loopt_door",
+      "object": "op-hiatus-adductorius",
+      "bron": "H5 › Adductoren",
+      "letOp": "naar de knieholte",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f280",
+      "subject": "m-adductor-longus",
+      "relatie": "origo",
+      "object": "onder het tuberculum pubicum",
+      "bron": "H5 › Adductoren",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f281",
+      "subject": "m-adductor-brevis",
+      "relatie": "origo",
+      "object": "bd-ramus-ossis-pubis",
+      "bron": "H5 › Adductoren",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f282",
+      "subject": "m-adductor-longus",
+      "relatie": "insertie",
+      "object": "bd-linea-aspera",
+      "bron": "H5 › Adductoren",
+      "letOp": "lager dan de brevis, mediaal naast de magnus",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f283",
+      "subject": "m-adductor-brevis",
+      "relatie": "insertie",
+      "object": "bd-linea-aspera",
+      "bron": "H5 › Adductoren",
+      "letOp": "hoger dan de longus, mediaal naast de magnus",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f284",
+      "subject": "m-adductor-magnus",
+      "relatie": "functie",
+      "object": "adductie van de heup",
+      "bron": "H5 › Adductoren",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f285",
+      "subject": "n-obturatorius",
+      "relatie": "innerveert",
+      "object": "m-adductor-magnus",
+      "bron": "H5 › Adductoren",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f286",
+      "subject": "m-adductor-longus",
+      "relatie": "functie",
+      "object": "adductie van de heup",
+      "bron": "H5 › Adductoren",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f287",
+      "subject": "n-obturatorius",
+      "relatie": "innerveert",
+      "object": "m-adductor-longus",
+      "bron": "H5 › Adductoren",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f288",
+      "subject": "m-adductor-brevis",
+      "relatie": "functie",
+      "object": "adductie van de heup",
+      "bron": "H5 › Adductoren",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f289",
+      "subject": "n-obturatorius",
+      "relatie": "innerveert",
+      "object": "m-adductor-brevis",
+      "bron": "H5 › Adductoren",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f290",
+      "subject": "m-rectus-femoris",
+      "relatie": "deel_van",
+      "object": "m-quadriceps-femoris",
+      "bron": "H5 › M. quadriceps femoris",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f291",
+      "subject": "m-vastus-lateralis",
+      "relatie": "deel_van",
+      "object": "m-quadriceps-femoris",
+      "bron": "H5 › M. quadriceps femoris",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f292",
+      "subject": "m-vastus-medialis",
+      "relatie": "deel_van",
+      "object": "m-quadriceps-femoris",
+      "bron": "H5 › M. quadriceps femoris",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f293",
+      "subject": "m-vastus-intermedius",
+      "relatie": "deel_van",
+      "object": "m-quadriceps-femoris",
+      "bron": "H5 › M. quadriceps femoris",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f294",
+      "subject": "m-rectus-femoris",
+      "relatie": "origo",
+      "object": "bd-spina-iliaca-anterior-inferior",
+      "bron": "H5 › M. quadriceps femoris",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f295",
+      "subject": "m-rectus-femoris",
+      "relatie": "origo",
+      "object": "vlak net boven het acetabulum",
+      "bron": "H5 › M. quadriceps femoris",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f296",
+      "subject": "m-vastus-lateralis",
+      "relatie": "origo",
+      "object": "bd-linea-aspera",
+      "bron": "H5 › M. quadriceps femoris",
+      "letOp": "laterale zijde",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f297",
+      "subject": "m-vastus-lateralis",
+      "relatie": "origo",
+      "object": "bd-trochanter-major-femoris",
+      "bron": "H5 › M. quadriceps femoris",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f298",
+      "subject": "m-vastus-medialis",
+      "relatie": "origo",
+      "object": "bd-linea-aspera",
+      "bron": "H5 › M. quadriceps femoris",
+      "letOp": "mediale zijde, tot onder de trochanter minor",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f299",
+      "subject": "m-vastus-intermedius",
+      "relatie": "origo",
+      "object": "voor- en laterale zijde van de femurschacht",
+      "bron": "H5 › M. quadriceps femoris",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f300",
+      "subject": "m-quadriceps-femoris",
+      "relatie": "origo",
+      "object": "bd-spina-iliaca-anterior-inferior",
+      "bron": "H5 › M. quadriceps femoris",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f301",
+      "subject": "m-quadriceps-femoris",
+      "relatie": "origo",
+      "object": "bd-linea-aspera",
+      "bron": "H5 › M. quadriceps femoris",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f302",
+      "subject": "m-quadriceps-femoris",
+      "relatie": "origo",
+      "object": "bd-trochanter-major-femoris",
+      "bron": "H5 › M. quadriceps femoris",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f303",
+      "subject": "m-quadriceps-femoris",
+      "relatie": "origo",
+      "object": "voor- en laterale zijde van de femurschacht",
+      "bron": "H5 › M. quadriceps femoris",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f304",
+      "subject": "m-quadriceps-femoris",
+      "relatie": "insertie",
+      "object": "bot-patella",
+      "bron": "H5 › M. quadriceps femoris",
+      "letOp": "vier koppen in één pees",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f305",
+      "subject": "m-quadriceps-femoris",
+      "relatie": "insertie",
+      "object": "bd-tuberositas-tibiae",
+      "bron": "H5 › M. quadriceps femoris",
+      "letOp": "via het ligamentum patellae",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f306",
+      "subject": "m-quadriceps-femoris",
+      "relatie": "functie",
+      "object": "extensie van de knie",
+      "bron": "H5 › M. quadriceps femoris",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f307",
+      "subject": "m-quadriceps-femoris",
+      "relatie": "functie",
+      "object": "lichaam omhoog brengen bij klimmen, opstaan en springen (met de gluteus maximus)",
+      "bron": "H5 › M. quadriceps femoris",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f308",
+      "subject": "m-quadriceps-femoris",
+      "relatie": "functie",
+      "object": "snelheid controleren bij gaan zitten of bergaf lopen",
+      "bron": "H5 › M. quadriceps femoris",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f309",
+      "subject": "m-rectus-femoris",
+      "relatie": "functie",
+      "object": "flexie van de heup",
+      "bron": "H5 › M. quadriceps femoris",
+      "letOp": "enige kop die over de heup loopt",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f310",
+      "subject": "m-rectus-femoris",
+      "relatie": "functie",
+      "object": "extensie van de knie",
+      "bron": "H5 › M. quadriceps femoris",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f311",
+      "subject": "n-femoralis",
+      "relatie": "innerveert",
+      "object": "m-quadriceps-femoris",
+      "bron": "H5 › M. quadriceps femoris",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f312",
+      "subject": "m-semimembranosus",
+      "relatie": "deel_van",
+      "object": "r-hamstrings",
+      "bron": "H5 › Hamstrings",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f313",
+      "subject": "m-semitendinosus",
+      "relatie": "deel_van",
+      "object": "r-hamstrings",
+      "bron": "H5 › Hamstrings",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f314",
+      "subject": "m-biceps-femoris",
+      "relatie": "deel_van",
+      "object": "r-hamstrings",
+      "bron": "H5 › Hamstrings",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f315",
+      "subject": "m-biceps-femoris-caput-longum",
+      "relatie": "deel_van",
+      "object": "m-biceps-femoris",
+      "bron": "H5 › Hamstrings",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f316",
+      "subject": "m-biceps-femoris-caput-breve",
+      "relatie": "deel_van",
+      "object": "m-biceps-femoris",
+      "bron": "H5 › Hamstrings",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f317",
+      "subject": "m-semimembranosus",
+      "relatie": "origo",
+      "object": "bd-tuber-ischiadicum",
+      "bron": "H5 › Hamstrings",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f318",
+      "subject": "m-semimembranosus",
+      "relatie": "insertie",
+      "object": "bd-condylus-medialis-tibiae",
+      "bron": "H5 › Hamstrings",
+      "letOp": "achterkant",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f319",
+      "subject": "m-semitendinosus",
+      "relatie": "origo",
+      "object": "bd-tuber-ischiadicum",
+      "bron": "H5 › Hamstrings",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f320",
+      "subject": "m-semitendinosus",
+      "relatie": "insertie",
+      "object": "mediale zijde van de bovenste tibia",
+      "bron": "H5 › Hamstrings",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f321",
+      "subject": "m-biceps-femoris",
+      "relatie": "origo",
+      "object": "bd-tuber-ischiadicum",
+      "bron": "H5 › Hamstrings",
+      "letOp": "caput longum",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f322",
+      "subject": "m-biceps-femoris",
+      "relatie": "origo",
+      "object": "bd-linea-aspera",
+      "bron": "H5 › Hamstrings",
+      "letOp": "caput breve: dorsolaterale femurschacht",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f323",
+      "subject": "m-biceps-femoris-caput-longum",
+      "relatie": "origo",
+      "object": "bd-tuber-ischiadicum",
+      "bron": "H5 › Hamstrings",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f324",
+      "subject": "m-biceps-femoris-caput-breve",
+      "relatie": "origo",
+      "object": "bd-linea-aspera",
+      "bron": "H5 › Hamstrings",
+      "letOp": "dorsolaterale femurschacht",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f325",
+      "subject": "m-biceps-femoris",
+      "relatie": "insertie",
+      "object": "bd-caput-fibulae",
+      "bron": "H5 › Hamstrings",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f326",
+      "subject": "m-semimembranosus",
+      "relatie": "functie",
+      "object": "flexie van de knie",
+      "bron": "H5 › Hamstrings",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f327",
+      "subject": "m-semimembranosus",
+      "relatie": "functie",
+      "object": "extensie van de heup",
+      "bron": "H5 › Hamstrings",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f328",
+      "subject": "n-ischiadicus",
+      "relatie": "innerveert",
+      "object": "m-semimembranosus",
+      "bron": "H5 › Hamstrings",
+      "letOp": "n. tibialis-deel",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f329",
+      "subject": "m-semitendinosus",
+      "relatie": "functie",
+      "object": "flexie van de knie",
+      "bron": "H5 › Hamstrings",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f330",
+      "subject": "m-semitendinosus",
+      "relatie": "functie",
+      "object": "extensie van de heup",
+      "bron": "H5 › Hamstrings",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f331",
+      "subject": "n-ischiadicus",
+      "relatie": "innerveert",
+      "object": "m-semitendinosus",
+      "bron": "H5 › Hamstrings",
+      "letOp": "n. tibialis-deel",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f332",
+      "subject": "m-biceps-femoris",
+      "relatie": "functie",
+      "object": "flexie van de knie",
+      "bron": "H5 › Hamstrings",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f333",
+      "subject": "m-biceps-femoris",
+      "relatie": "functie",
+      "object": "extensie van de heup",
+      "bron": "H5 › Hamstrings",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f334",
+      "subject": "n-ischiadicus",
+      "relatie": "innerveert",
+      "object": "m-biceps-femoris",
+      "bron": "H5 › Hamstrings",
+      "letOp": "n. tibialis-deel",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f335",
+      "subject": "m-semitendinosus",
+      "relatie": "functie",
+      "object": "mediale rotatie van het onderbeen (bij gebogen knie)",
+      "bron": "H5 › Hamstrings",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f336",
+      "subject": "m-semimembranosus",
+      "relatie": "functie",
+      "object": "mediale rotatie van het onderbeen (bij gebogen knie)",
+      "bron": "H5 › Hamstrings",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f337",
+      "subject": "m-biceps-femoris",
+      "relatie": "functie",
+      "object": "laterale rotatie van het onderbeen (bij gebogen knie)",
+      "bron": "H5 › Hamstrings",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f338",
+      "subject": "m-tibialis-anterior",
+      "relatie": "origo",
+      "object": "laterale zijde van de tibia",
+      "bron": "H5 › Spieren van het onderbeen",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f339",
+      "subject": "m-tibialis-anterior",
+      "relatie": "origo",
+      "object": "membrana interossea",
+      "bron": "H5 › Spieren van het onderbeen",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f340",
+      "subject": "m-tibialis-anterior",
+      "relatie": "insertie",
+      "object": "bot-os-cuneiforme-mediale",
+      "bron": "H5 › Spieren van het onderbeen",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f341",
+      "subject": "m-tibialis-anterior",
+      "relatie": "insertie",
+      "object": "bot-metatarsale-i",
+      "bron": "H5 › Spieren van het onderbeen",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f342",
+      "subject": "m-tibialis-anterior",
+      "relatie": "functie",
+      "object": "dorsiflexie van de enkel",
+      "bron": "H5 › Spieren van het onderbeen",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f343",
+      "subject": "m-tibialis-anterior",
+      "relatie": "functie",
+      "object": "inversie",
+      "bron": "H5 › Spieren van het onderbeen",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f344",
+      "subject": "m-extensor-hallucis-longus",
+      "relatie": "origo",
+      "object": "mediaal vlak van de fibula",
+      "bron": "H5 › Spieren van het onderbeen",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f345",
+      "subject": "m-extensor-hallucis-longus",
+      "relatie": "origo",
+      "object": "membrana interossea",
+      "bron": "H5 › Spieren van het onderbeen",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f346",
+      "subject": "m-extensor-hallucis-longus",
+      "relatie": "insertie",
+      "object": "dorsaal op de grote teen",
+      "bron": "H5 › Spieren van het onderbeen",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f347",
+      "subject": "m-extensor-hallucis-longus",
+      "relatie": "insertie",
+      "object": "bot-metatarsale-i",
+      "bron": "H5 › Spieren van het onderbeen",
+      "teControleren": true,
+      "twijfel": "cursus/dia: metatarsale I; standaard (atlas): distale falanx van de grote teen"
+    },
+    {
+      "id": "H5-f348",
+      "subject": "m-extensor-hallucis-longus",
+      "relatie": "functie",
+      "object": "extensie van de grote teen",
+      "bron": "H5 › Spieren van het onderbeen",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f349",
+      "subject": "m-extensor-hallucis-longus",
+      "relatie": "functie",
+      "object": "dorsiflexie",
+      "bron": "H5 › Spieren van het onderbeen",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f350",
+      "subject": "m-extensor-digitorum-longus",
+      "relatie": "origo",
+      "object": "bot-fibula",
+      "bron": "H5 › Spieren van het onderbeen",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f351",
+      "subject": "m-extensor-digitorum-longus",
+      "relatie": "origo",
+      "object": "bot-tibia",
+      "bron": "H5 › Spieren van het onderbeen",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f352",
+      "subject": "m-extensor-digitorum-longus",
+      "relatie": "insertie",
+      "object": "middelste en distale falangen van teen 2–5",
+      "bron": "H5 › Spieren van het onderbeen",
+      "letOp": "splitst bij de enkel in 4 pezen onder het retinaculum extensorum",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f353",
+      "subject": "m-extensor-digitorum-longus",
+      "relatie": "functie",
+      "object": "extensie van de tenen 2–5",
+      "bron": "H5 › Spieren van het onderbeen",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f354",
+      "subject": "m-extensor-digitorum-longus",
+      "relatie": "functie",
+      "object": "dorsiflexie",
+      "bron": "H5 › Spieren van het onderbeen",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f355",
+      "subject": "m-gastrocnemius",
+      "relatie": "origo",
+      "object": "bd-condylus-medialis-femoris",
+      "bron": "H5 › Spieren van het onderbeen",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f356",
+      "subject": "m-gastrocnemius",
+      "relatie": "origo",
+      "object": "bd-condylus-lateralis-femoris",
+      "bron": "H5 › Spieren van het onderbeen",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f357",
+      "subject": "m-gastrocnemius",
+      "relatie": "insertie",
+      "object": "bot-calcaneus",
+      "bron": "H5 › Spieren van het onderbeen",
+      "letOp": "via de achillespees",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f358",
+      "subject": "m-gastrocnemius",
+      "relatie": "functie",
+      "object": "plantairflexie (op de tenen staan, afzetten bij stappen, lopen, springen)",
+      "bron": "H5 › Spieren van het onderbeen",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f359",
+      "subject": "m-gastrocnemius",
+      "relatie": "functie",
+      "object": "flexie van de knie",
+      "bron": "H5 › Spieren van het onderbeen",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f360",
+      "subject": "m-soleus",
+      "relatie": "origo",
+      "object": "achterkant van de proximale tibia en fibula",
+      "bron": "H5 › Spieren van het onderbeen",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f361",
+      "subject": "m-soleus",
+      "relatie": "insertie",
+      "object": "bot-calcaneus",
+      "bron": "H5 › Spieren van het onderbeen",
+      "letOp": "samen met de gastrocnemius via de achillespees",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f362",
+      "subject": "m-soleus",
+      "relatie": "functie",
+      "object": "plantairflexie",
+      "bron": "H5 › Spieren van het onderbeen",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f363",
+      "subject": "m-gastrocnemius",
+      "relatie": "deel_van",
+      "object": "m-triceps-surae",
+      "bron": "H5 › Spieren van het onderbeen",
+      "teControleren": true,
+      "twijfel": "m. triceps surae staat als (aanvulling) in de samenvatting"
+    },
+    {
+      "id": "H5-f364",
+      "subject": "m-soleus",
+      "relatie": "deel_van",
+      "object": "m-triceps-surae",
+      "bron": "H5 › Spieren van het onderbeen",
+      "teControleren": true,
+      "twijfel": "m. triceps surae staat als (aanvulling) in de samenvatting"
+    },
+    {
+      "id": "H5-f365",
+      "subject": "m-tibialis-posterior",
+      "relatie": "origo",
+      "object": "achterkant van tibia, fibula en membrana interossea",
+      "bron": "H5 › Spieren van het onderbeen",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f366",
+      "subject": "m-tibialis-posterior",
+      "relatie": "insertie",
+      "object": "bot-os-naviculare",
+      "bron": "H5 › Spieren van het onderbeen",
+      "letOp": "loopt achter de malleolus medialis",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f367",
+      "subject": "m-tibialis-posterior",
+      "relatie": "insertie",
+      "object": "ossa cuneiformia",
+      "bron": "H5 › Spieren van het onderbeen",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f368",
+      "subject": "m-tibialis-posterior",
+      "relatie": "insertie",
+      "object": "plantaire zijde van de metatarsalia 2–4",
+      "bron": "H5 › Spieren van het onderbeen",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f369",
+      "subject": "m-tibialis-posterior",
+      "relatie": "functie",
+      "object": "inversie van de voet",
+      "bron": "H5 › Spieren van het onderbeen",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f370",
+      "subject": "m-tibialis-posterior",
+      "relatie": "functie",
+      "object": "plantairflexie",
+      "bron": "H5 › Spieren van het onderbeen",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f371",
+      "subject": "m-flexor-hallucis-longus",
+      "relatie": "origo",
+      "object": "achterkant van de fibulaschacht",
+      "bron": "H5 › Spieren van het onderbeen",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f372",
+      "subject": "m-flexor-hallucis-longus",
+      "relatie": "insertie",
+      "object": "distale falanx van de grote teen",
+      "bron": "H5 › Spieren van het onderbeen",
+      "letOp": "loopt achter de malleolus medialis",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f373",
+      "subject": "m-flexor-hallucis-longus",
+      "relatie": "functie",
+      "object": "flexie van de grote teen",
+      "bron": "H5 › Spieren van het onderbeen",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f374",
+      "subject": "m-flexor-digitorum-longus",
+      "relatie": "origo",
+      "object": "achterkant van de tibiaschacht (mediaal van de flexor hallucis longus)",
+      "bron": "H5 › Spieren van het onderbeen",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f375",
+      "subject": "m-flexor-digitorum-longus",
+      "relatie": "insertie",
+      "object": "distale falanx van teen 2–5",
+      "bron": "H5 › Spieren van het onderbeen",
+      "letOp": "kruist over de pees van de flexor hallucis longus",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f376",
+      "subject": "m-flexor-digitorum-longus",
+      "relatie": "functie",
+      "object": "flexie van de tenen 2–5",
+      "bron": "H5 › Spieren van het onderbeen",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H5-f377",
+      "subject": "n-fibularis-profundus",
+      "relatie": "innerveert",
+      "object": "m-tibialis-anterior",
+      "bron": "H5 › Spieren van het onderbeen",
+      "letOp": "ventrale groep",
+      "teControleren": true,
+      "twijfel": "innervatie van het onderbeen staat als (aanvulling) in de samenvatting"
+    },
+    {
+      "id": "H5-f378",
+      "subject": "n-fibularis-profundus",
+      "relatie": "innerveert",
+      "object": "m-extensor-hallucis-longus",
+      "bron": "H5 › Spieren van het onderbeen",
+      "letOp": "ventrale groep",
+      "teControleren": true,
+      "twijfel": "innervatie van het onderbeen staat als (aanvulling) in de samenvatting"
+    },
+    {
+      "id": "H5-f379",
+      "subject": "n-fibularis-profundus",
+      "relatie": "innerveert",
+      "object": "m-extensor-digitorum-longus",
+      "bron": "H5 › Spieren van het onderbeen",
+      "letOp": "ventrale groep",
+      "teControleren": true,
+      "twijfel": "innervatie van het onderbeen staat als (aanvulling) in de samenvatting"
+    },
+    {
+      "id": "H5-f380",
+      "subject": "n-tibialis",
+      "relatie": "innerveert",
+      "object": "m-gastrocnemius",
+      "bron": "H5 › Spieren van het onderbeen",
+      "letOp": "dorsale groep",
+      "teControleren": true,
+      "twijfel": "innervatie van het onderbeen staat als (aanvulling) in de samenvatting"
+    },
+    {
+      "id": "H5-f381",
+      "subject": "n-tibialis",
+      "relatie": "innerveert",
+      "object": "m-soleus",
+      "bron": "H5 › Spieren van het onderbeen",
+      "letOp": "dorsale groep",
+      "teControleren": true,
+      "twijfel": "innervatie van het onderbeen staat als (aanvulling) in de samenvatting"
+    },
+    {
+      "id": "H5-f382",
+      "subject": "n-tibialis",
+      "relatie": "innerveert",
+      "object": "m-tibialis-posterior",
+      "bron": "H5 › Spieren van het onderbeen",
+      "letOp": "dorsale groep",
+      "teControleren": true,
+      "twijfel": "innervatie van het onderbeen staat als (aanvulling) in de samenvatting"
+    },
+    {
+      "id": "H5-f383",
+      "subject": "n-tibialis",
+      "relatie": "innerveert",
+      "object": "m-flexor-hallucis-longus",
+      "bron": "H5 › Spieren van het onderbeen",
+      "letOp": "dorsale groep",
+      "teControleren": true,
+      "twijfel": "innervatie van het onderbeen staat als (aanvulling) in de samenvatting"
+    },
+    {
+      "id": "H5-f384",
+      "subject": "n-tibialis",
+      "relatie": "innerveert",
+      "object": "m-flexor-digitorum-longus",
+      "bron": "H5 › Spieren van het onderbeen",
+      "letOp": "dorsale groep",
+      "teControleren": true,
+      "twijfel": "innervatie van het onderbeen staat als (aanvulling) in de samenvatting"
+    }
+  ],
+  "verwarringen": [
+    {
+      "a": "m-teres-major",
+      "b": "m-teres-minor",
+      "uitleg": "Teres major: van de angulus inferior naar de crista tuberculi minoris, adductie en mediale rotatie (n. subscapularis inf.). Teres minor: deel van de rotatorenmanchet, naar de achterkant van het tuberculum majus, laterale rotatie (n. axillaris).",
+      "bron": "H5 › Spieren van de schoudergordel"
+    },
+    {
+      "a": "m-supraspinatus",
+      "b": "m-infraspinatus",
+      "uitleg": "Supraspinatus (fossa supraspinata) start de abductie; infraspinatus (fossa infraspinata) geeft laterale rotatie. Beide op het tuberculum majus en door de n. suprascapularis.",
+      "bron": "H5 › Spieren van de schoudergordel"
+    },
+    {
+      "a": "m-intercostales-externi",
+      "b": "m-intercostales-interni",
+      "uitleg": "Externi: naar caudaal-ventraal (handen in de jaszakken), inspiratie. Interni: loodrecht daarop, (geforceerde) expiratie. De cursus laat de interni 'enigszins' inspireren: volg de dia's.",
+      "bron": "H5 › Mm. intercostales"
+    },
+    {
+      "a": "m-obliquus-externus-abdominis",
+      "b": "m-obliquus-internus-abdominis",
+      "uitleg": "Externus: buitenste laag, vezels naar ventraal en caudaal, onderrand = ligamentum inguinale. Internus: eronder, vezels loodrecht daarop, ontspringt o.a. op het ligamentum inguinale; m. cremaster is een uitloper.",
+      "bron": "H5 › Spieren van de abdominale wand"
+    },
+    {
+      "a": "m-brachioradialis",
+      "b": "m-brachialis",
+      "uitleg": "Beide buigen de elleboog ongeacht pro-/supinatie, maar de brachioradialis krijgt de n. radialis (strikvraag), de brachialis de n. musculocutaneus.",
+      "bron": "H5 › Spieren van de bovenarm"
+    },
+    {
+      "a": "m-extensor-carpi-radialis-longus",
+      "b": "m-extensor-carpi-radialis-brevis",
+      "uitleg": "Longus: van de supracondylaire kam naar metacarpale II, extensie en radiale abductie. Brevis: van de epicondylus lateralis naar metacarpale III, alleen extensie.",
+      "bron": "H5 › Spieren van de voorarm"
+    },
+    {
+      "a": "m-flexor-digitorum-superficialis",
+      "b": "m-flexor-digitorum-profundus",
+      "uitleg": "Superficialis splitst en hecht op de middelste falanx (n. medianus); profundus gaat door de splitsing naar de distale falanx (n. medianus en n. ulnaris).",
+      "bron": "H5 › Spieren van de voorarm"
+    },
+    {
+      "a": "bd-epicondylus-medialis-humeri",
+      "b": "bd-epicondylus-lateralis-humeri",
+      "uitleg": "Mediaal = Maakt een vuist: oorsprong van de flexoren. Lateraal = Laat los: oorsprong van de extensoren.",
+      "bron": "H5 › Spieren van de voorarm"
+    },
+    {
+      "a": "m-gluteus-medius",
+      "b": "m-gluteus-maximus",
+      "uitleg": "Medius (met minimus): abductie en het bekken stabiliseren bij stappen, insertie op de trochanter major. Maximus: krachtige extensor van de heup, insertie op de tuberositas glutea.",
+      "bron": "H5 › Mm. glutei"
+    },
+    {
+      "a": "bd-trochanter-major-femoris",
+      "b": "bd-trochanter-minor-femoris",
+      "uitleg": "Op de trochanter major hechten piriformis, quadratus femoris, gluteus minimus en medius; op de trochanter minor de m. iliopsoas.",
+      "bron": "H5 › Spieren van de heup"
+    },
+    {
+      "a": "m-biceps-femoris",
+      "b": "m-semitendinosus",
+      "uitleg": "Biceps femoris naar de buitenkant (caput fibulae), laterale rotatie; de semi's naar de binnenkant (tibia), mediale rotatie.",
+      "bron": "H5 › Hamstrings"
+    },
+    {
+      "a": "m-semitendinosus",
+      "b": "m-semimembranosus",
+      "uitleg": "Semitendinosus = half pees (lange, koordvormige pees, mediale zijde bovenste tibia); semimembranosus = half vlies (brede vliezige pees, mediale condylus van de tibia).",
+      "bron": "H5 › Hamstrings"
+    },
+    {
+      "a": "m-gastrocnemius",
+      "b": "m-soleus",
+      "uitleg": "Gastrocnemius ontspringt op de femurcondylen en flecteert ook de knie; soleus ligt eronder, ontspringt op tibia en fibula en geeft alleen plantairflexie. Beide via de achillespees op de calcaneus.",
+      "bron": "H5 › Spieren van het onderbeen"
+    },
+    {
+      "a": "m-flexor-hallucis-longus",
+      "b": "m-flexor-digitorum-longus",
+      "uitleg": "Flexor hallucis longus: van de fibula naar de grote teen; flexor digitorum longus: van de tibia naar teen 2–5 en kruist over de pees van de hallucis.",
+      "bron": "H5 › Spieren van het onderbeen"
+    }
+  ],
+  "routes": [
+    {
+      "id": "route-lagen-intercostales",
+      "titel": "Lagen van de intercostale spieren (oppervlakkig → diep)",
+      "stappen": [
+        "mm. intercostales externi",
+        "mm. intercostales interni",
+        "mm. intercostales intimi"
+      ],
+      "bron": "H5 › Mm. intercostales"
+    },
+    {
+      "id": "route-lagen-platte-buikspieren",
+      "titel": "Platte buikspieren (oppervlakkig → diep)",
+      "stappen": [
+        "m. obliquus externus abdominis",
+        "m. obliquus internus abdominis",
+        "m. transversus abdominis"
+      ],
+      "bron": "H5 › Spieren van de abdominale wand"
+    },
+    {
+      "id": "route-lagen-glutei",
+      "titel": "Bilspieren (diep → oppervlakkig)",
+      "stappen": [
+        "m. gluteus minimus (diepste)",
+        "m. gluteus medius",
+        "m. gluteus maximus (oppervlakkigst)"
+      ],
+      "bron": "H5 › Mm. glutei"
+    },
+    {
+      "id": "route-iliopsoas",
+      "titel": "Verloop van de m. iliopsoas",
+      "stappen": [
+        "origo: T12–L5 (psoas) en fossa iliaca (iliacus)",
+        "naar caudaal en lateraal",
+        "over de ramus superior ossis pubis",
+        "onder het ligamentum inguinale door",
+        "insertie op de trochanter minor"
+      ],
+      "bron": "H5 › M. iliopsoas"
+    },
+    {
+      "id": "route-strekapparaat-knie",
+      "titel": "Van quadriceps tot tibia",
+      "stappen": [
+        "vier koppen van de m. quadriceps femoris",
+        "één pees op de patella",
+        "ligamentum patellae",
+        "tuberositas tibiae"
+      ],
+      "bron": "H5 › M. quadriceps femoris"
+    },
+    {
+      "id": "route-achter-malleolus-medialis",
+      "titel": "Achter de malleolus medialis (van voor naar achter)",
+      "stappen": [
+        "m. tibialis posterior",
+        "m. flexor digitorum longus",
+        "a. tibialis posterior",
+        "n. tibialis",
+        "m. flexor hallucis longus"
+      ],
+      "bron": "H5 › Spieren van het onderbeen"
+    }
+  ],
+  "stellingen": [
+    {
+      "id": "H5-s01",
+      "stelling": "De mm. intercostales interni helpen vooral bij de inspiratie.",
+      "waar": false,
+      "uitleg": "Volgens de dia's: externi = inspiratie, interni = (geforceerde) expiratie. De cursus zegt dat de interni 'enigszins' bij de inspiratie helpen; volg de dia's.",
+      "bron": "H5 › Mm. intercostales",
+      "callout": "letop"
+    },
+    {
+      "id": "H5-s02",
+      "stelling": "De mm. intercostales externi trekken de ribben naar craniaal en ventraal en dienen voor de inspiratie.",
+      "waar": true,
+      "uitleg": "Externi = inspiratie, interni = expiratie (dia's).",
+      "bron": "H5 › Mm. intercostales",
+      "callout": "letop"
+    },
+    {
+      "id": "H5-s03",
+      "stelling": "De m. obliquus internus abdominis heeft vezels die evenwijdig lopen aan die van de m. obliquus externus.",
+      "waar": false,
+      "uitleg": "Drie lagen zoals multiplex: externus schuin naar beneden-voor, internus loodrecht daarop, transversus horizontaal.",
+      "bron": "H5 › Spieren van de abdominale wand",
+      "callout": "ezelsbruggetje"
+    },
+    {
+      "id": "H5-s04",
+      "stelling": "De m. transversus abdominis heeft een horizontaal verloop.",
+      "waar": true,
+      "uitleg": "Externus schuin naar beneden-voor, internus loodrecht daarop, transversus horizontaal (als een korset).",
+      "bron": "H5 › Spieren van de abdominale wand",
+      "callout": "ezelsbruggetje"
+    },
+    {
+      "id": "H5-s05",
+      "stelling": "De m. teres major geeft abductie van de arm.",
+      "waar": false,
+      "uitleg": "De cursus schrijft 'abductie', maar dat is fout: hij trekt de humerus naar de onderhoek van de scapula en geeft adductie en mediale rotatie.",
+      "bron": "H5 › Spieren van de schoudergordel",
+      "callout": "cursusfout"
+    },
+    {
+      "id": "H5-s06",
+      "stelling": "De m. teres major geeft adductie en mediale rotatie van de arm.",
+      "waar": true,
+      "uitleg": "Volgens de dia's (en de logica) adductie en mediale rotatie; 'abductie' in de cursus is fout.",
+      "bron": "H5 › Spieren van de schoudergordel",
+      "callout": "letop"
+    },
+    {
+      "id": "H5-s07",
+      "stelling": "De m. teres major vormt samen met de m. latissimus dorsi de achterste okselplooi.",
+      "waar": true,
+      "uitleg": "Vermeld in de Let op bij de teres major.",
+      "bron": "H5 › Spieren van de schoudergordel",
+      "callout": "letop"
+    },
+    {
+      "id": "H5-s08",
+      "stelling": "Het achterste deel van de m. deltoideus geeft flexie van de schouder.",
+      "waar": false,
+      "uitleg": "Elk deel werkt zoals het ligt: voorste deel flexie, middelste abductie, achterste extensie (en exorotatie).",
+      "bron": "H5 › Spieren van de schoudergordel",
+      "callout": "ezelsbruggetje"
+    },
+    {
+      "id": "H5-s09",
+      "stelling": "Na de eerste ±15° (supraspinatus) neemt de m. deltoideus de abductie over.",
+      "waar": true,
+      "uitleg": "De supraspinatus initieert de abductie; het middelste deel van de deltoideus neemt over.",
+      "bron": "H5 › Spieren van de schoudergordel",
+      "callout": "ezelsbruggetje"
+    },
+    {
+      "id": "H5-s10",
+      "stelling": "De m. biceps brachii heeft als enige functie flexie van de elleboog.",
+      "waar": false,
+      "uitleg": "Fout (oud examen): hij is ook een krachtige supinator en, via de lange kop, flexor van de schouder.",
+      "bron": "H5 › Spieren van de bovenarm",
+      "callout": "letop"
+    },
+    {
+      "id": "H5-s11",
+      "stelling": "De m. biceps brachii is een krachtige supinator van de onderarm.",
+      "waar": true,
+      "uitleg": "Naast flexie van de elleboog: krachtige supinatie en flexie van de schouder (caput longum).",
+      "bron": "H5 › Spieren van de bovenarm",
+      "callout": "letop"
+    },
+    {
+      "id": "H5-s12",
+      "stelling": "De m. brachioradialis wordt geïnnerveerd door de n. musculocutaneus, net als de andere elleboogflexoren.",
+      "waar": false,
+      "uitleg": "Hij ligt vooraan en buigt de elleboog, maar krijgt de n. radialis, de zenuw van de extensoren.",
+      "bron": "H5 › Spieren van de bovenarm",
+      "callout": "letop"
+    },
+    {
+      "id": "H5-s13",
+      "stelling": "De m. brachioradialis buigt de elleboog en wordt geïnnerveerd door de n. radialis.",
+      "waar": true,
+      "uitleg": "Klassieke strikvraag: flexor, maar n. radialis.",
+      "bron": "H5 › Spieren van de bovenarm",
+      "callout": "letop"
+    },
+    {
+      "id": "H5-s14",
+      "stelling": "De extensoren van de onderarm ontspringen vooral op de epicondylus medialis.",
+      "waar": false,
+      "uitleg": "Mediaal = Maakt een vuist (flexoren); Lateraal = Laat los (extensoren).",
+      "bron": "H5 › Spieren van de voorarm",
+      "callout": "ezelsbruggetje"
+    },
+    {
+      "id": "H5-s15",
+      "stelling": "De flexoren van de onderarm ontspringen vooral op de epicondylus medialis.",
+      "waar": true,
+      "uitleg": "Mediaal = Maakt een vuist (flexoren).",
+      "bron": "H5 › Spieren van de voorarm",
+      "callout": "ezelsbruggetje"
+    },
+    {
+      "id": "H5-s16",
+      "stelling": "De m. flexor digitorum superficialis hecht op de distale falanx van vinger 2–5.",
+      "waar": false,
+      "uitleg": "Superficialis = Splits: hecht op de middelste falanx; de profundus gaat door de splitsing naar de distale falanx.",
+      "bron": "H5 › Spieren van de voorarm",
+      "callout": "ezelsbruggetje"
+    },
+    {
+      "id": "H5-s17",
+      "stelling": "De pees van de m. flexor digitorum profundus loopt door de gespleten pees van de superficialis naar de distale falanx.",
+      "waar": true,
+      "uitleg": "'De diepe gaat het verst.'",
+      "bron": "H5 › Spieren van de voorarm",
+      "callout": "ezelsbruggetje"
+    },
+    {
+      "id": "H5-s18",
+      "stelling": "De m. biceps femoris hecht aan de mediale zijde van de tibia.",
+      "waar": false,
+      "uitleg": "De biceps gaat naar de buitenkant (caput fibulae); de twee semi's naar de binnenkant (tibia).",
+      "bron": "H5 › Hamstrings",
+      "callout": "ezelsbruggetje"
+    },
+    {
+      "id": "H5-s19",
+      "stelling": "De m. semitendinosus heeft een lange, koordvormige pees ('half pees').",
+      "waar": true,
+      "uitleg": "Semitendinosus = half pees, semimembranosus = half vlies.",
+      "bron": "H5 › Hamstrings",
+      "callout": "ezelsbruggetje"
+    },
+    {
+      "id": "H5-s20",
+      "stelling": "Achter de malleolus medialis ligt de m. flexor hallucis longus het meest naar voor.",
+      "waar": false,
+      "uitleg": "Van voor naar achter: Tibialis posterior, flexor Digitorum longus, A. en N. tibialis, flexor Hallucis longus (Tom, Dick And Nervous Harry).",
+      "bron": "H5 › Spieren van het onderbeen",
+      "callout": "ezelsbruggetje"
+    },
+    {
+      "id": "H5-s21",
+      "stelling": "Achter de malleolus medialis ligt de pees van de m. tibialis posterior het meest naar voor.",
+      "waar": true,
+      "uitleg": "Tom, Dick And Nervous Harry: tibialis posterior eerst.",
+      "bron": "H5 › Spieren van het onderbeen",
+      "callout": "ezelsbruggetje"
+    }
+  ]
+}

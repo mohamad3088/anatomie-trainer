@@ -11,6 +11,8 @@ import biostat from "../vakken/biostatistiek/inhoud/samenvatting.json";
 import epidemiologie from "../vakken/epidemiologie/inhoud/samenvatting.json";
 import zorgtraject from "../vakken/zorgtraject/inhoud/samenvatting.json";
 import spijs from "../vakken/spijs/inhoud/samenvatting.json";
+import thkBiostat from "../vakken/thk-biostatistiek/inhoud/samenvatting.json";
+import thk from "../vakken/ontleedkunde-thk/inhoud/samenvatting.json";
 import morfologie from "../vakken/morfologie/inhoud/samenvatting.json";
 
 type Blok = { t: string; tekst?: string; items?: string[]; rijen?: string[][]; bijschrift?: string };
@@ -29,7 +31,9 @@ export const BRONNEN: { vak: string; naam: string; basis: string; data: Ruw }[] 
   { vak: "epidemiologie", naam: "Epidemiologie", basis: "/epi", data: epidemiologie as unknown as Ruw },
   { vak: "zorgtraject", naam: "Heelkundig zorgtraject", basis: "/zorg", data: zorgtraject as unknown as Ruw },
   { vak: "spijs", naam: "ZL spijsvertering", basis: "/spijs", data: spijs as unknown as Ruw },
-  // Z1 (grote lijn) staat in een apart veld en wordt hier niet doorzocht, zoals bij de andere vakken
+  // tandheelkunde
+  { vak: "thk-biostatistiek", naam: "Biostatistiek (tandheelkunde)", basis: "/thk/biostat", data: thkBiostat as unknown as Ruw },
+  { vak: "ontleedkunde-thk", naam: "Ontleedkunde (THK)", basis: "/thk-ontleed", data: thk as unknown as Ruw },
   { vak: "morfologie", naam: "Morfologie der tanden", basis: "/morf", data: morfologie as unknown as Ruw },
 ];
 

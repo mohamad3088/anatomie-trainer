@@ -1,5 +1,5 @@
 // "Mijn vakken": het startscherm. Per vak wat er vandaag te doen is en hoever je staat.
-import { useEffect, useMemo, useState, type ReactNode } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { Link, useSearchParams } from "react-router-dom";
 import { useApp } from "../state";
 import { useKaarten, vandaagStart } from "../lib/hooks";
@@ -7,7 +7,8 @@ import { planSessie } from "../lib/sessie";
 import { berekenPlanning } from "../lib/planning";
 import type { Vak } from "../lib/vakken";
 import { BUITEN_EXAMEN, kaartId, laadAnki, useBoek } from "../vakken/anatomie/anki";
-import { VAKKEN, groepeerVakken, type VakInfo } from "../vakken/register";
+import { OPLEIDINGEN, VAKKEN, gevolgdeVakken, groepeer, keuzeGemaakt, opleidingVan, zetKeuze, type Opleiding, type VakInfo } from "../vakken/register";
+import { OpleidingSchakelaar, useOpleiding } from "../components/Opleiding";
 import Icoon, { type IcoonNaam } from "../components/Icoon";
 import { BIO_SPECS } from "../vakken/biochemie/kaarten";
 import { planBio, useBioInstellingen, useLeesStatus } from "../vakken/biochemie/opslag";
@@ -24,14 +25,16 @@ import { useBiostatInstellingen } from "../vakken/biostatistiek/opslag";
 import { db } from "../lib/db";
 import { useEpiInstellingen } from "../vakken/epidemiologie/opslag";
 import { useSpijsInstellingen } from "../vakken/spijs/opslag";
+import { useThkInstellingen } from "../vakken/ontleedkunde-thk/opslag";
 import { binnenSelectie as ademSelectie, planAdem, useAdemInstellingen } from "../vakken/adem/opslag";
 import { ONCO_SPECS } from "../vakken/oncologie/kaarten";
 import { binnenSelectie as oncoSelectie, planOnco, useOncoInstellingen, leesOudVak } from "../vakken/oncologie/opslag";
 import { HISTO_SPECS } from "../vakken/histologie/kaarten";
 import { planHisto, useHistoInstellingen } from "../vakken/histologie/opslag";
 
-/** null zolang er nog geladen wordt; dagen is null voor een vak zonder examenplanning */
-type Stand = { vandaag: number; gestart: number; totaal: number; dagen: number | null } | null;
+/** null zolang er nog geladen wordt; dagen is null voor een vak zonder examenplanning.
+ * `eenheid` vervangt "gestart" (bv. "secties gelezen"); `zonderSessie` = het vak heeft nog geen dagelijkse sessie. */
+type Stand = { vandaag: number; gestart: number; totaal: number; dagen: number | null; eenheid?: string; zonderSessie?: boolean } | null;
 
 function stand(vandaag: number, ids: string[], gestarteIds: string[], examendatum: string, startdatum: string): Stand {
   const alle = new Set(ids);
@@ -190,13 +193,23 @@ function useSpijs(): Stand {
   }, [klaar, instKlaar, kaarten, inst, data]);
 }
 
-/** Morfologie der tanden: de stand wordt lui geladen (inhoud en kaarten blijven uit de hoofdbundel). */
-function useMorf(): Stand {
-  const [data, setData] = useState<Stand>(null);
+/** Ontleedkunde THK: FSRS per kaart; de kaarten (databank + generator) worden lui geladen. */
+function useThk(): Stand {
+  const { kaarten, klaar } = useKaarten(0, "ontleedkunde-thk");
+  const [inst, , instKlaar] = useThkInstellingen();
+  const [data, setData] = useState<{ vandaag: number; ids: { id: string; hoofdstuk: string }[] } | null>(null);
   useEffect(() => {
-    void import("../vakken/morfologie/stand").then((m) => m.laadStand()).then(setData);
-  }, []);
-  return data;
+    if (!instKlaar) return;
+    void Promise.all([import("../vakken/ontleedkunde-thk/laad"), import("../vakken/ontleedkunde-thk/kaarten")]).then(([l, k]) =>
+      l.laadPlan(inst).then((p) => setData({ vandaag: p.volgorde.length, ids: k.SPECS.filter((s) => s.fsrs && s.herkomst !== "fc").map((s) => ({ id: s.id, hoofdstuk: s.hoofdstuk })) })),
+    );
+  }, [instKlaar, inst]);
+  return useMemo(() => {
+    if (!klaar || !instKlaar || data === null) return null;
+    const ids = data.ids.filter((s) => !inst.hoofdstukken || inst.hoofdstukken.includes(s.hoofdstuk)).map((s) => s.id);
+    const uit = stand(data.vandaag, ids, kaarten.map((k) => k.id), inst.examendatum, new Date().toISOString().slice(0, 10))!;
+    return inst.examendatum ? uit : { ...uit, dagen: null };
+  }, [klaar, instKlaar, kaarten, inst, data]);
 }
 
 function useNefro(): Stand {
@@ -217,14 +230,39 @@ function useAnatomie2(): Stand {
   return ids && klaar ? { vandaag: 0, gestart: ids.filter((id) => boek[id]).length, totaal: ids.length, dagen: null } : null;
 }
 
+/** Tandheelkunde – Biostatistiek: nog geen vragen; de stand is de leesvoortgang (alles uit kv "thkbs:*", de samenvatting lui geladen). */
+/** Morfologie der tanden: de stand wordt lui geladen (inhoud en kaarten blijven uit de hoofdbundel). */
+function useMorf(): Stand {
+  const [data, setData] = useState<Stand>(null);
+  useEffect(() => {
+    void import("../vakken/morfologie/stand").then((m) => m.laadStand()).then(setData);
+  }, []);
+  return data;
+}
+
+function useThkBiostat(): Stand {
+  const [data, setData] = useState<{ gelezen: number; totaal: number; examendatum: string } | null>(null);
+  useEffect(() => {
+    void Promise.all([import("../vakken/thk-biostatistiek/inhoud"), import("../vakken/thk-biostatistiek/opslag"), db.kv.get("thkbs:lees"), db.kv.get("thkbs:instellingen")]).then(([inh, o, lees, kv]) => {
+      const status = (lees?.value ?? {}) as Record<string, { gelezen?: number; begrepen?: number } | undefined>;
+      const inst = { ...o.THKBS_STANDAARD, ...(kv?.value as object | undefined) };
+      setData({ gelezen: inh.LEES_SECTIES.filter((s) => status[s.id]?.gelezen || status[s.id]?.begrepen).length, totaal: inh.LEES_SECTIES.length, examendatum: inst.examendatum });
+    });
+  }, []);
+  if (!data) return null;
+  const dagen = /^\d{4}-\d{2}-\d{2}$/.test(data.examendatum) ? Math.max(0, Math.ceil((new Date(data.examendatum).getTime() - Date.now()) / 86_400_000)) : null;
+  return { vandaag: 0, gestart: data.gelezen, totaal: data.totaal, dagen, eenheid: "secties gelezen", zonderSessie: true };
+}
+
 /** Een nieuw vak moet hier zijn stand aanleveren; TypeScript dwingt dat af. */
-const STAND: Record<Vak, () => Stand> = { anatomie: useAnatomie, anatomie2: useAnatomie2, biochemie: useBio, celbiologie: useCel, histologie: useHisto, psychologie: usePsy, nefro: useNefro, adem: useAdem, biostatistiek: useBiostat, oncologie: useOnco, epidemiologie: useEpi, zorgtraject: useZorg, spijs: useSpijs, morfologie: useMorf };
+const STAND: Record<Vak, () => Stand> = { anatomie: useAnatomie, anatomie2: useAnatomie2, biochemie: useBio, celbiologie: useCel, histologie: useHisto, psychologie: usePsy, nefro: useNefro, adem: useAdem, biostatistiek: useBiostat, oncologie: useOnco, epidemiologie: useEpi, zorgtraject: useZorg, spijs: useSpijs, "thk-biostatistiek": useThkBiostat, "ontleedkunde-thk": useThk, morfologie: useMorf };
 
 function VakKaart({ vak }: { vak: VakInfo }) {
   const useStand = STAND[vak.id];
   const s = useStand();
   const procent = s && s.totaal ? Math.round((s.gestart / s.totaal) * 100) : 0;
   const oefen = vak.paginas.find((p) => p.label === "Oefenen")?.to;
+  const lees = vak.paginas.find((p) => p.label === "Lezen")?.to;
   return (
     <li data-vak={vak.id} className="card group relative flex flex-col gap-4 !p-5 transition duration-200 hover:border-slate-300 hover:shadow-[var(--shadow-kaart-hover)] dark:hover:border-slate-700">
       <Link to={vak.basis} className="flex items-start gap-3.5 rounded-xl after:absolute after:inset-0 after:rounded-2xl">
@@ -237,7 +275,7 @@ function VakKaart({ vak }: { vak: VakInfo }) {
       </Link>
       <div className="mt-auto">
         <div className="mb-1.5 flex items-baseline justify-between text-xs text-slate-500 dark:text-slate-400">
-          <span>{s ? `${s.gestart} van ${s.totaal} gestart` : "Laden…"}</span>
+          <span>{s ? `${s.gestart} van ${s.totaal} ${s.eenheid ?? "gestart"}` : "Laden…"}</span>
           <span className="font-semibold tabular-nums text-slate-700 dark:text-slate-200">{s ? `${procent} %` : ""}</span>
         </div>
         <div className="balk" role="progressbar" aria-valuenow={procent} aria-valuemin={0} aria-valuemax={100} aria-label={`Voortgang ${vak.naam}`}>
@@ -247,7 +285,10 @@ function VakKaart({ vak }: { vak: VakInfo }) {
       <div className="relative z-10 flex gap-2">
         {vak.id === "anatomie2" ? (
           <Link to={vak.basis} className="btn flex-1">Flashcards openen</Link>
-        ) : (<>
+        ) : s?.zonderSessie ? (<>
+          <Link to={vak.basis} className="btn btn-primary flex-1">Open vak</Link>
+          {lees && <Link to={lees} className="btn">Lezen</Link>}
+        </>) : (<>
           {s && s.vandaag > 0 ? (
             <Link to={vak.sessie} className="btn btn-primary flex-1">Start sessie<span className="rounded-full bg-white/20 px-1.5 text-xs tabular-nums">{s.vandaag}</span></Link>
           ) : (
@@ -271,7 +312,7 @@ function Verder({ vak }: { vak: VakInfo }) {
       <div className="min-w-0 flex-1">
         <p className="text-sm text-slate-500 dark:text-slate-400">Verder waar je gebleven was</p>
         <p className="font-display text-xl font-bold tracking-tight">{vak.naam}</p>
-        <p className="mt-0.5 text-sm text-slate-500 dark:text-slate-400">{!s ? "Laden…" : teDoen ? `${s.vandaag} kaarten klaar voor vandaag${s.dagen === null ? "" : ` · examen over ${s.dagen} dagen`}` : "Voor vandaag is alles gedaan"}</p>
+        <p className="mt-0.5 text-sm text-slate-500 dark:text-slate-400">{!s ? "Laden…" : s.zonderSessie ? `Nog geen dagelijkse sessie · ${s.gestart} van ${s.totaal} ${s.eenheid ?? "gestart"}${s.dagen === null ? "" : ` · examen over ${s.dagen} dagen`}` : teDoen ? `${s.vandaag} kaarten klaar voor vandaag${s.dagen === null ? "" : ` · examen over ${s.dagen} dagen`}` : "Voor vandaag is alles gedaan"}</p>
       </div>
       <div className="flex gap-2">
         <Link to={vak.basis} className="btn">Open vak</Link>
@@ -282,8 +323,9 @@ function Verder({ vak }: { vak: VakInfo }) {
 }
 
 /** Aanvinken welke vakken je volgt: alleen die staan op het beginscherm en in de zijbalk. */
-function KiesVakken({ gevolgd, zet, klaar }: { gevolgd: string[]; zet: (ids: string[]) => void; klaar: () => void }) {
-  const wissel = (ids: string[], aan: boolean) => zet(VAKKEN.map((v) => v.id as string).filter((id) => (ids.includes(id) ? aan : gevolgd.includes(id))));
+function KiesVakken({ opleiding, gevolgd, zet, klaar }: { opleiding: Opleiding; gevolgd: string[]; zet: (ids: string[]) => void; klaar: () => void }) {
+  const eigen = VAKKEN.filter((v) => opleidingVan(v) === opleiding);
+  const wissel = (ids: string[], aan: boolean) => zet(eigen.map((v) => v.id as string).filter((id) => (ids.includes(id) ? aan : gevolgd.includes(id))));
   return (
     <div className="space-y-6">
       <header className="flex flex-wrap items-end justify-between gap-3">
@@ -294,7 +336,8 @@ function KiesVakken({ gevolgd, zet, klaar }: { gevolgd: string[]; zet: (ids: str
         </div>
         <button className="btn btn-primary" onClick={klaar}><Icoon naam="Check" size={16} />Klaar · {gevolgd.length} {gevolgd.length === 1 ? "vak" : "vakken"}</button>
       </header>
-      {groepeerVakken(VAKKEN).map((g) => <OpleidingKop key={g.opleiding ?? "alle"} opleiding={g.opleiding}>{g.jaren.map(({ jaar, vakken: lijst }) => {
+      <OpleidingSchakelaar />
+      {groepeer(eigen, opleiding).map(({ label: jaar, vakken: lijst }) => {
         const ids = lijst.map((v) => v.id as string);
         const alles = ids.every((id) => gevolgd.includes(id));
         return (
@@ -321,18 +364,7 @@ function KiesVakken({ gevolgd, zet, klaar }: { gevolgd: string[]; zet: (ids: str
             </ul>
           </section>
         );
-      })}</OpleidingKop>)}
-    </div>
-  );
-}
-
-/** Kop per opleiding: alleen als er vakken van meer dan één opleiding getoond worden (anders precies zoals vroeger). */
-function OpleidingKop({ opleiding, children }: { opleiding: string | null; children: ReactNode }) {
-  if (!opleiding) return <>{children}</>;
-  return (
-    <div className="space-y-4" aria-label={opleiding} role="group">
-      <h2 className="font-display text-2xl font-bold tracking-tight">{opleiding}</h2>
-      {children}
+      })}
     </div>
   );
 }
@@ -350,13 +382,19 @@ export default function VakkenPage() {
   const { inst, setInst, klaar } = useApp();
   const [params, setParams] = useSearchParams();
   const kies = params.get("kies") === "1";
-  const alle = VAKKEN.map((v) => v.id as string);
-  const gevolgd = inst.gevolgd ?? alle;
-  const mijn = VAKKEN.filter((v) => gevolgd.includes(v.id));
+  // alleen de vakken van je opleiding (geneeskunde of tandheelkunde)
+  const opleiding = useOpleiding();
+  const naamOpleiding = OPLEIDINGEN.find((o) => o.id === opleiding)!.naam;
+  const eigen = VAKKEN.filter((v) => opleidingVan(v) === opleiding);
+  const alle = eigen.map((v) => v.id as string);
+  const mijn = gevolgdeVakken(VAKKEN, opleiding, inst);
+  const gevolgd = mijn.map((v) => v.id as string);
+  const gekozen = keuzeGemaakt(inst, opleiding);
+  const zet = (ids: string[]) => void setInst(zetKeuze(inst, opleiding, ids, VAKKEN));
   // verder waar je gebleven was (alleen als je dat vak volgt)
   const laatste = mijn.find((v) => v.id === (typeof localStorage === "undefined" ? null : localStorage.getItem("vak")));
   if (!klaar) return <p className="text-slate-500">Laden…</p>;
-  if (kies) return <KiesVakken gevolgd={gevolgd} zet={(ids) => void setInst({ gevolgd: ids })} klaar={() => { if (!inst.gevolgd) void setInst({ gevolgd }); setParams({}); }} />;
+  if (kies) return <KiesVakken opleiding={opleiding} gevolgd={gevolgd} zet={zet} klaar={() => { if (!gekozen) zet(gevolgd); setParams({}); }} />;
   return (
     <div className="space-y-8">
       <header className="flex flex-wrap items-end justify-between gap-3">
@@ -364,17 +402,20 @@ export default function VakkenPage() {
           <p className="kicker">{new Date().toLocaleDateString("nl-BE", { weekday: "long", day: "numeric", month: "long" })}</p>
           <h1 className="mt-1 text-3xl font-bold sm:text-4xl">{groet()}</h1>
         </div>
-        <Link to="/?kies=1" className="btn"><Icoon naam="SlidersHorizontal" size={16} />Vakken kiezen</Link>
+        <div className="flex w-full flex-wrap items-center gap-2 sm:w-auto">
+          <OpleidingSchakelaar className="w-full sm:w-auto" />
+          <Link to="/?kies=1" className="btn"><Icoon naam="SlidersHorizontal" size={16} />Vakken kiezen</Link>
+        </div>
       </header>
 
       {laatste && <Verder key={laatste.id} vak={laatste} />}
 
-      {!inst.gevolgd && (
+      {!gekozen && eigen.length > 1 && (
         <section className="flex flex-col gap-3 rounded-2xl border border-teal-200 bg-teal-50 p-4 dark:border-teal-500/30 dark:bg-teal-500/10 sm:flex-row sm:items-center">
           <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-teal-600 text-white"><Icoon naam="SlidersHorizontal" size={18} /></span>
-          <p className="min-w-0 flex-1 text-sm"><b>Je ziet nu alle {VAKKEN.length} vakken.</b> Kies de vakken die je dit jaar volgt, dan blijven je beginscherm en de zijbalk overzichtelijk.</p>
+          <p className="min-w-0 flex-1 text-sm"><b>Je ziet nu alle {eigen.length} vakken{opleiding === "geneeskunde" ? "" : ` van ${naamOpleiding}`}.</b> Kies de vakken die je dit jaar volgt, dan blijven je beginscherm en de zijbalk overzichtelijk.</p>
           <div className="flex gap-2">
-            <button className="btn" onClick={() => void setInst({ gevolgd: alle })}>Alles houden</button>
+            <button className="btn" onClick={() => zet(alle)}>Alles houden</button>
             <Link to="/?kies=1" className="btn btn-primary">Vakken kiezen</Link>
           </div>
         </section>
@@ -388,7 +429,7 @@ export default function VakkenPage() {
         </section>
       )}
 
-      {groepeerVakken(mijn).map((g) => <OpleidingKop key={g.opleiding ?? "alle"} opleiding={g.opleiding}>{g.jaren.map(({ jaar, vakken: lijst }) => {
+      {groepeer(mijn, opleiding).map(({ label: jaar, vakken: lijst }) => {
         return (
           <section key={jaar} className="space-y-3" aria-label={jaar}>
             <div className="flex items-baseline gap-3">
@@ -399,12 +440,12 @@ export default function VakkenPage() {
             <ul className="grid gap-4 sm:grid-cols-2 xl:grid-cols-3">{lijst.map((v) => <VakKaart key={v.id} vak={v} />)}</ul>
           </section>
         );
-      })}</OpleidingKop>)}
+      })}
 
       <section className="space-y-3" aria-label="Meer">
         <div className="flex items-baseline gap-3"><h2 className="text-lg font-bold">Meer</h2><span className="h-px flex-1 self-center bg-slate-200 dark:bg-slate-800" aria-hidden /></div>
         <div className="grid grid-cols-2 gap-3 lg:grid-cols-4">
-          {MEER.map((m) => (
+          {MEER.filter((m) => opleiding === "geneeskunde" || !(m.to.startsWith("/examen") || m.to === "/analyse")).map((m) => (
             <Link key={m.to} to={m.to} className="card flex items-center gap-3 !p-3.5">
               <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-slate-100 text-slate-700 dark:bg-slate-800 dark:text-slate-200"><Icoon naam={m.icon} size={18} /></span>
               <span className="min-w-0"><span className="block truncate text-sm font-semibold">{m.titel}</span><span className="block truncate text-xs text-slate-500 dark:text-slate-400">{m.uitleg}</span></span>

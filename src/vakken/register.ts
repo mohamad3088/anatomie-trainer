@@ -7,9 +7,10 @@
 import type { Vak } from "../lib/vakken";
 import type { IcoonNaam } from "../components/Icoon";
 
-export type Groep = "leren" | "oefenen" | "examen" | "voortgang";
+/** Geneeskunde en tandheelkunde staan volledig los van elkaar: elk hun eigen vakken. */
+export type Opleiding = "geneeskunde" | "tandheelkunde";
 
-export type Opleiding = "Geneeskunde" | "Tandheelkunde";
+export type Groep = "leren" | "oefenen" | "examen" | "voortgang";
 
 export const GROEPEN: { id: Groep; naam: string; uitleg: string }[] = [
   { id: "leren", naam: "Leren", uitleg: "De leerstof lezen en bekijken" },
@@ -39,9 +40,9 @@ export type VakInfo = {
   /** startpagina van het vak */
   basis: string;
   uitleg: string;
-  /** alleen vermeld voor vakken buiten de eerste bachelor */
+  /** alleen vermeld voor vakken buiten de eerste bachelor geneeskunde; een waarde uit JAREN */
   jaar?: string;
-  /** alleen vermeld voor vakken buiten Geneeskunde (standaard "Geneeskunde") */
+  /** weglaten = geneeskunde */
   opleiding?: Opleiding;
   sessie: string;
   paginas: Pagina[];
@@ -246,7 +247,46 @@ export const VAKKEN: VakInfo[] = [
     ],
   },
   {
-    id: "morfologie", naam: "Morfologie der tanden", kort: "Morfologie", icon: "Tand", basis: "/morf", sessie: "/morf/sessie", opleiding: "Tandheelkunde", jaar: "1e bachelor",
+    // Tandheelkunde, 1e bachelor: staat volledig los van de geneeskundevakken (eigen map, eigen kaart-id's "tbs:", kv "thkbs:*")
+    id: "thk-biostatistiek", naam: "Biostatistiek", kort: "Biostat", icon: "Sigma", basis: "/thk/biostat", sessie: "/thk/biostat", opleiding: "tandheelkunde", jaar: "1e bachelor",
+    uitleg: "Evidence-based tandheelkunde, statistiek en SPSS-uitvoer",
+    paginas: [
+      start("/thk/biostat"),
+      lezen("/thk/biostat"), groteLijn("/thk/biostat"),
+      // later (fase 3–4), pas registreren als de pagina bestaat:
+      // oefenen("/thk/biostat/oefenen"),
+      // { to: "/thk/biostat/keuzeboom", label: "Keuzeboom", icon: "GitFork", groep: "oefenen" },
+      // { to: "/thk/biostat/uitvoer", label: "SPSS-uitvoer", icon: "Table2", groep: "oefenen" },
+      // examen("/thk/biostat/examen"),
+      // { to: "/thk/biostat/oud", label: "Oude examens", icon: "Archive", groep: "examen" },
+      // rapport("/thk/biostat/rapport"),
+      // { to: "/thk/biostat/info", label: "Bronnen", icon: "Info", groep: "voortgang" },
+      { to: "/thk/biostat/examenkaart", label: "Examenkaart", icon: "ClipboardCheck", groep: "examen" },
+    ],
+  },
+  {
+    id: "ontleedkunde-thk", naam: "Ontleedkunde", kort: "Ontleedkunde", icon: "Skull", basis: "/thk-ontleed", sessie: "/thk-ontleed/sessie", opleiding: "tandheelkunde", jaar: "1e bachelor",
+    uitleg: "Osteologie, spieren, vaten en zenuwen: relaties en benoemen",
+    paginas: [
+      start("/thk-ontleed"),
+      lezen("/thk-ontleed"), groteLijn("/thk-ontleed"),
+      { to: "/thk-ontleed/structuren", label: "Structuren", icon: "ListTree", groep: "leren" },
+      oefenen("/thk-ontleed/oefenen"),
+      { to: "/thk-ontleed/flashcards", label: "Flashcards", icon: "Layers", groep: "oefenen" },
+      { to: "/thk-ontleed/benoemen", label: "Benoem op beeld", icon: "Image", groep: "oefenen" },
+      { to: "/thk-ontleed/foramina", label: "Foramenkaart", icon: "Crosshair", groep: "oefenen" },
+      { to: "/thk-ontleed/routes", label: "Routepuzzels", icon: "Waypoints", groep: "oefenen" },
+      { to: "/thk-ontleed/innervatie", label: "Innervatie sorteren", icon: "Split", groep: "oefenen" },
+      { to: "/thk-ontleed/spierlogica", label: "Spierlogica", icon: "BicepsFlexed", groep: "oefenen" },
+      { to: "/thk-ontleed/detective", label: "Wervel- en botdetective", icon: "Bone", groep: "oefenen" },
+      { to: "/thk-ontleed/strikvragen", label: "Strikvragen", icon: "TriangleAlert", groep: "oefenen" },
+      examen("/thk-ontleed/examen"),
+      { to: "/thk-ontleed/oud", label: "Oude examenvragen", icon: "Archive", groep: "examen" },
+      rapport("/thk-ontleed/rapport"),
+    ],
+  },
+  {
+    id: "morfologie", naam: "Morfologie der tanden", kort: "Morfologie", icon: "Tand", basis: "/morf", sessie: "/morf/sessie", opleiding: "tandheelkunde", jaar: "1e bachelor",
     uitleg: "Tanden herkennen, kenmerken, doorbraak en tekenen in kaders",
     paginas: [
       start("/morf"),
@@ -265,23 +305,39 @@ export const VAKKEN: VakInfo[] = [
 ];
 
 export const JAREN = ["1e bachelor", "2e bachelor", "3e bachelor"];
-export const jaarVan = (v: VakInfo) => v.jaar ?? "1e bachelor";
-export const OPLEIDINGEN: Opleiding[] = ["Geneeskunde", "Tandheelkunde"];
-export const opleidingVan = (v: VakInfo): Opleiding => v.opleiding ?? "Geneeskunde";
-/** Jaar zoals getoond bij een vak (kicker, vakkiezer): "Tandheelkunde · 1e bachelor" buiten Geneeskunde, anders alleen het jaar. */
-export const jaarLabel = (v: VakInfo) => (opleidingVan(v) === "Geneeskunde" ? jaarVan(v) : `${opleidingVan(v)} · ${jaarVan(v)}`);
 
-export type VakGroep = { opleiding: Opleiding | null; jaren: { jaar: string; vakken: VakInfo[] }[] };
-/**
- * Een lijst vakken gegroepeerd voor "Mijn vakken", vakken kiezen en de zijbalk: per jaar, en als er vakken van
- * meer dan één opleiding in de lijst zitten eerst per opleiding (dan is `opleiding` ingevuld). Lege groepen vallen weg.
- * Met één opleiding is er één groep met `opleiding: null`: precies de indeling per jaar van vroeger.
- */
-export function groepeerVakken(lijst: VakInfo[]): VakGroep[] {
-  const per = (vakken: VakInfo[]) => JAREN.map((jaar) => ({ jaar, vakken: vakken.filter((v) => jaarVan(v) === jaar) })).filter((g) => g.vakken.length);
-  const opl = OPLEIDINGEN.filter((o) => lijst.some((v) => opleidingVan(v) === o));
-  if (opl.length <= 1) return [{ opleiding: null, jaren: per(lijst) }];
-  return opl.map((o) => ({ opleiding: o, jaren: per(lijst.filter((v) => opleidingVan(v) === o)) }));
+/** De opleidingen met hun jaren. Een volgend tandheelkundevak = een registerregel met `opleiding: "tandheelkunde", jaar: "…"`. */
+export const OPLEIDINGEN: { id: Opleiding; naam: string; jaren: string[] }[] = [
+  { id: "geneeskunde", naam: "Geneeskunde", jaren: JAREN },
+  { id: "tandheelkunde", naam: "Tandheelkunde", jaren: ["1e bachelor", "2e bachelor", "3e bachelor"] },
+];
+
+// Andere chats voegen soms tandheelkundevakken toe met het jaar als "1e bachelor THK" of "Tandheelkunde – 1e bachelor".
+const THK_IN_JAAR = /\bTHK\b|tandheelkunde/i;
+
+/** Bij welke opleiding hoort dit vak? `opleiding` wint; anders verraadt het jaar "THK"/"Tandheelkunde" het; anders geneeskunde. */
+export const opleidingVan = (v: Pick<VakInfo, "opleiding" | "jaar">): Opleiding =>
+  v.opleiding ?? (v.jaar && THK_IN_JAAR.test(v.jaar) ? "tandheelkunde" : "geneeskunde");
+
+/** Het zuivere jaar ("1e bachelor"), ook als de jaartekst de opleiding bevat. */
+export const jaarVan = (v: Pick<VakInfo, "jaar">): string => {
+  if (!v.jaar) return "1e bachelor";
+  const m = /\d+e\s+bachelor|master/i.exec(v.jaar);
+  return m ? m[0].replace(/\s+/, " ") : v.jaar.replace(THK_IN_JAAR, "").replace(/^[\s–—·:-]+|[\s–—·:-]+$/g, "") || "1e bachelor";
+};
+
+/** Groepslabel in lijsten: geneeskunde ongewijzigd ("1e bachelor"), tandheelkunde "Tandheelkunde · 1e bachelor". */
+export const groepLabel = (opleiding: Opleiding, jaar: string) => (opleiding === "geneeskunde" ? jaar : `${OPLEIDINGEN.find((o) => o.id === opleiding)!.naam} · ${jaar}`);
+export const jaarLabel = (v: VakInfo) => groepLabel(opleidingVan(v), jaarVan(v));
+
+/** Vakken gegroepeerd per opleiding en jaar (volgorde: OPLEIDINGEN, hun jaren, dan het register). Lege groepen vallen weg. */
+export function groepeer(lijst: VakInfo[], opleiding?: Opleiding): { opleiding: Opleiding; jaar: string; label: string; vakken: VakInfo[] }[] {
+  return OPLEIDINGEN.filter((o) => !opleiding || o.id === opleiding).flatMap((o) => {
+    const eigen = lijst.filter((v) => opleidingVan(v) === o.id);
+    // jaren die niet in de lijst van de opleiding staan (bv. "master") komen achteraan
+    const jaren = [...o.jaren, ...new Set(eigen.map(jaarVan).filter((j) => !o.jaren.includes(j)))];
+    return jaren.map((jaar) => ({ opleiding: o.id, jaar, label: groepLabel(o.id, jaar), vakken: eigen.filter((v) => jaarVan(v) === jaar) }));
+  }).filter((g) => g.vakken.length > 0);
 }
 export const vakInfo = (id: Vak) => VAKKEN.find((v) => v.id === id)!;
 
@@ -300,4 +356,38 @@ export function vakVanRoute(pad: string): Vak | null {
   const onder = (basis: string) => pad === basis || pad.startsWith(basis + "/");
   // anatomie heeft geen eigen voorvoegsel en is dus de rest
   return VAKKEN.find((v) => v.id !== "anatomie" && onder(v.basis))?.id ?? "anatomie";
+}
+
+// ---------- welke vakken volg je? (per opleiding) ----------
+/** Het deel van de instellingen dat bepaalt welke vakken je volgt. */
+export type Keuze = {
+  /** gekozen vak-id's over alle opleidingen; null = nog niets gekozen */
+  gevolgd: string[] | null;
+  /** voor welke opleidingen je al koos. Ontbreekt het (oudere instellingen), dan gold de keuze voor geneeskunde. */
+  gekozenVoor?: string[];
+};
+
+/** Heb je voor deze opleiding al vakken gekozen? Zo niet, dan zie je alle vakken van die opleiding. */
+export const keuzeGemaakt = (k: Keuze, o: Opleiding) => k.gevolgd !== null && (k.gekozenVoor ?? ["geneeskunde"]).includes(o);
+
+/** De vakken van een opleiding die je volgt (in de volgorde van de lijst). */
+export function gevolgdeVakken(lijst: VakInfo[], o: Opleiding, k: Keuze): VakInfo[] {
+  const eigen = lijst.filter((v) => opleidingVan(v) === o);
+  return keuzeGemaakt(k, o) ? eigen.filter((v) => k.gevolgd!.includes(v.id)) : eigen;
+}
+
+/** Nieuwe keuze na het aanvinken van `ids` binnen opleiding `o`; de keuze voor de andere opleiding blijft zoals ze was. */
+export function zetKeuze(k: Keuze, o: Opleiding, ids: string[], lijst: VakInfo[]): Required<Keuze> {
+  const vanO = new Set(lijst.filter((v) => opleidingVan(v) === o).map((v) => v.id as string));
+  const anderen = (k.gevolgd ?? []).filter((id) => !vanO.has(id));
+  const voor = k.gevolgd === null ? [] : (k.gekozenVoor ?? ["geneeskunde"]);
+  return { gevolgd: [...anderen, ...ids.filter((id) => vanO.has(id))], gekozenVoor: [...new Set([...voor, o])] };
+}
+
+/** De opleidingen waarvan er vakken zijn (na de toegangspoort kan dat er één zijn). */
+export const opleidingenMetVakken = (lijst: VakInfo[] = VAKKEN) => OPLEIDINGEN.filter((o) => lijst.some((v) => opleidingVan(v) === o.id));
+/** De opleiding die je ziet: je keuze, of de eerste die vakken heeft als je keuze er geen (meer) heeft. */
+export function toonOpleiding(gekozen: Opleiding | undefined, lijst: VakInfo[] = VAKKEN): Opleiding {
+  const met = opleidingenMetVakken(lijst);
+  return met.some((o) => o.id === gekozen) ? gekozen! : (met[0]?.id ?? "geneeskunde");
 }
