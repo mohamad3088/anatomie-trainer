@@ -5,7 +5,9 @@ import type { StructGenerator } from './basis'
 import { FASE_GENERATOREN } from './fasen'
 import { AGGREGATIE_GENERATOREN } from './aggregatie'
 import { METAAL_GENERATOREN } from './metalen'
+import { MOLECUUL_GENERATOREN } from './moleculen'
+import { LICHT_GENERATOREN } from './licht'
 
 export type { StructGenerator }
 
-export const GEN_STRUCTUUR: StructGenerator[] = [...FASE_GENERATOREN, ...METAAL_GENERATOREN, ...AGGREGATIE_GENERATOREN]
+export const GEN_STRUCTUUR: StructGenerator[] = [...FASE_GENERATOREN, ...METAAL_GENERATOREN, ...MOLECUUL_GENERATOREN, ...LICHT_GENERATOREN, ...AGGREGATIE_GENERATOREN]

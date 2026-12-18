@@ -180,3 +180,33 @@ describe('unieke varianten per hoofdstuk (2000 trekkingen)', () => {
     }, 300000)
   }
 })
+
+// ---------------- herberekening tegen de cursus ----------------
+import { moVan } from './moleculen'
+import { MOLECULEN as MOLS } from '../../data/struct/moleculen'
+import { telHyb as tH } from '../../data/struct/moltypes'
+
+describe('MO-diagrammen volgens de cursus', () => {
+  const tabel: [string, number, number, number][] = [
+    // element, lading, bindingsorde, ongepaard
+    ['H', 1, 0.5, 1], ['H', 0, 1, 0], ['He', 1, 0.5, 1], ['He', 0, 0, 0], ['Li', 0, 1, 0], ['Be', 0, 0, 0], ['Be', 1, 0.5, 1],
+    ['B', 0, 1, 2], ['C', 0, 2, 0], ['N', 0, 3, 0], ['O', 0, 2, 2], ['F', 0, 1, 0], ['Ne', 0, 0, 0], ['O', 1, 2.5, 1], ['O', -1, 1.5, 1],
+  ]
+  for (const [el, q, bo, ong] of tabel)
+    it(`${el}₂ lading ${q}: BO ${bo}, ${ong} ongepaard`, () => {
+      const x = moVan(el, q)
+      expect(x.bo).toBe(bo)
+      expect(x.ongepaard).toBe(ong)
+    })
+  it('F₂ 8/6, O₂ 8/4, N₂ 8/2 (tabel dia 48–50)', () => {
+    expect([moVan('F', 0).bindend, moVan('F', 0).anti]).toEqual([8, 6])
+    expect([moVan('O', 0).bindend, moVan('O', 0).anti]).toEqual([8, 4])
+    expect([moVan('N', 0).bindend, moVan('N', 0).anti]).toEqual([8, 2])
+  })
+})
+
+describe('hybridisatie volgens de cursus', () => {
+  it('aspartaam heeft 12 sp²-atomen (misvatting alleen-c-atomen)', () => {
+    expect(tH(MOLS.find((m) => m.id === 'aspartaam')!, 'sp2')).toBe(12)
+  })
+})
