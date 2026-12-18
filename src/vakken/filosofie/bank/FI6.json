@@ -397,8 +397,7 @@
         "laudan"
       ],
       "bron": "H6 › Wetenschappelijk realisme en de pessimistische meta-inductie",
-      "teControleren": true,
-      "twijfel": "de eerste zin is de letterlijke voorbeeldexamenvraag A3 en bevat 'wetenschappen' (zelfde stam als het antwoord); bewust zo gelaten"
+      "teControleren": false
     },
     {
       "id": "pessimistische-meta-inductie",
@@ -533,7 +532,7 @@
         },
         {
           "soort": "context",
-          "tekst": "Dubbel ___ betekent dat ook de onderzoekers die het middel toedienen niet weten wie in welke groep zit.",
+          "tekst": "Een RCT heeft twee sleutelbegrippen: randomiseren en ___, waarbij de deelnemers niet weten of ze het echte middel of een placebo krijgen.",
           "bron": "H6 › Randomized Controlled Trials (RCT's)"
         }
       ],
@@ -541,8 +540,7 @@
         "randomized-controlled-trials"
       ],
       "bron": "H6 › Randomized Controlled Trials (RCT's)",
-      "teControleren": true,
-      "twijfel": "tweede zin: 'dubbelblind' is één woord in de bron; zin geherformuleerd"
+      "teControleren": false
     },
     {
       "id": "randomiseren",
@@ -1075,7 +1073,7 @@
     },
     {
       "id": "fi6-st17",
-      "tekst": "In de humoraaltheorie hoort zwarte gal bij een sanguinisch temperament.",
+      "tekst": "In de humoraaltheorie hoort zwarte gal, het sap van de neerslachtige mens, bij een sanguinisch temperament.",
       "juist": false,
       "foutWoord": "sanguinisch",
       "correct": "melancholisch",
@@ -1348,7 +1346,7 @@
     },
     {
       "id": "fi6-st27",
-      "tekst": "Observatie is de kern van het rationalisme.",
+      "tekst": "Volgens Hume is observatie de kern van het rationalisme.",
       "juist": false,
       "foutWoord": "rationalisme",
       "correct": "empirisme",

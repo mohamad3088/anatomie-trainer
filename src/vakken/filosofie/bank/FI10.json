@@ -1048,19 +1048,19 @@
       "id": "fi10-st21",
       "tekst": "De mere-difference view sluit aan bij het medische model.",
       "juist": false,
-      "foutWoord": "medische",
-      "correct": "sociale",
+      "foutWoord": "het medische model",
+      "correct": "het sociale model",
       "correctAfleiders": [
         {
-          "tekst": "naturalistische",
+          "tekst": "het naturalisme",
           "waarom": "het naturalisme is verwant met het medische model, dus even fout"
         },
         {
-          "tekst": "biologische",
-          "waarom": "de mere-difference view benadrukt net maatschappelijke aanpassing"
+          "tekst": "een biologisch model",
+          "waarom": "de mere-difference view benadrukt net maatschappelijke aanpassing, niet de biologische afwijking"
         },
         {
-          "tekst": "ICIDH-",
+          "tekst": "de ICIDH",
           "waarom": "de ICIDH sluit aan bij het medische model"
         }
       ],

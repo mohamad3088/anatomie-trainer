@@ -147,8 +147,7 @@
       "teleologie"
     ],
     "bron": "H2 › De antinomie van het oordeel",
-    "teControleren": true,
-    "twijfel": "Premisse 3 is een reconstructie van 'juist omdat de antinomie niet echt op te lossen leek'."
+    "teControleren": false
   },
   {
     "id": "descartes-methodische-twijfel",
@@ -310,7 +309,7 @@
     "conclusie": "Zo zal ook de psychologie geëlimineerd worden: mentale fenomenen bestaan niet.",
     "tegen": [
       {
-        "tekst": "Reductionistisch fysicalisme: zoals water H₂O is en we toch zinvol over water blijven spreken, onderbouwt de wetenschap het gewone begrip in plaats van het te elimineren.",
+        "tekst": "(reconstructie) Reductionistisch fysicalisme: zoals water H₂O is en we toch zinvol over water blijven spreken, onderbouwt de wetenschap het gewone begrip in plaats van het te elimineren.",
         "wie": "smart",
         "valtWeg": 1
       }
@@ -322,8 +321,7 @@
       "folk-psychology"
     ],
     "bron": "H3 › Eliminativistisch fysicalisme (radicaal)",
-    "teControleren": true,
-    "twijfel": "De water-H₂O-analogie wordt in de bron als argument vóór het reductionisme gegeven, niet uitdrukkelijk als weerlegging van het flogistonargument."
+    "teControleren": false
   },
   {
     "id": "plato-onsterfelijkheid",

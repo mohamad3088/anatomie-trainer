@@ -1184,8 +1184,8 @@
           "waarom": "het naturalisme is een andere ziektepositie."
         },
         {
-          "tekst": "materialistisch",
-          "waarom": "het gaat specifiek om de vorm die de psychologie overbodig vindt."
+          "tekst": "pluralistisch",
+          "waarom": "het pluralisme is een ziektepositie (George Graham), geen vorm van fysicalisme uit H3."
         }
       ],
       "reden": "Fout: het is vergelijkbaar met het eliminativistisch fysicalisme (de Churchlands), dat de psychologie overbodig vindt, zoals eliminativisten het ziekteconcept overbodig vinden.",
@@ -1305,8 +1305,7 @@
       ],
       "bron": "H7 › Twee werkinstrumenten",
       "uitleg": "De DSM is van de APA (American Psychiatric Association), de ICD van de WHO.",
-      "teControleren": true,
-      "twijfel": "concepttag 'normativisme' is een benadering; er is geen begrip-id voor DSM/ICD"
+      "teControleren": false
     },
     {
       "id": "fi7-st27",
@@ -2145,7 +2144,7 @@
     },
     {
       "id": "fi7-u07",
-      "tekst": "{wie} omschrijft ziekte als een schadelijke disfunctie.",
+      "tekst": "{wie} omschrijft ziekte als een schadelijke disfunctie, waarbij schade en disfunctie elk apart noodzakelijk en samen voldoende zijn.",
       "plekken": {
         "wie": {
           "waarde": "Jerome Wakefield",

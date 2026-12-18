@@ -2343,7 +2343,9 @@
         "positie": {
           "waarde": "reductionistisch fysicalisme",
           "familie": "geest-posities",
-          "ookJuist": []
+          "ookJuist": [
+            "materialisme"
+          ]
         }
       },
       "concepten": [
@@ -2358,7 +2360,9 @@
         "positie": {
           "waarde": "eliminativistisch fysicalisme",
           "familie": "geest-posities",
-          "ookJuist": []
+          "ookJuist": [
+            "materialisme"
+          ]
         }
       },
       "concepten": [
@@ -2369,7 +2373,7 @@
     },
     {
       "id": "fi3-u15",
-      "tekst": "Het {positie} van {lamettrie} is een programmaverklaring: het wil de mens volledig natuurlijk verklaren, ook al weet het nog niet hoe.",
+      "tekst": "Het {positie} van {lamettrie} was in de 18e eeuw een programmaverklaring: het wilde de mens volledig natuurlijk verklaren, ook al wist men nog niet hoe.",
       "plekken": {
         "positie": {
           "waarde": "materialisme",

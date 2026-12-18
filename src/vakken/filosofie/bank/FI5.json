@@ -1064,7 +1064,7 @@
     },
     {
       "id": "fi5-st09",
-      "tekst": "Het tweede probleem met Poppers criterium is dat het te streng is.",
+      "tekst": "Het tweede probleem met Poppers criterium is dat het te streng is: een experiment dat de theorie lijkt te weerleggen, betekent niet altijd dat ze fout is.",
       "juist": false,
       "foutWoord": "tweede",
       "correct": "eerste",
@@ -1175,7 +1175,7 @@
     },
     {
       "id": "fi5-st13",
-      "tekst": "Intelligent Design is volgens Kuhn pseudowetenschap omdat het niet falsifieerbaar is.",
+      "tekst": "Volgens Thomas Kuhn, de denker van de paradigma's, is Intelligent Design pseudowetenschap omdat het niet falsifieerbaar is.",
       "juist": false,
       "foutWoord": "falsifieerbaar",
       "correct": "probleemoplossend",
@@ -1288,7 +1288,7 @@
     },
     {
       "id": "fi5-st17",
-      "tekst": "Het eerste problematische antwoord op het demarcatieprobleem stelt dat pseudowetenschap niet op observatie steunt.",
+      "tekst": "Het eerste problematische antwoord op het demarcatieprobleem stelt dat pseudowetenschap niet op observatie steunt, met religie en filosofie als voorbeeld.",
       "juist": false,
       "foutWoord": "eerste",
       "correct": "tweede",
@@ -2232,7 +2232,9 @@
         "wie": {
           "waarde": "Thomas Kuhn",
           "familie": "denkers-wetenschap",
-          "ookJuist": []
+          "ookJuist": [
+            "Paul Feyerabend"
+          ]
         }
       },
       "concepten": [

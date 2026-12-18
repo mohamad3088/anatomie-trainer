@@ -87,7 +87,7 @@
         },
         {
           "soort": "context",
-          "tekst": "Een student die alleen naar de les komt om te slagen, is ___ gemotiveerd.",
+          "tekst": "Lijden vlak voor de dood is een probleem voor wie lijden alleen ___ zinvol vindt: er is geen 'iets anders' meer waarvoor het dient.",
           "bron": "H4 › Lijden en zin"
         }
       ],
@@ -700,7 +700,8 @@
       ],
       "bron": "H4 › Twee antieke oplossingen voor de dood",
       "uitleg": "Tabel met de drie argumenten van Epicurus en hun tegenargumenten.",
-      "teControleren": false
+      "teControleren": true,
+ "twijfel": "Ook het tegenargument kan als fout stuk gezien worden (twee herstelplaatsen); niet in het proefexamen."
     },
     {
       "id": "fi4-st10",
@@ -709,8 +710,8 @@
       "reden": "Juist, omdat wie 'te vroeg' sterft de schuld krijgt (hij rookte, dronk), wat de dood mee uit ons dagelijkse leven duwt.",
       "redenAfleiders": [
         {
-          "tekst": "Omdat de geneeskunde de dood naar zich toe trekt en mensen meestal in het ziekenhuis sterven, ver van het dagelijkse leven.",
-          "waarom": "Dat is medicalisering, de andere factor, niet culpabilisering."
+          "tekst": "Omdat wie vandaag 'te vroeg' sterft niet meer zelf de schuld krijgt, maar het lot.",
+          "waarom": "Net omgekeerd: culpabilisering betekent dat wie 'te vroeg' sterft zelf de schuld krijgt (hij rookte, dronk, at ongezond)."
         },
         {
           "tekst": "Omdat aanvaarding de laatste fase van het stervensproces is en we de dood daardoor minder zien.",
@@ -1159,8 +1160,8 @@
           "waarom": "Hedonisme zegt dat een goed leven plezier is; dat is geen stelling over het leven als kwelling."
         },
         {
-          "tekst": "anti-natalisme",
-          "waarom": "Anti-natalisme is de plicht om je niet voort te planten; de les schrijft het niet aan Schopenhauer toe."
+          "tekst": "theodicee",
+          "waarom": "Een theodicee rechtvaardigt God tegenover het kwaad in de wereld (Leibniz); ze stelt net niet dat het leven een kwelling is."
         },
         {
           "tekst": "masochisme",
@@ -2253,7 +2254,9 @@
         "williams": {
           "waarde": "Bernard Williams",
           "familie": "dood-denkers",
-          "ookJuist": []
+          "ookJuist": [
+            "Martin Heidegger"
+          ]
         }
       },
       "concepten": [

@@ -770,7 +770,7 @@
     },
     {
       "id": "fi11-st06",
-      "tekst": "Afstandsseks via een camera toont dat lichamelijk contact geen voldoende voorwaarde is voor seksuele activiteit.",
+      "tekst": "Afstandsseks via een camera toont dat lichamelijk contact geen voldoende voorwaarde is voor seksuele activiteit: er is wel lichamelijk contact, maar de handeling is niet seksueel.",
       "juist": false,
       "foutWoord": "Afstandsseks via een camera",
       "correct": "Een medisch (gynaecologisch) onderzoek",
@@ -1211,7 +1211,7 @@
     },
     {
       "id": "fi11-st22",
-      "tekst": "Volgens Nagel blijft fetisjisme steken op het tweede niveau van de multi-level interpersonal awareness.",
+      "tekst": "Volgens Nagel blijft fetisjisme steken op het tweede niveau van de multi-level interpersonal awareness, omdat een voorwerp geen bewustzijn heeft en het verlangen niet kan beantwoorden.",
       "juist": false,
       "foutWoord": "tweede",
       "correct": "eerste",
@@ -2379,8 +2379,7 @@
       "bron": "H11 › Natuurlijk vs. onnatuurlijk",
       "z2": null,
       "eigen": true,
-      "teControleren": true,
-      "twijfel": "Dat Thomas van Aquino homoseksualiteit pervers zou noemen, staat niet letterlijk in de samenvatting; het is afgeleid uit zijn criterium (en uit Z2 C14: voortplanting als criterium hoort bij Thomas)."
+      "teControleren": false
     },
     {
       "id": "fi11-es08",

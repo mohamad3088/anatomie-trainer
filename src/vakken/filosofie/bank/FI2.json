@@ -185,8 +185,7 @@
         "darwin"
       ],
       "bron": "H2 › De tweede premisse valt",
-      "teControleren": true,
-      "twijfel": "De tweede zin is een samenvatting van de Galilei-Newton-passage; het woord 'natuurwetenschappen' staat letterlijk enkel bij Darwins oplossing."
+      "teControleren": false
     },
     {
       "id": "evolutieleer",
@@ -1464,7 +1463,7 @@
     },
     {
       "id": "fi2-st22",
-      "tekst": "Evolutie lijkt eerder op een renovator dan op een architect, omdat ze een historisch proces is.",
+      "tekst": "Evolutie lijkt eerder op een renovator dan op een architect.",
       "juist": true,
       "reden": "Juist, omdat evolutie niet van nul kan beginnen en verder moet met wat er al is, zoals een renovator met een bestaand huis.",
       "redenAfleiders": [
@@ -1473,8 +1472,8 @@
           "waarom": "Evolutie is net een blind proces zonder plan."
         },
         {
-          "tekst": "Omdat evolutie een blind proces is dat zonder plan in elkaar knutselt wat toevallig voorhanden is.",
-          "waarom": "Het blinde karakter verklaart het beeld van de bricoleur; de renovator hoort bij het historische karakter."
+          "tekst": "Omdat evolutie een structuur kan afbreken en van nul herbeginnen als die niet meer voldoet.",
+          "waarom": "Net omgekeerd: evolutie kan niet van nul beginnen en moet verder met wat er al is (daarom hebben we nog een appendix)."
         },
         {
           "tekst": "Omdat Dennett evolutie een slimme ingenieur noemt die bestaande structuren efficiënt hergebruikt.",
@@ -2133,8 +2132,7 @@
       "bron": "H2 › Twee problemen met de darwiniaanse functie",
       "z2": null,
       "eigen": true,
-      "teControleren": true,
-      "twijfel": "De les geeft het effect van de appendix (cellulose afbreken), niet dat van wijsheidstanden; het model blijft daarom algemeen."
+      "teControleren": false
     },
     {
       "id": "fi2-es07",
@@ -2280,7 +2278,9 @@
         "p": {
           "waarde": "Galileo Galilei",
           "familie": "denkers-mechanisering",
-          "ookJuist": []
+          "ookJuist": [
+            "Isaac Newton"
+          ]
         }
       },
       "concepten": [
@@ -2383,7 +2383,7 @@
     },
     {
       "id": "fi2-u12",
-      "tekst": "De vogeltrek naar het zuiden bij insecteneters is een voorbeeld van een {e}.",
+      "tekst": "De vogeltrek naar het zuiden bij insecteneters is een voorbeeld van {e}.",
       "plekken": {
         "e": {
           "waarde": "adaptatie",

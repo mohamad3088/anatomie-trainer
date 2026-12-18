@@ -442,8 +442,7 @@
         "stigmatisering"
       ],
       "bron": "H8 › Nadelen",
-      "teControleren": true,
-      "twijfel": "id 'discriminatie' kan botsen met een begrip in FI10 (validisme); dan hernoemen naar bv. 'stigma-discriminatie'"
+      "teControleren": false
     },
     {
       "id": "misofonie",
@@ -922,14 +921,14 @@
     },
     {
       "id": "fi8-st17",
-      "tekst": "Volgens de ICD-11 is overgewicht een disease.",
+      "tekst": "Volgens de ICD-11 is overgewicht geen loutere condition (aandoening), maar een disease (ziekte).",
       "juist": false,
       "foutWoord": "overgewicht",
       "correct": "obesitas",
       "correctAfleiders": [
         {
-          "tekst": "zwaarlijvigheid",
-          "waarom": "zwaarlijvigheid is het koepelbegrip; overgewicht heet een condition."
+          "tekst": "licht overgewicht bij ouderen",
+          "waarom": "dat is overgewicht (BMI 25–30), in de ICD-11 een condition; sommige studies tonen zelfs dat het ouderen beschermt."
         },
         {
           "tekst": "een BMI van 25",
@@ -1220,10 +1219,9 @@
       "concepten": [
         "medicaliseren"
       ],
-      "bron": "H8 › Vaststelling",
-      "uitleg": "De kop 'Vaststelling' komt twee keer voor in H8; hier is de eerste bedoeld.",
-      "teControleren": true,
-      "twijfel": "bronkop 'Vaststelling' is dubbelzinnig (komt twee keer voor in H8)"
+      "bron": "H8 › 1. Medicaliseren en pathologiseren",
+      "uitleg": "Semmelweis (19e eeuw, Wenen) is een voorbeeld bij de vaststelling dat de geneeskunde de mens langer laat leven.",
+      "teControleren": false
     },
     {
       "id": "fi8-st28",

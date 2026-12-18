@@ -86,8 +86,7 @@
       "descartes"
     ],
     "bron": "H1 › 1. Attitude: kritisch denken",
-    "teControleren": true,
-    "twijfel": "Gevraagd als experiment; in de bron is het een illusie bij de attitude 'kritisch denken'. Wie de illusie bedacht, staat niet in de bron."
+    "teControleren": false
   },
   {
     "id": "horloge-op-strand",
@@ -350,8 +349,7 @@
       "causaliteit"
     ],
     "bron": "H6 › De tegenfeitelijke opvatting van causaliteit",
-    "teControleren": true,
-    "twijfel": "De tegenpositie staat niet letterlijk in de bron; enkel dat Galilei het in een gedachte-experiment voorspelde."
+    "teControleren": false
   },
   {
     "id": "migraine-iq",
@@ -411,8 +409,7 @@
       "bad-difference-view"
     ],
     "bron": "H10 › Tegenintuïtief? Rawls' sluier van onwetendheid",
-    "teControleren": true,
-    "twijfel": "Rawls' experiment staat niet in het handboek (enkel in de les); de toepassing op handicap volgt de les."
+    "teControleren": false
   },
   {
     "id": "kookboeken-eten",
