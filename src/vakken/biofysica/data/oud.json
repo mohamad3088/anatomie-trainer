@@ -1,0 +1,896 @@
+[
+ {
+  "id": "2025-01-1",
+  "zitting": "2024-2025 januari",
+  "nr": 1,
+  "tekst": "Cilindervormige katrol van 4 kg met onbekende straal R, met daaraan een massa van 1 kg: wat is de versnelling als je die massa net loslaat?",
+  "hoofdstuk": "H2",
+  "vraagsoort": 1,
+  "z2": "A1",
+  "aangevuld": "Aangenomen: volle cilinder, wrijvingsloos.",
+  "antwoord": "a = g/3 ≈ 3,3 m/s²",
+  "modelantwoord": "Massa: mg − T = ma. Katrol: TR = Iα met I = MR²/2, en a = Rα, dus T = Ma/2. Samen a = mg/(m + M/2) = 9,81/3 = 3,27 m/s². R valt weg. Wie de katrol vergeet, vindt a = g.",
+  "opties": [
+   {
+    "tekst": "g/3 ≈ 3,3 m/s²",
+    "juist": true,
+    "waarom": "a = mg/(m + M/2)."
+   },
+   {
+    "tekst": "g",
+    "juist": false,
+    "waarom": "Katrol vergeten."
+   },
+   {
+    "tekst": "g/5",
+    "juist": false,
+    "waarom": "I = MR² (holle cilinder) gebruikt."
+   },
+   {
+    "tekst": "Niet te bepalen zonder R",
+    "juist": false,
+    "waarom": "R valt weg."
+   }
+  ],
+  "redeneringen": [
+   {
+    "tekst": "Newton voor massa en katrol, I = MR²/2, a = Rα: a = mg/(m + M/2) = g/3.",
+    "soort": "sluitend",
+    "waarom": "Volledig."
+   },
+   {
+    "tekst": "De katrol remt de val af, dus a < g.",
+    "soort": "onvolledig",
+    "waarom": "Geen vergelijkingen."
+   },
+   {
+    "tekst": "De massa valt vrij met a = g.",
+    "soort": "denkfout",
+    "waarom": "Rotatie van de katrol vergeten.",
+    "fout": "katrol-vergeten"
+   }
+  ],
+  "onvolledig": false,
+  "bron": "00 Oude examens/apollonia_biofysica.md; Z2 A1",
+  "teControleren": false
+ },
+ {
+  "id": "2025-01-2",
+  "zitting": "2024-2025 januari",
+  "nr": 2,
+  "tekst": "Oefening op behoud van impulsmoment (I' = 2/3 I): wat is dan de kinetische energie K'?",
+  "hoofdstuk": "H2",
+  "vraagsoort": 1,
+  "z2": "A2",
+  "aangevuld": "Aangenomen: geen uitwendig krachtmoment.",
+  "antwoord": "K′ = 3K/2",
+  "modelantwoord": "L = Iω behouden, dus ω′ = 3ω/2. K = L²/(2I): K′ = K·I/I′ = 1,5K. K is niet behouden; de extra energie komt van de arbeid om de massa naar binnen te trekken.",
+  "opties": [
+   {
+    "tekst": "K′ = 3K/2",
+    "juist": true,
+    "waarom": "K = L²/(2I)."
+   },
+   {
+    "tekst": "K′ = K",
+    "juist": false,
+    "waarom": "K is niet behouden."
+   },
+   {
+    "tekst": "K′ = 2K/3",
+    "juist": false,
+    "waarom": "Verhouding omgekeerd."
+   },
+   {
+    "tekst": "K′ = 9K/4",
+    "juist": false,
+    "waarom": "Alleen ω′² zonder de daling van I."
+   }
+  ],
+  "redeneringen": [
+   {
+    "tekst": "L behouden; K = L²/(2I) is omgekeerd evenredig met I: K′ = 3K/2.",
+    "soort": "sluitend",
+    "waarom": "Volledig."
+   },
+   {
+    "tekst": "Het systeem draait sneller, dus K stijgt.",
+    "soort": "onvolledig",
+    "waarom": "Geen factor."
+   },
+   {
+    "tekst": "Geen uitwendig moment, dus ook K behouden.",
+    "soort": "denkfout",
+    "waarom": "Alleen L is behouden.",
+    "fout": "kinetische-energie-behouden"
+   }
+  ],
+  "onvolledig": false,
+  "bron": "00 Oude examens/apollonia_biofysica.md; Z2 A2",
+  "teControleren": false
+ },
+ {
+  "id": "2025-01-3",
+  "zitting": "2024-2025 januari",
+  "nr": 3,
+  "tekst": "Vijf juist/fout-vragen over de wet van Bernoulli: (1) je kan ze afleiden uit het arbeid-energie theorema; (2) je kan ze zien als de wet van behoud van mechanische energie bij rotaties; (3) ze toont aan dat je een lagere snelheid hebt bij een hogere viscositeit; (4) je kan ze gebruiken om de snelheid bij de opening van een vat te bepalen; (5) niet overgeleverd.",
+  "hoofdstuk": "H4",
+  "vraagsoort": 4,
+  "z2": "A3",
+  "aangevuld": "Stelling 5 is niet overgeleverd.",
+  "antwoord": "1 juist, 2 fout, 3 fout, 4 juist",
+  "modelantwoord": "Bernoulli volgt uit het arbeid-energie theorema (arbeid van drukken en zwaartekracht = ΔK). Het is energiebehoud voor een stromend fluïdum, niet voor rotaties. Ze veronderstelt een niet-viskeuze stroming (viscositeit: Poiseuille). Torricelli (v = √(2gh)) volgt eruit.",
+  "stellingen": [
+   {
+    "tekst": "Je kan ze afleiden uit het arbeid-energie theorema.",
+    "juist": true,
+    "waarom": "Drukken en zwaartekracht leveren arbeid op een stukje vloeistof; samen ΔK."
+   },
+   {
+    "tekst": "Je kan ze zien als de wet van behoud van mechanische energie bij rotaties.",
+    "juist": false,
+    "waarom": "Het is energiebehoud voor een stromend fluïdum, niet voor rotaties."
+   },
+   {
+    "tekst": "Ze toont aan dat je een lagere snelheid hebt bij een hogere viscositeit.",
+    "juist": false,
+    "waarom": "Bernoulli veronderstelt een niet-viskeuze stroming."
+   },
+   {
+    "tekst": "Je kan ze gebruiken om de snelheid bij de opening van een vat te bepalen.",
+    "juist": true,
+    "waarom": "Wet van Torricelli: v = √(2gh)."
+   }
+  ],
+  "onvolledig": true,
+  "bron": "00 Oude examens/apollonia_biofysica.md; Z2 A3",
+  "teControleren": false
+ },
+ {
+  "id": "2025-01-4",
+  "zitting": "2024-2025 januari",
+  "nr": 4,
+  "tekst": "Twee meerkeuzevragen over ionen in elektrolyten: (a) welke zijn de twee belangrijkste krachten die erop inwerken: elektrische en wrijving / elektrische en zwaartekracht / magnetische en zwaartekracht; (b) wat heeft geen invloed op de mobiliteit: de lading, de viscositeit, de elektrische kracht of de grootte van het deeltje?",
+  "hoofdstuk": "H6",
+  "vraagsoort": 5,
+  "z2": "A4",
+  "aangevuld": "",
+  "antwoord": "(a) elektrische kracht en wrijving; (b) de elektrische kracht",
+  "modelantwoord": "(a) qE versnelt het ion, de Stokes-wrijving 6πηrv remt het af; in evenwicht een constante driftsnelheid. Zwaartekracht en magnetische kracht zijn verwaarloosbaar of afwezig. (b) μ = v_D/E = q/(6πηr): hangt af van q, η en r; als snelheid per eenheid veld valt de sterkte van het veld (en dus de kracht) eruit.",
+  "opties": [
+   {
+    "tekst": "(a) elektrisch en wrijving; (b) de elektrische kracht",
+    "juist": true,
+    "waarom": "μ = q/(6πηr)."
+   },
+   {
+    "tekst": "(a) elektrisch en zwaartekracht; (b) de elektrische kracht",
+    "juist": false,
+    "waarom": "De zwaartekracht is verwaarloosbaar."
+   },
+   {
+    "tekst": "(a) elektrisch en wrijving; (b) de viscositeit",
+    "juist": false,
+    "waarom": "η staat in μ = q/(6πηr)."
+   },
+   {
+    "tekst": "(a) magnetisch en zwaartekracht; (b) de grootte van het deeltje",
+    "juist": false,
+    "waarom": "Er is geen magnetische kracht en r bepaalt μ wel."
+   }
+  ],
+  "redeneringen": [
+   {
+    "tekst": "Elektrische kracht qE en Stokes-wrijving 6πηrv; μ = v_D/E = q/(6πηr) is per eenheid veld, dus de kracht valt eruit.",
+    "soort": "sluitend",
+    "waarom": "Volledig."
+   },
+   {
+    "tekst": "Het ion wordt door het veld getrokken en door de vloeistof afgeremd.",
+    "soort": "onvolledig",
+    "waarom": "Beantwoordt (b) niet met de formule."
+   },
+   {
+    "tekst": "Een grotere elektrische kracht maakt het ion beweeglijker, dus de kracht beïnvloedt μ.",
+    "soort": "denkfout",
+    "waarom": "Verwart driftsnelheid met mobiliteit."
+   }
+  ],
+  "onvolledig": false,
+  "bron": "00 Oude examens/apollonia_biofysica.md; Z2 A4",
+  "teControleren": false
+ },
+ {
+  "id": "2025-01-5",
+  "zitting": "2024-2025 januari",
+  "nr": 5,
+  "tekst": "Zes staande golven op een snaar met twee vaste uiteinden: frequentie bepalen en rangschikken van groot naar klein. Alles gelijk (massa snaar, spankracht…) behalve de lengte van de snaar en de amplitude.",
+  "hoofdstuk": "H5",
+  "vraagsoort": 3,
+  "z2": "A5",
+  "aangevuld": "De concrete lengtes en aantallen buiken zijn niet overgeleverd.",
+  "antwoord": "Rangschikken volgens n/l; de amplitude speelt geen rol.",
+  "modelantwoord": "Gelijke μ en F_T geven dezelfde golfsnelheid v = √(F_T/μ). Tel de buiken n en gebruik f_n = nv/(2l): rangschik volgens n/l. De amplitude bepaalt hoe hard, niet hoe snel de snaar trilt.",
+  "onvolledig": true,
+  "bron": "00 Oude examens/apollonia_biofysica.md; Z2 A5",
+  "teControleren": false
+ },
+ {
+  "id": "2025-01-6",
+  "zitting": "2024-2025 januari",
+  "nr": 6,
+  "tekst": "Volumedebiet bepalen; straal, lengte, drukverschil en viscositeit gegeven.",
+  "hoofdstuk": "H4",
+  "vraagsoort": 2,
+  "z2": "A6",
+  "aangevuld": "Getallen aangevuld in Z2: η = 4·10⁻³ Pa·s, a = 2,0 mm, L = 10 cm, ΔP = 1,0 kPa.",
+  "antwoord": "Q ≈ 1,6·10⁻⁵ m³/s ≈ 16 mL/s (met de aangevulde getallen)",
+  "modelantwoord": "Poiseuille: Q = πΔPa⁴/(8ηL) = π·1000·(2·10⁻³)⁴/(8·4·10⁻³·0,10) = 1,6·10⁻⁵ m³/s. Let op: de straal (niet de diameter) tot de vierde macht.",
+  "opties": [
+   {
+    "tekst": "16 mL/s",
+    "juist": true,
+    "waarom": "Poiseuille met de straal."
+   },
+   {
+    "tekst": "250 mL/s",
+    "juist": false,
+    "waarom": "Diameter in plaats van straal (factor 16)."
+   },
+   {
+    "tekst": "0,16 mL/s",
+    "juist": false,
+    "waarom": "Lengte in cm in plaats van m."
+   }
+  ],
+  "redeneringen": [
+   {
+    "tekst": "Q = πΔPa⁴/(8ηL) met a = 2 mm: 1,6·10⁻⁵ m³/s.",
+    "soort": "sluitend",
+    "waarom": "Wet + juiste straal."
+   },
+   {
+    "tekst": "Debiet stijgt met druk en straal en daalt met viscositeit en lengte.",
+    "soort": "onvolledig",
+    "waarom": "Geen formule of getal."
+   },
+   {
+    "tekst": "Q = πΔPd⁴/(8ηL) met d = 4 mm.",
+    "soort": "denkfout",
+    "waarom": "Diameter in plaats van straal.",
+    "fout": "diameter-ipv-straal"
+   }
+  ],
+  "onvolledig": true,
+  "bron": "00 Oude examens/apollonia_biofysica.md; Z2 A6",
+  "teControleren": false
+ },
+ {
+  "id": "2025-01-7",
+  "zitting": "2024-2025 januari",
+  "nr": 7,
+  "tekst": "Grafiek van compliantie (volume) in functie van drukverschil met 4 curves: compliantie bij een bepaald drukverschil bepalen en rangschikken.",
+  "hoofdstuk": "H3",
+  "vraagsoort": 6,
+  "z2": "A7",
+  "aangevuld": "De curves zelf zijn niet overgeleverd.",
+  "antwoord": "C = ΔV/ΔP = helling van V(P) bij de gevraagde druk; de steilste curve heeft de grootste compliantie.",
+  "modelantwoord": "Compliantie is C = ΔV/ΔP. Met V op de y-as is C de helling: lees die af bij de gevraagde druk (de curves zijn niet lineair; bij hoge druk is C meestal kleiner). Rangschik van steil naar vlak.",
+  "onvolledig": true,
+  "bron": "00 Oude examens/apollonia_biofysica.md; Z2 A7",
+  "teControleren": false
+ },
+ {
+  "id": "2025-01-8",
+  "zitting": "2024-2025 januari",
+  "nr": 8,
+  "tekst": "Vier gelijkzijdige driehoeken met op elk hoekpunt een lading: resulterende kracht op de lading linksonder bepalen en rangschikken op grootte.",
+  "hoofdstuk": "H6",
+  "vraagsoort": 3,
+  "z2": "A8",
+  "aangevuld": "De ladingcombinaties zijn niet overgeleverd.",
+  "antwoord": "Vectorieel optellen: hoek 60° tussen twee gelijke soort krachten geeft √3·F, hoek 120° geeft F.",
+  "modelantwoord": "Per andere lading een Coulombkracht kq₁q₂/a² (weg bij gelijk teken, ernaartoe bij tegengesteld). De twee krachten maken 60° (allebei afstotend of allebei aantrekkend) of 120° (één van elk). Even groot: 60° geeft √3·F ≈ 1,73F, 120° geeft F. Bij ongelijke ladingen via componenten.",
+  "onvolledig": true,
+  "bron": "00 Oude examens/apollonia_biofysica.md; Z2 A8",
+  "teControleren": false
+ },
+ {
+  "id": "2025-her-1",
+  "zitting": "2024-2025 herexamen",
+  "nr": 1,
+  "tekst": "Vijf juist/fout-stellingen over L = Iω met een bal die op een berg rolt.",
+  "hoofdstuk": "H2",
+  "vraagsoort": 4,
+  "z2": "A9",
+  "aangevuld": "De stellingen zijn in Z2 gereconstrueerd.",
+  "antwoord": "Zie stellingen: L daalt (fout), v = rω (juist), holle bal komt hoger (dus de stelling 'minder hoog' is fout), K = translatie + rotatie (juist).",
+  "modelantwoord": "De bal vertraagt, dus ω en L = Iω dalen: er werkt een krachtmoment (wrijving aan het contactpunt). Rollen zonder slippen: v = rω. Een holle bal heeft bij dezelfde v meer rotatie-energie en komt dus hoger. K_tot = ½mv² + ½Iω².",
+  "stellingen": [
+   {
+    "tekst": "Het impulsmoment rond de as van de bal blijft constant.",
+    "juist": false,
+    "waarom": "ω daalt, dus L = Iω daalt: er werkt een krachtmoment."
+   },
+   {
+    "tekst": "Bij rollen zonder slippen is v = rω.",
+    "juist": true,
+    "waarom": "Rolvoorwaarde."
+   },
+   {
+    "tekst": "Een holle bal komt minder hoog dan een volle bal met dezelfde beginsnelheid.",
+    "juist": false,
+    "waarom": "De holle bal heeft meer rotatie-energie en komt hoger."
+   },
+   {
+    "tekst": "De totale kinetische energie is de som van translatie- en rotatie-energie.",
+    "juist": true,
+    "waarom": "K = ½mv² + ½Iω²."
+   }
+  ],
+  "onvolledig": true,
+  "bron": "00 Oude examens/apollonia_biofysica.md; Z2 A9",
+  "teControleren": false
+ },
+ {
+  "id": "2025-her-2",
+  "zitting": "2024-2025 herexamen",
+  "nr": 2,
+  "tekst": "Potentiaal(energie) van 3 puntladingen +q, +2q en -q op een rechte. Afstand q–2q = d/3, q–(-q) = d, 2q–(-q) = 2d/3. Opties: U = -kq²/d, -2kq²/d, 2kq²/d, 3kq²/d, 6kq²/d.",
+  "hoofdstuk": "H6",
+  "vraagsoort": 2,
+  "z2": "A10",
+  "aangevuld": "",
+  "antwoord": "U = 2kq²/d",
+  "modelantwoord": "Potentiële energie is een scalar: tel per paar kq₁q₂/r met teken. U = k[2q²/(d/3) − q²/d − 2q²/(2d/3)] = (kq²/d)(6 − 1 − 3) = 2kq²/d. Drie ladingen, dus drie paren.",
+  "opties": [
+   {
+    "tekst": "U = −kq²/d",
+    "juist": false,
+    "waarom": "Alleen het paar q en −q."
+   },
+   {
+    "tekst": "U = −2kq²/d",
+    "juist": false,
+    "waarom": "Tekenfout."
+   },
+   {
+    "tekst": "U = 2kq²/d",
+    "juist": true,
+    "waarom": "6 − 1 − 3 = 2."
+   },
+   {
+    "tekst": "U = 3kq²/d",
+    "juist": false,
+    "waarom": "Rekenfout bij een paar."
+   },
+   {
+    "tekst": "U = 6kq²/d",
+    "juist": false,
+    "waarom": "Alleen het paar q en 2q."
+   }
+  ],
+  "redeneringen": [
+   {
+    "tekst": "U = Σ_paren kq_iq_j/r_ij met tekens: (kq²/d)(6 − 1 − 3) = 2kq²/d.",
+    "soort": "sluitend",
+    "waarom": "Drie paren met teken."
+   },
+   {
+    "tekst": "Potentiële energie tel je op per paar.",
+    "soort": "onvolledig",
+    "waarom": "Juist, niet uitgerekend."
+   },
+   {
+    "tekst": "Alleen de twee positieve ladingen stoten af en dragen bij: 6kq²/d.",
+    "soort": "denkfout",
+    "waarom": "Paren met −q vergeten."
+   }
+  ],
+  "onvolledig": false,
+  "bron": "00 Oude examens/apollonia_biofysica.md; Z2 A10",
+  "teControleren": false
+ },
+ {
+  "id": "2025-her-3",
+  "zitting": "2024-2025 herexamen",
+  "nr": 3,
+  "tekst": "Geluidsgolf en grafiek gegeven: bereken de (golf)lengte.",
+  "hoofdstuk": "H5",
+  "vraagsoort": 6,
+  "z2": "A11",
+  "aangevuld": "Grafiek niet overgeleverd; Z2 geeft een voorbeeld (T = 2,5 ms).",
+  "antwoord": "Plaats op de x-as: λ rechtstreeks aflezen; tijd op de x-as: T aflezen en λ = vT (343 m/s).",
+  "modelantwoord": "Kijk eerst wat op de x-as staat. Plaats: λ = afstand tussen twee toppen. Tijd: periode T aflezen en λ = vT = v/f. Voorbeeld: T = 2,5 ms → f = 400 Hz → λ = 343/400 = 0,86 m.",
+  "onvolledig": true,
+  "bron": "00 Oude examens/apollonia_biofysica.md; Z2 A11",
+  "teControleren": false
+ },
+ {
+  "id": "2025-her-4",
+  "zitting": "2024-2025 herexamen",
+  "nr": 4,
+  "tekst": "Twee buizen, één met viskeuze vloeistof (punten 1-3) en één met niet-viskeuze (4-6): hoe verhouden v1-v6 zich tot elkaar?",
+  "hoofdstuk": "H4",
+  "vraagsoort": 5,
+  "z2": "A12",
+  "aangevuld": "Posities aangenomen: 1 en 4 tegen de wand, 2 en 5 halfweg, 3 en 6 in het midden.",
+  "antwoord": "v₁ = 0 < v₂ < v₃ (parabolisch, v₂ = 3v₃/4); v₄ = v₅ = v₆",
+  "modelantwoord": "Viskeus: parabolisch profiel v(r) ∝ a² − r², nul tegen de wand, maximaal in het midden. Niet-viskeus: overal dezelfde snelheid. Bij hetzelfde debiet is v₃ twee keer de gemiddelde snelheid, dus twee keer v₄ (aanvulling).",
+  "opties": [
+   {
+    "tekst": "v₁ < v₂ < v₃ en v₄ = v₅ = v₆",
+    "juist": true,
+    "waarom": "Parabolisch vs vlak profiel."
+   },
+   {
+    "tekst": "v₁ = v₂ = v₃ en v₄ < v₅ < v₆",
+    "juist": false,
+    "waarom": "Omgekeerd."
+   },
+   {
+    "tekst": "Alle zes gelijk",
+    "juist": false,
+    "waarom": "Viscositeit geeft een profiel."
+   },
+   {
+    "tekst": "v₁ > v₂ > v₃",
+    "juist": false,
+    "waarom": "Tegen de wand is v nul."
+   }
+  ],
+  "redeneringen": [
+   {
+    "tekst": "Viscositeit: de laag tegen de wand staat stil en elke laag remt de volgende af: parabolisch profiel. Zonder viscositeit geen wrijving tussen lagen: uniform profiel.",
+    "soort": "sluitend",
+    "waarom": "Volledig."
+   },
+   {
+    "tekst": "In het midden stroomt het sneller.",
+    "soort": "onvolledig",
+    "waarom": "Zegt niets over de niet-viskeuze buis."
+   },
+   {
+    "tekst": "Bernoulli: waar de snelheid groter is, is de druk lager, dus in het midden is v kleiner.",
+    "soort": "denkfout",
+    "waarom": "Bernoulli geldt net niet voor viskeuze stroming."
+   }
+  ],
+  "onvolledig": true,
+  "bron": "00 Oude examens/apollonia_biofysica.md; Z2 A12",
+  "teControleren": false
+ },
+ {
+  "id": "2025-her-5",
+  "zitting": "2024-2025 herexamen",
+  "nr": 5,
+  "tekst": "Iets met 4 auto's met massa m en kracht N: snelheid berekenen (onvolledig overgeleverd).",
+  "hoofdstuk": "H1",
+  "vraagsoort": 2,
+  "z2": "A14",
+  "aangevuld": "Niet aan te vullen.",
+  "antwoord": "Niet beantwoordbaar: te onvolledig overgeleverd.",
+  "modelantwoord": "Z2 vermeldt deze vraag als niet beantwoordbaar. Vermoedelijk een toepassing van Newton of het arbeid-energie theorema (voorkennis), maar de gegevens ontbreken.",
+  "onvolledig": true,
+  "bron": "00 Oude examens/apollonia_biofysica.md; Z2 A14",
+  "teControleren": true,
+  "twijfel": "Hoofdstuk en vraagsoort zijn een gok; de vraag is niet overgeleverd."
+ },
+ {
+  "id": "2025-her-6",
+  "zitting": "2024-2025 herexamen",
+  "nr": 6,
+  "tekst": "Stalen staaf hangt aan het plafond (2 m lang, 2 mm breed); er werkt een horizontale kracht F op; E en G gegeven: hoeveel verplaatst de staaf?",
+  "hoofdstuk": "H3",
+  "vraagsoort": 2,
+  "z2": "A13",
+  "aangevuld": "Gereconstrueerd: kracht aan het onderste uiteinde, G_staal = 80·10⁹ N/m², 2 mm = diameter.",
+  "antwoord": "ΔL = (1/G)(F/A)L₀ ≈ 8·10⁻⁶·F m",
+  "modelantwoord": "De kracht ligt evenwijdig aan de doorsnede waarop ze aangrijpt: afschuiving, dus G (niet E). A is de doorsnede π(10⁻³)², niet het zijvlak. ΔL = F·2/(80·10⁹·π·10⁻⁶) ≈ 8·10⁻⁶·F m.",
+  "opties": [
+   {
+    "tekst": "ΔL = (1/G)(F/A)L₀ met A = doorsnede",
+    "juist": true,
+    "waarom": "Afschuiving."
+   },
+   {
+    "tekst": "ΔL = (1/E)(F/A)L₀ met A = doorsnede",
+    "juist": false,
+    "waarom": "E hoort bij trek/druk."
+   },
+   {
+    "tekst": "ΔL = (1/G)(F/A)L₀ met A = zijvlak",
+    "juist": false,
+    "waarom": "Verkeerde oppervlakte."
+   }
+  ],
+  "redeneringen": [
+   {
+    "tekst": "Kracht evenwijdig aan het vlak waarop ze aangrijpt: afschuiving met G en A = doorsnede.",
+    "soort": "sluitend",
+    "waarom": "Volledig."
+   },
+   {
+    "tekst": "Spanning = modulus × vervorming.",
+    "soort": "onvolledig",
+    "waarom": "Kiest geen modulus."
+   },
+   {
+    "tekst": "Een staaf rekt volgens Young: gebruik E.",
+    "soort": "denkfout",
+    "waarom": "E i.p.v. G.",
+    "fout": "E-ipv-G"
+   }
+  ],
+  "onvolledig": true,
+  "bron": "00 Oude examens/apollonia_biofysica.md; Z2 A13",
+  "teControleren": false
+ },
+ {
+  "id": "2023-24-1",
+  "zitting": "2023-2024",
+  "nr": 1,
+  "tekst": "Juist/fout over infrarood: een IR-beeld heeft dezelfde kleuren als een normaal beeld; IR kan je pas waarnemen als het donker is; IR wordt uitgezonden door objecten; IR kan niet worden waargenomen in de ruimte omdat daar vacuüm is; hoe warmer een voorwerp, hoe meer IR het uitstraalt.",
+  "hoofdstuk": "H5",
+  "vraagsoort": 4,
+  "z2": "A15",
+  "aangevuld": "",
+  "antwoord": "fout, fout, juist, fout, juist",
+  "modelantwoord": "Een thermische camera kleurt volgens intensiteit (temperatuur). Voorwerpen zenden altijd IR uit, ook in het licht. Elk voorwerp op een temperatuur zendt EM-straling uit (rond 10 µm bij 0–50 °C). EM-golven hebben geen medium nodig. Warmer = meer straling en bij kortere golflengte.",
+  "stellingen": [
+   {
+    "tekst": "Een IR-beeld heeft dezelfde kleuren als een normaal beeld.",
+    "juist": false,
+    "waarom": "Kleuren volgens intensiteit/temperatuur."
+   },
+   {
+    "tekst": "IR kan je pas waarnemen als het donker is.",
+    "juist": false,
+    "waarom": "IR wordt altijd uitgezonden."
+   },
+   {
+    "tekst": "IR wordt uitgezonden door objecten.",
+    "juist": true,
+    "waarom": "Elk voorwerp op een temperatuur zendt EM-straling uit."
+   },
+   {
+    "tekst": "IR kan niet worden waargenomen in de ruimte omdat daar vacuüm is.",
+    "juist": false,
+    "waarom": "EM-golven hebben geen medium nodig."
+   },
+   {
+    "tekst": "Hoe warmer een voorwerp, hoe meer IR het uitstraalt.",
+    "juist": true,
+    "waarom": "Meer straling bij kortere golflengte."
+   }
+  ],
+  "onvolledig": false,
+  "bron": "00 Oude examens/apollonia_biofysica.md; Z2 A15",
+  "teControleren": false
+ },
+ {
+  "id": "2023-24-2",
+  "zitting": "2023-2024",
+  "nr": 2,
+  "tekst": "Homogeen elektrisch veld (y- en x-as): meerkeuze over het verloop van de potentiaal in een grafiek.",
+  "hoofdstuk": "H6",
+  "vraagsoort": 6,
+  "z2": "A16",
+  "aangevuld": "Aangenomen: veld langs de x-as.",
+  "antwoord": "V(x): dalende rechte met helling −E; V(y): horizontale lijn.",
+  "modelantwoord": "ΔV = −EΔx: in de richting van het veld daalt V lineair. Loodrecht op het veld verandert V niet. Waar de nul ligt, is een vrije keuze; alleen de helling ligt vast.",
+  "opties": [
+   {
+    "tekst": "V(x) dalende rechte, V(y) horizontaal",
+    "juist": true,
+    "waarom": "ΔV = −EΔx."
+   },
+   {
+    "tekst": "V(x) stijgende rechte, V(y) horizontaal",
+    "juist": false,
+    "waarom": "Tekenfout."
+   },
+   {
+    "tekst": "V(x) horizontaal, V(y) dalende rechte",
+    "juist": false,
+    "waarom": "Richtingen verwisseld."
+   },
+   {
+    "tekst": "V(x) daalt als 1/x",
+    "juist": false,
+    "waarom": "Dat is een puntlading, geen uniform veld."
+   }
+  ],
+  "redeneringen": [
+   {
+    "tekst": "In een uniform veld E langs x: ΔV = −EΔx (lineair dalend); langs y is de verplaatsing loodrecht op E, dus ΔV = 0.",
+    "soort": "sluitend",
+    "waarom": "Volledig."
+   },
+   {
+    "tekst": "De potentiaal verandert langs het veld.",
+    "soort": "onvolledig",
+    "waarom": "Geen richting of vorm."
+   },
+   {
+    "tekst": "De potentiaal stijgt in de richting van het veld.",
+    "soort": "denkfout",
+    "waarom": "Tekenfout."
+   }
+  ],
+  "onvolledig": true,
+  "bron": "00 Oude examens/apollonia_biofysica.md; Z2 A16",
+  "teControleren": false
+ },
+ {
+  "id": "2023-24-3",
+  "zitting": "2023-2024",
+  "nr": 3,
+  "tekst": "Reuzenrad met R = 12 m, 3 omwentelingen per minuut: versnelling in het laagste punt en of de (netto)kracht naar boven of naar onder gericht is (antwoord ongeveer 1,2 m/s²).",
+  "hoofdstuk": "H2",
+  "vraagsoort": 2,
+  "z2": "A17",
+  "aangevuld": "De vraag sprak van constante hoekversnelling; bedoeld is constante hoeksnelheid.",
+  "antwoord": "a ≈ 1,2 m/s², naar boven",
+  "modelantwoord": "ω = 3·2π/60 = 0,314 rad/s; a_cp = ω²R = 1,18 m/s². Eenparige cirkelbeweging: versnelling en nettokracht wijzen naar het middelpunt, in het laagste punt dus omhoog (N − mg = ma_cp).",
+  "opties": [
+   {
+    "tekst": "1,2 m/s², naar boven",
+    "juist": true,
+    "waarom": "a_cp = ω²R naar het middelpunt."
+   },
+   {
+    "tekst": "1,2 m/s², naar onder",
+    "juist": false,
+    "waarom": "Middelpunt ligt boven."
+   },
+   {
+    "tekst": "0 m/s²",
+    "juist": false,
+    "waarom": "a_cp is er altijd."
+   },
+   {
+    "tekst": "108 m/s², naar boven",
+    "juist": false,
+    "waarom": "Toeren per minuut niet omgerekend."
+   }
+  ],
+  "redeneringen": [
+   {
+    "tekst": "a_cp = ω²R met ω = 0,314 rad/s: 1,18 m/s², naar het middelpunt (omhoog).",
+    "soort": "sluitend",
+    "waarom": "Volledig."
+   },
+   {
+    "tekst": "Het rad draait traag, dus kleine versnelling.",
+    "soort": "onvolledig",
+    "waarom": "Geen getal of richting."
+   },
+   {
+    "tekst": "Constante snelheid, dus geen versnelling.",
+    "soort": "denkfout",
+    "waarom": "Richtingverandering.",
+    "fout": "acp-vergeten-bij-alfa-nul"
+   }
+  ],
+  "onvolledig": false,
+  "bron": "00 Oude examens/apollonia_biofysica.md; Z2 A17",
+  "teControleren": false
+ },
+ {
+  "id": "2023-24-4",
+  "zitting": "2023-2024",
+  "nr": 4,
+  "tekst": "Aorta (lengte \"300\", diameter 15 mm) splitst in 4 slagaders (lengte \"80\", diameter 5 mm): verhouding stromingsweerstand R_tot(4 slagaders)/R(aorta). Tip: serie R = R1 + R2, parallel 1/R = 1/R1 + 1/R2. (Eenheid van de lengte werd als \"nm\" overgeleverd, vermoedelijk mm.)",
+  "hoofdstuk": "H4",
+  "vraagsoort": 2,
+  "z2": "A18",
+  "aangevuld": "Lengtes in mm aangenomen.",
+  "antwoord": "≈ 5,4",
+  "modelantwoord": "R = 8ηL/(πa⁴) ∝ L/a⁴. Aorta 300/7,5⁴ = 0,0948; één slagader 80/2,5⁴ = 2,048; vier parallel: 2,048/4 = 0,512. Verhouding 0,512/0,0948 = 5,4. De straal (helft van de diameter) telt tot de vierde macht.",
+  "opties": [
+   {
+    "tekst": "≈ 5,4",
+    "juist": true,
+    "waarom": "Parallel, a⁴."
+   },
+   {
+    "tekst": "≈ 86",
+    "juist": false,
+    "waarom": "Vier slagaders in serie (4R) in plaats van parallel (R/4)."
+   },
+   {
+    "tekst": "≈ 0,19",
+    "juist": false,
+    "waarom": "Verhouding omgekeerd."
+   },
+   {
+    "tekst": "≈ 0,6",
+    "juist": false,
+    "waarom": "Straal in het kwadraat."
+   }
+  ],
+  "redeneringen": [
+   {
+    "tekst": "R ∝ L/a⁴; vier gelijke weerstanden parallel geven R/4; verhouding 0,512/0,0948 = 5,4.",
+    "soort": "sluitend",
+    "waarom": "Volledig."
+   },
+   {
+    "tekst": "Smalle vaten hebben een grote weerstand.",
+    "soort": "onvolledig",
+    "waarom": "Geen berekening."
+   },
+   {
+    "tekst": "Vier vaten in serie: R_tot = 4R.",
+    "soort": "denkfout",
+    "waarom": "Vertakking is parallel."
+   }
+  ],
+  "onvolledig": false,
+  "bron": "00 Oude examens/apollonia_biofysica.md; Z2 A18",
+  "teControleren": false
+ },
+ {
+  "id": "2023-24-5",
+  "zitting": "2023-2024",
+  "nr": 5,
+  "tekst": "Volle cilinder rolt zonder slippen van een helling met hoogte h: formule voor de hoeksnelheid onderaan (enkel symbolen).",
+  "hoofdstuk": "H2",
+  "vraagsoort": 1,
+  "z2": "A19",
+  "aangevuld": "",
+  "antwoord": "ω = (1/R)√(4gh/3)",
+  "modelantwoord": "mgh = ½mv² + ½(½mR²)(v/R)² = ¾mv² → v = √(4gh/3), ω = v/R. Behoud van energie met translatie én rotatie; de massa valt weg.",
+  "opties": [
+   {
+    "tekst": "ω = (1/R)√(4gh/3)",
+    "juist": true,
+    "waarom": "Volle cilinder."
+   },
+   {
+    "tekst": "ω = (1/R)√(2gh)",
+    "juist": false,
+    "waarom": "Rotatie-energie vergeten."
+   },
+   {
+    "tekst": "ω = (1/R)√(gh)",
+    "juist": false,
+    "waarom": "I = mR² gebruikt."
+   },
+   {
+    "tekst": "ω = √(4gh/3)",
+    "juist": false,
+    "waarom": "Dat is v, niet ω."
+   }
+  ],
+  "redeneringen": [
+   {
+    "tekst": "mgh = ½mv² + ½Iω² met I = mR²/2 en v = Rω.",
+    "soort": "sluitend",
+    "waarom": "Volledig."
+   },
+   {
+    "tekst": "Potentiële energie wordt kinetische energie.",
+    "soort": "onvolledig",
+    "waarom": "Twee soorten K niet vermeld."
+   },
+   {
+    "tekst": "mgh = ½mv².",
+    "soort": "denkfout",
+    "waarom": "Rotatie-energie vergeten.",
+    "fout": "rotatie-energie-vergeten"
+   }
+  ],
+  "onvolledig": false,
+  "bron": "00 Oude examens/apollonia_biofysica.md; Z2 A19",
+  "teControleren": false
+ },
+ {
+  "id": "2023-24-6",
+  "zitting": "2023-2024",
+  "nr": 6,
+  "tekst": "Twee dezelfde bakstenen helemaal onder water, één net onder het oppervlak en één op 1 m diepte: is de kracht om ze in rust te houden gelijk? Leg uit.",
+  "hoofdstuk": "H4",
+  "vraagsoort": 5,
+  "z2": "A20",
+  "aangevuld": "",
+  "antwoord": "Ja, gelijk.",
+  "modelantwoord": "F = G − F_B. G is gelijk. F_B = ρ_water·g·V_sub hangt alleen van ρ en het ondergedompelde volume af. Dieper is de druk boven én onder groter met hetzelfde bedrag ρgh, dus het drukverschil (en de stuwkracht) blijft. Wie dat tweede deel wegliet, kreeg maar een deel van de punten.",
+  "opties": [
+   {
+    "tekst": "Gelijk",
+    "juist": true,
+    "waarom": "Stuwkracht hangt niet van de diepte af."
+   },
+   {
+    "tekst": "Groter voor de diepe steen",
+    "juist": false,
+    "waarom": "Grotere druk, maar boven én onder."
+   },
+   {
+    "tekst": "Kleiner voor de diepe steen",
+    "juist": false,
+    "waarom": "Geen reden."
+   }
+  ],
+  "redeneringen": [
+   {
+    "tekst": "F = G − F_B met F_B = ρgV; het drukverschil tussen onder- en bovenkant is onafhankelijk van de diepte.",
+    "soort": "sluitend",
+    "waarom": "Beide delen van de uitleg."
+   },
+   {
+    "tekst": "Archimedes: F_B = ρgV, gelijk voor beide.",
+    "soort": "onvolledig",
+    "waarom": "Zonder uitleg waarom de grotere druk geen rol speelt (deelpunten)."
+   },
+   {
+    "tekst": "Dieper is de druk groter, dus de stuwkracht ook.",
+    "soort": "denkfout",
+    "waarom": "De druk stijgt boven én onder."
+   }
+  ],
+  "onvolledig": false,
+  "bron": "00 Oude examens/apollonia_biofysica.md; Z2 A20",
+  "teControleren": false
+ },
+ {
+  "id": "2023-24-7",
+  "zitting": "2023-2024",
+  "nr": 7,
+  "tekst": "Actiepotentiaal met grafiek: juist/fout + uitleg over depolarisatie, hyperpolarisatie, de Na+/K+-pomp en de negativiteit van de cel. Wanneer werken de pompen en wanneer niet?",
+  "hoofdstuk": "H6",
+  "vraagsoort": 4,
+  "z2": "A21",
+  "aangevuld": "Stellingen in Z2 gereconstrueerd.",
+  "antwoord": "Zie stellingen.",
+  "modelantwoord": "Depolarisatie: Na⁺-kanalen open, Na⁺ stroomt in, V_m naar E_Na. Hyperpolarisatie is negatiever dan rust. Kort is de binnenkant positief (+30 à +40 mV). De pomp werkt ook in rust (3 Na⁺ uit, 2 K⁺ in, ATP) en compenseert lekstromen. Hyperpolarisatie achter de puls maakt de geleiding eenrichting.",
+  "stellingen": [
+   {
+    "tekst": "Bij de depolarisatie stroomt Na⁺ de cel in.",
+    "juist": true,
+    "waarom": "Spanningsafhankelijke Na⁺-kanalen gaan open."
+   },
+   {
+    "tekst": "Bij hyperpolarisatie wordt de binnenkant van de cel minder negatief.",
+    "juist": false,
+    "waarom": "Hyperpolarisatie is negatiever dan rust."
+   },
+   {
+    "tekst": "Tijdens de actiepotentiaal wordt de binnenkant kortstondig positief.",
+    "juist": true,
+    "waarom": "+30 à +40 mV."
+   },
+   {
+    "tekst": "De Na⁺/K⁺-pomp werkt alleen tijdens de actiepotentiaal.",
+    "juist": false,
+    "waarom": "Ook in rust, tegen de lekstromen."
+   },
+   {
+    "tekst": "Door de hyperpolarisatie kan het signaal maar in één richting lopen.",
+    "juist": true,
+    "waarom": "Achter de puls ligt V_m verder van de drempel."
+   }
+  ],
+  "onvolledig": true,
+  "bron": "00 Oude examens/apollonia_biofysica.md; Z2 A21",
+  "teControleren": true,
+  "twijfel": "Dit deel van H6 werd nog niet in de les behandeld; Z2 steunt op de dia's en een aanvulling over de pomp."
+ },
+ {
+  "id": "2023-24-8",
+  "zitting": "2023-2024",
+  "nr": 8,
+  "tekst": "Grafiek met volume op de x-as en druk op de y-as, vier verlopen: welke heeft de grootste compliantie (volumeverschil gegeven)?",
+  "hoofdstuk": "H3",
+  "vraagsoort": 6,
+  "z2": "A22",
+  "aangevuld": "De curves zijn niet overgeleverd.",
+  "antwoord": "De curve met de kleinste drukstijging voor het gegeven ΔV.",
+  "modelantwoord": "C = ΔV/ΔP. Met P op de y-as is C het omgekeerde van de helling: voor een gegeven ΔV heeft de curve met de kleinste drukstijging (de vlakste) de grootste compliantie.",
+  "onvolledig": true,
+  "bron": "00 Oude examens/apollonia_biofysica.md; Z2 A22",
+  "teControleren": false
+ }
+]

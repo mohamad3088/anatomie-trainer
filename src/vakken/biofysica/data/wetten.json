@@ -1,0 +1,895 @@
+[
+ {
+  "id": "H1-newton",
+  "naam": "Wetten van Newton en de krachten",
+  "hoofdstuk": "H1",
+  "latex": "\\sum \\vec F = m\\vec a",
+  "voorwaarden": [
+   "De nettokracht is de vectorsom van alle krachten op één voorwerp.",
+   "Actie en reactie werken op twee verschillende voorwerpen."
+  ],
+  "valkuilen": [
+   "N is niet automatisch gelijk aan mg.",
+   "Actie en reactie heffen elkaar niet op.",
+   "Statische wrijving is niet altijd μsN, maar zo groot als nodig (max μsN).",
+   "Een touw kan alleen trekken."
+  ],
+  "sectie": "H1 › De wetten van Newton en de krachten",
+  "bron": "H1 › De wetten van Newton en de krachten",
+  "sectieId": "bf1-wetten-newton-krachten"
+ },
+ {
+  "id": "H1-arbeid-energie",
+  "naam": "Arbeid-energie theorema en behoud van mechanische energie",
+  "hoofdstuk": "H1",
+  "latex": "W_{tot} = \\Delta K, \\qquad W = Fd\\cos\\theta, \\qquad K_i + U_i = K_f + U_f",
+  "voorwaarden": [
+   "W_tot is de arbeid van álle krachten samen (de nettokracht).",
+   "Behoud van mechanische energie geldt alleen als enkel conservatieve krachten arbeid leveren."
+  ],
+  "valkuilen": [
+   "Een kracht loodrecht op de verplaatsing levert geen arbeid.",
+   "K hangt af van v²: van 50 naar 100 km/h kost 3 keer zoveel als van 0 naar 50.",
+   "Het nulpunt van U is vrij te kiezen; alleen verschillen tellen."
+  ],
+  "sectie": "H1 › Arbeid, arbeid-energie en vermogen",
+  "bron": "H1 › Arbeid, arbeid-energie en vermogen",
+  "sectieId": "bf1-arbeid-arbeid-energie-vermogen"
+ },
+ {
+  "id": "H1-harmonisch",
+  "naam": "Harmonische trilling",
+  "hoofdstuk": "H1",
+  "latex": "x = A\\cos(\\omega t),\\quad a = -\\omega^2 x,\\quad \\omega = \\frac{2\\pi}{T} = 2\\pi f,\\quad E = \\tfrac12 kA^2",
+  "voorwaarden": [
+   "Er moet een terugroepkracht zijn die evenredig is met de uitwijking (F = −kx)."
+  ],
+  "valkuilen": [
+   "Er is geen punt waar v én a beide nul zijn.",
+   "In één periode legt de massa 4A af, niet 2A.",
+   "ω = 2π/T, niet 2πT."
+  ],
+  "sectie": "H1 › Harmonische trillingen",
+  "bron": "H1 › Harmonische trillingen",
+  "sectieId": "bf1-harmonische-trillingen"
+ },
+ {
+  "id": "H1-coulomb",
+  "naam": "Wet van Coulomb en elektrisch veld",
+  "hoofdstuk": "H1",
+  "latex": "F = k\\frac{|q_1||q_2|}{r^2},\\qquad E = \\frac{F}{q_0},\\qquad U = \\frac{kqq_0}{r}",
+  "voorwaarden": [
+   "Puntladingen; bij meer ladingen superpositie (vectorieel optellen)."
+  ],
+  "valkuilen": [
+   "Krachten en velden zijn vectoren, potentiële energie is een scalar (som over de paren).",
+   "F ∝ 1/r², U ∝ 1/r.",
+   "Het veld hangt niet af van de testlading."
+  ],
+  "sectie": "H1 › Elektrische kracht en elektrisch veld",
+  "bron": "H1 › Elektrische kracht en elektrisch veld",
+  "sectieId": "bf1-elektrische-kracht-elektrisch-veld"
+ },
+ {
+  "id": "H2-centripetaal",
+  "naam": "Centripetaalkracht (eenparige cirkelbeweging)",
+  "hoofdstuk": "H2",
+  "latex": "a_{cp} = \\frac{v^2}{r} = \\omega^2 r,\\qquad \\sum \\vec F = \\frac{mv^2}{r}\\,\\vec e_{cp}",
+  "voorwaarden": [
+   "De centripetaalkracht is de nettokracht (som van de echte krachten), gericht naar het middelpunt."
+  ],
+  "valkuilen": [
+   "Nooit als extra kracht in het rijtje zetten.",
+   "Bij constante grootte van v is er toch een versnelling (richting verandert).",
+   "Bovenaan een verticale cirkel: T + mg; onderaan: T − mg."
+  ],
+  "sectie": "H2 › Cirkelbeweging en centripetaalkracht",
+  "bron": "H2 › Cirkelbeweging en centripetaalkracht",
+  "sectieId": "bf2-waarom-cirkelbeweging-kracht-vraagt"
+ },
+ {
+  "id": "H2-angulair",
+  "naam": "Angulaire grootheden en kinematica bij constante α",
+  "hoofdstuk": "H2",
+  "latex": "v = R\\omega,\\quad a_{tan} = R\\alpha,\\quad a_{cp} = \\omega^2 R,\\quad \\omega^2 = \\omega_0^2 + 2\\alpha\\theta",
+  "voorwaarden": [
+   "v = Rω met R de afstand van het punt tot de as.",
+   "De kinematicaformules gelden alleen bij constante α."
+  ],
+  "valkuilen": [
+   "a_cp bestaat ook als α = 0.",
+   "a_tan en a_cp staan loodrecht: a = √(a_tan² + a_cp²).",
+   "1 omwenteling = 2π rad."
+  ],
+  "sectie": "H2 › Angulaire grootheden",
+  "bron": "H2 › Angulaire grootheden",
+  "sectieId": "bf2-angulaire-grootheden"
+ },
+ {
+  "id": "H2-krachtmoment",
+  "naam": "Krachtmoment (torsie, koppel)",
+  "hoofdstuk": "H2",
+  "latex": "\\tau = R_\\perp F = R F_\\perp = R F \\sin\\theta",
+  "voorwaarden": [
+   "Altijd ten opzichte van een gekozen as.",
+   "Teken: tegen de klok positief."
+  ],
+  "valkuilen": [
+   "Momentarm = loodrechte afstand van de as tot de drager, niet de afstand tot het aangrijpingspunt.",
+   "Eenheid N·m, niet joule.",
+   "sin θ, niet cos θ (θ tussen R en F).",
+   "Een kracht door de as heeft geen moment."
+  ],
+  "sectie": "H2 › Krachtmoment (torsie, koppel)",
+  "bron": "H2 › Krachtmoment (torsie, koppel)",
+  "sectieId": "bf2-wat-bepaalt-of-iets"
+ },
+ {
+  "id": "H2-traagheidsmoment",
+  "naam": "Tweede wet van Newton voor rotaties en traagheidsmoment",
+  "hoofdstuk": "H2",
+  "latex": "\\sum\\tau = I\\alpha,\\qquad I = \\sum m_i r_i^2",
+  "voorwaarden": [
+   "Star voorwerp, rond een vaste as; I rond díe as.",
+   "Gewicht aangrijpend in het massacentrum."
+  ],
+  "valkuilen": [
+   "I is geen massa: het hangt af van vorm, as en hol/vol.",
+   "Bij een katrol met I is a < g en zijn de spankrachten aan beide kanten niet gelijk.",
+   "Traagheidsmomenten zoek je op in het formularium."
+  ],
+  "sectie": "H2 › De tweede wet van Newton voor rotaties",
+  "bron": "H2 › De tweede wet van Newton voor rotaties",
+  "sectieId": "bf2-tweede-wet-newton-voor"
+ },
+ {
+  "id": "H2-rollen",
+  "naam": "Rotationele kinetische energie en rollen zonder slippen",
+  "hoofdstuk": "H2",
+  "latex": "K_{tot} = \\tfrac12 I_{MC}\\omega^2 + \\tfrac12 Mv_{MC}^2,\\qquad v = r\\omega,\\qquad v^2 = \\frac{2gh}{1 + I/(mr^2)}",
+  "voorwaarden": [
+   "Rollen zonder slippen: v = rω, contactpunt staat stil.",
+   "Statische wrijving levert geen arbeid, dus energiebehoud geldt."
+  ],
+  "valkuilen": [
+   "Rotatie-energie niet vergeten.",
+   "Factor 1/2 in mgh voor een uitgestrekt voorwerp (massacentrum).",
+   "Massa en straal vallen weg; alleen I/(mr²) telt."
+  ],
+  "sectie": "H2 › Rotationele kinetische energie, arbeid en rollen",
+  "bron": "H2 › Rotationele kinetische energie, arbeid en rollen",
+  "sectieId": "bf2-rotationele-kinetische-energie-arbeid"
+ },
+ {
+  "id": "H2-impulsmoment-behoud",
+  "naam": "Impulsmoment en behoud van impulsmoment (L = Iω)",
+  "hoofdstuk": "H2",
+  "latex": "L = I\\omega,\\qquad \\sum\\tau = \\frac{dL}{dt},\\qquad K = \\frac{L^2}{2I}",
+  "voorwaarden": [
+   "Het netto uitwendige krachtmoment op het systeem is nul.",
+   "Στ = dL/dt geldt ook als I verandert."
+  ],
+  "valkuilen": [
+   "Behoud vraagt τ = 0, niet F = 0.",
+   "K is niet behouden: bij constante L is K ∝ 1/I.",
+   "ω′ = ωI/I′ (omgekeerd evenredig)."
+  ],
+  "sectie": "H2 › Impulsmoment en behoud van impulsmoment",
+  "bron": "H2 › Impulsmoment en behoud van impulsmoment",
+  "sectieId": "bf2-impulsmoment-behoud-impulsmoment"
+ },
+ {
+  "id": "H2-evenwicht",
+  "naam": "Statisch evenwicht",
+  "hoofdstuk": "H2",
+  "latex": "\\sum F_x = 0,\\quad \\sum F_y = 0,\\quad \\sum\\tau = 0",
+  "voorwaarden": [
+   "Beide voorwaarden samen: geen translatie én geen rotatie.",
+   "Is Στ = 0, dan rond elke as."
+  ],
+  "valkuilen": [
+   "ΣF = 0 alleen is niet genoeg.",
+   "Gewicht van een staaf in het massacentrum (2 kg is de klassieke fout).",
+   "In een scharnier is de richting van de kracht onbekend: twee componenten."
+  ],
+  "sectie": "H2 › Statisch evenwicht en hefbomen",
+  "bron": "H2 › Statisch evenwicht en hefbomen",
+  "sectieId": "bf2-statisch-evenwicht-hefbomen"
+ },
+ {
+  "id": "H2-hefboom",
+  "naam": "Hefboom en spieren (biomechanica)",
+  "hoofdstuk": "H2",
+  "latex": "\\frac{r}{R} = \\frac{F_p}{mg}",
+  "voorwaarden": [
+   "Στ = 0 rond het steunpunt (heffen aan constante ω).",
+   "R = machtarm, r = lastarm."
+  ],
+  "valkuilen": [
+   "Niet massa links = massa rechts, maar het product kracht × arm.",
+   "Spieren hechten dicht bij het gewricht: spierkracht ≫ last.",
+   "Draai je de onderarm, dan worden alle armen even veel korter: F_M blijft gelijk."
+  ],
+  "sectie": "H2 › De hefboom",
+  "bron": "H2 › De hefboom",
+  "sectieId": "bf2-hefboom"
+ },
+ {
+  "id": "H3-thermische-uitzetting",
+  "naam": "Thermische uitzetting",
+  "hoofdstuk": "H3",
+  "latex": "\\Delta L = \\alpha L_0\\Delta T,\\qquad \\Delta V \\approx 3\\alpha V_0\\Delta T = \\beta V_0 \\Delta T",
+  "voorwaarden": [
+   "Kleine αΔT (hogere termen verwaarloosd).",
+   "β ≈ 3α voor vaste stoffen; vloeistoffen en gassen hebben enkel β."
+  ],
+  "valkuilen": [
+   "Gaten zetten mee uit.",
+   "Ook het recipiënt zet uit (pan).",
+   "Water zet uit bij afkoeling van 4 naar 0 °C."
+  ],
+  "sectie": "H3 › Thermische expansie",
+  "bron": "H3 › Thermische expansie",
+  "sectieId": "bf3-principe"
+ },
+ {
+  "id": "H3-diagram",
+  "naam": "Spanning-vervormingsdiagram: evenredigheidsgrens, elasticiteitsgrens, breekpunt",
+  "hoofdstuk": "H3",
+  "latex": "F = k\\Delta l \\;\\text{(tot de evenredigheidsgrens)}",
+  "voorwaarden": [
+   "Hooke geldt alleen tot de evenredigheidsgrens."
+  ],
+  "valkuilen": [
+   "Evenredigheidsgrens ≠ elasticiteitsgrens (die ligt meestal iets verder).",
+   "Maximale verlenging bij het breekpunt.",
+   "Tussen beide grenzen: omkeerbaar maar niet lineair."
+  ],
+  "sectie": "H3 › De wet van Hooke en het spanning-vervormingsdiagram",
+  "bron": "H3 › De wet van Hooke en het spanning-vervormingsdiagram",
+  "sectieId": "bf3-wet-hooke-spanning-vervormingsdiagram"
+ },
+ {
+  "id": "H3-hooke-young",
+  "naam": "Modulus van Young: spanning = E × vervorming",
+  "hoofdstuk": "H3",
+  "latex": "\\frac{F}{A} = E\\,\\frac{\\Delta L}{L_0},\\qquad k = \\frac{EA}{L_0}",
+  "voorwaarden": [
+   "Lineair (elastisch) gebied.",
+   "Trek- en drukspanning gebruiken dezelfde E."
+  ],
+  "valkuilen": [
+   "E is een materiaalconstante, k hangt van het voorwerp af.",
+   "A = πr² met de straal, niet de diameter.",
+   "Vervorming is dimensieloos."
+  ],
+  "sectie": "H3 › Modulus van Young: van k naar een materiaalconstante",
+  "bron": "H3 › Modulus van Young: van k naar een materiaalconstante",
+  "sectieId": "bf3-modulus-young-k-naar"
+ },
+ {
+  "id": "H3-afschuiving",
+  "naam": "Afschuiving (G), uniforme druk (K) en torsie",
+  "hoofdstuk": "H3",
+  "latex": "\\Delta L = \\frac{1}{G}\\frac{F}{A}L_0,\\qquad \\frac{\\Delta V}{V_0} = -\\frac{\\Delta P}{K},\\qquad \\theta = \\frac{\\tau L}{GJ}",
+  "voorwaarden": [
+   "Afschuiving: krachten evenwijdig aan de vlakken waarop ze aangrijpen.",
+   "Uniforme druk aan alle zijden."
+  ],
+  "valkuilen": [
+   "A = oppervlak waarop de kracht werkt, niet het zijvlak.",
+   "Horizontale kracht op een hangende staaf: G, niet E.",
+   "Schuine krachten eerst ontbinden."
+  ],
+  "sectie": "H3 › Vier soorten belasting",
+  "bron": "H3 › Vier soorten belasting",
+  "sectieId": "bf3-vier-soorten-belasting"
+ },
+ {
+  "id": "H3-compliantie",
+  "naam": "Compliantie en elastantie",
+  "hoofdstuk": "H3",
+  "latex": "C = \\frac{\\Delta V}{\\Delta P},\\qquad C = \\frac{1}{E}",
+  "voorwaarden": [
+   "ΔP is de transmurale druk.",
+   "C is alleen constant bij lage transmurale druk."
+  ],
+  "valkuilen": [
+   "V op y-as: C = helling; P op y-as: C = 1/helling.",
+   "Lees af bij de gevraagde druk."
+  ],
+  "sectie": "H3 › Compliantie in de fysiologie",
+  "bron": "H3 › Compliantie in de fysiologie",
+  "sectieId": "bf3-compliantie-fysiologie"
+ },
+ {
+  "id": "H3-laplace",
+  "naam": "Wet van Laplace (wandspanning)",
+  "hoofdstuk": "H3",
+  "latex": "\\frac{T}{b} = R\\,\\Delta p\\;\\text{(cilinder)},\\qquad \\gamma = \\frac{R\\,\\Delta p}{2}\\;\\text{(bol)}",
+  "voorwaarden": [
+   "Δp = transmurale druk (binnen − buiten).",
+   "Cilinder: T/b = RΔp; bol: factor 2 kleiner."
+  ],
+  "valkuilen": [
+   "De straal telt even zwaar als de druk.",
+   "Spankracht per lengte (N/m) ≠ spanning (N/m²).",
+   "Zeepbel: twee oppervlakken, Δp = 4γ/r."
+  ],
+  "sectie": "H3 › Transmurale druk en de wet van Laplace",
+  "bron": "H3 › Transmurale druk en de wet van Laplace",
+  "sectieId": "bf3-principe-2"
+ },
+ {
+  "id": "H3-breuksterkte",
+  "naam": "Breuksterkte",
+  "hoofdstuk": "H3",
+  "latex": "\\left(\\frac{F}{A}\\right)_{max} = \\text{breuksterkte}",
+  "voorwaarden": [
+   "Kies de sterkte van het juiste materiaal én de juiste soort belasting (trek, druk, afschuiving)."
+  ],
+  "valkuilen": [
+   "Moduli (E, G) zijn afleiders bij een breukvraag.",
+   "Waarden zijn indicatief: veiligheidsmarge.",
+   "Diameter → A = πd²/4."
+  ],
+  "sectie": "H3 › Breuksterkte",
+  "bron": "H3 › Breuksterkte",
+  "sectieId": "bf3-breuksterkte"
+ },
+ {
+  "id": "H3-materiaaleigenschappen",
+  "naam": "Kruip, vermoeiing, brosheid en hardheid",
+  "hoofdstuk": "H3",
+  "latex": "",
+  "voorwaarden": [
+   "Kruip: lang aangehouden belasting, ook elastisch regime; vooral dicht bij het smeltpunt.",
+   "Vermoeiing: wisselende belasting, ook ver onder de breukgrens."
+  ],
+  "valkuilen": [
+   "Kruip is niet hetzelfde als plastische vervorming boven de elasticiteitsgrens.",
+   "Stijf is niet hetzelfde als taai.",
+   "Bros = kleine oppervlakte onder de spanning-rekcurve."
+  ],
+  "sectie": "H3 › Mechanische materiaaleigenschappen en tandheelkunde",
+  "bron": "H3 › Mechanische materiaaleigenschappen en tandheelkunde",
+  "sectieId": "bf3-mechanische-materiaaleigenschappen-tandheelkunde"
+ },
+ {
+  "id": "H3-tandweefsel",
+  "naam": "Spanning-vervorming van glazuur en dentine",
+  "hoofdstuk": "H3",
+  "latex": "E_{glazuur} = 33{,}6\\ \\mathrm{GPa},\\quad E_{dentine} = 11{,}7\\ \\mathrm{GPa}",
+  "voorwaarden": [
+   "E = helling van het lineaire stuk."
+  ],
+  "valkuilen": [
+   "Stijf (hoge E) is niet hetzelfde als veel vervormen voor breuk.",
+   "Dentine breekt bij lagere spanning (234 < 262 MPa) maar grotere vervorming.",
+   "De elasticiteitsgrens is niet af te lezen op de figuur."
+  ],
+  "sectie": "H3 › Spanning-vervorming van tandweefsel",
+  "bron": "H3 › Spanning-vervorming van tandweefsel",
+  "sectieId": "bf3-spanning-vervorming-tandweefsel"
+ },
+ {
+  "id": "hydrostatische-druk",
+  "naam": "Druk in een vloeistof en het principe van Pascal",
+  "hoofdstuk": "H4",
+  "latex": "P_2 = P_1 + \\rho g h, \\qquad \\frac{F_{in}}{A_{in}} = \\frac{F_{out}}{A_{out}}",
+  "voorwaarden": [
+   "vloeistof in rust",
+   "onsamendrukbaar (ρ constant)",
+   "Pascal: gesloten vat, één vrij vloeiend fluïdum"
+  ],
+  "valkuilen": [
+   "de druk hangt niet af van de vorm van het vat",
+   "bij verschillende fluïda (U-buis water en olie) de dichtheden in rekening brengen",
+   "overdruk P − P_at is iets anders dan de totale druk"
+  ],
+  "sectie": "H4 › Aggregatietoestanden, dichtheid en druk",
+  "bron": "H4 › Aggregatietoestanden, dichtheid en druk; H4 › Hydrostatica: Pascal en Archimedes",
+  "sectieId": "bf4-aggregatietoestanden-dichtheid-druk"
+ },
+ {
+  "id": "archimedes",
+  "naam": "Principe van Archimedes",
+  "hoofdstuk": "H4",
+  "latex": "F_B = \\rho_{vl}\\,g\\,V_{sub}",
+  "voorwaarden": [
+   "onsamendrukbaar fluïdum (ρ constant)",
+   "V_sub is enkel het ondergedompelde volume"
+  ],
+  "valkuilen": [
+   "ρ van het voorwerp invullen in plaats van ρ van de vloeistof",
+   "denken dat F_B toeneemt met de diepte",
+   "drukkrachten nog eens apart bijtekenen: ze zitten al in F_B",
+   "bij de uitleg het drukverschil tussen onder- en bovenkant vergeten"
+  ],
+  "sectie": "H4 › Hydrostatica: Pascal en Archimedes",
+  "bron": "H4 › Hydrostatica: Pascal en Archimedes › Principe van Archimedes",
+  "sectieId": "bf4-principe-pascal"
+ },
+ {
+  "id": "continuiteit",
+  "naam": "Continuïteitsvergelijking",
+  "hoofdstuk": "H4",
+  "latex": "\\rho_1 A_1 v_1 = \\rho_2 A_2 v_2 \\;\\Rightarrow\\; A_1 v_1 = A_2 v_2",
+  "voorwaarden": [
+   "geen opstapeling of verlies van fluïdum",
+   "A₁v₁ = A₂v₂ enkel voor een onsamendrukbaar fluïdum",
+   "v is de gemiddelde snelheid over de doorsnede"
+  ],
+  "valkuilen": [
+   "diameter halveren geeft een 4 keer kleinere doorsnede, niet 2 keer",
+   "bij vertakkingen telt de totale doorsnede (capillairen)"
+  ],
+  "sectie": "H4 › Stromende fluïda: continuïteit",
+  "bron": "H4 › Stromende fluïda: continuïteit",
+  "sectieId": "bf4-stromende-fluida-continuiteit"
+ },
+ {
+  "id": "bernoulli",
+  "naam": "Vergelijking van Bernoulli",
+  "hoofdstuk": "H4",
+  "latex": "P_1 + \\rho g y_1 + \\tfrac12\\rho v_1^2 = P_2 + \\rho g y_2 + \\tfrac12\\rho v_2^2",
+  "voorwaarden": [
+   "laminaire stroming",
+   "niet-viskeus fluïdum",
+   "onsamendrukbaar fluïdum",
+   "langs eenzelfde stroming"
+  ],
+  "valkuilen": [
+   "Bernoulli zegt niets over viscositeit (daarvoor dient Poiseuille)",
+   "het is behoud van energie per volume voor een fluïdum, niet voor rotaties",
+   "hoge snelheid betekent lage druk, niet omgekeerd"
+  ],
+  "sectie": "H4 › De vergelijking van Bernoulli",
+  "bron": "H4 › De vergelijking van Bernoulli; Z2 A3",
+  "sectieId": "bf4-principe-2"
+ },
+ {
+  "id": "torricelli",
+  "naam": "Wet van Torricelli",
+  "hoofdstuk": "H4",
+  "latex": "v = \\sqrt{2gh}",
+  "voorwaarden": [
+   "open vat: bovenaan en aan het gat heerst de atmosferische druk",
+   "snelheid van het oppervlak bovenaan ≈ 0",
+   "voorwaarden van Bernoulli"
+  ],
+  "valkuilen": [
+   "vergeten dat ook aan het gat de atmosferische druk heerst",
+   "h is de diepte van het gat onder het vloeistofoppervlak"
+  ],
+  "sectie": "H4 › De vergelijking van Bernoulli",
+  "bron": "H4 › De vergelijking van Bernoulli › Toepassingen",
+  "sectieId": "bf4-principe-2"
+ },
+ {
+  "id": "poiseuille",
+  "naam": "Viscositeit en de wet van Hagen-Poiseuille",
+  "hoofdstuk": "H4",
+  "latex": "\\frac{\\Delta V}{\\Delta t} = \\frac{\\pi\\,(P_1 - P_2)\\,a^4}{8\\,\\eta\\,L}",
+  "voorwaarden": [
+   "laminaire stroming",
+   "newtoniaanse vloeistof",
+   "starre cilindrische buis",
+   "a is de straal van de buis"
+  ],
+  "valkuilen": [
+   "diameter invullen in plaats van straal",
+   "de vierde macht vergeten: halve straal geeft 16 keer minder debiet",
+   "bloedvaten zijn elastisch en de stroming pulseert: Poiseuille is daar maar een ruwe benadering"
+  ],
+  "sectie": "H4 › Viscositeit en de wet van Hagen-Poiseuille",
+  "bron": "H4 › Viscositeit en de wet van Hagen-Poiseuille; Z2 A6, A12",
+  "sectieId": "bf4-principe-3"
+ },
+ {
+  "id": "stromingsweerstand",
+  "naam": "Stromingsweerstand (Poiseuille als wet van Ohm)",
+  "hoofdstuk": "H4",
+  "latex": "\\Delta P = R_s\\,Q, \\qquad R_s = \\frac{8\\eta L}{\\pi a^4}",
+  "voorwaarden": [
+   "zelfde voorwaarden als Poiseuille",
+   "serie: R_tot = R₁ + R₂; parallel: 1/R_tot = 1/R₁ + 1/R₂"
+  ],
+  "valkuilen": [
+   "denken dat vier smalle vaten parallel altijd minder weerstand hebben dan één breed vat",
+   "symbolen verwarren: R_s is de stromingsweerstand, a de straal"
+  ],
+  "sectie": "H4 › Stroming in het cardiovasculair systeem",
+  "bron": "H4 › Stroming in het cardiovasculair systeem › Poiseuille als wet van Ohm; Z2 A18",
+  "sectieId": "bf4-hart-als-pomp"
+ },
+ {
+  "id": "turbulentie",
+  "naam": "Laminaire en turbulente stroming (Reynoldsgetal)",
+  "hoofdstuk": "H4",
+  "latex": "Re = \\frac{\\rho\\,d\\,v}{\\eta} > 2300 \\;\\Rightarrow\\; \\text{turbulent (buis)}",
+  "voorwaarden": [
+   "bol: laminair als Re < 1 (Re ≈ 0,04ρrv/η)",
+   "buis met diameter d: turbulent als Re > 2300"
+  ],
+  "valkuilen": [
+   "denken dat een hogere viscositeit sneller turbulentie geeft (het is omgekeerd)",
+   "laminaire wrijving ∝ v, turbulente wrijving ∝ v²"
+  ],
+  "sectie": "H4 › Laminaire en turbulente stroming",
+  "bron": "H4 › Laminaire en turbulente stroming",
+  "sectieId": "bf4-laminaire-turbulente-stroming"
+ },
+ {
+  "id": "oppervlaktespanning",
+  "naam": "Oppervlaktespanning en capillariteit",
+  "hoofdstuk": "H4",
+  "latex": "\\gamma = \\frac{F}{l}, \\qquad h = \\frac{2\\gamma}{\\rho g r}",
+  "voorwaarden": [
+   "h = 2γ/(ρgr) voor een buisje dat de vloeistof bevochtigt"
+  ],
+  "valkuilen": [
+   "γ is een kracht per lengte (N/m), geen kracht per oppervlakte",
+   "kwik daalt in een glazen buisje omdat cohesie wint van adhesie"
+  ],
+  "sectie": "H4 › Oppervlaktespanning en capillariteit",
+  "bron": "H4 › Oppervlaktespanning en capillariteit",
+  "sectieId": "bf4-oppervlaktespanning-capillariteit"
+ },
+ {
+  "id": "compliantie-long",
+  "naam": "Compliantie en elastantie van de long",
+  "hoofdstuk": "H4",
+  "latex": "C = \\frac{\\Delta V}{\\Delta P}, \\qquad E = \\frac{1}{C}",
+  "voorwaarden": [
+   "ΔP is de transpulmonaire (transmurale) druk",
+   "de curve is niet lineair: lees de helling af bij de gevraagde druk"
+  ],
+  "valkuilen": [
+   "V op de x-as en P op de y-as: C is het omgekeerde van de helling",
+   "elastantie en compliantie verwisselen",
+   "hysteresis: inademen en uitademen hebben een andere compliantie"
+  ],
+  "sectie": "H4 › Fysica van de ademhaling",
+  "bron": "H4 › Fysica van de ademhaling › Inspiratie en expiratie; H3 › Elasticiteit (Compliantie in de fysiologie); Z2 A7 en A22",
+  "sectieId": "bf4-opbouw"
+ },
+ {
+  "id": "laplace-alveolen",
+  "naam": "Wet van Laplace voor alveolen en surfactant",
+  "hoofdstuk": "H4",
+  "latex": "\\gamma = \\frac{R\\,\\Delta p}{2}",
+  "voorwaarden": [
+   "bolvormig oppervlak",
+   "alle alveolen zijn verbonden en hebben dezelfde druk"
+  ],
+  "valkuilen": [
+   "denken dat γ voor alle alveolen gelijk is: dan klappen de kleine dicht",
+   "surfactant verlaagt γ en verhoogt dus de compliantie (niet omgekeerd)"
+  ],
+  "sectie": "H4 › Fysica van de ademhaling",
+  "bron": "H4 › Fysica van de ademhaling › Oppervlaktespanning en surfactant; H3 › Transmurale druk en de wet van Laplace",
+  "sectieId": "bf4-opbouw"
+ },
+ {
+  "id": "golven",
+  "naam": "Golven: v = λf",
+  "hoofdstuk": "H5",
+  "latex": "v = \\frac{\\lambda}{T} = \\lambda f",
+  "voorwaarden": [
+   "periodische harmonische golf",
+   "het medium bepaalt v, de bron bepaalt f, λ volgt"
+  ],
+  "valkuilen": [
+   "denken dat een hogere frequentie een snellere golf geeft",
+   "golfsnelheid en deeltjessnelheid verwarren",
+   "op een grafiek met t op de x-as lees je T af, niet λ"
+  ],
+  "sectie": "H5 › Wat is een golf?",
+  "bron": "H5 › Wat is een golf?; H5 › Geluidsgolven",
+  "sectieId": "bf5-wat-is-golf"
+ },
+ {
+  "id": "staande-golven",
+  "naam": "Staande golven op een snaar",
+  "hoofdstuk": "H5",
+  "latex": "\\lambda_n = \\frac{2l}{n}, \\qquad f_n = n\\,\\frac{v}{2l}, \\qquad v = \\sqrt{\\frac{F_T}{\\mu}}",
+  "voorwaarden": [
+   "snaar met twee vaste uiteinden (knopen in x = 0 en x = l)",
+   "n = aantal buiken"
+  ],
+  "valkuilen": [
+   "de amplitude speelt geen rol voor de frequentie",
+   "rangschikken volgens n/l, niet volgens n of l alleen"
+  ],
+  "sectie": "H5 › Superpositie, reflectie en staande golven",
+  "bron": "H5 › Superpositie, reflectie en staande golven; Z2 A5",
+  "sectieId": "bf5-superpositie-reflectie-staande-golven"
+ },
+ {
+  "id": "decibel",
+  "naam": "Geluidsintensiteit en de decibelschaal",
+  "hoofdstuk": "H5",
+  "latex": "\\beta = 10\\log\\frac{I}{I_0}, \\quad I_0 = 10^{-12}\\,\\mathrm{W/m^2}, \\quad I = \\frac{P}{4\\pi R^2}",
+  "voorwaarden": [
+   "I = P/(4πR²) voor een bron die gelijkmatig in alle richtingen uitzendt"
+  ],
+  "valkuilen": [
+   "decibels optellen in plaats van intensiteiten",
+   "intensiteit × 2 is maar +3 dB",
+   "+10 dB is intensiteit × 10 (ervaren als dubbel zo luid)"
+  ],
+  "sectie": "H5 › Geluidsintensiteit en geluidsperceptie",
+  "bron": "H5 › Geluidsintensiteit en geluidsperceptie",
+  "sectieId": "bf5-geluidsintensiteit-geluidsperceptie"
+ },
+ {
+  "id": "doppler",
+  "naam": "Het Dopplereffect",
+  "hoofdstuk": "H5",
+  "latex": "f' = \\frac{f}{1 \\mp v_b/v}\\;\\text{(bron nadert/verwijdert)}, \\qquad f' = \\left(1 \\pm \\frac{v_w}{v}\\right) f\\;\\text{(waarnemer nadert/verwijdert)}",
+  "voorwaarden": [
+   "v is de golfsnelheid in het medium",
+   "bron en waarnemer bewegen langs de verbindingslijn"
+  ],
+  "valkuilen": [
+   "de uitgezonden frequentie verandert nooit, alleen de waargenomen",
+   "bij een bewegende waarnemer blijft λ gelijk",
+   "reflectie op een bewegende wand geeft een dubbele verschuiving"
+  ],
+  "sectie": "H5 › Het Dopplereffect",
+  "bron": "H5 › Het Dopplereffect; Z2 B8",
+  "sectieId": "bf5-dopplereffect"
+ },
+ {
+  "id": "echografie",
+  "naam": "Ultrasoon, sonar en echografie",
+  "hoofdstuk": "H5",
+  "latex": "d = \\frac{v\\,t}{2}",
+  "voorwaarden": [
+   "t is de tijd heen en terug",
+   "v ≈ 1500 m/s in weefsel"
+  ],
+  "valkuilen": [
+   "de factor 2 vergeten (heen en terug)",
+   "denken dat echografie ioniserende straling gebruikt"
+  ],
+  "sectie": "H5 › Ultrasone golven en medische echografie",
+  "bron": "H5 › Ultrasone golven en medische echografie",
+  "sectieId": "bf5-ultrasone-golven-medische-echografie"
+ },
+ {
+  "id": "em-spectrum",
+  "naam": "Elektromagnetische golven en het spectrum",
+  "hoofdstuk": "H5",
+  "latex": "c = \\lambda f = 3{,}00\\times10^{8}\\ \\mathrm{m/s}",
+  "voorwaarden": [
+   "in vacuüm",
+   "in een medium: v = c/n, f blijft gelijk"
+  ],
+  "valkuilen": [
+   "denken dat EM-golven een medium nodig hebben",
+   "microgolven zijn centimetergolven, geen micrometergolven",
+   "hogere frequentie betekent kortere golflengte"
+  ],
+  "sectie": "H5 › Het elektromagnetisch spectrum",
+  "bron": "H5 › Elektromagnetische golven; H5 › Het elektromagnetisch spectrum",
+  "sectieId": "bf5-elektromagnetisch-spectrum"
+ },
+ {
+  "id": "infrarood",
+  "naam": "Infrarood en thermische beeldvorming",
+  "hoofdstuk": "H5",
+  "latex": "\\lambda_{IR} \\approx 8\\text{–}12\\ \\mu\\mathrm{m}\\ \\text{bij } 0\\text{–}50\\ ^\\circ\\mathrm{C}",
+  "voorwaarden": [
+   "elk voorwerp zendt infrarood uit; hoe warmer, hoe meer en hoe kortere golflengte"
+  ],
+  "valkuilen": [
+   "de kleur in een warmtebeeld komt van de intensiteit, niet van de golflengte",
+   "IR heeft geen medium nodig",
+   "zien vraagt een bron én een detector"
+  ],
+  "sectie": "H5 › Toepassingen: thermische beeldvorming, polymerisatielamp, CT-scan",
+  "bron": "H5 › Toepassingen: thermische beeldvorming, polymerisatielamp, CT-scan; Z2 A15",
+  "sectieId": "bf5-toepassingen-thermische-beeldvorming-polymerisatielamp"
+ },
+ {
+  "id": "licht-toepassingen",
+  "naam": "Polymerisatielamp, CT-scan en laserveiligheid",
+  "hoofdstuk": "H5",
+  "latex": "\\lambda_{LED} \\approx 460\\ \\mathrm{nm}, \\quad \\text{indringdiepte} \\approx 2\\ \\mathrm{mm}",
+  "voorwaarden": [
+   "oog transparant van 400 tot 1400 nm"
+  ],
+  "valkuilen": [
+   "de polymerisatielamp is geen UV-lamp: 460 nm is zichtbaar blauw",
+   "een dikke laag composiet hardt onderaan niet uit",
+   "onzichtbaar nabij-IR bereikt het netvlies wel"
+  ],
+  "sectie": "H5 › Toepassingen: thermische beeldvorming, polymerisatielamp, CT-scan",
+  "bron": "H5 › Toepassingen: thermische beeldvorming, polymerisatielamp, CT-scan; H5 › Licht en het oog: een veiligheidswaarschuwing",
+  "sectieId": "bf5-toepassingen-thermische-beeldvorming-polymerisatielamp"
+ },
+ {
+  "id": "kleur",
+  "naam": "Kleur en kleurensystemen",
+  "hoofdstuk": "H5",
+  "latex": "",
+  "voorwaarden": [
+   "Munsell: tint, verzadiging, intensiteit"
+  ],
+  "valkuilen": [
+   "wit licht is geen spectrale kleur",
+   "RGB kan niet alle kleuren uit het CIE-diagram weergeven"
+  ],
+  "sectie": "H5 › Kleur",
+  "bron": "H5 › Kleur",
+  "sectieId": "bf5-kleur"
+ },
+ {
+  "id": "elektrisch-veld",
+  "naam": "Coulombkracht, elektrisch veld en veldlijnen",
+  "hoofdstuk": "H6",
+  "latex": "E = k\\frac{q}{r^2}, \\qquad \\vec F = q\\vec E",
+  "voorwaarden": [
+   "puntladingen of uniform veld",
+   "bij meerdere ladingen: vectorieel optellen"
+  ],
+  "valkuilen": [
+   "velden als scalars optellen",
+   "denken dat een lading in het veld van een puntlading eenparig versnelt",
+   "de zwaartekracht meerekenen (meestal verwaarloosbaar)"
+  ],
+  "sectie": "H6 › Herhaling: elektrische kracht, veld en veldlijnen",
+  "bron": "H6 › Herhaling: elektrische kracht, veld en veldlijnen; H6 › Beweging van een lading in een elektrisch veld",
+  "sectieId": "bf6-herhaling-elektrische-kracht-veld"
+ },
+ {
+  "id": "dipool",
+  "naam": "Elektrische dipool",
+  "hoofdstuk": "H6",
+  "latex": "\\vec p = Q\\vec l, \\qquad |\\tau| = pE\\sin\\theta, \\qquad U = -pE\\cos\\theta",
+  "voorwaarden": [
+   "uniform veld voor τ en U",
+   "veld op de middelloodlijn ≈ kp/r³ als r ≫ l"
+  ],
+  "valkuilen": [
+   "p wijst van − naar +, veldlijnen van + naar −",
+   "de grootte is Q·l, niet 2Q·l",
+   "in een uniform veld is er geen nettokracht, wel een krachtmoment"
+  ],
+  "sectie": "H6 › De elektrische dipool",
+  "bron": "H6 › De elektrische dipool",
+  "sectieId": "bf6-elektrische-dipool"
+ },
+ {
+  "id": "potentiaal",
+  "naam": "Elektrische potentiële energie en potentiaal",
+  "hoofdstuk": "H6",
+  "latex": "V = \\frac{U}{q}, \\quad \\Delta V = -Ed\\ (\\text{uniform}), \\quad V = \\frac{kQ}{r}, \\quad U = \\frac{kqQ}{r}",
+  "voorwaarden": [
+   "nulpunt vrij te kiezen (puntlading: V = 0 op oneindig)",
+   "potentiaal en energie zijn scalars: optellen met teken"
+  ],
+  "valkuilen": [
+   "potentiaal (volt) en potentiële energie (joule) verwarren",
+   "mintekens weglaten bij het optellen",
+   "bij drie ladingen een paar vergeten",
+   "denken dat V daalt loodrecht op het veld"
+  ],
+  "sectie": "H6 › Elektrische potentiële energie en potentiaal",
+  "bron": "H6 › Elektrische potentiële energie en potentiaal; Z2 A10, A16",
+  "sectieId": "bf6-potentiele-energie"
+ },
+ {
+  "id": "condensator",
+  "naam": "Condensator en membraancapaciteit",
+  "hoofdstuk": "H6",
+  "latex": "C = \\frac{Q}{V} = \\kappa\\varepsilon_0\\frac{A}{d}, \\qquad U = \\frac{Q^2}{2C} = \\frac{CV^2}{2}",
+  "voorwaarden": [
+   "vlakke plaatcondensator",
+   "losgekoppeld: Q constant; aan een batterij: V constant"
+  ],
+  "valkuilen": [
+   "denken dat V daalt als je de platen van een losgekoppelde condensator uit elkaar trekt",
+   "het diëlektricum verlaagt de capaciteit (fout: ze stijgt met κ)"
+  ],
+  "sectie": "H6 › Condensatoren",
+  "bron": "H6 › Condensatoren; H6 › Capaciteit van het plasmamembraan",
+  "sectieId": "bf6-condensatoren"
+ },
+ {
+  "id": "ohm",
+  "naam": "Stroom, weerstand en de wet van Ohm",
+  "hoofdstuk": "H6",
+  "latex": "V = IR, \\qquad R = \\rho\\frac{L}{A}, \\qquad P = IV",
+  "voorwaarden": [
+   "ohms gedrag: R onafhankelijk van V (de meeste metalen)",
+   "stroom enkel in een gesloten kring"
+  ],
+  "valkuilen": [
+   "Ohm is niet universeel",
+   "conventionele stroomzin (plus naar min) is tegengesteld aan de beweging van elektronen",
+   "in serie: zelfde stroom, de grootste weerstand krijgt de grootste spanning"
+  ],
+  "sectie": "H6 › Elektrische stroom en weerstand",
+  "bron": "H6 › Elektrische stroom en weerstand",
+  "sectieId": "bf6-stroom"
+ },
+ {
+  "id": "mobiliteit",
+  "naam": "Ladingstransport in elektrolyten en mobiliteit",
+  "hoofdstuk": "H6",
+  "latex": "v_D = \\mu E, \\qquad \\mu = \\frac{q}{6\\pi\\eta r}, \\qquad \\sigma = qn(\\mu_+ + \\mu_-)",
+  "voorwaarden": [
+   "evenwicht tussen elektrische kracht en laminaire (Stokes)wrijving",
+   "r is de hydrodynamische straal",
+   "σ ∝ n enkel bij lage concentraties"
+  ],
+  "valkuilen": [
+   "denken dat de mobiliteit van het veld of de elektrische kracht afhangt",
+   "zwaartekracht of magnetische kracht als belangrijke kracht noemen",
+   "kationen en anionen zouden elkaars stroom opheffen (fout: ze dragen in dezelfde zin bij)"
+  ],
+  "sectie": "H6 › Ladingstransport in elektrolyten",
+  "bron": "H6 › Ladingstransport in elektrolyten; Z2 A4",
+  "sectieId": "bf6-geleiders-isolatoren-halfgeleiders-elektrolyten"
+ },
+ {
+  "id": "nernst",
+  "naam": "Vergelijking van Nernst",
+  "hoofdstuk": "H6",
+  "latex": "E_K = \\frac{2{,}303\\,k_B T}{e}\\log\\frac{[K^+]_0}{[K^+]_i}",
+  "voorwaarden": [
+   "één ion dat het membraan kan passeren",
+   "E is de potentiaal binnen t.o.v. buiten",
+   "voor een anion (Cl⁻) binnen en buiten omwisselen",
+   "2,303k_BT/e ≈ 59 mV bij 25 °C"
+  ],
+  "valkuilen": [
+   "E_K is een potentiaal, geen energie of veld",
+   "binnen- en buitenconcentratie verwisselen",
+   "bij Cl⁻ vergeten de breuk om te keren"
+  ],
+  "sectie": "H6 › Membraanpotentiaal en de vergelijking van Nernst",
+  "bron": "H6 › Membraanpotentiaal en de vergelijking van Nernst",
+  "sectieId": "bf6-membraanpotentiaal-vergelijking-nernst"
+ },
+ {
+  "id": "membraanpotentiaal",
+  "naam": "Rustpotentiaal en het equivalent schema van het membraan",
+  "hoofdstuk": "H6",
+  "latex": "V_m = \\frac{E_K G_K + E_{Na} G_{Na}}{G_K + G_{Na}}",
+  "voorwaarden": [
+   "stationaire toestand, alleen Na⁺- en K⁺-kanalen",
+   "kanaal = weerstand/conductantie, concentratieverschil = batterij met grootte E"
+  ],
+  "valkuilen": [
+   "denken dat V_m het gewone gemiddelde van E_K en E_Na is",
+   "vergeten dat het ion met de grootste conductantie V_m bepaalt",
+   "denken dat het opbouwen van V_m de concentraties merkbaar verandert"
+  ],
+  "sectie": "H6 › Elektrisch equivalent schema van het membraan",
+  "bron": "H6 › Ionenkanalen; H6 › Elektrisch equivalent schema van het membraan",
+  "sectieId": "bf6-elektrisch-equivalent-schema-membraan"
+ },
+ {
+  "id": "actiepotentiaal",
+  "naam": "Actiepotentiaal",
+  "hoofdstuk": "H6",
+  "latex": "V_m: -70\\ \\mathrm{mV} \\rightarrow +30\\ \\text{à}\\ +40\\ \\mathrm{mV} \\rightarrow \\text{hyperpolarisatie} \\rightarrow -70\\ \\mathrm{mV}",
+  "voorwaarden": [
+   "stimulus boven de drempel",
+   "spanningsafhankelijke Na⁺-kanalen"
+  ],
+  "valkuilen": [
+   "hyperpolarisatie is negatiever, niet minder negatief",
+   "de snelle veranderingen komen van kanalen, niet van de pomp",
+   "de Na⁺/K⁺-pomp werkt ook in rust",
+   "actiepotentialen interfereren niet zoals golven"
+  ],
+  "sectie": "H6 › Actiepotentialen en signaaltransport door zenuwen",
+  "bron": "H6 › Actiepotentialen en signaaltransport door zenuwen; Z2 A21",
+  "sectieId": "bf6-actiepotentialen-signaaltransport-door-zenuwen"
+ }
+]

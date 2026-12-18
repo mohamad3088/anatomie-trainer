@@ -1,0 +1,839 @@
+[
+ {
+  "id": "half-vergeten-mgh",
+  "naam": "Factor ½ vergeten in mgh",
+  "uitleg": "Bij een uitgestrekt lichaam (been, arm, staaf) dat rond een uiteinde valt, zakt het massacentrum maar h/2, dus U = mgh/2. Wie mgh neemt, rekent als met een puntmassa op het uiteinde en vindt bij het vallende been √(6gh) in plaats van √(3gh).",
+  "hoofdstuk": "H2",
+  "bron": "H2 › Uitgewerkt: het vallende been en de jo-jo; Z2 B3; les 3 rotationele mechanica 2 (transcript)",
+  "teControleren": false
+ },
+ {
+  "id": "puntmassa-ipv-star-lichaam",
+  "naam": "Uitgestrekt lichaam behandeld als vallend punt",
+  "uitleg": "Je gebruikt v = √(2gh) alsof het voorwerp vrij valt, en vergeet dat het rond een as draait met een traagheidsmoment. Herken je het: in je energiebalans staat ½mv² in plaats van ½Iω².",
+  "hoofdstuk": "H2",
+  "bron": "Z2 B3",
+  "teControleren": false
+ },
+ {
+  "id": "diameter-ipv-straal",
+  "naam": "Diameter in plaats van straal ingevuld",
+  "uitleg": "In Poiseuille (a⁴), in Laplace (R), in een traagheidsmoment (R²) en in A = πr² hoort de straal, niet de diameter. Met de diameter in a⁴ zit je een factor 16 te hoog bij het debiet.",
+  "hoofdstuk": "H4",
+  "bron": "Z2 A6; H4 › Viscositeit en de wet van Hagen-Poiseuille",
+  "teControleren": false
+ },
+ {
+  "id": "straal-niet-tot-vierde-macht",
+  "naam": "Straal niet tot de vierde macht",
+  "uitleg": "Het debiet (en de stromingsweerstand) hangt af van a⁴. Wie lineair of kwadratisch met de straal rekent, onderschat hoe sterk een kleine vernauwing de weerstand verhoogt (halve straal = 16 keer minder debiet).",
+  "hoofdstuk": "H4",
+  "bron": "Z2 A6; Z2 A18",
+  "teControleren": false
+ },
+ {
+  "id": "staaf-van-2kg",
+  "naam": "De staaf van 2 kg (gewicht niet in het massacentrum)",
+  "uitleg": "Het gewicht van een staaf grijpt aan in haar massacentrum, niet verdeeld links en rechts van het steunpunt. Wie de staafmassa over beide kanten verdeelt, vindt bij de bol van 1 kg op een staaf van 1 m (steun op 0,25 m) 2 kg in plaats van 1 kg.",
+  "hoofdstuk": "H2",
+  "bron": "Z2 B2; H2 › Meerkeuzevragen over evenwicht; les 4 rotationele mechanica 3 (transcript, 1:44:52 \"De 2 kilogram is de klassieke fout\")",
+  "teControleren": false
+ },
+ {
+  "id": "massa-ipv-momenten",
+  "naam": "Evenveel massa links als rechts geëist",
+  "uitleg": "Voor evenwicht moet de som van de krachtmomenten nul zijn, niet de massa aan beide kanten gelijk. Een kleine massa ver van het steunpunt kan een grote massa dichtbij in evenwicht houden.",
+  "hoofdstuk": "H2",
+  "bron": "les 4 rotationele mechanica 3 (transcript, 1:27:06-1:27:33)",
+  "teControleren": false
+ },
+ {
+  "id": "rotatie-energie-vergeten",
+  "naam": "Rotatie-energie vergeten bij rollen",
+  "uitleg": "Een voorwerp dat rolt zonder slippen heeft K = ½mv² + ½Iω². Wie alleen ½mv² neemt, vindt voor elk rollend voorwerp v = √(2gh), alsof het wrijvingsloos glijdt.",
+  "hoofdstuk": "H2",
+  "bron": "Z2 A19; Z2 C3; H2 › Wie is het eerst beneden?",
+  "teControleren": false
+ },
+ {
+  "id": "verkeerd-traagheidsmoment",
+  "naam": "Verkeerd traagheidsmoment (vol/hol of verkeerde as)",
+  "uitleg": "Het traagheidsmoment is geen massa: het hangt af van de vorm én van de as. Een staaf rond haar uiteinde is mL²/3, rond haar midden mL²/12; een volle cilinder is mR²/2, een holle mR². Kijk op het formularium welke as er staat.",
+  "hoofdstuk": "H2",
+  "bron": "H2 › De tweede wet van Newton voor rotaties (Let op uit de les: \"Het traagheidsmoment is niet gelijk aan een massa.\")",
+  "teControleren": false
+ },
+ {
+  "id": "holle-bal-minder-hoog",
+  "naam": "Groter I gedacht als minder energie",
+  "uitleg": "Bij dezelfde beginsnelheid heeft een voorwerp met groter I/(mr²) meer totale kinetische energie (meer rotatie-energie) en rolt het dus hoger een helling op. Omgekeerd rolt het trager een helling af.",
+  "hoofdstuk": "H2",
+  "bron": "Z2 A9",
+  "teControleren": false
+ },
+ {
+  "id": "decibels-optellen",
+  "naam": "Decibels opgeteld",
+  "uitleg": "Intensiteiten tel je op, decibels niet. Twee bronnen van 60 dB geven samen 63 dB (dubbele intensiteit = +10 log 2 = +3 dB), niet 120 dB.",
+  "hoofdstuk": "H5",
+  "bron": "H5 › De decibelschaal (werkzitting); Z2 C8",
+  "teControleren": false
+ },
+ {
+  "id": "E-ipv-G",
+  "naam": "E in plaats van G bij afschuiving",
+  "uitleg": "Een kracht evenwijdig aan het vlak waarop ze aangrijpt, geeft afschuiving: daar hoort de glijdingsmodulus G, niet de elasticiteitsmodulus E (trek of druk loodrecht op het vlak).",
+  "hoofdstuk": "H3",
+  "bron": "Z2 A13; H3 › Vier soorten belasting",
+  "teControleren": false
+ },
+ {
+  "id": "afschuiving-verkeerde-oppervlakte",
+  "naam": "Verkeerde oppervlakte bij afschuiving",
+  "uitleg": "Bij afschuiving is A de oppervlakte waarop de kracht werkt (het bovenvlak, of de doorsnede van een staaf), niet het zijvlak dat scheef trekt.",
+  "hoofdstuk": "H3",
+  "bron": "H3 › Vier soorten belasting; les 5 elasticiteit 1 (transcript, 0:56:20 \"Dat is een fout die nogal eens gemaakt wordt, als ik daar examenvragen over stel\")",
+  "teControleren": false
+ },
+ {
+  "id": "modulus-ipv-breuksterkte",
+  "naam": "Vervormingsformule gebruikt bij een breukvraag",
+  "uitleg": "De formules met E, G en K gelden enkel in het lineaire (elastische) gebied. Voor een breuk gebruik je de breuksterkte (trek-, druk- of afschuifsterkte): F/A = sterkte. De moduli zijn dan afleiders.",
+  "hoofdstuk": "H3",
+  "bron": "Z2 B5; les 6 elasticiteit 2 (transcript, 0:19:32-0:20:01)",
+  "teControleren": false
+ },
+ {
+  "id": "spanning-ipv-spankracht-per-lengte",
+  "naam": "Spanning verward met spankracht per lengte",
+  "uitleg": "In Laplace is T/b een spankracht per lengte (N/m). De spanning in de wand is een kracht per oppervlakte (Pa): T/(b·d) = RΔp/d, met d de wanddikte.",
+  "hoofdstuk": "H3",
+  "bron": "H3 › Toepassingen (wet van Laplace, werkzitting)",
+  "teControleren": false
+ },
+ {
+  "id": "centripetaal-als-extra-kracht",
+  "naam": "Centripetaalkracht als extra kracht getekend",
+  "uitleg": "De centripetaalkracht is geen aparte kracht maar de som van de echte krachten (zwaartekracht, normaalkracht, spankracht) in de richting van het middelpunt. Zet ze in het rijtje bij de krachten, dan staat ze aan de verkeerde kant van F = ma en maak je een tekenfout.",
+  "hoofdstuk": "H2",
+  "bron": "H2 › De centripetaalkracht is géén extra kracht; les 2 rotationele mechanica 1 (transcript, 0:41:07 \"dan gaat het mis met uw tekens\"); Z2 B1",
+  "teControleren": false
+ },
+ {
+  "id": "normaalkracht-zonder-oppervlak",
+  "naam": "Normaalkracht zonder oppervlak",
+  "uitleg": "Een normaalkracht bestaat alleen waar een voorwerp tegen een oppervlak drukt. Een bal aan een touw in een cirkel heeft geen normaalkracht: enkel spankracht en zwaartekracht.",
+  "hoofdstuk": "H2",
+  "bron": "H2 › De centripetaalkracht is géén extra kracht",
+  "teControleren": false
+ },
+ {
+  "id": "acp-vergeten-bij-alfa-nul",
+  "naam": "Geen versnelling gedacht bij constante hoeksnelheid",
+  "uitleg": "Ook bij eenparige rotatie (α = 0) is er een centripetale versnelling v²/R = ω²R naar het middelpunt. De hoekversnelling hoort enkel bij de tangentiële component.",
+  "hoofdstuk": "H2",
+  "bron": "H2 › Angulaire grootheden; Z2 A17",
+  "teControleren": false
+ },
+ {
+  "id": "straal-ipv-afstand-tot-as",
+  "naam": "Straal van het voorwerp in plaats van afstand tot de as",
+  "uitleg": "In v = Rω en a = Rα is R de afstand van het beschouwde punt tot de as, niet automatisch de straal van de schijf of de lengte van het voorwerp.",
+  "hoofdstuk": "H2",
+  "bron": "H2 › Angulaire grootheden (Let op uit de les)",
+  "teControleren": false
+ },
+ {
+  "id": "katrol-vergeten",
+  "naam": "Katrol vergeten (a = g of T = mg)",
+  "uitleg": "Een katrol met massa moet ook in draaiing gebracht worden. Wie T = mg stelt of a = g neemt, rekent zonder het traagheidsmoment van de katrol; met een katrol is a altijd kleiner dan g.",
+  "hoofdstuk": "H2",
+  "bron": "Z2 A1",
+  "teControleren": false
+ },
+ {
+  "id": "tekenconventie-rotatie",
+  "naam": "Tekens van a en α niet op elkaar afgestemd",
+  "uitleg": "Kies de positieve draairichting zo dat een positieve versnelling van de massa bij een positieve α hoort (a = Rα). Anders moet er een minteken bij, en dat is \"een gevaarlijke stap\".",
+  "hoofdstuk": "H2",
+  "bron": "les 3 rotationele mechanica 2 (transcript, 0:40:45-0:41:06)",
+  "teControleren": false
+ },
+ {
+  "id": "impulsmoment-altijd-behouden",
+  "naam": "Impulsmoment altijd behouden gedacht",
+  "uitleg": "L = Iω is alleen behouden als het netto uitwendige krachtmoment nul is, niet als de nettokracht nul is. Een bal die een helling op rolt, vertraagt: L daalt door het krachtmoment van de wrijving.",
+  "hoofdstuk": "H2",
+  "bron": "H2 › Impulsmoment en behoud van impulsmoment; les 3 rotationele mechanica 2 (transcript, 1:37:07 \"Het is niet dat het impulsmoment altijd behouden is\"); Z2 A9",
+  "teControleren": false
+ },
+ {
+  "id": "kinetische-energie-behouden",
+  "naam": "Kinetische energie behouden gedacht bij behoud van L",
+  "uitleg": "Bij constante L is K = L²/(2I): verkleint I, dan stijgt K. De extra energie komt van de arbeid die het systeem levert (de schaatsster trekt haar armen in). Wie K behouden houdt, vindt K′ = K.",
+  "hoofdstuk": "H2",
+  "bron": "H2 › Impulsmoment en behoud van impulsmoment; Z2 A2",
+  "teControleren": false
+ },
+ {
+  "id": "sin-cos-verwisseld",
+  "naam": "Sinus en cosinus verwisseld",
+  "uitleg": "Het krachtmoment is τ = RF sin θ en de arbeid W = Fd cos θ, met θ de hoek tussen de twee vectoren. Kijk altijd welke hoek gegeven is: tussen R en F, of met de horizontale of verticale. Een verkeerde keuze geeft sin in plaats van cos.",
+  "hoofdstuk": "H2",
+  "bron": "H2 › Wat bepaalt of iets gaat draaien?; H1 › Arbeid, arbeid-energie en vermogen",
+  "teControleren": true,
+  "twijfel": "Fout benoemd in de opdracht; geen letterlijke uitspraak van de prof teruggevonden in de transcripten."
+ },
+ {
+  "id": "drukverhouding-ipv-laplace",
+  "naam": "Drukverhouding in plaats van Laplace-verhouding",
+  "uitleg": "De spankracht per lengte in een wand is T/b = RΔp: de straal telt even zwaar mee als de druk. Wie enkel de drukken deelt (aorta en capillair: 3,1), vergeet de factor R.",
+  "hoofdstuk": "H3",
+  "bron": "Z2 B4",
+  "teControleren": false
+ },
+ {
+  "id": "tekenfout-potentiaal",
+  "naam": "Tekenfout in potentiaal of potentiële energie",
+  "uitleg": "Potentiële energie en potentiaal zijn scalars met teken: U = kq₁q₂/r met de tekens van de ladingen, en V daalt in de richting van het veld (ΔV = −EΔx). Wie de mintekens weglaat of V laat stijgen langs het veld, zit fout.",
+  "hoofdstuk": "H6",
+  "bron": "Z2 A10; Z2 A16",
+  "teControleren": false
+ },
+ {
+  "id": "ladingpaar-vergeten",
+  "naam": "Een paar ladingen vergeten",
+  "uitleg": "De potentiële energie van een systeem is de som over alle paren. Drie ladingen geven drie paren; wie er één vergeet, vindt bij de examenvraag 6 of −1 in plaats van 2 (in eenheden kq²/d).",
+  "hoofdstuk": "H6",
+  "bron": "Z2 A10",
+  "teControleren": false
+ },
+ {
+  "id": "veld-scalair-opgeteld",
+  "naam": "Velden opgeteld als getallen",
+  "uitleg": "Het elektrisch veld en de kracht zijn vectoren: je telt ze op met richting (componenten). De potentiaal is een scalar en tel je gewoon op. In het midden van vier gelijke ladingen is E = 0 maar V = 4kq/r.",
+  "hoofdstuk": "H6",
+  "bron": "Z2 C11; Z2 A8",
+  "teControleren": false
+ },
+ {
+  "id": "dipool-richting-of-2Ql",
+  "naam": "Dipoolmoment verkeerd (richting of 2Ql)",
+  "uitleg": "Het dipoolmoment p = Ql wijst van min naar plus (de veldlijnen lopen van plus naar min) en is Q·l, niet 2Q·l.",
+  "hoofdstuk": "H6",
+  "bron": "H6 › De elektrische dipool; les 11 elektriciteit 2 (transcript, \"dan is dat nog wel verwarrend\")",
+  "teControleren": false
+ },
+ {
+  "id": "nulpunt-potentiaal",
+  "naam": "Nulpunt van de potentiaal als fysisch gegeven gezien",
+  "uitleg": "Waar V = 0 ligt, is een vrije keuze; alleen potentiaalverschillen (de helling) liggen vast. Een grafiek die verschoven is, beschrijft hetzelfde veld.",
+  "hoofdstuk": "H6",
+  "bron": "les 11 elektriciteit 2 (transcript, 1:15:57 \"dat is de keuze van mijn 0-punt, dus dat is soms een beetje verwarrend\"); Z2 A16",
+  "teControleren": false
+ },
+ {
+  "id": "mobiliteit-hangt-af-van-veld",
+  "naam": "Mobiliteit afhankelijk gedacht van het veld",
+  "uitleg": "De mobiliteit μ = v_D/E = q/(6πηr) is de snelheid per eenheid van veld. Ze hangt af van de lading, de viscositeit en de grootte van het ion, niet van de sterkte van het veld of de elektrische kracht.",
+  "hoofdstuk": "H6",
+  "bron": "Z2 A4; H6 › Hoe groot is de stroom?",
+  "teControleren": false
+ },
+ {
+  "id": "hyperpolarisatie-minder-negatief",
+  "naam": "Hyperpolarisatie als minder negatief gezien",
+  "uitleg": "Hyperpolarisatie betekent dat V_m negatiever wordt dan de rustpotentiaal. Depolarisatie maakt de binnenkant minder negatief (tot kortstondig positief).",
+  "hoofdstuk": "H6",
+  "bron": "Z2 A21",
+  "teControleren": false
+ },
+ {
+  "id": "pomp-alleen-tijdens-ap",
+  "naam": "Na⁺/K⁺-pomp alleen tijdens de actiepotentiaal",
+  "uitleg": "De snelle veranderingen van V_m komen van kanalen. De Na⁺/K⁺-pomp werkt voortdurend, ook in rust, om de lekstromen te compenseren (3 Na⁺ uit, 2 K⁺ in).",
+  "hoofdstuk": "H6",
+  "bron": "Z2 A21; H6 › Actiepotentialen en signaaltransport door zenuwen",
+  "teControleren": false
+ },
+ {
+  "id": "emk-is-kracht",
+  "naam": "Elektromotorische kracht als kracht gezien",
+  "uitleg": "Ondanks de naam is de emk ℰ geen kracht maar een potentiaalverschil, in volt.",
+  "hoofdstuk": "H6",
+  "bron": "H6 › Geleiders, isolatoren, halfgeleiders en elektrolyten",
+  "teControleren": false
+ },
+ {
+  "id": "nernst-is-energie",
+  "naam": "Nernstpotentiaal als energie of veld gezien",
+  "uitleg": "De Nernstpotentiaal wordt met E genoteerd, maar het is een potentiaal (in volt), geen energie en geen elektrisch veld.",
+  "hoofdstuk": "H6",
+  "bron": "H6 › De vergelijking van Nernst",
+  "teControleren": false
+ },
+ {
+  "id": "ohm-universeel",
+  "naam": "Wet van Ohm als universele wet",
+  "uitleg": "V = RI met constante R geldt alleen voor ohmse materialen (de meeste metalen). Bij niet-ohms gedrag is het I-V-verband niet lineair.",
+  "hoofdstuk": "H6",
+  "bron": "H6 › Weerstand en de wet van Ohm",
+  "teControleren": false
+ },
+ {
+  "id": "stuwkracht-hangt-af-van-diepte",
+  "naam": "Stuwkracht afhankelijk gedacht van de diepte",
+  "uitleg": "F_B = ρ_vl·g·V_sub hangt enkel af van het ondergedompelde volume. Dieper is de druk boven én onder het voorwerp met hetzelfde bedrag groter; het drukverschil blijft gelijk.",
+  "hoofdstuk": "H4",
+  "bron": "Z2 A20; H4 › Principe van Archimedes",
+  "teControleren": false
+ },
+ {
+  "id": "drukkrachten-dubbel-geteld",
+  "naam": "Drukkrachten naast de stuwkracht getekend",
+  "uitleg": "De drukkrachten van de vloeistof op het voorwerp zitten al in de opwaartse stuwkracht. Wie ze er nog eens bij tekent, telt ze dubbel.",
+  "hoofdstuk": "H4",
+  "bron": "H4 › Principe van Archimedes; les 7 fluida 2 (transcript, \"dat is een veelgemaakte fout\")",
+  "teControleren": false
+ },
+ {
+  "id": "druk-hangt-af-van-vorm",
+  "naam": "Druk afhankelijk gedacht van de vorm van het vat",
+  "uitleg": "De hydrostatische druk hangt enkel af van de diepte: P = P₀ + ρgh. Vaten van verschillende vorm, even hoog gevuld en met dezelfde bodem, hebben dezelfde kracht op de bodem.",
+  "hoofdstuk": "H4",
+  "bron": "H4 › Aggregatietoestanden, dichtheid en druk (werkzitting)",
+  "teControleren": false
+ },
+ {
+  "id": "continuiteit-niet-kwadraat",
+  "naam": "Halve diameter, dubbele snelheid",
+  "uitleg": "Bij continuïteit telt de oppervlakte A = πr². Halveert de diameter, dan wordt A vier keer kleiner en de snelheid vier keer groter, niet twee keer.",
+  "hoofdstuk": "H4",
+  "bron": "H4 › Mechanisme (continuïteit, Let op); Z2 C6",
+  "teControleren": false
+ },
+ {
+  "id": "stromingsweerstand-symbolen",
+  "naam": "Stromingsweerstand R_s verward met de straal",
+  "uitleg": "In ΔP = R_s·Q is R_s de stromingsweerstand; de straal van de buis heet in Poiseuille a. Verwar ze niet.",
+  "hoofdstuk": "H4",
+  "bron": "H4 › Poiseuille als wet van Ohm; les 8 fluida 3 (transcript, \"Dus let op met symbolen\")",
+  "teControleren": false
+ },
+ {
+  "id": "vertakking-serie-ipv-parallel",
+  "naam": "Vertakking in serie gerekend",
+  "uitleg": "Vaten die uit dezelfde vertakking vertrekken, staan parallel: n gelijke weerstanden geven R/n. In serie optellen (n·R) geeft een veel te grote weerstand.",
+  "hoofdstuk": "H4",
+  "bron": "Z2 A18",
+  "teControleren": false
+ },
+ {
+  "id": "bernoulli-met-viscositeit",
+  "naam": "Bernoulli toegepast op viscositeit",
+  "uitleg": "Bernoulli geldt voor een niet-viskeuze (ideale) stroming. Wrijving en viscositeit zitten er niet in; daarvoor gebruik je Poiseuille.",
+  "hoofdstuk": "H4",
+  "bron": "Z2 A3",
+  "teControleren": false
+ },
+ {
+  "id": "frequentie-bepaalt-snelheid",
+  "naam": "Hogere frequentie, snellere golf",
+  "uitleg": "De golfsnelheid hangt af van het medium, niet van de frequentie. Verdubbel je f, dan halveert λ en blijft v = λf gelijk.",
+  "hoofdstuk": "H5",
+  "bron": "H5 › De periodische harmonische golf; les 9 golven 1 (transcript, \"Nu moet je daarmee opletten met die formule\")",
+  "teControleren": false
+ },
+ {
+  "id": "amplitude-bepaalt-frequentie",
+  "naam": "Amplitude gebruikt om de frequentie te rangschikken",
+  "uitleg": "Bij staande golven is f_n = n·v/(2l): enkel het aantal buiken, de lengte en de golfsnelheid tellen. De amplitude bepaalt hoe hard de snaar trilt, niet hoe snel.",
+  "hoofdstuk": "H5",
+  "bron": "Z2 A5",
+  "teControleren": false
+ },
+ {
+  "id": "plaats-tijd-as-verward",
+  "naam": "Golflengte en periode verward (x- of t-as)",
+  "uitleg": "Staat de plaats op de x-as, dan lees je λ af als afstand tussen twee toppen. Staat de tijd op de x-as, dan lees je de periode T af en is λ = vT.",
+  "hoofdstuk": "H5",
+  "bron": "Z2 A11",
+  "teControleren": false
+ },
+ {
+  "id": "deeltjessnelheid-verkeerde-richting",
+  "naam": "Beweging van het deeltje uit een stilstaand golfbeeld",
+  "uitleg": "Een grafiek y(x) is een momentopname. Om te weten hoe een deeltje beweegt, laat je de golf in gedachten opschuiven in de voortplantingsrichting en kijk je of het punt omhoog of omlaag gaat.",
+  "hoofdstuk": "H5",
+  "bron": "les 9 golven 1 (transcript, 0:31:34 \"dat is een veelgemaakte fout\")",
+  "teControleren": false
+ },
+ {
+  "id": "doppler-uitgezonden-frequentie",
+  "naam": "De bron zendt een andere frequentie uit (Doppler)",
+  "uitleg": "Bij het Dopplereffect verandert alleen de waargenomen frequentie f′, nooit de uitgezonden frequentie f. Bij constante snelheid is f′ constant; ze hangt niet af van de afstand tot de bron.",
+  "hoofdstuk": "H5",
+  "bron": "H5 › Bewegende waarnemer (werkzitting); les 9 golven 1 (transcript, \"Deze dingen hangen enkel af van de snelheid\")",
+  "teControleren": false
+ },
+ {
+  "id": "detector-zonder-bron",
+  "naam": "Detector zonder bron",
+  "uitleg": "Om iets te zien heb je een bron én een detector nodig. Een detector voor X-stralen ziet niets als het voorwerp geen X-stralen uitzendt of er geen doorheen gaan.",
+  "hoofdstuk": "H5",
+  "bron": "H5 › Het elektromagnetisch spectrum (werkzitting Superman); les 10 golven 2 (transcript, \"let op, je hebt altijd een bron\")",
+  "teControleren": false
+ },
+ {
+  "id": "polymerisatie-dikke-laag",
+  "naam": "Dikke composietlaag in één keer uitgehard",
+  "uitleg": "Blauw licht van een polymerisatielamp dringt maar ongeveer 2 mm door; dieper wordt het al door de bovenste lagen geabsorbeerd. Een vulling wordt laagje per laagje uitgehard.",
+  "hoofdstuk": "H5",
+  "bron": "H5 › De polymerisatielamp (blauw licht); Z2 C9",
+  "teControleren": false
+ },
+ {
+  "id": "compliantie-as-verwisseld",
+  "naam": "Compliantie als helling terwijl P op de y-as staat",
+  "uitleg": "C = ΔV/ΔP is de helling alleen als V op de y-as staat. Staat P op de y-as, dan is C het omgekeerde van de helling: de vlakste curve heeft dan de grootste compliantie.",
+  "hoofdstuk": "H3",
+  "bron": "Z2 A7 en A22",
+  "teControleren": false
+ },
+ {
+  "id": "gat-krimpt",
+  "naam": "Een gat krimpt bij opwarming",
+  "uitleg": "Bij thermische uitzetting zetten gaten mee uit, alsof ze uit hetzelfde materiaal bestaan. Een ring wordt bij opwarming ruimer, niet nauwer.",
+  "hoofdstuk": "H3",
+  "bron": "H3 › Principe (thermische expansie)",
+  "teControleren": false
+ },
+ {
+  "id": "uitzetting-vat-vergeten",
+  "naam": "Uitzetting van het vat vergeten",
+  "uitleg": "Niet alleen de vloeistof zet uit, ook de pan of het vat. Wat overloopt is het verschil ΔV_vloeistof − ΔV_vat.",
+  "hoofdstuk": "H3",
+  "bron": "H3 › Oefeningen en meerkeuzevragen (les: \"elk materiaal zet uit, ook de pan\")",
+  "teControleren": false
+ },
+ {
+  "id": "arbeid-evenredig-met-v",
+  "naam": "Arbeid evenredig met de snelheid",
+  "uitleg": "De arbeid is gelijk aan ΔK = ½m(v_f² − v_i²). Van 50 naar 100 km/h kost dus 3 keer zoveel arbeid als van 0 naar 50 km/h, niet even veel of 2 keer zoveel.",
+  "hoofdstuk": "H1",
+  "bron": "oefeningen les H1 meerkeuzevraag 3",
+  "teControleren": false
+ },
+ {
+  "id": "trilling-2A-ipv-4A",
+  "naam": "Afstand in één periode is 2A",
+  "uitleg": "In één periode doorloopt de massa een volledige cyclus: A + A + A + A = 4A. De uitwijking na één periode is wel nul, maar de afgelegde weg niet.",
+  "hoofdstuk": "H1",
+  "bron": "H1 › Harmonische trillingen; oefeningen les H1 meerkeuzevraag 6",
+  "teControleren": false
+ },
+ {
+  "id": "v-en-a-tegelijk-nul",
+  "naam": "Punt waar v en a allebei nul zijn",
+  "uitleg": "Bij een harmonische trilling is er geen punt waar snelheid en versnelling tegelijk nul zijn: dan zou de massa in rust blijven. In de uiterste stand is v = 0 maar a maximaal; in het evenwicht is a = 0 maar v maximaal.",
+  "hoofdstuk": "H1",
+  "bron": "H1 › Harmonische trillingen; oefeningen les H1 meerkeuzevraag 7",
+  "teControleren": false
+ },
+ {
+  "id": "eenheden-niet-omgezet",
+  "naam": "Eenheden niet naar SI omgezet",
+  "uitleg": "Reken mm, cm, µm, kPa, mmHg, km/h en toeren per minuut eerst om naar m, Pa, m/s en rad/s. Vooral bij a⁴ in Poiseuille en bij ω uit toeren per minuut loopt het anders snel ordes van grootte mis.",
+  "hoofdstuk": "H0",
+  "bron": "Z2 A6; Z2 A17; Z2 C1",
+  "teControleren": true,
+  "twijfel": "Algemene rekenfout; niet letterlijk als klassieke fout benoemd door de prof."
+ },
+ {
+  "id": "normaalkracht-is-mg",
+  "naam": "Normaalkracht altijd gelijk aan mg",
+  "uitleg": "De normaalkracht compenseert alle verticale krachten, niet alleen het gewicht. Duw je schuin naar beneden, dan is N groter dan mg; trek je schuin omhoog, dan kleiner. Ook de wrijvingskracht μN verandert dan mee.",
+  "hoofdstuk": "H1",
+  "bron": "oefeningen les H1 meerkeuzevraag 1 (slee); oefeningen les H1 oef 2e wet van Newton (\"Merk op N > W\")",
+  "teControleren": false
+ },
+ {
+  "id": "vector-als-scalar",
+  "naam": "Krachten opgeteld als getallen in plaats van als vectoren",
+  "uitleg": "Krachten met een andere richting tel je op via hun x- en y-componenten. Wie gewoon de groottes optelt of aftrekt, vindt een verkeerde grootte en geen richting.",
+  "hoofdstuk": "H1",
+  "bron": "oefeningen les H1 oef superpositie van Coulombkrachten; oefeningen les H1 meerkeuzevraag 8; Z2 A8",
+  "teControleren": false
+ },
+ {
+  "id": "scharnierkracht-vergeten",
+  "naam": "Scharnierkracht vergeten of met gekende richting",
+  "uitleg": "In een scharnier werkt een kracht waarvan je de richting niet kent. Noteer beide componenten (F_Hx, F_Hy) als onbekenden en kies de as in het scharnier, zodat ze uit de momentvergelijking vallen.",
+  "hoofdstuk": "H2",
+  "bron": "H2 › Statisch evenwicht en hefbomen (Let op uit de les)",
+  "teControleren": false
+ },
+ {
+  "id": "verkeerde-breuksterkte",
+  "naam": "Verkeerde breuksterkte gekozen",
+  "uitleg": "De breuksterkte verschilt voor trek, druk en afschuiving, en per materiaal. Kies het materiaal dat de kracht draagt (de schroef) en de soort belasting (afschuiving): de andere sterktes zijn afleiders.",
+  "hoofdstuk": "H3",
+  "bron": "Z2 B5 (\"De moduli en de aluminiumwaarden zijn afleiders\"); H3 › Breuksterkte",
+  "teControleren": false
+ },
+ {
+  "id": "zeepbel-een-oppervlak",
+  "naam": "Zeepbel met één oppervlak gerekend",
+  "uitleg": "Een zeepfilm heeft een binnen- en een buitenoppervlak, dus de overdruk is 4γ/r in plaats van 2γ/r.",
+  "hoofdstuk": "H3",
+  "bron": "werkzitting H3 oef 9; H3 › Toepassingen (zeepbel)",
+  "teControleren": false
+ },
+ {
+  "id": "helium-gewicht-vergeten",
+  "naam": "Gewicht van het gas in de ballon vergeten",
+  "uitleg": "De stuwkracht moet de last én het helium zelf dragen: ρ_lucht·V = m + ρ_He·V. Wie het helium weglaat, vindt een te klein volume of te weinig ballonnen.",
+  "hoofdstuk": "H4",
+  "bron": "oefeningen les H4 oef heliumballon (\"Het gewicht van de helium in de ballon mag niet vergeten worden\"); werkzitting H4 oef 2",
+  "teControleren": false
+ },
+ {
+  "id": "straal-ipv-diameter-reynolds",
+  "naam": "Straal in plaats van diameter in het Reynoldsgetal",
+  "uitleg": "Voor stroming door een buis is Re = ρdv/η met d de diameter. Wie de straal invult, vindt een kritische snelheid die twee keer te groot is.",
+  "hoofdstuk": "H4",
+  "bron": "formularium (Re = dρv/η, buis met diameter d); werkzitting H4 oef 12",
+  "teControleren": true,
+  "twijfel": "Afgeleid uit het formularium en werkzitting 12 (straal gegeven, diameter nodig); niet letterlijk door de prof als fout benoemd."
+ },
+ {
+  "id": "snelheidsverschil-ipv-kwadraten",
+  "naam": "Kwadraat van het snelheidsverschil in Bernoulli",
+  "uitleg": "Bernoulli geeft ΔP = ½ρ(v_B² − v_O²), het verschil van de kwadraten, niet ½ρ(v_B − v_O)².",
+  "hoofdstuk": "H4",
+  "bron": "oefeningen les H4 oef vliegtuigvleugel",
+  "teControleren": true,
+  "twijfel": "Zelf afgeleide rekenfout, niet door de prof benoemd."
+ },
+ {
+  "id": "weerstand-evenredig-met-a4",
+  "naam": "Weerstand evenredig met a⁴ in plaats van omgekeerd",
+  "uitleg": "R_s = 8ηL/(πa⁴): een smallere buis heeft een grotere weerstand. Wie de verhouding omdraait, vindt bij een stenose een kleinere weerstand (0,66 in plaats van 1,52).",
+  "hoofdstuk": "H4",
+  "bron": "werkzitting H4 oef 9 (de uitgewerkte oplossing besluit zelf verkeerd tot 0,6561)",
+  "teControleren": true,
+  "twijfel": "Gebaseerd op een fout in de oplossing van de werkzitting, niet op een uitspraak van de prof."
+ },
+ {
+  "id": "hoogteverschil-ipv-waterkolom",
+  "naam": "Hoogteverschil genomen als vloeistofkolom",
+  "uitleg": "In een U-buis vergelijk je de kolommen boven het niveau van het scheidingsvlak, niet het verschil tussen de twee oppervlakken.",
+  "hoofdstuk": "H4",
+  "bron": "werkzitting H4 oef 1",
+  "teControleren": true,
+  "twijfel": "Zelf afgeleid, niet door de prof benoemd."
+ },
+ {
+  "id": "open-ipv-geblokkeerd",
+  "naam": "Open deel gegeven in plaats van geblokkeerd deel",
+  "uitleg": "A₂/A₁ = v₁/v₂ is het deel van de doorsnede dat open blijft; het geblokkeerde deel is 1 − A₂/A₁.",
+  "hoofdstuk": "H4",
+  "bron": "werkzitting H4 oef 5",
+  "teControleren": true,
+  "twijfel": "Zelf afgeleid, niet door de prof benoemd."
+ },
+ {
+  "id": "v1-vergeten-bernoulli",
+  "naam": "Beginsnelheid vergeten in Bernoulli",
+  "uitleg": "Ook vóór de vernauwing heeft de vloeistof kinetische energie per volume ½ρv₁²; die laat je niet weg tenzij v₁ ≈ 0 (breed vat).",
+  "hoofdstuk": "H4",
+  "bron": "werkzitting H4 oef 5",
+  "teControleren": true,
+  "twijfel": "Zelf afgeleid, niet door de prof benoemd."
+ },
+ {
+  "id": "overdruk-vergeten",
+  "naam": "Torricelli toegepast terwijl er overdruk is",
+  "uitleg": "v = √(2gh) geldt alleen als bovenaan en aan de opening dezelfde druk heerst. Bij een gesloten tank met overdruk komt er 2Δp/ρ bij.",
+  "hoofdstuk": "H4",
+  "bron": "werkzitting H4 oef 6; H4 › De vergelijking van Bernoulli (les: aan het gaatje heerst ook atmosferische druk)",
+  "teControleren": true,
+  "twijfel": "Zelf afgeleid, niet door de prof als fout benoemd."
+ },
+ {
+  "id": "druk-ipv-drukverschil",
+  "naam": "Druk in plaats van drukverschil",
+  "uitleg": "In ΔP = R_s·Q staat het drukverschil over het vaatstelsel (begin − eind), niet de druk aan het begin.",
+  "hoofdstuk": "H4",
+  "bron": "werkzitting H4 oef 8",
+  "teControleren": true,
+  "twijfel": "Zelf afgeleid, niet door de prof benoemd."
+ },
+ {
+  "id": "serie-ipv-parallel-omgekeerd",
+  "naam": "Opeenvolgende segmenten parallel gerekend",
+  "uitleg": "Segmenten die het bloed na elkaar doorloopt (arteriën, arteriolen, capillairen, aders) staan in serie: hun weerstanden tel je op.",
+  "hoofdstuk": "H4",
+  "bron": "werkzitting H4 oef 10",
+  "teControleren": true,
+  "twijfel": "Zelf afgeleid (spiegelbeeld van vertakking-serie-ipv-parallel)."
+ },
+ {
+  "id": "golflengte-snaar-gelijk-lucht",
+  "naam": "Golflengte in lucht gelijk aan die op de snaar",
+  "uitleg": "Snaar en lucht trillen met dezelfde frequentie, maar de golfsnelheid verschilt en dus ook de golflengte. In lucht is λ = 343 m/s gedeeld door f, niet 2l.",
+  "hoofdstuk": "H5",
+  "bron": "oefeningen les H5 oef staande golf snaarinstrument (\"Bijgevolg is ook de golflengte verschillend\"); H5 › Muziekinstrumenten",
+  "teControleren": false
+ },
+ {
+  "id": "intensiteit-lineair-met-afstand",
+  "naam": "Intensiteit omgekeerd evenredig met de afstand",
+  "uitleg": "Bij bolvormige uitbreiding is I = P/(4πR²): de intensiteit daalt met R². Tien keer minder intensiteit betekent √10 ≈ 3 keer verder, niet 10 keer.",
+  "hoofdstuk": "H5",
+  "bron": "oefeningen les H5 meerkeuzevraag 3 (sirene); H5 › Geluidsintensiteit en geluidsperceptie",
+  "teControleren": true,
+  "twijfel": "Afleider uit de meerkeuzevraag (optie 10 km), niet door de prof als klassieke fout benoemd."
+ },
+ {
+  "id": "dubbele-doppler-vergeten",
+  "naam": "Dubbele Dopplerverschuiving vergeten bij echografie",
+  "uitleg": "Bij reflectie op een bewegende wand verschuift de frequentie twee keer: eerst is de wand een bewegende waarnemer, daarna een bewegende bron. Met één verschuiving vind je een twee keer te grote snelheid.",
+  "hoofdstuk": "H5",
+  "bron": "werkzitting H5 oef 8 (tips: \"je moet Dopplerverschuiving dus twee keer na elkaar toepassen\")",
+  "teControleren": false
+ },
+ {
+  "id": "frequentie-verandert-in-medium",
+  "naam": "Frequentie verandert bij overgang naar een ander medium",
+  "uitleg": "Bij breking blijft de frequentie behouden; snelheid en golflengte worden met de factor n kleiner (v = c/n, λ = λ₀/n).",
+  "hoofdstuk": "H5",
+  "bron": "werkzitting H5 oef 11 (\"maar de frequentie niet, die blijft behouden\"); H5 › Licht: reflectie, breking en dispersie",
+  "teControleren": false
+ },
+ {
+  "id": "kracht-negatieve-lading-zin",
+  "naam": "Kracht op een negatieve lading in de zin van het veld",
+  "uitleg": "De kracht qE wijst voor een negatieve lading (elektron) tegen het veld in. Wie de versnelling in de zin van E zet, vindt de verkeerde richting en een verkeerde positie.",
+  "hoofdstuk": "H6",
+  "bron": "werkzitting H6 oef 2 (\"Aangezien een elektron een negatieve lading draagt, is de zin van de versnelling tegengesteld aan die van het E-veld\"); H6 › Herhaling: elektrische kracht, veld en veldlijnen",
+  "teControleren": false
+ },
+ {
+  "id": "constante-Q-of-V-verward",
+  "naam": "Constante lading en constante spanning verward bij een condensator",
+  "uitleg": "Een losgekoppelde condensator houdt zijn lading Q; een condensator aan een batterij houdt zijn spanning V. Gebruik U = Q²/(2C) bij vaste Q en U = CV²/2 bij vaste V; anders krijg je de omgekeerde factor.",
+  "hoofdstuk": "H6",
+  "bron": "werkzitting H6 oef 10; H6 › Condensatoren (les: \"Dat is niet intuïtief\"); Z2 C12",
+  "teControleren": false
+ },
+ {
+  "id": "nernst-binnen-buiten-verwisseld",
+  "naam": "Binnen en buiten verwisseld in Nernst",
+  "uitleg": "Voor een kation staat de concentratie buiten in de teller: E = (k_BT/e) ln([X⁺]₀/[X⁺]ᵢ). Voor een anion zijn binnen en buiten omgewisseld. Een verwisseling geeft het verkeerde teken.",
+  "hoofdstuk": "H6",
+  "bron": "H6 › De vergelijking van Nernst (\"Voor Cl⁻ (een anion) zijn binnen en buiten omgewisseld\"); werkzitting H6 oef 13",
+  "teControleren": false
+ },
+ {
+  "id": "actie-reactie-opheffen",
+  "naam": "Actie en reactie heffen elkaar op",
+  "uitleg": "Actie en reactie zijn even groot en tegengesteld, maar werken op verschillende voorwerpen. Ze heffen elkaar dus nooit op: voor de beweging van één voorwerp telt alleen de som van de krachten óp dat voorwerp.",
+  "hoofdstuk": "H1",
+  "bron": "H1 › De wetten van Newton en de krachten",
+  "teControleren": false
+ },
+ {
+  "id": "wrijving-altijd-max",
+  "naam": "Statische wrijving altijd gelijk aan μ_s·N",
+  "uitleg": "μ_s·N is de maximale statische wrijving. De werkelijke statische wrijving is precies zo groot als nodig om beweging te verhinderen, tussen 0 en f_s,max.",
+  "hoofdstuk": "H1",
+  "bron": "H1 › De wetten van Newton en de krachten; formularium",
+  "teControleren": true,
+  "twijfel": "Zelf afgeleide denkfout bij een stelling; de fysica staat in de bron, maar de prof benoemt ze niet letterlijk als klassieke fout."
+ },
+ {
+  "id": "loodrechte-kracht-arbeid",
+  "naam": "Arbeid door een kracht loodrecht op de verplaatsing",
+  "uitleg": "Een kracht die loodrecht op de verplaatsing staat, levert geen arbeid (cos 90° = 0). De spankracht bij een cirkelbeweging verandert de richting van v, niet de grootte.",
+  "hoofdstuk": "H1",
+  "bron": "H1 › Arbeid, arbeid-energie en vermogen; oefeningen les H1 meerkeuzevraag 5",
+  "teControleren": true,
+  "twijfel": "Zelf afgeleide denkfout bij een stelling; de fysica staat in de bron, maar de prof benoemt ze niet letterlijk als klassieke fout."
+ },
+ {
+  "id": "intuitie-zonder-wet",
+  "naam": "Intuïtief antwoord zonder wet",
+  "uitleg": "Een antwoord op gevoel (\"meer traagheid\", \"alleen de zwaartekracht werkt\") zonder de wet op te schrijven. Op het examen telt de sluitende redenering: schrijf altijd de wet op die je gebruikt.",
+  "hoofdstuk": "H1",
+  "bron": "H1 › Uitgewerkt: welk blok glijdt het verst? (Let op uit de les: \"om het juist te hebben moet je tot een sluitende redenering komen\")",
+  "teControleren": false
+ },
+ {
+  "id": "r-ipv-r2",
+  "naam": "1/r in plaats van 1/r² (of omgekeerd)",
+  "uitleg": "De Coulombkracht en het veld van een puntlading gaan als 1/r²; de potentiaal en de potentiële energie als 1/r. Wie de machten verwisselt, krijgt een verkeerde afhankelijkheid van de afstand.",
+  "hoofdstuk": "H1",
+  "bron": "H1 › Elektrische kracht en elektrisch veld; formularium",
+  "teControleren": true,
+  "twijfel": "Zelf afgeleide denkfout bij een stelling; de fysica staat in de bron, maar de prof benoemt ze niet letterlijk als klassieke fout."
+ },
+ {
+  "id": "v-en-omega-verward",
+  "naam": "Lineaire snelheid en hoeksnelheid verward",
+  "uitleg": "Alle punten van een star draaiend voorwerp hebben dezelfde hoeksnelheid ω; hun lineaire snelheid v = rω is groter naarmate ze verder van de as liggen.",
+  "hoofdstuk": "H2",
+  "bron": "H2 › Angulaire grootheden",
+  "teControleren": true,
+  "twijfel": "Zelf afgeleide denkfout bij een stelling; de fysica staat in de bron, maar de prof benoemt ze niet letterlijk als klassieke fout."
+ },
+ {
+  "id": "constante-alfa-misbruik",
+  "naam": "Kinematicaformules gebruikt bij niet-constante α",
+  "uitleg": "De formules voor rotatie met constante hoekversnelling gelden alleen als α constant is. Een gemiddelde α invullen maakt ze niet geldig.",
+  "hoofdstuk": "H2",
+  "bron": "H2 › Kinematica bij constante hoekversnelling (les: \"Gebruik ze nooit als α niet constant is\")",
+  "teControleren": false
+ },
+ {
+  "id": "momentarm-verkeerd",
+  "naam": "Verkeerde momentarm",
+  "uitleg": "De momentarm is de loodrechte afstand van de as tot de drager van de kracht: R⊥ = R sin θ. Een kracht waarvan de drager door de as gaat, heeft momentarm nul en geen krachtmoment.",
+  "hoofdstuk": "H2",
+  "bron": "H2 › Wat bepaalt of iets gaat draaien?",
+  "teControleren": true,
+  "twijfel": "Zelf afgeleide denkfout bij een stelling; de fysica staat in de bron, maar de prof benoemt ze niet letterlijk als klassieke fout."
+ },
+ {
+  "id": "moment-in-joule",
+  "naam": "Krachtmoment in joule",
+  "uitleg": "Een krachtmoment is kracht maal afstand, maar geen energie: noteer het in N·m, niet in joule.",
+  "hoofdstuk": "H2",
+  "bron": "H2 › Wat bepaalt of iets gaat draaien? (les: \"Niet als joule schrijven\")",
+  "teControleren": false
+ },
+ {
+  "id": "contactpunt-beweegt",
+  "naam": "Contactpunt van een rollend wiel beweegt",
+  "uitleg": "Bij rollen zonder slippen heffen translatie (v) en rotatie (−rω) elkaar op in het contactpunt: dat staat even stil. Bovenaan is de snelheid 2v.",
+  "hoofdstuk": "H2",
+  "bron": "H2 › Rotationele kinetische energie, arbeid en rollen",
+  "teControleren": true,
+  "twijfel": "Zelf afgeleide denkfout bij een stelling; de fysica staat in de bron, maar de prof benoemt ze niet letterlijk als klassieke fout."
+ },
+ {
+  "id": "wrijving-arbeid-bij-rollen",
+  "naam": "Wrijving kost energie bij rollen zonder slippen",
+  "uitleg": "Bij rollen zonder slippen werkt statische wrijving op een punt dat stilstaat: ze levert geen arbeid, dus er gaat geen mechanische energie verloren.",
+  "hoofdstuk": "H2",
+  "bron": "H2 › Wie is het eerst beneden? (les: \"Bij rollen zonder slippen is er wel statische wrijving, maar die levert geen arbeid\")",
+  "teControleren": false
+ },
+ {
+  "id": "kracht-ipv-krachtmoment",
+  "naam": "Nettokracht nul gezien als voldoende voor rotatie-evenwicht",
+  "uitleg": "Een nettokracht nul belet geen rotatie: twee even grote, tegengestelde krachten op verschillende plaatsen vormen een koppel. Voor evenwicht moet ook Στ = 0, en behoud van L vraagt een netto krachtmoment nul.",
+  "hoofdstuk": "H2",
+  "bron": "H2 › Statisch evenwicht en hefbomen; H2 › Impulsmoment en behoud van impulsmoment (Let op: \"behoud van impulsmoment vraagt een nul krachtmoment, niet een nul kracht\")",
+  "teControleren": false
+ },
+ {
+  "id": "omgekeerde-evenredigheid",
+  "naam": "Recht in plaats van omgekeerd evenredig",
+  "uitleg": "Bij constante L = Iω is ω omgekeerd evenredig met I: daalt I naar 2I/3, dan stijgt ω naar 3ω/2. Wie dezelfde factor overneemt, laat ω mee dalen.",
+  "hoofdstuk": "H2",
+  "bron": "Z2 A2; H2 › Impulsmoment en behoud van impulsmoment",
+  "teControleren": true,
+  "twijfel": "Zelf afgeleide denkfout bij een stelling; de fysica staat in de bron, maar de prof benoemt ze niet letterlijk als klassieke fout."
+ },
+ {
+  "id": "machtarm-lastarm-verward",
+  "naam": "Machtarm en lastarm verwisseld",
+  "uitleg": "Een hefboom vermenigvuldigt de kracht met machtarm/lastarm: een lange machtarm en een korte lastarm geven een grote kracht. Een spier die dicht bij het gewricht aanhecht (korte arm) moet net een veel grotere kracht leveren.",
+  "hoofdstuk": "H2",
+  "bron": "H2 › De hefboom; H2 › Biomechanica: statica in het lichaam",
+  "teControleren": true,
+  "twijfel": "Zelf afgeleide denkfout bij een stelling; de fysica staat in de bron, maar de prof benoemt ze niet letterlijk als klassieke fout."
+ },
+ {
+  "id": "beta-alfa-verward",
+  "naam": "β gelijk gesteld aan α",
+  "uitleg": "Een vaste stof zet in drie richtingen uit: de volumieke uitzettingscoëfficiënt is β ≈ 3α, niet α.",
+  "hoofdstuk": "H3",
+  "bron": "H3 › Principe (thermische expansie)",
+  "teControleren": true,
+  "twijfel": "Zelf afgeleide denkfout bij een stelling; de fysica staat in de bron, maar de prof benoemt ze niet letterlijk als klassieke fout."
+ },
+ {
+  "id": "grenzen-verward",
+  "naam": "Evenredigheids-, elasticiteits- en breukgrens verward",
+  "uitleg": "Tot de evenredigheidsgrens is het verband lineair, tot de elasticiteitsgrens is de vervorming omkeerbaar, daarna is ze plastisch (blijvend) tot de breuk. Die grenzen vallen niet samen.",
+  "hoofdstuk": "H3",
+  "bron": "H3 › De wet van Hooke en het spanning-vervormingsdiagram; Z2 B7",
+  "teControleren": true,
+  "twijfel": "Zelf afgeleide denkfout bij een stelling; de fysica staat in de bron, maar de prof benoemt ze niet letterlijk als klassieke fout."
+ },
+ {
+  "id": "E-en-k-verward",
+  "naam": "Modulus van Young en veerconstante verward",
+  "uitleg": "E is een materiaalconstante; de veerconstante k = EA/L₀ hangt ook van de vorm (lengte, doorsnede) van het voorwerp af.",
+  "hoofdstuk": "H3",
+  "bron": "H3 › Modulus van Young: van k naar een materiaalconstante",
+  "teControleren": true,
+  "twijfel": "Zelf afgeleide denkfout bij een stelling; de fysica staat in de bron, maar de prof benoemt ze niet letterlijk als klassieke fout."
+ },
+ {
+  "id": "compliantie-constant",
+  "naam": "Compliantie constant gedacht",
+  "uitleg": "De compliantie C = ΔV/ΔP is alleen constant waar V en P lineair samenhangen. Bij een bloedvat wordt de curve bij hoge druk vlakker: de compliantie daalt.",
+  "hoofdstuk": "H3",
+  "bron": "H3 › Compliantie in de fysiologie; Z2 A7",
+  "teControleren": true,
+  "twijfel": "Zelf afgeleide denkfout bij een stelling; de fysica staat in de bron, maar de prof benoemt ze niet letterlijk als klassieke fout."
+ },
+ {
+  "id": "laplace-bol-cilinder",
+  "naam": "Laplace voor bol en cilinder verwisseld",
+  "uitleg": "Voor dezelfde straal en druk heeft een bolvormige wand de helft van de spanning van een cilindrische (factor 2 in γ = RΔp/2 tegenover T/b = RΔp).",
+  "hoofdstuk": "H3",
+  "bron": "H3 › Mechanisme (afleiding voor een cilinder); H3 › Toepassingen (aneurysma); formularium",
+  "teControleren": true,
+  "twijfel": "Zelf afgeleide denkfout bij een stelling; de fysica staat in de bron, maar de prof benoemt ze niet letterlijk als klassieke fout."
+ },
+ {
+  "id": "kracht-ipv-spanning",
+  "naam": "Kracht vergeleken met een sterkte",
+  "uitleg": "Een breuksterkte is een spanning (N/m²). Bereken eerst F/A en vergelijk dat met de sterkte; een kracht in N rechtstreeks naast een sterkte zetten is een eenhedenfout.",
+  "hoofdstuk": "H3",
+  "bron": "H3 › Breuksterkte (les: bot onder 3,3·10⁴ N)",
+  "teControleren": true,
+  "twijfel": "Zelf afgeleide denkfout bij een stelling; de fysica staat in de bron, maar de prof benoemt ze niet letterlijk als klassieke fout."
+ },
+ {
+  "id": "kruip-alleen-plastisch",
+  "naam": "Kruip alleen boven de elasticiteitsgrens",
+  "uitleg": "Kruip is blijvende vervorming door langdurige belasting en treedt ook op in het elastische regime, vooral bij materialen dicht bij hun smeltpunt.",
+  "hoofdstuk": "H3",
+  "bron": "H3 › Mechanische materiaaleigenschappen en tandheelkunde",
+  "teControleren": true,
+  "twijfel": "Zelf afgeleide denkfout bij een stelling; de fysica staat in de bron, maar de prof benoemt ze niet letterlijk als klassieke fout."
+ },
+ {
+  "id": "bros-taai-verward",
+  "naam": "Bros en taai verwisseld",
+  "uitleg": "Een bros materiaal (porselein, glazuur) breekt zonder veel rek: kleine oppervlakte onder de spanning-rekcurve. Een taai materiaal (hars, metaal) vervormt eerst sterk plastisch.",
+  "hoofdstuk": "H3",
+  "bron": "H3 › Mechanische materiaaleigenschappen en tandheelkunde",
+  "teControleren": true,
+  "twijfel": "Zelf afgeleide denkfout bij een stelling; de fysica staat in de bron, maar de prof benoemt ze niet letterlijk als klassieke fout."
+ },
+ {
+  "id": "stijf-is-sterk",
+  "naam": "Stijf verward met sterk of rekbaar",
+  "uitleg": "Stijfheid is de helling E van de spanning-vervormingscurve. Een grote E betekent weinig vervorming per spanning; het zegt niet dat een materiaal meer kan vervormen voor het breekt. Glazuur is stijver dan dentine maar breekt bij een kleinere vervorming.",
+  "hoofdstuk": "H3",
+  "bron": "H3 › Spanning-vervorming van tandweefsel; Z2 B7",
+  "teControleren": true,
+  "twijfel": "Zelf afgeleide denkfout bij een stelling; de fysica staat in de bron, maar de prof benoemt ze niet letterlijk als klassieke fout."
+ }
+]
