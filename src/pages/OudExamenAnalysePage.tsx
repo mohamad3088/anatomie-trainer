@@ -364,7 +364,7 @@ function VakSectie({ id }: { id: string }) {
 /** Vakken zonder eigen samenvatting op de site, per opleiding (voor de uitleg onderaan). */
 const ZONDER_SAMENVATTING: Record<string, string> = {
   geneeskunde: "Medische praktijkvoering, MFP bloedsomloop, Inleiding tot de anesthesiologie, heelkunde en intensieve geneeskunde, en de twee ziekteleervakken",
-  tandheelkunde: "Filosofie, Weefselleer, Biochemie, Cariologie, Embryologie en Topografie",
+  tandheelkunde: "in de 1e bachelor Filosofie, Weefselleer, Biochemie, Cariologie, Embryologie en Topografie, en alle vakken van de 2e en 3e bachelor",
 };
 
 export default function OudExamenAnalysePage() {
