@@ -3,6 +3,9 @@
 // Fase 1: 1. de samenvatting bestaat en heeft FI0–FI11 plus FIZ1–FIZ3, elk met secties;
 //         2. sectie-id's zijn uniek en hebben de vorm fi<H>-<slug> / fiz<n>-<slug>;
 //         3. er zijn precies 4 figuren en elk staat in public/figs-filo/.
+// Fase 2: 4. de vragenbank (src/vakken/filosofie/bank): elke bron is een kop in de samenvatting, elk lijstbegrip heeft
+//            een invulkaart, concepttags en families bestaan, invulzinnen hebben één gat, stellingen en essays kloppen,
+//            minima per hoofdstuk. (De volledige Zod-validatie en de generatortests staan in filosofie.test.ts.)
 /* global process */
 import fs from 'node:fs'
 import path from 'node:path'
@@ -36,6 +39,65 @@ const figs = delen.filter(Boolean).flatMap((h) => h.secties.flatMap((s) => s.blo
 if (new Set(figs).size !== 4) fouten.push(`${new Set(figs).size} figuren in plaats van 4`)
 for (const f of figs) if (!fs.existsSync(path.join(root, 'public/figs-filo', f))) fouten.push(`figuur ontbreekt in public/figs-filo: ${f}`)
 console.log(`filo: ${delen.length} delen, ${gezien.size} secties, ${new Set(figs).size} figuren`)
+
+// ---------------------------------------------------------------- 4. vragenbank
+const bankDir = path.join(root, 'src/vakken/filosofie/bank')
+const leesJson = (f) => JSON.parse(fs.readFileSync(path.join(bankDir, f), 'utf8'))
+const MERK = /\*\((?:les|dia|aanvulling|oud examen)\b[^()*]*\)\*/gi
+const normKop = (t) => t.replace(MERK, '').replace(/\*/g, '').normalize('NFC').toLowerCase().replace(/\s+/g, ' ').replace(/^[\s#]+|[\s.:]+$/g, '')
+const koppen = new Map(sam.hoofdstukken.map((h) => [Number(h.id.slice(2)), new Set(h.secties.flatMap((x) => [normKop(x.titel), ...x.blokken.filter((b) => b.t === 'kop4').map((b) => normKop(b.tekst))]))]))
+const bronOk = (b) => {
+  const m = /^H(\d+) › (.+)$/.exec(b ?? '')
+  return !!m && !!koppen.get(Number(m[1]))?.has(normKop(m[2]))
+}
+const FI = Array.from({ length: 11 }, (_, i) => leesJson(`FI${i + 1}.json`))
+const denkers = leesJson('denkers.json')
+const families = leesJson('families.json')
+const extra = leesJson('concepten.json')
+const lijst = leesJson('begrippenlijst.json')
+const overig = ['argumenten.json', 'experimenten.json', 'toepassing.json'].flatMap((f) => leesJson(f))
+const examen = leesJson('examen.json')
+const begrippen = FI.flatMap((f) => f.begrippen.map((b) => ({ ...b, h: f.hoofdstuk })))
+const tags = new Set([...begrippen.map((b) => b.id), ...denkers.map((d) => d.id), ...extra.map((c) => c.tag)])
+const famM = new Map(families.map((f) => [f.id, f]))
+const bfout = []
+const items = [...FI.flatMap((f) => [...f.begrippen, ...f.stellingen, ...f.essays, ...f.uitspraken]), ...denkers, ...families, ...overig, ...examen.vragen]
+for (const x of items) if (!bronOk(x.bron)) bfout.push(`bron bestaat niet: ${x.id ?? x.nr} «${x.bron}»`)
+for (const b of begrippen) for (const z of b.zinnen) {
+  if (!bronOk(z.bron)) bfout.push(`bron bestaat niet: ${b.id} (zin) «${z.bron}»`)
+  if ((z.tekst.match(/___/g) ?? []).length !== 1) bfout.push(`${b.id}: zin zonder precies één ___`)
+}
+for (const x of [...items, ...extra].filter((y) => y.concepten)) {
+  if (!x.concepten.length || x.concepten.length > 3) bfout.push(`${x.id ?? x.nr}: ${x.concepten.length} concepttags`)
+  for (const t of x.concepten) if (!tags.has(t)) bfout.push(`${x.id ?? x.nr}: onbekende concepttag ${t}`)
+}
+for (const r of lijst) for (const b of r.begrippen) {
+  const k = begrippen.find((x) => x.id === b.id)
+  if (!k) bfout.push(`lijstbegrip zonder invulkaart: ${b.id}`)
+  else if (k.zinnen.length < 2) bfout.push(`${b.id}: minder dan 2 zinnen`)
+}
+for (const u of FI.flatMap((f) => f.uitspraken))
+  for (const [k, p] of Object.entries(u.plekken)) {
+    const f = famM.get(p.familie)
+    if (!f) { bfout.push(`${u.id}.${k}: familie ${p.familie} bestaat niet`); continue }
+    const leden = f.leden.map((l) => l.naam)
+    for (const w of [p.waarde, ...p.ookJuist]) if (!leden.includes(w)) bfout.push(`${u.id}.${k}: «${w}» is geen lid van ${p.familie}`)
+  }
+for (const f of FI) {
+  const ids = [...f.stellingen, ...f.essays, ...f.uitspraken].map((x) => x.id)
+  if (new Set(ids).size !== ids.length) bfout.push(`${f.hoofdstuk}: dubbele id`)
+  if (f.stellingen.length < 25 || f.essays.length < 6 || new Set(f.essays.map((e) => e.soort)).size < 3) bfout.push(`${f.hoofdstuk}: te weinig stellingen of essays`)
+  for (const s of f.stellingen) {
+    if (s.juist && s.redenAfleiders?.length !== 3) bfout.push(`${s.id}: 3 redenAfleiders nodig`)
+    if (!s.juist && (s.tekst.split(s.foutWoord).length !== 2 || s.correctAfleiders?.length !== 3)) bfout.push(`${s.id}: foutWoord niet precies één keer of geen 3 correctAfleiders`)
+  }
+  for (const e of f.essays) if (Math.abs(e.bouwstenen.reduce((a, b) => a + b.gewicht, 0) - e.punten) > 1e-9) bfout.push(`${e.id}: gewichten ≠ punten`)
+}
+const beg = new Set(begrippen.map((b) => b.id))
+if (beg.size !== begrippen.length) bfout.push('dubbele begrip-id')
+const nStel = FI.reduce((a, f) => a + f.stellingen.length, 0)
+console.log(`filo: bank ${begrippen.length} begrippen, ${nStel} stellingen, ${FI.reduce((a, f) => a + f.essays.length, 0)} essays, ${FI.reduce((a, f) => a + f.uitspraken.length, 0)} uitspraken, ${denkers.length} denkers, ${families.length} families`)
+fouten.push(...bfout)
 if (fouten.length) {
   console.error('filo: ' + fouten.join('\nfilo: '))
   process.exitCode = 1

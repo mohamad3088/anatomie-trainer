@@ -253,10 +253,13 @@ export const VAKKEN: VakInfo[] = [
     id: "filosofie", naam: "Antropologische thema's uit de hedendaagse filosofie", kort: "Filosofie", icon: "Lightbulb", basis: "/filo", sessie: "/filo",
     jaar: "1e bachelor", opleiding: "tandheelkunde",
     uitleg: "Wetenschap en zorg: begrippen, stellingen en essays",
-    // fase 1: alleen Start, Lezen en Grote lijn; de andere pagina's volgen in latere fases
+    // fase 3a: Start, Lezen, Grote lijn, Wie zegt wat, Families en Oefenen; de andere pagina's volgen in latere fases
     paginas: [
       start("/filo"),
       lezen("/filo"), groteLijn("/filo"),
+      { to: "/filo/denkers", label: "Wie zegt wat", icon: "Users", groep: "leren" },
+      { to: "/filo/families", label: "Families", icon: "Network", groep: "leren" },
+      oefenen("/filo/oefenen"),
     ],
   },
 ];

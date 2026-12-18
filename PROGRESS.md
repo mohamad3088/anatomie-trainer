@@ -215,7 +215,7 @@ Fase 1–3 gebouwd (fase 4, widgets, bewust niet). Niet gecommit of gepubliceerd
 - Herstel na de eindcontrole (`voorstellen/controle_spijs_site_2026-12-17.md`): beeldfiguren met meerdere panelen (geen afleider die zelf op de figuur staat), gegenereerde vragen erven `teControleren` (56 nu uit het proefexamen), `beeldVerklapt` uit het proefexamen, casusmotor verklapt het antwoord niet meer (sleutelwoordfilter) en heeft geen botsende of 0-jarige leeftijden, afleiders bij behandeling uit familie of orgaan (174 behandelcasussen), situatie als leesbare bijzin, uitleg bij "Juist."-vragen, dubbel label weg, tegelnamen lopen door in plaats van afgekapt (gedeelde `VakTegels`).
 - Nog te doen: `/analyse` koppelen (lesstofkoppeling zlspijs ontbreekt nog); de 38 beeldLet-notities "niet verklappend" in `scripts/spijs/BEELDLET_RAPPORT.md` nalezen; examendatum invullen; verdeling, minima, straf en duur van het proefexamen zijn schattingen; publiceren na ja van de gebruiker.
 
-## Filosofie (ATHF) — tandheelkunde 1e bachelor (17 december 2026, fase 1, lokaal, niet gepubliceerd)
+## Filosofie (ATHF) — tandheelkunde 1e bachelor (17–18 december 2026, fase 1–3a, lokaal, niet gepubliceerd)
 Eerste vak van de opleiding **tandheelkunde** (worktree `anatomie-trainer-filo`, tak `filosofie`). Id `filosofie`, routes `/filo`, `kv` `filo:*`, kaartvoorvoegsel `fi:`.
 
 **Klaar in fase 1**
@@ -247,4 +247,19 @@ Eerste vak van de opleiding **tandheelkunde** (worktree `anatomie-trainer-filo`,
 9. *Deontisch vierkant* (`fi:gen:deontisch`): "Welke relatie is er tussen 'verplicht' en 'verboden'?" → **contrair**: nooit samen waar, wel samen onwaar; afleiders contradictoir, subcontrair, subaltern (H11 › Morele vs. niet-morele evaluatie).
 10. *Gedachte-experiment* (`fi:exp:roodharige-kinderen`): "Roodharige kinderen worden structureel mishandeld en halen slechtere schoolresultaten. Welke correlatie is oorzakelijk, en hoe test je dat?" → **mishandeling ↔ schoolresultaten**: stop de mishandeling bij een groeiend percentage roodharige kinderen, dan zwakt de correlatie roodharig ↔ resultaten af (H6 › Een gedachte-experiment: roodharige kinderen).
 
-**Open**: fase 2+ (bank importeren met Zod, sessie, oefenpagina's, generatoren, proefexamen, rapport); niet gecommit of gepusht.
+**Fase 2 en 3a (18 december 2026, lokaal, tak `filosofie`)**
+- Bank ingelezen: `schema.ts` (Zod, strikt), `bank.ts` (validatie + indexen), `kaarten.ts`, `opgaven.ts`, `controleer.ts`, `gen/stelling.ts`, `ui/Kaarten.tsx` + `ui/Reeks.tsx`, pagina's Oefenen, Wie zegt wat (+ fiche), Families. Register: Wie zegt wat en Families (leren), Oefenen (oefenen). Startkaart leidt naar Oefenen.
+- Aantallen: 206 invulkaarten (`fi:beg`, elk ook omgekeerd), 330 stellingen, 83 essays (kaart bestaat, oefenvorm in 3b), 11 generatoren (alles + 10 hoofdstukken), 15 voorbeeldexamenvragen (6 invul + 6 stelling oefenbaar, 3 essays in 3b), 43 argumenten, 16 experimenten, 249 conceptkaarten.
+- **Vormfout hersteld**: `FI6.json` `fi6-st26` had `"concepten": []` → `["natuurwetenschappen"]` (natuurwetten noodzakelijk/toevallig waar; die uitleg staat in H6 › Wetenschappen en hun methoden, het begrip in FI2).
+
+**Beslissingen fase 2–3a**
+- `uitleg` van een stelling mag leeg zijn (5 stellingen in FI5); getoond alleen als ze niet gelijk is aan `reden`.
+- Dubbele id's: uniek per soort. Stromingen delen bewust hun id met het begrip; `trolley-problem` en `sluier-van-onwetendheid` (begrip én experiment) en `instemming` (begrip én argument) mogen, want ze krijgen een ander kaartvoorvoegsel.
+- Examenvragen met `verwijst: null` (A7–A15) worden gekoppeld via dezelfde tekst, `…-a<nr>` in de id of de Z2-code in de uitleg (`examenItem`, getest). De prof-tekst met "… …" wordt één gat; het aantal stippellijnen komt uit `woorden`.
+- Stam-uitzonderingen in de invultest: `noodzakelijke-voorwaarde` ("voorwaarde" staat in de zin) en `harmful-dysfunction-analysis` ("analyse"): bewust, zo gevraagd.
+- Generator: redenvraag bij juist = "kies wat «lid» kenmerkt" uit de `kern`-velden van families.json (niets verzonnen); FI9 heeft geen bruikbare uitspraak, dus geen `fi:gen:stelling-fi9`. Een verwisseling met een woord dat al ergens in de zin staat wordt overgeslagen.
+- Bekende zwakte (data): bij handgeschreven juiste stellingen is de juiste reden vaak langer en anders geformuleerd dan de afleiders ("Omdat …"), wat raadbaar is. Herschrijven = werk voor de vragenmakers.
+- Oefenen raakt het herhaalschema niet (alleen logs); FSRS per concept komt met de sessie (fase 5). `concept` en `familie` staan in de adresbalk.
+- Schermen bekeken in het Browser-paneel (1280 breed licht, 375×812 donker): invul juist/bijna/fout, omgekeerd, stelling juist (reden) en fout (fout woord geklikt, verkeerd woord geklikt), generatorstelling, Wie zegt wat, fiches Nagel (beide), Families. Playwright staat niet in node_modules (en `npm install` mag niet): statische schermafdrukken met de Chromium van ms-playwright in de scratchpad.
+
+**Open**: fase 3b (essays, argumenten, experimenten, toepassing), 4 (proefexamen, oude examens, rapport), 5 (sessie, planning); niet gepusht.

@@ -1,4 +1,4 @@
-// Startpagina van Filosofie (ATHF, 1e bachelor tandheelkunde). Fase 1: Lezen en Grote lijn; de dagelijkse sessie volgt met de vragenbank.
+// Startpagina van Filosofie (ATHF, 1e bachelor tandheelkunde). Fase 3a: nog geen dagelijkse sessie; de kaart leidt naar Oefenen.
 import { Link } from 'react-router-dom'
 import Icoon from '../../../components/Icoon'
 import Inklapbaar from '../../../components/Inklapbaar'
@@ -14,9 +14,9 @@ function NogGeenSessie({ verder }: { verder: string }) {
         <div>
           <p className="kicker">Dagelijkse sessie</p>
           <p className="mt-1 font-display text-2xl font-bold">Nog geen sessie</p>
-          <p className="hero-zacht mt-1 max-w-xl text-sm">De invulvragen, stellingen en essayvragen komen eraan. Tot dan: lees de samenvatting en markeer wat je begrepen hebt.</p>
+          <p className="hero-zacht mt-1 max-w-xl text-sm">De dagelijkse sessie komt eraan. Tot dan: oefen invulvragen en stellingen per hoofdstuk, of <Link className="underline" to={verder}>lees verder</Link> in de samenvatting.</p>
         </div>
-        <Link to={verder} className="hero-knop">Verder lezen<Icoon naam="ArrowRight" size={18} /></Link>
+        <Link to="/filo/oefenen" className="hero-knop">Oefenen<Icoon naam="ArrowRight" size={18} /></Link>
       </div>
     </section>
   )
