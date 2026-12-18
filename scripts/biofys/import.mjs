@@ -11,6 +11,11 @@ import path from 'node:path'
 import { createServer } from 'vite'
 import { z } from 'zod'
 
+// Indices in video-beschrijvingen ("v_max", "E_Na") als gewone tekst: Unicode-subscript als dat kan ("vₘₐₓ"), anders
+// zonder liggend streepje ("ENa"). De gedeelde videoknop toont platte tekst, geen KaTeX.
+const SUB = { 0: '₀', 1: '₁', 2: '₂', 3: '₃', 4: '₄', 5: '₅', 6: '₆', 7: '₇', 8: '₈', 9: '₉', a: 'ₐ', e: 'ₑ', o: 'ₒ', x: 'ₓ', h: 'ₕ', k: 'ₖ', l: 'ₗ', m: 'ₘ', n: 'ₙ', p: 'ₚ', s: 'ₛ', t: 'ₜ', i: 'ᵢ', r: 'ᵣ', u: 'ᵤ', v: 'ᵥ', j: 'ⱼ' }
+const indices = (t) => (typeof t !== 'string' ? t : t.replace(/_\{?([A-Za-z0-9]+)\}?/g, (_, x) => ([...x].every((c) => SUB[c]) ? [...x].map((c) => SUB[c]).join('') : x)))
+
 const root = path.resolve(import.meta.dirname, '../..')
 const arg = (naam) => { const i = process.argv.indexOf(naam); return i >= 0 ? process.argv[i + 1] : undefined }
 const bron = path.resolve(arg('--bron') ?? path.join(root, '../tandheelkunde/Biofysica voor tandartsen/vragen'))
@@ -203,7 +208,7 @@ if (fs.existsSync(videoBron)) {
           else console.log(`let op: video ${v.id}: "${bij}" staat niet in ${s} (video onderaan)`)
           bij = undefined
         }
-        ;(videos[sectie] ??= []).push(Object.fromEntries(Object.entries({ id: v.id, start: v.start, einde: v.einde, titel: v.titel, kanaal: v.kanaal, dekt: v.dekt, mist: v.mist, bij }).filter(([, w]) => w !== undefined && w !== '')))
+        ;(videos[sectie] ??= []).push(Object.fromEntries(Object.entries({ id: v.id, start: v.start, einde: v.einde, titel: v.titel, kanaal: v.kanaal, dekt: indices(v.dekt), mist: indices(v.mist), bij }).filter(([, w]) => w !== undefined && w !== '')))
       }
     }
 } else console.log("Video's: ../voorstellen/videos_biofysica.json bestaat nog niet")

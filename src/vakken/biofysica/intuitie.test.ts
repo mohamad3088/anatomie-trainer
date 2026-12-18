@@ -23,6 +23,8 @@ describe('intuïtie-schuifjes', () => {
     expect(a.v2).toBeCloseTo(2, 10)
     expect(a.P2).toBeLessThan(13000)
     expect(vernauwingSchuif(1).P2).toBeCloseTo(13000, 8)
+    // het kleinste schuifje (0,35) geeft nog een positieve druk (Bernoulli zonder negatieve druk)
+    expect(vernauwingSchuif(0.35).P2).toBeGreaterThan(0)
   })
   it('Laplace: kleine alveole heeft de grootste druk en loopt leeg in de grote', () => {
     const l = laplaceSchuif(50e-6, 100e-6)

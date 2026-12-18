@@ -257,8 +257,8 @@ export const GRAFIEK_TEKENING: Record<string, Plot> = {
   'H6-graf-v-helling-veld': plot({ label: 'x (m)', min: 0, max: 0.05, ticks: [0, 0.01, 0.02, 0.03, 0.04, 0.05] }, { label: 'V (V)', min: 0, max: 100, ticks: [0, 25, 50, 75, 100] }, [
     { punten: recht(0, 100, 0.05, 0) },
   ]),
-  // de beschrijving noemt geen grootheid op de y-as
-  'H6-graf-v-puntlading': plot({ label: 'r', min: 0, max: 4 }, { label: '?', min: 0, max: 4 }, [
+  // de beschrijving noemt geen grootheid op de y-as: neutraal label (V of E verklappen zou het antwoord geven)
+  'H6-graf-v-puntlading': plot({ label: 'r', min: 0, max: 4 }, { label: 'grootte (willekeurige eenheden)', min: 0, max: 4 }, [
     { label: '1', punten: kromme((r) => 1 / r, 0.25, 4) },
     { label: '2', punten: kromme((r) => 1 / (r * r), 0.5, 4) },
   ]),

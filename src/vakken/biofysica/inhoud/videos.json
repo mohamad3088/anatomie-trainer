@@ -44,7 +44,7 @@
    "einde": 246,
    "titel": "Frictional Forces: Static and Kinetic",
    "kanaal": "Professor Dave Explains",
-   "dekt": "Statische wrijving neemt elke waarde aan tussen 0 en een maximum μ_s·N; dynamische wrijving μ_d·N is evenredig met de normaalkracht en kleiner dan de statische.",
+   "dekt": "Statische wrijving neemt elke waarde aan tussen 0 en een maximum μₛ·N; dynamische wrijving μd·N is evenredig met de normaalkracht en kleiner dan de statische.",
    "mist": "Spankracht en veerkracht (wet van Hooke) komen niet aan bod; het hellend vlak staat verder in de video."
   }
  ],
@@ -120,7 +120,7 @@
    "titel": "Angular Motion and Torque",
    "kanaal": "Professor Dave Explains",
    "dekt": "Hoekverplaatsing in radialen, hoeksnelheid ω en hoekversnelling α met tekenconventie (tegen de klok positief), en de kinematicaformules bij constante α als vertaling van de lineaire.",
-   "mist": "De koppeling v = Rω en a_tan = Rα, a_cp = ω²R, frequentie en periode, en de tandartsboor-oefening."
+   "mist": "De koppeling v = Rω en aₜₐₙ = Rα, acp = ω²R, frequentie en periode, en de tandartsboor-oefening."
   }
  ],
  "bf2-wat-bepaalt-of-iets": [
@@ -186,7 +186,7 @@
    "titel": "Fluids, Buoyancy, and Archimedes' Principle",
    "kanaal": "Professor Dave Explains",
    "dekt": "Opwaartse stuwkracht gelijk aan het gewicht van het verplaatste fluïdum, waarom een stalen schip drijft (gemiddelde dichtheid) en een drijvend voorwerp zijn eigen gewicht aan water verplaatst.",
-   "mist": "Het principe van Pascal (hydraulische lift), de afleiding uit het drukverschil, F_B onafhankelijk van de diepte en de oefeningen (heliumballon, schip met staal)."
+   "mist": "Het principe van Pascal (hydraulische lift), de afleiding uit het drukverschil, FB onafhankelijk van de diepte en de oefeningen (heliumballon, schip met staal)."
   }
  ],
  "bf4-stromende-fluida-continuiteit": [
@@ -263,7 +263,7 @@
    "titel": "Cardiovascular | Fundamentals of Blood Pressure",
    "kanaal": "Ninja Nerd",
    "dekt": "Bloeddrukmeting met manchet en stethoscoop: Korotkofftonen bij turbulente stroming geven de systolische druk, het verdwijnen ervan de diastolische.",
-   "mist": "Poiseuille als wet van Ohm (ΔP = R_s·Q), serie- en parallelschakeling van bloedvaten en de rekenvoorbeelden."
+   "mist": "Poiseuille als wet van Ohm (ΔP = Rₛ·Q), serie- en parallelschakeling van bloedvaten en de rekenvoorbeelden."
   }
  ],
  "bf4-inspiratie-expiratie": [
@@ -296,7 +296,7 @@
    "titel": "Wave Mechanics",
    "kanaal": "Professor Dave Explains",
    "dekt": "Een golf transporteert energie zonder materie, transversale en longitudinale golven, mechanische golven tegenover EM-golven, en amplitude, golflengte, periode en frequentie.",
-   "mist": "v = λf als kernformule (komt pas later in de video), de golfsnelheid op een snaar √(F_T/μ) en de vraag naar de beweging van een deeltje in een top."
+   "mist": "v = λf als kernformule (komt pas later in de video), de golfsnelheid op een snaar √(FT/μ) en de vraag naar de beweging van een deeltje in een top."
   }
  ],
  "bf5-superpositie-reflectie-staande-golven": [
@@ -316,7 +316,7 @@
    "titel": "Standing Waves and Harmonics",
    "kanaal": "Professor Dave Explains",
    "dekt": "Staande golven op een snaar met twee vaste uiteinden, alleen bij bepaalde frequenties, een geheel aantal halve golflengtes, knopen en buiken, en de harmonischen (octaaf, kwint).",
-   "mist": "De formules λ_n = 2l/n en f_n = nv/2l en het rekenvoorbeeld met de vioolsnaar; het stuk over 2D- en 3D-staande golven (vanaf ongeveer 2:00) is extra.",
+   "mist": "De formules λₙ = 2l/n en fₙ = nv/2l en het rekenvoorbeeld met de vioolsnaar; het stuk over 2D- en 3D-staande golven (vanaf ongeveer 2:00) is extra.",
    "bij": "Resonantievoorwaarde."
   }
  ],
@@ -339,7 +339,7 @@
    "titel": "Edwin Hubble, Doppler Shift, and the Expanding Universe",
    "kanaal": "Professor Dave Explains",
    "dekt": "Kwalitatief Dopplereffect bij een bewegende bron (auto): naderend kortere golflengte en hogere toon, wegrijdend lager; hetzelfde bij licht (blauw- en roodverschuiving).",
-   "mist": "Alle formules (bewegende bron f/(1 ∓ v_b/v), bewegende waarnemer), de rekenvoorbeelden (politiewagen, foetaal hart) en de dubbele Dopplerverschuiving."
+   "mist": "Alle formules (bewegende bron f/(1 ∓ vb/v), bewegende waarnemer), de rekenvoorbeelden (politiewagen, foetaal hart) en de dubbele Dopplerverschuiving."
   }
  ],
  "bf5-licht-reflectie-breking-dispersie": [
@@ -435,8 +435,8 @@
    "einde": 1017,
    "titel": "Neurology | Resting Membrane, Graded, Action Potentials",
    "kanaal": "Ninja Nerd",
-   "dekt": "Rustmembraanpotentiaal in detail (Na⁺/K⁺-pomp, lekkanalen voor K⁺ en Na⁺) en de Nernstpotentiaal voor K⁺ (≈ −90 mV) en Na⁺ (≈ +60 à +70 mV), met waarom de rustpotentiaal dichter bij E_K ligt.",
-   "mist": "De formule met k_BT/e en de getallen uit de cursus (E_K = −77 mV, E_Na = +55 mV), Cl⁻ met omgewisselde concentraties."
+   "dekt": "Rustmembraanpotentiaal in detail (Na⁺/K⁺-pomp, lekkanalen voor K⁺ en Na⁺) en de Nernstpotentiaal voor K⁺ (≈ −90 mV) en Na⁺ (≈ +60 à +70 mV), met waarom de rustpotentiaal dichter bij EK ligt.",
+   "mist": "De formule met kBT/e en de getallen uit de cursus (EK = −77 mV, ENa = +55 mV), Cl⁻ met omgewisselde concentraties."
   }
  ],
  "bf6-ionenkanalen": [
@@ -458,7 +458,7 @@
    "titel": "Neural Conduction, Action Potential, and Synaptic Transmission",
    "kanaal": "Professor Dave Explains",
    "dekt": "Verloop van de actiepotentiaal (drempel, alles-of-niets, depolarisatie door Na⁺, repolarisatie door K⁺, hyperpolarisatie), de refractaire periode, de snelheid (≈ 100 m/s) en saltatorische geleiding via de knopen van Ranvier.",
-   "mist": "Het equivalent schema (V_m schuift naar E_Na als G_Na stijgt) en het onderscheid tussen kanalen (snel) en pomp (traag, continu)."
+   "mist": "Het equivalent schema (Vₘ schuift naar ENa als GNa stijgt) en het onderscheid tussen kanalen (snel) en pomp (traag, continu)."
   },
   {
    "id": "Jk_9IhHVOTk",

@@ -162,7 +162,7 @@ export const RANGSCHIK: Rangschik[] = [
       return {
         ...meta('rollen', 'H2', 'Z2 C3; oefeningen les H2; H2 › Rollen zonder slippen'),
         vorm: 'rang',
-        vraag: 'Alle voorwerpen starten uit rust op dezelfde hoogte en rollen zonder slippen naar beneden (massa en straal mogen verschillen). Rangschik de snelheid onderaan van groot naar klein.',
+        vraag: 'Alle voorwerpen starten uit rust op dezelfde hoogte en rollen zonder slippen (of glijden zonder wrijving) naar beneden (massa en straal mogen verschillen). Rangschik de snelheid onderaan van groot naar klein.',
         items,
         aflopend: true,
         grootheid: 'snelheid onderaan',

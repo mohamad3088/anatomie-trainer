@@ -196,7 +196,7 @@ export const OPLOSSERS_H46: Record<string, Oplosser> = {
   'H4-ws-16': {
     juist: (g) => vKritisch(g.Re, g.eta, g.rho, g.d),
     fouten: { 'straal-ipv-diameter-reynolds': (g) => vKritisch(g.Re, g.eta, g.rho, g.d / 2) },
-    vast: ['Re'],
+    vast: ['Re', 'rho'],
   },
   // werkzitting H4 oef 17: v_krit = 2300η/(ρ·2r)
   'H4-ws-17': {
@@ -371,7 +371,7 @@ export const OPLOSSERS_H46: Record<string, Oplosser> = {
   'H5-ws-16': {
     juist: (g) => g.lambda_0 / g.n,
     fouten: { 'frequentie-verandert-in-medium': (g) => g.n * g.lambda_0 },
-    vast: ['c'],
+    vast: ['c', 'n', 'lambda_0'],
     geldig: (g) => g.n > 1.1,
   },
   'H5-ws-17': {
@@ -390,7 +390,7 @@ export const OPLOSSERS_H46: Record<string, Oplosser> = {
   'H5-ws-19': {
     juist: (g) => g.c / g.lambda_0,
     fouten: { 'frequentie-verandert-in-medium': (g) => g.c / (g.lambda_0 / g.n) },
-    vast: ['c'],
+    vast: ['c', 'n', 'lambda_0'],
     geldig: (g) => g.n > 1.1,
   },
   // werkzitting H5 oef 20: v = c/n

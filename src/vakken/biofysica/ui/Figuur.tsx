@@ -2,7 +2,7 @@
 // Kleuren via currentColor en de accentklasse, zodat licht en donker vanzelf kloppen.
 import type { Figuur as F, Plot } from '../types'
 
-const ACCENT = 'var(--color-teal-600, #2563eb)'
+const ACCENT = 'var(--color-teal-500, #3b82f6)'
 const fmt = (x: number) => (Math.abs(x) >= 1e4 || (Math.abs(x) < 1e-2 && x !== 0) ? x.toExponential(0) : String(Number(x.toPrecision(3)))).replace('.', ',')
 
 function ticks(min: number, max: number, gegeven?: number[]) {
@@ -15,57 +15,93 @@ function ticks(min: number, max: number, gegeven?: number[]) {
   return uit
 }
 
+/** Label met indices als echte subscript ("F_w", "E_{Na}", "V_m (mV)"). */
+export function SvgLabel({ tekst }: { tekst: string }) {
+  const delen = tekst.split(/(_\{[^}]*\}|_[A-Za-z0-9]+)/g).filter(Boolean)
+  return (
+    <>
+      {delen.map((d, i) =>
+        d.startsWith('_') ? (
+          <tspan key={i} baselineShift="sub" fontSize="75%">{d.replace(/^_\{?|\}$/g, '')}</tspan>
+        ) : (
+          <tspan key={i}>{d}</tspan>
+        ),
+      )}
+    </>
+  )
+}
+
+/** Curvelabels die elkaar niet overlappen: elke lijn op een andere plaats, en schuiven als twee te dicht staan. */
+function labelPlaatsen(lijnen: { x: number; y: number }[][], X: (x: number) => number, Y: (y: number) => number): ({ x: number; y: number } | null)[] {
+  const fracties = [0.85, 0.55, 0.3, 0.7, 0.45]
+  const bezet: { x: number; y: number }[] = []
+  return lijnen.map((pts, i) => {
+    if (!pts.length) return null
+    const p = pts[Math.min(pts.length - 1, Math.floor(pts.length * fracties[i % fracties.length]))]
+    const x = X(p.x) + 5
+    let y = Y(p.y) - 6
+    for (let k = 0; k < 6 && bezet.some((b) => Math.abs(b.x - x) < 46 && Math.abs(b.y - y) < 16); k++) y += 17
+    bezet.push({ x, y })
+    return { x, y }
+  })
+}
+
 export function PlotSvg({ plot, klein }: { plot: Plot; klein?: boolean }) {
-  const B = klein ? 200 : 420
-  const H = klein ? 140 : 260
-  const m = klein ? { l: 30, r: 8, t: 8, b: 26 } : { l: 56, r: 16, t: 14, b: 44 }
+  // Lettergrootte in viewBox-eenheden: op een gsm (± 340 px breed) blijft tekst minstens ± 11 px.
+  const B = klein ? 200 : 360
+  const H = klein ? 150 : 250
+  const fs = klein ? { tick: 12, as: 13, lijn: 14 } : { tick: 13, as: 14, lijn: 15 }
+  const m = klein ? { l: 34, r: 8, t: 10, b: 28 } : { l: 60, r: 16, t: 16, b: 50 }
   const w = B - m.l - m.r
   const h = H - m.t - m.b
   const X = (x: number) => m.l + ((x - plot.x.min) / (plot.x.max - plot.x.min || 1)) * w
   const Y = (y: number) => m.t + h - ((y - plot.y.min) / (plot.y.max - plot.y.min || 1)) * h
   const kleuren = [ACCENT, '#e11d48', '#059669', '#d97706', '#7c3aed']
   const staven = plot.staven
+  const klem = (y: number) => Math.max(plot.y.min, Math.min(plot.y.max, y))
+  const lijnPunten = plot.lijnen.map((l) => l.punten.filter(([x, y]) => Number.isFinite(x) && Number.isFinite(y)))
+  const labels = labelPlaatsen(lijnPunten.map((pts) => pts.map(([x, y]) => ({ x, y: klem(y) }))), X, Y)
   return (
-    <svg viewBox={`0 0 ${B} ${H}`} className="w-full max-w-xl text-slate-700 dark:text-slate-200" role="img" aria-label={`${plot.y.label} tegen ${plot.x.label}`}>
-      <line x1={m.l} y1={m.t + h} x2={m.l + w} y2={m.t + h} stroke="currentColor" />
-      <line x1={m.l} y1={m.t} x2={m.l} y2={m.t + h} stroke="currentColor" />
+    <svg viewBox={`0 0 ${B} ${H}`} className="w-full max-w-md text-slate-800 dark:text-slate-100" role="img" aria-label={`${plot.y.label} tegen ${plot.x.label}`}>
+      <line x1={m.l} y1={m.t + h} x2={m.l + w} y2={m.t + h} stroke="currentColor" strokeWidth={1.2} />
+      <line x1={m.l} y1={m.t} x2={m.l} y2={m.t + h} stroke="currentColor" strokeWidth={1.2} />
       {!staven && !klein && ticks(plot.x.min, plot.x.max, plot.x.ticks).map((t) => (
         <g key={`x${t}`}>
           <line x1={X(t)} y1={m.t + h} x2={X(t)} y2={m.t + h + 4} stroke="currentColor" />
-          <text x={X(t)} y={m.t + h + 15} fontSize="10" textAnchor="middle" fill="currentColor">{fmt(t)}</text>
+          <text x={X(t)} y={m.t + h + 17} fontSize={fs.tick} textAnchor="middle" fill="currentColor">{fmt(t)}</text>
         </g>
       ))}
       {!klein && ticks(plot.y.min, plot.y.max, plot.y.ticks).map((t) => (
         <g key={`y${t}`}>
           <line x1={m.l - 4} y1={Y(t)} x2={m.l} y2={Y(t)} stroke="currentColor" />
-          <text x={m.l - 6} y={Y(t) + 3} fontSize="10" textAnchor="end" fill="currentColor">{fmt(t)}</text>
+          <text x={m.l - 6} y={Y(t) + 4} fontSize={fs.tick} textAnchor="end" fill="currentColor">{fmt(t)}</text>
         </g>
       ))}
-      <text x={m.l + w / 2} y={H - (klein ? 6 : 8)} fontSize={klein ? 9 : 11} textAnchor="middle" fill="currentColor" fontWeight="600">{plot.x.label}</text>
-      <text x={klein ? 10 : 14} y={m.t + h / 2} fontSize={klein ? 9 : 11} textAnchor="middle" fill="currentColor" fontWeight="600" transform={`rotate(-90 ${klein ? 10 : 14} ${m.t + h / 2})`}>{plot.y.label}</text>
+      <text x={m.l + w / 2} y={H - (klein ? 6 : 8)} fontSize={fs.as} textAnchor="middle" fill="currentColor" fontWeight="700"><SvgLabel tekst={plot.x.label} /></text>
+      <text x={klein ? 12 : 15} y={m.t + h / 2} fontSize={fs.as} textAnchor="middle" fill="currentColor" fontWeight="700" transform={`rotate(-90 ${klein ? 12 : 15} ${m.t + h / 2})`}><SvgLabel tekst={plot.y.label} /></text>
       {staven?.map((s, i) => {
         const bw = w / staven.length
         return (
           <g key={s.label}>
             <rect x={m.l + i * bw + bw * 0.15} y={Y(s.waarde)} width={bw * 0.7} height={m.t + h - Y(s.waarde)} fill={ACCENT} opacity="0.75" />
-            <text x={m.l + i * bw + bw / 2} y={m.t + h + 15} fontSize="10" textAnchor="middle" fill="currentColor">{s.label}</text>
+            <text x={m.l + i * bw + bw / 2} y={m.t + h + 17} fontSize={fs.tick} textAnchor="middle" fill="currentColor"><SvgLabel tekst={s.label} /></text>
           </g>
         )
       })}
       {plot.lijnen.map((l, i) => {
-        const pts = l.punten.filter(([x, y]) => Number.isFinite(x) && Number.isFinite(y))
-        const laatste = pts[Math.min(pts.length - 1, Math.floor(pts.length * 0.85))]
+        const pts = lijnPunten[i]
+        const pl = labels[i]
         return (
           <g key={i}>
-            <polyline points={pts.map(([x, y]) => `${X(x)},${Y(Math.max(plot.y.min, Math.min(plot.y.max, y)))}`).join(' ')} fill="none" stroke={kleuren[i % kleuren.length]} strokeWidth={2} strokeDasharray={l.stippel ? '6 4' : undefined} />
-            {l.label && laatste && <text x={X(laatste[0]) + 4} y={Y(Math.max(plot.y.min, Math.min(plot.y.max, laatste[1]))) - 5} fontSize="12" fontWeight="700" fill={kleuren[i % kleuren.length]}>{l.label}</text>}
+            <polyline points={pts.map(([x, y]) => `${X(x)},${Y(klem(y))}`).join(' ')} fill="none" stroke={kleuren[i % kleuren.length]} strokeWidth={2.2} strokeDasharray={l.stippel ? '6 4' : undefined} />
+            {l.label && pl && <text x={Math.min(pl.x, B - 4)} y={Math.max(fs.lijn, pl.y)} fontSize={fs.lijn} fontWeight="700" fill={kleuren[i % kleuren.length]} textAnchor={pl.x > B - 40 ? 'end' : 'start'}><SvgLabel tekst={l.label} /></text>}
           </g>
         )
       })}
       {plot.punten?.map((p) => (
         <g key={p.label}>
-          <circle cx={X(p.x)} cy={Y(p.y)} r={3.5} fill="currentColor" />
-          <text x={X(p.x) + 6} y={Y(p.y) - 6} fontSize="12" fontWeight="700" fill="currentColor">{p.label}</text>
+          <circle cx={X(p.x)} cy={Y(p.y)} r={4} fill="currentColor" />
+          <text x={X(p.x) + 7} y={Y(p.y) - 7} fontSize={fs.lijn} fontWeight="700" fill="currentColor"><SvgLabel tekst={p.label} /></text>
         </g>
       ))}
     </svg>
@@ -113,7 +149,7 @@ function Buis({ diameters, label }: { diameters: number[]; label?: string }) {
         return (
           <g key={i}>
             <rect x={10 + i * bw} y={35 - hh / 2} width={bw} height={hh} fill={actief ? ACCENT : 'currentColor'} opacity={actief ? 0.6 : 0.15} stroke="currentColor" strokeWidth="0.8" />
-            {diameters.length > 1 && <text x={10 + i * bw + bw / 2} y={68} fontSize="9" textAnchor="middle" fill="currentColor">{String.fromCharCode(65 + i)}</text>}
+            {diameters.length > 1 && <text x={10 + i * bw + bw / 2} y={68} fontSize="12" textAnchor="middle" fill="currentColor">{String.fromCharCode(65 + i)}</text>}
           </g>
         )
       })}
@@ -146,7 +182,7 @@ function Bron({ aantal, afstand }: { aantal: number; afstand: number }) {
       {Array.from({ length: Math.min(aantal, 10) }, (_, i) => <rect key={i} x={x0 + (i % 5) * 4} y={14 + Math.floor(i / 5) * 18} width="3" height="14" fill={ACCENT} />)}
       <line x1={x0 + 22} y1="30" x2={xL - 6} y2="30" stroke="currentColor" strokeDasharray="3 3" />
       <circle cx={xL} cy="30" r="6" fill="none" stroke="currentColor" strokeWidth="1.5" />
-      <text x={(x0 + xL) / 2 + 10} y="54" fontSize="10" textAnchor="middle" fill="currentColor">{afstand} m</text>
+      <text x={(x0 + xL) / 2 + 10} y="56" fontSize="13" textAnchor="middle" fill="currentColor">{afstand} m</text>
     </svg>
   )
 }

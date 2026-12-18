@@ -3,13 +3,14 @@ import { useState, type ReactNode } from 'react'
 import { PaginaTitel } from '../../../components/Pagina'
 import { getal } from '../getal'
 import { decibelSchuif, dipoolSchuif, dopplerSchuif, laplaceSchuif, membraanSchuif, poiseuilleSchuif, rolSchuif, schaatsSchuif, snaarSchuif, vernauwingSchuif } from '../intuitie'
+import { wiskunde } from '../tex'
 import Figuur, { PlotSvg } from '../ui/Figuur'
 import Rijk from '../ui/Rijk'
 
 function Schuif({ label, waarde, min, max, stap, zet, toon }: { label: string; waarde: number; min: number; max: number; stap: number; zet: (x: number) => void; toon: string }) {
   return (
     <label className="block text-sm">
-      <span className="flex justify-between"><span>{label}</span><b className="tabular-nums">{toon}</b></span>
+      <span className="flex justify-between"><span><Rijk tekst={label} /></span><b className="tabular-nums">{toon}</b></span>
       <input type="range" className="w-full accent-teal-600" min={min} max={max} step={stap} value={waarde} onChange={(e) => zet(Number(e.target.value))} />
     </label>
   )
@@ -22,13 +23,13 @@ function Blok({ titel, wet, children, les }: { titel: string; wet: string; child
         <span className="text-sm"><Rijk tekst={`$${wet}$`} /></span>
       </div>
       {children}
-      <p className="text-sm text-slate-600 dark:text-slate-400">{les}</p>
+      <p className="text-sm text-slate-600 dark:text-slate-400"><Rijk tekst={wiskunde(les)} /></p>
     </section>
   )
 }
 const Staaf = ({ label, w, max, tekst }: { label: string; w: number; max: number; tekst: string }) => (
   <div className="flex items-center gap-2 text-sm">
-    <span className="w-28 shrink-0">{label}</span>
+    <span className="w-28 shrink-0"><Rijk tekst={label} /></span>
     <span className="h-3 flex-1 rounded bg-slate-100 dark:bg-slate-800"><span className="block h-3 rounded bg-teal-600" style={{ width: `${Math.max(0, Math.min(100, (100 * w) / max))}%` }} /></span>
     <span className="w-24 shrink-0 text-right tabular-nums">{tekst}</span>
   </div>
@@ -79,11 +80,11 @@ export default function BiofysIntuitie() {
         <Blok titel="Schaatser: behoud van impulsmoment" wet="L = I\omega" les="Armen intrekken verkleint I: ω stijgt zodat L gelijk blijft. De kinetische energie stijgt ook: de schaatser levert arbeid met de armen.">
           <Schuif label="Traagheidsmoment I" waarde={I} min={1} max={3} stap={0.1} zet={setI} toon={`${getal(I)} kg m²`} />
           <Staaf label="ω" w={s.omega} max={6} tekst={`${getal(s.omega)} rad/s`} />
-          <Staaf label="K_rot" w={s.K} max={18} tekst={`${getal(s.K)} J`} />
+          <Staaf label="$K_{\mathrm{rot}}$" w={s.K} max={18} tekst={`${getal(s.K)} J`} />
           <Staaf label="L" w={s.L} max={6} tekst={`${getal(s.L)} kg m²/s`} />
         </Blok>
         <Blok titel="Bernoulli en continuïteit" wet="A_1v_1 = A_2v_2,\; P + \tfrac12\rho v^2 = \text{cte}" les="In een vernauwing stroomt het bloed sneller en daalt de druk (niet-viskeus, horizontaal).">
-          <Schuif label="Diameter vernauwing (× normaal)" waarde={d2} min={0.3} max={1} stap={0.05} zet={setD2} toon={`× ${getal(d2)}`} />
+          <Schuif label="Diameter vernauwing (× normaal)" waarde={d2} min={0.35} max={1} stap={0.05} zet={setD2} toon={`× ${getal(d2)}`} />
           <Figuur figuur={{ soort: 'buis', diameters: [1, d2, 1] }} />
           <p className="text-sm">v₂ = <b>{getal(vn.v2)} m/s</b> (was 0,5) · P₂ = <b>{getal(vn.P2 / 1000)} kPa</b> (was 13)</p>
         </Blok>
@@ -115,7 +116,7 @@ export default function BiofysIntuitie() {
         </Blok>
         <Blok titel="Membraanpotentiaal (Nernst voor K⁺)" wet="E = \frac{2{,}303\,k_BT}{e}\log\frac{[K^+]_{uit}}{[K^+]_{in}}" les="Meer K⁺ buiten maakt E_K minder negatief: hyperkaliëmie depolariseert de cel. V_m = V_in − V_uit.">
           <Schuif label="[K⁺] buiten ([K⁺] binnen = 140 mM)" waarde={kUit} min={2} max={20} stap={0.5} zet={setKUit} toon={`${getal(kUit)} mM`} />
-          <p className="text-sm">E_K = <b>{getal(mp.E_K * 1000)} mV</b></p>
+          <p className="text-sm"><Rijk tekst="$E_K$" /> = <b>{getal(mp.E_K * 1000)} mV</b></p>
         </Blok>
       </div>
     </div>

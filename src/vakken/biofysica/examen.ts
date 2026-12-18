@@ -18,7 +18,7 @@ export const SOORTEN_PER_HOOFDSTUK: Record<Hfd, number[]> = {
   H3: [6, 2], // grafiek (compliantie, glazuur/dentine), rekenen (afschuiving met G, Laplace)
   H4: [2, 5, 4], // rekenen (Poiseuille, vertakking), concept + leg uit of juist/fout (Archimedes, Bernoulli, profielen)
   H5: [4, 3], // juist/fout over toepassingen of rangschikken (staande golven)
-  H6: [3, 6, 4], // rangschikken (ladingen), grafiek (V in een uniform veld), juist/fout (actiepotentiaal, mobiliteit)
+  H6: [3, 1, 6, 4], // rangschikken (ladingen), symbolisch (de analyse raadt 2 symboolvragen per 10 aan), grafiek (V in een uniform veld), juist/fout (actiepotentiaal, mobiliteit)
 }
 export const PROFIELEN: Record<8 | 10, Profiel> = {
   8: { aantal: 8, perHoofdstuk: { H0: 0, H1: 0, H2: 3, H3: 1, H4: 2, H5: 1, H6: 1 }, soorten: SOORTEN_PER_HOOFDSTUK },

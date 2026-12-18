@@ -1,7 +1,7 @@
 // Proefexamen Biofysica: 8 of 10 vragen volgens het profiel uit EXAMENANALYSE_BIOFYSICA.md (examen.ts), formularium open
 // in een paneel, geen giscorrectie, bij elke meerkeuzevraag ook de redenering. Pas op het einde: score op 20, wat dat
 // betekent voor Wetenschappelijke fundamenten, en per vraag het modelantwoord met redenering en bron.
-import { useMemo, useRef, useState } from 'react'
+import { useEffect, useMemo, useRef, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { PaginaTitel, SessieKader } from '../../../components/Pagina'
 import { StopKnop } from '../../../components/Oefen'
@@ -61,7 +61,7 @@ export default function BiofysProefexamen() {
             {([8, 10] as const).map((n) => <button key={n} type="button" className={`btn ${aantal === n ? 'btn-primary' : ''}`} onClick={() => setAantal(n)}>{n} vragen</button>)}
             <span className="text-xs text-slate-500">{Object.entries(PROFIELEN[aantal].perHoofdstuk).filter(([, x]) => x).map(([h, x]) => `${h} ${x}`).join(' · ')}</span>
           </div>
-          <button className="btn btn-primary" onClick={() => { setEx(stelSamen(aantal)); setI(0); setAntw([]); start.current = Date.now(); opgeslagen.current = false }}>Start ({aantal * MINUTEN_PER_VRAAG} min)</button>
+          <button className="btn btn-primary" onClick={() => { setEx(stelSamen(aantal)); setI(0); setAntw([]); start.current = Date.now(); opgeslagen.current = false }}>Start (richttijd {aantal * MINUTEN_PER_VRAAG} min)</button>
         </div>
       </div>
     )
@@ -97,10 +97,27 @@ export default function BiofysProefexamen() {
   }
   return (
     <div className="space-y-3">
-      <div className="flex flex-wrap items-center gap-2"><StopKnop onClick={() => setEx(null)}>Examen stoppen</StopKnop><span className="ml-auto"><FormulariumKnop /></span></div>
+      <div className="flex flex-wrap items-center gap-2"><StopKnop onClick={() => setEx(null)}>Examen stoppen</StopKnop><Klok start={start.current} minuten={ex.length * MINUTEN_PER_VRAAG} /><span className="ml-auto"><FormulariumKnop /></span></div>
       <SessieKader positie={i + 1} totaal={ex.length} stand={{ juist: 0, fout: 0 }}>
         <Vraag key={`${v.id}-${i}`} v={v} feedback={false} onKlaar={(a) => void klaar(a)} />
       </SessieKader>
     </div>
+  )
+}
+
+/** Aftellende klok met de richttijd (schatting); na afloop telt ze verder in het rood, het examen stopt niet. */
+function Klok({ start, minuten }: { start: number; minuten: number }) {
+  const [nu, setNu] = useState(() => Date.now())
+  useEffect(() => {
+    const t = window.setInterval(() => setNu(Date.now()), 1000)
+    return () => window.clearInterval(t)
+  }, [])
+  const rest = Math.round(minuten * 60 - (nu - start) / 1000)
+  const a = Math.abs(rest)
+  const tekst = `${rest < 0 ? '+' : ''}${Math.floor(a / 60)}:${String(a % 60).padStart(2, '0')}`
+  return (
+    <span className={`chip tabular-nums ${rest < 0 ? 'border-rose-300 text-rose-700 dark:text-rose-300' : ''}`} title={`Richttijd ${minuten} min (schatting): de klok stopt het examen niet`} aria-label="resterende tijd">
+      {rest < 0 ? 'Over tijd ' : 'Nog '}{tekst}
+    </span>
   )
 }
