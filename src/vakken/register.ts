@@ -342,6 +342,23 @@ export const VAKKEN: VakInfo[] = [
       { to: "/pmz/planning", label: "Planning", icon: "CalendarDays", groep: "voortgang" },
     ],
   },
+  {
+    id: "chemie", naam: "Chemie", kort: "Chemie", icon: "Atom", basis: "/chem", sessie: "/chem/sessie", opleiding: "tandheelkunde", jaar: "1e bachelor",
+    uitleg: "Wetenschappelijke fundamenten: kiezen en verantwoorden",
+    paginas: [
+      start("/chem"),
+      lezen("/chem"), groteLijn("/chem"),
+      { to: "/chem/formules", label: "Formulekaarten", icon: "Sigma", groep: "leren" },
+      { to: "/chem/reken", label: "Rekenwerkplaats", icon: "Calculator", groep: "leren" },
+      oefenen("/chem/oefenen"),
+      { to: "/chem/flashcards", label: "Flashcards", icon: "Layers", groep: "oefenen" },
+      { to: "/chem/fasediagram", label: "Fasediagrammen", icon: "ChartSpline", groep: "oefenen" },
+      { to: "/chem/moleculen", label: "Moleculen", icon: "Shapes", groep: "oefenen" },
+      { to: "/chem/mo", label: "MO-diagrammen", icon: "ListOrdered", groep: "oefenen" },
+      examen("/chem/examen"),
+      rapport("/chem/rapport"),
+    ],
+  },
 ];
 
 export const JAREN = ["1e bachelor", "2e bachelor", "3e bachelor"];

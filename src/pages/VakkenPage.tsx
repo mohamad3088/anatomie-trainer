@@ -293,8 +293,23 @@ function useThkBiostat(): Stand {
   }, [klaar, kaarten, data]);
 }
 
+/** Chemie (tandheelkunde): FSRS per kaart; kaarten, plan en instellingen worden lui geladen. */
+function useChem(): Stand {
+  const [s, setS] = useState<Stand>(null);
+  useEffect(() => {
+    void Promise.all([import("../vakken/chemie/laad"), import("../vakken/chemie/opslag"), db.kv.get("chem:instellingen")]).then(([l, o, kv]) => {
+      const inst = { ...o.CHEM_STANDAARD, ...(kv?.value as object | undefined) };
+      return l.laadPlan(inst).then(({ plan, gestart }) => {
+        const ids = l.SESSIE_KAARTEN.filter((k) => !inst.hoofdstukken || inst.hoofdstukken.includes(k.hoofdstuk)).map((k) => k.id);
+        setS(stand(plan.volgorde.length, ids, gestart, inst.examendatum || "2027-01-07", inst.startdatum));
+      });
+    });
+  }, []);
+  return s;
+}
+
 /** Een nieuw vak moet hier zijn stand aanleveren; TypeScript dwingt dat af. */
-const STAND: Record<Vak, () => Stand> = { anatomie: useAnatomie, anatomie2: useAnatomie2, biochemie: useBio, celbiologie: useCel, histologie: useHisto, psychologie: usePsy, nefro: useNefro, adem: useAdem, biostatistiek: useBiostat, oncologie: useOnco, epidemiologie: useEpi, zorgtraject: useZorg, spijs: useSpijs, "thk-biostatistiek": useThkBiostat, "ontleedkunde-thk": useThk, "biologie-thk": useThkBio, morfologie: useMorf, mondzorg: useMondzorg };
+const STAND: Record<Vak, () => Stand> = { anatomie: useAnatomie, anatomie2: useAnatomie2, biochemie: useBio, celbiologie: useCel, histologie: useHisto, psychologie: usePsy, nefro: useNefro, adem: useAdem, biostatistiek: useBiostat, oncologie: useOnco, epidemiologie: useEpi, zorgtraject: useZorg, spijs: useSpijs, "thk-biostatistiek": useThkBiostat, "ontleedkunde-thk": useThk, "biologie-thk": useThkBio, morfologie: useMorf, mondzorg: useMondzorg, chemie: useChem };
 
 function VakKaart({ vak }: { vak: VakInfo }) {
   const useStand = STAND[vak.id];
