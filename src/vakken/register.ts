@@ -359,6 +359,27 @@ export const VAKKEN: VakInfo[] = [
       rapport("/chem/rapport"),
     ],
   },
+  {
+    id: "biofysica", naam: "Biofysica", kort: "Biofysica", icon: "Magnet", basis: "/biofys", sessie: "/biofys/sessie", opleiding: "tandheelkunde", jaar: "1e bachelor",
+    uitleg: "Rotaties, elasticiteit, fluïda, golven en elektriciteit: rekenen en argumenteren",
+    paginas: [
+      start("/biofys"),
+      lezen("/biofys"), groteLijn("/biofys"), videos("/biofys"),
+      { to: "/biofys/flashcards", label: "Flashcards", icon: "Layers", groep: "leren" },
+      { to: "/biofys/intuitie", label: "Intuïtie", icon: "SlidersHorizontal", groep: "leren" },
+      { to: "/biofys/formularium", label: "Formularium", icon: "FileText", groep: "leren" },
+      oefenen("/biofys/oefenen"),
+      { to: "/biofys/argumentatie", label: "Argumentatie", icon: "Puzzle", groep: "oefenen" },
+      { to: "/biofys/rekenen", label: "Rekentrainer", icon: "Calculator", groep: "oefenen" },
+      { to: "/biofys/rangschikken", label: "Rangschikken", icon: "ListOrdered", groep: "oefenen" },
+      { to: "/biofys/juist-fout", label: "Juist/fout", icon: "Check", groep: "oefenen" },
+      { to: "/biofys/grafieken", label: "Grafieken", icon: "ChartLine", groep: "oefenen" },
+      { to: "/biofys/formularium-trainer", label: "Formulariumtrainer", icon: "Sigma", groep: "oefenen" },
+      examen("/biofys/proefexamen"),
+      { to: "/biofys/oefenvragen", label: "Oefenvragen (uitgewerkt)", icon: "MessageSquareText", groep: "examen" },
+      rapport("/biofys/rapport"),
+    ],
+  },
 ];
 
 export const JAREN = ["1e bachelor", "2e bachelor", "3e bachelor"];

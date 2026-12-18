@@ -56,5 +56,7 @@ pmz = subprocess.run(["node", "scripts/pmz/rapporten.mjs", "--te-controleren"], 
 regels += ["", *pmz.stdout.rstrip().splitlines()]
 chem = subprocess.run(["node", "scripts/chem/rapporten.mjs", "--te-controleren"], cwd=root, capture_output=True, encoding="utf-8", check=True)
 regels += ["", *chem.stdout.rstrip().splitlines()]
+biofys = subprocess.run(["node", "scripts/biofys/rapporten.mjs", "--te-controleren"], cwd=root, capture_output=True, encoding="utf-8", check=True)
+regels += ["", *biofys.stdout.rstrip().splitlines()]
 (root / "TE_CONTROLEREN.md").write_text("\n".join(regels), encoding="utf-8")
 print("TE_CONTROLEREN.md geschreven")
