@@ -8,9 +8,25 @@ export type ChemInstellingen = {
   /** duur van het chemiedeel; het hele examen (chemie, biologie, biofysica) duurt 3 uur */
   examenMinuten: number
   lettergrootte: number
+  /** dagelijkse sessie: nieuwe kaarten per dag, maximum per sessie, extra vragen voor zwakke vaardigheden en misvattingen */
+  nieuwPerDag: number
+  maxPerSessie: number
+  extraZwak: number
+  /** CH-codes in de sessie, null = alles */
+  hoofdstukken: string[] | null
+  /** begin van de examenplanning (lineair schema tot 14 dagen voor het examen) */
+  startdatum: string
+  /** proefexamen: giscorrectie (standaard uit: onbekend of ze voor chemie met verantwoording geldt) */
+  giscorrectie: boolean
+  /** proefexamen: verantwoording typen (zoals op het examen) of de juiste redenering kiezen (sneller) */
+  examenVerantwoording: 'typ' | 'kies'
 }
 
-export const CHEM_STANDAARD: ChemInstellingen = { examendatum: '2027-01-07', examenMinuten: 60, lettergrootte: 16 }
+export const CHEM_STANDAARD: ChemInstellingen = {
+  examendatum: '2027-01-07', examenMinuten: 60, lettergrootte: 16,
+  nieuwPerDag: 12, maxPerSessie: 30, extraZwak: 6, hoofdstukken: null, startdatum: '2026-12-18',
+  giscorrectie: false, examenVerantwoording: 'typ',
+}
 
 export type LeesStatus = Record<string, { gelezen?: number; begrepen?: number }>
 export type Notities = Record<string, { tekst?: string; gemarkeerd?: boolean }>

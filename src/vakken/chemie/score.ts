@@ -68,10 +68,17 @@ export function kiesVorm(o: Pick<Opgave, 'redeneringen' | 'stappen' | 'rubriek'>
 }
 
 // ---------- loggen ----------
-/** In `LogRec.gegeven`: "chem|a=1|v=0.5|vorm=kies" (het rapport leest dit terug). */
-export const gegevenVan = (u: Uitkomst) => `chem|a=${u.antwoord}|v=${Math.round(u.verantwoording * 100) / 100}|vorm=${u.vorm}`
+/** In `LogRec.gegeven`: "chem|a=1|v=0.5|vorm=kies" (het rapport leest dit terug), met "|mis=id,id" als je een foute optie met een benoemde misvatting koos. */
+export const gegevenVan = (u: Uitkomst) => `chem|a=${u.antwoord}|v=${Math.round(u.verantwoording * 100) / 100}|vorm=${u.vorm}${u.mis?.length ? `|mis=${u.mis.join(',')}` : ''}`
 
 export function leesGegeven(g: string | undefined): Uitkomst | null {
-  const m = /^chem\|a=([\d.]+)\|v=([\d.]+)\|vorm=(kies|volgorde|typ)$/.exec(g ?? '')
-  return m ? { antwoord: Number(m[1]), verantwoording: Number(m[2]), vorm: m[3] as VerantwoordingsVorm } : null
+  const m = /^chem\|a=([\d.]+)\|v=([\d.]+)\|vorm=(kies|volgorde|typ)(?:\|mis=([^|]*))?$/.exec(g ?? '')
+  if (!m) return null
+  const u: Uitkomst = { antwoord: Number(m[1]), verantwoording: Number(m[2]), vorm: m[3] as VerantwoordingsVorm }
+  const mis = (m[4] ?? '').split(',').filter(Boolean)
+  return mis.length ? { ...u, mis } : u
 }
+
+/** De misvattingen van de gekozen foute opties (geen dubbels). */
+export const misvattingenVan = (opgave: Pick<Opgave, 'opties'>, gekozen: readonly number[]) =>
+  [...new Set(gekozen.flatMap((i) => (opgave.opties[i] && !opgave.opties[i].juist && opgave.opties[i].misvatting ? [opgave.opties[i].misvatting!] : [])))]

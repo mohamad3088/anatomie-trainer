@@ -8,11 +8,12 @@ import { bewaar } from '../bewaar'
 import { keerGezien } from '../gezien'
 import { volgendeOpgave, type ChemKaart } from '../kaarten'
 import { goedGegokt, kiesVorm, kwaliteit } from '../score'
+import type { Moeilijkheid } from '../types'
 import OpgaveKaart from './OpgaveKaart'
 
 export type Uitslag = { totaal: number; juist: number; fout: number; gegokt: number; ms: number }
 
-export default function Reeks({ kaarten, bron = 'oefenen', onStop, titel = 'Reeks' }: { kaarten: readonly ChemKaart[]; bron?: LogRec['bron']; onStop: (res?: Uitslag) => void; titel?: string }) {
+export default function Reeks({ kaarten, bron = 'oefenen', onStop, titel = 'Reeks', moeilijkheid }: { kaarten: readonly ChemKaart[]; bron?: LogRec['bron']; onStop: (res?: Uitslag) => void; titel?: string; /** generatoren op dit niveau (anders het niveau van de kaart) */ moeilijkheid?: Moeilijkheid }) {
   const [i, setI] = useState(0)
   const [stand, setStand] = useState({ juist: 0, bijna: 0, fout: 0, gegokt: 0 })
   const ms = useRef(0)
@@ -21,7 +22,7 @@ export default function Reeks({ kaarten, bron = 'oefenen', onStop, titel = 'Reek
   const huidig = useMemo(() => {
     if (!kaart) return null
     const keer = keerGezien(kaart.id)
-    const opgave = volgendeOpgave(kaart, Math.random)
+    const opgave = volgendeOpgave(kaart, Math.random, kaart.herkomst === 'gen' && moeilijkheid ? moeilijkheid : kaart.moeilijkheid)
     return { opgave, vorm: kiesVorm(opgave, kaart.id, keer) }
   }, [kaart, i])
 

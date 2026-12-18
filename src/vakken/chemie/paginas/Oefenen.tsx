@@ -1,5 +1,5 @@
 // Oefenen: kies hoofdstukken (blokken), verfijn op soort (generator, handgeschreven, oud examen, stellingen),
-// vaardigheid en klassiekers, en start een reeks. Komt je uit Lezen (?sectie=…), dan eerst de vragen van die sectie.
+// vaardigheid, moeilijkheid, oud examen en klassiekers, en start een reeks. Komt je uit Lezen (?sectie=…), dan eerst de vragen van die sectie.
 // De reeks trekt eerst kaarten met ongeziene varianten (`trekKaarten`).
 import { useMemo, useState } from 'react'
 import { Link, useSearchParams } from 'react-router-dom'
@@ -7,23 +7,26 @@ import { AantalVeld, OefenStart, OnderwerpKiezer } from '../../../components/Oef
 import { PaginaTitel, Stap, StapKop } from '../../../components/Pagina'
 import { HOOFDSTUK_VAN_SECTIE, LEERSTOF, kort, sectieTitel } from '../inhoud'
 import { KAARTEN, trekKaarten, type ChemKaart } from '../kaarten'
-import { VAARDIGHEDEN, VAARDIGHEID_LABEL, type Herkomst } from '../types'
+import { VAARDIGHEDEN, VAARDIGHEID_LABEL, type Herkomst, type Moeilijkheid } from '../types'
 import Reeks from '../ui/Reeks'
 
 const SOORT_LABEL: Record<Herkomst, string> = { gen: 'Generator (telkens nieuwe getallen)', hand: 'Handgeschreven vraag', ex: 'Oud examen', stel: 'Stellingen' }
-type Filter = { hoofdstukken: string[]; soort: '' | Herkomst; vaardigheid: string; klassieker: boolean; aantal: number }
+type Filter = { hoofdstukken: string[]; soort: '' | Herkomst; vaardigheid: string; klassieker: boolean; oud: boolean; moeilijkheid: '' | '1' | '2' | '3'; aantal: number }
+const NIVEAU: [string, string][] = [['', 'Alle'], ['1', 'Makkelijk'], ['2', 'Gemiddeld'], ['3', 'Moeilijk']]
 
 export default function ChemOefenen() {
   const [params, setParams] = useSearchParams()
   const sectie = params.get('sectie')
   const [reeks, setReeks] = useState<ChemKaart[] | null>(null)
-  const [f, setF] = useState<Filter>({ hoofdstukken: [], soort: '', vaardigheid: '', klassieker: false, aantal: 20 })
+  const [f, setF] = useState<Filter>({ hoofdstukken: [], soort: '', vaardigheid: '', klassieker: params.get('klassiekers') === '1', oud: params.get('oud') === '1', moeilijkheid: '', aantal: 20 })
 
   const pool = useMemo(
-    () => KAARTEN.filter((k) => (sectie ? k.sectie === sectie : !f.hoofdstukken.length || f.hoofdstukken.includes(k.hoofdstuk)) && (!f.soort || k.herkomst === f.soort) && (!f.vaardigheid || k.vaardigheid === f.vaardigheid) && (!f.klassieker || k.klassieker)),
+    () => KAARTEN.filter((k) => (sectie ? k.sectie === sectie : !f.hoofdstukken.length || f.hoofdstukken.includes(k.hoofdstuk)) && (!f.soort || k.herkomst === f.soort) && (!f.vaardigheid || k.vaardigheid === f.vaardigheid) && (!f.klassieker || k.klassieker) && (!f.oud || k.oudExamen)
+        // generatoren maken elk niveau; vaste vragen hebben hun eigen niveau
+        && (!f.moeilijkheid || k.herkomst === 'gen' || k.moeilijkheid === Number(f.moeilijkheid))),
     [f, sectie],
   )
-  if (reeks) return <Reeks kaarten={reeks} titel="Oefenreeks" onStop={() => setReeks(null)} />
+  if (reeks) return <Reeks kaarten={reeks} titel="Oefenreeks" moeilijkheid={f.moeilijkheid ? (Number(f.moeilijkheid) as Moeilijkheid) : undefined} onStop={() => setReeks(null)} />
 
   const hoofdstuk = sectie ? HOOFDSTUK_VAN_SECTIE.get(sectie) : undefined
   const vanHoofdstuk = hoofdstuk ? KAARTEN.filter((k) => k.hoofdstuk === hoofdstuk) : []
@@ -71,11 +74,13 @@ export default function ChemOefenen() {
       )}
 
       <StapKop nr={sectie ? 1 : 2} titel="Verfijn" onder="mag je overslaan" />
-      <div className="grid gap-3 sm:grid-cols-2">
+      <div className="grid gap-3 sm:grid-cols-3">
         {keuze('Soort', f.soort, (w) => setF({ ...f, soort: w as Filter['soort'] }), [['', 'Alle'], ...(Object.entries(SOORT_LABEL) as [string, string][])])}
         {keuze('Vaardigheid', f.vaardigheid, (w) => setF({ ...f, vaardigheid: w }), [['', 'Alle'], ...VAARDIGHEDEN.map((v) => [v, VAARDIGHEID_LABEL[v]] as [string, string])])}
+        {keuze('Moeilijkheid', f.moeilijkheid, (w) => setF({ ...f, moeilijkheid: w as Filter['moeilijkheid'] }), NIVEAU)}
       </div>
       <label className="flex items-center gap-2 text-sm"><input type="checkbox" checked={f.klassieker} onChange={(e) => setF({ ...f, klassieker: e.target.checked })} />Alleen klassiekers (onderwerpen die op examens terugkomen)</label>
+      <label className="flex items-center gap-2 text-sm"><input type="checkbox" checked={f.oud} onChange={(e) => setF({ ...f, oud: e.target.checked })} />Alleen oude examenvragen</label>
 
       <OefenStart aantal={pool.length} tekst="kaarten in de selectie" onStart={() => start(pool)} links={<AantalVeld waarde={f.aantal} zet={(n) => setF({ ...f, aantal: n })} />}>
         Een kaart is een vaardigheid met veel varianten: je krijgt eerst wat je nog niet zag. Oud examen = vragen uit vorige zittingen (zitting staat bij de vraag).

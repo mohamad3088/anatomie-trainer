@@ -111,4 +111,6 @@ export type Uitkomst = {
   /** 0–1: fractie juist van de verantwoording */
   verantwoording: number
   vorm: VerantwoordingsVorm
+  /** misvattingen van de gekozen foute opties (rapport: terugkerende misvattingen; sessie: extra vragen) */
+  mis?: string[]
 }

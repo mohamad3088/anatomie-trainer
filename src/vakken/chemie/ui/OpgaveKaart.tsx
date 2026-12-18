@@ -9,7 +9,7 @@ import { claudeBeschikbaar } from '../../../lib/claude'
 import { shuffle } from '../../../lib/questions'
 import { Volgorde } from '../../zorgtraject/ui/Volgorde'
 import { beoordeelVerantwoording } from '../claude'
-import { goedGegokt, scoreAntwoord, scoreKies, scoreRubriek, scoreVolgorde } from '../score'
+import { goedGegokt, misvattingenVan, scoreAntwoord, scoreKies, scoreRubriek, scoreVolgorde } from '../score'
 import { Figuur } from './figuren/Figuur'
 import { VAARDIGHEID_LABEL, VORM_LABEL, type Opgave, type Uitkomst, type VerantwoordingsVorm } from '../types'
 
@@ -55,7 +55,8 @@ export default function OpgaveKaart({ opgave, vorm, onKlaar }: { opgave: Opgave;
 
   const rond = () => {
     const v = vorm === 'kies' ? scoreKies(opgave, redenering) : vorm === 'volgorde' ? scoreVolgorde(opgave.stappen, volgorde) : scoreRubriek(opgave.rubriek, vinkjes)
-    setUitkomst({ antwoord: antwoordScore, verantwoording: v, vorm })
+    const mis = misvattingenVan(opgave, gekozen)
+    setUitkomst({ antwoord: antwoordScore, verantwoording: v, vorm, ...(mis.length ? { mis } : {}) })
     setStap('klaar')
   }
 
