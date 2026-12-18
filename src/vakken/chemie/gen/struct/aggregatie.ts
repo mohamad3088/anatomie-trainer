@@ -5,7 +5,7 @@
 import type { Moeilijkheid } from '../../types'
 import { FASE_NAAM, ZUIVER, fasenLangs, overgang, overgangen, type Fase, type Pad } from '../../data/struct/zuiver'
 import { ALCOHOLEN, BRON_GAS, GAS, KOOKPUNTEN, type Kookpunt } from '../../data/struct/metalen'
-import { fmt, getalOpties, kans, kies, metBronId, neem, opgave, opties, redeneringen, shuffle, volgordeOpties, type OptieIn, type Rng, type StructGenerator } from './basis'
+import { begripOpgave, fmt, getalOpties, kans, kies, metBronId, neem, opgave, opties, redeneringen, shuffle, volgordeOpties, type Begrip, type OptieIn, type Rng, type StructGenerator } from './basis'
 
 const S_FASE = 'ch5-5-6-fasediagrammen-zuivere'
 const S_GAS = 'ch5-5-2-gassen'
@@ -466,7 +466,6 @@ function interactieVraag(rng: Rng, m: Moeilijkheid) {
 
 // ---------------- 6. begripsvragen (koken, dampspanning, oppervlak, oplosbaarheid) ----------------
 
-type Begrip = { id: string; sectie: string; stammen: string[]; juist: string; jw: string; fouten: [string, string, string?][]; stappen: string[]; red: [string, [string, string], [string, string], [string, string]]; bron: string; klassieker?: boolean }
 
 const BEGRIPPEN: Begrip[] = [
   {
@@ -553,22 +552,7 @@ const BEGRIPPEN: Begrip[] = [
 ]
 
 function begripVraag(rng: Rng, m: Moeilijkheid) {
-  const b = kies(BEGRIPPEN, rng)
-  const stam = kies(b.stammen, rng)
-  const fouten = neem(b.fouten, 3, rng).map(([t, w, mis]) => ({ tekst: t, waarom: w, mis }))
-  return opgave({
-    variant: `begrip:${b.id}:${b.stammen.indexOf(stam)}:${fouten.map((f) => f.tekst).sort().join('|')}`,
-    hoofdstuk: 'CH5',
-    sectie: b.sectie,
-    vaardigheid: 'stellingen',
-    moeilijkheid: m,
-    klassieker: b.klassieker,
-    stam,
-    opties: opties({ tekst: b.juist, waarom: b.jw }, fouten, rng),
-    stappen: b.stappen,
-    redeneringen: redeneringen(b.red[0], b.red[1], b.red[2], b.red[3]),
-    bron: b.bron,
-  })
+  return begripOpgave(kies(BEGRIPPEN, rng), 'CH5', rng, m)
 }
 
 // ---------------- 7. oplosbaarheid van alcoholen ----------------

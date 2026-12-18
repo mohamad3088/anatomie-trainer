@@ -154,3 +154,41 @@ export function opgave(o: OpgaveIn): Opgave {
 export function metBronId(lijst: StructGenerator[]): StructGenerator[] {
   return lijst.map((g) => ({ ...g, maak: (rng, m) => ({ ...g.maak(rng, m), bronId: g.id }) }))
 }
+
+// ---------------- begripsvragen uit een vaste lijst ----------------
+
+/** Een begripsvraag: één juist antwoord, een pool foute opties (tekst, waarom, misvatting), stappen en vier redeneringen. */
+export type Begrip = {
+  id: string
+  sectie: string
+  stammen: string[]
+  juist: string
+  jw: string
+  fouten: [string, string, string?][]
+  stappen: string[]
+  red: [string, [string, string], [string, string], [string, string]]
+  bron: string
+  klassieker?: boolean
+  figuur?: Figuur
+  vaardigheid?: Vaardigheid
+}
+
+/** Maakt een opgave uit een begrip: willekeurige stam en drie foute opties uit de pool. */
+export function begripOpgave(b: Begrip, hoofdstuk: ChemHoofdstuk, rng: Rng, m: Moeilijkheid, prefix = 'begrip'): Opgave {
+  const stam = kies(b.stammen, rng)
+  const fouten = neem(b.fouten, 3, rng).map(([t, w, mis]) => ({ tekst: t, waarom: w, mis }))
+  return opgave({
+    variant: `${prefix}:${b.id}:${b.stammen.indexOf(stam)}:${fouten.map((f) => f.tekst).sort().join('|')}`,
+    hoofdstuk,
+    sectie: b.sectie,
+    vaardigheid: b.vaardigheid ?? 'stellingen',
+    moeilijkheid: m,
+    klassieker: b.klassieker,
+    stam,
+    opties: opties({ tekst: b.juist, waarom: b.jw }, fouten, rng),
+    stappen: b.stappen,
+    redeneringen: redeneringen(b.red[0], b.red[1], b.red[2], b.red[3]),
+    bron: b.bron,
+    figuur: b.figuur,
+  })
+}

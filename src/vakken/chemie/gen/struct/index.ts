@@ -4,7 +4,8 @@
 import type { StructGenerator } from './basis'
 import { FASE_GENERATOREN } from './fasen'
 import { AGGREGATIE_GENERATOREN } from './aggregatie'
+import { METAAL_GENERATOREN } from './metalen'
 
 export type { StructGenerator }
 
-export const GEN_STRUCTUUR: StructGenerator[] = [...FASE_GENERATOREN, ...AGGREGATIE_GENERATOREN]
+export const GEN_STRUCTUUR: StructGenerator[] = [...FASE_GENERATOREN, ...METAAL_GENERATOREN, ...AGGREGATIE_GENERATOREN]
