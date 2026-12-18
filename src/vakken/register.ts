@@ -248,13 +248,14 @@ export const VAKKEN: VakInfo[] = [
   },
   {
     // Tandheelkunde, 1e bachelor: staat volledig los van de geneeskundevakken (eigen map, eigen kaart-id's "tbs:", kv "thkbs:*")
-    id: "thk-biostatistiek", naam: "Biostatistiek", kort: "Biostat", icon: "Sigma", basis: "/thk/biostat", sessie: "/thk/biostat", opleiding: "tandheelkunde", jaar: "1e bachelor",
+    id: "thk-biostatistiek", naam: "Biostatistiek", kort: "Biostat", icon: "Sigma", basis: "/thk/biostat", sessie: "/thk/biostat/sessie", opleiding: "tandheelkunde", jaar: "1e bachelor",
     uitleg: "Evidence-based tandheelkunde, statistiek en SPSS-uitvoer",
     paginas: [
       start("/thk/biostat"),
       lezen("/thk/biostat"), groteLijn("/thk/biostat"),
-      // later (fase 3–4), pas registreren als de pagina bestaat:
-      // oefenen("/thk/biostat/oefenen"),
+      oefenen("/thk/biostat/oefenen"),
+      { to: "/thk/biostat/oefenen?klassieker=1", label: "Klassiekers", icon: "Star", groep: "oefenen", alleenStart: true },
+      // later (fase 3b–4), pas registreren als de pagina bestaat:
       // { to: "/thk/biostat/keuzeboom", label: "Keuzeboom", icon: "GitFork", groep: "oefenen" },
       // { to: "/thk/biostat/uitvoer", label: "SPSS-uitvoer", icon: "Table2", groep: "oefenen" },
       // examen("/thk/biostat/examen"),
@@ -283,6 +284,23 @@ export const VAKKEN: VakInfo[] = [
       examen("/thk-ontleed/examen"),
       { to: "/thk-ontleed/oud", label: "Oude examenvragen", icon: "Archive", groep: "examen" },
       rapport("/thk-ontleed/rapport"),
+    ],
+  },
+  {
+    id: "morfologie", naam: "Morfologie der tanden", kort: "Morfologie", icon: "Tand", basis: "/morf", sessie: "/morf/sessie", opleiding: "tandheelkunde", jaar: "1e bachelor",
+    uitleg: "Tanden herkennen, kenmerken, doorbraak en tekenen in kaders",
+    paginas: [
+      start("/morf"),
+      lezen("/morf"),
+      { to: "/morf/fiches", label: "Tandfiches", icon: "Tand", groep: "leren" },
+      oefenen("/morf/oefenen"),
+      { to: "/morf/herkennen", label: "Welke tand?", icon: "ScanSearch", groep: "oefenen" },
+      { to: "/morf/stellingen", label: "Uitzonderingen", icon: "Scale", groep: "oefenen" },
+      { to: "/morf/doorbraak", label: "Doorbraak en leeftijd", icon: "CalendarDays", groep: "oefenen" },
+      { to: "/morf/tekenen", label: "Tekenen", icon: "PenLine", groep: "oefenen" },
+      { to: "/morf/fdi", label: "FDI-nummering", icon: "Grid3x3", groep: "oefenen" },
+      examen("/morf/examen"),
+      rapport("/morf/rapport"),
     ],
   },
   {

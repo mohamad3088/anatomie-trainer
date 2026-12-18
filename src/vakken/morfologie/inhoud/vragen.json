@@ -1,0 +1,4794 @@
+[
+ {
+  "id": "pe-02",
+  "soort": "doorbraak",
+  "hoofdstuk": "MO6",
+  "stam": "Welke tand breekt door distaal van de 2de bovenmelkmolaar op 7-jarige leeftijd?",
+  "opties": [
+   {
+    "tekst": "Eerste bovenpremolaar",
+    "juist": false,
+    "waarom": "Premolaren breken pas op 10–12 jaar door en komen onder de melkmolaren, niet erachter."
+   },
+   {
+    "tekst": "Tweede bovenpremolaar",
+    "juist": false,
+    "waarom": "Ook die breekt pas op 10–12 jaar door, op de plaats van (onder) de tweede melkmolaar."
+   },
+   {
+    "tekst": "Definitieve eerste bovenmolaar",
+    "juist": true
+   },
+   {
+    "tekst": "Definitieve tweede bovenmolaar",
+    "juist": false,
+    "waarom": "De tweede molaar komt pas op 12–13 jaar."
+   },
+   {
+    "tekst": "Eerste boven melkmolaar",
+    "juist": false,
+    "waarom": "Die staat mesiaal van de tweede melkmolaar en is al op 14 maanden doorgebroken."
+   }
+  ],
+  "uitleg": "De eerste definitieve molaar breekt door op 6–7 jaar, achter (distaal van) de tweede melkmolaar. Hij heeft geen voorganger.",
+  "bron": "Z2 A1; H6 › 6.6",
+  "tanden": [
+   "t16",
+   "t55"
+  ],
+  "proefexamen": {
+   "dia": 2,
+   "volgorde": 1
+  },
+  "z2": "A1"
+ },
+ {
+  "id": "pe-03",
+  "soort": "herkennen",
+  "hoofdstuk": "MO6",
+  "stam": "Welke tand herkent u op dit beeld?",
+  "beeld": "proef/d03.png",
+  "opties": [
+   {
+    "tekst": "23",
+    "juist": false,
+    "waarom": "Een definitieve hoektand is duidelijk hoger dan breed, met een lange kroon en minder cervicale bolling; deze tand is bijna even breed als hoog met een korte, stompe kroon."
+   },
+   {
+    "tekst": "13",
+    "juist": false,
+    "waarom": "Zelfde reden als 23: dit is een melkhoektand, geen definitieve."
+   },
+   {
+    "tekst": "53",
+    "juist": true
+   },
+   {
+    "tekst": "63",
+    "juist": false,
+    "waarom": "Het type klopt (bovenmelkhoektand), maar in de les staan deze tekeningen als 53 (dia 50); het kwadrant is dus het eerste."
+   },
+   {
+    "tekst": "54",
+    "juist": false,
+    "waarom": "54 is een eerste bovenmelkmolaar met 3 wortels en een occlusaal vlak; hier is er één cuspide en één wortel."
+   }
+  ],
+  "uitleg": "Hoektand (één cuspide, vijfhoek), maar bijna even breed als hoog, sterke cervicale bolling, korte stompe kroon en een dunne wortel die naar vestibulair buigt: een melkhoektand. Uitgesproken cingulum, marginale kammen en linguale kam: boven. Dezelfde tekeningen staan in de les als bovenhoektand (53).",
+  "bron": "Z2 A13; H6 › 6.5 melkhoektanden; dia H6 p50",
+  "tanden": [
+   "t53"
+  ],
+  "proefexamen": {
+   "dia": 3,
+   "volgorde": 2
+  },
+  "z2": "A13",
+  "twijfel": "De examenanalist kwam onafhankelijk op hetzelfde antwoord (53)."
+ },
+ {
+  "id": "pe-04",
+  "soort": "doorbraak",
+  "hoofdstuk": "MO6",
+  "stam": "Wat is de vermoedelijke leeftijd van deze patiënt?",
+  "beeld": "proef/d04.png",
+  "opties": [
+   {
+    "tekst": "6-7j",
+    "juist": false,
+    "waarom": "Op 6–7 jaar is de onderhoektand (9–10 jaar) nog niet gewisseld; op het schema staat de definitieve onderhoektand al in de boog."
+   },
+   {
+    "tekst": "7-8j",
+    "juist": false,
+    "waarom": "Ook op 7–8 jaar is de onderhoektand nog een melktand."
+   },
+   {
+    "tekst": "8-9j",
+    "juist": false,
+    "waarom": "Op 8–9 jaar staat de melkonderhoektand er nog (de definitieve breekt door op 9–10 jaar)."
+   },
+   {
+    "tekst": "9-10j",
+    "juist": true
+   },
+   {
+    "tekst": "10-11j",
+    "juist": false,
+    "waarom": "Dan zouden de eerste premolaren (10–11 / 10–12 jaar) al doorgebroken zijn; op het schema staan nog beide melkmolaren boven en onder."
+   }
+  ],
+  "uitleg": "Laatst doorgebroken: de definitieve onderhoektand (9–10 jaar) → ondergrens. Eerste die ontbreekt: de eerste premolaren (10–11 jaar); ook de bovenhoektand (11–12) zit nog boven de melkhoektand → bovengrens. Dus ±9–10 jaar.",
+  "bron": "Z2 A23; H6 › 6.2 doorbraaktijden definitief gebit; H6 › 6.3",
+  "tanden": [
+   "t43",
+   "t83",
+   "t84",
+   "t85"
+  ],
+  "proefexamen": {
+   "dia": 4,
+   "volgorde": 3
+  },
+  "z2": "A23",
+  "teControleren": true,
+  "twijfel": "Z2 kiest geen letter. Op het (kleine) schema zijn de melkmolaren en de bovenmelkhoektand grijs (melk); de onderhoektand rechts lijkt definitief en doorgebroken, de bovenhoektand nog niet. Daaruit 9–10 jaar. De examenanalist kwam onafhankelijk ook op 9–10 jaar."
+ },
+ {
+  "id": "pe-05",
+  "soort": "herkennen",
+  "hoofdstuk": "MO6",
+  "stam": "Welke melktanden en definitieve tanden zijn aanwezig in dit linkerbovenkwadrant?",
+  "beeld": "proef/d05.png",
+  "opties": [
+   {
+    "tekst": "21, 22, 23, 64, 65, 26",
+    "juist": false,
+    "waarom": "Er staat geen laterale bovensnijtand, de eerste premolaar is al doorgebroken (geen 64) en ook de tweede definitieve molaar staat er."
+   },
+   {
+    "tekst": "21, 62, 63, 64, 65, 26",
+    "juist": false,
+    "waarom": "De hoektand en de eerste premolaar zijn al definitief; 62 en 63 zijn melktanden die er niet meer staan."
+   },
+   {
+    "tekst": "21, 23, 24, 55, 26, 27",
+    "juist": false,
+    "waarom": "55 is de tweede melkmolaar van het rechterbovenkwadrant; die kan niet in het linkerkwadrant staan."
+   },
+   {
+    "tekst": "11, 12, 14, 55, 16, 17",
+    "juist": false,
+    "waarom": "Dit zijn nummers van het rechterbovenkwadrant (1x en 5x)."
+   },
+   {
+    "tekst": "21, 23, 24, 65, 26, 27",
+    "juist": true
+   }
+  ],
+  "uitleg": "Dit is het lesmodel 'Identify the teeth in this mixed dentition' (dia 83): definitieve centrale snijtand, geen laterale, definitieve hoektand, eerste premolaar, tweede melkmolaar, eerste en tweede definitieve molaar. Links boven: 21, 23, 24, 65, 26, 27.",
+  "bron": "Z2 A14; H6 › 6.6",
+  "tanden": [
+   "t11",
+   "t13",
+   "t14",
+   "t55",
+   "t16",
+   "t17"
+  ],
+  "proefexamen": {
+   "dia": 5,
+   "volgorde": 4
+  },
+  "z2": "A14"
+ },
+ {
+  "id": "pe-06",
+  "soort": "doorbraak",
+  "hoofdstuk": "MO6",
+  "stam": "Welke definitieve tand zit klaar onder tandnummer 74?",
+  "opties": [
+   {
+    "tekst": "14",
+    "juist": false,
+    "waarom": "14 staat in de bovenkaak (kwadrant 1)."
+   },
+   {
+    "tekst": "45",
+    "juist": false,
+    "waarom": "45 is een tweede premolaar aan de rechterkant; die zit onder 85."
+   },
+   {
+    "tekst": "35",
+    "juist": false,
+    "waarom": "35 is de tweede premolaar; die vervangt 75 (tweede melkmolaar)."
+   },
+   {
+    "tekst": "34",
+    "juist": true
+   },
+   {
+    "tekst": "44",
+    "juist": false,
+    "waarom": "44 is de rechterkant: die zit onder 84."
+   }
+  ],
+  "uitleg": "74 = linker eerste ondermelkmolaar (kwadrant 7 → definitief kwadrant 3). Een eerste melkmolaar wordt opgevolgd door de eerste premolaar (zelfde tweede cijfer 4): 34.",
+  "bron": "Z2 A2; H1 › 1.2",
+  "tanden": [
+   "t84",
+   "t44"
+  ],
+  "proefexamen": {
+   "dia": 6,
+   "volgorde": 5
+  },
+  "z2": "A2"
+ },
+ {
+  "id": "pe-07",
+  "soort": "herkennen",
+  "hoofdstuk": "MO6",
+  "stam": "Welke tand herkent u op dit beeld?",
+  "beeld": "proef/d07.png",
+  "opties": [
+   {
+    "tekst": "14",
+    "juist": false,
+    "waarom": "Een definitieve premolaar heeft een volledige wortel; hier is de wortel geresorbeerd en is de kroon melkwit met cervicale bolling: een melktand."
+   },
+   {
+    "tekst": "64",
+    "juist": true
+   },
+   {
+    "tekst": "84",
+    "juist": false,
+    "waarom": "De eerste ondermelkmolaar is breder M-D dan V-L (liggende 8); deze kroon is uitgerokken zoals een bovenpremolaar."
+   },
+   {
+    "tekst": "24",
+    "juist": false,
+    "waarom": "Zelfde reden als 14: dit is een melktand (geresorbeerde wortel, cervicale bolling)."
+   },
+   {
+    "tekst": "85",
+    "juist": false,
+    "waarom": "De tweede ondermelkmolaar heeft 5 cuspides met een W-groeve; zijdelings zie je hier maar twee cuspides."
+   }
+  ],
+  "uitleg": "Geresorbeerde wortel, melkwitte kroon en sterke cervicale bolling: melktand. De kroon lijkt op een bovenpremolaar (uitgerokken, twee hoofdcuspides): eerste bovenmelkmolaar. Van de opties is 64 de enige eerste bovenmelkmolaar.",
+  "bron": "Z2 A19–22; H6 › 6.5 eerste melkmolaren",
+  "tanden": [
+   "t54"
+  ],
+  "proefexamen": {
+   "dia": 7,
+   "volgorde": 6
+  },
+  "z2": "A19-22",
+  "teControleren": true,
+  "twijfel": "Z2 geeft geen antwoord; mijn keuze op een kleine kopie. Argumenten: (1) wortel geresorbeerd, kroon wit met cervicale bolling → melktand, dus niet 14/24; (2) occlusaal uitgerokken, premolaarachtig, zijdelings twee cuspides → eerste bovenmelkmolaar, niet 84 (liggende 8) of 85 (5 cuspides, W); (3) 64 is de enige eerste bovenmelkmolaar bij de opties (54 staat er niet bij), dus het kwadrant hoeft niet bepaald te worden. De examenanalist kwam onafhankelijk op hetzelfde antwoord (64)."
+ },
+ {
+  "id": "pe-08",
+  "soort": "regels",
+  "hoofdstuk": "MO6",
+  "stam": "Welke kenmerken zijn van toepassing voor een eerste ondermelkmolaar?",
+  "opties": [
+   {
+    "tekst": "De wortels zijn geresorbeerd bij doorbraak van de eerste definitieve ondermolaar",
+    "juist": false,
+    "waarom": "De eerste molaar breekt op 6 jaar door; de eerste melkmolaar wisselt pas op 10–12 jaar (door de eerste premolaar)."
+   },
+   {
+    "tekst": "Gelijkt op een eerste definitieve ondermolaar.",
+    "juist": false,
+    "waarom": "Dat is de tweede ondermelkmolaar; de eerste lijkt op geen enkele tand."
+   },
+   {
+    "tekst": "Heeft 2 cuspides.",
+    "juist": false,
+    "waarom": "Hij heeft 4 cuspides (MV, DV, ML, DL)."
+   },
+   {
+    "tekst": "Heeft een prominente mesiale marginale kam.",
+    "juist": true
+   },
+   {
+    "tekst": "Heeft een occlusaal vlak dat groter is in de mesiale helft dan in de distale helft.",
+    "juist": false,
+    "waarom": "Omgekeerd: het occlusaal vlak is breder in de distale helft."
+   }
+  ],
+  "uitleg": "De eerste ondermelkmolaar heeft een sterk ontwikkelde mesiale marginale kam die soms op een 5de knobbel lijkt.",
+  "bron": "Z2 A3; H6 › 6.5 eerste ondermelkmolaar",
+  "tanden": [
+   "t84"
+  ],
+  "proefexamen": {
+   "dia": 8,
+   "volgorde": 7
+  },
+  "z2": "A3"
+ },
+ {
+  "id": "pe-09",
+  "soort": "doorbraak",
+  "hoofdstuk": "MO6",
+  "stam": "Wat is de vermoedelijke leeftijd van deze patiënt?",
+  "beeld": "proef/d09.png",
+  "opties": [
+   {
+    "tekst": "3-5 jaar",
+    "juist": false,
+    "waarom": "Op 3–5 jaar staan er enkel melktanden; hier staat achter de twee melkmolaren al een (gelere, grotere) eerste definitieve molaar."
+   },
+   {
+    "tekst": "5-7 jaar",
+    "juist": true
+   },
+   {
+    "tekst": "8-9 jaar",
+    "juist": false,
+    "waarom": "Op 8–9 jaar zijn de bovensnijtanden definitief: veel groter dan de laterale en geler; hier zijn alle snijtanden nog klein en melkwit."
+   },
+   {
+    "tekst": "10-11 jaar",
+    "juist": false,
+    "waarom": "Dan zouden de onderhoektanden (9–10) en eerste premolaren (10–12) al doorgebroken zijn; hier staan nog melkhoektanden en melkmolaren."
+   },
+   {
+    "tekst": "> 11 jaar",
+    "juist": false,
+    "waarom": "Na 11 jaar zijn bijna alle melktanden gewisseld; hier staan nog melksnijtanden en melkmolaren."
+   }
+  ],
+  "uitleg": "Laatst doorgebroken: de eerste definitieve molaar achter de tweede melkmolaar (6–7 jaar) → ondergrens ±6. Eerste die ontbreekt: de definitieve centrale bovensnijtand (7–8 jaar); de bovensnijtanden zijn nog melktanden → bovengrens ±7.",
+  "bron": "Z2 A23; H6 › 6.3",
+  "proefexamen": {
+   "dia": 9,
+   "volgorde": 8
+  },
+  "z2": "A23",
+  "teControleren": true,
+  "twijfel": "Z2 kiest geen letter. Mijn eerste keuze was 8–9 jaar; de examenanalist koos 5–7 jaar. Na herbekijken kies ik 5–7: (1) per kant staan achter de melkhoektand drie posterieure tanden, de laatste groter en geler → 2 melkmolaren + eerste molaar (≥6 j); (2) de snijtanden boven zijn klein en melkwit, de centrale nauwelijks groter dan de laterale (zoals 51 t.o.v. 52), dus nog geen definitieve bovensnijtanden (<7–8 j); (3) onder geen duidelijk grotere definitieve snijtanden. Op de kleine foto onzeker."
+ },
+ {
+  "id": "pe-10",
+  "soort": "herkennen",
+  "hoofdstuk": "MO5",
+  "stam": "Welke tanden herkent u op dit beeld van links naar rechts?",
+  "beeld": "proef/d10.png",
+  "opties": [
+   {
+    "tekst": "16, 44",
+    "juist": false,
+    "waarom": "Het type klopt (bovenmolaar, eerste onderpremolaar), maar de kwadranten niet: de MP-cuspide van de molaar en de mesiolinguale indeuking van de premolaar wijzen naar links (2de en 3de kwadrant)."
+   },
+   {
+    "tekst": "26, 34",
+    "juist": true
+   },
+   {
+    "tekst": "26, 44",
+    "juist": false,
+    "waarom": "De molaar klopt, maar de mesiolinguale indeuking van de premolaar ligt rechtsonder (met V boven): mesiaal rechts → derde kwadrant."
+   },
+   {
+    "tekst": "17, 14",
+    "juist": false,
+    "waarom": "14 is een bovenpremolaar: rechthoekig en uitgerokken V-L; de rechtse tand is diamantvormig met een klein linguaal deel (onderpremolaar)."
+   },
+   {
+    "tekst": "17, 34",
+    "juist": false,
+    "waarom": "De linkse tand heeft een grote DP-cuspide (breed palataal); een tweede bovenmolaar heeft een kleine DP en versmalt duidelijk naar palataal."
+   }
+  ],
+  "uitleg": "Links: bovenmolaar (ruitvorm, schuine kam) met grote DP-cuspide → eerste bovenmolaar. Rechts: diamantvorm met transversale kam, mesiolinguale indeuking en klein linguaal deel → eerste onderpremolaar.",
+  "bron": "Z2 A19–22; H5 › 5.5; H4 › 4.5",
+  "tanden": [
+   "t16",
+   "t44"
+  ],
+  "proefexamen": {
+   "dia": 10,
+   "volgorde": 9
+  },
+  "z2": "A19-22",
+  "teControleren": true,
+  "twijfel": "Z2 geeft alleen het type. Mijn eerste keuze was 26, 44; de examenanalist koos 26, 34. Na herbekijken (contrast verhoogd): (1) molaar: hoger dan breed (V-L > M-D), grootste cuspide (MP) rechtsboven met palataal boven → mesiaal rechts → 26; (2) premolaar: grote V-cuspide boven, de rechtsonderkant van de outline is recht afgesneden (mesiolinguale indeuking) → mesiaal rechts; (3) bij een ondertand met V boven is mesiaal rechts het derde kwadrant → 34. Kwadranten op de kleine kopie onzeker."
+ },
+ {
+  "id": "pe-11",
+  "soort": "regels",
+  "hoofdstuk": "MO2",
+  "stam": "Bij welke fronttand vertoont de incisale rand een disto-linguale twist?",
+  "opties": [
+   {
+    "tekst": "LBST",
+    "juist": false,
+    "waarom": "Bij de laterale bovensnijtand loopt de snijrand schuiner op naar distaal, maar de term distolinguale twist hoort bij de laterale ondersnijtand."
+   },
+   {
+    "tekst": "LOST",
+    "juist": true
+   },
+   {
+    "tekst": "COST",
+    "juist": false,
+    "waarom": "De centrale ondersnijtand is volledig symmetrisch, zonder twist."
+   },
+   {
+    "tekst": "BHT",
+    "juist": false,
+    "waarom": "De bovenhoektand heeft een rechte incisale rand en een deuk distovestibulair."
+   },
+   {
+    "tekst": "OHT",
+    "juist": false,
+    "waarom": "Bij de onderhoektand buigt de distale rand iets naar linguaal, maar de cursus gebruikt 'distolinguale twist' voor de laterale ondersnijtand."
+   }
+  ],
+  "uitleg": "Bij de laterale ondersnijtand buigt de snijrand aan de distale zijde om naar linguaal: de distolinguale twist.",
+  "bron": "Z2 A5; H2 › 2.4",
+  "tanden": [
+   "t42"
+  ],
+  "proefexamen": {
+   "dia": 11,
+   "volgorde": 10
+  },
+  "z2": "A5"
+ },
+ {
+  "id": "pe-12",
+  "soort": "herkennen",
+  "hoofdstuk": "MO5",
+  "stam": "Welke tanden herkent u op dit beeld van links naar rechts?",
+  "beeld": "proef/d12.png",
+  "opties": [
+   {
+    "tekst": "36, 27",
+    "juist": false,
+    "waarom": "Ook als de types kloppen, past deze kwadrantcombinatie niet bij de mesiale kanten die je op de foto's ziet (zie uitleg)."
+   },
+   {
+    "tekst": "36, 17",
+    "juist": false,
+    "waarom": "De bovenmolaar is als 17 herkend, maar de ondermolaar ligt aan de andere kant."
+   },
+   {
+    "tekst": "46, 27",
+    "juist": false,
+    "waarom": "De ondermolaar is als 46 herkend, maar de bovenmolaar ligt aan de andere kant."
+   },
+   {
+    "tekst": "47, 17",
+    "juist": false,
+    "waarom": "De linkse tand heeft 5 cuspides met een vijfhoekige outline (eerste ondermolaar); 47 heeft 4 cuspides en een kruis."
+   },
+   {
+    "tekst": "46, 17",
+    "juist": true
+   }
+  ],
+  "uitleg": "Links: brede vijfhoek met 5 cuspides → eerste ondermolaar. Rechts: getwist parallellogram met kleine DP-cuspide → tweede bovenmolaar.",
+  "bron": "Z2 A19–22; H5 › 5.4; H5 › 5.5",
+  "tanden": [
+   "t46",
+   "t17"
+  ],
+  "proefexamen": {
+   "dia": 12,
+   "volgorde": 11
+  },
+  "z2": "A19-22",
+  "teControleren": true,
+  "twijfel": "Z2 geeft alleen het type. Op de kleine kopie zijn de kwadranten niet betrouwbaar af te lezen. Argumenten: (1) linkse tand 5 cuspides en vijfhoek → eerste ondermolaar (36/46), niet 47; (2) rechtse tand ruit met kleine DP → tweede bovenmolaar (17/27); (3) de combinatie 46 + 17 deelt de meeste elementen met de andere opties (46 in c, 17 in b en d). Kwadranten onzeker. De examenanalist kwam onafhankelijk op hetzelfde antwoord (46, 17)."
+ },
+ {
+  "id": "pe-13",
+  "soort": "regels",
+  "hoofdstuk": "MO5",
+  "stam": "Welke cuspide is het hoogste en het grootste bij een 2de ondermolaar?",
+  "opties": [
+   {
+    "tekst": "MV",
+    "juist": false,
+    "waarom": "Bij ondermolaren zijn de linguale cuspides hoger dan de vestibulaire."
+   },
+   {
+    "tekst": "DV",
+    "juist": false,
+    "waarom": "De DV is de laagste cuspide van de tweede ondermolaar (ML > DL > MV > DV)."
+   },
+   {
+    "tekst": "ML",
+    "juist": true
+   },
+   {
+    "tekst": "DL",
+    "juist": false,
+    "waarom": "De DL is de tweede hoogste, na de ML."
+   },
+   {
+    "tekst": "D",
+    "juist": false,
+    "waarom": "Een distale cuspide heeft enkel de eerste ondermolaar."
+   }
+  ],
+  "uitleg": "Volgorde bij de tweede ondermolaar: ML > DL > MV > DV.",
+  "bron": "Z2 A6; H5 › 5.4",
+  "tanden": [
+   "t47"
+  ],
+  "proefexamen": {
+   "dia": 13,
+   "volgorde": 12
+  },
+  "z2": "A6"
+ },
+ {
+  "id": "pe-14",
+  "soort": "herkennen",
+  "hoofdstuk": "MO5",
+  "stam": "Welke tanden herkent u op dit beeld van links naar rechts?",
+  "beeld": "proef/d14.png",
+  "opties": [
+   {
+    "tekst": "26, 35",
+    "juist": false,
+    "waarom": "De linkse tand heeft een kruisvormige groeve en 4 cuspides in een rechthoek: een tweede ondermolaar, geen bovenmolaar (die heeft een schuine kam en ruitvorm)."
+   },
+   {
+    "tekst": "47, 45",
+    "juist": true
+   },
+   {
+    "tekst": "37, 35",
+    "juist": false,
+    "waarom": "Het type klopt (tweede ondermolaar, tweede onderpremolaar), maar de mesiale kant (zie uitleg) wijst op het vierde kwadrant."
+   },
+   {
+    "tekst": "47, 24",
+    "juist": false,
+    "waarom": "De rechtse tand is rond/vierkant met een Y-groeve (3 cuspides); 24 is een eerste bovenpremolaar, rechthoekig met lange centrale groeve."
+   },
+   {
+    "tekst": "47, 25",
+    "juist": false,
+    "waarom": "25 is een bovenpremolaar (rechthoekig, uitgerokken V-L, 2 cuspides); de rechtse tand heeft 3 cuspides en een Y-groeve."
+   }
+  ],
+  "uitleg": "Links: rechthoek, 4 cuspides, kruisvormige groeve → tweede ondermolaar. Rechts: vierkant/rond met Y-groeve (3 cuspides) → tweede onderpremolaar.",
+  "bron": "Z2 A19–22; H5 › 5.4; H4 › 4.5",
+  "tanden": [
+   "t47",
+   "t45"
+  ],
+  "proefexamen": {
+   "dia": 14,
+   "volgorde": 13
+  },
+  "z2": "A19-22",
+  "teControleren": true,
+  "twijfel": "Z2 geeft alleen het type. (1) Molaar met kruis en 4 cuspides → 37/47; (2) premolaar met 3 cuspides en Y-groeve → 35/45; (3) opties b en c verschillen alleen in kwadrant; 47 komt in drie opties voor, daarom koos ik b. Kwadrant op de kleine kopie niet zeker. De examenanalist kwam onafhankelijk op hetzelfde antwoord (47, 45)."
+ },
+ {
+  "id": "pe-15",
+  "soort": "herkennen",
+  "hoofdstuk": "MO6",
+  "stam": "Welke tand herkent u op dit beeld?",
+  "beeld": "proef/d15.png",
+  "opties": [
+   {
+    "tekst": "54",
+    "juist": true
+   },
+   {
+    "tekst": "64",
+    "juist": false,
+    "waarom": "Type klopt (eerste bovenmelkmolaar), maar de sleuf ligt distaal van het midden aan de linkerkant en de langere MV-wortel rechts: mesiaal rechts in het V-aanzicht → eerste kwadrant."
+   },
+   {
+    "tekst": "84",
+    "juist": false,
+    "waarom": "Ondermelkmolaren hebben 2 wortels; hier zijn er drie."
+   },
+   {
+    "tekst": "74",
+    "juist": false,
+    "waarom": "Ook 74 is een ondermelkmolaar met 2 wortels."
+   },
+   {
+    "tekst": "14",
+    "juist": false,
+    "waarom": "14 heeft hooguit 2 wortels en geen dunne, sterk divergerende melkwortels met de furcatie vlak tegen de kroon."
+   }
+  ],
+  "uitleg": "Drie dunne, lange, sterk divergerende wortels met de furcatie vlak tegen de kroon → bovenmelkmolaar; premolaarachtige kroon, breder V-L dan M-D, H-groeve → eerste bovenmelkmolaar. Zelfde tekeningen als dia 70–73 van de les.",
+  "bron": "Z2 A15; H6 › 6.5 eerste bovenmelkmolaar; dia H6 p70–71",
+  "tanden": [
+   "t54"
+  ],
+  "proefexamen": {
+   "dia": 15,
+   "volgorde": 14
+  },
+  "z2": "A15",
+  "teControleren": true,
+  "twijfel": "Z2 laat het kwadrant open (54 of 64). Mijn redenering: (1) de tekening linksboven staat in de les naast 'V:' (dia 70) en is dus het vestibulair aanzicht; (2) daarin ligt de lichte sleuf links van het midden ('distaal van het midden' → distaal links) en duikt de cervixlijn rechts dieper naar apicaal (mesiovestibulaire bolling); (3) de rechtse vestibulaire wortel is langer (MV > DV). Mesiaal rechts in een V-aanzicht = eerste kwadrant → 54. De examenanalist kwam onafhankelijk op hetzelfde antwoord (54)."
+ },
+ {
+  "id": "pe-16",
+  "soort": "doorbraak",
+  "hoofdstuk": "MO6",
+  "stam": "Hoeveel tanden zijn er zichtbaar in de mond van een kind van 3 jaar?",
+  "opties": [
+   {
+    "tekst": "Geen",
+    "juist": false,
+    "waarom": "De eerste melktand breekt al door op 6 maanden."
+   },
+   {
+    "tekst": "10",
+    "juist": false,
+    "waarom": "Op 12–13 maanden staan er ±10 tanden; op 3 jaar zijn alle melktanden er."
+   },
+   {
+    "tekst": "20",
+    "juist": true
+   },
+   {
+    "tekst": "24",
+    "juist": false,
+    "waarom": "Definitieve tanden komen pas vanaf 6 jaar; het melkgebit telt 20 tanden."
+   },
+   {
+    "tekst": "28",
+    "juist": false,
+    "waarom": "28 is het definitieve gebit zonder wijsheidstanden (vanaf ±12–13 jaar)."
+   }
+  ],
+  "uitleg": "Tussen 2 en 6 jaar zijn alle 20 melktanden aanwezig; de laatste (tweede bovenmelkmolaar, 24–30 maanden) is op 3 jaar doorgebroken.",
+  "bron": "Z2 A4; H6 › 6.2",
+  "proefexamen": {
+   "dia": 16,
+   "volgorde": 15
+  },
+  "z2": "A4"
+ },
+ {
+  "id": "pe-17",
+  "soort": "herkennen",
+  "hoofdstuk": "MO6",
+  "stam": "Welke tand herkent u op dit beeld?",
+  "beeld": "proef/d17.png",
+  "opties": [
+   {
+    "tekst": "36",
+    "juist": false,
+    "waarom": "36 heeft dezelfde occlusale vorm, maar is groter, met dikkere, minder divergerende wortels en zonder uitgesproken cervicale kam."
+   },
+   {
+    "tekst": "46",
+    "juist": false,
+    "waarom": "Zelfde reden als 36: dit is een melkmolaar (dunne, sterk divergerende wortels, sterke cervicale bolling)."
+   },
+   {
+    "tekst": "85",
+    "juist": true
+   },
+   {
+    "tekst": "75",
+    "juist": false,
+    "waarom": "Type klopt (tweede ondermelkmolaar), maar de langere mesiale wortel ligt rechts in het vestibulair aanzicht → vierde kwadrant."
+   },
+   {
+    "tekst": "65",
+    "juist": false,
+    "waarom": "65 is een bovenmelkmolaar met 3 wortels; hier zijn er twee."
+   }
+  ],
+  "uitleg": "Twee sterk divergerende, dunne wortels, sterke cervicale bolling, occlusaal 5 cuspides met W-groeve maar klein → tweede ondermelkmolaar (dia 65 van de les).",
+  "bron": "Z2 A16; H6 › 6.5 tweede ondermelkmolaar; dia H6 p65",
+  "tanden": [
+   "t85"
+  ],
+  "proefexamen": {
+   "dia": 17,
+   "volgorde": 16
+  },
+  "z2": "A16",
+  "teControleren": true,
+  "twijfel": "Z2 laat het kwadrant open (75 of 85). Mijn redenering: (1) linksboven staat het vestibulair aanzicht (drie V-cuspides; occlusaal liggen de 3 V-cuspides onderaan); (2) daarin is de rechtse wortel langer: de mesiale wortel is langer en breder → mesiaal rechts; (3) in het linguaal aanzicht (rechtsboven) is de linkse wortel de langste, wat klopt. Mesiaal rechts in een V-aanzicht van een ondertand = vierde kwadrant → 85. De examenanalist kwam onafhankelijk op hetzelfde antwoord (85)."
+ },
+ {
+  "id": "pe-18",
+  "soort": "doorbraak",
+  "hoofdstuk": "MO6",
+  "stam": "Wat is de vermoedelijke leeftijd van deze patiënt?",
+  "beeld": "proef/d18.png",
+  "opties": [
+   {
+    "tekst": "8-9 jaar",
+    "juist": false,
+    "waarom": "Op 8–9 jaar zijn er nog geen premolaren; hier zijn ze doorgebroken."
+   },
+   {
+    "tekst": "10-11 jaar",
+    "juist": false,
+    "waarom": "Op het schema zijn ook de tweede premolaren (onder 11–12 jaar) al doorgebroken, dus minstens ±11 jaar."
+   },
+   {
+    "tekst": "11-12 jaar",
+    "juist": true
+   },
+   {
+    "tekst": "12-13 jaar",
+    "juist": false,
+    "waarom": "Op 12–13 jaar zijn de tweede molaren doorgebroken en is de bovenhoektand gewisseld; hier staat nog de melkhoektand boven."
+   },
+   {
+    "tekst": "> 14 jaar",
+    "juist": false,
+    "waarom": "Dan staan alle definitieve tanden (behalve de wijsheidstanden) in de mond; hier zit de bovenhoektand nog in het bot."
+   }
+  ],
+  "uitleg": "Laatst doorgebroken: de tweede premolaren (11–12 jaar) → ondergrens. Eerste die ontbreekt: de bovenhoektand (11–12 jaar; de melkhoektand staat er nog) en de tweede molaren (12–13) → bovengrens. Dus ±11–12 jaar.",
+  "bron": "Z2 A23; H6 › 6.2; H6 › 6.3",
+  "tanden": [
+   "t13",
+   "t53",
+   "t15",
+   "t45",
+   "t17"
+  ],
+  "proefexamen": {
+   "dia": 18,
+   "volgorde": 17
+  },
+  "z2": "A23",
+  "teControleren": true,
+  "twijfel": "Z2 kiest geen letter. Op het schema is alleen de bovenmelkhoektand grijs (melk), met de definitieve hoektand erboven in het bot; premolaren en eerste molaren staan in de boog, de tweede molaren nog niet. Of de tweede premolaren al volledig doorgebroken zijn, is op de kopie niet helemaal zeker (dan zou 10–11 ook kunnen). De examenanalist kwam onafhankelijk ook op 11–12 jaar."
+ },
+ {
+  "id": "pe-19",
+  "soort": "regels",
+  "hoofdstuk": "MO4",
+  "stam": "Welke PM heeft een niet functionele linguale cuspide?",
+  "opties": [
+   {
+    "tekst": "1ste BPM",
+    "juist": false,
+    "waarom": "Bij bovenpremolaren is de palatale cuspide juist een steuncuspide."
+   },
+   {
+    "tekst": "2de BPM",
+    "juist": false,
+    "waarom": "Ook hier is de palatale cuspide een steuncuspide, bijna even hoog als de vestibulaire."
+   },
+   {
+    "tekst": "1ste OPM",
+    "juist": true
+   },
+   {
+    "tekst": "2de OPM (2 cuspides)",
+    "juist": false,
+    "waarom": "Bij de tweede onderpremolaar is de linguale cuspide groter en wel functioneel."
+   },
+   {
+    "tekst": "2de OPM (3 cuspides)",
+    "juist": false,
+    "waarom": "Ook met 3 cuspides zijn de linguale cuspides van de 2de OPM functioneel."
+   }
+  ],
+  "uitleg": "De linguale cuspide van de eerste onderpremolaar is zeer klein en niet functioneel; daardoor het schuine occlusaal vlak.",
+  "bron": "Z2 A7; H4 › 4.5",
+  "tanden": [
+   "t44"
+  ],
+  "proefexamen": {
+   "dia": 19,
+   "volgorde": 18
+  },
+  "z2": "A7"
+ },
+ {
+  "id": "pe-20",
+  "soort": "herkennen",
+  "hoofdstuk": "MO6",
+  "stam": "Welke tand herkent u op dit beeld?",
+  "beeld": "proef/d20.png",
+  "opties": [
+   {
+    "tekst": "54",
+    "juist": false,
+    "waarom": "Type klopt (eerste bovenmelkmolaar), maar in het V-aanzicht ligt de mesiovestibulaire bolling en de langere wortel links → tweede kwadrant."
+   },
+   {
+    "tekst": "64",
+    "juist": true
+   },
+   {
+    "tekst": "55",
+    "juist": false,
+    "waarom": "Een tweede bovenmelkmolaar lijkt op een kleine 16 (ruitvorm, schuine kam); deze kroon is premolaarachtig en breder V-L dan M-D."
+   },
+   {
+    "tekst": "65",
+    "juist": false,
+    "waarom": "Zelfde reden als 55: dit is een eerste, geen tweede bovenmelkmolaar."
+   },
+   {
+    "tekst": "24",
+    "juist": false,
+    "waarom": "Een premolaar heeft geen dunne, sterk divergerende (deels geresorbeerde) melkwortels en geen uitgesproken cervicale bolling."
+   }
+  ],
+  "uitleg": "Sterk divergerende, deels geresorbeerde wortels en cervicale bolling → bovenmelkmolaar. Premolaarachtige kroon (V-L breder dan M-D, M- en D-aanzicht breed) → eerste bovenmelkmolaar.",
+  "bron": "Z2 A17; H6 › 6.5 eerste bovenmelkmolaar",
+  "tanden": [
+   "t54"
+  ],
+  "proefexamen": {
+   "dia": 20,
+   "volgorde": 19
+  },
+  "z2": "A17",
+  "teControleren": true,
+  "twijfel": "Z2 kon het nummer niet bepalen. Mijn redenering: (1) M- en D-aanzicht zijn breed, het V-aanzicht smal en occlusaal is de tand uitgerokken → eerste bovenmelkmolaar (niet 55/65, die zijn ruitvormig met schuine kam); (2) in het V-aanzicht is de linkse wortel de langste (MV > DV) en ligt de sterkste cervicale bolling links (mesiovestibulair); (3) mesiaal links in een V-aanzicht van een boventand = tweede kwadrant → 64. De examenanalist kwam onafhankelijk op hetzelfde antwoord (64)."
+ },
+ {
+  "id": "pe-21",
+  "soort": "regels",
+  "hoofdstuk": "MO5",
+  "stam": "Welke knobbel is het grootst bij een 2de bovenmolaar?",
+  "opties": [
+   {
+    "tekst": "MV",
+    "juist": false,
+    "waarom": "De MV is groot, maar de MP is de hoogste en grootste cuspide van beide bovenmolaren."
+   },
+   {
+    "tekst": "MP",
+    "juist": true
+   },
+   {
+    "tekst": "DV",
+    "juist": false,
+    "waarom": "Bij de tweede bovenmolaar is de DV duidelijk kleiner dan de MV."
+   },
+   {
+    "tekst": "DL",
+    "juist": false,
+    "waarom": "De DL(=DP)-cuspide is bij de tweede bovenmolaar juist klein of afwezig."
+   },
+   {
+    "tekst": "Knobbel van Carabelli",
+    "juist": false,
+    "waarom": "Een tweede bovenmolaar heeft nooit een knobbel van Carabelli."
+   }
+  ],
+  "uitleg": "De mesiopalatale cuspide is bij beide bovenmolaren de hoogste en grootste.",
+  "bron": "Z2 A8; H5 › 5.5",
+  "tanden": [
+   "t17"
+  ],
+  "proefexamen": {
+   "dia": 21,
+   "volgorde": 20
+  },
+  "z2": "A8"
+ },
+ {
+  "id": "pe-22",
+  "soort": "herkennen",
+  "hoofdstuk": "MO4",
+  "stam": "Welke tand herkent u op dit beeld?",
+  "beeld": "proef/d22.png",
+  "opties": [
+   {
+    "tekst": "34",
+    "juist": false,
+    "waarom": "34 is een eerste onderpremolaar: klein niet-functioneel linguaal knobbeltje en diamantvorm; hier zie je 2 linguale cuspides."
+   },
+   {
+    "tekst": "44",
+    "juist": false,
+    "waarom": "Zelfde reden als 34: de eerste onderpremolaar heeft geen 3 cuspides."
+   },
+   {
+    "tekst": "55",
+    "juist": false,
+    "waarom": "55 is een tweede bovenmelkmolaar met 3 dunne divergerende wortels; dit is een definitieve tand met één slanke wortel."
+   },
+   {
+    "tekst": "35",
+    "juist": false,
+    "waarom": "Type klopt (tweede onderpremolaar), maar de grootste linguale cuspide (ML) ligt links in het occlusaal beeld met V boven → mesiaal links → vierde kwadrant."
+   },
+   {
+    "tekst": "45",
+    "juist": true
+   }
+  ],
+  "uitleg": "Eén slanke wortel, kroon naar linguaal gekipt, vierkant occlusaal vlak → onderpremolaar. Drie cuspides (1 V + 2 L) met Y-groeve → tweede onderpremolaar.",
+  "bron": "Z2 A18; H4 › 4.5",
+  "tanden": [
+   "t45"
+  ],
+  "proefexamen": {
+   "dia": 22,
+   "volgorde": 21
+  },
+  "z2": "A18",
+  "teControleren": true,
+  "twijfel": "Z2 laat het nummer open. Mijn redenering: (1) occlusaal 3 cuspides (2 linguaal) → tweede onderpremolaar (35/45); (2) met de grote V-cuspide boven ligt de grootste linguale cuspide (ML) links en de linguale groeve rechts van het midden → mesiaal links; (3) bij een ondertand met V boven is mesiaal links het vierde kwadrant → 45. Op de kleine kopie onzeker. De examenanalist kwam onafhankelijk op hetzelfde antwoord (45)."
+ },
+ {
+  "id": "pe-23",
+  "soort": "regels",
+  "hoofdstuk": "MO4",
+  "stam": "Bij welke definitieve tand is het mesiaal proximaal contactpunt meer naar cervicaal gelegen dan het distaal proximaal contactpunt?",
+  "opties": [
+   {
+    "tekst": "Eerste onderpremolaar",
+    "juist": true
+   },
+   {
+    "tekst": "Eerste bovenpremolaar",
+    "juist": false,
+    "waarom": "De eerste bovenpremolaar heeft een andere uitzondering: de langere mesiale cuspidearm."
+   },
+   {
+    "tekst": "Bovenmelkhoektand",
+    "juist": false,
+    "waarom": "Die heeft het kenmerk ook, maar is een melktand; de vraag zegt 'definitieve'."
+   },
+   {
+    "tekst": "Onder melkhoektand",
+    "juist": false,
+    "waarom": "Een melktand, en bovendien volgt hij de algemene regel."
+   },
+   {
+    "tekst": "Tweede onderpremolaar",
+    "juist": false,
+    "waarom": "Volgt de algemene regel: mesiaal contactpunt hoger dan distaal."
+   }
+  ],
+  "uitleg": "De eerste onderpremolaar is de enige definitieve tand met een lager mesiaal contactpunt (en lagere mesiale marginale kam).",
+  "bron": "Z2 A9; H4 › 4.2; H4 › 4.5",
+  "tanden": [
+   "t44"
+  ],
+  "proefexamen": {
+   "dia": 23,
+   "volgorde": 22
+  },
+  "z2": "A9"
+ },
+ {
+  "id": "pe-24",
+  "soort": "herkennen",
+  "hoofdstuk": "MO5",
+  "stam": "Welke tand herkent u op dit beeld?",
+  "beeld": "proef/d24.png",
+  "opties": [
+   {
+    "tekst": "37",
+    "juist": false,
+    "waarom": "Type klopt (tweede ondermolaar), maar met de bredere vestibulaire helft boven ligt het rechte, mesiale vlak links → vierde kwadrant."
+   },
+   {
+    "tekst": "47",
+    "juist": true
+   },
+   {
+    "tekst": "17",
+    "juist": false,
+    "waarom": "Een bovenmolaar heeft een schuine kam en een ruitvorm; hier zie je een rechthoek met een kruisvormige groeve."
+   },
+   {
+    "tekst": "27",
+    "juist": false,
+    "waarom": "Zelfde reden als 17."
+   },
+   {
+    "tekst": "46",
+    "juist": false,
+    "waarom": "46 heeft 5 cuspides en een W-groeve; hier zijn er 4 met een kruis."
+   }
+  ],
+  "uitleg": "4 cuspides en een kruisvormige groeve in een rechthoek → tweede ondermolaar (37 of 47).",
+  "bron": "Z2 A19–22; H5 › 5.4",
+  "tanden": [
+   "t47"
+  ],
+  "proefexamen": {
+   "dia": 24,
+   "volgorde": 23
+  },
+  "z2": "A19-22",
+  "teControleren": true,
+  "twijfel": "Z2 geeft 37 of 47. Mijn redenering: (1) de kroon is breder dan hoog op de foto, dus M-D horizontaal met de lange centrale groeve; (2) het linkse vlak is rechter, het rechtse boller (distaal meer convex) → mesiaal links; (3) de bovenste helft is iets breder (kroon versmalt naar linguaal) → V boven. Bij een ondertand met V boven en mesiaal links = vierde kwadrant → 47. De examenanalist kwam onafhankelijk op hetzelfde antwoord (47)."
+ },
+ {
+  "id": "pe-25",
+  "soort": "regels",
+  "hoofdstuk": "MO4",
+  "stam": "Welke PM heeft een korte centrale groeve?",
+  "opties": [
+   {
+    "tekst": "1ste BPM",
+    "juist": false,
+    "waarom": "Bij de eerste bovenpremolaar is de centrale groeve juist lang."
+   },
+   {
+    "tekst": "2de BPM",
+    "juist": true
+   },
+   {
+    "tekst": "1ste OPM",
+    "juist": false,
+    "waarom": "De eerste onderpremolaar heeft geen echte centrale groeve, maar twee putjes ('slangenogen')."
+   },
+   {
+    "tekst": "2de OPM (3 cuspides)",
+    "juist": false,
+    "waarom": "Die heeft een Y-vormige groeve met centrale fossa."
+   },
+   {
+    "tekst": "2de OPM (U vormige occlusale groeve)",
+    "juist": false,
+    "waarom": "Met 2 cuspides heeft de 2de OPM een U- of H-vormige groeve, geen korte centrale groeve."
+   }
+  ],
+  "uitleg": "Bij de tweede bovenpremolaar is de centrale groeve slechts ±1/3 van de M-D breedte.",
+  "bron": "Z2 A10; H4 › 4.4",
+  "tanden": [
+   "t15"
+  ],
+  "proefexamen": {
+   "dia": 25,
+   "volgorde": 24
+  },
+  "z2": "A10"
+ },
+ {
+  "id": "pe-50",
+  "soort": "theorie",
+  "hoofdstuk": "MO6",
+  "stam": "Aan de hand van welke kenmerken kan je melktanden onderscheiden van definitieve tanden? Wat klopt niet.",
+  "opties": [
+   {
+    "tekst": "Melktanden hebben een meer uitgesproken cervicale bolling.",
+    "juist": false,
+    "waarom": "Klopt wel: een uitgesproken cervicale kroonbolling is een typisch herkenningsteken."
+   },
+   {
+    "tekst": "Melktanden hebben relatief dunnere en langere wortels.",
+    "juist": false,
+    "waarom": "Klopt wel: vóór de resorptie zijn de wortels relatief lang t.o.v. de kroon en dun."
+   },
+   {
+    "tekst": "Melktanden zijn witter.",
+    "juist": false,
+    "waarom": "Klopt wel: melktanden zijn 'melkwit'."
+   },
+   {
+    "tekst": "Melkfronttanden zijn groter dan hun definitieve opvolgers.",
+    "juist": true
+   },
+   {
+    "tekst": "Melktanden hebben een relatief grotere pulpakamer.",
+    "juist": false,
+    "waarom": "Klopt wel: grote pulpakamer met hoge pulpahoorns."
+   }
+  ],
+  "uitleg": "Melktanden zijn altijd kleiner dan de definitieve tand met dezelfde naam. (Melkmolaren zijn wel breder M-D dan de premolaren die hen vervangen, maar dat zijn geen tanden met dezelfde naam.)",
+  "bron": "Z2 A11; H6 › 6.4",
+  "proefexamen": {
+   "dia": 50,
+   "volgorde": 25
+  },
+  "z2": "A11"
+ },
+ {
+  "id": "pe-51",
+  "soort": "regels",
+  "hoofdstuk": "MO6",
+  "stam": "Welke van de volgende melkmolaren heeft een knobbel van Carabelli?",
+  "opties": [
+   {
+    "tekst": "Eerste bovenmelkmolaar",
+    "juist": false,
+    "waarom": "Die lijkt op een eerste bovenpremolaar (H-groeve), zonder knobbel van Carabelli."
+   },
+   {
+    "tekst": "Eerste ondermelkmolaar",
+    "juist": false,
+    "waarom": "Ondermolaren hebben nooit een knobbel van Carabelli."
+   },
+   {
+    "tekst": "Tweede bovenmelkmolaar",
+    "juist": true
+   },
+   {
+    "tekst": "Tweede ondermelkmolaar",
+    "juist": false,
+    "waarom": "Ondermolaren hebben nooit een knobbel van Carabelli; de tweede ondermelkmolaar lijkt op 46."
+   }
+  ],
+  "uitleg": "De tweede bovenmelkmolaar lijkt op de eerste definitieve bovenmolaar, inclusief schuine kam en vaak een knobbel van Carabelli (op de MP-cuspide).",
+  "bron": "Z2 A12; H6 › 6.5 tweede bovenmelkmolaar",
+  "tanden": [
+   "t55"
+  ],
+  "proefexamen": {
+   "dia": 51,
+   "volgorde": 26
+  },
+  "z2": "A12"
+ },
+ {
+  "id": "z2-c1",
+  "soort": "theorie",
+  "hoofdstuk": "MO1",
+  "stam": "Welke tand heeft de langste kroon?",
+  "opties": [
+   {
+    "tekst": "bovenhoektand",
+    "juist": false,
+    "waarom": "De bovenhoektand is de langste tand in zijn geheel (kroon + wortel), niet de tand met de langste kroon."
+   },
+   {
+    "tekst": "onderhoektand",
+    "juist": true
+   },
+   {
+    "tekst": "centrale bovensnijtand",
+    "juist": false,
+    "waarom": "Volgens de cursus (dia relatieve groottes) heeft de onderhoektand de langste kroon; de centrale bovensnijtand is vooral de breedste snijtand."
+   },
+   {
+    "tekst": "eerste bovenmolaar",
+    "juist": false,
+    "waarom": "Molaren zijn breder dan hoog; hun kroon is kort (7,5 mm)."
+   }
+  ],
+  "uitleg": "De onderhoektand heeft de langste kroon; de bovenhoektand is de langste tand (kroon + wortel).",
+  "bron": "Z2 C1; H1 › 1.5 relatieve groottes",
+  "tanden": [
+   "t43",
+   "t13"
+  ],
+  "z2": "C1",
+  "teControleren": true,
+  "twijfel": "De afmetingentabel in H1 geeft voor de centrale bovensnijtand een kroonhoogte van 11,2 mm en voor de onderhoektand 11 mm, terwijl H1 (relatieve groottes, dia) en de tekst onder de tabel de onderhoektand de langste kroon noemen. Antwoord volgt de dia/Z2."
+ },
+ {
+  "id": "z2-c2",
+  "soort": "theorie",
+  "hoofdstuk": "MO1",
+  "stam": "Welke tand is het breedst in buccolinguale (V-L) zin?",
+  "opties": [
+   {
+    "tekst": "eerste ondermolaar",
+    "juist": false,
+    "waarom": "De eerste ondermolaar is de breedste tand M-D, niet V-L."
+   },
+   {
+    "tekst": "eerste bovenmolaar",
+    "juist": true
+   },
+   {
+    "tekst": "tweede bovenmolaar",
+    "juist": false,
+    "waarom": "Iets kleiner dan de eerste bovenmolaar (11,4 tegenover 11,5 mm V-L)."
+   },
+   {
+    "tekst": "eerste bovenpremolaar",
+    "juist": false,
+    "waarom": "Breder V-L dan M-D, maar veel kleiner dan een molaar (9,2 mm)."
+   }
+  ],
+  "uitleg": "M-D is de eerste ondermolaar de breedste; V-L de eerste bovenmolaar.",
+  "bron": "Z2 C2; H1 › 1.5 relatieve groottes",
+  "tanden": [
+   "t16"
+  ],
+  "z2": "C2"
+ },
+ {
+  "id": "z2-c3",
+  "soort": "regels",
+  "hoofdstuk": "MO4",
+  "stam": "Bij welke tand ligt de top van de vestibulaire cuspide distaal van de middellijn?",
+  "opties": [
+   {
+    "tekst": "bovenhoektand",
+    "juist": false,
+    "waarom": "Bij de bovenhoektand ligt de top iets mesiaal (mesiale arm korter), zoals bij alle hoektanden."
+   },
+   {
+    "tekst": "eerste bovenpremolaar",
+    "juist": true
+   },
+   {
+    "tekst": "tweede bovenpremolaar",
+    "juist": false,
+    "waarom": "Volgt de algemene regel: top mesiaal, mesiale arm korter."
+   },
+   {
+    "tekst": "eerste onderpremolaar",
+    "juist": false,
+    "waarom": "Zijn uitzondering is het lagere mesiale contactpunt, niet de cuspidetop."
+   }
+  ],
+  "uitleg": "De eerste bovenpremolaar is de enige definitieve tand met een langere mesiale cuspidearm. In het melkgebit heeft ook de bovenmelkhoektand dat kenmerk.",
+  "bron": "Z2 C3; H4 › 4.2; H4 › 4.4",
+  "tanden": [
+   "t14"
+  ],
+  "z2": "C3"
+ },
+ {
+  "id": "z2-c4",
+  "soort": "regels",
+  "hoofdstuk": "MO4",
+  "stam": "Welke cuspidehoek past bij de tweede onderpremolaar?",
+  "opties": [
+   {
+    "tekst": "105°",
+    "juist": false,
+    "waarom": "105° is de eerste bovenpremolaar (en de bovenhoektand)."
+   },
+   {
+    "tekst": "110°",
+    "juist": false,
+    "waarom": "110° is de eerste onderpremolaar."
+   },
+   {
+    "tekst": "120°",
+    "juist": false,
+    "waarom": "120° is de tweede bovenpremolaar (en de onderhoektand)."
+   },
+   {
+    "tekst": "130°",
+    "juist": true
+   }
+  ],
+  "uitleg": "1ste BPM 105°, 2de BPM 120°, 1ste OPM 110°, 2de OPM 130°; BHT 105°, OHT 120°.",
+  "bron": "Z2 C4; H4 › 4.5",
+  "tanden": [
+   "t45"
+  ],
+  "z2": "C4"
+ },
+ {
+  "id": "z2-c5",
+  "soort": "regels",
+  "hoofdstuk": "MO4",
+  "stam": "Een premolaar met 3 cuspides is altijd een …",
+  "opties": [
+   {
+    "tekst": "eerste bovenpremolaar",
+    "juist": false,
+    "waarom": "Bovenpremolaren hebben 2 cuspides (V en P)."
+   },
+   {
+    "tekst": "tweede bovenpremolaar",
+    "juist": false,
+    "waarom": "Heeft 2 bijna even hoge cuspides."
+   },
+   {
+    "tekst": "eerste onderpremolaar",
+    "juist": false,
+    "waarom": "Heeft een grote V- en een zeer kleine L-cuspide: 2 cuspides."
+   },
+   {
+    "tekst": "tweede onderpremolaar",
+    "juist": true
+   }
+  ],
+  "uitleg": "Enkel de tweede onderpremolaar heeft (vaak) 1 V- en 2 L-cuspides, met een Y-vormige groeve en centrale fossa.",
+  "bron": "Z2 C5; H4 › 4.2; H4 › 4.5",
+  "tanden": [
+   "t45"
+  ],
+  "z2": "C5"
+ },
+ {
+  "id": "z2-c6",
+  "soort": "theorie",
+  "hoofdstuk": "MO1",
+  "stam": "Welke uitspraak over de cervixlijn is correct?",
+  "opties": [
+   {
+    "tekst": "vestibulair concaaf naar apicaal",
+    "juist": false,
+    "waarom": "Vestibulair is ze convex naar apicaal."
+   },
+   {
+    "tekst": "proximaal convex naar apicaal",
+    "juist": false,
+    "waarom": "Proximaal is ze concaaf naar apicaal."
+   },
+   {
+    "tekst": "de proximale curvatuur is distaal groter dan mesiaal",
+    "juist": false,
+    "waarom": "Omgekeerd: mesiaal is de curvatuur groter."
+   },
+   {
+    "tekst": "de proximale curvatuur is het grootst bij de fronttanden",
+    "juist": true
+   }
+  ],
+  "uitleg": "Vestibulair convex naar apicaal, proximaal concaaf, mesiaal dieper; de curvatuur is het grootst bij de snijtanden en neemt af naar de molaren.",
+  "bron": "Z2 C6; H1 › 1.7",
+  "z2": "C6"
+ },
+ {
+  "id": "z2-c7",
+  "soort": "theorie",
+  "hoofdstuk": "MO1",
+  "stam": "Waar ligt de maximale contour van een tand bij proximaal aanzicht?",
+  "opties": [
+   {
+    "tekst": "incisaal/occlusaal derde",
+    "juist": false,
+    "waarom": "Dat is de maximale contour bij vestibulair aanzicht (M-D)."
+   },
+   {
+    "tekst": "middenderde, vestibulair en linguaal",
+    "juist": false,
+    "waarom": "Alleen linguaal bij posterieure tanden ligt ze in het middenderde; vestibulair altijd cervicaal."
+   },
+   {
+    "tekst": "cervicaal derde, vestibulair en linguaal (bij posterieure tanden linguaal meer naar het midden)",
+    "juist": true
+   },
+   {
+    "tekst": "op de cervixlijn",
+    "juist": false,
+    "waarom": "Ze ligt in het cervicaal derde, boven de cervixlijn, zodat ze het voedsel over de tandvleesrand afbuigt."
+   }
+  ],
+  "uitleg": "Bij fronttanden V en L in het cervicaal derde; bij premolaren en molaren vestibulair cervicaal, linguaal in het middenderde.",
+  "bron": "Z2 C7; H1 › 1.5",
+  "z2": "C7"
+ },
+ {
+  "id": "z2-c8",
+  "soort": "regels",
+  "hoofdstuk": "MO5",
+  "stam": "Welke wortel van een bovenmolaar zie je niet bij mesiaal aanzicht?",
+  "opties": [
+   {
+    "tekst": "palatale",
+    "juist": false,
+    "waarom": "De lange palatale wortel zie je mesiaal wel, aan de linguale kant."
+   },
+   {
+    "tekst": "mesiovestibulaire",
+    "juist": false,
+    "waarom": "Die staat vooraan en verbergt net de DV-wortel."
+   },
+   {
+    "tekst": "distovestibulaire",
+    "juist": true
+   },
+   {
+    "tekst": "je ziet ze alle drie",
+    "juist": false,
+    "waarom": "Van mesiaal zie je maar 2 wortels."
+   }
+  ],
+  "uitleg": "De DV-wortel is korter en smaller en wordt verborgen door de MV-wortel.",
+  "bron": "Z2 C8; H5 › 5.5 per aanzicht",
+  "tanden": [
+   "t16",
+   "t17"
+  ],
+  "z2": "C8"
+ },
+ {
+  "id": "z2-c9",
+  "soort": "regels",
+  "hoofdstuk": "MO5",
+  "stam": "In welk percentage van de eerste bovenmolaren is een knobbel van Carabelli aanwezig?",
+  "beeld": "fig/H5_s039.jpg",
+  "opties": [
+   {
+    "tekst": "10%",
+    "juist": false,
+    "waarom": "Te laag: de knobbel is bij de meerderheid aanwezig."
+   },
+   {
+    "tekst": "30%",
+    "juist": false,
+    "waarom": "Te laag: de cursus zegt ±70%."
+   },
+   {
+    "tekst": "70%",
+    "juist": true
+   },
+   {
+    "tekst": "100%",
+    "juist": false,
+    "waarom": "Niet altijd: ±70%, wisselend in grootte."
+   }
+  ],
+  "uitleg": "±70%, sterk wisselend in grootte; nooit bij de tweede bovenmolaar.",
+  "bron": "Z2 C9; H5 › 5.5",
+  "tanden": [
+   "t16"
+  ],
+  "z2": "C9"
+ },
+ {
+  "id": "z2-c10",
+  "soort": "regels",
+  "hoofdstuk": "MO5",
+  "stam": "Welke uitspraak over de schuine kam is correct?",
+  "opties": [
+   {
+    "tekst": "typisch voor ondermolaren",
+    "juist": false,
+    "waarom": "De schuine kam is typisch voor bovenmolaren."
+   },
+   {
+    "tekst": "verbindt de MV- en de ML-cuspide",
+    "juist": false,
+    "waarom": "Dat zou een transversale kam zijn (rechte lijn); de schuine kam loopt DV → MP."
+   },
+   {
+    "tekst": "verbindt de DV- en de MP-cuspide van bovenmolaren",
+    "juist": true
+   },
+   {
+    "tekst": "komt enkel voor bij de eerste bovenmolaar",
+    "juist": false,
+    "waarom": "Ook de tweede bovenmolaar (en de tweede bovenmelkmolaar) heeft een schuine kam."
+   }
+  ],
+  "uitleg": "De schuine kam loopt van de distovestibulaire naar de mesiopalatale cuspide, bij beide bovenmolaren en bij de tweede bovenmelkmolaar.",
+  "bron": "Z2 C10; H1 › 1.6; H5 › 5.3",
+  "tanden": [
+   "t16",
+   "t17"
+  ],
+  "z2": "C10"
+ },
+ {
+  "id": "z2-c11",
+  "soort": "doorbraak",
+  "hoofdstuk": "MO6",
+  "stam": "Welke melktand breekt als eerste door?",
+  "opties": [
+   {
+    "tekst": "centrale bovensnijtand",
+    "juist": false,
+    "waarom": "Die komt op 7½ maand, na de centrale en laterale ondersnijtand."
+   },
+   {
+    "tekst": "centrale ondersnijtand",
+    "juist": true
+   },
+   {
+    "tekst": "eerste ondermelkmolaar",
+    "juist": false,
+    "waarom": "Die komt pas op 12 maanden, na alle snijtanden."
+   },
+   {
+    "tekst": "laterale ondersnijtand",
+    "juist": false,
+    "waarom": "Die komt op 7 maanden, net na de centrale ondersnijtand."
+   }
+  ],
+  "uitleg": "Centrale ondersnijtand 6 maanden, dan laterale ondersnijtand (7), centrale bovensnijtand (7½), laterale bovensnijtand (9).",
+  "bron": "Z2 C11; H6 › 6.2 doorbraaktijden melkgebit",
+  "tanden": [
+   "t81"
+  ],
+  "z2": "C11"
+ },
+ {
+  "id": "z2-c12",
+  "soort": "doorbraak",
+  "hoofdstuk": "MO6",
+  "stam": "Welke definitieve tand breekt in de onderkaak door vóór de premolaren, maar in de bovenkaak erna?",
+  "opties": [
+   {
+    "tekst": "de laterale snijtand",
+    "juist": false,
+    "waarom": "Die breekt in beide kaken vóór de premolaren door (boven 8–9, onder 7–8)."
+   },
+   {
+    "tekst": "de hoektand",
+    "juist": true
+   },
+   {
+    "tekst": "de tweede molaar",
+    "juist": false,
+    "waarom": "Die komt in beide kaken na de premolaren (12–13)."
+   },
+   {
+    "tekst": "de eerste molaar",
+    "juist": false,
+    "waarom": "Die komt in beide kaken als eerste (6–7)."
+   }
+  ],
+  "uitleg": "Onderhoektand 9–10 jaar, bovenhoektand 11–12 jaar; premolaren 10–12 jaar.",
+  "bron": "Z2 C12; H6 › 6.2 doorbraaktijden definitief gebit",
+  "tanden": [
+   "t13",
+   "t43"
+  ],
+  "z2": "C12"
+ },
+ {
+  "id": "z2-c13",
+  "soort": "doorbraak",
+  "hoofdstuk": "MO6",
+  "stam": "Een kind heeft alle definitieve snijtanden, de eerste molaren, de onderhoektanden en de eerste premolaren. De bovenhoektanden en tweede molaren zijn nog niet doorgebroken. Leeftijd?",
+  "opties": [
+   {
+    "tekst": "6–7 j",
+    "juist": false,
+    "waarom": "Op 6–7 jaar zijn alleen de eerste molaren en centrale ondersnijtanden er."
+   },
+   {
+    "tekst": "8–9 j",
+    "juist": false,
+    "waarom": "Op 8–9 jaar zijn er nog geen onderhoektanden en premolaren."
+   },
+   {
+    "tekst": "10–11 j",
+    "juist": true
+   },
+   {
+    "tekst": "13–14 j",
+    "juist": false,
+    "waarom": "Dan zouden bovenhoektanden (11–12) en tweede molaren (12–13) er al staan."
+   }
+  ],
+  "uitleg": "Onderhoektand (9–10) en eerste premolaar (10–11 / 10–12) zijn er; bovenhoektand (11–12) en tweede molaar (12–13) nog niet.",
+  "bron": "Z2 C13; H6 › 6.3",
+  "z2": "C13"
+ },
+ {
+  "id": "z2-c16",
+  "soort": "regels",
+  "hoofdstuk": "MO2",
+  "stam": "Welke uitspraak over de centrale ondersnijtand is fout?",
+  "opties": [
+   {
+    "tekst": "het is de smalste tand van de tandenboog",
+    "juist": false,
+    "waarom": "Klopt: 5,3 mm M-D, de smalste tand."
+   },
+   {
+    "tekst": "de contactpunten liggen mesiaal en distaal op dezelfde hoogte",
+    "juist": false,
+    "waarom": "Klopt: dat is net zijn uitzondering."
+   },
+   {
+    "tekst": "het cingulum ligt iets naar distaal",
+    "juist": true
+   },
+   {
+    "tekst": "er is geen distolinguale twist",
+    "juist": false,
+    "waarom": "Klopt: de twist hoort bij de laterale ondersnijtand."
+   }
+  ],
+  "uitleg": "Bij de COST ligt het cingulum centraal; iets naar distaal geldt voor de LOST en de CBST.",
+  "bron": "Z2 C16; H2 › 2.4",
+  "tanden": [
+   "t41"
+  ],
+  "z2": "C16"
+ },
+ {
+  "id": "z2-c17",
+  "soort": "regels",
+  "hoofdstuk": "MO3",
+  "stam": "Welke uitspraak over de onderhoektand is correct?",
+  "opties": [
+   {
+    "tekst": "de cuspidetop ligt vestibulair van de wortelas",
+    "juist": false,
+    "waarom": "Dat geldt voor de bovenhoektand; bij de onderhoektand ligt de top linguaal van de as."
+   },
+   {
+    "tekst": "de mesiale krooncontour loopt bijna recht over in de wortel",
+    "juist": true
+   },
+   {
+    "tekst": "incisaal heeft hij een deuk distovestibulair",
+    "juist": false,
+    "waarom": "Dat is de bovenhoektand; de onderhoektand is incisaal symmetrisch afgerond."
+   },
+   {
+    "tekst": "het slijtfacet ligt linguaal",
+    "juist": false,
+    "waarom": "Bij ondertanden ligt het slijtfacet vestibulair; linguaal is de bovenhoektand."
+   }
+  ],
+  "uitleg": "Het sterkste herkenningsteken van de onderhoektand: mesiaal loopt de kroon bijna recht over in de wortel.",
+  "bron": "Z2 C17; H3 › 3.3",
+  "tanden": [
+   "t43"
+  ],
+  "z2": "C17"
+ },
+ {
+  "id": "z2-c18",
+  "soort": "regels",
+  "hoofdstuk": "MO4",
+  "stam": "Wat geldt NIET voor de eerste bovenpremolaar?",
+  "opties": [
+   {
+    "tekst": "meestal twee wortels",
+    "juist": false,
+    "waarom": "Klopt: gewoonlijk 2 wortels (V en P)."
+   },
+   {
+    "tekst": "mesiale marginale groeve",
+    "juist": false,
+    "waarom": "Klopt: bijna altijd aanwezig."
+   },
+   {
+    "tekst": "symmetrisch occlusaal vlak",
+    "juist": true
+   },
+   {
+    "tekst": "mesiale concaviteit in de kroon",
+    "juist": false,
+    "waarom": "Klopt: cervicaal op het mesiaal vlak."
+   }
+  ],
+  "uitleg": "Het occlusaal vlak van 14 is asymmetrisch; de tweede bovenpremolaar is symmetrisch.",
+  "bron": "Z2 C18; H4 › 4.4",
+  "tanden": [
+   "t14"
+  ],
+  "z2": "C18"
+ },
+ {
+  "id": "ex-wortel-rond",
+  "soort": "regels",
+  "hoofdstuk": "MO2",
+  "stam": "Bij welke snijtand is de wortel eerder rond in doorsnede, in plaats van breder V-L dan M-D?",
+  "opties": [
+   {
+    "tekst": "centrale bovensnijtand",
+    "juist": true
+   },
+   {
+    "tekst": "laterale bovensnijtand",
+    "juist": false,
+    "waarom": "Volgt de algemene regel: wortel breder V-L dan M-D."
+   },
+   {
+    "tekst": "centrale ondersnijtand",
+    "juist": false,
+    "waarom": "Ondersnijtanden hebben een afgeplatte wortel: M-D smal, V-L breed."
+   },
+   {
+    "tekst": "laterale ondersnijtand",
+    "juist": false,
+    "waarom": "Ook afgeplat: M-D smal, V-L breed."
+   }
+  ],
+  "uitleg": "Algemene regel: de wortel van fronttanden is breder V-L dan M-D. Uitzondering: de centrale bovensnijtand, met een meer ronde wortel.",
+  "bron": "Z1 › regels; H2 › 2.2 de wortel",
+  "tanden": [
+   "t11"
+  ]
+ },
+ {
+  "id": "ex-symmetrisch",
+  "soort": "regels",
+  "hoofdstuk": "MO2",
+  "stam": "Welke tand is bij vestibulair aanzicht volledig symmetrisch, met een mesiaal vlak dat even recht is als het distale?",
+  "opties": [
+   {
+    "tekst": "centrale ondersnijtand",
+    "juist": true
+   },
+   {
+    "tekst": "laterale ondersnijtand",
+    "juist": false,
+    "waarom": "Bij de LOST is het distaal vlak meer gebogen; de kroon lijkt naar distaal gekanteld."
+   },
+   {
+    "tekst": "centrale bovensnijtand",
+    "juist": false,
+    "waarom": "Mesiaal recht, distaal convex: niet symmetrisch."
+   },
+   {
+    "tekst": "laterale bovensnijtand",
+    "juist": false,
+    "waarom": "Distaal meer convex, snijrand schuin oplopend naar distaal."
+   },
+   {
+    "tekst": "onderhoektand",
+    "juist": false,
+    "waarom": "Mesiaal loopt de kroon recht in de wortel over, distaal is convexer."
+   }
+  ],
+  "uitleg": "Algemene regel: mesiaal rechter, distaal meer convex. De centrale ondersnijtand is de uitzondering: perfect symmetrisch.",
+  "bron": "Z1 › regels; H2 › 2.4",
+  "tanden": [
+   "t41"
+  ]
+ },
+ {
+  "id": "ex-hoeken-gelijk",
+  "soort": "regels",
+  "hoofdstuk": "MO2",
+  "stam": "Bij welke definitieve snijtand zijn de mesio-incisale en de disto-incisale hoek allebei recht?",
+  "opties": [
+   {
+    "tekst": "centrale ondersnijtand",
+    "juist": true
+   },
+   {
+    "tekst": "centrale bovensnijtand",
+    "juist": false,
+    "waarom": "M-I hoek bijna 90°, maar D-I hoek afgerond."
+   },
+   {
+    "tekst": "laterale bovensnijtand",
+    "juist": false,
+    "waarom": "Bij 12 zijn beide hoeken meer afgerond."
+   },
+   {
+    "tekst": "laterale ondersnijtand",
+    "juist": false,
+    "waarom": "De D-I hoek is meer afgerond dan de M-I hoek."
+   }
+  ],
+  "uitleg": "Algemene regel: M-I hoek recht, D-I hoek afgerond. Uitzondering: de centrale ondersnijtand (beide recht).",
+  "bron": "Z1 › regels; H2 › 2.4",
+  "tanden": [
+   "t41"
+  ]
+ },
+ {
+  "id": "ex-contact-gelijk",
+  "soort": "regels",
+  "hoofdstuk": "MO2",
+  "stam": "Bij welke tand liggen het mesiale en het distale contactpunt op dezelfde hoogte?",
+  "opties": [
+   {
+    "tekst": "centrale ondersnijtand",
+    "juist": true
+   },
+   {
+    "tekst": "laterale ondersnijtand",
+    "juist": false,
+    "waarom": "Het distale contact ligt meer naar apicaal."
+   },
+   {
+    "tekst": "centrale bovensnijtand",
+    "juist": false,
+    "waarom": "Mesiaal in het incisaal derde, distaal iets meer cervicaal."
+   },
+   {
+    "tekst": "eerste onderpremolaar",
+    "juist": false,
+    "waarom": "Ook een uitzondering, maar een andere: het mesiale contactpunt ligt lager dan het distale."
+   },
+   {
+    "tekst": "bovenhoektand",
+    "juist": false,
+    "waarom": "Het distale contactpunt ligt meer cervicaal, op de overgang midden-incisaal derde."
+   }
+  ],
+  "uitleg": "Algemene regel: mesiaal contactpunt hoger dan distaal. De centrale ondersnijtand heeft ze op dezelfde hoogte.",
+  "bron": "Z1 › regels; H1 › 1.5 contactpunten",
+  "tanden": [
+   "t41"
+  ]
+ },
+ {
+  "id": "ex-mesiale-arm-paar",
+  "soort": "regels",
+  "hoofdstuk": "MO4",
+  "stam": "Welke twee tanden hebben een mesiale cuspidearm die langer is dan de distale?",
+  "opties": [
+   {
+    "tekst": "eerste bovenpremolaar en bovenmelkhoektand",
+    "juist": true
+   },
+   {
+    "tekst": "eerste onderpremolaar en bovenmelkhoektand",
+    "juist": false,
+    "waarom": "De eerste onderpremolaar en de bovenmelkhoektand delen een andere uitzondering: het lagere mesiale contactpunt."
+   },
+   {
+    "tekst": "eerste bovenpremolaar en eerste onderpremolaar",
+    "juist": false,
+    "waarom": "De eerste onderpremolaar volgt de regel: top mesiaal, mesiale arm korter."
+   },
+   {
+    "tekst": "bovenhoektand en onderhoektand",
+    "juist": false,
+    "waarom": "Bij alle definitieve hoektanden is de mesiale arm korter."
+   },
+   {
+    "tekst": "tweede bovenpremolaar en ondermelkhoektand",
+    "juist": false,
+    "waarom": "Beide volgen de regel: kortere mesiale arm."
+   }
+  ],
+  "uitleg": "Algemene regel: mesiale cuspidearm korter (top iets mesiaal). Uitzonderingen: eerste bovenpremolaar en bovenmelkhoektand.",
+  "bron": "Z1 › regels; H6 › 6.5 melkhoektanden",
+  "tanden": [
+   "t14",
+   "t53"
+  ]
+ },
+ {
+  "id": "ex-contact-lager-paar",
+  "soort": "regels",
+  "hoofdstuk": "MO4",
+  "stam": "Welke twee tanden hebben een mesiaal contactpunt dat lager (meer cervicaal) ligt dan het distale?",
+  "opties": [
+   {
+    "tekst": "eerste onderpremolaar en bovenmelkhoektand",
+    "juist": true
+   },
+   {
+    "tekst": "eerste bovenpremolaar en bovenmelkhoektand",
+    "juist": false,
+    "waarom": "Dat paar deelt de langere mesiale cuspidearm, niet het lage contactpunt."
+   },
+   {
+    "tekst": "centrale ondersnijtand en eerste onderpremolaar",
+    "juist": false,
+    "waarom": "Bij de centrale ondersnijtand liggen de contactpunten even hoog, niet lager."
+   },
+   {
+    "tekst": "eerste en tweede onderpremolaar",
+    "juist": false,
+    "waarom": "De tweede onderpremolaar volgt de algemene regel."
+   },
+   {
+    "tekst": "ondermelkhoektand en eerste onderpremolaar",
+    "juist": false,
+    "waarom": "De ondermelkhoektand heeft deze uitzondering niet; het is de bovenmelkhoektand."
+   }
+  ],
+  "uitleg": "Uitzonderingen op 'mesiaal contactpunt hoger': de centrale ondersnijtand (gelijk) en de eerste onderpremolaar en bovenmelkhoektand (mesiaal lager).",
+  "bron": "Z1 › regels; H6 › 6.5 melkhoektanden",
+  "tanden": [
+   "t44",
+   "t53"
+  ]
+ },
+ {
+  "id": "ex-mmk-45",
+  "soort": "regels",
+  "hoofdstuk": "MO4",
+  "stam": "Bij welke premolaar verloopt de mesiale marginale kam schuin, onder ±45°?",
+  "opties": [
+   {
+    "tekst": "eerste onderpremolaar",
+    "juist": true
+   },
+   {
+    "tekst": "tweede onderpremolaar",
+    "juist": false,
+    "waarom": "Bij de 2de OPM is de mesiale marginale kam meer horizontaal."
+   },
+   {
+    "tekst": "eerste bovenpremolaar",
+    "juist": false,
+    "waarom": "Die heeft een mesiale marginale groeve over een horizontale marginale kam."
+   },
+   {
+    "tekst": "tweede bovenpremolaar",
+    "juist": false,
+    "waarom": "Horizontale marginale kammen, zoals de algemene regel."
+   }
+  ],
+  "uitleg": "Marginale kammen van posterieure tanden lopen horizontaal, behalve de mesiale marginale kam van de eerste onderpremolaar (±45°, parallel aan de vestibulaire driehoekige kam).",
+  "bron": "Z1 › regels; H4 › 4.5",
+  "tanden": [
+   "t44"
+  ]
+ },
+ {
+  "id": "ex-mesiale-marginale-groeve",
+  "soort": "regels",
+  "hoofdstuk": "MO4",
+  "stam": "Welke premolaar heeft bijna altijd een mesiale marginale groeve?",
+  "opties": [
+   {
+    "tekst": "eerste bovenpremolaar",
+    "juist": true
+   },
+   {
+    "tekst": "tweede bovenpremolaar",
+    "juist": false,
+    "waarom": "Bij 15 is die groeve weinig of niet aanwezig."
+   },
+   {
+    "tekst": "eerste onderpremolaar",
+    "juist": false,
+    "waarom": "Die heeft een mesiolinguale groeve tussen de mesiale marginale kam en de linguale cuspide, geen mesiale marginale groeve."
+   },
+   {
+    "tekst": "tweede onderpremolaar",
+    "juist": false,
+    "waarom": "Geen mesiale marginale groeve; bij 3 cuspides wel een groeve tussen de twee linguale cuspides."
+   }
+  ],
+  "uitleg": "De mesiale marginale groeve is een typische bijgroeve van de eerste bovenpremolaar en helpt mesiaal te bepalen.",
+  "bron": "H4 › 4.4; H1 › 1.6 groeven",
+  "tanden": [
+   "t14"
+  ]
+ },
+ {
+  "id": "ex-mesiale-concaviteit",
+  "soort": "regels",
+  "hoofdstuk": "MO4",
+  "stam": "Bij welke tand zit er cervicaal een concaviteit in het mesiale kroonvlak?",
+  "opties": [
+   {
+    "tekst": "eerste bovenpremolaar",
+    "juist": true
+   },
+   {
+    "tekst": "tweede bovenpremolaar",
+    "juist": false,
+    "waarom": "Geen concaviteit in de kroon; de indeuking in de wortel is daar distaal duidelijker."
+   },
+   {
+    "tekst": "eerste onderpremolaar",
+    "juist": false,
+    "waarom": "Die heeft een mesiolinguale indeuking van de occlusale outline, geen concaviteit cervicaal in het mesiaal vlak."
+   },
+   {
+    "tekst": "bovenhoektand",
+    "juist": false,
+    "waarom": "De bovenhoektand heeft een deuk distovestibulair (incisaal aanzicht), niet mesiaal cervicaal."
+   }
+  ],
+  "uitleg": "De eerste bovenpremolaar heeft een mesiale concaviteit in de kroon (cervicaal) en een indeuking in de wortel.",
+  "bron": "H4 › 4.4",
+  "tanden": [
+   "t14"
+  ]
+ },
+ {
+  "id": "ex-centrale-fossa-pm",
+  "soort": "regels",
+  "hoofdstuk": "MO4",
+  "stam": "Welke premolaar heeft als enige een centrale fossa?",
+  "opties": [
+   {
+    "tekst": "tweede onderpremolaar met 3 cuspides",
+    "juist": true
+   },
+   {
+    "tekst": "tweede onderpremolaar met 2 cuspides",
+    "juist": false,
+    "waarom": "Met 2 cuspides is de groeve U- of H-vormig en zijn er 2 fossae (mesiaal en distaal)."
+   },
+   {
+    "tekst": "eerste onderpremolaar",
+    "juist": false,
+    "waarom": "Geen echte centrale groeve of fossa, maar een mesiale en distale put ('slangenogen')."
+   },
+   {
+    "tekst": "eerste bovenpremolaar",
+    "juist": false,
+    "waarom": "Premolaar met 2 cuspides: 2 marginale fossae, met een lange centrale groeve."
+   },
+   {
+    "tekst": "tweede bovenpremolaar",
+    "juist": false,
+    "waarom": "2 cuspides: 2 marginale fossae en een korte centrale groeve."
+   }
+  ],
+  "uitleg": "Een premolaar met 3 cuspides heeft 3 fossae (mesiaal, centraal, distaal); dat is enkel de tweede onderpremolaar met Y-vormige groeve.",
+  "bron": "H4 › 4.5; H1 › 1.6 fossae",
+  "tanden": [
+   "t45"
+  ]
+ },
+ {
+  "id": "ex-occlusaal-44",
+  "soort": "regels",
+  "hoofdstuk": "MO4",
+  "stam": "Welke occlusale beschrijving past bij de eerste onderpremolaar?",
+  "beeld": "fig/H4_p045.jpg",
+  "opties": [
+   {
+    "tekst": "diamant met mesiolinguale indeuking, prominente transversale kam en twee putjes",
+    "juist": true
+   },
+   {
+    "tekst": "vierkant met Y-vormige groeve en centrale fossa",
+    "juist": false,
+    "waarom": "Dat is de tweede onderpremolaar met 3 cuspides."
+   },
+   {
+    "tekst": "rechthoekig en asymmetrisch met een lange centrale groeve",
+    "juist": false,
+    "waarom": "Dat is de eerste bovenpremolaar."
+   },
+   {
+    "tekst": "rechthoekig en symmetrisch met een korte centrale groeve",
+    "juist": false,
+    "waarom": "Dat is de tweede bovenpremolaar."
+   }
+  ],
+  "uitleg": "44 occlusaal: diamant (ruit), mesiolinguaal 'ingedeukt', prominente transversale kam, geen echte centrale groeve maar twee putjes ('slangenogen').",
+  "bron": "H4 › 4.5; H4 › 4.6",
+  "tanden": [
+   "t44"
+  ]
+ },
+ {
+  "id": "ex-hoek-110",
+  "soort": "regels",
+  "hoofdstuk": "MO4",
+  "stam": "Welke tand heeft een vestibulaire cuspidehoek van ±110°?",
+  "opties": [
+   {
+    "tekst": "eerste onderpremolaar",
+    "juist": true
+   },
+   {
+    "tekst": "eerste bovenpremolaar",
+    "juist": false,
+    "waarom": "105°."
+   },
+   {
+    "tekst": "tweede bovenpremolaar",
+    "juist": false,
+    "waarom": "120°."
+   },
+   {
+    "tekst": "tweede onderpremolaar",
+    "juist": false,
+    "waarom": "130°."
+   },
+   {
+    "tekst": "onderhoektand",
+    "juist": false,
+    "waarom": "120°."
+   }
+  ],
+  "uitleg": "Cuspidehoeken: BHT 105°, OHT 120°, 1ste BPM 105°, 2de BPM 120°, 1ste OPM 110°, 2de OPM 130°.",
+  "bron": "H4 › 4.5; H3 › 3.3",
+  "tanden": [
+   "t44"
+  ]
+ },
+ {
+  "id": "ex-hoek-120-paar",
+  "soort": "regels",
+  "hoofdstuk": "MO3",
+  "stam": "Welke twee tanden hebben allebei een vestibulaire cuspidehoek van ±120°?",
+  "opties": [
+   {
+    "tekst": "onderhoektand en tweede bovenpremolaar",
+    "juist": true
+   },
+   {
+    "tekst": "bovenhoektand en eerste bovenpremolaar",
+    "juist": false,
+    "waarom": "Die hebben allebei 105°."
+   },
+   {
+    "tekst": "eerste en tweede onderpremolaar",
+    "juist": false,
+    "waarom": "110° en 130°."
+   },
+   {
+    "tekst": "onderhoektand en tweede onderpremolaar",
+    "juist": false,
+    "waarom": "120° en 130°."
+   },
+   {
+    "tekst": "bovenhoektand en tweede bovenpremolaar",
+    "juist": false,
+    "waarom": "105° en 120°."
+   }
+  ],
+  "uitleg": "Boven = 105° = scherp, onder = 120° = stomp bij de hoektanden; bij de bovenpremolaren 105° (1ste) en 120° (2de); onderpremolaren 110° en 130°.",
+  "bron": "H3 › 3.3 ezelsbruggetje; H4 › 4.4",
+  "tanden": [
+   "t43",
+   "t15"
+  ]
+ },
+ {
+  "id": "ex-hoogste-46",
+  "soort": "regels",
+  "hoofdstuk": "MO5",
+  "stam": "Welke cuspide is de hoogste bij een eerste ondermolaar?",
+  "opties": [
+   {
+    "tekst": "ML",
+    "juist": true
+   },
+   {
+    "tekst": "MV",
+    "juist": false,
+    "waarom": "De vestibulaire cuspides zijn lager dan de linguale."
+   },
+   {
+    "tekst": "DL",
+    "juist": false,
+    "waarom": "De DL is de tweede hoogste."
+   },
+   {
+    "tekst": "D",
+    "juist": false,
+    "waarom": "De distale cuspide is de kleinste en kortste."
+   },
+   {
+    "tekst": "mid-V (DV)",
+    "juist": false,
+    "waarom": "Lager dan ML, DL en MV."
+   }
+  ],
+  "uitleg": "Hoogte bij 46: ML > DL > MV > mid-V > D.",
+  "bron": "H5 › 5.4; TOL_46 notities",
+  "tanden": [
+   "t46"
+  ]
+ },
+ {
+  "id": "ex-kleinste-46",
+  "soort": "regels",
+  "hoofdstuk": "MO5",
+  "stam": "Welke cuspide van de eerste ondermolaar is de kleinste en kortste?",
+  "opties": [
+   {
+    "tekst": "D",
+    "juist": true
+   },
+   {
+    "tekst": "DL",
+    "juist": false,
+    "waarom": "De DL is na de ML de hoogste."
+   },
+   {
+    "tekst": "mid-V (DV)",
+    "juist": false,
+    "waarom": "Groter dan de D: MV > DV > D."
+   },
+   {
+    "tekst": "MV",
+    "juist": false,
+    "waarom": "De grootste vestibulaire cuspide."
+   },
+   {
+    "tekst": "ML",
+    "juist": false,
+    "waarom": "De hoogste en grootste cuspide."
+   }
+  ],
+  "uitleg": "Grootte van de V-cuspides bij 46: MV > DV > D (kleinst, kortst).",
+  "bron": "H5 › 5.4",
+  "tanden": [
+   "t46"
+  ]
+ },
+ {
+  "id": "ex-grootste-16",
+  "soort": "regels",
+  "hoofdstuk": "MO5",
+  "stam": "Welke cuspide is de grootste bij de eerste bovenmolaar?",
+  "opties": [
+   {
+    "tekst": "MP",
+    "juist": true
+   },
+   {
+    "tekst": "MV",
+    "juist": false,
+    "waarom": "De MV is de tweede grootste (MP > MV > DV > DP)."
+   },
+   {
+    "tekst": "DV",
+    "juist": false,
+    "waarom": "Derde in grootte."
+   },
+   {
+    "tekst": "DP",
+    "juist": false,
+    "waarom": "De kleinste van de vier."
+   },
+   {
+    "tekst": "knobbel van Carabelli",
+    "juist": false,
+    "waarom": "De knobbel van Carabelli zit op de MP-cuspide en is wisselend in grootte; hij is geen hoofdcuspide."
+   }
+  ],
+  "uitleg": "Grootte bij 16: MP > MV > DV > DP, plus vaak de knobbel van Carabelli op de MP.",
+  "bron": "H5 › 5.5; TOL_16 notities",
+  "tanden": [
+   "t16"
+  ]
+ },
+ {
+  "id": "ex-55-vs-16",
+  "soort": "regels",
+  "hoofdstuk": "MO6",
+  "stam": "Waarin verschilt de tweede bovenmelkmolaar van de eerste definitieve bovenmolaar?",
+  "opties": [
+   {
+    "tekst": "de MV-cuspide is bijna even groot als de MP-cuspide",
+    "juist": true
+   },
+   {
+    "tekst": "hij heeft geen schuine kam",
+    "juist": false,
+    "waarom": "Hij heeft wel een schuine kam van DV naar MP, net als 16."
+   },
+   {
+    "tekst": "hij heeft nooit een knobbel van Carabelli",
+    "juist": false,
+    "waarom": "Hij heeft vaak een knobbel van Carabelli; dat werd op het proefexamen gevraagd."
+   },
+   {
+    "tekst": "hij heeft maar 2 wortels",
+    "juist": false,
+    "waarom": "Hij heeft 3 wortels (P langste, MV, DV kortste), zoals 16."
+   }
+  ],
+  "uitleg": "55 lijkt op een kleine 16 (4 cuspides, schuine kam, vaak Carabelli, 3 wortels); verschil: MV bijna even groot als MP (bij 16 is MP de grootste).",
+  "bron": "H6 › 6.5 tweede bovenmelkmolaar",
+  "tanden": [
+   "t55",
+   "t16"
+  ]
+ },
+ {
+  "id": "ex-75-breedste",
+  "soort": "regels",
+  "hoofdstuk": "MO6",
+  "stam": "Welke vestibulaire cuspide is de breedste bij de tweede ondermelkmolaar?",
+  "opties": [
+   {
+    "tekst": "de middelste vestibulaire cuspide",
+    "juist": true
+   },
+   {
+    "tekst": "de mesiovestibulaire cuspide",
+    "juist": false,
+    "waarom": "Bij 46 is de MV de grootste; bij 75 zijn MV en D ongeveer even groot en is de middelste de breedste."
+   },
+   {
+    "tekst": "de distale cuspide",
+    "juist": false,
+    "waarom": "Bij 75 is de D ongeveer even groot als de MV, niet de breedste."
+   },
+   {
+    "tekst": "de mesiolinguale cuspide",
+    "juist": false,
+    "waarom": "Dat is een linguale cuspide; bij 75 zijn de twee linguale cuspides ongeveer gelijk."
+   }
+  ],
+  "uitleg": "75/85 lijkt op 46 (5 cuspides, W-groeve), maar de middelste V-cuspide is de breedste en MV en D zijn ongeveer even groot.",
+  "bron": "H6 › 6.5 tweede ondermelkmolaar",
+  "tanden": [
+   "t85",
+   "t46"
+  ]
+ },
+ {
+  "id": "ex-dp-17",
+  "soort": "regels",
+  "hoofdstuk": "MO5",
+  "stam": "Welke cuspide is bij de tweede bovenmolaar duidelijk kleiner, variabel en soms afwezig?",
+  "opties": [
+   {
+    "tekst": "de distopalatale (DP)",
+    "juist": true
+   },
+   {
+    "tekst": "de distovestibulaire (DV)",
+    "juist": false,
+    "waarom": "Die is kleiner dan de MV, maar altijd aanwezig."
+   },
+   {
+    "tekst": "de mesiopalatale (MP)",
+    "juist": false,
+    "waarom": "De MP is de hoogste en grootste cuspide."
+   },
+   {
+    "tekst": "de mesiovestibulaire (MV)",
+    "juist": false,
+    "waarom": "Groot en altijd aanwezig."
+   },
+   {
+    "tekst": "de knobbel van Carabelli",
+    "juist": false,
+    "waarom": "Die is bij de tweede bovenmolaar niet 'soms' maar nooit aanwezig."
+   }
+  ],
+  "uitleg": "Bij 17 is de DP (DL) duidelijk kleiner en soms afwezig; dan zijn er 3 cuspides en is de outline hartvormig.",
+  "bron": "H5 › 5.5; H5 › 5.7",
+  "tanden": [
+   "t17"
+  ]
+ },
+ {
+  "id": "ex-niet-42",
+  "soort": "regels",
+  "hoofdstuk": "MO2",
+  "stam": "Wat klopt niet over de laterale ondersnijtand?",
+  "opties": [
+   {
+    "tekst": "het cingulum ligt centraal, zodat beide marginale kammen even lang zijn",
+    "juist": true
+   },
+   {
+    "tekst": "de D-I hoek is meer afgerond dan de M-I hoek",
+    "juist": false,
+    "waarom": "Klopt: zo herken je makkelijk distaal."
+   },
+   {
+    "tekst": "de snijrand buigt aan de distale zijde om naar linguaal",
+    "juist": false,
+    "waarom": "Klopt: de distolinguale twist."
+   },
+   {
+    "tekst": "het distale contactpunt ligt meer naar apicaal",
+    "juist": false,
+    "waarom": "Klopt: zoals de algemene regel."
+   }
+  ],
+  "uitleg": "Bij 42 ligt het cingulum iets naar distaal, waardoor de mesiale marginale kam langer is. Een centraal cingulum met even lange kammen is de centrale ondersnijtand.",
+  "bron": "H2 › 2.4",
+  "tanden": [
+   "t42"
+  ]
+ },
+ {
+  "id": "ex-niet-13",
+  "soort": "regels",
+  "hoofdstuk": "MO3",
+  "stam": "Wat klopt niet over de bovenhoektand?",
+  "opties": [
+   {
+    "tekst": "de mesiale krooncontour loopt bijna recht over in de wortel",
+    "juist": true
+   },
+   {
+    "tekst": "de cuspidehoek is ±105°",
+    "juist": false,
+    "waarom": "Klopt: scherper dan bij de onderhoektand (120°)."
+   },
+   {
+    "tekst": "incisaal zie je een deuk distovestibulair",
+    "juist": false,
+    "waarom": "Klopt: de vestibulaire contour is asymmetrisch."
+   },
+   {
+    "tekst": "het slijtfacet ligt linguaal",
+    "juist": false,
+    "waarom": "Klopt: bij boventanden linguaal, vaak diamantvormig op de cuspidetop."
+   },
+   {
+    "tekst": "het is de langste tand van de mond",
+    "juist": false,
+    "waarom": "Klopt: kroon + wortel samen."
+   }
+  ],
+  "uitleg": "Bij de bovenhoektand zit mesiaal een duidelijke knik tussen kroon en wortel; de rechte overgang is het sterkste herkenningsteken van de onderhoektand.",
+  "bron": "H3 › 3.3",
+  "tanden": [
+   "t13"
+  ]
+ },
+ {
+  "id": "ex-niet-45",
+  "soort": "regels",
+  "hoofdstuk": "MO4",
+  "stam": "Wat klopt niet over de tweede onderpremolaar?",
+  "opties": [
+   {
+    "tekst": "de linguale cuspide is zeer klein en niet functioneel",
+    "juist": true
+   },
+   {
+    "tekst": "hij heeft vaak 3 cuspides, met de ML groter dan de DL",
+    "juist": false,
+    "waarom": "Klopt."
+   },
+   {
+    "tekst": "de vestibulaire cuspidehoek is ±130°",
+    "juist": false,
+    "waarom": "Klopt."
+   },
+   {
+    "tekst": "het mesiale contactpunt ligt hoger dan het distale",
+    "juist": false,
+    "waarom": "Klopt: hij volgt de algemene regel."
+   }
+  ],
+  "uitleg": "Een zeer kleine, niet-functionele linguale cuspide hoort bij de eerste onderpremolaar; bij de tweede zijn de linguale cuspides groter en functioneel.",
+  "bron": "H4 › 4.5",
+  "tanden": [
+   "t45"
+  ]
+ },
+ {
+  "id": "ex-niet-47",
+  "soort": "regels",
+  "hoofdstuk": "MO5",
+  "stam": "Wat klopt niet over de tweede ondermolaar?",
+  "opties": [
+   {
+    "tekst": "hij heeft twee vestibulaire groeven",
+    "juist": true
+   },
+   {
+    "tekst": "hij heeft 4 cuspides met een kruisvormige groeve",
+    "juist": false,
+    "waarom": "Klopt."
+   },
+   {
+    "tekst": "de occlusale outline is een rechthoek",
+    "juist": false,
+    "waarom": "Klopt."
+   },
+   {
+    "tekst": "de wortels zijn meer parallel en vaak versmolten",
+    "juist": false,
+    "waarom": "Klopt."
+   },
+   {
+    "tekst": "de ML-cuspide is de hoogste",
+    "juist": false,
+    "waarom": "Klopt: ML > DL > MV > DV."
+   }
+  ],
+  "uitleg": "47 heeft één vestibulaire groeve; twee (MV en DV) is de eerste ondermolaar met 5 cuspides.",
+  "bron": "H5 › 5.4",
+  "tanden": [
+   "t47"
+  ]
+ },
+ {
+  "id": "ex-niet-16",
+  "soort": "regels",
+  "hoofdstuk": "MO5",
+  "stam": "Wat klopt niet over de eerste bovenmolaar?",
+  "opties": [
+   {
+    "tekst": "bij mesiaal aanzicht zie je de drie wortels",
+    "juist": true
+   },
+   {
+    "tekst": "de palatale wortel is de langste en banaanvormig",
+    "juist": false,
+    "waarom": "Klopt."
+   },
+   {
+    "tekst": "de schuine kam loopt van de DV- naar de MP-cuspide",
+    "juist": false,
+    "waarom": "Klopt."
+   },
+   {
+    "tekst": "in ±70% is er een knobbel van Carabelli",
+    "juist": false,
+    "waarom": "Klopt."
+   },
+   {
+    "tekst": "de occlusale outline is een parallellogram",
+    "juist": false,
+    "waarom": "Klopt."
+   }
+  ],
+  "uitleg": "Van mesiaal zie je maar 2 wortels: de MV-wortel verbergt de kortere, smallere DV-wortel.",
+  "bron": "H5 › 5.5 per aanzicht",
+  "tanden": [
+   "t16"
+  ]
+ },
+ {
+  "id": "ex-taper-16",
+  "soort": "regels",
+  "hoofdstuk": "MO5",
+  "stam": "Bij welke tand wordt de kroon nauwelijks smaller van vestibulair naar linguaal, door een grote distopalatale cuspide?",
+  "opties": [
+   {
+    "tekst": "eerste bovenmolaar",
+    "juist": true
+   },
+   {
+    "tekst": "tweede bovenmolaar",
+    "juist": false,
+    "waarom": "Die versmalt duidelijk naar palataal, door de kleine DP-cuspide."
+   },
+   {
+    "tekst": "eerste ondermolaar",
+    "juist": false,
+    "waarom": "Die heeft meer taper naar linguaal (door de 3 vestibulaire cuspides)."
+   },
+   {
+    "tekst": "tweede ondermolaar",
+    "juist": false,
+    "waarom": "Volgt de algemene regel: kroon smaller naar linguaal."
+   }
+  ],
+  "uitleg": "Algemene regel: de kroon van molaren versmalt naar linguaal. Uitzondering: eerste bovenmolaren met een grote distolinguale (DP) cuspide.",
+  "bron": "Z1 › regels; H5 › 5.2",
+  "tanden": [
+   "t16"
+  ]
+ },
+ {
+  "id": "ex-wortel-recht",
+  "soort": "regels",
+  "hoofdstuk": "MO3",
+  "stam": "Welke tand heeft vaak een rechte wortel, zonder de gebruikelijke buiging naar distaal?",
+  "opties": [
+   {
+    "tekst": "onderhoektand",
+    "juist": true
+   },
+   {
+    "tekst": "bovenhoektand",
+    "juist": false,
+    "waarom": "Bij de bovenhoektand is de distale buiging juist meer uitgesproken."
+   },
+   {
+    "tekst": "laterale bovensnijtand",
+    "juist": false,
+    "waarom": "De wortelpunt buigt naar distaal."
+   },
+   {
+    "tekst": "eerste bovenpremolaar",
+    "juist": false,
+    "waarom": "Het apicaal derde buigt iets naar distaal, zoals bij alle premolaren."
+   }
+  ],
+  "uitleg": "Wortelpunt buigt naar distaal, maar de centrale bovensnijtand en de onderhoektand hebben vaak een rechte wortel.",
+  "bron": "Z1 › regels; H3 › 3.2",
+  "tanden": [
+   "t43"
+  ]
+ },
+ {
+  "id": "ex-melkfront-wortel",
+  "soort": "regels",
+  "hoofdstuk": "MO6",
+  "stam": "In welke richting buigt de wortelpunt van melkfronttanden in het apicaal derde?",
+  "opties": [
+   {
+    "tekst": "naar vestibulair",
+    "juist": true
+   },
+   {
+    "tekst": "naar distaal",
+    "juist": false,
+    "waarom": "Dat is de algemene regel voor definitieve tanden."
+   },
+   {
+    "tekst": "naar linguaal",
+    "juist": false,
+    "waarom": "Juist niet: de kroon van de opvolger zit linguaal achter de wortelpunt, en de wortel buigt ervan weg."
+   },
+   {
+    "tekst": "naar mesiaal",
+    "juist": false,
+    "waarom": "Geen enkele tandgroep heeft die regel."
+   }
+  ],
+  "uitleg": "Melkfronttanden buigen in het apicaal derde naar vestibulair (labiaal), omdat de kroon van de definitieve opvolger palatinaal/linguaal achter de wortelpunt klaarzit.",
+  "bron": "H6 › 6.4 melkfronttanden; Z1 › regels",
+  "tanden": [
+   "t51",
+   "t53"
+  ]
+ },
+ {
+  "id": "ex-snijrand-onder",
+  "soort": "regels",
+  "hoofdstuk": "MO2",
+  "stam": "Waar ligt de snijrand van een ondersnijtand ten opzichte van de wortelas, bij proximaal aanzicht?",
+  "opties": [
+   {
+    "tekst": "iets linguaal van de as",
+    "juist": true
+   },
+   {
+    "tekst": "iets vestibulair van de as",
+    "juist": false,
+    "waarom": "Dat geldt voor bovensnijtanden."
+   },
+   {
+    "tekst": "precies op de as",
+    "juist": false,
+    "waarom": "Hij ligt niet op de as: boven vestibulair, onder linguaal."
+   },
+   {
+    "tekst": "vestibulair bij de centrale, linguaal bij de laterale",
+    "juist": false,
+    "waarom": "Dezelfde regel geldt voor beide ondersnijtanden."
+   }
+  ],
+  "uitleg": "Snijrand/cuspidetop t.o.v. de wortelas: boven vestibulair, onder linguaal. Teken dat zo in het M-kader.",
+  "bron": "H2 › 2.5; Z1 › vaste regels",
+  "tanden": [
+   "t41",
+   "t42"
+  ]
+ },
+ {
+  "id": "ex-slijtfacet-43",
+  "soort": "regels",
+  "hoofdstuk": "MO3",
+  "stam": "Waar ligt het slijtfacet van een onderhoektand?",
+  "beeld": "fig/H3_s026.jpg",
+  "opties": [
+   {
+    "tekst": "vestibulair",
+    "juist": true
+   },
+   {
+    "tekst": "linguaal",
+    "juist": false,
+    "waarom": "Linguaal is het slijtfacet van boventanden."
+   },
+   {
+    "tekst": "linguaal, diamantvormig op de cuspidetop",
+    "juist": false,
+    "waarom": "Dat beschrijft de bovenhoektand."
+   },
+   {
+    "tekst": "er ontstaat geen slijtfacet op hoektanden",
+    "juist": false,
+    "waarom": "Hoektanden slijten zoals snijtanden: boven linguaal, onder vestibulair."
+   }
+  ],
+  "uitleg": "De bovensnij- en bovenhoektanden staan vóór de ondertanden; de vestibulaire kant van de ondertand glijdt langs de linguale kant van de boventand.",
+  "bron": "H3 › 3.2 slijtage; H2 › 2.1",
+  "tanden": [
+   "t43"
+  ]
+ },
+ {
+  "id": "ex-melk-mesiaal-contact",
+  "soort": "regels",
+  "hoofdstuk": "MO6",
+  "stam": "Welke melktand heeft een mesiaal contactpunt dat meer cervicaal ligt dan het distale?",
+  "opties": [
+   {
+    "tekst": "bovenmelkhoektand",
+    "juist": true
+   },
+   {
+    "tekst": "ondermelkhoektand",
+    "juist": false,
+    "waarom": "Lijkt op de bovenmelkhoektand maar heeft deze uitzondering niet; zijn mesiale arm is ook korter."
+   },
+   {
+    "tekst": "centrale bovenmelksnijtand",
+    "juist": false,
+    "waarom": "Scherpe M-I hoek en stompe D-I hoek zoals de definitieve: geen uitzondering op de contactpunten."
+   },
+   {
+    "tekst": "eerste ondermelkmolaar",
+    "juist": false,
+    "waarom": "Die heeft een prominente mesiale marginale kam, geen lager mesiaal contact."
+   }
+  ],
+  "uitleg": "De bovenmelkhoektand heeft twee unieke uitzonderingen: mesiaal contactpunt lager én mesiale cuspidearm langer.",
+  "bron": "H6 › 6.5 melkhoektanden",
+  "tanden": [
+   "t53"
+  ]
+ },
+ {
+  "id": "ex-51-breed",
+  "soort": "regels",
+  "hoofdstuk": "MO6",
+  "stam": "Welke melksnijtand is breder M-D dan hoog?",
+  "opties": [
+   {
+    "tekst": "centrale bovenmelksnijtand",
+    "juist": true
+   },
+   {
+    "tekst": "laterale bovenmelksnijtand",
+    "juist": false,
+    "waarom": "Minder breed M-D, even hoog als 51."
+   },
+   {
+    "tekst": "centrale ondermelksnijtand",
+    "juist": false,
+    "waarom": "De kleinste en smalste melktanden zijn de ondersnijtanden."
+   },
+   {
+    "tekst": "laterale ondermelksnijtand",
+    "juist": false,
+    "waarom": "Langer C-I dan breed, zoals alle melksnijtanden behalve 51."
+   }
+  ],
+  "uitleg": "Alle melksnijtanden zijn langer C-I dan breed M-D, behalve de centrale bovenmelksnijtand (51).",
+  "bron": "H6 › 6.5 melksnijtanden",
+  "tanden": [
+   "t51"
+  ]
+ },
+ {
+  "id": "ex-liggende-8",
+  "soort": "regels",
+  "hoofdstuk": "MO6",
+  "stam": "Welke melkmolaar heeft occlusaal de vorm van een liggende 8?",
+  "opties": [
+   {
+    "tekst": "eerste ondermelkmolaar",
+    "juist": true
+   },
+   {
+    "tekst": "eerste bovenmelkmolaar",
+    "juist": false,
+    "waarom": "Die lijkt op een bovenpremolaar, met een H-vormige groeve."
+   },
+   {
+    "tekst": "tweede ondermelkmolaar",
+    "juist": false,
+    "waarom": "Die lijkt op 46: 5 cuspides en een W-groeve."
+   },
+   {
+    "tekst": "tweede bovenmelkmolaar",
+    "juist": false,
+    "waarom": "Die lijkt op 16: schuine kam en vaak Carabelli."
+   }
+  ],
+  "uitleg": "Eerste ondermelkmolaar: lijkt op niets; outline als een liggende 8, met prominente mesiale marginale kam en MV-bolling.",
+  "bron": "H6 › 6.5 eerste ondermelkmolaar; Z1 › elke tand in één zin",
+  "tanden": [
+   "t84"
+  ]
+ },
+ {
+  "id": "ex-groeve-54",
+  "soort": "regels",
+  "hoofdstuk": "MO6",
+  "stam": "Welke vorm heeft het occlusale groevepatroon van de eerste bovenmelkmolaar?",
+  "opties": [
+   {
+    "tekst": "H-vormig",
+    "juist": true
+   },
+   {
+    "tekst": "W-vormig",
+    "juist": false,
+    "waarom": "Dat is de tweede ondermelkmolaar (en 46)."
+   },
+   {
+    "tekst": "Y-vormig",
+    "juist": false,
+    "waarom": "Dat is de tweede onderpremolaar met 3 cuspides."
+   },
+   {
+    "tekst": "kruisvormig",
+    "juist": false,
+    "waarom": "Dat is de tweede ondermolaar."
+   }
+  ],
+  "uitleg": "De eerste bovenmelkmolaar lijkt op een bovenpremolaar; de groeven vormen een H.",
+  "bron": "H6 › 6.5 eerste bovenmelkmolaar",
+  "tanden": [
+   "t54"
+  ]
+ },
+ {
+  "id": "ex-twee-wortels-14",
+  "soort": "regels",
+  "hoofdstuk": "MO4",
+  "stam": "Een bovenpremolaar heeft twee wortels. Welke tand is het meestal?",
+  "opties": [
+   {
+    "tekst": "eerste bovenpremolaar",
+    "juist": true
+   },
+   {
+    "tekst": "tweede bovenpremolaar",
+    "juist": false,
+    "waarom": "Die heeft gewoonlijk één wortel."
+   },
+   {
+    "tekst": "eerste onderpremolaar",
+    "juist": false,
+    "waarom": "Een onderpremolaar heeft één wortel; bovendien is de vraag over een bovenpremolaar."
+   },
+   {
+    "tekst": "eerste bovenmelkmolaar",
+    "juist": false,
+    "waarom": "Die heeft drie wortels en is geen premolaar."
+   }
+  ],
+  "uitleg": "Twee wortels (V en P, met furcatie, P korter) → eerste bovenpremolaar; één wortel → meestal tweede bovenpremolaar. (De prof verspreekt zich daar één keer in de opname.)",
+  "bron": "H4 › 4.4",
+  "tanden": [
+   "t14"
+  ]
+ },
+ {
+  "id": "ex-mesiolinguale-indeuking",
+  "soort": "regels",
+  "hoofdstuk": "MO4",
+  "stam": "Waar zie je op deze eerste onderpremolaar de typische indeuking van de occlusale outline?",
+  "beeld": "fig/H4_p042.jpg",
+  "opties": [
+   {
+    "tekst": "mesiolinguaal",
+    "juist": true
+   },
+   {
+    "tekst": "distolinguaal",
+    "juist": false,
+    "waarom": "De indeuking ligt aan de mesiale kant, waar de mesiale marginale kam schuin (45°) afloopt."
+   },
+   {
+    "tekst": "mesiovestibulair",
+    "juist": false,
+    "waarom": "De vestibulaire contour is bol; de indeuking is linguaal."
+   },
+   {
+    "tekst": "in het midden van het vestibulair vlak",
+    "juist": false,
+    "waarom": "Dat zou een vestibulaire groeve zijn; 44 heeft een diamantvorm met een mesiolinguale indeuking."
+   }
+  ],
+  "uitleg": "44 occlusaal: diamant met mesiolinguale indeuking ('pushed in'); het M-L vlak maakt 45° met het L-vlak.",
+  "bron": "H4 › 4.5",
+  "tanden": [
+   "t44"
+  ]
+ },
+ {
+  "id": "ex-door-cos",
+  "soort": "doorbraak",
+  "hoofdstuk": "MO6",
+  "stam": "Op welke leeftijd breekt de centrale ondermelksnijtand gemiddeld door?",
+  "opties": [
+   {
+    "tekst": "6 maanden",
+    "juist": true
+   },
+   {
+    "tekst": "7 maanden",
+    "juist": false,
+    "waarom": "Dat is de laterale ondermelksnijtand."
+   },
+   {
+    "tekst": "7½ maand",
+    "juist": false,
+    "waarom": "Dat is de centrale bovenmelksnijtand."
+   },
+   {
+    "tekst": "9 maanden",
+    "juist": false,
+    "waarom": "Dat is de laterale bovenmelksnijtand."
+   },
+   {
+    "tekst": "12 maanden",
+    "juist": false,
+    "waarom": "Dat is de eerste ondermelkmolaar."
+   }
+  ],
+  "uitleg": "Melkgebit (maanden): 6 COS – 7 LOS – 7½ CBS – 9 LBS – 12 1ste OMM – 14 1ste BMM – 16 OHT – 18 BHT – 20 2de OMM – 24–30 2de BMM.",
+  "bron": "H6 › 6.2 doorbraaktijden melkgebit",
+  "tanden": [
+   "t81"
+  ]
+ },
+ {
+  "id": "ex-door-lbs",
+  "soort": "doorbraak",
+  "hoofdstuk": "MO6",
+  "stam": "Welke melksnijtand breekt als laatste door?",
+  "opties": [
+   {
+    "tekst": "laterale bovenmelksnijtand",
+    "juist": true
+   },
+   {
+    "tekst": "centrale bovenmelksnijtand",
+    "juist": false,
+    "waarom": "7½ maand, vóór de laterale bovensnijtand (9)."
+   },
+   {
+    "tekst": "laterale ondermelksnijtand",
+    "juist": false,
+    "waarom": "7 maanden."
+   },
+   {
+    "tekst": "centrale ondermelksnijtand",
+    "juist": false,
+    "waarom": "6 maanden: de eerste van allemaal."
+   }
+  ],
+  "uitleg": "Binnen elke groep komt de onderkaak eerst; de laterale bovenmelksnijtand (9 maanden) sluit de snijtanden af.",
+  "bron": "H6 › 6.2 doorbraaktijden melkgebit",
+  "tanden": [
+   "t52"
+  ]
+ },
+ {
+  "id": "ex-door-16m",
+  "soort": "doorbraak",
+  "hoofdstuk": "MO6",
+  "stam": "Welke melktand breekt gemiddeld door op ±16 maanden?",
+  "opties": [
+   {
+    "tekst": "ondermelkhoektand",
+    "juist": true
+   },
+   {
+    "tekst": "bovenmelkhoektand",
+    "juist": false,
+    "waarom": "18 maanden."
+   },
+   {
+    "tekst": "eerste bovenmelkmolaar",
+    "juist": false,
+    "waarom": "14 maanden."
+   },
+   {
+    "tekst": "tweede ondermelkmolaar",
+    "juist": false,
+    "waarom": "20 maanden."
+   },
+   {
+    "tekst": "eerste ondermelkmolaar",
+    "juist": false,
+    "waarom": "12 maanden."
+   }
+  ],
+  "uitleg": "Na de eerste melkmolaren (12/14) komen de hoektanden (onder 16, boven 18), dan de tweede melkmolaren (20, 24–30).",
+  "bron": "H6 › 6.2 doorbraaktijden melkgebit",
+  "tanden": [
+   "t83"
+  ]
+ },
+ {
+  "id": "ex-door-laatste-melk",
+  "soort": "doorbraak",
+  "hoofdstuk": "MO6",
+  "stam": "Welke melktand breekt als laatste door?",
+  "opties": [
+   {
+    "tekst": "tweede bovenmelkmolaar",
+    "juist": true
+   },
+   {
+    "tekst": "tweede ondermelkmolaar",
+    "juist": false,
+    "waarom": "20 maanden; onder vóór boven."
+   },
+   {
+    "tekst": "bovenmelkhoektand",
+    "juist": false,
+    "waarom": "18 maanden."
+   },
+   {
+    "tekst": "eerste bovenmelkmolaar",
+    "juist": false,
+    "waarom": "14 maanden."
+   }
+  ],
+  "uitleg": "De tweede bovenmelkmolaar breekt door op 24–30 maanden; daarna is het melkgebit volledig.",
+  "bron": "H6 › 6.2 doorbraaktijden melkgebit",
+  "tanden": [
+   "t55"
+  ]
+ },
+ {
+  "id": "ex-door-volgorde-melk",
+  "soort": "doorbraak",
+  "hoofdstuk": "MO6",
+  "stam": "Wat is de volgorde van doorbraak per groep in het melkgebit?",
+  "opties": [
+   {
+    "tekst": "snijtanden – eerste melkmolaren – hoektanden – tweede melkmolaren",
+    "juist": true
+   },
+   {
+    "tekst": "snijtanden – hoektanden – eerste melkmolaren – tweede melkmolaren",
+    "juist": false,
+    "waarom": "De hoektand slaat een beurt over: hij komt pas na de eerste melkmolaar."
+   },
+   {
+    "tekst": "eerste melkmolaren – snijtanden – hoektanden – tweede melkmolaren",
+    "juist": false,
+    "waarom": "De snijtanden komen eerst (vanaf 6 maanden)."
+   },
+   {
+    "tekst": "snijtanden – eerste melkmolaren – tweede melkmolaren – hoektanden",
+    "juist": false,
+    "waarom": "De hoektanden (16–18 m) komen vóór de tweede melkmolaren (20–30 m)."
+   }
+  ],
+  "uitleg": "Ezelsbruggetje S – M – H – M: Snijtanden, eerste Melkmolaren, Hoektanden, tweede Melkmolaren. Onder vóór boven.",
+  "bron": "H6 › 6.2 ezelsbruggetje"
+ },
+ {
+  "id": "ex-door-bht",
+  "soort": "doorbraak",
+  "hoofdstuk": "MO6",
+  "stam": "Wanneer breekt de definitieve bovenhoektand gemiddeld door?",
+  "opties": [
+   {
+    "tekst": "11–12 jaar",
+    "juist": true
+   },
+   {
+    "tekst": "9–10 jaar",
+    "juist": false,
+    "waarom": "Dat is de onderhoektand."
+   },
+   {
+    "tekst": "10–11 jaar",
+    "juist": false,
+    "waarom": "Dat is de eerste bovenpremolaar."
+   },
+   {
+    "tekst": "12–13 jaar",
+    "juist": false,
+    "waarom": "Dat is de tweede molaar."
+   },
+   {
+    "tekst": "8–9 jaar",
+    "juist": false,
+    "waarom": "Dat is de laterale bovensnijtand."
+   }
+  ],
+  "uitleg": "De bovenhoektand breekt pas na de premolaren door (11–12 jaar); de onderhoektand ervóór (9–10 jaar).",
+  "bron": "H6 › 6.2 doorbraaktijden definitief gebit",
+  "tanden": [
+   "t13"
+  ]
+ },
+ {
+  "id": "ex-door-m2",
+  "soort": "doorbraak",
+  "hoofdstuk": "MO6",
+  "stam": "Wanneer breekt de tweede definitieve molaar gemiddeld door?",
+  "opties": [
+   {
+    "tekst": "12–13 jaar",
+    "juist": true
+   },
+   {
+    "tekst": "6–7 jaar",
+    "juist": false,
+    "waarom": "Dat is de eerste molaar."
+   },
+   {
+    "tekst": "10–12 jaar",
+    "juist": false,
+    "waarom": "Dat zijn de premolaren."
+   },
+   {
+    "tekst": "17–22 jaar",
+    "juist": false,
+    "waarom": "Dat is de derde molaar."
+   }
+  ],
+  "uitleg": "'6-jaarsmolaar en 12-jaarsmolaar': alles wat wisselt, wisselt ertussen.",
+  "bron": "H6 › 6.2 ezelsbruggetje",
+  "tanden": [
+   "t17",
+   "t47"
+  ]
+ },
+ {
+  "id": "ex-door-eerste-def",
+  "soort": "doorbraak",
+  "hoofdstuk": "MO6",
+  "stam": "Welke definitieve tanden breken als eerste door?",
+  "opties": [
+   {
+    "tekst": "de eerste molaren, vrijwel samen met de centrale ondersnijtanden",
+    "juist": true
+   },
+   {
+    "tekst": "de centrale bovensnijtanden",
+    "juist": false,
+    "waarom": "Die komen pas op 7–8 jaar, een jaar later dan onder."
+   },
+   {
+    "tekst": "de eerste premolaren",
+    "juist": false,
+    "waarom": "10–12 jaar."
+   },
+   {
+    "tekst": "de laterale ondersnijtanden",
+    "juist": false,
+    "waarom": "7–8 jaar, na de centrale ondersnijtanden."
+   }
+  ],
+  "uitleg": "Rond 6 jaar: de eerste molaren (6–7) en de centrale ondersnijtanden (6–7).",
+  "bron": "H6 › 6.2 doorbraaktijden definitief gebit",
+  "tanden": [
+   "t16",
+   "t46",
+   "t41"
+  ]
+ },
+ {
+  "id": "ex-door-voorganger-m1",
+  "soort": "doorbraak",
+  "hoofdstuk": "MO6",
+  "stam": "Welke melktand is de voorganger van de eerste definitieve bovenmolaar?",
+  "opties": [
+   {
+    "tekst": "geen: molaren breken door distaal van de tweede melkmolaar",
+    "juist": true
+   },
+   {
+    "tekst": "de tweede bovenmelkmolaar",
+    "juist": false,
+    "waarom": "Die wordt opgevolgd door de tweede bovenpremolaar."
+   },
+   {
+    "tekst": "de eerste bovenmelkmolaar",
+    "juist": false,
+    "waarom": "Die wordt opgevolgd door de eerste bovenpremolaar."
+   },
+   {
+    "tekst": "de bovenmelkhoektand",
+    "juist": false,
+    "waarom": "Die wordt opgevolgd door de bovenhoektand."
+   }
+  ],
+  "uitleg": "De drie definitieve molaren hebben geen voorganger; ze breken door achter de tweede melkmolaar.",
+  "bron": "H6 › 6.1",
+  "tanden": [
+   "t16"
+  ]
+ },
+ {
+  "id": "ex-door-onder-85",
+  "soort": "doorbraak",
+  "hoofdstuk": "MO6",
+  "stam": "Welke definitieve tand zit klaar onder 85?",
+  "opties": [
+   {
+    "tekst": "45",
+    "juist": true
+   },
+   {
+    "tekst": "46",
+    "juist": false,
+    "waarom": "46 breekt door distaal van 85 en heeft geen voorganger."
+   },
+   {
+    "tekst": "44",
+    "juist": false,
+    "waarom": "44 zit onder 84."
+   },
+   {
+    "tekst": "35",
+    "juist": false,
+    "waarom": "35 zit onder 75 (linkerkant)."
+   },
+   {
+    "tekst": "15",
+    "juist": false,
+    "waarom": "15 is de bovenkaak (onder 55)."
+   }
+  ],
+  "uitleg": "85 = rechter tweede ondermelkmolaar (kwadrant 8 → 4). Een tweede melkmolaar wordt opgevolgd door de tweede premolaar: 45.",
+  "bron": "H1 › 1.2; H6 › 6.1",
+  "tanden": [
+   "t85",
+   "t45"
+  ]
+ },
+ {
+  "id": "ex-door-onder-63",
+  "soort": "doorbraak",
+  "hoofdstuk": "MO6",
+  "stam": "Welke definitieve tand vervangt 63?",
+  "opties": [
+   {
+    "tekst": "23",
+    "juist": true
+   },
+   {
+    "tekst": "13",
+    "juist": false,
+    "waarom": "13 vervangt 53 (rechterkant)."
+   },
+   {
+    "tekst": "33",
+    "juist": false,
+    "waarom": "33 vervangt 73 (onderkaak)."
+   },
+   {
+    "tekst": "24",
+    "juist": false,
+    "waarom": "24 vervangt 64, de eerste melkmolaar."
+   },
+   {
+    "tekst": "22",
+    "juist": false,
+    "waarom": "22 vervangt 62."
+   }
+  ],
+  "uitleg": "63 = linker bovenmelkhoektand (kwadrant 6 → 2); zelfde tweede cijfer: 23.",
+  "bron": "H1 › 1.2",
+  "tanden": [
+   "t53",
+   "t13"
+  ]
+ },
+ {
+  "id": "ex-door-onder-54",
+  "soort": "doorbraak",
+  "hoofdstuk": "MO6",
+  "stam": "Welke definitieve tand zit klaar onder 54?",
+  "opties": [
+   {
+    "tekst": "14",
+    "juist": true
+   },
+   {
+    "tekst": "16",
+    "juist": false,
+    "waarom": "16 breekt door achter de tweede melkmolaar en heeft geen voorganger."
+   },
+   {
+    "tekst": "24",
+    "juist": false,
+    "waarom": "24 zit onder 64 (linkerkant)."
+   },
+   {
+    "tekst": "44",
+    "juist": false,
+    "waarom": "44 zit onder 84 (onderkaak)."
+   },
+   {
+    "tekst": "15",
+    "juist": false,
+    "waarom": "15 zit onder 55, de tweede melkmolaar."
+   }
+  ],
+  "uitleg": "Een eerste melkmolaar (x4) wordt opgevolgd door de eerste premolaar (x4): onder 54 zit 14.",
+  "bron": "H1 › 1.2 let op",
+  "tanden": [
+   "t54",
+   "t14"
+  ]
+ },
+ {
+  "id": "ex-door-premolaren-vervangen",
+  "soort": "doorbraak",
+  "hoofdstuk": "MO6",
+  "stam": "Welke melktanden worden door de premolaren vervangen?",
+  "opties": [
+   {
+    "tekst": "de melkmolaren",
+    "juist": true
+   },
+   {
+    "tekst": "de melkhoektanden",
+    "juist": false,
+    "waarom": "Die worden door de definitieve hoektanden vervangen."
+   },
+   {
+    "tekst": "de melkmolaren en de melkhoektanden",
+    "juist": false,
+    "waarom": "Alleen de melkmolaren; de hoektanden vervangen de melkhoektanden."
+   },
+   {
+    "tekst": "geen: premolaren hebben geen voorganger",
+    "juist": false,
+    "waarom": "Dat geldt voor de molaren, niet voor de premolaren."
+   }
+  ],
+  "uitleg": "Het melkgebit heeft geen premolaren; de premolaren komen op de plaats van de melkmolaren.",
+  "bron": "H1 › 1.1; H6 › 6.1"
+ },
+ {
+  "id": "ex-door-wisselgebit",
+  "soort": "doorbraak",
+  "hoofdstuk": "MO6",
+  "stam": "Tussen welke leeftijden spreekt men van het wisselgebit?",
+  "opties": [
+   {
+    "tekst": "6–12 jaar",
+    "juist": true
+   },
+   {
+    "tekst": "2–6 jaar",
+    "juist": false,
+    "waarom": "Dan zijn alle 20 melktanden aanwezig, nog geen definitieve."
+   },
+   {
+    "tekst": "6 maanden – 2 jaar",
+    "juist": false,
+    "waarom": "Dan breken de melktanden door."
+   },
+   {
+    "tekst": "12–15 jaar",
+    "juist": false,
+    "waarom": "Vanaf ±12 jaar staan er enkel definitieve tanden (volledig in occlusie rond 15 jaar)."
+   }
+  ],
+  "uitleg": "Vanaf 6 jaar (eerste molaar) staan melk- en definitieve tanden samen in de mond tot ±12 jaar.",
+  "bron": "H6 › 6.2 het grote schema"
+ },
+ {
+  "id": "ex-door-aantal-13m",
+  "soort": "doorbraak",
+  "hoofdstuk": "MO6",
+  "stam": "Hoeveel tanden staan er gemiddeld in de mond van een kind van 13 maanden?",
+  "opties": [
+   {
+    "tekst": "10",
+    "juist": true
+   },
+   {
+    "tekst": "4",
+    "juist": false,
+    "waarom": "Op 7 maanden zijn er 4 (centrale en laterale ondersnijtanden)."
+   },
+   {
+    "tekst": "8",
+    "juist": false,
+    "waarom": "Op 9–11 maanden: alle 8 melksnijtanden; op 12 maanden komen de eerste ondermelkmolaren erbij."
+   },
+   {
+    "tekst": "12",
+    "juist": false,
+    "waarom": "Pas op 14 maanden komen de eerste bovenmelkmolaren erbij."
+   },
+   {
+    "tekst": "20",
+    "juist": false,
+    "waarom": "Alle melktanden staan er pas na 24–30 maanden."
+   }
+  ],
+  "uitleg": "8 melksnijtanden (6–9 m) + 2 eerste ondermelkmolaren (12 m) = 10; de eerste bovenmelkmolaren volgen op 14 maanden.",
+  "bron": "H6 › 6.2 doorbraaktijden melkgebit"
+ },
+ {
+  "id": "ex-door-aantal-13j",
+  "soort": "doorbraak",
+  "hoofdstuk": "MO6",
+  "stam": "Hoeveel tanden staan er gemiddeld in de mond van een 13-jarige?",
+  "opties": [
+   {
+    "tekst": "28",
+    "juist": true
+   },
+   {
+    "tekst": "24",
+    "juist": false,
+    "waarom": "Dan ontbreken de tweede molaren, die op 12–13 jaar doorbreken."
+   },
+   {
+    "tekst": "32",
+    "juist": false,
+    "waarom": "De derde molaren komen pas op 17–22 jaar."
+   },
+   {
+    "tekst": "20",
+    "juist": false,
+    "waarom": "20 is het melkgebit."
+   }
+  ],
+  "uitleg": "Op 13 jaar zijn alle definitieve tanden behalve de wijsheidstanden er: 32 − 4 = 28.",
+  "bron": "H6 › 6.2 doorbraaktijden definitief gebit"
+ },
+ {
+  "id": "ex-door-aantal-def-6",
+  "soort": "doorbraak",
+  "hoofdstuk": "MO6",
+  "stam": "Hoeveel definitieve tanden heeft een kind van 6½ jaar gemiddeld in de mond?",
+  "opties": [
+   {
+    "tekst": "6",
+    "juist": true
+   },
+   {
+    "tekst": "4",
+    "juist": false,
+    "waarom": "Naast de 4 eerste molaren zijn ook de 2 centrale ondersnijtanden (6–7 jaar) er."
+   },
+   {
+    "tekst": "8",
+    "juist": false,
+    "waarom": "De laterale ondersnijtanden komen pas op 7–8 jaar."
+   },
+   {
+    "tekst": "10",
+    "juist": false,
+    "waarom": "De centrale bovensnijtanden (7–8) en laterale ondersnijtanden (7–8) zijn er nog niet."
+   },
+   {
+    "tekst": "0",
+    "juist": false,
+    "waarom": "Vanaf 6 jaar breken de eerste molaren door."
+   }
+  ],
+  "uitleg": "Op 6–7 jaar: 4 eerste molaren + 2 centrale ondersnijtanden = 6 definitieve tanden.",
+  "bron": "H6 › 6.2 doorbraaktijden definitief gebit"
+ },
+ {
+  "id": "ex-door-alleen-melk",
+  "soort": "doorbraak",
+  "hoofdstuk": "MO6",
+  "stam": "Een kind heeft alle 20 melktanden en nog geen enkele definitieve tand. Hoe oud is het?",
+  "opties": [
+   {
+    "tekst": "tussen 2 en 6 jaar (bv. ±4–5 jaar)",
+    "juist": true
+   },
+   {
+    "tekst": "tussen 6 maanden en 2 jaar",
+    "juist": false,
+    "waarom": "Dan zijn nog niet alle melktanden doorgebroken (de tweede bovenmelkmolaar komt op 24–30 m)."
+   },
+   {
+    "tekst": "tussen 6 en 8 jaar",
+    "juist": false,
+    "waarom": "Vanaf 6 jaar breekt de eerste molaar door achter de tweede melkmolaar."
+   },
+   {
+    "tekst": "tussen 8 en 10 jaar",
+    "juist": false,
+    "waarom": "Dan zijn de snijtanden al gewisseld."
+   }
+  ],
+  "uitleg": "2–6 jaar: volledig melkgebit; zodra de eerste definitieve molaar er is: minstens 6–7 jaar.",
+  "bron": "H6 › 6.3"
+ },
+ {
+  "id": "ex-door-leeftijd-89",
+  "soort": "doorbraak",
+  "hoofdstuk": "MO6",
+  "stam": "Boven en onder staan definitieve centrale en laterale snijtanden, melkhoektanden, eerste en tweede melkmolaren en de eerste definitieve molaren. Vermoedelijke leeftijd?",
+  "beeld": "fig/H6_p023.jpg",
+  "opties": [
+   {
+    "tekst": "8–9 jaar",
+    "juist": true
+   },
+   {
+    "tekst": "6–7 jaar",
+    "juist": false,
+    "waarom": "Op 6–7 jaar zijn de bovensnijtanden nog melktanden."
+   },
+   {
+    "tekst": "9–10 jaar",
+    "juist": false,
+    "waarom": "Op 9–10 jaar is de onderhoektand al gewisseld."
+   },
+   {
+    "tekst": "10–11 jaar",
+    "juist": false,
+    "waarom": "Dan zouden ook de onderhoektand en de eerste premolaren er staan."
+   }
+  ],
+  "uitleg": "Laatst doorgebroken: de laterale bovensnijtand (8–9) → ondergrens; eerste die ontbreekt: de onderhoektand (9–10) → bovengrens.",
+  "bron": "H6 › 6.3 voorbeeld uit de les"
+ },
+ {
+  "id": "ex-door-leeftijd-67",
+  "soort": "doorbraak",
+  "hoofdstuk": "MO6",
+  "stam": "Naast melktanden staan de vier eerste definitieve molaren en de definitieve centrale ondersnijtanden in de mond; de bovensnijtanden zijn nog melktanden. Vermoedelijke leeftijd?",
+  "opties": [
+   {
+    "tekst": "6–7 jaar",
+    "juist": true
+   },
+   {
+    "tekst": "4–5 jaar",
+    "juist": false,
+    "waarom": "Dan staat er nog geen enkele definitieve tand."
+   },
+   {
+    "tekst": "8–9 jaar",
+    "juist": false,
+    "waarom": "Op 8–9 jaar zijn ook de bovensnijtanden en laterale ondersnijtanden gewisseld."
+   },
+   {
+    "tekst": "9–10 jaar",
+    "juist": false,
+    "waarom": "Dan is ook de onderhoektand al doorgebroken."
+   }
+  ],
+  "uitleg": "Eerste molaren en centrale ondersnijtanden (6–7) → ondergrens; centrale bovensnijtanden (7–8) ontbreken nog → bovengrens.",
+  "bron": "H6 › 6.3; H6 › 6.2"
+ },
+ {
+  "id": "ex-door-leeftijd-1213",
+  "soort": "doorbraak",
+  "hoofdstuk": "MO6",
+  "stam": "Alle definitieve tanden behalve de derde molaren staan in de mond; de tweede molaren zijn net doorgebroken. Vermoedelijke leeftijd?",
+  "opties": [
+   {
+    "tekst": "12–13 jaar",
+    "juist": true
+   },
+   {
+    "tekst": "10–11 jaar",
+    "juist": false,
+    "waarom": "Op 10–11 jaar zijn de bovenhoektanden en tweede molaren er nog niet."
+   },
+   {
+    "tekst": "15–17 jaar",
+    "juist": false,
+    "waarom": "Rond 15 jaar zijn alle definitieve tanden in occlusie; 'net doorgebroken' tweede molaren wijzen op 12–13 jaar."
+   },
+   {
+    "tekst": "17–22 jaar",
+    "juist": false,
+    "waarom": "Dan breken de derde molaren door."
+   }
+  ],
+  "uitleg": "Tweede molaren 12–13 jaar; derde molaren 17–22 jaar.",
+  "bron": "H6 › 6.2 doorbraaktijden definitief gebit"
+ },
+ {
+  "id": "ex-door-kroon-def",
+  "soort": "doorbraak",
+  "hoofdstuk": "MO6",
+  "stam": "Wanneer is de kroon van een definitieve tand gemiddeld volledig gevormd?",
+  "opties": [
+   {
+    "tekst": "±3 (tot 4) jaar vóór de doorbraak",
+    "juist": true
+   },
+   {
+    "tekst": "op het moment van de doorbraak",
+    "juist": false,
+    "waarom": "De kroon is al jaren klaar; tijdens de doorbraak vormt de wortel nog."
+   },
+   {
+    "tekst": "±3 jaar na de doorbraak",
+    "juist": false,
+    "waarom": "Dat is de wortel die ±3 jaar na de doorbraak klaar is."
+   },
+   {
+    "tekst": "±10 maanden na het begin van de kroonvorming",
+    "juist": false,
+    "waarom": "Dat geldt voor de melktanden."
+   }
+  ],
+  "uitleg": "Definitieve tanden: kroon klaar ±3–4 jaar vóór de doorbraak, wortel klaar ±3 jaar erna.",
+  "bron": "H6 › 6.2 kroon- en wortelvorming"
+ },
+ {
+  "id": "ex-door-wortel-melk",
+  "soort": "doorbraak",
+  "hoofdstuk": "MO6",
+  "stam": "Wanneer is de wortel van een melktand volledig gevormd?",
+  "opties": [
+   {
+    "tekst": "1½ tot 3 jaar na de doorbraak",
+    "juist": true
+   },
+   {
+    "tekst": "vóór de doorbraak",
+    "juist": false,
+    "waarom": "De wortel vormt tijdens de doorbraak en is pas later klaar."
+   },
+   {
+    "tekst": "±3–4 jaar vóór de doorbraak",
+    "juist": false,
+    "waarom": "Dat is de kroon van een definitieve tand."
+   },
+   {
+    "tekst": "pas op 6 jaar, bij het begin van het wisselgebit",
+    "juist": false,
+    "waarom": "Rond 6–12 jaar resorberen de melkwortels juist."
+   }
+  ],
+  "uitleg": "Melktanden: kroonvorming vanaf de 6de maand in utero, ±10 maanden later klaar; wortel klaar 1½–3 jaar na de doorbraak.",
+  "bron": "H6 › 6.2 kroon- en wortelvorming"
+ },
+ {
+  "id": "ex-door-crowding",
+  "soort": "doorbraak",
+  "hoofdstuk": "MO6",
+  "stam": "Wat is het belangrijkste gevolg als melkmolaren te vroeg getrokken worden?",
+  "beeld": "fig/H6_p013.jpg",
+  "opties": [
+   {
+    "tekst": "de buurtanden schuiven in de lege ruimte, waardoor er te weinig plaats is voor de opvolger",
+    "juist": true
+   },
+   {
+    "tekst": "de premolaar breekt sneller door",
+    "juist": false,
+    "waarom": "De opvolger komt niet sneller; hij krijgt te weinig plaats."
+   },
+   {
+    "tekst": "de eerste definitieve molaar breekt niet door",
+    "juist": false,
+    "waarom": "Die breekt door achter de tweede melkmolaar en heeft geen voorganger nodig."
+   },
+   {
+    "tekst": "er is geen gevolg: melkmolaren worden toch vervangen",
+    "juist": false,
+    "waarom": "Het melkgebit houdt juist de ruimte vrij voor de opvolgers."
+   }
+  ],
+  "uitleg": "Een functie van het melkgebit is ruimte behouden; bij vroeg verlies kan de tweede premolaar niet doorbreken of breekt de hoektand buiten de boog door (crowding).",
+  "bron": "H6 › 6.1 functies van het melkgebit"
+ },
+ {
+  "id": "ex-th-kwadrant-36",
+  "soort": "theorie",
+  "hoofdstuk": "MO1",
+  "stam": "In welk kwadrant (van de patiënt) staat tand 36?",
+  "opties": [
+   {
+    "tekst": "linksonder",
+    "juist": true
+   },
+   {
+    "tekst": "rechtsonder",
+    "juist": false,
+    "waarom": "Rechtsonder is kwadrant 4 (41–48)."
+   },
+   {
+    "tekst": "linksboven",
+    "juist": false,
+    "waarom": "Linksboven is kwadrant 2 (21–28)."
+   },
+   {
+    "tekst": "rechtsboven",
+    "juist": false,
+    "waarom": "Rechtsboven is kwadrant 1 (11–18)."
+   }
+  ],
+  "uitleg": "FDI: 1 rechtsboven, 2 linksboven, 3 linksonder, 4 rechtsonder (van de patiënt). 36 = linker eerste ondermolaar.",
+  "bron": "H1 › 1.2",
+  "tanden": [
+   "t46"
+  ]
+ },
+ {
+  "id": "ex-th-fdi-75",
+  "soort": "theorie",
+  "hoofdstuk": "MO1",
+  "stam": "Welk FDI-nummer heeft de linker tweede ondermelkmolaar?",
+  "opties": [
+   {
+    "tekst": "75",
+    "juist": true
+   },
+   {
+    "tekst": "85",
+    "juist": false,
+    "waarom": "85 is de rechterkant (kwadrant 8 = rechtsonder melk)."
+   },
+   {
+    "tekst": "65",
+    "juist": false,
+    "waarom": "65 is de linker tweede bovenmelkmolaar."
+   },
+   {
+    "tekst": "35",
+    "juist": false,
+    "waarom": "35 is de definitieve tweede premolaar linksonder."
+   },
+   {
+    "tekst": "74",
+    "juist": false,
+    "waarom": "74 is de linker eerste ondermelkmolaar."
+   }
+  ],
+  "uitleg": "Melktanden: definitief kwadrantcijfer + 4 (linksonder 3 → 7); tweede melkmolaar = 5.",
+  "bron": "H1 › 1.2 ezelsbruggetje",
+  "tanden": [
+   "t85"
+  ]
+ },
+ {
+  "id": "ex-th-fdi-22",
+  "soort": "theorie",
+  "hoofdstuk": "MO1",
+  "stam": "Welke tand is 22?",
+  "opties": [
+   {
+    "tekst": "linker laterale bovensnijtand",
+    "juist": true
+   },
+   {
+    "tekst": "rechter laterale bovensnijtand",
+    "juist": false,
+    "waarom": "Dat is 12."
+   },
+   {
+    "tekst": "linker laterale ondersnijtand",
+    "juist": false,
+    "waarom": "Dat is 32."
+   },
+   {
+    "tekst": "linker laterale bovenmelksnijtand",
+    "juist": false,
+    "waarom": "Dat is 62."
+   }
+  ],
+  "uitleg": "Eerste cijfer = kwadrant (2 = linksboven), tweede = plaats vanaf de middellijn (2 = laterale snijtand).",
+  "bron": "H1 › 1.2",
+  "tanden": [
+   "t12"
+  ]
+ },
+ {
+  "id": "ex-th-premolaren-melk",
+  "soort": "theorie",
+  "hoofdstuk": "MO1",
+  "stam": "Hoeveel premolaren telt het melkgebit?",
+  "opties": [
+   {
+    "tekst": "0",
+    "juist": true
+   },
+   {
+    "tekst": "4",
+    "juist": false,
+    "waarom": "Het melkgebit heeft geen premolaren; per kwadrant zijn er 2 melkmolaren."
+   },
+   {
+    "tekst": "8",
+    "juist": false,
+    "waarom": "8 premolaren heeft het definitief gebit."
+   },
+   {
+    "tekst": "12",
+    "juist": false,
+    "waarom": "12 is het aantal definitieve molaren."
+   }
+  ],
+  "uitleg": "Melkgebit: 8 snijtanden, 4 hoektanden, 0 premolaren, 8 melkmolaren = 20.",
+  "bron": "H1 › 1.1"
+ },
+ {
+  "id": "ex-th-klinische-kroon",
+  "soort": "theorie",
+  "hoofdstuk": "MO1",
+  "stam": "Een oudere patiënt heeft tandvleesterugtrekking. Wat geldt voor de kroon?",
+  "opties": [
+   {
+    "tekst": "de klinische kroon is groter dan de anatomische kroon",
+    "juist": true
+   },
+   {
+    "tekst": "de klinische kroon is kleiner dan de anatomische kroon",
+    "juist": false,
+    "waarom": "Dat is bij een jonge patiënt, waar het tandvlees nog een stuk glazuur bedekt."
+   },
+   {
+    "tekst": "klinische en anatomische kroon zijn altijd gelijk",
+    "juist": false,
+    "waarom": "De klinische kroon hangt af van de tandvleesrand, de anatomische niet."
+   },
+   {
+    "tekst": "de anatomische kroon wordt groter",
+    "juist": false,
+    "waarom": "De anatomische kroon (bedekt met glazuur) verandert niet; er ligt een stuk wortel bloot."
+   }
+  ],
+  "uitleg": "Anatomische kroon = deel met glazuur tot de glazuur-cementgrens; klinische kroon = zichtbaar deel tot de tandvleesrand.",
+  "bron": "H1 › 1.3 anatomische versus klinische kroon"
+ },
+ {
+  "id": "ex-th-cej",
+  "soort": "theorie",
+  "hoofdstuk": "MO1",
+  "stam": "Hoe heet de overgang tussen anatomische kroon en anatomische wortel?",
+  "opties": [
+   {
+    "tekst": "glazuur-cementgrens (cervixlijn)",
+    "juist": true
+   },
+   {
+    "tekst": "glazuur-dentinegrens",
+    "juist": false,
+    "waarom": "Dat is de grens binnenin de kroon tussen glazuur en dentine."
+   },
+   {
+    "tekst": "cement-dentinegrens",
+    "juist": false,
+    "waarom": "Dat is de grens binnenin de wortel."
+   },
+   {
+    "tekst": "furcatie",
+    "juist": false,
+    "waarom": "De furcatie is de plaats waar een wortel splitst."
+   }
+  ],
+  "uitleg": "De glazuur-cementgrens heet ook cervixlijn of cervicale lijn (CEJ).",
+  "bron": "H1 › 1.3"
+ },
+ {
+  "id": "ex-th-mesiaal",
+  "soort": "theorie",
+  "hoofdstuk": "MO1",
+  "stam": "Wat betekent 'mesiaal'?",
+  "opties": [
+   {
+    "tekst": "het vlak het dichtst bij de middellijn, gemeten langs de tandenboog",
+    "juist": true
+   },
+   {
+    "tekst": "het vlak dat naar voren in de mond wijst",
+    "juist": false,
+    "waarom": "Mesiaal volgt de boog: bij de centrale snijtanden raken de mesiale vlakken elkaar op de middellijn, ze wijzen niet naar voren."
+   },
+   {
+    "tekst": "het vlak naar de tong toe",
+    "juist": false,
+    "waarom": "Dat is linguaal (of palataal)."
+   },
+   {
+    "tekst": "het vlak naar de wang of lip toe",
+    "juist": false,
+    "waarom": "Dat is vestibulair."
+   }
+  ],
+  "uitleg": "Mesiaal en distaal volgen de boog, niet 'voor' en 'achter'.",
+  "bron": "H1 › 1.4"
+ },
+ {
+  "id": "ex-th-embrasure-papil",
+  "soort": "theorie",
+  "hoofdstuk": "MO1",
+  "stam": "Welke embrasure is normaal gevuld met gingiva (de interdentale papil)?",
+  "opties": [
+   {
+    "tekst": "de cervicale embrasure (interproximale ruimte)",
+    "juist": true
+   },
+   {
+    "tekst": "de vestibulaire embrasure",
+    "juist": false,
+    "waarom": "Die is open naar de lip/wang."
+   },
+   {
+    "tekst": "de linguale embrasure",
+    "juist": false,
+    "waarom": "Die is groter dan de vestibulaire, maar niet gevuld met de papil."
+   },
+   {
+    "tekst": "de incisale/occlusale embrasure",
+    "juist": false,
+    "waarom": "Die ligt boven het contactpunt en is vaak vrij smal."
+   }
+  ],
+  "uitleg": "Rond elk contactpunt liggen vier embrasures; de cervicale (cervicaal van het contactpunt) is gevuld met de papil.",
+  "bron": "H1 › 1.5 embrasures"
+ },
+ {
+  "id": "ex-th-linguale-embrasure",
+  "soort": "theorie",
+  "hoofdstuk": "MO1",
+  "stam": "Waarom is de linguale embrasure groter dan de vestibulaire?",
+  "opties": [
+   {
+    "tekst": "omdat de tanden naar linguaal versmallen",
+    "juist": true
+   },
+   {
+    "tekst": "omdat het contactpunt linguaal van het V-L midden ligt",
+    "juist": false,
+    "waarom": "Het contactpunt ligt juist vestibulair van het midden (overgang midden-vestibulair derde)."
+   },
+   {
+    "tekst": "omdat de papil de linguale ruimte niet vult",
+    "juist": false,
+    "waarom": "De papil vult de cervicale embrasure; dat verklaart de grootte van de linguale niet."
+   },
+   {
+    "tekst": "omdat de maximale contour linguaal in het cervicaal derde ligt",
+    "juist": false,
+    "waarom": "Dat gaat over het proximaal profiel, niet over de vorm van de embrasure."
+   }
+  ],
+  "uitleg": "Linguale embrasure groter dan de vestibulaire, omdat de tanden naar linguaal versmallen.",
+  "bron": "H1 › 1.5 embrasures"
+ },
+ {
+  "id": "ex-th-contact-functie",
+  "soort": "theorie",
+  "hoofdstuk": "MO1",
+  "stam": "Wat is de functie van het proximaal contactpunt?",
+  "opties": [
+   {
+    "tekst": "de papil beschermen en voedselimpactie tussen de tanden voorkomen",
+    "juist": true
+   },
+   {
+    "tekst": "de onderkaak geleiden bij het naar voren schuiven",
+    "juist": false,
+    "waarom": "Dat doen de palatale vlakken van de bovenfronttanden."
+   },
+   {
+    "tekst": "de verticale dimensie behouden",
+    "juist": false,
+    "waarom": "Dat is een functie van premolaren en molaren als groep."
+   },
+   {
+    "tekst": "het voedsel over de tandvleesrand afbuigen",
+    "juist": false,
+    "waarom": "Dat doet de cervicale bolling (maximale contour bij proximaal aanzicht)."
+   }
+  ],
+  "uitleg": "Het contact beschermt de gingiva (papil) en voorkomt voedselimpactie.",
+  "bron": "H1 › 1.5 contactpunten"
+ },
+ {
+  "id": "ex-th-diasteem",
+  "soort": "theorie",
+  "hoofdstuk": "MO1",
+  "stam": "Hoe heet een spleet zonder contact tussen twee buurtanden?",
+  "opties": [
+   {
+    "tekst": "diasteem",
+    "juist": true
+   },
+   {
+    "tekst": "embrasure",
+    "juist": false,
+    "waarom": "Een embrasure is de V-vormige ruimte rond een contactpunt."
+   },
+   {
+    "tekst": "furcatie",
+    "juist": false,
+    "waarom": "De plaats waar een wortel splitst."
+   },
+   {
+    "tekst": "fossa",
+    "juist": false,
+    "waarom": "Een komvormige diepte op het occlusaal vlak."
+   }
+  ],
+  "uitleg": "Een diasteem zie je vaak tussen de centrale bovensnijtanden.",
+  "bron": "H1 › 1.5 contactpunten"
+ },
+ {
+  "id": "ex-th-max-contour-v",
+  "soort": "theorie",
+  "hoofdstuk": "MO1",
+  "stam": "Waar ligt de maximale contour (M-D) van een tand bij vestibulair aanzicht?",
+  "opties": [
+   {
+    "tekst": "in het incisaal/occlusaal derde",
+    "juist": true
+   },
+   {
+    "tekst": "in het middenderde",
+    "juist": false,
+    "waarom": "Bij vestibulair aanzicht ligt ze hoger: incisaal/occlusaal derde."
+   },
+   {
+    "tekst": "in het cervicaal derde",
+    "juist": false,
+    "waarom": "Dat is de maximale contour V-L bij proximaal aanzicht."
+   },
+   {
+    "tekst": "op de cervixlijn",
+    "juist": false,
+    "waarom": "Kroon en wortel convergeren juist naar de cervixlijn."
+   }
+  ],
+  "uitleg": "V-aanzicht (M-D): incisaal/occlusaal derde; proximaal (V-L): cervicaal derde. Daar liggen ook de contactpunten.",
+  "bron": "H1 › 1.5"
+ },
+ {
+  "id": "ex-th-contact-occlusaal",
+  "soort": "theorie",
+  "hoofdstuk": "MO1",
+  "stam": "Waar ligt het contactpunt van posterieure tanden bij occlusaal aanzicht?",
+  "opties": [
+   {
+    "tekst": "op de overgang midden-vestibulair derde",
+    "juist": true
+   },
+   {
+    "tekst": "in het midden van de V-L afmeting",
+    "juist": false,
+    "waarom": "Het ligt vestibulair van het V-L midden."
+   },
+   {
+    "tekst": "op de overgang midden-linguaal derde",
+    "juist": false,
+    "waarom": "Het ligt vestibulair, niet linguaal."
+   },
+   {
+    "tekst": "in het linguaal derde",
+    "juist": false,
+    "waarom": "Het ligt vestibulair van het midden."
+   }
+  ],
+  "uitleg": "Onthoud: op de overgang tussen het midden- en het vestibulair derde.",
+  "bron": "H1 › 1.5; H4 › 4.2 occlusaal aanzicht"
+ },
+ {
+  "id": "ex-th-cuspide-kammen",
+  "soort": "theorie",
+  "hoofdstuk": "MO1",
+  "stam": "Hoeveel kammen komen samen in een cuspidetop?",
+  "opties": [
+   {
+    "tekst": "4",
+    "juist": true
+   },
+   {
+    "tekst": "2",
+    "juist": false,
+    "waarom": "Naast de mesiale en distale cuspidekam zijn er ook de vestibulaire en de driehoekige kam."
+   },
+   {
+    "tekst": "3",
+    "juist": false,
+    "waarom": "Er zijn er vier: mesiale, distale, vestibulaire en driehoekige kam."
+   },
+   {
+    "tekst": "5",
+    "juist": false,
+    "waarom": "Een cuspide is een afgeronde piramide met vier kammen."
+   }
+  ],
+  "uitleg": "Mesiale en distale cuspidekam, vestibulaire (labiale) kam en driehoekige kam.",
+  "bron": "H1 › 1.6 cuspides"
+ },
+ {
+  "id": "ex-th-transversale-kam",
+  "soort": "theorie",
+  "hoofdstuk": "MO1",
+  "stam": "Wat is een transversale kam?",
+  "opties": [
+   {
+    "tekst": "een vestibulaire en een linguale driehoekige kam die in een rechte lijn in elkaar overlopen",
+    "juist": true
+   },
+   {
+    "tekst": "twee driehoekige kammen die schuin in elkaar overlopen",
+    "juist": false,
+    "waarom": "Dat is een schuine kam (bovenmolaren)."
+   },
+   {
+    "tekst": "de rand die het occlusaal vlak mesiaal of distaal begrenst",
+    "juist": false,
+    "waarom": "Dat is een marginale kam."
+   },
+   {
+    "tekst": "de kam die van de cuspidetop over het vestibulair vlak naar cervicaal loopt",
+    "juist": false,
+    "waarom": "Dat is de vestibulaire kam."
+   }
+  ],
+  "uitleg": "Transversale kam: bv. eerste onderpremolaar en eerste bovenpremolaar. Schuine kam: bovenmolaren (DV → MP).",
+  "bron": "H1 › 1.6 kammen"
+ },
+ {
+  "id": "ex-th-fossae-pm2",
+  "soort": "theorie",
+  "hoofdstuk": "MO1",
+  "stam": "Hoeveel fossae heeft een premolaar met 2 cuspides?",
+  "opties": [
+   {
+    "tekst": "2",
+    "juist": true
+   },
+   {
+    "tekst": "3",
+    "juist": false,
+    "waarom": "3 fossae (met een centrale) heeft een premolaar met 3 cuspides of een molaar."
+   },
+   {
+    "tekst": "4",
+    "juist": false,
+    "waarom": "4 fossae heeft een bovenmolaar met 4 grote cuspides."
+   },
+   {
+    "tekst": "1",
+    "juist": false,
+    "waarom": "Er is een mesiale én een distale marginale fossa."
+   }
+  ],
+  "uitleg": "Premolaar met 2 cuspides: mesiale en distale marginale fossa.",
+  "bron": "H1 › 1.6 fossae"
+ },
+ {
+  "id": "ex-th-fossae-16",
+  "soort": "theorie",
+  "hoofdstuk": "MO5",
+  "stam": "Hoeveel fossae heeft een bovenmolaar met 4 grote cuspides?",
+  "opties": [
+   {
+    "tekst": "4",
+    "juist": true
+   },
+   {
+    "tekst": "3",
+    "juist": false,
+    "waarom": "3 fossae heeft een bovenmolaar zonder DP-cuspide (of een ondermolaar)."
+   },
+   {
+    "tekst": "2",
+    "juist": false,
+    "waarom": "2 fossae heeft een premolaar met 2 cuspides."
+   },
+   {
+    "tekst": "5",
+    "juist": false,
+    "waarom": "Centraal, distaal schuin, mesiaal driehoekig en distaal driehoekig: vier."
+   }
+  ],
+  "uitleg": "Centrale (grootste), distaal schuine (sigaarvormig), mesiale en distale driehoekige fossa.",
+  "bron": "H5 › 5.5 per aanzicht; H1 › 1.6 fossae",
+  "tanden": [
+   "t16"
+  ]
+ },
+ {
+  "id": "ex-th-lobben-front",
+  "soort": "theorie",
+  "hoofdstuk": "MO1",
+  "stam": "Uit hoeveel ontwikkelingslobben vormt een fronttand zich?",
+  "opties": [
+   {
+    "tekst": "4: 3 vestibulaire en 1 linguale",
+    "juist": true
+   },
+   {
+    "tekst": "3: alleen de vestibulaire",
+    "juist": false,
+    "waarom": "Ook het cingulum is een lob (de vierde)."
+   },
+   {
+    "tekst": "5: 3 vestibulaire en 2 linguale",
+    "juist": false,
+    "waarom": "Dat is een tweede onderpremolaar met 3 cuspides of een eerste ondermolaar."
+   },
+   {
+    "tekst": "2: 1 vestibulaire en 1 linguale",
+    "juist": false,
+    "waarom": "Er zijn drie vestibulaire lobben (de mamelons)."
+   }
+  ],
+  "uitleg": "Fronttanden: 3 vestibulaire lobben (mamelons) + 1 linguale (cingulum).",
+  "bron": "H1 › 1.9"
+ },
+ {
+  "id": "ex-th-lobben-46",
+  "soort": "theorie",
+  "hoofdstuk": "MO5",
+  "stam": "Hoeveel ontwikkelingslobben heeft de eerste ondermolaar?",
+  "opties": [
+   {
+    "tekst": "5",
+    "juist": true
+   },
+   {
+    "tekst": "4",
+    "juist": false,
+    "waarom": "Dat is een fronttand (of een molaar met 4 cuspides zoals 47)."
+   },
+   {
+    "tekst": "6",
+    "juist": false,
+    "waarom": "Molaren hebben 1 lob per cuspide; 46 heeft 5 cuspides."
+   },
+   {
+    "tekst": "3",
+    "juist": false,
+    "waarom": "46 heeft 3 vestibulaire + 2 linguale lobben."
+   }
+  ],
+  "uitleg": "Molaren: 1 lob per cuspide; eerste ondermolaar 3 vestibulaire + 2 linguale = 5.",
+  "bron": "H1 › 1.9",
+  "tanden": [
+   "t46"
+  ]
+ },
+ {
+  "id": "ex-th-lobben-45",
+  "soort": "theorie",
+  "hoofdstuk": "MO4",
+  "stam": "Hoeveel ontwikkelingslobben heeft een tweede onderpremolaar met 3 cuspides?",
+  "opties": [
+   {
+    "tekst": "5",
+    "juist": true
+   },
+   {
+    "tekst": "4",
+    "juist": false,
+    "waarom": "4 lobben heeft een premolaar met 1 linguale cuspide (3 + 1)."
+   },
+   {
+    "tekst": "3",
+    "juist": false,
+    "waarom": "Er zijn al 3 vestibulaire lobben, plus 1 per linguale cuspide."
+   },
+   {
+    "tekst": "6",
+    "juist": false,
+    "waarom": "3 vestibulaire + 2 linguale = 5."
+   }
+  ],
+  "uitleg": "Premolaren: 3 vestibulaire lobben + 1 linguale per linguale cuspide (2de OPM met 3 cuspides: 3 + 2).",
+  "bron": "H1 › 1.9",
+  "tanden": [
+   "t45"
+  ]
+ },
+ {
+  "id": "ex-th-mamelons",
+  "soort": "theorie",
+  "hoofdstuk": "MO2",
+  "stam": "Wat zie je op deze foto van pas doorgebroken snijtanden (pijltjes)?",
+  "beeld": "fig/H2_s006.jpg",
+  "opties": [
+   {
+    "tekst": "mamelons: de drie vestibulaire ontwikkelingslobben",
+    "juist": true
+   },
+   {
+    "tekst": "slijtfacetten",
+    "juist": false,
+    "waarom": "Slijtfacetten ontstaan pas door gebruik (boven linguaal, onder vestibulair); mamelons slijten net weg."
+   },
+   {
+    "tekst": "het cingulum",
+    "juist": false,
+    "waarom": "Het cingulum is de vierde, linguale lob, cervicaal op het palataal vlak."
+   },
+   {
+    "tekst": "linguale putten",
+    "juist": false,
+    "waarom": "Een linguale put ligt in de linguale fossa, niet op de snijrand."
+   }
+  ],
+  "uitleg": "Drie bobbeltjes op de snijrand van jonge snijtanden (7–9 jaar): de mamelons; ze slijten met de tijd weg.",
+  "bron": "H2 › 2.1 mamelons en slijtage; H1 › 1.9",
+  "tanden": [
+   "t11"
+  ]
+ },
+ {
+  "id": "ex-th-cervix-v",
+  "soort": "theorie",
+  "hoofdstuk": "MO1",
+  "stam": "Hoe verloopt de cervixlijn bij vestibulair aanzicht?",
+  "opties": [
+   {
+    "tekst": "convex naar apicaal",
+    "juist": true
+   },
+   {
+    "tekst": "concaaf naar apicaal",
+    "juist": false,
+    "waarom": "Zo verloopt ze bij proximaal aanzicht."
+   },
+   {
+    "tekst": "recht horizontaal",
+    "juist": false,
+    "waarom": "Ze maakt een boog met de bolle kant naar de wortelpunt."
+   },
+   {
+    "tekst": "S-vormig",
+    "juist": false,
+    "waarom": "S-vormig is het linguale profiel van een fronttand bij proximaal aanzicht."
+   }
+  ],
+  "uitleg": "De cervixlijn 'zakt' in het midden van het vestibulair vlak naar de wortel en 'kruipt' op de proximale vlakken omhoog naar de kroon.",
+  "bron": "H1 › 1.7"
+ },
+ {
+  "id": "ex-th-cervix-curv",
+  "soort": "theorie",
+  "hoofdstuk": "MO1",
+  "stam": "Waar is de proximale curvatuur van de cervixlijn het grootst?",
+  "opties": [
+   {
+    "tekst": "mesiaal bij de centrale bovensnijtand",
+    "juist": true
+   },
+   {
+    "tekst": "distaal bij de centrale bovensnijtand",
+    "juist": false,
+    "waarom": "Mesiaal is de curvatuur altijd groter dan distaal (2,8 tegenover 2,3 mm)."
+   },
+   {
+    "tekst": "mesiaal bij de eerste bovenmolaar",
+    "juist": false,
+    "waarom": "Bij molaren is de cervixlijn bijna vlak (0,7 mm)."
+   },
+   {
+    "tekst": "distaal bij de eerste ondermolaar",
+    "juist": false,
+    "waarom": "Daar is ze het vlakst (0,2 mm)."
+   }
+  ],
+  "uitleg": "De curvatuur neemt af van voor naar achter en is overal mesiaal groter dan distaal.",
+  "bron": "H1 › 1.10 tabel afmetingen; H1 › 1.7",
+  "tanden": [
+   "t11"
+  ]
+ },
+ {
+  "id": "ex-th-klasse1",
+  "soort": "theorie",
+  "hoofdstuk": "MO1",
+  "stam": "Welke uitspraak past bij een klasse I-occlusie (Angle)?",
+  "beeld": "fig/H1_p087.jpg",
+  "opties": [
+   {
+    "tekst": "de MV-cuspide van de eerste bovenmolaar past in de MV-groeve van de eerste ondermolaar",
+    "juist": true
+   },
+   {
+    "tekst": "de ondersnijtanden staan vestibulair van de bovensnijtanden",
+    "juist": false,
+    "waarom": "De boventanden staan vestibulair van de ondertanden en overlappen ze verticaal."
+   },
+   {
+    "tekst": "de MP-cuspide van de eerste bovenmolaar past in de MV-groeve van de eerste ondermolaar",
+    "juist": false,
+    "waarom": "Het is de mesiovestibulaire cuspide; de palatale cuspides steunen in de centrale fossa van de ondertanden."
+   },
+   {
+    "tekst": "de middellijnen van boven- en onderboog liggen een halve tand verschoven",
+    "juist": false,
+    "waarom": "Bij klasse I vallen de middellijnen samen."
+   }
+  ],
+  "uitleg": "Klasse I: MV-cuspide 16 in MV-groeve 46, middellijnen samen, boventanden vestibulair, bovensnijtanden overlappen verticaal.",
+  "bron": "H1 › 1.8",
+  "tanden": [
+   "t16",
+   "t46"
+  ]
+ },
+ {
+  "id": "ex-th-steuncuspide",
+  "soort": "theorie",
+  "hoofdstuk": "MO1",
+  "stam": "Welke cuspides zijn de steuncuspides (rusten in een fossa van de antagonist)?",
+  "opties": [
+   {
+    "tekst": "de palatale cuspides boven en de vestibulaire cuspides onder",
+    "juist": true
+   },
+   {
+    "tekst": "de vestibulaire cuspides boven en de linguale cuspides onder",
+    "juist": false,
+    "waarom": "Omgekeerd: die staan naar buiten (boven) of naar binnen (onder) en steunen niet."
+   },
+   {
+    "tekst": "alle vestibulaire cuspides, boven en onder",
+    "juist": false,
+    "waarom": "Boven zijn het de palatale cuspides die in de centrale fossa van de ondertanden steunen."
+   },
+   {
+    "tekst": "alle linguale cuspides, boven en onder",
+    "juist": false,
+    "waarom": "Onder zijn het de vestibulaire cuspides die in de fossae van de boventanden steunen."
+   }
+  ],
+  "uitleg": "Palatale cuspides boven steunen in de centrale fossa van de ondertanden; vestibulaire cuspides onder in de fossae van de boventanden.",
+  "bron": "H1 › 1.8"
+ },
+ {
+  "id": "ex-th-kader-hoogte",
+  "soort": "theorie",
+  "hoofdstuk": "MO1",
+  "stam": "Wat bepaalt de hoogte van het V-, L- en M-kader bij het tekenen?",
+  "opties": [
+   {
+    "tekst": "kroonhoogte + wortellengte (maal 3)",
+    "juist": true
+   },
+   {
+    "tekst": "alleen de kroonhoogte (maal 3)",
+    "juist": false,
+    "waarom": "Het kader bevat ook de wortel; een stippellijn markeert de overgang kroon-wortel."
+   },
+   {
+    "tekst": "de maximale M-D-diameter (maal 3)",
+    "juist": false,
+    "waarom": "Dat is de breedte van het V- en L-kader."
+   },
+   {
+    "tekst": "de maximale V-L-diameter (maal 3)",
+    "juist": false,
+    "waarom": "Dat is de breedte van het M-kader."
+   }
+  ],
+  "uitleg": "Kaders zijn gebouwd op de gemiddelde afmetingen ×3: hoogte = kroon + wortel; breedte V/L = max M-D; breedte M = max V-L.",
+  "bron": "H1 › 1.10"
+ },
+ {
+  "id": "ex-th-kader-mesiaal",
+  "soort": "theorie",
+  "hoofdstuk": "MO1",
+  "stam": "Waar staat mesiaal in het vestibulaire kader van de tekeningen van de prof?",
+  "opties": [
+   {
+    "tekst": "rechts",
+    "juist": true
+   },
+   {
+    "tekst": "links",
+    "juist": false,
+    "waarom": "Links staat mesiaal in het linguale kader."
+   },
+   {
+    "tekst": "bovenaan",
+    "juist": false,
+    "waarom": "Boven/onder is kroon of wortel, niet mesiaal/distaal."
+   },
+   {
+    "tekst": "dat hangt af van de tand",
+    "juist": false,
+    "waarom": "De prof tekent altijd tanden uit het eerste en vierde kwadrant: in het V-kader distaal links, mesiaal rechts."
+   }
+  ],
+  "uitleg": "De prof tekent 11–17 en 41–47: V-kader distaal links, mesiaal rechts; L-kader omgekeerd.",
+  "bron": "H1 › 1.10 let op"
+ },
+ {
+  "id": "ex-th-kader-kroon",
+  "soort": "theorie",
+  "hoofdstuk": "MO1",
+  "stam": "Waar staat de kroon in het kader van een boventand?",
+  "opties": [
+   {
+    "tekst": "onderaan, met de wortel bovenaan",
+    "juist": true
+   },
+   {
+    "tekst": "bovenaan, met de wortel onderaan",
+    "juist": false,
+    "waarom": "Zo teken je een ondertand."
+   },
+   {
+    "tekst": "links in het kader",
+    "juist": false,
+    "waarom": "Het kader staat verticaal; de tand staat zoals in de mond."
+   },
+   {
+    "tekst": "in het midden, met de wortel ernaast",
+    "juist": false,
+    "waarom": "Kroon en wortel staan boven elkaar."
+   }
+  ],
+  "uitleg": "De kaders zijn getekend zoals de tand in de mond staat: boventanden kroon onderaan, ondertanden kroon bovenaan.",
+  "bron": "H1 › 1.10 let op"
+ },
+ {
+  "id": "ex-th-put-caries",
+  "soort": "theorie",
+  "hoofdstuk": "MO1",
+  "stam": "Waarom is put- en fissuurcariës verraderlijk?",
+  "opties": [
+   {
+    "tekst": "ze breidt zich in het dentine sneller uit dan in het glazuur: kleine opening, grote holte eronder",
+    "juist": true
+   },
+   {
+    "tekst": "ze ontstaat alleen op de proximale vlakken, waar je ze niet ziet",
+    "juist": false,
+    "waarom": "Ze ontstaat in putten en groeven van het occlusaal vlak."
+   },
+   {
+    "tekst": "ze breidt zich in het glazuur sneller uit dan in het dentine",
+    "juist": false,
+    "waarom": "Omgekeerd."
+   },
+   {
+    "tekst": "ze komt enkel bij melktanden voor",
+    "juist": false,
+    "waarom": "Het gaat om putten en groeven van alle premolaren en molaren."
+   }
+  ],
+  "uitleg": "In putten en groeven blijft voedsel zitten; de cariës breidt in het dentine sneller uit dan in het glazuur.",
+  "bron": "H1 › 1.6 groeven"
+ },
+ {
+  "id": "ex-th-groeve-caries",
+  "soort": "theorie",
+  "hoofdstuk": "MO5",
+  "stam": "Welke groeve is cariësgevoelig?",
+  "opties": [
+   {
+    "tekst": "de palatale groeve van de bovenmolaar (eindigt vaak in een put)",
+    "juist": true
+   },
+   {
+    "tekst": "de vestibulaire groeve van de bovenmolaar",
+    "juist": false,
+    "waarom": "Die is niet diep en niet cariësgevoelig."
+   },
+   {
+    "tekst": "de linguale groeve van de ondermolaar",
+    "juist": false,
+    "waarom": "Die is ondiep en weinig cariësgevoelig."
+   },
+   {
+    "tekst": "de transversale groeve over de schuine kam",
+    "juist": false,
+    "waarom": "Die is niet diep."
+   }
+  ],
+  "uitleg": "Bovenmolaar: palatale groeve dieper, met put, cariësgevoelig. Ondermolaar: de vestibulaire groeve eindigt in een cariësgevoelige vestibulaire put.",
+  "bron": "H5 › 5.5 per aanzicht; H5 › 5.4",
+  "tanden": [
+   "t16"
+  ]
+ },
+ {
+  "id": "ex-th-melk-pulpa",
+  "soort": "theorie",
+  "hoofdstuk": "MO6",
+  "stam": "Waarom bereikt cariës bij melktanden veel sneller de pulpa?",
+  "beeld": "fig/H6_p080.jpg",
+  "opties": [
+   {
+    "tekst": "de pulpakamer is relatief groter met hoge pulpahoorns, en glazuur en dentine zijn dunner",
+    "juist": true
+   },
+   {
+    "tekst": "melktanden zijn witter",
+    "juist": false,
+    "waarom": "De kleur verklaart niets over de afstand tot de pulpa."
+   },
+   {
+    "tekst": "de wortels zijn relatief lang en dun",
+    "juist": false,
+    "waarom": "Dat gaat over de wortel, niet over de afstand van het oppervlak tot de pulpa."
+   },
+   {
+    "tekst": "melktanden zijn groter dan hun opvolgers",
+    "juist": false,
+    "waarom": "Melktanden zijn juist kleiner."
+   }
+  ],
+  "uitleg": "Relatief grote pulpakamer, hoge pulpahoorns, dunner glazuur en dentine: snel pulpa-expositie.",
+  "bron": "H6 › 6.4"
+ },
+ {
+  "id": "ex-th-melkmolaar-breed",
+  "soort": "theorie",
+  "hoofdstuk": "MO6",
+  "stam": "Wat klopt over de afmetingen van melkmolaren?",
+  "opties": [
+   {
+    "tekst": "ze zijn breder M-D dan de premolaren die hen vervangen",
+    "juist": true
+   },
+   {
+    "tekst": "ze zijn smaller M-D dan de premolaren die hen vervangen",
+    "juist": false,
+    "waarom": "Omgekeerd: alle melkmolaren zijn breder M-D dan hun opvolgers."
+   },
+   {
+    "tekst": "ze zijn hoger dan breed",
+    "juist": false,
+    "waarom": "Melkmolaren zijn breder M-D dan hoog."
+   },
+   {
+    "tekst": "de eerste melkmolaar is groter dan de tweede",
+    "juist": false,
+    "waarom": "De tweede melkmolaar is altijd groter dan de eerste."
+   }
+  ],
+  "uitleg": "Melktanden zijn kleiner dan de definitieve tand met dezelfde naam, maar melkmolaren zijn breder M-D dan de premolaren die hen vervangen.",
+  "bron": "H6 › 6.4 melkmolaren"
+ },
+ {
+  "id": "ex-th-gekipt",
+  "soort": "theorie",
+  "hoofdstuk": "MO4",
+  "stam": "Welke tanden staan bij proximaal aanzicht naar linguaal gekipt boven hun wortel?",
+  "opties": [
+   {
+    "tekst": "de onderpremolaren en ondermolaren",
+    "juist": true
+   },
+   {
+    "tekst": "de bovenpremolaren en bovenmolaren",
+    "juist": false,
+    "waarom": "Bij boventanden staat de kroon recht boven de wortel."
+   },
+   {
+    "tekst": "alle premolaren en molaren",
+    "juist": false,
+    "waarom": "Alleen in de onderkaak."
+   },
+   {
+    "tekst": "alleen de ondermolaren",
+    "juist": false,
+    "waarom": "Ook de onderpremolaren zijn naar linguaal gekipt (parallellogram)."
+   }
+  ],
+  "uitleg": "Ondertanden (premolaren, molaren) zijn naar linguaal gekipt; boventanden staan recht.",
+  "bron": "Z1 › vaste regels; H4 › 4.3; H5 › 5.3"
+ },
+ {
+  "id": "ex-th-trapezium",
+  "soort": "theorie",
+  "hoofdstuk": "MO4",
+  "stam": "Welke vorm heeft het proximaal aanzicht van een bovenpremolaar?",
+  "opties": [
+   {
+    "tekst": "trapezium",
+    "juist": true
+   },
+   {
+    "tekst": "parallellogram",
+    "juist": false,
+    "waarom": "Dat is de onderpremolaar (naar linguaal gekipt)."
+   },
+   {
+    "tekst": "vijfhoek",
+    "juist": false,
+    "waarom": "Dat is het vestibulair aanzicht van hoektanden en premolaren."
+   },
+   {
+    "tekst": "wig (driehoek)",
+    "juist": false,
+    "waarom": "Dat is het proximaal aanzicht van snij- en hoektanden."
+   }
+  ],
+  "uitleg": "Bovenpremolaar proximaal: trapezium, kroon recht; onderpremolaar: parallellogram, kroon naar linguaal gekipt.",
+  "bron": "H4 › 4.3",
+  "tanden": [
+   "t14",
+   "t15"
+  ]
+ },
+ {
+  "id": "ex-th-wortel-16-langste",
+  "soort": "theorie",
+  "hoofdstuk": "MO5",
+  "stam": "Welke wortel van de eerste bovenmolaar is de langste?",
+  "opties": [
+   {
+    "tekst": "de palatale",
+    "juist": true
+   },
+   {
+    "tekst": "de mesiovestibulaire",
+    "juist": false,
+    "waarom": "Die is langer en breder dan de DV, maar korter dan de palatale."
+   },
+   {
+    "tekst": "de distovestibulaire",
+    "juist": false,
+    "waarom": "Dat is de kortste."
+   },
+   {
+    "tekst": "de mesiale",
+    "juist": false,
+    "waarom": "Een mesiale (en distale) wortel heeft de ondermolaar."
+   }
+  ],
+  "uitleg": "Bovenmolaren: palataal (langste, banaanvormig), MV (breder en langer dan DV), DV (kortste).",
+  "bron": "H5 › 5.3",
+  "tanden": [
+   "t16"
+  ]
+ },
+ {
+  "id": "ex-th-kanalen-46",
+  "soort": "theorie",
+  "hoofdstuk": "MO5",
+  "stam": "Hoeveel wortelkanalen heeft de eerste ondermolaar gewoonlijk?",
+  "opties": [
+   {
+    "tekst": "3 (MV, ML en D)",
+    "juist": true
+   },
+   {
+    "tekst": "2 (M en D)",
+    "juist": false,
+    "waarom": "De mesiale wortel bevat twee kanalen (MV en ML)."
+   },
+   {
+    "tekst": "4 (MV, ML, DV en DL)",
+    "juist": false,
+    "waarom": "De distale wortel heeft één kanaal."
+   },
+   {
+    "tekst": "1",
+    "juist": false,
+    "waarom": "Twee wortels, waarvan de mesiale twee kanalen heeft."
+   }
+  ],
+  "uitleg": "Mesiale wortel: 2 kanalen (MV, ML); distale wortel: 1 kanaal. Die drie teken je in de pulpaholte.",
+  "bron": "H5 › 5.4 linguaal en proximaal aanzicht",
+  "tanden": [
+   "t46"
+  ]
+ },
+ {
+  "id": "ex-th-distaal-aanzicht",
+  "soort": "theorie",
+  "hoofdstuk": "MO5",
+  "stam": "Waarom zie je bij een distaal aanzicht van een molaar meer van het occlusaal vlak dan bij een mesiaal aanzicht?",
+  "opties": [
+   {
+    "tekst": "de kroon wordt korter van mesiaal naar distaal: de distale marginale kam ligt lager",
+    "juist": true
+   },
+   {
+    "tekst": "de distale marginale kam ligt hoger dan de mesiale",
+    "juist": false,
+    "waarom": "Omgekeerd: de mesiale marginale kam ligt hoger."
+   },
+   {
+    "tekst": "de kroon is naar distaal gekipt",
+    "juist": false,
+    "waarom": "Ondermolaren zijn naar linguaal gekipt, niet naar distaal."
+   },
+   {
+    "tekst": "de kroon wordt breder naar distaal",
+    "juist": false,
+    "waarom": "De kroon wordt smaller van mesiaal naar distaal."
+   }
+  ],
+  "uitleg": "Bij mesiaal aanzicht zie je de distale marginale kam niet; bij distaal aanzicht wel de mesiale en meer van het occlusaal vlak.",
+  "bron": "H5 › 5.2"
+ },
+ {
+  "id": "ex-th-carabelli-cuspide",
+  "soort": "theorie",
+  "hoofdstuk": "MO5",
+  "stam": "Op welke cuspide zit de knobbel van Carabelli?",
+  "beeld": "fig/H5_s038.jpg",
+  "opties": [
+   {
+    "tekst": "de mesiopalatale",
+    "juist": true
+   },
+   {
+    "tekst": "de distopalatale",
+    "juist": false,
+    "waarom": "De DP is de kleinste cuspide van 16; de knobbel zit op de MP."
+   },
+   {
+    "tekst": "de mesiovestibulaire",
+    "juist": false,
+    "waarom": "De knobbel zit palataal, op de MP-cuspide."
+   },
+   {
+    "tekst": "de distovestibulaire",
+    "juist": false,
+    "waarom": "Die is het vertrekpunt van de schuine kam, niet van de knobbel van Carabelli."
+   }
+  ],
+  "uitleg": "De knobbel van Carabelli zit op de MP (ML) cuspide van de eerste bovenmolaar (±70%) en vaak bij de tweede bovenmelkmolaar.",
+  "bron": "H5 › 5.5; H6 › 6.5",
+  "tanden": [
+   "t16"
+  ]
+ }
+]

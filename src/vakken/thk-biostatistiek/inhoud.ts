@@ -53,3 +53,21 @@ export function zoek(vraag: string, max = 60): { sectie: string; zin: string }[]
         }
   return uit
 }
+
+/** Titel van een sectie (of de id als ze niet bestaat). */
+export const sectieTitel = (id: string) => SECTIES.get(id)?.titel ?? id
+
+const kopSleutel = (t: string) => plat(t).replace(/\s+/g, ' ').trim().toLowerCase()
+/** Kop "H<n> › tekst" uit de vragenbank → sectie: een ###-sectie, een ####-kop binnen een sectie, een groepskop
+ *  of (als laatste) de hoofdstuktitel ("Hoofdstuk 10: …" mag) = de eerste sectie van dat hoofdstuk. */
+export function sectieBijKop(h: number, kop: string): { sectie: string; kop: string } | null {
+  const hs = HOOFDSTUKKEN.find((x) => x.id === `TBS${h}`)
+  if (!hs) return null
+  const k = kopSleutel(kop)
+  for (const s of hs.secties) if (kopSleutel(s.titel) === k || (s.kop && kopSleutel(s.kop) === k)) return { sectie: s.id, kop: s.titel }
+  for (const s of hs.secties) for (const b of s.blokken) if (b.t === 'kop4' && kopSleutel(b.tekst) === k) return { sectie: s.id, kop: plat(b.tekst) }
+  for (const s of hs.secties) if (s.groep && kopSleutel(s.groep) === k) return { sectie: s.id, kop: s.groep }
+  const zonder = k.replace(/^hoofdstuk \d+\s*[:.]\s*/, '')
+  if (zonder === kopSleutel(hs.titel) && hs.secties[0]) return { sectie: hs.secties[0].id, kop: hs.titel }
+  return null
+}

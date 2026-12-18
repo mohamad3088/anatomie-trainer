@@ -50,5 +50,7 @@ thk = subprocess.run(["node", "scripts/thk/rapporten.mjs", "--te-controleren"], 
 regels += ["", *thk.stdout.rstrip().splitlines()]
 thkbio = subprocess.run(["node", "scripts/thkbio/rapporten.mjs", "--te-controleren"], cwd=root, capture_output=True, encoding="utf-8", check=True)
 regels += ["", *thkbio.stdout.rstrip().splitlines()]
+morf = subprocess.run(["python", "scripts/morf/te_controleren.py"], cwd=root, capture_output=True, encoding="utf-8", check=True)
+regels += ["", *morf.stdout.rstrip().splitlines()]
 (root / "TE_CONTROLEREN.md").write_text("\n".join(regels), encoding="utf-8")
 print("TE_CONTROLEREN.md geschreven")

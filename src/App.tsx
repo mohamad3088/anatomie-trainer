@@ -139,11 +139,27 @@ const SpijsBeslissen = lazy(() => import("./vakken/spijs/paginas/Beslissen"));
 const SpijsMatrix = lazy(() => import("./vakken/spijs/paginas/Matrix"));
 const SpijsProefexamen = lazy(() => import("./vakken/spijs/paginas/Proefexamen"));
 const SpijsRapport = lazy(() => import("./vakken/spijs/paginas/Rapport"));
+// Morfologie der tanden (tandheelkunde) wordt pas geladen als je het vak opent
+const MorfStart = lazy(() => import("./vakken/morfologie/paginas/Start"));
+const MorfInhoud = lazy(() => import("./vakken/morfologie/paginas/Lezen").then((m) => ({ default: m.Inhoudstafel })));
+const MorfLeesSectie = lazy(() => import("./vakken/morfologie/paginas/Lezen").then((m) => ({ default: m.LeesSectie })));
+const MorfSessie = lazy(() => import("./vakken/morfologie/paginas/Sessie"));
+const MorfFiches = lazy(() => import("./vakken/morfologie/paginas/Fiches"));
+const MorfOefenen = lazy(() => import("./vakken/morfologie/paginas/Oefenen"));
+const MorfHerkennen = lazy(() => import("./vakken/morfologie/paginas/Herkennen"));
+const MorfStellingen = lazy(() => import("./vakken/morfologie/paginas/Stellingen"));
+const MorfDoorbraak = lazy(() => import("./vakken/morfologie/paginas/Doorbraak"));
+const MorfFdi = lazy(() => import("./vakken/morfologie/paginas/Fdi"));
+const MorfTekenen = lazy(() => import("./vakken/morfologie/paginas/Tekenen"));
+const MorfExamen = lazy(() => import("./vakken/morfologie/paginas/Examen"));
+const MorfRapport = lazy(() => import("./vakken/morfologie/paginas/Rapport"));
 // Tandheelkunde – Biostatistiek (staat los van de geneeskundevakken), ook lui geladen
 const ThkBiostatStart = lazy(() => import("./vakken/thk-biostatistiek/paginas/Start"));
 const ThkBiostatInhoud = lazy(() => import("./vakken/thk-biostatistiek/paginas/Lezen").then((m) => ({ default: m.Inhoudstafel })));
 const ThkBiostatLeesSectie = lazy(() => import("./vakken/thk-biostatistiek/paginas/Lezen").then((m) => ({ default: m.LeesSectie })));
 const ThkBiostatGroteLijn = lazy(() => import("./vakken/thk-biostatistiek/paginas/Lezen").then((m) => ({ default: m.GroteLijn })));
+const ThkBiostatOefenen = lazy(() => import("./vakken/thk-biostatistiek/paginas/Oefenen"));
+const ThkBiostatSessie = lazy(() => import("./vakken/thk-biostatistiek/paginas/Sessie"));
 const ThkBiostatExamenkaart = lazy(() => import("./vakken/thk-biostatistiek/paginas/Lezen").then((m) => ({ default: m.Examenkaart })));
 // Ontleedkunde THK (1e bachelor tandheelkunde) wordt pas geladen als je het vak opent
 const ThkStart = lazy(() => import("./vakken/ontleedkunde-thk/paginas/Start"));
@@ -293,11 +309,26 @@ export default function App() {
           <Route path="/spijs/matrix" element={epi(<SpijsMatrix />)} />
           <Route path="/spijs/proefexamen" element={epi(<SpijsProefexamen />)} />
           <Route path="/spijs/rapport" element={epi(<SpijsRapport />)} />
+          <Route path="/morf" element={epi(<MorfStart />)} />
+          <Route path="/morf/lezen" element={epi(<MorfInhoud />)} />
+          <Route path="/morf/lezen/:sectie" element={epi(<MorfLeesSectie />)} />
+          <Route path="/morf/sessie" element={epi(<MorfSessie />)} />
+          <Route path="/morf/fiches" element={epi(<MorfFiches />)} />
+          <Route path="/morf/oefenen" element={epi(<MorfOefenen />)} />
+          <Route path="/morf/herkennen" element={epi(<MorfHerkennen />)} />
+          <Route path="/morf/stellingen" element={epi(<MorfStellingen />)} />
+          <Route path="/morf/doorbraak" element={epi(<MorfDoorbraak />)} />
+          <Route path="/morf/fdi" element={epi(<MorfFdi />)} />
+          <Route path="/morf/tekenen" element={epi(<MorfTekenen />)} />
+          <Route path="/morf/examen" element={epi(<MorfExamen />)} />
+          <Route path="/morf/rapport" element={epi(<MorfRapport />)} />
           <Route path="/thk/biostat" element={epi(<ThkBiostatStart />)} />
           <Route path="/thk/biostat/lezen" element={epi(<ThkBiostatInhoud />)} />
           <Route path="/thk/biostat/lezen/:sectie" element={epi(<ThkBiostatLeesSectie />)} />
           <Route path="/thk/biostat/grote-lijn" element={epi(<ThkBiostatGroteLijn />)} />
           <Route path="/thk/biostat/examenkaart" element={epi(<ThkBiostatExamenkaart />)} />
+          <Route path="/thk/biostat/oefenen" element={epi(<ThkBiostatOefenen />)} />
+          <Route path="/thk/biostat/sessie" element={epi(<ThkBiostatSessie />)} />
           <Route path="/thk-ontleed" element={epi(<ThkStart />)} />
           <Route path="/thk-ontleed/sessie" element={epi(<ThkSessie />)} />
           <Route path="/thk-ontleed/lezen" element={epi(<ThkInhoudstafel />)} />
