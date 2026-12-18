@@ -1,7 +1,10 @@
-"""Zet de resultaten van de skill oude-examens-studiegids (map ../recyclage) om naar de data van /analyse.
+"""Zet de resultaten van de skill oude-examens-studiegids (mappen ../recyclage en ../recyclage_thk) om naar de data van /analyse.
 
-Gebruik (vanuit anatomie-trainer):  python -I scripts/oud-examen/bouw_analyse.py
-Leest   ../recyclage/config.json, ../recyclage/out/*.json (na export.py) en ../recyclage/work/<vak>_*.json
+Gebruik (vanuit anatomie-trainer):  python -I scripts/oud-examen/bouw_analyse.py [--geneeskunde]
+Zonder --geneeskunde blijven de geneeskundevakken precies zoals ze nu in src/data staan en wordt alleen tandheelkunde
+opnieuw opgebouwd; met --geneeskunde wordt ook geneeskunde uit ../recyclage herbouwd.
+Leest   per werkmap (../recyclage = geneeskunde, ../recyclage_thk = tandheelkunde) config.json, out/*.json (na export.py)
+        en work/<vak>_*.json. Elk vak krijgt het veld "opleiding"; de pagina toont alleen de vakken van je eigen opleiding.
 Schrijft src/data/oud-examen-analyse.json, oud-examen-niveaus.json en oud-examen-vragen.json.
 
 De vakken in BEWAAR (eerste bachelor) blijven zoals ze nu op de site staan (met hun handmatig nagekeken
@@ -16,17 +19,35 @@ import sys
 from pathlib import Path
 
 SITE = Path(__file__).resolve().parents[2]
-REC = SITE.parent / "recyclage"
+WERKMAPPEN = [(SITE.parent / "recyclage", "geneeskunde"), (SITE.parent / "recyclage_thk", "tandheelkunde")]
 DATA = SITE / "src" / "data"
 BEWAAR = ["anat", "bcmb", "celbio", "psycho"]
-# vak -> (bronnaam op de pagina, map met de samenvatting); de route staat in OudExamenAnalysePage.tsx
+# vak -> [(bronnaam op de pagina, map met de samenvatting), ...]; de route staat in BRON_ROUTE van OudExamenAnalysePage.tsx.
+# Een vak met meerdere samenvattingen (thk-wetfund) kiest per verwijzing de samenvatting waarvan het laatste woord in "bron" staat.
 SAMENVATTING = {
-    "biostat": ("Samenvatting Biostatistiek", "biostatistiek"),
-    "adem": ("Samenvatting MFP ademhalingsstelsel", "adem"),
-    "nefro": ("Samenvatting MFP nier en urinewegen", "nefro"),
-    "epi": ("Samenvatting Epidemiologie", "epidemiologie"),
-    "onco": ("Samenvatting Oncologie", "oncologie"),
+    "biostat": [("Samenvatting Biostatistiek", "biostatistiek")],
+    "adem": [("Samenvatting MFP ademhalingsstelsel", "adem")],
+    "nefro": [("Samenvatting MFP nier en urinewegen", "nefro")],
+    "epi": [("Samenvatting Epidemiologie", "epidemiologie")],
+    "onco": [("Samenvatting Oncologie", "oncologie")],
+    "thk-morfo": [("Samenvatting Morfologie der tanden", "morfologie")],
+    "thk-ontleed": [("Samenvatting Ontleedkunde (tandheelkunde)", "ontleedkunde-thk")],
+    "thk-prev": [("Samenvatting Preventieve mondzorg", "mondzorg")],
+    "thk-biostat": [("Samenvatting Biostatistiek (tandheelkunde)", "thk-biostatistiek")],
+    "thk-wetfund": [("Samenvatting Biologie (tandheelkunde)", "biologie-thk"), ("Samenvatting Chemie", "chemie"),
+                    ("Samenvatting Biofysica", "biofysica")],
 }
+
+
+def samenvatting(vak, ref):
+    """De samenvatting (bronnaam, map) waar een verwijzing naar wijst, of None."""
+    lijst = SAMENVATTING.get(vak, [])
+    if len(lijst) > 1:
+        bron = (ref.get("bron", "") or "").lower()
+        for naam, map_ in lijst:
+            if naam.replace(" (tandheelkunde)", "").split()[-1].lower() in bron:
+                return naam, map_
+    return lijst[0] if lijst else None
 
 
 def lees(p, standaard=None):
@@ -42,10 +63,8 @@ def norm(s):
     return re.sub(r"[^a-z0-9]+", " ", s.lower()).strip()
 
 
-def secties(vak):
-    if vak not in SAMENVATTING:
-        return []
-    d = lees(SITE / "src" / "vakken" / SAMENVATTING[vak][1] / "inhoud" / "samenvatting.json")
+def secties(map_):
+    d = lees(SITE / "src" / "vakken" / map_ / "inhoud" / "samenvatting.json")
     return [(h["id"], h["titel"], s["id"], s["titel"]) for h in d["hoofdstukken"] for s in h.get("secties", [])]
 
 
@@ -71,12 +90,14 @@ def sectie_id(ref, lijst):
     return best if score >= 0.6 else None
 
 
-def theorie(vak, refs, lijst):
+def theorie(vak, refs, cache):
     if not refs:
         return ""
-    bron = SAMENVATTING.get(vak, (None,))[0]
     delen = []
     for r in refs:
+        sv = samenvatting(vak, r)
+        bron = sv[0] if sv else None
+        lijst = cache.setdefault(sv[1], secties(sv[1])) if sv else []
         par = re.sub(r"\s*\[[^\]]*\]\s*$", "", r.get("paragraaf", "") or "").strip()
         sid = sectie_id(r, lijst) if lijst else None
         stukken = [bron or r.get("bron", ""), r.get("hoofdstuk", ""), par]
@@ -90,20 +111,50 @@ def theorie(vak, refs, lijst):
 
 
 def main():
-    cfg = lees(REC / "config.json")
     oud = lees(DATA / "oud-examen-analyse.json")
     oud_niv = lees(DATA / "oud-examen-niveaus.json")
     oud_vr = lees(DATA / "oud-examen-vragen.json")
-    out = {k: lees(REC / "out" / f"{k}.json") for k in ("kerncijfers", "examens", "partims", "matrix", "concepten")}
-
     vakken, kern, examens, partims, matrix, concepten, niveaus, vragen = [], [], [], [], [], [], [], {}
+    bronnen = {}
+    cache = {}
+    for REC, opleiding in WERKMAPPEN:
+        if opleiding == "geneeskunde" and "--geneeskunde" not in sys.argv:
+            behoud(oud, oud_niv, oud_vr, opleiding, vakken, kern, examens, partims, matrix, concepten, niveaus, vragen)
+            bronnen[opleiding] = (oud.get("bronnen") or {}).get(opleiding) or oud["bron"]
+            continue
+        if not (REC / "config.json").exists() or not (REC / "out" / "kerncijfers.json").exists():
+            print(f"OVERGESLAGEN {REC.name}: geen config.json of out/ (eerst export.py draaien)")
+            continue
+        cfg = lees(REC / "config.json")
+        bronnen[opleiding] = cfg["bron"]
+        out = {k: lees(REC / "out" / f"{k}.json") for k in ("kerncijfers", "examens", "partims", "matrix", "concepten")}
+        verwerk(REC, opleiding, cfg, out, oud, oud_niv, oud_vr, cache,
+                vakken, kern, examens, partims, matrix, concepten, niveaus, vragen)
+    schrijf(bronnen, vakken, kern, examens, partims, matrix, concepten, niveaus, vragen)
+
+
+def behoud(oud, oud_niv, oud_vr, opleiding, vakken, kern, examens, partims, matrix, concepten, niveaus, vragen):
+    """Neem de vakken van deze opleiding ongewijzigd over uit de huidige data."""
+    ids = [v["id"] for v in oud["vakken"] if v.get("opleiding", "geneeskunde") == opleiding]
+    vakken += [{**v, "opleiding": opleiding} for v in oud["vakken"] if v["id"] in ids]
+    for naam, lijst in (("kerncijfers", kern), ("examens", examens), ("partims", partims), ("matrix", matrix), ("concepten", concepten)):
+        lijst += [x for x in oud[naam] if x["vak"] in ids]
+    niveaus += [x for x in oud_niv if x["vak"] in ids]
+    for i in ids:
+        if i in oud_vr:
+            vragen[i] = oud_vr[i]
+
+
+def verwerk(REC, opleiding, cfg, out, oud, oud_niv, oud_vr, cache,
+            vakken, kern, examens, partims, matrix, concepten, niveaus, vragen):
     for vak, vc in cfg["vakken"].items():
-        if vak not in BEWAAR and not any(x["vak"] == vak for x in out["kerncijfers"]):
+        bewaar = opleiding == "geneeskunde" and vak in BEWAAR
+        if not bewaar and not any(x["vak"] == vak for x in out["kerncijfers"]):
             print(f"OVERGESLAGEN {vak}: geen kerncijfers in out/ (eerst compute.py en export.py draaien)")
             continue
         vakken.append({"id": vak, "naam": vc["naam"], "kort": vc["kort"], "groep": vc.get("groep", ""),
-                       "nota": vc.get("nota", ""), "weggelaten": vc.get("weggelaten", "")})
-        if vak in BEWAAR:
+                       "opleiding": opleiding, "nota": vc.get("nota", ""), "weggelaten": vc.get("weggelaten", "")})
+        if bewaar:
             for k in oud["kerncijfers"]:
                 if k["vak"] == vak:
                     kern.append({**k, "groep": vc.get("groep", "")})
@@ -133,7 +184,6 @@ def main():
         for qid, lab in labels.items():
             if qid in qs:
                 per_label.setdefault(lab, []).append(qid)
-        lijst = secties(vak)
         gebruikt = {}
         for c in res.get("niveaus", []):
             ids = sorted(per_label.get(c["concept"], []), key=lambda i: (qs[i]["jaar"], qs[i]["zit"], str(qs[i].get("n", "")).zfill(4)))
@@ -143,7 +193,7 @@ def main():
                    "jaren_lijst": ", ".join(f"{j[2:4]}-{j[7:9]}" for j in c["jaren"]), "laatst": c["laatst"],
                    "vragen": "; ".join(c["vragen"][-6:]) + (f" (+{len(c['vragen']) - 6})" if len(c["vragen"]) > 6 else ""),
                    "n_vragen": len(c["vragen"]), "letterlijk": c["letterlijk"],
-                   "theorie": theorie(vak, refs, lijst), "status": c["status"]}
+                   "theorie": theorie(vak, refs, cache), "status": c["status"]}
             if ids:
                 rij["q"] = ids
                 for i in ids:
@@ -157,7 +207,9 @@ def main():
             niveaus.append(rij)
         vragen[vak] = gebruikt
 
-    analyse = {"titel": "Oud examen analyse", "bron": cfg["bron"], "vakken": vakken, "kerncijfers": kern,
+
+def schrijf(bronnen, vakken, kern, examens, partims, matrix, concepten, niveaus, vragen):
+    analyse = {"titel": "Oud examen analyse", "bron": bronnen.get("geneeskunde", ""), "bronnen": bronnen, "vakken": vakken, "kerncijfers": kern,
                "examens": examens, "partims": partims, "matrix": matrix, "concepten": concepten}
     (DATA / "oud-examen-analyse.json").write_text(json.dumps(analyse, ensure_ascii=False, indent=1), encoding="utf8")
     (DATA / "oud-examen-niveaus.json").write_text(json.dumps(niveaus, ensure_ascii=False), encoding="utf8")

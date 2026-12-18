@@ -524,7 +524,7 @@ export default function VakkenPage() {
       <section className="space-y-3" aria-label="Meer">
         <div className="flex items-baseline gap-3"><h2 className="text-lg font-bold">Meer</h2><span className="h-px flex-1 self-center bg-slate-200 dark:bg-slate-800" aria-hidden /></div>
         <div className="grid grid-cols-2 gap-3 lg:grid-cols-4">
-          {MEER.filter((m) => opleiding === "geneeskunde" || !(m.to.startsWith("/examen") || m.to === "/analyse")).map((m) => (
+          {MEER.filter((m) => opleiding === "geneeskunde" || !m.to.startsWith("/examen")).map((m) => (
             <Link key={m.to} to={m.to} className="card flex items-center gap-3 !p-3.5">
               <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-slate-100 text-slate-700 dark:bg-slate-800 dark:text-slate-200"><Icoon naam={m.icon} size={18} /></span>
               <span className="min-w-0"><span className="block truncate text-sm font-semibold">{m.titel}</span><span className="block truncate text-xs text-slate-500 dark:text-slate-400">{m.uitleg}</span></span>

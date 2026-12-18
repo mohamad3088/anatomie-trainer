@@ -46,9 +46,9 @@ function Regel({ to, icon, end, children }: { to: string; icon: IcoonNaam; end?:
   return <NavLink to={to} end={end} className="zijbalk-regel"><Icoon naam={icon} size={17} />{children}</NavLink>;
 }
 
-/** "Oud examen analyse" bestaat alleen voor geneeskundevakken: niet tonen als tandheelkunde gekozen is. */
+/** "Oud examen analyse": de pagina toont de vakken van je eigen opleiding (geneeskunde of tandheelkunde). */
 function AnalyseRegel() {
-  return useOpleiding() === "geneeskunde" ? <Regel to="/analyse" icon="History">Oud examen analyse</Regel> : null;
+  return <Regel to="/analyse" icon="History">Oud examen analyse</Regel>;
 }
 
 /** De vakken die je volgt binnen je opleiding (en het vak dat open staat, ook van de andere opleiding), gegroepeerd per jaar. */
