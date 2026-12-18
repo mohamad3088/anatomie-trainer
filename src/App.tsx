@@ -193,6 +193,22 @@ const ThkBioOefenen = lazy(() => import("./vakken/biologie-thk/paginas/Oefenen")
 const ThkBioOud = lazy(() => import("./vakken/biologie-thk/paginas/Oud"));
 const ThkBioBegrippen = lazy(() => import("./vakken/biologie-thk/paginas/Begrippen"));
 const ThkBioWatAls = lazy(() => import("./vakken/biologie-thk/paginas/WatAls"));
+// Medische praktijkvoering: lui geladen (de vragenbank zit in een aparte chunk)
+const MpvStart = lazy(() => import("./vakken/mpv/paginas/Start"));
+const MpvSessie = lazy(() => import("./vakken/mpv/paginas/Sessie"));
+const MpvInhoud = lazy(() => import("./vakken/mpv/paginas/Lezen").then((m) => ({ default: m.Inhoudstafel })));
+const MpvLeesSectie = lazy(() => import("./vakken/mpv/paginas/Lezen").then((m) => ({ default: m.LeesSectie })));
+const MpvGroteLijn = lazy(() => import("./vakken/mpv/paginas/Lezen").then((m) => ({ default: m.GroteLijn })));
+const MpvModellen = lazy(() => import("./vakken/mpv/paginas/Modellen"));
+const MpvDiagram = lazy(() => import("./vakken/mpv/paginas/Diagram"));
+const MpvOefenen = lazy(() => import("./vakken/mpv/paginas/Oefenen"));
+const MpvOpenLijst = lazy(() => import("./vakken/mpv/paginas/Open").then((m) => ({ default: m.OpenLijst })));
+const MpvOpen = lazy(() => import("./vakken/mpv/paginas/Open").then((m) => ({ default: m.OpenDetail })));
+const MpvTrainers = lazy(() => import("./vakken/mpv/paginas/Trainers"));
+const MpvFlashcards = lazy(() => import("./vakken/mpv/paginas/Flashcards"));
+const MpvExamen = lazy(() => import("./vakken/mpv/paginas/Examen"));
+const MpvOud = lazy(() => import("./vakken/mpv/paginas/Oud"));
+const MpvRapport = lazy(() => import("./vakken/mpv/paginas/Rapport"));
 // Preventieve mondzorg (tandheelkunde) wordt pas geladen als je het vak opent
 const PmzStart = lazy(() => import("./vakken/mondzorg/paginas/Start"));
 const PmzSessie = lazy(() => import("./vakken/mondzorg/paginas/Sessie"));
@@ -314,6 +330,22 @@ export default function App() {
           <Route path="/zorg/examen" element={epi(<ZorgExamen />)} />
           <Route path="/zorg/rapport" element={epi(<ZorgRapport />)} />
           <Route path="/zorg/videos" element={<VideosPage vak="zorgtraject" />} />
+          <Route path="/mpv" element={epi(<MpvStart />)} />
+          <Route path="/mpv/sessie" element={epi(<MpvSessie />)} />
+          <Route path="/mpv/lezen" element={epi(<MpvInhoud />)} />
+          <Route path="/mpv/lezen/:sectie" element={epi(<MpvLeesSectie />)} />
+          <Route path="/mpv/grote-lijn" element={epi(<MpvGroteLijn />)} />
+          <Route path="/mpv/modellen" element={epi(<MpvModellen />)} />
+          <Route path="/mpv/diagram" element={epi(<MpvDiagram />)} />
+          <Route path="/mpv/oefenen" element={epi(<MpvOefenen />)} />
+          <Route path="/mpv/open" element={epi(<MpvOpenLijst />)} />
+          <Route path="/mpv/open/:id" element={epi(<MpvOpen />)} />
+          <Route path="/mpv/trainers" element={epi(<MpvTrainers />)} />
+          <Route path="/mpv/flashcards" element={epi(<MpvFlashcards />)} />
+          <Route path="/mpv/examen" element={epi(<MpvExamen />)} />
+          <Route path="/mpv/oud" element={epi(<MpvOud />)} />
+          <Route path="/mpv/rapport" element={epi(<MpvRapport />)} />
+          <Route path="/mpv/videos" element={<VideosPage vak="mpv" />} />
           <Route path="/spijs" element={epi(<SpijsStart />)} />
           <Route path="/spijs/sessie" element={epi(<SpijsSessie />)} />
           <Route path="/spijs/lezen" element={epi(<SpijsInhoud />)} />

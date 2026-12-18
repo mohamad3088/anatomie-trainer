@@ -4,6 +4,7 @@ import ADEM from './adem/inhoud/videos.json'
 import EPI from './epidemiologie/inhoud/videos.json'
 import ZORG from './zorgtraject/inhoud/videos.json'
 import THKBIO from './biologie-thk/inhoud/videos.json'
+import MPV from './mpv/inhoud/videos.json'
 
 /**
  * YouTube-uitleg per sectie van de samenvattingen (sleutel = sectie-id, uniek over alle vakken) en per begrip.
@@ -488,6 +489,8 @@ Object.assign(VIDEOS, EPI)
 Object.assign(VIDEOS, ZORG)
 // Biologie THK: uit scripts/thkbio/videos.mjs (sectie-id's beginnen met "bt")
 Object.assign(VIDEOS, THKBIO)
+// Medische praktijkvoering: uit scripts/mpv/import.mjs (sectie-id's beginnen met "mp")
+Object.assign(VIDEOS, MPV)
 
 /** Begrippen waarbij een video past; de eerste regel die past wint (max. 2 video's per begrip). */
 const BEGRIP_REGELS: [RegExp, VideoVerwijzing[]][] = [

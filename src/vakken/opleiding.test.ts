@@ -5,7 +5,7 @@ const vak = (id: string, extra: Partial<VakInfo>): VakInfo => ({ id: id as VakIn
 
 describe('opleidingen (geneeskunde / tandheelkunde)', () => {
   it('elk bestaand geneeskundevak blijft geneeskunde met hetzelfde groepslabel', () => {
-    const genees = ['anatomie', 'anatomie2', 'histologie', 'biochemie', 'celbiologie', 'psychologie', 'nefro', 'adem', 'biostatistiek', 'oncologie', 'epidemiologie', 'zorgtraject', 'spijs']
+    const genees = ['anatomie', 'anatomie2', 'histologie', 'biochemie', 'celbiologie', 'psychologie', 'nefro', 'adem', 'biostatistiek', 'oncologie', 'epidemiologie', 'zorgtraject', 'spijs', 'mpv']
     for (const id of genees) {
       const v = VAKKEN.find((x) => x.id === id)
       if (!v) continue // kan ontbreken als een andere chat het vak hernoemt; de rest moet kloppen

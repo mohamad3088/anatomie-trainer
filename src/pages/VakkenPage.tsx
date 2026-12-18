@@ -175,6 +175,24 @@ function useZorg(): Stand {
   }, [data]);
 }
 
+/** Medische praktijkvoering plant per concept, zoals epidemiologie; de vragenbank wordt lui geladen. */
+function useMpv(): Stand {
+  const [data, setData] = useState<{ vandaag: number; gestart: number; totaal: number; examendatum: string } | null>(null);
+  useEffect(() => {
+    // dynamisch: de vragenbank van dit vak blijft zo uit de hoofdbundel
+    void Promise.all([import("../vakken/mpv/laad"), import("../vakken/mpv/kaarten"), import("../vakken/mpv/opslag"), db.kv.get("mpv:instellingen")]).then(async ([l, k, o, kv]) => {
+      const inst = { ...o.MPV_STANDAARD, ...(kv?.value as object | undefined) };
+      const [plan, gestart] = await Promise.all([l.laadPlan(inst), db.kaarten.where("id").startsWith("mp:concept:").count()]);
+      setData({ vandaag: plan.volgorde.length, gestart, totaal: k.CONCEPT_IDS.length, examendatum: inst.examendatum });
+    });
+  }, []);
+  return useMemo(() => {
+    if (!data) return null;
+    const dagen = data.examendatum ? Math.max(0, Math.ceil((new Date(data.examendatum).getTime() - Date.now()) / 86_400_000)) : null;
+    return { vandaag: data.vandaag, gestart: data.gestart, totaal: data.totaal, dagen, eenheid: "concepten" };
+  }, [data]);
+}
+
 /** Ziekteleer spijsvertering plant per concept, zoals epidemiologie; de vragenbank wordt lui geladen. */
 function useSpijs(): Stand {
   const { kaarten, klaar } = useKaarten(0, "spijs");
@@ -294,7 +312,7 @@ function useThkBiostat(): Stand {
 }
 
 /** Een nieuw vak moet hier zijn stand aanleveren; TypeScript dwingt dat af. */
-const STAND: Record<Vak, () => Stand> = { anatomie: useAnatomie, anatomie2: useAnatomie2, biochemie: useBio, celbiologie: useCel, histologie: useHisto, psychologie: usePsy, nefro: useNefro, adem: useAdem, biostatistiek: useBiostat, oncologie: useOnco, epidemiologie: useEpi, zorgtraject: useZorg, spijs: useSpijs, "thk-biostatistiek": useThkBiostat, "ontleedkunde-thk": useThk, "biologie-thk": useThkBio, morfologie: useMorf, mondzorg: useMondzorg };
+const STAND: Record<Vak, () => Stand> = { anatomie: useAnatomie, anatomie2: useAnatomie2, biochemie: useBio, celbiologie: useCel, histologie: useHisto, psychologie: usePsy, nefro: useNefro, adem: useAdem, biostatistiek: useBiostat, oncologie: useOnco, epidemiologie: useEpi, zorgtraject: useZorg, mpv: useMpv, spijs: useSpijs, "thk-biostatistiek": useThkBiostat, "ontleedkunde-thk": useThk, "biologie-thk": useThkBio, morfologie: useMorf, mondzorg: useMondzorg };
 
 function VakKaart({ vak }: { vak: VakInfo }) {
   const useStand = STAND[vak.id];
