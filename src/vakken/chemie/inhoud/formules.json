@@ -1,0 +1,1728 @@
+[
+ {
+  "id": "CH1-f-golf",
+  "naam": "Golfvergelijking van licht",
+  "latex": "c = \\nu\\lambda \\qquad \\nu = \\frac{1}{T} = \\frac{c}{\\lambda}",
+  "wanneer": "Omrekenen tussen golflengte en frequentie van licht (bv. voor je E = hν gebruikt).",
+  "grootheden": [
+   {
+    "symbool": "c",
+    "betekenis": "lichtsnelheid in vacuüm (3·10⁸)",
+    "eenheid": "m/s"
+   },
+   {
+    "symbool": "\\nu",
+    "betekenis": "frequentie",
+    "eenheid": "Hz = s⁻¹"
+   },
+   {
+    "symbool": "\\lambda",
+    "betekenis": "golflengte",
+    "eenheid": "m"
+   },
+   {
+    "symbool": "T",
+    "betekenis": "periode",
+    "eenheid": "s"
+   }
+  ],
+  "aannames": [
+   "Licht in vacuüm"
+  ],
+  "opExamen": false,
+  "hoofdstuk": "CH1",
+  "bron": "H1 › Licht: golf én deeltje"
+ },
+ {
+  "id": "CH1-f-planck",
+  "naam": "Energie van een foton (Planck)",
+  "latex": "E = h\\nu = \\frac{hc}{\\lambda}",
+  "wanneer": "Energie van één foton uit zijn frequentie of golflengte; ook omgekeerd: welke golflengte hoort bij een energiesprong (overgang tussen niveaus, HOMO→LUMO).",
+  "grootheden": [
+   {
+    "symbool": "E",
+    "betekenis": "energie van één foton",
+    "eenheid": "J"
+   },
+   {
+    "symbool": "h",
+    "betekenis": "constante van Planck (6,626·10⁻³⁴)",
+    "eenheid": "J·s"
+   },
+   {
+    "symbool": "\\nu",
+    "betekenis": "frequentie",
+    "eenheid": "Hz"
+   },
+   {
+    "symbool": "c",
+    "betekenis": "lichtsnelheid (3·10⁸)",
+    "eenheid": "m/s"
+   },
+   {
+    "symbool": "\\lambda",
+    "betekenis": "golflengte",
+    "eenheid": "m"
+   }
+  ],
+  "aannames": [
+   "Per foton; voor een mol fotonen vermenigvuldig je met N_A"
+  ],
+  "opExamen": false,
+  "hoofdstuk": "CH1",
+  "bron": "H1 › Licht: golf én deeltje · Z1 formuletabel"
+ },
+ {
+  "id": "CH4-f-1240",
+  "naam": "Golflengte uit energie in eV",
+  "latex": "\\lambda = \\frac{ch}{E} \\qquad \\lambda\\,[\\mathrm{nm}] = \\frac{1240}{E\\,[\\mathrm{eV}]}",
+  "wanneer": "Snel de geabsorbeerde golflengte bepalen bij een HOMO–LUMO-sprong in eV, en beslissen of die in het UV (< 400 nm) of in het zichtbare valt (kleur, bleaching, tandverkleuring).",
+  "grootheden": [
+   {
+    "symbool": "\\lambda",
+    "betekenis": "golflengte van het geabsorbeerde licht",
+    "eenheid": "nm"
+   },
+   {
+    "symbool": "E",
+    "betekenis": "energiesprong (bv. HOMO→LUMO)",
+    "eenheid": "eV (1 eV = 1,602·10⁻¹⁹ J)"
+   }
+  ],
+  "aannames": [
+   "1240 is hc uitgedrukt in eV·nm"
+  ],
+  "opExamen": false,
+  "hoofdstuk": "CH4",
+  "bron": "H4 › Principe: selectieve absorptie · Z1 formuletabel"
+ },
+ {
+  "id": "CH1-f-debroglie",
+  "naam": "Golflengte van een deeltje (de Broglie)",
+  "latex": "\\lambda = \\frac{h}{mv}",
+  "wanneer": "Aantonen dat een elektron golfeigenschappen heeft (golflengte van atoomformaat), terwijl een macroscopisch voorwerp een verwaarloosbare golflengte heeft.",
+  "grootheden": [
+   {
+    "symbool": "\\lambda",
+    "betekenis": "golflengte van het deeltje",
+    "eenheid": "m"
+   },
+   {
+    "symbool": "h",
+    "betekenis": "constante van Planck",
+    "eenheid": "J·s"
+   },
+   {
+    "symbool": "m",
+    "betekenis": "massa van het deeltje",
+    "eenheid": "kg"
+   },
+   {
+    "symbool": "v",
+    "betekenis": "snelheid",
+    "eenheid": "m/s"
+   }
+  ],
+  "aannames": [],
+  "opExamen": false,
+  "hoofdstuk": "CH1",
+  "bron": "H1 › Het elektron als golf: de Broglie"
+ },
+ {
+  "id": "CH1-f-energieniveaus",
+  "naam": "Energieniveaus van het waterstofatoom",
+  "latex": "E_n = -\\frac{m_e e^4}{8\\varepsilon_0^2 h^2 n^2}, \\qquad n = 1, 2, 3, \\ldots",
+  "wanneer": "Redeneren over de energie van een niveau: hoe kleiner n, hoe negatiever en stabieler; de energie van een overgang is het verschil tussen twee niveaus.",
+  "grootheden": [
+   {
+    "symbool": "E_n",
+    "betekenis": "energie van niveau n (referentie 0 = proton en elektron oneindig ver uit elkaar)",
+    "eenheid": "J"
+   },
+   {
+    "symbool": "n",
+    "betekenis": "hoofdkwantumgetal",
+    "eenheid": "–"
+   },
+   {
+    "symbool": "m_e",
+    "betekenis": "massa van het elektron",
+    "eenheid": "kg"
+   },
+   {
+    "symbool": "e",
+    "betekenis": "elementaire lading",
+    "eenheid": "C"
+   },
+   {
+    "symbool": "\\varepsilon_0",
+    "betekenis": "permittiviteit van vacuüm",
+    "eenheid": "F/m"
+   }
+  ],
+  "aannames": [
+   "Eén-elektronsysteem (H): de energie hangt alleen van n af",
+   "De afleiding (Schrödinger) hoef je niet te kunnen"
+  ],
+  "opExamen": false,
+  "hoofdstuk": "CH1",
+  "bron": "H1 › Randvoorwaarde en kwantisatie"
+ },
+ {
+  "id": "CH1-f-kansdichtheid",
+  "naam": "Kans om het elektron te vinden",
+  "latex": "dP = \\Psi^2(x,y,z)\\,dV",
+  "wanneer": "Interpreteren wat een orbitaal is: Ψ² is de kansdichtheid om het elektron in een klein volume dV aan te treffen.",
+  "grootheden": [
+   {
+    "symbool": "dP",
+    "betekenis": "kans om het elektron in dV te vinden",
+    "eenheid": "–"
+   },
+   {
+    "symbool": "\\Psi",
+    "betekenis": "golffunctie (orbitaal)",
+    "eenheid": "m^{-3/2}"
+   },
+   {
+    "symbool": "dV",
+    "betekenis": "klein volume-element",
+    "eenheid": "m³"
+   }
+  ],
+  "aannames": [],
+  "opExamen": false,
+  "hoofdstuk": "CH1",
+  "bron": "H1 › De Schrödingervergelijking: van golfvergelijking naar orbitaal"
+ },
+ {
+  "id": "CH2-f-coulomb",
+  "naam": "Coulombenergie van een ionpaar",
+  "latex": "E = k\\,\\frac{Q_1 Q_2}{r} = \\left(\\frac{e^2}{4\\pi\\varepsilon_0}\\right)\\frac{Q_1 Q_2}{r} = 2{,}31\\cdot 10^{-28}\\ \\text{J·m}\\;\\frac{Q_1 Q_2}{r}",
+  "wanneer": "Energie van één ionpaar; inzien dat de binding sterker is bij grotere ladingen en kleinere afstand (kleinere ionen).",
+  "grootheden": [
+   {
+    "symbool": "E",
+    "betekenis": "energie van het ionpaar (negatief = aantrekking)",
+    "eenheid": "J"
+   },
+   {
+    "symbool": "Q_1, Q_2",
+    "betekenis": "ladingen van de ionen in eenheden van e (bv. +1, −1)",
+    "eenheid": "–"
+   },
+   {
+    "symbool": "r",
+    "betekenis": "afstand tussen de kernen (som van de ionstralen)",
+    "eenheid": "m"
+   },
+   {
+    "symbool": "k",
+    "betekenis": "e²/(4πε₀) = 2,31·10⁻²⁸",
+    "eenheid": "J·m"
+   }
+  ],
+  "aannames": [
+   "Puntladingen"
+  ],
+  "opExamen": false,
+  "hoofdstuk": "CH2",
+  "bron": "H2 › De ionische binding tussen twee ionen"
+ },
+ {
+  "id": "CH2-f-roosterenergie",
+  "naam": "Roosterenergie",
+  "latex": "U = -N_A\\,k\\,\\frac{Q_1 Q_2}{r_0}\\,M",
+  "wanneer": "Kwalitatief: de roosterenergie stijgt met de lading en daalt met de afstand tussen de ionen. Daarmee verklaar je waarom fluorapatiet minder oplost dan hydroxyapatiet en chloroapatiet meer.",
+  "grootheden": [
+   {
+    "symbool": "U",
+    "betekenis": "roosterenergie",
+    "eenheid": "J/mol"
+   },
+   {
+    "symbool": "N_A",
+    "betekenis": "getal van Avogadro (6,02·10²³)",
+    "eenheid": "mol⁻¹"
+   },
+   {
+    "symbool": "k",
+    "betekenis": "e²/(4πε₀)",
+    "eenheid": "J·m"
+   },
+   {
+    "symbool": "Q_1, Q_2",
+    "betekenis": "ladingen van de ionen",
+    "eenheid": "–"
+   },
+   {
+    "symbool": "r_0",
+    "betekenis": "evenwichtsafstand tussen de ionen",
+    "eenheid": "m"
+   },
+   {
+    "symbool": "M",
+    "betekenis": "Madelungconstante (hangt af van de roostergeometrie) — géén massa",
+    "eenheid": "–"
+   }
+  ],
+  "aannames": [
+   "De formule staat in het formularium, de betekenis van de symbolen niet"
+  ],
+  "opExamen": false,
+  "hoofdstuk": "CH2",
+  "bron": "H2 › Van ionpaar naar rooster: de roosterenergie · H2 › Waarvan hangt U af?"
+ },
+ {
+  "id": "CH3-f-dichtheid-fcc",
+  "naam": "Dichtheid uit de eenheidscel (FCC)",
+  "latex": "\\rho = \\frac{m}{V} = \\frac{4\\,M}{8^{3/2}\\,N_A\\, r^3}",
+  "wanneer": "De dichtheid van een FCC-metaal (bv. koper, 8,89 g/cm³) berekenen uit de molaire massa en de atoomstraal: 4 atomen per eenheidscel, ribbe b = √8 · r.",
+  "grootheden": [
+   {
+    "symbool": "\\rho",
+    "betekenis": "dichtheid",
+    "eenheid": "g/cm³"
+   },
+   {
+    "symbool": "M",
+    "betekenis": "molaire massa van het metaal",
+    "eenheid": "g/mol"
+   },
+   {
+    "symbool": "N_A",
+    "betekenis": "getal van Avogadro",
+    "eenheid": "mol⁻¹"
+   },
+   {
+    "symbool": "r",
+    "betekenis": "atoomstraal",
+    "eenheid": "cm"
+   }
+  ],
+  "aannames": [
+   "FCC-stapeling: 4 atomen per eenheidscel, atomen raken elkaar langs de vlakdiagonaal"
+  ],
+  "opExamen": false,
+  "hoofdstuk": "CH3",
+  "bron": "H3 › De dichtheid berekenen uit de eenheidscel"
+ },
+ {
+  "id": "CH3-f-spanning-rek",
+  "naam": "Spanning en rek (trekproef)",
+  "latex": "\\sigma = \\frac{F}{A} \\qquad \\varepsilon = \\frac{\\Delta L}{L_0}",
+  "wanneer": "Een stress-strain curve lezen: sterkte (σ_y) en vervormbaarheid (ε_f) van een metaal vergelijken.",
+  "grootheden": [
+   {
+    "symbool": "\\sigma",
+    "betekenis": "spanning",
+    "eenheid": "Pa = N/m²"
+   },
+   {
+    "symbool": "F",
+    "betekenis": "trekkracht",
+    "eenheid": "N"
+   },
+   {
+    "symbool": "A",
+    "betekenis": "doorsnede van het proefstuk",
+    "eenheid": "m²"
+   },
+   {
+    "symbool": "\\varepsilon",
+    "betekenis": "rek (relatieve verlenging)",
+    "eenheid": "–"
+   },
+   {
+    "symbool": "L_0, \\Delta L",
+    "betekenis": "beginlengte en verlenging",
+    "eenheid": "m"
+   }
+  ],
+  "aannames": [],
+  "opExamen": false,
+  "hoofdstuk": "CH3",
+  "bron": "H3 › De trekproef: spanning en rek"
+ },
+ {
+  "id": "CH3-f-hefboom",
+  "naam": "Hefboomregel",
+  "latex": "W_L = \\frac{C_\\alpha - C_0}{C_\\alpha - C_L} \\qquad W_\\alpha = \\frac{C_0 - C_L}{C_\\alpha - C_L} \\qquad W_L + W_\\alpha = 1",
+  "wanneer": "In een tweefasengebied van een binair fasediagram de massafracties van de twee fasen berekenen (hoeveel vloeibaar kwik in een amalgaam, hoeveel α bij een gegeven T, minimum % Ag). Ook voor druppels tegenover eutectische structuur, net boven de eutectische temperatuur.",
+  "grootheden": [
+   {
+    "symbool": "W_L, W_\\alpha",
+    "betekenis": "massafractie vloeistof en vaste fase α",
+    "eenheid": "–"
+   },
+   {
+    "symbool": "C_0",
+    "betekenis": "globale samenstelling van de legering",
+    "eenheid": "massa%"
+   },
+   {
+    "symbool": "C_L",
+    "betekenis": "samenstelling van de vloeistof (snijpunt verbindingslijn met liquidus)",
+    "eenheid": "massa%"
+   },
+   {
+    "symbool": "C_\\alpha",
+    "betekenis": "samenstelling van de vaste fase (snijpunt met solidus/solvus)",
+    "eenheid": "massa%"
+   }
+  ],
+  "aannames": [
+   "Alleen in een tweefasengebied, op een horizontale verbindingslijn bij de gevraagde T",
+   "Het stuk tegenover een fase geeft de fractie van die fase",
+   "Werk in massa% als de fracties in massa gevraagd worden (let op de as: massa% of atoom%)"
+  ],
+  "opExamen": false,
+  "hoofdstuk": "CH3",
+  "bron": "H3 › Een binair fasediagram lezen: Cu–Ni · H3 › Intermetallische verbindingen: het Ag–Hg-diagram · Z1 formuletabel"
+ },
+ {
+  "id": "CH4-f-bindingsorde",
+  "naam": "Bindingsorde (MO-theorie)",
+  "latex": "\\text{bindingsorde} = \\frac{n_{\\text{bindend}} - n_{\\text{antibindend}}}{2}",
+  "wanneer": "Uit een ingevuld MO-diagram beslissen of een diatomaire molecule of ion bestaat (orde > 0) en hoe sterk de binding is (He₂⁺, Be₂⁺, O₂, N₂ …).",
+  "grootheden": [
+   {
+    "symbool": "n_{\\text{bindend}}",
+    "betekenis": "aantal elektronen in bindende MO's",
+    "eenheid": "–"
+   },
+   {
+    "symbool": "n_{\\text{antibindend}}",
+    "betekenis": "aantal elektronen in antibindende MO's",
+    "eenheid": "–"
+   }
+  ],
+  "aannames": [
+   "Bindingsorde 0: de molecule bestaat niet; hoe hoger, hoe korter en sterker de binding"
+  ],
+  "opExamen": false,
+  "hoofdstuk": "CH4",
+  "bron": "H4 › Energiediagram en bindingsorde · Z1 formuletabel"
+ },
+ {
+  "id": "CH4-f-sterisch-getal",
+  "naam": "Sterisch getal",
+  "latex": "SG = \\text{aantal gebonden atomen} + \\text{aantal vrije elektronenparen}",
+  "wanneer": "De hybridisatie en geometrie van een atoom bepalen uit een Lewisstructuur: 2 = sp (lineair, 180°), 3 = sp² (trigonaal vlak, 120°), 4 = sp³ (tetraëder, 109,5°).",
+  "grootheden": [
+   {
+    "symbool": "SG",
+    "betekenis": "sterisch getal (aantal elektrondomeinen)",
+    "eenheid": "–"
+   }
+  ],
+  "aannames": [
+   "Een dubbele of drievoudige binding telt als één domein",
+   "Vrije elektronenparen tellen mee"
+  ],
+  "opExamen": false,
+  "hoofdstuk": "CH4",
+  "bron": "H4 › Het sterisch getal bepaalt de hybridisatie"
+ },
+ {
+  "id": "CH5-f-druk",
+  "naam": "Druk en hydrostatische druk",
+  "latex": "p = \\frac{F}{A} \\qquad p = \\rho g h \\qquad 760\\ \\mathrm{Torr} = 1\\ \\mathrm{atm} \\cong 101\\,300\\ \\mathrm{Pa}",
+  "wanneer": "Druk van een vloeistofkolom (barometer, osmotische kolom) en omrekenen tussen drukeenheden.",
+  "grootheden": [
+   {
+    "symbool": "p",
+    "betekenis": "druk",
+    "eenheid": "Pa (of atm, Torr)"
+   },
+   {
+    "symbool": "F",
+    "betekenis": "kracht",
+    "eenheid": "N"
+   },
+   {
+    "symbool": "A",
+    "betekenis": "oppervlakte",
+    "eenheid": "m²"
+   },
+   {
+    "symbool": "\\rho",
+    "betekenis": "dichtheid van de vloeistof",
+    "eenheid": "kg/m³"
+   },
+   {
+    "symbool": "g",
+    "betekenis": "valversnelling",
+    "eenheid": "m/s²"
+   },
+   {
+    "symbool": "h",
+    "betekenis": "hoogte van de kolom",
+    "eenheid": "m"
+   }
+  ],
+  "aannames": [
+   "1 Torr = 1 mm Hg"
+  ],
+  "opExamen": false,
+  "hoofdstuk": "CH5",
+  "bron": "H5 › Gasdruk en eenheden"
+ },
+ {
+  "id": "CH5-f-kelvin",
+  "naam": "Absolute temperatuur",
+  "latex": "T\\,[\\mathrm{K}] = 273{,}15 + T\\,[^\\circ\\mathrm{C}]",
+  "wanneer": "Altijd vóór je T invult in de gaswet, π = M_tRT, K = e^(−ΔG°/RT) of de van 't Hoff-formule.",
+  "grootheden": [
+   {
+    "symbool": "T",
+    "betekenis": "temperatuur",
+    "eenheid": "K of °C"
+   }
+  ],
+  "aannames": [],
+  "opExamen": false,
+  "hoofdstuk": "CH5",
+  "bron": "H5 › Gaswetten en de absolute temperatuur"
+ },
+ {
+  "id": "CH5-f-gaswet",
+  "naam": "Algemene (ideale) gaswet",
+  "latex": "pV = nRT \\qquad V_m = \\frac{RT}{p} = 22{,}4\\ \\mathrm{L/mol}\\ (0\\ ^\\circ\\mathrm{C},\\ 1\\ \\mathrm{atm})",
+  "wanneer": "Druk, volume, hoeveelheid of temperatuur van een gas berekenen als de andere drie gekend zijn (bv. hoeveel mol waterdamp in een kamer).",
+  "grootheden": [
+   {
+    "symbool": "p",
+    "betekenis": "druk",
+    "eenheid": "Pa (met R = 8,31) of atm (met R = 0,08206)"
+   },
+   {
+    "symbool": "V",
+    "betekenis": "volume",
+    "eenheid": "m³ (met R = 8,31) of L (met R = 0,08206)"
+   },
+   {
+    "symbool": "n",
+    "betekenis": "hoeveelheid gas",
+    "eenheid": "mol"
+   },
+   {
+    "symbool": "R",
+    "betekenis": "gasconstante: 8,31451 J K⁻¹ mol⁻¹ of 0,08206 L atm K⁻¹ mol⁻¹",
+    "eenheid": "volgens de eenheden"
+   },
+   {
+    "symbool": "T",
+    "betekenis": "absolute temperatuur",
+    "eenheid": "K"
+   }
+  ],
+  "aannames": [
+   "Ideaal gas: geen interacties, verwaarloosbaar eigen volume",
+   "T altijd in kelvin; R kiezen volgens de eenheden"
+  ],
+  "opExamen": false,
+  "hoofdstuk": "CH5",
+  "bron": "H5 › De algemene (ideale) gaswet · Z1 formuletabel"
+ },
+ {
+  "id": "CH5-f-dalton",
+  "naam": "Wet van Dalton (partiële drukken)",
+  "latex": "p_t = p_A + p_B + \\dots = (n_A + n_B + \\dots)\\frac{RT}{V} \\qquad p_A = X_A\\,p_t",
+  "wanneer": "Totale druk van een gasmengsel of de partiële druk van één gas (bv. O₂ in lucht: 0,21 × 760 = 160 Torr, nodig voor Henry).",
+  "grootheden": [
+   {
+    "symbool": "p_t",
+    "betekenis": "totale druk",
+    "eenheid": "atm, Torr of Pa"
+   },
+   {
+    "symbool": "p_A",
+    "betekenis": "partiële druk van gas A",
+    "eenheid": "atm, Torr of Pa"
+   },
+   {
+    "symbool": "X_A",
+    "betekenis": "molfractie van A (= volumefractie bij ideale gassen)",
+    "eenheid": "–"
+   },
+   {
+    "symbool": "n_A",
+    "betekenis": "hoeveelheid A",
+    "eenheid": "mol"
+   }
+  ],
+  "aannames": [
+   "Ideale gassen: elk gas gedraagt zich alsof het alleen het volume inneemt"
+  ],
+  "opExamen": false,
+  "hoofdstuk": "CH5",
+  "bron": "H5 › Gasmengsels: de wet van Dalton · H8 › Geval 1: de wet van Henry (gassen in oplossing)"
+ },
+ {
+  "id": "CH5-f-oppervlaktespanning",
+  "naam": "Oppervlaktespanning",
+  "latex": "\\sigma = \\frac{dw}{dA} = \\frac{F}{2l}",
+  "wanneer": "Definitie van oppervlaktespanning (arbeid per nieuw oppervlak) en de meting met een staafje dat een vloeistoffilm uitrekt (twee zijden: factor 2).",
+  "grootheden": [
+   {
+    "symbool": "\\sigma",
+    "betekenis": "oppervlaktespanning",
+    "eenheid": "J/m² = N/m"
+   },
+   {
+    "symbool": "dw",
+    "betekenis": "arbeid",
+    "eenheid": "J"
+   },
+   {
+    "symbool": "dA",
+    "betekenis": "nieuw oppervlak",
+    "eenheid": "m²"
+   },
+   {
+    "symbool": "F",
+    "betekenis": "kracht op het staafje",
+    "eenheid": "N"
+   },
+   {
+    "symbool": "l",
+    "betekenis": "lengte van het staafje",
+    "eenheid": "m"
+   }
+  ],
+  "aannames": [
+   "De film heeft twee zijden"
+  ],
+  "opExamen": false,
+  "hoofdstuk": "CH5",
+  "bron": "H5 › Oppervlaktespanning"
+ },
+ {
+  "id": "CH6-f-k-uitdrukking",
+  "naam": "Evenwichtsconstante",
+  "latex": "aA + bB \\rightleftharpoons xX + yY \\qquad K_{ev} = \\frac{[X]^x\\,[Y]^y}{[A]^a\\,[B]^b}",
+  "wanneer": "De evenwichtsvergelijking opstellen om met Le Châtelier te redeneren (verdunnen, druk, toevoegen of wegnemen) of evenwichtsconcentraties te berekenen.",
+  "grootheden": [
+   {
+    "symbool": "K_{ev}",
+    "betekenis": "evenwichtsconstante",
+    "eenheid": "– (concentraties in mol/L, gassen als partiële druk in atm)"
+   },
+   {
+    "symbool": "[X]",
+    "betekenis": "evenwichtsconcentratie",
+    "eenheid": "mol/L"
+   },
+   {
+    "symbool": "a, b, x, y",
+    "betekenis": "stoichiometrische coëfficiënten (als exponent)",
+    "eenheid": "–"
+   }
+  ],
+  "aannames": [
+   "Solvent (water) en vaste stoffen staan niet in K (ze dragen niet bij tot de mengentropie)",
+   "K legt de verhouding vast, niet de concentraties zelf; alleen T verandert K"
+  ],
+  "opExamen": false,
+  "hoofdstuk": "CH6",
+  "bron": "H6 › 6.1 Inleiding · H6 › Het chemisch evenwicht samengevat · H6 › Mengentropie: waarom er altijd een evenwicht is"
+ },
+ {
+  "id": "CH6-f-gibbs",
+  "naam": "Gibbs vrije energie",
+  "latex": "\\Delta G^\\circ = \\Delta H^\\circ - T\\,\\Delta S^\\circ",
+  "wanneer": "Beslissen of een reactie spontaan is (ΔG° < 0) en ΔG° berekenen uit ΔH° en ΔS°, als stap naar K.",
+  "grootheden": [
+   {
+    "symbool": "\\Delta G^\\circ",
+    "betekenis": "standaard reactie-Gibbs-energie",
+    "eenheid": "kJ/mol"
+   },
+   {
+    "symbool": "\\Delta H^\\circ",
+    "betekenis": "reactie-enthalpie (< 0 exotherm)",
+    "eenheid": "kJ/mol"
+   },
+   {
+    "symbool": "\\Delta S^\\circ",
+    "betekenis": "reactie-entropie",
+    "eenheid": "J/(mol·K) — omzetten naar kJ"
+   },
+   {
+    "symbool": "T",
+    "betekenis": "absolute temperatuur",
+    "eenheid": "K"
+   }
+  ],
+  "aannames": [
+   "Let op de eenheden: ΔS° meestal in J, ΔH° in kJ"
+  ],
+  "opExamen": false,
+  "hoofdstuk": "CH6",
+  "bron": "H6 › 6.2 Principes · H6 › Waarom ΔG < 0 de voorwaarde is · Z1 formuletabel"
+ },
+ {
+  "id": "CH6-f-k-deltag",
+  "naam": "Evenwichtsconstante uit ΔG°",
+  "latex": "K_{ev} = e^{-\\Delta G^\\circ / RT}",
+  "wanneer": "De ligging van een evenwicht bepalen uit ΔG°: ΔG° = 0 geeft K = 1 (omzetting A → B van 0,5); ΔG° < −17 kJ/mol geeft K > 1000 (aflopend); ΔG° > +17 kJ/mol geeft K < 0,001.",
+  "grootheden": [
+   {
+    "symbool": "K_{ev}",
+    "betekenis": "evenwichtsconstante",
+    "eenheid": "–"
+   },
+   {
+    "symbool": "\\Delta G^\\circ",
+    "betekenis": "standaard reactie-Gibbs-energie",
+    "eenheid": "J/mol"
+   },
+   {
+    "symbool": "R",
+    "betekenis": "gasconstante 8,31",
+    "eenheid": "J K⁻¹ mol⁻¹"
+   },
+   {
+    "symbool": "T",
+    "betekenis": "absolute temperatuur",
+    "eenheid": "K"
+   }
+  ],
+  "aannames": [
+   "ΔG° in J/mol als R in J"
+  ],
+  "opExamen": false,
+  "hoofdstuk": "CH6",
+  "bron": "H6 › Hoofdstuk 6: Thermodynamica · H6 › Ligging van het evenwicht · Z1 formuletabel"
+ },
+ {
+  "id": "CH6-f-bindingsenergie",
+  "naam": "ΔH° uit bindingsenergieën",
+  "latex": "\\Delta H^\\circ = \\sum E_{\\text{gebroken bindingen}} - \\sum E_{\\text{gevormde bindingen}}",
+  "wanneer": "De reactie-enthalpie schatten uit een tabel van bindingsenergieën (bv. verbranding van methaan: −810 kJ/mol).",
+  "grootheden": [
+   {
+    "symbool": "\\Delta H^\\circ",
+    "betekenis": "reactie-enthalpie",
+    "eenheid": "kJ/mol"
+   },
+   {
+    "symbool": "E",
+    "betekenis": "bindingsenergie (positief: energie nodig om te breken)",
+    "eenheid": "kJ/mol"
+   }
+  ],
+  "aannames": [
+   "Gemiddelde bindingsenergieën: het resultaat is een benadering"
+  ],
+  "opExamen": false,
+  "hoofdstuk": "CH6",
+  "bron": "H6 › ΔH° uit bindingsenergieën"
+ },
+ {
+  "id": "CH6-f-hess",
+  "naam": "ΔH° uit vormingsenthalpieën (wet van Hess)",
+  "latex": "\\Delta H^\\circ = \\sum_p n_p\\,\\Delta H^\\circ_{f,p} - \\sum_r n_r\\,\\Delta H^\\circ_{f,r}",
+  "wanneer": "De reactie-enthalpie berekenen uit getabelleerde vormingsenthalpieën, of omgekeerd een onbekende ΔH_f° halen uit een gemeten reactiewarmte (wet van Hess).",
+  "grootheden": [
+   {
+    "symbool": "\\Delta H^\\circ_f",
+    "betekenis": "standaard vormingsenthalpie (0 voor elementen in hun standaardtoestand)",
+    "eenheid": "kJ/mol"
+   },
+   {
+    "symbool": "n_p, n_r",
+    "betekenis": "stoichiometrische coëfficiënten van producten en reagentia",
+    "eenheid": "–"
+   }
+  ],
+  "aannames": [
+   "ΔH is een toestandsfunctie: de weg doet er niet toe"
+  ],
+  "opExamen": false,
+  "hoofdstuk": "CH6",
+  "bron": "H6 › ΔH° uit vormingsenthalpieën · H6 › De wet van Hess · Z1 formuletabel"
+ },
+ {
+  "id": "CH6-f-calorimetrie",
+  "naam": "Reactiewarmte meten",
+  "latex": "\\Delta H^\\circ = C_p\\,\\Delta T",
+  "wanneer": "Een reactie-enthalpie bepalen uit de temperatuurstijging in een calorimeter.",
+  "grootheden": [
+   {
+    "symbool": "C_p",
+    "betekenis": "warmtecapaciteit van de calorimeter (bij constante druk)",
+    "eenheid": "kJ/K"
+   },
+   {
+    "symbool": "\\Delta T",
+    "betekenis": "temperatuursverandering",
+    "eenheid": "K"
+   }
+  ],
+  "aannames": [
+   "1e hoofdwet: de gemeten warmte is één op één de enthalpieverandering"
+  ],
+  "opExamen": false,
+  "hoofdstuk": "CH6",
+  "bron": "H6 › Reactiewarmte meten"
+ },
+ {
+  "id": "CH6-f-entropie",
+  "naam": "Entropie: Boltzmann en reactie-entropie",
+  "latex": "S = k_B \\ln \\Omega \\qquad \\Delta S^\\circ = \\sum_p n_p\\,S^\\circ_p - \\sum_r n_r\\,S^\\circ_r",
+  "wanneer": "Begrijpen waarom mengen de entropie verhoogt (meer microtoestanden) en ΔS° van een reactie berekenen uit absolute entropieën.",
+  "grootheden": [
+   {
+    "symbool": "S",
+    "betekenis": "entropie",
+    "eenheid": "J/K (S° in J K⁻¹ mol⁻¹)"
+   },
+   {
+    "symbool": "k_B",
+    "betekenis": "constante van Boltzmann (1,38·10⁻²³)",
+    "eenheid": "J/K"
+   },
+   {
+    "symbool": "\\Omega",
+    "betekenis": "aantal microtoestanden",
+    "eenheid": "–"
+   }
+  ],
+  "aannames": [
+   "3e hoofdwet: S = 0 voor een zuivere kristallijne stof bij 0 K"
+  ],
+  "opExamen": false,
+  "hoofdstuk": "CH6",
+  "bron": "H6 › De entropie van zuivere stoffen · H6 › ΔS° van een reactie"
+ },
+ {
+  "id": "CH6-f-somgeving",
+  "naam": "Entropieverandering van de omgeving",
+  "latex": "\\Delta S_{omg} = -\\frac{\\Delta H^\\circ}{T}",
+  "wanneer": "Uitleggen waarom ΔG < 0 de voorwaarde voor spontaniteit is (ΔS_univ = ΔS° + ΔS_omg > 0) en waarom een exotherme reactie de entropie van de omgeving verhoogt.",
+  "grootheden": [
+   {
+    "symbool": "\\Delta S_{omg}",
+    "betekenis": "entropieverandering van de omgeving",
+    "eenheid": "J/(mol·K)"
+   },
+   {
+    "symbool": "\\Delta H^\\circ",
+    "betekenis": "reactie-enthalpie van het systeem",
+    "eenheid": "J/mol"
+   },
+   {
+    "symbool": "T",
+    "betekenis": "absolute temperatuur",
+    "eenheid": "K"
+   }
+  ],
+  "aannames": [
+   "Aanvaard zonder bewijs"
+  ],
+  "opExamen": false,
+  "hoofdstuk": "CH6",
+  "bron": "H6 › De drie hoofdwetten · H6 › Waarom ΔG < 0 de voorwaarde is"
+ },
+ {
+  "id": "CH6-f-vanthoff-rechte",
+  "naam": "ln K tegen 1/T (van 't Hoff-rechte)",
+  "latex": "\\ln K_{ev} = -\\frac{\\Delta H^\\circ}{RT} + \\frac{\\Delta S^\\circ}{R}",
+  "wanneer": "Redeneren hoe K verandert met T (endotherm: K stijgt met T; exotherm: K daalt) en ΔH° en ΔS° experimenteel halen uit de helling (−ΔH°/R) en het intercept (ΔS°/R).",
+  "grootheden": [
+   {
+    "symbool": "K_{ev}",
+    "betekenis": "evenwichtsconstante",
+    "eenheid": "–"
+   },
+   {
+    "symbool": "\\Delta H^\\circ",
+    "betekenis": "reactie-enthalpie",
+    "eenheid": "J/mol"
+   },
+   {
+    "symbool": "\\Delta S^\\circ",
+    "betekenis": "reactie-entropie",
+    "eenheid": "J/(mol·K)"
+   },
+   {
+    "symbool": "T",
+    "betekenis": "absolute temperatuur",
+    "eenheid": "K"
+   }
+  ],
+  "aannames": [
+   "ΔH° en ΔS° onafhankelijk van T (slechts beperkt geldig)",
+   "Naar rechts op de 1/T-as daalt T"
+  ],
+  "opExamen": false,
+  "hoofdstuk": "CH6",
+  "bron": "H6 › Invloed van de temperatuur"
+ },
+ {
+  "id": "CH6-f-k-andere-t",
+  "naam": "K bij een andere temperatuur",
+  "latex": "\\ln K_{T_2} - \\ln K_{T_1} = -\\frac{\\Delta H^\\circ}{R}\\left(\\frac{1}{T_2} - \\frac{1}{T_1}\\right) \\qquad K_{T_2} = K_{T_1}\\, e^{-\\frac{\\Delta H^\\circ}{R}\\left(\\frac{1}{T_2} - \\frac{1}{T_1}\\right)}",
+  "wanneer": "K bij een tweede temperatuur berekenen uit K bij één temperatuur en ΔH° (Haber-Bosch bij 350 °C, K_w bij 70 °C).",
+  "grootheden": [
+   {
+    "symbool": "K_{T_1}, K_{T_2}",
+    "betekenis": "evenwichtsconstante bij T₁ en T₂",
+    "eenheid": "–"
+   },
+   {
+    "symbool": "\\Delta H^\\circ",
+    "betekenis": "reactie-enthalpie (met teken invullen)",
+    "eenheid": "J/mol"
+   },
+   {
+    "symbool": "R",
+    "betekenis": "8,31",
+    "eenheid": "J K⁻¹ mol⁻¹"
+   },
+   {
+    "symbool": "T_1, T_2",
+    "betekenis": "temperaturen",
+    "eenheid": "K"
+   }
+  ],
+  "aannames": [
+   "ΔH° onafhankelijk van T",
+   "Staat in het formularium; niet van buiten kennen (op het examen krijg je ze niet)"
+  ],
+  "opExamen": false,
+  "hoofdstuk": "CH6",
+  "bron": "H6 › Invloed van de temperatuur · Z1 (opmerking onder de formuletabel)"
+ },
+ {
+  "id": "CH6-f-omzettingsgraad-associatie",
+  "naam": "Omzettingsgraad bij een associatie A + B ⇌ D",
+  "latex": "K_{ev} = \\frac{\\alpha C_0}{(1-\\alpha)^2 C_0^2} = \\frac{\\alpha}{(1-\\alpha)^2\\,C_0}",
+  "wanneer": "Inzien hoe de omzettingsgraad afhangt van de beginconcentratie: bij een associatie stijgt α met C₀ (verdunnen geeft minder product), bij een dissociatie daalt de dissociatiegraad met C₀.",
+  "grootheden": [
+   {
+    "symbool": "\\alpha",
+    "betekenis": "omzettingsgraad",
+    "eenheid": "–"
+   },
+   {
+    "symbool": "C_0",
+    "betekenis": "beginconcentratie van A en B",
+    "eenheid": "mol/L"
+   },
+   {
+    "symbool": "K_{ev}",
+    "betekenis": "evenwichtsconstante",
+    "eenheid": "L/mol"
+   }
+  ],
+  "aannames": [
+   "[A]₀ = [B]₀ = C₀; alleen de oplossing met 0 ≤ α ≤ 1 is zinvol"
+  ],
+  "opExamen": false,
+  "hoofdstuk": "CH6",
+  "bron": "H6 › Invloed van de concentratie (verdunnen)"
+ },
+ {
+  "id": "CH7-f-ka-kb",
+  "naam": "Zuur- en baseconstante",
+  "latex": "K_a = \\frac{[\\mathrm{A^-}][\\mathrm{H_3O^+}]}{[\\mathrm{HA}]} \\qquad K_b = \\frac{[\\mathrm{OH^-}][\\mathrm{BH^+}]}{[\\mathrm{B}]}",
+  "wanneer": "De sterkte van een zuur of base in water uitdrukken: K_a > 1 sterk, 10⁻¹⁴ < K_a < 1 zwak, K_a < 10⁻¹⁴ geen zuur (analoog voor K_b).",
+  "grootheden": [
+   {
+    "symbool": "K_a, K_b",
+    "betekenis": "zuurconstante, baseconstante",
+    "eenheid": "–"
+   },
+   {
+    "symbool": "[\\;]",
+    "betekenis": "evenwichtsconcentraties",
+    "eenheid": "mol/L"
+   }
+  ],
+  "aannames": [
+   "Water staat als solvent niet in de uitdrukking",
+   "Sterkte geldt in water bij 25 °C"
+  ],
+  "opExamen": false,
+  "hoofdstuk": "CH7",
+  "bron": "H7 › Water als base en als zuur · H7 › 7.3 De sterkte van zuren en basen"
+ },
+ {
+  "id": "CH7-f-kw",
+  "naam": "Ionenproduct van water",
+  "latex": "K_w = [\\mathrm{H_3O^+}][\\mathrm{OH^-}] = 10^{-14}\\ (25\\ ^\\circ\\mathrm{C})",
+  "wanneer": "[OH⁻] uit [H₃O⁺] halen (en omgekeerd); redeneren over water bij een andere temperatuur (autoprotolyse endotherm, ΔH° = 51 kJ/mol: K_w stijgt met T, 1,5·10⁻¹³ bij 70 °C).",
+  "grootheden": [
+   {
+    "symbool": "K_w",
+    "betekenis": "ionenproduct van water",
+    "eenheid": "–"
+   },
+   {
+    "symbool": "[\\mathrm{H_3O^+}], [\\mathrm{OH^-}]",
+    "betekenis": "concentraties",
+    "eenheid": "mol/L"
+   }
+  ],
+  "aannames": [
+   "10⁻¹⁴ alleen bij 25 °C",
+   "Geldt in elke waterige oplossing (communicerende vaten)"
+  ],
+  "opExamen": false,
+  "hoofdstuk": "CH7",
+  "bron": "H7 › De autoprotolyse van water · H7 › Invloed van de temperatuur · Z1 formuletabel"
+ },
+ {
+  "id": "CH7-f-ph",
+  "naam": "pH, pOH en pK_w",
+  "latex": "pH = -\\log[\\mathrm{H_3O^+}] \\qquad pOH = -\\log[\\mathrm{OH^-}] \\qquad pH + pOH = pK_w = 14\\ (25\\ ^\\circ\\mathrm{C})",
+  "wanneer": "Van concentratie naar pH en terug; bij 25 °C de pOH uit de pH halen. Bij een andere T is de som pK_w ≠ 14.",
+  "grootheden": [
+   {
+    "symbool": "pH, pOH",
+    "betekenis": "negatieve tiendelige logaritme van [H₃O⁺] en [OH⁻]",
+    "eenheid": "–"
+   },
+   {
+    "symbool": "pK_w",
+    "betekenis": "−log K_w",
+    "eenheid": "–"
+   }
+  ],
+  "aannames": [
+   "pK_w = 14 alleen bij 25 °C"
+  ],
+  "opExamen": false,
+  "hoofdstuk": "CH7",
+  "bron": "H7 › pH en pOH · Z1 formuletabel"
+ },
+ {
+  "id": "CH7-f-kakb",
+  "naam": "Geconjugeerd paar: K_a · K_b = K_w",
+  "latex": "K_a K_b = K_w \\qquad K_b = \\frac{K_w}{K_a}",
+  "wanneer": "De sterkte van een geconjugeerde base afleiden uit de K_a van het zuur (F⁻ en HCO₃⁻ zijn zwakke basen, Cl⁻ geen base); K_b van een zout berekenen als K_a gegeven is.",
+  "grootheden": [
+   {
+    "symbool": "K_a",
+    "betekenis": "zuurconstante van HA",
+    "eenheid": "–"
+   },
+   {
+    "symbool": "K_b",
+    "betekenis": "baseconstante van A⁻",
+    "eenheid": "–"
+   }
+  ],
+  "aannames": [
+   "Alleen voor een geconjugeerd paar, in water"
+  ],
+  "opExamen": false,
+  "hoofdstuk": "CH7",
+  "bron": "H7 › Geconjugeerde paren: K_a · K_b = K_w · Z1 formuletabel"
+ },
+ {
+  "id": "CH7-f-geval1",
+  "naam": "pH sterk zuur, hoge concentratie (geval 1)",
+  "latex": "pH = -\\log C_a",
+  "wanneer": "Sterk zuur met C_a boven ± 10⁻⁶ M (bv. HCl 0,1 M: pH 1).",
+  "grootheden": [
+   {
+    "symbool": "C_a",
+    "betekenis": "formele concentratie van het zuur",
+    "eenheid": "mol/L"
+   }
+  ],
+  "aannames": [
+   "[HA] = 0 (volledige dissociatie)",
+   "Autoprotolyse teruggedrongen: [OH⁻] = 0",
+   "Staat in het formularium; begrijp de aanname, niet van buiten leren"
+  ],
+  "opExamen": false,
+  "hoofdstuk": "CH7",
+  "bron": "H7 › 7.5 Enkelvoudige zuren"
+ },
+ {
+  "id": "CH7-f-geval2",
+  "naam": "pH sterk zuur, lage concentratie (geval 2)",
+  "latex": "[\\mathrm{H_3O^+}] = \\frac{C_a + \\sqrt{C_a^2 + 4K_w}}{2}",
+  "wanneer": "Sterk zuur onder ± 10⁻⁶ M, waar het water zelf evenveel H₃O⁺ levert (10⁻⁸ M HCl: pH 6,98, niet 8).",
+  "grootheden": [
+   {
+    "symbool": "C_a",
+    "betekenis": "formele concentratie van het zuur",
+    "eenheid": "mol/L"
+   },
+   {
+    "symbool": "K_w",
+    "betekenis": "ionenproduct van water",
+    "eenheid": "–"
+   }
+  ],
+  "aannames": [
+   "[HA] = 0",
+   "Autoprotolyse niet verwaarloosd (K_w staat in de formule)",
+   "Formularium; niet van buiten leren"
+  ],
+  "opExamen": false,
+  "hoofdstuk": "CH7",
+  "bron": "H7 › 7.5 Enkelvoudige zuren"
+ },
+ {
+  "id": "CH7-f-geval3",
+  "naam": "pH zeer zwak zuur, hoge concentratie (geval 3)",
+  "latex": "pH = -\\log\\sqrt{K_a C_a} = \\tfrac{1}{2}(pK_a + pC_a)",
+  "wanneer": "Zwak zuur dat weinig dissocieert bij een vrij hoge concentratie (bv. startpunt van een titratiecurve van een zwak zuur).",
+  "grootheden": [
+   {
+    "symbool": "K_a",
+    "betekenis": "zuurconstante",
+    "eenheid": "–"
+   },
+   {
+    "symbool": "C_a",
+    "betekenis": "formele concentratie",
+    "eenheid": "mol/L"
+   }
+  ],
+  "aannames": [
+   "[A⁻] ≪ [HA], dus [HA] ≈ C_a",
+   "[OH⁻] = 0 (autoprotolyse verwaarloosd)",
+   "Formularium; niet van buiten leren"
+  ],
+  "opExamen": false,
+  "hoofdstuk": "CH7",
+  "bron": "H7 › 7.5 Enkelvoudige zuren · H7 › Geldigheidsgebieden"
+ },
+ {
+  "id": "CH7-f-geval4",
+  "naam": "pH zeer zwak zuur, lage concentratie (geval 4)",
+  "latex": "[\\mathrm{H_3O^+}] = \\sqrt{K_a C_a + K_w}",
+  "wanneer": "Zwak zuur bij zo'n lage concentratie dat de autoprotolyse meetelt.",
+  "grootheden": [
+   {
+    "symbool": "K_a",
+    "betekenis": "zuurconstante",
+    "eenheid": "–"
+   },
+   {
+    "symbool": "C_a",
+    "betekenis": "formele concentratie",
+    "eenheid": "mol/L"
+   },
+   {
+    "symbool": "K_w",
+    "betekenis": "ionenproduct van water",
+    "eenheid": "–"
+   }
+  ],
+  "aannames": [
+   "[A⁻] ≪ [HA]",
+   "Autoprotolyse niet verwaarloosd",
+   "Formularium; niet van buiten leren"
+  ],
+  "opExamen": false,
+  "hoofdstuk": "CH7",
+  "bron": "H7 › 7.5 Enkelvoudige zuren"
+ },
+ {
+  "id": "CH7-f-geval5",
+  "naam": "pH willekeurig zuur, hoge concentratie (geval 5)",
+  "latex": "[\\mathrm{H_3O^+}] = \\frac{-K_a + \\sqrt{K_a^2 + 4K_a C_a}}{2}",
+  "wanneer": "Zuur dat noch zeer zwak noch sterk is (dissociatie niet verwaarloosbaar) bij een vrij hoge concentratie.",
+  "grootheden": [
+   {
+    "symbool": "K_a",
+    "betekenis": "zuurconstante",
+    "eenheid": "–"
+   },
+   {
+    "symbool": "C_a",
+    "betekenis": "formele concentratie",
+    "eenheid": "mol/L"
+   }
+  ],
+  "aannames": [
+   "Enkel [OH⁻] = 0",
+   "Formularium; niet van buiten leren"
+  ],
+  "opExamen": false,
+  "hoofdstuk": "CH7",
+  "bron": "H7 › 7.5 Enkelvoudige zuren"
+ },
+ {
+  "id": "CH7-f-zwakke-base",
+  "naam": "pH van een zwakke base",
+  "latex": "[\\mathrm{OH^-}] = \\frac{-K_b + \\sqrt{K_b^2 + 4K_bC_b}}{2} \\approx \\sqrt{K_b C_b} \\qquad pH = 14 + \\tfrac{1}{2}\\log(K_b C_b)",
+  "wanneer": "pH van een oplossing van een zwakke base (bv. methylamine); de wortelvorm als de base heel zwak is.",
+  "grootheden": [
+   {
+    "symbool": "K_b",
+    "betekenis": "baseconstante",
+    "eenheid": "–"
+   },
+   {
+    "symbool": "C_b",
+    "betekenis": "formele concentratie van de base",
+    "eenheid": "mol/L"
+   }
+  ],
+  "aannames": [
+   "Vrij hoge concentratie: autoprotolyse verwaarloosd",
+   "Wortelvorm: K_b klein, [B] ≈ C_b",
+   "25 °C (pK_w = 14)"
+  ],
+  "opExamen": false,
+  "hoofdstuk": "CH7",
+  "bron": "H7 › 7.6 Enkelvoudige basen"
+ },
+ {
+  "id": "CH7-f-basisch-zout",
+  "naam": "pH van een basisch zout",
+  "latex": "[\\mathrm{OH^-}] = \\sqrt{K_b C_s} \\qquad pH = \\tfrac{1}{2}pK_w + \\tfrac{1}{2}pK_a + \\tfrac{1}{2}\\log C_s",
+  "wanneer": "pH van een oplossing van het zout van een zwak zuur en een sterke base (natriumacetaat, NaF), en de pH bij het equivalentiepunt van een titratie van een zwak zuur.",
+  "grootheden": [
+   {
+    "symbool": "C_s",
+    "betekenis": "zoutconcentratie",
+    "eenheid": "mol/L"
+   },
+   {
+    "symbool": "K_b",
+    "betekenis": "baseconstante van het anion (= K_w/K_a)",
+    "eenheid": "–"
+   },
+   {
+    "symbool": "pK_a",
+    "betekenis": "pK_a van het geconjugeerde zuur",
+    "eenheid": "–"
+   }
+  ],
+  "aannames": [
+   "Alle OH⁻ komt van de hydrolyse: [HA] = [OH⁻]",
+   "Zeer zwakke base: [A⁻] ≈ C_s",
+   "Bij een titratie: houd rekening met de verdunning van C_s"
+  ],
+  "opExamen": false,
+  "hoofdstuk": "CH7",
+  "bron": "H7 › pH van een basisch zout · H7 › Titratie van een zwak zuur met een sterke base"
+ },
+ {
+  "id": "CH7-f-titratie",
+  "naam": "Equivalentiepunt van een titratie",
+  "latex": "n_a = n_b(t_e) \\;\\Leftrightarrow\\; C_a^\\circ V_a = C_b^\\circ V_b(t_e)",
+  "wanneer": "Een onbekende concentratie zuur (of base) berekenen uit het volume titrant bij het equivalentiepunt.",
+  "grootheden": [
+   {
+    "symbool": "C_a^\\circ, V_a",
+    "betekenis": "concentratie en volume van de analiet (zuur)",
+    "eenheid": "mol/L, L"
+   },
+   {
+    "symbool": "C_b^\\circ, V_b(t_e)",
+    "betekenis": "concentratie van de titrant en toegevoegd volume bij het equivalentiepunt",
+    "eenheid": "mol/L, L"
+   }
+  ],
+  "aannames": [
+   "Monoprotisch zuur, 1:1-neutralisatie"
+  ],
+  "opExamen": false,
+  "hoofdstuk": "CH7",
+  "bron": "H7 › Principe"
+ },
+ {
+  "id": "CH7-f-overmaat-base",
+  "naam": "pH na het equivalentiepunt (overmaat sterke base)",
+  "latex": "[\\mathrm{OH^-}] = \\frac{C_b^\\circ V_b - C_a^\\circ V_a}{V_b + V_a}",
+  "wanneer": "In het alkalische gebied van een titratiecurve: de overmaat OH⁻ bepaalt de pH.",
+  "grootheden": [
+   {
+    "symbool": "C_b^\\circ V_b",
+    "betekenis": "toegevoegde mol OH⁻",
+    "eenheid": "mol"
+   },
+   {
+    "symbool": "C_a^\\circ V_a",
+    "betekenis": "mol zuur dat weggereageerd is",
+    "eenheid": "mol"
+   },
+   {
+    "symbool": "V_a + V_b",
+    "betekenis": "totaal volume",
+    "eenheid": "L"
+   }
+  ],
+  "aannames": [
+   "De hydrolyse van het zout wordt teruggedrongen door de overmaat OH⁻",
+   "Verdunning meetellen"
+  ],
+  "opExamen": false,
+  "hoofdstuk": "CH7",
+  "bron": "H7 › Titratie van een zwak zuur met een sterke base"
+ },
+ {
+  "id": "CH7-f-buffer",
+  "naam": "Bufferformule (Henderson-Hasselbalch)",
+  "latex": "pH = pK_a - \\log\\frac{C_a}{C_b}",
+  "wanneer": "Drie toepassingen: (1) de pH van een buffer, ook na toevoegen van wat zuur of base (bicarbonaat in bloed en speeksel, fosfaat); (2) de verhouding van twee verschijningsvormen en dus de lading van een aminozuur of eiwit bij een gegeven pH; (3) de kleur van een indicator (één pH-eenheid van pK_In = factor 10).",
+  "grootheden": [
+   {
+    "symbool": "pK_a",
+    "betekenis": "−log K_a van het zwakke zuur (of van de betrokken dissociatiestap)",
+    "eenheid": "–"
+   },
+   {
+    "symbool": "C_a",
+    "betekenis": "concentratie van de zure (geprotoneerde) vorm",
+    "eenheid": "mol/L (of mol: alleen de verhouding telt)"
+   },
+   {
+    "symbool": "C_b",
+    "betekenis": "concentratie van de basische (gedeprotoneerde) vorm, bv. het zout",
+    "eenheid": "mol/L (of mol)"
+   }
+  ],
+  "aannames": [
+   "Zwak zuur en zijn geconjugeerde base in vergelijkbare hoeveelheden: [HA] ≈ C_a, [A⁻] ≈ C_b",
+   "Bruikbaar bereik ± pK_a ± 1 (verhouding hooguit een factor 10)",
+   "Voor fracties van verschijningsvormen alleen als de pK_a's minstens 2 eenheden uit elkaar liggen",
+   "Verdunnen verandert de pH niet (alleen de verhouding telt), wel de capaciteit"
+  ],
+  "opExamen": true,
+  "hoofdstuk": "CH7",
+  "bron": "H7 › Zwak zuur plus zijn zout · H7 › 7.11 Aminozuren · H7 › Methylrood · Z1 formuletabel"
+ },
+ {
+  "id": "CH7-f-polyprotisch",
+  "naam": "Plateaus en equivalentiepunten van een polyprotisch zuur",
+  "latex": "\\text{plateaus: } pH = pK_{a1},\\ pK_{a2},\\ pK_{a3} \\qquad \\text{equivalentiepunten: } pH = \\frac{pK_{a1} + pK_{a2}}{2},\\ \\frac{pK_{a2} + pK_{a3}}{2}",
+  "wanneer": "Zonder rekenwerk de titratiecurve van fosforzuur of een aminozuur schetsen en lezen.",
+  "grootheden": [
+   {
+    "symbool": "pK_{a1}, pK_{a2}, pK_{a3}",
+    "betekenis": "pK_a's van de opeenvolgende dissociatiestappen",
+    "eenheid": "–"
+   }
+  ],
+  "aannames": [
+   "pK_a's ver genoeg uit elkaar"
+  ],
+  "opExamen": false,
+  "hoofdstuk": "CH7",
+  "bron": "H7 › Titratie van polyprotische zuren"
+ },
+ {
+  "id": "CH7-f-pi",
+  "naam": "Iso-elektrische pH",
+  "latex": "pI = \\frac{pK_a + pK_a'}{2}",
+  "wanneer": "De pH waarbij een aminozuur netto geen lading heeft (alanine 6,15; cysteïne 5,07; asparaginezuur 2,95).",
+  "grootheden": [
+   {
+    "symbool": "pK_a, pK_a'",
+    "betekenis": "de twee pK_a's aan weerszijden van de neutrale vorm (zwitterion)",
+    "eenheid": "–"
+   }
+  ],
+  "aannames": [
+   "Niet blindweg pK_a1 en pK_a2 (en zeker niet pK_a1 en pK_a3): zet eerst de vormen met hun lading op een rij"
+  ],
+  "opExamen": false,
+  "hoofdstuk": "CH7",
+  "bron": "H7 › Diprotische aminozuren: alanine · H7 › Asparaginezuur · Z1 formuletabel"
+ },
+ {
+  "id": "CH7-f-nettolading",
+  "naam": "Nettolading van een aminozuur",
+  "latex": "q_{netto} = \\sum_i f_i\\, q_i \\qquad f_{\\text{zuur}} = \\frac{1}{1 + C_b/C_a}",
+  "wanneer": "De gemiddelde lading van een aminozuur bij een gegeven pH: verhouding uit de bufferformule, dan fracties, dan fractie × lading optellen (alanine bij pH 3: +0,2).",
+  "grootheden": [
+   {
+    "symbool": "f_i",
+    "betekenis": "fractie van verschijningsvorm i",
+    "eenheid": "–"
+   },
+   {
+    "symbool": "q_i",
+    "betekenis": "lading van vorm i",
+    "eenheid": "–"
+   }
+  ],
+  "aannames": [
+   "Slechts twee vormen tegelijk aanwezig (pK_a's ≥ 2 eenheden uit elkaar)"
+  ],
+  "opExamen": false,
+  "hoofdstuk": "CH7",
+  "bron": "H7 › Diprotische aminozuren: alanine · H7 › Triprotische aminozuren: cysteïne"
+ },
+ {
+  "id": "CH7-f-indicator",
+  "naam": "Kleuromslag van een indicator",
+  "latex": "pH = pK_{In} \\quad (\\text{50/50, mengkleur}) \\qquad pH \\le pK_{In} - 1:\\ \\text{zure kleur} \\qquad pH \\ge pK_{In} + 1:\\ \\text{basische kleur}",
+  "wanneer": "De kleur van een indicator bij een gegeven pH voorspellen (methylrood, pK_In 5,1: rood onder 4,1, geel boven 6,1) en een indicator kiezen die omslaat bij het equivalentiepunt.",
+  "grootheden": [
+   {
+    "symbool": "pK_{In}",
+    "betekenis": "pK_a van de indicator",
+    "eenheid": "–"
+   }
+  ],
+  "aannames": [
+   "De indicator wordt in zo'n kleine hoeveelheid toegevoegd dat hij de pH niet beïnvloedt",
+   "Eén pH-eenheid = factor 10 in de verhouding van de vormen"
+  ],
+  "opExamen": false,
+  "hoofdstuk": "CH7",
+  "bron": "H7 › 7.12 Indicatoren · H7 › Methylrood"
+ },
+ {
+  "id": "CH8-f-concentratie",
+  "naam": "Molariteit en molaliteit",
+  "latex": "[\\mathrm{A}] = \\frac{n_A}{V} \\qquad m_A = \\frac{n_A}{m_{\\text{solvent}}}",
+  "wanneer": "Molariteit voor evenwichten en osmotische druk; molaliteit (mol per kg solvent) voor kookpuntsverhoging en smeltpuntsverlaging, omdat het volume met de temperatuur verandert.",
+  "grootheden": [
+   {
+    "symbool": "[\\mathrm{A}]",
+    "betekenis": "molariteit",
+    "eenheid": "mol/L"
+   },
+   {
+    "symbool": "m_A",
+    "betekenis": "molaliteit",
+    "eenheid": "mol/kg"
+   },
+   {
+    "symbool": "n_A",
+    "betekenis": "hoeveelheid opgeloste stof",
+    "eenheid": "mol"
+   }
+  ],
+  "aannames": [
+   "In verdunde waterige oplossing is molaliteit ≈ molariteit"
+  ],
+  "opExamen": false,
+  "hoofdstuk": "CH8",
+  "bron": "H8 › 8.2 Concentraties · H8 › 8.8 Kookpuntsverhoging"
+ },
+ {
+  "id": "CH8-f-ks",
+  "naam": "Oplosbaarheidsproduct en oplosbaarheid",
+  "latex": "\\mathrm{AgCl}:\\ K_S = [\\mathrm{Ag^+}][\\mathrm{Cl^-}] = S^2,\\ S = \\sqrt{K_S} \\qquad \\mathrm{CaF_2}:\\ K_S = S(2S)^2 = 4S^3,\\ S = \\left(\\frac{K_S}{4}\\right)^{1/3}",
+  "wanneer": "De maximale oplosbaarheid van een slecht oplosbaar zout in zuiver water berekenen (1:1- en 1:2-zouten), en oplosbaarheden vergelijken.",
+  "grootheden": [
+   {
+    "symbool": "K_S",
+    "betekenis": "oplosbaarheidsproduct (AgCl 1,6·10⁻¹⁰; CaF₂ 4,0·10⁻¹¹; HAP 10⁻⁵⁸·⁴; FAP 10⁻⁶⁰·⁵)",
+    "eenheid": "–"
+   },
+   {
+    "symbool": "S",
+    "betekenis": "oplosbaarheid",
+    "eenheid": "mol/L"
+   }
+  ],
+  "aannames": [
+   "Geldt alleen bij evenwicht met vaste stof",
+   "De vaste stof staat niet in K_S",
+   "In zuiver water (geen gemeenschappelijk ion, geen complexvormer)",
+   "De coëfficiënt 2 komt twee keer terug (factor én kwadraat)"
+  ],
+  "opExamen": false,
+  "hoofdstuk": "CH8",
+  "bron": "H8 › Neerslag als evenwicht · H8 › Maximale oplosbaarheid · Z1 formuletabel"
+ },
+ {
+  "id": "CH8-f-neerslag",
+  "naam": "Vormt er zich een neerslag? (ionenproduct tegenover K_S)",
+  "latex": "Q = [\\mathrm{M}]^m[\\mathrm{X}]^x \\quad Q < K_S:\\ \\text{onderverzadigd} \\qquad Q = K_S:\\ \\text{verzadigd} \\qquad Q > K_S:\\ \\text{neerslag}",
+  "wanneer": "Na het mengen van twee oplossingen of het toevoegen van een ion beslissen of er neerslag vormt.",
+  "grootheden": [
+   {
+    "symbool": "Q",
+    "betekenis": "ionenproduct met de actuele concentraties",
+    "eenheid": "–"
+   },
+   {
+    "symbool": "K_S",
+    "betekenis": "oplosbaarheidsproduct",
+    "eenheid": "–"
+   }
+  ],
+  "aannames": [
+   "Eerst de concentraties na menging berekenen (verdunning naar het totale volume)"
+  ],
+  "opExamen": false,
+  "hoofdstuk": "CH8",
+  "bron": "H8 › Neerslag als evenwicht · H8 › Maximale oplosbaarheid"
+ },
+ {
+  "id": "CH8-f-gemeenschappelijk-ion",
+  "naam": "Oplosbaarheid van AgCl met een gemeenschappelijk ion",
+  "latex": "S_{\\mathrm{AgCl}} = \\frac{-C_{\\mathrm{NaCl}} + \\sqrt{C_{\\mathrm{NaCl}}^2 + 4K_{S}}}{2}",
+  "wanneer": "Laten zien hoe sterk een gemeenschappelijk ion de oplosbaarheid verlaagt (0,1 M Cl⁻ extra: van 1,8 mg/L naar 0,2 µg/L).",
+  "grootheden": [
+   {
+    "symbool": "S_{\\mathrm{AgCl}}",
+    "betekenis": "oplosbaarheid van AgCl (= [Ag⁺])",
+    "eenheid": "mol/L"
+   },
+   {
+    "symbool": "C_{\\mathrm{NaCl}}",
+    "betekenis": "concentratie toegevoegd NaCl (= [Na⁺])",
+    "eenheid": "mol/L"
+   },
+   {
+    "symbool": "K_S",
+    "betekenis": "oplosbaarheidsproduct van AgCl",
+    "eenheid": "–"
+   }
+  ],
+  "aannames": [
+   "Ladingsbalans [Ag⁺] + [Na⁺] = [Cl⁻]; inputvergelijking alleen voor Na⁺",
+   "Het inzicht telt; de vergelijking zelf oplossen wordt niet gevraagd"
+  ],
+  "opExamen": false,
+  "hoofdstuk": "CH8",
+  "bron": "H8 › Effect van een gemeenschappelijk ion"
+ },
+ {
+  "id": "CH8-f-henry",
+  "naam": "Wet van Henry",
+  "latex": "p_A = X_A K_H \\qquad\\Leftrightarrow\\qquad X_A = \\frac{p_A}{K_H}",
+  "wanneer": "De oplosbaarheid van een gas in een vloeistof (O₂ of N₂ in water of bloed, CO₂ in frisdrank, duiken en caissonziekte).",
+  "grootheden": [
+   {
+    "symbool": "p_A",
+    "betekenis": "partiële druk van het gas boven de oplossing",
+    "eenheid": "Torr (mmHg) of atm"
+   },
+   {
+    "symbool": "X_A",
+    "betekenis": "molfractie van het opgeloste gas",
+    "eenheid": "–"
+   },
+   {
+    "symbool": "K_H",
+    "betekenis": "vluchtigheidsconstante van Henry (hangt af van gas, solvent en T)",
+    "eenheid": "druk (Torr)"
+   }
+  ],
+  "aannames": [
+   "Gas in ondermaat (sterk verdund)",
+   "Gas reageert niet met het solvent of iets erin (niet voor O₂ in bloed, HCl in water)",
+   "K_H stijgt met T: warm water lost minder gas op"
+  ],
+  "opExamen": false,
+  "hoofdstuk": "CH8",
+  "bron": "H8 › Geval 1: de wet van Henry (gassen in oplossing) · Z1 formuletabel"
+ },
+ {
+  "id": "CH8-f-raoult",
+  "naam": "Wet van Raoult (twee vluchtige componenten)",
+  "latex": "p_{A+S} = X_A p_A^0 + X_S p_S^0 \\qquad X_{A,damp} = \\frac{X_A p_A^0}{p_{A+S}}",
+  "wanneer": "De dampspanning van een ideaal mengsel van twee vluchtige vloeistoffen en de samenstelling van de damp (rijker aan de vluchtigste component).",
+  "grootheden": [
+   {
+    "symbool": "p_{A+S}",
+    "betekenis": "dampspanning van de oplossing",
+    "eenheid": "Torr"
+   },
+   {
+    "symbool": "X_A, X_S",
+    "betekenis": "molfracties in de vloeistof",
+    "eenheid": "–"
+   },
+   {
+    "symbool": "p_A^0, p_S^0",
+    "betekenis": "dampspanning van de zuivere componenten bij die T",
+    "eenheid": "Torr"
+   },
+   {
+    "symbool": "X_{A,damp}",
+    "betekenis": "molfractie van A in de damp",
+    "eenheid": "–"
+   }
+  ],
+  "aannames": [
+   "Ideale oplossing: interacties A–S ongeveer even groot als A–A en S–S"
+  ],
+  "opExamen": false,
+  "hoofdstuk": "CH8",
+  "bron": "H8 › Geval 2: de wet van Raoult (ideale oplossingen)"
+ },
+ {
+  "id": "CH8-f-dampspanningsverlaging",
+  "naam": "Dampspanningsverlaging (beperkte wet van Raoult)",
+  "latex": "p_{A+S} = X_S\\,p_S^0 \\qquad \\Delta p = p_S^0\\,X_A",
+  "wanneer": "Dampspanning van een oplossing met een niet-vluchtige stof (zout, suiker); basis voor kookpuntsverhoging en smeltpuntsverlaging.",
+  "grootheden": [
+   {
+    "symbool": "p_S^0",
+    "betekenis": "dampspanning van het zuivere solvent",
+    "eenheid": "Torr of atm"
+   },
+   {
+    "symbool": "X_S, X_A",
+    "betekenis": "molfractie solvent en (reële) molfractie opgeloste deeltjes",
+    "eenheid": "–"
+   },
+   {
+    "symbool": "\\Delta p",
+    "betekenis": "dampspanningsverlaging",
+    "eenheid": "Torr of atm"
+   }
+  ],
+  "aannames": [
+   "Niet-vluchtige opgeloste stof die niet met het solvent reageert",
+   "Verdunde oplossing",
+   "Reële molfractie: dissociatie meetellen (1 mol NaCl = 2 mol deeltjes)"
+  ],
+  "opExamen": false,
+  "hoofdstuk": "CH8",
+  "bron": "H8 › Geval 3: de beperkte wet van Raoult (niet-vluchtige stof)"
+ },
+ {
+  "id": "CH8-f-kookpuntsverhoging",
+  "naam": "Kookpuntsverhoging",
+  "latex": "\\Delta T_e = (m_d)_t\\,K_e",
+  "wanneer": "Vergelijken of berekenen hoeveel hoger een oplossing kookt dan het zuivere solvent: welke oplossing kookt het hoogst (sucrose tegenover sucralose), heeft zout in spaghettiwater zin, molaire massa bepalen.",
+  "grootheden": [
+   {
+    "symbool": "\\Delta T_e",
+    "betekenis": "kookpuntsverhoging",
+    "eenheid": "°C (= K)"
+   },
+   {
+    "symbool": "(m_d)_t",
+    "betekenis": "totale reële molaliteit aan opgeloste deeltjes (dissociatie meegeteld)",
+    "eenheid": "mol/kg solvent"
+   },
+   {
+    "symbool": "K_e",
+    "betekenis": "ebullioscopische constante van het solvent (water: 0,512)",
+    "eenheid": "°C kg/mol"
+   }
+  ],
+  "aannames": [
+   "Niet-vluchtige opgeloste stof in een vluchtig solvent",
+   "Verdunde oplossing",
+   "Alleen het aantal deeltjes telt, niet hun aard: dissociatie meetellen, massa omrekenen naar mol",
+   "Molaliteit, geen molariteit"
+  ],
+  "opExamen": true,
+  "hoofdstuk": "CH8",
+  "bron": "H8 › 8.8 Kookpuntsverhoging · Z1 formuletabel"
+ },
+ {
+  "id": "CH8-f-smeltpuntsverlaging",
+  "naam": "Smeltpuntsverlaging",
+  "latex": "\\Delta T_c = (m_d)_t\\,K_c \\qquad M = \\frac{m_{\\text{stof}}\\,K_c}{m_{\\text{solvent}}\\,\\Delta T_c}",
+  "wanneer": "Hoeveel lager een oplossing smelt (bevriest), en de molaire massa van een onbekende (grote) molecule bepalen uit de gemeten smeltpuntsverlaging.",
+  "grootheden": [
+   {
+    "symbool": "\\Delta T_c",
+    "betekenis": "smeltpuntsverlaging",
+    "eenheid": "°C"
+   },
+   {
+    "symbool": "(m_d)_t",
+    "betekenis": "totale reële molaliteit aan opgeloste deeltjes",
+    "eenheid": "mol/kg"
+   },
+   {
+    "symbool": "K_c",
+    "betekenis": "cryoscopische constante van het solvent (benzeen 5,07)",
+    "eenheid": "°C kg/mol"
+   },
+   {
+    "symbool": "M",
+    "betekenis": "molaire massa van de opgeloste stof",
+    "eenheid": "g/mol"
+   },
+   {
+    "symbool": "m_{\\text{stof}}, m_{\\text{solvent}}",
+    "betekenis": "massa opgeloste stof (g) en solvent (kg)",
+    "eenheid": "g, kg"
+   }
+  ],
+  "aannames": [
+   "Niet-vluchtige stof die niet associeert of dissocieert (anders deeltjes tellen)",
+   "De opgeloste stof past niet in het kristalrooster van het bevroren solvent"
+  ],
+  "opExamen": false,
+  "hoofdstuk": "CH8",
+  "bron": "H8 › 8.9 Smeltpuntsverlaging · Z1 formuletabel"
+ },
+ {
+  "id": "CH8-f-osmotische-druk",
+  "naam": "Osmotische druk (van 't Hoff)",
+  "latex": "\\pi = \\frac{n_t}{V}RT = M_t\\,RT \\qquad \\pi = \\rho g h",
+  "wanneer": "Isotoon, hypertoon of hypotoon beslissen (rode bloedcellen, injecties, 0,9 % NaCl), de druk voor omgekeerde osmose (ontzilten), of de hoogte van een osmotische kolom.",
+  "grootheden": [
+   {
+    "symbool": "\\pi",
+    "betekenis": "osmotische druk",
+    "eenheid": "atm (met R = 0,082) of Pa (met R = 8,31 en mol/m³)"
+   },
+   {
+    "symbool": "M_t",
+    "betekenis": "totale reële molariteit aan opgeloste deeltjes (dissociatie meegeteld)",
+    "eenheid": "mol/L"
+   },
+   {
+    "symbool": "R",
+    "betekenis": "gasconstante 0,08206 L atm K⁻¹ mol⁻¹",
+    "eenheid": "L atm K⁻¹ mol⁻¹"
+   },
+   {
+    "symbool": "T",
+    "betekenis": "absolute temperatuur",
+    "eenheid": "K"
+   },
+   {
+    "symbool": "\\rho, g, h",
+    "betekenis": "dichtheid, valversnelling, hoogte van de gestegen kolom",
+    "eenheid": "kg/m³, m/s², m"
+   }
+  ],
+  "aannames": [
+   "Verdunde oplossing van niet-vluchtige deeltjes, semipermeabel membraan",
+   "Dissociatie meetellen",
+   "Bij omgekeerde osmose de concentratie van de aangerijkte oplossing gebruiken"
+  ],
+  "opExamen": false,
+  "hoofdstuk": "CH8",
+  "bron": "H8 › Osmotische druk · H8 › Omgekeerde osmose · Z1 formuletabel"
+ },
+ {
+  "id": "CH8-f-osmose-cryo",
+  "naam": "Osmotische druk via de smeltpuntsverlaging",
+  "latex": "\\pi = \\frac{\\Delta T_c}{K_c}\\,RT",
+  "wanneer": "De osmotische druk van cellen onrechtstreeks bepalen uit een gemeten smeltpuntsverlaging.",
+  "grootheden": [
+   {
+    "symbool": "\\pi",
+    "betekenis": "osmotische druk",
+    "eenheid": "atm"
+   },
+   {
+    "symbool": "\\Delta T_c",
+    "betekenis": "smeltpuntsverlaging",
+    "eenheid": "°C"
+   },
+   {
+    "symbool": "K_c",
+    "betekenis": "cryoscopische constante",
+    "eenheid": "°C kg/mol"
+   }
+  ],
+  "aannames": [
+   "Verdunde waterige oplossing: reële molaliteit ≈ reële molariteit"
+  ],
+  "opExamen": false,
+  "hoofdstuk": "CH8",
+  "bron": "H8 › Osmotische druk in medische context"
+ }
+]

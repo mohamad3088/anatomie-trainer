@@ -1592,3 +1592,27 @@ Items met `teControleren` in `src/vakken/biologie-thk/bank/` (bron: `voorstellen
 - `pm:ex:ex104` (pm13-fee-for-service-directe): De koppeling met de nomenclatuur volgt uit de sectie over nomenclatuurnummers en remgeld (H13).
 - `pm:dos:maria.6` (pm10-zes-casussen): te controleren
 - proefexamen: aantal vragen (standaard 20) en duur zijn niet gekend; gewichten H10 ×1,5 en klassiekers ×2 zijn een keuze
+
+## Chemie voor tandartsen
+
+- `src/vakken/chemie/data/oplosbaarheid.ts` regel 31
+- `src/vakken/chemie/data/oplosbaarheid.ts` regel 32
+- `src/vakken/chemie/data/oplosbaarheid.ts` regel 33
+- `src/vakken/chemie/data/oplosbaarheid.ts` regel 34
+- `src/vakken/chemie/data/zuurbase.ts` regel 9
+- `src/vakken/chemie/data/zuurbase.ts` regel 25
+- `src/vakken/chemie/data/zuurbase.ts` regel 26
+- `inhoud/hand.json` CH4-hyb-15
+- `inhoud/hand.json` CH4-mo-06
+- `inhoud/hand.json` CH4-kleur-04
+- `inhoud/hand.json` CH6-dh-02
+- `inhoud/hand.json` CH6-dh-09
+- `inhoud/hand.json` CH6-dg-07
+- `inhoud/hand.json` CH6-dg-08
+- `inhoud/hand.json` CH6-lc-16
+- `inhoud/hand.json` CH8-gi-05
+- `inhoud/oud.json` ex-2025-01-3
+- `inhoud/oud.json` ex-2025-her-3
+- `inhoud/oud.json` ex-2025-her-7
+- `inhoud/oud.json` ex-2024-6
+- [ ] Proefexamen: of er giscorrectie is bij chemie is onbekend (standaard uit); de puntentelling ½ antwoord + ½ verantwoording is een schatting.

@@ -1,0 +1,1241 @@
+[
+ {
+  "id": "water-70-zuur",
+  "naam": "Water bij 70 °C is zuur",
+  "uitleg": "Bij 70 °C is de pH van zuiver water 6,41, maar [H₃O⁺] blijft gelijk aan [OH⁻]: het water is neutraal. pH én pOH dalen omdat K_w stijgt; alleen het neutrale punt verschuift.",
+  "hoofdstuk": "CH7",
+  "bron": "H7 › Invloed van de temperatuur · Z2 J25-7"
+ },
+ {
+  "id": "neutraal-altijd-7",
+  "naam": "Neutraal is altijd pH 7",
+  "uitleg": "pH 7 is alleen neutraal bij 25 °C (pK_w = 14). Bij een andere temperatuur verandert K_w en ligt het neutrale punt op ½ pK_w, bv. 6,41 bij 70 °C.",
+  "hoofdstuk": "CH7",
+  "bron": "H7 › Invloed van de temperatuur"
+ },
+ {
+  "id": "katalysator-verschuift",
+  "naam": "Een katalysator verschuift het evenwicht",
+  "uitleg": "Een katalysator verandert K en de ligging van het evenwicht niet; hij maakt een ander reactiepad met lagere activeringsenergie mogelijk, zodat het evenwicht (sneller) bereikt wordt. De opbrengst wordt nooit hoger dan de thermodynamische.",
+  "hoofdstuk": "CH6",
+  "bron": "H6 › 6.7 De synthese van ammoniak (Haber-Bosch) (les)"
+ },
+ {
+  "id": "nacl-1-deeltje",
+  "naam": "1 mol NaCl = 1 mol deeltjes",
+  "uitleg": "NaCl splitst in water in Na⁺ en Cl⁻: 1 mol NaCl geeft 2 mol deeltjes. Bij colligatieve eigenschappen (dampspanningsverlaging, kookpuntsverhoging, smeltpuntsverlaging, osmotische druk) tel je de reële molfractie of molaliteit.",
+  "hoofdstuk": "CH8",
+  "bron": "H8 › Geval 3: de beperkte wet van Raoult (niet-vluchtige stof)"
+ },
+ {
+  "id": "dissociatie-vergeten",
+  "naam": "Dissociatie vergeten bij colligatieve eigenschappen",
+  "uitleg": "Wie bij een ionische stof de dissociatie niet meetelt, rekent met de helft (of minder) van de deeltjes. Klassiek: een NaCl-oplossing van 17,2 g/L lijkt dan isotoon met rode bloedcellen, terwijl ze hypertoon is.",
+  "hoofdstuk": "CH8",
+  "bron": "H8 › Osmotische druk in medische context"
+ },
+ {
+  "id": "pi-pka1-pka3",
+  "naam": "pI = gemiddelde van pK_a1 en pK_a3",
+  "uitleg": "Bij een triprotisch aminozuur ligt de pI midden tussen de twee pK_a's die de neutrale vorm (zwitterion) begrenzen. Voor asparaginezuur is dat (1,99 + 3,90)/2 = 2,95, niet (1,99 + 10,00)/2.",
+  "hoofdstuk": "CH7",
+  "bron": "H7 › Asparaginezuur · Z2 J25-6"
+ },
+ {
+  "id": "pi-altijd-pka1-pka2",
+  "naam": "De pI is altijd het gemiddelde van pK_a1 en pK_a2",
+  "uitleg": "Je neemt niet blindweg pK_a1 en pK_a2, maar de twee pK_a's aan weerszijden van de neutrale vorm. Bij cysteïne en asparaginezuur zijn dat toevallig pK_a1 en pK_a2; bij een basische zijketen liggen ze hoger.",
+  "hoofdstuk": "CH7",
+  "bron": "H7 › Asparaginezuur (!! Let op)"
+ },
+ {
+  "id": "pi-verkeerde-pka",
+  "naam": "Een equivalentiepunt of bufferplateau verwarren met de pI",
+  "uitleg": "pH = pK_a is een bufferplateau (twee vormen 50/50) en (pK_a2 + pK_a3)/2 is het tweede equivalentiepunt. De pI is alleen het equivalentiepunt waar de neutrale vorm overheerst.",
+  "hoofdstuk": "CH7",
+  "bron": "H7 › Titratie van polyprotische zuren · H7 › Asparaginezuur"
+ },
+ {
+  "id": "bleaching-verwijdert",
+  "naam": "Bleaching verwijdert de gekleurde moleculen",
+  "uitleg": "Bleaching verwijdert niets: H₂O₂ zet dubbele bindingen om in vicinale alcoholen (sp² wordt sp³), zodat het geconjugeerde systeem korter wordt en de absorptie buiten het zichtbare valt. 'Bleaching verwijdert niks, het vormt alleen iets om.'",
+  "hoofdstuk": "CH4",
+  "bron": "H4 › 4.7 Tandverkleuring en bleaching (les)"
+ },
+ {
+  "id": "ethanol-h-brug",
+  "naam": "'Ethanol heeft een waterstofbrug'",
+  "uitleg": "Een waterstofbrug is geen deel van één molecule en ook niet de covalente O–H-binding: ze loopt van de H van het ene molecule naar het vrije elektronenpaar van een ander. Correct: 'ethanolmoleculen kunnen onderling waterstofbruggen vormen.'",
+  "hoofdstuk": "CH5",
+  "bron": "H5 › Waterstofbruggen (les)"
+ },
+ {
+  "id": "h-brug-vanaf-ch",
+  "naam": "Een H op koolstof vormt waterstofbruggen",
+  "uitleg": "Een waterstofbrug vraagt een H op O, N of F. Koolstof trekt niet genoeg aan de elektronen; een C–H geeft geen waterstofbrug.",
+  "hoofdstuk": "CH5",
+  "bron": "H5 › Waterstofbruggen (les)"
+ },
+ {
+  "id": "edelgas-hoge-ea",
+  "naam": "Edelgassen hebben een hoge elektronenaffiniteit",
+  "uitleg": "Een extra elektron moet bij een edelgas in een nieuwe, buitenste schil, waar het geen kernlading voelt. Dat levert geen energie op: de EA is eigenlijk positief en wordt op nul gezet.",
+  "hoofdstuk": "CH1",
+  "bron": "H1 › Elektronenaffiniteit · Z2 2324-7"
+ },
+ {
+  "id": "edelgas-lage-ie",
+  "naam": "Edelgassen hebben een lage ionisatie-energie",
+  "uitleg": "Edelgassen hebben een volle schil (ns² np⁶); een elektron wegnemen kost net veel energie. Ze vormen de pieken in de grafiek van I₁.",
+  "hoofdstuk": "CH1",
+  "bron": "H1 › Eerste ionisatie-energie · Z2 2324-7"
+ },
+ {
+  "id": "koken-breekt-covalent",
+  "naam": "Bij koken breken covalente bindingen",
+  "uitleg": "Bij koken en smelten worden alleen secundaire interacties verbroken; water valt niet uiteen in H en O. 'De eerste die schrijft dat bij een kookpunt de covalente bindingen gebroken worden, heeft zijn punten niet.'",
+  "hoofdstuk": "CH5",
+  "bron": "H5 › Secundaire interacties (les)"
+ },
+ {
+  "id": "spaghetti-kookpunt",
+  "naam": "Zout in het spaghettiwater verhoogt het kookpunt merkbaar",
+  "uitleg": "1 g NaCl per liter geeft (met dissociatie) 0,0342 mol/kg deeltjes en ΔT_e = 0,0342 × 0,512 = 0,0175 °C: verwaarloosbaar. Voor 1 °C zou je 58 g zout per liter nodig hebben; het zout dient voor de smaak.",
+  "hoofdstuk": "CH8",
+  "bron": "H8 › 8.8 Kookpuntsverhoging (dia)"
+ },
+ {
+  "id": "druk-verandert-k",
+  "naam": "Druk (of concentratie) verandert K",
+  "uitleg": "Alleen de temperatuur verandert K_ev. Druk, verdunning en reagentia toevoegen of wegnemen verschuiven alleen de ligging van het evenwicht, naar een nieuw evenwicht met dezelfde K.",
+  "hoofdstuk": "CH6",
+  "bron": "H6 › Het principe van Le Châtelier (!! Let op)"
+ },
+ {
+  "id": "sterk-zuur-buffer",
+  "naam": "Een sterk zuur (met zijn zout) is een goede buffer",
+  "uitleg": "Een buffer vraagt een zwak zuur én zijn zwakke geconjugeerde base. Een sterk zuur is al volledig gedissocieerd (kan geen OH⁻ opvangen) en zijn geconjugeerde base is geen base (kan geen H₃O⁺ opvangen).",
+  "hoofdstuk": "CH7",
+  "bron": "H7 › Buffermechanisme"
+ },
+ {
+  "id": "hefboom-verwisseld",
+  "naam": "Stukken van de hefboomregel verwisseld",
+  "uitleg": "De fractie van een fase hoort bij het stuk van de verbindingslijn tegenover die fase: de afstand van C₀ tot C_α geeft de fractie vloeistof, de afstand van C₀ tot C_L de fractie α. De veelgemaakte fout is die stukken omwisselen.",
+  "hoofdstuk": "CH3",
+  "bron": "H3 › Een binair fasediagram lezen: Cu–Ni · Z2 monitoraat oef 15"
+ },
+ {
+  "id": "globale-samenstelling-is-fractie",
+  "naam": "De globale samenstelling is de fractie van een fase",
+  "uitleg": "80 massa% Hg betekent niet 80 % vloeistof en 50 % Hg niet 50/50. De fasefracties volgen uit de hefboomregel op de verbindingslijn tussen de samenstellingen van de twee fasen.",
+  "hoofdstuk": "CH3",
+  "bron": "H3 › Intermetallische verbindingen: het Ag–Hg-diagram · Z2 J25-2, 2324-6"
+ },
+ {
+  "id": "lechatelier-richting-omgekeerd",
+  "naam": "Le Châtelier in de verkeerde richting",
+  "uitleg": "Het systeem werkt de verstoring tegen: opwarmen bevordert de endotherme richting, drukverhoging en indampen de kant met de minste deeltjes, verdunnen de kant met de meeste, een toegevoegd ion wordt verbruikt (neerslag), een weggenomen ion wordt aangevuld (oplossen).",
+  "hoofdstuk": "CH6",
+  "bron": "H6 › Het principe van Le Châtelier · H6 › Invloed van de temperatuur"
+ },
+ {
+  "id": "vaste-stof-in-k",
+  "naam": "Vaste stof of solvent in de evenwichtsconstante zetten",
+  "uitleg": "Wat niet bijdraagt tot de mengentropie, staat niet in K: het solvent (water, ook als het meereageert) en stoffen in de vaste fase. Daarom staat het neerslag niet in K_S.",
+  "hoofdstuk": "CH6",
+  "bron": "H6 › Mengentropie: waarom er altijd een evenwicht is (!! Let op)"
+ },
+ {
+  "id": "verdunning-vergeten-ks",
+  "naam": "Verdunning vergeten bij het mengen van twee oplossingen",
+  "uitleg": "Meng je twee oplossingen om te zien of er een neerslag vormt, dan reken je eerst de concentraties om naar het totale volume (bv. 200 mL + 100 mL = 0,3 L) voor je het ionenproduct met K_S vergelijkt.",
+  "hoofdstuk": "CH8",
+  "bron": "H8 › Maximale oplosbaarheid (dia, opgave bariumjodaat)"
+ },
+ {
+  "id": "verdunning-geen-effect",
+  "naam": "Verdunnen heeft geen invloed op de ligging van het evenwicht",
+  "uitleg": "Bij een ongelijk aantal opgeloste deeltjes links en rechts blijft er een V-factor in K staan. Verdunnen bevordert dan de kant met de meeste deeltjes (een dissociatie gaat verder door); alleen bij gelijke aantallen is er geen effect.",
+  "hoofdstuk": "CH6",
+  "bron": "H6 › Invloed van de concentratie (verdunnen) · Z2 2324-2"
+ },
+ {
+  "id": "n-bepaalt-vorm",
+  "naam": "Het hoofdkwantumgetal bepaalt de vorm van een orbitaal",
+  "uitleg": "n bepaalt de schil (energie, grootte, n − 1 knoopvlakken). De vorm (s, p, d, f) volgt uit het nevenkwantumgetal l; m_l geeft de oriëntatie.",
+  "hoofdstuk": "CH1",
+  "bron": "H1 › De vier kwantumgetallen · Z2 J25-1"
+ },
+ {
+  "id": "straal-stijgt-met-z",
+  "naam": "Hoe meer elektronen, hoe groter het atoom",
+  "uitleg": "De straal volgt een zaagtand: langs een periode daalt ze (Z_eff stijgt, elektronen in dezelfde schil schermen elkaar nauwelijks af), alleen langs een groep stijgt ze (nieuwe schil).",
+  "hoofdstuk": "CH1",
+  "bron": "H1 › Atoomstraal en effectieve kernlading"
+ },
+ {
+  "id": "straal-chi-verward",
+  "naam": "Atoomstraal en elektronegativiteit lopen gelijk",
+  "uitleg": "EA, I₁ en χ lopen gelijk en tegengesteld aan de atoomstraal: rechtsboven (F) is χ het grootst en het atoom het kleinst.",
+  "hoofdstuk": "CH1",
+  "bron": "H1 › Samenvatting van de trends"
+ },
+ {
+  "id": "anion-kleiner",
+  "naam": "Een anion is kleiner dan het neutrale atoom",
+  "uitleg": "Een anion is altijd groter (meer onderlinge afstoting, de wolk zwelt), een kation altijd kleiner (een elektron uit de buitenste schil weg).",
+  "hoofdstuk": "CH1",
+  "bron": "H1 › Elektronenaffiniteit (les)"
+ },
+ {
+  "id": "madelung-massa",
+  "naam": "In de roosterenergieformule een massa invullen voor M",
+  "uitleg": "In $U = -N_A k Q_1 Q_2 M / r_0$ is M de Madelungconstante (geometrie van het rooster), geen massa. De betekenis van de symbolen staat niet in het formularium.",
+  "hoofdstuk": "CH2",
+  "bron": "H2 › Van ionpaar naar rooster: de roosterenergie (les)"
+ },
+ {
+  "id": "chloride-tandpasta",
+  "naam": "Chloride in tandpasta zou glazuur beschermen zoals fluoride",
+  "uitleg": "Cl⁻ (181 pm) is groter dan OH⁻ (153 pm); chloroapatiet heeft een lagere roosterenergie en zou nog beter oplossen dan hydroxyapatiet. Fluoride werkt net omdat F⁻ kleiner is.",
+  "hoofdstuk": "CH2",
+  "bron": "H2 › Demineralisatie, remineralisatie en fluoride (les, aangekondigde examenvraag)"
+ },
+ {
+  "id": "amalgaam-smelten",
+  "naam": "Amalgaam wordt gezet door een gesmolten metaal te laten afkoelen",
+  "uitleg": "Je begint bij kamertemperatuur met vloeibaar kwik; het andere metaal lost erin op en vormt nieuwe vaste fasen (een soort metallische reactie). Beschrijf de uitharding nooit als afkoeling vanuit een hete smelt.",
+  "hoofdstuk": "CH3",
+  "bron": "H3 › 3.2 Eigenschappen van zuivere metalen: de sterkte van de binding (les) · H3 › Intermetallische verbindingen: het Ag–Hg-diagram (les)"
+ },
+ {
+  "id": "sterk-en-vervormbaar",
+  "naam": "Een sterker metaal is ook vervormbaarder",
+  "uitleg": "Sterkte (σ_y) en vervormbaarheid (ε_f) gaan meestal in tegengestelde richting: wat dislocaties pint, maakt sterker maar minder vervormbaar, en omgekeerd.",
+  "hoofdstuk": "CH3",
+  "bron": "H3 › De stress-strain curve (les)"
+ },
+ {
+  "id": "uitgloeien-is-afschrikken",
+  "naam": "Uitgloeien is verhitten en snel afkoelen",
+  "uitleg": "Uitgloeien (annealing) is het metaal lang op hoge temperatuur houden zonder te smelten: herstel, herkristallisatie en korrelgroei maken het vervormbaarder. Snel afkoelen doet het omgekeerde: kleine korrels, sterker.",
+  "hoofdstuk": "CH3",
+  "bron": "H3 › Defecten verwijderen: thermische nabehandeling (annealing)"
+ },
+ {
+  "id": "tweefasengebied-een-fase",
+  "naam": "In een tweefasengebied bestaat één fase met de globale samenstelling",
+  "uitleg": "Een gebied met een dubbele naam (bv. α + L) is een verboden gebied: het systeem splitst in twee fasen met een andere samenstelling dan de globale, af te lezen op de verbindingslijn.",
+  "hoofdstuk": "CH3",
+  "bron": "H3 › Een binair fasediagram lezen: Cu–Ni (!! Let op)"
+ },
+ {
+  "id": "fasen-vs-microstructuur",
+  "naam": "Fasefracties en microstructuur door elkaar halen",
+  "uitleg": "Hoeveel α en β er is, lees je af bij de gevraagde temperatuur; hoeveel druppels (primaire fase) en hoeveel streepjespatroon (eutectisch) er is, lees je af net boven de eutectische temperatuur.",
+  "hoofdstuk": "CH3",
+  "bron": "H3 › Rekenvoorbeeld met de hefboomregel (50 wt% Pb / 50 wt% Sn) (les)"
+ },
+ {
+  "id": "assen-atoom-massa",
+  "naam": "Atoom% en massa% (of °F en °C) verwarren in een fasediagram",
+  "uitleg": "De onderste as is meestal het massapercentage, de bovenste het atoompercentage; die zijn niet gelijk. Soms staat er rechts een Fahrenheit-as. In het Hg–Sn-diagram staat tin op de as, niet kwik. 'Ik trapte er zelf in.'",
+  "hoofdstuk": "CH3",
+  "bron": "H3 › Wat is een fasediagram? (les) · H3 › Wat leren de binaire diagrammen? (les)"
+ },
+ {
+  "id": "aghg-eutecticum",
+  "naam": "Het Ag–Hg-diagram heeft een eutectisch punt",
+  "uitleg": "Ag–Hg heeft geen eutecticum; het heeft twee intermetallische verbindingen, β (Ag₅Hg₄) en γ (Ag₄Hg₅).",
+  "hoofdstuk": "CH3",
+  "bron": "H3 › Intermetallische verbindingen: het Ag–Hg-diagram · Z2 2324-6"
+ },
+ {
+  "id": "minimum-zilver",
+  "naam": "Met elke hoeveelheid zilver verdwijnt het vloeibare kwik",
+  "uitleg": "Zolang je in γ + L zit, blijft er vloeibaar kwik. Pas vanaf de grens met γ (70 massa% Hg), dus minstens 30 massa% zilver, is alles vast.",
+  "hoofdstuk": "CH3",
+  "bron": "H3 › Intermetallische verbindingen: het Ag–Hg-diagram (les, typische examenvraag)"
+ },
+ {
+  "id": "pi-vrij-draaien",
+  "naam": "Rond een π-binding kan je vrij draaien",
+  "uitleg": "Rond een σ-binding kan je vrij draaien; rond een π-binding niet, want dan verbreek je de overlap van de twee evenwijdige p-orbitalen. π-bindingen zijn star.",
+  "hoofdstuk": "CH4",
+  "bron": "H4 › Principes (!! Let op)"
+ },
+ {
+  "id": "hybridisatie-vanzelf",
+  "naam": "Een atoom hybridiseert op zichzelf",
+  "uitleg": "Promotie en hybridisatie kosten energie en gebeuren alleen in functie van een binding, omdat het netto resultaat na binding lager in energie ligt.",
+  "hoofdstuk": "CH4",
+  "bron": "H4 › Hybridisatie (les)"
+ },
+ {
+  "id": "sp-is-p",
+  "naam": "Twee sp-orbitalen zijn één p-orbitaal",
+  "uitleg": "Twee sp-orbitalen op één kern lijken van ver op een halter, maar het zijn twee orbitalen, elk met een grote en een kleine lob. Hybridisatie levert altijd evenveel hybride orbitalen als je atoomorbitalen mengt.",
+  "hoofdstuk": "CH4",
+  "bron": "H4 › Hybridisatie (les)"
+ },
+ {
+  "id": "meervoudige-binding-meerdere-domeinen",
+  "naam": "Een dubbele of drievoudige binding telt als meerdere domeinen",
+  "uitleg": "Voor het sterisch getal telt een meervoudige binding als één domein (één elektronenklomp). C in HCN heeft sterisch getal 2 (sp), C in H₂C=O sterisch getal 3 (sp²).",
+  "hoofdstuk": "CH4",
+  "bron": "H4 › Het sterisch getal bepaalt de hybridisatie (les)"
+ },
+ {
+  "id": "vrije-paren-vergeten",
+  "naam": "Vrije elektronenparen niet meetellen in het sterisch getal",
+  "uitleg": "Sterisch getal = gebonden atomen + vrije paren. Enkelvoudig gebonden O en N hebben door hun vrije paren sterisch getal 4 (sp³), zoals in H₂O en NH₃.",
+  "hoofdstuk": "CH4",
+  "bron": "H4 › Geometrie en functie (les, typische valkuil)"
+ },
+ {
+  "id": "alleen-c-atomen",
+  "naam": "Alleen naar de koolstofatomen kijken",
+  "uitleg": "Ook O- en N-atomen hebben een hybridisatie: dubbel gebonden O is sp² (aspartaam: 12 sp²-atomen, waarvan 3 O). En een molecule die als geheel niet vlak is, kan lokaal vlakke groepen hebben.",
+  "hoofdstuk": "CH4",
+  "bron": "H4 › Geometrie en functie (les, typische valkuil)"
+ },
+ {
+  "id": "tekening-is-vlak",
+  "naam": "Wat vlak getekend is, ligt in één vlak",
+  "uitleg": "Een Lewisstructuur is een vlakke tekening; je moet ze in 3D zien. Een keten sp³-atomen is tetraëdrisch en vrij draaibaar en ligt in het algemeen niet in één vlak; een sp²-centrum met zijn drie buren wel.",
+  "hoofdstuk": "CH4",
+  "bron": "H4 › Geometrie en functie (les) · Z2 J25-3"
+ },
+ {
+  "id": "h2o-lineair",
+  "naam": "H₂O is lineair zoals CO₂",
+  "uitleg": "O in water heeft twee bindingen en twee vrije paren: sterisch getal 4, sp³, dus gebogen. C in CO₂ heeft twee domeinen: sp, lineair.",
+  "hoofdstuk": "CH4",
+  "bron": "H4 › Het sterisch getal bepaalt de hybridisatie (les)"
+ },
+ {
+  "id": "resonantie-evenwicht",
+  "naam": "Resonantievormen staan in evenwicht",
+  "uitleg": "De overgang tussen resonantievormen is geen chemisch evenwicht; de echte structuur ligt ertussen als één gedelokaliseerd orbitaal. Daarom een dubbelkoppige pijl (↔), geen evenwichtspijl.",
+  "hoofdstuk": "CH4",
+  "bron": "H4 › 4.4 Mesomerie en resonanties (!! Let op)"
+ },
+ {
+  "id": "be2plus-bestaat-niet",
+  "naam": "Be₂⁺ (of He₂⁺) kan niet bestaan",
+  "uitleg": "Met twee bindende en één antibindend elektron is de bindingsorde ½: het ion bestaat. Aardalkalimetalen gedragen zich in het MO-diagram als He, alkalimetalen als H.",
+  "hoofdstuk": "CH4",
+  "bron": "H4 › Diatomaire moleculen met p-orbitalen (les)"
+ },
+ {
+  "id": "conjugatie-lambda-omgekeerd",
+  "naam": "Langere conjugatie geeft een grotere HOMO–LUMO-afstand",
+  "uitleg": "Omgekeerd: hoe langer het geconjugeerde systeem, hoe kleiner de HOMO–LUMO-afstand en hoe langer de geabsorbeerde golflengte. Korte systemen (etheen, butadieen) absorberen in het UV.",
+  "hoofdstuk": "CH4",
+  "bron": "H4 › Geconjugeerde dubbele bindingen"
+ },
+ {
+  "id": "kleur-is-geabsorbeerd",
+  "naam": "De kleur die je ziet is de geabsorbeerde kleur",
+  "uitleg": "Je ziet het teruggekaatste licht: de complementaire kleur van wat geabsorbeerd wordt. β-caroteen absorbeert blauw en ziet er oranje uit; chlorofyl absorbeert rood en ziet er groen uit.",
+  "hoofdstuk": "CH4",
+  "bron": "H4 › Geconjugeerde dubbele bindingen · H4 › Principe: selectieve absorptie"
+ },
+ {
+  "id": "zwart-is-kleur",
+  "naam": "Zwart is een kleur die naar je oog terugkomt",
+  "uitleg": "Zwart is de afwezigheid van teruggekaatst licht; kleur bestaat alleen door interactie met licht.",
+  "hoofdstuk": "CH4",
+  "bron": "H4 › Principe: selectieve absorptie (les)"
+ },
+ {
+  "id": "absorptie-fluorescentie-verward",
+  "naam": "Kleur door absorptie en fluorescentie door elkaar halen",
+  "uitleg": "Bij gewone kleur zendt het materiaal zelf geen licht uit: je ziet teruggekaatst wit licht min het geabsorbeerde deel. Bij fluorescentie zendt de molecule zelf een foton uit. De prof waarschuwt uitdrukkelijk voor deze verwarring.",
+  "hoofdstuk": "CH4",
+  "bron": "H4 › 4.8 Fluorescentie (les)"
+ },
+ {
+  "id": "glowstick-fosforescentie",
+  "naam": "Een glow stick fosforesceert",
+  "uitleg": "Het lang aanhoudende licht is fluorescentie (chemoluminescentie); de spreiding in de tijd komt van de reactiekinetiek, tot het difenyloxalaat of H₂O₂ op is.",
+  "hoofdstuk": "CH4",
+  "bron": "H4 › Chemoluminescentie en fotoluminescentie (!! Let op)"
+ },
+ {
+  "id": "fluorescentie-kortere-golflengte",
+  "naam": "Fluorescentielicht heeft een kortere golflengte dan het geabsorbeerde licht",
+  "uitleg": "Het geabsorbeerde licht heeft altijd de grootste frequentie; het fluorescente licht heeft een langere golflengte (Stokes-verschuiving).",
+  "hoofdstuk": "CH4",
+  "bron": "H4 › Chemoluminescentie en fotoluminescentie (!! Let op)"
+ },
+ {
+  "id": "temperatuur-celsius",
+  "naam": "Temperatuur in °C invullen in de gaswet of in K",
+  "uitleg": "In pV = nRT, π = M_t RT en K = e^(−ΔG°/RT) staat T altijd in kelvin (T = 273,15 + T in °C); anders 'ga je compleet de mist in'. Kies R volgens de eenheden.",
+  "hoofdstuk": "CH5",
+  "bron": "H5 › De algemene (ideale) gaswet (les)"
+ },
+ {
+  "id": "secundair-bij-ionen",
+  "naam": "Secundaire interacties bij ionen of gesmolten metalen",
+  "uitleg": "Secundaire interacties gaan over interacties tussen moleculen (clusters van covalent gebonden atomen). Bij ionische of metallische stoffen spreekt men er niet van.",
+  "hoofdstuk": "CH5",
+  "bron": "H5 › Secundaire interacties (les)"
+ },
+ {
+  "id": "dampspanning-oppervlak",
+  "naam": "Een groter oppervlak geeft een hogere dampspanning",
+  "uitleg": "Het oppervlak bepaalt alleen hoe snel het evenwicht zich instelt. De dampspanning (de ligging van het evenwicht) hangt alleen af van de temperatuur en de sterkte van de interacties.",
+  "hoofdstuk": "CH5",
+  "bron": "H5 › Definitie en waarvan ze afhangt (!! Let op)"
+ },
+ {
+  "id": "dampspanning-hoeveelheid",
+  "naam": "De dampspanning hangt af van de hoeveelheid vloeistof of de ruimte erboven",
+  "uitleg": "De dampspanning is een stofeigenschap bij gegeven T. Twee gesloten snelkookpannen bij 120 °C, één met een laagje water en één bijna vol, hebben dezelfde druk.",
+  "hoofdstuk": "CH5",
+  "bron": "H5 › Het dynamisch evenwicht (!! Let op, les: snelkookpanvraag)"
+ },
+ {
+  "id": "harder-koken-heter",
+  "naam": "Harder verwarmen maakt kokend water heter",
+  "uitleg": "Tijdens het koken blijft de temperatuur constant (het kookpunt bij die druk); harder verwarmen doet alleen sneller koken. Heter koken lukt alleen bij hogere druk (snelkookpan).",
+  "hoofdstuk": "CH5",
+  "bron": "H5 › Koken"
+ },
+ {
+  "id": "thermo-zegt-snelheid",
+  "naam": "Thermodynamica zegt iets over de snelheid",
+  "uitleg": "Thermodynamica zegt alleen waar het evenwicht ligt, niets over het reactiepad of de snelheid (kinetica). Een thermodynamisch mogelijke reactie kan onmeetbaar traag zijn; opwarmen versnelt een reactie maar kan de ligging ongunstiger maken.",
+  "hoofdstuk": "CH6",
+  "bron": "H6 › 6.2 Principes (les)"
+ },
+ {
+  "id": "deltag-alles-of-niets",
+  "naam": "ΔG° < 0 betekent volledige omzetting, ΔG° ≥ 0 geen omzetting",
+  "uitleg": "Door de mengentropie ligt het minimum van G altijd bij een mengsel: er is altijd een evenwicht. Bij ΔG° = 0 is K = 1 en de omzettingsgraad van A → B 0,5.",
+  "hoofdstuk": "CH6",
+  "bron": "H6 › Mengentropie: waarom er altijd een evenwicht is · Z2 H25-6"
+ },
+ {
+  "id": "k-legt-concentraties-vast",
+  "naam": "K legt de evenwichtsconcentraties vast",
+  "uitleg": "K legt alleen de verhouding van de concentraties vast, niet de concentraties zelf; daarom kan je met concentraties en drukken spelen om meer product te krijgen.",
+  "hoofdstuk": "CH6",
+  "bron": "H6 › Het chemisch evenwicht samengevat (les)"
+ },
+ {
+  "id": "haber-hoge-t-rendement",
+  "naam": "Haber-Bosch: hoge temperatuur verhoogt het rendement",
+  "uitleg": "De NH₃-synthese is exotherm: K daalt met T. De 350–500 °C in de praktijk is een compromis voor de snelheid en de katalysatoractiviteit, geen ingreep voor het rendement.",
+  "hoofdstuk": "CH6",
+  "bron": "H6 › 6.7 De synthese van ammoniak (Haber-Bosch) · Z2 H25-5"
+ },
+ {
+  "id": "sterk-zuur-ph8",
+  "naam": "10⁻⁸ M sterk zuur geeft pH 8",
+  "uitleg": "Een zuur toevoegen kan nooit een basische oplossing geven. Onder ± 10⁻⁶ M mag je de autoprotolyse van water niet verwaarlozen: 10⁻⁸ M HCl geeft pH 6,98.",
+  "hoofdstuk": "CH7",
+  "bron": "H7 › 7.5 Enkelvoudige zuren (les)"
+ },
+ {
+  "id": "zout-altijd-neutraal",
+  "naam": "Een zout lost op zonder de pH te veranderen",
+  "uitleg": "Kijk naar elk ion: kationen die geconjugeerd zuur zijn van een zwakke base (NH₄⁺) of een hoge ladingsdichtheid hebben (Al³⁺, Fe³⁺) zijn zuur; anionen van zwakke zuren (acetaat, F⁻, HCO₃⁻) zijn basisch. Alleen ionen als Na⁺, K⁺, Ca²⁺, Cl⁻, NO₃⁻ zijn neutraal.",
+  "hoofdstuk": "CH7",
+  "bron": "H7 › 7.7 Zouten"
+ },
+ {
+  "id": "fluoride-neutraal",
+  "naam": "F⁻ is neutraal zoals Cl⁻",
+  "uitleg": "HF is, in tegenstelling tot HCl, HBr en HI, een zwak zuur, dus F⁻ is een zwakke base die protonen opneemt. Cl⁻ doet niets met de pH, F⁻ wel.",
+  "hoofdstuk": "CH7",
+  "bron": "H7 › Geconjugeerde paren: K_a · K_b = K_w (les)"
+ },
+ {
+  "id": "sterk-zuur-sterke-base",
+  "naam": "Een sterk zuur heeft een sterke geconjugeerde base",
+  "uitleg": "K_a · K_b = K_w: is het zuur sterk, dan is zijn base zwak tot onbestaand (Cl⁻, NO₃⁻). Hoe zwakker het geconjugeerde zuur, hoe sterker de base.",
+  "hoofdstuk": "CH7",
+  "bron": "H7 › Geconjugeerde paren: K_a · K_b = K_w"
+ },
+ {
+  "id": "ladingsbalans-lading-vergeten",
+  "naam": "In de ladingsbalans de lading van een ion vergeten",
+  "uitleg": "Meervoudig geladen ionen tel je met hun lading: $[\\mathrm{H_3O^+}] = [\\mathrm{HSO_4^-}] + 2[\\mathrm{SO_4^{2-}}]$ + [OH⁻].",
+  "hoofdstuk": "CH7",
+  "bron": "H7 › 7.4 Evenwichtsberekeningen: de SLIM-methode (!! Let op)"
+ },
+ {
+  "id": "equivalentiepunt-altijd-7",
+  "naam": "Het equivalentiepunt ligt altijd bij pH 7",
+  "uitleg": "Alleen bij sterk zuur + sterke base. Bij een zwak zuur met een sterke base is er bij het equivalentiepunt alleen het zout (een zwakke base): de pH is basisch.",
+  "hoofdstuk": "CH7",
+  "bron": "H7 › Titratie van een zwak zuur met een sterke base"
+ },
+ {
+  "id": "indicator-keuze",
+  "naam": "Een willekeurige indicator kiezen",
+  "uitleg": "Kies de indicator zodat de kleuromslag (pH = pK_In) samenvalt met de pH bij het equivalentiepunt: broomthymolblauw bij sterk/sterk (pH 7), fenolftaleïne bij een zwak zuur met een sterke base (basisch equivalentiepunt).",
+  "hoofdstuk": "CH7",
+  "bron": "H7 › 7.12 Indicatoren (les)"
+ },
+ {
+  "id": "buffer-verdunnen-ph",
+  "naam": "Een buffer verdunnen verandert de pH",
+  "uitleg": "De bufferformule hangt alleen af van de verhouding C_a/C_b; verdunnen verandert die niet, dus de pH (en efficiëntie) blijft. Wel daalt de capaciteit.",
+  "hoofdstuk": "CH7",
+  "bron": "H7 › Bufferefficiëntie"
+ },
+ {
+  "id": "capaciteit-efficientie-verward",
+  "naam": "Buffercapaciteit en bufferefficiëntie verwarren",
+  "uitleg": "De efficiëntie gaat over waar de buffer het best werkt (pH dicht bij pK_a, ± 1) en hangt niet van de concentratie af. De capaciteit is hoeveel zuur of base ze kan opvangen en stijgt met de concentratie zwak zuur en zout.",
+  "hoofdstuk": "CH7",
+  "bron": "H7 › Bufferefficiëntie · H7 › Buffercapaciteit"
+ },
+ {
+  "id": "bloedbuffer-optimaal",
+  "naam": "De bicarbonaatbuffer van bloed werkt op haar optimum",
+  "uitleg": "Bij pH 7,4 en pK_a 6,1 is de verhouding zout/zuur 20: ver van het optimum. Dat is zo bedoeld: door de overmaat bicarbonaat heeft bloed vooral capaciteit tegen zuur.",
+  "hoofdstuk": "CH7",
+  "bron": "H7 › Buffers in biologische context (les)"
+ },
+ {
+  "id": "bufferformule-pka-dicht",
+  "naam": "De bufferformule gebruiken als twee pK_a's dicht bij elkaar liggen",
+  "uitleg": "Voor fracties van verschijningsvormen mag de bufferformule alleen als de pK_a's minstens 2 pH-eenheden uit elkaar liggen; bij tyrosine (9,19 en 10,47) niet.",
+  "hoofdstuk": "CH7",
+  "bron": "H7 › Triprotische aminozuren: cysteïne (!! Let op)"
+ },
+ {
+  "id": "ks-is-oplosbaarheid",
+  "naam": "K_S en oplosbaarheid zijn hetzelfde",
+  "uitleg": "K_S is een constante bij gegeven T; de oplosbaarheid S hangt ook af van andere ionen in de oplossing (gemeenschappelijk ion, complexvorming, pH). Bij AgCl is S = √K_S alleen in zuiver water.",
+  "hoofdstuk": "CH8",
+  "bron": "H8 › Maximale oplosbaarheid · H8 › Effect van een gemeenschappelijk ion"
+ },
+ {
+  "id": "ks-zonder-evenwicht",
+  "naam": "K_S geldt ook zonder vast neerslag",
+  "uitleg": "Het oplosbaarheidsproduct geldt alleen bij evenwicht met vaste stof. Zie het als een drempel: ionenproduct < K_S onderverzadigd, = K_S verzadigd, > K_S neerslag.",
+  "hoofdstuk": "CH8",
+  "bron": "H8 › Neerslag als evenwicht (!! Let op)"
+ },
+ {
+  "id": "ks-factor-2",
+  "naam": "Bij een 1:2-zout de coëfficiënt maar één keer gebruiken",
+  "uitleg": "Voor CaF₂ komt de coëfficiënt 2 twee keer terug: [F⁻] = 2S én in het kwadraat. K_S = S(2S)² = 4S³, dus S = (K_S/4)^(1/3).",
+  "hoofdstuk": "CH8",
+  "bron": "H8 › Maximale oplosbaarheid (!! Let op)"
+ },
+ {
+  "id": "input-gelijk-opgelost",
+  "naam": "Wat je toevoegt, zit ook allemaal in oplossing",
+  "uitleg": "Bij neerslagevenwichten verdwijnt een deel in het neerslag: er geldt een inputvergelijking voor Na⁺ maar niet voor Cl⁻ als er AgCl neerslaat.",
+  "hoofdstuk": "CH8",
+  "bron": "H8 › Effect van een gemeenschappelijk ion (!! Let op)"
+ },
+ {
+  "id": "gemeenschappelijk-ion-gemist",
+  "naam": "Het gemeenschappelijke ion over het hoofd zien",
+  "uitleg": "Een toegevoegde stof kan een ion meebrengen dat ook in het oplosevenwicht staat (HCl of NaCl brengt Cl⁻ bij AgCl). Dan stijgt het ionenproduct boven K_S en daalt de oplosbaarheid.",
+  "hoofdstuk": "CH8",
+  "bron": "H8 › Effect van een gemeenschappelijk ion · Z2 J25-5"
+ },
+ {
+  "id": "zuur-verhoogt-altijd-oplosbaarheid",
+  "naam": "Zuur verhoogt altijd de oplosbaarheid van een zout",
+  "uitleg": "Zuur verhoogt de oplosbaarheid alleen als het anion een base is die protonen opneemt (OH⁻ en PO₄³⁻ bij hydroxyapatiet). Cl⁻ is geen base: HCl verlaagt de oplosbaarheid van AgCl.",
+  "hoofdstuk": "CH8",
+  "bron": "H8 › De erosie van hydroxyapatiet · Z2 J25-5"
+ },
+ {
+  "id": "citroenzuur-alleen-zuur",
+  "naam": "Citroenzuur tast glazuur alleen aan via de pH",
+  "uitleg": "Citroenzuur verlaagt de pH én complexeert Ca²⁺ (vooral de vormen met 2 of 3 gedissocieerde carbonzuurgroepen). Beide doen volgens Le Châtelier meer hydroxyapatiet oplossen.",
+  "hoofdstuk": "CH8",
+  "bron": "H8 › De complexatie van Ca²⁺ · H8 › 8.5 Complexatiereacties (les)"
+ },
+ {
+  "id": "fap-onoplosbaar",
+  "naam": "Fluorapatiet lost nooit op",
+  "uitleg": "FAP is minder oplosbaar (K_S = 10⁻⁶⁰·⁵) en minder zuurgevoelig dan HAP, maar onder de kritische pH van 5,5 lost ook FAP op.",
+  "hoofdstuk": "CH8",
+  "bron": "H8 › De complexatie van Ca²⁺ (kritische pH)"
+ },
+ {
+  "id": "colligatief-vluchtig",
+  "naam": "Colligatieve formules gebruiken voor een vluchtige opgeloste stof",
+  "uitleg": "De colligatieve eigenschappen gelden alleen voor een niet-vluchtige opgeloste stof in een vluchtig solvent. Voor twee vluchtige vloeistoffen gebruik je Raoult, voor een gas Henry.",
+  "hoofdstuk": "CH8",
+  "bron": "H8 › 8.8 Kookpuntsverhoging (!! Let op)"
+ },
+ {
+  "id": "zwaarder-meer-effect",
+  "naam": "Een zwaardere opgeloste molecule geeft een grotere kookpuntsverhoging",
+  "uitleg": "Colligatieve eigenschappen hangen alleen af van het aantal deeltjes. Bij gelijke massa bevat de stof met de grootste molaire massa het minste mol: 5 g sucralose geeft minder kookpuntsverhoging dan 5 g sucrose.",
+  "hoofdstuk": "CH8",
+  "bron": "H8 › 8.8 Kookpuntsverhoging · Z2 J25-8"
+ },
+ {
+  "id": "massa-ipv-mol",
+  "naam": "Gelijke massa opgelost = gelijk colligatief effect",
+  "uitleg": "Niet de massa maar de reële molaliteit (mol deeltjes per kg solvent) telt in $\\Delta T_e = (m_d)_t K_e$; reken massa altijd om naar mol en tel de dissociatie mee.",
+  "hoofdstuk": "CH8",
+  "bron": "H8 › 8.8 Kookpuntsverhoging"
+ },
+ {
+  "id": "molariteit-kookpunt",
+  "naam": "Molariteit gebruiken voor kookpuntsverhoging",
+  "uitleg": "Voor ΔT_e en ΔT_c gebruikt men de molaliteit (mol per kg solvent), omdat het volume bij opwarmen niet constant blijft. Voor de osmotische druk gebruikt men de molariteit.",
+  "hoofdstuk": "CH8",
+  "bron": "H8 › 8.8 Kookpuntsverhoging"
+ },
+ {
+  "id": "omgekeerde-osmose-concentratie",
+  "naam": "Bij omgekeerde osmose de oorspronkelijke concentratie gebruiken",
+  "uitleg": "Haal je 0,5 L drinkwater uit 1 L zeewater, dan moet de druk de osmotische druk van de verdubbelde concentratie overwinnen. Twee keer delen door 2: eens voor de aanrijking, eens voor de dissociatie van NaCl.",
+  "hoofdstuk": "CH8",
+  "bron": "H8 › Omgekeerde osmose (!! Let op)"
+ },
+ {
+  "id": "kh-is-dampspanning",
+  "naam": "De Henryconstante is de dampspanning van het zuivere gas",
+  "uitleg": "K_H geldt alleen voor de vluchtige stof in ondermaat, hangt af van het solvent en is niet de dampspanning van de zuivere stof. Hoe kleiner K_H, hoe beter het gas oplost.",
+  "hoofdstuk": "CH8",
+  "bron": "H8 › Geval 1: de wet van Henry (gassen in oplossing)"
+ },
+ {
+  "id": "gas-warm-beter-oplosbaar",
+  "naam": "Gassen lossen beter op in warm water",
+  "uitleg": "K_H stijgt met de temperatuur: gassen lossen slechter op bij hogere temperatuur. Hogere druk doet ze net beter oplossen (CO₂ in frisdrank, N₂ in bloed bij duiken).",
+  "hoofdstuk": "CH8",
+  "bron": "H8 › Geval 1: de wet van Henry (gassen in oplossing)"
+ },
+ {
+  "id": "henry-o2-bloed",
+  "naam": "O₂ in bloed volgt de wet van Henry",
+  "uitleg": "Henry geldt niet als het gas reageert of bindt: O₂ bindt aan hemoglobine en HCl splitst in water. N₂ in bloed volgt Henry wel (caissonziekte).",
+  "hoofdstuk": "CH8",
+  "bron": "H8 › Geval 1: de wet van Henry (gassen in oplossing)"
+ },
+ {
+  "id": "zuur-en-temperatuur-verward",
+  "naam": "Zuur toevoegen en opwarmen verwarren",
+  "uitleg": "Zuur toevoegen bij gelijke T: pH daalt, pOH stijgt, de som blijft pK_w (14 bij 25 °C). Opwarmen van water: K_w stijgt en pH én pOH dalen samen.",
+  "hoofdstuk": "CH7",
+  "bron": "H7 › pH en pOH · H7 › Invloed van de temperatuur"
+ },
+ {
+  "id": "intensiteit-is-fotonenergie",
+  "naam": "Fellere lamp = energierijkere fotonen",
+  "uitleg": "De intensiteit is het aantal fotonen; de energie per foton hangt alleen van de frequentie af (E = hν). Een fellere rode lamp slaat daarom nog altijd geen elektronen los waar blauw licht dat wel doet.",
+  "hoofdstuk": "CH1",
+  "bron": "H1 › Licht: golf én deeltje"
+ },
+ {
+  "id": "golflengte-frequentie-recht",
+  "naam": "Langere golflengte = hogere frequentie",
+  "uitleg": "Bij dezelfde snelheid c geldt c = νλ: golflengte en frequentie zijn omgekeerd evenredig. Een langere golflengte betekent een lagere frequentie en dus minder energie per foton.",
+  "hoofdstuk": "CH1",
+  "bron": "H1 › Licht: golf én deeltje"
+ },
+ {
+  "id": "interferentie-deeltje",
+  "naam": "Interferentie bewijst het deeltjeskarakter",
+  "uitleg": "Interferentie (uitdoven en versterken) is het bewijs dat licht een golf is. Het deeltjeskarakter blijkt uit het foto-elektrisch effect.",
+  "hoofdstuk": "CH1",
+  "bron": "H1 › Licht: golf én deeltje"
+ },
+ {
+  "id": "debroglie-groter-zwaarder",
+  "naam": "Een zwaarder of groter deeltje heeft een grotere golflengte",
+  "uitleg": "λ = h/(mv): hoe groter de massa of de snelheid, hoe kleiner de golflengte. Voor een mens is λ verwaarloosbaar klein; voor een elektron is ze zo groot als een atoom.",
+  "hoofdstuk": "CH1",
+  "bron": "H1 › Het elektron als golf: de Broglie"
+ },
+ {
+  "id": "psi-is-kans",
+  "naam": "Ψ zelf is de kans om het elektron te vinden",
+  "uitleg": "Ψ is een amplitude en kan negatief zijn. Pas Ψ² is een waarschijnlijkheidsdichtheid (Ψ²·dV = kans in een klein volume).",
+  "hoofdstuk": "CH1",
+  "bron": "H1 › De Schrödingervergelijking: van golfvergelijking naar orbitaal"
+ },
+ {
+  "id": "puntje-is-elektron",
+  "naam": "Elk puntje in een orbitaaltekening is een elektron",
+  "uitleg": "Een puntjesdiagram toont de kansverdeling: veel puntjes = grote kans om het elektron daar te vinden. Eén puntje is geen apart elektron.",
+  "hoofdstuk": "CH1",
+  "bron": "H1 › De Schrödingervergelijking: van golfvergelijking naar orbitaal"
+ },
+ {
+  "id": "negatieve-energie-instabiel",
+  "naam": "Een negatieve energie betekent een instabiel elektron",
+  "uitleg": "De referentie E = 0 is een elektron oneindig ver van de kern. Een negatieve E_n betekent dat er energie vrijkwam bij het binden: lager = stabieler. Hoe kleiner n, hoe negatiever en hoe stabieler.",
+  "hoofdstuk": "CH1",
+  "bron": "H1 › Randvoorwaarde en kwantisatie"
+ },
+ {
+  "id": "kwantumgetallen-verwisseld",
+  "naam": "n, l en m verwisselen",
+  "uitleg": "n bepaalt schil, energie en grootte; l bepaalt de vorm (s, p, d, f); m bepaalt de oriëntatie in de ruimte; s is de spin van het elektron.",
+  "hoofdstuk": "CH1",
+  "bron": "H1 › De vier kwantumgetallen"
+ },
+ {
+  "id": "knoopvlakken-gelijk-n",
+  "naam": "Het aantal knoopvlakken is n (of l)",
+  "uitleg": "Het aantal knoopvlakken is altijd n − 1: 1s heeft er 0, 2s en 2p hebben er 1, alle orbitalen met n = 3 hebben er 2.",
+  "hoofdstuk": "CH1",
+  "bron": "H1 › De vier kwantumgetallen"
+ },
+ {
+  "id": "ontaarding-overal",
+  "naam": "2s en 2p hebben altijd dezelfde energie",
+  "uitleg": "Alleen in een één-elektronsysteem (H) hangt de energie enkel van n af. In meer-elektronsystemen hangt ze af van n én l: s < p < d < f binnen een schil.",
+  "hoofdstuk": "CH1",
+  "bron": "H1 › De vier kwantumgetallen"
+ },
+ {
+  "id": "para-dia-verwisseld",
+  "naam": "Gepaarde elektronen maken een stof paramagnetisch",
+  "uitleg": "Ongepaarde elektronen gedragen zich als kleine magneetjes: paramagnetisch (bv. O₂). Zijn alle elektronen gepaard, dan is de stof diamagnetisch (bv. N₂).",
+  "hoofdstuk": "CH1",
+  "bron": "H1 › De vier kwantumgetallen"
+ },
+ {
+  "id": "3d-voor-4s",
+  "naam": "3d wordt vóór 4s gevuld",
+  "uitleg": "In meer-elektronsystemen ligt 4s lager dan 3d en wordt het eerst gevuld (diagonaalregel; het periodiek systeem leest als een boek).",
+  "hoofdstuk": "CH1",
+  "bron": "H1 › Meer-elektronsystemen: de opvulregels"
+ },
+ {
+  "id": "hund-eerst-paren",
+  "naam": "Eerst paren vormen in ontaarde orbitalen",
+  "uitleg": "Hund: bij ontaarde orbitalen eerst elk orbitaal met één elektron met parallelle spin vullen, pas daarna paren. Zo zitten de elektronen zo ver mogelijk uit elkaar.",
+  "hoofdstuk": "CH1",
+  "bron": "H1 › Meer-elektronsystemen: de opvulregels"
+ },
+ {
+  "id": "pauli-geschonden",
+  "naam": "Meer dan twee elektronen of gelijke spin in één orbitaal",
+  "uitleg": "Pauli: elk elektron heeft een unieke set van vier kwantumgetallen, dus maximaal 2 elektronen per orbitaal, met tegengestelde spin.",
+  "hoofdstuk": "CH1",
+  "bron": "H1 › Meer-elektronsystemen: de opvulregels"
+ },
+ {
+  "id": "zeff-is-z",
+  "naam": "De buitenste elektronen voelen de volle kernlading",
+  "uitleg": "Elektronen in diepere schillen schermen de kern af. Het 2s-elektron van Li voelt ongeveer +1, niet +3; Cs (Z = 55) heeft een Z_eff van ongeveer 6.",
+  "hoofdstuk": "CH1",
+  "bron": "H1 › Atoomstraal en effectieve kernlading"
+ },
+ {
+  "id": "trend-omgekeerd",
+  "naam": "Periodieke trend in de verkeerde richting",
+  "uitleg": "I₁, |EA| en χ stijgen langs een periode en dalen langs een groep; de atoomstraal doet het omgekeerde.",
+  "hoofdstuk": "CH1",
+  "bron": "H1 › Samenvatting van de trends"
+ },
+ {
+  "id": "dipjes-vergeten",
+  "naam": "De dipjes in de ionisatie-energie vergeten",
+  "uitleg": "I₁ stijgt grosso modo langs een periode, maar B < Be en O < N: ionisatie gaat makkelijker als er daarna een volle of halfvolle subschil overblijft.",
+  "hoofdstuk": "CH1",
+  "bron": "H1 › Eerste ionisatie-energie"
+ },
+ {
+  "id": "hoge-ie-makkelijk-kation",
+  "naam": "Hoge ionisatie-energie = makkelijk een kation",
+  "uitleg": "I₁ is de energie die je moet toevoegen om een elektron weg te nemen. Hoe hoger I₁, hoe sterker het elektron gebonden en hoe moeilijker het kation ontstaat.",
+  "hoofdstuk": "CH1",
+  "bron": "H1 › Eerste ionisatie-energie"
+ },
+ {
+  "id": "chi-is-energie",
+  "naam": "Elektronegativiteit is een meetbare energie in kJ/mol",
+  "uitleg": "χ is een dimensieloze schaal (Pauling: F 3,98, Cs 0,79). Ze is niet te meten als een energie, omdat ze afhangt van de bindingspartner.",
+  "hoofdstuk": "CH1",
+  "bron": "H1 › Elektronegativiteit"
+ },
+ {
+  "id": "meer-lading-groter-kation",
+  "naam": "Een hogere lading geeft een groter kation",
+  "uitleg": "Hoe meer elektronen een element afstaat, hoe kleiner het kation: Fe²⁺ 78 pm, Fe³⁺ 64,5 pm.",
+  "hoofdstuk": "CH2",
+  "bron": "H2 › De grootte van ionen"
+ },
+ {
+  "id": "bindingstype-verwisseld",
+  "naam": "Ionisch, covalent en metallisch verwisseld",
+  "uitleg": "Hoge χ + lage χ = ionisch (de ene steelt), twee hoge χ = covalent (delen), twee lage χ = metallisch (elektronen gemeenschappelijk over een rooster).",
+  "hoofdstuk": "CH2",
+  "bron": "H2 › Drie soorten chemische bindingen"
+ },
+ {
+  "id": "metaalbinding-twee-atomen",
+  "naam": "Een metallische binding kan tussen twee losse atomen",
+  "uitleg": "Een metallische binding vraagt een heel rooster van kationen in een zee van gedeelde elektronen; ze ontstaat nooit tussen twee losse atomen.",
+  "hoofdstuk": "CH2",
+  "bron": "H2 › Drie soorten chemische bindingen"
+ },
+ {
+  "id": "rooster-dichter-dan-paar",
+  "naam": "Een rooster is stabieler omdat de ionen dichter bij elkaar zitten",
+  "uitleg": "In het rooster zitten de ionen net iets verder uit elkaar (NaCl: 282 pm tegenover 236 pm voor een los paar). Het rooster is stabieler omdat elk ion alle omringende ionen voelt (Madelungconstante).",
+  "hoofdstuk": "CH2",
+  "bron": "H2 › Van ionpaar naar rooster: de roosterenergie"
+ },
+ {
+  "id": "groter-ion-hogere-u",
+  "naam": "Grotere ionen geven een hogere roosterenergie",
+  "uitleg": "U is omgekeerd evenredig met r₀ (de som van de ionstralen): kleinere ionen zitten dichter bij elkaar en geven een grotere roosterenergie.",
+  "hoofdstuk": "CH2",
+  "bron": "H2 › Waarvan hangt U af?"
+ },
+ {
+  "id": "lading-factor-twee",
+  "naam": "Dubbele ladingen geven een dubbele roosterenergie",
+  "uitleg": "U is evenredig met het product Q₁Q₂: (+2)(−2) = 4 tegenover (+1)(−1) = 1, dus een factor 4 (NaF 923 tegenover MgO 3795 kJ/mol).",
+  "hoofdstuk": "CH2",
+  "bron": "H2 › Waarvan hangt U af?"
+ },
+ {
+  "id": "hoge-u-beter-oplosbaar",
+  "naam": "Hogere roosterenergie = beter oplosbaar of zachter",
+  "uitleg": "Een hogere roosterenergie geeft een hoger smeltpunt, een grotere hardheid en een lagere oplosbaarheid (NaF 4,13 g/100 ml tegenover MgO 0,65 mg/100 ml).",
+  "hoofdstuk": "CH2",
+  "bron": "H2 › Eigenschappen die volgen uit de roosterenergie"
+ },
+ {
+  "id": "ionisch-kristal-geleidt",
+  "naam": "Een ionisch kristal geleidt stroom",
+  "uitleg": "In het kristal zitten de ionen vast: een slechte geleider. Pas opgelost in water zijn de ionen los en is de geleidbaarheid hoog.",
+  "hoofdstuk": "CH2",
+  "bron": "H2 › Eigenschappen die volgen uit de roosterenergie"
+ },
+ {
+  "id": "fluoride-vervangt-verkeerd-ion",
+  "naam": "F⁻ vervangt calcium of fosfaat in het glazuur",
+  "uitleg": "In fluoroapatiet Ca₅(PO₄)₃F verandert alleen wat in de kolommen zit: F⁻ neemt de plaats van OH⁻ in. Ca²⁺ en fosfaat blijven.",
+  "hoofdstuk": "CH2",
+  "bron": "H2 › Tandglazuur als ionisch kristal"
+ },
+ {
+  "id": "halogeen-zelfde-effect",
+  "naam": "Alle halogeniden doen hetzelfde, want ze hebben een hoge χ",
+  "uitleg": "Voor de stabiliteit van het apatietrooster telt de grootte van het ion (r₀), niet de elektronegativiteit. F⁻ is het kleinste halogenide, Cl⁻ is groter dan OH⁻.",
+  "hoofdstuk": "CH2",
+  "bron": "H2 › Demineralisatie, remineralisatie en fluoride"
+ },
+ {
+  "id": "min-ag-verwisseld",
+  "naam": "Minimaal 70% zilver om vloeibaar kwik te vermijden",
+  "uitleg": "De grens ligt bij de γ-fase met 70 massa% Hg, dus minimaal 30 massa% Ag. Wie 70% Ag antwoordt, verwisselt het kwik- en het zilvergehalte.",
+  "hoofdstuk": "CH3",
+  "bron": "H3 › Intermetallische verbindingen: het Ag–Hg-diagram"
+ },
+ {
+  "id": "intermetallisch-molecule",
+  "naam": "Een intermetallische verbinding is een afzonderlijke molecule",
+  "uitleg": "Intermetallische verbindingen (Ag₄Hg₅, Ag₃Sn, NiTi) hebben een vaste stoichiometrie maar bestaan enkel als kristallijn rooster, zoals NaCl. Ze zijn niet als moleculen af te zonderen.",
+  "hoofdstuk": "CH3",
+  "bron": "H3 › Intermetallische verbindingen: het Ag–Hg-diagram"
+ },
+ {
+  "id": "legering-tussenin",
+  "naam": "Een legering heeft eigenschappen tussen die van de zuivere metalen",
+  "uitleg": "Mengsels liggen niet op een rechte lijn: in een vaste oplossing hinderen de verschillende atomen de dislocaties, zodat de sterkte door een maximum en de vervormbaarheid door een minimum gaat. Eutectische legeringen zijn hard en weinig vervormbaar.",
+  "hoofdstuk": "CH3",
+  "bron": "H3 › Een binair fasediagram lezen: Cu–Ni"
+ },
+ {
+  "id": "defecten-zwakker",
+  "naam": "Defecten en grensvlakken maken een metaal zwakker",
+  "uitleg": "Tegen de intuïtie in maken bestaande defecten, korrelgrenzen en grensvlakken een metaal sterker (maar brosser): een propagerende dislocatie wordt er vastgepind. Een vervormbaar metaal lijkt op een perfect kristal.",
+  "hoofdstuk": "CH3",
+  "bron": "H3 › Bestaande defecten maken een metaal sterker"
+ },
+ {
+  "id": "korrel-snel-groot",
+  "naam": "Snel afkoelen geeft grote korrels",
+  "uitleg": "Snel diep onder het smeltpunt koelen geeft overal kiemen en dus kleine korrels (sterk). Traag koelen geeft weinig kiemen die uitgroeien tot grote korrels (vervormbaar). Meer korrelgrenzen = sterker.",
+  "hoofdstuk": "CH3",
+  "bron": "H3 › Bestaande defecten maken een metaal sterker"
+ },
+ {
+  "id": "uitgloeien-sterker",
+  "naam": "Uitgloeien maakt een draad sterker",
+  "uitleg": "Uitgloeien (annealing, thermisch verouderen) houdt het metaal lang warm zonder te smelten: defecten worden uitgestookt, de korrels groeien. Het metaal wordt vervormbaarder en minder sterk. Wil je sterkte, dan koel je snel, bewerk je koud of leg je.",
+  "hoofdstuk": "CH3",
+  "bron": "H3 › Defecten verwijderen: thermische nabehandeling (annealing)"
+ },
+ {
+  "id": "gamma-verwisseld",
+  "naam": "γ₁ is de tin-kwikfase en γ₂ de zilver-kwikfase",
+  "uitleg": "Lees Ag₃Sn van links naar rechts: γ = het poeder Ag₃Sn, γ₁ = het eerste metaal met kwik (Ag₄Hg₅), γ₂ = het tweede metaal met kwik (Sn₇₋₆Hg, de zwakste fase).",
+  "hoofdstuk": "CH3",
+  "bron": "H3 › De fasen in een uitgehard amalgaam"
+ },
+ {
+  "id": "c-in-elk-metaal",
+  "naam": "Koolstof kan elk metaal interstitieel versterken",
+  "uitleg": "Koolstof past in de holtes van ijzer omdat ijzer BCC is (maar 68% bezet). Dicht gestapelde metalen zoals goud (FCC, 74%) kan je zo niet versterken.",
+  "hoofdstuk": "CH3",
+  "bron": "H3 › Staal: koolstof als interstitiële onzuiverheid"
+ },
+ {
+  "id": "staal-geheugen",
+  "naam": "Staal heeft ook een vormgeheugen",
+  "uitleg": "Het vormgeheugen en de superelasticiteit van NiTi komen van de omkeerbare overgang austeniet ⇄ martensiet. Bij gewoon staal verandert vervorming de kristalstructuur niet: er is geen geheugen; staaldraad fixeert, NiTi verplaatst.",
+  "hoofdstuk": "CH3",
+  "bron": "H3 › Het geheim van het vormgeheugen"
+ },
+ {
+  "id": "karaat-hoger-beter-kroon",
+  "naam": "Hoe meer karaat, hoe beter voor een kroon",
+  "uitleg": "24 karaat (puur goud) oxideert niet maar is te zacht. Een kroon moet hard genoeg zijn en is daarom altijd een legering (18 karaat = 75% Au, 14 karaat = 58% Au), met o.a. Ag, Pt, Pd, Sn.",
+  "hoofdstuk": "CH3",
+  "bron": "H3 › Substitutionele onzuiverheden en legeringen"
+ },
+ {
+  "id": "inert-gas-partieel",
+  "naam": "Een inert gas toevoegen verhoogt de partiële drukken",
+  "uitleg": "Bij constant volume en temperatuur hangt de partiële druk van een gas alleen af van zijn eigen aantal mol. Een extra inert gas verhoogt alleen de totale druk.",
+  "hoofdstuk": "CH5",
+  "bron": "H5 › Gasmengsels: de wet van Dalton"
+ },
+ {
+  "id": "groter-altijd-hoger-kookpunt",
+  "naam": "Het grootste molecule kookt altijd het hoogst",
+  "uitleg": "Grootte (Londonkrachten) telt, maar waterstofbruggen wegen zwaarder: diethylether is groter dan ethanol en kookt toch lager (34 tegenover 78 °C), omdat het geen waterstofbruggen kan vormen.",
+  "hoofdstuk": "CH5",
+  "bron": "H5 › Waterstofbruggen"
+ },
+ {
+  "id": "vertakking-hoger-kookpunt",
+  "naam": "Een compact, vertakt molecule kookt hoger",
+  "uitleg": "Lange moleculen hebben een groter contactoppervlak en dus sterkere Londonkrachten: n-pentaan kookt bij 36,1 °C, het bolvormige neopentaan al bij 9,5 °C.",
+  "hoofdstuk": "CH5",
+  "bron": "H5 › Londondispersiekrachten"
+ },
+ {
+  "id": "polaire-binding-polair-molecule",
+  "naam": "Een molecule met polaire bindingen is altijd polair",
+  "uitleg": "Je moet de dipoolvectoren optellen volgens de geometrie: in CO₂ (lineair), BCl₃ (trigonaal vlak) en CCl₄ (tetraëder) heffen ze elkaar op, het molecule is apolair. CHCl₃ en NH₃ zijn wel polair.",
+  "hoofdstuk": "CH5",
+  "bron": "H5 › Polaire en apolaire moleculen"
+ },
+ {
+  "id": "water-druk-stollen",
+  "naam": "Druk verhogen doet water bevriezen",
+  "uitleg": "Bij water heeft de smeltlijn een negatieve helling omdat ijs een kleinere dichtheid heeft. Drukverhoging bevordert de dichtste fase (vloeistof): ijs smelt onder druk. Bij CO₂ en bijna alle andere stoffen is het omgekeerd.",
+  "hoofdstuk": "CH5",
+  "bron": "H5 › 5.6 Fasediagrammen van zuivere stoffen"
+ },
+ {
+  "id": "surfactant-verhoogt-sigma",
+  "naam": "Een detergent verhoogt de oppervlaktespanning",
+  "uitleg": "Surfactanten nestelen zich in de grenslaag water–lucht; de interacties tussen hun staarten zijn zwakker dan tussen watermoleculen. De oppervlaktespanning daalt tot een kritische concentratie, daarna vormen zich micellen.",
+  "hoofdstuk": "CH5",
+  "bron": "H5 › Surfactanten"
+ },
+ {
+  "id": "snelkookpan-kookt",
+  "naam": "In een gesloten snelkookpan kookt het water heftig",
+  "uitleg": "In een volledig gesloten pot loopt de druk mee op met de dampspanning, zodat er geen inwendige dampbellen ontstaan: strikt genomen kookt het water niet. Je bereikt wel een hogere temperatuur dan het normale kookpunt.",
+  "hoofdstuk": "CH5",
+  "bron": "H5 › Koken"
+ },
+ {
+  "id": "gebonden-atomen-bepalen-hybridisatie",
+  "naam": "Het aantal gebonden atomen bepaalt de hybridisatie",
+  "uitleg": "Niet het aantal buren maar het sterisch getal (buren + vrije paren) bepaalt de hybridisatie. H₂O en CO₂ hebben allebei twee buren, maar O in water is sp³ (gebogen) en C in CO₂ sp (lineair).",
+  "hoofdstuk": "CH4",
+  "bron": "H4 › 4.2 De valentiebindingstheorie"
+ },
+ {
+  "id": "hybride-vormt-pi",
+  "naam": "Hybride orbitalen vormen π-bindingen",
+  "uitleg": "π-bindingen komen alleen uit niet-gehybridiseerde p-orbitalen (twee lobben, loodrecht op de as). Hybride orbitalen bouwen het σ-skelet of bevatten vrije paren.",
+  "hoofdstuk": "CH4",
+  "bron": "H4 › 4.2 De valentiebindingstheorie"
+ },
+ {
+  "id": "h-hybridiseert",
+  "naam": "Waterstof hybridiseert of vormt π-bindingen",
+  "uitleg": "H heeft alleen een 1s-orbitaal: het hybridiseert nooit en vormt alleen σ-bindingen.",
+  "hoofdstuk": "CH4",
+  "bron": "H4 › 4.2 De valentiebindingstheorie"
+ },
+ {
+  "id": "pi-sterker-dan-sigma",
+  "naam": "Een π-binding is sterker dan een σ-binding",
+  "uitleg": "π-overlap buiten de interkernas is minder efficiënt: π is zwakker dan σ. Daarom is C=C (728 kJ/mol) minder dan het dubbele van C–C (376 kJ/mol).",
+  "hoofdstuk": "CH4",
+  "bron": "H4 › 4.3 Koolstofverbindingen"
+ },
+ {
+  "id": "sp3-keten-vlak",
+  "naam": "Een keten van sp³-atomen ligt in één vlak",
+  "uitleg": "sp³-atomen zijn tetraëdrisch en een sp³-keten kan rond σ-bindingen draaien: vier sp³-atomen liggen in het algemeen niet in één vlak. Vlakke stukken komen van sp²-centra en π-systemen.",
+  "hoofdstuk": "CH4",
+  "bron": "Z2 J25-3"
+ },
+ {
+  "id": "propadieen-vlak",
+  "naam": "Een molecule met alleen dubbele bindingen ligt altijd in één vlak",
+  "uitleg": "In propadieen staan de twee π-bindingen van het centrale sp-atoom loodrecht op elkaar: de CH₂-groepen zijn 90° gedraaid en het molecule is driedimensionaal.",
+  "hoofdstuk": "CH4",
+  "bron": "H4 › 4.3 Koolstofverbindingen"
+ },
+ {
+  "id": "lewis-o2-diamagnetisch",
+  "naam": "O₂ is diamagnetisch omdat in de Lewisstructuur alle elektronen gepaard zijn",
+  "uitleg": "De VBT/Lewisstructuur faalt hier. Het MO-diagram zet twee ongepaarde elektronen met parallelle spin in de π*-orbitalen: O₂ is paramagnetisch.",
+  "hoofdstuk": "CH4",
+  "bron": "H4 › 4.5 De moleculaire-orbitaaltheorie"
+ },
+ {
+  "id": "bindingsorde-nul-bestaat",
+  "naam": "Een molecule met evenveel bindende als antibindende elektronen bestaat toch",
+  "uitleg": "Bindingsorde 0 (He₂, Be₂) geeft geen netto energiedaling: het molecule bestaat niet. Een halve bindingsorde (H₂⁺, He₂⁺, Be₂⁺) volstaat wel.",
+  "hoofdstuk": "CH4",
+  "bron": "H4 › 4.5 De moleculaire-orbitaaltheorie"
+ },
+ {
+  "id": "ring-nodig-voor-kleur",
+  "naam": "Kleur vereist aromatische ringen",
+  "uitleg": "Kleur vraagt een voldoende lang geconjugeerd systeem, geen ringen: β-caroteen en lycopeen zijn ketens.",
+  "hoofdstuk": "CH4",
+  "bron": "H4 › 4.6 Kleur"
+ },
+ {
+  "id": "soepel-molecule-fluoresceert",
+  "naam": "Flexibele moleculen fluoresceren het best",
+  "uitleg": "Goede fluoroforen zijn star en vlak: weinig trillingsmogelijkheden, dus weinig interne conversie, zodat de radiatieve weg meer kans krijgt.",
+  "hoofdstuk": "CH4",
+  "bron": "H4 › 4.8 Fluorescentie"
+ },
+ {
+  "id": "ea-bepaalt-evenwicht",
+  "naam": "De activeringsenergie bepaalt waar het evenwicht ligt",
+  "uitleg": "E_a bepaalt alleen de snelheid. De ligging van het evenwicht volgt uit ΔG° (K = e^(−ΔG°/RT)).",
+  "hoofdstuk": "CH6",
+  "bron": "H6 › 6.3 De reactie-enthalpie ΔH°"
+ },
+ {
+  "id": "dg-nul-geen-reactie",
+  "naam": "Bij ΔG° = 0 gebeurt er niets",
+  "uitleg": "ΔG° = 0 geeft K = e⁰ = 1: bij A → B is bij evenwicht de helft omgezet (α = 0,5).",
+  "hoofdstuk": "CH6",
+  "bron": "Z2 H25-6"
+ },
+ {
+  "id": "element-hf-niet-nul",
+  "naam": "Elementen in hun stabiele vorm hebben een vormingsenthalpie verschillend van nul",
+  "uitleg": "Per definitie is ΔH_f° van een element in zijn meest stabiele vorm (O₂-gas, grafiet, H₂-gas) nul.",
+  "hoofdstuk": "CH6",
+  "bron": "H6 › 6.3 De reactie-enthalpie ΔH°"
+ },
+ {
+  "id": "hess-omgekeerd",
+  "naam": "ΔH° = vormingsenthalpieën van de reagentia min die van de producten",
+  "uitleg": "ΔH° = Σ n·ΔH_f°(producten) − Σ n·ΔH_f°(reagentia). Wie omdraait, krijgt het verkeerde teken.",
+  "hoofdstuk": "CH6",
+  "bron": "H6 › 6.3 De reactie-enthalpie ΔH°"
+ },
+ {
+  "id": "coefficient-vergeten",
+  "naam": "De stoichiometrische coëfficiënten mag je weglaten",
+  "uitleg": "Elke ΔH_f°, S° of bindingsenergie moet je vermenigvuldigen met het aantal mol (of bindingen) in de reactievergelijking.",
+  "hoofdstuk": "CH6",
+  "bron": "H6 › 6.3 De reactie-enthalpie ΔH°"
+ },
+ {
+  "id": "bindingsenergie-teken",
+  "naam": "ΔH° = energie van de gevormde bindingen min die van de gebroken bindingen",
+  "uitleg": "Bindingen breken kost energie (+), bindingen vormen levert energie op (−): ΔH° = Σ gebroken − Σ gevormd.",
+  "hoofdstuk": "CH6",
+  "bron": "H6 › 6.3 De reactie-enthalpie ΔH°"
+ },
+ {
+  "id": "concentratie-verandert-k",
+  "naam": "Concentratie veranderen of verdunnen verandert K",
+  "uitleg": "Alleen de temperatuur verandert K. Concentratie, druk en verdunning verschuiven de ligging; K blijft gelijk.",
+  "hoofdstuk": "CH6",
+  "bron": "H6 › 6.6 Chemische evenwichten beïnvloeden"
+ },
+ {
+  "id": "solvent-in-k",
+  "naam": "Het solvent water hoort in de evenwichtsconstante",
+  "uitleg": "Water als solvent (in grote overmaat) draagt niet bij tot de mengentropie en staat dus niet in K, ook niet als het meereageert.",
+  "hoofdstuk": "CH6",
+  "bron": "H6 › 6.5 De reactie Gibbs vrije energie ΔG°"
+ },
+ {
+  "id": "exotherm-altijd-spontaan",
+  "naam": "Elke exotherme reactie is spontaan",
+  "uitleg": "Spontaan betekent ΔG° = ΔH° − TΔS° < 0. Een exotherme reactie met een sterk negatieve ΔS° kan bij hoge T toch ΔG° > 0 hebben.",
+  "hoofdstuk": "CH6",
+  "bron": "H6 › 6.5 De reactie Gibbs vrije energie ΔG°"
+ },
+ {
+  "id": "ph8-uit-verdund-zuur",
+  "naam": "Een zeer verdund sterk zuur (10⁻⁸ M) geeft pH 8",
+  "uitleg": "Wie pH = −log C_a blind toepast, vindt pH 8, maar een zuur toevoegen kan nooit een basische oplossing geven. Onder ongeveer 10⁻⁶ M mag je de autoprotolyse van water (10⁻⁷ M H₃O⁺) niet verwaarlozen: de pH is 6,98.",
+  "hoofdstuk": "CH7",
+  "bron": "H7 › 7.5 Enkelvoudige zuren"
+ },
+ {
+  "id": "ph-neutraal-altijd-7",
+  "naam": "Neutraal betekent altijd pH 7",
+  "uitleg": "pH 7 is alleen neutraal bij 25 °C. Bij hogere temperatuur stijgt K_w en ligt het neutrale punt lager (6,41 bij 70 °C); neutraal betekent [H₃O⁺] = [OH⁻].",
+  "hoofdstuk": "CH7",
+  "bron": "H7 › 7.2 De zuurtegraad in waterige oplossingen"
+ },
+ {
+  "id": "base-van-sterk-zuur-is-base",
+  "naam": "De geconjugeerde base van een sterk zuur is (zwak) basisch",
+  "uitleg": "Uit K_a·K_b = K_w volgt dat de base van een sterk zuur (K_a > 1) een K_b < 10⁻¹⁴ heeft: ze is geen base. Cl⁻, Br⁻, I⁻ en NO₃⁻ laten de pH ongemoeid; F⁻ wel, want HF is een zwak zuur.",
+  "hoofdstuk": "CH7",
+  "bron": "H7 › 7.3 De sterkte van zuren en basen"
+ },
+ {
+  "id": "tweewaardig-kation-zuur",
+  "naam": "Elk meerwaardig kation (Ca²⁺, Mg²⁺) maakt water zuur",
+  "uitleg": "Alleen kationen met een hoge ladingsdichtheid (Al³⁺, Fe³⁺) en geconjugeerde zuren van zwakke basen (NH₄⁺) zijn zuur. Alkali- en aardalkali-ionen (Na⁺, K⁺, Mg²⁺, Ca²⁺) reageren neutraal.",
+  "hoofdstuk": "CH7",
+  "bron": "H7 › 7.7 Zouten"
+ },
+ {
+  "id": "buffer-verdunnen-verandert-ph",
+  "naam": "Een buffer verdunnen verandert zijn pH",
+  "uitleg": "In de bufferformule staat alleen de verhouding C_a/C_b; verdunnen verandert die verhouding niet, dus de pH blijft gelijk. Wel daalt de buffercapaciteit.",
+  "hoofdstuk": "CH7",
+  "bron": "H7 › 7.9 Buffers"
+ },
+ {
+  "id": "ladingsbalans-factor-vergeten",
+  "naam": "In de ladingsbalans telt elk ion één keer",
+  "uitleg": "De concentratie van meervoudig geladen ionen wordt vermenigvuldigd met hun lading: [H₃O⁺] = [HSO₄⁻] + 2[SO₄²⁻] + [OH⁻].",
+  "hoofdstuk": "CH7",
+  "bron": "H7 › 7.4 Evenwichtsberekeningen: de SLIM-methode"
+ },
+ {
+  "id": "fracties-verwisseld",
+  "naam": "De verhouding uit de bufferformule omgekeerd toepassen",
+  "uitleg": "pH = pK_a − log(C_a/C_b): ligt de pH boven pK_a, dan overheerst de gedeprotoneerde (basische) vorm, eronder de geprotoneerde. Wie de verhouding omdraait, krijgt de fracties en dus de lading of kleur verkeerd.",
+  "hoofdstuk": "CH7",
+  "bron": "H7 › 7.11 Aminozuren"
+ },
+ {
+  "id": "bufferformule-pka-te-dicht",
+  "naam": "De bufferformule volstaat altijd om fracties te berekenen",
+  "uitleg": "Alleen als de pK_a's minstens 2 pH-eenheden uit elkaar liggen, komen er maar twee vormen tegelijk voor. Bij tyrosine (9,19 en 10,47) liggen ze te dicht: dan heb je de volledige fractieformules nodig.",
+  "hoofdstuk": "CH7",
+  "bron": "H7 › 7.11 Aminozuren"
+ },
+ {
+  "id": "indicator-omslag-bij-7",
+  "naam": "Een indicator slaat altijd om bij pH 7",
+  "uitleg": "De kleuromslag gebeurt bij pH = pK_In van die indicator (methylrood 5,1, broomthymolblauw 6,9, fenolftaleïne ≈ 9). Kies de indicator zodat de omslag samenvalt met de pH van het equivalentiepunt.",
+  "hoofdstuk": "CH7",
+  "bron": "H7 › 7.12 Indicatoren"
+ },
+ {
+  "id": "ks-direct-vergelijken",
+  "naam": "Kleinere K_S betekent altijd minder oplosbaar",
+  "uitleg": "Alleen bij zouten met dezelfde stoichiometrie. CaF₂ heeft een kleinere K_S (4·10⁻¹¹) dan AgCl (1,6·10⁻¹⁰), maar is beter oplosbaar (2,15·10⁻⁴ tegenover 1,27·10⁻⁵ mol/L), omdat S = (K_S/4)^(1/3) en niet √K_S.",
+  "hoofdstuk": "CH8",
+  "bron": "H8 › 8.4 Neerslagvorming"
+ },
+ {
+  "id": "stoichiometrie-ks-vergeten",
+  "naam": "Bij CaF₂ geldt K_S = S²",
+  "uitleg": "Per mol CaF₂ komen er twee F⁻ vrij: K_S = S·(2S)² = 4S³. De coëfficiënt 2 komt twee keer terug, als factor vóór S én als kwadraat.",
+  "hoofdstuk": "CH8",
+  "bron": "H8 › 8.4 Neerslagvorming"
+ },
+ {
+  "id": "zuur-lost-agcl-op",
+  "naam": "Het H₃O⁺ van HCl doet AgCl beter oplossen",
+  "uitleg": "Zuur verhoogt alleen de oplosbaarheid van zouten met een basisch anion (OH⁻, PO₄³⁻, F⁻). Cl⁻ is geen base; bij HCl telt alleen het gemeenschappelijke ion Cl⁻, en dat verlaagt de oplosbaarheid van AgCl.",
+  "hoofdstuk": "CH8",
+  "bron": "H8 › 8.4 Neerslagvorming"
+ },
+ {
+  "id": "input-gelijk-aan-opgelost",
+  "naam": "Bij een neerslag is wat je toevoegt ook wat in oplossing is",
+  "uitleg": "Een deel van de toegevoegde ionen verdwijnt in het neerslag. Bij AgCl + NaCl geldt [Na⁺] = C_NaCl, maar niet [Cl⁻] = C_NaCl.",
+  "hoofdstuk": "CH8",
+  "bron": "H8 › 8.4 Neerslagvorming"
+ },
+ {
+  "id": "complex-verlaagt-oplosbaarheid",
+  "naam": "Elk toegevoegd zout verlaagt de oplosbaarheid",
+  "uitleg": "Alleen een gemeenschappelijk ion verlaagt ze. Een ion dat een oplosbaar complex vormt met een ion van het neerslag (CN⁻ met Ag⁺, citraat met Ca²⁺), verlaagt de vrije concentratie en verhoogt de oplosbaarheid; K_S zelf verandert niet.",
+  "hoofdstuk": "CH8",
+  "bron": "H8 › 8.5 Complexatiereacties"
+ },
+ {
+  "id": "fluoride-sterke-base",
+  "naam": "F⁻ beschermt omdat het een sterke base is die zuur wegvangt",
+  "uitleg": "Het omgekeerde: FAP is minder gevoelig voor zuur omdat F⁻ een zwakkere base is dan OH⁻ en dus minder met H₃O⁺ reageert. Daarnaast is FAP minder oplosbaar door de kleinere ionstraal van F⁻.",
+  "hoofdstuk": "CH8",
+  "bron": "H8 › 8.6 Dentale erosie"
+ },
+ {
+  "id": "glazuur-is-zuiver-hap",
+  "naam": "Tandglazuur is zuiver hydroxyapatiet",
+  "uitleg": "Glazuur bevat ingebouwde onzuiverheden zoals CO₃²⁻ en Na⁺ en is daardoor beter oplosbaar dan zuiver HAP, en zeker dan FAP.",
+  "hoofdstuk": "CH8",
+  "bron": "H8 › 8.6 Dentale erosie"
+ },
+ {
+  "id": "colligatief-hangt-af-van-aard",
+  "naam": "Een zwaardere of grotere molecule geeft een grotere kookpuntsverhoging",
+  "uitleg": "Colligatieve eigenschappen hangen alleen af van het aantal opgeloste deeltjes per kg solvent. Bij dezelfde massa geeft de stof met de grootste molaire massa net de kleinste verhoging (sucralose < sucrose).",
+  "hoofdstuk": "CH8",
+  "bron": "H8 › 8.8 Kookpuntsverhoging"
+ },
+ {
+  "id": "damp-zelfde-samenstelling",
+  "naam": "De damp heeft dezelfde samenstelling als de vloeistof",
+  "uitleg": "Bij een ideale oplossing van twee vluchtige stoffen is de damp aangerijkt aan de meest vluchtige component (hoogste p⁰): benzeen 41 % in de vloeistof, 63 % in de damp.",
+  "hoofdstuk": "CH8",
+  "bron": "H8 › 8.7 De dampspanning van oplossingen"
+ },
+ {
+  "id": "henry-altijd-geldig",
+  "naam": "De wet van Henry geldt voor elk gas in elk solvent",
+  "uitleg": "Henry geldt niet als het gas reageert of bindt: O₂ in bloed (hemoglobine) en HCl in water (dissocieert) volgen hem niet. N₂ in bloed wel.",
+  "hoofdstuk": "CH8",
+  "bron": "H8 › 8.7 De dampspanning van oplossingen"
+ },
+ {
+  "id": "osmose-richting-omgekeerd",
+  "naam": "Bij osmose stroomt water naar de verdunde kant",
+  "uitleg": "Netto stroomt het solvent naar de geconcentreerde kant (daar is de dampspanning lager), tot de concentraties gelijk zijn. Een cel in hypertone oplossing krimpt, in hypotone zwelt ze.",
+  "hoofdstuk": "CH8",
+  "bron": "H8 › 8.10 Osmotische druk"
+ },
+ {
+  "id": "osmose-concentratie-verdubbeld",
+  "naam": "Bij omgekeerde osmose rekenen met de beginconcentratie",
+  "uitleg": "Haal je 0,5 L zuiver water uit 1 L zeewater, dan is het overblijvende water dubbel zo geconcentreerd; de druk moet de osmotische druk van die aangerijkte oplossing overwinnen.",
+  "hoofdstuk": "CH8",
+  "bron": "H8 › 8.10 Osmotische druk"
+ },
+ {
+  "id": "molariteit-voor-kookpunt",
+  "naam": "Voor kookpuntsverhoging gebruik je de molariteit",
+  "uitleg": "Men gebruikt de molaliteit (mol per kg solvent), omdat het volume met de temperatuur verandert en de massa niet.",
+  "hoofdstuk": "CH8",
+  "bron": "H8 › 8.2 Concentraties"
+ }
+]
