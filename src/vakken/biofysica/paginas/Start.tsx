@@ -1,5 +1,6 @@
 // Startpagina: VakKop, SessieKaart, VakTegels (alleen pagina's die bestaan, uit register.ts), kerncijfers en instellingen.
-// Fase 1: nog geen vragen; de sessiekaart wijst naar Lezen en de kerncijfers tellen de leesvoortgang.
+// De sessiekaart toont het plan van vandaag (laad.ts: FSRS per concept).
+import { useEffect, useState } from 'react'
 import { Link } from 'react-router-dom'
 import Icoon from '../../../components/Icoon'
 import Inklapbaar from '../../../components/Inklapbaar'
@@ -7,6 +8,9 @@ import { SessieKaart, VakKop, VakTegels } from '../../../components/VakStart'
 import type { Vak } from '../../../lib/vakken'
 import { FORMULES, HOOFDSTUK_VAN_SECTIE, LEERSTOF, OEFENVRAGEN, kort } from '../inhoud'
 import { STANDAARD_EXAMENDATUM, dagenTot, useBiofysInstellingen, useLeesStatus } from '../opslag'
+import { laadPlan, naarH } from '../laad'
+import type { Plan } from '../plan'
+import { ITEMS } from '../alle'
 
 /** Het vak-id. */
 export const BIOFYS: Vak = 'biofysica'
@@ -16,6 +20,10 @@ export const FORMULARIUM = `${import.meta.env.BASE_URL}figs-biofys/formularium.p
 export default function BiofysStart() {
   const [inst, setInst, instKlaar] = useBiofysInstellingen()
   const [gelezen, , leesKlaar] = useLeesStatus()
+  const [plan, setPlan] = useState<Plan | null>(null)
+  useEffect(() => {
+    if (instKlaar) void laadPlan(inst).then(setPlan)
+  }, [instKlaar, inst])
   if (!instKlaar || !leesKlaar) return <p>Laden…</p>
 
   const secties = LEERSTOF.flatMap((h) => h.secties)
@@ -30,14 +38,14 @@ export default function BiofysStart() {
         Schriftelijk examen in januari: meerkeuze met argumentatie, zonder giscorrectie. Een juiste keuze zonder sluitende redenering krijgt niet alle punten. Formularium en rekenmachine zijn toegelaten. Samen met Biologie en Chemie: gemiddeld 10/20 en elk deel minstens 8/20.
       </VakKop>
 
-      <SessieKaart totaal={0} minuten={0} herhalen={0} nieuw={0} zwak={0} naar="/biofys"
-        leeg={<>De dagelijkse sessie komt er met de oefenvragen. Lees intussen verder: <Link className="underline" to={`/biofys/lezen/${volgende.id}`}>{kort(HOOFDSTUK_VAN_SECTIE.get(volgende.id) ?? '')} · {volgende.titel}</Link>.</>} />
+      <SessieKaart totaal={plan?.volgorde.length ?? 0} minuten={Math.round((plan?.volgorde.length ?? 0) * 1.5)} herhalen={plan?.due.length ?? 0} herhaalLabel="concepten te herhalen" nieuw={plan?.nieuw.length ?? 0} zwak={plan?.zwak.length ?? 0} naar="/biofys/sessie"
+        leeg={<>Niets meer voor vandaag{inst.hoofdstukken ? ` in ${naarH(inst.hoofdstukken)!.join(', ')}` : ''}. Lees verder: <Link className="underline" to={`/biofys/lezen/${volgende.id}`}>{kort(HOOFDSTUK_VAN_SECTIE.get(volgende.id) ?? '')} · {volgende.titel}</Link>, of <Link className="underline" to="/biofys/oefenen">oefen vrij</Link>.</>} />
 
       <VakTegels vak={BIOFYS} />
 
       <section className="kerncijfers">
         <div className="card"><p className="text-2xl font-bold">{nGelezen}</p><p className="text-xs text-slate-500">van {secties.length} secties gelezen ({nBegrepen} begrepen)</p></div>
-        <div className="card"><p className="text-2xl font-bold">{FORMULES.length}</p><p className="text-xs text-slate-500">formules in de samenvatting · {oudeVragen} oude examenvragen uitgewerkt</p></div>
+        <div className="card"><p className="text-2xl font-bold">{ITEMS.length}</p><p className="text-xs text-slate-500">vragen en generatoren · {FORMULES.length} formules · {oudeVragen} oude examenvragen uitgewerkt</p></div>
         <div className="card"><p className="text-2xl font-bold">{dagen ?? '?'}</p><p className="text-xs text-slate-500">dagen tot het examen{inst.examendatum === STANDAARD_EXAMENDATUM ? ' (geschatte datum)' : ''}</p></div>
       </section>
 
@@ -59,7 +67,7 @@ export default function BiofysStart() {
           <p className="text-sm text-slate-600 dark:text-slate-400">Nog {secties.length - nGelezen} secties te lezen; om een week voor het examen rond te zijn: ongeveer <b>{Math.ceil((secties.length - nGelezen) / (dagen - 7))} per dag</b>.</p>
         )}
         <fieldset>
-          <legend className="text-sm font-medium">Hoofdstukken in de sessie (vanaf de oefenvragen)</legend>
+          <legend className="text-sm font-medium">Hoofdstukken in de sessie</legend>
           <div className="mt-1 flex flex-wrap gap-2">
             {LEERSTOF.map((h) => {
               const alle = LEERSTOF.map((x) => x.id)

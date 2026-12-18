@@ -8,6 +8,9 @@ import { PaginaTitel } from '../../../components/Pagina'
 import { ALLE_DELEN, GROTE_LIJN, HOOFDSTUKKEN, HOOFDSTUK_VAN_SECTIE, LEERSTOF, NIET_VERWERKT, OEFENVRAGEN, SECTIES, kort, zoek } from '../inhoud'
 import { useBiofysInstellingen, useLeesStatus, useNotities } from '../opslag'
 import Blokken from '../ui/Blokken'
+import VideoUitleg from '../../../components/VideoUitleg'
+import { videosVoorSectie } from '../../videos'
+import { plaatsVideos } from '../../videoPlaats'
 
 const VOLGORDE = [...HOOFDSTUKKEN, OEFENVRAGEN, NIET_VERWERKT].flatMap((h) => h.secties.map((s) => s.id))
 const DEEL = new Map(ALLE_DELEN.map((h) => [h.id, h]))
@@ -94,6 +97,7 @@ export function LeesSectie() {
   const vorige = i > 0 ? VOLGORDE[i - 1] : undefined
   const volgende = i >= 0 ? VOLGORDE[i + 1] : undefined
   const status = gelezen[sectie] ?? {}
+  const videos = plaatsVideos(s.blokken, videosVoorSectie(sectie))
   const markeer = (deel: { gelezen?: number; begrepen?: number }) => setGelezen({ [sectie]: { ...status, ...deel } })
   const code = HOOFDSTUK_VAN_SECTIE.get(sectie) ?? ''
 
@@ -113,8 +117,9 @@ export function LeesSectie() {
       </header>
 
       <div style={{ fontSize: inst.lettergrootte }} className="break-words leading-relaxed">
-        <Blokken sectie={sectie} blokken={s.blokken} zin={zin} notities={notities} setNotitie={(k, n) => setNotities({ [k]: n })} />
+        <Blokken sectie={sectie} blokken={s.blokken} zin={zin} notities={notities} setNotitie={(k, n) => setNotities({ [k]: n })} videosNaBlok={videos.naBlok} />
       </div>
+      <VideoUitleg videos={videos.onderaan} />
 
       <section className="card space-y-3">
         <h2 className="text-lg font-semibold">Klaar met dit stuk?</h2>

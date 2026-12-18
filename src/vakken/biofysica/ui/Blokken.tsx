@@ -5,6 +5,7 @@ import Formule from './Formule'
 import type { Blok } from '../inhoud'
 import type { Notities } from '../opslag'
 import Tekst from './Tekst'
+import VideoUitleg, { type VideoVerwijzing } from '../../../components/VideoUitleg'
 
 /** Figuur uit public/figs-biofys/ (eigen samenvatting: mag online), lui geladen, klik = groot. */
 function Figuur({ bestand, bijschrift, bron }: { bestand: string; bijschrift: string; bron: string }) {
@@ -28,9 +29,11 @@ type Props = {
   zin?: string
   notities?: Notities
   setNotitie?: (sleutel: string, n: { tekst?: string; gemarkeerd?: boolean }) => void
+  /** video's die na een bepaald blok horen (vakken/videoPlaats.ts) */
+  videosNaBlok?: Map<number, VideoVerwijzing[]>
 }
 
-export default function Blokken({ sectie, blokken, zin, notities, setNotitie }: Props) {
+export default function Blokken({ sectie, blokken, zin, notities, setNotitie, videosNaBlok }: Props) {
   const [bewerk, setBewerk] = useState<number | null>(null)
   const t = (tekst: string) => <Tekst tekst={tekst} zin={zin} />
   // "↳ " per niveau; regels na een punt horen bij datzelfde punt
@@ -85,6 +88,7 @@ export default function Blokken({ sectie, blokken, zin, notities, setNotitie }: 
         return (
           <div key={sleutel} className={`group relative ${n?.gemarkeerd ? '-mx-2 rounded-lg bg-yellow-100/70 px-2 py-1 dark:bg-yellow-500/10' : ''}`}>
             {inhoud(b)}
+            {videosNaBlok?.get(i) && <VideoUitleg videos={videosNaBlok.get(i)!} compact zonderTitel />}
             {setNotitie && (
               <div className="flex justify-end gap-1 text-sm opacity-30 focus-within:opacity-100 group-hover:opacity-100">
                 <button type="button" aria-label={n?.gemarkeerd ? 'Markering verwijderen' : 'Alinea markeren'} aria-pressed={!!n?.gemarkeerd} onClick={() => setNotitie(sleutel, { ...n, gemarkeerd: !n?.gemarkeerd })}><Icoon naam="Highlighter" size={16} className="inline-block align-[-0.15em]" /></button>
