@@ -23,6 +23,17 @@ Nieuwe vraagtypes `serie`, `bespreek`, `stelling`, `beschrijving` (kaarten met `
 - Open antwoorden beoordelen met Claude vereist `ANTHROPIC_API_KEY` in `.env.local` (alleen dev).
 - Zie `TE_CONTROLEREN.md` voor feiten die je tegen de bron moet nakijken.
 
+### Preventieve mondzorg (tandheelkunde, fase 2: skelet, 17/12/2026, tak `mondzorg`)
+- Geregistreerd als vak `mondzorg` (`/pmz`, `opleiding: "tandheelkunde", jaar: "1e bachelor"` (sinds de rebase op de opleidingsscheiding), mint, icoon tandenborstel). Samenvatting via `scripts/pmz/extract_samenvatting.py` (392 secties, 33 figuren, woordcontrole). Pagina's: Start met aftelling, Lezen, Grote lijn, lege Sessie. Nog geen vragen (fase 3–10 van de prompt volgen).
+- Fase 3 (18/12/2026): beslisregels `data/regels.ts` (59 regels, elk met bron en sectie), patiëntgenerator en `stelPlanOp` (`gen/zorgplan.ts`), zorgplan-bouwer `/pmz/zorgplan` (keuzelijsten, per onderdeel nakijken met reden en link) met drie meerkeuzevormen (`pm:zp:advies|fout|wijzig`), zes dossiers (Lucas, Sam, Noor, Maria, Jan, Yasmine; 35 vragen `pm:dos:*`) op `/pmz/patienten`. Getest in `zorgplan.test.ts` (verwachte plannen per dossier, randgevallen per regel, 300 seeds).
+- Fase 4 (18/12/2026): rekengeneratoren `gen/reken.ts` (`pm:gen:fluor-tox|ppm|tandpasta-hoeveelheid|epi|stephan`) op `/pmz/rekenen`, leerpagina `/pmz/stephan` (schuifjes, model in `stephan.ts`). Getest in `reken.test.ts` (herberekening, 300 seeds, monotonie).
+- Fase 5 (18/12/2026): vragenbron ingelezen met `scripts/pmz/import.mjs` (1415 bron-id's, 360 MC's): 1698 kaarten (3769 varianten): 55 families, 200 misvattingen, 267 combinatiestellingen, 37 ketens, 14 sorteeroefeningen, 296 begrippen (flashcard) + 656 losse MC's (296 begrip-MC, 221 oud-examen-MC, 83 familie-MC, 28 keten-MC, 18 Z2-MC, 10 sorteer-MC), 64 open Z2-vragen, 106 oude examenvragen (7 kaarten niet meer gedoceerd, 43 te controleren). Pagina's Oefenen, Begrippen, Oude examens (nog niet gerouteerd: `/pmz/oefenen`, `/pmz/begrippen`, `/pmz/oud` in `App.tsx`/`register.ts`). Getest in `vragen.test.ts`.
+- Fase 6 (18/12/2026): etiketlezer `gen/etiket.ts` + `data/ingredienten.ts` (`pm:gen:etiket-functie|geschikt|ontbreekt`), eigen etiket in `ui/Visueel.tsx`; alleen tandpasta (geen mondspoeling: te weinig stoffen in de bron voor 5 opties op één etiket).
+- Fase 7 (18/12/2026): `concepten.ts` (136), FSRS per concept, `alle.ts` (alle vragen incl. bank), sessie met interleaving en "Durf ik?", planning tot 22/01/2027, leerpad, proefexamen (`examen.ts`, 20 MC, 4 opties, +1/0/−⅓, blanco), `giscorrectie.ts` (getest: 14/6/0 → 12/20, 14/2/4 → 13,3/20), rapport. Routes en navigatie voor Oefenen, Begrippen en Oude examens toegevoegd. Concepttags `orthodontie` → `orthodontie-preventie` en `hoge-concentratie-fluoride` → `fluoride-hoog` (bestonden niet in `concepten.json`).
+- Fase 8–9 (18/12/2026): 13 verbeteringen uit de controle (Maria 5000 ppm te controleren, EO↔CPC onderscheidend, CHX-tandpasta, acute inname: drempels als alternatieven en Antigifcentrum als algemene regel, Maria H4 tegenover H10, ketenprompts, geen dubbele uitleg bij de kleurvraag, Apollonia uit sessie/examen, geen merknamen, lege bestanden naar `_to_delete/`, raadbaarheid misvattingen 50 % → 8 %, klassiekers > 1). Rapporten: deel 7 van `EXAMENANALYSE_MONDZORG.md`, mondzorgdeel in `TE_CONTROLEREN.md`, `bronnen/mondzorg/steekproef.md`.
+- Te controleren (fase 7): aantal examenvragen en duur (standaard 20, geen limiet); 4 van 5 opties in het proefexamen; gewichten H10 ×1,5 en klassieker ×2.
+- Te controleren: Maria 5000 ppm (H6/H7) of gel 12.500 (H10); Lucas 1450 ppm verdedigbaar (H7) naast 1000 (H10); drempel "≥ 6 suikermomenten = veranderbare factor" (geen getal in de bron); Stephan-factoren kleverig ×1,5, nacht ×2, hyposialie ×1,5 (schematisch); Lucas' dag zonder 16:30 (de les telt 7 momenten).
+
 ## Beslissingen
 - Dubbele structuren tussen hoofdstukken worden bij het seeden overgeslagen (alias in `common.py`); verwijzingen tussen hoofdstukken zijn toegelaten.
 - Histologie-hoofdstukken heten `Hist1, Hist3…Hist9` (`vak: "histologie"`).
@@ -224,6 +235,78 @@ Plan (fase 0, zelf beslist; details in `../voorstellen/voortgang_thk-biostat.md`
 - Fase 3: vragenbank (`bronnen/thk-biostat/vragen/`, FORMAAT.md; ≥ 40 handgeschreven per hoofdstuk + varianten, stellingenpools, scenario's, PICO) → import; generatoren en trainers (toetskeuze, SPSS-uitvoer, designs, PICO, roos, formules, rekenen, diagnostiek/screening, RCT/forest/funnel, homeopathietest, intuïtie, misvattingen); proefexamen 40 (18/9/7/6, −1/3); oude examens per jaar + klassiekers; sessie (FSRS per concept); rapport per blok en vaardigheid; bronnen-pagina.
 - Daarna controleur, CLAUDE.md, samenvoegen met main en deployen (toestemming gegeven in de opdracht).
 - **Fase 2 klaar (18/12)**: opleidingsscheiding (schakelaar op Mijn vakken, vakken kiezen en Instellingen; zijbalk, vakkiezer, zoeken en beheerpagina volgen), vakskelet `/thk/biostat` (Start met leesvoortgang, Lezen H0–H13 + Z1–Z3 met 22 figuren, KaTeX en tabellen, Grote lijn met kaart van het examen, Examenkaart), validatie en tests. Lint, test, build en validate slagen. Niet gecommit.
+- **Fase 3a klaar (18/12)**: vragenbank geïmporteerd (`node scripts/thk-biostat/import.mjs`: 704 bankvragen met 1470 varianten, 97 stellingenpools, 72 scenario's, 37 PICO/PIRT, 82 oude vragen, 113 concepten; 42 items te controleren), gemeenschappelijk opgaveformaat (`types.ts`, `Opgave`/`Generator`, leeg register `gen/index.ts`, `ui/Visueel.tsx` met fallback), kaarten `tbs:v|st|sc|pico|ex|gen|concept`, geen herhaling (`gezien.ts`, ≥ 90 % verschillende vragen per hoofdstuk bij 200 trekkingen: slaagt voor H1–H13), eigen vraagweergave (`ui/Kaart.tsx`, `ui/Reeks.tsx`), pagina's Oefenen en Sessie (FSRS per concept, om beurt per blok, tempo volgens examendatum), Start met echte sessiekaart en kerncijfers, rapport `bronnen/thk-biostat/vragenbank.md`. Schermen in `bronnen/thk-biostat/schermen/fase3a/`.
+- Nog open (fase 3b en later): generatoren en trainers, proefexamen, oude examens per jaar, rapportpagina, bronnenpagina; scenario-vraag "welk evidentieniveau" gebruikt de piramide uit H2 (diagnostisch en case report hebben geen trede en krijgen die vraag niet).
+
+## Biologie THK (17 december 2026) — fase 1
+Nieuw vak voor 1e bachelor tandheelkunde, in worktree `anatomie-trainer-thkbio` (tak `thk-biologie`). Niet gecommit, niet gepusht.
+
+**Klaar**: register (`biologie-thk`, `/thk-bio`, groep "1e bachelor THK"), Start (sessiekaart = leessessie), Lezen (H0–H11 + oude examenvragen met uitleg + niet verwerkt; 236 secties, 93 figuren, 5 formules, woordcontrole), Grote lijn, Vergelijken (54 tabellen: 50 woordelijk + 4 samengesteld uit letterlijke citaten), Zoeken, `scripts/thkbio/rapporten.mjs` in `npm run validate`, test `biologie-thk.test.ts`.
+
+**Kleine beslissingen**
+- Icoon `Leaf`, tint roze (#be185d): de groene en blauwgroene tinten zijn al bezet (epi, zorg, celbio, Ontleedkunde THK).
+- Vaste pagina's die nog niet bestaan (Oefenen, Proefexamen, Oude vragen, Rapport) staan al in het register met een lege staat "komt binnenkort", zodat de indeling nu al klopt.
+- Dagelijkse sessie = 5 secties lezen (eerste die nog niet begrepen zijn) tot de vragenbank er is; "Mijn vakken" telt begrepen secties als "gestart".
+- Vergelijken: geen enkele tabel zelf ingevuld. Waar de samenvatting geen tabel heeft (prokaryoot/eukaryoot, aangeboren/verworven, MHC I/II, vergelijkende biologie) zijn de cellen letterlijke zinsdelen met bron; wat ontbreekt is "·". Osmoregulatie zit niet in de diergroepentabel (de samenvatting beschrijft die alleen voor vissen; aparte tabel).
+- Markers: de lijst uit de LEESMIJ plus `dia-notitie`, `herexamen` en `eigen uitwerking` (komen in de bron voor).
+- `isThkBioExamen` staat al in `lib/vakken.ts`, maar het anatomierapport (`RapportPage.tsx`) sluit Biologie-examens nog niet uit: pas nodig in fase 4 (proefexamen), en Ontleedkunde THK wijzigt diezelfde regel.
+
+### Ronde 2 (18 december 2026): vragenbank, wat als, tandfilter
+**Klaar**: bank gekopieerd (83 oude vragen, 276 stellingen, 471 begrippen; `EXAMENANALYSE_BIOLOGIE_THK.md` in de repo), Oude vragen (`/thk-bio/oud`, per zitting, labels, dia of figuurbeschrijving), Oefenen (1015 vragen: oud 83, juist/fout 276, welke-is-fout 137, begrip-MC 471, wat-als 30, labowaarden 18; filters hoofdstuk, soort, tand, klassieker, zonder twijfel, mijn fouten), Begrippen (flashcards met FSRS), Wat als? (7 netwerken, 50 ingrepen), tegel "Tandarts" op Start. Bankcontroles in `rapporten.mjs`, `bank.test.ts`, teControleren in `scripts/te_controleren.py`.
+
+**Kleine beslissingen**
+- Netwerken zonder padafleiding: elk gevolg staat letterlijk in de data met zijn kop, omdat negatieve feedback een tekenrekening onbetrouwbaar maakt. Ingrepen met < 4 gevolgen staan alleen op de pagina (geen 4-optievraag mogelijk zonder te verzinnen).
+- Labowaarden: binnen een familie zijn er soms maar 3 te onderscheiden oorzaken; de vierde optie komt dan uit een andere familie (andere as of ander orgaan), met als waarom wat die oorzaak wél zou geven.
+- Begrippen ook als meerkeuze (definitie kiezen; afleiders = definities van andere begrippen uit hetzelfde hoofdstuk, nooit één die de term noemt).
+- Flashcards: FSRS per begrip (zoals de flashcards van epidemiologie); de sessie per concept volgt in fase 4.
+- `type: 'thkbio'` alleen in logs en kaarten, niet in `VraagType` (geen wijziging in `questions.ts` nodig: het vak heeft een eigen runner en kaarten komen nooit in `SessieRunner`).
+- Tegel "Tandarts" met icoon `Stethoscope` (geen tandicoon in de gedeelde lijst; `Icoon.tsx` niet nog eens gewijzigd).
+- Oude vragen 1, 21 en 31 (geen juiste optie zonder figuur) tonen alleen de uitleg en worden niet gelogd.
+
+**Samenvoegen (18/12)**: lokaal gecommit op `thk-biologie` en origin/main (Ontleedkunde THK, Biostatistiek THK met opleidingsscheiding) samengevoegd; Biologie staat nu onder `opleiding: "tandheelkunde", jaar: "1e bachelor"` (eigen JAREN-regel weg). Niet gepusht.
+
+**Fase 3 (18/12)**: grafiektrainer (`gen/grafiek.ts`, 17 generatoren), rekentrainer (`gen/reken.ts`, 7), herkennen (`gen/herken.ts`: embryostadium, potentie, 7 structuurformules), experimenten (`gen/experiment.ts`: 3 transplantatieproeven, 8 experimenten in twee richtingen), volgorde (`gen/volgorde.ts`, 10 sleeplijsten), eigen SVG's (`ui/Visueel.tsx`) ook bij oude vragen 2, 13, 47, 65, 74 en 80, O₂-verkenner met schuifjes na O₂-vragen. Alles in Oefenen (nieuwe soorten). `gen/gen.test.ts`: 300 seeds per generator + herberekening. Gecontroleerd in de browser: structuurformules, embryo's, hart, grafieken (computer), sleeplijst slepen en controleren, verkenner (gsm). Niet bekeken: donkere modus van de nieuwe figuren.
+
+**Fase 4 (18/12)**: proefexamen (`examen.ts`, puur en getest: 20 MC/45 min, 6 feit / 7 gevolg (≥ 2 NIET) / 4 beeld / 1 foute stelling / 1 experiment / 1 vrij, per hoofdstuk volgens §7 van de examenanalyse, alle 7 A-concepten, alleen 4 opties met 1 juiste, presets 20/10/40, fout −1/3 instelbaar, blanco 0 of −1/4, melding "verdeling en vorm zijn een schatting"), sessie per concept (`meta.ts`, `plan.ts`, `laad.ts`: `bt:concept:<sectie-id>`, tot 3 vragen van verschillende soort per concept; vervangt de leessessie; nieuw per dag en max per sessie instelbaar op Start), rapport (`rapport.ts`: heatmap hoofdstuk × soort, vergeetlijst, verwarringsparen, voorspelde score, proefexamens; anatomierapport sluit Biologie-examens nu uit), video's (159 koppelingen → 131 secties via `scripts/thkbio/videos.mjs`, in Lezen onderaan en op `/thk-bio/videos`).
+
+**Kleine beslissingen (fase 4)**
+- Een concept = een sectie van de samenvatting (de bank heeft 312 losse concepttags, vaak met 1 vraag; per sectie zijn er genoeg vragen om te wisselen). De A-concepten van het proefexamen gebruiken wel de tags (+ vaste tags voor generatoren in `meta.ts`).
+- Vrije vraag = rekenen, experiment of een oude volgordevraag met opties; sleeplijsten niet in het proefexamen (geen giscorrectie mogelijk).
+- `gegeven` bevat nu de optieteksten (`lab:<gekozen>@<juist>`, max 80 tekens) in plaats van letters; oude letterlogs telt het rapport niet als verwarring.
+- Voorspelde score: per hoofdstuk de laatste 30 antwoorden, gewogen met de examenverdeling, alles ingevuld; vanaf 30 antwoorden.
+- `paginas/Binnenkort.tsx` weg (niet meer gebruikt).
+
+**Open**: eigen tekening voor oude vragen 16, 18, 49/50, 71, 73 (16 zou met de osmolariteitscurve het antwoord verklappen; 18 is onvolledig overgeleverd), `/analyse`, controlevragen per sectie in Lezen, de 14 items met `teControleren` nakijken.
+## Morfologie der tanden (1e bachelor tandheelkunde, vanaf 17 december 2026)
+Opdracht: `../tandheelkunde/Morfologie der tanden/PROMPT_SITE_MORFOLOGIE.md`. Formaat van de inhoud: `src/vakken/morfologie/FORMAAT.md`.
+
+### Plan (fases)
+0. Bronnen + code lezen, `EXAMENANALYSE_MORFOLOGIE.md` (agent examenanalist).
+1. Registratie, opleidingsindeling, Lezen (H0–H6 + Z1), tandrecords + kenmerkentabel (26 records), Tandfiches, FDI-drill, tests.
+2. Beeldbank (≥ 150 beelden, alle 24 types) + herkenningstrainer in 6 stappen.
+3. Uitzonderingen- en stellinggeneratoren uit de kenmerkentabel; doorbraak- en leeftijdstrainer met SVG-tandenboog.
+4. Tekentrainer (kaders op schaal ×3, overlay prof, checklist, klikvragen, open vragen).
+5. Sessie, Oefenen, Examen (18 MC giscorrectie + 2 open), Rapport, preset proefexamen 10-12-2026.
+6. Controle (agent controleur), documentatie, publicatie.
+
+### Beslissingen
+- **Eigen werkkopie**: in `anatomie-trainer/` werkte een andere chat (tak `thk-ontleedkunde`, niet-bewaarde wijzigingen) en in `anatomie-trainer-pmz/` een derde (mondzorg). Morfologie is gebouwd in de git-worktree `anatomie-trainer-morf/` (tak `morfologie`, vanaf origin/main b373fd2) en wordt van daaruit naar `main` gepusht. Zelfde repo, dus "binnen anatomie-trainer".
+- **Opleidingsindeling**: nieuw optioneel veld `opleiding` in `VakInfo` (standaard Geneeskunde). Alleen als er vakken van twee opleidingen zichtbaar zijn, groepeert "Mijn vakken" eerst per opleiding. De andere tandheelkundevakken in aanbouw (ontleedkunde, mondzorg) gebruiken nog een eigen `jaar`-etiket; bij hun samenvoeging `opleiding: "tandheelkunde"` zetten.
+- **Lezen** toont H0–H6 + Z1 (grote lijn). Z2 (oefenvragen) zit in de vragenbank, Z3 (verantwoording) niet op de site.
+- **Geen video's**: de goedgekeurde kanalen (Ninja Nerd, Kenhub, Professor Dave) hebben geen lessen over tandmorfologie per tand.
+- **Werkverdeling**: examenanalist; vragenmaker A (tanden, kenmerken, regels); vragenmaker B (vragen, open, tekenen, leeftijd + proefexamenbeelden); beeldbank-agent (beelden, tekeningen); bouwer (code). Elk schrijft alleen zijn eigen bestanden.
+- Examendatum: leeg tot de gebruiker ze invult (januari, exacte datum niet in de bronnen tenzij de examenanalist ze vindt).
+
+### Stand fase 1 (bouwer, 18/12)
+- Klaar: registratie (`Vak`, `mo:`, `isMorfKaart`, `maakVraagVoor` → null voor `morf`, register, routes lui, `useMorf`, tint #2f6f8f, eigen tandicoon, zoeken), opleidingsindeling (`opleiding`, `groepeerVakken`, `jaarLabel`; Mijn vakken, Vakken kiezen, zijbalk, beheer), `scripts/morf/extract_samenvatting.py` (77 + 5 secties, 81 figuren, woordcontrole), Lezen met klikbaar FDI-gebit en leeftijdsschuif, `schema.ts` + `inhoud.ts`, `fdi.ts`, `doorbraak.ts`, `kader.ts`, `score.ts`, `ui/Tandenboog.tsx`, Start, `scripts/validate_morf.ts` in `npm run validate`.
+- Controles: lint, build, validate geslaagd; alle morfologietests slagen (ook tegen de echte tanden.json). Volledige `npm test`: alleen timeouts (5 s) in andere vakken door een overbelaste machine (andere agents), slagen met `--testTimeout=60000`.
+- Fase 2 nodig: kaarten (`mo:*`) en `stand.ts` met echte totalen, Sessie, Oefenen (met `?hoofdstuk=`), Tandfiches, FDI-drill, herkenningstrainer (beelden.json), generatoren uit kenmerken/regels, doorbraak- en leeftijdstrainer, tekentrainer (tekeningen.json + `kader.ts`), proefexamen met `score.ts`, rapport. Op "Mijn vakken" toont de kaart nu "0 van 0 gestart · Vandaag klaar" tot er kaarten zijn.
+
+### Stand fase 2–5 (bouwers A en B, 18/12)
+- Klaar (A): `opgave.ts`, `kaarten.ts` (139 vragen, 24 herkennen, 24 stellingen, 26 doorbraak, 23 leeftijd (5 generatoren + 18 gevallen), 5 FDI, 56 tekenen, 20 open), generatoren in `gen/` (stellingen 6 varianten, doorbraakdrill 3, leeftijd 5, FDI 5, herkennen 6 stappen + meerkeuzevorm), `plan.ts`/`laad.ts`/`stand.ts` (echte totalen), pagina's Sessie, Tandfiches, Oefenen, Welke tand?, Uitzonderingen, Doorbraak en leeftijd, FDI-nummering; SessieKaart op Start. Klaar (B): Tekentrainer, Proefexamen, Rapport (`examen.ts`, `rapport.ts`, `ui/Tekenvlak.tsx`, `ui/Kader.tsx`), gum-icoon (`Eraser`).
+- Beslissingen: FSRS per kaart (generatorkaarten tonen elke keer een nieuwe variant); tekenen en open vragen niet in de sessie/oefenreeks maar op `/morf/tekenen`; `teControleren` niet als nieuwe kaart in de sessie en niet in het proefexamen (behalve de preset proefexamen 10-12-2026, met chip); optioneel `inhoud/examenvragen.json` (`mo:ex:<id>`, met `zitting`) voor later echte examenvragen.
+- Controles: lint, `npm test` (48 bestanden, 791 tests, met `--testTimeout=60000`), build en validate geslaagd. Browser (dev, 18/12): alle `/morf`-pagina's laden zonder fout op 1024 px en 375 px (donker), geen horizontaal scrollen (Vergelijk-keuzelijst in Tandfiches hersteld); herkenningsflow doorgeklikt.
+- Open: `beelden.json` heeft nog geen `maskers` (0 van 160): verklappende labels op dia-beelden worden dus niet afgedekt; controleren door de beeldbank-agent of de controleur. Geen schermafdrukken bekeken (browserpaneel verborgen): visuele controle van maskers, spiegeling en licht/donker door de controleur. Fase 6 (controleur, publicatie) open.
 
 ## Chemie (Tandheelkunde 1e bachelor, fase 1–2, 18 december 2026, lokaal, niet gepubliceerd)
 - Gebouwd: registratie (`/chem`, opleiding tandheelkunde via de scheiding van origin/main 04a75a5, geen eigen opleidingsveld), samenvatting H0–H8 + Grote lijn met 130 figuren en 131 formules, Start (met slaagregel-rekenhulp en instellingen), Lezen (zoeken, notities, markers als chips, KaTeX, "Oefen dit stuk"), Grote lijn, Oefenen (fase 1 met 3 voorbeeldvragen, nu de bank en generatoren), Rapport (antwoord en verantwoording apart, goed gegokt, per hoofdstuk en vorm); Sessie en Proefexamen zijn plaatshouders.

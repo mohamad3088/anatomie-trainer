@@ -1,0 +1,4333 @@
+[
+ {
+  "id": "pm:el:mondgezondheid",
+  "sectie": "pm1-wat-betekent-gezondheid",
+  "hoofdstuk": "PM1",
+  "bron": "H1 · Wat betekent (mond)gezondheid?",
+  "concepten": [
+   "mond-lichaam"
+  ],
+  "term": "Mondgezondheid (WHO-definitie)",
+  "definitie": "Een toestand van volledig lichamelijk, geestelijk en maatschappelijk welzijn van de mond, niet alleen de afwezigheid van ziekte. Iemand zonder gaatjes die zich schaamt om te lachen, is niet volledig mondgezond.",
+  "familie": null,
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:caries",
+  "sectie": "pm1-tandbederf",
+  "hoofdstuk": "PM1",
+  "bron": "H1 · Tandbederf (cariës)",
+  "concepten": [
+   "multifactorieel"
+  ],
+  "term": "Cariës (Fejerskov)",
+  "definitie": "Het resultaat van een ecologische shift in de biofilm op het tandoppervlak, die leidt tot een onevenwicht in de mineraalbalans tussen plaquevloeistof en tand. Herhaald netto mineraalverlies geeft uiteindelijk cavitatie.",
+  "familie": "pm:fam:caries-erosie-slijtage",
+  "lijktOp": [
+   "Erosie"
+  ],
+  "z2": false
+ },
+ {
+  "id": "pm:el:demineralisatie",
+  "sectie": "pm1-tandbederf",
+  "hoofdstuk": "PM1",
+  "bron": "H1 · Demineralisatie en remineralisatie: de pH-curve",
+  "concepten": [
+   "de-remineralisatie"
+  ],
+  "term": "Demineralisatie",
+  "definitie": "Netto verlies van mineraal uit het glazuur wanneer de pH in de biofilm onder de kritische grens (5,2–5,5) zakt door bacteriële zuren. Verloopt snel, in minuten.",
+  "familie": null,
+  "lijktOp": [
+   "Remineralisatie"
+  ],
+  "z2": false
+ },
+ {
+  "id": "pm:el:remineralisatie",
+  "sectie": "pm1-tandbederf",
+  "hoofdstuk": "PM1",
+  "bron": "H1 · Demineralisatie en remineralisatie: de pH-curve",
+  "concepten": [
+   "de-remineralisatie"
+  ],
+  "term": "Remineralisatie",
+  "definitie": "Het terug inbouwen van mineralen wanneer de pH weer boven de kritische grens komt (suikerinname gestopt, speekselbuffer). Verloopt traag: 0,5 tot 2 à 3 uur.",
+  "familie": null,
+  "lijktOp": [
+   "Demineralisatie"
+  ],
+  "z2": false
+ },
+ {
+  "id": "pm:el:zuurstoot",
+  "sectie": "pm1-tandbederf",
+  "hoofdstuk": "PM1",
+  "bron": "H1 · Demineralisatie en remineralisatie: de pH-curve",
+  "concepten": [
+   "de-remineralisatie"
+  ],
+  "term": "Zuurstoot",
+  "definitie": "De snelle pH-daling in de biofilm na suikerinname, doordat cariogene bacteriën zuren maken als nevenproduct van hun metabolisme.",
+  "familie": null,
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:cariesbalans",
+  "sectie": "pm1-tandbederf",
+  "hoofdstuk": "PM1",
+  "bron": "H1 · Cariës is multifactorieel; Z2 deel B",
+  "concepten": [
+   "multifactorieel"
+  ],
+  "term": "Cariësbalans",
+  "definitie": "Het idee (Featherstone) dat cariës het resultaat is van een evenwicht tussen pathologische factoren (cariogene bacteriën, frequente suiker, weinig speeksel) en beschermende factoren (speeksel, fluoride, goede mondhygiëne). Doorslaan naar de pathologische kant geeft netto demineralisatie.",
+  "familie": null,
+  "lijktOp": [],
+  "z2": true
+ },
+ {
+  "id": "pm:el:gingivitis",
+  "sectie": "pm1-gingivitis-parodontitis",
+  "hoofdstuk": "PM1",
+  "bron": "H1 · Gingivitis en parodontitis",
+  "concepten": [
+   "gingivitis-parodontitis"
+  ],
+  "term": "Gingivitis",
+  "definitie": "Ontsteking van het tandvlees door biofilm langs de tandvleesrand: rood, gezwollen, bloedt makkelijk. Reversibel bij betere mondhygiëne.",
+  "familie": "pm:fam:gingivitis-parodontitis",
+  "lijktOp": [
+   "Parodontitis"
+  ],
+  "z2": false
+ },
+ {
+  "id": "pm:el:parodontitis",
+  "sectie": "pm1-gingivitis-parodontitis",
+  "hoofdstuk": "PM1",
+  "bron": "H1 · Gingivitis en parodontitis",
+  "concepten": [
+   "gingivitis-parodontitis"
+  ],
+  "term": "Parodontitis",
+  "definitie": "Ontsteking die uitbreidt naar de steunweefsels: kaakbot en parodontaal ligament worden afgebroken door bacteriële toxines en eigen ontstekingsmediatoren. Niet omkeerbaar; voornaamste oorzaak van tandverlies bij volwassenen.",
+  "familie": "pm:fam:gingivitis-parodontitis",
+  "lijktOp": [
+   "Gingivitis"
+  ],
+  "z2": false
+ },
+ {
+  "id": "pm:el:erosie",
+  "sectie": "pm1-erosieve-tandschade",
+  "hoofdstuk": "PM1",
+  "bron": "H1 · Erosieve tandschade",
+  "concepten": [
+   "erosie"
+  ],
+  "term": "Erosie",
+  "definitie": "Irreversibel verlies van hard tandweefsel (glazuur, dentine, cement) door zuren van niet-bacteriële oorsprong. Oorzaken: zure dranken en voeding, maagzuur, aangezuurd zwembadwater, beroepsblootstelling.",
+  "familie": "pm:fam:caries-erosie-slijtage",
+  "lijktOp": [
+   "Cariës"
+  ],
+  "z2": false
+ },
+ {
+  "id": "pm:el:tandtrauma",
+  "sectie": "pm1-trauma-andere-aandoeningen",
+  "hoofdstuk": "PM1",
+  "bron": "H1 · Trauma en andere aandoeningen",
+  "concepten": [
+   "erosie"
+  ],
+  "term": "Tandtrauma",
+  "definitie": "Schade aan de tanden en omgevende weefsels (parodontium, kaakbot, slijmvliezen), als fractuur of als luxatie (verplaatsing). Vooral bij jonge kinderen, contactsport en ongevallen.",
+  "familie": "pm:fam:caries-erosie-slijtage",
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:mih",
+  "sectie": "pm1-trauma-andere-aandoeningen",
+  "hoofdstuk": "PM1",
+  "bron": "H1 · Trauma en andere aandoeningen",
+  "concepten": [
+   "erosie"
+  ],
+  "term": "MIH (Molar Incisor Hypomineralisation)",
+  "definitie": "Een ontwikkelingsstoornis van het glazuur van molaren en snijtanden, in de volksmond 'kaasmolaren'.",
+  "familie": null,
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:ecc",
+  "sectie": "pm1-impact-slechte-mondgezondheid",
+  "hoofdstuk": "PM1",
+  "bron": "H1 · Impact van slechte mondgezondheid",
+  "concepten": [
+   "multifactorieel"
+  ],
+  "term": "Early Childhood Caries (ECC)",
+  "definitie": "Cariës bij jonge kinderen, met grote impact: minder goed eten, slecht slapen, concentratieproblemen en een verband met minder groei en een slechte voedingstoestand.",
+  "familie": null,
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:aspiratiepneumonie",
+  "sectie": "pm1-mond-naar-lichaam",
+  "hoofdstuk": "PM1",
+  "bron": "H1 · Van mond naar lichaam",
+  "concepten": [
+   "mond-lichaam"
+  ],
+  "term": "Aspiratiepneumonie",
+  "definitie": "Longontsteking doordat ouderen zich verslikken en voedsel met bacteriën uit de mond in de luchtpijp terechtkomt. Een grotere biofilmmassa en zwakkere immuniteit verhogen het risico.",
+  "familie": null,
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:flegmone",
+  "sectie": "pm1-tandbederf",
+  "hoofdstuk": "PM1",
+  "bron": "H1 · Klinisch beeld: vier graden",
+  "concepten": [
+   "cariesgraden"
+  ],
+  "term": "Flegmone",
+  "definitie": "Uitbreiding van een tandinfectie naar de omliggende weefsels (zwelling), na een tandabces bij een necrotische pulpa (graad 4).",
+  "familie": null,
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:primaire-preventie",
+  "sectie": "pm1-niveaus-preventie",
+  "hoofdstuk": "PM1",
+  "bron": "H1 · De niveaus van preventie",
+  "concepten": [
+   "preventieniveaus"
+  ],
+  "term": "Primaire preventie",
+  "definitie": "Preventie bij gezonde personen: de oorzakelijke factoren wegnemen zodat de mond gezond blijft. Kan zich richten tot individu, groep of gemeenschap.",
+  "familie": "pm:fam:preventieniveaus",
+  "lijktOp": [
+   "Secundaire preventie",
+   "Primordiale preventie"
+  ],
+  "z2": false
+ },
+ {
+  "id": "pm:el:secundaire-preventie",
+  "sectie": "pm1-niveaus-preventie",
+  "hoofdstuk": "PM1",
+  "bron": "H1 · De niveaus van preventie",
+  "concepten": [
+   "preventieniveaus"
+  ],
+  "term": "Secundaire preventie",
+  "definitie": "Preventie bij wie de gezondheid al verstoord is: vroege diagnose en vroege behandeling zodat de afwijking niet verder evolueert of terugkomt (bv. RX-diagnose, fluoridelak). Altijd individueel.",
+  "familie": "pm:fam:preventieniveaus",
+  "lijktOp": [
+   "Tertiaire preventie"
+  ],
+  "z2": false
+ },
+ {
+  "id": "pm:el:tertiaire-preventie",
+  "sectie": "pm1-niveaus-preventie",
+  "hoofdstuk": "PM1",
+  "bron": "H1 · De niveaus van preventie",
+  "concepten": [
+   "preventieniveaus"
+  ],
+  "term": "Tertiaire preventie",
+  "definitie": "De aangerichte schade beperken en rehabiliteren, bv. vulling, gebitsprothese, parodontale chirurgie. Altijd individueel.",
+  "familie": "pm:fam:preventieniveaus",
+  "lijktOp": [
+   "Secundaire preventie"
+  ],
+  "z2": false
+ },
+ {
+  "id": "pm:el:primordiale-preventie",
+  "sectie": "pm1-niveaus-preventie",
+  "hoofdstuk": "PM1",
+  "bron": "H1 · De niveaus van preventie",
+  "concepten": [
+   "preventieniveaus"
+  ],
+  "term": "Primordiale preventie",
+  "definitie": "Voorkomen dat risicofactoren ontstaan, vooral via beleid en omgeving (suikertaks, water als standaarddrank op school).",
+  "familie": "pm:fam:preventieniveaus",
+  "lijktOp": [
+   "Primaire preventie"
+  ],
+  "z2": false
+ },
+ {
+  "id": "pm:el:primaire-primaire-preventie",
+  "sectie": "pm1-niveaus-preventie",
+  "hoofdstuk": "PM1",
+  "bron": "H1 · De niveaus van preventie",
+  "concepten": [
+   "preventieniveaus"
+  ],
+  "teControleren": true,
+  "twijfel": "H1 onderscheidt het van primordiale preventie (tijdstip tegenover beleid); Z2 stelt het gelijk.",
+  "term": "Primaire primaire preventie",
+  "definitie": "Maatregelen genomen vóór het moment waarop de aandoening kan optreden, bv. pre-eruptief fluoride of cariogene bacteriën bij de moeder onderdrukken om de overdracht te beperken. Z2 stelt dit gelijk aan primordiale preventie.",
+  "familie": "pm:fam:preventieniveaus",
+  "lijktOp": [],
+  "z2": true
+ },
+ {
+  "id": "pm:el:grand-rapids",
+  "sectie": "pm2-grand-rapids-studie",
+  "hoofdstuk": "PM2",
+  "bron": "H2 · De Grand Rapids-studie (1945)",
+  "concepten": [
+   "grand-rapids"
+  ],
+  "term": "Grand Rapids-studie",
+  "definitie": "Interventiestudie (vanaf 1945) waarin fluoride tot ±1 ppm aan het drinkwater van Grand Rapids werd toegevoegd; na 10 en 15 jaar daalde het cariësniveau bij kinderen tot bij dat van het natuurlijk gefluorideerde Aurora. Basis voor drinkwaterfluoridering.",
+  "familie": null,
+  "lijktOp": [],
+  "z2": true
+ },
+ {
+  "id": "pm:el:texas-teeth",
+  "sectie": "pm2-voorbeeld-fluorideverhaal",
+  "hoofdstuk": "PM2",
+  "bron": "H2 · Een voorbeeld: het fluorideverhaal",
+  "concepten": [
+   "texas-teeth"
+  ],
+  "term": "Texas teeth",
+  "definitie": "Vroege naam (naast Colorado stain en mottled enamel) voor gevlekte, bruine tanden door te veel fluoride in het drinkwater: tandfluorose.",
+  "familie": null,
+  "lijktOp": [],
+  "z2": true
+ },
+ {
+  "id": "pm:el:dean-index",
+  "sectie": "pm2-voorbeeld-fluorideverhaal",
+  "hoofdstuk": "PM2",
+  "bron": "H2 · Een voorbeeld: het fluorideverhaal",
+  "concepten": [
+   "texas-teeth"
+  ],
+  "term": "Dean-index",
+  "definitie": "Index voor de ernst van fluorose, ontwikkeld door H. Trendley Dean bij zijn studies naar het fluoridegehalte van drinkwater.",
+  "familie": null,
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:cross-sectioneel",
+  "sectie": "pm2-cross-sectioneel-tegenover-longitudinaal",
+  "hoofdstuk": "PM2",
+  "bron": "H2 · Cross-sectioneel tegenover longitudinaal",
+  "concepten": [
+   "studieopzet"
+  ],
+  "term": "Cross-sectioneel onderzoek",
+  "definitie": "Aandoening en blootstelling worden op één moment gemeten in een representatieve groep: een momentopname die prevalenties geeft.",
+  "familie": "pm:fam:studieopzet",
+  "lijktOp": [
+   "Longitudinaal onderzoek"
+  ],
+  "z2": false
+ },
+ {
+  "id": "pm:el:longitudinaal",
+  "sectie": "pm2-cross-sectioneel-tegenover-longitudinaal",
+  "hoofdstuk": "PM2",
+  "bron": "H2 · Cross-sectioneel tegenover longitudinaal",
+  "concepten": [
+   "studieopzet"
+  ],
+  "term": "Longitudinaal onderzoek",
+  "definitie": "Dezelfde groep individuen wordt minstens twee keer onderzocht, zodat je veranderingen en incidenties kan bepalen.",
+  "familie": "pm:fam:studieopzet",
+  "lijktOp": [
+   "Cross-sectioneel onderzoek"
+  ],
+  "z2": false
+ },
+ {
+  "id": "pm:el:prospectief",
+  "sectie": "pm2-prospectief-tegenover-retrospectief",
+  "hoofdstuk": "PM2",
+  "bron": "H2 · Prospectief tegenover retrospectief",
+  "concepten": [
+   "studieopzet"
+  ],
+  "term": "Prospectief onderzoek",
+  "definitie": "Je volgt personen vooruit in de tijd: je vertrekt van de blootstelling en stelt op het eindpunt vast wie de aandoening ontwikkelt.",
+  "familie": null,
+  "lijktOp": [
+   "Retrospectief onderzoek"
+  ],
+  "z2": false
+ },
+ {
+  "id": "pm:el:retrospectief",
+  "sectie": "pm2-prospectief-tegenover-retrospectief",
+  "hoofdstuk": "PM2",
+  "bron": "H2 · Prospectief tegenover retrospectief",
+  "concepten": [
+   "studieopzet"
+  ],
+  "term": "Retrospectief onderzoek",
+  "definitie": "Je vertrekt van de aandoening en gaat terug in de tijd om de blootstelling te achterhalen, door te bevragen of op te zoeken.",
+  "familie": null,
+  "lijktOp": [
+   "Prospectief onderzoek"
+  ],
+  "z2": false
+ },
+ {
+  "id": "pm:el:descriptief",
+  "sectie": "pm2-descriptief-tegenover-analytisch",
+  "hoofdstuk": "PM2",
+  "bron": "H2 · Descriptief tegenover analytisch",
+  "concepten": [
+   "studieopzet"
+  ],
+  "term": "Descriptief onderzoek",
+  "definitie": "Beschrijft hoe vaak een aandoening voorkomt (prevalentie, incidentie) zonder een hypothese te toetsen.",
+  "familie": null,
+  "lijktOp": [
+   "Analytisch onderzoek"
+  ],
+  "z2": false
+ },
+ {
+  "id": "pm:el:analytisch",
+  "sectie": "pm2-descriptief-tegenover-analytisch",
+  "hoofdstuk": "PM2",
+  "bron": "H2 · Descriptief tegenover analytisch",
+  "concepten": [
+   "studieopzet"
+  ],
+  "term": "Analytisch onderzoek",
+  "definitie": "Relateert de uitkomst aan de blootstelling om de determinanten van een aandoening te zoeken; observationeel of experimenteel.",
+  "familie": null,
+  "lijktOp": [
+   "Descriptief onderzoek"
+  ],
+  "z2": false
+ },
+ {
+  "id": "pm:el:observationeel",
+  "sectie": "pm2-observationeel-onderzoek",
+  "hoofdstuk": "PM2",
+  "bron": "H2 · Observationeel onderzoek",
+  "concepten": [
+   "studieopzet"
+  ],
+  "term": "Observationeel onderzoek",
+  "definitie": "Onderzoek waarin de onderzoeker alleen observeert en niet ingrijpt: hij bepaalt niet wie blootgesteld wordt (cohorte, case-control).",
+  "familie": "pm:fam:studieopzet",
+  "lijktOp": [
+   "Experimenteel onderzoek"
+  ],
+  "z2": false
+ },
+ {
+  "id": "pm:el:cohort",
+  "sectie": "pm2-observationeel-onderzoek",
+  "hoofdstuk": "PM2",
+  "bron": "H2 · Cohortonderzoek",
+  "concepten": [
+   "studieopzet"
+  ],
+  "term": "Cohortonderzoek",
+  "definitie": "Een groep wordt in de tijd gevolgd; je vertrekt van de blootstelling en kijkt wie de aandoening krijgt. Levert incidentie en relatief risico; hoge bewijskracht, maar duur en lang.",
+  "familie": "pm:fam:studieopzet",
+  "lijktOp": [
+   "Case-control onderzoek"
+  ],
+  "z2": false
+ },
+ {
+  "id": "pm:el:case-control",
+  "sectie": "pm2-observationeel-onderzoek",
+  "hoofdstuk": "PM2",
+  "bron": "H2 · Case-control onderzoek",
+  "concepten": [
+   "studieopzet"
+  ],
+  "term": "Case-control onderzoek",
+  "definitie": "Je vertrekt van de aandoening (cases tegenover controles) en kijkt terug naar de blootstelling. Altijd retrospectief, levert een odds ratio, gevoelig voor recall bias.",
+  "familie": "pm:fam:studieopzet",
+  "lijktOp": [
+   "Cohortonderzoek"
+  ],
+  "z2": false
+ },
+ {
+  "id": "pm:el:recall-bias",
+  "sectie": "pm2-observationeel-onderzoek",
+  "hoofdstuk": "PM2",
+  "bron": "H2 · Case-control onderzoek; Z2 deel B",
+  "concepten": [
+   "studieopzet"
+  ],
+  "term": "Recall bias",
+  "definitie": "Herinneringsbias: deelnemers herinneren zich hun vroegere blootstelling niet of anders (cases vaak beter of overdreven). Typisch voor retrospectieve studies zoals case-control.",
+  "familie": null,
+  "lijktOp": [],
+  "z2": true
+ },
+ {
+  "id": "pm:el:rct",
+  "sectie": "pm2-experimenteel-onderzoek",
+  "hoofdstuk": "PM2",
+  "bron": "H2 · Klinische trial",
+  "concepten": [
+   "studieopzet"
+  ],
+  "term": "Gerandomiseerde klinische trial (RCT)",
+  "definitie": "Experiment in een klinische setting waarin patiënten zuiver door toeval over de behandelingen verdeeld worden; idealiter geblindeerd. Laag risico op bias.",
+  "familie": "pm:fam:studieopzet",
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:blinding",
+  "sectie": "pm2-experimenteel-onderzoek",
+  "hoofdstuk": "PM2",
+  "bron": "H2 · Klinische trial",
+  "concepten": [
+   "studieopzet"
+  ],
+  "term": "Blinding",
+  "definitie": "Patiënt, behandelaar en wie de gegevens verzamelt of analyseert weten niet tot welke groep iemand behoort (enkel-, dubbel- of drievoudig blind), zodat verwachting de resultaten niet kleurt.",
+  "familie": null,
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:interventiestudie",
+  "sectie": "pm2-experimenteel-onderzoek",
+  "hoofdstuk": "PM2",
+  "bron": "H2 · Interventiestudie",
+  "concepten": [
+   "studieopzet"
+  ],
+  "term": "Interventiestudie",
+  "definitie": "Meet het effect van een interventie in de bevolking; vraagt een vergelijkbare controlegroep die alleen verschilt doordat ze de interventie niet krijgt, en een nulmeting.",
+  "familie": "pm:fam:studieopzet",
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:confounder",
+  "sectie": "pm2-experimenteel-onderzoek",
+  "hoofdstuk": "PM2",
+  "bron": "H2 · Interventiestudie",
+  "concepten": [
+   "studieopzet"
+  ],
+  "term": "Confounder",
+  "definitie": "Een verstorende variabele die de uitkomst beïnvloedt en zo een verband kan vertekenen; je legt ze vast in een nulmeting om ze in rekening te brengen.",
+  "familie": null,
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:prevalentie",
+  "sectie": "pm2-prevalentie",
+  "hoofdstuk": "PM2",
+  "bron": "H2 · Prevalentie",
+  "concepten": [
+   "epi-maten"
+  ],
+  "term": "Prevalentie",
+  "definitie": "Het aantal personen met de aandoening op een bepaald moment gedeeld door het totaal aantal personen; tussen 0 en 1, uit cross-sectioneel onderzoek.",
+  "familie": "pm:fam:prevalentie-incidentie",
+  "lijktOp": [
+   "Incidentie"
+  ],
+  "z2": false
+ },
+ {
+  "id": "pm:el:incidentie",
+  "sectie": "pm2-incidentie",
+  "hoofdstuk": "PM2",
+  "bron": "H2 · Incidentie",
+  "concepten": [
+   "epi-maten"
+  ],
+  "term": "Incidentie",
+  "definitie": "Het aantal nieuwe gevallen in een periode gedeeld door het aantal personen, per tijdseenheid; vraagt een longitudinale opzet.",
+  "familie": "pm:fam:prevalentie-incidentie",
+  "lijktOp": [
+   "Prevalentie"
+  ],
+  "z2": false
+ },
+ {
+  "id": "pm:el:relatief-risico",
+  "sectie": "pm2-observationeel-onderzoek",
+  "hoofdstuk": "PM2",
+  "bron": "H2 · Cohortonderzoek",
+  "concepten": [
+   "studieopzet"
+  ],
+  "term": "Relatief risico (RR)",
+  "definitie": "Het risico op de aandoening bij blootgestelden gedeeld door het risico bij niet-blootgestelden: a/(a+b) gedeeld door c/(c+d). Hoort bij cohortonderzoek.",
+  "familie": null,
+  "lijktOp": [
+   "Odds ratio"
+  ],
+  "z2": false
+ },
+ {
+  "id": "pm:el:odds-ratio",
+  "sectie": "pm2-observationeel-onderzoek",
+  "hoofdstuk": "PM2",
+  "bron": "H2 · Case-control onderzoek",
+  "concepten": [
+   "studieopzet"
+  ],
+  "term": "Odds ratio (OR)",
+  "definitie": "De odds op blootstelling bij cases gedeeld door de odds bij controles: (a·d)/(b·c). Hoort bij case-control onderzoek.",
+  "familie": null,
+  "lijktOp": [
+   "Relatief risico"
+  ],
+  "z2": false
+ },
+ {
+  "id": "pm:el:causaliteit",
+  "sectie": "pm2-causaliteit-criteria-bradford-hill",
+  "hoofdstuk": "PM2",
+  "bron": "H2 · Causaliteit en de criteria van Bradford Hill",
+  "concepten": [
+   "causaliteit"
+  ],
+  "term": "Causaliteit",
+  "definitie": "De blootstelling leidt tot de aandoening. Onweerlegbaar aantonen kan alleen experimenteel; anders afleiden met de criteria van Bradford Hill.",
+  "familie": null,
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:bradford-hill",
+  "sectie": "pm2-causaliteit-criteria-bradford-hill",
+  "hoofdstuk": "PM2",
+  "bron": "H2 · Causaliteit en de criteria van Bradford Hill",
+  "concepten": [
+   "causaliteit"
+  ],
+  "term": "Criteria van Bradford Hill",
+  "definitie": "Criteria om uit niet-experimentele studies causaliteit af te leiden (volgorde in de tijd, consistentie, sterkte, specificiteit, dosis-respons, plausibiliteit). Niet alle moeten voldaan zijn, behalve de volgorde in de tijd.",
+  "familie": null,
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:risicofactor",
+  "sectie": "pm2-risicofactoren-risico-indicatoren-risicomarkers",
+  "hoofdstuk": "PM2",
+  "bron": "H2 · Risicofactoren",
+  "concepten": [
+   "risicofactoren"
+  ],
+  "term": "Risicofactor",
+  "definitie": "Omgevings-, gedrags- of biologische factor, bevestigd via temporele sequentie, die bij aanwezigheid de kans op de aandoening verhoogt en bij afwezigheid verlaagt. Te wijzigen: de basis van preventie.",
+  "familie": "pm:fam:risicofactor-indicator-marker",
+  "lijktOp": [
+   "Risico-indicator",
+   "Risicomarker"
+  ],
+  "z2": false
+ },
+ {
+  "id": "pm:el:risico-indicator",
+  "sectie": "pm2-risicofactoren-risico-indicatoren-risicomarkers",
+  "hoofdstuk": "PM2",
+  "bron": "H2 · Risicofactoren",
+  "concepten": [
+   "risicofactoren"
+  ],
+  "term": "Risico-indicator",
+  "definitie": "Factor die (nog) niet in een longitudinale opzet bevestigd kon worden omdat dat onpraktisch of onethisch is; typisch het resultaat van case-control onderzoek.",
+  "familie": "pm:fam:risicofactor-indicator-marker",
+  "lijktOp": [
+   "Risicofactor"
+  ],
+  "z2": false
+ },
+ {
+  "id": "pm:el:risicomarker",
+  "sectie": "pm2-risicofactoren-risico-indicatoren-risicomarkers",
+  "hoofdstuk": "PM2",
+  "bron": "H2 · Risicofactoren",
+  "concepten": [
+   "risicofactoren"
+  ],
+  "term": "Risicomarker",
+  "definitie": "Kenmerk geassocieerd met een grotere kans op de aandoening dat geen deel uitmaakt van de causale keten en niet te wijzigen is: leeftijd, geslacht, etniciteit.",
+  "familie": "pm:fam:risicofactor-indicator-marker",
+  "lijktOp": [
+   "Risicofactor"
+  ],
+  "z2": false
+ },
+ {
+  "id": "pm:el:lalonde",
+  "sectie": "pm2-determinanten-gezondheid-model-lalonde",
+  "hoofdstuk": "PM2",
+  "bron": "H2 · Het model van Lalonde",
+  "concepten": [
+   "lalonde"
+  ],
+  "term": "Model van Lalonde",
+  "definitie": "Model met vier groepen gezondheidsdeterminanten: biologische factoren, organisatie van de gezondheidszorg, leefstijl en fysieke en sociale omgeving. Lalonde voegde leefstijl en omgeving toe aan de klassieke visie.",
+  "familie": "pm:fam:lalonde",
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:piramide-evidentie",
+  "sectie": "pm2-piramide-evidentie",
+  "hoofdstuk": "PM2",
+  "bron": "H2 · De piramide van evidentie",
+  "concepten": [
+   "studieopzet"
+  ],
+  "term": "Piramide van evidentie",
+  "definitie": "Rangschikking van studies volgens bewijskracht: onderaan expertmening en case reports, dan case-control, cohort, RCT en bovenaan systematische reviews en meta-analyses.",
+  "familie": null,
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:dmf",
+  "sectie": "pm3-hoe-meet-je-caries",
+  "hoofdstuk": "PM3",
+  "bron": "H3 · Hoe meet je cariës? De DMF-index",
+  "concepten": [
+   "dmf-index"
+  ],
+  "term": "DMF-index (DMFT, DMFS)",
+  "definitie": "De som van tanden (T) of vlakken (S) die Decayed, Missing omwille van cariës en Filled omwille van cariës zijn: een maat voor de cariëservaring. Kleine letters (dmf) voor het melkgebit; cumulatief.",
+  "familie": "pm:fam:mondindexen",
+  "lijktOp": [],
+  "z2": true
+ },
+ {
+  "id": "pm:el:carieservaring",
+  "sectie": "pm3-hoe-meet-je-caries",
+  "hoofdstuk": "PM3",
+  "bron": "H3 · Hoe meet je cariës? De DMF-index",
+  "concepten": [
+   "dmf-index"
+  ],
+  "term": "Cariëservaring",
+  "definitie": "De mate waarin iemand tot op het moment van het onderzoek met cariës te maken had, gemeten via de zichtbare gevolgen (caviteiten, vullingen, extracties).",
+  "familie": null,
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:ijsberg",
+  "sectie": "pm3-ijsbergfenomeen",
+  "hoofdstuk": "PM3",
+  "bron": "H3 · Het ijsbergfenomeen (de Pitts-berg)",
+  "concepten": [
+   "ijsberg"
+  ],
+  "term": "IJsbergfenomeen (Pitts-berg)",
+  "definitie": "Metafoor: van elke aandoening is maar een fractie gekend. Bij cariës zitten onder de waterlijn de talrijke initiële letsels (D1–D2) die je met een visueel onderzoek op cavitatieniveau mist (Nigel Pitts, 2004).",
+  "familie": null,
+  "lijktOp": [],
+  "z2": true
+ },
+ {
+  "id": "pm:el:fluoridebom",
+  "sectie": "pm3-uitdagingen-meten-caries",
+  "hoofdstuk": "PM3",
+  "bron": "H3 · Uitdagingen bij het meten van cariës; Z2 deel A",
+  "concepten": [
+   "cariesmeting"
+  ],
+  "term": "Fluoridebom (verborgen cariës)",
+  "definitie": "Een dentinelaesie onder een intact lijkend, door fluoride hard gebleven glazuuroppervlak. Visueel gemist (onderschatting), zichtbaar op een bitewing.",
+  "familie": null,
+  "lijktOp": [],
+  "z2": true
+ },
+ {
+  "id": "pm:el:icdas",
+  "sectie": "pm3-standaardisatie-methodologie",
+  "hoofdstuk": "PM3",
+  "bron": "H3 · Standaardisatie van de methodologie",
+  "concepten": [
+   "cariesmeting"
+  ],
+  "term": "ICDAS",
+  "definitie": "International Caries Detection and Assessment System: eenvoudig, logisch opgebouwd, evidence-based systeem voor cariësdetectie in onderwijs, praktijk, onderzoek en volksgezondheid.",
+  "familie": null,
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:calibratie",
+  "sectie": "pm3-standaardisatie-methodologie",
+  "hoofdstuk": "PM3",
+  "bron": "H3 · Standaardisatie van de methodologie",
+  "concepten": [
+   "cariesmeting"
+  ],
+  "term": "Calibratie",
+  "definitie": "Het afstemmen van onderzoekers zodat ze dezelfde letsels op dezelfde manier scoren; nodig om studies te standaardiseren en vergelijkbaar te maken.",
+  "familie": null,
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:signal-tandmobiel",
+  "sectie": "pm3-tandbederf-belgie",
+  "hoofdstuk": "PM3",
+  "bron": "H3 · Signal Tandmobiel",
+  "concepten": [
+   "cariesmeting"
+  ],
+  "term": "Signal Tandmobiel",
+  "definitie": "Longitudinale Vlaamse studie bij 4468 kinderen die tijdens de 6 jaar lagere school jaarlijks onderzocht werden door gekalibreerde tandartsen; toonde onder meer een oost-westgradiënt in cariëservaring.",
+  "familie": null,
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:tandje-de-voorste",
+  "sectie": "pm3-tandbederf-belgie",
+  "hoofdstuk": "PM3",
+  "bron": "H3 · Tandje de Voorste",
+  "concepten": [
+   "cariesmeting"
+  ],
+  "term": "Tandje de Voorste",
+  "definitie": "Interventiestudie met Kind & Gezin bij jonge kinderen; de nulmeting toonde een sterk verband tussen tandbederf, zichtbare plaque en gesuikerde dranken 's avonds of tussen de maaltijden.",
+  "familie": null,
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:ohdres",
+  "sectie": "pm3-tandbederf-belgie",
+  "hoofdstuk": "PM3",
+  "bron": "H3 · OHDRES: nationale dataregistratie",
+  "concepten": [
+   "cariesmeting"
+  ],
+  "term": "OHDRES",
+  "definitie": "Oral Health Data Registration and Evaluation System: nationaal RIZIV-initiatief dat de gezondheidsenquête (HIS), een klinisch mondonderzoek en de zorgconsumptie (IMA) koppelt.",
+  "familie": null,
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:gi",
+  "sectie": "pm3-gingivitis-gingivitis-index",
+  "hoofdstuk": "PM3",
+  "bron": "H3 · Gingivitis: de Gingivitis Index (GI)",
+  "concepten": [
+   "paro-indexen"
+  ],
+  "term": "Gingivitis Index (Silness en Löe)",
+  "definitie": "Index die het tandvlees op 6 punten per tand scoort van 0 (gezond) tot 3 (ernstige ontsteking, spontane bloeding) op basis van kleur, volume en bloedingsneiging.",
+  "familie": "pm:fam:mondindexen",
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:ramfjord",
+  "sectie": "pm3-gingivitis-gingivitis-index",
+  "hoofdstuk": "PM3",
+  "bron": "H3 · Gingivitis: de Gingivitis Index (GI)",
+  "concepten": [
+   "paro-indexen"
+  ],
+  "term": "Ramfjord-tanden",
+  "definitie": "Set referentietanden om de gingivitisindex te scoren: 16, 21, 24, 36, 41 en 44.",
+  "familie": null,
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:cpitn",
+  "sectie": "pm3-parodontitis-cpitn-dpsi",
+  "hoofdstuk": "PM3",
+  "bron": "H3 · Parodontitis: CPITN en DPSI",
+  "concepten": [
+   "paro-indexen"
+  ],
+  "term": "CPITN (CPI)",
+  "definitie": "Community Periodontal Index (of Treatment Needs) van WHO en FDI: hoogste score 0–4 per sextant met een WHO-sonde. Oppervlakkige screening voor epidemiologie; negeert recessies.",
+  "familie": "pm:fam:mondindexen",
+  "lijktOp": [
+   "DPSI"
+  ],
+  "z2": false
+ },
+ {
+  "id": "pm:el:dpsi",
+  "sectie": "pm3-parodontitis-cpitn-dpsi",
+  "hoofdstuk": "PM3",
+  "bron": "H3 · Parodontitis: CPITN en DPSI",
+  "concepten": [
+   "paro-indexen"
+  ],
+  "term": "DPSI",
+  "definitie": "Dutch Periodontal Screening Index: scores 0, 1, 2, 3-, 3+ en 4; neemt recessies mee en dus het totale aanhechtingsverlies. Terugbetaald door het RIZIV.",
+  "familie": "pm:fam:mondindexen",
+  "lijktOp": [
+   "CPITN"
+  ],
+  "z2": false
+ },
+ {
+  "id": "pm:el:bewe",
+  "sectie": "pm3-bewe-index",
+  "hoofdstuk": "PM3",
+  "bron": "H3 · De BEWE-index",
+  "concepten": [
+   "bewe"
+  ],
+  "term": "BEWE-index",
+  "definitie": "Basic Erosive Wear Examination: per sextant de hoogste score 0–3 voor erosief weefselverlies, opgeteld tot een totaal (≥ 14 = hoge slijtage). Beperkte reproduceerbaarheid bij lichte aantasting.",
+  "familie": "pm:fam:mondindexen",
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:polarisatie",
+  "sectie": "pm3-polarisatiefenomeen",
+  "hoofdstuk": "PM3",
+  "bron": "H3 · Het polarisatiefenomeen",
+  "concepten": [
+   "polarisatie"
+  ],
+  "term": "Polarisatiefenomeen",
+  "definitie": "Bij een dalende gemiddelde cariësprevalentie concentreert de ziekte zich in een kleine groep: ±80% van de laesies bij ±20% van de kinderen. Het noodzaakt een hoogrisicostrategie.",
+  "familie": "pm:fam:strategie-populatie-hoogrisico",
+  "lijktOp": [],
+  "z2": true
+ },
+ {
+  "id": "pm:el:kansengroepen",
+  "sectie": "pm3-kansengroepen",
+  "hoofdstuk": "PM3",
+  "bron": "H3 · Kansengroepen",
+  "concepten": [
+   "kansengroepen"
+  ],
+  "term": "Kansengroepen",
+  "definitie": "Mensen met een lage opleiding, laag inkomen of aan de rand van de samenleving; ze hebben een hogere prevalentie van bijna alle mondaandoeningen en gebruiken preventieve zorg het minst.",
+  "familie": null,
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:fdi-nummering",
+  "sectie": "pm3-tandnummering-tandvlakken",
+  "hoofdstuk": "PM3",
+  "bron": "H3 · Tandnummering en tandvlakken",
+  "concepten": [
+   "dmf-index"
+  ],
+  "term": "ISO/FDI-tandnummering",
+  "definitie": "Tweecijfersysteem: het eerste cijfer is het kwadrant (1–4 blijvend, 5–8 melkgebit, met de klok mee vanaf rechtsboven), het tweede de positie vanaf de middellijn. Bv. 36 = eerste molaar linksonder.",
+  "familie": null,
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:microbioom",
+  "sectie": "pm4-wie-woont-er-je",
+  "hoofdstuk": "PM4",
+  "bron": "H4 · Wie woont er in je mond? Het microbioom",
+  "concepten": [
+   "biofilmvorming"
+  ],
+  "term": "Oraal microbioom",
+  "definitie": "Alle micro-organismen in de mond (virussen, bacteriën, archaea, fungi, protozoa) op tanden, tong, mucosa, speeksel en pockets. Gezond evenwicht = eubiose, verstoord = dysbiose.",
+  "familie": "pm:fam:pellikel-biofilm-microbioom",
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:eubiose-dysbiose",
+  "sectie": "pm4-wie-woont-er-je",
+  "hoofdstuk": "PM4",
+  "bron": "H4 · Wie woont er in je mond? Het microbioom",
+  "concepten": [
+   "ecologische-cariesbestrijding"
+  ],
+  "term": "Eubiose en dysbiose",
+  "definitie": "Eubiose is een gezond evenwicht in het microbioom, dysbiose een verstoord evenwicht. Dysbiose wordt in verband gebracht met cariës en parodontitis, maar ook met o.a. endocarditis en diabetes.",
+  "familie": null,
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:kolonisatieresistentie",
+  "sectie": "pm4-is-normale-mondflora-nuttig",
+  "hoofdstuk": "PM4",
+  "bron": "H4 · Kolonisatieresistentie",
+  "concepten": [
+   "dualistische-biofilm"
+  ],
+  "term": "Kolonisatieresistentie",
+  "definitie": "De bescherming die de residente flora biedt tegen transiënte, mogelijk pathogene micro-organismen: ze bezet de hechtplaatsen, gebruikt de nutriënten en maakt remstoffen (bacteriocines, H₂O₂). Breed antimicrobiële middelen kunnen ze verstoren (candida).",
+  "familie": null,
+  "lijktOp": [],
+  "z2": true
+ },
+ {
+  "id": "pm:el:climax-community",
+  "sectie": "pm4-climax-community",
+  "hoofdstuk": "PM4",
+  "bron": "H4 · De climax community",
+  "concepten": [
+   "climax-community"
+  ],
+  "term": "Climax community",
+  "definitie": "De stabiele eindgemeenschap van een gerijpte biofilm, met een grote soortendiversiteit in dynamisch evenwicht met de gastheer. Een drastische verstoring (frequente suiker) kan ze doen verschuiven naar een ziekmakende samenstelling.",
+  "familie": null,
+  "lijktOp": [],
+  "z2": true
+ },
+ {
+  "id": "pm:el:verticale-transmissie",
+  "sectie": "pm4-overdracht-verticaal-horizontaal",
+  "hoofdstuk": "PM4",
+  "bron": "H4 · Overdracht: verticaal en horizontaal",
+  "concepten": [
+   "transmissie"
+  ],
+  "term": "Verticale transmissie",
+  "definitie": "Overdracht van orale bacteriën (S. mutans) van ouder of verzorger naar kind via speeksel (speen aflikken, lepel delen). Preventie: de mondgezondheid van de ouders verbeteren en speekselcontact vermijden.",
+  "familie": "pm:fam:transmissie",
+  "lijktOp": [
+   "Horizontale transmissie"
+  ],
+  "z2": true
+ },
+ {
+  "id": "pm:el:horizontale-transmissie",
+  "sectie": "pm4-overdracht-verticaal-horizontaal",
+  "hoofdstuk": "PM4",
+  "bron": "H4 · Overdracht: verticaal en horizontaal",
+  "concepten": [
+   "transmissie"
+  ],
+  "term": "Horizontale transmissie",
+  "definitie": "Overdracht van orale bacteriën tussen leeftijdsgenoten, bv. tussen broers en zussen of in de kinderopvang.",
+  "familie": "pm:fam:transmissie",
+  "lijktOp": [
+   "Verticale transmissie"
+  ],
+  "z2": false
+ },
+ {
+  "id": "pm:el:window-of-infectivity",
+  "sectie": "pm4-window-of-infectivity",
+  "hoofdstuk": "PM4",
+  "bron": "H4 · Window of infectivity",
+  "concepten": [
+   "window-of-infectivity"
+  ],
+  "term": "Window of infectivity",
+  "definitie": "De periode (Caufield: 19–31 maanden) waarin een kind het gevoeligst zou zijn voor kolonisatie met S. mutans. Nu weten we dat er geen vast venster is; wel geeft vroege kolonisatie meer cariës.",
+  "familie": null,
+  "lijktOp": [],
+  "z2": true
+ },
+ {
+  "id": "pm:el:biofilm",
+  "sectie": "pm4-hoe-bouwen-bacterien-stad",
+  "hoofdstuk": "PM4",
+  "bron": "H4 · Hoe bouwen bacteriën een stad? De biofilm",
+  "concepten": [
+   "biofilm-eigenschappen"
+  ],
+  "term": "Biofilm (tandplaque)",
+  "definitie": "Een gestructureerde gemeenschap van micro-organismen die vastzit op een oppervlak en ingebed is in een extracellulaire polymere matrix. Geen losse opeenstapeling van bacteriën.",
+  "familie": "pm:fam:pellikel-biofilm-microbioom",
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:pellikel",
+  "sectie": "pm4-verworven-pellikel-fundament",
+  "hoofdstuk": "PM4",
+  "bron": "H4 · De verworven pellikel: het fundament",
+  "concepten": [
+   "biofilmvorming"
+  ],
+  "term": "Verworven pellikel",
+  "definitie": "Celvrij laagje speekseleiwitten (statherine, histatines, PRP's, mucinen) dat binnen minuten op het glazuur ontstaat. Beschermt tegen zuren en is de hechtingsbasis voor de pioniers.",
+  "familie": "pm:fam:pellikel-biofilm-microbioom",
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:co-aggregatie",
+  "sectie": "pm4-fasen-biofilmvorming",
+  "hoofdstuk": "PM4",
+  "bron": "H4 · De fasen van biofilmvorming",
+  "concepten": [
+   "biofilmvorming"
+  ],
+  "term": "Co-aggregatie",
+  "definitie": "Het specifiek hechten van bacteriën aan andere bacteriën (aan de pioniers) tijdens de maturatie van de biofilm.",
+  "familie": null,
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:eps",
+  "sectie": "pm4-hoe-is-stad-opgebouwd",
+  "hoofdstuk": "PM4",
+  "bron": "H4 · Hoe is de stad opgebouwd?",
+  "concepten": [
+   "biofilm-eigenschappen"
+  ],
+  "term": "Extracellulaire matrix (EPS)",
+  "definitie": "De extracellulaire polymere stoffen (polysachariden, eiwitten, extracellulair DNA, lipiden) die de bacteriën van de biofilm samenhouden: het cement van de stad.",
+  "familie": null,
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:quorum-sensing",
+  "sectie": "pm4-hoe-is-stad-opgebouwd",
+  "hoofdstuk": "PM4",
+  "bron": "H4 · Hoe is de stad opgebouwd?",
+  "concepten": [
+   "biofilm-eigenschappen"
+  ],
+  "term": "Quorum sensing",
+  "definitie": "Communicatie tussen bacteriën in de biofilm via signaalmoleculen, waarmee ze hun gedrag afstemmen op de populatiedichtheid.",
+  "familie": null,
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:pathogeen-synergisme",
+  "sectie": "pm4-waarom-is-biofilm-zo",
+  "hoofdstuk": "PM4",
+  "bron": "H4 · Waarom is biofilm zo moeilijk te verwijderen?",
+  "concepten": [
+   "biofilm-eigenschappen"
+  ],
+  "term": "Pathogeen synergisme",
+  "definitie": "Bacteriën in een biofilm zijn samen schadelijker dan elk apart.",
+  "familie": null,
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:ecologische-plaquehypothese",
+  "sectie": "pm4-wanneer-kantelt-evenwicht-ecologische",
+  "hoofdstuk": "PM4",
+  "bron": "H4 · De ecologische plaquehypothese",
+  "concepten": [
+   "ecologische-cariesbestrijding"
+  ],
+  "term": "Ecologische plaquehypothese",
+  "definitie": "Hypothese (Marsh) dat mondziekte ontstaat doordat een verandering in het milieu (bv. frequente suiker, lage pH) een verschuiving in de biofilm veroorzaakt naar zuurproducerende en zuurbestendige bacteriën, die er al in kleine aantallen waren.",
+  "familie": null,
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:dualistisch-karakter",
+  "sectie": "pm4-dualistische-karakter-biofilm",
+  "hoofdstuk": "PM4",
+  "bron": "H4 · Het dualistische karakter van de biofilm",
+  "concepten": [
+   "dualistische-biofilm"
+  ],
+  "term": "Dualistisch karakter van de biofilm",
+  "definitie": "De biofilm is beschermend (kolonisatieresistentie, bescherming tegen erosie) én schadelijk (cariës en gingivitis/parodontitis bij een verstoord evenwicht). Samenstelling en milieu bepalen welk gezicht overheerst.",
+  "familie": null,
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:stephan-curve",
+  "sectie": "pm4-stephan-curve",
+  "hoofdstuk": "PM4",
+  "bron": "H4 · De Stephan-curve",
+  "concepten": [
+   "stephan-curve"
+  ],
+  "term": "Stephan-curve",
+  "definitie": "Het verloop van de plaque-pH na suikerinname: binnen minuten een daling tot rond pH 5, daarna een trage stijging door spoeling en buffering van het speeksel. De tijd onder de kritische pH bepaalt de demineralisatie.",
+  "familie": null,
+  "lijktOp": [],
+  "z2": true
+ },
+ {
+  "id": "pm:el:kritische-ph",
+  "sectie": "pm4-stephan-curve",
+  "hoofdstuk": "PM4",
+  "bron": "H4 · De Stephan-curve",
+  "concepten": [
+   "stephan-curve"
+  ],
+  "term": "Kritische pH",
+  "definitie": "De pH waaronder het tandweefsel oplost: ± 5,5 voor glazuur (cursus 5,2–5,5) en ± 6,2–6,7 voor worteldentine.",
+  "familie": null,
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:alkaliproductie",
+  "sectie": "pm4-caries-dysbiose-geen-klassieke",
+  "hoofdstuk": "PM4",
+  "bron": "H4 · Cariës: een dysbiose",
+  "concepten": [
+   "ecologische-cariesbestrijding"
+  ],
+  "term": "Alkaliproductie",
+  "definitie": "Het maken van basen door mondbacteriën, vooral ammoniak uit arginine en ureum, wat de pH in de biofilm hoog houdt; hoort bij een gezonde biofilm.",
+  "familie": null,
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:arginine",
+  "sectie": "pm4-caries-dysbiose-geen-klassieke",
+  "hoofdstuk": "PM4",
+  "bron": "H4 · Cariës: een dysbiose; H6; Z2 deel B",
+  "concepten": [
+   "ecologische-cariesbestrijding"
+  ],
+  "term": "Arginine",
+  "definitie": "Een aminozuur dat arginolytische bacteriën omzetten in ammoniak, wat de plaque-pH verhoogt (ecologische cariëspreventie). In tandpasta werkt het ook tegen dentinegevoeligheid door de tubuli af te sluiten.",
+  "familie": null,
+  "lijktOp": [],
+  "z2": true,
+  "merkInBron": "Pro-Argin"
+ },
+ {
+  "id": "pm:el:sanguinis",
+  "sectie": "pm4-fasen-biofilmvorming",
+  "hoofdstuk": "PM4",
+  "bron": "H4 · Kolonisatie vanaf de geboorte; Z2 deel B",
+  "concepten": [
+   "biofilmvorming"
+  ],
+  "teControleren": true,
+  "twijfel": "De H₂O₂-productie tegen S. mutans en endocarditis staan alleen in Z2; H4 noemt S. sanguinis als pionier.",
+  "term": "Streptococcus sanguinis",
+  "definitie": "Een pionierkolonisator van de pellikel die met gezondheid geassocieerd wordt (maakt H₂O₂ dat S. mutans remt); bij bacteriëmie kan hij endocarditis veroorzaken.",
+  "familie": null,
+  "lijktOp": [],
+  "z2": true
+ },
+ {
+  "id": "pm:el:alfa-amylase",
+  "sectie": "pm4-jobs-onderhoudsdienst",
+  "hoofdstuk": "PM4",
+  "bron": "H4 · Smaak en vertering, en de dubbele rol van amylase",
+  "concepten": [
+   "speeksel"
+  ],
+  "term": "Alfa-amylase",
+  "definitie": "Het meest voorkomende speekseleiwit. Cariësbevorderend: knipt zetmeel in vergistbare maltose en dextrines. Cariësbeschermend: helpt voedselresten opruimen.",
+  "familie": null,
+  "lijktOp": [],
+  "z2": true
+ },
+ {
+  "id": "pm:el:mucinen",
+  "sectie": "pm4-jobs-onderhoudsdienst",
+  "hoofdstuk": "PM4",
+  "bron": "H4 · Smering en bescherming",
+  "concepten": [
+   "speeksel"
+  ],
+  "term": "Mucinen",
+  "definitie": "Speekselglycoproteïnen die het belangrijkste smeermiddel vormen (viscositeit, elasticiteit) en water vasthouden; als agglutinine laten ze bacteriën samenklonteren.",
+  "familie": null,
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:bicarbonaatbuffer",
+  "sectie": "pm4-jobs-onderhoudsdienst",
+  "hoofdstuk": "PM4",
+  "bron": "H4 · Buffering",
+  "concepten": [
+   "speeksel"
+  ],
+  "term": "Bicarbonaatbuffer",
+  "definitie": "De belangrijkste speekselbuffer (pH 5–7), vooral bij stimulatie: ±50% van de buffercapaciteit in rust en ±90% na stimulatie.",
+  "familie": "pm:fam:buffersystemen",
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:statherine",
+  "sectie": "pm4-jobs-onderhoudsdienst",
+  "hoofdstuk": "PM4",
+  "bron": "H4 · Herstel van het glazuur",
+  "concepten": [
+   "speeksel"
+  ],
+  "term": "Statherine",
+  "definitie": "Speekseleiwit dat met PRP's calcium en fosfaat bindt, de kristalgroei van hydroxyapatiet regelt en speeksel oververzadigd houdt zonder spontane neerslag; deel van de pellikel.",
+  "familie": null,
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:lysozym",
+  "sectie": "pm4-jobs-onderhoudsdienst",
+  "hoofdstuk": "PM4",
+  "bron": "H4 · Verdediging",
+  "concepten": [
+   "speeksel"
+  ],
+  "term": "Lysozym",
+  "definitie": "Speekselenzym dat de bacteriële celwand vernietigt (muramidase) en autolysines activeert; vooral tegen grampositieven en candida.",
+  "familie": "pm:fam:speekselafweer",
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:lactoferrine",
+  "sectie": "pm4-jobs-onderhoudsdienst",
+  "hoofdstuk": "PM4",
+  "bron": "H4 · Verdediging",
+  "concepten": [
+   "speeksel"
+  ],
+  "term": "Lactoferrine",
+  "definitie": "Glycoproteïne in speeksel dat ijzer bindt en daardoor bacteriostatisch tot fungicide en ontstekingsremmend werkt.",
+  "familie": "pm:fam:speekselafweer",
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:siga",
+  "sectie": "pm4-jobs-onderhoudsdienst",
+  "hoofdstuk": "PM4",
+  "bron": "H4 · Verdediging",
+  "concepten": [
+   "speeksel"
+  ],
+  "term": "Secretoir IgA (sIgA)",
+  "definitie": "Immunoglobuline gevormd in de speekselklieren dat specifiek de adhesie van bacteriën remt en ze aggregeert.",
+  "familie": "pm:fam:speekselafweer",
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:hypothiocyaniet",
+  "sectie": "pm4-jobs-onderhoudsdienst",
+  "hoofdstuk": "PM4",
+  "bron": "H4 · Verdediging",
+  "concepten": [
+   "speeksel"
+  ],
+  "term": "Peroxidasesysteem (hypothiocyaniet)",
+  "definitie": "Speekselperoxidase en myeloperoxidase zetten thiocyanaat en H₂O₂ om in antibacterieel hypothiocyaniet (OSCN⁻), waardoor de biofilm minder zuur maakt en toxisch H₂O₂ wordt weggewerkt.",
+  "familie": "pm:fam:speekselafweer",
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:suikerklaring",
+  "sectie": "pm4-suikerklaring",
+  "hoofdstuk": "PM4",
+  "bron": "H4 · Suikerklaring",
+  "concepten": [
+   "speeksel"
+  ],
+  "term": "Suikerklaring",
+  "definitie": "Het verdunnen en wegspoelen van opgeloste suiker door speeksel; hoe groter de speekselvloed, hoe sneller de klaring.",
+  "familie": null,
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:orale-klaring",
+  "sectie": "pm4-jobs-onderhoudsdienst",
+  "hoofdstuk": "PM4",
+  "bron": "H4 · Verdediging",
+  "concepten": [
+   "speeksel"
+  ],
+  "term": "Orale klaring",
+  "definitie": "Het fysische effect van de speekselstroom: verdunt stoffen en bemoeilijkt hechting. Bij minder speekselvloed blijven meer stoffen en bacteriën achter.",
+  "familie": null,
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:bufferstrip",
+  "sectie": "pm4-buffervermogen",
+  "hoofdstuk": "PM4",
+  "bron": "H4 · Buffervermogen",
+  "concepten": [
+   "speekseltests"
+  ],
+  "term": "Bufferstrip",
+  "definitie": "Speekseltest: een druppel gestimuleerd speeksel op een testveld met zuur; na 5 minuten wijst blauw op een hoog, geel op een laag buffervermogen.",
+  "familie": null,
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:dentocult",
+  "sectie": "pm4-bacteriele-aanwezigheid",
+  "hoofdstuk": "PM4",
+  "bron": "H4 · Bacteriële aanwezigheid",
+  "concepten": [
+   "speekseltests"
+  ],
+  "term": "Bacteriële speekseltest (S. mutans, lactobacillen)",
+  "definitie": "Strip over de tongrug (S. mutans, 48 uur) of dipplaat met speeksel (lactobacillen, 4 dagen) in de broedstoof; je leest de dichtheid af. Beperkte voorspellende waarde, vooral voor motivatie.",
+  "familie": null,
+  "lijktOp": [],
+  "z2": false,
+  "merkInBron": "Dentocult SM/LB"
+ },
+ {
+  "id": "pm:el:hyposialie",
+  "sectie": "pm4-terminologie",
+  "hoofdstuk": "PM4",
+  "bron": "H4 · Terminologie",
+  "concepten": [
+   "xerostomie"
+  ],
+  "term": "Hyposialie",
+  "definitie": "Een objectief gemeten tekort aan speeksel, onder de referentiewaarden (in rust < 0,1 ml/min; gestimuleerd < 0,5–0,7 ml/min).",
+  "familie": "pm:fam:speeksel-droog",
+  "lijktOp": [
+   "Xerostomie"
+  ],
+  "z2": false
+ },
+ {
+  "id": "pm:el:xerostomie",
+  "sectie": "pm4-terminologie",
+  "hoofdstuk": "PM4",
+  "bron": "H4 · Terminologie",
+  "concepten": [
+   "xerostomie"
+  ],
+  "term": "Xerostomie",
+  "definitie": "Het subjectieve gevoel van een droge mond; kan bestaan zonder meetbare hyposialie en omgekeerd.",
+  "familie": "pm:fam:speeksel-droog",
+  "lijktOp": [
+   "Hyposialie"
+  ],
+  "z2": false
+ },
+ {
+  "id": "pm:el:asialie",
+  "sectie": "pm4-terminologie",
+  "hoofdstuk": "PM4",
+  "bron": "H4 · Terminologie",
+  "concepten": [
+   "xerostomie"
+  ],
+  "term": "Asialie",
+  "definitie": "De extreemste vorm van speekseltekort: er is helemaal geen speeksel te verzamelen.",
+  "familie": "pm:fam:speeksel-droog",
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:stralencaries",
+  "sectie": "pm4-gevolgen",
+  "hoofdstuk": "PM4",
+  "bron": "H4 · Gevolgen",
+  "concepten": [
+   "xerostomie"
+  ],
+  "term": "Stralencariës",
+  "definitie": "Snel uitbreidende cariës langs de tandvleesranden en op de wortels na bestraling in het hoofd-halsgebied, door het speekseltekort.",
+  "familie": null,
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:vrije-suikers",
+  "sectie": "pm5-vrije-suikers",
+  "hoofdstuk": "PM5",
+  "bron": "H5 · Vrije suikers",
+  "concepten": [
+   "sucrose-vrije-suikers"
+  ],
+  "term": "Vrije suikers (WHO)",
+  "definitie": "Alle suikers die aan voeding toegevoegd worden door fabrikant, kok of consument, plus de suikers die van nature in honing, siropen, vruchtensappen en concentraten zitten. Suikers in hele vruchten, groenten, granen en melk zijn geen vrije suikers.",
+  "familie": null,
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:sucrose",
+  "sectie": "pm5-waarom-is-sucrose-grootste",
+  "hoofdstuk": "PM5",
+  "bron": "H5 · Waarom is sucrose de grootste boosdoener?",
+  "concepten": [
+   "sucrose-vrije-suikers"
+  ],
+  "term": "Sucrose",
+  "definitie": "Riet- of bietsuiker; de meest cariogene suiker omdat ze zowel fermenteerbaar is (zuur) als het substraat voor de glucanen van de biofilmmatrix.",
+  "familie": null,
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:stacking",
+  "sectie": "pm5-andere-factoren-kleverigheid-consistentie",
+  "hoofdstuk": "PM5",
+  "bron": "H5 · Andere factoren: kleverigheid, consistentie, contacttijd",
+  "concepten": [
+   "suikerfrequentie"
+  ],
+  "term": "Stacking-effect",
+  "definitie": "Een tweede inname terwijl de plaque-pH nog laag is, geeft een diepere en langere pH-dip.",
+  "familie": null,
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:vipeholm",
+  "sectie": "pm5-d-hoeveel-of-hoe",
+  "hoofdstuk": "PM5",
+  "bron": "H5 · D. Hoeveel of hoe vaak? Frequentie wint",
+  "concepten": [
+   "suikerfrequentie"
+  ],
+  "term": "Vipeholm-studie",
+  "definitie": "Zweedse studie (1946–1951) waarin suiker in verschillende frequenties gegeven werd: suiker tussen de maaltijden, vooral kleverig snoep, gaf veel meer cariës dan bij de maaltijd. Vandaag ethisch ondenkbaar.",
+  "familie": null,
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:zuigflescaries",
+  "sectie": "pm5-nachtfles-zuigflescaries",
+  "hoofdstuk": "PM5",
+  "bron": "H5 · De nachtfles: zuigflescariës; Z2 deel B",
+  "concepten": [
+   "jong-kind"
+  ],
+  "term": "Zuigflescariës (babyfles­cariës)",
+  "definitie": "Vorm van early childhood caries door frequente flesvoeding met suikerhoudende drank, vooral 's nachts: eerst de bovenincisieven, de onderste voortanden blijven vaak gespaard. Preventie: 's nachts alleen water, tijdig een beker.",
+  "familie": null,
+  "lijktOp": [],
+  "z2": true
+ },
+ {
+  "id": "pm:el:cariostatisch",
+  "sectie": "pm5-welke-melk-is-minst",
+  "hoofdstuk": "PM5",
+  "bron": "H5 · Welke melk is het minst riskant?",
+  "concepten": [
+   "zuivel"
+  ],
+  "term": "Cariostatisch",
+  "definitie": "Een product dat cariës stopt, door remineralisatie; bv. naturel koemelk.",
+  "familie": "pm:fam:acidogeen-cariogeen",
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:acidogeen",
+  "sectie": "pm5-acidogeen-of-cariogeen",
+  "hoofdstuk": "PM5",
+  "bron": "H5 · Acidogeen of cariogeen?",
+  "concepten": [
+   "cariogeniteit"
+  ],
+  "term": "Acidogeen",
+  "definitie": "Een product dat de plaque-pH doet dalen; gemeten met plaque-pH-metingen (micro-elektrode, telemetrie). Zegt nog niet dat er een letsel ontstaat.",
+  "familie": "pm:fam:acidogeen-cariogeen",
+  "lijktOp": [
+   "Cariogeen"
+  ],
+  "z2": false
+ },
+ {
+  "id": "pm:el:cariogeen",
+  "sectie": "pm5-acidogeen-of-cariogeen",
+  "hoofdstuk": "PM5",
+  "bron": "H5 · Acidogeen of cariogeen?",
+  "concepten": [
+   "cariogeniteit"
+  ],
+  "term": "Cariogeen",
+  "definitie": "Een product dat een pH-daling én demineralisatie tot een echt letsel geeft; gemeten in situ, met dierproeven of klinisch.",
+  "familie": "pm:fam:acidogeen-cariogeen",
+  "lijktOp": [
+   "Acidogeen"
+  ],
+  "z2": false
+ },
+ {
+  "id": "pm:el:tandvriendelijk-logo",
+  "sectie": "pm5-acidogeen-of-cariogeen",
+  "hoofdstuk": "PM5",
+  "bron": "H5 · Acidogeen of cariogeen?",
+  "concepten": [
+   "cariogeniteit"
+  ],
+  "term": "Tandvriendelijk logo",
+  "definitie": "Logo dat een product mag dragen als de plaque-pH tijdens en tot 30 minuten na het eten niet onder 5,7 daalt: een uitspraak over het acidogene effect.",
+  "familie": null,
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:telemetrie",
+  "sectie": "pm5-acidogeen-of-cariogeen",
+  "hoofdstuk": "PM5",
+  "bron": "H5 · Acidogeen of cariogeen?",
+  "concepten": [
+   "cariogeniteit"
+  ],
+  "term": "Plaque-pH-telemetrie",
+  "definitie": "Methode waarbij een elektrode in een prothese de plaque-pH dagenlang doorgeeft; meet de acidogeniteit van voedsel.",
+  "familie": null,
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:caseine",
+  "sectie": "pm5-e-kan-voeding-ook",
+  "hoofdstuk": "PM5",
+  "bron": "H5 · E. Kan voeding ook beschermen? Zuivel; Z2 deel B",
+  "concepten": [
+   "zuivel",
+   "cpp-acp-caseine"
+  ],
+  "term": "Caseïne",
+  "definitie": "Het belangrijkste melkeiwit: beschermt het glazuur, remt demineralisatie en vormt met calciumfosfaat CPP-ACP. Verklaart mee waarom kaas en melk anticariogeen zijn; tegenaangewezen bij koemelkeiwitallergie.",
+  "familie": null,
+  "lijktOp": [],
+  "z2": true
+ },
+ {
+  "id": "pm:el:sojamelk",
+  "sectie": "pm5-welke-melk-is-minst",
+  "hoofdstuk": "PM5",
+  "bron": "H5 · Welke melk is het minst riskant?",
+  "concepten": [
+   "sojamelk"
+  ],
+  "term": "Sojamelk",
+  "definitie": "Plantaardige drink zonder caseïne, vaak gezoet met glucose of maltodextrines: meer acidogeen en cariogeen dan koemelk. Kies ongezoet en drink het bij de maaltijd.",
+  "familie": "pm:fam:melksoorten",
+  "lijktOp": [],
+  "z2": true
+ },
+ {
+  "id": "pm:el:borstvoeding",
+  "sectie": "pm5-moedermelk-tegenover-koemelk",
+  "hoofdstuk": "PM5",
+  "bron": "H5 · Moedermelk tegenover koemelk; Z2 deel A",
+  "concepten": [
+   "borstvoeding"
+  ],
+  "term": "Borstvoeding en cariës",
+  "definitie": "Moedermelk bevat meer lactose en minder calcium en fosfaat dan koemelk; tot ±12 maanden geen verhoogd risico. Het risico stijgt bij langdurige nachtelijke voeding op vraag; borstvoeding blijft aangemoedigd.",
+  "familie": "pm:fam:melksoorten",
+  "lijktOp": [],
+  "z2": true
+ },
+ {
+  "id": "pm:el:tanderosie",
+  "sectie": "pm5-wat-is-erosie",
+  "hoofdstuk": "PM5",
+  "bron": "H5 · Wat is erosie?",
+  "concepten": [
+   "erosie"
+  ],
+  "term": "Tanderosie",
+  "definitie": "Chemische, zuurgedreven oplossing van glazuur en dentine, niet bacterieel. Cumulatief en vaak asymptomatisch tot een laat stadium.",
+  "familie": "pm:fam:tandslijtage",
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:cupping",
+  "sectie": "pm5-caries-of-erosie-wie",
+  "hoofdstuk": "PM5",
+  "bron": "H5 · Cariës of erosie: wie maakt het zuur?",
+  "concepten": [
+   "erosie"
+  ],
+  "term": "Cupping-effect",
+  "definitie": "Kuiltjes op de knobbels van molaren door erosie ('het lijkt op een kopje').",
+  "familie": null,
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:titreerbare-aciditeit",
+  "sectie": "pm5-wat-maakt-drank-erosief",
+  "hoofdstuk": "PM5",
+  "bron": "H5 · Wat maakt een drank erosief?",
+  "concepten": [
+   "erosie"
+  ],
+  "term": "Titreerbare aciditeit",
+  "definitie": "De zuurlading van een drank: hoeveel zuur er in voorraad is om te neutraliseren. Bepaalt naast de pH het erosieve vermogen.",
+  "familie": null,
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:chelator",
+  "sectie": "pm5-wat-maakt-drank-erosief",
+  "hoofdstuk": "PM5",
+  "bron": "H5 · Wat maakt een drank erosief?",
+  "concepten": [
+   "erosie"
+  ],
+  "term": "Chelator (citraat)",
+  "definitie": "Een stof die calcium bindt en zo actief mineralen uit het glazuur haalt; citroenzuur is daarom erosiever dan veel andere zuren met dezelfde pH.",
+  "familie": null,
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:extrinsiek-zuur",
+  "sectie": "pm5-waar-komt-zuur-vandaan",
+  "hoofdstuk": "PM5",
+  "bron": "H5 · Waar komt het zuur vandaan?",
+  "concepten": [
+   "erosie"
+  ],
+  "term": "Extrinsieke erosie",
+  "definitie": "Erosie door zuur van buiten het lichaam: dranken, voeding, beroep of hobby (wijnproeven, chloorzwemmen).",
+  "familie": "pm:fam:zuurbronnen",
+  "lijktOp": [
+   "Intrinsieke erosie"
+  ],
+  "z2": false
+ },
+ {
+  "id": "pm:el:intrinsiek-zuur",
+  "sectie": "pm5-waar-komt-zuur-vandaan",
+  "hoofdstuk": "PM5",
+  "bron": "H5 · Waar komt het zuur vandaan?",
+  "concepten": [
+   "erosie"
+  ],
+  "term": "Intrinsieke erosie",
+  "definitie": "Erosie door zuur uit het lichaam: maagzuur bij reflux of frequent braken; typisch palatinaal in de bovenkaak.",
+  "familie": "pm:fam:zuurbronnen",
+  "lijktOp": [
+   "Extrinsieke erosie"
+  ],
+  "z2": false
+ },
+ {
+  "id": "pm:el:gerd",
+  "sectie": "pm5-reflux",
+  "hoofdstuk": "PM5",
+  "bron": "H5 · Reflux (GORZ); Z2 deel B",
+  "concepten": [
+   "erosie",
+   "voeding-mondaandoeningen"
+  ],
+  "term": "GORZ (GERD, reflux)",
+  "definitie": "Gastro-oesofageale refluxziekte: maagzuur (pH ±2) komt in de mond en geeft intrinsieke erosie, eerst palatinaal aan de boventanden. Doorverwijzen naar de arts.",
+  "familie": null,
+  "lijktOp": [],
+  "z2": true
+ },
+ {
+  "id": "pm:el:orthorexia",
+  "sectie": "pm5-eetstoornissen",
+  "hoofdstuk": "PM5",
+  "bron": "H5 · Eetstoornissen",
+  "concepten": [
+   "voeding-mondaandoeningen"
+  ],
+  "term": "Orthorexia nervosa",
+  "definitie": "Een eetstoornis waarbij iemand obsessief bezig is met gezond eten, waardoor de voeding eenzijdig en deficiënt wordt.",
+  "familie": null,
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:boulimia",
+  "sectie": "pm5-eetstoornissen",
+  "hoofdstuk": "PM5",
+  "bron": "H5 · Eetstoornissen",
+  "concepten": [
+   "voeding-mondaandoeningen"
+  ],
+  "term": "Boulimia nervosa",
+  "definitie": "Eetstoornis met eetbuien afgewisseld met zelfopgewekt braken of laxeren; het braken geeft erosie, typisch palatinaal in de bovenkaak.",
+  "familie": null,
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:scheurbuik",
+  "sectie": "pm5-scheurbuik-vitamine-c-tekort",
+  "hoofdstuk": "PM5",
+  "bron": "H5 · Scheurbuik: vitamine C-tekort",
+  "concepten": [
+   "voeding-pre-eruptief"
+  ],
+  "term": "Scheurbuik",
+  "definitie": "Ziekte door vitamine C-deficiëntie met verstoorde collageensynthese: gingivale zwelling, bloeding, loskomen van tanden en slechte wondheling.",
+  "familie": null,
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:acetaldehyde",
+  "sectie": "pm5-alcohol-mondkanker",
+  "hoofdstuk": "PM5",
+  "bron": "H5 · Alcohol en mondkanker",
+  "concepten": [
+   "alcohol-mondkanker"
+  ],
+  "term": "Acetaldehyde",
+  "definitie": "De eerste metaboliet van ethanol, door mondbacteriën en slijmvliescellen gevormd in speeksel en biofilm; geeft DNA-adducten en oxidatieve stress en zo mutaties (mondkanker).",
+  "familie": null,
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:schisis",
+  "sectie": "pm5-schisis-foliumzuur",
+  "hoofdstuk": "PM5",
+  "bron": "H5 · Schisis en foliumzuur",
+  "concepten": [
+   "voeding-pre-eruptief"
+  ],
+  "term": "Schisis",
+  "definitie": "Gespleten lip en/of verhemelte; een tekort aan foliumzuur is de belangrijkste omgevingsrisicofactor. Peri-conceptueel foliumzuur verlaagt het risico met ongeveer een derde.",
+  "familie": null,
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:efficacy",
+  "sectie": "pm6-efficacy-effectiveness",
+  "hoofdstuk": "PM6",
+  "bron": "H6 · Efficacy en effectiveness",
+  "concepten": [
+   "efficacy-effectiveness"
+  ],
+  "term": "Efficacy",
+  "definitie": "Of een maatregel werkt onder ideale omstandigheden, op het niveau van de plaats of het individu (bv. perfecte poetsers in een experiment).",
+  "familie": "pm:fam:efficacy-effectiveness",
+  "lijktOp": [
+   "Effectiveness"
+  ],
+  "z2": false
+ },
+ {
+  "id": "pm:el:effectiveness",
+  "sectie": "pm6-efficacy-effectiveness",
+  "hoofdstuk": "PM6",
+  "bron": "H6 · Efficacy en effectiveness",
+  "concepten": [
+   "efficacy-effectiveness"
+  ],
+  "term": "Effectiveness",
+  "definitie": "Of een maatregel werkt in het echte leven, op populatieniveau (bv. daalt de cariës als iedereen het advies krijgt 2× per dag met fluoride te poetsen?).",
+  "familie": "pm:fam:efficacy-effectiveness",
+  "lijktOp": [
+   "Efficacy"
+  ],
+  "z2": false
+ },
+ {
+  "id": "pm:el:miswak",
+  "sectie": "pm6-mondhygiene-is-alle-tijden",
+  "hoofdstuk": "PM6",
+  "bron": "H6 · Mondhygiëne is van alle tijden; Z2 deel B",
+  "concepten": [
+   "miswak"
+  ],
+  "term": "Miswak (siwak)",
+  "definitie": "Een kauwstok van de plant Salvadora persica, de oudste 'tandenborstel', nog steeds gebruikt; het uiteinde wordt uitgepluisd tot een borsteltje. Bevat ook antibacteriële stoffen, fluoride en silica (Z2).",
+  "familie": null,
+  "lijktOp": [],
+  "z2": true
+ },
+ {
+  "id": "pm:el:gemodificeerde-bass",
+  "sectie": "pm6-poetstechnieken",
+  "hoofdstuk": "PM6",
+  "bron": "H6 · Poetstechnieken",
+  "concepten": [
+   "poetstechniek"
+  ],
+  "term": "Gemodificeerde Bass-techniek",
+  "definitie": "Standaardpoetstechniek voor volwassenen: haren 45° naar apicaal met de puntjes in de sulcus, korte trillende bewegingen ter plaatse en dan naar occlusaal vegen.",
+  "familie": "pm:fam:poetstechnieken",
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:fones",
+  "sectie": "pm6-poetstechnieken",
+  "hoofdstuk": "PM6",
+  "bron": "H6 · Poetstechnieken",
+  "concepten": [
+   "poetstechniek"
+  ],
+  "term": "Fones-techniek",
+  "definitie": "Poetstechniek voor jonge kinderen: tanden op elkaar, grote cirkels over boven- en ondertanden; weinig effectief aan de rand en interdentaal, dus ouders poetsen na.",
+  "familie": "pm:fam:poetstechnieken",
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:soloborstel",
+  "sectie": "pm6-speciale-borstels",
+  "hoofdstuk": "PM6",
+  "bron": "H6 · Speciale borstels",
+  "concepten": [
+   "poetstechniek"
+  ],
+  "term": "Soloborstel (eenbosjesborstel)",
+  "definitie": "Borsteltje met één bosje haren voor precisiewerk rond implantaten, distale vlakken van molaren, furcaties, onder bruggen en rond orthodontie; aanvulling op de gewone borstel.",
+  "familie": null,
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:orthoborstel",
+  "sectie": "pm6-speciale-borstels",
+  "hoofdstuk": "PM6",
+  "bron": "H6 · Speciale borstels",
+  "concepten": [
+   "poetstechniek",
+   "speciale-monden"
+  ],
+  "term": "Orthoborstel met V-profiel",
+  "definitie": "Borstel die rond brackets en boogdraden past zodat je boven en onder de blokjes tegelijk poetst; altijd met een interdentaal borsteltje.",
+  "familie": null,
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:splay",
+  "sectie": "pm6-wanneer-vervang-je-borstel",
+  "hoofdstuk": "PM6",
+  "bron": "H6 · Wanneer vervang je de borstel?",
+  "concepten": [
+   "tandenborstel"
+  ],
+  "term": "Splay",
+  "definitie": "Uitgewaaierde, rafelige haren van een tandenborstel; teken dat de borstel vervangen moet worden en feedback over te veel druk of een techniekfout.",
+  "familie": null,
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:embrasure",
+  "sectie": "pm6-welk-hulpmiddel-voor-welke",
+  "hoofdstuk": "PM6",
+  "bron": "H6 · Welk hulpmiddel voor welke ruimte?",
+  "concepten": [
+   "interdentaal"
+  ],
+  "term": "Embrasure (type I–III)",
+  "definitie": "De driehoekige ruimte tussen twee buurtanden onder het contactpunt. Type I: papil vult de ruimte (floss); type II: papil deels weg (klein borsteltje); type III: grote open ruimte (groot borsteltje).",
+  "familie": "pm:fam:interdentaal",
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:soft-pick",
+  "sectie": "pm6-hulpmiddelen",
+  "hoofdstuk": "PM6",
+  "bron": "H6 · De hulpmiddelen",
+  "concepten": [
+   "interdentaal"
+  ],
+  "term": "Soft-pick",
+  "definitie": "Rubberachtig interdentaal stokje: comfortabel, atraumatisch en implantaatvriendelijk; voor beginners en een gevoelige papil.",
+  "familie": "pm:fam:interdentaal",
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:waterflosser",
+  "sectie": "pm6-hulpmiddelen",
+  "hoofdstuk": "PM6",
+  "bron": "H6 · De hulpmiddelen",
+  "concepten": [
+   "interdentaal"
+  ],
+  "term": "Waterflosser",
+  "definitie": "Toestel dat pulsaties van water of lucht langs de gingivarand geeft; aanvulling bij lage vaardigheid, handig bij blokjes en bruggen, geen vervanging van ragers.",
+  "familie": "pm:fam:interdentaal",
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:plaqueverklikker",
+  "sectie": "pm6-instructie-motivatie-maak-haalbaar",
+  "hoofdstuk": "PM6",
+  "bron": "H6 · Instructie en motivatie; Z2 deel A",
+  "concepten": [
+   "plaqueverklikker"
+  ],
+  "term": "Plaqueverklikker",
+  "definitie": "Kleurstof (tablet of vloeistof) die plaque zichtbaar maakt; gebruikt voor motivatie en instructie, om de plaque te scoren en na een reiniging te controleren.",
+  "familie": null,
+  "lijktOp": [],
+  "z2": true
+ },
+ {
+  "id": "pm:el:tongschraper",
+  "sectie": "pm6-tong",
+  "hoofdstuk": "PM6",
+  "bron": "H6 · De tong",
+  "concepten": [
+   "poetstechniek"
+  ],
+  "term": "Tongschraper",
+  "definitie": "Instrument dat het tongbeslag verwijdert en zo de vluchtige zwavelverbindingen (halitose) vermindert; weinig effect op tandplaque of gingivitis.",
+  "familie": null,
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:vsc",
+  "sectie": "pm6-tong",
+  "hoofdstuk": "PM6",
+  "bron": "H6 · De tong",
+  "concepten": [
+   "poetstechniek"
+  ],
+  "term": "Vluchtige zwavelverbindingen (VSC)",
+  "definitie": "Geurstoffen door eiwitafbraak (putrefactie) die halitose geven; dalen door een tongschraper, zinkzouten of anti-halitosepasta's.",
+  "familie": null,
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:tandpasta",
+  "sectie": "pm6-tube-wat-is-tandpasta",
+  "hoofdstuk": "PM6",
+  "bron": "H6 · De tube: wat is tandpasta?",
+  "concepten": [
+   "tandpasta-nut"
+  ],
+  "term": "Tandpasta",
+  "definitie": "Semi-vaste drager die het poetsen ondersteunt en werkzame stoffen, vooral fluoride, aanbrengt. Niet strikt nodig voor de mechanische plaqueverwijdering, wel voor de preventieve winst.",
+  "familie": null,
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:nls",
+  "sectie": "pm6-wat-zit-er-tube",
+  "hoofdstuk": "PM6",
+  "bron": "H6 · Wat zit er in een tube?",
+  "concepten": [
+   "aften-sls"
+  ],
+  "term": "NLS (SLS, natriumlaurylsulfaat)",
+  "definitie": "Anionisch schuimmiddel in tandpasta; kan bij gevoelige personen recidiverende aften uitlokken en inactiveert chloorhexidine.",
+  "familie": null,
+  "lijktOp": [],
+  "z2": true
+ },
+ {
+  "id": "pm:el:cocamidopropylbetaine",
+  "sectie": "pm6-droge-mond-welke-tandpasta",
+  "hoofdstuk": "PM6",
+  "bron": "H6 · Droge mond: welke tandpasta? (Maria)",
+  "concepten": [
+   "aften-sls"
+  ],
+  "term": "Cocamidopropylbetaïne",
+  "definitie": "Milder schuimmiddel dan SLS, gebruikt in SLS-vrije tandpasta's bij aften of een droge mond; betaïne beschermt ook de mucosa.",
+  "familie": null,
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:gantrez",
+  "sectie": "pm6-tegen-plaque-gingivitis",
+  "hoofdstuk": "PM6",
+  "bron": "H6 · Geen CHX of triclosan in tandpasta?; Z2 deel B",
+  "concepten": [
+   "triclosan-gantrez"
+  ],
+  "term": "Gantrez (PVM/MA-copolymeer)",
+  "definitie": "Copolymeer (polyvinylmethylether-maleïnezuur) dat in tandpasta het triclosan langer aan de orale oppervlakken bindt (substantiviteit); in anti-tandsteenpasta's verlengt een vergelijkbaar copolymeer de werking van pyrofosfaat.",
+  "familie": null,
+  "lijktOp": [],
+  "z2": true,
+  "merkInBron": "Gantrez"
+ },
+ {
+  "id": "pm:el:triclosan",
+  "sectie": "pm6-tegen-plaque-gingivitis",
+  "hoofdstuk": "PM6",
+  "bron": "H6 · Geen CHX of triclosan in tandpasta?; Z2 deel B",
+  "concepten": [
+   "triclosan-gantrez"
+  ],
+  "term": "Triclosan",
+  "definitie": "Breedspectrum antibacteriële stof die met een copolymeer plaque en gingivitis verminderde; vandaag sterk beperkt wegens zorgen over gezondheid en regelgeving.",
+  "familie": null,
+  "lijktOp": [],
+  "z2": true
+ },
+ {
+  "id": "pm:el:substantiviteit",
+  "sectie": "pm6-chloorhexidine",
+  "hoofdstuk": "PM6",
+  "bron": "H6 · Chloorhexidine (CHX)",
+  "concepten": [
+   "chloorhexidine",
+   "triclosan-gantrez"
+  ],
+  "term": "Substantiviteit",
+  "definitie": "Het vermogen van een middel om aan tanden, mucosa en pellikel te blijven hechten en langzaam vrij te komen, zodat het lang werkt (bv. CHX 8–12 uur; Gantrez voor triclosan).",
+  "familie": null,
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:hydrodynamische-theorie",
+  "sectie": "pm6-hydrodynamische-theorie",
+  "hoofdstuk": "PM6",
+  "bron": "H6 · De hydrodynamische theorie",
+  "concepten": [
+   "dentinegevoeligheid"
+  ],
+  "term": "Hydrodynamische theorie (Brännström)",
+  "definitie": "Bij blootliggende dentine met open tubuli doet een prikkel de vloeistof in de tubuli bewegen, wat de zenuwvezels aan de pulpazijde activeert: pijn.",
+  "familie": null,
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:kaliumnitraat",
+  "sectie": "pm6-twee-strategieen",
+  "hoofdstuk": "PM6",
+  "bron": "H6 · Twee strategieën",
+  "concepten": [
+   "dentinegevoeligheid"
+  ],
+  "term": "Kaliumnitraat",
+  "definitie": "Werkzame stof tegen gevoelige tanden: extracellulair K⁺ depolariseert de zenuwuiteinden zodat ze minder prikkelbaar zijn; klein en variabel effect na weken.",
+  "familie": "pm:fam:gevoeligheid",
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:strontiumchloride",
+  "sectie": "pm6-twee-strategieen",
+  "hoofdstuk": "PM6",
+  "bron": "H6 · Twee strategieën; Z2 deel B",
+  "concepten": [
+   "dentinegevoeligheid"
+  ],
+  "term": "Strontiumchloride",
+  "definitie": "Oudere generatie tubuli-afsluiter tegen dentinegevoeligheid: strontiumionen slaan neer in en op de open dentinetubuli.",
+  "familie": "pm:fam:gevoeligheid",
+  "lijktOp": [],
+  "z2": true
+ },
+ {
+  "id": "pm:el:rda",
+  "sectie": "pm6-abrasiviteit-rda",
+  "hoofdstuk": "PM6",
+  "bron": "H6 · Abrasiviteit: de RDA",
+  "concepten": [
+   "rda"
+  ],
+  "term": "RDA-waarde",
+  "definitie": "Radiotracer Dentine Abrasivity: labotest voor hoeveel dentine een tandpasta wegschuurt. 0–70 zeer laag, 250 is de ADA-bovengrens. Lage RDA bij erosie, blootliggende wortels en gevoeligheid.",
+  "familie": null,
+  "lijktOp": [
+   "REA"
+  ],
+  "z2": true
+ },
+ {
+  "id": "pm:el:rea",
+  "sectie": "pm6-abrasiviteit-rda",
+  "hoofdstuk": "PM6",
+  "bron": "H6 · Abrasiviteit: de RDA",
+  "concepten": [
+   "rda"
+  ],
+  "term": "REA-waarde",
+  "definitie": "Radiotracer Enamel Abrasivity: de abrasiviteit op glazuur; relevanter omdat we vooral op glazuur poetsen, maar zelden gerapporteerd.",
+  "familie": null,
+  "lijktOp": [
+   "RDA"
+  ],
+  "z2": false
+ },
+ {
+  "id": "pm:el:whitening",
+  "sectie": "pm6-whitening-tandpasta",
+  "hoofdstuk": "PM6",
+  "bron": "H6 · Whitening-tandpasta",
+  "concepten": [
+   "whitening"
+  ],
+  "term": "Whitening-tandpasta",
+  "definitie": "Tandpasta die extrinsieke verkleuring verwijdert of voorkomt (abrasieven, polyfosfaten, blauw covarine); verandert de kleur van de tand zelf niet.",
+  "familie": "pm:fam:verkleuring",
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:remineralisatie-geen-regeneratie",
+  "sectie": "pm6-kan-tandpasta-herstellen-remineralisatie",
+  "hoofdstuk": "PM6",
+  "bron": "H6 · Kan een tandpasta herstellen?",
+  "concepten": [
+   "calciumfosfaatsystemen"
+  ],
+  "term": "Remineralisatie tegenover regeneratie",
+  "definitie": "Remineralisatie bouwt mineralen terug in een vroeg, niet-gecaviteerd letsel; regeneratie (nieuw glazuur) kan niet, omdat glazuur acellulair is en de ameloblasten verdwenen zijn.",
+  "familie": null,
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:cpp-acp",
+  "sectie": "pm6-cpp-acp",
+  "hoofdstuk": "PM6",
+  "bron": "H6 · CPP-ACP",
+  "concepten": [
+   "cpp-acp-caseine"
+  ],
+  "term": "CPP-ACP",
+  "definitie": "Caseïnefosfopeptide – amorf calciumfosfaat (uit melkeiwit): houdt calcium en fosfaat beschikbaar aan het tandoppervlak en bevordert de remineralisatie van witte vlekken. Na het poetsen als gel; niet bij koemelkeiwitallergie.",
+  "familie": "pm:fam:calciumfosfaat",
+  "lijktOp": [],
+  "z2": true,
+  "merkInBron": "Tooth Mousse, MI Paste"
+ },
+ {
+  "id": "pm:el:cpp-acfp",
+  "sectie": "pm6-cpp-acp",
+  "hoofdstuk": "PM6",
+  "bron": "H6 · CPP-ACP; Z2 deel B (MI Paste)",
+  "concepten": [
+   "cpp-acp-caseine"
+  ],
+  "term": "CPP-ACP met fluoride (CPP-ACFP)",
+  "definitie": "CPP-ACP-product met toegevoegde fluoride (Z2: 900 ppm) voor remineralisatie van witte vlekken en bij een droge mond; niet bij melkeiwitallergie.",
+  "familie": "pm:fam:calciumfosfaat",
+  "lijktOp": [],
+  "z2": true,
+  "merkInBron": "MI Paste Plus"
+ },
+ {
+  "id": "pm:el:bioactief-glas",
+  "sectie": "pm6-bioactief-glas-hydroxyapatiet",
+  "hoofdstuk": "PM6",
+  "bron": "H6 · Bioactief glas en (nano)hydroxyapatiet",
+  "concepten": [
+   "calciumfosfaatsystemen"
+  ],
+  "term": "Bioactief glas",
+  "definitie": "Glasdeeltjes die in speeksel Ca²⁺, PO₄³⁻ en Na⁺ afgeven en een hydroxycarbonaatapatietlaag vormen: tubuli-occlusie en remineralisatie, maar niet beter dan fluoride.",
+  "familie": "pm:fam:calciumfosfaat",
+  "lijktOp": [],
+  "z2": false,
+  "merkInBron": "NovaMin"
+ },
+ {
+  "id": "pm:el:nhap",
+  "sectie": "pm6-bioactief-glas-hydroxyapatiet",
+  "hoofdstuk": "PM6",
+  "bron": "H6 · Bioactief glas en (nano)hydroxyapatiet",
+  "concepten": [
+   "calciumfosfaatsystemen"
+  ],
+  "term": "(Nano)hydroxyapatiet",
+  "definitie": "Deeltjes van het glazuurkristal die aan het gedemineraliseerde oppervlak hechten en microporiën vullen; duidelijk effect op gevoeligheid, heterogeen voor cariës; verkocht als alternatief voor wie geen fluoride wil.",
+  "familie": "pm:fam:calciumfosfaat",
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:pmpr",
+  "sectie": "pm6-axelsson-30-jaar-opvolging",
+  "hoofdstuk": "PM6",
+  "bron": "H6 · Axelsson: 30 jaar opvolging",
+  "concepten": [
+   "professionele-reiniging"
+  ],
+  "term": "PMPR",
+  "definitie": "Professionele mechanische plaqueverwijdering: houdt de biofilm dun op moeilijk bereikbare plaatsen en versterkt zo de fluoride-thuiszorg (Axelsson).",
+  "familie": null,
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:karlstad",
+  "sectie": "pm6-karlstad",
+  "hoofdstuk": "PM6",
+  "bron": "H6 · Karlstad (1973–1978)",
+  "concepten": [
+   "professionele-reiniging"
+  ],
+  "term": "Karlstad-studie",
+  "definitie": "Zweeds programma (1973–1978) met instructie, voedingsadvies, fluoride en professionele reiniging op vaste tijden: 91–100% minder nieuwe cariëslaesies. Het effect van de reiniging alleen is niet te scheiden.",
+  "familie": null,
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:chloorhexidine",
+  "sectie": "pm6-chloorhexidine",
+  "hoofdstuk": "PM6",
+  "bron": "H6 · Chloorhexidine (CHX)",
+  "concepten": [
+   "chloorhexidine"
+  ],
+  "term": "Chloorhexidine (CHX)",
+  "definitie": "Kationisch bisbiguanide dat aan de bacteriële celwand bindt (laag bacteriostatisch, hoog bactericide) en door substantiviteit sterk plaqueremmend werkt. Kort gebruiken: verkleuring, smaakstoornis, tandsteen; geïnactiveerd door SLS.",
+  "familie": "pm:fam:mondspoelingen",
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:chx-vernis",
+  "sectie": "pm6-chloorhexidine",
+  "hoofdstuk": "PM6",
+  "bron": "H6 · Concentraties en vormen; Z2 deel B",
+  "concepten": [
+   "chloorhexidine",
+   "chx-lak-fluoridelak"
+  ],
+  "term": "CHX-vernis",
+  "definitie": "Chloorhexidinevernis (1% CHX + 1% thymol) die de tandarts lokaal aanbrengt (fissuren, brackets, wortelvlakken) om S. mutans te onderdrukken; bij hoog risico, kortdurend.",
+  "familie": "pm:fam:mondspoelingen",
+  "lijktOp": [],
+  "z2": true,
+  "merkInBron": "Cervitec"
+ },
+ {
+  "id": "pm:el:cpc",
+  "sectie": "pm6-indeling-volgens-werking",
+  "hoofdstuk": "PM6",
+  "bron": "H6 · Indeling volgens werking",
+  "concepten": [
+   "mondspoelingen"
+  ],
+  "term": "Cetylpyridiniumchloride (CPC)",
+  "definitie": "Kationische tenside in mondspoelingen: membraanverstoring en anti-adhesie; matig remmend, goed verdragen en geschikt voor dagelijks onderhoud.",
+  "familie": "pm:fam:mondspoelingen",
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:essentiele-olien",
+  "sectie": "pm6-indeling-volgens-werking",
+  "hoofdstuk": "PM6",
+  "bron": "H6 · Indeling volgens werking",
+  "concepten": [
+   "mondspoelingen"
+  ],
+  "term": "Essentiële oliën (EO)",
+  "definitie": "Mengsel van fenolen en terpenen in mondspoelingen: anti-adhesie en bactericide bij hogere blootstelling; matig remmend, voor dagelijks onderhoud, ook alcoholvrij werkzaam.",
+  "familie": "pm:fam:mondspoelingen",
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:pvp-i",
+  "sectie": "pm6-povidonjodium",
+  "hoofdstuk": "PM6",
+  "bron": "H6 · Povidonjodium (PVP-I)",
+  "concepten": [
+   "mondspoelingen"
+  ],
+  "term": "Povidonjodium (PVP-I)",
+  "definitie": "Antisepticum met breed spectrum (bacteriën, virussen, schimmels), gebruikt vóór ingrepen en in risicosituaties; alternatief als CHX ongewenst is. Let op jodiumintolerantie en schildklier.",
+  "familie": "pm:fam:mondspoelingen",
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:ecologische-cariesbehandeling",
+  "sectie": "pm6-we-sturen-we-steriliseren",
+  "hoofdstuk": "PM6",
+  "bron": "H6 · We sturen, we steriliseren niet; Z2 deel A",
+  "concepten": [
+   "ecologische-cariesbestrijding"
+  ],
+  "term": "Ecologische cariësbestrijding",
+  "definitie": "Het milieu zo veranderen (minder suiker, speeksel stimuleren, fluoride, arginine, kortdurend CHX, xylitol, probiotica) dat de gezonde flora terug de overhand krijgt, in plaats van alle bacteriën te doden.",
+  "familie": null,
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:ozon",
+  "sectie": "pm6-we-sturen-we-steriliseren",
+  "hoofdstuk": "PM6",
+  "bron": "Z2 deel B (aanvulling)",
+  "concepten": [
+   "mondspoelingen"
+  ],
+  "teControleren": true,
+  "twijfel": "Staat niet in H1–H13 (alleen Z2/Z3); niet meer gedoceerd. Sectie gekozen als dichtstbijzijnde.",
+  "term": "Ozon",
+  "definitie": "Ozongas werd voorgesteld om cariëslaesies te desinfecteren en de remineralisatie te bevorderen; systematische reviews vinden onvoldoende bewijs voor een klinisch voordeel. Geen standaardbehandeling.",
+  "familie": null,
+  "lijktOp": [],
+  "z2": true,
+  "nietMeerGedoceerd": true
+ },
+ {
+  "id": "pm:el:sanguinaria",
+  "sectie": "pm6-tegen-plaque-gingivitis",
+  "hoofdstuk": "PM6",
+  "bron": "Z2 deel B (aanvulling)",
+  "concepten": [
+   "tandpasta-additieven"
+  ],
+  "teControleren": true,
+  "twijfel": "Staat niet in H1–H13 (alleen Z2/Z3); niet meer gedoceerd. Sectie gekozen als dichtstbijzijnde.",
+  "term": "Sanguinaria",
+  "definitie": "Plantenextract (bloedwortel) dat vroeger als antibacteriële stof in tandpasta en mondspoeling zat; teruggetrokken wegens een verband met leukoplakie.",
+  "familie": null,
+  "lijktOp": [],
+  "z2": true,
+  "nietMeerGedoceerd": true
+ },
+ {
+  "id": "pm:el:ppm",
+  "sectie": "pm7-wat-is-fluoride-hoeveel",
+  "hoofdstuk": "PM7",
+  "bron": "H7 · Wat is fluoride? Hoeveel is 1450 ppm?",
+  "concepten": [
+   "fluoride-werking"
+  ],
+  "term": "ppm (parts per million)",
+  "definitie": "Concentratie-eenheid: 1 ppm = 1 mg fluoride per liter of per kg. Een tandpasta van 1450 ppm bevat 1,45 mg F per gram.",
+  "familie": null,
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:fluorapatiet",
+  "sectie": "pm7-oplosbaarheidsdiagram-twee-drempels",
+  "hoofdstuk": "PM7",
+  "bron": "H7 · Het oplosbaarheidsdiagram: twee drempels",
+  "concepten": [
+   "oplosbaarheidsdiagram"
+  ],
+  "term": "Fluorapatiet",
+  "definitie": "Apatiet waarin fluoride de hydroxylgroepen vervangt (Ca₁₀(PO₄)₆F₂); minder oplosbaar, verzadigd tot pH ± 4,5. In de mond wordt maar weinig gevormd.",
+  "familie": null,
+  "lijktOp": [
+   "Hydroxyapatiet",
+   "Calciumfluoride"
+  ],
+  "z2": false
+ },
+ {
+  "id": "pm:el:kritische-ph-glazuur",
+  "sectie": "pm7-oplosbaarheidsdiagram-twee-drempels",
+  "hoofdstuk": "PM7",
+  "bron": "H7 · Het oplosbaarheidsdiagram: twee drempels",
+  "concepten": [
+   "oplosbaarheidsdiagram",
+   "wortelcaries"
+  ],
+  "term": "Kritische pH",
+  "definitie": "De pH waaronder de vloeistof rond het tandmineraal onderverzadigd raakt en het mineraal oplost: ± 5,5 voor hydroxyapatiet (glazuur), ± 4,5 voor fluorapatiet, ± 6,2–6,7 voor het worteloppervlak.",
+  "familie": null,
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:oplosbaarheidsdiagram",
+  "sectie": "pm7-oplosbaarheidsdiagram-twee-drempels",
+  "hoofdstuk": "PM7",
+  "bron": "H7 · Het oplosbaarheidsdiagram: twee drempels",
+  "concepten": [
+   "oplosbaarheidsdiagram"
+  ],
+  "term": "Oplosbaarheidsdiagram",
+  "definitie": "Grafiek van de oplosbaarheid van hydroxyapatiet en fluorapatiet volgens de pH, met drie zones: veilig (> 5,5), cariëszone (5,5–4,5, fluoride helpt) en erosiezone (< 4,5, fluoride helpt weinig).",
+  "familie": null,
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:hydratatieschil",
+  "sectie": "pm7-glazuur-muur-met-vervangbare",
+  "hoofdstuk": "PM7",
+  "bron": "H7 · Het glazuur: een muur met vervangbare bakstenen",
+  "concepten": [
+   "fluoride-werking"
+  ],
+  "term": "Hydratatieschil",
+  "definitie": "Dunne laag gebonden water rond elk glazuurkristal met geadsorbeerde ionen die makkelijk uitgewisseld worden; daar speelt de preventie zich af.",
+  "familie": null,
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:hockeystickprofiel",
+  "sectie": "pm7-waar-zit-fluoride-tand",
+  "hoofdstuk": "PM7",
+  "bron": "H7 · Waar zit het fluoride in de tand?",
+  "concepten": [
+   "armour-mythe"
+  ],
+  "term": "Hockeystickprofiel",
+  "definitie": "Fluorideverdeling in het glazuur: laag en constant in de diepte, met een steile stijging in de buitenste ± 100 µm. Ontstaat al vóór de doorbraak.",
+  "familie": null,
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:enolase",
+  "sectie": "pm7-doodt-fluoride-bacterien",
+  "hoofdstuk": "PM7",
+  "bron": "H7 · Doodt fluoride bacteriën?; Z2 deel B",
+  "concepten": [
+   "fluoride-antibacterieel"
+  ],
+  "term": "Enolase",
+  "definitie": "Glycolyse-enzym van bacteriën dat door fluoride geremd wordt, waardoor de zuurproductie daalt; dit gebeurt in het lab bij hoge concentraties, in de mond is het effect klein.",
+  "familie": null,
+  "lijktOp": [],
+  "z2": true
+ },
+ {
+  "id": "pm:el:caf2",
+  "sectie": "pm7-geconcentreerde-topische-toepassingen-caf2",
+  "hoofdstuk": "PM7",
+  "bron": "H7 · Geconcentreerde topische toepassingen: het CaF₂-reservoir",
+  "concepten": [
+   "caf2-reservoir"
+  ],
+  "term": "CaF₂-reservoir (calciumfluorideachtig neerslag)",
+  "definitie": "Calciumfluorideachtig mineraal dat zich bij hoge fluorideconcentratie en lage pH op en in het glazuur vormt; het lost geleidelijk en sneller bij zuur op en levert zo fluoride op het risicomoment.",
+  "familie": null,
+  "lijktOp": [
+   "Fluorapatiet"
+  ],
+  "z2": false
+ },
+ {
+  "id": "pm:el:apf",
+  "sectie": "pm7-geconcentreerde-topische-toepassingen-caf2",
+  "hoofdstuk": "PM7",
+  "bron": "H7 · Geconcentreerde topische toepassingen: het CaF₂-reservoir",
+  "concepten": [
+   "caf2-reservoir",
+   "fluoride-hoog"
+  ],
+  "term": "APF-gel",
+  "definitie": "Geaciduleerde fosfaatfluoridegel (± 12.300 ppm, pH ± 3,5) die door de lage pH snel CaF₂ vormt.",
+  "familie": "pm:fam:fluoridevormen",
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:mfp",
+  "sectie": "pm7-tandpasta-chemische-compatibiliteit-bepaalt",
+  "hoofdstuk": "PM7",
+  "bron": "H7 · Tandpasta: chemische compatibiliteit",
+  "concepten": [
+   "fluoride-tandpasta"
+  ],
+  "term": "Natriummonofluorfosfaat (MFP)",
+  "definitie": "Fluoridezout waarin het fluoride covalent aan fosfaat gebonden is; compatibel met calciumcarbonaat, maar het fluoride komt pas vrij na hydrolyse door fosfatasen in de biofilm.",
+  "familie": "pm:fam:fluoridezouten",
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:amf",
+  "sectie": "pm7-tandpasta-chemische-compatibiliteit-bepaalt",
+  "hoofdstuk": "PM7",
+  "bron": "H7 · Tandpasta: chemische compatibiliteit",
+  "concepten": [
+   "fluoride-tandpasta"
+  ],
+  "term": "Aminefluoride (AmF)",
+  "definitie": "Oppervlakteactief fluoridezout dat een film vormt en goed aan het glazuur hecht (langere contacttijd), licht antibacterieel; vaak met tin gecombineerd.",
+  "familie": "pm:fam:fluoridezouten",
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:snf2",
+  "sectie": "pm7-tandpasta-chemische-compatibiliteit-bepaalt",
+  "hoofdstuk": "PM7",
+  "bron": "H7 · Tandpasta: chemische compatibiliteit",
+  "concepten": [
+   "fluoride-tandpasta"
+  ],
+  "term": "Tinfluoride (SnF₂)",
+  "definitie": "Fluoridezout waarbij het tin antibacterieel werkt, tubuli afsluit en een beschermlaag tegen erosie vormt; nadelen: instabiel zonder goede formulering, verkleuring, metaalsmaak.",
+  "familie": "pm:fam:fluoridezouten",
+  "lijktOp": [],
+  "z2": true
+ },
+ {
+  "id": "pm:el:fluoridelak",
+  "sectie": "pm7-fluoridelak-fluoridegel",
+  "hoofdstuk": "PM7",
+  "bron": "H7 · Fluoridelak (vernis) en fluoridegel",
+  "concepten": [
+   "fluoride-hoog"
+  ],
+  "term": "Fluoridelak (vernis)",
+  "definitie": "22.600 ppm NaF in een harsmatrix die de tandarts op droge tanden aanbrengt; lost langzaam op, vormt een CaF₂-reservoir; ook bij kleuters, 2–4× per jaar bij verhoogd risico.",
+  "familie": "pm:fam:fluoridevormen",
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:sdf",
+  "sectie": "pm7-zilverdiaminefluoride",
+  "hoofdstuk": "PM7",
+  "bron": "H7 · Zilverdiaminefluoride (SDF)",
+  "concepten": [
+   "sdf"
+  ],
+  "term": "Zilverdiaminefluoride (SDF)",
+  "definitie": "38%-oplossing (± 44.800 ppm) die dentine- en wortelcariës arresteert: zilver antimicrobieel, fluoride mineraliserend, hoge pH remt collagenasen. Geeft zwarte verkleuring; noodoplossing.",
+  "familie": "pm:fam:fluoridevormen",
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:preventieve-fractie",
+  "sectie": "pm7-hoeveel-caries-voorkomt-topisch",
+  "hoofdstuk": "PM7",
+  "bron": "H7 · Hoeveel cariës voorkomt topisch fluoride?",
+  "concepten": [
+   "fluoride-evidentie"
+  ],
+  "term": "Preventieve fractie",
+  "definitie": "Het percentage minder nieuwe cariës bij een interventie dan bij placebo of niets (bv. fluoridetandpasta ± 24%, lak blijvend gebit ± 43%).",
+  "familie": null,
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:waterfluoridering",
+  "sectie": "pm7-waterfluoridering",
+  "hoofdstuk": "PM7",
+  "bron": "H7 · Waterfluoridering",
+  "concepten": [
+   "waterfluoridering"
+  ],
+  "term": "Waterfluoridering",
+  "definitie": "Gecontroleerd fluoride toevoegen aan het leidingwater (streefwaarde ± 0,7 mg/L); verhoogt het oraal beschikbare fluoride. Historisch effectief, maar oud bewijs met veel bias, meer fluorose; België fluorideert niet.",
+  "familie": null,
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:halo-effect",
+  "sectie": "pm7-waar-komt-alle-fluoride",
+  "hoofdstuk": "PM7",
+  "bron": "H7 · Waar komt alle fluoride vandaan?",
+  "concepten": [
+   "fluoride-bronnen"
+  ],
+  "term": "Halo-effect",
+  "definitie": "Ongemerkt hogere fluoride-inname via dranken en voeding uit regio's met meer fluoride in het water.",
+  "familie": null,
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:vichy-celestins",
+  "sectie": "pm7-waar-komt-alle-fluoride",
+  "hoofdstuk": "PM7",
+  "bron": "H7 · Waar komt alle fluoride vandaan?",
+  "concepten": [
+   "fluoride-bronnen"
+  ],
+  "term": "Fluoriderijk mineraalwater",
+  "definitie": "Mineraalwater met meer dan 1,5 mg/L fluoride (bv. 5–7 mg/L) moet vermelden dat het niet geschikt is voor regelmatig gebruik door zuigelingen en kinderen jonger dan 7 jaar; niet gebruiken voor poedermelk.",
+  "familie": null,
+  "lijktOp": [],
+  "z2": true,
+  "merkInBron": "Vichy Célestins"
+ },
+ {
+  "id": "pm:el:cumulatieprincipe",
+  "sectie": "pm7-waar-komt-alle-fluoride",
+  "hoofdstuk": "PM7",
+  "bron": "H7 · Waar komt alle fluoride vandaan?",
+  "concepten": [
+   "fluoride-bronnen"
+  ],
+  "term": "Cumulatieprincipe",
+  "definitie": "Het fluoroserisico hangt af van de totale inname tijdens de glazuurvorming, ongeacht de bron; beoordeel alle bronnen vóór je systemisch fluoride adviseert.",
+  "familie": null,
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:tandfluorose",
+  "sectie": "pm7-wat-is-tandfluorose",
+  "hoofdstuk": "PM7",
+  "bron": "H7 · Wat is tandfluorose?",
+  "concepten": [
+   "fluorose"
+  ],
+  "term": "Tandfluorose",
+  "definitie": "Intoxicatie van de ameloblasten door te veel ingeslikt fluoride tijdens de glazuurvorming (± 0–8 jaar): een hypomineralisatie. Geen veilige drempel; doorgebroken tanden krijgen geen fluorose meer.",
+  "familie": "pm:fam:fluoridetoxiciteit",
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:hypomineralisatie",
+  "sectie": "pm7-hypomineralisatie-is-geen-hypoplasie",
+  "hoofdstuk": "PM7",
+  "bron": "H7 · Hypomineralisatie is geen hypoplasie",
+  "concepten": [
+   "fluorose"
+  ],
+  "term": "Hypomineralisatie",
+  "definitie": "Defect met een normale glazuurstructuur en -dikte maar een lager mineraalgehalte (bv. fluorose, MIH).",
+  "familie": "pm:fam:hypo",
+  "lijktOp": [
+   "Hypoplasie"
+  ],
+  "z2": false
+ },
+ {
+  "id": "pm:el:hypoplasie",
+  "sectie": "pm7-hypomineralisatie-is-geen-hypoplasie",
+  "hoofdstuk": "PM7",
+  "bron": "H7 · Hypomineralisatie is geen hypoplasie",
+  "concepten": [
+   "fluorose"
+  ],
+  "term": "Hypoplasie",
+  "definitie": "Kwantitatief defect door een tekort aan celgroei tijdens de ontwikkeling: te weinig glazuur. Fluoride veroorzaakt in de mens geen hypoplasie.",
+  "familie": "pm:fam:hypo",
+  "lijktOp": [
+   "Hypomineralisatie"
+  ],
+  "z2": false
+ },
+ {
+  "id": "pm:el:striae-retzius",
+  "sectie": "pm7-histologie",
+  "hoofdstuk": "PM7",
+  "bron": "H7 · Histologie",
+  "concepten": [
+   "fluorose"
+  ],
+  "term": "Striae van Retzius",
+  "definitie": "Groeilijnen in het glazuur die de weg van de ameloblasten volgen; bij milde fluorose neemt de porositeit langs deze lijnen toe. Hun uitlopers aan het oppervlak zijn de perikymata.",
+  "familie": null,
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:snow-capping",
+  "sectie": "pm7-tf-index",
+  "hoofdstuk": "PM7",
+  "bron": "H7 · De TF-index (Thylstrup-Fejerskov)",
+  "concepten": [
+   "fluorose"
+  ],
+  "term": "Snow-capping",
+  "definitie": "Witte 'sneeuwkapjes' op knobbels of incisaal bij milde fluorose (TF 1–2).",
+  "familie": null,
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:pitting",
+  "sectie": "pm7-klinisch-beeld",
+  "hoofdstuk": "PM7",
+  "bron": "H7 · Klinisch beeld",
+  "concepten": [
+   "fluorose"
+  ],
+  "term": "Pitting",
+  "definitie": "Putjes in fluorotisch glazuur die post-eruptief ontstaan doordat poreus glazuur afbreekt door kauwen, attritie en abrasie (TF 5–6).",
+  "familie": null,
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:tf-index",
+  "sectie": "pm7-tf-index",
+  "hoofdstuk": "PM7",
+  "bron": "H7 · De TF-index (Thylstrup-Fejerskov)",
+  "concepten": [
+   "fluorose"
+  ],
+  "term": "TF-index (Thylstrup-Fejerskov)",
+  "definitie": "Ordinale index (0–9) die het klinische beeld van fluorose koppelt aan de histopathologie: mild (lijnen, wolkjes), matig (krijtwit, putjes), ernstig (glazuurverlies).",
+  "familie": null,
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:cfi-dean",
+  "sectie": "pm7-dosis-fluorose",
+  "hoofdstuk": "PM7",
+  "bron": "H7 · Dosis en fluorose",
+  "concepten": [
+   "fluorose"
+  ],
+  "term": "Community Fluorosis Index (Dean)",
+  "definitie": "Populatie-index voor fluorose waarmee de lineaire dosis-respons tussen dagelijkse fluoride-inname en fluorose aangetoond werd.",
+  "familie": null,
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:skeletfluorose",
+  "sectie": "pm7-chronische-toxiciteit-skeletfluorose",
+  "hoofdstuk": "PM7",
+  "bron": "H7 · Chronische toxiciteit: skeletfluorose",
+  "concepten": [
+   "fluoride-toxiciteit"
+  ],
+  "term": "Skeletfluorose",
+  "definitie": "Chronische fluoridetoxiciteit na jarenlange inname (± 10–20 mg/dag gedurende 10–20 jaar) met opstapeling in bot en botvervormingen; hoger risico bij ondervoeding en calciumtekort.",
+  "familie": "pm:fam:fluoridetoxiciteit",
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:waarschijnlijk-toxische-dosis",
+  "sectie": "pm7-acute-toxiciteit",
+  "hoofdstuk": "PM7",
+  "bron": "H7 · Acute toxiciteit",
+  "concepten": [
+   "fluoride-toxiciteit"
+  ],
+  "term": "Waarschijnlijk toxische dosis (PTD)",
+  "definitie": "± 5 mg fluoride per kg lichaamsgewicht: de dosis vanaf waar een acute inname behandeling in het ziekenhuis vraagt.",
+  "familie": "pm:fam:fluoridetoxiciteit",
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:eapd-advies",
+  "sectie": "pm7-tandpasta-volgens-leeftijd",
+  "hoofdstuk": "PM7",
+  "bron": "H7 · Tandpasta volgens leeftijd (EAPD 2019)",
+  "concepten": [
+   "fluoride-advies"
+  ],
+  "term": "EAPD 2019-tandpastaadvies",
+  "definitie": "Eerste tand tot 2 jaar: 1000 ppm, rijstkorrel; 2–6 jaar: 1000 ppm, erwt (bij hoog risico meer ppm mogelijk); vanaf 6 jaar: 1450 ppm. 2× per dag, uitspuwen, niet naspoelen.",
+  "familie": null,
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:max-mond-min-maag",
+  "sectie": "pm7-kernprincipe-lokaal-voordeel-systemisch",
+  "hoofdstuk": "PM7",
+  "bron": "H7 · Kernprincipe: lokaal voordeel, systemisch risico",
+  "concepten": [
+   "fluoride-lokaal"
+  ],
+  "term": "Maximaal in de mond, minimaal in de maag",
+  "definitie": "Kernprincipe van fluorideadvies: levenslang topische blootstelling en de systemische opname beperken tijdens de tandontwikkeling.",
+  "familie": null,
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:mga",
+  "sectie": "pm8-wanneer-vraag-je-naar",
+  "hoofdstuk": "PM8",
+  "bron": "H8 · Wanneer vraag je naar voeding?",
+  "concepten": [
+   "voedingsanamnese"
+  ],
+  "term": "MondGezondheidsAnamnese (MGA)",
+  "definitie": "Anamnese van de mondgezondheid waarvan de voedingsanamnese een vast onderdeel is, bij kinderen en volwassenen.",
+  "familie": null,
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:24-uursrecall",
+  "sectie": "pm8-hoe-vraag-je-ernaar",
+  "hoofdstuk": "PM8",
+  "bron": "H8 · Hoe vraag je ernaar?",
+  "concepten": [
+   "voedingsanamnese"
+  ],
+  "term": "24-uursrecall",
+  "definitie": "Retrospectieve voedingsanamnese waarbij de patiënt ter plaatse noteert wat hij gisteren at en dronk; snelle indruk.",
+  "familie": "pm:fam:anamnesemethoden",
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:hawthorne",
+  "sectie": "pm8-hoe-vraag-je-ernaar",
+  "hoofdstuk": "PM8",
+  "bron": "H8 · Hoe vraag je ernaar?",
+  "concepten": [
+   "voedingsanamnese"
+  ],
+  "term": "Hawthorne-effect",
+  "definitie": "Mensen passen hun gedrag aan zodra ze weten dat ze geobserveerd worden; daardoor geeft een voedingsdagboek zelden de volledige werkelijkheid.",
+  "familie": null,
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:sipping",
+  "sectie": "pm8-hoe-lees-je-dagboek",
+  "hoofdstuk": "PM8",
+  "bron": "H8 · Hoe lees je een dagboek?",
+  "concepten": [
+   "voedingsanamnese"
+  ],
+  "term": "Sipping",
+  "definitie": "Langdurig nippen aan een (suiker- of zuurhoudende) drank, wat herhaalde zuuraanvallen geeft.",
+  "familie": null,
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:bulking-agent",
+  "sectie": "pm8-overzicht",
+  "hoofdstuk": "PM8",
+  "bron": "H8 · Het overzicht",
+  "concepten": [
+   "zoetstoffen"
+  ],
+  "term": "Bulking agent",
+  "definitie": "Niet-cariogene koolhydraatstof die alleen volume geeft (bv. inuline, polydextrose).",
+  "familie": "pm:fam:zoetstofgroepen",
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:prebiotica",
+  "sectie": "pm8-sucrosevervangers-prebiotica",
+  "hoofdstuk": "PM8",
+  "bron": "H8 · Sucrosevervangers en prebiotica",
+  "concepten": [
+   "prebiotica-probiotica"
+  ],
+  "term": "Prebiotica",
+  "definitie": "Stoffen (vaak oligosachariden) die goede darmbacteriën voeden; niet automatisch goed voor de tanden omdat dezelfde bacteriën in de plaque zuur kunnen maken.",
+  "familie": "pm:fam:prebio-probio",
+  "lijktOp": [
+   "Probiotica"
+  ],
+  "z2": true
+ },
+ {
+  "id": "pm:el:probiotica",
+  "sectie": "pm8-probiotica",
+  "hoofdstuk": "PM8",
+  "bron": "H8 · Probiotica",
+  "concepten": [
+   "prebiotica-probiotica"
+  ],
+  "term": "Probiotica",
+  "definitie": "Levende goede bacteriën via de voeding om de plaque minder virulent te maken; koloniseren de mond niet blijvend, onvoldoende bewijs voor cariëspreventie.",
+  "familie": "pm:fam:prebio-probio",
+  "lijktOp": [
+   "Prebiotica"
+  ],
+  "z2": true
+ },
+ {
+  "id": "pm:el:maltodextrine",
+  "sectie": "pm8-sucrosevervangers-prebiotica",
+  "hoofdstuk": "PM8",
+  "bron": "H8 · Glucosepolymeren (maltodextrine); Z2 deel B",
+  "concepten": [
+   "maltodextrine"
+  ],
+  "term": "Maltodextrine (glucosepolymeren)",
+  "definitie": "Mengsel van mono- tot oligosachariden en dextrines uit zure hydrolyse van zetmeel; korte ketens direct fermenteerbaar, lange na amylase. Potentieel cariogeen: behandel als vrije suiker.",
+  "familie": null,
+  "lijktOp": [],
+  "z2": true
+ },
+ {
+  "id": "pm:el:fos",
+  "sectie": "pm8-sucrosevervangers-prebiotica",
+  "hoofdstuk": "PM8",
+  "bron": "H8 · IMO's, sucromalt en FOS",
+  "concepten": [
+   "maltodextrine"
+  ],
+  "term": "Fructo-oligosachariden (FOS)",
+  "definitie": "Prebiotische oligosachariden, goed voor de darm maar experimenteel even cariogeen als sucrose; zitten vaak in 'suikervrije' producten.",
+  "familie": null,
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:intense-zoetstof",
+  "sectie": "pm8-niet-cariogene-zoetstoffen-intens",
+  "hoofdstuk": "PM8",
+  "bron": "H8 · Niet-cariogene zoetstoffen: intens of bulk",
+  "concepten": [
+   "zoetstoffen"
+  ],
+  "term": "Intense zoetstof",
+  "definitie": "Niet-calorische zoetstof die 30–3000× zoeter is dan sucrose (aspartaam, acesulfaam-K, cyclamaat, saccharine, stevia); niet tot zuur gemetaboliseerd, dus niet-cariogeen.",
+  "familie": "pm:fam:zoetstofgroepen",
+  "lijktOp": [
+   "Bulkzoetstof"
+  ],
+  "z2": false
+ },
+ {
+  "id": "pm:el:bulkzoetstof",
+  "sectie": "pm8-niet-cariogene-zoetstoffen-intens",
+  "hoofdstuk": "PM8",
+  "bron": "H8 · Niet-cariogene zoetstoffen: intens of bulk",
+  "concepten": [
+   "polyolen"
+  ],
+  "term": "Bulkzoetstof",
+  "definitie": "Calorische zoetstof (± 2 kcal/g), vooral suikeralcoholen, die zoetheid én bulk geeft; laag tot niet-cariogeen.",
+  "familie": "pm:fam:zoetstofgroepen",
+  "lijktOp": [
+   "Intense zoetstof"
+  ],
+  "z2": false
+ },
+ {
+  "id": "pm:el:stevia",
+  "sectie": "pm8-niet-cariogene-zoetstoffen-intens",
+  "hoofdstuk": "PM8",
+  "bron": "H8 · Intense zoetstoffen en stevia; Z2 deel B",
+  "concepten": [
+   "zoetstoffen"
+  ],
+  "term": "Stevia",
+  "definitie": "Natuurlijke intense zoetstof (steviolglycosiden uit Stevia rebaudiana); niet-calorisch en veilig voor de tanden.",
+  "familie": null,
+  "lijktOp": [],
+  "z2": true
+ },
+ {
+  "id": "pm:el:cyclamaat",
+  "sectie": "pm8-niet-cariogene-zoetstoffen-intens",
+  "hoofdstuk": "PM8",
+  "bron": "H8 · Intense zoetstoffen en stevia; Z2 deel B",
+  "concepten": [
+   "zoetstoffen"
+  ],
+  "term": "Cyclamaat",
+  "definitie": "Synthetische intense zoetstof, niet-calorisch en niet-cariogeen.",
+  "familie": null,
+  "lijktOp": [],
+  "z2": true
+ },
+ {
+  "id": "pm:el:aspartaam",
+  "sectie": "pm8-niet-cariogene-zoetstoffen-intens",
+  "hoofdstuk": "PM8",
+  "bron": "H8 · Intense zoetstoffen en stevia",
+  "concepten": [
+   "zoetstoffen"
+  ],
+  "term": "Aspartaam",
+  "definitie": "Synthetische intense zoetstof (bv. in light-frisdrank); bij afbraak ontstaat fenylalanine, gevaarlijk bij fenylketonurie, vandaar de verplichte vermelding 'bron van fenylalanine'.",
+  "familie": null,
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:polyolen",
+  "sectie": "pm8-niet-cariogene-zoetstoffen-intens",
+  "hoofdstuk": "PM8",
+  "bron": "H8 · Polyolen (suikeralcoholen)",
+  "concepten": [
+   "polyolen"
+  ],
+  "term": "Polyolen (suikeralcoholen)",
+  "definitie": "Bulkzoetstoffen zoals sorbitol, xylitol, mannitol, maltitol en isomalt; ± 2 kcal/g, laag tot niet-cariogeen; osmotische diarree bij hoge dosis, niet onder 3 jaar.",
+  "familie": null,
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:sorbitol",
+  "sectie": "pm8-niet-cariogene-zoetstoffen-intens",
+  "hoofdstuk": "PM8",
+  "bron": "H8 · Sorbitol: traag fermenteerbaar, meestal veilig",
+  "concepten": [
+   "polyolen"
+  ],
+  "term": "Sorbitol",
+  "definitie": "Suikeralcohol met zes koolstofatomen die door plaquebacteriën traag gefermenteerd wordt via induceerbare enzymen; de pH zakt zelden onder 5,7: laag cariogeen.",
+  "familie": "pm:fam:sorbitol-xylitol",
+  "lijktOp": [
+   "Xylitol"
+  ],
+  "z2": false
+ },
+ {
+  "id": "pm:el:xylitol",
+  "sectie": "pm8-niet-cariogene-zoetstoffen-intens",
+  "hoofdstuk": "PM8",
+  "bron": "H8 · Xylitol: de ster; Z2 deel B",
+  "concepten": [
+   "xylitol"
+  ],
+  "term": "Xylitol",
+  "definitie": "Suikeralcohol met vijf koolstofatomen uit hout, niet gefermenteerd; in S. mutans stapelt xylitol-5-fosfaat op (bacteriostatisch). Kauwgom 4–10 g/dag over 3–5 momenten; laxerend boven ± 40 g.",
+  "familie": "pm:fam:sorbitol-xylitol",
+  "lijktOp": [
+   "Sorbitol"
+  ],
+  "z2": true
+ },
+ {
+  "id": "pm:el:chew-effect",
+  "sectie": "pm8-kauwgom",
+  "hoofdstuk": "PM8",
+  "bron": "H8 · Kauwgom",
+  "concepten": [
+   "kauwgom"
+  ],
+  "term": "Chew effect tegenover polyol effect",
+  "definitie": "Een groot deel van de cariësreductie door suikervrije kauwgom komt van het kauwen en de speekselstimulatie (chew effect); de polyol (vooral xylitol) is een extra factor.",
+  "familie": null,
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:fytaten",
+  "sectie": "pm8-plantaardige-factoren",
+  "hoofdstuk": "PM8",
+  "bron": "H8 · Plantaardige factoren",
+  "concepten": [
+   "beschermende-voeding"
+  ],
+  "term": "Fytaten en polyfenolen",
+  "definitie": "Plantaardige stoffen die zich aan het glazuur zouden binden (fytaten) of antimicrobieel zouden werken (polyfenolen); geen harde klinische evidentie.",
+  "familie": null,
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:fissuursealant",
+  "sectie": "pm9-wat-is-sealant",
+  "hoofdstuk": "PM9",
+  "bron": "H9 · Wat is een sealant?",
+  "concepten": [
+   "sealant"
+  ],
+  "term": "Fissuursealant",
+  "definitie": "Dun laagje composiethars of glasionomeer in pits en fissuren, zonder boren: sluit plaqueretentieve zones af, maakt het reliëf vlakker en sluit bacteriën op. Tijdelijke controle tijdens de eruptie, altijd met niet-operatieve behandeling.",
+  "familie": "pm:fam:micro-invasief",
+  "lijktOp": [
+   "Kunstharsinfiltratie"
+  ],
+  "z2": false
+ },
+ {
+  "id": "pm:el:therapeutische-sealant",
+  "sectie": "pm9-therapeutisch-of-preventief",
+  "hoofdstuk": "PM9",
+  "bron": "H9 · Therapeutisch of preventief",
+  "concepten": [
+   "sealant"
+  ],
+  "term": "Therapeutische sealant",
+  "definitie": "Sealant op actieve, niet- of micro-gecaviteerde fissuurcariës om de progressie te stoppen.",
+  "familie": "pm:fam:sealanttypes",
+  "lijktOp": [
+   "Preventieve sealant"
+  ],
+  "z2": false
+ },
+ {
+  "id": "pm:el:preventieve-sealant",
+  "sectie": "pm9-therapeutisch-of-preventief",
+  "hoofdstuk": "PM9",
+  "bron": "H9 · Therapeutisch of preventief",
+  "concepten": [
+   "sealant"
+  ],
+  "term": "Preventieve sealant",
+  "definitie": "Sealant op klinisch intacte fissuren om een laesie te voorkomen; slechts selectief bij hoog risico.",
+  "familie": "pm:fam:sealanttypes",
+  "lijktOp": [
+   "Therapeutische sealant"
+  ],
+  "z2": false
+ },
+ {
+  "id": "pm:el:non-inferioriteit",
+  "sectie": "pm9-hoe-effectief-zijn-sealants",
+  "hoofdstuk": "PM9",
+  "bron": "H9 · Hoe effectief zijn sealants?",
+  "concepten": [
+   "sealant-vs-fluoride"
+  ],
+  "term": "Non-inferioriteit",
+  "definitie": "Een behandeling is niet slechter dan de vergelijking; bv. fluoridevernis om de 6 maanden tegenover een sealant.",
+  "familie": null,
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:vierhandentandheelkunde",
+  "sectie": "pm9-wat-bepaalt-succes",
+  "hoofdstuk": "PM9",
+  "bron": "H9 · Wat bepaalt het succes?",
+  "concepten": [
+   "sealant"
+  ],
+  "term": "Vierhandentandheelkunde",
+  "definitie": "Werken met tandarts en assistent samen, o.a. voor goede drooglegging bij een sealant.",
+  "familie": null,
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:kunstharsinfiltratie",
+  "sectie": "pm9-concept",
+  "hoofdstuk": "PM9",
+  "bron": "H9 · Kunstharsinfiltratie: het concept",
+  "concepten": [
+   "infiltratie"
+  ],
+  "term": "Kunstharsinfiltratie (cariësinfiltratie)",
+  "definitie": "Micro-invasieve therapie voor approximale niet-gecaviteerde laesies: na etsen met 15% HCl en drogen met ethanol vult een vloeibare hars via capillaire krachten de poriën van de laesie.",
+  "familie": "pm:fam:micro-invasief",
+  "lijktOp": [
+   "Fissuursealant"
+  ],
+  "z2": false,
+  "merkInBron": "Icon"
+ },
+ {
+  "id": "pm:el:biologische-paradox",
+  "sectie": "pm9-biologische-paradox",
+  "hoofdstuk": "PM9",
+  "bron": "H9 · Een biologische paradox",
+  "concepten": [
+   "infiltratie"
+  ],
+  "term": "Biologische paradox van infiltratie",
+  "definitie": "Bijna alle cariëscontrole bewaart de oppervlaktelaag, maar infiltratie breekt die net af; faalt de infiltratie, dan is remineralisatie moeilijk en volgt vaak een restauratie.",
+  "familie": null,
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:biomimetische-remineralisatie",
+  "sectie": "pm9-biomimetische-glazuurremineralisatie",
+  "hoofdstuk": "PM9",
+  "bron": "H9 · Biomimetische glazuurremineralisatie",
+  "concepten": [
+   "sap-p11-4"
+  ],
+  "term": "Biomimetische remineralisatie",
+  "definitie": "Remineralisatie die de natuurlijke glazuurmatrix nabootst met biomaterialen (peptiden, nano-hydroxyapatiet) als steiger, zodat nieuw hydroxyapatiet in de laesie zelf groeit.",
+  "familie": null,
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:sap-p11-4",
+  "sectie": "pm9-zelfassemblerende-peptiden",
+  "hoofdstuk": "PM9",
+  "bron": "H9 · Zelfassemblerende peptiden (SAP P11-4)",
+  "concepten": [
+   "sap-p11-4"
+  ],
+  "term": "SAP P11-4 (zelfassemblerend peptide)",
+  "definitie": "Peptide dat in een vroege, niet-gecaviteerde laesie diffundeert en door het zure milieu zelfassembleert tot een 3D-matrix die Ca²⁺ en PO₄³⁻ bindt; daarop groeit hydroxyapatiet. Zeer lage zekerheid over het effect.",
+  "familie": "pm:fam:micro-invasief",
+  "lijktOp": [],
+  "z2": false,
+  "merkInBron": "Curodont Repair"
+ },
+ {
+  "id": "pm:el:second-hand",
+  "sectie": "pm9-second-third-hand-smoking",
+  "hoofdstuk": "PM9",
+  "bron": "H9 · Second- en third-hand smoking",
+  "concepten": [
+   "tabak"
+  ],
+  "term": "Second-hand smoking",
+  "definitie": "Passief roken: het inademen van de rook die een roker uitademt.",
+  "familie": "pm:fam:roken",
+  "lijktOp": [
+   "Third-hand smoking"
+  ],
+  "z2": false
+ },
+ {
+  "id": "pm:el:third-hand",
+  "sectie": "pm9-second-third-hand-smoking",
+  "hoofdstuk": "PM9",
+  "bron": "H9 · Second- en third-hand smoking",
+  "concepten": [
+   "tabak"
+  ],
+  "term": "Third-hand smoking",
+  "definitie": "Blootstelling aan rookresten op oppervlakken, kleding en meubels, bij kinderen via handen, kruipen en voorwerpen in de mond.",
+  "familie": "pm:fam:roken",
+  "lijktOp": [
+   "Second-hand smoking"
+  ],
+  "z2": true
+ },
+ {
+  "id": "pm:el:vijf-as",
+  "sectie": "pm9-rol-tandarts-5-as",
+  "hoofdstuk": "PM9",
+  "bron": "H9 · De rol van de tandarts: de 5 A's",
+  "concepten": [
+   "vijf-as"
+  ],
+  "term": "5 A's",
+  "definitie": "Korte rookstopinterventie (max. 3 minuten): Ask, Advise, Assess, Assist, Arrange.",
+  "familie": null,
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:boil-and-bite",
+  "sectie": "pm9-types",
+  "hoofdstuk": "PM9",
+  "bron": "H9 · Mondbeschermers: de types",
+  "concepten": [
+   "mondbeschermer"
+  ],
+  "term": "Boil-and-bite-mondbeschermer",
+  "definitie": "Thermoplastische mondbeschermer die in heet water zacht wordt en waarin de patiënt bijt; goedkoop maar met twijfelachtige bescherming.",
+  "familie": "pm:fam:mondbeschermers",
+  "lijktOp": [
+   "Custom made mondbeschermer"
+  ],
+  "z2": false
+ },
+ {
+  "id": "pm:el:custom-mondbeschermer",
+  "sectie": "pm9-types",
+  "hoofdstuk": "PM9",
+  "bron": "H9 · Mondbeschermers: de types",
+  "concepten": [
+   "mondbeschermer"
+  ],
+  "term": "Custom made mondbeschermer",
+  "definitie": "Individueel vervaardigde mondbeschermer na afdruk of scan; perfecte pasvorm en hoogste bescherming, maar duurder.",
+  "familie": "pm:fam:mondbeschermers",
+  "lijktOp": [
+   "Boil-and-bite-mondbeschermer"
+  ],
+  "z2": false
+ },
+ {
+  "id": "pm:el:avulsie",
+  "sectie": "pm9-waarom-2",
+  "hoofdstuk": "PM9",
+  "bron": "H9 · Mondbeschermers: waarom?",
+  "concepten": [
+   "mondbeschermer"
+  ],
+  "term": "Avulsie",
+  "definitie": "Tandtrauma waarbij de tand volledig uit de alveole komt.",
+  "familie": null,
+  "lijktOp": [
+   "Luxatie"
+  ],
+  "z2": false
+ },
+ {
+  "id": "pm:el:luxatie",
+  "sectie": "pm9-waarom-2",
+  "hoofdstuk": "PM9",
+  "bron": "H9 · Mondbeschermers: waarom?",
+  "concepten": [
+   "mondbeschermer"
+  ],
+  "term": "Luxatie",
+  "definitie": "Tandtrauma waarbij de tand verplaatst maar in het bot blijft.",
+  "familie": null,
+  "lijktOp": [
+   "Avulsie"
+  ],
+  "z2": false
+ },
+ {
+  "id": "pm:el:drill-and-fill",
+  "sectie": "pm10-drill-and-fill-naar",
+  "hoofdstuk": "PM10",
+  "bron": "H10 · Van drill and fill naar levenslange ziektecontrole",
+  "concepten": [
+   "cariesmanagement"
+  ],
+  "term": "Drill and fill",
+  "definitie": "Klassieke aanpak die boort en vult zonder het ziekteproces aan te pakken; leidt tot de restauratieve spiraal.",
+  "familie": null,
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:restauratieve-spiraal",
+  "sectie": "pm10-drill-and-fill-naar",
+  "hoofdstuk": "PM10",
+  "bron": "H10 · Van drill and fill naar levenslange ziektecontrole",
+  "concepten": [
+   "cariesmanagement"
+  ],
+  "term": "Restauratieve spiraal",
+  "definitie": "Opeenvolging van kleine vulling, grotere vulling, endo of kroon en extractie, terwijl de cariësactiviteit hoog blijft.",
+  "familie": null,
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:cariesactiviteit",
+  "sectie": "pm10-huidige-activiteit-inschatten",
+  "hoofdstuk": "PM10",
+  "bron": "H10 · De huidige activiteit inschatten",
+  "concepten": [
+   "cariesactiviteit"
+  ],
+  "term": "Cariësactiviteit",
+  "definitie": "Wat er nu gebeurt: de aanwezigheid van actieve laesies (gecaviteerd of niet), het sterkste bewijs. Een actieve laesie is krijtwit, mat en ruw.",
+  "familie": "pm:fam:activiteit-risico",
+  "lijktOp": [
+   "Risicofactor"
+  ],
+  "z2": false
+ },
+ {
+  "id": "pm:el:risicofactor-beck",
+  "sectie": "pm10-risicofactoren-denk-als-detective",
+  "hoofdstuk": "PM10",
+  "bron": "H10 · Risicofactoren: denk als een detective",
+  "concepten": [
+   "risico-anamnese"
+  ],
+  "term": "Risicofactor (Beck)",
+  "definitie": "Omgevings-, gedrags- of biologische factor, bewezen in longitudinale studies: aanwezig verhoogt hij de kans op ziekte, verwijderd verlaagt hij ze.",
+  "familie": "pm:fam:activiteit-risico",
+  "lijktOp": [
+   "Cariësactiviteit",
+   "Risico-indicator"
+  ],
+  "z2": false
+ },
+ {
+  "id": "pm:el:cambra",
+  "sectie": "pm10-cariesrisicosystemen",
+  "hoofdstuk": "PM10",
+  "bron": "H10 · Cariësrisicosystemen; Z2 deel B",
+  "concepten": [
+   "risicosystemen"
+  ],
+  "term": "Cariogram en CAMBRA",
+  "definitie": "Computersystemen die cariësrisicofactoren structureren; ze geven een schijn van objectiviteit en voorspellen individueel slecht, eerder bruikbaar voor onderzoek.",
+  "familie": null,
+  "lijktOp": [],
+  "z2": true
+ },
+ {
+  "id": "pm:el:traffic-light",
+  "sectie": "pm10-drie-rijstroken",
+  "hoofdstuk": "PM10",
+  "bron": "H10 · De drie rijstroken",
+  "concepten": [
+   "traffic-light"
+  ],
+  "term": "Dental traffic light",
+  "definitie": "Hulpmiddel (Denemarken, 2016) om een gepersonaliseerd cariëscontroleplan op te stellen: groen (geen actieve laesies), geel (actief, factoren veranderbaar), rood (actief, factoren niet veranderbaar, onbekend of onvoldoende therapietrouw).",
+  "familie": "pm:fam:verkeerslicht",
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:ptc",
+  "sectie": "pm10-interdentale-reiniging-professionele-tandreiniging",
+  "hoofdstuk": "PM10",
+  "bron": "H10 · Interdentale reiniging en professionele tandreiniging",
+  "concepten": [
+   "ptc"
+  ],
+  "term": "Professionele tandreiniging (PTC)",
+  "definitie": "Reiniging door het mondzorgteam bij cariësactieve patiënten die de plaque niet zelf onder controle krijgen: aankleuren, polijsten met fluoridepasta, controle, fluoride; eerst om de 2–3 weken.",
+  "familie": null,
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:osteoradionecrose",
+  "sectie": "pm10-zes-casussen",
+  "hoofdstuk": "PM10",
+  "bron": "H10 · De zes casussen",
+  "concepten": [
+   "radiotherapie"
+  ],
+  "term": "Osteoradionecrose",
+  "definitie": "Afsterven van bestraald kaakbot, met risico bij extracties na radiotherapie; daarom niet-behoudbare tanden vóór de bestraling extraheren.",
+  "familie": null,
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:motiverende-gespreksvoering",
+  "sectie": "pm10-gedragsverandering-motivational-interviewing",
+  "hoofdstuk": "PM10",
+  "bron": "H10 · Gedragsverandering en motivational interviewing",
+  "concepten": [
+   "motiverende-gespreksvoering"
+  ],
+  "term": "Motivational interviewing (MI)",
+  "definitie": "Gespreksstijl zonder confrontatie, met open vragen, luisteren en samenvatten; sleutelwoorden rapport, empathie en vertrouwen. De zorgverlener is een gids, geen politieagent.",
+  "familie": null,
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:pdca",
+  "sectie": "pm10-plan-binnen-elke-kleur",
+  "hoofdstuk": "PM10",
+  "bron": "H10 · Het plan binnen elke kleur",
+  "concepten": [
+   "zorgplan"
+  ],
+  "term": "PDCA-cyclus",
+  "definitie": "Plannen, doen, checken, aanpassen: hoe het zorgplan bij elke controle bijgestuurd wordt.",
+  "familie": null,
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:mondzorgwijzer",
+  "sectie": "pm10-plan-naar-product-mondzorgwijzer",
+  "hoofdstuk": "PM10",
+  "bron": "H10 · Van plan naar product: Mondzorgwijzer",
+  "concepten": [
+   "zorgplan"
+  ],
+  "term": "Mondzorgwijzer",
+  "definitie": "Belgische website die mondzorgproducten indeelt op basis van hun ingrediëntenlijst en het bewijsniveau, niet op de claim van de fabrikant.",
+  "familie": null,
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:volksgezondheid",
+  "sectie": "pm11-overleven-naar-welzijn",
+  "hoofdstuk": "PM11",
+  "bron": "H11 · Van overleven naar welzijn",
+  "concepten": [
+   "volksgezondheid"
+  ],
+  "term": "Volksgezondheid (public health)",
+  "definitie": "De wetenschap en kunst van ziekte voorkomen, gezondheid bevorderen en levenskwaliteit verbeteren via georganiseerde inspanningen en geïnformeerde keuzes van maatschappij, organisaties, gemeenschappen en individuen.",
+  "familie": null,
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:who-gezondheid",
+  "sectie": "pm11-overleven-naar-welzijn",
+  "hoofdstuk": "PM11",
+  "bron": "H11 · Van overleven naar welzijn",
+  "concepten": [
+   "volksgezondheid"
+  ],
+  "term": "Gezondheid (WHO, 1948)",
+  "definitie": "Een toestand van volledig lichamelijk, geestelijk en sociaal welzijn en niet slechts de afwezigheid van ziekte of gebrek; kernidee multidimensionaliteit.",
+  "familie": "pm:fam:gezondheidsdefinities",
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:uhc",
+  "sectie": "pm11-overleven-naar-welzijn",
+  "hoofdstuk": "PM11",
+  "bron": "H11 · Van overleven naar welzijn",
+  "concepten": [
+   "volksgezondheid"
+  ],
+  "term": "Universal health coverage",
+  "definitie": "Iedereen die deel uitmaakt van de maatschappij heeft recht op basiszorg; in België betaald uit belastingen en sociale bijdragen volgens het solidariteitsprincipe.",
+  "familie": null,
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:hiap",
+  "sectie": "pm11-overleven-naar-welzijn",
+  "hoofdstuk": "PM11",
+  "bron": "H11 · Van overleven naar welzijn",
+  "concepten": [
+   "volksgezondheid"
+  ],
+  "term": "Health in all policies",
+  "definitie": "Gezondheid hoort mee aan tafel bij alle beleidsbeslissingen, ook bij stadsplanning en mobiliteit.",
+  "familie": null,
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:hes",
+  "sectie": "pm11-hes-his",
+  "hoofdstuk": "PM11",
+  "bron": "H11 · HES en HIS",
+  "concepten": [
+   "his-hes"
+  ],
+  "term": "Health Examination Survey (HES)",
+  "definitie": "Gegevensverzameling op basis van klinisch onderzoek of testen door de onderzoeker (bv. NHANES, het mondonderzoek van OHDRES).",
+  "familie": "pm:fam:his-hes",
+  "lijktOp": [
+   "Health Interview Survey"
+  ],
+  "z2": true
+ },
+ {
+  "id": "pm:el:his",
+  "sectie": "pm11-hes-his",
+  "hoofdstuk": "PM11",
+  "bron": "H11 · HES en HIS",
+  "concepten": [
+   "his-hes"
+  ],
+  "term": "Health Interview Survey (HIS)",
+  "definitie": "Gegevensverzameling over gezondheid en gewoonten via interview of vragenlijst (zelfrapportering), bv. de Belgische Gezondheidsenquête.",
+  "familie": "pm:fam:his-hes",
+  "lijktOp": [
+   "Health Examination Survey"
+  ],
+  "z2": true
+ },
+ {
+  "id": "pm:el:nhanes",
+  "sectie": "pm11-hes-his",
+  "hoofdstuk": "PM11",
+  "bron": "H11 · HES en HIS",
+  "concepten": [
+   "his-hes"
+  ],
+  "term": "NHANES",
+  "definitie": "National Health and Nutrition Examination Survey: de Health Examination Survey van de VS (CDC), met interviews en onderzoek in mobiele eenheden.",
+  "familie": null,
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:sciensano",
+  "sectie": "pm11-sciensano-belgische-gezondheidsenquete",
+  "hoofdstuk": "PM11",
+  "bron": "H11 · Sciensano en de Belgische Gezondheidsenquête",
+  "concepten": [
+   "his-hes"
+  ],
+  "term": "Sciensano",
+  "definitie": "Belgisch federaal onderzoeksinstituut voor volksgezondheid dat gezondheidsgegevens verzamelt en vertaalt naar beleidsadvies; organiseert de Belgische Gezondheidsenquête.",
+  "familie": "pm:fam:databronnen",
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:ima",
+  "sectie": "pm11-ohdres-2023-2024-drie",
+  "hoofdstuk": "PM11",
+  "bron": "H11 · OHDRES 2023–2024: drie gekoppelde datasets",
+  "concepten": [
+   "ohdres"
+  ],
+  "term": "Intermutualistisch Agentschap (IMA)",
+  "definitie": "Databank van de ziekenfondsen met de terugbetaalde zorg (consumptie van zorg); toont niet wat volledig zelf betaald wordt.",
+  "familie": "pm:fam:databronnen",
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:plancad",
+  "sectie": "pm11-andere-bronnen-mondgezondheidsdata",
+  "hoofdstuk": "PM11",
+  "bron": "H11 · Andere bronnen van mondgezondheidsdata",
+  "concepten": [
+   "his-hes"
+  ],
+  "term": "PlanCAD",
+  "definitie": "Analytisch model en databestand dat databronnen koppelt voor de Planningscommissie van de FOD Volksgezondheid.",
+  "familie": null,
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:beleid",
+  "sectie": "pm12-wat-is-beleid-wie",
+  "hoofdstuk": "PM12",
+  "bron": "H12 · Wat is beleid, en wie maakt het?",
+  "concepten": [
+   "beleid"
+  ],
+  "term": "Beleid",
+  "definitie": "De systematische manier waarop een overheid of organisatie keuzes maakt, maatregelen neemt en middelen inzet om bepaalde doelen te bereiken.",
+  "familie": null,
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:who",
+  "sectie": "pm12-wereldgezondheidsorganisatie",
+  "hoofdstuk": "PM12",
+  "bron": "H12 · De Wereldgezondheidsorganisatie (WHO)",
+  "concepten": [
+   "beleid"
+  ],
+  "term": "WHO (Wereldgezondheidsorganisatie)",
+  "definitie": "Gezondheidsagentschap van de Verenigde Naties (1948, Genève, 194 lidstaten) met als missie het hoogst mogelijke gezondheidsniveau voor iedereen; adviezen zijn niet juridisch bindend.",
+  "familie": "pm:fam:who-fdi",
+  "lijktOp": [
+   "FDI"
+  ],
+  "z2": false
+ },
+ {
+  "id": "pm:el:gohap",
+  "sectie": "pm12-wereldgezondheidsorganisatie",
+  "hoofdstuk": "PM12",
+  "bron": "H12 · De Wereldgezondheidsorganisatie (WHO)",
+  "concepten": [
+   "beleid"
+  ],
+  "term": "GOHAP",
+  "definitie": "Global strategy and action plan on oral health 2023–2030 van de WHO, na de resolutie van 2021 om mondgezondheid preventief aan te pakken.",
+  "familie": null,
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:fdi",
+  "sectie": "pm12-fdi-world-dental-federation",
+  "hoofdstuk": "PM12",
+  "bron": "H12 · De FDI World Dental Federation",
+  "concepten": [
+   "beleid"
+  ],
+  "term": "FDI World Dental Federation",
+  "definitie": "Federatie van ± 200 nationale tandheelkundige verenigingen die de mondgezondheid wil verbeteren en ook de belangen van tandartsen verdedigt; organiseert World Oral Health Day (20 maart).",
+  "familie": "pm:fam:who-fdi",
+  "lijktOp": [
+   "WHO"
+  ],
+  "z2": false
+ },
+ {
+  "id": "pm:el:gemeenschap",
+  "sectie": "pm12-gemeenschappen-gewesten-zes-regeringen",
+  "hoofdstuk": "PM12",
+  "bron": "H12 · Gemeenschappen, gewesten en zes regeringen",
+  "concepten": [
+   "bevoegdheden"
+  ],
+  "term": "Gemeenschap",
+  "definitie": "Deelstaat gebaseerd op taal en cultuur (verband met mensen), bevoegd voor o.a. onderwijs, gezondheidsbevordering en preventie.",
+  "familie": null,
+  "lijktOp": [
+   "Gewest"
+  ],
+  "z2": false
+ },
+ {
+  "id": "pm:el:gewest",
+  "sectie": "pm12-gemeenschappen-gewesten-zes-regeringen",
+  "hoofdstuk": "PM12",
+  "bron": "H12 · Gemeenschappen, gewesten en zes regeringen",
+  "concepten": [
+   "bevoegdheden"
+  ],
+  "term": "Gewest",
+  "definitie": "Deelstaat gebaseerd op grondgebied, bevoegd voor o.a. economie, werkgelegenheid, milieu, ruimtelijke ordening en mobiliteit.",
+  "familie": null,
+  "lijktOp": [
+   "Gemeenschap"
+  ],
+  "z2": false
+ },
+ {
+  "id": "pm:el:departement-zorg",
+  "sectie": "pm12-gemeenschappen-gewesten-zes-regeringen",
+  "hoofdstuk": "PM12",
+  "bron": "H12 · Gemeenschappen, gewesten en zes regeringen",
+  "concepten": [
+   "bevoegdheden"
+  ],
+  "term": "Departement Zorg",
+  "definitie": "Vlaamse administratie onder de Vlaamse minister van Volksgezondheid die het preventieve gezondheidsbeleid (ook mondzorg) voorbereidt.",
+  "familie": null,
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:decreet",
+  "sectie": "pm12-beleid-naar-zorg-terrein",
+  "hoofdstuk": "PM12",
+  "bron": "H12 · Van beleid naar zorg op het terrein",
+  "concepten": [
+   "regelgeving"
+  ],
+  "term": "Decreet",
+  "definitie": "Een 'Vlaamse wet': ontwerp door de regering, advies van de Raad van State, stemming in het Vlaams Parlement en publicatie in het Belgisch Staatsblad.",
+  "familie": "pm:fam:decreet-kb",
+  "lijktOp": [
+   "Koninklijk besluit"
+  ],
+  "z2": false
+ },
+ {
+  "id": "pm:el:kb",
+  "sectie": "pm12-beleid-naar-zorg-terrein",
+  "hoofdstuk": "PM12",
+  "bron": "H12 · Van beleid naar zorg op het terrein",
+  "concepten": [
+   "regelgeving"
+  ],
+  "term": "Koninklijk besluit",
+  "definitie": "Federale regelgeving: ontwerp, Inspectie van Financiën, Raad van State, ministerraad, ondertekening door de koning en de ministers, publicatie in het Belgisch Staatsblad.",
+  "familie": "pm:fam:decreet-kb",
+  "lijktOp": [
+   "Decreet"
+  ],
+  "z2": false
+ },
+ {
+  "id": "pm:el:belrai",
+  "sectie": "pm12-beleid-naar-zorg-terrein",
+  "hoofdstuk": "PM12",
+  "bron": "H12 · Voorbeeld: mondzorg in woonzorgcentra",
+  "concepten": [
+   "regelgeving",
+   "kwetsbare-ouderen"
+  ],
+  "term": "BelRAI",
+  "definitie": "Beoordelingsinstrument waarop het zorgplan van een oudere gebaseerd wordt; mondzorg zit er nu in.",
+  "familie": null,
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:hgr",
+  "sectie": "pm12-adviesorganen-voor-mondgezondheidsbeleid",
+  "hoofdstuk": "PM12",
+  "bron": "H12 · Adviesorganen voor het mondgezondheidsbeleid",
+  "concepten": [
+   "adviesorganen"
+  ],
+  "term": "Hoge Gezondheidsraad (HGR)",
+  "definitie": "Belangrijkste onafhankelijke wetenschappelijke adviesorgaan voor volksgezondheid in België; adviseert wat wetenschappelijk aanbevolen is, zonder beslissingsmacht.",
+  "familie": "pm:fam:adviesorganen",
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:kce",
+  "sectie": "pm12-adviesorganen-voor-mondgezondheidsbeleid",
+  "hoofdstuk": "PM12",
+  "bron": "H12 · Adviesorganen voor het mondgezondheidsbeleid",
+  "concepten": [
+   "adviesorganen"
+  ],
+  "term": "Federaal Kenniscentrum (KCE)",
+  "definitie": "Onafhankelijk onderzoekscentrum dat nagaat welke zorg werkt en hoe ze best georganiseerd en gefinancierd wordt (HTA, klinische richtlijnen); enkel adviserend.",
+  "familie": "pm:fam:adviesorganen",
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:raad-tandheelkunde",
+  "sectie": "pm12-adviesorganen-voor-mondgezondheidsbeleid",
+  "hoofdstuk": "PM12",
+  "bron": "H12 · Adviesorganen voor het mondgezondheidsbeleid",
+  "concepten": [
+   "adviesorganen"
+  ],
+  "term": "Raad voor Tandheelkunde",
+  "definitie": "Wettelijk adviesorgaan dat de federale minister adviseert over de uitoefening van de tandheelkunde (opleiding, bekwaamheden, kwaliteit, specialisaties).",
+  "familie": "pm:fam:adviesorganen",
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:ttr",
+  "sectie": "pm12-adviesorganen-voor-mondgezondheidsbeleid",
+  "hoofdstuk": "PM12",
+  "bron": "H12 · Adviesorganen voor het mondgezondheidsbeleid",
+  "concepten": [
+   "adviesorganen"
+  ],
+  "term": "Technisch Tandheelkundige Raad (TTR)",
+  "definitie": "Werkgroep binnen het RIZIV die adviseert over nomenclatuur, prestaties en terugbetaling van tandzorg.",
+  "familie": "pm:fam:adviesorganen",
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:gezonde-mond",
+  "sectie": "pm12-gezonde-mond-vlaams-instituut",
+  "hoofdstuk": "PM12",
+  "bron": "H12 · Gezonde Mond: het Vlaams Instituut Mondgezondheid",
+  "concepten": [
+   "gezonde-mond"
+  ],
+  "term": "Gezonde Mond (Vlaams Instituut Mondgezondheid)",
+  "definitie": "Partnerorganisatie van de Vlaamse overheid (2017) voor het preventieve mondzorgbeleid, een consortium van opleidingen en beroepsverenigingen; richt zich vooral op intermediairs.",
+  "familie": null,
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:settinggericht",
+  "sectie": "pm12-gezonde-mond-vlaams-instituut",
+  "hoofdstuk": "PM12",
+  "bron": "H12 · Gezonde Mond: het Vlaams Instituut Mondgezondheid",
+  "concepten": [
+   "gezonde-mond"
+  ],
+  "term": "Settinggericht beleid",
+  "definitie": "Mondgezondheidsbeleid dat de setting kiest waarin je de doelgroep het best bereikt (kinderopvang, school, woonzorgcentrum, werkplek, sportclub).",
+  "familie": null,
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:common-risk-factor",
+  "sectie": "pm12-common-risk-factor-approach",
+  "hoofdstuk": "PM12",
+  "bron": "H12 · De common risk factor approach",
+  "concepten": [
+   "common-risk-factor"
+  ],
+  "term": "Common risk factor approach",
+  "definitie": "Mondziekten delen hun modificeerbare risicofactoren (vrije suikers, tabak, alcohol, hygiëne) met de grote niet-overdraagbare ziekten; pak ze daarom samen met de algemene gezondheid aan (Sheiham & Watt, 2000).",
+  "familie": null,
+  "lijktOp": [],
+  "z2": true
+ },
+ {
+  "id": "pm:el:gezondheidsbevordering",
+  "sectie": "pm12-gezondheidsbevordering-controle-geven-aan",
+  "hoofdstuk": "PM12",
+  "bron": "H12 · Gezondheidsbevordering: controle geven aan het individu",
+  "concepten": [
+   "gezondheidsbevordering"
+  ],
+  "term": "Gezondheidsbevordering",
+  "definitie": "Elk individu meer grip geven op de determinanten van zijn gezondheid, met participatie, empowerment en autonomie.",
+  "familie": null,
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:eigen-effectiviteit",
+  "sectie": "pm12-wat-bepaalt-gezondheidsgedrag",
+  "hoofdstuk": "PM12",
+  "bron": "H12 · Wat bepaalt gezondheidsgedrag?",
+  "concepten": [
+   "gezondheidsbevordering"
+  ],
+  "term": "Eigen-effectiviteit (self-efficacy)",
+  "definitie": "Het gevoel in staat te zijn een gedrag uit te voeren ('ik kan dit'); een drijfveer van gezondheidsgedrag.",
+  "familie": null,
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:health-literacy",
+  "sectie": "pm12-wat-bepaalt-gezondheidsgedrag",
+  "hoofdstuk": "PM12",
+  "bron": "H12 · Wat bepaalt gezondheidsgedrag?",
+  "concepten": [
+   "gezondheidsbevordering"
+  ],
+  "term": "Health literacy (gezondheidsvaardigheden)",
+  "definitie": "Functionele, kritische en interactieve vaardigheden om gezondheidsinformatie te begrijpen en te gebruiken; een competentie.",
+  "familie": null,
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:beschermd-beroep",
+  "sectie": "pm13-wetgeving-erkenning",
+  "hoofdstuk": "PM13",
+  "bron": "H13 · Wetgeving en erkenning",
+  "concepten": [
+   "mondzorgprofessionals"
+  ],
+  "term": "Beschermd beroep",
+  "definitie": "Beroep waarvan de handelingen wettelijk alleen mogen worden uitgevoerd door wie het diploma heeft (bv. tandarts, mondhygiënist).",
+  "familie": null,
+  "lijktOp": [
+   "Erkend beroep"
+  ],
+  "z2": false
+ },
+ {
+  "id": "pm:el:visum",
+  "sectie": "pm13-wetgeving-erkenning",
+  "hoofdstuk": "PM13",
+  "bron": "H13 · Wetgeving en erkenning",
+  "concepten": [
+   "beroep-erkenning"
+  ],
+  "term": "Visum",
+  "definitie": "De 'license to practice' van de FOD Volksgezondheid: je mag het beroep in België uitoefenen.",
+  "familie": "pm:fam:tandarts-stappen",
+  "lijktOp": [
+   "Erkenning",
+   "RIZIV-nummer"
+  ],
+  "z2": false
+ },
+ {
+  "id": "pm:el:erkenning-titel",
+  "sectie": "pm13-wetgeving-erkenning",
+  "hoofdstuk": "PM13",
+  "bron": "H13 · Wetgeving en erkenning",
+  "concepten": [
+   "beroep-erkenning"
+  ],
+  "term": "Erkenning (bijzondere beroepstitel)",
+  "definitie": "Bevestiging door de gemeenschap van de titel algemeen tandarts, parodontoloog of orthodontist.",
+  "familie": "pm:fam:tandarts-stappen",
+  "lijktOp": [
+   "Visum"
+  ],
+  "z2": false
+ },
+ {
+  "id": "pm:el:riziv-nummer",
+  "sectie": "pm13-riziv-nummer",
+  "hoofdstuk": "PM13",
+  "bron": "H13 · Het RIZIV-nummer",
+  "concepten": [
+   "beroep-erkenning"
+  ],
+  "term": "RIZIV-nummer",
+  "definitie": "Uniek nummer dat het RIZIV toekent na visum en erkenning; geeft patiënten toegang tot terugbetaling.",
+  "familie": "pm:fam:tandarts-stappen",
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:naric",
+  "sectie": "pm13-wetgeving-erkenning",
+  "hoofdstuk": "PM13",
+  "bron": "H13 · Wetgeving en erkenning",
+  "concepten": [
+   "beroep-erkenning"
+  ],
+  "term": "NARIC",
+  "definitie": "Procedure die bij een niet-EU-diploma de volledige of gedeeltelijke gelijkwaardigheid van de opleiding beoordeelt.",
+  "familie": null,
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:accreditering",
+  "sectie": "pm13-accreditering",
+  "hoofdstuk": "PM13",
+  "bron": "H13 · Accreditering",
+  "concepten": [
+   "accreditering"
+  ],
+  "term": "Accreditering",
+  "definitie": "Vrijwillig kwaliteitslabel van het RIZIV met accrediteringshonorarium; vraagt o.a. navorming, peerreview, wachtdienst en een minimum aantal verstrekkingen.",
+  "familie": null,
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:beroepsvereniging",
+  "sectie": "pm13-beroepsverenigingen",
+  "hoofdstuk": "PM13",
+  "bron": "H13 · Beroepsverenigingen",
+  "concepten": [
+   "accreditering"
+  ],
+  "term": "Beroepsvereniging",
+  "definitie": "Vereniging die de belangen van de beroepsgroep behartigt, navorming organiseert, de praktijk ondersteunt en het beroep mee ontwikkelt.",
+  "familie": null,
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:mondhygienist",
+  "sectie": "pm13-mondhygienist",
+  "hoofdstuk": "PM13",
+  "bron": "H13 · De mondhygiënist",
+  "concepten": [
+   "mondhygienist"
+  ],
+  "term": "Mondhygiënist",
+  "definitie": "Erkend paramedisch en beschermd beroep (professionele bachelor) met preventieve mondzorg en gedelegeerde taken als kern.",
+  "familie": "pm:fam:zorgberoepen-status",
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:toevertrouwde-handeling",
+  "sectie": "pm13-mondhygienist",
+  "hoofdstuk": "PM13",
+  "bron": "H13 · De mondhygiënist",
+  "concepten": [
+   "mondhygienist"
+  ],
+  "term": "Toevertrouwde handeling",
+  "definitie": "Technische handeling die de tandarts aan de mondhygiënist delegeert; de tandarts blijft verantwoordelijk en is in de buurt.",
+  "familie": "pm:fam:mh-handelingen",
+  "lijktOp": [
+   "Handeling op voorschrift"
+  ],
+  "z2": false
+ },
+ {
+  "id": "pm:el:tandtechnicus",
+  "sectie": "pm13-tandartsassistent-tandtechnicus",
+  "hoofdstuk": "PM13",
+  "bron": "H13 · De tandartsassistent en de tandtechnicus",
+  "concepten": [
+   "mondzorgprofessionals"
+  ],
+  "term": "Tandtechnicus",
+  "definitie": "Vervaardigt prothesen, kronen en apparatuur op voorschrift; geen erkend gezondheidszorgberoep, niet beschermd, geen toegang tot de nomenclatuur.",
+  "familie": "pm:fam:zorgberoepen-status",
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:contingentering",
+  "sectie": "pm13-contingentering-quota",
+  "hoofdstuk": "PM13",
+  "bron": "H13 · Contingentering en quota",
+  "concepten": [
+   "zorgaanbod-planning"
+  ],
+  "term": "Contingentering",
+  "definitie": "Vastleggen van een maximum aantal nieuwe zorgverleners (quota) dat toegang krijgt tot het beroep of tot terugbetaling; het toelatingsexamen is het selectie-instrument.",
+  "familie": null,
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:planningscommissie",
+  "sectie": "pm13-hoeveel-tandartsen-hebben-we",
+  "hoofdstuk": "PM13",
+  "bron": "H13 · Hoeveel tandartsen hebben we nodig?",
+  "concepten": [
+   "zorgaanbod-planning"
+  ],
+  "term": "Planningscommissie Medisch Aanbod",
+  "definitie": "Commissie van de FOD Volksgezondheid die de behoefte aan zorgverleners bepaalt en de minister adviseert over quota.",
+  "familie": null,
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:vte",
+  "sectie": "pm13-zijn-er-genoeg-tandartsen",
+  "hoofdstuk": "PM13",
+  "bron": "H13 · Zijn er genoeg tandartsen?",
+  "concepten": [
+   "zorgaanbod-planning"
+  ],
+  "term": "Voltijds equivalent (VTE)",
+  "definitie": "Uitdrukking van de werkelijke arbeidscapaciteit; het aantal tandartsen is niet het aantal VTE.",
+  "familie": null,
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:conventie",
+  "sectie": "pm13-zijn-er-genoeg-tandartsen",
+  "hoofdstuk": "PM13",
+  "bron": "H13 · Zijn er genoeg tandartsen?",
+  "concepten": [
+   "conventionering"
+  ],
+  "term": "Conventie (akkoord)",
+  "definitie": "Akkoord tussen tandartsen en ziekenfondsen over de tarieven; wie niet toetreedt, mag een supplement aanrekenen.",
+  "familie": null,
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:riziv",
+  "sectie": "pm13-riziv-ziekenfondsen",
+  "hoofdstuk": "PM13",
+  "bron": "H13 · Het RIZIV en de ziekenfondsen",
+  "concepten": [
+   "riziv-verzekering"
+  ],
+  "term": "RIZIV",
+  "definitie": "Rijksinstituut voor Ziekte- en Invaliditeitsverzekering: openbare instelling die de middelen voor geneeskundige verzorging beheert en het basispakket (nomenclatuur) vastlegt.",
+  "familie": null,
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:ziekenfonds",
+  "sectie": "pm13-riziv-ziekenfondsen",
+  "hoofdstuk": "PM13",
+  "bron": "H13 · Het RIZIV en de ziekenfondsen",
+  "concepten": [
+   "riziv-verzekering"
+  ],
+  "term": "Ziekenfonds (mutualiteit)",
+  "definitie": "Verplichte tussenschakel tussen het RIZIV en de burger, die de patiënt terugbetaalt en eigen accenten kan leggen.",
+  "familie": null,
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:nomenclatuur",
+  "sectie": "pm13-riziv-ziekenfondsen",
+  "hoofdstuk": "PM13",
+  "bron": "H13 · Het RIZIV en de ziekenfondsen",
+  "concepten": [
+   "riziv-verzekering"
+  ],
+  "term": "Nomenclatuur",
+  "definitie": "Lijst van geneeskundige verstrekkingen die de ziekteverzekering vergoedt: het basispakket.",
+  "familie": null,
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:fee-for-service",
+  "sectie": "pm13-fee-for-service-directe",
+  "hoofdstuk": "PM13",
+  "bron": "H13 · Fee for service, directe betaling en derdebetalersregeling",
+  "concepten": [
+   "riziv-verzekering"
+  ],
+  "term": "Fee for service",
+  "definitie": "Betalingssysteem waarin elke prestatie een prijs heeft, tegenover een vast salaris.",
+  "familie": null,
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:derdebetaler",
+  "sectie": "pm13-fee-for-service-directe",
+  "hoofdstuk": "PM13",
+  "bron": "H13 · Fee for service, directe betaling en derdebetalersregeling",
+  "concepten": [
+   "riziv-verzekering"
+  ],
+  "term": "Derdebetalersregeling",
+  "definitie": "De zorgverlener wordt rechtstreeks door de ziekteverzekering vergoed; de patiënt betaalt alleen het remgeld.",
+  "familie": "pm:fam:directe-derdebetaler",
+  "lijktOp": [
+   "Directe betaling"
+  ],
+  "z2": false
+ },
+ {
+  "id": "pm:el:remgeld",
+  "sectie": "pm13-voorbeeld-nomenclatuurnummer-remgeld",
+  "hoofdstuk": "PM13",
+  "bron": "H13 · Voorbeeld: een nomenclatuurnummer en het remgeld",
+  "concepten": [
+   "riziv-verzekering"
+  ],
+  "term": "Remgeld",
+  "definitie": "Het verschil tussen het honorarium en het terugbetaalde bedrag.",
+  "familie": null,
+  "lijktOp": [
+   "Supplement"
+  ],
+  "z2": false
+ },
+ {
+  "id": "pm:el:supplement",
+  "sectie": "pm13-voorbeeld-nomenclatuurnummer-remgeld",
+  "hoofdstuk": "PM13",
+  "bron": "H13 · Voorbeeld: een nomenclatuurnummer en het remgeld",
+  "concepten": [
+   "conventionering"
+  ],
+  "term": "Supplement",
+  "definitie": "Bedrag dat een niet-geconventioneerde tandarts bovenop het officiële tarief aanrekent; volledig ten laste van de patiënt.",
+  "familie": null,
+  "lijktOp": [
+   "Remgeld"
+  ],
+  "z2": false
+ },
+ {
+  "id": "pm:el:verhoogde-tegemoetkoming",
+  "sectie": "pm13-voorbeeld-nomenclatuurnummer-remgeld",
+  "hoofdstuk": "PM13",
+  "bron": "H13 · Voorbeeld: een nomenclatuurnummer en het remgeld",
+  "concepten": [
+   "riziv-verzekering"
+  ],
+  "term": "Verhoogde tegemoetkoming (voorkeurregeling)",
+  "definitie": "Statuut met hogere terugbetaling, bv. geen remgeld voor een raadpleging.",
+  "familie": null,
+  "lijktOp": [],
+  "z2": false
+ },
+ {
+  "id": "pm:el:aanvullende-verzekering",
+  "sectie": "pm13-bijkomende-verzekeringen",
+  "hoofdstuk": "PM13",
+  "bron": "H13 · Bijkomende verzekeringen",
+  "concepten": [
+   "riziv-verzekering"
+  ],
+  "term": "Aanvullende verzekering",
+  "definitie": "Extra verzekering van het ziekenfonds, bovenop de verplichte, met bv. tussenkomsten voor kroon- en brugwerk of orthodontie.",
+  "familie": null,
+  "lijktOp": [],
+  "z2": false
+ }
+]

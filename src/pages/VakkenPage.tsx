@@ -26,6 +26,7 @@ import { db } from "../lib/db";
 import { useEpiInstellingen } from "../vakken/epidemiologie/opslag";
 import { useSpijsInstellingen } from "../vakken/spijs/opslag";
 import { useThkInstellingen } from "../vakken/ontleedkunde-thk/opslag";
+import { useThkBioInstellingen } from "../vakken/biologie-thk/opslag";
 import { binnenSelectie as ademSelectie, planAdem, useAdemInstellingen } from "../vakken/adem/opslag";
 import { ONCO_SPECS } from "../vakken/oncologie/kaarten";
 import { binnenSelectie as oncoSelectie, planOnco, useOncoInstellingen, leesOudVak } from "../vakken/oncologie/opslag";
@@ -193,6 +194,23 @@ function useSpijs(): Stand {
   }, [klaar, instKlaar, kaarten, inst, data]);
 }
 
+/** Biologie THK: sessie per concept (bt:concept:*); plan en concepten worden lui geladen. */
+function useThkBio(): Stand {
+  const [inst, , instKlaar] = useThkBioInstellingen();
+  const [data, setData] = useState<{ vandaag: number; ids: string[]; gestart: string[] } | null>(null);
+  useEffect(() => {
+    if (!instKlaar) return;
+    void import("../vakken/biologie-thk/laad").then((l) => l.laadPlan(inst)).then((r) =>
+      setData({ vandaag: r.plan.volgorde.length, ids: r.concepten.map((c) => `bt:concept:${c.id}`), gestart: r.kaarten.map((k) => k.id) }));
+  }, [instKlaar, inst]);
+  return useMemo(() => {
+    if (!instKlaar || data === null) return null;
+    const uit = stand(data.vandaag, data.ids, data.gestart, inst.examendatum, inst.startdatum)!;
+    return inst.examendatum ? uit : { ...uit, dagen: null };
+  }, [instKlaar, inst, data]);
+}
+
+
 /** Ontleedkunde THK: FSRS per kaart; de kaarten (databank + generator) worden lui geladen. */
 function useThk(): Stand {
   const { kaarten, klaar } = useKaarten(0, "ontleedkunde-thk");
@@ -222,6 +240,25 @@ function useNefro(): Stand {
   }, [klaar, instKlaar, kaarten, inst]);
 }
 
+/** Preventieve mondzorg plant per concept, zoals biostatistiek; plan en vragen worden lui geladen. */
+function useMondzorg(): Stand {
+  const [data, setData] = useState<{ vandaag: number; gestart: number; totaal: number; examendatum: string } | null>(null);
+  useEffect(() => {
+    // dynamisch: de vragen van dit vak blijven zo uit de hoofdbundel van deze pagina
+    void Promise.all([import("../vakken/mondzorg/laad"), import("../vakken/mondzorg/alle"), import("../vakken/mondzorg/opslag"), import("../vakken/mondzorg/inhoud"), db.kv.get("pmz:instellingen")]).then(async ([l, a, o, i, inst]) => {
+      const instellingen = { ...o.PMZ_STANDAARD, ...((inst?.value as object | undefined) ?? {}) };
+      const [plan, d] = await Promise.all([l.laadPlan(instellingen), l.laadData()]);
+      setData({ vandaag: plan.volgorde.length, gestart: d.kaarten.size, totaal: a.ACTIEVE_CONCEPTEN.length, examendatum: instellingen.examendatum || i.EXAMEN.datum });
+    });
+  }, []);
+  return useMemo(() => {
+    if (!data) return null;
+    const [y, m, d] = data.examendatum.split("-").map(Number);
+    const dagen = Math.max(0, Math.ceil((new Date(y, m - 1, d).getTime() - Date.now()) / 86_400_000));
+    return { vandaag: data.vandaag, gestart: data.gestart, totaal: data.totaal, dagen };
+  }, [data]);
+}
+
 /** Anatomie II heeft alleen flashcards: geen dagelijkse sessie en geen examendatum. */
 function useAnatomie2(): Stand {
   const [ids, setIds] = useState<string[] | null>(null);
@@ -230,19 +267,30 @@ function useAnatomie2(): Stand {
   return ids && klaar ? { vandaag: 0, gestart: ids.filter((id) => boek[id]).length, totaal: ids.length, dagen: null } : null;
 }
 
-/** Tandheelkunde – Biostatistiek: nog geen vragen; de stand is de leesvoortgang (alles uit kv "thkbs:*", de samenvatting lui geladen). */
-function useThkBiostat(): Stand {
-  const [data, setData] = useState<{ gelezen: number; totaal: number; examendatum: string } | null>(null);
+/** Morfologie der tanden: de stand wordt lui geladen (inhoud en kaarten blijven uit de hoofdbundel). */
+function useMorf(): Stand {
+  const [data, setData] = useState<Stand>(null);
   useEffect(() => {
-    void Promise.all([import("../vakken/thk-biostatistiek/inhoud"), import("../vakken/thk-biostatistiek/opslag"), db.kv.get("thkbs:lees"), db.kv.get("thkbs:instellingen")]).then(([inh, o, lees, kv]) => {
-      const status = (lees?.value ?? {}) as Record<string, { gelezen?: number; begrepen?: number } | undefined>;
+    void import("../vakken/morfologie/stand").then((m) => m.laadStand()).then(setData);
+  }, []);
+  return data;
+}
+
+/** Tandheelkunde – Biostatistiek: FSRS per concept (tbs:concept:*); plan en kaarten worden lui geladen (kv "thkbs:*"). */
+function useThkBiostat(): Stand {
+  const { kaarten, klaar } = useKaarten(0, "thk-biostatistiek");
+  const [data, setData] = useState<{ vandaag: number; ids: string[]; examendatum: string; startdatum: string } | null>(null);
+  useEffect(() => {
+    void Promise.all([import("../vakken/thk-biostatistiek/laad"), import("../vakken/thk-biostatistiek/bank"), import("../vakken/thk-biostatistiek/opslag"), db.kv.get("thkbs:instellingen")]).then(([l, k, o, kv]) => {
       const inst = { ...o.THKBS_STANDAARD, ...(kv?.value as object | undefined) };
-      setData({ gelezen: inh.LEES_SECTIES.filter((s) => status[s.id]?.gelezen || status[s.id]?.begrepen).length, totaal: inh.LEES_SECTIES.length, examendatum: inst.examendatum });
+      void l.laadPlan(inst).then((p) => setData({ vandaag: p.volgorde.length, ids: k.K.concepten.filter((s) => !inst.blokken || inst.blokken.includes(s.blok)).map((s) => s.id), examendatum: inst.examendatum, startdatum: inst.startdatum }));
     });
   }, []);
-  if (!data) return null;
-  const dagen = /^\d{4}-\d{2}-\d{2}$/.test(data.examendatum) ? Math.max(0, Math.ceil((new Date(data.examendatum).getTime() - Date.now()) / 86_400_000)) : null;
-  return { vandaag: 0, gestart: data.gelezen, totaal: data.totaal, dagen, eenheid: "secties gelezen", zonderSessie: true };
+  return useMemo(() => {
+    if (!klaar || data === null) return null;
+    const uit = stand(data.vandaag, data.ids, kaarten.map((k) => k.id), data.examendatum, data.startdatum)!;
+    return data.examendatum ? uit : { ...uit, dagen: null };
+  }, [klaar, kaarten, data]);
 }
 
 /** Chemie (tandheelkunde): FSRS per kaart; kaarten, plan en instellingen worden lui geladen. */
@@ -261,7 +309,7 @@ function useChem(): Stand {
 }
 
 /** Een nieuw vak moet hier zijn stand aanleveren; TypeScript dwingt dat af. */
-const STAND: Record<Vak, () => Stand> = { anatomie: useAnatomie, anatomie2: useAnatomie2, biochemie: useBio, celbiologie: useCel, histologie: useHisto, psychologie: usePsy, nefro: useNefro, adem: useAdem, biostatistiek: useBiostat, oncologie: useOnco, epidemiologie: useEpi, zorgtraject: useZorg, spijs: useSpijs, "thk-biostatistiek": useThkBiostat, "ontleedkunde-thk": useThk, chemie: useChem };
+const STAND: Record<Vak, () => Stand> = { anatomie: useAnatomie, anatomie2: useAnatomie2, biochemie: useBio, celbiologie: useCel, histologie: useHisto, psychologie: usePsy, nefro: useNefro, adem: useAdem, biostatistiek: useBiostat, oncologie: useOnco, epidemiologie: useEpi, zorgtraject: useZorg, spijs: useSpijs, "thk-biostatistiek": useThkBiostat, "ontleedkunde-thk": useThk, "biologie-thk": useThkBio, morfologie: useMorf, mondzorg: useMondzorg, chemie: useChem };
 
 function VakKaart({ vak }: { vak: VakInfo }) {
   const useStand = STAND[vak.id];
