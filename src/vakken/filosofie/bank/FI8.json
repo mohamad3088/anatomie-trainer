@@ -477,19 +477,19 @@
       "id": "fi8-st01",
       "tekst": "Zwangerschap is een voorbeeld van medicalisering zonder pathologisering.",
       "juist": true,
-      "reden": "Juist: zwangerschap wordt niet als ziekte beschouwd, maar wordt intensief medisch opgevolgd (gynaecoloog, NIPT, echografie, bevalling in het ziekenhuis).",
+      "reden": "Juist, omdat zwangerschap geen ziekte is, maar wel intensief medisch opgevolgd wordt (gynaecoloog, NIPT, echografie, bevalling in het ziekenhuis).",
       "redenAfleiders": [
         {
-          "tekst": "Omdat zwangerschap een ziekte is die behandeld wordt.",
-          "waarom": "zwangerschap is net geen ziekte."
+          "tekst": "Omdat zwangerschap een ziekte is die de gynaecoloog met medische technologie zoals echografie en de NIPT behandelt.",
+          "waarom": "zwangerschap wordt net niet als ziekte erkend: er is geen pathologisering."
         },
         {
-          "tekst": "Omdat pathologisering zonder medicalisering vaak voorkomt.",
-          "waarom": "dat komt net nauwelijks voor."
+          "tekst": "Omdat zwangerschap wel als ziekte erkend wordt, maar zonder medisch ingrijpen verloopt, zoals bij pathologisering vaak gebeurt.",
+          "waarom": "dat zou pathologisering zonder medicalisering zijn, wat nauwelijks voorkomt; zwangerschap wordt net intensief opgevolgd."
         },
         {
-          "tekst": "Omdat zwangerschap volgens een actuariële definitie een ziekte is.",
-          "waarom": "dat zegt de les niet."
+          "tekst": "Omdat zwangerschap volgens een actuariële definitie een ziekte is, wegens het verhoogde risico tijdens de bevalling.",
+          "waarom": "dat zegt de les niet; zwangerschap is geen ziekte."
         }
       ],
       "concepten": [
@@ -516,8 +516,8 @@
           "waarom": "het komt net nauwelijks voor."
         },
         {
-          "tekst": "vooral bij zwangerschap",
-          "waarom": "zwangerschap is het omgekeerde: medicalisering zonder pathologisering."
+          "tekst": "regelmatig",
+          "waarom": "het komt net nauwelijks voor: ook bij ongeneeslijke ziekten is er medisch ingrijpen."
         }
       ],
       "reden": "Fout: het is theoretisch mogelijk maar komt nauwelijks voor, want ook bij ongeneeslijke ziekten grijpt men in (preventie, de toestand draaglijker maken). Medicalisering zonder pathologisering komt wel vaak voor.",
@@ -526,7 +526,7 @@
         "medicaliseren"
       ],
       "bron": "H8 › Twee aspecten, twee activiteiten",
-      "uitleg": "",
+      "uitleg": "Pathologisering zonder medicalisering is theoretisch mogelijk, maar komt nauwelijks voor in de praktijk.",
       "teControleren": false
     },
     {
@@ -556,26 +556,26 @@
         "illich"
       ],
       "bron": "H8 › Een negatieve definitie, en Illichs kritiek",
-      "uitleg": "",
+      "uitleg": "Sociale iatrogenese is het afnemen van de autonomie en de zelfzorg; klinische iatrogenese is schade binnen de klinische praktijk.",
       "teControleren": false
     },
     {
       "id": "fi8-st04",
       "tekst": "De ziekenhuisbacterie is een voorbeeld van klinische iatrogenese.",
       "juist": true,
-      "reden": "Juist: het is schade die ontstaat binnen de klinische praktijk zelf: je komt binnen voor een appendicitis en gaat naar huis met een zwaardere infectie.",
+      "reden": "Juist, omdat het schade is binnen de klinische praktijk zelf: je komt binnen voor een appendicitis en gaat naar huis met een zwaardere infectie.",
       "redenAfleiders": [
         {
-          "tekst": "Omdat ze de autonomie en zelfzorg vermindert.",
-          "waarom": "dat is sociale iatrogenese."
+          "tekst": "Omdat ze de autonomie en de zelfzorg van patiënten vermindert, zodat ze minder goed zelf met tegenslag omgaan.",
+          "waarom": "het afnemen van autonomie en zelfzorg is sociale iatrogenese."
         },
         {
-          "tekst": "Omdat ze een voorbeeld is van disease mongering.",
-          "waarom": "disease mongering gaat over het uitbreiden van ziektelabels."
+          "tekst": "Omdat ze een voorbeeld is van disease mongering: een toestand die in het ziekenhuis onterecht een ziektelabel krijgt.",
+          "waarom": "disease mongering gaat over het uitbreiden van ziektelabels; een ziekenhuisinfectie is echte schade door ingrijpen."
         },
         {
-          "tekst": "Omdat het een bijwerking van psychofarmaca is.",
-          "waarom": "dat is een ander voorbeeld van klinische iatrogenese."
+          "tekst": "Omdat ze schade toebrengt aan de samenleving als geheel, en niet aan de individuele patiënt die het ziekenhuis bezoekt.",
+          "waarom": "schade aan de samenleving is sociale iatrogenese; de ziekenhuisbacterie treft de patiënt in de kliniek zelf."
         }
       ],
       "concepten": [
@@ -583,7 +583,7 @@
         "klinische-iatrogenese"
       ],
       "bron": "H8 › Een negatieve definitie, en Illichs kritiek",
-      "uitleg": "",
+      "uitleg": "Klinische iatrogenese: de ziekenhuisbacterie en bijwerkingen van psychofarmaca.",
       "teControleren": false
     },
     {
@@ -612,26 +612,26 @@
         "iatrogenese"
       ],
       "bron": "H8 › Een negatieve definitie, en Illichs kritiek",
-      "uitleg": "",
+      "uitleg": "Medical Nemesis (1976) is van Ivan Illich, filosoof, priester en theoloog.",
       "teControleren": false
     },
     {
       "id": "fi8-st06",
       "tekst": "Volgens Wakefield is de depressie-epidemie een illusie.",
       "juist": true,
-      "reden": "Juist: het label depressie wordt veel vaker gegeven dan zijn eigen definitie (schadelijke disfunctie) rechtvaardigt; vreemd, want de geestelijke gezondheidszorg is verbeterd en er zijn meer psychofarmaca dan ooit.",
+      "reden": "Juist, omdat het label veel vaker gegeven wordt dan zijn definitie (schadelijke disfunctie) rechtvaardigt, terwijl zorg en psychofarmaca verbeterd zijn.",
       "redenAfleiders": [
         {
-          "tekst": "Omdat depressie geen schade veroorzaakt.",
-          "waarom": "depressie veroorzaakt wel schade."
+          "tekst": "Omdat depressie voor de patiënt geen schade veroorzaakt en dus volgens zijn harmful dysfunction analysis nooit een ziekte kan zijn.",
+          "waarom": "depressie veroorzaakt wel schade; klinische depressie is voor hem een schadelijke disfunctie."
         },
         {
-          "tekst": "Omdat het begrip ziekte overbodig is.",
-          "waarom": "dat is het eliminativisme, niet Wakefield."
+          "tekst": "Omdat het begrip ziekte overbodig is en het stijgende aantal diagnoses dus niets zegt over werkelijke psychische problemen.",
+          "waarom": "dat het begrip overbodig is, zegt het eliminativisme, niet Wakefield."
         },
         {
-          "tekst": "Omdat depressie een levensprobleem is en nooit een ziekte.",
-          "waarom": "Wakefield erkent klinische depressie als schadelijke disfunctie."
+          "tekst": "Omdat depressie een levensprobleem is en nooit een ziekte, ook niet wanneer verdriet en angst duidelijk buiten proportie zijn.",
+          "waarom": "Wakefield erkent klinische depressie (buiten proportie) als schadelijke disfunctie."
         }
       ],
       "concepten": [
@@ -639,7 +639,7 @@
         "disease-mongering"
       ],
       "bron": "H8 › Terecht? Disease mongering",
-      "uitleg": "",
+      "uitleg": "Wakefield noemt de depressie-epidemie een illusie: het label wordt vaker gegeven dan zijn definitie rechtvaardigt.",
       "teControleren": false
     },
     {
@@ -668,26 +668,26 @@
         "disease-mongering"
       ],
       "bron": "H8 › Een negatieve definitie, en Illichs kritiek",
-      "uitleg": "",
+      "uitleg": "Iatrogenese is wat door medisch ingrijpen veroorzaakt wordt; disease mongering is ziektezaaien.",
       "teControleren": false
     },
     {
       "id": "fi8-st08",
       "tekst": "Volgens critici maakt een verhoogd risico op botbreuken osteoporose nog geen ziekte.",
       "juist": true,
-      "reden": "Juist: een verhoogd risico maakt iets nog geen ziekte; mannen sterven gemiddeld vroeger dan vrouwen, maar niemand noemt man-zijn een ziekte.",
+      "reden": "Juist, omdat een verhoogd risico iets nog geen ziekte maakt: mannen sterven gemiddeld vroeger dan vrouwen, maar niemand noemt man-zijn een ziekte.",
       "redenAfleiders": [
         {
-          "tekst": "Omdat osteoporose niet bestaat.",
+          "tekst": "Omdat osteoporose niet bestaat: het bot wordt bij ouderen niet poreus, dat is een verzinsel van de farmaceutische industrie.",
           "waarom": "het bot wordt wel poreus; de vraag is of dat een ziekte is."
         },
         {
-          "tekst": "Omdat de WHO osteoporose geen ziekte noemt.",
-          "waarom": "de WHO noemt het net wel een ziekte."
+          "tekst": "Omdat de WHO osteoporose uitdrukkelijk geen ziekte noemt, in tegenstelling tot de farmaceutische industrie die er middelen tegen verkoopt.",
+          "waarom": "de WHO noemt osteoporose net wel een ziekte."
         },
         {
-          "tekst": "Omdat er geen medicatie bestaat.",
-          "waarom": "er bestaat medicatie, al is er twijfel over."
+          "tekst": "Omdat er tegen osteoporose geen enkele medicatie bestaat en een ziekte volgens de critici altijd behandelbaar moet zijn.",
+          "waarom": "er bestaat wel medicatie, al is er twijfel over."
         }
       ],
       "concepten": [
@@ -695,7 +695,7 @@
         "actuarieel"
       ],
       "bron": "H8 › Terecht? Disease mongering",
-      "uitleg": "",
+      "uitleg": "Critici van het ziektelabel voor osteoporose: een verhoogd risico maakt iets nog geen ziekte.",
       "teControleren": false
     },
     {
@@ -724,26 +724,26 @@
         "actuarieel"
       ],
       "bron": "H8 › Waarom pathologiseren we?",
-      "uitleg": "",
+      "uitleg": "Een actuariële definitie kijkt naar het risico dat er later iets misgaat; een naturalistische naar wat er nu mis is.",
       "teControleren": false
     },
     {
       "id": "fi8-st10",
       "tekst": "Een actuariële definitie van ziekte kan meer toestanden als ziekte erkennen dan een naturalistische.",
       "juist": true,
-      "reden": "Juist: ze kijkt naar het risico dat er later iets misgaat, niet naar wat er nu mis is in het lichaam; veel meer toestanden houden een risico in.",
+      "reden": "Juist, omdat ze naar het risico kijkt dat er later iets misgaat, niet naar wat er nu mis is in het lichaam; veel meer toestanden houden een risico in.",
       "redenAfleiders": [
         {
-          "tekst": "Omdat ze enkel naar biologische afwijkingen kijkt.",
-          "waarom": "dat doet een naturalistische definitie."
+          "tekst": "Omdat ze enkel kijkt of er nu iets mis is in het lichaam, en er veel meer biologische afwijkingen zijn dan erkende ziekten.",
+          "waarom": "kijken of er nu iets mis is, doet de naturalistische definitie."
         },
         {
-          "tekst": "Omdat het verzekeringswezen alle toestanden terugbetaalt.",
-          "waarom": "dat is niet de reden."
+          "tekst": "Omdat het verzekeringswezen, waar de term actuarieel vandaan komt, elke toestand terugbetaalt die een patiënt als ziekte aangeeft.",
+          "waarom": "de term komt uit het verzekeringswezen omdat dat risico's inschat, niet omdat alles terugbetaald wordt."
         },
         {
-          "tekst": "Omdat ze de schade-voorwaarde schrapt.",
-          "waarom": "het verschil gaat over nu tegenover later risico."
+          "tekst": "Omdat ze de schade-voorwaarde schrapt en dus ook toestanden als ziekte erkent die voor niemand pijn of leed opleveren.",
+          "waarom": "het verschil gaat over nu tegenover later (risico), niet over schade."
         }
       ],
       "concepten": [
@@ -752,7 +752,7 @@
         "pathologiseren"
       ],
       "bron": "H8 › Waarom pathologiseren we?",
-      "uitleg": "",
+      "uitleg": "Wie ziekte actuarieel definieert, kan veel meer toestanden als ziekte erkennen.",
       "teControleren": false
     },
     {
@@ -789,19 +789,19 @@
       "id": "fi8-st12",
       "tekst": "Geen lening kunnen krijgen na kanker is een voorbeeld van discriminatie.",
       "juist": true,
-      "reden": "Juist: discriminatie is benadeling in gedrag of praktijk; hier via de schuldsaldoverzekering.",
+      "reden": "Juist, omdat discriminatie een benadeling in gedrag of praktijk is; hier gebeurt dat via de schuldsaldoverzekering na kanker.",
       "redenAfleiders": [
         {
-          "tekst": "Omdat het een negatieve generaliserende overtuiging is.",
-          "waarom": "dat zijn stereotypes."
+          "tekst": "Omdat het een negatieve generaliserende overtuiging is, zoals het beeld dat kankerpatiënten onbetrouwbare klanten zijn.",
+          "waarom": "negatieve generaliserende overtuigingen zijn stereotypes."
         },
         {
-          "tekst": "Omdat het een hevige negatieve emotie is.",
-          "waarom": "dat zijn vooroordelen."
+          "tekst": "Omdat het een hevige negatieve emotie zoals afkeer of angst is, die de bankier zich eigen maakt tegenover zieken.",
+          "waarom": "stereotypes gekoppeld aan hevige negatieve emoties zijn vooroordelen."
         },
         {
-          "tekst": "Omdat het een vorm van iatrogenese is.",
-          "waarom": "het is geen schade door medisch ingrijpen."
+          "tekst": "Omdat het sociale iatrogenese is: schade die door het medische ingrijpen bij kanker zelf veroorzaakt wordt.",
+          "waarom": "het is geen schade door medisch ingrijpen, maar benadeling in de praktijk."
         }
       ],
       "concepten": [
@@ -809,7 +809,7 @@
         "stigmatisering"
       ],
       "bron": "H8 › Nadelen",
-      "uitleg": "",
+      "uitleg": "Discriminatie is benadeling in gedrag of praktijk, bv. geen lening kunnen krijgen.",
       "teControleren": false
     },
     {
@@ -828,8 +828,8 @@
           "waarom": "de les noemt pijn en ongemak niet-morele nadelen."
         },
         {
-          "tekst": "de belangrijkste morele",
-          "waarom": "het belangrijkste morele nadeel is stigmatisering."
+          "tekst": "sociale",
+          "waarom": "pijn en ongemak zijn niet-morele nadelen; het sociale en morele nadeel is stigmatisering."
         }
       ],
       "reden": "Fout: pijn en ongemak zijn niet-morele nadelen; het belangrijkste morele nadeel is stigmatisering.",
@@ -837,33 +837,33 @@
         "stigmatisering"
       ],
       "bron": "H8 › Nadelen",
-      "uitleg": "",
+      "uitleg": "Pijn en ongemak zijn niet-morele nadelen; het belangrijkste morele nadeel is stigmatisering.",
       "teControleren": false
     },
     {
       "id": "fi8-st14",
       "tekst": "Het belangrijkste morele voordeel van pathologisering betreft de verantwoordelijkheid.",
       "juist": true,
-      "reden": "Juist: wie ziek is, kan er (denken we) niets aan doen en wordt van verantwoordelijkheid en schuld ontslagen, bv. depressie als hersenziekte en niet als wilszwakte.",
+      "reden": "Juist, omdat wie ziek is er (denken we) niets aan kan doen en dus van verantwoordelijkheid en schuld ontslagen wordt, bv. depressie als hersenziekte.",
       "redenAfleiders": [
         {
-          "tekst": "Omdat zieken een terugbetaling krijgen.",
-          "waarom": "terugbetaling is een niet-moreel voordeel."
+          "tekst": "Omdat zieken een terugbetaling of uitkering krijgen, wat volgens de les het grootste morele voordeel van een diagnose is.",
+          "waarom": "terugbetaling en uitkering zijn niet-morele voordelen."
         },
         {
-          "tekst": "Omdat zieken nooit verantwoordelijk zijn.",
-          "waarom": "dat is te eenvoudig: denk aan de roker of de herniapatiënt."
+          "tekst": "Omdat zieken nooit verantwoordelijk zijn voor hun toestand, ook niet de roker of de herniapatiënt die nooit naar de kinesist gaat.",
+          "waarom": "dat is te eenvoudig: de roker is minstens ten dele verantwoordelijk."
         },
         {
-          "tekst": "Omdat pathologisering stigmatisering altijd vermindert.",
-          "waarom": "stigmatisering is net het belangrijkste morele nadeel."
+          "tekst": "Omdat pathologisering stigmatisering altijd vermindert, zodat zieken minder als aanstellers, gekken of zwakkelingen gezien worden.",
+          "waarom": "stigmatisering is net het belangrijkste morele nadeel van pathologisering."
         }
       ],
       "concepten": [
         "pathologiseren"
       ],
       "bron": "H8 › Voordelen",
-      "uitleg": "",
+      "uitleg": "Het belangrijkste morele voordeel van pathologisering betreft de verantwoordelijkheid.",
       "teControleren": false
     },
     {
@@ -882,8 +882,8 @@
           "waarom": "de roker is minstens ten dele verantwoordelijk."
         },
         {
-          "tekst": "evenmin als bij een genetische aandoening",
-          "waarom": "bij een genetische aandoening ben je niet verantwoordelijk, bij roken wel deels."
+          "tekst": "nauwelijks",
+          "waarom": "de les zegt dat een roker minstens ten dele verantwoordelijk is."
         }
       ],
       "reden": "Fout: een roker is minstens ten dele verantwoordelijk voor zijn longkanker (wat niet betekent dat we zijn behandeling weigeren).",
@@ -891,33 +891,33 @@
         "pathologiseren"
       ],
       "bron": "H8 › Voordelen",
-      "uitleg": "",
+      "uitleg": "Een roker is minstens ten dele verantwoordelijk voor zijn longkanker (wat niet betekent dat we zijn behandeling weigeren).",
       "teControleren": false
     },
     {
       "id": "fi8-st16",
       "tekst": "Keuzevrijheid is volgens de les een grijs begrip.",
       "juist": true,
-      "reden": "Juist: van twee vrienden die samen roken, kan de ene veel verslavingsgevoeliger zijn dan de andere, een karaktertrek waarvoor hij niet koos.",
+      "reden": "Juist, omdat van twee vrienden die samen roken de ene veel verslavingsgevoeliger kan zijn, een karaktertrek waarvoor hij niet koos.",
       "redenAfleiders": [
         {
-          "tekst": "Omdat niemand ooit vrij kiest.",
-          "waarom": "dat zegt de les niet; het misbruikte kind is niet verantwoordelijk, de dader wel."
+          "tekst": "Omdat niemand ooit vrij kiest, zodat ook de dader van kindermisbruik niet verantwoordelijk is voor zijn daden.",
+          "waarom": "dat zegt de les niet: het misbruikte kind is niet verantwoordelijk, de dader wel."
         },
         {
-          "tekst": "Omdat verantwoordelijkheid niets met keuze te maken heeft.",
-          "waarom": "verantwoordelijkheid veronderstelt net keuze."
+          "tekst": "Omdat verantwoordelijkheid niets met keuze te maken heeft en enkel afhangt van de oorzaken van een ziekte, zoals roken.",
+          "waarom": "verantwoordelijkheid veronderstelt net dat je had kunnen kiezen."
         },
         {
-          "tekst": "Omdat ziekte altijd ontslaat van verantwoordelijkheid.",
-          "waarom": "dat is te eenvoudig."
+          "tekst": "Omdat een ziekte altijd ontslaat van verantwoordelijkheid, zodat de vraag naar keuzevrijheid bij zieken overbodig is.",
+          "waarom": "dat is te eenvoudig: denk aan de roker of de herniapatiënt."
         }
       ],
       "concepten": [
         "pathologiseren"
       ],
       "bron": "H8 › Voordelen",
-      "uitleg": "",
+      "uitleg": "Keuzevrijheid is een grijs begrip: niet iedereen is even verslavingsgevoelig.",
       "teControleren": false
     },
     {
@@ -945,33 +945,33 @@
         "pathologiseren"
       ],
       "bron": "H8 › 3. Pathologisering van zwaarlijvigheid",
-      "uitleg": "",
+      "uitleg": "In de ICD-11 heet overgewicht een condition, obesitas een disease.",
       "teControleren": false
     },
     {
       "id": "fi8-st18",
       "tekst": "De WHO spreekt zichzelf deels tegen over zwaarlijvigheid.",
       "juist": true,
-      "reden": "Juist: in haar fact-sheets is zwaarlijvigheid een risicofactor voor andere ziekten, terwijl de ICD-11 obesitas een ziekte noemt.",
+      "reden": "Juist, omdat zwaarlijvigheid in haar fact-sheets een risicofactor voor andere ziekten is, terwijl de ICD-11 obesitas een ziekte noemt.",
       "redenAfleiders": [
         {
-          "tekst": "Omdat de WHO zwaarlijvigheid nergens als probleem ziet.",
-          "waarom": "ze noemt het een van de grote medische uitdagingen."
+          "tekst": "Omdat de WHO zwaarlijvigheid nergens als probleem ziet, terwijl Fat Studies het een grote medische uitdaging noemt.",
+          "waarom": "de WHO noemt zwaarlijvigheid net een van de grote medische uitdagingen."
         },
         {
-          "tekst": "Omdat de BMI een controversieel meetinstrument is.",
-          "waarom": "dat is een medische bedenking, niet de tegenspraak."
+          "tekst": "Omdat de WHO de BMI gebruikt, die geen rekening houdt met vetpercentage, plaats van het vet, geslacht en spiermassa.",
+          "waarom": "dat is een medische bedenking, niet de tegenspraak van de WHO."
         },
         {
-          "tekst": "Omdat de WHO overgewicht een disease noemt.",
-          "waarom": "overgewicht heet een condition."
+          "tekst": "Omdat de ICD-11 overgewicht een disease noemt en obesitas maar een condition, wat de omgekeerde volgorde is.",
+          "waarom": "het is net andersom: overgewicht heet een condition, obesitas een disease."
         }
       ],
       "concepten": [
         "pathologiseren"
       ],
       "bron": "H8 › 3. Pathologisering van zwaarlijvigheid",
-      "uitleg": "",
+      "uitleg": "In haar fact-sheets is zwaarlijvigheid een risicofactor, in de ICD-11 is obesitas een ziekte.",
       "teControleren": false
     },
     {
@@ -1000,26 +1000,26 @@
         "fat-activism"
       ],
       "bron": "H8 › Verzet",
-      "uitleg": "",
+      "uitleg": "Fat Studies is een wetenschappelijke discipline; Fat Activism een sociale beweging tegen stigmatisering.",
       "teControleren": false
     },
     {
       "id": "fi8-st20",
       "tekst": "Volgens de definitie van Wakefield is zwaarlijvigheid meestal geen ziekte.",
       "juist": true,
-      "reden": "Juist: schade is er wel, maar meestal geen disfunctie: de WHO verklaart zwaarlijvigheid door een sedentaire levensstijl, een maatschappelijk en geen biologisch probleem.",
+      "reden": "Juist, omdat er wel schade is maar meestal geen disfunctie: de WHO verklaart zwaarlijvigheid door een sedentaire levensstijl, een maatschappelijk probleem.",
       "redenAfleiders": [
         {
-          "tekst": "Omdat zwaarlijvigheid geen schade veroorzaakt.",
-          "waarom": "de schade is reëel."
+          "tekst": "Omdat zwaarlijvigheid geen schade veroorzaakt: de gezondheidsrisico's en de maatschappelijke hinder zijn volgens de WHO sterk overdreven.",
+          "waarom": "de schade is reëel; het ontbreekt meestal aan een disfunctie."
         },
         {
-          "tekst": "Omdat de BMI niets meet.",
+          "tekst": "Omdat de BMI een controversieel meetinstrument is en dus niets zegt over wie echt zwaarlijvig is en bij wie er schade is.",
           "waarom": "dat is een medische bedenking, niet de analyse via Wakefield."
         },
         {
-          "tekst": "Omdat zwaarlijvigheid nooit iatrogeen kan zijn.",
-          "waarom": "soms is er wel een iatrogene disfunctie."
+          "tekst": "Omdat zwaarlijvigheid nooit iatrogeen kan zijn, zodat een natuurlijke disfunctie bij zwaarlijvigen altijd uitgesloten is.",
+          "waarom": "soms is er wel een (iatrogene) disfunctie, bv. door psychofarmaca."
         }
       ],
       "concepten": [
@@ -1027,7 +1027,7 @@
         "harmful-dysfunction-analysis"
       ],
       "bron": "H8 › Argumenten tegen de pathologisering",
-      "uitleg": "",
+      "uitleg": "Volgens Wakefield: schade ja, disfunctie meestal niet, want zwaarlijvigheid is vooral een maatschappelijk probleem.",
       "teControleren": false
     },
     {
@@ -1056,33 +1056,33 @@
         "naturalisme"
       ],
       "bron": "H8 › Argumenten tegen de pathologisering",
-      "uitleg": "",
+      "uitleg": "Volgens het normativisme is zwaarlijvigheid wel duidelijk een ziekte, want daar volstaat de schade-voorwaarde.",
       "teControleren": false
     },
     {
       "id": "fi8-st22",
       "tekst": "De BMI houdt geen rekening met spiermassa.",
       "juist": true,
-      "reden": "Juist: de BMI is makkelijk te berekenen maar controversieel: hij negeert vetpercentage, de plaats van het vet, het geslacht en spiermassa.",
+      "reden": "Juist, omdat de BMI makkelijk te berekenen maar controversieel is: hij negeert vetpercentage, de plaats van het vet, het geslacht en spiermassa.",
       "redenAfleiders": [
         {
-          "tekst": "Omdat de BMI enkel bij ouderen gebruikt wordt.",
-          "waarom": "dat is niet zo."
+          "tekst": "Omdat de BMI enkel bij ouderen gebruikt wordt, bij wie licht overgewicht (BMI 25 tot 30) zelfs tegen infecties zou beschermen.",
+          "waarom": "de BMI wordt niet enkel bij ouderen gebruikt; die studies gaan over overgewicht als risicofactor."
         },
         {
-          "tekst": "Omdat de BMI de lengte negeert.",
-          "waarom": "de BMI deelt net door de lengte in het kwadraat."
+          "tekst": "Omdat de BMI de lengte negeert en enkel het gewicht in kilogram vergelijkt met een vaste grens van 25 (overgewicht) of 30 (obesitas).",
+          "waarom": "de BMI deelt het gewicht net door de lengte in het kwadraat."
         },
         {
-          "tekst": "Omdat de BMI door Fat Studies uitgevonden werd.",
-          "waarom": "dat staat niet in de les."
+          "tekst": "Omdat de BMI door Fat Studies ontwikkeld werd om te tonen dat zwaarlijvigheid geen ziekte hoeft te zijn, maar een levensstijl.",
+          "waarom": "dat staat niet in de les; Fat Studies bekritiseert net de pathologisering."
         }
       ],
       "concepten": [
         "pathologiseren"
       ],
       "bron": "H8 › Argumenten tegen de pathologisering",
-      "uitleg": "",
+      "uitleg": "De BMI negeert vetpercentage, waar het vet zit, het geslacht en spiermassa.",
       "teControleren": false
     },
     {
@@ -1110,26 +1110,26 @@
         "genealogie"
       ],
       "bron": "H8 › Waarom dan toch een ziekte?",
-      "uitleg": "",
+      "uitleg": "Een genealogie verklaart een opvatting door niet-rationele overwegingen, zonder dat dat een rechtvaardiging is.",
       "teControleren": false
     },
     {
       "id": "fi8-st24",
       "tekst": "Volgens Fat Studies zijn de redenen om zwaarlijvigheid te pathologiseren vooral buitenwetenschappelijk.",
       "juist": true,
-      "reden": "Juist: de genealogie toont zelfbehoud, paniekzaaierij, opportunisme en winstbejag bij artsen, patiënten en farmabedrijven, en een discrepantie tussen hun overtuigingen en het bewijsmateriaal.",
+      "reden": "Juist, omdat de genealogie zelfbehoud, paniekzaaierij, opportunisme en winstbejag toont, en een discrepantie tussen overtuigingen en bewijsmateriaal.",
       "redenAfleiders": [
         {
-          "tekst": "Omdat zwaarlijvigheid geen gezondheidsrisico's heeft.",
+          "tekst": "Omdat zwaarlijvigheid volgens Fat Studies geen enkel gezondheidsrisico heeft en het ziektelabel dus geen medische basis heeft.",
           "waarom": "de schade is reëel; het gaat om de redenen voor het ziektelabel."
         },
         {
-          "tekst": "Omdat Fat Studies een sociale beweging is.",
-          "waarom": "Fat Studies is een wetenschappelijke discipline."
+          "tekst": "Omdat Fat Studies een sociale beweging tegen stigmatisering is, die zelf geen wetenschappelijke argumenten aanvoert.",
+          "waarom": "Fat Studies is een wetenschappelijke discipline; Fat Activism is de sociale beweging."
         },
         {
-          "tekst": "Omdat alle patiënten er voordeel bij hebben.",
-          "waarom": "er is net geen consensus of het een voor- of nadeel is."
+          "tekst": "Omdat alle zwaarlijvige patiënten er voordeel bij hebben, en artsen en farmabedrijven daar alleen maar op inspelen met nieuwe middelen.",
+          "waarom": "er is net geen consensus of pathologisering voor patiënten een voor- of nadeel is."
         }
       ],
       "concepten": [
@@ -1137,7 +1137,7 @@
         "genealogie"
       ],
       "bron": "H8 › De ontstaansgeschiedenis",
-      "uitleg": "",
+      "uitleg": "Besluit van Fat Studies: de redenen om zwaarlijvigheid te pathologiseren zijn vooral buitenwetenschappelijk.",
       "teControleren": false
     },
     {
@@ -1166,26 +1166,26 @@
         "medicaliseren"
       ],
       "bron": "H8 › Overdreven? Epilepsie",
-      "uitleg": "",
+      "uitleg": "Dankzij medicalisering kregen epileptici een betere behandeling en is er minder stigmatisering.",
       "teControleren": false
     },
     {
       "id": "fi8-st26",
       "tekst": "Een consistent patroon van symptomen volstaat niet om misofonie als ziekte te erkennen.",
       "juist": true,
-      "reden": "Juist: het maakt misofonie een natuurlijke groep, maar dat alleen volstaat niet; psychiaters wijzen daarom ook op een andere verwerking van prikkels in de hersenen (biologische afwijking).",
+      "reden": "Juist, omdat dat patroon misofonie enkel een natuurlijke groep maakt; psychiaters wijzen daarom ook op een andere prikkelverwerking in de hersenen.",
       "redenAfleiders": [
         {
-          "tekst": "Omdat misofonie al in de DSM staat.",
-          "waarom": "ze staat er (nog) niet in."
+          "tekst": "Omdat misofonie al in de DSM staat en een consistent patroon van symptomen daarom niet meer aangetoond hoeft te worden.",
+          "waarom": "misofonie staat (nog) niet in de DSM."
         },
         {
-          "tekst": "Omdat misofonie geen symptomen heeft.",
+          "tekst": "Omdat misofonie geen consistente symptomen heeft: mensen reageren telkens anders op alledaagse geluiden zoals smakken of vingerklikken.",
           "waarom": "er is net een consistent patroon van symptomen."
         },
         {
-          "tekst": "Omdat alleen een actuariële definitie telt.",
-          "waarom": "dat zegt de les niet."
+          "tekst": "Omdat alleen een actuariële definitie telt, die kijkt naar het risico dat er later bij de patiënt met misofonie iets misgaat.",
+          "waarom": "dat zegt de les niet; het tweede argument is een biologische afwijking."
         }
       ],
       "concepten": [
@@ -1193,7 +1193,7 @@
         "pathologiseren"
       ],
       "bron": "H8 › Waarom pathologiseren we?",
-      "uitleg": "",
+      "uitleg": "Een consistent patroon van symptomen maakt misofonie een natuurlijke groep, maar dat alleen volstaat niet.",
       "teControleren": false
     },
     {
@@ -1229,26 +1229,26 @@
       "id": "fi8-st28",
       "tekst": "Medicalisering kan ook positieve gevolgen hebben.",
       "juist": true,
-      "reden": "Juist: epileptici werden vroeger gestraft of geïsoleerd; dankzij medicalisering kregen ze een betere behandeling en minder stigmatisering. Daarom gebruikt het handboek een neutralere definitie.",
+      "reden": "Juist, omdat epileptici vroeger gestraft of geïsoleerd werden en dankzij medicalisering een betere behandeling en minder stigmatisering kregen.",
       "redenAfleiders": [
         {
-          "tekst": "Omdat Illich de geneeskunde een gezonde bezigheid noemt.",
-          "waarom": "Illich noemt ze net een ziekmakende bezigheid."
+          "tekst": "Omdat Illich in Medical Nemesis de gezondheidszorg een gezonde bezigheid noemt die de zelfzorg van mensen versterkt.",
+          "waarom": "Illich noemt de gezondheidszorg net een ziekmakende bezigheid."
         },
         {
-          "tekst": "Omdat het woordenboek medicalisering positief definieert.",
-          "waarom": "het woordenboek definieert ze negatief."
+          "tekst": "Omdat het woordenboek medicalisering positief definieert als een gepaste bemoeienis van de geneeskunde met het leven.",
+          "waarom": "het woordenboek definieert medicalisering negatief: een overmatige bemoeienis."
         },
         {
-          "tekst": "Omdat medicalisering iatrogenese uitsluit.",
-          "waarom": "dat is niet zo."
+          "tekst": "Omdat medicalisering iatrogenese uitsluit: wie medisch behandeld wordt, kan door dat ingrijpen geen schade oplopen.",
+          "waarom": "dat is niet zo: denk aan de ziekenhuisbacterie (klinische iatrogenese)."
         }
       ],
       "concepten": [
         "medicaliseren"
       ],
       "bron": "H8 › Overdreven? Epilepsie",
-      "uitleg": "",
+      "uitleg": "Medicalisering kan ook goed zijn, zoals bij epilepsie; daarom een neutralere definitie.",
       "teControleren": false
     }
   ],

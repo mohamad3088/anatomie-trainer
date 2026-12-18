@@ -841,16 +841,16 @@
       "correct": "falsifieerbaar",
       "correctAfleiders": [
         {
-          "tekst": "geverifieerd",
-          "waarom": "Popper verwerpt verificatie als criterium: bevestiging geeft nooit zekerheid."
+          "tekst": "verifieerbaar",
+          "waarom": "verifieerbaarheid is het criterium van de Wiener Kreis; Popper verwerpt verificatie."
         },
         {
-          "tekst": "gecorroboreerd",
-          "waarom": "corroboratie is steun voor een theorie, geen voorwaarde om wetenschappelijk te zijn."
+          "tekst": "observeerbaar",
+          "waarom": "dat is criterium II (observatie), niet Poppers criterium."
         },
         {
-          "tekst": "waar",
-          "waarom": "ook een onware uitspraak ('alle zwanen zijn wit') kan wetenschappelijk zijn."
+          "tekst": "bewijsbaar",
+          "waarom": "voor Popper kan een theorie nooit definitief bewezen worden; ze blijft een hypothese."
         }
       ],
       "reden": "Fout: een theorie moet falsifieerbaar zijn, niet al gefalsifieerd. Je moet weten onder welke omstandigheden ze onwaar zou zijn.",
@@ -867,19 +867,19 @@
       "id": "fi5-st02",
       "tekst": "Volgens Popper is 'alle zwanen zijn wit' een wetenschappelijke uitspraak, hoewel ze onwaar is.",
       "juist": true,
-      "reden": "Juist: het is duidelijk wanneer de uitspraak onwaar zou zijn (zodra er een niet-witte zwaan opduikt), dus ze is falsifieerbaar, en dat volstaat voor Popper.",
+      "reden": "Juist, omdat duidelijk is wanneer ze onwaar zou zijn (zodra er een niet-witte zwaan opduikt), en die falsifieerbaarheid volstaat voor Popper.",
       "redenAfleiders": [
         {
-          "tekst": "Omdat honderden witte zwanen de uitspraak geverifieerd hebben.",
-          "waarom": "verificatie geeft voor Popper nooit zekerheid en is niet zijn criterium."
+          "tekst": "Omdat honderden witte zwanen in Europa en Noord-Amerika de uitspraak voor Popper definitief geverifieerd hebben.",
+          "waarom": "verificatie geeft voor Popper nooit zekerheid; witte zwanen corroboreren hooguit, en verificatie is niet zijn criterium."
         },
         {
-          "tekst": "Omdat ze op observatie van zwanen steunt.",
-          "waarom": "dat is criterium II (observatie), niet Poppers criterium."
+          "tekst": "Omdat ze steunt op de zintuiglijke observatie van zwanen, en wat op observatie steunt voor Popper wetenschap is.",
+          "waarom": "dat is criterium II (geen observatie), niet Poppers criterium."
         },
         {
-          "tekst": "Omdat ze nog nooit weerlegd werd.",
-          "waarom": "ze werd wel weerlegd (zwarte zwanen in Oceanië); het gaat om weerlegbaarheid."
+          "tekst": "Omdat ze nog nooit door een waarneming weerlegd werd, en een wetenschappelijke uitspraak voor Popper onweerlegd moet zijn.",
+          "waarom": "ze werd wel weerlegd (zwarte zwanen in Oceanië); het gaat om weerlegbaarheid, niet om onweerlegd zijn."
         }
       ],
       "concepten": [
@@ -924,18 +924,18 @@
       "id": "fi5-st04",
       "tekst": "Volgens Kuhn zijn paradigma's incommensurabel.",
       "juist": true,
-      "reden": "Juist: paradigma's zijn onderling onmeetbaar; je kunt niet zeggen dat het ene beter is dan het andere, ze zijn anders.",
+      "reden": "Juist, omdat paradigma's onderling onmeetbaar zijn: je kunt niet zeggen dat het ene beter is dan het andere, ze zijn gewoon anders.",
       "redenAfleiders": [
         {
-          "tekst": "Omdat een weerlegde theorie telkens vervangen wordt door een betere.",
-          "waarom": "dat is Poppers idee van vooruitgang, net het tegendeel."
+          "tekst": "Omdat een weerlegde theorie volgens Kuhn telkens vervangen wordt door een betere, zodat paradigma's elkaar opvolgen.",
+          "waarom": "dat is Poppers idee van vooruitgang, net het tegendeel van onvergelijkbaarheid."
         },
         {
-          "tekst": "Omdat er geen enkele standaard is die in alle paradigma's geldt.",
-          "waarom": "fout: eenvoud en voorspelbaarheid zijn blijvende standaarden; Kuhn is geen radicaal relativist."
+          "tekst": "Omdat er volgens Kuhn geen enkele standaard bestaat die in alle paradigma's geldt, ook niet eenvoud of voorspelbaarheid.",
+          "waarom": "eenvoud en voorspelbaarheid zijn net blijvende standaarden; Kuhn is geen radicaal relativist."
         },
         {
-          "tekst": "Omdat wetenschap geleidelijk en lineair groeit.",
+          "tekst": "Omdat wetenschap volgens Kuhn geleidelijk en lineair groeit, zodat elk paradigma een stap verder staat dan het vorige.",
           "waarom": "dat is Poppers evolutiebeeld; Kuhn spreekt van revoluties."
         }
       ],
@@ -982,19 +982,19 @@
       "id": "fi5-st06",
       "tekst": "Met het verificatiecriterium zou de evolutieleer van Darwin in haar tijd onwetenschappelijk zijn.",
       "juist": true,
-      "reden": "Juist: Darwin veronderstelde erfelijkheid zonder DNA te kennen, een 'metafysisch onderzoeksprogramma' dat toen niet te verifiëren was (Poppers kritiek op het verificatiecriterium).",
+      "reden": "Juist, omdat Darwin erfelijkheid veronderstelde zonder DNA te kennen: een metafysisch onderzoeksprogramma dat toen niet te verifiëren was.",
       "redenAfleiders": [
         {
-          "tekst": "Omdat de evolutieleer niet falsifieerbaar is.",
-          "waarom": "dat is een ander criterium; Poppers punt hier gaat over verificatie."
+          "tekst": "Omdat de evolutieleer niet falsifieerbaar is, en dat volgens het verificatiecriterium de grens met pseudowetenschap trekt.",
+          "waarom": "falsifieerbaarheid is Poppers eigen criterium (IV), niet het verificatiecriterium (III)."
         },
         {
-          "tekst": "Omdat de evolutieleer later onjuist bleek.",
-          "waarom": "dat is niet zo, en 'onjuist' is criterium I."
+          "tekst": "Omdat de evolutieleer later onjuist bleek, en wat onjuist is volgens dat criterium tot de pseudowetenschap behoort.",
+          "waarom": "de evolutieleer bleek niet onjuist, en 'onjuist' is criterium I, niet het verificatiecriterium."
         },
         {
-          "tekst": "Omdat de evolutieleer niet op observatie steunt.",
-          "waarom": "dat is criterium II (observatie), niet het verificatiecriterium."
+          "tekst": "Omdat de evolutieleer niet op observatie steunt, terwijl het verificatiecriterium alleen zintuiglijke waarneming aanvaardt.",
+          "waarom": "dat is criterium II (observatie); bovendien is vaststelbaar ruimer dan observeerbaar."
         }
       ],
       "concepten": [
@@ -1039,19 +1039,19 @@
       "id": "fi5-st08",
       "tekst": "De Wiener Kreis keerde zich tegen begrippen als 'ziel', 'God' en 'rede'.",
       "juist": true,
-      "reden": "Juist: volgens het logisch positivisme kan kennis enkel logisch of empirisch zijn; de Wiener Kreis keerde zich daarom tegen de metafysica en haar begrippen.",
+      "reden": "Juist, omdat kennis voor het logisch positivisme enkel logisch of empirisch kan zijn, zodat de metafysica en haar begrippen wegvallen.",
       "redenAfleiders": [
         {
-          "tekst": "Omdat die begrippen niet falsifieerbaar zijn.",
-          "waarom": "falsifieerbaarheid is Poppers criterium, niet dat van de Wiener Kreis (verifieerbaarheid)."
+          "tekst": "Omdat die begrippen niet falsifieerbaar zijn, en falsifieerbaarheid voor de Wiener Kreis het demarcatiecriterium was.",
+          "waarom": "falsifieerbaarheid is Poppers criterium; de Wiener Kreis hanteerde verifieerbaarheid."
         },
         {
-          "tekst": "Omdat wetenschap probleemoplossend moet zijn.",
-          "waarom": "dat is Kuhns criterium."
+          "tekst": "Omdat wetenschap voor de Wiener Kreis probleemoplossend moet zijn, en die begrippen geen enkel probleem oplossen.",
+          "waarom": "probleemoplossend is Kuhns criterium (V), niet dat van de Wiener Kreis."
         },
         {
-          "tekst": "Omdat die begrippen later onjuist bleken.",
-          "waarom": "dat is criterium I (onjuist), niet de redenering van de Wiener Kreis."
+          "tekst": "Omdat die begrippen in de loop van de geschiedenis onjuist bleken, en onjuiste begrippen tot de pseudowetenschap behoren.",
+          "waarom": "dat is criterium I (onjuist), niet de redenering van het logisch positivisme."
         }
       ],
       "concepten": [
@@ -1059,7 +1059,7 @@
         "logisch-positivisme"
       ],
       "bron": "H5 › III. Pseudowetenschap = geen verifieerbaarheid",
-      "uitleg": "",
+      "uitleg": "De Wiener Kreis rond Moritz Schlick had als programma het logisch positivisme.",
       "teControleren": false
     },
     {
@@ -1071,15 +1071,15 @@
       "correctAfleiders": [
         {
           "tekst": "derde",
-          "waarom": "het derde probleem is dat het niet strookt met de wetenschappelijke praktijk."
+          "waarom": "het derde probleem is dat het criterium niet strookt met de wetenschappelijke praktijk."
         },
         {
           "tekst": "vierde",
-          "waarom": "er zijn maar drie problemen."
+          "waarom": "er zijn maar drie problemen met Poppers criterium."
         },
         {
-          "tekst": "laatste",
-          "waarom": "het laatste (derde) probleem is de wetenschappelijke praktijk."
+          "tekst": "enige",
+          "waarom": "er zijn drie problemen: te streng, tegenintuïtief en niet strokend met de praktijk."
         }
       ],
       "reden": "Fout: het eerste probleem is dat het te streng (drastisch) is; het tweede dat het tegenintuïtief is; het derde dat het niet strookt met de praktijk.",
@@ -1094,26 +1094,26 @@
       "id": "fi5-st10",
       "tekst": "Een onbekend hemellichaam aannemen om de afwijkende baan van Jupiter te verklaren, is een legitieme ad hoc-hypothese.",
       "juist": true,
-      "reden": "Juist: ze redt Newtons theorie, maar is zelf toetsbaar, in tegenstelling tot het telekinese-excuus dat een theorie tegen elke toetsing immuniseert.",
+      "reden": "Juist, omdat ze Newtons theorie redt maar zelf toetsbaar is, anders dan het telekinese-excuus dat een theorie tegen elke toetsing immuniseert.",
       "redenAfleiders": [
         {
-          "tekst": "Omdat elke ad hoc-hypothese legitiem is.",
-          "waarom": "fout: de uitleg over kritische waarnemers bij telekinese is problematisch."
+          "tekst": "Omdat elke ad hoc-hypothese die een theorie tegen een weerlegging beschermt, volgens de les per definitie legitiem is.",
+          "waarom": "fout: het telekinese-excuus (te veel kritische waarnemers) is een problematische ad hoc-hypothese."
         },
         {
-          "tekst": "Omdat Newtons theorie daardoor geverifieerd wordt.",
+          "tekst": "Omdat Newtons theorie door die bijkomende hypothese definitief geverifieerd wordt en dus niet meer weerlegd kan worden.",
           "waarom": "een ad hoc-hypothese verifieert niets; ze vangt een schijnbare weerlegging op."
         },
         {
-          "tekst": "Omdat de hypothese Newtons theorie falsifieert.",
-          "waarom": "ze redt Newtons theorie net."
+          "tekst": "Omdat de hypothese over het onbekende hemellichaam Newtons theorie falsifieert en zo de weg vrijmaakt voor een betere.",
+          "waarom": "ze falsifieert Newtons theorie niet, ze redt ze net."
         }
       ],
       "concepten": [
         "ad-hoc-hypothese"
       ],
       "bron": "H5 › Drie problemen met Poppers criterium",
-      "uitleg": "",
+      "uitleg": "Dit hoort bij het eerste probleem met Poppers criterium: het is te streng, want een schijnbare weerlegging is niet altijd een echte.",
       "teControleren": false
     },
     {
@@ -1142,25 +1142,25 @@
         "telekinese"
       ],
       "bron": "H5 › Drie problemen met Poppers criterium",
-      "uitleg": "",
+      "uitleg": "Wie zegt dat telekinese niet lukt door kritische waarnemers, immuniseert zijn theorie tegen elke toetsing.",
       "teControleren": false
     },
     {
       "id": "fi5-st12",
       "tekst": "Volgens Kuhn bedenken wetenschappers in het huidige paradigma ook ad hoc-hypothesen om problemen op te lossen.",
       "juist": true,
-      "reden": "Juist: wetenschap is in ons paradigma probleemoplossend: wetenschappers koppelen een hypothese los, zoeken gebreken in experimenten of bedenken ad hoc-hypothesen.",
+      "reden": "Juist, omdat wetenschap in ons paradigma probleemoplossend is: men koppelt hypothesen los, zoekt gebreken in experimenten of bedenkt ad hoc-hypothesen.",
       "redenAfleiders": [
         {
-          "tekst": "Omdat Kuhn probleemoplossend vermogen als een eeuwige norm voor alle wetenschap ziet.",
+          "tekst": "Omdat Kuhn probleemoplossend vermogen ziet als een eeuwige norm die voor de wetenschap van elk paradigma en elke tijd geldt.",
           "waarom": "dat is eerder Poppers lezing; voor Kuhn is het een kenmerk van ons paradigma dat kan veranderen."
         },
         {
-          "tekst": "Omdat wetenschappers volgens Kuhn actief hun eigen theorie willen weerleggen.",
+          "tekst": "Omdat wetenschappers volgens Kuhn actief hun eigen theorie willen weerleggen en daarvoor actief bijkomende hypothesen testen.",
           "waarom": "dat is Poppers ideaal; Kuhn stelt vast dat ze aan hun theorie vasthouden."
         },
         {
-          "tekst": "Omdat ad hoc-hypothesen een paradigmawissel veroorzaken.",
+          "tekst": "Omdat ad hoc-hypothesen volgens Kuhn telkens een periode van crisis openen waarin uiteindelijk een nieuw paradigma ontstaat.",
           "waarom": "een paradigmawissel komt van anomalieën en crisis, niet van ad hoc-hypothesen."
         }
       ],
@@ -1170,7 +1170,7 @@
         "probleemoplossend"
       ],
       "bron": "H5 › Het demarcatiecriterium volgens Kuhn",
-      "uitleg": "",
+      "uitleg": "Volgens Kuhn is het onderscheid tussen wetenschap en pseudowetenschap relatief: het verschilt per paradigma.",
       "teControleren": false
     },
     {
@@ -1207,18 +1207,18 @@
       "id": "fi5-st14",
       "tekst": "Intelligent Design aanvaardt variatie en natuurlijke selectie.",
       "juist": true,
-      "reden": "Juist: het is een afgezwakte variant van het creationisme die evolutie aanvaardt, maar zegt dat het geen blind proces is (ontwerp en richting).",
+      "reden": "Juist, omdat het een afgezwakte variant van het creationisme is die evolutie aanvaardt, maar er een ontwerp en een richting achter ziet.",
       "redenAfleiders": [
         {
-          "tekst": "Omdat Intelligent Design hetzelfde is als het creationisme.",
-          "waarom": "het creationisme verwerpt evolutie; Intelligent Design is een afgezwakte variant."
+          "tekst": "Omdat Intelligent Design hetzelfde is als het creationisme, dat de evolutie volledig in de Bijbelse scheppingsleer inpast.",
+          "waarom": "het creationisme verwerpt evolutie; Intelligent Design is een afgezwakte variant die ze aanvaardt."
         },
         {
-          "tekst": "Omdat het het argument van onreduceerbare complexiteit verwerpt.",
-          "waarom": "dat argument is net het hoofdargument van Intelligent Design."
+          "tekst": "Omdat het het argument van de onreduceerbare complexiteit verwerpt en evolutie dus als een blind proces ziet.",
+          "waarom": "onreduceerbare complexiteit is net het hoofdargument van Intelligent Design, en het ziet evolutie niet als blind."
         },
         {
-          "tekst": "Omdat Dennett het als volwaardig alternatief erkent.",
+          "tekst": "Omdat Dennett het in The New York Times erkende als een legitiem en volwaardig alternatief voor de evolutieleer.",
           "waarom": "Dennett toont net dat het geen legitieme alternatieve theorie is."
         }
       ],
@@ -1227,7 +1227,7 @@
         "creationisme"
       ],
       "bron": "H5 › V. Pseudowetenschap = niet probleemoplossend",
-      "uitleg": "",
+      "uitleg": "Intelligent Design is het voorbeeld bij criterium V: het lost het probleem niet op, het schuift het opzij.",
       "teControleren": false
     },
     {
@@ -1238,16 +1238,16 @@
       "correct": "onreduceerbare complexiteit",
       "correctAfleiders": [
         {
-          "tekst": "falsifieerbaarheid",
-          "waarom": "dat is Poppers demarcatiecriterium."
+          "tekst": "natuurlijke selectie",
+          "waarom": "natuurlijke selectie aanvaardt Intelligent Design; het is niet zijn argument voor ontwerp."
         },
         {
           "tekst": "interne consistentie",
-          "waarom": "dat is een vroegere standaard voor wetenschap (Kuhn), geen argument van Intelligent Design."
+          "waarom": "interne consistentie is een standaard die vroeger zwaar woog (Kuhn), geen argument van Intelligent Design."
         },
         {
-          "tekst": "corroboratie",
-          "waarom": "dat is Poppers term voor steun door een geslaagd experiment."
+          "tekst": "technologische vruchtbaarheid",
+          "waarom": "technologische vruchtbaarheid is wat vandaag telt in Kuhns paradigma, geen argument van Intelligent Design."
         }
       ],
       "reden": "Fout: het hoofdargument is onreduceerbare complexiteit: sommige structuren (zweepstaartje van E. coli) zouden te complex zijn om blind te ontstaan.",
@@ -1263,19 +1263,19 @@
       "id": "fi5-st16",
       "tekst": "Volgens Dennett kan een alternatieve theorie een gevestigde theorie legitiem uitdagen door meer feiten te verklaren.",
       "juist": true,
-      "reden": "Juist: Dennett noemt drie legitieme manieren: een tegengestelde voorspelling die waar blijkt, meer feiten verklaren, of ver uit elkaar liggende theorieën verenigen.",
+      "reden": "Juist, omdat Dennett drie legitieme manieren noemt: een tegengestelde voorspelling die waar blijkt, meer feiten verklaren, of theorieën verenigen.",
       "redenAfleiders": [
         {
-          "tekst": "Omdat het volstaat een onreduceerbaar complexe structuur aan te wijzen.",
-          "waarom": "dat is net wat Intelligent Design doet, en dat is volgens Dennett niet legitiem."
+          "tekst": "Omdat het volgens Dennett volstaat een onreduceerbaar complexe structuur aan te wijzen, zoals het zweepstaartje van E. coli.",
+          "waarom": "dat is net wat Intelligent Design doet, en volgens Dennett is dat niet legitiem."
         },
         {
-          "tekst": "Omdat de gevestigde theorie daarmee geverifieerd wordt.",
-          "waarom": "het gaat niet om verificatie van de oude theorie."
+          "tekst": "Omdat de gevestigde theorie daardoor volgens Dennett geverifieerd wordt, zodat de uitdager haar eigenlijk alleen bevestigt.",
+          "waarom": "het gaat niet om verificatie van de oude theorie maar om een beter alternatief."
         },
         {
-          "tekst": "Omdat elke uitdaging een ad hoc-hypothese vereist.",
-          "waarom": "dat zegt Dennett niet."
+          "tekst": "Omdat elke legitieme uitdaging volgens Dennett een ad hoc-hypothese vereist die de gevestigde theorie redt.",
+          "waarom": "dat zegt Dennett niet; een ad hoc-hypothese redt de oude theorie in plaats van ze uit te dagen."
         }
       ],
       "concepten": [
@@ -1283,7 +1283,7 @@
         "probleemoplossend"
       ],
       "bron": "H5 › V. Pseudowetenschap = niet probleemoplossend",
-      "uitleg": "",
+      "uitleg": "Aanhangers van Intelligent Design hebben dat nooit gedaan: geen experiment of waarneming die het evolutionaire denken ondergraaft.",
       "teControleren": false
     },
     {
@@ -1319,19 +1319,19 @@
       "id": "fi5-st18",
       "tekst": "Niet elke juiste uitspraak is wetenschappelijk.",
       "juist": true,
-      "reden": "Juist: morele uitspraken ('folteren is verkeerd') of alledaagse ('ik ben om 7 uur opgestaan') kunnen juist zijn zonder wetenschappelijk te zijn; daarom faalt het criterium 'pseudowetenschap = onjuist'.",
+      "reden": "Juist, omdat morele ('folteren is verkeerd') of alledaagse uitspraken juist kunnen zijn zonder wetenschappelijk te zijn.",
       "redenAfleiders": [
         {
-          "tekst": "Omdat wetenschappelijke theorieën later onjuist kunnen blijken.",
+          "tekst": "Omdat veel wetenschappelijke theorieën later onjuist bleken, terwijl we ze toch geen pseudowetenschap noemen.",
           "waarom": "dat is waar, maar het is het andere probleem van criterium I en onderbouwt deze stelling niet."
         },
         {
-          "tekst": "Omdat juiste uitspraken niet falsifieerbaar zijn.",
-          "waarom": "juistheid en falsifieerbaarheid staan los van elkaar."
+          "tekst": "Omdat juiste uitspraken nooit falsifieerbaar zijn en volgens Popper dus buiten de wetenschap vallen.",
+          "waarom": "juistheid en falsifieerbaarheid staan los van elkaar; ook een juiste uitspraak kan falsifieerbaar zijn."
         },
         {
-          "tekst": "Omdat alleen geverifieerde uitspraken wetenschappelijk zijn.",
-          "waarom": "dat is het verificatiecriterium, dat zelf problematisch is."
+          "tekst": "Omdat alleen uitspraken die geverifieerd zijn wetenschappelijk zijn, en de meeste juiste uitspraken dat niet zijn.",
+          "waarom": "dat is het verificatiecriterium (III), dat zelf problematisch is."
         }
       ],
       "concepten": [
@@ -1339,7 +1339,7 @@
         "demarcatie"
       ],
       "bron": "H5 › I. Pseudowetenschap = onjuist",
-      "uitleg": "",
+      "uitleg": "Criterium I (pseudowetenschap = onjuist) heeft twee problemen: veel wetenschap bleek onjuist, en niet alles wat juist is, is wetenschap.",
       "teControleren": false
     },
     {
@@ -1369,26 +1369,26 @@
         "popper"
       ],
       "bron": "H5 › Verificatie tegenover falsificatie",
-      "uitleg": "",
+      "uitleg": "Verificatie geeft hooguit waarschijnlijkheid en vraagt eindeloos veel gevallen; falsificatie geeft met één geval meteen zekerheid.",
       "teControleren": false
     },
     {
       "id": "fi5-st20",
       "tekst": "Volgens Popper is wetenschap geen verzameling van kennis, maar een systeem van hypothesen.",
       "juist": true,
-      "reden": "Juist: wetenschap bestaat uit gissingen en verwachtingen waarmee we werken zolang ze de testen trotseren; we kunnen nooit zeggen dat ze waar, zeker of zelfs waarschijnlijk zijn.",
+      "reden": "Juist, omdat wetenschap uit gissingen bestaat die we gebruiken zolang ze testen trotseren, zonder ze waar, zeker of waarschijnlijk te noemen.",
       "redenAfleiders": [
         {
-          "tekst": "Omdat hypothesen door corroboratie uiteindelijk zeker worden.",
-          "waarom": "corroboratie geeft geen zekerheid."
+          "tekst": "Omdat hypothesen door herhaalde corroboratie uiteindelijk zeker worden en dan tot vaststaande, bewezen kennis uitgroeien.",
+          "waarom": "corroboratie is steun, geen zekerheid; hypothesen blijven voorwaardelijk."
         },
         {
-          "tekst": "Omdat wetenschap per paradigma verschilt.",
-          "waarom": "dat is Kuhns punt."
+          "tekst": "Omdat wat als kennis geldt per paradigma verschilt, zodat wetenschap nooit een vaste verzameling van kennis kan zijn.",
+          "waarom": "dat is Kuhns punt over paradigma's, niet Poppers redenering."
         },
         {
-          "tekst": "Omdat hypothesen eerst geverifieerd moeten worden.",
-          "waarom": "Popper verwerpt verificatie."
+          "tekst": "Omdat hypothesen volgens Popper eerst geverifieerd moeten worden voordat ze als wetenschappelijke kennis mogen gelden.",
+          "waarom": "Popper verwerpt verificatie; hypothesen blijven altijd voorwaardelijk."
         }
       ],
       "concepten": [
@@ -1396,7 +1396,7 @@
         "corroboratie"
       ],
       "bron": "H5 › Wetenschap als systeem van hypothesen",
-      "uitleg": "",
+      "uitleg": "Poppers instrumenten zijn hypothesen (altijd voorwaardelijk) en corroboratie (versterking, geen verificatie).",
       "teControleren": false
     },
     {
@@ -1425,26 +1425,26 @@
         "kuhn"
       ],
       "bron": "H5 › Verificatie tegenover falsificatie",
-      "uitleg": "",
+      "uitleg": "Karl Popper schreef Logik der Forschung (1934); Kuhn schreef The Structure of Scientific Revolutions (1962).",
       "teControleren": false
     },
     {
       "id": "fi5-st22",
       "tekst": "Volgens Kuhn is er binnen een paradigma wel vooruitgang mogelijk.",
       "juist": true,
-      "reden": "Juist: binnen een paradigma werkt men in hetzelfde wetenschappelijke kader (laatmiddeleeuwse kosmologen hadden een uitgebreider model dan Ptolemaeus); over paradigma's heen is er weinig vooruitgang.",
+      "reden": "Juist, omdat men binnen een paradigma in hetzelfde kader werkt (laatmiddeleeuwse kosmologen hadden een ruimer model dan Ptolemaeus).",
       "redenAfleiders": [
         {
-          "tekst": "Omdat paradigma's onderling goed vergelijkbaar zijn.",
-          "waarom": "fout: paradigma's zijn incommensurabel."
+          "tekst": "Omdat paradigma's volgens Kuhn onderling goed vergelijkbaar zijn, zodat je kunt meten welk paradigma beter is.",
+          "waarom": "paradigma's zijn net incommensurabel; over paradigma's heen is er weinig vooruitgang."
         },
         {
-          "tekst": "Omdat elke weerlegde theorie vervangen wordt door een betere.",
-          "waarom": "dat is Poppers algemene vooruitgangsidee."
+          "tekst": "Omdat elke weerlegde theorie volgens Kuhn vervangen wordt door een betere, zodat de wetenschap lineair groeit.",
+          "waarom": "dat is Poppers algemene vooruitgangsidee (evolutie)."
         },
         {
-          "tekst": "Omdat interne consistentie in elk paradigma de hoogste standaard is.",
-          "waarom": "fout: vandaag telt technologische vruchtbaarheid zwaarder."
+          "tekst": "Omdat interne consistentie in elk paradigma de hoogste standaard is, zodat theorieën elkaar nooit tegenspreken.",
+          "waarom": "vandaag telt technologische vruchtbaarheid zwaarder; interne consistentie telde vroeger."
         }
       ],
       "concepten": [
@@ -1452,7 +1452,7 @@
         "kuhn"
       ],
       "bron": "H5 › Vooruitgang?",
-      "uitleg": "",
+      "uitleg": "Over paradigma's heen is er volgens Kuhn weinig vooruitgang, want elk paradigma hecht belang aan andere dingen.",
       "teControleren": false
     },
     {
@@ -1489,19 +1489,19 @@
       "id": "fi5-st24",
       "tekst": "Copernicus was zowel aanhanger van het heliocentrisme als van de medische astrologie.",
       "juist": true,
-      "reden": "Juist: het toont dat de grens tussen wetenschap en pseudowetenschap historisch niet altijd scherp was.",
+      "reden": "Juist, omdat de grens tussen wetenschap en pseudowetenschap historisch niet altijd scherp was.",
       "redenAfleiders": [
         {
-          "tekst": "Omdat astrologie in de 16e eeuw falsifieerbaar was.",
-          "waarom": "dat onderbouwt niet dat Copernicus beide aanhing."
+          "tekst": "Omdat astrologie in de 16e eeuw falsifieerbaar was en dus volgens Popper bij de wetenschap hoorde.",
+          "waarom": "dat zegt de les niet en het onderbouwt niet dat Copernicus beide aanhing."
         },
         {
-          "tekst": "Omdat het heliocentrisme pseudowetenschap was.",
-          "waarom": "het heliocentrisme werd net een nieuw paradigma."
+          "tekst": "Omdat het heliocentrisme toen als pseudowetenschap gold, net zoals de medische astrologie.",
+          "waarom": "het heliocentrisme werd net een nieuw paradigma (de moderne fysica)."
         },
         {
-          "tekst": "Omdat astronomie en astrologie hetzelfde betekenen.",
-          "waarom": "astronomie is sterrenkunde, astrologie verbindt de sterrenstand met je levensloop."
+          "tekst": "Omdat astronomie en astrologie in de 16e eeuw nog precies hetzelfde betekenden.",
+          "waarom": "astronomie is sterrenkunde; astrologie verbindt de sterrenstand met je persoonlijkheid en levensloop."
         }
       ],
       "concepten": [
@@ -1509,7 +1509,7 @@
         "pseudowetenschap"
       ],
       "bron": "H5 › Historische achtergrond",
-      "uitleg": "",
+      "uitleg": "Copernicus stelde het heliocentrisme voor (de zon in het centrum, eerst als hypothese).",
       "teControleren": false
     },
     {
@@ -1544,19 +1544,19 @@
       "id": "fi5-st26",
       "tekst": "Zwaartekracht en oorzakelijkheid tonen dat ook de harde wetenschappen met niet-observeerbare zaken werken.",
       "juist": true,
-      "reden": "Juist: je ziet een vallende steen maar niet de kracht zelf, en de stoot maar niet het oorzakelijk verband; daarom faalt het criterium 'pseudowetenschap = geen observatie'.",
+      "reden": "Juist, omdat je een vallende steen ziet maar niet de kracht zelf, en de duw maar niet het oorzakelijk verband; zo faalt criterium II.",
       "redenAfleiders": [
         {
-          "tekst": "Omdat zwaartekracht en oorzakelijkheid niet falsifieerbaar zijn.",
-          "waarom": "dat is niet het punt van criterium II."
+          "tekst": "Omdat zwaartekracht en oorzakelijkheid niet falsifieerbaar zijn en dus volgens Popper buiten de harde wetenschap vallen.",
+          "waarom": "dat is niet het punt van criterium II; het gaat om (niet-)observeerbaarheid."
         },
         {
-          "tekst": "Omdat ze tot Comtes metafysische stadium behoren.",
-          "waarom": "dat zegt de les niet."
+          "tekst": "Omdat ze tot het metafysische stadium van Comte behoren, waarin men met abstracte begrippen verklaart.",
+          "waarom": "dat zegt de les niet; ze tonen alleen dat wetenschap met onobserveerbare zaken werkt."
         },
         {
-          "tekst": "Omdat ze later onjuist bleken.",
-          "waarom": "dat is criterium I en klopt niet."
+          "tekst": "Omdat ze later onjuist bleken, zodat ook de harde wetenschap met verkeerde begrippen blijkt te werken.",
+          "waarom": "dat is criterium I en klopt niet: zwaartekracht en causaliteit bleken niet onjuist."
         }
       ],
       "concepten": [
@@ -1564,7 +1564,7 @@
         "hume"
       ],
       "bron": "H5 › II. Pseudowetenschap = geen observatie",
-      "uitleg": "",
+      "uitleg": "Criterium II (pseudowetenschap = geen observatie) faalt omdat ook de harde wetenschappen met niet-observeerbare fenomenen werken.",
       "teControleren": false
     },
     {
@@ -1592,7 +1592,7 @@
         "dogmatisch"
       ],
       "bron": "H5 › Drie problemen met Poppers criterium",
-      "uitleg": "",
+      "uitleg": "Volgens het derde probleem strookt Poppers criterium niet met de praktijk: wetenschappers zoeken meer bevestiging en zijn soms dogmatisch.",
       "teControleren": false
     }
   ],

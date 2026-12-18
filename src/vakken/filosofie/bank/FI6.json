@@ -630,19 +630,19 @@
       "id": "fi6-st01",
       "tekst": "Volgens Hume projecteren wij het oorzakelijk verband in de dingen.",
       "juist": true,
-      "reden": "Juist: we observeren alleen fenomenen die samen, na elkaar en dicht bij elkaar optreden; het oorzakelijk verband zelf zien we niet. Causaliteit is een sterk geloof, geen zekerheid.",
+      "reden": "Juist, omdat we alleen fenomenen zien die samen, na elkaar en dicht bij elkaar optreden, niet het verband zelf: het is een sterk geloof.",
       "redenAfleiders": [
         {
-          "tekst": "Omdat Hume vindt dat we moeten ophouden in causaliteit te geloven.",
-          "waarom": "Hume zegt dat niet; hij zegt alleen dat we er niet zeker van zijn."
+          "tekst": "Omdat Hume vindt dat we moeten ophouden in causaliteit te geloven, aangezien we het oorzakelijk verband niet zien.",
+          "waarom": "Hume zegt niet dat we moeten ophouden; alleen dat we er niet zeker van zijn."
         },
         {
-          "tekst": "Omdat constante conjunctie volgens Hume causaliteit bewijst.",
-          "waarom": "net niet: de voorwaarden geven geen zekerheid."
+          "tekst": "Omdat constante conjunctie volgens Hume causaliteit bewijst, zodat wij het verband met zekerheid in de dingen leggen.",
+          "waarom": "net niet: de voorwaarden geven geen zekerheid; causaliteit is een geloof."
         },
         {
-          "tekst": "Omdat Kant aantoonde dat oorzaak en gevolg gelijktijdig kunnen zijn.",
-          "waarom": "dat is een tegenvoorbeeld bij temporele prioriteit, niet de reden voor projectie."
+          "tekst": "Omdat Kant aantoonde dat oorzaak en gevolg gelijktijdig kunnen zijn, zodat wij de volgorde er zelf in moeten leggen.",
+          "waarom": "Kants bal is een tegenvoorbeeld bij temporele prioriteit, niet de reden voor projectie."
         }
       ],
       "concepten": [
@@ -650,7 +650,7 @@
         "hume"
       ],
       "bron": "H6 › Het probleem van de causaliteit",
-      "uitleg": "",
+      "uitleg": "Hume zegt niet dat we moeten ophouden in causaliteit te geloven, wel dat we er niet zeker van zijn.",
       "teControleren": false
     },
     {
@@ -687,19 +687,19 @@
       "id": "fi6-st03",
       "tekst": "Roken veroorzaakt longkanker, ook al krijgt niet elke roker longkanker.",
       "juist": true,
-      "reden": "Juist: het is een tegenvoorbeeld bij constante conjunctie; die is dus geen noodzakelijke voorwaarde. Oorzaken in de geneeskunde zijn probabilistisch: ze verhogen de kans.",
+      "reden": "Juist, omdat medische oorzaken probabilistisch zijn (ze verhogen de kans): constante conjunctie is geen noodzakelijke voorwaarde.",
       "redenAfleiders": [
         {
-          "tekst": "Omdat roken en longkanker niet contigu zijn.",
-          "waarom": "dat is niet het punt van dit voorbeeld."
+          "tekst": "Omdat roken en longkanker niet contigu zijn, zodat aangrenzendheid in ruimte en tijd geen noodzakelijke voorwaarde is.",
+          "waarom": "dat is niet het punt van dit voorbeeld; bij contiguïteit hoort het traumavoorbeeld."
         },
         {
-          "tekst": "Omdat er altijd een derde variabele is.",
-          "waarom": "dat argument dient om correlatie van causaliteit te onderscheiden."
+          "tekst": "Omdat er altijd een derde variabele Z is die zowel het roken als de longkanker zelf kan veroorzaken.",
+          "waarom": "dat argument dient om correlatie van causaliteit te onderscheiden, niet om dit te onderbouwen."
         },
         {
-          "tekst": "Omdat correlatie hetzelfde is als causaliteit.",
-          "waarom": "dat is fout: correlatie is symmetrisch, causaliteit asymmetrisch."
+          "tekst": "Omdat correlatie hetzelfde is als causaliteit, zodat een verband bij een deel van de rokers al volstaat.",
+          "waarom": "correlatie is symmetrisch, causaliteit asymmetrisch; ze zijn niet hetzelfde."
         }
       ],
       "concepten": [
@@ -707,7 +707,7 @@
         "causaliteit"
       ],
       "bron": "H6 › Humes analyse van causaliteit",
-      "uitleg": "",
+      "uitleg": "Het is het tegenvoorbeeld bij constante conjunctie: die is geen noodzakelijke voorwaarde voor causaliteit.",
       "teControleren": false
     },
     {
@@ -736,26 +736,26 @@
         "causaliteit"
       ],
       "bron": "H6 › Correlatie en oorzakelijkheid",
-      "uitleg": "",
+      "uitleg": "Correlatie is symmetrisch (werkt in beide richtingen), causaliteit asymmetrisch.",
       "teControleren": false
     },
     {
       "id": "fi6-st05",
       "tekst": "Elk oorzakelijk verband veronderstelt een correlatie, maar niet omgekeerd.",
       "juist": true,
-      "reden": "Juist: haan en kerkklokken, of ijsjes en kwallen, zijn gecorreleerd zonder dat het ene het andere veroorzaakt; vaak is er een derde variabele.",
+      "reden": "Juist, omdat haan en kerkklokken, of ijsjes en kwallen, gecorreleerd zijn zonder oorzakelijk verband; vaak is er een derde variabele.",
       "redenAfleiders": [
         {
-          "tekst": "Omdat correlatie en causaliteit hetzelfde zijn.",
-          "waarom": "dan zou het verband wel omgekeerd gelden."
+          "tekst": "Omdat correlatie en causaliteit hetzelfde zijn, zodat elk proportioneel verband ook een oorzakelijk verband is.",
+          "waarom": "dan zou het verband ook omgekeerd gelden, en dat ontkent de stelling net."
         },
         {
-          "tekst": "Omdat causaliteit symmetrisch is.",
-          "waarom": "causaliteit is asymmetrisch."
+          "tekst": "Omdat causaliteit net als correlatie symmetrisch is, zodat je oorzaak en gevolg vrij kunt omwisselen.",
+          "waarom": "causaliteit is asymmetrisch; correlatie is symmetrisch."
         },
         {
-          "tekst": "Omdat correlatie plus temporele volgorde altijd causaliteit is.",
-          "waarom": "nee: de haan kraait vóór de klokken en is toch niet de oorzaak."
+          "tekst": "Omdat correlatie plus een vaste tijdsvolgorde (X komt altijd eerst) altijd een oorzakelijk verband oplevert.",
+          "waarom": "nee: de haan kraait vóór de klokken en is toch niet de oorzaak (derde variabele)."
         }
       ],
       "concepten": [
@@ -763,26 +763,26 @@
         "causaliteit"
       ],
       "bron": "H6 › Correlatie en oorzakelijkheid",
-      "uitleg": "",
+      "uitleg": "Correlatie is symmetrisch, causaliteit asymmetrisch.",
       "teControleren": false
     },
     {
       "id": "fi6-st06",
       "tekst": "De drie voorwaarden van Hume zijn samen geen voldoende voorwaarde voor causaliteit.",
       "juist": true,
-      "reden": "Juist: als mensen in een groep allemaal, na elkaar en dicht bij elkaar ziek worden, denk je aan besmetting, maar misschien aten ze allemaal bedorven voedsel of werden ze bestraald.",
+      "reden": "Juist, omdat wie allemaal, na elkaar en dicht bij elkaar ziek wordt, ook bedorven voedsel gegeten kan hebben in plaats van besmet te zijn.",
       "redenAfleiders": [
         {
-          "tekst": "Omdat Kants bal op een kussen gelijktijdig een kuil maakt.",
+          "tekst": "Omdat Kants zware bal op een kussen gelijktijdig een kuil maakt, zodat oorzaak en gevolg niet na elkaar hoeven te komen.",
           "waarom": "dat toont dat temporele prioriteit niet noodzakelijk is, niet dat de drie samen niet voldoende zijn."
         },
         {
-          "tekst": "Omdat niet elke roker longkanker krijgt.",
+          "tekst": "Omdat niet elke roker longkanker krijgt en ook niet-rokers het krijgen, zodat ze niet universeel verbonden zijn.",
           "waarom": "dat gaat over het niet-noodzakelijk zijn van constante conjunctie."
         },
         {
-          "tekst": "Omdat Hume causaliteit als zekerheid beschouwt.",
-          "waarom": "Hume ziet causaliteit net als een sterk geloof."
+          "tekst": "Omdat Hume causaliteit beschouwt als een zekerheid die we rechtstreeks in de dingen kunnen observeren.",
+          "waarom": "Hume ziet causaliteit net als een sterk geloof, geen zekerheid; het verband zelf zien we niet."
         }
       ],
       "concepten": [
@@ -820,33 +820,33 @@
         "inductie"
       ],
       "bron": "H6 › Deductie en inductie",
-      "uitleg": "",
+      "uitleg": "Deductie gaat van het algemene naar het concrete, inductie van het concrete naar het algemene.",
       "teControleren": false
     },
     {
       "id": "fi6-st08",
       "tekst": "Een deductieve redenering geeft zekerheid over de conclusie, maar is triviaal.",
       "juist": true,
-      "reden": "Juist: de structuur is geldig wat je ook invult, maar de conclusie zat al in de premissen, dus ze levert weinig nieuwe informatie.",
+      "reden": "Juist, omdat de structuur geldig is wat je ook invult, maar de conclusie al in de premissen zat (weinig nieuwe informatie).",
       "redenAfleiders": [
         {
-          "tekst": "Omdat ze van het concrete naar het algemene gaat.",
-          "waarom": "dat is inductie."
+          "tekst": "Omdat ze van het concrete naar het algemene gaat, zoals 'deze bonen zijn wit, dus alle bonen uit de zak zijn wit'.",
+          "waarom": "dat is inductie; deductie gaat van het algemene naar het concrete."
         },
         {
-          "tekst": "Omdat ze nieuwe informatie oplevert.",
-          "waarom": "dat is net het voordeel van inductie."
+          "tekst": "Omdat ze, anders dan inductie, veel nieuwe informatie oplevert die nog niet in de premissen zat.",
+          "waarom": "nieuwe informatie is net het voordeel van inductie; deductie is triviaal."
         },
         {
-          "tekst": "Omdat ze steunt op constante conjunctie.",
-          "waarom": "dat is een voorwaarde van Hume voor causaliteit."
+          "tekst": "Omdat ze steunt op constante conjunctie, zodat de conclusie universeel met de premissen verbonden is.",
+          "waarom": "constante conjunctie is een voorwaarde van Hume voor causaliteit, geen kenmerk van deductie."
         }
       ],
       "concepten": [
         "deductie"
       ],
       "bron": "H6 › Deductie en inductie",
-      "uitleg": "",
+      "uitleg": "Voorbeeld van Peirce: alle bonen uit de zak zijn wit; deze bonen komen uit de zak; dus deze bonen zijn wit.",
       "teControleren": false
     },
     {
@@ -875,25 +875,25 @@
         "circulaire-rechtvaardiging"
       ],
       "bron": "H6 › Het probleem van inductie",
-      "uitleg": "",
+      "uitleg": "Wie inductie verdedigt met inductie (ze is altijd betrouwbaar gebleken), geeft een circulaire rechtvaardiging.",
       "teControleren": false
     },
     {
       "id": "fi6-st10",
       "tekst": "Popper ontwijkt het probleem van inductie door hypothesen via falsificatie te testen.",
       "juist": true,
-      "reden": "Juist: falsificatie werkt via deductie: uit 'sommige bonen uit de zak zijn niet wit' volgt met zekerheid dat niet alle bonen wit zijn.",
+      "reden": "Juist, omdat falsificatie via deductie werkt: uit 'sommige bonen uit de zak zijn niet wit' volgt zeker: niet alle bonen zijn wit.",
       "redenAfleiders": [
         {
-          "tekst": "Omdat hij inductie rechtvaardigt met haar succes in het verleden.",
-          "waarom": "dat is circulair, en net wat Popper vermijdt."
+          "tekst": "Omdat hij inductie rechtvaardigt met haar succes in het verleden, zodat ze ook in de toekomst betrouwbaar blijft.",
+          "waarom": "dat is een circulaire rechtvaardiging, net wat Popper vermijdt."
         },
         {
-          "tekst": "Omdat corroboratie inductie zeker maakt.",
-          "waarom": "corroboratie geeft geen zekerheid."
+          "tekst": "Omdat de corroboratie van een hypothese de inductieve sprong van het concrete naar het algemene alsnog zeker maakt.",
+          "waarom": "corroboratie is steun, geen zekerheid."
         },
         {
-          "tekst": "Omdat Kuhn aantoonde dat inductie per paradigma verschilt.",
+          "tekst": "Omdat Kuhn aantoonde dat inductie per paradigma verschilt en dus geen algemeen probleem vormt.",
           "waarom": "dat zegt Kuhn niet en het is niet Poppers redenering."
         }
       ],
@@ -903,7 +903,7 @@
         "probleem-van-inductie"
       ],
       "bron": "H6 › Poppers oplossing: hypothesen en falsificatie",
-      "uitleg": "",
+      "uitleg": "Popper (sterk beïnvloed door Hume) laat inductie los en werkt met hypothesen die getest worden via falsificatie.",
       "teControleren": false
     },
     {
@@ -932,33 +932,33 @@
         "theoriegeladen-observaties"
       ],
       "bron": "H6 › I. Theoriegeladen observaties",
-      "uitleg": "",
+      "uitleg": "Paul Feyerabend illustreert dat met het ambigue beeld van een jonge of een oude vrouw.",
       "teControleren": false
     },
     {
       "id": "fi6-st12",
       "tekst": "Dat je een botbreuk op een RX-foto alleen ziet als je medisch geschoold bent, illustreert theoriegeladen observatie.",
       "juist": true,
-      "reden": "Juist: wat we zien, vraagt theoretische interpretatie; theorie beïnvloedt de observatie.",
+      "reden": "Juist, omdat wat we zien theoretische interpretatie vraagt: de theorie die je kent, beïnvloedt wat je op de foto observeert.",
       "redenAfleiders": [
         {
-          "tekst": "Omdat dezelfde observatie verschillende verklaringen toelaat.",
-          "waarom": "dat is onderdeterminering van de theorie."
+          "tekst": "Omdat dezelfde observatie verschillende verklaringen toelaat, zodat de foto op zich geen enkele diagnose vastlegt.",
+          "waarom": "dat is onderdeterminering van de theorie (observatie → theorie)."
         },
         {
-          "tekst": "Omdat observatie gewoon een ontmoeting is tussen zintuigen en wereld.",
+          "tekst": "Omdat observatie gewoon een ontmoeting is tussen de zintuigen en de wereld, los van elke theorie.",
           "waarom": "dat is net de naïeve intuïtie die hier weerlegd wordt."
         },
         {
-          "tekst": "Omdat RX-foto's onbetrouwbaar zijn.",
-          "waarom": "dat is niet het punt; het gaat om interpretatie."
+          "tekst": "Omdat RX-foto's technisch onbetrouwbaar zijn en een botbreuk dus vaak niet zichtbaar is voor wie kijkt.",
+          "waarom": "dat is niet het punt; het gaat om interpretatie door geschoolde ogen."
         }
       ],
       "concepten": [
         "theoriegeladen-observaties"
       ],
       "bron": "H6 › I. Theoriegeladen observaties",
-      "uitleg": "",
+      "uitleg": "Theoriegeladen observatie is de richting theorie → observatie; de prof zag zijn eigen gebroken sleutelbeen niet op de foto.",
       "teControleren": false
     },
     {
@@ -994,18 +994,18 @@
       "id": "fi6-st14",
       "tekst": "De pessimistische meta-inductie is een argument tegen het wetenschappelijk realisme.",
       "juist": true,
-      "reden": "Juist: als succesvolle theorieën vroeger vaak weerlegd werden, moeten we inductief besluiten dat ook onze huidige theorieën wellicht verkeerd zijn; dan beschrijft de wetenschap de werkelijkheid niet zomaar zoals ze is.",
+      "reden": "Juist, omdat succesvolle theorieën vroeger vaak weerlegd werden: inductief zijn dan ook onze huidige theorieën wellicht verkeerd.",
       "redenAfleiders": [
         {
-          "tekst": "Omdat ze aantoont dat inductie altijd fout is.",
+          "tekst": "Omdat ze aantoont dat inductie altijd tot verkeerde conclusies leidt en dus volledig moet worden verlaten.",
           "waarom": "ze toont enkel dat inductie niet de zekerheid geeft die we eraan toeschrijven."
         },
         {
-          "tekst": "Omdat Laudan wetenschappers wil doen stoppen met onderzoek.",
+          "tekst": "Omdat Larry Laudan er wetenschappers mee wil doen stoppen met onderzoek, aangezien elke theorie toch verkeerd blijkt.",
           "waarom": "het is een paradoxaal, filosofisch punt, niet bedoeld om wetenschappers te doen wankelen."
         },
         {
-          "tekst": "Omdat realisten inductie verwerpen.",
+          "tekst": "Omdat wetenschappelijk realisten inductie verwerpen en de meta-inductie hun eigen redenering tegen hen keert.",
           "waarom": "realisten vertrouwen net op inductie en op de wetenschap."
         }
       ],
@@ -1015,7 +1015,7 @@
         "laudan"
       ],
       "bron": "H6 › Wetenschappelijk realisme en de pessimistische meta-inductie",
-      "uitleg": "",
+      "uitleg": "Larry Laudan, een criticus van het wetenschappelijk realisme, formuleerde de pessimistische meta-inductie.",
       "teControleren": false
     },
     {
@@ -1044,33 +1044,33 @@
         "wetenschappelijk-realisme"
       ],
       "bron": "H6 › Wetenschappelijk realisme en de pessimistische meta-inductie",
-      "uitleg": "",
+      "uitleg": "Larry Laudan is een criticus van het wetenschappelijk realisme en formuleerde de pessimistische meta-inductie.",
       "teControleren": false
     },
     {
       "id": "fi6-st16",
       "tekst": "Het wetenschappelijk realisme verklaart het succes van de wetenschappen.",
       "juist": true,
-      "reden": "Juist: als de wetenschap de werkelijkheid beschrijft zoals ze is, verklaart dat waarom ze goed verklaart en voorspelt en technologie oplevert (MRI-scanners, vliegtuigen).",
+      "reden": "Juist, omdat een wetenschap die de werkelijkheid beschrijft zoals ze is, verklaart waarom ze goed voorspelt en technologie oplevert (MRI, vliegtuigen).",
       "redenAfleiders": [
         {
-          "tekst": "Omdat het realisme de pessimistische meta-inductie weerlegt.",
+          "tekst": "Omdat het realisme de pessimistische meta-inductie van Larry Laudan definitief weerlegd heeft met technologische successen.",
           "waarom": "dat zegt de les niet; de meta-inductie is net een probleem voor het realisme."
         },
         {
-          "tekst": "Omdat wetenschappelijke theorieën nooit weerlegd worden.",
-          "waarom": "succesvolle theorieën bleken vroeger net vaak verkeerd."
+          "tekst": "Omdat succesvolle wetenschappelijke theorieën in de geschiedenis nooit weerlegd werden, zodat hun succes hun waarheid bewijst.",
+          "waarom": "succesvolle theorieën bleken vroeger net vaak (deels) verkeerd."
         },
         {
-          "tekst": "Omdat observaties theoriegeladen zijn.",
-          "waarom": "dat is eerder een probleem dan een steun voor het realisme."
+          "tekst": "Omdat observaties theoriegeladen zijn en de theorie daardoor altijd bevestigen, wat het succes van de wetenschap verzekert.",
+          "waarom": "theoriegeladenheid is eerder een probleem dan een steun voor het realisme."
         }
       ],
       "concepten": [
         "wetenschappelijk-realisme"
       ],
       "bron": "H6 › Wetenschappelijk realisme en de pessimistische meta-inductie",
-      "uitleg": "",
+      "uitleg": "Wetenschappelijk realisme: de wetenschap beschrijft de werkelijkheid zoals die echt is.",
       "teControleren": false
     },
     {
@@ -1105,18 +1105,18 @@
       "id": "fi6-st18",
       "tekst": "Vroeger was de humoraaltheorie de unificerende theorie van de geneeskunde.",
       "juist": true,
-      "reden": "Juist: gezondheid was evenwicht tussen vier lichaamsvochten; vandaag is er niet langer één centrale unificerende theorie.",
+      "reden": "Juist, omdat gezondheid toen gold als evenwicht tussen vier lichaamsvochten; vandaag is er geen centrale unificerende theorie meer.",
       "redenAfleiders": [
         {
-          "tekst": "Omdat de humoraaltheorie wetenschappelijk bewezen werd.",
-          "waarom": "de theorie is achterhaald."
+          "tekst": "Omdat de humoraaltheorie in de middeleeuwen met metingen en experimenten wetenschappelijk bewezen werd en dus vaststond.",
+          "waarom": "de humoraaltheorie is achterhaald en werd niet bewezen."
         },
         {
-          "tekst": "Omdat de fysica de koningin der wetenschappen was.",
-          "waarom": "dat gaat over de hiërarchie van de wetenschappen, niet over de geneeskunde."
+          "tekst": "Omdat de fysica de koningin der wetenschappen was en de geneeskunde aan haar natuurwetten werd afgemeten.",
+          "waarom": "dat gaat over de hiërarchie van de wetenschappen, niet over de humoraaltheorie in de geneeskunde."
         },
         {
-          "tekst": "Omdat aderlating een succesvolle therapie was.",
+          "tekst": "Omdat aderlating een succesvolle therapie was die het evenwicht tussen de lichaamsvochten altijd herstelde.",
           "waarom": "aan aderlatingen zijn net veel mensen gestorven."
         }
       ],
@@ -1124,7 +1124,7 @@
         "humoraaltheorie"
       ],
       "bron": "H6 › Reële successen",
-      "uitleg": "",
+      "uitleg": "Een gezond lichaam was een lichaam in evenwicht tussen bloed, gele gal, zwarte gal en slijm.",
       "teControleren": false
     },
     {
@@ -1153,26 +1153,26 @@
         "randomized-controlled-trials"
       ],
       "bron": "H6 › Randomized Controlled Trials (RCT's)",
-      "uitleg": "",
+      "uitleg": "Randomiseren is toevallige toewijzing; verdeel je op geslacht of leeftijd, dan speelt die factor mee in het effect.",
       "teControleren": false
     },
     {
       "id": "fi6-st20",
       "tekst": "Zwangere vrouwen worden meestal uitgesloten van RCT's.",
       "juist": true,
-      "reden": "Juist: kwetsbare groepen worden terecht beschermd; daarom staat op de bijsluiter dat je het middel niet mag nemen tijdens de zwangerschap, omdat men het niet weet.",
+      "reden": "Juist, omdat kwetsbare groepen terecht beschermd worden; de bijsluiter zegt 'niet tijdens de zwangerschap' omdat men het niet weet.",
       "redenAfleiders": [
         {
-          "tekst": "Omdat het middel zeker schadelijk is voor het ongeboren kind.",
-          "waarom": "men weet het net niet."
+          "tekst": "Omdat het middel zeker schadelijk is voor het ongeboren kind, wat de bijsluiter daarom ook altijd vermeldt.",
+          "waarom": "men weet het net niet; daarom staat die waarschuwing op de bijsluiter."
         },
         {
-          "tekst": "Omdat randomiseren bij zwangeren onmogelijk is.",
-          "waarom": "dat is niet de reden uit de les."
+          "tekst": "Omdat randomiseren bij zwangere vrouwen onmogelijk is, aangezien hun hormoonhuishouding te sterk afwijkt van die van anderen.",
+          "waarom": "dat is niet de reden uit de les; het gaat om de bescherming van kwetsbare groepen."
         },
         {
-          "tekst": "Omdat zwangerschap een ziekte is.",
-          "waarom": "zwangerschap is geen ziekte (H8)."
+          "tekst": "Omdat zwangerschap een ziekte is en zieke deelnemers het resultaat van een gerandomiseerde trial vertekenen.",
+          "waarom": "zwangerschap is geen ziekte (H8), en dat is niet de reden uit de les."
         }
       ],
       "concepten": [
@@ -1208,26 +1208,26 @@
         "causaliteit"
       ],
       "bron": "H6 › De tegenfeitelijke opvatting van causaliteit",
-      "uitleg": "",
+      "uitleg": "Als C de oorzaak is van E, dan zal in een alternatieve wereld zonder C het effect E zich niet voordoen.",
       "teControleren": false
     },
     {
       "id": "fi6-st22",
       "tekst": "In het gedachte-experiment met de roodharige kinderen is het verband tussen mishandeling en slechte schoolresultaten het oorzakelijke.",
       "juist": true,
-      "reden": "Juist: als je de mishandeling stopt bij een groeiend percentage roodharige kinderen, wordt de correlatie tussen roodharig zijn en slechte resultaten zwakker.",
+      "reden": "Juist, omdat de correlatie tussen roodharig zijn en slechte resultaten zwakker wordt als je de mishandeling bij meer roodharigen stopt.",
       "redenAfleiders": [
         {
-          "tekst": "Omdat roodharig zijn en slechte resultaten niet gecorreleerd zijn.",
+          "tekst": "Omdat roodharig zijn en slechte schoolresultaten in die maatschappij helemaal niet met elkaar gecorreleerd zijn, zelfs niet zwak.",
           "waarom": "ze zijn wel gecorreleerd, maar niet oorzakelijk verbonden."
         },
         {
-          "tekst": "Omdat mishandeling altijd vóór de schoolresultaten komt.",
-          "waarom": "tijdsvolgorde alleen bewijst geen causaliteit."
+          "tekst": "Omdat de mishandeling altijd vóór de slechte schoolresultaten komt, en die tijdsvolgorde causaliteit bewijst.",
+          "waarom": "tijdsvolgorde alleen bewijst geen causaliteit (correlatie + tijd is niet genoeg)."
         },
         {
-          "tekst": "Omdat de maatschappij in het voorbeeld dat zo ziet.",
-          "waarom": "de maatschappij ziet de resultaten net als reden om door te gaan."
+          "tekst": "Omdat de maatschappij in het voorbeeld de mishandeling zelf als oorzaak van de slechte resultaten erkent.",
+          "waarom": "de maatschappij ziet de resultaten net als reden om door te gaan met mishandelen."
         }
       ],
       "concepten": [
@@ -1236,7 +1236,7 @@
         "tegenfeitelijke-opvatting"
       ],
       "bron": "H6 › Een gedachte-experiment: roodharige kinderen",
-      "uitleg": "",
+      "uitleg": "Een doelbewust absurd gedachte-experiment: door de mishandeling te stoppen, vind je welk verband oorzakelijk is.",
       "teControleren": false
     },
     {
@@ -1265,33 +1265,33 @@
         "randomized-controlled-trials"
       ],
       "bron": "H6 › De tegenfeitelijke opvatting van causaliteit",
-      "uitleg": "",
+      "uitleg": "In fysisch onderzoek neemt men interfererende factoren weg; in biomedisch onderzoek gebruikt men gerandomiseerde controlegroepen.",
       "teControleren": false
     },
     {
       "id": "fi6-st24",
       "tekst": "Weten hoe roken longkanker veroorzaakt, laat gerichter ingrijpen toe dan alleen weten dat roken longkanker veroorzaakt.",
       "juist": true,
-      "reden": "Juist: medisch onderzoek zoekt de mechanismen (onderliggende structuren en processen); weten hoe maakt gerichte interventies mogelijk, weten dat laat enkel toe roken te ontraden.",
+      "reden": "Juist, omdat wie het mechanisme kent gericht kan ingrijpen, terwijl wie alleen weet dat roken kanker geeft, enkel roken kan ontraden.",
       "redenAfleiders": [
         {
-          "tekst": "Omdat de oorzaken van longkanker niet probabilistisch zijn.",
-          "waarom": "ze zijn net probabilistisch."
+          "tekst": "Omdat de oorzaken van longkanker niet probabilistisch zijn, zodat elke roker hetzelfde mechanisme volledig doorloopt.",
+          "waarom": "de oorzaken zijn net probabilistisch: ze verhogen de kans."
         },
         {
-          "tekst": "Omdat er maar één oorzaak van longkanker is.",
-          "waarom": "er zijn verschillende oorzaken."
+          "tekst": "Omdat er maar één oorzaak van longkanker is, zodat één gerichte interventie volstaat om de ziekte te voorkomen.",
+          "waarom": "er zijn verschillende oorzaken (roken, luchtkwaliteit, genetische aanleg)."
         },
         {
-          "tekst": "Omdat constante conjunctie volstaat voor causaliteit.",
-          "waarom": "dat volstaat niet."
+          "tekst": "Omdat constante conjunctie volstaat voor causaliteit, zodat je het mechanisme kunt afleiden uit de samenhang.",
+          "waarom": "constante conjunctie is geen voldoende voorwaarde voor causaliteit."
         }
       ],
       "concepten": [
         "causaliteit"
       ],
       "bron": "H6 › Zoeken naar oorzaken en mechanismen: longkanker",
-      "uitleg": "",
+      "uitleg": "Medisch onderzoek zoekt de mechanismen: de onderliggende structuren en processen.",
       "teControleren": false
     },
     {
@@ -1319,26 +1319,26 @@
         "causaliteit"
       ],
       "bron": "H6 › Een centrale wetenschap?",
-      "uitleg": "",
+      "uitleg": "Vandaag benadrukt men de eigenheid van elke discipline; de fysica als koningin der wetenschappen is achterhaald.",
       "teControleren": false
     },
     {
       "id": "fi6-st26",
       "tekst": "Dat een cirkel geen hoeken heeft, is noodzakelijk waar; dat een iglo geen hoeken heeft, is toevallig waar.",
       "juist": true,
-      "reden": "Juist: natuurwetten zijn zoals het eerste noodzakelijk waar; dat iglo's rond zijn, had anders kunnen zijn.",
+      "reden": "Juist, omdat het eerste noodzakelijk waar is, zoals een natuurwet, terwijl het tweede anders had kunnen zijn.",
       "redenAfleiders": [
         {
-          "tekst": "Omdat iglo's niet bestaan.",
-          "waarom": "iglo's bestaan wel; het gaat om noodzakelijk tegenover toevallig."
+          "tekst": "Omdat iglo's eigenlijk niet bestaan, zodat elke uitspraak erover maar toevallig waar kan zijn.",
+          "waarom": "iglo's bestaan wel; het gaat om noodzakelijk tegenover toevallig waar."
         },
         {
-          "tekst": "Omdat de cirkel een fysische wet is.",
-          "waarom": "het gaat om het soort waarheid, niet om fysica."
+          "tekst": "Omdat de cirkel een fysische wet is en de iglo een bouwwerk dat geen wetten volgt.",
+          "waarom": "het gaat om het soort waarheid, niet om fysica tegenover bouwkunst."
         },
         {
-          "tekst": "Omdat dat inductief vastgesteld werd.",
-          "waarom": "noodzakelijke waarheid volgt niet uit inductie."
+          "tekst": "Omdat beide uitspraken inductief vastgesteld werden, de ene alleen vaker dan de andere.",
+          "waarom": "noodzakelijke waarheid volgt niet uit inductie, hoe vaak je iets ook vaststelt."
         }
       ],
       "concepten": ["natuurwetenschappen"],
@@ -1372,7 +1372,7 @@
         "hume"
       ],
       "bron": "H6 › Betrouwbare kennis",
-      "uitleg": "",
+      "uitleg": "Observatie is de kern van het empirisme (Hume), redeneren die van het rationalisme (Descartes).",
       "teControleren": false
     }
   ],
