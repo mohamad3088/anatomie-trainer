@@ -26,5 +26,5 @@ export type Oplosser = {
 export const OPLOSSERS: Record<string, Oplosser> = { ...OPLOSSERS_H13, ...OPLOSSERS_H46 }
 
 /** De numerieke gegevens van een oefening als { symbool: waarde }. */
-export const gegevenVan = (o: { gegeven: Record<string, { waarde: number | null }> }): G =>
-  Object.fromEntries(Object.entries(o.gegeven).flatMap(([k, v]) => (typeof v.waarde === 'number' ? [[k, v.waarde]] : [])))
+export const gegevenVan = (o: { gegeven: object }): G =>
+  Object.fromEntries(Object.entries(o.gegeven as Record<string, { waarde: number | null }>).flatMap(([k, v]) => (typeof v.waarde === 'number' ? [[k, v.waarde]] : [])))
