@@ -224,6 +224,37 @@ Plan (fase 0, zelf beslist; details in `../voorstellen/voortgang_thk-biostat.md`
 - Fase 3: vragenbank (`bronnen/thk-biostat/vragen/`, FORMAAT.md; ≥ 40 handgeschreven per hoofdstuk + varianten, stellingenpools, scenario's, PICO) → import; generatoren en trainers (toetskeuze, SPSS-uitvoer, designs, PICO, roos, formules, rekenen, diagnostiek/screening, RCT/forest/funnel, homeopathietest, intuïtie, misvattingen); proefexamen 40 (18/9/7/6, −1/3); oude examens per jaar + klassiekers; sessie (FSRS per concept); rapport per blok en vaardigheid; bronnen-pagina.
 - Daarna controleur, CLAUDE.md, samenvoegen met main en deployen (toestemming gegeven in de opdracht).
 - **Fase 2 klaar (18/12)**: opleidingsscheiding (schakelaar op Mijn vakken, vakken kiezen en Instellingen; zijbalk, vakkiezer, zoeken en beheerpagina volgen), vakskelet `/thk/biostat` (Start met leesvoortgang, Lezen H0–H13 + Z1–Z3 met 22 figuren, KaTeX en tabellen, Grote lijn met kaart van het examen, Examenkaart), validatie en tests. Lint, test, build en validate slagen. Niet gecommit.
+- **Fase 3a klaar (18/12)**: vragenbank geïmporteerd (`node scripts/thk-biostat/import.mjs`: 704 bankvragen met 1470 varianten, 97 stellingenpools, 72 scenario's, 37 PICO/PIRT, 82 oude vragen, 113 concepten; 42 items te controleren), gemeenschappelijk opgaveformaat (`types.ts`, `Opgave`/`Generator`, leeg register `gen/index.ts`, `ui/Visueel.tsx` met fallback), kaarten `tbs:v|st|sc|pico|ex|gen|concept`, geen herhaling (`gezien.ts`, ≥ 90 % verschillende vragen per hoofdstuk bij 200 trekkingen: slaagt voor H1–H13), eigen vraagweergave (`ui/Kaart.tsx`, `ui/Reeks.tsx`), pagina's Oefenen en Sessie (FSRS per concept, om beurt per blok, tempo volgens examendatum), Start met echte sessiekaart en kerncijfers, rapport `bronnen/thk-biostat/vragenbank.md`. Schermen in `bronnen/thk-biostat/schermen/fase3a/`.
+- Nog open (fase 3b en later): generatoren en trainers, proefexamen, oude examens per jaar, rapportpagina, bronnenpagina; scenario-vraag "welk evidentieniveau" gebruikt de piramide uit H2 (diagnostisch en case report hebben geen trede en krijgen die vraag niet).
+
+## Biologie THK (17 december 2026) — fase 1
+Nieuw vak voor 1e bachelor tandheelkunde, in worktree `anatomie-trainer-thkbio` (tak `thk-biologie`). Niet gecommit, niet gepusht.
+
+**Klaar**: register (`biologie-thk`, `/thk-bio`, groep "1e bachelor THK"), Start (sessiekaart = leessessie), Lezen (H0–H11 + oude examenvragen met uitleg + niet verwerkt; 236 secties, 93 figuren, 5 formules, woordcontrole), Grote lijn, Vergelijken (54 tabellen: 50 woordelijk + 4 samengesteld uit letterlijke citaten), Zoeken, `scripts/thkbio/rapporten.mjs` in `npm run validate`, test `biologie-thk.test.ts`.
+
+**Kleine beslissingen**
+- Icoon `Leaf`, tint roze (#be185d): de groene en blauwgroene tinten zijn al bezet (epi, zorg, celbio, Ontleedkunde THK).
+- Vaste pagina's die nog niet bestaan (Oefenen, Proefexamen, Oude vragen, Rapport) staan al in het register met een lege staat "komt binnenkort", zodat de indeling nu al klopt.
+- Dagelijkse sessie = 5 secties lezen (eerste die nog niet begrepen zijn) tot de vragenbank er is; "Mijn vakken" telt begrepen secties als "gestart".
+- Vergelijken: geen enkele tabel zelf ingevuld. Waar de samenvatting geen tabel heeft (prokaryoot/eukaryoot, aangeboren/verworven, MHC I/II, vergelijkende biologie) zijn de cellen letterlijke zinsdelen met bron; wat ontbreekt is "·". Osmoregulatie zit niet in de diergroepentabel (de samenvatting beschrijft die alleen voor vissen; aparte tabel).
+- Markers: de lijst uit de LEESMIJ plus `dia-notitie`, `herexamen` en `eigen uitwerking` (komen in de bron voor).
+- `isThkBioExamen` staat al in `lib/vakken.ts`, maar het anatomierapport (`RapportPage.tsx`) sluit Biologie-examens nog niet uit: pas nodig in fase 4 (proefexamen), en Ontleedkunde THK wijzigt diezelfde regel.
+
+### Ronde 2 (18 december 2026): vragenbank, wat als, tandfilter
+**Klaar**: bank gekopieerd (83 oude vragen, 276 stellingen, 471 begrippen; `EXAMENANALYSE_BIOLOGIE_THK.md` in de repo), Oude vragen (`/thk-bio/oud`, per zitting, labels, dia of figuurbeschrijving), Oefenen (1015 vragen: oud 83, juist/fout 276, welke-is-fout 137, begrip-MC 471, wat-als 30, labowaarden 18; filters hoofdstuk, soort, tand, klassieker, zonder twijfel, mijn fouten), Begrippen (flashcards met FSRS), Wat als? (7 netwerken, 50 ingrepen), tegel "Tandarts" op Start. Bankcontroles in `rapporten.mjs`, `bank.test.ts`, teControleren in `scripts/te_controleren.py`.
+
+**Kleine beslissingen**
+- Netwerken zonder padafleiding: elk gevolg staat letterlijk in de data met zijn kop, omdat negatieve feedback een tekenrekening onbetrouwbaar maakt. Ingrepen met < 4 gevolgen staan alleen op de pagina (geen 4-optievraag mogelijk zonder te verzinnen).
+- Labowaarden: binnen een familie zijn er soms maar 3 te onderscheiden oorzaken; de vierde optie komt dan uit een andere familie (andere as of ander orgaan), met als waarom wat die oorzaak wél zou geven.
+- Begrippen ook als meerkeuze (definitie kiezen; afleiders = definities van andere begrippen uit hetzelfde hoofdstuk, nooit één die de term noemt).
+- Flashcards: FSRS per begrip (zoals de flashcards van epidemiologie); de sessie per concept volgt in fase 4.
+- `type: 'thkbio'` alleen in logs en kaarten, niet in `VraagType` (geen wijziging in `questions.ts` nodig: het vak heeft een eigen runner en kaarten komen nooit in `SessieRunner`).
+- Tegel "Tandarts" met icoon `Stethoscope` (geen tandicoon in de gedeelde lijst; `Icoon.tsx` niet nog eens gewijzigd).
+- Oude vragen 1, 21 en 31 (geen juiste optie zonder figuur) tonen alleen de uitleg en worden niet gelogd.
+
+**Samenvoegen (18/12)**: lokaal gecommit op `thk-biologie` en origin/main (Ontleedkunde THK, Biostatistiek THK met opleidingsscheiding) samengevoegd; Biologie staat nu onder `opleiding: "tandheelkunde", jaar: "1e bachelor"` (eigen JAREN-regel weg). Niet gepusht.
+
+**Open (volgende rondes)**: SVG's voor de figuren van oude vragen 2 en 80 (en de andere figuren als eigen tekening), grafieken, rekenen, herkennen, experimenten, volgorde (fase 3), proefexamen, sessie per concept, rapport, video's (fase 4), `/analyse`, controlevragen per sectie in Lezen, de 14 items met `teControleren` nakijken.
 ## Morfologie der tanden (1e bachelor tandheelkunde, vanaf 17 december 2026)
 Opdracht: `../tandheelkunde/Morfologie der tanden/PROMPT_SITE_MORFOLOGIE.md`. Formaat van de inhoud: `src/vakken/morfologie/FORMAAT.md`.
 

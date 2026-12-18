@@ -8,12 +8,20 @@ export type ThkBiostatInstellingen = {
   examendatum: string
   startdatum: string
   lettergrootte: number
+  /** nieuwe concepten per dag in de sessie (met een examendatum soms meer, zie plan.ts) */
+  nieuwPerDag: number
+  maxPerSessie: number
+  /** blokken in de sessie (null = alle) */
+  blokken: string[] | null
 }
 
 export const THKBS_STANDAARD: ThkBiostatInstellingen = {
   examendatum: '',
   startdatum: new Date().toISOString().slice(0, 10),
   lettergrootte: 16,
+  nieuwPerDag: 8,
+  maxPerSessie: 40,
+  blokken: null,
 }
 
 export type LeesStatus = Record<string, { gelezen?: number; begrepen?: number }>

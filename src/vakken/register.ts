@@ -248,13 +248,14 @@ export const VAKKEN: VakInfo[] = [
   },
   {
     // Tandheelkunde, 1e bachelor: staat volledig los van de geneeskundevakken (eigen map, eigen kaart-id's "tbs:", kv "thkbs:*")
-    id: "thk-biostatistiek", naam: "Biostatistiek", kort: "Biostat", icon: "Sigma", basis: "/thk/biostat", sessie: "/thk/biostat", opleiding: "tandheelkunde", jaar: "1e bachelor",
+    id: "thk-biostatistiek", naam: "Biostatistiek", kort: "Biostat", icon: "Sigma", basis: "/thk/biostat", sessie: "/thk/biostat/sessie", opleiding: "tandheelkunde", jaar: "1e bachelor",
     uitleg: "Evidence-based tandheelkunde, statistiek en SPSS-uitvoer",
     paginas: [
       start("/thk/biostat"),
       lezen("/thk/biostat"), groteLijn("/thk/biostat"),
-      // later (fase 3–4), pas registreren als de pagina bestaat:
-      // oefenen("/thk/biostat/oefenen"),
+      oefenen("/thk/biostat/oefenen"),
+      { to: "/thk/biostat/oefenen?klassieker=1", label: "Klassiekers", icon: "Star", groep: "oefenen", alleenStart: true },
+      // later (fase 3b–4), pas registreren als de pagina bestaat:
       // { to: "/thk/biostat/keuzeboom", label: "Keuzeboom", icon: "GitFork", groep: "oefenen" },
       // { to: "/thk/biostat/uitvoer", label: "SPSS-uitvoer", icon: "Table2", groep: "oefenen" },
       // examen("/thk/biostat/examen"),
@@ -300,6 +301,22 @@ export const VAKKEN: VakInfo[] = [
       { to: "/morf/fdi", label: "FDI-nummering", icon: "Grid3x3", groep: "oefenen" },
       examen("/morf/examen"),
       rapport("/morf/rapport"),
+    ],
+  },
+  {
+    id: "biologie-thk", naam: "Biologie", kort: "Biologie", icon: "Leaf", basis: "/thk-bio", sessie: "/thk-bio/sessie", opleiding: "tandheelkunde", jaar: "1e bachelor",
+    uitleg: "Van molecule tot organisme: fysiologie, stamcellen en afweer",
+    paginas: [
+      start("/thk-bio"),
+      lezen("/thk-bio"), groteLijn("/thk-bio"),
+      { to: "/thk-bio/vergelijken", label: "Vergelijken", icon: "Scale", groep: "leren" },
+      { to: "/thk-bio/wat-als", label: "Wat als?", icon: "Network", groep: "leren" },
+      oefenen("/thk-bio/oefenen"),
+      { to: "/thk-bio/begrippen", label: "Begrippen", icon: "Layers", groep: "oefenen" },
+      { to: "/thk-bio/oefenen?tand=1", label: "Tandarts", icon: "Stethoscope", groep: "oefenen", alleenStart: true },
+      examen("/thk-bio/examen"),
+      { to: "/thk-bio/oud", label: "Oude vragen", icon: "Archive", groep: "examen" },
+      rapport("/thk-bio/rapport"),
     ],
   },
 ];

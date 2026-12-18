@@ -1,0 +1,4008 @@
+[
+ {
+  "id": "bt:st:H1:001",
+  "hoofdstuk": "BT1",
+  "sectie": "1.2 De vier soorten biomolecules",
+  "tekst": "Bij elke polymerisatiereactie (glycosidebinding, fosfodiësterbinding, peptidebinding, esterbinding) komt een molecule water vrij; afbraak gebeurt door hydrolyse.",
+  "juist": true,
+  "waarom": "Polymerisatie is een condensatiereactie (water komt vrij); de omgekeerde afbraak is hydrolyse.",
+  "spiegel": "bt:st:H1:002",
+  "tand": false,
+  "concepten": [
+   "condensatie-hydrolyse",
+   "polymeren"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H1:002",
+  "hoofdstuk": "BT1",
+  "sectie": "1.2 De vier soorten biomolecules",
+  "tekst": "Bij de vorming van een peptidebinding wordt een molecule water verbruikt; de afbraak van een eiwit gebeurt door condensatie.",
+  "juist": false,
+  "waarom": "Bij de vorming komt water vrij (condensatie); de afbraak gebeurt door hydrolyse.",
+  "spiegel": "bt:st:H1:001",
+  "tand": false,
+  "concepten": [
+   "condensatie-hydrolyse",
+   "polymeren"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H1:003",
+  "hoofdstuk": "BT1",
+  "sectie": "Bouw van nucleotiden en van DNA",
+  "tekst": "Adenine en guanine zijn purines: basen met twee ringen.",
+  "juist": true,
+  "waarom": "\"Pure AG\": de purines A en G hebben twee ringen; C, T en U zijn pyrimidines met één ring.",
+  "spiegel": "bt:st:H1:004",
+  "tand": false,
+  "concepten": [
+   "purines-pyrimidines"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H1:004",
+  "hoofdstuk": "BT1",
+  "sectie": "Bouw van nucleotiden en van DNA",
+  "tekst": "Cytosine en thymine zijn purines met twee ringen.",
+  "juist": false,
+  "waarom": "C en T (en U) zijn pyrimidines met één ring; alleen A en G zijn purines met twee ringen.",
+  "spiegel": "bt:st:H1:003",
+  "tand": false,
+  "concepten": [
+   "purines-pyrimidines"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H1:005",
+  "hoofdstuk": "BT1",
+  "sectie": "Bouw van nucleotiden en van DNA",
+  "tekst": "G–C vormt drie waterstofbruggen en A–T twee, waardoor een GC-rijk stuk DNA steviger gebonden is dan een AT-rijk stuk.",
+  "juist": true,
+  "waarom": "Door de drie waterstofbruggen van G–C is GC-rijk DNA steviger; AT-rijk DNA gaat makkelijker open.",
+  "spiegel": "bt:st:H1:006",
+  "tand": false,
+  "concepten": [
+   "basenparing"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H1:006",
+  "hoofdstuk": "BT1",
+  "sectie": "Bouw van nucleotiden en van DNA",
+  "tekst": "Een AT-rijk stuk DNA is steviger gebonden dan een GC-rijk stuk, omdat A–T drie waterstofbruggen vormt.",
+  "juist": false,
+  "waarom": "A–T vormt twee waterstofbruggen, G–C drie; GC-rijk DNA is dus steviger gebonden en AT-rijk DNA gaat makkelijker open.",
+  "spiegel": "bt:st:H1:005",
+  "tand": false,
+  "concepten": [
+   "basenparing"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H1:007",
+  "hoofdstuk": "BT1",
+  "sectie": "Opvouwing van DNA en epigenetica",
+  "tekst": "Twee cellen met exact dezelfde DNA-code kunnen een andere functie hebben, omdat de opvouwing bepaalt welk DNA toegankelijk (euchromatine) of afgesloten (heterochromatine) is.",
+  "juist": true,
+  "waarom": "Open euchromatine kan afgeschreven worden, sterk opgerold heterochromatine niet. Zo verschillen bv. een spiercel en een neuron met dezelfde code.",
+  "spiegel": null,
+  "tand": false,
+  "concepten": [
+   "epigenetica"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H1:008",
+  "hoofdstuk": "BT1",
+  "sectie": "Het centrale dogma: van gen tot eiwit",
+  "tekst": "Een eukaryote cel kan verschillende eiwitten uit één gen maken door de exonen via alternatieve splicing op verschillende manieren aan elkaar te zetten.",
+  "juist": true,
+  "waarom": "Eén pre-mRNA kan op verschillende manieren geknipt worden, zodat verschillende combinaties van exonen behouden blijven (oud examen).",
+  "spiegel": "bt:st:H1:009",
+  "tand": false,
+  "concepten": [
+   "alternatieve-splicing"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H1:009",
+  "hoofdstuk": "BT1",
+  "sectie": "Het centrale dogma: van gen tot eiwit",
+  "tekst": "Een eukaryote cel maakt verschillende eiwitten uit één gen door intronen te behouden of door het leesraam te verschuiven.",
+  "juist": false,
+  "waarom": "Het gebeurt door alternatieve splicing: exonen worden op verschillende manieren aan elkaar gezet. Niet door intronen te behouden of het leesraam te verschuiven.",
+  "spiegel": "bt:st:H1:008",
+  "tand": false,
+  "concepten": [
+   "alternatieve-splicing"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H1:010",
+  "hoofdstuk": "BT1",
+  "sectie": "Soorten RNA",
+  "tekst": "rRNA is een enzym dat geen eiwit is: het katalyseert de peptidebinding (peptidyltransferase-activiteit) en is dus een ribozym.",
+  "juist": true,
+  "waarom": "Katalytisch RNA heet een ribozym; het rRNA in het ribosoom katalyseert de peptidebinding.",
+  "spiegel": null,
+  "tand": false,
+  "concepten": [
+   "ribozym"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H1:011",
+  "hoofdstuk": "BT1",
+  "sectie": "Mutaties",
+  "tekst": "Bij een nonsense mutatie wordt een codon een stopcodon, wat een verkort eiwit oplevert.",
+  "juist": true,
+  "waarom": "Nonsense = stopcodon → verkort eiwit; missense = ander aminozuur; stille mutatie = zelfde aminozuur.",
+  "spiegel": "bt:st:H1:012",
+  "tand": false,
+  "concepten": [
+   "mutaties"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H1:012",
+  "hoofdstuk": "BT1",
+  "sectie": "Mutaties",
+  "tekst": "Bij een missense mutatie wordt een codon een stopcodon, wat een verkort eiwit oplevert.",
+  "juist": false,
+  "waarom": "Een missense mutatie geeft een ander aminozuur; een stopcodon ontstaat bij een nonsense mutatie.",
+  "spiegel": "bt:st:H1:011",
+  "tand": false,
+  "concepten": [
+   "mutaties"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H1:013",
+  "hoofdstuk": "BT1",
+  "sectie": "Verlies van structuur",
+  "tekst": "Hemoglobine dat uiteenvalt in vier globines is dissociatie: verlies van de quaternaire structuur, vaak omkeerbaar.",
+  "juist": true,
+  "waarom": "Bij dissociatie vallen subeenheden uiteen maar blijft de tertiaire structuur; dat is vaak omkeerbaar.",
+  "spiegel": "bt:st:H1:014",
+  "tand": false,
+  "concepten": [
+   "eiwitstructuur"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H1:014",
+  "hoofdstuk": "BT1",
+  "sectie": "Verlies van structuur",
+  "tekst": "Hemoglobine dat uiteenvalt in vier globines is een voorbeeld van denaturatie.",
+  "juist": false,
+  "waarom": "Dat is dissociatie (verlies van quaternaire structuur). Denaturatie is verlies van de tertiaire structuur, meestal onomkeerbaar (bv. een gekookt ei).",
+  "spiegel": "bt:st:H1:013",
+  "tand": false,
+  "concepten": [
+   "eiwitstructuur"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H1:015",
+  "hoofdstuk": "BT1",
+  "sectie": "Triglyceriden en vetzuren",
+  "tekst": "Onverzadigde vetzuren hebben geen dubbele bindingen en liggen daardoor dicht gestapeld, zodat ze vast zijn op kamertemperatuur.",
+  "juist": false,
+  "waarom": "Onverzadigde vetzuren hebben één of meer C=C-bindingen met een knik; ze stapelen slecht, hebben een lager smeltpunt en vormen meestal olie.",
+  "spiegel": null,
+  "tand": false,
+  "concepten": [
+   "vetzuren"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H1:016",
+  "hoofdstuk": "BT1",
+  "sectie": "Cholesterol en steroïden",
+  "tekst": "Een molecule met vier gefuseerde ringen (drie zesringen en één vijfring) herken je als een steroïd.",
+  "juist": true,
+  "waarom": "Vier ringen = steroïd (sterolkern, bv. cholesterol en steroïdhormonen). Dit herkennen is een examenvraag.",
+  "spiegel": "bt:st:H1:017",
+  "tand": false,
+  "concepten": [
+   "structuurherkenning"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H1:017",
+  "hoofdstuk": "BT1",
+  "sectie": "Cholesterol en steroïden",
+  "tekst": "Een molecule met één ring die N-atomen bevat, herken je als een steroïd.",
+  "juist": false,
+  "waarom": "Een ring met N-atomen is een base (één ring = pyrimidine, twee ringen = purine). Een steroïd heeft vier gefuseerde koolstofringen.",
+  "spiegel": "bt:st:H1:016",
+  "tand": false,
+  "concepten": [
+   "structuurherkenning"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H1:018",
+  "hoofdstuk": "BT1",
+  "sectie": "Het experiment van Miller-Urey",
+  "tekst": "Miller bootste de atmosfeer van de vroege aarde na met veel zuurstof, omdat die toen al overvloedig aanwezig was.",
+  "juist": false,
+  "waarom": "De vroege atmosfeer bevatte praktisch geen zuurstof (O₂ kwam pas later door fotosynthese); Miller gebruikte water, CH₄, NH₃ en H₂.",
+  "spiegel": null,
+  "tand": false,
+  "concepten": [
+   "miller-urey"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H1:019",
+  "hoofdstuk": "BT1",
+  "sectie": "Welk molecule was er eerst? De RNA-wereld",
+  "tekst": "Volgens de RNA-wereldhypothese ontstond RNA eerst, omdat het zowel informatie kan dragen als reacties kan katalyseren (als ribozym).",
+  "juist": true,
+  "waarom": "RNA kan de rol van DNA én van eiwitten spelen; later namen DNA de opslag en eiwitten de enzymfunctie over.",
+  "spiegel": null,
+  "tand": false,
+  "concepten": [
+   "rna-wereld"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H1:020",
+  "hoofdstuk": "BT1",
+  "sectie": "Transport over de membraan",
+  "tekst": "Bij osmose beweegt water door een semipermeabele membraan van de lage naar de hoge concentratie opgeloste stof.",
+  "juist": true,
+  "waarom": "Bij osmose beweegt water (niet de opgeloste stof), naar de kant met de hoogste concentratie opgeloste stof.",
+  "spiegel": "bt:st:H1:021",
+  "tand": false,
+  "concepten": [
+   "osmose",
+   "diffusie"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H1:021",
+  "hoofdstuk": "BT1",
+  "sectie": "Transport over de membraan",
+  "tekst": "Bij osmose beweegt de opgeloste stof van de hoge naar de lage concentratie door een semipermeabele membraan.",
+  "juist": false,
+  "waarom": "Dat beschrijft diffusie. Bij osmose kan alleen water door de membraan en gaat het van de lage naar de hoge concentratie opgeloste stof.",
+  "spiegel": "bt:st:H1:020",
+  "tand": false,
+  "concepten": [
+   "osmose",
+   "diffusie"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H1:022",
+  "hoofdstuk": "BT1",
+  "sectie": "Van prokaryoot naar eukaryoot",
+  "tekst": "De kernenvelop is ontstaan door endosymbiose: een opgenomen bacterie werd de kern.",
+  "juist": false,
+  "waarom": "De kernenvelop en het ER ontstonden wellicht uit instulpingen van de celmembraan; endosymbiose verklaart mitochondriën en chloroplasten.",
+  "spiegel": null,
+  "tand": false,
+  "concepten": [
+   "endosymbiose"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H1:023",
+  "hoofdstuk": "BT1",
+  "sectie": "Prokaryoten: bacteriën en archaea",
+  "tekst": "Tandplak is een biofilm, en een biofilm is beter bestand tegen ontsmetting en antibiotica.",
+  "juist": true,
+  "waarom": "Bacteriën leven soms in groep als biofilm; dat maakt ze resistenter, ook op medisch materiaal.",
+  "spiegel": null,
+  "tand": true,
+  "concepten": [
+   "biofilm"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H1:024",
+  "hoofdstuk": "BT1",
+  "sectie": "Protisten",
+  "tekst": "Algenbloei die het strand rood kleurt, wordt veroorzaakt door protisten (dinoflagellaten).",
+  "juist": true,
+  "waarom": "Dinoflagellaten zijn protisten; ze veroorzaken rode algenbloei en maken neurotoxines (oud examen).",
+  "spiegel": "bt:st:H1:025",
+  "tand": false,
+  "concepten": [
+   "protisten"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H1:025",
+  "hoofdstuk": "BT1",
+  "sectie": "Protisten",
+  "tekst": "Algenbloei die het strand rood kleurt, wordt veroorzaakt door bacteriën.",
+  "juist": false,
+  "waarom": "Het zijn dinoflagellaten, en die behoren tot de protisten (oud examen).",
+  "spiegel": "bt:st:H1:024",
+  "tand": false,
+  "concepten": [
+   "protisten"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H2:001",
+  "hoofdstuk": "BT2",
+  "sectie": "Celdeling en de celcyclus",
+  "tekst": "De replicatie van het DNA gebeurt in de S-fase van de celcyclus.",
+  "juist": true,
+  "waarom": "S staat voor synthese: in de S-fase wordt het DNA gerepliceerd.",
+  "spiegel": "bt:st:H2:002",
+  "tand": false,
+  "concepten": [
+   "celcyclus"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H2:002",
+  "hoofdstuk": "BT2",
+  "sectie": "Celdeling en de celcyclus",
+  "tekst": "De replicatie van het DNA gebeurt in de G2-fase van de celcyclus.",
+  "juist": false,
+  "waarom": "DNA-replicatie gebeurt in de S-fase; in G2 groeit de cel verder en begint de spindel zich te vormen.",
+  "spiegel": "bt:st:H2:001",
+  "tand": false,
+  "concepten": [
+   "celcyclus"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H2:003",
+  "hoofdstuk": "BT2",
+  "sectie": "Adhesie",
+  "tekst": "E-cadherine is typisch voor epitheel en N-cadherine voor neuraal weefsel; cellen met hetzelfde cadherine kleven sterker en sorteren zich in aparte groepen.",
+  "juist": true,
+  "waarom": "Cadherines binden homofiel (alleen met hetzelfde type), waardoor cellen met hetzelfde cadherine samen groeperen.",
+  "spiegel": "bt:st:H2:004",
+  "tand": false,
+  "concepten": [
+   "cadherine",
+   "adhesie"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H2:004",
+  "hoofdstuk": "BT2",
+  "sectie": "Adhesie",
+  "tekst": "E-cadherine is typisch voor neuraal weefsel en N-cadherine voor epitheel.",
+  "juist": false,
+  "waarom": "Omgekeerd: E-cadherine is typisch voor epitheel, N-cadherine voor neuraal weefsel.",
+  "spiegel": "bt:st:H2:003",
+  "tand": false,
+  "concepten": [
+   "cadherine",
+   "adhesie"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H2:005",
+  "hoofdstuk": "BT2",
+  "sectie": "Communicatie",
+  "tekst": "Bij endocriene communicatie is het bloed altijd de tussenstap: het signaal bereikt cellen in een ver orgaan.",
+  "juist": true,
+  "waarom": "Endocrien = via de bloedbaan naar een ver orgaan (hormonen).",
+  "spiegel": "bt:st:H2:006",
+  "tand": false,
+  "concepten": [
+   "communicatievormen"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H2:006",
+  "hoofdstuk": "BT2",
+  "sectie": "Communicatie",
+  "tekst": "Bij paracriene communicatie bereikt het signaal cellen in een ver orgaan via de bloedbaan.",
+  "juist": false,
+  "waarom": "Dat is endocriene communicatie. Paracrien werkt op naburige cellen in hetzelfde weefsel, via diffusie door het weefsel.",
+  "spiegel": "bt:st:H2:005",
+  "tand": false,
+  "concepten": [
+   "communicatievormen"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H2:007",
+  "hoofdstuk": "BT2",
+  "sectie": "Differentiatie: taakverdeling",
+  "tekst": "Cellen van een gastrula die getransplanteerd worden naar de romp van een neurula en gewoon rompweefsel worden, waren nog niet gedetermineerd.",
+  "juist": true,
+  "waarom": "De nieuwe omgeving bepaalde hun lot; ze waren hooguit gespecifieerd (labiele keuze). Oud examen.",
+  "spiegel": "bt:st:H2:008",
+  "tand": false,
+  "concepten": [
+   "specificatie-determinatie"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H2:008",
+  "hoofdstuk": "BT2",
+  "sectie": "Differentiatie: taakverdeling",
+  "tekst": "Cellen van een gastrula die getransplanteerd worden naar de romp van een neurula en gewoon rompweefsel worden, waren al gedetermineerd.",
+  "juist": false,
+  "waarom": "Een gedetermineerde cel wordt haar celtype ongeacht de omgeving. Omdat de omgeving hier het lot veranderde, waren de cellen niet gedetermineerd.",
+  "spiegel": "bt:st:H2:007",
+  "tand": false,
+  "concepten": [
+   "specificatie-determinatie"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H2:009",
+  "hoofdstuk": "BT2",
+  "sectie": "2.2 Hoe ontstond multicellulariteit in de evolutie?",
+  "tekst": "Adhesie-eiwitten zoals cadherines en integrines bestonden al bij eencelligen en kregen in meercellige dieren een nieuwe functie: cellagen samenhouden.",
+  "juist": true,
+  "waarom": "Multicellulariteit ontstond door kleine wijzigingen aan bestaande eiwitten die een nieuwe toepassing kregen (repurposing).",
+  "spiegel": null,
+  "tand": false,
+  "concepten": [
+   "repurposing",
+   "cadherine"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H2:010",
+  "hoofdstuk": "BT2",
+  "sectie": "Klieving",
+  "tekst": "Tijdens de klieving groeit het embryo niet: het aantal cellen stijgt, maar de cellen worden telkens kleiner.",
+  "juist": true,
+  "waarom": "De G1- en G2-fasen zijn kort en er is geen celgroei tijdens de interfase; het embryo blijft even groot als de zygote.",
+  "spiegel": "bt:st:H2:011",
+  "tand": false,
+  "concepten": [
+   "klieving"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H2:011",
+  "hoofdstuk": "BT2",
+  "sectie": "Klieving",
+  "tekst": "Bij klievingsdelingen groeien de cellen telkens terug aan tot de grootte van de zygote.",
+  "juist": false,
+  "waarom": "Bij klieving is er geen celgroei: de blastomeren worden telkens kleiner (oud examen).",
+  "spiegel": "bt:st:H2:010",
+  "tand": false,
+  "concepten": [
+   "klieving"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H2:012",
+  "hoofdstuk": "BT2",
+  "sectie": "De blastocyst: eerste differentiatie",
+  "tekst": "De binnenste celmassa (ICM) vormt het eigenlijke embryo, de trofoblast de placenta en andere extra-embryonale weefsels.",
+  "juist": true,
+  "waarom": "De trofoblast is de buitenste laag die het endometrium binnendringt; de ICM aan één pool vormt het embryo.",
+  "spiegel": "bt:st:H2:013",
+  "tand": false,
+  "concepten": [
+   "blastocyst"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H2:013",
+  "hoofdstuk": "BT2",
+  "sectie": "De blastocyst: eerste differentiatie",
+  "tekst": "De trofoblast vormt het eigenlijke embryo, de binnenste celmassa vormt de placenta.",
+  "juist": false,
+  "waarom": "Omgekeerd: de ICM vormt het eigenlijke embryo, de trofoblast de placenta.",
+  "spiegel": "bt:st:H2:012",
+  "tand": false,
+  "concepten": [
+   "blastocyst"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H2:014",
+  "hoofdstuk": "BT2",
+  "sectie": "De blastocyst: eerste differentiatie",
+  "tekst": "Eeneiige tweelingen kunnen ontstaan omdat de binnenste celmassa totipotent is.",
+  "juist": false,
+  "waarom": "De ICM is pluripotent (kan alle weefsels van het lichaam maken); daardoor kan elke helft nog een volledig embryo vormen, terwijl de trofoblast de placenta levert.",
+  "spiegel": null,
+  "tand": false,
+  "concepten": [
+   "stamcelpotentie",
+   "blastocyst"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H2:015",
+  "hoofdstuk": "BT2",
+  "sectie": "Gastrulatie: het bouwplan",
+  "tekst": "Bij de gastrulatie van de mens wordt eerst het definitief endoderm gevormd en pas daarna het mesoderm.",
+  "juist": true,
+  "waarom": "De eerste epiblastcellen die naar binnen migreren, duwen de hypoblast opzij en vormen het definitief endoderm; daarna nestelt het mesoderm zich ertussen.",
+  "spiegel": "bt:st:H2:016",
+  "tand": false,
+  "concepten": [
+   "gastrulatie",
+   "kiembladen"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H2:016",
+  "hoofdstuk": "BT2",
+  "sectie": "Gastrulatie: het bouwplan",
+  "tekst": "Bij de gastrulatie van de mens wordt eerst het mesoderm gevormd en pas daarna het endoderm.",
+  "juist": false,
+  "waarom": "Eerst ontstaat het definitief endoderm, daarna het mesoderm; wat overblijft van de epiblast wordt ectoderm.",
+  "spiegel": "bt:st:H2:015",
+  "tand": false,
+  "concepten": [
+   "gastrulatie",
+   "kiembladen"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H2:017",
+  "hoofdstuk": "BT2",
+  "sectie": "Gastrulatie: het bouwplan",
+  "tekst": "De tanden ontstaan uit het ectoderm.",
+  "juist": true,
+  "waarom": "Zowel het mondepitheel (glazuur) als het neurale-lijstmesenchym (dentine, pulpa, cement) is ectodermaal; alleen de ingroeiende bloedvaten zijn mesodermaal (oud examen).",
+  "spiegel": "bt:st:H2:018",
+  "tand": true,
+  "concepten": [
+   "kiembladen",
+   "tandontwikkeling"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H2:018",
+  "hoofdstuk": "BT2",
+  "sectie": "Gastrulatie: het bouwplan",
+  "tekst": "De tanden ontstaan uit het mesoderm, want dentine en pulpa komen uit mesenchym.",
+  "juist": false,
+  "waarom": "Dat mesenchym komt van de neurale lijst en is dus ectodermaal. De tanden ontstaan uit het ectoderm.",
+  "spiegel": "bt:st:H2:017",
+  "tand": true,
+  "concepten": [
+   "kiembladen",
+   "tandontwikkeling"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H2:019",
+  "hoofdstuk": "BT2",
+  "sectie": "Organogenese en neurulatie",
+  "tekst": "De chorda dorsalis is ectodermaal en vormt het volledige centrale zenuwstelsel.",
+  "juist": false,
+  "waarom": "De chorda dorsalis is een tijdelijke mesodermale streng die opgaat in de tussenwervelschijven; de ectodermale neurale buis vormt het CZS.",
+  "spiegel": null,
+  "tand": false,
+  "concepten": [
+   "neurulatie"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H2:020",
+  "hoofdstuk": "BT2",
+  "sectie": "2.4 De neurale lijst",
+  "tekst": "De neurale lijst is mesodermaal, omdat ze bot en kraakbeen van het aangezicht maakt.",
+  "juist": false,
+  "waarom": "De neurale lijst ontstaat uit het ectoderm, maar maakt toch weefsels met mesodermale kenmerken; de cellen zijn zeer plastisch.",
+  "spiegel": null,
+  "tand": true,
+  "concepten": [
+   "neurale-lijst"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H2:021",
+  "hoofdstuk": "BT2",
+  "sectie": "Epitheliale-mesenchymale transitie (EMT)",
+  "tekst": "Bij EMT verliezen cellen hun adhesiecontacten (o.a. E-cadherine), breken ze door de basale membraan en worden ze beweeglijke mesenchymale cellen.",
+  "juist": true,
+  "waarom": "EMT komt voor bij de gastrulatie, de neurale lijst, wondheling en het uitzaaien van kankercellen.",
+  "spiegel": null,
+  "tand": false,
+  "concepten": [
+   "emt"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H2:022",
+  "hoofdstuk": "BT2",
+  "sectie": "Het principe",
+  "tekst": "Een cel is competent voor een inductiesignaal zodra ze zelf de inductiefactor secreteert.",
+  "juist": false,
+  "waarom": "Secreteren is inductie (zenden). Competentie is kunnen ontvangen: de juiste receptor hebben en het signaal kunnen doorgeven (signaaltransductie).",
+  "spiegel": null,
+  "tand": false,
+  "concepten": [
+   "inductie-competentie"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H2:023",
+  "hoofdstuk": "BT2",
+  "sectie": "Tandontwikkeling: een voorbeeld van opeenvolgende, wederzijdse inductie",
+  "tekst": "Zonder mondepitheel kan er helemaal geen tand gevormd worden, ook geen dentine.",
+  "juist": true,
+  "waarom": "Zonder epitheliaal signaal is er geen condensatie, geen knop en geen dentine; epitheel en mesenchym induceren elkaar wederzijds.",
+  "spiegel": "bt:st:H2:024",
+  "tand": true,
+  "concepten": [
+   "tandontwikkeling",
+   "inductie-competentie"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H2:024",
+  "hoofdstuk": "BT2",
+  "sectie": "Tandontwikkeling: een voorbeeld van opeenvolgende, wederzijdse inductie",
+  "tekst": "Zonder mondepitheel ontstaat er nog wel dentine, alleen geen glazuur.",
+  "juist": false,
+  "waarom": "Zonder epitheliaal signaal is er geen condensatie van het mesenchym en dus helemaal niets, ook geen dentine. Beide componenten zijn nodig.",
+  "spiegel": "bt:st:H2:023",
+  "tand": true,
+  "concepten": [
+   "tandontwikkeling",
+   "inductie-competentie"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H2:025",
+  "hoofdstuk": "BT2",
+  "sectie": "Tandontwikkeling: een voorbeeld van opeenvolgende, wederzijdse inductie",
+  "tekst": "In het hoedstadium vormt zich in het epitheel de glazuurknoop, het signaalcentrum dat proliferatie en celmigratie in de tand stuurt.",
+  "juist": true,
+  "waarom": "De glazuurknoop (enamel knot) is het organiserend centrum van de tand; bij kiezen ontstaat nog een tweede.",
+  "spiegel": null,
+  "tand": true,
+  "concepten": [
+   "tandontwikkeling"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H3:001",
+  "hoofdstuk": "BT3",
+  "sectie": "3.1 Wat is een stamcel?",
+  "tekst": "Een stamcel oefent zelf geen functie uit in het orgaan: een hematopoëtische stamcel vervoert bv. geen zuurstof en doet niet mee aan de afweer.",
+  "juist": true,
+  "waarom": "Stamcellen zijn het interne herstelsysteem: ze maken nieuwe cellen wanneer die nodig zijn.",
+  "spiegel": null,
+  "tand": false,
+  "concepten": [
+   "stamcel"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H3:002",
+  "hoofdstuk": "BT3",
+  "sectie": "Symmetrische en asymmetrische deling",
+  "tekst": "Bij een asymmetrische deling maakt een stamcel één nieuwe stamcel en één dochtercel die het differentiatiepad opgaat.",
+  "juist": true,
+  "waarom": "Vóór de deling worden eiwitten aan één kant van de cel geconcentreerd, zodat ze maar in één dochter terechtkomen.",
+  "spiegel": "bt:st:H3:003",
+  "tand": false,
+  "concepten": [
+   "asymmetrische-deling",
+   "zelfvernieuwing"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H3:003",
+  "hoofdstuk": "BT3",
+  "sectie": "Symmetrische en asymmetrische deling",
+  "tekst": "Bij een asymmetrische deling maakt een stamcel twee identieke stamcellen, zodat de voorraad groeit.",
+  "juist": false,
+  "waarom": "Twee identieke dochtercellen ontstaan bij een symmetrische deling. Bij een asymmetrische deling ontstaan één stamcel en één dochter die differentieert.",
+  "spiegel": "bt:st:H3:002",
+  "tand": false,
+  "concepten": [
+   "asymmetrische-deling",
+   "zelfvernieuwing"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H3:004",
+  "hoofdstuk": "BT3",
+  "sectie": "Potentie: wat kan een stamcel nog maken?",
+  "tekst": "Een totipotente cel, zoals de zygote, kan het volledige embryo én de extra-embryonale weefsels (placenta, vliezen) maken.",
+  "juist": true,
+  "waarom": "Toti = totaal: alles, ook de placenta. Dat geldt voor de zygote en de blastomeren tot het 8-cellig stadium.",
+  "spiegel": "bt:st:H3:005",
+  "tand": false,
+  "concepten": [
+   "stamcelpotentie"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H3:005",
+  "hoofdstuk": "BT3",
+  "sectie": "Potentie: wat kan een stamcel nog maken?",
+  "tekst": "Een pluripotente cel kan alle cellen van het lichaam én de placenta maken.",
+  "juist": false,
+  "waarom": "Pluripotente cellen maken cellen van alle drie de kiembladen, maar geen extra-embryonale weefsels zoals de placenta; dat kunnen alleen totipotente cellen.",
+  "spiegel": "bt:st:H3:004",
+  "tand": false,
+  "concepten": [
+   "stamcelpotentie"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H3:006",
+  "hoofdstuk": "BT3",
+  "sectie": "Potentie: wat kan een stamcel nog maken?",
+  "tekst": "iPS-cellen zijn gereprogrammeerde lichaamscellen, die daardoor pluripotent zijn.",
+  "juist": true,
+  "waarom": "iPS = geïnduceerde pluripotente stamcellen, gemaakt uit somatische cellen door reprogrammering (oud examen).",
+  "spiegel": "bt:st:H3:007",
+  "tand": false,
+  "concepten": [
+   "ips-cellen"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H3:007",
+  "hoofdstuk": "BT3",
+  "sectie": "Potentie: wat kan een stamcel nog maken?",
+  "tekst": "iPS-cellen zijn pluripotente cellen die uit een vroeg embryo geïsoleerd worden.",
+  "juist": false,
+  "waarom": "Pluripotente cellen uit een vroeg embryo zijn embryonale stamcellen. iPS-cellen zijn gereprogrammeerde lichaamscellen.",
+  "spiegel": "bt:st:H3:006",
+  "tand": false,
+  "concepten": [
+   "ips-cellen"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H3:008",
+  "hoofdstuk": "BT3",
+  "sectie": "Waar zitten ze?",
+  "tekst": "Adulte stamcellen zijn multipotent: ze kunnen enkel de cellen van hun eigen orgaan of weefselfamilie maken.",
+  "juist": true,
+  "waarom": "Een beenmergstamcel kan geen spiercel maken, een hersenstamcel geen rode bloedcel.",
+  "spiegel": "bt:st:H3:009",
+  "tand": false,
+  "concepten": [
+   "adulte-stamcellen",
+   "stamcelpotentie"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H3:009",
+  "hoofdstuk": "BT3",
+  "sectie": "Waar zitten ze?",
+  "tekst": "Een hematopoëtische stamcel uit het beenmerg kan ook spiercellen maken.",
+  "juist": false,
+  "waarom": "Adulte stamcellen zijn multipotent: een beenmergstamcel maakt alle bloedcellen, maar geen spiercel.",
+  "spiegel": "bt:st:H3:008",
+  "tand": false,
+  "concepten": [
+   "adulte-stamcellen",
+   "stamcelpotentie"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H3:010",
+  "hoofdstuk": "BT3",
+  "sectie": "De stamcelniche",
+  "tekst": "Adulte stamcellen liggen verspreid door het hele orgaan, zodat ze overal snel kunnen herstellen.",
+  "juist": false,
+  "waarom": "Ze zitten geconcentreerd in een stamcelniche, zodat het organisme hun deling beter kan controleren; daar komen alle signalen samen.",
+  "spiegel": null,
+  "tand": false,
+  "concepten": [
+   "stamcelniche"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H3:011",
+  "hoofdstuk": "BT3",
+  "sectie": "De stamcelniche",
+  "tekst": "Dentale pulpastamcellen kunnen geen glazuur maken, omdat ze uit het neurale-lijstmesenchym komen.",
+  "juist": true,
+  "waarom": "Glazuur komt uit het epitheel; het neurale-lijstmesenchym maakte nooit glazuur. Pulpastamcellen kunnen wel pulpa en dentine maken.",
+  "spiegel": "bt:st:H3:012",
+  "tand": true,
+  "concepten": [
+   "pulpastamcellen",
+   "glazuur"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H3:012",
+  "hoofdstuk": "BT3",
+  "sectie": "De stamcelniche",
+  "tekst": "Dentale pulpastamcellen kunnen alle componenten van de tand maken, ook het glazuur.",
+  "juist": false,
+  "waarom": "Ze kunnen pulpa en dentine maken, maar geen glazuur: glazuur komt uit het epitheel, de pulpastamcellen uit het neurale-lijstmesenchym.",
+  "spiegel": "bt:st:H3:011",
+  "tand": true,
+  "concepten": [
+   "pulpastamcellen",
+   "glazuur"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H3:013",
+  "hoofdstuk": "BT3",
+  "sectie": "3.3 Embryonale stamcellen",
+  "tekst": "Humane embryonale stamcellen worden na transplantatie niet afgestoten, omdat ze pluripotent zijn.",
+  "juist": false,
+  "waarom": "Cellen afgeleid van ESC hebben een andere genetische achtergrond dan de patiënt en worden afgestoten; daarbij komen nog ethische bezwaren. Daarom worden ze vooral in onderzoek gebruikt.",
+  "spiegel": null,
+  "tand": false,
+  "concepten": [
+   "embryonale-stamcellen"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H3:014",
+  "hoofdstuk": "BT3",
+  "sectie": "Gurdon: klonen van kikkers (1962)",
+  "tekst": "Het kerntransplantatie-experiment van Gurdon toonde aan dat een gedifferentieerde cel al haar genetische informatie behoudt.",
+  "juist": true,
+  "waarom": "Uit een eicel met de kern van een darmepitheelcel groeiden nieuwe kikkers: differentiatie is omkeerbaar en er gaan geen genen verloren.",
+  "spiegel": "bt:st:H3:015",
+  "tand": false,
+  "concepten": [
+   "reprogrammering",
+   "klonen"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H3:015",
+  "hoofdstuk": "BT3",
+  "sectie": "Gurdon: klonen van kikkers (1962)",
+  "tekst": "Het kerntransplantatie-experiment van Gurdon toonde aan dat differentiatie onomkeerbaar is, omdat gedifferentieerde cellen de genen verliezen die ze niet nodig hebben.",
+  "juist": false,
+  "waarom": "Er groeiden wél nieuwe kikkers uit de kern van een gedifferentieerde cel: die cel behoudt al haar genetische informatie en differentiatie is omkeerbaar.",
+  "spiegel": "bt:st:H3:014",
+  "tand": false,
+  "concepten": [
+   "reprogrammering",
+   "klonen"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H3:016",
+  "hoofdstuk": "BT3",
+  "sectie": "Yamanaka: geïnduceerde pluripotente stamcellen (2006)",
+  "tekst": "Takahashi en Yamanaka hadden maar vier transcriptiefactoren nodig om fibroblasten te reprogrammeren tot iPS-cellen: Oct4, Sox2, Klf4 en c-Myc.",
+  "juist": true,
+  "waarom": "Dit zijn de iPS-reprogrammeringsfactoren; Gurdon en Yamanaka deelden in 2012 de Nobelprijs.",
+  "spiegel": null,
+  "tand": false,
+  "concepten": [
+   "ips-cellen",
+   "reprogrammering"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H3:017",
+  "hoofdstuk": "BT3",
+  "sectie": "Yamanaka: geïnduceerde pluripotente stamcellen (2006)",
+  "tekst": "Rode bloedcellen kunnen in het labo niet gebruikt worden om (via reprogrammering) rode bloedcellen te maken, omdat ze geen celkern hebben.",
+  "juist": true,
+  "waarom": "Zonder kern valt er niets te reprogrammeren; ze zijn volledig gedifferentieerd en delen niet (oud examen).",
+  "spiegel": "bt:st:H3:018",
+  "tand": false,
+  "concepten": [
+   "ips-cellen"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H3:018",
+  "hoofdstuk": "BT3",
+  "sectie": "Yamanaka: geïnduceerde pluripotente stamcellen (2006)",
+  "tekst": "Beenmergstamcellen kunnen in het labo niet gebruikt worden om rode bloedcellen te maken.",
+  "juist": false,
+  "waarom": "Beenmergstamcellen, embryonale stamcellen en iPS-cellen kunnen wel bloedcellen maken. Alleen rode bloedcellen zelf kunnen het niet: ze hebben geen kern.",
+  "spiegel": "bt:st:H3:017",
+  "tand": false,
+  "concepten": [
+   "ips-cellen"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H3:019",
+  "hoofdstuk": "BT3",
+  "sectie": "Yamanaka: geïnduceerde pluripotente stamcellen (2006)",
+  "tekst": "iPS-cellen gemaakt uit cellen van mesodermale oorsprong differentiëren achteraf makkelijker naar mesodermale celtypes.",
+  "juist": true,
+  "waarom": "Men wijt dat aan een epigenetisch geheugen dat bij de reprogrammering niet volledig gewist wordt.",
+  "spiegel": null,
+  "tand": false,
+  "concepten": [
+   "ips-cellen",
+   "epigenetica"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H3:020",
+  "hoofdstuk": "BT3",
+  "sectie": "3.5 Genome editing met CRISPR/Cas9",
+  "tekst": "NHEJ is de meest voorkomende herstelroute na een dubbelstrengbreuk; ze is onnauwkeurig en kan via kleine indels een gen uitschakelen.",
+  "juist": true,
+  "waarom": "Bij NHEJ worden de uiteinden gewoon weer aan elkaar geplakt.",
+  "spiegel": "bt:st:H3:021",
+  "tand": false,
+  "concepten": [
+   "crispr",
+   "dna-herstel"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H3:021",
+  "hoofdstuk": "BT3",
+  "sectie": "3.5 Genome editing met CRISPR/Cas9",
+  "tekst": "HDR plakt de uiteinden van een dubbelstrengbreuk gewoon weer aan elkaar en veroorzaakt zo kleine indels.",
+  "juist": false,
+  "waarom": "Dat is NHEJ. HDR gebruikt een (toegevoegd) matrijs-DNA als voorbeeld en maakt een precieze wijziging, bv. om een mutatie te herstellen.",
+  "spiegel": "bt:st:H3:020",
+  "tand": false,
+  "concepten": [
+   "crispr",
+   "dna-herstel"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H3:022",
+  "hoofdstuk": "BT3",
+  "sectie": "Organoïden",
+  "tekst": "Organoïden zijn vandaag al klinisch toepasbaar om zieke organen te vervangen.",
+  "juist": false,
+  "waarom": "Organoïden zijn (nog) niet klinisch toepasbaar: ze hebben geen bloedvaten, worden niet groter dan een erwtje en zijn sterk variabel. Ze zijn wel een goed onderzoeksmodel.",
+  "spiegel": null,
+  "tand": false,
+  "concepten": [
+   "organoiden"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H3:023",
+  "hoofdstuk": "BT3",
+  "sectie": "Adulte stamcellen: alleen delen van de tand",
+  "tekst": "Stamcellen uit de dentale follikel van een wijsheidstand kunnen cement en parodontaal ligament maken.",
+  "juist": true,
+  "waarom": "Ze differentiëren tot osteoblasten en odontoblasten. Zoals alle adulte stamcellen uit de tand maken ze alleen mesenchymale weefsels.",
+  "spiegel": null,
+  "tand": true,
+  "concepten": [
+   "tandregeneratie"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H3:024",
+  "hoofdstuk": "BT3",
+  "sectie": "Een volledige tand: het twee-componentensysteem nabootsen",
+  "tekst": "Bij muizen gaf alleen een hoge densiteit van epitheel- en mesenchymcellen, elk in hun eigen compartiment van een druppel collageen, een tandkiem.",
+  "juist": true,
+  "waarom": "Zo werd de wederzijdse inductie tussen epitheel en mesenchym nagebootst; ingeplant groeide de kiem uit tot een volledige tand.",
+  "spiegel": "bt:st:H3:025",
+  "tand": true,
+  "concepten": [
+   "tandregeneratie",
+   "tandontwikkeling"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H3:025",
+  "hoofdstuk": "BT3",
+  "sectie": "Een volledige tand: het twee-componentensysteem nabootsen",
+  "tekst": "Bij muizen gaf het door elkaar mengen van epitheel- en mesenchymcellen in collageen een tandkiem.",
+  "juist": false,
+  "waarom": "Door elkaar gemengd gaf geen tand; alleen een hoge densiteit van beide celtypes, elk in hun eigen compartiment, gaf een tandkiem.",
+  "spiegel": "bt:st:H3:024",
+  "tand": true,
+  "concepten": [
+   "tandregeneratie",
+   "tandontwikkeling"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H4:001",
+  "hoofdstuk": "BT4",
+  "sectie": "4.1 Organisatie van het zenuwstelsel",
+  "tekst": "Het autonoom zenuwstelsel stuurt gladde spieren, hartspier en klieren; het somatisch zenuwstelsel stuurt de skeletspieren.",
+  "juist": true,
+  "waarom": "Het somatisch zenuwstelsel staat onder controle van de wil; het autonome (sympathisch en parasympathisch) niet.",
+  "spiegel": null,
+  "tand": false,
+  "concepten": [
+   "autonoom-zenuwstelsel"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H4:002",
+  "hoofdstuk": "BT4",
+  "sectie": "Gliale cellen",
+  "tekst": "Oligodendrocyten maken de myelineschede in het CZS, Schwanncellen in het PZS.",
+  "juist": true,
+  "waarom": "Ezelsbrug: Schwann = Système périphérique, Oligodendrocyt = Onder de schedel. Eén oligodendrocyt myeliniseert meerdere axonen.",
+  "spiegel": "bt:st:H4:003",
+  "tand": false,
+  "concepten": [
+   "gliacellen",
+   "myeline"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H4:003",
+  "hoofdstuk": "BT4",
+  "sectie": "Gliale cellen",
+  "tekst": "Schwanncellen maken de myelineschede in het CZS, oligodendrocyten in het PZS.",
+  "juist": false,
+  "waarom": "Omgekeerd: oligodendrocyten myeliniseren in het CZS, Schwanncellen in het PZS.",
+  "spiegel": "bt:st:H4:002",
+  "tand": false,
+  "concepten": [
+   "gliacellen",
+   "myeline"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H4:004",
+  "hoofdstuk": "BT4",
+  "sectie": "4.3 De rustpotentiaal",
+  "tekst": "De Na⁺/K⁺-pomp pompt per cyclus 3 Na⁺ naar buiten en 2 K⁺ naar binnen.",
+  "juist": true,
+  "waarom": "De cel verliest zo netto één positieve lading per cyclus, en vooral: de pomp onderhoudt de concentratiegradiënten (veel K⁺ binnen, veel Na⁺ buiten).",
+  "spiegel": "bt:st:H4:005",
+  "tand": false,
+  "concepten": [
+   "rustpotentiaal",
+   "na-k-pomp"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H4:005",
+  "hoofdstuk": "BT4",
+  "sectie": "4.3 De rustpotentiaal",
+  "tekst": "De Na⁺/K⁺-pomp pompt per cyclus 3 K⁺ naar binnen en 2 Na⁺ naar buiten.",
+  "juist": false,
+  "waarom": "Het is 3 Na⁺ naar buiten en 2 K⁺ naar binnen.",
+  "spiegel": "bt:st:H4:004",
+  "tand": false,
+  "concepten": [
+   "rustpotentiaal",
+   "na-k-pomp"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H4:006",
+  "hoofdstuk": "BT4",
+  "sectie": "Graduele potentialen",
+  "tekst": "Graduele potentialen ontstaan door de opening van ligand-afhankelijke kanalen op de dendrieten.",
+  "juist": true,
+  "waarom": "Bindt een neurotransmitter op een ligand-afhankelijk kanaal, dan gaat het open en verandert de membraanpotentiaal plaatselijk een beetje (oud examen).",
+  "spiegel": "bt:st:H4:007",
+  "tand": false,
+  "concepten": [
+   "graduele-potentiaal",
+   "ionkanalen"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H4:007",
+  "hoofdstuk": "BT4",
+  "sectie": "Graduele potentialen",
+  "tekst": "Graduele potentialen ontstaan door de opening van spanningsafhankelijke kanalen.",
+  "juist": false,
+  "waarom": "Spanningsafhankelijke kanalen horen bij de actiepotentiaal. Graduele potentialen ontstaan door de opening van ligand-afhankelijke kanalen.",
+  "spiegel": "bt:st:H4:006",
+  "tand": false,
+  "concepten": [
+   "graduele-potentiaal",
+   "ionkanalen"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H4:008",
+  "hoofdstuk": "BT4",
+  "sectie": "Synaptische integratie (summatie)",
+  "tekst": "Bij spatiale summatie vuurt één synaps snel na elkaar, zodat opeenvolgende EPSP's optellen.",
+  "juist": false,
+  "waarom": "Dat is temporele summatie. Bij spatiale summatie produceren verschillende synapsen tegelijk EPSP's die samen optellen.",
+  "spiegel": null,
+  "tand": false,
+  "concepten": [
+   "summatie"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H4:009",
+  "hoofdstuk": "BT4",
+  "sectie": "Synaptische integratie (summatie)",
+  "tekst": "Bij een rustpotentiaal van −70 mV en een drempel van −55 mV geven twee gelijktijdige EPSP's van +8 mV en +6 mV (zonder IPSP) een actiepotentiaal.",
+  "juist": false,
+  "waarom": "−70 + 8 + 6 = −56 mV: nog 1 mV onder de drempel, dus geen actiepotentiaal. Reken het altijd uit (werkzitting).",
+  "spiegel": null,
+  "tand": false,
+  "concepten": [
+   "summatie",
+   "drempelwaarde"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H4:010",
+  "hoofdstuk": "BT4",
+  "sectie": "Kenmerken",
+  "tekst": "Een sterkere prikkel wordt gecodeerd door een hogere frequentie van actiepotentialen, niet door grotere actiepotentialen.",
+  "juist": true,
+  "waarom": "Een actiepotentiaal is alles-of-niets en heeft altijd dezelfde amplitude; sterkte zit in het aantal per seconde.",
+  "spiegel": "bt:st:H4:011",
+  "tand": false,
+  "concepten": [
+   "actiepotentiaal",
+   "alles-of-niets"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H4:011",
+  "hoofdstuk": "BT4",
+  "sectie": "Kenmerken",
+  "tekst": "Een sterkere prikkel geeft een actiepotentiaal met een grotere amplitude.",
+  "juist": false,
+  "waarom": "Actiepotentialen hebben altijd dezelfde amplitude (alles-of-niets); een sterkere prikkel geeft meer actiepotentialen per seconde.",
+  "spiegel": "bt:st:H4:010",
+  "tand": false,
+  "concepten": [
+   "actiepotentiaal",
+   "alles-of-niets"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H4:012",
+  "hoofdstuk": "BT4",
+  "sectie": "Kenmerken",
+  "tekst": "Een actiepotentiaal start aan de overgang van cellichaam naar axon (axonheuvel, initieel segment).",
+  "juist": true,
+  "waarom": "Daar is de drempel het laagst en komt alle opgetelde informatie samen (oud examen).",
+  "spiegel": "bt:st:H4:013",
+  "tand": false,
+  "concepten": [
+   "actiepotentiaal"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H4:013",
+  "hoofdstuk": "BT4",
+  "sectie": "Kenmerken",
+  "tekst": "Een actiepotentiaal start in de dendrieten, waar de prikkels binnenkomen.",
+  "juist": false,
+  "waarom": "Op de dendrieten ontstaan graduele potentialen; de actiepotentiaal start aan de basis van het axon (initieel segment).",
+  "spiegel": "bt:st:H4:012",
+  "tand": false,
+  "concepten": [
+   "actiepotentiaal"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H4:014",
+  "hoofdstuk": "BT4",
+  "sectie": "4.6 Impulsgeleiding",
+  "tekst": "Bij saltatorische geleiding springt de actiepotentiaal van knoop van Ranvier naar knoop van Ranvier, wat de geleiding veel sneller maakt.",
+  "juist": true,
+  "waarom": "Alleen in de knopen zitten de kanalen; op de geïsoleerde stukken is geen ionentransport nodig (sneller en zuiniger).",
+  "spiegel": null,
+  "tand": false,
+  "concepten": [
+   "impulsgeleiding",
+   "myeline"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H4:015",
+  "hoofdstuk": "BT4",
+  "sectie": "4.7 De synaps",
+  "tekst": "De meeste synapsen bij vertebraten zijn elektrische synapsen via gap junctions.",
+  "juist": false,
+  "waarom": "Bij vertebraten zijn de meeste synapsen chemisch. Elektrische synapsen komen vooral voor bij invertebraten en in hersenen in ontwikkeling.",
+  "spiegel": null,
+  "tand": false,
+  "concepten": [
+   "synaps"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H4:016",
+  "hoofdstuk": "BT4",
+  "sectie": "Neurotransmitters",
+  "tekst": "De werking van acetylcholine kan versterkt worden door minder acetylcholinesterase in de synaptische spleet.",
+  "juist": true,
+  "waarom": "ACh wordt dan minder snel afgebroken en blijft langer aanwezig; een AChE-remmer verhoogt zo de skeletspiercontracties (oud examen).",
+  "spiegel": "bt:st:H4:017",
+  "tand": false,
+  "concepten": [
+   "acetylcholine"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H4:017",
+  "hoofdstuk": "BT4",
+  "sectie": "Neurotransmitters",
+  "tekst": "De werking van acetylcholine kan versterkt worden door meer K⁺-kanalen in het postsynaptische membraan.",
+  "juist": false,
+  "waarom": "Meer K⁺-kanalen zou juist hyperpolariseren. Versterken gebeurt door minder acetylcholinesterase, zodat ACh langer in de spleet blijft.",
+  "spiegel": "bt:st:H4:016",
+  "tand": false,
+  "concepten": [
+   "acetylcholine"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H4:018",
+  "hoofdstuk": "BT4",
+  "sectie": "Neurotransmitters",
+  "tekst": "Het blokkeren van acetylcholinereceptoren in het hart vertraagt de hartslag.",
+  "juist": false,
+  "waarom": "ACh vertraagt via de nervus vagus de hartslag; blokkeren van de ACh-receptoren in het hart versnelt dus de hartslag.",
+  "spiegel": null,
+  "tand": false,
+  "concepten": [
+   "acetylcholine",
+   "parasympathicus"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H4:019",
+  "hoofdstuk": "BT4",
+  "sectie": "4.8 Verdoving: hoe stop je een zenuwimpuls?",
+  "tekst": "Lidocaïne blokkeert de spanningsafhankelijke Na⁺-kanalen, zodat er geen stijgende fase en dus geen actiepotentiaal ontstaat.",
+  "juist": true,
+  "waarom": "Ook als de drempel bereikt wordt, volgt er geen actiepotentiaal en geraakt de pijnprikkel niet tot in de hersenen.",
+  "spiegel": "bt:st:H4:020",
+  "tand": true,
+  "concepten": [
+   "lidocaine",
+   "ionkanalen"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H4:020",
+  "hoofdstuk": "BT4",
+  "sectie": "4.8 Verdoving: hoe stop je een zenuwimpuls?",
+  "tekst": "Lidocaïne verdooft door de ligand-afhankelijke kanalen op de dendrieten te blokkeren.",
+  "juist": false,
+  "waarom": "Lidocaïne gaat op het spanningsafhankelijke Na⁺-kanaal zitten en blokkeert zo de stijgende fase van de actiepotentiaal.",
+  "spiegel": "bt:st:H4:019",
+  "tand": true,
+  "concepten": [
+   "lidocaine",
+   "ionkanalen"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H4:021",
+  "hoofdstuk": "BT4",
+  "sectie": "4.9 Habituatie en verslaving",
+  "tekst": "Door langdurig cocaïnegebruik verhoogt het postsynaptische neuron het aantal dopaminereceptoren.",
+  "juist": false,
+  "waarom": "Door de aangehouden overstimulatie vermindert het postsynaptische neuron het aantal dopaminereceptoren (habituatie); daardoor volstaat de normale hoeveelheid dopamine niet meer.",
+  "spiegel": null,
+  "tand": false,
+  "concepten": [
+   "verslaving",
+   "habituatie"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H4:022",
+  "hoofdstuk": "BT4",
+  "sectie": "Het ruggenmerg",
+  "tekst": "De cellichamen van de sensorische neuronen liggen in het dorsale wortelganglion, buiten het ruggenmerg.",
+  "juist": true,
+  "waarom": "Sensorisch komt dorsaal binnen met het cellichaam buiten het merg; motorisch gaat ventraal buiten met het cellichaam in de ventrale grijze stof.",
+  "spiegel": "bt:st:H4:023",
+  "tand": false,
+  "concepten": [
+   "ruggenmerg"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H4:023",
+  "hoofdstuk": "BT4",
+  "sectie": "Het ruggenmerg",
+  "tekst": "De cellichamen van de motorneuronen liggen in het dorsale wortelganglion.",
+  "juist": false,
+  "waarom": "In het dorsale wortelganglion liggen de cellichamen van de sensorische neuronen; die van de motorneuronen liggen in de ventrale grijze stof van het ruggenmerg.",
+  "spiegel": "bt:st:H4:022",
+  "tand": false,
+  "concepten": [
+   "ruggenmerg"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H4:024",
+  "hoofdstuk": "BT4",
+  "sectie": "Reflexen",
+  "tekst": "De kniestrekreflex is monosynaptisch: het sensorische neuron schakelt rechtstreeks op het motorneuron van de quadriceps, zonder interneuron.",
+  "juist": true,
+  "waarom": "Alleen de remming van de buigspier verloopt via een (inhiberend) interneuron; bij de meeste andere reflexen zit er wel een interneuron tussen.",
+  "spiegel": null,
+  "tand": false,
+  "concepten": [
+   "reflex"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H4:025",
+  "hoofdstuk": "BT4",
+  "sectie": "Autonoom (vegetatief) zenuwstelsel",
+  "tekst": "In een autonome baan geeft het preganglionaire neuron acetylcholine vrij, en het sympathische postganglionaire neuron vooral noradrenaline.",
+  "juist": true,
+  "waarom": "Preganglionair is het in beide systemen ACh; postganglionair is het sympathisch noradrenaline en parasympathisch acetylcholine (werkzitting).",
+  "spiegel": null,
+  "tand": false,
+  "concepten": [
+   "autonoom-zenuwstelsel"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H4:026",
+  "hoofdstuk": "BT4",
+  "sectie": "Autonoom (vegetatief) zenuwstelsel",
+  "tekst": "Bij activatie van de sympathicus stopt de speekselsecretie, wat een droge mond geeft.",
+  "juist": true,
+  "waarom": "Sympathisch (vecht of vlucht) remt de speekselsecretie; parasympathisch (rust en verteer) stimuleert ze.",
+  "spiegel": null,
+  "tand": true,
+  "concepten": [
+   "autonoom-zenuwstelsel",
+   "speeksel"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H5:001",
+  "hoofdstuk": "BT5",
+  "sectie": "5.1 Soorten sensorische receptoren",
+  "tekst": "Exteroreceptoren registreren interne stimuli zoals de bloeddruk en de pH van het bloed.",
+  "juist": false,
+  "waarom": "Interne stimuli (bloeddruk, pijn, pH van het bloed) worden door interoreceptoren geregistreerd; exteroreceptoren registreren externe stimuli (zien, horen, proeven, beweging).",
+  "spiegel": null,
+  "tand": false,
+  "concepten": [
+   "sensorische-receptor"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H5:002",
+  "hoofdstuk": "BT5",
+  "sectie": "5.2 Van stimulus naar actiepotentiaal",
+  "tekst": "Een sterkere stimulus geeft in het sensorische neuron actiepotentialen van dezelfde grootte, maar met een hogere frequentie.",
+  "juist": true,
+  "waarom": "De receptorpotentiaal is gradueel, maar actiepotentialen zijn alles-of-niets: een sterkere prikkel (bv. bloemen van dichterbij ruiken) verhoogt de frequentie.",
+  "spiegel": "bt:st:H5:003",
+  "tand": false,
+  "concepten": [
+   "receptorpotentiaal",
+   "actiepotentiaal-frequentie"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H5:003",
+  "hoofdstuk": "BT5",
+  "sectie": "5.2 Van stimulus naar actiepotentiaal",
+  "tekst": "Een sterkere stimulus geeft in het sensorische neuron grotere actiepotentialen.",
+  "juist": false,
+  "waarom": "Actiepotentialen hebben altijd dezelfde grootte; een sterkere stimulus geeft een hogere frequentie (alleen de receptorpotentiaal is gradueel).",
+  "spiegel": "bt:st:H5:002",
+  "tand": false,
+  "concepten": [
+   "receptorpotentiaal",
+   "actiepotentiaal-frequentie"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H5:004",
+  "hoofdstuk": "BT5",
+  "sectie": "5.2 Van stimulus naar actiepotentiaal",
+  "tekst": "Bij een rustpotentiaal van −70 mV en een drempel van −55 mV geeft een receptorpotentiaal van 10 mV geen actiepotentiaal.",
+  "juist": true,
+  "waarom": "10 mV depolarisatie brengt de membraan maar tot −60 mV: de drempel (−55 mV) wordt niet bereikt. Het gaat om het bereiken van de drempel.",
+  "spiegel": "bt:st:H5:005",
+  "tand": false,
+  "concepten": [
+   "receptorpotentiaal",
+   "drempel"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H5:005",
+  "hoofdstuk": "BT5",
+  "sectie": "5.2 Van stimulus naar actiepotentiaal",
+  "tekst": "Bij een rustpotentiaal van −70 mV en een drempel van −55 mV geeft elke receptorpotentiaal, ook een van 10 mV, een actiepotentiaal, omdat de membraan depolariseert.",
+  "juist": false,
+  "waarom": "Een depolarisatie van 10 mV geeft −60 mV: de drempel van −55 mV wordt niet gehaald, dus geen actiepotentiaal. Pas vanaf 15 mV wordt de drempel bereikt.",
+  "spiegel": "bt:st:H5:004",
+  "tand": false,
+  "concepten": [
+   "receptorpotentiaal",
+   "drempel"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H5:006",
+  "hoofdstuk": "BT5",
+  "sectie": "Pijn en temperatuur: TRP-kanalen",
+  "tekst": "Vicks met menthol op je borst voelt koud doordat menthol de koude-TRP's (TRPM8) van thermoreceptoren activeert.",
+  "juist": true,
+  "waarom": "Menthol activeert het koude-TRP-kanaal (TRPM8): de thermoreceptoren geven 'koud' door, zonder dat het echt koud is (oud examen).",
+  "spiegel": "bt:st:H5:007",
+  "tand": false,
+  "concepten": [
+   "trp-kanalen",
+   "menthol"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H5:007",
+  "hoofdstuk": "BT5",
+  "sectie": "Pijn en temperatuur: TRP-kanalen",
+  "tekst": "Vicks met menthol op je borst voelt koud doordat menthol chemoreceptoren prikkelt.",
+  "juist": false,
+  "waarom": "Het juiste antwoord op het oude examen is: koud, via thermoreceptoren. Menthol activeert het koude-TRP (TRPM8) in thermoreceptoren.",
+  "spiegel": "bt:st:H5:006",
+  "tand": false,
+  "concepten": [
+   "trp-kanalen",
+   "menthol"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H5:008",
+  "hoofdstuk": "BT5",
+  "sectie": "Pijn en temperatuur: TRP-kanalen",
+  "tekst": "Capsaïcine uit chilipeper stimuleert de TRP-kanalen die normaal op hitte reageren (TRPV1), zonder dat er echte weefselschade of temperatuurstijging nodig is.",
+  "juist": true,
+  "waarom": "Capsaïcine opent TRPV1, het sensorische neuron depolariseert en de hersenen interpreteren dat als hitte: 'je mond staat niet in brand'.",
+  "spiegel": "bt:st:H5:009",
+  "tand": true,
+  "concepten": [
+   "trp-kanalen",
+   "capsaicine"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H5:009",
+  "hoofdstuk": "BT5",
+  "sectie": "Pijn en temperatuur: TRP-kanalen",
+  "tekst": "Spaanse peper voelt heet omdat capsaïcine de temperatuur in de mond echt boven 43 °C doet stijgen.",
+  "juist": false,
+  "waarom": "De mond wordt niet echt warmer: capsaïcine activeert het hitte-TRP (TRPV1), en de hersenen interpreteren de stimulus fout als hitte.",
+  "spiegel": "bt:st:H5:008",
+  "tand": true,
+  "concepten": [
+   "trp-kanalen",
+   "capsaicine"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H5:010",
+  "hoofdstuk": "BT5",
+  "sectie": "Andere mechanoreceptoren",
+  "tekst": "Baroreceptoren in de sinus caroticus en de aortaboog zijn mechanoreceptoren die reageren op de uitrekking van de vaatwand.",
+  "juist": true,
+  "waarom": "Rekt de vaatwand uit, dan openen rekgevoelige kanalen en depolariseren de baroreceptoren: hoe hoger de druk, hoe hoger de vuurfrequentie.",
+  "spiegel": "bt:st:H5:011",
+  "tand": false,
+  "concepten": [
+   "baroreceptor",
+   "mechanoreceptor"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H5:011",
+  "hoofdstuk": "BT5",
+  "sectie": "Andere mechanoreceptoren",
+  "tekst": "Baroreceptoren zijn chemoreceptoren die de samenstelling van het bloed meten.",
+  "juist": false,
+  "waarom": "Baroreceptoren zijn mechanoreceptoren (oud examen): ze meten de bloeddruk via de uitrekking van de vaatwand.",
+  "spiegel": "bt:st:H5:010",
+  "tand": false,
+  "concepten": [
+   "baroreceptor",
+   "mechanoreceptor"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H5:012",
+  "hoofdstuk": "BT5",
+  "sectie": "Andere mechanoreceptoren",
+  "tekst": "Hoe groter de druk op een tand, hoe groter de depolarisatie van de mechanoreceptoren in het parodontaal ligament en hoe meer actiepotentialen.",
+  "juist": true,
+  "waarom": "Ook de receptoren in het parodontaal ligament geven een graduele receptorpotentiaal; een sterkere prikkel geeft meer actiepotentialen.",
+  "spiegel": null,
+  "tand": true,
+  "concepten": [
+   "mechanoreceptor",
+   "parodontaal-ligament"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H5:013",
+  "hoofdstuk": "BT5",
+  "sectie": "Smaak",
+  "tekst": "Een smaakcel is geen zenuwcel: ze vuurt zelf geen actiepotentialen, maar zet neurotransmitter vrij op een sensorisch neuron.",
+  "juist": true,
+  "waarom": "De smaakcel heeft geen axon; de actiepotentialen ontstaan pas in het sensorische neuron dat ze bezenuwt.",
+  "spiegel": "bt:st:H5:014",
+  "tand": true,
+  "concepten": [
+   "smaakcel",
+   "actiepotentiaal-frequentie"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H5:014",
+  "hoofdstuk": "BT5",
+  "sectie": "Smaak",
+  "tekst": "Een stof die de bitterreceptoren van een smaakcel blokkeert, verhindert dat die smaakcel een actiepotentiaal genereert.",
+  "juist": false,
+  "waarom": "De smaakcel maakt sowieso geen actiepotentialen. De blokkering verhindert de vrijzetting van neurotransmitter, zodat het sensorische neuron geen actiepotentialen meer maakt.",
+  "spiegel": "bt:st:H5:013",
+  "tand": true,
+  "concepten": [
+   "smaakcel",
+   "actiepotentiaal-frequentie"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H5:015",
+  "hoofdstuk": "BT5",
+  "sectie": "Smaak",
+  "tekst": "Zout en zuur worden rechtstreeks via ionkanalen waargenomen; zoet, bitter en umami via G-proteïnegekoppelde receptoren.",
+  "juist": true,
+  "waarom": "Bij zout stromen Na⁺-ionen de smaakcel binnen; zoet, bitter en umami binden op smaakspecifieke GPCR's die een signaaltransductie starten.",
+  "spiegel": "bt:st:H5:016",
+  "tand": true,
+  "concepten": [
+   "smaakcel",
+   "basissmaken"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H5:016",
+  "hoofdstuk": "BT5",
+  "sectie": "Smaak",
+  "tekst": "Zout wordt waargenomen via een G-proteïnegekoppelde receptor, net zoals zoet en bitter.",
+  "juist": false,
+  "waarom": "Zout (en zuur) gaan rechtstreeks via ionkanalen: Na⁺ stroomt de smaakcel in en depolariseert ze. Alleen zoet, bitter en umami werken via GPCR's.",
+  "spiegel": "bt:st:H5:015",
+  "tand": true,
+  "concepten": [
+   "smaakcel",
+   "basissmaken"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H5:017",
+  "hoofdstuk": "BT5",
+  "sectie": "Geur",
+  "tekst": "Een geurreceptorcel is, net als een smaakcel, een epitheelcel zonder axon die neurotransmitter vrijzet op een sensorisch neuron.",
+  "juist": false,
+  "waarom": "De geurreceptorcel is zelf een neuron dat rechtstreeks naar de hersenen projecteert en een synaps maakt in de olfactorische lob; alleen de smaakcel is een epitheelcel tussen stimulus en neuron.",
+  "spiegel": null,
+  "tand": false,
+  "concepten": [
+   "geur",
+   "smaakcel"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H5:018",
+  "hoofdstuk": "BT5",
+  "sectie": "pH-homeostase",
+  "tekst": "Bij hypoventilatie verzuren bloed en cerebrospinaal vocht door CO₂, waarop chemoreceptoren in de hersenstam de ademhaling versnellen.",
+  "juist": true,
+  "waarom": "CO₂ vormt met water koolzuur; de geprikkelde chemoreceptoren in de hersenstam stimuleren de ademhalingsspieren zodat meer CO₂ wordt uitgeademd.",
+  "spiegel": null,
+  "tand": false,
+  "concepten": [
+   "ph-chemoreceptoren"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H5:019",
+  "hoofdstuk": "BT5",
+  "sectie": "Van oogvlek tot cameraoog",
+  "tekst": "De cameraogen van koppotigen en van chordadieren zijn onafhankelijk van elkaar ontstaan: convergente evolutie.",
+  "juist": true,
+  "waarom": "De gemeenschappelijke voorouder van octopus en mens (±600 miljoen jaar geleden) had nog geen ogen; beeldvormende ogen ontstonden onafhankelijk in vier fyla.",
+  "spiegel": null,
+  "tand": false,
+  "concepten": [
+   "convergente-evolutie"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H5:020",
+  "hoofdstuk": "BT5",
+  "sectie": "Bouw van het oog",
+  "tekst": "Trekt de ciliaire spier samen, dan komt er minder spanning op de lens, wordt de lens boller en zie je scherp dichtbij.",
+  "juist": true,
+  "waarom": "Accommodatie: ciliaire spier samengetrokken → lens boller → dichtbij; ciliaire spier ontspannen → ligamenten gespannen → lens platter → verte.",
+  "spiegel": "bt:st:H5:021",
+  "tand": false,
+  "concepten": [
+   "accommodatie"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H5:021",
+  "hoofdstuk": "BT5",
+  "sectie": "Bouw van het oog",
+  "tekst": "Trekt de ciliaire spier samen, dan worden de ligamenten gespannen en wordt de lens platter voor scherp zicht in de verte.",
+  "juist": false,
+  "waarom": "Het is omgekeerd: een ontspannen ciliaire spier geeft gespannen ligamenten en een plattere lens (verte); een samengetrokken ciliaire spier geeft een bollere lens (dichtbij).",
+  "spiegel": "bt:st:H5:020",
+  "tand": false,
+  "concepten": [
+   "accommodatie"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H5:022",
+  "hoofdstuk": "BT5",
+  "sectie": "De retina: staafjes en kegeltjes",
+  "tekst": "Staafjes werken best bij zwakke verlichting en zorgen voor zwart-witzicht; kegeltjes zorgen voor kleurenzicht en scherp zicht.",
+  "juist": true,
+  "waarom": "Staafjes bevatten rhodopsine en liggen vooral in de periferie; kegeltjes (drie fotopsines bij de mens) zitten vooral in de fovea.",
+  "spiegel": "bt:st:H5:023",
+  "tand": false,
+  "concepten": [
+   "staafjes-kegeltjes"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H5:023",
+  "hoofdstuk": "BT5",
+  "sectie": "De retina: staafjes en kegeltjes",
+  "tekst": "Kegeltjes werken best bij zwakke verlichting en zorgen voor zwart-witzicht.",
+  "juist": false,
+  "waarom": "Dat zijn de staafjes. Kegeltjes hebben goede verlichting nodig en zorgen voor kleurenzicht en scherp zicht.",
+  "spiegel": "bt:st:H5:022",
+  "tand": false,
+  "concepten": [
+   "staafjes-kegeltjes"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H5:024",
+  "hoofdstuk": "BT5",
+  "sectie": "De opbouw van de retina: het licht komt van de \"verkeerde\" kant",
+  "tekst": "In de retina valt het licht eerst op de ganglioncellen, en pas daarna op de fotoreceptoren.",
+  "juist": true,
+  "waarom": "De retina is 'omgekeerd' opgebouwd: het licht moet eerst door de zenuwcellagen (ganglion- en bipolaire cellen) voor het de staafjes en kegeltjes bereikt (oud examen).",
+  "spiegel": "bt:st:H5:025",
+  "tand": false,
+  "concepten": [
+   "retina-opbouw"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H5:025",
+  "hoofdstuk": "BT5",
+  "sectie": "De opbouw van de retina: het licht komt van de \"verkeerde\" kant",
+  "tekst": "In de retina bereikt licht als eerste de fotoreceptorcellen, die met hun axon de optische zenuw vormen.",
+  "juist": false,
+  "waarom": "Dubbel fout: licht bereikt eerst de ganglioncellen, en het zijn de axonen van de ganglioncellen die de optische zenuw vormen.",
+  "spiegel": "bt:st:H5:024",
+  "tand": false,
+  "concepten": [
+   "retina-opbouw"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H6:001",
+  "hoofdstuk": "BT6",
+  "sectie": "6.1 Chemische boodschappers",
+  "tekst": "Endocriene communicatie gaat altijd via het bloed en bereikt cellen op afstand, binnen het lichaam.",
+  "juist": true,
+  "waarom": "Een endocriene klier geeft het hormoon af in het bloed; paracriene boodschappers daarentegen diffunderen via het interstitieel vocht naar buurcellen in hetzelfde orgaan.",
+  "spiegel": null,
+  "tand": false,
+  "concepten": [
+   "boodschappers"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H6:002",
+  "hoofdstuk": "BT6",
+  "sectie": "6.1 Chemische boodschappers",
+  "tekst": "Speekselklieren zijn exocriene klieren: ze geven hun product af via een afvoerkanaal naar buiten.",
+  "juist": true,
+  "waarom": "Endocriene klieren geven af in het bloed; exocriene klieren via een afvoerkanaal (zweet, speeksel, melk, verteringsenzymen).",
+  "spiegel": null,
+  "tand": true,
+  "concepten": [
+   "endocrien-exocrien"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H6:003",
+  "hoofdstuk": "BT6",
+  "sectie": "6.1 Chemische boodschappers",
+  "tekst": "Noradrenaline kan zowel als neurotransmitter als als hormoon werken.",
+  "juist": true,
+  "waarom": "Sommige molecules zijn zowel neurotransmitter als hormoon; door neuronen in het bloed afgegeven hormonen heten neurohormonen.",
+  "spiegel": "bt:st:H6:004",
+  "tand": false,
+  "concepten": [
+   "neurohormoon"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H6:004",
+  "hoofdstuk": "BT6",
+  "sectie": "6.1 Chemische boodschappers",
+  "tekst": "Neurotransmitters komen nooit in het bloed terecht.",
+  "juist": false,
+  "waarom": "Sommige neurotransmitters werken ook als neurohormoon en komen wel in het bloed, bv. noradrenaline.",
+  "spiegel": "bt:st:H6:003",
+  "tand": false,
+  "concepten": [
+   "neurohormoon"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H6:005",
+  "hoofdstuk": "BT6",
+  "sectie": "6.2 Soorten hormonen",
+  "tekst": "Schildklierhormonen zijn afgeleid van tyrosine, maar zijn toch lipofiel.",
+  "juist": true,
+  "waarom": "Catecholamines (ook van tyrosine) zijn hydrofiel, maar schildklierhormonen zijn lipofiel en werken via een intracellulaire receptor.",
+  "spiegel": "bt:st:H6:006",
+  "tand": false,
+  "concepten": [
+   "lipofiel-hydrofiel",
+   "schildklierhormoon"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H6:006",
+  "hoofdstuk": "BT6",
+  "sectie": "6.2 Soorten hormonen",
+  "tekst": "Schildklierhormonen zijn, net als de catecholamines, hydrofiele hormonen die op membraanreceptoren binden.",
+  "juist": false,
+  "waarom": "Schildklierhormonen zijn lipofiel: ze passeren de membraan en binden op een intracellulaire (nucleaire) receptor. Alleen de catecholamines zijn hydrofiel.",
+  "spiegel": "bt:st:H6:005",
+  "tand": false,
+  "concepten": [
+   "lipofiel-hydrofiel",
+   "schildklierhormoon"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H6:007",
+  "hoofdstuk": "BT6",
+  "sectie": "6.2 Soorten hormonen",
+  "tekst": "T3 is de actieve vorm van het schildklierhormoon; T4 wordt bij het doelwit meestal nog omgezet door er één jodium af te halen.",
+  "juist": true,
+  "waarom": "Het grootste deel van het schildklierhormoon in het bloed is T4, maar T3 (trijoodthyronine) is de actieve vorm.",
+  "spiegel": "bt:st:H6:008",
+  "tand": false,
+  "concepten": [
+   "schildklierhormoon"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H6:008",
+  "hoofdstuk": "BT6",
+  "sectie": "Negatieve feedback in het getrapte systeem",
+  "tekst": "De grootte van het effect van schildklierhormoon kan je rechtstreeks afleiden uit de hoeveelheid T4 in het bloed.",
+  "juist": false,
+  "waarom": "T3 is de actieve vorm en T4 moet eerst omgezet worden; bovendien circuleert het meeste gebonden aan transporteiwitten en hangt het effect af van de receptoren in de doelwitcellen.",
+  "spiegel": "bt:st:H6:007",
+  "tand": false,
+  "concepten": [
+   "schildklierhormoon"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H6:009",
+  "hoofdstuk": "BT6",
+  "sectie": "Lipofiele hormonen: steroïden en schildklierhormonen",
+  "tekst": "Steroïden komen in bijna elke cel binnen, maar alleen een cel met de juiste intracellulaire receptor reageert erop.",
+  "juist": true,
+  "waarom": "Of een cel reageert, hangt af van de receptor. Daarom verandert cortisol de genexpressie in celtype A maar niet in celtype B dat de nucleaire receptor niet tot expressie brengt.",
+  "spiegel": "bt:st:H6:010",
+  "tand": false,
+  "concepten": [
+   "lipofiel-hydrofiel",
+   "receptor-specificiteit"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H6:010",
+  "hoofdstuk": "BT6",
+  "sectie": "Lipofiele hormonen: steroïden en schildklierhormonen",
+  "tekst": "Elke cel reageert op steroïden, omdat ze gemakkelijk door de membraan gaan.",
+  "juist": false,
+  "waarom": "Steroïden komen wel in elke cel binnen, maar alleen een cel met de juiste intracellulaire receptor reageert.",
+  "spiegel": "bt:st:H6:009",
+  "tand": false,
+  "concepten": [
+   "lipofiel-hydrofiel",
+   "receptor-specificiteit"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H6:011",
+  "hoofdstuk": "BT6",
+  "sectie": "De neurohypofyse: ADH en oxytocine",
+  "tekst": "De neurohypofyse bevat geen hormoonproducerende cellen: ze slaat ADH en oxytocine op die in neuronen van de hypothalamus gemaakt worden.",
+  "juist": true,
+  "waarom": "ADH en oxytocine worden langs de axonen naar de neurohypofyse vervoerd en daar door de axonuiteinden in het bloed vrijgezet.",
+  "spiegel": "bt:st:H6:012",
+  "tand": false,
+  "concepten": [
+   "neurohypofyse"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H6:012",
+  "hoofdstuk": "BT6",
+  "sectie": "De neurohypofyse: ADH en oxytocine",
+  "tekst": "De vrijzetting van hormonen uit zowel de neuro- als de adenohypofyse wordt gestimuleerd door hypothalamische hormonen die binden op membraanreceptoren van de hypofysecellen.",
+  "juist": false,
+  "waarom": "Dat geldt alleen voor de adenohypofyse (via het portaalsysteem). De neurohypofyse heeft geen hormoonproducerende cellen; haar hormonen zijn hypothalamische neurohormonen die door axonuiteinden vrijgezet worden.",
+  "spiegel": "bt:st:H6:011",
+  "tand": false,
+  "concepten": [
+   "neurohypofyse"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H6:013",
+  "hoofdstuk": "BT6",
+  "sectie": "6.5 Hypothalamus en hypofyse: een getrapt systeem",
+  "tekst": "De adenohypofyse ontstaat embryonaal als een uitstulping van het epitheel van de mondholte.",
+  "juist": true,
+  "waarom": "De neurohypofyse is een uitstulping van de onderkant van de hersenen; de adenohypofyse komt van het mondepitheel en is klierweefsel.",
+  "spiegel": "bt:st:H6:014",
+  "tand": true,
+  "concepten": [
+   "adenohypofyse",
+   "neurohypofyse"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H6:014",
+  "hoofdstuk": "BT6",
+  "sectie": "6.5 Hypothalamus en hypofyse: een getrapt systeem",
+  "tekst": "De adenohypofyse ontstaat embryonaal als een uitstulping van de onderkant van de hersenen (hypothalamus).",
+  "juist": false,
+  "waarom": "Dat is de neurohypofyse. De adenohypofyse ontstaat uit het epitheel van de mondholte.",
+  "spiegel": "bt:st:H6:013",
+  "tand": true,
+  "concepten": [
+   "adenohypofyse",
+   "neurohypofyse"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H6:015",
+  "hoofdstuk": "BT6",
+  "sectie": "Negatieve feedback in het getrapte systeem",
+  "tekst": "Bij een tekort aan ACTH-receptoren zijn CRH en ACTH verhoogd.",
+  "juist": true,
+  "waarom": "De bijnierschors reageert niet op ACTH, er komt weinig cortisol, de negatieve feedback valt weg en CRH en ACTH stijgen.",
+  "spiegel": "bt:st:H6:016",
+  "tand": false,
+  "concepten": [
+   "negatieve-feedback",
+   "bijnier-as"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H6:016",
+  "hoofdstuk": "BT6",
+  "sectie": "Negatieve feedback in het getrapte systeem",
+  "tekst": "Iemand met een tekort aan ACTH-receptoren heeft lage ACTH-concentraties.",
+  "juist": false,
+  "waarom": "Fout: zonder receptoren komt er weinig cortisol, waardoor de negatieve feedback wegvalt en ACTH (en CRH) juist stijgen.",
+  "spiegel": "bt:st:H6:015",
+  "tand": false,
+  "concepten": [
+   "negatieve-feedback",
+   "bijnier-as"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H6:017",
+  "hoofdstuk": "BT6",
+  "sectie": "Negatieve feedback in het getrapte systeem",
+  "tekst": "Bij de ziekte van Graves zijn TSH en TRH laag, omdat de overmaat schildklierhormoon ze via negatieve feedback remt.",
+  "juist": true,
+  "waarom": "Antistoffen stimuleren de TSH-receptor; de schildklier wordt niet via TSH aangestuurd, dus de behandeling moet de schildklier zelf afremmen.",
+  "spiegel": "bt:st:H6:018",
+  "tand": false,
+  "concepten": [
+   "schildklier-feedback",
+   "negatieve-feedback"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H6:018",
+  "hoofdstuk": "BT6",
+  "sectie": "Negatieve feedback in het getrapte systeem",
+  "tekst": "Bij de ziekte van Graves is TSH verhoogd, en het remmen van TRH of het geven van T4-pillen helpt de hyperthyreoïdie te behandelen.",
+  "juist": false,
+  "waarom": "Bij Graves stimuleren antistoffen de TSH-receptor: TSH en TRH zijn laag door negatieve feedback. Remming van TRH, T4-pillen of TSH-injecties helpen niet; de schildklier zelf moet afgeremd worden.",
+  "spiegel": "bt:st:H6:017",
+  "tand": false,
+  "concepten": [
+   "schildklier-feedback",
+   "negatieve-feedback"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H6:019",
+  "hoofdstuk": "BT6",
+  "sectie": "Negatieve feedback in het getrapte systeem",
+  "tekst": "Een sterk verhoogd TSH past zowel bij hypothyreoïdie door de schildklier als bij hyperthyreoïdie door de hypofyse.",
+  "juist": true,
+  "waarom": "Maakt de schildklier te weinig T4/T3, dan valt de remming weg en stijgt TSH; een hypofyse(tumor) die te veel TSH maakt, geeft ook hoog TSH. Hyperthyreoïdie door de schildklier zelf geeft juist laag TSH (oud examen).",
+  "spiegel": null,
+  "tand": false,
+  "concepten": [
+   "schildklier-feedback"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H6:020",
+  "hoofdstuk": "BT6",
+  "sectie": "Schildklier en bijschildklieren",
+  "tekst": "Calcitonine verhoogt de Ca²⁺-spiegel in het bloed, parathormoon verlaagt ze.",
+  "juist": false,
+  "waarom": "Het is omgekeerd: parathormoon (bijschildklieren) verhoogt de Ca²⁺-spiegel, calcitonine (schildklier) verlaagt ze.",
+  "spiegel": null,
+  "tand": false,
+  "concepten": [
+   "calcium-regeling"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H6:021",
+  "hoofdstuk": "BT6",
+  "sectie": "De stressrespons: twee fasen",
+  "tekst": "Zonder bijnierschors kan het lichaam nog acuut op stress reageren, want de acute fase komt van het bijniermerg.",
+  "juist": true,
+  "waarom": "Adrenaline en noradrenaline uit het bijniermerg werken nog; wat wegvalt, is de trage fase (cortisol) en de aldosteronregeling.",
+  "spiegel": "bt:st:H6:022",
+  "tand": false,
+  "concepten": [
+   "stressrespons",
+   "bijniermerg-schors"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H6:022",
+  "hoofdstuk": "BT6",
+  "sectie": "De stressrespons: twee fasen",
+  "tekst": "Zonder bijnierschors is er helemaal geen stressrespons meer mogelijk.",
+  "juist": false,
+  "waarom": "De acute fase (adrenaline uit het bijniermerg, aangestuurd door het sympathisch zenuwstelsel) blijft; alleen de trage cortisolfase en de aldosteronregeling vallen weg.",
+  "spiegel": "bt:st:H6:021",
+  "tand": false,
+  "concepten": [
+   "stressrespons",
+   "bijniermerg-schors"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H6:023",
+  "hoofdstuk": "BT6",
+  "sectie": "De pancreas: een direct endocrien systeem",
+  "tekst": "Glucocorticoïden en insuline werken tegengesteld op de bloedglucose.",
+  "juist": true,
+  "waarom": "Glucocorticoïden houden de glucose hoog (gluconeogenese), insuline verlaagt ze.",
+  "spiegel": "bt:st:H6:024",
+  "tand": false,
+  "concepten": [
+   "bloedglucose"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H6:024",
+  "hoofdstuk": "BT6",
+  "sectie": "De pancreas: een direct endocrien systeem",
+  "tekst": "Glucocorticoïden en insuline versterken elkaars werking.",
+  "juist": false,
+  "waarom": "Ze werken tegengesteld: glucocorticoïden verhogen de bloedglucose, insuline verlaagt ze.",
+  "spiegel": "bt:st:H6:023",
+  "tand": false,
+  "concepten": [
+   "bloedglucose"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H6:025",
+  "hoofdstuk": "BT6",
+  "sectie": "De pancreas: een direct endocrien systeem",
+  "tekst": "Om de bloedsuiker te verhogen, moet het lichaam meer insuline vrijzetten.",
+  "juist": false,
+  "waarom": "Meer insuline verlaagt de bloedsuiker. De bloedsuiker verhoog je met meer glucagon (oud examen), dat de afbraak van glycogeen in de lever stimuleert.",
+  "spiegel": null,
+  "tand": false,
+  "concepten": [
+   "bloedglucose"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H7:001",
+  "hoofdstuk": "BT7",
+  "sectie": "Begrippen",
+  "tekst": "Ademen door de mond doet de concentratie opgeloste stoffen in het speekselfilmpje stijgen, waardoor water door osmose de epitheelcellen van het mondslijmvlies verlaat en de cellen krimpen.",
+  "juist": true,
+  "waarom": "Water verdampt uit het speekselfilmpje, dat daardoor hypertoon wordt; redeneer in termen van opgeloste stoffen.",
+  "spiegel": "bt:st:H7:002",
+  "tand": true,
+  "concepten": [
+   "toniciteit",
+   "osmose"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H7:002",
+  "hoofdstuk": "BT7",
+  "sectie": "Begrippen",
+  "tekst": "Ademen door de mond maakt het speekselfilmpje hypotoon, waardoor de epitheelcellen van het mondslijmvlies water opnemen en zwellen.",
+  "juist": false,
+  "waarom": "Door verdamping stijgt de concentratie opgeloste stoffen in het speekselfilmpje (hypertoon): water verlaat de epitheelcellen door osmose en ze krimpen.",
+  "spiegel": "bt:st:H7:001",
+  "tand": true,
+  "concepten": [
+   "toniciteit",
+   "osmose"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H7:003",
+  "hoofdstuk": "BT7",
+  "sectie": "Begrippen",
+  "tekst": "In een hypotone oplossing (bv. zuiver water) zwelt een cel en kan ze barsten (lyseren).",
+  "juist": true,
+  "waarom": "De oplossing bevat minder opgeloste deeltjes dan de cel, dus water stroomt de cel in. Daarom spuit men nooit zuiver water in maar fysiologisch serum (0,9% NaCl).",
+  "spiegel": "bt:st:H7:004",
+  "tand": false,
+  "concepten": [
+   "toniciteit"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H7:004",
+  "hoofdstuk": "BT7",
+  "sectie": "Begrippen",
+  "tekst": "In een hypotone oplossing krimpt een cel, omdat water de cel verlaat.",
+  "juist": false,
+  "waarom": "Een cel krimpt in een hypertone oplossing. In een hypotone oplossing stroomt water de cel in: ze zwelt en kan lyseren.",
+  "spiegel": "bt:st:H7:003",
+  "tand": false,
+  "concepten": [
+   "toniciteit"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H7:005",
+  "hoofdstuk": "BT7",
+  "sectie": "7.2 Osmoconformers en osmoregulators",
+  "tekst": "Een zoetwatervis drinkt niet en maakt veel, sterk verdunde urine.",
+  "juist": true,
+  "waarom": "De zoetwatervis is hypertoon t.o.v. het water: water stroomt binnen via de kieuwen, dus hij moet water kwijt en neemt actief ionen op via de kieuwen.",
+  "spiegel": "bt:st:H7:006",
+  "tand": false,
+  "concepten": [
+   "osmoregulatie-vissen"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H7:006",
+  "hoofdstuk": "BT7",
+  "sectie": "7.2 Osmoconformers en osmoregulators",
+  "tekst": "Een zoetwatervis drinkt veel en maakt geconcentreerde urine om water vast te houden.",
+  "juist": false,
+  "waarom": "Een zoetwatervis krijgt al te veel water binnen (hij is hypertoon t.o.v. zijn omgeving): hij drinkt niet en maakt veel sterk verdunde (hypotone) urine.",
+  "spiegel": "bt:st:H7:005",
+  "tand": false,
+  "concepten": [
+   "osmoregulatie-vissen"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H7:007",
+  "hoofdstuk": "BT7",
+  "sectie": "7.2 Osmoconformers en osmoregulators",
+  "tekst": "Vogels en zoogdieren zijn de enige vertebraten die hypertone urine kunnen maken, dankzij de lus van Henle.",
+  "juist": true,
+  "waarom": "Zonder lus van Henle kan een dier geen hyperosmotische urine maken; vissen kunnen hun urine niet concentreren.",
+  "spiegel": "bt:st:H7:008",
+  "tand": false,
+  "concepten": [
+   "lus-van-henle",
+   "osmoregulatie-vissen"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H7:008",
+  "hoofdstuk": "BT7",
+  "sectie": "7.2 Osmoconformers en osmoregulators",
+  "tekst": "Zoutwatervissen maken sterk hypertone urine om het opgenomen zout kwijt te raken.",
+  "juist": false,
+  "waarom": "Vissen hebben geen lus van Henle en kunnen hun urine niet concentreren (hooguit isotoon); een zoutwatervis scheidt het zout actief uit via kieuwen en nieren.",
+  "spiegel": "bt:st:H7:007",
+  "tand": false,
+  "concepten": [
+   "lus-van-henle",
+   "osmoregulatie-vissen"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H7:009",
+  "hoofdstuk": "BT7",
+  "sectie": "7.2 Osmoconformers en osmoregulators",
+  "tekst": "Kraakbeenvissen (haaien en roggen) zijn osmoconformers: ze hebben minder NaCl in hun bloed dan zeewater, maar compenseren dat met een hoge ureumconcentratie.",
+  "juist": true,
+  "waarom": "Door de hoge ureumconcentratie (±100 keer hoger dan bij zoogdieren) is hun bloed toch isotoon met het zeewater.",
+  "spiegel": null,
+  "tand": false,
+  "concepten": [
+   "osmoconformer"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H7:010",
+  "hoofdstuk": "BT7",
+  "sectie": "7.3 Stikstofhoudende afvalstoffen",
+  "tekst": "Ammoniak als stikstofafval kost het meeste energie maar spaart het meeste water.",
+  "juist": false,
+  "waarom": "Dat is urinezuur (reptielen, vogels, insecten): het kristalliseert uit en wordt met heel weinig water uitgescheiden. Ammoniak kost geen energie maar vraagt veel water.",
+  "spiegel": null,
+  "tand": false,
+  "concepten": [
+   "stikstofafval"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H7:011",
+  "hoofdstuk": "BT7",
+  "sectie": "Vier processen",
+  "tekst": "Bij de filtratie in de glomerulus blijven bloedcellen en grote eiwitten in het bloed.",
+  "juist": true,
+  "waarom": "Een groot deel van het plasma wordt in het kapsel van Bowman geperst, maar bloedcellen en grote eiwitten niet: in je urine mogen geen eiwitten zitten.",
+  "spiegel": "bt:st:H7:012",
+  "tand": false,
+  "concepten": [
+   "filtratie"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H7:012",
+  "hoofdstuk": "BT7",
+  "sectie": "Distale tubulus en verzamelbuis: de fijnregeling",
+  "tekst": "Het filtraat in het kapsel van Bowman bevat dezelfde albumineconcentratie als het plasma (35 g/L).",
+  "juist": false,
+  "waarom": "Kleine stoffen (Na⁺, K⁺, glucose) hebben dezelfde concentratie als in het plasma, maar albumine is te groot om gefilterd te worden: 0 g/L in het kapsel van Bowman.",
+  "spiegel": "bt:st:H7:011",
+  "tand": false,
+  "concepten": [
+   "filtratie"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H7:013",
+  "hoofdstuk": "BT7",
+  "sectie": "Proximale tubulus: de massale terugname",
+  "tekst": "In de proximale tubulus gaan zout en water in evenredige hoeveelheden terug, zodat het filtraat isotoon blijft.",
+  "juist": true,
+  "waarom": "Na⁺ wordt actief teruggepompt, Cl⁻ en water volgen passief; daarom zijn Na⁺ en K⁺ net voor de lus van Henle nog 140 en 3,5 mM, terwijl de glucose volledig teruggenomen is.",
+  "spiegel": null,
+  "tand": false,
+  "concepten": [
+   "proximale-tubulus"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H7:014",
+  "hoofdstuk": "BT7",
+  "sectie": "De lus van Henle: een concentratiegradiënt opbouwen",
+  "tekst": "De dalende tak van de lus van Henle is alleen doorlaatbaar voor water; de stijgende tak is niet doorlaatbaar voor water en laat NaCl uit het filtraat.",
+  "juist": true,
+  "waarom": "Ezelsbrug: Dalend = Drinkt (water eruit), Stijgend = Sout eruit. Zo bouwt de lus een hypertone medulla op (tegenstroomvermenigvuldiger).",
+  "spiegel": "bt:st:H7:015",
+  "tand": false,
+  "concepten": [
+   "lus-van-henle",
+   "tegenstroomvermenigvuldiger"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H7:015",
+  "hoofdstuk": "BT7",
+  "sectie": "De lus van Henle: een concentratiegradiënt opbouwen",
+  "tekst": "In de stijgende tak van de lus van Henle wordt water teruggenomen, terwijl in de dalende tak zout wordt weggepompt.",
+  "juist": false,
+  "waarom": "Het is omgekeerd: de dalende tak laat alleen water door; de stijgende tak is ondoorlaatbaar voor water en laat NaCl uit het filtraat (passief in het dunne, actief in het dikke deel).",
+  "spiegel": "bt:st:H7:014",
+  "tand": false,
+  "concepten": [
+   "lus-van-henle",
+   "tegenstroomvermenigvuldiger"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H7:016",
+  "hoofdstuk": "BT7",
+  "sectie": "De lus van Henle: een concentratiegradiënt opbouwen",
+  "tekst": "Wordt alle transport over de stijgende tak geblokkeerd, dan verdwijnt de concentratiegradiënt in de medulla grotendeels en wordt de urine minder geconcentreerd.",
+  "juist": true,
+  "waarom": "Er wordt geen zout meer naar het interstitium gepompt, het filtraat onderaan de lus is minder geconcentreerd en er kan minder water teruggenomen worden.",
+  "spiegel": "bt:st:H7:017",
+  "tand": false,
+  "concepten": [
+   "lus-van-henle",
+   "tegenstroomvermenigvuldiger"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H7:017",
+  "hoofdstuk": "BT7",
+  "sectie": "De lus van Henle: een concentratiegradiënt opbouwen",
+  "tekst": "Wordt alle transport over de stijgende tak geblokkeerd, dan wordt de urine meer geconcentreerd, omdat er meer zout in het filtraat blijft.",
+  "juist": false,
+  "waarom": "Zonder zouttransport uit de stijgende tak verdwijnt de hypertone medulla; daardoor kan er minder water teruggenomen worden en wordt de urine minder geconcentreerd.",
+  "spiegel": "bt:st:H7:016",
+  "tand": false,
+  "concepten": [
+   "lus-van-henle",
+   "tegenstroomvermenigvuldiger"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H7:018",
+  "hoofdstuk": "BT7",
+  "sectie": "ADH: water vasthouden",
+  "tekst": "Na het drinken van 500 mL van een isotone drank neemt de urineproductie toe, zij het minder sterk dan na zuiver water.",
+  "juist": true,
+  "waarom": "De osmolariteit verandert nauwelijks, maar het bloedvolume stijgt: volume- en baroreceptoren laten de ADH-secretie wat dalen en er komt ANH vrij.",
+  "spiegel": "bt:st:H7:019",
+  "tand": false,
+  "concepten": [
+   "adh",
+   "anh"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H7:019",
+  "hoofdstuk": "BT7",
+  "sectie": "ADH: water vasthouden",
+  "tekst": "Na het drinken van 500 mL van een isotone drank blijft de ADH-secretie onveranderd en neemt de urineproductie niet toe, omdat de plasmaosmolariteit nauwelijks verandert.",
+  "juist": false,
+  "waarom": "De osmolariteit verandert weinig, maar het bloedvolume stijgt wel: de ADH-secretie daalt toch wat en er komt ANH vrij, dus de urineproductie neemt wél toe.",
+  "spiegel": "bt:st:H7:018",
+  "tand": false,
+  "concepten": [
+   "adh",
+   "anh"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H7:020",
+  "hoofdstuk": "BT7",
+  "sectie": "ANH: zout en water lozen",
+  "tekst": "Een diureticum verlaagt de bloeddruk door de NaCl-reabsorptie te remmen.",
+  "juist": true,
+  "waarom": "Er blijft meer zout in het filtraat, water volgt door osmose, je plast meer, het bloedvolume daalt en daarmee de bloeddruk (oud examen).",
+  "spiegel": "bt:st:H7:021",
+  "tand": false,
+  "concepten": [
+   "diureticum"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H7:021",
+  "hoofdstuk": "BT7",
+  "sectie": "ANH: zout en water lozen",
+  "tekst": "Een diureticum verlaagt de bloeddruk door de ADH-secretie te verhogen.",
+  "juist": false,
+  "waarom": "Meer ADH zou juist meer water vasthouden. Een diureticum werkt door remming van de NaCl-reabsorptie: water volgt het zout naar de urine en het bloedvolume daalt.",
+  "spiegel": "bt:st:H7:020",
+  "tand": false,
+  "concepten": [
+   "diureticum"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H7:022",
+  "hoofdstuk": "BT7",
+  "sectie": "ANH: zout en water lozen",
+  "tekst": "Bij schade aan de bijnierschors verwacht je meer urine, dorst, een lagere bloeddruk en een hoger K⁺ in het bloed.",
+  "juist": true,
+  "waarom": "Er komt minder aldosteron: minder Na⁺- en waterreabsorptie en minder K⁺-secretie.",
+  "spiegel": "bt:st:H7:023",
+  "tand": false,
+  "concepten": [
+   "aldosteron-raas"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H7:023",
+  "hoofdstuk": "BT7",
+  "sectie": "ANH: zout en water lozen",
+  "tekst": "Bij schade aan de bijnierschors verwacht je een verhoogde bloeddruk.",
+  "juist": false,
+  "waarom": "Minder aldosteron betekent minder Na⁺- en waterreabsorptie, dus een lager bloedvolume en een lagere bloeddruk.",
+  "spiegel": "bt:st:H7:022",
+  "tand": false,
+  "concepten": [
+   "aldosteron-raas"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H7:024",
+  "hoofdstuk": "BT7",
+  "sectie": "ANH: zout en water lozen",
+  "tekst": "ANH versterkt de werking van aldosteron en zorgt zo dat het lichaam meer zout en water vasthoudt.",
+  "juist": false,
+  "waarom": "ANH (uit het rechter atrium, bij een hoog bloedvolume) werkt aldosteron tegen: het remt de aldosteronsecretie en verhoogt de uitscheiding van NaCl en water.",
+  "spiegel": null,
+  "tand": false,
+  "concepten": [
+   "anh",
+   "aldosteron-raas"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H7:025",
+  "hoofdstuk": "BT7",
+  "sectie": "7.7 Klaring (cursus)",
+  "tekst": "Met een halfwaardetijd van ±5 uur hebben vier koppen koffie om 8 uur 's ochtends om 18 uur nog het effect van één kop.",
+  "juist": true,
+  "waarom": "Bij een eerste-ordeproces halveert de concentratie elke halfwaardetijd: om 13 uur twee koppen, om 18 uur één kop.",
+  "spiegel": null,
+  "tand": false,
+  "concepten": [
+   "klaring"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H8:001",
+  "hoofdstuk": "BT8",
+  "sectie": "8.1 Principes van gasuitwisseling",
+  "tekst": "Volgens de wet van Fick is de diffusiesnelheid omgekeerd evenredig met de afstand waarover de diffusie gebeurt.",
+  "juist": true,
+  "waarom": "S = D·A·Δp/d: recht evenredig met oppervlakte en drukverschil, omgekeerd evenredig met de afstand. Daarom zijn dunne wanden voordelig.",
+  "spiegel": "bt:st:H8:002",
+  "tand": false,
+  "concepten": [
+   "wet-van-fick"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H8:002",
+  "hoofdstuk": "BT8",
+  "sectie": "8.1 Principes van gasuitwisseling",
+  "tekst": "Volgens de wet van Fick neemt de diffusiesnelheid toe naarmate de diffusieafstand groter wordt.",
+  "juist": false,
+  "waarom": "De diffusiesnelheid is omgekeerd evenredig met de afstand d: een grotere afstand (bv. bij longontsteking of oedeem) vertraagt de diffusie.",
+  "spiegel": "bt:st:H8:001",
+  "tand": false,
+  "concepten": [
+   "wet-van-fick"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H8:003",
+  "hoofdstuk": "BT8",
+  "sectie": "Kieuwen van beenvissen",
+  "tekst": "Het tegenstroomsysteem in de kieuwen geeft de meest efficiënte zuurstofopname: het bloed kan tot ±85% of meer verzadigd raken.",
+  "juist": true,
+  "waarom": "Over de hele lengte van de lamel blijft er een drukverschil, omdat het bloed steeds water ontmoet dat nóg rijker aan zuurstof is.",
+  "spiegel": "bt:st:H8:004",
+  "tand": false,
+  "concepten": [
+   "tegenstroomuitwisseling"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H8:004",
+  "hoofdstuk": "BT8",
+  "sectie": "Kieuwen van beenvissen",
+  "tekst": "Bij gelijkstroom (bloed en water in dezelfde richting) raakt het bloed in de kieuwen sterker verzadigd dan bij tegenstroom.",
+  "juist": false,
+  "waarom": "Bij gelijkstroom stopt de netto diffusie zodra bloed en water in evenwicht zijn (rond 50%). Tegenstroom houdt het drukverschil overal in stand (tot ±85%).",
+  "spiegel": "bt:st:H8:003",
+  "tand": false,
+  "concepten": [
+   "tegenstroomuitwisseling"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H8:005",
+  "hoofdstuk": "BT8",
+  "sectie": "Van kikker tot vogel",
+  "tekst": "Amfibieën persen lucht in hun longen met de mondbodem: positieve-drukademhaling.",
+  "juist": true,
+  "waarom": "De kikker vult zijn mondholte via de neusgaten, sluit ze en perst de lucht in de longen (oud examen).",
+  "spiegel": "bt:st:H8:006",
+  "tand": false,
+  "concepten": [
+   "ventilatie-type"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H8:006",
+  "hoofdstuk": "BT8",
+  "sectie": "Van kikker tot vogel",
+  "tekst": "Amfibieën zuigen lucht in hun longen aan door hun ribben te heffen.",
+  "juist": false,
+  "waarom": "Lucht aanzuigen door de ribben te heffen (negatieve-drukademhaling) doen reptielen. Amfibieën persen de lucht met de mondbodem in hun longen.",
+  "spiegel": "bt:st:H8:005",
+  "tand": false,
+  "concepten": [
+   "ventilatie-type"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H8:007",
+  "hoofdstuk": "BT8",
+  "sectie": "Vogels: lucht in één richting",
+  "tekst": "Bij vogels stroomt de lucht altijd in één richting door de parabronchi, zodat zuurstofarme en zuurstofrijke lucht niet mengen.",
+  "juist": true,
+  "waarom": "Dankzij de voorste en achterste luchtzakken en een dubbele ademhalingscyclus; bij zoogdieren gaat de lucht langs dezelfde weg in en uit.",
+  "spiegel": null,
+  "tand": false,
+  "concepten": [
+   "vogelademhaling"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H8:008",
+  "hoofdstuk": "BT8",
+  "sectie": "Ventilatie: hoe ademen we?",
+  "tekst": "Bij een rustige ademhaling is de uitademing een actief proces waarbij het diafragma samentrekt.",
+  "juist": false,
+  "waarom": "De inademing is actief (diafragma en externe tussenribspieren trekken samen); de uitademing in rust is passief: de spieren ontspannen en thorax en longen veren elastisch terug.",
+  "spiegel": null,
+  "tand": false,
+  "concepten": [
+   "ventilatie-mechaniek"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H8:009",
+  "hoofdstuk": "BT8",
+  "sectie": "Hypo- en hyperventilatie en de pH",
+  "tekst": "Bij hypoventilatie stijgt de pCO₂ en daalt de pH van het bloed.",
+  "juist": true,
+  "waarom": "CO₂ stapelt op, vormt met water koolzuur en geeft meer H⁺: respiratoire acidose (oud examen).",
+  "spiegel": "bt:st:H8:010",
+  "tand": false,
+  "concepten": [
+   "ventilatie-ph"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H8:010",
+  "hoofdstuk": "BT8",
+  "sectie": "Hypo- en hyperventilatie en de pH",
+  "tekst": "Bij hypoventilatie daalt de pCO₂ en stijgt de pH van het bloed.",
+  "juist": false,
+  "waarom": "Dat gebeurt bij hyperventilatie. Bij hypoventilatie stapelt CO₂ op: de pCO₂ stijgt en de pH daalt.",
+  "spiegel": "bt:st:H8:009",
+  "tand": false,
+  "concepten": [
+   "ventilatie-ph"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H8:011",
+  "hoofdstuk": "BT8",
+  "sectie": "Regeling: CO₂ (de pH) stuurt de ademhaling",
+  "tekst": "De ademhalingsfrequentie wordt vooral bepaald door de pCO₂ (de pH) van het bloed, niet door de pO₂.",
+  "juist": true,
+  "waarom": "Chemoreceptoren meten de pH; alleen op grote hoogte gaat een lage pO₂ een rol spelen (hoogteziekte).",
+  "spiegel": "bt:st:H8:012",
+  "tand": false,
+  "concepten": [
+   "ademhalingsregeling"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H8:012",
+  "hoofdstuk": "BT8",
+  "sectie": "Regeling: CO₂ (de pH) stuurt de ademhaling",
+  "tekst": "De ademhalingsfrequentie wordt vooral bepaald door de pO₂ van het bloed.",
+  "juist": false,
+  "waarom": "De pCO₂ (via de pH) is de belangrijkste prikkel; de pO₂ speelt pas een rol op grote hoogte.",
+  "spiegel": "bt:st:H8:011",
+  "tand": false,
+  "concepten": [
+   "ademhalingsregeling"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H8:013",
+  "hoofdstuk": "BT8",
+  "sectie": "Regeling: CO₂ (de pH) stuurt de ademhaling",
+  "tekst": "Wie enkele minuten lucht met extra CO₂ inademt, krijgt een stijgende pH van het bloed.",
+  "juist": false,
+  "waarom": "Meer CO₂ geeft meer koolzuur en H⁺: de pH daalt. Wel verwacht je meer prikkeling van de centrale chemoreceptoren, een hoger ademvolume en ademfrequentie en een stijgend bicarbonaat.",
+  "spiegel": null,
+  "tand": false,
+  "concepten": [
+   "ademhalingsregeling",
+   "ventilatie-ph"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H8:014",
+  "hoofdstuk": "BT8",
+  "sectie": "Hemoglobine",
+  "tekst": "Eén hemoglobinemolecule bindt in totaal slechts één O₂-molecule.",
+  "juist": false,
+  "waarom": "Hemoglobine heeft 4 polypeptideketens, elk met een heemgroep met één Fe²⁺ dat één O₂ bindt: één hemoglobine bindt dus 4 O₂.",
+  "spiegel": null,
+  "tand": false,
+  "concepten": [
+   "hemoglobine"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H8:015",
+  "hoofdstuk": "BT8",
+  "sectie": "De dissociatiecurve",
+  "tekst": "In de weefsels in rust geeft hemoglobine maar een dikke 20% van zijn zuurstof af; de rest is een reserve.",
+  "juist": true,
+  "waarom": "Bij een PO₂ van ±40 mmHg daalt de verzadiging tot ±75–80%; bij inspanning komt op het steile deel van de curve veel meer O₂ vrij.",
+  "spiegel": null,
+  "tand": false,
+  "concepten": [
+   "dissociatiecurve"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H8:016",
+  "hoofdstuk": "BT8",
+  "sectie": "De Bohr-verschuiving",
+  "tekst": "Daalt de pH bij gelijke PO₂, dan dissocieert er meer O₂ uit oxyhemoglobine.",
+  "juist": true,
+  "waarom": "H⁺ bindt aan hemoglobine en verlaagt de affiniteit voor O₂: de curve schuift naar rechts (Bohr-verschuiving, oud examen).",
+  "spiegel": "bt:st:H8:017",
+  "tand": false,
+  "concepten": [
+   "bohr-effect"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H8:017",
+  "hoofdstuk": "BT8",
+  "sectie": "De Bohr-verschuiving",
+  "tekst": "Daalt de pH bij gelijke PO₂, dan stijgt de affiniteit van hemoglobine voor O₂ en dissocieert er minder O₂.",
+  "juist": false,
+  "waarom": "Een lagere pH schuift de curve naar rechts: de affiniteit daalt en er komt meer O₂ vrij (Rechts = Release).",
+  "spiegel": "bt:st:H8:016",
+  "tand": false,
+  "concepten": [
+   "bohr-effect"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H8:018",
+  "hoofdstuk": "BT8",
+  "sectie": "De Bohr-verschuiving",
+  "tekst": "De Indische gans, die over de Himalaya vliegt, heeft een dissociatiecurve die links ligt van die van de tamme eend: een hogere affiniteit om bij hypoxie nog O₂ op te nemen.",
+  "juist": true,
+  "waarom": "Een curve meer naar links betekent een hogere affiniteit (lagere P50): O₂ wordt makkelijker opgenomen bij een lage PO₂.",
+  "spiegel": "bt:st:H8:019",
+  "tand": false,
+  "concepten": [
+   "bohr-effect",
+   "dissociatiecurve"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H8:019",
+  "hoofdstuk": "BT8",
+  "sectie": "De Bohr-verschuiving",
+  "tekst": "Van drie dissociatiecurves neemt de curve die het meest naar rechts ligt O₂ het makkelijkst op.",
+  "juist": false,
+  "waarom": "De curve het meest naar rechts geeft O₂ het makkelijkst af; de curve het meest naar links (hoogste affiniteit) neemt O₂ het makkelijkst op.",
+  "spiegel": "bt:st:H8:018",
+  "tand": false,
+  "concepten": [
+   "bohr-effect",
+   "dissociatiecurve"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H8:020",
+  "hoofdstuk": "BT8",
+  "sectie": "De Bohr-verschuiving",
+  "tekst": "Bij paniekhyperventilatie wordt het bloed minder zuur, schuift de curve naar links en krijgen de weefsels minder O₂; in een zak ademen helpt.",
+  "juist": true,
+  "waarom": "Door in een zak te ademen ademt de persoon zijn eigen CO₂ opnieuw in, de pH daalt weer en de curve herstelt.",
+  "spiegel": null,
+  "tand": false,
+  "concepten": [
+   "bohr-effect",
+   "ventilatie-ph"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H8:021",
+  "hoofdstuk": "BT8",
+  "sectie": "CO-intoxicatie",
+  "tekst": "Koolstofmonoxide bindt hemoglobine met een veel hogere affiniteit dan O₂, verdringt zo de zuurstof en geeft felrood CO-hemoglobine.",
+  "juist": true,
+  "waarom": "CO ontstaat bij onvolledige verbranding, is kleur- en reukloos en blijft vastzitten op hemoglobine: verstikking. Remedie: verluchten.",
+  "spiegel": null,
+  "tand": false,
+  "concepten": [
+   "co-intoxicatie"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H8:022",
+  "hoofdstuk": "BT8",
+  "sectie": "8.6 Transport van CO₂",
+  "tekst": "Het grootste deel van het CO₂ wordt in het bloed vervoerd als bicarbonaat (HCO₃⁻).",
+  "juist": true,
+  "waarom": "Slechts ±8% is opgelost in het plasma en ±20% gebonden aan hemoglobine; de rest wordt in de rode bloedcel via koolzuuranhydrase omgezet tot HCO₃⁻.",
+  "spiegel": "bt:st:H8:023",
+  "tand": false,
+  "concepten": [
+   "co2-transport"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H8:023",
+  "hoofdstuk": "BT8",
+  "sectie": "8.6 Transport van CO₂",
+  "tekst": "Het grootste deel van het CO₂ wordt opgelost in het plasma naar de longen vervoerd.",
+  "juist": false,
+  "waarom": "Maar ±8% is opgelost in het plasma; het grootste deel gaat als bicarbonaat (HCO₃⁻), en ±20% gebonden aan hemoglobine.",
+  "spiegel": "bt:st:H8:022",
+  "tand": false,
+  "concepten": [
+   "co2-transport"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H8:024",
+  "hoofdstuk": "BT8",
+  "sectie": "8.7 Ademhalingsaandoeningen",
+  "tekst": "Bij longfibrose wordt vooral de inademing bemoeilijkt, omdat de long dikker en stijver is.",
+  "juist": true,
+  "waarom": "Er is meer kracht nodig om in te ademen; daarnaast daalt de arteriële pO₂ (grotere diffusieafstand) en verandert het anatomisch dood volume niet.",
+  "spiegel": "bt:st:H8:025",
+  "tand": false,
+  "concepten": [
+   "longaandoeningen",
+   "wet-van-fick"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H8:025",
+  "hoofdstuk": "BT8",
+  "sectie": "8.7 Ademhalingsaandoeningen",
+  "tekst": "Bij longfibrose wordt vooral de uitademing bemoeilijkt.",
+  "juist": false,
+  "waarom": "Dat geldt voor obstructieve ziektes. Bij een stijve long (restrictief) is het inademen moeilijk; de uitademing gaat door de terugvering eerder makkelijker.",
+  "spiegel": "bt:st:H8:024",
+  "tand": false,
+  "concepten": [
+   "longaandoeningen",
+   "wet-van-fick"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H9:001",
+  "hoofdstuk": "BT9",
+  "sectie": "9.2 De evolutie van het hart",
+  "tekst": "Bij een vis met een tweekamerhart gaat het bloed hart → kieuwen → lichaam → hart: het zuurstofrijke bloed komt niet terug naar het hart om opnieuw opgepompt te worden.",
+  "juist": true,
+  "waarom": "Juist: vissen hebben een enkele bloedsomloop; in de kieuwcapillairen daalt de bloeddruk sterk, wat de O₂-toevoer naar de weefsels beperkt.",
+  "spiegel": "bt:st:H9:002",
+  "tand": false,
+  "concepten": [
+   "evolutie-hart",
+   "bloedsomloop"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H9:002",
+  "hoofdstuk": "BT9",
+  "sectie": "9.2 De evolutie van het hart",
+  "tekst": "Bij een vis keert het bloed na de kieuwen eerst terug naar het hart voordat het naar het lichaam gaat.",
+  "juist": false,
+  "waarom": "Fout: vissen hebben een enkele bloedsomloop (hart → kieuwen → lichaam → hart). Het terugkeren naar het hart na de gasuitwisseling ontstond pas met de longen.",
+  "spiegel": "bt:st:H9:001",
+  "tand": false,
+  "concepten": [
+   "evolutie-hart",
+   "bloedsomloop"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H9:003",
+  "hoofdstuk": "BT9",
+  "sectie": "Kleppen en hartcyclus",
+  "tekst": "Tijdens de systole sluiten eerst de AV-kleppen ('lub'); de semilunaire kleppen gaan pas open zodra de druk in de ventrikel hoger is dan in de aorta.",
+  "juist": true,
+  "waarom": "Juist: zo wordt het bloed uitgepompt. Bij het ontspannen van de ventrikels sluiten de semilunaire kleppen ('dub').",
+  "spiegel": "bt:st:H9:004",
+  "tand": false,
+  "concepten": [
+   "hartkleppen",
+   "hartcyclus"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H9:004",
+  "hoofdstuk": "BT9",
+  "sectie": "Kleppen en hartcyclus",
+  "tekst": "De eerste harttoon ('lub') ontstaat door het sluiten van de semilunaire kleppen aan het begin van de systole.",
+  "juist": false,
+  "waarom": "Fout: 'lub' is het sluiten van de AV-kleppen bij het begin van de systole; 'dub' is het sluiten van de semilunaire kleppen als de ventrikels ontspannen.",
+  "spiegel": "bt:st:H9:003",
+  "tand": false,
+  "concepten": [
+   "hartkleppen",
+   "hartcyclus"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H9:005",
+  "hoofdstuk": "BT9",
+  "sectie": "Kleppen en hartcyclus",
+  "tekst": "De mitralisklep (bicuspidalis) ligt tussen het linker atrium en de linker ventrikel; de tricuspidalisklep tussen het rechter atrium en de rechter ventrikel.",
+  "juist": true,
+  "waarom": "Juist: dat zijn de twee atrioventriculaire kleppen.",
+  "spiegel": null,
+  "tand": false,
+  "concepten": [
+   "hartkleppen"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H9:006",
+  "hoofdstuk": "BT9",
+  "sectie": "Kleppen en hartcyclus",
+  "tekst": "Beschadigen mondbacteriën na een tandheelkundige ingreep de mitralisklep, dan stroomt tijdens de ventriculaire systole bloed terug naar het linker atrium en daalt het effectieve slagvolume naar de aorta.",
+  "juist": true,
+  "waarom": "Juist: de klep sluit niet meer volledig. Het lichaam compenseert de dalende bloeddruk met meer sympathische activiteit en meer renine (RAAS).",
+  "spiegel": "bt:st:H9:007",
+  "tand": true,
+  "concepten": [
+   "mitralisklep",
+   "endocarditis",
+   "bloeddruk"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H9:007",
+  "hoofdstuk": "BT9",
+  "sectie": "Kleppen en hartcyclus",
+  "tekst": "Bij een lekkende mitralisklep na een tandbehandeling compenseert het lichaam de dalende bloeddruk door minder renine vrij te zetten en de vaten te verwijden.",
+  "juist": false,
+  "waarom": "Fout: het lichaam compenseert met meer sympathische activiteit (hogere hartfrequentie, meer noradrenaline) en meer renine. Een daling van renine of vasodilatatie past niet.",
+  "spiegel": "bt:st:H9:006",
+  "tand": true,
+  "concepten": [
+   "mitralisklep",
+   "endocarditis",
+   "bloeddruk"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H9:008",
+  "hoofdstuk": "BT9",
+  "sectie": "De pacemaker: het hart klopt vanzelf",
+  "tekst": "Een hart heeft zenuwcellen nodig om samen te trekken.",
+  "juist": false,
+  "waarom": "Fout: het hart heeft eigen autoritmische cellen; de SA-knoop is de pacemaker. Zenuwen regelen alleen het ritme.",
+  "spiegel": "bt:st:H9:009",
+  "tand": false,
+  "concepten": [
+   "pacemaker",
+   "geleiding-hart"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H9:009",
+  "hoofdstuk": "BT9",
+  "sectie": "De pacemaker: het hart klopt vanzelf",
+  "tekst": "Een geïsoleerd hart blijft kloppen, omdat autoritmische (pacemaker)cellen spontaan depolariseren.",
+  "juist": true,
+  "waarom": "Juist: het zenuwstelsel bepaalt niet óf het hart klopt, maar wel het ritme (sympathicus versnelt, parasympathicus vertraagt).",
+  "spiegel": "bt:st:H9:008",
+  "tand": false,
+  "concepten": [
+   "pacemaker",
+   "geleiding-hart"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H9:010",
+  "hoofdstuk": "BT9",
+  "sectie": "De pacemaker: het hart klopt vanzelf",
+  "tekst": "De Purkinjevezels zijn zenuwcellen die de prikkel zeer snel door de ventrikels geleiden.",
+  "juist": false,
+  "waarom": "Fout: Purkinjevezels zijn gespecialiseerde spiercellen, geen zenuwcellen.",
+  "spiegel": null,
+  "tand": false,
+  "concepten": [
+   "geleiding-hart"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H9:011",
+  "hoofdstuk": "BT9",
+  "sectie": "Vasoconstrictie, vasodilatatie en precapillaire sfincters",
+  "tekst": "Bij inspanning krijgen actieve spieren meer O₂ door het openen van precapillaire sfincters, lokale CO₂-productie, warmte en vasodilatatie.",
+  "juist": true,
+  "waarom": "Juist: CO₂ en warmte verhogen via de Bohr-verschuiving de O₂-afgifte; open sfincters en vasodilatatie geven meer doorbloeding.",
+  "spiegel": "bt:st:H9:012",
+  "tand": false,
+  "concepten": [
+   "inspanning",
+   "precapillaire-sfincters",
+   "vasodilatatie"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H9:012",
+  "hoofdstuk": "BT9",
+  "sectie": "Vasoconstrictie, vasodilatatie en precapillaire sfincters",
+  "tekst": "Het samentrekken van de gladde spiercellen in de arteriolen van actieve spieren draagt bij aan een betere O₂-toevoer tijdens inspanning.",
+  "juist": false,
+  "waarom": "Fout: samentrekken van die gladde spiercellen is vasoconstrictie en vermindert de bloedstroom. Wat wel bijdraagt: sfincters openen, lokale CO₂, warmte en vasodilatatie.",
+  "spiegel": "bt:st:H9:011",
+  "tand": false,
+  "concepten": [
+   "inspanning",
+   "precapillaire-sfincters",
+   "vasodilatatie"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H9:013",
+  "hoofdstuk": "BT9",
+  "sectie": "De veneuze pomp",
+  "tekst": "Bij slecht werkende veneuze kleppen is ADH het belangrijkste snelle compensatiemechanisme.",
+  "juist": false,
+  "waarom": "Fout: het snelle mechanisme is de baroreceptorreflex (autonoom zenuwstelsel). Hormonen zoals ADH werken trager.",
+  "spiegel": "bt:st:H9:014",
+  "tand": false,
+  "concepten": [
+   "veneuze-pomp",
+   "baroreflex"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H9:014",
+  "hoofdstuk": "BT9",
+  "sectie": "De veneuze pomp",
+  "tekst": "Bij slecht werkende veneuze kleppen is de baroreceptorreflex het snelle compensatiemechanisme voor het dalende slagvolume.",
+  "juist": true,
+  "waarom": "Juist: de baroreceptorreflex werkt via het autonoom zenuwstelsel en verhoogt snel de sympathische activiteit; hormonen werken trager.",
+  "spiegel": "bt:st:H9:013",
+  "tand": false,
+  "concepten": [
+   "veneuze-pomp",
+   "baroreflex"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H9:015",
+  "hoofdstuk": "BT9",
+  "sectie": "9.5 Vochtuitwisseling in de capillairen, lymfe en oedeem",
+  "tekst": "Aan het arteriële begin van een capillair overheerst de hydrostatische druk (netto filtratie), aan het veneuze einde de osmotische druk (netto reabsorptie).",
+  "juist": true,
+  "waarom": "Juist: de bloeddruk daalt langs het capillair; het overschot dat niet teruggaat, blijft achter als interstitieel vocht en wordt lymfe.",
+  "spiegel": null,
+  "tand": false,
+  "concepten": [
+   "capillaire-uitwisseling"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H9:016",
+  "hoofdstuk": "BT9",
+  "sectie": "Oedeem",
+  "tekst": "Kwashiorkor kan leiden tot het opzwellen van buik, handen en voeten, een verminderd bloedvolume, een lagere bloeddruk en een hogere hartslag.",
+  "juist": true,
+  "waarom": "Juist: door te weinig plasma-eiwitten daalt de osmotische druk, vocht verlaat de bloedvaten, bloedvolume en bloeddruk dalen en de baroreceptorreflex verhoogt de hartslag.",
+  "spiegel": "bt:st:H9:017",
+  "tand": false,
+  "concepten": [
+   "oedeem",
+   "kwashiorkor",
+   "baroreflex"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H9:017",
+  "hoofdstuk": "BT9",
+  "sectie": "Oedeem",
+  "tekst": "Bij kwashiorkor ontstaat oedeem doordat de osmotische druk van het plasma stijgt.",
+  "juist": false,
+  "waarom": "Fout: er zijn te weinig plasma-eiwitten, dus de osmotische druk daalt; daardoor wordt minder vocht teruggetrokken in de capillairen.",
+  "spiegel": "bt:st:H9:016",
+  "tand": false,
+  "concepten": [
+   "oedeem",
+   "kwashiorkor",
+   "baroreflex"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H9:018",
+  "hoofdstuk": "BT9",
+  "sectie": "9.6 Cardiovasculaire aandoeningen",
+  "tekst": "Atherosclerose is de verharding van de arteriën door kalkafzetting.",
+  "juist": false,
+  "waarom": "Fout: dat is arteriosclerose. Atherosclerose is de ophoping van vetachtig materiaal (cholesterol, fibrine, celafbraak) en extra glad spierweefsel in de vaatwand.",
+  "spiegel": null,
+  "tand": false,
+  "concepten": [
+   "atherosclerose"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H9:019",
+  "hoofdstuk": "BT9",
+  "sectie": "De bloeddrukformule",
+  "tekst": "Vasodilatatie verhoogt de bloeddruk, net zoals een verhoogd slagvolume.",
+  "juist": false,
+  "waarom": "Fout: vasodilatatie vergroot de diameter, verlaagt de weerstand en dus de bloeddruk. Vasoconstrictie en een groter slagvolume verhogen de bloeddruk.",
+  "spiegel": "bt:st:H9:020",
+  "tand": false,
+  "concepten": [
+   "bloeddruk",
+   "vasodilatatie"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H9:020",
+  "hoofdstuk": "BT9",
+  "sectie": "De bloeddrukformule",
+  "tekst": "Vasodilatatie zorgt niet voor een verhoging van de bloeddruk: de weerstand daalt en dus daalt de bloeddruk.",
+  "juist": true,
+  "waarom": "Juist: BD = CO × R. Wat CO of R verlaagt (vasodilatatie, lager bloedvolume, tragere hartslag) verlaagt de bloeddruk.",
+  "spiegel": "bt:st:H9:019",
+  "tand": false,
+  "concepten": [
+   "bloeddruk",
+   "vasodilatatie"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H9:021",
+  "hoofdstuk": "BT9",
+  "sectie": "Regeling van de bloeddruk",
+  "tekst": "Bij een dalende bloeddruk sturen de baroreceptoren minder impulsen naar het cardiaal centrum, waardoor de sympathicus wint en het hartritme stijgt.",
+  "juist": true,
+  "waarom": "Juist: het is een negatieve feedbacklus; een hoger hartritme is de passende reactie op een lage bloeddruk.",
+  "spiegel": "bt:st:H9:022",
+  "tand": false,
+  "concepten": [
+   "baroreflex",
+   "bloeddruk"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H9:022",
+  "hoofdstuk": "BT9",
+  "sectie": "Regeling van de bloeddruk",
+  "tekst": "Bij een dalende bloeddruk sturen de baroreceptoren meer impulsen naar het cardiaal centrum, waardoor de parasympathicus het hart vertraagt.",
+  "juist": false,
+  "waarom": "Fout: bij een dalende bloeddruk sturen ze minder impulsen, de sympathicus wint en het hart gaat sneller. Meer impulsen en vertraging horen bij een stijgende bloeddruk.",
+  "spiegel": "bt:st:H9:021",
+  "tand": false,
+  "concepten": [
+   "baroreflex",
+   "bloeddruk"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H9:023",
+  "hoofdstuk": "BT9",
+  "sectie": "Regeling van de bloeddruk",
+  "tekst": "De vrijzetting van aldosteron is een passende reactie op een hoge bloeddruk.",
+  "juist": false,
+  "waarom": "Fout: aldosteron houdt zout en water vast en zou de bloeddruk nog verhogen. Bij een hoge bloeddruk passen vasodilatatie, meer parasympathicus en een trager hartritme.",
+  "spiegel": null,
+  "tand": false,
+  "concepten": [
+   "bloeddruk",
+   "raas"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H9:024",
+  "hoofdstuk": "BT9",
+  "sectie": "Regeling van de bloeddruk",
+  "tekst": "Een lagere arteriële pO₂, lagere pCO₂, hogere ademfrequentie, hogere hartfrequentie en onveranderde hemoglobineconcentratie past bij iemand die sinds enkele uren op grote hoogte verblijft.",
+  "juist": true,
+  "waarom": "Juist: de lage pO₂ prikkelt de ademhaling (pCO₂ daalt), het hart compenseert, en er was nog geen tijd om extra rode bloedcellen aan te maken.",
+  "spiegel": "bt:st:H9:025",
+  "tand": false,
+  "concepten": [
+   "hoogte",
+   "ademhaling"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H9:025",
+  "hoofdstuk": "BT9",
+  "sectie": "Regeling van de bloeddruk",
+  "tekst": "Een lagere arteriële pO₂, lagere pCO₂, hogere ademfrequentie, hogere hartfrequentie en onveranderde hemoglobineconcentratie past bij acuut bloedverlies.",
+  "juist": false,
+  "waarom": "Fout: bij acuut bloedverlies zou het hemoglobine dalen. Het patroon past bij een verblijf van enkele uren op grote hoogte.",
+  "spiegel": "bt:st:H9:024",
+  "tand": false,
+  "concepten": [
+   "hoogte",
+   "ademhaling"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H10:001",
+  "hoofdstuk": "BT10",
+  "sectie": "De bloedcellen",
+  "tekst": "Bij alle vertebraten stoten de rode bloedcellen hun kern uit.",
+  "juist": false,
+  "waarom": "Fout: alleen bij zoogdieren stoten de rode bloedcellen hun kern uit; bij alle andere vertebraten houden ze die.",
+  "spiegel": null,
+  "tand": false,
+  "concepten": [
+   "rode-bloedcellen"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H10:002",
+  "hoofdstuk": "BT10",
+  "sectie": "Bloedstolling",
+  "tekst": "Plasmine zet fibrinogeen om in fibrinedraden die de bloedklonter vormen.",
+  "juist": false,
+  "waarom": "Fout: trombine zet fibrinogeen om in fibrine. Plasmine breekt het fibrine juist af om de klonter op te lossen.",
+  "spiegel": null,
+  "tand": false,
+  "concepten": [
+   "bloedstolling"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H10:003",
+  "hoofdstuk": "BT10",
+  "sectie": "10.3 Het aangeboren immuunsysteem",
+  "tekst": "Het aangeboren immuunsysteem heeft geen geheugen.",
+  "juist": true,
+  "waarom": "Juist: daarom word je van bedorven voedsel ook de volgende keer ziek. Geheugen is een kenmerk van het verworven systeem.",
+  "spiegel": null,
+  "tand": false,
+  "concepten": [
+   "aangeboren-immuniteit"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H10:004",
+  "hoofdstuk": "BT10",
+  "sectie": "Cellen van het aangeboren systeem",
+  "tekst": "Macrofagen zijn de eerste cellen die op de plaats van een infectie aankomen.",
+  "juist": false,
+  "waarom": "Fout: de neutrofielen komen eerst; macrofagen (uit monocyten) komen kort daarna.",
+  "spiegel": "bt:st:H10:005",
+  "tand": false,
+  "concepten": [
+   "neutrofiel",
+   "aangeboren-immuniteit"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H10:005",
+  "hoofdstuk": "BT10",
+  "sectie": "Cellen van het aangeboren systeem",
+  "tekst": "Neutrofielen zijn de meest voorkomende witte bloedcellen en komen als eerste ter plaatse bij een infectie.",
+  "juist": true,
+  "waarom": "Juist: ze fagocyteren, zijn kortlevend en trekken met cytokines monocyten aan die tot macrofagen worden.",
+  "spiegel": "bt:st:H10:004",
+  "tand": false,
+  "concepten": [
+   "neutrofiel",
+   "aangeboren-immuniteit"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H10:006",
+  "hoofdstuk": "BT10",
+  "sectie": "Cellen van het aangeboren systeem",
+  "tekst": "NK-cellen doden virusgeïnfecteerde cellen en tumorcellen door ze te fagocyteren.",
+  "juist": false,
+  "waarom": "Fout: NK-cellen fagocyteren niet; ze zetten perforines vrij (gaten in de doelwitcel) en granzymen die apoptose uitlokken.",
+  "spiegel": null,
+  "tand": false,
+  "concepten": [
+   "nk-cel"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H10:007",
+  "hoofdstuk": "BT10",
+  "sectie": "De ontstekingsreactie",
+  "tekst": "Van de stappen histamine, macrofagen en T-helpercellen is de volgorde bij een snijwonde: bacteriën dringen binnen → histamine → macrofagen → T-helpercellen.",
+  "juist": true,
+  "waarom": "Juist: de ontstekingsreactie en fagocytose komen eerst (eigenlijk neutrofielen, dan macrofagen); T-helpercellen pas later, als het verworven systeem ingeschakeld wordt.",
+  "spiegel": "bt:st:H10:008",
+  "tand": false,
+  "concepten": [
+   "ontsteking"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H10:008",
+  "hoofdstuk": "BT10",
+  "sectie": "De ontstekingsreactie",
+  "tekst": "Bij een snijwonde door papier worden eerst T-helpercellen geactiveerd, en pas daarna wordt histamine vrijgezet.",
+  "juist": false,
+  "waarom": "Fout: eerst dringen bacteriën binnen, dan volgt histamine (alarm), dan fagocyten; T-helpercellen komen pas later.",
+  "spiegel": "bt:st:H10:007",
+  "tand": false,
+  "concepten": [
+   "ontsteking"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H10:009",
+  "hoofdstuk": "BT10",
+  "sectie": "Sepsis",
+  "tekst": "Sepsis is meestal een ontspoorde reactie op een virus.",
+  "juist": false,
+  "waarom": "Fout: sepsis wordt meestal veroorzaakt door bacteriën in de bloedbaan, die een systemische ontstekingsreactie uitlokken.",
+  "spiegel": "bt:st:H10:010",
+  "tand": false,
+  "concepten": [
+   "sepsis"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H10:010",
+  "hoofdstuk": "BT10",
+  "sectie": "Sepsis",
+  "tekst": "Sepsis is meestal een ontspoorde ontstekingsreactie doordat bacteriën in de bloedbaan komen.",
+  "juist": true,
+  "waarom": "Juist: alle organen ontsteken tegelijk, de vaten lekken, bloedvolume en bloeddruk dalen sterk.",
+  "spiegel": "bt:st:H10:009",
+  "tand": false,
+  "concepten": [
+   "sepsis"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H10:011",
+  "hoofdstuk": "BT10",
+  "sectie": "Antigen en epitoop",
+  "tekst": "Een epitoop is een klein deel van een antigen dat specifiek herkend wordt door één antilichaam of één receptor.",
+  "juist": true,
+  "waarom": "Juist: een antigen heeft meerdere epitopen ('een doos met verschillende sloten').",
+  "spiegel": "bt:st:H10:012",
+  "tand": false,
+  "concepten": [
+   "epitoop",
+   "antigen"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H10:012",
+  "hoofdstuk": "BT10",
+  "sectie": "Antigen en epitoop",
+  "tekst": "Epitopen zijn groter of even groot als een antigen.",
+  "juist": false,
+  "waarom": "Fout: een epitoop is een klein deel van een antigen; één antigen heeft meerdere epitopen.",
+  "spiegel": "bt:st:H10:011",
+  "tand": false,
+  "concepten": [
+   "epitoop",
+   "antigen"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H10:013",
+  "hoofdstuk": "BT10",
+  "sectie": "Selectie: geen reactie tegen zelf",
+  "tekst": "T-lymfocyten die sterk binden aan MHC met lichaamseigen peptiden worden in de thymus vernietigd.",
+  "juist": true,
+  "waarom": "Juist: die zouden het eigen lichaam aanvallen. Ook T-cellen zonder enige binding gaan in apoptose.",
+  "spiegel": "bt:st:H10:014",
+  "tand": false,
+  "concepten": [
+   "selectie",
+   "thymus"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H10:014",
+  "hoofdstuk": "BT10",
+  "sectie": "Selectie: geen reactie tegen zelf",
+  "tekst": "T-lymfocyten die zwak binden aan MHC met lichaamseigen peptiden worden in de thymus vernietigd.",
+  "juist": false,
+  "waarom": "Fout: alleen T-cellen met een zwakke binding overleven (±5%); te sterke binding of helemaal geen binding leidt tot apoptose.",
+  "spiegel": "bt:st:H10:013",
+  "tand": false,
+  "concepten": [
+   "selectie",
+   "thymus"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H10:015",
+  "hoofdstuk": "BT10",
+  "sectie": "Celgemedieerde immuniteit: T-cellen",
+  "tekst": "Helper-T-cellen dragen CD8 en herkennen antigen op MHC klasse I.",
+  "juist": false,
+  "waarom": "Fout: helper-T-cellen dragen CD4 en herkennen MHC klasse II; CD8 en MHC klasse I horen bij de cytotoxische T-cel.",
+  "spiegel": "bt:st:H10:016",
+  "tand": false,
+  "concepten": [
+   "t-cellen",
+   "mhc"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H10:016",
+  "hoofdstuk": "BT10",
+  "sectie": "Celgemedieerde immuniteit: T-cellen",
+  "tekst": "Cytotoxische T-cellen dragen CD8 en herkennen antigen op MHC klasse I; helper-T-cellen dragen CD4 en herkennen antigen op MHC klasse II.",
+  "juist": true,
+  "waarom": "Juist: cytotoxische T-cellen doden 'gewijzigd zelf', helper-T-cellen activeren andere immuuncellen met cytokines.",
+  "spiegel": "bt:st:H10:015",
+  "tand": false,
+  "concepten": [
+   "t-cellen",
+   "mhc"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H10:017",
+  "hoofdstuk": "BT10",
+  "sectie": "Celgemedieerde immuniteit: T-cellen",
+  "tekst": "Bij een beenmergtransplantatie kan het meegekomen immuunsysteem van de donor het lichaam van de ontvanger aanvallen: een graft-versus-host-reactie.",
+  "juist": true,
+  "waarom": "Juist: die is levensbedreigend; daarom zoekt men een zo goed mogelijke HLA-match.",
+  "spiegel": null,
+  "tand": false,
+  "concepten": [
+   "transplantatie"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H10:018",
+  "hoofdstuk": "BT10",
+  "sectie": "Actieve en passieve immuniteit",
+  "tekst": "Een baby krijgt via de moedermelk vooral IgD.",
+  "juist": false,
+  "waarom": "Fout: dat was een verspreking in de les. In moedermelk zit vooral IgA; IgD wordt niet gesecreteerd (het zit op het membraan van B-cellen).",
+  "spiegel": "bt:st:H10:019",
+  "tand": true,
+  "concepten": [
+   "passieve-immuniteit",
+   "iga"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H10:019",
+  "hoofdstuk": "BT10",
+  "sectie": "Actieve en passieve immuniteit",
+  "tekst": "Een baby krijgt via de moedermelk vooral IgA en via de placenta IgG.",
+  "juist": true,
+  "waarom": "Juist: IgA is het secretoire antilichaam van de slijmvliezen (ook in speeksel en tranen); IgG gaat door de placenta.",
+  "spiegel": "bt:st:H10:018",
+  "tand": true,
+  "concepten": [
+   "passieve-immuniteit",
+   "iga"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H10:020",
+  "hoofdstuk": "BT10",
+  "sectie": "Primaire en secundaire respons",
+  "tekst": "Bij de primaire respons wordt eerst vooral IgM gemaakt; de secundaire respons is sneller en sterker, met grote hoeveelheden IgG.",
+  "juist": true,
+  "waarom": "Juist: bij de secundaire respons reageren de talrijkere geheugencellen en word je niet meer ziek.",
+  "spiegel": "bt:st:H10:021",
+  "tand": false,
+  "concepten": [
+   "immuunrespons"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H10:021",
+  "hoofdstuk": "BT10",
+  "sectie": "Primaire en secundaire respons",
+  "tekst": "Bij de primaire respons wordt eerst vooral IgG gemaakt, en bij de secundaire respons vooral IgM.",
+  "juist": false,
+  "waarom": "Fout: omgekeerd. IgM is het eerste antilichaam bij een primaire respons; de secundaire respons levert vooral IgG.",
+  "spiegel": "bt:st:H10:020",
+  "tand": false,
+  "concepten": [
+   "immuunrespons"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H10:022",
+  "hoofdstuk": "BT10",
+  "sectie": "10.5 De diversiteit van antilichamen: DNA-herschikking",
+  "tekst": "Een B-cel kan via alternatieve splicing van variabel deel wisselen en zo een ander epitoop gaan herkennen.",
+  "juist": false,
+  "waarom": "Fout: alternatieve splicing wisselt alleen het constante deel (de klasse). Het variabele deel ligt vast in het DNA.",
+  "spiegel": "bt:st:H10:023",
+  "tand": false,
+  "concepten": [
+   "dna-herschikking",
+   "antilichaam"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H10:023",
+  "hoofdstuk": "BT10",
+  "sectie": "10.5 De diversiteit van antilichamen: DNA-herschikking",
+  "tekst": "Een B-cel kan via alternatieve splicing van klasse wisselen (bv. IgM en IgD), maar nooit van variabel deel.",
+  "juist": true,
+  "waarom": "Juist: het variabele deel ligt vast in het DNA door DNA-herschikking; de specificiteit blijft dus dezelfde.",
+  "spiegel": "bt:st:H10:022",
+  "tand": false,
+  "concepten": [
+   "dna-herschikking",
+   "antilichaam"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H10:024",
+  "hoofdstuk": "BT10",
+  "sectie": "Allergie (overgevoeligheid)",
+  "tekst": "Bij hyposensitisatie dient men langdurig het allergeen in lage dosis toe, zodat het immuunsysteem omschakelt van IgE- naar IgG-productie.",
+  "juist": true,
+  "waarom": "Juist: zo kan de allergie verdwijnen.",
+  "spiegel": null,
+  "tand": false,
+  "concepten": [
+   "allergie"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H10:025",
+  "hoofdstuk": "BT10",
+  "sectie": "Diagnostische tests: het voorbeeld van covid",
+  "tekst": "Bij een antigentest betekent alleen een controlestreep (zonder testlijn) dat de test ongeldig is.",
+  "juist": false,
+  "waarom": "Fout: alleen een controlestreep betekent negatief. Ongeldig is de test als er geen controlestreep is.",
+  "spiegel": null,
+  "tand": false,
+  "concepten": [
+   "antigentest"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H11:001",
+  "hoofdstuk": "BT11",
+  "sectie": "11.3 Mond en keelholte",
+  "tekst": "Carnivoren hebben brede, vlakke kiezen met groeven om hun voedsel te malen.",
+  "juist": false,
+  "waarom": "Fout: carnivoren hebben puntige kiezen zonder maalvlak (vlees knippen) en grote hoektanden; brede maalkiezen horen bij herbivoren.",
+  "spiegel": "bt:st:H11:002",
+  "tand": true,
+  "concepten": [
+   "tanden"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H11:002",
+  "hoofdstuk": "BT11",
+  "sectie": "11.3 Mond en keelholte",
+  "tekst": "Herbivoren hebben brede, vlakke kiezen met groeven om cellulose-rijke celwanden te malen.",
+  "juist": true,
+  "waarom": "Juist: carnivoren hebben puntige kiezen zonder maalvlak en grote hoektanden; de mens heeft beide types.",
+  "spiegel": "bt:st:H11:001",
+  "tand": true,
+  "concepten": [
+   "tanden"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H11:003",
+  "hoofdstuk": "BT11",
+  "sectie": "11.3 Mond en keelholte",
+  "tekst": "Speekselamylase breekt zetmeel in de mond al gedeeltelijk af tot maltose.",
+  "juist": true,
+  "waarom": "Juist: het brood van de panini begint dus al in de mond te verteren.",
+  "spiegel": "bt:st:H11:004",
+  "tand": true,
+  "concepten": [
+   "speeksel",
+   "koolhydraatvertering"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H11:004",
+  "hoofdstuk": "BT11",
+  "sectie": "11.3 Mond en keelholte",
+  "tekst": "In de mond worden door het speeksel al eiwitten verteerd.",
+  "juist": false,
+  "waarom": "Fout: in de mond wordt alleen zetmeel aangepakt (speekselamylase → maltose). De eiwitvertering begint in de maag met pepsine.",
+  "spiegel": "bt:st:H11:003",
+  "tand": true,
+  "concepten": [
+   "speeksel",
+   "koolhydraatvertering"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H11:005",
+  "hoofdstuk": "BT11",
+  "sectie": "11.4 Slokdarm en maag",
+  "tekst": "Hoofdcellen maken pepsinogeen in plaats van pepsine, omdat actief pepsine de eiwitten van de hoofdcel zelf zou verteren.",
+  "juist": true,
+  "waarom": "Juist: pepsinogeen wordt pas in het zure lumen geactiveerd tot pepsine; hetzelfde principe zie je bij trypsinogeen.",
+  "spiegel": "bt:st:H11:006",
+  "tand": false,
+  "concepten": [
+   "pepsine",
+   "eiwitvertering"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H11:006",
+  "hoofdstuk": "BT11",
+  "sectie": "11.4 Slokdarm en maag",
+  "tekst": "Hoofdcellen secreteren meteen actief pepsine, dat in het zure maaglumen eiwitten knipt.",
+  "juist": false,
+  "waarom": "Fout: hoofdcellen maken de inactieve voorloper pepsinogeen, die pas in het zure lumen pepsine wordt; anders zou de cel zichzelf verteren.",
+  "spiegel": "bt:st:H11:005",
+  "tand": false,
+  "concepten": [
+   "pepsine",
+   "eiwitvertering"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H11:007",
+  "hoofdstuk": "BT11",
+  "sectie": "11.4 Slokdarm en maag",
+  "tekst": "Hoofdcellen maken het maagzuur (HCl).",
+  "juist": false,
+  "waarom": "Fout: HCl komt uit de wandcellen; hoofdcellen maken pepsinogeen.",
+  "spiegel": null,
+  "tand": false,
+  "concepten": [
+   "maagsap"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H11:008",
+  "hoofdstuk": "BT11",
+  "sectie": "11.5 De dunne darm en de geassocieerde klieren",
+  "tekst": "Bij lactose-intolerantie ontbreekt het borstelzoomenzym lactase, zodat lactose de dikke darm bereikt en daar door bacteriën gefermenteerd wordt.",
+  "juist": true,
+  "waarom": "Juist: dat geeft veel gas, een opgeblazen gevoel en diarree.",
+  "spiegel": null,
+  "tand": false,
+  "concepten": [
+   "lactose-intolerantie"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H11:009",
+  "hoofdstuk": "BT11",
+  "sectie": "De pancreas",
+  "tekst": "De enzymen voor de vetvertering (lipase) worden geproduceerd door de pancreas.",
+  "juist": true,
+  "waarom": "Juist: de lever maakt gal, maar gal bevat geen enzymen; de galblaas maakt niets.",
+  "spiegel": "bt:st:H11:010",
+  "tand": false,
+  "concepten": [
+   "vetvertering",
+   "pancreas",
+   "gal"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H11:010",
+  "hoofdstuk": "BT11",
+  "sectie": "De pancreas",
+  "tekst": "De lever produceert de enzymen voor de vetvertering, die via de gal in het duodenum komen.",
+  "juist": false,
+  "waarom": "Fout: gal bevat geen enzymen. Lipase komt uit de pancreas.",
+  "spiegel": "bt:st:H11:009",
+  "tand": false,
+  "concepten": [
+   "vetvertering",
+   "pancreas",
+   "gal"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H11:011",
+  "hoofdstuk": "BT11",
+  "sectie": "De lever en de galblaas",
+  "tekst": "De galblaas maakt de gal aan.",
+  "juist": false,
+  "waarom": "Fout: de lever maakt gal; de galblaas slaat ze alleen op en dikt ze in.",
+  "spiegel": null,
+  "tand": false,
+  "concepten": [
+   "gal",
+   "galblaas"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H11:012",
+  "hoofdstuk": "BT11",
+  "sectie": "De lever en de galblaas",
+  "tekst": "Iemand zonder galblaas heeft moeite met vetten verteren door een gebrek aan galzouten op het moment dat er vet in de darm komt.",
+  "juist": true,
+  "waarom": "Juist: er is geen voorraad geconcentreerde gal om vetten te emulgeren; lipase uit de pancreas blijft gewoon aanwezig.",
+  "spiegel": "bt:st:H11:013",
+  "tand": false,
+  "concepten": [
+   "gal",
+   "vetvertering"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H11:013",
+  "hoofdstuk": "BT11",
+  "sectie": "De lever en de galblaas",
+  "tekst": "Iemand zonder galblaas heeft moeite met vetten verteren door een tekort aan lipase.",
+  "juist": false,
+  "waarom": "Fout: lipase komt uit de pancreas en blijft aanwezig. Het probleem is een gebrek aan (geconcentreerde) galzouten.",
+  "spiegel": "bt:st:H11:012",
+  "tand": false,
+  "concepten": [
+   "gal",
+   "vetvertering"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H11:014",
+  "hoofdstuk": "BT11",
+  "sectie": "De lever en de galblaas",
+  "tekst": "Triglyceriden worden grotendeels al in de maag verteerd.",
+  "juist": false,
+  "waarom": "Fout: in de maag gebeurt geen belangrijke vetvertering; triglyceriden worden in de dunne darm verteerd.",
+  "spiegel": "bt:st:H11:015",
+  "tand": false,
+  "concepten": [
+   "vetvertering"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H11:015",
+  "hoofdstuk": "BT11",
+  "sectie": "De lever en de galblaas",
+  "tekst": "Triglyceriden worden verteerd in de dunne darm, door pancreaslipase met hulp van gal.",
+  "juist": true,
+  "waarom": "Juist: in het duodenum en verder in het jejunum. Herken een triglyceride aan glycerol met drie vetzuurstaarten.",
+  "spiegel": "bt:st:H11:014",
+  "tand": false,
+  "concepten": [
+   "vetvertering"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H11:016",
+  "hoofdstuk": "BT11",
+  "sectie": "Jejunum en ileum: de laatste vertering en de absorptie",
+  "tekst": "Vrije vetzuren en monoglyceriden worden in de epitheelcel weer triglyceriden en verlaten die als chylomicronen via het chylvat (lymfe), zodat ze de leverpoortader omzeilen.",
+  "juist": true,
+  "waarom": "Juist: chylomicronen zijn te groot voor de bloedcapillairen.",
+  "spiegel": "bt:st:H11:017",
+  "tand": false,
+  "concepten": [
+   "absorptie",
+   "vetvertering"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H11:017",
+  "hoofdstuk": "BT11",
+  "sectie": "Jejunum en ileum: de laatste vertering en de absorptie",
+  "tekst": "Vetten gaan na absorptie, net als glucose en aminozuren, via de leverpoortader eerst naar de lever.",
+  "juist": false,
+  "waarom": "Fout: alleen wateroplosbare stoffen (aminozuren, monosachariden) gaan via de bloedcapillairen naar de vena porta. Vetten gaan als chylomicronen naar de lymfe.",
+  "spiegel": "bt:st:H11:016",
+  "tand": false,
+  "concepten": [
+   "absorptie",
+   "vetvertering"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H11:018",
+  "hoofdstuk": "BT11",
+  "sectie": "11.6 De dikke darm",
+  "tekst": "In de dikke darm gebeurt het grootste deel van de vertering en absorptie van voedingsstoffen.",
+  "juist": false,
+  "waarom": "Fout: in de dikke darm gebeurt geen vertering en nog maar ±4% van de absorptie (water, elektrolyten, vitamine K en B12); de hoofdfunctie is het concentreren van afval.",
+  "spiegel": null,
+  "tand": false,
+  "concepten": [
+   "dikke-darm"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H11:019",
+  "hoofdstuk": "BT11",
+  "sectie": "11.7 Regulatie van de spijsvertering",
+  "tekst": "CCK wordt vrijgezet bij een lage pH in het duodenum en zorgt vooral voor de secretie van bicarbonaat door de pancreas.",
+  "juist": false,
+  "waarom": "Fout: dat is secretine. CCK reageert op chymus (vetten, eiwitten) en geeft galblaascontractie en secretie van pancreasenzymen.",
+  "spiegel": "bt:st:H11:020",
+  "tand": false,
+  "concepten": [
+   "hormonen-vertering"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H11:020",
+  "hoofdstuk": "BT11",
+  "sectie": "11.7 Regulatie van de spijsvertering",
+  "tekst": "Secretine wordt vrijgezet bij zuur (lage pH) in het duodenum en stimuleert de secretie van bicarbonaat door de pancreas.",
+  "juist": true,
+  "waarom": "Juist: CCK zorgt voor galblaascontractie en pancreasenzymen; GIP remt de maagcontracties.",
+  "spiegel": "bt:st:H11:019",
+  "tand": false,
+  "concepten": [
+   "hormonen-vertering"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H11:021",
+  "hoofdstuk": "BT11",
+  "sectie": "11.8 De neuro-endocriene controle van het eetgedrag",
+  "tekst": "Ghreline uit de lege maag wekt honger op, terwijl leptine uit het vetweefsel op lange termijn verzadiging geeft.",
+  "juist": true,
+  "waarom": "Juist: veel leptine → meer α-MSH → verzadiging; weinig leptine → meer NPY → meer eten.",
+  "spiegel": "bt:st:H11:022",
+  "tand": false,
+  "concepten": [
+   "eetgedrag",
+   "leptine"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H11:022",
+  "hoofdstuk": "BT11",
+  "sectie": "11.8 De neuro-endocriene controle van het eetgedrag",
+  "tekst": "Leptine wordt gemaakt door de lege maag en wekt honger op.",
+  "juist": false,
+  "waarom": "Fout: dat is ghreline. Leptine wordt door het vetweefsel gemaakt, in verhouding tot de hoeveelheid lichaamsvet, en geeft verzadiging.",
+  "spiegel": "bt:st:H11:021",
+  "tand": false,
+  "concepten": [
+   "eetgedrag",
+   "leptine"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H11:023",
+  "hoofdstuk": "BT11",
+  "sectie": "11.9 Voedselenergie en essentiële voedingsstoffen",
+  "tekst": "Beriberi is een gebrek aan vitamine C.",
+  "juist": false,
+  "waarom": "Fout: beriberi is een gebrek aan vitamine B1; scheurbuik is een gebrek aan vitamine C.",
+  "spiegel": "bt:st:H11:024",
+  "tand": true,
+  "concepten": [
+   "vitaminen"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H11:024",
+  "hoofdstuk": "BT11",
+  "sectie": "11.9 Voedselenergie en essentiële voedingsstoffen",
+  "tekst": "Scheurbuik is een gebrek aan vitamine C en gaf mond- en darmbloedingen bij zeelui op lange reizen.",
+  "juist": true,
+  "waarom": "Juist: beriberi is een gebrek aan vitamine B1.",
+  "spiegel": "bt:st:H11:023",
+  "tand": true,
+  "concepten": [
+   "vitaminen"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:st:H11:025",
+  "hoofdstuk": "BT11",
+  "sectie": "11.9 Voedselenergie en essentiële voedingsstoffen",
+  "tekst": "Fluor is een essentieel sporenelement dat uit het dieet moet komen.",
+  "juist": true,
+  "waarom": "Juist: de sporenelementen zijn o.a. ijzer, zink, jood, fluor en molybdeen.",
+  "spiegel": null,
+  "tand": true,
+  "concepten": [
+   "mineralen"
+  ],
+  "teControleren": false
+ }
+]
