@@ -21,12 +21,15 @@ export function heatmap(logs: readonly LogRec[]) {
   return (h: string, s: string) => m.get(`${h}|${s}`)
 }
 
+/** losse letters of labels zonder betekenis ("a", "Lijn 2", "Spoor B"; oude logs van vóór `betekenis`) */
+const LABEL = /^(?:[a-h]|(?:Lijn|Curve|Grafiek|Spoor) \S{1,2})$/
+
 /** verwarringen: (gekozen, juist)-paren met gekozen ≠ juist, meest frequent eerst (oude logs met alleen een letter tellen niet) */
 export function verwarringen(logs: readonly LogRec[]) {
   const m = new Map<string, { gekozen: string; juist: string; n: number }>()
   for (const l of logs) {
     const g = l.gegeven?.match(/^lab:(.+)@(.+)$/s)
-    if (!g || g[1] === g[2] || g[1].length < 2 || g[2].length < 2) continue
+    if (!g || g[1] === g[2] || LABEL.test(g[1]) || LABEL.test(g[2])) continue
     const k = `${g[1]}@${g[2]}`
     const e = m.get(k) ?? { gekozen: g[1], juist: g[2], n: 0 }
     e.n++

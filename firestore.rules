@@ -1,14 +1,19 @@
 rules_version = '2';
-// Voortgang van de Geneeskunde Trainer: elke gebruiker kan alleen zijn eigen gegevens lezen en schrijven.
+// Voortgang van de Geneeskunde Trainer: elke gebruiker kan alleen zijn eigen gegevens schrijven.
+// Lezen: de gebruiker zelf, en een beheerder (bekijkmodus op de beheerpagina).
 service cloud.firestore {
   match /databases/{database}/documents {
+    // Een beheerder = er bestaat een document beheerders/{uid}; dat kan alleen in de Firebase-console aangemaakt worden.
+    function isBeheerder() {
+      return request.auth != null && exists(/databases/$(database)/documents/beheerders/$(request.auth.uid));
+    }
     match /gebruikers/{uid} {
-      allow read: if request.auth != null && request.auth.uid == uid;
+      allow read: if (request.auth != null && request.auth.uid == uid) || isBeheerder();
       allow write: if request.auth != null && request.auth.uid == uid
         && request.resource.data.keys().hasOnly(['gen']);
 
       match /{tabel}/{docId} {
-        allow read: if request.auth != null && request.auth.uid == uid;
+        allow read: if (request.auth != null && request.auth.uid == uid) || isBeheerder();
         allow write: if request.auth != null && request.auth.uid == uid
           && tabel in ['kaarten', 'logs', 'kv', 'examens']
           && request.resource.data.keys().hasOnly(['j', 'g', 't', 'del'])
@@ -17,11 +22,7 @@ service cloud.firestore {
           && request.resource.data.t == request.time;
       }
     }
-    // Toegangspoort (src/toegang). Een beheerder = er bestaat een document beheerders/{uid};
-    // dat kan alleen in de Firebase-console aangemaakt worden.
-    function isBeheerder() {
-      return request.auth != null && exists(/databases/$(database)/documents/beheerders/$(request.auth.uid));
-    }
+    // Toegangspoort (src/toegang).
     match /beheerders/{uid} {
       allow get: if request.auth != null && request.auth.uid == uid;
       allow list, write: if false;

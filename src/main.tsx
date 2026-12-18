@@ -10,13 +10,17 @@ import { AppProvider } from "./state";
 import { startSync } from "./sync";
 import { NieuweGegevensBalk } from "./components/Account";
 import Poort from "./toegang/Poort";
+import BekijkBalk from "./toegang/BekijkBalk";
 import { startToegang } from "./toegang/toegang";
+import { startGebruiksteller } from "./toegang/gebruik";
 
 registerSW({ immediate: true });
 // Eerst (kort) de voortgang uit de cloud ophalen als dit toestel gekoppeld is, dan pas de pagina tonen.
 await startSync();
 // Toegangspoort: wie niet ingelogd en goedgekeurd is, ziet de site niet (src/toegang).
 startToegang();
+// Telt de actieve minuten op de site (voor de statistieken van de beheerder).
+startGebruiksteller();
 createRoot(document.getElementById("root")!).render(
   <React.StrictMode>
     <HashRouter>
@@ -24,6 +28,7 @@ createRoot(document.getElementById("root")!).render(
         <Poort>
           <App />
           <NieuweGegevensBalk />
+          <BekijkBalk />
         </Poort>
       </AppProvider>
     </HashRouter>

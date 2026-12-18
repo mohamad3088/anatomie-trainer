@@ -4,7 +4,7 @@ import { Link } from "react-router-dom";
 import { useApp } from "../state";
 import { db, type ExamRec, type LogRec } from "../lib/db";
 import { useKaarten } from "../lib/hooks";
-import { isAdemExamen, isBiostatExamen, isBioExamen, isCelExamen, isHistoExamen, isNefroExamen, isOncoExamen, isEpiExamen, isPsyExamen, isSpijsExamen, isThkBiostatExamen, isThkBioExamen, isThkExamen, isMorfExamen, isZorgExamen, isMondzorgExamen, isMpvExamen, vakVan } from "../lib/vakken";
+import { isAdemExamen, isBiostatExamen, isBioExamen, isCelExamen, isHistoExamen, isNefroExamen, isOncoExamen, isEpiExamen, isPsyExamen, isSpijsExamen, isThkBiostatExamen, isThkBioExamen, isBiofysExamen, isThkExamen, isMorfExamen, isZorgExamen, isMondzorgExamen, isChemExamen, isMpvExamen, vakVan } from "../lib/vakken";
 import { SOORTEN } from "../lib/questions";
 import { heatmap, vergeetLijst, verwarringen, voorspel, examenVerloop } from "../lib/stats";
 import { parseDatum } from "../lib/planning";
@@ -16,7 +16,7 @@ export default function RapportPage() {
   const { kaarten, klaar } = useKaarten();
   const [logs, setLogs] = useState<LogRec[]>([]);
   const [examens, setExamens] = useState<ExamRec[]>([]);
-  useEffect(() => { db.logs.toArray().then((l) => setLogs(l.filter((x) => vakVan(x.kaartId) === "anatomie"))); db.examens.toArray().then((e) => setExamens(e.filter((x) => !isBioExamen(x) && !isCelExamen(x) && !isHistoExamen(x) && !isPsyExamen(x) && !isNefroExamen(x) && !isAdemExamen(x) && !isBiostatExamen(x) && !isOncoExamen(x) && !isEpiExamen(x) && !isZorgExamen(x) && !isSpijsExamen(x) && !isThkBiostatExamen(x) && !isThkExamen(x) && !isThkBioExamen(x) && !isMorfExamen(x) && !isMondzorgExamen(x) && !isMpvExamen(x)))); }, []);
+  useEffect(() => { db.logs.toArray().then((l) => setLogs(l.filter((x) => vakVan(x.kaartId) === "anatomie"))); db.examens.toArray().then((e) => setExamens(e.filter((x) => !isBioExamen(x) && !isCelExamen(x) && !isHistoExamen(x) && !isPsyExamen(x) && !isNefroExamen(x) && !isAdemExamen(x) && !isBiostatExamen(x) && !isOncoExamen(x) && !isEpiExamen(x) && !isZorgExamen(x) && !isSpijsExamen(x) && !isThkBiostatExamen(x) && !isThkExamen(x) && !isThkBioExamen(x) && !isBiofysExamen(x) && !isMorfExamen(x) && !isMondzorgExamen(x) && !isChemExamen(x) && !isMpvExamen(x)))); }, []);
   const hs = ctx.hoofdstukken.map((h) => h.hoofdstuk);
   const hm = useMemo(() => heatmap(logs, hs), [logs, hs.join()]);
   const vergeet = useMemo(() => vergeetLijst(kaarten, logs), [kaarten, logs]);

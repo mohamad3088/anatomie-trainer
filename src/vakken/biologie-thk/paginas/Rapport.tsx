@@ -47,7 +47,7 @@ export default function ThkBioRapport() {
         {logs.length === 0 ? <p className="text-sm text-slate-500">Nog geen antwoorden. <Link className="underline" to="/thk-bio/oefenen">Begin met oefenen</Link>.</p> : (
           <div className="overflow-x-auto">
             <table className="w-full border-separate border-spacing-1 text-center text-xs">
-              <thead><tr><th className="text-left">Hoofdstuk</th>{soorten.map((s) => <th key={s} className="font-medium">{SOORT_NAAM[s]}</th>)}<th>Totaal</th></tr></thead>
+              <thead><tr><th className="align-bottom text-left">Hoofdstuk</th>{soorten.map((s) => <th key={s} className="min-w-[3.25rem] px-1 align-bottom font-medium leading-tight [hyphens:auto]" lang="nl">{SOORT_NAAM[s]}</th>)}<th className="min-w-[3rem] px-1 align-bottom">Totaal</th></tr></thead>
               <tbody>
                 {LEERSTOF.map((hs) => (
                   <tr key={hs.id}>

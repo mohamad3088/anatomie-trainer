@@ -160,7 +160,18 @@ const ThkBiostatLeesSectie = lazy(() => import("./vakken/thk-biostatistiek/pagin
 const ThkBiostatGroteLijn = lazy(() => import("./vakken/thk-biostatistiek/paginas/Lezen").then((m) => ({ default: m.GroteLijn })));
 const ThkBiostatOefenen = lazy(() => import("./vakken/thk-biostatistiek/paginas/Oefenen"));
 const ThkBiostatSessie = lazy(() => import("./vakken/thk-biostatistiek/paginas/Sessie"));
+const ThkBiostatTrainers = lazy(() => import("./vakken/thk-biostatistiek/paginas/Trainers"));
 const ThkBiostatExamenkaart = lazy(() => import("./vakken/thk-biostatistiek/paginas/Lezen").then((m) => ({ default: m.Examenkaart })));
+const ThkBiostatPico = lazy(() => import("./vakken/thk-biostatistiek/paginas/Pico"));
+const ThkBiostatDesigns = lazy(() => import("./vakken/thk-biostatistiek/paginas/Designs"));
+const ThkBiostatDiagnostiek = lazy(() => import("./vakken/thk-biostatistiek/paginas/Diagnostiek"));
+const ThkBiostatHomeopathie = lazy(() => import("./vakken/thk-biostatistiek/paginas/Homeopathie"));
+const ThkBiostatIntuitie = lazy(() => import("./vakken/thk-biostatistiek/paginas/Intuitie"));
+const ThkBiostatMisvattingen = lazy(() => import("./vakken/thk-biostatistiek/paginas/Misvattingen"));
+const ThkBiostatExamen = lazy(() => import("./vakken/thk-biostatistiek/paginas/Examen"));
+const ThkBiostatOud = lazy(() => import("./vakken/thk-biostatistiek/paginas/Oud"));
+const ThkBiostatRapport = lazy(() => import("./vakken/thk-biostatistiek/paginas/Rapport"));
+const ThkBiostatBronnen = lazy(() => import("./vakken/thk-biostatistiek/paginas/Bronnen"));
 // Ontleedkunde THK (1e bachelor tandheelkunde) wordt pas geladen als je het vak opent
 const ThkStart = lazy(() => import("./vakken/ontleedkunde-thk/paginas/Start"));
 const ThkSessie = lazy(() => import("./vakken/ontleedkunde-thk/paginas/Sessie"));
@@ -180,6 +191,21 @@ const ThkRapport = lazy(() => import("./vakken/ontleedkunde-thk/paginas/Rapport"
 const ThkInhoudstafel = lazy(() => import("./vakken/ontleedkunde-thk/paginas/Lezen").then((m) => ({ default: m.Inhoudstafel })));
 const ThkLeesSectie = lazy(() => import("./vakken/ontleedkunde-thk/paginas/Lezen").then((m) => ({ default: m.LeesSectie })));
 const ThkGroteLijn = lazy(() => import("./vakken/ontleedkunde-thk/paginas/Lezen").then((m) => ({ default: m.GroteLijn })));
+// Chemie voor tandartsen (tandheelkunde) wordt pas geladen als je het vak opent
+const ChemStart = lazy(() => import("./vakken/chemie/paginas/Start"));
+const ChemInhoud = lazy(() => import("./vakken/chemie/paginas/Lezen").then((m) => ({ default: m.Inhoudstafel })));
+const ChemLeesSectie = lazy(() => import("./vakken/chemie/paginas/Lezen").then((m) => ({ default: m.LeesSectie })));
+const ChemGroteLijn = lazy(() => import("./vakken/chemie/paginas/Lezen").then((m) => ({ default: m.GroteLijn })));
+const ChemOefenen = lazy(() => import("./vakken/chemie/paginas/Oefenen"));
+const ChemSessie = lazy(() => import("./vakken/chemie/paginas/Sessie"));
+const ChemExamen = lazy(() => import("./vakken/chemie/paginas/Examen"));
+const ChemRapport = lazy(() => import("./vakken/chemie/paginas/Rapport"));
+const ChemFormules = lazy(() => import("./vakken/chemie/paginas/Formulekaarten"));
+const ChemReken = lazy(() => import("./vakken/chemie/paginas/Werkplaats"));
+const ChemFlashcards = lazy(() => import("./vakken/chemie/paginas/Flashcards"));
+const ChemFasediagram = lazy(() => import("./vakken/chemie/paginas/struct/Fasediagramtrainer"));
+const ChemMoleculen = lazy(() => import("./vakken/chemie/paginas/struct/Moleculentrainer"));
+const ChemMO = lazy(() => import("./vakken/chemie/paginas/struct/MOTrainer"));
 // Biologie THK (1e bachelor tandheelkunde) wordt pas geladen als je het vak opent
 const ThkBioStart = lazy(() => import("./vakken/biologie-thk/paginas/Start"));
 const ThkBioSessie = lazy(() => import("./vakken/biologie-thk/paginas/Sessie"));
@@ -226,6 +252,19 @@ const PmzLeerpad = lazy(() => import("./vakken/mondzorg/paginas/Leerpad"));
 const PmzExamen = lazy(() => import("./vakken/mondzorg/paginas/Examen"));
 const PmzRapport = lazy(() => import("./vakken/mondzorg/paginas/Rapport"));
 const PmzPlanning = lazy(() => import("./vakken/mondzorg/paginas/Planning"));
+// Biofysica voor tandartsen (1e bachelor tandheelkunde) wordt pas geladen als je het vak opent
+const BiofysStart = lazy(() => import("./vakken/biofysica/paginas/Start"));
+const BiofysInhoud = lazy(() => import("./vakken/biofysica/paginas/Lezen").then((m) => ({ default: m.Inhoudstafel })));
+const BiofysLeesSectie = lazy(() => import("./vakken/biofysica/paginas/Lezen").then((m) => ({ default: m.LeesSectie })));
+const BiofysGroteLijn = lazy(() => import("./vakken/biofysica/paginas/Lezen").then((m) => ({ default: m.GroteLijn })));
+const BiofysOefenvragen = lazy(() => import("./vakken/biofysica/paginas/Oefenvragen"));
+const BiofysSessie = lazy(() => import("./vakken/biofysica/paginas/Sessie"));
+const BiofysOefenen = lazy(() => import("./vakken/biofysica/paginas/Oefenen"));
+const BiofysFlashcards = lazy(() => import("./vakken/biofysica/paginas/Flashcards"));
+const BiofysIntuitie = lazy(() => import("./vakken/biofysica/paginas/Intuitie"));
+const BiofysFormularium = lazy(() => import("./vakken/biofysica/paginas/Formularium"));
+const BiofysProefexamen = lazy(() => import("./vakken/biofysica/paginas/Proefexamen"));
+const BiofysRapport = lazy(() => import("./vakken/biofysica/paginas/Rapport"));
 import OudExamenAnalysePage from "./pages/OudExamenAnalysePage";
 import LoginPage from "./pages/LoginPage";
 
@@ -379,6 +418,17 @@ export default function App() {
           <Route path="/thk/biostat/examenkaart" element={epi(<ThkBiostatExamenkaart />)} />
           <Route path="/thk/biostat/oefenen" element={epi(<ThkBiostatOefenen />)} />
           <Route path="/thk/biostat/sessie" element={epi(<ThkBiostatSessie />)} />
+          <Route path="/thk/biostat/trainers" element={epi(<ThkBiostatTrainers />)} />
+          <Route path="/thk/biostat/pico" element={epi(<ThkBiostatPico />)} />
+          <Route path="/thk/biostat/designs" element={epi(<ThkBiostatDesigns />)} />
+          <Route path="/thk/biostat/diagnostiek" element={epi(<ThkBiostatDiagnostiek />)} />
+          <Route path="/thk/biostat/homeopathie" element={epi(<ThkBiostatHomeopathie />)} />
+          <Route path="/thk/biostat/intuitie" element={epi(<ThkBiostatIntuitie />)} />
+          <Route path="/thk/biostat/misvattingen" element={epi(<ThkBiostatMisvattingen />)} />
+          <Route path="/thk/biostat/examen" element={epi(<ThkBiostatExamen />)} />
+          <Route path="/thk/biostat/oud" element={epi(<ThkBiostatOud />)} />
+          <Route path="/thk/biostat/rapport" element={epi(<ThkBiostatRapport />)} />
+          <Route path="/thk/biostat/bronnen" element={epi(<ThkBiostatBronnen />)} />
           <Route path="/thk-ontleed" element={epi(<ThkStart />)} />
           <Route path="/thk-ontleed/sessie" element={epi(<ThkSessie />)} />
           <Route path="/thk-ontleed/lezen" element={epi(<ThkInhoudstafel />)} />
@@ -397,6 +447,20 @@ export default function App() {
           <Route path="/thk-ontleed/examen" element={epi(<ThkProefexamen />)} />
           <Route path="/thk-ontleed/oud" element={epi(<ThkOud />)} />
           <Route path="/thk-ontleed/rapport" element={epi(<ThkRapport />)} />
+          <Route path="/chem" element={epi(<ChemStart />)} />
+          <Route path="/chem/sessie" element={epi(<ChemSessie />)} />
+          <Route path="/chem/lezen" element={epi(<ChemInhoud />)} />
+          <Route path="/chem/lezen/:sectie" element={epi(<ChemLeesSectie />)} />
+          <Route path="/chem/grote-lijn" element={epi(<ChemGroteLijn />)} />
+          <Route path="/chem/oefenen" element={epi(<ChemOefenen />)} />
+          <Route path="/chem/examen" element={epi(<ChemExamen />)} />
+          <Route path="/chem/rapport" element={epi(<ChemRapport />)} />
+          <Route path="/chem/formules" element={epi(<ChemFormules />)} />
+          <Route path="/chem/reken" element={epi(<ChemReken />)} />
+          <Route path="/chem/flashcards" element={epi(<ChemFlashcards />)} />
+          <Route path="/chem/fasediagram" element={epi(<ChemFasediagram />)} />
+          <Route path="/chem/moleculen" element={epi(<ChemMoleculen />)} />
+          <Route path="/chem/mo" element={epi(<ChemMO />)} />
           <Route path="/thk-bio" element={epi(<ThkBioStart />)} />
           <Route path="/thk-bio/sessie" element={epi(<ThkBioSessie />)} />
           <Route path="/thk-bio/lezen" element={epi(<ThkBioInhoud />)} />
@@ -426,6 +490,25 @@ export default function App() {
           <Route path="/pmz/examen" element={epi(<PmzExamen />)} />
           <Route path="/pmz/rapport" element={epi(<PmzRapport />)} />
           <Route path="/pmz/planning" element={epi(<PmzPlanning />)} />
+          <Route path="/biofys" element={epi(<BiofysStart />)} />
+          <Route path="/biofys/lezen" element={epi(<BiofysInhoud />)} />
+          <Route path="/biofys/lezen/:sectie" element={epi(<BiofysLeesSectie />)} />
+          <Route path="/biofys/grote-lijn" element={epi(<BiofysGroteLijn />)} />
+          <Route path="/biofys/oefenvragen" element={epi(<BiofysOefenvragen />)} />
+          <Route path="/biofys/sessie" element={epi(<BiofysSessie />)} />
+          <Route path="/biofys/oefenen" element={epi(<BiofysOefenen key="alles" />)} />
+          <Route path="/biofys/argumentatie" element={epi(<BiofysOefenen key="argumentatie" trainer="argumentatie" />)} />
+          <Route path="/biofys/rekenen" element={epi(<BiofysOefenen key="rekenen" trainer="rekenen" />)} />
+          <Route path="/biofys/rangschikken" element={epi(<BiofysOefenen key="rangschikken" trainer="rangschikken" />)} />
+          <Route path="/biofys/juist-fout" element={epi(<BiofysOefenen key="juistfout" trainer="juistfout" />)} />
+          <Route path="/biofys/grafieken" element={epi(<BiofysOefenen key="grafieken" trainer="grafieken" />)} />
+          <Route path="/biofys/formularium-trainer" element={epi(<BiofysOefenen key="formularium" trainer="formularium" />)} />
+          <Route path="/biofys/flashcards" element={epi(<BiofysFlashcards />)} />
+          <Route path="/biofys/intuitie" element={epi(<BiofysIntuitie />)} />
+          <Route path="/biofys/formularium" element={epi(<BiofysFormularium />)} />
+          <Route path="/biofys/proefexamen" element={epi(<BiofysProefexamen />)} />
+          <Route path="/biofys/rapport" element={epi(<BiofysRapport />)} />
+          <Route path="/biofys/videos" element={<VideosPage vak="biofysica" />} />
           <Route path="/onco" element={<OncoStart />} />
           <Route path="/onco/sessie" element={<OncoSessie />} />
           <Route path="/onco/lezen" element={<OncoInhoud />} />

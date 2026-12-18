@@ -9,7 +9,8 @@
 // De bouw is een zuivere functie van de data (`bouwKaarten`), zodat de tests met eigen data kunnen werken.
 import type { KaartSpec } from '../../lib/questions'
 import { kiesOpgave, maakGezien, schud, schudOpties, type GezienOpslag } from './gezien'
-import { sectieTitel } from './inhoud'
+import { HOOFDSTUK_VAN_SECTIE, nummer, sectieTitel } from './inhoud'
+import { maakRng } from './logica/basis'
 import { DESIGNS, VRAAGTYPES, type BankVraag, type Concept, type Design, type OudeVraag, type PicoCasus, type Scenario, type StellingPool, type Vraagtype } from './schema'
 import { blokVan, type Blok, type Generator, type Opgave, type OpgaveOptie, type Taal, type Vaardigheid } from './types'
 
@@ -29,6 +30,8 @@ export type TbsSpec = KaartSpec & {
   type: typeof TBS_TYPE
   herkomst: Herkomst
   nr: number
+  /** alle hoofdstukken waar de kaart bij hoort: eigen hoofdstuk + hoofdstuk van de sectie (bij generatoren: van elke variant) */
+  nrs: number[]
   blok: Blok
   vaardigheid: Vaardigheid
   sectie: string
@@ -38,6 +41,10 @@ export type TbsSpec = KaartSpec & {
   teControleren: boolean
   /** oude vraag met onzeker antwoord of zonder opties: wel oefenen, niet in de sessie */
   onzeker: boolean
+  /** oude vraag die geen leerstof meer is (Z3): nooit in het proefexamen */
+  buitenScope: boolean
+  /** klassiekergroep (oude vraag, of bankvraag die er via `oudId` een nabootst) */
+  klassiekerGroep?: string
   /** aantal varianten (bij stellingen, scenario's: het aantal mogelijke combinaties, afgerond) */
   varianten: number
 }
@@ -132,6 +139,13 @@ const binom = (n: number, k: number) => {
 export const stellingCombinaties = (p: Pick<StellingPool, 'juist' | 'fout'>) => p.fout.length * binom(p.juist.length, 3) + p.juist.length * binom(p.fout.length, 3)
 
 type Opties = { rng: () => number; moeilijk?: boolean }
+/** Hoofdstuknummer van een sectie-id (tbs7-… → 7), of null voor de delen zonder nummer. */
+export const nrVanSectie = (sectie: string) => {
+  const h = HOOFDSTUK_VAN_SECTIE.get(sectie)
+  return h && nummer(h) >= 0 ? nummer(h) : null
+}
+/** Hoort de kaart bij een van deze hoofdstukken? (leeg = alles) */
+export const inHoofdstukken = (s: Pick<TbsSpec, 'nr' | 'nrs'>, h: readonly number[]) => !h.length || s.nrs.some((n) => h.includes(n))
 const kies = <T>(a: readonly T[], rng: () => number): T => a[Math.floor(rng() * a.length)]
 
 // ---------------------------------------------------------------- opgaven per soort
@@ -350,11 +364,12 @@ export function bouwKaarten(data: Data, generatoren: Generator[] = []) {
   const oudPerId = new Map(data.oud.map((o) => [o.id, o]))
   const conceptInfo = new Map(data.concepten.map((c) => [c.tag, c]))
 
-  function voeg(s: Omit<TbsSpec, 'id' | 'type' | 'hoofdstuk' | 'prof' | 'soort' | 'fsrs'>, id: string, maak: (o: Opties) => Opgave | null, kort: string) {
+  function voeg(s: Omit<TbsSpec, 'id' | 'type' | 'hoofdstuk' | 'prof' | 'soort' | 'fsrs' | 'nrs'> & { nrs?: number[] }, id: string, maak: (o: Opties) => Opgave | null, kort: string) {
     if (makers.has(id)) throw new Error(`dubbele kaart ${id}`)
     makers.set(id, maak)
     tekst.set(id, kort.replace(/\s+/g, ' ').slice(0, 160))
-    specs.push({ ...s, id, type: TBS_TYPE, hoofdstuk: `TBS${s.nr}`, prof: s.blok, soort: s.vaardigheid as KaartSpec['soort'], fsrs: s.herkomst === 'concept' })
+    const nrs = [...new Set([s.nr, ...(s.nrs ?? []), nrVanSectie(s.sectie) ?? s.nr])].sort((a, b) => a - b)
+    specs.push({ ...s, nrs, id, type: TBS_TYPE, hoofdstuk: `TBS${s.nr}`, prof: s.blok, soort: s.vaardigheid as KaartSpec['soort'], fsrs: s.herkomst === 'concept' })
   }
   const gemeen = (x: { hoofdstuk: number; blok: Blok; sectie: string; concepten: string[]; teControleren?: boolean }) => ({
     nr: x.hoofdstuk,
@@ -363,13 +378,14 @@ export function bouwKaarten(data: Data, generatoren: Generator[] = []) {
     concepten: x.concepten,
     teControleren: !!x.teControleren,
     onzeker: false,
+    buitenScope: false,
     klassieker: false,
   })
 
   for (const v of data.bank) {
     const id = `tbs:v:${v.id}`
     const klassieker = v.oudId ? oudPerId.get(v.oudId)?.klassieker : undefined
-    voeg({ ...gemeen(v), herkomst: 'v', vaardigheid: v.vaardigheid, taal: v.taal, klassieker: !!klassieker, varianten: 1 + v.varianten.length }, id, (o) => bankOpgave(v, id, o.rng, klassieker), v.stam)
+    voeg({ ...gemeen(v), herkomst: 'v', vaardigheid: v.vaardigheid, taal: v.taal, klassieker: !!klassieker, klassiekerGroep: klassieker, varianten: 1 + v.varianten.length }, id, (o) => bankOpgave(v, id, o.rng, klassieker), v.stam)
   }
   for (const p of data.stellingen) {
     const id = `tbs:st:${p.id}`
@@ -385,26 +401,36 @@ export function bouwKaarten(data: Data, generatoren: Generator[] = []) {
   }
   for (const x of data.oud) {
     const id = `tbs:ex:${x.id}`
-    voeg({ ...gemeen(x), herkomst: 'ex', vaardigheid: x.vaardigheid, taal: x.taal, klassieker: !!x.klassieker, onzeker: x.antwoordOnzeker || !x.opties.length, varianten: 1 }, id, () => oudOpgave(x, id), x.stam)
+    voeg({ ...gemeen(x), herkomst: 'ex', vaardigheid: x.vaardigheid, taal: x.taal, klassieker: !!x.klassieker, klassiekerGroep: x.klassieker, onzeker: x.antwoordOnzeker || !x.opties.length, buitenScope: !!x.buitenScope, varianten: 1 }, id, () => oudOpgave(x, id), x.stam)
   }
   for (const g of generatoren) {
     const id = `tbs:gen:${g.id}`
-    voeg({ nr: g.hoofdstuk, blok: g.blok, sectie: g.sectie, concepten: g.concepten, teControleren: false, onzeker: false, klassieker: false, herkomst: 'gen', vaardigheid: g.vaardigheid, taal: 'nl', varianten: 1000 }, id, (o) => ({ ...g.maak(o.rng), id }), g.naam)
+    // De varianten van een generator kunnen bij een ander hoofdstuk horen (formule-df: gepaarde t → H8): proef ze.
+    const nrs: number[] = []
+    for (let seed = 1; seed <= 40; seed++) {
+      try {
+        const n = nrVanSectie(g.maak(maakRng(seed)).sectie)
+        if (n !== null) nrs.push(n)
+      } catch {
+        /* een mislukte proef telt niet */
+      }
+    }
+    voeg({ nr: g.hoofdstuk, nrs, blok: g.blok, sectie: g.sectie, concepten: g.concepten, teControleren: false, onzeker: false, buitenScope: false, klassieker: false, herkomst: 'gen', vaardigheid: g.vaardigheid, taal: 'nl', varianten: 1000 }, id, (o) => ({ ...g.maak(o.rng), id }), g.naam)
   }
 
   // ---------- concepten: het enige met een FSRS-schema ----------
   const vragen = [...specs]
   const pool = new Map<string, TbsSpec[]>()
-  for (const s of vragen) if (!s.onzeker) for (const c of s.concepten) pool.set(c, [...(pool.get(c) ?? []), s])
+  for (const s of vragen) if (!s.onzeker && !s.buitenScope) for (const c of s.concepten) pool.set(c, [...(pool.get(c) ?? []), s])
   for (const c of data.concepten) {
     const lijst = pool.get(c.tag)
     if (!lijst?.length) continue
-    voeg({ nr: c.hoofdstuk, blok: c.blok === 'algemeen' ? blokVan(c.hoofdstuk) : c.blok, sectie: c.sectie, concepten: [c.tag], teControleren: false, onzeker: false, klassieker: lijst.some((s) => s.klassieker), herkomst: 'concept', vaardigheid: lijst[0].vaardigheid, taal: 'nl', varianten: lijst.length }, conceptKaartId(c.tag), () => null, c.naam)
+    voeg({ nr: c.hoofdstuk, blok: c.blok === 'algemeen' ? blokVan(c.hoofdstuk) : c.blok, sectie: c.sectie, concepten: [c.tag], teControleren: false, onzeker: false, buitenScope: false, klassieker: lijst.some((s) => s.klassieker), herkomst: 'concept', vaardigheid: lijst[0].vaardigheid, taal: 'nl', varianten: lijst.length }, conceptKaartId(c.tag), () => null, c.naam)
   }
   const byId = new Map(specs.map((s) => [s.id, s]))
 
   /** Een concrete opgave voor een kaart, met geziene varianten eerst overgeslagen en de opties geschud. */
-  function opgave(id: string, opt: { rng?: () => number; moeilijk?: boolean; gezien?: GezienOpslag } = {}): Opgave | null {
+  function opgave(id: string, opt: { rng?: () => number; moeilijk?: boolean; gezien?: GezienOpslag; hoofdstukken?: readonly number[] } = {}): Opgave | null {
     const rng = opt.rng ?? Math.random
     const gezien = opt.gezien ?? GEZIEN
     const spec = byId.get(id)
@@ -415,7 +441,16 @@ export function bouwKaarten(data: Data, generatoren: Generator[] = []) {
       const minst = Math.min(...lijst.map((s) => gezien.keren(s.id)))
       return opgave(kies(lijst.filter((s) => gezien.keren(s.id) === minst), rng).id, opt)
     }
-    const o = kiesOpgave(() => makers.get(id)!({ rng, moeilijk: opt.moeilijk }), gezien.lijst(id))
+    const h = opt.hoofdstukken ?? []
+    const maak = () => makers.get(id)!({ rng, moeilijk: opt.moeilijk })
+    // Generator met varianten uit meerdere hoofdstukken: bij een hoofdstukfilter eerst een variant uit die hoofdstukken.
+    const binnen = () => {
+      if (spec.herkomst !== 'gen' || !h.length) return maak()
+      let x = maak()
+      for (let i = 0; i < 40 && x && !h.includes(nrVanSectie(x.sectie) ?? spec.nr); i++) x = maak()
+      return x
+    }
+    const o = kiesOpgave(binnen, gezien.lijst(id))
     if (!o) return null
     gezien.noteer(id, o.variant)
     return schudOpties(o, rng)

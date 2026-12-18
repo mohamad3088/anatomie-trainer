@@ -11,10 +11,13 @@ import OpgaveKaart, { type Antwoord } from './OpgaveKaart'
 
 const kortTekst = (t: string) => (t.length > 80 ? `${t.slice(0, 79)}…` : t).replace(/@/g, '(at)')
 
+/** wat een optie betekent: `betekenis` voor label-opties ("Lijn 2"), anders de tekst */
+const zin = (x?: Opgave['opties'][number]) => x && (x.betekenis ?? x.tekst)
+
 export async function logAntwoord(o: Opgave, a: Antwoord, bron: 'oefenen' | 'sessie' = 'oefenen') {
   const juist = o.opties.find((x) => x.juist)
   if (!juist && !o.volgorde) return // onvolledige vraag zonder antwoord: niet loggen
-  const log = logVan({ id: o.id, hoofdstuk: o.hoofdstuk, soort: o.soort, type: 'thkbio', prof: o.herkomst }, a.juist ? 3 : 1, a.juist ? 1 : 0, a.ms, bron, new Date(), a.gekozen && juist ? `lab:${kortTekst(o.opties.find((x) => x.id === a.gekozen)?.tekst ?? a.gekozen)}@${kortTekst(juist.tekst)}` : undefined)
+  const log = logVan({ id: o.id, hoofdstuk: o.hoofdstuk, soort: o.soort, type: 'thkbio', prof: o.herkomst }, a.juist ? 3 : 1, a.juist ? 1 : 0, a.ms, bron, new Date(), a.gekozen && juist ? `lab:${kortTekst(zin(o.opties.find((x) => x.id === a.gekozen)) ?? a.gekozen)}@${kortTekst(zin(juist)!)}` : undefined)
   await db.logs.add(log)
 }
 

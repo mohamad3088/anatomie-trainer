@@ -58,3 +58,8 @@ export function dagenTot(examendatum: string, nu = Date.now()): number | null {
   const [j, m, d] = examendatum.split('-').map(Number)
   return Math.max(0, Math.ceil((new Date(j, m - 1, d).getTime() - nu) / 86_400_000))
 }
+
+/** zolang er geen datum is: het begin van de examenperiode in januari 2027 (schatting), alleen voor het tempo van de sessie */
+export const EXAMEN_SCHATTING = '2027-01-04'
+/** dagen tot het examen voor het tempo van nieuwe concepten: de ingevulde datum, anders de schatting */
+export const tempoDagen = (examendatum: string, nu = Date.now()) => dagenTot(examendatum || EXAMEN_SCHATTING, nu)

@@ -54,7 +54,7 @@ export const VOLGORDES: Reeks[] = [
   },
   {
     id: 'bcel', hoofdstuk: 'BT10', kop: 'Humorale immuniteit: B-cellen en antilichamen', stam: 'Zet de stappen van de B-celactivatie in de juiste volgorde.',
-    items: ['Het antigen bindt op de immunoglobulinereceptor van een naïeve B-cel', 'Een helper-T-cel geeft cytokines af aan de B-cel', 'De B-cel deelt massaal: klonale expansie', 'Er ontstaan plasmacellen en geheugen-B-cellen', 'Plasmacellen secreteren antilichamen met dezelfde specificiteit'],
+    items: ['Het antigen bindt op de immunoglobulinereceptor van een naïeve B-cel én een helper-T-cel geeft cytokines af (samen activeren ze de B-cel)', 'De B-cel deelt massaal: klonale expansie', 'Er ontstaan plasmacellen en geheugen-B-cellen', 'Plasmacellen secreteren antilichamen met dezelfde specificiteit'],
     uitleg: 'Binding van het antigen én cytokines van een helper-T-cel activeren de B-cel; ze deelt tot plasmacellen en geheugencellen; plasmacellen maken de antilichamen.',
   },
 ]

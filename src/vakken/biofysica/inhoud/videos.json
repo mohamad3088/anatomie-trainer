@@ -1,0 +1,473 @@
+{
+ "bf1-scalars-vectoren": [
+  {
+   "id": "sXKiAKn0WCM",
+   "start": 62,
+   "einde": 225,
+   "titel": "Scalars, Vectors, and Vector Operations",
+   "kanaal": "Professor Dave Explains",
+   "dekt": "Scalar (alleen grootte) tegenover vector (grootte en richting), krachten als pijlen, en vectoren optellen kop aan staart: in dezelfde richting tellen de groottes op, loodrecht via Pythagoras.",
+   "mist": "Het punt dat twee krachten van 10 N samen 0 tot 20 N kunnen geven en dat negatieve scalars bestaan; goniometrie en aftrekken van vectoren staan verder in de video."
+  }
+ ],
+ "bf1-wetten-newton-krachten": [
+  {
+   "id": "xzA6IBWUEDE",
+   "start": 10,
+   "einde": 195,
+   "titel": "Newton's Second Law of Motion: F = ma",
+   "kanaal": "Professor Dave Explains",
+   "dekt": "F = ma, de newton als eenheid, versnelling evenredig met de kracht en omgekeerd evenredig met de massa, en de nettokracht als vectorsom van alle krachten.",
+   "mist": "De traagheidswet staat in een aparte video; de krachten (spankracht, veerkracht) en de slee-oefening ontbreken."
+  },
+  {
+   "id": "y61_VPKH2B4",
+   "start": 10,
+   "einde": 229,
+   "titel": "Newton's Third Law of Motion: Action and Reaction",
+   "kanaal": "Professor Dave Explains",
+   "dekt": "Actie en reactie: krachten komen altijd in paren, en die werken op verschillende voorwerpen (hamer en nagel, vallende steen en aarde), dus ze heffen elkaar niet op.",
+   "mist": "Geen rekenvoorbeelden; de normaalkracht wordt alleen kort genoemd."
+  },
+  {
+   "id": "57gKnA94Doc",
+   "start": 79,
+   "einde": 218,
+   "titel": "Mass vs. Weight and the Normal Force",
+   "kanaal": "Professor Dave Explains",
+   "dekt": "Gewicht G = mg als vector naar het middelpunt van de aarde, verschil met massa, en de normaalkracht loodrecht op het draagvlak.",
+   "mist": "De video behandelt alleen het geval N = mg op een horizontaal vlak; dat N niet automatisch gelijk is aan mg (duwen of trekken onder een hoek) zit er niet in."
+  },
+  {
+   "id": "3EbUa5ZDybg",
+   "start": 96,
+   "einde": 246,
+   "titel": "Frictional Forces: Static and Kinetic",
+   "kanaal": "Professor Dave Explains",
+   "dekt": "Statische wrijving neemt elke waarde aan tussen 0 en een maximum μₛ·N; dynamische wrijving μd·N is evenredig met de normaalkracht en kleiner dan de statische.",
+   "mist": "Spankracht en veerkracht (wet van Hooke) komen niet aan bod; het hellend vlak staat verder in de video."
+  }
+ ],
+ "bf1-arbeid-arbeid-energie-vermogen": [
+  {
+   "id": "zVRH9d5PW8g",
+   "start": 48,
+   "einde": 245,
+   "titel": "Work and Energy",
+   "kanaal": "Professor Dave Explains",
+   "dekt": "Arbeid W = Fd cos θ in joule, alleen de component langs de verplaatsing telt, een kracht loodrecht op de verplaatsing levert geen arbeid, en het teken van de arbeid.",
+   "mist": "Vermogen P = W/t ontbreekt; de oefening met de twee glijdende blokken zit er niet in."
+  },
+  {
+   "id": "g7u6pIfUVy4",
+   "start": 25,
+   "einde": 113,
+   "titel": "Kinetic Energy and Potential Energy",
+   "kanaal": "Professor Dave Explains",
+   "dekt": "Afleiding van K = mv²/2 uit W = Fd en de kinematica, en het arbeid-energie theorema: positieve arbeid verhoogt K, negatieve verlaagt K.",
+   "mist": "Dat het om de totale arbeid van alle krachten gaat, wordt niet benadrukt; vermogen ontbreekt."
+  }
+ ],
+ "bf1-behoud-mechanische-energie": [
+  {
+   "id": "OTK9JrKC6EY",
+   "start": 33,
+   "einde": 160,
+   "titel": "Conservation of Energy: Free Fall, Springs, and Pendulums",
+   "kanaal": "Professor Dave Explains",
+   "dekt": "Mechanische energie K + U blijft behouden zonder wrijving; slinger en massa-veersysteem wisselen voortdurend potentiële en kinetische energie uit; mv²/2 + mgh begin = eind.",
+   "mist": "Het begrip conservatieve kracht, U = kx²/2 en het vrij kiezen van het nulpunt; de dennenappel-oefening met luchtweerstand."
+  }
+ ],
+ "bf1-harmonische-trillingen": [
+  {
+   "id": "gZ_KnZHCn4M",
+   "start": 10,
+   "einde": 212,
+   "titel": "Simple Harmonic Motion: Hooke's Law",
+   "kanaal": "Professor Dave Explains",
+   "dekt": "Periodieke beweging van een massa aan een veer, sinusvormige positie, F = −kx als terugroepkracht, en de energie: maximaal potentieel in de keerpunten, maximaal kinetisch in de evenwichtsstand, U = kx²/2.",
+   "mist": "De formules x = A cos(ωt), v en a = −ω²x, de pulsatie ω = 2π/T, E = kA²/2 en de valkuil dat de massa per periode 4A aflegt."
+  }
+ ],
+ "bf1-elektrische-kracht-elektrisch-veld": [
+  {
+   "id": "VFbyDCG_j18",
+   "start": 137,
+   "einde": 337,
+   "titel": "Electric Charge and Electric Fields",
+   "kanaal": "Professor Dave Explains",
+   "dekt": "Wet van Coulomb (aantrekken of afstoten, 1/r²), vectorieel optellen bij meer ladingen, het elektrisch veld E = kq/r² en veldlijnen van een positieve en negatieve lading.",
+   "mist": "E = F/q₀ met testlading, het uniforme veld tussen platen en de potentiële energie U = kqq₀/r."
+  }
+ ],
+ "bf2-waarom-cirkelbeweging-kracht-vraagt": [
+  {
+   "id": "SZj6DuB0vvo",
+   "start": 57,
+   "einde": 310,
+   "titel": "Uniform Circular Motion and Centripetal Force",
+   "kanaal": "Professor Dave Explains",
+   "dekt": "Tangentiële snelheid, waarom een constante snelheid op een cirkel toch een versnelling is, a = v²/r naar het middelpunt, F = mv²/r geleverd door spankracht, zwaartekracht of wrijving, en waarom de centrifugale kracht geen echte kracht is.",
+   "mist": "De bal in een verticale cirkel (minimumsnelheid √(gr), 5mg onderaan), gekantelde bocht, put en bult, de centrifuge en de niet-eenparige cirkelbeweging."
+  }
+ ],
+ "bf2-angulaire-grootheden": [
+  {
+   "id": "jNc2SflUl9U",
+   "start": 65,
+   "einde": 243,
+   "titel": "Angular Motion and Torque",
+   "kanaal": "Professor Dave Explains",
+   "dekt": "Hoekverplaatsing in radialen, hoeksnelheid ω en hoekversnelling α met tekenconventie (tegen de klok positief), en de kinematicaformules bij constante α als vertaling van de lineaire.",
+   "mist": "De koppeling v = Rω en aₜₐₙ = Rα, acp = ω²R, frequentie en periode, en de tandartsboor-oefening."
+  }
+ ],
+ "bf2-wat-bepaalt-of-iets": [
+  {
+   "id": "jNc2SflUl9U",
+   "start": 243,
+   "einde": 393,
+   "titel": "Angular Motion and Torque",
+   "kanaal": "Professor Dave Explains",
+   "dekt": "τ = rF sin θ in N·m, maximaal bij een loodrechte kracht, teken volgens de draaizin, tegengestelde momenten die elkaar opheffen, en de momentarm (deur bij de klink duwen, hefboom van Archimedes).",
+   "mist": "De momentarm als loodrechte afstand tot de drager, de afhankelijkheid van de gekozen as en de orthodontie (geroteerde tand, twee krachten)."
+  }
+ ],
+ "bf2-hefboom": [
+  {
+   "id": "uZ5Sm2NFuGM",
+   "start": 840,
+   "einde": 1395,
+   "titel": "Musculoskeletal System | Muscle Mechanics | Types of Contractions & Levers",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Principe van de hefboom: steunpunt, inspanningskracht en last, de krachtmomenten links en rechts, kracht- en lastarm en het mechanisch voordeel (eersteklashefboom).",
+   "mist": "De twee evenwichtsvoorwaarden ΣF = 0 en Στ = 0, de vrije keuze van de rotatieas, scharnierkrachten en de examenvragen (staaf met bol, mobiel)."
+  }
+ ],
+ "bf2-biomechanica-statica-lichaam": [
+  {
+   "id": "uZ5Sm2NFuGM",
+   "start": 1395,
+   "einde": 2120,
+   "titel": "Musculoskeletal System | Muscle Mechanics | Types of Contractions & Levers",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Hefbomen in het lichaam: het hoofd op de atlas (eerste klasse), op de tenen staan (tweede klasse) en de biceps bij een halter (derde klasse), met waarom de spier een veel grotere kracht moet leveren dan de last.",
+   "mist": "De rekenvoorbeelden (biceps ≈ 400 N, ruggengraat 2,6w, achillespees) en origo, insertie en agonist/antagonist."
+  }
+ ],
+ "bf3-principe-2": [
+  {
+   "id": "gjLCu8qe2nI",
+   "start": 668,
+   "einde": 902,
+   "titel": "Respiratory | Surface Tension & Surfactant in Alveoli",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Wet van Laplace voor een bol (P = 2T/r) toegepast op alveolen: hoe kleiner de straal, hoe groter de collapsdruk.",
+   "mist": "De afleiding voor een cilinder (T/b = RΔp), de vergelijking aorta tegenover capillair (factor 10⁴), wandspanning tegenover spankracht per lengte, aneurysma en zeepbel."
+  }
+ ],
+ "bf4-aggregatietoestanden-dichtheid-druk": [
+  {
+   "id": "YI4RRZ3ZM7g",
+   "start": 9,
+   "einde": 258,
+   "titel": "Measuring Pressure With Barometers and Manometers",
+   "kanaal": "Professor Dave Explains",
+   "dekt": "Atmosferische druk, de kwikbarometer (760 mmHg), druk van een vloeistofkolom P = ρgh en de omrekening naar ongeveer 101 kPa.",
+   "mist": "Definitie P = F/A, dichtheid ρ = m/V, druk onafhankelijk van de vorm van het vat, overdruk en partiële druk (wet van Dalton)."
+  }
+ ],
+ "bf4-principe-pascal": [
+  {
+   "id": "16HDJNoXQII",
+   "start": 53,
+   "einde": 209,
+   "titel": "Fluids, Buoyancy, and Archimedes' Principle",
+   "kanaal": "Professor Dave Explains",
+   "dekt": "Opwaartse stuwkracht gelijk aan het gewicht van het verplaatste fluïdum, waarom een stalen schip drijft (gemiddelde dichtheid) en een drijvend voorwerp zijn eigen gewicht aan water verplaatst.",
+   "mist": "Het principe van Pascal (hydraulische lift), de afleiding uit het drukverschil, FB onafhankelijk van de diepte en de oefeningen (heliumballon, schip met staal)."
+  }
+ ],
+ "bf4-stromende-fluida-continuiteit": [
+  {
+   "id": "2g7pFPXG2eE",
+   "start": 480,
+   "einde": 690,
+   "titel": "Cardiovascular | Fundamentals of Blood Pressure",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Snelheid = debiet gedeeld door doorsnede: een kleinere doorsnede geeft een grotere snelheid (tuinslang), toegepast op bloed.",
+   "mist": "Massadebiet ρAv, onsamendrukbaar versus samendrukbaar, en de valkuil dat de doorsnede met het kwadraat van de diameter gaat."
+  }
+ ],
+ "bf4-principe-3": [
+  {
+   "id": "P_jQ1B9UwpU",
+   "start": 10,
+   "einde": 130,
+   "titel": "Viscosity, Cohesive and Adhesive Forces, Surface Tension, and Capillary Action",
+   "kanaal": "Professor Dave Explains",
+   "dekt": "Viscositeit als weerstand tegen stroming, gemeten met een vallende bol, en de invloed van intermoleculaire krachten, molecuulgrootte en temperatuur.",
+   "mist": "F = ηAv/l, de eenheid Pa·s, newtoniaans tegenover niet-newtoniaans (tandpasta, bloed) en het parabolisch snelheidsprofiel."
+  }
+ ],
+ "bf4-stroming-door-buis": [
+  {
+   "id": "2g7pFPXG2eE",
+   "start": 967,
+   "einde": 1523,
+   "titel": "Cardiovascular | Fundamentals of Blood Pressure",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Stromingsweerstand in een bloedvat volgens Poiseuille: evenredig met viscositeit en lengte, omgekeerd evenredig met de straal tot de vierde macht, en vasodilatatie en vasoconstrictie.",
+   "mist": "De volledige formule ΔV/Δt = π(P₁−P₂)a⁴/(8ηL) en het parabolisch profiel."
+  }
+ ],
+ "bf4-oppervlaktespanning-capillariteit": [
+  {
+   "id": "P_jQ1B9UwpU",
+   "start": 130,
+   "einde": 570,
+   "titel": "Viscosity, Cohesive and Adhesive Forces, Surface Tension, and Capillary Action",
+   "kanaal": "Professor Dave Explains",
+   "dekt": "Moleculen aan het oppervlak voelen een nettokracht naar binnen, druppels worden bolvormig, cohesie tegenover adhesie (water bevochtigt glas, kwik niet, holle en bolle meniscus), oppervlaktespanning (paperclip, insecten) en capillaire werking.",
+   "mist": "γ = F/l met 0,072 N/m voor water en de formule h = 2γ/(ρgr) voor de stijghoogte."
+  }
+ ],
+ "bf4-laminaire-turbulente-stroming": [
+  {
+   "id": "2g7pFPXG2eE",
+   "start": 1523,
+   "einde": 2172,
+   "titel": "Cardiovascular | Fundamentals of Blood Pressure",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Laminaire (gestroomlijnde) tegenover turbulente stroming in bloedvaten, turbulentie bij een vernauwing en het effect op debiet en weerstand.",
+   "mist": "Wrijving op een bol (Stokes 6πηrv en de v²-wet), het Reynoldsgetal met de grens 2300 en de berekening van de kritische snelheid in de aorta."
+  }
+ ],
+ "bf4-continuiteit-bloedsomloop": [
+  {
+   "id": "2g7pFPXG2eE",
+   "start": 624,
+   "einde": 967,
+   "titel": "Cardiovascular | Fundamentals of Blood Pressure",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Totale doorsnede van aorta, arteriën, arteriolen, capillairen en venen, en waarom het bloed in de capillairen het traagst stroomt.",
+   "mist": "De berekening van het aantal capillairen met A₁v₁ = N·A₂v₂."
+  }
+ ],
+ "bf4-bloeddrukmeting-met-sfygmomanometer": [
+  {
+   "id": "2g7pFPXG2eE",
+   "start": 2249,
+   "einde": 2415,
+   "titel": "Cardiovascular | Fundamentals of Blood Pressure",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Bloeddrukmeting met manchet en stethoscoop: Korotkofftonen bij turbulente stroming geven de systolische druk, het verdwijnen ervan de diastolische.",
+   "mist": "Poiseuille als wet van Ohm (ΔP = Rₛ·Q), serie- en parallelschakeling van bloedvaten en de rekenvoorbeelden."
+  }
+ ],
+ "bf4-inspiratie-expiratie": [
+  {
+   "id": "LewPdsjzEic",
+   "start": 631,
+   "einde": 1430,
+   "titel": "Respiratory | Mechanics of Breathing: Inspiration | Part 2",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Inspiratie: het volume van de borstkas stijgt, de intrapleurale en intrapulmonale druk dalen onder de atmosferische druk, en lucht stroomt naar binnen tot de drukken weer gelijk zijn.",
+   "mist": "Compliantie (140 mL/mmHg) en elastantie, luchtwegweerstand en diffusie."
+  }
+ ],
+ "bf4-oppervlaktespanning-surfactant": [
+  {
+   "id": "gjLCu8qe2nI",
+   "start": 2190,
+   "einde": 2617,
+   "titel": "Respiratory | Surface Tension & Surfactant in Alveoli",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Hoe surfactant de oppervlaktespanning verlaagt en hoe de verdeling ervan meeschaalt met de straal, zodat kleine alveolen niet dichtklappen.",
+   "mist": "Het verband met de compliantie en de getallen uit de les (alveolen 0,1 mm, enkele mmHg)."
+  }
+ ],
+ "bf5-wat-is-golf": [
+  {
+   "id": "_Y28V2NamJg",
+   "start": 9,
+   "einde": 222,
+   "titel": "Wave Mechanics",
+   "kanaal": "Professor Dave Explains",
+   "dekt": "Een golf transporteert energie zonder materie, transversale en longitudinale golven, mechanische golven tegenover EM-golven, en amplitude, golflengte, periode en frequentie.",
+   "mist": "v = λf als kernformule (komt pas later in de video), de golfsnelheid op een snaar √(FT/μ) en de vraag naar de beweging van een deeltje in een top."
+  }
+ ],
+ "bf5-superpositie-reflectie-staande-golven": [
+  {
+   "id": "eW5VGGJuWtQ",
+   "start": 44,
+   "einde": 279,
+   "titel": "Interference, Reflection, and Diffraction",
+   "kanaal": "Professor Dave Explains",
+   "dekt": "Superpositie, constructieve en destructieve interferentie (in fase, uit fase, ruisonderdrukking) en reflectie aan een vrij en een vast uiteinde (wel of niet omgekeerd).",
+   "mist": "Staande golven en de resonantievoorwaarde (zie de volgende video)."
+  },
+  {
+   "id": "0Rfushlee0U",
+   "start": 10,
+   "einde": 226,
+   "titel": "Standing Waves and Harmonics",
+   "kanaal": "Professor Dave Explains",
+   "dekt": "Staande golven op een snaar met twee vaste uiteinden, alleen bij bepaalde frequenties, een geheel aantal halve golflengtes, knopen en buiken, en de harmonischen (octaaf, kwint).",
+   "mist": "De formules λₙ = 2l/n en fₙ = nv/2l en het rekenvoorbeeld met de vioolsnaar; het stuk over 2D- en 3D-staande golven (vanaf ongeveer 2:00) is extra.",
+   "bij": "Resonantievoorwaarde."
+  }
+ ],
+ "bf5-snelheid-geluid": [
+  {
+   "id": "_Y28V2NamJg",
+   "start": 222,
+   "einde": 335,
+   "titel": "Wave Mechanics",
+   "kanaal": "Professor Dave Explains",
+   "dekt": "Geluid als longitudinale golf die een medium nodig heeft, v = λf, de snelheid hangt af van het medium (sneller in water en staal) en niet van de frequentie.",
+   "mist": "v = √(K/ρ), de tabel met geluidssnelheden, hoorbaarheid (20 Hz tot 20 kHz), ultrasoon en infrasoon, en muziekinstrumenten."
+  }
+ ],
+ "bf5-dopplereffect": [
+  {
+   "id": "LqBcl1RKexI",
+   "start": 167,
+   "einde": 275,
+   "titel": "Edwin Hubble, Doppler Shift, and the Expanding Universe",
+   "kanaal": "Professor Dave Explains",
+   "dekt": "Kwalitatief Dopplereffect bij een bewegende bron (auto): naderend kortere golflengte en hogere toon, wegrijdend lager; hetzelfde bij licht (blauw- en roodverschuiving).",
+   "mist": "Alle formules (bewegende bron f/(1 ∓ vb/v), bewegende waarnemer), de rekenvoorbeelden (politiewagen, foetaal hart) en de dubbele Dopplerverschuiving."
+  }
+ ],
+ "bf5-licht-reflectie-breking-dispersie": [
+  {
+   "id": "5U1vOWjC4uA",
+   "start": 40,
+   "einde": 170,
+   "titel": "Color and Refraction",
+   "kanaal": "Professor Dave Explains",
+   "dekt": "Invalshoek gelijk aan terugkaatsingshoek, breking bij de overgang tussen media omdat licht trager gaat in water en glas, en dispersie in een prisma.",
+   "mist": "De brekingsindex n = c/v en de wet van Snellius als formule; frequentie blijft gelijk en golflengte daalt in het oog."
+  }
+ ],
+ "bf5-elektromagnetische-golven": [
+  {
+   "id": "pj_ya0e20vE",
+   "start": 33,
+   "einde": 166,
+   "titel": "What is Light? Maxwell and the Electromagnetic Spectrum",
+   "kanaal": "Professor Dave Explains",
+   "dekt": "Licht als transversale golf van loodrechte elektrische en magnetische velden, geen medium nodig, en c = λf = 3·10⁸ m/s.",
+   "mist": "Faraday en Ampère als oorzaak, de versnelde lading als bron (antenne) en het experiment van Hertz."
+  }
+ ],
+ "bf5-elektromagnetisch-spectrum": [
+  {
+   "id": "pj_ya0e20vE",
+   "start": 58,
+   "einde": 166,
+   "titel": "What is Light? Maxwell and the Electromagnetic Spectrum",
+   "kanaal": "Professor Dave Explains",
+   "dekt": "Zichtbaar licht als klein deel van het spectrum, UV en IR aan weerszijden, en het hele bereik van radiogolven tot gammastraling met c = λf.",
+   "mist": "De grenzen 400 tot 750 nm, de toepassingen per gebied en de oefeningen (microgolfoven 3 cm, gsm-antenne)."
+  }
+ ],
+ "bf5-kleur": [
+  {
+   "id": "5U1vOWjC4uA",
+   "start": 170,
+   "einde": 257,
+   "titel": "Color and Refraction",
+   "kanaal": "Professor Dave Explains",
+   "dekt": "Additieve primaire kleuren (rood, groen, blauw), complementaire kleuren, de drie soorten kleurreceptoren in het oog en subtractieve menging (cyaan, magenta, geel).",
+   "mist": "Spectrale tegenover niet-spectrale kleuren, het CIE-diagram, RGB en CMYK als bereik, het Munsell-systeem (tint, verzadiging, intensiteit) en kleuren matchen in de tandheelkunde."
+  }
+ ],
+ "bf6-herhaling-elektrische-kracht-veld": [
+  {
+   "id": "VFbyDCG_j18",
+   "start": 264,
+   "einde": 330,
+   "titel": "Electric Charge and Electric Fields",
+   "kanaal": "Professor Dave Explains",
+   "dekt": "Het elektrisch veld rond een lading (E = kq/r²) en veldlijnen: weg van positieve, naar negatieve ladingen, ze kruisen nooit, en de dichtheid geeft de sterkte aan.",
+   "mist": "Superpositie van velden van meerdere ladingen en het uniforme veld tussen twee platen."
+  }
+ ],
+ "bf6-potentiele-energie": [
+  {
+   "id": "XWlZ9bfGIoI",
+   "start": 10,
+   "einde": 140,
+   "titel": "Electric Potential, Current, and Resistance",
+   "kanaal": "Professor Dave Explains",
+   "dekt": "Elektrische potentiële energie naar analogie met de zwaartekracht, ΔU = −qEd, potentiaalverschil en de volt (J/C), batterijspanning.",
+   "mist": "Het verband E = −ΔV/Δx, de potentiaal van een puntlading kq/r en de elektronvolt."
+  }
+ ],
+ "bf6-stroom": [
+  {
+   "id": "XWlZ9bfGIoI",
+   "start": 140,
+   "einde": 240,
+   "titel": "Electric Potential, Current, and Resistance",
+   "kanaal": "Professor Dave Explains",
+   "dekt": "Stroom als lading per tijd (ampère), stroomzin tegengesteld aan de elektronen, geleiders, weerstand R = V/I (ohm) en elektrisch vermogen P = IV.",
+   "mist": "Resistiviteit, serie- en parallelschakeling en de elektronische lengtebepaling van het wortelkanaal."
+  }
+ ],
+ "bf6-membraanpotentiaal-vergelijking-nernst": [
+  {
+   "id": "zHJ3h675nNk",
+   "start": 57,
+   "einde": 280,
+   "titel": "Neural Conduction, Action Potential, and Synaptic Transmission",
+   "kanaal": "Professor Dave Explains",
+   "dekt": "Ongelijke ionenconcentraties binnen en buiten de cel, diffusie langs de concentratiegradiënt, de verschillende doorlaatbaarheid voor Na⁺ en K⁺ en de rustpotentiaal van ongeveer −70 mV.",
+   "mist": "De vergelijking van Nernst met de rekenvoorbeelden en de minuscule ladingsscheiding (1 op 35 000)."
+  },
+  {
+   "id": "Jk_9IhHVOTk",
+   "start": 53,
+   "einde": 1017,
+   "titel": "Neurology | Resting Membrane, Graded, Action Potentials",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Rustmembraanpotentiaal in detail (Na⁺/K⁺-pomp, lekkanalen voor K⁺ en Na⁺) en de Nernstpotentiaal voor K⁺ (≈ −90 mV) en Na⁺ (≈ +60 à +70 mV), met waarom de rustpotentiaal dichter bij EK ligt.",
+   "mist": "De formule met kBT/e en de getallen uit de cursus (EK = −77 mV, ENa = +55 mV), Cl⁻ met omgewisselde concentraties."
+  }
+ ],
+ "bf6-ionenkanalen": [
+  {
+   "id": "Jk_9IhHVOTk",
+   "start": 366,
+   "einde": 725,
+   "titel": "Neurology | Resting Membrane, Graded, Action Potentials",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Lekkanalen voor K⁺ (veel) en Na⁺ (weinig), de Na⁺/K⁺-pomp (3 Na⁺ uit, 2 K⁺ in, ATP) en hoe die samen de rustpotentiaal geven.",
+   "mist": "Waarom ionen niet door de lipidedubbellaag kunnen, de selectiviteitsfilter en de hydratatieschil."
+  }
+ ],
+ "bf6-actiepotentialen-signaaltransport-door-zenuwen": [
+  {
+   "id": "zHJ3h675nNk",
+   "start": 477,
+   "einde": 823,
+   "titel": "Neural Conduction, Action Potential, and Synaptic Transmission",
+   "kanaal": "Professor Dave Explains",
+   "dekt": "Verloop van de actiepotentiaal (drempel, alles-of-niets, depolarisatie door Na⁺, repolarisatie door K⁺, hyperpolarisatie), de refractaire periode, de snelheid (≈ 100 m/s) en saltatorische geleiding via de knopen van Ranvier.",
+   "mist": "Het equivalent schema (Vₘ schuift naar ENa als GNa stijgt) en het onderscheid tussen kanalen (snel) en pomp (traag, continu)."
+  },
+  {
+   "id": "Jk_9IhHVOTk",
+   "start": 1883,
+   "einde": 2731,
+   "titel": "Neurology | Resting Membrane, Graded, Action Potentials",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Uitgebreide uitleg van de actiepotentiaal aan de axonheuvel: spanningsafhankelijke Na⁺-kanalen bij −55 mV, depolarisatie tot +30 mV, repolarisatie via K⁺-kanalen en hyperpolarisatie.",
+   "mist": "Myeline en sprongsgewijze geleiding, en het verband met de Nernstpotentialen uit het equivalent schema."
+  }
+ ]
+}

@@ -1,7 +1,8 @@
 // Het Firebase-deel van de toegangspoort. Alleen dynamisch geladen (zie toegang.ts en Beheer.tsx).
-import { collection, deleteDoc, doc, getDoc, getDocs, serverTimestamp, setDoc, Timestamp, updateDoc } from "firebase/firestore";
+import { collection, deleteDoc, doc, documentId, getDoc, getDocs, query, serverTimestamp, setDoc, Timestamp, updateDoc, where } from "firebase/firestore";
 import { verbinding } from "../sync/cloud";
 import type { Status, Toegang, Wie } from "./toegang";
+import type { Antwoord, GebruikerData } from "./statistiek";
 
 type Ruw = Record<string, unknown>;
 const status = (v: unknown): Status => (v === "goed" || v === "geblokkeerd" ? v : "wacht");
@@ -50,4 +51,34 @@ export async function wijzig(uid: string, deel: Partial<Pick<Aanvraag, "status" 
 export async function verwijder(uid: string): Promise<void> {
   const { fs } = await verbinding();
   await deleteDoc(doc(fs, "toegang", uid));
+}
+
+// ---------- statistieken ----------
+/** Voor elke gebruiker: de tijdstippen van alle antwoorden en de gemeten minuten per dag (kv "gebruik:*"). */
+export async function alleGebruiksgegevens(): Promise<GebruikerData[]> {
+  const { fs } = await verbinding();
+  const lijst = await alleAanvragen();
+  const uitJ = (j: unknown): unknown => { try { return JSON.parse(String(j)); } catch { return null; } };
+  return Promise.all(lijst.map(async (a) => {
+    const gen = ((await getDoc(doc(fs, "gebruikers", a.uid))).data()?.gen ?? {}) as Record<string, number>;
+    const [logs, kv] = await Promise.all([
+      getDocs(query(collection(fs, "gebruikers", a.uid, "logs"), where("g", "==", gen.logs ?? 0))),
+      getDocs(query(collection(fs, "gebruikers", a.uid, "kv"), where(documentId(), ">=", "gebruik%3A"), where(documentId(), "<", "gebruik%3B"))),
+    ]);
+    const antwoorden: Antwoord[] = [];
+    logs.forEach((s) => {
+      const d = s.data();
+      if (d.del) return;
+      const rij = uitJ(d.j);
+      if (Array.isArray(rij)) for (const l of rij) if (l && typeof l.ts === "number") antwoorden.push({ ts: l.ts, ms: typeof l.ms === "number" ? l.ms : 0 });
+    });
+    const minuten: Record<string, number> = {};
+    kv.forEach((s) => {
+      const d = s.data();
+      if (d.del || d.g !== (gen.kv ?? 0)) return;
+      const w = uitJ(d.j);
+      if (w && typeof w === "object") for (const [dag, m] of Object.entries(w as Record<string, unknown>)) if (typeof m === "number") minuten[dag] = (minuten[dag] ?? 0) + m;
+    });
+    return { uid: a.uid, naam: a.naam, email: a.email, antwoorden, minuten };
+  }));
 }

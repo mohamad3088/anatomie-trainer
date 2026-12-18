@@ -1,0 +1,1313 @@
+[
+ {
+  "id": "H1-gr-01",
+  "hoofdstuk": "H1",
+  "sectie": "H1 › Harmonische trillingen",
+  "soort": "trilling-x-t",
+  "beschrijving": "x(t) van een massa aan een veer: cosinus, x-as tijd t (s) van 0 tot 4 s, y-as uitwijking x (cm) van −5 tot +5. Maxima bij t = 0, 2 en 4 s, minima bij t = 1 en 3 s.",
+  "vraag": "Wat zijn de amplitude en de periode?",
+  "opties": [
+   {
+    "tekst": "A = 5 cm, T = 2 s",
+    "juist": true,
+    "waarom": "A is de maximale uitwijking; T de tijd tussen twee maxima."
+   },
+   {
+    "tekst": "A = 10 cm, T = 2 s",
+    "juist": false,
+    "waarom": "10 cm is de afstand top-dal (2A)."
+   },
+   {
+    "tekst": "A = 5 cm, T = 1 s",
+    "juist": false,
+    "waarom": "1 s is de tijd van maximum tot minimum: een halve periode."
+   },
+   {
+    "tekst": "A = 5 cm, T = 4 s",
+    "juist": false,
+    "waarom": "Tussen 0 en 4 s liggen twee periodes."
+   }
+  ],
+  "valkuil": "Top-dal (2A) als amplitude lezen, of een halve periode als periode.",
+  "bron": "H1 › Harmonische trillingen",
+  "teControleren": false,
+  "sectieId": "bf1-harmonische-trillingen"
+ },
+ {
+  "id": "H1-gr-02",
+  "hoofdstuk": "H1",
+  "sectie": "H1 › Harmonische trillingen",
+  "soort": "trilling-x-t",
+  "beschrijving": "Dezelfde x(t)-grafiek: cosinus met A = 5 cm en T = 2 s; gemarkeerde punten P (t = 0, maximum) en Q (t = 0,5 s, doorgang door x = 0).",
+  "vraag": "In welk punt is de snelheid maximaal en de versnelling nul?",
+  "opties": [
+   {
+    "tekst": "In Q (doorgang door de evenwichtsstand).",
+    "juist": true,
+    "waarom": "Bij x = 0 is a = −ω²x = 0 en v maximaal."
+   },
+   {
+    "tekst": "In P (maximum van x).",
+    "juist": false,
+    "waarom": "In het keerpunt is v = 0 en a maximaal."
+   },
+   {
+    "tekst": "In beide.",
+    "juist": false,
+    "waarom": "In P is v nul en a maximaal: alleen Q voldoet."
+   },
+   {
+    "tekst": "In geen van beide.",
+    "juist": false,
+    "waarom": "Q voldoet."
+   }
+  ],
+  "valkuil": "Een maximum van x verwarren met een maximum van v.",
+  "bron": "H1 › Harmonische trillingen",
+  "teControleren": false,
+  "sectieId": "bf1-harmonische-trillingen"
+ },
+ {
+  "id": "H1-gr-03",
+  "hoofdstuk": "H1",
+  "sectie": "H1 › Harmonische trillingen",
+  "soort": "trilling-a-t",
+  "beschrijving": "a(t) = −(0,302 m/s²) cos(2,41 t): x-as tijd (s), y-as versnelling (m/s²) met uitersten ±0,302.",
+  "vraag": "Wat lees je af uit de piekwaarde 0,302 m/s²?",
+  "opties": [
+   {
+    "tekst": "Aω², waaruit A = 0,302/2,41² = 5,19 cm.",
+    "juist": true,
+    "waarom": "Bij a(t) staat Aω² vooraan."
+   },
+   {
+    "tekst": "De amplitude A = 0,302 m.",
+    "juist": false,
+    "waarom": "De grafiek toont versnelling, niet uitwijking."
+   },
+   {
+    "tekst": "De maximale snelheid 0,302 m/s.",
+    "juist": false,
+    "waarom": "v_max = Aω = 0,125 m/s."
+   },
+   {
+    "tekst": "De frequentie in Hz.",
+    "juist": false,
+    "waarom": "Die volgt uit ω = 2,41 rad/s: f = 0,384 Hz."
+   }
+  ],
+  "valkuil": "Een a(t)-grafiek lezen als x(t).",
+  "bron": "H1 › Harmonische trillingen; oefeningen les H1 (blok aan veer)",
+  "teControleren": false,
+  "sectieId": "bf1-harmonische-trillingen"
+ },
+ {
+  "id": "H1-gr-04",
+  "hoofdstuk": "H1",
+  "sectie": "H1 › Harmonische trillingen",
+  "soort": "energie-x",
+  "beschrijving": "Kinetische energie K en potentiële energie U van een massa-veersysteem als functie van de uitwijking x (van −A tot +A): U is een parabool met nul in x = 0, K een omgekeerde parabool met maximum in x = 0; hun som is een horizontale lijn kA²/2.",
+  "vraag": "Wat stelt de horizontale lijn voor?",
+  "opties": [
+   {
+    "tekst": "De totale mechanische energie kA²/2, die behouden is.",
+    "juist": true,
+    "waarom": "E = K + U is constant."
+   },
+   {
+    "tekst": "De kinetische energie in het keerpunt.",
+    "juist": false,
+    "waarom": "In het keerpunt is K = 0."
+   },
+   {
+    "tekst": "De kracht van de veer.",
+    "juist": false,
+    "waarom": "De kracht is −kx, een rechte door de oorsprong."
+   },
+   {
+    "tekst": "De potentiële energie in de evenwichtsstand.",
+    "juist": false,
+    "waarom": "Daar is U = 0."
+   }
+  ],
+  "valkuil": "Energie-x verwarren met energie-t of met de kracht.",
+  "bron": "H1 › Harmonische trillingen",
+  "teControleren": false,
+  "sectieId": "bf1-harmonische-trillingen"
+ },
+ {
+  "id": "H2-gr-01",
+  "hoofdstuk": "H2",
+  "sectie": "H2 › Angulaire grootheden",
+  "soort": "omega-t",
+  "beschrijving": "ω(t) van een tandartsboor: rechte lijn vanuit de oorsprong tot 7,85·10⁴ rad/s bij t = 3,37 s (x-as tijd in s, y-as ω in rad/s).",
+  "vraag": "Wat stelt de helling van deze rechte voor?",
+  "opties": [
+   {
+    "tekst": "De hoekversnelling α ≈ 2,33·10⁴ rad/s².",
+    "juist": true,
+    "waarom": "ω = ω₀ + αt: helling = α."
+   },
+   {
+    "tekst": "De hoekverplaatsing θ.",
+    "juist": false,
+    "waarom": "θ is de oppervlakte onder de ω(t)-grafiek."
+   },
+   {
+    "tekst": "De centripetale versnelling.",
+    "juist": false,
+    "waarom": "a_cp = ω²R volgt niet uit de helling."
+   },
+   {
+    "tekst": "De hoeksnelheid.",
+    "juist": false,
+    "waarom": "Die staat op de y-as."
+   }
+  ],
+  "valkuil": "Helling en oppervlakte verwarren.",
+  "bron": "H2 › Angulaire grootheden; oefeningen les H2 (tandartsboor)",
+  "tandContext": "tandartsboor",
+  "teControleren": false,
+  "sectieId": "bf2-angulaire-grootheden"
+ },
+ {
+  "id": "H2-gr-02",
+  "hoofdstuk": "H2",
+  "sectie": "H2 › Angulaire grootheden",
+  "soort": "omega-t",
+  "beschrijving": "Dezelfde rechte ω(t) van 0 tot 7,85·10⁴ rad/s in 3,37 s.",
+  "vraag": "Hoe bepaal je de totale hoek die het bitje draait in die 3,37 s?",
+  "opties": [
+   {
+    "tekst": "Oppervlakte onder de grafiek: ½·3,37·7,85·10⁴ ≈ 1,3·10⁵ rad.",
+    "juist": true,
+    "waarom": "θ = ω₀t + αt²/2 = gemiddelde ω × t."
+   },
+   {
+    "tekst": "Eindwaarde × tijd: 7,85·10⁴ × 3,37.",
+    "juist": false,
+    "waarom": "ω was niet de hele tijd maximaal; dat is het dubbele."
+   },
+   {
+    "tekst": "De helling van de grafiek.",
+    "juist": false,
+    "waarom": "De helling is α."
+   },
+   {
+    "tekst": "De eindwaarde ω.",
+    "juist": false,
+    "waarom": "Dat is een hoeksnelheid, geen hoek."
+   }
+  ],
+  "valkuil": "Constante ω aannemen bij een versnellende beweging.",
+  "bron": "H2 › Angulaire grootheden",
+  "teControleren": true,
+  "twijfel": "Getal (1,3·10⁵ rad) zelf berekend uit de gegevens van de werkzitting; de bron vraagt alleen de tijd.",
+  "sectieId": "bf2-angulaire-grootheden"
+ },
+ {
+  "id": "H2-gr-03",
+  "hoofdstuk": "H2",
+  "sectie": "H2 › Rotationele kinetische energie, arbeid en rollen",
+  "soort": "staafdiagram-I",
+  "beschrijving": "Staafdiagram: de factor I/(mr²) voor vier voorwerpen: glijdende doos 0, volle bol 0,4, massieve cilinder 0,5, hoepel 1.",
+  "vraag": "Welk voorwerp komt als tweede beneden als ze tegelijk van dezelfde helling vertrekken?",
+  "opties": [
+   {
+    "tekst": "De volle bol.",
+    "juist": true,
+    "waarom": "v² = 2gh/(1 + I/mr²): de op één na kleinste factor."
+   },
+   {
+    "tekst": "De hoepel.",
+    "juist": false,
+    "waarom": "Grootste factor: komt als laatste."
+   },
+   {
+    "tekst": "De massieve cilinder.",
+    "juist": false,
+    "waarom": "0,5 > 0,4: derde."
+   },
+   {
+    "tekst": "De doos.",
+    "juist": false,
+    "waarom": "Die komt eerst."
+   }
+  ],
+  "valkuil": "Hoge staaf als 'snelste' lezen.",
+  "bron": "H2 › Rotationele kinetische energie, arbeid en rollen",
+  "teControleren": false,
+  "sectieId": "bf2-rotationele-kinetische-energie-arbeid"
+ },
+ {
+  "id": "H2-gr-04",
+  "hoofdstuk": "H2",
+  "sectie": "H2 › Cirkelbeweging en centripetaalkracht",
+  "soort": "acp-r",
+  "beschrijving": "Grafiek van de centripetale versnelling a_cp (y-as) als functie van de afstand r tot de as (x-as) voor een schijf die aan constante ω draait: een rechte door de oorsprong.",
+  "vraag": "Waarom is dit een rechte door de oorsprong?",
+  "opties": [
+   {
+    "tekst": "a_cp = ω²r en ω is voor alle punten gelijk.",
+    "juist": true,
+    "waarom": "Lineair in r met helling ω²."
+   },
+   {
+    "tekst": "a_cp = v²/r en v is overal gelijk.",
+    "juist": false,
+    "waarom": "v = rω is niet overal gelijk; dan zou het een hyperbool zijn."
+   },
+   {
+    "tekst": "Omdat α constant is.",
+    "juist": false,
+    "waarom": "a_cp hangt niet van α af."
+   },
+   {
+    "tekst": "Het zou een horizontale lijn moeten zijn.",
+    "juist": false,
+    "waarom": "a_cp stijgt met r."
+   }
+  ],
+  "valkuil": "a_cp = v²/r gebruiken met een constante v voor punten op verschillende r.",
+  "bron": "H2 › Angulaire grootheden",
+  "teControleren": true,
+  "twijfel": "Grafiekvorm zelf afgeleid uit a_cp = ω²R (H2-tabel); staat niet als figuur in de bron.",
+  "sectieId": "bf2-waarom-cirkelbeweging-kracht-vraagt"
+ },
+ {
+  "id": "H3-gr-01",
+  "hoofdstuk": "H3",
+  "sectie": "H3 › Elasticiteit: spanning en vervorming",
+  "soort": "kracht-verlenging",
+  "beschrijving": "Kracht F (y-as) tegen verlenging ΔL (x-as): eerst een rechte tot punt 1 (evenredigheidsgrens), licht gebogen tot punt 2 (elasticiteitsgrens), dan een lang plastisch stuk dat eindigt in punt 3 (breekpunt).",
+  "vraag": "Tot welk punt keert de staaf terug naar haar oorspronkelijke lengte als je de kracht wegneemt?",
+  "opties": [
+   {
+    "tekst": "Tot punt 2 (elasticiteitsgrens).",
+    "juist": true,
+    "waarom": "Tot de elasticiteitsgrens is de vervorming omkeerbaar."
+   },
+   {
+    "tekst": "Tot punt 1 (evenredigheidsgrens).",
+    "juist": false,
+    "waarom": "Tot daar is het lineair; omkeerbaar is het nog iets verder."
+   },
+   {
+    "tekst": "Tot punt 3 (breekpunt).",
+    "juist": false,
+    "waarom": "Na de elasticiteitsgrens blijft er vervorming."
+   },
+   {
+    "tekst": "Nooit: elke vervorming is blijvend.",
+    "juist": false,
+    "waarom": "Het elastisch gebied is omkeerbaar."
+   }
+  ],
+  "valkuil": "Lineair (evenredigheidsgrens) verwarren met omkeerbaar (elasticiteitsgrens).",
+  "bron": "H3 › Elasticiteit: spanning en vervorming",
+  "teControleren": false,
+  "sectieId": "bf3-wet-hooke-spanning-vervormingsdiagram"
+ },
+ {
+  "id": "H3-gr-02",
+  "hoofdstuk": "H3",
+  "sectie": "H3 › Elasticiteit: spanning en vervorming",
+  "soort": "spanning-vervorming",
+  "beschrijving": "Drukspanning (MPa, y-as) tegen vervorming (x-as) voor glazuur (lineair tot 235 MPa, breekt bij 262 MPa rond 0,01) en dentine (lineair tot 176 MPa, breekt bij 234 MPa rond 0,028).",
+  "vraag": "Welk materiaal is het stijfst?",
+  "opties": [
+   {
+    "tekst": "Glazuur: het lineaire stuk is het steilst (E = 33,6 GPa).",
+    "juist": true,
+    "waarom": "De helling van spanning/vervorming is E."
+   },
+   {
+    "tekst": "Dentine: het kan het meest vervormen.",
+    "juist": false,
+    "waarom": "Meer vervorming betekent net minder stijf."
+   },
+   {
+    "tekst": "Beide even stijf, want ze breken bij gelijkaardige spanning.",
+    "juist": false,
+    "waarom": "Stijfheid is de helling, niet de breukspanning."
+   },
+   {
+    "tekst": "Dat kan je niet afleiden zonder krachten.",
+    "juist": false,
+    "waarom": "De helling van spanning-vervorming geeft E rechtstreeks."
+   }
+  ],
+  "valkuil": "Stijfheid (helling) verwarren met rek voor breuk (x-waarde van het eindpunt).",
+  "bron": "H3 › Elasticiteit: spanning en vervorming",
+  "oudExamen": "figuur gebruikt in examenvragen (les)",
+  "tandContext": "glazuur en dentine",
+  "teControleren": false,
+  "sectieId": "bf3-wet-hooke-spanning-vervormingsdiagram"
+ },
+ {
+  "id": "H3-gr-03",
+  "hoofdstuk": "H3",
+  "sectie": "H3 › Elasticiteit: spanning en vervorming",
+  "soort": "spanning-vervorming",
+  "beschrijving": "Dezelfde figuur glazuur/dentine; het lineaire stuk van glazuur loopt tot 235 MPa bij een vervorming van ongeveer 0,007.",
+  "vraag": "Hoe schat je E van glazuur uit de figuur?",
+  "opties": [
+   {
+    "tekst": "235 MPa / 0,007 ≈ 3,4·10¹⁰ Pa.",
+    "juist": true,
+    "waarom": "E = spanning/vervorming in het lineaire stuk."
+   },
+   {
+    "tekst": "262 MPa / 0,01 = 2,6·10¹⁰ Pa.",
+    "juist": false,
+    "waarom": "Het eindpunt ligt niet meer op het lineaire stuk."
+   },
+   {
+    "tekst": "0,007 / 235 MPa.",
+    "juist": false,
+    "waarom": "Omgekeerd: dat is 1/E."
+   },
+   {
+    "tekst": "235 MPa × 0,007.",
+    "juist": false,
+    "waarom": "Product in plaats van quotiënt."
+   }
+  ],
+  "valkuil": "Het breekpunt in plaats van het lineaire stuk gebruiken.",
+  "bron": "H3 › Elasticiteit: spanning en vervorming",
+  "tandContext": "glazuur",
+  "teControleren": false,
+  "sectieId": "bf3-wet-hooke-spanning-vervormingsdiagram"
+ },
+ {
+  "id": "H3-gr-04",
+  "hoofdstuk": "H3",
+  "sectie": "H3 › Elasticiteit: spanning en vervorming",
+  "soort": "spanning-vervorming",
+  "beschrijving": "Dezelfde figuur glazuur/dentine.",
+  "vraag": "Waar lees je de elasticiteitsgrens af?",
+  "opties": [
+   {
+    "tekst": "Niet af te lezen; ze ligt meestal iets voorbij de evenredigheidsgrens.",
+    "juist": true,
+    "waarom": "Zo zei de prof het bij deze figuur."
+   },
+   {
+    "tekst": "Op het einde van het lineaire stuk.",
+    "juist": false,
+    "waarom": "Dat is de evenredigheidsgrens."
+   },
+   {
+    "tekst": "Op het breekpunt.",
+    "juist": false,
+    "waarom": "Dat is de breukspanning."
+   },
+   {
+    "tekst": "Waar de curve begint.",
+    "juist": false,
+    "waarom": "Daar is er nog geen vervorming."
+   }
+  ],
+  "valkuil": "Evenredigheidsgrens en elasticiteitsgrens gelijkstellen.",
+  "bron": "H3 › Elasticiteit: spanning en vervorming",
+  "teControleren": false,
+  "sectieId": "bf3-wet-hooke-spanning-vervormingsdiagram"
+ },
+ {
+  "id": "H3-gr-05",
+  "hoofdstuk": "H3",
+  "sectie": "H3 › Elasticiteit: spanning en vervorming",
+  "soort": "compliantie-VP",
+  "beschrijving": "Vier curves volume V (y-as, mL) tegen transmurale druk P (x-as, mmHg). A en B zijn bij P = 10 mmHg steil, A het steilst; C en D zijn vlak, D het vlakst.",
+  "vraag": "Rangschik de compliantie bij P = 10 mmHg van groot naar klein.",
+  "opties": [
+   {
+    "tekst": "A > B > C > D",
+    "juist": true,
+    "waarom": "Met V op de y-as is C = ΔV/ΔP de helling: steiler is groter."
+   },
+   {
+    "tekst": "D > C > B > A",
+    "juist": false,
+    "waarom": "Dat zou kloppen als P op de y-as stond."
+   },
+   {
+    "tekst": "Alle even groot: ze starten in dezelfde oorsprong.",
+    "juist": false,
+    "waarom": "De compliantie is de helling, niet het beginpunt."
+   },
+   {
+    "tekst": "A > B, C en D niet te bepalen.",
+    "juist": false,
+    "waarom": "Ook C en D hebben een af te lezen helling."
+   }
+  ],
+  "valkuil": "Assen omdraaien: bij V(P) is compliantie de helling, bij P(V) het omgekeerde.",
+  "bron": "Z2 A7",
+  "oudExamen": "2024-2025 januari vraag 7",
+  "teControleren": true,
+  "twijfel": "Concrete curves verzonnen ter illustratie; de oorspronkelijke figuur is niet overgeleverd.",
+  "sectieId": "bf3-wet-hooke-spanning-vervormingsdiagram"
+ },
+ {
+  "id": "H3-gr-06",
+  "hoofdstuk": "H3",
+  "sectie": "H3 › Elasticiteit: spanning en vervorming",
+  "soort": "compliantie-PV",
+  "beschrijving": "Vier curves druk P (y-as) tegen volume V (x-as). Voor een volumetoename ΔV = 100 mL stijgt de druk met 2 (A), 5 (B), 10 (C) en 20 (D) mmHg.",
+  "vraag": "Welke curve heeft de grootste compliantie?",
+  "opties": [
+   {
+    "tekst": "A",
+    "juist": true,
+    "waarom": "C = ΔV/ΔP = 100/2 = 50 mL/mmHg: kleinste drukstijging."
+   },
+   {
+    "tekst": "D",
+    "juist": false,
+    "waarom": "D is de steilste in deze P(V)-grafiek, dus de kleinste compliantie."
+   },
+   {
+    "tekst": "Ze zijn gelijk, want ΔV is gelijk.",
+    "juist": false,
+    "waarom": "ΔP verschilt."
+   },
+   {
+    "tekst": "B",
+    "juist": false,
+    "waarom": "100/5 = 20 < 50."
+   }
+  ],
+  "valkuil": "De steilste curve kiezen terwijl P op de y-as staat (compliantie = 1/helling).",
+  "bron": "Z2 A22",
+  "oudExamen": "2023-2024 vraag 8",
+  "teControleren": true,
+  "twijfel": "Getallen verzonnen ter illustratie; de oorspronkelijke curves zijn niet overgeleverd.",
+  "sectieId": "bf3-wet-hooke-spanning-vervormingsdiagram"
+ },
+ {
+  "id": "H3-gr-07",
+  "hoofdstuk": "H3",
+  "sectie": "H3 › Elasticiteit: spanning en vervorming",
+  "soort": "compliantie-VP",
+  "beschrijving": "Compliantiecurve V(P) van een bloedvat: steil bij lage transmurale druk, daarna steeds vlakker.",
+  "vraag": "Wat gebeurt er met de compliantie bij stijgende druk?",
+  "opties": [
+   {
+    "tekst": "Ze daalt: de curve wordt vlakker.",
+    "juist": true,
+    "waarom": "Compliantie is alleen bij lage druk ongeveer constant; daarna wordt ze kleiner."
+   },
+   {
+    "tekst": "Ze stijgt: het volume blijft stijgen.",
+    "juist": false,
+    "waarom": "Het volume stijgt wel, maar per mmHg steeds minder."
+   },
+   {
+    "tekst": "Ze blijft constant.",
+    "juist": false,
+    "waarom": "Alleen bij lage druk."
+   },
+   {
+    "tekst": "Ze wordt negatief.",
+    "juist": false,
+    "waarom": "Het volume daalt niet."
+   }
+  ],
+  "valkuil": "Een stijgend volume verwarren met een stijgende helling.",
+  "bron": "H3 › Elasticiteit: spanning en vervorming",
+  "teControleren": false,
+  "sectieId": "bf3-wet-hooke-spanning-vervormingsdiagram"
+ },
+ {
+  "id": "H3-gr-08",
+  "hoofdstuk": "H3",
+  "sectie": "H3 › Thermische expansie",
+  "soort": "dichtheid-T",
+  "beschrijving": "Dichtheid van water (y-as) tegen temperatuur (x-as, 0–10 °C): maximum bij 4 °C.",
+  "vraag": "Wat gebeurt er met het volume van water dat afkoelt van 4 °C naar 0 °C?",
+  "opties": [
+   {
+    "tekst": "Het neemt toe.",
+    "juist": true,
+    "waarom": "De dichtheid daalt, dus het volume stijgt (anomalie)."
+   },
+   {
+    "tekst": "Het neemt af, zoals bij elke stof.",
+    "juist": false,
+    "waarom": "Onder 4 °C gedraagt water zich omgekeerd."
+   },
+   {
+    "tekst": "Het blijft constant.",
+    "juist": false,
+    "waarom": "De dichtheid verandert."
+   },
+   {
+    "tekst": "Het is minimaal bij 0 °C.",
+    "juist": false,
+    "waarom": "Het volume is minimaal bij 4 °C."
+   }
+  ],
+  "valkuil": "Dichtheid en volume verwarren (omgekeerd evenredig).",
+  "bron": "H3 › Thermische expansie",
+  "teControleren": false,
+  "sectieId": "bf3-principe"
+ },
+ {
+  "id": "H3-gr-09",
+  "hoofdstuk": "H3",
+  "sectie": "H3 › Mechanische materiaaleigenschappen en tandheelkunde",
+  "soort": "kruip",
+  "beschrijving": "Vervorming (y-as) tegen tijd (x-as) bij constante belasting: een horizontale blauwe lijn (zonder kruip) en een curve met een primair (afvlakkend), secundair (lineair) en ternair (versnellend) stuk tot breuk.",
+  "vraag": "Wat toont de curve ten opzichte van de blauwe lijn?",
+  "opties": [
+   {
+    "tekst": "Kruip: blijvende vervorming die met de tijd toeneemt onder een constante belasting.",
+    "juist": true,
+    "waarom": "Primair, secundair en ternair stadium tot breuk."
+   },
+   {
+    "tekst": "Vermoeiing door een wisselende belasting.",
+    "juist": false,
+    "waarom": "De belasting is hier constant."
+   },
+   {
+    "tekst": "Een stijgende belasting.",
+    "juist": false,
+    "waarom": "De belasting is constant; de tijd staat op de x-as."
+   },
+   {
+    "tekst": "Elastische vervorming die direct terugkeert.",
+    "juist": false,
+    "waarom": "Dat zou de horizontale lijn zijn."
+   }
+  ],
+  "valkuil": "Tijd op de x-as lezen als belasting.",
+  "bron": "H3 › Mechanische materiaaleigenschappen en tandheelkunde",
+  "tandContext": "amalgaam",
+  "teControleren": false,
+  "sectieId": "bf3-mechanische-materiaaleigenschappen-tandheelkunde"
+ },
+ {
+  "id": "H3-gr-10",
+  "hoofdstuk": "H3",
+  "sectie": "H3 › Mechanische materiaaleigenschappen en tandheelkunde",
+  "soort": "spanning-rek",
+  "beschrijving": "Spanning-rekcurves: porselein (rechte lijn, stopt vroeg), hars en metaal (lineair stuk gevolgd door een lang plastisch stuk).",
+  "vraag": "Welk materiaal heeft de kleinste oppervlakte onder de curve, en wat betekent dat?",
+  "opties": [
+   {
+    "tekst": "Porselein: het is bros.",
+    "juist": true,
+    "waarom": "Weinig plastische vervorming voor de breuk."
+   },
+   {
+    "tekst": "Metaal: het is bros.",
+    "juist": false,
+    "waarom": "Metaal vervormt eerst plastisch: taai."
+   },
+   {
+    "tekst": "Porselein: het is taai.",
+    "juist": false,
+    "waarom": "Kleine oppervlakte = bros."
+   },
+   {
+    "tekst": "Hars: het is het hardst.",
+    "juist": false,
+    "waarom": "Hardheid lees je niet af uit deze curve."
+   }
+  ],
+  "valkuil": "Bros (weinig rek) verwarren met zwak (lage spanning).",
+  "bron": "H3 › Mechanische materiaaleigenschappen en tandheelkunde",
+  "tandContext": "porselein",
+  "teControleren": false,
+  "sectieId": "bf3-mechanische-materiaaleigenschappen-tandheelkunde"
+ },
+ {
+  "id": "H3-gr-11",
+  "hoofdstuk": "H3",
+  "sectie": "H3 › Transmurale druk en de wet van Laplace",
+  "soort": "staafdiagram-laplace",
+  "beschrijving": "Staafdiagram van de spankracht per lengte T/b in de wand (logaritmische y-as, N/m) voor aorta (170), kleine arteriën (24), arteriolen (1,2), capillairen (0,016), venulen (0,026), venen (5), vena cava (20).",
+  "vraag": "Waarom is de staaf van de capillairen zo veel lager dan die van de aorta, terwijl de druk maar ongeveer 3 keer lager is?",
+  "opties": [
+   {
+    "tekst": "T/b = RΔp en de straal van een capillair is duizenden keren kleiner.",
+    "juist": true,
+    "waarom": "De straal weegt minstens even zwaar als de druk."
+   },
+   {
+    "tekst": "Omdat de druk in capillairen bijna nul is.",
+    "juist": false,
+    "waarom": "Ze is 4 kPa, maar ongeveer 3 keer lager dan in de aorta."
+   },
+   {
+    "tekst": "Omdat de y-as lineair is.",
+    "juist": false,
+    "waarom": "Hij is logaritmisch; het verschil is echt ongeveer 10⁴."
+   },
+   {
+    "tekst": "Omdat capillairen een dikke wand hebben.",
+    "juist": false,
+    "waarom": "Ze hebben een flinterdunne wand."
+   }
+  ],
+  "valkuil": "Een logaritmische as lezen als lineair, of alleen naar de druk kijken.",
+  "bron": "H3 › Transmurale druk en de wet van Laplace",
+  "teControleren": true,
+  "twijfel": "Logaritmische weergave is een eigen keuze; de waarden komen uit de tabel van H3.",
+  "sectieId": "bf3-principe-2"
+ },
+ {
+  "id": "H4-graf-comp-vp-steilst",
+  "hoofdstuk": "H4",
+  "sectie": "H4 › Fysica van de ademhaling",
+  "soort": "compliantie-VP",
+  "beschrijving": "x-as: transmurale druk P (0–20 mmHg); y-as: volume V (L). Vier stijgende, naar boven afvlakkende curves A–D; bij P = 5 mmHg is de helling van A 0,20 L/mmHg, B 0,12, C 0,06, D 0,03.",
+  "vraag": "Welke curve heeft bij P = 5 mmHg de grootste compliantie?",
+  "opties": [
+   {
+    "tekst": "A",
+    "juist": true,
+    "waarom": "V staat op de y-as: C = ΔV/ΔP is de helling; A is het steilst."
+   },
+   {
+    "tekst": "D",
+    "juist": false,
+    "waarom": "D is het vlakst: kleinste compliantie (grootste elastantie)."
+   },
+   {
+    "tekst": "De curve die bij 5 mmHg het hoogste volume heeft",
+    "juist": false,
+    "waarom": "Compliantie is een helling, geen volume."
+   }
+  ],
+  "valkuil": "Compliantie is de helling als V op de y-as staat, niet de hoogte van de curve.",
+  "bron": "Z2 A7 en A22",
+  "oudExamen": "2024-2025 januari v7",
+  "teControleren": false,
+  "sectieId": "bf4-opbouw"
+ },
+ {
+  "id": "H4-graf-comp-pv-vlakst",
+  "hoofdstuk": "H4",
+  "sectie": "H4 › Fysica van de ademhaling",
+  "soort": "compliantie-PV",
+  "beschrijving": "x-as: volume V (0–1 L); y-as: druk P (mmHg). Vier stijgende curves A–D; voor ΔV = 0,2 L stijgt P met 8 mmHg (A), 4 (B), 2 (C) en 1 mmHg (D).",
+  "vraag": "Welke curve heeft de grootste compliantie?",
+  "opties": [
+   {
+    "tekst": "D",
+    "juist": true,
+    "waarom": "C = ΔV/ΔP = 0,2/1 L/mmHg: kleinste drukstijging, grootste compliantie."
+   },
+   {
+    "tekst": "A",
+    "juist": false,
+    "waarom": "A is het steilst, maar hier staat P op de y-as: de helling is 1/C."
+   },
+   {
+    "tekst": "Alle gelijk, want ΔV is voor alle curves 0,2 L",
+    "juist": false,
+    "waarom": "ΔP verschilt, dus C verschilt."
+   }
+  ],
+  "valkuil": "P op de y-as: de steilste curve heeft de kleinste compliantie.",
+  "bron": "Z2 A7 en A22",
+  "oudExamen": "2023-2024 v8",
+  "teControleren": false,
+  "sectieId": "bf4-opbouw"
+ },
+ {
+  "id": "H4-graf-comp-vp-hoge-druk",
+  "hoofdstuk": "H4",
+  "sectie": "H4 › Fysica van de ademhaling",
+  "soort": "compliantie-VP",
+  "beschrijving": "x-as: transmurale druk P (0–30 mmHg); y-as: volume V. Eén curve die bij lage druk recht en steil stijgt en bij hoge druk vlak wordt.",
+  "vraag": "Hoe verandert de compliantie als de druk stijgt van 5 naar 25 mmHg?",
+  "opties": [
+   {
+    "tekst": "Ze daalt",
+    "juist": true,
+    "waarom": "De helling ΔV/ΔP wordt kleiner bij hoge druk."
+   },
+   {
+    "tekst": "Ze stijgt, want het volume is groter",
+    "juist": false,
+    "waarom": "Een groter volume is geen grotere helling."
+   },
+   {
+    "tekst": "Ze blijft constant",
+    "juist": false,
+    "waarom": "C is enkel constant in het lineaire deel bij lage druk."
+   }
+  ],
+  "valkuil": "De compliantie hangt af van waar je op de curve zit; lees de helling bij de gevraagde druk.",
+  "bron": "Z2 A7 en A22; H3 › Elasticiteit (Compliantie in de fysiologie)",
+  "teControleren": false,
+  "sectieId": "bf4-opbouw"
+ },
+ {
+  "id": "H4-graf-long-elastantie",
+  "hoofdstuk": "H4",
+  "sectie": "H4 › Fysica van de ademhaling",
+  "soort": "compliantie-VP",
+  "beschrijving": "x-as: transpulmonaire druk (mmHg); y-as: longvolume boven FRC (L, 0–0,5). Twee curves (hysteresis): inademen en uitademen. Op de uitademingscurve hoort bij ΔV = 0,5 L een ΔP van ongeveer 1,3 mmHg.",
+  "vraag": "Wat is de elastantie op de uitademingscurve?",
+  "opties": [
+   {
+    "tekst": "Ongeveer 2,6 mmHg/L",
+    "juist": true,
+    "waarom": "E = ΔP/ΔV = 1,3/0,5."
+   },
+   {
+    "tekst": "Ongeveer 0,38 L/mmHg",
+    "juist": false,
+    "waarom": "Dat is de compliantie ΔV/ΔP."
+   },
+   {
+    "tekst": "Ongeveer 1 mmHg/L",
+    "juist": false,
+    "waarom": "Dat is de foute bewering uit de werkzitting."
+   }
+  ],
+  "valkuil": "Elastantie is het omgekeerde van de helling als V op de y-as staat.",
+  "bron": "H4 › Fysica van de ademhaling › Inspiratie en expiratie (werkzitting, oud examen)",
+  "teControleren": true,
+  "twijfel": "Getallen afgelezen zoals in de samenvatting beschreven (≈1,3 mmHg per 0,5 L); de originele figuur is niet ingesloten.",
+  "sectieId": "bf4-opbouw"
+ },
+ {
+  "id": "H4-graf-profiel-viskeus",
+  "hoofdstuk": "H4",
+  "sectie": "H4 › Viscositeit en de wet van Hagen-Poiseuille",
+  "soort": "snelheidsprofiel",
+  "beschrijving": "Twee profielen in een buis: x-as snelheid v, y-as positie r van wand (−a) tot wand (+a). Profiel 1: parabool met v = 0 aan de wanden en maximum op de as. Profiel 2: verticale rechte (v overal gelijk).",
+  "vraag": "Welk profiel hoort bij een viskeuze vloeistof?",
+  "opties": [
+   {
+    "tekst": "Profiel 1 (parabool)",
+    "juist": true,
+    "waarom": "Viscositeit: v = 0 tegen de wand, maximaal in het midden."
+   },
+   {
+    "tekst": "Profiel 2 (overal gelijk)",
+    "juist": false,
+    "waarom": "Dat is een niet-viskeuze vloeistof."
+   },
+   {
+    "tekst": "Geen van beide: een viskeuze vloeistof is het snelst aan de wand",
+    "juist": false,
+    "waarom": "Tegen de wand staat de vloeistof stil."
+   }
+  ],
+  "valkuil": "Hier staat de snelheid op de x-as en de positie op de y-as.",
+  "bron": "H4 › Viscositeit en de wet van Hagen-Poiseuille; Z2 A12",
+  "teControleren": false,
+  "sectieId": "bf4-principe-3"
+ },
+ {
+  "id": "H4-graf-poiseuille-a4",
+  "hoofdstuk": "H4",
+  "sectie": "H4 › Stroming in het cardiovasculair systeem",
+  "soort": "debiet-straal",
+  "beschrijving": "x-as: straal a van een buis (0–2 mm); y-as: debiet Q bij vast drukverschil. Drie curves: een rechte (Q ∝ a), een parabool (Q ∝ a²) en een steile curve (Q ∝ a⁴).",
+  "vraag": "Welke curve volgt de wet van Hagen-Poiseuille?",
+  "opties": [
+   {
+    "tekst": "De steilste curve, Q ∝ a⁴",
+    "juist": true,
+    "waarom": "Q = πΔPa⁴/(8ηL)."
+   },
+   {
+    "tekst": "De parabool, Q ∝ a²",
+    "juist": false,
+    "waarom": "Q ∝ a² zou een evenredigheid met de doorsnede zijn; Poiseuille gaat met a⁴."
+   },
+   {
+    "tekst": "De rechte, Q ∝ a",
+    "juist": false,
+    "waarom": "Dan zou een dubbele straal maar dubbel debiet geven."
+   }
+  ],
+  "valkuil": "De doorsnede (a²) verwarren met de Poiseuille-afhankelijkheid (a⁴).",
+  "bron": "H4 › Viscositeit en de wet van Hagen-Poiseuille",
+  "teControleren": false,
+  "sectieId": "bf4-hart-als-pomp"
+ },
+ {
+  "id": "H4-graf-wrijving-v",
+  "hoofdstuk": "H4",
+  "sectie": "H4 › Laminaire en turbulente stroming",
+  "soort": "wrijving-snelheid",
+  "beschrijving": "x-as: snelheid v van een bol; y-as: wrijvingskracht F_w. Een rechte door de oorsprong (curve L) en een parabool door de oorsprong (curve T) die elkaar snijden bij v*.",
+  "vraag": "Welke uitspraak is juist?",
+  "opties": [
+   {
+    "tekst": "L is de laminaire wrijving (∝ v); boven v* is de turbulente wrijving groter",
+    "juist": true,
+    "waarom": "Re = F_turb/F_lam > 1 boven het snijpunt."
+   },
+   {
+    "tekst": "L is de turbulente wrijving",
+    "juist": false,
+    "waarom": "Turbulente wrijving gaat met v², dus de parabool."
+   },
+   {
+    "tekst": "Onder v* is de stroming turbulent",
+    "juist": false,
+    "waarom": "Onder v* is de laminaire kracht groter: laminair."
+   }
+  ],
+  "valkuil": "Lineair (Stokes) en kwadratisch (turbulent) verwisselen.",
+  "bron": "H4 › Laminaire en turbulente stroming › Wrijving op een bol",
+  "teControleren": false,
+  "sectieId": "bf4-laminaire-turbulente-stroming"
+ },
+ {
+  "id": "H5-graf-golf-x-lambda",
+  "hoofdstuk": "H5",
+  "sectie": "H5 › Wat is een golf?",
+  "soort": "golf-x",
+  "beschrijving": "Momentopname van een golf: x-as plaats x (m, 0–2); y-as uitwijking. Toppen bij x = 0,25 m en x = 1,25 m.",
+  "vraag": "Wat is de golflengte?",
+  "opties": [
+   {
+    "tekst": "1,0 m",
+    "juist": true,
+    "waarom": "Afstand tussen twee toppen op een plaats-as."
+   },
+   {
+    "tekst": "0,5 m",
+    "juist": false,
+    "waarom": "Dat is de afstand van top tot dal (λ/2)."
+   },
+   {
+    "tekst": "Niet af te lezen zonder de geluidssnelheid",
+    "juist": false,
+    "waarom": "Met de plaats op de x-as lees je λ rechtstreeks af."
+   }
+  ],
+  "valkuil": "Top–dal (λ/2) in plaats van top–top.",
+  "bron": "H5 › Wat is een golf? › De periodische harmonische golf; Z2 A11",
+  "teControleren": false,
+  "sectieId": "bf5-wat-is-golf"
+ },
+ {
+  "id": "H5-graf-golf-t-lambda",
+  "hoofdstuk": "H5",
+  "sectie": "H5 › Wat is een golf?",
+  "soort": "golf-t",
+  "beschrijving": "Drukvariatie van een geluidsgolf in lucht op een vaste plaats: x-as tijd t (ms, 0–10); y-as drukvariatie. Toppen bij t = 0 en t = 2,5 ms.",
+  "vraag": "Wat is de golflengte (v = 343 m/s)?",
+  "opties": [
+   {
+    "tekst": "Ongeveer 0,86 m",
+    "juist": true,
+    "waarom": "T = 2,5 ms, f = 400 Hz, λ = v/f."
+   },
+   {
+    "tekst": "2,5 mm",
+    "juist": false,
+    "waarom": "De x-as is tijd: 2,5 ms is de periode, geen afstand."
+   },
+   {
+    "tekst": "Ongeveer 1,4·10⁵ m",
+    "juist": false,
+    "waarom": "λ = v·f in plaats van v/f."
+   }
+  ],
+  "valkuil": "Een tijd-as lezen als een plaats-as.",
+  "bron": "Z2 A11",
+  "oudExamen": "2024-2025 herexamen v3",
+  "teControleren": true,
+  "twijfel": "De getallen van de examengrafiek zijn niet overgeleverd; Z2 gebruikt T = 2,5 ms als voorbeeld.",
+  "sectieId": "bf5-wat-is-golf"
+ },
+ {
+  "id": "H5-graf-golf-t-periode",
+  "hoofdstuk": "H5",
+  "sectie": "H5 › Wat is een golf?",
+  "soort": "golf-t",
+  "beschrijving": "Uitwijking van één punt van een snaar in de tijd: x-as t (s, 0–0,02); y-as uitwijking (mm). Vijf volledige trillingen tussen 0 en 0,02 s.",
+  "vraag": "Wat is de frequentie?",
+  "opties": [
+   {
+    "tekst": "250 Hz",
+    "juist": true,
+    "waarom": "T = 0,02/5 = 0,004 s, f = 1/T."
+   },
+   {
+    "tekst": "50 Hz",
+    "juist": false,
+    "waarom": "1/0,02 s: dat is de tijd voor vijf trillingen, niet één."
+   },
+   {
+    "tekst": "Kan niet, want je kent λ niet",
+    "juist": false,
+    "waarom": "f = 1/T volgt rechtstreeks uit de tijd-as."
+   }
+  ],
+  "valkuil": "De hele getoonde tijd als periode nemen.",
+  "bron": "H5 › Wat is een golf? › De periodische harmonische golf",
+  "teControleren": false,
+  "sectieId": "bf5-wat-is-golf"
+ },
+ {
+  "id": "H5-graf-staande-golf-buiken",
+  "hoofdstuk": "H5",
+  "sectie": "H5 › Superpositie, reflectie en staande golven",
+  "soort": "staande-golf",
+  "beschrijving": "Snaar met twee vaste uiteinden, lengte 1,2 m, getekend met 3 buiken (omhullende van de staande golf).",
+  "vraag": "Wat is de golflengte van deze staande golf?",
+  "opties": [
+   {
+    "tekst": "0,8 m",
+    "juist": true,
+    "waarom": "λ = 2l/n = 2,4/3."
+   },
+   {
+    "tekst": "1,2 m",
+    "juist": false,
+    "waarom": "Dat is de lengte van de snaar."
+   },
+   {
+    "tekst": "0,4 m",
+    "juist": false,
+    "waarom": "Dat is de afstand tussen twee knopen (λ/2)."
+   }
+  ],
+  "valkuil": "Een buik (halve golflengte) verwarren met een volledige golflengte.",
+  "bron": "H5 › Superpositie, reflectie en staande golven",
+  "teControleren": false,
+  "sectieId": "bf5-superpositie-reflectie-staande-golven"
+ },
+ {
+  "id": "H5-graf-intensiteit-afstand",
+  "hoofdstuk": "H5",
+  "sectie": "H5 › Geluidsintensiteit en geluidsperceptie",
+  "soort": "intensiteit-afstand",
+  "beschrijving": "x-as: afstand R tot een bron (m, 1–10); y-as: intensiteit I (W/m²). Dalende curve; bij R = 1 m is I = 1,0·10⁻² W/m².",
+  "vraag": "Hoeveel is I op R = 10 m?",
+  "opties": [
+   {
+    "tekst": "1,0·10⁻⁴ W/m²",
+    "juist": true,
+    "waarom": "I ∝ 1/R²: 100 keer kleiner."
+   },
+   {
+    "tekst": "1,0·10⁻³ W/m²",
+    "juist": false,
+    "waarom": "Dat is I ∝ 1/R."
+   },
+   {
+    "tekst": "1,0·10⁻² W/m²",
+    "juist": false,
+    "waarom": "Het vermogen P van de bron blijft gelijk, maar het verdeelt zich over een groter oppervlak: I daalt wel."
+   }
+  ],
+  "valkuil": "1/R in plaats van 1/R².",
+  "bron": "H5 › Geluidsintensiteit en geluidsperceptie",
+  "teControleren": false,
+  "sectieId": "bf5-geluidsintensiteit-geluidsperceptie"
+ },
+ {
+  "id": "H5-graf-foon-krommen",
+  "hoofdstuk": "H5",
+  "sectie": "H5 › Geluidsintensiteit en geluidsperceptie",
+  "soort": "gelijke-luidheid",
+  "beschrijving": "Krommen van gelijke luidheid: x-as frequentie (20 Hz – 20 kHz, logaritmisch), y-as geluidssterkte (dB). De 40-foonkromme gaat door 40 dB bij 1000 Hz, ligt rond 3000 Hz iets lager en stijgt sterk naar lage frequenties.",
+  "vraag": "Wat volgt uit de figuur?",
+  "opties": [
+   {
+    "tekst": "Een toon van 50 Hz heeft meer dB nodig dan een toon van 1000 Hz om even luid te klinken",
+    "juist": true,
+    "waarom": "Bij lage frequenties is het oor minder gevoelig."
+   },
+   {
+    "tekst": "Bij 50 Hz klinken 40 dB even luid als bij 1000 Hz",
+    "juist": false,
+    "waarom": "Gelijke dB is niet gelijke luidheid buiten 1000 Hz."
+   },
+   {
+    "tekst": "Het oor is het gevoeligst bij 20 Hz",
+    "juist": false,
+    "waarom": "Het gevoeligst rond 1000–5000 Hz."
+   }
+  ],
+  "valkuil": "dB (intensiteit) verwarren met foon (luidheid).",
+  "bron": "H5 › Geluidsintensiteit en geluidsperceptie › Gevoeligheid van het oor",
+  "teControleren": false,
+  "sectieId": "bf5-geluidsintensiteit-geluidsperceptie"
+ },
+ {
+  "id": "H5-graf-oog-transmissie",
+  "hoofdstuk": "H5",
+  "sectie": "H5 › Licht en het oog: een veiligheidswaarschuwing",
+  "soort": "transmissie",
+  "beschrijving": "x-as golflengte (nm, 200–2000); y-as transmissie van het oog tot het netvlies. Hoge transmissie van 400 tot 1400 nm, gemarkeerd: zichtbaar 400–750 nm en Nd:YAG bij 1064 nm.",
+  "vraag": "Wat leer je uit deze grafiek over een Nd:YAG-laser?",
+  "opties": [
+   {
+    "tekst": "1064 nm bereikt het netvlies, hoewel je het niet ziet",
+    "juist": true,
+    "waarom": "Het oog is transparant tot 1400 nm."
+   },
+   {
+    "tekst": "1064 nm wordt volledig door het oog tegengehouden",
+    "juist": false,
+    "waarom": "De transmissie is daar nog hoog."
+   },
+   {
+    "tekst": "1064 nm is zichtbaar rood licht",
+    "juist": false,
+    "waarom": "Zichtbaar licht stopt bij 750 nm."
+   }
+  ],
+  "valkuil": "Transmissie (bereikt het netvlies) verwarren met zichtbaarheid.",
+  "bron": "H5 › Licht en het oog: een veiligheidswaarschuwing",
+  "teControleren": false,
+  "sectieId": "bf5-licht-oog-veiligheidswaarschuwing"
+ },
+ {
+  "id": "H6-graf-vx-uniform",
+  "hoofdstuk": "H6",
+  "sectie": "H6 › Elektrische potentiële energie en potentiaal",
+  "soort": "potentiaal-veld",
+  "beschrijving": "Uniform veld E in de +x-richting. Vier grafieken van V tegen x: (a) dalende rechte, (b) stijgende rechte, (c) horizontale lijn, (d) dalende 1/x-curve.",
+  "vraag": "Welke grafiek geeft V(x) langs het veld?",
+  "opties": [
+   {
+    "tekst": "(a) dalende rechte",
+    "juist": true,
+    "waarom": "ΔV = −EΔx: helling −E."
+   },
+   {
+    "tekst": "(b) stijgende rechte",
+    "juist": false,
+    "waarom": "Tekenfout: V daalt in de veldrichting."
+   },
+   {
+    "tekst": "(c) horizontale lijn",
+    "juist": false,
+    "waarom": "Dat is V loodrecht op het veld."
+   },
+   {
+    "tekst": "(d) 1/x-curve",
+    "juist": false,
+    "waarom": "Dat hoort bij een puntlading."
+   }
+  ],
+  "valkuil": "Langs en loodrecht op het veld verwarren; teken van de helling.",
+  "bron": "Z2 A16",
+  "oudExamen": "2023-2024 v2",
+  "teControleren": false,
+  "sectieId": "bf6-potentiele-energie"
+ },
+ {
+  "id": "H6-graf-vy-uniform",
+  "hoofdstuk": "H6",
+  "sectie": "H6 › Elektrische potentiële energie en potentiaal",
+  "soort": "potentiaal-veld",
+  "beschrijving": "Uniform veld E in de +x-richting. Dezelfde vier grafieken, nu V tegen y: (a) dalende rechte, (b) stijgende rechte, (c) horizontale lijn, (d) 1/y-curve.",
+  "vraag": "Welke grafiek geeft V(y), loodrecht op het veld?",
+  "opties": [
+   {
+    "tekst": "(c) horizontale lijn",
+    "juist": true,
+    "waarom": "Loodrecht op E is E·dl = 0: V constant."
+   },
+   {
+    "tekst": "(a) dalende rechte",
+    "juist": false,
+    "waarom": "Dat geldt langs het veld, niet loodrecht erop."
+   },
+   {
+    "tekst": "(d) 1/y-curve",
+    "juist": false,
+    "waarom": "Geen puntlading."
+   }
+  ],
+  "valkuil": "Denken dat V in elke richting daalt.",
+  "bron": "Z2 A16",
+  "oudExamen": "2023-2024 v2",
+  "teControleren": false,
+  "sectieId": "bf6-potentiele-energie"
+ },
+ {
+  "id": "H6-graf-v-helling-veld",
+  "hoofdstuk": "H6",
+  "sectie": "H6 › Elektrische potentiële energie en potentiaal",
+  "soort": "potentiaal-veld",
+  "beschrijving": "Grafiek V(x) langs een uniform veld: dalende rechte van V = 100 V bij x = 0 tot V = 0 V bij x = 0,05 m.",
+  "vraag": "Hoe groot is het veld?",
+  "opties": [
+   {
+    "tekst": "2000 V/m, in de +x-richting",
+    "juist": true,
+    "waarom": "E = −dV/dx = 100/0,05; V daalt in de veldrichting."
+   },
+   {
+    "tekst": "2000 V/m, in de −x-richting",
+    "juist": false,
+    "waarom": "Het veld wijst naar dalende potentiaal."
+   },
+   {
+    "tekst": "5 V/m",
+    "juist": false,
+    "waarom": "ΔV·Δx in plaats van ΔV/Δx."
+   }
+  ],
+  "valkuil": "Teken van E = −dV/dx.",
+  "bron": "H6 › Elektrische potentiële energie en potentiaal › Verband tussen veld en potentiaal",
+  "teControleren": false,
+  "sectieId": "bf6-potentiele-energie"
+ },
+ {
+  "id": "H6-graf-v-puntlading",
+  "hoofdstuk": "H6",
+  "sectie": "H6 › Elektrische potentiële energie en potentiaal",
+  "soort": "potentiaal-afstand",
+  "beschrijving": "x-as afstand r tot een positieve puntlading; y-as. Twee dalende curves: één ∝ 1/r en één ∝ 1/r².",
+  "vraag": "Welke curve is de potentiaal V(r)?",
+  "opties": [
+   {
+    "tekst": "De 1/r-curve",
+    "juist": true,
+    "waarom": "V = kQ/r."
+   },
+   {
+    "tekst": "De 1/r²-curve",
+    "juist": false,
+    "waarom": "Dat is het veld E = kQ/r²."
+   },
+   {
+    "tekst": "Een horizontale lijn",
+    "juist": false,
+    "waarom": "V hangt wel van r af."
+   }
+  ],
+  "valkuil": "Veld (1/r²) en potentiaal (1/r) verwarren.",
+  "bron": "H6 › Elektrische potentiële energie en potentiaal › Potentiaal van een puntlading",
+  "teControleren": false,
+  "sectieId": "bf6-potentiele-energie"
+ },
+ {
+  "id": "H6-graf-dipool-U-theta",
+  "hoofdstuk": "H6",
+  "sectie": "H6 › De elektrische dipool",
+  "soort": "energie-hoek",
+  "beschrijving": "x-as hoek θ tussen p en E (0–180°); y-as potentiële energie U van een dipool: −cos-curve van −pE bij 0° via 0 bij 90° tot +pE bij 180°.",
+  "vraag": "Bij welke hoek staat de dipool in stabiel evenwicht?",
+  "opties": [
+   {
+    "tekst": "θ = 0°",
+    "juist": true,
+    "waarom": "Minimum van U = −pE cos θ."
+   },
+   {
+    "tekst": "θ = 180°",
+    "juist": false,
+    "waarom": "Maximum van U: instabiel."
+   },
+   {
+    "tekst": "θ = 90°",
+    "juist": false,
+    "waarom": "Daar is U = 0 maar het krachtmoment maximaal."
+   }
+  ],
+  "valkuil": "U = 0 (gekozen nulpunt) verwarren met het minimum.",
+  "bron": "H6 › De elektrische dipool › Dipool in een uniform veld",
+  "teControleren": false,
+  "sectieId": "bf6-elektrische-dipool"
+ },
+ {
+  "id": "H6-graf-ap-fasen",
+  "hoofdstuk": "H6",
+  "sectie": "H6 › Actiepotentialen en signaaltransport door zenuwen",
+  "soort": "actiepotentiaal",
+  "beschrijving": "x-as tijd (ms, 0–5); y-as V_m (mV). Rust −70 mV, snelle stijging tot +35 mV rond 1 ms, daling tot −80 mV rond 2,5 ms, herstel tot −70 mV.",
+  "vraag": "Wat gebeurt er in het deel waar V_m van −70 naar +35 mV stijgt?",
+  "opties": [
+   {
+    "tekst": "Spanningsafhankelijke Na⁺-kanalen gaan open en Na⁺ stroomt binnen",
+    "juist": true,
+    "waarom": "V_m schuift naar E_Na: depolarisatie."
+   },
+   {
+    "tekst": "De Na⁺/K⁺-pomp pompt Na⁺ binnen",
+    "juist": false,
+    "waarom": "De pomp pompt Na⁺ naar buiten en werkt traag."
+   },
+   {
+    "tekst": "K⁺ stroomt binnen",
+    "juist": false,
+    "waarom": "Bij de repolarisatie gaat K⁺ juist naar buiten."
+   }
+  ],
+  "valkuil": "De snelle stijging aan de pomp toeschrijven.",
+  "bron": "H6 › Actiepotentialen en signaaltransport door zenuwen; Z2 A21",
+  "oudExamen": "2023-2024 v7",
+  "teControleren": false,
+  "sectieId": "bf6-actiepotentialen-signaaltransport-door-zenuwen"
+ },
+ {
+  "id": "H6-graf-ap-hyperpolarisatie",
+  "hoofdstuk": "H6",
+  "sectie": "H6 › Actiepotentialen en signaaltransport door zenuwen",
+  "soort": "actiepotentiaal",
+  "beschrijving": "Zelfde grafiek: rust −70 mV, piek +35 mV, minimum −80 mV rond 2,5 ms, daarna herstel tot −70 mV.",
+  "vraag": "Hoe heet het deel waar V_m onder −70 mV zakt, en wat is het gevolg?",
+  "opties": [
+   {
+    "tekst": "Hyperpolarisatie: het signaal kan niet terugkeren",
+    "juist": true,
+    "waarom": "V_m ligt verder van de drempel achter de puls."
+   },
+   {
+    "tekst": "Depolarisatie: de cel wordt minder negatief",
+    "juist": false,
+    "waarom": "Onder de rustwaarde is negatiever: hyperpolarisatie."
+   },
+   {
+    "tekst": "Hyperpolarisatie: de binnenkant wordt positief",
+    "juist": false,
+    "waarom": "Positief is de piek, niet de hyperpolarisatie."
+   }
+  ],
+  "valkuil": "Hyperpolarisatie en depolarisatie verwarren (negatiever versus minder negatief).",
+  "bron": "H6 › Actiepotentialen en signaaltransport door zenuwen; Z2 A21",
+  "oudExamen": "2023-2024 v7",
+  "teControleren": false,
+  "sectieId": "bf6-actiepotentialen-signaaltransport-door-zenuwen"
+ },
+ {
+  "id": "H6-graf-ap-piek-ena",
+  "hoofdstuk": "H6",
+  "sectie": "H6 › Actiepotentialen en signaaltransport door zenuwen",
+  "soort": "actiepotentiaal",
+  "beschrijving": "Actiepotentiaal met horizontale stippellijnen bij E_K = −77 mV en E_Na = +55 mV; de piek bereikt +35 mV, de rust −70 mV.",
+  "vraag": "Waarom ligt de rustpotentiaal dicht bij E_K en de piek dicht bij E_Na?",
+  "opties": [
+   {
+    "tekst": "V_m is een gewogen gemiddelde: het ion met de hoogste conductantie domineert",
+    "juist": true,
+    "waarom": "In rust G_K groot, tijdens de piek G_Na groot."
+   },
+   {
+    "tekst": "De pomp duwt V_m telkens naar de Nernstpotentiaal",
+    "juist": false,
+    "waarom": "Het zijn de conductanties die het gewicht bepalen."
+   },
+   {
+    "tekst": "Het gewone gemiddelde van E_K en E_Na verschuift",
+    "juist": false,
+    "waarom": "E_K en E_Na veranderen niet; de conductanties wel."
+   }
+  ],
+  "valkuil": "Denken dat de Nernstpotentialen zelf veranderen tijdens de actiepotentiaal.",
+  "bron": "H6 › Elektrisch equivalent schema van het membraan; H6 › Actiepotentialen en signaaltransport door zenuwen",
+  "teControleren": false,
+  "sectieId": "bf6-actiepotentialen-signaaltransport-door-zenuwen"
+ }
+]

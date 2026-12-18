@@ -8,6 +8,7 @@ import { useSyncStatus } from "../sync/status";
 import { ALLE_VAKKEN, beperk, controleer, magBinnen, magVak, sleutel, toegestaan, useToegang, vakVanPad, type Wie } from "./toegang";
 
 const Beheer = lazy(() => import("./Beheer"));
+const Statistieken = lazy(() => import("./Statistieken"));
 
 /** Wat `beperk` al toepaste; verandert de toegang daarna, dan moet de pagina herladen. */
 let toegepast: string | null = null;
@@ -85,6 +86,9 @@ export default function Poort({ children }: { children: ReactNode }) {
 
   if (pathname === "/beheer" && t.beheerder) {
     return <Suspense fallback={<main className="flex min-h-screen items-center justify-center text-slate-500">Laden…</main>}><Beheer ik={wie.uid} /></Suspense>;
+  }
+  if (pathname === "/beheer/statistieken" && t.beheerder) {
+    return <Suspense fallback={<main className="flex min-h-screen items-center justify-center text-slate-500">Laden…</main>}><Statistieken /></Suspense>;
   }
   const vak = vakVanPad(pathname);
   if (vak && !magVak(t, vak)) {
