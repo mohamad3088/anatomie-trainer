@@ -123,6 +123,7 @@ export default function Beheer({ ik }: { ik: string }) {
         </div>
         <div className="flex gap-2">
           <button className="btn" onClick={() => void laad()}>Vernieuwen</button>
+          <Link to="/beheer/statistieken" className="btn"><Icoon naam="ChartSpline" size={16} />Statistieken</Link>
           <Link to="/" className="btn btn-primary">Naar de site</Link>
         </div>
       </div>
