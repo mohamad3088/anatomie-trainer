@@ -48,5 +48,7 @@ for f in sorted((root.parent / "3e bachelor" / "inleiding tot de anesthesiologie
     regels += ["", f"### Vragenmaker zorgtraject: {f.stem.replace('TE_CONTROLEREN_', '')}", "", *f.read_text(encoding="utf-8").splitlines()]
 thk = subprocess.run(["node", "scripts/thk/rapporten.mjs", "--te-controleren"], cwd=root, capture_output=True, encoding="utf-8", check=True)
 regels += ["", *thk.stdout.rstrip().splitlines()]
+biofys = subprocess.run(["node", "scripts/biofys/rapporten.mjs", "--te-controleren"], cwd=root, capture_output=True, encoding="utf-8", check=True)
+regels += ["", *biofys.stdout.rstrip().splitlines()]
 (root / "TE_CONTROLEREN.md").write_text("\n".join(regels), encoding="utf-8")
 print("TE_CONTROLEREN.md geschreven")

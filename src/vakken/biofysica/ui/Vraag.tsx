@@ -299,7 +299,7 @@ export function RangKaart({ v, feedback, onKlaar }: { v: RangVraag; feedback: bo
       {klaar && (
         <Kader goed={u.juist}>
           <p className={`font-semibold ${u.juist ? 'text-emerald-600' : 'text-rose-600'}`}>{u.juist ? 'Juiste volgorde' : 'Niet helemaal'}</p>
-          <p>Juist: {juist.volgorde.map((id, i) => `${i && juist.gelijkNa.has(id) ? ' = ' : i ? ' > ' : ''}${id}`).join('')}</p>
+          <p>Juist: {juist.volgorde.map((id, i) => `${i && juist.gelijkNa.has(id) ? ' = ' : i ? (v.aflopend ? ' > ' : ' < ') : ''}${item.get(id)!.label}`).join('')}</p>
           <p>{v.uitleg}</p>
           <Nalezen v={v} />
           <button className="btn btn-primary" onClick={() => onKlaar(af())}>Volgende</button>
