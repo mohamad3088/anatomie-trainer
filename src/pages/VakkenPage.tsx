@@ -26,8 +26,7 @@ import { db } from "../lib/db";
 import { useEpiInstellingen } from "../vakken/epidemiologie/opslag";
 import { useSpijsInstellingen } from "../vakken/spijs/opslag";
 import { useThkInstellingen } from "../vakken/ontleedkunde-thk/opslag";
-import { useLeesStatus as useThkBioLees, useThkBioInstellingen } from "../vakken/biologie-thk/opslag";
-import { LEERSTOF as THKBIO_LEERSTOF } from "../vakken/biologie-thk/inhoud";
+import { useThkBioInstellingen } from "../vakken/biologie-thk/opslag";
 import { binnenSelectie as ademSelectie, planAdem, useAdemInstellingen } from "../vakken/adem/opslag";
 import { ONCO_SPECS } from "../vakken/oncologie/kaarten";
 import { binnenSelectie as oncoSelectie, planOnco, useOncoInstellingen, leesOudVak } from "../vakken/oncologie/opslag";
@@ -195,18 +194,22 @@ function useSpijs(): Stand {
   }, [klaar, instKlaar, kaarten, inst, data]);
 }
 
-/** Biologie THK: zolang de vragenbank er niet is, telt de voortgang in gelezen secties (begrepen = gestart). */
+/** Biologie THK: sessie per concept (bt:concept:*); plan en concepten worden lui geladen. */
 function useThkBio(): Stand {
   const [inst, , instKlaar] = useThkBioInstellingen();
-  const [gelezen, , leesKlaar] = useThkBioLees();
+  const [data, setData] = useState<{ vandaag: number; ids: string[]; gestart: string[] } | null>(null);
+  useEffect(() => {
+    if (!instKlaar) return;
+    void import("../vakken/biologie-thk/laad").then((l) => l.laadPlan(inst)).then((r) =>
+      setData({ vandaag: r.plan.volgorde.length, ids: r.concepten.map((c) => `bt:concept:${c.id}`), gestart: r.kaarten.map((k) => k.id) }));
+  }, [instKlaar, inst]);
   return useMemo(() => {
-    if (!instKlaar || !leesKlaar) return null;
-    const ids = THKBIO_LEERSTOF.flatMap((h) => h.secties.map((s) => s.id));
-    const begrepen = ids.filter((id) => gelezen[id]?.begrepen);
-    const uit = stand(Math.min(5, ids.length - begrepen.length), ids, begrepen, inst.examendatum, inst.startdatum)!;
+    if (!instKlaar || data === null) return null;
+    const uit = stand(data.vandaag, data.ids, data.gestart, inst.examendatum, inst.startdatum)!;
     return inst.examendatum ? uit : { ...uit, dagen: null };
-  }, [instKlaar, leesKlaar, inst, gelezen]);
+  }, [instKlaar, inst, data]);
 }
+
 
 /** Ontleedkunde THK: FSRS per kaart; de kaarten (databank + generator) worden lui geladen. */
 function useThk(): Stand {

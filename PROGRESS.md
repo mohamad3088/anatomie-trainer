@@ -256,7 +256,16 @@ Nieuw vak voor 1e bachelor tandheelkunde, in worktree `anatomie-trainer-thkbio` 
 
 **Fase 3 (18/12)**: grafiektrainer (`gen/grafiek.ts`, 17 generatoren), rekentrainer (`gen/reken.ts`, 7), herkennen (`gen/herken.ts`: embryostadium, potentie, 7 structuurformules), experimenten (`gen/experiment.ts`: 3 transplantatieproeven, 8 experimenten in twee richtingen), volgorde (`gen/volgorde.ts`, 10 sleeplijsten), eigen SVG's (`ui/Visueel.tsx`) ook bij oude vragen 2, 13, 47, 65, 74 en 80, O₂-verkenner met schuifjes na O₂-vragen. Alles in Oefenen (nieuwe soorten). `gen/gen.test.ts`: 300 seeds per generator + herberekening. Gecontroleerd in de browser: structuurformules, embryo's, hart, grafieken (computer), sleeplijst slepen en controleren, verkenner (gsm). Niet bekeken: donkere modus van de nieuwe figuren.
 
-**Open (volgende rondes)**: eigen tekening voor de overige figuren van oude vragen (bv. 16, 18, 49/50, 71, 73), proefexamen, sessie per concept, rapport, video's (fase 4), `/analyse`, controlevragen per sectie in Lezen, de 14 items met `teControleren` nakijken.
+**Fase 4 (18/12)**: proefexamen (`examen.ts`, puur en getest: 20 MC/45 min, 6 feit / 7 gevolg (≥ 2 NIET) / 4 beeld / 1 foute stelling / 1 experiment / 1 vrij, per hoofdstuk volgens §7 van de examenanalyse, alle 7 A-concepten, alleen 4 opties met 1 juiste, presets 20/10/40, fout −1/3 instelbaar, blanco 0 of −1/4, melding "verdeling en vorm zijn een schatting"), sessie per concept (`meta.ts`, `plan.ts`, `laad.ts`: `bt:concept:<sectie-id>`, tot 3 vragen van verschillende soort per concept; vervangt de leessessie; nieuw per dag en max per sessie instelbaar op Start), rapport (`rapport.ts`: heatmap hoofdstuk × soort, vergeetlijst, verwarringsparen, voorspelde score, proefexamens; anatomierapport sluit Biologie-examens nu uit), video's (159 koppelingen → 131 secties via `scripts/thkbio/videos.mjs`, in Lezen onderaan en op `/thk-bio/videos`).
+
+**Kleine beslissingen (fase 4)**
+- Een concept = een sectie van de samenvatting (de bank heeft 312 losse concepttags, vaak met 1 vraag; per sectie zijn er genoeg vragen om te wisselen). De A-concepten van het proefexamen gebruiken wel de tags (+ vaste tags voor generatoren in `meta.ts`).
+- Vrije vraag = rekenen, experiment of een oude volgordevraag met opties; sleeplijsten niet in het proefexamen (geen giscorrectie mogelijk).
+- `gegeven` bevat nu de optieteksten (`lab:<gekozen>@<juist>`, max 80 tekens) in plaats van letters; oude letterlogs telt het rapport niet als verwarring.
+- Voorspelde score: per hoofdstuk de laatste 30 antwoorden, gewogen met de examenverdeling, alles ingevuld; vanaf 30 antwoorden.
+- `paginas/Binnenkort.tsx` weg (niet meer gebruikt).
+
+**Open**: eigen tekening voor oude vragen 16, 18, 49/50, 71, 73 (16 zou met de osmolariteitscurve het antwoord verklappen; 18 is onvolledig overgeleverd), `/analyse`, controlevragen per sectie in Lezen, de 14 items met `teControleren` nakijken.
 ## Morfologie der tanden (1e bachelor tandheelkunde, vanaf 17 december 2026)
 Opdracht: `../tandheelkunde/Morfologie der tanden/PROMPT_SITE_MORFOLOGIE.md`. Formaat van de inhoud: `src/vakken/morfologie/FORMAAT.md`.
 

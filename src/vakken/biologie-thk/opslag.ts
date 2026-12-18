@@ -7,12 +7,17 @@ export type ThkBioInstellingen = {
   examendatum: string
   startdatum: string
   lettergrootte: number
+  /** sessie per concept: nieuwe concepten per dag en maximum vragen per sessie */
+  nieuwPerDag: number
+  maxPerSessie: number
 }
 
 export const THKBIO_STANDAARD: ThkBioInstellingen = {
   examendatum: '',
   startdatum: new Date().toISOString().slice(0, 10),
   lettergrootte: 16,
+  nieuwPerDag: 8,
+  maxPerSessie: 40,
 }
 
 export type LeesStatus = Record<string, { gelezen?: number; begrepen?: number }>

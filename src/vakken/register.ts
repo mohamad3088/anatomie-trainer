@@ -308,7 +308,7 @@ export const VAKKEN: VakInfo[] = [
     uitleg: "Van molecule tot organisme: fysiologie, stamcellen en afweer",
     paginas: [
       start("/thk-bio"),
-      lezen("/thk-bio"), groteLijn("/thk-bio"),
+      lezen("/thk-bio"), videos("/thk-bio"), groteLijn("/thk-bio"),
       { to: "/thk-bio/vergelijken", label: "Vergelijken", icon: "Scale", groep: "leren" },
       { to: "/thk-bio/wat-als", label: "Wat als?", icon: "Network", groep: "leren" },
       oefenen("/thk-bio/oefenen"),
