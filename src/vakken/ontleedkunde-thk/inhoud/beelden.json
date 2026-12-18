@@ -1,0 +1,3408 @@
+{
+ "beelden": [
+  {
+   "id": "Schedel_deel_1_wz-s013",
+   "deck": "Schedel deel 1 (werkzitting)",
+   "regio": "hoofdhals",
+   "hoofdstuk": "H1",
+   "dia": 13,
+   "bestand": "Schedel_deel_1_wz_s013.jpg",
+   "ratio": 1.3333,
+   "maskers": [
+    {
+     "x": 0.0208,
+     "y": 0.185,
+     "w": 0.9792,
+     "h": 0.0942
+    }
+   ],
+   "items": [
+    {
+     "nr": 1,
+     "x": 0.3296,
+     "y": 0.6072,
+     "naam": "os frontale",
+     "buitenExamen": false
+    },
+    {
+     "nr": 2,
+     "x": 0.5658,
+     "y": 0.5127,
+     "naam": "ossa parietalia",
+     "buitenExamen": false
+    },
+    {
+     "nr": 4,
+     "x": 0.7942,
+     "y": 0.6072,
+     "naam": "os occipitale",
+     "buitenExamen": false
+    }
+   ],
+   "bron": "Schedel_deel_1_wz.ppsx dia 13"
+  },
+  {
+   "id": "Schedel_deel_1_wz-s016",
+   "deck": "Schedel deel 1 (werkzitting)",
+   "regio": "hoofdhals",
+   "hoofdstuk": "H1",
+   "dia": 16,
+   "bestand": "Schedel_deel_1_wz_s016.jpg",
+   "ratio": 1.3333,
+   "maskers": [
+    {
+     "x": 0.0275,
+     "y": 0.0275,
+     "w": 0.9802,
+     "h": 0.175
+    }
+   ],
+   "items": [
+    {
+     "nr": 1,
+     "x": 0.4299,
+     "y": 0.4849,
+     "naam": "sutura coronalis",
+     "buitenExamen": false
+    },
+    {
+     "nr": 3,
+     "x": 0.5795,
+     "y": 0.4009,
+     "naam": "ossa parietalia",
+     "buitenExamen": false
+    },
+    {
+     "nr": 5,
+     "x": 0.7281,
+     "y": 0.6383,
+     "naam": "sutura lambdoidea",
+     "buitenExamen": false
+    },
+    {
+     "nr": 6,
+     "x": 0.8157,
+     "y": 0.6109,
+     "naam": "squama occipitalis",
+     "buitenExamen": false
+    }
+   ],
+   "bron": "Schedel_deel_1_wz.ppsx dia 16"
+  },
+  {
+   "id": "Schedel_deel_1_wz-s019",
+   "deck": "Schedel deel 1 (werkzitting)",
+   "regio": "hoofdhals",
+   "hoofdstuk": "H1",
+   "dia": 19,
+   "bestand": "Schedel_deel_1_wz_s019.jpg",
+   "ratio": 1.3333,
+   "maskers": [
+    {
+     "x": 0.0275,
+     "y": 0.0275,
+     "w": 0.7304,
+     "h": 0.8258
+    }
+   ],
+   "items": [
+    {
+     "nr": 1,
+     "x": 0.587,
+     "y": 0.2959,
+     "naam": "sutura coronalis",
+     "buitenExamen": false
+    },
+    {
+     "nr": 3,
+     "x": 0.8141,
+     "y": 0.2098,
+     "naam": "sutura lambdoidea",
+     "buitenExamen": false
+    },
+    {
+     "nr": 4,
+     "x": 0.6058,
+     "y": 0.3723,
+     "naam": "Sutura squamosa",
+     "buitenExamen": false
+    },
+    {
+     "nr": 5,
+     "x": 0.788,
+     "y": 0.6987,
+     "naam": "sutura internasalis",
+     "buitenExamen": false
+    },
+    {
+     "nr": 6,
+     "x": 0.7828,
+     "y": 0.8321,
+     "naam": "sutura intermaxillaris",
+     "buitenExamen": false
+    }
+   ],
+   "bron": "Schedel_deel_1_wz.ppsx dia 19"
+  },
+  {
+   "id": "Schedel_deel_1_wz-s026",
+   "deck": "Schedel deel 1 (werkzitting)",
+   "regio": "hoofdhals",
+   "hoofdstuk": "H1",
+   "dia": 26,
+   "bestand": "Schedel_deel_1_wz_s026.jpg",
+   "ratio": 1.3333,
+   "maskers": [
+    {
+     "x": 0.0196,
+     "y": 0.0275,
+     "w": 0.9924,
+     "h": 0.2154
+    }
+   ],
+   "items": [
+    {
+     "nr": 1,
+     "x": 0.2409,
+     "y": 0.4009,
+     "naam": "sutura coronalis",
+     "buitenExamen": false
+    },
+    {
+     "nr": 4,
+     "x": 0.6628,
+     "y": 0.5729,
+     "naam": "sutura nasomaxillaris",
+     "buitenExamen": false
+    },
+    {
+     "nr": 5,
+     "x": 0.6677,
+     "y": 0.7092,
+     "naam": "sutura internasalis",
+     "buitenExamen": false
+    }
+   ],
+   "bron": "Schedel_deel_1_wz.ppsx dia 26"
+  },
+  {
+   "id": "Schedel_deel_1_wz-s028",
+   "deck": "Schedel deel 1 (werkzitting)",
+   "regio": "hoofdhals",
+   "hoofdstuk": "H1",
+   "dia": 28,
+   "bestand": "Schedel_deel_1_wz_s028.jpg",
+   "ratio": 1.3333,
+   "maskers": [
+    {
+     "x": 0.0196,
+     "y": 0.2165,
+     "w": 0.934,
+     "h": 0.6449
+    }
+   ],
+   "items": [
+    {
+     "nr": 1,
+     "x": 0.5997,
+     "y": 0.3501,
+     "naam": "os frontale",
+     "buitenExamen": false
+    },
+    {
+     "nr": 2,
+     "x": 0.8111,
+     "y": 0.3834,
+     "naam": "os parietale",
+     "buitenExamen": false
+    },
+    {
+     "nr": 3,
+     "x": 0.9319,
+     "y": 0.6932,
+     "naam": "os occipitale",
+     "buitenExamen": false
+    },
+    {
+     "nr": 4,
+     "x": 0.7319,
+     "y": 0.5598,
+     "naam": "os temporale",
+     "buitenExamen": false
+    },
+    {
+     "nr": 5,
+     "x": 0.6184,
+     "y": 0.5446,
+     "naam": "os sphenoidale",
+     "buitenExamen": false
+    },
+    {
+     "nr": 6,
+     "x": 0.5267,
+     "y": 0.7515,
+     "naam": "maxilla",
+     "buitenExamen": false
+    },
+    {
+     "nr": 7,
+     "x": 0.5924,
+     "y": 0.6862,
+     "naam": "os zygomaticum",
+     "buitenExamen": false
+    },
+    {
+     "nr": 8,
+     "x": 0.6226,
+     "y": 0.8946,
+     "naam": "mandibula",
+     "buitenExamen": false
+    }
+   ],
+   "bron": "Schedel_deel_1_wz.ppsx dia 28"
+  },
+  {
+   "id": "Schedel_deel_1_wz-s029",
+   "deck": "Schedel deel 1 (werkzitting)",
+   "regio": "hoofdhals",
+   "hoofdstuk": "H1",
+   "dia": 29,
+   "bestand": "Schedel_deel_1_wz_s029.jpg",
+   "ratio": 1.3333,
+   "maskers": [
+    {
+     "x": 0.0275,
+     "y": 0.017,
+     "w": 0.9257,
+     "h": 0.2154
+    }
+   ],
+   "items": [
+    {
+     "nr": 1,
+     "x": 0.6504,
+     "y": 0.2805,
+     "naam": "sutura coronalis",
+     "buitenExamen": false
+    },
+    {
+     "nr": 3,
+     "x": 0.7786,
+     "y": 0.4744,
+     "naam": "sutura frontozygomatica",
+     "buitenExamen": false
+    },
+    {
+     "nr": 4,
+     "x": 0.7749,
+     "y": 0.711,
+     "naam": "sutura zygomaticomaxillaris",
+     "buitenExamen": false
+    }
+   ],
+   "bron": "Schedel_deel_1_wz.ppsx dia 29"
+  },
+  {
+   "id": "Schedel_deel_1_wz-s030",
+   "deck": "Schedel deel 1 (werkzitting)",
+   "regio": "hoofdhals",
+   "hoofdstuk": "H1",
+   "dia": 30,
+   "bestand": "Schedel_deel_1_wz_s030.jpg",
+   "ratio": 1.3333,
+   "maskers": [
+    {
+     "x": 0.0118,
+     "y": 0.0485,
+     "w": 0.9878,
+     "h": 0.175
+    }
+   ],
+   "items": [
+    {
+     "nr": 1,
+     "x": 0.7606,
+     "y": 0.5156,
+     "naam": "sutura nasomaxillaris",
+     "buitenExamen": false
+    },
+    {
+     "nr": 2,
+     "x": 0.7055,
+     "y": 0.3484,
+     "naam": "sutura sphenosquamosa",
+     "buitenExamen": false
+    },
+    {
+     "nr": 3,
+     "x": 0.6425,
+     "y": 0.2854,
+     "naam": "sutura squamosa",
+     "buitenExamen": false
+    },
+    {
+     "nr": 4,
+     "x": 0.2866,
+     "y": 0.8419,
+     "naam": "sutura petrosquamosa",
+     "buitenExamen": false
+    }
+   ],
+   "bron": "Schedel_deel_1_wz.ppsx dia 30"
+  },
+  {
+   "id": "Schedel_deel_1_wz-s034",
+   "deck": "Schedel deel 1 (werkzitting)",
+   "regio": "hoofdhals",
+   "hoofdstuk": "H1",
+   "dia": 34,
+   "bestand": "Schedel_deel_1_wz_s034.jpg",
+   "ratio": 1.3333,
+   "maskers": [
+    {
+     "x": 0.0433,
+     "y": 0.059,
+     "w": 0.9371,
+     "h": 0.1346
+    }
+   ],
+   "items": [
+    {
+     "nr": 1,
+     "x": 0.3306,
+     "y": 0.4597,
+     "naam": "margo supraorbitalis",
+     "buitenExamen": false
+    },
+    {
+     "nr": 2,
+     "x": 0.3796,
+     "y": 0.5986,
+     "naam": "margo infraorbitalis",
+     "buitenExamen": false
+    }
+   ],
+   "bron": "Schedel_deel_1_wz.ppsx dia 34"
+  },
+  {
+   "id": "Schedel_deel_1_wz-s035",
+   "deck": "Schedel deel 1 (werkzitting)",
+   "regio": "hoofdhals",
+   "hoofdstuk": "H1",
+   "dia": 35,
+   "bestand": "Schedel_deel_1_wz_s035.jpg",
+   "ratio": 1.3333,
+   "maskers": [
+    {
+     "x": 0.0669,
+     "y": 0.038,
+     "w": 0.8899,
+     "h": 0.2962
+    }
+   ],
+   "items": [
+    {
+     "nr": 1,
+     "x": 0.7362,
+     "y": 0.4077,
+     "naam": "pars orbitalis ossis frontalis",
+     "buitenExamen": false
+    },
+    {
+     "nr": 2,
+     "x": 0.7155,
+     "y": 0.5442,
+     "naam": "ala minor ossis sphenoidalis",
+     "buitenExamen": false
+    },
+    {
+     "nr": 3,
+     "x": 0.7785,
+     "y": 0.6282,
+     "naam": "ala major ossis sphenoidalis",
+     "buitenExamen": false
+    },
+    {
+     "nr": 4,
+     "x": 0.8651,
+     "y": 0.6912,
+     "naam": "os zygomaticum",
+     "buitenExamen": false
+    }
+   ],
+   "bron": "Schedel_deel_1_wz.ppsx dia 35"
+  },
+  {
+   "id": "Schedel_deel_1_wz-s036",
+   "deck": "Schedel deel 1 (werkzitting)",
+   "regio": "hoofdhals",
+   "hoofdstuk": "H1",
+   "dia": 36,
+   "bestand": "Schedel_deel_1_wz_s036.jpg",
+   "ratio": 1.3333,
+   "maskers": [
+    {
+     "x": 0.0433,
+     "y": 0.038,
+     "w": 0.9292,
+     "h": 0.2962
+    }
+   ],
+   "items": [
+    {
+     "nr": 1,
+     "x": 0.6131,
+     "y": 0.7857,
+     "naam": "facies orbitalis van het corpus maxillae",
+     "buitenExamen": false
+    },
+    {
+     "nr": 2,
+     "x": 0.7863,
+     "y": 0.7962,
+     "naam": "os zygomaticum",
+     "buitenExamen": false
+    },
+    {
+     "nr": 3,
+     "x": 0.5895,
+     "y": 0.6387,
+     "naam": "lamina orbitalis ossis ethmoidalis",
+     "buitenExamen": false
+    },
+    {
+     "nr": 4,
+     "x": 0.5343,
+     "y": 0.7122,
+     "naam": "os lacrimale",
+     "buitenExamen": false
+    },
+    {
+     "nr": 5,
+     "x": 0.6525,
+     "y": 0.6072,
+     "naam": "os sphenoidale",
+     "buitenExamen": false
+    }
+   ],
+   "bron": "Schedel_deel_1_wz.ppsx dia 36"
+  },
+  {
+   "id": "Schedel_deel_1_wz-s037",
+   "deck": "Schedel deel 1 (werkzitting)",
+   "regio": "hoofdhals",
+   "hoofdstuk": "H1",
+   "dia": 37,
+   "bestand": "Schedel_deel_1_wz_s037.jpg",
+   "ratio": 1.3333,
+   "maskers": [
+    {
+     "x": 0.049,
+     "y": 0.0181,
+     "w": 0.9,
+     "h": 0.2947
+    }
+   ],
+   "items": [
+    {
+     "nr": 1,
+     "x": 0.5038,
+     "y": 0.4876,
+     "naam": "canalis opticus",
+     "buitenExamen": false
+    },
+    {
+     "nr": 3,
+     "x": 0.633,
+     "y": 0.7279,
+     "naam": "fissura orbitalis inferior",
+     "buitenExamen": false
+    }
+   ],
+   "bron": "Schedel_deel_1_wz.ppsx dia 37"
+  },
+  {
+   "id": "Schedel_deel_1_wz-s048",
+   "deck": "Schedel deel 1 (werkzitting)",
+   "regio": "hoofdhals",
+   "hoofdstuk": "H1",
+   "dia": 48,
+   "bestand": "Schedel_deel_1_wz_s048.jpg",
+   "ratio": 1.3333,
+   "maskers": [
+    {
+     "x": 0.0275,
+     "y": 0.0275,
+     "w": 0.9725,
+     "h": 0.2502
+    }
+   ],
+   "items": [
+    {
+     "nr": 1,
+     "x": 0.5054,
+     "y": 0.5279,
+     "naam": "ossa nasalia",
+     "buitenExamen": false
+    },
+    {
+     "nr": 3,
+     "x": 0.5304,
+     "y": 0.6362,
+     "naam": "(concha nasalis media",
+     "buitenExamen": false
+    }
+   ],
+   "bron": "Schedel_deel_1_wz.ppsx dia 48"
+  },
+  {
+   "id": "Schedel_deel_1_wz-s049",
+   "deck": "Schedel deel 1 (werkzitting)",
+   "regio": "hoofdhals",
+   "hoofdstuk": "H1",
+   "dia": 49,
+   "bestand": "Schedel_deel_1_wz_s049.jpg",
+   "ratio": 1.3333,
+   "maskers": [
+    {
+     "x": 0.0196,
+     "y": 0.0,
+     "w": 0.9804,
+     "h": 0.353
+    }
+   ],
+   "items": [
+    {
+     "nr": 1,
+     "x": 0.4059,
+     "y": 0.3112,
+     "naam": "incisura supraorbitalis",
+     "buitenExamen": false
+    },
+    {
+     "nr": 2,
+     "x": 0.3778,
+     "y": 0.6029,
+     "naam": "foramen infraorbitale",
+     "buitenExamen": false
+    },
+    {
+     "nr": 3,
+     "x": 0.3788,
+     "y": 0.9376,
+     "naam": "foramen mentale",
+     "buitenExamen": false
+    }
+   ],
+   "bron": "Schedel_deel_1_wz.ppsx dia 49"
+  },
+  {
+   "id": "Schedel_deel_1_wz-s050",
+   "deck": "Schedel deel 1 (werkzitting)",
+   "regio": "hoofdhals",
+   "hoofdstuk": "H1",
+   "dia": 50,
+   "bestand": "Schedel_deel_1_wz_s050.jpg",
+   "ratio": 1.3333,
+   "maskers": [
+    {
+     "x": 0.0433,
+     "y": 0.185,
+     "w": 0.7757,
+     "h": 0.2154
+    }
+   ],
+   "items": [
+    {
+     "nr": 1,
+     "x": 0.3703,
+     "y": 0.8839,
+     "naam": "vomer",
+     "buitenExamen": false
+    }
+   ],
+   "bron": "Schedel_deel_1_wz.ppsx dia 50"
+  },
+  {
+   "id": "Schedel_deel_1_wz-s051",
+   "deck": "Schedel deel 1 (werkzitting)",
+   "regio": "hoofdhals",
+   "hoofdstuk": "H1",
+   "dia": 51,
+   "bestand": "Schedel_deel_1_wz_s051.jpg",
+   "ratio": 1.3333,
+   "maskers": [
+    {
+     "x": 0.0196,
+     "y": 0.038,
+     "w": 0.9029,
+     "h": 0.2558
+    }
+   ],
+   "items": [
+    {
+     "nr": 1,
+     "x": 0.8315,
+     "y": 0.6424,
+     "naam": "apertura piriformis",
+     "buitenExamen": false
+    },
+    {
+     "nr": 3,
+     "x": 0.3045,
+     "y": 0.5374,
+     "naam": "corpus ossis sphenoidalis",
+     "buitenExamen": false
+    }
+   ],
+   "bron": "Schedel_deel_1_wz.ppsx dia 51"
+  },
+  {
+   "id": "Schedel_deel_1_wz-s061",
+   "deck": "Schedel deel 1 (werkzitting)",
+   "regio": "hoofdhals",
+   "hoofdstuk": "H1",
+   "dia": 61,
+   "bestand": "Schedel_deel_1_wz_s061.jpg",
+   "ratio": 1.3333,
+   "maskers": [
+    {
+     "x": 0.0196,
+     "y": 0.2165,
+     "w": 0.934,
+     "h": 0.6449
+    }
+   ],
+   "items": [
+    {
+     "nr": 1,
+     "x": 0.5997,
+     "y": 0.3501,
+     "naam": "os frontale",
+     "buitenExamen": false
+    },
+    {
+     "nr": 2,
+     "x": 0.8111,
+     "y": 0.3834,
+     "naam": "os parietale",
+     "buitenExamen": false
+    },
+    {
+     "nr": 3,
+     "x": 0.9319,
+     "y": 0.6932,
+     "naam": "os occipitale",
+     "buitenExamen": false
+    },
+    {
+     "nr": 4,
+     "x": 0.7319,
+     "y": 0.5598,
+     "naam": "os temporale",
+     "buitenExamen": false
+    },
+    {
+     "nr": 5,
+     "x": 0.6184,
+     "y": 0.5446,
+     "naam": "os sphenoidale",
+     "buitenExamen": false
+    },
+    {
+     "nr": 6,
+     "x": 0.5267,
+     "y": 0.7515,
+     "naam": "maxilla",
+     "buitenExamen": false
+    },
+    {
+     "nr": 7,
+     "x": 0.5924,
+     "y": 0.6862,
+     "naam": "os zygomaticum",
+     "buitenExamen": false
+    },
+    {
+     "nr": 8,
+     "x": 0.6226,
+     "y": 0.8946,
+     "naam": "mandibula",
+     "buitenExamen": false
+    }
+   ],
+   "bron": "Schedel_deel_1_wz.ppsx dia 61"
+  },
+  {
+   "id": "Schedel_deel_1_wz-s062",
+   "deck": "Schedel deel 1 (werkzitting)",
+   "regio": "hoofdhals",
+   "hoofdstuk": "H1",
+   "dia": 62,
+   "bestand": "Schedel_deel_1_wz_s062.jpg",
+   "ratio": 1.3333,
+   "maskers": [
+    {
+     "x": 0.0,
+     "y": 0.1167,
+     "w": 0.9802,
+     "h": 0.1958
+    }
+   ],
+   "items": [
+    {
+     "nr": 1,
+     "x": 0.658,
+     "y": 0.3543,
+     "naam": "linea temporalis superior",
+     "buitenExamen": false
+    },
+    {
+     "nr": 2,
+     "x": 0.5038,
+     "y": 0.6515,
+     "naam": "arcus zygomaticus",
+     "buitenExamen": false
+    },
+    {
+     "nr": 3,
+     "x": 0.6163,
+     "y": 0.4001,
+     "naam": "linea temporalis inferior",
+     "buitenExamen": false
+    }
+   ],
+   "bron": "Schedel_deel_1_wz.ppsx dia 62"
+  },
+  {
+   "id": "Schedel_deel_1_wz-s063",
+   "deck": "Schedel deel 1 (werkzitting)",
+   "regio": "hoofdhals",
+   "hoofdstuk": "H1",
+   "dia": 63,
+   "bestand": "Schedel_deel_1_wz_s063.jpg",
+   "ratio": 1.3333,
+   "maskers": [
+    {
+     "x": -0.0052,
+     "y": 0.0486,
+     "w": 1.0,
+     "h": 0.3169
+    }
+   ],
+   "items": [
+    {
+     "nr": 1,
+     "x": 0.1819,
+     "y": 0.7987,
+     "naam": "processus coronoideus",
+     "buitenExamen": false
+    },
+    {
+     "nr": 2,
+     "x": 0.2247,
+     "y": 0.7487,
+     "naam": "arcus zygomaticus",
+     "buitenExamen": false
+    },
+    {
+     "nr": 3,
+     "x": 0.2215,
+     "y": 0.8904,
+     "naam": "ramus mandibulae",
+     "buitenExamen": false
+    },
+    {
+     "nr": 5,
+     "x": 0.7361,
+     "y": 0.7557,
+     "naam": "corpus maxillae",
+     "buitenExamen": false
+    },
+    {
+     "nr": 6,
+     "x": 0.8049,
+     "y": 0.7182,
+     "naam": "processus pterygoideus",
+     "buitenExamen": false
+    },
+    {
+     "nr": 7,
+     "x": 0.7997,
+     "y": 0.7973,
+     "naam": "processus pyramidalis",
+     "buitenExamen": false
+    }
+   ],
+   "bron": "Schedel_deel_1_wz.ppsx dia 63"
+  },
+  {
+   "id": "Schedel_deel_1_wz-s064",
+   "deck": "Schedel deel 1 (werkzitting)",
+   "regio": "hoofdhals",
+   "hoofdstuk": "H1",
+   "dia": 64,
+   "bestand": "Schedel_deel_1_wz_s064.jpg",
+   "ratio": 1.3333,
+   "maskers": [
+    {
+     "x": 0.0469,
+     "y": 0.0403,
+     "w": 0.9,
+     "h": 0.66
+    }
+   ],
+   "items": [
+    {
+     "nr": 1,
+     "x": 0.4913,
+     "y": 0.6154,
+     "naam": "fossa pterygopalatina",
+     "buitenExamen": false
+    }
+   ],
+   "bron": "Schedel_deel_1_wz.ppsx dia 64"
+  },
+  {
+   "id": "Schedel_deel_1_wz-s070",
+   "deck": "Schedel deel 1 (werkzitting)",
+   "regio": "hoofdhals",
+   "hoofdstuk": "H1",
+   "dia": 70,
+   "bestand": "Schedel_deel_1_wz_s070.jpg",
+   "ratio": 1.3333,
+   "maskers": [
+    {
+     "x": 0.0198,
+     "y": 0.0736,
+     "w": 0.9606,
+     "h": 0.3252
+    }
+   ],
+   "items": [
+    {
+     "nr": 2,
+     "x": 0.4205,
+     "y": 0.5876,
+     "naam": "lamina cribrosa",
+     "buitenExamen": false
+    },
+    {
+     "nr": 3,
+     "x": 0.5569,
+     "y": 0.6626,
+     "naam": "ala minor",
+     "buitenExamen": false
+    },
+    {
+     "nr": 4,
+     "x": 0.4413,
+     "y": 0.4668,
+     "naam": "crista frontalis",
+     "buitenExamen": false
+    },
+    {
+     "nr": 5,
+     "x": 0.4361,
+     "y": 0.5279,
+     "naam": "crista galli",
+     "buitenExamen": false
+    }
+   ],
+   "bron": "Schedel_deel_1_wz.ppsx dia 70"
+  },
+  {
+   "id": "Schedel_deel_1_wz-s071",
+   "deck": "Schedel deel 1 (werkzitting)",
+   "regio": "hoofdhals",
+   "hoofdstuk": "H1",
+   "dia": 71,
+   "bestand": "Schedel_deel_1_wz_s071.jpg",
+   "ratio": 1.3333,
+   "maskers": [
+    {
+     "x": 0.0118,
+     "y": 0.08,
+     "w": 0.9804,
+     "h": 0.3998
+    }
+   ],
+   "items": [
+    {
+     "nr": 1,
+     "x": 0.634,
+     "y": 0.7765,
+     "naam": "facies cerebralis",
+     "buitenExamen": false
+    },
+    {
+     "nr": 2,
+     "x": 0.7694,
+     "y": 0.6807,
+     "naam": "ossa parietalia",
+     "buitenExamen": false
+    },
+    {
+     "nr": 4,
+     "x": 0.5038,
+     "y": 0.7557,
+     "naam": "(fossa hypophysialis",
+     "buitenExamen": false
+    },
+    {
+     "nr": 5,
+     "x": 0.5038,
+     "y": 0.8029,
+     "naam": "dorsum sellae",
+     "buitenExamen": false
+    },
+    {
+     "nr": 6,
+     "x": 0.4892,
+     "y": 0.7112,
+     "naam": "tuberculum sellae",
+     "buitenExamen": false
+    },
+    {
+     "nr": 8,
+     "x": 0.5497,
+     "y": 0.6709,
+     "naam": "canalis opticus",
+     "buitenExamen": false
+    }
+   ],
+   "bron": "Schedel_deel_1_wz.ppsx dia 71"
+  },
+  {
+   "id": "Schedel_deel_1_wz-s072",
+   "deck": "Schedel deel 1 (werkzitting)",
+   "regio": "hoofdhals",
+   "hoofdstuk": "H1",
+   "dia": 72,
+   "bestand": "Schedel_deel_1_wz_s072.jpg",
+   "ratio": 1.3333,
+   "maskers": [
+    {
+     "x": 0.0469,
+     "y": 0.0708,
+     "w": 0.9531,
+     "h": 0.278
+    }
+   ],
+   "items": [
+    {
+     "nr": 1,
+     "x": 0.4257,
+     "y": 0.6098,
+     "naam": "sulcus caroticus",
+     "buitenExamen": false
+    }
+   ],
+   "bron": "Schedel_deel_1_wz.ppsx dia 72"
+  },
+  {
+   "id": "Schedel_deel_1_wz-s073",
+   "deck": "Schedel deel 1 (werkzitting)",
+   "regio": "hoofdhals",
+   "hoofdstuk": "H1",
+   "dia": 73,
+   "bestand": "Schedel_deel_1_wz_s073.jpg",
+   "ratio": 1.3333,
+   "maskers": [
+    {
+     "x": 0.0156,
+     "y": 0.025,
+     "w": 0.9844,
+     "h": 0.3905
+    }
+   ],
+   "items": [
+    {
+     "nr": 1,
+     "x": 0.2142,
+     "y": 0.7112,
+     "naam": "ala minor",
+     "buitenExamen": false
+    },
+    {
+     "nr": 2,
+     "x": 0.1767,
+     "y": 0.7668,
+     "naam": "ala major",
+     "buitenExamen": false
+    },
+    {
+     "nr": 3,
+     "x": 0.1944,
+     "y": 0.7265,
+     "naam": "fissura orbitalis superior",
+     "buitenExamen": false
+    }
+   ],
+   "bron": "Schedel_deel_1_wz.ppsx dia 73"
+  },
+  {
+   "id": "Schedel_deel_1_wz-s079",
+   "deck": "Schedel deel 1 (werkzitting)",
+   "regio": "hoofdhals",
+   "hoofdstuk": "H1",
+   "dia": 79,
+   "bestand": "Schedel_deel_1_wz_s079.jpg",
+   "ratio": 1.3333,
+   "maskers": [
+    {
+     "x": 0.0,
+     "y": 0.0153,
+     "w": 1.0,
+     "h": 0.2044
+    }
+   ],
+   "items": [
+    {
+     "nr": 1,
+     "x": 0.4819,
+     "y": 0.5071,
+     "naam": "dorsum sellae",
+     "buitenExamen": false
+    },
+    {
+     "nr": 2,
+     "x": 0.4969,
+     "y": 0.6172,
+     "naam": "clivus",
+     "buitenExamen": false
+    }
+   ],
+   "bron": "Schedel_deel_1_wz.ppsx dia 79"
+  },
+  {
+   "id": "Schedel_deel_2_wz-s005",
+   "deck": "Schedel deel 2 (werkzitting)",
+   "regio": "hoofdhals",
+   "hoofdstuk": "H1",
+   "dia": 5,
+   "bestand": "Schedel_deel_2_wz_s005.jpg",
+   "ratio": 1.3333,
+   "maskers": [
+    {
+     "x": 0.0247,
+     "y": 0.038,
+     "w": 0.9753,
+     "h": 0.2154
+    }
+   ],
+   "items": [
+    {
+     "nr": 1,
+     "x": 0.1663,
+     "y": 0.5053,
+     "naam": "margo supraorbitalis",
+     "buitenExamen": false
+    },
+    {
+     "nr": 2,
+     "x": 0.1075,
+     "y": 0.8837,
+     "naam": "processus zygomaticus",
+     "buitenExamen": false
+    },
+    {
+     "nr": 3,
+     "x": 0.2601,
+     "y": 0.383,
+     "naam": "arcus superciliaris",
+     "buitenExamen": false
+    },
+    {
+     "nr": 4,
+     "x": 0.5257,
+     "y": 0.3733,
+     "naam": "glabella",
+     "buitenExamen": false
+    }
+   ],
+   "bron": "Schedel_deel_2_wz.ppsx dia 5"
+  },
+  {
+   "id": "Schedel_deel_2_wz-s012",
+   "deck": "Schedel deel 2 (werkzitting)",
+   "regio": "hoofdhals",
+   "hoofdstuk": "H1",
+   "dia": 12,
+   "bestand": "Schedel_deel_2_wz_s012.jpg",
+   "ratio": 1.3333,
+   "maskers": [
+    {
+     "x": 0.0191,
+     "y": 0.1005,
+     "w": 0.9484,
+     "h": 0.156
+    }
+   ],
+   "items": [
+    {
+     "nr": 1,
+     "x": 0.1247,
+     "y": 0.6098,
+     "naam": "ala major",
+     "buitenExamen": false
+    },
+    {
+     "nr": 2,
+     "x": 0.2642,
+     "y": 0.5668,
+     "naam": "ala minor",
+     "buitenExamen": false
+    },
+    {
+     "nr": 3,
+     "x": 0.2684,
+     "y": 0.8821,
+     "naam": "lamina lateralis",
+     "buitenExamen": false
+    }
+   ],
+   "bron": "Schedel_deel_2_wz.ppsx dia 12"
+  },
+  {
+   "id": "Schedel_deel_2_wz-s016",
+   "deck": "Schedel deel 2 (werkzitting)",
+   "regio": "hoofdhals",
+   "hoofdstuk": "H1",
+   "dia": 16,
+   "bestand": "Schedel_deel_2_wz_s016.jpg",
+   "ratio": 1.3333,
+   "maskers": [
+    {
+     "x": 0.0748,
+     "y": 0.08,
+     "w": 0.9222,
+     "h": 0.175
+    }
+   ],
+   "items": [
+    {
+     "nr": 1,
+     "x": 0.1582,
+     "y": 0.5584,
+     "naam": "ala major",
+     "buitenExamen": false
+    },
+    {
+     "nr": 2,
+     "x": 0.767,
+     "y": 0.3946,
+     "naam": "squama frontalis",
+     "buitenExamen": false
+    },
+    {
+     "nr": 3,
+     "x": 0.7701,
+     "y": 0.9437,
+     "naam": "os temporale",
+     "buitenExamen": false
+    }
+   ],
+   "bron": "Schedel_deel_2_wz.ppsx dia 16"
+  },
+  {
+   "id": "Schedel_deel_2_wz-s017",
+   "deck": "Schedel deel 2 (werkzitting)",
+   "regio": "hoofdhals",
+   "hoofdstuk": "H1",
+   "dia": 17,
+   "bestand": "Schedel_deel_2_wz_s017.jpg",
+   "ratio": 1.3333,
+   "maskers": [
+    {
+     "x": 0.0191,
+     "y": 0.1019,
+     "w": 0.8518,
+     "h": 0.0853
+    }
+   ],
+   "items": [
+    {
+     "nr": 1,
+     "x": 0.3934,
+     "y": 0.3376,
+     "naam": "facies cerebralis",
+     "buitenExamen": false
+    },
+    {
+     "nr": 2,
+     "x": 0.6299,
+     "y": 0.7237,
+     "naam": "foramen rotundum",
+     "buitenExamen": false
+    }
+   ],
+   "bron": "Schedel_deel_2_wz.ppsx dia 17"
+  },
+  {
+   "id": "Schedel_deel_2_wz-s018",
+   "deck": "Schedel deel 2 (werkzitting)",
+   "regio": "hoofdhals",
+   "hoofdstuk": "H1",
+   "dia": 18,
+   "bestand": "Schedel_deel_2_wz_s018.jpg",
+   "ratio": 1.3333,
+   "maskers": [
+    {
+     "x": 0.0201,
+     "y": 0.0421,
+     "w": 0.9516,
+     "h": 0.1571
+    }
+   ],
+   "items": [
+    {
+     "nr": 1,
+     "x": 0.8538,
+     "y": 0.3307,
+     "naam": "margo zygomaticus",
+     "buitenExamen": false
+    },
+    {
+     "nr": 5,
+     "x": 0.4382,
+     "y": 0.689,
+     "naam": "processus pterygoideus",
+     "buitenExamen": false
+    },
+    {
+     "nr": 7,
+     "x": 0.2528,
+     "y": 0.6237,
+     "naam": "foramen rotundum",
+     "buitenExamen": false
+    }
+   ],
+   "bron": "Schedel_deel_2_wz.ppsx dia 18"
+  },
+  {
+   "id": "Schedel_deel_2_wz-s019",
+   "deck": "Schedel deel 2 (werkzitting)",
+   "regio": "hoofdhals",
+   "hoofdstuk": "H1",
+   "dia": 19,
+   "bestand": "Schedel_deel_2_wz_s019.jpg",
+   "ratio": 1.3333,
+   "maskers": [
+    {
+     "x": 0.0233,
+     "y": 0.0407,
+     "w": 0.9589,
+     "h": 0.193
+    }
+   ],
+   "items": [
+    {
+     "nr": 1,
+     "x": 0.4747,
+     "y": 0.8682,
+     "naam": "lamina medialis",
+     "buitenExamen": false
+    },
+    {
+     "nr": 2,
+     "x": 0.7038,
+     "y": 0.8071,
+     "naam": "lamina lateralis",
+     "buitenExamen": false
+    },
+    {
+     "nr": 3,
+     "x": 0.2747,
+     "y": 0.7682,
+     "naam": "fossa pterygoidea",
+     "buitenExamen": false
+    },
+    {
+     "nr": 4,
+     "x": 0.6694,
+     "y": 0.9293,
+     "naam": "incisura pterygoidea",
+     "buitenExamen": false
+    },
+    {
+     "nr": 5,
+     "x": 0.7465,
+     "y": 0.6751,
+     "naam": "fossa scaphoidea",
+     "buitenExamen": false
+    },
+    {
+     "nr": 6,
+     "x": 0.3142,
+     "y": 0.8501,
+     "naam": "hamulus pterygoideus",
+     "buitenExamen": false
+    }
+   ],
+   "bron": "Schedel_deel_2_wz.ppsx dia 19"
+  },
+  {
+   "id": "Schedel_deel_2_wz-s025",
+   "deck": "Schedel deel 2 (werkzitting)",
+   "regio": "hoofdhals",
+   "hoofdstuk": "H1",
+   "dia": 25,
+   "bestand": "Schedel_deel_2_wz_s025.jpg",
+   "ratio": 1.3333,
+   "maskers": [
+    {
+     "x": 0.0181,
+     "y": 0.1039,
+     "w": 0.6146,
+     "h": 0.2137
+    }
+   ],
+   "items": [
+    {
+     "nr": 1,
+     "x": 0.5038,
+     "y": 0.4696,
+     "naam": "squama occipitalis",
+     "buitenExamen": false
+    },
+    {
+     "nr": 2,
+     "x": 0.4111,
+     "y": 0.8751,
+     "naam": "pars lateralis",
+     "buitenExamen": false
+    },
+    {
+     "nr": 3,
+     "x": 0.5038,
+     "y": 0.9848,
+     "naam": "pars basilaris",
+     "buitenExamen": false
+    }
+   ],
+   "bron": "Schedel_deel_2_wz.ppsx dia 25"
+  },
+  {
+   "id": "Schedel_deel_2_wz-s026",
+   "deck": "Schedel deel 2 (werkzitting)",
+   "regio": "hoofdhals",
+   "hoofdstuk": "H1",
+   "dia": 26,
+   "bestand": "Schedel_deel_2_wz_s026.jpg",
+   "ratio": 1.3333,
+   "maskers": [
+    {
+     "x": 0.0181,
+     "y": 0.0421,
+     "w": 0.9819,
+     "h": 0.2273
+    }
+   ],
+   "items": [
+    {
+     "nr": 1,
+     "x": 0.1913,
+     "y": 0.4612,
+     "naam": "protuberantia occipitalis externa",
+     "buitenExamen": false
+    },
+    {
+     "nr": 2,
+     "x": 0.4809,
+     "y": 0.8209,
+     "naam": "foramen magnum",
+     "buitenExamen": false
+    },
+    {
+     "nr": 3,
+     "x": 0.1903,
+     "y": 0.614,
+     "naam": "crista occipitalis externa",
+     "buitenExamen": false
+    },
+    {
+     "nr": 4,
+     "x": 0.7132,
+     "y": 0.3862,
+     "naam": "linea nuchalis suprema",
+     "buitenExamen": false
+    },
+    {
+     "nr": 6,
+     "x": 0.8267,
+     "y": 0.6154,
+     "naam": "linea nuchalis inferior",
+     "buitenExamen": false
+    }
+   ],
+   "bron": "Schedel_deel_2_wz.ppsx dia 26"
+  },
+  {
+   "id": "Schedel_deel_2_wz-s027",
+   "deck": "Schedel deel 2 (werkzitting)",
+   "regio": "hoofdhals",
+   "hoofdstuk": "H1",
+   "dia": 27,
+   "bestand": "Schedel_deel_2_wz_s027.jpg",
+   "ratio": 1.3333,
+   "maskers": [
+    {
+     "x": 0.0511,
+     "y": 0.038,
+     "w": 0.8741,
+     "h": 0.175
+    }
+   ],
+   "items": [
+    {
+     "nr": 1,
+     "x": 0.3617,
+     "y": 0.2512,
+     "naam": "sinus sagittalis superior",
+     "buitenExamen": false
+    }
+   ],
+   "bron": "Schedel_deel_2_wz.ppsx dia 27"
+  },
+  {
+   "id": "Schedel_deel_2_wz-s028",
+   "deck": "Schedel deel 2 (werkzitting)",
+   "regio": "hoofdhals",
+   "hoofdstuk": "H1",
+   "dia": 28,
+   "bestand": "Schedel_deel_2_wz_s028.jpg",
+   "ratio": 1.3333,
+   "maskers": [
+    {
+     "x": 0.013,
+     "y": 0.0352,
+     "w": 0.987,
+     "h": 0.2134
+    }
+   ],
+   "items": [
+    {
+     "nr": 1,
+     "x": 0.6127,
+     "y": 0.8973,
+     "naam": "condylus occipitalis",
+     "buitenExamen": false
+    },
+    {
+     "nr": 2,
+     "x": 0.3158,
+     "y": 0.9501,
+     "naam": "canalis hypoglossi",
+     "buitenExamen": false
+    },
+    {
+     "nr": 3,
+     "x": 0.8283,
+     "y": 0.6348,
+     "naam": "fossa condylaris",
+     "buitenExamen": false
+    },
+    {
+     "nr": 4,
+     "x": 0.1762,
+     "y": 0.7168,
+     "naam": "canalis condylaris",
+     "buitenExamen": false
+    }
+   ],
+   "bron": "Schedel_deel_2_wz.ppsx dia 28"
+  },
+  {
+   "id": "Schedel_deel_2_wz-s036",
+   "deck": "Schedel deel 2 (werkzitting)",
+   "regio": "hoofdhals",
+   "hoofdstuk": "H1",
+   "dia": 36,
+   "bestand": "Schedel_deel_2_wz_s036.jpg",
+   "ratio": 1.3333,
+   "maskers": [
+    {
+     "x": 0.0163,
+     "y": 0.0683,
+     "w": 0.8242,
+     "h": 0.2962
+    }
+   ],
+   "items": [
+    {
+     "nr": 1,
+     "x": 0.3601,
+     "y": 0.5557,
+     "naam": "pars squamosa",
+     "buitenExamen": false
+    },
+    {
+     "nr": 2,
+     "x": 0.3674,
+     "y": 0.8432,
+     "naam": "pars tympanica",
+     "buitenExamen": false
+    },
+    {
+     "nr": 3,
+     "x": 0.1424,
+     "y": 0.7418,
+     "naam": "pars petrosa",
+     "buitenExamen": false
+    }
+   ],
+   "bron": "Schedel_deel_2_wz.ppsx dia 36"
+  },
+  {
+   "id": "Schedel_deel_2_wz-s037",
+   "deck": "Schedel deel 2 (werkzitting)",
+   "regio": "hoofdhals",
+   "hoofdstuk": "H1",
+   "dia": 37,
+   "bestand": "Schedel_deel_2_wz_s037.jpg",
+   "ratio": 1.3333,
+   "maskers": [
+    {
+     "x": 0.017,
+     "y": 0.0796,
+     "w": 0.9376,
+     "h": 0.3321
+    }
+   ],
+   "items": [
+    {
+     "nr": 1,
+     "x": 0.3028,
+     "y": 0.6015,
+     "naam": "pars squamosa",
+     "buitenExamen": false
+    },
+    {
+     "nr": 2,
+     "x": 0.4257,
+     "y": 0.7571,
+     "naam": "processus zygomaticus",
+     "buitenExamen": false
+    },
+    {
+     "nr": 3,
+     "x": 0.2976,
+     "y": 0.7598,
+     "naam": "fossa mandibularis",
+     "buitenExamen": false
+    },
+    {
+     "nr": 4,
+     "x": 0.3465,
+     "y": 0.7765,
+     "naam": "tuberculum articulare",
+     "buitenExamen": false
+    }
+   ],
+   "bron": "Schedel_deel_2_wz.ppsx dia 37"
+  },
+  {
+   "id": "Schedel_deel_2_wz-s039",
+   "deck": "Schedel deel 2 (werkzitting)",
+   "regio": "hoofdhals",
+   "hoofdstuk": "H1",
+   "dia": 39,
+   "bestand": "Schedel_deel_2_wz_s039.jpg",
+   "ratio": 1.3333,
+   "maskers": [
+    {
+     "x": 0.0069,
+     "y": 0.0789,
+     "w": 0.9265,
+     "h": 0.175
+    }
+   ],
+   "items": [
+    {
+     "nr": 1,
+     "x": 0.2799,
+     "y": 0.8237,
+     "naam": "pars tympanica",
+     "buitenExamen": false
+    }
+   ],
+   "bron": "Schedel_deel_2_wz.ppsx dia 39"
+  },
+  {
+   "id": "Schedel_deel_2_wz-s040",
+   "deck": "Schedel deel 2 (werkzitting)",
+   "regio": "hoofdhals",
+   "hoofdstuk": "H1",
+   "dia": 40,
+   "bestand": "Schedel_deel_2_wz_s040.jpg",
+   "ratio": 1.3333,
+   "maskers": [
+    {
+     "x": 0.0076,
+     "y": 0.0275,
+     "w": 0.9748,
+     "h": 0.4174
+    }
+   ],
+   "items": [
+    {
+     "nr": 1,
+     "x": 0.0851,
+     "y": 0.8196,
+     "naam": "pars petrosa",
+     "buitenExamen": false
+    },
+    {
+     "nr": 4,
+     "x": 0.5247,
+     "y": 0.6015,
+     "naam": "canalis caroticus",
+     "buitenExamen": false
+    }
+   ],
+   "bron": "Schedel_deel_2_wz.ppsx dia 40"
+  },
+  {
+   "id": "Schedel_deel_2_wz-s042",
+   "deck": "Schedel deel 2 (werkzitting)",
+   "regio": "hoofdhals",
+   "hoofdstuk": "H1",
+   "dia": 42,
+   "bestand": "Schedel_deel_2_wz_s042.jpg",
+   "ratio": 1.3333,
+   "maskers": [
+    {
+     "x": 0.1743,
+     "y": 0.147,
+     "w": 0.8201,
+     "h": 0.0935
+    },
+    {
+     "x": 0.1764,
+     "y": 0.2984,
+     "w": 0.684,
+     "h": 0.0935
+    }
+   ],
+   "items": [
+    {
+     "nr": 1,
+     "x": 0.7038,
+     "y": 0.8348,
+     "naam": "Incisura mastoidea",
+     "buitenExamen": false
+    },
+    {
+     "nr": 2,
+     "x": 0.7309,
+     "y": 0.8015,
+     "naam": "Sulcus arteriae occipitalis",
+     "buitenExamen": false
+    }
+   ],
+   "bron": "Schedel_deel_2_wz.ppsx dia 42"
+  },
+  {
+   "id": "Schedel_deel_2_wz-s044",
+   "deck": "Schedel deel 2 (werkzitting)",
+   "regio": "hoofdhals",
+   "hoofdstuk": "H1",
+   "dia": 44,
+   "bestand": "Schedel_deel_2_wz_s044.jpg",
+   "ratio": 1.3333,
+   "maskers": [
+    {
+     "x": 0.0181,
+     "y": 0.0317,
+     "w": 0.8939,
+     "h": 0.1346
+    }
+   ],
+   "items": [
+    {
+     "nr": 1,
+     "x": 0.6809,
+     "y": 0.6543,
+     "naam": "foramen mastoideum",
+     "buitenExamen": false
+    },
+    {
+     "nr": 2,
+     "x": 0.6434,
+     "y": 0.714,
+     "naam": "sulcus sinus sigmoidei",
+     "buitenExamen": false
+    }
+   ],
+   "bron": "Schedel_deel_2_wz.ppsx dia 44"
+  },
+  {
+   "id": "Schedel_deel_2_wz-s050",
+   "deck": "Schedel deel 2 (werkzitting)",
+   "regio": "hoofdhals",
+   "hoofdstuk": "H1",
+   "dia": 50,
+   "bestand": "Schedel_deel_2_wz_s050.jpg",
+   "ratio": 1.3333,
+   "maskers": [
+    {
+     "x": 0.5667,
+     "y": 0.3667,
+     "w": 0.4222,
+     "h": 0.2796
+    }
+   ],
+   "items": [
+    {
+     "nr": 2,
+     "x": 0.2268,
+     "y": 0.24,
+     "naam": "Ala cristae galli",
+     "buitenExamen": false
+    },
+    {
+     "nr": 3,
+     "x": 0.4852,
+     "y": 0.3067,
+     "naam": "Crista galli",
+     "buitenExamen": false
+    },
+    {
+     "nr": 4,
+     "x": 0.0435,
+     "y": 0.5512,
+     "naam": "Cellula ethmoidalis",
+     "buitenExamen": false
+    },
+    {
+     "nr": 5,
+     "x": 0.2768,
+     "y": 0.9289,
+     "naam": "Lamina cribrosa",
+     "buitenExamen": false
+    }
+   ],
+   "bron": "Schedel_deel_2_wz.ppsx dia 50"
+  },
+  {
+   "id": "Schedel_deel_2_wz-s051",
+   "deck": "Schedel deel 2 (werkzitting)",
+   "regio": "hoofdhals",
+   "hoofdstuk": "H1",
+   "dia": 51,
+   "bestand": "Schedel_deel_2_wz_s051.jpg",
+   "ratio": 1.3333,
+   "maskers": [
+    {
+     "x": 0.5708,
+     "y": 0.3623,
+     "w": 0.4207,
+     "h": 0.3861
+    }
+   ],
+   "items": [
+    {
+     "nr": 2,
+     "x": 0.2852,
+     "y": 0.44,
+     "naam": "Ala cristae galli",
+     "buitenExamen": false
+    },
+    {
+     "nr": 3,
+     "x": 0.3435,
+     "y": 0.64,
+     "naam": "Lamina orbitalis",
+     "buitenExamen": false
+    },
+    {
+     "nr": 4,
+     "x": 0.4352,
+     "y": 0.94,
+     "naam": "Concha nasalis media",
+     "buitenExamen": false
+    },
+    {
+     "nr": 5,
+     "x": 0.1852,
+     "y": 0.94,
+     "naam": "Lamina perpendicularis",
+     "buitenExamen": false
+    },
+    {
+     "nr": 6,
+     "x": 0.0685,
+     "y": 0.9178,
+     "naam": "Cellulae ethmoidales",
+     "buitenExamen": false
+    },
+    {
+     "nr": 7,
+     "x": 0.0102,
+     "y": 0.5845,
+     "naam": "Lamina perpendicularis",
+     "buitenExamen": false
+    }
+   ],
+   "bron": "Schedel_deel_2_wz.ppsx dia 51"
+  },
+  {
+   "id": "Schedel_deel_2_wz-s055",
+   "deck": "Schedel deel 2 (werkzitting)",
+   "regio": "hoofdhals",
+   "hoofdstuk": "H1",
+   "dia": 55,
+   "bestand": "Schedel_deel_2_wz_s055.jpg",
+   "ratio": 1.3333,
+   "maskers": [
+    {
+     "x": 0.0177,
+     "y": 0.0718,
+     "w": 0.9823,
+     "h": 0.1212
+    }
+   ],
+   "items": [
+    {
+     "nr": 1,
+     "x": 0.5038,
+     "y": 0.2779,
+     "naam": "margo sagittalis",
+     "buitenExamen": false
+    },
+    {
+     "nr": 5,
+     "x": 0.7611,
+     "y": 0.4265,
+     "naam": "angulus frontalis",
+     "buitenExamen": false
+    }
+   ],
+   "bron": "Schedel_deel_2_wz.ppsx dia 55"
+  },
+  {
+   "id": "Schedel_deel_2_wz-s057",
+   "deck": "Schedel deel 2 (werkzitting)",
+   "regio": "hoofdhals",
+   "hoofdstuk": "H1",
+   "dia": 57,
+   "bestand": "Schedel_deel_2_wz_s057.jpg",
+   "ratio": 1.3333,
+   "maskers": [
+    {
+     "x": 0.0122,
+     "y": 0.0366,
+     "w": 0.9878,
+     "h": 0.1212
+    }
+   ],
+   "items": [
+    {
+     "nr": 1,
+     "x": 0.5767,
+     "y": 0.5682,
+     "naam": "linea temporalis superior",
+     "buitenExamen": false
+    }
+   ],
+   "bron": "Schedel_deel_2_wz.ppsx dia 57"
+  },
+  {
+   "id": "Schedel_deel_2_wz-s061",
+   "deck": "Schedel deel 2 (werkzitting)",
+   "regio": "hoofdhals",
+   "hoofdstuk": "H1",
+   "dia": 61,
+   "bestand": "Schedel_deel_2_wz_s061.jpg",
+   "ratio": 1.3333,
+   "maskers": [
+    {
+     "x": 0.02,
+     "y": 0.1354,
+     "w": 0.9983,
+     "h": 0.1736
+    }
+   ],
+   "items": [
+    {
+     "nr": 1,
+     "x": 0.1924,
+     "y": 0.7515,
+     "naam": "sutura intermaxillaris",
+     "buitenExamen": false
+    },
+    {
+     "nr": 3,
+     "x": 0.4205,
+     "y": 0.7765,
+     "naam": "processus zygomaticus",
+     "buitenExamen": false
+    }
+   ],
+   "bron": "Schedel_deel_2_wz.ppsx dia 61"
+  },
+  {
+   "id": "Schedel_deel_2_wz-s062",
+   "deck": "Schedel deel 2 (werkzitting)",
+   "regio": "hoofdhals",
+   "hoofdstuk": "H1",
+   "dia": 62,
+   "bestand": "Schedel_deel_2_wz_s062.jpg",
+   "ratio": 1.3333,
+   "maskers": [
+    {
+     "x": 0.0497,
+     "y": 0.081,
+     "w": 0.9229,
+     "h": 0.0935
+    }
+   ],
+   "items": [
+    {
+     "nr": 1,
+     "x": 0.3472,
+     "y": 0.3848,
+     "naam": "sinus maxillaris",
+     "buitenExamen": false
+    }
+   ],
+   "bron": "Schedel_deel_2_wz.ppsx dia 62"
+  },
+  {
+   "id": "Schedel_deel_2_wz-s064",
+   "deck": "Schedel deel 2 (werkzitting)",
+   "regio": "hoofdhals",
+   "hoofdstuk": "H1",
+   "dia": 64,
+   "bestand": "Schedel_deel_2_wz_s064.jpg",
+   "ratio": 1.3333,
+   "maskers": [
+    {
+     "x": 0.0432,
+     "y": 0.185,
+     "w": 0.6925,
+     "h": 0.0535
+    }
+   ],
+   "items": [
+    {
+     "nr": 1,
+     "x": 0.7247,
+     "y": 0.3307,
+     "naam": "tuber maxillae",
+     "buitenExamen": false
+    }
+   ],
+   "bron": "Schedel_deel_2_wz.ppsx dia 64"
+  },
+  {
+   "id": "Schedel_deel_2_wz-s065",
+   "deck": "Schedel deel 2 (werkzitting)",
+   "regio": "hoofdhals",
+   "hoofdstuk": "H1",
+   "dia": 65,
+   "bestand": "Schedel_deel_2_wz_s065.jpg",
+   "ratio": 1.3333,
+   "maskers": [
+    {
+     "x": 0.0274,
+     "y": 0.0618,
+     "w": 0.9688,
+     "h": 0.1736
+    }
+   ],
+   "items": [
+    {
+     "nr": 2,
+     "x": 0.758,
+     "y": 0.6751,
+     "naam": "juga alveolaria",
+     "buitenExamen": false
+    }
+   ],
+   "bron": "Schedel_deel_2_wz.ppsx dia 65"
+  },
+  {
+   "id": "Schedel_deel_2_wz-s066",
+   "deck": "Schedel deel 2 (werkzitting)",
+   "regio": "hoofdhals",
+   "hoofdstuk": "H1",
+   "dia": 66,
+   "bestand": "Schedel_deel_2_wz_s066.jpg",
+   "ratio": 1.3333,
+   "maskers": [
+    {
+     "x": 0.0078,
+     "y": 0.0442,
+     "w": 0.978,
+     "h": 0.1375
+    }
+   ],
+   "items": [
+    {
+     "nr": 3,
+     "x": 0.4309,
+     "y": 0.6362,
+     "naam": "crista lacrimalis anterior",
+     "buitenExamen": false
+    },
+    {
+     "nr": 4,
+     "x": 0.7163,
+     "y": 0.6862,
+     "naam": "crista conchalis",
+     "buitenExamen": false
+    }
+   ],
+   "bron": "Schedel_deel_2_wz.ppsx dia 66"
+  },
+  {
+   "id": "Schedel_deel_2_wz-s069",
+   "deck": "Schedel deel 2 (werkzitting)",
+   "regio": "hoofdhals",
+   "hoofdstuk": "H1",
+   "dia": 69,
+   "bestand": "Schedel_deel_2_wz_s069.jpg",
+   "ratio": 1.3333,
+   "maskers": [
+    {
+     "x": 0.0411,
+     "y": 0.109,
+     "w": 0.8522,
+     "h": 0.2693
+    }
+   ],
+   "items": [
+    {
+     "nr": 1,
+     "x": 0.1767,
+     "y": 0.7682,
+     "naam": "lamina horizontalis",
+     "buitenExamen": false
+    },
+    {
+     "nr": 6,
+     "x": 0.1444,
+     "y": 0.4737,
+     "naam": "incisura sphenopalatina",
+     "buitenExamen": false
+    }
+   ],
+   "bron": "Schedel_deel_2_wz.ppsx dia 69"
+  },
+  {
+   "id": "Schedel_deel_2_wz-s070",
+   "deck": "Schedel deel 2 (werkzitting)",
+   "regio": "hoofdhals",
+   "hoofdstuk": "H1",
+   "dia": 70,
+   "bestand": "Schedel_deel_2_wz_s070.jpg",
+   "ratio": 1.3333,
+   "maskers": [
+    {
+     "x": 0.0354,
+     "y": 0.4266,
+     "w": 0.8324,
+     "h": 0.0942
+    }
+   ],
+   "items": [
+    {
+     "nr": 5,
+     "x": 0.4372,
+     "y": 0.933,
+     "naam": "Processus temporalis",
+     "buitenExamen": false
+    }
+   ],
+   "bron": "Schedel_deel_2_wz.ppsx dia 70"
+  },
+  {
+   "id": "Schedel_deel_2_wz-s075",
+   "deck": "Schedel deel 2 (werkzitting)",
+   "regio": "hoofdhals",
+   "hoofdstuk": "H1",
+   "dia": 75,
+   "bestand": "Schedel_deel_2_wz_s075.jpg",
+   "ratio": 1.3333,
+   "maskers": [
+    {
+     "x": 0.0347,
+     "y": 0.1116,
+     "w": 0.8703,
+     "h": 0.2962
+    }
+   ],
+   "items": [
+    {
+     "nr": 1,
+     "x": 0.0392,
+     "y": 0.9237,
+     "naam": "protuberantia mentalis",
+     "buitenExamen": false
+    },
+    {
+     "nr": 2,
+     "x": 0.709,
+     "y": 0.964,
+     "naam": "tuberculum mentale",
+     "buitenExamen": false
+    }
+   ],
+   "bron": "Schedel_deel_2_wz.ppsx dia 75"
+  },
+  {
+   "id": "Schedel_deel_2_wz-s076",
+   "deck": "Schedel deel 2 (werkzitting)",
+   "regio": "hoofdhals",
+   "hoofdstuk": "H1",
+   "dia": 76,
+   "bestand": "Schedel_deel_2_wz_s076.jpg",
+   "ratio": 1.3333,
+   "maskers": [
+    {
+     "x": 0.0196,
+     "y": 0.1565,
+     "w": 0.8937,
+     "h": 0.1346
+    }
+   ],
+   "items": [
+    {
+     "nr": 1,
+     "x": 0.359,
+     "y": 0.7862,
+     "naam": "foramen mentale",
+     "buitenExamen": false
+    },
+    {
+     "nr": 2,
+     "x": 0.2319,
+     "y": 0.5307,
+     "naam": "linea obliqua",
+     "buitenExamen": false
+    }
+   ],
+   "bron": "Schedel_deel_2_wz.ppsx dia 76"
+  },
+  {
+   "id": "Schedel_deel_2_wz-s078",
+   "deck": "Schedel deel 2 (werkzitting)",
+   "regio": "hoofdhals",
+   "hoofdstuk": "H1",
+   "dia": 78,
+   "bestand": "Schedel_deel_2_wz_s078.jpg",
+   "ratio": 1.3333,
+   "maskers": [
+    {
+     "x": 0.0467,
+     "y": 0.0678,
+     "w": 0.9533,
+     "h": 0.1917
+    }
+   ],
+   "items": [
+    {
+     "nr": 1,
+     "x": 0.2955,
+     "y": 0.4876,
+     "naam": "linea mylohyoidea",
+     "buitenExamen": false
+    },
+    {
+     "nr": 2,
+     "x": 0.5465,
+     "y": 0.6807,
+     "naam": "linea obliqua",
+     "buitenExamen": false
+    },
+    {
+     "nr": 3,
+     "x": 0.6434,
+     "y": 0.6209,
+     "naam": "lingula mandibulae",
+     "buitenExamen": false
+    },
+    {
+     "nr": 4,
+     "x": 0.3319,
+     "y": 0.7932,
+     "naam": "fovea sublingualis",
+     "buitenExamen": false
+    },
+    {
+     "nr": 5,
+     "x": 0.4872,
+     "y": 0.8432,
+     "naam": "fovea submandibularis",
+     "buitenExamen": false
+    }
+   ],
+   "bron": "Schedel_deel_2_wz.ppsx dia 78"
+  },
+  {
+   "id": "Schedel_deel_2_wz-s079",
+   "deck": "Schedel deel 2 (werkzitting)",
+   "regio": "hoofdhals",
+   "hoofdstuk": "H1",
+   "dia": 79,
+   "bestand": "Schedel_deel_2_wz_s079.jpg",
+   "ratio": 1.3333,
+   "maskers": [
+    {
+     "x": 0.0177,
+     "y": 0.0201,
+     "w": 0.9712,
+     "h": 0.3725
+    }
+   ],
+   "items": [
+    {
+     "nr": 1,
+     "x": 0.3667,
+     "y": 0.4209,
+     "naam": "processus coronoideus",
+     "buitenExamen": false
+    },
+    {
+     "nr": 2,
+     "x": 0.9431,
+     "y": 0.4858,
+     "naam": "processus condylaris",
+     "buitenExamen": false
+    },
+    {
+     "nr": 3,
+     "x": 0.6319,
+     "y": 0.3876,
+     "naam": "incisura mandibulae",
+     "buitenExamen": false
+    },
+    {
+     "nr": 5,
+     "x": 0.8653,
+     "y": 0.6469,
+     "naam": "collum mandibulae",
+     "buitenExamen": false
+    },
+    {
+     "nr": 6,
+     "x": 0.6903,
+     "y": 0.3598,
+     "naam": "fovea pterygoidea",
+     "buitenExamen": false
+    }
+   ],
+   "bron": "Schedel_deel_2_wz.ppsx dia 79"
+  },
+  {
+   "id": "THK_osteologie_extremiteiten-s002",
+   "deck": "Osteologie extremiteiten",
+   "regio": "lichaam",
+   "hoofdstuk": "H2",
+   "dia": 2,
+   "bestand": "THK_osteologie_extremiteiten_s002.jpg",
+   "ratio": 0.75,
+   "maskers": [
+    {
+     "x": 0.0937,
+     "y": 0.5859,
+     "w": 0.3843,
+     "h": 0.1313
+    }
+   ],
+   "items": [
+    {
+     "nr": 1,
+     "x": 0.1157,
+     "y": 0.2077,
+     "naam": "Extremitas acromialis",
+     "buitenExamen": false
+    },
+    {
+     "nr": 2,
+     "x": 0.3449,
+     "y": 0.2155,
+     "naam": "Tuberculum conoideum",
+     "buitenExamen": false
+    },
+    {
+     "nr": 3,
+     "x": 0.5324,
+     "y": 0.2689,
+     "naam": "Corpus claviculae",
+     "buitenExamen": false
+    },
+    {
+     "nr": 4,
+     "x": 0.8657,
+     "y": 0.2858,
+     "naam": "Extremitas sternalis",
+     "buitenExamen": false
+    }
+   ],
+   "bron": "THK_osteologie_extremiteiten.ppsx dia 2"
+  },
+  {
+   "id": "THK_osteologie_extremiteiten-s003",
+   "deck": "Osteologie extremiteiten",
+   "regio": "lichaam",
+   "hoofdstuk": "H2",
+   "dia": 3,
+   "bestand": "THK_osteologie_extremiteiten_s003.jpg",
+   "ratio": 0.75,
+   "maskers": [
+    {
+     "x": 0.2083,
+     "y": 0.6484,
+     "w": 0.625,
+     "h": 0.1919
+    }
+   ],
+   "items": [
+    {
+     "nr": 1,
+     "x": 0.9282,
+     "y": 0.2389,
+     "naam": "Facies articularis sternalis",
+     "buitenExamen": false
+    },
+    {
+     "nr": 2,
+     "x": 0.0741,
+     "y": 0.1843,
+     "naam": "Facies articularis acromialis",
+     "buitenExamen": false
+    },
+    {
+     "nr": 3,
+     "x": 0.3449,
+     "y": 0.2546,
+     "naam": "Sulcus musculi subclavii",
+     "buitenExamen": false
+    },
+    {
+     "nr": 4,
+     "x": 0.7199,
+     "y": 0.2376,
+     "naam": "Impressio ligamenti costoclavicularis",
+     "buitenExamen": false
+    },
+    {
+     "nr": 5,
+     "x": 0.147,
+     "y": 0.5983,
+     "naam": "Linea trapezoidea",
+     "buitenExamen": false
+    }
+   ],
+   "bron": "THK_osteologie_extremiteiten.ppsx dia 3"
+  },
+  {
+   "id": "THK_osteologie_extremiteiten-s004",
+   "deck": "Osteologie extremiteiten",
+   "regio": "lichaam",
+   "hoofdstuk": "H2",
+   "dia": 4,
+   "bestand": "THK_osteologie_extremiteiten_s004.jpg",
+   "ratio": 0.75,
+   "maskers": [
+    {
+     "x": 0.0208,
+     "y": 0.6641,
+     "w": 0.6458,
+     "h": 0.2827
+    }
+   ],
+   "items": [
+    {
+     "nr": 1,
+     "x": 0.3449,
+     "y": 0.0983,
+     "naam": "Facies articularis acromii",
+     "buitenExamen": false
+    },
+    {
+     "nr": 2,
+     "x": 0.0845,
+     "y": 0.2624,
+     "naam": "Proc. coracoideus",
+     "buitenExamen": false
+    },
+    {
+     "nr": 3,
+     "x": 0.4803,
+     "y": 0.1374,
+     "naam": "Incisura scapulae",
+     "buitenExamen": false
+    },
+    {
+     "nr": 4,
+     "x": 0.7928,
+     "y": 0.0983,
+     "naam": "Angulus superior",
+     "buitenExamen": false
+    },
+    {
+     "nr": 5,
+     "x": 0.6678,
+     "y": 0.8483,
+     "naam": "Angulus inferior",
+     "buitenExamen": false
+    },
+    {
+     "nr": 6,
+     "x": 0.2824,
+     "y": 0.5358,
+     "naam": "Margo lateralis",
+     "buitenExamen": false
+    },
+    {
+     "nr": 7,
+     "x": 0.9282,
+     "y": 0.4343,
+     "naam": "Margo medialis",
+     "buitenExamen": false
+    },
+    {
+     "nr": 8,
+     "x": 0.0741,
+     "y": 0.3171,
+     "naam": "Collum scapulae",
+     "buitenExamen": false
+    },
+    {
+     "nr": 9,
+     "x": 0.9387,
+     "y": 0.2624,
+     "naam": "Facies costalis; fossa subscapularis",
+     "buitenExamen": false
+    }
+   ],
+   "bron": "THK_osteologie_extremiteiten.ppsx dia 4"
+  },
+  {
+   "id": "THK_osteologie_extremiteiten-s005",
+   "deck": "Osteologie extremiteiten",
+   "regio": "lichaam",
+   "hoofdstuk": "H2",
+   "dia": 5,
+   "bestand": "THK_osteologie_extremiteiten_s005.jpg",
+   "ratio": 0.75,
+   "maskers": [
+    {
+     "x": 0.5521,
+     "y": 0.5961,
+     "w": 0.5938,
+     "h": 0.3433
+    }
+   ],
+   "items": [
+    {
+     "nr": 1,
+     "x": 0.8762,
+     "y": 0.0983,
+     "naam": "Acromion",
+     "buitenExamen": false
+    },
+    {
+     "nr": 2,
+     "x": 0.1678,
+     "y": 0.1139,
+     "naam": "Angulus superior",
+     "buitenExamen": false
+    },
+    {
+     "nr": 3,
+     "x": 0.2928,
+     "y": 0.1139,
+     "naam": "Fossa supraspinata",
+     "buitenExamen": false
+    },
+    {
+     "nr": 4,
+     "x": 0.4282,
+     "y": 0.0983,
+     "naam": "Spina scapulae",
+     "buitenExamen": false
+    },
+    {
+     "nr": 5,
+     "x": 0.8657,
+     "y": 0.3327,
+     "naam": "Cavitas glenoidalis",
+     "buitenExamen": false
+    },
+    {
+     "nr": 6,
+     "x": 0.7303,
+     "y": 0.5046,
+     "naam": "Tuberculum infraglenoidale",
+     "buitenExamen": false
+    },
+    {
+     "nr": 7,
+     "x": 0.5637,
+     "y": 0.5124,
+     "naam": "Fossa infraspinata",
+     "buitenExamen": false
+    },
+    {
+     "nr": 8,
+     "x": 0.2303,
+     "y": 0.9186,
+     "naam": "Angulus inferior",
+     "buitenExamen": false
+    },
+    {
+     "nr": 9,
+     "x": 0.7199,
+     "y": 0.5671,
+     "naam": "Margo lateralis",
+     "buitenExamen": false
+    },
+    {
+     "nr": 10,
+     "x": 0.0305,
+     "y": 0.6452,
+     "naam": "Margo medialis",
+     "buitenExamen": false
+    }
+   ],
+   "bron": "THK_osteologie_extremiteiten.ppsx dia 5"
+  },
+  {
+   "id": "THK_osteologie_extremiteiten-s006",
+   "deck": "Osteologie extremiteiten",
+   "regio": "lichaam",
+   "hoofdstuk": "H2",
+   "dia": 6,
+   "bestand": "THK_osteologie_extremiteiten_s006.jpg",
+   "ratio": 0.75,
+   "maskers": [
+    {
+     "x": 0.0312,
+     "y": 0.7891,
+     "w": 0.5,
+     "h": 0.1919
+    }
+   ],
+   "items": [
+    {
+     "nr": 1,
+     "x": 0.8553,
+     "y": 0.1686,
+     "naam": "Proc. coracoideus",
+     "buitenExamen": false
+    },
+    {
+     "nr": 2,
+     "x": 0.6678,
+     "y": 0.0983,
+     "naam": "Acromion",
+     "buitenExamen": false
+    },
+    {
+     "nr": 3,
+     "x": 0.7095,
+     "y": 0.1686,
+     "naam": "Tuberculum supraglenoidale",
+     "buitenExamen": false
+    },
+    {
+     "nr": 4,
+     "x": 0.7824,
+     "y": 0.3796,
+     "naam": "Cavitas glenoidalis",
+     "buitenExamen": false
+    },
+    {
+     "nr": 5,
+     "x": 0.6678,
+     "y": 0.5514,
+     "naam": "Tuberculum infraglenoidale",
+     "buitenExamen": false
+    },
+    {
+     "nr": 6,
+     "x": 0.6053,
+     "y": 0.6374,
+     "naam": "Margo lateralis",
+     "buitenExamen": false
+    }
+   ],
+   "bron": "THK_osteologie_extremiteiten.ppsx dia 6"
+  },
+  {
+   "id": "THK_osteologie_extremiteiten-s007",
+   "deck": "Osteologie extremiteiten",
+   "regio": "lichaam",
+   "hoofdstuk": "H2",
+   "dia": 7,
+   "bestand": "THK_osteologie_extremiteiten_s007.jpg",
+   "ratio": 0.75,
+   "maskers": [
+    {
+     "x": 0.4167,
+     "y": 0.2344,
+     "w": 0.5,
+     "h": 0.3433
+    }
+   ],
+   "items": [
+    {
+     "nr": 1,
+     "x": 0.5116,
+     "y": 0.0983,
+     "naam": "Caput humeri",
+     "buitenExamen": false
+    },
+    {
+     "nr": 2,
+     "x": 0.4792,
+     "y": 0.1686,
+     "naam": "Tuberculum minus",
+     "buitenExamen": false
+    },
+    {
+     "nr": 3,
+     "x": 0.0949,
+     "y": 0.0905,
+     "naam": "Tuberculum majus",
+     "buitenExamen": false
+    },
+    {
+     "nr": 4,
+     "x": 0.1157,
+     "y": 0.4343,
+     "naam": "Tuberositas deltoidea",
+     "buitenExamen": false
+    },
+    {
+     "nr": 5,
+     "x": 0.3657,
+     "y": 0.8392,
+     "naam": "Fossa coronoidea",
+     "buitenExamen": false
+    },
+    {
+     "nr": 6,
+     "x": 0.0904,
+     "y": 0.8249,
+     "naam": "Fossa radialis",
+     "buitenExamen": false
+    },
+    {
+     "nr": 7,
+     "x": 0.4387,
+     "y": 0.8796,
+     "naam": "Epicondylus medialis",
+     "buitenExamen": false
+    },
+    {
+     "nr": 8,
+     "x": 0.0637,
+     "y": 0.8704,
+     "naam": "Epicondylus lateralis",
+     "buitenExamen": false
+    },
+    {
+     "nr": 9,
+     "x": 0.0677,
+     "y": 0.9577,
+     "naam": "Capitulum humeri",
+     "buitenExamen": false
+    },
+    {
+     "nr": 10,
+     "x": 0.3639,
+     "y": 0.9811,
+     "naam": "Trochlea humeri",
+     "buitenExamen": false
+    },
+    {
+     "nr": 11,
+     "x": 0.4479,
+     "y": 0.9577,
+     "naam": "Sulcus nervi ulnaris",
+     "buitenExamen": false
+    }
+   ],
+   "bron": "THK_osteologie_extremiteiten.ppsx dia 7"
+  },
+  {
+   "id": "THK_osteologie_extremiteiten-s008",
+   "deck": "Osteologie extremiteiten",
+   "regio": "lichaam",
+   "hoofdstuk": "H2",
+   "dia": 8,
+   "bestand": "THK_osteologie_extremiteiten_s008.jpg",
+   "ratio": 0.75,
+   "maskers": [
+    {
+     "x": 0.5521,
+     "y": 0.7109,
+     "w": 0.5,
+     "h": 0.2524
+    }
+   ],
+   "items": [
+    {
+     "nr": 1,
+     "x": 0.7824,
+     "y": 0.2858,
+     "naam": "Caput humeri",
+     "buitenExamen": false
+    },
+    {
+     "nr": 2,
+     "x": 0.7616,
+     "y": 0.4733,
+     "naam": "Tuberculum minus",
+     "buitenExamen": false
+    },
+    {
+     "nr": 3,
+     "x": 0.2616,
+     "y": 0.2311,
+     "naam": "Tuberculum majus",
+     "buitenExamen": false
+    },
+    {
+     "nr": 4,
+     "x": 0.2095,
+     "y": 0.3874,
+     "naam": "Sulcus intertubercularis",
+     "buitenExamen": false
+    },
+    {
+     "nr": 5,
+     "x": 0.6262,
+     "y": 0.5202,
+     "naam": "Collum anatomicum",
+     "buitenExamen": false
+    },
+    {
+     "nr": 6,
+     "x": 0.3032,
+     "y": 0.5202,
+     "naam": "Collum chirurgicum",
+     "buitenExamen": false
+    },
+    {
+     "nr": 7,
+     "x": 0.6678,
+     "y": 0.6139,
+     "naam": "Crista tuberculi minoris",
+     "buitenExamen": false
+    },
+    {
+     "nr": 8,
+     "x": 0.2512,
+     "y": 0.6218,
+     "naam": "Crista tuberculi majoris",
+     "buitenExamen": false
+    }
+   ],
+   "bron": "THK_osteologie_extremiteiten.ppsx dia 8"
+  },
+  {
+   "id": "THK_osteologie_extremiteiten-s009",
+   "deck": "Osteologie extremiteiten",
+   "regio": "lichaam",
+   "hoofdstuk": "H2",
+   "dia": 9,
+   "bestand": "THK_osteologie_extremiteiten_s009.jpg",
+   "ratio": 0.75,
+   "maskers": [
+    {
+     "x": 0.4792,
+     "y": 0.3906,
+     "w": 0.5,
+     "h": 0.1616
+    }
+   ],
+   "items": [
+    {
+     "nr": 1,
+     "x": 0.0637,
+     "y": 0.778,
+     "naam": "Epicondylus medialis",
+     "buitenExamen": false
+    },
+    {
+     "nr": 2,
+     "x": 0.0949,
+     "y": 0.9186,
+     "naam": "Sulcus nervi ulnaris",
+     "buitenExamen": false
+    },
+    {
+     "nr": 3,
+     "x": 0.353,
+     "y": 0.7389,
+     "naam": "Fossa olecrani",
+     "buitenExamen": false
+    },
+    {
+     "nr": 4,
+     "x": 0.2155,
+     "y": 0.9378,
+     "naam": "Trochlea humeri",
+     "buitenExamen": false
+    },
+    {
+     "nr": 5,
+     "x": 0.4387,
+     "y": 0.8249,
+     "naam": "Epicondylus lateralis",
+     "buitenExamen": false
+    }
+   ],
+   "bron": "THK_osteologie_extremiteiten.ppsx dia 9"
+  },
+  {
+   "id": "THK_osteologie_extremiteiten-s010",
+   "deck": "Osteologie extremiteiten",
+   "regio": "lichaam",
+   "hoofdstuk": "H2",
+   "dia": 10,
+   "bestand": "THK_osteologie_extremiteiten_s010.jpg",
+   "ratio": 0.75,
+   "maskers": [
+    {
+     "x": 0.4062,
+     "y": 0.3672,
+     "w": 0.5,
+     "h": 0.1616
+    }
+   ],
+   "items": [
+    {
+     "nr": 1,
+     "x": 0.1887,
+     "y": 0.0749,
+     "naam": "Incisura trochlearis",
+     "buitenExamen": false
+    },
+    {
+     "nr": 2,
+     "x": 0.397,
+     "y": 0.1764,
+     "naam": "Proc. Coronoideus",
+     "buitenExamen": false
+    },
+    {
+     "nr": 3,
+     "x": 0.4074,
+     "y": 0.2233,
+     "naam": "Tuberositas ulnae",
+     "buitenExamen": false
+    },
+    {
+     "nr": 4,
+     "x": 0.0532,
+     "y": 0.4186,
+     "naam": "Margo interosseus",
+     "buitenExamen": false
+    },
+    {
+     "nr": 5,
+     "x": 0.4178,
+     "y": 0.9343,
+     "naam": "Circumferentia articularis",
+     "buitenExamen": false
+    }
+   ],
+   "bron": "THK_osteologie_extremiteiten.ppsx dia 10"
+  },
+  {
+   "id": "THK_osteologie_extremiteiten-s011",
+   "deck": "Osteologie extremiteiten",
+   "regio": "lichaam",
+   "hoofdstuk": "H2",
+   "dia": 11,
+   "bestand": "THK_osteologie_extremiteiten_s011.jpg",
+   "ratio": 0.75,
+   "maskers": [
+    {
+     "x": 0.4375,
+     "y": 0.5859,
+     "w": 0.5,
+     "h": 0.2221
+    }
+   ],
+   "items": [
+    {
+     "nr": 1,
+     "x": 0.4803,
+     "y": 0.1296,
+     "naam": "Incisura trochlearis",
+     "buitenExamen": false
+    },
+    {
+     "nr": 2,
+     "x": 0.5949,
+     "y": 0.1843,
+     "naam": "Proc. coronoideus",
+     "buitenExamen": false
+    },
+    {
+     "nr": 3,
+     "x": 0.1157,
+     "y": 0.2077,
+     "naam": "Incisura radialis",
+     "buitenExamen": false
+    },
+    {
+     "nr": 4,
+     "x": 0.522,
+     "y": 0.2702,
+     "naam": "Tuberositas ulnae",
+     "buitenExamen": false
+    },
+    {
+     "nr": 5,
+     "x": 0.4491,
+     "y": 0.4968,
+     "naam": "Margo interosseus",
+     "buitenExamen": false
+    },
+    {
+     "nr": 6,
+     "x": 0.4699,
+     "y": 0.8874,
+     "naam": "Circumferentia articularis",
+     "buitenExamen": false
+    },
+    {
+     "nr": 7,
+     "x": 0.147,
+     "y": 0.9421,
+     "naam": "Proc. styloideus ulnae",
+     "buitenExamen": false
+    }
+   ],
+   "bron": "THK_osteologie_extremiteiten.ppsx dia 11"
+  },
+  {
+   "id": "THK_osteologie_extremiteiten-s013",
+   "deck": "Osteologie extremiteiten",
+   "regio": "lichaam",
+   "hoofdstuk": "H2",
+   "dia": 13,
+   "bestand": "THK_osteologie_extremiteiten_s013.jpg",
+   "ratio": 0.75,
+   "maskers": [
+    {
+     "x": 0.4375,
+     "y": 0.4141,
+     "w": 0.5,
+     "h": 0.1616
+    }
+   ],
+   "items": [
+    {
+     "nr": 1,
+     "x": 0.4074,
+     "y": 0.0983,
+     "naam": "Circumferentia articularis",
+     "buitenExamen": false
+    },
+    {
+     "nr": 2,
+     "x": 0.397,
+     "y": 0.153,
+     "naam": "Collum radii",
+     "buitenExamen": false
+    },
+    {
+     "nr": 3,
+     "x": 0.4595,
+     "y": 0.2155,
+     "naam": "Tuberositas radii",
+     "buitenExamen": false
+    },
+    {
+     "nr": 4,
+     "x": 0.3553,
+     "y": 0.4733,
+     "naam": "Margo anterior",
+     "buitenExamen": false
+    },
+    {
+     "nr": 5,
+     "x": 0.3241,
+     "y": 0.9577,
+     "naam": "Proc. styloideus radii",
+     "buitenExamen": false
+    }
+   ],
+   "bron": "THK_osteologie_extremiteiten.ppsx dia 13"
+  },
+  {
+   "id": "THK_osteologie_extremiteiten-s014",
+   "deck": "Osteologie extremiteiten",
+   "regio": "lichaam",
+   "hoofdstuk": "H2",
+   "dia": 14,
+   "bestand": "THK_osteologie_extremiteiten_s014.jpg",
+   "ratio": 0.75,
+   "maskers": [
+    {
+     "x": 0.5729,
+     "y": 0.4453,
+     "w": 0.4271,
+     "h": 0.1313
+    }
+   ],
+   "items": [
+    {
+     "nr": 1,
+     "x": 0.1991,
+     "y": 0.7233,
+     "naam": "Os metacarpale",
+     "buitenExamen": false
+    },
+    {
+     "nr": 2,
+     "x": 0.1782,
+     "y": 0.5358,
+     "naam": "Phalanx proximalis",
+     "buitenExamen": false
+    },
+    {
+     "nr": 3,
+     "x": 0.1678,
+     "y": 0.4264,
+     "naam": "Phalanx media",
+     "buitenExamen": false
+    },
+    {
+     "nr": 4,
+     "x": 0.1574,
+     "y": 0.3327,
+     "naam": "Phalanx distalis",
+     "buitenExamen": false
+    }
+   ],
+   "bron": "THK_osteologie_extremiteiten.ppsx dia 14"
+  },
+  {
+   "id": "reeks1-s002",
+   "deck": "Oefenreeks 1",
+   "regio": "lichaam",
+   "hoofdstuk": "H2",
+   "dia": 2,
+   "bestand": "reeks1_s002.jpg",
+   "ratio": 0.6923,
+   "maskers": [],
+   "items": [
+    {
+     "nr": 3,
+     "x": 0.5089,
+     "y": 0.3929,
+     "naam": "Angulus superior",
+     "buitenExamen": false
+    },
+    {
+     "nr": 4,
+     "x": 0.7689,
+     "y": 0.5667,
+     "naam": "Facies costalis; fossa subscapularis",
+     "buitenExamen": false
+    },
+    {
+     "nr": 5,
+     "x": 0.0393,
+     "y": 0.6522,
+     "naam": "Proc. coracoideus",
+     "buitenExamen": false
+    }
+   ],
+   "bron": "reeks1.pptx dia 2"
+  },
+  {
+   "id": "reeks1-s003",
+   "deck": "Oefenreeks 1",
+   "regio": "lichaam",
+   "hoofdstuk": "H2",
+   "dia": 3,
+   "bestand": "reeks1_s003.jpg",
+   "ratio": 0.6923,
+   "maskers": [],
+   "items": [
+    {
+     "nr": 6,
+     "x": 0.422,
+     "y": 0.0482,
+     "naam": "Caput humeri",
+     "buitenExamen": false
+    },
+    {
+     "nr": 7,
+     "x": 0.3976,
+     "y": 0.2428,
+     "naam": "Crista tuberculi minoris",
+     "buitenExamen": false
+    },
+    {
+     "nr": 8,
+     "x": 0.3961,
+     "y": 0.1991,
+     "naam": "Collum chirurgicum",
+     "buitenExamen": false
+    },
+    {
+     "nr": 9,
+     "x": 0.6776,
+     "y": 0.4554,
+     "naam": "Circumferentia articularis",
+     "buitenExamen": false
+    },
+    {
+     "nr": 10,
+     "x": 0.6979,
+     "y": 0.5022,
+     "naam": "Tuberositas radii",
+     "buitenExamen": false
+    }
+   ],
+   "bron": "reeks1.pptx dia 3"
+  },
+  {
+   "id": "reeks1-s004",
+   "deck": "Oefenreeks 1",
+   "regio": "hoofdhals",
+   "hoofdstuk": "H1",
+   "dia": 4,
+   "bestand": "reeks1_s004.jpg",
+   "ratio": 0.6923,
+   "maskers": [],
+   "items": [
+    {
+     "nr": 1,
+     "x": 0.0376,
+     "y": 0.2797,
+     "naam": "facies articularis anterior",
+     "buitenExamen": false
+    },
+    {
+     "nr": 2,
+     "x": 0.388,
+     "y": 0.5442,
+     "naam": "processus spinosus",
+     "buitenExamen": false
+    },
+    {
+     "nr": 3,
+     "x": 0.344,
+     "y": 0.6588,
+     "naam": "sutura sagitalis",
+     "buitenExamen": false
+    },
+    {
+     "nr": 4,
+     "x": 0.1506,
+     "y": 0.6725,
+     "naam": "sutura coronalis",
+     "buitenExamen": false
+    }
+   ],
+   "bron": "reeks1.pptx dia 4"
+  },
+  {
+   "id": "reeks1-s005",
+   "deck": "Oefenreeks 1",
+   "regio": "hoofdhals",
+   "hoofdstuk": "H1",
+   "dia": 5,
+   "bestand": "reeks1_s005.jpg",
+   "ratio": 0.6923,
+   "maskers": [],
+   "items": [
+    {
+     "nr": 5,
+     "x": 0.3623,
+     "y": 0.1227,
+     "naam": "pars orbitalis ossis frontalis",
+     "buitenExamen": false
+    },
+    {
+     "nr": 6,
+     "x": 0.4063,
+     "y": 0.2457,
+     "naam": "ala major ossis sphenoidalis",
+     "buitenExamen": false
+    },
+    {
+     "nr": 7,
+     "x": 0.3384,
+     "y": 0.2456,
+     "naam": "fissura orbitalis superior",
+     "buitenExamen": false
+    },
+    {
+     "nr": 8,
+     "x": 0.6139,
+     "y": 0.4661,
+     "naam": "margo zygomaticus",
+     "buitenExamen": false
+    },
+    {
+     "nr": 9,
+     "x": 0.7675,
+     "y": 0.6498,
+     "naam": "facies temporalis",
+     "buitenExamen": false
+    },
+    {
+     "nr": 10,
+     "x": 0.3175,
+     "y": 0.5369,
+     "naam": "canalis pterygoideus",
+     "buitenExamen": false
+    }
+   ],
+   "bron": "reeks1.pptx dia 5"
+  },
+  {
+   "id": "reeks1-s006",
+   "deck": "Oefenreeks 1",
+   "regio": "hoofdhals",
+   "hoofdstuk": "H1",
+   "dia": 6,
+   "bestand": "reeks1_s006.jpg",
+   "ratio": 0.6923,
+   "maskers": [],
+   "items": [
+    {
+     "nr": 11,
+     "x": 0.5436,
+     "y": 0.3455,
+     "naam": "Processus alveolaris",
+     "buitenExamen": false
+    },
+    {
+     "nr": 12,
+     "x": 0.0531,
+     "y": 0.3496,
+     "naam": "Processus zygomaticus",
+     "buitenExamen": false
+    },
+    {
+     "nr": 13,
+     "x": 0.2802,
+     "y": 0.3414,
+     "naam": "Facies anterior",
+     "buitenExamen": false
+    },
+    {
+     "nr": 14,
+     "x": 0.1426,
+     "y": 0.5484,
+     "naam": "processus coronoideus",
+     "buitenExamen": false
+    },
+    {
+     "nr": 15,
+     "x": 0.4644,
+     "y": 0.496,
+     "naam": "de incisura mandibulae",
+     "buitenExamen": false
+    }
+   ],
+   "bron": "reeks1.pptx dia 6"
+  },
+  {
+   "id": "reeks2-s002",
+   "deck": "Oefenreeks 2",
+   "regio": "lichaam",
+   "hoofdstuk": "H2",
+   "dia": 2,
+   "bestand": "reeks2_s002.jpg",
+   "ratio": 0.6923,
+   "maskers": [],
+   "items": [
+    {
+     "nr": 1,
+     "x": 0.7165,
+     "y": 0.0539,
+     "naam": "acromion",
+     "buitenExamen": false
+    },
+    {
+     "nr": 2,
+     "x": 0.7653,
+     "y": 0.2597,
+     "naam": "cavitas glenoidalis",
+     "buitenExamen": false
+    },
+    {
+     "nr": 3,
+     "x": 0.6522,
+     "y": 0.3939,
+     "naam": "margo lateralis",
+     "buitenExamen": false
+    },
+    {
+     "nr": 4,
+     "x": 0.82,
+     "y": 0.6462,
+     "naam": "facies articularis sternalis",
+     "buitenExamen": false
+    },
+    {
+     "nr": 5,
+     "x": 0.3592,
+     "y": 0.6671,
+     "naam": "sulcus musculis subclavii",
+     "buitenExamen": false
+    }
+   ],
+   "bron": "reeks2.pptx dia 2"
+  },
+  {
+   "id": "reeks2-s003",
+   "deck": "Oefenreeks 2",
+   "regio": "lichaam",
+   "hoofdstuk": "H2",
+   "dia": 3,
+   "bestand": "reeks2_s003.jpg",
+   "ratio": 0.6923,
+   "maskers": [],
+   "items": [
+    {
+     "nr": 6,
+     "x": 0.2817,
+     "y": 0.351,
+     "naam": "fossa olecrani",
+     "buitenExamen": false
+    },
+    {
+     "nr": 7,
+     "x": 0.0639,
+     "y": 0.5087,
+     "naam": "sulcus nervi ulnaris",
+     "buitenExamen": false
+    },
+    {
+     "nr": 8,
+     "x": 0.3179,
+     "y": 0.1017,
+     "naam": "Incisura radialis",
+     "buitenExamen": false
+    },
+    {
+     "nr": 9,
+     "x": 0.6611,
+     "y": 0.2129,
+     "naam": "trochanter major",
+     "buitenExamen": false
+    }
+   ],
+   "bron": "reeks2.pptx dia 3"
+  }
+ ]
+}

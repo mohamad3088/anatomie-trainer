@@ -1,0 +1,1329 @@
+[
+ {
+  "id": "pm:oef:d-drempels",
+  "sectie": "pm3-diagnostische-drempels-d1-tot",
+  "hoofdstuk": "PM3",
+  "bron": "H3 · Diagnostische drempels: D1 tot D4",
+  "concepten": [
+   "ijsberg"
+  ],
+  "type": "koppel",
+  "titel": "Diagnostische drempels D1–D4",
+  "uitleg": "Koppel elk letsel aan de drempel waarop het meegeteld wordt.",
+  "categorieen": [
+   "D1",
+   "D2",
+   "D3",
+   "D4"
+  ],
+  "items": [
+   {
+    "tekst": "Beginnend glazuurletsel (witte vlek), alleen te zien met fijne diagnostiek",
+    "categorie": "D1",
+    "waarom": "Onderaan de ijsberg; reversal mogelijk.",
+    "sectie": "pm3-diagnostische-drempels-d1-tot",
+    "bron": "H3 · Diagnostische drempels"
+   },
+   {
+    "tekst": "Glazuurletsel met oppervlaktedefect",
+    "categorie": "D2",
+    "waarom": "Met fijne visuo-tactiele diagnostiek.",
+    "sectie": "pm3-diagnostische-drempels-d1-tot",
+    "bron": "H3 · Diagnostische drempels"
+   },
+   {
+    "tekst": "Letsel in de dentine (caviteit), de klassieke epidemiologische drempel",
+    "categorie": "D3",
+    "waarom": "D3MFT.",
+    "sectie": "pm3-diagnostische-drempels-d1-tot",
+    "bron": "H3 · Diagnostische drempels"
+   },
+   {
+    "tekst": "Letsel tot in de pulpa",
+    "categorie": "D4",
+    "waarom": "Bovenaan de ijsberg.",
+    "sectie": "pm3-diagnostische-drempels-d1-tot",
+    "bron": "H3 · Diagnostische drempels"
+   }
+  ],
+  "mc": [
+   {
+    "id": "pm:oef:d-drempels.mc1",
+    "sectie": "pm3-ijsbergfenomeen",
+    "hoofdstuk": "PM3",
+    "bron": "H3 · Het ijsbergfenomeen (de Pitts-berg)",
+    "concepten": [
+     "ijsberg"
+    ],
+    "vraag": "Een epidemiologische studie telt alleen letsels vanaf D3. Wat is het gevolg voor de gemeten cariësprevalentie?",
+    "opties": [
+     {
+      "tekst": "Ze overschat de ziektelast, omdat ook pulpaletsels meetellen.",
+      "juist": false,
+      "waarom": "Pulpaletsels (D4) zijn een klein deel; het probleem is wat je niet telt."
+     },
+     {
+      "tekst": "Ze geeft de volledige ziektelast, want D1-letsels zijn geen cariës.",
+      "juist": false,
+      "waarom": "D1-letsels zijn wel cariës, en net de omkeerbare."
+     },
+     {
+      "tekst": "Ze maakt vergelijking met andere studies altijd onmogelijk.",
+      "juist": false,
+      "waarom": "Vergelijken kan als de andere studies dezelfde criteria gebruiken."
+     },
+     {
+      "tekst": "Ze onderschat de werkelijke ziektelast, omdat de initiële letsels onder de waterlijn niet meetellen.",
+      "juist": true
+     },
+     {
+      "tekst": "Ze meet dan de cariësactiviteit in plaats van de cariëservaring.",
+      "juist": false,
+      "waarom": "Activiteit vraagt twee metingen, los van de drempel."
+     }
+    ],
+    "uitleg": ""
+   },
+   {
+    "id": "pm:oef:d-drempels.mc2",
+    "sectie": "pm3-ijsbergfenomeen",
+    "hoofdstuk": "PM3",
+    "bron": "H3 · Het ijsbergfenomeen (de Pitts-berg)",
+    "concepten": [
+     "ijsberg"
+    ],
+    "vraag": "Wat is de belangrijkste implicatie van het ijsbergfenomeen voor de dagelijkse praktijk?",
+    "opties": [
+     {
+      "tekst": "Je hoeft alleen caviteiten te behandelen, want beginnende letsels genezen vanzelf.",
+      "juist": false,
+      "waarom": "Ze kunnen stoppen of herstellen, maar alleen met preventie (fluoride, hygiëne, voeding)."
+     },
+     {
+      "tekst": "Je moet elke witte vlek meteen restaureren.",
+      "juist": false,
+      "waarom": "Onderwaterletsels pak je net niet-operatief aan."
+     },
+     {
+      "tekst": "Radiografie is overbodig zolang je goed kijkt.",
+      "juist": false,
+      "waarom": "Waar nodig zijn bitewings nodig om letsels onder de waterlijn te vinden."
+     },
+     {
+      "tekst": "De DMF-score is het beste instrument om individuele risico's te voorspellen.",
+      "juist": false,
+      "waarom": "Het ijsbergfenomeen toont net dat de DMF de onderwaterletsels mist."
+     },
+     {
+      "tekst": "Een patiënt 'zonder gaatjes' kan actieve beginnende letsels hebben die nog omkeerbaar zijn en die je preventief aanpakt.",
+      "juist": true
+     }
+    ],
+    "uitleg": ""
+   }
+  ]
+ },
+ {
+  "id": "pm:oef:embrasure",
+  "sectie": "pm6-welk-hulpmiddel-voor-welke",
+  "hoofdstuk": "PM6",
+  "bron": "H6 · Welk hulpmiddel voor welke ruimte?",
+  "concepten": [
+   "interdentaal"
+  ],
+  "type": "koppel",
+  "titel": "Interdentale ruimte en hulpmiddel",
+  "uitleg": "Koppel de situatie aan het passende hulpmiddel.",
+  "categorieen": [
+   "Tandzijde of tape",
+   "Klein interdentaal borsteltje",
+   "Groot interdentaal borsteltje",
+   "Soft-pick",
+   "Superfloss"
+  ],
+  "items": [
+   {
+    "tekst": "Type I: de papil vult de ruimte volledig",
+    "categorie": "Tandzijde of tape",
+    "waarom": "Smal contact, intacte papil.",
+    "sectie": "pm6-welk-hulpmiddel-voor-welke",
+    "bron": "H6 · Welk hulpmiddel voor welke ruimte?"
+   },
+   {
+    "tekst": "Type II: de papil is deels verdwenen",
+    "categorie": "Klein interdentaal borsteltje",
+    "waarom": "Lichte recessie.",
+    "sectie": "pm6-welk-hulpmiddel-voor-welke",
+    "bron": "H6 · Welk hulpmiddel voor welke ruimte?"
+   },
+   {
+    "tekst": "Type III: grote open ruimte, wortel bloot",
+    "categorie": "Groot interdentaal borsteltje",
+    "waarom": "Recessie, wortelcariës (Maria).",
+    "sectie": "pm6-welk-hulpmiddel-voor-welke",
+    "bron": "H6 · Welk hulpmiddel voor welke ruimte?"
+   },
+   {
+    "tekst": "Gevoelige papil, beginner of implantaat",
+    "categorie": "Soft-pick",
+    "waarom": "Atraumatisch en implantaatvriendelijk.",
+    "sectie": "pm6-welk-hulpmiddel-voor-welke",
+    "bron": "H6 · Welk hulpmiddel voor welke ruimte?"
+   },
+   {
+    "tekst": "Smal contact onder een brug",
+    "categorie": "Superfloss",
+    "waarom": "Threader onder brug of bij beugel.",
+    "sectie": "pm6-welk-hulpmiddel-voor-welke",
+    "bron": "H6 · Welk hulpmiddel voor welke ruimte?"
+   }
+  ],
+  "mc": []
+ },
+ {
+  "id": "pm:oef:werkzame-stoffen",
+  "sectie": "pm6-wat-doen-werkzame-stoffen",
+  "hoofdstuk": "PM6",
+  "bron": "H6 · Wat doen de werkzame stoffen?",
+  "concepten": [
+   "tandpasta-additieven"
+  ],
+  "type": "koppel",
+  "titel": "Werkzame stof en werking in tandpasta",
+  "uitleg": "Koppel de werkzame stof aan wat ze doet.",
+  "categorieen": [
+   "Anticariës",
+   "Anti-plaque/gingivitis",
+   "Anti-tandsteen",
+   "Gevoeligheid: zenuw",
+   "Gevoeligheid: tubuli",
+   "Whitening (extrinsiek)"
+  ],
+  "items": [
+   {
+    "tekst": "Fluoride",
+    "categorie": "Anticariës",
+    "waarom": "De basis bij iedereen.",
+    "sectie": "pm6-wat-doen-werkzame-stoffen",
+    "bron": "H6 · Wat doen de werkzame stoffen?"
+   },
+   {
+    "tekst": "Gestabiliseerd tinfluoride",
+    "categorie": "Anti-plaque/gingivitis",
+    "waarom": "Anti-biofilm; ook tubuli-afsluiting en anti-erosie.",
+    "sectie": "pm6-tegen-plaque-gingivitis",
+    "bron": "H6 · Tegen plaque en gingivitis (Sam)"
+   },
+   {
+    "tekst": "Pyrofosfaat met copolymeer",
+    "categorie": "Anti-tandsteen",
+    "waarom": "Grootste effect op tandsteenvorming.",
+    "sectie": "pm6-tegen-plaque-gingivitis",
+    "bron": "H6 · Anti-tandsteen"
+   },
+   {
+    "tekst": "Kaliumnitraat",
+    "categorie": "Gevoeligheid: zenuw",
+    "waarom": "Depolariseert de zenuwuiteinden.",
+    "sectie": "pm6-twee-strategieen",
+    "bron": "H6 · Twee strategieën"
+   },
+   {
+    "tekst": "Arginine + calciumcarbonaat",
+    "categorie": "Gevoeligheid: tubuli",
+    "waarom": "Laag die de open tubuli afsluit.",
+    "sectie": "pm6-twee-strategieen",
+    "bron": "H6 · Twee strategieën"
+   },
+   {
+    "tekst": "Blauw covarine",
+    "categorie": "Whitening (extrinsiek)",
+    "waarom": "Tijdelijke optische witheid.",
+    "sectie": "pm6-whitening-tandpasta",
+    "bron": "H6 · Whitening-tandpasta"
+   },
+   {
+    "tekst": "Zinkcitraat",
+    "categorie": "Anti-tandsteen",
+    "waarom": "Remt tandsteenvorming, beïnvloedt ook VSC.",
+    "sectie": "pm6-tegen-plaque-gingivitis",
+    "bron": "H6 · Tegen plaque en gingivitis"
+   }
+  ],
+  "mc": [
+   {
+    "id": "pm:oef:werkzame-stoffen.mc1",
+    "sectie": "pm6-tegen-plaque-gingivitis",
+    "hoofdstuk": "PM6",
+    "bron": "H6 · Anti-tandsteen",
+    "concepten": [
+     "tandpasta-additieven"
+    ],
+    "vraag": "Welke ingrediënten in tandpasta helpen tegen de vorming van tandsteen?",
+    "opties": [
+     {
+      "tekst": "Kaliumnitraat en strontiumchloride",
+      "juist": false,
+      "waarom": "Die werken tegen dentinegevoeligheid."
+     },
+     {
+      "tekst": "Natriumlaurylsulfaat (SLS) en cocamidopropylbetaïne als schuimers",
+      "juist": false,
+      "waarom": "Dat zijn schuimmiddelen."
+     },
+     {
+      "tekst": "Silica en calciumcarbonaat",
+      "juist": false,
+      "waarom": "Dat zijn schuurmiddelen."
+     },
+     {
+      "tekst": "Pyrofosfaten (eventueel met copolymeer) en zinkzouten",
+      "juist": true
+     },
+     {
+      "tekst": "Glycerol en sorbitol",
+      "juist": false,
+      "waarom": "Dat zijn bevochtigers."
+     }
+    ],
+    "uitleg": ""
+   }
+  ]
+ },
+ {
+  "id": "pm:oef:voorschrift-vier",
+  "sectie": "pm6-volledige-voorschrift-voor-vier",
+  "hoofdstuk": "PM6",
+  "bron": "H6 · Het volledige voorschrift voor de vier patiënten",
+  "concepten": [
+   "speciale-monden"
+  ],
+  "type": "tabel",
+  "titel": "Het voorschrift voor de vier patiënten",
+  "uitleg": "Welke tandpasta past bij welke patiënt?",
+  "categorieen": [
+   "Lucas (3)",
+   "Sam (15, beugel)",
+   "Noor (19, erosie)",
+   "Maria (72, droge mond)"
+  ],
+  "items": [
+   {
+    "tekst": "1000 ppm, rijstkorrel; CPP-ACP op ontkalkingen",
+    "categorie": "Lucas (3)",
+    "waarom": "Kind met cariës.",
+    "sectie": "pm6-volledige-voorschrift-voor-vier",
+    "bron": "H6 · Voorschrift"
+   },
+   {
+    "tekst": "1450 ppm, gestabiliseerd SnF₂ of zink, anti-plaque/gingivitis",
+    "categorie": "Sam (15, beugel)",
+    "waarom": "Bloedend tandvlees, witte vlekken.",
+    "sectie": "pm6-volledige-voorschrift-voor-vier",
+    "bron": "H6 · Voorschrift"
+   },
+   {
+    "tekst": "1450 ppm, lage RDA, anti-erosie (Sn/AmF), geen whitening",
+    "categorie": "Noor (19, erosie)",
+    "waarom": "Erosie, gevoelige tandhalzen.",
+    "sectie": "pm6-volledige-voorschrift-voor-vier",
+    "bron": "H6 · Voorschrift"
+   },
+   {
+    "tekst": "Hoge fluoride (5000 ppm op voorschrift), SLS-vrij, betaïne, lage RDA",
+    "categorie": "Maria (72, droge mond)",
+    "waarom": "Wortelcariës en xerostomie.",
+    "sectie": "pm6-volledige-voorschrift-voor-vier",
+    "bron": "H6 · Voorschrift"
+   },
+   {
+    "tekst": "Orthoborstel met V-profiel en interdentaal borsteltje",
+    "categorie": "Sam (15, beugel)",
+    "waarom": "Rond de blokjes.",
+    "sectie": "pm6-volledige-voorschrift-voor-vier",
+    "bron": "H6 · Voorschrift"
+   },
+   {
+    "tekst": "Elektrische borstel met ronde kop, groot interdentaal borsteltje, recall om de 3 maanden",
+    "categorie": "Maria (72, droge mond)",
+    "waarom": "Artritis en recessie.",
+    "sectie": "pm6-volledige-voorschrift-voor-vier",
+    "bron": "H6 · Voorschrift"
+   },
+   {
+    "tekst": "Zachte borstel, niet meteen poetsen na zuur, niet vaker reinigen",
+    "categorie": "Noor (19, erosie)",
+    "waarom": "Glazuur beschermen en oorzaak aanpakken.",
+    "sectie": "pm6-volledige-voorschrift-voor-vier",
+    "bron": "H6 · Voorschrift"
+   }
+  ],
+  "mc": [
+   {
+    "id": "pm:oef:voorschrift-vier.mc1",
+    "sectie": "pm6-droge-mond-welke-tandpasta",
+    "hoofdstuk": "PM6",
+    "bron": "H6 · Droge mond: welke tandpasta? (Maria)",
+    "concepten": [
+     "speciale-monden",
+     "xerostomie"
+    ],
+    "teControleren": true,
+    "twijfel": "H6/H7 noemen 5000 ppm op voorschrift voor Maria; H10 zegt dat 5000 ppm niet op de Belgische markt is (gel 12.500 ppm of 1450 ppm + lak). Nakijken welke de prof verwacht; tot dan niet in het proefexamen.",
+    "vraag": "Maria (72) heeft een droge mond na bestraling, wortelcariës en aften. Welke tandpasta past het best?",
+    "opties": [
+     {
+      "tekst": "Een kindertandpasta van 1000 ppm, omdat die milder is",
+      "juist": false,
+      "waarom": "Bij hoog risico is net hogere fluoride nodig."
+     },
+     {
+      "tekst": "Hoge fluoride op voorschrift, SLS-vrij, met een milde schuimer en een lage RDA",
+      "juist": true
+     },
+     {
+      "tekst": "Een whitening-tandpasta met hoge RDA om de verkleurde wortels te reinigen en op te frissen",
+      "juist": false,
+      "waarom": "Bij een droge mond en blootliggende wortels: lage RDA, geen whitening."
+     },
+     {
+      "tekst": "Een fluoridevrije hydroxyapatietpasta",
+      "juist": false,
+      "waarom": "Fluoride is altijd nodig, en hoger bij hoog risico."
+     },
+     {
+      "tekst": "Een gewone 1450 ppm-pasta met SLS en sterke mint",
+      "juist": false,
+      "waarom": "SLS kan het droge slijmvlies irriteren en aften uitlokken; kies een milde smaak."
+     }
+    ],
+    "uitleg": ""
+   },
+   {
+    "id": "pm:oef:voorschrift-vier.mc2",
+    "sectie": "pm6-praktisch-advies-voor-noor",
+    "hoofdstuk": "PM6",
+    "bron": "H6 · Praktisch advies voor Noor",
+    "concepten": [
+     "speciale-monden",
+     "rda"
+    ],
+    "vraag": "Noor (19) heeft erosie en gevoelige tandhalzen en gebruikt een houtskool-whiteningpasta. Wat adviseer je voor haar tandpasta?",
+    "opties": [
+     {
+      "tekst": "5000 ppm op voorschrift, want extra fluoride beschermt het sterkst tegen erosie",
+      "juist": false,
+      "waarom": "Het nut van extra fluoride tegen erosie is niet overtuigend; 1450 ppm blijft de standaard."
+     },
+     {
+      "tekst": "Een whiteningpasta blijven gebruiken maar minder vaak",
+      "juist": false,
+      "waarom": "Vermijd harde whiteningpasta's bij tandslijtage."
+     },
+     {
+      "tekst": "Een pasta met hoge RDA om de verweekte laag weg te schuren",
+      "juist": false,
+      "waarom": "Een hoge RDA versnelt het weefselverlies."
+     },
+     {
+      "tekst": "1450 ppm met lage RDA en een tin- of aminefluorideformule, zonder whitening",
+      "juist": true
+     },
+     {
+      "tekst": "Een CHX-tandpasta voor dagelijks gebruik",
+      "juist": false,
+      "waarom": "CHX in tandpasta heeft weinig bewijs en verkleurt; erosie is geen biofilmprobleem."
+     }
+    ],
+    "uitleg": ""
+   }
+  ]
+ },
+ {
+  "id": "pm:oef:tf-groepen",
+  "sectie": "pm7-tf-index",
+  "hoofdstuk": "PM7",
+  "bron": "H7 · De TF-index (Thylstrup-Fejerskov)",
+  "concepten": [
+   "fluorose"
+  ],
+  "type": "sorteer",
+  "titel": "TF-index: mild, matig of ernstig?",
+  "uitleg": "Sorteer het klinische beeld in de juiste groep.",
+  "categorieen": [
+   "Mild (TF 1–3)",
+   "Matig (TF 4–6)",
+   "Ernstig (TF 7–9)"
+  ],
+  "items": [
+   {
+    "tekst": "Dunne witte lijnen langs de perikymata",
+    "categorie": "Mild (TF 1–3)",
+    "waarom": "TF 1.",
+    "sectie": "pm7-tf-index",
+    "bron": "H7 · De TF-index (Thylstrup-Fejerskov)"
+   },
+   {
+    "tekst": "Sneeuwkapjes op de knobbels en wolkige zones",
+    "categorie": "Mild (TF 1–3)",
+    "waarom": "TF 2.",
+    "sectie": "pm7-tf-index",
+    "bron": "H7 · De TF-index (Thylstrup-Fejerskov)"
+   },
+   {
+    "tekst": "Samenvloeiende opaciteiten met nog witte lijnen tussenin",
+    "categorie": "Mild (TF 1–3)",
+    "waarom": "TF 3.",
+    "sectie": "pm7-tf-index",
+    "bron": "H7 · De TF-index (Thylstrup-Fejerskov)"
+   },
+   {
+    "tekst": "Volledig krijtwit oppervlak zonder putjes",
+    "categorie": "Matig (TF 4–6)",
+    "waarom": "TF 4.",
+    "sectie": "pm7-tf-index",
+    "bron": "H7 · De TF-index (Thylstrup-Fejerskov)"
+   },
+   {
+    "tekst": "Opaalwit met ronde putjes kleiner dan 2 mm",
+    "categorie": "Matig (TF 4–6)",
+    "waarom": "TF 5.",
+    "sectie": "pm7-tf-index",
+    "bron": "H7 · De TF-index (Thylstrup-Fejerskov)"
+   },
+   {
+    "tekst": "Putjes versmolten tot horizontale banden",
+    "categorie": "Matig (TF 4–6)",
+    "waarom": "TF 6.",
+    "sectie": "pm7-tf-index",
+    "bron": "H7 · De TF-index (Thylstrup-Fejerskov)"
+   },
+   {
+    "tekst": "Verlies van buitenste glazuur over minder dan de helft van het oppervlak",
+    "categorie": "Ernstig (TF 7–9)",
+    "waarom": "TF 7.",
+    "sectie": "pm7-tf-index",
+    "bron": "H7 · De TF-index (Thylstrup-Fejerskov)"
+   },
+   {
+    "tekst": "Verlies van het grootste deel van het glazuur met vormverandering",
+    "categorie": "Ernstig (TF 7–9)",
+    "waarom": "TF 9.",
+    "sectie": "pm7-tf-index",
+    "bron": "H7 · De TF-index (Thylstrup-Fejerskov)"
+   }
+  ],
+  "mc": [
+   {
+    "id": "pm:oef:tf-groepen.mc1",
+    "sectie": "pm7-tf-index",
+    "hoofdstuk": "PM7",
+    "bron": "H7 · De TF-index (Thylstrup-Fejerskov)",
+    "concepten": [
+     "fluorose"
+    ],
+    "vraag": "Een tand is volledig krijtwit en opaak, zonder putjes of glazuurverlies. Waar situeer je dat op de TF-index?",
+    "opties": [
+     {
+      "tekst": "Mild (TF 1)",
+      "juist": false,
+      "waarom": "TF 1 zijn dunne witte lijnen."
+     },
+     {
+      "tekst": "Ernstig (TF 9)",
+      "juist": false,
+      "waarom": "Ernstig betekent glazuurverlies en vormverandering."
+     },
+     {
+      "tekst": "Ernstig (TF 7)",
+      "juist": false,
+      "waarom": "TF 7 is verlies van buitenste glazuur."
+     },
+     {
+      "tekst": "Mild (TF 2)",
+      "juist": false,
+      "waarom": "TF 2 zijn wolkige zones en sneeuwkapjes."
+     },
+     {
+      "tekst": "Matig (TF 4)",
+      "juist": true
+     }
+    ],
+    "uitleg": ""
+   }
+  ]
+ },
+ {
+  "id": "pm:oef:fluoridezone",
+  "sectie": "pm7-oplosbaarheidsdiagram-twee-drempels",
+  "hoofdstuk": "PM7",
+  "bron": "H7 · Het oplosbaarheidsdiagram: twee drempels",
+  "concepten": [
+   "oplosbaarheidsdiagram"
+  ],
+  "type": "sorteer",
+  "titel": "Cariëszone of erosiezone?",
+  "uitleg": "In welke zone van het oplosbaarheidsdiagram valt de situatie?",
+  "categorieen": [
+   "Veilig (> 5,5)",
+   "Cariëszone (5,5–4,5)",
+   "Erosiezone (< 4,5)"
+  ],
+  "items": [
+   {
+    "tekst": "Plaque-pH ± 5 na een suikerinname (Lucas)",
+    "categorie": "Cariëszone (5,5–4,5)",
+    "waarom": "Fluoride helpt hier.",
+    "sectie": "pm7-oplosbaarheidsdiagram-twee-drempels",
+    "bron": "H7 · Het oplosbaarheidsdiagram: twee drempels"
+   },
+   {
+    "tekst": "Citroenwater met pH ± 3 (Noor)",
+    "categorie": "Erosiezone (< 4,5)",
+    "waarom": "Ook FAp lost op.",
+    "sectie": "pm7-oplosbaarheidsdiagram-twee-drempels",
+    "bron": "H7 · Het oplosbaarheidsdiagram: twee drempels"
+   },
+   {
+    "tekst": "Frisdrank met pH 2,5",
+    "categorie": "Erosiezone (< 4,5)",
+    "waarom": "Fluoride helpt weinig.",
+    "sectie": "pm7-oplosbaarheidsdiagram-twee-drempels",
+    "bron": "H7 · Het oplosbaarheidsdiagram: twee drempels"
+   },
+   {
+    "tekst": "Speeksel na het herstel van de pH (pH 7)",
+    "categorie": "Veilig (> 5,5)",
+    "waarom": "Oververzadigd: remineralisatie en tandsteenvorming.",
+    "sectie": "pm7-oplosbaarheidsdiagram-twee-drempels",
+    "bron": "H7 · Het oplosbaarheidsdiagram: twee drempels"
+   }
+  ],
+  "mc": []
+ },
+ {
+  "id": "pm:oef:vier-fluoride",
+  "sectie": "pm7-vier-fluoridevoorschriften",
+  "hoofdstuk": "PM7",
+  "bron": "H7 · De vier fluoridevoorschriften",
+  "concepten": [
+   "fluoride-advies"
+  ],
+  "teControleren": true,
+  "twijfel": "H6/H7 noemen 5000 ppm op voorschrift voor Maria; H10 zegt dat 5000 ppm niet op de Belgische markt is (gel 12.500 ppm of 1450 ppm + lak). Nakijken welke de prof verwacht; tot dan niet in het proefexamen.",
+  "type": "tabel",
+  "titel": "De vier fluoridevoorschriften",
+  "uitleg": "Welk voorschrift hoort bij welke patiënt?",
+  "categorieen": [
+   "Lucas (3)",
+   "Sam (15)",
+   "Noor (19)",
+   "Maria (72)"
+  ],
+  "items": [
+   {
+    "tekst": "Erwt 2× per dag, bij hoog risico 1450 ppm verdedigbaar; tube buiten bereik",
+    "categorie": "Lucas (3)",
+    "waarom": "ECC, at al een halve tube.",
+    "sectie": "pm7-vier-fluoridevoorschriften",
+    "bron": "H7 · Voorschriften"
+   },
+   {
+    "tekst": "1450 ppm plus eventueel dagelijkse NaF-spoeling 0,05%; lak 2–4× per jaar",
+    "categorie": "Sam (15)",
+    "waarom": "Beugel, witte vlekken.",
+    "sectie": "pm7-vier-fluoridevoorschriften",
+    "bron": "H7 · Voorschriften"
+   },
+   {
+    "tekst": "Zure dranken verminderen; extra fluoride in de praktijk heeft weinig effect",
+    "categorie": "Noor (19)",
+    "waarom": "Erosie.",
+    "sectie": "pm7-vier-fluoridevoorschriften",
+    "bron": "H7 · Voorschriften"
+   },
+   {
+    "tekst": "5000 ppm dagelijks of wekelijks een gel, lak om de 2–3 maanden",
+    "categorie": "Maria (72)",
+    "waarom": "Droge mond, wortelcariës.",
+    "sectie": "pm7-vier-fluoridevoorschriften",
+    "bron": "H7 · Voorschriften"
+   }
+  ],
+  "mc": []
+ },
+ {
+  "id": "pm:oef:zoetstoffen-sorteer",
+  "sectie": "pm8-overzicht",
+  "hoofdstuk": "PM8",
+  "bron": "H8 · Het overzicht",
+  "concepten": [
+   "zoetstoffen"
+  ],
+  "type": "sorteer",
+  "titel": "Hoe cariogeen is deze zoetstof?",
+  "uitleg": "Sorteer naar cariogeniciteit.",
+  "categorieen": [
+   "Cariogeen",
+   "Laag of niet-cariogeen"
+  ],
+  "items": [
+   {
+    "tekst": "Maltodextrine",
+    "categorie": "Cariogeen",
+    "waarom": "Glucosepolymeer; behandel als vrije suiker.",
+    "sectie": "pm8-sucrosevervangers-prebiotica",
+    "bron": "H8 · Sucrosevervangers en prebiotica"
+   },
+   {
+    "tekst": "Fructo-oligosachariden (FOS)",
+    "categorie": "Cariogeen",
+    "waarom": "Experimenteel even cariogeen als sucrose.",
+    "sectie": "pm8-sucrosevervangers-prebiotica",
+    "bron": "H8 · Sucrosevervangers en prebiotica"
+   },
+   {
+    "tekst": "Glucosestroop",
+    "categorie": "Cariogeen",
+    "waarom": "Glucosepolymeer.",
+    "sectie": "pm8-sucrosevervangers-prebiotica",
+    "bron": "H8 · Sucrosevervangers en prebiotica"
+   },
+   {
+    "tekst": "Sucrose",
+    "categorie": "Cariogeen",
+    "waarom": "Disacharide.",
+    "sectie": "pm8-overzicht",
+    "bron": "H8 · Het overzicht"
+   },
+   {
+    "tekst": "Xylitol",
+    "categorie": "Laag of niet-cariogeen",
+    "waarom": "Niet gefermenteerd.",
+    "sectie": "pm8-niet-cariogene-zoetstoffen-intens",
+    "bron": "H8 · Niet-cariogene zoetstoffen: intens of bulk"
+   },
+   {
+    "tekst": "Sorbitol",
+    "categorie": "Laag of niet-cariogeen",
+    "waarom": "Traag gefermenteerd.",
+    "sectie": "pm8-niet-cariogene-zoetstoffen-intens",
+    "bron": "H8 · Niet-cariogene zoetstoffen: intens of bulk"
+   },
+   {
+    "tekst": "Stevia",
+    "categorie": "Laag of niet-cariogeen",
+    "waarom": "Intense zoetstof.",
+    "sectie": "pm8-niet-cariogene-zoetstoffen-intens",
+    "bron": "H8 · Niet-cariogene zoetstoffen: intens of bulk"
+   },
+   {
+    "tekst": "Tagatose",
+    "categorie": "Laag of niet-cariogeen",
+    "waarom": "Lijkt op galactose; niet-cariogeen beschouwd.",
+    "sectie": "pm8-sucrosevervangers-prebiotica",
+    "bron": "H8 · Sucrosevervangers en prebiotica"
+   },
+   {
+    "tekst": "Inuline",
+    "categorie": "Laag of niet-cariogeen",
+    "waarom": "Bulking agent: alleen volume.",
+    "sectie": "pm8-overzicht",
+    "bron": "H8 · Het overzicht"
+   }
+  ],
+  "mc": [
+   {
+    "id": "pm:oef:zoetstoffen-sorteer.mc1",
+    "sectie": "pm8-sucrosevervangers-prebiotica",
+    "hoofdstuk": "PM8",
+    "bron": "H8 · Glucosepolymeren (maltodextrine)",
+    "concepten": [
+     "maltodextrine"
+    ],
+    "vraag": "Een sportdrank met het label 'suikervrij' bevat maltodextrine. Hoe beoordeel je die voor de tanden?",
+    "opties": [
+     {
+      "tekst": "Als veilig, want er zit geen sucrose in.",
+      "juist": false,
+      "waarom": "Suikervrij betekent alleen vrij van sucrose."
+     },
+     {
+      "tekst": "Als niet-cariogeen, want maltodextrine is een polyol.",
+      "juist": false,
+      "waarom": "Maltodextrine is een glucosepolymeer, geen polyol."
+     },
+     {
+      "tekst": "Als bacteriostatisch tegen S. mutans, zoals xylitol.",
+      "juist": false,
+      "waarom": "Maltodextrine wordt net gefermenteerd."
+     },
+     {
+      "tekst": "Als enkel een bulking agent zonder invloed op de plaque-pH.",
+      "juist": false,
+      "waarom": "Bulking agents zijn bv. inuline en polydextrose."
+     },
+     {
+      "tekst": "Als potentieel cariogeen: behandel maltodextrine in je advies zoals vrije suiker.",
+      "juist": true
+     }
+    ],
+    "uitleg": ""
+   }
+  ]
+ },
+ {
+  "id": "pm:oef:zes-kleuren",
+  "sectie": "pm10-zes-casussen",
+  "hoofdstuk": "PM10",
+  "bron": "H10 · De zes casussen",
+  "concepten": [
+   "traffic-light"
+  ],
+  "type": "koppel",
+  "titel": "Welke kleur voor welke patiënt?",
+  "uitleg": "Koppel de casus aan de kleur van het verkeerslicht.",
+  "categorieen": [
+   "Groen",
+   "Geel",
+   "Rood"
+  ],
+  "items": [
+   {
+    "tekst": "Lucas (3): actieve ECC, sap 's nachts, niemand poetst na",
+    "categorie": "Geel",
+    "waarom": "Alles veranderbaar via de ouders.",
+    "sectie": "pm10-zes-casussen",
+    "bron": "H10 · De zes casussen"
+   },
+   {
+    "tekst": "Sam (15): witte vlekken rond brackets, energiedrank, poetst haastig",
+    "categorie": "Geel",
+    "waarom": "Plaque, fluoride en dieet zijn aan te pakken.",
+    "sectie": "pm10-zes-casussen",
+    "bron": "H10 · De zes casussen"
+   },
+   {
+    "tekst": "Noor (19): erosie, geen actieve cariës",
+    "categorie": "Groen",
+    "waarom": "Groen voor cariës; erosie apart.",
+    "sectie": "pm10-zes-casussen",
+    "bron": "H10 · De zes casussen"
+   },
+   {
+    "tekst": "Maria (72): actieve wortelcariës, droge mond door noodzakelijke medicatie",
+    "categorie": "Rood",
+    "waarom": "Niet-veranderbare factor.",
+    "sectie": "pm10-zes-casussen",
+    "bron": "H10 · De zes casussen"
+   },
+   {
+    "tekst": "Jan (58): radiotherapie van hoofd en hals binnen 3 weken",
+    "categorie": "Rood",
+    "waarom": "Blijvend verminderde speekselvloed.",
+    "sectie": "pm10-zes-casussen",
+    "bron": "H10 · De zes casussen"
+   },
+   {
+    "tekst": "Yasmine (22): twee nieuwe approximale laesies, energiedrank in de examenperiode",
+    "categorie": "Geel",
+    "waarom": "Dieet en interdentale reiniging zijn veranderbaar.",
+    "sectie": "pm10-zes-casussen",
+    "bron": "H10 · De zes casussen"
+   },
+   {
+    "tekst": "Actieve laesies zonder aanwijsbare risicofactor",
+    "categorie": "Rood",
+    "waarom": "Actief zonder oorzaak is rood.",
+    "sectie": "pm10-drie-rijstroken",
+    "bron": "H10 · De drie rijstroken"
+   },
+   {
+    "tekst": "Alleen inactieve, glanzende restletsels",
+    "categorie": "Groen",
+    "waarom": "Geen actieve laesies.",
+    "sectie": "pm10-drie-rijstroken",
+    "bron": "H10 · De drie rijstroken"
+   }
+  ],
+  "mc": [
+   {
+    "id": "pm:oef:zes-kleuren.mc1",
+    "sectie": "pm10-zes-casussen",
+    "hoofdstuk": "PM10",
+    "bron": "H10 · De zes casussen",
+    "concepten": [
+     "radiotherapie"
+    ],
+    "vraag": "Jan (58) krijgt over drie weken radiotherapie voor een orofarynxcarcinoom. Welke maatregel hoort vóór de bestraling?",
+    "opties": [
+     {
+      "tekst": "Wachten met extracties tot na de bestraling, als de mond en het tandvlees hersteld zijn",
+      "juist": false,
+      "waarom": "Na bestraling is er risico op osteoradionecrose; saneer vooraf."
+     },
+     {
+      "tekst": "Alleen een rookstopadvies geven en de rest plannen na de bestraling",
+      "juist": false,
+      "waarom": "Het plan start vóór de bestraling."
+     },
+     {
+      "tekst": "Een alcoholhoudende spoeling voorschrijven tijdens de bestraling",
+      "juist": false,
+      "waarom": "Geen alcoholhoudende spoelmiddelen; wel een zout-sodaspoeling."
+     },
+     {
+      "tekst": "Een gewone recall om de 12 maanden afspreken",
+      "juist": false,
+      "waarom": "Tijdens bestraling om de 2–3 weken."
+     },
+     {
+      "tekst": "Niet-behoudbare tanden nu extraheren en starten met dagelijks fluoridegel in mallen",
+      "juist": true
+     }
+    ],
+    "uitleg": ""
+   },
+   {
+    "id": "pm:oef:zes-kleuren.mc2",
+    "sectie": "pm10-zes-casussen",
+    "hoofdstuk": "PM10",
+    "bron": "H10 · De zes casussen",
+    "concepten": [
+     "cpp-acp-caseine",
+     "zorgplan"
+    ],
+    "vraag": "Yasmine (22) heeft een koemelkeiwitallergie en twee nieuwe approximale laesies. Welk product vermijd je?",
+    "opties": [
+     {
+      "tekst": "Een fluoridetandpasta van 1450 ppm zonder melkeiwit",
+      "juist": false,
+      "waarom": "Die is net aangewezen."
+     },
+     {
+      "tekst": "Interdentale ragers in de juiste maat",
+      "juist": false,
+      "waarom": "Die zijn aangewezen bij approximale laesies."
+     },
+     {
+      "tekst": "Suikervrije kauwgom na een snack",
+      "juist": false,
+      "waarom": "Dat mag."
+     },
+     {
+      "tekst": "Een gewone fluoridelak zonder CPP-ACP",
+      "juist": false,
+      "waarom": "Die is net de keuze voor haar."
+     },
+     {
+      "tekst": "Een fluoridelak met CPP-ACP",
+      "juist": true
+     }
+    ],
+    "uitleg": ""
+   }
+  ]
+ },
+ {
+  "id": "pm:oef:federaal-vlaams",
+  "sectie": "pm12-federaal-tegenover-gemeenschappen",
+  "hoofdstuk": "PM12",
+  "bron": "H12 · Federaal tegenover gemeenschappen",
+  "concepten": [
+   "bevoegdheden"
+  ],
+  "type": "sorteer",
+  "titel": "Federaal of Vlaams?",
+  "uitleg": "Sorteer de bevoegdheid.",
+  "categorieen": [
+   "Federaal",
+   "Vlaanderen (gemeenschap)"
+  ],
+  "items": [
+   {
+    "tekst": "Terugbetaling van tandzorg",
+    "categorie": "Federaal",
+    "waarom": "RIZIV.",
+    "sectie": "pm12-federaal-tegenover-gemeenschappen",
+    "bron": "H12 · Federaal tegenover gemeenschappen"
+   },
+   {
+    "tekst": "Nomenclatuur en RIZIV-conventies",
+    "categorie": "Federaal",
+    "waarom": "Individuele zorg en geld.",
+    "sectie": "pm12-federaal-tegenover-gemeenschappen",
+    "bron": "H12 · Federaal tegenover gemeenschappen"
+   },
+   {
+    "tekst": "Accreditering van tandartsen",
+    "categorie": "Federaal",
+    "waarom": "Kwaliteit gekoppeld aan honorarium.",
+    "sectie": "pm12-federaal-tegenover-gemeenschappen",
+    "bron": "H12 · Federaal tegenover gemeenschappen"
+   },
+   {
+    "tekst": "Workforceplanning: aantal tandartsen (quota)",
+    "categorie": "Federaal",
+    "waarom": "Planningscommissie.",
+    "sectie": "pm12-federaal-tegenover-gemeenschappen",
+    "bron": "H12 · Federaal tegenover gemeenschappen"
+   },
+   {
+    "tekst": "Preventieprogramma's voor mondgezondheid",
+    "categorie": "Vlaanderen (gemeenschap)",
+    "waarom": "Gezondheidsbevordering.",
+    "sectie": "pm12-federaal-tegenover-gemeenschappen",
+    "bron": "H12 · Federaal tegenover gemeenschappen"
+   },
+   {
+    "tekst": "Schoolgezondheidszorg",
+    "categorie": "Vlaanderen (gemeenschap)",
+    "waarom": "Rond de mensen.",
+    "sectie": "pm12-federaal-tegenover-gemeenschappen",
+    "bron": "H12 · Federaal tegenover gemeenschappen"
+   },
+   {
+    "tekst": "Erkenning en financiering van woonzorgcentra",
+    "categorie": "Vlaanderen (gemeenschap)",
+    "waarom": "Ouderenzorg.",
+    "sectie": "pm12-federaal-tegenover-gemeenschappen",
+    "bron": "H12 · Federaal tegenover gemeenschappen"
+   },
+   {
+    "tekst": "Organisatie van vaccinatiecampagnes",
+    "categorie": "Vlaanderen (gemeenschap)",
+    "waarom": "Uitnodigingen, centra.",
+    "sectie": "pm12-federaal-tegenover-gemeenschappen",
+    "bron": "H12 · Federaal tegenover gemeenschappen"
+   },
+   {
+    "tekst": "Registratie en terugbetaling van vaccins",
+    "categorie": "Federaal",
+    "waarom": "Geneesmiddelenbeleid.",
+    "sectie": "pm12-federaal-tegenover-gemeenschappen",
+    "bron": "H12 · Federaal tegenover gemeenschappen"
+   }
+  ],
+  "mc": []
+ },
+ {
+  "id": "pm:oef:organen",
+  "sectie": "pm12-adviesorganen-voor-mondgezondheidsbeleid",
+  "hoofdstuk": "PM12",
+  "bron": "H12 · Adviesorganen voor het mondgezondheidsbeleid",
+  "concepten": [
+   "adviesorganen"
+  ],
+  "type": "koppel",
+  "titel": "Welk orgaan doet wat?",
+  "uitleg": "Koppel het orgaan aan zijn taak.",
+  "categorieen": [
+   "Hoge Gezondheidsraad",
+   "KCE",
+   "Raad voor Tandheelkunde",
+   "Technisch Tandheelkundige Raad",
+   "Sciensano",
+   "Gezonde Mond",
+   "RIZIV"
+  ],
+  "items": [
+   {
+    "tekst": "Onafhankelijk wetenschappelijk advies over wat vanuit gezondheid aanbevolen is (bv. fluoride)",
+    "categorie": "Hoge Gezondheidsraad",
+    "waarom": "Belangrijkste adviesorgaan.",
+    "sectie": "pm12-adviesorganen-voor-mondgezondheidsbeleid",
+    "bron": "H12 · Adviesorganen voor het mondgezondheidsbeleid"
+   },
+   {
+    "tekst": "Onderzoek naar welke zorg werkt en hoe ze georganiseerd en gefinancierd wordt; klinische richtlijnen",
+    "categorie": "KCE",
+    "waarom": "HTA, antibioticarichtlijn.",
+    "sectie": "pm12-adviesorganen-voor-mondgezondheidsbeleid",
+    "bron": "H12 · Adviesorganen voor het mondgezondheidsbeleid"
+   },
+   {
+    "tekst": "Advies over de uitoefening van de tandheelkunde en nieuwe specialisaties",
+    "categorie": "Raad voor Tandheelkunde",
+    "waarom": "Wettelijk adviesorgaan.",
+    "sectie": "pm12-adviesorganen-voor-mondgezondheidsbeleid",
+    "bron": "H12 · Adviesorganen voor het mondgezondheidsbeleid"
+   },
+   {
+    "tekst": "Advies over nomenclatuur, prestaties en terugbetaling",
+    "categorie": "Technisch Tandheelkundige Raad",
+    "waarom": "Werkgroep binnen het RIZIV.",
+    "sectie": "pm12-adviesorganen-voor-mondgezondheidsbeleid",
+    "bron": "H12 · Adviesorganen voor het mondgezondheidsbeleid"
+   },
+   {
+    "tekst": "Epidemiologische gegevens (HIS, OHDRES)",
+    "categorie": "Sciensano",
+    "waarom": "Geen adviesorgaan in strikte zin.",
+    "sectie": "pm12-adviesorganen-voor-mondgezondheidsbeleid",
+    "bron": "H12 · Adviesorganen voor het mondgezondheidsbeleid"
+   },
+   {
+    "tekst": "Partnerorganisatie voor het preventieve mondzorgbeleid in Vlaanderen",
+    "categorie": "Gezonde Mond",
+    "waarom": "Vlaams Instituut Mondgezondheid.",
+    "sectie": "pm12-gezonde-mond-vlaams-instituut",
+    "bron": "H12 · Gezonde Mond: het Vlaams Instituut Mondgezondheid"
+   },
+   {
+    "tekst": "Terugbetaling van tandzorg",
+    "categorie": "RIZIV",
+    "waarom": "Federaal.",
+    "sectie": "pm12-federaal-tegenover-gemeenschappen",
+    "bron": "H12 · Federaal tegenover gemeenschappen"
+   }
+  ],
+  "mc": [
+   {
+    "id": "pm:oef:organen.mc1",
+    "sectie": "pm12-adviesorganen-voor-mondgezondheidsbeleid",
+    "hoofdstuk": "PM12",
+    "bron": "H12 · Adviesorganen voor het mondgezondheidsbeleid",
+    "concepten": [
+     "adviesorganen"
+    ],
+    "vraag": "Welk orgaan publiceerde de richtlijn voor het rationeel voorschrijven van antibiotica in de tandartspraktijk?",
+    "opties": [
+     {
+      "tekst": "De Hoge Gezondheidsraad",
+      "juist": false,
+      "waarom": "De HGR adviseerde o.a. over fluoride en infectiebeheersing."
+     },
+     {
+      "tekst": "Sciensano",
+      "juist": false,
+      "waarom": "Sciensano levert gegevens."
+     },
+     {
+      "tekst": "De Technisch Tandheelkundige Raad",
+      "juist": false,
+      "waarom": "Die adviseert over nomenclatuur en terugbetaling."
+     },
+     {
+      "tekst": "Gezonde Mond",
+      "juist": false,
+      "waarom": "Die voert preventiebeleid uit in Vlaanderen."
+     },
+     {
+      "tekst": "Het Kenniscentrum (KCE)",
+      "juist": true
+     }
+    ],
+    "uitleg": ""
+   }
+  ]
+ },
+ {
+  "id": "pm:oef:preventieniveau-caries",
+  "sectie": "pm12-preventieniveaus-toegepast-caries",
+  "hoofdstuk": "PM12",
+  "bron": "H12 · De preventieniveaus, toegepast op cariës",
+  "concepten": [
+   "preventieniveaus"
+  ],
+  "teControleren": true,
+  "twijfel": "H12 definieert secundaire preventie als 'herhaling voorkomen'; in H1 kan de definitie anders geformuleerd zijn (vroege opsporing). Sectie en bron volgen H12.",
+  "type": "sorteer",
+  "titel": "Welk preventieniveau?",
+  "uitleg": "Sorteer de maatregel bij cariës.",
+  "categorieen": [
+   "Primordiaal",
+   "Primair",
+   "Secundair",
+   "Tertiair"
+  ],
+  "items": [
+   {
+    "tekst": "Een kind laten opgroeien met weinig toegevoegde suiker",
+    "categorie": "Primordiaal",
+    "waarom": "Voorkomen dat risicogedrag ontstaat.",
+    "sectie": "pm12-preventieniveaus-toegepast-caries",
+    "bron": "H12 · De preventieniveaus, toegepast op cariës"
+   },
+   {
+    "tekst": "Dagelijks poetsen met fluoridetandpasta",
+    "categorie": "Primair",
+    "waarom": "Voorkomen dat de ziekte ontstaat.",
+    "sectie": "pm12-preventieniveaus-toegepast-caries",
+    "bron": "H12 · De preventieniveaus, toegepast op cariës"
+   },
+   {
+    "tekst": "Een patiënt die cariës had blijven coachen en fluoridelak geven",
+    "categorie": "Secundair",
+    "waarom": "Recidief voorkomen (H12).",
+    "sectie": "pm12-preventieniveaus-toegepast-caries",
+    "bron": "H12 · De preventieniveaus, toegepast op cariës"
+   },
+   {
+    "tekst": "Een behandeling goed uitvoeren zodat er geen complicaties volgen",
+    "categorie": "Tertiair",
+    "waarom": "Complicaties voorkomen.",
+    "sectie": "pm12-preventieniveaus-toegepast-caries",
+    "bron": "H12 · De preventieniveaus, toegepast op cariës"
+   }
+  ],
+  "mc": []
+ },
+ {
+  "id": "pm:oef:terugbetaald",
+  "sectie": "pm13-wat-wordt-terugbetaald",
+  "hoofdstuk": "PM13",
+  "bron": "H13 · Wat wordt terugbetaald?",
+  "concepten": [
+   "riziv-verzekering"
+  ],
+  "type": "sorteer",
+  "titel": "Terugbetaald of niet?",
+  "uitleg": "Sorteer de tandheelkundige zorg.",
+  "categorieen": [
+   "Terugbetaald (basispakket)",
+   "Niet terugbetaald"
+  ],
+  "items": [
+   {
+    "tekst": "Preventief mondonderzoek",
+    "categorie": "Terugbetaald (basispakket)",
+    "waarom": "Preventieve mondzorg.",
+    "sectie": "pm13-wat-wordt-terugbetaald",
+    "bron": "H13 · Wat wordt terugbetaald?"
+   },
+   {
+    "tekst": "Tandsteenverwijdering",
+    "categorie": "Terugbetaald (basispakket)",
+    "waarom": "Preventieve mondzorg.",
+    "sectie": "pm13-wat-wordt-terugbetaald",
+    "bron": "H13 · Wat wordt terugbetaald?"
+   },
+   {
+    "tekst": "Vulling",
+    "categorie": "Terugbetaald (basispakket)",
+    "waarom": "Restauratieve zorg.",
+    "sectie": "pm13-wat-wordt-terugbetaald",
+    "bron": "H13 · Wat wordt terugbetaald?"
+   },
+   {
+    "tekst": "Wortelkanaalbehandeling",
+    "categorie": "Terugbetaald (basispakket)",
+    "waarom": "In de nomenclatuur.",
+    "sectie": "pm13-wat-wordt-terugbetaald",
+    "bron": "H13 · Wat wordt terugbetaald?"
+   },
+   {
+    "tekst": "Tandextractie",
+    "categorie": "Terugbetaald (basispakket)",
+    "waarom": "Kleine chirurgie.",
+    "sectie": "pm13-wat-wordt-terugbetaald",
+    "bron": "H13 · Wat wordt terugbetaald?"
+   },
+   {
+    "tekst": "Kroon of brug",
+    "categorie": "Niet terugbetaald",
+    "waarom": "Buiten het basispakket.",
+    "sectie": "pm13-wat-wordt-terugbetaald",
+    "bron": "H13 · Wat wordt terugbetaald?"
+   },
+   {
+    "tekst": "Esthetische behandeling",
+    "categorie": "Niet terugbetaald",
+    "waarom": "Buiten het basispakket.",
+    "sectie": "pm13-wat-wordt-terugbetaald",
+    "bron": "H13 · Wat wordt terugbetaald?"
+   },
+   {
+    "tekst": "Implantaat bij een 40-jarige",
+    "categorie": "Niet terugbetaald",
+    "waarom": "De meeste implantaten niet.",
+    "sectie": "pm13-wat-wordt-terugbetaald",
+    "bron": "H13 · Wat wordt terugbetaald?"
+   }
+  ],
+  "mc": []
+ },
+ {
+  "id": "pm:oef:mh-sorteer",
+  "sectie": "pm13-mondhygienist",
+  "hoofdstuk": "PM13",
+  "bron": "H13 · De mondhygiënist",
+  "concepten": [
+   "mondhygienist"
+  ],
+  "type": "sorteer",
+  "titel": "Wat mag de mondhygiënist?",
+  "uitleg": "Sorteer de handeling.",
+  "categorieen": [
+   "Autonoom",
+   "Op voorschrift",
+   "Toevertrouwd"
+  ],
+  "items": [
+   {
+    "tekst": "Poetsinstructie en voedingsadvies",
+    "categorie": "Autonoom",
+    "waarom": "Preventie.",
+    "sectie": "pm13-mondhygienist",
+    "bron": "H13 · De mondhygiënist"
+   },
+   {
+    "tekst": "Professionele reiniging",
+    "categorie": "Autonoom",
+    "waarom": "Kerntaak.",
+    "sectie": "pm13-mondhygienist",
+    "bron": "H13 · De mondhygiënist"
+   },
+   {
+    "tekst": "Een mondbeschermer maken",
+    "categorie": "Autonoom",
+    "waarom": "Preventie.",
+    "sectie": "pm13-mondhygienist",
+    "bron": "H13 · De mondhygiënist"
+   },
+   {
+    "tekst": "Fissuren verzegelen",
+    "categorie": "Op voorschrift",
+    "waarom": "Adhesief materiaal zonder invasieve techniek.",
+    "sectie": "pm13-mondhygienist",
+    "bron": "H13 · De mondhygiënist"
+   },
+   {
+    "tekst": "Scalen en rootplanen tot DPSI 3−",
+    "categorie": "Op voorschrift",
+    "waarom": "Supra- en subgingivaal.",
+    "sectie": "pm13-mondhygienist",
+    "bron": "H13 · De mondhygiënist"
+   },
+   {
+    "tekst": "Afdruk of intra-orale scan",
+    "categorie": "Op voorschrift",
+    "waarom": "",
+    "sectie": "pm13-mondhygienist",
+    "bron": "H13 · De mondhygiënist"
+   },
+   {
+    "tekst": "Subgingivaal reinigen bij DPSI 3+",
+    "categorie": "Toevertrouwd",
+    "waarom": "Tandarts blijft verantwoordelijk.",
+    "sectie": "pm13-mondhygienist",
+    "bron": "H13 · De mondhygiënist"
+   },
+   {
+    "tekst": "Vitale tanden extern bleken",
+    "categorie": "Toevertrouwd",
+    "waarom": "",
+    "sectie": "pm13-mondhygienist",
+    "bron": "H13 · De mondhygiënist"
+   },
+   {
+    "tekst": "Medische beeldvorming",
+    "categorie": "Toevertrouwd",
+    "waarom": "",
+    "sectie": "pm13-mondhygienist",
+    "bron": "H13 · De mondhygiënist"
+   }
+  ],
+  "mc": []
+ }
+]

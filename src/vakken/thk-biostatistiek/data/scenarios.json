@@ -1,0 +1,1527 @@
+[
+ {
+  "id": "sc-001",
+  "taal": "en",
+  "tekst": "Background: Fluoride varnish is widely used to prevent caries in young children. Methods: 412 children aged 3 to 5 years from 20 day-care centres were randomly allocated by computer to fluoride varnish or a placebo varnish twice a year. Varnishes were identical in colour and taste, and neither parents, children nor dentists knew the allocation. Caries increment was scored after 24 months by calibrated examiners. Results: Mean caries increment was 0.9 surfaces in the fluoride group and 1.6 in the placebo group. Conclusion: Biannual fluoride varnish reduces caries in preschool children.",
+  "design": "rct",
+  "vraagtype": "therapie",
+  "bias": [],
+  "hoofdstuk": 2,
+  "blok": "vandamme",
+  "concepten": [
+   "design-rct"
+  ],
+  "verklapt": [
+   "randomly",
+   "placebo"
+  ],
+  "teControleren": false,
+  "sectie": "tbs2-gerandomiseerde-gecontroleerde-studie",
+  "kop": "De gerandomiseerde gecontroleerde studie (RCT)"
+ },
+ {
+  "id": "sc-002",
+  "taal": "nl",
+  "tekst": "Tweehonderd volwassenen die hun tanden willen laten bleken, worden via een online systeem gerandomiseerd (loting per computer) naar een nieuw thuisbleekmiddel of het klassieke bleken in de praktijk. Na vier weken meet een assistent die de groepsindeling niet kent de tandkleur met een kleurenschaal. De thuisgroep verkleurde gemiddeld 5,1 tinten, de praktijkgroep 5,6 tinten.",
+  "design": "rct",
+  "vraagtype": "therapie",
+  "bias": [],
+  "hoofdstuk": 2,
+  "blok": "vandamme",
+  "concepten": [
+   "design-rct"
+  ],
+  "verklapt": [
+   "gerandomiseerd",
+   "loting"
+  ],
+  "teControleren": false,
+  "sectie": "tbs2-gerandomiseerde-gecontroleerde-studie",
+  "kop": "De gerandomiseerde gecontroleerde studie (RCT)"
+ },
+ {
+  "id": "sc-003",
+  "taal": "en",
+  "tekst": "Background: Honey has been suggested to speed up wound healing after third molar extraction. Methods: 160 patients were randomised to apply manuka honey or a neutral gel (control group) to the socket for 7 days. Pain and healing were assessed at day 7. Of the honey group, 31 patients dropped out, mainly because they disliked the taste; 6 dropped out in the control group. Results: Among completers, healing was better in the honey group. Conclusion: Honey may improve socket healing.",
+  "design": "rct",
+  "vraagtype": "therapie",
+  "bias": [
+   "attrition"
+  ],
+  "hoofdstuk": 2,
+  "blok": "vandamme",
+  "concepten": [
+   "design-rct"
+  ],
+  "verklapt": [
+   "randomised",
+   "control group"
+  ],
+  "teControleren": false,
+  "sectie": "tbs2-gerandomiseerde-gecontroleerde-studie",
+  "kop": "De gerandomiseerde gecontroleerde studie (RCT)"
+ },
+ {
+  "id": "sc-004",
+  "taal": "nl",
+  "tekst": "Patiënten met tandartsangst worden willekeurig (via computer) verdeeld over een behandeling met rustgevende muziek tijdens de controle of een controle zonder muziek. Iedereen hoort uiteraard of er muziek speelt. Na de controle vullen de patiënten zelf een angstschaal van 0 tot 10 in. De muziekgroep scoort gemiddeld 1,5 punten lager.",
+  "design": "rct",
+  "vraagtype": "therapie",
+  "bias": [
+   "informatie"
+  ],
+  "hoofdstuk": 2,
+  "blok": "vandamme",
+  "concepten": [
+   "design-rct"
+  ],
+  "verklapt": [
+   "willekeurig",
+   "verdeeld"
+  ],
+  "teControleren": false,
+  "sectie": "tbs2-gerandomiseerde-gecontroleerde-studie",
+  "kop": "De gerandomiseerde gecontroleerde studie (RCT)"
+ },
+ {
+  "id": "sc-005",
+  "taal": "en",
+  "tekst": "Background: Two orthodontic bracket systems are claimed to differ in treatment time. Methods: Adolescents starting fixed orthodontic treatment were allocated to self-ligating or conventional brackets. Randomisation was done with sealed but translucent envelopes kept at the chairside, which the orthodontist opened in sequence. Treatment duration was recorded until debonding. Results: Treatment time did not differ significantly (19.2 vs 19.8 months). Conclusion: Bracket type did not influence treatment duration.",
+  "design": "rct",
+  "vraagtype": "therapie",
+  "bias": [
+   "allocation"
+  ],
+  "hoofdstuk": 2,
+  "blok": "vandamme",
+  "concepten": [
+   "design-rct"
+  ],
+  "verklapt": [
+   "randomisation",
+   "allocated"
+  ],
+  "teControleren": false,
+  "sectie": "tbs2-gerandomiseerde-gecontroleerde-studie",
+  "kop": "De gerandomiseerde gecontroleerde studie (RCT)"
+ },
+ {
+  "id": "sc-006",
+  "taal": "nl",
+  "tekst": "Om te weten of de app-functie van een slimme tandenborstel de mondhygiëne verbetert, worden 240 volwassenen tussen 18 en 60 jaar gerandomiseerd naar een elektrische tandenborstel met app-koppeling of exact dezelfde elektrische borstel zonder app. Na drie maanden scoort een tandarts die de groep niet kent de plaque-index. De plaque-index daalde meer in de app-groep.",
+  "design": "rct",
+  "vraagtype": "therapie",
+  "bias": [],
+  "hoofdstuk": 2,
+  "blok": "vandamme",
+  "concepten": [
+   "design-rct"
+  ],
+  "verklapt": [
+   "gerandomiseerd",
+   "slimme"
+  ],
+  "teControleren": false,
+  "sectie": "tbs2-gerandomiseerde-gecontroleerde-studie",
+  "kop": "De gerandomiseerde gecontroleerde studie (RCT)"
+ },
+ {
+  "id": "sc-007",
+  "taal": "en",
+  "tekst": "Background: Burning mouth syndrome (BMS) responds poorly to drugs. Methods: In this double-blind trial, 90 women with BMS were randomized to topical capsaicin rinse or a placebo rinse with an identical burning taste. Pain intensity on a 0–10 scale was recorded after 8 weeks. Results: Pain decreased by 2.8 points with capsaicin and 1.9 points with placebo (p = 0.04). Conclusion: Topical capsaicin gives a modest additional reduction in burning pain.",
+  "design": "rct",
+  "vraagtype": "therapie",
+  "bias": [],
+  "hoofdstuk": 2,
+  "blok": "vandamme",
+  "concepten": [
+   "design-rct"
+  ],
+  "verklapt": [
+   "randomized",
+   "double-blind"
+  ],
+  "teControleren": false,
+  "sectie": "tbs2-gerandomiseerde-gecontroleerde-studie",
+  "kop": "De gerandomiseerde gecontroleerde studie (RCT)"
+ },
+ {
+  "id": "sc-008",
+  "taal": "nl",
+  "tekst": "In een split-mouth-studie bij 50 patiënten met parodontitis bepaalt een loting per patiënt welke kaakhelft een klassieke scaling en rootplaning krijgt en welke kaakhelft dezelfde behandeling plus een lokaal antibioticum. De pocketdiepte wordt na zes maanden gemeten door een parodontoloog die niet weet welke kant welke behandeling kreeg. De pocketreductie was 0,4 mm groter aan de antibioticumkant.",
+  "design": "rct",
+  "vraagtype": "therapie",
+  "bias": [],
+  "hoofdstuk": 2,
+  "blok": "vandamme",
+  "concepten": [
+   "design-rct"
+  ],
+  "verklapt": [
+   "loting",
+   "split-mouth"
+  ],
+  "teControleren": true,
+  "twijfel": "Het split-mouth-design (twee behandelingen binnen dezelfde patiënt) staat niet letterlijk in de samenvatting; door de loting blijft het wel een RCT.",
+  "sectie": "tbs2-gerandomiseerde-gecontroleerde-studie",
+  "kop": "De gerandomiseerde gecontroleerde studie (RCT)"
+ },
+ {
+  "id": "sc-009",
+  "taal": "en",
+  "tekst": "Background: Chlorhexidine mouthwash may reduce gingivitis in patients with fixed appliances. Methods: 120 orthodontic patients were randomly assigned to chlorhexidine or a placebo mouthwash. During the trial, patients in the chlorhexidine group also received extra oral-hygiene instruction sessions at every visit, while the placebo group did not. Gingival index was scored after 3 months. Results: Gingivitis was lower in the chlorhexidine group. Conclusion: Chlorhexidine reduces gingivitis during orthodontic treatment.",
+  "design": "rct",
+  "vraagtype": "therapie",
+  "bias": [
+   "performance"
+  ],
+  "hoofdstuk": 2,
+  "blok": "vandamme",
+  "concepten": [
+   "design-rct"
+  ],
+  "verklapt": [
+   "randomly assigned",
+   "placebo"
+  ],
+  "teControleren": false,
+  "sectie": "tbs2-gerandomiseerde-gecontroleerde-studie",
+  "kop": "De gerandomiseerde gecontroleerde studie (RCT)"
+ },
+ {
+  "id": "sc-010",
+  "taal": "nl",
+  "tekst": "Honderd jongvolwassenen die dagelijks smoothies drinken, worden gerandomiseerd naar vier weken appelsmoothie of vier weken aardbeiensmoothie (de controlegroep). Op een glazuurplaatje in een intra-orale beugel wordt het glazuurverlies gemeten met een profilometer door een laborant die niet weet welke smoothie gedronken werd. De appelsmoothie gaf meer glazuurverlies.",
+  "design": "rct",
+  "vraagtype": "therapie",
+  "bias": [],
+  "hoofdstuk": 2,
+  "blok": "vandamme",
+  "concepten": [
+   "design-rct"
+  ],
+  "verklapt": [
+   "gerandomiseerd",
+   "controlegroep"
+  ],
+  "teControleren": false,
+  "sectie": "tbs2-gerandomiseerde-gecontroleerde-studie",
+  "kop": "De gerandomiseerde gecontroleerde studie (RCT)"
+ },
+ {
+  "id": "sc-011",
+  "taal": "en",
+  "tekst": "Background: It is unclear whether a single-tooth implant or a fixed bridge gives better patient satisfaction. Methods: In this randomised controlled trial, 140 adults with one missing premolar were assigned by a computer-generated sequence, concealed in a central office, to an implant crown or a three-unit bridge. Satisfaction and complications were recorded after 5 years by an independent assessor. Results: Satisfaction was similar; bridges needed more repairs. Conclusion: Both options are acceptable.",
+  "design": "rct",
+  "vraagtype": "therapie",
+  "bias": [],
+  "hoofdstuk": 2,
+  "blok": "vandamme",
+  "concepten": [
+   "design-rct"
+  ],
+  "verklapt": [
+   "randomised controlled trial",
+   "computer-generated"
+  ],
+  "teControleren": false,
+  "sectie": "tbs2-gerandomiseerde-gecontroleerde-studie",
+  "kop": "De gerandomiseerde gecontroleerde studie (RCT)"
+ },
+ {
+  "id": "sc-012",
+  "taal": "nl",
+  "tekst": "Kinderen met beginnende cariës worden door randomisatie verdeeld over een behandeling met zilverdiaminefluoride of een gewone fluoridelak. Na een jaar is 30% van de kinderen in de zilvergroep niet meer komen opdagen (de ouders vonden de zwarte verkleuring storend), tegenover 5% in de lakgroep. Enkel de kinderen die bleven komen, worden geanalyseerd; daarbij stopt de cariës vaker in de zilvergroep.",
+  "design": "rct",
+  "vraagtype": "therapie",
+  "bias": [
+   "attrition"
+  ],
+  "hoofdstuk": 2,
+  "blok": "vandamme",
+  "concepten": [
+   "design-rct"
+  ],
+  "verklapt": [
+   "randomisatie",
+   "verdeeld"
+  ],
+  "teControleren": false,
+  "sectie": "tbs2-gerandomiseerde-gecontroleerde-studie",
+  "kop": "De gerandomiseerde gecontroleerde studie (RCT)"
+ },
+ {
+  "id": "sc-013",
+  "taal": "en",
+  "tekst": "Background: Smoking is suspected to cause periodontitis. Methods: In this cohort study, 1,800 adults aged 25–40 without periodontitis at baseline were classified as smokers or non-smokers and followed for 10 years with periodontal examinations every two years. Results: New periodontitis developed in 21% of smokers and 9% of non-smokers (relative risk 2.3). Conclusion: Smoking is associated with a higher incidence of periodontitis.",
+  "design": "cohort",
+  "vraagtype": "etiologie",
+  "bias": [],
+  "hoofdstuk": 2,
+  "blok": "vandamme",
+  "concepten": [
+   "design-cohort"
+  ],
+  "verklapt": [
+   "cohort",
+   "followed"
+  ],
+  "teControleren": false,
+  "sectie": "tbs2-cohortonderzoek",
+  "kop": "Cohortonderzoek"
+ },
+ {
+  "id": "sc-014",
+  "taal": "nl",
+  "tekst": "Vierhonderd patiënten bij wie een apexresectie (apexbehandeling) werd uitgevoerd, worden vanaf de ingreep gevolgd. Elk jaar wordt gecontroleerd of het element nog aanwezig is. Er is geen vergelijkingsgroep. Na vijf jaar is 82% van de elementen nog in de mond; alle 400 patiënten werden tot het einde opgevolgd.",
+  "design": "cohort",
+  "vraagtype": "prognose",
+  "bias": [],
+  "hoofdstuk": 2,
+  "blok": "vandamme",
+  "concepten": [
+   "design-cohort"
+  ],
+  "verklapt": [
+   "gevolgd",
+   "opgevolgd"
+  ],
+  "teControleren": false,
+  "sectie": "tbs2-cohortonderzoek",
+  "kop": "Cohortonderzoek"
+ },
+ {
+  "id": "sc-015",
+  "taal": "en",
+  "tekst": "Background: Patients ask how long a dental implant will last. Methods: This prospective study included 650 consecutive patients receiving a single titanium implant in a university clinic; all were followed up yearly for 10 years. Implant loss and marginal bone loss were recorded. Results: Ten-year implant survival was 94%; survival was lower in heavy smokers. Conclusion: Single implants have a favourable long-term prognosis.",
+  "design": "cohort",
+  "vraagtype": "prognose",
+  "bias": [],
+  "hoofdstuk": 2,
+  "blok": "vandamme",
+  "concepten": [
+   "design-cohort"
+  ],
+  "verklapt": [
+   "prospective",
+   "followed up"
+  ],
+  "teControleren": false,
+  "sectie": "tbs2-cohortonderzoek",
+  "kop": "Cohortonderzoek"
+ },
+ {
+  "id": "sc-016",
+  "taal": "nl",
+  "tekst": "In een geboortecohort worden 2 000 kinderen vanaf de leeftijd van één jaar tot hun vijfde gevolgd. Bij de start heeft geen enkel kind cariës. De ouders rapporteren elk half jaar of het kind 's nachts met een zuigfles met gezoete drank slaapt. Op vijfjarige leeftijd heeft 34% van de kinderen met een nachtelijke zuigfles cariës, tegenover 12% van de anderen.",
+  "design": "cohort",
+  "vraagtype": "etiologie",
+  "bias": [],
+  "hoofdstuk": 2,
+  "blok": "vandamme",
+  "concepten": [
+   "design-cohort"
+  ],
+  "verklapt": [
+   "cohort",
+   "gevolgd"
+  ],
+  "teControleren": false,
+  "sectie": "tbs2-cohortonderzoek",
+  "kop": "Cohortonderzoek"
+ },
+ {
+  "id": "sc-017",
+  "taal": "en",
+  "tekst": "Background: Sugar-rich snacking at work may increase caries. Methods: A cohort of 1,500 employees of a large company, all free of new caries lesions at baseline, was classified by daily snacking habit and followed for 6 years through the company dental service. Results: New caries occurred in 18% of frequent snackers and 11% of others. Conclusion: The authors state that frequent snacking increases caries in the general population.",
+  "design": "cohort",
+  "vraagtype": "etiologie",
+  "bias": [
+   "healthy-worker"
+  ],
+  "hoofdstuk": 2,
+  "blok": "vandamme",
+  "concepten": [
+   "design-cohort"
+  ],
+  "verklapt": [
+   "cohort",
+   "followed"
+  ],
+  "teControleren": true,
+  "twijfel": "Healthy-worker-bias volgt hier enkel uit het veralgemenen van werknemers naar de algemene bevolking; de tag is plausibel maar het is geen klassieke cohortbias uit de samenvatting.",
+  "sectie": "tbs2-cohortonderzoek",
+  "kop": "Cohortonderzoek"
+ },
+ {
+  "id": "sc-018",
+  "taal": "nl",
+  "tekst": "Kinderen bij wie op twaalfjarige leeftijd een eerste molaar met een wortelkanaalbehandeling werd behandeld, worden vanaf die behandeling twintig jaar lang opgevolgd. De onderzoekers willen het verloop kennen: hoeveel van deze molaren gaan uiteindelijk verloren? Na twintig jaar is 28% geëxtraheerd.",
+  "design": "cohort",
+  "vraagtype": "prognose",
+  "bias": [],
+  "hoofdstuk": 2,
+  "blok": "vandamme",
+  "concepten": [
+   "design-cohort"
+  ],
+  "verklapt": [
+   "opgevolgd",
+   "verloop"
+  ],
+  "teControleren": false,
+  "sectie": "tbs2-cohortonderzoek",
+  "kop": "Cohortonderzoek"
+ },
+ {
+  "id": "sc-019",
+  "taal": "en",
+  "tekst": "Background: Nocturnal bruxism has been linked to cusp fractures in restored molars. Methods: In a cohort of 520 patients with a large amalgam restoration in a molar and no fracture at baseline, bruxism was recorded with a validated questionnaire and wear facets. Patients were examined annually for 4 years. Results: The incidence of cusp fracture was 14% in bruxers and 5% in non-bruxers. Conclusion: Bruxism increases the risk of cusp fracture.",
+  "design": "cohort",
+  "vraagtype": "etiologie",
+  "bias": [],
+  "hoofdstuk": 2,
+  "blok": "vandamme",
+  "concepten": [
+   "design-cohort"
+  ],
+  "verklapt": [
+   "cohort",
+   "incidence"
+  ],
+  "teControleren": false,
+  "sectie": "tbs2-cohortonderzoek",
+  "kop": "Cohortonderzoek"
+ },
+ {
+  "id": "sc-020",
+  "taal": "nl",
+  "tekst": "Duizend scholieren van 12 jaar zonder erosie worden ingedeeld in wie dagelijks sportdrank drinkt en wie dat niet doet. De groep wordt drie jaar gevolgd met een jaarlijkse tandheelkundige controle. Bij de dagelijkse drinkers ontwikkelt 25% erosie, bij de anderen 10%.",
+  "design": "cohort",
+  "vraagtype": "etiologie",
+  "bias": [],
+  "hoofdstuk": 2,
+  "blok": "vandamme",
+  "concepten": [
+   "design-cohort"
+  ],
+  "verklapt": [
+   "gevolgd",
+   "zonder erosie"
+  ],
+  "teControleren": false,
+  "sectie": "tbs2-cohortonderzoek",
+  "kop": "Cohortonderzoek"
+ },
+ {
+  "id": "sc-021",
+  "taal": "en",
+  "tekst": "Background: Little is known about the long-term outcome of orthodontic retention. Methods: A cohort of 300 adolescents who completed fixed orthodontic treatment was followed for 10 years to record relapse of lower incisor crowding. Only 140 patients attended the final visit; those who did not return had more often been dissatisfied with their result. Results: Relapse was found in 35% of attendees. Conclusion: Relapse is common after retention ends.",
+  "design": "cohort",
+  "vraagtype": "prognose",
+  "bias": [
+   "attrition"
+  ],
+  "hoofdstuk": 2,
+  "blok": "vandamme",
+  "concepten": [
+   "design-cohort"
+  ],
+  "verklapt": [
+   "cohort",
+   "followed"
+  ],
+  "teControleren": false,
+  "sectie": "tbs2-cohortonderzoek",
+  "kop": "Cohortonderzoek"
+ },
+ {
+  "id": "sc-022",
+  "taal": "nl",
+  "tekst": "In een prospectief cohort worden zwangere vrouwen zonder gingivitis bij de start ingedeeld volgens hun suikerconsumptie. Men kijkt vooruit in de tijd en registreert bij de bevalling wie gingivitis ontwikkelde. Bij hoge suikerconsumptie trad meer gingivitis op.",
+  "design": "cohort",
+  "vraagtype": "etiologie",
+  "bias": [],
+  "hoofdstuk": 2,
+  "blok": "vandamme",
+  "concepten": [
+   "design-cohort"
+  ],
+  "verklapt": [
+   "cohort",
+   "vooruit"
+  ],
+  "teControleren": false,
+  "sectie": "tbs2-cohortonderzoek",
+  "kop": "Cohortonderzoek"
+ },
+ {
+  "id": "sc-023",
+  "taal": "en",
+  "tekst": "Background: Oral cancer is rare and develops over decades. Methods: In this case-control study, 150 patients with newly diagnosed oral squamous cell carcinoma and 300 hospital controls without cancer were interviewed about their past use of alcohol-containing mouthwash. Results: Daily mouthwash use for more than 20 years was reported by 18% of cases and 9% of controls (odds ratio 2.2). Conclusion: Long-term use of alcohol-containing mouthwash may be associated with oral cancer.",
+  "design": "case-control",
+  "vraagtype": "etiologie",
+  "bias": [
+   "recall",
+   "selectie"
+  ],
+  "hoofdstuk": 2,
+  "blok": "vandamme",
+  "concepten": [
+   "design-case-control"
+  ],
+  "verklapt": [
+   "case-control",
+   "controls",
+   "odds ratio"
+  ],
+  "teControleren": false,
+  "sectie": "tbs2-patient-controleonderzoek",
+  "kop": "Patiënt-controleonderzoek (case-control)"
+ },
+ {
+  "id": "sc-024",
+  "taal": "nl",
+  "tekst": "Bij 120 patiënten met een afgebroken knobbel aan een molaar met een oude amalgaamvulling en 240 patiënten zonder knobbelbreuk met een vergelijkbare vulling vraagt men of ze 's nachts knarsen of ooit van hun partner gehoord hebben dat ze knarsen. Knarsen wordt vaker gemeld in de groep met knobbelbreuk. Het resultaat wordt uitgedrukt als een odds ratio.",
+  "design": "case-control",
+  "vraagtype": "etiologie",
+  "bias": [
+   "recall"
+  ],
+  "hoofdstuk": 2,
+  "blok": "vandamme",
+  "concepten": [
+   "design-case-control"
+  ],
+  "verklapt": [
+   "patiënten met",
+   "zonder knobbelbreuk"
+  ],
+  "teControleren": false,
+  "sectie": "tbs2-patient-controleonderzoek",
+  "kop": "Patiënt-controleonderzoek (case-control)"
+ },
+ {
+  "id": "sc-025",
+  "taal": "en",
+  "tekst": "Background: Molar-incisor hypomineralisation (MIH) has an unknown aetiology. Methods: We recruited 200 children with MIH (cases) and 200 children without MIH (controls) of the same age from the same school dental service. Mothers were asked about illness and antibiotic use during the child's first three years. Results: Early antibiotic use was more often reported for cases (OR 1.9). Conclusion: Early childhood antibiotics may be linked to MIH.",
+  "design": "case-control",
+  "vraagtype": "etiologie",
+  "bias": [
+   "recall"
+  ],
+  "hoofdstuk": 2,
+  "blok": "vandamme",
+  "concepten": [
+   "design-case-control"
+  ],
+  "verklapt": [
+   "cases",
+   "controls"
+  ],
+  "teControleren": false,
+  "sectie": "tbs2-patient-controleonderzoek",
+  "kop": "Patiënt-controleonderzoek (case-control)"
+ },
+ {
+  "id": "sc-026",
+  "taal": "nl",
+  "tekst": "Om te onderzoeken of tongpiercings tot tandfracturen leiden, verzamelt men 80 patiënten met een gebroken voortand op een spoeddienst. Als controlegroep neemt men 80 studenten tandheelkunde zonder fractuur. In beide groepen wordt nagegaan wie ooit een tongpiercing had. In de groep met fractuur had 20% een piercing, in de controlegroep 4%.",
+  "design": "case-control",
+  "vraagtype": "etiologie",
+  "bias": [
+   "selectie"
+  ],
+  "hoofdstuk": 2,
+  "blok": "vandamme",
+  "concepten": [
+   "design-case-control"
+  ],
+  "verklapt": [
+   "patiënten met",
+   "controlegroep"
+  ],
+  "teControleren": false,
+  "sectie": "tbs2-patient-controleonderzoek",
+  "kop": "Patiënt-controleonderzoek (case-control)"
+ },
+ {
+  "id": "sc-027",
+  "taal": "en",
+  "tekst": "Background: Rheumatoid arthritis has been suggested as a risk factor for peri-implantitis. Methods: In a matched case-control design, 95 patients with peri-implantitis and 190 implant patients without peri-implantitis, matched for age and sex, were identified from clinic records. Medical histories were checked for a prior diagnosis of rheumatoid arthritis. Results: Rheumatoid arthritis was present in 8% of cases and 3% of controls (OR 2.8). Conclusion: Rheumatoid arthritis may increase the risk of peri-implantitis.",
+  "design": "case-control",
+  "vraagtype": "etiologie",
+  "bias": [],
+  "hoofdstuk": 2,
+  "blok": "vandamme",
+  "concepten": [
+   "design-case-control"
+  ],
+  "verklapt": [
+   "case-control",
+   "matched"
+  ],
+  "teControleren": false,
+  "sectie": "tbs2-patient-controleonderzoek",
+  "kop": "Patiënt-controleonderzoek (case-control)"
+ },
+ {
+  "id": "sc-028",
+  "taal": "nl",
+  "tekst": "In een patiënt-controleonderzoek vergelijkt men 60 volwassenen met ernstige erosie met 120 controles zonder erosie uit dezelfde huisartsenpraktijken. Via een vragenlijst wordt gevraagd hoe vaak ze in de afgelopen tien jaar fruitsmoothies dronken. De patiënten met erosie meldden vaker dagelijks smoothiegebruik.",
+  "design": "case-control",
+  "vraagtype": "etiologie",
+  "bias": [
+   "recall"
+  ],
+  "hoofdstuk": 2,
+  "blok": "vandamme",
+  "concepten": [
+   "design-case-control"
+  ],
+  "verklapt": [
+   "patiënt-controleonderzoek",
+   "controles"
+  ],
+  "teControleren": false,
+  "sectie": "tbs2-patient-controleonderzoek",
+  "kop": "Patiënt-controleonderzoek (case-control)"
+ },
+ {
+  "id": "sc-029",
+  "taal": "en",
+  "tekst": "Background: Dental anxiety in adults may originate from painful experiences in childhood. Methods: Adults with severe dental anxiety (n = 110, cases) and adults without anxiety (n = 110, controls) attending the same general practices completed a questionnaire on painful dental treatment before the age of 12. Results: Painful childhood treatment was recalled by 61% of cases and 27% of controls. Conclusion: Childhood dental trauma is associated with adult dental anxiety.",
+  "design": "case-control",
+  "vraagtype": "etiologie",
+  "bias": [
+   "recall"
+  ],
+  "hoofdstuk": 2,
+  "blok": "vandamme",
+  "concepten": [
+   "design-case-control"
+  ],
+  "verklapt": [
+   "cases",
+   "controls"
+  ],
+  "teControleren": false,
+  "sectie": "tbs2-patient-controleonderzoek",
+  "kop": "Patiënt-controleonderzoek (case-control)"
+ },
+ {
+  "id": "sc-030",
+  "taal": "nl",
+  "tekst": "Men wil weten of een zeldzame, agressieve vorm van parodontitis bij jongeren samenhangt met een bepaald genotype. Daarvoor worden 45 jongeren met de aandoening (de gevallen) gezocht in drie universitaire klinieken en vergeleken met 90 controles zonder parodontitis, gerekruteerd via een oproep op sociale media. Het genotype komt vaker voor bij de gevallen (odds ratio 3,1).",
+  "design": "case-control",
+  "vraagtype": "etiologie",
+  "bias": [
+   "selectie"
+  ],
+  "hoofdstuk": 2,
+  "blok": "vandamme",
+  "concepten": [
+   "design-case-control"
+  ],
+  "verklapt": [
+   "gevallen",
+   "controles"
+  ],
+  "teControleren": false,
+  "sectie": "tbs2-patient-controleonderzoek",
+  "kop": "Patiënt-controleonderzoek (case-control)"
+ },
+ {
+  "id": "sc-031",
+  "taal": "en",
+  "tekst": "Background: Osteonecrosis of the jaw (ONJ) is a rare complication. Methods: This case-control study compared 40 patients with ONJ with 160 patients without ONJ treated in the same oncology departments. Exposure to bisphosphonates before diagnosis was retrieved from pharmacy records. Results: The odds of prior bisphosphonate exposure were nine times higher in cases. Conclusion: Bisphosphonates are strongly associated with ONJ.",
+  "design": "case-control",
+  "vraagtype": "etiologie",
+  "bias": [],
+  "hoofdstuk": 2,
+  "blok": "vandamme",
+  "concepten": [
+   "design-case-control"
+  ],
+  "verklapt": [
+   "case-control",
+   "odds"
+  ],
+  "teControleren": false,
+  "sectie": "tbs2-patient-controleonderzoek",
+  "kop": "Patiënt-controleonderzoek (case-control)"
+ },
+ {
+  "id": "sc-032",
+  "taal": "nl",
+  "tekst": "Bij 150 kinderen met vroegkinderlijke cariës en 150 kinderen zonder cariës van dezelfde leeftijd en uit dezelfde wijk vraagt men aan de ouders of het kind als baby een fopspeen met honing kreeg. Bij de kinderen met cariës wordt dat vaker gerapporteerd.",
+  "design": "case-control",
+  "vraagtype": "etiologie",
+  "bias": [
+   "recall"
+  ],
+  "hoofdstuk": 2,
+  "blok": "vandamme",
+  "concepten": [
+   "design-case-control"
+  ],
+  "verklapt": [
+   "kinderen met",
+   "kinderen zonder"
+  ],
+  "teControleren": false,
+  "sectie": "tbs2-patient-controleonderzoek",
+  "kop": "Patiënt-controleonderzoek (case-control)"
+ },
+ {
+  "id": "sc-033",
+  "taal": "en",
+  "tekst": "Background: The relation between orthodontic appliances and white spot lesions is debated. Methods: In this cross-sectional survey, 600 adolescents aged 14 were examined at one time point; the presence of current or past orthodontic appliances and white spot lesions was recorded. Results: White spot lesions were seen in 32% of adolescents with appliances and 15% without. Conclusion: Orthodontic treatment is associated with white spot lesions, but the temporal order cannot be established.",
+  "design": "cross-sectioneel",
+  "vraagtype": "etiologie",
+  "bias": [],
+  "hoofdstuk": 2,
+  "blok": "vandamme",
+  "concepten": [
+   "design-cross-sectioneel"
+  ],
+  "verklapt": [
+   "cross-sectional",
+   "at one time point"
+  ],
+  "teControleren": false,
+  "sectie": "tbs2-cross-sectioneel-onderzoek",
+  "kop": "Cross-sectioneel onderzoek"
+ },
+ {
+  "id": "sc-034",
+  "taal": "nl",
+  "tekst": "Op één moment vullen 1 200 studenten een vragenlijst in over hoe vaak ze per dag poetsen en of ze tandvleesbloeding hebben. Tegelijk wordt bij hen een korte mondinspectie gedaan. Studenten die zeggen twee keer per dag te poetsen, hebben minder bloeding.",
+  "design": "cross-sectioneel",
+  "vraagtype": "etiologie",
+  "bias": [
+   "response"
+  ],
+  "hoofdstuk": 2,
+  "blok": "vandamme",
+  "concepten": [
+   "design-cross-sectioneel"
+  ],
+  "verklapt": [
+   "op één moment",
+   "vragenlijst"
+  ],
+  "teControleren": true,
+  "twijfel": "Responsbias (sociaal wenselijk antwoorden over poetsen) is plausibel maar niet expliciet in de tekst; vraagtype etiologie is een keuze voor een verbandstudie op één moment.",
+  "sectie": "tbs2-cross-sectioneel-onderzoek",
+  "kop": "Cross-sectioneel onderzoek"
+ },
+ {
+  "id": "sc-035",
+  "taal": "en",
+  "tekst": "Background: Data on dental erosion in teenagers are scarce. Methods: A cross-sectional study examined 2,400 adolescents in 30 schools. Erosion was scored with the BEWE index and consumption of soft drinks was recorded at the same visit. Results: The prevalence of erosion was 29%; erosion was more frequent among daily soft-drink consumers. Conclusion: Erosion is common and associated with soft-drink intake.",
+  "design": "cross-sectioneel",
+  "vraagtype": "etiologie",
+  "bias": [],
+  "hoofdstuk": 2,
+  "blok": "vandamme",
+  "concepten": [
+   "design-cross-sectioneel"
+  ],
+  "verklapt": [
+   "cross-sectional",
+   "prevalence"
+  ],
+  "teControleren": false,
+  "sectie": "tbs2-cross-sectioneel-onderzoek",
+  "kop": "Cross-sectioneel onderzoek"
+ },
+ {
+  "id": "sc-036",
+  "taal": "nl",
+  "tekst": "Bij een momentopname in rusthuizen worden 500 bewoners onderzocht: men noteert tegelijk het aantal resterende tanden en of ze ondervoed zijn. Bewoners met minder dan tien tanden zijn vaker ondervoed. De onderzoekers schrijven dat ze niet weten wat eerst kwam.",
+  "design": "cross-sectioneel",
+  "vraagtype": "etiologie",
+  "bias": [],
+  "hoofdstuk": 2,
+  "blok": "vandamme",
+  "concepten": [
+   "design-cross-sectioneel"
+  ],
+  "verklapt": [
+   "momentopname",
+   "tegelijk"
+  ],
+  "teControleren": false,
+  "sectie": "tbs2-cross-sectioneel-onderzoek",
+  "kop": "Cross-sectioneel onderzoek"
+ },
+ {
+  "id": "sc-037",
+  "taal": "en",
+  "tekst": "Background: Dental anxiety may lead to avoidance of care. Methods: In a national survey, 3,000 adults completed a dental anxiety scale and were examined for untreated caries at a single visit. Results: Adults with high anxiety had on average 2.1 untreated carious teeth versus 0.8 in low-anxiety adults. Conclusion: Dental anxiety is associated with untreated caries.",
+  "design": "cross-sectioneel",
+  "vraagtype": "etiologie",
+  "bias": [],
+  "hoofdstuk": 2,
+  "blok": "vandamme",
+  "concepten": [
+   "design-cross-sectioneel"
+  ],
+  "verklapt": [
+   "survey",
+   "single visit"
+  ],
+  "teControleren": false,
+  "sectie": "tbs2-cross-sectioneel-onderzoek",
+  "kop": "Cross-sectioneel onderzoek"
+ },
+ {
+  "id": "sc-038",
+  "taal": "nl",
+  "tekst": "Bij een bedrijfsscreening op één dag worden 800 werknemers van een autofabriek onderzocht op parodontitis; tegelijk wordt hun BMI gemeten. Werknemers met obesitas hebben vaker parodontitis. De auteurs besluiten dat obesitas in de hele bevolking samenhangt met parodontitis.",
+  "design": "cross-sectioneel",
+  "vraagtype": "etiologie",
+  "bias": [
+   "healthy-worker"
+  ],
+  "hoofdstuk": 2,
+  "blok": "vandamme",
+  "concepten": [
+   "design-cross-sectioneel"
+  ],
+  "verklapt": [
+   "op één dag",
+   "tegelijk"
+  ],
+  "teControleren": true,
+  "twijfel": "Healthy-worker-bias volgt uit het rekruteren van werknemers en veralgemenen naar de hele bevolking; plausibel, maar geen klassieke koppeling uit de samenvatting.",
+  "sectie": "tbs2-cross-sectioneel-onderzoek",
+  "kop": "Cross-sectioneel onderzoek"
+ },
+ {
+  "id": "sc-039",
+  "taal": "en",
+  "tekst": "Background: Mouth breathing may be linked to gingivitis in children. Methods: This cross-sectional study included 350 children aged 8–10. On the same day, a paediatrician assessed breathing pattern and a dentist scored the gingival index. Results: Mouth breathers had a higher mean gingival index. Conclusion: Mouth breathing is associated with gingivitis.",
+  "design": "cross-sectioneel",
+  "vraagtype": "etiologie",
+  "bias": [],
+  "hoofdstuk": 2,
+  "blok": "vandamme",
+  "concepten": [
+   "design-cross-sectioneel"
+  ],
+  "verklapt": [
+   "cross-sectional",
+   "same day"
+  ],
+  "teControleren": false,
+  "sectie": "tbs2-cross-sectioneel-onderzoek",
+  "kop": "Cross-sectioneel onderzoek"
+ },
+ {
+  "id": "sc-040",
+  "taal": "nl",
+  "tekst": "Een peiling bij 1 500 Vlaamse twaalfjarigen meet op één meetmoment het aantal cariëslaesies (DMFT) en vraagt naar het gebruik van fluoridetandpasta. Kinderen die fluoridetandpasta gebruiken, hebben een lagere DMFT.",
+  "design": "cross-sectioneel",
+  "vraagtype": "etiologie",
+  "bias": [],
+  "hoofdstuk": 2,
+  "blok": "vandamme",
+  "concepten": [
+   "design-cross-sectioneel"
+  ],
+  "verklapt": [
+   "één meetmoment",
+   "peiling"
+  ],
+  "teControleren": false,
+  "sectie": "tbs2-cross-sectioneel-onderzoek",
+  "kop": "Cross-sectioneel onderzoek"
+ },
+ {
+  "id": "sc-041",
+  "taal": "en",
+  "tekst": "Background: DIAGNOdent is marketed for detecting approximal caries. Methods: In this diagnostic accuracy study, 180 consecutive adult patients attending a general practice were examined with DIAGNOdent and with bitewing radiographs (reference standard) at the same visit. Radiographs were read by a dentist unaware of the DIAGNOdent result. Results: Sensitivity was 0.78 and specificity 0.81. Conclusion: DIAGNOdent has moderate accuracy for approximal caries.",
+  "design": "diagnostisch",
+  "vraagtype": "diagnose",
+  "bias": [],
+  "hoofdstuk": 12,
+  "blok": "verbakel",
+  "concepten": [
+   "design-diagnostisch"
+  ],
+  "verklapt": [
+   "diagnostic accuracy",
+   "reference standard",
+   "sensitivity"
+  ],
+  "teControleren": false,
+  "sectie": "tbs12-opzet-diagnostische-studie",
+  "kop": "De opzet van een diagnostische studie"
+ },
+ {
+  "id": "sc-042",
+  "taal": "nl",
+  "tekst": "Men test een nieuwe speekseltest voor parodontitis bij 50 patiënten met ernstige, al gediagnosticeerde parodontitis uit een gespecialiseerde kliniek en bij 50 gezonde tandheelkundestudenten. Alle deelnemers krijgen ook een volledig parodontaal onderzoek. De sensitiviteit is 96% en de specificiteit 98%.",
+  "design": "diagnostisch",
+  "vraagtype": "diagnose",
+  "bias": [
+   "spectrum"
+  ],
+  "hoofdstuk": 12,
+  "blok": "verbakel",
+  "concepten": [
+   "design-diagnostisch"
+  ],
+  "verklapt": [
+   "sensitiviteit",
+   "specificiteit"
+  ],
+  "teControleren": false,
+  "sectie": "tbs12-opzet-diagnostische-studie",
+  "kop": "De opzet van een diagnostische studie"
+ },
+ {
+  "id": "sc-043",
+  "taal": "en",
+  "tekst": "Background: Transillumination may detect cracked teeth. Methods: 220 patients with suspected cracked teeth were examined with transillumination (index test). Only teeth with a positive transillumination result were opened and inspected under the microscope to confirm a crack; teeth with a negative result were not further examined. Results: The reported accuracy was very high. Conclusion: Transillumination is accurate for diagnosing cracks.",
+  "design": "diagnostisch",
+  "vraagtype": "diagnose",
+  "bias": [
+   "verificatie"
+  ],
+  "hoofdstuk": 12,
+  "blok": "verbakel",
+  "concepten": [
+   "design-diagnostisch"
+  ],
+  "verklapt": [
+   "index test",
+   "accuracy"
+  ],
+  "teControleren": false,
+  "sectie": "tbs12-opzet-diagnostische-studie",
+  "kop": "De opzet van een diagnostische studie"
+ },
+ {
+  "id": "sc-044",
+  "taal": "nl",
+  "tekst": "Bij 300 opeenvolgende kinderen die op controle komen, beoordeelt een tandarts eerst visueel of er cariës in de fissuren is (de indextest). Daarna krijgen alle kinderen op hetzelfde bezoek een bitewingfoto, beoordeeld door een tweede tandarts die het visuele oordeel niet kent (de referentiestandaard). Men berekent hoe goed het visuele onderzoek cariës aantoont of uitsluit.",
+  "design": "diagnostisch",
+  "vraagtype": "diagnose",
+  "bias": [],
+  "hoofdstuk": 12,
+  "blok": "verbakel",
+  "concepten": [
+   "design-diagnostisch"
+  ],
+  "verklapt": [
+   "indextest",
+   "referentiestandaard"
+  ],
+  "teControleren": false,
+  "sectie": "tbs12-opzet-diagnostische-studie",
+  "kop": "De opzet van een diagnostische studie"
+ },
+ {
+  "id": "sc-045",
+  "taal": "en",
+  "tekst": "Background: A clinical bleeding score has been proposed as a quick test for peri-implantitis. Methods: 140 implant patients were examined. The bleeding score was the index test. The reference diagnosis of peri-implantitis was made by combining bone loss on radiographs with the same bleeding score. Results: Agreement between index test and reference was excellent. Conclusion: The bleeding score is a highly accurate diagnostic test.",
+  "design": "diagnostisch",
+  "vraagtype": "diagnose",
+  "bias": [
+   "incorporation"
+  ],
+  "hoofdstuk": 12,
+  "blok": "verbakel",
+  "concepten": [
+   "design-diagnostisch"
+  ],
+  "verklapt": [
+   "index test",
+   "reference"
+  ],
+  "teControleren": false,
+  "sectie": "tbs12-opzet-diagnostische-studie",
+  "kop": "De opzet van een diagnostische studie"
+ },
+ {
+  "id": "sc-046",
+  "taal": "nl",
+  "tekst": "Om de accuraatheid van een nieuwe intra-orale camera voor het opsporen van wortelfracturen te bepalen, worden 200 patiënten met pijn na een wortelkanaalbehandeling onderzocht. Als de camera positief is, krijgen ze een CBCT-scan als referentiestandaard; bij een negatieve camera wordt de patiënt enkel opgevolgd en zonder klachten na drie maanden als 'geen fractuur' geteld.",
+  "design": "diagnostisch",
+  "vraagtype": "diagnose",
+  "bias": [
+   "verificatie"
+  ],
+  "hoofdstuk": 12,
+  "blok": "verbakel",
+  "concepten": [
+   "design-diagnostisch"
+  ],
+  "verklapt": [
+   "referentiestandaard",
+   "accuraatheid"
+  ],
+  "teControleren": true,
+  "twijfel": "Dit is strikt genomen differential reference standard bias (H12 2c); 'verificatie' is de dichtste tag, maar de samenvatting koppelt verificatiebias aan partiële verificatie.",
+  "sectie": "tbs12-opzet-diagnostische-studie",
+  "kop": "De opzet van een diagnostische studie"
+ },
+ {
+  "id": "sc-047",
+  "taal": "en",
+  "tekst": "Background: Laser fluorescence pens may detect occlusal caries. Methods: 250 consecutive schoolchildren were examined with the pen and with a standardised bitewing radiograph used as reference. The same examiner read both tests and knew the pen result when reading the radiograph. Results: Sensitivity was 0.88 and specificity 0.85. Conclusion: The pen performs well for occlusal caries.",
+  "design": "diagnostisch",
+  "vraagtype": "diagnose",
+  "bias": [
+   "observer"
+  ],
+  "hoofdstuk": 12,
+  "blok": "verbakel",
+  "concepten": [
+   "design-diagnostisch"
+  ],
+  "verklapt": [
+   "sensitivity",
+   "specificity",
+   "reference"
+  ],
+  "teControleren": false,
+  "sectie": "tbs12-opzet-diagnostische-studie",
+  "kop": "De opzet van een diagnostische studie"
+ },
+ {
+  "id": "sc-048",
+  "taal": "nl",
+  "tekst": "Bij 160 patiënten die met kauwpijn naar de mondheelkunde verwezen worden, vraagt de arts of de pijn erger wordt bij bijten op een houten staafje (indextest). Daarna krijgen ze allemaal op dezelfde dag een CBCT-scan, beoordeeld door een radioloog die het resultaat van de bijttest niet kent. Men berekent sensitiviteit en specificiteit van de bijttest voor een gebarsten tand.",
+  "design": "diagnostisch",
+  "vraagtype": "diagnose",
+  "bias": [],
+  "hoofdstuk": 12,
+  "blok": "verbakel",
+  "concepten": [
+   "design-diagnostisch"
+  ],
+  "verklapt": [
+   "indextest",
+   "allemaal"
+  ],
+  "teControleren": false,
+  "sectie": "tbs12-opzet-diagnostische-studie",
+  "kop": "De opzet van een diagnostische studie"
+ },
+ {
+  "id": "sc-049",
+  "taal": "en",
+  "tekst": "Background: The effect of xylitol chewing gum on caries is uncertain. Methods: We performed a systematic review and meta-analysis. MEDLINE, Embase and the Cochrane Library were searched up to 2025 without language restrictions. Two reviewers independently selected randomised trials and assessed risk of bias. Results were pooled with a random-effects model. Results: Eleven trials (4,120 children) were included; the pooled risk ratio for caries was 0.82 (95% CI 0.71–0.95). A funnel plot was asymmetric. Conclusion: Xylitol may reduce caries, but small negative trials may be missing.",
+  "design": "sr-ma",
+  "vraagtype": "therapie",
+  "bias": [
+   "publicatie"
+  ],
+  "hoofdstuk": 2,
+  "blok": "vandamme",
+  "concepten": [
+   "sr",
+   "ma"
+  ],
+  "verklapt": [
+   "systematic review",
+   "meta-analysis",
+   "pooled"
+  ],
+  "teControleren": false,
+  "sectie": "tbs2-systematische-review-meta-analyse",
+  "kop": "Systematische review en meta-analyse"
+ },
+ {
+  "id": "sc-050",
+  "taal": "nl",
+  "tekst": "Onderzoekers doorzochten systematisch vier databanken naar alle gerandomiseerde studies over fluoridelak bij kinderen. Twee onderzoekers selecteerden onafhankelijk de studies met vooraf vastgelegde criteria en beoordeelden het risico op bias. De resultaten van 22 studies werden statistisch gepoold tot één schatting: fluoridelak vermindert cariës met 37%.",
+  "design": "sr-ma",
+  "vraagtype": "therapie",
+  "bias": [
+   "publicatie"
+  ],
+  "hoofdstuk": 2,
+  "blok": "vandamme",
+  "concepten": [
+   "sr",
+   "ma"
+  ],
+  "verklapt": [
+   "systematisch",
+   "databanken",
+   "gepoold"
+  ],
+  "teControleren": false,
+  "sectie": "tbs2-systematische-review-meta-analyse",
+  "kop": "Systematische review en meta-analyse"
+ },
+ {
+  "id": "sc-051",
+  "taal": "en",
+  "tekst": "Background: Powered toothbrushes are promoted for better plaque control. Methods: A systematic search of five databases identified randomised trials comparing powered and manual toothbrushes. Study selection, data extraction and risk-of-bias assessment were done in duplicate. Results: 56 trials were included; in the forest plot the pooled estimate (the diamond) showed 11% less plaque and did not touch the line of no effect. Conclusion: Powered toothbrushes reduce plaque more than manual brushes.",
+  "design": "sr-ma",
+  "vraagtype": "therapie",
+  "bias": [
+   "publicatie"
+  ],
+  "hoofdstuk": 2,
+  "blok": "vandamme",
+  "concepten": [
+   "sr",
+   "ma"
+  ],
+  "verklapt": [
+   "systematic",
+   "forest plot",
+   "pooled"
+  ],
+  "teControleren": false,
+  "sectie": "tbs2-systematische-review-meta-analyse",
+  "kop": "Systematische review en meta-analyse"
+ },
+ {
+  "id": "sc-052",
+  "taal": "nl",
+  "tekst": "In een systematische review met meta-analyse over honing bij de genezing van extractiewonden werden Medline, Embase en Cochrane doorzocht; acht RCT's voldeden aan de inclusiecriteria en werden op risico op bias beoordeeld. De gepoolde schatting toont een iets snellere wondgenezing met honing, maar het betrouwbaarheidsinterval is breed.",
+  "design": "sr-ma",
+  "vraagtype": "therapie",
+  "bias": [],
+  "hoofdstuk": 2,
+  "blok": "vandamme",
+  "concepten": [
+   "sr",
+   "ma"
+  ],
+  "verklapt": [
+   "systematische review",
+   "meta-analyse"
+  ],
+  "teControleren": false,
+  "sectie": "tbs2-systematische-review-meta-analyse",
+  "kop": "Systematische review en meta-analyse"
+ },
+ {
+  "id": "sc-053",
+  "taal": "en",
+  "tekst": "Background: Do implants placed immediately after extraction fail more often than delayed implants? Methods: Two authors searched PubMed, Embase and CENTRAL using a predefined protocol, applied inclusion criteria, extracted data and rated risk of bias. Results: Fourteen randomised trials were included; the pooled odds ratio for implant failure was 1.6 (95% CI 1.1–2.4). Conclusion: Immediate implants carry a somewhat higher risk of failure.",
+  "design": "sr-ma",
+  "vraagtype": "therapie",
+  "bias": [
+   "publicatie"
+  ],
+  "hoofdstuk": 2,
+  "blok": "vandamme",
+  "concepten": [
+   "sr",
+   "ma"
+  ],
+  "verklapt": [
+   "searched",
+   "pooled odds ratio"
+  ],
+  "teControleren": false,
+  "sectie": "tbs2-systematische-review-meta-analyse",
+  "kop": "Systematische review en meta-analyse"
+ },
+ {
+  "id": "sc-054",
+  "taal": "nl",
+  "tekst": "Een studie beschrijft een systematische zoektocht naar alle gecontroleerde studies over thuisbleken met carbamideperoxide tegenover bleken in de praktijk, met een vooraf geregistreerd protocol. De kwaliteit van elke studie werd beoordeeld door twee onafhankelijke onderzoekers, en de resultaten van 9 studies werden statistisch gecombineerd tot één gemiddeld kleurverschil.",
+  "design": "sr-ma",
+  "vraagtype": "therapie",
+  "bias": [],
+  "hoofdstuk": 2,
+  "blok": "vandamme",
+  "concepten": [
+   "sr",
+   "ma"
+  ],
+  "verklapt": [
+   "systematische zoektocht",
+   "gecombineerd"
+  ],
+  "teControleren": false,
+  "sectie": "tbs2-systematische-review-meta-analyse",
+  "kop": "Systematische review en meta-analyse"
+ },
+ {
+  "id": "sc-055",
+  "taal": "en",
+  "tekst": "Background: Many interventions claim to reduce dental anxiety in children. Methods: In this systematic review, six databases were searched with a predefined strategy; two reviewers independently selected studies and assessed risk of bias. Results: Seventeen studies were included, but interventions and outcome measures differed too much to pool the data; results were therefore described in a narrative synthesis. Conclusion: Evidence for distraction techniques is promising but heterogeneous.",
+  "design": "sr",
+  "vraagtype": "therapie",
+  "bias": [],
+  "hoofdstuk": 11,
+  "blok": "verbakel",
+  "concepten": [
+   "sr"
+  ],
+  "verklapt": [
+   "systematic review",
+   "narrative synthesis"
+  ],
+  "teControleren": false,
+  "sectie": "tbs11-systematische-review",
+  "kop": "De systematische review"
+ },
+ {
+  "id": "sc-056",
+  "taal": "nl",
+  "tekst": "Deze systematische review zocht met een expliciete zoekstrategie in Medline, Embase en Cochrane naar studies over orthodontische retentiedraden. Twee onderzoekers selecteerden en beoordeelden de studies onafhankelijk. Omdat de studies verschillende uitkomsten gebruikten, werden de resultaten niet gepoold maar per studie beschreven.",
+  "design": "sr",
+  "vraagtype": "therapie",
+  "bias": [],
+  "hoofdstuk": 11,
+  "blok": "verbakel",
+  "concepten": [
+   "sr"
+  ],
+  "verklapt": [
+   "systematische review",
+   "niet gepoold"
+  ],
+  "teControleren": false,
+  "sectie": "tbs11-systematische-review",
+  "kop": "De systematische review"
+ },
+ {
+  "id": "sc-057",
+  "taal": "en",
+  "tekst": "Background: Probiotic lozenges have been proposed for gingivitis. Methods: We conducted a systematic review following a registered protocol, searching MEDLINE, Embase and CENTRAL. Risk of bias was assessed with RoB 2. Results: Nine randomised trials were found. Because of differences in probiotic strains and follow-up, a meta-analysis was not possible. Conclusion: The evidence is insufficient to recommend probiotic lozenges.",
+  "design": "sr",
+  "vraagtype": "therapie",
+  "bias": [],
+  "hoofdstuk": 11,
+  "blok": "verbakel",
+  "concepten": [
+   "sr"
+  ],
+  "verklapt": [
+   "systematic review",
+   "not possible"
+  ],
+  "teControleren": false,
+  "sectie": "tbs11-systematische-review",
+  "kop": "De systematische review"
+ },
+ {
+  "id": "sc-058",
+  "taal": "nl",
+  "tekst": "Om te weten hoe lang composietvullingen in melktanden meegaan, werden systematisch drie databanken doorzocht met vooraf vastgelegde in- en exclusiecriteria. Twaalf cohortstudies werden geïncludeerd en op risico op bias beoordeeld. De overleving werd per studie beschrijvend samengevat, zonder statistische pooling.",
+  "design": "sr",
+  "vraagtype": "prognose",
+  "bias": [],
+  "hoofdstuk": 11,
+  "blok": "verbakel",
+  "concepten": [
+   "sr"
+  ],
+  "verklapt": [
+   "systematisch",
+   "beschrijvend"
+  ],
+  "teControleren": false,
+  "sectie": "tbs11-systematische-review",
+  "kop": "De systematische review"
+ },
+ {
+  "id": "sc-059",
+  "taal": "en",
+  "tekst": "Background: Treatments for tooth sensitivity after bleaching are diverse. Methods: A systematic literature search (PubMed, Embase, Web of Science) with explicit eligibility criteria was performed; two reviewers independently extracted data and assessed risk of bias. Results: Eight small trials were identified, each testing a different product; results were tabulated without pooling. Conclusion: Major evidence gaps remain, and larger trials are needed.",
+  "design": "sr",
+  "vraagtype": "therapie",
+  "bias": [],
+  "hoofdstuk": 11,
+  "blok": "verbakel",
+  "concepten": [
+   "sr"
+  ],
+  "verklapt": [
+   "systematic",
+   "evidence gaps"
+  ],
+  "teControleren": false,
+  "sectie": "tbs11-systematische-review",
+  "kop": "De systematische review"
+ },
+ {
+  "id": "sc-060",
+  "taal": "en",
+  "tekst": "Background: Our group has run several trials on a new remineralising toothpaste. Methods: The authors pooled the five trials from their own research group, all with positive results, without searching for other studies. Results: The pooled relative risk for new caries was 0.70. Conclusion: The toothpaste reduces caries.",
+  "design": "ma",
+  "vraagtype": "therapie",
+  "bias": [
+   "publicatie"
+  ],
+  "hoofdstuk": 11,
+  "blok": "verbakel",
+  "concepten": [
+   "ma"
+  ],
+  "verklapt": [
+   "pooled",
+   "own research group"
+  ],
+  "teControleren": true,
+  "twijfel": "De samenvatting noemt een meta-analyse zonder systematische review vooral 'niet betrouwbaar'; dat zo'n losse pooling als apart design 'meta-analyse' herkend moet worden, is een keuze.",
+  "sectie": "tbs11-meta-analyse",
+  "kop": "De meta-analyse"
+ },
+ {
+  "id": "sc-061",
+  "taal": "nl",
+  "tekst": "Een fabrikant van implantaten heeft de resultaten van de zeven studies die het bedrijf zelf financierde en publiceerde statistisch gecombineerd, zonder in databanken naar andere studies te zoeken. De gecombineerde overleving van het implantaat is 98%.",
+  "design": "ma",
+  "vraagtype": "therapie",
+  "bias": [
+   "publicatie"
+  ],
+  "hoofdstuk": 11,
+  "blok": "verbakel",
+  "concepten": [
+   "ma"
+  ],
+  "verklapt": [
+   "statistisch gecombineerd",
+   "zelf"
+  ],
+  "teControleren": true,
+  "twijfel": "De samenvatting noemt een meta-analyse zonder systematische review vooral 'niet betrouwbaar'; dat zo'n losse pooling als apart design 'meta-analyse' herkend moet worden, is een keuze.",
+  "sectie": "tbs11-meta-analyse",
+  "kop": "De meta-analyse"
+ },
+ {
+  "id": "sc-062",
+  "taal": "en",
+  "tekst": "Background: Fluoride mouthrinse in adolescents. Methods: In this meta-analysis we statistically combined the four trials known to the authors from previous congresses; no database search or quality assessment was performed. Results: The combined estimate showed a 25% caries reduction. Conclusion: Fluoride rinses are effective.",
+  "design": "ma",
+  "vraagtype": "therapie",
+  "bias": [
+   "publicatie"
+  ],
+  "hoofdstuk": 11,
+  "blok": "verbakel",
+  "concepten": [
+   "ma"
+  ],
+  "verklapt": [
+   "meta-analysis",
+   "combined"
+  ],
+  "teControleren": true,
+  "twijfel": "De samenvatting noemt een meta-analyse zonder systematische review vooral 'niet betrouwbaar'; dat zo'n losse pooling als apart design 'meta-analyse' herkend moet worden, is een keuze.",
+  "sectie": "tbs11-meta-analyse",
+  "kop": "De meta-analyse"
+ },
+ {
+  "id": "sc-063",
+  "taal": "nl",
+  "tekst": "In een meta-analyse hebben twee parodontologen de drie RCT's over laserbehandeling van parodontitis gepoold die ze zich herinnerden uit hun opleiding. Er werd geen zoekstrategie vermeld en de studies werden niet op kwaliteit beoordeeld. De gepoolde pocketreductie is 0,6 mm in het voordeel van de laser.",
+  "design": "ma",
+  "vraagtype": "therapie",
+  "bias": [
+   "publicatie"
+  ],
+  "hoofdstuk": 11,
+  "blok": "verbakel",
+  "concepten": [
+   "ma"
+  ],
+  "verklapt": [
+   "meta-analyse",
+   "gepoold"
+  ],
+  "teControleren": true,
+  "twijfel": "De samenvatting noemt een meta-analyse zonder systematische review vooral 'niet betrouwbaar'; dat zo'n losse pooling als apart design 'meta-analyse' herkend moet worden, is een keuze.",
+  "sectie": "tbs11-meta-analyse",
+  "kop": "De meta-analyse"
+ },
+ {
+  "id": "sc-064",
+  "taal": "en",
+  "tekst": "Background: Ozone therapy for root caries. Methods: The authors pooled the results of the three trials sent to them by the device manufacturer, using a fixed-effect model. Results: The pooled odds ratio for arrest of caries was 3.4. Conclusion: Ozone arrests root caries.",
+  "design": "ma",
+  "vraagtype": "therapie",
+  "bias": [
+   "publicatie"
+  ],
+  "hoofdstuk": 11,
+  "blok": "verbakel",
+  "concepten": [
+   "ma"
+  ],
+  "verklapt": [
+   "pooled",
+   "manufacturer"
+  ],
+  "teControleren": true,
+  "twijfel": "De samenvatting noemt een meta-analyse zonder systematische review vooral 'niet betrouwbaar'; dat zo'n losse pooling als apart design 'meta-analyse' herkend moet worden, is een keuze.",
+  "sectie": "tbs11-meta-analyse",
+  "kop": "De meta-analyse"
+ },
+ {
+  "id": "sc-065",
+  "taal": "en",
+  "tekst": "Case report: A 54-year-old man presented with a fractured implant abutment after 11 years. We describe the unusual retrieval technique with an ultrasonic tip and the replacement of the abutment. At 12 months the implant remained stable. This case suggests that ultrasonic retrieval can be considered in similar situations.",
+  "design": "case-report",
+  "vraagtype": "therapie",
+  "bias": [],
+  "hoofdstuk": 11,
+  "blok": "verbakel",
+  "concepten": [
+   "evidentiepiramide"
+  ],
+  "verklapt": [
+   "case report",
+   "a 54-year-old"
+  ],
+  "teControleren": false,
+  "sectie": "tbs11-piramide-evidentie-informatiebronnen",
+  "kop": "De piramide van evidentie en informatiebronnen"
+ },
+ {
+  "id": "sc-066",
+  "taal": "nl",
+  "tekst": "Een tandarts beschrijft in een tijdschrift de casus van één patiënte met brandendemondsyndroom bij wie de klachten verdwenen na het spoelen met kamillethee gedurende drie weken. Er is geen vergelijkingsgroep en de patiënte wist wat ze kreeg.",
+  "design": "case-report",
+  "vraagtype": "therapie",
+  "bias": [],
+  "hoofdstuk": 11,
+  "blok": "verbakel",
+  "concepten": [
+   "evidentiepiramide"
+  ],
+  "verklapt": [
+   "één patiënte",
+   "casus"
+  ],
+  "teControleren": false,
+  "sectie": "tbs11-piramide-evidentie-informatiebronnen",
+  "kop": "De piramide van evidentie en informatiebronnen"
+ },
+ {
+  "id": "sc-067",
+  "taal": "en",
+  "tekst": "Background: We report a case series of four patients with severe dental anxiety treated with hypnosis before extraction. Methods: Each patient received two hypnosis sessions; anxiety was recorded before and after. Results: All four patients completed the extraction without sedation. Conclusion: Hypnosis may be useful; larger studies are needed.",
+  "design": "case-report",
+  "vraagtype": "therapie",
+  "bias": [],
+  "hoofdstuk": 11,
+  "blok": "verbakel",
+  "concepten": [
+   "evidentiepiramide"
+  ],
+  "verklapt": [
+   "case series",
+   "four patients"
+  ],
+  "teControleren": false,
+  "sectie": "tbs11-piramide-evidentie-informatiebronnen",
+  "kop": "De piramide van evidentie en informatiebronnen"
+ },
+ {
+  "id": "sc-068",
+  "taal": "nl",
+  "tekst": "Een artikel beschrijft twee patiënten die na het gebruik van een nieuw bleekmiddel een ernstige allergische reactie van het tandvlees kregen. De auteurs vermoeden dat het bleekmiddel de oorzaak is, maar er werd niemand anders onderzocht.",
+  "design": "case-report",
+  "vraagtype": "etiologie",
+  "bias": [],
+  "hoofdstuk": 11,
+  "blok": "verbakel",
+  "concepten": [
+   "evidentiepiramide"
+  ],
+  "verklapt": [
+   "twee patiënten",
+   "beschrijft"
+  ],
+  "teControleren": false,
+  "sectie": "tbs11-piramide-evidentie-informatiebronnen",
+  "kop": "De piramide van evidentie en informatiebronnen"
+ },
+ {
+  "id": "sc-069",
+  "taal": "en",
+  "tekst": "Editorial: In my experience of thirty years in orthodontics, removable retainers are always inferior to bonded retainers. I have rarely seen relapse with bonded wires, and colleagues I trust agree. In my opinion, every orthodontist should switch to bonded retainers.",
+  "design": "expert",
+  "vraagtype": "therapie",
+  "bias": [],
+  "hoofdstuk": 11,
+  "blok": "verbakel",
+  "concepten": [
+   "evidentiepiramide"
+  ],
+  "verklapt": [
+   "in my experience",
+   "opinion"
+  ],
+  "teControleren": false,
+  "sectie": "tbs11-piramide-evidentie-informatiebronnen",
+  "kop": "De piramide van evidentie en informatiebronnen"
+ },
+ {
+  "id": "sc-070",
+  "taal": "nl",
+  "tekst": "Een bekende professor parodontologie schrijft in een vakblad dat volgens zijn mening en jarenlange ervaring elke patiënt met parodontitis een antibioticum moet krijgen. Hij verwijst niet naar onderzoek, maar naar wat hij in zijn praktijk ziet.",
+  "design": "expert",
+  "vraagtype": "therapie",
+  "bias": [],
+  "hoofdstuk": 11,
+  "blok": "verbakel",
+  "concepten": [
+   "evidentiepiramide"
+  ],
+  "verklapt": [
+   "mening",
+   "ervaring"
+  ],
+  "teControleren": false,
+  "sectie": "tbs11-piramide-evidentie-informatiebronnen",
+  "kop": "De piramide van evidentie en informatiebronnen"
+ },
+ {
+  "id": "sc-071",
+  "taal": "en",
+  "tekst": "Commentary: A panel of five senior implantologists met during a congress and reached consensus that short implants should not be used in the posterior maxilla. The statement is based on the panel members' clinical impressions; no literature search was performed.",
+  "design": "expert",
+  "vraagtype": "therapie",
+  "bias": [],
+  "hoofdstuk": 11,
+  "blok": "verbakel",
+  "concepten": [
+   "evidentiepiramide"
+  ],
+  "verklapt": [
+   "panel",
+   "consensus"
+  ],
+  "teControleren": false,
+  "sectie": "tbs11-piramide-evidentie-informatiebronnen",
+  "kop": "De piramide van evidentie en informatiebronnen"
+ },
+ {
+  "id": "sc-072",
+  "taal": "nl",
+  "tekst": "In een opiniestuk stelt een ervaren tandarts dat amalgaamvullingen bij knarsers 'nu eenmaal' na tien jaar breken. Hij steunt dat volgens eigen zeggen op wat hij en een collega in hun praktijk zagen, zonder cijfers of vergelijkingsgroep.",
+  "design": "expert",
+  "vraagtype": "prognose",
+  "bias": [],
+  "hoofdstuk": 11,
+  "blok": "verbakel",
+  "concepten": [
+   "evidentiepiramide"
+  ],
+  "verklapt": [
+   "opiniestuk",
+   "eigen zeggen"
+  ],
+  "teControleren": false,
+  "sectie": "tbs11-piramide-evidentie-informatiebronnen",
+  "kop": "De piramide van evidentie en informatiebronnen"
+ }
+]

@@ -3,8 +3,8 @@
 import type { ReactNode } from "react";
 import { Link } from "react-router-dom";
 import type { Vak } from "../lib/vakken";
-import { GROEPEN, groepNaam, vakInfo, zichtbaar } from "../vakken/register";
-import Icoon from "./Icoon";
+import { GROEPEN, jaarLabel, vakInfo, zichtbaar } from "../vakken/register";
+import Icoon, { type IcoonNaam } from "./Icoon";
 
 /** Kop: icoon van het vak, jaar, titel en één regel uitleg over het examen. */
 export function VakKop({ vak, titel, children }: { vak: Vak; titel?: string; children?: ReactNode }) {
@@ -13,7 +13,7 @@ export function VakKop({ vak, titel, children }: { vak: Vak; titel?: string; chi
     <header className="flex items-start gap-4">
       <span data-vak={vak} className="vak-badge mt-0.5 h-12 w-12 rounded-2xl sm:h-14 sm:w-14"><Icoon naam={v.icon} size={26} /></span>
       <div className="min-w-0">
-        <p className="kicker">{groepNaam(v)}</p>
+        <p className="kicker">{jaarLabel(v)}</p>
         <h1 className="text-2xl font-bold sm:text-3xl">{titel ?? v.naam}</h1>
         {children && <p className="mt-1.5 max-w-2xl text-sm leading-relaxed text-slate-600 dark:text-slate-400 sm:text-[15px]">{children}</p>}
       </div>
@@ -22,7 +22,7 @@ export function VakKop({ vak, titel, children }: { vak: Vak; titel?: string; chi
 }
 
 /** De dagelijkse sessie: hoeveel er vandaag klaarstaat en één grote knop om te beginnen. */
-export function SessieKaart({ totaal, eenheid = "vragen", minuten, herhalen, herhaalLabel = "te herhalen", nieuw, zwak, naar, leeg, extra }: {
+export function SessieKaart({ totaal, eenheid = "vragen", minuten, herhalen, herhaalLabel = "te herhalen", nieuw, zwak, naar, leeg, extra, leegTitel = "Alles gedaan voor vandaag", leegIcoon = "Check" }: {
   totaal: number;
   eenheid?: string;
   minuten: number;
@@ -36,6 +36,9 @@ export function SessieKaart({ totaal, eenheid = "vragen", minuten, herhalen, her
   leeg?: ReactNode;
   /** extra link onderaan (bv. klassiekers) */
   extra?: ReactNode;
+  /** titel en icoon als er niets te doen is (bv. een vak waarvan de vragen nog komen) */
+  leegTitel?: string;
+  leegIcoon?: IcoonNaam;
 }) {
   return (
     <section className="hero" aria-label="Dagelijkse sessie">
@@ -58,10 +61,10 @@ export function SessieKaart({ totaal, eenheid = "vragen", minuten, herhalen, her
           </>
         ) : (
           <div className="flex items-center gap-4">
-            <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-emerald-500/15 text-emerald-600 dark:text-emerald-300"><Icoon naam="Check" size={24} /></span>
+            <span className={`flex h-12 w-12 shrink-0 items-center justify-center rounded-full ${leegIcoon === "Check" ? "bg-emerald-500/15 text-emerald-600 dark:text-emerald-300" : "bg-teal-500/15 text-teal-700 dark:text-teal-200"}`}><Icoon naam={leegIcoon} size={24} /></span>
             <div>
               <p className="kicker">Vandaag</p>
-              <p className="font-display text-2xl font-bold">Alles gedaan voor vandaag</p>
+              <p className="font-display text-2xl font-bold">{leegTitel}</p>
               {leeg && <div className="hero-zacht mt-1 text-sm">{leeg}</div>}
             </div>
           </div>

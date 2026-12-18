@@ -1,0 +1,1939 @@
+[
+ {
+  "id": "ex-2025-01-1",
+  "zitting": "2024-2025 januari",
+  "nr": 1,
+  "z2": "Januari 2024-2025 nr 1",
+  "onvolledigOvergeleverd": true,
+  "opgave": {
+   "variant": "ex-2025-01-1",
+   "hoofdstuk": "CH1",
+   "sectie": "ch1-vier-kwantumgetallen",
+   "vaardigheid": "concept",
+   "moeilijkheid": 1,
+   "stam": "Welk kwantumgetal bepaalt de vorm van een orbitaal (bolvormig s, haltervormig p, …)? Verantwoord je keuze en leg ook uit waarvoor de andere drie kwantumgetallen staan.",
+   "opties": [
+    {
+     "tekst": "Het nevenkwantumgetal $l$",
+     "juist": true,
+     "waarom": "$l$ = 0, 1, …, $n-1$ (s, p, d, f) bepaalt de vorm: $l = 0$ is bolsymmetrisch (s), $l = 1$ een halter (p)."
+    },
+    {
+     "tekst": "Het hoofdkwantumgetal $n$",
+     "juist": false,
+     "waarom": "$n$ bepaalt de schil: de energie (in een één-elektronsysteem), de uitgestrektheid en het aantal knoopvlakken ($n - 1$). Een 2s- en een 3s-orbitaal hebben een verschillende $n$ maar dezelfde (bol)vorm.",
+     "misvatting": "n-bepaalt-vorm"
+    },
+    {
+     "tekst": "Het magnetisch kwantumgetal $m_l$",
+     "juist": false,
+     "waarom": "$m_l$ ($-l$ … $+l$) bepaalt de oriëntatie in de ruimte ($p_x$, $p_y$, $p_z$), niet de vorm: de drie p-orbitalen hebben dezelfde haltervorm in een andere richting."
+    },
+    {
+     "tekst": "Het spinkwantumgetal $m_s$",
+     "juist": false,
+     "waarom": "De spin ($+\\tfrac{1}{2}$ of $-\\tfrac{1}{2}$) hoort bij het elektron, niet bij het orbitaal. Ze zegt niets over de vorm; met het Pauliverbod beperkt ze een orbitaal tot twee elektronen."
+    }
+   ],
+   "stappen": [
+    "Een orbitaal wordt vastgelegd door drie kwantumgetallen ($n$, $l$, $m_l$); het vierde ($m_s$) hoort bij het elektron.",
+    "$n$ = schil (energie, grootte, $n-1$ knoopvlakken); $l$ = vorm (s, p, d, f); $m_l$ = oriëntatie in de ruimte.",
+    "$m_s$ = spin $\\pm\\tfrac{1}{2}$; door het Pauliverbod maximaal twee elektronen per orbitaal.",
+    "Dus: de vorm wordt bepaald door het nevenkwantumgetal $l$."
+   ],
+   "redeneringen": [
+    {
+     "tekst": "$l$ loopt van 0 tot $n-1$ en elke waarde hoort bij een type orbitaal (s, p, d, f) met een eigen vorm; $n$ geeft de schil en grootte, $m_l$ de oriëntatie, $m_s$ de spin van het elektron.",
+     "juist": true
+    },
+    {
+     "tekst": "$l$ bepaalt de vorm, want hoe groter $l$, hoe groter en energierijker het orbitaal.",
+     "juist": false,
+     "soort": "fouteReden",
+     "waarom": "Grootte en energie volgen uit $n$, niet uit $l$."
+    },
+    {
+     "tekst": "$n$ bepaalt het aantal knoopvlakken ($n-1$), en het aantal knoopvlakken bepaalt de vorm; dus bepaalt $n$ de vorm.",
+     "juist": false,
+     "soort": "laatsteStap",
+     "waarom": "2s en 2p hebben allebei één knoopvlak maar een andere vorm: het aantal knoopvlakken legt de vorm niet vast."
+    },
+    {
+     "tekst": "$m_l$ bepaalt de vorm en $l$ de oriëntatie van het orbitaal in de ruimte.",
+     "juist": false,
+     "soort": "verwisseld",
+     "waarom": "De rollen van $l$ en $m_l$ zijn omgewisseld."
+    }
+   ],
+   "rubriek": [
+    {
+     "tekst": "$l$ (nevenkwantumgetal, s/p/d/f) bepaalt de vorm"
+    },
+    {
+     "tekst": "$n$ = schil: energie en uitgestrektheid"
+    },
+    {
+     "tekst": "$m_l$ = oriëntatie in de ruimte"
+    },
+    {
+     "tekst": "$m_s$ = spin $\\pm\\tfrac{1}{2}$, Pauli: max. twee elektronen per orbitaal"
+    }
+   ],
+   "modelantwoord": "Het nevenkwantumgetal $l$ (0 tot $n-1$, of s, p, d, f) bepaalt de vorm: s is bolsymmetrisch, p haltervormig. Het hoofdkwantumgetal $n$ bepaalt de schil, dus de energie en de grootte van het orbitaal. Het magnetisch kwantumgetal $m_l$ (van $-l$ tot $+l$) bepaalt de oriëntatie in de ruimte, bv. $p_x$, $p_y$, $p_z$. Het spinkwantumgetal $m_s$ ($\\pm\\tfrac{1}{2}$) hoort bij het elektron; door het Pauliverbod passen er zo maximaal twee elektronen in één orbitaal.",
+   "bron": "H1 › De vier kwantumgetallen · Z2 J25-1",
+   "vorm": "mc",
+   "zitting": "2024-2025 januari",
+   "aangevuld": "Op het examen was het een open deelvraag zonder overgeleverde opties. Omgezet naar meerkeuze met de vier kwantumgetallen als opties; de uitleg over de andere kwantumgetallen zit in de verantwoording en de rubriek."
+  }
+ },
+ {
+  "id": "ex-2025-01-2",
+  "zitting": "2024-2025 januari",
+  "nr": 2,
+  "z2": "Januari 2024-2025 nr 2",
+  "onvolledigOvergeleverd": true,
+  "thema": "aghg-hefboom",
+  "opgave": {
+   "variant": "ex-2025-01-2",
+   "hoofdstuk": "CH3",
+   "sectie": "ch3-3-5-legeringen-fasediagrammen",
+   "vaardigheid": "diagram",
+   "moeilijkheid": 2,
+   "klassieker": true,
+   "stam": "Je mengt voor een amalgaam zilver en kwik in de massaverhouding Ag/Hg = 20/80 en laat het bij kamertemperatuur tot evenwicht komen. Gebruik het Ag–Hg-fasediagram: welk massadeel van het mengsel is vloeibaar?",
+   "opties": [
+    {
+     "tekst": "Ongeveer een derde (33 %)",
+     "juist": true,
+     "waarom": "In γ + L: $W_L = \\frac{80-70}{100-70} = \\frac{10}{30} = 0{,}33$."
+    },
+    {
+     "tekst": "Ongeveer twee derde (67 %)",
+     "juist": false,
+     "waarom": "Dat is de fractie γ. Je nam het stuk van de verbindingslijn aan de kant van de vloeistof (100 − 80) in plaats van het stuk tegenover de vloeistof (80 − 70).",
+     "misvatting": "hefboom-verwisseld"
+    },
+    {
+     "tekst": "80 %, de globale hoeveelheid kwik",
+     "juist": false,
+     "waarom": "De globale samenstelling is geen fasefractie. Een deel van het kwik zit in de vaste γ-fase (70 massa% Hg); alleen het overschot blijft vloeibaar.",
+     "misvatting": "globale-samenstelling-is-fractie"
+    },
+    {
+     "tekst": "0 %: bij kamertemperatuur is het amalgaam volledig vast",
+     "juist": false,
+     "waarom": "Volledig vast (zuiver γ) vraagt minstens 30 massa% Ag. Met 20 % Ag zit je in γ + L en blijft er vloeibaar kwik over."
+    }
+   ],
+   "stappen": [
+    "Zoek het punt (80 massa% Hg, kamertemperatuur) op: het ligt in het tweefasengebied γ + L.",
+    "Trek de horizontale verbindingslijn: γ heeft 70 massa% Hg, de vloeistof is zuiver Hg (100 %).",
+    "Hefboomregel: de fractie vloeistof hoort bij het stuk tegenover de vloeistof: $W_L = \\frac{C_0 - C_\\gamma}{C_L - C_\\gamma} = \\frac{80-70}{100-70}$.",
+    "$W_L = 0{,}33$: een derde is vloeibaar kwik, twee derde vaste γ."
+   ],
+   "redeneringen": [
+    {
+     "tekst": "In γ + L liggen de fasen op 70 % en 100 % Hg; het stuk van 70 tot 80 (tegenover de vloeistof) gedeeld door de hele lijn geeft $W_L = 10/30 = 0{,}33$.",
+     "juist": true
+    },
+    {
+     "tekst": "In γ + L is $W_L = \\frac{100-80}{100-70} = 0{,}67$, dus twee derde vloeibaar.",
+     "juist": false,
+     "soort": "laatsteStap",
+     "waarom": "Juiste samenstellingen, maar het stuk aan de kant van de vloeistof gebruikt: dat geeft de fractie γ."
+    },
+    {
+     "tekst": "Een derde is vloeibaar, want in het gebied γ + L is altijd een derde van het mengsel vloeibaar.",
+     "juist": false,
+     "soort": "fouteReden",
+     "waarom": "De fractie hangt af van de globale samenstelling: bij 90 % Hg is ze twee derde, bij 70 % nul. Je moet de hefboomregel bij de gegeven samenstelling toepassen."
+    },
+    {
+     "tekst": "Het kwik dat niet in de β-fase (60 % Hg) zit, blijft vloeibaar: $\\frac{80-60}{100-60} = 0{,}5$.",
+     "juist": false,
+     "soort": "verwisseld",
+     "waarom": "Bij kamertemperatuur en 80 % Hg grenst het gebied aan γ (70 %), niet aan β."
+    }
+   ],
+   "rubriek": [
+    {
+     "tekst": "Gebied γ + L benoemd"
+    },
+    {
+     "tekst": "Samenstelling van de fasen afgelezen: γ 70 % Hg, L 100 % Hg"
+    },
+    {
+     "tekst": "Hefboomregel met het stuk tegenover de vloeistof: $W_L = (80-70)/(100-70)$"
+    },
+    {
+     "tekst": "Resultaat: ⅓ vloeibaar kwik"
+    }
+   ],
+   "modelantwoord": "Bij 80 massa% Hg en kamertemperatuur zit je in het tweefasengebied γ + L. De verbindingslijn loopt van γ (70 % Hg) tot vloeibaar kwik (100 % Hg). Met de hefboomregel is de fractie vloeistof het stuk tegenover de vloeistof gedeeld door de hele lijn: $W_L = (80-70)/(100-70) = 0{,}33$. Een derde van het mengsel is dus vloeibaar kwik, twee derde vaste γ-fase.",
+   "bron": "H3 › Intermetallische verbindingen: het Ag–Hg-diagram · dia H3_s41 · Z2 J25-2",
+   "figuurTekst": "Ag–Hg-fasediagram (x-as massa% Hg van 0 tot 100, y-as T in °C). Aan de kwikkant bij kamertemperatuur het tweefasengebied γ + L tussen de smalle γ-fase (70 massa% Hg) en vloeibaar kwik (100 massa% Hg). Een verticale lijn bij 80 massa% Hg en een horizontale verbindingslijn bij kamertemperatuur.",
+   "vorm": "rekenen",
+   "zitting": "2024-2025 januari",
+   "aangevuld": "De opties zijn niet overgeleverd; vier opties gemaakt met de typische fouten (hefboomstukken verwisseld, de globale samenstelling als fractie lezen). Het diagram wordt als eigen schets gegeven met de waarden uit H3 (γ = 70 massa% Hg, vloeistof = zuiver Hg)."
+  }
+ },
+ {
+  "id": "ex-2025-01-3",
+  "zitting": "2024-2025 januari",
+  "nr": 3,
+  "z2": "Januari 2024-2025 nr 3",
+  "onvolledigOvergeleverd": true,
+  "thema": "hybridisatie",
+  "opgave": {
+   "variant": "ex-2025-01-3",
+   "hoofdstuk": "CH4",
+   "sectie": "ch4-4-3-koolstofverbindingen",
+   "vaardigheid": "structuur",
+   "moeilijkheid": 3,
+   "klassieker": true,
+   "stam": "In de structuur van het lokaal anestheticum lidocaïne zijn drie groepjes atomen aangeduid. Groep 1: het N-atoom van de diethylaminogroep, een CH₂ van een ethylgroep, de CH₃ daarvan en de CH₂ die naar de C=O loopt (vier sp³-atomen). Groep 2: drie naast elkaar liggende C-atomen van de benzeenring en het C-atoom van een methylgroep op die ring (drie sp² en één sp³). Groep 3: het C-atoom van de C=O-groep met zijn drie directe buren: het O-atoom, het amide-N en de CH₂ (sp²- en sp³-atomen door elkaar). In welke groep(en) liggen alle aangeduide atomen in hetzelfde vlak? Meerdere antwoorden kunnen juist zijn.",
+   "meerdereJuist": true,
+   "opties": [
+    {
+     "tekst": "Groep 1",
+     "juist": false,
+     "waarom": "Vier sp³-atomen (sterisch getal 4, tetraëder). Rond de σ-bindingen kan vrij gedraaid worden; zo'n keten ligt in het algemeen niet in één vlak, ook al staat ze op papier vlak getekend.",
+     "misvatting": "tekening-is-vlak"
+    },
+    {
+     "tekst": "Groep 2",
+     "juist": true,
+     "waarom": "De ringatomen zijn sp² en de ring is geconjugeerd: alle ringatomen en de atomen die er rechtstreeks aan vastzitten (ook het sp³-C van de methylgroep) liggen in het vlak van de ring."
+    },
+    {
+     "tekst": "Groep 3",
+     "juist": true,
+     "waarom": "Het carbonyl-C is sp² (sterisch getal 3, trigonaal vlak): het C-atoom en zijn drie directe buren liggen altijd in één vlak, ook al zijn N en CH₂ zelf sp³."
+    },
+    {
+     "tekst": "Geen enkele groep: lidocaïne bevat sp³-atomen en is dus niet vlak",
+     "juist": false,
+     "waarom": "Dat de molecule als geheel niet vlak is, zegt niets over een lokaal groepje: rond elk sp²-centrum ligt een vlak stuk.",
+     "misvatting": "alleen-c-atomen"
+    }
+   ],
+   "stappen": [
+    "Bepaal per aangeduid atoom het sterisch getal (gebonden atomen + vrije paren): 3 = sp² (trigonaal vlak), 4 = sp³ (tetraëder).",
+    "Een sp²-atoom ligt met zijn drie directe buren in één vlak; geconjugeerde stukken (benzeenring) liggen volledig in één vlak, ook met de atomen die er direct aan hangen.",
+    "Een keten van sp³-atomen kan roteren rond σ-bindingen en ligt in het algemeen niet in één vlak.",
+    "Conclusie: groep 2 en groep 3 zijn vlak, groep 1 niet."
+   ],
+   "redeneringen": [
+    {
+     "tekst": "Groep 2 ligt in het vlak van de sp²-ring (de methyl-C zit direct op een ring-C), groep 3 is een sp²-carbonyl-C met zijn drie buren (trigonaal vlak); groep 1 is een sp³-keten die vrij kan draaien en dus niet vlak is.",
+     "juist": true
+    },
+    {
+     "tekst": "Groep 2 en 3 zijn vlak, want ze bevatten minstens één dubbele binding.",
+     "juist": false,
+     "soort": "fouteReden",
+     "waarom": "Een dubbele binding alleen volstaat niet: het gaat om de sp²-atomen en hun directe buren. Een atoom twee bindingen verder hoeft niet in het vlak te liggen."
+    },
+    {
+     "tekst": "Alleen groep 2 is vlak: groep 3 bevat sp³-atomen (N en CH₂) en die zijn tetraëdrisch, dus kan de groep niet vlak zijn.",
+     "juist": false,
+     "soort": "laatsteStap",
+     "waarom": "De sp³-atomen zijn hier buren van een sp²-centrum; drie buren van een trigonaal centrum liggen altijd met dat centrum in één vlak."
+    },
+    {
+     "tekst": "Groep 1 is vlak, want sp³-atomen vormen alleen σ-bindingen en σ-bindingen zijn star.",
+     "juist": false,
+     "soort": "verwisseld",
+     "waarom": "Omgekeerd: rond een σ-binding kan je vrij draaien; π-bindingen zijn star."
+    }
+   ],
+   "rubriek": [
+    {
+     "tekst": "Sterisch getal en hybridisatie per atoom genoteerd"
+    },
+    {
+     "tekst": "sp² = trigonaal vlak: centrum + drie buren in één vlak; geconjugeerde ring volledig vlak"
+    },
+    {
+     "tekst": "sp³-keten: vrije rotatie rond σ, niet vlak"
+    },
+    {
+     "tekst": "Conclusie groep 2 en 3"
+    }
+   ],
+   "modelantwoord": "Groep 1 bestaat uit vier sp³-atomen (sterisch getal 4): tetraëdrisch en vrij draaibaar rond de σ-bindingen, dus niet in één vlak. In groep 2 zijn de ringatomen sp² en geconjugeerd; de ring en de atomen die er rechtstreeks aan hangen, zoals het methyl-C, liggen in het ringvlak. In groep 3 is het carbonyl-C sp² (sterisch getal 3, trigonaal vlak), zodat het samen met zijn drie buren O, N en CH₂ in één vlak ligt. Groep 2 en 3 zijn dus vlak.",
+   "bron": "H4 › Geometrie en functie · H4 › Een VBT-tekening maken · Z2 J25-3",
+   "teControleren": true,
+   "figuurTekst": "Skeletstructuur van lidocaïne: een benzeenring met twee methylgroepen naast de NH; NH–C(=O)–CH₂–N(CH₂CH₃)₂. Drie gekleurde kaders rond de drie groepen uit de vraag, met alle vrije elektronenparen getekend.",
+   "vorm": "meerdereJuist",
+   "zitting": "2024-2025 januari",
+   "aangevuld": "De structuur en de precieze groepjes zijn niet overgeleverd, alleen dat er één groep met vier sp³-atomen was, één met drie sp²-atomen en één sp³, en één met sp³- en sp²-atomen door elkaar. De groepen zijn hier zelf gekozen in lidocaïne (2-(diethylamino)-N-(2,6-dimethylfenyl)aceetamide) volgens die beschrijving, en beoordeeld met de regel uit H4 en Z2: een sp²-centrum ligt met zijn drie directe buren in één vlak, een keten van vier sp³-atomen niet. Enkelvoudig gebonden N met een vrij paar telt volgens de cursus als sp³ (sterisch getal 4)."
+  }
+ },
+ {
+  "id": "ex-2025-01-4",
+  "zitting": "2024-2025 januari",
+  "nr": 4,
+  "z2": "Januari 2024-2025 nr 4",
+  "onvolledigOvergeleverd": false,
+  "thema": "zouten-mond",
+  "opgave": {
+   "variant": "ex-2025-01-4",
+   "hoofdstuk": "CH7",
+   "sectie": "ch7-7-7-zouten",
+   "vaardigheid": "concept",
+   "moeilijkheid": 2,
+   "klassieker": true,
+   "stam": "Aan drop wordt ammoniumchloride (NH₄Cl, salmiak) toegevoegd. Wat is het effect van dat zout op tanderosie?",
+   "opties": [
+    {
+     "tekst": "Het draagt bij aan tanderosie",
+     "juist": true,
+     "waarom": "NH₄⁺ is het geconjugeerde zuur van de zwakke base NH₃ en reageert zuur; Cl⁻ is neutraal. De pH daalt en hydroxyapatiet lost beter op."
+    },
+    {
+     "tekst": "Het heeft geen effect: het is een zout zoals NaCl",
+     "juist": false,
+     "waarom": "NH₄⁺ is geen alkalimetaalion zoals Na⁺: als geconjugeerd zuur van een zwakke base staat het protonen af aan water (NH₄⁺ + H₂O ⇌ NH₃ + H₃O⁺).",
+     "misvatting": "zout-altijd-neutraal"
+    },
+    {
+     "tekst": "Het voorkomt tanderosie, want ammonium is basisch zoals ammoniak",
+     "juist": false,
+     "waarom": "NH₃ is een base, maar NH₄⁺ is zijn geconjugeerde zuur: het geeft protonen af in plaats van ze op te nemen."
+    },
+    {
+     "tekst": "Het voorkomt tanderosie, want Cl⁻ wordt zoals F⁻ in het glazuur ingebouwd",
+     "juist": false,
+     "waarom": "Cl⁻ (181 pm) is groter dan OH⁻; chloroapatiet zou een lagere roosterenergie hebben en nog beter oplossen. Bovendien is Cl⁻ als base van het sterke zuur HCl neutraal.",
+     "misvatting": "chloride-tandpasta"
+    }
+   ],
+   "stappen": [
+    "NH₄Cl lost op in NH₄⁺ en Cl⁻; beoordeel elk ion apart.",
+    "NH₄⁺ = geconjugeerd zuur van de zwakke base NH₃ → zuur: NH₄⁺ + H₂O ⇌ NH₃ + H₃O⁺. Cl⁻ = geconjugeerde base van het sterke zuur HCl → neutraal.",
+    "De pH in de mond daalt; H₃O⁺ neemt OH⁻ en PO₄³⁻ weg uit het oplosevenwicht van hydroxyapatiet.",
+    "Le Châtelier: er lost meer hydroxyapatiet op → het zout bevordert erosie."
+   ],
+   "redeneringen": [
+    {
+     "tekst": "NH₄⁺ is het geconjugeerde zuur van de zwakke base NH₃ en vormt H₃O⁺, Cl⁻ is neutraal; de lagere pH neemt OH⁻ en PO₄³⁻ weg, zodat hydroxyapatiet volgens Le Châtelier verder oplost.",
+     "juist": true
+    },
+    {
+     "tekst": "Het bevordert erosie, omdat het Cl⁻-ion van zoutzuur afkomstig is en dus zuur reageert.",
+     "juist": false,
+     "soort": "fouteReden",
+     "waarom": "Cl⁻ is de base van een sterk zuur en reageert juist neutraal; het zure ion is NH₄⁺."
+    },
+    {
+     "tekst": "NH₄⁺ is een zwak zuur en verlaagt de pH; een lagere pH verlaagt de oplosbaarheid van hydroxyapatiet, dus het beschermt het glazuur.",
+     "juist": false,
+     "soort": "laatsteStap",
+     "waarom": "Zuur verhoogt de oplosbaarheid van HAP: H₃O⁺ neemt OH⁻ en PO₄³⁻ weg en het evenwicht schuift naar oplossen."
+    },
+    {
+     "tekst": "NH₄⁺ heeft een hoge ladingsdichtheid zoals Al³⁺ en trekt daardoor elektronen uit zijn watermantel; het zout bevordert erosie.",
+     "juist": false,
+     "soort": "verwisseld",
+     "waarom": "Het zure karakter van NH₄⁺ komt doordat het het geconjugeerde zuur van een zwakke base is, niet door een hoge ladingsdichtheid (dat geldt voor Al³⁺, Fe³⁺)."
+    }
+   ],
+   "rubriek": [
+    {
+     "tekst": "Dissociatie in NH₄⁺ en Cl⁻"
+    },
+    {
+     "tekst": "NH₄⁺ = geconjugeerd zuur van zwakke base NH₃ → zuur; Cl⁻ neutraal (base van sterk zuur)"
+    },
+    {
+     "tekst": "pH daalt → OH⁻ en PO₄³⁻ weggenomen"
+    },
+    {
+     "tekst": "Le Châtelier: meer HAP lost op → erosie"
+    }
+   ],
+   "modelantwoord": "Het zout draagt bij aan tanderosie. NH₄Cl splitst in NH₄⁺ en Cl⁻. NH₄⁺ is het geconjugeerde zuur van de zwakke base NH₃ en reageert zuur (NH₄⁺ + H₂O ⇌ NH₃ + H₃O⁺); Cl⁻ is de base van het sterke zuur HCl en is neutraal. De pH daalt, H₃O⁺ neemt OH⁻ en PO₄³⁻ weg uit Ca₅(PO₄)₃OH ⇌ 5 Ca²⁺ + 3 PO₄³⁻ + OH⁻, en volgens Le Châtelier lost er meer hydroxyapatiet op.",
+   "bron": "H7 › 7.7 Zouten · H8 › De erosie van hydroxyapatiet · Z2 J25-4",
+   "vorm": "mc",
+   "zitting": "2024-2025 januari"
+  }
+ },
+ {
+  "id": "ex-2025-01-5",
+  "zitting": "2024-2025 januari",
+  "nr": 5,
+  "z2": "Januari 2024-2025 nr 5",
+  "onvolledigOvergeleverd": false,
+  "thema": "ks",
+  "opgave": {
+   "variant": "ex-2025-01-5",
+   "hoofdstuk": "CH8",
+   "sectie": "ch8-8-4-neerslagvorming",
+   "vaardigheid": "lechatelier",
+   "moeilijkheid": 2,
+   "klassieker": true,
+   "stam": "Een verzadigde oplossing van AgCl (in contact met vast AgCl) heeft pH 7. Men voegt HCl toe tot de pH 1 is. Wat gebeurt er met de oplosbaarheid van AgCl?",
+   "opties": [
+    {
+     "tekst": "Ze daalt",
+     "juist": true,
+     "waarom": "HCl splitst volledig: bij pH 1 komt er 0,1 M Cl⁻ bij. Cl⁻ is een gemeenschappelijk ion: [Ag⁺][Cl⁻] > K_S, dus slaat AgCl neer."
+    },
+    {
+     "tekst": "Ze stijgt, want zuur lost zouten beter op",
+     "juist": false,
+     "waarom": "Zuur verhoogt de oplosbaarheid alleen als het anion een base is (zoals OH⁻ en PO₄³⁻ bij hydroxyapatiet). Cl⁻ is de base van een sterk zuur en neemt geen protonen op.",
+     "misvatting": "zuur-verhoogt-altijd-oplosbaarheid"
+    },
+    {
+     "tekst": "Geen effect, want H₃O⁺ komt niet voor in het oplosevenwicht",
+     "juist": false,
+     "waarom": "Klopt voor H₃O⁺, maar je vergeet het Cl⁻ dat HCl meebrengt: dat is een gemeenschappelijk ion.",
+     "misvatting": "gemeenschappelijk-ion-gemist"
+    },
+    {
+     "tekst": "Geen effect, want K_S verandert niet bij gelijke temperatuur",
+     "juist": false,
+     "waarom": "K_S blijft inderdaad gelijk, maar de oplosbaarheid niet: bij meer Cl⁻ is er minder Ag⁺ nodig om het product K_S te halen.",
+     "misvatting": "ks-is-oplosbaarheid"
+    }
+   ],
+   "stappen": [
+    "Evenwicht: AgCl(s) ⇌ Ag⁺ + Cl⁻, $K_S = [\\mathrm{Ag^+}][\\mathrm{Cl^-}]$ (vaste stof staat niet in K).",
+    "HCl is een sterk zuur en splitst volledig: van pH 7 naar pH 1 komt er ongeveer 0,1 M Cl⁻ bij.",
+    "Het ionenproduct wordt groter dan K_S: Le Châtelier → AgCl slaat neer tot het product weer K_S is.",
+    "H₃O⁺ speelt geen rol (Cl⁻ is geen base); de oplosbaarheid daalt (dia's: van 1,8 mg/L naar 0,2 µg/L)."
+   ],
+   "redeneringen": [
+    {
+     "tekst": "HCl levert het gemeenschappelijke ion Cl⁻; daardoor is $[\\mathrm{Ag^+}][\\mathrm{Cl^-}] > K_S$ en slaat AgCl neer: de oplosbaarheid daalt. Het H₃O⁺ doet niets, want Cl⁻ is geen base.",
+     "juist": true
+    },
+    {
+     "tekst": "De oplosbaarheid daalt, omdat de lage pH het evenwicht naar links duwt doordat H₃O⁺ met Ag⁺ reageert.",
+     "juist": false,
+     "soort": "fouteReden",
+     "waarom": "H₃O⁺ reageert niet met Ag⁺; het effect komt volledig van het extra Cl⁻."
+    },
+    {
+     "tekst": "HCl brengt extra Cl⁻ mee; volgens Le Châtelier lost er dan meer AgCl op om dat Cl⁻ weg te werken.",
+     "juist": false,
+     "soort": "laatsteStap",
+     "waarom": "Le Châtelier werkt de verstoring tegen door Cl⁻ te verbruiken, dus door AgCl te laten neerslaan, niet door meer op te lossen."
+    },
+    {
+     "tekst": "Zoals bij hydroxyapatiet neemt het zuur het anion weg, zodat AgCl beter oplost.",
+     "juist": false,
+     "soort": "verwisseld",
+     "waarom": "Bij HAP zijn OH⁻ en PO₄³⁻ basen die protonen opnemen; Cl⁻ doet dat niet."
+    }
+   ],
+   "rubriek": [
+    {
+     "tekst": "Oplosevenwicht en K_S = [Ag⁺][Cl⁻]"
+    },
+    {
+     "tekst": "HCl volledig gesplitst → extra Cl⁻ (gemeenschappelijk ion)"
+    },
+    {
+     "tekst": "Ionenproduct > K_S → neerslag (Le Châtelier), oplosbaarheid daalt"
+    },
+    {
+     "tekst": "H₃O⁺ heeft geen invloed: Cl⁻ is geen base"
+    }
+   ],
+   "modelantwoord": "De oplosbaarheid daalt. Het evenwicht is AgCl(s) ⇌ Ag⁺ + Cl⁻ met $K_S = [\\mathrm{Ag^+}][\\mathrm{Cl^-}]$. HCl is een sterk zuur en splitst volledig, zodat bij pH 1 ongeveer 0,1 M Cl⁻ extra in oplossing komt. Het ionenproduct wordt groter dan K_S en volgens Le Châtelier slaat AgCl neer tot het product weer K_S is (uitzouten). Het H₃O⁺ speelt geen rol, want Cl⁻ is de base van een sterk zuur en neemt geen protonen op.",
+   "bron": "H8 › Effect van een gemeenschappelijk ion · Z2 J25-5",
+   "vorm": "mc",
+   "zitting": "2024-2025 januari"
+  }
+ },
+ {
+  "id": "ex-2025-01-6",
+  "zitting": "2024-2025 januari",
+  "nr": 6,
+  "z2": "Januari 2024-2025 nr 6",
+  "onvolledigOvergeleverd": true,
+  "thema": "pI",
+  "opgave": {
+   "variant": "ex-2025-01-6",
+   "hoofdstuk": "CH7",
+   "sectie": "ch7-7-11-aminozuren",
+   "vaardigheid": "rekenen",
+   "moeilijkheid": 2,
+   "klassieker": true,
+   "stam": "Asparaginezuur heeft drie zuurgroepen: $pK_{a1} = 1{,}99$ (α-COOH), $pK_{a2} = 3{,}90$ (COOH van de zijketen) en $pK_{a3} = 10{,}00$ (NH₃⁺). De volledig geprotoneerde vorm heeft lading +1. Wat is de iso-elektrische pH (pI)?",
+   "opties": [
+    {
+     "tekst": "2,95",
+     "juist": true,
+     "waarom": "De neutrale vorm (zwitterion) ligt tussen pK_a1 en pK_a2: $pI = (1{,}99 + 3{,}90)/2 = 2{,}95$."
+    },
+    {
+     "tekst": "6,00",
+     "juist": false,
+     "waarom": "Gemiddelde van pK_a1 en pK_a3. Die twee begrenzen de neutrale vorm niet: tussen 3,90 en 10,00 is de lading −1.",
+     "misvatting": "pi-pka1-pka3"
+    },
+    {
+     "tekst": "6,95",
+     "juist": false,
+     "waarom": "Dat is $(3{,}90 + 10{,}00)/2$: het tweede equivalentiepunt, waar de vorm met lading −1 overheerst, niet de neutrale vorm.",
+     "misvatting": "pi-verkeerde-pka"
+    },
+    {
+     "tekst": "5,30",
+     "juist": false,
+     "waarom": "Het gemiddelde van de drie pK_a's heeft geen betekenis: de pI ligt midden tussen de twee pK_a's rond de neutrale vorm."
+    }
+   ],
+   "stappen": [
+    "Zet de vormen op een rij met hun lading: +1 → 0 → −1 → −2, met telkens een pK_a ertussen.",
+    "De neutrale vorm (zwitterion, netto 0) bestaat tussen pK_a1 = 1,99 en pK_a2 = 3,90.",
+    "$pI = \\frac{pK_{a1} + pK_{a2}}{2} = \\frac{1{,}99 + 3{,}90}{2} = 2{,}95$."
+   ],
+   "redeneringen": [
+    {
+     "tekst": "De vorm met netto lading 0 ligt tussen de eerste en de tweede deprotonering (beide carboxylgroepen); de pI is het gemiddelde van die twee pK_a's: 2,95.",
+     "juist": true
+    },
+    {
+     "tekst": "De pI is altijd het gemiddelde van pK_a1 en pK_a2, dus 2,95.",
+     "juist": false,
+     "soort": "fouteReden",
+     "waarom": "Hier toevallig juist, maar bij een basische zijketen (bv. lysine) liggen de twee pK_a's rond de neutrale vorm hoger. Je moet de neutrale vorm zoeken."
+    },
+    {
+     "tekst": "De neutrale vorm ligt tussen de carboxylgroep (1,99) en de aminogroep (10,00), dus $pI = 6{,}00$.",
+     "juist": false,
+     "soort": "laatsteStap",
+     "waarom": "De zijketen-COOH (3,90) ligt ertussen: boven 3,90 is de lading al −1."
+    },
+    {
+     "tekst": "Bij de pI is pH = pK_a van de zijketen, want daar zijn zuur en base even talrijk: pI = 3,90.",
+     "juist": false,
+     "soort": "verwisseld",
+     "waarom": "pH = pK_a is een bufferplateau (twee vormen 50/50), niet het punt van netto lading nul."
+    }
+   ],
+   "rubriek": [
+    {
+     "tekst": "Vormen met hun lading (+1, 0, −1, −2) opgesteld"
+    },
+    {
+     "tekst": "Neutrale vorm tussen pK_a1 en pK_a2 herkend"
+    },
+    {
+     "tekst": "pI = (1,99 + 3,90)/2 = 2,95"
+    }
+   ],
+   "modelantwoord": "Ik zet de vormen op een rij: +1 (volledig geprotoneerd), 0 (zwitterion, na verlies van het α-COOH-proton), −1 (ook de zijketen-COOH gedeprotoneerd) en −2. De neutrale vorm bestaat tussen pK_a1 = 1,99 en pK_a2 = 3,90. De iso-elektrische pH ligt midden tussen die twee: $pI = (1{,}99 + 3{,}90)/2 = 2{,}95$. Niet het gemiddelde van pK_a1 en pK_a3 nemen.",
+   "bron": "H7 › Asparaginezuur · dia H7_s74 · Z2 J25-6",
+   "figuurTekst": "De vier verschijningsvormen van asparaginezuur op een rij met hun lading: +1 (alles geprotoneerd) → 0 (zwitterion) → −1 → −2, met de pK_a's 1,99, 3,90 en 10,00 tussen de vormen.",
+   "vorm": "rekenen",
+   "zitting": "2024-2025 januari",
+   "aangevuld": "De opties en de getekende vormen zijn niet overgeleverd. pK_a's uit H7 (1,99; 3,90; 10,00); opties gemaakt met de typische fouten (pK_a1 + pK_a3, het tweede equivalentiepunt, het gemiddelde van de drie)."
+  }
+ },
+ {
+  "id": "ex-2025-01-7",
+  "zitting": "2024-2025 januari",
+  "nr": 7,
+  "z2": "Januari 2024-2025 nr 7",
+  "onvolledigOvergeleverd": true,
+  "thema": "lechatelier",
+  "opgave": {
+   "variant": "ex-2025-01-7",
+   "hoofdstuk": "CH7",
+   "sectie": "ch7-7-2-zuurtegraad-waterige",
+   "vaardigheid": "lechatelier",
+   "moeilijkheid": 2,
+   "klassieker": true,
+   "stam": "De autoprotolyse van water (2 H₂O ⇌ H₃O⁺ + OH⁻) is endotherm. Zuiver water wordt opgewarmd van 25 °C naar 70 °C. Wat gebeurt er met de pH en de pOH?",
+   "opties": [
+    {
+     "tekst": "pH en pOH dalen allebei",
+     "juist": true,
+     "waarom": "Opwarmen bevordert de endotherme richting: K_w stijgt, [H₃O⁺] en [OH⁻] stijgen evenveel (bij 70 °C pH = pOH = 6,41)."
+    },
+    {
+     "tekst": "De pH daalt en de pOH stijgt: het water wordt zuurder",
+     "juist": false,
+     "waarom": "pH + pOH = 14 geldt alleen bij 25 °C. In zuiver water blijft [H₃O⁺] = [OH⁻]: het water blijft neutraal.",
+     "misvatting": "water-70-zuur"
+    },
+    {
+     "tekst": "pH en pOH stijgen allebei",
+     "juist": false,
+     "waarom": "Dat zou betekenen dat K_w daalt. Bij een endotherme reactie stijgt K met de temperatuur, niet omgekeerd.",
+     "misvatting": "lechatelier-richting-omgekeerd"
+    },
+    {
+     "tekst": "Beide blijven 7: zuiver water is altijd neutraal",
+     "juist": false,
+     "waarom": "Het water blijft wel neutraal, maar neutraal is alleen bij 25 °C pH 7. Bij 70 °C ligt het neutrale punt op 6,41.",
+     "misvatting": "neutraal-altijd-7"
+    }
+   ],
+   "stappen": [
+    "De autoprotolyse is endotherm; opwarmen bevordert volgens Le Châtelier de endotherme richting: K_w stijgt (1,5·10⁻¹³ bij 70 °C).",
+    "In zuiver water blijft $[\\mathrm{H_3O^+}] = [\\mathrm{OH^-}] = \\sqrt{K_w}$; beide concentraties stijgen.",
+    "pH = −log[H₃O⁺] en pOH = −log[OH⁻] dalen dus allebei (naar 6,41); pK_w = pH + pOH daalt.",
+    "Het water wordt niet zuurder: het blijft neutraal, alleen het neutrale punt verschuift."
+   ],
+   "redeneringen": [
+    {
+     "tekst": "Endotherm + opwarmen → K_w stijgt; omdat [H₃O⁺] = [OH⁻] blijft, stijgen beide concentraties en dalen pH en pOH, zonder dat het water zuurder wordt.",
+     "juist": true
+    },
+    {
+     "tekst": "Beide dalen, omdat warm water altijd zuurder is dan koud water.",
+     "juist": false,
+     "soort": "fouteReden",
+     "waarom": "Het water is niet zuurder: [H₃O⁺] blijft gelijk aan [OH⁻]."
+    },
+    {
+     "tekst": "K_w stijgt, dus [H₃O⁺] stijgt en de pH daalt; omdat pH + pOH = 14, stijgt de pOH.",
+     "juist": false,
+     "soort": "laatsteStap",
+     "waarom": "pH + pOH = pK_w, en pK_w daalt mee met de stijgende K_w; de som is bij 70 °C geen 14 meer."
+    },
+    {
+     "tekst": "Opwarmen bevordert de exotherme richting, dus K_w daalt en pH en pOH stijgen.",
+     "juist": false,
+     "soort": "verwisseld",
+     "waarom": "Opwarmen bevordert altijd de endotherme richting."
+    }
+   ],
+   "rubriek": [
+    {
+     "tekst": "Endotherm + T↑ → K_w stijgt (Le Châtelier)"
+    },
+    {
+     "tekst": "[H₃O⁺] = [OH⁻] blijft; beide stijgen"
+    },
+    {
+     "tekst": "pH en pOH dalen beide; pK_w < 14"
+    },
+    {
+     "tekst": "Water blijft neutraal (niet zuurder)"
+    }
+   ],
+   "modelantwoord": "pH en pOH dalen allebei. De autoprotolyse is endotherm, dus opwarmen bevordert volgens Le Châtelier de heenreactie en K_w stijgt (1,5·10⁻¹³ bij 70 °C). In zuiver water blijft $[\\mathrm{H_3O^+}] = [\\mathrm{OH^-}] = \\sqrt{K_w}$, zodat beide concentraties stijgen en pH en pOH dalen (6,41 bij 70 °C). Het water is daardoor niet zuurder: het blijft neutraal, alleen het neutrale punt verschuift.",
+   "bron": "H7 › Invloed van de temperatuur · H6 › Invloed van de temperatuur · Z2 J25-7",
+   "vorm": "mc",
+   "zitting": "2024-2025 januari",
+   "aangevuld": "Opties niet overgeleverd; vier combinaties van pH en pOH gemaakt."
+  }
+ },
+ {
+  "id": "ex-2025-01-8",
+  "zitting": "2024-2025 januari",
+  "nr": 8,
+  "z2": "Januari 2024-2025 nr 8",
+  "onvolledigOvergeleverd": false,
+  "thema": "colligatief",
+  "opgave": {
+   "variant": "ex-2025-01-8",
+   "hoofdstuk": "CH8",
+   "sectie": "ch8-8-8-kookpuntsverhoging",
+   "vaardigheid": "concept",
+   "moeilijkheid": 2,
+   "klassieker": true,
+   "stam": "Sucralose is sucrose waarin enkele OH-groepen vervangen zijn door Cl-atomen; verder zijn de moleculen identiek. Men lost 5 g sucrose op in water (oplossing 1) en 5 g sucralose in dezelfde hoeveelheid water (oplossing 2). Wat heeft het hoogste kookpunt?",
+   "opties": [
+    {
+     "tekst": "Oplossing 1 (sucrose)",
+     "juist": true,
+     "waarom": "Sucrose heeft de kleinste molaire massa (± 342 tegenover ± 397 g/mol): 5 g bevat meer mol deeltjes en geeft de grootste kookpuntsverhoging."
+    },
+    {
+     "tekst": "Oplossing 2 (sucralose)",
+     "juist": false,
+     "waarom": "Een zwaardere molecule geeft geen groter effect: kookpuntsverhoging hangt alleen af van het aantal deeltjes. Bij gelijke massa heeft sucralose minder mol.",
+     "misvatting": "zwaarder-meer-effect"
+    },
+    {
+     "tekst": "Beide oplossingen evenveel: dezelfde massa opgelost",
+     "juist": false,
+     "waarom": "Niet de massa maar het aantal mol deeltjes per kg solvent telt: $\\Delta T_e = (m_d)_t K_e$.",
+     "misvatting": "massa-ipv-mol"
+    },
+    {
+     "tekst": "Zuiver water",
+     "juist": false,
+     "waarom": "Een niet-vluchtige opgeloste stof verlaagt de dampspanning, dus een oplossing kookt altijd hoger dan het zuivere solvent."
+    }
+   ],
+   "stappen": [
+    "Kookpuntsverhoging is colligatief: $\\Delta T_e = (m_d)_t K_e$, alleen het aantal opgeloste deeltjes per kg water telt.",
+    "Beide stoffen zijn niet-vluchtig en dissociëren niet: 1 molecule = 1 deeltje.",
+    "Cl (35,5 g/mol) is zwaarder dan OH (17 g/mol): sucralose heeft de grotere molaire massa, dus 5 g sucralose bevat minder mol.",
+    "Sucrose geeft de grootste $(m_d)_t$ en het hoogste kookpunt; zuiver water kookt het laagst."
+   ],
+   "redeneringen": [
+    {
+     "tekst": "ΔT_e hangt alleen af van het aantal mol deeltjes per kg water; sucrose heeft de kleinere molaire massa, dus 5 g sucrose is meer mol en geeft het hoogste kookpunt.",
+     "juist": true
+    },
+    {
+     "tekst": "Sucrose kookt het hoogst, omdat het meer OH-groepen heeft en dus meer waterstofbruggen vormt met water.",
+     "juist": false,
+     "soort": "fouteReden",
+     "waarom": "Colligatieve eigenschappen hangen niet van de aard (interacties) van de deeltjes af, alleen van hun aantal."
+    },
+    {
+     "tekst": "Kookpuntsverhoging hangt af van het aantal deeltjes; omdat sucralose zwaarder is, bevat het meer deeltjes en kookt oplossing 2 het hoogst.",
+     "juist": false,
+     "soort": "laatsteStap",
+     "waarom": "Bij gelijke massa bevat de zwaardere stof net minder mol."
+    },
+    {
+     "tekst": "Het kookpunt wordt bepaald door de secundaire interacties: de zwaardere sucralose heeft meer Londonkrachten, dus oplossing 2 kookt het hoogst.",
+     "juist": false,
+     "soort": "verwisseld",
+     "waarom": "Dat redeneert over het kookpunt van de zuivere stof, niet over de kookpuntsverhoging van een oplossing (colligatief)."
+    }
+   ],
+   "rubriek": [
+    {
+     "tekst": "Colligatief: $\\Delta T_e = (m_d)_t K_e$, alleen aantal deeltjes"
+    },
+    {
+     "tekst": "Geen dissociatie, niet-vluchtig"
+    },
+    {
+     "tekst": "M(sucralose) > M(sucrose) → minder mol in 5 g"
+    },
+    {
+     "tekst": "Sucrose hoogst, zuiver water laagst"
+    }
+   ],
+   "modelantwoord": "Oplossing 1 (sucrose) kookt het hoogst. Kookpuntsverhoging is colligatief: $\\Delta T_e = (m_d)_t K_e$ hangt alleen af van het aantal opgeloste deeltjes per kg water. Beide suikers zijn niet-vluchtig en dissociëren niet. Omdat Cl zwaarder is dan OH, heeft sucralose een grotere molaire massa, zodat 5 g sucralose minder mol bevat en een kleinere kookpuntsverhoging geeft. Zuiver water kookt het laagst.",
+   "bron": "H8 › 8.8 Kookpuntsverhoging · Z2 J25-8",
+   "vorm": "mc",
+   "zitting": "2024-2025 januari"
+  }
+ },
+ {
+  "id": "ex-2025-her-1",
+  "zitting": "2024-2025 herexamen",
+  "nr": 1,
+  "z2": "Herexamen 2024-2025 nr 1",
+  "onvolledigOvergeleverd": true,
+  "opgave": {
+   "variant": "ex-2025-her-1",
+   "hoofdstuk": "CH1",
+   "sectie": "ch1-periodieke-eigenschappen",
+   "vaardigheid": "trends",
+   "moeilijkheid": 1,
+   "stam": "Welk van deze atomen heeft de grootste atoomstraal?",
+   "opties": [
+    {
+     "tekst": "Natrium (Na)",
+     "juist": true,
+     "waarom": "Na staat het verst links in de onderste periode van de reeks: één 3s-elektron dat een kleine Z_eff (≈ +1) voelt, in een schil verder dan die van Li."
+    },
+    {
+     "tekst": "Chloor (Cl)",
+     "juist": false,
+     "waarom": "Cl heeft het hoogste atoomnummer, maar langs een periode daalt de straal: de kernlading stijgt terwijl de elektronen in dezelfde schil elkaar nauwelijks afschermen.",
+     "misvatting": "straal-stijgt-met-z"
+    },
+    {
+     "tekst": "Lithium (Li)",
+     "juist": false,
+     "waarom": "Li staat wel helemaal links, maar in periode 2: Na heeft een extra schil en is dus groter (langs een groep stijgt de straal)."
+    },
+    {
+     "tekst": "Fluor (F)",
+     "juist": false,
+     "waarom": "F staat rechtsboven: hoogste Z_eff in periode 2, kleinste atoom van de reeks. Verwar de straal niet met de elektronegativiteit, die net rechtsboven het grootst is.",
+     "misvatting": "straal-chi-verward"
+    }
+   ],
+   "stappen": [
+    "Langs een periode (→) daalt de straal: Z_eff stijgt, de buitenste elektronen zitten in dezelfde schil.",
+    "Langs een groep (↓) stijgt de straal: een nieuwe, grotere schil.",
+    "Van Li tot Cl overspan je periode 2 en 3: het grootste atoom staat linksonder, dus Na."
+   ],
+   "redeneringen": [
+    {
+     "tekst": "Het grootste atoom staat zo ver mogelijk naar links (kleinste Z_eff) en zo laag mogelijk (meeste schillen): Na, met één 3s-elektron dat ongeveer +1 voelt.",
+     "juist": true
+    },
+    {
+     "tekst": "Na is het grootst, omdat het het zwaarste metaal van de reeks is.",
+     "juist": false,
+     "soort": "fouteReden",
+     "waarom": "De straal hangt niet van de massa af; Cl is zwaarder en toch kleiner."
+    },
+    {
+     "tekst": "Langs een groep stijgt de straal, dus het element in periode 3 met de meeste elektronen is het grootst: Cl.",
+     "juist": false,
+     "soort": "laatsteStap",
+     "waarom": "Binnen periode 3 daalt de straal van links naar rechts: Na is groter dan Cl."
+    },
+    {
+     "tekst": "Langs een periode stijgt de straal en langs een groep daalt ze, dus F is het grootst.",
+     "juist": false,
+     "soort": "verwisseld",
+     "waarom": "Beide trends zijn omgedraaid."
+    }
+   ],
+   "rubriek": [
+    {
+     "tekst": "Periode: straal daalt (Z_eff stijgt, zelfde schil)"
+    },
+    {
+     "tekst": "Groep: straal stijgt (nieuwe schil)"
+    },
+    {
+     "tekst": "Conclusie Na (linksonder in de reeks)"
+    }
+   ],
+   "modelantwoord": "Natrium. Langs een periode daalt de straal, omdat de effectieve kernlading stijgt terwijl de buitenste elektronen in dezelfde schil blijven. Langs een groep stijgt de straal, omdat er een nieuwe, grotere schil bijkomt. Van Li tot Cl is het grootste atoom dus het element dat het meest links in de onderste periode staat: Na (3s¹, Z_eff ≈ +1), groter dan Li dat een schil minder heeft.",
+   "bron": "H1 › Atoomstraal en effectieve kernlading · H1 › Samenvatting van de trends · Z2 H25-1",
+   "vorm": "mc",
+   "zitting": "2024-2025 herexamen",
+   "aangevuld": "Overgeleverd is alleen 'keuze van Li tot Cl'; de vier opties (Li, Na, F, Cl) zijn zelf gekozen uit die reeks, met de typische denkfouten."
+  }
+ },
+ {
+  "id": "ex-2025-her-2",
+  "zitting": "2024-2025 herexamen",
+  "nr": 2,
+  "z2": "Herexamen 2024-2025 nr 2",
+  "onvolledigOvergeleverd": true,
+  "opgave": {
+   "variant": "ex-2025-her-2",
+   "hoofdstuk": "CH4",
+   "sectie": "ch4-4-7-tandverkleuring-bleaching",
+   "vaardigheid": "structuur",
+   "moeilijkheid": 2,
+   "stam": "β-caroteen (oranje, 11 geconjugeerde dubbele bindingen) heeft zich afgezet in het licht poreuze glazuur. Wat gebeurt er met deze molecule bij bleaching met een H₂O₂-gel?",
+   "opties": [
+    {
+     "tekst": "Enkele dubbele bindingen worden vicinale alcoholen (sp³-C): het geconjugeerde systeem wordt opgeknipt, de molecule absorbeert in het UV en wordt kleurloos",
+     "juist": true,
+     "waarom": "Kortere geconjugeerde stukken hebben een grotere HOMO–LUMO-afstand en absorberen een kortere golflengte, buiten het zichtbare."
+    },
+    {
+     "tekst": "H₂O₂ lost de β-caroteenmoleculen op en spoelt ze uit de tand",
+     "juist": false,
+     "waarom": "Bleaching verwijdert niets, het vormt de molecule om. Poetsen of spoelen krijgt de moleculen niet uit het poreuze glazuur.",
+     "misvatting": "bleaching-verwijdert"
+    },
+    {
+     "tekst": "Het geconjugeerde systeem wordt langer, zodat de molecule geen zichtbaar licht meer absorbeert",
+     "juist": false,
+     "waarom": "Een langer systeem verkleint de HOMO–LUMO-afstand en verschuift de absorptie naar langere golflengten, dieper in het zichtbare: de kleur wordt niet weggenomen.",
+     "misvatting": "conjugatie-lambda-omgekeerd"
+    },
+    {
+     "tekst": "De molecule gaat fluoresceren en zendt wit licht uit dat de oranje kleur maskeert",
+     "juist": false,
+     "waarom": "Kleur door absorptie en fluorescentie zijn twee verschillende dingen; bleaching werkt via het breken van de conjugatie.",
+     "misvatting": "absorptie-fluorescentie-verward"
+    }
+   ],
+   "stappen": [
+    "β-caroteen is gekleurd door zijn lange geconjugeerde systeem: kleine HOMO–LUMO-afstand, absorptie van blauw licht, oranje uitzicht.",
+    "H₂O₂ (zuur- of lichtgekatalyseerd, via ·OH-radicalen) zet dubbele bindingen om in vicinale alcoholen: die C-atomen worden sp³ en verliezen hun p-orbitaal.",
+    "De conjugatie wordt onderbroken: kortere stukken, grotere HOMO–LUMO-afstand, absorptie in het UV.",
+    "Al het zichtbare licht wordt teruggekaatst: kleurloos. De molecule blijft in de tand; ze is alleen omgevormd."
+   ],
+   "redeneringen": [
+    {
+     "tekst": "H₂O₂ maakt van enkele C=C vicinale diolen (sp³), zodat het geconjugeerde systeem korter wordt; de HOMO–LUMO-afstand stijgt, de absorptie schuift naar het UV en de molecule wordt kleurloos zonder te verdwijnen.",
+     "juist": true
+    },
+    {
+     "tekst": "De tand wordt witter omdat H₂O₂ de gekleurde moleculen oxideert en verwijdert; kleurloos wordt de tand omdat er niets meer absorbeert.",
+     "juist": false,
+     "soort": "fouteReden",
+     "waarom": "De moleculen blijven aanwezig; ze absorberen alleen niet meer in het zichtbare."
+    },
+    {
+     "tekst": "De conjugatie wordt verbroken, waardoor de HOMO–LUMO-afstand kleiner wordt en de molecule langere golflengten absorbeert.",
+     "juist": false,
+     "soort": "laatsteStap",
+     "waarom": "Kortere conjugatie geeft een grotere HOMO–LUMO-afstand en een kortere geabsorbeerde golflengte."
+    },
+    {
+     "tekst": "Bleaching verandert de hybridisatie van sp³ naar sp², zodat de molecule vlakker en stabieler wordt.",
+     "juist": false,
+     "soort": "verwisseld",
+     "waarom": "Omgekeerd: sp²-koolstofatomen worden sp³."
+    }
+   ],
+   "rubriek": [
+    {
+     "tekst": "Kleur door lang geconjugeerd systeem (kleine HOMO–LUMO-afstand)"
+    },
+    {
+     "tekst": "H₂O₂ → vicinale alcoholen, sp² wordt sp³, conjugatie verbroken"
+    },
+    {
+     "tekst": "Grotere HOMO–LUMO-afstand → absorptie in UV → kleurloos"
+    },
+    {
+     "tekst": "Molecule wordt omgevormd, niet verwijderd"
+    }
+   ],
+   "modelantwoord": "β-caroteen is oranje door zijn lange geconjugeerde systeem: HOMO en LUMO liggen dicht bij elkaar en het absorbeert blauw licht. H₂O₂ zet (zuur- of lichtgekatalyseerd, via ·OH-radicalen) enkele dubbele bindingen om in vicinale alcoholen; die C-atomen worden sp³ en de conjugatie wordt onderbroken. De kortere stukken hebben een grotere HOMO–LUMO-afstand en absorberen in het UV, zodat de molecule kleurloos wordt. Bleaching verwijdert de molecule dus niet, het vormt ze om.",
+   "bron": "H4 › 4.7 Tandverkleuring en bleaching · H4 › Geconjugeerde dubbele bindingen · Z2 H25-2",
+   "vorm": "mc",
+   "zitting": "2024-2025 herexamen",
+   "aangevuld": "Overgeleverd is alleen het onderwerp 'bleaching van β-caroteen'. Omgezet naar een meerkeuzevraag over wat bleaching met de molecule doet."
+  }
+ },
+ {
+  "id": "ex-2025-her-3",
+  "zitting": "2024-2025 herexamen",
+  "nr": 3,
+  "z2": "Herexamen 2024-2025 nr 3",
+  "onvolledigOvergeleverd": true,
+  "thema": "hybridisatie",
+  "opgave": {
+   "variant": "ex-2025-her-3",
+   "hoofdstuk": "CH4",
+   "sectie": "ch4-4-2-valentiebindingstheorie",
+   "vaardigheid": "structuur",
+   "moeilijkheid": 1,
+   "klassieker": true,
+   "stam": "In formol (formaldehyde, H₂C=O) is het C-atoom gebonden aan twee H-atomen en met een dubbele binding aan O. Welke hybridisatie heeft het C-atoom volgens de VBT?",
+   "opties": [
+    {
+     "tekst": "sp²",
+     "juist": true,
+     "waarom": "Drie gebonden atomen, geen vrij paar: sterisch getal 3, trigonaal vlak; het overgebleven p-orbitaal vormt de π-binding met O."
+    },
+    {
+     "tekst": "sp³",
+     "juist": false,
+     "waarom": "Dan tel je de dubbele binding als twee domeinen (2 + 2 = 4). Een meervoudige binding telt als één domein.",
+     "misvatting": "meervoudige-binding-meerdere-domeinen"
+    },
+    {
+     "tekst": "sp",
+     "juist": false,
+     "waarom": "sp hoort bij sterisch getal 2, zoals C in HCN of CO₂ (twee bindingspartners). Hier heeft C drie partners."
+    },
+    {
+     "tekst": "Geen hybridisatie: C gebruikt zuivere p-orbitalen",
+     "juist": false,
+     "waarom": "C vormt het σ-skelet met hybride orbitalen; alleen de π-binding gebruikt een niet-gehybridiseerd p-orbitaal."
+    }
+   ],
+   "stappen": [
+    "Sterisch getal = aantal gebonden atomen + aantal vrije elektronenparen; een dubbele binding telt als één domein.",
+    "C in H₂C=O: drie partners (H, H, O), geen vrij paar → sterisch getal 3.",
+    "Sterisch getal 3 → sp², trigonaal vlak (120°); één p-orbitaal blijft over voor de π-binding met O."
+   ],
+   "redeneringen": [
+    {
+     "tekst": "C heeft drie bindingspartners en geen vrij paar; de dubbele binding telt als één domein, dus sterisch getal 3 en sp², met een vrij p-orbitaal voor de π-binding.",
+     "juist": true
+    },
+    {
+     "tekst": "C is sp², want het heeft een dubbele binding en elke dubbele binding geeft sp².",
+     "juist": false,
+     "soort": "fouteReden",
+     "waarom": "Niet de dubbele binding maar het sterisch getal bepaalt de hybridisatie: het centrale C van propadieen heeft twee dubbele bindingen en is sp."
+    },
+    {
+     "tekst": "C heeft vier bindingen (twee C–H en twee in C=O), dus sterisch getal 4 en sp³.",
+     "juist": false,
+     "soort": "laatsteStap",
+     "waarom": "Een dubbele binding is één domein: sterisch getal 3."
+    },
+    {
+     "tekst": "Het aantal π-bindingen bepaalt de hybridisatie: één π-binding geeft sp.",
+     "juist": false,
+     "soort": "verwisseld",
+     "waarom": "De hybridisatie volgt uit het sterisch getal; het aantal π-bindingen volgt uit de overgebleven p-orbitalen."
+    }
+   ],
+   "rubriek": [
+    {
+     "tekst": "Sterisch getal = gebonden atomen + vrije paren; dubbele binding = één domein"
+    },
+    {
+     "tekst": "C: 3 partners, 0 vrije paren → sterisch getal 3"
+    },
+    {
+     "tekst": "sp², trigonaal vlak, p-orbitaal voor π"
+    }
+   ],
+   "modelantwoord": "Het C-atoom is sp²-gehybridiseerd. Het sterisch getal is het aantal gebonden atomen plus het aantal vrije elektronenparen, waarbij een dubbele binding als één domein telt. C is gebonden aan twee H en aan O en heeft geen vrij paar: sterisch getal 3, dus sp², trigonaal vlak met hoeken van 120°. Het overgebleven p-orbitaal vormt de π-binding met O.",
+   "bron": "H4 › Het sterisch getal bepaalt de hybridisatie · H4 › Een VBT-tekening maken · Z2 H25-3",
+   "teControleren": true,
+   "figuurTekst": "Lewisstructuur van formol: C in het midden met twee H en een dubbele binding naar O; O met twee vrije elektronenparen.",
+   "vorm": "mc",
+   "zitting": "2024-2025 herexamen",
+   "aangevuld": "Overgeleverd is alleen 'HCO: welke sp-configuratie?'. Aangevuld, zoals Z2 aanneemt, als de H–C=O-eenheid van een aldehyde, met formol (H₂C=O) als voorbeeld uit H4. Was het HCN, dan is het antwoord sp (zie ex-2024-4)."
+  }
+ },
+ {
+  "id": "ex-2025-her-4",
+  "zitting": "2024-2025 herexamen",
+  "nr": 4,
+  "z2": "Herexamen 2024-2025 nr 4",
+  "onvolledigOvergeleverd": true,
+  "opgave": {
+   "variant": "ex-2025-her-4",
+   "hoofdstuk": "CH3",
+   "sectie": "ch3-3-3-vervormbaarheid-zuivere",
+   "vaardigheid": "concept",
+   "moeilijkheid": 1,
+   "stam": "Je moet een koud getrokken orthodontische draad van staal in een scherpe bocht plooien zonder dat hij breekt. Welke voorbehandeling kies je best?",
+   "opties": [
+    {
+     "tekst": "De draad uitgloeien: lang op hoge temperatuur houden zonder te smelten",
+     "juist": true,
+     "waarom": "Herstel, herkristallisatie en korrelgroei verwijderen dislocaties en korrelgrenzen: het metaal wordt vervormbaarder (en minder sterk)."
+    },
+    {
+     "tekst": "De draad nog verder koud bewerken (walsen of trekken)",
+     "juist": false,
+     "waarom": "Koud bewerken brengt extra dislocaties in die elkaar vastpinnen: sterker maar minder vervormbaar, dus nog brosser."
+    },
+    {
+     "tekst": "De draad verhitten en snel afkoelen (afschrikken)",
+     "juist": false,
+     "waarom": "Snel koelen geeft kleine korrels en veel korrelgrenzen die dislocaties pinnen: sterker, niet vervormbaarder.",
+     "misvatting": "uitgloeien-is-afschrikken"
+    },
+    {
+     "tekst": "Extra koolstof in het staal brengen",
+     "juist": false,
+     "waarom": "Koolstof is een interstitiële onzuiverheid die dislocaties pint: het staal wordt sterker en minder vervormbaar."
+    }
+   ],
+   "stappen": [
+    "Vervormen gebeurt doordat dislocaties over slipvlakken bewegen; alles wat dislocaties pint (korrelgrenzen, dislocaties, onzuiverheden) maakt sterker maar minder vervormbaar.",
+    "Een koud getrokken draad zit vol dislocaties: sterk maar bros.",
+    "Uitgloeien: lang op hoge T zonder smelten → herstel, herkristallisatie, korrelgroei → defecten weg.",
+    "Het metaal wordt vervormbaarder: plooien lukt zonder breken."
+   ],
+   "redeneringen": [
+    {
+     "tekst": "Uitgloeien geeft de atomen mobiliteit, zodat dislocaties en korrelgrenzen verdwijnen; minder pinning betekent dat dislocaties vrij kunnen bewegen en de draad plooibaar wordt.",
+     "juist": true
+    },
+    {
+     "tekst": "Uitgloeien, omdat warmte de metaalbindingen verbreekt en het metaal zacht maakt zoals een smelt.",
+     "juist": false,
+     "soort": "fouteReden",
+     "waarom": "Bij uitgloeien smelt het metaal niet; het gaat om het wegwerken van defecten."
+    },
+    {
+     "tekst": "Uitgloeien verwijdert defecten; minder defecten maken een metaal sterker, dus breekt het niet.",
+     "juist": false,
+     "soort": "laatsteStap",
+     "waarom": "Minder defecten maken het metaal net minder sterk maar vervormbaarder; sterkte en vervormbaarheid gaan in tegengestelde richting."
+    },
+    {
+     "tekst": "Koud bewerken, want extra dislocaties zijn nodig om te kunnen vervormen.",
+     "juist": false,
+     "soort": "verwisseld",
+     "waarom": "Te veel dislocaties hinderen elkaar en pinnen: het metaal wordt sterker en brosser."
+    }
+   ],
+   "rubriek": [
+    {
+     "tekst": "Vervorming = beweging van dislocaties; pinning maakt sterk maar bros"
+    },
+    {
+     "tekst": "Koud getrokken draad: veel defecten"
+    },
+    {
+     "tekst": "Uitgloeien (zonder smelten): herstel, herkristallisatie, korrelgroei"
+    },
+    {
+     "tekst": "Resultaat vervormbaarder, minder sterk"
+    }
+   ],
+   "modelantwoord": "Uitgloeien. Een koud getrokken draad zit vol dislocaties en korrelgrenzen die elkaar vastpinnen: hij is sterk maar bros en kan breken bij plooien. Door de draad lang op hoge temperatuur te houden zonder te smelten, krijgen de atomen mobiliteit; herstel, herkristallisatie en korrelgroei verwijderen de defecten. Daardoor kunnen dislocaties weer bewegen en wordt het metaal vervormbaarder (en minder sterk), zodat het plooien lukt.",
+   "bron": "H3 › Defecten verwijderen: thermische nabehandeling (annealing) · H3 › Bestaande defecten maken een metaal sterker · Z2 H25-4",
+   "vorm": "mc",
+   "zitting": "2024-2025 herexamen",
+   "aangevuld": "Overgeleverd: 'uitgloeien, warm bewerken, ...'. De andere opties zijn aangevuld met behandelingen uit H3 die het metaal sterker maken (koud bewerken, snel afkoelen, koolstof toevoegen). 'Warm bewerken' is niet als optie behouden omdat het niet in de samenvatting behandeld wordt."
+  }
+ },
+ {
+  "id": "ex-2025-her-5",
+  "zitting": "2024-2025 herexamen",
+  "nr": 5,
+  "z2": "Herexamen 2024-2025 nr 5",
+  "onvolledigOvergeleverd": false,
+  "thema": "lechatelier",
+  "opgave": {
+   "variant": "ex-2025-her-5",
+   "hoofdstuk": "CH6",
+   "sectie": "ch6-6-7-synthese-ammoniak",
+   "vaardigheid": "lechatelier",
+   "moeilijkheid": 2,
+   "klassieker": true,
+   "stam": "Bij het Haber-Bosch-proces, N₂(g) + 3 H₂(g) ⇌ 2 NH₃(g) (exotherm), wil men het industriële rendement aan NH₃ zo hoog mogelijk krijgen. Welke ingreep wordt NIET gebruikt om het rendement op te krikken?",
+   "opties": [
+    {
+     "tekst": "A. Hoge druk",
+     "juist": false,
+     "waarom": "Links 4 mol gas, rechts 2: drukverhoging bevordert de kant met de minste gasdeeltjes, dus NH₃. Wordt wel gebruikt (± 200 atm)."
+    },
+    {
+     "tekst": "B. Hoge temperatuur",
+     "juist": true,
+     "waarom": "De reactie is exotherm: opwarmen bevordert de endotherme terugreactie en K daalt. De 350–500 °C in de praktijk is een compromis voor de katalysator en de snelheid, geen ingreep voor het rendement."
+    },
+    {
+     "tekst": "C. Een katalysator",
+     "juist": false,
+     "waarom": "Zonder katalysator gaat de reactie praktisch niet door; de katalysator laat het evenwicht bereiken (verandert K niet). Wordt wel gebruikt (vanadium volgens de cursus)."
+    },
+    {
+     "tekst": "D. NH₃ verwijderen",
+     "juist": false,
+     "waarom": "Product wegnemen trekt het evenwicht naar rechts (Le Châtelier). NH₃ wordt gecondenseerd bij −25 °C."
+    },
+    {
+     "tekst": "E. Alle methodes worden gebruikt",
+     "juist": false,
+     "waarom": "Hoge temperatuur verlaagt het evenwichtsrendement van een exotherme reactie.",
+     "misvatting": "haber-hoge-t-rendement"
+    }
+   ],
+   "stappen": [
+    "ΔH° < 0: opwarmen bevordert de endotherme terugreactie, K daalt met T → hoge T verlaagt het rendement.",
+    "4 mol gas → 2 mol gas: hoge druk bevordert NH₃.",
+    "NH₃ wegnemen (condensatie) trekt het evenwicht naar rechts; de katalysator maakt het evenwicht bereikbaar zonder K te veranderen.",
+    "De praktijktemperatuur (350–500 °C) is een compromis voor snelheid en katalysatoractiviteit: B wordt niet gebruikt om het rendement te verhogen."
+   ],
+   "redeneringen": [
+    {
+     "tekst": "Exotherm: K daalt bij hogere T, dus hoge temperatuur verlaagt het evenwichtsrendement; druk, NH₃ wegnemen en de katalysator helpen wel (de laatste door het evenwicht bereikbaar te maken).",
+     "juist": true
+    },
+    {
+     "tekst": "Hoge temperatuur wordt niet gebruikt, omdat de katalysator bij hoge temperatuur kapotgaat.",
+     "juist": false,
+     "soort": "fouteReden",
+     "waarom": "De temperatuur wordt net gekozen voor de activiteit van de katalysator; het probleem van hoge T is thermodynamisch (K daalt)."
+    },
+    {
+     "tekst": "Een katalysator wordt niet gebruikt voor het rendement, want hij verschuift het evenwicht naar links.",
+     "juist": false,
+     "soort": "verwisseld",
+     "waarom": "Een katalysator verschuift het evenwicht niet, in geen enkele richting."
+    },
+    {
+     "tekst": "Opwarmen verhoogt de snelheid en dus ook de hoeveelheid NH₃ bij evenwicht; alle methodes worden gebruikt.",
+     "juist": false,
+     "soort": "laatsteStap",
+     "waarom": "Snelheid en ligging van het evenwicht zijn twee verschillende dingen; de ligging wordt ongunstiger."
+    }
+   ],
+   "rubriek": [
+    {
+     "tekst": "Exotherm → K daalt met T → hoge T ongunstig voor rendement"
+    },
+    {
+     "tekst": "Druk: 4 → 2 mol gas, hoge druk gunstig"
+    },
+    {
+     "tekst": "NH₃ wegnemen: Le Châtelier naar rechts"
+    },
+    {
+     "tekst": "Katalysator verandert K niet, maakt evenwicht bereikbaar"
+    }
+   ],
+   "modelantwoord": "B, hoge temperatuur. De reactie is exotherm, dus opwarmen bevordert de endotherme terugreactie en K daalt: een hoge temperatuur verlaagt het evenwichtsrendement. Men werkt wel bij 350–500 °C, maar alleen omdat de katalysator daar actief is en de reactie anders te traag gaat. Hoge druk helpt (4 mol gas → 2 mol), NH₃ verwijderen door condensatie trekt het evenwicht naar rechts, en de katalysator laat het evenwicht bereiken zonder K te veranderen.",
+   "bron": "H6 › 6.7 De synthese van ammoniak (Haber-Bosch) · Z2 H25-5",
+   "vorm": "mc",
+   "zitting": "2024-2025 herexamen"
+  }
+ },
+ {
+  "id": "ex-2025-her-6",
+  "zitting": "2024-2025 herexamen",
+  "nr": 6,
+  "z2": "Herexamen 2024-2025 nr 6",
+  "onvolledigOvergeleverd": false,
+  "opgave": {
+   "variant": "ex-2025-her-6",
+   "hoofdstuk": "CH6",
+   "sectie": "ch6-6-5-reactie-gibbs",
+   "vaardigheid": "concept",
+   "moeilijkheid": 2,
+   "stam": "Voor de reactie A → B (in oplossing) is ΔG° = 0. Men start met enkel A. Wat is de omzettingsgraad bij evenwicht?",
+   "opties": [
+    {
+     "tekst": "0,5",
+     "juist": true,
+     "waarom": "$K_{ev} = e^{-\\Delta G^\\circ/RT} = e^0 = 1$, dus [B] = [A] bij evenwicht: de helft van A is omgezet."
+    },
+    {
+     "tekst": "0",
+     "juist": false,
+     "waarom": "ΔG° = 0 betekent niet dat er niets gebeurt. Door de mengentropie ligt het minimum van G bij een mengsel van A en B.",
+     "misvatting": "deltag-alles-of-niets"
+    },
+    {
+     "tekst": "1",
+     "juist": false,
+     "waarom": "Een volledige omzetting zou een zeer negatieve ΔG° vragen (K ≫ 1); bij ΔG° = 0 is K = 1."
+    },
+    {
+     "tekst": "Niet 0, 1 of 0,5: dat hangt af van ΔH° en ΔS° apart",
+     "juist": false,
+     "waarom": "K hangt alleen af van ΔG° (bij gegeven T). Hoe ΔG° = 0 tot stand komt (ΔH° en TΔS° even groot) maakt voor K niet uit."
+    }
+   ],
+   "stappen": [
+    "$K_{ev} = e^{-\\Delta G^\\circ/RT}$; met ΔG° = 0 is $K_{ev} = e^0 = 1$.",
+    "Voor A ⇌ B: $K = [B]/[A] = 1$, dus bij evenwicht evenveel A als B.",
+    "Start met enkel A: omzettingsgraad α = 0,5.",
+    "Er is een evenwicht en geen stilstand, omdat de mengentropie het minimum van G naar een mengsel trekt; bij ΔG° = 0 ligt dat precies in het midden."
+   ],
+   "redeneringen": [
+    {
+     "tekst": "ΔG° = 0 geeft K = e⁰ = 1, dus [B]/[A] = 1 bij evenwicht en α = 0,5; de mengentropie verklaart waarom het minimum van G bij dat mengsel ligt.",
+     "juist": true
+    },
+    {
+     "tekst": "α = 0,5, omdat er bij ΔG° = 0 geen voorkeur is en de reactie dus halverwege stilvalt doordat ze geen drijvende kracht meer heeft.",
+     "juist": false,
+     "soort": "fouteReden",
+     "waarom": "De reactie valt niet stil: het evenwicht is dynamisch, en het ligt in het midden omdat K = 1 (mengentropie)."
+    },
+    {
+     "tekst": "ΔG° = 0 betekent K = 0, dus er wordt niets omgezet.",
+     "juist": false,
+     "soort": "laatsteStap",
+     "waarom": "e⁰ = 1, niet 0."
+    },
+    {
+     "tekst": "Bij ΔG° = 0 is de reactie in evenwicht bij de start, dus α = 0.",
+     "juist": false,
+     "soort": "verwisseld",
+     "waarom": "ΔG° vergelijkt zuiver A met zuiver B (standaardtoestanden); het zegt niet dat zuiver A al in evenwicht is."
+    }
+   ],
+   "rubriek": [
+    {
+     "tekst": "$K = e^{-\\Delta G^\\circ/RT} = 1$"
+    },
+    {
+     "tekst": "[B]/[A] = 1 → α = 0,5"
+    },
+    {
+     "tekst": "Mengentropie: evenwicht bij een mengsel, geen alles-of-niets"
+    }
+   ],
+   "modelantwoord": "De omzettingsgraad is 0,5. Uit $K_{ev} = e^{-\\Delta G^\\circ/RT}$ volgt met ΔG° = 0 dat K = e⁰ = 1, dus bij evenwicht is [B]/[A] = 1: de helft van A is omgezet. Dat de reactie niet 'helemaal niet' of 'volledig' doorgaat, komt door de mengentropie: het minimum van G ligt bij een mengsel van A en B, bij ΔG° = 0 precies in het midden.",
+   "bron": "H6 › Mengentropie: waarom er altijd een evenwicht is · dia H6_s30 · Z2 H25-6",
+   "vorm": "mc",
+   "zitting": "2024-2025 herexamen"
+  }
+ },
+ {
+  "id": "ex-2025-her-7",
+  "zitting": "2024-2025 herexamen",
+  "nr": 7,
+  "z2": "Herexamen 2024-2025 nr 7",
+  "onvolledigOvergeleverd": true,
+  "opgave": {
+   "variant": "ex-2025-her-7",
+   "hoofdstuk": "CH7",
+   "sectie": "ch7-7-2-zuurtegraad-waterige",
+   "vaardigheid": "concept",
+   "moeilijkheid": 1,
+   "stam": "Bij 25 °C voegt men een sterk zuur toe aan een ongebufferde waterige oplossing met pH 7 (de concentratie zuur is ruim boven 10⁻⁶ M). Wat gebeurt er met de pH en de pOH?",
+   "opties": [
+    {
+     "tekst": "De pH daalt, de pOH stijgt, en pH + pOH blijft 14",
+     "juist": true,
+     "waarom": "[H₃O⁺] stijgt en [OH⁻] daalt (K_w blijft 10⁻¹⁴ bij 25 °C): de autoprotolyse blijft gelden."
+    },
+    {
+     "tekst": "De pH daalt, de pOH blijft 7",
+     "juist": false,
+     "waarom": "[H₃O⁺] en [OH⁻] zijn communicerende vaten: stijgt het ene, dan daalt het andere zodat het product K_w blijft."
+    },
+    {
+     "tekst": "pH en pOH dalen allebei",
+     "juist": false,
+     "waarom": "Beide dalen alleen als K_w stijgt, bij opwarmen. Bij gelijke temperatuur blijft de som 14.",
+     "misvatting": "zuur-en-temperatuur-verward"
+    },
+    {
+     "tekst": "De pH verandert nauwelijks, want water buffert",
+     "juist": false,
+     "waarom": "Zuiver water is geen buffer: daarvoor zijn een zwak zuur en zijn geconjugeerde base nodig. Zonder buffer daalt de pH sterk."
+    }
+   ],
+   "stappen": [
+    "Een sterk zuur splitst volledig: [H₃O⁺] stijgt, dus pH = −log[H₃O⁺] daalt.",
+    "De autoprotolyse blijft gelden: $K_w = [\\mathrm{H_3O^+}][\\mathrm{OH^-}] = 10^{-14}$ bij 25 °C, dus [OH⁻] daalt en de pOH stijgt.",
+    "pH + pOH = pK_w = 14 blijft (de temperatuur is niet veranderd).",
+    "Kanttekening: met een buffer daalt de pH maar weinig; bij een extreem verdund zuur (10⁻⁸ M) mag je de autoprotolyse niet verwaarlozen (pH 6,98, niet 8)."
+   ],
+   "redeneringen": [
+    {
+     "tekst": "Het sterke zuur verhoogt [H₃O⁺]; omdat K_w bij 25 °C vast ligt, daalt [OH⁻]: de pH daalt, de pOH stijgt en de som blijft 14.",
+     "juist": true
+    },
+    {
+     "tekst": "De pH daalt omdat er meer zuur is; de pOH stijgt omdat het zuur OH⁻ toevoegt.",
+     "juist": false,
+     "soort": "fouteReden",
+     "waarom": "Een zuur voegt geen OH⁻ toe; [OH⁻] daalt doordat het product met [H₃O⁺] gelijk moet blijven aan K_w."
+    },
+    {
+     "tekst": "[H₃O⁺] stijgt dus de pH daalt; K_w stijgt mee, waardoor ook de pOH daalt.",
+     "juist": false,
+     "soort": "laatsteStap",
+     "waarom": "K_w hangt alleen van de temperatuur af, niet van wat je toevoegt."
+    },
+    {
+     "tekst": "Toegevoegd zuur reageert met de geconjugeerde base van het water en de pH blijft constant, zoals bij een buffer.",
+     "juist": false,
+     "soort": "verwisseld",
+     "waarom": "Het buffermechanisme vraagt een zwak zuur én zijn zwakke geconjugeerde base; zuiver water is geen buffer."
+    }
+   ],
+   "rubriek": [
+    {
+     "tekst": "Sterk zuur → [H₃O⁺] stijgt → pH daalt"
+    },
+    {
+     "tekst": "K_w constant bij 25 °C → [OH⁻] daalt → pOH stijgt"
+    },
+    {
+     "tekst": "pH + pOH = 14 blijft"
+    },
+    {
+     "tekst": "Eventueel: met buffer kleine daling (bufferformule); 10⁻⁸ M zuur → pH 6,98"
+    }
+   ],
+   "modelantwoord": "De pH daalt en de pOH stijgt, terwijl pH + pOH = 14 blijft. Het sterke zuur splitst volledig, dus [H₃O⁺] stijgt en pH = −log[H₃O⁺] daalt. Omdat de autoprotolyse blijft gelden en K_w bij 25 °C 10⁻¹⁴ is, daalt [OH⁻] en stijgt de pOH. Was de oplossing gebufferd, dan zou het toegevoegde H₃O⁺ met de geconjugeerde base reageren en daalde de pH maar weinig (pH = pK_a − log(C_a/C_b)).",
+   "bron": "H7 › pH en pOH · H7 › 7.5 Enkelvoudige zuren · Z2 H25-7",
+   "teControleren": true,
+   "vorm": "mc",
+   "zitting": "2024-2025 herexamen",
+   "aangevuld": "Overgeleverd is alleen 'zuur wordt toegevoegd aan een oplossing: wat doet dit met de pH?'. Aangevuld als een sterk zuur in een ongebufferde waterige oplossing bij 25 °C, met de vraag naar pH én pOH (de som blijft 14). De buffervariant en het verdunde zuur (10⁻⁸ M) staan in Z2 als mogelijke andere lezing."
+  }
+ },
+ {
+  "id": "ex-2024-1",
+  "zitting": "2023-2024",
+  "nr": 1,
+  "z2": "2023-2024 nr 1",
+  "onvolledigOvergeleverd": false,
+  "opgave": {
+   "variant": "ex-2024-1",
+   "hoofdstuk": "CH5",
+   "sectie": "ch5-5-3-vloeistoffen",
+   "vaardigheid": "concept",
+   "moeilijkheid": 1,
+   "stam": "Wat gebeurt er met de dampspanning en met de oppervlaktespanning van een vloeistof als de secundaire interacties tussen de moleculen sterker worden? Geef in je verantwoording de definitie van beide.",
+   "opties": [
+    {
+     "tekst": "De dampspanning daalt en de oppervlaktespanning stijgt",
+     "juist": true,
+     "waarom": "Sterkere interacties houden de moleculen vast (minder ontsnappen naar de damp) en maken extra oppervlak energetisch duurder."
+    },
+    {
+     "tekst": "De dampspanning stijgt en de oppervlaktespanning daalt",
+     "juist": false,
+     "waarom": "Omgekeerd: sterkere interacties betekenen dat minder moleculen genoeg energie hebben om te verdampen, en dat oppervlak meer energie kost."
+    },
+    {
+     "tekst": "Beide stijgen",
+     "juist": false,
+     "waarom": "De oppervlaktespanning stijgt wel, maar de dampspanning daalt: sterkere interacties remmen de verdamping."
+    },
+    {
+     "tekst": "Beide dalen",
+     "juist": false,
+     "waarom": "De dampspanning daalt wel, maar de oppervlaktespanning stijgt: moleculen aan het oppervlak missen meer (sterke) interacties."
+    }
+   ],
+   "stappen": [
+    "Dampspanning = de druk van de damp in evenwicht met de vloeistof bij een gegeven temperatuur.",
+    "Sterkere secundaire interacties → minder moleculen met genoeg kinetische energie om te ontsnappen → lagere dampspanning (en hoger kookpunt).",
+    "Oppervlaktespanning = de arbeid (energie) nodig om nieuw oppervlak te maken ($\\sigma = F/2l$, J/m²).",
+    "Moleculen aan het oppervlak missen buren en dus interacties; hoe sterker die interacties, hoe duurder nieuw oppervlak → hogere oppervlaktespanning."
+   ],
+   "redeneringen": [
+    {
+     "tekst": "De dampspanning is de evenwichtsdruk van de damp: sterkere interacties laten minder moleculen ontsnappen, dus ze daalt. De oppervlaktespanning is de energie per oppervlakte om oppervlak te maken: oppervlaktemoleculen missen sterkere interacties, dus ze stijgt.",
+     "juist": true
+    },
+    {
+     "tekst": "De dampspanning daalt omdat er bij sterkere interacties minder covalente bindingen breken bij verdampen; de oppervlaktespanning stijgt.",
+     "juist": false,
+     "soort": "fouteReden",
+     "waarom": "Bij verdampen breken geen covalente bindingen, alleen secundaire interacties."
+    },
+    {
+     "tekst": "Sterkere interacties houden de moleculen samen, dus de dampspanning daalt; daardoor is het oppervlak stabieler en daalt ook de oppervlaktespanning.",
+     "juist": false,
+     "soort": "laatsteStap",
+     "waarom": "Juist omdat de moleculen binnenin sterk gebonden zijn, kost het meer energie om ze naar het oppervlak te brengen: σ stijgt."
+    },
+    {
+     "tekst": "De dampspanning hangt af van het vloeistofoppervlak: een hogere oppervlaktespanning maakt het oppervlak kleiner en dus daalt de dampspanning.",
+     "juist": false,
+     "soort": "verwisseld",
+     "waarom": "Het oppervlak bepaalt alleen hoe snel het evenwicht zich instelt, niet de dampspanning zelf."
+    }
+   ],
+   "rubriek": [
+    {
+     "tekst": "Definitie dampspanning (druk van damp in evenwicht met vloeistof)"
+    },
+    {
+     "tekst": "Sterkere interacties → minder verdamping → dampspanning daalt"
+    },
+    {
+     "tekst": "Definitie oppervlaktespanning (energie/arbeid per oppervlakte-eenheid)"
+    },
+    {
+     "tekst": "Oppervlaktemoleculen missen interacties → σ stijgt"
+    }
+   ],
+   "modelantwoord": "De dampspanning daalt en de oppervlaktespanning stijgt. De dampspanning is de druk van de damp die in evenwicht is met de vloeistof bij een gegeven temperatuur; sterkere secundaire interacties houden de moleculen beter vast, zodat er minder ontsnappen en de dampspanning lager is (het kookpunt hoger). De oppervlaktespanning is de energie (arbeid) nodig om het oppervlak met één eenheid te vergroten, $\\sigma = F/2l$; moleculen aan het oppervlak missen buren en dus interacties, en hoe sterker die interacties, hoe meer energie nieuw oppervlak kost.",
+   "bron": "H5 › Oppervlaktespanning · H5 › Definitie en waarvan ze afhangt · Z2 2324-1",
+   "vorm": "mc",
+   "zitting": "2023-2024"
+  }
+ },
+ {
+  "id": "ex-2024-2",
+  "zitting": "2023-2024",
+  "nr": 2,
+  "z2": "2023-2024 nr 2",
+  "onvolledigOvergeleverd": false,
+  "thema": "lechatelier",
+  "opgave": {
+   "variant": "ex-2024-2",
+   "hoofdstuk": "CH6",
+   "sectie": "ch6-6-6-chemische-evenwichten",
+   "vaardigheid": "lechatelier",
+   "moeilijkheid": 2,
+   "klassieker": true,
+   "stam": "Het evenwicht A ⇌ B + C stelt zich in in 1 L water (water is zuiver oplosmiddel en neemt niet deel aan de reactie). Na het instellen van het evenwicht voegt men 1 L zuiver water toe, bij dezelfde temperatuur. Wat gebeurt er met de hoeveelheid (het aantal mol) A?",
+   "opties": [
+    {
+     "tekst": "Ze neemt af",
+     "juist": true,
+     "waarom": "Verdunnen bevordert de kant met de meeste deeltjes (rechts: 2 tegenover 1): er dissocieert meer A."
+    },
+    {
+     "tekst": "Ze blijft gelijk: K verandert niet",
+     "juist": false,
+     "waarom": "K blijft gelijk, maar de ligging niet: $K = \\frac{n_B n_C}{n_A V}$ bevat een V-factor, dus bij grotere V moet $n_B n_C / n_A$ stijgen.",
+     "misvatting": "verdunning-geen-effect"
+    },
+    {
+     "tekst": "Ze neemt toe",
+     "juist": false,
+     "waarom": "Dat zou gelden bij indampen (hogere concentratie): dan wordt de kant met de minste deeltjes bevoordeeld.",
+     "misvatting": "lechatelier-richting-omgekeerd"
+    },
+    {
+     "tekst": "Dat hangt af van het teken van ΔH°",
+     "juist": false,
+     "waarom": "ΔH° bepaalt het effect van de temperatuur, niet van verdunnen; de temperatuur blijft hier gelijk."
+    }
+   ],
+   "stappen": [
+    "$K = \\frac{[B][C]}{[A]} = \\frac{n_B n_C}{n_A V}$ (water staat als solvent niet in K).",
+    "Verdubbelt V, dan wordt het reactiequotiënt te klein: Q < K.",
+    "Het evenwicht herstelt zich door meer B en C te vormen en A te verbruiken (Le Châtelier: verdunnen bevordert de kant met de meeste deeltjes).",
+    "Het aantal mol A neemt af; K zelf blijft gelijk."
+   ],
+   "redeneringen": [
+    {
+     "tekst": "In mol geschreven is $K = n_B n_C/(n_A V)$; bij een groter V moet $n_B n_C/n_A$ groter worden om K constant te houden, dus dissocieert meer A: het aantal mol A daalt.",
+     "juist": true
+    },
+    {
+     "tekst": "A neemt af, omdat verdunnen K groter maakt.",
+     "juist": false,
+     "soort": "fouteReden",
+     "waarom": "Alleen de temperatuur verandert K; verdunnen verschuift de ligging."
+    },
+    {
+     "tekst": "Verdunnen bevordert de kant met de meeste deeltjes; dat is links, want daar staat alleen A als enkelvoudig molecule.",
+     "juist": false,
+     "soort": "laatsteStap",
+     "waarom": "Rechts staan twee deeltjes (B + C), links één."
+    },
+    {
+     "tekst": "Water is een reagens: meer water duwt het evenwicht naar rechts zoals reagens toevoegen.",
+     "juist": false,
+     "soort": "verwisseld",
+     "waarom": "Water neemt hier niet deel aan de reactie; het effect komt van de verdunning (kleinere concentraties), niet van extra reagens."
+    }
+   ],
+   "rubriek": [
+    {
+     "tekst": "K met mol en volume: $K = n_B n_C/(n_A V)$; solvent niet in K"
+    },
+    {
+     "tekst": "Verdunnen: Q < K"
+    },
+    {
+     "tekst": "Kant met meeste deeltjes (rechts) bevoordeeld → A neemt af"
+    },
+    {
+     "tekst": "K zelf verandert niet (alleen T)"
+    }
+   ],
+   "modelantwoord": "De hoeveelheid A neemt af. Schrijf $K = [B][C]/[A] = n_B n_C/(n_A V)$; water staat als solvent niet in K. Verdubbel je V, dan wordt het quotiënt te klein, en om K te herstellen moet er meer B en C en minder A komen. Volgens Le Châtelier bevordert verdunning de kant met de meeste deeltjes (rechts: twee tegenover één). K zelf verandert niet, want de temperatuur blijft gelijk.",
+   "bron": "H6 › Invloed van de concentratie (verdunnen) · dia H6_s41 · Z2 2324-2",
+   "vorm": "mc",
+   "zitting": "2023-2024"
+  }
+ },
+ {
+  "id": "ex-2024-3",
+  "zitting": "2023-2024",
+  "nr": 3,
+  "z2": "2023-2024 nr 3",
+  "onvolledigOvergeleverd": true,
+  "thema": "zouten-mond",
+  "opgave": {
+   "variant": "ex-2024-3",
+   "hoofdstuk": "CH7",
+   "sectie": "ch7-7-7-zouten",
+   "vaardigheid": "concept",
+   "moeilijkheid": 2,
+   "klassieker": true,
+   "stam": "Maagzuur dat naar de mond opstijgt, tast de tanden aan. Welk goed oplosbaar zout in tandpasta kan het zuur helpen neutraliseren (de pH doen stijgen)? Gegeven: H₂SO₄ is bij de eerste dissociatie een sterk zuur, de tweede dissociatie heeft $K_{a2} = 1{,}2\\cdot10^{-2}$; voor H₂CO₃ is $pK_a = 6{,}1$.",
+   "opties": [
+    {
+     "tekst": "NaHCO₃",
+     "juist": true,
+     "waarom": "HCO₃⁻ is de base van het zwakke zuur H₂CO₃: HCO₃⁻ + H₃O⁺ → H₂CO₃ + H₂O, en H₂CO₃ valt uiteen in CO₂ en water. Het zuur verdwijnt als gas."
+    },
+    {
+     "tekst": "NaCl",
+     "juist": false,
+     "waarom": "Na⁺ is een alkalimetaalion (neutraal) en Cl⁻ de base van het sterke zuur HCl (geen base): NaCl laat de pH ongemoeid.",
+     "misvatting": "zout-altijd-neutraal"
+    },
+    {
+     "tekst": "K₂SO₄",
+     "juist": false,
+     "waarom": "SO₄²⁻ is de base van HSO₄⁻, een vrij sterk zuur ($K_{a2} = 1{,}2\\cdot10^{-2}$): een heel zwakke base die nauwelijks protonen opneemt. K⁺ is neutraal."
+    },
+    {
+     "tekst": "Na₂SO₄",
+     "juist": false,
+     "waarom": "Zelfde anion als K₂SO₄: SO₄²⁻ is een te zwakke base; het kation verandert daar niets aan."
+    }
+   ],
+   "stappen": [
+    "Beoordeel kation en anion apart: Na⁺ en K⁺ (alkalimetalen) reageren neutraal.",
+    "Cl⁻ is de base van een sterk zuur → geen base. SO₄²⁻ is de base van HSO₄⁻ ($K_{a2}$ = 1,2·10⁻², vrij groot) → zeer zwakke base.",
+    "HCO₃⁻ is de base van het zwakke zuur H₂CO₃ (pK_a 6,1): hoe zwakker het geconjugeerde zuur, hoe sterker de base ($K_b = K_w/K_a$).",
+    "HCO₃⁻ + H₃O⁺ → H₂CO₃ + H₂O → CO₂ + 2 H₂O: het zuur wordt weggenomen, de pH stijgt."
+   ],
+   "redeneringen": [
+    {
+     "tekst": "Alleen HCO₃⁻ is een bruikbare base: zijn geconjugeerde zuur H₂CO₃ is zwak (kleine K_a, dus grote K_b), terwijl Cl⁻ en SO₄²⁻ bij sterke of vrij sterke zuren horen; bovendien ontsnapt het gevormde H₂CO₃ als CO₂.",
+     "juist": true
+    },
+    {
+     "tekst": "NaHCO₃, omdat bicarbonaat OH⁻-ionen bevat die het zuur neutraliseren.",
+     "juist": false,
+     "soort": "fouteReden",
+     "waarom": "HCO₃⁻ bevat geen OH⁻; het neemt zelf een proton op (Brønsted-base)."
+    },
+    {
+     "tekst": "Hoe groter de K_a van het geconjugeerde zuur, hoe sterker de base; HSO₄⁻ heeft de grootste K_a, dus sulfaat neutraliseert het best.",
+     "juist": false,
+     "soort": "verwisseld",
+     "waarom": "Omgekeerd: $K_b = K_w/K_a$, een sterker zuur heeft een zwakkere base."
+    },
+    {
+     "tekst": "HCO₃⁻ is een zwakke base, maar ook een zwak zuur; in het zure milieu van de mond geeft het dus protonen af en verlaagt het de pH.",
+     "juist": false,
+     "soort": "laatsteStap",
+     "waarom": "In zuur milieu (veel H₃O⁺) neemt HCO₃⁻ protonen op; het geeft ze pas af in basisch milieu."
+    }
+   ],
+   "rubriek": [
+    {
+     "tekst": "Na⁺/K⁺ neutraal"
+    },
+    {
+     "tekst": "Cl⁻ (sterk zuur) en SO₄²⁻ (HSO₄⁻ vrij sterk) geen/zeer zwakke base"
+    },
+    {
+     "tekst": "HCO₃⁻ base van zwak H₂CO₃ ($K_b = K_w/K_a$)"
+    },
+    {
+     "tekst": "Reactie met H₃O⁺ → H₂CO₃ → CO₂ + H₂O"
+    }
+   ],
+   "modelantwoord": "Het bicarbonaatzout, NaHCO₃. Na⁺ en K⁺ reageren neutraal. Cl⁻ is de base van het sterke zuur HCl en doet niets met de pH; SO₄²⁻ is de base van HSO₄⁻, dat met $K_{a2} = 1{,}2\\cdot10^{-2}$ vrij sterk is, dus een heel zwakke base. HCO₃⁻ is de base van het zwakke zuur H₂CO₃ (pK_a 6,1) en neemt protonen op: HCO₃⁻ + H₃O⁺ → H₂CO₃ + H₂O, waarna H₂CO₃ uiteenvalt in CO₂ en water, zodat het zuur als gas verdwijnt.",
+   "bron": "H7 › 7.7 Zouten · H7 › 7.10 Polyprotische zuren · H7 › Buffers in biologische context · Z2 2324-3",
+   "vorm": "mc",
+   "zitting": "2023-2024",
+   "aangevuld": "Overgeleverd als '...HCO3': het kation van het bicarbonaatzout is onbekend; aangevuld als NaHCO₃ (goed oplosbaar, Na⁺ neutraal). De K_a-waarden die op het examen gegeven werden, zijn niet overgeleverd; hier staan die uit de cursus (K_a2 van H₂SO₄ = 1,2·10⁻², pK_a van H₂CO₃ = 6,1)."
+  }
+ },
+ {
+  "id": "ex-2024-4",
+  "zitting": "2023-2024",
+  "nr": 4,
+  "z2": "2023-2024 nr 4",
+  "onvolledigOvergeleverd": false,
+  "thema": "hybridisatie",
+  "opgave": {
+   "variant": "ex-2024-4",
+   "hoofdstuk": "CH4",
+   "sectie": "ch4-4-2-valentiebindingstheorie",
+   "vaardigheid": "structuur",
+   "moeilijkheid": 1,
+   "klassieker": true,
+   "stam": "De Lewisstructuur van waterstofcyanide is H–C≡N| (C enkelvoudig gebonden aan H, drievoudig aan N; N draagt één vrij elektronenpaar). Welke hybridisatie heeft het C-atoom?",
+   "opties": [
+    {
+     "tekst": "sp",
+     "juist": true,
+     "waarom": "Twee bindingspartners (H en N), geen vrij paar: sterisch getal 2, lineair (180°). De twee overgebleven p-orbitalen vormen de twee π-bindingen met N."
+    },
+    {
+     "tekst": "sp²",
+     "juist": false,
+     "waarom": "sp² vraagt sterisch getal 3. Je telde wellicht de drievoudige binding als meer dan één domein, of een vrij paar op C dat er niet is.",
+     "misvatting": "meervoudige-binding-meerdere-domeinen"
+    },
+    {
+     "tekst": "p",
+     "juist": false,
+     "waarom": "De σ-bindingen worden gevormd met hybride orbitalen; alleen de π-bindingen gebruiken zuivere p-orbitalen."
+    },
+    {
+     "tekst": "s",
+     "juist": false,
+     "waarom": "Alleen H gebruikt een zuiver s-orbitaal (1s); C hybridiseert in functie van zijn bindingen."
+    }
+   ],
+   "stappen": [
+    "Sterisch getal = gebonden atomen + vrije paren; een drievoudige binding telt als één domein.",
+    "C in HCN: twee partners (H, N), geen vrij paar → sterisch getal 2.",
+    "Sterisch getal 2 → sp, lineair; twee p-orbitalen blijven over voor twee π-bindingen met N."
+   ],
+   "redeneringen": [
+    {
+     "tekst": "C heeft twee σ-bindingen (met H en N) en geen vrij paar: sterisch getal 2, dus sp; de twee resterende p-orbitalen vormen de twee π-bindingen van de drievoudige binding.",
+     "juist": true
+    },
+    {
+     "tekst": "C is sp, omdat het een drievoudige binding heeft en elke drievoudige binding sp geeft.",
+     "juist": false,
+     "soort": "fouteReden",
+     "waarom": "Niet het type binding maar het sterisch getal bepaalt de hybridisatie; N in HCN heeft ook een drievoudige binding en een vrij paar, en ook daar volgt het uit het sterisch getal."
+    },
+    {
+     "tekst": "C heeft vier bindingen (één met H, drie met N), dus sterisch getal 4 en sp³.",
+     "juist": false,
+     "soort": "laatsteStap",
+     "waarom": "De drievoudige binding is één domein: sterisch getal 2."
+    },
+    {
+     "tekst": "Het aantal π-bindingen (2) is het sterisch getal, dus sp.",
+     "juist": false,
+     "soort": "verwisseld",
+     "waarom": "Het sterisch getal telt σ-domeinen en vrije paren, niet π-bindingen; dat het hier ook 2 is, is toeval."
+    }
+   ],
+   "rubriek": [
+    {
+     "tekst": "Sterisch getal correct: 2 (drievoudige binding = één domein)"
+    },
+    {
+     "tekst": "sp, lineair 180°"
+    },
+    {
+     "tekst": "Twee p-orbitalen → twee π-bindingen met N"
+    }
+   ],
+   "modelantwoord": "Het C-atoom is sp-gehybridiseerd. C heeft een enkele binding met H en een drievoudige binding met N, en geen vrije elektronenparen. Omdat een meervoudige binding als één domein telt, is het sterisch getal 2: sp, lineair met een hoek van 180°. De twee niet-gehybridiseerde p-orbitalen vormen de twee π-bindingen met N.",
+   "bron": "H4 › Het sterisch getal bepaalt de hybridisatie · Z2 2324-4",
+   "figuurTekst": "Lewisstructuur H–C≡N met één vrij elektronenpaar op N.",
+   "vorm": "mc",
+   "zitting": "2023-2024"
+  }
+ },
+ {
+  "id": "ex-2024-5",
+  "zitting": "2023-2024",
+  "nr": 5,
+  "z2": "2023-2024 nr 5",
+  "onvolledigOvergeleverd": false,
+  "opgave": {
+   "variant": "ex-2024-5",
+   "hoofdstuk": "CH4",
+   "sectie": "ch4-4-5-moleculaire-orbitaaltheorie",
+   "vaardigheid": "structuur",
+   "moeilijkheid": 2,
+   "stam": "Tabaksrook bevat onder meer benzeen, 1,3-butadieen, aceetaldehyde, acrylaldehyde, benzopyreen en formaldehyde. Welke van deze stoffen is verantwoordelijk voor de vergeling van de tanden?",
+   "opties": [
+    {
+     "tekst": "Benzopyreen",
+     "juist": true,
+     "waarom": "Vijf gefuseerde aromatische ringen: een lang geconjugeerd systeem met een kleine HOMO–LUMO-afstand. Het absorbeert blauw/violet licht en ziet er geel uit."
+    },
+    {
+     "tekst": "Benzeen",
+     "juist": false,
+     "waarom": "Eén ring: een te kort geconjugeerd systeem, de HOMO–LUMO-afstand is groot en de absorptie ligt in het UV."
+    },
+    {
+     "tekst": "1,3-Butadieen",
+     "juist": false,
+     "waarom": "Twee geconjugeerde dubbele bindingen: absorptie bij 217 nm, in het UV; geen kleur."
+    },
+    {
+     "tekst": "Acrylaldehyde",
+     "juist": false,
+     "waarom": "Ook een kort geconjugeerd systeem (C=C–C=O): absorptie in het UV. Reactief en schadelijk, maar niet gekleurd."
+    }
+   ],
+   "stappen": [
+    "Kleur = absorptie van zichtbaar licht; daarvoor moet de HOMO–LUMO-afstand klein genoeg zijn ($\\lambda = 1240/E$).",
+    "Hoe langer het geconjugeerde systeem (meer gefuseerde ringen), hoe kleiner de HOMO–LUMO-afstand en hoe langer de geabsorbeerde golflengte.",
+    "Benzopyreen (vijf gefuseerde ringen) absorbeert blauw/violet licht; je ziet de complementaire kleur: geel.",
+    "De andere stoffen hebben een kort geconjugeerd systeem en absorberen alleen in het UV."
+   ],
+   "redeneringen": [
+    {
+     "tekst": "Benzopyreen heeft het langste geconjugeerde systeem; daardoor ligt de HOMO–LUMO-afstand zo laag dat zichtbaar (blauw) licht geabsorbeerd wordt en de complementaire kleur geel zichtbaar is.",
+     "juist": true
+    },
+    {
+     "tekst": "Benzopyreen, omdat het de grootste en zwaarste molecule is en dus het meest licht tegenhoudt.",
+     "juist": false,
+     "soort": "fouteReden",
+     "waarom": "Niet de grootte maar de lengte van het geconjugeerde systeem bepaalt de absorptie."
+    },
+    {
+     "tekst": "Benzopyreen heeft het langste geconjugeerde systeem, dus de grootste HOMO–LUMO-afstand, en absorbeert daardoor zichtbaar licht.",
+     "juist": false,
+     "soort": "laatsteStap",
+     "waarom": "Langere conjugatie geeft een kleinere HOMO–LUMO-afstand."
+    },
+    {
+     "tekst": "Benzopyreen is geel omdat het geel licht absorbeert.",
+     "juist": false,
+     "soort": "verwisseld",
+     "waarom": "Je ziet de complementaire kleur van wat geabsorbeerd wordt: het absorbeert blauw/violet en ziet er geel uit."
+    }
+   ],
+   "rubriek": [
+    {
+     "tekst": "Kleur vereist absorptie van zichtbaar licht (kleine HOMO–LUMO-afstand)"
+    },
+    {
+     "tekst": "Langer geconjugeerd systeem → kleinere HOMO–LUMO-afstand"
+    },
+    {
+     "tekst": "Benzopyreen: vijf gefuseerde ringen, absorbeert blauw → geel (complementair)"
+    },
+    {
+     "tekst": "Andere stoffen: korte conjugatie, absorptie in UV"
+    }
+   ],
+   "modelantwoord": "Benzopyreen. Een molecule is gekleurd als het zichtbaar licht absorbeert, wat een kleine HOMO–LUMO-afstand vraagt. Hoe langer het geconjugeerde systeem (bv. meer gefuseerde aromatische ringen, zoals van naftaleen naar pentaceen), hoe dichter HOMO en LUMO bij elkaar liggen. Benzopyreen heeft vijf gefuseerde ringen en absorbeert blauw/violet licht, zodat het er geel uitziet (de complementaire kleur). De andere stoffen hebben een te kort geconjugeerd systeem en absorberen alleen in het UV.",
+   "bron": "H4 › Meer ringen: de HOMO–LUMO-afstand krimpt · H4 › Geconjugeerde dubbele bindingen · H4 › 4.7 Tandverkleuring en bleaching · Z2 2324-5",
+   "figuurTekst": "Structuurformules van de zes stoffen naast elkaar; benzopyreen als vijf gefuseerde aromatische ringen.",
+   "vorm": "mc",
+   "zitting": "2023-2024"
+  }
+ },
+ {
+  "id": "ex-2024-6",
+  "zitting": "2023-2024",
+  "nr": 6,
+  "z2": "2023-2024 nr 6",
+  "onvolledigOvergeleverd": false,
+  "thema": "aghg-hefboom",
+  "opgave": {
+   "variant": "ex-2024-6",
+   "hoofdstuk": "CH3",
+   "sectie": "ch3-3-5-legeringen-fasediagrammen",
+   "vaardigheid": "diagram",
+   "moeilijkheid": 3,
+   "klassieker": true,
+   "stam": "Het Ag–Hg-fasediagram wordt gegeven. Welke stelling is FOUT?",
+   "opties": [
+    {
+     "tekst": "Bij 50 massa% Hg en 600 °C is er 50 % vloeistof en 50 % vaste stof",
+     "juist": true,
+     "waarom": "Fout, dus het antwoord: het punt ligt in α + L, met α ≈ 30 % Hg en L ≈ 88 % Hg. $W_L \\approx (50-30)/(88-30) \\approx 0{,}35$, geen 0,5."
+    },
+    {
+     "tekst": "Het diagram heeft geen eutectisch punt",
+     "juist": false,
+     "waarom": "Deze stelling klopt: er is geen punt waar één vloeistof bij een minimum smeltpunt rechtstreeks in twee vaste fasen overgaat.",
+     "misvatting": "aghg-eutecticum"
+    },
+    {
+     "tekst": "Er zijn twee intermetallische verbindingen, β en γ",
+     "juist": false,
+     "waarom": "Deze stelling klopt: β (Ag₅Hg₄, 60 massa% Hg) en γ (Ag₄Hg₅, 70 massa% Hg) zijn smalle gebieden in het diagram."
+    },
+    {
+     "tekst": "Alle drie de stellingen zijn juist",
+     "juist": false,
+     "waarom": "De eerste stelling is fout: de massa% Hg (50) is niet de fractie vloeistof.",
+     "misvatting": "globale-samenstelling-is-fractie"
+    }
+   ],
+   "stappen": [
+    "Bij 50 massa% Hg en 600 °C ligt het punt in het tweefasengebied α + L.",
+    "Lees de verbindingslijn af: α ≈ 30 % Hg, vloeistof ≈ 88 % Hg.",
+    "Hefboomregel: $W_L \\approx (50-30)/(88-30) \\approx 0{,}35$ en $W_\\alpha \\approx 0{,}65$: geen 50/50 → stelling 1 is fout.",
+    "Geen eutecticum in Ag–Hg en twee intermetallische verbindingen (β, γ): die stellingen kloppen."
+   ],
+   "redeneringen": [
+    {
+     "tekst": "Het punt ligt in α + L; met de verbindingslijn (α ≈ 30 %, L ≈ 88 % Hg) geeft de hefboomregel ongeveer 35 % vloeistof, dus niet 50/50. De andere twee stellingen beschrijven het diagram correct.",
+     "juist": true
+    },
+    {
+     "tekst": "Stelling 1 is fout, omdat er bij 600 °C helemaal geen vloeistof is.",
+     "juist": false,
+     "soort": "fouteReden",
+     "waarom": "Er is wel vloeistof (α + L), alleen niet 50 %."
+    },
+    {
+     "tekst": "Het punt ligt in α + L; het stuk van 50 naar 88 (0,66 van de lijn) is de fractie vloeistof, dus 66 %, en stelling 1 is fout.",
+     "juist": false,
+     "soort": "laatsteStap",
+     "waarom": "Dat stuk ligt tegenover α en geeft de fractie α; de vloeistof is ongeveer 35 %."
+    },
+    {
+     "tekst": "Stelling 2 is fout: elk diagram met twee metalen die niet volledig mengen heeft een eutecticum.",
+     "juist": false,
+     "soort": "verwisseld",
+     "waarom": "Ag–Hg heeft intermetallische verbindingen en geen eutectisch punt."
+    }
+   ],
+   "rubriek": [
+    {
+     "tekst": "Gebied α + L benoemd bij 50 % Hg en 600 °C"
+    },
+    {
+     "tekst": "Samenstellingen van α en L afgelezen"
+    },
+    {
+     "tekst": "Hefboomregel → ± 35 % L, dus stelling 1 fout"
+    },
+    {
+     "tekst": "Geen eutecticum; β en γ intermetallische verbindingen"
+    }
+   ],
+   "modelantwoord": "Stelling 1 is fout. Bij 600 °C en 50 massa% Hg zit je in het tweefasengebied α + L. Op die hoogte heeft α ongeveer 30 % Hg en de vloeistof ongeveer 88 % Hg, zodat de hefboomregel $W_L \\approx (50-30)/(88-30) \\approx 0{,}35$ geeft: geen 50/50. Het Ag–Hg-diagram heeft inderdaad geen eutectisch punt, en β (Ag₅Hg₄) en γ (Ag₄Hg₅) zijn de twee intermetallische verbindingen.",
+   "bron": "H3 › Intermetallische verbindingen: het Ag–Hg-diagram · dia H3_s41 · Z2 2324-6",
+   "teControleren": true,
+   "figuurTekst": "Ag–Hg-fasediagram (x-as massa% Hg, y-as T in °C): links de α-vaste oplossing, het tweefasengebied α + L, de smalle intermetallische fasen β (60 % Hg) en γ (70 % Hg), en aan de kwikkant γ + L. Een punt gemarkeerd bij 50 massa% Hg en 600 °C.",
+   "vorm": "welkeFout",
+   "zitting": "2023-2024"
+  }
+ },
+ {
+  "id": "ex-2024-7",
+  "zitting": "2023-2024",
+  "nr": 7,
+  "z2": "2023-2024 nr 7",
+  "onvolledigOvergeleverd": false,
+  "opgave": {
+   "variant": "ex-2024-7",
+   "hoofdstuk": "CH1",
+   "sectie": "ch1-periodieke-eigenschappen",
+   "vaardigheid": "stellingen",
+   "moeilijkheid": 1,
+   "stam": "Stelling 1: Edelgassen hebben een lage ionisatie-energie. Stelling 2: Edelgassen hebben een hoge elektronenaffiniteit.",
+   "opties": [
+    {
+     "tekst": "Alleen stelling 1 is juist",
+     "juist": false,
+     "waarom": "Stelling 1 is fout: de volle schil maakt een elektron wegnemen net heel duur (pieken in de I₁-grafiek).",
+     "misvatting": "edelgas-lage-ie"
+    },
+    {
+     "tekst": "Alleen stelling 2 is juist",
+     "juist": false,
+     "waarom": "Stelling 2 is fout: een extra elektron moet in een nieuwe, verre schil en levert geen energie op; de EA is ongunstig (op nul gezet).",
+     "misvatting": "edelgas-hoge-ea"
+    },
+    {
+     "tekst": "Beide stellingen zijn juist",
+     "juist": false,
+     "waarom": "Beide zijn fout: de ionisatie-energie is hoog en de elektronenaffiniteit is laag."
+    },
+    {
+     "tekst": "Geen van beide is juist",
+     "juist": true,
+     "waarom": "Edelgassen (ns² np⁶) hebben een hoge ionisatie-energie en een lage (positieve, ongunstige) elektronenaffiniteit."
+    }
+   ],
+   "stappen": [
+    "Edelgassen hebben een volle octetconfiguratie (ns² np⁶): uitzonderlijk stabiel.",
+    "Een elektron wegnemen doorbreekt die configuratie en kost veel energie → hoge ionisatie-energie.",
+    "Een extra elektron moet in een nieuwe, buitenste schil waar het nauwelijks kernlading voelt → geen energiewinst, EA ongunstig (≈ 0).",
+    "Beide stellingen zijn fout."
+   ],
+   "redeneringen": [
+    {
+     "tekst": "Door de volle schil kost ioniseren veel energie (hoge I₁), en een extra elektron moet in een nieuwe schil zonder netto aantrekking (lage EA): beide stellingen zijn fout.",
+     "juist": true
+    },
+    {
+     "tekst": "Beide zijn fout, omdat edelgassen gassen zijn en dus helemaal geen elektronen uitwisselen.",
+     "juist": false,
+     "soort": "fouteReden",
+     "waarom": "I₁ en EA worden net in de gasfase gedefinieerd; het argument is de volle schil, niet de aggregatietoestand."
+    },
+    {
+     "tekst": "Edelgassen hebben een hoge I₁; omdat EA en I₁ in het periodiek systeem gelijk lopen, is ook hun EA hoog.",
+     "juist": false,
+     "soort": "laatsteStap",
+     "waarom": "Edelgassen zijn de uitzondering op die trend: de EA zakt naar nul omdat het extra elektron in een nieuwe schil komt."
+    },
+    {
+     "tekst": "Edelgassen hebben de grootste atoomstraal van hun periode, dus een lage I₁ en een lage EA.",
+     "juist": false,
+     "soort": "verwisseld",
+     "waarom": "Langs een periode daalt de straal; edelgassen zijn net klein met een hoge Z_eff, wat hun hoge I₁ verklaart."
+    }
+   ],
+   "rubriek": [
+    {
+     "tekst": "Volle schil ns² np⁶ = zeer stabiel"
+    },
+    {
+     "tekst": "Hoge ionisatie-energie (stelling 1 fout)"
+    },
+    {
+     "tekst": "Extra elektron in nieuwe schil → lage/ongunstige EA (stelling 2 fout)"
+    }
+   ],
+   "modelantwoord": "Geen van beide is juist. Edelgassen hebben een volle octetconfiguratie (ns² np⁶), die uitzonderlijk stabiel is. Een elektron wegnemen kost daarom veel energie: de ionisatie-energie is hoog (de pieken in de grafiek van I₁). Een extra elektron zou in een nieuwe, verder afgelegen schil moeten, waar het nauwelijks kernlading voelt; dat levert geen energie op, dus de elektronenaffiniteit is laag (eigenlijk positief, op nul gezet).",
+   "bron": "H1 › Elektronenaffiniteit · H1 › Eerste ionisatie-energie · Z2 2324-7",
+   "vorm": "tweeStellingen",
+   "zitting": "2023-2024"
+  }
+ }
+]

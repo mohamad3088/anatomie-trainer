@@ -7,6 +7,9 @@
 import type { Vak } from "../lib/vakken";
 import type { IcoonNaam } from "../components/Icoon";
 
+/** Geneeskunde en tandheelkunde staan volledig los van elkaar: elk hun eigen vakken. */
+export type Opleiding = "geneeskunde" | "tandheelkunde";
+
 export type Groep = "leren" | "oefenen" | "examen" | "voortgang";
 
 export const GROEPEN: { id: Groep; naam: string; uitleg: string }[] = [
@@ -28,12 +31,6 @@ export type Pagina = {
   alleenStart?: boolean;
 };
 
-export type Opleiding = "geneeskunde" | "tandheelkunde";
-export const OPLEIDINGEN: { id: Opleiding; naam: string }[] = [
-  { id: "geneeskunde", naam: "Geneeskunde" },
-  { id: "tandheelkunde", naam: "Tandheelkunde" },
-];
-
 export type VakInfo = {
   id: Vak;
   naam: string;
@@ -43,9 +40,9 @@ export type VakInfo = {
   /** startpagina van het vak */
   basis: string;
   uitleg: string;
-  /** alleen vermeld voor vakken buiten de eerste bachelor */
+  /** alleen vermeld voor vakken buiten de eerste bachelor geneeskunde; een waarde uit JAREN */
   jaar?: string;
-  /** ontbreekt = geneeskunde; een tandheelkundevak = `opleiding: "tandheelkunde", jaar: "1e bachelor"` */
+  /** weglaten = geneeskunde */
   opleiding?: Opleiding;
   sessie: string;
   paginas: Pagina[];
@@ -182,6 +179,23 @@ export const VAKKEN: VakInfo[] = [
     ],
   },
   {
+    id: "mpv", naam: "Medische praktijkvoering", kort: "MPV", icon: "Stethoscope", basis: "/mpv", sessie: "/mpv/sessie", jaar: "2e bachelor",
+    uitleg: "Modellen toepassen: consult, redeneren, EMD, veiligheid, palliatieve zorg",
+    paginas: [
+      start("/mpv"),
+      lezen("/mpv"), videos("/mpv"), groteLijn("/mpv"),
+      { to: "/mpv/modellen", label: "Modelkaarten", icon: "Lightbulb", groep: "leren" },
+      { to: "/mpv/diagram", label: "Diagnostisch diagram", icon: "SlidersHorizontal", groep: "leren" },
+      oefenen("/mpv/oefenen"),
+      { to: "/mpv/open", label: "Open vragen", icon: "MessageSquareText", groep: "oefenen" },
+      { to: "/mpv/trainers", label: "Trainers", icon: "Calculator", groep: "oefenen" },
+      { to: "/mpv/flashcards", label: "Flashcards", icon: "Layers", groep: "oefenen" },
+      examen("/mpv/examen"),
+      { to: "/mpv/oud", label: "Oude examens", icon: "Archive", groep: "examen" },
+      rapport("/mpv/rapport"),
+    ],
+  },
+  {
     id: "oncologie", naam: "Oncologie", kort: "Onco", icon: "Ribbon", basis: "/onco", sessie: "/onco/sessie", jaar: "3e bachelor",
     uitleg: "Begrippen, mechanismen en open vragen",
     paginas: [
@@ -250,8 +264,120 @@ export const VAKKEN: VakInfo[] = [
     ],
   },
   {
-    id: "filosofie", naam: "Antropologische thema's uit de hedendaagse filosofie", kort: "Filosofie", icon: "Lightbulb", basis: "/filo", sessie: "/filo",
-    jaar: "1e bachelor", opleiding: "tandheelkunde",
+    // Tandheelkunde, 1e bachelor: staat volledig los van de geneeskundevakken (eigen map, eigen kaart-id's "tbs:", kv "thkbs:*")
+    id: "thk-biostatistiek", naam: "Biostatistiek", kort: "Biostat", icon: "Sigma", basis: "/thk/biostat", sessie: "/thk/biostat/sessie", opleiding: "tandheelkunde", jaar: "1e bachelor",
+    uitleg: "Evidence-based tandheelkunde, statistiek en SPSS-uitvoer",
+    paginas: [
+      start("/thk/biostat"),
+      lezen("/thk/biostat"), groteLijn("/thk/biostat"),
+      oefenen("/thk/biostat/oefenen"),
+      { to: "/thk/biostat/oefenen?klassieker=1", label: "Klassiekers", icon: "Star", groep: "oefenen", alleenStart: true },
+      { to: "/thk/biostat/trainers", label: "Trainers", icon: "Target", groep: "oefenen" },
+      { to: "/thk/biostat/pico", label: "PICO-bouwer", icon: "Puzzle", groep: "oefenen" },
+      { to: "/thk/biostat/designs", label: "Design-herkenner", icon: "ScanSearch", groep: "oefenen" },
+      { to: "/thk/biostat/diagnostiek", label: "Diagnostiek", icon: "Stethoscope", groep: "oefenen" },
+      { to: "/thk/biostat/homeopathie", label: "Homeopathietest", icon: "FlaskConical", groep: "oefenen" },
+      { to: "/thk/biostat/intuitie", label: "Intuïtie", icon: "SlidersHorizontal", groep: "oefenen" },
+      { to: "/thk/biostat/misvattingen", label: "Misvattingen", icon: "Lightbulb", groep: "oefenen" },
+      examen("/thk/biostat/examen"),
+      { to: "/thk/biostat/oud", label: "Oude examens", icon: "Archive", groep: "examen" },
+      { to: "/thk/biostat/examenkaart", label: "Examenkaart", icon: "ClipboardCheck", groep: "examen" },
+      rapport("/thk/biostat/rapport"),
+      { to: "/thk/biostat/bronnen", label: "Bronnen", icon: "Info", groep: "voortgang" },
+    ],
+  },
+  {
+    id: "ontleedkunde-thk", naam: "Ontleedkunde", kort: "Ontleedkunde", icon: "Skull", basis: "/thk-ontleed", sessie: "/thk-ontleed/sessie", opleiding: "tandheelkunde", jaar: "1e bachelor",
+    uitleg: "Osteologie, spieren, vaten en zenuwen: relaties en benoemen",
+    paginas: [
+      start("/thk-ontleed"),
+      lezen("/thk-ontleed"), groteLijn("/thk-ontleed"),
+      { to: "/thk-ontleed/structuren", label: "Structuren", icon: "ListTree", groep: "leren" },
+      oefenen("/thk-ontleed/oefenen"),
+      { to: "/thk-ontleed/flashcards", label: "Flashcards", icon: "Layers", groep: "oefenen" },
+      { to: "/thk-ontleed/benoemen", label: "Benoem op beeld", icon: "Image", groep: "oefenen" },
+      { to: "/thk-ontleed/foramina", label: "Foramenkaart", icon: "Crosshair", groep: "oefenen" },
+      { to: "/thk-ontleed/routes", label: "Routepuzzels", icon: "Waypoints", groep: "oefenen" },
+      { to: "/thk-ontleed/innervatie", label: "Innervatie sorteren", icon: "Split", groep: "oefenen" },
+      { to: "/thk-ontleed/spierlogica", label: "Spierlogica", icon: "BicepsFlexed", groep: "oefenen" },
+      { to: "/thk-ontleed/detective", label: "Wervel- en botdetective", icon: "Bone", groep: "oefenen" },
+      { to: "/thk-ontleed/strikvragen", label: "Strikvragen", icon: "TriangleAlert", groep: "oefenen" },
+      examen("/thk-ontleed/examen"),
+      { to: "/thk-ontleed/oud", label: "Oude examenvragen", icon: "Archive", groep: "examen" },
+      rapport("/thk-ontleed/rapport"),
+    ],
+  },
+  {
+    id: "morfologie", naam: "Morfologie der tanden", kort: "Morfologie", icon: "Tand", basis: "/morf", sessie: "/morf/sessie", opleiding: "tandheelkunde", jaar: "1e bachelor",
+    uitleg: "Tanden herkennen, kenmerken, doorbraak en tekenen in kaders",
+    paginas: [
+      start("/morf"),
+      lezen("/morf"),
+      { to: "/morf/fiches", label: "Tandfiches", icon: "Tand", groep: "leren" },
+      oefenen("/morf/oefenen"),
+      { to: "/morf/herkennen", label: "Welke tand?", icon: "ScanSearch", groep: "oefenen" },
+      { to: "/morf/stellingen", label: "Uitzonderingen", icon: "Scale", groep: "oefenen" },
+      { to: "/morf/doorbraak", label: "Doorbraak en leeftijd", icon: "CalendarDays", groep: "oefenen" },
+      { to: "/morf/tekenen", label: "Tekenen", icon: "PenLine", groep: "oefenen" },
+      { to: "/morf/fdi", label: "FDI-nummering", icon: "Grid3x3", groep: "oefenen" },
+      examen("/morf/examen"),
+      rapport("/morf/rapport"),
+    ],
+  },
+  {
+    id: "biologie-thk", naam: "Biologie", kort: "Biologie", icon: "Leaf", basis: "/thk-bio", sessie: "/thk-bio/sessie", opleiding: "tandheelkunde", jaar: "1e bachelor",
+    uitleg: "Van molecule tot organisme: fysiologie, stamcellen en afweer",
+    paginas: [
+      start("/thk-bio"),
+      lezen("/thk-bio"), videos("/thk-bio"), groteLijn("/thk-bio"),
+      { to: "/thk-bio/vergelijken", label: "Vergelijken", icon: "Scale", groep: "leren" },
+      { to: "/thk-bio/wat-als", label: "Wat als?", icon: "Network", groep: "leren" },
+      oefenen("/thk-bio/oefenen"),
+      { to: "/thk-bio/begrippen", label: "Begrippen", icon: "Layers", groep: "oefenen" },
+      { to: "/thk-bio/oefenen?tand=1", label: "Tandarts", icon: "Stethoscope", groep: "oefenen", alleenStart: true },
+      examen("/thk-bio/examen"),
+      { to: "/thk-bio/oud", label: "Oude vragen", icon: "Archive", groep: "examen" },
+      rapport("/thk-bio/rapport"),
+    ],
+  },
+  {
+    id: "mondzorg", naam: "Preventieve mondzorg", kort: "PMZ", icon: "Toothbrush", basis: "/pmz", sessie: "/pmz/sessie", opleiding: "tandheelkunde", jaar: "1e bachelor",
+    uitleg: "Biofilm, fluoride, voeding en het individuele zorgplan",
+    paginas: [
+      start("/pmz"),
+      lezen("/pmz"), groteLijn("/pmz"),
+      { to: "/pmz/patienten", label: "Patiënten", icon: "Stethoscope", groep: "leren" },
+      { to: "/pmz/stephan", label: "Stephan-curve", icon: "ChartSpline", groep: "leren" },
+      { to: "/pmz/leerpad", label: "Leerpad", icon: "ListTree", groep: "leren" },
+      { to: "/pmz/begrippen", label: "Begrippen", icon: "Layers", groep: "leren" },
+      oefenen("/pmz/oefenen"),
+      { to: "/pmz/zorgplan", label: "Zorgplan", icon: "Route", groep: "oefenen" },
+      { to: "/pmz/rekenen", label: "Rekenen", icon: "Calculator", groep: "oefenen" },
+      examen("/pmz/examen"),
+      { to: "/pmz/oud", label: "Oude examens", icon: "Archive", groep: "examen" },
+      rapport("/pmz/rapport"),
+      { to: "/pmz/planning", label: "Planning", icon: "CalendarDays", groep: "voortgang" },
+    ],
+  },
+  {
+    id: "chemie", naam: "Chemie", kort: "Chemie", icon: "Atom", basis: "/chem", sessie: "/chem/sessie", opleiding: "tandheelkunde", jaar: "1e bachelor",
+    uitleg: "Wetenschappelijke fundamenten: kiezen en verantwoorden",
+    paginas: [
+      start("/chem"),
+      lezen("/chem"), groteLijn("/chem"),
+      { to: "/chem/formules", label: "Formulekaarten", icon: "Sigma", groep: "leren" },
+      { to: "/chem/reken", label: "Rekenwerkplaats", icon: "Calculator", groep: "leren" },
+      oefenen("/chem/oefenen"),
+      { to: "/chem/flashcards", label: "Flashcards", icon: "Layers", groep: "oefenen" },
+      { to: "/chem/fasediagram", label: "Fasediagrammen", icon: "ChartSpline", groep: "oefenen" },
+      { to: "/chem/moleculen", label: "Moleculen", icon: "Shapes", groep: "oefenen" },
+      { to: "/chem/mo", label: "MO-diagrammen", icon: "ListOrdered", groep: "oefenen" },
+      examen("/chem/examen"),
+      rapport("/chem/rapport"),
+    ],
+  },
+  {
+    id: "filosofie", naam: "Antropologische thema's uit de hedendaagse filosofie", kort: "Filosofie", icon: "Lightbulb", basis: "/filo", sessie: "/filo", opleiding: "tandheelkunde", jaar: "1e bachelor",
     uitleg: "Wetenschap en zorg: begrippen, stellingen en essays",
     // fase 3a: Start, Lezen, Grote lijn, Wie zegt wat, Families en Oefenen; de andere pagina's volgen in latere fases
     paginas: [
@@ -262,21 +388,63 @@ export const VAKKEN: VakInfo[] = [
       oefenen("/filo/oefenen"),
     ],
   },
+  {
+    id: "biofysica", naam: "Biofysica", kort: "Biofysica", icon: "Magnet", basis: "/biofys", sessie: "/biofys/sessie", opleiding: "tandheelkunde", jaar: "1e bachelor",
+    uitleg: "Rotaties, elasticiteit, fluïda, golven en elektriciteit: rekenen en argumenteren",
+    paginas: [
+      start("/biofys"),
+      lezen("/biofys"), groteLijn("/biofys"), videos("/biofys"),
+      { to: "/biofys/flashcards", label: "Flashcards", icon: "Layers", groep: "leren" },
+      { to: "/biofys/intuitie", label: "Intuïtie", icon: "SlidersHorizontal", groep: "leren" },
+      { to: "/biofys/formularium", label: "Formularium", icon: "FileText", groep: "leren" },
+      oefenen("/biofys/oefenen"),
+      { to: "/biofys/argumentatie", label: "Argumentatie", icon: "Puzzle", groep: "oefenen" },
+      { to: "/biofys/rekenen", label: "Rekentrainer", icon: "Calculator", groep: "oefenen" },
+      { to: "/biofys/rangschikken", label: "Rangschikken", icon: "ListOrdered", groep: "oefenen" },
+      { to: "/biofys/juist-fout", label: "Juist/fout", icon: "Check", groep: "oefenen" },
+      { to: "/biofys/grafieken", label: "Grafieken", icon: "ChartLine", groep: "oefenen" },
+      { to: "/biofys/formularium-trainer", label: "Formulariumtrainer", icon: "Sigma", groep: "oefenen" },
+      examen("/biofys/proefexamen"),
+      { to: "/biofys/oefenvragen", label: "Oefenvragen (uitgewerkt)", icon: "MessageSquareText", groep: "examen" },
+      rapport("/biofys/rapport"),
+    ],
+  },
 ];
 
 export const JAREN = ["1e bachelor", "2e bachelor", "3e bachelor"];
-export const jaarVan = (v: VakInfo) => v.jaar ?? "1e bachelor";
-export const opleidingVan = (v: VakInfo): Opleiding => v.opleiding ?? "geneeskunde";
-export const opleidingNaam = (o: Opleiding) => OPLEIDINGEN.find((x) => x.id === o)!.naam;
-/** "Geneeskunde · 1e bachelor" */
-export const groepNaam = (v: VakInfo) => `${opleidingNaam(opleidingVan(v))} · ${jaarVan(v)}`;
 
-export type VakGroep = { sleutel: string; opleiding: Opleiding; jaar: string; naam: string; vakken: VakInfo[] };
-/** Vakken per opleiding en dan per jaar, in de volgorde van OPLEIDINGEN en JAREN; lege groepen vallen weg. */
-export function groepeer(lijst: VakInfo[]): VakGroep[] {
-  return OPLEIDINGEN.flatMap((o) =>
-    JAREN.map((jaar) => ({ sleutel: `${o.id}|${jaar}`, opleiding: o.id, jaar, naam: `${o.naam} · ${jaar}`, vakken: lijst.filter((v) => opleidingVan(v) === o.id && jaarVan(v) === jaar) })),
-  ).filter((g) => g.vakken.length > 0);
+/** De opleidingen met hun jaren. Een volgend tandheelkundevak = een registerregel met `opleiding: "tandheelkunde", jaar: "…"`. */
+export const OPLEIDINGEN: { id: Opleiding; naam: string; jaren: string[] }[] = [
+  { id: "geneeskunde", naam: "Geneeskunde", jaren: JAREN },
+  { id: "tandheelkunde", naam: "Tandheelkunde", jaren: ["1e bachelor", "2e bachelor", "3e bachelor"] },
+];
+
+// Andere chats voegen soms tandheelkundevakken toe met het jaar als "1e bachelor THK" of "Tandheelkunde – 1e bachelor".
+const THK_IN_JAAR = /\bTHK\b|tandheelkunde/i;
+
+/** Bij welke opleiding hoort dit vak? `opleiding` wint; anders verraadt het jaar "THK"/"Tandheelkunde" het; anders geneeskunde. */
+export const opleidingVan = (v: Pick<VakInfo, "opleiding" | "jaar">): Opleiding =>
+  v.opleiding ?? (v.jaar && THK_IN_JAAR.test(v.jaar) ? "tandheelkunde" : "geneeskunde");
+
+/** Het zuivere jaar ("1e bachelor"), ook als de jaartekst de opleiding bevat. */
+export const jaarVan = (v: Pick<VakInfo, "jaar">): string => {
+  if (!v.jaar) return "1e bachelor";
+  const m = /\d+e\s+bachelor|master/i.exec(v.jaar);
+  return m ? m[0].replace(/\s+/, " ") : v.jaar.replace(THK_IN_JAAR, "").replace(/^[\s–—·:-]+|[\s–—·:-]+$/g, "") || "1e bachelor";
+};
+
+/** Groepslabel in lijsten: geneeskunde ongewijzigd ("1e bachelor"), tandheelkunde "Tandheelkunde · 1e bachelor". */
+export const groepLabel = (opleiding: Opleiding, jaar: string) => (opleiding === "geneeskunde" ? jaar : `${OPLEIDINGEN.find((o) => o.id === opleiding)!.naam} · ${jaar}`);
+export const jaarLabel = (v: VakInfo) => groepLabel(opleidingVan(v), jaarVan(v));
+
+/** Vakken gegroepeerd per opleiding en jaar (volgorde: OPLEIDINGEN, hun jaren, dan het register). Lege groepen vallen weg. */
+export function groepeer(lijst: VakInfo[], opleiding?: Opleiding): { opleiding: Opleiding; jaar: string; label: string; vakken: VakInfo[] }[] {
+  return OPLEIDINGEN.filter((o) => !opleiding || o.id === opleiding).flatMap((o) => {
+    const eigen = lijst.filter((v) => opleidingVan(v) === o.id);
+    // jaren die niet in de lijst van de opleiding staan (bv. "master") komen achteraan
+    const jaren = [...o.jaren, ...new Set(eigen.map(jaarVan).filter((j) => !o.jaren.includes(j)))];
+    return jaren.map((jaar) => ({ opleiding: o.id, jaar, label: groepLabel(o.id, jaar), vakken: eigen.filter((v) => jaarVan(v) === jaar) }));
+  }).filter((g) => g.vakken.length > 0);
 }
 export const vakInfo = (id: Vak) => VAKKEN.find((v) => v.id === id)!;
 
@@ -295,4 +463,38 @@ export function vakVanRoute(pad: string): Vak | null {
   const onder = (basis: string) => pad === basis || pad.startsWith(basis + "/");
   // anatomie heeft geen eigen voorvoegsel en is dus de rest
   return VAKKEN.find((v) => v.id !== "anatomie" && onder(v.basis))?.id ?? "anatomie";
+}
+
+// ---------- welke vakken volg je? (per opleiding) ----------
+/** Het deel van de instellingen dat bepaalt welke vakken je volgt. */
+export type Keuze = {
+  /** gekozen vak-id's over alle opleidingen; null = nog niets gekozen */
+  gevolgd: string[] | null;
+  /** voor welke opleidingen je al koos. Ontbreekt het (oudere instellingen), dan gold de keuze voor geneeskunde. */
+  gekozenVoor?: string[];
+};
+
+/** Heb je voor deze opleiding al vakken gekozen? Zo niet, dan zie je alle vakken van die opleiding. */
+export const keuzeGemaakt = (k: Keuze, o: Opleiding) => k.gevolgd !== null && (k.gekozenVoor ?? ["geneeskunde"]).includes(o);
+
+/** De vakken van een opleiding die je volgt (in de volgorde van de lijst). */
+export function gevolgdeVakken(lijst: VakInfo[], o: Opleiding, k: Keuze): VakInfo[] {
+  const eigen = lijst.filter((v) => opleidingVan(v) === o);
+  return keuzeGemaakt(k, o) ? eigen.filter((v) => k.gevolgd!.includes(v.id)) : eigen;
+}
+
+/** Nieuwe keuze na het aanvinken van `ids` binnen opleiding `o`; de keuze voor de andere opleiding blijft zoals ze was. */
+export function zetKeuze(k: Keuze, o: Opleiding, ids: string[], lijst: VakInfo[]): Required<Keuze> {
+  const vanO = new Set(lijst.filter((v) => opleidingVan(v) === o).map((v) => v.id as string));
+  const anderen = (k.gevolgd ?? []).filter((id) => !vanO.has(id));
+  const voor = k.gevolgd === null ? [] : (k.gekozenVoor ?? ["geneeskunde"]);
+  return { gevolgd: [...anderen, ...ids.filter((id) => vanO.has(id))], gekozenVoor: [...new Set([...voor, o])] };
+}
+
+/** De opleidingen waarvan er vakken zijn (na de toegangspoort kan dat er één zijn). */
+export const opleidingenMetVakken = (lijst: VakInfo[] = VAKKEN) => OPLEIDINGEN.filter((o) => lijst.some((v) => opleidingVan(v) === o.id));
+/** De opleiding die je ziet: je keuze, of de eerste die vakken heeft als je keuze er geen (meer) heeft. */
+export function toonOpleiding(gekozen: Opleiding | undefined, lijst: VakInfo[] = VAKKEN): Opleiding {
+  const met = opleidingenMetVakken(lijst);
+  return met.some((o) => o.id === gekozen) ? gekozen! : (met[0]?.id ?? "geneeskunde");
 }

@@ -1,6 +1,6 @@
 import Dexie, { type Table } from "dexie";
 import type { Card } from "ts-fsrs";
-import { syncMiddleware } from "../sync/wachtrij";
+import { BEKIJK_DB, bekeken, syncMiddleware } from "../sync/wachtrij";
 
 export type KaartRec = Card & {
   id: string; hoofdstuk: string; prof: string; type: string; soort: string; structuurId?: string;
@@ -21,10 +21,16 @@ export type Instellingen = {
   examenWeging: Record<string, number> | null;
   /** de vakken die je volgt (id's uit vakken/register.ts); null = nog niet gekozen, dus alle vakken */
   gevolgd: string[] | null;
+  /** welke opleiding je volgt: bepaalt welke vakken op het beginscherm, in de zijbalk en in de vakkiezer staan.
+   * Bestaande instellingen zonder dit veld = geneeskunde. Gaat mee met het account (kv "instellingen" wordt gesynchroniseerd). */
+  opleiding: "geneeskunde" | "tandheelkunde";
+  /** voor welke opleidingen je al vakken koos (zie `keuzeGemaakt` in vakken/register.ts); ontbreekt = geneeskunde */
+  gekozenVoor?: string[];
 };
 export const STANDAARD: Instellingen = {
   nieuwPerDag: 15, maxPerSessie: 120, extraZwak: 8, examendatum: "2027-01-11", startdatum: new Date().toISOString().slice(0, 10),
   retentie: 0.9, thema: "auto", typVoorkeur: true, hoofdstukken: null, claudeBeoordeling: false, examenWeging: null, gevolgd: null,
+  opleiding: "geneeskunde",
 };
 
 class AnatomieDB extends Dexie {
@@ -42,7 +48,8 @@ class AnatomieDB extends Dexie {
     });
   }
 }
-export const db = new AnatomieDB();
+// In de bekijkmodus (beheerder bekijkt een gebruiker) een aparte database, zodat de eigen voortgang onaangeroerd blijft.
+export const db = new AnatomieDB(bekeken() ? BEKIJK_DB : "anatomie-trainer");
 // Elke wijziging aan de voortgang wordt bijgehouden voor de cloudsynchronisatie (src/sync).
 db.use(syncMiddleware);
 

@@ -16,7 +16,7 @@ import {
 } from "firebase/firestore";
 import { db } from "../lib/db";
 import { EMULATOR, FIREBASE_CONFIG } from "./config";
-import { AANTAL_EMMERS, blokVan, bijWijziging, emmerVan, syncDb, TABELLEN, toestelId, uitCloud, zetInWachtrij, type Tabel, type Wacht } from "./wachtrij";
+import { AANTAL_EMMERS, bekeken, blokVan, bijWijziging, emmerVan, syncDb, TABELLEN, toestelId, uitCloud, zetInWachtrij, type Tabel, type Wacht } from "./wachtrij";
 import { meld, type Gebruiker } from "./status";
 
 type Rij = Record<string, unknown>;
@@ -282,7 +282,8 @@ let timer: ReturnType<typeof setTimeout> | undefined;
 let gestart = false;
 
 async function stap(soort: "versturen" | "alles"): Promise<number> {
-  if (!huidige) return 0;
+  if (!huidige || bekeken()) return 0; // bekijkmodus: nooit synchroniseren
+
   if (bezig) await bezig.catch(() => {});
   let veranderd = 0;
   const uid = huidige.uid;
@@ -324,6 +325,39 @@ function startLus() {
 
 function wachtOpGebruiker(): Promise<User | null> {
   return new Promise((ok) => { const stop = onAuthStateChanged(auth, (u) => { stop(); ok(u); }); });
+}
+
+/**
+ * Bekijkmodus: haalt de voortgang van een andere gebruiker op (alleen voor beheerders, zie firestore.rules)
+ * en zet die in de tijdelijke bekijkdatabase (lib/db.ts). Er gaat niets terug naar de cloud.
+ * Geeft het aantal opgehaalde antwoorden terug.
+ */
+export async function laadBekeken(uid: string): Promise<number> {
+  init();
+  await auth.authStateReady();
+  if (!auth.currentUser) throw new Error("Je bent niet ingelogd.");
+  meld({ gebruiker: naarGebruiker(auth.currentUser), toestand: "ok", laatst: Date.now() });
+  if (!(await getDoc(doc(fs, "beheerders", auth.currentUser.uid))).exists()) throw new Error("Alleen een beheerder kan de voortgang van iemand anders bekijken.");
+  const gebr = await getDoc(doc(fs, "gebruikers", uid));
+  const gen: Gen = { kaarten: 0, logs: 0, kv: 0, examens: 0, ...((gebr.data()?.gen as Partial<Gen>) ?? {}) };
+  const docs: Record<Tabel, Rij[]> = { kaarten: [], logs: [], kv: [], examens: [] };
+  await Promise.all(TABELLEN.map(async (t) => {
+    const snap = await getDocs(collection(fs, "gebruikers", uid, t));
+    snap.forEach((s) => { const d = s.data() as Rij; if (d.g === gen[t] && !d.del && typeof d.j === "string") docs[t].push({ ...d, id: s.id }); });
+  }));
+  let antwoorden = 0;
+  await lokaal(async () => {
+    await Promise.all(TABELLEN.map((t) => db.table(t).clear()));
+    const kaarten = docs.kaarten.flatMap((d) => Object.values(uitJson(String(d.j)) as Record<string, Rij>));
+    if (kaarten.length) await db.kaarten.bulkPut(kaarten as never[]);
+    const logs = docs.logs.flatMap((d) => (uitJson(String(d.j)) as Rij[]).map(zonderId));
+    antwoorden = logs.length;
+    if (logs.length) await db.logs.bulkAdd(logs as never[]);
+    const examens = docs.examens.map((d) => zonderId(uitJson(String(d.j)) as Rij));
+    if (examens.length) await db.examens.bulkAdd(examens as never[]);
+    for (const d of docs.kv) await db.kv.put({ key: decodeURIComponent(String(d.id)), value: uitJson(String(d.j)) });
+  });
+  return antwoorden;
 }
 
 /** Bij het openen van de site, als dit toestel gekoppeld is: eerst ophalen, dan de pagina tonen. */

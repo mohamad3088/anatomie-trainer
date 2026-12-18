@@ -4,12 +4,13 @@
 // geen vraagteksten of figuren uit de reconstructies).
 import { Fragment, useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import { Link } from "react-router-dom";
-import data from "../data/oud-examen-analyse.json";
+import alleData from "../data/oud-examen-analyse.json";
+import { useOpleiding } from "../components/Opleiding";
 import "./oud-examen-analyse.css";
 
-type Kern = (typeof data.kerncijfers)[number];
-type ExamenRij = (typeof data.examens)[number];
-type MatrixRij = (typeof data.matrix)[number];
+type Kern = (typeof alleData.kerncijfers)[number];
+type ExamenRij = (typeof alleData.examens)[number];
+type MatrixRij = (typeof alleData.matrix)[number];
 
 const C0 = "var(--rx-c0)";
 const C1 = "var(--rx-c1)";
@@ -181,6 +182,9 @@ const BRON_ROUTE: Record<string, string> = {
   "Samenvatting Celbiologie": "/cel", "Samenvatting Psychologie voor artsen": "/psy", "Samenvatting Biostatistiek": "/biostat",
   "Samenvatting MFP ademhalingsstelsel": "/adem", "Samenvatting MFP nier en urinewegen": "/nefro",
   "Samenvatting Epidemiologie": "/epi", "Samenvatting Oncologie": "/onco",
+  "Samenvatting Morfologie der tanden": "/morf", "Samenvatting Ontleedkunde (tandheelkunde)": "/thk-ontleed",
+  "Samenvatting Preventieve mondzorg": "/pmz", "Samenvatting Biostatistiek (tandheelkunde)": "/thk/biostat",
+  "Samenvatting Biologie (tandheelkunde)": "/thk-bio", "Samenvatting Chemie": "/chem", "Samenvatting Biofysica": "/biofys",
 };
 const BRON_SPLIT = new RegExp(`(?=${Object.keys(BRON_ROUTE).map((b) => b.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).join("|")})`);
 type Ref = { tekst: string; route?: string; kennen?: string };
@@ -289,12 +293,12 @@ function Bar({ lett, conc }: { lett: number; conc: number }) {
 const Wel = ({ children }: { children: ReactNode }) => <>{children}</>;
 
 function VakSectie({ id }: { id: string }) {
-  const vak = data.vakken.find((v) => v.id === id)!;
-  const k = data.kerncijfers.find((x) => x.vak === id) as Kern;
-  const examens = data.examens.filter((e) => e.vak === id);
-  const partims = data.partims.filter((p) => p.vak === id).sort((a, b) => b.totaal_pct - a.totaal_pct);
-  const matrix = data.matrix.filter((m) => m.vak === id);
-  const concepten = data.concepten.filter((c) => c.vak === id);
+  const vak = alleData.vakken.find((v) => v.id === id)!;
+  const k = alleData.kerncijfers.find((x) => x.vak === id) as Kern;
+  const examens = alleData.examens.filter((e) => e.vak === id);
+  const partims = alleData.partims.filter((p) => p.vak === id).sort((a, b) => b.totaal_pct - a.totaal_pct);
+  const matrix = alleData.matrix.filter((m) => m.vak === id);
+  const concepten = alleData.concepten.filter((c) => c.vak === id);
   return (
     <section>
       <p className="rx-vaknaam">{vak.naam}</p>
@@ -357,12 +361,32 @@ function VakSectie({ id }: { id: string }) {
   );
 }
 
+/** Vakken zonder eigen samenvatting op de site, per opleiding (voor de uitleg onderaan). */
+const ZONDER_SAMENVATTING: Record<string, string> = {
+  geneeskunde: "Medische praktijkvoering, MFP bloedsomloop, Inleiding tot de anesthesiologie, heelkunde en intensieve geneeskunde, en de twee ziekteleervakken",
+  tandheelkunde: "in de 1e bachelor Filosofie, Weefselleer, Biochemie, Cariologie, Embryologie en Topografie, en alle vakken van de 2e en 3e bachelor",
+};
+
 export default function OudExamenAnalysePage() {
+  // alleen de vakken van je eigen opleiding (geneeskunde of tandheelkunde)
+  const opleiding = useOpleiding();
+  const data = useMemo(() => {
+    const ids = new Set(alleData.vakken.filter((v) => (v.opleiding ?? "geneeskunde") === opleiding).map((v) => v.id));
+    const van = <T extends { vak: string }>(l: T[]) => l.filter((x) => ids.has(x.vak));
+    return { ...alleData, bron: (alleData.bronnen as Record<string, string>)[opleiding] ?? alleData.bron,
+      vakken: alleData.vakken.filter((v) => ids.has(v.id)), kerncijfers: van(alleData.kerncijfers) };
+  }, [opleiding]);
+  return <AnalyseInhoud key={opleiding} data={data} opleiding={opleiding} />;
+}
+
+function AnalyseInhoud({ data, opleiding }: { data: Pick<typeof alleData, "bron" | "vakken" | "kerncijfers">; opleiding: string }) {
+  // welke vakken je wil zien, per opleiding bewaard (geneeskunde houdt de oude sleutel)
+  const SLEUTEL = opleiding === "geneeskunde" ? "analyse:vakken" : `analyse:vakken:${opleiding}`;
   const [gekozenId, setGekozen] = useState(data.vakken[0].id);
   // welke vakken je op deze pagina wil zien (per toestel bewaard); leeg = alles
-  const [toon, setToon] = useState<string[]>(() => { try { const t = JSON.parse(localStorage.getItem("analyse:vakken") ?? "[]"); return Array.isArray(t) ? t.filter((x) => data.vakken.some((v) => v.id === x)) : []; } catch { return []; } });
+  const [toon, setToon] = useState<string[]>(() => { try { const t = JSON.parse(localStorage.getItem(SLEUTEL) ?? "[]"); return Array.isArray(t) ? t.filter((x) => data.vakken.some((v) => v.id === x)) : []; } catch { return []; } });
   const [kiezen, setKiezen] = useState(false);
-  const zetToon = (t: string[]) => { const n = t.length === data.vakken.length ? [] : t; setToon(n); try { localStorage.setItem("analyse:vakken", JSON.stringify(n)); } catch { /* geen opslag */ } };
+  const zetToon = (t: string[]) => { const n = t.length === data.vakken.length ? [] : t; setToon(n); try { localStorage.setItem(SLEUTEL, JSON.stringify(n)); } catch { /* geen opslag */ } };
   const zichtbaar = (id: string) => !toon.length || toon.includes(id);
   const vakken = data.vakken.filter((v) => zichtbaar(v.id));
   const gekozen = zichtbaar(gekozenId) ? gekozenId : vakken[0].id;
@@ -437,7 +461,7 @@ export default function OudExamenAnalysePage() {
           <dt>Letterlijk</dt><dd>Dezelfde vraag stond al in een ouder examen: zelfde vraagstelling en zelfde juiste antwoord, hooguit anders verwoord of met de opties in een andere volgorde.</dd>
           <dt>Zelfde concept</dt><dd>Hetzelfde specifieke feit, mechanisme of dezelfde structuur werd al eerder gevraagd, maar met een andere vraag of andere opties. Wie de oudere vraag goed kent, kan de kern van deze beantwoorden.</dd>
           <dt>Vergelijking</dt><dd>Elk examen wordt vergeleken met alle oudere examens in de reeks. Een tweede zittijd wordt ook met de eerste zittijd van hetzelfde jaar vergeleken.</dd>
-          <dt>Niveau A tot D</dt><dd>A: in minstens 2 examenjaren, in minstens de helft van alle jaren en nog in de laatste 3 jaar gevraagd. B: regelmatig (minstens de helft van de jaren, maar niet recent, of in minstens 3 jaren). C: in 1 of 2 jaren. D: staat in je samenvatting maar werd nog nooit gevraagd. Meer dan 5 jaar niet meer gevraagd = één niveau lager. Bij vakken met maar 2 of 3 examenjaren is A ruimer en B leeg. De plaats in de lesstof verwijst naar je eigen samenvatting, en D-concepten zijn een inschatting van wat examenwaardig is. Vakken zonder eigen samenvatting (Medische praktijkvoering, MFP bloedsomloop, Inleiding tot de anesthesiologie, heelkunde en intensieve geneeskunde, en de twee ziekteleervakken) hebben geen D en geen verwijzing naar de lesstof.</dd>
+          <dt>Niveau A tot D</dt><dd>A: in minstens 2 examenjaren, in minstens de helft van alle jaren en nog in de laatste 3 jaar gevraagd. B: regelmatig (minstens de helft van de jaren, maar niet recent, of in minstens 3 jaren). C: in 1 of 2 jaren. D: staat in je samenvatting maar werd nog nooit gevraagd. Meer dan 5 jaar niet meer gevraagd = één niveau lager. Bij vakken met maar 2 of 3 examenjaren is A ruimer en B leeg. De plaats in de lesstof verwijst naar je eigen samenvatting, en D-concepten zijn een inschatting van wat examenwaardig is. Vakken zonder eigen samenvatting ({ZONDER_SAMENVATTING[opleiding]}) hebben geen D en geen verwijzing naar de lesstof.</dd>
           <dt>Lees letterlijk als ondergrens</dt><dd>Reconstructies verschillen in woordkeuze en zijn vaak onvolledig, dus een vraag die letterlijk terugkwam, valt soms onder "zelfde concept". Het totaal (letterlijk plus concept) is het betrouwbaarste cijfer. De beoordelingen zijn door een taalmodel gedaan en niet allemaal nagekeken.</dd>
           <dt>Weggelaten</dt><dd>{weggelaten} Partims met minder dan drie vragen in de recente examens staan niet in de partimtabel.</dd>
         </dl>

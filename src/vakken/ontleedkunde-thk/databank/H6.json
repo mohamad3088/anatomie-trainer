@@ -1,0 +1,5067 @@
+{
+  "hoofdstuk": "H6",
+  "entiteiten": [
+    {
+      "id": "w-c4",
+      "naam": "C4",
+      "synoniemen": [],
+      "soort": "wervel",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H6",
+      "bron": "H6 › A. carotis communis",
+      "buitenExamen": false
+    },
+    {
+      "id": "w-c6",
+      "naam": "C6",
+      "synoniemen": [],
+      "soort": "wervel",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H6",
+      "bron": "H6 › A. carotis communis",
+      "buitenExamen": false
+    },
+    {
+      "id": "w-t4",
+      "naam": "T4",
+      "synoniemen": [],
+      "soort": "wervel",
+      "regio": "lichaam",
+      "hoofdstuk": "H6",
+      "bron": "H6 › Aorta abdominalis en bekken",
+      "buitenExamen": false
+    },
+    {
+      "id": "w-l1",
+      "naam": "L1",
+      "synoniemen": [],
+      "soort": "wervel",
+      "regio": "lichaam",
+      "hoofdstuk": "H6",
+      "bron": "H6 › Aorta abdominalis en bekken",
+      "buitenExamen": false
+    },
+    {
+      "id": "w-l2",
+      "naam": "L2",
+      "synoniemen": [],
+      "soort": "wervel",
+      "regio": "lichaam",
+      "hoofdstuk": "H6",
+      "bron": "H6 › Aorta abdominalis en bekken",
+      "buitenExamen": false
+    },
+    {
+      "id": "w-l3",
+      "naam": "L3",
+      "synoniemen": [],
+      "soort": "wervel",
+      "regio": "lichaam",
+      "hoofdstuk": "H6",
+      "bron": "H6 › Aorta abdominalis en bekken",
+      "buitenExamen": false
+    },
+    {
+      "id": "w-l4",
+      "naam": "L4",
+      "synoniemen": [],
+      "soort": "wervel",
+      "regio": "lichaam",
+      "hoofdstuk": "H6",
+      "bron": "H6 › Aorta abdominalis en bekken",
+      "buitenExamen": false
+    },
+    {
+      "id": "w-l5",
+      "naam": "L5",
+      "synoniemen": [],
+      "soort": "wervel",
+      "regio": "lichaam",
+      "hoofdstuk": "H6",
+      "bron": "H6 › Aorta abdominalis en bekken",
+      "buitenExamen": false
+    },
+    {
+      "id": "r-hart",
+      "naam": "hart",
+      "synoniemen": [
+        "cor"
+      ],
+      "soort": "regio",
+      "regio": "lichaam",
+      "hoofdstuk": "H6",
+      "bron": "H6 › Ligging",
+      "buitenExamen": false
+    },
+    {
+      "id": "r-apex-cordis",
+      "naam": "apex cordis",
+      "synoniemen": [
+        "hartpunt"
+      ],
+      "soort": "regio",
+      "regio": "lichaam",
+      "hoofdstuk": "H6",
+      "bron": "H6 › Ligging",
+      "buitenExamen": false
+    },
+    {
+      "id": "r-basis-cordis",
+      "naam": "basis cordis",
+      "synoniemen": [],
+      "soort": "regio",
+      "regio": "lichaam",
+      "hoofdstuk": "H6",
+      "bron": "H6 › Ligging",
+      "buitenExamen": false
+    },
+    {
+      "id": "r-rechter-atrium",
+      "naam": "rechter atrium",
+      "synoniemen": [
+        "rechter voorkamer"
+      ],
+      "soort": "regio",
+      "regio": "lichaam",
+      "hoofdstuk": "H6",
+      "bron": "H6 › De bloedstroom door het hart en de kleppen",
+      "buitenExamen": false
+    },
+    {
+      "id": "r-rechter-ventrikel",
+      "naam": "rechter ventrikel",
+      "synoniemen": [
+        "rechter kamer"
+      ],
+      "soort": "regio",
+      "regio": "lichaam",
+      "hoofdstuk": "H6",
+      "bron": "H6 › De bloedstroom door het hart en de kleppen",
+      "buitenExamen": false
+    },
+    {
+      "id": "r-linker-atrium",
+      "naam": "linker atrium",
+      "synoniemen": [
+        "linker voorkamer"
+      ],
+      "soort": "regio",
+      "regio": "lichaam",
+      "hoofdstuk": "H6",
+      "bron": "H6 › De bloedstroom door het hart en de kleppen",
+      "buitenExamen": false
+    },
+    {
+      "id": "r-linker-ventrikel",
+      "naam": "linker ventrikel",
+      "synoniemen": [
+        "linker kamer"
+      ],
+      "soort": "regio",
+      "regio": "lichaam",
+      "hoofdstuk": "H6",
+      "bron": "H6 › De bloedstroom door het hart en de kleppen",
+      "buitenExamen": false
+    },
+    {
+      "id": "k-tricuspidalis",
+      "naam": "valva tricuspidalis",
+      "synoniemen": [
+        "tricuspidalisklep",
+        "tricuspidalis"
+      ],
+      "soort": "klep",
+      "regio": "lichaam",
+      "hoofdstuk": "H6",
+      "bron": "H6 › De bloedstroom door het hart en de kleppen",
+      "buitenExamen": false
+    },
+    {
+      "id": "k-pulmonalis",
+      "naam": "valva trunci pulmonalis",
+      "synoniemen": [
+        "pulmonalisklep"
+      ],
+      "soort": "klep",
+      "regio": "lichaam",
+      "hoofdstuk": "H6",
+      "bron": "H6 › De bloedstroom door het hart en de kleppen",
+      "buitenExamen": false
+    },
+    {
+      "id": "k-mitralis",
+      "naam": "valva mitralis",
+      "synoniemen": [
+        "mitralisklep",
+        "valva bicuspidalis",
+        "bicuspidalis"
+      ],
+      "soort": "klep",
+      "regio": "lichaam",
+      "hoofdstuk": "H6",
+      "bron": "H6 › De bloedstroom door het hart en de kleppen",
+      "buitenExamen": false
+    },
+    {
+      "id": "k-aortae",
+      "naam": "valva aortae",
+      "synoniemen": [
+        "aortaklep"
+      ],
+      "soort": "klep",
+      "regio": "lichaam",
+      "hoofdstuk": "H6",
+      "bron": "H6 › De bloedstroom door het hart en de kleppen",
+      "buitenExamen": false
+    },
+    {
+      "id": "r-chordae-tendineae",
+      "naam": "chordae tendineae",
+      "synoniemen": [],
+      "soort": "regio",
+      "regio": "lichaam",
+      "hoofdstuk": "H6",
+      "bron": "H6 › De bloedstroom door het hart en de kleppen",
+      "buitenExamen": false
+    },
+    {
+      "id": "r-papillaire-spieren",
+      "naam": "papillaire spiertjes",
+      "synoniemen": [
+        "mm. papillares"
+      ],
+      "soort": "regio",
+      "regio": "lichaam",
+      "hoofdstuk": "H6",
+      "bron": "H6 › De bloedstroom door het hart en de kleppen",
+      "buitenExamen": false
+    },
+    {
+      "id": "r-nodus-sinuatrialis",
+      "naam": "nodus sinuatrialis",
+      "synoniemen": [
+        "sinusknoop"
+      ],
+      "soort": "regio",
+      "regio": "lichaam",
+      "hoofdstuk": "H6",
+      "bron": "H6 › Prikkelgeleiding",
+      "buitenExamen": false
+    },
+    {
+      "id": "r-nodus-atrioventricularis",
+      "naam": "nodus atrioventricularis",
+      "synoniemen": [
+        "AV-knoop"
+      ],
+      "soort": "regio",
+      "regio": "lichaam",
+      "hoofdstuk": "H6",
+      "bron": "H6 › Prikkelgeleiding",
+      "buitenExamen": false
+    },
+    {
+      "id": "r-bundel-van-his",
+      "naam": "bundel van His",
+      "synoniemen": [],
+      "soort": "regio",
+      "regio": "lichaam",
+      "hoofdstuk": "H6",
+      "bron": "H6 › Prikkelgeleiding",
+      "buitenExamen": false
+    },
+    {
+      "id": "op-sulcus-coronarius",
+      "naam": "sulcus coronarius",
+      "synoniemen": [],
+      "soort": "opening",
+      "regio": "lichaam",
+      "hoofdstuk": "H6",
+      "bron": "H6 › Ligging",
+      "buitenExamen": false
+    },
+    {
+      "id": "op-sulcus-interventricularis",
+      "naam": "sulcus interventricularis",
+      "synoniemen": [],
+      "soort": "opening",
+      "regio": "lichaam",
+      "hoofdstuk": "H6",
+      "bron": "H6 › Ligging",
+      "buitenExamen": false
+    },
+    {
+      "id": "op-sulcus-interatrialis",
+      "naam": "sulcus interatrialis",
+      "synoniemen": [],
+      "soort": "opening",
+      "regio": "lichaam",
+      "hoofdstuk": "H6",
+      "bron": "H6 › Ligging",
+      "buitenExamen": false
+    },
+    {
+      "id": "r-pericard",
+      "naam": "pericard",
+      "synoniemen": [
+        "hartzakje",
+        "pericardium"
+      ],
+      "soort": "regio",
+      "regio": "lichaam",
+      "hoofdstuk": "H6",
+      "bron": "H6 › Pericard",
+      "buitenExamen": false
+    },
+    {
+      "id": "r-pericard-visceraal",
+      "naam": "visceraal pericard",
+      "synoniemen": [
+        "epicard"
+      ],
+      "soort": "regio",
+      "regio": "lichaam",
+      "hoofdstuk": "H6",
+      "bron": "H6 › Pericard",
+      "buitenExamen": false
+    },
+    {
+      "id": "r-pericard-parietaal",
+      "naam": "pariëtaal pericard",
+      "synoniemen": [],
+      "soort": "regio",
+      "regio": "lichaam",
+      "hoofdstuk": "H6",
+      "bron": "H6 › Pericard",
+      "buitenExamen": false
+    },
+    {
+      "id": "r-pericardiale-ruimte",
+      "naam": "pericardiale ruimte",
+      "synoniemen": [],
+      "soort": "regio",
+      "regio": "lichaam",
+      "hoofdstuk": "H6",
+      "bron": "H6 › Pericard",
+      "buitenExamen": false
+    },
+    {
+      "id": "r-pericard-fibreus",
+      "naam": "fibreus pericard",
+      "synoniemen": [],
+      "soort": "regio",
+      "regio": "lichaam",
+      "hoofdstuk": "H6",
+      "bron": "H6 › Pericard",
+      "buitenExamen": false
+    },
+    {
+      "id": "a-truncus-pulmonalis",
+      "naam": "truncus pulmonalis",
+      "synoniemen": [],
+      "soort": "arterie",
+      "regio": "lichaam",
+      "hoofdstuk": "H6",
+      "bron": "H6 › De bloedstroom door het hart en de kleppen",
+      "buitenExamen": false
+    },
+    {
+      "id": "a-pulmonalis-dextra",
+      "naam": "a. pulmonalis dextra",
+      "synoniemen": [
+        "arteria pulmonalis dextra"
+      ],
+      "soort": "arterie",
+      "regio": "lichaam",
+      "hoofdstuk": "H6",
+      "bron": "H6 › De bloedstroom door het hart en de kleppen",
+      "buitenExamen": false
+    },
+    {
+      "id": "a-pulmonalis-sinistra",
+      "naam": "a. pulmonalis sinistra",
+      "synoniemen": [
+        "arteria pulmonalis sinistra"
+      ],
+      "soort": "arterie",
+      "regio": "lichaam",
+      "hoofdstuk": "H6",
+      "bron": "H6 › De bloedstroom door het hart en de kleppen",
+      "buitenExamen": false
+    },
+    {
+      "id": "a-pulmonales",
+      "naam": "aa. pulmonales",
+      "synoniemen": [
+        "arteriae pulmonales",
+        "longslagaders"
+      ],
+      "soort": "arterie",
+      "regio": "lichaam",
+      "hoofdstuk": "H6",
+      "bron": "H6 › Arterie of vene: een kwestie van richting",
+      "buitenExamen": false
+    },
+    {
+      "id": "v-pulmonales",
+      "naam": "vv. pulmonales",
+      "synoniemen": [
+        "venae pulmonales",
+        "longaders"
+      ],
+      "soort": "vene",
+      "regio": "lichaam",
+      "hoofdstuk": "H6",
+      "bron": "H6 › Arterie of vene: een kwestie van richting",
+      "buitenExamen": false
+    },
+    {
+      "id": "a-aorta",
+      "naam": "aorta",
+      "synoniemen": [],
+      "soort": "arterie",
+      "regio": "lichaam",
+      "hoofdstuk": "H6",
+      "bron": "H6 › De aorta",
+      "buitenExamen": false
+    },
+    {
+      "id": "a-aorta-ascendens",
+      "naam": "aorta ascendens",
+      "synoniemen": [],
+      "soort": "arterie",
+      "regio": "lichaam",
+      "hoofdstuk": "H6",
+      "bron": "H6 › De aorta",
+      "buitenExamen": false
+    },
+    {
+      "id": "a-arcus-aortae",
+      "naam": "arcus aortae",
+      "synoniemen": [
+        "aortaboog"
+      ],
+      "soort": "arterie",
+      "regio": "lichaam",
+      "hoofdstuk": "H6",
+      "bron": "H6 › De aorta",
+      "buitenExamen": false
+    },
+    {
+      "id": "a-aorta-descendens",
+      "naam": "aorta descendens",
+      "synoniemen": [],
+      "soort": "arterie",
+      "regio": "lichaam",
+      "hoofdstuk": "H6",
+      "bron": "H6 › De aorta",
+      "buitenExamen": false
+    },
+    {
+      "id": "a-aorta-thoracica",
+      "naam": "aorta thoracica",
+      "synoniemen": [],
+      "soort": "arterie",
+      "regio": "lichaam",
+      "hoofdstuk": "H6",
+      "bron": "H6 › De aorta",
+      "buitenExamen": false
+    },
+    {
+      "id": "a-aorta-abdominalis",
+      "naam": "aorta abdominalis",
+      "synoniemen": [],
+      "soort": "arterie",
+      "regio": "lichaam",
+      "hoofdstuk": "H6",
+      "bron": "H6 › Aorta abdominalis en bekken",
+      "buitenExamen": false
+    },
+    {
+      "id": "op-hiatus-aorticus",
+      "naam": "hiatus aorticus",
+      "synoniemen": [],
+      "soort": "opening",
+      "regio": "lichaam",
+      "hoofdstuk": "H6",
+      "bron": "H6 › De aorta",
+      "buitenExamen": false
+    },
+    {
+      "id": "a-intercostales",
+      "naam": "aa. intercostales",
+      "synoniemen": [
+        "arteriae intercostales"
+      ],
+      "soort": "arterie",
+      "regio": "lichaam",
+      "hoofdstuk": "H6",
+      "bron": "H6 › De aorta",
+      "buitenExamen": false
+    },
+    {
+      "id": "a-coronaria-dextra",
+      "naam": "a. coronaria dextra",
+      "synoniemen": [
+        "arteria coronaria dextra",
+        "rechter kransslagader"
+      ],
+      "soort": "arterie",
+      "regio": "lichaam",
+      "hoofdstuk": "H6",
+      "bron": "H6 › Kransslagaders",
+      "buitenExamen": false
+    },
+    {
+      "id": "a-coronaria-sinistra",
+      "naam": "a. coronaria sinistra",
+      "synoniemen": [
+        "arteria coronaria sinistra",
+        "linker kransslagader"
+      ],
+      "soort": "arterie",
+      "regio": "lichaam",
+      "hoofdstuk": "H6",
+      "bron": "H6 › Kransslagaders",
+      "buitenExamen": false
+    },
+    {
+      "id": "a-ramus-circumflexus",
+      "naam": "ramus circumflexus",
+      "synoniemen": [
+        "r. circumflexus"
+      ],
+      "soort": "arterie",
+      "regio": "lichaam",
+      "hoofdstuk": "H6",
+      "bron": "H6 › Kransslagaders",
+      "buitenExamen": false
+    },
+    {
+      "id": "a-truncus-brachiocephalicus",
+      "naam": "truncus brachiocephalicus",
+      "synoniemen": [],
+      "soort": "arterie",
+      "regio": "lichaam",
+      "hoofdstuk": "H6",
+      "bron": "H6 › De aorta",
+      "buitenExamen": false
+    },
+    {
+      "id": "a-carotis-communis",
+      "naam": "a. carotis communis",
+      "synoniemen": [
+        "arteria carotis communis"
+      ],
+      "soort": "arterie",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H6",
+      "bron": "H6 › A. carotis communis",
+      "buitenExamen": false
+    },
+    {
+      "id": "a-carotis-interna",
+      "naam": "a. carotis interna",
+      "synoniemen": [
+        "arteria carotis interna"
+      ],
+      "soort": "arterie",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H6",
+      "bron": "H6 › A. carotis interna",
+      "buitenExamen": false
+    },
+    {
+      "id": "a-carotis-externa",
+      "naam": "a. carotis externa",
+      "synoniemen": [
+        "arteria carotis externa"
+      ],
+      "soort": "arterie",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H6",
+      "bron": "H6 › A. carotis externa",
+      "buitenExamen": false
+    },
+    {
+      "id": "r-sinus-caroticus",
+      "naam": "sinus caroticus",
+      "synoniemen": [],
+      "soort": "regio",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H6",
+      "bron": "H6 › A. carotis communis",
+      "buitenExamen": false
+    },
+    {
+      "id": "op-canalis-caroticus",
+      "naam": "canalis caroticus",
+      "synoniemen": [],
+      "soort": "opening",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H6",
+      "bron": "H6 › A. carotis interna",
+      "buitenExamen": false
+    },
+    {
+      "id": "r-sinus-cavernosus",
+      "naam": "sinus cavernosus",
+      "synoniemen": [],
+      "soort": "regio",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H6",
+      "bron": "H6 › A. carotis interna",
+      "buitenExamen": false
+    },
+    {
+      "id": "a-ophthalmica",
+      "naam": "a. ophthalmica",
+      "synoniemen": [
+        "arteria ophthalmica"
+      ],
+      "soort": "arterie",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H6",
+      "bron": "H6 › A. carotis interna",
+      "buitenExamen": false
+    },
+    {
+      "id": "op-canalis-opticus",
+      "naam": "canalis opticus",
+      "synoniemen": [],
+      "soort": "opening",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H6",
+      "bron": "H6 › A. carotis interna",
+      "buitenExamen": false
+    },
+    {
+      "id": "a-cerebri-anterior",
+      "naam": "a. cerebri anterior",
+      "synoniemen": [
+        "arteria cerebri anterior",
+        "aa. cerebri anteriores"
+      ],
+      "soort": "arterie",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H6",
+      "bron": "H6 › A. carotis interna",
+      "buitenExamen": false
+    },
+    {
+      "id": "a-cerebri-media",
+      "naam": "a. cerebri media",
+      "synoniemen": [
+        "arteria cerebri media"
+      ],
+      "soort": "arterie",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H6",
+      "bron": "H6 › A. carotis interna",
+      "buitenExamen": false
+    },
+    {
+      "id": "a-dorsalis-nasi",
+      "naam": "a. dorsalis nasi",
+      "synoniemen": [
+        "arteria dorsalis nasi"
+      ],
+      "soort": "arterie",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H6",
+      "bron": "H6 › A. carotis externa",
+      "buitenExamen": false
+    },
+    {
+      "id": "a-thyroidea-superior",
+      "naam": "a. thyroidea superior",
+      "synoniemen": [
+        "arteria thyroidea superior"
+      ],
+      "soort": "arterie",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H6",
+      "bron": "H6 › A. carotis externa",
+      "buitenExamen": false
+    },
+    {
+      "id": "a-laryngea-superior",
+      "naam": "a. laryngea superior",
+      "synoniemen": [
+        "arteria laryngea superior"
+      ],
+      "soort": "arterie",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H6",
+      "bron": "H6 › A. carotis externa",
+      "buitenExamen": false
+    },
+    {
+      "id": "a-lingualis",
+      "naam": "a. lingualis",
+      "synoniemen": [
+        "arteria lingualis"
+      ],
+      "soort": "arterie",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H6",
+      "bron": "H6 › A. carotis externa",
+      "buitenExamen": false
+    },
+    {
+      "id": "a-rami-dorsales-linguae",
+      "naam": "rr. dorsales linguae",
+      "synoniemen": [
+        "rami dorsales linguae"
+      ],
+      "soort": "arterie",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H6",
+      "bron": "H6 › A. carotis externa",
+      "buitenExamen": false
+    },
+    {
+      "id": "a-sublingualis",
+      "naam": "a. sublingualis",
+      "synoniemen": [
+        "arteria sublingualis"
+      ],
+      "soort": "arterie",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H6",
+      "bron": "H6 › A. carotis externa",
+      "buitenExamen": false
+    },
+    {
+      "id": "a-profunda-linguae",
+      "naam": "a. profunda linguae",
+      "synoniemen": [
+        "arteria profunda linguae"
+      ],
+      "soort": "arterie",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H6",
+      "bron": "H6 › A. carotis externa",
+      "buitenExamen": false
+    },
+    {
+      "id": "a-facialis",
+      "naam": "a. facialis",
+      "synoniemen": [
+        "arteria facialis"
+      ],
+      "soort": "arterie",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H6",
+      "bron": "H6 › A. carotis externa",
+      "buitenExamen": false
+    },
+    {
+      "id": "a-angularis",
+      "naam": "a. angularis",
+      "synoniemen": [
+        "arteria angularis"
+      ],
+      "soort": "arterie",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H6",
+      "bron": "H6 › A. carotis externa",
+      "buitenExamen": false
+    },
+    {
+      "id": "a-palatina-ascendens",
+      "naam": "a. palatina ascendens",
+      "synoniemen": [
+        "arteria palatina ascendens"
+      ],
+      "soort": "arterie",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H6",
+      "bron": "H6 › A. carotis externa",
+      "buitenExamen": false
+    },
+    {
+      "id": "a-submentalis",
+      "naam": "a. submentalis",
+      "synoniemen": [
+        "arteria submentalis"
+      ],
+      "soort": "arterie",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H6",
+      "bron": "H6 › A. carotis externa",
+      "buitenExamen": false
+    },
+    {
+      "id": "a-labialis-inferior",
+      "naam": "a. labialis inferior",
+      "synoniemen": [
+        "arteria labialis inferior"
+      ],
+      "soort": "arterie",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H6",
+      "bron": "H6 › A. carotis externa",
+      "buitenExamen": false
+    },
+    {
+      "id": "a-labialis-superior",
+      "naam": "a. labialis superior",
+      "synoniemen": [
+        "arteria labialis superior"
+      ],
+      "soort": "arterie",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H6",
+      "bron": "H6 › A. carotis externa",
+      "buitenExamen": false
+    },
+    {
+      "id": "a-pharyngea-ascendens",
+      "naam": "a. pharyngea ascendens",
+      "synoniemen": [
+        "arteria pharyngea ascendens"
+      ],
+      "soort": "arterie",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H6",
+      "bron": "H6 › A. carotis externa",
+      "buitenExamen": false
+    },
+    {
+      "id": "a-occipitalis",
+      "naam": "a. occipitalis",
+      "synoniemen": [
+        "arteria occipitalis"
+      ],
+      "soort": "arterie",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H6",
+      "bron": "H6 › A. carotis externa",
+      "buitenExamen": false
+    },
+    {
+      "id": "op-sulcus-arteriae-occipitalis",
+      "naam": "sulcus arteriae occipitalis",
+      "synoniemen": [],
+      "soort": "opening",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H6",
+      "bron": "H6 › A. carotis externa",
+      "buitenExamen": false
+    },
+    {
+      "id": "a-auricularis-posterior",
+      "naam": "a. auricularis posterior",
+      "synoniemen": [
+        "arteria auricularis posterior"
+      ],
+      "soort": "arterie",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H6",
+      "bron": "H6 › A. carotis externa",
+      "buitenExamen": false
+    },
+    {
+      "id": "a-stylomastoidea",
+      "naam": "a. stylomastoidea",
+      "synoniemen": [
+        "arteria stylomastoidea"
+      ],
+      "soort": "arterie",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H6",
+      "bron": "H6 › A. carotis externa",
+      "buitenExamen": false
+    },
+    {
+      "id": "op-foramen-stylomastoideum",
+      "naam": "foramen stylomastoideum",
+      "synoniemen": [],
+      "soort": "opening",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H6",
+      "bron": "H6 › A. carotis externa",
+      "buitenExamen": false
+    },
+    {
+      "id": "a-temporalis-superficialis",
+      "naam": "a. temporalis superficialis",
+      "synoniemen": [
+        "arteria temporalis superficialis"
+      ],
+      "soort": "arterie",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H6",
+      "bron": "H6 › A. carotis externa",
+      "buitenExamen": false
+    },
+    {
+      "id": "a-maxillaris",
+      "naam": "a. maxillaris",
+      "synoniemen": [
+        "arteria maxillaris"
+      ],
+      "soort": "arterie",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H6",
+      "bron": "H6 › A. maxillaris",
+      "buitenExamen": false
+    },
+    {
+      "id": "a-auricularis-profunda",
+      "naam": "a. auricularis profunda",
+      "synoniemen": [
+        "arteria auricularis profunda"
+      ],
+      "soort": "arterie",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H6",
+      "bron": "H6 › A. maxillaris",
+      "buitenExamen": false
+    },
+    {
+      "id": "a-tympanica-anterior",
+      "naam": "a. tympanica anterior",
+      "synoniemen": [
+        "arteria tympanica anterior"
+      ],
+      "soort": "arterie",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H6",
+      "bron": "H6 › A. maxillaris",
+      "buitenExamen": false
+    },
+    {
+      "id": "op-fissura-petrotympanica",
+      "naam": "fissura petrotympanica",
+      "synoniemen": [],
+      "soort": "opening",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H6",
+      "bron": "H6 › A. maxillaris",
+      "buitenExamen": false
+    },
+    {
+      "id": "a-meningea-media",
+      "naam": "a. meningea media",
+      "synoniemen": [
+        "arteria meningea media"
+      ],
+      "soort": "arterie",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H6",
+      "bron": "H6 › A. maxillaris",
+      "buitenExamen": false
+    },
+    {
+      "id": "op-foramen-spinosum",
+      "naam": "foramen spinosum",
+      "synoniemen": [],
+      "soort": "opening",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H6",
+      "bron": "H6 › A. maxillaris",
+      "buitenExamen": false
+    },
+    {
+      "id": "a-alveolaris-inferior",
+      "naam": "a. alveolaris inferior",
+      "synoniemen": [
+        "arteria alveolaris inferior"
+      ],
+      "soort": "arterie",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H6",
+      "bron": "H6 › A. maxillaris",
+      "buitenExamen": false
+    },
+    {
+      "id": "op-foramen-mandibulae",
+      "naam": "foramen mandibulae",
+      "synoniemen": [],
+      "soort": "opening",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H6",
+      "bron": "H6 › A. maxillaris",
+      "buitenExamen": false
+    },
+    {
+      "id": "op-canalis-mandibulae",
+      "naam": "canalis mandibulae",
+      "synoniemen": [],
+      "soort": "opening",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H6",
+      "bron": "H6 › A. maxillaris",
+      "buitenExamen": false
+    },
+    {
+      "id": "op-foramen-mentale",
+      "naam": "foramen mentale",
+      "synoniemen": [],
+      "soort": "opening",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H6",
+      "bron": "H6 › A. maxillaris",
+      "buitenExamen": false
+    },
+    {
+      "id": "a-mentalis",
+      "naam": "a. mentalis",
+      "synoniemen": [
+        "arteria mentalis"
+      ],
+      "soort": "arterie",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H6",
+      "bron": "H6 › A. maxillaris",
+      "buitenExamen": false
+    },
+    {
+      "id": "a-ramus-mylohyoideus",
+      "naam": "r. mylohyoideus",
+      "synoniemen": [
+        "ramus mylohyoideus"
+      ],
+      "soort": "arterie",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H6",
+      "bron": "H6 › A. maxillaris",
+      "buitenExamen": false
+    },
+    {
+      "id": "a-masseterica",
+      "naam": "a. masseterica",
+      "synoniemen": [
+        "arteria masseterica"
+      ],
+      "soort": "arterie",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H6",
+      "bron": "H6 › A. maxillaris",
+      "buitenExamen": false
+    },
+    {
+      "id": "op-incisura-mandibulae",
+      "naam": "incisura mandibulae",
+      "synoniemen": [],
+      "soort": "opening",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H6",
+      "bron": "H6 › A. maxillaris",
+      "buitenExamen": false
+    },
+    {
+      "id": "a-buccalis",
+      "naam": "a. buccalis",
+      "synoniemen": [
+        "arteria buccalis"
+      ],
+      "soort": "arterie",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H6",
+      "bron": "H6 › A. maxillaris",
+      "buitenExamen": false
+    },
+    {
+      "id": "a-temporales-profundae",
+      "naam": "aa. temporales profundae",
+      "synoniemen": [
+        "arteriae temporales profundae"
+      ],
+      "soort": "arterie",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H6",
+      "bron": "H6 › A. maxillaris",
+      "buitenExamen": false
+    },
+    {
+      "id": "a-alveolaris-superior-posterior",
+      "naam": "a. alveolaris superior posterior",
+      "synoniemen": [
+        "arteria alveolaris superior posterior"
+      ],
+      "soort": "arterie",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H6",
+      "bron": "H6 › A. maxillaris",
+      "buitenExamen": false
+    },
+    {
+      "id": "a-infraorbitalis",
+      "naam": "a. infraorbitalis",
+      "synoniemen": [
+        "arteria infraorbitalis"
+      ],
+      "soort": "arterie",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H6",
+      "bron": "H6 › A. maxillaris",
+      "buitenExamen": false
+    },
+    {
+      "id": "op-fissura-orbitalis-inferior",
+      "naam": "fissura orbitalis inferior",
+      "synoniemen": [],
+      "soort": "opening",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H6",
+      "bron": "H6 › A. maxillaris",
+      "buitenExamen": false
+    },
+    {
+      "id": "op-sulcus-infraorbitalis",
+      "naam": "sulcus infraorbitalis",
+      "synoniemen": [],
+      "soort": "opening",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H6",
+      "bron": "H6 › A. maxillaris",
+      "buitenExamen": false
+    },
+    {
+      "id": "op-canalis-infraorbitalis",
+      "naam": "canalis infraorbitalis",
+      "synoniemen": [],
+      "soort": "opening",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H6",
+      "bron": "H6 › A. maxillaris",
+      "buitenExamen": false
+    },
+    {
+      "id": "op-foramen-infraorbitale",
+      "naam": "foramen infraorbitale",
+      "synoniemen": [],
+      "soort": "opening",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H6",
+      "bron": "H6 › A. maxillaris",
+      "buitenExamen": false
+    },
+    {
+      "id": "a-alveolares-superiores-anteriores",
+      "naam": "aa. alveolares superiores anteriores",
+      "synoniemen": [
+        "arteriae alveolares superiores anteriores"
+      ],
+      "soort": "arterie",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H6",
+      "bron": "H6 › A. maxillaris",
+      "buitenExamen": false
+    },
+    {
+      "id": "a-palatina-descendens",
+      "naam": "a. palatina descendens",
+      "synoniemen": [
+        "arteria palatina descendens"
+      ],
+      "soort": "arterie",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H6",
+      "bron": "H6 › A. maxillaris",
+      "buitenExamen": false
+    },
+    {
+      "id": "op-canalis-palatinus-major",
+      "naam": "canalis palatinus major",
+      "synoniemen": [],
+      "soort": "opening",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H6",
+      "bron": "H6 › A. maxillaris",
+      "buitenExamen": false
+    },
+    {
+      "id": "op-foramen-palatinum-majus",
+      "naam": "foramen palatinum majus",
+      "synoniemen": [],
+      "soort": "opening",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H6",
+      "bron": "H6 › A. maxillaris",
+      "buitenExamen": false
+    },
+    {
+      "id": "op-sulcus-palatinus",
+      "naam": "sulcus palatinus",
+      "synoniemen": [],
+      "soort": "opening",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H6",
+      "bron": "H6 › A. maxillaris",
+      "buitenExamen": false
+    },
+    {
+      "id": "a-palatina-major",
+      "naam": "a. palatina major",
+      "synoniemen": [
+        "arteria palatina major",
+        "a. palatina"
+      ],
+      "soort": "arterie",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H6",
+      "bron": "H6 › A. maxillaris",
+      "buitenExamen": false
+    },
+    {
+      "id": "a-palatinae-minores",
+      "naam": "aa. palatinae minores",
+      "synoniemen": [
+        "arteriae palatinae minores"
+      ],
+      "soort": "arterie",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H6",
+      "bron": "H6 › A. maxillaris",
+      "buitenExamen": false
+    },
+    {
+      "id": "a-sphenopalatina",
+      "naam": "a. sphenopalatina",
+      "synoniemen": [
+        "arteria sphenopalatina"
+      ],
+      "soort": "arterie",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H6",
+      "bron": "H6 › A. maxillaris",
+      "buitenExamen": false
+    },
+    {
+      "id": "op-foramen-sphenopalatinum",
+      "naam": "foramen sphenopalatinum",
+      "synoniemen": [],
+      "soort": "opening",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H6",
+      "bron": "H6 › A. maxillaris",
+      "buitenExamen": false
+    },
+    {
+      "id": "a-subclavia",
+      "naam": "a. subclavia",
+      "synoniemen": [
+        "arteria subclavia"
+      ],
+      "soort": "arterie",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H6",
+      "bron": "H6 › A. subclavia",
+      "buitenExamen": false
+    },
+    {
+      "id": "a-vertebralis",
+      "naam": "a. vertebralis",
+      "synoniemen": [
+        "arteria vertebralis"
+      ],
+      "soort": "arterie",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H6",
+      "bron": "H6 › A. subclavia",
+      "buitenExamen": false
+    },
+    {
+      "id": "op-foramina-transversaria",
+      "naam": "foramina transversaria",
+      "synoniemen": [
+        "foramen transversarium"
+      ],
+      "soort": "opening",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H6",
+      "bron": "H6 › A. subclavia",
+      "buitenExamen": false
+    },
+    {
+      "id": "op-sulcus-arteriae-vertebralis",
+      "naam": "sulcus arteriae vertebralis",
+      "synoniemen": [],
+      "soort": "opening",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H6",
+      "bron": "H6 › A. subclavia",
+      "buitenExamen": false
+    },
+    {
+      "id": "op-foramen-magnum",
+      "naam": "foramen magnum",
+      "synoniemen": [],
+      "soort": "opening",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H6",
+      "bron": "H6 › A. subclavia",
+      "buitenExamen": false
+    },
+    {
+      "id": "a-basilaris",
+      "naam": "a. basilaris",
+      "synoniemen": [
+        "arteria basilaris"
+      ],
+      "soort": "arterie",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H6",
+      "bron": "H6 › A. subclavia",
+      "buitenExamen": false
+    },
+    {
+      "id": "a-truncus-thyrocervicalis",
+      "naam": "truncus thyrocervicalis",
+      "synoniemen": [],
+      "soort": "arterie",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H6",
+      "bron": "H6 › A. subclavia",
+      "buitenExamen": false
+    },
+    {
+      "id": "a-thyroidea-inferior",
+      "naam": "a. thyroidea inferior",
+      "synoniemen": [
+        "arteria thyroidea inferior"
+      ],
+      "soort": "arterie",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H6",
+      "bron": "H6 › A. subclavia",
+      "buitenExamen": false
+    },
+    {
+      "id": "a-laryngea-inferior",
+      "naam": "a. laryngea inferior",
+      "synoniemen": [
+        "arteria laryngea inferior"
+      ],
+      "soort": "arterie",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H6",
+      "bron": "H6 › A. subclavia",
+      "buitenExamen": false
+    },
+    {
+      "id": "a-transversa-colli",
+      "naam": "a. transversa colli",
+      "synoniemen": [
+        "arteria transversa colli"
+      ],
+      "soort": "arterie",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H6",
+      "bron": "H6 › A. subclavia",
+      "buitenExamen": false
+    },
+    {
+      "id": "a-thoracica-interna",
+      "naam": "a. thoracica interna",
+      "synoniemen": [
+        "arteria thoracica interna"
+      ],
+      "soort": "arterie",
+      "regio": "lichaam",
+      "hoofdstuk": "H6",
+      "bron": "H6 › A. subclavia",
+      "buitenExamen": false
+    },
+    {
+      "id": "a-epigastrica-superior",
+      "naam": "a. epigastrica superior",
+      "synoniemen": [
+        "arteria epigastrica superior"
+      ],
+      "soort": "arterie",
+      "regio": "lichaam",
+      "hoofdstuk": "H6",
+      "bron": "H6 › A. subclavia",
+      "buitenExamen": false
+    },
+    {
+      "id": "r-circulus-arteriosus-willisi",
+      "naam": "circulus arteriosus van Willis",
+      "synoniemen": [
+        "cirkel van Willis",
+        "circulus van Willis"
+      ],
+      "soort": "regio",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H6",
+      "bron": "H6 › Circulus arteriosus van Willis",
+      "buitenExamen": false
+    },
+    {
+      "id": "a-cerebri-posterior",
+      "naam": "a. cerebri posterior",
+      "synoniemen": [
+        "arteria cerebri posterior",
+        "aa. cerebri posteriores"
+      ],
+      "soort": "arterie",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H6",
+      "bron": "H6 › Circulus arteriosus van Willis",
+      "buitenExamen": false
+    },
+    {
+      "id": "a-communicans-posterior",
+      "naam": "a. communicans posterior",
+      "synoniemen": [
+        "arteria communicans posterior",
+        "aa. communicantes posteriores"
+      ],
+      "soort": "arterie",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H6",
+      "bron": "H6 › Circulus arteriosus van Willis",
+      "buitenExamen": false
+    },
+    {
+      "id": "a-communicans-anterior",
+      "naam": "a. communicans anterior",
+      "synoniemen": [
+        "arteria communicans anterior"
+      ],
+      "soort": "arterie",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H6",
+      "bron": "H6 › Circulus arteriosus van Willis",
+      "buitenExamen": false
+    },
+    {
+      "id": "a-axillaris",
+      "naam": "a. axillaris",
+      "synoniemen": [
+        "arteria axillaris"
+      ],
+      "soort": "arterie",
+      "regio": "lichaam",
+      "hoofdstuk": "H6",
+      "bron": "H6 › A. subclavia",
+      "buitenExamen": false
+    },
+    {
+      "id": "a-brachialis",
+      "naam": "a. brachialis",
+      "synoniemen": [
+        "arteria brachialis"
+      ],
+      "soort": "arterie",
+      "regio": "lichaam",
+      "hoofdstuk": "H6",
+      "bron": "H6 › Arm",
+      "buitenExamen": false
+    },
+    {
+      "id": "a-profunda-brachii",
+      "naam": "a. profunda brachii",
+      "synoniemen": [
+        "arteria profunda brachii"
+      ],
+      "soort": "arterie",
+      "regio": "lichaam",
+      "hoofdstuk": "H6",
+      "bron": "H6 › Arm",
+      "buitenExamen": false
+    },
+    {
+      "id": "a-radialis",
+      "naam": "a. radialis",
+      "synoniemen": [
+        "arteria radialis"
+      ],
+      "soort": "arterie",
+      "regio": "lichaam",
+      "hoofdstuk": "H6",
+      "bron": "H6 › Arm",
+      "buitenExamen": false
+    },
+    {
+      "id": "a-ulnaris",
+      "naam": "a. ulnaris",
+      "synoniemen": [
+        "arteria ulnaris"
+      ],
+      "soort": "arterie",
+      "regio": "lichaam",
+      "hoofdstuk": "H6",
+      "bron": "H6 › Arm",
+      "buitenExamen": false
+    },
+    {
+      "id": "a-arcus-palmaris-profundus",
+      "naam": "arcus palmaris profundus",
+      "synoniemen": [],
+      "soort": "arterie",
+      "regio": "lichaam",
+      "hoofdstuk": "H6",
+      "bron": "H6 › Arm",
+      "buitenExamen": false
+    },
+    {
+      "id": "a-arcus-palmaris-superficialis",
+      "naam": "arcus palmaris superficialis",
+      "synoniemen": [],
+      "soort": "arterie",
+      "regio": "lichaam",
+      "hoofdstuk": "H6",
+      "bron": "H6 › Arm",
+      "buitenExamen": false
+    },
+    {
+      "id": "a-digitales-palmares",
+      "naam": "aa. digitales palmares",
+      "synoniemen": [
+        "arteriae digitales palmares"
+      ],
+      "soort": "arterie",
+      "regio": "lichaam",
+      "hoofdstuk": "H6",
+      "bron": "H6 › Arm",
+      "buitenExamen": false
+    },
+    {
+      "id": "a-truncus-coeliacus",
+      "naam": "truncus coeliacus",
+      "synoniemen": [],
+      "soort": "arterie",
+      "regio": "lichaam",
+      "hoofdstuk": "H6",
+      "bron": "H6 › Aorta abdominalis en bekken",
+      "buitenExamen": false
+    },
+    {
+      "id": "a-gastrica-sinistra",
+      "naam": "a. gastrica sinistra",
+      "synoniemen": [
+        "arteria gastrica sinistra"
+      ],
+      "soort": "arterie",
+      "regio": "lichaam",
+      "hoofdstuk": "H6",
+      "bron": "H6 › Aorta abdominalis en bekken",
+      "buitenExamen": false
+    },
+    {
+      "id": "a-hepatica-communis",
+      "naam": "a. hepatica communis",
+      "synoniemen": [
+        "arteria hepatica communis"
+      ],
+      "soort": "arterie",
+      "regio": "lichaam",
+      "hoofdstuk": "H6",
+      "bron": "H6 › Aorta abdominalis en bekken",
+      "buitenExamen": false
+    },
+    {
+      "id": "a-lienalis",
+      "naam": "a. lienalis",
+      "synoniemen": [
+        "a. splenica",
+        "arteria lienalis"
+      ],
+      "soort": "arterie",
+      "regio": "lichaam",
+      "hoofdstuk": "H6",
+      "bron": "H6 › Aorta abdominalis en bekken",
+      "buitenExamen": false
+    },
+    {
+      "id": "a-mesenterica-superior",
+      "naam": "a. mesenterica superior",
+      "synoniemen": [
+        "arteria mesenterica superior"
+      ],
+      "soort": "arterie",
+      "regio": "lichaam",
+      "hoofdstuk": "H6",
+      "bron": "H6 › Aorta abdominalis en bekken",
+      "buitenExamen": false
+    },
+    {
+      "id": "a-mesenterica-inferior",
+      "naam": "a. mesenterica inferior",
+      "synoniemen": [
+        "arteria mesenterica inferior"
+      ],
+      "soort": "arterie",
+      "regio": "lichaam",
+      "hoofdstuk": "H6",
+      "bron": "H6 › Aorta abdominalis en bekken",
+      "buitenExamen": false
+    },
+    {
+      "id": "a-renales",
+      "naam": "aa. renales",
+      "synoniemen": [
+        "arteriae renales",
+        "a. renalis"
+      ],
+      "soort": "arterie",
+      "regio": "lichaam",
+      "hoofdstuk": "H6",
+      "bron": "H6 › Aorta abdominalis en bekken",
+      "buitenExamen": false
+    },
+    {
+      "id": "a-lumbales",
+      "naam": "aa. lumbales",
+      "synoniemen": [
+        "arteriae lumbales"
+      ],
+      "soort": "arterie",
+      "regio": "lichaam",
+      "hoofdstuk": "H6",
+      "bron": "H6 › Aorta abdominalis en bekken",
+      "buitenExamen": false
+    },
+    {
+      "id": "a-sacralis-mediana",
+      "naam": "a. sacralis mediana",
+      "synoniemen": [
+        "arteria sacralis mediana"
+      ],
+      "soort": "arterie",
+      "regio": "lichaam",
+      "hoofdstuk": "H6",
+      "bron": "H6 › Aorta abdominalis en bekken",
+      "buitenExamen": false
+    },
+    {
+      "id": "a-iliaca-communis",
+      "naam": "a. iliaca communis",
+      "synoniemen": [
+        "arteria iliaca communis",
+        "aa. iliacae communes"
+      ],
+      "soort": "arterie",
+      "regio": "lichaam",
+      "hoofdstuk": "H6",
+      "bron": "H6 › Aorta abdominalis en bekken",
+      "buitenExamen": false
+    },
+    {
+      "id": "a-iliaca-interna",
+      "naam": "a. iliaca interna",
+      "synoniemen": [
+        "arteria iliaca interna"
+      ],
+      "soort": "arterie",
+      "regio": "lichaam",
+      "hoofdstuk": "H6",
+      "bron": "H6 › Aorta abdominalis en bekken",
+      "buitenExamen": false
+    },
+    {
+      "id": "a-iliaca-externa",
+      "naam": "a. iliaca externa",
+      "synoniemen": [
+        "arteria iliaca externa"
+      ],
+      "soort": "arterie",
+      "regio": "lichaam",
+      "hoofdstuk": "H6",
+      "bron": "H6 › Aorta abdominalis en bekken",
+      "buitenExamen": false
+    },
+    {
+      "id": "a-gluteae",
+      "naam": "aa. gluteae",
+      "synoniemen": [
+        "arteriae gluteae"
+      ],
+      "soort": "arterie",
+      "regio": "lichaam",
+      "hoofdstuk": "H6",
+      "bron": "H6 › Aorta abdominalis en bekken",
+      "buitenExamen": false
+    },
+    {
+      "id": "a-pudenda-interna",
+      "naam": "a. pudenda interna",
+      "synoniemen": [
+        "arteria pudenda interna"
+      ],
+      "soort": "arterie",
+      "regio": "lichaam",
+      "hoofdstuk": "H6",
+      "bron": "H6 › Aorta abdominalis en bekken",
+      "buitenExamen": false
+    },
+    {
+      "id": "a-epigastrica-inferior",
+      "naam": "a. epigastrica inferior",
+      "synoniemen": [
+        "arteria epigastrica inferior"
+      ],
+      "soort": "arterie",
+      "regio": "lichaam",
+      "hoofdstuk": "H6",
+      "bron": "H6 › Aorta abdominalis en bekken",
+      "buitenExamen": false
+    },
+    {
+      "id": "a-circumflexa-ilium-profunda",
+      "naam": "a. circumflexa ilium profunda",
+      "synoniemen": [
+        "arteria circumflexa ilium profunda"
+      ],
+      "soort": "arterie",
+      "regio": "lichaam",
+      "hoofdstuk": "H6",
+      "bron": "H6 › Aorta abdominalis en bekken",
+      "buitenExamen": false
+    },
+    {
+      "id": "a-femoralis",
+      "naam": "a. femoralis",
+      "synoniemen": [
+        "arteria femoralis"
+      ],
+      "soort": "arterie",
+      "regio": "lichaam",
+      "hoofdstuk": "H6",
+      "bron": "H6 › Been",
+      "buitenExamen": false
+    },
+    {
+      "id": "a-femoralis-profunda",
+      "naam": "a. femoralis profunda",
+      "synoniemen": [
+        "arteria femoralis profunda"
+      ],
+      "soort": "arterie",
+      "regio": "lichaam",
+      "hoofdstuk": "H6",
+      "bron": "H6 › Been",
+      "buitenExamen": false
+    },
+    {
+      "id": "op-hiatus-adductorius",
+      "naam": "hiatus adductorius",
+      "synoniemen": [],
+      "soort": "opening",
+      "regio": "lichaam",
+      "hoofdstuk": "H6",
+      "bron": "H6 › Been",
+      "buitenExamen": false
+    },
+    {
+      "id": "a-poplitea",
+      "naam": "a. poplitea",
+      "synoniemen": [
+        "arteria poplitea"
+      ],
+      "soort": "arterie",
+      "regio": "lichaam",
+      "hoofdstuk": "H6",
+      "bron": "H6 › Been",
+      "buitenExamen": false
+    },
+    {
+      "id": "a-tibialis-anterior",
+      "naam": "a. tibialis anterior",
+      "synoniemen": [
+        "arteria tibialis anterior"
+      ],
+      "soort": "arterie",
+      "regio": "lichaam",
+      "hoofdstuk": "H6",
+      "bron": "H6 › Been",
+      "buitenExamen": false
+    },
+    {
+      "id": "a-dorsalis-pedis",
+      "naam": "a. dorsalis pedis",
+      "synoniemen": [
+        "arteria dorsalis pedis"
+      ],
+      "soort": "arterie",
+      "regio": "lichaam",
+      "hoofdstuk": "H6",
+      "bron": "H6 › Been",
+      "buitenExamen": false
+    },
+    {
+      "id": "a-arcuata",
+      "naam": "a. arcuata",
+      "synoniemen": [
+        "arteria arcuata"
+      ],
+      "soort": "arterie",
+      "regio": "lichaam",
+      "hoofdstuk": "H6",
+      "bron": "H6 › Been",
+      "buitenExamen": false
+    },
+    {
+      "id": "a-tibialis-posterior",
+      "naam": "a. tibialis posterior",
+      "synoniemen": [
+        "arteria tibialis posterior"
+      ],
+      "soort": "arterie",
+      "regio": "lichaam",
+      "hoofdstuk": "H6",
+      "bron": "H6 › Been",
+      "buitenExamen": false
+    },
+    {
+      "id": "a-fibularis",
+      "naam": "a. fibularis",
+      "synoniemen": [
+        "arteria fibularis"
+      ],
+      "soort": "arterie",
+      "regio": "lichaam",
+      "hoofdstuk": "H6",
+      "bron": "H6 › Been",
+      "buitenExamen": false
+    },
+    {
+      "id": "a-plantaris-medialis",
+      "naam": "a. plantaris medialis",
+      "synoniemen": [
+        "arteria plantaris medialis"
+      ],
+      "soort": "arterie",
+      "regio": "lichaam",
+      "hoofdstuk": "H6",
+      "bron": "H6 › Been",
+      "buitenExamen": false
+    },
+    {
+      "id": "a-plantaris-lateralis",
+      "naam": "a. plantaris lateralis",
+      "synoniemen": [
+        "arteria plantaris lateralis"
+      ],
+      "soort": "arterie",
+      "regio": "lichaam",
+      "hoofdstuk": "H6",
+      "bron": "H6 › Been",
+      "buitenExamen": false
+    },
+    {
+      "id": "v-cava-superior",
+      "naam": "v. cava superior",
+      "synoniemen": [
+        "vena cava superior",
+        "bovenste holle ader"
+      ],
+      "soort": "vene",
+      "regio": "lichaam",
+      "hoofdstuk": "H6",
+      "bron": "H6 › Hart en longen",
+      "buitenExamen": false
+    },
+    {
+      "id": "v-cava-inferior",
+      "naam": "v. cava inferior",
+      "synoniemen": [
+        "vena cava inferior",
+        "onderste holle ader"
+      ],
+      "soort": "vene",
+      "regio": "lichaam",
+      "hoofdstuk": "H6",
+      "bron": "H6 › Hart en longen",
+      "buitenExamen": false
+    },
+    {
+      "id": "v-sinus-coronarius",
+      "naam": "sinus coronarius",
+      "synoniemen": [],
+      "soort": "vene",
+      "regio": "lichaam",
+      "hoofdstuk": "H6",
+      "bron": "H6 › Hart en longen",
+      "buitenExamen": false
+    },
+    {
+      "id": "v-supratrochlearis",
+      "naam": "v. supratrochlearis",
+      "synoniemen": [
+        "vena supratrochlearis"
+      ],
+      "soort": "vene",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H6",
+      "bron": "H6 › Hoofd en hals",
+      "buitenExamen": false
+    },
+    {
+      "id": "v-supraorbitalis",
+      "naam": "v. supraorbitalis",
+      "synoniemen": [
+        "vena supraorbitalis"
+      ],
+      "soort": "vene",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H6",
+      "bron": "H6 › Hoofd en hals",
+      "buitenExamen": false
+    },
+    {
+      "id": "v-angularis",
+      "naam": "v. angularis",
+      "synoniemen": [
+        "vena angularis"
+      ],
+      "soort": "vene",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H6",
+      "bron": "H6 › Hoofd en hals",
+      "buitenExamen": false
+    },
+    {
+      "id": "v-facialis",
+      "naam": "v. facialis",
+      "synoniemen": [
+        "vena facialis"
+      ],
+      "soort": "vene",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H6",
+      "bron": "H6 › Hoofd en hals",
+      "buitenExamen": false
+    },
+    {
+      "id": "v-jugularis-interna",
+      "naam": "v. jugularis interna",
+      "synoniemen": [
+        "vena jugularis interna"
+      ],
+      "soort": "vene",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H6",
+      "bron": "H6 › Hoofd en hals",
+      "buitenExamen": false
+    },
+    {
+      "id": "v-temporalis-superficialis",
+      "naam": "v. temporalis superficialis",
+      "synoniemen": [
+        "vena temporalis superficialis"
+      ],
+      "soort": "vene",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H6",
+      "bron": "H6 › Hoofd en hals",
+      "buitenExamen": false
+    },
+    {
+      "id": "v-maxillaris",
+      "naam": "v. maxillaris",
+      "synoniemen": [
+        "vena maxillaris"
+      ],
+      "soort": "vene",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H6",
+      "bron": "H6 › Hoofd en hals",
+      "buitenExamen": false
+    },
+    {
+      "id": "v-retromandibularis",
+      "naam": "v. retromandibularis",
+      "synoniemen": [
+        "vena retromandibularis"
+      ],
+      "soort": "vene",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H6",
+      "bron": "H6 › Hoofd en hals",
+      "buitenExamen": false
+    },
+    {
+      "id": "v-auricularis-posterior",
+      "naam": "v. auricularis posterior",
+      "synoniemen": [
+        "vena auricularis posterior"
+      ],
+      "soort": "vene",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H6",
+      "bron": "H6 › Hoofd en hals",
+      "buitenExamen": false
+    },
+    {
+      "id": "v-jugularis-externa",
+      "naam": "v. jugularis externa",
+      "synoniemen": [
+        "vena jugularis externa"
+      ],
+      "soort": "vene",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H6",
+      "bron": "H6 › Hoofd en hals",
+      "buitenExamen": false
+    },
+    {
+      "id": "v-plexus-pterygoideus",
+      "naam": "plexus pterygoideus",
+      "synoniemen": [],
+      "soort": "vene",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H6",
+      "bron": "H6 › Hoofd en hals",
+      "buitenExamen": false
+    },
+    {
+      "id": "v-jugularis-anterior",
+      "naam": "v. jugularis anterior",
+      "synoniemen": [
+        "vena jugularis anterior"
+      ],
+      "soort": "vene",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H6",
+      "bron": "H6 › Hoofd en hals",
+      "buitenExamen": false
+    },
+    {
+      "id": "v-occipitalis",
+      "naam": "v. occipitalis",
+      "synoniemen": [
+        "vena occipitalis"
+      ],
+      "soort": "vene",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H6",
+      "bron": "H6 › Hoofd en hals",
+      "buitenExamen": false
+    },
+    {
+      "id": "v-ophthalmica-superior",
+      "naam": "v. ophthalmica superior",
+      "synoniemen": [
+        "vena ophthalmica superior"
+      ],
+      "soort": "vene",
+      "regio": "hoofdhals",
+      "hoofdstuk": "H6",
+      "bron": "H6 › Hoofd en hals",
+      "buitenExamen": false
+    },
+    {
+      "id": "v-cephalica",
+      "naam": "v. cephalica",
+      "synoniemen": [
+        "vena cephalica"
+      ],
+      "soort": "vene",
+      "regio": "lichaam",
+      "hoofdstuk": "H6",
+      "bron": "H6 › Arm",
+      "buitenExamen": false
+    },
+    {
+      "id": "v-basilica",
+      "naam": "v. basilica",
+      "synoniemen": [
+        "vena basilica"
+      ],
+      "soort": "vene",
+      "regio": "lichaam",
+      "hoofdstuk": "H6",
+      "bron": "H6 › Arm",
+      "buitenExamen": false
+    },
+    {
+      "id": "v-mediana-cubiti",
+      "naam": "v. mediana cubiti",
+      "synoniemen": [
+        "vena mediana cubiti"
+      ],
+      "soort": "vene",
+      "regio": "lichaam",
+      "hoofdstuk": "H6",
+      "bron": "H6 › Arm",
+      "buitenExamen": false
+    },
+    {
+      "id": "v-axillaris",
+      "naam": "v. axillaris",
+      "synoniemen": [
+        "vena axillaris"
+      ],
+      "soort": "vene",
+      "regio": "lichaam",
+      "hoofdstuk": "H6",
+      "bron": "H6 › Arm",
+      "buitenExamen": false
+    },
+    {
+      "id": "v-subclavia",
+      "naam": "v. subclavia",
+      "synoniemen": [
+        "vena subclavia"
+      ],
+      "soort": "vene",
+      "regio": "lichaam",
+      "hoofdstuk": "H6",
+      "bron": "H6 › Arm",
+      "buitenExamen": false
+    },
+    {
+      "id": "v-brachiocephalica",
+      "naam": "v. brachiocephalica",
+      "synoniemen": [
+        "vena brachiocephalica"
+      ],
+      "soort": "vene",
+      "regio": "lichaam",
+      "hoofdstuk": "H6",
+      "bron": "H6 › Arm",
+      "buitenExamen": false
+    },
+    {
+      "id": "v-azygos",
+      "naam": "v. azygos",
+      "synoniemen": [
+        "vena azygos"
+      ],
+      "soort": "vene",
+      "regio": "lichaam",
+      "hoofdstuk": "H6",
+      "bron": "H6 › Thorax",
+      "buitenExamen": false
+    },
+    {
+      "id": "v-hemiazygos",
+      "naam": "v. hemiazygos",
+      "synoniemen": [
+        "vena hemiazygos"
+      ],
+      "soort": "vene",
+      "regio": "lichaam",
+      "hoofdstuk": "H6",
+      "bron": "H6 › Thorax",
+      "buitenExamen": false
+    },
+    {
+      "id": "v-saphena-parva",
+      "naam": "v. saphena parva",
+      "synoniemen": [
+        "vena saphena parva"
+      ],
+      "soort": "vene",
+      "regio": "lichaam",
+      "hoofdstuk": "H6",
+      "bron": "H6 › Been",
+      "buitenExamen": false
+    },
+    {
+      "id": "v-saphena-magna",
+      "naam": "v. saphena magna",
+      "synoniemen": [
+        "vena saphena magna"
+      ],
+      "soort": "vene",
+      "regio": "lichaam",
+      "hoofdstuk": "H6",
+      "bron": "H6 › Been",
+      "buitenExamen": false
+    },
+    {
+      "id": "v-poplitea",
+      "naam": "v. poplitea",
+      "synoniemen": [
+        "vena poplitea"
+      ],
+      "soort": "vene",
+      "regio": "lichaam",
+      "hoofdstuk": "H6",
+      "bron": "H6 › Been",
+      "buitenExamen": false
+    },
+    {
+      "id": "v-femoralis",
+      "naam": "v. femoralis",
+      "synoniemen": [
+        "vena femoralis"
+      ],
+      "soort": "vene",
+      "regio": "lichaam",
+      "hoofdstuk": "H6",
+      "bron": "H6 › Been",
+      "buitenExamen": false
+    },
+    {
+      "id": "v-iliaca-externa",
+      "naam": "v. iliaca externa",
+      "synoniemen": [
+        "vena iliaca externa"
+      ],
+      "soort": "vene",
+      "regio": "lichaam",
+      "hoofdstuk": "H6",
+      "bron": "H6 › Been",
+      "buitenExamen": false
+    },
+    {
+      "id": "v-iliaca-interna",
+      "naam": "v. iliaca interna",
+      "synoniemen": [
+        "vena iliaca interna"
+      ],
+      "soort": "vene",
+      "regio": "lichaam",
+      "hoofdstuk": "H6",
+      "bron": "H6 › Been",
+      "buitenExamen": false
+    },
+    {
+      "id": "v-iliaca-communis",
+      "naam": "v. iliaca communis",
+      "synoniemen": [
+        "vena iliaca communis"
+      ],
+      "soort": "vene",
+      "regio": "lichaam",
+      "hoofdstuk": "H6",
+      "bron": "H6 › Been",
+      "buitenExamen": false
+    },
+    {
+      "id": "v-hepaticae",
+      "naam": "vv. hepaticae",
+      "synoniemen": [
+        "venae hepaticae"
+      ],
+      "soort": "vene",
+      "regio": "lichaam",
+      "hoofdstuk": "H6",
+      "bron": "H6 › Been",
+      "buitenExamen": false
+    },
+    {
+      "id": "v-renales",
+      "naam": "vv. renales",
+      "synoniemen": [
+        "venae renales",
+        "v. renalis"
+      ],
+      "soort": "vene",
+      "regio": "lichaam",
+      "hoofdstuk": "H6",
+      "bron": "H6 › Been",
+      "buitenExamen": false
+    },
+    {
+      "id": "v-testicularis",
+      "naam": "v. testicularis",
+      "synoniemen": [
+        "vena testicularis"
+      ],
+      "soort": "vene",
+      "regio": "lichaam",
+      "hoofdstuk": "H6",
+      "bron": "H6 › Been",
+      "buitenExamen": false
+    },
+    {
+      "id": "v-porta",
+      "naam": "v. porta",
+      "synoniemen": [
+        "vena porta",
+        "poortader"
+      ],
+      "soort": "vene",
+      "regio": "lichaam",
+      "hoofdstuk": "H6",
+      "bron": "H6 › Been",
+      "buitenExamen": false
+    },
+    {
+      "id": "v-mesentericae",
+      "naam": "vv. mesentericae",
+      "synoniemen": [
+        "venae mesentericae"
+      ],
+      "soort": "vene",
+      "regio": "lichaam",
+      "hoofdstuk": "H6",
+      "bron": "H6 › Been",
+      "buitenExamen": false
+    },
+    {
+      "id": "v-lienalis",
+      "naam": "v. lienalis",
+      "synoniemen": [
+        "vena lienalis"
+      ],
+      "soort": "vene",
+      "regio": "lichaam",
+      "hoofdstuk": "H6",
+      "bron": "H6 › Been",
+      "buitenExamen": false
+    },
+    {
+      "id": "v-gastrica",
+      "naam": "v. gastrica",
+      "synoniemen": [
+        "vena gastrica"
+      ],
+      "soort": "vene",
+      "regio": "lichaam",
+      "hoofdstuk": "H6",
+      "bron": "H6 › Been",
+      "buitenExamen": false
+    },
+    {
+      "id": "r-lever",
+      "naam": "lever",
+      "synoniemen": [
+        "hepar"
+      ],
+      "soort": "regio",
+      "regio": "lichaam",
+      "hoofdstuk": "H6",
+      "bron": "H6 › Been",
+      "buitenExamen": false
+    },
+    {
+      "id": "l-ductus-thoracicus",
+      "naam": "ductus thoracicus",
+      "synoniemen": [],
+      "soort": "lymfe",
+      "regio": "lichaam",
+      "hoofdstuk": "H6",
+      "bron": "H6 › Het lymfatisch systeem",
+      "buitenExamen": false
+    },
+    {
+      "id": "l-ductus-lymphaticus-dexter",
+      "naam": "ductus lymphaticus dexter",
+      "synoniemen": [],
+      "soort": "lymfe",
+      "regio": "lichaam",
+      "hoofdstuk": "H6",
+      "bron": "H6 › Het lymfatisch systeem",
+      "buitenExamen": false
+    }
+  ],
+  "feiten": [
+    {
+      "id": "H6-f001",
+      "subject": "r-hart",
+      "relatie": "ligt_op_niveau",
+      "object": "in het mediastinum, achter het sternum, op linkerdeel diafragma",
+      "bron": "H6 › Ligging",
+      "letOp": "het hart ligt niet centraal maar wat naar links",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f002",
+      "subject": "r-apex-cordis",
+      "relatie": "ligt_op_niveau",
+      "object": "tussen 5e en 6e rib links van het sternum",
+      "bron": "H6 › Ligging",
+      "letOp": "wijst naar links, ventraal en caudaal; hier voel je de ictus",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f003",
+      "subject": "r-basis-cordis",
+      "relatie": "ligt_op_niveau",
+      "object": "tegen de thoracale wervels, naar rechts, dorsaal en craniaal",
+      "bron": "H6 › Ligging",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f004",
+      "subject": "r-apex-cordis",
+      "relatie": "deel_van",
+      "object": "r-hart",
+      "bron": "H6 › Ligging",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f005",
+      "subject": "r-basis-cordis",
+      "relatie": "deel_van",
+      "object": "r-hart",
+      "bron": "H6 › Ligging",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f006",
+      "subject": "r-rechter-atrium",
+      "relatie": "deel_van",
+      "object": "r-hart",
+      "bron": "H6 › De bloedstroom door het hart en de kleppen",
+      "letOp": "de atria liggen achter (niet boven) de ventrikels",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f007",
+      "subject": "r-rechter-ventrikel",
+      "relatie": "deel_van",
+      "object": "r-hart",
+      "bron": "H6 › De bloedstroom door het hart en de kleppen",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f008",
+      "subject": "r-linker-atrium",
+      "relatie": "deel_van",
+      "object": "r-hart",
+      "bron": "H6 › De bloedstroom door het hart en de kleppen",
+      "letOp": "de atria liggen achter (niet boven) de ventrikels",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f009",
+      "subject": "r-linker-ventrikel",
+      "relatie": "deel_van",
+      "object": "r-hart",
+      "bron": "H6 › De bloedstroom door het hart en de kleppen",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f010",
+      "subject": "op-sulcus-interventricularis",
+      "relatie": "ligt_op_niveau",
+      "object": "vooraanzicht: scheidt beide ventrikels",
+      "bron": "H6 › Ligging",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f011",
+      "subject": "op-sulcus-interatrialis",
+      "relatie": "ligt_op_niveau",
+      "object": "achteraanzicht: scheidt beide atria",
+      "bron": "H6 › Ligging",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f012",
+      "subject": "op-sulcus-coronarius",
+      "relatie": "ligt_op_niveau",
+      "object": "rondom het hart, op de grens tussen atria en ventrikels",
+      "bron": "H6 › Ligging",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f013",
+      "subject": "k-tricuspidalis",
+      "relatie": "deel_van",
+      "object": "r-hart",
+      "bron": "H6 › De bloedstroom door het hart en de kleppen",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f014",
+      "subject": "k-tricuspidalis",
+      "relatie": "ligt_op_niveau",
+      "object": "tussen rechter atrium en rechter ventrikel",
+      "bron": "H6 › De bloedstroom door het hart en de kleppen",
+      "letOp": "3 slippen; tricuspidalis = rechts (de cursustekst verwisselt mitralis en tricuspidalis)",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f015",
+      "subject": "k-pulmonalis",
+      "relatie": "deel_van",
+      "object": "r-hart",
+      "bron": "H6 › De bloedstroom door het hart en de kleppen",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f016",
+      "subject": "k-pulmonalis",
+      "relatie": "ligt_op_niveau",
+      "object": "tussen rechter ventrikel en truncus pulmonalis",
+      "bron": "H6 › De bloedstroom door het hart en de kleppen",
+      "letOp": "3 halvemaanvormige slippen",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f017",
+      "subject": "k-mitralis",
+      "relatie": "deel_van",
+      "object": "r-hart",
+      "bron": "H6 › De bloedstroom door het hart en de kleppen",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f018",
+      "subject": "k-mitralis",
+      "relatie": "ligt_op_niveau",
+      "object": "tussen linker atrium en linker ventrikel",
+      "bron": "H6 › De bloedstroom door het hart en de kleppen",
+      "letOp": "2 slippen (bicuspidalis); mitralis = links: de cursustekst plaatst ze foutief rechts",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f019",
+      "subject": "k-aortae",
+      "relatie": "deel_van",
+      "object": "r-hart",
+      "bron": "H6 › De bloedstroom door het hart en de kleppen",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f020",
+      "subject": "k-aortae",
+      "relatie": "ligt_op_niveau",
+      "object": "tussen linker ventrikel en aorta",
+      "bron": "H6 › De bloedstroom door het hart en de kleppen",
+      "letOp": "3 halvemaanvormige slippen",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f021",
+      "subject": "r-chordae-tendineae",
+      "relatie": "deel_van",
+      "object": "r-hart",
+      "bron": "H6 › De bloedstroom door het hart en de kleppen",
+      "letOp": "verbinden de slippen van de AV-kleppen met de papillaire spiertjes",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f022",
+      "subject": "r-papillaire-spieren",
+      "relatie": "deel_van",
+      "object": "r-hart",
+      "bron": "H6 › De bloedstroom door het hart en de kleppen",
+      "letOp": "in de ventrikelwand",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f023",
+      "subject": "v-cava-superior",
+      "relatie": "mondt_uit_in",
+      "object": "r-rechter-atrium",
+      "bron": "H6 › De bloedstroom door het hart en de kleppen",
+      "letOp": "draineert de bovenste lichaamshelft",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f024",
+      "subject": "v-cava-inferior",
+      "relatie": "mondt_uit_in",
+      "object": "r-rechter-atrium",
+      "bron": "H6 › De bloedstroom door het hart en de kleppen",
+      "letOp": "draineert de onderste lichaamshelft",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f025",
+      "subject": "v-sinus-coronarius",
+      "relatie": "mondt_uit_in",
+      "object": "r-rechter-atrium",
+      "bron": "H6 › De bloedstroom door het hart en de kleppen",
+      "letOp": "draineert de hartspier zelf",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f026",
+      "subject": "v-pulmonales",
+      "relatie": "mondt_uit_in",
+      "object": "r-linker-atrium",
+      "bron": "H6 › De bloedstroom door het hart en de kleppen",
+      "letOp": "vier vv. pulmonales met zuurstofrijk bloed: toch venen (richting naar het hart bepaalt de naam)",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f027",
+      "subject": "a-truncus-pulmonalis",
+      "relatie": "ligt_op_niveau",
+      "object": "vertrekt uit rechter ventrikel, vóór de aorta",
+      "bron": "H6 › De bloedstroom door het hart en de kleppen",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f028",
+      "subject": "a-pulmonalis-dextra",
+      "relatie": "tak_van",
+      "object": "a-truncus-pulmonalis",
+      "bron": "H6 › De bloedstroom door het hart en de kleppen",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f029",
+      "subject": "a-pulmonalis-sinistra",
+      "relatie": "tak_van",
+      "object": "a-truncus-pulmonalis",
+      "bron": "H6 › De bloedstroom door het hart en de kleppen",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f030",
+      "subject": "a-pulmonales",
+      "relatie": "ligt_op_niveau",
+      "object": "van het hart naar de longen, met zuurstofarm bloed",
+      "bron": "H6 › Arterie of vene: een kwestie van richting",
+      "letOp": "zuurstofarm bloed en toch arteriën: de richting (van het hart weg) bepaalt de naam",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f031",
+      "subject": "r-nodus-sinuatrialis",
+      "relatie": "deel_van",
+      "object": "r-hart",
+      "bron": "H6 › Prikkelgeleiding",
+      "letOp": "tussen de atria; hier ontstaat de prikkel",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f032",
+      "subject": "r-nodus-atrioventricularis",
+      "relatie": "deel_van",
+      "object": "r-hart",
+      "bron": "H6 › Prikkelgeleiding",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f033",
+      "subject": "r-bundel-van-his",
+      "relatie": "deel_van",
+      "object": "r-hart",
+      "bron": "H6 › Prikkelgeleiding",
+      "letOp": "in het septum; verspreidt de prikkel over de ventrikels",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f034",
+      "subject": "a-coronaria-dextra",
+      "relatie": "tak_van",
+      "object": "a-aorta-ascendens",
+      "bron": "H6 › Kransslagaders",
+      "letOp": "ontspringt meteen na het vertrek van de aorta ascendens",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f035",
+      "subject": "a-coronaria-sinistra",
+      "relatie": "tak_van",
+      "object": "a-aorta-ascendens",
+      "bron": "H6 › Kransslagaders",
+      "letOp": "vertrekt achter de truncus pulmonalis",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f036",
+      "subject": "a-ramus-circumflexus",
+      "relatie": "tak_van",
+      "object": "a-coronaria-sinistra",
+      "bron": "H6 › Kransslagaders",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f037",
+      "subject": "a-coronaria-dextra",
+      "relatie": "loopt_door",
+      "object": "op-sulcus-coronarius",
+      "bron": "H6 › Kransslagaders",
+      "letOp": "rechter sulcus coronarius",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f038",
+      "subject": "a-coronaria-sinistra",
+      "relatie": "loopt_door",
+      "object": "op-sulcus-interventricularis",
+      "bron": "H6 › Kransslagaders",
+      "letOp": "naar de apex",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f039",
+      "subject": "a-ramus-circumflexus",
+      "relatie": "loopt_door",
+      "object": "op-sulcus-coronarius",
+      "bron": "H6 › Kransslagaders",
+      "letOp": "linker sulcus coronarius",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f040",
+      "subject": "r-pericard-visceraal",
+      "relatie": "deel_van",
+      "object": "r-pericard",
+      "bron": "H6 › Pericard",
+      "letOp": "dunne binnenste laag, vergroeid met het hart (epicard)",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f041",
+      "subject": "r-pericard-parietaal",
+      "relatie": "deel_van",
+      "object": "r-pericard",
+      "bron": "H6 › Pericard",
+      "letOp": "buitenste, stevige laag",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f042",
+      "subject": "r-pericardiale-ruimte",
+      "relatie": "deel_van",
+      "object": "r-pericard",
+      "bron": "H6 › Pericard",
+      "letOp": "tussen beide lagen, met wat vocht als smeermiddel",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f043",
+      "subject": "r-pericard-fibreus",
+      "relatie": "deel_van",
+      "object": "r-pericard",
+      "bron": "H6 › Pericard",
+      "letOp": "ligt rond het pariëtale pericard",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f044",
+      "subject": "a-aorta-ascendens",
+      "relatie": "deel_van",
+      "object": "a-aorta",
+      "bron": "H6 › De aorta",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f045",
+      "subject": "a-arcus-aortae",
+      "relatie": "deel_van",
+      "object": "a-aorta",
+      "bron": "H6 › De aorta",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f046",
+      "subject": "a-aorta-descendens",
+      "relatie": "deel_van",
+      "object": "a-aorta",
+      "bron": "H6 › De aorta",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f047",
+      "subject": "a-aorta-thoracica",
+      "relatie": "deel_van",
+      "object": "a-aorta-descendens",
+      "bron": "H6 › De aorta",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f048",
+      "subject": "a-aorta-abdominalis",
+      "relatie": "deel_van",
+      "object": "a-aorta-descendens",
+      "bron": "H6 › De aorta",
+      "letOp": "heet zo na de passage door de hiatus aorticus",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f049",
+      "subject": "a-aorta",
+      "relatie": "ligt_op_niveau",
+      "object": "vertrekt uit het linker ventrikel",
+      "bron": "H6 › De aorta",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f050",
+      "subject": "a-arcus-aortae",
+      "relatie": "ligt_op_niveau",
+      "object": "begint ter hoogte van het 2e sternocostale gewricht",
+      "bron": "H6 › De aorta",
+      "letOp": "boog van 180° naar dorsaal en links, over de linker hoofdbronchus",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f051",
+      "subject": "a-aorta-descendens",
+      "relatie": "ligt_op_niveau",
+      "object": "w-t4",
+      "bron": "H6 › De aorta",
+      "letOp": "aorta descendens begint vanaf T4",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f052",
+      "subject": "a-aorta-thoracica",
+      "relatie": "ligt_op_niveau",
+      "object": "T4–T12",
+      "bron": "H6 › De aorta",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f053",
+      "subject": "a-aorta-descendens",
+      "relatie": "loopt_door",
+      "object": "op-hiatus-aorticus",
+      "bron": "H6 › De aorta",
+      "letOp": "daarna heet ze aorta abdominalis",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f054",
+      "subject": "a-intercostales",
+      "relatie": "tak_van",
+      "object": "a-aorta-thoracica",
+      "bron": "H6 › De aorta",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f055",
+      "subject": "a-truncus-brachiocephalicus",
+      "relatie": "tak_van",
+      "object": "a-arcus-aortae",
+      "bron": "H6 › De aorta",
+      "letOp": "eerste tak van de aortaboog, rechts",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f056",
+      "subject": "a-carotis-communis",
+      "relatie": "tak_van",
+      "object": "a-arcus-aortae",
+      "bron": "H6 › De aorta",
+      "letOp": "alleen de LINKER carotis communis komt rechtstreeks uit de boog (dus langer dan de rechter)",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f057",
+      "subject": "a-subclavia",
+      "relatie": "tak_van",
+      "object": "a-arcus-aortae",
+      "bron": "H6 › De aorta",
+      "letOp": "alleen de LINKER a. subclavia komt rechtstreeks uit de boog",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f058",
+      "subject": "a-carotis-communis",
+      "relatie": "tak_van",
+      "object": "a-truncus-brachiocephalicus",
+      "bron": "H6 › De aorta",
+      "letOp": "de RECHTER carotis communis",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f059",
+      "subject": "a-subclavia",
+      "relatie": "tak_van",
+      "object": "a-truncus-brachiocephalicus",
+      "bron": "H6 › De aorta",
+      "letOp": "de RECHTER a. subclavia",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f060",
+      "subject": "a-truncus-brachiocephalicus",
+      "relatie": "ligt_op_niveau",
+      "object": "splitst achter het rechter sternoclaviculaire gewricht",
+      "bron": "H6 › De aorta",
+      "letOp": "loopt ± 5 cm naar craniaal",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f061",
+      "subject": "a-carotis-communis",
+      "relatie": "ligt_op_niveau",
+      "object": "w-c4",
+      "bron": "H6 › A. carotis communis",
+      "letOp": "bifurcatie ter hoogte van de bovenrand van het schildkraakbeen (± C4); de cursus zegt 'ter hoogte van het hyoïd' (C3–C4)",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f062",
+      "subject": "a-carotis-communis",
+      "relatie": "ligt_op_niveau",
+      "object": "w-c6",
+      "bron": "H6 › A. carotis communis",
+      "letOp": "op C6 gekruist door de m. omohyoideus",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f063",
+      "subject": "a-carotis-interna",
+      "relatie": "tak_van",
+      "object": "a-carotis-communis",
+      "bron": "H6 › A. carotis communis",
+      "letOp": "ligt dorsaal-lateraal bij de bifurcatie",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f064",
+      "subject": "a-carotis-externa",
+      "relatie": "tak_van",
+      "object": "a-carotis-communis",
+      "bron": "H6 › A. carotis communis",
+      "letOp": "ligt ventraal-mediaal bij de bifurcatie",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f065",
+      "subject": "r-sinus-caroticus",
+      "relatie": "deel_van",
+      "object": "a-carotis-interna",
+      "bron": "H6 › A. carotis communis",
+      "letOp": "verwijding op de splitsing, vooral aan het begin van de carotis interna; baroreceptoren",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f066",
+      "subject": "a-carotis-interna",
+      "relatie": "loopt_door",
+      "object": "op-canalis-caroticus",
+      "bron": "H6 › A. carotis interna",
+      "letOp": "geeft in de hals geen enkele zijtak af; komt daarna boven (niet door) het foramen lacerum uit",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f067",
+      "subject": "a-ophthalmica",
+      "relatie": "tak_van",
+      "object": "a-carotis-interna",
+      "bron": "H6 › A. carotis interna",
+      "letOp": "afgegeven tijdens de sifonbocht",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f068",
+      "subject": "a-ophthalmica",
+      "relatie": "loopt_door",
+      "object": "op-canalis-opticus",
+      "bron": "H6 › A. carotis interna",
+      "letOp": "onder de n. opticus",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f069",
+      "subject": "a-cerebri-anterior",
+      "relatie": "tak_van",
+      "object": "a-carotis-interna",
+      "bron": "H6 › A. carotis interna",
+      "letOp": "eindtak",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f070",
+      "subject": "a-cerebri-media",
+      "relatie": "tak_van",
+      "object": "a-carotis-interna",
+      "bron": "H6 › A. carotis interna",
+      "letOp": "eindtak",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f071",
+      "subject": "a-thyroidea-superior",
+      "relatie": "tak_van",
+      "object": "a-carotis-externa",
+      "bron": "H6 › A. carotis externa",
+      "letOp": "ventraal; eerste tak, net onder de cornu majus van het hyoïd",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f072",
+      "subject": "a-lingualis",
+      "relatie": "tak_van",
+      "object": "a-carotis-externa",
+      "bron": "H6 › A. carotis externa",
+      "letOp": "ventraal; net boven de cornu majus; GEEN tak van de a. maxillaris",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f073",
+      "subject": "a-facialis",
+      "relatie": "tak_van",
+      "object": "a-carotis-externa",
+      "bron": "H6 › A. carotis externa",
+      "letOp": "ventraal; GEEN tak van de a. maxillaris (strikvraag)",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f074",
+      "subject": "a-pharyngea-ascendens",
+      "relatie": "tak_van",
+      "object": "a-carotis-externa",
+      "bron": "H6 › A. carotis externa",
+      "letOp": "mediaal",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f075",
+      "subject": "a-occipitalis",
+      "relatie": "tak_van",
+      "object": "a-carotis-externa",
+      "bron": "H6 › A. carotis externa",
+      "letOp": "dorsaal",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f076",
+      "subject": "a-auricularis-posterior",
+      "relatie": "tak_van",
+      "object": "a-carotis-externa",
+      "bron": "H6 › A. carotis externa",
+      "letOp": "dorsaal",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f077",
+      "subject": "a-temporalis-superficialis",
+      "relatie": "tak_van",
+      "object": "a-carotis-externa",
+      "bron": "H6 › A. carotis externa",
+      "letOp": "eindtak",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f078",
+      "subject": "a-maxillaris",
+      "relatie": "tak_van",
+      "object": "a-carotis-externa",
+      "bron": "H6 › A. maxillaris",
+      "letOp": "eindtak, groter dan de temporalis superficialis; loopt door fossa infratemporalis naar fossa pterygopalatina",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f079",
+      "subject": "a-laryngea-superior",
+      "relatie": "tak_van",
+      "object": "a-thyroidea-superior",
+      "bron": "H6 › A. carotis externa",
+      "letOp": "gaat met de n. laryngeus superior (ramus internus) door de membrana thyrohyoidea",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f080",
+      "subject": "a-thyroidea-superior",
+      "relatie": "ligt_op_niveau",
+      "object": "bovenpool van de schildklier",
+      "bron": "H6 › A. carotis externa",
+      "letOp": "anastomoseert met de a. thyroidea inferior",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f081",
+      "subject": "a-rami-dorsales-linguae",
+      "relatie": "tak_van",
+      "object": "a-lingualis",
+      "bron": "H6 › A. carotis externa",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f082",
+      "subject": "a-sublingualis",
+      "relatie": "tak_van",
+      "object": "a-lingualis",
+      "bron": "H6 › A. carotis externa",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f083",
+      "subject": "a-profunda-linguae",
+      "relatie": "tak_van",
+      "object": "a-lingualis",
+      "bron": "H6 › A. carotis externa",
+      "letOp": "eindtak, naar de tongpunt",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f084",
+      "subject": "a-lingualis",
+      "relatie": "ligt_op_niveau",
+      "object": "onder (mediaal van) de m. hyoglossus de tong in",
+      "bron": "H6 › A. carotis externa",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f085",
+      "subject": "a-facialis",
+      "relatie": "ligt_op_niveau",
+      "object": "rond onderrand mandibula, ± 1 cm voor de kaakhoek",
+      "bron": "H6 › A. carotis externa",
+      "letOp": "vlak vóór de m. masseter; plaats om de pols te voelen",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f086",
+      "subject": "a-angularis",
+      "relatie": "tak_van",
+      "object": "a-facialis",
+      "bron": "H6 › A. carotis externa",
+      "letOp": "eindstuk van de a. facialis aan de mediale ooghoek; anastomose met a. dorsalis nasi",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f087",
+      "subject": "a-dorsalis-nasi",
+      "relatie": "tak_van",
+      "object": "a-ophthalmica",
+      "bron": "H6 › A. carotis externa",
+      "letOp": "dus van de carotis interna",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f088",
+      "subject": "a-palatina-ascendens",
+      "relatie": "tak_van",
+      "object": "a-facialis",
+      "bron": "H6 › A. carotis externa",
+      "letOp": "GEEN tak van de a. maxillaris (strikvraag)",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f089",
+      "subject": "a-submentalis",
+      "relatie": "tak_van",
+      "object": "a-facialis",
+      "bron": "H6 › A. carotis externa",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f090",
+      "subject": "a-labialis-inferior",
+      "relatie": "tak_van",
+      "object": "a-facialis",
+      "bron": "H6 › A. carotis externa",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f091",
+      "subject": "a-labialis-superior",
+      "relatie": "tak_van",
+      "object": "a-facialis",
+      "bron": "H6 › A. carotis externa",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f092",
+      "subject": "a-occipitalis",
+      "relatie": "loopt_door",
+      "object": "op-sulcus-arteriae-occipitalis",
+      "bron": "H6 › A. carotis externa",
+      "letOp": "mediaal van de processus mastoideus",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f093",
+      "subject": "a-stylomastoidea",
+      "relatie": "tak_van",
+      "object": "a-auricularis-posterior",
+      "bron": "H6 › A. carotis externa",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f094",
+      "subject": "a-stylomastoidea",
+      "relatie": "loopt_door",
+      "object": "op-foramen-stylomastoideum",
+      "bron": "H6 › A. carotis externa",
+      "letOp": "naar het middenoor",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f095",
+      "subject": "a-temporalis-superficialis",
+      "relatie": "ligt_op_niveau",
+      "object": "ontspringt in de parotis, achter het collum mandibulae",
+      "bron": "H6 › A. carotis externa",
+      "letOp": "oppervlakkig van de arcus zygomaticus, net vóór het oor",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f096",
+      "subject": "a-maxillaris",
+      "relatie": "ligt_op_niveau",
+      "object": "ontspringt in de parotisloge, mediaal van het collum mandibulae",
+      "bron": "H6 › A. maxillaris",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f097",
+      "subject": "a-auricularis-profunda",
+      "relatie": "tak_van",
+      "object": "a-maxillaris",
+      "bron": "H6 › A. maxillaris",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f098",
+      "subject": "a-tympanica-anterior",
+      "relatie": "tak_van",
+      "object": "a-maxillaris",
+      "bron": "H6 › A. maxillaris",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f099",
+      "subject": "a-meningea-media",
+      "relatie": "tak_van",
+      "object": "a-maxillaris",
+      "bron": "H6 › A. maxillaris",
+      "letOp": "de grootste tak",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f100",
+      "subject": "a-alveolaris-inferior",
+      "relatie": "tak_van",
+      "object": "a-maxillaris",
+      "bron": "H6 › A. maxillaris",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f101",
+      "subject": "a-masseterica",
+      "relatie": "tak_van",
+      "object": "a-maxillaris",
+      "bron": "H6 › A. maxillaris",
+      "letOp": "spiertak",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f102",
+      "subject": "a-buccalis",
+      "relatie": "tak_van",
+      "object": "a-maxillaris",
+      "bron": "H6 › A. maxillaris",
+      "letOp": "spiertak",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f103",
+      "subject": "a-temporales-profundae",
+      "relatie": "tak_van",
+      "object": "a-maxillaris",
+      "bron": "H6 › A. maxillaris",
+      "letOp": "spiertak",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f104",
+      "subject": "a-alveolaris-superior-posterior",
+      "relatie": "tak_van",
+      "object": "a-maxillaris",
+      "bron": "H6 › A. maxillaris",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f105",
+      "subject": "a-infraorbitalis",
+      "relatie": "tak_van",
+      "object": "a-maxillaris",
+      "bron": "H6 › A. maxillaris",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f106",
+      "subject": "a-palatina-descendens",
+      "relatie": "tak_van",
+      "object": "a-maxillaris",
+      "bron": "H6 › A. maxillaris",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f107",
+      "subject": "a-sphenopalatina",
+      "relatie": "tak_van",
+      "object": "a-maxillaris",
+      "bron": "H6 › A. maxillaris",
+      "letOp": "de eindtak",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f108",
+      "subject": "a-tympanica-anterior",
+      "relatie": "loopt_door",
+      "object": "op-fissura-petrotympanica",
+      "bron": "H6 › A. maxillaris",
+      "letOp": "naar het middenoor",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f109",
+      "subject": "a-meningea-media",
+      "relatie": "loopt_door",
+      "object": "op-foramen-spinosum",
+      "bron": "H6 › A. maxillaris",
+      "letOp": "oud examen; letsel geeft epiduraal hematoom",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f110",
+      "subject": "a-alveolaris-inferior",
+      "relatie": "loopt_door",
+      "object": "op-foramen-mandibulae",
+      "bron": "H6 › A. maxillaris",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f111",
+      "subject": "a-alveolaris-inferior",
+      "relatie": "loopt_door",
+      "object": "op-canalis-mandibulae",
+      "bron": "H6 › A. maxillaris",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f112",
+      "subject": "a-alveolaris-inferior",
+      "relatie": "loopt_door",
+      "object": "op-foramen-mentale",
+      "bron": "H6 › A. maxillaris",
+      "letOp": "komt eruit als a. mentalis",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f113",
+      "subject": "a-mentalis",
+      "relatie": "tak_van",
+      "object": "a-alveolaris-inferior",
+      "bron": "H6 › A. maxillaris",
+      "letOp": "eindstuk; anastomose met de a. facialis",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f114",
+      "subject": "a-ramus-mylohyoideus",
+      "relatie": "tak_van",
+      "object": "a-alveolaris-inferior",
+      "bron": "H6 › A. maxillaris",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f115",
+      "subject": "a-masseterica",
+      "relatie": "loopt_door",
+      "object": "op-incisura-mandibulae",
+      "bron": "H6 › A. maxillaris",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f116",
+      "subject": "a-alveolaris-superior-posterior",
+      "relatie": "ligt_op_niveau",
+      "object": "gaat op de tuber maxillae het bot in",
+      "bron": "H6 › A. maxillaris",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f117",
+      "subject": "a-infraorbitalis",
+      "relatie": "loopt_door",
+      "object": "op-fissura-orbitalis-inferior",
+      "bron": "H6 › A. maxillaris",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f118",
+      "subject": "a-infraorbitalis",
+      "relatie": "loopt_door",
+      "object": "op-sulcus-infraorbitalis",
+      "bron": "H6 › A. maxillaris",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f119",
+      "subject": "a-infraorbitalis",
+      "relatie": "loopt_door",
+      "object": "op-canalis-infraorbitalis",
+      "bron": "H6 › A. maxillaris",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f120",
+      "subject": "a-infraorbitalis",
+      "relatie": "loopt_door",
+      "object": "op-foramen-infraorbitale",
+      "bron": "H6 › A. maxillaris",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f121",
+      "subject": "a-alveolares-superiores-anteriores",
+      "relatie": "tak_van",
+      "object": "a-infraorbitalis",
+      "bron": "H6 › A. maxillaris",
+      "letOp": "afgegeven in het kanaal; snij- en hoektanden",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f122",
+      "subject": "a-palatina-descendens",
+      "relatie": "loopt_door",
+      "object": "op-canalis-palatinus-major",
+      "bron": "H6 › A. maxillaris",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f123",
+      "subject": "a-palatina-descendens",
+      "relatie": "loopt_door",
+      "object": "op-foramen-palatinum-majus",
+      "bron": "H6 › A. maxillaris",
+      "letOp": "komt op het harde verhemelte als a. palatina major",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f124",
+      "subject": "a-palatina-major",
+      "relatie": "tak_van",
+      "object": "a-palatina-descendens",
+      "bron": "H6 › A. maxillaris",
+      "letOp": "voortzetting op het harde verhemelte",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f125",
+      "subject": "a-palatina-major",
+      "relatie": "loopt_door",
+      "object": "op-sulcus-palatinus",
+      "bron": "H6 › A. maxillaris",
+      "letOp": "naar voor tot het foramen incisivum",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f126",
+      "subject": "a-palatinae-minores",
+      "relatie": "tak_van",
+      "object": "a-palatina-descendens",
+      "bron": "H6 › A. maxillaris",
+      "letOp": "zacht verhemelte, tonsillen",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f127",
+      "subject": "a-sphenopalatina",
+      "relatie": "loopt_door",
+      "object": "op-foramen-sphenopalatinum",
+      "bron": "H6 › A. maxillaris",
+      "letOp": "de neusholte in",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f128",
+      "subject": "a-subclavia",
+      "relatie": "ligt_op_niveau",
+      "object": "tussen m. scalenus anterior en medius (met plexus brachialis)",
+      "bron": "H6 › A. subclavia",
+      "letOp": "de v. subclavia loopt vóór de m. scalenus anterior",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f129",
+      "subject": "a-vertebralis",
+      "relatie": "tak_van",
+      "object": "a-subclavia",
+      "bron": "H6 › A. subclavia",
+      "letOp": "eerste tak (meest mediaal)",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f130",
+      "subject": "a-truncus-thyrocervicalis",
+      "relatie": "tak_van",
+      "object": "a-subclavia",
+      "bron": "H6 › A. subclavia",
+      "letOp": "tweede tak",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f131",
+      "subject": "a-thoracica-interna",
+      "relatie": "tak_van",
+      "object": "a-subclavia",
+      "bron": "H6 › A. subclavia",
+      "letOp": "derde tak",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f132",
+      "subject": "a-axillaris",
+      "relatie": "tak_van",
+      "object": "a-subclavia",
+      "bron": "H6 › A. subclavia",
+      "letOp": "voortzetting na de eerste rib (geen zijtak)",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f133",
+      "subject": "a-vertebralis",
+      "relatie": "ligt_op_niveau",
+      "object": "w-c6",
+      "bron": "H6 › A. subclavia",
+      "letOp": "gaat vanaf C6 in de foramina transversaria (tot C1)",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f134",
+      "subject": "a-vertebralis",
+      "relatie": "loopt_door",
+      "object": "op-foramina-transversaria",
+      "bron": "H6 › A. subclavia",
+      "letOp": "van C6 tot C1",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f135",
+      "subject": "a-vertebralis",
+      "relatie": "loopt_door",
+      "object": "op-sulcus-arteriae-vertebralis",
+      "bron": "H6 › A. subclavia",
+      "letOp": "achter de massa lateralis van de atlas",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f136",
+      "subject": "a-vertebralis",
+      "relatie": "loopt_door",
+      "object": "op-foramen-magnum",
+      "bron": "H6 › A. subclavia",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f137",
+      "subject": "a-basilaris",
+      "relatie": "tak_van",
+      "object": "a-vertebralis",
+      "bron": "H6 › A. subclavia",
+      "letOp": "ontstaat op de clivus door versmelting van linker en rechter a. vertebralis",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f138",
+      "subject": "a-thyroidea-inferior",
+      "relatie": "tak_van",
+      "object": "a-truncus-thyrocervicalis",
+      "bron": "H6 › A. subclavia",
+      "letOp": "naar de onderpool van de schildklier",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f139",
+      "subject": "a-transversa-colli",
+      "relatie": "tak_van",
+      "object": "a-truncus-thyrocervicalis",
+      "bron": "H6 › A. subclavia",
+      "letOp": "vóór scalenus anterior en plexus brachialis naar de trapezius",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f140",
+      "subject": "a-laryngea-inferior",
+      "relatie": "tak_van",
+      "object": "a-thyroidea-inferior",
+      "bron": "H6 › A. subclavia",
+      "letOp": "gaat met de n. laryngeus recurrens de larynx in",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f141",
+      "subject": "a-thyroidea-inferior",
+      "relatie": "ligt_op_niveau",
+      "object": "w-c6",
+      "bron": "H6 › A. subclavia",
+      "letOp": "loopt naar C6 en dan mediaal naar de onderpool van de schildklier",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f142",
+      "subject": "a-epigastrica-superior",
+      "relatie": "tak_van",
+      "object": "a-thoracica-interna",
+      "bron": "H6 › A. subclavia",
+      "letOp": "voortzetting ter hoogte van de 7e rib",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f143",
+      "subject": "a-thoracica-interna",
+      "relatie": "ligt_op_niveau",
+      "object": "binnenkant voorste thoraxwand, naast het sternum",
+      "bron": "H6 › A. subclavia",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f144",
+      "subject": "a-cerebri-posterior",
+      "relatie": "tak_van",
+      "object": "a-basilaris",
+      "bron": "H6 › Circulus arteriosus van Willis",
+      "letOp": "de a. basilaris splitst in twee aa. cerebri posteriores",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f145",
+      "subject": "a-cerebri-anterior",
+      "relatie": "deel_van",
+      "object": "r-circulus-arteriosus-willisi",
+      "bron": "H6 › Circulus arteriosus van Willis",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f146",
+      "subject": "a-communicans-anterior",
+      "relatie": "deel_van",
+      "object": "r-circulus-arteriosus-willisi",
+      "bron": "H6 › Circulus arteriosus van Willis",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f147",
+      "subject": "a-communicans-posterior",
+      "relatie": "deel_van",
+      "object": "r-circulus-arteriosus-willisi",
+      "bron": "H6 › Circulus arteriosus van Willis",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f148",
+      "subject": "a-cerebri-posterior",
+      "relatie": "deel_van",
+      "object": "r-circulus-arteriosus-willisi",
+      "bron": "H6 › Circulus arteriosus van Willis",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f149",
+      "subject": "a-carotis-interna",
+      "relatie": "deel_van",
+      "object": "r-circulus-arteriosus-willisi",
+      "bron": "H6 › A. carotis interna",
+      "letOp": "voedt het voorste deel van de circulus van Willis",
+      "teControleren": true,
+      "twijfel": "samenvatting zegt 'voedt het voorste deel' en dat de aa. communicantes posteriores ermee verbonden zijn"
+    },
+    {
+      "id": "H6-f150",
+      "subject": "a-brachialis",
+      "relatie": "tak_van",
+      "object": "a-axillaris",
+      "bron": "H6 › Arm",
+      "letOp": "voortzetting (geen zijtak)",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f151",
+      "subject": "a-profunda-brachii",
+      "relatie": "tak_van",
+      "object": "a-brachialis",
+      "bron": "H6 › Arm",
+      "letOp": "afgegeven bij de pees van de latissimus dorsi",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f152",
+      "subject": "a-radialis",
+      "relatie": "tak_van",
+      "object": "a-brachialis",
+      "bron": "H6 › Arm",
+      "letOp": "splitsing net onder de elleboogplooi; verlengde van de brachialis maar kleiner dan de ulnaris",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f153",
+      "subject": "a-ulnaris",
+      "relatie": "tak_van",
+      "object": "a-brachialis",
+      "bron": "H6 › Arm",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f154",
+      "subject": "a-arcus-palmaris-profundus",
+      "relatie": "tak_van",
+      "object": "a-radialis",
+      "bron": "H6 › Arm",
+      "letOp": "de a. radialis eindigt in de arcus palmaris profundus",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f155",
+      "subject": "a-arcus-palmaris-superficialis",
+      "relatie": "tak_van",
+      "object": "a-ulnaris",
+      "bron": "H6 › Arm",
+      "letOp": "de a. ulnaris eindigt in de arcus palmaris superficialis",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f156",
+      "subject": "a-digitales-palmares",
+      "relatie": "tak_van",
+      "object": "a-arcus-palmaris-superficialis",
+      "bron": "H6 › Arm",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f157",
+      "subject": "a-radialis",
+      "relatie": "ligt_op_niveau",
+      "object": "pols: lateraal van de pees van de m. flexor carpi radialis",
+      "bron": "H6 › Arm",
+      "letOp": "plaats om de pols te nemen",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f158",
+      "subject": "a-brachialis",
+      "relatie": "ligt_op_niveau",
+      "object": "mediale zijde humerus, groeve tussen biceps en brachialis",
+      "bron": "H6 › Arm",
+      "letOp": "voorkeursplaats voor de bloeddrukmeting",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f159",
+      "subject": "a-truncus-coeliacus",
+      "relatie": "tak_van",
+      "object": "a-aorta-abdominalis",
+      "bron": "H6 › Aorta abdominalis en bekken",
+      "letOp": "viscerale tak",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f160",
+      "subject": "a-mesenterica-superior",
+      "relatie": "tak_van",
+      "object": "a-aorta-abdominalis",
+      "bron": "H6 › Aorta abdominalis en bekken",
+      "letOp": "viscerale tak",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f161",
+      "subject": "a-mesenterica-inferior",
+      "relatie": "tak_van",
+      "object": "a-aorta-abdominalis",
+      "bron": "H6 › Aorta abdominalis en bekken",
+      "letOp": "viscerale tak",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f162",
+      "subject": "a-renales",
+      "relatie": "tak_van",
+      "object": "a-aorta-abdominalis",
+      "bron": "H6 › Aorta abdominalis en bekken",
+      "letOp": "viscerale tak",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f163",
+      "subject": "a-lumbales",
+      "relatie": "tak_van",
+      "object": "a-aorta-abdominalis",
+      "bron": "H6 › Aorta abdominalis en bekken",
+      "letOp": "pariëtale tak",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f164",
+      "subject": "a-sacralis-mediana",
+      "relatie": "tak_van",
+      "object": "a-aorta-abdominalis",
+      "bron": "H6 › Aorta abdominalis en bekken",
+      "letOp": "pariëtale tak",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f165",
+      "subject": "a-iliaca-communis",
+      "relatie": "tak_van",
+      "object": "a-aorta-abdominalis",
+      "bron": "H6 › Aorta abdominalis en bekken",
+      "letOp": "eindtak (oud examen: 'vertakking van de aorta' = juist)",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f166",
+      "subject": "a-aorta-abdominalis",
+      "relatie": "ligt_op_niveau",
+      "object": "w-l4",
+      "bron": "H6 › Aorta abdominalis en bekken",
+      "letOp": "splitst ONDER L4 in de twee aa. iliacae communes",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f167",
+      "subject": "a-truncus-coeliacus",
+      "relatie": "ligt_op_niveau",
+      "object": "meteen onder het diafragma",
+      "bron": "H6 › Aorta abdominalis en bekken",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f168",
+      "subject": "a-mesenterica-superior",
+      "relatie": "ligt_op_niveau",
+      "object": "w-l1",
+      "bron": "H6 › Aorta abdominalis en bekken",
+      "letOp": "± L1",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f169",
+      "subject": "a-renales",
+      "relatie": "ligt_op_niveau",
+      "object": "w-l2",
+      "bron": "H6 › Aorta abdominalis en bekken",
+      "letOp": "± L2",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f170",
+      "subject": "a-mesenterica-inferior",
+      "relatie": "ligt_op_niveau",
+      "object": "w-l3",
+      "bron": "H6 › Aorta abdominalis en bekken",
+      "letOp": "± L3",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f171",
+      "subject": "a-gastrica-sinistra",
+      "relatie": "tak_van",
+      "object": "a-truncus-coeliacus",
+      "bron": "H6 › Aorta abdominalis en bekken",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f172",
+      "subject": "a-hepatica-communis",
+      "relatie": "tak_van",
+      "object": "a-truncus-coeliacus",
+      "bron": "H6 › Aorta abdominalis en bekken",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f173",
+      "subject": "a-lienalis",
+      "relatie": "tak_van",
+      "object": "a-truncus-coeliacus",
+      "bron": "H6 › Aorta abdominalis en bekken",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f174",
+      "subject": "a-iliaca-interna",
+      "relatie": "tak_van",
+      "object": "a-iliaca-communis",
+      "bron": "H6 › Aorta abdominalis en bekken",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f175",
+      "subject": "a-iliaca-externa",
+      "relatie": "tak_van",
+      "object": "a-iliaca-communis",
+      "bron": "H6 › Aorta abdominalis en bekken",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f176",
+      "subject": "a-iliaca-communis",
+      "relatie": "ligt_op_niveau",
+      "object": "splitst voor de articulatio sacroiliaca",
+      "bron": "H6 › Aorta abdominalis en bekken",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f177",
+      "subject": "a-gluteae",
+      "relatie": "tak_van",
+      "object": "a-iliaca-interna",
+      "bron": "H6 › Aorta abdominalis en bekken",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f178",
+      "subject": "a-pudenda-interna",
+      "relatie": "tak_van",
+      "object": "a-iliaca-interna",
+      "bron": "H6 › Aorta abdominalis en bekken",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f179",
+      "subject": "a-epigastrica-inferior",
+      "relatie": "tak_van",
+      "object": "a-iliaca-externa",
+      "bron": "H6 › Aorta abdominalis en bekken",
+      "letOp": "anastomoseert met de a. epigastrica superior",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f180",
+      "subject": "a-circumflexa-ilium-profunda",
+      "relatie": "tak_van",
+      "object": "a-iliaca-externa",
+      "bron": "H6 › Aorta abdominalis en bekken",
+      "letOp": "bewaard bij een crista iliaca-transplantaat en aan de a. facialis gehecht",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f181",
+      "subject": "a-femoralis",
+      "relatie": "tak_van",
+      "object": "a-iliaca-externa",
+      "bron": "H6 › Been",
+      "letOp": "verlengde onder het lig. inguinale (geen zijtak)",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f182",
+      "subject": "a-femoralis-profunda",
+      "relatie": "tak_van",
+      "object": "a-femoralis",
+      "bron": "H6 › Been",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f183",
+      "subject": "a-femoralis",
+      "relatie": "loopt_door",
+      "object": "op-hiatus-adductorius",
+      "bron": "H6 › Been",
+      "letOp": "naar de knieholte",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f184",
+      "subject": "a-poplitea",
+      "relatie": "tak_van",
+      "object": "a-femoralis",
+      "bron": "H6 › Been",
+      "letOp": "voortzetting na de hiatus adductorius",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f185",
+      "subject": "a-tibialis-anterior",
+      "relatie": "tak_van",
+      "object": "a-poplitea",
+      "bron": "H6 › Been",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f186",
+      "subject": "a-tibialis-posterior",
+      "relatie": "tak_van",
+      "object": "a-poplitea",
+      "bron": "H6 › Been",
+      "letOp": "het verlengde van de poplitea",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f187",
+      "subject": "a-dorsalis-pedis",
+      "relatie": "tak_van",
+      "object": "a-tibialis-anterior",
+      "bron": "H6 › Been",
+      "letOp": "voortzetting op de voetrug",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f188",
+      "subject": "a-arcuata",
+      "relatie": "tak_van",
+      "object": "a-dorsalis-pedis",
+      "bron": "H6 › Been",
+      "letOp": "",
+      "teControleren": true,
+      "twijfel": "'Ze geeft de a. arcuata af' kan op de a. tibialis anterior of de a. dorsalis pedis slaan"
+    },
+    {
+      "id": "H6-f189",
+      "subject": "a-fibularis",
+      "relatie": "tak_van",
+      "object": "a-tibialis-posterior",
+      "bron": "H6 › Been",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f190",
+      "subject": "a-plantaris-medialis",
+      "relatie": "tak_van",
+      "object": "a-tibialis-posterior",
+      "bron": "H6 › Been",
+      "letOp": "splitsing in de voetzool, na de malleolus medialis",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f191",
+      "subject": "a-plantaris-lateralis",
+      "relatie": "tak_van",
+      "object": "a-tibialis-posterior",
+      "bron": "H6 › Been",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f192",
+      "subject": "a-femoralis",
+      "relatie": "ligt_op_niveau",
+      "object": "n. femoralis lateraal, v. femoralis mediaal ervan",
+      "bron": "H6 › Been",
+      "letOp": "NAVeL van lateraal naar mediaal",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f193",
+      "subject": "v-supratrochlearis",
+      "relatie": "mondt_uit_in",
+      "object": "v-angularis",
+      "bron": "H6 › Hoofd en hals",
+      "letOp": "vloeit samen met de v. supraorbitalis",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f194",
+      "subject": "v-supraorbitalis",
+      "relatie": "mondt_uit_in",
+      "object": "v-angularis",
+      "bron": "H6 › Hoofd en hals",
+      "letOp": "vloeit samen met de v. supratrochlearis",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f195",
+      "subject": "v-angularis",
+      "relatie": "mondt_uit_in",
+      "object": "v-facialis",
+      "bron": "H6 › Hoofd en hals",
+      "letOp": "gaat over in de v. facialis",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f196",
+      "subject": "v-facialis",
+      "relatie": "mondt_uit_in",
+      "object": "v-jugularis-interna",
+      "bron": "H6 › Hoofd en hals",
+      "letOp": "onder de mandibularand",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f197",
+      "subject": "v-temporalis-superficialis",
+      "relatie": "mondt_uit_in",
+      "object": "v-retromandibularis",
+      "bron": "H6 › Hoofd en hals",
+      "letOp": "vloeit samen met de v. maxillaris in de parotis",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f198",
+      "subject": "v-maxillaris",
+      "relatie": "mondt_uit_in",
+      "object": "v-retromandibularis",
+      "bron": "H6 › Hoofd en hals",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f199",
+      "subject": "v-retromandibularis",
+      "relatie": "mondt_uit_in",
+      "object": "v-jugularis-externa",
+      "bron": "H6 › Hoofd en hals",
+      "letOp": "vormt met de v. auricularis posterior de v. jugularis externa",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f200",
+      "subject": "v-auricularis-posterior",
+      "relatie": "mondt_uit_in",
+      "object": "v-jugularis-externa",
+      "bron": "H6 › Hoofd en hals",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f201",
+      "subject": "v-jugularis-externa",
+      "relatie": "mondt_uit_in",
+      "object": "v-subclavia",
+      "bron": "H6 › Hoofd en hals",
+      "letOp": "oppervlakkig over de m. sternocleidomastoideus",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f202",
+      "subject": "v-jugularis-anterior",
+      "relatie": "mondt_uit_in",
+      "object": "v-subclavia",
+      "bron": "H6 › Hoofd en hals",
+      "letOp": "draineert de submandibulaire streek",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f203",
+      "subject": "v-occipitalis",
+      "relatie": "mondt_uit_in",
+      "object": "v-jugularis-interna",
+      "bron": "H6 › Hoofd en hals",
+      "letOp": "door de trapeziuspees",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f204",
+      "subject": "v-ophthalmica-superior",
+      "relatie": "mondt_uit_in",
+      "object": "r-sinus-cavernosus",
+      "bron": "H6 › Hoofd en hals",
+      "letOp": "anastomoseert met de v. angularis: infectie bovenkaak/bovenlip kan zo naar de schedel (sinus cavernosus-trombose)",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f205",
+      "subject": "v-retromandibularis",
+      "relatie": "ligt_op_niveau",
+      "object": "in de parotis: dieper dan n. facialis, oppervlakkiger dan carotis externa",
+      "bron": "H6 › Hoofd en hals",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f206",
+      "subject": "v-plexus-pterygoideus",
+      "relatie": "ligt_op_niveau",
+      "object": "tussen m. temporalis en mm. pterygoidei",
+      "bron": "H6 › Hoofd en hals",
+      "letOp": "draineert kaakspieren en bovenkaak; verbonden met de schedelholte: aspireren bij tuberanesthesie",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f207",
+      "subject": "v-cephalica",
+      "relatie": "mondt_uit_in",
+      "object": "v-axillaris",
+      "bron": "H6 › Arm",
+      "letOp": "begint aan de duimzijde, loopt lateraal van de bicepspees",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f208",
+      "subject": "v-basilica",
+      "relatie": "mondt_uit_in",
+      "object": "v-axillaris",
+      "bron": "H6 › Arm",
+      "letOp": "begint aan de pinkzijde, loopt mediaal; wordt de v. axillaris",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f209",
+      "subject": "v-axillaris",
+      "relatie": "mondt_uit_in",
+      "object": "v-subclavia",
+      "bron": "H6 › Arm",
+      "letOp": "wordt aan de eerste rib de v. subclavia",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f210",
+      "subject": "v-subclavia",
+      "relatie": "mondt_uit_in",
+      "object": "v-brachiocephalica",
+      "bron": "H6 › Arm",
+      "letOp": "vormt met de v. jugularis interna de v. brachiocephalica",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f211",
+      "subject": "v-jugularis-interna",
+      "relatie": "mondt_uit_in",
+      "object": "v-brachiocephalica",
+      "bron": "H6 › Arm",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f212",
+      "subject": "v-brachiocephalica",
+      "relatie": "mondt_uit_in",
+      "object": "v-cava-superior",
+      "bron": "H6 › Arm",
+      "letOp": "rechter kort en steil, linker langer en boven de aortaboog",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f213",
+      "subject": "v-subclavia",
+      "relatie": "ligt_op_niveau",
+      "object": "vóór de m. scalenus anterior",
+      "bron": "H6 › Arm",
+      "letOp": "de a. subclavia loopt erachter",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f214",
+      "subject": "v-mediana-cubiti",
+      "relatie": "ligt_op_niveau",
+      "object": "elleboogplooi, verbindt v. cephalica en v. basilica",
+      "bron": "H6 › Arm",
+      "letOp": "geliefkoosde plaats voor een bloedafname",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f215",
+      "subject": "v-azygos",
+      "relatie": "mondt_uit_in",
+      "object": "v-cava-superior",
+      "bron": "H6 › Thorax",
+      "letOp": "draineert de rechter intercostale venen; mondt achteraan uit",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f216",
+      "subject": "v-hemiazygos",
+      "relatie": "mondt_uit_in",
+      "object": "v-azygos",
+      "bron": "H6 › Thorax",
+      "letOp": "draineert de linker intercostale venen; steekt over op T7–T8",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f217",
+      "subject": "v-saphena-parva",
+      "relatie": "mondt_uit_in",
+      "object": "v-poplitea",
+      "bron": "H6 › Been",
+      "letOp": "begint achter de malleolus lateralis",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f218",
+      "subject": "v-saphena-magna",
+      "relatie": "mondt_uit_in",
+      "object": "v-femoralis",
+      "bron": "H6 › Been",
+      "letOp": "begint vóór de malleolus medialis; langste vene van het lichaam",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f219",
+      "subject": "v-poplitea",
+      "relatie": "mondt_uit_in",
+      "object": "v-femoralis",
+      "bron": "H6 › Been",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f220",
+      "subject": "v-femoralis",
+      "relatie": "mondt_uit_in",
+      "object": "v-iliaca-externa",
+      "bron": "H6 › Been",
+      "letOp": "onder het lig. inguinale",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f221",
+      "subject": "v-iliaca-externa",
+      "relatie": "mondt_uit_in",
+      "object": "v-iliaca-communis",
+      "bron": "H6 › Been",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f222",
+      "subject": "v-iliaca-interna",
+      "relatie": "mondt_uit_in",
+      "object": "v-iliaca-communis",
+      "bron": "H6 › Been",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f223",
+      "subject": "v-iliaca-communis",
+      "relatie": "mondt_uit_in",
+      "object": "v-cava-inferior",
+      "bron": "H6 › Been",
+      "letOp": "beide iliacae communes vormen de v. cava inferior",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f224",
+      "subject": "v-cava-inferior",
+      "relatie": "ligt_op_niveau",
+      "object": "w-l5",
+      "bron": "H6 › Been",
+      "letOp": "ontstaat rechts van L5",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f225",
+      "subject": "v-hepaticae",
+      "relatie": "mondt_uit_in",
+      "object": "v-cava-inferior",
+      "bron": "H6 › Been",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f226",
+      "subject": "v-renales",
+      "relatie": "mondt_uit_in",
+      "object": "v-cava-inferior",
+      "bron": "H6 › Been",
+      "letOp": "",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f227",
+      "subject": "v-testicularis",
+      "relatie": "mondt_uit_in",
+      "object": "v-cava-inferior",
+      "bron": "H6 › Been",
+      "letOp": "alleen de RECHTER v. testicularis",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f228",
+      "subject": "v-testicularis",
+      "relatie": "mondt_uit_in",
+      "object": "v-renales",
+      "bron": "H6 › Been",
+      "letOp": "de LINKER mondt onder een rechte hoek in de linker v. renalis: daarom links makkelijker een varicocèle",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f229",
+      "subject": "v-porta",
+      "relatie": "mondt_uit_in",
+      "object": "r-lever",
+      "bron": "H6 › Been",
+      "letOp": "brengt het bloed van de buikorganen naar de lever",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f230",
+      "subject": "v-porta",
+      "relatie": "ligt_op_niveau",
+      "object": "w-l2",
+      "bron": "H6 › Been",
+      "letOp": "vanaf L2, ± 8 cm",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f231",
+      "subject": "v-mesentericae",
+      "relatie": "mondt_uit_in",
+      "object": "v-porta",
+      "bron": "H6 › Been",
+      "letOp": "",
+      "teControleren": true,
+      "twijfel": "samenvatting: v. porta 'brengt het bloed van de buikorganen (vv. mesentericae, v. lienalis, v. gastrica)' — uitmonding niet letterlijk"
+    },
+    {
+      "id": "H6-f232",
+      "subject": "v-lienalis",
+      "relatie": "mondt_uit_in",
+      "object": "v-porta",
+      "bron": "H6 › Been",
+      "letOp": "",
+      "teControleren": true,
+      "twijfel": "samenvatting: v. porta 'brengt het bloed van de buikorganen (vv. mesentericae, v. lienalis, v. gastrica)' — uitmonding niet letterlijk"
+    },
+    {
+      "id": "H6-f233",
+      "subject": "v-gastrica",
+      "relatie": "mondt_uit_in",
+      "object": "v-porta",
+      "bron": "H6 › Been",
+      "letOp": "",
+      "teControleren": true,
+      "twijfel": "samenvatting: v. porta 'brengt het bloed van de buikorganen (vv. mesentericae, v. lienalis, v. gastrica)' — uitmonding niet letterlijk"
+    },
+    {
+      "id": "H6-f234",
+      "subject": "l-ductus-thoracicus",
+      "relatie": "mondt_uit_in",
+      "object": "v-subclavia",
+      "bron": "H6 › Het lymfatisch systeem",
+      "letOp": "LINKER v. subclavia (veneuze hoek links); draineert al de rest: linker hoofd-hals, linker arm, linker thorax, abdomen en beide benen",
+      "teControleren": false,
+      "twijfel": ""
+    },
+    {
+      "id": "H6-f235",
+      "subject": "l-ductus-lymphaticus-dexter",
+      "relatie": "mondt_uit_in",
+      "object": "v-subclavia",
+      "bron": "H6 › Het lymfatisch systeem",
+      "letOp": "RECHTER v. subclavia (veneuze hoek rechts); draineert rechter helft van hoofd en hals, rechter thorax, rechter arm",
+      "teControleren": false,
+      "twijfel": ""
+    }
+  ],
+  "verwarringen": [
+    {
+      "a": "k-mitralis",
+      "b": "k-tricuspidalis",
+      "uitleg": "Mitralis (2 slippen) ligt links tussen linker atrium en ventrikel; tricuspidalis (3 slippen) rechts. De cursustekst verwisselt ze.",
+      "bron": "H6 › De bloedstroom door het hart en de kleppen"
+    },
+    {
+      "a": "a-thyroidea-superior",
+      "b": "a-thyroidea-inferior",
+      "uitleg": "De a. thyroidea superior komt van de carotis externa (bovenpool); de a. thyroidea inferior van de truncus thyrocervicalis (onderpool).",
+      "bron": "H6 › A. carotis externa"
+    },
+    {
+      "a": "a-laryngea-superior",
+      "b": "a-laryngea-inferior",
+      "uitleg": "De a. laryngea superior is een tak van de a. thyroidea superior (met n. laryngeus superior); de a. laryngea inferior van de a. thyroidea inferior (met n. laryngeus recurrens).",
+      "bron": "H6 › A. subclavia"
+    },
+    {
+      "a": "a-carotis-interna",
+      "b": "a-carotis-externa",
+      "uitleg": "De interna geeft in de hals geen enkele zijtak (hersenen, oog) en ligt dorsaal-lateraal; de externa geeft veel takken en ligt ventraal-mediaal.",
+      "bron": "H6 › A. carotis interna"
+    },
+    {
+      "a": "a-palatina-ascendens",
+      "b": "a-palatina-descendens",
+      "uitleg": "De a. palatina ascendens is een tak van de a. facialis; de a. palatina descendens van de a. maxillaris.",
+      "bron": "H6 › A. maxillaris"
+    },
+    {
+      "a": "a-facialis",
+      "b": "a-maxillaris",
+      "uitleg": "De a. facialis (en a. lingualis) komt rechtstreeks van de carotis externa en is geen tak van de a. maxillaris.",
+      "bron": "H6 › A. maxillaris"
+    },
+    {
+      "a": "a-subclavia",
+      "b": "v-subclavia",
+      "uitleg": "De v. subclavia loopt vóór de m. scalenus anterior, de a. subclavia erachter (tussen scalenus anterior en medius).",
+      "bron": "H6 › Arm"
+    },
+    {
+      "a": "v-cephalica",
+      "b": "v-basilica",
+      "uitleg": "Cephalica begint aan de duimzijde en loopt lateraal; basilica aan de pinkzijde en loopt mediaal (Binnenkant).",
+      "bron": "H6 › Arm"
+    },
+    {
+      "a": "a-pulmonales",
+      "b": "v-pulmonales",
+      "uitleg": "Aa. pulmonales voeren zuurstofarm bloed van het hart weg, vv. pulmonales zuurstofrijk bloed naar het hart: de richting bepaalt de naam.",
+      "bron": "H6 › Arterie of vene: een kwestie van richting"
+    },
+    {
+      "a": "l-ductus-thoracicus",
+      "b": "l-ductus-lymphaticus-dexter",
+      "uitleg": "De ductus lymphaticus dexter draineert rechter hoofd-hals, rechter thorax en arm naar de rechter v. subclavia; de ductus thoracicus al de rest naar de linker.",
+      "bron": "H6 › Het lymfatisch systeem"
+    },
+    {
+      "a": "v-saphena-magna",
+      "b": "v-saphena-parva",
+      "uitleg": "Magna begint vóór de malleolus medialis en mondt uit in de v. femoralis; parva achter de malleolus lateralis en gaat naar de v. poplitea.",
+      "bron": "H6 › Been"
+    }
+  ],
+  "routes": [
+    {
+      "id": "route-bloedstroom-hart",
+      "titel": "De bloedstroom door het hart",
+      "bron": "H6 › De bloedstroom door het hart en de kleppen",
+      "stappen": [
+        "vv. cavae en sinus coronarius",
+        "rechter atrium",
+        "valva tricuspidalis",
+        "rechter ventrikel",
+        "pulmonalisklep",
+        "truncus pulmonalis naar de longen",
+        "vier vv. pulmonales",
+        "linker atrium",
+        "valva mitralis",
+        "linker ventrikel",
+        "aortaklep",
+        "aorta ascendens"
+      ]
+    },
+    {
+      "id": "route-takken-arcus-aortae",
+      "titel": "Takken van de aortaboog (van rechts naar links)",
+      "bron": "H6 › De aorta",
+      "stappen": [
+        "truncus brachiocephalicus",
+        "linker a. carotis communis",
+        "linker a. subclavia"
+      ]
+    },
+    {
+      "id": "route-takken-carotis-externa",
+      "titel": "Takken van de a. carotis externa van onder naar boven (ezelsbruggetje)",
+      "bron": "H6 › A. carotis externa",
+      "stappen": [
+        "a. thyroidea superior",
+        "a. pharyngea ascendens",
+        "a. lingualis",
+        "a. facialis",
+        "a. occipitalis",
+        "a. auricularis posterior",
+        "a. maxillaris",
+        "a. temporalis superficialis"
+      ]
+    },
+    {
+      "id": "route-takken-a-maxillaris",
+      "titel": "De elf takken van de a. maxillaris (volgorde van de prof)",
+      "bron": "H6 › A. maxillaris",
+      "stappen": [
+        "a. auricularis profunda",
+        "a. tympanica anterior",
+        "a. meningea media",
+        "a. alveolaris inferior",
+        "spiertakken (masseterica, buccalis, temporales profundae)",
+        "a. alveolaris superior posterior",
+        "a. infraorbitalis",
+        "a. palatina descendens",
+        "a. sphenopalatina"
+      ]
+    },
+    {
+      "id": "route-delen-a-maxillaris",
+      "titel": "De drie delen van de a. maxillaris",
+      "bron": "H6 › A. maxillaris",
+      "stappen": [
+        "mandibulair deel (achter het collum)",
+        "pterygoïd deel (langs m. pterygoideus lateralis)",
+        "pterygopalatin deel (fossa pterygopalatina)"
+      ]
+    },
+    {
+      "id": "route-a-carotis-interna",
+      "titel": "Verloop van de a. carotis interna",
+      "bron": "H6 › A. carotis interna",
+      "stappen": [
+        "hals: geen zijtakken",
+        "canalis caroticus (pars petrosa)",
+        "komt boven foramen lacerum uit",
+        "horizontaal in de sinus cavernosus",
+        "sifon: a. ophthalmica afgegeven",
+        "a. cerebri anterior en media"
+      ]
+    },
+    {
+      "id": "route-a-vertebralis",
+      "titel": "Verloop van de a. vertebralis",
+      "bron": "H6 › A. subclavia",
+      "stappen": [
+        "uit de a. subclavia",
+        "foramina transversaria vanaf C6",
+        "tot C1 (atlas)",
+        "sulcus arteriae vertebralis",
+        "foramen magnum",
+        "versmelt tot a. basilaris op de clivus"
+      ]
+    },
+    {
+      "id": "route-takken-a-subclavia",
+      "titel": "Takken van de a. subclavia van mediaal naar lateraal",
+      "bron": "H6 › A. subclavia",
+      "stappen": [
+        "a. vertebralis",
+        "truncus thyrocervicalis",
+        "a. thoracica interna"
+      ]
+    },
+    {
+      "id": "route-arterien-arm",
+      "titel": "Arteriën van de arm",
+      "bron": "H6 › Arm",
+      "stappen": [
+        "a. subclavia",
+        "a. axillaris (na eerste rib)",
+        "a. brachialis",
+        "a. radialis en a. ulnaris",
+        "arcus palmaris profundus en superficialis",
+        "aa. digitales palmares"
+      ]
+    },
+    {
+      "id": "route-arterien-been",
+      "titel": "Arteriën van het been",
+      "bron": "H6 › Been",
+      "stappen": [
+        "a. iliaca externa",
+        "a. femoralis (onder lig. inguinale)",
+        "hiatus adductorius",
+        "a. poplitea",
+        "a. tibialis anterior en posterior",
+        "a. dorsalis pedis / aa. plantares"
+      ]
+    },
+    {
+      "id": "route-venen-been",
+      "titel": "Veneuze terugvloei uit het been",
+      "bron": "H6 › Been",
+      "stappen": [
+        "v. poplitea",
+        "v. femoralis",
+        "v. iliaca externa (onder lig. inguinale)",
+        "v. iliaca communis",
+        "v. cava inferior (rechts van L5)",
+        "rechter atrium"
+      ]
+    },
+    {
+      "id": "route-venen-arm",
+      "titel": "Veneuze terugvloei uit de arm",
+      "bron": "H6 › Arm",
+      "stappen": [
+        "v. cephalica / v. basilica",
+        "v. axillaris",
+        "v. subclavia (aan eerste rib)",
+        "v. brachiocephalica",
+        "v. cava superior",
+        "rechter atrium"
+      ]
+    }
+  ],
+  "stellingen": [
+    {
+      "id": "H6-s01",
+      "stelling": "In werkelijkheid liggen de atria boven de ventrikels.",
+      "waar": false,
+      "uitleg": "De schooltekening klopt morfologisch, maar in werkelijkheid liggen de atria achter de ventrikels.",
+      "bron": "H6 › Ligging",
+      "callout": "letop"
+    },
+    {
+      "id": "H6-s02",
+      "stelling": "Van voor (norma ventralis) zie je vooral de ventrikels, vooral het rechter.",
+      "waar": true,
+      "uitleg": "De atria liggen achter de ventrikels; van voor zie je vooral de ventrikels, van achter de atria.",
+      "bron": "H6 › Ligging",
+      "callout": "letop"
+    },
+    {
+      "id": "H6-s03",
+      "stelling": "De mitralisklep ligt tussen het linker atrium en het linker ventrikel.",
+      "waar": true,
+      "uitleg": "Mitralis = links, tricuspidalis = rechts (oud examen).",
+      "bron": "H6 › De bloedstroom door het hart en de kleppen",
+      "callout": "letop"
+    },
+    {
+      "id": "H6-s04",
+      "stelling": "De mitralisklep ligt ter hoogte van de rechter harthelft.",
+      "waar": false,
+      "uitleg": "Dit staat in de cursustekst maar is fout: de cursus verwisselt mitralis en tricuspidalis.",
+      "bron": "H6 › De bloedstroom door het hart en de kleppen",
+      "callout": "cursusfout"
+    },
+    {
+      "id": "H6-s05",
+      "stelling": "De valva tricuspidalis heeft drie slippen en ligt rechts.",
+      "waar": true,
+      "uitleg": "'Tri voor rechts'; LAB-RAT: Rechts Atrium Tricuspidalis.",
+      "bron": "H6 › De bloedstroom door het hart en de kleppen",
+      "callout": "ezelsbruggetje"
+    },
+    {
+      "id": "H6-s06",
+      "stelling": "De valva mitralis heeft drie slippen.",
+      "waar": false,
+      "uitleg": "De mijter (mitralis) heeft twee punten, net als de klep: bicuspidalis.",
+      "bron": "H6 › De bloedstroom door het hart en de kleppen",
+      "callout": "ezelsbruggetje"
+    },
+    {
+      "id": "H6-s07",
+      "stelling": "De a. thyroidea superior is de eerste (laagste) tak van de a. carotis externa.",
+      "waar": true,
+      "uitleg": "Some Anatomists Like Freaking Out Poor Medical Students: Superior thyroid eerst.",
+      "bron": "H6 › A. carotis externa",
+      "callout": "ezelsbruggetje"
+    },
+    {
+      "id": "H6-s08",
+      "stelling": "De a. occipitalis ontspringt lager dan de a. lingualis.",
+      "waar": false,
+      "uitleg": "Volgorde van onder naar boven: thyroidea superior, pharyngea ascendens, lingualis, facialis, occipitalis, …",
+      "bron": "H6 › A. carotis externa",
+      "callout": "ezelsbruggetje"
+    },
+    {
+      "id": "H6-s09",
+      "stelling": "De a. palatina ascendens is een tak van de a. maxillaris.",
+      "waar": false,
+      "uitleg": "Strikvraag: de a. palatina ascendens is een tak van de a. facialis.",
+      "bron": "H6 › A. maxillaris",
+      "callout": "letop"
+    },
+    {
+      "id": "H6-s10",
+      "stelling": "De a. facialis is een tak van de a. maxillaris.",
+      "waar": false,
+      "uitleg": "Strikvraag: de a. facialis en a. lingualis komen rechtstreeks van de carotis externa.",
+      "bron": "H6 › A. maxillaris",
+      "callout": "letop"
+    },
+    {
+      "id": "H6-s11",
+      "stelling": "De a. palatina descendens is een tak van de a. maxillaris.",
+      "waar": true,
+      "uitleg": "Ken de lijst van de elf takken van de a. maxillaris.",
+      "bron": "H6 › A. maxillaris",
+      "callout": "letop"
+    },
+    {
+      "id": "H6-s12",
+      "stelling": "De hersenen krijgen bloed via vier aanvoerwegen: twee aa. carotides internae en twee aa. vertebrales.",
+      "waar": true,
+      "uitleg": "De cirkel van Willis is de rotonde waar die vier samenkomen.",
+      "bron": "H6 › Circulus arteriosus van Willis",
+      "callout": "ezelsbruggetje"
+    },
+    {
+      "id": "H6-s13",
+      "stelling": "Het grootste deel van het hersenbloed komt via de aa. vertebrales.",
+      "waar": false,
+      "uitleg": "De twee carotides internae (vooraan) leveren het grootste deel; de vertebrales komen achteraan via de a. basilaris.",
+      "bron": "H6 › Circulus arteriosus van Willis",
+      "callout": "ezelsbruggetje"
+    },
+    {
+      "id": "H6-s14",
+      "stelling": "Een infectie van de bovenkaak kan via de v. angularis en de v. ophthalmica superior de sinus cavernosus bereiken.",
+      "waar": true,
+      "uitleg": "De v. ophthalmica superior mondt rechtstreeks in de intracraniële sinus cavernosus; gezichtsvenen hebben weinig kleppen.",
+      "bron": "H6 › Hoofd en hals",
+      "callout": "letop"
+    },
+    {
+      "id": "H6-s15",
+      "stelling": "Bij een tuberanesthesie in de bovenmolaarstreek is aspireren overbodig.",
+      "waar": false,
+      "uitleg": "Altijd goed aspireren: de kans is groot dat je in de plexus pterygoideus spuit.",
+      "bron": "H6 › Hoofd en hals",
+      "callout": "letop"
+    },
+    {
+      "id": "H6-s16",
+      "stelling": "De v. cephalica begint aan de duimzijde en loopt lateraal.",
+      "waar": true,
+      "uitleg": "Cephalica = duimkant (lateraal); Basilica = Binnenkant (mediaal).",
+      "bron": "H6 › Arm",
+      "callout": "ezelsbruggetje"
+    },
+    {
+      "id": "H6-s17",
+      "stelling": "De v. basilica loopt lateraal van de bicepspees.",
+      "waar": false,
+      "uitleg": "Basilica = Binnenkant: ze begint aan de pinkzijde en loopt mediaal.",
+      "bron": "H6 › Arm",
+      "callout": "ezelsbruggetje"
+    }
+  ]
+}

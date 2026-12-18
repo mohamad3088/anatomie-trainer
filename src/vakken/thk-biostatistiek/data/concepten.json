@@ -1,0 +1,1282 @@
+[
+ {
+  "tag": "ebd",
+  "naam": "Evidence-based tandheelkunde",
+  "hoofdstuk": 1,
+  "blok": "vandamme",
+  "verwar": [
+   "ebd-stappen"
+  ],
+  "sectie": "tbs1-wat-is-evidence-based",
+  "kop": "Wat is evidence-based tandheelkunde?"
+ },
+ {
+  "tag": "ebd-stappen",
+  "naam": "De vijf stappen van EBD (5 A's)",
+  "hoofdstuk": 1,
+  "blok": "vandamme",
+  "verwar": [
+   "pico",
+   "literatuur-beoordelen"
+  ],
+  "sectie": "tbs1-vijf-stappen-ebd",
+  "kop": "De vijf stappen van EBD"
+ },
+ {
+  "tag": "pico",
+  "naam": "PICO-vraag",
+  "hoofdstuk": 1,
+  "blok": "vandamme",
+  "verwar": [
+   "pirt"
+  ],
+  "sectie": "tbs1-klinisch-probleem-vertalen-pico",
+  "kop": "Een klinisch probleem vertalen in een PICO-vraag"
+ },
+ {
+  "tag": "domeinen",
+  "naam": "Vier domeinen van klinische vragen",
+  "hoofdstuk": 1,
+  "blok": "vandamme",
+  "verwar": [
+   "design-keuze"
+  ],
+  "sectie": "tbs1-vier-domeinen-problemen",
+  "kop": "Vier domeinen van problemen"
+ },
+ {
+  "tag": "design-keuze",
+  "naam": "Design kiezen bij een vraag",
+  "hoofdstuk": 2,
+  "blok": "vandamme",
+  "verwar": [
+   "domeinen",
+   "toetskeuze"
+  ],
+  "sectie": "tbs2-juiste-design-juiste-vraag",
+  "kop": "Het juiste design bij de juiste vraag"
+ },
+ {
+  "tag": "evidentiepiramide",
+  "naam": "Piramide van evidentie",
+  "hoofdstuk": 2,
+  "blok": "vandamme",
+  "verwar": [
+   "sr",
+   "ma"
+  ],
+  "sectie": "tbs2-piramide-evidentie",
+  "kop": "De piramide van evidentie"
+ },
+ {
+  "tag": "sr",
+  "naam": "Systematic review",
+  "hoofdstuk": 2,
+  "blok": "vandamme",
+  "verwar": [
+   "ma",
+   "evidentiepiramide"
+  ],
+  "sectie": "tbs2-systematische-review-meta-analyse",
+  "kop": "Systematische review en meta-analyse"
+ },
+ {
+  "tag": "design-rct",
+  "naam": "Gerandomiseerde gecontroleerde studie (RCT)",
+  "hoofdstuk": 2,
+  "blok": "vandamme",
+  "verwar": [
+   "design-cohort",
+   "design-diagnostisch"
+  ],
+  "sectie": "tbs2-gerandomiseerde-gecontroleerde-studie",
+  "kop": "De gerandomiseerde gecontroleerde studie (RCT)"
+ },
+ {
+  "tag": "randomisatie",
+  "naam": "Randomisatie",
+  "hoofdstuk": 2,
+  "blok": "vandamme",
+  "verwar": [
+   "allocation-concealment",
+   "blindering"
+  ],
+  "sectie": "tbs2-randomisatie",
+  "kop": "Randomisatie"
+ },
+ {
+  "tag": "confounder",
+  "naam": "Confounder",
+  "hoofdstuk": 2,
+  "blok": "vandamme",
+  "verwar": [
+   "bias"
+  ],
+  "sectie": "tbs2-confounders",
+  "kop": "Confounders"
+ },
+ {
+  "tag": "design-cohort",
+  "naam": "Cohortonderzoek",
+  "hoofdstuk": 2,
+  "blok": "vandamme",
+  "verwar": [
+   "design-case-control",
+   "design-rct"
+  ],
+  "sectie": "tbs2-cohortonderzoek",
+  "kop": "Cohortonderzoek"
+ },
+ {
+  "tag": "design-case-control",
+  "naam": "Patiënt-controleonderzoek (case-control)",
+  "hoofdstuk": 2,
+  "blok": "vandamme",
+  "verwar": [
+   "design-cohort"
+  ],
+  "sectie": "tbs2-patient-controleonderzoek",
+  "kop": "Patiënt-controleonderzoek (case-control)"
+ },
+ {
+  "tag": "design-cross-sectioneel",
+  "naam": "Cross-sectioneel onderzoek",
+  "hoofdstuk": 2,
+  "blok": "vandamme",
+  "verwar": [
+   "design-diagnostisch",
+   "design-cohort"
+  ],
+  "sectie": "tbs2-cross-sectioneel-onderzoek",
+  "kop": "Cross-sectioneel onderzoek"
+ },
+ {
+  "tag": "pseudowetenschap",
+  "naam": "Pseudowetenschap",
+  "hoofdstuk": 3,
+  "blok": "vandamme",
+  "verwar": [
+   "slechte-wetenschap"
+  ],
+  "sectie": "tbs3-kenmerken-pseudowetenschap",
+  "kop": "Kenmerken van pseudowetenschap"
+ },
+ {
+  "tag": "slechte-wetenschap",
+  "naam": "Slechte wetenschap",
+  "hoofdstuk": 3,
+  "blok": "vandamme",
+  "verwar": [
+   "pseudowetenschap"
+  ],
+  "sectie": "tbs3-vaker-dan-pseudowetenschap-slechte",
+  "kop": "Vaker dan pseudowetenschap: slechte wetenschap"
+ },
+ {
+  "tag": "bronnen-literatuur",
+  "naam": "Bronnen van literatuur",
+  "hoofdstuk": 3,
+  "blok": "vandamme",
+  "verwar": [
+   "sr-bronnen"
+  ],
+  "sectie": "tbs3-bronnen",
+  "kop": "Bronnen"
+ },
+ {
+  "tag": "zoektechniek",
+  "naam": "Zoektechniek (AND/OR/NOT, MeSH)",
+  "hoofdstuk": 3,
+  "blok": "vandamme",
+  "verwar": [],
+  "sectie": "tbs3-zoektechniek",
+  "kop": "Zoektechniek"
+ },
+ {
+  "tag": "literatuur-beoordelen",
+  "naam": "Literatuur beoordelen: validiteit, belang, toepasbaarheid",
+  "hoofdstuk": 3,
+  "blok": "vandamme",
+  "verwar": [
+   "pico",
+   "interne-validiteit"
+  ],
+  "sectie": "tbs3-literatuur-beoordelen",
+  "kop": "Literatuur beoordelen"
+ },
+ {
+  "tag": "interne-validiteit",
+  "naam": "Interne validiteit: acht vragen",
+  "hoofdstuk": 3,
+  "blok": "vandamme",
+  "verwar": [
+   "literatuur-beoordelen"
+  ],
+  "sectie": "tbs3-interne-validiteit-acht-vragen",
+  "kop": "Interne validiteit: acht vragen"
+ },
+ {
+  "tag": "impactfactor",
+  "naam": "Impactfactor",
+  "hoofdstuk": 3,
+  "blok": "vandamme",
+  "verwar": [],
+  "sectie": "tbs3-impactfactor",
+  "kop": "De impactfactor"
+ },
+ {
+  "tag": "bias",
+  "naam": "Bias (systematische fout)",
+  "hoofdstuk": 3,
+  "blok": "vandamme",
+  "verwar": [
+   "imprecisie",
+   "confounder"
+  ],
+  "sectie": "tbs3-bias",
+  "kop": "Bias"
+ },
+ {
+  "tag": "selectiebias",
+  "naam": "Selectiebias",
+  "hoofdstuk": 3,
+  "blok": "vandamme",
+  "verwar": [
+   "informatiebias",
+   "verificatiebias",
+   "spectrumbias"
+  ],
+  "sectie": "tbs3-soorten-bias",
+  "kop": "Soorten bias"
+ },
+ {
+  "tag": "informatiebias",
+  "naam": "Informatiebias",
+  "hoofdstuk": 3,
+  "blok": "vandamme",
+  "verwar": [
+   "selectiebias",
+   "recall-bias"
+  ],
+  "sectie": "tbs3-soorten-bias",
+  "kop": "Soorten bias"
+ },
+ {
+  "tag": "recall-bias",
+  "naam": "Recall bias en response bias",
+  "hoofdstuk": 3,
+  "blok": "vandamme",
+  "verwar": [
+   "informatiebias",
+   "selectiebias"
+  ],
+  "sectie": "tbs3-soorten-bias",
+  "kop": "Soorten bias"
+ },
+ {
+  "tag": "publicatiebias",
+  "naam": "Publicatiebias",
+  "hoofdstuk": 3,
+  "blok": "vandamme",
+  "verwar": [
+   "selectiebias",
+   "funnel-plot"
+  ],
+  "sectie": "tbs3-publicatiebias-funnel-plot",
+  "kop": "Publicatiebias en de funnel plot"
+ },
+ {
+  "tag": "blindering",
+  "naam": "Blindering",
+  "hoofdstuk": 4,
+  "blok": "verbeke",
+  "verwar": [
+   "allocation-concealment",
+   "randomisatie"
+  ],
+  "sectie": "tbs4-blindering",
+  "kop": "Blindering"
+ },
+ {
+  "tag": "placebo-controlegroep",
+  "naam": "Controlegroep en placebo-effect",
+  "hoofdstuk": 4,
+  "blok": "verbeke",
+  "verwar": [
+   "blindering"
+  ],
+  "sectie": "tbs4-controlegroep-placebo-effect",
+  "kop": "De controlegroep en het placebo-effect"
+ },
+ {
+  "tag": "eerste-p-waarde",
+  "naam": "Eerste p-waarde (homeopathietest)",
+  "hoofdstuk": 4,
+  "blok": "verbeke",
+  "verwar": [
+   "p-waarde"
+  ],
+  "sectie": "tbs4-hoe-lees-je-resultaat",
+  "kop": "Hoe lees je het resultaat? Een eerste p-waarde"
+ },
+ {
+  "tag": "geen-bewijs",
+  "naam": "Met statistiek bewijs je nooit iets",
+  "hoofdstuk": 4,
+  "blok": "verbeke",
+  "verwar": [
+   "equivalentie",
+   "p-waarde"
+  ],
+  "sectie": "tbs4-met-statistiek-bewijs-je",
+  "kop": "Met statistiek bewijs je nooit iets"
+ },
+ {
+  "tag": "populatie-steekproef",
+  "naam": "Populatie en steekproef",
+  "hoofdstuk": 5,
+  "blok": "molenberghs",
+  "verwar": [
+   "standaardfout"
+  ],
+  "sectie": "tbs5-populatie-steekproef",
+  "kop": "Populatie en steekproef"
+ },
+ {
+  "tag": "locatiematen",
+  "naam": "Locatiematen (gemiddelde, mediaan)",
+  "hoofdstuk": 5,
+  "blok": "molenberghs",
+  "verwar": [
+   "spreidingsmaten"
+  ],
+  "sectie": "tbs5-locatiematen",
+  "kop": "Locatiematen"
+ },
+ {
+  "tag": "spreidingsmaten",
+  "naam": "Spreidingsmaten (SD, IQR, bereik)",
+  "hoofdstuk": 5,
+  "blok": "molenberghs",
+  "verwar": [
+   "locatiematen",
+   "standaardfout"
+  ],
+  "sectie": "tbs5-spreidingsmaten",
+  "kop": "Spreidingsmaten"
+ },
+ {
+  "tag": "standaardafwijking",
+  "naam": "Standaardafwijking (SD)",
+  "hoofdstuk": 5,
+  "blok": "molenberghs",
+  "verwar": [
+   "standaardfout"
+  ],
+  "sectie": "tbs5-spreidingsmaten",
+  "kop": "Spreidingsmaten"
+ },
+ {
+  "tag": "binaire-variabele",
+  "naam": "Binaire gegevens en percentages",
+  "hoofdstuk": 5,
+  "blok": "molenberghs",
+  "verwar": [
+   "soorten-variabelen"
+  ],
+  "sectie": "tbs5-percentages-binaire-gegevens",
+  "kop": "Percentages: binaire gegevens"
+ },
+ {
+  "tag": "bi",
+  "naam": "Betrouwbaarheidsinterval",
+  "hoofdstuk": 5,
+  "blok": "molenberghs",
+  "verwar": [
+   "p-waarde",
+   "spreidingsmaten"
+  ],
+  "sectie": "tbs5-betrouwbaarheidsinterval",
+  "kop": "Het betrouwbaarheidsinterval"
+ },
+ {
+  "tag": "bi-interpretatie",
+  "naam": "Interpretatie van een 95%-BI",
+  "hoofdstuk": 5,
+  "blok": "molenberghs",
+  "verwar": [
+   "bi"
+  ],
+  "sectie": "tbs5-hoe-interpreteer-je-95",
+  "kop": "Hoe interpreteer je een 95%-BI?"
+ },
+ {
+  "tag": "p-waarde",
+  "naam": "Hypothesetoets en p-waarde",
+  "hoofdstuk": 5,
+  "blok": "molenberghs",
+  "verwar": [
+   "bi",
+   "significantie-relevantie"
+  ],
+  "sectie": "tbs5-hypothesetoetsen",
+  "kop": "Hypothesetoetsen"
+ },
+ {
+  "tag": "bi-toets-dualiteit",
+  "naam": "BI en toets: twee kanten van dezelfde munt",
+  "hoofdstuk": 5,
+  "blok": "molenberghs",
+  "verwar": [
+   "bi",
+   "p-waarde"
+  ],
+  "sectie": "tbs5-hypothesetoets-betrouwbaarheidsinterval-twee-kanten",
+  "kop": "Hypothesetoets en betrouwbaarheidsinterval: twee kanten van dezelfde munt"
+ },
+ {
+  "tag": "standaardfout",
+  "naam": "Standaardfout (SE)",
+  "hoofdstuk": 5,
+  "blok": "molenberghs",
+  "verwar": [
+   "standaardafwijking"
+  ],
+  "sectie": "tbs5-standaardafwijking-standaardfout-1-96",
+  "kop": "Standaardafwijking, standaardfout en de 1,96"
+ },
+ {
+  "tag": "type-fouten",
+  "naam": "Type I- en type II-fout",
+  "hoofdstuk": 6,
+  "blok": "molenberghs",
+  "verwar": [
+   "steekproefgrootte",
+   "meervoudig-toetsen"
+  ],
+  "sectie": "tbs6-twee-soorten-fouten",
+  "kop": "Twee soorten fouten"
+ },
+ {
+  "tag": "meervoudig-toetsen",
+  "naam": "Meervoudig toetsen: kans op minstens één fout",
+  "hoofdstuk": 6,
+  "blok": "molenberghs",
+  "verwar": [
+   "alfa-correctie"
+  ],
+  "sectie": "tbs6-hoeveel-kans-minstens-fout",
+  "kop": "Hoeveel kans op minstens één fout?"
+ },
+ {
+  "tag": "alfa-correctie",
+  "naam": "Correctie voor meervoudig toetsen (α*)",
+  "hoofdstuk": 6,
+  "blok": "molenberghs",
+  "verwar": [
+   "meervoudig-toetsen"
+  ],
+  "sectie": "tbs6-correctie",
+  "kop": "De correctie"
+ },
+ {
+  "tag": "equivalentie",
+  "naam": "Equivalentietoets",
+  "hoofdstuk": 6,
+  "blok": "molenberghs",
+  "verwar": [
+   "geen-bewijs",
+   "significantie-relevantie"
+  ],
+  "sectie": "tbs6-equivalentietoetsen",
+  "kop": "Equivalentietoetsen"
+ },
+ {
+  "tag": "significantie-relevantie",
+  "naam": "Significantie tegenover relevantie",
+  "hoofdstuk": 6,
+  "blok": "molenberghs",
+  "verwar": [
+   "klinisch-relevant",
+   "r-kwadraat"
+  ],
+  "sectie": "tbs6-significantie-versus-relevantie",
+  "kop": "Significantie versus relevantie"
+ },
+ {
+  "tag": "steekproefgrootte",
+  "naam": "Steekproefgrootte (eerste blik)",
+  "hoofdstuk": 6,
+  "blok": "molenberghs",
+  "verwar": [
+   "type-fouten",
+   "standaardfout"
+  ],
+  "sectie": "tbs6-eerste-blik-steekproefgrootte",
+  "kop": "Een eerste blik op de steekproefgrootte"
+ },
+ {
+  "tag": "chi2-onafhankelijkheid",
+  "naam": "Chi-kwadraattoets (onafhankelijkheid)",
+  "hoofdstuk": 7,
+  "blok": "molenberghs",
+  "verwar": [
+   "mcnemar",
+   "fisher-exact"
+  ],
+  "sectie": "tbs7-chi-kwadraattoets",
+  "kop": "De chi-kwadraattoets"
+ },
+ {
+  "tag": "verwachte-aantallen",
+  "naam": "Geobserveerde en verwachte aantallen",
+  "hoofdstuk": 7,
+  "blok": "molenberghs",
+  "verwar": [
+   "chi2-onafhankelijkheid"
+  ],
+  "sectie": "tbs7-geobserveerd-tegenover-verwacht",
+  "kop": "Geobserveerd tegenover verwacht"
+ },
+ {
+  "tag": "vrijheidsgraden-chi2",
+  "naam": "Vrijheidsgraden bij een kruistabel",
+  "hoofdstuk": 7,
+  "blok": "molenberghs",
+  "verwar": [
+   "kritisch-punt",
+   "anova-vrijheidsgraden"
+  ],
+  "sectie": "tbs7-vrijheidsgraden",
+  "kop": "Vrijheidsgraden"
+ },
+ {
+  "tag": "kritisch-punt",
+  "naam": "Kritisch punt van de χ²-verdeling",
+  "hoofdstuk": 7,
+  "blok": "molenberghs",
+  "verwar": [
+   "vrijheidsgraden-chi2"
+  ],
+  "sectie": "tbs7-kritisch-punt-p-waarde",
+  "kop": "Het kritisch punt en de p-waarde"
+ },
+ {
+  "tag": "p-gelijk-1",
+  "naam": "Tabel met O = E: p = 1",
+  "hoofdstuk": 7,
+  "blok": "molenberghs",
+  "verwar": [
+   "kritisch-punt"
+  ],
+  "sectie": "tbs7-tabel-waar-o-e",
+  "kop": "Een tabel waar O = E: p = 1"
+ },
+ {
+  "tag": "continuiteitscorrectie",
+  "naam": "Continuïteitscorrectie",
+  "hoofdstuk": 7,
+  "blok": "molenberghs",
+  "verwar": [
+   "fisher-exact"
+  ],
+  "sectie": "tbs7-continuiteitscorrectie",
+  "kop": "Continuïteitscorrectie"
+ },
+ {
+  "tag": "fisher-exact",
+  "naam": "Fisher-exacte toets",
+  "hoofdstuk": 7,
+  "blok": "molenberghs",
+  "verwar": [
+   "chi2-onafhankelijkheid",
+   "continuiteitscorrectie"
+  ],
+  "sectie": "tbs7-fisher-exacte-toets",
+  "kop": "De Fisher-exacte toets"
+ },
+ {
+  "tag": "invloedrijk-kruistabel",
+  "naam": "Invloedrijke observaties in een kruistabel",
+  "hoofdstuk": 7,
+  "blok": "molenberghs",
+  "verwar": [
+   "invloedrijk-regressie"
+  ],
+  "sectie": "tbs7-invloedrijke-observaties-kruistabel",
+  "kop": "Invloedrijke observaties in een kruistabel"
+ },
+ {
+  "tag": "odds-ratio",
+  "naam": "Odds ratio",
+  "hoofdstuk": 7,
+  "blok": "molenberghs",
+  "verwar": [
+   "rrr-arr"
+  ],
+  "sectie": "tbs7-associatiemaat-odds-ratio",
+  "kop": "Een associatiemaat: de odds ratio"
+ },
+ {
+  "tag": "cmh",
+  "naam": "Cochran-Mantel-Haenszel-toets",
+  "hoofdstuk": 7,
+  "blok": "molenberghs",
+  "verwar": [
+   "mcnemar",
+   "chi2-onafhankelijkheid"
+  ],
+  "sectie": "tbs7-meerdere-2-2-tabellen",
+  "kop": "Meerdere 2 × 2-tabellen: Cochran-Mantel-Haenszel"
+ },
+ {
+  "tag": "mcnemar",
+  "naam": "McNemar-toets",
+  "hoofdstuk": 7,
+  "blok": "molenberghs",
+  "verwar": [
+   "chi2-onafhankelijkheid",
+   "cmh"
+  ],
+  "sectie": "tbs7-gepaarde-gegevens-mcnemar-toets",
+  "kop": "Gepaarde gegevens: de McNemar-toets"
+ },
+ {
+  "tag": "toetskeuze-kruistabel",
+  "naam": "Welke toets bij een kruistabel?",
+  "hoofdstuk": 7,
+  "blok": "molenberghs",
+  "verwar": [
+   "toetskeuze"
+  ],
+  "sectie": "tbs7-overzicht-welke-toets-kruistabel",
+  "kop": "Overzicht: welke toets bij een kruistabel?"
+ },
+ {
+  "tag": "ongepaarde-t",
+  "naam": "Ongepaarde t-toets",
+  "hoofdstuk": 8,
+  "blok": "molenberghs",
+  "verwar": [
+   "gepaarde-t",
+   "anova"
+  ],
+  "sectie": "tbs8-ongepaarde-t-toets",
+  "kop": "De ongepaarde t-toets (twee onafhankelijke groepen)"
+ },
+ {
+  "tag": "t-verdeling",
+  "naam": "t-verdeling en vrijheidsgraden",
+  "hoofdstuk": 8,
+  "blok": "molenberghs",
+  "verwar": [
+   "kritisch-punt"
+  ],
+  "sectie": "tbs8-waarom-t-verdeling-geen",
+  "kop": "Waarom een t-verdeling en geen normale?"
+ },
+ {
+  "tag": "gepaarde-t",
+  "naam": "Gepaarde t-toets",
+  "hoofdstuk": 8,
+  "blok": "molenberghs",
+  "verwar": [
+   "ongepaarde-t",
+   "mcnemar"
+  ],
+  "sectie": "tbs8-gepaarde-t-toets",
+  "kop": "De gepaarde t-toets"
+ },
+ {
+  "tag": "correlatie-gepaard",
+  "naam": "Correlatie en precisie bij gepaarde gegevens",
+  "hoofdstuk": 8,
+  "blok": "molenberghs",
+  "verwar": [
+   "gepaarde-t"
+  ],
+  "sectie": "tbs8-waarom-is-gepaard-preciezer",
+  "kop": "Waarom is gepaard preciezer? De rol van correlatie"
+ },
+ {
+  "tag": "t-voorwaarden",
+  "naam": "Voorwaarden van de t-toets",
+  "hoofdstuk": 8,
+  "blok": "molenberghs",
+  "verwar": [
+   "regressie-aannames",
+   "anova-aannames"
+  ],
+  "sectie": "tbs8-voorwaarden-uitbreidingen",
+  "kop": "Voorwaarden en uitbreidingen"
+ },
+ {
+  "tag": "toetsfamilie",
+  "naam": "t-toets, ANOVA en regressie: één familie",
+  "hoofdstuk": 9,
+  "blok": "molenberghs",
+  "verwar": [
+   "toetskeuze"
+  ],
+  "sectie": "tbs9-t-toets-anova-regressie",
+  "kop": "t-toets, ANOVA en regressie: één familie"
+ },
+ {
+  "tag": "regressie",
+  "naam": "Enkelvoudige lineaire regressie",
+  "hoofdstuk": 9,
+  "blok": "molenberghs",
+  "verwar": [
+   "anova",
+   "chi2-onafhankelijkheid"
+  ],
+  "sectie": "tbs9-enkelvoudige-lineaire-regressie",
+  "kop": "Enkelvoudige lineaire regressie"
+ },
+ {
+  "tag": "helling-interpretatie",
+  "naam": "Interpretatie van de helling β₁",
+  "hoofdstuk": 9,
+  "blok": "molenberghs",
+  "verwar": [
+   "r-kwadraat"
+  ],
+  "sectie": "tbs9-interpretatie-mmse-adl",
+  "kop": "Interpretatie: MMSE en ADL"
+ },
+ {
+  "tag": "regressie-aannames",
+  "naam": "De drie aannames van regressie",
+  "hoofdstuk": 9,
+  "blok": "molenberghs",
+  "verwar": [
+   "anova-aannames",
+   "t-voorwaarden"
+  ],
+  "sectie": "tbs9-drie-aannames",
+  "kop": "De drie aannames"
+ },
+ {
+  "tag": "r-kwadraat",
+  "naam": "ANOVA-tabel en R²",
+  "hoofdstuk": 9,
+  "blok": "molenberghs",
+  "verwar": [
+   "significantie-relevantie",
+   "helling-interpretatie"
+  ],
+  "sectie": "tbs9-anova-tabel-r",
+  "kop": "De ANOVA-tabel en R²"
+ },
+ {
+  "tag": "residuplot",
+  "naam": "Residuplot (lineariteit nagaan)",
+  "hoofdstuk": 9,
+  "blok": "molenberghs",
+  "verwar": [
+   "regressie-aannames"
+  ],
+  "sectie": "tbs9-lineariteit-nagaan-residuplot",
+  "kop": "Lineariteit nagaan: de residuplot"
+ },
+ {
+  "tag": "cook",
+  "naam": "Afstand van Cook",
+  "hoofdstuk": 9,
+  "blok": "molenberghs",
+  "verwar": [
+   "invloedrijk-regressie"
+  ],
+  "sectie": "tbs9-afstand-cook",
+  "kop": "De afstand van Cook"
+ },
+ {
+  "tag": "invloedrijk-regressie",
+  "naam": "Invloedrijke observaties bij regressie",
+  "hoofdstuk": 9,
+  "blok": "molenberghs",
+  "verwar": [
+   "invloedrijk-kruistabel"
+  ],
+  "sectie": "tbs9-wat-doe-je-met",
+  "kop": "Wat doe je met invloedrijke observaties?"
+ },
+ {
+  "tag": "anova",
+  "naam": "1-weg-ANOVA (principe)",
+  "hoofdstuk": 10,
+  "blok": "molenberghs",
+  "verwar": [
+   "ongepaarde-t",
+   "regressie"
+  ],
+  "sectie": "tbs10-principe-anova",
+  "kop": "Het principe van ANOVA"
+ },
+ {
+  "tag": "paarsgewijs",
+  "naam": "Waarom geen paarsgewijze t-toetsen",
+  "hoofdstuk": 10,
+  "blok": "molenberghs",
+  "verwar": [
+   "alfa-correctie"
+  ],
+  "sectie": "tbs10-waarom-niet-gewoon-paarsgewijze",
+  "kop": "Waarom niet gewoon paarsgewijze t-toetsen?"
+ },
+ {
+  "tag": "f-toets",
+  "naam": "De F-toets",
+  "hoofdstuk": 10,
+  "blok": "molenberghs",
+  "verwar": [
+   "anova-vrijheidsgraden"
+  ],
+  "sectie": "tbs10-f-toets",
+  "kop": "De F-toets"
+ },
+ {
+  "tag": "anova-vrijheidsgraden",
+  "naam": "Vrijheidsgraden van de F-toets",
+  "hoofdstuk": 10,
+  "blok": "molenberghs",
+  "verwar": [
+   "vrijheidsgraden-chi2"
+  ],
+  "sectie": "tbs10-f-toets",
+  "kop": "De F-toets"
+ },
+ {
+  "tag": "anova-twee-groepen",
+  "naam": "ANOVA met twee groepen = t-toets",
+  "hoofdstuk": 10,
+  "blok": "molenberghs",
+  "verwar": [
+   "ongepaarde-t"
+  ],
+  "sectie": "tbs10-anova-met-twee-groepen",
+  "kop": "Een ANOVA met twee groepen is een t-toets"
+ },
+ {
+  "tag": "toetskeuze",
+  "naam": "Welke toets bij welke vraag?",
+  "hoofdstuk": 10,
+  "blok": "molenberghs",
+  "verwar": [
+   "design-keuze",
+   "toetskeuze-kruistabel"
+  ],
+  "sectie": "tbs10-welke-toets-welke-vraag",
+  "kop": "Welke toets bij welke vraag?"
+ },
+ {
+  "tag": "anova-aannames",
+  "naam": "Aannames van ANOVA",
+  "hoofdstuk": 10,
+  "blok": "molenberghs",
+  "verwar": [
+   "regressie-aannames"
+  ],
+  "sectie": "tbs10-aannames-modeldiagnostiek",
+  "kop": "Aannames en modeldiagnostiek"
+ },
+ {
+  "tag": "levene",
+  "naam": "Levene-toets (gelijke varianties)",
+  "hoofdstuk": 10,
+  "blok": "molenberghs",
+  "verwar": [
+   "shapiro-wilk"
+  ],
+  "sectie": "tbs10-gelijke-varianties-levene-toets",
+  "kop": "Gelijke varianties: de Levene-toets en de vuistregel van 5"
+ },
+ {
+  "tag": "rct-opzet",
+  "naam": "Wat is een RCT (Verbakel)",
+  "hoofdstuk": 11,
+  "blok": "verbakel",
+  "verwar": [
+   "design-diagnostisch"
+  ],
+  "sectie": "tbs11-wat-is-rct",
+  "kop": "Wat is een RCT?"
+ },
+ {
+  "tag": "imprecisie",
+  "naam": "Imprecisie (toevallige fout) en de roos",
+  "hoofdstuk": 11,
+  "blok": "verbakel",
+  "verwar": [
+   "bias"
+  ],
+  "sectie": "tbs11-bias-tegenover-imprecisie-roos",
+  "kop": "Bias tegenover imprecisie: de roos"
+ },
+ {
+  "tag": "allocation-concealment",
+  "naam": "Effectieve en geblindeerde randomisatie",
+  "hoofdstuk": 11,
+  "blok": "verbakel",
+  "verwar": [
+   "blindering"
+  ],
+  "sectie": "tbs11-2-randomisatie-effectief-geblindeerd",
+  "kop": "2. Randomisatie: effectief en geblindeerd"
+ },
+ {
+  "tag": "uitval",
+  "naam": "Follow-up, uitval en de drie C's",
+  "hoofdstuk": 11,
+  "blok": "verbakel",
+  "verwar": [
+   "itt"
+  ],
+  "sectie": "tbs11-5-follow-up-uitval",
+  "kop": "5. Follow-up: uitval en de drie C's"
+ },
+ {
+  "tag": "itt",
+  "naam": "Intention to treat",
+  "hoofdstuk": 11,
+  "blok": "verbakel",
+  "verwar": [
+   "uitval"
+  ],
+  "sectie": "tbs11-6-uitkomst-blindering-beoordelaar",
+  "kop": "6. De uitkomst: blindering van de beoordelaar en intention to treat"
+ },
+ {
+  "tag": "rrr-arr",
+  "naam": "Vierveldentabel: RR, ARR, RRR",
+  "hoofdstuk": 11,
+  "blok": "verbakel",
+  "verwar": [
+   "nnt",
+   "odds-ratio"
+  ],
+  "sectie": "tbs11-resultaten-vierveldentabel",
+  "kop": "De resultaten: de vierveldentabel"
+ },
+ {
+  "tag": "nnt",
+  "naam": "Number needed to treat",
+  "hoofdstuk": 11,
+  "blok": "verbakel",
+  "verwar": [
+   "rrr-arr"
+  ],
+  "sectie": "tbs11-resultaten-vierveldentabel",
+  "kop": "De resultaten: de vierveldentabel"
+ },
+ {
+  "tag": "klinisch-relevant",
+  "naam": "Statistisch significant of klinisch relevant",
+  "hoofdstuk": 11,
+  "blok": "verbakel",
+  "verwar": [
+   "significantie-relevantie"
+  ],
+  "sectie": "tbs11-statistisch-significant-of-klinisch",
+  "kop": "Statistisch significant of klinisch relevant?"
+ },
+ {
+  "tag": "ma",
+  "naam": "Meta-analyse",
+  "hoofdstuk": 11,
+  "blok": "verbakel",
+  "verwar": [
+   "sr"
+  ],
+  "sectie": "tbs11-meta-analyse",
+  "kop": "De meta-analyse"
+ },
+ {
+  "tag": "forest-plot",
+  "naam": "Forest plot",
+  "hoofdstuk": 11,
+  "blok": "verbakel",
+  "verwar": [
+   "funnel-plot"
+  ],
+  "sectie": "tbs11-forest-plot",
+  "kop": "De forest plot"
+ },
+ {
+  "tag": "funnel-plot",
+  "naam": "Funnel plot",
+  "hoofdstuk": 11,
+  "blok": "verbakel",
+  "verwar": [
+   "forest-plot",
+   "publicatiebias"
+  ],
+  "sectie": "tbs11-publicatiebias-funnel-plot",
+  "kop": "Publicatiebias en de funnel plot"
+ },
+ {
+  "tag": "sr-bronnen",
+  "naam": "Bronnen van systematische reviews",
+  "hoofdstuk": 11,
+  "blok": "verbakel",
+  "verwar": [
+   "bronnen-literatuur"
+  ],
+  "sectie": "tbs11-bronnen-systematische-reviews",
+  "kop": "Bronnen van systematische reviews"
+ },
+ {
+  "tag": "pirt",
+  "naam": "PIRT",
+  "hoofdstuk": 12,
+  "blok": "verbakel",
+  "verwar": [
+   "pico"
+  ],
+  "sectie": "tbs12-pirt-pico-diagnostische-studie",
+  "kop": "PIRT: de PICO van een diagnostische studie"
+ },
+ {
+  "tag": "design-diagnostisch",
+  "naam": "Opzet van een diagnostische studie",
+  "hoofdstuk": 12,
+  "blok": "verbakel",
+  "verwar": [
+   "design-rct",
+   "design-cross-sectioneel"
+  ],
+  "sectie": "tbs12-opzet-diagnostische-studie",
+  "kop": "De opzet van een diagnostische studie"
+ },
+ {
+  "tag": "spectrumbias",
+  "naam": "Spectrumbias",
+  "hoofdstuk": 12,
+  "blok": "verbakel",
+  "verwar": [
+   "verificatiebias",
+   "selectiebias"
+  ],
+  "sectie": "tbs12-1-spectrumbias",
+  "kop": "1. Spectrumbias"
+ },
+ {
+  "tag": "verificatiebias",
+  "naam": "Verificatie- en incorporation bias",
+  "hoofdstuk": 12,
+  "blok": "verbakel",
+  "verwar": [
+   "spectrumbias",
+   "selectiebias"
+  ],
+  "sectie": "tbs12-2-bias-door-referentiestandaard",
+  "kop": "2. Bias door de referentiestandaard"
+ },
+ {
+  "tag": "observer-bias",
+  "naam": "Observer bias in diagnostiek",
+  "hoofdstuk": 12,
+  "blok": "verbakel",
+  "verwar": [
+   "blindering"
+  ],
+  "sectie": "tbs12-3-observer-bias-blindering",
+  "kop": "3. Observer bias: blindering"
+ },
+ {
+  "tag": "sensitiviteit",
+  "naam": "Sensitiviteit",
+  "hoofdstuk": 12,
+  "blok": "verbakel",
+  "verwar": [
+   "ppv",
+   "specificiteit"
+  ],
+  "sectie": "tbs12-maten",
+  "kop": "De maten"
+ },
+ {
+  "tag": "specificiteit",
+  "naam": "Specificiteit",
+  "hoofdstuk": 12,
+  "blok": "verbakel",
+  "verwar": [
+   "npv",
+   "sensitiviteit"
+  ],
+  "sectie": "tbs12-maten",
+  "kop": "De maten"
+ },
+ {
+  "tag": "ppv",
+  "naam": "Positief predictieve waarde",
+  "hoofdstuk": 12,
+  "blok": "verbakel",
+  "verwar": [
+   "sensitiviteit"
+  ],
+  "sectie": "tbs12-predictieve-waarden-hangen-af",
+  "kop": "Predictieve waarden hangen af van de prevalentie"
+ },
+ {
+  "tag": "npv",
+  "naam": "Negatief predictieve waarde",
+  "hoofdstuk": 12,
+  "blok": "verbakel",
+  "verwar": [
+   "specificiteit"
+  ],
+  "sectie": "tbs12-predictieve-waarden-hangen-af",
+  "kop": "Predictieve waarden hangen af van de prevalentie"
+ },
+ {
+  "tag": "likelihood-ratio",
+  "naam": "Voorkans, nakans en likelihood ratios",
+  "hoofdstuk": 12,
+  "blok": "verbakel",
+  "verwar": [
+   "ppv"
+  ],
+  "sectie": "tbs12-voorkans-nakans-likelihood-ratios",
+  "kop": "Voorkans, nakans en likelihood ratios"
+ },
+ {
+  "tag": "screening",
+  "naam": "Wat is screening",
+  "hoofdstuk": 12,
+  "blok": "verbakel",
+  "verwar": [
+   "design-diagnostisch"
+  ],
+  "sectie": "tbs12-wat-is-screening",
+  "kop": "Wat is screening?"
+ },
+ {
+  "tag": "overdiagnose",
+  "naam": "Overdiagnose",
+  "hoofdstuk": 12,
+  "blok": "verbakel",
+  "verwar": [],
+  "sectie": "tbs12-overdiagnose",
+  "kop": "Overdiagnose"
+ },
+ {
+  "tag": "wilson-jungner",
+  "naam": "Criteria van Wilson en Jungner",
+  "hoofdstuk": 12,
+  "blok": "verbakel",
+  "verwar": [
+   "screening"
+  ],
+  "sectie": "tbs12-wanneer-is-screening-zinvol",
+  "kop": "Wanneer is screening zinvol? De criteria van Wilson en Jungner"
+ },
+ {
+  "tag": "screening-bias",
+  "naam": "Bias in screening (lead time, length time)",
+  "hoofdstuk": 12,
+  "blok": "verbakel",
+  "verwar": [
+   "overleving-sterfte"
+  ],
+  "sectie": "tbs12-bias-screening",
+  "kop": "Bias in screening"
+ },
+ {
+  "tag": "overleving-sterfte",
+  "naam": "Overleving is geen sterfte",
+  "hoofdstuk": 12,
+  "blok": "verbakel",
+  "verwar": [
+   "screening-bias"
+  ],
+  "sectie": "tbs12-resultaten-juist-interpreteren-overleving",
+  "kop": "Resultaten juist interpreteren: overleving is geen sterfte"
+ },
+ {
+  "tag": "soorten-variabelen",
+  "naam": "Soorten variabelen (meetniveau)",
+  "hoofdstuk": 13,
+  "blok": "werkzitting",
+  "verwar": [
+   "binaire-variabele"
+  ],
+  "sectie": "tbs13-soorten-variabelen",
+  "kop": "Soorten variabelen"
+ },
+ {
+  "tag": "stappenplan-toets",
+  "naam": "Stappenplan van elke toets",
+  "hoofdstuk": 13,
+  "blok": "werkzitting",
+  "verwar": [
+   "toetskeuze"
+  ],
+  "sectie": "tbs13-stappenplan-elke-toets",
+  "kop": "Het stappenplan van elke toets"
+ },
+ {
+  "tag": "spss-chi2",
+  "naam": "SPSS-output kruistabel lezen",
+  "hoofdstuk": 13,
+  "blok": "werkzitting",
+  "verwar": [],
+  "sectie": "tbs13-spss-output-chi-kwadraattoets",
+  "kop": "SPSS-output van een chi-kwadraattoets lezen"
+ },
+ {
+  "tag": "spss-ongepaarde-t",
+  "naam": "SPSS-output ongepaarde t-toets lezen",
+  "hoofdstuk": 13,
+  "blok": "werkzitting",
+  "verwar": [
+   "levene"
+  ],
+  "sectie": "tbs13-output-ongepaarde-t-toets",
+  "kop": "Output van de ongepaarde t-toets lezen"
+ },
+ {
+  "tag": "shapiro-wilk",
+  "naam": "Assumpties nagaan: Shapiro-Wilk en Levene",
+  "hoofdstuk": 13,
+  "blok": "werkzitting",
+  "verwar": [
+   "levene"
+  ],
+  "sectie": "tbs13-assumpties-nagaan",
+  "kop": "Assumpties nagaan"
+ },
+ {
+  "tag": "spss-regressie",
+  "naam": "Lineaire regressie in SPSS",
+  "hoofdstuk": 13,
+  "blok": "werkzitting",
+  "verwar": [
+   "spss-anova"
+  ],
+  "sectie": "tbs13-enkelvoudige-lineaire-regressie",
+  "kop": "Enkelvoudige lineaire regressie"
+ },
+ {
+  "tag": "spss-anova",
+  "naam": "1-weg-ANOVA in SPSS",
+  "hoofdstuk": 13,
+  "blok": "werkzitting",
+  "verwar": [
+   "spss-regressie"
+  ],
+  "sectie": "tbs13-1-weg-anova",
+  "kop": "1-weg-ANOVA"
+ },
+ {
+  "tag": "alzheimer-techniek",
+  "naam": "Alzheimer-casus: techniek per vraag",
+  "hoofdstuk": 13,
+  "blok": "werkzitting",
+  "verwar": [
+   "toetskeuze"
+  ],
+  "sectie": "tbs13-alzheimer-casus-welke-techniek",
+  "kop": "De Alzheimer-casus: welke techniek per vraag?"
+ }
+]

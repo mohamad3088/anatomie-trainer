@@ -1367,3 +1367,335 @@ Items met `teControleren: true`. Per regel: id, wat, waarom.
 | HERKENNEN zt-hk-beeld-grafieken, item I3_p064 (echo wet/dry) | Boodschap "echo helpt overvulling en hypovolemie te onderscheiden" | H12 geeft geen uitleg bij de afzonderlijke echobeelden (hart, vena cava, long); de vraag blijft daarom algemeen. |
 | HERKENNEN zt-hk-beeld-diagnose, item HK3_p034 → Cutane sinus | Op de dia staat "methyleenblauw in fistel opspuiten", maar H7 toont de figuur als cutane sinus | De samenvatting gevolgd; de waarom legt het verschil sinus/fistel uit. (Herstelronde 17/12) |
 | HERKENNEN zt-hk-dermatomen, item ligamentum inguinale → T12 | Dia 47 bevat de tabel "Inguinal ligament T12" en een kadertje "L1 Lies" | H3 en de tabel geven T12; het kadertje is geïnterpreteerd als de liesstreek net onder het ligament (T12/L1-grens). (Herstelronde 17/12) |
+
+## Ontleedkunde THK (`src/vakken/ontleedkunde-thk/databank/`)
+
+Feiten met `teControleren`: na te kijken in de dia's of bij de prof. Ze worden geoefend (gele label), maar niet in het proefexamen gezet.
+
+### H1
+
+- [ ] H1-f141: foramen mastoideum — deel_van — sulcus sinus sigmoidei. Alleen de binnenopening van het foramen mastoideum ligt in de sulcus sinus sigmoidei; deel_van is een benadering. (H1 › Os temporale (slaapbeen))
+- [ ] H1-f417: n. petrosus major — loopt_door — foramen lacerum. De tabel zet de n. petrosus major bij het foramen lacerum, terwijl het lacerum afgesloten is; de zenuw ligt erboven/loopt verder door de canalis pterygoideus. (H1 › Foramina en hun inhoud: overzicht)
+- [ ] H1-f418: n. petrosus profundus — loopt_door — foramen lacerum. Idem als n. petrosus major: ter hoogte van het foramen lacerum, niet echt erdoor. (H1 › Foramina en hun inhoud: overzicht)
+- [ ] H1-f421: plexus venosus (canalis caroticus) — loopt_door — canalis caroticus. De samenvatting noemt alleen 'plexus venosus' zonder verdere naam. (H1 › Foramina en hun inhoud: overzicht)
+- [ ] H1-f431: a. meningea posterior — loopt_door — canalis hypoglossi. Staat tussen haakjes '(+ a. meningea posterior)' in de tabel; niet elders bevestigd. (H1 › Foramina en hun inhoud: overzicht)
+- [ ] H1-f526: m. pterygoideus medialis — insertie — tuberositas pterygoidea. De samenvatting zegt alleen dat de spier daar hecht, niet expliciet origo of insertie. (H1 › Mandibula (onderkaak))
+- [ ] H1-f527: m. masseter — insertie — tuberositas masseterica. De samenvatting zegt alleen dat de spier daar hecht, niet expliciet origo of insertie. (H1 › Mandibula (onderkaak))
+- [ ] H1-f528: m. masseter — origo — arcus zygomaticus. De samenvatting zegt alleen dat de spier daar hecht, niet expliciet origo of insertie. (H1 › Os zygomaticum (jukbeen))
+- [ ] H1-f529: m. mylohyoideus — origo — linea mylohyoidea. De samenvatting zegt alleen dat de spier daar hecht, niet expliciet origo of insertie. (H1 › Mandibula (onderkaak))
+- [ ] H1-f530: m. genioglossus — origo — spinae mentales. De samenvatting zegt alleen dat de spier daar hecht, niet expliciet origo of insertie. (H1 › Mandibula (onderkaak))
+- [ ] H1-f531: m. geniohyoideus — origo — spinae mentales. De samenvatting zegt alleen dat de spier daar hecht, niet expliciet origo of insertie. (H1 › Mandibula (onderkaak))
+- [ ] H1-f532: m. sternocleidomastoideus — insertie — processus mastoideus. De samenvatting zegt alleen dat de spier daar hecht, niet expliciet origo of insertie. (H1 › Os temporale (slaapbeen))
+- [ ] H1-f533: m. splenius capitis — insertie — processus mastoideus. De samenvatting zegt alleen dat de spier daar hecht, niet expliciet origo of insertie. (H1 › Os temporale (slaapbeen))
+- [ ] H1-f534: m. longissimus capitis — insertie — processus mastoideus. De samenvatting zegt alleen dat de spier daar hecht, niet expliciet origo of insertie. (H1 › Os temporale (slaapbeen))
+
+### H2
+
+- [ ] H2-f131: angulus sterni — ligt_op_niveau — ter hoogte van de 2e rib. niveau gemarkeerd als (aanvulling), niet uit de cursus (H2 › Sternum (borstbeen))
+- [ ] H2-f183: n. radialis — loopt_door — sulcus nervi radialis. alleen afgeleid uit de naam van de sulcus; de samenvatting zegt niet expliciet wat erdoor loopt (H2 › Humerus (opperarmbeen))
+- [ ] H2-f192: n. ulnaris — loopt_door — sulcus nervi ulnaris. alleen afgeleid uit de naam van de sulcus; de samenvatting zegt niet expliciet wat erdoor loopt (H2 › Humerus (opperarmbeen))
+- [ ] H2-f282: linea intercondylaris — deel_van — femur. alleen genoemd in de rood-lijst; bot niet vermeld, femur aangenomen (H2 › Voet)
+- [ ] H2-f296: area intercondylaris anterior — deel_van — tibia. staat in de rood-lijst (niet kennen) maar de tekst bij de tibia noemt ze wel (H2 › Tibia (scheenbeen))
+- [ ] H2-f301: margo anterior — deel_van — tibia. de margines van de tibia staan in de rood-lijst (niet kennen), maar de tekst beschrijft de margo anterior (H2 › Tibia (scheenbeen))
+
+### H4
+
+- [ ] H4-f015: fossa canina — deel_van — maxilla. de samenvatting zegt niet uitdrukkelijk dat de fossa canina op de maxilla ligt (wel: onder het foramen infraorbitale) (H4 › Spieren van de mond)
+- [ ] H4-f024: acromion — deel_van — scapula. dat het acromion bij de scapula hoort staat niet letterlijk in H4 (H4 › M. trapezius)
+- [ ] H4-f200: m. scalenus posterior — insertie — 1e rib. samenvatting: '1e en 2e rib', de cursus noemt alleen de 2e rib (H4 › Mm. scaleni)
+- [ ] H4-f245: m. semispinalis capitis — origo — processi van T1–T6. samenvatting T1–T6, cursus C4–T7 (H4 › M. semispinalis capitis)
+- [ ] H4-f279: m. splenius capitis — functie — laterale flexie. tabel zegt 'm. splenius' zonder 'capitis' (H4 › Hoofdbewegingen: welke spieren?)
+
+### H5
+
+- [ ] H5-f005: n. obturatorius — tak_van — plexus lumbosacralis. afgeleid: heupspieren worden door de plexus lumbosacralis geïnnerveerd; niet expliciet als tak vermeld (H5 › Adductoren)
+- [ ] H5-f012: diafragma — insertie — centrum tendineum (centrale pees). samenvatting zegt dat de vezels convergeren naar het centrum tendineum; niet expliciet 'insertio' genoemd (H5 › Diafragma)
+- [ ] H5-f016: n. phrenicus — innerveert — diafragma. staat als (aanvulling) in de samenvatting, niet uit cursus of dia's (H5 › Diafragma)
+- [ ] H5-f017: v. cava inferior — loopt_door — foramen venae cavae. naam van de opening niet letterlijk in de samenvatting (enkel 'foramen' resp. 'hiatus') (H5 › Diafragma)
+- [ ] H5-f018: oesophagus — loopt_door — hiatus oesophageus. naam van de opening niet letterlijk in de samenvatting (enkel 'foramen' resp. 'hiatus') (H5 › Diafragma)
+- [ ] H5-f019: aorta descendens — loopt_door — hiatus aorticus. naam van de opening niet letterlijk in de samenvatting (enkel 'foramen' resp. 'hiatus') (H5 › Diafragma)
+- [ ] H5-f020: foramen venae cavae — deel_van — diafragma. naam van de opening niet letterlijk in de samenvatting (enkel 'foramen' resp. 'hiatus') (H5 › Diafragma)
+- [ ] H5-f021: hiatus oesophageus — deel_van — diafragma. naam van de opening niet letterlijk in de samenvatting (enkel 'foramen' resp. 'hiatus') (H5 › Diafragma)
+- [ ] H5-f022: hiatus aorticus — deel_van — diafragma. naam van de opening niet letterlijk in de samenvatting (enkel 'foramen' resp. 'hiatus') (H5 › Diafragma)
+- [ ] H5-f347: m. extensor hallucis longus — insertie — metatarsale I. cursus/dia: metatarsale I; standaard (atlas): distale falanx van de grote teen (H5 › Spieren van het onderbeen)
+- [ ] H5-f363: m. gastrocnemius — deel_van — m. triceps surae. m. triceps surae staat als (aanvulling) in de samenvatting (H5 › Spieren van het onderbeen)
+- [ ] H5-f364: m. soleus — deel_van — m. triceps surae. m. triceps surae staat als (aanvulling) in de samenvatting (H5 › Spieren van het onderbeen)
+- [ ] H5-f377: n. fibularis profundus — innerveert — m. tibialis anterior. innervatie van het onderbeen staat als (aanvulling) in de samenvatting (H5 › Spieren van het onderbeen)
+- [ ] H5-f378: n. fibularis profundus — innerveert — m. extensor hallucis longus. innervatie van het onderbeen staat als (aanvulling) in de samenvatting (H5 › Spieren van het onderbeen)
+- [ ] H5-f379: n. fibularis profundus — innerveert — m. extensor digitorum longus. innervatie van het onderbeen staat als (aanvulling) in de samenvatting (H5 › Spieren van het onderbeen)
+- [ ] H5-f380: n. tibialis — innerveert — m. gastrocnemius. innervatie van het onderbeen staat als (aanvulling) in de samenvatting (H5 › Spieren van het onderbeen)
+- [ ] H5-f381: n. tibialis — innerveert — m. soleus. innervatie van het onderbeen staat als (aanvulling) in de samenvatting (H5 › Spieren van het onderbeen)
+- [ ] H5-f382: n. tibialis — innerveert — m. tibialis posterior. innervatie van het onderbeen staat als (aanvulling) in de samenvatting (H5 › Spieren van het onderbeen)
+- [ ] H5-f383: n. tibialis — innerveert — m. flexor hallucis longus. innervatie van het onderbeen staat als (aanvulling) in de samenvatting (H5 › Spieren van het onderbeen)
+- [ ] H5-f384: n. tibialis — innerveert — m. flexor digitorum longus. innervatie van het onderbeen staat als (aanvulling) in de samenvatting (H5 › Spieren van het onderbeen)
+
+### H6
+
+- [ ] H6-f149: a. carotis interna — deel_van — circulus arteriosus van Willis. samenvatting zegt 'voedt het voorste deel' en dat de aa. communicantes posteriores ermee verbonden zijn (H6 › A. carotis interna)
+- [ ] H6-f188: a. arcuata — tak_van — a. dorsalis pedis. 'Ze geeft de a. arcuata af' kan op de a. tibialis anterior of de a. dorsalis pedis slaan (H6 › Been)
+- [ ] H6-f231: vv. mesentericae — mondt_uit_in — v. porta. samenvatting: v. porta 'brengt het bloed van de buikorganen (vv. mesentericae, v. lienalis, v. gastrica)' — uitmonding niet letterlijk (H6 › Been)
+- [ ] H6-f232: v. lienalis — mondt_uit_in — v. porta. samenvatting: v. porta 'brengt het bloed van de buikorganen (vv. mesentericae, v. lienalis, v. gastrica)' — uitmonding niet letterlijk (H6 › Been)
+- [ ] H6-f233: v. gastrica — mondt_uit_in — v. porta. samenvatting: v. porta 'brengt het bloed van de buikorganen (vv. mesentericae, v. lienalis, v. gastrica)' — uitmonding niet letterlijk (H6 › Been)
+
+### H7
+
+- [ ] H7-f172: n. pterygoideus medialis — innerveert — m. tensor veli palatini. staat als (aanvulling) in de samenvatting (H7 › V3: n. mandibularis)
+- [ ] H7-f339: nn. intercostales — deel_van — r. ventralis (n. spinalis). de samenvatting zegt dat de rami ventrales in de thorax de nn. intercostales ZIJN; deel_van is een benadering (H7 › Bouw van een spinale zenuw)
+- [ ] H7-f340: rr. communicantes — deel_van — nervus spinalis. relatie deel_van is een benadering van 'staat in verbinding via' (H7 › Bouw van een spinale zenuw)
+- [ ] H7-f428: n. pectoralis lateralis — innerveert — m. pectoralis major. de samenvatting zegt 'nn. pectorales lateralis en medialis (pectoralis major en minor)' zonder verdeling per zenuw (H7 › Plexus brachialis (C5–T1))
+- [ ] H7-f429: n. pectoralis lateralis — innerveert — m. pectoralis minor. de samenvatting zegt 'nn. pectorales lateralis en medialis (pectoralis major en minor)' zonder verdeling per zenuw (H7 › Plexus brachialis (C5–T1))
+- [ ] H7-f430: n. pectoralis medialis — innerveert — m. pectoralis major. de samenvatting zegt 'nn. pectorales lateralis en medialis (pectoralis major en minor)' zonder verdeling per zenuw (H7 › Plexus brachialis (C5–T1))
+- [ ] H7-f431: n. pectoralis medialis — innerveert — m. pectoralis minor. de samenvatting zegt 'nn. pectorales lateralis en medialis (pectoralis major en minor)' zonder verdeling per zenuw (H7 › Plexus brachialis (C5–T1))
+- [ ] H7-f492: n. pudendus — innerveert — perineum. de tabel zegt alleen 'perineum', niet of het motorisch of sensibel is (H7 › Plexus lumbosacralis (L1–S3/S5))
+
+### Site
+
+- [ ] Foramenkaart (`paginas/Foramina.tsx`): de plaatsen van de openingen op de schematische schedelbasis zijn bij benadering getekend.
+- [ ] Benoem op beeld: nummers waarvan de legende een zin is ("… (3) …") zijn aan een naam uit de databank gekoppeld; dia's waar dat niet lukte, missen dat nummer.
+- [ ] Proefexamen: duur en puntenverdeling zijn schattingen uit de oude examens (Apollonia).
+
+## Biologie THK: vragenbank
+
+Items met `teControleren` in `src/vakken/biologie-thk/bank/` (bron: `voorstellen/biologie-thk/bank/`; daar verbeteren en opnieuw kopiëren).
+
+### oud (13)
+
+- `bt:oud:006` (BT4 › Wat als je kanalen blokkeert of openhoudt?): De grafieken zijn niet overgeleverd; de opties zijn beschrijvingen uit de uitwerking in Z2.
+- `bt:oud:008` (BT1 › Het centrale dogma: van gen tot eiwit): De oorspronkelijke opties zijn niet overgeleverd; de foute opties zijn de fouten die Z2 noemt.
+- `bt:oud:009` (BT7 › De lus van Henle: een concentratiegradiënt opbouwen): Alleen het juiste antwoord is overgeleverd; de foute opties zijn aangevuld uit de samenvatting.
+- `bt:oud:011` (BT9 › De bloeddrukformule): Niet alle opties zijn overgeleverd; 'vasodilatatie' is aangevuld als voorbeeld van het juiste type antwoord.
+- `bt:oud:013` (BT8 › De Bohr-verschuiving): De figuur is niet bewaard: welke letter (A, B of C) links ligt, is onbekend; de opties beschrijven de ligging.
+- `bt:oud:016` (BT7 › De lus van Henle: een concentratiegradiënt opbouwen): Open vraag; de opties zijn aangevuld uit de uitwerking in Z2.
+- `bt:oud:018` (BT4 › Synaptische integratie (summatie)): De figuur is niet bewaard; het antwoord 'nee' volgt uit de formulering 'waarom niet?'.
+- `bt:oud:019` (BT6 › Negatieve feedback in het getrapte systeem): Niet alle opties zijn overgeleverd; de juiste optie is aangevuld volgens Z2.
+- `bt:oud:020` (BT8 › De Bohr-verschuiving): De oorspronkelijke vraag is niet overgeleverd; stam en opties zijn opgesteld vanuit de regel in Z2.
+- `bt:oud:023` (BT6 › De neurohypofyse: ADH en oxytocine): De oorspronkelijke vraag is niet overgeleverd; stam en opties zijn opgesteld vanuit Z2.
+- `bt:oud:042` (BT2 › De blastocyst: eerste differentiatie): De oorspronkelijke vraag is niet overgeleverd; stam en opties zijn opgesteld vanuit Z2.
+- `bt:oud:053` (BT5 › Andere mechanoreceptoren): Werkzitting zonder officieel antwoord; 'altijd' maakt de stelling dubbelzinnig.
+- `bt:oud:055` (BT5 › 5.2 Van stimulus naar actiepotentiaal): De patronen A–D zijn alleen als figuur gegeven; de opties zijn beschrijvingen op basis van Z2 (de 'hogere amplitude'-optie is aangevuld).
+
+### stellingen (0)
+
+
+### begrippen (1)
+
+- `bt:bg:H5:chiasma-opticum` (BT5 › Visuele verwerking (ter info)): Komt uit de sectie 'Visuele verwerking (ter info)': vermoedelijk geen examenstof.
+
+## Morfologie der tanden
+
+### Tandrecords (5)
+
+- **18** derde bovenmolaar (wijsheidstand): aantal wortels (3) afgeleid uit H5 › 5.3 (bovenmolaren 3); § 5.6 zegt alleen 'vaak vergroeid'. Aantal cuspides niet gegeven.
+- **48** derde ondermolaar (wijsheidstand): aantal wortels (2) afgeleid uit H5 › 5.3 (ondermolaren 2); § 5.6 zegt alleen 'vaak vergroeid'. Aantal cuspides niet gegeven.
+- **51** centrale bovenmelksnijtand: Z1 zegt 'breder dan hoog', H6 › 6.5 zegt 'breder M-D (ongeveer even breed als hoog)'.
+- **54** eerste bovenmelkmolaar: Tegenstrijdigheid in de bron (Z3): Engelse dia's 4 cuspides en H-groeve; Nederlandse cursusdia '2 V en 1 P knobbel, soms een kleine DP-knobbel'. Hier 4 gekozen.
+- **84** eerste ondermelkmolaar: Tegenstrijdigheid (Z3): de dia zegt 'M > D' én 'occlusaal vlak breder V-L in de distale helft'; de prof zegt in de les 'het mesiaal vlak is breder dan het distaal vlak'. Genoteerd zoals de Engelse dia.
+
+### Kenmerkentabel (1)
+
+- t54 · aantalCuspides = 4 (H6 › 6.5 eerste melkmolaren)
+
+### Meerkeuzevragen (13)
+
+- `pe-04` Wat is de vermoedelijke leeftijd van deze patiënt? — Z2 kiest geen letter. Op het (kleine) schema zijn de melkmolaren en de bovenmelkhoektand grijs (melk); de onderhoektand rechts lijkt definitief en doorgebroken, de bovenhoektand nog niet. Daaruit 9–10 jaar. De examenanalist kwam onafhankelijk ook op 9–10 jaar.
+- `pe-07` Welke tand herkent u op dit beeld? — Z2 geeft geen antwoord; mijn keuze op een kleine kopie. Argumenten: (1) wortel geresorbeerd, kroon wit met cervicale bolling → melktand, dus niet 14/24; (2) occlusaal uitgerokken, premolaarachtig, zijdelings twee cuspides → eerste bovenmelkmolaar, niet 84 (liggende 8) of 85 (5 cuspides, W); (3) 64 is de enige eerste bovenmelkmolaar bij de opties (54 staat er niet bij), dus het kwadrant hoeft niet bepaald te worden. De examenanalist kwam onafhankelijk op hetzelfde antwoord (64).
+- `pe-09` Wat is de vermoedelijke leeftijd van deze patiënt? — Z2 kiest geen letter. Mijn eerste keuze was 8–9 jaar; de examenanalist koos 5–7 jaar. Na herbekijken kies ik 5–7: (1) per kant staan achter de melkhoektand drie posterieure tanden, de laatste groter en geler → 2 melkmolaren + eerste molaar (≥6 j); (2) de snijtanden boven zijn klein en melkwit, de centrale nauwelijks groter dan de laterale (zoals 51 t.o.v. 52), dus nog geen definitieve bovensnijtanden (<7–8 j); (3) onder geen duidelijk grotere definitieve snijtanden. Op de kleine foto onzeker.
+- `pe-10` Welke tanden herkent u op dit beeld van links naar rechts? — Z2 geeft alleen het type. Mijn eerste keuze was 26, 44; de examenanalist koos 26, 34. Na herbekijken (contrast verhoogd): (1) molaar: hoger dan breed (V-L > M-D), grootste cuspide (MP) rechtsboven met palataal boven → mesiaal rechts → 26; (2) premolaar: grote V-cuspide boven, de rechtsonderkant van de outline is recht afgesneden (mesiolinguale indeuking) → mesiaal rechts; (3) bij een ondertand met V boven is mesiaal rechts het derde kwadrant → 34. Kwadranten op de kleine kopie onzeker.
+- `pe-12` Welke tanden herkent u op dit beeld van links naar rechts? — Z2 geeft alleen het type. Op de kleine kopie zijn de kwadranten niet betrouwbaar af te lezen. Argumenten: (1) linkse tand 5 cuspides en vijfhoek → eerste ondermolaar (36/46), niet 47; (2) rechtse tand ruit met kleine DP → tweede bovenmolaar (17/27); (3) de combinatie 46 + 17 deelt de meeste elementen met de andere opties (46 in c, 17 in b en d). Kwadranten onzeker. De examenanalist kwam onafhankelijk op hetzelfde antwoord (46, 17).
+- `pe-14` Welke tanden herkent u op dit beeld van links naar rechts? — Z2 geeft alleen het type. (1) Molaar met kruis en 4 cuspides → 37/47; (2) premolaar met 3 cuspides en Y-groeve → 35/45; (3) opties b en c verschillen alleen in kwadrant; 47 komt in drie opties voor, daarom koos ik b. Kwadrant op de kleine kopie niet zeker. De examenanalist kwam onafhankelijk op hetzelfde antwoord (47, 45).
+- `pe-15` Welke tand herkent u op dit beeld? — Z2 laat het kwadrant open (54 of 64). Mijn redenering: (1) de tekening linksboven staat in de les naast 'V:' (dia 70) en is dus het vestibulair aanzicht; (2) daarin ligt de lichte sleuf links van het midden ('distaal van het midden' → distaal links) en duikt de cervixlijn rechts dieper naar apicaal (mesiovestibulaire bolling); (3) de rechtse vestibulaire wortel is langer (MV > DV). Mesiaal rechts in een V-aanzicht = eerste kwadrant → 54. De examenanalist kwam onafhankelijk op hetzelfde antwoord (54).
+- `pe-17` Welke tand herkent u op dit beeld? — Z2 laat het kwadrant open (75 of 85). Mijn redenering: (1) linksboven staat het vestibulair aanzicht (drie V-cuspides; occlusaal liggen de 3 V-cuspides onderaan); (2) daarin is de rechtse wortel langer: de mesiale wortel is langer en breder → mesiaal rechts; (3) in het linguaal aanzicht (rechtsboven) is de linkse wortel de langste, wat klopt. Mesiaal rechts in een V-aanzicht van een ondertand = vierde kwadrant → 85. De examenanalist kwam onafhankelijk op hetzelfde antwoord (85).
+- `pe-18` Wat is de vermoedelijke leeftijd van deze patiënt? — Z2 kiest geen letter. Op het schema is alleen de bovenmelkhoektand grijs (melk), met de definitieve hoektand erboven in het bot; premolaren en eerste molaren staan in de boog, de tweede molaren nog niet. Of de tweede premolaren al volledig doorgebroken zijn, is op de kopie niet helemaal zeker (dan zou 10–11 ook kunnen). De examenanalist kwam onafhankelijk ook op 11–12 jaar.
+- `pe-20` Welke tand herkent u op dit beeld? — Z2 kon het nummer niet bepalen. Mijn redenering: (1) M- en D-aanzicht zijn breed, het V-aanzicht smal en occlusaal is de tand uitgerokken → eerste bovenmelkmolaar (niet 55/65, die zijn ruitvormig met schuine kam); (2) in het V-aanzicht is de linkse wortel de langste (MV > DV) en ligt de sterkste cervicale bolling links (mesiovestibulair); (3) mesiaal links in een V-aanzicht van een boventand = tweede kwadrant → 64. De examenanalist kwam onafhankelijk op hetzelfde antwoord (64).
+- `pe-22` Welke tand herkent u op dit beeld? — Z2 laat het nummer open. Mijn redenering: (1) occlusaal 3 cuspides (2 linguaal) → tweede onderpremolaar (35/45); (2) met de grote V-cuspide boven ligt de grootste linguale cuspide (ML) links en de linguale groeve rechts van het midden → mesiaal links; (3) bij een ondertand met V boven is mesiaal links het vierde kwadrant → 45. Op de kleine kopie onzeker. De examenanalist kwam onafhankelijk op hetzelfde antwoord (45).
+- `pe-24` Welke tand herkent u op dit beeld? — Z2 geeft 37 of 47. Mijn redenering: (1) de kroon is breder dan hoog op de foto, dus M-D horizontaal met de lange centrale groeve; (2) het linkse vlak is rechter, het rechtse boller (distaal meer convex) → mesiaal links; (3) de bovenste helft is iets breder (kroon versmalt naar linguaal) → V boven. Bij een ondertand met V boven en mesiaal links = vierde kwadrant → 47. De examenanalist kwam onafhankelijk op hetzelfde antwoord (47).
+- `z2-c1` Welke tand heeft de langste kroon? — De afmetingentabel in H1 geeft voor de centrale bovensnijtand een kroonhoogte van 11,2 mm en voor de onderhoektand 11 mm, terwijl H1 (relatieve groottes, dia) en de tekst onder de tabel de onderhoektand de langste kroon noemen. Antwoord volgt de dia/Z2.
+
+### Open vragen (1)
+
+- `pe-43` Welke tand herkent u op dit beeld? Argumenteer je antwoord a.h.v. 3 redenen.
+
+### Leeftijdsgevallen (5)
+
+- `lf-9-10j` 9–10
+- `lf-h6-d83` 12–13
+- `lf-pe-04` 9–10
+- `lf-pe-09` 6–7
+- `lf-pe-18` 11–12
+
+### Herkenningsbeelden (15)
+
+- `b-h2-077-set` fdi 11 (zelf): Bovensnijtand: (1) de kroon staat onderaan, de wortel bovenaan zoals bij boventanden en de wortel is kegelvormig en rond; (2) de kroon is breed tegenover haar l
+- `b-h2-079-set` fdi 12 (zelf): Laterale bovensnijtand: (1) kroon onderaan, smalle kroon met afgeronde hoeken aan de snijrand; (2) palatinaal een diepe linguale put/groeve aan het cingulum (do
+- `b-h4-070-set` fdi 15 (dia): Tweede bovenpremolaar volgens de verborgen dia-tekst "15": (1) kroon onderaan (boventand) met twee knobbels (V en P) die ongeveer even hoog zijn in het proximal
+- `b-h4-071-set` fdi 15 (zelf): Tweede bovenpremolaar: (1) kroon onderaan (boventand) met één enkele, lange wortel; (2) proximaal twee knobbels (V en P) van bijna gelijke hoogte, bij 14 is de 
+- `b-h4-072-set` fdi 14 (zelf): Eerste bovenpremolaar: (1) kroon onderaan (boventand) en in het mesiale en distale aanzicht twee gescheiden wortels (V en P); (2) de V-knobbel is duidelijk hoge
+- `b-h4-072-o` fdi 14 (zelf): Eerste bovenpremolaar: (1) kroon onderaan (boventand) en in het mesiale en distale aanzicht twee gescheiden wortels (V en P); (2) de V-knobbel is duidelijk hoge
+- `b-h4-075-set` fdi 45 (zelf): Tweede onderpremolaar: (1) kroon bovenaan (ondertand) met één wortel; (2) occlusaal drie knobbels (één V en twee L) met een Y-vormig groevenpatroon, typisch voo
+- `b-h4-075-o` fdi 45 (zelf): Tweede onderpremolaar: (1) kroon bovenaan (ondertand) met één wortel; (2) occlusaal drie knobbels (één V en twee L) met een Y-vormig groevenpatroon, typisch voo
+- `b-h5-079-set` fdi 47 (zelf): Tweede ondermolaar: (1) kroon bovenaan (ondertand) met twee wortels (M en D) die dicht bij elkaar staan; (2) occlusaal vier knobbels met een kruisvormig (+) gro
+- `b-h5-079-o` fdi 47 (zelf): Tweede ondermolaar: (1) kroon bovenaan (ondertand) met twee wortels (M en D) die dicht bij elkaar staan; (2) occlusaal vier knobbels met een kruisvormig (+) gro
+- `b-h6-051-tek73` fdi 73 (dia): Type uit de dia (onderhoektand); kant zelf bepaald: de cuspidetop ligt in het V-aanzicht iets links van het midden, en bij de onderhoektand is de mesiale arm de
+- `b-h6-059-tek65` fdi 65 (dia): Type uit de dia (2de bovenmelkmolaar); kant zelf bepaald: in het V-aanzicht is de linkse V-knobbel de grootste (MV), dus mesiaal links = linkerkant (65).
+- `b-h6-064-tek85` fdi 85 (dia): Type uit de dia (2de ondermelkmolaar); kant zelf bepaald: van de drie V-knobbels is de linkse de kleinste (D-knobbel), dus mesiaal rechts = rechterkant (85).
+- `b-h6-070-tek54` fdi 54 (dia): Type uit de dia (1ste bovenmelkmolaar); kant zelf bepaald: de lichte V-sleuf ligt distaal van het midden en de kleinere knobbel ligt links, dus mesiaal rechts =
+- `b-h6-076-tek84` fdi 84 (dia): Type uit de dia (1ste ondermelkmolaar); kant zelf bepaald: de kroon is rechts hoger met de sterke cervicale kam (mesiaal kenmerk), dus mesiaal rechts = rechterk
+
+## Preventieve mondzorg
+
+- regel `kleur-suikerfrequentie` (H5 · Hoeveel of hoe vaak? Frequentie wint): De samenvatting geeft geen grens in aantal momenten; 6 per dag is gekozen omdat de cursus 3 tegenover 8 momenten vergelijkt.
+- regel `tp-5000` (H10 · De zes casussen (Maria)): H6 en H7 raden Maria 5000 ppm op voorschrift aan; H10 zegt dat die tandpasta in België niet op de markt is. 5000 ppm wordt daarom ook goed gerekend.
+- `pm:fam:adviesorganen.mc1` (pm12-adviesorganen-voor-mondgezondheidsbeleid): Het KCE onderzoekt ook financiering; de TTR is volgens de bron het orgaan voor nomenclatuur en terugbetaling. Afleider KCE nakijken op dubbelzinnigheid.
+- `pm:mis:primordiaal-is-primair-primair` (pm1-niveaus-preventie): H1 maakt een onderscheid, Z2 (begrippen) stelt primaire primaire preventie gelijk aan primordiale preventie.
+- `pm:mis:oost-west-water` (pm3-tandbederf-belgie): De verklaring van de gradiënt staat alleen in Z2, niet in H3 zelf.
+- `pm:mis:5000-belgie` (pm10-zes-casussen): H7 en H6 spreken over 5000 ppm 'op voorschrift'; H10 zegt dat het in België niet op de markt is. Beide staan in de bron; deze misvatting volgt H10.
+- `pm:oef:voorschrift-vier.mc1` (pm6-droge-mond-welke-tandpasta): H6/H7 noemen 5000 ppm op voorschrift voor Maria; H10 zegt dat 5000 ppm niet op de Belgische markt is (gel 12.500 ppm of 1450 ppm + lak). Nakijken welke de prof verwacht; tot dan niet in het proefexamen.
+- `pm:oef:vier-fluoride` (pm7-vier-fluoridevoorschriften): H6/H7 noemen 5000 ppm op voorschrift voor Maria; H10 zegt dat 5000 ppm niet op de Belgische markt is (gel 12.500 ppm of 1450 ppm + lak). Nakijken welke de prof verwacht; tot dan niet in het proefexamen.
+- `pm:oef:preventieniveau-caries` (pm12-preventieniveaus-toegepast-caries): H12 definieert secundaire preventie als 'herhaling voorkomen'; in H1 kan de definitie anders geformuleerd zijn (vroege opsporing). Sectie en bron volgen H12.
+- `pm:el:primaire-primaire-preventie` (pm1-niveaus-preventie): H1 onderscheidt het van primordiale preventie (tijdstip tegenover beleid); Z2 stelt het gelijk.
+- `pm:el:primaire-primaire-preventie.mc1` (pm1-niveaus-preventie): H1 onderscheidt het van primordiale preventie (tijdstip tegenover beleid); Z2 stelt het gelijk.
+- `pm:el:sanguinis` (pm4-fasen-biofilmvorming): De H₂O₂-productie tegen S. mutans en endocarditis staan alleen in Z2; H4 noemt S. sanguinis als pionier.
+- `pm:el:sanguinis.mc1` (pm4-fasen-biofilmvorming): De H₂O₂-productie tegen S. mutans en endocarditis staan alleen in Z2; H4 noemt S. sanguinis als pionier.
+- `pm:el:ozon` (pm6-we-sturen-we-steriliseren): Staat niet in H1–H13 (alleen Z2/Z3); niet meer gedoceerd. Sectie gekozen als dichtstbijzijnde.
+- `pm:el:ozon.mc1` (pm6-we-sturen-we-steriliseren): Staat niet in H1–H13 (alleen Z2/Z3); niet meer gedoceerd. Sectie gekozen als dichtstbijzijnde.
+- `pm:el:sanguinaria` (pm6-tegen-plaque-gingivitis): Staat niet in H1–H13 (alleen Z2/Z3); niet meer gedoceerd. Sectie gekozen als dichtstbijzijnde.
+- `pm:el:sanguinaria.mc1` (pm6-tegen-plaque-gingivitis): Staat niet in H1–H13 (alleen Z2/Z3); niet meer gedoceerd. Sectie gekozen als dichtstbijzijnde.
+- `pm:open:volksgezondheid-2` (pm11-inleiding): De samenvatting noemt drie thema's van maatschappelijke mondzorg (H11); dat dit de 'drie domeinen' uit de examenvraag zijn, is een interpretatie.
+- `pm:open:volksgezondheid-9` (pm2-prevalentie): Z2 stelt dat het increment negatief kan lijken door 'reversals'; H2-H3 zeggen dat beide maten ≥ 0 zijn en de DMF cumulatief is. Antwoord volgt H.
+- `pm:open:volksgezondheid-10` (pm2-causaliteit-criteria-bradford-hill): Z2 noemt 9 criteria; de samenvatting (H2) noemt er 6. Model volgt H2.
+- `pm:open:volksgezondheid-11` (pm2-grand-rapids-studie): Z2 noemt Muskegon als controlestad en een daling van 50-60%; H2 noemt Aurora (1,2 ppm) als referentie. Model volgt H2.
+- `pm:open:volksgezondheid-12` (pm3-tandbederf-belgie): De uitleg van de grafiek is een aanvulling in de samenvatting (H3).
+- `pm:open:biofilm-6` (pm4-window-of-infectivity): Z2 noemt een mediaan van 26 maanden en een tweede venster op 6-12 jaar; dat staat niet in H4, die vooral benadrukt dat er geen vast venster is.
+- `pm:open:biofilmcontrole-7` (pm6-tegen-plaque-gingivitis): Z2 noemt ±30-40% minder tandsteen; dat cijfer staat niet in H6.
+- `pm:open:biofilmcontrole-13` (pm6-chloorhexidine): De volgorde (eerst CHX, dan fluoride) is een aanvulling uit Z2; ze staat niet expliciet in H6-H7.
+- `pm:open:fluoride-3` (pm7-waar-komt-alle-fluoride): Z2 noemt 0,05-0,07 mg/kg/dag als advies; H7 zegt dat die waarde in de praktijk niet bruikbaar is. Etiketregel is een aanvulling.
+- `pm:open:fluoride-9` (pm3-uitdagingen-meten-caries): De uitleg van de fluoridebom is een aanvulling in de samenvatting (H3).
+- `pm:ex:ex03` (pm1-niveaus-preventie): De examenvraag stelt 'primaire primaire' gelijk aan 'primordiaal'; H1 beschrijft ze als twee verwante maar verschillende invullingen (tijdstip tegenover beleid). Het model geeft beide.
+- `pm:ex:ex05` (pm11-overleven-naar-welzijn): H11 beschrijft drie thema's; dat de examenvraag die 'deelopdrachten' noemt, is een interpretatie.
+- `pm:ex:ex09` (pm3-uitdagingen-meten-caries): De uitleg van de fluoridebom is een aanvulling in de samenvatting (H3).
+- `pm:ex:ex13` (pm2-prevalentie): Z2 stelt dat het increment negatief kan lijken door 'reversals'; H2-H3 zeggen dat beide maten ≥ 0 zijn en de DMF cumulatief is. Antwoord volgt H.
+- `pm:ex:ex14` (pm2-causaliteit-criteria-bradford-hill): Z2 noemt 9 criteria; de samenvatting (H2) noemt er 6. Model volgt H2.
+- `pm:ex:ex15` (pm2-grand-rapids-studie): Z2 noemt Muskegon als controlestad en een daling van 50-60%; H2 noemt Aurora (1,2 ppm) als referentie. Model volgt H2.
+- `pm:ex:ex15.mc2` (pm2-grand-rapids-studie): Z2 noemt Muskegon als controlestad; H2 noemt Aurora. Antwoord volgt H2.
+- `pm:ex:ex16` (pm3-tandbederf-belgie): De uitleg van de grafiek is een aanvulling in de samenvatting (H3).
+- `pm:ex:ex24` (pm4-window-of-infectivity): Z2 noemt een mediaan van 26 maanden en een tweede venster op 6-12 jaar; dat staat niet in H4, die vooral benadrukt dat er geen vast venster is.
+- `pm:ex:ex31` (pm10-risicofactoren-denk-als-detective): De term 'cariësbalans' staat niet letterlijk als begrip in de samenvatting; het model bundelt H1 (balans) en H10 (risicofactoren).
+- `pm:ex:ex47` (pm8-niet-cariogene-zoetstoffen-intens): De oorspronkelijke vraag is onbekend (de student wist niet meer welke zoetstof); het model geeft een algemene aanpak.
+- `pm:ex:ex61` (pm6-tube-detail-tandpastas-volgens): Z2 noemt ±30-40% minder tandsteen; dat cijfer staat niet in H6.
+- `pm:ex:ex72` (pm6-chloorhexidine): De volgorde (eerst CHX-lak, dan fluoridelak) staat niet expliciet in H6/H7; het model volgt Z2.
+- `pm:ex:ex79` (pm7-waar-komt-alle-fluoride): Z2 noemt 0,05-0,07 mg/kg/dag als advies; H7 zegt dat die waarde in de praktijk niet bruikbaar is. Etiketregel is een aanvulling.
+- `pm:ex:ex96` (pm5-wat-maakt-drank-erosief): Niet meer gedoceerd; het model steunt alleen op de aanvulling in Z2 deel B.
+- `pm:ex:ex97` (pm6-waarom-raakt-spoeling-stad): Niet meer gedoceerd; het model steunt alleen op de aanvulling in Z2 deel B.
+- `pm:ex:ex98` (pm6-indeling-volgens-werking): Niet meer gedoceerd; het model steunt alleen op de aanvulling in Z2 deel B.
+- `pm:ex:ex99` (pm12-common-risk-factor-approach): De common risk factor approach is in H12 een aanvulling (niet uit les of dia).
+- `pm:ex:ex100` (pm11-hes-his): Het punt over voor- en nadelen (goedkoper, sociale wenselijkheid) is een redenering, niet letterlijk in H11.
+- `pm:ex:ex104` (pm13-fee-for-service-directe): De koppeling met de nomenclatuur volgt uit de sectie over nomenclatuurnummers en remgeld (H13).
+- `pm:dos:maria.6` (pm10-zes-casussen): te controleren
+- proefexamen: aantal vragen (standaard 20) en duur zijn niet gekend; gewichten H10 ×1,5 en klassiekers ×2 zijn een keuze
+
+## Chemie voor tandartsen
+
+- `src/vakken/chemie/data/oplosbaarheid.ts` regel 31
+- `src/vakken/chemie/data/oplosbaarheid.ts` regel 32
+- `src/vakken/chemie/data/oplosbaarheid.ts` regel 33
+- `src/vakken/chemie/data/oplosbaarheid.ts` regel 34
+- `src/vakken/chemie/data/zuurbase.ts` regel 9
+- `src/vakken/chemie/data/zuurbase.ts` regel 25
+- `src/vakken/chemie/data/zuurbase.ts` regel 26
+- `inhoud/hand.json` CH4-hyb-15
+- `inhoud/hand.json` CH4-mo-06
+- `inhoud/hand.json` CH4-kleur-04
+- `inhoud/hand.json` CH6-dh-02
+- `inhoud/hand.json` CH6-dh-09
+- `inhoud/hand.json` CH6-dg-07
+- `inhoud/hand.json` CH6-dg-08
+- `inhoud/hand.json` CH6-lc-16
+- `inhoud/hand.json` CH8-gi-05
+- `inhoud/oud.json` ex-2025-01-3
+- `inhoud/oud.json` ex-2025-her-3
+- `inhoud/oud.json` ex-2025-her-7
+- `inhoud/oud.json` ex-2024-6
+- [ ] Proefexamen: of er giscorrectie is bij chemie is onbekend (standaard uit); de puntentelling ½ antwoord + ½ verantwoording is een schatting.
+
+## Biofysica (tandheelkunde)
+
+Vragen met `teControleren` uit `tandheelkunde/Biofysica voor tandartsen/vragen/` (gele chip "Te controleren"; geoefend, niet in proefexamen). Bron: `node scripts/biofys/rapporten.mjs --te-controleren`.
+
+- `bf:arg:H2-arg-34` (Z2 A9): Een bal rolt zonder slippen een helling op en vertraagt. Wat is juist over het impulsmoment L = Iω rond de as van de bal? — **twijfel:** De stellingen van deze oude examenvraag zijn in Z2 gereconstrueerd; de oorspronkelijke formulering is niet overgeleverd.
+- `bf:arg:H3-arg-09` (Z2 A13): Een stalen staaf (lengte 2 m, diameter 2 mm) hangt aan het plafond. Aan het onderste uiteinde werkt een horizontale kracht F. E = 200·10⁹ en — **twijfel:** Vraag gereconstrueerd in Z2; G_staal = 80·10⁹ uit de tabel van H3 (in de schroefoefening werd 140·10⁹ gegeven).
+- `bf:arg:H3-arg-16` (H3 › Transmurale druk en de wet van Laplace): Een student zegt: 'de spanning in de wand van een ader met r = 1 mm en Δp = 20 mmHg is 2,7 N/m'. Wat is er mis? — **twijfel:** Het getal 2,7 N/m is zelf berekend (10⁻³ m × 2660 Pa); de bron geeft alleen de wandspanning 26 600 Pa.
+- `bf:arg:H4-arg-poiseuille-debiet` (Z2 A6): Bloed (η = 4·10⁻³ Pa·s) stroomt door een bloedvat met straal 2,0 mm en lengte 10 cm onder een drukverschil van 1,0 kPa. Wat is het volumedeb — **twijfel:** Getallen door Z2 aangevuld; het oude examen gaf andere (niet overgeleverde) waarden.
+- `bf:arg:H5-arg-golflengte-grafiek-t` (Z2 A11): Een grafiek toont de drukvariatie van een geluidsgolf in lucht met de tijd (in ms) op de x-as. Twee opeenvolgende toppen liggen 2,5 ms uit e — **twijfel:** Getallen van de examengrafiek zijn niet overgeleverd; Z2 gebruikt T = 2,5 ms als voorbeeld.
+- `bf:gr:H2-gr-02` (H2 › Angulaire grootheden): Hoe bepaal je de totale hoek die het bitje draait in die 3,37 s? — **twijfel:** Getal (1,3·10⁵ rad) zelf berekend uit de gegevens van de werkzitting; de bron vraagt alleen de tijd.
+- `bf:gr:H2-gr-04` (H2 › Angulaire grootheden): Waarom is dit een rechte door de oorsprong? — **twijfel:** Grafiekvorm zelf afgeleid uit a_cp = ω²R (H2-tabel); staat niet als figuur in de bron.
+- `bf:gr:H3-gr-05` (Z2 A7): Rangschik de compliantie bij P = 10 mmHg van groot naar klein. — **twijfel:** Concrete curves verzonnen ter illustratie; de oorspronkelijke figuur is niet overgeleverd.
+- `bf:gr:H3-gr-06` (Z2 A22): Welke curve heeft de grootste compliantie? — **twijfel:** Getallen verzonnen ter illustratie; de oorspronkelijke curves zijn niet overgeleverd.
+- `bf:gr:H3-gr-11` (H3 › Transmurale druk en de wet van Laplace): Waarom is de staaf van de capillairen zo veel lager dan die van de aorta, terwijl de druk maar ongeveer 3 keer lager is? — **twijfel:** Logaritmische weergave is een eigen keuze; de waarden komen uit de tabel van H3.
+- `bf:gr:H4-graf-long-elastantie` (H4 › Fysica van de ademhaling › Inspiratie en expiratie (werkzitting, oud examen)): Wat is de elastantie op de uitademingscurve? — **twijfel:** Getallen afgelezen zoals in de samenvatting beschreven (≈1,3 mmHg per 0,5 L); de originele figuur is niet ingesloten.
+- `bf:gr:H5-graf-golf-t-lambda` (Z2 A11): Wat is de golflengte (v = 343 m/s)? — **twijfel:** De getallen van de examengrafiek zijn niet overgeleverd; Z2 gebruikt T = 2,5 ms als voorbeeld.
+- `bf:oud:2025-her-5` (2024-2025 herexamen, vraag 5 (00 Oude examens/apollonia_biofysica.md; Z2 A14)): Iets met 4 auto's met massa m en kracht N: snelheid berekenen (onvolledig overgeleverd). Aangevuld (Z2): Niet aan te vullen. — **twijfel:** Hoofdstuk en vraagsoort zijn een gok; de vraag is niet overgeleverd.
+- `bf:oud:2023-24-7` (2023-2024, vraag 7 (00 Oude examens/apollonia_biofysica.md; Z2 A21)): Actiepotentiaal met grafiek: juist/fout + uitleg over depolarisatie, hyperpolarisatie, de Na+/K+-pomp en de negativiteit van de cel. Wanneer — **twijfel:** Dit deel van H6 werd nog niet in de les behandeld; Z2 steunt op de dia's en een aanvulling over de pomp.
+- `bf:oef:H2-les-14` (oefeningen les H2 oef scharnierende balk en kabel 12.5): Een horizontale balk (2,20 m, 25,0 kg) hangt aan een scharnier in de muur en wordt gedragen door een kabel die aan het uiteinde een hoek van — **twijfel:** De bron geeft 793 N; exact herrekend met F_Ty = 397,3 N is F_T = F_Ty/sin 30° = 795 N (afrondingsverschil in de bron). In de oplossingsdia staat bovendien "F_Tx = F_Ty tan 30" (bedoeld: F_Ty/tan 30°).
+- `bf:oef:H2-les-16` (oefeningen les H2 oef scharnierende balk en kabel 12.5): Dezelfde horizontale balk (2,20 m, 25,0 kg) aan een scharnier, met een kabel onder 30° aan het uiteinde en een bord van 28,0 kg. Hoe groot i — **twijfel:** Exact herrekend: 397,3/tan 30° = 688 N; de bron geeft 687 N.
+- `bf:oef:H2-les-17` (oefeningen les H2 oef kracht uitgeoefend door biceps (a)): Je houdt een bal van 5,0 kg in de hand, 35 cm van de elleboog, met de onderarm horizontaal. De onderarm (2,0 kg) heeft zijn massacentrum op  — **twijfel:** Exact herrekend: 402 N; de bron geeft 4,0·10² N (twee beduidende cijfers).
+- `bf:oef:H2-les-18` (oefeningen les H2 oef kracht uitgeoefend door biceps (b)): Dezelfde situatie (bal 5,0 kg op 35 cm, onderarm 2,0 kg met massacentrum op 15 cm, biceps op 5,0 cm), maar nu maakt de onderarm een hoek van — **twijfel:** Afleider met cos 45° aan één kant is zelf bedacht; de bron zegt enkel dat de factor wegvalt.
+- `bf:oef:H2-les-25` (oefeningen les H2 meerkeuzevraag 5): Welke kracht geeft het grootste krachtmoment? Op een staaf die rond een as aan één uiteinde kan draaien, werken (apart) even grote krachten  — **twijfel:** Opstelling (as links, krachten rechts, F₄ langs de staaf) beschreven uit de figuur op de dia; F₂ staat niet in de opties.
+- `bf:oef:H2-les-28` (oefeningen les H2 meerkeuzevraag 8): Twee schijven met hetzelfde impulsmoment Twee draaiende schijven hebben hetzelfde impulsmoment, maar schijf 1 heeft een grotere kinetische e — **twijfel:** Er bestaat geen benoemde fout die precies past; het id kinetische-energie-behouden is het dichtstbijzijnde.
+- `bf:oef:H2-ws-04` (werkzitting H2 oef 4 (vraagstuk 10.25)): Op een wiel werken drie krachten, elk loodrecht op hun arm: 28 N rakend aan de buitenrand (straal 24 cm), 18 N rakend aan de buitenrand (24  — **twijfel:** In de uitgewerkte oplossing staat (28 N)(0.14 m), maar de figuur toont 24 cm en alleen 0,24 m geeft de vermelde 1,8 N·m; ook de tekenconventie in de bron is intern tegenstrijdig. Uitkomst 1,4 N·m (wijzerszin) letterlijk uit de bron.
+- `bf:oef:H2-ws-14c` (werkzitting H2 oef 14 (vraagstuk 12.20)): Een eenvormige horizontale balk (gewicht 155 N, lengte 1,70 m) zit met een scharnier aan een muur. Aan het uiteinde hangt een uithangbord va — **twijfel:** Bron geeft 1,649 N ≈ 2 N; exact herrekenen met F_T = 642,17 N geeft 1,67 N. Het resultaat is een klein verschil van twee grote getallen en dus zeer gevoelig voor afronding; laat de site met tolerantie vergelijken of rond af op ≈ 2 N.
+- `bf:oef:H2-z2-B2` (Z2 B2): Een bol van 1 kg hangt aan het uiteinde van een eenvormige staaf van 1 m. De staaf is in evenwicht als ze ondersteund wordt op 0,25 m van da — **twijfel:** De foutFormule voor 2 kg is een reconstructie van hoe men op 2 kg uitkomt; de bron noemt alleen "2 kg is de klassieke fout" en de oorzaak (massa verdelen).
+- `bf:oef:H3-les-11` (dia's H3 Elasticiteit (wet van Laplace, voorbeeld 2: aorta versus haarvat)): In een haarvat is de transmurale druk ongeveer 0,4 kPa en de straal 6 µm. Hoe groot is de spankracht per lengte-eenheid in de wand? (Ter ver — **twijfel:** De dia en de samenvatting geven T/b ≈ 0,024 N/m, maar 6·10⁻⁶ m × 400 Pa = 0,0024 N/m. Hier staat de herberekende waarde; nakijken.
+- `bf:oef:H3-z2-A13` (Z2 A13 (herexamen 2025)): Horizontale kracht op een hangende staaf Een stalen staaf (lengte 2 m, diameter 2 mm) hangt aan het plafond. Aan het onderste uiteinde werkt — **twijfel:** Vraag gereconstrueerd uit studentenherinnering (Z2); F ontbreekt en G = 80·10⁹ is aangevuld.
+- `bf:oef:H4-ws-01` (werkzitting H4 oef 1): In een U-buis die aan beide kanten open is, giet men eerst water en dan olie (mengt niet met water). In evenwicht staat de oliekolom 27,2 cm — **twijfel:** Fout "hoogteverschil-ipv-waterkolom" is niet door de prof benoemd; zelf afgeleid als plausibele leesfout van de figuur.
+- `bf:oef:H4-ws-06` (werkzitting H4 oef 5): Vlak vóór een verkalkte vernauwing in een ader is de bloeddruk 1,2·10⁴ Pa en stroomt het bloed aan 30,0 cm/s; in de vernauwing is de druk 1, — **twijfel:** Exact nagerekend is v₂ = 1,017 m/s en dus 70,5% geblokkeerd; de bron rondt af tot 1,0 m/s en 70%. Foutids "open-ipv-geblokkeerd" en "v1-vergeten-bernoulli" zijn zelf afgeleid, niet door de prof benoemd.
+- `bf:oef:H4-ws-07` (werkzitting H4 oef 6): Een gesloten tank bevat zeewater (ρ = 1030 kg/m³) tot een hoogte van 11,0 m. Boven het water zit lucht met een constante overdruk van 3,00 a — **twijfel:** Foutid "overdruk-vergeten" zelf afgeleid uit de opmerking in de les dat je bij Torricelli moet stilstaan bij de druk aan het gaatje.
+- `bf:oef:H4-ws-09` (werkzitting H4 oef 8): Bij het verlaten van het hart is de overdruk in het bloed gemiddeld 100 mmHg; bij de terugkeer naar het hart is ze 5 mmHg. Het debiet door h — **twijfel:** Foutid "druk-ipv-drukverschil" zelf afgeleid, niet door de prof benoemd.
+- `bf:oef:H4-ws-10` (werkzitting H4 oef 9): Een stukje ader met diameter 1 cm heeft over een lengte van 1 cm een stenose, zodat de diameter daar slechts 0,9 cm is. Wat is de verhouding — **twijfel:** De uitgewerkte oplossing is tegenstrijdig: ze berekent 1/0,9⁴ = 1,524 maar besluit "R_s,stenose = 0,6561 R_s,normaal" (de omgekeerde verhouding). De samenvatting (H4 › Poiseuille als wet van Ohm) geeft ≈ 1,5; dat is fysisch juist en hier gebruikt.
+- `bf:oef:H4-ws-15` (werkzitting H4 oef 10 (volledige bloedsomloop)): In de bloedsomloop is de drukval in de arteriën 10 mmHg, in de arteriolen 55 mmHg, in de capillairen 20 mmHg en in de aders 12 mmHg. Het deb — **twijfel:** Foutid "serie-ipv-parallel-omgekeerd" zelf afgeleid (spiegelbeeld van vertakking-serie-ipv-parallel), niet door de prof benoemd.
+- `bf:oef:H4-z2-A6` (Z2 A6 (januari 2025)): Bloed (η = 4·10⁻³ Pa·s) stroomt door een bloedvat met straal 2,0 mm en lengte 10 cm onder een drukverschil van 1,0 kPa. Wat is het volumedeb — **twijfel:** Getallen aangevuld in Z2 (de oorspronkelijke examenvraag gaf ze niet volledig).
+- `bf:oef:H6-ws-08` (werkzitting H6 oef 8): Welke oppervlakte moeten de platen van een condensator van 0,40 µF hebben als ze 2,8 mm van elkaar liggen met lucht ertussen? — **twijfel:** In de uitwerking van de werkzitting staat 0,49·10⁻⁶ F in de tussenstap, maar het eindantwoord 126,6 m² hoort bij de 0,40 µF uit de opgave.
+- `bf:oef:H6-ws-12c` (werkzitting H6 oef 12b): Een lamp van 440 W is aangesloten op 110 V. Bereken de weerstand. — **twijfel:** Bron rondt 27,5 Ω af tot 28 Ω.
+- `bf:oef:H6-les-05` (les 11 elektriciteit 2 (transcript, 1:28:51-1:36:37)): Drie ladingen op een gelijkzijdige driehoek met zijde 1,25 m: bovenaan 7,45 µC, linksonder 2,75 µC, rechtsonder −1,72 µC. Hoe groot is de po — **twijfel:** Getallen alleen uit de (slecht verstaanbare) lesopname, niet op de dia's: de prof zegt eerst 7,45 en later 4,45 µC voor de bovenste lading en "spiekt" 7,76·10⁴ V. Met 7,45 µC en P midden onderaan kom ik op 7,67·10⁴ V. Tweede deel (snelheid van een vierde lading op oneindig) weggelaten: massa en lading onverstaanbaar.
+- `bf:oef:H6-les-08` (les 12 elektriciteit 3 (transcript); H6 › Elektrisch vermogen): Twee weerstanden staan in serie aan een bron van 12 V, met R₁ = 2R₂. Hoe groot is de spanning over R₁? — **twijfel:** Sectiekop: de samenvatting zet dit voorbeeld onder "Elektrisch vermogen"; tijdstip in de lesopname niet nagezocht.
+- `bf:oef:H6-les-13` (dia's H6 Elektriciteit (Nernst); H6 › De vergelijking van Nernst): Bij 25 °C is [Na⁺] buiten 440 mM en binnen 50 mM. Bereken $E_{\mathrm{Na}}$ (2,303$k_{\mathrm{BT}}$/e ≈ 59 mV). — **twijfel:** Bron geeft +55 mV; 59 mV × log(8,8) = 55,7 mV en met 298 K exact 55,9 mV. Tolerantie bij herrekenen nodig.
+- `bf:oef:H6-z2-C15` (Z2 C15; H6 › Hoe groot is de stroom?): Waarom geleidt een oplossing van MgCl₂ beter dan een oplossing van NaCl met evenveel metaalionen? Met welke factor stijgt de bijdrage van ee — **twijfel:** Fout-id mobiliteit-hangt-af-van-veld past maar half (de fout is μ onafhankelijk van q denken); geen beter benoemde fout beschikbaar.
+- `bf:gen:H2-les-14` (oefeningen les H2 oef scharnierende balk en kabel 12.5): Een horizontale balk (2,4 m, 28 kg) hangt aan een scharnier in de muur en wordt gedragen door een kabel die aan het uiteinde een hoek van 30 — **twijfel:** De bron geeft 793 N; exact herrekend met F_Ty = 397,3 N is F_T = F_Ty/sin 30° = 795 N (afrondingsverschil in de bron). In de oplossingsdia staat bovendien "F_Tx = F_Ty tan 30" (bedoeld: F_Ty/tan 30°).
+- `bf:sym:H2-les-14` (oefeningen les H2 oef scharnierende balk en kabel 12.5): Een horizontale balk (2,20 m, 25,0 kg) hangt aan een scharnier in de muur en wordt gedragen door een kabel die aan het uiteinde een hoek van — **twijfel:** De bron geeft 793 N; exact herrekend met F_Ty = 397,3 N is F_T = F_Ty/sin 30° = 795 N (afrondingsverschil in de bron). In de oplossingsdia staat bovendien "F_Tx = F_Ty tan 30" (bedoeld: F_Ty/tan 30°).
+- `bf:gen:H2-les-16` (oefeningen les H2 oef scharnierende balk en kabel 12.5): Dezelfde horizontale balk (2,20 m, 28 kg) aan een scharnier, met een kabel onder 30° aan het uiteinde en een bord van 20 kg. Hoe groot is de — **twijfel:** Exact herrekend: 397,3/tan 30° = 688 N; de bron geeft 687 N.
+- `bf:sym:H2-les-16` (oefeningen les H2 oef scharnierende balk en kabel 12.5): Dezelfde horizontale balk (2,20 m, 25,0 kg) aan een scharnier, met een kabel onder 30° aan het uiteinde en een bord van 28,0 kg. Hoe groot i — **twijfel:** Exact herrekend: 397,3/tan 30° = 688 N; de bron geeft 687 N.
+- `bf:gen:H2-les-17` (oefeningen les H2 oef kracht uitgeoefend door biceps (a)): Je houdt een bal van 5,0 kg in de hand, 37 cm van de elleboog, met de onderarm horizontaal. De onderarm (2,3 kg) heeft zijn massacentrum op  — **twijfel:** Exact herrekend: 402 N; de bron geeft 4,0·10² N (twee beduidende cijfers).
+- `bf:sym:H2-les-17` (oefeningen les H2 oef kracht uitgeoefend door biceps (a)): Je houdt een bal van 5,0 kg in de hand, 35 cm van de elleboog, met de onderarm horizontaal. De onderarm (2,0 kg) heeft zijn massacentrum op  — **twijfel:** Exact herrekend: 402 N; de bron geeft 4,0·10² N (twee beduidende cijfers).
+- `bf:gen:H2-les-18` (oefeningen les H2 oef kracht uitgeoefend door biceps (b)): Dezelfde situatie (bal 5,0 kg op 37 cm, onderarm 2,3 kg met massacentrum op 11 cm, biceps op 5,0 cm), maar nu maakt de onderarm een hoek van — **twijfel:** Afleider met cos 45° aan één kant is zelf bedacht; de bron zegt enkel dat de factor wegvalt.
+- `bf:sym:H2-les-18` (oefeningen les H2 oef kracht uitgeoefend door biceps (b)): Dezelfde situatie (bal 5,0 kg op 35 cm, onderarm 2,0 kg met massacentrum op 15 cm, biceps op 5,0 cm), maar nu maakt de onderarm een hoek van — **twijfel:** Afleider met cos 45° aan één kant is zelf bedacht; de bron zegt enkel dat de factor wegvalt.
+- `bf:sym:H2-les-25` (oefeningen les H2 meerkeuzevraag 5): Op een staaf die rond een as aan één uiteinde kan draaien, werken (apart) even grote krachten aan het andere uiteinde: F₁ loodrecht op de st — **twijfel:** Opstelling (as links, krachten rechts, F₄ langs de staaf) beschreven uit de figuur op de dia; F₂ staat niet in de opties.
+- `bf:sym:H2-les-28` (oefeningen les H2 meerkeuzevraag 8): Twee draaiende schijven hebben hetzelfde impulsmoment, maar schijf 1 heeft een grotere kinetische energie dan schijf 2. Welke schijf heeft h — **twijfel:** Er bestaat geen benoemde fout die precies past; het id kinetische-energie-behouden is het dichtstbijzijnde.
+- `bf:gen:H2-ws-04` (werkzitting H2 oef 4 (vraagstuk 10.25)): Op een wiel werken drie krachten, elk loodrecht op hun arm: 28 N rakend aan de buitenrand (straal 24 cm), 18 N rakend aan de buitenrand (24  — **twijfel:** In de uitgewerkte oplossing staat (28 N)(0.14 m), maar de figuur toont 24 cm en alleen 0,24 m geeft de vermelde 1,8 N·m; ook de tekenconventie in de bron is intern tegenstrijdig. Uitkomst 1,4 N·m (wijzerszin) letterlijk uit de bron.
+- `bf:sym:H2-ws-14c` (werkzitting H2 oef 14 (vraagstuk 12.20)): Een eenvormige horizontale balk (gewicht 155 N, lengte 1,70 m) zit met een scharnier aan een muur. Aan het uiteinde hangt een uithangbord va — **twijfel:** Bron geeft 1,649 N ≈ 2 N; exact herrekenen met F_T = 642,17 N geeft 1,67 N. Het resultaat is een klein verschil van twee grote getallen en dus zeer gevoelig voor afronding; laat de site met tolerantie vergelijken of rond af op ≈ 2 N.
+- `bf:gen:H2-z2-B2` (Z2 B2): Een bol van 1 kg hangt aan het uiteinde van een eenvormige staaf van 1 m. De staaf is in evenwicht als ze ondersteund wordt op 0,28 m van da — **twijfel:** De foutFormule voor 2 kg is een reconstructie van hoe men op 2 kg uitkomt; de bron noemt alleen "2 kg is de klassieke fout" en de oorzaak (massa verdelen).
+- `bf:sym:H2-z2-B2` (Z2 B2): Een bol van 1 kg hangt aan het uiteinde van een eenvormige staaf van 1 m. De staaf is in evenwicht als ze ondersteund wordt op 0,25 m van da — **twijfel:** De foutFormule voor 2 kg is een reconstructie van hoe men op 2 kg uitkomt; de bron noemt alleen "2 kg is de klassieke fout" en de oorzaak (massa verdelen).
+- `bf:gen:H3-les-11` (dia's H3 Elasticiteit (wet van Laplace, voorbeeld 2: aorta versus haarvat)): In een haarvat is de transmurale druk ongeveer 0,46 kPa en de straal 4,2 µm. Hoe groot is de spankracht per lengte-eenheid in de wand? (Ter  — **twijfel:** De dia en de samenvatting geven T/b ≈ 0,024 N/m, maar 6·10⁻⁶ m × 400 Pa = 0,0024 N/m. Hier staat de herberekende waarde; nakijken.
+- `bf:sym:H3-les-11` (dia's H3 Elasticiteit (wet van Laplace, voorbeeld 2: aorta versus haarvat)): In een haarvat is de transmurale druk ongeveer 0,4 kPa en de straal 6 µm. Hoe groot is de spankracht per lengte-eenheid in de wand? (Ter ver — **twijfel:** De dia en de samenvatting geven T/b ≈ 0,024 N/m, maar 6·10⁻⁶ m × 400 Pa = 0,0024 N/m. Hier staat de herberekende waarde; nakijken.
+- `bf:sym:H3-z2-A13` (Z2 A13 (herexamen 2025)): Een stalen staaf (lengte 2 m, diameter 2 mm) hangt aan het plafond. Aan het onderste uiteinde werkt een horizontale kracht F. $E_{\mathrm{st — **twijfel:** Vraag gereconstrueerd uit studentenherinnering (Z2); F ontbreekt en G = 80·10⁹ is aangevuld.
+- `bf:gen:H4-ws-01` (werkzitting H4 oef 1): In een U-buis die aan beide kanten open is, giet men eerst water en dan olie (mengt niet met water). In evenwicht staat de oliekolom 31 cm b — **twijfel:** Fout "hoogteverschil-ipv-waterkolom" is niet door de prof benoemd; zelf afgeleid als plausibele leesfout van de figuur.
+- `bf:sym:H4-ws-01` (werkzitting H4 oef 1): In een U-buis die aan beide kanten open is, giet men eerst water en dan olie (mengt niet met water). In evenwicht staat de oliekolom 27,2 cm — **twijfel:** Fout "hoogteverschil-ipv-waterkolom" is niet door de prof benoemd; zelf afgeleid als plausibele leesfout van de figuur.
+- `bf:gen:H4-ws-06` (werkzitting H4 oef 5): Vlak vóór een verkalkte vernauwing in een ader is de bloeddruk 1,4·10⁴ Pa en stroomt het bloed aan 32 cm/s; in de vernauwing is de druk 8,1· — **twijfel:** Exact nagerekend is v₂ = 1,017 m/s en dus 70,5% geblokkeerd; de bron rondt af tot 1,0 m/s en 70%. Foutids "open-ipv-geblokkeerd" en "v1-vergeten-bernoulli" zijn zelf afgeleid, niet door de prof benoemd.
+- `bf:sym:H4-ws-06` (werkzitting H4 oef 5): Vlak vóór een verkalkte vernauwing in een ader is de bloeddruk 1,2·10⁴ Pa en stroomt het bloed aan 30,0 cm/s; in de vernauwing is de druk 1, — **twijfel:** Exact nagerekend is v₂ = 1,017 m/s en dus 70,5% geblokkeerd; de bron rondt af tot 1,0 m/s en 70%. Foutids "open-ipv-geblokkeerd" en "v1-vergeten-bernoulli" zijn zelf afgeleid, niet door de prof benoemd.
+- `bf:gen:H4-ws-07` (werkzitting H4 oef 6): Een gesloten tank bevat zeewater (ρ = 720 kg/m³) tot een hoogte van 11,0 m. Boven het water zit lucht met een constante overdruk van 3,4 atm — **twijfel:** Foutid "overdruk-vergeten" zelf afgeleid uit de opmerking in de les dat je bij Torricelli moet stilstaan bij de druk aan het gaatje.
+- `bf:sym:H4-ws-07` (werkzitting H4 oef 6): Een gesloten tank bevat zeewater (ρ = 1030 kg/m³) tot een hoogte van 11,0 m. Boven het water zit lucht met een constante overdruk van 3,00 a — **twijfel:** Foutid "overdruk-vergeten" zelf afgeleid uit de opmerking in de les dat je bij Torricelli moet stilstaan bij de druk aan het gaatje.
+- `bf:gen:H4-ws-09` (werkzitting H4 oef 8): Bij het verlaten van het hart is de overdruk in het bloed gemiddeld 100 mmHg; bij de terugkeer naar het hart is ze 5,7 mmHg. Het debiet door — **twijfel:** Foutid "druk-ipv-drukverschil" zelf afgeleid, niet door de prof benoemd.
+- `bf:sym:H4-ws-09` (werkzitting H4 oef 8): Bij het verlaten van het hart is de overdruk in het bloed gemiddeld 100 mmHg; bij de terugkeer naar het hart is ze 5 mmHg. Het debiet door h — **twijfel:** Foutid "druk-ipv-drukverschil" zelf afgeleid, niet door de prof benoemd.
+- `bf:gen:H4-ws-10` (werkzitting H4 oef 9): Een stukje ader met diameter 1 cm heeft over een lengte van 1 cm een stenose, zodat de diameter daar slechts 0,63 cm is. Wat is de verhoudin — **twijfel:** De uitgewerkte oplossing is tegenstrijdig: ze berekent 1/0,9⁴ = 1,524 maar besluit "R_s,stenose = 0,6561 R_s,normaal" (de omgekeerde verhouding). De samenvatting (H4 › Poiseuille als wet van Ohm) geeft ≈ 1,5; dat is fysisch juist en hier gebruikt.
+- `bf:sym:H4-ws-10` (werkzitting H4 oef 9): Een stukje ader met diameter 1 cm heeft over een lengte van 1 cm een stenose, zodat de diameter daar slechts 0,9 cm is. Wat is de verhouding — **twijfel:** De uitgewerkte oplossing is tegenstrijdig: ze berekent 1/0,9⁴ = 1,524 maar besluit "R_s,stenose = 0,6561 R_s,normaal" (de omgekeerde verhouding). De samenvatting (H4 › Poiseuille als wet van Ohm) geeft ≈ 1,5; dat is fysisch juist en hier gebruikt.
+- `bf:gen:H4-ws-15` (werkzitting H4 oef 10 (volledige bloedsomloop)): In de bloedsomloop is de drukval in de arteriën 10 mmHg, in de arteriolen 63 mmHg, in de capillairen 14 mmHg en in de aders 13 mmHg. Het deb — **twijfel:** Foutid "serie-ipv-parallel-omgekeerd" zelf afgeleid (spiegelbeeld van vertakking-serie-ipv-parallel), niet door de prof benoemd.
+- `bf:gen:H4-z2-A6` (Z2 A6 (januari 2025)): Bloed (η = 4,6·10⁻³ Pa·s) stroomt door een bloedvat met straal 1,4 mm en lengte 10 cm onder een drukverschil van 1,0 kPa. Wat is het volumed — **twijfel:** Getallen aangevuld in Z2 (de oorspronkelijke examenvraag gaf ze niet volledig).
+- `bf:sym:H4-z2-A6` (Z2 A6 (januari 2025)): Bloed (η = 4·10⁻³ Pa·s) stroomt door een bloedvat met straal 2,0 mm en lengte 10 cm onder een drukverschil van 1,0 kPa. Wat is het volumedeb — **twijfel:** Getallen aangevuld in Z2 (de oorspronkelijke examenvraag gaf ze niet volledig).
+- `bf:gen:H6-ws-08` (werkzitting H6 oef 8): Welke oppervlakte moeten de platen van een condensator van 0,46 µF hebben als ze 2 mm van elkaar liggen met lucht ertussen? — **twijfel:** In de uitwerking van de werkzitting staat 0,49·10⁻⁶ F in de tussenstap, maar het eindantwoord 126,6 m² hoort bij de 0,40 µF uit de opgave.
+- `bf:sym:H6-ws-08` (werkzitting H6 oef 8): Welke oppervlakte moeten de platen van een condensator van 0,40 µF hebben als ze 2,8 mm van elkaar liggen met lucht ertussen? Welke uitdrukk — **twijfel:** In de uitwerking van de werkzitting staat 0,49·10⁻⁶ F in de tussenstap, maar het eindantwoord 126,6 m² hoort bij de 0,40 µF uit de opgave.
+- `bf:gen:H6-ws-12c` (werkzitting H6 oef 12b): Een lamp van 500 W is aangesloten op 77 V. Bereken de weerstand. — **twijfel:** Bron rondt 27,5 Ω af tot 28 Ω.
+- `bf:sym:H6-ws-12c` (werkzitting H6 oef 12b): Een lamp van 440 W is aangesloten op 110 V. Bereken de weerstand. Welke uitdrukking geeft weerstand ($R$)? — **twijfel:** Bron rondt 27,5 Ω af tot 28 Ω.
+- `bf:gen:H6-les-05` (les 11 elektriciteit 2 (transcript, 1:28:51-1:36:37)): Drie ladingen op een gelijkzijdige driehoek met zijde 1,7 m: bovenaan 8,5 µC, linksonder 1,9 µC, rechtsonder −1,8 µC. Hoe groot is de potent — **twijfel:** Getallen alleen uit de (slecht verstaanbare) lesopname, niet op de dia's: de prof zegt eerst 7,45 en later 4,45 µC voor de bovenste lading en "spiekt" 7,76·10⁴ V. Met 7,45 µC en P midden onderaan kom ik op 7,67·10⁴ V. Tweede deel (snelheid van een vierde lading op oneindig) weggelaten: massa en lading onverstaanbaar.
+- `bf:gen:H6-les-08` (les 12 elektriciteit 3 (transcript); H6 › Elektrisch vermogen): Twee weerstanden staan in serie aan een bron van 14 V, met R₁ = 1,4R₂. Hoe groot is de spanning over R₁? — **twijfel:** Sectiekop: de samenvatting zet dit voorbeeld onder "Elektrisch vermogen"; tijdstip in de lesopname niet nagezocht.
+- `bf:sym:H6-les-08` (les 12 elektriciteit 3 (transcript); H6 › Elektrisch vermogen): Twee weerstanden staan in serie aan een bron van 12 V, met R₁ = 2R₂. Hoe groot is de spanning over R₁? Welke uitdrukking geeft spanning over — **twijfel:** Sectiekop: de samenvatting zet dit voorbeeld onder "Elektrisch vermogen"; tijdstip in de lesopname niet nagezocht.
+- `bf:gen:H6-les-13` (dia's H6 Elektriciteit (Nernst); H6 › De vergelijking van Nernst): Bij 25 °C is [Na⁺] buiten 500 mM en binnen 35 mM. Bereken $E_{\mathrm{Na}}$ (2,303$k_{\mathrm{BT}}$/e ≈ 59 mV). — **twijfel:** Bron geeft +55 mV; 59 mV × log(8,8) = 55,7 mV en met 298 K exact 55,9 mV. Tolerantie bij herrekenen nodig.
+- `bf:sym:H6-les-13` (dia's H6 Elektriciteit (Nernst); H6 › De vergelijking van Nernst): Bij 25 °C is [Na⁺] buiten 440 mM en binnen 50 mM. Bereken $E_{\mathrm{Na}}$ (2,303$k_{\mathrm{BT}}$/e ≈ 59 mV). Welke uitdrukking geeft Nern — **twijfel:** Bron geeft +55 mV; 59 mV × log(8,8) = 55,7 mV en met 298 K exact 55,9 mV. Tolerantie bij herrekenen nodig.
+- `bf:sym:H6-z2-C15` (Z2 C15; H6 › Hoe groot is de stroom?): Waarom geleidt een oplossing van MgCl₂ beter dan een oplossing van NaCl met evenveel metaalionen? Met welke factor stijgt de bijdrage van ee — **twijfel:** Fout-id mobiliteit-hangt-af-van-veld past maar half (de fout is μ onafhankelijk van q denken); geen beter benoemde fout beschikbaar.

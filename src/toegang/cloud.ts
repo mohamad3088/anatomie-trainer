@@ -1,7 +1,10 @@
 // Het Firebase-deel van de toegangspoort. Alleen dynamisch geladen (zie toegang.ts en Beheer.tsx).
-import { collection, deleteDoc, doc, getDoc, getDocs, serverTimestamp, setDoc, Timestamp, updateDoc } from "firebase/firestore";
+import { collection, deleteDoc, doc, documentId, getDoc, getDocs, query, serverTimestamp, setDoc, Timestamp, updateDoc, where } from "firebase/firestore";
 import { verbinding } from "../sync/cloud";
 import type { Status, Toegang, Wie } from "./toegang";
+import type { Antwoord, GebruikerData } from "./statistiek";
+import { isOpleiding } from "./indeling";
+import type { Opleiding } from "../vakken/register";
 
 type Ruw = Record<string, unknown>;
 const status = (v: unknown): Status => (v === "goed" || v === "geblokkeerd" ? v : "wacht");
@@ -28,7 +31,12 @@ export async function haal(): Promise<{ wie: Wie; toegang: Toegang } | null> {
 }
 
 // ---------- beheer ----------
-export type Aanvraag = { uid: string; naam: string; email: string; bevestigd: boolean; status: Status; alles: boolean; vakken: string[]; aangevraagd: number };
+export type Aanvraag = {
+  uid: string; naam: string; email: string; bevestigd: boolean; status: Status; alles: boolean; vakken: string[]; aangevraagd: number;
+  /** indeling door de beheerder ("" = nog niet ingedeeld) */
+  opleiding: Opleiding | ""; jaar: string;
+};
+export type Wijziging = Partial<Pick<Aanvraag, "status" | "alles" | "vakken" | "opleiding" | "jaar">>;
 
 const ms = (v: unknown) => (v instanceof Timestamp ? v.toMillis() : 0);
 
@@ -37,11 +45,12 @@ export async function alleAanvragen(): Promise<Aanvraag[]> {
   const snap = await getDocs(collection(fs, "toegang"));
   return snap.docs.map((s) => {
     const d = s.data() as Ruw;
-    return { uid: s.id, naam: String(d.naam ?? ""), email: String(d.email ?? ""), bevestigd: d.bevestigd === true, status: status(d.status), alles: d.alles === true, vakken: lijst(d.vakken), aangevraagd: ms(d.aangevraagd) };
+    return { uid: s.id, naam: String(d.naam ?? ""), email: String(d.email ?? ""), bevestigd: d.bevestigd === true, status: status(d.status), alles: d.alles === true, vakken: lijst(d.vakken), aangevraagd: ms(d.aangevraagd),
+      opleiding: isOpleiding(d.opleiding) ? d.opleiding : ("" as const), jaar: typeof d.jaar === "string" ? d.jaar : "" };
   }).sort((a, b) => b.aangevraagd - a.aangevraagd);
 }
 
-export async function wijzig(uid: string, deel: Partial<Pick<Aanvraag, "status" | "alles" | "vakken">>): Promise<void> {
+export async function wijzig(uid: string, deel: Wijziging): Promise<void> {
   const { fs } = await verbinding();
   await updateDoc(doc(fs, "toegang", uid), { ...deel, gewijzigd: serverTimestamp() });
 }
@@ -50,4 +59,49 @@ export async function wijzig(uid: string, deel: Partial<Pick<Aanvraag, "status" 
 export async function verwijder(uid: string): Promise<void> {
   const { fs } = await verbinding();
   await deleteDoc(doc(fs, "toegang", uid));
+}
+
+// ---------- statistieken ----------
+/** Welke opleiding de gebruiker zelf koos in zijn instellingen (als hint bij het indelen); per uid, ontbreekt = onbekend. */
+export async function zelfGekozen(uids: string[]): Promise<Record<string, Opleiding>> {
+  const { fs } = await verbinding();
+  const uit: Record<string, Opleiding> = {};
+  await Promise.all(uids.map(async (uid) => {
+    try {
+      const d = (await getDoc(doc(fs, "gebruikers", uid, "kv", "instellingen"))).data();
+      if (!d || d.del || typeof d.j !== "string") return;
+      const w = JSON.parse(d.j) as { opleiding?: unknown };
+      if (isOpleiding(w?.opleiding)) uit[uid] = w.opleiding;
+    } catch { /* geen hint */ }
+  }));
+  return uit;
+}
+
+/** Voor elke gebruiker: de tijdstippen van alle antwoorden en de gemeten minuten per dag (kv "gebruik:*"). */
+export async function alleGebruiksgegevens(): Promise<GebruikerData[]> {
+  const { fs } = await verbinding();
+  const lijst = await alleAanvragen();
+  const uitJ = (j: unknown): unknown => { try { return JSON.parse(String(j)); } catch { return null; } };
+  return Promise.all(lijst.map(async (a) => {
+    const gen = ((await getDoc(doc(fs, "gebruikers", a.uid))).data()?.gen ?? {}) as Record<string, number>;
+    const [logs, kv] = await Promise.all([
+      getDocs(query(collection(fs, "gebruikers", a.uid, "logs"), where("g", "==", gen.logs ?? 0))),
+      getDocs(query(collection(fs, "gebruikers", a.uid, "kv"), where(documentId(), ">=", "gebruik%3A"), where(documentId(), "<", "gebruik%3B"))),
+    ]);
+    const antwoorden: Antwoord[] = [];
+    logs.forEach((s) => {
+      const d = s.data();
+      if (d.del) return;
+      const rij = uitJ(d.j);
+      if (Array.isArray(rij)) for (const l of rij) if (l && typeof l.ts === "number") antwoorden.push({ ts: l.ts, ms: typeof l.ms === "number" ? l.ms : 0 });
+    });
+    const minuten: Record<string, number> = {};
+    kv.forEach((s) => {
+      const d = s.data();
+      if (d.del || d.g !== (gen.kv ?? 0)) return;
+      const w = uitJ(d.j);
+      if (w && typeof w === "object") for (const [dag, m] of Object.entries(w as Record<string, unknown>)) if (typeof m === "number") minuten[dag] = (minuten[dag] ?? 0) + m;
+    });
+    return { uid: a.uid, naam: a.naam, email: a.email, opleiding: a.opleiding, jaar: a.jaar, antwoorden, minuten };
+  }));
 }

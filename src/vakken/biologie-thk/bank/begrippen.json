@@ -1,0 +1,5714 @@
+[
+ {
+  "id": "bt:bg:H1:koolwaterstoffen",
+  "hoofdstuk": "BT1",
+  "sectie": "1.1 Koolstof: het skelet van elk biomolecule",
+  "term": "Koolwaterstoffen",
+  "definitie": "Molecules die alleen uit C en H bestaan; omdat C en H een vergelijkbare elektronegativiteit hebben, zijn ze apolair.",
+  "tand": false,
+  "concepten": [
+   "polariteit"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H1:isomeren",
+  "hoofdstuk": "BT1",
+  "sectie": "Isomeren en chiraliteit",
+  "term": "Isomeren",
+  "definitie": "Molecules met dezelfde brutoformule maar een andere ruimtelijke vorm.",
+  "tand": false,
+  "concepten": [
+   "isomeren"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H1:enantiomeren",
+  "hoofdstuk": "BT1",
+  "sectie": "Isomeren en chiraliteit",
+  "term": "Enantiomeren",
+  "definitie": "Stereo-isomeren die elkaars spiegelbeeld zijn en niet op elkaar gelegd kunnen worden.",
+  "tand": false,
+  "concepten": [
+   "isomeren",
+   "chiraliteit"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H1:chiraal",
+  "hoofdstuk": "BT1",
+  "sectie": "Isomeren en chiraliteit",
+  "term": "Chiraal",
+  "definitie": "Een molecule met een niet-overlappend spiegelbeeld; het draait het vlak van gepolariseerd licht naar rechts (D) of links (L).",
+  "tand": false,
+  "concepten": [
+   "chiraliteit"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H1:monosacchariden",
+  "hoofdstuk": "BT1",
+  "sectie": "1.3 Koolhydraten",
+  "term": "Monosacchariden",
+  "definitie": "De eenvoudigste suikers, zoals glucose, galactose en fructose (C₆H₁₂O₆); in water meestal in ringvorm.",
+  "tand": false,
+  "concepten": [
+   "koolhydraten"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H1:glycosidebinding",
+  "hoofdstuk": "BT1",
+  "sectie": "1.3 Koolhydraten",
+  "term": "Glycosidebinding",
+  "definitie": "Binding tussen twee suikerringen (tussen C1 en C4), met verlies van water; zo ontstaan di- en polysacchariden.",
+  "tand": false,
+  "concepten": [
+   "koolhydraten",
+   "condensatie-hydrolyse"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H1:glycogeen",
+  "hoofdstuk": "BT1",
+  "sectie": "1.3 Koolhydraten",
+  "term": "Glycogeen",
+  "definitie": "Dierlijk glucosepolymeer dat dient als energievoorraad in lever en spier.",
+  "tand": false,
+  "concepten": [
+   "polysacchariden"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H1:nucleotide",
+  "hoofdstuk": "BT1",
+  "sectie": "Bouw van nucleotiden en van DNA",
+  "term": "Nucleotide",
+  "definitie": "Bouwsteen van nucleïnezuren: een suiker met vijf C-atomen (ribose of deoxyribose), een stikstofbase en één of meer fosfaatgroepen.",
+  "tand": false,
+  "concepten": [
+   "nucleotiden"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H1:pyrimidines",
+  "hoofdstuk": "BT1",
+  "sectie": "Bouw van nucleotiden en van DNA",
+  "term": "Pyrimidines",
+  "definitie": "Basen met één ring: cytosine, thymine (alleen DNA) en uracil (alleen RNA).",
+  "tand": false,
+  "concepten": [
+   "purines-pyrimidines"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H1:purines",
+  "hoofdstuk": "BT1",
+  "sectie": "Bouw van nucleotiden en van DNA",
+  "term": "Purines",
+  "definitie": "Basen met twee ringen: guanine en adenine.",
+  "tand": false,
+  "concepten": [
+   "purines-pyrimidines"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H1:fosfodiesterbinding",
+  "hoofdstuk": "BT1",
+  "sectie": "Bouw van nucleotiden en van DNA",
+  "term": "Fosfodiësterbinding",
+  "definitie": "Binding tussen de 3'-OH van een nucleotide en de fosfaatgroep op het 5'-C van het volgende; vormt de suiker-fosfaat-ruggengraat.",
+  "tand": false,
+  "concepten": [
+   "nucleotiden"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H1:euchromatine",
+  "hoofdstuk": "BT1",
+  "sectie": "Opvouwing van DNA en epigenetica",
+  "term": "Euchromatine",
+  "definitie": "Open, toegankelijk DNA dat afgeschreven kan worden.",
+  "tand": false,
+  "concepten": [
+   "epigenetica",
+   "dna-opvouwing"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H1:heterochromatine",
+  "hoofdstuk": "BT1",
+  "sectie": "Opvouwing van DNA en epigenetica",
+  "term": "Heterochromatine",
+  "definitie": "Sterk opgerold DNA dat niet afgeschreven kan worden.",
+  "tand": false,
+  "concepten": [
+   "epigenetica",
+   "dna-opvouwing"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H1:epigenetisch",
+  "hoofdstuk": "BT1",
+  "sectie": "Opvouwing van DNA en epigenetica",
+  "term": "Epigenetisch",
+  "definitie": "Alles wat de genexpressie verandert zonder de basenvolgorde te wijzigen, zoals de mate van opvouwing, histonen en DNA-methylering.",
+  "tand": false,
+  "concepten": [
+   "epigenetica"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H1:centraal-dogma",
+  "hoofdstuk": "BT1",
+  "sectie": "Het centrale dogma: van gen tot eiwit",
+  "term": "Centraal dogma",
+  "definitie": "Een gen wordt in de kern getranscribeerd tot mRNA, dat in het cytoplasma getransleerd wordt tot eiwit: DNA → mRNA → eiwit.",
+  "tand": false,
+  "concepten": [
+   "transcriptie",
+   "translatie"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H1:promoter",
+  "hoofdstuk": "BT1",
+  "sectie": "Het centrale dogma: van gen tot eiwit",
+  "term": "Promoter",
+  "definitie": "Niet-coderend DNA stroomopwaarts (5'-kant) van een gen waar RNA-polymerase en transcriptiefactoren binden om de transcriptie te starten.",
+  "tand": false,
+  "concepten": [
+   "transcriptie"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H1:enhancer",
+  "hoofdstuk": "BT1",
+  "sectie": "Het centrale dogma: van gen tot eiwit",
+  "term": "Enhancer",
+  "definitie": "Regulerende DNA-sequentie, soms duizenden basenparen verder, die de transcriptie versterkt via DNA-looping.",
+  "tand": false,
+  "concepten": [
+   "transcriptie"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H1:splicing",
+  "hoofdstuk": "BT1",
+  "sectie": "Het centrale dogma: van gen tot eiwit",
+  "term": "Splicing",
+  "definitie": "Het verwijderen van de intronen uit het pre-mRNA en het aan elkaar zetten van de exonen.",
+  "tand": false,
+  "concepten": [
+   "rna-maturatie"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H1:alternatieve-splicing",
+  "hoofdstuk": "BT1",
+  "sectie": "Het centrale dogma: van gen tot eiwit",
+  "term": "Alternatieve splicing",
+  "definitie": "Eén pre-mRNA wordt op verschillende manieren geknipt, zodat verschillende exoncombinaties behouden blijven en één gen meerdere eiwitten oplevert.",
+  "tand": false,
+  "concepten": [
+   "alternatieve-splicing"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H1:codon",
+  "hoofdstuk": "BT1",
+  "sectie": "Het centrale dogma: van gen tot eiwit",
+  "term": "Codon",
+  "definitie": "Een triplet van drie basen in het mRNA dat voor een aminozuur (of stop) codeert.",
+  "tand": false,
+  "concepten": [
+   "genetische-code"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H1:anticodon",
+  "hoofdstuk": "BT1",
+  "sectie": "Het centrale dogma: van gen tot eiwit",
+  "term": "Anticodon",
+  "definitie": "Het deel van een tRNA dat het codon op het mRNA herkent.",
+  "tand": false,
+  "concepten": [
+   "genetische-code",
+   "translatie"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H1:post-translationele-modificaties",
+  "hoofdstuk": "BT1",
+  "sectie": "Het centrale dogma: van gen tot eiwit",
+  "term": "Post-translationele modificaties",
+  "definitie": "Wijzigingen na de translatie, zoals fosforylatie of glycosylatie, die de activiteit van het eiwit sterk beïnvloeden.",
+  "tand": false,
+  "concepten": [
+   "translatie"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H1:ribozym",
+  "hoofdstuk": "BT1",
+  "sectie": "Soorten RNA",
+  "term": "Ribozym",
+  "definitie": "Een katalytisch RNA, zoals rRNA met peptidyltransferase-activiteit: een enzym dat geen eiwit is.",
+  "tand": false,
+  "concepten": [
+   "ribozym"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H1:mirna",
+  "hoofdstuk": "BT1",
+  "sectie": "Soorten RNA",
+  "term": "miRNA",
+  "definitie": "Zeer kort regulerend RNA dat bijna complementair op een doelwit-mRNA bindt en de translatie remt of het mRNA laat afbreken, als een dimmer.",
+  "tand": false,
+  "concepten": [
+   "soorten-rna"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H1:frameshift",
+  "hoofdstuk": "BT1",
+  "sectie": "Mutaties",
+  "term": "Frameshift",
+  "definitie": "Verschuiving van het leesraam door een insertie of deletie waarvan het aantal basen geen veelvoud van drie is.",
+  "tand": false,
+  "concepten": [
+   "frameshift",
+   "mutaties"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H1:peptidebinding",
+  "hoofdstuk": "BT1",
+  "sectie": "Aminozuren en de peptidebinding",
+  "term": "Peptidebinding",
+  "definitie": "Covalente C–N-binding tussen de carboxylgroep van een aminozuur en de aminogroep van het volgende, met verlies van water.",
+  "tand": false,
+  "concepten": [
+   "eiwitten"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H1:quaternaire-structuur",
+  "hoofdstuk": "BT1",
+  "sectie": "Vier niveaus van structuur",
+  "term": "Quaternaire structuur",
+  "definitie": "Meerdere polypeptideketens (subeenheden) vormen samen één complex, zoals de vier globines van hemoglobine.",
+  "tand": false,
+  "concepten": [
+   "eiwitstructuur"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H1:denaturatie",
+  "hoofdstuk": "BT1",
+  "sectie": "Verlies van structuur",
+  "term": "Denaturatie",
+  "definitie": "Verlies van de tertiaire structuur door pH, temperatuur of ionconcentratie; het eiwit wordt inactief en dat is meestal niet omkeerbaar.",
+  "tand": false,
+  "concepten": [
+   "eiwitstructuur"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H1:dissociatie",
+  "hoofdstuk": "BT1",
+  "sectie": "Verlies van structuur",
+  "term": "Dissociatie",
+  "definitie": "Het uiteenvallen van subeenheden (verlies van de quaternaire structuur, de tertiaire blijft); vaak omkeerbaar.",
+  "tand": false,
+  "concepten": [
+   "eiwitstructuur"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H1:triglyceride",
+  "hoofdstuk": "BT1",
+  "sectie": "Triglyceriden en vetzuren",
+  "term": "Triglyceride",
+  "definitie": "Glycerol waarop drie vetzuren gebonden zijn; dient als energieopslag.",
+  "tand": false,
+  "concepten": [
+   "vetzuren"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H1:cholesterol",
+  "hoofdstuk": "BT1",
+  "sectie": "Cholesterol en steroïden",
+  "term": "Cholesterol",
+  "definitie": "Lipide met vier gefuseerde koolstofringen (sterolkern); onderdeel van de celmembraan en voorloper van alle steroïdhormonen.",
+  "tand": false,
+  "concepten": [
+   "structuurherkenning"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H1:amfipathisch",
+  "hoofdstuk": "BT1",
+  "sectie": "Fosfolipiden",
+  "term": "Amfipathisch",
+  "definitie": "Een molecule met zowel een polair, hydrofiel deel als een apolair, hydrofoob deel, zoals een fosfolipide.",
+  "tand": false,
+  "concepten": [
+   "amfipathisch"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H1:generatio-spontanea",
+  "hoofdstuk": "BT1",
+  "sectie": "Geen spontane generatie, wel energie",
+  "term": "Generatio spontanea",
+  "definitie": "Het verouderde idee dat leven vanzelf ontstaat uit dode materie; weerlegd door Redi en Pasteur.",
+  "tand": false,
+  "concepten": [
+   "oorsprong-leven"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H1:rna-wereldhypothese",
+  "hoofdstuk": "BT1",
+  "sectie": "Welk molecule was er eerst? De RNA-wereld",
+  "term": "RNA-wereldhypothese",
+  "definitie": "De hypothese dat RNA als eerste ontstond, omdat het informatie kan dragen en als ribozym reacties kan katalyseren.",
+  "tand": false,
+  "concepten": [
+   "rna-wereld"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H1:liposoom",
+  "hoofdstuk": "BT1",
+  "sectie": "Membranen ontstaan vanzelf",
+  "term": "Liposoom",
+  "definitie": "Een holle bol gevormd door een gesloten fosfolipidendubbellaag.",
+  "tand": false,
+  "concepten": [
+   "membraanvorming"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H1:osmose",
+  "hoofdstuk": "BT1",
+  "sectie": "Transport over de membraan",
+  "term": "Osmose",
+  "definitie": "Beweging van water door een semipermeabele membraan van de lage naar de hoge concentratie opgeloste stof.",
+  "tand": false,
+  "concepten": [
+   "osmose"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H1:aquaporines",
+  "hoofdstuk": "BT1",
+  "sectie": "Transport over de membraan",
+  "term": "Aquaporines",
+  "definitie": "Waterkanalen waardoor water veel sneller door de membraan gaat (gefaciliteerde diffusie van water).",
+  "tand": false,
+  "concepten": [
+   "osmose"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H1:endosymbiosehypothese",
+  "hoofdstuk": "BT1",
+  "sectie": "Van prokaryoot naar eukaryoot",
+  "term": "Endosymbiosehypothese",
+  "definitie": "Verklaring dat mitochondriën en chloroplasten ontstonden uit prokaryoten die door een voorlopercel gefagocyteerd werden zonder verteerd te worden.",
+  "tand": false,
+  "concepten": [
+   "endosymbiose"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H1:tropisme",
+  "hoofdstuk": "BT1",
+  "sectie": "Virussen",
+  "term": "Tropisme",
+  "definitie": "Het gegeven dat een virus maar één of enkele celtypes kan infecteren, omdat het een specifieke receptor nodig heeft.",
+  "tand": false,
+  "concepten": [
+   "virussen"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H1:retrovirussen",
+  "hoofdstuk": "BT1",
+  "sectie": "Virussen",
+  "term": "Retrovirussen",
+  "definitie": "RNA-virussen die hun RNA door reverse transcriptie omzetten in DNA, dat zich in het gastheergenoom inbouwt.",
+  "tand": false,
+  "concepten": [
+   "virussen"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H1:biofilm",
+  "hoofdstuk": "BT1",
+  "sectie": "Prokaryoten: bacteriën en archaea",
+  "term": "Biofilm",
+  "definitie": "Een groep bacteriën die samen leven en beter bestand zijn tegen ontsmetting en antibiotica; tandplak is een biofilm.",
+  "tand": true,
+  "concepten": [
+   "biofilm"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H1:plasmiden",
+  "hoofdstuk": "BT1",
+  "sectie": "Prokaryoten: bacteriën en archaea",
+  "term": "Plasmiden",
+  "definitie": "Kleine circulaire DNA-moleculen in bacteriën die vaak antibioticaresistentie dragen en via horizontale gentransfer doorgegeven worden.",
+  "tand": false,
+  "concepten": [
+   "prokaryoten"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H1:crispr",
+  "hoofdstuk": "BT1",
+  "sectie": "Prokaryoten: bacteriën en archaea",
+  "term": "CRISPR",
+  "definitie": "Het adaptieve afweersysteem van bacteriën tegen fagen: gids-RNA leidt een Cas-nuclease naar viraal DNA, dat geknipt wordt.",
+  "tand": false,
+  "concepten": [
+   "crispr"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H1:protisten",
+  "hoofdstuk": "BT1",
+  "sectie": "Protisten",
+  "term": "Protisten",
+  "definitie": "Restgroep van alle eukaryoten die geen fungus, plant of dier zijn, zoals Plasmodium, Paramecium en dinoflagellaten.",
+  "tand": false,
+  "concepten": [
+   "protisten"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H2:celcyclus",
+  "hoofdstuk": "BT2",
+  "sectie": "Celdeling en de celcyclus",
+  "term": "Celcyclus",
+  "definitie": "De opeenvolgende fasen die een delende cel doorloopt: M-fase, G1-fase, S-fase en G2-fase.",
+  "tand": false,
+  "concepten": [
+   "celcyclus"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H2:g0-fase",
+  "hoofdstuk": "BT2",
+  "sectie": "Celdeling en de celcyclus",
+  "term": "G0-fase",
+  "definitie": "Rustfase van niet-delende cellen die uit de celcyclus gestapt zijn; de meeste lichaamscellen zitten erin.",
+  "tand": false,
+  "concepten": [
+   "celcyclus"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H2:epitheel",
+  "hoofdstuk": "BT2",
+  "sectie": "Adhesie",
+  "term": "Epitheel",
+  "definitie": "Een cellaag met sterk aan elkaar hangende, gepolariseerde cellen die een barrière vormt aan de buitenkant en langs lichaamsholtes.",
+  "tand": false,
+  "concepten": [
+   "adhesie"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H2:mesenchym",
+  "hoofdstuk": "BT2",
+  "sectie": "Adhesie",
+  "term": "Mesenchym",
+  "definitie": "Losmazig weefsel met minder adhesieve cellen.",
+  "tand": false,
+  "concepten": [
+   "adhesie"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H2:gap-junction",
+  "hoofdstuk": "BT2",
+  "sectie": "Adhesie",
+  "term": "Gap junction",
+  "definitie": "Een junctie die een echt kanaal vormt waardoor ionen en kleine molecules direct van cel tot cel gaan.",
+  "tand": false,
+  "concepten": [
+   "adhesie"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H2:cadherine",
+  "hoofdstuk": "BT2",
+  "sectie": "Adhesie",
+  "term": "Cadherine",
+  "definitie": "Het belangrijkste transmembranaire adhesie-eiwit; bindt homofiel met hetzelfde type op een buurcel en is via catenines verankerd aan actinefilamenten.",
+  "tand": false,
+  "concepten": [
+   "cadherine",
+   "adhesie"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H2:integrines",
+  "hoofdstuk": "BT2",
+  "sectie": "Adhesie",
+  "term": "Integrines",
+  "definitie": "Membraaneiwitten die cellen verankeren in de extracellulaire matrix.",
+  "tand": false,
+  "concepten": [
+   "adhesie"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H2:autocrien",
+  "hoofdstuk": "BT2",
+  "sectie": "Communicatie",
+  "term": "Autocrien",
+  "definitie": "Communicatie waarbij de cel zelf reageert op het signaal dat ze uitscheidt.",
+  "tand": false,
+  "concepten": [
+   "communicatievormen"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H2:juxtacrien",
+  "hoofdstuk": "BT2",
+  "sectie": "Communicatie",
+  "term": "Juxtacrien",
+  "definitie": "Communicatie met een aanrakende buurcel via direct membraancontact, zonder gesecreteerd signaal (bv. cadherines).",
+  "tand": false,
+  "concepten": [
+   "communicatievormen"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H2:paracrien",
+  "hoofdstuk": "BT2",
+  "sectie": "Communicatie",
+  "term": "Paracrien",
+  "definitie": "Communicatie met naburige cellen in hetzelfde weefsel, via diffusie door het weefsel.",
+  "tand": false,
+  "concepten": [
+   "communicatievormen"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H2:endocrien",
+  "hoofdstuk": "BT2",
+  "sectie": "Communicatie",
+  "term": "Endocrien",
+  "definitie": "Communicatie met cellen in een ver orgaan via de bloedbaan, zoals bij hormonen.",
+  "tand": false,
+  "concepten": [
+   "communicatievormen"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H2:signaaltransductie",
+  "hoofdstuk": "BT2",
+  "sectie": "Communicatie",
+  "term": "Signaaltransductie",
+  "definitie": "Het doorgeven van een signaal na binding van een ligand op een receptor, via opeenvolgende conformatieveranderingen (bv. fosforylaties).",
+  "tand": false,
+  "concepten": [
+   "signaaltransductie"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H2:differentiatie",
+  "hoofdstuk": "BT2",
+  "sectie": "Differentiatie: taakverdeling",
+  "term": "Differentiatie",
+  "definitie": "De ontwikkeling van een voorlopercel tot een gespecialiseerde cel met een eigen lotsbestemming.",
+  "tand": false,
+  "concepten": [
+   "differentiatie"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H2:specificatie",
+  "hoofdstuk": "BT2",
+  "sectie": "Differentiatie: taakverdeling",
+  "term": "Specificatie",
+  "definitie": "Fase waarin een cel een instructie kreeg en in een neutrale omgeving autonoom differentieert, maar haar keuze nog labiel is.",
+  "tand": false,
+  "concepten": [
+   "specificatie-determinatie"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H2:determinatie",
+  "hoofdstuk": "BT2",
+  "sectie": "Differentiatie: taakverdeling",
+  "term": "Determinatie",
+  "definitie": "Fase waarin de keuze van de cel vastgelegd en onomkeerbaar is: ze wordt dat celtype ongeacht de omgeving.",
+  "tand": false,
+  "concepten": [
+   "specificatie-determinatie"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H2:gonidia",
+  "hoofdstuk": "BT2",
+  "sectie": "2.2 Hoe ontstond multicellulariteit in de evolutie?",
+  "term": "Gonidia",
+  "definitie": "De voortplantingscellen van de groene alg Volvox, naast de somatische cellen: een eerste vorm van taakverdeling.",
+  "tand": false,
+  "concepten": [
+   "repurposing"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H2:weefsel",
+  "hoofdstuk": "BT2",
+  "sectie": "Weefsels, organen en orgaansystemen",
+  "term": "Weefsel",
+  "definitie": "Een verzameling gelijksoortige cellen met een gemeenschappelijke functie; er zijn vier primaire weefseltypes.",
+  "tand": false,
+  "concepten": [
+   "weefsels"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H2:capacitatie",
+  "hoofdstuk": "BT2",
+  "sectie": "Bevruchting",
+  "term": "Capacitatie",
+  "definitie": "Rijpingsproces van zaadcellen in de vrouwelijke geslachtswegen, nodig voor ze een eicel kunnen bevruchten.",
+  "tand": false,
+  "concepten": [
+   "bevruchting"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H2:zygote",
+  "hoofdstuk": "BT2",
+  "sectie": "Bevruchting",
+  "term": "Zygote",
+  "definitie": "De diploïde (2n) cel die ontstaat na versmelting van de kernen van eicel en zaadcel.",
+  "tand": false,
+  "concepten": [
+   "bevruchting"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H2:blastomeren",
+  "hoofdstuk": "BT2",
+  "sectie": "Klieving",
+  "term": "Blastomeren",
+  "definitie": "De steeds kleinere dochtercellen die ontstaan door de klievingsdelingen van de zygote.",
+  "tand": false,
+  "concepten": [
+   "klieving"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H2:holoblastisch",
+  "hoofdstuk": "BT2",
+  "sectie": "Klieving",
+  "term": "Holoblastisch",
+  "definitie": "Volledige klieving bij eicellen met weinig dooier, zoals bij zoogdieren: de klievingsvoren gaan helemaal door de cel.",
+  "tand": false,
+  "concepten": [
+   "klieving"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H2:meroblastisch",
+  "hoofdstuk": "BT2",
+  "sectie": "Klieving",
+  "term": "Meroblastisch",
+  "definitie": "Onvolledige klieving bij eicellen met veel dooier (vogels, reptielen, vissen): alleen een schijfje cytoplasma bovenop de dooier deelt.",
+  "tand": false,
+  "concepten": [
+   "klieving"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H2:morula",
+  "hoofdstuk": "BT2",
+  "sectie": "Klieving",
+  "term": "Morula",
+  "definitie": "Het 16-cellige stadium: een massieve, framboosvormige bol blastomeren.",
+  "tand": false,
+  "concepten": [
+   "klieving"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H2:blastocyst",
+  "hoofdstuk": "BT2",
+  "sectie": "Klieving",
+  "term": "Blastocyst",
+  "definitie": "Het blastulastadium bij zoogdieren: een bol met een vochtgevulde holte (blastocoel) en een celhoop aan één pool.",
+  "tand": false,
+  "concepten": [
+   "blastocyst"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H2:trofoblast",
+  "hoofdstuk": "BT2",
+  "sectie": "De blastocyst: eerste differentiatie",
+  "term": "Trofoblast",
+  "definitie": "De buitenste cellaag van de blastocyst die het endometrium binnendringt en de placenta vormt; de eerste differentiatie.",
+  "tand": false,
+  "concepten": [
+   "blastocyst"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H2:binnenste-celmassa",
+  "hoofdstuk": "BT2",
+  "sectie": "De blastocyst: eerste differentiatie",
+  "term": "Binnenste celmassa",
+  "definitie": "De pluripotente celgroep (ICM) aan één pool van de blastocyst die het eigenlijke embryo vormt.",
+  "tand": false,
+  "concepten": [
+   "blastocyst",
+   "stamcelpotentie"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H2:gastrulatie",
+  "hoofdstuk": "BT2",
+  "sectie": "Gastrulatie: het bouwplan",
+  "term": "Gastrulatie",
+  "definitie": "Reeks celvormveranderingen en celbewegingen die de lichaamsassen vastlegt en de drie primaire kiembladen vormt.",
+  "tand": false,
+  "concepten": [
+   "gastrulatie"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H2:ectoderm",
+  "hoofdstuk": "BT2",
+  "sectie": "Gastrulatie: het bouwplan",
+  "term": "Ectoderm",
+  "definitie": "Het buitenste kiemblad; vormt o.a. epidermis, zenuwstelsel, tanden en een deel van de zintuigen.",
+  "tand": true,
+  "concepten": [
+   "kiembladen"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H2:mesoderm",
+  "hoofdstuk": "BT2",
+  "sectie": "Gastrulatie: het bouwplan",
+  "term": "Mesoderm",
+  "definitie": "Het kiemblad tussen ecto- en endoderm; vormt o.a. spieren, skelet, bindweefsel, hart en bloedvaten en nieren.",
+  "tand": false,
+  "concepten": [
+   "kiembladen"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H2:endoderm",
+  "hoofdstuk": "BT2",
+  "sectie": "Gastrulatie: het bouwplan",
+  "term": "Endoderm",
+  "definitie": "Het binnenste kiemblad; vormt o.a. de mucosa van het gastro-intestinaal kanaal, longen, lever en pancreas.",
+  "tand": false,
+  "concepten": [
+   "kiembladen"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H2:epiblast",
+  "hoofdstuk": "BT2",
+  "sectie": "Gastrulatie: het bouwplan",
+  "term": "Epiblast",
+  "definitie": "De bovenste laag van de tweelagige embryonale schijf, die het volledige embryo en alle drie de kiembladen levert.",
+  "tand": false,
+  "concepten": [
+   "gastrulatie"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H2:primitiefstreep",
+  "hoofdstuk": "BT2",
+  "sectie": "Gastrulatie: het bouwplan",
+  "term": "Primitiefstreep",
+  "definitie": "Lijnvormige groeve op de epiblast, eindigend in de knoop van Hensen; samen het organiserende centrum van de gastrulatie.",
+  "tand": false,
+  "concepten": [
+   "gastrulatie"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H2:organogenese",
+  "hoofdstuk": "BT2",
+  "sectie": "Organogenese en neurulatie",
+  "term": "Organogenese",
+  "definitie": "Het ontwikkelen van de organen op hun juiste plaats door interactie van cellen binnen en tussen de kiembladen.",
+  "tand": false,
+  "concepten": [
+   "organogenese"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H2:chorda-dorsalis",
+  "hoofdstuk": "BT2",
+  "sectie": "Organogenese en neurulatie",
+  "term": "Chorda dorsalis",
+  "definitie": "Een tijdelijke mesodermale streng op de middenlijn die de centrale lichaamsas vormt en later opgaat in de tussenwervelschijven.",
+  "tand": false,
+  "concepten": [
+   "neurulatie"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H2:neurulatie",
+  "hoofdstuk": "BT2",
+  "sectie": "Organogenese en neurulatie",
+  "term": "Neurulatie",
+  "definitie": "De vorming van de ectodermale neurale buis, die het volledige centrale zenuwstelsel vormt.",
+  "tand": false,
+  "concepten": [
+   "neurulatie"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H2:neurale-lijst",
+  "hoofdstuk": "BT2",
+  "sectie": "2.4 De neurale lijst",
+  "term": "Neurale lijst",
+  "definitie": "Ectodermale cellen op de grens tussen epidermaal en neuraal ectoderm die migreren en o.a. het PZS, melanocyten, aangezichtsbeenderen en de tanden (behalve glazuur) vormen.",
+  "tand": true,
+  "concepten": [
+   "neurale-lijst"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H2:epitheliale-mesenchymale-transitie",
+  "hoofdstuk": "BT2",
+  "sectie": "Epitheliale-mesenchymale transitie (EMT)",
+  "term": "Epitheliale-mesenchymale transitie",
+  "definitie": "Proces waarbij epitheelcellen hun adhesiecontacten verliezen, door de basale membraan breken en beweeglijke mesenchymale cellen worden (EMT).",
+  "tand": false,
+  "concepten": [
+   "emt"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H2:inductie",
+  "hoofdstuk": "BT2",
+  "sectie": "Het principe",
+  "term": "Inductie",
+  "definitie": "Een cel(groep) secreteert een inductiefactor die bij een andere cel een verandering in vorm of lot teweegbrengt.",
+  "tand": false,
+  "concepten": [
+   "inductie-competentie"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H2:competentie",
+  "hoofdstuk": "BT2",
+  "sectie": "Het principe",
+  "term": "Competentie",
+  "definitie": "Het vermogen van een cel om op een inductiesignaal te reageren: de juiste receptor hebben en het signaal kunnen doorgeven.",
+  "tand": false,
+  "concepten": [
+   "inductie-competentie"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H2:glazuurknoop",
+  "hoofdstuk": "BT2",
+  "sectie": "Tandontwikkeling: een voorbeeld van opeenvolgende, wederzijdse inductie",
+  "term": "Glazuurknoop",
+  "definitie": "Condensatie van epitheelcellen in het hoedstadium die het signaalcentrum (organiserend centrum) van de tand vormt.",
+  "tand": true,
+  "concepten": [
+   "tandontwikkeling"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H2:ameloblasten",
+  "hoofdstuk": "BT2",
+  "sectie": "Tandontwikkeling: een voorbeeld van opeenvolgende, wederzijdse inductie",
+  "term": "Ameloblasten",
+  "definitie": "Cellen die het glazuur maken; ze ontstaan uit het tandepitheel (mondectoderm).",
+  "tand": true,
+  "concepten": [
+   "tandontwikkeling"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H2:odontoblasten",
+  "hoofdstuk": "BT2",
+  "sectie": "Tandontwikkeling: een voorbeeld van opeenvolgende, wederzijdse inductie",
+  "term": "Odontoblasten",
+  "definitie": "Cellen die dentine maken; ze ontstaan uit het neurale-lijstmesenchym.",
+  "tand": true,
+  "concepten": [
+   "tandontwikkeling"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H3:stamcel",
+  "hoofdstuk": "BT3",
+  "sectie": "3.1 Wat is een stamcel?",
+  "term": "Stamcel",
+  "definitie": "Een niet-gespecialiseerde cel zonder eigen functie in het orgaan die zichzelf kan vernieuwen en kan differentiëren tot een gespecialiseerd celtype.",
+  "tand": false,
+  "concepten": [
+   "stamcel"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H3:zelfvernieuwing",
+  "hoofdstuk": "BT3",
+  "sectie": "3.1 Wat is een stamcel?",
+  "term": "Zelfvernieuwing",
+  "definitie": "Het vermogen van een stamcel om bij deling nieuwe stamcellen te maken, zodat de voorraad niet uitgeput raakt.",
+  "tand": false,
+  "concepten": [
+   "zelfvernieuwing"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H3:symmetrische-deling",
+  "hoofdstuk": "BT3",
+  "sectie": "Symmetrische en asymmetrische deling",
+  "term": "Symmetrische deling",
+  "definitie": "Deling waarbij een cel twee identieke dochtercellen maakt, bv. twee stamcellen.",
+  "tand": false,
+  "concepten": [
+   "asymmetrische-deling"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H3:asymmetrische-deling",
+  "hoofdstuk": "BT3",
+  "sectie": "Symmetrische en asymmetrische deling",
+  "term": "Asymmetrische deling",
+  "definitie": "Deling waarbij een stamcel één nieuwe stamcel en één dochtercel maakt die gaat differentiëren.",
+  "tand": false,
+  "concepten": [
+   "asymmetrische-deling"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H3:progenitor",
+  "hoofdstuk": "BT3",
+  "sectie": "Symmetrische en asymmetrische deling",
+  "term": "Progenitor",
+  "definitie": "Unipotente dochtercel (ook precursor of voorlopercel) die nog kan delen maar nog maar één celtype kan maken.",
+  "tand": false,
+  "concepten": [
+   "stamcelpotentie"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H3:totipotent",
+  "hoofdstuk": "BT3",
+  "sectie": "Potentie: wat kan een stamcel nog maken?",
+  "term": "Totipotent",
+  "definitie": "Kan alles maken: het volledige embryo én de extra-embryonale weefsels; bv. de zygote en blastomeren tot het 8-cellig stadium.",
+  "tand": false,
+  "concepten": [
+   "stamcelpotentie"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H3:pluripotent",
+  "hoofdstuk": "BT3",
+  "sectie": "Potentie: wat kan een stamcel nog maken?",
+  "term": "Pluripotent",
+  "definitie": "Kan cellen van alle drie de kiembladen maken, maar geen extra-embryonale weefsels; bv. ICM-cellen, ESC en iPS-cellen.",
+  "tand": false,
+  "concepten": [
+   "stamcelpotentie"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H3:multipotent",
+  "hoofdstuk": "BT3",
+  "sectie": "Potentie: wat kan een stamcel nog maken?",
+  "term": "Multipotent",
+  "definitie": "Kan verschillende celtypes maken, beperkt tot één kiemblad of orgaan; bv. adulte stamcellen zoals de hematopoëtische stamcel.",
+  "tand": false,
+  "concepten": [
+   "stamcelpotentie"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H3:unipotent",
+  "hoofdstuk": "BT3",
+  "sectie": "Potentie: wat kan een stamcel nog maken?",
+  "term": "Unipotent",
+  "definitie": "Kan maar één celtype maken, maar nog wel delen; bv. progenitorcellen.",
+  "tand": false,
+  "concepten": [
+   "stamcelpotentie"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H3:teratomen",
+  "hoofdstuk": "BT3",
+  "sectie": "Een beetje geschiedenis",
+  "term": "Teratomen",
+  "definitie": "Gezwellen in de testis die weefsel van alle drie de kiembladen bevatten, ontstaan uit pluripotente stamcellen afgeleid van kiemcellen.",
+  "tand": false,
+  "concepten": [
+   "geschiedenis-stamcellen"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H3:adulte-stamcellen",
+  "hoofdstuk": "BT3",
+  "sectie": "3.2 Adulte stamcellen",
+  "term": "Adulte stamcellen",
+  "definitie": "Multipotente, ongespecialiseerde cellen in bijna elk orgaan die de cellen van dat orgaan kunnen maken.",
+  "tand": false,
+  "concepten": [
+   "adulte-stamcellen"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H3:stamcelniche",
+  "hoofdstuk": "BT3",
+  "sectie": "De stamcelniche",
+  "term": "Stamcelniche",
+  "definitie": "De specifieke plek waar adulte stamcellen geconcentreerd liggen en waar alle signalen samenkomen die hun deling en differentiatie controleren.",
+  "tand": false,
+  "concepten": [
+   "stamcelniche"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H3:hematopoetische-stamcel",
+  "hoofdstuk": "BT3",
+  "sectie": "De stamcelniche",
+  "term": "Hematopoëtische stamcel",
+  "definitie": "Multipotente stamcel in het beenmerg die via lymfoïde en myeloïde voorlopers alle bloedcellen maakt (HSC).",
+  "tand": false,
+  "concepten": [
+   "adulte-stamcellen"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H3:quiescente-stamcellen",
+  "hoofdstuk": "BT3",
+  "sectie": "De stamcelniche",
+  "term": "Quiescente stamcellen",
+  "definitie": "Stille reservestamcellen in een niche die pas bij een bepaalde prikkel beginnen te delen.",
+  "tand": false,
+  "concepten": [
+   "stamcelniche"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H3:dentale-pulpastamcellen",
+  "hoofdstuk": "BT3",
+  "sectie": "De stamcelniche",
+  "term": "Dentale pulpastamcellen",
+  "definitie": "Stamcellen in de pulpa van de tand (DPSC) die pulpa en dentine kunnen maken, maar geen glazuur.",
+  "tand": true,
+  "concepten": [
+   "pulpastamcellen"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H3:mesenchymale-stamcellen",
+  "hoofdstuk": "BT3",
+  "sectie": "Mesenchymale stamcellen en toepassingen",
+  "term": "Mesenchymale stamcellen",
+  "definitie": "Adulte stamcellen (MSC) uit o.a. vetweefsel, beenmerg, de pulpa van de wijsheidskies en navelstrengbloed die naar mesodermale weefsels differentiëren.",
+  "tand": true,
+  "concepten": [
+   "adulte-stamcellen"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H3:beenmergtransplantatie",
+  "hoofdstuk": "BT3",
+  "sectie": "Mesenchymale stamcellen en toepassingen",
+  "term": "Beenmergtransplantatie",
+  "definitie": "De bekendste klinische toepassing van adulte stamcellen: transplantatie van hematopoëtische stamcellen die alle bloedcellen opnieuw aanmaken.",
+  "tand": false,
+  "concepten": [
+   "adulte-stamcellen"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H3:embryonale-stamcellen",
+  "hoofdstuk": "BT3",
+  "sectie": "3.3 Embryonale stamcellen",
+  "term": "Embryonale stamcellen",
+  "definitie": "Pluripotente stamcellen (ESC) geïsoleerd uit de binnenste celmassa van een blastocyst.",
+  "tand": false,
+  "concepten": [
+   "embryonale-stamcellen"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H3:feedercellen",
+  "hoofdstuk": "BT3",
+  "sectie": "3.3 Embryonale stamcellen",
+  "term": "Feedercellen",
+  "definitie": "Cellen waarop embryonale stamcellen gekweekt worden (met de juiste groeifactoren) om ze pluripotent te houden.",
+  "tand": false,
+  "concepten": [
+   "embryonale-stamcellen"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H3:epigenetische-wijzigingen",
+  "hoofdstuk": "BT3",
+  "sectie": "Differentiatie wordt epigenetisch vastgelegd",
+  "term": "Epigenetische wijzigingen",
+  "definitie": "Wijzigingen zoals DNA-opvouwing, methylering en histonmodificaties die de verworven kenmerken vastleggen en aan dochtercellen doorgeven zonder de basenvolgorde te veranderen.",
+  "tand": false,
+  "concepten": [
+   "epigenetica"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H3:kerntransplantatie",
+  "hoofdstuk": "BT3",
+  "sectie": "Gurdon: klonen van kikkers (1962)",
+  "term": "Kerntransplantatie",
+  "definitie": "Het plaatsen van de kern van een (gedifferentieerde) cel in een eicel waaruit de kern verwijderd is.",
+  "tand": false,
+  "concepten": [
+   "klonen",
+   "reprogrammering"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H3:reprogrammering",
+  "hoofdstuk": "BT3",
+  "sectie": "Gurdon: klonen van kikkers (1962)",
+  "term": "Reprogrammering",
+  "definitie": "Het terugbrengen van een gedifferentieerde cel of haar genoom naar een embryonaal, ongedifferentieerd programma.",
+  "tand": false,
+  "concepten": [
+   "reprogrammering"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H3:klonen",
+  "hoofdstuk": "BT3",
+  "sectie": "Gurdon: klonen van kikkers (1962)",
+  "term": "Klonen",
+  "definitie": "Het maken van genetisch identieke individuen.",
+  "tand": false,
+  "concepten": [
+   "klonen"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H3:ips-cellen",
+  "hoofdstuk": "BT3",
+  "sectie": "Yamanaka: geïnduceerde pluripotente stamcellen (2006)",
+  "term": "iPS-cellen",
+  "definitie": "Geïnduceerde pluripotente stamcellen: somatische cellen die met vier transcriptiefactoren (Oct4, Sox2, Klf4, c-Myc) gereprogrammeerd zijn tot pluripotente cellen.",
+  "tand": false,
+  "concepten": [
+   "ips-cellen"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H3:epigenetisch-geheugen",
+  "hoofdstuk": "BT3",
+  "sectie": "Yamanaka: geïnduceerde pluripotente stamcellen (2006)",
+  "term": "Epigenetisch geheugen",
+  "definitie": "Het niet volledig gewiste epigenetische patroon van de oorspronkelijke cel, waardoor een iPS-cel makkelijker terug naar dat celtype differentieert.",
+  "tand": false,
+  "concepten": [
+   "ips-cellen",
+   "epigenetica"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H3:genome-editing",
+  "hoofdstuk": "BT3",
+  "sectie": "3.5 Genome editing met CRISPR/Cas9",
+  "term": "Genome editing",
+  "definitie": "Het gericht wijzigen van het genoom, bv. om een genetisch defect te herstellen in de eigen stamcellen van een patiënt.",
+  "tand": false,
+  "concepten": [
+   "crispr"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H3:crispr-cas9",
+  "hoofdstuk": "BT3",
+  "sectie": "3.5 Genome editing met CRISPR/Cas9",
+  "term": "CRISPR/Cas9",
+  "definitie": "Systeem afgeleid van het bacteriële afweersysteem tegen fagen, waarbij een gids-RNA het Cas9-nuclease naar een gekozen plaats in het genoom brengt.",
+  "tand": false,
+  "concepten": [
+   "crispr"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H3:dubbelstrengbreuk",
+  "hoofdstuk": "BT3",
+  "sectie": "3.5 Genome editing met CRISPR/Cas9",
+  "term": "Dubbelstrengbreuk",
+  "definitie": "Een knip in beide DNA-strengen (DSB), zoals gemaakt door het Cas9-nuclease.",
+  "tand": false,
+  "concepten": [
+   "crispr",
+   "dna-herstel"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H3:nhej",
+  "hoofdstuk": "BT3",
+  "sectie": "3.5 Genome editing met CRISPR/Cas9",
+  "term": "NHEJ",
+  "definitie": "Non-homologous end joining: herstel waarbij de uiteinden van een breuk weer aan elkaar geplakt worden; onnauwkeurig, met kleine indels.",
+  "tand": false,
+  "concepten": [
+   "dna-herstel"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H3:hdr",
+  "hoofdstuk": "BT3",
+  "sectie": "3.5 Genome editing met CRISPR/Cas9",
+  "term": "HDR",
+  "definitie": "Homology-directed repair: precies herstel van een breuk met behulp van een aanwezig of toegevoegd matrijs-DNA.",
+  "tand": false,
+  "concepten": [
+   "dna-herstel"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H3:organoiden",
+  "hoofdstuk": "BT3",
+  "sectie": "Organoïden",
+  "term": "Organoïden",
+  "definitie": "Zelforganiserende mini-orgaantjes met verschillende celtypes, afgeleid van ESC of iPS-cellen in een 3D-extracellulaire matrix.",
+  "tand": false,
+  "concepten": [
+   "organoiden"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H3:embryoide",
+  "hoofdstuk": "BT3",
+  "sectie": "Organoïden",
+  "term": "Embryoïde",
+  "definitie": "In vitro uit cellen van een muizenembryo gekweekte structuur met hersenen, een kloppend hart en een dooierzak.",
+  "tand": false,
+  "concepten": [
+   "organoiden"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H3:epitheelresten-van-malassez",
+  "hoofdstuk": "BT3",
+  "sectie": "Adulte stamcellen: alleen delen van de tand",
+  "term": "Epitheelresten van Malassez",
+  "definitie": "Epitheelresten rond de tandwortel (ERM); epitheliaal en daarom interessant voor glazuurregeneratie, maar men geraakt er niet ver mee.",
+  "tand": true,
+  "concepten": [
+   "tandregeneratie",
+   "glazuur"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H3:tandkiem",
+  "hoofdstuk": "BT3",
+  "sectie": "Een volledige tand: het twee-componentensysteem nabootsen",
+  "term": "Tandkiem",
+  "definitie": "Compacte structuur uit epitheel- en mesenchymcellen die na inplanting uitgroeit tot een volledige tand.",
+  "tand": true,
+  "concepten": [
+   "tandregeneratie"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H4:cefalisatie",
+  "hoofdstuk": "BT4",
+  "sectie": "Waar dit hoofdstuk over gaat",
+  "term": "Cefalisatie",
+  "definitie": "Het centraliseren van de complexe verwerking vooraan in de kop, bij bilateraal symmetrische dieren.",
+  "tand": false,
+  "concepten": [
+   "organisatie-zenuwstelsel"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H4:centraal-zenuwstelsel",
+  "hoofdstuk": "BT4",
+  "sectie": "4.1 Organisatie van het zenuwstelsel",
+  "term": "Centraal zenuwstelsel",
+  "definitie": "De hersenen en het ruggenmerg (CZS).",
+  "tand": false,
+  "concepten": [
+   "organisatie-zenuwstelsel"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H4:perifeer-zenuwstelsel",
+  "hoofdstuk": "BT4",
+  "sectie": "4.1 Organisatie van het zenuwstelsel",
+  "term": "Perifeer zenuwstelsel",
+  "definitie": "Sensorische en motorische neuronen buiten het CZS, gebundeld in zenuwen en ganglia (PZS).",
+  "tand": false,
+  "concepten": [
+   "organisatie-zenuwstelsel"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H4:somatisch-zenuwstelsel",
+  "hoofdstuk": "BT4",
+  "sectie": "4.1 Organisatie van het zenuwstelsel",
+  "term": "Somatisch zenuwstelsel",
+  "definitie": "Het willekeurige deel van het motorische PZS dat de skeletspieren stuurt.",
+  "tand": false,
+  "concepten": [
+   "organisatie-zenuwstelsel"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H4:autonoom-zenuwstelsel",
+  "hoofdstuk": "BT4",
+  "sectie": "4.1 Organisatie van het zenuwstelsel",
+  "term": "Autonoom zenuwstelsel",
+  "definitie": "Het onwillekeurige (vegetatieve) deel dat gladde spieren, hartspier en klieren stuurt; bestaat uit sympathisch en parasympathisch zenuwstelsel.",
+  "tand": false,
+  "concepten": [
+   "autonoom-zenuwstelsel"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H4:interneuronen",
+  "hoofdstuk": "BT4",
+  "sectie": "4.1 Organisatie van het zenuwstelsel",
+  "term": "Interneuronen",
+  "definitie": "Schakelneuronen in het CZS tussen sensorische en motorische neuronen; volgens de cursus zonder (lang) axon: ze fine-tunen de activiteit van de projectieneuronen.",
+  "tand": false,
+  "concepten": [
+   "organisatie-zenuwstelsel"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H4:dendrieten",
+  "hoofdstuk": "BT4",
+  "sectie": "Neuronen",
+  "term": "Dendrieten",
+  "definitie": "Meerdere korte uitlopers van een neuron die prikkels ontvangen en naar het cellichaam brengen.",
+  "tand": false,
+  "concepten": [
+   "neuron"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H4:axon",
+  "hoofdstuk": "BT4",
+  "sectie": "Neuronen",
+  "term": "Axon",
+  "definitie": "De ene lange uitloper die de impuls wegleidt van het cellichaam naar een volgend neuron of een effector.",
+  "tand": false,
+  "concepten": [
+   "neuron"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H4:myelineschede",
+  "hoofdstuk": "BT4",
+  "sectie": "Neuronen",
+  "term": "Myelineschede",
+  "definitie": "Isolerende laag rond een axon, onderbroken door de knopen van Ranvier.",
+  "tand": false,
+  "concepten": [
+   "myeline"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H4:knopen-van-ranvier",
+  "hoofdstuk": "BT4",
+  "sectie": "Sneller geleiden",
+  "term": "Knopen van Ranvier",
+  "definitie": "Onderbrekingen in de myelineschede, waar de kanalen zitten en de actiepotentiaal gemaakt wordt.",
+  "tand": false,
+  "concepten": [
+   "myeline",
+   "impulsgeleiding"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H4:astrocyt",
+  "hoofdstuk": "BT4",
+  "sectie": "Gliale cellen",
+  "term": "Astrocyt",
+  "definitie": "De meest talrijke gliacel in het CZS; bouwt de bloed-hersenbarrière, ruimt neurotransmitters op en wordt bij schade reactief.",
+  "tand": false,
+  "concepten": [
+   "gliacellen"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H4:oligodendrocyt",
+  "hoofdstuk": "BT4",
+  "sectie": "Gliale cellen",
+  "term": "Oligodendrocyt",
+  "definitie": "Gliacel die in het CZS de myelineschede maakt; één cel myeliniseert meerdere axonen.",
+  "tand": false,
+  "concepten": [
+   "gliacellen",
+   "myeline"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H4:schwanncel",
+  "hoofdstuk": "BT4",
+  "sectie": "Gliale cellen",
+  "term": "Schwanncel",
+  "definitie": "Gliacel van neurale-lijstoorsprong die in het PZS de myelineschede maakt.",
+  "tand": false,
+  "concepten": [
+   "gliacellen",
+   "myeline"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H4:microglia",
+  "hoofdstuk": "BT4",
+  "sectie": "Gliale cellen",
+  "term": "Microglia",
+  "definitie": "Niet-neurale gliacellen uit immuunvoorlopers van de dooierzak; de macrofagen van de hersenen.",
+  "tand": false,
+  "concepten": [
+   "gliacellen"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H4:radiale-gliacellen",
+  "hoofdstuk": "BT4",
+  "sectie": "Gliale cellen",
+  "term": "Radiale gliacellen",
+  "definitie": "De voorlopers (stamcellen) van alle neuronen tijdens de ontwikkeling.",
+  "tand": false,
+  "concepten": [
+   "gliacellen"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H4:rustpotentiaal",
+  "hoofdstuk": "BT4",
+  "sectie": "4.3 De rustpotentiaal",
+  "term": "Rustpotentiaal",
+  "definitie": "Het potentiaalverschil over het membraan van een neuron in rust, met de binnenkant negatief: tussen −40 en −90 mV, gemiddeld −70 mV.",
+  "tand": false,
+  "concepten": [
+   "rustpotentiaal"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H4:na-k-pomp",
+  "hoofdstuk": "BT4",
+  "sectie": "4.3 De rustpotentiaal",
+  "term": "Na⁺/K⁺-pomp",
+  "definitie": "ATP-afhankelijke pomp (Na⁺/K⁺-ATPase) die 3 Na⁺ naar buiten en 2 K⁺ naar binnen pompt en zo de concentratiegradiënten onderhoudt.",
+  "tand": false,
+  "concepten": [
+   "na-k-pomp"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H4:ligand-afhankelijke-ionkanalen",
+  "hoofdstuk": "BT4",
+  "sectie": "Graduele potentialen",
+  "term": "Ligand-afhankelijke ionkanalen",
+  "definitie": "Kanalen (vooral op de dendrieten) die opengaan wanneer hun ligand, bv. een neurotransmitter, bindt.",
+  "tand": false,
+  "concepten": [
+   "ionkanalen"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H4:graduele-potentiaal",
+  "hoofdstuk": "BT4",
+  "sectie": "Graduele potentialen",
+  "term": "Graduele potentiaal",
+  "definitie": "Een kleine, plaatselijke verandering van de membraanpotentiaal met variabele grootte, door opening van ligand-afhankelijke kanalen.",
+  "tand": false,
+  "concepten": [
+   "graduele-potentiaal"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H4:depolarisatie",
+  "hoofdstuk": "BT4",
+  "sectie": "Graduele potentialen",
+  "term": "Depolarisatie",
+  "definitie": "Het minder negatief (positiever) worden van de membraanpotentiaal, bv. door instroom van Na⁺.",
+  "tand": false,
+  "concepten": [
+   "graduele-potentiaal"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H4:hyperpolarisatie",
+  "hoofdstuk": "BT4",
+  "sectie": "Graduele potentialen",
+  "term": "Hyperpolarisatie",
+  "definitie": "Het negatiever worden van de membraanpotentiaal, bv. door instroom van Cl⁻ of uitstroom van K⁺.",
+  "tand": false,
+  "concepten": [
+   "graduele-potentiaal"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H4:epsp",
+  "hoofdstuk": "BT4",
+  "sectie": "Graduele potentialen",
+  "term": "EPSP",
+  "definitie": "Excitatorische postsynaptische potentiaal: een depolariserende graduele potentiaal bij een synaps.",
+  "tand": false,
+  "concepten": [
+   "graduele-potentiaal"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H4:ipsp",
+  "hoofdstuk": "BT4",
+  "sectie": "Graduele potentialen",
+  "term": "IPSP",
+  "definitie": "Inhibitorische postsynaptische potentiaal: een hyperpolariserende graduele potentiaal bij een synaps.",
+  "tand": false,
+  "concepten": [
+   "graduele-potentiaal"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H4:drempelwaarde",
+  "hoofdstuk": "BT4",
+  "sectie": "Synaptische integratie (summatie)",
+  "term": "Drempelwaarde",
+  "definitie": "De potentiaal (bv. −55 mV) die de som van de graduele potentialen moet overschrijden om een actiepotentiaal te starten.",
+  "tand": false,
+  "concepten": [
+   "drempelwaarde",
+   "summatie"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H4:actiepotentiaal",
+  "hoofdstuk": "BT4",
+  "sectie": "Hoe ontstaat hij?",
+  "term": "Actiepotentiaal",
+  "definitie": "Een alles-of-niets-depolarisatie met vaste amplitude die ontstaat wanneer de drempel bereikt wordt, gemaakt door spanningsafhankelijke Na⁺- en K⁺-kanalen.",
+  "tand": false,
+  "concepten": [
+   "actiepotentiaal"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H4:spanningsafhankelijke-ionkanalen",
+  "hoofdstuk": "BT4",
+  "sectie": "Hoe ontstaat hij?",
+  "term": "Spanningsafhankelijke ionkanalen",
+  "definitie": "Kanalen die niet op een ligand, maar op de membraanpotentiaal zelf reageren; ze komen specifiek voor in zenuw- en spiercellen.",
+  "tand": false,
+  "concepten": [
+   "ionkanalen"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H4:undershoot",
+  "hoofdstuk": "BT4",
+  "sectie": "Hoe ontstaat hij?",
+  "term": "Undershoot",
+  "definitie": "Fase na de repolarisatie waarin de potentiaal onder de rustpotentiaal zakt, omdat de K⁺-kanalen traag sluiten.",
+  "tand": false,
+  "concepten": [
+   "actiepotentiaal"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H4:refractaire-periode",
+  "hoofdstuk": "BT4",
+  "sectie": "4.6 Impulsgeleiding",
+  "term": "Refractaire periode",
+  "definitie": "Periode waarin de Na⁺-kanalen geïnactiveerd en ongevoelig zijn, waardoor de impuls niet terugloopt naar het cellichaam.",
+  "tand": false,
+  "concepten": [
+   "impulsgeleiding"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H4:saltatorische-geleiding",
+  "hoofdstuk": "BT4",
+  "sectie": "Sneller geleiden",
+  "term": "Saltatorische geleiding",
+  "definitie": "Geleiding in gemyeliniseerde axonen waarbij de actiepotentiaal van knoop van Ranvier naar knoop springt.",
+  "tand": false,
+  "concepten": [
+   "impulsgeleiding",
+   "myeline"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H4:synaps",
+  "hoofdstuk": "BT4",
+  "sectie": "4.7 De synaps",
+  "term": "Synaps",
+  "definitie": "De verbinding waar het signaal overgaat van de presynaptische naar de postsynaptische cel; elektrisch of chemisch.",
+  "tand": false,
+  "concepten": [
+   "synaps"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H4:exocytose",
+  "hoofdstuk": "BT4",
+  "sectie": "Hoe werkt een chemische synaps?",
+  "term": "Exocytose",
+  "definitie": "Het fuseren van synaptische vesikels met het membraan, waardoor de neurotransmitter vrijkomt in de spleet; getriggerd door Ca²⁺-instroom.",
+  "tand": false,
+  "concepten": [
+   "synaps"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H4:acetylcholine",
+  "hoofdstuk": "BT4",
+  "sectie": "Neurotransmitters",
+  "term": "Acetylcholine",
+  "definitie": "Neurotransmitter van het motorneuron in de neuromusculaire junctie en van het parasympathisch zenuwstelsel (ACh).",
+  "tand": false,
+  "concepten": [
+   "acetylcholine"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H4:acetylcholinesterase",
+  "hoofdstuk": "BT4",
+  "sectie": "Neurotransmitters",
+  "term": "Acetylcholinesterase",
+  "definitie": "Enzym dat acetylcholine in de synaptische spleet afbreekt, zodat het signaal stopt en de spier ontspant (AChE).",
+  "tand": false,
+  "concepten": [
+   "acetylcholine"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H4:glutamaat",
+  "hoofdstuk": "BT4",
+  "sectie": "Neurotransmitters",
+  "term": "Glutamaat",
+  "definitie": "De belangrijkste excitatorische neurotransmitter van de hersenen.",
+  "tand": false,
+  "concepten": [
+   "neurotransmitters"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H4:gaba",
+  "hoofdstuk": "BT4",
+  "sectie": "Neurotransmitters",
+  "term": "GABA",
+  "definitie": "Inhibitorische neurotransmitter (γ-aminoboterzuur) die ligand-afhankelijke Cl⁻-kanalen opent en zo een IPSP geeft.",
+  "tand": false,
+  "concepten": [
+   "neurotransmitters"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H4:dopamine",
+  "hoofdstuk": "BT4",
+  "sectie": "Neurotransmitters",
+  "term": "Dopamine",
+  "definitie": "Biogeen amine gemaakt in hersenregio's die beweging controleren; speelt ook een rol in de beloningsroute. Bij Parkinson sterven de dopaminerge neuronen af.",
+  "tand": false,
+  "concepten": [
+   "neurotransmitters",
+   "verslaving"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H4:ssri",
+  "hoofdstuk": "BT4",
+  "sectie": "Neurotransmitters",
+  "term": "SSRI",
+  "definitie": "Selectieve serotonineheropnameremmer (bv. Prozac): blokkeert de heropname, zodat serotonine langer in de spleet blijft.",
+  "tand": false,
+  "concepten": [
+   "neurotransmitters"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H4:lidocaine",
+  "hoofdstuk": "BT4",
+  "sectie": "4.8 Verdoving: hoe stop je een zenuwimpuls?",
+  "term": "Lidocaïne",
+  "definitie": "Verdovingsmiddel van de tandarts dat het spanningsafhankelijke Na⁺-kanaal blokkeert, zodat geen actiepotentiaal ontstaat.",
+  "tand": true,
+  "concepten": [
+   "lidocaine"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H4:habituatie",
+  "hoofdstuk": "BT4",
+  "sectie": "4.9 Habituatie en verslaving",
+  "term": "Habituatie",
+  "definitie": "Verlies van het vermogen om op een stimulus te reageren door langdurige blootstelling, o.a. doordat de postsynaptische cel minder receptoren maakt.",
+  "tand": false,
+  "concepten": [
+   "habituatie"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H4:thalamus",
+  "hoofdstuk": "BT4",
+  "sectie": "De voorhersenen worden dominant",
+  "term": "Thalamus",
+  "definitie": "Integratie- en schakelcentrum dat sensorische informatie doorschakelt naar de juiste delen van de hersenschors.",
+  "tand": false,
+  "concepten": [
+   "hersenen"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H4:hypothalamus",
+  "hoofdstuk": "BT4",
+  "sectie": "De voorhersenen worden dominant",
+  "term": "Hypothalamus",
+  "definitie": "Hersendeel voor emoties en instincten dat honger, dorst en temperatuur regelt en de hypofyse controleert.",
+  "tand": false,
+  "concepten": [
+   "hersenen"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H4:corpus-callosum",
+  "hoofdstuk": "BT4",
+  "sectie": "De hersenschors",
+  "term": "Corpus callosum",
+  "definitie": "De hersenbalk die de twee hemisferen van de cortex verbindt.",
+  "tand": false,
+  "concepten": [
+   "hersenen"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H4:reflex",
+  "hoofdstuk": "BT4",
+  "sectie": "Reflexen",
+  "term": "Reflex",
+  "definitie": "Een snelle reactie op een stimulus zonder tussenkomst van de hersenen: het sensorische neuron geeft de informatie in het ruggenmerg door aan een motorneuron.",
+  "tand": false,
+  "concepten": [
+   "reflex"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H4:preganglionair-neuron",
+  "hoofdstuk": "BT4",
+  "sectie": "Autonoom (vegetatief) zenuwstelsel",
+  "term": "Preganglionair neuron",
+  "definitie": "Eerste neuron van de autonome motorbaan, met cellichaam in het CZS en een synaps in een autonoom ganglion.",
+  "tand": false,
+  "concepten": [
+   "autonoom-zenuwstelsel"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H4:postganglionair-neuron",
+  "hoofdstuk": "BT4",
+  "sectie": "Autonoom (vegetatief) zenuwstelsel",
+  "term": "Postganglionair neuron",
+  "definitie": "Tweede neuron van de autonome motorbaan, met cellichaam in het ganglion en axon naar de viscerale effector.",
+  "tand": false,
+  "concepten": [
+   "autonoom-zenuwstelsel"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H4:craniale-zenuwen",
+  "hoofdstuk": "BT4",
+  "sectie": "Craniale zenuwen",
+  "term": "Craniale zenuwen",
+  "definitie": "Twaalf gepaarde hersenzenuwen (I tot XII) aan de onderkant van de hersenen, belangrijk voor zintuigen en hoofd- en nekspieren; de zenuwen die een tandarts verdooft.",
+  "tand": true,
+  "concepten": [
+   "craniale-zenuwen"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H4:nervus-vagus",
+  "hoofdstuk": "BT4",
+  "sectie": "Craniale zenuwen",
+  "term": "Nervus vagus",
+  "definitie": "Craniale zenuw X die ook inwendige organen bezenuwt (hartritme, ademhaling, vertering, hormoonsecretie); parasympathisch.",
+  "tand": false,
+  "concepten": [
+   "craniale-zenuwen",
+   "parasympathicus"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H5:receptorpotentiaal",
+  "hoofdstuk": "BT5",
+  "sectie": "5.2 Van stimulus naar actiepotentiaal",
+  "term": "Receptorpotentiaal",
+  "definitie": "Graduele depolarisatie van een sensorische receptor als reactie op een stimulus, vergelijkbaar met een EPSP; hoe sterker de stimulus, hoe groter de depolarisatie.",
+  "tand": false,
+  "concepten": [
+   "receptorpotentiaal"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H5:exteroreceptor",
+  "hoofdstuk": "BT5",
+  "sectie": "5.1 Soorten sensorische receptoren",
+  "term": "Exteroreceptor",
+  "definitie": "Sensorische receptor die externe stimuli registreert: zien, horen, proeven, beweging.",
+  "tand": false,
+  "concepten": [
+   "sensorische-receptor"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H5:interoreceptor",
+  "hoofdstuk": "BT5",
+  "sectie": "5.1 Soorten sensorische receptoren",
+  "term": "Interoreceptor",
+  "definitie": "Sensorische receptor die interne stimuli registreert, zoals bloeddruk, pijn en de pH van het bloed.",
+  "tand": false,
+  "concepten": [
+   "sensorische-receptor"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H5:mechanoreceptor",
+  "hoofdstuk": "BT5",
+  "sectie": "5.1 Soorten sensorische receptoren",
+  "term": "Mechanoreceptor",
+  "definitie": "Receptor die reageert op mechanische krachten (druk, rek, trilling); bv. tast, gehoor, evenwicht, baroreceptoren en proprioceptoren.",
+  "tand": true,
+  "concepten": [
+   "mechanoreceptor"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H5:chemoreceptor",
+  "hoofdstuk": "BT5",
+  "sectie": "5.1 Soorten sensorische receptoren",
+  "term": "Chemoreceptor",
+  "definitie": "Receptor die reageert op chemische stoffen of veranderingen: smaak, reuk, pH en CO₂ van bloed en hersenvocht.",
+  "tand": false,
+  "concepten": [
+   "chemoreceptor"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H5:energiedetecterende-receptor",
+  "hoofdstuk": "BT5",
+  "sectie": "5.1 Soorten sensorische receptoren",
+  "term": "Energiedetecterende receptor",
+  "definitie": "Receptor (ook elektromagnetische receptor genoemd) die elektromagnetische energie of warmte detecteert, zoals fotoreceptoren en thermoreceptoren.",
+  "tand": false,
+  "concepten": [
+   "sensorische-receptor"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H5:naakt-zenuwuiteinde",
+  "hoofdstuk": "BT5",
+  "sectie": "5.1 Soorten sensorische receptoren",
+  "term": "Naakt zenuwuiteinde",
+  "definitie": "Eenvoudigste sensorische receptor (vrij zenuwuiteinde): de stimulus valt rechtstreeks op het sensorische neuron, zonder gespecialiseerde zintuigcel.",
+  "tand": false,
+  "concepten": [
+   "sensorische-receptor"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H5:summatie",
+  "hoofdstuk": "BT5",
+  "sectie": "5.2 Van stimulus naar actiepotentiaal",
+  "term": "Summatie",
+  "definitie": "Het optellen van graduele receptorpotentialen, zodat samen de drempel bereikt kan worden.",
+  "tand": false,
+  "concepten": [
+   "receptorpotentiaal"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H5:triggerzone",
+  "hoofdstuk": "BT5",
+  "sectie": "5.2 Van stimulus naar actiepotentiaal",
+  "term": "Triggerzone",
+  "definitie": "Het begin van het axon van het sensorische neuron; wordt daar de drempel bereikt, dan ontstaan actiepotentialen.",
+  "tand": false,
+  "concepten": [
+   "drempel"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H5:cutane-receptoren",
+  "hoofdstuk": "BT5",
+  "sectie": "5.3 Mechanoreceptoren en thermoreceptoren in huid en slijmvliezen",
+  "term": "Cutane receptoren",
+  "definitie": "Receptoren in huid en slijmvliezen die reageren op warmte, pijn, tast en druk.",
+  "tand": false,
+  "concepten": [
+   "mechanoreceptor"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H5:nociceptor",
+  "hoofdstuk": "BT5",
+  "sectie": "Pijn en temperatuur: TRP-kanalen",
+  "term": "Nociceptor",
+  "definitie": "Receptor die prikkels doorgeeft die we als pijn ervaren; meestal een vrij dendritisch zenuwuiteinde dat reageert op extreme temperaturen, chemische stoffen en intense mechanische prikkels.",
+  "tand": false,
+  "concepten": [
+   "nociceptie"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H5:trp-kanaal",
+  "hoofdstuk": "BT5",
+  "sectie": "Pijn en temperatuur: TRP-kanalen",
+  "term": "TRP-kanaal",
+  "definitie": "Transient receptor potential-kanaal: ionkanaal dat bij een bepaalde temperatuur opengaat en Na⁺ binnenlaat, zodat het neuron depolariseert.",
+  "tand": false,
+  "concepten": [
+   "trp-kanalen"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H5:trpv1",
+  "hoofdstuk": "BT5",
+  "sectie": "Pijn en temperatuur: TRP-kanalen",
+  "term": "TRPV1",
+  "definitie": "Het hitte-TRP-kanaal; wordt ook geactiveerd door capsaïcine (chilipeper) en kamfer.",
+  "tand": true,
+  "concepten": [
+   "trp-kanalen",
+   "capsaicine"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H5:trpm8",
+  "hoofdstuk": "BT5",
+  "sectie": "Pijn en temperatuur: TRP-kanalen",
+  "term": "TRPM8",
+  "definitie": "Het koude-TRP-kanaal; wordt ook geactiveerd door menthol (munt), waardoor munt koud aanvoelt.",
+  "tand": true,
+  "concepten": [
+   "trp-kanalen",
+   "menthol"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H5:capsaicine",
+  "hoofdstuk": "BT5",
+  "sectie": "Pijn en temperatuur: TRP-kanalen",
+  "term": "Capsaïcine",
+  "definitie": "Stof uit chilipeper die het hitte-TRP (TRPV1) activeert, waardoor de mond heet aanvoelt zonder echte temperatuurstijging.",
+  "tand": true,
+  "concepten": [
+   "capsaicine"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H5:piezo1-en-piezo2",
+  "hoofdstuk": "BT5",
+  "sectie": "Nobelprijs 2021: de receptoren voor temperatuur en tast",
+  "term": "PIEZO1 en PIEZO2",
+  "definitie": "Ionkanalen (tastreceptor) die opengaan wanneer een mechanische kracht de vorm van de celmembraan verandert en het neuron rechtstreeks depolariseren.",
+  "tand": false,
+  "concepten": [
+   "piezo-kanalen"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H5:proprioceptor",
+  "hoofdstuk": "BT5",
+  "sectie": "Andere mechanoreceptoren",
+  "term": "Proprioceptor",
+  "definitie": "Mechanoreceptor in spieren en pezen die informatie geeft over de toestand van de spieren en over beweging; geeft het gevoel waar je lichaam zich in de ruimte bevindt.",
+  "tand": false,
+  "concepten": [
+   "mechanoreceptor"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H5:baroreceptor",
+  "hoofdstuk": "BT5",
+  "sectie": "Andere mechanoreceptoren",
+  "term": "Baroreceptor",
+  "definitie": "Mechanoreceptor in de sinus caroticus en de aortaboog die reageert op de uitrekking van de vaatwand: de inwendige bloeddrukmeter.",
+  "tand": false,
+  "concepten": [
+   "baroreceptor"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H5:basissmaken",
+  "hoofdstuk": "BT5",
+  "sectie": "Smaak",
+  "term": "Basissmaken",
+  "definitie": "De vijf smaken die we onderscheiden: zoet, zuur, zout, bitter en umami.",
+  "tand": true,
+  "concepten": [
+   "basissmaken"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H5:umami",
+  "hoofdstuk": "BT5",
+  "sectie": "Smaak",
+  "term": "Umami",
+  "definitie": "Basissmaak die reageert op glutamaat en andere aminozuren.",
+  "tand": true,
+  "concepten": [
+   "basissmaken"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H5:smaakknop",
+  "hoofdstuk": "BT5",
+  "sectie": "Smaak",
+  "term": "Smaakknop",
+  "definitie": "Structuur in de smaakpapillen waarin gespecialiseerde smaakcellen liggen, bezenuwd door sensorische neuronen.",
+  "tand": true,
+  "concepten": [
+   "smaakcel"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H5:smaakcel",
+  "hoofdstuk": "BT5",
+  "sectie": "Smaak",
+  "term": "Smaakcel",
+  "definitie": "Gespecialiseerde epitheelcel met microvilli die één basissmaak detecteert en na Ca²⁺-instroom neurotransmitter vrijzet op een sensorisch neuron; geen zenuwcel.",
+  "tand": true,
+  "concepten": [
+   "smaakcel"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H5:geurreceptorcel",
+  "hoofdstuk": "BT5",
+  "sectie": "Geur",
+  "term": "Geurreceptorcel",
+  "definitie": "Neuron in het epitheel van de neusholte dat geurmolecules (opgelost in het neusslijm) bindt en rechtstreeks naar de olfactorische lob projecteert.",
+  "tand": false,
+  "concepten": [
+   "geur"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H5:fotoreceptor",
+  "hoofdstuk": "BT5",
+  "sectie": "Van oogvlek tot cameraoog",
+  "term": "Fotoreceptor",
+  "definitie": "Cel die lichtenergie omzet in een zenuwimpuls; bij gewervelden de staafjes en kegeltjes.",
+  "tand": false,
+  "concepten": [
+   "staafjes-kegeltjes"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H5:oogvlek",
+  "hoofdstuk": "BT5",
+  "sectie": "Van oogvlek tot cameraoog",
+  "term": "Oogvlek",
+  "definitie": "Eenvoudig lichtzintuig van invertebraten (eyespot): gegroepeerde fotoreceptoren die de richting van het licht bepalen maar geen beeld vormen.",
+  "tand": false,
+  "concepten": [
+   "convergente-evolutie"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H5:convergente-evolutie",
+  "hoofdstuk": "BT5",
+  "sectie": "Van oogvlek tot cameraoog",
+  "term": "Convergente evolutie",
+  "definitie": "Het onafhankelijk ontstaan van gelijkaardige structuren, zoals de beeldvormende ogen in vier verschillende fyla.",
+  "tand": false,
+  "concepten": [
+   "convergente-evolutie"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H5:cornea",
+  "hoofdstuk": "BT5",
+  "sectie": "Bouw van het oog",
+  "term": "Cornea",
+  "definitie": "Het doorzichtige voorste deel van het oog (hoornvlies) waar het licht binnenvalt en een eerste keer gebroken wordt.",
+  "tand": false,
+  "concepten": [
+   "oogbouw"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H5:iris",
+  "hoofdstuk": "BT5",
+  "sectie": "Bouw van het oog",
+  "term": "Iris",
+  "definitie": "Het gekleurde deel van het oog met spieren dat de lichtinval regelt door de pupil groter of kleiner te maken.",
+  "tand": false,
+  "concepten": [
+   "oogbouw"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H5:ciliaire-spier",
+  "hoofdstuk": "BT5",
+  "sectie": "Bouw van het oog",
+  "term": "Ciliaire spier",
+  "definitie": "Ringspier rond de lens die de vorm van de lens regelt (accommodatie).",
+  "tand": false,
+  "concepten": [
+   "accommodatie"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H5:retina",
+  "hoofdstuk": "BT5",
+  "sectie": "Bouw van het oog",
+  "term": "Retina",
+  "definitie": "Het netvlies: binnenste laag achteraan in het oog met de fotoreceptoren, waarop een omgekeerd beeld ontstaat.",
+  "tand": false,
+  "concepten": [
+   "retina-opbouw"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H5:fovea",
+  "hoofdstuk": "BT5",
+  "sectie": "Bouw van het oog",
+  "term": "Fovea",
+  "definitie": "Klein centraal deel van de retina (gele vlek) met uitsluitend kegeltjes: het scherpste, meest gedetailleerde zicht.",
+  "tand": false,
+  "concepten": [
+   "fovea"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H5:blinde-vlek",
+  "hoofdstuk": "BT5",
+  "sectie": "Bouw van het oog",
+  "term": "Blinde vlek",
+  "definitie": "Plaats waar de oogzenuw het oog verlaat; er liggen geen fotoreceptoren, dus ze is ongevoelig voor licht.",
+  "tand": false,
+  "concepten": [
+   "blinde-vlek"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H5:accommodatie",
+  "hoofdstuk": "BT5",
+  "sectie": "Bouw van het oog",
+  "term": "Accommodatie",
+  "definitie": "Het scherpstellen door de kromming en dikte van de lens te veranderen: lens boller voor dichtbij, platter voor de verte.",
+  "tand": false,
+  "concepten": [
+   "accommodatie"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H5:staafjes",
+  "hoofdstuk": "BT5",
+  "sectie": "De retina: staafjes en kegeltjes",
+  "term": "Staafjes",
+  "definitie": "Fotoreceptoren voor zwart-witzicht en lichtintensiteit die best werken bij zwakke verlichting; ze bevatten rhodopsine.",
+  "tand": false,
+  "concepten": [
+   "staafjes-kegeltjes"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H5:kegeltjes",
+  "hoofdstuk": "BT5",
+  "sectie": "De retina: staafjes en kegeltjes",
+  "term": "Kegeltjes",
+  "definitie": "Fotoreceptoren voor kleurenzicht en scherp zicht die goede verlichting nodig hebben; bij de mens drie types (blauw, groen, rood).",
+  "tand": false,
+  "concepten": [
+   "staafjes-kegeltjes"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H5:rhodopsine",
+  "hoofdstuk": "BT5",
+  "sectie": "De retina: staafjes en kegeltjes",
+  "term": "Rhodopsine",
+  "definitie": "Fotopigment van de staafjes, opgebouwd uit het eiwit opsine met retinal; absorptiemaximum ±500 nm.",
+  "tand": false,
+  "concepten": [
+   "fotopigment"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H5:fotopsines",
+  "hoofdstuk": "BT5",
+  "sectie": "De retina: staafjes en kegeltjes",
+  "term": "Fotopsines",
+  "definitie": "Fotopigmenten van de kegeltjes; bij de mens drie types met maxima bij 420 nm (blauw), 530 nm (groen) en 560 nm (rood).",
+  "tand": false,
+  "concepten": [
+   "fotopigment"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H5:retinal",
+  "hoofdstuk": "BT5",
+  "sectie": "De retina: staafjes en kegeltjes",
+  "term": "Retinal",
+  "definitie": "Carotenoïde verwant aan vitamine A, gebonden aan opsine; bij lichtinval isomeriseert het en splitst het af, wat het signaal start.",
+  "tand": false,
+  "concepten": [
+   "fotopigment"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H5:ganglioncellen",
+  "hoofdstuk": "BT5",
+  "sectie": "De opbouw van de retina: het licht komt van de \"verkeerde\" kant",
+  "term": "Ganglioncellen",
+  "definitie": "De eigenlijke sensorische neuronen van de retina; ze liggen aan de lichtkant en hun axonen vormen de optische zenuw.",
+  "tand": false,
+  "concepten": [
+   "retina-opbouw"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H5:bipolaire-cellen",
+  "hoofdstuk": "BT5",
+  "sectie": "De opbouw van de retina: het licht komt van de \"verkeerde\" kant",
+  "term": "Bipolaire cellen",
+  "definitie": "Tussenneuronen in de retina die het signaal van de fotoreceptoren doorgeven aan de ganglioncellen.",
+  "tand": false,
+  "concepten": [
+   "retina-opbouw"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H5:pigmentepitheel",
+  "hoofdstuk": "BT5",
+  "sectie": "De opbouw van de retina: het licht komt van de \"verkeerde\" kant",
+  "term": "Pigmentepitheel",
+  "definitie": "Buitenste laag van de retina, achter de fotoreceptoren, die overtollig licht opvangt.",
+  "tand": false,
+  "concepten": [
+   "retina-opbouw"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H5:chiasma-opticum",
+  "hoofdstuk": "BT5",
+  "sectie": "Visuele verwerking (ter info)",
+  "term": "Chiasma opticum",
+  "definitie": "Plaats waar een deel van de vezels van de optische zenuwen naar de andere kant kruist, zodat elke hemisfeer input van beide ogen krijgt.",
+  "tand": false,
+  "concepten": [
+   "visuele-verwerking"
+  ],
+  "teControleren": true,
+  "reden": "Komt uit de sectie 'Visuele verwerking (ter info)': vermoedelijk geen examenstof."
+ },
+ {
+  "id": "bt:bg:H5:monoculair-zicht",
+  "hoofdstuk": "BT5",
+  "sectie": "Monoculair en binoculair zicht",
+  "term": "Monoculair zicht",
+  "definitie": "Zicht waarbij de gezichtsvelden van beide ogen niet of weinig overlappen (lateraal ingeplante ogen), typisch bij prooidieren.",
+  "tand": false,
+  "concepten": [
+   "monoculair-binoculair"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H5:binoculair-zicht",
+  "hoofdstuk": "BT5",
+  "sectie": "Monoculair en binoculair zicht",
+  "term": "Binoculair zicht",
+  "definitie": "Zicht waarbij de gezichtsvelden overlappen en de beelden versmelten tot één stereoscopisch beeld met diepteperceptie.",
+  "tand": false,
+  "concepten": [
+   "monoculair-binoculair"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H6:hormoon",
+  "hoofdstuk": "BT6",
+  "sectie": "6.1 Chemische boodschappers",
+  "term": "Hormoon",
+  "definitie": "Chemische boodschapper die door een endocriene klier in het bloed wordt afgegeven en zo het hele lichaam bereikt; alleen cellen met de juiste receptor reageren.",
+  "tand": false,
+  "concepten": [
+   "boodschappers"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H6:paracriene-communicatie",
+  "hoofdstuk": "BT6",
+  "sectie": "6.1 Chemische boodschappers",
+  "term": "Paracriene communicatie",
+  "definitie": "Signalering waarbij een boodschapper (bv. cytokines, prostaglandines, groeifactoren) via het interstitieel vocht naar buurcellen in hetzelfde orgaan diffundeert, niet via het bloed.",
+  "tand": false,
+  "concepten": [
+   "boodschappers"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H6:autocriene-communicatie",
+  "hoofdstuk": "BT6",
+  "sectie": "6.1 Chemische boodschappers",
+  "term": "Autocriene communicatie",
+  "definitie": "Signalering waarbij een cel reageert op haar eigen boodschapper.",
+  "tand": false,
+  "concepten": [
+   "boodschappers"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H6:feromonen",
+  "hoofdstuk": "BT6",
+  "sectie": "6.1 Chemische boodschappers",
+  "term": "Feromonen",
+  "definitie": "Vluchtige stoffen die in het milieu worden vrijgesteld voor communicatie tussen individuen van (meestal) dezelfde soort.",
+  "tand": false,
+  "concepten": [
+   "boodschappers"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H6:neurohormoon",
+  "hoofdstuk": "BT6",
+  "sectie": "6.1 Chemische boodschappers",
+  "term": "Neurohormoon",
+  "definitie": "Hormoon dat door neuronen in het bloed wordt afgegeven, bv. ADH en oxytocine.",
+  "tand": false,
+  "concepten": [
+   "neurohormoon"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H6:endocriene-klier",
+  "hoofdstuk": "BT6",
+  "sectie": "6.1 Chemische boodschappers",
+  "term": "Endocriene klier",
+  "definitie": "Klier die haar product (hormoon) afgeeft in het bloed, bv. hypofyse, schildklier, bijnieren, pancreas.",
+  "tand": false,
+  "concepten": [
+   "endocrien-exocrien"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H6:exocriene-klier",
+  "hoofdstuk": "BT6",
+  "sectie": "6.1 Chemische boodschappers",
+  "term": "Exocriene klier",
+  "definitie": "Klier die haar product via een afvoerkanaal naar buiten afgeeft: zweet, speeksel, melk, verteringsenzymen.",
+  "tand": true,
+  "concepten": [
+   "endocrien-exocrien"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H6:catecholamines",
+  "hoofdstuk": "BT6",
+  "sectie": "6.2 Soorten hormonen",
+  "term": "Catecholamines",
+  "definitie": "Hydrofiele amines afgeleid van tyrosine: adrenaline en noradrenaline.",
+  "tand": false,
+  "concepten": [
+   "lipofiel-hydrofiel"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H6:steroiden",
+  "hoofdstuk": "BT6",
+  "sectie": "6.2 Soorten hormonen",
+  "term": "Steroïden",
+  "definitie": "Lipofiele hormonen afgeleid van cholesterol, herkenbaar aan de vier ringen; bv. geslachtssteroïden en corticosteroïden.",
+  "tand": false,
+  "concepten": [
+   "lipofiel-hydrofiel"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H6:thyroxine-t4",
+  "hoofdstuk": "BT6",
+  "sectie": "6.2 Soorten hormonen",
+  "term": "Thyroxine (T4)",
+  "definitie": "Schildklierhormoon (tetrajoodthyronine): twee aromatische ringen van tyrosine, verbonden door een O-atoom, met vier jodiumatomen; het grootste deel van het schildklierhormoon in het bloed.",
+  "tand": false,
+  "concepten": [
+   "schildklierhormoon"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H6:t3",
+  "hoofdstuk": "BT6",
+  "sectie": "6.2 Soorten hormonen",
+  "term": "T3",
+  "definitie": "Trijoodthyronine: schildklierhormoon met één jodium minder dan T4; de actieve vorm.",
+  "tand": false,
+  "concepten": [
+   "schildklierhormoon"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H6:nucleaire-receptor",
+  "hoofdstuk": "BT6",
+  "sectie": "Lipofiele hormonen: steroïden en schildklierhormonen",
+  "term": "Nucleaire receptor",
+  "definitie": "Intracellulaire receptor (in cytoplasma of kern) waarop lipofiele hormonen binden; het hormoon-receptorcomplex werkt als transcriptiefactor.",
+  "tand": false,
+  "concepten": [
+   "lipofiel-hydrofiel",
+   "receptor-specificiteit"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H6:hormoonresponselement",
+  "hoofdstuk": "BT6",
+  "sectie": "Lipofiele hormonen: steroïden en schildklierhormonen",
+  "term": "Hormoonresponselement",
+  "definitie": "Kort stukje regulerend DNA waarop het hormoon-receptorcomplex van een lipofiel hormoon bindt om de expressie van doelwitgenen te activeren of te remmen.",
+  "tand": false,
+  "concepten": [
+   "lipofiel-hydrofiel"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H6:albumine",
+  "hoofdstuk": "BT6",
+  "sectie": "Lipofiele hormonen: steroïden en schildklierhormonen",
+  "term": "Albumine",
+  "definitie": "Het meest voorkomende bloedeiwit; dient als transporteiwit voor lipofiele hormonen in het bloed.",
+  "tand": false,
+  "concepten": [
+   "lipofiel-hydrofiel"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H6:eiwitkinase",
+  "hoofdstuk": "BT6",
+  "sectie": "Hydrofiele hormonen: peptiden, eiwitten en catecholamines",
+  "term": "Eiwitkinase",
+  "definitie": "Enzym dat andere eiwitten fosforyleert en zo activeert, wat een cascade naar een cellulaire respons geeft; de insulinereceptor wordt zelf een kinase.",
+  "tand": false,
+  "concepten": [
+   "signaaltransductie"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H6:g-proteinegekoppelde-receptor",
+  "hoofdstuk": "BT6",
+  "sectie": "Hydrofiele hormonen: peptiden, eiwitten en catecholamines",
+  "term": "G-proteïnegekoppelde receptor",
+  "definitie": "Membraanreceptor (GPCR) met verschillende transmembranaire helices; hormoonbinding activeert een G-proteïne dat een enzym aanzet dat een tweede boodschapper maakt.",
+  "tand": false,
+  "concepten": [
+   "signaaltransductie"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H6:tweede-boodschapper",
+  "hoofdstuk": "BT6",
+  "sectie": "Hydrofiele hormonen: peptiden, eiwitten en catecholamines",
+  "term": "Tweede boodschapper",
+  "definitie": "Intracellulair signaalmolecule zoals cAMP, IP₃ of DAG dat na binding van een hydrofiel hormoon gemaakt wordt en kinasen activeert.",
+  "tand": false,
+  "concepten": [
+   "signaaltransductie"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H6:homeostase",
+  "hoofdstuk": "BT6",
+  "sectie": "6.4 Functie: homeostase en negatieve feedback",
+  "term": "Homeostase",
+  "definitie": "Het behoud van een stabiel inwendig milieu (vochtbalans, bloeddruk, metabolisme, ionenbalans); de grote taak van het endocrien stelsel.",
+  "tand": false,
+  "concepten": [
+   "negatieve-feedback"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H6:negatieve-feedback",
+  "hoofdstuk": "BT6",
+  "sectie": "6.4 Functie: homeostase en negatieve feedback",
+  "term": "Negatieve feedback",
+  "definitie": "Regeling waarbij een hormoon, zodra het zijn effect heeft gehad, zijn eigen secretie remt, zodat het systeem niet escaleert.",
+  "tand": false,
+  "concepten": [
+   "negatieve-feedback"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H6:osmoreceptor",
+  "hoofdstuk": "BT6",
+  "sectie": "6.4 Functie: homeostase en negatieve feedback",
+  "term": "Osmoreceptor",
+  "definitie": "Sensor in het CZS die de concentratie (osmolariteit) van het bloed meet.",
+  "tand": false,
+  "concepten": [
+   "adh"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H6:hypofyse",
+  "hoofdstuk": "BT6",
+  "sectie": "6.5 Hypothalamus en hypofyse: een getrapt systeem",
+  "term": "Hypofyse",
+  "definitie": "De 'centrale klier' van het endocrien stelsel, die bijna alle andere endocriene klieren stuurt, zelf onder invloed van de hypothalamus.",
+  "tand": false,
+  "concepten": [
+   "adenohypofyse"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H6:neurohypofyse",
+  "hoofdstuk": "BT6",
+  "sectie": "6.5 Hypothalamus en hypofyse: een getrapt systeem",
+  "term": "Neurohypofyse",
+  "definitie": "Achterkwab van de hypofyse, fibreus, opgebouwd uit axonen van hypothalamusneuronen; slaat ADH en oxytocine op en geeft ze vrij.",
+  "tand": false,
+  "concepten": [
+   "neurohypofyse"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H6:adenohypofyse",
+  "hoofdstuk": "BT6",
+  "sectie": "6.5 Hypothalamus en hypofyse: een getrapt systeem",
+  "term": "Adenohypofyse",
+  "definitie": "Voorkwab van de hypofyse, klierweefsel ontstaan uit het epitheel van de mondholte; maakt de trope hormonen.",
+  "tand": true,
+  "concepten": [
+   "adenohypofyse"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H6:releasing-hormonen",
+  "hoofdstuk": "BT6",
+  "sectie": "De hypothalamus stuurt de adenohypofyse",
+  "term": "Releasing hormonen",
+  "definitie": "Peptidehormonen van de hypothalamus die via het portaalsysteem één specifiek celtype van de adenohypofyse stimuleren (release-inhibiting hormonen remmen).",
+  "tand": false,
+  "concepten": [
+   "adenohypofyse"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H6:hypothalamo-hypofysair-portaalsysteem",
+  "hoofdstuk": "BT6",
+  "sectie": "De hypothalamus stuurt de adenohypofyse",
+  "term": "Hypothalamo-hypofysair portaalsysteem",
+  "definitie": "Korte bloedweg via portaalvenen van de capillairen aan de basis van de hypothalamus naar een tweede capillair netwerk in de adenohypofyse, zodat releasing hormonen niet verdund worden.",
+  "tand": false,
+  "concepten": [
+   "adenohypofyse"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H6:trope-hormonen",
+  "hoofdstuk": "BT6",
+  "sectie": "De hypothalamus stuurt de adenohypofyse",
+  "term": "Trope hormonen",
+  "definitie": "Hormonen (tropines) van de adenohypofyse die andere endocriene klieren sturen, zoals TSH, ACTH, LH en FSH.",
+  "tand": false,
+  "concepten": [
+   "adenohypofyse"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H6:tsh",
+  "hoofdstuk": "BT6",
+  "sectie": "De hypothalamus stuurt de adenohypofyse",
+  "term": "TSH",
+  "definitie": "Thyroïdstimulerend hormoon (thyrotropine) van de adenohypofyse dat de schildklier stimuleert tot de productie van thyroxine; vrijgezet na TRH.",
+  "tand": false,
+  "concepten": [
+   "schildklier-feedback"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H6:acth",
+  "hoofdstuk": "BT6",
+  "sectie": "De hypothalamus stuurt de adenohypofyse",
+  "term": "ACTH",
+  "definitie": "Adrenocorticotroop hormoon van de adenohypofyse dat de bijnierschors stimuleert tot productie van gluco- en mineralocorticoïden; vrijgezet na CRH.",
+  "tand": false,
+  "concepten": [
+   "bijnier-as"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H6:gonadotropines",
+  "hoofdstuk": "BT6",
+  "sectie": "De hypothalamus stuurt de adenohypofyse",
+  "term": "Gonadotropines",
+  "definitie": "LH en FSH: glycoproteïnehormonen van de adenohypofyse die de gonaden sturen (o.a. ovulatie, androgeenproductie, ontwikkeling van ei- en zaadcellen).",
+  "tand": false,
+  "concepten": [
+   "adenohypofyse"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H6:groeihormoon",
+  "hoofdstuk": "BT6",
+  "sectie": "De hypothalamus stuurt de adenohypofyse",
+  "term": "Groeihormoon",
+  "definitie": "Eiwithormoon (GH, somatotropine) van de adenohypofyse dat de groei van spieren en beenderen stimuleert; vrijzetting geremd door somatostatine.",
+  "tand": false,
+  "concepten": [
+   "adenohypofyse"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H6:prolactine",
+  "hoofdstuk": "BT6",
+  "sectie": "De hypothalamus stuurt de adenohypofyse",
+  "term": "Prolactine",
+  "definitie": "Eiwithormoon van de adenohypofyse dat de melkproductie en ouderzorggedrag stimuleert; geremd door dopamine.",
+  "tand": false,
+  "concepten": [
+   "adenohypofyse"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H6:adh",
+  "hoofdstuk": "BT6",
+  "sectie": "De neurohypofyse: ADH en oxytocine",
+  "term": "ADH",
+  "definitie": "Antidiuretisch hormoon (vasopressine), een peptide van 9 aminozuren uit de hypothalamus, vrijgezet door de neurohypofyse; stimuleert de waterreabsorptie in de nier. Alcohol remt de secretie.",
+  "tand": false,
+  "concepten": [
+   "adh",
+   "neurohypofyse"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H6:oxytocine",
+  "hoofdstuk": "BT6",
+  "sectie": "De neurohypofyse: ADH en oxytocine",
+  "term": "Oxytocine",
+  "definitie": "Peptidehormoon van 9 aminozuren, vrijgezet door de neurohypofyse; stimuleert melkejectie en baarmoedercontracties en regelt bindingsgedrag.",
+  "tand": false,
+  "concepten": [
+   "neurohypofyse"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H6:calcitonine",
+  "hoofdstuk": "BT6",
+  "sectie": "Schildklier en bijschildklieren",
+  "term": "Calcitonine",
+  "definitie": "Hormoon van bepaalde schildkliercellen dat de Ca²⁺-spiegel in het bloed verlaagt; tegenspeler van parathormoon.",
+  "tand": false,
+  "concepten": [
+   "calcium-regeling"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H6:parathormoon",
+  "hoofdstuk": "BT6",
+  "sectie": "Schildklier en bijschildklieren",
+  "term": "Parathormoon",
+  "definitie": "Hormoon (PTH) van de bijschildklieren dat de Ca²⁺-spiegel in het bloed verhoogt.",
+  "tand": false,
+  "concepten": [
+   "calcium-regeling"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H6:krop",
+  "hoofdstuk": "BT6",
+  "sectie": "Schildklier en bijschildklieren",
+  "term": "Krop",
+  "definitie": "Vergroting van de schildklier (struma, goiter) die kan ontstaan door een jodiumtekort in de voeding.",
+  "tand": false,
+  "concepten": [
+   "schildklierhormoon"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H6:bijniermerg",
+  "hoofdstuk": "BT6",
+  "sectie": "Bijnieren",
+  "term": "Bijniermerg",
+  "definitie": "Neuro-ectodermaal binnenste deel van de bijnier, rechtstreeks gestuurd door het sympathisch zenuwstelsel; maakt adrenaline en noradrenaline voor de acute alarmrespons.",
+  "tand": false,
+  "concepten": [
+   "bijniermerg-schors"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H6:bijnierschors",
+  "hoofdstuk": "BT6",
+  "sectie": "Bijnieren",
+  "term": "Bijnierschors",
+  "definitie": "Buitenste deel van de bijnier, gestuurd door ACTH; maakt de corticosteroïden (gluco- en mineralocorticoïden).",
+  "tand": false,
+  "concepten": [
+   "bijniermerg-schors"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H6:glucocorticoiden",
+  "hoofdstuk": "BT6",
+  "sectie": "Bijnieren",
+  "term": "Glucocorticoïden",
+  "definitie": "Corticosteroïden zoals cortisol die de bloedglucose verhogen via gluconeogenese en ontstekingsremmend werken.",
+  "tand": false,
+  "concepten": [
+   "bijnier-as",
+   "bloedglucose"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H6:mineralocorticoiden",
+  "hoofdstuk": "BT6",
+  "sectie": "Bijnieren",
+  "term": "Mineralocorticoïden",
+  "definitie": "Corticosteroïden zoals aldosteron die de mineraalbalans regelen: reabsorptie van Na⁺ en excretie van K⁺ in de nieren.",
+  "tand": false,
+  "concepten": [
+   "bijniermerg-schors"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H6:eilandjes-van-langerhans",
+  "hoofdstuk": "BT6",
+  "sectie": "De pancreas: een direct endocrien systeem",
+  "term": "Eilandjes van Langerhans",
+  "definitie": "Endocrien deel van de pancreas dat met insuline (β-cellen) en glucagon (α-cellen) de bloedglucose regelt.",
+  "tand": false,
+  "concepten": [
+   "bloedglucose"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H6:insuline",
+  "hoofdstuk": "BT6",
+  "sectie": "De pancreas: een direct endocrien systeem",
+  "term": "Insuline",
+  "definitie": "Hormoon uit de β-cellen van de pancreas dat na een maaltijd de opname en opslag van glucose stimuleert en zo de bloedglucose verlaagt.",
+  "tand": false,
+  "concepten": [
+   "bloedglucose"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H6:glucagon",
+  "hoofdstuk": "BT6",
+  "sectie": "De pancreas: een direct endocrien systeem",
+  "term": "Glucagon",
+  "definitie": "Hormoon uit de α-cellen van de pancreas dat tussen de maaltijden de afbraak van glycogeen in de lever stimuleert en zo de bloedglucose verhoogt.",
+  "tand": false,
+  "concepten": [
+   "bloedglucose"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H6:diabetes-mellitus",
+  "hoofdstuk": "BT6",
+  "sectie": "De pancreas: een direct endocrien systeem",
+  "term": "Diabetes mellitus",
+  "definitie": "Ziekte met een tekort aan insuline (type 1) of ongevoeligheid ervoor (type 2), waardoor te veel glucose in het bloed blijft en in de urine terechtkomt.",
+  "tand": false,
+  "concepten": [
+   "bloedglucose"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H6:melatonine",
+  "hoofdstuk": "BT6",
+  "sectie": "Pijnappelklier en het circadiaan ritme",
+  "term": "Melatonine",
+  "definitie": "Hormoon van de epifyse (pijnappelklier), afgeleid van tryptofaan, dat in het donker vrijkomt en het circadiaan ritme regelt.",
+  "tand": false,
+  "concepten": [
+   "circadiaan-ritme"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H7:excretiestelsel",
+  "hoofdstuk": "BT7",
+  "sectie": "Waar dit hoofdstuk over gaat",
+  "term": "Excretiestelsel",
+  "definitie": "Stelsel dat het volume en de ionensamenstelling van de lichaamsvloeistoffen regelt, met de nier als centraal orgaan.",
+  "tand": false,
+  "concepten": [
+   "osmoregulatie"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H7:osmotische-balans",
+  "hoofdstuk": "BT7",
+  "sectie": "Waar winnen en verliezen we water?",
+  "term": "Osmotische balans",
+  "definitie": "Het evenwicht tussen extra- en intracellulair vocht; wordt verstoord als waterverlies de relatieve zoutconcentratie doet stijgen.",
+  "tand": false,
+  "concepten": [
+   "osmose"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H7:osmotische-druk",
+  "hoofdstuk": "BT7",
+  "sectie": "Begrippen",
+  "term": "Osmotische druk",
+  "definitie": "Het drukverschil tussen twee oplossingen met een verschillende concentratie aan opgeloste stof; het compartiment met de hoogste concentratie 'zuigt' water aan.",
+  "tand": false,
+  "concepten": [
+   "osmose"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H7:osmolariteit",
+  "hoofdstuk": "BT7",
+  "sectie": "Begrippen",
+  "term": "Osmolariteit",
+  "definitie": "De hoeveelheid osmotisch actieve deeltjes per liter vloeistof (osmol/L of mOsm/L).",
+  "tand": false,
+  "concepten": [
+   "osmose"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H7:toniciteit",
+  "hoofdstuk": "BT7",
+  "sectie": "Begrippen",
+  "term": "Toniciteit",
+  "definitie": "De mate waarin een oplossing het volume van een cel kan veranderen door osmose; altijd relatief ten opzichte van de cel.",
+  "tand": false,
+  "concepten": [
+   "toniciteit"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H7:hypertoon",
+  "hoofdstuk": "BT7",
+  "sectie": "Begrippen",
+  "term": "Hypertoon",
+  "definitie": "Een oplossing met meer opgeloste deeltjes dan de cel; de cel verliest water en krimpt.",
+  "tand": true,
+  "concepten": [
+   "toniciteit"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H7:isotoon",
+  "hoofdstuk": "BT7",
+  "sectie": "Begrippen",
+  "term": "Isotoon",
+  "definitie": "Een oplossing met evenveel opgeloste deeltjes als de cel; het celvolume blijft gelijk.",
+  "tand": false,
+  "concepten": [
+   "toniciteit"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H7:hypotoon",
+  "hoofdstuk": "BT7",
+  "sectie": "Begrippen",
+  "term": "Hypotoon",
+  "definitie": "Een oplossing met minder opgeloste deeltjes dan de cel; water stroomt de cel in, die zwelt en kan lyseren.",
+  "tand": false,
+  "concepten": [
+   "toniciteit"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H7:fysiologisch-serum",
+  "hoofdstuk": "BT7",
+  "sectie": "Begrippen",
+  "term": "Fysiologisch serum",
+  "definitie": "Isotone oplossing van 0,9% NaCl (0,9 g per 100 mL), dezelfde zoutconcentratie als het lichaam; gebruikt om in het ziekenhuis vocht te geven.",
+  "tand": false,
+  "concepten": [
+   "toniciteit"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H7:osmoconformer",
+  "hoofdstuk": "BT7",
+  "sectie": "7.2 Osmoconformers en osmoregulators",
+  "term": "Osmoconformer",
+  "definitie": "Dier dat in osmotisch evenwicht is met zijn omgeving (lichaamsvloeistof isotoon met zeewater), zoals de meeste mariene invertebraten en kraakbeenvissen.",
+  "tand": false,
+  "concepten": [
+   "osmoconformer"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H7:osmoregulator",
+  "hoofdstuk": "BT7",
+  "sectie": "7.2 Osmoconformers en osmoregulators",
+  "term": "Osmoregulator",
+  "definitie": "Dier dat zijn bloedosmolariteit constant houdt ongeacht de omgeving; alle vertebraten behalve kraakbeenvissen.",
+  "tand": false,
+  "concepten": [
+   "osmoregulatie-vissen"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H7:deaminatie",
+  "hoofdstuk": "BT7",
+  "sectie": "7.3 Stikstofhoudende afvalstoffen",
+  "term": "Deaminatie",
+  "definitie": "Het omzetten van vrijgekomen aminogroepen (–NH₂) in ammoniak of ammonium, in de lever.",
+  "tand": false,
+  "concepten": [
+   "stikstofafval"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H7:ammoniak",
+  "hoofdstuk": "BT7",
+  "sectie": "7.3 Stikstofhoudende afvalstoffen",
+  "term": "Ammoniak",
+  "definitie": "Sterk toxische maar goed oplosbare stikstofafvalstof die meteen wordt uitgescheiden (meeste beenvissen, aquatische invertebraten); kost geen energie, vraagt veel water.",
+  "tand": false,
+  "concepten": [
+   "stikstofafval"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H7:ureum",
+  "hoofdstuk": "BT7",
+  "sectie": "7.3 Stikstofhoudende afvalstoffen",
+  "term": "Ureum",
+  "definitie": "Veel minder toxische, wateroplosbare stikstofafvalstof gemaakt in de lever en uitgescheiden via de urine (zoogdieren, adulte amfibieën, kraakbeenvissen); kost energie.",
+  "tand": false,
+  "concepten": [
+   "stikstofafval"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H7:urinezuur",
+  "hoofdstuk": "BT7",
+  "sectie": "7.3 Stikstofhoudende afvalstoffen",
+  "term": "Urinezuur",
+  "definitie": "Weinig oplosbare stikstofafvalstof die uitkristalliseert en met heel weinig water wordt uitgescheiden (reptielen, vogels, insecten); kost het meeste energie.",
+  "tand": false,
+  "concepten": [
+   "stikstofafval"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H7:jicht",
+  "hoofdstuk": "BT7",
+  "sectie": "7.3 Stikstofhoudende afvalstoffen",
+  "term": "Jicht",
+  "definitie": "Aandoening waarbij een overmaat urinezuur (afbraakproduct van purines) zich afzet in de gewrichten.",
+  "tand": false,
+  "concepten": [
+   "stikstofafval"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H7:nefron",
+  "hoofdstuk": "BT7",
+  "sectie": "Bouw",
+  "term": "Nefron",
+  "definitie": "De functionele eenheid van de nier (±1 miljoen per nier): glomerulus met kapsel van Bowman, proximale tubulus, lus van Henle, distale tubulus en verzamelbuis.",
+  "tand": false,
+  "concepten": [
+   "nefron"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H7:glomerulus",
+  "hoofdstuk": "BT7",
+  "sectie": "Bouw",
+  "term": "Glomerulus",
+  "definitie": "Kluwen capillairen tussen een afferente en een efferente arteriool, omgeven door het kapsel van Bowman; hier gebeurt de filtratie.",
+  "tand": false,
+  "concepten": [
+   "nefron",
+   "filtratie"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H7:kapsel-van-bowman",
+  "hoofdstuk": "BT7",
+  "sectie": "Bouw",
+  "term": "Kapsel van Bowman",
+  "definitie": "Kapsel rond de glomerulus dat het filtraat opvangt.",
+  "tand": false,
+  "concepten": [
+   "nefron",
+   "filtratie"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H7:verzamelbuis",
+  "hoofdstuk": "BT7",
+  "sectie": "Bouw",
+  "term": "Verzamelbuis",
+  "definitie": "Buis die meerdere nefronen verzamelt en helemaal door de medulla naar het nierbekken loopt; hier wordt het grootste deel van het resterende water teruggenomen, geregeld door ADH.",
+  "tand": false,
+  "concepten": [
+   "nefron",
+   "adh"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H7:vasa-recta",
+  "hoofdstuk": "BT7",
+  "sectie": "Bouw",
+  "term": "Vasa recta",
+  "definitie": "Capillairen langs de lus van Henle, afkomstig van de efferente arteriool; ze nemen teruggewonnen zout en water op zonder de gradiënt weg te spoelen.",
+  "tand": false,
+  "concepten": [
+   "nefron",
+   "tegenstroomvermenigvuldiger"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H7:peritubulaire-capillairen",
+  "hoofdstuk": "BT7",
+  "sectie": "Bouw",
+  "term": "Peritubulaire capillairen",
+  "definitie": "Capillairen rond de kronkelbuisjes, vertakt uit de efferente arteriool, die teruggewonnen stoffen opnemen.",
+  "tand": false,
+  "concepten": [
+   "nefron"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H7:juxtamedullaire-nefronen",
+  "hoofdstuk": "BT7",
+  "sectie": "Bouw",
+  "term": "Juxtamedullaire nefronen",
+  "definitie": "Nefronen met een lange lus van Henle die diep in de medulla duikt (tegenover corticale nefronen met een korte lus).",
+  "tand": false,
+  "concepten": [
+   "nefron",
+   "lus-van-henle"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H7:filtratie",
+  "hoofdstuk": "BT7",
+  "sectie": "Vier processen",
+  "term": "Filtratie",
+  "definitie": "Het onder druk persen van een groot deel van het bloedplasma uit de glomerulus in het kapsel van Bowman; bloedcellen en grote eiwitten blijven in het bloed.",
+  "tand": false,
+  "concepten": [
+   "filtratie"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H7:reabsorptie",
+  "hoofdstuk": "BT7",
+  "sectie": "Vier processen",
+  "term": "Reabsorptie",
+  "definitie": "Selectieve terugname van nuttige stoffen (glucose, aminozuren, ionen) en water uit het filtraat naar het bloed, actief en passief.",
+  "tand": false,
+  "concepten": [
+   "nierprocessen"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H7:secretie",
+  "hoofdstuk": "BT7",
+  "sectie": "Vier processen",
+  "term": "Secretie",
+  "definitie": "Actief transport van bepaalde stoffen (toxische stoffen, geneesmiddelen, metabolieten) uit het bloed naar het filtraat.",
+  "tand": false,
+  "concepten": [
+   "nierprocessen"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H7:excretie",
+  "hoofdstuk": "BT7",
+  "sectie": "Vier processen",
+  "term": "Excretie",
+  "definitie": "Het uitscheiden van de urine met de stoffen die weg moeten.",
+  "tand": false,
+  "concepten": [
+   "nierprocessen"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H7:proximale-tubulus",
+  "hoofdstuk": "BT7",
+  "sectie": "Proximale tubulus: de massale terugname",
+  "term": "Proximale tubulus",
+  "definitie": "Eerste kronkelbuisje van het nefron (in de cortex) waar bijna alle glucose en aminozuren en twee derde van het NaCl en water worden teruggenomen; het filtraat blijft isotoon.",
+  "tand": false,
+  "concepten": [
+   "proximale-tubulus"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H7:lus-van-henle",
+  "hoofdstuk": "BT7",
+  "sectie": "De lus van Henle: een concentratiegradiënt opbouwen",
+  "term": "Lus van Henle",
+  "definitie": "Deel van het nefron met een dalende (alleen waterdoorlaatbare) en stijgende (waterondoorlaatbare, NaCl-afgevende) tak dat een osmotische gradiënt in de medulla opbouwt.",
+  "tand": false,
+  "concepten": [
+   "lus-van-henle"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H7:tegenstroomvermenigvuldiger",
+  "hoofdstuk": "BT7",
+  "sectie": "De lus van Henle: een concentratiegradiënt opbouwen",
+  "term": "Tegenstroomvermenigvuldiger",
+  "definitie": "Mechanisme waarbij de dalende en stijgende tak van de lus van Henle elkaar versterken en zo een hypertone medulla maken (van ±300 tot ±1200 mOsm).",
+  "tand": false,
+  "concepten": [
+   "tegenstroomvermenigvuldiger"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H7:distale-tubulus",
+  "hoofdstuk": "BT7",
+  "sectie": "Distale tubulus en verzamelbuis: de fijnregeling",
+  "term": "Distale tubulus",
+  "definitie": "Kronkelbuisje in de cortex waar het hypotone filtraat aankomt en de fijnregeling gebeurt: Na⁺-reabsorptie en secretie van H⁺, K⁺ en ammonium.",
+  "tand": false,
+  "concepten": [
+   "distale-tubulus"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H7:antidiuretisch-hormoon-adh",
+  "hoofdstuk": "BT7",
+  "sectie": "ADH: water vasthouden",
+  "term": "ADH: werking in de nier",
+  "definitie": "ADH (antidiuretisch hormoon) wordt vrijgezet bij een stijgende bloedosmolariteit en verhoogt de waterdoorlaatbaarheid van distale tubulus en verzamelbuis: minder, meer geconcentreerde urine.",
+  "tand": false,
+  "concepten": [
+   "adh"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H7:diabetes-insipidus",
+  "hoofdstuk": "BT7",
+  "sectie": "ADH: water vasthouden",
+  "term": "Diabetes insipidus",
+  "definitie": "Aandoening door een tekort aan ADH: voortdurend veel verdunde urine, met gevaar voor dehydratatie en een zeer lage bloeddruk.",
+  "tand": false,
+  "concepten": [
+   "adh"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H7:aldosteron",
+  "hoofdstuk": "BT7",
+  "sectie": "Aldosteron en het RAAS: zout én water vasthouden",
+  "term": "Aldosteron",
+  "definitie": "Mineralocorticoïd uit de bijnierschors dat in distale tubulus en verzamelbuis de Na⁺-reabsorptie (gevolgd door Cl⁻ en water) en de K⁺-secretie verhoogt.",
+  "tand": false,
+  "concepten": [
+   "aldosteron-raas"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H7:raas",
+  "hoofdstuk": "BT7",
+  "sectie": "Aldosteron en het RAAS: zout én water vasthouden",
+  "term": "RAAS",
+  "definitie": "Renine-angiotensine-aldosteronsysteem: bij een lage bloeddruk of laag Na⁺ leidt renine via angiotensine II tot vasoconstrictie en aldosteronvrijzetting, zodat de bloeddruk stijgt.",
+  "tand": false,
+  "concepten": [
+   "aldosteron-raas"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H7:juxtaglomerulair-apparaat",
+  "hoofdstuk": "BT7",
+  "sectie": "Aldosteron en het RAAS: zout én water vasthouden",
+  "term": "Juxtaglomerulair apparaat",
+  "definitie": "Groep gespecialiseerde cellen tussen de distale tubulus en de afferente arteriool die bij een lage bloedvloei renine vrijzet.",
+  "tand": false,
+  "concepten": [
+   "aldosteron-raas"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H7:renine",
+  "hoofdstuk": "BT7",
+  "sectie": "Aldosteron en het RAAS: zout én water vasthouden",
+  "term": "Renine",
+  "definitie": "Enzym dat door het juxtaglomerulair apparaat wordt vrijgezet en angiotensinogeen omzet in angiotensine I.",
+  "tand": false,
+  "concepten": [
+   "aldosteron-raas"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H7:angiotensine-ii",
+  "hoofdstuk": "BT7",
+  "sectie": "Aldosteron en het RAAS: zout én water vasthouden",
+  "term": "Angiotensine II",
+  "definitie": "Hormoon dat vasoconstrictie veroorzaakt en de bijnierschors aanzet tot vrijzetting van aldosteron.",
+  "tand": false,
+  "concepten": [
+   "aldosteron-raas"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H7:atriaal-natriuretisch-hormoon-anh",
+  "hoofdstuk": "BT7",
+  "sectie": "ANH: zout en water lozen",
+  "term": "Atriaal natriuretisch hormoon (ANH)",
+  "definitie": "Hormoon van de spiercellen van het rechter atrium, vrijgezet bij een verhoogd bloedvolume; remt aldosteron en verhoogt de uitscheiding van NaCl en water.",
+  "tand": false,
+  "concepten": [
+   "anh"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H7:diureticum",
+  "hoofdstuk": "BT7",
+  "sectie": "ANH: zout en water lozen",
+  "term": "Diureticum",
+  "definitie": "Middel dat de bloeddruk verlaagt door de NaCl-reabsorptie te remmen, zodat meer zout en water in de urine terechtkomen.",
+  "tand": false,
+  "concepten": [
+   "diureticum"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H7:klaring",
+  "hoofdstuk": "BT7",
+  "sectie": "7.7 Klaring (cursus)",
+  "term": "Klaring",
+  "definitie": "Het volume plasma dat per tijdseenheid volledig van een stof gezuiverd wordt; ook een maat voor de nierfunctie.",
+  "tand": false,
+  "concepten": [
+   "klaring"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H7:creatinine",
+  "hoofdstuk": "BT7",
+  "sectie": "7.7 Klaring (cursus)",
+  "term": "Creatinine",
+  "definitie": "Afbraakproduct van creatinefosfaat in de spieren, met een vrij constant bloedniveau; stijgt als de nier minder goed werkt.",
+  "tand": false,
+  "concepten": [
+   "klaring"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H7:halfwaardetijd",
+  "hoofdstuk": "BT7",
+  "sectie": "7.7 Klaring (cursus)",
+  "term": "Halfwaardetijd",
+  "definitie": "De tijd waarin de bloedconcentratie van een stof halveert; voor cafeïne gemiddeld ±5 uur.",
+  "tand": false,
+  "concepten": [
+   "klaring"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H8:cellulaire-ademhaling",
+  "hoofdstuk": "BT8",
+  "sectie": "Waar dit hoofdstuk over gaat",
+  "term": "Cellulaire ademhaling",
+  "definitie": "De 'inwendige' ademhaling: cellen halen energie uit voedingsstoffen met O₂ als elektronenacceptor, waarbij CO₂ ontstaat.",
+  "tand": false,
+  "concepten": [
+   "gasuitwisseling"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H8:myoglobine",
+  "hoofdstuk": "BT8",
+  "sectie": "Waar dit hoofdstuk over gaat",
+  "term": "Myoglobine",
+  "definitie": "Eiwit waarmee spiercellen, als enige cellen, O₂ kunnen opslaan.",
+  "tand": false,
+  "concepten": [
+   "hemoglobine"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H8:wet-van-fick",
+  "hoofdstuk": "BT8",
+  "sectie": "8.1 Principes van gasuitwisseling",
+  "term": "Wet van Fick",
+  "definitie": "Diffusiesnelheid S = D·A·Δp/d: recht evenredig met oppervlakte en drukverschil, omgekeerd evenredig met de afstand.",
+  "tand": false,
+  "concepten": [
+   "wet-van-fick"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H8:kieuwen",
+  "hoofdstuk": "BT8",
+  "sectie": "8.2 Kieuwen",
+  "term": "Kieuwen",
+  "definitie": "Weefselstructuren die in het water uitsteken en het ademhalingsoppervlak van waterdieren vergroten.",
+  "tand": false,
+  "concepten": [
+   "kieuwen"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H8:kieuwlamellen",
+  "hoofdstuk": "BT8",
+  "sectie": "Kieuwen van beenvissen",
+  "term": "Kieuwlamellen",
+  "definitie": "Dunne plaatjes op de kieuwfilamenten met een capillair netwerk, waarin het bloed tegengesteld aan het water stroomt; ze worden door het water gedragen.",
+  "tand": false,
+  "concepten": [
+   "kieuwen"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H8:operculum",
+  "hoofdstuk": "BT8",
+  "sectie": "Kieuwen van beenvissen",
+  "term": "Operculum",
+  "definitie": "Kieuwdeksel van beenvissen waardoor het water na passage over de kieuwen het lichaam verlaat.",
+  "tand": false,
+  "concepten": [
+   "kieuwen"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H8:ramventilatie",
+  "hoofdstuk": "BT8",
+  "sectie": "Kieuwen van beenvissen",
+  "term": "Ramventilatie",
+  "definitie": "Ventilatie waarbij snelle zwemmers (bv. tonijn) mond en kieuwdeksel gewoon openhouden zodat het water over de kieuwen stroomt.",
+  "tand": false,
+  "concepten": [
+   "kieuwen"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H8:tegenstroomuitwisseling",
+  "hoofdstuk": "BT8",
+  "sectie": "Kieuwen van beenvissen",
+  "term": "Tegenstroomuitwisseling",
+  "definitie": "Uitwisseling waarbij bloed en water (of lucht) in tegengestelde richting stromen, zodat er over de hele lengte een drukverschil blijft.",
+  "tand": false,
+  "concepten": [
+   "tegenstroomuitwisseling"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H8:partiele-druk",
+  "hoofdstuk": "BT8",
+  "sectie": "Partiële druk",
+  "term": "Partiële druk",
+  "definitie": "De druk die één gas bijdraagt aan de totale atmosferische druk; op zeeniveau voor O₂ ±159 mmHg.",
+  "tand": false,
+  "concepten": [
+   "partiele-druk"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H8:positieve-drukademhaling",
+  "hoofdstuk": "BT8",
+  "sectie": "Van kikker tot vogel",
+  "term": "Positieve-drukademhaling",
+  "definitie": "Ventilatie waarbij lucht met de mondbodem in de longen geperst wordt, zoals bij amfibieën.",
+  "tand": false,
+  "concepten": [
+   "ventilatie-type"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H8:negatieve-drukademhaling",
+  "hoofdstuk": "BT8",
+  "sectie": "Van kikker tot vogel",
+  "term": "Negatieve-drukademhaling",
+  "definitie": "Ventilatie waarbij lucht wordt aangezogen door het volume van de borstholte te vergroten (reptielen: ribben heffen; zoogdieren: diafragma en tussenribspieren).",
+  "tand": false,
+  "concepten": [
+   "ventilatie-type"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H8:alveolen",
+  "hoofdstuk": "BT8",
+  "sectie": "De longen van zoogdieren",
+  "term": "Alveolen",
+  "definitie": "Longblaasjes (±300 miljoen per long) met een wand van één laag epitheelcellen, omgeven door een dicht capillair netwerk.",
+  "tand": false,
+  "concepten": [
+   "long-bouw"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H8:parabronchi",
+  "hoofdstuk": "BT8",
+  "sectie": "Vogels: lucht in één richting",
+  "term": "Parabronchi",
+  "definitie": "Doorstroombuisjes in de vogellong waardoor de lucht in één richting stroomt, in plaats van blind eindigende zakjes.",
+  "tand": false,
+  "concepten": [
+   "vogelademhaling"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H8:luchtzakken",
+  "hoofdstuk": "BT8",
+  "sectie": "Vogels: lucht in één richting",
+  "term": "Luchtzakken",
+  "definitie": "Voorste en achterste zakken bij vogels die met een dubbele ademhalingscyclus de lucht in één richting door de long sturen.",
+  "tand": false,
+  "concepten": [
+   "vogelademhaling"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H8:pleuraholte",
+  "hoofdstuk": "BT8",
+  "sectie": "Ventilatie: hoe ademen we?",
+  "term": "Pleuraholte",
+  "definitie": "Ruimte tussen het viscerale en het pariëtale pleurablad, gevuld met pleuravocht dat de bladen aan elkaar laat kleven zodat de longen de borstkas volgen.",
+  "tand": false,
+  "concepten": [
+   "ventilatie-mechaniek"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H8:dood-volume",
+  "hoofdstuk": "BT8",
+  "sectie": "Ventilatie: hoe ademen we?",
+  "term": "Dood volume",
+  "definitie": "Het deel van de ingeademde lucht (±150 mL) dat in trachea, bronchi en bronchiolen blijft, waar geen uitwisseling gebeurt (anatomische dode ruimte).",
+  "tand": false,
+  "concepten": [
+   "longvolumes"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H8:vitale-capaciteit",
+  "hoofdstuk": "BT8",
+  "sectie": "Ventilatie: hoe ademen we?",
+  "term": "Vitale capaciteit",
+  "definitie": "Het maximale volume dat je kan uitademen na een maximale inademing (bv. 3,1 L bij een jonge vrouw, 4,6 L bij een jonge man).",
+  "tand": false,
+  "concepten": [
+   "longvolumes"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H8:koolzuuranhydrase",
+  "hoofdstuk": "BT8",
+  "sectie": "Hypo- en hyperventilatie en de pH",
+  "term": "Koolzuuranhydrase",
+  "definitie": "Enzym in de rode bloedcellen dat CO₂ en water omzet in koolzuur (H₂CO₃).",
+  "tand": false,
+  "concepten": [
+   "co2-transport"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H8:hypoventilatie",
+  "hoofdstuk": "BT8",
+  "sectie": "Hypo- en hyperventilatie en de pH",
+  "term": "Hypoventilatie",
+  "definitie": "Te weinig ademen: CO₂ stapelt op, de pCO₂ stijgt en de pH daalt (respiratoire acidose).",
+  "tand": false,
+  "concepten": [
+   "ventilatie-ph"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H8:hyperventilatie",
+  "hoofdstuk": "BT8",
+  "sectie": "Hypo- en hyperventilatie en de pH",
+  "term": "Hyperventilatie",
+  "definitie": "Zeer frequent, oppervlakkig ademen: te veel CO₂ wordt uitgeademd, de pCO₂ daalt en de pH stijgt (respiratoire alkalose).",
+  "tand": false,
+  "concepten": [
+   "ventilatie-ph"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H8:respiratorisch-controlecentrum",
+  "hoofdstuk": "BT8",
+  "sectie": "Regeling: CO₂ (de pH) stuurt de ademhaling",
+  "term": "Respiratorisch controlecentrum",
+  "definitie": "Centrum in de medulla oblongata waar elke ademhaling start; het laat de externe tussenribspieren en het diafragma samentrekken.",
+  "tand": false,
+  "concepten": [
+   "ademhalingsregeling"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H8:perifere-chemoreceptoren",
+  "hoofdstuk": "BT8",
+  "sectie": "Regeling: CO₂ (de pH) stuurt de ademhaling",
+  "term": "Perifere chemoreceptoren",
+  "definitie": "Chemoreceptoren in de aortalichaampjes en carotislichaampjes die de pH van het bloed meten.",
+  "tand": false,
+  "concepten": [
+   "ademhalingsregeling"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H8:centrale-chemoreceptoren",
+  "hoofdstuk": "BT8",
+  "sectie": "Regeling: CO₂ (de pH) stuurt de ademhaling",
+  "term": "Centrale chemoreceptoren",
+  "definitie": "Chemoreceptoren in de hersenen, gevoelig voor de pH van het cerebrospinaal vocht; H⁺-ionen depolariseren ze.",
+  "tand": false,
+  "concepten": [
+   "ademhalingsregeling"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H8:hoogteziekte",
+  "hoofdstuk": "BT8",
+  "sectie": "Regeling: CO₂ (de pH) stuurt de ademhaling",
+  "term": "Hoogteziekte",
+  "definitie": "Klachten (zwakte, hoofdpijn, misselijkheid, verminderd mentaal functioneren) door een lage pO₂ op grote hoogte; verbeteren snel met extra O₂.",
+  "tand": false,
+  "concepten": [
+   "ademhalingsregeling"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H8:ademhalingspigment",
+  "hoofdstuk": "BT8",
+  "sectie": "Hemoglobine",
+  "term": "Ademhalingspigment",
+  "definitie": "Eiwit met een metaalatoom (Fe of Cu) dat O₂ met hoge affiniteit bindt, zoals hemoglobine en hemocyanine.",
+  "tand": false,
+  "concepten": [
+   "hemoglobine"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H8:hemocyanine",
+  "hoofdstuk": "BT8",
+  "sectie": "Hemoglobine",
+  "term": "Hemocyanine",
+  "definitie": "Ademhalingspigment met koper dat blauw kleurt wanneer het O₂ bindt; bij sommige weekdieren, kreeftachtigen en spinachtigen.",
+  "tand": false,
+  "concepten": [
+   "hemoglobine"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H8:hemoglobine",
+  "hoofdstuk": "BT8",
+  "sectie": "Hemoglobine",
+  "term": "Hemoglobine",
+  "definitie": "Ademhalingspigment in de rode bloedcellen uit 4 ketens (2 α, 2 β), elk met een heemgroep met Fe²⁺; bindt 4 O₂.",
+  "tand": false,
+  "concepten": [
+   "hemoglobine"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H8:oxyhemoglobine",
+  "hoofdstuk": "BT8",
+  "sectie": "Hemoglobine",
+  "term": "Oxyhemoglobine",
+  "definitie": "Hemoglobine met gebonden O₂, gevormd in de longen; helrood.",
+  "tand": false,
+  "concepten": [
+   "hemoglobine"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H8:zuurstofdissociatiecurve",
+  "hoofdstuk": "BT8",
+  "sectie": "De dissociatiecurve",
+  "term": "Zuurstofdissociatiecurve",
+  "definitie": "Sigmoïdale curve die de verzadiging van hemoglobine uitzet tegen de PO₂.",
+  "tand": false,
+  "concepten": [
+   "dissociatiecurve"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H8:bohr-verschuiving",
+  "hoofdstuk": "BT8",
+  "sectie": "De Bohr-verschuiving",
+  "term": "Bohr-verschuiving",
+  "definitie": "Verschuiving van de dissociatiecurve naar rechts bij een lagere pH: H⁺ bindt aan hemoglobine en verlaagt de affiniteit voor O₂, zodat meer O₂ vrijkomt.",
+  "tand": false,
+  "concepten": [
+   "bohr-effect"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H8:p50",
+  "hoofdstuk": "BT8",
+  "sectie": "De Bohr-verschuiving",
+  "term": "P50",
+  "definitie": "De PO₂ waarbij hemoglobine voor 50% verzadigd is; een lagere P50 betekent een hogere affiniteit voor O₂.",
+  "tand": false,
+  "concepten": [
+   "dissociatiecurve"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H8:co-intoxicatie",
+  "hoofdstuk": "BT8",
+  "sectie": "CO-intoxicatie",
+  "term": "CO-intoxicatie",
+  "definitie": "Vergiftiging door koolstofmonoxide, dat hemoglobine veel sterker bindt dan O₂ en zo verstikking veroorzaakt.",
+  "tand": false,
+  "concepten": [
+   "co-intoxicatie"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H8:bicarbonaat",
+  "hoofdstuk": "BT8",
+  "sectie": "8.6 Transport van CO₂",
+  "term": "Bicarbonaat",
+  "definitie": "HCO₃⁻: de vorm waarin het grootste deel van het CO₂ vervoerd wordt; heeft een belangrijke bufferfunctie in het plasma.",
+  "tand": false,
+  "concepten": [
+   "co2-transport"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H8:hco3-cl-uitwisselaar",
+  "hoofdstuk": "BT8",
+  "sectie": "8.6 Transport van CO₂",
+  "term": "HCO₃⁻/Cl⁻-uitwisselaar",
+  "definitie": "Transporteiwit dat HCO₃⁻ uit de rode bloedcel naar het plasma brengt in ruil voor Cl⁻.",
+  "tand": false,
+  "concepten": [
+   "co2-transport"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H8:metabole-alkalose",
+  "hoofdstuk": "BT8",
+  "sectie": "8.6 Transport van CO₂",
+  "term": "Metabole alkalose",
+  "definitie": "Stoornis met een te hoge pH door te veel bicarbonaat, bv. door langdurig braken; gedeeltelijk gecompenseerd door minder te ventileren.",
+  "tand": false,
+  "concepten": [
+   "ventilatie-ph"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H8:obstructieve-aandoening",
+  "hoofdstuk": "BT8",
+  "sectie": "8.7 Ademhalingsaandoeningen",
+  "term": "Obstructieve aandoening",
+  "definitie": "Longaandoening met vernauwing van de bronchiolen, waardoor de luchtstroom bemoeilijkt wordt (COPD, astma, mucoviscidose).",
+  "tand": false,
+  "concepten": [
+   "longaandoeningen"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H8:restrictieve-aandoening",
+  "hoofdstuk": "BT8",
+  "sectie": "8.7 Ademhalingsaandoeningen",
+  "term": "Restrictieve aandoening",
+  "definitie": "Longaandoening met verlies van uitzetbaarheid van de long (IRDS, longoedeem, longfibrose).",
+  "tand": false,
+  "concepten": [
+   "longaandoeningen"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H8:copd",
+  "hoofdstuk": "BT8",
+  "sectie": "8.7 Ademhalingsaandoeningen",
+  "term": "COPD",
+  "definitie": "Chronic obstructive pulmonary disease: elke aandoening die de luchtstroom op lange termijn blokkeert (chronische bronchitis, emfyseem, astma).",
+  "tand": false,
+  "concepten": [
+   "longaandoeningen"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H8:emfyseem",
+  "hoofdstuk": "BT8",
+  "sectie": "8.7 Ademhalingsaandoeningen",
+  "term": "Emfyseem",
+  "definitie": "Aandoening waarbij de wanden tussen de alveolen afbreken: grotere maar minder alveolen en veel minder oppervlakte.",
+  "tand": false,
+  "concepten": [
+   "longaandoeningen",
+   "wet-van-fick"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H8:astma",
+  "hoofdstuk": "BT8",
+  "sectie": "8.7 Ademhalingsaandoeningen",
+  "term": "Astma",
+  "definitie": "Aandoening waarbij een allergeen histamine vrijzet, wat een sterke constrictie van de bronchi veroorzaakt.",
+  "tand": false,
+  "concepten": [
+   "longaandoeningen"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H8:longfibrose",
+  "hoofdstuk": "BT8",
+  "sectie": "8.7 Ademhalingsaandoeningen",
+  "term": "Longfibrose",
+  "definitie": "Restrictieve aandoening waarbij het longweefsel dikker en stijver wordt: grotere diffusieafstand en moeilijkere inademing.",
+  "tand": false,
+  "concepten": [
+   "longaandoeningen"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H9:gastrovasculaire-holte",
+  "hoofdstuk": "BT9",
+  "sectie": "9.1 Open en gesloten circulatiestelsel",
+  "term": "Gastrovasculaire holte",
+  "definitie": "De verteringsholte van neteldieren en platwormen; bij platwormen vertakt ze zo sterk dat ze elke cel bereikt, zodat geen circulatiestelsel nodig is.",
+  "tand": false,
+  "concepten": [
+   "circulatiestelsel"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H9:open-circulatiestelsel",
+  "hoofdstuk": "BT9",
+  "sectie": "9.1 Open en gesloten circulatiestelsel",
+  "term": "Open circulatiestelsel",
+  "definitie": "Circulatiestelsel (meeste weekdieren, geleedpotigen) waarin een buisvormig hart de hemolymfe in lichaamsholten pompt, waar ze rechtstreeks tussen de weefsels stroomt; geen capillairen.",
+  "tand": false,
+  "concepten": [
+   "circulatiestelsel"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H9:hemolymfe",
+  "hoofdstuk": "BT9",
+  "sectie": "9.1 Open en gesloten circulatiestelsel",
+  "term": "Hemolymfe",
+  "definitie": "De circulerende vloeistof in een open circulatiestelsel, die via kanalen in lichaamsholten rechtstreeks tussen de weefsels stroomt.",
+  "tand": false,
+  "concepten": [
+   "circulatiestelsel"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H9:gesloten-circulatiestelsel",
+  "hoofdstuk": "BT9",
+  "sectie": "9.1 Open en gesloten circulatiestelsel",
+  "term": "Gesloten circulatiestelsel",
+  "definitie": "Circulatiestelsel (ringwormen, alle vertebraten) waarin het bloed altijd in een gesloten buizenstelsel blijft, van het hart weg en ernaar terug.",
+  "tand": false,
+  "concepten": [
+   "circulatiestelsel"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H9:tweekamerhart",
+  "hoofdstuk": "BT9",
+  "sectie": "9.2 De evolutie van het hart",
+  "term": "Tweekamerhart",
+  "definitie": "Het hart van een vis: sinus venosus en atrium verzamelen het bloed, ventrikel en conus arteriosus pompen het; hoort bij een enkele bloedsomloop.",
+  "tand": false,
+  "concepten": [
+   "evolutie-hart"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H9:sinus-venosus",
+  "hoofdstuk": "BT9",
+  "sectie": "9.2 De evolutie van het hart",
+  "term": "Sinus venosus",
+  "definitie": "Structuur van het vissenhart die het terugkerende bloed verzamelt; bij vogels en zoogdieren is hij opgegaan in de wand van het rechter atrium als de sinoatriale knoop.",
+  "tand": false,
+  "concepten": [
+   "evolutie-hart",
+   "pacemaker"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H9:kleine-pulmonale-bloedsomloop",
+  "hoofdstuk": "BT9",
+  "sectie": "9.2 De evolutie van het hart",
+  "term": "Kleine (pulmonale) bloedsomloop",
+  "definitie": "Het circuit hart → longen → hart.",
+  "tand": false,
+  "concepten": [
+   "bloedsomloop"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H9:grote-systemische-bloedsomloop",
+  "hoofdstuk": "BT9",
+  "sectie": "9.2 De evolutie van het hart",
+  "term": "Grote (systemische) bloedsomloop",
+  "definitie": "Het circuit hart → lichaam → hart.",
+  "tand": false,
+  "concepten": [
+   "bloedsomloop"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H9:atrioventriculaire-kleppen",
+  "hoofdstuk": "BT9",
+  "sectie": "Kleppen en hartcyclus",
+  "term": "Atrioventriculaire kleppen",
+  "definitie": "De kleppen tussen atria en ventrikels: rechts de tricuspidalisklep, links de mitralisklep; ze sluiten aan het begin van de systole ('lub').",
+  "tand": false,
+  "concepten": [
+   "hartkleppen"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H9:mitralisklep",
+  "hoofdstuk": "BT9",
+  "sectie": "Kleppen en hartcyclus",
+  "term": "Mitralisklep",
+  "definitie": "De AV-klep (bicuspidalis) tussen linker atrium en linker ventrikel; kan na een tandheelkundige ingreep door mondbacteriën beschadigd raken, waardoor bloed terugvloeit naar het linker atrium.",
+  "tand": true,
+  "concepten": [
+   "hartkleppen",
+   "mitralisklep"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H9:semilunaire-kleppen",
+  "hoofdstuk": "BT9",
+  "sectie": "Kleppen en hartcyclus",
+  "term": "Semilunaire kleppen",
+  "definitie": "De halvemaanvormige kleppen aan de uitgang van de ventrikels (pulmonalisklep en aortaklep); ze sluiten als de ventrikels ontspannen ('dub').",
+  "tand": false,
+  "concepten": [
+   "hartkleppen"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H9:diastole",
+  "hoofdstuk": "BT9",
+  "sectie": "Kleppen en hartcyclus",
+  "term": "Diastole",
+  "definitie": "De fase van de hartcyclus waarin de ventrikels ontspannen en zich vullen; op het einde leveren de atria de laatste ±20% van de vulling.",
+  "tand": false,
+  "concepten": [
+   "hartcyclus"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H9:systole",
+  "hoofdstuk": "BT9",
+  "sectie": "Kleppen en hartcyclus",
+  "term": "Systole",
+  "definitie": "De fase waarin de ventrikels samentrekken: de AV-kleppen sluiten en zodra de ventrikeldruk hoger is dan de aortadruk, wordt het bloed uitgepompt.",
+  "tand": false,
+  "concepten": [
+   "hartcyclus"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H9:autoritmische-cellen",
+  "hoofdstuk": "BT9",
+  "sectie": "De pacemaker: het hart klopt vanzelf",
+  "term": "Autoritmische cellen",
+  "definitie": "Pacemakercellen van het hart die spontaan depolariseren; de groep met het snelste ritme zet alles in gang.",
+  "tand": false,
+  "concepten": [
+   "pacemaker"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H9:sinoatriale-knoop",
+  "hoofdstuk": "BT9",
+  "sectie": "De pacemaker: het hart klopt vanzelf",
+  "term": "Sinoatriale knoop",
+  "definitie": "De belangrijkste groep autoritmische cellen in het rechter atrium, met het hoogste ritme: de pacemaker van het hart.",
+  "tand": false,
+  "concepten": [
+   "pacemaker",
+   "geleiding-hart"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H9:atrioventriculaire-knoop",
+  "hoofdstuk": "BT9",
+  "sectie": "De pacemaker: het hart klopt vanzelf",
+  "term": "Atrioventriculaire knoop",
+  "definitie": "De knoop waarlangs de depolarisatie van de atria naar de ventrikels moet; hij geeft een korte vertraging zodat de atria zich volledig kunnen ledigen.",
+  "tand": false,
+  "concepten": [
+   "geleiding-hart"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H9:bundel-van-his",
+  "hoofdstuk": "BT9",
+  "sectie": "De pacemaker: het hart klopt vanzelf",
+  "term": "Bundel van His",
+  "definitie": "De AV-bundel die de prikkel van de AV-knoop via de linker en rechter bundeltakken langs het septum naar de ventrikels geleidt.",
+  "tand": false,
+  "concepten": [
+   "geleiding-hart"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H9:purkinjevezels",
+  "hoofdstuk": "BT9",
+  "sectie": "De pacemaker: het hart klopt vanzelf",
+  "term": "Purkinjevezels",
+  "definitie": "Gespecialiseerde spiercellen (geen zenuwcellen) die de prikkel zeer snel door de ventrikels geleiden.",
+  "tand": false,
+  "concepten": [
+   "geleiding-hart"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H9:elektrocardiogram",
+  "hoofdstuk": "BT9",
+  "sectie": "De pacemaker: het hart klopt vanzelf",
+  "term": "Elektrocardiogram",
+  "definitie": "Registratie (ECG, EKG) van de elektrische activiteit van het hart.",
+  "tand": false,
+  "concepten": [
+   "geleiding-hart"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H9:capillair",
+  "hoofdstuk": "BT9",
+  "sectie": "9.4 De bloedvaten",
+  "term": "Capillair",
+  "definitie": "Bloedvat waarvan de wand uit één laag endotheelcellen met een basale membraan bestaat; zeer doorlaatbaar, hier gebeurt de uitwisseling met het interstitieel vocht.",
+  "tand": false,
+  "concepten": [
+   "bloedvaten"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H9:sinusoide-capillairen",
+  "hoofdstuk": "BT9",
+  "sectie": "9.4 De bloedvaten",
+  "term": "Sinusoïde capillairen",
+  "definitie": "Capillairen met grote openingen, waar veel uitwisseling nodig is, zoals in de lever.",
+  "tand": false,
+  "concepten": [
+   "bloedvaten"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H9:vasoconstrictie",
+  "hoofdstuk": "BT9",
+  "sectie": "Vasoconstrictie, vasodilatatie en precapillaire sfincters",
+  "term": "Vasoconstrictie",
+  "definitie": "Het samentrekken van de gladde spierlaag van een bloedvat: de weerstand stijgt en de bloedstroom daalt; chronisch kan dat tot hypertensie leiden.",
+  "tand": false,
+  "concepten": [
+   "vasoconstrictie",
+   "bloeddruk"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H9:vasodilatatie",
+  "hoofdstuk": "BT9",
+  "sectie": "Vasoconstrictie, vasodilatatie en precapillaire sfincters",
+  "term": "Vasodilatatie",
+  "definitie": "Het ontspannen van de gladde spierlaag van een bloedvat: meer doorbloeding, lagere weerstand en dus lagere bloeddruk.",
+  "tand": false,
+  "concepten": [
+   "vasodilatatie",
+   "bloeddruk"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H9:precapillaire-sfincters",
+  "hoofdstuk": "BT9",
+  "sectie": "Vasoconstrictie, vasodilatatie en precapillaire sfincters",
+  "term": "Precapillaire sfincters",
+  "definitie": "Kringspieren die de bloedstroom door een capillair netwerk regelen; dicht stroomt het bloed alleen via een doorstroomkanaal, open wordt het hele netwerk doorbloed.",
+  "tand": false,
+  "concepten": [
+   "precapillaire-sfincters"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H9:veneuze-pomp",
+  "hoofdstuk": "BT9",
+  "sectie": "De veneuze pomp",
+  "term": "Veneuze pomp",
+  "definitie": "Het terugduwen van veneus bloed naar het hart door samentrekkende skeletspieren rond de venen, waarbij kleppen terugvloei beletten.",
+  "tand": false,
+  "concepten": [
+   "veneuze-pomp"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H9:hydrostatische-druk",
+  "hoofdstuk": "BT9",
+  "sectie": "9.5 Vochtuitwisseling in de capillairen, lymfe en oedeem",
+  "term": "Hydrostatische druk",
+  "definitie": "De bloeddruk in de capillairen, die vocht naar buiten duwt.",
+  "tand": false,
+  "concepten": [
+   "capillaire-uitwisseling"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H9:osmotische-druk",
+  "hoofdstuk": "BT9",
+  "sectie": "9.5 Vochtuitwisseling in de capillairen, lymfe en oedeem",
+  "term": "Osmotische druk van het plasma (in de capillairen)",
+  "definitie": "De druk bepaald door plasma-eiwitten (vooral albumine), die te groot zijn om door de capillairwand te gaan en vocht terug naar binnen trekken.",
+  "tand": false,
+  "concepten": [
+   "capillaire-uitwisseling"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H9:lymfe",
+  "hoofdstuk": "BT9",
+  "sectie": "Het lymfatisch systeem",
+  "term": "Lymfe",
+  "definitie": "Het overschot aan interstitieel vocht (zonder cellen), opgevangen door blind eindigende lymfecapillairen en teruggevoerd naar het bloed.",
+  "tand": false,
+  "concepten": [
+   "lymfe"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H9:lymfeknopen",
+  "hoofdstuk": "BT9",
+  "sectie": "Het lymfatisch systeem",
+  "term": "Lymfeknopen",
+  "definitie": "Knopen langs de lymfevaten waar veel immuuncellen 'de wacht houden'.",
+  "tand": false,
+  "concepten": [
+   "lymfe",
+   "immuniteit"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H9:oedeem",
+  "hoofdstuk": "BT9",
+  "sectie": "Oedeem",
+  "term": "Oedeem",
+  "definitie": "Overmatige ophoping van vocht in de weefsels, doordat meer vocht uit de capillairen treedt dan er afgevoerd wordt.",
+  "tand": false,
+  "concepten": [
+   "oedeem"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H9:kwashiorkor",
+  "hoofdstuk": "BT9",
+  "sectie": "Oedeem",
+  "term": "Kwashiorkor",
+  "definitie": "Ondervoeding met te weinig plasma-eiwitten, waardoor de osmotische druk daalt en oedeem ontstaat (hongeroedeem).",
+  "tand": false,
+  "concepten": [
+   "oedeem",
+   "kwashiorkor"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H9:elefantiasis",
+  "hoofdstuk": "BT9",
+  "sectie": "Oedeem",
+  "term": "Elefantiasis",
+  "definitie": "Oedeem door belemmerde lymfeafvoer, doordat filariaparasieten de lymfevaten verstoppen.",
+  "tand": false,
+  "concepten": [
+   "oedeem",
+   "lymfe"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H9:atherosclerose",
+  "hoofdstuk": "BT9",
+  "sectie": "9.6 Cardiovasculaire aandoeningen",
+  "term": "Atherosclerose",
+  "definitie": "Aderverkalking: ophoping van vetachtig materiaal (cholesterol, fibrine, celafbraak) en glad spierweefsel in de vaatwand, waardoor vaten nauwer worden en de weerstand stijgt.",
+  "tand": false,
+  "concepten": [
+   "atherosclerose"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H9:arteriosclerose",
+  "hoofdstuk": "BT9",
+  "sectie": "9.6 Cardiovasculaire aandoeningen",
+  "term": "Arteriosclerose",
+  "definitie": "Verharding van de arteriën door kalkafzetting (Ca²⁺).",
+  "tand": false,
+  "concepten": [
+   "atherosclerose"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H9:infarct",
+  "hoofdstuk": "BT9",
+  "sectie": "9.6 Cardiovasculaire aandoeningen",
+  "term": "Infarct",
+  "definitie": "Afsterven van weefsel doordat een trombose de enige arterietak van een gebied blokkeert, vooral in hart (myocardinfarct) en hersenen (herseninfarct).",
+  "tand": false,
+  "concepten": [
+   "infarct"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H9:cardiale-output",
+  "hoofdstuk": "BT9",
+  "sectie": "Cardiale output",
+  "term": "Cardiale output",
+  "definitie": "Het minutenvolume: het bloedvolume dat de ventrikels per minuut uitpompen (slagvolume × hartfrequentie), in rust ±5 L/min.",
+  "tand": false,
+  "concepten": [
+   "cardiale-output"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H9:slagvolume",
+  "hoofdstuk": "BT9",
+  "sectie": "Cardiale output",
+  "term": "Slagvolume",
+  "definitie": "Het bloedvolume dat per hartslag wordt uitgepompt (mL/slag).",
+  "tand": false,
+  "concepten": [
+   "cardiale-output"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H9:systolische-druk",
+  "hoofdstuk": "BT9",
+  "sectie": "Bloeddruk meten",
+  "term": "Systolische druk",
+  "definitie": "De piekdruk in de arteriën wanneer de ventrikels samentrekken; normaal ±120 mmHg.",
+  "tand": false,
+  "concepten": [
+   "bloeddruk-meten"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H9:diastolische-druk",
+  "hoofdstuk": "BT9",
+  "sectie": "Bloeddruk meten",
+  "term": "Diastolische druk",
+  "definitie": "De minimumdruk in de arteriën tussen de slagen, wanneer de ventrikels ontspannen; normaal ±75 mmHg.",
+  "tand": false,
+  "concepten": [
+   "bloeddruk-meten"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H9:hypertensie",
+  "hoofdstuk": "BT9",
+  "sectie": "Bloeddruk meten",
+  "term": "Hypertensie",
+  "definitie": "Te hoge bloeddruk, vanaf ongeveer 150/90 mmHg.",
+  "tand": false,
+  "concepten": [
+   "bloeddruk"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H9:baroreceptoren",
+  "hoofdstuk": "BT9",
+  "sectie": "Regeling van de bloeddruk",
+  "term": "Baroreceptoren",
+  "definitie": "Mechanoreceptoren in de aortaboog en de sinus caroticus die de bloeddruk waarnemen.",
+  "tand": false,
+  "concepten": [
+   "baroreflex"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H9:cardiaal-centrum",
+  "hoofdstuk": "BT9",
+  "sectie": "Regeling van de bloeddruk",
+  "term": "Cardiaal centrum",
+  "definitie": "Het centrum in de medulla oblongata (met een cardio-acceleratorisch en een cardio-inhibitorisch deel) dat hartritme en slagvolume regelt.",
+  "tand": false,
+  "concepten": [
+   "baroreflex"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H9:baroreceptorreflex",
+  "hoofdstuk": "BT9",
+  "sectie": "Regeling van de bloeddruk",
+  "term": "Baroreceptorreflex",
+  "definitie": "Snelle neurale negatieve feedbacklus die via het autonoom zenuwstelsel de bloeddruk constant houdt.",
+  "tand": false,
+  "concepten": [
+   "baroreflex",
+   "bloeddruk"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H9:stikstofmonoxide",
+  "hoofdstuk": "BT9",
+  "sectie": "Regeling van de bloeddruk",
+  "term": "Stikstofmonoxide",
+  "definitie": "Stof (NO) gemaakt door endotheelcellen die de gladde spiercellen laat ontspannen, wat vasodilatatie geeft.",
+  "tand": false,
+  "concepten": [
+   "vasodilatatie"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H10:pathogeen",
+  "hoofdstuk": "BT10",
+  "sectie": "Waar dit hoofdstuk over gaat",
+  "term": "Pathogeen",
+  "definitie": "Een ziekteverwekker: bacterie, virus, schimmel, protist of parasiet.",
+  "tand": false,
+  "concepten": [
+   "immuniteit"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H10:antistof",
+  "hoofdstuk": "BT10",
+  "sectie": "Waar dit hoofdstuk over gaat",
+  "term": "Antistof",
+  "definitie": "Een antilichaam: wat het lichaam aanmaakt en wat met het antigen reageert.",
+  "tand": false,
+  "concepten": [
+   "antilichaam"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H10:hematocriet",
+  "hoofdstuk": "BT10",
+  "sectie": "10.1 Samenstelling van het bloed",
+  "term": "Hematocriet",
+  "definitie": "Het aandeel van de rode bloedcellen in het totale bloedvolume.",
+  "tand": false,
+  "concepten": [
+   "rode-bloedcellen"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H10:serum",
+  "hoofdstuk": "BT10",
+  "sectie": "10.1 Samenstelling van het bloed",
+  "term": "Serum",
+  "definitie": "Plasma zonder fibrinogeen.",
+  "tand": false,
+  "concepten": [
+   "plasma"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H10:erytropoetine",
+  "hoofdstuk": "BT10",
+  "sectie": "De bloedcellen",
+  "term": "Erytropoëtine",
+  "definitie": "Hormoon (EPO) uit de nier dat bij zuurstoftekort de aanmaak van rode bloedcellen in het rode beenmerg stimuleert.",
+  "tand": false,
+  "concepten": [
+   "epo",
+   "rode-bloedcellen"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H10:neutrofiel",
+  "hoofdstuk": "BT10",
+  "sectie": "De bloedcellen",
+  "term": "Neutrofiel",
+  "definitie": "De meest voorkomende witte bloedcel (50–70%), die fagocyteert en als eerste op de plaats van infectie aankomt; kortlevend.",
+  "tand": false,
+  "concepten": [
+   "neutrofiel"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H10:basofiel",
+  "hoofdstuk": "BT10",
+  "sectie": "De bloedcellen",
+  "term": "Basofiel",
+  "definitie": "Myeloïde witte bloedcel (met de mestcel in de weefsels) die de ontstekingsreactie uitlokt met histamine en prostaglandines.",
+  "tand": false,
+  "concepten": [
+   "witte-bloedcellen",
+   "ontsteking"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H10:diapedese",
+  "hoofdstuk": "BT10",
+  "sectie": "De bloedcellen",
+  "term": "Diapedese",
+  "definitie": "Het verlaten van het bloed door witte bloedcellen tussen de endotheelcellen door.",
+  "tand": false,
+  "concepten": [
+   "witte-bloedcellen"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H10:trombine",
+  "hoofdstuk": "BT10",
+  "sectie": "Bloedstolling",
+  "term": "Trombine",
+  "definitie": "Enzym, ontstaan uit protrombine, dat oplosbaar fibrinogeen omzet in onoplosbaar fibrine.",
+  "tand": false,
+  "concepten": [
+   "bloedstolling"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H10:plasmine",
+  "hoofdstuk": "BT10",
+  "sectie": "Bloedstolling",
+  "term": "Plasmine",
+  "definitie": "Enzym, ontstaan uit plasminogeen, dat fibrine afbreekt zodat de klonter weer oplost.",
+  "tand": false,
+  "concepten": [
+   "bloedstolling"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H10:trombose",
+  "hoofdstuk": "BT10",
+  "sectie": "Bloedstolling",
+  "term": "Trombose",
+  "definitie": "Een ongewenste klonter in een bloedvat.",
+  "tand": false,
+  "concepten": [
+   "bloedstolling"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H10:lysozym",
+  "hoofdstuk": "BT10",
+  "sectie": "Eerste afweer: natuurlijke barrières",
+  "term": "Lysozym",
+  "definitie": "Antimicrobieel eiwit dat de bacteriewand aantast, o.a. aanwezig in speeksel en op de huid.",
+  "tand": true,
+  "concepten": [
+   "barrieres"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H10:toll-like-receptoren",
+  "hoofdstuk": "BT10",
+  "sectie": "Herkenning van pathogenen",
+  "term": "Toll-like receptoren",
+  "definitie": "Receptoren (TLR's, 11 verschillende) op witte bloedcellen en epitheelcellen die elk een klasse typische pathogene molecules herkennen.",
+  "tand": false,
+  "concepten": [
+   "herkenning"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H10:cytokines",
+  "hoofdstuk": "BT10",
+  "sectie": "Herkenning van pathogenen",
+  "term": "Cytokines",
+  "definitie": "Kortlevende 'alarmmolecules' die andere immuuncellen activeren, ook lymfocyten.",
+  "tand": false,
+  "concepten": [
+   "cytokines"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H10:interferonen",
+  "hoofdstuk": "BT10",
+  "sectie": "Herkenning van pathogenen",
+  "term": "Interferonen",
+  "definitie": "Typische cytokines van het aangeboren systeem; type I werkt lokaal bij een virusaanval en remt de RNA- en eiwitsynthese van buurcellen.",
+  "tand": false,
+  "concepten": [
+   "cytokines"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H10:macrofaag",
+  "hoofdstuk": "BT10",
+  "sectie": "Cellen van het aangeboren systeem",
+  "term": "Macrofaag",
+  "definitie": "'Grote eter': langlevende fagocyt die ontstaat uit monocyten die naar het weefsel gaan; ruimt ook dode cellen en stofdeeltjes op.",
+  "tand": false,
+  "concepten": [
+   "fagocytose"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H10:nk-cel",
+  "hoofdstuk": "BT10",
+  "sectie": "Cellen van het aangeboren systeem",
+  "term": "NK-cel",
+  "definitie": "Natural killer-cel die virusgeïnfecteerde en tumorcellen doodt met perforines en granzymen (apoptose), zonder fagocytose.",
+  "tand": false,
+  "concepten": [
+   "nk-cel"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H10:acute-faserespons",
+  "hoofdstuk": "BT10",
+  "sectie": "De ontstekingsreactie",
+  "term": "Acute-faserespons",
+  "definitie": "Systemische reactie bij een grotere infectie: IL-1 van macrofagen geeft via de hypothalamus koorts, en de lever zet acute-fase-eiwitten vrij.",
+  "tand": false,
+  "concepten": [
+   "ontsteking"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H10:complementsysteem",
+  "hoofdstuk": "BT10",
+  "sectie": "Het complementsysteem",
+  "term": "Complementsysteem",
+  "definitie": "Een verzameling van ±30 eiwitten die inactief in het bloed circuleren en, eens geactiveerd, bacteriën doen barsten, opsoniseren en ontsteking bevorderen.",
+  "tand": false,
+  "concepten": [
+   "complement"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H10:opsonisatie",
+  "hoofdstuk": "BT10",
+  "sectie": "Het complementsysteem",
+  "term": "Opsonisatie",
+  "definitie": "Het bedekken of 'merken' van pathogenen (door complement of antilichamen), zodat ze efficiënter gefagocyteerd worden.",
+  "tand": false,
+  "concepten": [
+   "complement",
+   "fagocytose"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H10:sepsis",
+  "hoofdstuk": "BT10",
+  "sectie": "Sepsis",
+  "term": "Sepsis",
+  "definitie": "'Bloedvergiftiging': een ontspoorde ontstekingsreactie, meestal door bacteriën in de bloedbaan, waarbij alle organen tegelijk ontsteken.",
+  "tand": false,
+  "concepten": [
+   "sepsis"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H10:verworven-immuniteit",
+  "hoofdstuk": "BT10",
+  "sectie": "10.4 Het verworven immuunsysteem",
+  "term": "Verworven immuniteit",
+  "definitie": "Specifieke afweer die tot stand komt na contact met een antigen en een geheugen vastlegt, zodat een nieuw contact een snellere en sterkere respons geeft.",
+  "tand": false,
+  "concepten": [
+   "verworven-immuniteit"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H10:antigen",
+  "hoofdstuk": "BT10",
+  "sectie": "Antigen en epitoop",
+  "term": "Antigen",
+  "definitie": "Een molecule dat een specifieke immuunrespons opwekt; grote, lichaamsvreemde eiwitten zijn de beste antigenen.",
+  "tand": false,
+  "concepten": [
+   "antigen"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H10:epitoop",
+  "hoofdstuk": "BT10",
+  "sectie": "Antigen en epitoop",
+  "term": "Epitoop",
+  "definitie": "Een klein stukje van een antigen (antigene determinant) dat specifiek herkend wordt door één antilichaam of één receptor.",
+  "tand": false,
+  "concepten": [
+   "epitoop",
+   "antigen"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H10:malt",
+  "hoofdstuk": "BT10",
+  "sectie": "Lymfocyten: B-cellen en T-cellen",
+  "term": "MALT",
+  "definitie": "Mucosa-associated lymphoid tissue (amandelen, appendix, follikels onder de slijmvliezen): secundair immuunorgaan van de slijmvliezen.",
+  "tand": true,
+  "concepten": [
+   "immuunorganen"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H10:mhc",
+  "hoofdstuk": "BT10",
+  "sectie": "MHC: de vingerafdruk van \"zelf\"",
+  "term": "MHC",
+  "definitie": "Major histocompatibility complex: zeer polymorfe glycoproteïnen op het celoppervlak (bij de mens HLA) die als een vingerafdruk 'zelf' aanduiden.",
+  "tand": false,
+  "concepten": [
+   "mhc"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H10:klonale-selectie",
+  "hoofdstuk": "BT10",
+  "sectie": "Klonale selectie en geheugen",
+  "term": "Klonale selectie",
+  "definitie": "Alleen de lymfocyt met de passende receptor wordt geactiveerd en deelt tot een kloon van identieke cellen.",
+  "tand": false,
+  "concepten": [
+   "klonale-selectie"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H10:geheugencel",
+  "hoofdstuk": "BT10",
+  "sectie": "Klonale selectie en geheugen",
+  "term": "Geheugencel",
+  "definitie": "Lymfocyt uit een kloon die jarenlang aanwezig blijft en bij een nieuw contact snel een nieuwe kloon vormt.",
+  "tand": false,
+  "concepten": [
+   "klonale-selectie",
+   "immuunrespons"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H10:cytotoxische-t-cel",
+  "hoofdstuk": "BT10",
+  "sectie": "Celgemedieerde immuniteit: T-cellen",
+  "term": "Cytotoxische T-cel",
+  "definitie": "T-cel met CD8 die antigen op MHC klasse I herkent en virusgeïnfecteerde en kankercellen doodt met perforines en granzymen.",
+  "tand": false,
+  "concepten": [
+   "t-cellen"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H10:helper-t-cel",
+  "hoofdstuk": "BT10",
+  "sectie": "Celgemedieerde immuniteit: T-cellen",
+  "term": "Helper-T-cel",
+  "definitie": "T-cel met CD4 die antigen op MHC klasse II herkent en met cytokines B-cellen en macrofagen activeert; de spil van het immuunsysteem.",
+  "tand": false,
+  "concepten": [
+   "t-cellen"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H10:graft-versus-host-reactie",
+  "hoofdstuk": "BT10",
+  "sectie": "Celgemedieerde immuniteit: T-cellen",
+  "term": "Graft-versus-host-reactie",
+  "definitie": "Levensbedreigende reactie waarbij het meegekomen immuunsysteem van de donor (bv. na beenmergtransplantatie) het lichaam van de ontvanger aanvalt.",
+  "tand": false,
+  "concepten": [
+   "transplantatie"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H10:plasmacel",
+  "hoofdstuk": "BT10",
+  "sectie": "Humorale immuniteit: B-cellen en antilichamen",
+  "term": "Plasmacel",
+  "definitie": "Geactiveerde B-cel met veel ruw ER die antilichamen secreteert met dezelfde specificiteit als de receptor van de oorspronkelijke B-cel.",
+  "tand": false,
+  "concepten": [
+   "antilichaam"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H10:fc-deel",
+  "hoofdstuk": "BT10",
+  "sectie": "Humorale immuniteit: B-cellen en antilichamen",
+  "term": "Fc-deel",
+  "definitie": "De stam van het antilichaam: de constante regio, die de klasse van het antilichaam bepaalt.",
+  "tand": false,
+  "concepten": [
+   "antilichaam"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H10:iga",
+  "hoofdstuk": "BT10",
+  "sectie": "Humorale immuniteit: B-cellen en antilichamen",
+  "term": "IgA",
+  "definitie": "Dimeer antilichaam in secreties zoals tranen, speeksel, slijm en moedermelk; beschermt de slijmvliezen.",
+  "tand": true,
+  "concepten": [
+   "iga",
+   "antilichaam"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H10:ige",
+  "hoofdstuk": "BT10",
+  "sectie": "Humorale immuniteit: B-cellen en antilichamen",
+  "term": "IgE",
+  "definitie": "Antilichaam dat op mestcellen en basofielen bindt; afweer tegen parasieten en verantwoordelijk voor allergie.",
+  "tand": false,
+  "concepten": [
+   "allergie",
+   "antilichaam"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H10:passieve-immuniteit",
+  "hoofdstuk": "BT10",
+  "sectie": "Actieve en passieve immuniteit",
+  "term": "Passieve immuniteit",
+  "definitie": "Bescherming door kant-en-klare antilichamen (placenta, moedermelk, antiserum), zonder geheugencellen.",
+  "tand": false,
+  "concepten": [
+   "passieve-immuniteit"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H10:dna-herschikking",
+  "hoofdstuk": "BT10",
+  "sectie": "10.5 De diversiteit van antilichamen: DNA-herschikking",
+  "term": "DNA-herschikking",
+  "definitie": "Het willekeurig koppelen van één V-, één D- en één J-segment in het DNA tijdens de rijping van een B-cel, wat een unieke variabele regio geeft.",
+  "tand": false,
+  "concepten": [
+   "dna-herschikking"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H10:immunologische-tolerantie",
+  "hoofdstuk": "BT10",
+  "sectie": "Auto-immuniteit",
+  "term": "Immunologische tolerantie",
+  "definitie": "Het normaal niet reageren van het lichaam op lichaamseigen stoffen.",
+  "tand": false,
+  "concepten": [
+   "auto-immuniteit"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H10:allergeen",
+  "hoofdstuk": "BT10",
+  "sectie": "Allergie (overgevoeligheid)",
+  "term": "Allergeen",
+  "definitie": "Een onschuldige stof (graspollen, pinda's, antibiotica) waartegen een overdreven immuunreactie ontstaat.",
+  "tand": false,
+  "concepten": [
+   "allergie"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H10:anafylactische-shock",
+  "hoofdstuk": "BT10",
+  "sectie": "Allergie (overgevoeligheid)",
+  "term": "Anafylactische shock",
+  "definitie": "Systemische anafylaxie waarbij de vaten in meerdere organen tegelijk lekken en de bloeddruk sterk zakt; levensbedreigend.",
+  "tand": false,
+  "concepten": [
+   "allergie"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H10:hyposensitisatie",
+  "hoofdstuk": "BT10",
+  "sectie": "Allergie (overgevoeligheid)",
+  "term": "Hyposensitisatie",
+  "definitie": "Langdurig het allergeen in lage dosis toedienen, zodat het immuunsysteem omschakelt van IgE- naar IgG-productie.",
+  "tand": false,
+  "concepten": [
+   "allergie"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H10:rhesusfactor",
+  "hoofdstuk": "BT10",
+  "sectie": "Bloedgroepen en rhesusfactor (cursus)",
+  "term": "Rhesusfactor",
+  "definitie": "Bloedantigen dat aanwezig (Rh⁺) of afwezig (Rh⁻) is; een Rh⁻-persoon maakt na contact met Rh⁺-bloed antilichamen.",
+  "tand": false,
+  "concepten": [
+   "rhesusfactor"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H10:monoklonaal-antilichaam",
+  "hoofdstuk": "BT10",
+  "sectie": "Monoklonale en polyklonale antilichamen",
+  "term": "Monoklonaal antilichaam",
+  "definitie": "Antilichaam gericht tegen één epitoop, gemaakt door hybridomacellen.",
+  "tand": false,
+  "concepten": [
+   "monoklonaal"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H10:hybridomacel",
+  "hoofdstuk": "BT10",
+  "sectie": "Monoklonale en polyklonale antilichamen",
+  "term": "Hybridomacel",
+  "definitie": "Fusie van een B-lymfocyt uit de milt met een myelomacel, die eindeloos deelt en één specifiek antilichaam maakt.",
+  "tand": false,
+  "concepten": [
+   "monoklonaal"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H11:heterotroof",
+  "hoofdstuk": "BT11",
+  "sectie": "Waar dit hoofdstuk over gaat",
+  "term": "Heterotroof",
+  "definitie": "Organische moleculen niet zelf kunnen maken en ze uit ander leven moeten halen, zoals dieren (in tegenstelling tot autotrofe planten).",
+  "tand": false,
+  "concepten": [
+   "voeding"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H11:onvolledig-spijsverteringsstelsel",
+  "hoofdstuk": "BT11",
+  "sectie": "11.1 Algemene principes",
+  "term": "Onvolledig spijsverteringsstelsel",
+  "definitie": "Stelsel met één opening die tegelijk mond en anus is (neteldieren, parasitaire platwormen).",
+  "tand": false,
+  "concepten": [
+   "bouw-spijsvertering"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H11:volledig-spijsverteringsstelsel",
+  "hoofdstuk": "BT11",
+  "sectie": "11.1 Algemene principes",
+  "term": "Volledig spijsverteringsstelsel",
+  "definitie": "Stelsel met een mond en een anus, waarin het voedsel in één richting gaat zodat elk deel zich kan specialiseren.",
+  "tand": false,
+  "concepten": [
+   "bouw-spijsvertering"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H11:ingestie",
+  "hoofdstuk": "BT11",
+  "sectie": "11.1 Algemene principes",
+  "term": "Ingestie",
+  "definitie": "Voedselopname, eventueel met tijdelijke opslag en fysische fragmentatie (tanden, spiermaag).",
+  "tand": true,
+  "concepten": [
+   "stappen-vertering"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H11:digestie",
+  "hoofdstuk": "BT11",
+  "sectie": "11.1 Algemene principes",
+  "term": "Digestie",
+  "definitie": "Chemische vertering door hydrolysereacties van enzymen, die opneembare bouwstenen vrijzetten.",
+  "tand": false,
+  "concepten": [
+   "stappen-vertering"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H11:absorptie",
+  "hoofdstuk": "BT11",
+  "sectie": "11.1 Algemene principes",
+  "term": "Absorptie",
+  "definitie": "Het opnemen van de bouwstenen vanuit het darmlumen door het epitheel naar het bloed of de lymfe.",
+  "tand": false,
+  "concepten": [
+   "stappen-vertering",
+   "absorptie"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H11:mucosa",
+  "hoofdstuk": "BT11",
+  "sectie": "11.2 Bouw van het spijsverteringsstelsel bij vertebraten",
+  "term": "Mucosa",
+  "definitie": "Binnenste laag van de wand van het spijsverteringskanaal: het epitheel dat het lumen bekleedt, vaak sterk geplooid.",
+  "tand": false,
+  "concepten": [
+   "wand-darm"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H11:muscularis",
+  "hoofdstuk": "BT11",
+  "sectie": "11.2 Bouw van het spijsverteringsstelsel bij vertebraten",
+  "term": "Muscularis",
+  "definitie": "Laag van de darmwand met twee lagen gladde spieren, een circulaire en een longitudinale.",
+  "tand": false,
+  "concepten": [
+   "wand-darm"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H11:peristaltiek",
+  "hoofdstuk": "BT11",
+  "sectie": "11.2 Bouw van het spijsverteringsstelsel bij vertebraten",
+  "term": "Peristaltiek",
+  "definitie": "Gecoördineerde contracties van de circulaire en longitudinale spierlagen die het voedsel vooruit duwen.",
+  "tand": false,
+  "concepten": [
+   "peristaltiek"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H11:mucine",
+  "hoofdstuk": "BT11",
+  "sectie": "11.3 Mond en keelholte",
+  "term": "Mucine",
+  "definitie": "Bestanddeel van speeksel dat het voedsel glad maakt, zodat de bol makkelijk doorgeslikt wordt.",
+  "tand": true,
+  "concepten": [
+   "speeksel"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H11:speekselamylase",
+  "hoofdstuk": "BT11",
+  "sectie": "11.3 Mond en keelholte",
+  "term": "Speekselamylase",
+  "definitie": "Enzym in speeksel dat zetmeel gedeeltelijk afbreekt tot maltose.",
+  "tand": true,
+  "concepten": [
+   "speeksel",
+   "koolhydraatvertering"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H11:epiglottis",
+  "hoofdstuk": "BT11",
+  "sectie": "11.3 Mond en keelholte",
+  "term": "Epiglottis",
+  "definitie": "Het strotklepje; bij het slikken wordt de glottis ertegen gedrukt zodat de luchtpijp dicht is.",
+  "tand": true,
+  "concepten": [
+   "slikken"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H11:cardiale-sfincter",
+  "hoofdstuk": "BT11",
+  "sectie": "11.4 Slokdarm en maag",
+  "term": "Cardiale sfincter",
+  "definitie": "Kringspier waar de slokdarm in de maag uitmondt; sluit na de doorgang van de bol zodat maagsap niet terugvloeit.",
+  "tand": false,
+  "concepten": [
+   "maag"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H11:wandcel",
+  "hoofdstuk": "BT11",
+  "sectie": "11.4 Slokdarm en maag",
+  "term": "Wandcel",
+  "definitie": "Pariëtale cel van de maagsapklieren die HCl (pH 1 à 2) en intrinsieke factor maakt.",
+  "tand": false,
+  "concepten": [
+   "maagsap"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H11:hoofdcel",
+  "hoofdstuk": "BT11",
+  "sectie": "11.4 Slokdarm en maag",
+  "term": "Hoofdcel",
+  "definitie": "Cel van de maagsapklieren die pepsinogeen maakt.",
+  "tand": false,
+  "concepten": [
+   "maagsap",
+   "pepsine"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H11:intrinsieke-factor",
+  "hoofdstuk": "BT11",
+  "sectie": "11.4 Slokdarm en maag",
+  "term": "Intrinsieke factor",
+  "definitie": "Stof uit de wandcellen van de maag die nodig is voor de opname van vitamine B12.",
+  "tand": false,
+  "concepten": [
+   "b12"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H11:pepsine",
+  "hoofdstuk": "BT11",
+  "sectie": "11.4 Slokdarm en maag",
+  "term": "Pepsine",
+  "definitie": "Enzym dat in het zure maagmilieu ontstaat uit pepsinogeen en eiwitten knipt tot peptiden.",
+  "tand": false,
+  "concepten": [
+   "pepsine",
+   "eiwitvertering"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H11:chymus",
+  "hoofdstuk": "BT11",
+  "sectie": "11.4 Slokdarm en maag",
+  "term": "Chymus",
+  "definitie": "De brij van voedsel en maagsap die via de pylorische sfincter geleidelijk in het duodenum komt.",
+  "tand": false,
+  "concepten": [
+   "maag"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H11:pernicieuze-anemie",
+  "hoofdstuk": "BT11",
+  "sectie": "11.4 Slokdarm en maag",
+  "term": "Pernicieuze anemie",
+  "definitie": "Bloedarmoede doordat vitamine B12 zonder intrinsieke factor niet opgenomen kan worden.",
+  "tand": false,
+  "concepten": [
+   "b12"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H11:villi",
+  "hoofdstuk": "BT11",
+  "sectie": "11.5 De dunne darm en de geassocieerde klieren",
+  "term": "Villi",
+  "definitie": "Vingervormige uitstulpingen van de darmwand, elk met een bloedcapillair en een lymfecapillair (chylvat).",
+  "tand": false,
+  "concepten": [
+   "darmoppervlak"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H11:microvilli",
+  "hoofdstuk": "BT11",
+  "sectie": "11.5 De dunne darm en de geassocieerde klieren",
+  "term": "Microvilli",
+  "definitie": "Uitstulpingen van het celmembraan van elke darmepitheelcel (de borstelzoom), waarop de borstelzoomenzymen zitten.",
+  "tand": false,
+  "concepten": [
+   "darmoppervlak"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H11:chylvat",
+  "hoofdstuk": "BT11",
+  "sectie": "11.5 De dunne darm en de geassocieerde klieren",
+  "term": "Chylvat",
+  "definitie": "Het lymfecapillair in een villus, dat de chylomicronen opneemt.",
+  "tand": false,
+  "concepten": [
+   "darmoppervlak",
+   "absorptie"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H11:lactase",
+  "hoofdstuk": "BT11",
+  "sectie": "11.5 De dunne darm en de geassocieerde klieren",
+  "term": "Lactase",
+  "definitie": "Borstelzoomenzym dat lactose splitst in galactose en glucose; ontbreekt bij lactose-intolerantie.",
+  "tand": false,
+  "concepten": [
+   "lactose-intolerantie"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H11:pancreassap",
+  "hoofdstuk": "BT11",
+  "sectie": "De pancreas",
+  "term": "Pancreassap",
+  "definitie": "Exocrien product van de pancreas met bicarbonaat en verteringsenzymen (trypsine, chymotrypsine, amylase, lipase, nucleasen).",
+  "tand": false,
+  "concepten": [
+   "pancreas"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H11:trypsine",
+  "hoofdstuk": "BT11",
+  "sectie": "De pancreas",
+  "term": "Trypsine",
+  "definitie": "Endopeptidase uit de pancreas, gesecreteerd als inactief trypsinogeen, dat peptiden in kortere stukken knipt.",
+  "tand": false,
+  "concepten": [
+   "pancreas",
+   "eiwitvertering"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H11:lipase",
+  "hoofdstuk": "BT11",
+  "sectie": "De pancreas",
+  "term": "Lipase",
+  "definitie": "Pancreasenzym dat triglyceriden afbreekt tot vrije vetzuren en monoglyceriden.",
+  "tand": false,
+  "concepten": [
+   "vetvertering",
+   "pancreas"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H11:galzouten",
+  "hoofdstuk": "BT11",
+  "sectie": "De lever en de galblaas",
+  "term": "Galzouten",
+  "definitie": "Amfipatische bestanddelen van gal die als een detergent vetdruppels emulgeren.",
+  "tand": false,
+  "concepten": [
+   "gal",
+   "vetvertering"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H11:bilirubine",
+  "hoofdstuk": "BT11",
+  "sectie": "De lever en de galblaas",
+  "term": "Bilirubine",
+  "definitie": "Galpigment uit de afbraak van hemoglobine van oude rode bloedcellen; kleurt gal en stoelgang, geen rol in de vertering.",
+  "tand": false,
+  "concepten": [
+   "gal"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H11:gluconeogenese",
+  "hoofdstuk": "BT11",
+  "sectie": "De lever en de galblaas",
+  "term": "Gluconeogenese",
+  "definitie": "Het maken van nieuwe glucose uit aminozuren, glycerol of melkzuur, in de lever.",
+  "tand": false,
+  "concepten": [
+   "lever",
+   "bloedglucose"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H11:chylomicronen",
+  "hoofdstuk": "BT11",
+  "sectie": "Jejunum en ileum: de laatste vertering en de absorptie",
+  "term": "Chylomicronen",
+  "definitie": "Triglyceriden met een eiwitmantel, gevormd in de darmepitheelcel, die via het chylvat naar de lymfe gaan.",
+  "tand": false,
+  "concepten": [
+   "absorptie",
+   "vetvertering"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H11:leverpoortader",
+  "hoofdstuk": "BT11",
+  "sectie": "Jejunum en ileum: de laatste vertering en de absorptie",
+  "term": "Leverpoortader",
+  "definitie": "De vena porta, waarin de bloedcapillairen van de darm samenkomen, zodat opgenomen glucose en aminozuren eerst naar de lever gaan.",
+  "tand": false,
+  "concepten": [
+   "absorptie"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H11:cloaca",
+  "hoofdstuk": "BT11",
+  "sectie": "11.6 De dikke darm",
+  "term": "Cloaca",
+  "definitie": "Eén gemeenschappelijke holte voor uitscheiding, voortplanting en darmkanaal bij de meeste niet-zoogdier-vertebraten.",
+  "tand": false,
+  "concepten": [
+   "dikke-darm"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H11:gastrine",
+  "hoofdstuk": "BT11",
+  "sectie": "11.7 Regulatie van de spijsvertering",
+  "term": "Gastrine",
+  "definitie": "Hormoon uit de maag, vrijgezet bij eiwitten, dat de secretie van HCl en pepsinogeen stimuleert.",
+  "tand": false,
+  "concepten": [
+   "hormonen-vertering"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H11:cholecystokinine",
+  "hoofdstuk": "BT11",
+  "sectie": "11.7 Regulatie van de spijsvertering",
+  "term": "Cholecystokinine",
+  "definitie": "CCK: duodenaal hormoon, vrijgezet bij chymus (vetten, eiwitten), dat galblaascontractie en secretie van pancreasenzymen geeft.",
+  "tand": false,
+  "concepten": [
+   "hormonen-vertering",
+   "gal"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H11:secretine",
+  "hoofdstuk": "BT11",
+  "sectie": "11.7 Regulatie van de spijsvertering",
+  "term": "Secretine",
+  "definitie": "Duodenaal hormoon, vrijgezet bij zuur, dat de secretie van bicarbonaat door de pancreas stimuleert.",
+  "tand": false,
+  "concepten": [
+   "hormonen-vertering"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H11:enterogastronen",
+  "hoofdstuk": "BT11",
+  "sectie": "11.7 Regulatie van de spijsvertering",
+  "term": "Enterogastronen",
+  "definitie": "De duodenale hormonen GIP, CCK en secretine, die in het bloed gesecreteerd worden en samen de maag afremmen.",
+  "tand": false,
+  "concepten": [
+   "hormonen-vertering"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H11:ghreline",
+  "hoofdstuk": "BT11",
+  "sectie": "11.8 De neuro-endocriene controle van het eetgedrag",
+  "term": "Ghreline",
+  "definitie": "Hormoon uit de lege maag dat honger opwekt en de maag in beweging zet.",
+  "tand": false,
+  "concepten": [
+   "eetgedrag"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H11:leptine",
+  "hoofdstuk": "BT11",
+  "sectie": "11.8 De neuro-endocriene controle van het eetgedrag",
+  "term": "Leptine",
+  "definitie": "Hormoon uit het vetweefsel, in verhouding tot de hoeveelheid lichaamsvet, dat op lange termijn verzadiging geeft.",
+  "tand": false,
+  "concepten": [
+   "eetgedrag",
+   "leptine"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H11:basale-stofwisseling",
+  "hoofdstuk": "BT11",
+  "sectie": "11.9 Voedselenergie en essentiële voedingsstoffen",
+  "term": "Basale stofwisseling",
+  "definitie": "BMR: het minimale energieverbruik in rust.",
+  "tand": false,
+  "concepten": [
+   "energie"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H11:body-mass-index",
+  "hoofdstuk": "BT11",
+  "sectie": "11.9 Voedselenergie en essentiële voedingsstoffen",
+  "term": "Body mass index",
+  "definitie": "BMI = gewicht (kg) / lengte (m)²; vanaf 30 spreekt men van obesitas.",
+  "tand": false,
+  "concepten": [
+   "energie"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H11:essentiele-voedingsstoffen",
+  "hoofdstuk": "BT11",
+  "sectie": "11.9 Voedselenergie en essentiële voedingsstoffen",
+  "term": "Essentiële voedingsstoffen",
+  "definitie": "Stoffen die een dier niet zelf kan maken en die uit het dieet moeten komen: bepaalde aminozuren, vetzuren, mineralen en vitaminen.",
+  "tand": false,
+  "concepten": [
+   "voeding"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H11:scheurbuik",
+  "hoofdstuk": "BT11",
+  "sectie": "11.9 Voedselenergie en essentiële voedingsstoffen",
+  "term": "Scheurbuik",
+  "definitie": "Avitaminose door een gebrek aan vitamine C, met mond- en darmbloedingen.",
+  "tand": true,
+  "concepten": [
+   "vitaminen"
+  ],
+  "teControleren": false
+ },
+ {
+  "id": "bt:bg:H11:beriberi",
+  "hoofdstuk": "BT11",
+  "sectie": "11.9 Voedselenergie en essentiële voedingsstoffen",
+  "term": "Beriberi",
+  "definitie": "Avitaminose door een gebrek aan vitamine B1 (krampen, diarree, vermagering, mentale stoornissen); de eerste ziekte die als deficiëntie herkend werd.",
+  "tand": false,
+  "concepten": [
+   "vitaminen"
+  ],
+  "teControleren": false
+ }
+]
