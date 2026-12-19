@@ -196,7 +196,7 @@ export const VAKKEN: VakInfo[] = [
     ],
   },
   {
-    id: "bloedsomloop", naam: "MFP bloedsomloop", kort: "Bloed", icon: "HeartPulse", basis: "/bloed", sessie: "/bloed", jaar: "2e bachelor",
+    id: "bloedsomloop", naam: "MFP bloedsomloop", kort: "Bloed", icon: "HeartPulse", basis: "/bloed", sessie: "/bloed/sessie", jaar: "2e bachelor",
     uitleg: "ECG, hartcyclus, functiecurves, rekenen, vaten en hemostase",
     paginas: [
       start("/bloed"),

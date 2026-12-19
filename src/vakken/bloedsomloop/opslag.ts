@@ -10,6 +10,12 @@ export type BloedInstellingen = {
   nieuwPerDag: number
   /** vragen per sessie (vanaf fase 4) */
   maxPerSessie: number
+  /** nieuwe trainerconcepten per dag */
+  conceptenPerDag: number
+  /** duur van het proefexamen in minuten (schatting, instelbaar) */
+  examenMinuten: number
+  /** giscorrectie van het proefexamen (schatting, instelbaar) */
+  gis: { juist: number; fout: number; blanco: number }
   lettergrootte: number
 }
 
@@ -18,10 +24,13 @@ export const BLOED_STANDAARD: BloedInstellingen = {
   startdatum: new Date().toISOString().slice(0, 10),
   nieuwPerDag: 10,
   maxPerSessie: 40,
+  conceptenPerDag: 4,
+  examenMinuten: 180,
+  gis: { juist: 1, fout: -1 / 3, blanco: 0 },
   lettergrootte: 16,
 }
 
-export const SLEUTEL = { instellingen: 'bloed:instellingen', gelezen: 'bloed:gelezen', notities: 'bloed:notities' } as const
+export const SLEUTEL = { instellingen: 'bloed:instellingen', gelezen: 'bloed:gelezen', notities: 'bloed:notities', examen: 'bloed:examen' } as const
 
 export type LeesStatus = Record<string, { gelezen?: number; begrepen?: number }>
 export type Notities = Record<string, { tekst?: string; gemarkeerd?: boolean }>

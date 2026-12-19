@@ -244,7 +244,9 @@ const BloedStart = lazy(() => import("./vakken/bloedsomloop/paginas/Start"));
 const BloedInhoud = lazy(() => import("./vakken/bloedsomloop/paginas/Lezen").then((m) => ({ default: m.Inhoudstafel })));
 const BloedLeesSectie = lazy(() => import("./vakken/bloedsomloop/paginas/Lezen").then((m) => ({ default: m.LeesSectie })));
 const BloedGroteLijn = lazy(() => import("./vakken/bloedsomloop/paginas/Lezen").then((m) => ({ default: m.GroteLijn })));
-const BloedBinnenkort = lazy(() => import("./vakken/bloedsomloop/paginas/Binnenkort"));
+const BloedSessie = lazy(() => import("./vakken/bloedsomloop/paginas/Sessie"));
+const BloedExamen = lazy(() => import("./vakken/bloedsomloop/paginas/Examen"));
+const BloedRapport = lazy(() => import("./vakken/bloedsomloop/paginas/Rapport"));
 const BloedOefenen = lazy(() => import("./vakken/bloedsomloop/paginas/Oefenen"));
 const BloedOud = lazy(() => import("./vakken/bloedsomloop/paginas/Oud"));
 const BloedTrainerEcg = lazy(() => import("./vakken/bloedsomloop/trainers/ecg/Pagina"));
@@ -408,8 +410,9 @@ export default function App() {
           <Route path="/bloed/grote-lijn" element={epi(<BloedGroteLijn />)} />
           <Route path="/bloed/oefenen" element={epi(<BloedOefenen />)} />
           <Route path="/bloed/oud" element={epi(<BloedOud />)} />
-          <Route path="/bloed/examen" element={epi(<BloedBinnenkort key="examen" soort="examen" />)} />
-          <Route path="/bloed/rapport" element={epi(<BloedBinnenkort key="rapport" soort="rapport" />)} />
+          <Route path="/bloed/sessie" element={epi(<BloedSessie />)} />
+          <Route path="/bloed/examen" element={epi(<BloedExamen />)} />
+          <Route path="/bloed/rapport" element={epi(<BloedRapport />)} />
           <Route path="/bloed/ecg" element={epi(<BloedTrainerEcg />)} />
           <Route path="/bloed/hartcyclus" element={epi(<BloedTrainerHartcyclus />)} />
           <Route path="/bloed/functiecurves" element={epi(<BloedTrainerFunctiecurves />)} />

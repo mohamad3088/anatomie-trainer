@@ -1,13 +1,12 @@
-// De stand voor "Mijn vakken" (dynamisch geladen door VakkenPage: de samenvatting blijft uit de hoofdbundel).
-// Fase 1: er zijn nog geen kaarten, dus telt de leesvoortgang (secties met tekst van H1–H16).
+// De stand voor "Mijn vakken" (dynamisch geladen door VakkenPage). Laadt de planner (en daarmee de bank) dynamisch,
+// zodat de samenvatting en de bank uit de hoofdbundel blijven.
 import { db } from '../../lib/db'
-import { LEERSTOF, leesbaar } from './inhoud'
-import { BLOED_STANDAARD, SLEUTEL, dagenTot, type BloedInstellingen, type LeesStatus } from './opslag'
+import { BLOED_STANDAARD, SLEUTEL, dagenTot, type BloedInstellingen } from './opslag'
 
 export async function laadStand(): Promise<{ vandaag: number; gestart: number; totaal: number; dagen: number | null; eenheid: string; zonderSessie: boolean }> {
-  const [i, g] = await Promise.all([db.kv.get(SLEUTEL.instellingen), db.kv.get(SLEUTEL.gelezen)])
+  const i = await db.kv.get(SLEUTEL.instellingen)
   const inst: BloedInstellingen = { ...BLOED_STANDAARD, ...(i?.value as Partial<BloedInstellingen> | undefined) }
-  const gelezen = (g?.value ?? {}) as LeesStatus
-  const secties = LEERSTOF.flatMap(leesbaar)
-  return { vandaag: 0, gestart: secties.filter((s) => gelezen[s.id]?.gelezen || gelezen[s.id]?.begrepen).length, totaal: secties.length, dagen: dagenTot(inst.examendatum), eenheid: 'secties gelezen', zonderSessie: true }
+  const [{ laadPlan, PLAN_KAARTEN, CONCEPTEN }, gestart] = await Promise.all([import('./laad'), db.kaarten.where('id').startsWith('bl:').count()])
+  const plan = await laadPlan(inst)
+  return { vandaag: plan.items.length, gestart, totaal: PLAN_KAARTEN.length + CONCEPTEN.length, dagen: dagenTot(inst.examendatum), eenheid: 'kaarten gestart', zonderSessie: false }
 }

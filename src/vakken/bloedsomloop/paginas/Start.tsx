@@ -1,11 +1,12 @@
 // Startpagina: VakKop, SessieKaart, VakTegels (uit register.ts), kerncijfers en instellingen.
-// Fase 1: nog geen vragen; de sessiekaart wijst naar Lezen en de kerncijfers tellen de leesvoortgang.
+// De planner en de bank worden dynamisch geladen (laad.ts), zodat de startpagina zelf licht blijft.
+import { useEffect, useState } from 'react'
 import { Link } from 'react-router-dom'
 import Icoon from '../../../components/Icoon'
 import Inklapbaar from '../../../components/Inklapbaar'
 import { SessieKaart, VakKop, VakTegels } from '../../../components/VakStart'
 import type { Vak } from '../../../lib/vakken'
-import { ANALYSE, FORMULES, HOOFDSTUK_VAN_SECTIE, LEERSTOF, OEFENVRAGEN, kort, leesbaar } from '../inhoud'
+import { ANALYSE, HOOFDSTUK_VAN_SECTIE, LEERSTOF, OEFENVRAGEN, kort, leesbaar } from '../inhoud'
 import { dagenTot, useBloedInstellingen, useLeesStatus } from '../opslag'
 import { TRAINERS } from '../trainers/trainers'
 
@@ -15,6 +16,10 @@ export const BLOED: Vak = 'bloedsomloop'
 export default function BloedStart() {
   const [inst, setInst, instKlaar] = useBloedInstellingen()
   const [gelezen, , leesKlaar] = useLeesStatus()
+  const [cijfers, setCijfers] = useState<Awaited<ReturnType<typeof import('../laad').laadStart>> | null>(null)
+  useEffect(() => {
+    if (instKlaar) void import('../laad').then((m) => m.laadStart(inst)).then(setCijfers)
+  }, [instKlaar, inst.nieuwPerDag, inst.conceptenPerDag, inst.maxPerSessie])
   if (!instKlaar || !leesKlaar) return <p>Laden…</p>
 
   const secties = LEERSTOF.flatMap(leesbaar)
@@ -22,15 +27,16 @@ export default function BloedStart() {
   const nBegrepen = secties.filter((s) => gelezen[s.id]?.begrepen).length
   const dagen = dagenTot(inst.examendatum)
   const volgende = secties.find((s) => !gelezen[s.id]?.begrepen) ?? secties[0]
-  const jaren = OEFENVRAGEN.secties.filter((s) => s.niveau === 3).length
   return (
     <div className="space-y-5">
       <VakKop vak={BLOED}>
         Schriftelijk examen over de vier delen (fysiologie, biofysica, morfologie, bloed en hemostase): meerkeuzevragen, vaak in casussen, afbeeldingsvragen (ECG, Wiggers-diagram of PV-lus, foto van een hart) en open vragen, meestal één per docent. Het formularium biofysica is toegelaten.
       </VakKop>
 
-      <SessieKaart totaal={0} minuten={0} herhalen={0} nieuw={0} zwak={0} naar="/bloed" leegTitel="Begin met lezen" leegIcoon="BookOpen"
-        leeg={<>De dagelijkse sessie komt er met de vragen en trainers. Lees intussen verder: <Link className="underline" to={`/bloed/lezen/${volgende.id}`}>{kort(HOOFDSTUK_VAN_SECTIE.get(volgende.id) ?? '')} · {volgende.titel}</Link>.</>} />
+      <SessieKaart totaal={cijfers?.plan.items.length ?? 0} eenheid="opgaven" minuten={cijfers?.plan.minuten ?? 0} herhalen={cijfers?.plan.herhalen ?? 0} nieuw={cijfers?.plan.nieuw ?? 0} zwak={cijfers?.plan.zwak ?? 0} naar="/bloed/sessie"
+        extra={cijfers && cijfers.plan.trainers > 0 ? <>waarvan {cijfers.plan.trainers} trainer-opgaven (ECG, PV-lus, rekenen …)</> : undefined}
+        leegTitel={cijfers ? undefined : "Sessie wordt geladen"} leegIcoon={cijfers ? undefined : "Timer"}
+        leeg={!cijfers ? "Even geduld." : <>Alles gedaan voor vandaag. Lees verder: <Link className="underline" to={`/bloed/lezen/${volgende.id}`}>{kort(HOOFDSTUK_VAN_SECTIE.get(volgende.id) ?? '')} · {volgende.titel}</Link>, of doe een <Link className="underline" to="/bloed/examen">proefexamen</Link>.</>} />
 
       <VakTegels vak={BLOED} />
 
@@ -53,7 +59,9 @@ export default function BloedStart() {
 
       <section className="kerncijfers">
         <div className="card"><p className="text-2xl font-bold">{nGelezen}</p><p className="text-xs text-slate-500">van {secties.length} secties gelezen ({nBegrepen} begrepen)</p></div>
-        <div className="card"><p className="text-2xl font-bold">{FORMULES.length}</p><p className="text-xs text-slate-500">formules in de samenvatting · oude examens van {jaren} academiejaren uitgewerkt</p></div>
+        <div className="card"><p className="text-2xl font-bold">{cijfers?.gestart ?? '…'}</p><p className="text-xs text-slate-500">van {cijfers?.totaal ?? '…'} kaarten en trainerconcepten gestart</p></div>
+        <div className="card"><p className="text-2xl font-bold">{cijfers ? cijfers.klassiekers.gedaan : '…'}</p><p className="text-xs text-slate-500">van {cijfers?.klassiekers.totaal ?? '…'} klassiekers gedaan</p></div>
+        <div className="card"><p className="text-2xl font-bold">{cijfers?.laatsteExamen ? `${String(cijfers.laatsteExamen.score).replace('.', ',')} / 20` : '–'}</p><p className="text-xs text-slate-500">{cijfers?.laatsteExamen ? `laatste proefexamen (${new Date(cijfers.laatsteExamen.ts).toLocaleDateString('nl-BE', { day: 'numeric', month: 'short' })}, schatting)` : 'nog geen proefexamen'}</p></div>
         <div className="card"><p className="text-2xl font-bold">{dagen ?? '?'}</p><p className="text-xs text-slate-500">{dagen === null ? 'examendatum nog niet ingevuld' : 'dagen tot het examen'}</p></div>
       </section>
 
@@ -65,6 +73,11 @@ export default function BloedStart() {
       <Inklapbaar titel="Planning en instellingen">
         <label className="block max-w-xs text-sm">Examendatum<input type="date" className="input mt-1" value={inst.examendatum} onChange={(e) => setInst({ examendatum: e.target.value })} /></label>
         <p className="text-xs text-slate-500 dark:text-slate-400">De datum staat leeg tot je ze invult (januari 2027).</p>
+        <div className="grid max-w-xl gap-3 sm:grid-cols-3">
+          <label className="block text-sm">Nieuwe vragen per dag<input type="number" min={0} max={100} className="input mt-1" value={inst.nieuwPerDag} onChange={(e) => setInst({ nieuwPerDag: Math.max(0, Number(e.target.value) || 0) })} /></label>
+          <label className="block text-sm">Nieuwe trainerconcepten per dag<input type="number" min={0} max={20} className="input mt-1" value={inst.conceptenPerDag} onChange={(e) => setInst({ conceptenPerDag: Math.max(0, Number(e.target.value) || 0) })} /></label>
+          <label className="block text-sm">Maximum per sessie<input type="number" min={5} max={300} className="input mt-1" value={inst.maxPerSessie} onChange={(e) => setInst({ maxPerSessie: Math.max(5, Number(e.target.value) || 40) })} /></label>
+        </div>
         {dagen !== null && dagen > 7 && nGelezen < secties.length && (
           <p className="text-sm text-slate-600 dark:text-slate-400">Nog {secties.length - nGelezen} secties te lezen; om een week voor het examen rond te zijn: ongeveer <b>{Math.ceil((secties.length - nGelezen) / (dagen - 7))} per dag</b>.</p>
         )}

@@ -2,6 +2,8 @@
 // vorm, vaardigheid, herkomst, jaartal, klassiekers, te controleren), dan een reeks in de gedeelde SessieRunner
 // (modus "oefenen": alleen gelogd, geen herhaalschema; de sessie met FSRS komt in fase 4).
 // URL: ?hoofdstuk=BL4, ?sectie=<sectie-id>, ?vorm=open|kernfeit|…, ?herkomst=oud
+// Fase 4: ook een trainerconcept kiezen (?concept=bl:concept:<trainer>:<concept>): opgaven van de generatoren met dat
+// concept, met de tekening van de trainer; elk antwoord wordt gelogd (trainerstatistiek in het rapport), geen FSRS.
 import { useEffect, useMemo, useState } from 'react'
 import { Link, useSearchParams } from 'react-router-dom'
 import { AantalVeld, OefenStart, OnderwerpKiezer, StopKnop } from '../../../components/Oefen'
@@ -12,7 +14,14 @@ import { db } from '../../../lib/db'
 import { shuffle } from '../../../lib/questions'
 import { LEERSTOF, deelVan, kort, sectieTitel } from '../inhoud'
 import { BLOED_SPECS, VAARDIGHEID_LABEL, VORM_LABEL, type BloedSpec, type BloedVorm } from '../kaarten'
+import { CONCEPTEN, CONCEPT_PER_ID } from '../laad'
+import { gegevenVan, logTrainer } from '../logboek'
+import { conceptRating } from '../plan'
+import { OefenOpgave } from '../trainers/OefenOpgave'
+import { ALLE_GENERATOREN } from '../trainers/register'
+import { TRAINERS } from '../trainers/trainers'
 import type { Vaardigheid } from '../trainers/types'
+import { TEKEN } from '../ui/TrainerBeeld'
 
 const DELEN = ['Fysiologie', 'Biofysica', 'Morfologie', 'Bloed en hemostase']
 const DOCENT: Record<string, string> = Object.fromEntries(LEERSTOF.map((h) => [deelVan(h.id)?.deel ?? '', deelVan(h.id)?.docent ?? '']))
@@ -61,10 +70,28 @@ export default function BloedOefenen() {
   )
   const pool = useMemo(() => (sectie ? zonderHoofdstuk : zonderHoofdstuk.filter((s) => !f.hoofdstuk || s.hoofdstuk === f.hoofdstuk)), [zonderHoofdstuk, f.hoofdstuk, sectie])
 
+  const concept = CONCEPT_PER_ID.get(params.get('concept') ?? '')
+  const kiesConcept = (id: string | null) => {
+    setParams((p) => { const n = new URLSearchParams(p); if (id) n.set('concept', id); else n.delete('concept'); return n })
+    window.scrollTo(0, 0)
+  }
+
   const start = () => {
     setRes(null)
     setRij(oefenLijst(pool, f.aantal, keren))
     window.scrollTo(0, 0)
+  }
+
+  if (concept) {
+    const gens = ALLE_GENERATOREN.filter((g) => concept.generatoren.includes(g.naam))
+    return (
+      <div className="space-y-3">
+        <StopKnop onClick={() => kiesConcept(null)}>Terug naar Oefenen</StopKnop>
+        <PaginaTitel>{concept.titel}</PaginaTitel>
+        <p className="text-sm text-slate-600 dark:text-slate-400">Trainer {TRAINERS.find((t) => t.naam === concept.trainer)?.titel} · elke opgave is een nieuwe variant. <Link className="underline" to={TRAINERS.find((t) => t.naam === concept.trainer)?.pad ?? '/bloed'}>Naar de volledige trainer</Link></p>
+        <OefenOpgave key={concept.id} generatoren={gens} tekenBeeld={TEKEN[concept.trainer]} onKlaar={(u) => void logTrainer(u.opgave, u.max ? u.punten / u.max : 0, conceptRating(u.punten, u.max), 'oefenen', gegevenVan(u.opgave, u.fouten))} />
+      </div>
+    )
   }
 
   if (rij && !res)
@@ -120,8 +147,24 @@ export default function BloedOefenen() {
         </>
       )}
       <OefenStart aantal={pool.length} tekst="vragen in de selectie" onStart={start} links={<AantalVeld waarde={f.aantal} zet={(n) => setF({ ...f, aantal: n })} />}>
-        Je krijgt eerst de vragen die je nog niet zag. Oefenen wordt bewaard, maar verandert nog geen herhaalschema (dat komt met de dagelijkse sessie). Open vragen vink je zelf af; kernfeiten zijn flashcards.
+        Je krijgt eerst de vragen die je nog niet zag. Oefenen wordt bewaard, maar verandert het herhaalschema van de dagelijkse sessie niet. Open vragen vink je zelf af; kernfeiten zijn flashcards.
       </OefenStart>
+      <section className="space-y-2" aria-label="Trainerconcepten">
+        <StapKop nr={3} titel="Of oefen een redenering met de trainers" onder="elke keer een nieuwe variant" />
+        {CONCEPTEN.length === 0 && <p className="text-sm text-slate-500">De trainers zijn nog in opbouw.</p>}
+        {TRAINERS.map((t) => {
+          const lijst = CONCEPTEN.filter((c) => c.trainer === t.naam)
+          if (!lijst.length) return null
+          return (
+            <div key={t.naam} className="space-y-1">
+              <p className="flex items-center gap-1.5 text-sm font-semibold"><Icoon naam={t.icoon} size={15} />{t.titel}</p>
+              <div className="flex flex-wrap gap-1.5">
+                {lijst.map((c) => <button key={c.id} type="button" className="chip hover:border-teal-500" onClick={() => kiesConcept(c.id)}>{c.titel}</button>)}
+              </div>
+            </div>
+          )
+        })}
+      </section>
       <p className="flex flex-wrap gap-2 text-sm">
         <Link className="btn" to="/bloed/oud"><Icoon naam="Archive" size={16} />Oude examens per jaar</Link>
         <Link className="btn" to="/bloed#trainers"><Icoon naam="Activity" size={16} />Trainers (ECG, PV-lus, functiecurves …)</Link>

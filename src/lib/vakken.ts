@@ -80,6 +80,7 @@ export const isThkBioExamen = (e: { config: unknown }) => (e.config as { vak?: s
 export const isBiofysExamen = (e: { config: unknown }) => (e.config as { vak?: string } | null)?.vak === "biofysica";
 
 export const isFiloExamen = (e: { config: unknown }) => (e.config as { vak?: string } | null)?.vak === "filosofie";
+export const isBloedExamen = (e: { config: unknown }) => (e.config as { vak?: string } | null)?.vak === "bloedsomloop";
 
 export const isSpijsExamen = (e: { config: unknown }) => (e.config as { vak?: string } | null)?.vak === "spijs";
 
