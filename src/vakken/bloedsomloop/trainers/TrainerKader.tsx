@@ -33,7 +33,7 @@ export default function TrainerKader({ trainer, oefenen, leren, beeld }: { train
           <p className="mt-1 text-sm text-slate-600 dark:text-slate-400">{t.kort}</p>
         </div>
       </div>
-      <p className="text-sm"><Link className="inline-flex items-center gap-1 underline" to="/bloed"><Icoon naam="ChevronRight" size={14} className="rotate-180" />Alle trainers</Link></p>
+      <p className="text-sm"><Link className="inline-flex items-center gap-1 underline" to="/bloed/oefenen"><Icoon naam="ChevronRight" size={14} className="rotate-180" />Alle trainers</Link></p>
       {beeld && <div className="card overflow-x-auto">{beeld}</div>}
       <div className="tabs" role="tablist" aria-label="Modus">
         {(['oefenen', 'leren'] as const).map((m) => (

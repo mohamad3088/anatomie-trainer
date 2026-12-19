@@ -200,8 +200,16 @@ export const VAKKEN: VakInfo[] = [
     uitleg: "ECG, hartcyclus, functiecurves, rekenen, vaten en hemostase",
     paginas: [
       start("/bloed"),
-      lezen("/bloed"), groteLijn("/bloed"),
+      lezen("/bloed"), videos("/bloed"), groteLijn("/bloed"),
       oefenen("/bloed/oefenen"),
+      // de zeven trainers (titel en icoon zoals in vakken/bloedsomloop/trainers/trainers.ts)
+      { to: "/bloed/ecg", label: "ECG", icon: "Activity", groep: "oefenen" },
+      { to: "/bloed/hartcyclus", label: "Wiggers en PV-lus", icon: "HeartPulse", groep: "oefenen" },
+      { to: "/bloed/functiecurves", label: "Functiecurves", icon: "ChartSpline", groep: "oefenen" },
+      { to: "/bloed/rekenen", label: "Biofysica rekenen", icon: "Calculator", groep: "oefenen" },
+      { to: "/bloed/pijltjes", label: "Pijltjes", icon: "Workflow", groep: "oefenen" },
+      { to: "/bloed/hemostase", label: "Hemostase en bloed", icon: "TestTubes", groep: "oefenen" },
+      { to: "/bloed/anatomie", label: "Vaatboom en hart", icon: "Route", groep: "oefenen" },
       examen("/bloed/examen"),
       { to: "/bloed/oud", label: "Oude examens", icon: "Archive", groep: "examen" },
       rapport("/bloed/rapport"),

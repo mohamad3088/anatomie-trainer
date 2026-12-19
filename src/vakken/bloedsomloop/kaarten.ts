@@ -11,6 +11,7 @@ import ruwOud from './data/oud.json'
 import { deelVan, sectieTitel, type Blok } from './inhoud'
 import type { Casus, Deelvraag, Kernfeit, Mc, Open, Stelling, Uitzondering } from './schema'
 import type { Vaardigheid } from './trainers/types'
+import { instellingSleutel } from './trainers/vertaal'
 
 export type OpenMetModel = Open & { model: Blok[] }
 export type BankHoofdstuk = { hoofdstuk: number; mc: Mc[]; stellingen: Stelling[]; casussen: Casus[]; open: OpenMetModel[]; kernfeiten: Kernfeit[] }
@@ -257,5 +258,5 @@ export function oudPerZitting(lijst: OudeVraag[] = OUD): { sleutel: string; jaar
     .map(([sleutel, vragen]) => ({ sleutel, jaar: vragen[0].jaar, zit: vragen[0].zit, vragen }))
 }
 
-/** Link naar de trainer met dezelfde instelling (de trainers lezen `?instelling=`). */
-export const trainerLink = (t: { naam: string; instelling: string }) => `/bloed/${t.naam}?instelling=${encodeURIComponent(t.instelling)}`
+/** Link naar de trainer met dezelfde instelling (de trainers lezen `?instelling=`; vertaling in trainers/vertaal.ts). */
+export const trainerLink = (t: { naam: string; instelling: string }) => `/bloed/${t.naam}?instelling=${encodeURIComponent(instellingSleutel(t.naam, t.instelling))}`

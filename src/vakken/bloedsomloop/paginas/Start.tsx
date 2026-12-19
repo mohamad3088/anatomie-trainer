@@ -1,4 +1,5 @@
-// Startpagina: VakKop, SessieKaart, VakTegels (uit register.ts), kerncijfers en instellingen.
+// Startpagina: VakKop, SessieKaart, VakTegels (uit register.ts: Leren, Oefenen met de zeven trainers, Examen met de
+// oude examens, Voortgang), kerncijfers, links naar de oude examenvragen en /analyse?vak=bloed, en de instellingen.
 // De planner en de bank worden dynamisch geladen (laad.ts), zodat de startpagina zelf licht blijft.
 import { useEffect, useState } from 'react'
 import { Link } from 'react-router-dom'
@@ -8,7 +9,6 @@ import { SessieKaart, VakKop, VakTegels } from '../../../components/VakStart'
 import type { Vak } from '../../../lib/vakken'
 import { ANALYSE, HOOFDSTUK_VAN_SECTIE, LEERSTOF, OEFENVRAGEN, kort, leesbaar } from '../inhoud'
 import { dagenTot, useBloedInstellingen, useLeesStatus } from '../opslag'
-import { TRAINERS } from '../trainers/trainers'
 
 /** Het vak-id. */
 export const BLOED: Vak = 'bloedsomloop'
@@ -40,28 +40,11 @@ export default function BloedStart() {
 
       <VakTegels vak={BLOED} />
 
-      <section id="trainers" className="space-y-2" aria-label="Trainers">
-        <h2 className="text-lg font-bold">Trainers</h2>
-        <ul className="grid gap-2 sm:grid-cols-2 xl:grid-cols-4">
-          {TRAINERS.map((t) => (
-            <li key={t.naam}>
-              <Link to={t.pad} className="card group flex h-full items-start gap-3 !p-3">
-                <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-slate-100 text-slate-700 transition group-hover:bg-teal-600 group-hover:text-white dark:bg-slate-800 dark:text-slate-200"><Icoon naam={t.icoon} size={18} /></span>
-                <span className="min-w-0">
-                  <span className="block text-sm font-semibold">{t.titel}</span>
-                  <span className="block text-xs text-slate-500 dark:text-slate-400">{t.kort}</span>
-                </span>
-              </Link>
-            </li>
-          ))}
-        </ul>
-      </section>
-
       <section className="kerncijfers">
         <div className="card"><p className="text-2xl font-bold">{nGelezen}</p><p className="text-xs text-slate-500">van {secties.length} secties gelezen ({nBegrepen} begrepen)</p></div>
         <div className="card"><p className="text-2xl font-bold">{cijfers?.gestart ?? '…'}</p><p className="text-xs text-slate-500">van {cijfers?.totaal ?? '…'} kaarten en trainerconcepten gestart</p></div>
         <div className="card"><p className="text-2xl font-bold">{cijfers ? cijfers.klassiekers.gedaan : '…'}</p><p className="text-xs text-slate-500">van {cijfers?.klassiekers.totaal ?? '…'} klassiekers gedaan</p></div>
-        <div className="card"><p className="text-2xl font-bold">{cijfers?.laatsteExamen ? `${String(cijfers.laatsteExamen.score).replace('.', ',')} / 20` : '–'}</p><p className="text-xs text-slate-500">{cijfers?.laatsteExamen ? `laatste proefexamen (${new Date(cijfers.laatsteExamen.ts).toLocaleDateString('nl-BE', { day: 'numeric', month: 'short' })}, schatting)` : 'nog geen proefexamen'}</p></div>
+        <div className="card"><p className="whitespace-nowrap text-2xl font-bold">{cijfers?.laatsteExamen ? <>{String(cijfers.laatsteExamen.score).replace('.', ',')}<span className="text-base font-semibold text-slate-500"> / 20</span></> : '–'}</p><p className="text-xs text-slate-500">{cijfers?.laatsteExamen ? `laatste proefexamen (${new Date(cijfers.laatsteExamen.ts).toLocaleDateString('nl-BE', { day: 'numeric', month: 'short' })}, schatting)` : 'nog geen proefexamen'}</p></div>
         <div className="card"><p className="text-2xl font-bold">{dagen ?? '?'}</p><p className="text-xs text-slate-500">{dagen === null ? 'examendatum nog niet ingevuld' : 'dagen tot het examen'}</p></div>
       </section>
 

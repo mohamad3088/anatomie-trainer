@@ -24,6 +24,7 @@ export const INSTELLINGEN: Record<string, { namen: string[]; titel: string }> = 
   dominantie: { namen: ['anat-dominantie'], titel: 'Dominantie' },
   hart: { namen: [...HART, 'anat-coronairen', 'anat-dominantie'], titel: 'Hart' },
   kleppen: { namen: ['anat-kleppen'], titel: 'Kleppen' },
+  'kleppen-skelet': { namen: ['anat-kleppen', 'anat-fibreus-skelet'], titel: 'Kleppen en fibreus skelet' },
   kamers: { namen: ['anat-kamers'], titel: 'Ventrikels' },
   ventrikels: { namen: ['anat-kamers'], titel: 'Ventrikels' },
   atria: { namen: ['anat-atria'], titel: 'Atria' },

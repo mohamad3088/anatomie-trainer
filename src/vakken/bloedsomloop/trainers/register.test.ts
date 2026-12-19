@@ -3,6 +3,7 @@
 import fs from 'node:fs'
 import path from 'node:path'
 import { describe, expect, it } from 'vitest'
+import { vakInfo } from '../../register'
 import { SECTIES } from '../inhoud'
 import { getal, leesGetal, mc, mcVast, mulberry32, nl } from './basis'
 import { ALLE_GENERATOREN, GENERATOREN_PER_TRAINER } from './register'
@@ -31,6 +32,11 @@ describe('register', () => {
     }
     const namen = ALLE_GENERATOREN.map((g) => g.naam)
     expect(new Set(namen).size).toBe(namen.length)
+  })
+
+  it('elke trainer staat in het register (groep oefenen), met dezelfde titel', () => {
+    const paginas = vakInfo('bloedsomloop').paginas
+    for (const t of TRAINERS) expect(paginas.find((p) => p.to === t.pad), t.pad).toMatchObject({ label: t.titel, icon: t.icoon, groep: 'oefenen' })
   })
 
   it('elke route staat in App.tsx', () => {
