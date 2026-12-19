@@ -8,6 +8,10 @@ import { OUD, SOORT_NAAM, ZITTINGEN, ZITTING_NAAM, sectieId } from '../bank'
 import { kort } from '../inhoud'
 import { BRON_VAN, type Bron } from '../opgaven'
 import Reeks from '../ui/Reeks'
+import klassiekersRuw from '../bank/klassiekers.json'
+
+/** hoe vaak het concept gevraagd werd (examenjaren 2020-2026), uit de examenanalyse: scripts/thk/klassiekers.py */
+const KLASSIEK = klassiekersRuw as Record<string, { keer: number; jaren: string[]; concept: string }>
 import { oefenLijst, useThkBioLogs } from './Oefenen'
 
 export default function ThkBioOud() {
@@ -54,7 +58,8 @@ export default function ThkBioOud() {
                 <button className="text-left hover:underline" onClick={() => start([BRON_VAN.get(o.id)!])}>{o.nr}. {o.stam.length > 180 ? `${o.stam.slice(0, 180)}…` : o.stam}</button>
                 <p className="mt-0.5 flex flex-wrap items-center gap-1 text-xs text-slate-500">
                   <span>{kort(o.hoofdstuk)}</span><span>· {SOORT_NAAM[o.soort]}</span>
-                  {o.klassieker && <span className="chip !py-0">klassieker</span>}
+                  {KLASSIEK[o.id] ? <span className={`chip !py-0 ${KLASSIEK[o.id].keer > 1 ? '!bg-teal-600 !text-white' : ''}`} title={`${KLASSIEK[o.id].concept} · ${KLASSIEK[o.id].jaren.join(', ')}`}>{KLASSIEK[o.id].keer > 1 ? `klassieker ${KLASSIEK[o.id].keer}×` : '1× gevraagd'}</span>
+                    : o.klassieker && <span className="chip !py-0">klassieker</span>}
                   {o.eigenUitwerking && <span className="chip !py-0">eigen uitwerking</span>}
                   {o.onvolledig && <span className="chip !bg-amber-100 !py-0 !text-amber-900 dark:!bg-amber-900/40 dark:!text-amber-100">onvolledig overgeleverd</span>}
                   {o.tand && <span className="chip !py-0">tand</span>}
