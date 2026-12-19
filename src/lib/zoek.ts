@@ -18,6 +18,7 @@ import biologieThk from "../vakken/biologie-thk/inhoud/samenvatting.json";
 import morfologie from "../vakken/morfologie/inhoud/samenvatting.json";
 import mondzorg from "../vakken/mondzorg/inhoud/samenvatting.json";
 import mpv from "../vakken/mpv/inhoud/samenvatting.json";
+import bloedsomloop from "../vakken/bloedsomloop/inhoud/samenvatting.json";
 import biofysica from "../vakken/biofysica/inhoud/samenvatting.json";
 import filosofie from "../vakken/filosofie/inhoud/samenvatting.json";
 
@@ -38,6 +39,7 @@ export const BRONNEN: { vak: string; naam: string; basis: string; data: Ruw }[] 
   { vak: "zorgtraject", naam: "Heelkundig zorgtraject", basis: "/zorg", data: zorgtraject as unknown as Ruw },
   { vak: "spijs", naam: "ZL spijsvertering", basis: "/spijs", data: spijs as unknown as Ruw },
   { vak: "mpv", naam: "Medische praktijkvoering", basis: "/mpv", data: mpv as unknown as Ruw },
+  { vak: "bloedsomloop", naam: "MFP bloedsomloop", basis: "/bloed", data: bloedsomloop as unknown as Ruw },
   // tandheelkunde
   { vak: "thk-biostatistiek", naam: "Biostatistiek (tandheelkunde)", basis: "/thk/biostat", data: thkBiostat as unknown as Ruw },
   { vak: "ontleedkunde-thk", naam: "Ontleedkunde (THK)", basis: "/thk-ontleed", data: thk as unknown as Ruw },

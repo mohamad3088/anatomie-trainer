@@ -10,7 +10,7 @@ import { maakAdemVraag } from "../vakken/adem/kaarten";
 import { maakBiostatVraag } from "../vakken/biostatistiek/kaarten";
 import { maakOncoVraag } from "../vakken/oncologie/kaarten";
 
-export type Vak = "anatomie" | "anatomie2" | "biochemie" | "celbiologie" | "histologie" | "psychologie" | "nefro" | "adem" | "biostatistiek" | "oncologie" | "epidemiologie" | "zorgtraject" | "spijs" | "thk-biostatistiek" | "ontleedkunde-thk" | "biologie-thk" | "morfologie" | "mondzorg" | "chemie" | "biofysica" | "mpv" | "filosofie";
+export type Vak = "anatomie" | "anatomie2" | "biochemie" | "celbiologie" | "histologie" | "psychologie" | "nefro" | "adem" | "biostatistiek" | "oncologie" | "epidemiologie" | "zorgtraject" | "spijs" | "thk-biostatistiek" | "ontleedkunde-thk" | "biologie-thk" | "morfologie" | "mondzorg" | "chemie" | "biofysica" | "mpv" | "filosofie" | "bloedsomloop";
 
 export const BIO_PREFIX = "bc:";
 export const isBioKaart = (id: string) => id.startsWith(BIO_PREFIX);
@@ -58,7 +58,10 @@ export const isMorfKaart = (id: string) => id.startsWith(MORF_PREFIX);
 /** Filosofie (1e bachelor tandheelkunde): kaart-id's beginnen met "fi:". */
 export const FILO_PREFIX = "fi:";
 export const isFiloKaart = (id: string) => id.startsWith(FILO_PREFIX);
-export const vakVan = (id: string): Vak => (isFiloKaart(id) ? "filosofie" : isMpvKaart(id) ? "mpv" : isBiofysKaart(id) ? "biofysica" : isChemKaart(id) ? "chemie" : isMondzorgKaart(id) ? "mondzorg" : isMorfKaart(id) ? "morfologie" : isThkBioKaart(id) ? "biologie-thk" : isThkBiostatKaart(id) ? "thk-biostatistiek" : isThkKaart(id) ? "ontleedkunde-thk" : isSpijsKaart(id) ? "spijs" : isZorgKaart(id) ? "zorgtraject" : isEpiKaart(id) ? "epidemiologie" : isOncoKaart(id) ? "oncologie" : isBiostatKaart(id) ? "biostatistiek" : isAdemKaart(id) ? "adem" : isNefroKaart(id) ? "nefro" : isBioKaart(id) ? "biochemie" : isCelKaart(id) ? "celbiologie" : isHistoKaart(id) ? "histologie" : isPsyKaart(id) ? "psychologie" : "anatomie");
+/** MFP bloedsomloop (2e bachelor): kaart-id's beginnen met "bl:". */
+export const BLOED_PREFIX = "bl:";
+export const isBloedKaart = (id: string) => id.startsWith(BLOED_PREFIX);
+export const vakVan = (id: string): Vak => (isBloedKaart(id) ? "bloedsomloop" : isFiloKaart(id) ? "filosofie" : isMpvKaart(id) ? "mpv" : isBiofysKaart(id) ? "biofysica" : isChemKaart(id) ? "chemie" : isMondzorgKaart(id) ? "mondzorg" : isMorfKaart(id) ? "morfologie" : isThkBioKaart(id) ? "biologie-thk" : isThkBiostatKaart(id) ? "thk-biostatistiek" : isThkKaart(id) ? "ontleedkunde-thk" : isSpijsKaart(id) ? "spijs" : isZorgKaart(id) ? "zorgtraject" : isEpiKaart(id) ? "epidemiologie" : isOncoKaart(id) ? "oncologie" : isBiostatKaart(id) ? "biostatistiek" : isAdemKaart(id) ? "adem" : isNefroKaart(id) ? "nefro" : isBioKaart(id) ? "biochemie" : isCelKaart(id) ? "celbiologie" : isHistoKaart(id) ? "histologie" : isPsyKaart(id) ? "psychologie" : "anatomie");
 
 export const isThkBiostatExamen = (e: { config: unknown }) => (e.config as { vak?: string } | null)?.vak === "thk-biostatistiek";
 

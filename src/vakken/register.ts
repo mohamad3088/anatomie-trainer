@@ -196,6 +196,17 @@ export const VAKKEN: VakInfo[] = [
     ],
   },
   {
+    id: "bloedsomloop", naam: "MFP bloedsomloop", kort: "Bloed", icon: "HeartPulse", basis: "/bloed", sessie: "/bloed", jaar: "2e bachelor",
+    uitleg: "ECG, hartcyclus, functiecurves, rekenen, vaten en hemostase",
+    paginas: [
+      start("/bloed"),
+      lezen("/bloed"), groteLijn("/bloed"),
+      oefenen("/bloed/oefenen"),
+      examen("/bloed/examen"),
+      rapport("/bloed/rapport"),
+    ],
+  },
+  {
     id: "oncologie", naam: "Oncologie", kort: "Onco", icon: "Ribbon", basis: "/onco", sessie: "/onco/sessie", jaar: "3e bachelor",
     uitleg: "Begrippen, mechanismen en open vragen",
     paginas: [

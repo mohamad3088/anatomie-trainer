@@ -240,6 +240,11 @@ const FiloOud = lazy(() => import("./vakken/filosofie/paginas/Oud"));
 const FiloRapport = lazy(() => import("./vakken/filosofie/paginas/Rapport"));
 const FiloPlanning = lazy(() => import("./vakken/filosofie/paginas/Planning"));
 const MpvStart = lazy(() => import("./vakken/mpv/paginas/Start"));
+const BloedStart = lazy(() => import("./vakken/bloedsomloop/paginas/Start"));
+const BloedInhoud = lazy(() => import("./vakken/bloedsomloop/paginas/Lezen").then((m) => ({ default: m.Inhoudstafel })));
+const BloedLeesSectie = lazy(() => import("./vakken/bloedsomloop/paginas/Lezen").then((m) => ({ default: m.LeesSectie })));
+const BloedGroteLijn = lazy(() => import("./vakken/bloedsomloop/paginas/Lezen").then((m) => ({ default: m.GroteLijn })));
+const BloedBinnenkort = lazy(() => import("./vakken/bloedsomloop/paginas/Binnenkort"));
 const MpvSessie = lazy(() => import("./vakken/mpv/paginas/Sessie"));
 const MpvInhoud = lazy(() => import("./vakken/mpv/paginas/Lezen").then((m) => ({ default: m.Inhoudstafel })));
 const MpvLeesSectie = lazy(() => import("./vakken/mpv/paginas/Lezen").then((m) => ({ default: m.LeesSectie })));
@@ -388,6 +393,13 @@ export default function App() {
           <Route path="/zorg/examen" element={epi(<ZorgExamen />)} />
           <Route path="/zorg/rapport" element={epi(<ZorgRapport />)} />
           <Route path="/zorg/videos" element={<VideosPage vak="zorgtraject" />} />
+          <Route path="/bloed" element={epi(<BloedStart />)} />
+          <Route path="/bloed/lezen" element={epi(<BloedInhoud />)} />
+          <Route path="/bloed/lezen/:sectie" element={epi(<BloedLeesSectie />)} />
+          <Route path="/bloed/grote-lijn" element={epi(<BloedGroteLijn />)} />
+          <Route path="/bloed/oefenen" element={epi(<BloedBinnenkort key="oefenen" soort="oefenen" />)} />
+          <Route path="/bloed/examen" element={epi(<BloedBinnenkort key="examen" soort="examen" />)} />
+          <Route path="/bloed/rapport" element={epi(<BloedBinnenkort key="rapport" soort="rapport" />)} />
           <Route path="/mpv" element={epi(<MpvStart />)} />
           <Route path="/mpv/sessie" element={epi(<MpvSessie />)} />
           <Route path="/mpv/lezen" element={epi(<MpvInhoud />)} />

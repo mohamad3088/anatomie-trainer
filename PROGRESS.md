@@ -34,6 +34,13 @@ Nieuwe vraagtypes `serie`, `bespreek`, `stelling`, `beschrijving` (kaarten met `
 - Te controleren (fase 7): aantal examenvragen en duur (standaard 20, geen limiet); 4 van 5 opties in het proefexamen; gewichten H10 ×1,5 en klassieker ×2.
 - Te controleren: Maria 5000 ppm (H6/H7) of gel 12.500 (H10); Lucas 1450 ppm verdedigbaar (H7) naast 1000 (H10); drempel "≥ 6 suikermomenten = veranderbare factor" (geen getal in de bron); Stephan-factoren kleverig ×1,5, nacht ×2, hyposialie ×1,5 (schematisch); Lucas' dag zonder 16:30 (de les telt 7 momenten).
 
+### MFP bloedsomloop (2e bachelor, fase 1: 19/12/2026, tak `bloedsomloop`, worktree `anatomie-trainer-bloed`)
+- Opdracht: `../2e bachelor/MFP bloedsomloop/PROMPT_SITE_BLOEDSOMLOOP.md` (5 fasen). Fase 1 klaar: vak `bloedsomloop` geregistreerd (`/bloed`, rood, `HeartPulse`, kv `bloed:*`, kaartvoorvoegsel `bl:`), zoeken, `useBloed`, routes lui geladen.
+- Samenvatting via `scripts/bloed/extract_samenvatting.py`: BL0–BL16 + BLZ1–BLZ3, 396 secties (379 = alle id's van `vragen/SECTIES.json`, zelfde slugregel als `secties.py`; + 17 inleidingen), 31 ###-koppen zonder eigen tekst (tonen hun subsecties), 47 formules (KaTeX), 75 tabellen, 196 kaders (142 Let op), 33 figuren in `public/figs-bloed/` (mogen online, toestemming 19/12/2026). Woordcontrole: geen woord ontbreekt.
+- Lezen (HoofdstukBlok met docent, zoeken, leesstatus, notities, markeringen als labels), Grote lijn, Start; Oefenen/Proefexamen/Rapport zijn plaatshouders. `/analyse?vak=bloed` opent het tabblad bloedsomloop; bronnaam in `SAMENVATTING`/`BRON_ROUTE` (theorie-links volgen pas na een lesstofkoppeling in `recyclage/work/`).
+- Controle: `npm run validate` (`scripts/bloed/rapporten.mjs`), `bloedsomloop.test.ts`. `tsc -b` heeft hier `NODE_OPTIONS=--max-old-space-size=8192` nodig (ook op main).
+- Volgende: fase 2 (import vragenbank `vragen/H*.json` → `data/bank.json`, `/bloed/oud`), fase 3 (7 trainers), fase 4 (sessie, oefenen, proefexamen, rapport), fase 5 (afwerking, video's).
+
 ## Beslissingen
 - Dubbele structuren tussen hoofdstukken worden bij het seeden overgeslagen (alias in `common.py`); verwijzingen tussen hoofdstukken zijn toegelaten.
 - Histologie-hoofdstukken heten `Hist1, Hist3…Hist9` (`vak: "histologie"`).

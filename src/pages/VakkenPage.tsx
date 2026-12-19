@@ -345,8 +345,15 @@ function useFilo(): Stand {
   return s;
 }
 
+/** MFP bloedsomloop: de stand wordt lui geladen (samenvatting buiten de hoofdbundel); fase 1 telt gelezen secties. */
+function useBloed(): Stand {
+  const [s, setS] = useState<Stand>(null);
+  useEffect(() => { void import("../vakken/bloedsomloop/stand").then((m) => m.laadStand()).then(setS); }, []);
+  return s;
+}
+
 /** Een nieuw vak moet hier zijn stand aanleveren; TypeScript dwingt dat af. */
-const STAND: Record<Vak, () => Stand> = { anatomie: useAnatomie, anatomie2: useAnatomie2, biochemie: useBio, celbiologie: useCel, histologie: useHisto, psychologie: usePsy, nefro: useNefro, adem: useAdem, biostatistiek: useBiostat, oncologie: useOnco, epidemiologie: useEpi, zorgtraject: useZorg, spijs: useSpijs, "thk-biostatistiek": useThkBiostat, "ontleedkunde-thk": useThk, "biologie-thk": useThkBio, morfologie: useMorf, mondzorg: useMondzorg, chemie: useChem, biofysica: useBiofys, mpv: useMpv, filosofie: useFilo };
+const STAND: Record<Vak, () => Stand> = { anatomie: useAnatomie, anatomie2: useAnatomie2, biochemie: useBio, celbiologie: useCel, histologie: useHisto, psychologie: usePsy, nefro: useNefro, adem: useAdem, biostatistiek: useBiostat, oncologie: useOnco, epidemiologie: useEpi, zorgtraject: useZorg, spijs: useSpijs, "thk-biostatistiek": useThkBiostat, "ontleedkunde-thk": useThk, "biologie-thk": useThkBio, morfologie: useMorf, mondzorg: useMondzorg, chemie: useChem, biofysica: useBiofys, mpv: useMpv, filosofie: useFilo, bloedsomloop: useBloed };
 
 function VakKaart({ vak }: { vak: VakInfo }) {
   const useStand = STAND[vak.id];

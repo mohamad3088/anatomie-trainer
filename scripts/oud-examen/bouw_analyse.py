@@ -28,6 +28,7 @@ SAMENVATTING = {
     "biostat": [("Samenvatting Biostatistiek", "biostatistiek")],
     "adem": [("Samenvatting MFP ademhalingsstelsel", "adem")],
     "nefro": [("Samenvatting MFP nier en urinewegen", "nefro")],
+    "bloed": [("Samenvatting MFP bloedsomloop", "bloedsomloop")],
     "epi": [("Samenvatting Epidemiologie", "epidemiologie")],
     "onco": [("Samenvatting Oncologie", "oncologie")],
     "thk-morfo": [("Samenvatting Morfologie der tanden", "morfologie")],

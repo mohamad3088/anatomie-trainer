@@ -3,7 +3,7 @@
 // (stijl in oud-examen-analyse.css). Data: src/data/oud-examen-analyse.json (alleen tellingen en conceptlabels,
 // geen vraagteksten of figuren uit de reconstructies).
 import { Fragment, useEffect, useMemo, useRef, useState, type ReactNode } from "react";
-import { Link } from "react-router-dom";
+import { Link, useSearchParams } from "react-router-dom";
 import alleData from "../data/oud-examen-analyse.json";
 import { useOpleiding } from "../components/Opleiding";
 import "./oud-examen-analyse.css";
@@ -180,7 +180,7 @@ type Vr = { f?: string[]; e: string; n: number | string; v: string; o?: string; 
 const BRON_ROUTE: Record<string, string> = {
   "Samenvatting Anatomie I": "/anatomie", "Samenvatting Histologie": "/histo", "Samenvatting Biochemie en moleculaire biologie": "/bio",
   "Samenvatting Celbiologie": "/cel", "Samenvatting Psychologie voor artsen": "/psy", "Samenvatting Biostatistiek": "/biostat",
-  "Samenvatting MFP ademhalingsstelsel": "/adem", "Samenvatting MFP nier en urinewegen": "/nefro",
+  "Samenvatting MFP ademhalingsstelsel": "/adem", "Samenvatting MFP nier en urinewegen": "/nefro", "Samenvatting MFP bloedsomloop": "/bloed",
   "Samenvatting Epidemiologie": "/epi", "Samenvatting Oncologie": "/onco",
   "Samenvatting Morfologie der tanden": "/morf", "Samenvatting Ontleedkunde (tandheelkunde)": "/thk-ontleed",
   "Samenvatting Preventieve mondzorg": "/pmz", "Samenvatting Biostatistiek (tandheelkunde)": "/thk/biostat",
@@ -382,7 +382,10 @@ export default function OudExamenAnalysePage() {
 function AnalyseInhoud({ data, opleiding }: { data: Pick<typeof alleData, "bron" | "vakken" | "kerncijfers">; opleiding: string }) {
   // welke vakken je wil zien, per opleiding bewaard (geneeskunde houdt de oude sleutel)
   const SLEUTEL = opleiding === "geneeskunde" ? "analyse:vakken" : `analyse:vakken:${opleiding}`;
-  const [gekozenId, setGekozen] = useState(data.vakken[0].id);
+  // ?vak=<id> (bv. vanuit een vak) opent meteen dat tabblad
+  const [params] = useSearchParams();
+  const gevraagd = params.get("vak");
+  const [gekozenId, setGekozen] = useState(gevraagd && data.vakken.some((v) => v.id === gevraagd) ? gevraagd : data.vakken[0].id);
   // welke vakken je op deze pagina wil zien (per toestel bewaard); leeg = alles
   const [toon, setToon] = useState<string[]>(() => { try { const t = JSON.parse(localStorage.getItem(SLEUTEL) ?? "[]"); return Array.isArray(t) ? t.filter((x) => data.vakken.some((v) => v.id === x)) : []; } catch { return []; } });
   const [kiezen, setKiezen] = useState(false);

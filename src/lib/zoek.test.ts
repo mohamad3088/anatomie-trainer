@@ -4,7 +4,7 @@ import { normaliseer, zoek, zoekIndex } from "./zoek";
 describe("zoeken in de samenvattingen", () => {
   it("indexeert alle vakken met een samenvatting", () => {
     const vakken = new Set(zoekIndex().map((i) => i.vak));
-    expect([...vakken].sort()).toEqual(["adem", "anatomie", "biochemie", "biofysica", "biologie-thk", "biostatistiek", "celbiologie", "chemie", "epidemiologie", "filosofie", "histologie", "mondzorg", "morfologie", "mpv", "nefro", "oncologie", "ontleedkunde-thk", "psychologie", "spijs", "thk-biostatistiek", "zorgtraject"]);
+    expect([...vakken].sort()).toEqual(["adem", "anatomie", "biochemie", "biofysica", "biologie-thk", "biostatistiek", "bloedsomloop", "celbiologie", "chemie", "epidemiologie", "filosofie", "histologie", "mondzorg", "morfologie", "mpv", "nefro", "oncologie", "ontleedkunde-thk", "psychologie", "spijs", "thk-biostatistiek", "zorgtraject"]);
   });
   it("vindt de samenvatting biostatistiek van tandheelkunde onder /thk/biostat", () => {
     const r = zoek("PIRT", "thk-biostatistiek");
