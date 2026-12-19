@@ -245,6 +245,13 @@ const BloedInhoud = lazy(() => import("./vakken/bloedsomloop/paginas/Lezen").the
 const BloedLeesSectie = lazy(() => import("./vakken/bloedsomloop/paginas/Lezen").then((m) => ({ default: m.LeesSectie })));
 const BloedGroteLijn = lazy(() => import("./vakken/bloedsomloop/paginas/Lezen").then((m) => ({ default: m.GroteLijn })));
 const BloedBinnenkort = lazy(() => import("./vakken/bloedsomloop/paginas/Binnenkort"));
+const BloedTrainerEcg = lazy(() => import("./vakken/bloedsomloop/trainers/ecg/Pagina"));
+const BloedTrainerHartcyclus = lazy(() => import("./vakken/bloedsomloop/trainers/hartcyclus/Pagina"));
+const BloedTrainerFunctiecurves = lazy(() => import("./vakken/bloedsomloop/trainers/functiecurves/Pagina"));
+const BloedTrainerRekenen = lazy(() => import("./vakken/bloedsomloop/trainers/rekenen/Pagina"));
+const BloedTrainerPijltjes = lazy(() => import("./vakken/bloedsomloop/trainers/pijltjes/Pagina"));
+const BloedTrainerHemostase = lazy(() => import("./vakken/bloedsomloop/trainers/hemostase/Pagina"));
+const BloedTrainerAnatomie = lazy(() => import("./vakken/bloedsomloop/trainers/anatomie/Pagina"));
 const MpvSessie = lazy(() => import("./vakken/mpv/paginas/Sessie"));
 const MpvInhoud = lazy(() => import("./vakken/mpv/paginas/Lezen").then((m) => ({ default: m.Inhoudstafel })));
 const MpvLeesSectie = lazy(() => import("./vakken/mpv/paginas/Lezen").then((m) => ({ default: m.LeesSectie })));
@@ -400,6 +407,13 @@ export default function App() {
           <Route path="/bloed/oefenen" element={epi(<BloedBinnenkort key="oefenen" soort="oefenen" />)} />
           <Route path="/bloed/examen" element={epi(<BloedBinnenkort key="examen" soort="examen" />)} />
           <Route path="/bloed/rapport" element={epi(<BloedBinnenkort key="rapport" soort="rapport" />)} />
+          <Route path="/bloed/ecg" element={epi(<BloedTrainerEcg />)} />
+          <Route path="/bloed/hartcyclus" element={epi(<BloedTrainerHartcyclus />)} />
+          <Route path="/bloed/functiecurves" element={epi(<BloedTrainerFunctiecurves />)} />
+          <Route path="/bloed/rekenen" element={epi(<BloedTrainerRekenen />)} />
+          <Route path="/bloed/pijltjes" element={epi(<BloedTrainerPijltjes />)} />
+          <Route path="/bloed/hemostase" element={epi(<BloedTrainerHemostase />)} />
+          <Route path="/bloed/anatomie" element={epi(<BloedTrainerAnatomie />)} />
           <Route path="/mpv" element={epi(<MpvStart />)} />
           <Route path="/mpv/sessie" element={epi(<MpvSessie />)} />
           <Route path="/mpv/lezen" element={epi(<MpvInhoud />)} />
