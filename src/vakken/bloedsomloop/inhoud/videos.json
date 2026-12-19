@@ -1,0 +1,814 @@
+{
+ "bl1-cardiac-output-hartdebiet": [
+  {
+   "id": "0O3FfHPE9PU",
+   "start": 0,
+   "einde": 186,
+   "titel": "Cardiovascular | Cardiac Output",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Definitie van het hartdebiet: CO = HR x SV, met getallen.",
+   "mist": "Distributie over de organen; CO als product van druk en weerstand (MAP/SVR)."
+  }
+ ],
+ "bl1-de-gemiddelde-arteriele-bloeddruk-map": [
+  {
+   "id": "2g7pFPXG2eE",
+   "start": 2172,
+   "einde": 2420,
+   "titel": "Cardiovascular | Fundamentals of Blood Pressure",
+   "kanaal": "Ninja Nerd",
+   "dekt": "MAP berekenen (diastolisch + 1/3 polsdruk) en de bloeddrukmeting.",
+   "mist": "MAP = CO x SVR als regelgrootheid; waarom de druksensor de MAP volgt."
+  }
+ ],
+ "bl1-de-systeemvasculaire-weerstand-svr": [
+  {
+   "id": "2g7pFPXG2eE",
+   "start": 967,
+   "einde": 1523,
+   "titel": "Cardiovascular | Fundamentals of Blood Pressure",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Weerstand berekenen en de factoren die ze bepalen (straal, lengte, viscositeit).",
+   "mist": "SVR als som van parallelle vaatbedden; de koppeling met MAP en CO."
+  }
+ ],
+ "bl2-de-anatomie-van-de-microcirculatie": [
+  {
+   "id": "Z1mw3hVJBWc",
+   "start": 60,
+   "einde": 341,
+   "titel": "Cardiovascular | Microcirculation",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Bouw van het capillaire bed: arteriool, metarteriool, precapillaire sfincters, venule.",
+   "mist": "Pericyten en glycocalyx; de cijfers over oppervlakte en lengte uit de cursus."
+  }
+ ],
+ "bl2-drie-soorten-capillairen-volgens-hun-lekheid": [
+  {
+   "id": "moMNBucCew8",
+   "start": 585,
+   "einde": 1324,
+   "titel": "Cardiovascular | Tunic Layers & Types of Capillaries",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Continue, gefenestreerde en sinusoïdale capillairen, met voorbeelden per orgaan.",
+   "mist": "Bloed-hersenbarrière als apart type niet uitgewerkt; de koppeling met macromoleculentransport."
+  }
+ ],
+ "bl2-4-de-uitwisseling-van-water-het-starling-princip": [
+  {
+   "id": "Z1mw3hVJBWc",
+   "start": 341,
+   "einde": 902,
+   "titel": "Cardiovascular | Microcirculation",
+   "kanaal": "Ninja Nerd",
+   "dekt": "De vier Starlingkrachten en de netto filtratie aan het arteriële en veneuze einde.",
+   "mist": "Reflectiecoëfficiënt sigma en het herziene Starling-principe (glycocalyx); de video rekent met P_if = 0 en 17 mmHg aan de veneuze kant, de cursus met -2 en 15 mmHg (andere getallen, zelfde redenering)."
+  }
+ ],
+ "bl2-de-vier-krachten": [
+  {
+   "id": "Z1mw3hVJBWc",
+   "start": 400,
+   "einde": 700,
+   "titel": "Cardiovascular | Microcirculation",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Capillaire en interstitiële hydrostatische en colloïd-osmotische druk, elk met richting.",
+   "mist": "Reflectiecoëfficiënt sigma; cursusgetallen (P_if -2 mmHg)."
+  }
+ ],
+ "bl2-het-netto-resultaat": [
+  {
+   "id": "Z1mw3hVJBWc",
+   "start": 699,
+   "einde": 902,
+   "titel": "Cardiovascular | Microcirculation",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Netto filtratiedruk arterieel (ongeveer +11 mmHg) en veneus (ongeveer -7 mmHg).",
+   "mist": "De cursus geeft +12 en -5 mmHg; 2-4 l per dag naar de lymfe; het herziene model."
+  }
+ ],
+ "bl2-interstitieel-oedeem": [
+  {
+   "id": "Z1mw3hVJBWc",
+   "start": 902,
+   "einde": 1021,
+   "titel": "Cardiovascular | Microcirculation",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Klinische oorzaken van oedeem vanuit de Starlingkrachten.",
+   "mist": "Lymfeobstructie en de veiligheidsfactoren tegen oedeem."
+  }
+ ],
+ "bl2-intrinsiek-de-lokale-factoren": [
+  {
+   "id": "Z1mw3hVJBWc",
+   "start": 1425,
+   "einde": 1894,
+   "titel": "Cardiovascular | Microcirculation",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Lokale metabole regeling van de doorbloeding (CO2, H+, lactaat, adenosine) en vasodilatatie.",
+   "mist": "NO, endotheline en myogene respons apart; reactieve en actieve hyperemie als begrippen."
+  }
+ ],
+ "bl2-extrinsiek-2-hormonen-raas-en-avp": [
+  {
+   "id": "Yyz0E5CpCNQ",
+   "start": 1360,
+   "einde": 2068,
+   "titel": "Cardiovascular | Blood Pressure Regulation | Hypotension",
+   "kanaal": "Ninja Nerd",
+   "dekt": "RAAS (renine, angiotensine II, aldosteron) en ADH bij hypotensie.",
+   "mist": "Hoe deze hormonen specifiek de microcirculatie regelen; AVP-receptoren."
+  }
+ ],
+ "bl3-conductie-hoe-de-prikkel-zich-verspreidt": [
+  {
+   "id": "1kX6Tp8CWFw",
+   "start": 259,
+   "einde": 807,
+   "titel": "Cardiovascular | Electrophysiology | Intrinsic Cardiac Conduction System",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Het geleidingssysteem: sinusknoop, AV-knoop met vertraging, bundel van His, bundeltakken, Purkinje.",
+   "mist": "Geleidingssnelheden per weefsel; dromotropie."
+  }
+ ],
+ "bl3-het-slow-response-ap-de-pacemaker": [
+  {
+   "id": "1kX6Tp8CWFw",
+   "start": 928,
+   "einde": 1588,
+   "titel": "Cardiovascular | Electrophysiology | Intrinsic Cardiac Conduction System",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Pacemakerpotentiaal: funny-stroom, T-type en L-type Ca2+-kanalen, repolarisatie.",
+   "mist": "Fasenummering (4-0-3) zoals in de cursus; de video noemt een top van ongeveer +40 mV, wat hoog is voor een knoopcel."
+  }
+ ],
+ "bl3-cell-to-cell-conductie-en-dromotropie": [
+  {
+   "id": "1kX6Tp8CWFw",
+   "start": 1288,
+   "einde": 1609,
+   "titel": "Cardiovascular | Electrophysiology | Intrinsic Cardiac Conduction System",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Gap junctions (connexinen) en desmosomen tussen hartspiercellen.",
+   "mist": "Dromotropie en factoren die de conductiesnelheid bepalen."
+  }
+ ],
+ "bl3-de-fasen-van-het-fast-response-ap": [
+  {
+   "id": "1kX6Tp8CWFw",
+   "start": 1588,
+   "einde": 2328,
+   "titel": "Cardiovascular | Electrophysiology | Intrinsic Cardiac Conduction System",
+   "kanaal": "Ninja Nerd",
+   "dekt": "AP van de contractiele cel: snelle Na+-instroom, plateau door Ca2+, en de koppeling met de contractie.",
+   "mist": "Exacte fasenummering en de namen van de K+-stromen (I_to, I_Kr, I_Ks, I_K1)."
+  }
+ ],
+ "bl3-modulatie-van-het-hartritme": [
+  {
+   "id": "2L4FbEEsy1s",
+   "start": 64,
+   "einde": 653,
+   "titel": "Cardiovascular | Electrophysiology | Extrinsic Cardiac Conduction System",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Sympathische en parasympathische invloed op de sinusknoop en de hartfrequentie.",
+   "mist": "Bathmotropie en dromotropie als begrippen."
+  }
+ ],
+ "bl3-hoe-doen-ze-dat-op-celniveau": [
+  {
+   "id": "2L4FbEEsy1s",
+   "start": 314,
+   "einde": 1232,
+   "titel": "Cardiovascular | Electrophysiology | Extrinsic Cardiac Conduction System",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Receptoren en tweede boodschappers (bèta-1/cAMP, M2/K+-kanalen) en het effect op de AP-curve.",
+   "mist": "Details van I_f-modulatie zoals in de cursus."
+  }
+ ],
+ "bl4-wat-meet-een-ecg-en-waarvoor-dient-het": [
+  {
+   "id": "CNN30YHsJw0",
+   "start": 0,
+   "einde": 461,
+   "titel": "ECG Basics | How to Read & Interpret ECGs: Updated Lecture",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Fysica van het ECG: depolarisatievectoren en positieve/negatieve deflectie.",
+   "mist": "Toepassingen en indicaties van een ECG."
+  }
+ ],
+ "bl4-nomenclatuur-deflexies-segmenten-intervallen": [
+  {
+   "id": "CNN30YHsJw0",
+   "start": 461,
+   "einde": 2168,
+   "titel": "ECG Basics | How to Read & Interpret ECGs: Updated Lecture",
+   "kanaal": "Ninja Nerd",
+   "dekt": "P-golf, PR-segment en -interval, Q, R, S, ST-segment en T-golf, telkens uit de vectoren verklaard.",
+   "mist": "Normaalwaarden in tabelvorm. Let op: het hoofdstuk heet in de video \"Ventricular repolarization (S wave)\", maar de S-golf is ventriculaire depolarisatie, wat de spreker ook zo uitlegt."
+  }
+ ],
+ "bl4-elementaire-begrippen-hartvector-en-afleidingen": [
+  {
+   "id": "ZwHCpl22tLU",
+   "start": 107,
+   "einde": 312,
+   "titel": "Cardiovascular | ECG Basics",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Positieve en negatieve deflectie volgens de richting van de vector tegenover de elektrode.",
+   "mist": "Dipoolmoment en projectie op de as van een afleiding."
+  }
+ ],
+ "bl4-de-12-afleidingen": [
+  {
+   "id": "CNN30YHsJw0",
+   "start": 2168,
+   "einde": 3496,
+   "titel": "ECG Basics | How to Read & Interpret ECGs: Updated Lecture",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Bipolaire extremiteitsafleidingen (I, II, III), augmented afleidingen en de precordiale afleidingen met hun plaatsing.",
+   "mist": "Sterpunt van Wilson; wet van Einthoven."
+  }
+ ],
+ "bl4-kalibratie": [
+  {
+   "id": "CNN30YHsJw0",
+   "start": 4200,
+   "einde": 4520,
+   "titel": "ECG Basics | How to Read & Interpret ECGs: Updated Lecture",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Kleine en grote vakjes: 5 mm = 0,20 s en 0,5 mV.",
+   "mist": "Wat er verandert bij 50 mm/s of 12,5 mm/s."
+  }
+ ],
+ "bl4-het-qt-interval": [
+  {
+   "id": "TTYGxK1DNKA",
+   "start": 2610,
+   "einde": 2827,
+   "titel": "MASTER ECG/EKG INTERPRETATION: A Systematic Approach for 12 Lead ECG/EKGs",
+   "kanaal": "Ninja Nerd",
+   "dekt": "QT meten, QTc en de grenswaarden voor een verlengd QT.",
+   "mist": "Het mechanisme (kraan/afvoerputje), hERG-blokkade."
+  }
+ ],
+ "bl4-abnormale-prikkelvorming": [
+  {
+   "id": "-n_ciSV3oDE",
+   "start": 524,
+   "einde": 1747,
+   "titel": "Arrhythmias | Clinical Medicine",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Mechanismen van tachyaritmieën: verhoogde automaticiteit, getriggerde activiteit, reentry.",
+   "mist": "EAD tegenover DAD in detail zoals in de cursus; dit is een klinische video en gaat verder dan de cursus."
+  }
+ ],
+ "bl4-abnormale-geleiding-vertraging-en-blok": [
+  {
+   "id": "791ZsLSmCjo",
+   "start": 425,
+   "einde": 785,
+   "titel": "Cardiovascular | ECG's",
+   "kanaal": "Ninja Nerd",
+   "dekt": "AV-blok eerste graad, Mobitz I (Wenckebach), Mobitz II en derde graad op het ECG.",
+   "mist": "Bundeltakblok (R' in V1)."
+  }
+ ],
+ "bl4-fibrillatie": [
+  {
+   "id": "791ZsLSmCjo",
+   "start": 873,
+   "einde": 1061,
+   "titel": "Cardiovascular | ECG's",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Voorkamerflutter en voorkamerfibrillatie op het ECG.",
+   "mist": "Ventrikelfibrillatie; gevolgen (trombo-embolie)."
+  }
+ ],
+ "bl4-ischemie-en-het-ecg": [
+  {
+   "id": "TTYGxK1DNKA",
+   "start": 1106,
+   "einde": 1581,
+   "titel": "MASTER ECG/EKG INTERPRETATION: A Systematic Approach for 12 Lead ECG/EKGs",
+   "kanaal": "Ninja Nerd",
+   "dekt": "ST-elevatie en ST-depressie: criteria en betekenis.",
+   "mist": "De ischemievector (subendocardiaal tegenover transmuraal) zoals in de cursus."
+  }
+ ],
+ "bl4-stap-2-de-hartfrequentie": [
+  {
+   "id": "lSxD3Vxd2jA",
+   "start": 116,
+   "einde": 248,
+   "titel": "ECG Interpretation | Clinical Medicine",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Hartfrequentie uit het ECG: 300 gedeeld door het aantal grote vakken, en de 6-secondenmethode.",
+   "mist": "1500 gedeeld door het aantal kleine vakken."
+  }
+ ],
+ "bl4-stap-3-de-elektrische-hartas-frontaal-vlak": [
+  {
+   "id": "lSxD3Vxd2jA",
+   "start": 746,
+   "einde": 968,
+   "titel": "ECG Interpretation | Clinical Medicine",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Hartas met de duimenmethode (I en aVF) en afleiding II om normaal en linkerasdeviatie te scheiden.",
+   "mist": "Graden van het assenstelsel uittekenen."
+  },
+  {
+   "id": "TTYGxK1DNKA",
+   "start": 3129,
+   "einde": 3554,
+   "titel": "MASTER ECG/EKG INTERPRETATION: A Systematic Approach for 12 Lead ECG/EKGs",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Normale as, linker- en rechterasdeviatie en extreme as, met oorzaken.",
+   "mist": "Bepalen in graden."
+  }
+ ],
+ "bl4-stap-4-intervallen-en-verhoudingen": [
+  {
+   "id": "lSxD3Vxd2jA",
+   "start": 968,
+   "einde": 1183,
+   "titel": "ECG Interpretation | Clinical Medicine",
+   "kanaal": "Ninja Nerd",
+   "dekt": "PR, QRS en QT nakijken.",
+   "mist": "P/QRS-verhouding."
+  }
+ ],
+ "bl5-het-wiggers-diagram-fase-per-fase-linkerhart": [
+  {
+   "id": "xamYVlNF5Zo",
+   "start": 0,
+   "einde": 1438,
+   "titel": "Cardiovascular | Cardiac Cycle",
+   "kanaal": "Ninja Nerd",
+   "dekt": "De hartcyclus fase per fase: vulling, isovolumetrische contractie, ejectie, isovolumetrische relaxatie, gekoppeld aan ECG en kleppen.",
+   "mist": "Volledig Wiggers-diagram met drukken. Let op: de video zegt dat 70-80% passief \"door de zwaartekracht\" vult en de atria de rest (20%) leveren; volgens de cursus levert de atrial kick in rust 10-20% en vult de ventrikel door de drukgradiënt."
+  }
+ ],
+ "bl5-harttonen-en-geruisen": [
+  {
+   "id": "9DzhhagWeNc",
+   "start": 61,
+   "einde": 561,
+   "titel": "Heart Sounds & Murmurs | Clinical Medicine",
+   "kanaal": "Ninja Nerd",
+   "dekt": "S1, S2, S3 en S4 en hun oorsprong.",
+   "mist": "Geruisen bij kleplijden staan verderop in de video."
+  }
+ ],
+ "bl5-fysiologische-splitsing-van-s2": [
+  {
+   "id": "9DzhhagWeNc",
+   "start": 561,
+   "einde": 707,
+   "titel": "Heart Sounds & Murmurs | Clinical Medicine",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Fysiologische splitsing van S2 bij inspiratie (meer veneuze terugkeer naar rechts).",
+   "mist": "Rechts tegenover links in drukken."
+  }
+ ],
+ "bl6-preload": [
+  {
+   "id": "0O3FfHPE9PU",
+   "start": 1251,
+   "einde": 1864,
+   "titel": "Cardiovascular | Cardiac Output",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Preload en het Frank-Starlingmechanisme.",
+   "mist": "Lengte-spanningsrelatie op sarcomeerniveau zoals in de cursus."
+  }
+ ],
+ "bl6-de-wet-van-frank-starling": [
+  {
+   "id": "0O3FfHPE9PU",
+   "start": 1251,
+   "einde": 1864,
+   "titel": "Cardiovascular | Cardiac Output",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Meer vulling, meer rek, krachtigere contractie.",
+   "mist": "De curve en de verschuiving bij inotropie."
+  }
+ ],
+ "bl6-contractiliteit-inotropie": [
+  {
+   "id": "0O3FfHPE9PU",
+   "start": 1864,
+   "einde": 2296,
+   "titel": "Cardiovascular | Cardiac Output",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Contractiliteit en de rol van Ca2+ en sympathische stimulatie.",
+   "mist": "ESPVR in de PV-lus."
+  }
+ ],
+ "bl6-afterload": [
+  {
+   "id": "0O3FfHPE9PU",
+   "start": 2296,
+   "einde": 2628,
+   "titel": "Cardiovascular | Cardiac Output",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Afterload als weerstand tegen de ejectie.",
+   "mist": "Afterload als wandspanning (Laplace) zoals in de cursus."
+  }
+ ],
+ "bl6-de-regeling-vier-knoppen": [
+  {
+   "id": "0O3FfHPE9PU",
+   "start": 186,
+   "einde": 2628,
+   "titel": "Cardiovascular | Cardiac Output",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Hartfrequentie, preload, contractiliteit en afterload als determinanten van het hartdebiet.",
+   "mist": "Diastolische functie; de PV-lus."
+  }
+ ],
+ "bl7-1-detector-de-baroreceptoren": [
+  {
+   "id": "Yyz0E5CpCNQ",
+   "start": 103,
+   "einde": 414,
+   "titel": "Cardiovascular | Blood Pressure Regulation | Hypotension",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Baroreceptoren in de aortaboog en de sinus caroticus, en hun respons op rek.",
+   "mist": "Vuurfrequentie-drukcurve."
+  }
+ ],
+ "bl7-2-afferenten": [
+  {
+   "id": "Yyz0E5CpCNQ",
+   "start": 160,
+   "einde": 414,
+   "titel": "Cardiovascular | Blood Pressure Regulation | Hypotension",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Afferenten via de n. vagus (aorta) en de n. glossopharyngeus (carotis) naar de nucleus tractus solitarius."
+  }
+ ],
+ "bl7-3-coordinatie-de-medulla-oblongata": [
+  {
+   "id": "Yyz0E5CpCNQ",
+   "start": 414,
+   "einde": 728,
+   "titel": "Cardiovascular | Blood Pressure Regulation | Hypotension",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Het cardiovasculaire centrum in de medulla.",
+   "mist": "Indeling in vasomotorisch centrum, cardio-acceleratorisch en -inhibitorisch centrum zoals in de cursus."
+  }
+ ],
+ "bl7-4-efferenten-het-autonoom-zenuwstelsel": [
+  {
+   "id": "CnWFcOJBqRk",
+   "start": 225,
+   "einde": 1055,
+   "titel": "Cardiovascular | Blood Pressure Regulation | Hypertension",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Bij een bloeddrukstijging: parasympathische remming van het hart en vasodilatatie."
+  },
+  {
+   "id": "Yyz0E5CpCNQ",
+   "start": 728,
+   "einde": 1360,
+   "titel": "Cardiovascular | Blood Pressure Regulation | Hypotension",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Sympathische efferenten naar hart en vaten bij een bloeddrukdaling.",
+   "mist": "Parasympathische tak (zie de hypertensievideo)."
+  }
+ ],
+ "bl7-de-baroreflex-samengevat": [
+  {
+   "id": "Yyz0E5CpCNQ",
+   "start": 103,
+   "einde": 1360,
+   "titel": "Cardiovascular | Blood Pressure Regulation | Hypotension",
+   "kanaal": "Ninja Nerd",
+   "dekt": "De hele baroreflex bij hypotensie: detector, afferenten, medulla, efferenten, effectoren.",
+   "mist": "Carotismassage; chemoreceptoren."
+  }
+ ],
+ "bl7-wat-gebeurt-er-bij-een-verhoogde-atriale-vulling": [
+  {
+   "id": "0O3FfHPE9PU",
+   "start": 2628,
+   "einde": 2699,
+   "titel": "Cardiovascular | Cardiac Output",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Het Bainbridge-reflex.",
+   "mist": "ANP (zie de hypertensievideo) en de werking op de nier."
+  }
+ ],
+ "bl7-vasoactieve-stoffen": [
+  {
+   "id": "Yyz0E5CpCNQ",
+   "start": 1360,
+   "einde": 2068,
+   "titel": "Cardiovascular | Blood Pressure Regulation | Hypotension",
+   "kanaal": "Ninja Nerd",
+   "dekt": "RAAS, aldosteron en ADH als middellange-termijnregeling.",
+   "mist": "ANP en de lokale vasoactieve stoffen."
+  }
+ ],
+ "bl7-het-effectief-circulerend-volume-en-de-nier": [
+  {
+   "id": "CnWFcOJBqRk",
+   "start": 1362,
+   "einde": 2057,
+   "titel": "Cardiovascular | Blood Pressure Regulation | Hypertension",
+   "kanaal": "Ninja Nerd",
+   "dekt": "ANP en natriurese bij een te hoog volume.",
+   "mist": "Druknatriurese."
+  }
+ ],
+ "bl10-basisgrootheden-druk-debiet-weerstand": [
+  {
+   "id": "2g7pFPXG2eE",
+   "start": 7,
+   "einde": 967,
+   "titel": "Cardiovascular | Fundamentals of Blood Pressure",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Bloeddruk, debiet en snelheid, en het verband met de doorsnede van de vaten."
+  }
+ ],
+ "bl10-de-continuiteitsvergelijking": [
+  {
+   "id": "2g7pFPXG2eE",
+   "start": 624,
+   "einde": 967,
+   "titel": "Cardiovascular | Fundamentals of Blood Pressure",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Snelheid daalt als de totale doorsnede stijgt (capillairen traagst)."
+  }
+ ],
+ "bl10-laminaire-constante-stroming-de-wet-van-poiseuil": [
+  {
+   "id": "2g7pFPXG2eE",
+   "start": 967,
+   "einde": 1523,
+   "titel": "Cardiovascular | Fundamentals of Blood Pressure",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Weerstand en de factoren uit Poiseuille (straal tot de vierde macht, lengte, viscositeit).",
+   "mist": "Poiseuille als formule met getallen."
+  }
+ ],
+ "bl10-laminaire-en-turbulente-stroming": [
+  {
+   "id": "2g7pFPXG2eE",
+   "start": 1523,
+   "einde": 2172,
+   "titel": "Cardiovascular | Fundamentals of Blood Pressure",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Laminaire tegenover turbulente stroming en wanneer turbulentie optreedt.",
+   "mist": "Het getal van Reynolds als formule."
+  }
+ ],
+ "bl12-de-ventrikels-en-hun-kleppen": [
+  {
+   "id": "7ERVxf5eD7k",
+   "start": 1122,
+   "einde": 1391,
+   "titel": "Anatomy of the Heart and Coronary Circulation",
+   "kanaal": "Ninja Nerd",
+   "dekt": "De vier kleppen: atrioventriculaire en semilunaire kleppen.",
+   "mist": "Bouw per ventrikel in detail."
+  }
+ ],
+ "bl12-histologie-van-de-hartwand": [
+  {
+   "id": "7ERVxf5eD7k",
+   "start": 56,
+   "einde": 283,
+   "titel": "Anatomy of the Heart and Coronary Circulation",
+   "kanaal": "Ninja Nerd",
+   "dekt": "De lagen van de hartwand: endocard, myocard, epicard en pericard."
+  }
+ ],
+ "bl12-de-coronaire-circulatie": [
+  {
+   "id": "TEcPhovaAg4",
+   "start": 89,
+   "einde": 390,
+   "titel": "Circulatory System | Coronary Circulation",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Oorsprong en verloop van de rechter en linker kransslagader en hun takken.",
+   "mist": "Dominantie en welke wand welke tak bevloeit."
+  },
+  {
+   "id": "7ERVxf5eD7k",
+   "start": 1391,
+   "einde": 1952,
+   "titel": "Anatomy of the Heart and Coronary Circulation",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Kransslagaders in detail op een model."
+  }
+ ],
+ "bl12-veneuze-drainage-van-het-hart": [
+  {
+   "id": "7ERVxf5eD7k",
+   "start": 1952,
+   "einde": 2177,
+   "titel": "Anatomy of the Heart and Coronary Circulation",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Venen van het hart en de sinus coronarius.",
+   "mist": "Venae cordis minimae (Thebesius)."
+  }
+ ],
+ "bl12-het-geleidingsweefsel": [
+  {
+   "id": "7ERVxf5eD7k",
+   "start": 2177,
+   "einde": 2424,
+   "titel": "Anatomy of the Heart and Coronary Circulation",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Het geleidingssysteem anatomisch."
+  }
+ ],
+ "bl12-lymfe-en-innervatie-van-het-hart": [
+  {
+   "id": "7ERVxf5eD7k",
+   "start": 2424,
+   "einde": 2680,
+   "titel": "Anatomy of the Heart and Coronary Circulation",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Sympathische (T1-T5, plexus cardiacus) en parasympathische (n. vagus) innervatie.",
+   "mist": "Lymfedrainage van het hart."
+  }
+ ],
+ "bl15-plasma-en-bloedcellen-de-hematocriet": [
+  {
+   "id": "yF22BfXEO5g",
+   "start": 0,
+   "einde": 165,
+   "titel": "Hematology | Hematocrit",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Hematocriet als percentage rode bloedcellen, gemiddeld ongeveer 45%.",
+   "mist": "Normaalwaarden per geslacht. Stop bij 165 s: daarna zegt de video dat elke waarde onder 45% anemie en boven 45% polycytemie is, wat niet klopt (er is een normaal bereik)."
+  }
+ ],
+ "bl15-het-plasma": [
+  {
+   "id": "yF22BfXEO5g",
+   "start": 374,
+   "einde": 645,
+   "titel": "Hematology | Hematocrit",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Samenstelling van het plasma.",
+   "mist": "Serum tegenover plasma."
+  }
+ ],
+ "bl15-regeling-erytropoetine-epo": [
+  {
+   "id": "kcnOXlr-9Ic",
+   "start": 884,
+   "einde": 1068,
+   "titel": "Hematology | Erythropoiesis: Red Blood Cell Formation: Part 1",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Hormonale regeling van de erytropoëse door de nier (EPO).",
+   "mist": "Transcript kon niet gelezen worden; alleen op de hoofdstukindeling gekozen."
+  }
+ ],
+ "bl15-erytropoese": [
+  {
+   "id": "kcnOXlr-9Ic",
+   "start": 1068,
+   "einde": 1587,
+   "titel": "Hematology | Erythropoiesis: Red Blood Cell Formation: Part 1",
+   "kanaal": "Ninja Nerd",
+   "dekt": "De stadia van de erytropoëse.",
+   "mist": "Transcript kon niet gelezen worden; alleen op de hoofdstukindeling gekozen."
+  }
+ ],
+ "bl15-afbraak-in-de-milt": [
+  {
+   "id": "aIQ9Ex_nFUU",
+   "start": 160,
+   "einde": 625,
+   "titel": "Hematology | Erythropoiesis: Lifespan & Destruction: Part 2",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Afbraak van oude rode bloedcellen in de milt, afbraak van hemoglobine tot bilirubine."
+  }
+ ],
+ "bl15-bloedgroepen": [
+  {
+   "id": "9DnlP6AgQdQ",
+   "start": 0,
+   "einde": 968,
+   "titel": "Hematology | Blood Typing",
+   "kanaal": "Ninja Nerd",
+   "dekt": "ABO-antigenen en -antistoffen en de Rhesusfactor, uitgewerkt per bloedgroep."
+  }
+ ],
+ "bl16-vasoconstrictie": [
+  {
+   "id": "SGzp9wqeu84",
+   "start": 381,
+   "einde": 652,
+   "titel": "Hematology | Hemostasis: Coagulation Cascade",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Vasculaire spasme als eerste stap van de hemostase."
+  }
+ ],
+ "bl16-primaire-hemostase-de-bloedplaatjesaggregatie": [
+  {
+   "id": "aSRI6BGXX70",
+   "start": 63,
+   "einde": 650,
+   "titel": "Antiplatelet, Anticoagulant, Thrombolytic Agents",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Plaatjesadhesie via vWF, activatie met ADP en TXA2, aggregatie via GPIIb/IIIa en fibrinogeen."
+  },
+  {
+   "id": "SGzp9wqeu84",
+   "start": 652,
+   "einde": 1017,
+   "titel": "Hematology | Hemostasis: Coagulation Cascade",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Plaatjesplug: adhesie, activatie en aggregatie.",
+   "mist": "Von Willebrandfactor en GPIb (adhesie) worden niet genoemd; die staan in de antiaggregantiavideo (63-650 s)."
+  }
+ ],
+ "bl16-secundaire-hemostase-de-stollingscascade": [
+  {
+   "id": "SGzp9wqeu84",
+   "start": 1017,
+   "einde": 1951,
+   "titel": "Hematology | Hemostasis: Coagulation Cascade",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Extrinsieke, intrinsieke en gemeenschappelijke pathway tot fibrine.",
+   "mist": "Amplificatie en de link met de plaatjes zoals in de cursus. Let op: de video begint bij factor XII (intrinsiek) alsof dat de eerste stap is; in de cursus start de stolling bij weefselschade via tissue factor en factor VIIa (extrinsiek), de intrinsieke weg komt pas bij de amplificatie."
+  }
+ ],
+ "bl16-fibrinolyse": [
+  {
+   "id": "SGzp9wqeu84",
+   "start": 2173,
+   "einde": 2367,
+   "titel": "Hematology | Hemostasis: Coagulation Cascade",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Plasminogeen, tPA en plasmine breken het stolsel af.",
+   "mist": "Remmers van de fibrinolyse (PAI-1, antiplasmine)."
+  }
+ ],
+ "bl16-antiaggregantia-antiplaatjesmiddelen": [
+  {
+   "id": "aSRI6BGXX70",
+   "start": 690,
+   "einde": 1613,
+   "titel": "Antiplatelet, Anticoagulant, Thrombolytic Agents",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Aspirine (COX), P2Y12-blokkers, GPIIb/IIIa-remmers en PDE-remmers."
+  }
+ ],
+ "bl16-anticoagulantia-overzicht": [
+  {
+   "id": "aSRI6BGXX70",
+   "start": 2330,
+   "einde": 3160,
+   "titel": "Antiplatelet, Anticoagulant, Thrombolytic Agents",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Heparines, DOAC's (Xa- en trombineremmers) en warfarine, telkens met hun aangrijpingspunt in de cascade.",
+   "mist": "Factor XI-remmers."
+  }
+ ],
+ "bl16-heparines": [
+  {
+   "id": "aSRI6BGXX70",
+   "start": 2330,
+   "einde": 2680,
+   "titel": "Antiplatelet, Anticoagulant, Thrombolytic Agents",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Indirecte remming via antitrombine: UFH, LMWH, fondaparinux."
+  }
+ ],
+ "bl16-doac-s-directe-orale-anticoagulantia": [
+  {
+   "id": "aSRI6BGXX70",
+   "start": 2680,
+   "einde": 2880,
+   "titel": "Antiplatelet, Anticoagulant, Thrombolytic Agents",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Directe Xa-remmers en directe trombineremmers."
+  }
+ ],
+ "bl16-vitamine-k-antagonisten-vka-coumarines": [
+  {
+   "id": "aSRI6BGXX70",
+   "start": 2880,
+   "einde": 3160,
+   "titel": "Antiplatelet, Anticoagulant, Thrombolytic Agents",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Warfarine en de vitamine K-afhankelijke factoren II, VII, IX, X."
+  }
+ ],
+ "bl16-trombolytica": [
+  {
+   "id": "aSRI6BGXX70",
+   "start": 3160,
+   "einde": 3645,
+   "titel": "Antiplatelet, Anticoagulant, Thrombolytic Agents",
+   "kanaal": "Ninja Nerd",
+   "dekt": "Fibrinolyse en trombolytica (alteplase, tenecteplase)."
+  }
+ ]
+}

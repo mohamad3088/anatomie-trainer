@@ -6,6 +6,7 @@ import ZORG from './zorgtraject/inhoud/videos.json'
 import THKBIO from './biologie-thk/inhoud/videos.json'
 import MPV from './mpv/inhoud/videos.json'
 import BIOFYS from './biofysica/inhoud/videos.json'
+import BLOED from './bloedsomloop/inhoud/videos.json'
 
 /**
  * YouTube-uitleg per sectie van de samenvattingen (sleutel = sectie-id, uniek over alle vakken) en per begrip.
@@ -494,6 +495,8 @@ Object.assign(VIDEOS, THKBIO)
 Object.assign(VIDEOS, MPV)
 // Biofysica (tandheelkunde): uit scripts/biofys/import.mjs (sectie-id's beginnen met "bf")
 Object.assign(VIDEOS, BIOFYS)
+// MFP bloedsomloop: uit scripts/bloed/videos.mjs (sectie-id's beginnen met "bl"; `mist` noemt ook waar de video afwijkt van de cursus)
+Object.assign(VIDEOS, BLOED)
 
 /** Begrippen waarbij een video past; de eerste regel die past wint (max. 2 video's per begrip). */
 const BEGRIP_REGELS: [RegExp, VideoVerwijzing[]][] = [

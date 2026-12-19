@@ -408,6 +408,7 @@ export default function App() {
           <Route path="/bloed/lezen" element={epi(<BloedInhoud />)} />
           <Route path="/bloed/lezen/:sectie" element={epi(<BloedLeesSectie />)} />
           <Route path="/bloed/grote-lijn" element={epi(<BloedGroteLijn />)} />
+          <Route path="/bloed/videos" element={<VideosPage vak="bloedsomloop" />} />
           <Route path="/bloed/oefenen" element={epi(<BloedOefenen />)} />
           <Route path="/bloed/oud" element={epi(<BloedOud />)} />
           <Route path="/bloed/sessie" element={epi(<BloedSessie />)} />

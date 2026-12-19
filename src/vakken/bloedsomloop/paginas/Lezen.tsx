@@ -1,11 +1,14 @@
 // Lezen: de samenvatting H0–H16, de oude examenvragen met uitwerking (Z2) en wat niet verwerkt is (Z3), woordelijk.
 // Elke ### en #### is een sectie (id's zoals vragen/SECTIES.json); een ###-kop zonder eigen tekst toont zijn subsecties.
+// Onder een sectie: de video's van inhoud/videos.json (met "Behandelt" en "Ontbreekt", ook waar de video afwijkt van de cursus).
 import { useEffect, useMemo, useState } from 'react'
 import { Link, useParams, useSearchParams } from 'react-router-dom'
 import { HoofdstukBlok } from '../../../components/Hoofdstuk'
 import Icoon from '../../../components/Icoon'
+import VideoUitleg from '../../../components/VideoUitleg'
 import { PaginaTitel } from '../../../components/Pagina'
 import { ANALYSE, ALLE_DELEN, GROTE_LIJN, HOOFDSTUKKEN, HOOFDSTUK_VAN_SECTIE, LEERSTOF, NIET_VERWERKT, OEFENVRAGEN, SECTIES, deelVan, heeftTekst, kinderen, kort, leesbaar, zoek, type Hoofdstuk } from '../inhoud'
+import { videosVoorSectie } from '../../videos'
 import { useBloedInstellingen, useLeesStatus, useNotities, type LeesStatus } from '../opslag'
 import Blokken from '../ui/Blokken'
 import { MERK } from '../tekst'
@@ -152,6 +155,8 @@ export function LeesSectie() {
           </ul>
         </section>
       )}
+
+      <VideoUitleg videos={videosVoorSectie(sectie)} />
 
       {heeftTekst(s) && (
         <section className="card space-y-3">
