@@ -14,7 +14,9 @@ import BekijkBalk from "./toegang/BekijkBalk";
 import { startToegang } from "./toegang/toegang";
 import { startGebruiksteller } from "./toegang/gebruik";
 
-registerSW({ immediate: true });
+// Een tabblad dat lang openstaat, kijkt elk half uur of er een nieuwe versie van de site is (anders draait het
+// de oude versie tot iemand de pagina herlaadt).
+registerSW({ immediate: true, onRegisteredSW: (_url, reg) => { if (reg) setInterval(() => { void reg.update().catch(() => {}); }, 30 * 60_000); } });
 // Eerst (kort) de voortgang uit de cloud ophalen als dit toestel gekoppeld is, dan pas de pagina tonen.
 await startSync();
 // Toegangspoort: wie niet ingelogd en goedgekeurd is, ziet de site niet (src/toegang).

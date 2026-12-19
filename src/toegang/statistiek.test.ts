@@ -14,7 +14,12 @@ describe("statistieken voor de beheerder", () => {
     // 0,5 min (eerste) + 2 min (gat) + 1 min (na lange pauze: eigen tijd)
     expect(tijdUitAntwoorden(lijst)).toBeCloseTo(3.5);
   });
-  it("gemeten minuten winnen van de schatting; telt gebruikers per dag", () => {
+  it("de schatting wint als de meting kleiner is (bv. tabblad met een oude versie)", () => {
+    const antw = Array.from({ length: 61 }, (_, i) => ({ ts: om(18, 10, i), ms: 30_000 }));
+    const s = bereken([{ uid: "x", naam: "X", email: "", antwoorden: antw, minuten: { "2026-12-18": 5 } }], 1, nu);
+    expect(s.dagen[0].minuten).toBeCloseTo(60.5);
+  });
+  it("gemeten minuten winnen als ze groter zijn dan de schatting; telt gebruikers per dag", () => {
     const a: GebruikerData = { uid: "a", naam: "A", email: "", antwoorden: [{ ts: om(18, 9), ms: 60_000 }], minuten: { "2026-12-18": 25, "2026-12-16": 10 } };
     const b: GebruikerData = { uid: "b", naam: "B", email: "", antwoorden: [{ ts: om(17, 9), ms: 120_000 }], minuten: {} };
     const c: GebruikerData = { uid: "c", naam: "C", email: "", antwoorden: [], minuten: {} };

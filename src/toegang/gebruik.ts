@@ -1,11 +1,13 @@
-// Telt hoeveel minuten iemand actief op de site is (pagina zichtbaar en de laatste 2 minuten iets gedaan).
+// Telt hoeveel minuten iemand actief op de site is: pagina zichtbaar en de laatste 5 minuten iets gedaan
+// (muis, toetsen, scrollen, aanraken), of in een video/pdf bezig (focus in een iframe).
 // Per dag en per toestel in kv "gebruik:<toestel>" = { "2026-12-18": minuten }. Die kv-sleutel gaat met de
 // gewone synchronisatie mee naar de cloud, zodat de beheerder ze in de statistieken (Statistieken.tsx) ziet.
 import { db } from "../lib/db";
 import { bekeken, gekoppeld, toestelId } from "../sync/wachtrij";
 
 const TIK_MS = 30_000;
-const ACTIEF_MS = 2 * 60_000;
+const ACTIEF_MS = 5 * 60_000;
+const OPSLAAN_MS = 2 * 60_000;
 const BEWAAR_DAGEN = 400;
 
 /** Lokale datum als JJJJ-MM-DD. */
@@ -31,7 +33,9 @@ export function startGebruiksteller() {
   let open = 0; // minuten die nog niet opgeslagen zijn
   let laatsteOpslag = Date.now();
   const actie = () => { laatsteActie = Date.now(); };
-  for (const e of ["pointerdown", "keydown", "scroll", "touchstart", "wheel"]) window.addEventListener(e, actie, { passive: true, capture: true });
+  for (const e of ["pointerdown", "pointermove", "keydown", "scroll", "touchstart", "wheel"]) window.addEventListener(e, actie, { passive: true, capture: true });
+  // Een video of pdf (iframe) vangt alle muis- en toetsgebeurtenissen op: wie erin klikte, kijkt of leest.
+  const inIframe = () => document.activeElement?.tagName === "IFRAME";
 
   const bewaar = async () => {
     laatsteOpslag = Date.now();
@@ -44,8 +48,9 @@ export function startGebruiksteller() {
     } catch { /* volgende keer opnieuw */ }
   };
   setInterval(() => {
-    if (document.visibilityState === "visible" && Date.now() - laatsteActie < ACTIEF_MS) open += TIK_MS / 60_000;
-    if (Date.now() - laatsteOpslag >= 5 * 60_000) void bewaar();
+    if (document.visibilityState === "visible" && (Date.now() - laatsteActie < ACTIEF_MS || inIframe())) open += TIK_MS / 60_000;
+    if (Date.now() - laatsteOpslag >= OPSLAAN_MS) void bewaar();
   }, TIK_MS);
   document.addEventListener("visibilitychange", () => { if (document.visibilityState === "hidden") void bewaar(); else actie(); });
+  window.addEventListener("pagehide", () => { void bewaar(); });
 }

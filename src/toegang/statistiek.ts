@@ -20,7 +20,7 @@ export function tijdUitAntwoorden(lijst: Antwoord[]): number {
   return ms / 60_000;
 }
 
-/** Per gebruiker per dag: minuten (gemeten, anders geschat uit antwoorden) en aantal antwoorden. */
+/** Per gebruiker per dag: minuten (gemeten of geschat uit antwoorden, het grootste) en aantal antwoorden. */
 export function perDag(g: GebruikerData): Map<string, { minuten: number; antwoorden: number }> {
   const groepen = new Map<string, Antwoord[]>();
   for (const a of g.antwoorden) { const d = dagVan(a.ts); if (!groepen.has(d)) groepen.set(d, []); groepen.get(d)!.push(a); }
@@ -29,7 +29,9 @@ export function perDag(g: GebruikerData): Map<string, { minuten: number; antwoor
   for (const d of dagen) {
     const lijst = groepen.get(d) ?? [];
     const gemeten = g.minuten[d] ?? 0;
-    uit.set(d, { minuten: gemeten > 0 ? gemeten : tijdUitAntwoorden(lijst), antwoorden: lijst.length });
+    // Het grootste van beide: de meting mist tijd van vóór de teller of uit een tabblad met een oude versie,
+    // de schatting mist het lezen.
+    uit.set(d, { minuten: Math.max(gemeten, tijdUitAntwoorden(lijst)), antwoorden: lijst.length });
   }
   return uit;
 }

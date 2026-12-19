@@ -143,7 +143,7 @@ export default function Statistieken() {
               </tbody>
             </table>
           </section>
-          <p className="text-xs text-slate-500">Tijd wordt pas sinds 18 december 2026 echt gemeten (minuten waarin iemand op de site bezig was). Voor eerdere dagen is ze geschat uit de beantwoorde vragen; lezen telt daar dus niet mee.</p>
+          <p className="text-xs text-slate-500">Tijd = minuten waarin iemand op de site bezig was (gemeten sinds 18 december 2026, verbeterd op 19 december), of de schatting uit de beantwoorde vragen als die hoger is. Voor dagen zonder meting telt lezen dus niet mee.</p>
         </>
       )}
     </main>
