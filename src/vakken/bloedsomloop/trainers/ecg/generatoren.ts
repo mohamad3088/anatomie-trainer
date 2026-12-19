@@ -75,8 +75,10 @@ function asUitleg(as: number): string {
 
 export const asExact: Generator = {
   naam: 'ecg-as-exact', trainer: 'ecg', concept: 'hartas', titel: 'Hartas in graden (geometrische methode)', sectie: S.as,
-  maak: (rng, m) => {
+  maak: (rng, m) => metHerkansing(() => {
     const as = m === 1 ? stapjes(-30, 150, 15, rng) : m === 2 ? stapjes(-90, 175, 5, rng) : stapjes(-170, 170, 5, rng)
+    // geen hoek precies op een grens (−30°, +90°, 180°, −90°): de uitleg noemt een sector (controle 19/12)
+    eis(afstandTotGrens(as) >= 5)
     const marge = m === 1 ? 15 : 10
     return {
       ...basis('ecg-as-exact', 'hartas', m, S.as),
@@ -92,7 +94,7 @@ export const asExact: Generator = {
       }),
       uitleg: asUitleg(as),
     }
-  },
+  }),
 }
 
 export const asSector: Generator = {
@@ -363,14 +365,18 @@ export const intervalMeten: Generator = {
       }
     }
     const waarde = welk === 'PR' ? pr : qrs
+    // vierde optie: de klassieke verwarring tussen PR (AV-geleiding) en QRS (ventrikeldepolarisatie)
+    const verwar = welk === 'PR'
+      ? { tekst: 'Verlengd door een bundeltakblok', fout: 'Een bundeltakblok verbreedt het QRS; het PR-interval (AV-geleiding) verandert er niet door.' }
+      : { tekst: 'Verbreed door een AV-blok 1e graad', fout: 'Een AV-blok 1e graad verlengt het PR-interval; het QRS blijft smal.' }
     const lijst = welk === 'PR'
-      ? ['Kort (< 120 ms): pre-excitatie via een extra verbinding', 'Normaal (120–200 ms)', 'Verlengd (> 200 ms): AV-blok 1e graad']
-      : ['Normaal (< 100 ms)', 'Onvolledig bundeltakblok (100–120 ms)', 'Volledig bundeltakblok (> 120 ms)']
+      ? ['Kort (< 120 ms): pre-excitatie via een extra verbinding', 'Normaal (120–200 ms)', 'Verlengd (> 200 ms): AV-blok 1e graad', verwar.tekst]
+      : ['Normaal (< 100 ms)', 'Onvolledig bundeltakblok (100–120 ms)', 'Volledig bundeltakblok (> 120 ms)', verwar.tekst]
     const i = welk === 'PR' ? (waarde < 120 ? 0 : waarde <= 200 ? 1 : 2) : waarde < 100 ? 0 : waarde <= 120 ? 1 : 2
     return {
       ...kop, beeld, stappen: [stap],
       vraag: `Wat besluit je uit ${MAAT_NAAM[welk]} van ${waarde} ms?`,
-      ...mcVast(lijst, lijst[i], Object.fromEntries(lijst.map((t) => [t, `${waarde} ms valt niet in dat bereik.`]))),
+      ...mcVast(lijst, lijst[i], Object.fromEntries(lijst.map((t) => [t, t === verwar.tekst ? verwar.fout : `${waarde} ms valt niet in dat bereik.`]))),
       uitleg: welk === 'PR'
         ? 'PR = AV-geleidingstijd, normaal 120–200 ms (H4). Langer dan 200 ms met elke P doorgeleid = AV-blok 1e graad; abnormaal kort = de prikkel gaat buiten de AV-knoop om (Kent-bundel, pre-excitatie, H4 casus 2).'
         : 'Een bundeltakblok maakt het QRS breder dan 100 ms: onvolledig bij 100–120 ms, volledig bij meer dan 120 ms (H4).',
@@ -388,6 +394,13 @@ function bazettFouten(qt: number, rr: number) {
   ]
 }
 
+/** n kleine hokjes (25 mm/s) als "a grote hokjes × 200 ms + b kleine hokjes × 40 ms". */
+const hokjes = (n: number) => {
+  const g = Math.floor(n / 5)
+  const k = n % 5
+  return `${g} grote hokjes × 200 ms${k ? ` + ${k} kleine hokje${k > 1 ? 's' : ''} × 40 ms` : ''}`
+}
+
 export const qtc: Generator = {
   naam: 'ecg-qtc', trainer: 'ecg', concept: 'qt', titel: 'QTc met de formule van Bazett', sectie: S.qt,
   maak: (rng, m) => metHerkansing(() => {
@@ -403,8 +416,9 @@ export const qtc: Generator = {
         uitleg: `RR = 60 / ${nl(60000 / rr, 0)} = ${nl(rr / 1000, 2)} s. QTc = QT / √RR = ${qt} / ${nl(Math.sqrt(rr / 1000), 3)} = ${nl(w, 0)} ms. Bij RR = 1 s (60/min) is QTc = QT. Normaal: 360–450 ms (man), tot 460 ms (vrouw).`,
       }
     }
-    const nG = kies([3, 4, 5, 6], rng)
-    const rr = nG * 200
+    // RR in kleine hokjes (40 ms): 600–1200 ms, meer variatie dan alleen hele grote hokjes (controle 19/12)
+    const nK = stapjes(15, 30, 1, rng)
+    const rr = nK * 40
     const qt = stapjes(320, 480, 40, rng)
     eis(bazett(qt, rr) >= 340 && bazett(qt, rr) <= 520)
     const q1 = 400
@@ -414,12 +428,12 @@ export const qtc: Generator = {
     const beeld = alsJson(strookBeeld([{ naam: 'II', slagen }], duur, 25, 30))
     const kop = basis('ecg-qtc', 'qt', m, S.qt, 'rekenen')
     const slot = { ...getal(w, { marge: 0.05, eenheid: 'ms', decimalen: 0, fouten: bazettFouten(qt, rr) }) }
-    const uitleg = `RR = ${nG} grote hokjes × 200 ms = ${rr} ms; QT = ${qt / 40} kleine hokjes × 40 ms = ${qt} ms. QTc = ${qt} / √${nl(rr / 1000, 1)} = ${nl(w, 0)} ms.`
+    const uitleg = `RR = ${hokjes(nK)} = ${rr} ms; QT = ${qt / 40} kleine hokjes × 40 ms = ${qt} ms. QTc = ${qt} / √${nl(rr / 1000, 2)} = ${nl(w, 0)} ms.`
     if (m === 2) return { ...kop, vraag: 'Ritmestrook II, 25 mm/s. Meet RR en QT en bereken het QTc (Bazett).', beeld, ...slot, uitleg }
     return {
       ...kop, beeld,
       stappen: [
-        { ...getal(rr, { marge: 0, margeAbs: 40, eenheid: 'ms', decimalen: 0, fouten: [{ waarde: rr / 2, fout: 'Verkeerde papiersnelheid: bij 25 mm/s is een groot hokje 200 ms.' }] }), vraag: 'Ritmestrook II, 25 mm/s. Meet het RR-interval (ms).', uitleg: `${nG} grote hokjes × 200 ms = ${rr} ms.`, punten: 1 },
+        { ...getal(rr, { marge: 0, margeAbs: 40, eenheid: 'ms', decimalen: 0, fouten: [{ waarde: rr / 2, fout: 'Verkeerde papiersnelheid: bij 25 mm/s is een groot hokje 200 ms.' }] }), vraag: 'Ritmestrook II, 25 mm/s. Meet het RR-interval (ms).', uitleg: `${hokjes(nK)} = ${rr} ms.`, punten: 1 },
         { ...getal(qt, { marge: 0, margeAbs: 40, eenheid: 'ms', decimalen: 0, fouten: [{ waarde: qt - 160, fout: 'Tot het begin van de T gemeten: het QT loopt tot het einde van de T.' }] }), vraag: 'Meet het QT-interval (ms).', uitleg: `Begin QRS tot einde T: ${qt / 40} kleine hokjes × 40 ms = ${qt} ms.`, punten: 1 },
       ],
       vraag: 'Bereken het QTc met de formule van Bazett.', ...slot, uitleg,

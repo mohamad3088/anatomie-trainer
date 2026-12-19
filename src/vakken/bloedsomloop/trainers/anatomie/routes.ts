@@ -4,7 +4,7 @@
 // van interna, een tak overgeslagen, een verkeerde stam …). Een foute route is altijd ongeldig in de graaf.
 import { kies, schud, type Rng } from '../basis'
 import {
-  ALLE_KNOPEN, Hfd, boompad, kinderen, knoop, naam, ouder, padTekst, spiegel, stroompad, verbonden, isTak, zijtakken, afvoer,
+  ALLE_KNOPEN, Hfd, boompad, kinderen, knoop, naam, ouder, padTekst, spiegel, stroompad, verbonden, isTak, zijtakken, afvoer, ww,
 } from './data/graaf'
 
 export type RouteSoort = 'katheter' | 'embolus-art' | 'veneus' | 'embolus-ven' | 'portaal'
@@ -130,7 +130,7 @@ export function mutaties(r: Route, rng: Rng): Mutatie[] {
       const c = tak(p, i)
       const beide = kx.soort === 'arterie' && ouder(p[i - 1]) === x && ouder(p[i + 1]) === x
       const fout = c && kx.soort === 'arterie' && !beide
-        ? `Slaat ${lidw(x)} ${naam(x)} over: ${lidw(c)} ${naam(c)} ontspringt niet rechtstreeks uit ${lidw(p[i - 1] === c ? p[i + 1] : p[i - 1])} ${naam(p[i - 1] === c ? p[i + 1] : p[i - 1])}.`
+        ? `Slaat ${lidw(x)} ${naam(x)} over: ${lidw(c)} ${naam(c)} ${ww(naam(c), 'ontspringt', 'ontspringen')} niet rechtstreeks uit ${lidw(p[i - 1] === c ? p[i + 1] : p[i - 1])} ${naam(p[i - 1] === c ? p[i + 1] : p[i - 1])}.`
         : `Slaat ${lidw(x)} ${naam(x)} over: ${lidw(p[i - 1])} ${naam(p[i - 1])} en ${lidw(p[i + 1])} ${naam(p[i + 1])} zijn niet rechtstreeks verbonden.`
       zet([...p.slice(0, i), ...p.slice(i + 1)], fout)
     }
@@ -144,7 +144,7 @@ export function mutaties(r: Route, rng: Rng): Mutatie[] {
         if (!c) continue
         const ciCe = (knoop(x).basis === 'a-ci' && knoop(z).basis === 'a-ce') || (knoop(x).basis === 'a-ce' && knoop(z).basis === 'a-ci')
         const fout = kx.soort === 'arterie'
-          ? `${Hfd(lidw(c))} ${naam(c)} is geen tak van ${lidw(z)} ${naam(z)}: ze ontspringt uit ${lidw(x)} ${naam(x)}.`
+          ? `${Hfd(lidw(c))} ${naam(c)} ${ww(naam(c), 'is geen tak', 'zijn geen takken')} van ${lidw(z)} ${naam(z)}: ze ${ww(naam(c), 'ontspringt', 'ontspringen')} uit ${lidw(x)} ${naam(x)}.`
           : `${Hfd(lidw(c))} ${naam(c)} mondt niet uit in ${lidw(z)} ${naam(z)}, maar in ${lidw(x)} ${naam(x)}.`
         zet([...p.slice(0, i), z, ...p.slice(i + 1)], fout, ciCe)
       }

@@ -118,6 +118,37 @@ describe('model van de hartcyclus', () => {
     }
   })
 
+  it('elk toestandspaar is onderscheidbaar: geen andere toestand (in geen enkele ernst) toont het kenmerk van het doel', () => {
+    for (const w of ['pv', 'wiggers'] as const) {
+      for (const doel of TOESTAND_IDS) {
+        if (!TOESTANDEN[doel].vraagIn.includes(w)) continue
+        for (const t of TOESTAND_IDS) {
+          if (t === doel) continue
+          for (const e of [0, 1] as const) expect(pastBij(doel, cyclusVan(t, e), w), `${w}: ${doel} ← ${t} (${e})`).toBe(false)
+        }
+      }
+    }
+  })
+
+  it('aortaklepstenose: LV-piekdruk ± 170–210 mmHg, ruim boven elke andere toestand, met een zichtbare gradiënt (H9)', () => {
+    const andere = TOESTAND_IDS.filter((t) => t !== 'aortaklepstenose').flatMap((t) => [0, 1].map((e) => cyclusVan(t, e as 0 | 1).m.plvMax))
+    for (const e of [0, 1] as const) {
+      const m = cyclusVan('aortaklepstenose', e).m
+      expect(m.plvMax).toBeGreaterThan(170); expect(m.plvMax).toBeLessThan(210)
+      expect(m.aoSys).toBeGreaterThan(100); expect(m.aoSys).toBeLessThan(125)
+      expect(m.aortaGradient).toBeGreaterThan(50)
+      expect(m.plvMax).toBeGreaterThan(Math.max(...andere) + 15) // ook boven "meer afterload"
+    }
+  })
+
+  it('mitralisinsufficiëntie: aorta blijft ± 100–115/60–80 mmHg (een lage aortadruk is geen kenmerk van MI)', () => {
+    for (const e of [0, 1] as const) {
+      const m = cyclusVan('mitralisinsufficientie', e).m
+      expect(m.aoSys).toBeGreaterThan(100); expect(m.aoSys).toBeLessThan(115)
+      expect(m.aoDia).toBeGreaterThan(60); expect(m.aoDia).toBeLessThan(80)
+    }
+  })
+
   it('activatie: systole wordt maar weinig korter bij een hogere frequentie', () => {
     expect(systoleDuur(75)).toBeCloseTo(0.376, 2)
     expect(systoleDuur(150) / systoleDuur(75)).toBeGreaterThan(0.65)

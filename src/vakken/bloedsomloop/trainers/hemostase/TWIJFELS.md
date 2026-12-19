@@ -9,3 +9,4 @@
 7. **Hematocriet meteen na een acute bloeding "blijft (nog) gelijk"** (m3): steunt op de *(aanvulling)* "daalt pas echt na enkele uren, door de hemodilutie".
 8. **Antidota** zijn "ter info" in de samenvatting; alleen op moeilijkheid 3 gevraagd, met die vermelding.
 9. **Bloedvolume**: juist = 0,08 × gewicht (110 kg → 8,8 l, marge 5 %); de Z2-uitwerking rondt af tot "≈ 8 l", wat buiten de marge valt.
+10. **Na de controle van 19/12**: de uitleg van `hemo-bloedvolume` zegt nu "± 5,6 l bij 70 kg" (= 0,08 × 70, H15) in plaats van "5–5,5 l". De bankvragen die 5–5,5 l noemen (bl-h15-st-001, -cs-02-a, -kf-001) horen bij de vragenmaker.

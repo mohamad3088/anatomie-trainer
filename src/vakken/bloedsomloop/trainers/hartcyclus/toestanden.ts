@@ -39,7 +39,9 @@ export const TOESTANDEN: Record<ToestandId, Toestand> = {
   },
   aortaklepstenose: {
     id: 'aortaklepstenose', naam: 'Aortaklepstenose', bij: 'een aortaklepstenose', sectie: 'bl9-aortaklepstenose',
-    params: [p({ rAv: 0.1, edK: 0.04, ees: 4 }), p({ rAv: 0.13, edK: 0.045, ees: 4.4 })],
+    // concentrische hypertrofie: krachtiger (ees ↑) en stijver (edK ↑), met een iets hogere vullingsdruk; de LV
+    // bouwt zo ± 175–200 mmHg op tegenover een aorta van ± 110–120 mmHg (H9: "veel hogere systolische druk")
+    params: [p({ rAv: 0.13, edK: 0.04, ees: 6, ppv: 13 }), p({ rAv: 0.15, edK: 0.04, ees: 8, ppv: 13 })],
     ziet: {
       wiggers: 'een drukgradiënt over de aortaklep tijdens de ejectie: de LV-druk ligt veel hoger dan de aortadruk',
       pv: 'een hoge LV-druk tijdens de ejectie en een kleiner EDV (stijve, hypertrofe ventrikel: steilere EDPVR)',
@@ -66,7 +68,9 @@ export const TOESTANDEN: Record<ToestandId, Toestand> = {
   },
   mitralisinsufficientie: {
     id: 'mitralisinsufficientie', naam: 'Mitralisinsufficiëntie', bij: 'een mitralisinsufficiëntie', sectie: 'bl9-mitralisklepinsufficientie',
-    params: [p({ rMr: 0.2, edK: 0.02, v0: 25 }), p({ rMr: 0.12, edK: 0.018, v0: 30 })],
+    // excentrische dilatatie (edK ↓, v0 ↑) met een hogere vullingsdruk en reflectoire vasoconstrictie: de aorta
+    // blijft zo ± 105–110/70 mmHg, zodat een lage aortadruk niet als kenmerk van MI overkomt
+    params: [p({ rMr: 0.2, edK: 0.018, v0: 25, ppv: 15, svr: 1.2 }), p({ rMr: 0.12, edK: 0.018, v0: 30, ppv: 17, svr: 1.4 })],
     ziet: {
       wiggers: 'een hoge v-golf in het LA tijdens de systole en een LV-volume dat al daalt vóór de aortaklep opengaat',
       pv: 'een brede lus (groot EDV, klein ESV) zonder verticale isovolumetrische zijden: het volume daalt al tijdens de "isovolumetrische" contractie en relaxatie',
@@ -149,11 +153,13 @@ export function pastBij(t: ToestandId, c: Cyclus, w: Weergave): boolean {
       case 'normaal':
         return iso && gelijkeHr && Math.abs(m.aoSys - n.aoSys) < 8 && Math.abs(m.aoDia - n.aoDia) < 8 && m.aortaGradient < 8 && m.mitraalGradient < 3 && Math.abs(m.edv - n.edv) < 8 && Math.abs(m.esv - n.esv) < 6 && m.laSysMax < n.laSysMax + 4
       case 'aortaklepstenose':
-        return m.aortaGradient > 20
+        // een duidelijke drukgradiënt LV–aorta tijdens de ejectie bij een LV die veel meer druk opbouwt
+        return m.aortaGradient > 40 && m.plvMax > n.plvMax + 45
       case 'aortaklepinsufficientie':
         return m.dvRelaxatie > 3 && m.polsdruk > n.polsdruk + 25 && m.aoDia < n.aoDia - 12
       case 'mitralisstenose':
-        return m.mitraalGradient > 4 && m.laGem > n.laGem + 3
+        // gradiënt LA–LV in de diastole, met gewone isovolumetrische fasen (geen lek zoals bij MI)
+        return iso && m.mitraalGradient > 4 && m.laGem > n.laGem + 3
       case 'mitralisinsufficientie':
         return m.laSysMax > n.laSysMax + 6 && m.dvContractie < -3
       case 'afterload':
@@ -175,7 +181,8 @@ export function pastBij(t: ToestandId, c: Cyclus, w: Weergave): boolean {
     case 'normaal':
       return iso && Math.abs(m.edv - n.edv) < 6 && Math.abs(m.esv - n.esv) < 5 && Math.abs(m.plvMax - n.plvMax) < 8 && Math.abs(m.edp - n.edp) < 3
     case 'aortaklepstenose':
-      return iso && m.plvMax > n.plvMax + 12 && m.edv < n.edv - 15
+      // piekdruk LV duidelijk boven die van elke andere toestand (ook "meer afterload"), kleiner EDV
+      return iso && m.plvMax > n.plvMax + 45 && m.edv < n.edv - 10
     case 'aortaklepinsufficientie':
       return m.dvRelaxatie > 3 && m.dvContractie > -1 && m.edv > n.edv + 30
     case 'mitralisstenose':

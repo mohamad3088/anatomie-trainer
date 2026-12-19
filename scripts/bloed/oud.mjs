@@ -54,11 +54,45 @@ for (const [i, ruw] of (Array.isArray(data) ? data : []).entries()) {
   })
 }
 
+// Casusinleiding (controle 19/12): een deelvraag die op een eerdere vraag steunt ("deze vrouw", "hij", "de insufficiëntie")
+// krijgt de gegevens uit de eerdere vragen van dezelfde casus mee in `casus`. Een casus begint bij "Casus <n>:". Genummerde deelvragen
+// (C1.5, R2-C2.1) krijgen altijd de eerdere deelvragen van hun groep; losse vragen alleen de
+// casusvraag zelf, en alleen als ze naar een persoon verwijzen.
+const VERWIJST = /\b(deze|die|dezelfde) (man|vrouw|patiënt|patiënte|persoon|jongen|meisje|atlete|athlete|duurathlete)\b|^(hij|zij|ze)\b|\bbij (hem|haar)\b/i
+const CASUS_START = /^casus\s*\d+\s*:/i
+// alleen C1.5 en R2-C2.1 zijn deelvragen van één casus; D2-3 en R2-4 zijn gewoon vraag 3 van datum 2 of reeks 2
+// Alleen de gegevens van een eerdere vraag: zonder "Casus 1:" en zonder de vraagzinnen (eindigen op ? of :, of "gevraagd").
+const gegevens = (vraag) => vraag.replace(CASUS_START, '').trim().split(/(?<=[.?!:])(?<!\b(?:a|aa|v|vv|r|rr|m|mm|n|lig|bv|vb|nl|o\.a)\.)\s+/i)
+  .filter((z) => z && !/[?:]$/.test(z) && !/\bgevraagd\b/i.test(z))
+const groepVan = (n) => /^((?:R\d+-)?C\d+)\.\d+$/.exec(n)?.[1] ?? null
+{
+  const perDeel = new Map()
+  for (const v of vragen) {
+    const k = `${v.jaar}|${v.zit}|${v.deel}`
+    if (!perDeel.has(k)) perDeel.set(k, [])
+    perDeel.get(k).push(v)
+  }
+  for (const lijst of perDeel.values()) {
+    let start = -1
+    lijst.forEach((v, i) => {
+      if (CASUS_START.test(v.vraag)) { start = i; return }
+      const g = groepVan(v.n)
+      let eerder = []
+      if (g) eerder = lijst.slice(0, i).filter((x) => groepVan(x.n) === g)
+      else if (start >= 0 && VERWIJST.test(v.vraag)) eerder = [lijst[start]]
+      if (!eerder.length) return
+      const zinnen = eerder.flatMap((x) => gegevens(x.vraag))
+      if (zinnen.length) v.casus = `Casus: ${zinnen.join(' ')}`
+    })
+  }
+}
+
 const tel = (f) => vragen.reduce((m, v) => m.set(f(v), (m.get(f(v)) ?? 0) + 1), new Map())
 const lijst = (m) => [...m].sort((a, b) => String(a[0]).localeCompare(String(b[0]), 'nl', { numeric: true })).map(([k, n]) => `${k} ${n}`).join(', ')
 console.log(`oud: ${vragen.length} vragen; vorm: ${lijst(tel((v) => v.vorm))}; telt niet (onvolledig/betwist): ${vragen.filter((v) => !v.telt).length}`)
 console.log(`per jaar: ${lijst(tel((v) => `${v.jaar}/${v.zit}`))}`)
 console.log(`partim: ${lijst(tel((v) => v.partim))}; type: ${lijst(tel((v) => v.type))}`)
+console.log(`met casusinleiding: ${vragen.filter((v) => v.casus).length}`)
 console.log(`beeld zonder afbeelding: ${vragen.filter((v) => v.vorm === 'beeld').length} (met trainer ${vragen.filter((v) => v.vorm === 'beeld' && v.trainer).length}); zonder sectie: ${vragen.filter((v) => !v.sectie).length}`)
 if (vragen.length !== 572) fouten.push(`verwacht 572 oude vragen, gevonden ${vragen.length}`)
 

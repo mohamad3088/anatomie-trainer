@@ -264,3 +264,25 @@ describe('herberekening van de andere generatoren', () => {
     for (const g of GENERATOREN) for (let s = 1; s <= 60; s++) for (const m of [1, 2, 3] as const) expect(g.maak(mulberry32(s), m).sectie).toMatch(/^bl1[56]-/)
   })
 })
+
+describe('controle 19/12', () => {
+  it('een klasse van middelen krijgt "een" in de zin', () => {
+    expect(inZin(MIDDEL['xa-remmer'].naam)).toMatch(/^een directe Xa-remmer/)
+    expect(inZin(MIDDEL.vka.naam)).toMatch(/^een vitamine K-antagonist/)
+    expect(inZin(MIDDEL.clopidogrel.naam)).toBe('clopidogrel')
+  })
+
+  it('een situatie noemt de groep van het juiste middel niet als er maar één middel van die groep tussen de opties staat', () => {
+    const groepWoord = { antiaggregans: 'plaatjesremmer', anticoagulans: 'anticoagulans', fibrinolyticum: 'fibrinolyticum' } as const
+    for (const s of SITUATIES) {
+      const groep = MIDDEL[s.juist].groep
+      const zelfde = Object.keys(s.afleiders).filter((id) => MIDDEL[id].groep === groep).length
+      if (zelfde === 0) expect(s.tekst.toLowerCase(), s.id).not.toContain(groepWoord[groep])
+    }
+  })
+
+  it('bloedvolume: de uitleg geeft bij 70 kg hetzelfde als 0,08 × gewicht (5,6 l)', () => {
+    const g = GENERATOREN.find((x) => x.naam === 'hemo-bloedvolume')!
+    for (let s = 1; s <= 50; s++) expect(g.maak(mulberry32(s), 1).uitleg).not.toContain('5–5,5')
+  })
+})

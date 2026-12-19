@@ -27,7 +27,7 @@ export const KLEPPEN_WIGGERS = [
 export const FASEN_WIGGERS = [
   { id: 'fase-atriaal', label: 'Atriale contractie', wat: 'einde van de vulling, na de P-golf', uitleg: 'De atrial kick geeft een extra vulling: LA-druk, LV-druk en LV-volume stijgen licht.' },
   { id: 'fase-ivc', label: 'Isovolumetrische contractie', wat: 'van de sluiting van de mitralisklep tot de opening van de aortaklep', uitleg: 'Alle kleppen zijn dicht: de druk stijgt zeer snel, het volume blijft gelijk (QRS).' },
-  { id: 'fase-ejectie', label: 'Ejectie', wat: 'zolang de aortaklep open is', uitleg: 'Eerst snelle, dan vertraagde ejectie: het LV-volume daalt (T-golf).' },
+  { id: 'fase-ejectie', label: 'Ejectie', wat: 'zolang de aortaklep open is', uitleg: 'Eerst snelle, dan vertraagde ejectie: het LV-volume daalt. De T-golf (repolarisatie) valt pas in het laatste deel ervan.' },
   { id: 'fase-ivr', label: 'Isovolumetrische relaxatie', wat: 'van de sluiting van de aortaklep tot de opening van de mitralisklep', uitleg: 'Alle kleppen zijn dicht: de druk daalt zeer snel, het volume blijft gelijk.' },
   { id: 'fase-snel', label: 'Snelle vulling', wat: 'meteen na de opening van de mitralisklep', uitleg: 'De LV vult zich snel; LV- en LA-druk lopen parallel.' },
   { id: 'fase-diastase', label: 'Diastase', wat: 'het midden van de vulling', uitleg: 'Er stroomt nog weinig bloed van LA naar LV: het LV-volume bereikt een plateau. Bij een hogere frequentie verdwijnt eerst de diastase.' },

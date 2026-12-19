@@ -26,7 +26,9 @@ function gen(naam: string, concept: string, titel: string, sectie: string, vaard
 }
 
 /** Naam midden in een zin: kleine beginletter, behalve afkortingen (rt-PA, GPIIb/IIIa, UFH). */
-export const inZin = (naam: string) => (/^[A-Z][a-zë]/.test(naam) ? naam[0].toLowerCase() + naam.slice(1) : naam)
+const kleinVooraan = (naam: string) => (/^[A-Z][a-zë]/.test(naam) ? naam[0].toLowerCase() + naam.slice(1) : naam)
+/** Middelnaam midden in een zin; een klasse (…-antagonist, …-remmer) krijgt het lidwoord "een". */
+export const inZin = (naam: string) => `${/(antagonist|remmer)\b/i.test(naam.split(' (')[0]) ? 'een ' : ''}${kleinVooraan(naam)}`
 
 /** Beeld van de cascade; `licht` = knopen die al oplichten (hint). */
 const cascade = (licht: string[] = []): Beeld => ({ soort: 'cascade', licht })
@@ -366,7 +368,7 @@ const bloedvolumeGen = gen('hemo-bloedvolume', 'hemo-bloedvolume', 'Bloedvolume 
       { waarde: v * 0.45, fout: 'Dat is alleen het volume rode bloedcellen (hematocriet ± 45 %).' },
     ] }),
     vraag: `Iemand${lengte} weegt ${kg} kg. Schat zijn totaal circulerend bloedvolume (in liter).`,
-    uitleg: `Bloed is ± 8 % van het lichaamsgewicht: 0,08 × ${kg} kg ≈ ${nl(v, 1)} kg ≈ ${nl(v, 1)} l.${m === 3 ? ' De lengte heb je niet nodig.' : ''} Bij een volwassene van 70 kg is dat ± 5–5,5 l.`,
+    uitleg: `Bloed is ± 8 % van het lichaamsgewicht: 0,08 × ${kg} kg ≈ ${nl(v, 1)} kg ≈ ${nl(v, 1)} l.${m === 3 ? ' De lengte heb je niet nodig.' : ''} Bij een volwassene van 70 kg is dat ± 5,6 l (H15).`,
   }
 })
 

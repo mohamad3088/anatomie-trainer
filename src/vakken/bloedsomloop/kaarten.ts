@@ -44,6 +44,8 @@ export type OudeVraag = {
   uitwerking: Blok[]
   uitwerkingTekst: string
   z2?: string
+  /** eerdere vragen van dezelfde casus (scripts/bloed/oud.mjs), voor een deelvraag die erop steunt */
+  casus?: string
 }
 
 const bank = ruwBank as unknown as { hoofdstukken: BankHoofdstuk[]; uitzonderingen: Uitzondering[] }
@@ -197,6 +199,9 @@ for (const h of BANK) {
 // ---------- oude examens ----------
 export const oudLabel = (v: OudeVraag) => `${v.jaar.replace('-', '–')}${v.zit === 2 ? ' (2e zit)' : ''} · vraag ${v.n}`
 const letterLijst = (v: OudeVraag) => v.opties.map((o, i) => `${v.letters[i] ?? String.fromCharCode(65 + i)}) ${o}`)
+/** De vraag, met de eerdere vragen van dezelfde casus ervoor als ze erop steunt (controle 19/12). */
+const metCasus = (v: OudeVraag) => (v.casus ? `${v.casus}\n\n${v.vraag}` : v.vraag)
+
 for (const v of OUD) {
   if (v.vorm === 'beeld') continue
   const n = v.hoofdstuk ?? 0
@@ -222,7 +227,7 @@ for (const v of OUD) {
   if (v.vorm === 'mc')
     kaart(spec, (opt) => ({
       ...basis(bloedId(v.id), n, v.sectie, label, bron),
-      prompt: v.vraag,
+      prompt: metCasus(v),
       sub: `De opties staan in een andere volgorde dan op het examen.${v.onvolledig ? ' De reconstructie is onvolledig.' : ''}${v.betwist ? ' Het antwoord is betwist.' : ''}`,
       ...mc(v.opties, v.juist!, null, rngVoor(opt)),
       bloedBlokken: { titel: 'Uitwerking', blokken: [{ t: 'p', tekst: `Volgorde op het examen: ${letterLijst(v).join(' · ')}` }, ...v.uitwerking] },
@@ -231,7 +236,7 @@ for (const v of OUD) {
     kaart(spec, () => ({
       ...basis(bloedId(v.id), n, v.sectie, label, bron),
       vorm: 'kaart',
-      prompt: v.opties.length ? `${v.vraag}\n\n${letterLijst(v).join('\n')}` : v.vraag,
+      prompt: v.opties.length ? `${metCasus(v)}\n\n${letterLijst(v).join('\n')}` : metCasus(v),
       sub: `${v.type === 'open' || v.type === 'rekenvraag' ? 'Werk je antwoord uit en vergelijk met de uitwerking.' : 'De opties of het antwoord zijn niet zeker: denk na, toon de uitwerking en beoordeel jezelf.'}${v.onvolledig ? ' De reconstructie is onvolledig.' : ''}${v.betwist ? ' Het antwoord is betwist.' : ''}`,
       antwoordTekst: v.juist !== null && v.opties[v.juist] ? letterLijst(v)[v.juist] : 'Zie de uitwerking hieronder.',
       bloedBlokken: { titel: 'Uitwerking', blokken: v.uitwerking },

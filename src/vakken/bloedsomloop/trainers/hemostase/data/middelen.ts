@@ -119,9 +119,10 @@ export const SITUATIES: Situatie[] = [
     afleiders: { ufh: 'Heparine remt de aanmaak van nieuw fibrine, maar lost het stolsel niet op.', vka: 'Een VKA werkt pas na dagen en lost niets op.', 'xa-remmer': 'Een DOAC remt alleen nieuwe fibrinevorming.', aspirine: 'Aspirine remt de plaatjes en lost geen fibrine op.' },
   },
   {
-    id: 'plaatjesremmer', tekst: 'Welk middel is een plaatjesremmer (cyclo-oxygenaseremmer), hoeksteen van de secundaire preventie van atherotrombose?', juist: 'aspirine', sectie: AA, moeilijkheid: 1,
+    // geen "plaatjesremmer" in de stam: met één plaatjesremmer tussen de opties verklapte dat het antwoord (controle 19/12)
+    id: 'plaatjesremmer', tekst: 'Welk middel remt cyclo-oxygenase en is de hoeksteen van de secundaire preventie van atherotrombose?', juist: 'aspirine', sectie: AA, moeilijkheid: 1,
     reden: 'Aspirine remt COX irreversibel: geen tromboxaan A₂ meer, voor de hele levensduur van het plaatje.',
-    afleiders: { ufh: 'Heparine is een anticoagulans (via antitrombine), geen plaatjesremmer.', vka: 'Een VKA is een anticoagulans.', rtpa: 'rt-PA is een fibrinolyticum.' },
+    afleiders: { clopidogrel: 'Clopidogrel is ook een plaatjesremmer, maar blokkeert de ADP-receptor P2Y12, niet cyclo-oxygenase.', ufh: 'Heparine is een anticoagulans (via antitrombine), geen plaatjesremmer.', vka: 'Een VKA is een anticoagulans.' },
   },
   {
     id: 'klep', tekst: 'Een patiënt met een mechanische kunstklep moet oraal antistollen. Welk middel past?', juist: 'vka', sectie: DOAC, moeilijkheid: 2,

@@ -425,3 +425,12 @@ export function spiegel(id: string): string | undefined {
 export const padTekst = (pad: string[]) => pad.map(naam).join(' → ')
 /** Hoofdletter vooraan (voor zinnen die met een naam beginnen). */
 export const Hfd = (t: string) => t.charAt(0).toUpperCase() + t.slice(1)
+
+/** Het naamwoord vooraan (zonder lidwoord, bepaling of uitleg tussen haakjes). */
+const kopVan = (t: string) => t.replace(/^(de|het|een)\s+/i, '').split(/ \(| van | die | tussen | met /)[0].trim()
+/** Meervoud (aa., vv., rr., …takken, …eenheden): het werkwoord volgt dan het meervoud. */
+export const isMeervoud = (t: string) => /^(aa|vv|rr|mm)\.\s|^(vasa|myofibroblasten)\b|(takken|eenheden|cellen|vezels|spiercellen)$/i.test(kopVan(t))
+/** Werkwoordsvorm die past bij het onderwerp t. */
+export const ww = (t: string, enkel: string, meer: string) => (isMeervoud(t) ? meer : enkel)
+/** Lidwoord: "het" voor het-woorden (atrium, trigonum, ligament, septum, endotheel …), anders "de". */
+export const lw = (t: string) => (/^(rechter |linker )?(atrium|trigonum|conusligament|ligament|lig\.|septum|atrioventriculair septum|endotheel|endocard|infundibulum)\b/i.test(kopVan(t)) ? 'het' : 'de')

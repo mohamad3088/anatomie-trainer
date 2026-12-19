@@ -120,6 +120,24 @@ describe('oude examens (oud.json)', () => {
     expect(z.reduce((a, x) => a + x.vragen.length, 0)).toBe(572)
     expect(z[0].jaar >= z[z.length - 1].jaar).toBe(true)
   })
+  it('deelvragen die op een eerdere vraag steunen hebben hun casus bij zich (controle 19/12)', () => {
+    const v = (id: string) => OUD.find((x) => x.id === id)!
+    // de casus staat in de vraag zelf (bron) of in `casus` (scripts/bloed/oud.mjs)
+    const tekst = (id: string) => `${v(id).casus ?? ''} ${v(id).vraag}`
+    expect(tekst('bl-ex-2013-1-C1.7')).toContain('mitralisklepinsufficiëntie')
+    expect(tekst('bl-ex-2013-1-C1.7')).toContain('rechter coronair')
+    expect(tekst('bl-ex-2013-1-C1.8')).toContain('mitralisklepinsufficiëntie')
+    expect(tekst('bl-ex-2017-1-2')).toContain('oudere man')
+    expect(tekst('bl-ex-2025-1-D2-3')).toContain('levercirrose')
+    expect(v('bl-ex-2013-1-C1.1').casus).toBeUndefined()
+    for (const x of OUD) {
+      if (!x.casus) continue
+      expect(x.casus, x.id).toMatch(/^Casus: /)
+      expect(x.casus, x.id).not.toMatch(/\?\s|\?$/) // alleen gegevens, geen vraagzinnen
+      const q = SPEC_BY_ID.get(`bl:${x.id}`)
+      if (q) expect(maakBloedKaart(q, { rng: mulberry32(1) })!.prompt.startsWith(x.casus), x.id).toBe(true)
+    }
+  })
 })
 
 describe('dekking en markdown', () => {

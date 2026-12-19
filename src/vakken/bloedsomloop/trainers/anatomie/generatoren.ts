@@ -7,7 +7,7 @@ import { BEVLOEIING, NIET_BEVLOEIING } from './data/bevloeiing'
 import { ANASTOMOSEN, CAVO_BIJ, CAVO_NIET, CAVOCAVAAL, PORTO_NIET, PORTOCAVAAL, SEC_COLL } from './data/collateralen'
 import { ARTERIE, ARTERIE_FOUT, BEVLOEIT, MEEGAANDE_VENE, PAPILLAIR, SEC_COR, SEC_COR_VEN, VENE, VENE_FOUT, pdBron, type ArterieId, type Dominantie, type VeneId } from './data/coronair'
 import {
-  ALLE_KNOPEN, Hfd, afvoer, allesStroomop, kaal, kinderen, knoop, naam, ouder, spiegel, stroompad, zijtakken,
+  ALLE_KNOPEN, Hfd, afvoer, allesStroomop, kaal, kinderen, knoop, lw, naam, ouder, spiegel, stroompad, ww, zijtakken,
 } from './data/graaf'
 import {
   AORTA_CUSPIS, ALLE_BLADEN, BINNEN, BUITEN, GEEN_SKELET_FUNCTIES, KAMER_RIJEN, KLEP_IDS, KLEPPEN, PLAATS_NAAM, SEC, SKELET_FUNCTIES, SKELET_NIET, SKELET_WEL, STRUCTUREN,
@@ -98,7 +98,7 @@ function embolusKort(rng: Rng): Deel {
   }
   const afl = ['a-ams', 'a-coeliacus', 'a-iliaca-int-s']
   return {
-    ...mc(kaal('a-ami'), afl.map((a) => ({ tekst: kaal(a), fout: `De ${kaal(a)} bevloeit ${knoop(a).gebied}.` })), rng, 4, 4),
+    ...mc(kaal('a-ami'), afl.map((a) => ({ tekst: kaal(a), fout: `De ${kaal(a)} ${ww(kaal(a), 'bevloeit', 'bevloeien')} ${knoop(a).gebied}.` })), rng, 4, 4),
     vraag: 'Een embool sluit een arterie van het colon descendens af. In welke grote tak van de aorta zit het embool?',
     uitleg: 'Het colon descendens krijgt bloed van de a. colica sinistra, een tak van de a. mesenterica inferior (einddarm: laatste derde van het colon transversum tot het rectum).',
     sectie: 'bl13-a-mesenterica-inferior',
@@ -147,7 +147,7 @@ function welkeNiet(rng: Rng): Deel {
   return {
     ...mc(kaal(vreemd), gekozen.map((c) => ({ tekst: kaal(c), fout: `De ${kaal(c)} is wel een tak van de ${kaal(x)}.` })), rng, 4, 4),
     vraag: `Welke arterie is GEEN tak van de ${kaal(x)}?`,
-    uitleg: `De ${kaal(vreemd)} ontspringt uit de ${kaal(ouder(vreemd)!)}. De takken van de ${kaal(x)}: ${lijst(leden.map(kaal))}.`,
+    uitleg: `De ${kaal(vreemd)} ${ww(kaal(vreemd), 'ontspringt', 'ontspringen')} uit de ${kaal(ouder(vreemd)!)}. De takken van de ${kaal(x)}: ${lijst(leden.map(kaal))}.`,
     sectie: knoop(leden[0]).sectie,
   }
 }
@@ -162,15 +162,15 @@ function uitWelke(rng: Rng): Deel {
   if (s && ouder(s) && ouder(s) !== spiegel(p!) && ouder(s) !== p) {
     const sp = ouder(s)!
     const t = c === 'a-cc-s' || c === 'a-subcl-s' ? 'truncus brachiocephalicus' : naam(sp)
-    fouten.push({ tekst: t, fout: `Dat is de oorsprong aan de andere kant: de ${naam(s)} ontspringt uit de ${naam(sp)}, de ${naam(c)} uit de ${naam(p!)}.` })
+    fouten.push({ tekst: t, fout: `Dat is de oorsprong aan de andere kant: de ${naam(s)} ${ww(naam(s), 'ontspringt', 'ontspringen')} uit de ${naam(sp)}, de ${naam(c)} uit de ${naam(p!)}.` })
   }
-  if (g && knoop(g).soort === 'arterie' && !g.includes('-stam-')) fouten.push({ tekst: naam(g), fout: `Niet rechtstreeks: de ${naam(c)} ontspringt uit de ${naam(p!)}, een tak van de ${naam(g)}.` })
-  for (const z of schud(kinderen(g ?? '').filter((z) => z !== p && !z.includes('-stam-')), rng)) fouten.push({ tekst: naam(z), fout: `De ${naam(c)} is geen tak van de ${naam(z)}: ze ontspringt uit de ${naam(p!)}.` })
-  for (const z of schud(kinderen(p!).filter((z) => z !== c), rng)) fouten.push({ tekst: naam(z), fout: `De ${naam(z)} is een zustertak: beide ontspringen uit de ${naam(p!)}.` })
+  if (g && knoop(g).soort === 'arterie' && !g.includes('-stam-')) fouten.push({ tekst: naam(g), fout: `Niet rechtstreeks: de ${naam(c)} ${ww(naam(c), 'ontspringt', 'ontspringen')} uit de ${naam(p!)}, een tak van de ${naam(g)}.` })
+  for (const z of schud(kinderen(g ?? '').filter((z) => z !== p && !z.includes('-stam-')), rng)) fouten.push({ tekst: naam(z), fout: `De ${naam(c)} ${ww(naam(c), 'is geen tak', 'zijn geen takken')} van de ${naam(z)}: ze ${ww(naam(c), 'ontspringt', 'ontspringen')} uit de ${naam(p!)}.` })
+  for (const z of schud(kinderen(p!).filter((z) => z !== c), rng)) fouten.push({ tekst: naam(z), fout: `De ${naam(z)} ${ww(naam(z), 'is een zustertak', 'zijn zustertakken')}: beide ontspringen uit de ${naam(p!)}.` })
   return {
     ...mc(naam(p!), fouten, rng, 4, 4),
-    vraag: `Uit welke arterie ontspringt de ${naam(c)}?`,
-    uitleg: `De ${naam(c)} is een tak van de ${naam(p!)}${g && knoop(g).soort === 'arterie' ? ` (die zelf uit de ${naam(g)} komt)` : ''}.`,
+    vraag: `Uit welke arterie ${ww(naam(c), 'ontspringt', 'ontspringen')} de ${naam(c)}?`,
+    uitleg: `De ${naam(c)} ${ww(naam(c), 'is een tak', 'zijn takken')} van de ${naam(p!)}${g && knoop(g).soort === 'arterie' ? ` (die zelf uit de ${naam(g)} komt)` : ''}.`,
     sectie: knoop(c).sectie,
   }
 }
@@ -222,32 +222,32 @@ const takken = generator('anat-takken', 'takken', 'Takken en uitmondingen', 'bl1
 // ---------------------------------------------------------------------------------------------------------------
 // Bevloeiing
 
-const foutGebied = (a: string) => `De ${kaal(a)} bevloeit ${knoop(a).gebied}.`
+const foutGebied = (a: string) => `De ${kaal(a)} ${ww(kaal(a), 'bevloeit', 'bevloeien')} ${knoop(a).gebied}.`
 const bevloeiing = generator('anat-bevloeiing', 'bevloeiing', 'Welke arterie bevloeit …?', 'bl13-truncus-coeliacus', 'anatomie-route', (rng, m) => {
   if (kans(m === 1 ? 0.15 : 0.3, rng)) {
     const n = kies(NIET_BEVLOEIING, rng)
     return {
-      ...mc(kaal(n.niet.id), n.wel.map((w) => ({ tekst: kaal(w.id), fout: `De ${kaal(w.id)} bevloeit ${n.gebied} wel: ${w.via}.` })), rng, 4, 4),
+      ...mc(kaal(n.niet.id), n.wel.map((w) => ({ tekst: kaal(w.id), fout: `De ${kaal(w.id)} ${ww(kaal(w.id), 'bevloeit', 'bevloeien')} ${n.gebied} wel: ${w.via}.` })), rng, 4, 4),
       vraag: `Welke arterie geeft GEEN bloed aan ${n.gebied}?`,
       uitleg: n.niet.uitleg,
       sectie: n.sectie,
     }
   }
   const b = kies(BEVLOEIING, rng)
-  const hoofd = { ...mc(kaal(b.juist), b.afleiders.map((a) => ({ tekst: kaal(a), fout: foutGebied(a) })), rng, 4, 3), vraag: b.vraag ?? `Welke arterie bevloeit ${b.gebied}?`, uitleg: `${Hfd(kaal(b.juist))} bevloeit ${b.gebied}. ${b.uitleg ?? ''}`.trim(), sectie: knoop(b.juist).sectie }
+  const hoofd = { ...mc(kaal(b.juist), b.afleiders.map((a) => ({ tekst: kaal(a), fout: foutGebied(a) })), rng, 4, 3), vraag: b.vraag ?? `Welke arterie bevloeit ${b.gebied}?`, uitleg: `${Hfd(kaal(b.juist))} ${ww(kaal(b.juist), 'bevloeit', 'bevloeien')} ${b.gebied}. ${b.uitleg ?? ''}`.trim(), sectie: knoop(b.juist).sectie }
   const p = ouder(b.juist)
   if (m === 3 && p && !p.includes('-stam-') && knoop(p).soort === 'arterie') {
     const g = ouder(p)
     const zussen = g ? kinderen(g).filter((z) => z !== p && !GEEN_KANDIDAAT.has(z) && !z.includes('-stam-')) : []
     const fouten = [
       ...(g && !GEEN_KANDIDAAT.has(g) && !g.includes('-stam-') ? [{ tekst: kaal(g), fout: `Niet rechtstreeks: de ${kaal(b.juist)} komt uit de ${kaal(p)}, een tak van de ${kaal(g)}.` }] : []),
-      ...schud(zussen, rng).map((z) => ({ tekst: kaal(z), fout: `De ${kaal(b.juist)} is geen tak van de ${kaal(z)}, maar van de ${kaal(p)}.` })),
+      ...schud(zussen, rng).map((z) => ({ tekst: kaal(z), fout: `De ${kaal(b.juist)} ${ww(kaal(b.juist), 'is geen tak', 'zijn geen takken')} van de ${kaal(z)}, maar van de ${kaal(p)}.` })),
     ]
     eis(fouten.length >= 2)
     return {
       ...mc(kaal(p), fouten, rng, 4, 3),
-      vraag: `Uit welke arterie ontspringt die arterie?`,
-      uitleg: `De ${kaal(b.juist)} ontspringt uit de ${kaal(p)}.${b.juist === 'a-gastricae-breves' ? ' Klassieker: de aa. gastricae breves komen van de a. lienalis.' : ''}`,
+      vraag: `Uit welke arterie ${ww(kaal(b.juist), `ontspringt de arterie die ${b.gebied} bevloeit`, `ontspringen de arteries die ${b.gebied} bevloeien`)}?`,
+      uitleg: `De ${kaal(b.juist)} (${b.gebied}) ${ww(kaal(b.juist), 'ontspringt', 'ontspringen')} uit de ${kaal(p)}.${b.juist === 'a-gastricae-breves' ? ' Klassieker: de aa. gastricae breves komen van de a. lienalis.' : ''}`,
       sectie: knoop(p).sectie,
       stappen: [stap(hoofd, hoofd.vraag, hoofd.uitleg)],
     }
@@ -376,23 +376,10 @@ const coronairen = generator('anat-coronairen', 'coronairen', 'Coronairen als re
 })
 
 const DOMINANTIE_OPTIES = ['rechtsdominant', 'linksdominant', 'gebalanceerd']
-const dominantie = generator('anat-dominantie', 'dominantie', 'Dominantie en oorsprong van de coronairen', SEC_COR, 'feit', (rng, m) => {
-  const v = kies(m === 1 ? ['bepaalt', 'meest', 'gebalanceerd', 'sinus'] : ['bepaalt', 'meest', 'gebalanceerd', 'sinus', 'figuur', 'figuur'], rng)
-  if (v === 'figuur') {
-    const d: Dominantie = kans(0.5, rng) ? 'rechts' : 'links'
-    const fig = d === 'rechts' ? 'rechtsdominant' : 'linksdominant'
-    return {
-      ...mcVast(DOMINANTIE_OPTIES, DOM_NAAM[d], {
-        rechtsdominant: 'Kijk waar de r. interventricularis posterior vandaan komt: hier is dat niet de rechter coronair.',
-        linksdominant: 'Kijk waar de r. interventricularis posterior vandaan komt: hier is dat niet de circumflex.',
-        gebalanceerd: 'Bij een gebalanceerd systeem leveren RCA en circumflex elk een deel van de PD; hier komt de PD uit één arterie.',
-      }),
-      vraag: 'Volg de r. interventricularis posterior op de figuur (de labels zijn afgedekt). Is dit coronair systeem rechts- of linksdominant?',
-      uitleg: d === 'rechts' ? 'De PD draait als zijtak van de rechter coronair rond de margo acutus naar de achterzijde: rechtsdominant (het meest frequent).' : 'De PD is een voortzetting van de r. circumflexus van de linker coronair: linksdominant.',
-      sectie: SEC_COR,
-      beeld: { soort: 'figuur', fig, vraag: null, modus: 'mc' },
-    }
-  }
+const dominantie = generator('anat-dominantie', 'dominantie', 'Dominantie en oorsprong van de coronairen', SEC_COR, 'feit', (rng) => {
+  // Geen figuurvariant: de r. interventricularis posterior ligt op de achterzijde en is op de beschikbare figuren
+  // (vooraanzichten MWZ_p022/p023) niet te volgen (controle 19/12).
+  const v = kies(['bepaalt', 'meest', 'gebalanceerd', 'sinus'], rng)
   if (v === 'bepaalt') {
     return {
       ...mc('welke arterie de r. interventricularis posterior (PD) levert', [
@@ -611,6 +598,9 @@ const fibreus = generator('anat-fibreus-skelet', 'fibreus-skelet', 'Het fibreus 
 // ---------------------------------------------------------------------------------------------------------------
 // Figuren met afdekvlakken
 
+const deLabel = (l: string) => `${lw(l)} ${l}`
+const dieDat = (l: string) => (lw(l) === 'het' ? 'dat' : 'die')
+
 const figuur = generator('anat-figuur', 'hartfiguur', 'Figuur: wat zit onder het vlak?', 'bl12-de-coronaire-circulatie', 'feit', (rng, m) => {
   const sleutel = kies(Object.keys(FIGUREN), rng)
   const f = FIGUREN[sleutel]
@@ -620,19 +610,19 @@ const figuur = generator('anat-figuur', 'hartfiguur', 'Figuur: wat zit onder het
   if (klik) {
     return {
       vorm: 'aanklik',
-      doelen: vlakken.map((x) => (x.id === v.id ? { id: x.id, label: x.label! } : { id: x.id, label: x.label!, fout: `Dit vlak is de ${x.label}: die ${x.waar}.` })),
+      doelen: vlakken.map((x) => (x.id === v.id ? { id: x.id, label: x.label! } : { id: x.id, label: x.label!, fout: `Dit vlak is ${deLabel(x.label!)}: ${dieDat(x.label!)} ${x.waar}.` })),
       juist: v.id,
-      vraag: `${f.titel}. Tik op het afgedekte vlak bij de ${v.label}.`,
-      uitleg: `De ${v.label} ${v.waar}.`,
+      vraag: `${f.titel}. Tik op het afgedekte vlak bij ${deLabel(v.label!)}.`,
+      uitleg: `${Hfd(deLabel(v.label!))} ${v.waar}.`,
       sectie: f.sectie,
       beeld: { soort: 'figuur', fig: sleutel, vraag: null, modus: 'klik' },
     }
   }
   const andere = neem(vlakken.filter((x) => x.id !== v.id && x.label !== v.label), 3, rng)
   return {
-    ...mc(v.label!, andere.map((x) => ({ tekst: x.label!, fout: `De ${x.label} ${x.waar}.` })), rng, 4, 4),
+    ...mc(v.label!, andere.map((x) => ({ tekst: x.label!, fout: `${Hfd(deLabel(x.label!))} ${x.waar}.` })), rng, 4, 4),
     vraag: `${f.titel}. Wat staat er onder het gemarkeerde vlak?`,
-    uitleg: `Het gemarkeerde vlak is de ${v.label}: die ${v.waar}.`,
+    uitleg: `Het gemarkeerde vlak is ${deLabel(v.label!)}: ${dieDat(v.label!)} ${v.waar}.`,
     sectie: f.sectie,
     beeld: { soort: 'figuur', fig: sleutel, vraag: v.id, modus: 'mc' },
   }
@@ -693,7 +683,7 @@ const wandlagen = generator('anat-wandlagen', 'wandlagen', 'Wandlagen, arteries,
     const x = kies(LAAG_INHOUD, rng)
     return {
       ...mcVast(LAGEN.map((l) => LAAG_NAAM[l]), LAAG_NAAM[x.laag], Object.fromEntries(LAGEN.map((l) => [LAAG_NAAM[l], `De ${LAAG_NAAM[l]} bevat ${lijst(LAAG_INHOUD.filter((y) => y.laag === l).map((y) => y.wat))}.`]))),
-      vraag: `In welke laag van de vaatwand ligt ${x.wat}?`,
+      vraag: `In welke laag van de vaatwand ${ww(x.wat, 'ligt', 'liggen')} ${x.wat}?`,
       uitleg: `${Hfd(x.wat)}: ${LAAG_NAAM[x.laag]}. De lamina elastica interna scheidt (bij arteries) intima en media; de lamina elastica externa ligt tussen media en adventitia.`,
       sectie: SEC_H.lagen,
     }

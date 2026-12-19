@@ -34,8 +34,8 @@ export const INSTELLINGEN: Record<string, { namen: string[]; titel: string }> = 
   histologie: { namen: HISTO, titel: 'Histologie van de bloedvaten' },
   wandlagen: { namen: ['anat-wandlagen'], titel: 'Wandlagen' },
   lymfe: { namen: ['anat-lymfe', 'anat-wandlagen'], titel: 'Lymfevaten' },
-  figuur: { namen: ['anat-figuur', 'anat-dominantie'], titel: 'Figuren' },
-  figuren: { namen: ['anat-figuur', 'anat-dominantie'], titel: 'Figuren' },
+  figuur: { namen: ['anat-figuur'], titel: 'Figuren' },
+  figuren: { namen: ['anat-figuur'], titel: 'Figuren' },
 }
 
 export function instellingGeneratoren(instelling: string | null | undefined): Generator[] {

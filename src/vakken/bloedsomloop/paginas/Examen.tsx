@@ -295,7 +295,7 @@ export default function BloedExamen() {
     })
   }, [])
   useEffect(() => {
-    if (instKlaar && !cfg) setCfg({ vak: 'bloedsomloop', preset: 'echt', deel: 'fysiologie', aantalMc: STANDAARD_MC, duurMin: inst.examenMinuten, gis: inst.gis ?? GIS_STANDAARD })
+    if (instKlaar && !cfg) setCfg({ vak: 'bloedsomloop', preset: 'echt', deel: 'fysiologie', aantalMc: STANDAARD_MC, duurMin: geldigeMinuten(inst.examenMinuten), gis: inst.gis ?? GIS_STANDAARD })
   }, [instKlaar])
   // elke wijziging bewaren
   useEffect(() => {
@@ -502,7 +502,7 @@ export default function BloedExamen() {
           <label className="text-sm">Deel<select className="input mt-1" value={cfg.deel} onChange={(e) => zetCfg({ deel: e.target.value as Partim })}>{PARTIMS.map((p) => <option key={p} value={p}>{PARTIM_LABEL[p]}</option>)}</select></label>
         )}
         {cfg.preset !== 'open' && <label className="text-sm">Meerkeuzevragen<input type="number" min={1} max={80} className="input mt-1" value={cfg.aantalMc} onChange={(e) => zetCfg({ aantalMc: Math.min(80, Math.max(1, Number(e.target.value) || STANDAARD_MC)) })} /></label>}
-        <label className="text-sm">Minuten (schatting)<input type="number" min={1} className="input mt-1" value={cfg.duurMin} onChange={(e) => { const m = Math.max(1, Number(e.target.value) || 180); zetCfg({ duurMin: m }); setInst({ examenMinuten: m }) }} /></label>
+        <MinutenVeld waarde={cfg.duurMin} zet={(m) => { zetCfg({ duurMin: m }); setInst({ examenMinuten: m }) }} />
       </div>
       <fieldset className="card space-y-2 text-sm">
         <legend className="px-1 font-semibold">Giscorrectie (schatting)</legend>
@@ -518,5 +518,28 @@ export default function BloedExamen() {
       {melding && <p className="card text-sm text-amber-800 dark:text-amber-200">{melding}</p>}
       <button className="btn btn-primary !px-8 !py-3" onClick={() => void begin()}><Icoon naam="CirclePlay" size={16} />Start examen</button>
     </div>
+  )
+}
+
+const MIN_MINUTEN = 15
+const MAX_MINUTEN = 600
+/** Een bewaarde duur onder het minimum (een half getypt getal van vroeger) wordt weer de standaard van 180 minuten. */
+const geldigeMinuten = (m: number | undefined) => (m && m >= MIN_MINUTEN ? Math.min(MAX_MINUTEN, Math.round(m)) : 180)
+
+/** Duur van het proefexamen: vrij typen, pas bij het verlaten van het veld (of Enter) begrensd en bewaard. */
+function MinutenVeld({ waarde, zet }: { waarde: number; zet: (m: number) => void }) {
+  const [tekst, setTekst] = useState(String(waarde))
+  useEffect(() => setTekst(String(waarde)), [waarde])
+  const bevestig = () => {
+    const n = Number(tekst)
+    const m = Number.isFinite(n) && n > 0 ? Math.min(MAX_MINUTEN, Math.max(MIN_MINUTEN, Math.round(n))) : waarde
+    setTekst(String(m))
+    if (m !== waarde) zet(m)
+  }
+  return (
+    <label className="text-sm">Minuten (schatting)
+      <input type="number" inputMode="numeric" min={MIN_MINUTEN} max={MAX_MINUTEN} className="input mt-1" value={tekst} onChange={(e) => setTekst(e.target.value)} onBlur={bevestig} onKeyDown={(e) => { if (e.key === 'Enter') bevestig() }} />
+      <span className="mt-1 block text-xs text-slate-500">{MIN_MINUTEN}–{MAX_MINUTEN} minuten</span>
+    </label>
   )
 }

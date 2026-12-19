@@ -330,3 +330,26 @@ describe('instellingen', () => {
     for (const k of ['hartas', 'frequentie', 'intervallen', 'qt', 'ritme', 'ischemie']) expect(INSTELLINGEN[k]).toBeDefined()
   })
 })
+
+describe('controle 19/12', () => {
+  it('hartas exact: nooit een hoek precies op een sectorgrens', () => {
+    for (let s = 1; s <= 300; s++) for (const m of [1, 2, 3] as Moeilijkheid[]) {
+      const o = asExact.maak(mulberry32(s), m)
+      if (o.vorm !== 'getal') throw new Error('getal verwacht')
+      for (const g of [-90, -30, 90, 180]) expect(Math.abs(normHoek(o.juist - g)), `${s} ${m}`).toBeGreaterThanOrEqual(5)
+    }
+  })
+
+  it('intervallen m3: de besluitvraag heeft vier opties', () => {
+    for (let s = 1; s <= 200; s++) {
+      const o = intervalMeten.maak(mulberry32(s), 3)
+      if (o.vorm === 'mc') expect(o.opties.length).toBe(4)
+    }
+  })
+
+  it('QTc m2: veel verschillende stroken', () => {
+    const uit = new Set<string>()
+    for (let s = 1; s <= 100; s++) uit.add(qtc.maak(mulberry32(s), 2).uitleg)
+    expect(uit.size).toBeGreaterThan(30)
+  })
+})

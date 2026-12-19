@@ -224,3 +224,34 @@ describe('generatoren', () => {
     }
   })
 })
+
+describe('taal (controle 19/12)', () => {
+  const teksten: string[] = []
+  for (const g of GENERATOREN) for (let s = 1; s <= 200; s++) for (const m of [1, 2, 3] as const) teksten.push(JSON.stringify(g.maak(mulberry32(s), m)))
+  const alles = teksten.join('\n')
+
+  it('meervoudige namen krijgen een meervoudig werkwoord', () => {
+    const meervoud = String.raw`(?:(?:aa|vv|rr)\. [a-z]+(?: [a-z]+)?|diagonaaltakken|lateraal- en inferolateraaltakken|lamellaire eenheden van de aorta)`
+    const fout = new RegExp(`${meervoud} (?:bevloeit|ontspringt|is een tak|is geen tak|is een zustertak)\\b`, 'g')
+    expect(alles.match(fout) ?? []).toEqual([])
+    expect(alles).not.toMatch(/ontspringt de (?:diagonaaltakken|aa\.|rr\.)/)
+    expect(alles).not.toMatch(/ligt de lamellaire eenheden/)
+  })
+
+  it('het-woorden krijgen "het"', () => {
+    expect(alles).not.toMatch(/\b[Dd]e (?:trigonum|rechter atrium|conusligament)\b/)
+  })
+
+  it('anat-dominantie vraagt de PD niet op een vooraanzicht', () => {
+    const g = GENERATOREN.find((x) => x.naam === 'anat-dominantie')!
+    for (let s = 1; s <= 300; s++) for (const m of [1, 2, 3] as const) expect(g.maak(mulberry32(s), m).beeld).toBeUndefined()
+  })
+
+  it('anat-bevloeiing: een vraag in stappen is ook zonder de eerste stap te begrijpen', () => {
+    const g = GENERATOREN.find((x) => x.naam === 'anat-bevloeiing')!
+    for (let s = 1; s <= 300; s++) {
+      const o = g.maak(mulberry32(s), 3)
+      if (o.stappen?.length) expect(o.vraag).not.toMatch(/\bdie arterie\b/)
+    }
+  })
+})
