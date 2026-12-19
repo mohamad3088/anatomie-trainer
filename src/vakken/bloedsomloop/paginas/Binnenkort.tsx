@@ -1,11 +1,10 @@
-// Fase 1: Oefenen, Proefexamen en Rapport bestaan al in de vaste indeling, maar hun inhoud komt in een volgende fase.
+// Proefexamen en Rapport bestaan al in de vaste indeling, maar hun inhoud komt in een volgende fase.
 import { Link } from 'react-router-dom'
 import Icoon from '../../../components/Icoon'
 import { PaginaTitel } from '../../../components/Pagina'
 import { ANALYSE, OEFENVRAGEN } from '../inhoud'
 
 const TEKST = {
-  oefenen: { titel: 'Oefenen', uitleg: 'De vragenbank per hoofdstuk en de trainers (ECG, hartcyclus en PV-lus, functiecurves, biofysica rekenen, pijltjes, hemostase, vaatboom) komen hier.' },
   examen: { titel: 'Proefexamen', uitleg: 'Het proefexamen (meerkeuze met beeldvragen en drie open vragen, met timer en rapport per vraag) komt hier.' },
   rapport: { titel: 'Rapport', uitleg: 'Je voortgang per hoofdstuk en vaardigheid, wat je steeds vergeet en een voorspelde score komen hier, zodra je oefent.' },
 } as const

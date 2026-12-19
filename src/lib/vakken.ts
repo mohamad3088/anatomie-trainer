@@ -9,6 +9,7 @@ import { maakNefroVraag } from "../vakken/nefro/kaarten";
 import { maakAdemVraag } from "../vakken/adem/kaarten";
 import { maakBiostatVraag } from "../vakken/biostatistiek/kaarten";
 import { maakOncoVraag } from "../vakken/oncologie/kaarten";
+import { maakBloedVraag } from "../vakken/bloedsomloop/bouwer";
 
 export type Vak = "anatomie" | "anatomie2" | "biochemie" | "celbiologie" | "histologie" | "psychologie" | "nefro" | "adem" | "biostatistiek" | "oncologie" | "epidemiologie" | "zorgtraject" | "spijs" | "thk-biostatistiek" | "ontleedkunde-thk" | "biologie-thk" | "morfologie" | "mondzorg" | "chemie" | "biofysica" | "mpv" | "filosofie" | "bloedsomloop";
 
@@ -123,6 +124,8 @@ export function maakVraagVoor(spec: KaartSpec, ctx: Ctx, opt: MaakOpties = {}): 
   if (spec.type === "biofys") return null;
   // Filosofie heeft een eigen weergave (vakken/filosofie/ui)
   if (spec.type === "filo") return null;
+  // MFP bloedsomloop: de kaarten registreren zich bij het laden van vakken/bloedsomloop/kaarten.ts (luie chunk)
+  if (spec.type === "bloed") return maakBloedVraag(spec, opt);
   if (spec.type === "onco") return maakOncoVraag(spec, opt);
   if (spec.type === "biostat") return maakBiostatVraag(spec, opt);
   if (spec.type === "adem") return maakAdemVraag(spec, opt);

@@ -2,7 +2,7 @@ import Icoon from "./Icoon";
 import CelVisueel from "../vakken/celbiologie/ui/Visueel";
 import { Fotos } from "../vakken/histologie/ui/Foto";
 import PsyVisueel from "../vakken/psychologie/ui/Visueel";
-import { useEffect, useRef, useState } from "react";
+import { lazy, Suspense, useEffect, useRef, useState } from "react";
 import { Link } from "react-router-dom";
 import FiguurView from "./FiguurView";
 import Visueel from "../vakken/biochemie/ui/Visueel";
@@ -20,6 +20,8 @@ import BsVisueel from "../vakken/biostatistiek/ui/Visueel";
 import OncoVisueel from "../vakken/oncologie/ui/Visueel";
 import PmzVisueel from "../vakken/mondzorg/ui/Visueel";
 import Formule from "../vakken/celbiologie/ui/Formule";
+// MFP bloedsomloop: modelantwoord/uitwerking in de weergave van Lezen (lui: de samenvatting blijft uit de hoofdbundel)
+const BloedBlokken = lazy(() => import("../vakken/bloedsomloop/ui/Blokken"));
 
 export type InvoerState = { tekst: string; tekst2: string; keuze: string | null; keuzes: string[]; volgorde: string[]; serie: string[]; check: boolean[]; matrix: (string | null)[]; klik: { x: number; y: number; ratio: number } | null; getoond: boolean };
 export const leegInvoer = (v: Vraag): InvoerState => ({ tekst: "", tekst2: "", keuze: null, keuzes: [], volgorde: v.items ?? [], serie: (v.serieItems ?? []).map(() => ""), check: (v.checklist ?? []).map(() => false), matrix: (v.matrix ?? []).map(() => null), klik: null, getoond: false });
@@ -57,7 +59,7 @@ export function gegevenTekst(v: Vraag, s: InvoerState): string {
 /** Logboekwaarde die verwarringen mogelijk maakt: "id:<structuurId>" van het gekozen/getypte alternatief. */
 export function gegevenId(v: Vraag, s: InvoerState, ctx: Ctx): string | undefined {
   // Oncologie, open vragen: afgevinkte kernpunten en je eigen tekst blijven in het logboek
-  if (v.vorm === "bespreek" && v.kaartId.startsWith("on:")) return `open:${s.check.map((c) => (c ? 1 : 0)).join("")}|${s.tekst.slice(0, 1500)}`;
+  if (v.vorm === "bespreek" && (v.kaartId.startsWith("on:") || v.kaartId.startsWith("bl:"))) return `open:${s.check.map((c) => (c ? 1 : 0)).join("")}|${s.tekst.slice(0, 1500)}`;
   if (v.vorm === "mc" && s.keuze && v.misvattingen?.[s.keuze]) return `mis:${v.misvattingen[s.keuze]}`;
   if (v.vorm === "mc" && s.keuze && ctx.byId.has(s.keuze)) return `id:${s.keuze}`;
   if (v.vorm === "typ" || v.vorm === "open") {
@@ -258,6 +260,13 @@ export default function VraagRunner({ vraag, ctx, onKlaar, fsrsKnoppen = true, e
     return () => window.removeEventListener("keydown", h);
   });
 
+  // MFP bloedsomloop: modelantwoord (open vraag: vóór het afvinken) of uitwerking van een oude vraag (na de feedback)
+  const bloedModel = v.bloedBlokken && (
+    <div className="space-y-2 rounded-2xl border border-slate-200 p-4 text-sm dark:border-slate-700">
+      <p className="font-semibold">{v.bloedBlokken.titel}</p>
+      <Suspense fallback={<p className="text-slate-500">Laden…</p>}><BloedBlokken sectie={v.kaartId} blokken={v.bloedBlokken.blokken} /></Suspense>
+    </div>
+  );
   return (
     <div className="space-y-4">
       <div className="flex flex-wrap items-center gap-2 text-xs text-slate-500">
@@ -285,6 +294,7 @@ export default function VraagRunner({ vraag, ctx, onKlaar, fsrsKnoppen = true, e
       <VraagInvoer vraag={v} st={st} set={set} vergrendeld={gecheckt} />
       {gecheckt && v.vorm === "serie" && <SerieFeedback vraag={v} teksten={st.serie} />}
       {gecheckt && v.ademModel && <AdemModel key={v.kaartId} model={v.ademModel} />}
+      {gecheckt && bespreek && bloedModel}
       {gecheckt && bespreek && (
         <div className="space-y-1 rounded-2xl border border-teal-200 bg-teal-50/50 p-4 text-sm dark:border-teal-500/30 dark:bg-teal-500/5">
           <p className="font-medium">Vink aan wat je had (eerlijk zijn!):</p>
@@ -295,6 +305,7 @@ export default function VraagRunner({ vraag, ctx, onKlaar, fsrsKnoppen = true, e
         </div>
       )}
       {gecheckt && <Feedback vraag={bespreek ? { ...v, checklist: [] } : v} b={zelfBeoordeling || bespreek ? null : b} ezel={ezel} ctx={ctx} gegeven={zelfBeoordeling && v.vorm !== "open" ? undefined : gegevenTekst(v, st) || undefined} gekozen={st.keuze} />}
+      {gecheckt && !bespreek && bloedModel}
       {gecheckt && v.vorm === "open" && b && <p className="text-sm">Naam: <b>{b.oordeel === "juist" ? "juist" : b.oordeel === "bijna" ? "bijna juist (uitgang)" : "fout"}</b>. Beoordeel nu je functie-uitleg tegen het modelantwoord.</p>}
       {claudeTekst && <p className="rounded bg-violet-50 p-2 text-sm dark:bg-violet-900/30">{claudeTekst}</p>}
       {bezig && <p className="text-sm text-slate-500">Claude beoordeelt je antwoord…</p>}

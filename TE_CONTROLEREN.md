@@ -1699,3 +1699,94 @@ Vragen met `teControleren` uit `tandheelkunde/Biofysica voor tandartsen/vragen/`
 - `bf:gen:H6-les-13` (dia's H6 Elektriciteit (Nernst); H6 › De vergelijking van Nernst): Bij 25 °C is [Na⁺] buiten 500 mM en binnen 35 mM. Bereken $E_{\mathrm{Na}}$ (2,303$k_{\mathrm{BT}}$/e ≈ 59 mV). — **twijfel:** Bron geeft +55 mV; 59 mV × log(8,8) = 55,7 mV en met 298 K exact 55,9 mV. Tolerantie bij herrekenen nodig.
 - `bf:sym:H6-les-13` (dia's H6 Elektriciteit (Nernst); H6 › De vergelijking van Nernst): Bij 25 °C is [Na⁺] buiten 440 mM en binnen 50 mM. Bereken $E_{\mathrm{Na}}$ (2,303$k_{\mathrm{BT}}$/e ≈ 59 mV). Welke uitdrukking geeft Nern — **twijfel:** Bron geeft +55 mV; 59 mV × log(8,8) = 55,7 mV en met 298 K exact 55,9 mV. Tolerantie bij herrekenen nodig.
 - `bf:sym:H6-z2-C15` (Z2 C15; H6 › Hoe groot is de stroom?): Waarom geleidt een oplossing van MgCl₂ beter dan een oplossing van NaCl met evenveel metaalionen? Met welke factor stijgt de bijdrage van ee — **twijfel:** Fout-id mobiliteit-hangt-af-van-veld past maar half (de fout is μ onafhankelijk van q denken); geen beter benoemde fout beschikbaar.
+
+## MFP bloedsomloop
+
+Vragenbank: 11 items met `teControleren` (gele chip "te controleren", wel oefenen). De reden staat in TE_CONTROLEREN_*.md van de vragenmakers (hieronder).
+
+- `bl:bl-h4-mc-054` (H4, Wat is ischemie?): Bij welke aandoening kan troponine volgens de cursus NIET (rechtstreeks) vrijkomen?
+- `bl:bl-h4-mc-077` (H4, Werkzitting ritme): Een man van 67 voelt "overslagen". Het ECG toont vroegtijdige slagen met een smal QRS van dezelfde vorm als de normale slagen. Wat is de …
+- `bl:bl-h5-cs-03-d` (H5, Het belang van de atrial kick): Hardlopen met een hartslag van 180: Wat gebeurt er met het relatieve belang van haar atrial kick?
+- `bl:bl-h9-mc-082` (H9, Hartfalen): Wat definieert HFrEF volgens de cursus?
+- `bl:bl-h10-open-03` (H10, Stenoses): De aorta thoracalis heeft een diameter van 2,4 cm en een 75%-oppervlaktestenose (ρ = 1050 kg/m³, η = 0,0032 Pa·s, Re_krit = 2200). (i) Be…
+- `bl:bl-h12-open-01` (H12, De coronaire circulatie): Bespreek de coronaire circulatie bij een linksdominant hart: oorsprong, verloop en takken van beide kransslagaders, en welke delen van he…
+- `bl:bl-h13-mc-017` (H13, A. carotis externa): Welke arterie bevloeit de neusholte NIET?
+- `bl:bl-h14-cs-02-a` (H14, Lymfevaten): Gezwollen been na een lymfeklieruitruiming: Waarom is dit oedeem eiwitrijk?
+- `bl:bl-h15-mc-038` (H15, Regeling: erytropoëtine (EPO)): Welke situatie stimuleert de erytropoëse NIET?
+- `bl:bl-h16-mc-054` (H16, De stolling meten): Een jongen heeft een aPTT die verlengd is, terwijl de PT normaal is. Welke aandoening past daarbij?
+- `bl:bl-h16-st-029` (H16, DOAC's (directe orale anticoagulantia)): DOAC's zijn de eerste keuze bij een mechanische kunstklep.
+
+Oude examens: 123 onvolledig en 25 betwist gereconstrueerd (wel oefenen, niet in proefexamen of rapport); twijfels bij de koppeling: `vragen/OUD_KOPPELING_TWIJFELS.md`.
+- `bl-ex-2012-1-R2-C2.5` betwist: Oorzaak van systolisch geruis
+- `bl-ex-2013-1-C1.3` betwist: Zekere parameterverandering bij verhoogde bloeddruk
+- `bl-ex-2014-1-R2-C1.1` betwist: Verschuiving steady state op functiecurve bij koud zwemmen
+- `bl-ex-2014-1-R2-M1` betwist: Wat niet als antistolling gebruikt kan worden
+- `bl-ex-2018-1-17` betwist: Methode om debiet te meten
+- `bl-ex-2018-1-18` betwist: Capillairtype van de hersenen
+- `bl-ex-2018-1-24` betwist: Oorzaak van systolisch geruis
+- `bl-ex-2019-1-12` betwist: Beste methode om aortaklepstenose in beeld te brengen
+- `bl-ex-2019-1-22` betwist: Cushingreflex
+- `bl-ex-2020-1-6` betwist: Hartas bepalen (I, II en aVF positief)
+- `bl-ex-2020-1-16` betwist: Arterioveneuze anastomosen bij koude
+- `bl-ex-2022-1-1` betwist: Beoordeling bloeddruk 126/69 bij 58 jaar
+- `bl-ex-2022-1-23` betwist: Oorzaak van langer QT-interval bij 60/min
+- `bl-ex-2022-1-25` betwist: Structuur van bloedplaatjes
+- `bl-ex-2023-1-6` betwist: Antihypertensieve middelen
+- `bl-ex-2023-1-11` betwist: Arterie die de neusholte niet bevloeit
+- `bl-ex-2023-1-25` betwist: Veneuze stuwing op de lever bij hartfalen
+- `bl-ex-2023-1-29` betwist: Cushingreflex
+- `bl-ex-2024-1-1` betwist: ECG-ritmestoornis herkennen
+- `bl-ex-2024-1-2` betwist: ECG: ST-depressie of ander kenmerk
+- `bl-ex-2024-1-11` betwist: Hartfrequentie berekenen uit ECG
+- `bl-ex-2025-1-3` betwist: Wat niet onmiddellijk de stolling bevordert
+- `bl-ex-2025-1-20` betwist: Cuspis van de aortaklep op foto
+- `bl-ex-2025-1-D2-6` betwist: Coagulatie normaliseren na bloedverlies uit slokdarmvarices
+- `bl-ex-2025-1-D2-29` betwist: Verhoogde skeletspierperfusie tijdens inspanning
+
+### Vragenmaker bloedsomloop: H1-H4
+
+# Te controleren: vragenbank H1–H4 (MFP bloedsomloop)
+
+Items met `teControleren: true`. Per item: id en wat nagekeken moet worden.
+
+- `bl-h4-mc-054`: De cursus noemt alleen myocarditis, sepsis en hartfalen als andere oorzaken; dat een louter medicamenteus lang QT geen troponinestijging geeft, is afgeleid.
+- `bl-h4-mc-077`: Werkzitting casus 5: de quiz geeft geen officieel antwoord; "atriale overslagen" is een eigen interpretatie (aanvulling) in de samenvatting.
+
+### Vragenmaker bloedsomloop: H12-H14
+
+# Te controleren: vragenbank H12-H14
+
+Elke regel: id van de vraag, en waarom ze nagelezen moet worden.
+
+- `bl-h12-open-01`: modelantwoord leidt af dat bij linksdominantie het volledige septum en de onderwand van de linker coronair afhangen; staat niet letterlijk in de samenvatting.
+- `bl-h13-mc-017`: oud examen gaf 'a. ethmoidalis' als antwoord; de samenvatting volgt de cursus (a. infraorbitalis). Nakijken of dat de bedoeling is.
+- `bl-h14-cs-02-a`: casus (lymfoedeem na klieruitruiming) is een toepassing; de samenvatting noemt alleen het principe eiwit → π_if → oedeem (H14 Lymfevaten, H2).
+
+### Vragenmaker bloedsomloop: H15-H16
+
+# Te controleren: H15-H16 (vragenmaker bloed en hemostase)
+
+Items met `teControleren: true`. Elk punt: id, sectie, reden.
+
+- `bl-h15-mc-038` (bl15-regeling-erytropoetine-epo): Dat TPO de erytropoëse niet stimuleert, staat niet letterlijk in de samenvatting (alleen dat TPO de megakaryocyten stimuleert); eventueel afleider vervangen.
+- `bl-h16-mc-054` (bl16-de-stolling-meten): Afgeleid uit de tabel PT/aPTT (geen letterlijke uitspraak dat de PT bij hemofilie normaal is); afleider VKA: de cursus zegt alleen dat de PT de VKA-opvolgtest is.
+- `bl-h16-st-029` (bl16-doac-s-directe-orale-anticoagulantia): "Daar blijven VKA's nodig" is een afleiding: de cursus zegt alleen dat DOAC's niet bij mechanische kleppen mogen en noemt kunstkleppen bij de indicaties van anticoagulantia.
+
+### Vragenmaker bloedsomloop: H5-H7
+
+# Te controleren: H5–H7 (MFP bloedsomloop)
+
+Items met `teControleren: true` in `H5.json`–`H7.json`. Eén regel per item: id, reden.
+
+- `bl-h5-cs-03-d`: Het getal "tot ± 40%" is een aanvulling, niet uit de dia.
+
+### Vragenmaker bloedsomloop: H8-H11
+
+# Te controleren: H8–H11 (MFP bloedsomloop)
+
+Items met `teControleren: true` in `H8.json`–`H11.json`. Eén regel per item: id, reden.
+
+- `bl-h9-mc-082` (bl9-hartfalen): HFrEF-grens. De samenvatting geeft "LVEF < 50%"; op de dia staat elders ≤ 40%. De vraag gebruikt de formulering van de samenvatting; nakijken welke grens de docent verwacht.
+- `bl-h10-open-03` (bl10-stenoses): open rekenvraag kritisch debiet in een aortastenose (75% oppervlaktestenose, aorta thoracalis 2,4 cm → ± 63 ml/s ≈ 3,8 l/min). De opmerking in het modelantwoord dat door de aorta thoracalis iets minder dan het volledige hartdebiet stroomt (takken van de aortaboog) staat niet letterlijk in de samenvatting; de redenering en de getallen zelf wel.
+
+Bewust behouden (geen fout, door `controle.py` als waarschuwing gemeld): in 7 rekenvragen staat het juiste getal ook in een foute optie, telkens met een foute interpretatie (bv. "± 1640: turbulent" tegenover "± 1640: laminair", "0,75 cm²: niet ernstig"). De vraag toetst daar de interpretatie, niet alleen het rekenwerk.

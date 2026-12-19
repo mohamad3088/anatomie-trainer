@@ -203,6 +203,7 @@ export const VAKKEN: VakInfo[] = [
       lezen("/bloed"), groteLijn("/bloed"),
       oefenen("/bloed/oefenen"),
       examen("/bloed/examen"),
+      { to: "/bloed/oud", label: "Oude examens", icon: "Archive", groep: "examen" },
       rapport("/bloed/rapport"),
     ],
   },

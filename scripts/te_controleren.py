@@ -58,5 +58,9 @@ chem = subprocess.run(["node", "scripts/chem/rapporten.mjs", "--te-controleren"]
 regels += ["", *chem.stdout.rstrip().splitlines()]
 biofys = subprocess.run(["node", "scripts/biofys/rapporten.mjs", "--te-controleren"], cwd=root, capture_output=True, encoding="utf-8", check=True)
 regels += ["", *biofys.stdout.rstrip().splitlines()]
+bloed = subprocess.run(["node", "scripts/bloed/rapporten.mjs", "--te-controleren"], cwd=root, capture_output=True, encoding="utf-8", check=True)
+regels += ["", *bloed.stdout.rstrip().splitlines()]
+for f in sorted((root.parent / "2e bachelor" / "MFP bloedsomloop" / "vragen").glob("TE_CONTROLEREN_*.md")):
+    regels += ["", f"### Vragenmaker bloedsomloop: {f.stem.replace('TE_CONTROLEREN_', '')}", "", *f.read_text(encoding="utf-8").splitlines()]
 (root / "TE_CONTROLEREN.md").write_text("\n".join(regels), encoding="utf-8")
 print("TE_CONTROLEREN.md geschreven")
