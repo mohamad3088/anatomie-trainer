@@ -52,8 +52,8 @@ export default function BloedRapport() {
 
       <section className="kerncijfers">
         <div className="card"><p className="text-2xl font-bold">{tellend.length ? `${pct(juist, tellend.length)} %` : '–'}</p><p className="text-xs text-slate-500">juist van {tellend.length} antwoorden</p></div>
-        <div className="card"><p className="text-2xl font-bold">{examens.length ? `${examens[examens.length - 1].score.toString().replace('.', ',')} / 20` : '–'}</p><p className="text-xs text-slate-500">laatste proefexamen</p></div>
-        <div className="card"><p className="text-2xl font-bold">{voorspeld ? `${voorspeld.op20.toString().replace('.', ',')} / 20` : '–'}</p><p className="text-xs text-slate-500">{voorspeld ? `voorspelde score (schatting uit ${voorspeld.basis})` : 'voorspelde score: nog te weinig gegevens'}</p></div>
+        <div className="card"><p className="whitespace-nowrap text-2xl font-bold">{examens.length ? <>{examens[examens.length - 1].score.toString().replace('.', ',')}<span className="text-base font-semibold text-slate-500"> / 20</span></> : '–'}</p><p className="text-xs text-slate-500">laatste proefexamen</p></div>
+        <div className="card"><p className="whitespace-nowrap text-2xl font-bold">{voorspeld ? <>{voorspeld.op20.toString().replace('.', ',')}<span className="text-base font-semibold text-slate-500"> / 20</span></> : '–'}</p><p className="text-xs text-slate-500">{voorspeld ? `voorspelde score (schatting uit ${voorspeld.basis})` : 'voorspelde score: nog te weinig gegevens'}</p></div>
       </section>
 
       <section className="card space-y-2">
@@ -121,7 +121,7 @@ export default function BloedRapport() {
             ))}
           </ul>
         )}
-        {logs.some((l) => isGenLog(l) && !leesGegeven(l.gegeven)?.g) && <p className="text-xs text-slate-500">Het gekozen antwoord (verwarde ritmes, hartas in graden) is alleen bekend van het proefexamen; in de sessie en de trainers worden de benoemde fouten bewaard.</p>}
+        {logs.some((l) => isGenLog(l) && !leesGegeven(l.gegeven)?.g) && <p className="text-xs text-slate-500">Van sommige trainerantwoorden (blanco, of van vóór 19/12/2026) is alleen de benoemde fout bewaard, niet het gekozen antwoord: die tellen niet mee voor de verwarde ritmes en de hartasfout. Antwoorden op de trainerpagina’s zelf worden niet bewaard.</p>}
       </section>
 
       <section className="card space-y-2">

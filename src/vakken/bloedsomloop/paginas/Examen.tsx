@@ -17,6 +17,7 @@ import { gegevenVan, logTrainer } from '../logboek'
 import { SLEUTEL, useBloedInstellingen } from '../opslag'
 import { leesGetal, nl } from '../trainers/basis'
 import type { BeeldCtx } from '../trainers/OefenOpgave'
+import { ingevuld, juistTekst, tekstVan } from '../trainers/antwoordtekst'
 import { binnenMarge, type Antwoord, type Json, type Opgave, type Stap } from '../trainers/types'
 import Blokken from '../ui/Blokken'
 import { TEKEN } from '../ui/TrainerBeeld'
@@ -56,7 +57,6 @@ function klopt(a: Antwoord, g: Json | null | undefined): boolean {
     case 'volgorde': return Array.isArray(g) && g.length === a.juist.length && g.every((x, i) => x === a.juist[i])
   }
 }
-const ingevuld = (g: Json | null | undefined) => g !== null && g !== undefined && !(typeof g === 'string' && !g.trim())
 
 /** Benoemde fout bij een fout antwoord (voor de trainerstatistiek). */
 function foutVan(a: Antwoord, g: Json | null | undefined): string | undefined {
@@ -65,16 +65,6 @@ function foutVan(a: Antwoord, g: Json | null | undefined): string | undefined {
   if (a.vorm === 'getal' && typeof g === 'string') { const x = leesGetal(g); if (x !== null) return a.fouten?.find((f) => binnenMarge(x, { juist: f.waarde, marge: a.marge, margeAbs: a.margeAbs }))?.fout }
   return undefined
 }
-const tekstVan = (a: Antwoord, g: Json | null | undefined): string => {
-  if (!ingevuld(g)) return 'blanco'
-  switch (a.vorm) {
-    case 'mc': return a.opties[g as number]?.tekst ?? '?'
-    case 'getal': return `${g}${a.eenheid ? ` ${a.eenheid}` : ''}`
-    case 'aanklik': return a.doelen.find((d) => d.id === g)?.label ?? String(g)
-    case 'volgorde': return (g as string[]).map((id) => a.items.find((x) => x.id === id)?.tekst ?? id).join(' → ')
-  }
-}
-const juistTekst = (a: Antwoord) => (a.vorm === 'mc' ? a.opties[a.juist].tekst : a.vorm === 'getal' ? `${nl(a.juist, a.decimalen ?? 2)}${a.eenheid ? ` ${a.eenheid}` : ''}` : a.vorm === 'aanklik' ? a.doelen.find((d) => d.id === a.juist)?.label ?? a.juist : a.juist.map((id) => a.items.find((x) => x.id === id)?.tekst ?? id).join(' → '))
 
 /** Behaald deel 0–1 van een open vraag (gewichten van de puntenlijst). */
 function aandeelOpen(v: Vraag | null, c: boolean[] | undefined): number {
@@ -343,9 +333,7 @@ export default function BloedExamen() {
         const deel = x.aandeel ?? (x.juist ? 1 : 0)
         const fouten = delen.flatMap((d, j) => { const f = klopt(d, a.d?.[j]) ? undefined : foutVan(d, a.d?.[j]); return f ? [f] : [] })
         const hoofd = it.opgave
-        const g = a.d?.[delen.length - 1]
-        const getallen = hoofd.vorm === 'getal' && typeof g === 'string' && leesGetal(g) !== null ? { x: leesGetal(g)!, y: hoofd.juist } : {}
-        await logTrainer(hoofd, deel, deel >= 0.999 ? 3 : deel >= 0.5 ? 2 : 1, 'oefenen', gegevenVan(hoofd, fouten, { g: tekstVan(hoofd, g), j: juistTekst(hoofd), ...getallen }), 0, nu)
+        await logTrainer(hoofd, deel, deel >= 0.999 ? 3 : deel >= 0.5 ? 2 : 1, 'oefenen', gegevenVan(hoofd, fouten, a.d?.[delen.length - 1]), 0, nu)
       }
     }
   }

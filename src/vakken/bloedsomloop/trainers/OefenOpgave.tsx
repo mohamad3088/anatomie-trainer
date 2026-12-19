@@ -20,9 +20,13 @@ export type BeeldCtx = {
 export type TekenBeeld = (beeld: Beeld, ctx: BeeldCtx) => ReactNode
 
 /** Uitslag van één beantwoorde opgave (voor logboek en statistiek in fase 4). */
-export type Uitslag = { opgave: Opgave; juist: boolean; punten: number; max: number; fouten: string[] }
+export type Uitslag = {
+  opgave: Opgave; juist: boolean; punten: number; max: number; fouten: string[]
+  /** het gegeven antwoord per deel (stappen, dan de slotvraag): optie-index, getal, doel-id of volgorde van id's */
+  gegeven: Gegeven[]
+}
 
-type Gegeven = number | string | string[]
+export type Gegeven = number | string | string[]
 type Beoordeling = { juist: boolean; fout?: string }
 
 const deelvragen = (o: Opgave): (Stap | Opgave)[] => [...(o.stappen ?? []), o]
@@ -158,7 +162,7 @@ export function OpgaveKaart({ opgave, tekenBeeld, onKlaar }: { opgave: Opgave; t
     if (nieuw.length === delen.length && onKlaar) {
       const max = delen.reduce((s, d) => s + puntenVan(d), 0)
       const punten = delen.reduce((s, d, k) => s + (nieuw[k].b.juist ? puntenVan(d) : 0), 0)
-      onKlaar({ opgave, juist: punten === max, punten, max, fouten: nieuw.flatMap((x) => (x.b.fout ? [x.b.fout] : [])) })
+      onKlaar({ opgave, juist: punten === max, punten, max, fouten: nieuw.flatMap((x) => (x.b.fout ? [x.b.fout] : [])), gegeven: nieuw.map((x) => x.g) })
     }
   }
 
@@ -234,7 +238,7 @@ export function OefenOpgave({ generatoren, tekenBeeld, onKlaar, leeg }: { genera
     <div className="space-y-3">
       <div className="flex flex-wrap items-end gap-3">
         {generatoren.length > 1 && (
-          <label className="block min-w-0 flex-1 text-sm sm:max-w-xs">Onderdeel
+          <label className="block w-full min-w-0 text-sm sm:w-auto sm:max-w-xs sm:flex-1">Onderdeel
             <select className="input mt-1" value={keuze} onChange={(e) => { setKeuze(e.target.value); nieuw() }}>
               <option value="alles">Alles door elkaar</option>
               {generatoren.map((g) => <option key={g.naam} value={g.naam}>{g.titel}</option>)}

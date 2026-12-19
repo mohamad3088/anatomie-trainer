@@ -3,20 +3,12 @@
 import { useMemo } from 'react'
 import { useSearchParams } from 'react-router-dom'
 import Icoon from '../../../../components/Icoon'
-import { OefenOpgave, type TekenBeeld } from '../OefenOpgave'
+import { OefenOpgave } from '../OefenOpgave'
 import TrainerKader from '../TrainerKader'
 import { generatorenVoor } from './generatoren'
-import { scenariosVoor, type VarId } from './model'
+import { scenariosVoor } from './model'
 import Leren from './ui/Leren'
-import Netwerk from './ui/Netwerk'
-
-const tekenBeeld: TekenBeeld = (beeld, ctx) => {
-  if (beeld.soort === 'netwerk') {
-    const b = beeld as unknown as { scenario: string; fase: string; vraag: VarId[] }
-    return <Netwerk scenario={b.scenario} fase={b.fase} vraag={b.vraag} toon={ctx.klaar ? undefined : 0} />
-  }
-  return null
-}
+import { tekenPijltjes } from './ui/teken'
 
 export default function PijltjesTrainer() {
   const [params, setParams] = useSearchParams()
@@ -34,7 +26,7 @@ export default function PijltjesTrainer() {
   return (
     <TrainerKader
       trainer="pijltjes"
-      oefenen={<div className="space-y-3">{filter}<OefenOpgave key={instelling ?? ''} generatoren={generatoren} tekenBeeld={tekenBeeld} /></div>}
+      oefenen={<div className="space-y-3">{filter}<OefenOpgave key={instelling ?? ''} generatoren={generatoren} tekenBeeld={tekenPijltjes} /></div>}
       leren={<Leren key={instelling ?? ''} start={scenarios[0]?.id} />}
     />
   )

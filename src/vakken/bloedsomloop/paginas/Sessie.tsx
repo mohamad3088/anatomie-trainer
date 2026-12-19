@@ -134,7 +134,7 @@ export default function BloedSessie() {
     const tijd = Date.now() - begin.current
     ms.current += tijd
     const rating = conceptRating(u.punten, u.max)
-    await logTrainer(u.opgave, u.max ? u.punten / u.max : 0, rating, 'sessie', gegevenVan(u.opgave, u.fouten), tijd)
+    await logTrainer(u.opgave, u.max ? u.punten / u.max : 0, rating, 'sessie', gegevenVan(u.opgave, u.fouten, u.gegeven.at(-1)), tijd)
     if (item.soort === 'trainer' && !beoordeeld.current.has(item.id)) {
       beoordeeld.current.add(item.id)
       setStand((s) => ({ ...s, [u.juist ? 'juist' : 'fout']: s[u.juist ? 'juist' : 'fout'] + 1, nieuw: s.nieuw + (item.reden === 'nieuw' ? 1 : 0) }))

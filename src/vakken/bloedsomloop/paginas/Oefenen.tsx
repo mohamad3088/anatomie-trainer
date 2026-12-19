@@ -89,7 +89,7 @@ export default function BloedOefenen() {
         <StopKnop onClick={() => kiesConcept(null)}>Terug naar Oefenen</StopKnop>
         <PaginaTitel>{concept.titel}</PaginaTitel>
         <p className="text-sm text-slate-600 dark:text-slate-400">Trainer {TRAINERS.find((t) => t.naam === concept.trainer)?.titel} · elke opgave is een nieuwe variant. <Link className="underline" to={TRAINERS.find((t) => t.naam === concept.trainer)?.pad ?? '/bloed'}>Naar de volledige trainer</Link></p>
-        <OefenOpgave key={concept.id} generatoren={gens} tekenBeeld={TEKEN[concept.trainer]} onKlaar={(u) => void logTrainer(u.opgave, u.max ? u.punten / u.max : 0, conceptRating(u.punten, u.max), 'oefenen', gegevenVan(u.opgave, u.fouten))} />
+        <OefenOpgave key={concept.id} generatoren={gens} tekenBeeld={TEKEN[concept.trainer]} onKlaar={(u) => void logTrainer(u.opgave, u.max ? u.punten / u.max : 0, conceptRating(u.punten, u.max), 'oefenen', gegevenVan(u.opgave, u.fouten, u.gegeven.at(-1)))} />
       </div>
     )
   }
@@ -157,7 +157,7 @@ export default function BloedOefenen() {
           if (!lijst.length) return null
           return (
             <div key={t.naam} className="space-y-1">
-              <p className="flex items-center gap-1.5 text-sm font-semibold"><Icoon naam={t.icoon} size={15} />{t.titel}</p>
+              <Link className="flex items-center gap-1.5 text-sm font-semibold hover:underline" to={t.pad}><Icoon naam={t.icoon} size={15} />{t.titel}<Icoon naam="ChevronRight" size={14} className="text-slate-400" /></Link>
               <div className="flex flex-wrap gap-1.5">
                 {lijst.map((c) => <button key={c.id} type="button" className="chip hover:border-teal-500" onClick={() => kiesConcept(c.id)}>{c.titel}</button>)}
               </div>
@@ -167,7 +167,6 @@ export default function BloedOefenen() {
       </section>
       <p className="flex flex-wrap gap-2 text-sm">
         <Link className="btn" to="/bloed/oud"><Icoon naam="Archive" size={16} />Oude examens per jaar</Link>
-        <Link className="btn" to="/bloed#trainers"><Icoon naam="Activity" size={16} />Trainers (ECG, PV-lus, functiecurves …)</Link>
       </p>
     </div>
   )

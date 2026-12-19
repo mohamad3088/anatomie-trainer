@@ -1,14 +1,16 @@
 // Antwoorden op trainer-opgaven bewaren (sessie, oefenen, proefexamen) en het FSRS-schema van een trainerconcept bijwerken.
 // Een trainerantwoord wordt gelogd op `bl:gen:<naam>` met in `gegeven` een JSON-object (GenGegeven): concept, trainer,
-// vaardigheid, moeilijkheid, sectie, de benoemde fouten en (als de pagina ze kent) het gekozen en het juiste antwoord.
-// OpgaveKaart levert via onKlaar(Uitslag) alleen juist/punten/max/fouten; het gekozen antwoord kent alleen het proefexamen.
+// vaardigheid, moeilijkheid, sectie, de benoemde fouten en het gekozen en het juiste antwoord van de slotvraag
+// (sessie en oefenen: `Uitslag.gegeven` van OpgaveKaart; proefexamen: het ingevulde antwoord). Daaruit haalt het rapport
+// de verwarde ritmes (g/j), de hartasfout in graden (x/y) en de vaakste rekenfouten (f).
 import { db } from '../../lib/db'
 import { logVan, nieuweKaart, pasToe } from '../../lib/srs'
 import type { KaartSpec } from '../../lib/questions'
 import { HOOFDSTUK_VAN_SECTIE, deelVan } from './inhoud'
 import { conceptKaartId } from './plan'
 import { leesGegeven, type GenGegeven } from './rapport'
-import type { Opgave } from './trainers/types'
+import { getalVan, ingevuld, juistTekst, tekstVan } from './trainers/antwoordtekst'
+import type { Json, Opgave } from './trainers/types'
 
 export { leesGegeven, type GenGegeven }
 
@@ -20,8 +22,12 @@ export function genSpec(id: string, sectie: string, soort: string): KaartSpec {
   return { id, type: 'bloed', hoofdstuk: h, prof: deelVan(h)?.docent ?? '', soort: soort as KaartSpec['soort'], fsrs: false }
 }
 
-export function gegevenVan(o: Opgave, fouten: string[], extra: Partial<Pick<GenGegeven, 'g' | 'j' | 'x' | 'y'>> = {}): GenGegeven {
-  return { c: o.concept, t: o.trainer, v: o.vaardigheid, m: o.moeilijkheid, s: o.sectie, f: fouten, ...extra }
+/** Het logobject van een trainerantwoord. `gekozen` = antwoord op de slotvraag (index, getal, getypte tekst, doel-id of volgorde). */
+export function gegevenVan(o: Opgave, fouten: string[], gekozen?: Json): GenGegeven {
+  const basis: GenGegeven = { c: o.concept, t: o.trainer, v: o.vaardigheid, m: o.moeilijkheid, s: o.sectie, f: fouten }
+  if (!ingevuld(gekozen)) return basis
+  const x = o.vorm === 'getal' ? getalVan(gekozen) : null
+  return { ...basis, g: tekstVan(o, gekozen), j: juistTekst(o), ...(x !== null && o.vorm === 'getal' ? { x, y: o.juist } : {}) }
 }
 
 /** Log één trainerantwoord. punten = behaald deel 0–1. */
