@@ -1,3 +1,5 @@
+// (Niet meer gestart sinds 20/12/2026: vervangen door sessies.ts; dagVan en telOp blijven in gebruik, en de oude
+// kv "gebruik:" wordt nog gelezen voor de tijd van daarvoor.)
 // Telt hoeveel minuten iemand actief op de site is: pagina zichtbaar en de laatste 5 minuten iets gedaan
 // (muis, toetsen, scrollen, aanraken), of in een video/pdf bezig (focus in een iframe).
 // Per dag en per toestel in kv "gebruik:<toestel>" = { "2026-12-18": minuten }. Die kv-sleutel gaat met de

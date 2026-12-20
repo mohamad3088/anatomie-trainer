@@ -12,7 +12,7 @@ import { NieuweGegevensBalk } from "./components/Account";
 import Poort from "./toegang/Poort";
 import BekijkBalk from "./toegang/BekijkBalk";
 import { startToegang } from "./toegang/toegang";
-import { startGebruiksteller } from "./toegang/gebruik";
+import { startSessieteller } from "./toegang/sessies";
 
 // Een tabblad dat lang openstaat, kijkt elk half uur of er een nieuwe versie van de site is (anders draait het
 // de oude versie tot iemand de pagina herlaadt).
@@ -21,8 +21,8 @@ registerSW({ immediate: true, onRegisteredSW: (_url, reg) => { if (reg) setInter
 await startSync();
 // Toegangspoort: wie niet ingelogd en goedgekeurd is, ziet de site niet (src/toegang).
 startToegang();
-// Telt de actieve minuten op de site (voor de statistieken van de beheerder).
-startGebruiksteller();
+// Meet bezoeken, actieve tijd en paginaweergaven (voor het dashboard van de beheerder).
+startSessieteller();
 createRoot(document.getElementById("root")!).render(
   <React.StrictMode>
     <HashRouter>

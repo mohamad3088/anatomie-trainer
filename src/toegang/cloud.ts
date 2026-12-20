@@ -2,7 +2,7 @@
 import { collection, deleteDoc, doc, documentId, getDoc, getDocs, query, serverTimestamp, setDoc, Timestamp, updateDoc, where } from "firebase/firestore";
 import { verbinding } from "../sync/cloud";
 import type { Status, Toegang, Wie } from "./toegang";
-import type { Antwoord, GebruikerData } from "./statistiek";
+import { isSessie, type Antwoord, type GebruikerData, type GemetenSessie } from "./statistiek";
 import { isOpleiding } from "./indeling";
 import type { Opleiding } from "../vakken/register";
 
@@ -89,16 +89,18 @@ export async function alleGebruiksgegevens(): Promise<GebruikerData[]> {
   const uitJ = (j: unknown): unknown => { try { return JSON.parse(String(j)); } catch { return null; } };
   return Promise.all(lijst.map(async (a) => {
     const gen = ((await getDoc(doc(fs, "gebruikers", a.uid))).data()?.gen ?? {}) as Record<string, number>;
-    const [logs, kv] = await Promise.all([
+    const kvBereik = (voor: string) => getDocs(query(collection(fs, "gebruikers", a.uid, "kv"), where(documentId(), ">=", `${voor}%3A`), where(documentId(), "<", `${voor}%3B`)));
+    const [logs, kv, sessieDocs] = await Promise.all([
       getDocs(query(collection(fs, "gebruikers", a.uid, "logs"), where("g", "==", gen.logs ?? 0))),
-      getDocs(query(collection(fs, "gebruikers", a.uid, "kv"), where(documentId(), ">=", "gebruik%3A"), where(documentId(), "<", "gebruik%3B"))),
+      kvBereik("gebruik"),
+      kvBereik("sessies"),
     ]);
     const antwoorden: Antwoord[] = [];
     logs.forEach((s) => {
       const d = s.data();
       if (d.del) return;
       const rij = uitJ(d.j);
-      if (Array.isArray(rij)) for (const l of rij) if (l && typeof l.ts === "number") antwoorden.push({ ts: l.ts, ms: typeof l.ms === "number" ? l.ms : 0 });
+      if (Array.isArray(rij)) for (const l of rij) if (l && typeof l.ts === "number") antwoorden.push({ ts: l.ts, ms: typeof l.ms === "number" ? l.ms : 0, punten: typeof l.punten === "number" ? l.punten : undefined, kaart: typeof l.kaartId === "string" ? l.kaartId : undefined });
     });
     const minuten: Record<string, number> = {};
     kv.forEach((s) => {
@@ -107,6 +109,13 @@ export async function alleGebruiksgegevens(): Promise<GebruikerData[]> {
       const w = uitJ(d.j);
       if (w && typeof w === "object") for (const [dag, m] of Object.entries(w as Record<string, unknown>)) if (typeof m === "number") minuten[dag] = (minuten[dag] ?? 0) + m;
     });
-    return { uid: a.uid, naam: a.naam, email: a.email, opleiding: a.opleiding, jaar: a.jaar, antwoorden, minuten };
+    const sessies: GemetenSessie[] = [];
+    sessieDocs.forEach((s) => {
+      const d = s.data();
+      if (d.del || d.g !== (gen.kv ?? 0)) return;
+      const w = uitJ(d.j);
+      if (w && typeof w === "object") for (const [id, x] of Object.entries(w as Record<string, unknown>)) if (isSessie(x)) sessies.push({ id, ...x });
+    });
+    return { uid: a.uid, naam: a.naam, email: a.email, opleiding: a.opleiding, jaar: a.jaar, antwoorden, minuten, sessies };
   }));
 }
