@@ -11,6 +11,11 @@ export default defineConfig({
     tailwindcss(),
     devApi(),
     VitePWA({
+      // Geen offline-versie (keuze van de gebruiker, 20/12/2026): sw.js is een "zelfvernietigende" service worker die
+      // bij wie de site vroeger installeerde de opgeslagen bestanden wist, zichzelf afmeldt en de pagina herlaadt.
+      // Daarna laadt de site altijd van de server, zoals een gewone website. Laat deze regel staan zolang oude
+      // installaties kunnen bestaan.
+      selfDestroying: true,
       registerType: "autoUpdate",
       includeAssets: ["icon.svg", "figs/*", "figs-bio/*", "figs-cel/*"],
       workbox: {
