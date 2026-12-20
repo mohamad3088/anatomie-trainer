@@ -121,7 +121,7 @@ function Overzicht({ a, dagen, kiesGebruiker }: { a: Analyse; dagen: number; kie
             <Balken rijen={[
               { sleutel: "computer", label: "Computer", waarde: a.apparaat.computer, tekst: duur(a.apparaat.computer) },
               { sleutel: "gsm", label: "Gsm of tablet", waarde: a.apparaat.gsm, tekst: duur(a.apparaat.gsm) },
-              { sleutel: "onbekend", label: "Onbekend", waarde: a.apparaat.onbekend, tekst: duur(a.apparaat.onbekend), kleur: "bg-slate-300 dark:bg-slate-600" },
+              { sleutel: "onbekend", label: "Niet gemeten", waarde: a.apparaat.onbekend, tekst: duur(a.apparaat.onbekend), kleur: "bg-slate-300 dark:bg-slate-600" },
             ]} />
           </Kaart>
         </div>
@@ -139,7 +139,7 @@ function Overzicht({ a, dagen, kiesGebruiker }: { a: Analyse; dagen: number; kie
           }))} />
         </Kaart>
       </div>
-      {k.geschat > 0 && <p className="text-xs text-slate-500">{duur(k.geschat)} van de tijd is geschat: bezoeken van vóór de bezoekmeting (20 december 2026) komen uit de beantwoorde vragen of de oude minutenteller.</p>}
+      {k.geschat > 0 && <p className="text-xs text-slate-500">{duur(k.geschat)} van de tijd is geschat: bezoeken van vóór de bezoekmeting (20 december 2026) komen uit de beantwoorde vragen.</p>}
     </div>
   );
 }
@@ -428,8 +428,8 @@ export default function Statistieken() {
         <details className="text-xs text-slate-500">
           <summary className="cursor-pointer font-semibold">Hoe wordt er gemeten?</summary>
           <ul className="mt-2 list-disc space-y-1 pl-5">
-            <li>Een <b>bezoek</b> begint als iemand de site opent en eindigt na 30 minuten zonder activiteit.</li>
-            <li><b>Actieve tijd</b> telt per 15 seconden, alleen als de pagina zichtbaar is en iemand onlangs iets deed (muis, toetsen, scrollen, aanraken): binnen 2 minuten bij oefenen, 4 minuten bij lezen, 20 minuten op een pagina met een video, en zolang de focus in een video of pdf staat. Een tabblad dat openstaat terwijl iemand iets anders doet, telt dus niet.</li>
+            <li>Een <b>bezoek</b> begint als iemand de site opent en eindigt na 10 minuten zonder activiteit.</li>
+            <li><b>Actieve tijd</b> telt per 15 seconden, alleen als de pagina zichtbaar is en iemand onlangs iets deed (muis, toetsen, scrollen, aanraken): binnen 2 minuten bij oefenen, 4 minuten bij lezen, 10 minuten op een pagina met een video, en zolang de focus in een video of pdf staat. Een tabblad dat openstaat terwijl iemand iets anders doet, telt dus niet.</li>
             <li>Een <b>paginaweergave</b> = iemand opent een pagina; pagina's zijn gegroepeerd zoals in de zijbalk (alle secties van Lezen samen).</li>
             <li>Gemeten sinds 20 december 2026 (gebruikers met een oudere versie van de site open krijgen de meting na het herladen). Daarvoor: <b>geschat</b> uit de tijdstippen van beantwoorde vragen (pauzes tot 10 min tellen mee) of uit de oude minutenteller (alleen minuten per dag, soort "Onbekend").</li>
             <li>Gegevens komen pas door als het toestel van de gebruiker gesynchroniseerd heeft (meestal binnen een minuut, offline later).</li>

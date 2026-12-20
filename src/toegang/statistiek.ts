@@ -23,7 +23,7 @@ export function isSessie(x: unknown): x is Sessie {
 }
 
 const PAUZE_MS = 10 * 60_000;
-const NIEUW_BEZOEK_MS = 30 * 60_000;
+const NIEUW_BEZOEK_MS = 10 * 60_000; // zelfde als NIEUWE_SESSIE_MS in sessies.ts
 const MARGE_MS = 60_000;
 
 /** Geschatte tijd (minuten) uit beantwoorde vragen: tussenpozen tot 10 min tellen mee. */
@@ -119,16 +119,7 @@ export function bezoekenVan(g: GebruikerData): Bezoek[] {
   });
   sluit();
 
-  // Oude minutenteller: wat er die dag meer gemeten werd dan de bezoeken hierboven, wordt één bezoek "oud".
-  const perDagSec = new Map<string, number>();
-  for (const b of uit) perDagSec.set(dagVan(b.start), (perDagSec.get(dagVan(b.start)) ?? 0) + b.seconden);
-  for (const [dag, min] of Object.entries(g.minuten)) {
-    const extra = Math.round(min * 60 - (perDagSec.get(dag) ?? 0));
-    if (extra < 120) continue;
-    const [j, m, d] = dag.split("-").map(Number);
-    const midden = new Date(j, m - 1, d, 12).getTime();
-    uit.push({ id: `${g.uid}.oud.${dag}`, uid: g.uid, start: midden, eind: midden, seconden: extra, apparaat: "onbekend", paginas: [], antwoorden: 0, juist: 0, beoordeeld: 0, perVak: {}, bron: "oud" });
-  }
+  // De oude minutenteller (kv "gebruik:…", alleen minuten per dag) wordt niet meer getoond: daar is niets uit af te leiden.
   return uit.sort((a, b) => a.start - b.start);
 }
 

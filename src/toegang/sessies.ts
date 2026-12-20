@@ -1,6 +1,6 @@
 // Meet het gebruik van de site per sessie (één bezoek), voor het dashboard van de beheerder (dashboard/).
 //
-// Een sessie = aaneengesloten gebruik; na 30 minuten zonder activiteit begint een nieuwe.
+// Een sessie = aaneengesloten gebruik; na 10 minuten zonder activiteit begint een nieuwe.
 // Elke 15 seconden: is iemand actief, dan tellen die 15 s mee voor de sessie en voor de pagina waarop hij staat.
 // Actief = de pagina is zichtbaar en hij deed onlangs iets (muis, toetsen, scrollen, aanraken). Hoe lang "onlangs" is,
 // hangt af van wat hij doet: oefenen 2 min, lezen 4 min (rustig lezen zonder scrollen), een video 20 min (een video
@@ -18,11 +18,11 @@ import { categorieVan, paginaSleutel } from "./paginas";
 export type Sessie = { s: number; e: number; a: number; p: Record<string, [number, number]>; d: "gsm" | "computer" };
 
 export const TIK_S = 15;
-export const NIEUWE_SESSIE_MS = 30 * 60_000;
+export const NIEUWE_SESSIE_MS = 10 * 60_000;
 
 /** Hoe lang na de laatste actie iemand nog als actief telt, per soort pagina. */
 export function venster(categorie: string, videoOpPagina: boolean): number {
-  if (categorie === "video" && videoOpPagina) return 20 * 60_000;
+  if (categorie === "video" && videoOpPagina) return 10 * 60_000;
   if (categorie === "lezen") return 4 * 60_000;
   return 2 * 60_000;
 }
