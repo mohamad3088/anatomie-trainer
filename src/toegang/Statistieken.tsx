@@ -121,7 +121,7 @@ function Overzicht({ a, dagen, kiesGebruiker }: { a: Analyse; dagen: number; kie
             <Balken rijen={[
               { sleutel: "computer", label: "Computer", waarde: a.apparaat.computer, tekst: duur(a.apparaat.computer) },
               { sleutel: "gsm", label: "Gsm of tablet", waarde: a.apparaat.gsm, tekst: duur(a.apparaat.gsm) },
-              { sleutel: "onbekend", label: "Niet gemeten", waarde: a.apparaat.onbekend, tekst: duur(a.apparaat.onbekend), kleur: "bg-slate-300 dark:bg-slate-600" },
+              { sleutel: "onbekend", label: "Onbekend", waarde: a.apparaat.onbekend, tekst: duur(a.apparaat.onbekend), kleur: "bg-slate-300 dark:bg-slate-600" },
             ]} />
           </Kaart>
         </div>
@@ -139,7 +139,7 @@ function Overzicht({ a, dagen, kiesGebruiker }: { a: Analyse; dagen: number; kie
           }))} />
         </Kaart>
       </div>
-      {k.geschat > 0 && <p className="text-xs text-slate-500">{duur(k.geschat)} van de tijd is geschat: bezoeken van vóór de bezoekmeting (20 december 2026) komen uit de beantwoorde vragen.</p>}
+      {k.geschat > 0 && <p className="text-xs text-slate-500">{duur(k.geschat)} van de tijd is geschat: bezoeken van vóór de bezoekmeting (20 december 2026) komen uit de beantwoorde vragen of de oude minutenteller.</p>}
     </div>
   );
 }

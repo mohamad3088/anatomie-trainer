@@ -119,7 +119,16 @@ export function bezoekenVan(g: GebruikerData): Bezoek[] {
   });
   sluit();
 
-  // De oude minutenteller (kv "gebruik:…", alleen minuten per dag) wordt niet meer getoond: daar is niets uit af te leiden.
+  // Oude minutenteller: wat er die dag meer gemeten werd dan de bezoeken hierboven, wordt één bezoek "oud".
+  const perDagSec = new Map<string, number>();
+  for (const b of uit) perDagSec.set(dagVan(b.start), (perDagSec.get(dagVan(b.start)) ?? 0) + b.seconden);
+  for (const [dag, min] of Object.entries(g.minuten)) {
+    const extra = Math.round(min * 60 - (perDagSec.get(dag) ?? 0));
+    if (extra < 120) continue;
+    const [j, m, d] = dag.split("-").map(Number);
+    const midden = new Date(j, m - 1, d, 12).getTime();
+    uit.push({ id: `${g.uid}.oud.${dag}`, uid: g.uid, start: midden, eind: midden, seconden: extra, apparaat: "onbekend", paginas: [], antwoorden: 0, juist: 0, beoordeeld: 0, perVak: {}, bron: "oud" });
+  }
   return uit.sort((a, b) => a.start - b.start);
 }
 

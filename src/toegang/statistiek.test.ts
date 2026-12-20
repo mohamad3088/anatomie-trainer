@@ -62,10 +62,10 @@ describe("bezoeken", () => {
     expect(b[1].paginas[0].sleutel).toBe("/biostat/oefenen");
     expect(b[2].beoordeeld).toBe(0);
   });
-  it("de oude minutenteller wordt niet meer getoond", () => {
+  it("de oude minutenteller vult alleen aan wat de bezoeken van die dag missen", () => {
     const g = leeg("a", { minuten: { "2026-12-17": 60, "2026-12-18": 1 }, antwoorden: [{ ts: om(17, 10), ms: 120_000 }] });
     const b = bezoekenVan(g);
-    expect(b.filter((x) => x.bron === "oud")).toEqual([]);
+    expect(b.filter((x) => x.bron === "oud").map((x) => [dagVan(x.start), x.seconden])).toEqual([["2026-12-17", 3480]]);
   });
 });
 
