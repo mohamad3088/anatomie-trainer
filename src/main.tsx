@@ -16,7 +16,24 @@ import { startSessieteller } from "./toegang/sessies";
 
 // Een tabblad dat lang openstaat, kijkt elk half uur of er een nieuwe versie van de site is (anders draait het
 // de oude versie tot iemand de pagina herlaadt).
-registerSW({ immediate: true, onRegisteredSW: (_url, reg) => { if (reg) setInterval(() => { void reg.update().catch(() => {}); }, 30 * 60_000); } });
+// Op een gsm wordt de geïnstalleerde app meestal niet opnieuw geopend maar uit de achtergrond teruggehaald (en dan
+// staan timers stil): kijk daarom ook telkens als de app weer zichtbaar wordt of het internet terugkomt.
+// Is er een nieuwe versie, dan herlaadt de pagina zichzelf (registerType "autoUpdate").
+registerSW({
+  immediate: true,
+  onRegisteredSW: (_url, reg) => {
+    if (!reg) return;
+    let laatste = Date.now();
+    const kijk = (minstens = 0) => {
+      if (!navigator.onLine || Date.now() - laatste < minstens) return;
+      laatste = Date.now();
+      void reg.update().catch(() => {});
+    };
+    setInterval(() => kijk(), 30 * 60_000);
+    document.addEventListener("visibilitychange", () => { if (document.visibilityState === "visible") kijk(60_000); });
+    window.addEventListener("online", () => kijk());
+  },
+});
 // Eerst (kort) de voortgang uit de cloud ophalen als dit toestel gekoppeld is, dan pas de pagina tonen.
 await startSync();
 // Toegangspoort: wie niet ingelogd en goedgekeurd is, ziet de site niet (src/toegang).
