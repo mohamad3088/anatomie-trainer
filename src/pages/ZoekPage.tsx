@@ -1,14 +1,14 @@
 import { PaginaTitel } from "../components/Pagina";
 import Icoon from "../components/Icoon";
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { Link } from "react-router-dom";
-import { BRONNEN, zoek, normaliseer } from "../lib/zoek";
+import { BRONNEN, laadBronnen, zoek, normaliseer } from "../lib/zoek";
 import { videosVoorSectie } from "../vakken/videos";
-import { VAKKEN, opleidingVan, type Opleiding } from "../vakken/register";
+import { VAKKEN, gevolgdeVakken, opleidingVan, type Opleiding } from "../vakken/register";
 import { useApp } from "../state";
 
-/** De zoekbronnen van één opleiding (vakken die niet in het register staan tellen als geneeskunde). */
-const bronnenVan = (o: Opleiding) => BRONNEN.filter((b) => { const v = VAKKEN.find((x) => x.id === b.vak); return (v ? opleidingVan(v) : "geneeskunde") === o; });
+/** De zoekbronnen van één opleiding, alleen de vakken die je volgt (vakken die niet in het register staan tellen als geneeskunde). */
+const bronnenVan = (o: Opleiding, gevolgd: Set<string>) => BRONNEN.filter((b) => { const v = VAKKEN.find((x) => x.id === b.vak); return (v ? opleidingVan(v) : "geneeskunde") === o && (!v || gevolgd.has(v.id)); });
 
 /** Markeer de zoekwoorden in een fragment (accent-onafhankelijk). */
 function Gemarkeerd({ tekst, woorden }: { tekst: string; woorden: string[] }) {
@@ -36,12 +36,19 @@ export default function ZoekPage() {
   const [vak, setVak] = useState("");
   const { inst } = useApp();
   // alleen de samenvattingen van je eigen opleiding (geneeskunde of tandheelkunde)
-  const bronnen = useMemo(() => bronnenVan(inst.opleiding ?? "geneeskunde"), [inst.opleiding]);
+  // en alleen de vakken die je volgt: hun samenvattingen worden pas nu gedownload
+  const opleiding = inst.opleiding ?? "geneeskunde";
+  const gevolgd = useMemo(() => new Set(gevolgdeVakken(VAKKEN, opleiding, inst).map((v) => v.id as string)), [opleiding, inst]);
+  const bronnen = useMemo(() => bronnenVan(opleiding, gevolgd), [opleiding, gevolgd]);
+  const sleutel = bronnen.map((b) => b.vak).join(",");
+  const [geladen, setGeladen] = useState("");
+  useEffect(() => { let weg = false; void laadBronnen(sleutel.split(",").filter(Boolean)).then(() => { if (!weg) setGeladen(sleutel); }); return () => { weg = true; }; }, [sleutel]);
+  const klaar = geladen === sleutel;
   const woorden = useMemo(() => normaliseer(q).split(/\s+/).filter((w) => w.length > 1), [q]);
   const resultaten = useMemo(() => {
     const mag = new Set(bronnen.map((b) => b.vak));
     return zoek(q, vak || undefined, 400).filter((r) => mag.has(r.vak)).slice(0, 40);
-  }, [q, vak, bronnen]);
+  }, [q, vak, bronnen, klaar]);
   return (
     <div className="space-y-4">
       <PaginaTitel>Zoeken in de samenvattingen</PaginaTitel>
@@ -52,8 +59,10 @@ export default function ZoekPage() {
           {bronnen.map((b) => <option key={b.vak} value={b.vak}>{b.naam}</option>)}
         </select>
       </div>
-      {woorden.length === 0 ? (
-        <p className="text-sm text-slate-500">Typ minstens twee letters. Alle woorden moeten in de sectie voorkomen; accenten en hoofdletters maken niet uit.</p>
+      {!klaar ? (
+        <p className="text-sm text-slate-500">Samenvattingen laden…</p>
+      ) : woorden.length === 0 ? (
+        <p className="text-sm text-slate-500">Typ minstens twee letters. Alle woorden moeten in de sectie voorkomen; accenten en hoofdletters maken niet uit. Je zoekt in de vakken die je volgt (aan te passen met "Vakken kiezen" op het beginscherm).</p>
       ) : resultaten.length === 0 ? (
         <p className="text-sm text-slate-500">Niets gevonden voor “{q}”.</p>
       ) : (

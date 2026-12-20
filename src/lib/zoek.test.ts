@@ -1,7 +1,8 @@
-import { describe, expect, it } from "vitest";
-import { normaliseer, zoek, zoekIndex } from "./zoek";
+import { beforeAll, describe, expect, it } from "vitest";
+import { BRONNEN, laadBronnen, normaliseer, zoek, zoekIndex } from "./zoek";
 
 describe("zoeken in de samenvattingen", () => {
+  beforeAll(() => laadBronnen(BRONNEN.map((b) => b.vak)), 60_000);
   it("indexeert alle vakken met een samenvatting", () => {
     const vakken = new Set(zoekIndex().map((i) => i.vak));
     expect([...vakken].sort()).toEqual(["adem", "anatomie", "biochemie", "biofysica", "biologie-thk", "biostatistiek", "bloedsomloop", "celbiologie", "chemie", "epidemiologie", "filosofie", "histologie", "mondzorg", "morfologie", "mpv", "nefro", "oncologie", "ontleedkunde-thk", "psychologie", "spijs", "thk-biostatistiek", "zorgtraject"]);

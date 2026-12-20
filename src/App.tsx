@@ -3,96 +3,119 @@ import { Route, Routes, useLocation } from "react-router-dom";
 import { Bovenbalk, Gsmbalken, Zijbalk } from "./components/Navigatie";
 import VakkenPage from "./pages/VakkenPage";
 import { VAKKEN, vakVanRoute } from "./vakken/register";
-import BioStart from "./vakken/biochemie/paginas/Start";
-import BioSessie from "./vakken/biochemie/paginas/Sessie";
-import { GroteLijn, Inhoudstafel, LeesSectie } from "./vakken/biochemie/paginas/Lezen";
-import BioOefenen from "./vakken/biochemie/paginas/Oefenen";
-import BioExamen from "./vakken/biochemie/paginas/Examen";
-import BioRapport from "./vakken/biochemie/paginas/Rapport";
-import RekenTrainer from "./vakken/biochemie/paginas/Reken";
-import Padkaarten from "./vakken/biochemie/paginas/Paden";
-import PsyStart from "./vakken/psychologie/paginas/Start";
-import PsySessie from "./vakken/psychologie/paginas/Sessie";
-import { GroteLijn as PsyGroteLijn, Inhoudstafel as PsyInhoud, LeesSectie as PsyLeesSectie } from "./vakken/psychologie/paginas/Lezen";
-import PsyOefenen from "./vakken/psychologie/paginas/Oefenen";
-import PsyExamen from "./vakken/psychologie/paginas/Examen";
-import PsyRapport from "./vakken/psychologie/paginas/Rapport";
-import { BegrippenKaart, BegrippenLijst } from "./vakken/psychologie/paginas/Begrippen";
-import CelStart from "./vakken/celbiologie/paginas/Start";
-import CelSessie from "./vakken/celbiologie/paginas/Sessie";
-import { GroteLijn as CelGroteLijn, Inhoudstafel as CelInhoud, LeesSectie as CelLeesSectie } from "./vakken/celbiologie/paginas/Lezen";
-import CelOefenen from "./vakken/celbiologie/paginas/Oefenen";
-import CelExamen from "./vakken/celbiologie/paginas/Examen";
-import CelRapport from "./vakken/celbiologie/paginas/Rapport";
-import { Trainer as CelTrainer, TrainerKeuze } from "./vakken/celbiologie/paginas/Trainer";
-import FormulariumKnop from "./vakken/celbiologie/ui/Formularium";
-import CelCasussen from "./vakken/celbiologie/paginas/Casussen";
-import CelRekenaar from "./vakken/celbiologie/paginas/Rekenaar";
-import CelNetwerk from "./vakken/celbiologie/paginas/Netwerk";
-import CelTopologie from "./vakken/celbiologie/paginas/Topologie";
-import CelVergelijk from "./vakken/celbiologie/paginas/Vergelijk";
-import HistoStart from "./vakken/histologie/paginas/Start";
-import HistoSessie from "./vakken/histologie/paginas/Sessie";
-import { GroteLijn as HistoGroteLijn, Inhoudstafel as HistoInhoud, LeesSectie as HistoLeesSectie } from "./vakken/histologie/paginas/Lezen";
-import HistoOefenen from "./vakken/histologie/paginas/Oefenen";
-import HistoExamen from "./vakken/histologie/paginas/Examen";
-import HistoRapport from "./vakken/histologie/paginas/Rapport";
-import { AtlasOverzicht, AtlasWeefsel } from "./vakken/histologie/paginas/Atlas";
-import { WerkzittingOverzicht, WerkzittingPreparaat } from "./vakken/histologie/paginas/Werkzitting";
-import Kijkwijzer from "./vakken/histologie/paginas/Kijkwijzer";
-import HistoEditor from "./vakken/histologie/paginas/Editor";
+const BioStart = lazy(() => import("./vakken/biochemie/paginas/Start"));
+const BioSessie = lazy(() => import("./vakken/biochemie/paginas/Sessie"));
+const GroteLijn = lazy(() => import("./vakken/biochemie/paginas/Lezen").then((m) => ({ default: m.GroteLijn })));
+const Inhoudstafel = lazy(() => import("./vakken/biochemie/paginas/Lezen").then((m) => ({ default: m.Inhoudstafel })));
+const LeesSectie = lazy(() => import("./vakken/biochemie/paginas/Lezen").then((m) => ({ default: m.LeesSectie })));
+const BioOefenen = lazy(() => import("./vakken/biochemie/paginas/Oefenen"));
+const BioExamen = lazy(() => import("./vakken/biochemie/paginas/Examen"));
+const BioRapport = lazy(() => import("./vakken/biochemie/paginas/Rapport"));
+const RekenTrainer = lazy(() => import("./vakken/biochemie/paginas/Reken"));
+const Padkaarten = lazy(() => import("./vakken/biochemie/paginas/Paden"));
+const PsyStart = lazy(() => import("./vakken/psychologie/paginas/Start"));
+const PsySessie = lazy(() => import("./vakken/psychologie/paginas/Sessie"));
+const PsyGroteLijn = lazy(() => import("./vakken/psychologie/paginas/Lezen").then((m) => ({ default: m.GroteLijn })));
+const PsyInhoud = lazy(() => import("./vakken/psychologie/paginas/Lezen").then((m) => ({ default: m.Inhoudstafel })));
+const PsyLeesSectie = lazy(() => import("./vakken/psychologie/paginas/Lezen").then((m) => ({ default: m.LeesSectie })));
+const PsyOefenen = lazy(() => import("./vakken/psychologie/paginas/Oefenen"));
+const PsyExamen = lazy(() => import("./vakken/psychologie/paginas/Examen"));
+const PsyRapport = lazy(() => import("./vakken/psychologie/paginas/Rapport"));
+const BegrippenKaart = lazy(() => import("./vakken/psychologie/paginas/Begrippen").then((m) => ({ default: m.BegrippenKaart })));
+const BegrippenLijst = lazy(() => import("./vakken/psychologie/paginas/Begrippen").then((m) => ({ default: m.BegrippenLijst })));
+const CelStart = lazy(() => import("./vakken/celbiologie/paginas/Start"));
+const CelSessie = lazy(() => import("./vakken/celbiologie/paginas/Sessie"));
+const CelGroteLijn = lazy(() => import("./vakken/celbiologie/paginas/Lezen").then((m) => ({ default: m.GroteLijn })));
+const CelInhoud = lazy(() => import("./vakken/celbiologie/paginas/Lezen").then((m) => ({ default: m.Inhoudstafel })));
+const CelLeesSectie = lazy(() => import("./vakken/celbiologie/paginas/Lezen").then((m) => ({ default: m.LeesSectie })));
+const CelOefenen = lazy(() => import("./vakken/celbiologie/paginas/Oefenen"));
+const CelExamen = lazy(() => import("./vakken/celbiologie/paginas/Examen"));
+const CelRapport = lazy(() => import("./vakken/celbiologie/paginas/Rapport"));
+const CelTrainer = lazy(() => import("./vakken/celbiologie/paginas/Trainer").then((m) => ({ default: m.Trainer })));
+const TrainerKeuze = lazy(() => import("./vakken/celbiologie/paginas/Trainer").then((m) => ({ default: m.TrainerKeuze })));
+const FormulariumKnop = lazy(() => import("./vakken/celbiologie/ui/Formularium"));
+const CelCasussen = lazy(() => import("./vakken/celbiologie/paginas/Casussen"));
+const CelRekenaar = lazy(() => import("./vakken/celbiologie/paginas/Rekenaar"));
+const CelNetwerk = lazy(() => import("./vakken/celbiologie/paginas/Netwerk"));
+const CelTopologie = lazy(() => import("./vakken/celbiologie/paginas/Topologie"));
+const CelVergelijk = lazy(() => import("./vakken/celbiologie/paginas/Vergelijk"));
+const HistoStart = lazy(() => import("./vakken/histologie/paginas/Start"));
+const HistoSessie = lazy(() => import("./vakken/histologie/paginas/Sessie"));
+const HistoGroteLijn = lazy(() => import("./vakken/histologie/paginas/Lezen").then((m) => ({ default: m.GroteLijn })));
+const HistoInhoud = lazy(() => import("./vakken/histologie/paginas/Lezen").then((m) => ({ default: m.Inhoudstafel })));
+const HistoLeesSectie = lazy(() => import("./vakken/histologie/paginas/Lezen").then((m) => ({ default: m.LeesSectie })));
+const HistoOefenen = lazy(() => import("./vakken/histologie/paginas/Oefenen"));
+const HistoExamen = lazy(() => import("./vakken/histologie/paginas/Examen"));
+const HistoRapport = lazy(() => import("./vakken/histologie/paginas/Rapport"));
+const AtlasOverzicht = lazy(() => import("./vakken/histologie/paginas/Atlas").then((m) => ({ default: m.AtlasOverzicht })));
+const AtlasWeefsel = lazy(() => import("./vakken/histologie/paginas/Atlas").then((m) => ({ default: m.AtlasWeefsel })));
+const WerkzittingOverzicht = lazy(() => import("./vakken/histologie/paginas/Werkzitting").then((m) => ({ default: m.WerkzittingOverzicht })));
+const WerkzittingPreparaat = lazy(() => import("./vakken/histologie/paginas/Werkzitting").then((m) => ({ default: m.WerkzittingPreparaat })));
+const Kijkwijzer = lazy(() => import("./vakken/histologie/paginas/Kijkwijzer"));
+const HistoEditor = lazy(() => import("./vakken/histologie/paginas/Editor"));
 import type { Vak } from "./lib/vakken";
-import NefroStart from "./vakken/nefro/paginas/Start";
-import NefroSessie from "./vakken/nefro/paginas/Sessie";
-import { GroteLijn as NefroGroteLijn, Inhoudstafel as NefroInhoud, LeesSectie as NefroLeesSectie } from "./vakken/nefro/paginas/Lezen";
-import NefroOefenen from "./vakken/nefro/paginas/Oefenen";
-import NefroExamen from "./vakken/nefro/paginas/Examen";
-import NefroRapport from "./vakken/nefro/paginas/Rapport";
-import AdemStart from "./vakken/adem/paginas/Start";
-import AdemSessie from "./vakken/adem/paginas/Sessie";
-import { GroteLijn as AdemGroteLijn, Inhoudstafel as AdemInhoud, LeesSectie as AdemLeesSectie } from "./vakken/adem/paginas/Lezen";
-import AdemOefenen from "./vakken/adem/paginas/Oefenen";
-import AdemOud from "./vakken/adem/paginas/Oud";
-import AdemTekenen from "./vakken/adem/paginas/Tekenen";
-import AdemSchuiven from "./vakken/adem/paginas/Schuiven";
-import AdemExamen from "./vakken/adem/paginas/Examen";
-import AdemRapport from "./vakken/adem/paginas/Rapport";
-import OncoStart from "./vakken/oncologie/paginas/Start";
-import OncoSessie from "./vakken/oncologie/paginas/Sessie";
-import { GroteLijn as OncoGroteLijn, Inhoudstafel as OncoInhoud, LeesSectie as OncoLeesSectie } from "./vakken/oncologie/paginas/Lezen";
-import OncoLeerpad from "./vakken/oncologie/paginas/Leerpad";
-import OncoOefenen from "./vakken/oncologie/paginas/Oefenen";
-import OncoBegrippen from "./vakken/oncologie/paginas/Begrippen";
-import OncoMatrices from "./vakken/oncologie/paginas/Matrices";
-import OncoOpen from "./vakken/oncologie/paginas/Open";
-import OncoOud from "./vakken/oncologie/paginas/Oud";
-import OncoExamen from "./vakken/oncologie/paginas/Examen";
-import OncoRapport from "./vakken/oncologie/paginas/Rapport";
-import OncoPlanning from "./vakken/oncologie/paginas/Planning";
-import BiostatStart from "./vakken/biostatistiek/paginas/Start";
-import BiostatSessie from "./vakken/biostatistiek/paginas/Sessie";
-import { GroteLijn as BiostatGroteLijn, Inhoudstafel as BiostatInhoud, LeesSectie as BiostatLeesSectie } from "./vakken/biostatistiek/paginas/Lezen";
-import BiostatOefenen from "./vakken/biostatistiek/paginas/Oefenen";
-import BiostatExamen from "./vakken/biostatistiek/paginas/Examen";
-import BiostatKeuzeboom from "./vakken/biostatistiek/paginas/Keuzeboom";
-import BiostatGeneratoren from "./vakken/biostatistiek/paginas/Generatoren";
-import BiostatCasussen from "./vakken/biostatistiek/paginas/Casussen";
-import BiostatRapport from "./vakken/biostatistiek/paginas/Rapport";
-import BiostatIntuitie from "./vakken/biostatistiek/paginas/Intuitie";
-import BiostatInfo from "./vakken/biostatistiek/paginas/Info";
-import { GroteLijn as AnatGroteLijn, Inhoudstafel as AnatInhoud, LeesSectie as AnatLeesSectie } from "./vakken/anatomie/paginas/Lezen";
-import Flashcards from "./vakken/anatomie/paginas/Flashcards";
-import Home from "./pages/Home";
-import SessiePage from "./pages/SessiePage";
-import LerenPage from "./pages/LerenPage";
-import OefenenPage from "./pages/OefenenPage";
-import ExamenPage from "./pages/ExamenPage";
-import RapportPage from "./pages/RapportPage";
-import OverzichtPage, { StructuurPage } from "./pages/OverzichtPage";
-import EditorPage from "./pages/EditorPage";
-import InstellingenPage from "./pages/InstellingenPage";
-import ZoekPage from "./pages/ZoekPage";
-import VideosPage from "./pages/VideosPage";
+const NefroStart = lazy(() => import("./vakken/nefro/paginas/Start"));
+const NefroSessie = lazy(() => import("./vakken/nefro/paginas/Sessie"));
+const NefroGroteLijn = lazy(() => import("./vakken/nefro/paginas/Lezen").then((m) => ({ default: m.GroteLijn })));
+const NefroInhoud = lazy(() => import("./vakken/nefro/paginas/Lezen").then((m) => ({ default: m.Inhoudstafel })));
+const NefroLeesSectie = lazy(() => import("./vakken/nefro/paginas/Lezen").then((m) => ({ default: m.LeesSectie })));
+const NefroOefenen = lazy(() => import("./vakken/nefro/paginas/Oefenen"));
+const NefroExamen = lazy(() => import("./vakken/nefro/paginas/Examen"));
+const NefroRapport = lazy(() => import("./vakken/nefro/paginas/Rapport"));
+const AdemStart = lazy(() => import("./vakken/adem/paginas/Start"));
+const AdemSessie = lazy(() => import("./vakken/adem/paginas/Sessie"));
+const AdemGroteLijn = lazy(() => import("./vakken/adem/paginas/Lezen").then((m) => ({ default: m.GroteLijn })));
+const AdemInhoud = lazy(() => import("./vakken/adem/paginas/Lezen").then((m) => ({ default: m.Inhoudstafel })));
+const AdemLeesSectie = lazy(() => import("./vakken/adem/paginas/Lezen").then((m) => ({ default: m.LeesSectie })));
+const AdemOefenen = lazy(() => import("./vakken/adem/paginas/Oefenen"));
+const AdemOud = lazy(() => import("./vakken/adem/paginas/Oud"));
+const AdemTekenen = lazy(() => import("./vakken/adem/paginas/Tekenen"));
+const AdemSchuiven = lazy(() => import("./vakken/adem/paginas/Schuiven"));
+const AdemExamen = lazy(() => import("./vakken/adem/paginas/Examen"));
+const AdemRapport = lazy(() => import("./vakken/adem/paginas/Rapport"));
+const OncoStart = lazy(() => import("./vakken/oncologie/paginas/Start"));
+const OncoSessie = lazy(() => import("./vakken/oncologie/paginas/Sessie"));
+const OncoGroteLijn = lazy(() => import("./vakken/oncologie/paginas/Lezen").then((m) => ({ default: m.GroteLijn })));
+const OncoInhoud = lazy(() => import("./vakken/oncologie/paginas/Lezen").then((m) => ({ default: m.Inhoudstafel })));
+const OncoLeesSectie = lazy(() => import("./vakken/oncologie/paginas/Lezen").then((m) => ({ default: m.LeesSectie })));
+const OncoLeerpad = lazy(() => import("./vakken/oncologie/paginas/Leerpad"));
+const OncoOefenen = lazy(() => import("./vakken/oncologie/paginas/Oefenen"));
+const OncoBegrippen = lazy(() => import("./vakken/oncologie/paginas/Begrippen"));
+const OncoMatrices = lazy(() => import("./vakken/oncologie/paginas/Matrices"));
+const OncoOpen = lazy(() => import("./vakken/oncologie/paginas/Open"));
+const OncoOud = lazy(() => import("./vakken/oncologie/paginas/Oud"));
+const OncoExamen = lazy(() => import("./vakken/oncologie/paginas/Examen"));
+const OncoRapport = lazy(() => import("./vakken/oncologie/paginas/Rapport"));
+const OncoPlanning = lazy(() => import("./vakken/oncologie/paginas/Planning"));
+const BiostatStart = lazy(() => import("./vakken/biostatistiek/paginas/Start"));
+const BiostatSessie = lazy(() => import("./vakken/biostatistiek/paginas/Sessie"));
+const BiostatGroteLijn = lazy(() => import("./vakken/biostatistiek/paginas/Lezen").then((m) => ({ default: m.GroteLijn })));
+const BiostatInhoud = lazy(() => import("./vakken/biostatistiek/paginas/Lezen").then((m) => ({ default: m.Inhoudstafel })));
+const BiostatLeesSectie = lazy(() => import("./vakken/biostatistiek/paginas/Lezen").then((m) => ({ default: m.LeesSectie })));
+const BiostatOefenen = lazy(() => import("./vakken/biostatistiek/paginas/Oefenen"));
+const BiostatExamen = lazy(() => import("./vakken/biostatistiek/paginas/Examen"));
+const BiostatKeuzeboom = lazy(() => import("./vakken/biostatistiek/paginas/Keuzeboom"));
+const BiostatGeneratoren = lazy(() => import("./vakken/biostatistiek/paginas/Generatoren"));
+const BiostatCasussen = lazy(() => import("./vakken/biostatistiek/paginas/Casussen"));
+const BiostatRapport = lazy(() => import("./vakken/biostatistiek/paginas/Rapport"));
+const BiostatIntuitie = lazy(() => import("./vakken/biostatistiek/paginas/Intuitie"));
+const BiostatInfo = lazy(() => import("./vakken/biostatistiek/paginas/Info"));
+const AnatGroteLijn = lazy(() => import("./vakken/anatomie/paginas/Lezen").then((m) => ({ default: m.GroteLijn })));
+const AnatInhoud = lazy(() => import("./vakken/anatomie/paginas/Lezen").then((m) => ({ default: m.Inhoudstafel })));
+const AnatLeesSectie = lazy(() => import("./vakken/anatomie/paginas/Lezen").then((m) => ({ default: m.LeesSectie })));
+const Flashcards = lazy(() => import("./vakken/anatomie/paginas/Flashcards"));
+const Home = lazy(() => import("./pages/Home"));
+const SessiePage = lazy(() => import("./pages/SessiePage"));
+const LerenPage = lazy(() => import("./pages/LerenPage"));
+const OefenenPage = lazy(() => import("./pages/OefenenPage"));
+const ExamenPage = lazy(() => import("./pages/ExamenPage"));
+const RapportPage = lazy(() => import("./pages/RapportPage"));
+const OverzichtPage = lazy(() => import("./pages/OverzichtPage"));
+const StructuurPage = lazy(() => import("./pages/OverzichtPage").then((m) => ({ default: m.StructuurPage })));
+const EditorPage = lazy(() => import("./pages/EditorPage"));
+const InstellingenPage = lazy(() => import("./pages/InstellingenPage"));
+const ZoekPage = lazy(() => import("./pages/ZoekPage"));
+const VideosPage = lazy(() => import("./pages/VideosPage"));
 // Epidemiologie wordt pas geladen als je het vak opent (de vragenbank is groot)
 const EpiStart = lazy(() => import("./vakken/epidemiologie/paginas/Start"));
 const EpiSessie = lazy(() => import("./vakken/epidemiologie/paginas/Sessie"));
@@ -300,8 +323,8 @@ const BiofysIntuitie = lazy(() => import("./vakken/biofysica/paginas/Intuitie"))
 const BiofysFormularium = lazy(() => import("./vakken/biofysica/paginas/Formularium"));
 const BiofysProefexamen = lazy(() => import("./vakken/biofysica/paginas/Proefexamen"));
 const BiofysRapport = lazy(() => import("./vakken/biofysica/paginas/Rapport"));
-import OudExamenAnalysePage from "./pages/OudExamenAnalysePage";
-import LoginPage from "./pages/LoginPage";
+const OudExamenAnalysePage = lazy(() => import("./pages/OudExamenAnalysePage"));
+const LoginPage = lazy(() => import("./pages/LoginPage"));
 
 /** Het vak volgt uit de route; "Instellingen" is gedeeld en houdt het laatste vak. */
 function useVak(): Vak | null {
@@ -326,6 +349,7 @@ export default function App() {
       <div className="flex min-w-0 flex-1 flex-col">
       <Bovenbalk vak={vak} />
       <main className={`mx-auto w-full flex-1 p-4 pb-28 md:px-8 md:py-8 ${breedte}`}>
+        <Suspense fallback={<p className="text-slate-500">Laden…</p>}>
         <Routes>
           <Route path="/" element={<VakkenPage />} />
           <Route path="/anatomie" element={<Home />} />
@@ -657,9 +681,10 @@ export default function App() {
           <Route path="/bio/reken" element={<RekenTrainer />} />
           <Route path="/bio/paden" element={<Padkaarten />} />
         </Routes>
+        </Suspense>
       </main>
       </div>
-      {vak === "celbiologie" && <FormulariumKnop />}
+      {vak === "celbiologie" && <Suspense fallback={null}><FormulariumKnop /></Suspense>}
     </div>
   );
 }

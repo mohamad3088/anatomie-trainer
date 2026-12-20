@@ -4,7 +4,7 @@ import { useEffect, useMemo, useState } from "react";
 import { Link } from "react-router-dom";
 import Icoon from "../components/Icoon";
 import { embedUrl, tijd, youtubeUrl, type VideoVerwijzing } from "../components/VideoUitleg";
-import { BRONNEN } from "../lib/zoek";
+import { BRONNEN, laadSamenvatting, type Ruw } from "../lib/zoek";
 import { videosVoorSectie } from "../vakken/videos";
 
 /** Eén fragment van een video: het stuk dat bij een sectie hoort. */
@@ -32,9 +32,10 @@ function useBekeken(): [Set<string>, (sleutel: string, aan: boolean) => void] {
 }
 
 export default function VideosPage({ vak }: { vak: string }) {
-  const bron = BRONNEN.find((b) => b.vak === vak);
+  const [bron, setBron] = useState<{ vak: string; basis: string; data: Ruw | null } | null>(null);
+  useEffect(() => { let weg = false; void laadSamenvatting(vak).then((data) => { if (!weg) setBron({ vak, basis: BRONNEN.find((b) => b.vak === vak)?.basis ?? "", data }); }); return () => { weg = true; }; }, [vak]);
   const hoofdstukken = useMemo(() => {
-    if (!bron) return [];
+    if (!bron?.data || bron.vak !== vak) return [];
     return bron.data.hoofdstukken
       .map((h) => {
         // dezelfde video komt vaak bij meerdere secties terug: in de lijst één keer per hoofdstuk,
@@ -52,7 +53,7 @@ export default function VideosPage({ vak }: { vak: string }) {
         return { id: h.id, titel: h.titel, items };
       })
       .filter((h) => h.items.length > 0);
-  }, [bron]);
+  }, [bron, vak]);
   const [tab, setTab] = useState<string | null>(null);
   const [q, setQ] = useState("");
   const [huidig, setHuidig] = useState<string | null>(null);
@@ -62,7 +63,8 @@ export default function VideosPage({ vak }: { vak: string }) {
   const [bekeken, zetBekeken] = useBekeken();
   useEffect(() => { setTab(null); setHuidig(null); setSpeelt(false); setQ(""); setOpen(new Set()); }, [vak]);
 
-  if (!bron) return null;
+  if (!bron || bron.vak !== vak) return <p className="text-slate-500">Laden…</p>;
+  if (!bron.data) return null;
   const alle = hoofdstukken.flatMap((h) => h.items);
   const actief = hoofdstukken.find((h) => h.id === tab) ?? hoofdstukken[0];
   const zoek = q.trim().toLowerCase();

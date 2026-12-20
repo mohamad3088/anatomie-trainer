@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { db, type KaartRec } from "./db";
-import { vakVan, type Vak } from "./vakken";
+import { vakVan, type Vak } from "./vakId";
 
 /** Kaarten van één vak (standaard anatomie, zodat die pagina's niets van andere vakken zien). */
 export function useKaarten(refresh = 0, vak: Vak | "alles" = "anatomie"): { kaarten: KaartRec[]; map: Map<string, KaartRec>; klaar: boolean } {

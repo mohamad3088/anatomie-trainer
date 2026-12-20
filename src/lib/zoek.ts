@@ -1,54 +1,35 @@
 // Zoeken over de samenvattingen van alle vakken.
-import anatomie from "../vakken/anatomie/inhoud/samenvatting.json";
-import biochemie from "../vakken/biochemie/inhoud/samenvatting.json";
-import celbiologie from "../vakken/celbiologie/inhoud/samenvatting.json";
-import histologie from "../vakken/histologie/inhoud/samenvatting.json";
-import psychologie from "../vakken/psychologie/inhoud/samenvatting.json";
-import nefro from "../vakken/nefro/inhoud/samenvatting.json";
-import adem from "../vakken/adem/inhoud/samenvatting.json";
-import oncologie from "../vakken/oncologie/inhoud/samenvatting.json";
-import biostat from "../vakken/biostatistiek/inhoud/samenvatting.json";
-import epidemiologie from "../vakken/epidemiologie/inhoud/samenvatting.json";
-import zorgtraject from "../vakken/zorgtraject/inhoud/samenvatting.json";
-import spijs from "../vakken/spijs/inhoud/samenvatting.json";
-import thkBiostat from "../vakken/thk-biostatistiek/inhoud/samenvatting.json";
-import thk from "../vakken/ontleedkunde-thk/inhoud/samenvatting.json";
-import chemie from "../vakken/chemie/inhoud/samenvatting.json";
-import biologieThk from "../vakken/biologie-thk/inhoud/samenvatting.json";
-import morfologie from "../vakken/morfologie/inhoud/samenvatting.json";
-import mondzorg from "../vakken/mondzorg/inhoud/samenvatting.json";
-import mpv from "../vakken/mpv/inhoud/samenvatting.json";
-import bloedsomloop from "../vakken/bloedsomloop/inhoud/samenvatting.json";
-import biofysica from "../vakken/biofysica/inhoud/samenvatting.json";
-import filosofie from "../vakken/filosofie/inhoud/samenvatting.json";
+// De samenvattingen zijn groot: ze worden pas gedownload als iemand zoekt (laadBronnen), en alleen voor de
+// vakken die daarvoor nodig zijn (op de zoekpagina: de vakken die je volgt).
 
 type Blok = { t: string; tekst?: string; items?: string[]; rijen?: string[][]; bijschrift?: string };
-type Ruw = { hoofdstukken: { id: string; titel: string; secties: { id: string; titel: string; blokken: Blok[] }[] }[] };
+export type Ruw = { hoofdstukken: { id: string; titel: string; secties: { id: string; titel: string; blokken: Blok[] }[] }[] };
 
-export const BRONNEN: { vak: string; naam: string; basis: string; data: Ruw }[] = [
-  { vak: "anatomie", naam: "Anatomie", basis: "/anatomie", data: anatomie as unknown as Ruw },
-  { vak: "histologie", naam: "Histologie", basis: "/histo", data: histologie as unknown as Ruw },
-  { vak: "biochemie", naam: "Biochemie", basis: "/bio", data: biochemie as unknown as Ruw },
-  { vak: "celbiologie", naam: "Celbiologie", basis: "/cel", data: celbiologie as unknown as Ruw },
-  { vak: "psychologie", naam: "Psychologie", basis: "/psy", data: psychologie as unknown as Ruw },
-  { vak: "nefro", naam: "Nier en urinewegen", basis: "/nefro", data: nefro as unknown as Ruw },
-  { vak: "adem", naam: "Ademhalingsstelsel", basis: "/adem", data: adem as unknown as Ruw },
-  { vak: "oncologie", naam: "Oncologie", basis: "/onco", data: oncologie as unknown as Ruw },
-  { vak: "biostatistiek", naam: "Biostatistiek", basis: "/biostat", data: biostat as unknown as Ruw },
-  { vak: "epidemiologie", naam: "Epidemiologie", basis: "/epi", data: epidemiologie as unknown as Ruw },
-  { vak: "zorgtraject", naam: "Heelkundig zorgtraject", basis: "/zorg", data: zorgtraject as unknown as Ruw },
-  { vak: "spijs", naam: "ZL spijsvertering", basis: "/spijs", data: spijs as unknown as Ruw },
-  { vak: "mpv", naam: "Medische praktijkvoering", basis: "/mpv", data: mpv as unknown as Ruw },
-  { vak: "bloedsomloop", naam: "MFP bloedsomloop", basis: "/bloed", data: bloedsomloop as unknown as Ruw },
+export type Bron = { vak: string; naam: string; basis: string; laad: () => Promise<{ default: unknown }> };
+export const BRONNEN: Bron[] = [
+  { vak: "anatomie", naam: "Anatomie", basis: "/anatomie", laad: () => import("../vakken/anatomie/inhoud/samenvatting.json") },
+  { vak: "histologie", naam: "Histologie", basis: "/histo", laad: () => import("../vakken/histologie/inhoud/samenvatting.json") },
+  { vak: "biochemie", naam: "Biochemie", basis: "/bio", laad: () => import("../vakken/biochemie/inhoud/samenvatting.json") },
+  { vak: "celbiologie", naam: "Celbiologie", basis: "/cel", laad: () => import("../vakken/celbiologie/inhoud/samenvatting.json") },
+  { vak: "psychologie", naam: "Psychologie", basis: "/psy", laad: () => import("../vakken/psychologie/inhoud/samenvatting.json") },
+  { vak: "nefro", naam: "Nier en urinewegen", basis: "/nefro", laad: () => import("../vakken/nefro/inhoud/samenvatting.json") },
+  { vak: "adem", naam: "Ademhalingsstelsel", basis: "/adem", laad: () => import("../vakken/adem/inhoud/samenvatting.json") },
+  { vak: "oncologie", naam: "Oncologie", basis: "/onco", laad: () => import("../vakken/oncologie/inhoud/samenvatting.json") },
+  { vak: "biostatistiek", naam: "Biostatistiek", basis: "/biostat", laad: () => import("../vakken/biostatistiek/inhoud/samenvatting.json") },
+  { vak: "epidemiologie", naam: "Epidemiologie", basis: "/epi", laad: () => import("../vakken/epidemiologie/inhoud/samenvatting.json") },
+  { vak: "zorgtraject", naam: "Heelkundig zorgtraject", basis: "/zorg", laad: () => import("../vakken/zorgtraject/inhoud/samenvatting.json") },
+  { vak: "spijs", naam: "ZL spijsvertering", basis: "/spijs", laad: () => import("../vakken/spijs/inhoud/samenvatting.json") },
+  { vak: "mpv", naam: "Medische praktijkvoering", basis: "/mpv", laad: () => import("../vakken/mpv/inhoud/samenvatting.json") },
+  { vak: "bloedsomloop", naam: "MFP bloedsomloop", basis: "/bloed", laad: () => import("../vakken/bloedsomloop/inhoud/samenvatting.json") },
   // tandheelkunde
-  { vak: "thk-biostatistiek", naam: "Biostatistiek (tandheelkunde)", basis: "/thk/biostat", data: thkBiostat as unknown as Ruw },
-  { vak: "ontleedkunde-thk", naam: "Ontleedkunde (THK)", basis: "/thk-ontleed", data: thk as unknown as Ruw },
-  { vak: "chemie", naam: "Chemie (tandheelkunde)", basis: "/chem", data: chemie as unknown as Ruw },
-  { vak: "biologie-thk", naam: "Biologie (THK)", basis: "/thk-bio", data: biologieThk as unknown as Ruw },
-  { vak: "morfologie", naam: "Morfologie der tanden", basis: "/morf", data: morfologie as unknown as Ruw },
-  { vak: "mondzorg", naam: "Preventieve mondzorg", basis: "/pmz", data: mondzorg as unknown as Ruw },
-  { vak: "biofysica", naam: "Biofysica", basis: "/biofys", data: biofysica as unknown as Ruw },
-  { vak: "filosofie", naam: "Filosofie", basis: "/filo", data: filosofie as unknown as Ruw },
+  { vak: "thk-biostatistiek", naam: "Biostatistiek (tandheelkunde)", basis: "/thk/biostat", laad: () => import("../vakken/thk-biostatistiek/inhoud/samenvatting.json") },
+  { vak: "ontleedkunde-thk", naam: "Ontleedkunde (THK)", basis: "/thk-ontleed", laad: () => import("../vakken/ontleedkunde-thk/inhoud/samenvatting.json") },
+  { vak: "chemie", naam: "Chemie (tandheelkunde)", basis: "/chem", laad: () => import("../vakken/chemie/inhoud/samenvatting.json") },
+  { vak: "biologie-thk", naam: "Biologie (THK)", basis: "/thk-bio", laad: () => import("../vakken/biologie-thk/inhoud/samenvatting.json") },
+  { vak: "morfologie", naam: "Morfologie der tanden", basis: "/morf", laad: () => import("../vakken/morfologie/inhoud/samenvatting.json") },
+  { vak: "mondzorg", naam: "Preventieve mondzorg", basis: "/pmz", laad: () => import("../vakken/mondzorg/inhoud/samenvatting.json") },
+  { vak: "biofysica", naam: "Biofysica", basis: "/biofys", laad: () => import("../vakken/biofysica/inhoud/samenvatting.json") },
+  { vak: "filosofie", naam: "Filosofie", basis: "/filo", laad: () => import("../vakken/filosofie/inhoud/samenvatting.json") },
 ];
 
 export type ZoekItem = { vak: string; naam: string; basis: string; hoofdstuk: string; sectie: string; titel: string; tekst: string; norm: string; normTitel: string };
@@ -59,18 +40,36 @@ export const normaliseer = (s: string) => s.normalize("NFD").replace(/[\u0300-\u
 
 const blokTekst = (b: Blok): string => b.tekst ?? (b.items ? b.items.join(" ") : b.rijen ? b.rijen.map((r) => r.join(" ")).join(" ") : b.bijschrift ?? "");
 
-let index: ZoekItem[] | null = null;
-export function zoekIndex(): ZoekItem[] {
-  if (index) return index;
-  index = BRONNEN.flatMap((br) =>
-    br.data.hoofdstukken.flatMap((h) =>
+const geladen = new Map<string, Ruw>();
+const items = new Map<string, ZoekItem[]>();
+
+/** De samenvatting van één vak (gedownload bij de eerste vraag, daarna onthouden). */
+export async function laadSamenvatting(vak: string): Promise<Ruw | null> {
+  const br = BRONNEN.find((b) => b.vak === vak);
+  if (!br) return null;
+  if (!geladen.has(vak)) geladen.set(vak, (await br.laad()).default as Ruw);
+  return geladen.get(vak)!;
+}
+
+/** Laadt de samenvattingen van deze vakken (die er nog niet zijn) in de zoekindex. */
+export async function laadBronnen(vakken: string[]): Promise<void> {
+  await Promise.all(vakken.map(async (vak) => {
+    if (items.has(vak)) return;
+    const data = await laadSamenvatting(vak);
+    const br = BRONNEN.find((b) => b.vak === vak);
+    if (!data || !br) return;
+    items.set(vak, data.hoofdstukken.flatMap((h) =>
       h.secties.map((s) => {
         const tekst = s.blokken.map(blokTekst).join(" ").replace(/\*\*/g, "").replace(/\s+/g, " ");
         return { vak: br.vak, naam: br.naam, basis: br.basis, hoofdstuk: h.titel, sectie: s.id, titel: s.titel, tekst, norm: normaliseer(tekst), normTitel: normaliseer(s.titel) };
       }),
-    ),
-  );
-  return index;
+    ));
+  }));
+}
+
+/** De geladen zoekindex (alleen de vakken die al met laadBronnen geladen zijn). */
+export function zoekIndex(): ZoekItem[] {
+  return BRONNEN.flatMap((b) => items.get(b.vak) ?? []);
 }
 
 /** Alle woorden moeten voorkomen; titeltreffers wegen zwaarder. Sorteert op score. */
