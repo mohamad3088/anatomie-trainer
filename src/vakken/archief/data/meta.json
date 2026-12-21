@@ -1,0 +1,268 @@
+{
+ "anatomie": {
+  "vragen": 58,
+  "versies": 65,
+  "klassiekers": 6,
+  "naam": "Anatomie I",
+  "bron": "studentenreconstructies van de examens, nieuw curriculum"
+ },
+ "histologie": {
+  "vragen": 62,
+  "versies": 63,
+  "klassiekers": 1,
+  "naam": "Histologie",
+  "bron": "studentenreconstructies van de examens, nieuw curriculum"
+ },
+ "biochemie": {
+  "vragen": 702,
+  "versies": 795,
+  "klassiekers": 75,
+  "naam": "Biochemie en moleculaire biologie",
+  "bron": "studentenreconstructies van de examens, nieuw curriculum"
+ },
+ "celbiologie": {
+  "vragen": 155,
+  "versies": 169,
+  "klassiekers": 10,
+  "naam": "Celbiologie",
+  "bron": "studentenreconstructies van de examens, nieuw curriculum"
+ },
+ "psychologie": {
+  "vragen": 315,
+  "versies": 417,
+  "klassiekers": 56,
+  "naam": "Psychologie voor artsen",
+  "bron": "studentenreconstructies van de examens, nieuw curriculum"
+ },
+ "biostatistiek": {
+  "vragen": 200,
+  "versies": 225,
+  "klassiekers": 22,
+  "naam": "Biostatistiek",
+  "bron": "studentenreconstructies van de examens, nieuw curriculum"
+ },
+ "nefro": {
+  "vragen": 165,
+  "versies": 167,
+  "klassiekers": 2,
+  "naam": "MFP nier en urinewegen",
+  "bron": "studentenreconstructies van de examens, nieuw curriculum"
+ },
+ "zorgtraject": {
+  "vragen": 438,
+  "versies": 544,
+  "klassiekers": 69,
+  "naam": "Inleiding anesthesiologie, heelkunde en intensieve zorg",
+  "bron": "studentenreconstructies van de examens, nieuw curriculum"
+ },
+ "zlhart": {
+  "vragen": 40,
+  "versies": 40,
+  "klassiekers": 0,
+  "naam": "Ziekteleer bloedvaten en hart",
+  "bron": "studentenreconstructies van de examens, nieuw curriculum"
+ },
+ "morfologie": {
+  "vragen": 53,
+  "versies": 72,
+  "klassiekers": 13,
+  "naam": "Morfologie der tanden",
+  "bron": "studentenreconstructies van Apollonia Leuven, 2020-2021 tot 2025-2026"
+ },
+ "chemie": {
+  "vragen": 22,
+  "versies": 22,
+  "klassiekers": 0,
+  "naam": "Chemie",
+  "bron": "studentenreconstructies van Apollonia Leuven, 2020-2021 tot 2025-2026"
+ },
+ "biofysica": {
+  "vragen": 23,
+  "versies": 23,
+  "klassiekers": 0,
+  "naam": "Biofysica",
+  "bron": "studentenreconstructies van Apollonia Leuven, 2020-2021 tot 2025-2026"
+ },
+ "thk-weefsel": {
+  "vragen": 35,
+  "versies": 43,
+  "klassiekers": 6,
+  "naam": "thk-weefsel",
+  "bron": "studentenreconstructies van Apollonia Leuven, 2020-2021 tot 2025-2026"
+ },
+ "thk-biochem": {
+  "vragen": 114,
+  "versies": 131,
+  "klassiekers": 14,
+  "naam": "thk-biochem",
+  "bron": "studentenreconstructies van Apollonia Leuven, 2020-2021 tot 2025-2026"
+ },
+ "thk-cario": {
+  "vragen": 58,
+  "versies": 76,
+  "klassiekers": 16,
+  "naam": "thk-cario",
+  "bron": "studentenreconstructies van Apollonia Leuven, 2020-2021 tot 2025-2026"
+ },
+ "thk-embryo": {
+  "vragen": 204,
+  "versies": 283,
+  "klassiekers": 43,
+  "naam": "thk-embryo",
+  "bron": "studentenreconstructies van Apollonia Leuven, 2020-2021 tot 2025-2026"
+ },
+ "thk-topo": {
+  "vragen": 165,
+  "versies": 170,
+  "klassiekers": 4,
+  "naam": "thk-topo",
+  "bron": "studentenreconstructies van Apollonia Leuven, 2020-2021 tot 2025-2026"
+ },
+ "thk-micro": {
+  "vragen": 88,
+  "versies": 98,
+  "klassiekers": 8,
+  "naam": "thk-micro",
+  "bron": "studentenreconstructies van Apollonia Leuven, 2020-2021 tot 2025-2026"
+ },
+ "thk-celfys": {
+  "vragen": 88,
+  "versies": 92,
+  "klassiekers": 4,
+  "naam": "thk-celfys",
+  "bron": "studentenreconstructies van Apollonia Leuven, 2020-2021 tot 2025-2026"
+ },
+ "thk-drb": {
+  "vragen": 86,
+  "versies": 88,
+  "klassiekers": 2,
+  "naam": "thk-drb",
+  "bron": "studentenreconstructies van Apollonia Leuven, 2020-2021 tot 2025-2026"
+ },
+ "thk-kaak": {
+  "vragen": 36,
+  "versies": 47,
+  "klassiekers": 8,
+  "naam": "thk-kaak",
+  "bron": "studentenreconstructies van Apollonia Leuven, 2020-2021 tot 2025-2026"
+ },
+ "thk-fysio": {
+  "vragen": 81,
+  "versies": 86,
+  "klassiekers": 4,
+  "naam": "thk-fysio",
+  "bron": "studentenreconstructies van Apollonia Leuven, 2020-2021 tot 2025-2026"
+ },
+ "thk-heelk": {
+  "vragen": 38,
+  "versies": 40,
+  "klassiekers": 2,
+  "naam": "thk-heelk",
+  "bron": "studentenreconstructies van Apollonia Leuven, 2020-2021 tot 2025-2026"
+ },
+ "thk-immuno": {
+  "vragen": 118,
+  "versies": 173,
+  "klassiekers": 29,
+  "naam": "thk-immuno",
+  "bron": "studentenreconstructies van Apollonia Leuven, 2020-2021 tot 2025-2026"
+ },
+ "thk-metab": {
+  "vragen": 105,
+  "versies": 106,
+  "klassiekers": 1,
+  "naam": "thk-metab",
+  "bron": "studentenreconstructies van Apollonia Leuven, 2020-2021 tot 2025-2026"
+ },
+ "thk-neuro": {
+  "vragen": 103,
+  "versies": 199,
+  "klassiekers": 28,
+  "naam": "thk-neuro",
+  "bron": "studentenreconstructies van Apollonia Leuven, 2020-2021 tot 2025-2026"
+ },
+ "thk-weefselmond": {
+  "vragen": 23,
+  "versies": 25,
+  "klassiekers": 2,
+  "naam": "thk-weefselmond",
+  "bron": "studentenreconstructies van Apollonia Leuven, 2020-2021 tot 2025-2026"
+ },
+ "thk-radio": {
+  "vragen": 16,
+  "versies": 32,
+  "klassiekers": 8,
+  "naam": "thk-radio",
+  "bron": "studentenreconstructies van Apollonia Leuven, 2020-2021 tot 2025-2026"
+ },
+ "thk-endo": {
+  "vragen": 129,
+  "versies": 138,
+  "klassiekers": 9,
+  "naam": "thk-endo",
+  "bron": "studentenreconstructies van Apollonia Leuven, 2020-2021 tot 2025-2026"
+ },
+ "thk-farma": {
+  "vragen": 140,
+  "versies": 163,
+  "klassiekers": 19,
+  "naam": "thk-farma",
+  "bron": "studentenreconstructies van Apollonia Leuven, 2020-2021 tot 2025-2026"
+ },
+ "thk-irb": {
+  "vragen": 117,
+  "versies": 131,
+  "klassiekers": 14,
+  "naam": "thk-irb",
+  "bron": "studentenreconstructies van Apollonia Leuven, 2020-2021 tot 2025-2026"
+ },
+ "thk-izl": {
+  "vragen": 103,
+  "versies": 149,
+  "klassiekers": 30,
+  "naam": "thk-izl",
+  "bron": "studentenreconstructies van Apollonia Leuven, 2020-2021 tot 2025-2026"
+ },
+ "thk-mondz": {
+  "vragen": 45,
+  "versies": 45,
+  "klassiekers": 0,
+  "naam": "thk-mondz",
+  "bron": "studentenreconstructies van Apollonia Leuven, 2020-2021 tot 2025-2026"
+ },
+ "thk-ortho": {
+  "vragen": 43,
+  "versies": 43,
+  "klassiekers": 0,
+  "naam": "thk-ortho",
+  "bron": "studentenreconstructies van Apollonia Leuven, 2020-2021 tot 2025-2026"
+ },
+ "thk-paro": {
+  "vragen": 78,
+  "versies": 129,
+  "klassiekers": 23,
+  "naam": "thk-paro",
+  "bron": "studentenreconstructies van Apollonia Leuven, 2020-2021 tot 2025-2026"
+ },
+ "thk-patfys": {
+  "vragen": 162,
+  "versies": 182,
+  "klassiekers": 16,
+  "naam": "thk-patfys",
+  "bron": "studentenreconstructies van Apollonia Leuven, 2020-2021 tot 2025-2026"
+ },
+ "thk-pato": {
+  "vragen": 43,
+  "versies": 51,
+  "klassiekers": 8,
+  "naam": "thk-pato",
+  "bron": "studentenreconstructies van Apollonia Leuven, 2020-2021 tot 2025-2026"
+ },
+ "thk-prothese": {
+  "vragen": 149,
+  "versies": 223,
+  "klassiekers": 42,
+  "naam": "thk-prothese",
+  "bron": "studentenreconstructies van Apollonia Leuven, 2020-2021 tot 2025-2026"
+ }
+}

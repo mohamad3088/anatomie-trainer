@@ -16,6 +16,7 @@ import { useThkInstellingen } from "../vakken/ontleedkunde-thk/opslag";
 import { useThkBioInstellingen } from "../vakken/biologie-thk/opslag";
 
 import { stand, type Stand } from "./stand/basis";
+import { ARCHIEF_STAND } from "../vakken/archief/stand";
 
 function useAnatomie(): Stand {
   const { specs, inst, klaar: instKlaar } = useApp();
@@ -236,7 +237,7 @@ function useBloed(): Stand {
 
 /** De stand van elk vak: hier direct (licht), of in LUI (pages/stand/<vak>.ts): die laden de vragen van het vak en
  * worden pas gedownload als het vak op het beginscherm staat. Een nieuw vak moet in een van beide; TypeScript dwingt dat af. */
-const STAND_DIRECT = { anatomie: useAnatomie, anatomie2: useAnatomie2, epidemiologie: useEpi, zorgtraject: useZorg, spijs: useSpijs, "thk-biostatistiek": useThkBiostat, "ontleedkunde-thk": useThk, "biologie-thk": useThkBio, morfologie: useMorf, mondzorg: useMondzorg, chemie: useChem, biofysica: useBiofys, mpv: useMpv, filosofie: useFilo, bloedsomloop: useBloed };
+const STAND_DIRECT = { ...ARCHIEF_STAND, anatomie: useAnatomie, anatomie2: useAnatomie2, epidemiologie: useEpi, zorgtraject: useZorg, spijs: useSpijs, "thk-biostatistiek": useThkBiostat, "ontleedkunde-thk": useThk, "biologie-thk": useThkBio, morfologie: useMorf, mondzorg: useMondzorg, chemie: useChem, biofysica: useBiofys, mpv: useMpv, filosofie: useFilo, bloedsomloop: useBloed };
 const STAND: Partial<Record<Vak, () => Stand>> = STAND_DIRECT;
 const LUI_VAKKEN = {
   biochemie: () => import("./stand/biochemie"), celbiologie: () => import("./stand/celbiologie"), histologie: () => import("./stand/histologie"),

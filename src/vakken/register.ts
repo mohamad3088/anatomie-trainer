@@ -6,6 +6,7 @@
 // Zet een nieuwe pagina dus in de juiste groep, achter de vaste pagina's van die groep.
 import type { Vak } from "../lib/vakken";
 import type { IcoonNaam } from "../components/Icoon";
+import { ARCHIEF_BIJ, ARCHIEF_VAKKEN, archiefBasis } from "./archief/lijst";
 
 /** Geneeskunde en tandheelkunde staan volledig los van elkaar: elk hun eigen vakken. */
 export type Opleiding = "geneeskunde" | "tandheelkunde";
@@ -57,7 +58,7 @@ const oefenen = (to: string): Pagina => ({ to, label: "Oefenen", icon: "Target",
 const examen = (to: string): Pagina => ({ to, label: "Proefexamen", icon: "ClipboardCheck", groep: "examen" });
 const rapport = (to: string): Pagina => ({ to, label: "Rapport", icon: "ChartColumn", groep: "voortgang" });
 
-export const VAKKEN: VakInfo[] = [
+const EIGEN_VAKKEN: VakInfo[] = [
   {
     id: "anatomie", naam: "Anatomie I", kort: "Anatomie", icon: "Bone", basis: "/anatomie", sessie: "/sessie",
     uitleg: "Structuren, figuren en open vragen",
@@ -436,6 +437,31 @@ export const VAKKEN: VakInfo[] = [
       rapport("/biofys/rapport"),
     ],
   },
+];
+
+/** Het oude-vragenarchief: bij de bestaande vakken een pagina "Oude examens" in de groep Examen. */
+const oudeExamens = (to: string): Pagina => ({ to, label: "Oude examens", icon: "Archive", groep: "examen" });
+function metArchief(v: VakInfo): VakInfo {
+  const pad = ARCHIEF_BIJ[v.id];
+  if (!pad || v.paginas.some((p) => p.to === pad)) return v;
+  const na = v.paginas.map((p) => p.groep).lastIndexOf("examen");
+  const plaats = na >= 0 ? na + 1 : v.paginas.findIndex((p) => p.groep === "voortgang");
+  const paginas = [...v.paginas];
+  paginas.splice(plaats >= 0 ? plaats : paginas.length, 0, oudeExamens(pad));
+  return { ...v, paginas };
+}
+
+export const VAKKEN: VakInfo[] = [
+  ...EIGEN_VAKKEN.map(metArchief),
+  // vakken die voorlopig alleen het archief hebben; de samenvatting en oefeningen komen later
+  ...ARCHIEF_VAKKEN.map((a): VakInfo => {
+    const b = archiefBasis(a.id);
+    return {
+      id: a.id, naam: a.naam, kort: a.kort, icon: a.icon, basis: b, sessie: `${b}/oud`, opleiding: a.opleiding, jaar: a.jaar,
+      uitleg: "Oude examenvragen: klassiekers, antwoorden en uitleg",
+      paginas: [start(b), oudeExamens(`${b}/oud`)],
+    };
+  }),
 ];
 
 export const JAREN = ["1e bachelor", "2e bachelor", "3e bachelor"];

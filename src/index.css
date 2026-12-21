@@ -142,6 +142,34 @@ main > * { animation: opkomen .32s cubic-bezier(.2, .7, .2, 1) both; }
 [data-vak="morfologie"] { --vak: #2f6f8f; --vak-licht: #7fb8d6; }
 [data-vak="mondzorg"] { --vak: #0ca678; --vak-licht: #63e6be; }
 [data-vak="filosofie"] { --vak: #ca8a04; --vak-licht: #facc15; }
+/* vakken met voorlopig alleen een oude-vragenarchief (src/vakken/archief/lijst.ts) */
+[data-vak="zlhart"] { --vak: #be123c; --vak-licht: #fb7185; }
+[data-vak="thk-weefsel"] { --vak: #7c3aed; --vak-licht: #c4b5fd; }
+[data-vak="thk-biochem"] { --vak: #059669; --vak-licht: #6ee7b7; }
+[data-vak="thk-cario"] { --vak: #d97706; --vak-licht: #fcd34d; }
+[data-vak="thk-embryo"] { --vak: #db2777; --vak-licht: #f9a8d4; }
+[data-vak="thk-topo"] { --vak: #57534e; --vak-licht: #a8a29e; }
+[data-vak="thk-micro"] { --vak: #65a30d; --vak-licht: #bef264; }
+[data-vak="thk-celfys"] { --vak: #0891b2; --vak-licht: #67e8f9; }
+[data-vak="thk-drb"] { --vak: #2563eb; --vak-licht: #93c5fd; }
+[data-vak="thk-kaak"] { --vak: #c2410c; --vak-licht: #fdba74; }
+[data-vak="thk-fysio"] { --vak: #dc2626; --vak-licht: #fca5a5; }
+[data-vak="thk-heelk"] { --vak: #4d7c0f; --vak-licht: #a3e635; }
+[data-vak="thk-immuno"] { --vak: #9333ea; --vak-licht: #d8b4fe; }
+[data-vak="thk-metab"] { --vak: #0d9488; --vak-licht: #5eead4; }
+[data-vak="thk-neuro"] { --vak: #4f46e5; --vak-licht: #a5b4fc; }
+[data-vak="thk-weefselmond"] { --vak: #a21caf; --vak-licht: #f0abfc; }
+[data-vak="thk-radio"] { --vak: #475569; --vak-licht: #94a3b8; }
+[data-vak="thk-endo"] { --vak: #b91c1c; --vak-licht: #f87171; }
+[data-vak="thk-farma"] { --vak: #0284c7; --vak-licht: #7dd3fc; }
+[data-vak="thk-irb"] { --vak: #1d4ed8; --vak-licht: #93c5fd; }
+[data-vak="thk-izl"] { --vak: #0f766e; --vak-licht: #5eead4; }
+[data-vak="thk-mondz"] { --vak: #be185d; --vak-licht: #f9a8d4; }
+[data-vak="thk-ortho"] { --vak: #ca8a04; --vak-licht: #fde047; }
+[data-vak="thk-paro"] { --vak: #e11d48; --vak-licht: #fda4af; }
+[data-vak="thk-patfys"] { --vak: #ea580c; --vak-licht: #fdba74; }
+[data-vak="thk-pato"] { --vak: #7e22ce; --vak-licht: #d8b4fe; }
+[data-vak="thk-prothese"] { --vak: #0369a1; --vak-licht: #7dd3fc; }
 [data-vak="biofysica"] { --vak: #7c3aed; --vak-licht: #c4b5fd; }
 
 /* ---------- Blikvanger (dagelijkse sessie): lichtblauw in de lichte modus, zwart met blauwe gloed in de donkere ---------- */

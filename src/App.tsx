@@ -54,6 +54,11 @@ const WerkzittingPreparaat = lazy(() => import("./vakken/histologie/paginas/Werk
 const Kijkwijzer = lazy(() => import("./vakken/histologie/paginas/Kijkwijzer"));
 const HistoEditor = lazy(() => import("./vakken/histologie/paginas/Editor"));
 import type { Vak } from "./lib/vakken";
+import { ARCHIEF_ROUTES, ARCHIEF_VAKKEN, archiefBasis } from "./vakken/archief/lijst";
+// Oude-vragenarchief (alle vakken) en de startpagina van vakken die voorlopig alleen een archief hebben: lui geladen
+const ArchiefPagina = lazy(() => import("./vakken/archief/Archief"));
+const ArchiefStart = lazy(() => import("./vakken/archief/Start"));
+const lezenVan = (vak: string) => VAKKEN.find((v) => v.id === vak)?.paginas.find((p) => p.label === "Lezen")?.to;
 const NefroStart = lazy(() => import("./vakken/nefro/paginas/Start"));
 const NefroSessie = lazy(() => import("./vakken/nefro/paginas/Sessie"));
 const NefroGroteLijn = lazy(() => import("./vakken/nefro/paginas/Lezen").then((m) => ({ default: m.GroteLijn })));
@@ -680,6 +685,8 @@ export default function App() {
           <Route path="/bio/rapport" element={<BioRapport />} />
           <Route path="/bio/reken" element={<RekenTrainer />} />
           <Route path="/bio/paden" element={<Padkaarten />} />
+          {ARCHIEF_ROUTES.map((r) => <Route key={r.pad} path={r.pad} element={epi(<ArchiefPagina vak={r.vak} lezen={lezenVan(r.vak)} />)} />)}
+          {ARCHIEF_VAKKEN.map((a) => <Route key={a.id} path={archiefBasis(a.id)} element={epi(<ArchiefStart vak={a.id} />)} />)}
         </Routes>
         </Suspense>
       </main>

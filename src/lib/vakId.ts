@@ -1,6 +1,7 @@
 // Lichte helpers over vakken (id-voorvoegsels, vakVan, examens per vak) zonder vraaggeneratoren:
 // importeer deze in plaats van lib/vakken als je maakVraagVoor niet nodig hebt (de generatoren zijn groot).
-export type Vak = "anatomie" | "anatomie2" | "biochemie" | "celbiologie" | "histologie" | "psychologie" | "nefro" | "adem" | "biostatistiek" | "oncologie" | "epidemiologie" | "zorgtraject" | "spijs" | "thk-biostatistiek" | "ontleedkunde-thk" | "biologie-thk" | "morfologie" | "mondzorg" | "chemie" | "biofysica" | "mpv" | "filosofie" | "bloedsomloop";
+import type { ArchiefVakId } from "../vakken/archief/lijst";
+export type Vak = "anatomie" | "anatomie2" | "biochemie" | "celbiologie" | "histologie" | "psychologie" | "nefro" | "adem" | "biostatistiek" | "oncologie" | "epidemiologie" | "zorgtraject" | "spijs" | "thk-biostatistiek" | "ontleedkunde-thk" | "biologie-thk" | "morfologie" | "mondzorg" | "chemie" | "biofysica" | "mpv" | "filosofie" | "bloedsomloop" | ArchiefVakId;
 
 export const BIO_PREFIX = "bc:";
 export const isBioKaart = (id: string) => id.startsWith(BIO_PREFIX);
