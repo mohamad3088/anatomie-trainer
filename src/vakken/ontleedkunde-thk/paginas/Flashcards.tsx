@@ -1,4 +1,4 @@
-// Flashcards: osteologie (Visible Body-screenshots, "welke structuur is aangeduid?") en myologie deel 1–3 (vraag/antwoord
+// Flashcards: osteologie (Visible Body-screenshots, "welke structuur is aangeduid?") en myologie deel 1–12 (vraag/antwoord
 // met beelden). FSRS per kaart (ok:fc:*): eerst vervallen kaarten, dan nieuwe. Vervallen kaarten komen ook in de sessie.
 import { useEffect, useMemo, useState } from 'react'
 import { State } from 'ts-fsrs'
@@ -28,7 +28,7 @@ function Kaart({ f, onKlaar }: { f: Flashcard; onKlaar: (r: 1 | 2 | 3 | 4, ms: n
   }, [open, onKlaar, start])
   return (
     <div className="space-y-3">
-      <p className="text-xs uppercase tracking-wide text-slate-500">{DECK_LABEL[f.deck]} · {f.groep} · {f.onder}</p>
+      <p className="text-xs uppercase tracking-wide text-slate-500">{[...new Set([DECK_LABEL[f.deck], f.groep, f.onder])].join(' · ')}</p>
       <p className="text-lg font-semibold">{f.vraag}</p>
       {f.beeldVraag && <img src={URL(f.beeldVraag)} alt="" className="mx-auto max-h-[60vh] max-w-full rounded-lg bg-white" />}
       {!open ? (
@@ -38,7 +38,7 @@ function Kaart({ f, onKlaar }: { f: Flashcard; onKlaar: (r: 1 | 2 | 3 | 4, ms: n
           <div className="rounded-xl bg-emerald-50 p-3 dark:bg-emerald-900/20">
             <p className="whitespace-pre-line font-semibold">{f.antwoord}</p>
             {f.extra.map((x, i) => <p key={i} className="mt-1 whitespace-pre-line text-sm text-slate-600 dark:text-slate-400">{x}</p>)}
-            {!f.inCursus && <p className="mt-1 text-xs text-amber-700 dark:text-amber-300">Deze structuur staat niet in de cursus.</p>}
+            {!f.inCursus && <p className="mt-1 text-xs text-amber-700 dark:text-amber-300">{f.deck === 'osteologie' ? 'Deze structuur staat niet in de cursus.' : 'Niet uitgelegd in de les.'}</p>}
           </div>
           {f.beeldAntwoord.map((b) => <img key={b} src={URL(b)} alt="" loading="lazy" className="mx-auto max-h-[60vh] max-w-full rounded-lg bg-white" />)}
           <p className="text-xs text-slate-500">Bron: {f.bron}</p>
@@ -103,13 +103,13 @@ export default function ThkFlashcards() {
       <p className="text-sm text-slate-600 dark:text-slate-400">De osteologiekaarten tonen een Visible Body-beeld met een aangeduide structuur; de myologiekaarten vragen naar origo, insertie, functie, innervatie en herkenning. Beoordeel jezelf: de planning past zich aan (FSRS).</p>
       <StapKop nr={1} titel="Kies een reeks" />
       <div className="flex flex-wrap gap-2">
-        {DECKS.map((d) => <button key={d} className={`btn ${deck === d ? 'btn-primary' : ''}`} aria-pressed={deck === d} onClick={() => { setDeck(d); setGroep('') }}>{DECK_LABEL[d]} ({FLASHCARDS.filter((f) => f.deck === d).length})</button>)}
+        {DECKS.map((d) => <button key={d} className={`btn ${deck === d ? 'btn-primary' : ''}`} aria-pressed={deck === d} onClick={() => { setDeck(d); setGroep(''); setAlleenCursus(d === 'osteologie') }}>{DECK_LABEL[d]} ({FLASHCARDS.filter((f) => f.deck === d).length})</button>)}
       </div>
       <StapKop nr={2} titel="Verfijn" onder="mag je overslaan" />
       <div className="grid gap-3 sm:grid-cols-3">
         <label className="text-sm">{deck === 'osteologie' ? 'Regio' : 'Onderwerp'}<select className="input mt-1" value={groep} onChange={(e) => setGroep(e.target.value)}><option value="">Alle</option>{groepen.map((g) => <option key={g} value={g}>{g}</option>)}</select></label>
         <label className="text-sm">Nieuwe kaarten in deze reeks<input type="number" min={0} max={200} className="input mt-1" value={nieuw} onChange={(e) => setNieuw(Number(e.target.value) || 0)} /></label>
-        {deck === 'osteologie' && <label className="flex items-center gap-2 self-end text-sm"><input type="checkbox" checked={alleenCursus} onChange={(e) => setAlleenCursus(e.target.checked)} /> Alleen structuren uit de cursus</label>}
+        {FLASHCARDS.some((f) => f.deck === deck && !f.inCursus) && <label className="flex items-center gap-2 self-end text-sm"><input type="checkbox" checked={alleenCursus} onChange={(e) => setAlleenCursus(e.target.checked)} /> {deck === 'osteologie' ? 'Alleen structuren uit de cursus' : 'Alleen wat in de les uitgelegd is'}</label>}
       </div>
       <div className="card flex flex-wrap items-center justify-between gap-3">
         <p className="text-sm"><b>{vervallen.length}</b> te herhalen · <b>{nieuwe.length}</b> nieuw · {binnen.length} in totaal</p>

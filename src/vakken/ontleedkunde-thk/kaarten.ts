@@ -3,14 +3,15 @@
 //   ok:st:<id>                        strikvraag (stelling juist/fout, uit de Let op's, ezelsbruggetjes en cursusfouten)
 //   ok:bb:<beeld>:<nr>                benoem op beeld (genummerde dia van Jacobs, legende afgedekt)
 //   ok:route:<id>                     routepuzzel (stappen in volgorde)
-//   ok:fc:<id>                        flashcard (osteologie Visible Body, myologie deel 1–3): eigen pagina
+//   ok:fc:<id>                        flashcard (osteologie Visible Body, myologie deel 1–12): eigen pagina
 //   ok:ex:<id>                        oude examenvraag (Z2, antwoord achter een knop)
 import { shuffle, type KaartSpec, type Rng, type Soort, type Vraag } from '../../lib/questions'
 import { DB, isEntiteitId, namenVan, type Regio, type Stelling } from './databank'
 import { bouwRelatieKaarten, BASIS, maakRelatieVraag, vormenVoor, type RelKaart, type RelVorm } from './gen/relatie'
 import { sectieVanBron } from './inhoud'
 import beeldenJson from './inhoud/beelden.json'
-import flashJson from './inhoud/flashcards.json'
+// als tekst: anders leidt TypeScript het type van 2352 kaarten af (geheugen op bij tsc)
+import flashTekst from './inhoud/flashcards.json?raw'
 import oudJson from './inhoud/oud.json'
 import { maakIndex } from './waarheid'
 
@@ -31,8 +32,8 @@ export type Flashcard = {
   id: string; deck: string; hoofdstuk: string; regio: Regio; groep: string; onder: string; soort: string
   vraag: string; antwoord: string; extra: string[]; beeldVraag: string | null; beeldAntwoord: string[]; inCursus: boolean; bron: string
 }
-export const FLASHCARDS = (flashJson as { kaarten: Flashcard[] }).kaarten
-export const DECK_LABEL: Record<string, string> = { osteologie: 'Osteologie (Visible Body)', 'myologie-1': 'Kaakspieren', 'myologie-2': 'Aangezichtsspieren', 'myologie-3': 'Infrahyoïdale spieren' }
+export const FLASHCARDS = (JSON.parse(flashTekst) as { kaarten: Flashcard[] }).kaarten
+export const DECK_LABEL: Record<string, string> = { osteologie: 'Osteologie (Visible Body)', 'myologie-1': 'Kaakspieren', 'myologie-2': 'Aangezichtsspieren', 'myologie-3': 'Infrahyoïdale spieren', 'myologie-4': 'Halsspieren', 'myologie-5': 'Nekspieren', 'myologie-6': 'Spieren van de romp', 'myologie-7': 'Schoudergordel', 'myologie-8': 'Bovenarm', 'myologie-9': 'Voorarm', 'myologie-10': 'Heup', 'myologie-11': 'Dijspieren', 'myologie-12': 'Onderbeenspieren' }
 
 export type OudVraag = { id: string; nr: number; deel: string; jaar: string; echt: boolean; onderwerp: string; vraag: string; antwoord: string }
 export const OUD = (oudJson as { vragen: OudVraag[] }).vragen

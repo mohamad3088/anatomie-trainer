@@ -3,7 +3,7 @@
 Bronnen (alleen lezen), in ../tandheelkunde/Ontleedkunde/:
   - Flashcards osteologie/bron/cards.json + jpg/          → Visible Body-screenshots: "welke structuur is aangeduid?"
   - Flashcards myologie/Deel 1–3/bron/cards.json + bron/img/ → vraag/antwoord-kaarten met beelden (kaak-, aangezichts-,
-    infrahyoïdale spieren). Deel 4 heeft alleen losse Anki-beelden zonder kaarten: niet opgenomen.
+    infrahyoïdale spieren). Deel 4-12: import_myologie_html.py.
 De beelden mogen op de site (toestemming van de gebruiker): osteologie → public/figs-thk-vb/, myologie → public/figs-thk-fc/.
 Gebruik (vanuit anatomie-trainer/):  python -I -X utf8 scripts/thk/import_flashcards.py
 """
@@ -110,6 +110,11 @@ def main():
                 "inCursus": True,
                 "bron": f"Flashcards myologie {map_.split(' ', 2)[1]} ({c['b']})",
             })
+
+    # deel 4-12 komen uit import_myologie_html.py: behouden
+    eigen = {k["deck"] for k in kaarten}
+    if UIT.exists():
+        kaarten += [k for k in lees(UIT)["kaarten"] if k["deck"] not in eigen]
 
     ids = [k["id"] for k in kaarten]
     dubbel = {i for i in ids if ids.count(i) > 1}
