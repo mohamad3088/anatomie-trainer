@@ -12,7 +12,7 @@ import biologieThk from './biologie-thk/inhoud/samenvatting.json'
 import mpv from './mpv/inhoud/samenvatting.json'
 import biofysica from './biofysica/inhoud/samenvatting.json'
 import bloedsomloop from './bloedsomloop/inhoud/samenvatting.json'
-import { VIDEOS, videosVoorBegrip } from './videos'
+import { HOOFDSTUK_VIDEOS, VIDEOS, videosVoorBegrip } from './videos'
 
 type Inhoud = { hoofdstukken?: { secties?: { id: string }[] }[] } | { secties?: { id: string }[] }[]
 const ids = (d: Inhoud) => {
@@ -33,6 +33,22 @@ describe('video-koppelingen', () => {
         if (v.start !== undefined) expect(v.start, sectie).toBeGreaterThanOrEqual(0)
         if (v.einde !== undefined) expect(v.einde, sectie).toBeGreaterThan(v.start ?? 0)
       }
+  })
+  it('samenvattingen van een heel hoofdstuk: bestaand hoofdstuk, geldig id, lengte en elke video één keer', () => {
+    const vakken: Record<string, { hoofdstukken: { id: string }[] }> = { celbiologie }
+    const gezien = new Set<string>()
+    for (const [vak, perHoofdstuk] of Object.entries(HOOFDSTUK_VIDEOS)) {
+      expect(vakken[vak], `${vak} staat in deze test`).toBeTruthy()
+      for (const [hoofdstuk, lijst] of Object.entries(perHoofdstuk)) {
+        expect(vakken[vak].hoofdstukken.map((h) => h.id)).toContain(hoofdstuk)
+        for (const v of lijst) {
+          expect(v.id, hoofdstuk).toMatch(/^[A-Za-z0-9_-]{11}$/)
+          expect(v.duur, hoofdstuk).toBeGreaterThan(0)
+          expect(gezien.has(v.id), `${v.id} staat dubbel`).toBe(false)
+          gezien.add(v.id)
+        }
+      }
+    }
   })
   it('vindt video’s bij begrippen', () => {
     expect(videosVoorBegrip('glycolyse').length).toBeGreaterThan(0)

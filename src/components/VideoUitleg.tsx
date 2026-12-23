@@ -19,6 +19,8 @@ export interface VideoVerwijzing {
   mist?: string
   /** Stukje tekst uit de sectie: de video verschijnt bij dat onderdeel in plaats van onderaan (alleen biochemie). */
   bij?: string
+  /** Lengte van de hele video in seconden (getoond in de lijst als er geen start- en eindtijd is). */
+  duur?: number
 }
 
 export function tijd(sec: number): string {

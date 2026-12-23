@@ -5,15 +5,15 @@ import { Link } from "react-router-dom";
 import Icoon from "../components/Icoon";
 import { embedUrl, tijd, youtubeUrl, type VideoVerwijzing } from "../components/VideoUitleg";
 import { BRONNEN, laadSamenvatting, type Ruw } from "../lib/zoek";
-import { videosVoorSectie } from "../vakken/videos";
+import { videosVoorHoofdstuk, videosVoorSectie } from "../vakken/videos";
 
 /** Eén fragment van een video: het stuk dat bij een sectie hoort. */
 type Deel = { sleutel: string; video: VideoVerwijzing; sectie: { id: string; titel: string } };
 /** Eén video in de lijst van een hoofdstuk, met al zijn fragmenten (meestal één). */
-type Item = { sleutel: string; delen: Deel[]; hoofdstuk: string };
+type Item = { sleutel: string; delen: Deel[]; hoofdstuk: string; /** Eigen samenvatting van het hele hoofdstuk in één video. */ heel?: boolean };
 
 const sleutelVan = (v: VideoVerwijzing) => `${v.id}@${v.start ?? 0}`;
-const duur = (v: VideoVerwijzing) => (v.start !== undefined && v.einde ? tijd(v.einde - v.start) : v.start ? `vanaf ${tijd(v.start)}` : "hele video");
+const duur = (v: VideoVerwijzing) => (v.start !== undefined && v.einde ? tijd(v.einde - v.start) : v.start ? `vanaf ${tijd(v.start)}` : v.duur ? tijd(v.duur) : "hele video");
 const stuk = (v: VideoVerwijzing) => (v.start !== undefined && v.einde ? `${tijd(v.start)} – ${tijd(v.einde)}` : v.start ? `vanaf ${tijd(v.start)}` : "hele video");
 const miniatuur = (v: VideoVerwijzing) => `https://i.ytimg.com/vi/${v.id}/mqdefault.jpg`;
 
@@ -48,7 +48,12 @@ export default function VideosPage({ vak }: { vak: string }) {
           if (it.delen.some((d) => d.sleutel === sleutel)) continue;
           it.delen.push({ sleutel, video: v, sectie: { id: s.id, titel: s.titel } });
         }
-        const items = [...perVideo.values()];
+        // samenvattingen van het hele hoofdstuk eerst; "sectie" is dan het hoofdstuk zelf (link naar de eerste sectie)
+        const heel: Item[] = videosVoorHoofdstuk(vak, h.id).map((v) => ({
+          sleutel: `${h.id}|${v.id}`, hoofdstuk: h.id, heel: true,
+          delen: [{ sleutel: sleutelVan(v), video: v, sectie: { id: h.secties[0].id, titel: h.titel } }],
+        }));
+        const items = [...heel, ...perVideo.values()];
         for (const it of items) it.delen.sort((a, b) => (a.video.start ?? 0) - (b.video.start ?? 0));
         return { id: h.id, titel: h.titel, items };
       })
@@ -69,7 +74,7 @@ export default function VideosPage({ vak }: { vak: string }) {
   const actief = hoofdstukken.find((h) => h.id === tab) ?? hoofdstukken[0];
   const zoek = q.trim().toLowerCase();
   const lijst = zoek
-    ? alle.filter((x) => x.delen.some((d) => `${d.video.titel} ${d.sectie.titel} ${d.video.kanaal} ${d.video.dekt ?? ""}`.toLowerCase().includes(zoek)))
+    ? alle.filter((x) => x.delen.some((d) => `${d.video.titel} ${d.sectie.titel} ${d.video.kanaal} ${d.video.dekt ?? ""} ${x.heel ? "samenvatting hele hoofdstuk" : ""}`.toLowerCase().includes(zoek)))
     : actief?.items ?? [];
   const groep = lijst.find((x) => x.sleutel === huidig) ?? alle.find((x) => x.sleutel === huidig) ?? lijst[0];
   const deel = groep ? groep.delen.find((d) => d.sleutel === huidigDeel) ?? groep.delen[0] : undefined;
@@ -137,6 +142,7 @@ export default function VideosPage({ vak }: { vak: string }) {
                     )}
                   </div>
                   <div>
+                    {item.groep.heel && <p className="mb-1"><span className="chip">Samenvatting van het hele hoofdstuk in 1 video</span></p>}
                     <h2 className="text-lg font-bold leading-snug">{item.video.titel}</h2>
                     <p className="mt-0.5 text-sm text-slate-500 dark:text-slate-400">{item.video.kanaal} · {item.groep.delen.length > 1 ? `deel ${item.groep.delen.indexOf(deel!) + 1} van ${item.groep.delen.length} · ${stuk(item.video)}` : `${duur(item.video)}${item.video.start ? ` · start bij ${tijd(item.video.start)}` : ""}`} · hoort bij <Link className="font-medium text-teal-700 hover:underline dark:text-teal-300" to={`${bron.basis}/lezen/${item.sectie.id}`}>{item.sectie.titel}</Link></p>
                   </div>
@@ -150,7 +156,7 @@ export default function VideosPage({ vak }: { vak: string }) {
                   <div className="flex flex-wrap gap-2">
                     <button className="btn" disabled={plaats <= 0} onClick={() => speel(stappen[plaats - 1].x, stappen[plaats - 1].d)}>Vorige</button>
                     <button className="btn btn-primary" disabled={!volgende} onClick={() => volgende && speel(volgende.x, volgende.d)}>{volgende && volgende.x.sleutel === item.groep.sleutel ? "Volgend deel" : "Volgende video"}<Icoon naam="ArrowRight" size={16} /></button>
-                    <Link className="btn" to={`${bron.basis}/lezen/${item.sectie.id}`}><Icoon naam="BookOpen" size={16} />Lees de sectie</Link>
+                    <Link className="btn" to={`${bron.basis}/lezen/${item.sectie.id}`}><Icoon naam="BookOpen" size={16} />{item.groep.heel ? "Lees het hoofdstuk" : "Lees de sectie"}</Link>
                     <button className="btn" onClick={() => zetBekeken(item.sleutel, !bekeken.has(item.sleutel))}><Icoon naam="Check" size={16} className={bekeken.has(item.sleutel) ? "text-emerald-600" : "text-slate-400"} />{bekeken.has(item.sleutel) ? "Bekeken" : "Markeer als bekeken"}</button>
                     <a className="btn" href={youtubeUrl(item.video)} target="_blank" rel="noreferrer">Open op YouTube</a>
                   </div>
@@ -188,7 +194,9 @@ export default function VideosPage({ vak }: { vak: string }) {
                             <span>{meer ? `${x.delen.length} delen` : duur(v)}</span>
                             {nu && speelt ? <span className="font-semibold text-teal-700 dark:text-teal-300">· Speelt nu</span> : klaar(x) ? <span className="inline-flex items-center gap-0.5 font-semibold text-emerald-600 dark:text-emerald-400">· <Icoon naam="Check" size={12} />Bekeken</span> : meer && gedaan > 0 ? <span>· {gedaan}/{x.delen.length} bekeken</span> : null}
                           </span>
-                          {!meer && <span className="block truncate text-[11px] text-slate-400">{x.delen[0].sectie.titel}</span>}
+                          {x.heel
+                            ? <span className="mt-1 block text-[11px] font-semibold leading-snug text-teal-700 dark:text-teal-300">Samenvatting van het hele hoofdstuk in 1 video</span>
+                            : !meer && <span className="block truncate text-[11px] text-slate-400">{x.delen[0].sectie.titel}</span>}
                         </span>
                       </button>
                       {meer && (

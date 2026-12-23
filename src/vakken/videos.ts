@@ -533,6 +533,30 @@ export function videosVoorBegrip(term: string): VideoVerwijzing[] {
   return []
 }
 
+/** Samenvattingsvideo van de gebruiker zelf (eigen kanaal): het hele hoofdstuk in één video. `duur` in seconden. */
+const eigen = (id: string, titel: string, duur: number, dekt: string): VideoVerwijzing => ({ id, titel, kanaal: 'Ghbcommunity', duur, dekt })
+
+/**
+ * Vak → hoofdstuk-id → samenvattingsvideo's van het hele hoofdstuk. Ze horen niet bij één sectie en staan daarom niet in `VIDEOS`:
+ * `VideosPage` zet ze bovenaan het hoofdstuk met het label "Samenvatting van het hele hoofdstuk". Per vak, want H1 bestaat in meer dan één vak.
+ */
+export const HOOFDSTUK_VIDEOS: Record<string, Record<string, VideoVerwijzing[]>> = {
+  celbiologie: {
+    CB1: [eigen('-44CQ8N60L4', 'De cel als basiseenheid', 790, 'het ontstaan van de eerste cel, de drie levensdomeinen, waarom cellen klein blijven, alle organellen naast elkaar en het cytoskelet in het kort; met oefenvragen op het einde.')],
+    CB2: [eigen('UCftx2XQ4XA', 'Biomembranen: lipiden en eiwitten', 1104, 'de functies van een membraan, waarom een dubbellaag vanzelf ontstaat, het fluid mosaic model, de drie klassen membraaneiwitten, topologie en suikers, de drie klassen membraanlipiden, cholesterol, het verschil tussen binnen- en buitenblad en de vloeibaarheid; met oefenvragen op het einde.')],
+    CB3: [eigen('d9VvGB3WgIo', 'Membraantransport: van diffusie tot rustpotentiaal', 1872, 'diffusie en de wet van Fick, carriers en kanalen, GLUT, de natrium-kaliumpomp, secundair actief transport, de evenwichtspotentiaal, de drijvende kracht en de rustpotentiaal, osmose, celvolume, pH en buffers; met oefenvragen op het einde.')],
+    CB4: [eigen('CGgK1nmhjgw', 'Actiepotentiaal en synaps', 1275, 'het neuron, de rustpotentiaal en de drempel, het natriumkanaal, de actiepotentiaal, voortgeleiding en myeline, gif en verdoving, de synaps, neurotransmitters, EPSP en IPSP, en de stap van zenuw naar spier; met oefenvragen op het einde.')],
+    CB5: [eigen('rTEj6AWGu8g', 'Chemische signaaltransductie', 1532, 'de soorten signalen en receptoren, Kd en saturatie, agonist en antagonist, GPCR en G-proteïnen, cyclisch AMP en proteïnekinase A, Gq en calcium, NO, receptoren met een eigen kinase, Ras en de MAP-kinasen, insuline, Akt en SMAD, en wat er misloopt bij kanker; met oefenvragen op het einde.')],
+    CB6: [eigen('v5uM7tRsaQg', 'Het endomembraansysteem', 1483, 'ruw en glad ER, hoe een eiwit het ER in gaat, vouwen en kwaliteitscontrole, vesikels, het Golgi en de sortering, versmelten van blaasjes, fagocytose, LDL opnemen, het endosoom, het lysosoom en het peroxisoom; met oefenvragen op het einde.')],
+    CB7: [eigen('VxBaayQX_H4', 'Het cytoskelet', 887, 'de drie soorten filamenten, microtubuli en dynamische instabiliteit, het centrosoom, geneesmiddelen op microtubuli, actine en de eiwitten die het sturen, Rho, Rac en Cdc42, en Listeria; met oefenvragen op het einde.')],
+    CB8: [eigen('TQMKGsbclIA', 'Motoreiwitten: kinesine, dyneïne en myosine', 872, 'hoe kinesine en dyneïne stappen, trilharen en zweepstaarten, het sarcomeer, de dwarsbrugcyclus, calcium als startsein en celmigratie; met oefenvragen op het einde.')],
+  },
+}
+
+export function videosVoorHoofdstuk(vak: string, hoofdstuk: string): VideoVerwijzing[] {
+  return HOOFDSTUK_VIDEOS[vak]?.[hoofdstuk] ?? []
+}
+
 export function videosVoorSectie(sectie: string): VideoVerwijzing[] {
   return VIDEOS[sectie] ?? []
 }
