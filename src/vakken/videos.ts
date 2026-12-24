@@ -533,14 +533,29 @@ export function videosVoorBegrip(term: string): VideoVerwijzing[] {
   return []
 }
 
-/** Samenvattingsvideo van de gebruiker zelf (eigen kanaal): het hele hoofdstuk in één video. `duur` in seconden. */
+/** Samenvattingsvideo van de gebruiker zelf (eigen kanaal) van een heel hoofdstuk. `duur` in seconden. */
 const eigen = (id: string, titel: string, duur: number, dekt: string): VideoVerwijzing => ({ id, titel, kanaal: 'Ghbcommunity', duur, dekt })
 
 /**
  * Vak → hoofdstuk-id → samenvattingsvideo's van het hele hoofdstuk. Ze horen niet bij één sectie en staan daarom niet in `VIDEOS`:
- * `VideosPage` zet ze bovenaan het hoofdstuk met het label "Samenvatting van het hele hoofdstuk". Per vak, want H1 bestaat in meer dan één vak.
+ * `VideosPage` zet ze bovenaan het hoofdstuk met het label "Samenvatting van het hele hoofdstuk in 1 video" (of "deel 1 van 4" als er meer zijn: zet ze in volgorde). Per vak, want H1 bestaat in meer dan één vak.
  */
 export const HOOFDSTUK_VIDEOS: Record<string, Record<string, VideoVerwijzing[]>> = {
+  anatomie: {
+    H1: [eigen('2cwGJ6RSh-0', 'Algemene anatomische begrippen', 2476, 'Latijnse en Griekse termen, de anatomische positie, assen en vlakken, termen voor ligging, bewegingen, botten en botverbindingen, synoviale gewrichten, spieren en contracties, het zenuwstelsel en de andere stelsels; met oefenvragen op het einde.')],
+    H2: [
+      eigen('ROZit-yl7TE', 'De rug, deel 1: de botten', 1403, 'de wervelkolom en haar krommingen, de tussenwervelschijf, de bouw van een wervel, halswervels met atlas en axis, borstwervels, lendenwervels, het sacrum en het staartbeen; met oefenvragen op het einde.'),
+      eigen('18wmmDP9wX0', 'De rug, deel 2: balans, banden en beweging', 1545, 'pelvic incidence, pelvic tilt en sacral slope, de lordose, hernia en lumbago, de banden van de wervelkolom, de verbindingen van schedel, atlas en axis, de facetgewrichten en de bewegingen van rug en hoofd; met oefenvragen op het einde.'),
+      eigen('6iij4g3aR_0', 'De rug, deel 3: de rugspieren', 1378, 'de trapezius en de latissimus dorsi, de schuine rugspieren, de erector spinae met haar drie kolommen, de korte rugspieren, de fascia thoracolumbalis, doorsneden van de onderrug en de nek, en de spiertjes onder de schedel; met oefenvragen op het einde.'),
+      eigen('tH86M9WrvSQ', 'De rug, deel 4: de zenuwen', 1395, 'het ruggenmerg, de spinale zenuw en haar takken, de reflexboog, de cauda equina, de plexus cervicalis, de nervus phrenicus, de nervi thoracici en de plexus lumbalis met de nervus obturatorius en de nervus femoralis; met oefenvragen op het einde.'),
+    ],
+    H3: [eigen('s6_y7MkmsUA', 'Het bekken', 2100, 'de bekkenring, het bekken bij man en vrouw, het heupbeen, de ligamenten en poorten, de drie lagen van de bekkenbodem, de plexus sacralis, het teken van Trendelenburg, de nervus pudendus en het cauda-equinasyndroom; met oefenvragen op het einde.')],
+    H4: [eigen('_ot4E6F3r4Y', 'Biomechanica: krachten en hefbomen in je lichaam', 1921, 'arbeid, krachten als vectoren, de drie wetten van Newton, het krachtmoment, de drie soorten hefbomen, twee rekenvoorbeelden (de onderarm en tillen met de rug) en stabiliteit; met oefenvragen op het einde.')],
+    H5: [eigen('U3MI8dwk-rY', 'Schoudergordel en nek: spieren en bewegingen', 1788, 'de zes bewegingen van de schoudergordel en hun spieren, oefeningen zoals de scapular push-up en roeien, de bewegingen en spieren van de nek, de ademhaling en een casus over pijn in de nek; met oefenvragen op het einde.')],
+    H6: [eigen('zLUOdZSeDr4', 'De thoraxwand: ribben, diafragma en ademhaling', 1621, 'de opbouw van de thorax, ribben, sternum en hun gewrichten, de intercostale spieren en de intercostale bundel, het diafragma met zijn openingen, de nervus phrenicus en de ademhaling, met schema’s om mee te tekenen; met oefenvragen op het einde.')],
+    H7: [eigen('Iepbj7-Q2eM', 'De buikwand en het lieskanaal', 1811, 'de lagen van de buikwand, de buikspieren, de rectusschede boven en onder de linea arcuata, de bezenuwing, de achterste buikwand, het lieskanaal, liesbreuken en de plexus lumbalis; met oefenvragen op het einde.')],
+    H8: [eigen('v4NGAEmnGVo', 'Hoofd en hals', 2615, 'de holtes van het hoofd, de schedel van alle kanten, de onderkaak, het kaakgewricht, het os hyoideum, de lagen, driehoeken en spieren van de hals, de plexus cervicalis en de mimische spieren; met oefenvragen op het einde.')],
+  },
   celbiologie: {
     CB1: [eigen('-44CQ8N60L4', 'De cel als basiseenheid', 790, 'het ontstaan van de eerste cel, de drie levensdomeinen, waarom cellen klein blijven, alle organellen naast elkaar en het cytoskelet in het kort; met oefenvragen op het einde.')],
     CB2: [eigen('UCftx2XQ4XA', 'Biomembranen: lipiden en eiwitten', 1104, 'de functies van een membraan, waarom een dubbellaag vanzelf ontstaat, het fluid mosaic model, de drie klassen membraaneiwitten, topologie en suikers, de drie klassen membraanlipiden, cholesterol, het verschil tussen binnen- en buitenblad en de vloeibaarheid; met oefenvragen op het einde.')],
