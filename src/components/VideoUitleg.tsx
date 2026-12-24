@@ -31,11 +31,15 @@ export function tijd(sec: number): string {
   return `${u > 0 ? `${u}:` : ''}${mm}:${String(s).padStart(2, '0')}`
 }
 
+/**
+ * De gewone YouTube-speler, bewust niet de privacyversie (youtube-nocookie.com): daarmee verschenen weergaven via de site
+ * niet in YouTube Studio (24/12/2026). Ook geen autoplay: zulke weergaven telt YouTube niet.
+ */
 export function embedUrl(v: VideoVerwijzing): string {
   const p = new URLSearchParams({ rel: '0', modestbranding: '1' })
   if (v.start) p.set('start', String(v.start))
   if (v.einde) p.set('end', String(v.einde))
-  return `https://www.youtube-nocookie.com/embed/${v.id}?${p.toString()}`
+  return `https://www.youtube.com/embed/${v.id}?${p.toString()}`
 }
 
 export function youtubeUrl(v: VideoVerwijzing): string {
