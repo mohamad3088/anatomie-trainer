@@ -32,11 +32,11 @@ function useBekeken(): [Set<string>, (sleutel: string, aan: boolean) => void] {
 }
 
 /**
- * Speler voor de eigen samenvattingen: meteen de YouTube-speler, zonder autoplay. YouTube telt een weergave via een andere site
+ * De YouTube-speler, meteen zichtbaar en zonder autoplay (alle kanalen). YouTube telt een weergave via een andere site
  * alleen als de kijker op de afspeelknop van YouTube zelf klikt, niet als de site de video start.
  * Een klik in de speler geeft het iframe de focus: zo weten we dat de video geopend is.
  */
-function EigenSpeler({ video, opStart }: { video: VideoVerwijzing; opStart: () => void }) {
+function Speler({ video, opStart }: { video: VideoVerwijzing; opStart: () => void }) {
   const ref = useRef<HTMLIFrameElement>(null);
   useEffect(() => {
     const kijk = () => window.setTimeout(() => { if (ref.current && document.activeElement === ref.current) opStart(); }, 0);
@@ -83,9 +83,8 @@ export default function VideosPage({ vak }: { vak: string }) {
   const [huidig, setHuidig] = useState<string | null>(null);
   const [huidigDeel, setHuidigDeel] = useState<string | null>(null);
   const [open, setOpen] = useState<Set<string>>(new Set());
-  const [speelt, setSpeelt] = useState(false);
   const [bekeken, zetBekeken] = useBekeken();
-  useEffect(() => { setTab(null); setHuidig(null); setSpeelt(false); setQ(""); setOpen(new Set()); }, [vak]);
+  useEffect(() => { setTab(null); setHuidig(null); setQ(""); setOpen(new Set()); }, [vak]);
 
   if (!bron || bron.vak !== vak) return <p className="text-slate-500">Laden…</p>;
   if (!bron.data) return null;
@@ -107,9 +106,8 @@ export default function VideosPage({ vak }: { vak: string }) {
   const aantalBekeken = videoIds(alle, klaar);
   const uniek = videoIds(alle);
 
-  const speel = (x: Item, d: Deel = x.delen.find((y) => !bekeken.has(y.sleutel)) ?? x.delen[0]) => {
-    setHuidig(x.sleutel); setHuidigDeel(d.sleutel); setSpeelt(!x.heel);
-    if (!x.heel) zetBekeken(d.sleutel, true); // een eigen video start pas na een klik in de speler (EigenSpeler)
+  const kies = (x: Item, d: Deel = x.delen.find((y) => !bekeken.has(y.sleutel)) ?? x.delen[0]) => {
+    setHuidig(x.sleutel); setHuidigDeel(d.sleutel); // "bekeken" volgt pas na een klik in de speler (Speler)
     if (x.delen.length > 1) setOpen((o) => new Set(o).add(x.sleutel));
   };
   const wissel = (sleutel: string) => setOpen((o) => { const n = new Set(o); if (!n.delete(sleutel)) n.add(sleutel); return n; });
@@ -136,7 +134,7 @@ export default function VideosPage({ vak }: { vak: string }) {
           {!zoek && (
             <div className="tabs" role="tablist" aria-label="Hoofdstukken">
               {hoofdstukken.map((h) => (
-                <button key={h.id} role="tab" aria-selected={h.id === actief.id} className="tab" title={h.titel} onClick={() => { setTab(h.id); setHuidig(null); setSpeelt(false); }}>
+                <button key={h.id} role="tab" aria-selected={h.id === actief.id} className="tab" title={h.titel} onClick={() => { setTab(h.id); setHuidig(null); }}>
                   {h.titel.length > 34 ? `${h.titel.slice(0, 32)}…` : h.titel} <span className="text-slate-400">({h.items.length})</span>
                 </button>
               ))}
@@ -149,19 +147,7 @@ export default function VideosPage({ vak }: { vak: string }) {
               {item ? (
                 <>
                   <div className="relative aspect-video w-full overflow-hidden rounded-2xl bg-black shadow-lg">
-                    {item.groep.heel ? (
-                      <EigenSpeler key={item.groep.sleutel} video={item.video} opStart={() => zetBekeken(item.sleutel, true)} />
-                    ) : speelt ? (
-                      <iframe key={item.sleutel} className="h-full w-full" src={`${embedUrl(item.video)}&autoplay=1`} title={`${item.video.titel} (${item.video.kanaal})`}
-                        allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowFullScreen referrerPolicy="strict-origin-when-cross-origin" />
-                    ) : (
-                      <button type="button" className="group absolute inset-0 cursor-pointer" onClick={() => speel(item.groep, item)} aria-label={`Speel af: ${item.video.titel}`}>
-                        <img src={`https://i.ytimg.com/vi/${item.video.id}/hqdefault.jpg`} alt="" className="h-full w-full object-cover opacity-80 transition group-hover:opacity-100" />
-                        <span className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/10 to-black/30" aria-hidden />
-                        <span className="absolute left-1/2 top-1/2 flex h-16 w-16 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full bg-white/95 text-slate-900 shadow-xl transition group-hover:scale-110"><Icoon naam="CirclePlay" size={34} /></span>
-                        <span className="absolute inset-x-4 bottom-3 text-left text-sm font-semibold text-white">{item.video.titel}</span>
-                      </button>
-                    )}
+                    <Speler key={`${item.groep.sleutel}|${item.sleutel}`} video={item.video} opStart={() => { setHuidig(item.groep.sleutel); setHuidigDeel(item.sleutel); zetBekeken(item.sleutel, true); }} />
                   </div>
                   <div>
                     {item.groep.heel && <p className="mb-1"><span className="chip">{item.groep.heel}</span></p>}
@@ -176,8 +162,8 @@ export default function VideosPage({ vak }: { vak: string }) {
                     </div>
                   )}
                   <div className="flex flex-wrap gap-2">
-                    <button className="btn" disabled={plaats <= 0} onClick={() => speel(stappen[plaats - 1].x, stappen[plaats - 1].d)}>Vorige</button>
-                    <button className="btn btn-primary" disabled={!volgende} onClick={() => volgende && speel(volgende.x, volgende.d)}>{volgende && volgende.x.sleutel === item.groep.sleutel ? "Volgend deel" : "Volgende video"}<Icoon naam="ArrowRight" size={16} /></button>
+                    <button className="btn" disabled={plaats <= 0} onClick={() => kies(stappen[plaats - 1].x, stappen[plaats - 1].d)}>Vorige</button>
+                    <button className="btn btn-primary" disabled={!volgende} onClick={() => volgende && kies(volgende.x, volgende.d)}>{volgende && volgende.x.sleutel === item.groep.sleutel ? "Volgend deel" : "Volgende video"}<Icoon naam="ArrowRight" size={16} /></button>
                     <Link className="btn" to={`${bron.basis}/lezen/${item.sectie.id}`}><Icoon naam="BookOpen" size={16} />{item.groep.heel ? "Lees het hoofdstuk" : "Lees de sectie"}</Link>
                     <button className="btn" onClick={() => zetBekeken(item.sleutel, !bekeken.has(item.sleutel))}><Icoon naam="Check" size={16} className={bekeken.has(item.sleutel) ? "text-emerald-600" : "text-slate-400"} />{bekeken.has(item.sleutel) ? "Bekeken" : "Markeer als bekeken"}</button>
                     <a className="btn" href={youtubeUrl(item.video)} target="_blank" rel="noreferrer">Open op YouTube</a>
@@ -203,7 +189,7 @@ export default function VideosPage({ vak }: { vak: string }) {
                   const gedaan = x.delen.filter((d) => bekeken.has(d.sleutel)).length;
                   return (
                     <li key={x.sleutel}>
-                      <button type="button" onClick={() => speel(x)} aria-current={nu ? "true" : undefined}
+                      <button type="button" onClick={() => kies(x)} aria-current={nu ? "true" : undefined}
                         className={`flex w-full cursor-pointer gap-3 rounded-xl p-2 text-left transition ${nu ? "bg-teal-50 dark:bg-teal-500/15" : "hover:bg-slate-100 dark:hover:bg-slate-800"}`}>
                         <span className="relative h-[3.6rem] w-24 shrink-0 overflow-hidden rounded-lg bg-slate-200 dark:bg-slate-800">
                           <img src={miniatuur(v)} alt="" loading="lazy" className="h-full w-full object-cover" />
@@ -214,7 +200,7 @@ export default function VideosPage({ vak }: { vak: string }) {
                           <span className={`line-clamp-2 text-[13px] font-semibold leading-snug ${nu ? "text-teal-800 dark:text-teal-200" : ""}`}>{v.titel}</span>
                           <span className="mt-0.5 flex flex-wrap items-center gap-x-1.5 text-[11px] text-slate-500 dark:text-slate-400">
                             <span>{meer ? `${x.delen.length} delen` : duur(v)}</span>
-                            {nu && speelt ? <span className="font-semibold text-teal-700 dark:text-teal-300">· Speelt nu</span> : klaar(x) ? <span className="inline-flex items-center gap-0.5 font-semibold text-emerald-600 dark:text-emerald-400">· <Icoon naam="Check" size={12} />Bekeken</span> : meer && gedaan > 0 ? <span>· {gedaan}/{x.delen.length} bekeken</span> : null}
+                            {klaar(x) ? <span className="inline-flex items-center gap-0.5 font-semibold text-emerald-600 dark:text-emerald-400">· <Icoon naam="Check" size={12} />Bekeken</span> : meer && gedaan > 0 ? <span>· {gedaan}/{x.delen.length} bekeken</span> : null}
                           </span>
                           {x.heel
                             ? <span className="mt-1 block text-[11px] font-semibold leading-snug text-teal-700 dark:text-teal-300">{x.heel}</span>
@@ -234,7 +220,7 @@ export default function VideosPage({ vak }: { vak: string }) {
                                 const actief = nu && item?.sleutel === d.sleutel;
                                 return (
                                   <li key={d.sleutel}>
-                                    <button type="button" onClick={() => speel(x, d)} aria-current={actief ? "true" : undefined}
+                                    <button type="button" onClick={() => kies(x, d)} aria-current={actief ? "true" : undefined}
                                       className={`block w-full cursor-pointer rounded-lg px-2 py-1.5 text-left transition ${actief ? "bg-teal-50 dark:bg-teal-500/15" : "hover:bg-slate-100 dark:hover:bg-slate-800"}`}>
                                       <span className="flex items-center gap-1.5 text-[11px] font-semibold tabular-nums text-teal-700 dark:text-teal-300">
                                         {stuk(d.video)}
