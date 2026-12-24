@@ -1,6 +1,6 @@
 import { PaginaTitel } from "../components/Pagina";
 // Alle video's van één vak als afspeellijst: speler links, de lijst van het hoofdstuk rechts.
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { Link } from "react-router-dom";
 import Icoon from "../components/Icoon";
 import { embedUrl, tijd, youtubeUrl, type VideoVerwijzing } from "../components/VideoUitleg";
@@ -29,6 +29,24 @@ function useBekeken(): [Set<string>, (sleutel: string, aan: boolean) => void] {
     return n;
   });
   return [bekeken, zet];
+}
+
+/**
+ * Speler voor de eigen samenvattingen: meteen de YouTube-speler, zonder autoplay. YouTube telt een weergave via een andere site
+ * alleen als de kijker op de afspeelknop van YouTube zelf klikt, niet als de site de video start.
+ * Een klik in de speler geeft het iframe de focus: zo weten we dat de video geopend is.
+ */
+function EigenSpeler({ video, opStart }: { video: VideoVerwijzing; opStart: () => void }) {
+  const ref = useRef<HTMLIFrameElement>(null);
+  useEffect(() => {
+    const kijk = () => window.setTimeout(() => { if (ref.current && document.activeElement === ref.current) opStart(); }, 0);
+    window.addEventListener("blur", kijk);
+    return () => window.removeEventListener("blur", kijk);
+  }, [opStart]);
+  return (
+    <iframe ref={ref} className="h-full w-full" src={embedUrl(video)} title={`${video.titel} (${video.kanaal})`}
+      allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowFullScreen referrerPolicy="strict-origin-when-cross-origin" />
+  );
 }
 
 export default function VideosPage({ vak }: { vak: string }) {
@@ -90,7 +108,8 @@ export default function VideosPage({ vak }: { vak: string }) {
   const uniek = videoIds(alle);
 
   const speel = (x: Item, d: Deel = x.delen.find((y) => !bekeken.has(y.sleutel)) ?? x.delen[0]) => {
-    setHuidig(x.sleutel); setHuidigDeel(d.sleutel); setSpeelt(true); zetBekeken(d.sleutel, true);
+    setHuidig(x.sleutel); setHuidigDeel(d.sleutel); setSpeelt(!x.heel);
+    if (!x.heel) zetBekeken(d.sleutel, true); // een eigen video start pas na een klik in de speler (EigenSpeler)
     if (x.delen.length > 1) setOpen((o) => new Set(o).add(x.sleutel));
   };
   const wissel = (sleutel: string) => setOpen((o) => { const n = new Set(o); if (!n.delete(sleutel)) n.add(sleutel); return n; });
@@ -130,7 +149,9 @@ export default function VideosPage({ vak }: { vak: string }) {
               {item ? (
                 <>
                   <div className="relative aspect-video w-full overflow-hidden rounded-2xl bg-black shadow-lg">
-                    {speelt ? (
+                    {item.groep.heel ? (
+                      <EigenSpeler key={item.groep.sleutel} video={item.video} opStart={() => zetBekeken(item.sleutel, true)} />
+                    ) : speelt ? (
                       <iframe key={item.sleutel} className="h-full w-full" src={`${embedUrl(item.video)}&autoplay=1`} title={`${item.video.titel} (${item.video.kanaal})`}
                         allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowFullScreen referrerPolicy="strict-origin-when-cross-origin" />
                     ) : (
