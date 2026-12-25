@@ -20,6 +20,7 @@ import BsVisueel from "../vakken/biostatistiek/ui/Visueel";
 import OncoVisueel from "../vakken/oncologie/ui/Visueel";
 import PmzVisueel from "../vakken/mondzorg/ui/Visueel";
 import Formule from "../vakken/celbiologie/ui/Formule";
+import CelIndex from "../vakken/celbiologie/ui/Index";
 // MFP bloedsomloop: modelantwoord/uitwerking in de weergave van Lezen (lui: de samenvatting blijft uit de hoofdbundel)
 const BloedBlokken = lazy(() => import("../vakken/bloedsomloop/ui/Blokken"));
 
@@ -70,6 +71,9 @@ export function gegevenId(v: Vraag, s: InvoerState, ctx: Ctx): string | undefine
   return undefined;
 }
 
+// E_K, P_open … krijgen alleen bij celbiologie een echte index
+const tekstVan = (v: Vraag, t: string) => (v.kaartId.startsWith("cb:") ? <CelIndex t={t} /> : t);
+
 export function VraagInvoer({ vraag, st, set, vergrendeld, ratioCb }: { vraag: Vraag; st: InvoerState; set: (p: Partial<InvoerState>) => void; vergrendeld?: boolean; ratioCb?: () => void }) {
   const v = vraag;
   const inputRef = useRef<HTMLInputElement>(null);
@@ -88,7 +92,7 @@ export function VraagInvoer({ vraag, st, set, vergrendeld, ratioCb }: { vraag: V
               <button key={o.id} disabled={vergrendeld} onClick={() => (v.vorm === "mc" ? set({ keuze: aan ? null : o.id }) : toggle(o.id))}
                 className={`flex items-start gap-3 rounded-xl border px-3.5 py-3 text-left transition ${aan ? "border-teal-600 bg-teal-50 ring-1 ring-teal-600 dark:border-teal-400 dark:bg-teal-500/10 dark:ring-teal-400" : "border-slate-200 bg-white hover:border-slate-300 hover:bg-slate-50 dark:border-slate-700 dark:bg-slate-900 dark:hover:border-slate-600 dark:hover:bg-slate-800"} ${vergrendeld ? "cursor-default" : "cursor-pointer"}`}>
                 <span className={`inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-lg text-xs font-bold ${aan ? "bg-teal-600 text-white dark:bg-teal-500" : "bg-slate-100 text-slate-600 dark:bg-slate-800 dark:text-slate-300"}`}>{v.vorm === "mc" ? i + 1 : aan ? "✓" : ""}</span>
-                <span className="min-w-0 flex-1 pt-0.5">{o.tekst}</span>
+                <span className="min-w-0 flex-1 pt-0.5">{tekstVan(v, o.tekst)}</span>
               </button>
             );
           })}
@@ -171,15 +175,15 @@ export function Feedback({ vraag, b, ezel, ctx, gegeven, gekozen }: { vraag: Vra
     <div className={`space-y-2 rounded-2xl border p-4 text-sm ${!b || b.blanco ? "border-slate-200 bg-slate-50 dark:border-slate-800 dark:bg-slate-950/40" : b.oordeel === "juist" ? "border-emerald-200 bg-emerald-50/60 dark:border-emerald-500/30 dark:bg-emerald-500/5" : b.oordeel === "bijna" ? "border-amber-200 bg-amber-50/60 dark:border-amber-500/30 dark:bg-amber-500/5" : "border-rose-200 bg-rose-50/60 dark:border-rose-500/30 dark:bg-rose-500/5"}`}>
       {b && !b.blanco && <p className={`font-semibold ${b.oordeel === "juist" ? "text-emerald-600" : b.oordeel === "bijna" ? "text-amber-600" : "text-rose-600"}`}>{b.oordeel === "juist" ? "Juist!" : b.oordeel === "bijna" ? "Bijna juist" : "Fout"} {b.toelichting && <span className="font-normal">— {b.toelichting}</span>}</p>}
       {b?.blanco && <p className="font-semibold text-slate-500">Blanco</p>}
-      {vraag.vorm === "serie" || vraag.vorm === "matrix" ? null : gegeven ? <p className="text-slate-500">Jouw antwoord: {gegeven}</p> : null}
-      {vraag.vorm === "bespreek" ? <ul className="list-disc space-y-1 pl-5">{vraag.checklist?.map((c) => <li key={c.label}><span className="font-medium">{c.label}:</span> {c.tekst}</li>)}</ul> : vraag.vorm === "serie" || vraag.vorm === "matrix" ? null : <p className="whitespace-pre-line"><span className="font-medium">Juiste antwoord:</span> {vraag.antwoordTekst}</p>}
-      {!vraag.toonAlleHints && gekozen && vraag.hints?.[gekozen] && <p className="rounded bg-rose-50 p-2 text-rose-900 dark:bg-rose-900/30 dark:text-rose-100">{vraag.hints[gekozen]}</p>}
-      {vraag.uitleg && <p className="whitespace-pre-line"><span className="font-medium">Uitleg:</span> {vraag.uitleg}</p>}
+      {vraag.vorm === "serie" || vraag.vorm === "matrix" ? null : gegeven ? <p className="text-slate-500">Jouw antwoord: {tekstVan(vraag, gegeven)}</p> : null}
+      {vraag.vorm === "bespreek" ? <ul className="list-disc space-y-1 pl-5">{vraag.checklist?.map((c) => <li key={c.label}><span className="font-medium">{c.label}:</span> {c.tekst}</li>)}</ul> : vraag.vorm === "serie" || vraag.vorm === "matrix" ? null : <p className="whitespace-pre-line"><span className="font-medium">Juiste antwoord:</span> {tekstVan(vraag, vraag.antwoordTekst)}</p>}
+      {!vraag.toonAlleHints && gekozen && vraag.hints?.[gekozen] && <p className="rounded bg-rose-50 p-2 text-rose-900 dark:bg-rose-900/30 dark:text-rose-100">{tekstVan(vraag, vraag.hints[gekozen])}</p>}
+      {vraag.uitleg && <p className="whitespace-pre-line"><span className="font-medium">Uitleg:</span> {tekstVan(vraag, vraag.uitleg)}</p>}
       {vraag.toonAlleHints && vraag.hints && Object.keys(vraag.hints).length > 0 && (
         <details open={!!gekozen && !!vraag.hints[gekozen]}>
           <summary className="cursor-pointer font-medium">Waarom de andere opties fout zijn</summary>
           <ul className="mt-1 space-y-1">
-            {vraag.opties?.map((o, i) => vraag.hints![o.id] && <li key={o.id} className={o.id === gekozen ? "rounded bg-rose-50 p-2 text-rose-900 dark:bg-rose-900/30 dark:text-rose-100" : "px-2"}><b>{i + 1}. {o.tekst}</b> — {vraag.hints![o.id]}</li>)}
+            {vraag.opties?.map((o, i) => vraag.hints![o.id] && <li key={o.id} className={o.id === gekozen ? "rounded bg-rose-50 p-2 text-rose-900 dark:bg-rose-900/30 dark:text-rose-100" : "px-2"}><b>{i + 1}. {tekstVan(vraag, o.tekst)}</b> — {tekstVan(vraag, vraag.hints![o.id])}</li>)}
           </ul>
         </details>
       )}
@@ -273,8 +277,8 @@ export default function VraagRunner({ vraag, ctx, onKlaar, fsrsKnoppen = true, e
         <span className="chip">{v.typeLabel ?? VRAAGTYPE_LABEL[v.type]}</span><span className="chip">{v.hoofdstukLabel ?? v.hoofdstuk}</span>{v.teControleren && <span className="chip !bg-amber-100 !text-amber-900 dark:!bg-amber-900/40 dark:!text-amber-100">te controleren</span>}{label && <span className="chip">{label}</span>}
       </div>
       <div>
-        <h2 className="whitespace-pre-line break-words text-lg font-bold leading-snug sm:text-xl">{v.prompt}</h2>
-        {v.sub && <p className="mt-1 whitespace-pre-line text-sm text-slate-600 dark:text-slate-400">{v.sub}</p>}
+        <h2 className="whitespace-pre-line break-words text-lg font-bold leading-snug sm:text-xl">{tekstVan(v, v.prompt)}</h2>
+        {v.sub && <p className="mt-1 whitespace-pre-line text-sm text-slate-600 dark:text-slate-400">{tekstVan(v, v.sub)}</p>}
       </div>
       {v.figuur && (
         <div className="flex justify-center">

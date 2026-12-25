@@ -1,4 +1,5 @@
 // Alle grafieken en schema's van celbiologie, als eigen SVG. Werkt in licht en donker thema.
+import Index from './Index'
 import type { CelVisual, Compartimenten, GrafiekData } from '../types'
 import { fmt } from '../basis'
 
@@ -448,7 +449,7 @@ export default function CelVisueel({ visual: v, klein }: { visual: CelVisual; kl
             <tbody>
               {v.rijen.map((r, i) => (
                 <tr key={i} className={i === 0 ? 'bg-slate-100 font-semibold dark:bg-slate-800' : ''}>
-                  {r.map((c, j) => <td key={j} className="border border-slate-300 px-2 py-1 dark:border-slate-600">{c}</td>)}
+                  {r.map((c, j) => <td key={j} className="border border-slate-300 px-2 py-1 dark:border-slate-600"><Index t={c} /></td>)}
                 </tr>
               ))}
             </tbody>

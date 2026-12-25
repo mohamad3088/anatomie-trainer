@@ -7,7 +7,7 @@ import { useKaarten } from '../../../lib/hooks'
 import { berekenPlanning } from '../../../lib/planning'
 import { schatMinuten } from '../../../lib/sessie'
 import { HOOFDSTUKKEN } from '../inhoud'
-import { CEL_SPECS } from '../kaarten'
+import { PLAN_SPECS } from '../kaarten'
 import { planCel, useCelInstellingen } from '../opslag'
 
 export default function CelStart() {
@@ -15,7 +15,7 @@ export default function CelStart() {
   const [inst, setInst, instKlaar] = useCelInstellingen()
   const plan = useMemo(() => (klaar && instKlaar ? planCel(inst, map) : null), [klaar, instKlaar, kaarten, inst])
 
-  const alle = CEL_SPECS.filter((s) => !inst.hoofdstukken || inst.hoofdstukken.includes(s.hoofdstuk))
+  const alle = PLAN_SPECS.filter((s) => !inst.hoofdstukken || inst.hoofdstukken.includes(s.hoofdstuk))
   const ids = new Set(alle.map((s) => s.id))
   const gestart = kaarten.filter((k) => ids.has(k.id)).length
   const planning = berekenPlanning(alle.length, gestart, inst.examendatum, inst.startdatum, new Date())

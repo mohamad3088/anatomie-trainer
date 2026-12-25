@@ -8,6 +8,7 @@ import { GENERATOREN } from './gen'
 import { SECTIES } from './inhoud'
 import { CEL_SPECS, maakCelVraag } from './kaarten'
 import { MISVATTINGEN } from './misvattingen'
+import './stijl'
 
 const klassiekerIds = new Set(KLASSIEKERS.map((k) => k.id))
 

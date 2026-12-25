@@ -13,6 +13,8 @@ import { useApp } from '../../../state'
 import { bouwCelExamen, examenVerdeling, type CelExamenConfig } from '../examen'
 import { HOOFDSTUKKEN } from '../inhoud'
 import { useCelInstellingen } from '../opslag'
+import '../stijl'
+import Index from '../ui/Index'
 import { VAARDIGHEDEN, VAARDIGHEID_LABEL, type Vaardigheid } from '../types'
 import CelVisueel from '../ui/Visueel'
 
@@ -117,8 +119,8 @@ export default function CelExamen() {
             <button key={k} onClick={() => setI(k)} aria-label={`Vraag ${k + 1}`} className={`h-8 w-8 rounded text-xs ${k === i ? 'bg-teal-700 text-white' : antw[k].keuze ? 'bg-teal-200 dark:bg-teal-900' : 'bg-slate-200 dark:bg-slate-700'} ${vlag[k] ? 'ring-2 ring-amber-500' : ''}`}>{k + 1}</button>
           ))}
         </div>
-        <h2 className="whitespace-pre-line break-words text-lg font-semibold">{v.prompt}</h2>
-        {v.sub && <p className="whitespace-pre-line text-sm text-slate-600 dark:text-slate-400">{v.sub}</p>}
+        <h2 className="whitespace-pre-line break-words text-lg font-semibold"><Index t={v.prompt} /></h2>
+        {v.sub && <p className="whitespace-pre-line text-sm text-slate-600 dark:text-slate-400"><Index t={v.sub} /></p>}
         <p className="text-xs text-slate-500">juist +1 · fout −1/3 · blanco 0</p>
         {figuren(v)}
         <VraagInvoer vraag={v} st={antw[i]} set={set} />
@@ -181,13 +183,13 @@ export default function CelExamen() {
           {uitslag.map((u, k) =>
             alleenFout && u.b.oordeel === 'juist' ? null : (
               <li key={k} className={`card space-y-2 border-l-4 ${u.b.blanco ? 'border-l-slate-400' : u.b.oordeel === 'juist' ? 'border-l-emerald-500' : 'border-l-rose-500'}`}>
-                <p className="whitespace-pre-line font-medium">{k + 1}. {u.vraag.prompt} <span className="text-sm font-normal text-slate-500">({rond(u.punten)} / {u.max}) · {u.vraag.typeLabel}</span></p>
-                {u.vraag.sub && <p className="whitespace-pre-line text-sm">{u.vraag.sub}</p>}
+                <p className="whitespace-pre-line font-medium">{k + 1}. <Index t={u.vraag.prompt} /> <span className="text-sm font-normal text-slate-500">({rond(u.punten)} / {u.max}) · {u.vraag.typeLabel}</span></p>
+                {u.vraag.sub && <p className="whitespace-pre-line text-sm"><Index t={u.vraag.sub} /></p>}
                 {figuren(u.vraag)}
                 <ul className="text-sm">
                   {u.vraag.opties!.map((o, n) => {
                     const goed = u.vraag.juisteIds!.includes(o.id)
-                    return <li key={o.id} className={goed ? 'font-semibold text-emerald-700 dark:text-emerald-400' : o.id === u.st.keuze ? 'text-rose-700 dark:text-rose-400' : ''}>{goed ? '✓' : o.id === u.st.keuze ? '✗' : '·'} {n + 1}. {o.tekst}</li>
+                    return <li key={o.id} className={goed ? 'font-semibold text-emerald-700 dark:text-emerald-400' : o.id === u.st.keuze ? 'text-rose-700 dark:text-rose-400' : ''}>{goed ? '✓' : o.id === u.st.keuze ? '✗' : '·'} {n + 1}. <Index t={o.tekst} /></li>
                   })}
                 </ul>
                 <Feedback vraag={u.vraag} b={u.b} ctx={ctx} gegeven={gegevenTekst(u.vraag, u.st) || undefined} gekozen={u.st.keuze} />

@@ -9,7 +9,7 @@ import { createServer } from 'vite'
 const root = path.resolve(import.meta.dirname, '../..')
 const server = await createServer({ root, configFile: false, logLevel: 'error', appType: 'custom', server: { middlewareMode: true, hmr: false, watch: null }, optimizeDeps: { noDiscovery: true } })
 const laad = (p) => server.ssrLoadModule(`/src/${p}`)
-const [{ EXAMENVRAGEN }, { GENERATOREN }, { CASUSSEN }, { KLASSIEKERS }, { SECTIES, HOOFDSTUKKEN }, { MISVATTINGEN }, types, { mulberry32 }, { zittingNaam }, { CEL_SPECS, maakCelVraag }] = await Promise.all([
+const [{ EXAMENVRAGEN }, { GENERATOREN }, { CASUSSEN }, { KLASSIEKERS }, { SECTIES, HOOFDSTUKKEN }, { MISVATTINGEN }, types, { mulberry32 }, { zittingNaam }, { CEL_SPECS, maakCelVraag }, { STIJLVRAGEN }] = await Promise.all([
   laad('vakken/celbiologie/data/examen.ts'),
   laad('vakken/celbiologie/gen/index.ts'),
   laad('vakken/celbiologie/data/casussen.ts'),
@@ -20,6 +20,7 @@ const [{ EXAMENVRAGEN }, { GENERATOREN }, { CASUSSEN }, { KLASSIEKERS }, { SECTI
   laad('lib/questions.ts'),
   laad('vakken/celbiologie/bouw.ts'),
   laad('vakken/celbiologie/kaarten.ts'),
+  laad('vakken/celbiologie/stijl.ts'),
 ])
 const { VAARDIGHEID_LABEL, VORM_LABEL, VAARDIGHEDEN } = types
 const schrijf = (naam, regels) => {
@@ -34,7 +35,7 @@ function valideer() {
   uniek(CEL_SPECS.map((s) => s.id), 'kaart-id')
   for (const s of CEL_SPECS) if (!s.id.startsWith('cb:')) fouten.push(`id zonder cb: ${s.id}`)
   const klassiek = new Set(KLASSIEKERS.map((k) => k.id))
-  for (const x of [...EXAMENVRAGEN, ...GENERATOREN]) {
+  for (const x of [...EXAMENVRAGEN, ...GENERATOREN, ...STIJLVRAGEN]) {
     if (!SECTIES.has(x.sectie)) fouten.push(`${x.id}: onbekende sectie ${x.sectie}`)
     if (x.klassieker && !klassiek.has(x.klassieker)) fouten.push(`${x.id}: onbekende klassieker ${x.klassieker}`)
   }
@@ -50,7 +51,7 @@ function valideer() {
     for (const s of h.secties)
       for (const b of s.blokken) if (b.type === 'figuur' && b.bestand && !fs.existsSync(path.join(root, 'public/figs-cel', b.bestand))) fouten.push(`${s.id}: figuur ontbreekt ${b.bestand}`)
   const n = (soort) => CEL_SPECS.filter((s) => s.kaartSoort === soort).length
-  console.log(`Celbiologie: ${HOOFDSTUKKEN.length} hoofdstukken, ${SECTIES.size} secties, ${n('generator')} generatoren, ${n('examen')} oude examenvragen, ${n('feit')} casuskaarten`)
+  console.log(`Celbiologie: ${HOOFDSTUKKEN.length} hoofdstukken, ${SECTIES.size} secties, ${n('generator')} generatoren, ${n('examen')} oude examenvragen, ${n('feit')} casuskaarten, ${n('stijl')} vragen in examenstijl`)
   const unieke = [...new Set(fouten)]
   if (unieke.length) {
     console.error(unieke.slice(0, 40).join('\n'))

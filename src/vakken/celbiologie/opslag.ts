@@ -1,9 +1,10 @@
 // Instellingen, leesvoortgang en notities in de bestaande tabel `kv` (sleutels "cel:*"); geen schemawijziging.
 import { useEffect, useState } from 'react'
 import { db, type KaartRec } from '../../lib/db'
-import { planSessie } from '../../lib/sessie'
+import { interleave, planSessie, schatMinuten } from '../../lib/sessie'
 import { vandaagStart } from '../../lib/hooks'
-import { CEL_SPECS, SPEC_BY_ID, type CelSpec } from './kaarten'
+import { gewogenPerHoofdstuk, hoofdstukGewicht } from './examen'
+import { CEL_SPECS, PLAN_SPECS, SPEC_BY_ID, type CelSpec } from './kaarten'
 
 export type CelInstellingen = {
   examendatum: string
@@ -54,18 +55,28 @@ export const useNotities = () => useKv<Notities>('cel:notities', {})
 
 /** Dagelijkse selectie, gemengd over hoofdstukken en vaardigheden. */
 export function planCel(inst: CelInstellingen, kaarten: Map<string, KaartRec>, now = new Date()) {
-  const nieuwVandaag = [...kaarten.values()].filter((k) => k.eersteKeer >= vandaagStart()).length
+  const vandaag = [...kaarten.values()].filter((k) => k.eersteKeer >= vandaagStart())
+  const stijlVandaag = vandaag.filter((k) => k.id.startsWith('cb:stijl:')).length
+  const mag = (s: CelSpec) => !inst.hoofdstukken || inst.hoofdstukken.includes(s.hoofdstuk)
+  // een derde van de nieuwe vragen is in examenstijl; zijn de andere kaarten op, dan alles
+  const nogAndere = PLAN_SPECS.filter((s) => mag(s) && !kaarten.has(s.id)).length + vandaag.length - stijlVandaag
+  const stijlDeel = Math.max(Math.floor(inst.nieuwPerDag / 3), inst.nieuwPerDag - nogAndere)
   // nieuwe kaarten: eerst vaardigheden (generatoren), dan examenvragen en feiten door elkaar
-  const rang = { generator: 0, examen: 1, feit: 1 }
+  const rang = { generator: 0, examen: 1, feit: 1, stijl: 2 }
   const plan = planSessie({
-    specs: [...CEL_SPECS].sort((a, b) => rang[a.kaartSoort] - rang[b.kaartSoort]).map((s) => ({ ...s, type: s.soort as CelSpec['type'] })),
+    specs: CEL_SPECS.filter((s) => s.kaartSoort !== 'stijl' || kaarten.has(s.id))
+      .sort((a, b) => rang[a.kaartSoort] - rang[b.kaartSoort])
+      .map((s) => ({ ...s, type: s.soort as CelSpec['type'] })),
     kaarten,
     now,
-    nieuwPerDag: inst.nieuwPerDag,
-    nieuwVandaagGedaan: nieuwVandaag,
+    nieuwPerDag: inst.nieuwPerDag - stijlDeel,
+    nieuwVandaagGedaan: vandaag.length - stijlVandaag,
     maxPerSessie: inst.maxPerSessie,
     extraZwak: 5,
     hoofdstukken: inst.hoofdstukken,
   })
-  return { ...plan, volgorde: plan.volgorde.map((s) => SPEC_BY_ID.get(s.id)!) }
+  const stijl = gewogenPerHoofdstuk(CEL_SPECS.filter((s) => s.kaartSoort === 'stijl' && mag(s) && !kaarten.has(s.id)), hoofdstukGewicht()).slice(0, Math.max(0, stijlDeel - stijlVandaag))
+  const nieuw = [...plan.nieuw, ...stijl]
+  const volgorde = interleave([...plan.due, ...nieuw, ...plan.zwak].map((s) => ({ ...s, type: s.soort as CelSpec['type'] })))
+  return { ...plan, nieuw, minuten: schatMinuten(volgorde.length), volgorde: volgorde.map((s) => SPEC_BY_ID.get(s.id)!) }
 }

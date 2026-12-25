@@ -3,6 +3,7 @@ import { describe, expect, it } from 'vitest'
 import { mulberry32 } from '../../lib/questions'
 import { bouwCelExamen, examenVerdeling, type CelExamenConfig } from './examen'
 import * as f from './fysica'
+import './stijl'
 
 describe('examenwaarden', () => {
   it('ATP uit een Na⁺-stroom', () => {

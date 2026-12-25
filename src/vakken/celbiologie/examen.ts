@@ -33,6 +33,20 @@ export type CelExamenConfig = {
   hoofdstukken: string[]
 }
 
+/**
+ * Loting zonder terugleggen waarin elk hoofdstuk meetelt volgens zijn gewicht op het examen, hoeveel kaarten het ook heeft.
+ * Binnen een hoofdstuk krijgen generatoren en vragen in examenstijl elk evenveel kans, casuskaarten minder.
+ */
+export function gewogenPerHoofdstuk(pool: CelSpec[], gewicht: Record<string, number>, rng: Rng = Math.random): CelSpec[] {
+  const groep = (s: CelSpec) => `${s.hoofdstuk}|${s.kaartSoort}`
+  const n = new Map<string, number>()
+  for (const s of pool) n.set(groep(s), (n.get(groep(s)) ?? 0) + 1)
+  return pool
+    .map((s) => ({ s, k: Math.log(rng() || 1e-12) / ((Math.max(0.5, gewicht[s.hoofdstuk] ?? 1) * (s.kaartSoort === 'feit' ? 0.5 : 1)) / n.get(groep(s))!) }))
+    .sort((a, b) => b.k - a.k)
+    .map((x) => x.s)
+}
+
 /** Geen twee keer dezelfde kaart na elkaar. */
 export function spreid<T extends { id: string }>(lijst: T[]): T[] {
   const uit = [...lijst]
@@ -68,12 +82,7 @@ export function kiesExamenSpecs(cfg: CelExamenConfig, rng: Rng): CelSpec[] {
     if (!n) continue
     const o = shuffle(oud.filter((s) => s.soort === v), rng).slice(0, Math.min(n, oudPer[v] ?? 0))
     // nieuwe vragen: gewogen per hoofdstuk door loting met de examengewichten
-    const gewicht = hoofdstukGewicht()
-    const pool = nieuw
-      .filter((s) => s.soort === v)
-      .map((s) => ({ s, k: rng() ** (1 / Math.max(0.5, gewicht[s.hoofdstuk] ?? 1)) * (s.kaartSoort === 'generator' ? 1.5 : 1) }))
-      .sort((a, b) => b.k - a.k)
-      .map((x) => x.s)
+    const pool = gewogenPerHoofdstuk(nieuw.filter((s) => s.soort === v), hoofdstukGewicht(), rng)
     const rest = pool.slice(0, n - o.length)
     const gen = pool.filter((s) => s.kaartSoort === 'generator')
     while (o.length + rest.length < n && gen.length) rest.push(...shuffle([...gen], rng).slice(0, n - o.length - rest.length))

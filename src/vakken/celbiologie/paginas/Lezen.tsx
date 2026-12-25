@@ -8,6 +8,7 @@ import { db } from '../../../lib/db'
 import { shuffle } from '../../../lib/questions'
 import { GROTE_LIJN, HOOFDSTUKKEN, OEFENVRAGEN, SECTIES, nummerVanSectie, plat, zoek, type Blok } from '../inhoud'
 import { CEL_SPECS, type CelSpec } from '../kaarten'
+import '../stijl'
 import { useCelInstellingen, useLeesStatus, useNotities, type Notities } from '../opslag'
 import Formule from '../ui/Formule'
 import Tekst from '../ui/Tekst'
@@ -157,11 +158,12 @@ function Blokken({ sectie, blokken, zin, notities, setNotitie, videosNaBlok }: {
   )
 }
 
-/** 3 à 5 vragen bij een sectie: eerst van die sectie, aangevuld uit hetzelfde hoofdstuk. */
+/** 3 à 5 vragen bij een sectie (oude examenvraag, trainers, dan vragen in examenstijl), aangevuld uit hetzelfde hoofdstuk. */
 export function checkVragen(sectie: string): CelSpec[] {
   const eigen = shuffle(CEL_SPECS.filter((s) => s.sectie === sectie))
-  const generatoren = eigen.filter((s) => s.kaartSoort === 'generator').slice(0, 3)
-  const uit = [...generatoren, ...eigen.filter((s) => s.kaartSoort !== 'generator')].slice(0, 5)
+  const soort = (...k: CelSpec['kaartSoort'][]) => eigen.filter((s) => k.includes(s.kaartSoort))
+  const eerst = [...soort('examen').slice(0, 1), ...soort('generator').slice(0, 2)]
+  const uit = [...eerst, ...soort('stijl', 'feit'), ...eigen].filter((s, i, a) => a.indexOf(s) === i).slice(0, 5)
   if (uit.length < 3) {
     const h = `CB${nummerVanSectie(sectie)}`
     const rest = shuffle(CEL_SPECS.filter((s) => s.hoofdstuk === h && !uit.includes(s)))

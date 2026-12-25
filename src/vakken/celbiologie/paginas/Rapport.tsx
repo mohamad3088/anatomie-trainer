@@ -8,7 +8,7 @@ import { vergeetLijst, voorspel } from '../../../lib/stats'
 import { isCelExamen, isCelKaart } from '../../../lib/vakken'
 import { examenVerdeling, hoofdstukGewicht } from '../examen'
 import { HOOFDSTUKKEN } from '../inhoud'
-import { CEL_SPECS, GENERATOR_BY_ID, SPEC_BY_ID } from '../kaarten'
+import { GENERATOR_BY_ID, PLAN_SPECS, SPEC_BY_ID } from '../kaarten'
 import { useCelInstellingen } from '../opslag'
 import { denkfouten, rooster, sleutel, verwachteScore } from '../rapport'
 import { VAARDIGHEDEN, VAARDIGHEID_LABEL } from '../types'
@@ -29,9 +29,11 @@ export default function CelRapport() {
   const m = rooster(logs)
   const score = verwachteScore(m, hoofdstukGewicht(), examenVerdeling())
   const fouten = denkfouten(logs)
-  const planning = berekenPlanning(CEL_SPECS.length, kaarten.length, inst.examendatum, inst.startdatum, new Date())
+  // de vragen in examenstijl zijn extra: ze tellen niet mee in de planning
+  const gepland = kaarten.filter((k) => !k.id.startsWith('cb:stijl:'))
+  const planning = berekenPlanning(PLAN_SPECS.length, gepland.length, inst.examendatum, inst.startdatum, new Date())
   const datum = parseDatum(inst.examendatum)
-  const vooruit = datum ? voorspel(kaarten, CEL_SPECS.length, datum, 0.9) : null
+  const vooruit = datum ? voorspel(gepland, PLAN_SPECS.length, datum, 0.9) : null
   const vergeten = vergeetLijst(kaarten, logs, 8)
 
   return (
@@ -97,7 +99,7 @@ export default function CelRapport() {
             const g = GENERATOR_BY_ID.get(v.kaartId)
             return (
               <p key={v.kaartId} className="flex justify-between gap-3 text-sm">
-                <Link className="underline" to={g ? `/cel/trainer/${g.id.replace('cb:gen:', '')}` : `/cel/lezen/${s.sectie}`}>{g?.titel ?? `${s.kaartSoort === 'examen' ? 'Examenvraag' : 'Feitkaart'} ${s.hoofdstuk.replace('CB', 'H')}`}</Link>
+                <Link className="underline" to={g ? `/cel/trainer/${g.id.replace('cb:gen:', '')}` : `/cel/lezen/${s.sectie}`}>{g?.titel ?? `${{ examen: 'Examenvraag', feit: 'Feitkaart', stijl: 'Vraag in examenstijl', generator: 'Trainer' }[s.kaartSoort]} ${s.hoofdstuk.replace('CB', 'H')}`}</Link>
                 <span className="text-slate-500">{v.fouten}× fout</span>
               </p>
             )

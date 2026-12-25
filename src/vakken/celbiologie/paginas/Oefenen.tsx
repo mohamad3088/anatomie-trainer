@@ -4,14 +4,18 @@ import Icoon from '../../../components/Icoon'
 import { useMemo, useState } from 'react'
 import { Link, useSearchParams } from 'react-router-dom'
 import SessieRunner, { type Samenvatting } from '../../../components/SessieRunner'
+import { db } from '../../../lib/db'
 import { shuffle, type MaakOpties } from '../../../lib/questions'
 import { KLASSIEKERS } from '../data/klassiekers'
 import { spreid } from '../examen'
 import { HOOFDSTUKKEN } from '../inhoud'
 import { CEL_SPECS, type CelSpec } from '../kaarten'
+import '../stijl'
 import { VAARDIGHEDEN, VAARDIGHEID_LABEL, VORM_LABEL, type Moeilijkheid, type Vaardigheid, type VraagVorm } from '../types'
 
 type Filter = { hoofdstuk: string; vaardigheid: string; vorm: string; herkomst: string; moeilijkheid: string; klassieker: string; slepen: boolean; aantal: number }
+
+const HERKOMST: Record<string, CelSpec['kaartSoort'][]> = { oud: ['examen'], stijl: ['stijl'], nieuw: ['generator', 'feit'] }
 
 function selecteer(f: Filter, klassiekers: boolean): CelSpec[] {
   return CEL_SPECS.filter(
@@ -19,7 +23,7 @@ function selecteer(f: Filter, klassiekers: boolean): CelSpec[] {
       (!f.hoofdstuk || s.hoofdstuk === f.hoofdstuk) &&
       (!f.vaardigheid || s.soort === f.vaardigheid) &&
       (!f.vorm || s.vormen.includes(f.vorm as VraagVorm)) &&
-      (!f.herkomst || (f.herkomst === 'oud' ? s.kaartSoort === 'examen' : s.kaartSoort !== 'examen')) &&
+      (!f.herkomst || HERKOMST[f.herkomst].includes(s.kaartSoort)) &&
       (!klassiekers || (f.klassieker ? s.klassieker === f.klassieker : !!s.klassieker)),
   )
 }
@@ -33,8 +37,12 @@ export default function CelOefenen() {
   const pool = useMemo(() => selecteer(f, klassiekers), [f, klassiekers])
   const opties = useMemo<MaakOpties>(() => ({ moeilijkheid: f.moeilijkheid ? (Number(f.moeilijkheid) as Moeilijkheid) : undefined, slepen: f.slepen }), [f.moeilijkheid, f.slepen])
 
-  const start = () => {
-    const lijst = shuffle([...pool]).slice(0, f.aantal)
+  const start = async () => {
+    // eerst wat je nog niet (of het minst vaak) maakte; trainers geven telkens een nieuwe variant en blijven dus altijd meedoen
+    const keer = new Map<string, number>()
+    await db.logs.where('kaartId').startsWith('cb:').eachKey((k) => void keer.set(String(k), (keer.get(String(k)) ?? 0) + 1)).catch(() => undefined)
+    const vaak = (s: CelSpec) => (s.kaartSoort === 'generator' ? 0 : (keer.get(s.id) ?? 0))
+    const lijst = shuffle([...pool]).sort((a, b) => vaak(a) - vaak(b)).slice(0, f.aantal)
     const gen = pool.filter((s) => s.kaartSoort === 'generator')
     while (lijst.length < f.aantal && gen.length) lijst.push(...shuffle([...gen]).slice(0, f.aantal - lijst.length))
     setRes(null)
@@ -73,7 +81,7 @@ export default function CelOefenen() {
         {klassiekers && <div className="col-span-2">{keuze('Welke klassieker', 'klassieker', [['', 'Alle klassiekers'], ...KLASSIEKERS.map((k) => [k.id, k.naam] as [string, string])])}</div>}
         {keuze('Vaardigheid', 'vaardigheid', [['', 'Alle'], ...VAARDIGHEDEN.map((v: Vaardigheid) => [v, VAARDIGHEID_LABEL[v]] as [string, string])])}
         {keuze('Vraagvorm', 'vorm', [['', 'Alle'], ...Object.entries(VORM_LABEL)])}
-        {keuze('Herkomst', 'herkomst', [['', 'Oud en gegenereerd'], ['oud', 'Uit oude examens'], ['nieuw', 'Gegenereerd en feiten']])}
+        {keuze('Herkomst', 'herkomst', [['', 'Alles door elkaar'], ['oud', 'Uit oude examens'], ['stijl', 'Nieuw, in examenstijl'], ['nieuw', 'Trainers en casussen']])}
         {keuze('Moeilijkheid', 'moeilijkheid', [['', 'Gemengd'], ['1', 'Basis'], ['2', 'Examenniveau'], ['3', 'Pittig']])}
       </div>
       <label className="flex items-center gap-2 text-sm"><input type="checkbox" checked={f.slepen} onChange={(e) => setF({ ...f, slepen: e.target.checked })} />Volgordevragen zelf slepen in plaats van een code kiezen</label>

@@ -5,6 +5,7 @@ import SessieRunner, { type Samenvatting } from '../../../components/SessieRunne
 import { useKaarten } from '../../../lib/hooks'
 import type { KaartSpec } from '../../../lib/questions'
 import { planCel, useCelInstellingen } from '../opslag'
+import '../stijl'
 
 export default function CelSessie() {
   const { map, klaar } = useKaarten(0, 'celbiologie')
