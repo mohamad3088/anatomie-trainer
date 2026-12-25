@@ -556,6 +556,49 @@ export const HOOFDSTUK_VIDEOS: Record<string, Record<string, VideoVerwijzing[]>>
     H7: [eigen('Iepbj7-Q2eM', 'De buikwand en het lieskanaal', 1811, 'de lagen van de buikwand, de buikspieren, de rectusschede boven en onder de linea arcuata, de bezenuwing, de achterste buikwand, het lieskanaal, liesbreuken en de plexus lumbalis; met oefenvragen op het einde.')],
     H8: [eigen('v4NGAEmnGVo', 'Hoofd en hals', 2615, 'de holtes van het hoofd, de schedel van alle kanten, de onderkaak, het kaakgewricht, het os hyoideum, de lagen, driehoeken en spieren van de hals, de plexus cervicalis en de mimische spieren; met oefenvragen op het einde.')],
   },
+  biochemie: {
+    H1: [eigen('Q1Lq6u6qGno', 'De cel, microscopen, GFP en modelorganismen', 1623, 'de celtheorie, hoe groot cellen, eiwitten en atomen zijn, het verschil tussen de microscopen (helderveld, fasecontrast, fluorescentie, confocaal, TEM en SEM), GFP en antilichamen, waar de erfelijke informatie zit, een goede proef opzetten, in vitro, in vivo en in silico, en de modelorganismen; met drie testvragen op het einde.')],
+    H2: [eigen('SvJmccb2m8E', 'De chemie van de cel: atoom, water, pH en membraan', 2150, 'atomen, covalente bindingen en waterstofbruggen, koolstof, de functionele groepen, L en D, water als polaire stof, hydrofiel, hydrofoob en amfipathisch, rekenen met pH en pKa, het hydrofoob effect en het membraan, polymeren, en hoe een eiwit zich vouwt (Anfinsen en chaperonen); met drie testvragen op het einde.')],
+    H3: [
+      eigen('-xPdEc50DBU', 'Macromoleculen, deel 1: eiwitten', 2094, 'de bouw van een aminozuur, de twintig aminozuren in vier groepen, de peptideketen, de vier niveaus van een eiwit met de alfa-helix en de bèta-plaat, denaturatie, haar, zijde en collageen, sikkelcelanemie, scheurbuik, brozebottenziekte en alzheimer, en hoe je de vorm van een eiwit meet of voorspelt; met drie testvragen op het einde.'),
+      eigen('Tzc6XE96cPw', 'Macromoleculen, deel 2: DNA, suikers en vetten', 1814, 'DNA en RNA, het nucleotide en de vijf basen, de dubbele helix, glucose tekenen met alfa en bèta, maltose, lactose en sucrose, zetmeel, glycogeen, cellulose, chitine en peptidoglycaan, verzadigd en onverzadigd vet, fosfolipiden en cholesterol; met drie testvragen op het einde.'),
+    ],
+    H5: [eigen('IJtHOdWm5h0', 'Bio-energetica: ΔG, entropie, evenwicht en ATP', 2041, 'waarvoor een cel energie nodig heeft, fototroof, chemotroof, autotroof en heterotroof, oxidatie en reductie, de twee hoofdwetten, enthalpie, entropie en vrije energie, evenwicht en K′eq, ΔG°′ en ΔG′ uitrekenen, de steady state en reacties koppelen aan ATP; met drie testvragen op het einde.')],
+    H6: [
+      eigen('nol-xpLKDBY', 'Enzymen, deel 1: hoe een enzym werkt', 1364, 'substraat en product, activeringsenergie en transitietoestand, wat een enzym wel en niet verandert, de actieve site, chymotrypsine, cofactoren, co-enzymen en vitaminen, temperatuur, zuurgraad en zout, en de zeven klassen van enzymen; met drie testvragen op het einde.'),
+      eigen('atB7SY_rluo', 'Enzymen, deel 2: Km, Vmax, remmers en regeling', 1298, 'beginsnelheid, Vmax en Km, rekenen met Michaelis-Menten, de grafiek van Lineweaver-Burk, onomkeerbare, competitieve en niet-competitieve remmers, aspirine, ibuprofen, penicilline en statines, allosterie en feedbackremming, regeling met een fosfaatgroep, en ribozymen; met drie testvragen op het einde.'),
+    ],
+    H9: [
+      eigen('yO4sh5GCw2g', 'Glycolyse stap voor stap: energie uit suiker', 1557, 'waarvoor ATP en NADH dienen, de drie fasen (investeren, splitsen, opbrengen), de tien stappen van de glycolyse met telkens het enzym, en de balans van ATP en NADH; met drie testvragen op het einde.'),
+      eigen('jp6KegKYwI0', 'Fermentatie en gluconeogenese', 1588, 'waarom een cel NAD⁺ terug nodig heeft, lactaat in de spier, alcohol en CO₂ bij gist, de gluconeogenese in de lever met haar drie omwegen en vier enzymen, wat dat kost, en de regeling met AMP, ATP, citraat, glucagon en insuline; met drie testvragen op het einde.'),
+    ],
+    H10: [
+      eigen('FVbL9PHwOMw', 'Aerobe ademhaling, deel 1: de citroenzuurcyclus', 1638, 'waar de cyclus in het mitochondrion gebeurt, van pyruvaat naar acetyl-CoA, elke stap van de citroenzuurcyclus met het enzym, de balans van NADH, FADH₂, GTP en CO₂, de bèta-oxidatie en de ketonlichamen; met drie testvragen op het einde.'),
+      eigen('HUQSbkDJ1u0', 'Aerobe ademhaling, deel 2: elektronentransport en ATP-synthase', 1415, 'de vier complexen en hoeveel protonen ze pompen, de protonengradiënt, ATP-synthase, hoeveel ATP één glucose en een vetzuur opleveren, cyanide en ontkoppelaars; met drie testvragen op het einde.'),
+    ],
+    H16: [
+      eigen('Q5871Cy5jog', 'DNA en de celkern, deel 1: DNA als erfelijk materiaal', 1805, 'de proeven van Griffith, Avery en Hershey en Chase, bacteriofagen, het centrale dogma, hiv en reverse transcriptase, de bouw van DNA, de regel van Chargaff, de grote groeve, B-, A- en Z-DNA, supercoiling en de smeltcurve; met drie testvragen op het einde.'),
+      eigen('QUuDDTh-eGU', 'DNA en de celkern, deel 2: chromosomen, genoom en celkern', 1805, 'het DNA van een bacterie, nucleosoom, linker en histon H1, van nucleosoom tot mitotisch chromosoom, euchromatine en heterochromatine, acetyl en methyl op histonen, repetitief DNA en transposons, de bouw van de celkern, progeria, de kernporie, en import en export met Ran; met drie testvragen op het einde.'),
+    ],
+    H17: [
+      eigen('J-xId3dhnm0', 'DNA kopiëren, deel 1: replicatie en telomeren', 1693, '5′ en 3′, semiconservatief (Meselson en Stahl), DNA-polymerase en nalezen, helicase, topo-isomerase, primase, de klem en ligase, Okazaki-fragmenten, het verschil tussen een bacterie en jouw cellen, telomeren en telomerase, en PCR; met drie testvragen op het einde.'),
+      eigen('VaUUsNfc_Ow', 'DNA herstellen, deel 2: mutaties, herstel en CRISPR', 1410, 'mutatie en schade, depurinering, deaminering en oxidatie, uv-licht, X-stralen en aflatoxine, de herstelwegen BER, NER en MMR, breuken herstellen met NHEJ, SDSA en homologe recombinatie, CRISPR/Cas9 en transposons; met drie testvragen op het einde.'),
+    ],
+    H18: [
+      eigen('7sAGtSlx5Ok', 'Transcriptie, deel 1: van DNA naar RNA', 1633, 'wat een gen is, mRNA, rRNA en tRNA, de matrijsstreng en de coderende streng, de promotor, de vier fasen bij een bacterie, stoppen met een haarspeld of Rho, de drie RNA-polymerasen van de mens, TBP, TFIID en TFIIH, en de staart van polymerase II; met drie testvragen op het einde.'),
+      eigen('4uFWyNCn8g4', 'Transcriptie, deel 2: kap, splicing en staart', 1203, 'waarvoor de kap en de poly-A-staart dienen, exonen en intronen, het spliceosoom, ziektes door foute splicing, alternatieve splicing, hoe rRNA en tRNA gemaakt worden, snoRNA en de levensduur van mRNA; met drie testvragen op het einde.'),
+    ],
+    H19: [
+      eigen('Ahjmg4dw4N8', 'Translatie, deel 1: de genetische code', 1519, 'waarom een codon drie letters heeft, de codontabel lezen, startcodon en stopcodons, het leesraam, ontaard en eenduidig, tRNA met codon en anticodon, wobble, de aminoacyl-tRNA-synthetase met haar dubbele zeef, en de bouw van het ribosoom met A, P en E; met drie testvragen op het einde.'),
+      eigen('lKt0LeV2ozE', 'Translatie, deel 2: hoe een ribosoom een eiwit bouwt', 1741, 'de start bij een bacterie en bij de mens, startfactoren, de drie stappen van het verlengen, stoppen, de energiekost, antibiotica en resistentie, chaperonnes, soorten mutaties, hoe je cel fout mRNA opruimt en wat er na de translatie gebeurt; met drie testvragen op het einde.'),
+    ],
+    H20: [
+      eigen('COFF70M7IlI', 'Genregulatie, deel 1: operons en het genoom', 2055, 'promotor, operator en repressor, het lac-operon met CAP en cAMP, mutanten zoals Oc en Is, het trp-operon en attenuatie, de vijf niveaus van genregeling bij de mens, klonen en iPS-cellen, antilichamen, en epigenetica met histonacetylering, DNA-methylering, imprinting en X-inactivatie; met drie testvragen op het einde.'),
+      eigen('sLyqo4T2Q78', 'Genregulatie, deel 2: van transcriptiefactor tot eiwitafbraak', 1982, 'promotor, enhancer, silencer en insulator, activators op afstand, de DNA-bindende motieven, vier wegen van een signaal naar een gen (steroïdhormoon, cAMP, STAT en hitte), alternatieve splicing, ferritine en de transferrinereceptor, siRNA, miRNA en piRNA, en ubiquitine met het proteasoom; met drie testvragen op het einde.'),
+    ],
+    H24: [eigen('Rc3n-lxh1gI', 'De celcyclus en mitose', 1670, 'chromosoom, chromatide en centromeer, G1, S, G2, M en G0, de vijf stappen van de mitose, de spoelfiguur en haar motoreiwitten, anafase A en B, cycline en Cdk, het APC, Rb en E2F, de controlepunten, p53, groeifactoren, apoptose en necrose, en hoe kanker ontstaat; met drie testvragen op het einde.')],
+    H25: [eigen('3KrNwCkzVsQ', 'Meiose, voortplanting en recombinatie', 1844, 'homologen, zusterchromatiden, genen en allelen, diploïd en haploïd met n en C, de stappen van de meiose naast de mitose, profase I en crossing-over, cohesine, separase en shugoshin, Down, Klinefelter en Turner, zaadcel en eicel, kruisingsschema’s, gekoppelde genen en genetische kaarten, de Holliday-junctie, en hoe bacteriën DNA doorgeven; met drie testvragen op het einde.')],
+  },
   celbiologie: {
     CB1: [eigen('-44CQ8N60L4', 'De cel als basiseenheid', 790, 'het ontstaan van de eerste cel, de drie levensdomeinen, waarom cellen klein blijven, alle organellen naast elkaar en het cytoskelet in het kort; met oefenvragen op het einde.')],
     CB2: [eigen('UCftx2XQ4XA', 'Biomembranen: lipiden en eiwitten', 1104, 'de functies van een membraan, waarom een dubbellaag vanzelf ontstaat, het fluid mosaic model, de drie klassen membraaneiwitten, topologie en suikers, de drie klassen membraanlipiden, cholesterol, het verschil tussen binnen- en buitenblad en de vloeibaarheid; met oefenvragen op het einde.')],
