@@ -13,6 +13,7 @@ import mpv from './mpv/inhoud/samenvatting.json'
 import biofysica from './biofysica/inhoud/samenvatting.json'
 import bloedsomloop from './bloedsomloop/inhoud/samenvatting.json'
 import { HOOFDSTUK_VIDEOS, VIDEOS, videosVoorBegrip } from './videos'
+import { VIDEO_BRONNEN, bronStukken } from './videoBronnen'
 
 type Inhoud = { hoofdstukken?: { secties?: { id: string }[] }[] } | { secties?: { id: string }[] }[]
 const ids = (d: Inhoud) => {
@@ -48,6 +49,14 @@ describe('video-koppelingen', () => {
           gezien.add(v.id)
         }
       }
+    }
+  })
+  it('elke eigen video heeft korte bronnen, en elke CC-licentie is klikbaar', () => {
+    const eigen = Object.values(HOOFDSTUK_VIDEOS).flatMap((h) => Object.values(h).flat()).map((v) => v.id)
+    expect(Object.keys(VIDEO_BRONNEN).sort()).toEqual([...eigen].sort())
+    for (const bron of Object.values(VIDEO_BRONNEN).flat()) {
+      expect(bronStukken(bron).map((s) => s.tekst).join('')).toBe(bron)
+      expect(bronStukken(bron).some((s) => s.url), bron).toBe(true)
     }
   })
   it('vindt video’s bij begrippen', () => {

@@ -6,6 +6,7 @@ import Icoon from "../components/Icoon";
 import { embedUrl, tijd, youtubeUrl, type VideoVerwijzing } from "../components/VideoUitleg";
 import { BRONNEN, laadSamenvatting, type Ruw } from "../lib/zoek";
 import { videosVoorHoofdstuk, videosVoorSectie } from "../vakken/videos";
+import { VIDEO_BRONNEN, bronStukken } from "../vakken/videoBronnen";
 
 /** Eén fragment van een video: het stuk dat bij een sectie hoort. */
 type Deel = { sleutel: string; video: VideoVerwijzing; sectie: { id: string; titel: string } };
@@ -47,6 +48,14 @@ function Speler({ video, opStart }: { video: VideoVerwijzing; opStart: () => voi
     <iframe ref={ref} className="h-full w-full" src={embedUrl(video)} title={`${video.titel} (${video.kanaal})`}
       allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowFullScreen referrerPolicy="strict-origin-when-cross-origin" />
   );
+}
+
+/** Eén bron als tekst met klikbare namen en licenties; tussen twee bronnen een puntje. */
+function bronDeel(bron: string, i: number) {
+  return [
+    i > 0 ? " · " : "",
+    ...bronStukken(bron).map((s, j) => (s.url ? <a key={`${i}-${j}`} className="underline decoration-dotted underline-offset-2" href={s.url} target="_blank" rel="noreferrer">{s.tekst}</a> : s.tekst)),
+  ];
 }
 
 export default function VideosPage({ vak }: { vak: string }) {
@@ -168,6 +177,13 @@ export default function VideosPage({ vak }: { vak: string }) {
                     <button className="btn" onClick={() => zetBekeken(item.sleutel, !bekeken.has(item.sleutel))}><Icoon naam="Check" size={16} className={bekeken.has(item.sleutel) ? "text-emerald-600" : "text-slate-400"} />{bekeken.has(item.sleutel) ? "Bekeken" : "Markeer als bekeken"}</button>
                     <a className="btn" href={youtubeUrl(item.video)} target="_blank" rel="noreferrer">Open op YouTube</a>
                   </div>
+                  {VIDEO_BRONNEN[item.video.id] && (
+                    <p className="text-xs leading-relaxed text-slate-500 dark:text-slate-400">
+                      <b className="font-semibold">Bronnen:</b>{" "}
+                      {VIDEO_BRONNEN[item.video.id].flatMap(bronDeel)}.{VIDEO_BRONNEN[item.video.id].some((b) => b.includes("CC BY")) ? " Beelden bewerkt." : ""}
+                      {VIDEO_BRONNEN[item.video.id].some((b) => b.startsWith("Foto")) && <>{" "}<a className="underline decoration-dotted underline-offset-2" href={youtubeUrl(item.video)} target="_blank" rel="noreferrer">Alle fotografen op YouTube</a></>}
+                    </p>
+                  )}
                 </>
               ) : (
                 <p className="card text-sm text-slate-500">Geen video gevonden voor "{q}".</p>
