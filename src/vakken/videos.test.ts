@@ -35,7 +35,7 @@ describe('video-koppelingen', () => {
       }
   })
   it('samenvattingen van een heel hoofdstuk: bestaand hoofdstuk, geldig id, lengte en elke video één keer', () => {
-    const vakken: Record<string, { hoofdstukken: { id: string }[] }> = { anatomie, biochemie, celbiologie }
+    const vakken: Record<string, { hoofdstukken: { id: string }[] }> = { anatomie, biochemie, histologie, celbiologie }
     const gezien = new Set<string>()
     for (const [vak, perHoofdstuk] of Object.entries(HOOFDSTUK_VIDEOS)) {
       expect(vakken[vak], `${vak} staat in deze test`).toBeTruthy()
